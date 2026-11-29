@@ -1,0 +1,7 @@
+# D9 analytic review: moving a last root and a gate together
+
+This is a scoped analytic sign for the original score of `8f9e`, not a whole-record upgrade. Fix a genuine exterior, the first two root slots, the pivot, the later gate and the terminal anchor. In the safe three-order root population, the pivot must follow the second root slot: the root order 102 places 0 second, and 0 precedes the pivot.
+
+If the second root is at or before rank k−2 and the tied forward gate rank is k, the literal interval for restoring the last root starts with at least four cuts. Its legitimate three-order sites form a prefix of that interval. If N cuts remain after choosing a last-root site, the allowed earlier gate cuts give N, N−1, …, 1 early sites for the next mark. The corresponding joint signed lower bound, in units of the positive common-window factor, is N(N−3)/2. The N=4 group contributes 2, paying the only possibly negative groups N=2 and N=1 at −1 each. Earlier positions are nonnegative. This retains literal ties and does not assume that the next mark’s actual deadline equals k.
+
+A width-four, degree-nine example realizes the four exact masses 162, 0, −81, −81. The computation diagnoses the need for a joint book; the prefix bound proves it. Last-root orders with only one or two legal root assignments remain outside this argument. The reallocation replaces any overlapping older donor, rather than adding its old balance. No strict or whole-pure count changes.
