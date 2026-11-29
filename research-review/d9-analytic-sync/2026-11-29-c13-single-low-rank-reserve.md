@@ -1,9 +1,9 @@
-# D9 analytic review: one genuine low-rank reserve for c13
+# D9 analytic review: the c13 signed head table is no longer needed
 
-The original record `c13eb86` has an independently reviewed alternative whole-record **mixed** proof. This does not add a strict record or a whole-pure record.
+The original record `c13eb86` now has an independently reviewed **whole analytic proof**. Its exact original signed score is unchanged. This replaces one finite verification in the whole-pure ledger, from 2,032 to 2,033. The strict index remains 3,466 of 3,469; the original full D9 proof is still computer-assisted.
 
-On each genuine fixed exterior, keep the original marked score. Native source guards handle positive pivot deadline, and older disjoint results handle zero comparison deadlines. On the remaining initial-pivot exteriors, first restrict both actual Y and P to ranks 0 or 1. The entire low book has mass at least 1,689 by fixed signed head coefficients and a uniform suffix bound. The other Y ranks at P=0 or 1 independently pay themselves.
+On each true fixed exterior with an initial pivot, reserve all words in which P is initial. Counting where the free letters P and Z can be inserted into the initial block gives a symbolic lower bound of 1,363 plus 153/2 times the B deadline plus 57 times the A deadline. This replaces, rather than supplements, the earlier two-rank signed head table.
 
-At actual P=2, Y=1 with a late A can genuinely have mass −1,130. The signed liability of that entire subbook is at most 1,130; the Y=2 ties add at most 52. No rank-3 P is assumed to exist. The single actual low book therefore retains at least 507 after paying both debts. When true P=3 or 4 is available, the corresponding books are handled separately, without reusing this low reserve or an earlier rank-3 contribution.
+Other books are partitioned by actual P and Y ranks. At P=2, Y=1 and a late A can genuinely produce mass −1,130. That debt and the remaining rank-two ties together cost at most 1,182; if the small-X rank-one debt also needs this reserve, the total is at most 1,618 and the true reserve is larger. The argument does not assume a rank-three P is available. When it is available, the P=3 and P=4 books sign without reusing the initial-P reserve. Positive pivot deadline is handled by the original source guard and separately signed literal insertion books.
 
-The signed head coefficients remain load-bearing. The approach makes the remaining analytic task explicit: replace that coefficient calculation with a structural estimate without assuming an absent higher rank can supply credit.
+The earlier whole mixed proof remains an alternative in the archive, but its signed head table does not enter this analytic replacement. Physical examples verify that some parts genuinely lose; the proof uses exact insertion identities and bounds on that loss, not tests of their signs on a finite cutoff grid.
