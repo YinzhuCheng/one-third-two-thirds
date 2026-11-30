@@ -1,0 +1,9 @@
+# D9 whole-row alternatives with bounded finite checks
+
+This milestone adds complete alternative proofs for the main row 7d0c8b, the three-direct-successor row 012354, and fourteen private-chain path rows. The proofs are mixed: structural reductions plus proof-bearing exact finite calculations. They do not increase any pure-analytic coverage count. The original computer-assisted D9 theorem already covers all these rows.
+
+For 7d0c8b, the previous positive-pivot proof and the two possible early/late head cases now join disjointly. The outstanding fixed-exterior case is covered by splitting at the actual cutoff for mark 6. When the cutoff for mark 5 is greater, its later placements form a separate group whose possible debt is paid from the same exterior's clipped book. This accounts for both literal orders at tied ranks. The proof uses bounded low shuffle coefficients rather than a separate sign check for every full exterior configuration.
+
+For the three-successor row, keeping only the remaining diagonal ranks negative fails. One off-diagonal group at the same exterior suffices: if m is the smaller of two and the cutoffs of 2 and 5, combine the rank pair (0,m) with (1,1), and with (2,2) when m is two. Four finite minima sign the grouped region; the complement is established by the earlier insertion arguments.
+
+For the fourteen private path rows, cut at the first exterior point after the latest possible insertion rank of blocker 6. Respect all actual shorter caps through that delimiter. Past it only a three-point roof chain remains, so the tail multiplicity is triangular and ties have one literal chain order. The largest earlier zones reduce to 5,944 oriented cutoff tuples across nine marked ideals. Exact signed prefix arithmetic and an independent rank-DP reproduce a minimum margin of +178 for the final uncovered zone. The fourteen count refers to original rows, not auxiliary roof orders.
