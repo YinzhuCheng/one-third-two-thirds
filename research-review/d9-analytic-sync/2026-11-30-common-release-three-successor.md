@@ -1,0 +1,7 @@
+# D9: one common-insertion bound for five three-successor rows
+
+Five distinct nonterminal continuation inequalities now have independently reviewed whole pure-analytic proofs, in the three-direct-successor branch. The branch ledger is 50/174: 13 of 13 terminal and 37 of 161 nonterminal. The two-successor and private-chain counts are unchanged. The original whole D9 theorem remains computer-assisted.
+
+In these five rows the three relevant movable marks have the same release point. They are pairwise incomparable, but one must precede a retained target, so its allowed cuts end before the target. After fixing the actual exterior and every retained letter, each movable mark has an initial segment of the same literal cuts. Insert two marks first and then the third. Any pair sharing a cut has both literal orders; each reinserted mark before the third mark's true cutoff adds one insertion site. The asymmetric deadlines affect the number of sites but do not destroy this accounting.
+
+This separates the bound into the cases where both first moves are confined before the target and where the second can reach past it. In the latter case the earlier comparison's win rate is at least one-half. A single bound on the number of genuine insertion sites of the last mark suffices, including for weights up to three on its comparison. Signs follow from the displayed insertion counts and elementary inequalities rather than a finite sign scan. Source identities and distinctness are checked separately from the proof.
