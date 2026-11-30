@@ -1,0 +1,9 @@
+# D9: closing a three-successor row by changing the grouping
+
+One more original nonterminal row in the three-direct-successor continuation has a full analytic replacement. This gives 44 of 174, including 13 terminal and 31 nonterminal rows. The main two-successor and private-chain counts are unchanged. The published D9 proof remains computer-assisted overall.
+
+The row scores two successive comparisons involving three marked elements. Holding the exterior fixed and reinserting two leaves gives exact counts, but some individual reduced words have negative score. We first move their common minimal predecessor earlier, preserving the exterior order. The extra legal gap partly or wholly compensates a deficient group, and the reverse move is uniquely determined.
+
+At the largest possible window this does not pay every reduced word separately. Instead, for the actual initial anchor we allow two unscored elements to vary and pair the two root orders. The exact count separates into a quadratic baseline and a positive linear contribution for each unscored element before the initial anchor. Their true positive-rank windows each have length at most four. The worst possible loss when both are late is dominated by the compulsory legal orders when one or both are initial. For groups outside this pool, moving a single unscored element before the anchor pays the remaining small debt, with at most five uses of each donor. The two kinds of donor do not intersect. No finite cutoff sign table is needed.
+
+For the separate 7d row, the full region with both gates initial now signs for all legal cutoffs. A new physical control also shows why that does not settle every late-gate region: even after counting all arrangements of the second gate, the actual late-first-gate subtotal can be negative while the full exterior remains positive. Any future separation has to reserve compensation across those groups.
