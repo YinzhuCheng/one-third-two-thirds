@@ -1,0 +1,13 @@
+# Whole analytic replacement for D9 record 7d0c8b
+
+The original two-successor record **7d0c8b** now has a complete, independently reviewed analytic replacement. The pure whole-record ledger is **2,066 / 3,469**. The strict index remains **3,466 / 3,469**; this is a change of proof for an already established record, not a new D9 theorem. The entire original D9 proof remains computer-assisted.
+
+## Why the branches fit
+
+Fix a genuine exterior order. When the pivot has positive cutoff, the original opening rule forces an early tail label, and the positive-pivot analytic argument handles the original weighted bank. When its cutoff is zero, split by the two head labels' actual positions. If head 1 is late but head 2 is initial, a comparison already pays for each word. If both are late, count the two head placements on the same true prefix. The remaining case has head 1 initially placed and uses all placements of head 2 in one account.
+
+In the last case let H be the length parameter of the window common to the two gates, the smaller of their actual upper cutoffs. It ranges from zero to four. Compare the entire head-placement count before making any tail partitions; this avoids assuming the comparison is monotone in every subbook. After that reduction, a fixed order of low marks accepts every weak list of ranks in the common window, while high marks keep their literal order at rank ties. For H=1, splitting on whether mark 7 uses the common window supplies distinct reserves for the two groups. At H=0 the two gate orientations instead need their own real early-rank reserves. The H=2,3,4 accounts already sign their respective entire head subbooks. Because the branches are disjoint on each exterior, no low-rank credit is counted twice and none comes from a different exterior. All signs follow from slot counts and bounds, not from a finite table of native cutoff signs.
+
+## A distinct milestone in the three-successor tree
+
+Three independently reviewed whole replacements bring that ledger to **61 / 174**. This finishes **all 35 records with a single scored comparison** in the three-successor tree. The three new records share a literal proof with two incomparable upper marks above the point being compared. Inserting upper marks in deadline order gives a product of actual slot counts, including both orders at a tie. A prefix-sum comparison handles all but the shortest competing window. For that window, earlier positions of the two neutral marks supply a disjoint reserve within the same original exterior. The remaining 113 records have multiple scored comparisons. The two-point private-chain ledger is unchanged at **66 / 1,731**.
