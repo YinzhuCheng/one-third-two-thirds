@@ -1,0 +1,11 @@
+# D9: common release stock and true later slots (V241)
+
+The original stage-0 mode-0 row `126c6d45` now has a whole analytic proof of its own score: 9[4<5]+3[5<3]+3[7<9]−5. The exact marked ideal is `(0,0,1,1,3,7,39,103,119,119)`, the reference is `0123546978`, and the original raw bank is `[[6,1],[7,3],[15,1]]`. This is separate from the alternative one-comparison proof for 5ed8.
+
+Fix each actual complete exterior order. Roofs 7, 8 and 9 all wait for 6; only 8 and 9 also wait for 4. When 4 precedes all three roofs, they share a literal opening. Sorting their window lengths a≤b≤c gives a(b+1)(c+2) literal roof words, counting every valid tied order. If 7 instead precedes 4, then 7<4<9 gives a favorable comparison, but the word can still cost two units when 5 is actually late. Those real slots must be charged, not classified as nonnegative.
+
+The proof separates by the actual positions of labels 3 and 5. Native naming forces 5 and 6 initial when 3 is actually late, and in that sector a fixed-head count signs the original bank. With 3 and 5 actually initial, normalize later charges by the number of common roof words at the initial release. The exact product contracts as the common opening moves later; the two-blocker count similarly contracts and bounds the effect of all genuine after-7 slots. The worst allowable envelope still leaves a strict initial reserve. For positive actual 5, first average early 4 slots over the true root placements. The few residual release regimes are then signed by the same common-window and distinct tied-slot bounds, retaining the full original weight on 4<5.
+
+All bounds apply inside the same exterior order. The finite arithmetic consists of fixed head counts and explicit inequalities for release regimes, not a cutoff grid or Bernstein coefficient verification. Independently checked with the exact stage packet and the native prefix rule in [Fathi v22, §§2 and 5.1](https://zenodo.org/records/23933091).
+
+V241: 2,273/3,469 whole analytic exclusions, of which this increment proves the literal bank; 3,466 strict and 1,193 strict not yet whole analytic. Three equality witnesses and the private/three-successor rosters remain separate. The original complete D9 proof remains computer-assisted.
