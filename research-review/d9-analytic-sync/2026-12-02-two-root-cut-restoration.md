@@ -1,0 +1,13 @@
+# D9: restore both roots, count their shared cuts (V242)
+
+The original stage-0, mode-0 row `69640275` now has a whole analytic proof of its literal bank. Its marked masks are `(0,0,1,1,3,7,19,87,119)`, its reference is `012345687`, and its normalized signed score is [4<3]+[6<5]−[8<7]. The proof holds within each genuine complete exterior order. It neither changes this bank nor asks each individual initial head to have nonnegative score.
+
+When 3 and 5 are initial, temporarily remove 1. Its restoration count is the literal position of the earlier of 4 and 5. There are exactly three projected initial head orders; pool their original weighted scores. In one head, 3 can split the common roof window, so the extra legal cut for each roof must be counted separately. This pooled head sector is strictly positive.
+
+When 3 is initial and 5 is actually late, remove both 1 and 2. Their order is incomparable. If the individual legal insertion windows contain P and Q cuts, and their overlap has I cuts, there are exactly **PQ+I** joint placements: every independent choice is legal, and a shared literal cut admits both orders. In the actual branch, 4 and 6 can make extra legal cuts of 2 without creating new cuts for 1. Also, when 7 is before 5 it truncates 2's window; counting only its legal earlier cuts retains genuine favorable stock. Keep these contributions before comparing the roof sums.
+
+After this restoration, the original score reduces to a few exact opening moments. The two roof window lengths can be put in the adverse order for a lower bound. The signed expression is affine in their difference; the diagonal reduces by concavity, and the reverse boundary by quadratic bounds or tangents to a convex function. The useful division is whether 4 can actually fit after 5, not a catalogue of every deadline vector. Fixed small head counts set constants; no cutoff sign scan or Bernstein coefficients are used in the proof.
+
+When 3 is actually late, the native least-prefix constraint in [Fathi v22, §5.1](https://zenodo.org/records/23933091) forces 4 to be initial, so the normalized score is nonnegative word by word. The initial-3/initial-5 sector is always nonempty and strictly positive, giving strict positivity on every full exterior. The original-key binding, restored insertion counts and analytic signs were independently checked.
+
+V242: **2,274/3,469** whole analytic exclusions, **3,466** strict, **1,192** strict not yet whole analytic, with three equality witnesses separate. This is an increment in the two-successor roster only. The complete original D9 proof is still computer-assisted.
