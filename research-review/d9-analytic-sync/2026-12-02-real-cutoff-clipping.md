@@ -1,0 +1,5 @@
+# D9 analytic review: real cutoff clipping before role transport (V227)
+
+- Two-successor: 2,242 of 3,469 whole pure, with 3,466 strict. The two exact new approvals use different original roof predicates. For the second approval, the complementary real order is proved separately. Restricting to the retained literal direction is equivalent to adding one hard relation and clipping the single affected cutoff in the same exterior. Both scored directions must then be carried along with the real role permutation. The target's canonical-prefix implications are proved separately, since the transformed full naming need not be canonical.
+- The final analytic inequalities for the previously counted e8be case are now direct polynomial bounds on full continuous intervals, with no coefficient-array sign proof needed.
+- Three-successor: 174 of 174 whole pure without the upper-width premise. Two-point private chain: 465 of 1,731 whole pure. Separate denominators; the whole D9 proof project is still open.
