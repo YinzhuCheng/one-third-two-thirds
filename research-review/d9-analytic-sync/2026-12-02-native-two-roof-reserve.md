@@ -1,0 +1,7 @@
+# D9: paying for double-roof completions without spending a single-roof reserve twice
+
+V269 independently verifies two more whole analytic exclusions using the same fixed alternate bank [4 before 2] : [3 before 4] : [5 before 3] with weights 2:2:1. Both native Q19 references oppose all three comparisons. This does not prove the sign of either original certificate bank. Totals: 2,674 of 3,469 whole analytic, 3,466 strict, 792 strict but not whole. The other branch counts do not change.
+
+For positive pivot deadline the genuine first exterior letter is incomparable to that pivot. The original canonical numbering forces it to require one of the two marked gates. This makes at least one corresponding deadline zero. That implication is structural; it must not be inferred just from an arbitrary cutoff profile.
+
+In the second chamber, fix each actual later roof rank, retaining the two literal orders when both roofs choose the same rank. Sum over the exact initial heads and later leaf slots. One single-roof placement has at most five positions for restoring the other roof plus its additional literal tied order. Give each actual double-roof descendant at most one sixth of the signed surplus of that single-roof placement. The one-sixth allocation is validated by this true fanout bound, not by an independence assumption. The remaining early two-roof group covers the few negative rank types, with no pooling across exterior orders. The method uses a piecewise affine/quadratic envelope and local head permutation constants, not cutoff-by-cutoff sign verification.
