@@ -1,0 +1,10 @@
+# D9: why a missing release dependency changes the comparison bank
+
+V268 adds two whole analytic reference exclusions, both using a fixed alternate bank. The two-successor branch now has 2,672 of 3,469 whole analytic exclusions (3,466 strict; 794 strict but not whole analytic). The three-successor and private-chain branches remain 174 of 174 and 497 of 1,731 respectively.
+
+* In 1998071a, the proven 4bf comparison score opposes another native reference of the same marked ideal. Truth of the weighted comparison score is independent of which roof order the reference suggests; the actual sum always retains both legal orders.
+* In 7d2ad2d0, a three-roof score transfers after relabelling the entire actual incidence, not merely the marked roof order. Its continuous-prefix proof counts original completions after partitioning by the genuine position of the unscored label 4, preserves same-gap orders, and treats the residual positive root rank separately. No equal external deadlines are assumed.
+
+## A sharp distinction for the classification
+
+When one marked tail lacks a common gate, no nonzero nonnegative weights on the previous three directions (3 before 2, 4 before 3, and 5 before 4) suffice uniformly for the resulting true exterior fibres. With marked ancestor masks (0,0,1,1,3,7,7,55,55), take two real exterior chains with marked ancestor masks (15,95,95,95,95,95) and (79,95,95,95,95). Both have width four and maximum incomparable degrees 9 and 8. In each case the exterior is above marks 0 and 3. Independent exact merge counts give signed comparison vectors (1660, −1844, −770) and (−1340,1204,370). Taking three times the first plus four times the second yields (−380,−716,−830), excluding every such choice of weights. The linear combination is a separation certificate, not a claim that a mixture is a poset. These examples do not refute any individual D9 certificate or the balance conjecture; they require another comparison or a more discriminating classification of release prerequisites.
