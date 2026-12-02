@@ -1,0 +1,7 @@
+# D9: combine negative root/roof slots in one private-chain exterior
+
+V275 adds two whole analytic *original-weight* proofs in the private-chain continuation tree, native rows 105 and 107. They have the same marked ideal and unit weights on [3 before 2] and [5 before 6]. Private analytic coverage is now 499 of 1,731 (160 terminal and 339 nonterminal); the two-successor and three-successor rosters are unchanged.
+
+For one true exterior order, remove the two scored/restored marks. Their shared literal slot appears in two orders, not one. The exact weighted count shows that only a single winning early slot and fully shared before-roof window can owe. In that regime, the two early retained marks must be literal neighbours, and the actual rank of the later roof cannot exceed the restored root's deadline.
+
+Now also hold out two other marked labels and group by the original exterior and the exact word that remains. Restore the held labels in their actual legal positions, including their dependence and literal ties. The only case needing compensation across those positions has initial reserve at least 36 and at most five affected later positions of deficit at most 6 each. This is one use of the reserve in the same true group, not a new weighting of the reduced word. Other groups sign by direct inequalities or disjoint two-position moves. Both exact source references use the original specified unit bank; no cutoff sign table carries the proof.
