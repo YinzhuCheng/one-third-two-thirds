@@ -1,0 +1,5 @@
+# D9: a single-marker projection transfers the original private-chain proof
+
+V276 adds two whole analytic native original-weight rows, 283 and 307. They keep their exact unit bank [3 before 2]+[5 before 7]. The private-chain total is 501 of 1,731, with 160 terminal and 341 nonterminal. Two-successor (2,675 of 3,469) and three-successor (174 of 174) totals are unchanged.
+
+The native marked tuples differ at label 6, but neither target's other marked points require that label, and in both it is above mark 0. Omit it from the marked ideal and put its actual literal position into the exterior word. The resulting seven-mark ideal is exactly the one in V275, with label 7 taking the role of the last roof. All exterior elements still lie above mark 0, every completion is now in a unique true smaller-ideal fibre, and no score event or multiplicity changes. Apply V275 within each genuine expanded exterior order and sum the original counts. Native raw banks and reference words bind exactly, and the two other adjacent rows already covered are not recounted. No sign table is used in the proof.
