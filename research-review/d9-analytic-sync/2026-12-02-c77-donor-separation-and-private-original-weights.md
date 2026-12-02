@@ -1,0 +1,23 @@
+# Continuing D9: separate physical donors and original private-chain scores
+
+Main source ledger V299: 3,261/3,469 whole analytic exclusions; 3,466 strict, of which 205 are not wholly analytic. Three native equality records remain outside strict. Private-chain V300: 523/1,731 whole original-score proofs; 160 terminal and 363 nonterminal. Three-successor remains 174/174. These are separate source-ledger denominators, not counts of distinct posets.
+
+## Three different ways to keep the real C77 release points
+
+For the projected C77 ideal, start with masks (0,0,1,1,7,7). The first true exterior letter is assessed with every omitted marked point in its actual place. A gate of mask g says that the actual first exterior's marked predecessors include g. The proof counts real completions, not a uniform redraw inside the smaller induced poset.
+
+* Parallel unequal arms: retain (23,39) as two real marks. With gates 9/39, the bank on (2<1,3<2,4<3,5<4,6<5) is 205:92:42:26:4. This signs 13 source records, including nine earlier; net four new. Along each saturated projected release flag, the signed counting polynomial has continuous lower bound 33 if gate 9 starts the flag and 6 if gate 39 starts. The latter domain imposes both the earlier prefix cap of 3 and total cap of 6; it is covered by the sum of two step-simplexes rather than one total-cap simplex.
+* One retained mark 23: use gates 9/55/87, retaining its actual placement. For the respective prefixes 0123456, 0123465 and 0123546, use weights 386:225:114:33:8 on (2<1,3<2,4<3,5<4,6<5); weights 5:3:2:1 on (2<1,3<2,4<3,5<6); and weights 4:1:1 on (2<1,3<2,4<5). These cover 33, 5 and 1 distinct records, respectively. Only the last six are new in V299.
+* Two retained marks of the same mask 23: keep actual distinct labels 6 and 7. Use gates 9/55/87/151 and weights 187:113:60:17:3:2 on (2<1,3<2,4<3,5<4,6<5,7<6); if the last two labels reverse in the original reference, relabel both the bank and the two single-twin gates. The continuous minimum is 59 across 82 flags; 38 distinct new native records. Giving the second 23 a fixed exterior position instead has a genuine physical obstruction to uniform reweighting of the seven-mark backward events. This is an obstruction to the proof method, not to D9.
+
+The 39 + 38 cover the specific 77-row C77 subfamily in which mask 23 is the sole extra omitted release mask relative to the earlier gate. All 48 new main results are strict alternate scores, not original-score proofs. The continuous bounds follow from the signed word occupancy polynomial on the cumulative predecessor-ideal flag: the exact block factor for k exterior slots and j inserted marked letters is the rising binomial coefficient, with both same-slot orders retained when legal.
+
+## Native-score refinement without double-counting
+
+The existing 36b1 record now also has an original-score proof. Keep seven marked points with masks (0,0,1,1,7,23,23). Both remaining native marked points depend on 5 and join the genuine exterior. The original bank 3[3<4]+3[5<3]+[6<5] has continuous signed minimum 69/2 over the six release flags with initial mask 9 or 55, as independently checked by direct rational polynomial expansion and a separate ideal DP. The prior reflected proof is not another row. The ten earlier C55 records also admit a direct initial-gap proof instead of flag coefficients: at most six late positions can cause deficits, and two distinct configurations of the twin marks before the first exterior letter compensate within the same exterior order.
+
+## Private-chain original scores (+3)
+
+Ordinals 709, 715 and 725 retain labels (a,b,x,y,c,T,S,U) with masks (0,0,1,1,2,7,15,u), u=39,47,111. Their original literal score is 3([y<x]+[T<S])−2. In the original canonical numbering, a first outside label that requires neither c, T, nor S could replace U with a strictly smaller predecessor mask, so one of the three is initial.
+
+If T is initial, refine the actual exterior by U's positions and use two disjoint legal swaps to pay each negative completion. If S is initial, keep U and sum across its true ranks: with C=h_c≤3 and j the actual positive gap of U, the common lower increment is 87+15C−(14+4C)min(6,j). These increments decrease in j, so all prefixes up to eight are nonnegative by the endpoints 0 and 234−12C; the initial stock is strictly positive. If c is initial, use the exact five remaining cutoff-order simplex: its uniform signed minima for the three shapes are 252, 234 and 106, independently obtained with interval-lattice dynamic programming. Each partition or refinement uses the same original outer order and original weights. Fixing a single position of U can give a wrong sign; its admissible placement multiplicities are essential.
