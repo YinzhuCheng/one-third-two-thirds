@@ -8,7 +8,7 @@ Keep a single true exterior order. In the common gate family 8e0caa21, 06a96e1f,
 `3([2<1]+[4<3]+[y<x]+[z<y])-4`,
 with x,y,z named in the reference terminal order. Gate 7 is above gates 4,5,6, with 4<6 and the terminals above 7.
 
-The endpoint exchange exposes exactly the unmatched terminal words. It preserves the number of initial terminals, so the extra true insertion cuts for mark 3 stay in the initial reserve. Beyond the initial rank, there are five genuine partially initial gate cohorts and one all-positive cohort. Positive cohorts must be counted when their existence is forced; the all-positive root loss is bounded by a clipped convex quadratic. The possible gate ranks form a prefix, not a freely chosen subset. Applying four endpoint-length envelopes and keeping the compulsory early contributions leaves a strict lower bound even in the narrowest envelope (473/280 times the initial terminal mass). No original cutoff-vector sign scan is a premise.
+The endpoint exchange exposes exactly the unmatched terminal words. It preserves the number of initial terminals, so the extra true insertion cuts for mark 3 stay in the initial reserve. Beyond the initial rank, there are five genuine gate cohorts with at least one initial gate and one all-positive cohort. Positive cohorts must be counted when their existence is forced; the all-positive root loss is bounded by a clipped convex quadratic. The possible gate ranks form a prefix, not a freely chosen subset. Applying four endpoint-length envelopes and keeping the compulsory early contributions leaves a strict lower bound even in the narrowest envelope (473/280 times the initial terminal mass). No original cutoff-vector sign scan is a premise.
 
 ## A different kind of reserve at e444cee2
 
