@@ -1,0 +1,11 @@
+# D9: count the true inverse prefixes of a separator
+
+This is an independently checked local lemma, not a new whole certificate. Fix an actual exterior order of a marked ideal Q and keep every legal literal completion with its original multiplicity. For each marked v, let h_v be its last allowable exterior gap. For incomparable marked x,y, assume D_Q(y) is contained in D_Q(x), U_Q(y) is contained in U_Q(x), and h_y <= h_x. Write W = U_Q(x) minus U_Q(y); W can have any internal order.
+
+Partition completions into A (y before x), B (x before y before every member of W), and C (x before y, with some W before y). Swapping x and y embeds B into A. Its image consists exactly of A words in which every extra predecessor of x precedes y and the original x gap is at most h_y. Let R be the size of the complement.
+
+Rotate the prefix of W preceding y in each C word: place y in the first W slot and shift the crossed W letters one such slot later, the final letter occupying y's former slot. This keeps the exterior order and the internal W order. Each moved W letter remains before every non-W successor, all of which are successors of y by transitivity. Its new gap is at most h_y <= h_x <= h_w. The resulting word lies in B.
+
+For a word in B the inverse is determined by the length of the W prefix to rotate back. The inverse is legal exactly if the final slot is within y's horizon, no successor of y intervenes, and each shifted W letter still follows its own non-W predecessors. The tests are nested with prefix length. If q counts the passing positive prefixes, then |C| = sum of q over B. Hence the signed mass of y before x at threshold 1/3 is exactly 2R + sum over B of (1 - q).
+
+In particular, a single reversible prefix suffices pointwise, while multiple prefixes can be offset only by actual reserve in the same exterior. Neither the count of marked successors nor their internal dependence alone ensures the threshold: take an isolated y disjoint from a three-element chain x < w1 < w2. The four literal insertion slots for y are equally weighted and only one is before x. A verified global deployment still needs all true exteriors or an explicit compensation for the missing guards; no D9 count is changed here.
