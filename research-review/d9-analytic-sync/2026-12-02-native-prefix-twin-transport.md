@@ -1,0 +1,9 @@
+# D9: transport analytic proofs by marked twins
+
+The two-successor reference ledger now has 2,657 of 3,469 whole analytic exclusions. This adds 11 proofs of the exact original weighted inequality and seven fixed alternate reference exclusions. The ledger is branch-specific; it is not an assertion of an all-analytic D9 proof.
+
+Fourteen additions share a marked twin transport. In a target poset retain the actual exterior order and the identity of all physical elements. Give the marked target elements the donor names by a permutation preserving both marked lower and upper sets and fixing the initial roles. Then every legal literal completion corresponds without any reweighting, and each deadline travels with its element, rather than staying fixed numerically at a label.
+
+The donor marking has the identical numeric predecessor-mask prefix. It can be concatenated with the physical exterior eligible suffix; that suffix may have different masks after renaming. A strictly smaller competing prefix would contradict the target's native minimality regardless of the suffix. The audited donor proofs use only this minimum-prefix property, not an equality of canonical suffixes. After replaying the original identities, comparison directions and weights, 11 banks match the target original exactly; the other three banks are alternate exclusions. An additional historical candidate was held back because its donor still depended on bounded sign verification.
+
+Four more exclusions use fixed root compensation for a private successor, with weights (5,3) or (8,11) on the two reversed pivot and root comparisons. When the pivot can be late, the genuine first-exterior mask forces enough heads initially to pay the negative pivot cuts without moving any exterior weight. The common-tail-fork zero-pivot bound is a concave partial-sum expression, so checking its two endpoints proves positivity without an exterior sign table.
