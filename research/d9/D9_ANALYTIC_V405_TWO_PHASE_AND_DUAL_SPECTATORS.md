@@ -1,0 +1,9 @@
+# D9 V405: two genuine phases and two dependent marks
+
+The seven-tail original-weight ledger advances by four independently reviewed original records, from 22,841 to **22,845 / 84,147**, SHA-256 `284bcf446c5626159fd7d0d61cd049df4f1ce6717751a4a7eba8b8b1a35a4772`. These are archive records, not distinct D9 posets. The main two-successor index and other separate branches are unchanged. Full D9 is not claimed as a pure analytic proof.
+
+**Nonordinal two-phase argument.** Under the specified actual windows (E first stops at u, C slots before u, and F's pre-u slots lie inside E's), the original score is positive on each nonempty packet with at least three early slots and exactly two late slots. The post-u F count need not be pinned; zero pre-u slots do not create a spurious pre-u phase. In an actual width-five r=3 fixture, both phases occur and contribute +1096 and +245 using their real counts. This is a scoped extension of the previous r≥4 case, not a claim from the missing edges alone. It adds no seven-tail credit.
+
+**Original binding.** The two dependent head marks can lie respectively on either side of, and always after, the live probe. Reinsert using the actual number of available gaps and the original hit count for each relative position, not independent averages. If a literal direction is impossible, preserve its original charge. Two further genuine-head records with actual zeros are counted only as nonnegative exclusions.
+
+**Transfer boundary.** The exact restore multiplicity for a common unscored mark can change a root probability from 1/5 to 22/91 in a fixed actual exterior. Summation by parts expresses the signed effect using genuine prefix sums; this identity does not itself prove that those prefix sums have sufficient reserve. No sign or coverage increase is claimed for that open transfer.
