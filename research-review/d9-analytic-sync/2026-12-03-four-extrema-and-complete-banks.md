@@ -1,0 +1,13 @@
+# D9 V322 — Four prescribed extrema, and complete long-stem banks
+
+## Four prescribed extrema
+In a finite poset with maximum incomparable degree at most nine, among any four specified minimal elements there is a 1/3–2/3 balanced pair. No width hypothesis is needed. The dual holds for any specified four maximal elements. This is a new analytic replacement of the sign step in the known v22 Proposition 3.2, not a new claim of the original optimal bound 141/140. Fix the actual exterior order. Before the last proper requirement mask, all outside letters are incomparable to a missing mark, so there are at most six such letters. The 150 possible occupied-structure flags yield signed polynomials on full continuous simplices. Exact positive coefficient bounds handle 149 flags (including the empty flag); on (1,3,7), use monotonicity in the third coordinate and complete a square. All use the original three adjacent reversals with unit weights. Exact arithmetic verifies finite structure/coefficients; this is not a new whole-D9 proof.
+
+## Long stem, original weights
+- Six tails (m8): 1,892/4,368. Tier one is now 187/187. Its last 25 retain the whole nine-label ideal and the true first-exterior guard; the 23,670 occupied regions were independently bound and checked. g90/g92 add 43 disjoint tier-zero originals by middle-gap counting and legal rearrangements.
+- Seven tails (m9): 22,508/84,147. Two distinct literal 7:2:2:1 banks are now complete, 1,595/1,595 and 1,353/1,353. The final reverse comparison is respectively t2<t1 and t3<t2. These are separate denominators. Some certified signs are zero, enough to exclude the strict reference direction.
+- m6/m7 remain 33/33 and 316/316.
+
+A genuine width-five, degree-nine control has an original signed score of −36 for one fixed internal order and +156 for another, coming from 520 and 650 actual completions. Keep the true exterior, pool the legal interior orders with these literal multiplicities, and the raw score is +120. Freezing too much order can destroy the inequality. The joint-head moment lemma explains why geometry can be reused: exact counts and first rank moments give the literal hit vector, and different original weights take different dot products. The counting lemma alone is not a nonnegativity theorem.
+
+All ledger units are signed reference occurrences, not distinct whole posets. For independent source binding run `python replay/bind.py ORIGINAL_V22.zip V321_LEDGER_DIRECTORY ledger`; `python replay/four_extrema_audit.py` verifies the occupied-structure arithmetic. Original source archive not redistributed; earlier checkpoints remain dependencies.
