@@ -1,0 +1,9 @@
+# D9 V321 — Two-successor coverage and long-stem proofs
+
+The original minority-singleton two-successor branch now has verified coverage of genuine pivot-exhaustion transitions. The independent finite route has 1,313 marked ideals, 3,049 unconditional and 420 terminal stops, and 8 switches. Every stop binds to the prior V307 analytic exclusions; all terminal guards are justified by actual exhaustion. Three alternate boundary banks use nonnegativity, which contradicts a strictly reversed majority without upgrading equality to strict positivity. This is a finite routing proof plus analytic sign replacements, not a hand-only proof, not an independent proof of all D9, and not a fresh audit of all historical inequality artifacts. V307 alone is a final delta; dependencies remain.
+
+The b-incomparable exterior is contained in the label-4 incomparable exterior because b<4. After true v exhaustion, any added b-incomparable point immediately gives one of 36 unconditional stopping cases. A surviving route can therefore switch straight from b to 4, preserving the same marked ideal and reference word.
+
+Separate long-stem banks: m6 **33/33**, m7 **316/316**, m8 **1,824/4,368** (+64 g78 original weights, +26 tier one now **162/187**), m9 **20,500/84,147** (+163 literal 7:2:2:1 references; the bank is **940/1,595**). The current m8 proof uses two distinct facts: an omitted old mark can be unable to appear before its own prerequisite and yet already use one unit of the original incomparable-degree budget. The m9 proof keeps the actual longitudinal insertion-slot count and original prefix multiplicity. Counts are native reference occurrences, not distinct posets.
+
+Replay inputs: original v22 packet, V307 final proof delta ZIP and prior strict index (pinned digests in route join), plus the V320 long-stem ledger. Neither the original source package nor personal project history is redistributed.
