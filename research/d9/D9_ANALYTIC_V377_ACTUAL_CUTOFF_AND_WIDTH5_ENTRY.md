@@ -1,0 +1,18 @@
+# D9 V377: actual cutoff weights and a finite-free width-five entry
+
+## Native long-stem update
+
+Two exact original references in shape 209 (bank 2, offsets 726 and 750) and three in shape 555 (bank 3, offsets 0, 50, 51) have now been proved analytically with their original comparison weights. They are distinct from all V376 entries. The seven-tail ledger is **22,696 of 84,147 original occurrences**, up from 22,691; neither the two-successor ledger nor the whole-D9 status changes.
+
+- In shape 209, the first roof does not wait for D, while the second roof still waits for D and for the first roof. Removing the genuinely free C leaves three possible orders rather than two. Of those three, two give the event F<D; their common C-insertion multiplicities preserve that ratio. For the other original reference, summing C's genuine positions gives 11/15 for F<C in the full relevant prefix. The original 41:16:4:1:2 scores have full means 64/7 and 54/7. The actual D<Q relation must remain; D cannot be treated as free.
+- In shape 555, Q genuinely waits for A. After deleting only A, a fixed true rooted word with Q at rank r has exactly r positions for A, not a constant seven. Thus the original average for the unit hit X is sum(r·X)/sum(r); the original root insertion multiplicity remains unchanged. There are 110 restored full words, not the 140 obtained from the false free-A model. The resulting original 6:2:1 signed means are 189/11, 102/11 and 102/11. The same rank-weighted argument handles actual proper prefixes.
+
+The source binding replay checks the original raw banks and exact offsets, actual marked ideals, and deduplication against V376. It is a control for the analytic arguments, not a new general D9 enumeration. Ledger SHA-256: `eb7ebdb658c82c60c8b5d47dc5703956af26e7d52f193e6e4756f00c34634a6f`.
+
+## Width-five scoped analytic replacement
+
+In the genuine width-five, degree-nine, three-lower same-root, z-middle case with exactly one ordinary D2 mark and actual upper ordinal singleton/pair layers, the five strict placements of E previously had independent paper proofs but the full-mark entrance z<W<C retained 132 weak-rank sign checks. That entrance now has a paper replacement as well.
+
+For the entrance, applying the original two-preimage exchange lemma to W,C forces at least two genuine upper successors of W not waiting for C. Ordinal singleton/pair ideal geometry then makes the omissions of W nested inside those of C and implies that W omits at most one genuine upper point. Hence z does too. In a word y<B<z there is at most one genuine exceptional B successor between B and z. When none lies between them, exchange B,z. If the exception t is between them, the old word contains B<t<z<W, but t is not a prerequisite of W. Rearrange the four occupied positions (B,t,z,W) to (z,W,B,t). The exceptional upper successor can safely be delayed because every true successor of t also waits for W; all original successors of z remain valid since z only moves earlier. The direct and exceptional images have B,W in opposite orders, so together they are injective. This gives P(z<B) ≥ P(y<B)/2 under the strict reference and closes the entrance. No finite sign list is now needed for this scoped replacement together with the five E placements.
+
+Connected P3 upper configurations are outside this full replacement. The separately audited C<E<W argument extends to a connected P3 without assuming a short W window, and the separate three-full slice without a short W is handled by two actual omission structures. Other P3 orders need separate work. This is not a pure proof of D9 or of all width-five cases.
