@@ -1,0 +1,67 @@
+# D9 width seven: the enlarged real common window (W488)
+
+These are analytic replacements in the original fixed-side-order width-seven reduction. We retain the original six fixed unit comparisons and the true relative weights of every original labelled linear extension. This is not a proof of all D9.
+
+## Main results
+
+1. With one true neutral mark and six genuinely double-active marks, the common real window yields a backward sum of at least `41/15>2`, even with arbitrary multiplicities of D11, D12, and D21. Swapping the first true left/right gaps preserves the original density and cancels the correction on the neutral edges.
+2. With one true neutral, one pure axial mark of any legal positive grade, and five genuinely double-active marks of arbitrary multiplicities, the sum is at least `191/90>2`. The actual axial width is not symmetric; its exact conditional positive mixture controls the lost symmetry. Both the case of zero D11 and several wider marks are included.
+3. With no neutral mark, the two-singleton error bound cannot be copied unchanged to three repeated types. A real eight-extension crossed block saturates centered error 2, not 1.5. The audited replacements explicitly carry these real words in the original weighted average; three audited literal multiplicity pairs retain a strict lower bound.
+
+## Coverage crosswalk
+
+Previous [W483 published union](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3208811f51e5acb10b039d49d5fb82513d411aeb/research/d9/D9_WIDTH_SEVEN_ONE_NEUTRAL_TWO_GAPS_W483.md): 8,279. Current **8,683 / 24,313 original canonical blocks**, split **4,639 separated / 4,044 nonseparated**. This is a net gain of **404** (326 separated and 78 nonseparated). It is not a count of posets or a full-D9 completion percentage.
+
+| Independently reviewed scope in deduplication order | Net additions |
+|---|---:|
+| One neutral, three D11, three axial on one side and exact dual | 10 |
+| One neutral, four D11, two axial on one side and exact dual | 4 |
+| One neutral and six mixed, arbitrary permitted multiplicity | 10 |
+| One neutral, D21 and axes 2+3, plus D12 exact dual 3+2 | 108 |
+| No neutral, two singleton axial types; four fixed multiplicities in the original (03,12,21,30) support | 56 |
+| One neutral, four D11, one saturated D, one pure axis | 12 |
+| No neutral, only one singleton axial type; exact multiplicity (1,2,2,2) and dual | 28 |
+| One neutral, D21 and axes 1+4, plus D12 exact dual 4+1 | 80 |
+| One neutral, one pure axis and five arbitrary mixed, after removing earlier subfamilies (126 total, 30 old) | 96 |
+
+Unchanged original source `models_w7.tsv` SHA-256: `83c029b458cfe4c6d642c1b2389ef5fda4e654a7c5f51feef1686a9cfb89f996`. Original numeric IDs sorted as decimal LF lines: union SHA-256 `9394baac51836806217aa47bb04359d7ad44d1a94eb6d04a98bc5b768838c685`, and marginal-from-W483 SHA-256 `2c9362bf8761315d84b2bb7b91b0a5374d8d99e80d8601fadc51efaaca94ae7b`. These finite joins report scope only; they do not decide the sign of the analytic common-window inequality.
+
+## One pure axial mark: original proof for all five mixed labels
+
+In an original true fixed-side-order width-seven block let exactly one marked interval be truly neutral, exactly one purely axial of any legal positive grade, and all five others truly active on both sides. The mixed types permitted by original degree nine are D11, D21, D12 in arbitrary multiplicity; neither an ordinary D11 nor either exceptional polarity need occur. All six old unit comparisons stay fixed. The original backward sum is at least 191/90>2. This gives a broad common-core alternative to separate multiplicity calculations (which may give better bounds).
+
+By exact whole-order/reference duality, suppose the axial mark U is upper. True neutral O forces separation. Put Z for its genuine central length, j,k for the first left/right gaps, S=Z+j+k, x,y for the second left/right gaps. Marked intervals of types D, P=D21 and Q=D12 are actual S, S+x with left addition, and S+y with right addition. U has true right excess K of one to three component gaps, starting at the true upper center endpoint. The genuine simplex density is Z S^m(S+x)^a(S+y)^b(Z+K), m+a+b=5, against unit Dirichlet spacings. Conditional on actual dates all marked intervals give independent uniforms, but the following averages always use that original common exterior measure.
+
+Put A=x/(S+x), B=y/(S+y), p0=(j−k)/S, and u=K/(Z+K). Use modified potentials p(D)=p0, p(P)=p0+A, p(Q)=p0−B, p(U)=−u, p(O)=0. For each distinct ordered pair of mixed types the doubled forward centered comparison is its potential difference except P→Q has extra −AB and Q→P has extra +AB. Indeed both marked points in the true common S compare equally; any one or two extra-band occurrences favor P before Q. For P→D and D→Q only the one corresponding extra band contributes. Equal types compare half conditionally, regardless of their ambient non-twin labels. The potential difference is the ordinary centered three-band one except for P and Q; their true potentials measured using O are p(P)−A p0 and p(Q)−B p0.
+
+**True moments.** E u≤3/5 and E q_i²≤2/5 for any mark, where q_i is its actual fraction outside the smaller O interval. These follow by the original neutral-tilted Beta(d_i,2) argument: the true mark outside span price has at most three elementary gaps; group it with Z, condition group total, internals of the outside span and other actual spacings. All the true original marked widths are nonincreasing in that ratio, no decorrelation. 
+- Group S+x and condition its true total and other gaps and proportions inside S. After absorbing Z, the fractional x has base Beta(1,4). All five real mixed widths and the upper axial width are nonincreasing as x grows under that conditioning; none of U's right excess contains x. Thus E A≤1/5 and E A²≤1/15. 
+- Group S+y likewise. All five mixed widths are still nonincreasing. Under the same conditioning the pure upper width is exactly α S+β y+C with α,β,C≥0 fixed: K either contains y or does not; all gaps of K other than k and y are fixed. Expand only this true pure factor as a positive mixture, using the genuine conditional component integrals for its normalizing weights. The bare three components have Beta(1,5), Beta(2,4) or Beta(1,4), respectively, stochastically no larger than Beta(2,4). In each, the remaining true mixed weights are nonincreasing. Consequently E B≤1/3, E B²≤1/7. If an exceptional type does not occur its potential term can be omitted. By Cauchy, E AB≤1/sqrt(105)<1/10, with no independence.
+- At fixed t=j+k,Z,x,y and other gaps, the real split j,k is bare uniform because every mixed width depends only on S and its corresponding exceptional gap. The true upper width is C'+k with C'≥0 fixed. Exact first moments give conditional E p0 in [−t/(3S),0]; this remains the sign with A and B fixed inside the conditioning. Moreover t/S is truly dominated by Beta(2,2): fix S,j/t and other spacings after accounting for Z, other mixed widths now constant and the axial width is nonincreasing in t/S. Hence E p0∈[−1/6,0], and 0≤−E[p0 A],−E[p0 B]≤1/9.
+
+**Fixed true reference.** The standard three-band residual measured from the actual O potential is identically zero on O edges, and its absolute value is at most q_i q_j on any actual comparison. By the true second moments, an edge incident to U costs at most 2/5 beyond the ordinary band potential difference. Replacing P/Q potentials adds at most 1/9 on the one edge entering U, and does not increase the residual for the one edge leaving U: the respective changes are −p0 A or −p0 B and +p0 A or +p0 B. Edges involving the unique O can add at most 1/9, since only entry from P/Q has positive averaged correction. Internal mixed residuals have at most two positive Q→P incidences on any fixed seven-label reference (each consumes a disjoint Q and P out of five mixed labels). Thus sum of these residual averages is ≤1/5, after discarding negative terms.
+
+If U is the last label, its telescope costs ≤3/5+1/5=4/5 (greatest non-U potential ≤1/5), and there is no outgoing U edge. Total doubled forward ≤4/5+2/5+2/9+1/5=73/45. Otherwise the endpoint telescope costs ≤8/15: among non-U means the mixed extremes differ by at most E A+E B≤8/15, and adding 0 enlarges the possible range at worst to 1/6+1/3=1/2. If U is first, its nonpositive potential cannot exceed the available non-U mean of O, namely 0. Now both pure incidences are allowed. Total doubled forward ≤8/15+4/5+2/9+1/5=79/45. Consequently the six unchanged backward probabilities sum at least 3−79/90=191/90, uniformly over the original fixed reference and every true exterior mixture. No sign table, source case scan, choice of reference depending on exterior, or switch to an auxiliary probability law.
+
+
+## No pure axial mark: original symmetric strengthening
+
+Same exact one true neutral, six all-mixed D11/D21/D12 genuine V341 scope as d9-w484-width7-one-neutral-all-six-mixed-common-core-paper.md; no other type, no new count. Sharpened bound every original fixed six-edge backward sum ≥41/15. This argument adds no finite check.
+
+The true separated spacing law is unit Dirichlet and the actual weight is Z S^m(S+x)^n(S+y)^p, S=Z+j+k. It is invariant under the physical exchange of the lengths j and k (the first left/right gaps), not a relabeling of any original marked label or changing the exterior ordering. Positive spacings keep the same genuine tape; x,y,Z and S do not change. Thus p_D=(j−k)/S is odd, while every p_i∈{a,0,−b}, a=x/(S+x),b=y/(S+y), is invariant. Therefore E[(1−|p_i|)p_D]=0 **exactly**. The previous conditional identity for actual O incident edges now gives averaged neutral comparison potential p_i, without borrowing any uncounted volume or pretending the O interval equals S on individual coordinates. This can equivalently be seen by conditioning on j+k and all other original spacings: the true j/k split is exactly symmetric.
+
+Use the original beta bounds Ea,Eb≤1/5 and Eab≤1/15 already signed. All average edge potentials telescope, setting p(O)=0. Positive residual can occur only on actual D12→D21 reverse edges, each costing the same Eab; every actual D21→D12 is nonpositive. If first D21 and last D12, endpoint difference ≤2/5 and at most two reverse edges occur. Indeed each reverse needs a distinct D12 source not last and a distinct D21 target not first; the two type multiplicities sum to at most six. Thus doubled forward ≤2/5+2/15=8/15. Otherwise the potential telescope ≤1/5 (same-type endpoints cancel) and at most three reverse edges, yielding ≤1/5+3/15=2/5. The backward sum is therefore ≥3−4/15=41/15, with the original fixed literal reference and true volume.
+
+Physical check no D11: original masks (0,1,3,1,1,1,3,3,3,7,519,1599,4095) on (L1,L2,L3,A1,A2,A3,B1,B2,B3,O,U1,U2,U3), A=D21 and B=D12, true width7 Δ9. Genuine N125964. Fixed reference (A1,O,B1,A2,B2,A3,B3) has actual backward hits (54624,54624,78404,47560,78404,47560). It realizes the two actual favorable reverse edges while first A and last B. Neutral-relative doubled numerators for A and B are +16716,−16716; the A→B residual numerator is −2588. These are physical corroborations of the signed identities, not sharpness of the bound or source-row counts.
+
+
+## Genuine deep cross-check for the one-singleton regime
+
+Reviewed d9-w460-width7-real-03-12-21-30-single-axis-singleton-paper.md. Exact neutral-free histogram in (03,12,21,30) order (1,2,2,2), and true dual (2,2,2,1). Disjoint from singleton-axes four histograms. No native key count.
+
+Independent genuine minimal bridge fixture on (T1,T2,K1,K2,N1,N2,J,L1,L2,L3,U1,U2,U3): closed masks (0,0,128,128,384,384,896,0,128,384,3,1167,3519). Actual width7 Δ9. The true alternating constraint U1<L1<U2<L2<U3<L3 gives exactly eight original words by both a direct disjoint-window argument and independent labelled ideal recurrence. Literal reference (T1,K1,N1,T2,K2,N2,J) has original forward hits (8,8,0,8,8,8), so centered exactly2. Its first triangle T→K→N→T uses no singleton, explaining precisely why the old 3/2 inference fails. Yet 2 is a valid general cap: any nonzero k-cycle has score at most k/2−1 by genuine total-order coherence; remaining 6−k edges each ≤1/2. If there is no nonzero cycle, simple path uses at most three edges; loops and opposite pairs zero.
+
+Independently expanded genuine S and C slope moments with both T, K and N factors. Reproduced S mass257320 and doubled numerators (81340,144340,206600,75964,153712,93080), C mass77144 and (42244,61392,77144,26996,65840,48936). The stated potentials bound exact residual moduli by .034 and .120 respectively; thus centered S≤.639, C≤1.22. Both are original fixed-reference bounds, not empirical tape sign tests.
+
+For actual maximal exterior mass integrate with a=L2,v=U2, preserving the two triangular domains: L1 contributes [v³−(v−min(a,v))³]/3; L3 contributes (1−a)²/2; U1 contributes v³/3 from original T²; U3 contributes [(1−a)³−(max(a,v)−a)³]/3 from original N². Independent rational integration times 13! gives true total400000; the same labelled recurrence gives total400000, S257320, C77144 and alternating8. Actual extra bridges may omit C or other words and cannot omit S. Remaining arbitrary-tape mass ≤65536; true S reserve pays C's worst deficit and full other mass: .361·257320−.22·77144−65536=10384.84>400000/40. Thus original backward≥2+1/40 and the literal true dual similarly. No source count.
+
