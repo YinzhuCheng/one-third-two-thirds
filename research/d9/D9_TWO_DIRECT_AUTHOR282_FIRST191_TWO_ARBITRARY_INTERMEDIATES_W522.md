@@ -1,0 +1,20 @@
+# Node282 full law: first191 then two arbitrary actual intermediates
+
+Author result only for initial191. Original marked ideal Q=(0,0,1,1,7,7,23,23,39,119), true h0=h1=0, original score −7+9[4<3]+12[6<7] with all three real root backbones. Fix actual E: first exact191, next two actual nonfull marked ideals arbitrary, then only 511 up to any first true full1023, from which the entire literal fixed suffix uniquely restores. Split early 9 from each actual late 9 slot if 511 exists; corresponding bodies of length L=6/5 retain both actual first/second/third outsider labels. A true intermediate gate requiring 9 makes late sectors empty. No first447 claim.
+
+Pair every literal bad body 7<6 with its good 6/7 swap. Let r=rank4, p=rank7, c=rank6 before swap, v5=rank5 (unchanged), so c≤5, 1≤c−p≤3, r≤c−(c−p)−1. Actual first-cut j starts at max(p,v5) in bad and max(c,v5) in good. Other true requirements at second/third cuts l,m are common lower thresholds for any extra 8/9 bits; if either actual gate tests 6, impose its lower cut c on good as well, since first good cut already ≥c. These are exact constraints, not uniformly reweighted old words. Restoring all three real backbones 012,021,102 gives original B′(j)=6j−29−27r and G′(j)=42j+67−27r as in the signed original-root calculation.
+
+If v5≤c, adding the rank5 floor relative to the first159 paired algebra removes only negative bad-only first cuts j<c (j≤4 indeed ensures B′<0). It may therefore only help that individual paired fiber. If v5>c, both first-cut fibers coincide and all paired terms positive. But one cannot claim every AVAILABLE DONOR STOCK stays at its 159 bound: donor 47658 has rank5=4>c3, and its worst late stock is now 400 rather than 484. Quantitative payment below restores the guarantee.
+
+For exact paired first-cut summations let P_l=Σ_{j=max(p,v5)}^l B′(j)+Σ_{j=max(c,v5)}^l G′(j). For l<c it is nonpositive; for l≥max(c,v5) it is positive from the same full-law shared stock minus bad-only debt (or directly from shared cuts when v5>c). Let v,w denote true other lower bounds on l,m. Total is Σ_{l≥v}(L−max(l,w)+1)P_l. If v≥c only positive slices survive, so retain l=L. Otherwise drop cutoff v numerically to 0, adding only nonpositive early slices. With that substitution the change when increasing w by one is −Σ_{l≤w}P_l. The prefix first decreases and then increases, giving numerical minimum at w=0 or L. Thus all paired scores are bounded below by min(P_L,ΣP_l,Σ(L−l+1)P_l), even when one/both actual intermediates test 6 and their genuine filters are stronger. We do not need those numerical endpoints to be simultaneously realized.
+
+For c≤4 every pair is positive (v5≤c only removes negative terms from the positive first159 envelope, and v5>c is common positive). For c5 the six true bad bodies in L5 and their early L6 versions with 9 appended are:
+* 58476: bounds −142/−4;
+* 54876: −7/+329;
+* 45876: +128/+464;
+* 54786: −397/−276;
+* 45786: −100/+372;
+* 47586: −100/+372.
+They are uniquely specified by (c,D,r) and 5<8. These values follow by the displayed three polynomial moments with exact rank5, not any old-raw substitution. In L5 total possible debt is 746. Use distinct same-E/same-late-slot donor pairs 47658 and 47568: their three moment triples (P_L,unweighted,triangular) are (400,576,752) and (362,462,524), paying ≥762 and leaving ≥16. In L6 debt ≤280 and 476589 pair supplies ≥672 (moment triple 672,1248,2000), leaving ≥392. Unmatched good bodies give strictly positive real contributions. Thus this first191 geometry is signed in full law for all second/third tests6 patterns, without asserting other first masks.
+
+True chained (191,191,191,511) control, closed masks (191,1215,3263,7679), ambient degrees (1,3,2,8,3,4,7,5,8,7,3,3,3,1), width4 by (0,2,4,6,9),(1,5,8),(3,e,f,g,t),(7) and antichain (3,5,6,7). Direct original unconditioned diagnostic early N7349/raw19201 and late N1912/raw1328. Early debts −4,−276 and late debts −142,−7,−397,−100,−100 really occur in this tape. Diagnostics not used in proof. No source grade or publication.
