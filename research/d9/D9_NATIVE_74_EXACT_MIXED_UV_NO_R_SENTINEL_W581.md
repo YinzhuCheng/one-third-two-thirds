@@ -1,0 +1,13 @@
+# W581. No real R in exact original #74, U/V supports
+
+This is a finite physical base, not a case that must be assumed impossible. Original #74 (74,1) visible lower ideal abuvwxyz masks (0,0,1,1,1,7,15,111), K adds exactly p={a,u} and q={a,v}, and both extras miss x,y,z. If no real w-successor exists, by the definition K=P minus the strict successors of w, the whole original P equals K. Thus precisely ten labels remain. The visible ideal rules out extra-to-visible relations; exact marked supports exclude every other visible-to-extra relation, and p∥q follows from opposite exclusive supports (any order would inherit a forbidden root). Consequently on a,b,u,v,w,x,y,z,p,q the complete closed masks are exactly (0,0,1,1,1,7,15,111,5,9). No extra hidden label or unspecified strict relation remains.
+
+Width5: antichain {w,x,y,p,q}; cover (a,u,p),(v,q),(b,x,z),(w),(y). Degree vector (1,6,4,5,8,5,4,3,7,7), maximum 8. Native raw 3(H_ub+2H_vu+3H_wv+2H_xw+2H_yx)−10N. For fixed p,q exterior order (after deleting x,y,z) use h=#held points before z, then k=0..h for inserting x before z, then each genuine y slot before z including both same-gap x/y orders. The original marked ideal recursion gives, by h=0,1,2:
+|tape|h0 (N,raw)|h1 (N,raw)|h2 (N,raw)|whole tape|
+|---|---|---|---|---|
+|p,q = U,V|(166,278)|(657,894)|(1466,1672)|(2289,2844)|
+|q,p = V,U|(166,278)|(596,1102)|(1344,2364)|(2106,3744)|
+
+Reproduction: for each prescribed exterior order put its successive edges into the predecessor lists, and recursively append every available label. At each step add a hit for each scored pair whose first label is appended while the second is absent, times the number of completions. Summation gives total (N,Hub,Hvu,Hwv,Hxw,Hyx)=(4395,1953,1950,1091,1910,1950) and exact raw +6588. In particular no equal exterior mass is assumed.
+
+For a uniform proof, append a unique greatest top, which adds a true w-successor R, leaves every original comparison, incomparability degree and width unchanged, and gives a bijection of extensions by appending the top. Both extras precede that true sentinel and x<R. Then use [W569 or W571](D9_NATIVE_74_TRUE_VU_UV_BOTH_PRE_R_FOUR_STRATA_W572.md) according to the actual tape; precisely h≤2 and the first three prefix sums above are their original raw counts. The ten-label direct count is independent of that argument. This reduction and the direct replay were independently checked. Together with the [R-present crosswalk](D9_NATIVE_74_EXACT_MIXED_UV_ALL_R_PRESENT_OCCUPANCIES_W580.md), this closes the exact U/V support pair under the original #74 structural guards. It does not assert a new native source key, any other support pair, or the full #74 row.
