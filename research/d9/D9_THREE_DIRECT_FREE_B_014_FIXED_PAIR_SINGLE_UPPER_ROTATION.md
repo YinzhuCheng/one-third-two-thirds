@@ -1,0 +1,35 @@
+# Three-direct free-b true (0,1,4) counterbank: the whole fixed pair u,v
+
+**Result.** The actual free-minimum parent with closed predecessor masks (0,0,1,1,1,5,45,109,237,511) has old fixed-bank raw −27 on N189 original linear extensions, but a genuine single fixed balanced pair u,v, with P(u<v)=2/3 exactly. No selection of pair by exterior word, no owner reweighting of b, no broader all-three-direct or ledger claim. This is the true **free-b (0,1,4)** example, not the separate (0,2,4) fenced counterbank.
+
+## 1. Whole-word theorem with exact two-inverse defect
+
+Let u,v be actual incomparable labels in any finite poset with the same whole strict downset, and suppose U(u)=U(v)∪{e}, where e is the only genuine exclusive strict upper of u. No condition on other labels, width, or exterior orders. Then
+$
+\frac12\le \Pr(u<v)\le \frac23.
+$
+This is the one-upper near-twin mechanism; the point here is an explicit fixed-pair proof preserving the entire original measure and its exact equality test, not a literature novelty assertion.
+
+Map actual extensions with u<v to extensions with v<u. If u<v<e, exchange u and v at their occupied positions. If u<e<v, redirect the original three occupied u,e,v positions to v,u,e in that order, retaining every other label and position. In both cases v's earlier move respects the identical strict downsets; u's new position is below e and before all shared upper labels. In the rotating case e moves later safely because each of its actual strict successors also succeeds u and is distinct from e, hence belongs to U(v), so already occurs after the old v. Moving e later cannot hurt its own old predecessor constraints. These moves need not preserve a chosen order of exterior points. They are bijective/injective only as specified on the actual full parent, not conditional comparisons under a resentenced exterior tape.
+
+Every genuine target has v<u<e. There is always the distinct ordinary-swap inverse (source u<v<e). The rotating inverse (source u<e<v) sends e to the target u site, u to the earlier target v site, and v to the later target e site. Its exact legality tests are: every strict predecessor of e other than u is already before target u, and every common strict successor is after target e. The first test makes the earlier e move legal; the second makes the later v move legal. In particular if **all common strict successors are actually above e**, the second test is automatic. Without this additional successor guard the forward map and at-most-two / at-least-one inverse bound still hold.
+
+Write A for the true number of targets v<u and D for the true number of targets whose rotating inverse is illegal, for either reason. Then #original u<v =2A−D, N=3A−D, so
+$
+\Pr(u<v)=\frac23-D/(3N).
+$
+Equality 2/3 holds iff both saturation guards apply: D(e)=D(u)∪{u}, and e truly precedes every common strict upper. Sufficiency is immediate from the exact inverse rule. For lower-guard necessity, an extra z<e outside D(u)∪{u} is incomparable with u: if u<z<e, z is another u-successor and would be a true v-successor, contradicting v∥e. Likewise z∥v, using the common downset and e∥v. There is a genuine extension with v<u<z<e (extend this order on the actual incomparable v,u,z), making the reverse rotation illegal. For upper-guard necessity, any common strict successor t not above e must be incomparable with e, since v<t<e would contradict v∥e. The order v<u<t<e extends the induced order of these four and hence extends to a genuine original word; t between target u and e makes the rotating inverse illegal. This gives D>0 if either guard fails. The same fixed pair remains balanced even when the inequality is strict.
+
+## 2. True source geometry and exact free-b weights
+
+Use labels (a,b,u,v,w,e,f,h,i,g) with the displayed closed masks. This gives a true a below every label except b, b a genuine global minimum with only strict successor g, u,v,w actual leaves with complete downset {a}; g is a true top. Outside the three leaves and b, the real order is the chain a,e,f,h,i,g. Stop clocks after a with only b deleted are literal u,v,w=(0,1,4): e truly tests u, f is the first v tester, and g is the first w tester. The original incomparability vector is (1,8,3,4,7,3,2,2,2,0), so Δ=8; width4 is witnessed by b,u,v,w, and the chain a,u,e,f,h,i,g plus singleton b,v,w covers the parent.
+
+Now U(u)={e,f,h,i,g}, U(v)={f,h,i,g}, e is genuinely below each of the common upper labels, and D(e)={a,u}. The fixed pair theorem applies with both saturation guards. No other b release, tester or real suffix word is altered to make its balance true.
+
+A short literal count independently verifies everything. Before top g keep the true chain a,u,e,f,h,i. Place v in one of its exactly three original gaps after a but before f: after a, after u, or after e. Each sees the same genuine 7 w placements after a and the same 9 b placements among the remaining eight pre-g labels, including b before a and b after the last other label. Hence each v gap has 63 original words and N=189. The u<v outcomes are the latter two v gaps, count126. The first v gap is [v<u], count63. The numbers of w gaps before v in the three configurations are 1,2,3, so [w<v] count=(1+2+3)·9=54. Old signed bank is thus 3(63+54)−2·189=−27 even though the documented fixed pair is balanced at the permitted boundary. This is a genuine alternate pair in the original whole distribution, not a failed-bank reweighting.
+
+For a physical warning against claiming saturation from a sole upper exception alone, strengthen the same example by the true comparison b<e, restoring closure with masks (0,0,1,1,1,7,47,111,239,511). Downsets of u,v and their one-exclusive-successor relation are unchanged, and e is still below every common strict upper, but e has the additional true lower predecessor b. Now in the genuine targets v<u the true old chain a,v,u,e,f,h,i has 4 b gaps before e, and w allows 7 positions if b before a and 8 otherwise; hence A=31. Exactly 8 targets have u<b<e (choose the b gap after u, then 8 actual w gaps); they lack the rotating inverse. Thus N=3·31−8=85 and #u<v =2·31−8=54, giving 54/85<2/3 as the genuine defect formula predicts. This is not the distinct (0,2,4) fenced instance and is only a method-control variant. Both parents checked by direct labeled original predecessor traversal.
+
+The proof is scoped to exactly matching true downsets and the sole **actual upper-set difference** for u,v. A nominal first-clock gap of one, or one extra *immediate* successor while there are more strict upper differences, does not give this guard. No three-direct census or source-grade promotion. Independent audit reproduced the exact inverse conditions and both physical controls.
+
+The upper saturation condition also fails independently of the lower condition: use five elements a,u,v,e,f with strict predecessor masks (0,1,1,3,7). Here D(e)={a,u} but f is a common upper incomparable with e. The two target orders after a are v,u,e,f and v,u,f,e; only the latter lacks the rotating inverse. Hence A=2,D=1,N=5 and P(u<v)=3/5.
