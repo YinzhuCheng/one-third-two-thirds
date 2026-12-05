@@ -1,0 +1,20 @@
+# W606. A true w-successor between R and x, native y reservoir
+A distinct exact original #74 (74,1) V/BU scope, not the W605 extra interposition. Keep the visible lower ideal abuvwxyz, exact K adding V={a,v} and BU={a,b,u} genuine marked predecessor sets, both incomparable with x,y,z. All exterior follows a, Δ≤9. Fix the actual exterior after deleting y alone, whose first three labels are R,S,x; R first genuine w-successor, genuinely waits b but misses u,v, and S is a second genuine w-successor, not either added K point. The two extras occur after x. This is possible even with R<S true; no such relation is required for the counts. Both held w-successors miss x by admissible exterior order and the visible ideal. Keep raw 3([u<b]+2[v<u]+3[w<v]+2[x<w]+2[y<x])−10.
+
+Whenever a genuine borrower y>x exists, its three original earlier y positions (before R, between R and S, between S and x) are legal in the same exterior: y has no held predecessor by the ideal, y∥x, and shifting earlier preserves all true outgoing deadlines including y<z. There are at most six late slots, since R,S already precede y, and y misses x,w and each held point before any legal y. True x<w is false throughout. If y truly must precede S there is no borrower, and all actual earlier slots are positive as follows.
+
+The first two y donor scores are +142/+290 from true (a,b,u,v,w) caps (1,1,1,1,2)/(1,1,2,2,1). For y after S but before x, define u_s=2 if u<S, else 3; v_s=2 if v<S, else 3. Exact caps are (1,1,u_s,v_s,1). When instead y>x, U remains u_s (x is u-stopper if S misses u) while V remains 2 if v<S, or is an actual first v-successor rank in [4,9] if S misses v. There are no earlier v-stoppers in that latter case; x and R miss v. The upper bound follows from actual y itself stopping v and missing x,w and each held exterior point before it. Later V, BU and other gates remain in place. The b/u/v support bits of S are not presumed equal; b was already stopped at R.
+
+Exact native raw under caps (1,1,U,V,1) with y<x bit e is given below (the last column uses only the stated real V range):
+|True support of S on u,v|third donor raw|late raw|six-debt total lower bound|
+|---|---:|---:|---:|
+|both|290|−22|590|
+|u only|354|−22−2(V−2) ≥−36|570|
+|v only|375|−3|789|
+|neither|487|2−5(V−4) ≥−23|781|
+
+To reproduce list permutations of original a,b,u,v,w honoring a before u,v,w; for each take all weakly increasing tuples of zero-based gap indices, with each entry below its own true cap. For each word add literal raw with x<w false and y<x equal to the packet bit. The donor tuples give N=52,63,63,80 in table order. For U2 the late raw at V2 is −22, and each added gap V≥3 introduces 11 words with Hub3, Hwv11 and other hits zero, giving −2. For U3, V2 gives −3 and V4 gives +2; each further true v gap introduces 14 words, Hub3 and Hwv14 with other hits zero, giving −5. This computes full late packets, including genuine late-v admissions rather than an assumption they all have positive raw. No cross-exterior pooling; all three early donors and late borrowers are actual y positions in the same fiber. If no borrower exists, at least y before R remains legal, with positive raw.
+
+Physical Δ9 width5 controls: on a,b,u,v,w,x,y,z,p,q,R,S use masks (0,0,1,1,1,7,15,111,9,7,19,s), where s=1043 (neither), 1047 (u only), 1051 (v only), or 1055 (both). These are closed, with true R<S, R starts b,w and misses x,u,v, and S is genuinely a w-successor outside K. Antichain {w,x,y,p,q}, chain cover (a,u,q),(b,x,z),(v,p),(w,R,S),(y). For the base neither variant, degree vector (1,5,6,7,8,7,6,5,9,8,7,7), and the other masks only add genuine comparisons. With actual y-deleted exterior R,S,x,z,p,q the four original y slots give totals (N,raw) (264,921),(227,760),(216,804),(194,700), respectively in the displayed s order; the late fixed-y packet scores +2,−26,−3,−22. Native scope only, no source count.
+
+Independent replay confirmed the original weighted counts, true degree guards, and disjoint reserves in this exact scope. No entire-node grade or original source-count change.
