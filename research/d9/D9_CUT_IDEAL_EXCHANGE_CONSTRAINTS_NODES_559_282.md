@@ -1,0 +1,23 @@
+# D9: local exchange constraints for original cut weights
+
+Let I=K∪{x} and J=K∪{y} be distinct ideals of equal size differing by one label, and R=P\(I∪J). Write z_I=e(P\I), z_J=e(P\J), a=|U_R(x)\U_R(y)| and b=|U_R(y)\U_R(x)| for the two exclusive sets of actual strict successors in R. Then z_I≤(a+1)z_J and z_J≤(b+1)z_I.
+
+For the second bound, an extension of R+x can be changed into one in which x precedes every successor from either set, by rotating x into the first position of the preceding y-exclusive letters and shifting those letters one occupied position later (preserving their true order). Every successor of a shifted letter either is shifted with the same order or belongs to the x-successor set and was after the original x. No other relations are lost. The output and the number s≤b of shifted letters recover the original extension: undo on x and the first s y-exclusive letters now following it. The stricter count is at most e(R+y), by relabeling x to y. Since e(R+x)=z_J, this gives the second bound; exchange x/y for the first.
+
+At a cut of size k, assign every ideal its own raw prefix sum R_I, with the proviso that the scored events are determined by that ideal and the prefix word. Then the original total raw is Σ R_I z_I. Uniform positivity on the cone defined by the exchange inequalities suffices; a negative vector in that cone is not a physical counterexample. For maximum incomparability degree D≥1, every edge factor is at most D: an exclusive successor is incomparable to the opposite point, which also misses its partner. Any two ideals of size k differ by at most D choices, since every extension keeps reference ranks within D and their varying points lie in the same window of at most 2D. For a legal path, repeatedly insert a minimal missing target point and remove a maximal current point outside the target. Thus pairwise suffix ratios are at most D^D. Exact edge factors can be found in the reference prefix through k+3D−1 (or the end), by the incomparability span bound 2D−1. None of these facts assures that a successful cut exists.
+
+## D9 example 1: 559 rank 16
+
+Use marks Q=(0,0,1,1,7,7,23,39,119,503,503) and actual exterior chain seven labels E1..E7 with closed original marked masks (31,31,31,31,191,191,255), another bit for each earlier exterior predecessor. Maximum incomparable degree is 9. Original raw is −7+12[2<1]+6[5<4]+3[8<7]. The four admissible suffix sets {E6,E7}, {9,E7}, {10,E7}, {9,10} have prefix count 89638,32922,32922,13651 and raw +20816,−1140,−1140,−5602. The last three have equal z by equality edges, each at most twice the first by its edge to the second/third. Thus original raw≥5052 z_first. Real z=(1,2,2,2), full N=248628 and raw+5052. The unrestricted cone permits a negative vector; the exchange cone certifies this exact instance.
+
+## D9 example 2: one cut succeeds, another needs refinement
+
+Node 282 marked masks (0,0,1,1,7,7,23,23,39,119), actual six further absolute masks (11,1183,3231,7327,15807,32255) on labels 10–15, degree ≤9. Original raw −7+9[4<3]+12[6<7]. All listed prefix packets determine these comparisons; even when 6 is omitted at the earlier cut, 7 is already placed so [6<7]=0.
+
+At rank 14 the genuine suffix sets {14,15}, {9,15} have (N,R)=(33034,+28076),(9741,−13908). One exclusive successor gives z_2≤2z_1, proving raw≥260 z_1; actual (1,2) attains +260. At rank 13 there are four genuine suffix states in this order:
+1. {13,14,15}: N19306, R+34541, z=1.
+2. {9,14,15}: N8610, R−8907, z=3.
+3. {8,14,15}: N5118, R+2442, z=1.
+4. {6,9,15}: N1131, R−5001, z=2.
+
+All exchange edges are 1–2, 1–3, 2–3 and 2–4. The relaxed vector (1,3,1,3) obeys all their inequalities but makes the raw −4741. This is not realizable: on edge 2–4, the genuine common remainder {9,15} consists of two incomparable marks. Inserting 14 under only 15 gives three original placements over the two orders, while inserting 6 under both marks gives two. This sharpens the relaxation to z_4=2z_2/3. Together with z_3=z_1 and z_2≤3z_1 it again yields raw≥260 z_1. Exact full labeled counts agree: N=52516, raw+260. One can get the same repair directly by linking adjacent ranks: the exact relation is z_I = Σ z_{I+x} over genuine minimal available points x. Calling the rank-14 suffix weights L,H, the rank-13 vector is forced to be (L,L+H,L,H). Hence the rank-14 edge H≤2L proves the earlier score as well, without computing all completions. The relaxed witness violates z_2=z_1+z_4. This shows why exact local ratios or a different cut may be necessary even within D9. It adds no original certificate record and gives no universal D9 or finite-size theorem.
