@@ -1,0 +1,39 @@
+# W566: #363 exact h2 first79, all true second supports
+
+Independently reviewed structural proof for the new first literal mask79={a,b,u,v,p}. The exact original bank is strictly positive for every genuine fixed E in its whole 19-support native second family. This does not repeat W565 first77: the first hole now truly stops b. No other first support or h_c, source grade, tally change.
+
+Native binding inherited from W513: Fathi v22 verification/degree_nine/two_chain/length_two_certificates.json, SHA-256 7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83. Original zero-based #363 flag0, Q masks (0,0,1,1,2,5,13,77) on (a,b,u,v,c,x,p,q), ref 01235467, literal [[1,1],[9,1]], unit [u<b]+[c<x]. First79 is genuine old b plus the true roof p and its ancestors a,u,v. In particular it physically misses c,x,q. The inherited W520/W559 native a-plus-one-of-b/u/v entrance guard selects the exact 19 c-free old second ideals 3,5,7,9,11,13,15,37,39,45,47,77,79,109,111,205,207,237,239. The proof below needs the real second support, not a membership-by-sign calculation.
+
+## True old p release and true first exterior b cap
+
+Fix genuine E=(e,f,E') at h_c=2 with exact first79 and second old ideal S. f can have e as an actual exterior predecessor only when S contains all first79, namely S=79,111,207,239. An actual e<f is allowed there and preserved by E, not assumed. An actual f<e is incompatible with selected e-first E. Every other nonempty selected fiber has genuinely incomparable e,f. Q+e+f is an ideal. If the first E' letter exists it truly succeeds c, so b,c,e,f all precede it. Nothing requires later E' points to be c successors.
+
+Temporarily delete b,c,e,f, keeping every other point and the entire true exterior suffix in place. The old early block of length k includes a,u,v,p because of the actual first roof requirement. Exact hole gaps after i,j old early points satisfy i≥rank_old(p)≥4 and i≤j≤k, e then f on a tie; j also requires every actual old prerequisite of f other than b (which is already enforced via the genuine first b stop). This is a real ordered pair of windows, not two equal caps. In particular f may separately need x or q; they are not dropped if so. For each feasible old retained tape these domains are nonempty and include i=j=k. Actual needed old prerequisites then truly precede both holes, and their real exterior relative order is kept.
+
+Next restore b,c within genuine gaps 0≤B≤C≤k+2, with b then c on a tie, and **B≤i**. e truly succeeds b and sits at rank i+1 in the actual old-with-holes tape. If f also truly requires b, the required stop at e already ensures it. If f truly misses b, that does not move the genuine first stop: b is still before e, never between or after both holes. Since c's only old prerequisite is b and c itself is missed by both holes, C can lie later until the first actual c successor. These are exact original constraints; the retained suffix undergoes no resampling.
+
+## Original x-late words and original u/v pairs for x-early
+
+If x occurs after first E', then c is before the actual first c-successor whereas x is after it. Thus every original restoration in this true x-late sector has [c<x]=1 and raw at least +1. This argument preserves the actual positions of x,q in the entire exterior suffix; no x-late credit is exported to an earlier tape.
+
+When x is early, k=5 or6, depending on q. Write M=k+3 and T_z=zM−binom(z,2). The old ranks r=rank_old(u), s=rank_old(x) satisfy r≤3 and s>r. The u rank is not shifted by e/f because both holes follow p, genuinely after u. The actual x rank in the old+holes tape is d=s+[i<s]+[j<s]. For each genuine i,j,
+N=T_(i+1), U=N−T_r, X=Σ_(C<d)(min(i,C)+1).
+Indeed each B=0..i has M−B actual c sites, and C<d has exactly min(i,C)+1 b gaps allowed by the first real stop. Thus S=N−3T_r+3X. The second old tests may trim i,j, but neither the B domain nor these exact counts for a surviving slot are changed.
+
+If x is before v, only a,u can precede it, so r=2, s=3. p then comes after v and has rank at least5. Both holes follow x, X=6 and i≥5. The original score is therefore at least T_6−3T_2+18=6. These genuine original words are signed without a donor.
+
+Otherwise both u,v occur before x, adjacent after a. Pair the actual two u/v orders by this old adjacent swap, leaving all other old positions, the same early set and the complete retained suffix and E unchanged. The swap is legal: a precedes both; x,p,q are later; any exterior requirement of either root occurs only at its retained position after the roots. The first p and both genuine hole positions remain legal unchanged. Every possible genuine second old requirement is also unaffected: all old labels except u,v keep their ranks, and the two roots both precede p and e anyway. Thus the **original** i,j domains and the actual slot parameters B,C coincide exactly between the two rooted tapes. The total N and X agree, and the u-first member's U is larger by precisely the actual B=2 word subslice, counting M−2 originals for each actual i,j. In particular count equality is proved by genuine slot domains, not assumed for reduced words. The inverse swap is unique.
+
+At any genuine common i,j, the two original scores sum to
+2T_(i+1)−3(T_2+T_3)+6X.
+If s=4 then i≥rank(p)≥5 since both roots precede x and p cannot be earlier than position4 (occupied by x). Both holes follow x, hence X=10. The pair raw is at least 2T_6−3(T_2+T_3)+60=42−3M≥15.
+If s≥5 then i≥4 and d≥s, so every true C≤4 with B≤C is allowed; X≥15. Hence pair raw is at least 2T_5−3(T_2+T_3)+90=82−5M≥37.
+This partitions the physical x-early words into strictly positive standalone x-before-v tapes and strictly positive actual root pairs, maintaining each true i,j and true E. Together with original x-late words that proves the theorem for every native second support. No fixed support census is used to prove positivity.
+
+## Genuine original width4/5 and thin controls
+
+For each of the 19 native S, Q plus masks (79,S,1023) on (e,f,T) realizes the old support pair with real e∥f and chosen E=(e,f,T), since T genuinely succeeds c and all ten earlier labels. Old {c,x,q,e} is a true antichain (first79 really misses c,x,q), hence width≥4, and old width3 plus e,f gives width≤5. The old degrees ≤6 increase by at most two; e,f each have degree ≤8, T is top, so Δ≤8. Complete original traversal of all 19 gives nonempty, strict original scores, but is only a physical check and not the proof mechanism.
+
+A physical x-late and thin x-early control uses outside masks (79,S,863,2047) on (e,f,G,T) with actual E=(e,f,G,T), S=77 or79. G truly needs e,f and old a,b,u,v,c,p, misses x,q (863=768+95), and so is the first genuine c successor while x,q can occur later. These are genuine e∥f width5 Δ8 original parents; S77 is a truly b-free second and S79 truly needs b. Both chosen fixed original E counts are (N,U,X,S)=(1831,836,1062,2032), including a true x-late group (286,116,286,634). Exact traversal has no b after e, even when f really misses b. For the real early old a,v,u,x,p,q,G tape at (i,j)=(5,5), counts (39,15,10) give raw−3; the same E, same exact slot old a,u,v,x,p,q,G contributes (39,22,10), raw+18, net+15. At actual terminal (6,6) those old raw scores are 0 and +21. This is why the proof pairs adjacent roots rather than asserting pointwise x-early positivity.
+
+Replacing S=79 with actual closed335=256+79 in that physical mask list makes true e<f, with original width4 Δ8. The original E counts and the exact signed pair are unchanged, because the genuine earlier relation already holds in that E. Width4 follows from {c,x,q,e} and old width3 plus the true e/f chain; G is above all earlier except x,q, T above all. This verifies both true ordering incidences and both b-status second alternatives in the original physical domain. No tally or grade is promoted.
