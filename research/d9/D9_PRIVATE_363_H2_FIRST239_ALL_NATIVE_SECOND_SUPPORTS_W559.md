@@ -1,0 +1,45 @@
+# W559: #363 h2 true first mask239, all genuine second holes
+
+Proof of the full fixed-first239 two-hole subdomain, not of all h2. This proves the same original raw +168 for every genuine fixed E with that first support, independent of the second hole's old marked support. No other first gate, source-row promotion or added ledger credit. W557 239→79 and W558 239→207 are already proved special cases, not counted again. For new physical illustration the second mask is 205, not 175: decimal175={a,b,u,v,x,q} omits p despite q really needing p and so cannot be a native marked ideal. Decimal205={a,u,v,p,q} is genuine and can be truly b-free and x-free.
+
+Inherited source binding: Fathi v22 verification/degree_nine/two_chain/length_two_certificates.json, SHA-256 7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83. Zero-based #363 flag0, Q=(0,0,1,1,2,5,13,77) on (a,b,u,v,c,x,p,q), reference 01235467, original [[1,1],[9,1]], unit [u<b]+[c<x]. In the literal old ideal, b is the only old predecessor of c and no other old label needs c or b. Mask239 is all old labels except c, an actual ideal of this Q.
+
+## Full original geometry (no condition on the second beyond being a real hole)
+
+Fix any genuine actual exterior word E=(e,f,E') with h_c=2 and D_Q(e)=Q\{c} (mask239). This means e,f are the first two true exterior c-incomparables, and if E' is nonempty its first letter genuinely succeeds c. In particular c is not a predecessor of f: its exact old marked support S=D_Q(f) is an ideal contained in Q\{c}. The proof does not require S to contain b, x, p, q or even any specified old point; the native continuation restriction only narrows its realized source inputs.
+
+No exterior point precedes e in the original poset (it is first in the chosen E). The only possible exterior predecessor of f is e. If e<f is a genuine incidence, then transitivity forces S=239. If f<e is genuine the chosen E has no words. Thus in every nonempty actual first239 fiber, the holes are incomparable or truly e<f with S=239. Nothing in this classification enforces an untrue marked predecessor of f. Most importantly, no exterior point can precede the old c because Q is a genuine lower ideal. Both holes miss c, so c can move across either in the original word. If there is an E', the true first c successor ensures that c occurs before it; if E' is empty then c may be last. Later exterior c-incomparables are allowed and are not counted as leading holes.
+
+## Exact first b cut, forced old tape and preserved entire suffix
+
+Delete b,c,e,f temporarily, keeping the complete remaining word and original exterior order. The first actual e requires all six residual marks a,u,v,x,p,q, so they all occur before e. Thus e and f occupy exactly the tied old gap i=j=6, with actual e then f; both then precede first E'. Every possible old requirement of f is already fulfilled at that point, even if S misses b, x, or both roofs. If f physically waits for e we have retained that order, not deleted its edge.
+
+Put b,c back in the real gaps 0≤B≤C≤8, with b then c on the tie. The original e requires b and has position 7 in the tape containing six residual marks then e,f; hence the first exterior b stop is exactly B≤6. A real additional b requirement of f cannot change it. The separate old relation b<c is B≤C, not a cutoff of c at either e or f. All eight marked labels and the two holes then precede E', whose given actual order appends uniquely; all original comparisons to later exterior points are thereby respected. Conversely every original full E word must arise once from exactly these reduced old positions. This is a labeled-word bijection in the original parent and does not add missing actual dependencies or swap exterior letters.
+
+## Exact signed count
+
+Write r,s for the respective ranks of u,x among the six retained old marks. Both holes are after them, so the original two hits are B≥r and C<s. Each old tape gives
+N=Σ_(B=0)^6(9−B)=42,
+U=42−[9r−binom(r,2)],
+X=binom(s+1,2).
+The X formula uses all B≤C<s, already compatible with B≤6; no hit weight or total mass is normalized.
+
+Old a is first. If x<v there is one old tape a,u,x,v,p,q with r=2,s=3. Otherwise u,v are adjacent after a, and x has three placements relative to the true roof chain p<q, so for each root order s=4,5,6. Thus exact original total N=7·42=294, U=4·25+3·18=154, X=binom(4,2)+2[binom(5,2)+binom(6,2)+binom(7,2)]=98, and raw 3(U+X)−2N=168. This is a forced-tape structural proof without case screening of second masks. The v-first rank4 old member has true raw zero, so the strict claim is exactly the original whole E.
+
+## Native closed support set and uniform ambient realizability
+
+The inherited native continuation guard is recorded in W520, “Structural source rule and exact support list” (d9-w520-363-h1-marked-support-crosswalk-and-abux-guard.md): the old support contains a and at least one of b,u,v. The geometric reason for the latter disjunction in the native pure-leaf entry is that the available a-private covers of a are u,v. An outsider above a but missing b has an a-to-outsider saturated chain remaining a-private, so it really succeeds u or v; an outsider that does not miss b satisfies the disjunction by b itself. In this first239 cell the second outsider is either common (above b), or is an a-private continuation, and an exterior predecessor e for f would already force b<f. The singleton {a} is not allowed by that native continuation assumption, though it is downward closed in Q.
+
+The raw poset Q alone has 22 c-free closed ideals: besides the 19 native supports below, it allows ∅, {b}, and {a}. Exactly 20 of the 22 contain a. After imposing a plus a nonempty set of b,u,v, the native c-free second old ideals are described by that root set, optional x only if u is present, and an independent roof prefix ∅,{p},{p,q} only if u,v both are present. There are 12+4+3=19, namely 3,5,7,9,11,13,15,37,39,45,47,77,79,109,111,205,207,237,239. The algebra above works for any one of the 22 c-free closed supports in a genuine analogous fixed E, including singleton {a}. It is the inherited entrance guard, not the proof algebra, that identifies the 19 native possibilities. Only those 19 are called native scope here.
+
+For a uniform actual geometric witness, for any of these 19 S adjoin e,f,T to Q with literal masks (239,S,1023) and no e/f relation. This is a true poset with T above all ten earlier vertices, and chosen actual E=(e,f,T). The old Q has width3 by chains (a,u,x),(v,p,q),(b,c) and antichain {c,x,p}; its old incomparability degrees (2,6,3,4,6,5,3,3) are at most6. In the new parent e is incomparable only to c,f, and f has degree at most7, since its actual marked predecessors include at least two labels. Therefore Δ≤8. The core width is 3 or4: if an antichain includes e, it can contain no other old label than c and at most f; if it omits e, the only additional available antichain member outside Q is f. When neither x nor q is in S, {c,x,q,f} certifies width4. When x belongs to S, the complement Q\S is covered by b<c and v<p<q; when q belongs to S it is contained in {b,c,x}. Thus in either latter case the core has width3.
+
+If the core width is3, add a genuine later outsider l with mask5={a,u}, keeping T incomparable with l and using actual E=(e,f,T,l). This gives width4 by {c,x,p,l}, increases earlier degrees by at most one, and l has degree exactly9 (among eleven prior labels it is comparable only to a,u). The new c-incomparable l is after the genuine first c successor T in this chosen E, so h_c is still exactly two, not three. It adds exactly one suffix placement. This yields geometric realization of every native second support in width4 Δ≤9, not an assertion that all such parents also realize a source majority-reference assumption.
+
+## Fresh 205 physical control and independent full-word diagnostics
+
+The new chosen control S=205 uses literal masks (239,205,1023,5) on (e,f,T,l): f truly needs q but misses b and x. The two holes are truly incomparable. Width4 Δ9 as above; direct original labeled traversal on actual E=(e,f,T,l) gives N294, U154, X98, raw168. In the opposite legal exterior order, the complete original word a,u,v,p,q,f,b,x,e,c,T,l has f before both b and x, showing these missing tests are ambient-real, even though the chosen e-first fiber respects b,x before f. This word is only a geometry witness, with no sign claim in the opposite E.
+
+As independent sanity diagnostics, complete original predecessor traversal of all 19 uniformly constructed width4 parents above returned exactly the same (294,154,98) in the specified E for each; the analytical proof and all physical support-floor logic precede that finite check. W557/W558 are not tallied again, and no claim is made for a different first literal mask or a different h_c.
+
+Independent review checked the true cutoff and forced tape, all 19 native physical realizations, and all four original count totals. The 22 ambient c-free closed ideals are not an expanded source claim.
