@@ -99,5 +99,20 @@ def main():
         assert result==expected[k], (k,result)
         print(k,result)
 
+def check_homogeneous_triples():
+    # Companion check: only D11^3 and D21^3 in q133, and their exact duals.
+    # Use raw occupancy on both crossings, not the merged value.
+    for t, want in ((5,927360),(7,69408)):
+        margins = []
+        for axes in compositions(4,5):
+            if not sum(axes[:2]) or not sum(axes[2:]):
+                continue
+            marks = tuple(i for i,k in enumerate(axes) for _ in range(k))+(t,)*3
+            (S,_,_),(A,_,a),(B,_,b) = (count(marks,j) for j in range(3))
+            margins.append(17*S-201*(A+B)+50*(a+b))
+        assert len(margins)==50 and min(margins)==want
+        print("triple",t,len(margins),min(margins))
+
 if __name__ == "__main__":
     main()
+    check_homogeneous_triples()
