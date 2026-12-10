@@ -43,4 +43,12 @@ If 1 is not earlier than the corridor or 4's cutoff does not allow this gap, eve
 
 In the width-five fixture above, fix exterior order \((9,10)\). The retained words `012356 9 10` and `013256 9 10` have exact \((N,T)=(135,-15)\) and \((135,105)\) respectively. Their common true net is 90. The neighboring real retained words `012365 9 10` and `013265 9 10` give \((108,-24)\) and \((108,72)\). They put 6 between the later of 2,3 and 5. The adjacent-slot payment alone is insufficient, but the four-scaffold group in the same actual early gap totals 138. The entire exterior tape has \((3360,963)\); these controls negate neither the full source score nor the possibility of a stronger grouped payment. They do show why importing the old common-release formula or requiring positivity on every unchanged retained word is unsafe.
 
+A true cross-gap obstruction for the three-scaffold strategy is obtained on #232 by appending full predecessor masks \((18,18,18,3602,7698,15999)\). The first exterior points 9,10,11 are mutually incomparable above 4; the chain \(12<13<14\) is above all three. The graph has maximum incomparable degree 9 and width 5: \(\{2,3,9,10,11\}\) is an antichain; a chain cover is \((0,2,5,7),(3,6,8),(1,4,9,12,13,14),(10),(11)\). Keep the actual exterior order \(9,10,11,12,13,14\). Actual 4's cutoff stops before 9. Fix the retained early alternatives \(0,2,1,3\) and \(0,3,1,2\), and pair them across the three genuine suffixes
+\[
+ (6,9,5,10,11,12,13,14),\quad
+ (6,5,9,10,11,12,13,14),\quad
+ (5,6,9,10,11,12,13,14).
+\]
+The exact respective paired signed totals are \(-84,-40,+87\), for combined \(-37\). Moving 5 earlier across this real exterior point, followed by the early 5/6 exchange, is therefore not sufficient with the rank of actual 1 held fixed. This is a failure of a small proof account, not a failure of the native score on a complete exterior tape.
+ 
 The new proof removes a local ordinal check on this slice alone. It does not close #232 or #233 over all genuine positions.
