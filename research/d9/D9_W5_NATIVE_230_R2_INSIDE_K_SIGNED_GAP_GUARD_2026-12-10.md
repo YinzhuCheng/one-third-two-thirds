@@ -55,3 +55,15 @@ For the last bound the sequence is increasing for \(x=1,\ldots,5\) (the adjacent
  \ \ge\ 595-111B\ \ge 40.
 \]
 It no longer requires either crossed-deadline inequality. For the physical countercontrol above, the supplier gives \(1072\), so the covered union has \(1045\), while the full tape has \(310\), not at least \(1045\). This is a common true tape payment, **not** completion of the complementary \(e_1>4\) contract: other actual early sets remain to be paid with a separate reserve or a revised joint accounting.
+
+
+## A disjoint paper slice with 3 late
+
+There is also a strict statement on a disjoint part of the remaining \(e_1>4\) branch. Fix an actual tape and take 3 late, so 4 early supplies \(43\) wordwise and \(S=-1+3([5<4]+[6<5]+[7<8])\).
+
+- If 5 is early, the entire early marked set is \(0,1,2,4,5\), two chains \(0<2<5\) and \(1<4\). Fix the entire actual suffix and all their early occupied positions. Exactly \(2/5\) of the ten chain shuffles have \(5<4\): the last early mark is then the last of the two-name chain. The other paid contributions are nonnegative, so this actual slice averages at least \(1/5\).
+- If 5 is late and \(h_6\le h_5\), repair a negative word as follows, leaving actual exterior points, 2, and the slots of 7 and 8 unchanged. The source has \(5<6\) and \(8<7\), while 3 precedes 6. If \(3<5\), interchange the actual positions of 5 and 6. If \(5<3\), use the original ordinal positions of the indicated three names and replace their order \(5,3,6\) by \(3,6,5\). In either case 5 goes to the old slot of 6, admissible by \(h_6\le h_5\). The other moved labels go earlier. Both 2 and the new 3 are before the new 6, whether the fixed 2 is early or late; in the rotation case 2 was already before the old 5. New 5 remains before 7 because old 6 was before 8 and 7, and 8 still follows 6. This is a true map on ordinal positions including same-gap order.
+  
+  For each target, the three occupied ordinal slots are still identifiable; at most two source words can be recovered, by the two stated original orders. Each source costs one, and the target gains score \(+2\), since \(6<5\) is now paid and \(8<7\) is kept. Thus these targets pay the slice with no other supplier. Strictness on any nonempty slice follows from an additional actual word with \(7<8\), outside the image: keep a feasible early set and place all late marks in the first subsequent actual exterior gap, in a native order with \(7<8\). Both 7 and 8 are late by 3 late; they are incomparable, so this ordering is admissible, and all these late marks have true cutoff at least 1.
+
+This statement also works on subaccounts where the old 6 slot is no later than the actual cutoff of 5, but a partial use must reserve its entire target set. No claim covers the outstanding 3-late/5-late regime with \(h_6>h_5\), or other remaining early sets. Neither of these two slices spends the separate supplier \(0,\ldots,7\) all early from the late-2 proof.
