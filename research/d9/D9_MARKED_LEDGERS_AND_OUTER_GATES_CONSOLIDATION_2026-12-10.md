@@ -89,3 +89,30 @@ This gives three different corollaries, with different inputs:
 3. **A real moving upper endpoint with symmetric support.** Suppose the two original copies have equal outer weights and full nested \(\eta\) supports. For each matched pair of endpoint values \(R_\pm=r\pm s\) with \(r=(1+a)/2\), \(a\le R_-\le r\le R_+\le1\), divide the sum of their actual \(\eta\)-kernels on \(\eta<r\) by the fixed-\(r\) kernel. The ratio is \((1-v)_+^q+(1+v)^q\), \(v=s/(r-\eta)\), nondecreasing for \(q\ge1\). Apply the same signed-tail lemma to the true single-crossing \(J\). The added part above \(r\) is positive. This absorbs arbitrary symmetric mixtures of genuine endpoint pairs; unmatched excess on the upper half is allowed by the fixed-endpoint theorem. A genuinely left-biased outer rank law is a separate question, not covered by the reflection. This is a statement about a weight already justified by real outer geometry; it does not build that geometry or establish equitable matching for an arbitrary poset.
 
 The separation of roles is deliberate: **marked slots construct the true signed measure; joint sign accounting proves its upper tails or finds its single crossing; the lifting lemma then removes separate tilt proofs.** Success at any one step does not certify the others.
+
+
+## E. Exact central insertion and path-run bounds (separated-order analytic lemma)
+
+This replaces separate high-occupancy proofs in the true separated window model. It does not replace the guards on low occupancy or on crossed words. Fix one labelled path on \(w\ge3\) labels, with edge weights \(w-1\) at the ends and \(w\) otherwise, \(Q=w(w-1)-2\). Every label allows the same central slot \(c\), and at most \(d\) genuine noncentral slots. Count complete words, including independent real orders inside slots. Let \(N_k=Z_{w-k}\) be the scaled mass with \(k\) outside the centre and \(S_k=QN_k-3H_{w-k}\).
+
+**Exact insertion identity.** Move one outside label into the centre, choosing its specific position among the central labels. For a target word \(v\) with \(k-1\) outside, write \(C(v)\) for the central labels, \(n_g(v)\) for the outside occupancy at \(g\), \(d_i=|I_i\setminus\{c\}|\). Double counting gives, for \(1\le k\le w\),
+\[
+k(w-k+1)N_k=\sum_{v:\,\#\mathrm{outside}=k-1}
+\sum_{i\in C(v)}\left(d_i+\sum_{g\in I_i\setminus\{c\}}n_g(v)\right).
+\]
+A source has \(k(w-k+1)\) choices. In reverse, choose the precise central label and the original allowed slot; a slot of size \(n_g\) supplies exactly \(n_g+1\) insertion positions. Both steps preserve the other named labels and their orders. In particular \(N_k\le (d+k-1)N_{k-1}/k\); an actual upper bound on the average reverse bracket may be substituted. These are bounds on the same original mass, not stochastic domination under a changed window law.
+
+**Path-run bound.** After averaging all legitimate same-slot orders, signs of edges internal to the central set vanish. Decompose the off-centre vertices in path order into runs of lengths \(\ell\). For \(1\le k<w\), a run meeting a path endpoint contributes at most \(w\ell-1\). An interior run contributes at most \(w\ell-(w-1)\): its \(\ell+1\) incident comparisons begin and end at the same central slot, cannot all be weakly increasing unless every slot is central, and at least one negative comparison has weight at least \(w-1\). Thus \(H_{w-k}\le(wk-1)N_k\), with the sharper run-dependent loss available if needed. Also \(H_w=0\).
+
+**One signed settlement for the high tail.** Put \(c_0=Q,\ c_k=Q-3(wk-1)\) for \(k>0\), and \(\rho_k=(d+k-1)/k\). Start \(b_K=c_K\) and set \(b_{k-1}=c_{k-1}-\rho_k(-b_k)_+\) down to \(0\). Then \(\sum_{k=0}^K S_k\ge b_0N_0\): discard a nonnegative coefficient, otherwise pay its debt by the insertion bound at the next level. In particular the tail is strictly positive whenever \(b_0>0\), since \(N_0=w!>0\). The rule also works with sharper valid \(\rho_k\) and run bounds.
+
+Examples (ordinary factorial masses, fixed original score; smaller \(K\) in each line also passes):
+- W6, \(d\le4,K=2\): the possible \(5N_2\) debt leaves at least \(N_1/2+28N_0\) after settlement. W6, \(d\le1,K=3\): at least \(13N_0\).
+- W7, \(d\le3,K=2\): the two noncentral levels already have positive coefficients; \(d\le2,K=3\): at least \(7N_0\) since the intermediate coefficients are \(-20,-77/3,-33/2,7\) from level 3 to level 0.
+- W8, \(d\le2,K=3\): at least \(33N_1/2+54N_0\). W9, \(d\le1,K=5\): at least \(30N_0\). W10 in D9 has \(d=0\), hence only the all-central layer.
+
+These specializations and the existing signed upper-tail lifting lemma give one proof for any nonnegative increasing tilt supported in the certified tail (nonzero at full occupancy). A high-tail statement alone does not cover the whole ordinary mass or the everywhere-positive extra-anchor multiplier: for the latter, the lower tails must also be controlled. No proof-grade crosswalk counts change. The useful next W7 task is to retain the actual centre-label reverse bracket and the run loss jointly when depth-three labels are present, rather than taking the two worst cases independently.
+
+### What should remain separate on the proof map
+
+The common spine is: **true marked counting → joint signed payoff → fixed-score return to the original poset**. Central insertion supplies mass comparisons; it is not by itself a sign theorem. The separated shared-shell theorem for W6/W7 is a distinct sign theorem ([two-deep theorem](./D9_W67_TWO_DEEP_SEPARATED_SHARED_SHELL_THEOREM_2026-12-10.md)); classify its former symmetric and opposite-wing cases as corollaries, not separate analytic branches. The common initial-price or two-outer-word estimates in W7 still have proof-bearing scalar obligations after exact counting. In W6 a proven first-crossing shell estimate is not a substitute for the other crossings or the separated reserve of the same key. Retain the original certificates as fallback, and do not count diagnostic reruns as additional logical kernels.
