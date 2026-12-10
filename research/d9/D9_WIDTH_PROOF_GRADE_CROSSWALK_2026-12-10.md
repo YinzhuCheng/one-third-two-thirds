@@ -20,6 +20,8 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Reconciliation and current dependencies
 
+**W5 #230 r2 complete on paper; W4 alternate true root also covered.** Both first-exterior gates of the whole [original width-five r2 reference](./D9_W5_NATIVE_230_R2_INSIDE_K_FULL_PAPER_2026-12-10.md) now have a pure paper route. The old 750-vector shared guard is archival for r2; the 750-vector guard used by r1 is not thereby removed. The [real width-four alternate root4-early branch](./D9_W4_NATIVE_498_R1_TRUE_ROOT4_EARLY_PAPER_2026-12-10.md) closes the h4=0 analogue in #498 r1, using different native arrow positions and the single previously unused actual one-roof bank. Only h3=0 and all h4 through h8 positive remain for that one native r1. Neither result establishes a denominator or a whole-width proof upgrade for width 4 or 5.
+
 **W5 native #230 r2: all first-exterior-above-4 branches now paper.** [The complete true fixed-tape branch](./D9_W5_NATIVE_230_R2_ABOVE4_FULL_PAPER_2026-12-10.md) has disjoint proof accounts for 3 early and late; the earlier short-tail room is included, not counted again. Inside K the 750-vector common guard is still active. This narrows the dependency for one original reference only.
 
 
