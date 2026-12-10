@@ -17,3 +17,10 @@ Sum into \(N(s),Q(s)\). Five of the eight all-early true orders avoid 3 last; th
 The remaining finite guard is one check on \(1\le a\le d\le7,\ 1\le b,c\le6\) (1,008 possibilities) and has sharp minimum 132. An independent full-mask DP with true \(h_0=h_3=0\), true monotone cutoffs and D9 caps verified the same result on 4,662 signatures. Genuine bare core attains 132. This is analytically compressed **structured finite**, not full paper.
 
 Countercontrol to dropping the original terminal gate: append one true exterior with core predecessor mask 55 (and keep the listed core). It is a genuine width-4 D9 nonterminal, with no relation \(3<e_1\). Its two true layers give \(242,-324\), thus total \(-82\). The example denies a terminal-free extension, not the original mode-1 reference.
+
+
+## Tenth reference shares this roof, not a separate kernel
+
+Fresh native ref 10 (zero-based row 9) is `01234657` mode 1, with \([[1,15],[3,3],[8,2],[9,2],[11,1]]\). Its actual paid comparisons are \(21,32,64,56,75\) with weights \(15,3,2,2,1\). The complete transposition \(5\leftrightarrow6\) maps r9's score word by word to this score. All exterior incidences and real deadlines are transported, and the actual exhaustion of pivot 3 is preserved: 3 itself does not move. Thus the same bound 132 applies and the same 1,008-profile roof sign check is still the only finite dependency of these two references.
+
+A nonempty real terminal witness appends one exterior point of core mask 223. Its true \(h_5=1\) gives \((N,N_{21},N_{32},N_{64},N_{56},N_{75})=(291,102,60,97,120,131)\), giving 132 on r10; the untransported r9 score on this tape is different. A true nonterminal countercontrol with stable canonical prefix has full masks \((0,0,1,1,7,7,7,23,87,511,55)\), exterior tape in numeric order, \(h=(0,0,0,1,0,1,0,1)\). It gives \(-82\), but does not satisfy the real mode-1 neighborhood exhaustion. As before, transport of an inequality is simpler than unconditional preservation of canonical naming of a witness.
