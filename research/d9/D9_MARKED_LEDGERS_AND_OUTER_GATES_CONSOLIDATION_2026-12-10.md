@@ -12,6 +12,10 @@ Use this entry instead of coequal lists of one-off constructions. The detailed d
 3. **Signed account.** A set of mutually disjoint complete words or a true measure decomposition with one fixed paid score. Store mass \(Z\) and unnormalized marked scores together. A merge is allowed only via a disjoint partition or a validated true-weight allocation; after splitting by a name, the inverse key must recover the account actually charged. The common distinction is not more terminology: `account` means the true sample space; `debt` means the negative part **after** the chosen sum; `donor` means an actual disjoint contribution, not a new kind of slot.
 4. **Native key / independent sign kernel.** A native key is a de-duplicated original coverage obligation. A sign kernel proves a common inequality for one or several such obligations. Counting native keys, structural classes in a kernel, and independent proof-bearing kernels answers three different questions. Paper-by-local-path does not become paper-by-native-key until the source and fixed-path bridge close.
 
+### Round 2: current analytic replacements
+
+[Round 2 shared signed-account applications](./D9_SIGNED_SLOT_ACCOUNT_ROUND2_2026-12-10.md) supersede the older local statuses below. B01 completes both books of the original W6 A02; B02 proves the true position-3 path for all five prefixes; B03 closes the specified W7 double-far reverse run; B04 closes the exact three-order (1,4,2) placement with a direct non-tight base proof. W4 #227 r9/r10 no longer require the 1,008-profile check; r11/r12 still share a different finite guard. W5 #234/#235 share a paper guard; the #230 insertion problem retains its new marked comparison. None of these local replacements changes the width crosswalk without a native-key audit.
+
 ### The three parent lemmas and what they absorb
 
 | Layer | Parent statement | Children now read as instances | Remaining boundary |
