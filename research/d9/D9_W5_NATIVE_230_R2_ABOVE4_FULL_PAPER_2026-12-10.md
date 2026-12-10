@@ -46,7 +46,7 @@ In all three real categories (unpaired, paired, diagonal), both E and L are noni
  \sum_{j=1}^{\min(C,B)}\ \sum_{k=j}^{B}\ \sum_{x=k}^{B}
  \bigl(-E-j\min(L,0)\bigr)_+,
 \]
-where for \(j=k\) use the diagonal row, for \(j<k\le C\) use the paired row, and for \(k>C\) use the unpaired row. Extending each nonnegative summation from the true \(D\) to \(B\), and dropping the old bound \(x\le A\) after substituting \(A=6\), is safe. This step neither selects a new true score nor omits a legal refund; it sums the common scalar debt envelope. To hand-evaluate it, for each starting \(j,k\) take the \(x=k\) term and the positive prefix of the declining arithmetic terms for \(x=k+1,\ldots,B\), with the L contribution stopped once L is nonnegative. The resulting integer sums are:
+where for \(j=k\) use the diagonal row, for \(j<k\le C\) use the paired row, and for \(k>C\) use the unpaired row. Extending each nonnegative summation from the true \(D\) to \(B\), and dropping the old bound \(x\le A\) after substituting \(A=6\), is safe. This keeps each genuinely paired refund in the same subtotal before discarding its surplus, then sums the common scalar debt envelope. To hand-evaluate it, for each starting \(j,k\) take the \(x=k\) term and the positive prefix of the declining arithmetic terms for \(x=k+1,\ldots,B\), with the L contribution stopped once L is nonnegative. The resulting integer sums are:
 
 | \(B\) \ \(C\) | 0 | 1 | 2 | 3 | 4 |
 |---|---:|---:|---:|---:|---:|
