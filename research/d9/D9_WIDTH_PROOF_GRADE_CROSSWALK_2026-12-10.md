@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,401 / 42,719 / 0 in conservative credit, or 11.22% / 88.78% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,441 / 42,679 / 0 in conservative credit, or 11.31% / 88.69% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 single 00 with actual 31 and no pure 02 in the low remainder, or its dual: +40.** [The one-mixed-window paper route](./D9_W6_ONE_REAL_CENTER_ONE_MIXED_DEPTH_PAPER_2026-12-10.md) allows a full mixed window when all four other noncentral marks are 10,01,11,20 (dual for actual 13), paying the extra depth through its at most two genuine incident edges. The two same-type neighboring residuals cancel in the common truth. Exact paper bound is 1157/126; 20 per true orientation after anti-joining older one-deep credit, with no overlap with the actual both-pure-depth-at-least-two theorem.
 
 **Widths four and five: wider native paper rooms, no new whole-width percentage.** Width four #498 r1 has all true h3>0 paper, and in the h3=0, h6,h7,h8>0 complement the entire [true h5=0 room](./D9_W4_NATIVE_498_R1_TRUE_ROOT5_EARLY_PAPER_2026-12-10.md) is now paper without requiring h4=0. Remaining actual h5>0 still requires work. Width five #230 r2 has the [short-tail 3-early room](./D9_W5_NATIVE_230_R2_SHORT_TRUE_TAIL_SHUFFLE_PAPER_2026-12-10.md) on exterior first above 4 and h5,h6≤1, combining both placements of real 2 with the same reserve counted once. Other source routes and wider tails stay at their previous proof grade. Reference or conditioning-slice counts are not whole-width denominators.
 
