@@ -14,7 +14,7 @@ Use this entry instead of coequal lists of one-off constructions. The detailed d
 
 ### Round 2: current analytic replacements
 
-[Round 2 shared signed-account applications](./D9_SIGNED_SLOT_ACCOUNT_ROUND2_2026-12-10.md) supersede the older local statuses below. B01 completes both books of the original W6 A02; B02 proves the true position-3 path for all five prefixes; B03 closes the specified W7 double-far reverse run; B04 closes the exact three-order (1,4,2) placement with a direct non-tight base proof. W4 #227 r9/r10 no longer require the 1,008-profile check; r11/r12 still share a different finite guard. W5 #234/#235 share a paper guard; the #230 insertion problem retains its new marked comparison. None of these local replacements changes the width crosswalk without a native-key audit.
+[Round 2 shared signed-account applications](./D9_SIGNED_SLOT_ACCOUNT_ROUND2_2026-12-10.md) supersede the older local statuses below. B01 completes both books of the original W6 A02; B02 proves the true position-3 path for all five prefixes; B03 closes the specified W7 double-far reverse run; B04 closes the exact three-order (1,4,2) placement with a direct non-tight base proof. W4 #227 r9/r10 no longer require their 1,008-profile check; r11/r12 also have a [separate paper application of the same true hole shift](./D9_W4_NATIVE_227_R11_R12_ROOF_SHIFT_PAPER_2026-12-10.md), with sharp value 219. W5 #234/#235 share a paper guard; the #230 insertion problem retains its new marked comparison. None of these local replacements changes the width crosswalk without a native-key audit.
 
 ### The three parent lemmas and what they absorb
 
