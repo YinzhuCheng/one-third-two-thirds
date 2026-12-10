@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,561 / 42,559 / 0 in conservative credit, or 11.56% / 88.44% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,681 / 42,439 / 0 in conservative credit, or 11.81% / 88.19% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 one true center, two actual 12/21/22 high mixed types: +120.** [The signed two-segment proof](./D9_W6_ONE_REAL_CENTER_TWO_BALANCED_DEEP_MIXED_PAPER_2026-12-10.md) handles the two actual path segments left by the true central mark. It retains the asymmetric 21→12 and 20→12 signed pair costs, and uses exact equality/cancellation of repeated pure windows where both neighbors are genuinely the same type. Five allowed high multisets times 35 low multisets give 175 original profiles, 120 new after excluding 25 already paid by both genuine deep pure wings and 30 old exact-two-deep cases. No general two-high or other-wing case is promoted.
 
 **W5 native #230 r1 is now paper as well as r2.** The [real above-4 release](./D9_W5_NATIVE_230_R1_ABOVE4_FULL_PAPER_2026-12-10.md) removes its 42-regime dependence; the [K-in true original 87 proof](./D9_W5_NATIVE_230_R1_INSIDE_K_FULL_PAPER_2026-12-10.md) removes its own 750-vector common sign guard. Neither uses the r2 78 score. Its original native entrance still matters. Thus both known #230 native references have paper proofs; no whole-width-five claim or denominator change.
 
