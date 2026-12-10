@@ -2,6 +2,8 @@
 
 Original two-chain core masks \((0,0,1,1,2,5,13,47,77)\), marked source \(\#112\) r5 child, literal `012345678`, mode 0, payments \(32+2\cdot43+2\cdot54+87\). Divide the raw signed deficit by three: the score is \(T=[3<2]+2[4<3]+2[5<4]+[8<7]-2\). Source packet SHA is `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`.
 
+> **Proof dependency update.** The [true above-4 release proof](./D9_W5_NATIVE_230_R1_ABOVE4_FULL_PAPER_2026-12-10.md) now replaces the proof-bearing 42-regime verification. The exact slot formulas and true controls here are retained as source arithmetic and archival validation.
+
 **Scope.** Fix an actual exterior order whose first mark \(e_1\) is a true successor of 4, and require 2 and 3 before \(e_1\). Then 0,1,4 are also in gap 0. We sum **all** genuine positions of 5 and 6 in this same exterior, including gap 0. This does not cover cases \(e_1\in P\setminus U(4)\), or a late 2 or 3. Width and the old native scoring rule are not changed.
 
 Use caps \(A=h_7\le6,\ B=h_8\le5,\ L=h_5\le\min(4,A),\ K=h_6\le B\). For the two incomparable tail marks 7 and 8, on any held real word, write \(C(I,J)=|I||J|+|I\cap J|\) and \(F(I,J)=\sum_{i\in I,j\in J}[j\le i]\), with \(I,J\) their genuine subslots. A common subslot has two full named orders, only \(8,7\) earns the new comparison. If both 5 and 6 choose the same exterior gap, their two possible true orders must be summed separately, not averaged.
