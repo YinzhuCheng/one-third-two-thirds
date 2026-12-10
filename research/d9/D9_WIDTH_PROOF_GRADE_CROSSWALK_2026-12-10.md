@@ -10,8 +10,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 872 / 47,248 / 0 in conservative credit, or 1.81% / 98.19% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 13,291 / 11,022 / 0 in conservative credit, or 54.67% / 45.33% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 932 / 47,188 / 0 in conservative credit, or 1.94% / 98.06% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,035 / 1,278 / 0 in conservative credit, or 94.74% / 5.26% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**New disjoint-key crosswalk.** The most recent [capacity-before-scoring and identical-shell paper audit](D9_W7_CAPACITY_CROSSWALK_AND_W6_IDENTICAL_SHELL_PAPER_2026-12-10.md) adds 9,540 width-seven structural exits and 204 genuine signed-guard keys to the earlier 13,291. The current split is 17,826 structural no-score exits and 5,209 keys under a signed paper guard. q233's old 3,795 candidates reduce to 597 after original capacities and to at most 504 after existing all-order paper guards. Width six adds 60 separated identical-shell keys, with 28 crossed analogues explicitly excluded. The bullets below give the historical baseline components, not an alternative current fraction.
 
 - Width 6: after the prior 43,304/48,120 checkpoint, 2,027 both-extremes/no-inner-full keys and the last 2,789 keys (2,118/621/50 with one/two/three inner full windows) moved into common guards, reaching 48,120/48,120. The floor 872 is conservative audited paper credit; the 47,248 residual is *credited at least* structured, not proven intrinsically computational. Later paper signed shells and moment identities have not been assigned new disjoint whole-key credit alone. They can only increase the audited paper floor after their remaining guard and coverage dependencies are met.
 - Width 7: the 13,291 paper floor is the disjoint union of 8,286 source-level no-score exits and 5,005 retained q333 genuine-00 keys. Later 1,303 true-00 separated **window profiles** are not 1,303 automatically new normalized **keys**. The 3,795 q233 keys have a paper interleave repayment step but need whole separated-wall dependency crosswalk for this strict ledger; do not count overlaps or report 85.88% as strict paper credit. Ordinary structured coverage remains complete.
