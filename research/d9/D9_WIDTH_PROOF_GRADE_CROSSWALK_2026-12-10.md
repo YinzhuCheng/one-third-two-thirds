@@ -1,10 +1,29 @@
-# D9: per-width proof-grade crosswalk
+# D9: width 2–10 proof grades, audited snapshot (2026-12-10 JST)
 
-“Structured” includes paper proofs and common finite structural certificates, but not a proof that still signs each original key separately. The percentages for widths 6 and 7 use their own normalized key denominators, not a probability measure on posets. Whole-width theorem statements are reported separately for widths without comparable key denominators.
+D9 means maximum incomparability degree at most nine, and widths below refer to **exact** width. These are proof-route counts, not a probability measure on posets. There is no valid weighted average of the different normalized key spaces.
 
-- Width 1: chains only, outside the nonchain question. Width 2: classical analytic coverage of the full width-two class (Linial; independently strengthened by Sah).
-- Width 3: D9 has an audited structured route over its whole scope; no verified paper-only percentage. The general width-three December 8 preprint is a separate computer-assisted claim, not a paper-only upgrade.
-- Widths 4 and 5: local paper and local shared finite replacements exist; no audited whole-width, deduplicated leaf/route denominator split by exact width. A full terminal sublist is not the whole tree, and a shared width-four/five source row is not two independently covered width cases.
-- Width 6: 872/48,120 (1.81%) conservative paper credit; 42,432/48,120 (88.18%) additional credit from common finite routes, cumulative 43,304/48,120 (89.99%). The original finite proof covers all keys. See [coverage counts](D9_W6_PROOF_GRADE_COVERAGE_2026-12-10.md).
-- Width 7: the ordinary structured theorem covers all 24,313 keys, including the outer bridge. Recount: 8,286 source-level no-score exits are disjoint from 5,005 retained q333 genuine 00 keys with an ordinary paper anchor proof. Thus the strict conservative paper floor is 13,291/24,313 (54.67%); no claim that the additional 11,022 all require arithmetic. Exactly 3,795 retained q233 keys have a paper interleave repayment theorem, but credit at the strict tier also requires its complete separated-wall dependency crosswalk, so not charged at this conservative tier (counting that block would raise the floor to 70.28%). The older 20,881 (85.88%) analytic grouping is not a paper-only percentage. See [source pruning](D9_WIDTH_SEVEN_ORIGINAL_LAW_DEPTH_PRUNING.md), [q233 repayment](D9_WIDTH_SEVEN_Q233_TRUE_NESTED_RETURN.md).
-- Widths 8, 9, 10: each 100% paper coverage in D9, zero additional mixed coverage required. Width 8 uses actual central anchors and two opposite shells; widths 9 and 10 use the blocker/capacity equality case. See [independent paper route](D9_CAPACITY_PRUNING_AND_WIDTH8_PAPER_2026-12-10.md).
+**Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
+
+| Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
+|---|---|---|
+| 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
+| 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
+| 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
+| 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 872 / 47,248 / 0 in conservative credit, or 1.81% / 98.19% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 13,291 / 11,022 / 0 in conservative credit, or 54.67% / 45.33% / 0% |
+| 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
+| 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
+| 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
+
+Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
+
+### Reconciliation and current dependencies
+
+- Width 6: after the prior 43,304/48,120 checkpoint, 2,027 both-extremes/no-inner-full keys and the last 2,789 keys (2,118/621/50 with one/two/three inner full windows) moved into common guards, reaching 48,120/48,120. The floor 872 is conservative audited paper credit; the 47,248 residual is *credited at least* structured, not proven intrinsically computational. Later paper signed shells and moment identities have not been assigned new disjoint whole-key credit alone. They can only increase the audited paper floor after their remaining guard and coverage dependencies are met.
+- Width 7: the 13,291 paper floor is the disjoint union of 8,286 source-level no-score exits and 5,005 retained q333 genuine-00 keys. Later 1,303 true-00 separated **window profiles** are not 1,303 automatically new normalized **keys**. The 3,795 q233 keys have a paper interleave repayment step but need whole separated-wall dependency crosswalk for this strict ledger; do not count overlaps or report 85.88% as strict paper credit. Ordinary structured coverage remains complete.
+- Width 3: the actual route includes an outer reduction, 26 complete two-layer shapes, 1,024 fixed candidate sequences in the three-minimum branch, sixteen two-minimum private-fork scores, and native root/entry guards. Those counts are different levels of the same proof, not an additive denominator. Continuation 083 has additional verified local paper replacements.
+- Width 4: #352 r2 and r4 have native paper results (sharp 444 and 309); r3's wider common guard has sharp 1068, with a remaining finite native residue. #227 r2 reuses r1 by a full exterior-incidence transport; it inherits the base finite guard. This is local work, not a new whole-width completion.
+- Width 5: #107 all eight native references are checked in four shared score proofs. #110/#112 r3 use one exact marked insertion law with two actual predecessor regimes, with raw minima 324 and 195. #112 r2 is a separate tight guard (root arithmetic min 9 on 28,998 legal monotone scopes; native source final closeout tracked separately). None creates a new denominator.
+- For width 4/5 exact fractions, publish a source crosswalk of earliest-disjoint reachable native routes, distinguish retained terminal and nonterminal guards, prove exact-width membership, and count shared references only once per covered scope. Then classify the *weakest necessary* assumption on each whole route, not how many proof steps were hand-derived.
+- Widths 8–10: see [independent high-width paper route](D9_CAPACITY_PRUNING_AND_WIDTH8_PAPER_2026-12-10.md). Width 2: see [Linial](https://doi.org/10.1137/0213049).
