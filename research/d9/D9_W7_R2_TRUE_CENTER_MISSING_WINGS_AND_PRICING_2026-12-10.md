@@ -35,3 +35,21 @@ Consequently \(C\le7Z/34\). A pair containing a real 00 has zero anchored residu
 ### Extra-anchor extension
 
 The proof is written with one designated 00, not with a requirement that every factor of P be nonempty-wing. With another real 00, reserve non-00 labels for residuals and allow its actual center-only factor c inside P. The capacity resulting in l+r=2+q still works: among four remaining factors at most 2−q are mixed, and every other factor (including 00) omits **at least** one of the nearest gaps (00 omits both). With reserved 30/12, at most one remaining depth-three factor is possible; if 21 is present, 20 and 11 cannot occur and 02 occurs at most once; if 21 is absent, 20,11,02 each occur at most once. Thus the required "at least one depth at most one" includes 00, and the same improved beta bound remains valid. All pair classes, true weight and common denominator remain unchanged. This supplies the 335 formerly finite two-anchor missing-wing profiles without a new table. A true intersection or an added artificial label cannot be substituted for any of these factors.
+
+
+## No-00 Q1: remove fixed-endpoint loops from the check, not the whole finite dependency
+
+For each fixed real wing allocation, form the ordinary or combined signed moment T on its one true centered-subset weight before taking any maxima. Define \(H_i=\sum_jT_{ij}, h_i=H_i/7,\ A_{ij}=7T_{ij}-H_i+H_j,\ r_i=\max_jA_{ij}, c_i=-\min_jA_{ij}\) (include zero diagonal). Write \(\Delta=\max_i h_i-\min_i h_i\). The legal-edge residual in the original initial price is \(A_{ij}\) internally, \(6A_{sj}/7+h_j\) on the first row, and \(6A_{it}/7-h_i\) on the final column; the direct s→t edge is absent. Dropping the terminal row and initial column from the price, taking coarse full extrema for the rest, and grouping the end corrections gives \(B_0\le U\le\min(\Phi,\Psi)\), with
+\[
+\Phi=\frac{54}{7}\Delta+\frac12\sum_i(r_i+c_i),
+\]
+\[
+\Psi=\frac12\sum_i(r_i+c_i+|h_i|)+\frac12\Delta+
+\max_i(6h_i-|h_i|/2-c_i/2-r_i/14)+
+\max_i(-6h_i-|h_i|/2-r_i/2-c_i/14).
+\]
+For \(\Phi\) use \(\sum |h_i|\le24\Delta/7\) by the zero sum, separating positive from negative signs, and \(6(h_s-h_t)-(|h_s|+|h_t|)/2\le11\Delta/2\). For \(\Psi\), retain each removed endpoint's incident extremum credit. These are bounds on the original price, not new matching optimization.
+
+* On the subfamily where the two 11 labels occupy the nearest opposite wing gaps and all pure labels also choose those two gaps, depth-box interpolation and 28 same-gap-symmetry vertex classes on both actual weights give \(\Phi/Z\le3010195/340648<9\). This is a structured hybrid replacement for that subfamily, not the full original paper question. Independently replayed 56 vertex/weight evaluations by direct named subset moments.
+* Additional independent check of the new, endpoint-free budget: on 12690 genuine window/wing profiles (12468 both occupied wings and 222 one-wing) for both original weights, exact \(\max \Psi/Z=709227/62006<12\). This uses one matrix and one scalar test per weight, with no fixed-endpoint enumeration, no optimization, and no row update. Exact calculation uses \(14\Psi=7\sum(r_i+c_i)+\sum|H_i|+\max H_i-\min H_i+\max_i(12H_i-|H_i|-7c_i-r_i)+\max_i(-12H_i-|H_i|-7r_i-c_i)\). Reproducible generation: all multisets of seven pairs (truthful non-00 depth≤3 window type, one of its actual exterior wing gaps), with true capacities; moments sum the 128 named wing-retention subsets with the true factorials and original indicator for all pure labels retained. Max is on combined weight, window/gap profile \((01,4),(02,4),(03,4),(11,2),(11,4),(20,1),(30,1)\), where \(Z=106296,\ 14\Psi=17021448\). This is finite evidence for the endpoint-free scalar guard, not less proof-bearing coverage or an all-paper result.
+* The previous \(43/4\) failure of a coarse endpoint envelope is not a failure of actual price; removing tail-row contributions from **other columns'** maxima gives a useful analytical refinement. The stricter budget is no longer required to pay all higher crossed orders: [Q3's common-depth ledger](D9_W8_TO_W7_MECHANISM_LEDGER_2026-12-10.md) makes \(12Z_{01}\) sufficient with positive reserve. A meaningful next challenge is an analytic bound for this new scalar budget, not another endpoint sweep.
