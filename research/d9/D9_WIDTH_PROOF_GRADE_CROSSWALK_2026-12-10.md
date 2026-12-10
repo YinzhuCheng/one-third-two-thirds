@@ -20,6 +20,9 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Reconciliation and current dependencies
 
+**W4/W5 original reference milestones.** The [final #227 r1/r2 score replacement](./D9_W4_NATIVE_227_R1_R2_ROOF_BANK_PAPER_2026-12-10.md) leaves all 12 immediate native #227 scores on paper, with its 63 nonterminal continuations and global width-four denominator separately tracked. The [W5 #230 r1 rejoin](./D9_W5_NATIVE_230_R1_LATE_SHUFFLE_AND_SOURCE_REJOIN_2026-12-10.md) closes the native score with two paper late slices and the two existing shared finite subguards; it is structured finite, not pure paper. Neither changes a whole-width percentage.
+
+
 **C02 rejoin: 12 whole width-six keys added.** [The common signed moment price](./D9_W6_C02_TRUE_ORDER_COMMON_PRICE_2026-12-10.md) settles three true multisets on the two cuts q3444 and q4444, with their three genuine reflections in each cut. It covers every fixed labeled path after merging the actual exterior scores. Every new key has at least three nonshallow labels, outside the earlier tracked pure-paper buckets, including the separated two-deep result. Old local B01/B02 partial credit is not accumulated per wing, path, or test. The width-six baseline stays 48,120 normalized keys.
 
  
