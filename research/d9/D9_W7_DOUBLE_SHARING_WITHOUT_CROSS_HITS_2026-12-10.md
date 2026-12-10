@@ -12,3 +12,6 @@ Take each exterior side an antichain of five, all L below all R, with actual inc
  z: (125,∅)   q: (12,4)    t: (145,∅)
 ```
 Under true lower order L5,L4,L3,L2,L1 and upper order R1,…,R5, this is a genuine width-seven, maximum incomparability-degree-nine poset, visible depth families 02,02,11,11,20,20,10. Both share and both cross-hit (α=ν=L5, β=μ=R4). Full count 225681620, x<y count 128178976, so this example is balanced, not a conjecture counterexample. It rules out excluding cross-hits merely by saturation; the actual common blocker event geometry needs new work.
+
+## One-cross-hit subcase with a visible opposite blocker
+If μ=β but ν=L2, the original left argument can still be applied. Since α≠ν, α<r<β. Also Pred(q) is contained in Pred(r) (q misses L1,L2 whereas r misses just L2 on the lower side); r has only one directional blocker for r<q, namely β. Use r, instead of y or w, to bound D={β<q}: exchange β,q in D, with their real predecessor/successor conditions as before, yielding P(D)<1/6 under no-balance. α<R1 via q and α<β via r, so α below all uppers again. The three-account injection forces P(E)<1/6 or already contradicts no-balance. The dual no-cross-hit argument applies because ν≠α and forces P(F)<1/6, finishing. Thus the remaining exactly-one-hit left case requires ν not in {α,L1,L2}. No claim about two simultaneous cross-hits.
