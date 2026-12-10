@@ -44,3 +44,26 @@ Each center reserve dominates its entire optional bill. For example an unbounded
 ## Native credit
 
 For the three remaining nonzero names (excluding 40 and 04) the valid native q4444 counts by number of deep names \(0,1,2,3\) are \(10,54,114,98\). These are 276 keys with exactly one anchor and the actual two pure full extremes, disjoint from the previous two-or-more-center upgrade and earlier C02/shoulder examples (which had no 00). None is in the at-most-one-deep or exact-two-deep-four-type historical buckets because both 40 and 04 are present. Thus **276 new native paper keys**. This does not extend the proof to other single-anchor types.
+
+
+## Extension to any real pure depth at least 3 on each side
+
+The same proof does not require both chosen extrema to be full, only coordinatewise true interval extremes. Let \(d_L,d_R\in\{3,4\}\) be the actual deepest pure depth on each side, and choose a real window of each depth and the actual 00. Every mixed real window has each side depth at most 3, and there is no purer farther endpoint on the corresponding side by the choice. Thus \((d_L,0)\) and \((0,d_R)\), not replacements for them, are the two valid true price anchors. Reflection pairs the two asymmetric choices without quotienting their native keys.
+
+The fixed-window rule above is unchanged. Fix an actual shallow seed if the other three are shallow (any one of 10/01/11 suffices here); fix the actual deep name if there is one; and fix two actual deep names if there are two or three. For three deep extras select a pair with one mixed name or two same-side pure names. A fixed actual deepest 30 means there is no unprocessed 40, while a fixed real 40 is unique; likewise on the right. Hence the very same last unprocessed gap union \(1,\ldots,7\) remains valid. The moment coefficient formula is unchanged, except for the indicated actual lengths of the two deepest pure factors. The following slightly enlarged **independent** reserve/bill bounds hold uniformly for both depths in \(\{3,4\}\), with the same arithmetic identities and real capacities:
+
+| Fixed non-anchor choice | Uniform center reserve | Uniform optional bill |
+|---|---:|---:|
+| One genuine shallow seed (all three extras shallow) | 119760 | 65196 |
+| One genuine deep, two leftover shallows | 130272 | 128320 |
+| Active two-deep pair with one leftover shallow | 147904 | 75604 |
+| Same-side pure pair, one arbitrary leftover | 168408 | 146236 |
+| Mixed pair, one arbitrary leftover | 249376 | 136472 |
+| Pure depth 2 / mixed depth 3 | 191984 | 124076 |
+| Pure depth 2 / mixed depth 4 | 196876 | 159034 |
+| Pure depth 3 / mixed depth 3 | 202964 | 163198 |
+| Pure depth 3 / mixed depth 4 | 209312 | 200476 |
+
+The numbers use the width-six \(14!\)-scaled masses and \(4(28Z-3H)\) reserves above. In particular all displayed arithmetic is the same explicit fixed cofactor method, not a second scoring search. Independent polynomial and named-slot expansions agree. D9 adjacency says a remaining near-full pure on the same side is allowed only to the extent of that side's two real near-full/full budget; it does not forbid a second actual 30 or 03 when the adjacent types leave room. Such real repeated roles are kept when bounding the table.
+
+Native q4444 has 276 genuine admissible exactly-one-center keys for each actual pair of deepest pure depths \((3,3),(3,4),(4,3),(4,4)\). The previous argument credited the final 276 only. The first three choices are disjoint and add **828** more to this common single-center route. None is in the original two-deep quartet (this family actually uses a 30/40 and a 03/04), and no key with two or more real centers is repeated.
