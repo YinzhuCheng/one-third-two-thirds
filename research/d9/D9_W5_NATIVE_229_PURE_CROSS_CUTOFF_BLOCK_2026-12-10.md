@@ -11,7 +11,7 @@ Use native core masks \((0,0,1,1,2,5,13,47,47)\), fixed exterior order \(e_1,e_2
 
 The donor has 5 instead before \(e_1\) in any true hole after its marked predecessor 2, and leaves 6 just after \(e_k\) in its original gap. There is no exterior predecessor of 5 because the native core is an ideal, and its true exterior successors remain after it. Within the core its only predecessors are 0,2; it is incomparable with 6. Deleting 5 in a donor recovers the original early four-name order and the old gap shared with 6. Pool early orders under swapping 2 and 3. This defines disjoint accounts on this tape, even across different \(k\): the true gap of 6 recovers \(k\). There are at most two source retained words for a fixed early order and \(k\), according to the old order of 5 and 6. Sources have 5 after at least one exterior mark, donors before the first.
 
-Let \(a,b\) denote the two true lengths of the available intervals for returning labels 7 and 8 when 5 comes first in the old late gap, and \(m=\min(a,b)\). Both intervals have the same actual lower end, but their upper ends are individual true exterior deadlines. A nonempty source has \(a,b\ge1\). The latest allowable hole is at most \(6+h_i\le12\) for \(i=7,8\), and the initial hole in the source is \(k+5\). Thus \(a,b\le8-k\). The cap for delayed 5 gives \(k\le5\), obtained directly from its 4 core incomparabilities. These are true upper bounds, not equal-deadline assumptions.
+Let \(a,b\) denote the two true lengths of the available intervals for returning labels 7 and 8 when 5 comes first in the old late gap, and \(m=\min(a,b)\). Both intervals have the same actual lower end, but their upper ends are individual true exterior deadlines. A nonempty source has \(a,b\ge1\). The latest allowable hole is at most \(6+h_i\le12\) for \(i=7,8\), and the initial hole in the source is \(k+5\). Thus \(a,b\le8-k\). The cap for delayed 6 gives \(k\le4\), obtained directly from its 5 core incomparabilities. These are true upper bounds, not equal-deadline assumptions.
 
 For 4 the legal holes run from just after 1 up to just before \(e_j\). In the source they are strictly before both return intervals; the combined multiplicity for the two old 5/6 orders is
 \[
@@ -46,4 +46,23 @@ using \(ab+m\le(9-k)(a+b)/2\). For \(j=1\), \(D\ge E\), so the third row is leas
 \]
 by \(a,b\le7\). Thus every account closes independently, with unequal deadlines and arbitrary allowed exterior tail.
 
-The old true fixture with \(k=j=2,\ a=b=6\) gives four balances 180,108,144,324, and sums to 756. The mechanism covers parameters, not just that fixture. It does not claim tapes where 4 has no successor among the crossed exterior points, earlier exterior constraints split the early four names, or 5 and 6 are not in the same old true gap. No exact-width coverage upgrade is claimed.
+The old true fixture with \(k=j=2,\ a=b=6\) gives four balances 180,108,144,324, and sums to 756. The mechanism covers parameters, not just that fixture. The preceding formula does not cover later deadlines for 4; the next section covers those. Earlier exterior constraints splitting the four early names and different old true gaps for 5,6 remain outside scope. No exact-width coverage upgrade is claimed.
+
+
+## Extension: the deadline of 4 may instead be later
+
+If the first actual exterior successor of 4 is \(e_j\) with \(j>k\), its last hole is \(G=j+5\) in source and donor. If 4 has no exterior successor, use \(j=1+\) the tape length as a hole-count endpoint only, not as an added exterior label. The D9 cap \(h_4\le2\) implies \(j\le3\). For a nonempty source both twins have \(h_i\ge k\), so \(a,b\ge2\).
+
+Put \(s=a+b\). The preceding rank calculation now gives the following coefficients of \((C,D,E)\), before accounting for the overlap of returning 4 with the old return interval of the twins:
+| Orders | \(G=7\) | \(G=8\) |
+|---|---:|---:|
+| 0123 / 0132 |\((-3,4,3)\)|\((-4,5,4)\)|
+| 0213 / 0312 |\((-4,4,3)\)|\((-5,5,4)\)|
+| 0231 / 0321 |\((-4,5,6)\)|\((-5,7,8)\)|
+| 1023 / 1032 |\((-2,5,3)\)|\((-3,6,4)\)|
+
+In all four buckets just one early order has \(W=1\). In a source whose 5 occurs at rank \(r=k+5\) or \(k+6\), each hole \(g\ge r\) adds \(W\) with the *full* double return weight for that hole. For \(j=k+1\) the two counts are 2 and 1, inside both twin true intervals. Writing \(C_7=ab+m,\ C_8=ab-s+m,\ E_7=s+2,\ E_8=s\) for the two source weights and increments, add \(2(C_7+E_7)+(C_8+E_8)=3ab+2s+3m+4\). The least bucket for \((k,j)=(1,2)\) gives \(-ab+13s-m+24\); for \((k,j)=(2,3)\) it gives \(-2ab+21s-2m+58\). Both are positive from \(a,b\le8-k\).
+
+For the last case \((k,j)=(1,3)\), the nominal source correction is \(3(C_7+E_7)+2(C_8+E_8)=5ab+3s+5m+6\); the least nominal balance is \(17s+32\). A twin's earlier true deadline can exclude only hole 8 from this nominal overlap. Undo at most \(E_7+E_8=2s+2\) in the source. In the target only \(W=1\) can contribute to that hole, hence \(r_2\ge3\) and there are at most two insertions of 5; undo at most \(2E=2(s+4)\). The actual balance therefore stays at least \(13s+22>0\). This includes a genuine tape ending at \(e_2\) without adding any new point.
+
+Together these cases cover every actual 4 cutoff for the stated early-four / late-same-gap occupancy pattern. They do not claim a full-width or full-#229 paper proof.
