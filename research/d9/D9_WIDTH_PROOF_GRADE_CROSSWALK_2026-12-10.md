@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,347 / 966 / 0 in conservative credit, or 96.03% / 3.97% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,415 / 898 / 0 in conservative credit, or 96.31% / 3.69% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -20,7 +20,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Reconciliation and current dependencies
 
-**C01/B03: +80 further native width-seven keys.** [The true Pareto cofactor reserve](./D9_W7_B03_TWO_FAR_TRUE_PARETO_RESERVE_2026-12-10.md) discharges the full q233 score for all actual paths and wing allocations in the 44 left and 44 right original sets (8 shared). The leftmost true pure role is fixed for the upper price, and a second true mixed candidate is admitted when the far-right pure window does not dominate it. Native reconstruction matches the frozen C01 direct set exactly; all 80 were still structured and are disjoint from the earlier 24 on the two different cuts. Structural exits remain 17,826; paper scoring keys are now 5,521.
+**C01/B03: +80 further native width-seven keys.** [The true Pareto cofactor reserve](./D9_W7_B03_TWO_FAR_TRUE_PARETO_RESERVE_2026-12-10.md) discharges the full q233 score for all actual paths and wing allocations in the 44 left and 44 right original sets (8 shared). The leftmost true pure role is fixed for the upper price, and a second true mixed candidate is admitted when the far-right pure window does not dominate it. Native reconstruction matches the frozen C01 direct set exactly; all 80 were still structured and are disjoint from the earlier 24 on the two different cuts. The same explicit positive separated reserve, without charging the optional order, directly transports to q333: 68 further old residual keys, anti-joined against its 12 already-credited two-deep multisets. Structural exits remain 17,826; paper scoring keys are now 5,589.
 
 **C01/B04: all 24 true keys paper, +22 after the first pair.** The [true-extreme cofactor reserve](./D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md) takes the entire named exterior law at every fixed path and proves one uniform analytic budget for the 12 actual q223 multisets and 12 q133 physical reflections. Its native set is exactly the previously audited B04 set; the first two are already counted in the earlier C01 rejoin below. The active wide-seven structural exits stay 17,826, the confirmed paper score count rises to 5,441, and remaining structured native keys are 1,046.
 
