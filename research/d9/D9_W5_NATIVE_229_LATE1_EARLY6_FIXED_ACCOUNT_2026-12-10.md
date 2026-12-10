@@ -59,7 +59,7 @@ Hold the full real exterior and the actual late position of 6. None of 4,7,8 is 
 The unclosed original entrance is now the first actual exterior point strictly above 4 **with 6 not already early**. Keep the original positive finite proof for that remainder until replaced; the \(e_1\in K\) proof does not rely on its balance.
 
 
-## Complete native #229 paper sign: the entrance outside \(K\)
+## Complete paper sign for native #229 refs 1–2: the entrance outside \(K\)
 
 The remaining real entrance is \(4<e_1\) with 6 late. Fix the true exterior tape and the **exterior gap** of 6 throughout the argument. If 3 is late, \([4<3]=1\); if 3 is early and 2 is late, \([3<2]=1\). In both cases the actual word has \(T\ge0\). These words are not charged a donor.
 
@@ -69,4 +69,7 @@ At each true late 5 position, the genuine early comparison reduces to the two st
 
 For strictness on the whole held account, begin with any complete true word in it. Move the named lower ideal \(\{0,2,3\}\) to the beginning in order 0,2,3, without moving any other label. This preserves every relation, the original exterior order and the exterior gap of 6. It produces a nonempty early 2/3 account with the same key, and the early 5 pool in turn is nonempty because legally moving 5 earlier (after 2) preserves every real deadline. These are existence arguments for strictness, not multivalued injections that spend any mass.
 
-**Result.** On each nonempty true exterior-order fiber of either native #229 reference, the fixed score is positive on paper. Use: empty exterior (all early), 6 early (both release accounts), first exterior in \(K\) and 6 late (three early stems), or first exterior strictly above 4 and 6 late (the argument above). The two last entrances are disjoint, and the remaining late 2/3 words in the last entrance are individually nonnegative. Therefore the prior 34,215-signature guard is no longer a proof dependency for these two original references. It remains useful as independent evidence and is not erased. This is a native proof-grade upgrade for two references sharing one score, not a width-5 denominator or completion of the alternative release masks 109/111.
+**Result.** On each nonempty true exterior-order fiber of either of the first two native #229 references, the fixed score is positive on paper. Use: empty exterior (all early), 6 early (both release accounts), first exterior in \(K\) and 6 late (three early stems), or first exterior strictly above 4 and 6 late (the argument above). The two last entrances are disjoint, and the remaining late 2/3 words in the last entrance are individually nonnegative. Therefore the prior 34,215-signature guard is no longer a proof dependency for these two original references. It remains useful as independent evidence and is not erased. This is a native proof-grade upgrade for two references sharing one score, not a width-5 denominator or completion of the alternative release masks 109/111.
+
+
+**Native scope clarification.** This proof closes only refs 1–2, which share the same score. The original bank also has a [third reference with a different score](./D9_W5_NATIVE_229_R3_SOURCE_AND_TWO_PAPER_ROOMS_2026-12-10.md); do not infer that this note closes it.
