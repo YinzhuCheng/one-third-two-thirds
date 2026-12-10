@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,245 / 1,068 / 0 in conservative credit, or 95.61% / 4.39% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,267 / 1,046 / 0 in conservative credit, or 95.70% / 4.30% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**C01/B04: all 24 true keys paper, +22 after the first pair.** The [true-extreme cofactor reserve](./D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md) takes the entire named exterior law at every fixed path and proves one uniform analytic budget for the 12 actual q223 multisets and 12 q133 physical reflections. Its native set is exactly the previously audited B04 set; the first two are already counted in the earlier C01 rejoin below. The active wide-seven structural exits stay 17,826, the confirmed paper score count rises to 5,441, and remaining structured native keys are 1,046.
 
 **W6: 60 more keys from the actual two-shoulder family.** [The common cofactor reserve](./D9_W6_BOTH_REAL_SHOULDERS_SHARED_COFACTOR_2026-12-10.md) uses the actual 40 and 04 as price extremes and charges one left support increment only after keeping the true price under the full word. It covers the six legal insertion-window types with the original five marks 40,10,31,13,04, every one of their five true cuts, and actual orientation reflection (60 distinct keys). They do not meet any old shallow/one-deep/two-deep bucket or the three earlier C02 multisets credited below. Counts remain proof-route counts.
 
