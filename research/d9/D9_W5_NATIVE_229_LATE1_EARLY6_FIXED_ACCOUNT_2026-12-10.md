@@ -1,4 +1,4 @@
-# W5 native #229: all relative placements of 5 when 1 is late and 6 early
+# W5 native #229: complete early-6 guard by actual release of 1
 
 **Paper result.** Fix the real exterior tape and assume the actual labels \(0,2,3,6\) are before the first exterior point, with 1 after it. Then the entire signed score \(T=N_{32}+N_{43}+N_{54}-N\) of these held accounts is nonnegative, with strict surplus for every nonempty family containing actual debt. The result only uses this real positional condition; it does not assume it is inherited by other native routes. Both genuine twin deadlines are retained.
 
@@ -24,3 +24,20 @@ If \(t=i\), the same-gap order \(5<1\) pays \(C_0+E_0\) at the first true 4-hole
 
 
 **Sharp real budget.** Append the exterior masks \((77,607,1631,607,607,15999)\) in numeric order to the same core. The true deadlines are \((0,1,0,0,1,5,0,6,6)\), and the true width and degree are 5 and 9. In the account holding 1 in gap 1, \(t=i=1\) and \(a=b=6\). The two same-gap orders pay 56 and 14 respectively, while the four subsequent 5 gaps give actual debits 30,20,12,6. The joint surplus is exactly 2; using just the first same-gap order would fail by 12.
+
+
+## The complementary account: 1, too, precedes the first exterior point
+
+Assume that \(0,2,3,6\) are all early. When 1 is early, allow all its true early holes and all positions of 5 simultaneously. Use no late-1 donors from the preceding proof. Deleting 1 and 5 recovers the early backbone 0236 or 0326 and the real exterior order. These two backbone orders are legal partners on that exterior order (they respect the shared release of 6). The 1/5 pair and the returns of 4,7,8 still use actual deadlines, not equal weight across retained words.
+
+First restrict to the 4 holes before the first external mark. If 5 is early, the only possible orders on \(0,2,3,5,6\) are
+\[
+02536,\quad 02356,\quad 02365,\quad 03256,\quad 03265.
+\]
+Let \(s_3,s_5\) be the ranks in such a five-name order and \(W=[3<2]\). Inserting 1 in one of its six early positions gives ranks \(r_1,r_3,r_5\). Summing the score \(W+[g<r_3]+[g\ge r_5]-1\) over actual early 4 holes \(g=r_1,\dots,6\) gives \((7-r_1)W+(r_3-r_1)_+-(r_5-r_1)_+\). Sum over the 1 positions: the unweighted coefficients become \(21W+\operatorname{tri}(s_3)-\operatorname{tri}(s_5)\), where \(\operatorname{tri}(u)=u(u+1)/2\). The five terms are \(4,-4,-9,14,9\), totaling 14. For use with real weights, distinguish releases at hole 5 or 6 for the twins. Release 5 occurs precisely in the three orders ending in 6 when 1 is not inserted after it. The first two contributions cancel, and the fourth gives \(14-1=13\); the remaining coefficient at release 6 is \(1\). Both are nonnegative, so these coefficients give at least \(14C_0\) with \(C_0=ab+\min(a,b)\) at release 6. The release-5 mass is no smaller. The actual coincident-hole correction to the weight is nonnegative here: at or beyond the release the sign is just \(W\). Any further 4-hole up through the \(l\)-th exterior point contributes another \(12C_0\) if it belongs to both actual twin intervals; there are two \(W=1\) five-name orders, each with six actual 1 positions.
+
+Now let 5 be in the real \(j\)-th exterior gap after the initial five labels, \(j\ge1\). Write \(t=h_4\le2\). Before 5, its pair across the two backbone orders has actual 4-gap score \(+1,0,-1\) according as 4 is earlier than both of 2/3, between them, or later than both. After 5 the pair score is \(+1\) and need not be used. With 1 inserted at actual rank \(r\) in the early five-name block, and \(x<y\) the two actual 2/3 ranks, the before-5 coefficient is bounded below by \((x-r)_++\max(r,y)-(6+t)\). Summing over the five actual 1 positions gives \(3+21-5(6+t)=-(6+5t)\); counting hypothetical additional before-5 holes only adds negative terms. The return mass in each real before-5 hole is \(C_j=(a-j)(b-j)+\min(a,b)-j\) if the late release is legitimate, zero otherwise. Bounds are \(a,b\le7\) and \(j\le5\). For \(a\le b\) every ratio \(C_j/C_0=((a-j)/a)((b-j+1)/(b+1))\) is nondecreasing in the two actual lengths on its positive support. The total is therefore less than 2, attained at a ratio of \(110/56\) in the unrestricted maximal lengths.
+
+If a genuine \(j\ge t\) with \(j\ge1\) is present, both twin intervals allow the \(t\) extra early-donor 4 holes up to that true cutoff. Total donor at least \((14+12t)C_0\) pays the loss at most \((12+10t)C_0\). If the largest genuinely late \(j\) is below \(t\), the only nontrivial case is \(t=2,j_{\max}=1\). Use the first extra 4-hole, giving donor at least \(26C_0\) and loss at most \(16C_1\). With no genuine late source, the early donor is already nonnegative. Both branches are strict for actual nonempty debt accounts.
+
+Together the two cases now cover **every** genuine account with \(0,2,3,6\) before the first true exterior point, regardless of 1 and 5. In the empty-exterior case all labels are early and the same calculation applies with \(t=0\). This does not infer that 6 is always early in the native problem. The allocation never uses an account with 6 outside the early gap.
