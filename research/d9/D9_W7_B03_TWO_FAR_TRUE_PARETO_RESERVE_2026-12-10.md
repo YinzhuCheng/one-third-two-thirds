@@ -48,3 +48,32 @@ These are fixed support monomials of three common polynomials. Their reserve ine
 ## Exact original key set
 
 The three right counts give \(12,16,16\) genuine left-oriented keys by the capacity exclusions above, total 44. Physical reflection \(ab\mapsto ba\) fixes the cut q233 and reverses the same marked path; it gives 44 right-oriented keys, 8 in common, so the resulting 80 distinct keys are exactly the B03 direct set from the C01 original directory audit. Each has a shallow mark and at least two mixed marks, passes the true adjacent capacities, and is on the nonseparated cut q233. It is outside all old pure buckets (including the separated two-deep theorem), and distinct from the C01 B04 proof at q223 and q133. All 80 are therefore additional full paper keys. **Genuine q333 consequence.** The same reserve bounds the separated account by itself: its bound was obtained by subtracting the entire possible additional debt (80Z_+), so removing that charge only increases it. This is a direct consequence of the inequality, not an inference from positivity of an arbitrary pooled account. Each of the 80 multisets has a valid native separated q333 cut. Twelve have exactly two deep labels and already belong to the old separated two-deep paper theorem; the remaining 68 have at least three deep labels and are the exact C01 q333 same-law residual set. These add 68 different full native paper keys, with no new moment check. A cut with an additional nonempty physical order beyond LLULUU still needs a new budget; a particular old B03 wing geometry cannot justify treating it as empty in the complete native law.
+
+
+## All other admissible cuts of the same original B03 window multisets
+
+For a true left-oriented template the native cut condition leaves only q222, q223, q233, q333 if a left shallow 10 is present. If 10 is absent, there are three pure right marks, at least one right 01; the cuts are q133, q233, q333. The \(\{a_i,b_i\}\) constraints may exclude some of those cuts, as checked below. Physical reflection transports them to the corresponding right templates. Our common separated price stays unchanged. Only the added *actual masses* enter its budget.
+
+The three extra words, relative to the existing one-interleaving bound, have smaller true allowed supports. For each word the following are baseline supports for roles of type \(20,11,10,01\), and the real gap additions for flags \(u,b,c,d\). Flag \(x\) always adds gap0 for its real far-left window. A blank set means no legal gap, not a virtual central point.
+\[
+\begin{array}{c|cccc|cccc}
+ &20&11&10&01&u&b&c&d\\
+\texttt{LLUULU}&[1,2]&[2,3]&2&\varnothing&\{4,5\}&5&5&6\\
+\texttt{LLUUUL}&[1,2]&[2,3]&2&\varnothing&4&\varnothing&\varnothing&6\\
+\texttt{LULLUU}&1&[3,4]&\varnothing&4&5&5&5&6
+\end{array}
+\]
+These come from \(I_{ab}=[\operatorname{pos}L_{3-a},\operatorname{pos}U_{b+1}-1]\) in the *actual* word. For example, in LLUULU the mixed 12 gains both gaps 4 and 5 relative to 11, and the pure 02 can use only gap 5 rather than an imagined gap before its true lower bound.
+
+The q223 reserve subtracts \(1120\) times the mass of LLUULU from the corresponding q233 coefficient charges. The q222 reserve subtracts the same for LLUULU and LLUUUL. The q133 reserve subtracts \(1120\) times the LULLUU mass. These updates alter **only** the true mass polynomial, not the separated matrix, endpoint price, or original path. Expand the displayed linear length supports using the same fixed gamma functional (and the same flag basis as above); deduct each optional component's negative charge at most once. The uniform lower bounds on \(14(40Z-3H)\) under these conservative envelopes are:
+\[
+\begin{array}{c|rrr}
+r& q223&q222&q133\\
+1&4268064&2110944&9449184\\
+2&3409224&3409224&5314344\\
+3&6188142&6188142&4832942
+\end{array}
+\]
+Some cells simply certify a wider formal coefficient envelope than the set of native keys; only actual admissible keys are counted. As a check, the sums of all nonnegative mass coefficients for the three extra words are, by \(r=1,2,3\), \((4626,1926,0),(1701,0,0),(0,0,1290)\). The exact coefficients are obtained by the single prescribed product integral, verified independently on all true tuples against their actual endpoint positions. No extra order is treated as empty merely because a particular wing placement vanishes.
+
+There are 216 genuine normalized B03-family keys across all these cuts and their true reflections: 80 at q233, 80 at q333, 24 at q223, 24 at q133, and four each at q222/q033. The last four cuts add 32 beyond current paper credit: 12 each at q223/q133 and four each at q222/q033. The other 24 at q223/q133 are precisely the already counted B04 keys; none of the new ones has a star/no-shallow, 00, one-deep, non-capacity, or single-mixed old-paper exit. This includes all the remaining C01 locally hit keys and eight additional original keys. Across the whole B03+reflection family the only other previously paper overlap is the separately recorded 12 two-deep q333 keys. These are native key comparisons, not counts of exterior chambers.
