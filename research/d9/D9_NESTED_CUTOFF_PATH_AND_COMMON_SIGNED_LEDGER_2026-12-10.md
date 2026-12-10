@@ -43,3 +43,16 @@ The same two-accumulator proof is also the shared finite mechanism for the relev
 ## M3. Relation to width 7 and width 6
 
 M1 shares the principle “keep the true occupants and their insertion multiplicities before averaging,” not the hypothesis “all windows have one opening and nested closing deadlines,” with the [wide-window anchor ledger](D9_W8_TO_W7_MECHANISM_LEDGER_2026-12-10.md). That ledger removes 510/1303 real-00 profile checks with a different sufficient condition (true central reserve and overlap moments). Do not apply M1's extremizer to weighted six-point paths; even the unweighted six-label case above fails. For width 6, it is safer to reuse the signed account and test which actual cuts form disjoint solvable blocks than to sort all windows by one endpoint.
+
+
+## #352 r1: two early-gate arms now paper
+
+This is a partial proof upgrade, not a change to the scope or margin of the all-cap certificate above. When h6=0 or h7=0, real predecessors force 0,1,2,3 before the first exterior point. If 5 is late, exchange the two early labels 2,3 before that point; their swap is legal (any early 4 depends only on 1; labels 6,7,8 compare symmetrically with 2,3). Averaging \(2[3<2]-1\) gives zero; the remaining unit is forced by \(6<5\) when 6 is early, or by \(7<6\) when 7 is early and 6 late.
+
+If 5 is early, condition on the actual ideal of named early labels. For each permitted ideal count ordinary early extensions and bound S/3 below by dropping unpaid late comparisons, retaining true forced cross comparisons. For h7=0 the six ideals (bitmasks 175,191,239,255,495,511) give 16,45,45,138,90,315. For h6=0 and 4 late, the four ideals (111,239,367,495) give 5,45,13,90. These are counts on a fixed at-most-nine-letter early core rather than separate exterior-case computations. One direct hand count strips early 4 and writes 1 freely inserted into 023 or 032. Label 5 either takes its place in the short roof tail after 0,1,2,3, or appears immediately before the final 3 of that skeleton; count 4 by its legal holes after 1. The counts were independently reproduced by early-ideal counting.
+
+In the remaining h6=0 arm with 4 and 5 early, the coefficients when both 7 and 8 are early, only 7 is early, only 8 is early, and neither is early are 315,138,16,−6 respectively. In the last case the two distinct named late roofs give \(h_7h_8+\min(h_7,h_8)\) assignments after retaining their true same-gap order. The complete signed sum is
+\[
+315+138h_8+16h_7-6(h_7h_8+\min(h_7,h_8))>0
+\]
+for h7≤5, as is immediate by bounding the minimum by h7. Thus those arms no longer require a cutoff-profile sweep. The sharp h4=0 arm still has a finite part and negative individual layers. Dropping the actual D9 cap h7≤5 altogether is unsafe: with a chain of six exterior labels with complete masks (23,567,1591,3639,7735,15999) there is a genuine width-four D10 tape, h=(0,0,0,5,0,1,5,6,6), with raw S=−2742. That is not a D9 or native routing counterexample.
