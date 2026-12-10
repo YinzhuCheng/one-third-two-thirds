@@ -66,3 +66,22 @@ In all four buckets just one early order has \(W=1\). In a source whose 5 occurs
 For the last case \((k,j)=(1,3)\), the nominal source correction is \(3(C_7+E_7)+2(C_8+E_8)=5ab+3s+5m+6\); the least nominal balance is \(17s+32\). A twin's earlier true deadline can exclude only hole 8 from this nominal overlap. Undo at most \(E_7+E_8=2s+2\) in the source. In the target only \(W=1\) can contribute to that hole, hence \(r_2\ge3\) and there are at most two insertions of 5; undo at most \(2E=2(s+4)\). The actual balance therefore stays at least \(13s+22>0\). This includes a genuine tape ending at \(e_2\) without adding any new point.
 
 Together these cases cover every actual 4 cutoff for the stated early-four / late-same-gap occupancy pattern. They do not claim a full-width or full-#229 paper proof.
+
+
+## Sharing those same donors with the next gap of 5
+
+Keep 6 after \(e_k\), \(k\ge1\), and now simultaneously allow 5 one real exterior gap later than 6, after \(e_{k+1}\). Use the **same** early-5 donors; charging the two old 5/6 orders and this additional word separately would reuse capacity. The inverse restores the four-name order and the gap from 6, with three possible retained source words. If the added word has positive mass, then \(h_5,h_7,h_8\ge k+1\) and \(a,b\ge3\). In the added word the twin release is delayed by two holes relative to the earlier same-gap 5, so its pre-release weight is \(C_9=(a-2)(b-2)+m-2=ab-2s+m+2\).
+
+If \(j\le k\), replace \(C\) by \(C'=C+C_9=3ab-3s+3m+2\) in the four identities, without altering \(D,E\). For \(j\ge2\) the least row is \(-jC'+(j+1)D+jE\), which after lowering \(k\) to \(j\) is
+\[
+(1-2j)(ab+m)+j(j+5)s+j(j+1)(j+3)-2j>0.
+\]
+Use \(ab+m\le(9-j)s/2\) and \(4j^2-9j+9>0\). For \(j=1,k\ge2\), the least row is \(-C'+D+2E=-2(ab+m)+(k+5)s+k^2+5k+2>0\), since \(a,b\le6\). For \(j=k=1\), the 0231/0321 row can really fail (\(-20\) at \(a=b=7\)); combine it with the 0213/0312 row, identified by moving actual label 1 across the later of 2 and 3 in the early prefix. This preserves legality because 1 is unrelated to both and all remain before the real exterior. With both original sets of donors counted once the merged balance is
+\[
+-2C'+3D+3E=-3(ab+m)+12s+14\ge14.
+\]
+The other two rows are positive on their own. This is a common-donor obstruction, not an invalidity of moving 5: append the transitive masks \((31,79,1663,3711,1663,1663)\) at labels 9–14 and fix their numerical exterior order. This true width-5 D9 fixture has \(j=k=1,a=b=7\). The old same-gap debt in 0231/0321 is 98, the next-gap new debt is 30, and their own early-5 donor has 108. The neighboring row contributes another 34 after paying its own source.
+
+For \(j=k+1\), the added word has upper 4-hole \(k+5\), still before its 5. Its loss in a paired row is at most \((k+2)C_9\). Subtracting this from the previous two bounds yields \(-4ab+19s-4m+18>0\) if \(k=1\), and \(-6ab+29s-6m+50>0\) if \(k=2\). For the last case \(k=1,j=3\), the added word has 5 at rank 8 and the last 4-hole 8 is in both twin intervals. Its net cost is at most \(4C_9-(s-2)\). Also \(h_7,h_8\ge2\) now prevents the old final-hole truncation, so the prior nominal bound \(17s+32\) is valid. This gives \(-4ab+26s-4m+22>0\). The inequalities again use \(a,b\le8-k\). A virtual terminal boundary is only a way to count actual holes; the next-gap source always requires a real \(e_{k+1}\).
+
+Thus one common donor budget covers the old same-gap and the one-gap-later source, including all actual 4 deadlines. Different gaps of 6 remain disjoint. This does not cover moving 5 farther away, the source with 6 before the first exterior, or an exterior point interrupting the four early labels.
