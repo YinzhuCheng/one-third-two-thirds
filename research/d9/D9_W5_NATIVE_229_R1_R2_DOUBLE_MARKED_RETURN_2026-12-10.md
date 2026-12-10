@@ -7,7 +7,7 @@
 
 ## Source interface
 
-In the pinned two-chain source, the nonterminal continuation of #112 ref 5 has canonical next predecessor mask 47 in branch #229. Its new core masks are \((0,0,1,1,2,5,13,47,47)\), in zero-based canonical labels. The two original references are 012345678 and 012345687, both mode 0, with indexed weights \((3,1),(6,1),(9,1)\). On complete orders they give the identical signed count
+In the pinned two-chain source, the nonterminal continuation of #112 ref 5 has canonical next predecessor mask 47 in branch #229. Its new core masks are \((0,0,1,1,2,5,13,47,47)\), in zero-based canonical labels. The first two original references, covered in this note, are 012345678 and 012345687, both mode 0, with indexed weights \((3,1),(6,1),(9,1)\). On complete orders they give the identical signed count
 \[
 T=N_{32}+N_{43}+N_{54}-N.
 \]
@@ -42,4 +42,7 @@ Enumerate all integer deadline vectors obeying just these caps and marked order 
 | Minimum \(T\) | 168 |
 | Minimum \(T/N\) | \(121/2769\) |
 
-The relative minimum is \((N,T)=(88608,3872)\) at \(h=(0,1,0,1,1,5,4,6,6)\), attained on the indicated exterior tape. The bound is shared by both original references: two source references, one sign kernel. The local insertion identity and exact countercontrol narrow the remaining paper task to a genuine between-3-and-5 interval debt; this does not eliminate the finite sign audit.
+The relative minimum is \((N,T)=(88608,3872)\) at \(h=(0,1,0,1,1,5,4,6,6)\), attained on the indicated exterior tape. The bound is shared by refs 1–2: two source references, one sign kernel. The local insertion identity and exact countercontrol narrow the remaining paper task to a genuine between-3-and-5 interval debt; this does not eliminate the finite sign audit.
+
+
+The native bank includes a [third, separately scored reference](./D9_W5_NATIVE_229_R3_SOURCE_AND_TWO_PAPER_ROOMS_2026-12-10.md). Its score is not covered here.
