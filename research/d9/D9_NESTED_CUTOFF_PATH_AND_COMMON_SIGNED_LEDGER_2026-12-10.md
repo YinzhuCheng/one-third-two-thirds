@@ -1,0 +1,45 @@
+# D9: two proof interfaces replacing individual insertion arguments
+
+This note distinguishes a new paper lemma, its native application, and a shared recurrence whose positivity checks remain finite. It does not claim full width-4 or width-5 coverage.
+
+## M1. Common opening, nested deadlines (paper, at most five labels)
+
+Fix an actual skeleton word. Let m incomparable named labels share a common opening; label i can occupy any of the first k_i skeleton gaps after that opening. Sort the names for analysis only, so 1≤k_1≤...≤k_m. Conditional measure is uniform on all complete named extensions of the skeleton. Insertion in sorted deadline order is a bijection between assignments of insertion positions and these words: at stage i there are exactly a_i=k_i+i−1 legal positions (the preceding i−1 labels all lie inside this label's allowed prefix). Inverse deletion in reverse deadline order is unique; tied skeleton gaps retain their actual internal orders.
+
+For i<j one has
+\[
+2\Pr(j<i)=\rho_{ij}=\prod_{t=i}^{j-1}\frac{k_t+t}{k_{t+1}+t}.
+\]
+Indeed the mean rank of label i inside the admissible insertion prefix, just after its own insertion, is (a_i+1)/2. At each subsequent stage t, its rank increases with conditional probability equal to its current rank divided by a_t; before inserting j this gives the displayed formula. Equal deadlines give factor one for the corresponding adjacent pair.
+
+Now independently cut the sorted list between t,t+1 with probability \(1-\rho_{t,t+1}\). The signed comparison between sorted labels i<j is the expected signed comparison of their two consecutive block numbers (equal blocks contribute zero): they are separated with probability \(1-\rho_{ij}\). These auxiliary cuts represent signed pair means, not a claimed distributional identity for full orders.
+
+For **m≤5**, every fixed path through the m labels has ascents minus descents at most b−1 in each deterministic partition with b blocks. For b=1 or 2 this follows from telescoping along block numbers. For b≥3, with no descent there are at most b−1 ascents; with one or more descents the net is at most m−3≤2≤b−1. The forward sorted path attains b−1 in each partition; reversal is therefore a minimizer of the original, unweighted, directed comparison sum. For any fixed paid path the per-word forward edge probabilities satisfy
+\[
+\sum_{i\to j\ {\rm paid}}\Pr(i<j)
+\ \ge\ \frac12\sum_{t=1}^{m-1}\frac{k_t+t}{k_{t+1}+t}.
+\]
+No paid path is chosen again inside a conditioned fiber; the extremal order is only used to bound it.
+
+**Native #226 r1.** Source singleton-two-leaf stage 0: predecessor masks (0,0,1,1,7,7,7,7), reference 01234567 mode0 [[6,1],[9,1],[13,1]], which pays y<x, f<y, g<f. Its marked core has the five-element antichain {v,x,y,f,g}, so it is excluded from width 4 by the induced core alone, irrespective of hats. It is also provable on its native mode0 scope: condition on the actual word of a,b,u,v and exterior points. The four paid roofs share the opening after their common predecessors a,b,u, and have nested actual prefixes. Before a roof's deadline at most five incomparable exterior points and at most the one skeleton point v appear after that opening; hence \(k_4\le7\). No claim of v-neighborhood exhaustion is needed.
+
+The lower bound is sharp for k=(1,3,5,7). To verify without relying on finite window-profile computation, enlarge the denominator k4 to 7 and decrease k1 to 1. Write i=k2, j=k3; the sum of adjacent ratios becomes
+\[
+\frac2{i+1}+\frac{i+2}{j+2}+\frac{j+3}{10}.
+\]
+Its AM–GM lower bound \(2/(i+1)+2\sqrt{(i+2)/10}+1/10\) exceeds 141/70 at i=1,2,4 (square the positive isolated radical threshold); its derivative is positive for i≥4 since \((i+1)^4>40(i+2)\). For i=3 put z=j+2: the function is \(3/5+5/z+z/10\); consecutive differences \(1/10-5/[z(z+1)]\) give the unique integer minimum z=7, yielding 141/70. Thus \(\sum_{\rm paid}\Pr\ge141/140\), native score at least \(3Z/140\). True conditional check: append exterior chain masks (23,279,823,1919,3967), giving width 5 and max incomparability 9. On the skeleton a,b,u,e1,e2,e3,v,e4,e5, (Z,N_yx,N_fy,N_gf,S)=(280,70,100,112,6).
+
+**The six-label extension is false.** Take two ordered skeleton points \(e_1<e_2\) and six pairwise incomparable roofs, with roofs 1,2 before e1, 3,4 before e2 only, and 5,6 with no relation to the skeleton. True prefix sizes are (1,1,2,2,3,3). The auxiliary partition has two nontrivial cut opportunities of probabilities 1/4,1/7. On the joint event of both cuts, the blocks along path (1,3,5,2,4,6) are 1,2,3,1,2,3, giving three net ascents against two of the sorted path. On the other events the two paths tie. So its expected signed score is larger by 1/28. This is a genuine obstruction to using the same extremizer for six roofs, not an obstruction to the D9 balanced-pair theorem.
+
+## M2. Shared signed true-cutoff recurrence (finite positivity, not paper universal positivity)
+
+Fix a literal induced core and the actual ordering of exterior points in an upper extension. Define h_i as the number of exterior points before the *first* true exterior successor of i (or the exterior length if none). The counts are equivalent to requiring i before all exterior positions after h_i: later actual nonrelations impose no further constraints once the exterior word is fixed. Exterior positions after the last h all occur as a forced suffix. Appending the next exterior point to an ideal S is permitted exactly when S contains \(\{i:h_i\le j\}\), with j the number of exterior labels already in the word. Appending core i requires its actual core predecessors. A paid edge i→j contributes precisely on appending j when i was already present. Therefore two table entries per state (mass, sum of paid scores) count the original signed ledger, with actual words and correct shared multiplicity. Coordinate caps come from the actual exterior incomparabilities and are monotone on real core relations. This is one recurrence template; positivity must still be checked on the stated caps for each paid score.
+
+- **#107 r2** (shared source, actual width-5 structural examples). Fixed masks (0,0,1,1,2,5,13,13), reference 01235746 mode0 [[1,1],[14,1]], score \(3(N_{21}+N_{47})-2N\), caps (7,3,6,5,3,4,5,5). Independent ideal DP verifies 16,940 monotone caps with minimum 404 at (0,0,0,0,3,0,0,0), N=686; min relative 335/1319. Aggregated N and S cross-checks 405,828,176 and 511,266,113. Cutoffs of marked twins 6,7 need not agree: appending chain masks (15,399,911) gives an actual retained subword of score −5 after deleting 1,4, and \(7<9\) prevents the proposed twin swap, but the very same complete exterior tape has (N,S)=(5246,2411).
+- **#352 r1** (source-native width-4 lane). Fixed masks (0,0,1,1,2,7,15,15,79), reference 012345678 mode0 [[3,2],[6,1],[8,1],[10,1],[13,1]], score \(3(2N_{32}+N_{43}+N_{54}+N_{65}+N_{76})-6N\) (slot 10 pays 65). Caps (0,6,6,5,2,4,6,5,6), including h6≤h8. Independent recurrence checked 21,888 monotone cap vectors. Minimum 342 at (0,0,0,3,0,0,3,5,5), N=11220 and weighted paid count 22554. Neither the base-zero condition \(\min(h_1,h_2,h_3)=0\) nor the source canonical disjunction \(h_4,h_7>0\Rightarrow h_6=0\) is needed for this score. Width-4 true sharp check uses a chain of exterior points with full masks (55,567,1591,3711,7807); the original reference's routing is not asserted for the broader cap vectors.
+
+The same two-accumulator proof is also the shared finite mechanism for the relevant #108 rows; the already-established paper replacements there remain stronger on their exact subcases. Do not add counts of original local references and interpret them as a whole-width denominator.
+
+## M3. Relation to width 7 and width 6
+
+M1 shares the principle “keep the true occupants and their insertion multiplicities before averaging,” not the hypothesis “all windows have one opening and nested closing deadlines,” with the [wide-window anchor ledger](D9_W8_TO_W7_MECHANISM_LEDGER_2026-12-10.md). That ledger removes 510/1303 real-00 profile checks with a different sufficient condition (true central reserve and overlap moments). Do not apply M1's extremizer to weighted six-point paths; even the unweighted six-label case above fails. For width 6, it is safer to reuse the signed account and test which actual cuts form disjoint solvable blocks than to sort all windows by one endpoint.
