@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,441 / 42,679 / 0 in conservative credit, or 11.31% / 88.69% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,521 / 42,599 / 0 in conservative credit, or 11.47% / 88.53% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W4 short true root cutoffs and W6 genuine pure deep/shallow-opposite: new paper rooms.** The [W4 #498 r1 proof](./D9_W4_NATIVE_498_R1_BOTH_ROOT_CUTOFFS_ONE_PAPER_2026-12-10.md) now includes h3=0, h4=h5=1 with all genuine h6,h7,h8 positive, using disjoint actual supplier rooms and four fixed base coefficients. A real both-roots-late room owes 1386 on its own; its surrounding same-exterior score is 5598. The outstanding both-roots-variable case needs a root cutoff at least two. The [W6 true pure-deep proof](./D9_W6_ONE_REAL_CENTER_PURE_DEEP_SHALLOW_OPPOSITE_PAPER_2026-12-10.md) adds 80 exact q4444 keys (20 for each of 30,40 and their actual duals), with one true00 and shallow pure wing opposite the selected deep mark. The extreme 40 endpoint is charged jointly with the true first comparison. No opposite deep pure wing or other original reference is promoted.
 
 **W5 #230 r2 complete on paper; W4 alternate true root also covered.** Both first-exterior gates of the whole [original width-five r2 reference](./D9_W5_NATIVE_230_R2_INSIDE_K_FULL_PAPER_2026-12-10.md) now have a pure paper route. The old 750-vector shared guard is archival for r2; the 750-vector guard used by r1 is not thereby removed. The [real width-four alternate root4-early branch](./D9_W4_NATIVE_498_R1_TRUE_ROOT4_EARLY_PAPER_2026-12-10.md) closes the h4=0 analogue in #498 r1, using different native arrow positions and the single previously unused actual one-roof bank. Only h3=0 and all h4 through h8 positive remain for that one native r1. Neither result establishes a denominator or a whole-width proof upgrade for width 4 or 5.
 
