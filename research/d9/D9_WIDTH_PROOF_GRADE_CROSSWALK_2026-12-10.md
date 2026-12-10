@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,130 / 46,990 / 0 in conservative credit, or 2.35% / 97.65% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,243 / 1,070 / 0 in conservative credit, or 95.60% / 4.40% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,245 / 1,068 / 0 in conservative credit, or 95.61% / 4.39% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+ 
+**C01 rejoin: two distinct complete window keys added.** [The separated-moment reserve](./D9_W7_C01_FIRST_COMPLETE_WINDOW_KEY_MOMENTS_2026-12-10.md) covers every fixed named path on the entire original fiber for `223:02,02,10,10,11,11,20` and, by physical reflection and path reversal, `133:01,01,02,11,11,20,20`. Both are present in the original key directory and outside all old paper categories: no 00, shallow labels present, no adjacent capacity failure, three nonshallow marks, nonseparated cut, and not Q04. Each key's true weights are summed over all original outer orders, so there is no remaining wing obligation on this pair. Structural exits stay 17,826; the confirmed paper score count rises from 5,417 to 5,419. These are the first two of the 196 C01 partial candidates to rejoin; 194 are not credited by this result.
+
 
 **Current coverage audit (C01–C05).** [Reconciled source and dependency report](./D9_COVERAGE_AUDIT_C01_C05_RECONCILIATION_2026-12-10.md) confirms the existing W6/W7 paper credits, identifies 2,673 and 196 partial candidates, and supplies local first-exit denominators for two W4/W5 source subtrees. It corrects the C04 seven-score gap using the archived 083 fork paper bundle: four of five two-minimum routes in the stated split have paper coverage, not a whole-width fraction. W4 #227 r6/r8 and all four mode-1 terminal references have paper score replacements; the whole-width denominator remains unknown.
 
