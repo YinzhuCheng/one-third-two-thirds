@@ -6,6 +6,9 @@
 \]
 In particular the \(78\) direction cannot be inherited from the \(87\) edge in r1: the two names have distinct real predecessor sets and cutoffs. We prove the \(e_1\in K=P\setminus U(4)\) portion by a shared finite guard, not the complementary \(e_1>4\) portion or a whole-width count.
 
+
+> **Current route.** The [whole above-4 exterior branch](./D9_W5_NATIVE_230_R2_ABOVE4_FULL_PAPER_2026-12-10.md) is now paper, including 3 early and late. The earlier above-4 fragments below are historical; use the selected complete disjoint proof instead of adding local supplies. The inside-K finite guard in this note still remains active.
+
 ## Proof and validation
 
 Fix the genuine exterior order. The first exterior mask \(m=\sum_i2^i[h_i=0]\) is at least 77 by the original lexicographic rule, as proved for the same marked core in the linked entrance. This rule concerns the original canonical chronological *labels*, not the order of the reference word. Also \(h_0=0,\ h_4\ge1\), \(h_i\le h_j\) on every native edge \(i<j\), and \(h\le(7,3,6,5,2,4,5,6,5)\). These are conservative true upper bounds, inherited from the same original marked ideal and D9, not from the scored directions. Truncate the fixed exterior after \(g=\max h_i\); the extra names form a forced suffix at that stage and can be restored uniquely.
