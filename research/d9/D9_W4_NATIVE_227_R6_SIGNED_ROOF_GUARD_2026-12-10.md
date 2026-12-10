@@ -1,0 +1,17 @@
+# W4 §5.1 #227 r6: signed chain roof and real core-hole repair
+
+The pinned Fathi v22 member `singleton_two_leaf/independent/packet.json` has SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`. Its native record 227, reference 6, is `01235647`, mode 0 with \([[8,1],[9,1]]\), on core masks \((0,0,1,1,7,7,7,23)\). The balance is \(3(N_{46}+N_{65})-2N\). This is not reference 5's score and does not assume terminality.
+
+Fix the true exterior order and the complete locations of 0,1,2,3. Each remaining core label is released after 0,1,2. Let \(a,b,c,d\) be the four actual lengths in spine holes up to their own exterior deadlines. The constraint \(4<7\) implies \(a\le d\), and D9 permits \(1\le d\le8,\ 1\le b,c\le7\). For every real chain placement \(0\le i<a,\ i\le j<d\), the two other names have hole lengths \(B=b+[i<b]+[j<b]\) and \(C=c+[i<c]+[j<c]\). Set \(D=\min(B,C)\). True counts for this chain placement are
+\[
+N=BC+D,\quad N_{46}=B(C-i-1)_++(D-i-1)_+,\quad N_{65}=\tfrac12 D(2B-D+1).
+\]
+The \(D\) term in mass accounts for both orders if 5 and 6 share a hole. Sum the signed score over the actual chain placements to obtain \(R(a,b,c,d)\).
+
+Of the 1,764 compact signatures the only negative is \(R(8,1,3,8)=-5\), with \((N,N_{46},N_{65})=(220,90,55)\). One formal signature has zero. The negative can occur in a width-4 D9 poset: take a true six-point exterior chain with successive core predecessor masks \(39,111,111,111,111,111\), and true deadlines \(h=(0,0,0,1,6,0,1,6)\). Keep 0,1,2 early in order and put 3 in gap 1. The whole fiber (not that held subaccount) has \((2655,1060,885)\) and surplus 525. The tempting move \(b=1\to2\) is invalid because the first exterior mark is a true successor of 5.
+
+Instead, for a negative tape move the unscored label 3 to immediately before the last of 0,1,2, keeping the true exterior word fixed. The negative signature forces all of 0,1,2 in gap 0, \(h_4=h_7=6\), \(h_5=0\), and either \(h_6=1\) with 3 in gap 1, or \(h_6=2\) with 3 in gap 3. The move is legal because 0 precedes the last of 0,1,2, and gives respectively \(R(7,1,2,7)\) or \(R(7,1,3,7)\), both \(+15\). For a marked order of 0,1,2 on the same exterior tape, the true deadline of 6 determines a unique possible original gap. Thus the three base orders need reserve at most 15 in total.
+
+For an independent check of the overall lower bound, denote the actual core deadlines by \(h_i\). The D9 caps are \((8,6,7,3,6,5,5,6)\), monotone on the true marked order. The original zero gate \(h_0=0\) is not needed for the sign check: all 30,222 cap signatures pass, including the 18,648 with \(h_0=0\). The recurrence uses the placed marked predecessor-mask set and the placed exterior-prefix length. Appending 6 after 4 or 5 after 6 adds one paid comparison; the exterior step is admissible only after all labels whose deadline has arrived. The least possible signed total is 360, already reached by the bare eight-label core \((240,160,120)\). One may instead use the compact roof guard: the all-core-early account is \(5R(a,b,c,d)+3R(a+1,b+1,c+1,d+1)\) with \(a=h_4+1,b=h_5+1,c=h_6+1,d=h_7+1\). On its 1,008 compact cap signatures its minimum after reserving 15 in the two relevant profiles is also 360.
+
+**Grade.** Independently audited structured arithmetic for this single native reference. The true cross-core repair is paper; the remaining local roof sign and baseline inequalities still carry finite verification. No exact-width coverage count is inferred.
