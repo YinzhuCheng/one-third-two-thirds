@@ -1,0 +1,35 @@
+# Width five: native #232/#233, a distinct-release paper slice
+
+## Original source and scope
+
+In the pinned Fathi v22 ZIP member `continuation_085/verification/degree_nine/two_chain/length_two_certificates.json` (uncompressed SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`), the zero-based rows #232 and #233 have core predecessor masks
+\[
+ (0,0,1,1,2,5,13,47,109)\quad\hbox{and}\quad(0,0,1,1,2,5,13,47,111).
+\]
+Both have original mode-0 references `012345678` and `012345687` with the identical signed score \(T=[3<2]+[4<3]+[5<4]-1\). Pointwise equality within either source row means it is unnecessary to repropose the same two scores as separate problems. The ordinary window on 7 is released by \(\{0,1,2,3,5\}\). The window on 8 is released by \(\{0,2,3,5,6\}\) for #232 and by that set together with actual 1 for #233; neither latter release may be replaced by the release of 7.
+
+The marked core has width four, not the whole ambient width. For #232 append two genuine exterior names 9,10 with the same predecessor mask 109 and no comparison between them. The actual antichain \(\{4,7,8,9,10\}\), the chain cover \((0,2,5,7),(1,4),(3,6,8),(9),(10)\), and the degree vector \((2,8,3,4,9,4,4,5,5,5,5)\) give true width five and maximum incomparable degree nine. The exterior minimization can still choose 47 before the names of mask109, and the three tied choices of the latter mask are symmetric. No assertion is made about absence of a balanced pair in that fixture. The score audit below does not use the fixture as a premise.
+
+## A real ordered-slot payment on a paired scaffold
+
+Fix a literal exterior order and a retained word obtained by removing actual 4,7,8. Suppose the exchange of actual positions of 2 and 3 gives another genuine retained word, with both 2 and 3 before 5 and 6. In both words suppose 5 immediately follows the later of these two marks in the literal retained word, including exterior names. Also require that 4 is allowed in the real exterior gap of 5 (if release excludes a particular slot, omit it). These are **local positional hypotheses**, not original source implications. Pair by the unordered physical positions of 2,3. The real omitted windows of 7 and 8 are unchanged under this exchange: both releases require both 2 and 3, and all other relations with the retained word stay fixed. The actual 4 release is 1 and its available holes are identical on the paired retained words. All three removed labels are mutually incomparable in the core.
+
+Measure 4 against the earlier and later of the two fixed positions. The paired score before returning 7 and 8 is
+\[
+ -1+2[4<\text{earlier}(2,3)]
+     +[4\text{ between }2,3]+2[5<4].
+\]
+Its only potentially negative physical slot is the one between the later mark and 5. If legal, the slot immediately after 5 is also legal: it remains in the same real exterior gap and is still after 1. It has score \(+1\).
+
+Write \(I_7,I_8\) for the actual intervals of original ranked holes before inserting 4, and \(g\) for the inserted slot of 4. Returning 7,8 has multiplicity
+\[
+ (|I_7|+[g\in I_7])(|I_8|+[g\in I_8])
+    +|I_7\cap I_8|+[g\in I_7\cap I_8].
+\]
+This counts two different literal orders in a common hole, and never equates the two actual intervals. The negative slot is before 5, outside both windows; its multiplicity is therefore no greater than the immediately following positive slot's. Other slots are nonnegative. This pays net zero or better for each disjoint paired scaffold; it is strictly positive, for example, when an actual available 4 slot precedes both 2 and 3 and both return windows are nonempty.
+
+## True scope check
+
+In the width-five fixture above, fix exterior order \((9,10)\). The retained words `012356 9 10` and `013256 9 10` have exact \((N,T)=(135,-15)\) and \((135,105)\) respectively. Their common true net is 90. The neighboring real retained word `012365 9 10` has \((108,-24)\). This last word puts 6 between the later of 2,3 and 5 and is outside the stated adjacent-slot payment. The entire exterior tape has \((3360,963)\); these controls negate neither the full source score nor the possibility of a stronger grouped payment. They do show why importing the old common-release formula or requiring positivity on every unchanged retained word is unsafe.
+
+The new proof removes a local ordinal check on this slice alone. It does not close #232 or #233 over all genuine positions.
