@@ -12,11 +12,11 @@ If actual 5 is early, its six and five literal slots after 2 across those two st
 \[
  16+7A-2\sum_{k=1}^C(A-k+1)\ \le\ 58.
 \]
-This is an exact signed deletion, including its negative returns. It is used at most once. When actual 3 is late, the deleted set is empty since real \(3<8\), so its old native paper guard is unchanged.
+This is an exact signed deletion, including its negative returns. It is used at most once. The old true 3-late proof also extends to B=6 without a new sign check: its short gap permutations do not use B, and its extra-gap inequality only uses A−g≤4 and B−g≥0. When actual 3 is late, the deleted set is empty since real \(3<8\), so its old native paper guard is unchanged.
 
 For actual 3 early and \(B\le5\), the old paper bounds by \(B=0,1,2,3,4,5\) are \(67,94,243,614,479,428\), from the [short-8](./D9_W5_NATIVE_230_R2_3_EARLY_SHORT_8_CUTOFF_PAPER_2026-12-10.md) and [long-8](./D9_W5_NATIVE_230_R2_ABOVE4_FULL_PAPER_2026-12-10.md) guards. They hold with these same cutoff data before imposing \(1<8\). Every one is strictly greater than 58.
 
-For \(B=6\), the same long-8 proof has disjoint genuine all-early supplier \(595+477B=3457\), and its part with 5 and 6 early and actual 7 late is nonnegative. For 5 early and 6 late the old debit is at most 207 (only real 8 gaps 1 and 2 can owe at \(A\le6\)). For 5 late and 6 early we necessarily have \(j=g_5\le4<B\). With \(k=B-j,\ u=A-j+1,\ F=\sum_{r=j}^{\min(A,B)}(B-r+1),\ m=(\min(A,B)-j+1)_+\), its old net \(90F-3u(B+6)-3m\) is positive: if \(u\ge2\), \(F\ge2k+1,\ u\le1+k,\ m\le k+1\), giving at least \(141k+51\); if \(u=1\) use \(F=k+1,m=1\). If no actual 7 slot exists the block is empty.
+For \(B=6\), the same long-8 proof has disjoint genuine all-early supplier \(595+477B=3457\), and its part with 5 and 6 early and actual 7 late has the same exact formula \(A[252(B+1)-(315/2)(A+1)-43]\ge0\) from the old early-shuffle count, since \(A\le6=B\). For 5 early and 6 late the old debit is at most 207 (only real 8 gaps 1 and 2 can owe at \(A\le6\)). For 5 late and 6 early we necessarily have \(j=g_5\le4<B\). With \(k=B-j,\ u=A-j+1,\ F=\sum_{r=j}^{\min(A,B)}(B-r+1),\ m=(\min(A,B)-j+1)_+\), its old net \(90F-3u(B+6)-3m\) is positive: if \(u\ge2\), \(F\ge2k+1,\ u\le1+k,\ m\le k+1\), giving at least \(141k+51\); if \(u=1\) use \(F=k+1,m=1\). If no actual 7 slot exists the block is empty.
 
 When both 5 and 6 are late, reuse the common signed reversal **before** taking the negative part, precisely as in the old long-8 proof, now with actual \(k=g_6\le5\), \(x=g_8\le6\), and \(1\le j=g_5\le C\). For reproducibility: for each \(j\le k\) and \(k\le x\le6\) put \(A=6\) in the following affine entries (true late-2 multiplicity is at most \(j\)):
 \[
