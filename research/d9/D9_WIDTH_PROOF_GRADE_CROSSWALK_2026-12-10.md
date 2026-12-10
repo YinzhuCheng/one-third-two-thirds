@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,130 / 46,990 / 0 in conservative credit, or 2.35% / 97.65% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,142 / 46,978 / 0 in conservative credit, or 2.37% / 97.63% / 0% |
 | 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,245 / 1,068 / 0 in conservative credit, or 95.61% / 4.39% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**C02 rejoin: 12 whole width-six keys added.** [The common signed moment price](./D9_W6_C02_TRUE_ORDER_COMMON_PRICE_2026-12-10.md) settles three true multisets on the two cuts q3444 and q4444, with their three genuine reflections in each cut. It covers every fixed labeled path after merging the actual exterior scores. Every new key has at least three nonshallow labels, outside the earlier tracked pure-paper buckets, including the separated two-deep result. Old local B01/B02 partial credit is not accumulated per wing, path, or test. The width-six baseline stays 48,120 normalized keys.
+
  
 **C01 rejoin: two distinct complete window keys added.** [The separated-moment reserve](./D9_W7_C01_FIRST_COMPLETE_WINDOW_KEY_MOMENTS_2026-12-10.md) covers every fixed named path on the entire original fiber for `223:02,02,10,10,11,11,20` and, by physical reflection and path reversal, `133:01,01,02,11,11,20,20`. Both are present in the original key directory and outside all old paper categories: no 00, shallow labels present, no adjacent capacity failure, three nonshallow marks, nonseparated cut, and not Q04. Each key's true weights are summed over all original outer orders, so there is no remaining wing obligation on this pair. Structural exits stay 17,826; the confirmed paper score count rises from 5,417 to 5,419. These are the first two of the 196 C01 partial candidates to rejoin; 194 are not credited by this result.
 
