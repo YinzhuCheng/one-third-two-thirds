@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,699 / 614 / 0 in conservative credit, or 97.47% / 2.53% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 24,123 / 190 / 0 in conservative credit, or 99.22% / 0.78% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**Entire two-order q233 cut now paper (+424).** [Merge its two actual charts before the cofactor price](./D9_W7_Q233_COMPLETE_FIXED_CHART_COFACTOR_PAPER_2026-12-10.md) covers all 4,887 native q233 keys via the original structural exits and one common score guard for the 504 retained deeper cases (80 B03 already counted). Only the genuine q223/q133 and q222/q033 deficits remain structured: 80,80,15,15. Whole W7 now has 6,297 paper score keys plus 17,826 structural exits.
 
 **Entire separated W7 q333 cut now paper (+164).** A [single deep-core shallow-seed mechanism](./D9_W7_SEPARATED_FULL_DEEP_CORE_SEED_PAPER_2026-12-10.md) covers all 320 originally remaining deep q333 keys; 68 from B03 and the subsequent 88 Q02 additions are credited below and not repeated here. It retains actual endpoint candidates and true support weights. This makes all 9,892 normalized q333 keys paper, including structural exits. Whole W7 scoring paper credit is 5,873 plus 17,826 structural exits; the 614 remaining structured keys all occur at interleavable cuts.
 
