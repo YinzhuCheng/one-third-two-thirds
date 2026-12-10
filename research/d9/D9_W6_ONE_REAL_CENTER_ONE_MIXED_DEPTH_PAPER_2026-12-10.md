@@ -37,3 +37,23 @@ This proves the claimed bound on precisely the same fixed path under the origina
 ## Native accounting, separate from the proof
 
 There are 70 choices of the four ordinary windows for each genuine J. For J=12 or 21, 35 per choice were already paper through the one/two-deep buckets; for J=22, 15 were already paper through the one-deep bucket. For each choice of J, a further 15 profiles have both a real 20 and a real 02, and are already credited by the single-center both-pure-depth-at-least-two theorem; those 15 are disjoint from the older buckets. Thus the newly discharged disjoint key counts at q4444 are 20,20,40, totaling **80** (independent set difference in the frozen separated ledger). No other original sector is promoted.
+
+
+## Same mechanism, with one more real outer shell and no opposite deep pure window
+
+A further paper corollary uses one real 00, one actual 31, and four remaining names in \(\{10,01,11,20\}\). Its true dual uses actual 13 and the four types \(\{10,01,11,02\}\). On the same fixed path,
+\[
+ H/Z\le1157/126<28/3.
+\]
+
+For 31, \(|d_{31}|\le3/5\) from the largest real wing, and every other noncentral potential still has absolute value at most 1/2. All residual edges not incident to 31 have cost at most \(1/7\): two pure20 windows coincide, and any other edge encounters a 10,01,11. A 31-to-10 or 31-to-01 edge costs at most \(F(3,1)=3/17\): shared same-slot mass is neutral. For 31 against 11 the common square cancels, leaving the two private left gaps against the common left and right gap with opposite signs (either rectangle costs at most \(1/7\)). The 31-to-20 edge cancels the complete shared left square, so only the private left gap and the true right gap of 31 may contribute against the two left gaps of 20. Its price is at most \(F(2,2)=2/9\).
+
+Charge the baseline \(1/7\) on actual nonanchor edges. If 31 is at a true endpoint, its excess residual costs at most \(5(2/9-1/7)\). If it is an inner mark, one 20 neighbor and one shallow neighbor cost an excess at most
+\[
+ 6(2/9-1/7)+6(3/17-1/7).
+\]
+Two shallow neighbors cost no more, and two 20 neighbors have actual equal and opposite signed residuals by true label exchange: their combined price is at most \(2/9\), already smaller than the weighted baseline for their two edges. A missing nonanchor neighbor does not add a charge.
+
+For 00 at an endpoint or next to an endpoint, the original potential/edge topology gives at most \(4+23/7\) or \(6+17/7\) before this possible excess. Even using the inner excess for both is strictly below \(1157/126\). With 00 in position 3 or 4, the actual remaining weight is 16. If 31 is an endpoint the potential is at most \(13/2\), giving \(13/2+16/7+5(2/9-1/7)=1157/126\). Otherwise the potential is at most \(61/10\), and adding \(16/7\) and the above inner excess is again below \(1157/126\). This charges private slots through at most two actual edges, not at both path ends.
+
+There are 35 admissible profiles per orientation, of which 15 have no 20 (respectively no 02 in the dual) and are already in the old one-deep paper route. The remaining **40** keys (20 per orientation) are disjoint from the first theorem and from the actual both-deep-pure-wing route. No implication is made for an actual 31 coexisting with a pure 02 in this family, or its dual.
