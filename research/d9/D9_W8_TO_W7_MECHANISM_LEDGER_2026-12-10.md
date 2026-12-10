@@ -1,5 +1,45 @@
 # 宽 8 → 7 机制台账：保留、放弃、待磨
 
+## Current route after all five R2 returns (supersedes older priorities below)
+
+Width seven is already proved end-to-end by the fixed-majority-path bridge and the structured mixed window theorem. The program here removes proof-bearing finite steps. Keep two complementary tracks: the global original-poset blocker argument determines a fixed pair in its stated branch; the window argument determines a fixed-path threshold on all compatible true window fibers. Neither makes a conditional best pair admissible.
+
+| R2 mechanism | What it replaces | What it does not replace |
+|---|---|---|
+| Q1 convex signed budget | A reusable endpoint-independent scalar envelope for original initial prices; the nearest-two-gap sector has a small hybrid check | A universal paper bound on the scalar over all true no-00 crossed allocations |
+| Q2 true-center beta transfer | One- and two-anchor missing-wing cases; with prior branches all 1303 real-00 profiles now have a common paper proof with short rational shell arithmetic | The no-00 separated sector; occupancy tilts have separate hypotheses |
+| Q3 joint true exterior masks | Separate worst-case charges for two extra crossed orders | It does not prove a price bound for the two baseline orders |
+| Q4 genuine endpoint pooling | Recover a width-six two-order branch where individual named fibers genuinely fail, by holding the four middle wing slots fixed and pooling both true endpoints | Other width-six cuts, other placements of 40 and 04, or a paper substitute for the finite block-box check |
+| Q5 split predecessor kernel | In its exact six-point slice, replace one shared predecessor by two real predecessors with ordered truncations | The same conclusion under unmatched actual outside gates, or an automatic global fixed balanced pair |
+
+**Classification to use going forward.** Record (i) the number of forced-central actual labels and their full-wing shell presence; (ii) the **compatible** exterior-order masks (which real window types delete a given word); (iii) whether both extreme labels are actual path endpoints and can be pooled without changing their incident-edge scores; and (iv) names and true external gates of blockers. Width and maximum incomparability still define the admissible source/capacity, not the proof step by themselves. In particular, keep true anchor paths and fixed-endpoint tests separate from artifact-only relaxed failures. The signed ledger remains on the same original weight.
+
+### New bridge: enumerate the single-window survival ratios, not separate crossed-order expenses
+
+In the q222 direction for width7, write \(n_0\) for the number of 02, \(f_0,f_1\) for 03 and 12, and \(P=\prod_i d_i\) for the positive product of actual wing-choice counts. For the latter two exterior orders LLUULU, LLUUUL, denote by \(A_2,A_3\) the counts of legal **named gap assignments**, without factorial weight. The single-window gap masks give the exact ratios:
+\[
+\frac{A_2}{P}=\mathbf1_{\{01\ {\rm absent}\}}\,2^{-n_0}(2/3)^{f_0}(4/3)^{f_1},\qquad
+\frac{A_3}{P}=\mathbf1_{\{01,02\ {\rm absent}\}}\,(1/3)^{f_0}.
+\]
+Reason: 01 deletes both orders; 02 retains one of its two wing choices on the first and none on the second; 03 retains two and one of its three; 12 has four and three admissible choices, including any actual central slot in the order. Every other type has exactly \(d_i\) choices in both.
+
+With fixed path and true factorial debit at most 480 per named assignment, the largest possible later-prefix debt \(D\) is at most \(480(A_2+A_3)\). The original ordinary separated mass \(Z_0/P\) is at least \(L(d)/P=\sum_C |C|!\prod_{i\in C}d_i^{-1}\), using the retained true center factorial. Thus the ratios above and capacity must be used **on the same profile**:
+
+* A 01 gives zero extra bill. If 01 is absent but 02 present, \(A_3=0\), and the old three depth-box bounds in s=\(f_1+f_2\) give \(D/Z_0\le240/281\) (s=0 bound \(2160/2591\), s=1 \(240/281\), s=2 \(2160/3293\)).
+* If 01 and 02 are absent and 03 is present, the \(s=0\) case gives \(A_2+A_3=P\), ratio \(D/Z_0\le4320/2591\). For s=1 or 2 the coefficient is at most \(11P/9\), and the original boxes give respectively \(440/281\) and \(3960/3293\), both smaller.
+* If all three pure right types 01,02,03 are absent, \(n_0=f_0=0\). Adding the two remaining adjacent capacities gives \(F+N\le4-f_2\) and \(F\le1+s\), where \(F\) counts depth-three labels and \(N\) counts depth-two labels. The three safe descending depth boxes for s=0,1,2 are (3,2,2,2,1,1,1), (3,3,2,2,1,1,1), (3,3,3,1,1,1,1). Using \(A_2+A_3\le2P\) for s=0 and \(7P/3\) otherwise gives the respective quotients \(23040/26906,\ 40320/30524,\ 30240/29874\), each smaller than \(4320/2591\).
+
+Therefore \(D\le(4320/2591)Z_0\): half the old R2-Q3 bound. Since \(Z_0\le Z_{01}\), **a paper two-order price bound \(U\le(51/4)Z_{01}\) now suffices**, leaving at least
+\[
+(7/4-4320/2591)Z_{01}=(857/10364)Z_{01}>0.
+\]
+The reflected orientation requires the actual reflection and path reversal, not replacing a path by a different optimizing path. The return to the original poset still uses a single majority path fixed before conditioning. Separated-only true cuts keep their separate proof. No new positivity sweep is needed for the late orders. The convex scalar \(\Phi\) from Q1 is now an admissible target at \(51/4\) rather than forcing the more complicated \(\Psi<12\) method. Exact integer confirmation on the same 12,690 true profiles and both weights (25,380 scalar checks, no endpoint sweep) gives \(\max\Phi/Z=5415035/434042\approx12.476<51/4\). A whole-family paper inequality for \(\Phi\) is still open; this is a feasible target, not a claim of analytic closure. In the full pure-analytic program the ordinary no-00 separated branch with at least two shallow labels still needs its own proof replacement.
+
+**Next step.** Present the true survival ratios as a general interface: identify which physical types forbid a later outer order, read the true per-label allowed gap count, then match it with the same-profile factorial lower mass. For q233 aim for a convex local bound on \(\Phi\), with capacity controlling which large row spans can occur together. Use declining-tilt or fixed-fiber signed countercontrols to reject overstrong transport claims. The W6 Q4 pooled positive block is the next test of these hypotheses, not a license to inherit width seven masks.
+
+See [Q1/Q2 audit and extra-anchor proof](D9_W7_R2_TRUE_CENTER_MISSING_WINGS_AND_PRICING_2026-12-10.md) and [Q4/Q5 transfer audit](D9_WIDTH_TRANSFER_R2_Q4_Q5_AUDIT_2026-12-10.md).
+
+
 ## 更新后的机制图：按所需保持量分类，而不是拿宽度当证明条件
 
 **证明状态（2026-12-10）。** D9 的宽恰 7 已有一条从原偏序出发的独立结构化混合证明，流程是原多数路径 → 真侧序纤维 → 窗容量 → 同一固定路径的真矩 → 按纤维回加。宽 8 的既有纸笔证明不必重做。这轮迁移完成的是证明接口；宽 7 全族的零证书化仍未完成。
