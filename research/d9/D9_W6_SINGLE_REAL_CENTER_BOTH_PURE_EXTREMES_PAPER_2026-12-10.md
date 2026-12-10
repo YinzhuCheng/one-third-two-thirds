@@ -94,3 +94,22 @@ The unnormalized factorial moment and signed-charge formula from the preceding s
 All rows are strict. The smallest difference is \(93{,}902\). Independent exact polynomial evaluation of the marked cofactor matrices agrees with direct genuine gap counts. No configuration path signs are tested. A true physical reflection gives the matching family with left pure depth 2 and right depth at least 3.
 
 These four deepest-depth pairs \(32,42,23,24\) contain **900** further native q4444 exactly-one-00 keys. They have at least one pure depth 3/4, so none is in the older exact-two-deep quartet. They are disjoint from the existing both-sides-depth-at-least-three and two-or-more-center families. Both-pure-depth 2, a pure side of depth 1, and an absent pure side are not covered by this extension.
+
+
+## Both actual deepest pure depths equal two
+
+Keep an actual 00 and actual 20 and 02. A real 31, if present, is the only needed additional left candidate; a real 13 is the only extra right candidate. Fix them as actual labeled windows, never force in a candidate. The deepest pure depths rule out any 30/40 or 03/04, and once 31/13 have been fixed, no leftover window can use a gap outside \(2,\ldots,6\). Use the maximum of the available true fixed endpoint prices and the exact same sublinear cofactor envelope above.
+
+- If neither 31 nor 13 is present, the original remaining deep types (if any) are 20,02,21,12,22. With no additional deep window the [single-center low-depth theorem](./D9_W6_ONE_REAL_CENTER_LOW_DEPTH_TOPOLOGY_2026-12-10.md) applies. Otherwise fix one actual extra deep window, and leave two residual roles on the 2–6 envelope.
+- If exactly one of 31/13 is present, reflect when needed and fix that genuine named factor; leave the other two on 2–6.
+- If both are present, fix both and leave the single last role on 2–6.
+
+For these fixed supports the common factorial formula gives the following independent bounds (same \(4(28Z-3H)\) scale).
+
+| True extra candidates fixed | Central reserve at least | Whole optional bill at most |
+|---|---:|---:|
+| Neither, one actual other deep marker | 126744 | 126512 |
+| One actual 31/13 | 156480 | 119768 |
+| Both actual 31 and 13 | 260236 | 0 |
+
+The smallest conservative margin is 232, still strictly positive. Genuine comparison signs and weights agree by independent gap and factorial expansion of the fixed moments. These bounds require neither searching native configurations nor moving a true endpoint along the original path. The exact-depth-(2,2) sector now has a paper proof. Of the still uncredited native keys in this sector, 147 are added; 25 already entered with the low-depth one-center lemma, in addition to the older deep buckets. All exactly-one-center sectors with both actual pure depths at least two are now paper.
