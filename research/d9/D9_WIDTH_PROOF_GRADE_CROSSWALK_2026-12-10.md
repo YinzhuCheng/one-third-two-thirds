@@ -20,6 +20,9 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Reconciliation and current dependencies
 
+**Current coverage audit (C01–C05).** [Reconciled source and dependency report](./D9_COVERAGE_AUDIT_C01_C05_RECONCILIATION_2026-12-10.md) confirms the existing W6/W7 paper credits, identifies 2,673 and 196 partial candidates, and supplies local first-exit denominators for two W4/W5 source subtrees. It corrects the C04 seven-score gap using the archived 083 fork paper bundle: four of five two-minimum routes in the stated split have paper coverage, not a whole-width fraction. W4 #227 r6/r8 and all four mode-1 terminal references have paper score replacements; the whole-width denominator remains unknown.
+
+
 **Q04: two reflected cuts, 24 disjoint paper keys.** The [single-mixed branch audit](./D9_W7_CLOSEOUT_PACKET_Q01_Q02_Q04_Q05_AUDIT_2026-12-10.md) proves all real prefixes for 12 q222 and 12 q033 keys, without the previous later-order guard. The strict paper score credit is now 5,417; the structural exit count is unchanged at 17,826. Each of q222 and q033 has 19 remaining structured keys rather than 31. Q01 adds no new credit, and Q02/Q03 still require their shared arithmetic.
 
 **Unified two-deep separation guard.** The [same marked private/shared-shell theorem](D9_W67_TWO_DEEP_SEPARATED_SHARED_SHELL_THEOREM_2026-12-10.md) adds 184 disjoint already-retained sign keys to the preceding W7 23,035 and 198 to the preceding W6 932. No source-level no-score exits or crossed keys are added. W7 current strict score credit is 5,393 and structural exits 17,826. q333 residual now 320; q233 remains at most 504.
