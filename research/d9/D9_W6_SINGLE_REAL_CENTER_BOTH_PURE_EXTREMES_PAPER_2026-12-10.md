@@ -67,3 +67,30 @@ The fixed-window rule above is unchanged. Fix an actual shallow seed if the othe
 The numbers use the width-six \(14!\)-scaled masses and \(4(28Z-3H)\) reserves above. In particular all displayed arithmetic is the same explicit fixed cofactor method, not a second scoring search. Independent polynomial and named-slot expansions agree. D9 adjacency says a remaining near-full pure on the same side is allowed only to the extent of that side's two real near-full/full budget; it does not forbid a second actual 30 or 03 when the adjacent types leave room. Such real repeated roles are kept when bounding the table.
 
 Native q4444 has 276 genuine admissible exactly-one-center keys for each actual pair of deepest pure depths \((3,3),(3,4),(4,3),(4,4)\). The previous argument credited the final 276 only. The first three choices are disjoint and add **828** more to this common single-center route. None is in the original two-deep quartet (this family actually uses a 30/40 and a 03/04), and no key with two or more real centers is repeated.
+
+
+## When the right true deepest pure window is 02
+
+Suppose there is one actual 00, the deepest true pure left has depth 3 or 4, and the deepest pure right is an actual 02. Keep these three genuine named factors. The same early price endpoint is the actual leftmost pure. On the right the actual 02 dominates all endpoints except possibly a true 13. If 13 is absent use just real 02; if present **fix that actual named window** too and allow the second actual right price candidate 13. This is the two-candidate theorem, not a fabricated farther pure window. The resulting maximum of the two fixed anchored prices remains sublinear on the true total.
+
+Without 13 apply the same choice of an appropriate additional shallow seed, actual deep name, or two actual deep names depending on whether the other three contain zero, one, or at least two deep labels. For two fixed deep extras, one can now allow the full leftover support union even for opposed pure sides: all its charges are bounded by the row below. With 13 fixed, either both remaining extras are shallow, or fix one actual remaining deep name and leave the last support optional. Since no genuine 03/04 can occur and true 13 is unique, no unprocessed name can reach past gap6 on the right. On the left depth4, if present, is unique and already fixed, so the large optional union is the real gap range 1–6. The shallow union is still 3–5.
+
+The unnormalized factorial moment and signed-charge formula from the preceding sections gives the following independent center and bill bounds, with the same \(4(28Z-3H)\) scale. An unnamed optional atom still need not obey the extreme theorem separately; it is its fixed total-law price that participates in the superadditive reserve.
+
+| Actual left pure depth | Shape of true reserved roles | Center reserve at least | Whole optional bill at most |
+|---:|---|---:|---:|
+
+| 3 | zero additional deep, actual13 absent | 117024 | 19008 |
+| 3 | one additional deep, actual13 absent | 128676 | 29428 |
+| 3 | two fixed deep extras, actual13 absent | 158844 | 8516 |
+| 3 | 13 fixed, only two shallow extras | 159804 | 26128 |
+| 3 | 13 fixed plus one other actual deep | 204988 | 7344 |
+| 4 | zero additional deep, actual13 absent | 119736 | 25834 |
+| 4 | one additional deep, actual13 absent | 130608 | 44756 |
+| 4 | two fixed deep extras, actual13 absent | 153912 | 29040 |
+| 4 | 13 fixed, only two shallow extras | 163128 | 42140 |
+| 4 | 13 fixed plus one other actual deep | 199072 | 26538 |
+
+All rows are strict. The smallest difference is \(93{,}902\). Independent exact polynomial evaluation of the marked cofactor matrices agrees with direct genuine gap counts. No configuration path signs are tested. A true physical reflection gives the matching family with left pure depth 2 and right depth at least 3.
+
+These four deepest-depth pairs \(32,42,23,24\) contain **900** further native q4444 exactly-one-00 keys. They have at least one pure depth 3/4, so none is in the older exact-two-deep quartet. They are disjoint from the existing both-sides-depth-at-least-three and two-or-more-center families. Both-pure-depth 2, a pure side of depth 1, and an absent pure side are not covered by this extension.
