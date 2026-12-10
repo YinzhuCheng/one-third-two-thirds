@@ -20,6 +20,9 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Reconciliation and current dependencies
 
+**W5 native #230 r2: all first-exterior-above-4 branches now paper.** [The complete true fixed-tape branch](./D9_W5_NATIVE_230_R2_ABOVE4_FULL_PAPER_2026-12-10.md) has disjoint proof accounts for 3 early and late; the earlier short-tail room is included, not counted again. Inside K the 750-vector common guard is still active. This narrows the dependency for one original reference only.
+
+
 **W6 single 00 with actual 31 and no pure 02 in the low remainder, or its dual: +40.** [The one-mixed-window paper route](./D9_W6_ONE_REAL_CENTER_ONE_MIXED_DEPTH_PAPER_2026-12-10.md) allows a full mixed window when all four other noncentral marks are 10,01,11,20 (dual for actual 13), paying the extra depth through its at most two genuine incident edges. The two same-type neighboring residuals cancel in the common truth. Exact paper bound is 1157/126; 20 per true orientation after anti-joining older one-deep credit, with no overlap with the actual both-pure-depth-at-least-two theorem.
 
 **Widths four and five: wider native paper rooms, no new whole-width percentage.** Width four #498 r1 has all true h3>0 paper, and in the h3=0, h6,h7,h8>0 complement the entire [true h5=0 room](./D9_W4_NATIVE_498_R1_TRUE_ROOT5_EARLY_PAPER_2026-12-10.md) is now paper without requiring h4=0. Remaining actual h5>0 still requires work. Width five #230 r2 has the [short-tail 3-early room](./D9_W5_NATIVE_230_R2_SHORT_TRUE_TAIL_SHUFFLE_PAPER_2026-12-10.md) on exterior first above 4 and h5,h6≤1, combining both placements of real 2 with the same reserve counted once. Other source routes and wider tails stay at their previous proof grade. Reference or conditioning-slice counts are not whole-width denominators.
