@@ -14,6 +14,28 @@ Width seven is already proved end-to-end by the fixed-majority-path bridge and t
 
 **Classification to use going forward.** Record (i) the number of forced-central actual labels and their full-wing shell presence; (ii) the **compatible** exterior-order masks (which real window types delete a given word); (iii) whether both extreme labels are actual path endpoints and can be pooled without changing their incident-edge scores; and (iv) names and true external gates of blockers. Width and maximum incomparability still define the admissible source/capacity, not the proof step by themselves. In particular, keep true anchor paths and fixed-endpoint tests separate from artifact-only relaxed failures. The signed ledger remains on the same original weight.
 
+### New nearest-wing moment: the paper pricing target can now be 13
+
+This strengthens, rather than replaces, the true-mask account below. Keep the actual central gap c and one **actual** exterior gap x with common positive incidence to several labels. In the separated true order take independent unit exponential gap moments (same equality to original factorial mass). Replacing the other exterior gap factors' moments by \(k!\ge1\), while retaining c and x, gives
+\[
+ Z_0\ge{\cal L}_x(d)=\mathbb E\left[\prod_{i:\,x\ {\rm is\ in\ window}\ i}(c+x+d_i-1)
+ \prod_{i:\,x\ {\rm is\ not\ in\ window}\ i}(c+d_i)\right].
+\]
+Write \(P=\prod_i d_i\). Importantly \({\cal L}_x(d)/P\) is coordinatewise nonincreasing in \(d_i\) **with the actual x-incidence fixed**; it is not a pointwise shrink-window claim. After division, each factor is \(1+(c+\delta_i(x-1))/d_i\), with \(\delta_i=0,1\). Independent moments of c are positive and each integer moment \(m_k=\mathbb E(x-1)^k\) is nonnegative: \(m_0=1,m_1=0,m_{k+1}=k(m_k+m_{k-1})\) by integration by parts. The integrated expansion therefore has nonnegative coefficients in the \(1/d_i\). This is a reusable true-mass mechanism: a common physical gap creates actual simultaneous exterior-order weight without pretending it is an extra center-only label.
+
+Take x as the nearest L wing gap in the q222 direction. When 01 is present, the later-debit is zero; when 02 is present and 01 is absent, the earlier bound \(D/Z_0\le240/281\) already suffices. Otherwise the only possible pure right type is 03, with multiplicity \(f_0\le1\); every other label genuinely contains x. The three cases in each class below are \(s=f_1+f_2=0,1,2\). Write \(F=\sum f_a\) and \(N=\sum n_a\). Here \(n_0=0\), and adding the n1 and n2 adjacency caps gives \(F+N\le4+f_0-f_2\), while \(F\le1+f_0+s\). Thus the sorted depth vectors **among labels containing x**, with the optional 03 fixed separately, are bounded by the following componentwise boxes. In the case \(s=1\) we use the weaker \(f_2\ge0\). The factors of the bound \(480(A_2+A_3)/P\) come from the exact allowed-size ratios below; no fixed path is changed.
+
+| 03 count | s | x-containing box | other label | \({\cal L}_x\) at box | upper \(480(A_2+A_3)/P\) | bound \(D/Z_0\) |
+|---:|---:|---|---|---:|---:|---:|
+| 1 | 0 | (3,2,2,2,1,1) | depth 3 | 66144 | 480 | 360/689 |
+| 1 | 1 | (3,3,2,2,1,1) | depth 3 | 74424 | 1760/3 | 2640/3101 |
+| 1 | 2 | (3,3,3,1,1,1) | depth 3 | 73056 | 1760/3 | 495/761 |
+| 0 | 0 | (3,2,2,2,1,1,1) | none | 72888 | 960 | 960/3037 |
+| 0 | 1 | (3,3,2,2,1,1,1) | none | 81456 | 1120 | 840/1697 |
+| 0 | 2 | (3,3,3,1,1,1,1) | none | 80160 | 1120 | 63/167 |
+
+The six entries use only the polynomial above evaluated by \(c^i x^j\mapsto i!j!\). All six are below \(240/281\), by cross multiplication. Thus the entire late-prefix bound is \(D\le(240/281)Z_0<Z_0\). A paper initial-price certificate at the simple target **\(\Phi\le13Z_{01}\)** now suffices, with at least \(41Z_{01}/281\) reserve. This is strictly weaker than the earlier 12 and 51/4 requirements. It retains the familiar convex \(\Phi\), not the more delicate difference-of-extrema budget. The proven scalar finite maximum still stands, but analytic pricing itself and the ordinary no-00 multiple-shallow separated sector remain separate tasks. The unchanged original scope is exact width seven, D9, fixed path and physically reflected q222 chain. In width six this nearest-wing moment lower bound can transfer whenever the relevant actual windows share that gap, though the incidence and permitted outer-order hypotheses must be re-derived; do not import these six caps or this exponent budget.
+
 ### New bridge: enumerate the single-window survival ratios, not separate crossed-order expenses
 
 In the q222 direction for width7, write \(n_0\) for the number of 02, \(f_0,f_1\) for 03 and 12, and \(P=\prod_i d_i\) for the positive product of actual wing-choice counts. For the latter two exterior orders LLUULU, LLUUUL, denote by \(A_2,A_3\) the counts of legal **named gap assignments**, without factorial weight. The single-window gap masks give the exact ratios:
