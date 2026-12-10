@@ -7,14 +7,14 @@ Fix a complete actual exterior word. If h4>0, its first point E is not above 4, 
 
 ## Actual insertion formula
 In each retained actual word delete only 1 and 4. They form a chain with no other core constraints. Number the gaps from zero. Let a,b be the numbers of gaps before their first actual exterior successor, or all gaps when such a successor is absent. Then a≤b. Insert 1 in gap i and 4 in gap j where 0≤i≤j<b and i<a; the equal gap has its one real order. Let t,u be the one-based retained ranks of 2,6. Then
-[
-N=ab-\binom a2,quad N_{21}=N-tb+\binom t2,quad
-N_{46}=C=sum_{0le j<min(u,b)}min(a,j+1),
-]
-where the displayed formula for N21 is used only if t<a. Substitution gives
-[
+\[
+N=ab-\binom a2,\quad N_{21}=N-tb+\binom t2,\quad
+N_{46}=C=\sum_{0\le j<\min(u,b)}\min(a,j+1).
+\]
+The formula for \(N_{21}\) is used only if \(t<a\). Substitution gives
+\[
 S_t=(a-3t)b-\binom a2+3\binom t2+3C.
-]
+\]
 
 For h4>0, the real gate means t=2 or 3, a≥t+1, b≤h4+6≤10 and u≥4. Each t=3 word starts 032; swap the two actual labels to get 023 without changing any other rank or deadline. This is legal since 2 and3 have predecessor 0, no exterior letter is crossed, and both precede 5 or 6 whenever required. Inverse is unique. The two words have the same a,b,u. It is enough that every t=2 residual is positive and that each pair S2+S3 is positive.
 
