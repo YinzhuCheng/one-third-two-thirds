@@ -39,3 +39,31 @@ Together with the middle-window capacity they give a single common lower bound \
 ## Coverage audit
 
 This closes all legal cuts for **this fixed path** and middle-window family. To claim a whole original normalization key covered under this argument, prove the original fixed majority path has this order or separately cover every remaining admitted path shape. There is no new strict table-free credit from the common envelope alone. A good further target is proving the small block debt inequality after restoring the real \(v_3\) cap, not solving five different prefix problems.
+
+
+## Exact two-endpoint envelope and integrated terminal moment
+
+Fix the **named** middle-slot block before taking a minimum. For the four crossed orders use indices \(r=1,2,3,4\) for the right groups; 4 is the final gap, with no occupied middle. Write \(n_r\) for the middle occupancy, \(n_0\) for central occupancy including 10, \(\ell\) for the total left middle occupancy, and \(F\) for the product of the unsplit group factorials. The order \(\omega_j\), \(j\ge1\), splits right group \(j\) into two actual gaps. Its \(n_j\) named middle occupants contribute the true factor \(n_j!(n_j+1)\): for each lower count \(b\), \(\binom{n_j}{b}b!(n_j-b)!=n_j!\). Putting 04 in the upper split gap adds mean multiplicity \(1+n_j/2\); putting it in another eligible group \(r>j\) adds \(1+n_r\). Conditional on 04 using the upper split gap, a specified middle label of that group is below the split with probability \(1/3\). This last factor is the average of \(b/n_j\) under weight \(n_j-b+1\); the other signed comparisons in the same gap average to zero while retaining mass.
+
+Set \(a_r=1+n_r\). The terminal comparison is \(+1\) throughout if the last middle is central or left; if its group is \(h>0\), the mean at each candidate \(r\ge j\) is \(\operatorname{sgn}(r-h)\), except \(r=j=h\) when it is \(1/3\). Its normalized mean is nondecreasing in \(j\): moving the split drops the former minimum, reduces the weight on the new minimum, or raises that minimum when the split reaches \(h\). All three intervening means are invariant because label exchanges within an actual group retain total signed mass, and the first mean is \(5(3+\ell)/(n_0+4+\ell)\), independent of \(j\). Thus the four normalized crossed balances are nonincreasing **inside the named block**. All masses are positive; the four actual increments can switch from surplus to debt only once. The prefix minimum is therefore exactly
+\[
+D_{\alpha\beta\gamma}=\min(C^0_{\alpha\beta\gamma},C^4_{\alpha\beta\gamma}).
+\]
+
+One can collapse the four crossed books into a single terminal moment, without even summing a list of four signed estimates. At a fixed terminal group \(r\), the total right-side multiplier is
+\[
+a_r\sum_{j<r}a_j+\frac{a_r(a_r+1)}2.
+\]
+The first part corresponds to an earlier split, and the second to the split at \(r\). Write \(A=\sum_r a_r\) and \(M=A(A+1)/2\); summing gives exactly \(M\), which depends only on the number of middle names on the right. If the last middle is central or left, let \(U=M\). Otherwise put \(A_-=\sum_{r<h}a_r,\ A_+=A_-+a_h\); the integrated terminal direction is
+\[
+U=M-\frac{A_+(A_++1)+A_-(A_-+1)}{2}
+  +\frac{a_h(a_h+1)}6.
+\]
+This counts all terms with \(r<h\) negatively, the entire \(r=h\) term neutrally except for the actual split bonus \(1/3\), and \(r>h\) positively. If \(H_{\mathrm{mid}}\) is the unnormalized *per-word* rank sum of the three middle edges with weight 6, the exact crossed addition (on the usual integer scale) is
+\[
+C^4-C^0
+=F\left[\big((n_0+4+\ell)(28-3H_{\mathrm{mid}})-15(3+\ell)\big)M
+             -15(n_0+4+\ell)U\right].
+\]
+
+An independent labeled factorial audit agrees for all 864 crossed block additions and leaves the finite envelope lower bound \(4080\) unchanged. This is a structured simplification, not removal of the remaining window-mask sign check. Do not take the two-endpoint minimum after combining different named blocks: the true fixed path with middles \(11,11,11\) has balances by order \(151608,-2808,1800,1200,600\), so its full-family prefix minimum is at \(k=1\), not either extreme. This counterchecks only the invalid interchange of sum and minimum.
