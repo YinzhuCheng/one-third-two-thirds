@@ -38,3 +38,14 @@ The bad signature cannot occur among the tapes with all four native \(0,1,2,3\) 
 It increases in \(x\) at fixed \(y\), since the slope is at least \(297-14\cdot8-14>0\). At \(x=3\) it is \(1266-102y\ge450\). This is algebra on the true hole formula, so no finite sign test is used.
 
 Sharp width-four D9 witness: append a five-point exterior chain with core masks all 191 so \(h_5=0,h_6=5\) and all other core letters precede the exterior. Independently counting each true paid precedence gives \((N,N_{45},N_{67})=(495,330,160)\), hence \(S=450\). Real negative-bank fixture with ordered core masks \((39,191,191,191,191)\) retains the local \(-4\) and its companion \(+12\); actual whole score is 1215. The claims concern this original fixed score, not global strict majority admission. Other native rows do not inherit its sign by analogy.
+
+
+## The same paper theorem pays the native seventh reference
+
+The pinned source row \([0].\mathrm{records}[227].\mathrm{rows}[6]\) has reference `01236475`, mode 0 and \([[8,1],[11,3]]\). Its actual score is \(3N_{46}+9N_{57}-4N\). Transpose true labels 5 and 6, including all their incidences with every exterior label. It preserves the marked core (the two names are incomparable with each other and have the same marked predecessors), sends the true exterior deadlines to the exchanged deadlines, and induces a bijection on full words keeping the exterior order. In every word the two paid event indicators become exactly those of r5. The full-cap proof above allows the transported deadlines, so the same sharp 450 applies without a new finite sign guard. The use of the r5 bound requires only the transported true relations, not that the relabeled order be the canonical native seventh-reference route.
+
+Sharp witness: append a five-point exterior chain with core masks all 223. Here \(h_5=5,h_6=0\) and \((N,N_{46},N_{57})=(495,330,160)\), giving 450. To exhibit a source-compatible nonterminal witness for the local debt, use full transitive predecessor masks
+\[
+(0,0,1,1,7,7,7,23,71,479,991,2015,4063,39).
+\]
+On the exterior tape \(8,9,10,11,12,13\) the true deadlines are \((0,0,0,1,1,5,0,1)\); its true width is 4 and maximum incomparability degree 9. The exterior label of mask 39 is incomparable to the first exterior label of mask 71, so canonical naming of the marked twins is not forced by a single later candidate. The transported negative chain hole and its actual early companion give \(-4,+12\); the whole tape has \((1170,585,460)\) and surplus 1215. The first and sixth references are not claimed by this transport. There is one paper sign theorem for these two native references, not two independent sign proofs.
