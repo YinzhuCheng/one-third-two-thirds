@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,321 / 42,799 / 0 in conservative credit, or 11.06% / 88.94% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,401 / 42,719 / 0 in conservative credit, or 11.22% / 88.78% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 single center + one genuine 12, 21, or 22: +80.** [One signed pair-charge proof](./D9_W6_ONE_REAL_CENTER_ONE_MIXED_DEPTH_PAPER_2026-12-10.md) handles four remaining low marks; for 22 vs an actual pure neighbor it counts the extra one-outside terms in the actual overlap, and for the opposite signed adjacent charges it keeps the real path directions. Disjoint credits are 20/20/40 after subtracting the older shallow/one-and-two-deep keys and the genuine double pure-wing cases. Bound 1427/153 below 28/3; no proof-bearing sign scan.
 
 **W6 single true center: +1,773 after the initial true 40/04 case.** The [actual-extreme cofactor mechanism](./D9_W6_SINGLE_REAL_CENTER_BOTH_PURE_EXTREMES_PAPER_2026-12-10.md) now covers all 2,004 exactly-one-center native keys where each deepest pure depth is at least two and at least one is at least three. It adds 828 after the earlier 276 within the both-deep-at-least-three set, and 900 more when the weaker actual deepest pure has depth two, with the possible actual mixed 13/31 as a second price candidate. Disjoint [low-depth single-center topology](./D9_W6_ONE_REAL_CENTER_LOW_DEPTH_TOPOLOGY_2026-12-10.md) adds another 45 beyond its 81 historical small-deep keys. The same anchored proof for both deepest pure depths exactly 2 adds 147 more after the already credited low-depth cases, by retaining the actual 31/13 candidates when present. Consequently all exactly-one-center keys with actual pure depths at least two on both sides are now paper. All these retain the true fixed path and do not imply all single-center cases. There is no overlap with the 2,262 at-least-two-center native keys.
 
