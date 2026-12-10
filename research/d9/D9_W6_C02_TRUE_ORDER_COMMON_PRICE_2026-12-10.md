@@ -1,6 +1,6 @@
 # D9 width 6: all-path moment pricing for three true two-order keys
 
-## One common fixed-path price in any width
+## One common fixed-path price for widths at least three
 
 Let \(M\) be the skew matrix of unnormalized marked comparison moments under a single genuine positive measure, and let \(k_i=\sum_j M_{ij}\). Define \(A_{ij}=wM_{ij}-k_i+k_j\), \(U_i=\max_j A_{ij}\), \(V_i=-\min_j A_{ij}\), including the zero diagonal. On a fixed path with endpoint weights \(w-1\) and all other edge weights \(w\),
 \[
