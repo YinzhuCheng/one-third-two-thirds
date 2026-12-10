@@ -1,6 +1,6 @@
 # Width five #231 r1: the entire true above-4 entrance
 
-Keep the [pinned #231 r1 marked source and fixed score](./D9_W5_NATIVE_231_R1_ABOVE4_LATE_MARK_PAPER_ROOMS.md). Hold the literal exterior order, with actual \(4<e_1\) in the poset. The raw score is \(S=3([21]+2[32]+2[43]+[54]+[65])-7\). Put \(A=h_7\le6,\ B=h_8\le6,\ C=h_5\le4,\ D=h_6\le5\), with \(C\le A,\ D\le B\) from actual \(5<7,6<8\). Both returns 7 and 8 are unscored; their true releases share \(0,1,2,3\), but use actual 5 and 6 respectively. Their joint insertion mass, on a real held stem, is the product of the two real prefix sizes plus their common size, preserving both same-hole named orders. Every item below is on the same exterior tape.
+Keep the [pinned #231 r1 marked source and fixed score](./D9_W5_NATIVE_231_R1_ABOVE4_LATE_MARK_PAPER_ROOMS.md). Hold the literal exterior order. The native initial private-ideal reduction makes actual 0 early. In this entrance take actual \(4<e_1\) in the poset. The raw score is \(S=3([21]+2[32]+2[43]+[54]+[65])-7\). Put \(A=h_7\le6,\ B=h_8\le6,\ C=h_5\le4,\ D=h_6\le5\), with \(C\le A,\ D\le B\) from actual \(5<7,6<8\). Both returns 7 and 8 are unscored; their true releases share \(0,1,2,3\), but use actual 5 and 6 respectively. Their joint insertion mass, on a real held stem, is the product of the two real prefix sizes plus their common size, preserving both same-hole named orders. Every item below is on the same exterior tape.
 
 ## The real early-2/early-3 supplier
 
