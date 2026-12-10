@@ -9,6 +9,8 @@ In particular the \(78\) direction cannot be inherited from the \(87\) edge in r
 
 > **Current route.** The [whole above-4 exterior branch](./D9_W5_NATIVE_230_R2_ABOVE4_FULL_PAPER_2026-12-10.md) is now paper, including 3 early and late. The earlier above-4 fragments below are historical; use the selected complete disjoint proof instead of adding local supplies. The inside-K finite guard in this note still remains active.
 
+> **Selected proof update.** The [inside-K paper route](./D9_W5_NATIVE_230_R2_INSIDE_K_FULL_PAPER_2026-12-10.md) now replaces this entire finite sign guard. The native source entrance remains genuine; the 750-vector table below is archival verification, not a dependency of #230 r2. Together with the above-4 paper route, the complete original r2 is paper.
+
 ## Proof and validation
 
 Fix the genuine exterior order. The first exterior mask \(m=\sum_i2^i[h_i=0]\) is at least 77 by the original lexicographic rule, as proved for the same marked core in the linked entrance. This rule concerns the original canonical chronological *labels*, not the order of the reference word. Also \(h_0=0,\ h_4\ge1\), \(h_i\le h_j\) on every native edge \(i<j\), and \(h\le(7,3,6,5,2,4,5,6,5)\). These are conservative true upper bounds, inherited from the same original marked ideal and D9, not from the scored directions. Truncate the fixed exterior after \(g=\max h_i\); the extra names form a forced suffix at that stage and can be restored uniquely.
