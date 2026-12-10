@@ -28,6 +28,17 @@ Write \(I_7,I_8\) for the actual intervals of original ranked holes before inser
 \]
 This counts two different literal orders in a common hole, and never equates the two actual intervals. The negative slot is before 5, outside both windows; its multiplicity is therefore no greater than the immediately following positive slot's. Other slots are nonnegative. This pays net zero or better for each disjoint paired scaffold; it is strictly positive, for example, when an actual available 4 slot precedes both 2 and 3 and both return windows are nonempty.
 
+## Grouped extension: one real 6 in the corridor, in the same gap
+
+The adjacent proof can be extended without spending its later scaffold twice. Suppose the actual later of 2 and 3, 6, and 5 occur consecutively in the same exterior gap of the retained word, in that order. In addition to the common legal \(2\leftrightarrow3\) exchange, exchange the adjacent true 5 and 6. This is legal: they are incomparable in the core, their true predecessors have already occurred, and they trade positions in the very same actual exterior gap. The paired scaffolds now read, schematically,
+\[
+ A:\ \mathrm{later}(2,3),6,5,\qquad
+ B:\ \mathrm{later}(2,3),5,6 .
+\]
+Their earlier 2/3 position and all other places, including the exterior tape, stay the same. The omitted 8 retains its rank release because it requires both 5 and 6 and its other actual predecessors do not move. The true interval for 7 in \(B\) gains the ranked hole immediately after 5 because 7 needs 5 but not 6. Thus the pre-insertion return counts satisfy \(C_B\ge C_A\), where \(C_A,C_B\) are \(|I_7||I_8|+|I_7\cap I_8|\) on the respective actual scaffold.
+
+If 1 is not earlier than the corridor or 4's cutoff does not allow this gap, every slot in question is absent and there is no debt. Otherwise they are all genuine. In \(A\) there are two slots of paired score \(-1\) before 5, and the next slot after 5 has score \(+1\). In \(B\) there is one such negative slot and two positive slots (between 5,6 and immediately after 6). All negative slots are outside both omitted intervals, so use their exact base counts. Each positive slot has at least its base count. The total over this joint group is at least \(-2C_A+C_A-C_B+2C_B=C_B-C_A\ge0\), other slots being nonnegative. Pairing over the two actual \(2,3\) orders and their two neighboring \(5,6\) orders is reversible. Use this four-scaffold group instead of, not in addition to, the adjacent payment when its two corridors share a real gap and both scaffolds occur. It does not address an exterior point separating the late marks, or longer corridors.
+
 ## True scope check
 
 In the width-five fixture above, fix exterior order \((9,10)\). The retained words `012356 9 10` and `013256 9 10` have exact \((N,T)=(135,-15)\) and \((135,105)\) respectively. Their common true net is 90. The neighboring real retained word `012365 9 10` has \((108,-24)\). This last word puts 6 between the later of 2,3 and 5 and is outside the stated adjacent-slot payment. The entire exterior tape has \((3360,963)\); these controls negate neither the full source score nor the possibility of a stronger grouped payment. They do show why importing the old common-release formula or requiring positivity on every unchanged retained word is unsafe.
