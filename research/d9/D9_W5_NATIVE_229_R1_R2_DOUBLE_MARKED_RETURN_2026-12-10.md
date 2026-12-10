@@ -1,5 +1,8 @@
 # D9 width 5: native #229 refs 1–2 and a double marked return
 
+**Status update.** Both native references now have a [complete paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fa173cba011c93cfb1b4eef9990e880ecab75e60/research/d9/D9_W5_NATIVE_229_LATE1_EARLY6_FIXED_ACCOUNT_2026-12-10.md). The finite audit below is retained as independent evidence, not a required proof dependency.
+
+
 **Scope.** A structured finite replacement of one common sign obligation, not a paper close of the branch or an exact-width coverage claim.
 
 ## Source interface
