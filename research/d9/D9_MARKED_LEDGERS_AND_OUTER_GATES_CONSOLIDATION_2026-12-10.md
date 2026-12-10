@@ -39,8 +39,36 @@ P_2=\tfrac12-\tfrac{37}6a+\tfrac{143}{14}a^2-\tfrac{235}{84}a^3 .
 \]
 For \(q=0\), divide the integral at \(R_0\) by \(C/2\): the polynomial is \(5-\tfrac{35}2a+\tfrac{53}2a^2-\tfrac{71}6a^3+\tfrac{145}{42}a^4\), with all positive degree-four Bernstein coefficients on \([0,1]\). For \(q=1\), divide by \(C/4\): \(5-20a+26a^2-15a^3+\tfrac{331}{21}a^4-\tfrac{100}{21}a^5\); its degree-five Bernstein coefficients are all positive on each half-interval \([0,1/2]\), \([1/2,1]\). These checks are just polynomial identities via \(b_k=\sum_{j\le k} p_j\binom{k}{j}/\binom{d}{j}\) after affine substitution. This is a fixed-term sign proof, not a parameter scan.
 
-The purely right-biased second rank factor fails: at \(a=1/2,R=3/4,\lambda=0,b\downarrow0\) the \(q=2\) integral tends to \(-523/82575360\) after dropping the paired prefactor \(\lambda+t\). The next candidate is the **balanced true rank factor** \((\eta-b)^{q-1}(R-\eta)^q\). Its positivity for all \(q\ge2\) is conjectural; whether a real original-poset slice actually supplies that density and equal outer measure is a separate check.
+The purely right-biased second rank factor fails: at \(a=1/2,R=3/4,\lambda=0,b\downarrow0\) the \(q=2\) integral tends to \(-523/82575360\) after dropping the paired prefactor \(\lambda+t\). The next candidate is the **balanced true rank factor** \((\eta-b)^{q-1}(R-\eta)^q\). Its positivity for all \(q\ge2\) is now proved under the same support and equality conditions; see the balanced rank theorem below.
 
 ## Current decision
 
 Three independent priorities: analytic common factorial moments for the W6 disjoint shells; balanced outer rank factors for the paired kernel; W7 far-mixed common column prices. None repeats a covered original row or claims a new full-width paper theorem.
+
+### Balanced rank theorem (new; supersedes the conjecture above)
+
+Keep the precise paired-slice assumptions above and \(R\ge r=(1+a)/2\), \(R\le1\). For **real \(q\ge1,\ p\ge q-1\)**,
+\[
+\int_b^R(\eta-b)^p(R-\eta)^q G(\eta)\,d\eta>0.
+\]
+The full original-poset support and equal-measure hypotheses are still independent; for actual orders the exponents are nonnegative integers.
+
+Proof. Write \(h(u)=H(u,a)\) and \(J(y)=\int_0^{\min(y,a)}h(u)\,du\). If \(h(0)\ge0\), or \(h(b)\ge0\), the inequality is immediate. Otherwise the single crossing of \(h\) and \(J(a)>0\) give a unique crossing \(y_0>b\) of \(J\). Also \(G>J\). Relative to \(\eta^{q-1}(r-\eta)^q\) on \((0,r)\), the new weight has ratio zero before \(b\), and on \((b,r)\) ratio
+\[
+(\eta-b)^{p-q+1}(1-b/\eta)^{q-1}((R-\eta)/(r-\eta))^q .
+\]
+Each factor is nondecreasing. Compare the ratio to its value at \(y_0\) before integrating against \(J\). The extra interval \((r,R)\) is positive. Hence it suffices to prove the balanced boundary integral for \(b=0,R=r\).
+
+Reflect \(x=\eta/r\) to \(1-x\), put \(z=x(1-x)\), and \(F(x)=(1-x)J(rx)+xJ(r(1-x))\). The boundary integral has the sign of
+\(\int_0^{1/2} z^{q-1}F(x)\,dx\). The old \(q=1\) guard establishes \(\int F>0\) on this boundary. We show that \(F\) crosses only from negative to positive, which permits multiplying by any nonnegative increasing weight in \(z\) by comparison with its value at the crossing. This yields the asserted real exponents, not just an induction over integers.
+
+When \(r(1-x)\ge a\), \(F(x)/x=(1-x)J(rx)/x+J(a)\). Whenever \(J(rx)<0\), its derivative has numerator \(x(1-x)rh(rx)-J(rx)>0\): if \(h(rx)<0\) use monotonicity in the negative part to obtain \(J(rx)\le rxh(rx)\); otherwise the sign is immediate. Once \(J(rx)\ge0\), \(F>0\). When both arguments are below \(a\), necessarily \(1/3<a<4/5\). Put \(J(y)=(1-a)yQ(y)/240\) there, where \(Q(y)=y^5-6y^4+(-25a^3+15a^2+15a+15)y^2/3-6a^5+30a^4-20a^3\). The sign of \(F(x)\) is that of \(P(z)=Q(rx)+Q(r(1-x))\). The linear and quadratic coefficients are
+\[
+(a+1)^2(385a^3-141a^2+3a-111)/96,\quad (a+1)^4(5a-19)/32.
+\]
+Both are negative on the stated interval. At \(z=1/4\), \(1536P(1/4)=M(a)\) with ascending coefficients
+\((891,2607,3438,-60418,89863,-20029)\).
+Under \(a=(1/3+4s/5)/(1+s)\), the polynomial \(759375(1+s)^5M(a)\) has ascending coefficients
+\((707200000,2414880000,1845072000,984592800,4591664820,3407836617)\), all positive. This is a fixed symbolic expansion, independently checked. Thus \(F\) is strictly positive on the double-untruncated portion and has only the asserted crossing overall. If \(h(0)\ge0\) or if \(F\ge0\) throughout, no sign-crossing comparison is necessary.
+
+For use in a real poset, the interval for \(\eta\) must be the entire \((b,R)\) with the correct identical outer weights in the two copies. Real left/right ordered groups produce factors \(1/(p!\,q!)\) in the integer case. The weighted inequality does not assert that all original exterior words can be paired, nor does it cover arbitrary altered supports or extra incidence constraints.
