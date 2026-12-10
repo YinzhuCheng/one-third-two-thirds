@@ -80,8 +80,7 @@ Let \(\nu\) be a finite signed measure on an ordered interval, with nonnegative 
 \[
 \int w\,d\nu\ge0.
 \]
-This is just integration over superlevel upper intervals, or discrete summation by parts. If the signed density has one crossing, nonpositive to the left and nonnegative to the right, then nonnegative **total** mass already implies this upper-interval hypothesis: removing the low part cannot worsen the total while cutting on the high part only keeps positive density. Strictness follows if the set of levels (s) with (
-u({w>s})>0) has positive Lebesgue measure (in particular for a strictly positive constant multiplier on a strictly positive total). When a true statistic lacks this signed ordering, a positive total alone is not a substitute.
+This is just integration over superlevel upper intervals, or discrete summation by parts. If the signed density has one crossing, nonpositive to the left and nonnegative to the right, then nonnegative **total** mass already implies this upper-interval hypothesis: removing the low part cannot worsen the total while cutting on the high part only keeps positive density. Strictness follows if the set of levels \(s\) with \(\nu(\{w>s\})>0\) has positive Lebesgue measure (in particular for a strictly positive constant multiplier on a strictly positive total). When a true statistic lacks this signed ordering, a positive total alone is not a substitute.
 
 This gives three different corollaries, with different inputs:
 
