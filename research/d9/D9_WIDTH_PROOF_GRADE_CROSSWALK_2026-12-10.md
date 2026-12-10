@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,535 / 778 / 0 in conservative credit, or 96.80% / 3.20% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,699 / 614 / 0 in conservative credit, or 97.47% / 2.53% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**Entire separated W7 q333 cut now paper (+164).** A [single deep-core shallow-seed mechanism](./D9_W7_SEPARATED_FULL_DEEP_CORE_SEED_PAPER_2026-12-10.md) covers all 320 originally remaining deep q333 keys; 68 from B03 and the subsequent 88 Q02 additions are credited below and not repeated here. It retains actual endpoint candidates and true support weights. This makes all 9,892 normalized q333 keys paper, including structural exits. Whole W7 scoring paper credit is 5,873 plus 17,826 structural exits; the 614 remaining structured keys all occur at interleavable cuts.
 
 **Q02: 88 additional genuine q333 paper keys.** [True anchored cofactor inequalities](./D9_W7_Q02_TWO_SHALLOW_ANCHORS_PARETO_COFACTOR_PAPER_2026-12-10.md) discharge all 182 original separated profiles with actual 10 and 01 and at least one 21/12. Pay no optional gap twice: every true occupied tuple belongs to one component; true extrema remain fixed. Exclude 78 older shallow/two-deep paper keys and 16 already covered by the B03 separated extension. The novel score credit is 88; whole W7 paper score keys are now 5,709 in addition to 17,826 structural exits.
 
