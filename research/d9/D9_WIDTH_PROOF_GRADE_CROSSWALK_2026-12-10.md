@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 3,125 / 44,995 / 0 in conservative credit, or 6.49% / 93.51% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6: every native case with two or more real 00 anchors has a paper route (+1,907).** The [true-center topology theorem](./D9_TRUE_CENTRAL_ANCHOR_TOPOLOGY_THEOREM_W6_W10_2026-12-10.md) handles the 589 genuine q4444 keys with at least three anchors, adding 419 beyond old credit. The [two-real-center bound](./D9_W6_TWO_REAL_CENTERS_FULL_PAPER_TOPOLOGY_2026-12-10.md) handles the disjoint 1,673 with exactly two, adding 1,488 beyond old credit. All genuine anchor weights and same-gap factorials are retained, and both use the true fixed path topology rather than per-window sign checks. The original two-or-more-real-center sector totals 2,262 native keys. No conclusion here is inferred for one/no real center, and the denominator stays 48,120.
 
 **Width seven is complete on paper.** [The final four crossed-cut guards and original theorem](./D9_W7_LAST_CROSSED_CUTS_AND_FULL_PAPER_ROUTE_2026-12-10.md) use one true fixed-path proof, the original count-preserving outer bridge, and the complete shared cut budget. The last disjoint 190 have no active finite sign dependency: 80 each at q223/q133, 15 each at q222/q033. The 24,313 keys comprise 17,826 original structural exits and 6,487 score keys with paper guards. The normalized directory count is a check of the proof route, not a hypothesis or sign-verification step of the theorem. All narrower figures in the dated progress notes below are historical.
 
