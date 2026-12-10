@@ -1,6 +1,6 @@
 # W6 pinned 10: all five true prefixes share one slot envelope
 
-**Status.** An independently checked common finite arithmetic guard for all cuts of the specified fixed-path sector. This is not yet zero-table and not a claim about paths with a differently placed 10. The earlier first-crossing separate ratio is no longer a dependency for the aggregated prefix sign.
+**Status.** The finite guard documented here has been replaced by the audited [A03 paper envelope](./D9_A01_A05_RETURN_AUDIT_2026-12-10.md), giving 5,088 for this fixed path. The 4,080 certificate remains evidence, not an active proof dependency. No claim is made about paths with a differently placed 10. The earlier first-crossing separate ratio is no longer a dependency for the aggregated prefix sign.
 
 True windows are \(ab=[L_{4-a},U_{b+1}]\), \(a+b\le4\), with unique extreme types. The fixed score path is \(40\to10\to v_3\to v_4\to v_5\to04\), edge weights \((5,6,6,6,5)\), and none of \(v_3,v_4,v_5\) is \(00,01,02,03\). Since 40 and 04 cannot recur, each of these three labels has \(1\le a\le3\). The genuine 10 forces \(L_3<U_1\). All allowed outer orders are a prefix of the five \(\omega_j=\texttt{LLL}U^jLU^{4-j}\), \(j=0,\ldots,4\). In fact the first upper bound asking for all four left labels disallows exactly the later positions of \(L_4\); all smaller lower-chain requirements already hold.
 
