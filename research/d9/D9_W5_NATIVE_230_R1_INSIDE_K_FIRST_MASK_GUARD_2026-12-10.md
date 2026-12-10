@@ -2,6 +2,8 @@
 
 Source: Fathi v22 `continuation_085/verification/degree_nine/two_chain`, exact masks \((0,0,1,1,2,5,13,47,77)\), index 230 r1, candidate word `012345678`, mode 0, original paid directions \(32,43,54,87\) with weights \(1,2,2,1\). Divide the signed score by three, giving \(T=[3<2]+2[4<3]+2[5<4]+[8<7]-2\). This proof treats the actual first exterior point \(e_1\) when it belongs to \(K=P\setminus U(4)\). The complementary [all-6 real-slot proof](./D9_W5_NATIVE_230_R1_POOLED_MARKED87_GUARD_2026-12-10.md) at \(e_1>4\) additionally requires that 2 and 3 are early. No completeness claim for #230 r1 is made here.
 
+> **Proof dependency update.** Keep the exact source entrance below. The 750-vector sign computation is now archival for r1 because the [complete true inside-K paper argument](./D9_W5_NATIVE_230_R1_INSIDE_K_FULL_PAPER_2026-12-10.md) uses the same original 87 score without those configurations.
+
 ## Exact native gate
 
 The source PROOF.md SHA-256 is `685e6196fce2bbd925026355ddd783447f6421b413bfb59c7fb6bf89a653945d`. Its original lines 7, 9 and 11 specify that new names are above actual \(0\) and at least one of \(1,2,3\), that the full topological predecessor tuple in \(K\) is lexicographically minimal subject to fixing the initial names, and the true cutoff condition. The actual verifier was inspected without executing it (SHA-256 `4be2a25e9a0ec7bb5c6db4e6853f5f16cdf8c7694b9486a42454a731ac389399`).
