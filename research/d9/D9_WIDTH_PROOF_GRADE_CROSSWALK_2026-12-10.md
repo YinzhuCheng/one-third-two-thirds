@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,681 / 42,439 / 0 in conservative credit, or 11.81% / 88.19% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,728 / 42,392 / 0 in conservative credit, or 11.90% / 88.10% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,10 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6: one true center and actual wing depths at most two, +47.** [The directed low-price-edge guard](./D9_W6_ONE_REAL_CENTER_BOUNDED_WING_DIRECTED_TOPOLOGY_PAPER_2026-12-10.md) absorbs the earlier one- and two-high subcases. In the actual three-label path segment the two expensive directions cannot be consecutive, buying a strict margin \(1/153\) in \(H/Z\). The 47 keys are new whole q4444 accounts after the both-real-pure-wings and prior-key exclusions, not a new denominator.
+
+**W4 #498 r1 and W5 #229 r3: local source progress.** [W4's actual \(h_4=h_5=2,h_6=1\) room](./D9_W4_NATIVE_498_R1_BOTH_ROOT_CUTOFFS_TWO_H6_ONE_PAPER_2026-12-10.md) pays both-roots-late within the same named top-slot groups, with at least 134 left before the disjoint early-root accounts; broader \(h_6\) is not claimed. The [third original W5 #229 reference](./D9_W5_NATIVE_229_R3_SOURCE_AND_TWO_PAPER_ROOMS_2026-12-10.md) differs from refs 1–2; its \(h_8=0\) or \(h_6\le h_8\) rooms are paper, with \(1\le h_8<h_6\le4\) not fully proved. No whole-width-four or five percentage changes.
 
 **W6 one true center, two actual 12/21/22 high mixed types: +120.** [The signed two-segment proof](./D9_W6_ONE_REAL_CENTER_TWO_BALANCED_DEEP_MIXED_PAPER_2026-12-10.md) handles the two actual path segments left by the true central mark. It retains the asymmetric 21→12 and 20→12 signed pair costs, and uses exact equality/cancellation of repeated pure windows where both neighbors are genuinely the same type. Five allowed high multisets times 35 low multisets give 175 original profiles, 120 new after excluding 25 already paid by both genuine deep pure wings and 30 old exact-two-deep cases. No general two-high or other-wing case is promoted.
 
