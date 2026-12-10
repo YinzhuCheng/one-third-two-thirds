@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,130 / 46,990 / 0 in conservative credit, or 2.35% / 97.65% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,219 / 1,094 / 0 in conservative credit, or 95.50% / 4.50% / 0% |
+| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 23,243 / 1,070 / 0 in conservative credit, or 95.60% / 4.40% / 0% |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**Q04: two reflected cuts, 24 disjoint paper keys.** The [single-mixed branch audit](./D9_W7_CLOSEOUT_PACKET_Q01_Q02_Q04_Q05_AUDIT_2026-12-10.md) proves all real prefixes for 12 q222 and 12 q033 keys, without the previous later-order guard. The strict paper score credit is now 5,417; the structural exit count is unchanged at 17,826. Each of q222 and q033 has 19 remaining structured keys rather than 31. Q01 adds no new credit, and Q02/Q03 still require their shared arithmetic.
 
 **Unified two-deep separation guard.** The [same marked private/shared-shell theorem](D9_W67_TWO_DEEP_SEPARATED_SHARED_SHELL_THEOREM_2026-12-10.md) adds 184 disjoint already-retained sign keys to the preceding W7 23,035 and 198 to the preceding W6 932. No source-level no-score exits or crossed keys are added. W7 current strict score credit is 5,393 and structural exits 17,826. q333 residual now 320; q233 remains at most 504.
 
