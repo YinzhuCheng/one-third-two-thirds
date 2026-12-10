@@ -11,14 +11,16 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 1,218 / 46,902 / 0 in conservative credit, or 2.53% / 97.47% / 0% |
-| 7 | 24,313/24,313 normalized keys via structured theorem and outer bridge | 24,123 / 190 / 0 in conservative credit, or 99.22% / 0.78% / 0% |
+| 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
 
-Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 4/9 paper (44.44%; widths 2,8,9,10), 3/9 structured finite (33.33%; 3,6,7), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
+Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**Width seven is complete on paper.** [The final four crossed-cut guards and original theorem](./D9_W7_LAST_CROSSED_CUTS_AND_FULL_PAPER_ROUTE_2026-12-10.md) use one true fixed-path proof, the original count-preserving outer bridge, and the complete shared cut budget. The last disjoint 190 have no active finite sign dependency: 80 each at q223/q133, 15 each at q222/q033. The 24,313 keys comprise 17,826 original structural exits and 6,487 score keys with paper guards. The normalized directory count is a check of the proof route, not a hypothesis or sign-verification step of the theorem. All narrower figures in the dated progress notes below are historical.
 
 **Entire two-order q233 cut now paper (+424).** [Merge its two actual charts before the cofactor price](./D9_W7_Q233_COMPLETE_FIXED_CHART_COFACTOR_PAPER_2026-12-10.md) covers all 4,887 native q233 keys via the original structural exits and one common score guard for the 504 retained deeper cases (80 B03 already counted). Only the genuine q223/q133 and q222/q033 deficits remain structured: 80,80,15,15. Whole W7 now has 6,297 paper score keys plus 17,826 structural exits.
 
