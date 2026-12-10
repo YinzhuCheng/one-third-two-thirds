@@ -1,6 +1,6 @@
 # D9: exact marked transfer, shared signed ledgers, and genuine outer bridges
 
-This is a dependency update, not a new end-to-end D9 coverage claim. Keep the old certificates and native references as evidence. Existing width 6 and 7 end-to-end structured mixed coverage and the analytic route for widths 8–10 are unchanged; the following are analytic replacements or local refinements.
+This is a dependency update, not a new end-to-end D9 coverage claim. Keep the old certificates and native references as evidence. Current status: the [original width-seven paper route](./D9_W7_LAST_CROSSED_CUTS_AND_FULL_PAPER_ROUTE_2026-12-10.md) is now complete; earlier mixed proofs remain historical evidence. Width 6 retains structured mixed whole-width coverage with many paper substitutions, and the analytic route for widths 8–10 is unchanged.
 
 
 ## Current reading path: three layers, four reusable definitions
