@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,027 / 40,093 / 0 in conservative credit, or 16.68% / 83.32% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,355 / 39,765 / 0 in conservative credit, or 17.36% / 82.64% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -354,4 +354,32 @@ The [fixed-path transfer proof](./D9_W6_TRUE_03_20_30_RIGHT_ONLY_TRANSFER_2026-1
 - written orientation 3444: 86408,87213.
 - written orientation 4444: 86409,87214.
 
-Sorted decimal LF SHA-256: `fda34d5d9890761d8552f0f1711e344073f8a6c17a0d738f7ac9684b516a0f16`. Current W6 grades **8,027 paper / 40,093 structured finite / 0 original-only** out of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `fda34d5d9890761d8552f0f1711e344073f8a6c17a0d738f7ac9684b516a0f16`. At that checkpoint W6 grades were **8,027 paper / 40,093 structured finite / 0 original-only** out of 48,120 normalized original keys.
+
+
+### True 03/20/30, remaining left-bearing mixed profiles, net +328 paper keys
+
+The [independently reviewed fixed-path proof](./D9_W6_TRUE_03_20_30_LEFT_MIXED_TRANSFER_DRAFT_2026-12-11.md) covers the remaining real three-mixed family containing a left-bearing label, retaining all ten actual cut downsets and physical dual. It folds each true optional slot and full right support into the same signed moment before pricing, so an original path is never selected by atom. The arithmetic register is a direct local cofactor calculation, not a scan signing original window profiles or paths. There are 406 genuine source hits with at least one left-bearing mixed name; 78 all-shallow hits were withheld. The 328 depth-four original keys below are new after anti-join against the earlier paper union and all later listed batches (the separately credited right-only theorem does not intersect this scope).
+
+- physical dual 1344: 45016,45078,45159,45221,45244,45327,45343,45366,45519,45597,45854,45969,46026,46221,46251,46329,46778,46799,46829,46907.
+- physical dual 1444: 45017,45079,45160,45222,45245,45328,45344,45367,45520,45598,45855,45970,46027,46222,46252,46330,46779,46800,46830,46908.
+- physical dual 2344: 45018,45080,45161,45223,45246,45329,45345,45368,45521,45599,45857,45972,46029,46224,46254,46332,46781,46802,46832,46910.
+- physical dual 2444: 45019,45081,45162,45224,45247,45330,45346,45369,45522,45600,45858,45973,46030,46225,46255,46333,46782,46803,46833,46911.
+- physical dual 3344: 45020,45082,45163,45225,45248,45331,45347,45370,45523,45601,45859,45974,46031,46226,46256,46334,46783,46804,46834,46912.
+- physical dual 3444: 45021,45083,45164,45226,45249,45332,45348,45371,45524,45602,45860,45975,46032,46227,46257,46335,46784,46805,46835,46913.
+- physical dual 4444: 45022,45084,45165,45227,45250,45333,45349,45372,45525,45603,45861,45976,46033,46228,46258,46336,46785,46806,46836,46914.
+- physical dual 1144: 45852,46024,46327,46905.
+- physical dual 1244: 45853,45968,46025,46220,46250,46328,46777,46798,46828,46906.
+- physical dual 2244: 45856,45971,46028,46223,46253,46331,46780,46801,46831,46909.
+- written orientation 2334: 86610,86638,87415,87443,87988,88016,88044,88548,88576,88646,90105,90946,91018,91756,91792,91882,94303,94343,94383,94483.
+- written orientation 2344: 86611,86639,87416,87444,87989,88017,88045,88549,88577,88647,90106,90947,91019,91757,91793,91883,94304,94344,94384,94484.
+- written orientation 2444: 86612,86640,87417,87445,87990,88018,88046,88550,88578,88648,90107,90948,91020,91758,91794,91884,94305,94345,94385,94485.
+- written orientation 3334: 86613,86641,87418,87446,87991,88019,88047,88551,88579,88649,90108,90949,91021,91759,91795,91885,94306,94346,94386,94486.
+- written orientation 3344: 86614,86642,87419,87447,87992,88020,88048,88552,88580,88650,90109,90950,91022,91760,91796,91886,94307,94347,94387,94487.
+- written orientation 3444: 86615,86643,87420,87448,87993,88021,88049,88553,88581,88651,90110,90951,91023,91761,91797,91887,94308,94348,94388,94488.
+- written orientation 4444: 86616,86644,87421,87449,87994,88022,88050,88554,88582,88652,90111,90952,91024,91762,91798,91888,94309,94349,94389,94489.
+- written orientation 2234: 90103,90944,91016,91754,91790,91880,94301,94341,94381,94481.
+- written orientation 2244: 90104,90945,91017,91755,91791,91881,94302,94342,94382,94482.
+- written orientation 2224: 94300,94340,94380,94480.
+
+Sorted decimal LF SHA-256: `0914e430a630acc86373475f5fc60fb96c452c157045e4ca780bad7fb88ef2ad`. Current W6 grades **8,355 paper / 39,765 structured finite / 0 original-only** out of 48,120 normalized original keys.
