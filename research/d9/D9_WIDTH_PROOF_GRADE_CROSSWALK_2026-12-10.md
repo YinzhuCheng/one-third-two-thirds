@@ -209,3 +209,6 @@ Sorted decimal LF SHA-256 of the 48 names: `5cc646b08bbd9762334f44c814792845a668
 
 
 **Native #498 r1/r7: two more short-root matrices retired.** [The fixed-prefix proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#paper-replacement-for-the-two-low-short-root-matrices) covers exactly `(h4,h5)=(1,2), h6=1,2`. The separately audited tight net is 414, after two distinct admissible early-roof banks each supply 361 on the same actual exterior. Do not count the two references as independent. The remaining shared kernel has seven matrices, four at `(2,1), h6=1..4` and three at `(2,2), h6=2..4`. The native row remains **9/11 references paper**; no ambient width-four rate claimed.
+
+
+**Native #498 r1/r7: asymmetric (2,1) short rooms retired.** [The actual ordinal-row proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#paper-replacement-at-the-asymmetric-short-root-21) covers all four genuine (h_6=1,2,3,4) rooms with both original roof order and score fixed. Each added real (k) pays for itself on the same (l)-prefix (net at least 99); the four full true lower bounds are 3854, 2956, 3320, 3544. The seven-matrix checkpoint is now historical: only **three shared matrices**, ((h_4,h_5)=(2,2),h_6=2,3,4), remain. #498 is still 9/11 original references pure paper.
