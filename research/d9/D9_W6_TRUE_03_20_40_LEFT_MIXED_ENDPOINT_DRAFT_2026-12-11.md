@@ -105,3 +105,31 @@ On separation, \((R,R_2,c,u,v)\le(5/6,1/3,1/4,1/8,1/24)\), giving \(H/Z\le7\). O
  \left(7-8(41/100)-56/20\right)Z_{sep}=(23/25)Z_{sep}>0.
 \]
 This is a single paper proof for the named one11_1 room and its physical dual, not a claim of paper grade for the other eleven mixed-role rooms.
+
+
+## Candidate uniform paper room: actual 11,12 and one left-bearing 21/31
+
+Keep the actual \(C=03,X=20,Y=40,L=21/31,B=11,A=12\). Use the same affine true weight \(e\in[0,1]\) on L's actual slot-1 shell, the same potential \(d_i=M_{Yi}\) and \(r_{ij}=M_{ij}+d_i-d_j\), as in the preceding proof. The real 11 still empties the last three tapes. On the first five useful tapes, from separation through \(LLULLUUU\), the two extrema of \(d\) are the true \(Y,C\) (ties permitted), and the second range is \(d_A-d_X\). The possible positive residuals into C are paid once by \(c=\max_i (r_{iC})_+\). For the ordinary successors \(L,B\), a per-row X reserve of \(x=r_{XB}\ge (r_{XL})_+\) suffices. The only positive edge between L and B costs at most \(|\lambda|=|r_{LB}|\) by their common real edge; operations with reversed X direction are nonpositive. The true A column then adds at most \(h=\max(0,r_{XA}-x,r_{LA},r_{BA})\), since it has only one actual predecessor. The outgoing A row has no other positive residual than the already paid C guard. The Y row is exactly zero and C is nonpositive outward. Thus for every true path the normal score obeys
+\[
+ H\le D+6(c+x+|\lambda|+h),\qquad D=5d_C+d_A-d_X.
+\]
+
+All these bounds are affine except the single displayed actual sign of \(\lambda\). For reproducibility, freeze C,X,Y,L in their true positions, restore B and A by shared cofactor \(W(D_B D_A+D_{I_B\cap I_A})\); a frozen point \(p\) toward B has signed multiplier \(W\sum_{g\in I_B}(n_g+1)(D_A+[g\in I_A])\operatorname{sgn}(g-p)\). For the two restored names use the signed product of their slot weights (the actual equal-slot correction gives sign zero). No shape's optimized path or residual price is an input. This gives the following single affine cofactor register (base plus coefficient of \(e\)); the C price is from B except on tape 3 where it is from A, and the A extra can use \(r_{BA}\) on tapes 0--3 and \(r_{LA}\) on tape 4:
+\[
+\begin{array}{r|rrrrrr}
+ & Z&D&c&x&\lambda&h\\
+0&22606+3114e&101094+14290e&5332+914e&2318+468e&450-438e&1896+336e\\
+1&6458+966e&35452+5218e&3852+626e&1502+312e&200-212e&890+160e\\
+2&2286+425e&12502+2291e&1514+309e&390+105e&110-65e&550+125e\\
+3&906+163e&4904+871e&640+125e&150+39e&40-25e&110+25e\\
+4&1014+165e&5610+891e&682+115e&474+99e&264-33e&384-33e
+\end{array}
+\]
+The other relevant affine comparisons are \(d_Y=0\le d_X\le d_L\le d_B\le d_A\le d_C\); all \(r_{XC},r_{LC},r_{BC},r_{AC},r_{XL},r_{XB},r_{XA},r_{LA},r_{BA}\) are nonnegative, and the listed head choices dominate the other entries for that head by direct subtraction. These statements can be checked from the displayed cofactor identity on the actual intervals; at endpoints an affine difference retains sign across \(0\le e\le1\). The fixed normalized bounds from the register are \(29/4,49/4,49/4,49/4,17\) on tapes 0--4. One can verify each by multiplying by the true positive \(Z\): \(D+6(c+x+h)+6|\lambda|\) is convex in \(e\), so subtract the affine \(Z\) times the desired bound and check its two endpoint values. This is a two-state parameter comparison, not a check of original configurations or actual cuts.
+
+Remaining tapes 5/6 have masses \(214+45e,74+15e\) and use only trivial path bound 28. The three groups of crossed mass (1--3, 4, 5--6) are at most \(9Z_s/20,Z_s/20,Z_s/70\), respectively, by the same affine comparisons, where \(Z_s\) is separation mass. Every actual cut keeps separation and can only drop some of these capped debts. Therefore its signed balance is bounded below by
+\[
+ \left(\tfrac{25}4-\tfrac{35}4\cdot\tfrac9{20}-23\cdot\tfrac1{20}-56\cdot\tfrac1{70}\right)Z_s
+ =\tfrac{29}{80}Z_s>0.
+\]
+This is a candidate room-only paper proof, not yet independently accredited.
