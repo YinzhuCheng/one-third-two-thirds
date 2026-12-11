@@ -93,3 +93,21 @@ These replace, rather than add to, the price envelopes. The largest of all these
 ## 4. Source bookkeeping
 
 For \(B=13\), the normalized \(q=4444\) native signatures select keys \(3312,3767,5587,9786,10176,11267\) for \(L=30\), and \(3378,3833,5653,9789,10179,11270\) for \(L=40\). Source TSV SHA-256: f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae. The statement for \(b=1,2\) is a mathematical extension; the source count of either family must be anti-joined against the live ledger before credit. No numerical path score from that TSV is a proof input.
+
+
+## 5. A shared-right-slot deletion: one real mixed window
+
+The previous shared-square restriction does not apply if \(B13\) is replaced by \(B10\): \(A@y_1,B@x_1\) is a genuine positive term formerly canceled by the swap. Redrawing the positive support yields a separate, more general paper family. Take \(C=00\), any one real mixed window \(A=ab\) with \(a,b\ge1,a+b\le4\), and four same-left pure windows: \(L=d0\) with \(d=3,4\), and three distinct \(p0\) labels with \(p=1,2\). Include the physical dual. Use the same true metric, with the actual new reserve factors in all comparisons below.
+
+If \(X_a\) denotes the actual near-left prefix and \(Y_b\) the actual near-right prefix, then for \(A\to p0\) the remaining positive rectangle is
+\[
+ ((X_a\setminus X_p)\cup Y_b)\times X_p
+\]
+after the shared-square exchange. For \(p=1\) it gives at most \(3/17\), and for \(p=2\) it gives at most \(2/9\) except the \(A13\to20\) size-\(3\times2\) case. There the real reserve \(L\) and the other two true low pure windows give the first (right) coordinate's transfer \(108/35\). The first coordinate's collapse aggregates at most 3 sources per retained **second** coordinate; the opposite transfer 2 aggregates at most 2. Thus the divisor is \(1+2/2+(108/35)/3+3(108/35)/6=32/7\), and \(7/32<2/9\). For \(A\to L\) retain the three true low pure factors for a right-to-center gain \(16/5\). With at most \(3\times4\) source pairs the conservative divisor \(1+(16/5)/4+2/3+3(16/5)/12\) gives \(15/49<.31\); assigning the stronger gain to the other multiplicity can only improve this particular worst-size bound. In the reverse pure-to-mixed directions use the same-wing nested block: \(L\to A\) and \(L\to p0\) cost at most \(1/7\), and a low pure to \(A\) or another low pure at most \(1/11\). A low pure to \(L\) is nonpositive.
+
+Take prices \((\alpha,\beta)_A=(.10,.13),(\alpha,\beta)_L=(.02,.21)\), \((0,.125)\) for each low pure, zero for \(C\). Their baseline \(6\sum(\alpha+\beta)=5.01\). The ordinary center movement bounds give \(d_A^+\le3/5,\ d_L^+\le2/3,\ d_{\rm low}^+\le1/2\). The real pure reserves give at least \(2+1/3+3/2=23/6\) for each right-shell transfer of \(A\), so \(d_A^-\le18/41\). All other \(d^-\) vanish. Using the actual position correction in §3, \(S\le2.12,\ V\le.47\); the only label that can contribute positively to \(U\) or \(T\) is \(A\), and it cannot be penultimate and last. Hence
+\[
+ H/Z\le 5.01+2.12+.47+\max(18/41-.10,\ 90/41-.73)
+      =37167/4100<28/3 .
+\]
+This proof covers all six actual mixed types without reinstating an old common-slot cancellation or changing the fixed path. There is no source-key credit in this appendix until the scopes are joined and deduplicated.
