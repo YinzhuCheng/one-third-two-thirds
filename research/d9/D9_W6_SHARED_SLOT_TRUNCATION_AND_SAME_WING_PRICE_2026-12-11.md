@@ -280,3 +280,46 @@ X&a& Z_s-11Z_x\\\hline
 All are positive for the stated bounds on \(d',b'\).
 
 In the crossed exterior, use the true anchor \(X\) as in §8, now with four exceptional labels. If at most two exceptional edges occur, the same \(12+12\) bound holds. If three occur the exceptions form a contiguous block. If \(X\)'s are at opposite ends, the potential telescoping leaves only the endpoint-weight differences (at most 2), and the residual price is at most 18. If both are at the same end the potential is a single telescoping contribution bounded by 6, and the exceptional edges include a true end edge, with total weight 17. Thus always \(H_x\le24Z_x\). The separated price \(H_s<8Z_s\) gives \(S_s>4Z_s>44Z_x\), enough to pay the actual crossed exterior once, without choosing another path or moving the unequal pure window to a fictitious slot.
+
+
+## 11. No repeated low pure window: use two actual labels as a common potential
+
+Use the six distinct true labels \(C=01,A=ab,L=40,X=10,Y=20,V=30\), where \(A\) is mixed. The actual 30 and 40 together with \(n_3+f_3+f_4\le2\) exclude \(A=31\). Therefore \(a=1\) or \(2\); \(A=1b\) may add one or two right shells, and \(A=2b\) may add at most one. The real 10 and 01 force \(L_3<U_1,L_4<U_2\), so only separation and its first genuine crossing are possible. Keep one arbitrary, preselected named path for them both. The conclusion also holds under physical duality.
+
+### True mass and signed moment reduction
+
+Split the actual \(A\) support into the common basis \(B=\{3,4,5\}\), optional left \(D=\{2\}\), and each optional right slot \(F=\{6\}\) or \(\{7\}\). The right slots have identical mass and score because every other label stays in a gap \(\le5\). They are nevertheless separate genuine slots. The other labels have supports
+\[
+\begin{array}{c|ccccc}
+ &C&L&X&Y&V\\\hline
+s&\{4,5\}&[0,4]&[3,4]&[2,4]&[1,4]\\
+x&\{5\}&[0,3]&\{3\}&[2,3]&[1,3].
+\end{array}
+\]
+To compute a signed moment freeze \(A,C\) and the actually scored labels \(i,j\) (count shared labels only once), with actual occupied gaps \(\gamma_k\). Insert the remaining pure windows in order of increasing depth. Their true supports are nested, so each previously inserted pure label adds exactly one choice to the next legal insertion set. For \(Z\) freeze just \(A,C\). In either calculation the mass for the frozen assignment is exactly
+\[
+ \prod_g m_g!\ \prod_{\text{remaining pure }p}
+ \left(|I_p|+\#\{\text{earlier restored pure labels}\}
+        +\#\{k\text{ frozen}:\gamma_k\in I_p\}\right).
+\]
+Use \(\operatorname{sgn}(\gamma_j-\gamma_i)\) for the moment, including zero for an equal gap because both scored labels are still incomparable and their same-gap orders have equal true weight. This gives short factorial sums in the nine fixed supports above; it does not evaluate any individual path score or source configuration.
+
+Use the average of comparisons to the actual distinct labels \(X,Y\):
+\(d_i=(M_{iX}+M_{iY})/2,\ E_{ij}=M_{ij}-d_i+d_j\).
+Put \(R=\sum_i r_i,\ r_i=\max_j E_{ij}\), with the diagonal zero included. The edge weights telescope to \(5d_{i_1}+d_{i_2}-d_{i_5}-5d_{i_6}\), at most \(P=5d_{\max}+d_{\rm 2nd\,max}-5d_{\min}-d_{\rm 2nd\,min}\). Distinct actual path labels justify the second extrema rather than charging the same extreme twice. Every actual outgoing edge is counted at most once in \(6R\). Hence \(H\le P+6R\) on each basis. In the combined lane computation both moment arrays are first added before computing \(P,R\).
+
+With labels in order \(C,A,L,X,Y,V\), elementary substitution in the factorial sums gives:
+\[
+\begin{array}{c|c|r|r|l|r}
+\text{lanes}&\text{basis}& Z&P &(r_i)&28Z-3(P+6R)\\\hline
+s&B&9363&44613&(1588,722,212,953/2,0,233/2)&72255\\
+s&D&2070&15977&(904,0,375,206,0,222)&-20697\\
+s&F&1329&9907&(762,436,37,285/2,0,43/2)&-17691\\
+s+x&B&10062&50050&(1862,870,240,577,0,135)&65274\\
+s+x&D&2262&17792&(1048,0,414,254,0,246)&-25356\\
+s+x&F&1434&10797&(867,481,42,160,0,25)&-20589
+\end{array}
+\]
+For a sample of the mass arithmetic, the six \(A,C\) placements of the separated \(B\) component give \(1920,3840,945,945,945,768\). The true signed comparison \(M_{CA}\) in the same component is \(-1920+0+945-945-945+0=-2865\). The factorial formula and the elementary comparisons for these six basis budgets have been independently derived. The extremal order \((i_{\max},i_{\rm 2nd\,max},i_{\min},i_{\rm 2nd\,min})\) is \((L,V,C,A)\) for \(B\), \((A,L,C,X)\) for \(D\), and \((L,V,A,C)\) for \(F\) in each lane choice.
+
+For the same fixed path, adding back the actual signed basis contributions is exact; use their respective lower bounds in the table. The physical capacity permits at worst \(D+F\) or \(2F\). The separated remainder is at least \(33867\), and the two-lane remainder at least \(19329\). Thus both cuts are strictly within the target. The proof uses three actual basis supports, does not introduce an imaginary repeated anchor, and does not give source-key count credit by itself.
