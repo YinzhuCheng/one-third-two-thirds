@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,817 / 39,303 / 0 in conservative credit, or 18.32% / 81.68% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,827 / 39,293 / 0 in conservative credit, or 18.34% / 81.66% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -646,4 +646,14 @@ The two independently audited true potential proofs use a fixed common head pric
 - 13D written: 2334:88002, 2344:88003, 2444:88004, 3334:88005, 3344:88006, 3444:88007, 4444:88008.
 - 13F written: 2334:88065, 2344:88066, 2444:88067, 3334:88068, 3344:88069, 3444:88070, 4444:88071.
 
-Sorted decimal LF SHA-256: `7e4697a12ea908355e3ec0bd209a38907e083e6ea4f586c399f2b504ca6e91bb`. Current W6 grades **8,817 paper / 39,303 structured finite / 0 original-only** of 48,120.
+Sorted decimal LF SHA-256: `7e4697a12ea908355e3ec0bd209a38907e083e6ea4f586c399f2b504ca6e91bb`. At that checkpoint W6 grades were **8,817 paper / 39,303 structured finite / 0 original-only** of 48,120.
+
+
+### True 04,10,20 with genuine 11,12,31: +10 paper keys
+
+The [audited double-shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_2026-12-11.md#audited-actual-right-12-with-one-real-left-2131-and-11) keeps four mutually exclusive shell statuses, the real 12/C intersection weight, and the true 5/6 end weights; net balance at least 2038 on every real prefix. Ten shallow (21) keys are withheld, ten depth-four (31) keys are exactly new against both paper lists. Neither a right 13 nor another role is credited.
+
+- dual: 0444:20061, 1444:20062, 2444:20063, 3444:20064, 4444:20065.
+- written: 3333:112728, 3334:112729, 3344:112730, 3444:112731, 4444:112732.
+
+Sorted decimal LF SHA-256: `24ff772154881e9bb2095bb63a2f221dec314cae56876561f7b26e9901db4ad3`. Current W6 grades **8,827 paper / 39,293 structured finite / 0 original-only** of 48,120 normalized keys.
