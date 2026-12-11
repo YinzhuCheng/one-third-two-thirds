@@ -2,7 +2,7 @@
 
 ## Scope and source
 
-Original mode0 reference 012345678 [[1,3],[4,1],[6,2],[9,3],[12,2],[16,2]] on p=(0,0,1,1,7,7,7,23,39), pivot3; true six paid 21×3,43,54×2,65×3,76×2,87×2. Fixed one actual exterior, same original named roofs 4<7 and5<8, no role exchange symmetry. Here actual h0=0,h1,h2≤1 (both bases precede 4, h4=1), h3=0, h4=1,h5=2, h=h6=3 or4, q=h7∈[1,5], p=h8∈[2,5]. h3=0 on this true word does not imply exhausted pivot. No new native continuation scope/other reference. This is a finite structured 50-item common matrix with paper payoff outside it, not a pure paper full proof.
+Original mode0 reference 012345678 [[1,3],[4,1],[6,2],[9,3],[12,2],[16,2]] on p=(0,0,1,1,7,7,7,23,39), pivot3; true six paid 21×3,43,54×2,65×3,76×2,87×2. Fixed one actual exterior, same original named roofs 4<7 and5<8, no role exchange symmetry. Here actual h0=0,h1,h2≤1 (both bases precede 4, h4=1), h3=0, h4=1,h5=2, h=h6=3 or4, q=h7∈[1,5], p=h8∈[2,5]. h3=0 on this true word does not imply exhausted pivot. No new native continuation scope/other reference. The historical 50-item matrix is retained below. The final section removes it for this exact room via a paper whole-column proof.
 
 ## Disjoint physical sources/reserves
 
@@ -70,4 +70,51 @@ Add the corresponding true-root5 early floor, T−D, and the both-late lower mat
  h=4: (1967,559,376,849,3717).
 Only h=3,q=3 requires anything else and that deficit is just a lower-bound artifact. Recover one actual distinct t2 block: 5,8 in gap0, and 4,7 both in true gap1 with their one order 4<7. It is genuine for any such exterior since 4's actual cutoff is1 and 7's is3, and both early tops5 and8 are legal. It has real N=3+h+2=8, M=3, Q=5,L5=1,L7≤N. Its before-base signed contribution is ≥13N+45 and each of the three true after-base holes has N'=N+1 and remainder ≥6(N+1)+27, so the whole independent actual block supplies ≥31N+144=392. It has actual 4 late, so never was in T (both roots physically early); here actual 8 is early, so never was in the previous 4/7/8-late debit/swap, and its actual 5 early keeps out of the both-roots-late matrix. All supplier debts included before using its net. Thus h=3,q=3 becomes ≥381 and the full h4=1,h5=2,h6=3/4 restricted proof ≥376.
 
-**Proof grade.** The 50 entries form a shared local finite kernel; their formula and all entries were independently replayed. This result does not cover (2,1), larger cutoffs, other references, or a whole-width route.
+**Historical proof grade.** The 50 entries form a shared local finite kernel; their formula and all entries were independently replayed. This result does not cover (2,1), larger cutoffs, other references, or a whole-width route.
+
+
+## Paper replacement: whole true column before minimizing the base
+
+The exact base coefficients above describe one exterior's actual \(h_1,h_2\). In particular they cannot take different values at two cells of the same exterior. Retain them while summing in the order below. This supersedes the 50-cell matrix as a proof premise.
+
+Fix the real top-8 gap \(l\), the real root-5 gap \(b=1,\ldots,\min(2,l)\), and one of the six genuine roof orders. Delete 7 provisionally; if the remaining three gaps are not nondecreasing that order contributes nothing. Otherwise the allowed \(k\)'s for 7 are exactly the integer interval determined by its real neighbors in that order, intersected with \([1,q]\). Split at \(h\). On each subinterval \([m,n]\), write \(u=n-m+1\), \(r=\#\{\text{roofs before 7}\}\). Then \(N=3+h+[k\le h]+[l\le h]\) and \(L_5\) are constant. Put \(v=\min(u,\max(0,N-1-r-m+1))\). The actual count of the \(L_7\) terms is
+\[
+ F=\sum_{k=m}^n\min(N,1+r+k)=(1+r)v+\tfrac{v(2m+v-1)}2+(u-v)N .
+\]
+Consequently the exact contribution of the interval to this column is
+\[
+ (8+A)\big[u(QN+9L_5)-6F\big]+
+ u\big[27N+(3-A)P+9+9B(N-1)\big].
+\]
+There is no additional term for a tie: each permitted named order was included once, and an impermissible tie order was never included. For replication, the templates in the form \((k\text{ interval};Q,L_5,1+r)\) are:
+\[
+\begin{array}{c|l}
+ b=1 &4758:(\{1\};-7,4,2),\quad4578:([1,l];-7,3,3),\quad4587:([l,q];-1,3,4)\\
+ &5478:([1,l];-1,2,3),\quad5487:([l,q];5,2,4),\quad5847:([1,q];5,2,4)\ {\rm only\ if}\ l=1\\
+ b=2\ (l\ge2)&4758:([1,2];-7,5,2),\quad4578:([2,l];-7,4,3),\quad4587:([l,q];-1,4,4).
+\end{array}
+\]
+All intervals are intersected with \([1,q]\); empty intervals contribute zero. Here \(N\ge6\), so the listed \(L_5\)'s need no additional clipping.
+
+Let \(C_l\) be the resulting whole true-column sum with the same \(A,B\) for all nine templates and all columns. Because the true \(p\) is at least 2 and at most 5,
+\[
+ \sum_{l=1}^p C_l
+ \ge C_1+C_2+\min(0,C_3)+\min(0,C_4)+\min(0,C_5).
+\]
+The evaluations of this single closed form for \(q=1,\ldots,5\), with no cutoff or word scan, are:
+\[
+\begin{array}{c|r|rrrrr}
+h &(h_1,h_2)&1&2&3&4&5\\\hline
+3&00&234&234&642&1761&3542\\
+3&10&1572&3286&4678&6223&8369\\
+3&01&-1338&-3072&-4068&-3948&-2640\\
+3&11&508&404&776&2237&5040\\
+4&00&8&-74&541&1498&2953\\
+4&10&1742&3486&5303&6968&9214\\
+4&01&-1912&-4022&-4946&-5474&-4886\\
+4&11&172&2&833&2132&4317 .
+\end{array}
+\]
+Thus the \(01\) row in each \(h\)-block is the lower bound for every exterior. Add the two prior paper sums: the actual root-5-early reserve excluding \(T,t2\), and \(T-D(h,q)\) for the actual root-4-early, root-5-late bill. They are disjoint from the both-late account and from each other. In \(q\)-order the resulting true margins are bounded below by \((2452,1192,52,2015,7560)\) for \(h=3\) and \((2431,1277,430,1388,5988)\) for \(h=4\). All are positive, and no \(t2\) reserve is used.
+
+This removes the old 50-cell proof dependency for precisely this r1 room. The finite table above the appendix records the former method; all new arithmetic follows from the displayed interval/column identities and nine genuine order templates. The derivation and disjoint reserves were independently reviewed. No other r1 room, separate r7 coverage count, or width-wide grade follows.
