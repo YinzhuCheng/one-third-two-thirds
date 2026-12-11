@@ -1,6 +1,6 @@
-# Draft for independent review: C03 right-tail transfer with actual left-bearing mixes
+# Paper theorem: C03 right-tail transfer with actual left-bearing mixes
 
-**Do not credit original keys yet.** This extends [the right-only theorem](./D9_W6_TRUE_03_20_30_RIGHT_ONLY_TRANSFER_2026-12-11.md) from actual \(C=03,X=20,Y=30\) with no left-bearing mixed names to the remaining three-mixed scope. Same true D9 capacity, true ten cut downsets, true factorial, fixed named six-point path with end weights five, and physical dual. Use the identical true-interval insertion moments and the same second-maximum row/head price (or transpose). All moments for one named block are summed over the whole genuine retained cut before using any price.
+**Independent review passed.** All 14 grouped template rows agree with the true moment calculation. Proof-grade credit is tracked separately in the original-key ledger. This extends [the right-only theorem](./D9_W6_TRUE_03_20_30_RIGHT_ONLY_TRANSFER_2026-12-11.md) from actual \(C=03,X=20,Y=30\) with no left-bearing mixed names to the remaining three-mixed scope. Same true D9 capacity, true ten cut downsets, true factorial, fixed named six-point path with end weights five, and physical dual. Use the identical true-interval insertion moments and the same second-maximum row/head price (or transpose). All moments for one named block are summed over the whole genuine retained cut before using any price.
 
 Hold one complete actual interval on the relevant side; a real \(31\) contributes only one optional \(F=[1]\) to its actual \(21\) interval \(L=I_{21}\). There can be at most one \(F\). Do not split the right \(13\) into two competing priced pieces here. Write \(B=I_{11}, R_j=I_{1j}, K=I_{22}\), each computed from the actual tape. No fixed numeric slot can be carried over if the interval changes.
 
@@ -27,3 +27,6 @@ hybB_3 [["2224",150047],["2234",150047],["2244",160145],["2334",150047],["2344",
 one_no11_12 [["2224",163890,-112652],["2234",163890,-112652],["2244",173934,-105408],["2334",167126,-110268],["2344",176644,-103336],["2444",208938,-79016],["3334",189280,-99908],["3344",196416,-93912],["3444",219690,-73664],["4444",232192,-45824]]
 one_no11_13 [["2224",149443,-146056],["2234",149443,-146056],["2244",167644,-131794],["2334",154913,-142136],["2344",171777,-128746],["2444",211765,-95184],["3334",186336,-127224],["3344",198575,-115962],["3444",226986,-88256],["4444",241575,-53864]]
 ```
+
+
+Independent review of the tight genuine widest cut \(2224\): \(L,R_2,R_3\) gives \((Z,P_3,R_3)=(43647,684773,64650)\), reserve 149443; the true optional \(F,R_2,R_3\) gives \((7068,175180,28130)\), reserve \(-146056\). The combined reserve is 3387. The tape \(\texttt{LLUULLUU}\) has empty \(I_{11}\) but contributes genuinely in this no-11 case; the admitted final tape with no \(I_{11}\) or \(I_{12}\) also has nonzero support for other actual families. The program-free price proof simply uses one predecessor and one successor per named vertex, with no selected matching or alternative path.
