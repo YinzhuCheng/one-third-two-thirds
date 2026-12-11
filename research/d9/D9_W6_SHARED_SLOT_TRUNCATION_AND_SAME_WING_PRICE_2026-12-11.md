@@ -410,3 +410,40 @@ The two mixed rows share at most one use of the true \(V\) head, and \(a\ge b\) 
  28Z-3H\ge59841-3676t-9994t^2\ge12513.
 \]
 The coefficient envelopes were independently recomputed from the genuine supports, not from the previous atom verdicts. This replaces the left-left \(FF,FD,DD\) finite verdicts by one coefficient inequality. Together with the right-right case, six of the eleven original atom types still require their own guard: \(B_0B_0,B_0F,B_0D,B_0R,FR,DR\). The original full two-mixed family remains structured finite until all those necessary cases are analytically covered or a new complete guard is proved.
+
+
+### Only one added shell: keep the genuine endpoint ranks
+
+Keep mixed name \(B\) on its base \(I\) and give \(A\) one actual extra shell of weight \(t\in[0,2]\). This treats \(B_0B_0,B_0F,B_0D,B_0R\) at once (the first is \(t=0\)). The combined right slots 6 and 7 are truly interchangeable here: the other mixed name has no extra slot. The actual measure and the signed matrix are affine in \(t\).
+
+The coefficients of \(d=(M_{\cdot X}+M_{\cdot Y})/2\), in named order \(C,A,B,X,Y,V\), from the same frozen-shell moment formula, are as follows. The common constant terms are the earlier \(RR\) constant vectors.
+\[
+\begin{array}{c|r|r}
+g & [t]d\ \text{in separation} &[t]d\ \text{in the summed lanes}\\\hline
+1&(-652,1120,-310,-104,104,345)&(-762,1230,-371,-120,120,390)\\
+2&(-816,1120,-440,-208,208,341)&(-958,1230,-526,-240,240,390)\\
+6&(-572,-987,-270,-183/2,183/2,212)&(-665,-1080,-321,-105,105,240)
+\end{array}
+\]
+In particular \(V,Y\) remain the largest two potentials throughout, and \(C\) the least. Indeed \(d_V-d_Y\ge744-28t>0\) uniformly; either mixed name has \(d_i\le-1950+1230t\le510<603\le d_Y\). The smallest possible mixed value remains above \(d_C\) since \((-2313-1080t)-(-4252-572t)>0\). The second least is the lesser mixed label: \(B\) on a left shell and \(A\) on a right shell, from the signs of their affine differences, and at least one mixed label is \(\le-1950<d_X\). This uses the actual named ranked endpoints in the same measure, not the largest endpoint cost of a shell alone. Thus \(P\le35753+7510t\): the three linear coefficients in the combined cut are \(6251,7506,5710\) respectively, and those in separation are smaller.
+
+For the residuals, subadditivity of a positive row maximum suffices because the endpoint term above is joint. Leading row maxima in either lane sum to at most 2538 (already the \(t=0\) row calculation). The maximal linear coefficients in rows \(C,A,B,X,Y,V\), by the same frozen \(A\) slot and genuine nested insertions, are bounded by \(762,240,371,152,0,150\) respectively over both cuts and shell positions. For clarity, the relevant signed coefficients
+\[
+ ([t]E_{CA},[t]E_{CB},[t]E_{CY},[t]E_{CV},[t]E_{AB},
+ [t]E_{AY},[t]E_{AV},[t]E_{BY},[t]E_{BV},[t]E_{XV})
+\]
+are
+\[
+\begin{array}{c|r|r}
+g & s & s+x\\\hline
+1&(652,6,60,205,-310,104,79,26,99,25)&(762,-19,76,250,-371,120,90,35,125,30)\\
+2&(608,-20,120,205,-232,0,-133,52,101,25)&(718,-58,152,254,-286,0,-150,70,130,30)\\
+6&(572,5,105/2,125,-270,183/2,212,45/2,59,25/2)&(665,-16,66,153,-321,105,240,30,75,15).
+\end{array}
+\]
+These coefficients are just one genuine extra slot in the weighted moment, with the other mixed label remaining on \(I\). Skew symmetry and \(E_{iX}=-E_{iY}\) give the remaining entries. Hence \(R_\Sigma\le2538+1675t\). The true masses in the linear terms are at least 987, and the true base mass is at least 7422. With these weaker common bounds already
+\[
+ H\le50981+17560t,\qquad
+ 28Z-3H\ge54873-25044t\ge4785.
+\]
+This is one affine bound for the four single-shell (or no-shell) atom types, retaining on each whole measure the genuine endpoint order. Only the two opposite-side choices \(FR,DR\) still rely on the original finite atom checks.
