@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,775 / 39,345 / 0 in conservative credit, or 18.24% / 81.76% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,817 / 39,303 / 0 in conservative credit, or 18.32% / 81.68% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -632,4 +632,18 @@ The [audited two-sided shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILI
 - dual: 0444:19882, 1444:19883, 2444:19884, 3444:19885, 4444:19886.
 - written: 3333:112548, 3334:112549, 3344:112550, 3444:112551, 4444:112552.
 
-Sorted decimal LF SHA-256: `1ce95dd9c4ccbe5e8c81dd94abfb4a430a1890c5d03c2f6a2a2ebeab4587a749`. Current W6 grades **8,775 paper / 39,345 structured finite / 0 original-only** of 48,120.
+Sorted decimal LF SHA-256: `1ce95dd9c4ccbe5e8c81dd94abfb4a430a1890c5d03c2f6a2a2ebeab4587a749`. At that checkpoint W6 grades were **8,775 paper / 39,345 structured finite / 0 original-only** of 48,120.
+
+
+### True 03/20/40, one left and actual 11 with 12 or 13: +42 paper-grade upgrades
+
+The two independently audited true potential proofs use a fixed common head price on each true tape. The [11/12 room](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#audited-uniform-paper-room-actual-1112-and-one-left-bearing-2131) has universal margin (29Z_{sep}/80); the [11/13 room](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#audited-uniform-paper-room-actual-1113-and-one-left-bearing-2131) uses fixed named heads and a single affine true shell parameter, margin 2430. The 42 depth-four source IDs below are all in the old 328 classified bank, no overlap with other exact paper lists or the old 3659-key union. Fourteen all-shallow 11/12 cases are conservatively withheld. Of that old 328 bank, 56 now have independent paper replacements, 272 still use the finite guard.
+
+- 13D dual: 1344:50325, 1444:50326, 2344:50327, 2444:50328, 3344:50329, 3444:50330, 4444:50331.
+- 12F dual: 1344:50408, 1444:50409, 2344:50410, 2444:50411, 3344:50412, 3444:50413, 4444:50414.
+- 13F dual: 1344:50447, 1444:50448, 2344:50449, 2444:50450, 3344:50451, 3444:50452, 4444:50453.
+- 12F written: 2334:87464, 2344:87465, 2444:87466, 3334:87467, 3344:87468, 3444:87469, 4444:87470.
+- 13D written: 2334:88002, 2344:88003, 2444:88004, 3334:88005, 3344:88006, 3444:88007, 4444:88008.
+- 13F written: 2334:88065, 2344:88066, 2444:88067, 3334:88068, 3344:88069, 3444:88070, 4444:88071.
+
+Sorted decimal LF SHA-256: `7e4697a12ea908355e3ec0bd209a38907e083e6ea4f586c399f2b504ca6e91bb`. Current W6 grades **8,817 paper / 39,303 structured finite / 0 original-only** of 48,120.
