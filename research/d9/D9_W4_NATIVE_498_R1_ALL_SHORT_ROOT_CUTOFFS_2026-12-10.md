@@ -64,3 +64,31 @@ For reproducibility, at either endpoint \(p\), intersect the six order condition
 The tight \(h=q=2\) has \(-2122+78+3348-1612=-308\) before the unclaimed two-early-roof blocks. Those are exactly \(g_5=g_8=0,\ g_4=1,\ g_7=1,2\), with \(5<8\) and \(4<7\) (including within the tie) on the same actual exterior. Since 5 is early, 0,1,2 are early; 3 is also genuinely early by its original cutoff. All post-base choices are legal in the real two-early-roof formula above. Each \(N=3+h+[1\le h]+[g_7\le h]=7\) supplies \(31N+144=361\). The old 78 discarded both of these blocks, the \(T\) block has 4 early, and \(D\) has 5 late. They are also outside the both-late calculation, and are distinct by the real \(g_7\). Adding them once leaves 414.
 
 This retires only the low \((1,2),h=1,2\) pair of matrix obligations. The exact interval sums are ordinary arithmetic in the analytic proof; the former per-cut and per-base minima are not inputs. r7 inherits the reduction only by its actual source isomorphism; the narrow result alone does not upgrade either whole original reference.
+
+
+## Paper replacement at the asymmetric short root (2,1)
+
+This keeps the same exterior and literal score, and proves all four genuine \(h=1,\ldots,4\) rooms at \((x,y)=(2,1)\). Now \(b=1\) and \(a=1,2\) subject to \(a\le k\); \(q\ge2\), \(p\ge1\). Again use the [first-base reduction](./D9_W4_NATIVE_498_R1_LONG_ROOTS_AND_FULL_REFERENCE_2026-12-10.md) on each full \(b\le l\le p\) prefix. Once \(\alpha=0\) is used for a lower bound, genuine \(\beta\in\{0,1\}\) gives the two scores \(F=8K+27N+3P+9\), \(S=11K+27N+9\). For any set of orders in a single cell \((k,l)\) a lower bound is the smaller of their two sums. This relaxes the choice of \(\beta\) only after full-order summation, and never pays a negative charge with a changed endpoint or a changed actual word.
+
+**Each added \(k\ge3\) pays its own \(l\) prefix.** Here \(4758\) is absent. For \(a=1\), the orders are:
+- \(l=1:\ 4587,5487,5847\);
+- \(1<l<k:\ 4587,5487\);
+- \(l=k:\ 4578,5478,4587,5487\);
+- \(l>k:\ 4578,5478\).
+
+For \(a=2\), they are:
+- \(l=1:\ 5847\); \(l=2:\ 5487,5847\);
+- \(2<l<k:\ 5487\);
+- \(l=k:\ 5478,5487\); \(l>k:\ 5478\).
+
+These follow from the original named order and weakly increasing true gaps, not from an internal mirror. In the order list \(4578,4587,5478,5487,5847\) the \(Q\)'s are \((-7,-1,-1,5,5)\); \(L_5=3\) for the first two and 2 for the rest. Set \(N_a=2+h+[a\le h]+[k\le h]+[l\le h]\). The \(L_7\) value is \(f_a=\min(N_a,k+3)\) on the two forwards, \(r_a=\min(N_a,k+4)\) otherwise. These formulas verify the following bounds directly:
+
+* \(l=1,2\) each have four orders, summing \(Q\) to 14 and \(L_5\) to 9. For \(h\ge2\) the two \(N_a\)'s coincide, and \(K_{\rm sum}=14N+81-24r\ge81-10N\). Hence the two score sums are at least \(762+28N\) and \(927-2N\), both at least 909. For \(h=1\), the real \((N_1,N_2)\) are \((5,4),(4,3)\) respectively, \(r_a=N_a\); direct substitution gives the exact minima 883 and 836.
+* For \(3\le l<k\), on \(a=1\) the two reverse orders give at least \(408-10N_1\) and \(513-34N_1\) under \(F,S\), strictly positive since \(N_1\le9\). The \(a=2\) reverse order is positive by itself. For \(l=k\), there are three forwards and three reverses. If \(h\ge2\), \(N_1=N_2=N\); the common \(K_{\rm sum}=126-18(f+r)\). Thus \(F_{\rm sum}=1116+162N-144(f+r)\) and \(S_{\rm sum}=1440+162N-198(f+r)\). At \(k=3\), \(h=2\) gives \(N\le5\); \(h\ge3\) gives \(N\ge8,f=6,r=7\). Both ranges are positive. If \(k\ge4\), the same two formulas are at least \(-810\): at \(k=4\) split \(N\le7\) and \(N=8,9\) with \(f=7,r\le8\), while \(k=5\) has \(N\le7\). The \(h=1\) tie has exact lower sum 538 from \(N_1=4,N_2=3\).
+* With \(l>k\ge3\) only the three forward orders occur. If \(h\ge2\), the sums are \(9N+531-144f,\ 720-18N-198f\). For \(k=3\), use \(f\le6,N\le9\); for \(k=4,l=5\), use \(f\le7,N\le8\). The joint lower bound is \(-810\). For \(h=1\) the same direct insertion ranks give \(-94\). Thus the only possibly negative columns are \(l=4,5\), each bounded by \(-810\).
+
+Consequently \(p=1\) gives at least 883, and every \(p\ge2\) gives at least \(883+836-2(810)=99\). Each new \(k\) pays within its own real prefix; no extra early reserve is spent on it.
+
+**Initial true \(k=1,2\) and disjoint reserves.** For these mandatory \(k\)'s, using the same six named orders with actual \(a\le k\), the first column and the \(p=5\) lower sum are respectively \((1381,980),(1744,59),(2060,127),(2376,195)\) for \(h=1,2,3,4\). One way to evaluate these is to split \(l=1,2\) and \(3\le l\le5\) at \(l=h\). Above \(l=2\) the forward-only coefficients do not increase the prefix: both evaluated sums, or their shared lower bound by cell, give nonpositive optional columns. For explicit arithmetic, the \(k=1,2\) combined lower columns are \( (1381,565,-322,-322,-322)\), \( (1744,385,-690,-690,-690)\), \( (2060,545,-894,-792,-792)\), and \( (2376,705,-996,-996,-894)\). These are the two mandatory ordinal rows calculated from the score identity, not minima over any external cutoff vectors; \(p=2,3,4\) need no separate sign decision. Hence the four true \(q=2\) prefix floors are \(980,59,127,195\). Combining them only once with the real, disjoint \(78+T-D+U\) above, whose respective uniform floors for \(q\ge2\) are \(2874,2897,3193,3349\), gives at least \(3854,2956,3320,3544\). Larger actual \(q\) can only add the self-paid amount already proved. The original early reserves are used without changing their true \(q,p\) applicability.
+
+The four \((2,1)\) obligations are paper-replaced. With both \((1,2)\) low obligations and the earlier high and long reductions, the shared r1/r7 dependency is now only the three \((2,2),h=2,3,4\) matrices. The two original references do not yet become overall paper.
