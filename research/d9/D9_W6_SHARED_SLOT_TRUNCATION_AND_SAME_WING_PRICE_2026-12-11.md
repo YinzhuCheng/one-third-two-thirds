@@ -233,3 +233,50 @@ Here are the resulting symbolic coefficient vectors in \(1,k,t,kt\), obtained fr
 | \(20,3\) | \(7660,1170,740,130\) | \(4926,3272,778,578\) |
 
 For the \(10\) lines the \(t\)-slope of \(9Z-6W\) is \(606-1554k<0\); for the usual \(20\) pieces it is \(1992-2298k<0\); for the first \(20,1\) piece the slope \(7416-1314k\) is positive. The resulting lower \(k\)-slopes are nonpositive at the respective selected \(t\). Thus \(9Z-6W\) is bounded below in these six ranges by \(1368,3780,4674,6498,11256,12078\), respectively. No actual path or original configuration table is scanned. The inequality does not identify \(Y\) with \(X\), nor does it manufacture a central \(00\).
+
+
+## 10. Pay the true crossed exteriors with the same separated account
+
+The reference remains any preselected named path; use \(S=28Z-3H\). Both extensions below were independently checked. These are analytic domain results; no source-key upgrade follows without checking the true original cut and deduplicating.
+
+### Three real \(20\) windows
+
+The two real inequalities \(L_2<U_1,L_4<U_2\) leave only the separated exterior \(s\), \(x_1=\texttt{LLLULUUU}\), and \(x_2=\texttt{LLULLUUU}\). A legal cut can remove either crossed contribution from the budget. The three repeated windows have true common supports \(G=\{2,3,4\},\{2,3\},\{2\}\), respectively. The supports of \(L\) run from \(4-d\) to \(4,3,2\) respectively, and those of \(C=01\) are \(\{4,5\},\{5\},\{5\}\). The true support of \(A=ab\) is \([4-a,4+b]\), except that its left endpoint becomes 4 in \(x_2\) if \(a=1\).
+
+Fix the three actual exceptional slots, with \(j\) of those labels in \(G\). Insert the three named \(20\) windows one at a time. With \(m=|G|\) the true ratio to the exceptional-label factorial weight is \((m+j)(m+j+1)(m+j+2)\): each insertion in \(G\) adds exactly one choice to the next insertion. To sum over the exceptional slots, put \(f(I,t)=|I\setminus G|+|I\cap G|t\). The polynomial by number of exceptional labels in \(G\) is
+\[
+ \prod_i f(I_i,t)+\sum_{\{i,j\}} f(I_i\cap I_j,t^2)f(I_k,t)+2f(I_L\cap I_A\cap I_C,t^3).
+\]
+This is the true expansion of the three-label factorial weight, since at a two-label collision the coefficient is \(1+1=2\), and at a three-label collision \(1+3+2=6\). Multiply the coefficient of \(t^j\) by the above insertion ratio. In \(b'=b-1,\ d'=d-3\) the resulting difference \(Z_s-7(Z_{x_1}+Z_{x_2})\) is
+\[
+ \begin{cases}
+ 2796+162b'+60d'-30b'd' &a=1,\\
+ 1488+162b'-240d'-30b'd' &a=2,\\
+ 1620-270d' &a=3 .
+ \end{cases}
+\]
+It is positive throughout \(0\le b'\le3-a,\ 0\le d'\le1\). By the named-anchor price of §8, \(H_x\le24Z_x\) in either crossed exterior: the three true \(20\)'s remain exchangeable even when spread over their common support. The separated bound of §7 therefore leaves \(S_s>7Z_s>49(Z_{x_1}+Z_{x_2})\), larger than the combined true debt, at most \(44(Z_{x_1}+Z_{x_2})\).
+
+### Two real equal low pure windows and one unequal low pure window
+
+Keep the moment definitions of §9. Replace its sum of six absolute residuals by the three largest: there are only four exceptional labels and the fixed path can use no more than three of their distinct edges. Call this smaller common price \(W_3\), so \(H_s\le6W_3\). The kernels in §9 make each signed residual separately affine in \(k,t\), and the potential range is separately convex (a maximum of affine differences in each variable). The sum of the three largest absolute residuals is a maximum of signed sums of three distinct residuals. Hence \(8Z_s-6W_3\) is separately concave and bounded below by its corner minimum. At the actual endpoints \(k=2,3\) and \(t=0,3-a\), its lower bounds from those moments, grouped by \(X\) and \(a=1,2,3\), are \(2088,2232,1404\) for \(X=10\), and \(10048,10224,8912\) for \(X=20\). For example the four actual endpoint values for \(X=10,a=1\) are \(10848,8808,6672,2088\), in increasing \(k\), then \(t\) order. There are four endpoint values for each \(a<3\) and two for \(a=3\), not an evaluation of path or source configurations.
+
+Here a genuine \(10\) is always present, so the only possible crossed exterior is \(x=\texttt{LLLULUUU}\). For a transparent direct true mass computation use independent exponential lengths \(z=g_3,x'=g_2,v=g_1,w=g_0\). Then \(X\) and \(Y\) are respectively \(z,z+x'\) or \(z+x',z\); \(L=z+x'+v+[d=4]w\) and \(I=z+[a\ge2]x'+[a=3]v\). The label \(C\) is in the actual gap 5; \(A\) also sees 4,5 and \(b'=b-1\) further gaps. Averaging these right gaps gives
+\[
+ Z_x=\mathbb E[X^2 Y L(I+3+b')].
+\]
+Here the shared actual gap 5 yields the factor \(\mathbb E g_5^2=2\), and gap 4 with gap 5 contributes 1. Expand by \(\mathbb E(g^n)=n!\); subtracting \(11Z_x\) from \(Z_s\) of §9 gives respectively
+\[
+\begin{array}{c|c|l}
+X&a& Z_s-11Z_x\\\hline
+10&1&2034+102d'+258b'+14d'b'\\
+10&2&2308+112d'+258b'+14d'b'\\
+10&3&2580+126d'\\
+20&1&1800+18d'+208b'-2d'b'\\
+20&2&1874-16d'+208b'-2d'b'\\
+20&3&2080-18d'.
+\end{array}
+\]
+All are positive for the stated bounds on \(d',b'\).
+
+In the crossed exterior, use the true anchor \(X\) as in §8, now with four exceptional labels. If at most two exceptional edges occur, the same \(12+12\) bound holds. If three occur the exceptions form a contiguous block. If \(X\)'s are at opposite ends, the potential telescoping leaves only the endpoint-weight differences (at most 2), and the residual price is at most 18. If both are at the same end the potential is a single telescoping contribution bounded by 6, and the exceptional edges include a true end edge, with total weight 17. Thus always \(H_x\le24Z_x\). The separated price \(H_s<8Z_s\) gives \(S_s>4Z_s>44Z_x\), enough to pay the actual crossed exterior once, without choosing another path or moving the unequal pure window to a fictitious slot.
