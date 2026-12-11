@@ -22,6 +22,10 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 6/9 paper (66.67%; widths 2,3,7,8,9,10), 1/9 structured finite (11.11%; 6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
+### Active source-native width-four checkpoints
+
+**#498 is 11/11 paper; #499 is 9/10 paper.** Only #499 r1 retains its finite guard. These are reference counts within two original rows, not a whole-width fraction.
+
 ### Most recent audited increment
 
 **W6 repeated true 10, first genuine crossed cut, +20.** The [two-exterior paper bridge, §8](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) includes the entire q3444 cut, with the separated and crossed scores on the same path. Of 24 matched q3444 whole keys, conservatively withhold four historical A11 cases. The disjoint net IDs are 11987, 11989, 11993, 11995, 11999, 12115, 12117, 12121, 12123, 12127, 27077, 27081, 27091, 27095, 27113, 27117, 27121, 27125, 27129, 27135 (sorted decimal LF SHA-256 `09a416fa2d88e879c9276c50492c80bb7ec5378ead9e16c659eab0d9ef50aeb8`). The distinct q4444 keys are not repeated. **6,843/48,120** paper; 41,277 structured finite; zero original-only. No X20 crossed credit here.
@@ -312,7 +316,7 @@ Sorted decimal LF SHA-256: `6047c661f9f34865df4869aa725935139423fc25f17e6b3d7078
 
 ### Native #499 r4: final paper verdict, seven of ten references
 
-The [independently audited r4 proof](./D9_W4_NATIVE_499_R4_TRUE_PREFIX_PAPER_2026-12-11.md) uses the original literal `012346578`, mode 0, original named score `3[4<3]+3[6<4]+6[5<6]-4` and the fixed true exterior. All genuine cutoff rooms `0≤h5≤5` are covered. On the highest cutoff, only adjacent real `j=3,4` can need the same `j=2` donor in the low-H lane, and that donor is counted once; newly admitted prelatest `s=3,4` are charged to their own true prefixes. The old finite kernel for this reference is retired; the other references using its earlier bank are unaffected. The native #499 ledger is **7/10 paper** (r2, r3, r4, r5, r8, r9, r10); **r1, r6, r7** remain under structured finite proofs. This is not an ambient-width percentage.
+The [independently audited r4 proof](./D9_W4_NATIVE_499_R4_TRUE_PREFIX_PAPER_2026-12-11.md) uses the original literal `012346578`, mode 0, original named score `3[4<3]+3[6<4]+6[5<6]-4` and the fixed true exterior. All genuine cutoff rooms `0≤h5≤5` are covered. On the highest cutoff, only adjacent real `j=3,4` can need the same `j=2` donor in the low-H lane, and that donor is counted once; newly admitted prelatest `s=3,4` are charged to their own true prefixes. The old finite kernel for this reference is retired; the other references using its earlier bank are unaffected. At that checkpoint the native #499 ledger was **7/10 paper** (r2, r3, r4, r5, r8, r9, r10); **r1, r6, r7** remain under structured finite proofs. This is not an ambient-width percentage.
 
 
 ### True 02/20/30 plus three mixed windows, all six cuts: net +240 paper keys
@@ -571,3 +575,8 @@ The [paper replacement](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_202
 - written:4444: 27144,27150,27154,27160,27166,27170,27178,27180,27184,27202,27206,27214,27242,27250,27256,27274,27278,27286,27328,27330,27334,27342.
 
 Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. After the additional 02/30/40 reclassification, current W6 grades **9,059 paper / 39,061 structured finite / 0 original-only** of 48,120 keys.
+
+
+### Native #499 r6 and r7: both retirement audits passed
+
+The same original #499 fixed-exterior setup now has a [paper proof for the favorable or equal roof order](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-complement-for-r6r7-favorable-and-equal-roof-order) and a [paper proof for the complementary strictly adverse order](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-half-for-r6r7-strict-adverse-roof-order). They exhaust real roof order for each literal reference, leave their different scores fixed, and pool each real early-3 donor only once over its relative 012 word. The finite 35,409-signature dependency is no longer needed for r6 or r7. The source-native row is now **9/10 paper**, with r1 still under its 9,602-signature structured finite guard. No change to the unknown whole-width denominator.
