@@ -386,3 +386,27 @@ Bound row maxima for \(C,X,Y,V\) by \(1050+650t+210t^2,\ 450+140t+40t^2,\ 0,\ 10
  28Z-3H\ge58416-978t-12396t^2\ge6876.
 \]
 This coefficient inequality handles both right-shell cases without their endpoint atom sign checks. It does not eliminate the nine other atom-pair checks or raise the pure coverage of the original two-mixed family.
+
+
+### Left-shell pairs: the same shared-head price without charging an unsigned linear surplus
+
+Give the two mixed labels one optional left slot each, of common real weight \(0\le t\le2\). Keep \(F=1,D=2\), including both genuine coincidences and the distinct \(FD\). Use exactly the previous coefficient extraction and shared real \(V=30\) head. The common lower mass is \(Z\ge7422+2240t+242t^2\). Genuine coefficient insertion gives linear masses \(2240,2448,2656\) in separation for \(FF,FD,DD\) and \(2460,2700,2940\) in the combined measure, respectively; quadratic masses are \(398,242,570\) and \(440,270,640\). The potentials are enclosed between
+\[
+ -4930-1916t-442t^2\quad\text{and}\quad 1620+780t+208t^2.
+\]
+For labels other than \(C\) the lower bound improves to \(-2313-480t-150t^2\); for labels other than \(V\) the upper bound improves to \(690+480t+150t^2\). For the two mixed labels in this latter bound, compare their joint coefficient envelope \(-1950+859t+490t^2\) to the stated upper bound; the difference \(2640-379t-340t^2\) is positive on the interval. For the other named labels the bounds are coefficientwise. Therefore the distinct endpoint formula gives \(P\le35753+14440t+3550t^2\).
+
+The residual row bounds for \(C,X,Y,V\) are, respectively,
+\[
+ 1050+508t+138t^2,\quad432+304t+96t^2,\quad0,\quad90+60t+18t^2.
+\]
+For the two mixed rows let \(a=495+220t+38t^2\) bound their true edges to \(V\); any other head is bounded by \(b=195+190t+50t^2\). To see that the coefficient bounds have not lost signs, after the §11 insertion formula it suffices to check these critical envelopes:
+* \(C\to A,B\) is bounded above by \(64+658t+243t^2\) in separation and \(-83+743t+292t^2\) in the combined measure. These lie below the stated \(C\) row bound by concavity, with endpoint minima \(266,47\). The entries \(C\to Y,V\) are bounded coefficientwise by \(432+304t+96t^2\) and \(1026+508t+138t^2\); \(C\to X=-C\to Y\).
+* \(X\)'s competing \(C,A,B\) columns are \(E_{CY},E_{AY},E_{BY}\) by antisymmetry and the anchor definition. The last two lie between 0 and \(b\) coefficientwise, and \(X\to V\) has the stated \(V\) row polynomial. The \(Y\) row is covered by the true-support triangle argument above.
+* \(V\to A,B\le-390+34t+58t^2\le-90\). The remaining positive candidate in that row is its actual \(Y\) column. In the mixed rows \(-E_{CA},-E_{CB}\) are at most 83 and the two anchor entries are at most \(b\); the bound for the actual \(V\) column follows coefficientwise. The mixed–mixed entry is zero for equal-shell atoms. For distinct \(FD\) it is \(-78t+199t^2\) in separation and \(-85t+220t^2\) in the summed lanes, or the opposite sign for the reverse edge. These follow from the same true slot coefficient formula. The positive direction is below \(b\) by the endpoints of the concave difference (respectively at least 135 and 65); the opposite sign is bounded by \(85t\).
+
+The two mixed rows share at most one use of the true \(V\) head, and \(a\ge b\) on \([0,2]\). Hence they draw at most \(a+b\) in the same real path. Summing the four other rows and the potential gives \(H\le49325+22132t+5590t^2\), and therefore
+\[
+ 28Z-3H\ge59841-3676t-9994t^2\ge12513.
+\]
+The coefficient envelopes were independently recomputed from the genuine supports, not from the previous atom verdicts. This replaces the left-left \(FF,FD,DD\) finite verdicts by one coefficient inequality. Together with the right-right case, six of the eleven original atom types still require their own guard: \(B_0B_0,B_0F,B_0D,B_0R,FR,DR\). The original full two-mixed family remains structured finite until all those necessary cases are analytically covered or a new complete guard is proved.
