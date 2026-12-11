@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,979 / 41,141 / 0 in conservative credit, or 14.50% / 85.50% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,051 / 41,069 / 0 in conservative credit, or 14.65% / 85.35% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -186,3 +186,13 @@ Current conservative totals: **6,963/48,120** pure paper, 41,157 structured fini
 Sorted decimal LF SHA-256 of the 16-key union `7b50988676d2f6974eb2b57fec39047f69b15471c06d5e98ea47ccb0017347ac`. These all have distinct true low pure types, unlike §§7–10. Conservative totals: **6,979/48,120** pure paper, 41,141 structured finite, zero original-only.
 
 **Native #498 r1/r7 long-root guard retired.** [Original signed long-root proof](./D9_W4_NATIVE_498_R1_LONG_ROOTS_AND_FULL_REFERENCE_2026-12-10.md) retains the actual `012345678` score and the genuine disjoint early-root reserves, replaces all 576 long-root verdicts, and does not double-credit the physical r7 transport. Remaining independent short-root room counts: two `(1,2),h6=1/2`, four `(2,1),h6=1..4`, three `(2,2),h6=2..4` matrices. #498 remains 9/11 paper by reference; this is not a width-four ambient tally.
+
+
+**W6 current source credit: two actual mixed labels with distinct pure anchors, +72.** [The two-shell paper guard, §12](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) proves the strict target on the complete real cut for the multiset `01,10,20,30,A,B`, where both (A,B) are genuinely mixed, and under physical reflection (including reversal of the same named reference). Four simultaneous shell-price arguments replace the eleven former finite sign verdicts. The pinned bank SHA-256 is `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. In the source it matches exactly 18 per cut per physical wing; none hits the historic 3,659-key union or the newer exact or scope-based credits. The latter exclude this family by the real anchor, deep types, or number of mixed/pure/repeated windows. No other cut or the separate three-mixed candidate is promoted.
+
+- q3444, written wing: 27523, 27595, 27651, 27703, 27711, 27719, 27835, 27891, 27943, 27951, 27959, 28111, 28119, 28127, 28253, 28261, 28269, 28289.
+- q4444, written wing: 27524, 27596, 27652, 27704, 27712, 27720, 27836, 27892, 27944, 27952, 27960, 28112, 28120, 28128, 28254, 28262, 28270, 28290.
+- q3444, reflected wing: 18245, 18247, 18249, 18253, 18255, 18259, 18263, 18265, 18269, 18271, 18275, 18283, 18285, 18289, 18305, 18307, 18311, 18319.
+- q4444, reflected wing: 18246, 18248, 18250, 18254, 18256, 18260, 18264, 18266, 18270, 18272, 18276, 18284, 18286, 18290, 18306, 18308, 18312, 18320.
+
+Sorted decimal LF SHA-256 of the 72 source IDs: `654884188fd7803be43a6b0f0eecc3590c4e9a05ab68bbf8cba806f47909b8a5`. Current W6 proof grades: **7,051 paper / 41,069 structured finite / 0 original-only**, of 48,120 normalized keys. The earlier 6,979 figure above is historical.
