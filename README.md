@@ -1,3 +1,9 @@
+## D9 研究入口：按机制找证明
+
+**[机制证明地图](research/d9/README.md)** · [按宽度查覆盖与证明等级](research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)
+
+机制地图是 D9 的当前导航：从真实入口、固定平衡对、保真恢复和符号合账进入。宽度表只记录验收；以下各日期的成果与状态说明保留为历史。
+
 ## 2026-11-12｜已审非链原极小 anchor 运输止线
 
 最新：[D10 非链显式反控与真实纤维](increments/2026-11-11/reviewed-mechanisms/nonchain/READ_FIRST.md)。完整冻结原稿保留历史 pending 标记，其后独审给出 PASS_WITH_EXACT_SCOPE，当前状态和固定首 D 标签边界单独说明。全 n 解析论证与两份独立实现已核；本快照不含单独 SOURCE_URLS 索引，不以其他文件重建该索引，实际文件见专题清单。
