@@ -1,6 +1,6 @@
 # Width four #499: seven original references, two common finite kernels
 
-**Scope.** This is a verified structured finite replacement for seven remaining references on the true #499 entrance, not a paper proof and not an ambient-width percentage. With the originally published [r2 mixed proof](D9_W4_NATIVE_499_R2_DOUBLE_RELEASE_SHARED_RETURN.md) and [r3/r8 paper proof](D9_W4_NATIVE_499_R3_R8_DOUBLE_RELEASE_PAPER.md), all ten original references have replacements: two paper, eight structured. The [later independently audited r2 paper replacement](./D9_W4_NATIVE_499_R2_PAPER_SIGN_REMOVAL_2026-12-11.md) changes the current row accounting to three paper and seven structured; the two shared kernels described here remain unchanged.
+**Historical scope, not the live grade.** This established structured finite replacements for seven original references on the genuine #499 entrance. Its then-current two/three-paper tallies describe earlier checkpoints only. The [live width audit](./D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md) supersedes those tallies. The original scores, exact kernels and proof evidence below are preserved; a later paper replacement retires a finite dependency only for its proved reference.
 
 ## Original scores
 
