@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,229 / 38,891 / 0 in conservative credit, or 19.18% / 80.82% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,059 / 39,061 / 0 in conservative credit, or 18.83% / 81.17% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -435,9 +435,9 @@ The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_D
 Sorted decimal LF SHA-256: `e0cf130b44d59b142fa9fdb51214334fc819f538c4a37967ac595a8c6709c2e9`. At that checkpoint W6 grades were **8,711 paper / 39,409 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 02/30/40 three-mixed family, all ten cuts: net +170 paper keys
+### True 02/30/40 three-mixed family, all ten cuts: 170 original keys retain structured finite grade
 
-The [audited true-capacity transfer](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#audited-transfer-literal-023040-all-ten-true-cuts) is appended to the same incoming-head proof. True 30 and 40 exclude 31; the earliest crossed word is structurally empty and remaining actual tapes retain their precise weights. Eight coherent envelope roles give a universal strict balance 5769, with all actual cuts and physical dual. Of 290 original hits, 120 all-shallow keys are conservatively withheld; the following 170 depth-four keys are new after the paper-bank anti-join.
+The [audited true-capacity transfer](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#audited-transfer-literal-023040-all-ten-true-cuts) is appended to the same incoming-head proof. True 30 and 40 exclude 31; the earliest crossed word is structurally empty and remaining actual tapes retain their precise weights. Eight coherent envelope roles give a universal strict balance 5769, with all actual cuts and physical dual. Of 290 original hits, 120 all-shallow keys are conservatively withheld; the following 170 depth-four keys are disjoint from earlier paper entries; initially credited as paper, they are reclassified because independent review established that all 80 tape floors and caps depend on finite extrema over complete true mixed-window triples. The guard and whole-cut coverage remain valid.
 
 - written orientation 1344: 55622,55853,56187,56418,56785,56840,57315,58779,59467,60908,60980.
 - written orientation 1444: 55623,55854,56188,56419,56786,56841,57316,58780,59468,60909,60981.
@@ -570,4 +570,4 @@ The [paper replacement](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_202
 - written:3444: 27143,27149,27153,27159,27165,27169,27177,27179,27183,27201,27205,27213,27241,27249,27255,27273,27277,27285,27327,27329,27333,27341.
 - written:4444: 27144,27150,27154,27160,27166,27170,27178,27180,27184,27202,27206,27214,27242,27250,27256,27274,27278,27286,27328,27330,27334,27342.
 
-Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. Current W6 grades **9,229 paper / 38,891 structured finite / 0 original-only** of 48,120 keys.
+Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. After the additional 02/30/40 reclassification, current W6 grades **9,059 paper / 39,061 structured finite / 0 original-only** of 48,120 keys.
