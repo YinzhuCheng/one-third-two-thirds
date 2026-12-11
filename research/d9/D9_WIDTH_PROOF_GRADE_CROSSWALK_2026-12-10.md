@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,843 / 41,277 / 0 in conservative credit, or 14.22% / 85.78% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,883 / 41,237 / 0 in conservative credit, or 14.30% / 85.70% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -162,3 +162,11 @@ The [one-center long/medium mixed pair theorem](./D9_W6_ONE_REAL_CENTER_LONG_AND
 - Width 5: #107 all eight native references are checked in four shared score proofs. #110/#112 r3 use one exact marked insertion law with two actual predecessor regimes, with raw minima 324 and 195. #112 r2 is a separate tight guard (root arithmetic min 9 on 28,998 legal monotone scopes; native source final closeout tracked separately). None creates a new denominator.
 - For width 4/5 exact fractions, publish a source crosswalk of earliest-disjoint reachable native routes, distinguish retained terminal and nonterminal guards, prove exact-width membership, and count shared references only once per covered scope. Then classify the *weakest necessary* assumption on each whole route, not how many proof steps were hand-derived.
 - Widths 8–10: see [independent high-width paper route](D9_CAPACITY_PRUNING_AND_WIDTH8_PAPER_2026-12-10.md). Width 2: see [Linial](https://doi.org/10.1137/0213049).
+
+**W6 repeated true 20, joint payment of both crossed exteriors, +40.** The [common factorial bridge, §10](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) retains both crossed debts in one separated account. Source rejoin is by the actual named window multiset and physical cut on the 48,120 original bank (`f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`), not by score or path. Of 48 non-separated hits, withhold eight historical A11 cases. The 40 disjoint conservative additions, sorted by cut, are:
+
+- q2444: 30431,30437,31082,31088,31505,31511,31517,31523,31529,31538.
+- q3344 (physical dual): 32744,32747,32753,32756,32762,33032,33035,33041,33044,33050.
+- q3444: 30432,30438,31083,31089,31506,31512,31518,31524,31530,31539,32745,32748,32754,32757,32763,33033,33036,33042,33045,33051.
+
+Sorted decimal LF SHA-256 `57d87e8f24f8f7e683267bbdee89df15a92f59ded4eb090ed79acb9c762542af`. No already-credited separated cut or repeated-10 cut is counted again. **6,883/48,120** paper, 41,237 structured finite, zero original-only. The mixed-low extension of §10 is not entered in this increment.
