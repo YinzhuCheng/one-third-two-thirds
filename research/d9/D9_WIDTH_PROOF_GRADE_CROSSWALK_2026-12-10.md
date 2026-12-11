@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,883 / 41,237 / 0 in conservative credit, or 14.30% / 85.70% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,963 / 41,157 / 0 in conservative credit, or 14.47% / 85.53% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -170,3 +170,10 @@ The [one-center long/medium mixed pair theorem](./D9_W6_ONE_REAL_CENTER_LONG_AND
 - q3444: 30432,30438,31083,31089,31506,31512,31518,31524,31530,31539,32745,32748,32754,32757,32763,33033,33036,33042,33045,33051.
 
 Sorted decimal LF SHA-256 `57d87e8f24f8f7e683267bbdee89df15a92f59ded4eb090ed79acb9c762542af`. No already-credited separated cut or repeated-10 cut is counted again. **6,883/48,120** paper, 41,237 structured finite, zero original-only. The mixed-low extension of §10 is not entered in this increment.
+
+**W6 two equal low windows and one unequal low window, +80.** Match the actual multiset (01,L,A,X,X,Y) with (L=30/40), mixed (A), ((X,Y)=(10,20)) or ((20,10)), including physical dual; the [fixed-path paper proof §10](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#10-pay-the-true-crossed-exteriors-with-the-same-separated-account) covers the entire real cut for each selected family. The independent rejoin against raw bank SHA `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae` gave 48 per cut, disjoint from the old 3,659-key union; withhold 8 literal or dual A11 per cut. The remaining 80 differ from logged centered families and from repeated-three families by their actual multiset. No other cuts credited.
+
+- q3444: 12942,12944,12948,12950,12954,13070,13072,13076,13078,13082,17188,17190,17194,17196,17200,17316,17318,17322,17324,17328,27265,27269,27321,27325,27373,27377,27381,27385,27389,27395,27933,27937,28101,28105,28223,28227,28231,28235,28239,28245 (sorted decimal LF SHA-256 `89d6aa195dd7b22edd50ce97dd28a3dd7ef2248138270f596dc7b4b0bb003731`).
+- q4444: 12943,12945,12949,12951,12955,13071,13073,13077,13079,13083,17189,17191,17195,17197,17201,17317,17319,17323,17325,17329,27266,27270,27322,27326,27374,27378,27382,27386,27390,27396,27934,27938,28102,28106,28224,28228,28232,28236,28240,28246 (sorted decimal LF SHA-256 `70187070a553b2a55d397401e12bd1b27e79c53ea4c630dc956a292706cc7d01`).
+
+Current conservative totals: **6,963/48,120** pure paper, 41,157 structured finite, zero original-only.
