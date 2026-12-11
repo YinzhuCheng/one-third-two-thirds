@@ -603,3 +603,8 @@ The [audited core/shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DR
 - written:4444: 112502, 112682.
 
 Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. After reclassifying the 328 left-bearing 03/20/40 keys, current W6 grades **8,751 paper / 39,369 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
+
+
+**C03 mixed-side re-audit.** The 28 previously credited true 03/20/40 right-only keys retain paper grade because the [single named right-shell expansion](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md#paper-replacement-on-the-13-bearing-credit-one-named-right-shell-at-a-time) replaces both full-window signs with one shared actual endpoint-price regime. The [shared right-tier repair](./D9_W6_TRUE_03_20_30_LEFT_MIXED_TRANSFER_DRAFT_2026-12-11.md#uniform-repair-for-the-2211-right-tier-seam) replaces the three former hybrid base rows when actual 22 and 11 are present in the true 03/20/30 family. Neither adds source credits. The reviewed 328 true 03/20/40 left-bearing keys remain structured finite pending a replacement for the complete legal-window extreme table.
+
+**Native #499 multiplicity erratum.** For r6/r7, at the latest gap s>0 the middle of actual 012/021 can share that gap; the correct pre-source count is at most s+2. The corrected proof retains the necessary true positive K terms on the same A donor. Independent re-audit passes and #499 remains 9/10 paper. [Corrected signed proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-half-for-r6r7-strict-adverse-roof-order).
