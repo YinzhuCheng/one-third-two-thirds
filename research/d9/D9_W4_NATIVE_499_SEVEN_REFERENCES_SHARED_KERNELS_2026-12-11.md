@@ -63,11 +63,11 @@ The feasible earlier bad term, when present, is included among the later-compati
 The two shared kernels were independently replayed at their stated sizes. The original proof is retained as historical evidence; its per-reference sign certificates are not needed for these seven replacements.
 
 
-## Candidate no-scan complement for r6/r7: favorable and equal roof order
+## Audited paper complement for r6/r7: favorable and equal roof order
 
-This is a new proof candidate, not an alteration of the historical kernel or of any coverage count. Keep the actual source and fixed exterior. Treat \(h_7\ge h_8\) for r6 and \(h_8\ge h_7\) for r7, including equality. Below \(x=\min(h_4,h_5)\), \(g=\min(h_7,h_8)-x\), so \(0\le g\le5-x\). Starting just after the latest actual \(012\), let \(B,G,K\) be the gap lengths until \(x\), until the shorter roof, and from that roof to the longer roof. Each true gap receives independent mean-one exponential measure. Each actual in-gap ordering with \(m\) vertices integrates to \(E[Y^m/m!]=1\). For a fixed \(012\) skeleton, retaining 6 contributes exactly its true admissible length. The same holds for a fixed gap of 3 when it is after the latest \(012\).
+This section replaces the historical fixed-signature check for its named roof half. Here and in the strict adverse section below, independent integration and scalar checks agree. Keep the actual source and fixed exterior. Treat \(h_7\ge h_8\) for r6 and \(h_8\ge h_7\) for r7, including equality. Below \(x=\min(h_4,h_5)\), \(g=\min(h_7,h_8)-x\), so \(0\le g\le5-x\). Starting just after the latest actual \(012\), let \(B,G,K\) be the gap lengths until \(x\), until the shorter roof, and from that roof to the longer roof. Each true gap receives independent mean-one exponential measure. Each actual in-gap ordering with \(m\) vertices integrates to \(E[Y^m/m!]=1\). For a fixed \(012\) skeleton, retaining 6 contributes exactly its true admissible length. The same holds for a fixed gap of 3 when it is after the latest \(012\).
 
-Write \(X_*= [4<5]\), \(A=[5<3]\); first leave out the nonnegative \(3A\). For both 4 and 5 in the shared prefix, let \(z\) be the distance from their maximum to the shorter roof, \(t\) their spacing. Sum the two real orders of 4 and 5 with the actual 7/8 comparisons. The resulting densities are \(4z^2+2zt+13Kz\) for r6 and \(z^2+5zt+4Kz+5Kt\) for r7. For example the contributions for \(4<5,5<4\) are \((13/2)z^2+2zt+11Kz,-(5/2)z^2+2Kz\) for r6, and \((7/2)z^2+5zt+5K(z+t),-(5/2)z^2-Kz\) for r7. These follow by integrating the real pair of 7/8 intervals: both must follow 4, and 8 must also follow 5. Far 5 when \(h_4\le h_5\) has \(X_*=1\) and contributes nonnegatively. In far 4 when \(h_4>h_5\), the bounds on its signed density are at least \(-(5/2)z^2\) for r6 and \(-(5/2)z^2-Kz\) for r7. Bound the negative sums there by extending 4 all the way to the shorter roof. This gives the common respective lower polynomials
+Write \(X_*= [4<5]\), \(A=[5<3]\); first leave out the nonnegative \(3A\). For both 4 and 5 in the shared prefix, let \(z\) be the distance from their maximum to the shorter roof, \(t\) their spacing. Sum the two real orders of 4 and 5 with the actual 7/8 comparisons. The resulting densities are \(4z^2+2zt+13Kz+2Kt\) for r6 and \(z^2+5zt+4Kz+5Kt\) for r7. For example the contributions for \(4<5,5<4\) are \((13/2)z^2+2zt+11Kz+2Kt,-(5/2)z^2+2Kz\) for r6, and \((7/2)z^2+5zt+5K(z+t),-(5/2)z^2-Kz\) for r7. These follow by integrating the real pair of 7/8 intervals: both must follow 4, and 8 must also follow 5. Far 5 when \(h_4\le h_5\) has \(X_*=1\) and contributes nonnegatively. In far 4 when \(h_4>h_5\), the bounds on its signed density are at least \(-(5/2)z^2\) for r6 and \(-(5/2)z^2-Kz\) for r7. Bound the negative sums there by extending 4 all the way to the shorter roof. This gives the common respective lower polynomials
 \[
 \begin{aligned}
  P_6&=2B^2G^2+\tfrac53B^3G+\tfrac5{12}B^4-\tfrac56 BG^3,\\
@@ -97,4 +97,73 @@ When \(x=0\), \(s=0\). If there is no far 4 there is no negative term after the 
 
 **Actual 3 in a later exterior gap.** Because \(\{3,6,7,8\}\) is a genuine antichain, if \(h_3,h_6>0\) then the shorter roof is zero. In that case \(x=0\); drop far 5 and use the nonnegative shared density. Otherwise \(h_6=0\), so all \(012\) are in the first gap, the 6 factor biases \(B\) by one, and the additional true later gap of 3 can bias \(G\) at most once. For r6 \(n\ge2,v\le6\) suffice. For r7 with \(x\ge1\), \(n\ge3,v\le5\) suffice. If r7 has \(x=0\), then on the retained region 5 is in the first gap and \(A=1\). The shared sum, now counting \(3A\), is \(7z^2+8zt+10Kz+8Kt\), and even far 4 contributes \(z^2/2+2Kz\ge0\). This does not reuse the first-gap donor.
 
-Thus the favorable and equal halves have a uniform candidate sign proof using one true prefix donor, the same three interval moments, and explicit low-degree bounds rather than an original cutoff table. Scope and arithmetic await independent review.
+Thus the favorable and equal halves have a uniform sign proof using one true prefix donor, the same three interval moments, and explicit low-degree bounds rather than an original cutoff table.
+
+
+## Audited paper half for r6/r7: strict adverse roof order
+
+For r6 retain \(h_7<h_8\), for r7 retain \(h_8<h_7\). The same fixed exterior, original scores and independent-exponential true slot model from the preceding section apply. Set \(x=\min(h_4,h_5)\), \(g=\min(h_7,h_8)-x\), \(k=|h_7-h_8|\); then \(1\le k\le m-x-g\) with \(m=6,5\) respectively. The real cutoffs satisfy \(h_5,h_7\le5,h_6\le4,h_8\le6,h_3\le2\), and \(h_7\ge h_4,\ h_8\ge\max(h_4,h_5)\). The genuine antichain \(\{3,6,7,8\}\) gives \(\min(h_3,h_6,h_7,h_8)=0\). As before, aggregate actual gap assignments over each fixed relative \(012,021,102\) word. For real 3 in gap zero and last \(012\) at gap \(s\), there are at most two pre sources for \(s=0\), at most \(s+1\) for \(s>0\), and precisely one genuine post donor at \(s=0\). The latest gap satisfies \(s\le\min(x,h_6)\). See the preceding section for the actual counts and why an earlier cutoff cannot remove the post donor.
+
+Let \(B,G,K\) be the three real lengths beyond the latest \(012\) as in the favorable half. In the shared root domain the sum of the two 4/5 orientation densities, before paying \(3[5<3]\), is
+\[
+ 4z^2+2zt-5Kz+2Kt\quad(r6),\qquad z^2+5zt-2Kz\quad(r7),
+\]
+for distance \(z\) to the shorter roof and root spacing \(t\). The two contributions are \(2(z+t)(z+K)+9z^2/2,\ -5z^2/2-7Kz\) for r6, and \(7z^2/2+5zt+2Kz,\ -5z^2/2-4Kz\) for r7. Integrate \(0\le t\le y\le B,\ z=B+G-y\) to get
+\[
+ P^{sh}=aB^2G^2+bB^3G+cB^4-dKB^2G-eKB^3,
+\]
+with \((a,b,c,d,e)=(2,5/3,5/12,5/2,1/2)\) or \((1/2,7/6,7/24,1,1/3)\). If \(h_4\le h_5\), far 5 pays the actual direction \(4<5\) and contributes nonnegatively; discard it. If \(h_4>h_5\), set \(C\) to the true length from the 4 cutoff to the shorter roof. The exact extra term for the far 4 is
+\[
+ -\tfrac56B(G^3-C^3)-\nu KB(G^2-C^2),\qquad
+ \nu=7/2\ (r6),\quad 2\ (r7).
+\]
+It follows by integrating \(-5z^2/2-2\nu Kz\) over \(C\le z\le G\) and the length \(B\) for 5. Denote the resulting base by \(P\). When making the coefficient bounds below, use \(C=0\) in the far-4 base, without changing the actual 6 or 3 cutoff.
+
+### True donor moment and coefficient rule
+
+In the post donor let \(X\) be the initial real gap, \(Y=B-X\), \(U=G+Y\), \(u=x+g\) and \(E=h_6+1\). The extra \(3[5<3]\) with both roots in that slot, keeping the full real 7/8 lengths, is at least
+\[
+ \tfrac32 X^3\{U(U+K)+(5X/12)(2U+K)+7X^2/30\}.
+\]
+The same backward moments as in the favorable proof apply. With 5 in the initial slot and 4 later, the extra is
+\[
+ \tfrac32X^2\{(U^3-D^3)/3+K(U^2-D^2)/2\},
+\]
+where \(D=G\) in the shared domain and \(D=C\) in the far-4 domain. Multiply both by the same admissible length \(E_6\) for real 6. In far 4, the negative \(C^3,C^2\) donor corrections are covered by the \(C\)-terms in \(XP\) pointwise, since \(XB\ge X^2\) and \(\nu\ge2\). Thus one may use \(C=0\) in the combined account.
+
+Call \(F\) the result of substituting \(B^iG^jK^\ell\mapsto(n)_i(g)_j(k)_\ell\) in this base, with \(n=x-s+1\) and rising factorials. Write \(B_*,G_*,K_*\) for the analogous moments with factors \(i/n,j/g,\ell/k\); cancel the formal denominator first when a shape can be zero. If real 6 covers \(E'\) gaps, of which \(e_B,e_G,e_K\) overlap the corresponding three length blocks, the exact contribution of \(E_6 P\) is
+\[
+ E'F+e_BB_*+e_GG_*+e_KK_*.
+\]
+With the post \(X\) factor, increase \(n,E',e_B\) by one **as effective multiplicities**, not as new physical slots. The formula is simply \(E[Y^m]=m!\) and \(E[Y^{m+1}]=(m+1)E[Y^m]\) for exponential variables. Negative \(K\) terms in the base can be bounded by coupling \(K\) up to shape \(k_{\max}=m-x-g\) without enlarging the contributing real 6 range.
+
+For the far-4 donor drop its nonnegative \(K\) terms except in the one small-\(x\) room noted below. If \(m_U\) actual 6 gaps overlap \(U\), its remaining extra expectation is at least
+\[
+ V(u,E,m_U)=9(u)_2(E+3)+18m_U(u+1)+30u(E+4)+30m_U+
+ 42(E+5)+(u)_3(E+2)+3m_U(u+1)(u+2).
+\]
+In the shared-root case use \(V_{sh}=9(u)_2(E+3)+30u(E+4)+42(E+5)+(x)_3(E+2)\), using \(U^3-G^3\ge Y^3\). These are explicit scalar moment identities or lower bounds, not full-configuration signs.
+
+For reproducibility of the coefficient bounds below, when a linear spacing multiplier ranges over an interval, bound each affine endpoint separately. For \(g=g_0+t,\ 0\le t\le d\), bound any scalar polynomial in \(g\) by the Newton expansion \(a_0+\sum_{i=1}^3a_i\binom ti\) and replace the nonconstant terms by \(\binom di\min(0,a_i)\). Here each initial slope alternative is bounded separately, or, equivalently, add the common constant after taking the least bound. No original signature test is used.
+
+### First-gap 3
+
+* Far 4, \(x\ge1,\ h_6>x\). Put \(l=h_6-x\). Bound the base by \((n+l)F+nB_*+l\min(0,G_*,K_*)\), and use \(V(u,x+1+l,x+1)\), as a first \(G\) gap really is covered. For \(l=1,4-x\) and the Newton rule with \(g\le m-1-x\), the pre bounds in order \(n=1,\ldots,x+1\), followed by the post plus A bound, are r6 \(x=1,g\ge2:\ (-592,-677;2594)\); \(x=2:\ (-191,-100,506;4758)\); \(x=3:\ (-12,223,1042,3056;11760)\). For r7 these are \(x=1:\ (-334,-205;1892)\); \(x=2:\ (-59,130,739;4857)\); \(x=3:\ (26,271,1011,2713;10660)\). The respective whole-word lower bounds after real source multiplicities are 56, 3985, 11712 and 814, 4680, 10660. For r6 \(x=g=1\) use \(k_{\max}=4\) and the exact allocation between \(G,K\), giving pre0, pre1, post base and A extra \(-155-101l,-110-52l,118-122l,1260+180l\). Whole-word reserve \(848-248l\) is at least 104.
+* Far 4, \(h_6\le x\). Base \(E'(F+B_*)\), A extra \(V(u,E,E-1)\). The pre endpoints for \(E'\) are \(1,n\), post physical \(E\) endpoints \(1,x+1\). After the same cubic coefficient bound, whole-word floors are r6 \(x=1,\ldots,4:\ 492,2257,4588,8088\); r7 \(x=0,\ldots,3:\ 222,1092,2314,4148\). With r6 \(x=0\), necessarily \(h_6=0\); combine one or two pre sources with the donor before taking Newton coefficients at \(g=1\). They are respectively \((147,163,332,146)\), \((46,90,370,178)\), all positive.
+* Far 4, \(x=0<h_6\). No \(s>0\). Keep the \(K\) terms of the same A extra in addition to \(V(g,E,e_G)\):
+\[
+ k\{9g(E+3)+15(E+4)+\tfrac32(g)_2(E+2)+e_G[9+3(g+1)]\}
+ +e_K\{9g+15+\tfrac32(g)_2\}.
+\]
+Together with one or two pre bases and one post base write \(T_0(E)+e_Gd_G+e_Kd_K\). For \(t=\min(E-1,g)\) bound below by \(T_0(E)+t\min(0,d_G,d_K)+(E-1-t)\min(0,d_K)\). This is concave in \(k\), piecewise affine in \(E\), so use \(k=1,k_{\max}\), \(E=1,\min(5,1+g),5\). Floors as \(g\) increases are r6 \(452,124,451,1506,3728\), r7 \(905,1198,1564,2065\).
+* Shared-root domain \(h_4=x\le h_5\). Use \(P^{sh}\). Pre base is bounded by \(E'F+B_*+(E'-1)\min(0,B_*,G_*,K_*)\) because one physical B slot is guaranteed. For post replace \(n\) by \(n+1\), \(E'\) by \(E'+1\) and add \(V_{sh}\); the same bound remains valid after lowering the fixed paid multiplicity of B to one. Pre \(E'\) endpoints are \(1,5-s\), and post physical \(E\) endpoints \(1,5\). The quadratic coefficient bound yields pre gap-vector and post for r6 \(x=0,g\ge1:\ (-105;424)\), \(x=1:\ (-88,-46;512)\), \(x=2:\ (110,0,-8;1170)\). For \(x\ge3\) all pre are nonnegative, post at least 2350. For r7 \(x=0:\ (-25;244)\), \(x=1:\ (5,-6;582)\), \(x\ge2\) all pre nonnegative, post at least 1205. R6 \(x=g=0\) separately has pre \(-11E-11\), post \(-34E-26\), and A extra \(42(E+5)\), net at least \(162-14E\ge92\).
+
+### Late-gap 3
+
+When \(h_3>0\), the first-gap block really is a subfamily (the width gate forces either \(h_6=0\) or the shorter roof zero, so \(h_0=0\)). If \(h_6>0\) then the shorter roof is zero, \(h_4=x=0\), and all retained common roots are in the initial gap; \(A=1\). The shared densities with this bonus are \(10z^2+5zt+Kz+5Kt,\ 7z^2+8zt+4Kz+3Kt\); both are nonnegative and far 5 is harmless.
+
+If \(h_6=0\) then all \(012\) are in gap 0; use the 6 length \(X\) and one additional genuine late gap factor \(Y_j\) of 3. The A extra using \(5\le X\), omitting positive K terms, is at least \(3X^2U^2+2X^3U+X^4/2+X(U^3-D^3)\), before multiplication by \(XY_j\). This follows by using backward moments \(X/3,X^2/6\) of the maximum of two uniform points when both roots are in the first slot, then integrating 4 beyond the slot up to its actual cutoff. In the shared domain discard positive bias by \(Y_j\) in this extra and get \(18(u)_2+48u+60+2((u)_3-(g)_3)\). The base with \(n=x+2\) is bounded by \(F+\min(0,B_*,G_*,K_*)\), retaining \(Y_j\) as a single real size bias. The quadratic coefficients give positive floors for r6 \(x=0,\ldots,5:\ 12,126,362,820,1608,2856\); for r7 \(47,161,397,820,1510\).
+
+For far 4 with \(x\ge1\), the \(C^3\) correction is covered by the \(C^3\) term in the base: under \(X\) bias, \(EB=x+2\) and \(EX=2\); \(Y_j\) is not the first slot and can only increase the first expectation or contribute a common factor. Thus \((5/6)BC^3\) pays \(XC^3\) and the extra lower bound replaces \(2((u)_3-(g)_3)\) by \(2(u)_3\). The cubic coefficient bounds give r6 \(134,598,1352,2588\) for \(x=1,\ldots,4\), and r7 \(293,697,1352\). With far 4 and \(x=0\), \(A=1\) everywhere retained. The far-root signed densities are \(z^2/2-4Kz\) or \(z^2/2-Kz\). Discard the positive terms there. The cost is at most \(2KBG^2\) or \(KBG^2/2\). The matching shared positive terms \(5B^2G^2\) or \(7B^2G^2/2\) cover these in the same \(XY_j\) law: B shape 2, effective K mean at most 6 even if \(Y_j\) biases K. In particular \(5(2)_2>2\cdot2\cdot6\). No late-3 account reuses the earlier donor.
+
+The strict adverse proof and the previous favorable/equal proof together replace the kernel for r6 and r7 on their entire respective original scopes. Their original scores differ and have been kept distinct; no change of meaning, credit, or dependency is implied for r1.
