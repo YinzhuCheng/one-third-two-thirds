@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,129 / 41,991 / 0 in conservative credit, or 12.74% / 87.26% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,317 / 41,803 / 0 in conservative credit, or 13.13% / 86.87% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,20 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 one real center with four or five mixed windows, +188.** The closest-three-gap paper guard extends to one genuine \(00\) and either five mixed windows or a single pure wing and four mixed windows. At fixed real weights and fixed named path, \(H/Z\le1308/161\) or \(108594/11753\), respectively. With only one pure wing, the remaining mixed windows share the true near gap across the center, preserving the signed one-neighbor charge. This extension is disjoint from the two-pure-wing, three-mixed-window theorem. Source join on the retained book: 306 normalized q4444 hits, 91 already reported plus 21 previously proved but uncredited and six legacy-tagged records withheld for reconciliation. Conservative new credit is 188 (10 and 178). IDs:
+
+- no pure window: 10397,10400,10411,10415,10437,10439,10443,10531,10556,10559.
+- left depth 1: 9902,9905,9916,9920,9942,9944,9948,10036,10061,10064.
+- left depth 2: 10434,10526,10551,10554,10580,10584,10661,10662,10664,10668,10910,10991,10994.
+- left depth 3: 10356,10363,10374,10378,10382,10392,10399,10410,10414,10418,10438,10442,10446,10474,10478,10482,10492,10530,10538,10558,10566,10594,10598,10602,10612,10678,10682,10686,10696,10924,10932,11008,11016.
+- left depth 4: 10358,10365,10376,10380,10385,10394,10401,10412,10416,10421,10440,10444,10449,10476,10480,10485,10495,10532,10541,10560,10569,10596,10600,10605,10615,10680,10684,10689,10699,10926,10935,11010,11019.
+- right depth 1: 5001,5004,5015,5019,5041,5043,5047,5135,5160,5163.
+- right depth 2: 6788,6817,6821,6824,6835,6839,6860,6861,6863,6867,6955,6980,6983.
+- right depth 3: 8132,8133,8135,8136,8138,8140,8141,8143,8144,8146,8150,8151,8153,8161,8162,8164,8168,8179,8182,8186,8189,8197,8198,8200,8204,8225,8226,8228,8232,8317,8320,8345,8348.
+- right depth 4: 9133,9134,9136,9137,9139,9141,9142,9144,9145,9147,9151,9152,9154,9162,9163,9165,9169,9180,9183,9187,9190,9198,9199,9201,9205,9226,9227,9229,9233,9318,9321,9346,9349.
+
+**W4 #499 r10 paper replacement independently audited.** Keep the original mode-0 literal \(\texttt{012364587}\), vector \(\texttt{[[8,1],[15,1]]}\), score \(3(N_{46}+N_{78})-2N\), and real \(4<8\). For \(a=1\), use the true early-\(j\) slot on the same fixed \(t\) column. For \(a\ge2\), separate the first two real rows from the later negative envelope and evaluate the short triangular sums; length growth comparisons are only within legal abstract cutoff bounds. Three disjoint actual early layouts each retain 35, giving \(\ge105\) per true exterior. This removes r10's own finite sign dependency, not r5's use of the shared kernel. Here the small explicit triangular sums are closed-form arithmetic, not a scan of the original 5,124 profiles.
 
 **W6 one true central mark and three true mixed windows, +145.** The scoped paper guard handles \(\{00,a0,0b,I,J,K\}\), \(1\le a,b\le4\), where each of \(I,J,K\) has two nonzero wings and depth at most four; all fixed named paths and real cuts are included. The central mark forces separation. The proof uses the closest left/center/right true moments under a common six-window density and charges only actual mixed–mixed adjacencies. Its strict margin is \(28Z-3H\ge1114Z/11753\). No further depth multiplicity restriction is used for the guard.
 
