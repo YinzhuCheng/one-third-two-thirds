@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,079 / 39,041 / 0 in conservative credit, or 18.87% / 81.13% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,751 / 39,369 / 0 in conservative credit, or 18.19% / 81.81% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -411,9 +411,9 @@ The [reviewed actual endpoint proof](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_P
 Sorted decimal LF SHA-256: `e631f3fe11045df3336b6c7d81bd7a2896080d22e951162d0127da576ca2d69d`. At that checkpoint W6 grades were **8,383 paper / 39,737 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 03/20/40, left-bearing mixed complement, net +328 paper keys
+### True 03/20/40, left-bearing mixed complement: 328 original keys retain structured finite grade
 
-The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md) treats the remaining true mixed labels on all ten outer cut downsets and the physical dual. At a true Y40-to-C03 path, the missing C outgoing edge, actual weight-five edge into C, and actual weight-five edge out of Y are three disjoint allowances. No separate charge for a true 31 slot sharing with Y is made. The local grouped cofactor register is hand reproducible, not a sign check on original key or path lists. Of 406 original hits, 78 all-shallow were withheld; the remaining 328 are disjoint from the established paper union.
+The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md) treats the remaining true mixed labels on all ten outer cut downsets and the physical dual. At a true Y40-to-C03 path, the missing C outgoing edge, actual weight-five edge into C, and actual weight-five edge out of Y are three disjoint allowances. No separate charge for a true 31 slot sharing with Y is made. The native paths need no sign scan, but the 300 coefficients are finite minima over complete legal mixed-window types, independently checked. This batch therefore remains structured finite. Of 406 original hits, 78 all-shallow were withheld; the remaining 328 are disjoint from the established paper union.
 
 - physical dual 1344: 50097,50159,50240,50302,50325,50408,50424,50447,50600,50678,50935,51050,51107,51302,51332,51410,51859,51880,51910,51988.
 - physical dual 1444: 50098,50160,50241,50303,50326,50409,50425,50448,50601,50679,50936,51051,51108,51303,51333,51411,51860,51881,51911,51989.
@@ -602,4 +602,4 @@ The [audited core/shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DR
 - written:3444: 112501, 112681.
 - written:4444: 112502, 112682.
 
-Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. Current W6 grades **9,079 paper / 39,041 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
+Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. After reclassifying the 328 left-bearing 03/20/40 keys, current W6 grades **8,751 paper / 39,369 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
