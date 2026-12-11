@@ -171,3 +171,24 @@ b\le3,l=5&(-1311,-528,0)&(-1669,-832,-234)\\
 \end{array}
 \]
 Thus all true prefixes on a band are bounded below by the result at the same common \(\beta=x\). Pay the negative optional band values once and discard positive optional values, without treating a missing band as supplying anything. The total both-late lower bounds are \(-6621\) and \(-7021\). Add the disjoint original early-root supplies of §2, totaling \(6645\) and \(7247\) respectively. The resulting native score is at least 24 or 226 on each actual exterior in this slice. This proof uses the actual interval sums and the earlier real reserves, not a scan of the 576 rectangles, and has been independently audited. No other long-root lane or full reference grade changes here.
+
+
+### Same six true bands at every high-\(h_6\) cutoff in the small-left-root room
+
+The identical proof covers \(h\in\{3,4\}\), \(x\in\{1,2\}\), \(y\ge3\), and every true \(q\ge x,\ p\ge y\). Retain the same six actual \((b,l)\) bands, the same six inequalities, and the \(\alpha=0\) bound from §4. The only summation difference is that \(k\le q\) may now pass the range \(k\le3\), so split **both** \(k,l\) at \(h\). Fix \(a,b\) and a real order. In a piece \(l\in[L,U]\) with constant right-side contribution to \(N\), its multiplicity as a function of \(k\) is one of
+\[
+ (U-L+1)_+,\quad(U-\max(L,k)+1)_+,\quad(\min(U,k)-L+1)_+,
+\]
+after imposing the other true inequalities. Further split \(k\) at \(L,U\) and the saturation point of \(L_7\). Then \(N,L_5\) are constant, \(L_7\) is affine, and the multiplicity is affine, so sums of \(1,k,k^2\) evaluate \(F,U_s\) on each piece. In \(U_s\) use only the genuine eligible \(a,b\ge s\). This interval recipe produces a whole band, not a different choice of base cutoff for each pair of cells.
+
+In every band both \(U_1,U_2\) are nonpositive (an absent layer is zero). The maxima of the participating coefficients across bands with \(q=x,\ldots,5\) are respectively \((0,0,0,0,0)\) for \(h=3,x=1\); \((-4,-14,-26,-26)\) for \(h=3,x=2\); \((0,0,0,0,0)\) for \(h=4,x=1\); and \((-2,-10,-24,-48)\) for \(h=4,x=2\). Thus the same \(\beta=x\) gives a lower bound whatever the real \(\beta\), keeping compulsory band 1 and charging each negative optional band at most once. The resulting full margins after the disjoint §2 supplies are:
+\[
+\begin{array}{c|c|l}
+h&x&\text{margin at }q=x,\ldots,5\\\hline
+3&1&2959,2008,373,2636,8947\\
+3&2&2476,1091,5480,16715\\
+4&1&2769,1755,24,406,5699\\
+4&2&1915,226,1357,10481
+\end{array}
+\]
+For instance, \(h=4,x=1,q=4\) has exact band lower values \((1353,-4599,-4393,-270,-239,220)\) and real independent reserves totaling \(8554\); optional negative bands \((4,4),(4,5)\) are charged, yielding 406. At \(h=3,x=2,q=4\) the optional \((5,5)\) band may also owe, but after charging all real losses the margin is still at least 5480. These use fixed short interval moments, independently reconstructed against the actual six orders, and not a test of original source scores. Thus the entire stated high-\(h_6\) subroom is now paper; the low-\(h_6\) and large-left-root rooms continue to use their original guard until separately replaced.
