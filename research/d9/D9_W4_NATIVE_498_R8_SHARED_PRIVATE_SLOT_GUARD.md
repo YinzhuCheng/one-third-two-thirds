@@ -1,5 +1,7 @@
 # Width four §5.1 #498 r8: shared/private true slots and base-folded guard
 
+**Current status:** the full native r8 is now paper. The older 620-verifier below is preserved as historical evidence; the three paper replacements supersede its sign checks.
+
 The [pinned source list](./D9_W4_NATIVE_498_R2_R6_R11_SHARED_TRUE_TWO_CHAIN_PAPER_2026-12-10.md) gives actual r8 \(\texttt{012354867}\), mode 0, raw \(\texttt{[[5,1],[15,2]]}\). Its score divided by three is \(T=[5<3]+2[6<8]-1\), on the same fixed named exterior order. Nothing is borrowed from a different fixed comparison. The actual core masks are \((0,0,1,1,7,7,7,23,39)\), with \(4<7,5<8\). In particular 6 and 8 do not compare in the marked core; both follow \(0,1,2\) and 8 additionally follows 5.
 
 ## Capacities in the same genuine stem
@@ -171,3 +173,43 @@ Pay by fixing the actual slot of 7 and the same true exterior. If 7 is at gap \(
 For \(h_3>0\) the original width-four gate gives \(h_7=0\), so 4 and 7 are both early. The preceding all-early group remains available. An extra late 3 before a late 5 then has \(u\ge4>W\) and so adds a positive term; a late 3 after 5 adds the positive \(v(2u+v+1)\). This completes the actual domain without a cutoff scan.
 
 The complementary \(h_8=h_5=1\) line has another 69 shapes by the same native shape count as the preceding line. The active mixed residue is now 230 old roof shapes, all at \(h_8=2,3\).
+
+
+## Paper replacement for all remaining \(d=2,3\)
+
+This final step retains the same true exterior word, actual \(4<7,5<8\), original score and source reference. It uses no old 620-sign check.
+
+Fix actual gaps \(f=g_4\le g=g_7\), with their required named order on a tie. Let \(C(i,j)\) count the actual two marks in gaps \(i,\ldots,j\), zero for an empty interval. Write \(B=C(0,0)\), \(W=e-d+C(d+1,e)\). First take \(h_3=0\). For early 5, when \(j\) of the \(B\) marks precede it, put \(u=j+1,\ v=B+1-j,\ V=v+d+C(1,d)\). As above 012 are all early; summing their true three orders and all early insertions of 3 gives the score
+\[
+ 5V(u-W)+3uV(u+1-W)+3v(V+1)(2u+V+2).
+\]
+
+For 5 in a real gap \(q\ge1\), with \(j\) of the actual \(C(q,q)\) marks in that gap before it, put
+\[
+ V=d-q+1+C(q,q)-j+C(q+1,d),\qquad U=q+1+C(0,q-1)+j.
+\]
+The compulsory base with both 1,2 early contributes
+\[
+ V[5(U-W)+3(B+1)(U+1-W)].
+\]
+For an optional base whose largest late base gap is \(r\), actual predecessors force \(1\le r\le\min(q,f)\). Its private-before count is \(q-r+1+C(r,q-1)+j\), and the 3 restored in gap 0 cannot increase that count. There are at most \(2r+5\) earlier-order choices at a given \(r\) before imposing actual cutoffs: \(2+3\) for a single late label according to its real identity, 2 for both at \(r\), and \(2(r-1)\) for distinct positive gaps. This counts real base orders including the orders tied in their actual gaps. A true cutoff can omit a packet, so the optional contribution is bounded below by
+\[
+ \sum_{r=1}^{\min(q,f)} (2r+5)V
+    \min\{0,\ q-r+1+C(r,q-1)+j-W\}.
+\]
+This expression is used for the actual \(q=1,\ldots,b\), keeping its entire initial prefix. The fixed exterior and actual positions of 4,7 are unchanged throughout. Each contribution is nonincreasing in \(W\), so \(e=4\) is a safe bound only inside \(W\).
+
+If \(W\le2\), the terms with \(q\ge2\) are nonnegative: the compulsory \(U\ge q+1\) beats the only possible optional deficit at \(r=q,j=0,C(q,q-1)=0\). Explicitly the compulsory coefficient is at least \(5(q-1)+3q\), and the optional subtraction is at most \(2q+5\); their difference is \(6q-10\ge2\). The only potentially losing \(q=1\) slot can owe \(4V\). For \(d=2,g\le2\) and for \(d=3,W\le2\), this is at most 16 (for (d=3), a negative slot requires (W=2) and hence one mark at gap 4; if \(j>0\) or some 4/7 mark is earlier the optional term is zero or the compulsory term already pays it). Early 5 has a positive block of at least \( -5V+3(V+1)(V+4)\ge69\), since \(V\ge3\). Thus these whole groups are strictly positive.
+
+For \(d=2\) the remaining groups use the following small **actual gap order** table. The entries are lower bounds for every allowed \(b\); they are obtained by adding early 5 and the indicated actual two possible late-\(q\) packets, keeping the smaller of the initial-prefix sums. No native roof shape or path is traversed.
+
+| gap of actual 7 | actual 4 gap classes | lower score by class |
+|---|---|---|
+| 3 or 4 | \(0,1,2,3,\ldots,g\) (last range one class) | \(281,3,-31,-93\) |
+| 5 | \(0,1,2,\{3,4\},5\) | \(346,100,88,-15,61\) |
+
+At a fixed true \(g=3,4\), the legal block \(f=0\) pays the other actual packets' total possible debt \(31+2\cdot93=217<281\). For \(g=5\) the same legal block pays at most \(2\cdot15\). The supplier is indexed by the fixed 7 slot and actual exterior, never used again. These donors are disjoint from the entirely early 4/7 block. For \(d=3\) the only remaining \(W>2\) group is \(f=g=4\); the prefix sums for \(b=0,1,2,3\) are \(68,11,-33,-53\). Pay it by the legal \(f=0,g=4\) group (at least 473 by the same formula), again disjoint from all-early supply. Thus on every true exterior there remains a positive block after payments.
+
+If \(h_3>0\), the actual width-four gate forces \(g_4=g_7=0\). Extra late positions of 3 can only increase an already positive private-before difference when 3 is before a late 5 (\(U\ge4>W\)); 3 after 5 gives positive \(v(2u+v+1)\) in actual local variables. This retains the same fixed score and proves the whole reference.
+
+**Final proof grade.** This removes the remaining 230 roof shapes; the historical exact checker is retained only as diagnostics. The entire original #498 r8 is now paper. References r1 and r7 still share a finite dependency, and r10 is still mixed; no other reference or ambient width-four grade is changed.
