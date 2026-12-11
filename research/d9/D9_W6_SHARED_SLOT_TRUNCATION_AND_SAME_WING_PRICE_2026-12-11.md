@@ -327,7 +327,7 @@ For the same fixed path, adding back the actual signed basis contributions is ex
 
 ## 12. Two actual mixed windows: split the central mass before paying paired shells
 
-Use distinct named labels \(C=01,X=10,Y=20,V=30,A,B\), where \(A,B\) are actual, possibly same-type mixed windows of depth at most four. The fixed path and both genuine cut options are as in §11. This extension is an independently checked **structured finite** guard, not a paper claim or an addition to the width numerator.
+Use distinct named labels \(C=01,X=10,Y=20,V=30,A,B\), where \(A,B\) are actual, possibly same-type mixed windows of depth at most four. The fixed path and both genuine cut options are as in §11. The original eleven-atom guard was independently checked **structured finite**. The grouped coefficient inequalities through the last subsection replace all eleven finite sign verdicts; that analytic replacement is a whole-domain result, not source-key credit.
 
 Every mixed legal slot set in this family is \(I=\{3,4,5\}\) plus a subset \(S\) of at most two actual slots in \(\{1,2,6,7\}\). As a slot weight, write exactly
 \[
@@ -359,7 +359,7 @@ For example, the tight combined \(RR\) has \((Z,P,R_\Sigma)=(13764,64451,5943)\)
 
 **One price row is paper uniformly.** For \(Y=20\) the row maximum is identically zero. Conditional on actual external gaps, \(Y\)'s support is the true \(X=10\) support plus the immediately preceding gap 2. For a third name \(j\), \(2E_{Yj}\) is the signed triangle \(Y\to j\to X\to Y\). In the part where \(Y\) lies in \(X\)'s support, genuine \(X,Y\) exchangeability cancels that triangle, including all same-gap orders. If \(Y\) is in gap 2, the triangle is \(+1\) exactly when \(j\) is strictly between \(Y\) and \(X\), and \(-1\) otherwise. Conditional on a given \(j\) component, this probability is zero outside gap 2 and the \(X\) core; it is \(1/2\) in gap 2 (true tie order) or for \(j\) uniform on the full \(X\) core; and it is at most \(1/2\) on the true \(C\) suffix of that core. These exhaust the actual or auxiliary mixed-slot supports: each mixed atom weights the full core uniformly and puts its added mass outside the core. The \(X,Y\) columns themselves have zero residual. Hence \(E_{Yj}\le0\) for every column in every genuine lane; summing lanes before pricing preserves the sign. This avoids one entire row of finite comparison checks, but does not settle the other row or potential budgets.
 
-The eleven signs, not any native key, path, or score enumeration, are the remaining finite verification. There is no proof here of a uniform symbolic inequality replacing those finite atom signs.
+The historical eleven signs, not any native key, path, or score enumeration, carried the initial finite verification. The following four grouped inequalities supersede those sign verdicts.
 
 
 ### Right-shell pair: one shared real head, valid for all equal optional weights \(0\le t\le2\)
@@ -446,4 +446,36 @@ These coefficients are just one genuine extra slot in the weighted moment, with 
  H\le50981+17560t,\qquad
  28Z-3H\ge54873-25044t\ge4785.
 \]
-This is one affine bound for the four single-shell (or no-shell) atom types, retaining on each whole measure the genuine endpoint order. Only the two opposite-side choices \(FR,DR\) still rely on the original finite atom checks.
+This is one affine bound for the four single-shell (or no-shell) atom types, retaining on each whole measure the genuine endpoint order. Only the two opposite-side choices \(FR,DR\) are left to the last grouped inequality.
+
+
+### Opposite left–right shells: a common remainder and the complete paper guard
+
+Give \(A\) one real left slot \(1\) or \(2\), and \(B\) one real right slot \(6\) or \(7\), of the same weight \(0\le t\le2\). The two real right slots can be interchanged in this half of the proof because \(A\)'s true location is always at most 5. The separate lanes still have their own fixed signed gap moments, and the combined lane score is added before estimating.
+
+Using the §11 insertion product, the mass coefficient triples for \(FR,DR\) are \((7422,2107,176),(7422,2315,214)\) in separation and \((8100,2310,194),(8100,2550,238)\) in the summed lanes. The linear and quadratic potential vectors are:
+\[
+\begin{array}{c|c|r|r}
+& & [t]d &[t^2]d \\\hline
+s&FR&(-1224,850,-1297,-391/2,391/2,557)&(-104,176,-176,-19,19,60)\\
+s&DR&(-1388,850,-1427,-599/2,599/2,553)&(-134,176,-214,-38,38,61)\\
+s+x&FR&(-1427,909,-1451,-225,225,630)&(-122,194,-194,-22,22,68)\\
+s+x&DR&(-1623,909,-1606,-345,345,630)&(-158,194,-238,-44,44,70)
+\end{array}
+\]
+The constant vectors are the earlier base vectors. Throughout \(t\in[0,2]\), \(V,Y\) are the largest two shadows and \(C,B\) the least two. For the potentially close comparisons use \(d_Y-d_A\ge2553-(1427/2)t-175t^2>0\) and \(d_B-d_C\ge2302-382t-134t^2>0\); the other separation of ranks follows directly from these signed coefficients. Thus \(P\le35753+13216t+1422t^2\).
+
+The nonmixed positive row bounds are
+\[
+ C:1050+407t+46t^2,\quad X:432+218t+44t^2,\quad
+ Y:0,\quad V:90+45t+6t^2 .
+\]
+For reproducibility, the mixed-column \(C\) entries are bounded by \(64+657t+134t^2\) in separation and \(-83+746t+158t^2\) in the sum. The differences from the \(C\) row bound are concave with endpoint minima 134 and 7. The \(C\to Y,C\to V\) entries give their coefficientwise bounds \(432+218t+28t^2,\ 1026+407t+46t^2\). By the true anchors, \(X\to C,A,B\) are \(E_{CY},E_{AY},E_{BY}\); the latter two are nonnegative and bounded coefficientwise by \(195+175t+44t^2\). The \(V\to A\) price is bounded by \(-390+75t+26t^2<0\), the \(V\to B\) price is negative, and only the \(Y\) entry \(E_{XV}\) can maximize that row. This leaves the two mixed rows.
+
+Their shared true \(V\) column is bounded by \(a=495+370t+70t^2\), and all other columns by \(b=195+175t+85t^2\). The only additional signed term is the mixed–mixed edge: both lanes have \(|E_{AB}|\le50t+194t^2\). The difference from \(b\) is \(195+125t-109t^2\ge9\) by its two endpoints; the anchor and \(C\) columns are already covered. These bounds are from the genuine shell product and not from extremizing per sub-law. Because \(a\ge b\) and the real path has only one incoming edge at \(V\), the joint mixed-row price is at most \(a+b\). The other rows and potential give
+\[
+ H\le 49325+20506t+2928t^2,\qquad
+ 28Z-3H\ge59841-2522t-3856t^2\ge39373.
+\]
+
+**Conclusion of the paper replacement.** The right-right, left-left, one-shell (including none), and opposite-shell bounds cover the eleven basis pairs of the exact positive expansion, already proved independently on the same genuine factorial model. Every basis term has strictly positive signed balance for the same arbitrary fixed path, so the whole actual two-mixed-window family is strict on each of its two genuine cut options. The explicit moment coefficients are short algebraic evaluations in four grouped inequalities, not the initial eleven independent sign checks. We do not assert the stronger structured numerical threshold \(H/Z\le15/2\) from these newer guards: they directly prove the target \(28Z-3H>0\). Original source-key matching and historical deduplication are separate.
