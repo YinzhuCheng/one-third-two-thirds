@@ -171,3 +171,90 @@ If \(h_6=0\) then all \(012\) are in gap 0; use the 6 length \(X\) and one addit
 For far 4 with \(x\ge1\), the \(C^3\) correction is covered by the \(C^3\) term in the base: under \(X\) bias, \(EB=x+2\) and \(EX=2\); \(Y_j\) is not the first slot and can only increase the first expectation or contribute a common factor. Thus \((5/6)BC^3\) pays \(XC^3\) and the extra lower bound replaces \(2((u)_3-(g)_3)\) by \(2(u)_3\). The cubic coefficient bounds give r6 \(134,598,1352,2588\) for \(x=1,\ldots,4\), and r7 \(293,697,1352\). With far 4 and \(x=0\), \(A=1\) everywhere retained. The far-root signed densities are \(z^2/2-4Kz\) or \(z^2/2-Kz\). Discard the positive terms there. The cost is at most \(2KBG^2\) or \(KBG^2/2\). The matching shared positive terms \(5B^2G^2\) or \(7B^2G^2/2\) cover these in the same \(XY_j\) law: B shape 2, effective K mean at most 6 even if \(Y_j\) biases K. In particular \(5(2)_2>2\cdot2\cdot6\). No late-3 account reuses the earlier donor.
 
 The independently checked favorable/equal and corrected strict adverse halves exhaust both original scopes; neither uses the historical signature bank. Their original scores differ and have been kept distinct; no change of meaning, credit, or dependency is implied for r1.
+
+
+## r1 candidate: a true common prefix and its signed far words
+
+Pending independent audit. The original mode 0 reference is \(\texttt{012345678}\); its score is \(15[2<1]+3[4<3]+12[5<4]+18[6<5]+12[7<6]+9[8<7]-23\). Fix the actual exterior. Use \(h_i\) for true latest gaps and the three genuine size-four antichain gates from the historical kernel above. In addition \(h_4\le h_7\le5,h_5\le5,h_6\le4,h_8\le6,h_3\le2,h_8\ge h_4,h_5\). For 3 in gap 0, \(h_0=0\): if \(h_3>0\), the width gates give \(h_6=0\) or \(h_4=0\). Set \(m=\min(h_4,h_5,h_6)\). A far word \(F\) records the actual ordered names among 4--8 inserted after gap \(m\), together with their gaps. Its complementary near word \(u\) has \(n=5-|F|\) names and must obey \(4<7,4<8,5<8\) in \(uF\). Let \(N_F\) be the number of such near words, and \(P_F\) their sum of \(12[5<4]+18[6<5]+12[7<6]+9[8<7]-18\). These may be calculated by adding a legal minimal leftover near name at a time, retaining its new signed comparisons to previously added names, and observing the named true rank of 4.
+
+For all \(012\) in gap zero, the pre-latest positions of 3 are 2,2,1 in the actual relative words 012,021,102. Their \(21\) bonus after choosing the centered constant \(-18\) is \(5N_F\); post has one each and net zero. A true post bonus \(3[4<3]\) occurs when the first \(v\) near names before 3 are all in gap zero and at least reach the true rank \(r_4\). For the latest \(012\) at gap \(s>0\), all 3 placements are pre. If both \(h_1,h_2\ge s\), there are \(s+2\) instances each of 012 and 021 (middle may share \(s\)), and one of 102; the unaggregated suffix balance is \((2s+5)P+(5s+5)N\). Only \(h_2\ge s\) gives \(3+h_1\le s+2\) copies of \(P-5N\), only \(h_1\ge s\) gives \(P+10N\) copies. The suffix bound \(P\ge-6N\) makes all three contributions at least \((s+2)\min(0,P-5N)\). Use \(\min(0,\sum b_i)\ge\sum\min(0,b_i)\) only after this whole-true-suffix bound. The aggregate valid lower coefficient per actual far word and gap assignment is
+\[
+ C_F=5(P_F+N_F)\binom{m+n}n+3P_F\binom{m+n+1}n+
+ 9\sum_{u:\,4\in u}\binom{m+n-r_4(u)+1}{n-r_4(u)}
+ +\left(3\binom{m+n}{n+1}+\binom{m+n}{n+2}\right)\min(0,P_F-5N_F).
+\]
+Indeed the last prefactor is \(\sum_{s=1}^m(s+2)\binom{m-s+n}n\). For example \(N_{78}=6,P_{78}=-18\), giving \(C_{78}=-168\) at \(m=0\). The empty far word's coefficients by \(m=0,\ldots,4\) are \(1787,5901,14485,28935,48870\).
+
+### The late suffix lemma
+
+After the true late gap \(s\ge1\) re-number its prefix to zero. The remaining 6,7,8 deadlines are at most 3,4,5. On splitting the suffix at its first actual gap the only negative far-word contributions to \(P+6N\) are \(678,5678,45678\) at \(-12\), and \(5687,5867,45687,45867\) at \(-3\). These integers follow from the same five-name rank product.
+- For 678 use its true 78 after deleting 6, which has \(+18\). For 7 at true gap \(j\), after that charge the total remaining debt is at most \([12\min(3,j)-18]_+(6-j)\le54\); the actual 7 word contributes \(+78\).
+- For 5678 keep the genuine 578 (\(+12\)) and restore 6 before 5 as actual 6578 (\(+6\) each). If 5 at \(i\ge2\), there are \(i\) such donor positions whenever a bad source exists, against at most \(4-i\) bad positions. If \(i=1\), at a given true 7 gap \(j=1,2,3,4\) the remaining debts per fixed 58 skeleton are bounded by \(0,6,18,18\). The true 58 supplies \(+30\) and actual 758 at gap 1 before 5 supplies \(+12\).
+- For 5687/5867 use the same true 587 (\(+30\)); their disjoint 6 insertions number at most four together. For 45687/45867 the same reasoning uses 4587 (\(+15\)).
+- For 45678 use the actual 4578 (\(+6\)). If 5's gap \(i\ge2\), at least \(i+1\) legal donor positions before 5 each give \(+6\), against at most \(4-i\) bad positions. If \(i=1\), residual debit at most 18 goes to actual 478 (\(+18\)); preserving 4-before-5-before-7 in the true first far gap allows at most one such recovery.
+
+The named donor families are disjoint and each is charged with these true insertion multiplicities. This proves \(P\ge-6N\) without requiring individual far signs.
+
+### Gap-zero 3: the three shortest-deadline rooms
+
+In all following formulas \(a=h_7-m,\ b=h_8-m,\ e=h_6-m,\ B=6-m\). Each \(C_w\) is the one shared rank formula above, with explicit type \(w\) and scalar \(m\).
+
+**No far 6.** For the empty/7/8/78/87 base, if \(b\ge a\) the counts \(N_{78}=ab-\binom a2,\ N_{87}=\binom{a+1}2\) give first difference at least \(C_7+B C_{78}+C_{87}=(607,1136,2510,6568,17433)\) in \(a\), and later differences increase. If \(a\ge b\) the difference is \(C_7+b C_{87}>0\). The base is at least \(C_\emptyset+B\min(0,C_8)>0\). Negative 578/758 are paid only by actual 58, with at most \(a+1\) restores of real 7, per-restore caps \((0,0,25,196,537)\), and donor reserves \((291,786,1638,2922,4695)\). Negative 4578/4758 similarly use actual 478, with at most \(h_5-m+1\) restores, costs \((0,5,35,90,175)\), supplies \((94,216,368,530,678)\). Other far words nonnegative, donors disjoint.
+
+**Far base using only 6,7,8, and the room \(h_5=m\).** Charge real 68/86 to actual 6, at most \(b+1\) restores total per such source, and single 8 separately. For actual 7 gap \(j\) put \(q=\min(e,j),p=(e-j+1)_+\). There are \(q,p\) of 67,76. When \(j\le b\), \(b-j+1\) true 78 each cost at most
+\[
+ -C_{78}-qC_{678}+(p+[p>0])(-C_{768})_+,
+\]
+and the \(j\) true 87 each supply at least \(C_{87}+(q+[e>0])C_{687}+pC_{876}\), with \(C_{687}=C_{867}, C_{768}=C_{786}\). When \(j>b\) its entire block is nonnegative. Use \(B\) in place of \(b\) in the first debit only, defining \(J_j\) as receipts minus expense including \(C_7+qC_{67}+pC_{76}\). Use the same actual \(e\) throughout. Sum triangular prefixes (each side of \(j=e\) is quadratic):
+\[
+ C_\emptyset+B\min(0,C_8)+e(C_6+(B+1)C_{68})+
+ \min_{0\le t\le5-m}\sum_{j=1}^t J_j .
+\]
+For \(e=0,\ldots,4-m\), the five rows are \(1787,1226,1035,2567,3075\); \(5901,4008,4209,6789\); \(10021,6856,8829\); \(13815,10631\); \(19350\). If \(h_5=m\), for the residual far-4 words fix 7's gap \(j\); 4's legal positions form \(1,\ldots,r\le j\). For each actual 4 at \(i\), at least \(j-i+1\) 8-before-7 slots are real; total 487 donors at least \(r(j+1)/2\). All 6 insertions there are nonnegative. The only potentially negative far-4 block is opposite with total cost at most
+\[
+ r(B-j+1)\bigl(|C_{4678}|\min(e+1,j+1)-C_{478}\bigr)_+.
+\]
+Use \(C_{487}=(346,822,1500,2380,3462),C_{478}=(94,216,368,530,678), C_{4678}=(-61,-137,-257,-432,-673)\). Substituting \(e\le4-m\), the five quadratic bounds for \((j+1)C_{487}\) minus twice the per-\(r\) expense have minima at least \(148,906,1832,2756,6924\). These are independent of the true 87 donors above.
+
+**Room \(h_4=m\), with far 5.** If there is no far 5, the preceding base covers it. Otherwise the first far 5 slot \(i=1\) is real; combine its full account with the entire 6/7/8 base before spending either. With \(q=\min(e,j),p=(e-j+1)_+,z=[e>0]\), the no-7 amount is
+\[
+ A=C_\emptyset+eC_6+b(C_8+C_{58}+zC_{658}+e(C_{68}+C_{568}))+\min(e,b)(C_{68}+C_{568}).
+\]
+At actual far 7 gap \(j\) the joint signed coefficient is
+\[
+ D_j=\alpha+\beta\min(b,j)+\gamma\min(b,j,e)+\delta(b-j+1)_+
+ +\eta(\min(b,e)-j+1)_++[j=1](\zeta b+\xi\min(b,e)),
+\]
+where
+\[
+\begin{aligned}
+ \alpha&=C_7+qC_{67}+pC_{76},&\gamma&=C_{687}+C_{5687},\\
+ \beta&=C_{87}+C_{587}+q\gamma+p(C_{876}+C_{5876})+zC_{6587},&
+ \eta&=C_{768}+C_{5768},\\
+ \delta&=C_{78}+C_{578}+q(C_{678}+C_{5678})+p\eta+zC_{6578},\\
+ \zeta&=C_{758}+z(C_{6758}+C_{7658})+eC_{7568},&\xi&=C_{7568}.
+\end{aligned}
+\]
+The true counts for 8 before and after 7 are \(\min(b,j),(b-j+1)_+\); both directions occur at \(b=j\) and share no rooted word. The terms with \(j=1\) are exactly for also allowing 7 before the actual first far 5. The group total is at least \(A+\sum_{j\le5-m}\min(0,D_j)\), concave as a discrete function separately for \(b\le e\) and \(b\ge e\). For \(j>1\), the negative part is zero before \(b=j\) since \(\alpha,\beta,\beta+\gamma\ge0\). At \(b=j\) the first possible negative step is bounded below by the later slope, which is \(\delta+\eta\) or \(\delta\), both nonpositive. Thus slopes only decrease at the seam. For \(j=1\) the kernel is simply affine on each of the two segments. The sign constants for \(j>1\), by \(m=0,\ldots,4\), are lower bounds on \((\alpha,\beta,\beta+\gamma)\) of \((677,624,492),(2075,1828,1454),(5312,4338,3516),(12024,8996,7426),(24867,16599,13871)\), and upper bounds on \((\delta,\delta+\eta)\) of \((-131,-146),(-708,-800),(-2203,-2476),(-5356,-5975),(-11205,-12406)\). These follow by substituting the shared \(C\) and taking endpoints in the affine \(j\le e\), \(j>e\) terms. Evaluate \(b=1,\max(1,e),B\) only. Floors by \(e\) are \(2258,2724,1943,450,1270\); \(6741,7769,2154,765\); \(15007,10997,4038\); \(22581,14144\); \(28740\).
+
+For each additional real far-5 slot \(i\ge2\), put \(q_i=\min(e,i),a_i=(e-i+1)_+,f(i,j)=(\min(e,j)-i+1)_+\). Its separate no-7 balance is \((b-i+1)(C_{58}+q_i C_{658}+a_i C_{568})+(\min(b,e)-i+1)_+C_{568}\). The \(j\)-group balance is the sum of each applicable expression:
+\[
+\begin{array}{ll}
+j\le i : &(b-i+1)(C_{758}+q_jC_{6758}+f(j,i)C_{7658}+a_i C_{7568})
+ +(\min(b,e)-i+1)_+ C_{7568},\\
+j\ge i : &(b-j+1)_+(C_{578}+q_iC_{6578}+f(i,j)C_{5678}+a_jC_{5768})
+ +(\min(b,e)-j+1)_+ C_{5768},\\
+j\ge i : &(\min(b,j)-i+1)(C_{587}+q_iC_{6587}+f(i,j)C_{5687}+a_jC_{5876})
+ +(\min(b,j,e)-i+1)_+ C_{5687}.
+\end{array}
+\]
+At \(j=i\) keep both actual 5/7 orientations. Combine these signed terms before taking the negative part. For \(j\le i\) it is affine on each segment; for \(j>i\), both reverse slopes are nonnegative. If \(e<i\), the forward part is nonnegative and no extra slot applies, and if \(e\ge i\) the two forward slopes are nonpositive. To check for \(m=0,1,2\) the respective minimum reverse pairs are \((260,175),(652,458),(1185,826)\); max forward pairs are \((-91,-143),(-344,-472),(-769,-1017)\). No \(j>i\) seam occurs for \(m\ge3\). Thus the same discrete-concavity argument uses only \(b=i,\max(i,e),B\). Floors on the additional slot are 291 for \(m=0,e\le3\); 681 for \(m=0,e=4,i\ge3\); −875 for the sole exceptional \(m=0,e=4,i=2\); and 786,1588,2726 for \(m=1,2,3\); none at \(m=4\). The −875 is paid just once by the same \(m=0,e=4\) first-slot supply 1270, leaving at least 395.
+
+### Actual late gap of 3
+
+If \(h_3>0\), the width gates force \(h_6=0\) or shorter roof zero, so all true 012 lie in gap0. Their three relative words give net-zero 21 payment about the centered constant. For each fixed true late slot of 3 conservatively drop \(43\) unless 4 is early.
+- When \(h_6=0\) all far words (from 4,5,7,8) have nonnegative \(3\sum_u(S(uF)+3[4\notin F])\); 78 is tight at zero.
+- When \(h_8=0\), only 6,7 can be far. The empty, single6, single7, 67,76 values are \(315,81,162,0,72\).
+- When \(h_7=0\), only the far 5,6,8 cases with \(5<6\) can be negative, at −9 each, with actual 3 in any retained position. Delete 6 to the true 3/5/8 skeleton of value \(+63\). It allows at most \(h_6+2\le6\) real 6 restores after 5, including separate tied positions. All other late-3 words are nonnegative.
+
+This candidate uses explicit single-template rank coefficients, true overlapping source correction and the indicated scalar concavity checks. It is not a claim that the last original #499 reference has already passed independent audit.
