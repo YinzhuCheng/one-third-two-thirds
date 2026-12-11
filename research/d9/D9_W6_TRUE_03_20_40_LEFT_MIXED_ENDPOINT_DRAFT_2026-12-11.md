@@ -40,3 +40,40 @@ one_no11 32374 44035 [[231878,216500],[-43382,-37514],[-50319,-45111],[-28317,-2
 ```
 
 The independent review confirms that the minimum of the source-dependent displayed reserves over the left-bearing strata is at least 9516. Some genuine no-11 forms use the last true tape; it is never dropped by the method. For the union with the separately proved right-only case, the common conservative reserve is 1000.
+
+
+## Explicit endpoint-aware shell-split replacement candidate
+
+This is a proposed replacement for the older whole-window minima, with no grade change before independent review. Keep actual \((C,X,Y)=(03,20,40)\), true ten tapes and cap, and the same fixed named path on every tape. For each actual tape write \(B=I_{11},L=I_{21},D=L\setminus B,F=I_{31}\setminus L,K=I_{22},J_2=I_{12},J_3=I_{13},R=J_2\setminus B,T=J_3\setminus J_2\), and \(J_1=B\). Capacity permits at most two left-bearing and two right-bearing mixed labels, and at most one of each full-depth type. Thus exactly one of these candidate role rows accounts for each legal family (if roles overlap, choose any one actual role assignment):
+- one11_b = \((L,B,J_b)\), two_b = \((L,L,J_b)\), hyb_b = \((L,K,J_b)\), with \(b=1,2,3\);
+- no11_b = \((L,J_2,J_b)\) with \(b=2,3\);
+- hybB = \((B,K,J_b)\) with \(b=1,2,3\).
+
+If true 31 occurs the first \(L\) role refers to that named point and has the one optional \(F\); no other role receives \(F\). For all rows except two_3, hyb_3, hybB, split that first role into \(B,D,F\) and keep the two other roles' genuine intervals complete. For two_3 and hyb_3 use instead \((L,L\text{ or }K,J_2)\), \((L,L\text{ or }K,T)\), and optional \((F,L\text{ or }K,J_3)\). For hybB split only the third role into \(B,R,T\) while keeping the actual \(K\) and \(B\) complete. All these are disjoint genuine slot events. In particular full \(J_3\) in the optional \(F\) event is not also paid as one of the first two events.
+
+For each atom use the true cofactor formula. Freeze four named slots and let \(n_g\) be their occupancies, \(v=\prod_g n_g!\), and \(I,J\) the other two supports. Write \(D_U=\sum_{g\in U}(n_g+1)\). The remaining mass is \(v(D_I D_J+D_{I\cap J})\); the copair moment is \(v\sum_{g\in I,h\in J}(n_g+1)(n_h+1)\operatorname{sgn}(h-g)\). A frozen \(p\) toward \(I\) contributes \(v\sum_{g\in I}(n_g+1)(D_J+[g\in J])\operatorname{sgn}(g-p)\). Frozen pairs use the exact signed slot difference times restored mass. Sum before pricing. The actual whole path may not change either with tape or with these choices.
+
+Use [the true shared-shell endpoint-price argument](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md#paper-replacement-on-the-13-bearing-credit-one-named-right-shell-at-a-time), keeping the regime \((s,t)=(Y,C)\) or not fixed across all atoms. In hyb_3 and no11_3 only, use the following additional valid prices if needed. On the non-\((Y,C)\) arm one may also use a net price for any single named column \(j\) or its transpose: \(u_i=\max(0,\max_{k\ne j}E_{ik})\), \(v_j=\max_i(E_{ij}-u_i)_+\), all other \(v\) zero. On the actual \((Y,C)\) arm form the same endpoint-weighted, forbidden-edges-zero matrix \(A\). From its nonnegative second-max row prices, sweep once in the order C,X,Y and then the three listed role positions, updating
+\[
+ u_i=\operatorname{secondmax}_j\bigl(A_{ij}-\max(0,\max_{k\ne i}(A_{kj}-u_k))\bigr)_+.
+\]
+Finally set \(v_j=\max_i(A_{ij}-u_i)_+\). Any such prices are feasible by construction; the transpose is also feasible after exchanging row and column roles. Use the strongest displayed feasible lower bound, not a matching or path optimization.
+
+For reproducibility, the table's base is the mandatory atom's exact separated reserve less all its possible crossed charges. Subsequent atom columns are the negatives of their largest possible charges (take only negative contributions even in separation). Each coefficient is obtained by independently restoring the four frozen positions and two real remaining labels above before taking the endpoint-appropriate prices. The true cut always keeps separation and omits some of the possible crossed charges. These calculations use the same local atom formulas on every tape, not a test of any complete mixed type's original inequality or true-cut sum.
+
+| roles | non-(Y,C) base, debt1, debt2 | (Y,C) base, debt1, debt2 |
+| --- | ---: | ---: |
+| one11_1 | 183404,-23156,-33294 | 154180,-21648,-16716 |
+| one11_2 | 157604,-37596,-57726 | 122102,-32334,-33190 |
+| one11_3 | 138644,-52724,-72406 | 110776,-39712,-53510 |
+| two_1 | 183216,-41984,-53155 | 148340,-39034,-25920 |
+| two_2 | 161654,-57202,-80189 | 115650,-57302,-48292 |
+| two_3 | 216376,-68088,-96338 | 140354,-27772,-73844 |
+| hyb_1 | 208854,-47368,-60391 | 170568,-45590,-30106 |
+| hyb_2 | 192768,-79410,-94584 | 143396,-81700,-57954 |
+| hyb_3 | 244684,-89768,-119376 | 194962,-48380,-92014 |
+| no11_2 | 193746,-40992,-70360 | 154014,-41888,-41262 |
+| no11_3 | 163422,-61914,-93666 | 129262,-53206,-68704 |
+| hybB | 208854,-68178,-72756 | 170568,-54330,-37194 |
+
+All displayed reserves after charges are positive; the smallest displayed residue is 3,742 (hyb_2, actual \((Y,C)\)). This proposed proof would apply across the stated named left-bearing scope and physical dual after the true support and arithmetic are independently checked. Until then the provenance and grade of the earlier 328 keys stay unchanged.
