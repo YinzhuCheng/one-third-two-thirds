@@ -6,7 +6,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 
 **Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
 
-**Current audited coverage (2026-12-11 JST).** Width 3 has paper scoring attached to the archived routes; the separate structural exhaustion audit is still open. Earlier numbers below retain their original dates and are not alternate current totals.
+**Current audited coverage (2026-12-11 JST).** Width 3 has paper scoring attached to the archived routes. The genuine single-leaf initial routing is independently paper-checked on all 52 roots (a local denominator, not the whole width). The remaining end-to-end audit checks the original entrance, the fixed directed score, and recombination with the actual exterior-fiber and insertion multiplicities. This is not a whole-width paper promotion. Earlier numbers below retain their original dates and are not alternate current totals.
 
 | Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
 |---|---|---|
