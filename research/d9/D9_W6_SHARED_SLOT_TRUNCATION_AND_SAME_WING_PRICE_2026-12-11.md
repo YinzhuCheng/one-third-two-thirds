@@ -323,3 +323,38 @@ s+x&F&1434&10797&(867,481,42,160,0,25)&-20589
 For a sample of the mass arithmetic, the six \(A,C\) placements of the separated \(B\) component give \(1920,3840,945,945,945,768\). The true signed comparison \(M_{CA}\) in the same component is \(-1920+0+945-945-945+0=-2865\). The factorial formula and the elementary comparisons for these six basis budgets have been independently derived. The extremal order \((i_{\max},i_{\rm 2nd\,max},i_{\min},i_{\rm 2nd\,min})\) is \((L,V,C,A)\) for \(B\), \((A,L,C,X)\) for \(D\), and \((L,V,A,C)\) for \(F\) in each lane choice.
 
 For the same fixed path, adding back the actual signed basis contributions is exact; use their respective lower bounds in the table. The physical capacity permits at worst \(D+F\) or \(2F\). The separated remainder is at least \(33867\), and the two-lane remainder at least \(19329\). Thus both cuts are strictly within the target. The proof uses three actual basis supports, does not introduce an imaginary repeated anchor, and does not give source-key count credit by itself.
+
+
+## 12. Two actual mixed windows: split the central mass before paying paired shells
+
+Use distinct named labels \(C=01,X=10,Y=20,V=30,A,B\), where \(A,B\) are actual, possibly same-type mixed windows of depth at most four. The fixed path and both genuine cut options are as in §11. This extension is an independently checked **structured finite** guard, not a paper claim or an addition to the width numerator.
+
+Every mixed legal slot set in this family is \(I=\{3,4,5\}\) plus a subset \(S\) of at most two actual slots in \(\{1,2,6,7\}\). As a slot weight, write exactly
+\[
+ \chi_I+\sum_{g\in S}\chi_{\{g\}}
+ = (1-|S|/2)\chi_I+\tfrac12\sum_{g\in S}
+       \big(\chi_I+2\chi_{\{g\}}\big).
+\]
+Take this convex decomposition for both labels simultaneously. The true mass, each signed moment, and the score of the same fixed path are separately linear in each of the two weights. Therefore a uniform inequality \(H\le(15/2)Z\) for every paired atom implies it for the original true support. In contrast, adding worst prices for the base and each unweighted shell does not preserve their joint reservation of central mass.
+
+Use atom names \(B_0,F,D,R,T\) for \(\chi_I\), or \(\chi_I+2\chi_{\{g\}}\) for \(g=1,2,6,7\), respectively. Relabeling the two mixed names transposes their roles, and far-right interchange preserves every non-mixed comparison. An isolated far-right slot or two occurrences of the same far-right slot can be normalized to slot 6. If both mixed labels occupy distinct far-right slots, keep the actual ordering and absence of a same-gap factorial. The ordered orientations are handled by exchanging both real labels and the fixed path reference together; the bound is for all fixed paths. These reductions leave eleven unordered atom types with representatives in the following table.
+
+On each basis pair use the §11 average true potential, distinct-endpoint bound \(P\), and sum of row maxima \(R_{\Sigma}\). First sum the true lanes' \(Z,M\) to price the crossed cut. For \(Z\) freeze \(C,A,B\); for \(M_{ij}\) also freeze whichever scored pure labels are not already frozen. Multiply each actual frozen assignment by the two mixed atom factors \(1\) or \(2\) and the genuine factorial, then restore remaining pure windows in the true nested depth order using the §11 insertion product. For \(M\) the comparison is the actual directed sign, zero at a tie after taking the same-gap average. The coefficients have been independently evaluated by the equivalent weighted gap moment formula.
+
+| Atom pair | Separation \(15Z-2P-12R_\Sigma\) | Separation and first crossing \(15Z-2P-12R_\Sigma\) |
+|---|---:|---:|
+| \(B_0B_0\) | 24884 | 19538 |
+| \(B_0F\) | 23856 | 17730 |
+| \(B_0D\) | 30724 | 23630 |
+| \(B_0R\) | 21636 | 15922 |
+| \(FF\) | 25164 | 16796 |
+| \(FD\) | 35670 | 26296 |
+| \(FR\) | 18800 | 9322 |
+| \(DD\) | 43298 | 34040 |
+| \(DR\) | 26864 | 16798 |
+| \(RR\) | 14912 | 6242 |
+| \(RT\) | 20616 | 11998 |
+
+For example, the tight combined \(RR\) has \((Z,P,R_\Sigma)=(13764,64451,5943)\); \(RT\) has \((13092,60763,5238)\). The two are not interchangeable. All strict signs imply \(H\le(15/2)Z\), so the original true score has \(28Z-3H\ge(11/2)Z>0\) for each complete actual cut on one fixed path.
+
+The eleven signs, not any native key, path, or score enumeration, are the remaining finite verification. There is no proof here of a uniform symbolic inequality replacing those finite atom signs.
