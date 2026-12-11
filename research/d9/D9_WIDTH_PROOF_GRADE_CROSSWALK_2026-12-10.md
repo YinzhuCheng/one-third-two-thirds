@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,669 / 38,451 / 0 in conservative credit, or 20.09% / 79.91% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,141 / 38,979 / 0 in conservative credit, or 19.00% / 81.00% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -501,9 +501,9 @@ The [audited fixed-path proof](./D9_W6_C03_X30_Y40_NET_HEADS_DRAFT_2026-12-11.md
 Sorted decimal LF SHA-256: `e03f1ff32b0d41a09d9d3c51d8a26743814a14ba584afaac722b592a6fad1e91`. At that checkpoint W6 grades were **9,141 paper / 38,979 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 03/10/Y (Y=20,30,40), all four prefixes: net +528 paper keys
+### True 03/10/Y (Y=20,30,40), all four prefixes: 528 original keys retain structured finite grade
 
-The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFIX_DRAFT_2026-12-11.md) covers all three real pure anchors, their three mixed companions, each genuine four-prefix exterior cut and physical dual. It uses exact fixed-path factorials and one net column price; the actual tie of 10 with the common mixed band remains in the weight. Strict uniform reserve 44023. From 720 source hits, 192 all-shallow are withheld. The remaining 528 genuine depth-four keys are disjoint from all previous paper batches; 176 in each Y family.
+The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFIX_DRAFT_2026-12-11.md) covers all three real pure anchors, their three mixed companions, each genuine four-prefix exterior cut and physical dual. It uses exact fixed-path factorials and one net column price; the actual tie of 10 with the common mixed band remains in the weight. Strict uniform reserve 44023. From 720 source hits, 192 all-shallow are withheld. The remaining 528 genuine depth-four keys are disjoint from all previous paper batches; 176 in each Y family. This batch was initially counted as paper; independent revision found all 84 tape floors still use finite minima over actual mixed-window types, so the guard stands and the grade is structured finite.
 
 - Y=20 physical dual 1444: 19878,19914,19927,19960,19996,20009,20057,20066,20079,20169,20182,20213,20334,20382,20404,20494,20507,20538,20728,20737,20750,20781.
 - Y=20 physical dual 2444: 19879,19915,19928,19961,19997,20010,20058,20067,20080,20170,20183,20214,20335,20383,20405,20495,20508,20539,20729,20738,20751,20782.
@@ -530,7 +530,7 @@ The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFI
 - Y=40 written orientation 3444: 84028,84088,84108,84172,84232,84252,84328,84344,84364,84488,84508,84548,84732,84808,84844,84968,84988,85028,85288,85304,85324,85364.
 - Y=40 written orientation 4444: 84029,84089,84109,84173,84233,84253,84329,84345,84365,84489,84509,84549,84733,84809,84845,84969,84989,85029,85289,85305,85325,85365.
 
-Sorted decimal LF SHA-256: `6e06541e5bd1ef6604cd5d842ece812f6a708a04bed10979340b5abe3253db30`. At that checkpoint W6 grades were **9,669 paper / 38,451 structured finite / 0 original-only** out of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `6e06541e5bd1ef6604cd5d842ece812f6a708a04bed10979340b5abe3253db30`. After proof-grade correction the W6 grades are **9,141 paper / 38,979 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
 ### True C01 deep pure pairs 20/30, 20/40, 30/40: 352 original keys retain structured finite grade
@@ -558,4 +558,4 @@ The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET
 - 30/40 physical dual 3444: 77331,77339,77363,77371,77435,77443,77459,77515,77579,77587,77603.
 - 30/40 physical dual 4444: 77332,77340,77364,77372,77436,77444,77460,77516,77580,77588,77604.
 
-Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. Current W6 grades **9,669 paper / 38,451 structured finite / 0 original-only** of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. Current W6 grades **9,141 paper / 38,979 structured finite / 0 original-only** of 48,120 normalized original keys.
