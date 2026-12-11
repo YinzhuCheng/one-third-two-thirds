@@ -91,3 +91,35 @@ assert floors=={(0,1):530,(0,2):470,(0,3):410,(0,4):350,
 ~~~
 
 The inserted symbols \(9,\ldots,14\) in the verifier are ordered boundary separators, not additional poset marks or sources of mass. No slot after a shape's actual cap is used. Thus this is a complete structured mixed replacement for r8, with a valid paper injection on \(h_6\le h_8\), not a paper proof of the residual 620-shape sign. Together with the separately recorded ten original references it closes the native #498 row, not all width four.
+
+
+## Paper replacement for the entire \(h_8=0\) line
+
+The old 620 check above is retained as a historical verifier. In the actual \(\texttt{012354867}\), mode 0 reference, the full \(d=h_8=0\) line is now paper. Only the 368 roof shapes with \(d\ge1\) are still load-bearing in that residual verifier. This is not a whole-reference paper promotion.
+
+Set \(e=h_6\in\{1,2,3,4\}\). Actual \(5<8\) and the true cap on 8 force 5 into gap 0; actual \(0,1,2<5\) force all three of those labels into gap 0 as well. Fix the real exterior word, and begin by deleting 3,6,8 for the count, retaining the true slots and relative order of \(4,5,7\) with actual \(4<7\). The three true orders of the base are 012, 021, 102, namely all orders respecting \(0<2\).
+
+Before reinserting the actual 3, write
+\[
+ u=1+\#\{\text{early }4,7\text{ before }5\},\quad
+ v=1+\#\{\text{early }4,7\text{ after }5\},\quad
+ w=e+\#\{4,7\text{ in exterior gaps }1,\ldots,e\}.
+\]
+These are the literal private-before/shared/private-after slots for 6 and 8 if the position of 3 does not add a slot after the base. In particular \(u,v\ge1,\ u+v\le4,\ w\le e+4-u-v\). Each actual placement of 3 must be after its real predecessor 0. For the three base orders respectively, there are \(2,2,1\) places before the latest base point (so \(u,v,w\) unchanged). Each base order has \(u\) places after the base and before 5 (so \(u\) rises by one), and \(v\) places after 5 in gap 0 (so \(v\) rises by one). The actual score is \(v(u-w)+[5<3]v(u+v+w+1)\) with the resulting true slot counts. If 3 is later than gap 0, its coefficient of \([5<3]\) is active; its actual score simplifies to the positive \(v(2u+v+1)\) using its actual slot counts. We may omit these extra positive placements.
+
+The sum over all real early 3 positions and base orders is therefore
+\[
+ F(u,v,w)
+ =v\{5(u-w)+3u(u+1-w)+3(v+1)(2u+v+2)\}.
+\]
+For the five pairs \((u,v)=(1,2),(1,3),(2,1),(2,2),(3,1)\), substituting the worst allowable \(w=e+4-u-v\) and \(e\le4\) yields respectively \(50,189,15,112,49\). At \((1,1)\) the formula is \(41-8w\). The only negative case is \(e=4,u=v=1,w=6\), with both true 4 and 7 later than the first exterior point but before the real cap of 6; its debt is 7.
+
+For such a source fix the **same** real exterior word and the **same** slot of actual 7. At most four late 4 slots can owe this debt, because \(4<7\) and the latest possible slot of 7 in this block is 4. A tie has the unique required order \(4<7\). Move actual 4 to gap 0 after the base, before or after actual 5. Both distinct target groups are legal, retain the same 7 slot and all named early-3 restorations, and have \((u,v,w)=(2,1,5)\) and \((1,2,5)\), of total supply \(15+50=65>4\cdot7\). The two groups are allocated once to this same exterior-and-7 block. The actual 7 slot and exterior word can be read back from every supplier; neither the same supplier nor another group's unused early reserve is reused.
+
+The entire untouched block where 4 and 7 are early gives the following three orders and their margins:
+\[
+ 475:\ 105-14e,\qquad 457:\ 200-22e,\qquad 547:\ 285-24e .
+\]
+They sum to \(590-60e\), so the true score in each fixed exterior word is at least \(530,470,410,350\) for \(e=1,2,3,4\), respectively. The lower bound is sharp in the genuine stem class: put the exterior chain of \(e\) points above every marked label except actual 6, to which all are incomparable. This forces the original other caps to zero, keeps true width four and gives degree \(5+e\le9\) at 6. The sharpness example is not needed for the proof.
+
+For the original finite verifier's shape count, \(d=0\) forces \(b=0\), the \(h>0\) gate is automatic, and there are 21 choices of \(0\le a\le c\le5\), four of \(e\), and three of \(h\). Thus this replaces a *whole structural line* of \(21\cdot4\cdot3=252\) previously load-bearing shapes, not 252 whole width-four keys. The proof retains the original signed score, cap interpretation and actual exterior word.
