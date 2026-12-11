@@ -1,5 +1,7 @@
 # Width five #228: common late-release slots in three true paper rooms
 
+> **Superseded proof.** Use the [corrected complete native #228 proof](./D9_W5_NATIVE_228_FULL_PAPER_AND_CORRECTION_2026-12-11.md). The coefficient 38 below was miscounted: the 5-early/6-late block contributes 20, and the full all-early block contributes 98. This older note is retained for history, not as a proof dependency.
+
 In pinned Fathi v22's \(\texttt{continuation_085/verification/degree_nine/two_chain/length_two_certificates.json}\) (uncompressed SHA-256 \(\texttt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\)), original zero-based #228 has masks \((0,0,1,1,2,3,15,111,239)\). Its only reference is \(\texttt{012345678}\), mode 0, raw \(\texttt{[[3,1],[6,1],[9,1],[11,1]]}\), paying \(S=3([32]+[43]+[54]+[65])-4\) per named word. The marked set is a true ideal and the native pivot is 4. Unlike #231–233, actual 7 follows **both 5 and 6**, and \(7<8\). Other true edges to keep are \(0<2,3\), \(1<4\), actual \(0,1<5\), and actual \(0,1,2,3<6\). Every payment below keeps the true exterior tape fixed.
 
 ## Inside \(K=P\setminus U(4)\): complete paper proof
