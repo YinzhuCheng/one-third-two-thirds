@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,051 / 41,069 / 0 in conservative credit, or 14.65% / 85.35% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,099 / 41,021 / 0 in conservative credit, or 14.75% / 85.25% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -196,3 +196,13 @@ Sorted decimal LF SHA-256 of the 16-key union `7b50988676d2f6974eb2b57fec39047f6
 - q4444, reflected wing: 18246, 18248, 18250, 18254, 18256, 18260, 18264, 18266, 18270, 18272, 18276, 18284, 18286, 18290, 18306, 18308, 18312, 18320.
 
 Sorted decimal LF SHA-256 of the 72 source IDs: `654884188fd7803be43a6b0f0eecc3590c4e9a05ab68bbf8cba806f47909b8a5`. Current W6 proof grades: **7,051 paper / 41,069 structured finite / 0 original-only**, of 48,120 normalized keys. The earlier 6,979 figure above is historical.
+
+
+**W6 current source credit: three actual mixed labels including one true 11, +48 conservative keys.** [The shared-successor coefficient proof, §13](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) covers the complete actual q3444 and q4444 accounts for true `01,10,20` and three true mixed windows, provided at least one is an actual `11`, and for the true reflected family. In the same true measure the competing head changes from the real `20` in the base coefficient to the actual shifted mixed name in the single-shell coefficient. All 72 hits in the pinned bank have the same verified SHA as above, and none is in the historical 3,659-key union. Conservatively withhold the 24 cases with two or three true `11` windows to avoid shallower earlier routes. The remaining 48 have three actual nonshallow names (`20` and two non-`11` mixed windows), and are disjoint from later two-deep, repeated-pure, one/two-mixed, and real-center scopes. No credit is taken for three shell-bearing names.
+
+- q3444, written wing: 27563, 27577, 27591, 27593, 27597, 27647, 27649, 27653, 27699, 27701, 27705, 27713.
+- q4444, written wing: 27564, 27578, 27592, 27594, 27598, 27648, 27650, 27654, 27700, 27702, 27706, 27714.
+- q3444, physical reflection: 19539, 19541, 19545, 19547, 19551, 19559, 19561, 19565, 19581, 19583, 19587, 19595.
+- q4444, physical reflection: 19540, 19542, 19546, 19548, 19552, 19560, 19562, 19566, 19582, 19584, 19588, 19596.
+
+Sorted decimal LF SHA-256 of the 48 names: `5cc646b08bbd9762334f44c814792845a668d93b4cb60fb941b335b06e1b28b3`. Current grade totals: **7,099 paper / 41,021 structured finite / 0 original-only**, of 48,120 normalized original proof keys.
