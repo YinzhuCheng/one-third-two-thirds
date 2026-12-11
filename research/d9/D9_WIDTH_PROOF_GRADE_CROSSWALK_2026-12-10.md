@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,339 / 40,781 / 0 in conservative credit, or 15.25% / 84.75% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,483 / 40,637 / 0 in conservative credit, or 15.55% / 84.45% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -258,3 +258,15 @@ Sorted decimal LF SHA-256: `c1e9d27bdfe5d6687da2ea6a6c782a4e5be5664c87887b84ac80
 
 
 **Native #499 now six of ten original references pure paper.** The new [r5 folded true-hole proof](./D9_W4_NATIVE_499_R5_TRUE_FOLDED_PREFIX_PAPER_2026-12-11.md) preserves literal `012346587`, mode 0, paid `4·64+4·56+78`, and actual `4<8`. It combines true 6-hole scores before judging their (j)-prefix. At (ege4) the deepest late (j) charges are covered by that same true (t)-prefix's compulsory early indices. The proof for (ele3) has just one possible (t=7) charge, paid by the real (t=6) prefix at the same exterior, 012 scaffold and insertion of label 3. This retires r5's final score dependence. Together with r2, r3, r8, r9 and r10, the original native #499 row is **6 paper, 4 structured**. Only r1/r4/r6/r7 remain, using the shared real-signature kernel. The previously shared length-profile kernel for r5/r9/r10 is historical for the whole native row; this is not an ambient width-four ratio.
+
+
+**W6 across the third chart: real 02,10,20 with three actual mixed windows, +144.** The [coherent real edge proof](./D9_W6_TRUE_02_10_20_THREE_PREFIX_COHERENT_EDGE_PAPER_2026-12-11.md) includes all three true exterior prefixes, with (28Z-3H\ge Z/4) after fixing a single actual path. The sole negative conditional fifth-slot account is paid by the same edge's unshifted account. Neither arguments nor coverage use a fourth chart. The source has 180 raw original keys in the pinned bank; 36 with two or three `11` are conservatively withheld and 144 are disjoint from both the old 3,659-key union and later exact or relevant structural scopes (in particular the older opposite two-deep case and the real `01` anchor families). There are 24 per actual orientation per prefix, and the true third prefix is written q3344, transported to q2444 under reflection.
+
+- q3344, written wing: 53874, 53895, 53916, 53919, 53925, 54000, 54003, 54009, 54078, 54081, 54087, 54099, 54276, 54285, 54360, 54369, 54438, 54441, 54447, 54459, 54690, 54693, 54699, 54711.
+- q3444, written wing: 53875, 53896, 53917, 53920, 53926, 54001, 54004, 54010, 54079, 54082, 54088, 54100, 54277, 54286, 54361, 54370, 54439, 54442, 54448, 54460, 54691, 54694, 54700, 54712.
+- q4444, written wing: 53876, 53897, 53918, 53921, 53927, 54002, 54005, 54011, 54080, 54083, 54089, 54101, 54278, 54287, 54362, 54371, 54440, 54443, 54449, 54461, 54692, 54695, 54701, 54713.
+- q2444, physical reflection: 19945, 19957, 19972, 19975, 19981, 20042, 20045, 20051, 20115, 20118, 20124, 20136, 20297, 20306, 20367, 20376, 20440, 20443, 20449, 20461, 20683, 20686, 20692, 20704.
+- q3444, physical reflection: 19946, 19958, 19973, 19976, 19982, 20043, 20046, 20052, 20116, 20119, 20125, 20137, 20298, 20307, 20368, 20377, 20441, 20444, 20450, 20462, 20684, 20687, 20693, 20705.
+- q4444, physical reflection: 19947, 19959, 19974, 19977, 19983, 20044, 20047, 20053, 20117, 20120, 20126, 20138, 20299, 20308, 20369, 20378, 20442, 20445, 20451, 20463, 20685, 20688, 20694, 20706.
+
+Sorted decimal LF SHA-256: `2e2596ae58e42cfe54c4b3ca4d4f619e10296a1b8b83e3b183191f37e0a0c0f7`. Current W6 grades **7,483 paper / 40,637 structured finite / 0 original-only**, of 48,120 normalized original keys.
