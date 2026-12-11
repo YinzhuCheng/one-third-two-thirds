@@ -191,4 +191,21 @@ h&x&\text{margin at }q=x,\ldots,5\\\hline
 4&2&1915,226,1357,10481
 \end{array}
 \]
-For instance, \(h=4,x=1,q=4\) has exact band lower values \((1353,-4599,-4393,-270,-239,220)\) and real independent reserves totaling \(8554\); optional negative bands \((4,4),(4,5)\) are charged, yielding 406. At \(h=3,x=2,q=4\) the optional \((5,5)\) band may also owe, but after charging all real losses the margin is still at least 5480. These use fixed short interval moments, independently reconstructed against the actual six orders, and not a test of original source scores. Thus the entire stated high-\(h_6\) subroom is now paper; the low-\(h_6\) and large-left-root rooms continue to use their original guard until separately replaced.
+For instance, \(h=4,x=1,q=4\) has exact band lower values \((1353,-4599,-4393,-270,-239,220)\) and real independent reserves totaling \(8554\); optional negative bands \((4,4),(4,5)\) are charged, yielding 406. At \(h=3,x=2,q=4\) the optional \((5,5)\) band may also owe, but after charging all real losses the margin is still at least 5480. These use fixed short interval moments, independently reconstructed against the actual six orders, and not a test of original source scores. Thus the entire stated high-\(h_6\) subroom is now paper; see the next paragraph for the other \(h_6\) values.
+
+
+### The same guard through the low-\(h_6\) seam
+
+With the same actual \(x\le2,\ y\ge3,\ q\ge x,\ p\ge y\) now take \(h=1,2\). The interval recipe above already splits at the genuine \(h\), so it retains the low availability of 6 without moving a mark. The common actual \(0\le\beta\le\min(x,h)\) is again minimized at \(\min(x,h)\) for each of the same six aggregated bands, since all participating \(U_s\le0\). Explicitly, the maximum over bands and layers at each \(q=x,\ldots,5\) is \(0\) in the three \((h,x)=(1,1),(1,2),(2,1)\) rows if unused layers are assigned zero, and \((-6,-14,-22,-22)\) for \((h,x)=(2,2)\). Thus no cut-by-cut selection of a second cutoff is used.
+
+Using the old root-5-early reserve \(G=78\) and the same true \(T-D+U\), the original root-4-early debit vectors at \(q=1,\ldots,5\) are \((496,648,616,400,0)\) for \(h=1\) and \((679,1612,1777,1394,463)\) for \(h=2\). These are the §2 genuine ordered three-roof deficit, not a debit of the both-late bands. The disjoint account yields final margins:
+\[
+ \begin{array}{c|c|l}
+ h&x&\text{margin at }q=x,\ldots,5\\\hline
+ 1&1&1005,2233,4548,8169,12768\\
+ 1&2&4173,9022,15215,22233\\
+ 2&1&991,552,1729,4760,9960\\
+ 2&2&1379,4144,10605,20730
+ \end{array}
+\]
+For the tight \(h=2,x=1,q=2\), the six band floors are \((-192,-896,-896,46,46,46)\) with early support 2536. Keeping the mandatory first band, charging the two negative optional bands and taking no optional credit leaves 552. The interval sums and inherited disjoint debits were independently checked. Combined with the high-\(h_6\) result, the full native long-root room with \(x\le2\) (hence \(y\ge3\)) is paper. This does not yet remove the native \(x\ge3\) guard or promote the complete shared r1/r7 reference.
