@@ -409,7 +409,7 @@ The two mixed rows share at most one use of the true \(V\) head, and \(a\ge b\) 
 \[
  28Z-3H\ge59841-3676t-9994t^2\ge12513.
 \]
-The coefficient envelopes were independently recomputed from the genuine supports, not from the previous atom verdicts. This replaces the left-left \(FF,FD,DD\) finite verdicts by one coefficient inequality. Together with the right-right case, six of the eleven original atom types still require their own guard: \(B_0B_0,B_0F,B_0D,B_0R,FR,DR\). The original full two-mixed family remains structured finite until all those necessary cases are analytically covered or a new complete guard is proved.
+The coefficient envelopes were independently recomputed from the genuine supports, not from the previous atom verdicts. This replaces the left-left \(FF,FD,DD\) finite verdicts by one coefficient inequality. Together with the right-right case, six of the eleven original atom types still require their own guard: \(B_0B_0,B_0F,B_0D,B_0R,FR,DR\). At this stage those six types still used finite checks; the following two grouped inequalities replace them.
 
 
 ### Only one added shell: keep the genuine endpoint ranks
@@ -463,7 +463,7 @@ s+x&FR&(-1427,909,-1451,-225,225,630)&(-122,194,-194,-22,22,68)\\
 s+x&DR&(-1623,909,-1606,-345,345,630)&(-158,194,-238,-44,44,70)
 \end{array}
 \]
-The constant vectors are the earlier base vectors. Throughout \(t\in[0,2]\), \(V,Y\) are the largest two shadows and \(C,B\) the least two. For the potentially close comparisons use \(d_Y-d_A\ge2553-(1427/2)t-175t^2>0\) and \(d_B-d_C\ge2302-382t-134t^2>0\); the other separation of ranks follows directly from these signed coefficients. Thus \(P\le35753+13216t+1422t^2\).
+The constant vectors are the earlier base vectors. Throughout \(t\in[0,2]\), \(V,Y\) are the largest two potentials and \(C,B\) the least two. For the potentially close comparisons use \(d_Y-d_A\ge2553-(1427/2)t-175t^2>0\) and \(d_B-d_C\ge2302-382t-134t^2>0\); the other separation of ranks follows directly from these signed coefficients. Thus \(P\le35753+13216t+1422t^2\).
 
 The nonmixed positive row bounds are
 \[
