@@ -1,6 +1,6 @@
-# Draft for independent review: true 03/10/Y, Y=20,30,40
+# Paper theorem: true 03/10/Y, Y=20,30,40
 
-**No source-key credit yet.** Fix literal named \(C=03,X=10,Y\in\{20,30,40\}\), three genuine mixed windows, actual D9 capacity, and one fixed six-point path with weights \(5,6,6,6,5\). Preserve the genuine exterior and physical dual. The actual pure relations \(L_3<U_1,L_4<U_4\) give precisely the four possible exterior words
+**Independent review passed.** The 21 grouped cofactor envelopes, original cut order and true collision factors were reproduced. Original keys are audited separately. Fix literal named \(C=03,X=10,Y\in\{20,30,40\}\), three genuine mixed windows, actual D9 capacity, and one fixed six-point path with weights \(5,6,6,6,5\). Preserve the genuine exterior and physical dual. The actual pure relations \(L_3<U_1,L_4<U_4\) give precisely the four possible exterior words
 \[
 \texttt{LLLLUUUU, LLLULUUU, LLLUULUU, LLLUUULU}.
 \]
@@ -48,4 +48,4 @@ The register shows the common lower envelope inside each role, separated first a
 | 4 | hybBR | 140669 | -38975 / -21743 / -13019 | 66932 |
 | 4 | hybLR | 164507 | -40979 / -35754 / -20982 | 66792 |
 
-The common conservative reserve is **44023** over the displayed scope. Independent review and the source anti-join remain pending.
+The common conservative reserve is **44023** over the displayed scope. The same all-four-cut guard was independently reproduced; the source anti-join is recorded in the crosswalk.
