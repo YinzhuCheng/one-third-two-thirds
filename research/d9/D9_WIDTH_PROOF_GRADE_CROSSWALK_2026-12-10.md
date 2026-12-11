@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,287 / 40,833 / 0 in conservative credit, or 15.14% / 84.86% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,339 / 40,781 / 0 in conservative credit, or 15.25% / 84.75% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -245,3 +245,13 @@ Sorted decimal LF SHA-256: `d64c0095fc98a28e6cfc675ff60094e4fb64a78cebf2b63808a8
 Sorted decimal LF SHA-256: `4031412ffafe6782c61d8d0a38f63b01c18e4fa03aa94f990bbf31a206ccbc79`.
 
 Current conservative W6 grades: **7,287 paper / 40,833 structured finite / 0 original-only**, of 48,120 normalized original proof keys.
+
+
+**W6 true 40, final 52 source keys.** [The full independently accepted proof](./D9_W6_THREE_MIXED_TRUE_30_40_COHERENT_ROW_PAPER_2026-12-11.md) now covers the true four-, five-, and six-extra-slot completions as well as the previously accepted small-inventory case. It combines the coherent actual `01` row with fixed whole-cut endpoint pricing, and derives the five-slot and single six-slot inventories from the two actual capacities. The four- and five-slot strict lower reserve is 4452; the forced six-slot two-cut reserves are 132716 and 111306. Relative to the previous 44-key credit, the following 52 additional native keys are disjoint by their actual greater-than-three shell inventory. They are also outside all earlier proof scopes or exact key lists. The withheld shallow cases remain withheld.
+
+- q3444, written wing: 27673, 27683, 27775, 27867, 27905, 27923, 27985, 27995, 28015, 28145, 28153, 28163, 28183.
+- q4444, written wing: 27674, 27684, 27776, 27868, 27906, 27924, 27986, 27996, 28016, 28146, 28154, 28164, 28184.
+- q3444, physical reflection: 25344, 25348, 25378, 25406, 25414, 25420, 25438, 25442, 25450, 25492, 25494, 25498, 25506.
+- q4444, physical reflection: 25345, 25349, 25379, 25407, 25415, 25421, 25439, 25443, 25451, 25493, 25495, 25499, 25507.
+
+Sorted decimal LF SHA-256: `c1e9d27bdfe5d6687da2ea6a6c782a4e5be5664c87887b84ac804d06a4be2e58`. Current W6 grades: **7,339 paper / 40,781 structured finite / 0 original-only** out of 48,120 original normalized proof keys.
