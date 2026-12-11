@@ -77,3 +77,31 @@ For reproducibility, the table's base is the mandatory atom's exact separated re
 | hybB | 208854,-68178,-72756 | 170568,-54330,-37194 |
 
 All displayed reserves after charges are positive; the smallest displayed residue is 3,742 (hyb_2, actual \((Y,C)\)). The verified proof applies across the stated named left-bearing scope and its physical dual. The 328 source keys retain their structured finite grade until a uniform sign bound replaces the local atom price kernel.
+
+
+## Audited paper room: two actual 11 and exactly one left-bearing 21/31
+
+Keep the same actual C03, X20, Y40, two named 11 and one actual L21/31. Let \(e\in[0,1]\) be the multiplicative weight of the true slot-1 shell of L, one elsewhere. This interpolates between real 21 and real 31, with the same positive measure for all moments. The ten real tapes of the preceding proof still apply; 11 presence makes the last three empty. Separately in every actual tape use the single potential \(d_i=M_{Yi}\), and residual \(r_{ij}=M_{ij}+d_i-d_j\). Freeze C,X,Y,L's actual slots, obtaining \(W=\prod n_g!\) and \(D=\sum_{g\in I_{11}}(n_g+1)\). Restoring both named 11 labels multiplies by \(D(D+1)\); for an existing slot \(p\) toward one 11 the signed multiplier is \((D+1)\sum_{g\in I_{11}}(n_g+1)\operatorname{sgn}(g-p)\). A frozen pair uses the original slot sign with the full mass. Only the freeze with actual L in slot 1 carries \(e\). This yields elementary linear moments for the three score geometries below; the fourth tape \(\texttt{LLLUUULU}\) has exactly half the third tape's displayed quantities since C lies after everybody and has one instead of two real placements.
+
+| tape | \(Z\) | \(d_C,d_X,d_L,d_B\) for an actual 11 \(B\) |
+| --- | --- | --- |
+| separation | \(19264+2586e\) | \(15700+2190e,\ 4496+882e,\ 7432-1410e,\ 10216+1542e\) |
+| first cross | \(5336+774e\) | \(Z,\ 1696+342e,\ 3200-318e,\ 4114+628e\) |
+| second cross | \(1496+260e\) | \(Z,\ 432+108e,\ 680-116e,\ 964+184e\) |
+
+All signs not given in the next display are zero or follow by skew symmetry and equal B rows; in particular Y's whole residual row is identically zero.
+\[
+\begin{array}{c|rrrrrr}
+&r_{XC}&r_{LC}&r_{BC}&r_{XL}&r_{XB}&r_{LB}\\\hline
+s&3536+702e&2996-1014e&4300+716e&1088-294e&1928+378e&352-366e\\
+1&1696+342e&2400-318e&3114+490e&832-114e&1224+246e&150-172e\\
+2&432+108e&680-116e&964+184e&128-36e&240+60e&60-40e
+\end{array}
+\]
+These expressions were independently recomputed from all named slots with the exact factorial identities; there is no choice of optimal price per atom. The same monotonic order \(0=d_Y\le d_X\le d_L\le d_B\le d_C\) holds for \(0\le e\le1\). Define \(R=d_C/Z,\ R_2=(d_B-d_X)/Z\); the first/second and penultimate/last actual labels are all different, giving potential contribution at most \((5R+R_2)Z\). The only available positive residuals charge at most one true incoming C edge, one true X outgoing (apart from its C choice), and one true edge between L and a B. All three C-in entries are positive and \(r_{BC}\) is largest; both non-C X-out entries are positive and \(r_{XB}\) is largest. The last L–B edge can change sign but when positive uses one outgoing L and when negative one incoming L; the two B names cannot use that common head or tail twice. Hence the path score divided by \(Z\) is at most \(5R+R_2+6(c+u+v)\), where \(c=r_{BC}/Z,\ u=r_{XB}/Z,\ v=|r_{LB}|/Z\).
+
+On separation, \((R,R_2,c,u,v)\le(5/6,1/3,1/4,1/8,1/24)\), giving \(H/Z\le7\). On the first, second, and half-scaled third cross it is bounded by \((1,1/2,2/3,1/4,1/16)\), giving \(H/Z\le91/8<12\). Each is an affine comparison on \(0\le e\le1\), so not a full-window sign test. The combined masses of these three cross tapes and the next three possible cross tapes are \(7580+1164e\) and \(924+150e\). They are at most \(0.41Z_{sep}\) and \(Z_{sep}/20\) respectively (check the affine difference). For the latter tapes the trivial \(H/Z\le28\) suffices. Thus the actual cut balance is at least
+\[
+ \left(7-8(41/100)-56/20\right)Z_{sep}=(23/25)Z_{sep}>0.
+\]
+This is a single paper proof for the named one11_1 room and its physical dual, not a claim of paper grade for the other eleven mixed-role rooms.
