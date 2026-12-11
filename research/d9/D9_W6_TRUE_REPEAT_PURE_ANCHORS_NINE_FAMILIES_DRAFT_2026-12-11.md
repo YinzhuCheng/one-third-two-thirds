@@ -147,3 +147,36 @@ A shell segment of \(q\) labels touching a path endpoint costs at most \(6q\), s
  H_x/Z_x\le 6E k+6+1+2\le27/2.
 \]
 Here in separation \(I(10/3-5)\le0\); in the crossed tape \(I(6-5)\le2\). The separator alone has balance at least \(23Z_s/6>0\), and the fixed-path two-tape balance is at least \((23/6)Z_s-(25/2)Z_x=22Z_x>0\). Physical reflection preserves the same named comparison after reversing the path. This proof removes every window-type sign check for family 11 only; the other eight families in this note still have their finite guards.
+
+
+## Migration candidate: C04,10,20 with three right-only mixed windows
+
+This is a separate candidate awaiting independent audit, not credited to a source key. Fix one named path with weights \(5,6,6,6,5\). The three mixed windows consist of 11, a possible further 11 or 12, and a possible 11,12,13, with at most two right-bearing increments and a unique true 13. Real 10 forces the five true tapes \(LLLLUUUU, LLLULUUU, LLLUULUU, LLLUUULU, LLLUUUUL\); a real cut chooses a prefix. Keep actual supports in each. Use the true 11 support as the common core, split 04 by its real core/outer positions, and condition on the number \(k\in\{0,1,2\}\) of mixed names in the true right shell. Both pure-left labels precede the right shell. The core and shell factorial measures factor in this conditional law. All the following numbers refer to unnormalized true mass.
+
+Write \(m=3-k\), \(d=3\) for the first two tapes and \(d=2\) thereafter; \(N=m+d\). Let \(Y=20,X=10,B\) be a core 11-type mixed name, \(C=04\) when in the core. The normalized core signs are obtained by dividing the indicated moments by their same-row \(Z\); \(t=N+2\) when C is in, \(N+1\) otherwise:
+\[
+\begin{array}{c|rrrrrrr}
+ & Z&YX&YB&XB&YC&XC&BC\\
+s,Cin&75+54t&75&75+12t&21+12t&75+30t&45+30t&21+16t\\
+s,Cout&20+15t&20&20+3t&5+3t&&&\\
+j1,Cin&15+6t&15&15+3t&9+3t&Z&Z&9+4t\\
+j1,Cout&10+5t&10&10+2t&5+2t&&&\\
+j\ge2,Cout&6+4t&6&6+t&2+t&&&
+\end{array}
+\]
+To restore actual core mass multiply by \(d^{\overline m}\) times respectively \(N(N+1)/180,N/30,N(N+1)/180,N/30,N/12\). These formulas use normalized Gamma expectations in the shared core, with an independent mean-one private left exponential. Let \(x,y,z\) be the core gaps, \(u\) the independent left gap. The real anchor tilts are \((u+x+y)(x+y)(y+z),(u+x+y)(x+y),(u+x)xz,(u+x)x,(u+x)x\) in table order (omit \(z\) in dimension 2). If \(S\) is core total under the \(S^m\) tilt, the common moment is \(\mathbb E_m(\prod y_i^{a_i}/S^b)=(\prod a_i!)(m+d)^{\overline{\sum a_i-b}}/d^{\overline{\sum a_i}}\). Comparisons in a common slot are averaged to zero, never removed from mass.
+
+For core potential use the actual Y-relative signs or, on \(j1,Cin\), the C-relative signs. Write \(R,R_2,r\) for full range, second range, and sum-of-actual-positive-residual bound (a tail can only have one successor). Respectively the bounds are \((2/3,1/5,1/6),(3/8,1/5,1/19),(1,3/8,1/2),(4/7,1/3,1/7),(5/11,1/5,1/11)\). In the second row at \(k=1\) use \(R+r=43/110\), fourth row at \(k=0\) use \(29/45\); final row at \(k=0,1\) use \(7/15,1/2\). For all Cout rows only \(X\to B\) is a positive residual, with exact numerator \(5,5,2\) respectively. For separation Cin only \(X\to B,X\to C,B\to C\) may be positive, and the two X tails mean the same actual tail, so \(r\le(45+\max(0,21-2t))/Z\). For j1 Cin only \(Y\to X,Y\to B,X\to B\) may be positive; the first two share one actual tail, giving \(r\le(12+2t)/Z\).
+
+There are \(l=k+[Cout]\) actual shell labels. Across core/shell every real edge sign is deterministic. The net forward crossing score is at most 6 from core start to shell finish, reduced to 5 if the last run is one shell label. With same-side ends it is at most 1 (only the end weights differ), and from shell to core it is at most −4. Two disjoint nontrivial core chain segments have distinct actual endpoints; joint potential cost is at most \(6(R+R_2)\). Even with three core chain segments there are at most two nontrivial ones when \(l=2\), and at most one when \(l=3\). Let \(s\) be the two-shell comparison bound; three contiguous shells use the common path bound \(s_3=\max(K_{12}+K_{23},K_{13})\) for their actual ordered-type signs (also bounds any single internal shell edge). Then conditional path score upper bounds for \(l=0,1,2,3\) are respectively
+\[
+ 5R+R_2+6r,\quad
+ \max(5+6R,1+6(R+R_2))+6r,\quad
+ \max(6+6R+5s,5+6(R+R_2),1+6(R+R_2)+6s)+6r,\quad
+ 6+6(R+r+s_3).
+\]
+The first is endpoint telescoping; for \(l=2\) the alternatives distinguish a two-shell suffix, singleton shell ends/runs, or a two-shell internal run. In a two-shell suffix the real shell edge has weight five.
+
+For separated or first cross Cin, \(s\le1/3\); for Cout, \(s\le1/2\) on these two tapes, \(s\le5/7\) on j2 and \(s\le1\) later. The three-shell bounds are \(8/15,8/15,8/11,4/3,4/3\). To verify the shell moments, actual 12,13,Cout supports are \([6],[6,7],[6,8]\) on the first two; \([5,6],[5,7],[6,8]\) on j2; \([5],[5,7],[7,8]\) on j3; \([5],[5,6],[8]\) on j4. For any actual three shell sets \(I,J,K\), the mass is \(|I||J||K|+|I\cap J||K|+|I\cap K||J|+|J\cap K||I|+2|I\cap J\cap K|\); the sign for \(I\to J\) is \(\Lambda(I,J)|K|+\Lambda(I\cap K,J)+\Lambda(I,J\cap K)\), with \(\Lambda\) the difference in the two strict ordered counts. With two shell names simply remove K and its terms. Nested maximum supports can upper bound mass debits only; they do not replace the actual signs. Two 13 labels are impossible.
+
+Substitution gives score upper bounds in order \(k=0,1,2\): separation Cin \((5,10,13)\), Cout \((8,11,12)\); j1 Cin \((9,14,17)\), Cout \((9,13,14)\); j2 Cout \((8,13,14)\); j3 or j4 Cout \((8,14,18)\). True mass bounds in the same order are \((7098,2718,399),(4500,2640,570),(882,342,51),(1620,960,210),(900,936,363),(600,468,99),(300,156,33)\). All mass numbers for \(k=0\) are exact; for negative states \(k>0\) use the maximum true shell support combination available under uniqueness of 13. The separation reserve is at least 82,689. The four optional cross-debts are at most 19,461,15,378,9126,3042 (positive states may be ignored). Thus the whole true prefix balance is at least 35,682. The finite arithmetic consists of the five low-degree core formulas and the elementary two/three-body shell moments, not the old 165 signed support atoms. Only the actual right-only role is covered by this argument.
