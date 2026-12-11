@@ -5,7 +5,7 @@ The six actual windows are \(C=01,X=10,Y=y0\) and three arbitrary genuine mixed 
  28Z-3H\ge2772\quad(y=3),\qquad
  28Z-3H\ge4452\quad(y=4).
 \]
-**Audit status:** the complete 30 proof and the 40 proof for at most three extra slots are accepted; the stronger 40 extension to four, five and six slots on this page is a proof draft until separate independent review. No positional comparison path or original window profile is searched.
+**Audit status:** both complete anchor families are independently accepted. In the 40 proof, the five-slot table sums signed terms that occur together in each forced inventory; it does not turn each term into a separate positive-part charge. A separate frozen-rank reconstruction verifies all four inventories, the two endpoint and row prices, and the unique six-slot chart sums. No positional comparison path or original window profile is searched.
 
 ## 1. A common true-weight calculation and three independent prices
 
