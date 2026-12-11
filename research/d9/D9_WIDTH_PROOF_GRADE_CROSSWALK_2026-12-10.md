@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,765 / 39,355 / 0 in conservative credit, or 18.21% / 81.79% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,775 / 39,345 / 0 in conservative credit, or 18.24% / 81.76% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -622,4 +622,14 @@ The [uniform signed-potential proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_D
 - dual: 1344:50097, 1444:50098, 2344:50099, 2444:50100, 3344:50101, 3444:50102, 4444:50103.
 - written: 2334:86659, 2344:86660, 2444:86661, 3334:86662, 3344:86663, 3444:86664, 4444:86665.
 
-Sorted decimal LF SHA-256: `5907b629c3fd8b21d3458a3f98ed50f610410f8e9c80b9c664886076fe3de113`. Current W6 grades **8,765 paper / 39,355 structured finite / 0 original-only** of 48,120 normalized keys.
+Sorted decimal LF SHA-256: `5907b629c3fd8b21d3458a3f98ed50f610410f8e9c80b9c664886076fe3de113`. At this checkpoint W6 grades were **8,765 paper / 39,355 structured finite / 0 original-only** of 48,120 normalized keys.
+
+
+### True 04,10,20 plus two real 11 and one left-bearing 31: +10 paper keys
+
+The [audited two-sided shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_2026-12-11.md#audited-two-sided-shell-c041020-two-named-11-and-real-2131) keeps the same path, actual 20/left-mix tie on gap 2, and one cap on all inter-group signs. Real 31's total possible shell weight is 4896, giving reserve at least 12,354. Of 20 literal source hits the ten shallow 21 hits are withheld; the ten true 31 keys are new, with zero old or current paper overlap. No right-bearing 12/13 family receives credit.
+
+- dual: 0444:19882, 1444:19883, 2444:19884, 3444:19885, 4444:19886.
+- written: 3333:112548, 3334:112549, 3344:112550, 3444:112551, 4444:112552.
+
+Sorted decimal LF SHA-256: `1ce95dd9c4ccbe5e8c81dd94abfb4a430a1890c5d03c2f6a2a2ebeab4587a749`. Current W6 grades **8,775 paper / 39,345 structured finite / 0 original-only** of 48,120.
