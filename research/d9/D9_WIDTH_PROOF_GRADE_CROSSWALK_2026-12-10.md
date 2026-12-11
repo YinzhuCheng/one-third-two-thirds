@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,099 / 41,021 / 0 in conservative credit, or 14.75% / 85.25% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,147 / 40,973 / 0 in conservative credit, or 14.85% / 85.15% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -212,3 +212,13 @@ Sorted decimal LF SHA-256 of the 48 names: `5cc646b08bbd9762334f44c814792845a668
 
 
 **Native #498 r1/r7: asymmetric (2,1) short rooms retired.** [The actual ordinal-row proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#paper-replacement-at-the-asymmetric-short-root-21) covers all four genuine (h_6=1,2,3,4) rooms with both original roof order and score fixed. Each added real (k) pays for itself on the same (l)-prefix (net at least 99); the four full true lower bounds are 3854, 2956, 3320, 3544. The seven-matrix checkpoint is now historical: only **three shared matrices**, ((h_4,h_5)=(2,2),h_6=2,3,4), remain. #498 is still 9/11 original references pure paper.
+
+
+**W6 current source credit: three shell-bearing mixed names, +48.** [The joint potential and three-shell accounting, §14](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#14-three-shell-bearing-mixed-names-use-one-endpoint-potential-then-count-true-collisions) proves the full two-cut, all-fixed-path target for true `01,10,20` and three actual mixed windows all different from `11` in type (repeated non-`11` types are allowed), with margin at least 336. It uses both real D9 capacities, the full whole-cut potential, and the true repeated-slot multipliers. Pinned bank SHA-256 as above: 48 hits, all new, intersection empty with the 3,659-key old union and all current ID or structural credit buckets. The four genuine nonshallow names and absence of `00`, `30` or `40` in the written pure triple distinguish the other credited scopes; actual reflection is included. Together with §13 this finishes the entire real pure-triple plus three-mixed family, but the 24 shallow names withheld in the preceding entry remain uncredited here.
+
+- q3444, written wing: 27831, 27837, 27887, 27893, 27939, 27941, 27945, 27953, 28107, 28109, 28113, 28121.
+- q4444, written wing: 27832, 27838, 27888, 27894, 27940, 27942, 27946, 27954, 28108, 28110, 28114, 28122.
+- q3444, actual physical reflection: 19617, 19623, 19631, 19637, 19653, 19655, 19659, 19667, 19709, 19711, 19715, 19723.
+- q4444, actual physical reflection: 19618, 19624, 19632, 19638, 19654, 19656, 19660, 19668, 19710, 19712, 19716, 19724.
+
+Sorted decimal LF SHA-256: `23caa040d48ab695be67be256660e9fe6c044711e6211efa9e2e140a9093da58`. The current conservative W6 ledger is **7,147 paper / 40,973 structured finite / 0 original-only**, of 48,120 original normalized proof keys.
