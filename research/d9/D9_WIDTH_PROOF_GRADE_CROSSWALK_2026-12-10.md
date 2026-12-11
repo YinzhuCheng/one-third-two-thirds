@@ -255,3 +255,6 @@ Current conservative W6 grades: **7,287 paper / 40,833 structured finite / 0 ori
 - q4444, physical reflection: 25345, 25349, 25379, 25407, 25415, 25421, 25439, 25443, 25451, 25493, 25495, 25499, 25507.
 
 Sorted decimal LF SHA-256: `c1e9d27bdfe5d6687da2ea6a6c782a4e5be5664c87887b84ac804d06a4be2e58`. Current W6 grades: **7,339 paper / 40,781 structured finite / 0 original-only** out of 48,120 original normalized proof keys.
+
+
+**Native #499 now six of ten original references pure paper.** The new [r5 folded true-hole proof](./D9_W4_NATIVE_499_R5_TRUE_FOLDED_PREFIX_PAPER_2026-12-11.md) preserves literal `012346587`, mode 0, paid `4·64+4·56+78`, and actual `4<8`. It combines true 6-hole scores before judging their (j)-prefix. At (ege4) the deepest late (j) charges are covered by that same true (t)-prefix's compulsory early indices. The proof for (ele3) has just one possible (t=7) charge, paid by the real (t=6) prefix at the same exterior, 012 scaffold and insertion of label 3. This retires r5's final score dependence. Together with r2, r3, r8, r9 and r10, the original native #499 row is **6 paper, 4 structured**. Only r1/r4/r6/r7 remain, using the shared real-signature kernel. The previously shared length-profile kernel for r5/r9/r10 is historical for the whole native row; this is not an ambient width-four ratio.
