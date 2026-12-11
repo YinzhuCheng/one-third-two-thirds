@@ -244,4 +244,23 @@ These are sums of the actual short intervals, not separate tests of true \((y,p,
 \]
 Keeping the mandatory first row and charging every optional negative gives at least \(1590-724-2934-246\). The actual early increment is \(2339\), so at least 25 remains. Ignoring those real row prefixes instead would allow apparent debt that cannot be jointly charged.
 
-Consequently each large-left-root case is bounded below by the guard at \(x=q=3\), with the same \(h,y,p\) and true \(\beta\) clipped at 3 only if necessary. The four remaining small-prefix sign bounds at \(x=q=3\) must still be supplied. This monotone reduction alone does not retire the final large-left-root evidence.
+Consequently each large-left-root case is bounded below by the guard at \(x=q=3\), with the same \(h,y,p\) and true \(\beta\) clipped at 3 only if necessary. The following four core bounds at \(x=q=3\) finish the large-left-root account.
+
+
+### The actual \(x=q=3\) core
+
+Fix the real \(p\) and keep each real \(l\)-prefix together. For \(b=1,\ldots,p\), let \(F_b=\sum_{l=b}^p F\) and \(U_{s,b}=\sum_{l=b}^p U_s\), with the actual named-order interval sums from §5, now \(a=1,2,3,\ k=a,\ldots,3\). Lower-bound the row by \(J_b=F_b+3\sum_s\min(0,U_{s,b})\); this bounds every true \(\beta\) and does not assume cutoff monotonicity on the original room. The actual \(b=1\) row is mandatory, the remaining rows are optional according to the same actual \(y\), and their negative parts are debited at most once. The true early reserves \((78+T-D+U)\) at \(h=1,2,3,4\) are \(4830,4843,4914,5359\), respectively.
+
+Using the single interval sum formula of §5, the guards \(78+T-D+U+J_1+\sum_{b=2}^p\min(0,J_b)\) for actual \(p=1,\ldots,5\) are:
+\[
+ \begin{array}{c|rrrrr}
+h&1&2&3&4&5\\\hline
+1&7401&9108&9891&9380&8717\\
+2&7816&9403&9532&8311&6912\\
+3&8619&10740&10626&7422&2820\\
+4&9766&12391&12193&6631&910
+ \end{array}
+\]
+For example, the tight \(h=4,p=5\) true row vector is \((4043,-3142,-4858,-492,330)\); keeping \(b=1\), debiting the three negative choices and retaining no optional positive credit gives \(910\). Compare this with the invalid operation of taking negative parts of roof cells before summing their real \(l\)-row. The four core computations were independently reconstructed from the genuine tied roof orders. No original exterior or original rectangle is searched for the sign.
+
+Thus §6 plus this core covers every native long-root case with \(x\ge3\). With §5, **the 576 historical long-root rectangle verdicts are no longer needed for the original long-root branch**. This removes that entire signed guard, not the independent short-root finite evidence that may still be needed for the complete r1/r7 reference.
