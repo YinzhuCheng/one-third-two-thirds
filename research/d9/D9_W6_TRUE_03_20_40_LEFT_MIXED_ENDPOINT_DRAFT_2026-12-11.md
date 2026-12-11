@@ -133,3 +133,36 @@ Remaining tapes 5/6 have masses \(214+45e,74+15e\) and use only trivial path bou
  =\tfrac{29}{80}Z_s>0.
 \]
 This is a candidate room-only paper proof, not yet independently accredited.
+
+
+## Candidate uniform paper room: actual 11,13 and one left-bearing 21/31
+
+This uses a continuous genuine-slot bound, rather than the older complete-shape sign floor. Retain the same real \(C=03,X=20,Y=40,L=21/31,B=11,A=13\), the true slot-1 weight \(0\le e\le1\) for L, and the shared true factorial moments from the preceding room. Use the same one-real-anchor potential \(d_i=M_{Yi}\), with \(r_{ij}=M_{ij}+d_i-d_j\) on each tape. Let
+\[
+ a_i=\max\bigl(0,\max_{j\notin\{C,A\}}r_{ij}\bigr),\quad c=\max_i(r_{iC})_+,\quad
+ b=\sum_i a_i+\max_i(r_{iA}-a_i)_+ .
+\]
+This prices A once above the actual predecessor's own reserve and C once independently. It is a valid price even when the same actual source competes for the two heads; overcount is conservative. In particular
+\[
+ b=\max\Big(\sum_i a_i,\ \max_i(r_{iA}+\sum_{k\ne i}a_k)\Big)
+\]
+is convex in \(e\) because every named \(r_{ij}\) is affine. The potential price \(P=5\operatorname{rng}(d)+\operatorname{secondrng}(d)\) is convex too: it is the largest linear four-distinct-endpoint potential over all ordered roles. The unconditional tape balance bound \(F=28Z-3(P+6b+6c)\) is therefore **concave on the whole interval**, not just a claim about two separately signed windows.
+
+There are two genuine fixed endpoint regimes. In separation, \(Y,C\) stay true extrema for the whole interval, by the affine comparisons of \(d\). Let \(\delta=\min(\min_{i\ne Y}(d_i-d_Y),\min_{i\ne C}(d_C-d_i))\), which is concave. If the actual endpoints are not \(Y,C\), the potential loses at least \(4\delta\) compared to \(P\), using the same end-range argument as in the shared-shell price. Thus add \(12\delta\) to the separation lower bound. For actual \(Y,C\), the head C can only have an actual incoming edge of weight five; add \(3c\) to the separation lower bound. This is concave *after combining* the C discount with the old cost \(6c\): it is just \(5c\). Keep the base guard unchanged on the six other possibly nonempty tapes; tails with actual 11 empty remain zero. In both regimes every real cut keeps the adjusted separated balance. Dropping positive cross terms gives a uniform concave lower function, since the minimum of zero and a concave cross balance is concave. Its two endpoint values suffice, independent of how any legal cut discards actual tapes.
+
+Here the simple true-insertion coefficients needed at the affine interval endpoints are:
+\[
+\begin{array}{r|rr}
+ & F(0)&F(1)\\\hline
+0&131224&149314\\
+1&-64378&-72574\\
+2&-28500&-33820\\
+3&-14250&-16910\\
+4&-26748&-30102\\
+5&-9056&-10580\\
+6&-4528&-5290\\\hline
+\delta\text{ in sep}&4556&5088\\
+c\text{ in sep}&6364&7476
+\end{array}
+\]
+They follow from the exact two-focal cofactor in the preceding section, with \(A=I_{13}\), keeping the same true shell weight in mass and both sides of every comparison. As checks, the separation potential vector at endpoints (C,X,Y,L,B,A order) is \((21456,6212,0,10096,14008,16900)\), then \((24586,7490,0,8158,16222,19498)\); separation masses are 25948 and 29590. The unadjusted signed all-debt lower endpoints are −16236 and −19962. After the non-special endpoint rebate they are at least 38,436 and 41,094; after the special endpoint rebate they are at least 2856 and 2466. Hence the continuous bound gives a uniform minimum at least 2466. This test only concerns the endpoints of **one** concave shell parameter on a fixed actual path, with a common separately proven sign formula; it does not re-price the path by tape or sign any original legal cut. No source credit claimed before independent review.
