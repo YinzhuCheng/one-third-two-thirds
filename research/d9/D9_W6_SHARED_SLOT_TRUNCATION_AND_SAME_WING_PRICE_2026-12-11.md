@@ -211,3 +211,25 @@ The four spectator positions outside \(3,4,5\), at 3, at 4, at 5 give respective
 **A fixed-path crossed bound.** Use one actual \(X\) for the directed potential in the true crossed measure. All three identical windows have zero potential and all their incident residuals vanish by named exchangeability. Remaining residuals are directed triangles with an actual \(X\) as the third label. The cyclic sum of three signed comparisons in a complete order is \(+1\) or \(-1\); this gives absolute mean at most 1 under the true measure including all tied-gap orders. Three exceptional labels can have at most two edges in the real path, with cost at most 12. The potential telescopes to at most \(6\cdot2=12\). Thus \(H_{\rm x}\le24Z_{\rm x}\) and its entire signed debt is at most \(44Z_{\rm x}\), if it owes at all.
 
 The separated paper bound of §7 gives \(S_{\rm sep}>7Z_{\rm sep}\). If the crossed word is actually admissible, its debt is covered once with remaining margin at least \((105/2-44)Z_{\rm x}>0\). If the cut removes it, no debt is drawn. No cut, path or source-score table is used. Original nonseparated key deduplication is a separate audit.
+
+
+## 9. Two equal low pure windows and a third different one, in separation
+
+With true \(C=01,\ L=30/40\), any one actual mixed \(A=ab\) of depth at most four, and true pure marks \(X,X,Y\) with \((X,Y)=(10,20)\) or \((20,10)\), every fixed named path has \(H/Z<9<28/3\), including its physical dual. This does not prove an interleaved cut or assert net source-key credit.
+
+Use one actual \(X\) for the directed potential, and keep the independent potential of the genuine \(Y\). Write \(s=z+x,S=s+v,L=S+w+\ell\), with \(z,x,v,w\) four true consecutive central/left gaps and \(\ell\) farther left of shape \(k-2\), \(k=d-1\in\{2,3\}\). Put \(I=s+[a\ge2]v+[a=3]w,\ A=I+y+T\), with actual excess-right Gamma shape \(t=b-1\), \(0\le t\le3-a\). The true weight is \(LACYX^2\). The same displayed factor \(w\) in two windows at \(a=3\) is a genuine shared gap and uses its true second moment.
+
+After canceling the two active factors from that true product, insert the signed kernels \(LA-I^2, U(L-U), UC-z^2, C(I-z-T)\) for \(L\to A,L\to U,U\to C,A\to C\) respectively (\(U=X,Y\), and also \(U=L\) for the third). For \(A\to U\) the kernel is \(U(I-U-y-T)\) if \(U\subset I\), with the inclusive equal-window endpoint case admitted, and otherwise \(-(UA-I^2)\). The \(20\to10\) kernel is \(sv\). All use the original factorial functional and actual endpoint comparisons. Collect \(D_i=M_{iX}\), \(E_{ij}^{\rm raw}=M_{ij}-D_i+D_j\); both \(X\) labels have zero incident residuals. Here \(C\) gives the least \(D_i\) and \(L\) the greatest. Define \(W=\max D-\min D+\sum_{\{i,j\}\subset\{L,A,C,Y\}}|E_{ij}^{\rm raw}|\). Actual endpoint telescoping and charging each distinct unordered edge at most once give \(H\le6W\).
+
+Here are the resulting symbolic coefficient vectors in \(1,k,t,kt\), obtained from those kernels, not from fit values of old scores. Only the residual \(A,C\) in the \(20,1\) range may change sign; its two signs give the two pieces of \(W\).
+
+| \(X\), left depth of \(A\) | \(Z\) | \(W\) |
+|---|---|---|
+| \(10,1\) | \(4536,696,582,102\) | \(3016,1780,772,412\) |
+| \(10,2\) | \(5340,816,582,102\) | \(4292,2028,772,412\) |
+| \(10,3\) | \(6024,918,582,102\) | \(5680,2236,772,412\) |
+| \(20,1\) | \(5548,854,740,130\) | max of \(2388,2504,-126,414\) and \(2068,2460,778,578\) |
+| \(20,2\) | \(6790,1040,740,130\) | \(3310,2954,778,578\) |
+| \(20,3\) | \(7660,1170,740,130\) | \(4926,3272,778,578\) |
+
+For the \(10\) lines the \(t\)-slope of \(9Z-6W\) is \(606-1554k<0\); for the usual \(20\) pieces it is \(1992-2298k<0\); for the first \(20,1\) piece the slope \(7416-1314k\) is positive. The resulting lower \(k\)-slopes are nonpositive at the respective selected \(t\). Thus \(9Z-6W\) is bounded below in these six ranges by \(1368,3780,4674,6498,11256,12078\), respectively. No actual path or original configuration table is scanned. The inequality does not identify \(Y\) with \(X\), nor does it manufacture a central \(00\).
