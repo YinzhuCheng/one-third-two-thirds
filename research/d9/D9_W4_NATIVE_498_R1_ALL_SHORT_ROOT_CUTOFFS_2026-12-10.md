@@ -92,3 +92,35 @@ Consequently \(p=1\) gives at least 883, and every \(p\ge2\) gives at least \(88
 **Initial true \(k=1,2\) and disjoint reserves.** For these mandatory \(k\)'s, using the same six named orders with actual \(a\le k\), the first column and the \(p=5\) lower sum are respectively \((1381,980),(1744,59),(2060,127),(2376,195)\) for \(h=1,2,3,4\). One way to evaluate these is to split \(l=1,2\) and \(3\le l\le5\) at \(l=h\). Above \(l=2\) the forward-only coefficients do not increase the prefix: both evaluated sums, or their shared lower bound by cell, give nonpositive optional columns. For explicit arithmetic, the \(k=1,2\) combined lower columns are \( (1381,565,-322,-322,-322)\), \( (1744,385,-690,-690,-690)\), \( (2060,545,-894,-792,-792)\), and \( (2376,705,-996,-996,-894)\). These are the two mandatory ordinal rows calculated from the score identity, not minima over any external cutoff vectors; \(p=2,3,4\) need no separate sign decision. Hence the four true \(q=2\) prefix floors are \(980,59,127,195\). Combining them only once with the real, disjoint \(78+T-D+U\) above, whose respective uniform floors for \(q\ge2\) are \(2874,2897,3193,3349\), gives at least \(3854,2956,3320,3544\). Larger actual \(q\) can only add the self-paid amount already proved. The original early reserves are used without changing their true \(q,p\) applicability.
 
 The four \((2,1)\) obligations are paper-replaced. With both \((1,2)\) low obligations and the earlier high and long reductions, the shared r1/r7 dependency is now only the three \((2,2),h=2,3,4\) matrices. The two original references do not yet become overall paper.
+
+
+## The last equal-short-root guard
+
+For the true \((x,y)=(2,2)\), \(h=2,3,4\) keep the same genuine outer tape. Then \(p,q\ge2\). Apply the true-prefix first-base reduction as before. The remaining real \(\beta\) is \(0,1,2\). After summing the legal true orders of any group, write its three scores as \(F,F+U,F+U+V\), with \(F=\sum(8K+27N+3P+9)\), \(U=3\sum(K-P)\), and \(V=3\sum_{a=b=2}(K-2P)\). The only \(s=2\) room is \(a=b=2\) because these are the genuine two positive cutoffs. This preserves the same real \(p\), and the actual \(\beta\) never changes within a score. When combining disjoint rows we may lower-bound each real row by the minimum over these three scores.
+
+**Added \(k\ge3\) rows.** For \(l\ge3\), the forward and reverse orders are identical to the \(y=1\) list for \(b=1\). For \(b=2,a=1\) add forward \(4578\) and reverse \(4587\); for \(a=b=2\) add forward \(4578,5478\), and reverse \(4587,5487\). Forward is legal at \(l\ge k\), reverse at \(l\le k\), both at equality. At \(l\ge3\) there is no \(4758\) or \(5847\). Within this cell \(N=3+h+[k\le h]+[l\le h]\) is common to all \(a,b\) (both are at most 2). Put \(f=\min(N,k+3)\), \(r=\min(N,k+4)\).
+
+The forward six have \(\sum Q=-24,\sum L_5=18,\sum L_7=6f\). They therefore satisfy
+\[
+ F_f=1332-30N-288f<0,\qquad U_f=3(-24N+168-36f)<0,\quad V_f=3(-8N+67-12f)<0
+\]
+since \(N,f\ge5\). For the reverse six, \(\sum Q=12,\sum L_5=18,\sum L_7=6r\). Using \(r\le N\le9\), their \(F_r\ge1440-30N\), \(F_r+U_r\ge1836-102N\), and \(V_r\ge3(43-8N)\), so each of the three reverse scores is positive. Thus the same actual \(p\)-prefix grows for \(3\le l<k\) and falls for \(l>k\), with just one tie increment of arbitrary sign. Its minimum on \(2\le p\le5\) is at 2 or 5. This is for each fixed true \(\beta\).
+
+Evaluate the two endpoint sums with that same \(\beta\) and only then take their minimum over \(0,1,2\). At \(l=1\) use only \(b=1\); at \(l=2\) allow \(b=2\), with the newly enabled \(5847\) in its \(a=b=2\) block; the \(b=1\) orders remain as in the preceding proof. For independent reproduction, at \(l=2\), list the allowed orders for \((a,b)=(1,1),(1,2),(2,1),(2,2)\):
+- \(k=1:\ (4758,4578,5478), (4758), \varnothing,\varnothing\);
+- \(k=2:\ (4578,4587,5478,5487), (4758,4578,4587), (5478,5487,5847),\) all six;
+- \(k\ge3:\ (4587,5487),(4587),(5487,5847),(4587,5487,5847)\).
+
+The forward/reverse rules on \(l\ge3\) above, intersected with the genuine \(l\)-interval, give the rest. The following explicit paired sums after the common-\(\beta\) lower choice are obtained by substituting the formulas, splitting at \(l=h,k\) and using interval lengths:
+ 
+| \(h\) | \(k=3\) | \(k=4\) | \(k=5\) |
+|---|---:|---:|---:|
+| 2 | (2844,1920) | (2844,4008) | (2844,6096) |
+| 3 | (3492,444) | (2745,2415) | (2745,4935) |
+| 4 | (4104,993) | (3393,1803) | (2646,3774) |
+
+Each real added row therefore pays itself by at least 444 after all true \(l\)'s have been combined. No early reserve is allocated to an added row.
+
+**Mandatory \(k=1,2\) and the two actual early roots.** With these \(k\)'s, \(l\ge3\) permits only the same fixed forward orders; substituting the legal \(a\le k,b\le l\) roof orders gives all true \(l\ge3\) increments negative for all \(\beta\). For reproducibility, the coefficient triples \(F,U,V\) for \(l\ge3\), combined over the mandatory \(k\)'s, depend only on \(l\le h\): they are \((-372,-810,-162)\) when \(h=2\); \((-684,-1170,-252),(-528,-990,-207)\) when \(h=3\) and \(l\le h,l>h\), respectively; \((-840,-1350,-297),(-684,-1170,-252)\) for \(h=4\). Thus \(p=5\) is a common lower bound on the actual mandatory prefix. The remaining \(l=1,2\) additions follow from the six literal orders with true tied ranks. Over \(l=1,\ldots,5\) the coefficient triples are \((2604,-3510,-666),(2550,-4320,-864),(2496,-5130,-1062)\). The lower sums are respectively \(-1572,-2634,-3696\) with the true \(\beta=2\) lower choice. The decrements or the prefix minima of the old three matrices are not used.
+
+Apply the original disjoint \(78+T-D+U\) (here \(U\) in that expression denotes the early-roof reserve) at the actual \(q\). Its lower limits for \(h=2,3,4\) are \(2897,3193,3349\); for \(h=4,q\ge3\) it is at least 4936. The only branch requiring the sharper early-5 bound is \(h=4,q=2\). There the [original early-5 scalar improvement](./D9_W4_NATIVE_498_R1_BOTH_ROOT_CUTOFFS_TWO_COMMON_GUARD_2026-12-10.md#three-residual-guards-paid-by-the-real-two-early-roof-family) substitutes 963 for 78 without using the real \(T\) or \(U\) suppliers or the both-late rows. The latter bound is (3612-345-2136-168=963); it omits the both-roots-early (T) bank and the two-early-roof (U) bank entirely. The resulting floors are at least \(1325,559,538\) for \(h=2,3,4\); for \(h=4,q\ge3\) the base alone with the real early account is at least 1240. Thus the three equal-short-root obligations can be removed without replaying any of the original \(5\times5\) sign matrices. These are local native proof grades; transport to r7 uses the full original actual isomorphism, not an internal reflection.
