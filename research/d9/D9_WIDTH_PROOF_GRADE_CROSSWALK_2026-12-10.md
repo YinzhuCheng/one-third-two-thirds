@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,963 / 41,157 / 0 in conservative credit, or 14.47% / 85.53% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,979 / 41,141 / 0 in conservative credit, or 14.50% / 85.50% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -177,3 +177,10 @@ Sorted decimal LF SHA-256 `57d87e8f24f8f7e683267bbdee89df15a92f59ded4eb090ed79ac
 - q4444: 12943,12945,12949,12951,12955,13071,13073,13077,13079,13083,17189,17191,17195,17197,17201,17317,17319,17323,17325,17329,27266,27270,27322,27326,27374,27378,27382,27386,27390,27396,27934,27938,28102,28106,28224,28228,28232,28236,28240,28246 (sorted decimal LF SHA-256 `70187070a553b2a55d397401e12bd1b27e79c53ea4c630dc956a292706cc7d01`).
 
 Current conservative totals: **6,963/48,120** pure paper, 41,157 structured finite, zero original-only.
+
+**W6 no-repeat pure lows, +16.** The [two-real-anchor paper argument, §11](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#11-no-repeated-low-pure-window-use-two-actual-labels-as-a-common-potential) applies to the actual distinct window labels 01,40,10,20,30 and one allowable mixed window, including physical dual. Source rejoin on SHA `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`: ten original hits per cut, none in the old 3,659-key union or the current explicit ID sets. Withhold all four historical A11 candidates. Actual remaining IDs:
+
+- q3444: 18115,18121,18123,18127,27961,28129,28271,28291.
+- q4444: 18116,18122,18124,18128,27962,28130,28272,28292.
+
+Sorted decimal LF SHA-256 of the 16-key union `7b50988676d2f6974eb2b57fec39047f69b15471c06d5e98ea47ccb0017347ac`. These all have distinct true low pure types, unlike §§7–10. Conservative totals: **6,979/48,120** pure paper, 41,141 structured finite, zero original-only.
