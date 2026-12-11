@@ -222,3 +222,6 @@ Sorted decimal LF SHA-256 of the 48 names: `5cc646b08bbd9762334f44c814792845a668
 - q4444, actual physical reflection: 19618, 19624, 19632, 19638, 19654, 19656, 19660, 19668, 19710, 19712, 19716, 19724.
 
 Sorted decimal LF SHA-256: `23caa040d48ab695be67be256660e9fe6c044711e6211efa9e2e140a9093da58`. The current conservative W6 ledger is **7,147 paper / 40,973 structured finite / 0 original-only**, of 48,120 original normalized proof keys.
+
+
+**Native #498 current grade: 11/11 original references pure paper.** The [last equal-short-root proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#the-last-equal-short-root-guard) retires all three remaining shared matrices, retaining the exact native reference, actual exterior tape and signed comparison. The strict paper margins for (h_6=2,3,4) are at least 1325, 559, 538. Together with the existing zero/long/other short roots, this makes r1 fully paper. The whole-core [physical transport of r7](./D9_W4_NATIVE_498_R7_TRUE_CHAIN_AUTOMORPHISM.md) then makes r7 pure with no independent finite kernel. Previously paper r2–r6 and r8–r11 are unchanged. This is only the original eleven-reference row, not ambient width four or nearby #499.
