@@ -1,6 +1,6 @@
-# Draft for independent audit: C03/X30/Y40, one or two net heads
+# Paper theorem: C03/X30/Y40, one or two net heads
 
-**Do not credit source keys yet.** Fix genuine \(C=03,X=30,Y=40\), three real mixed windows, a single original named path with edge weights \(5,6,6,6,5\), D9 capacity and the true factorial law. Physical dual transports the actual exterior and named path.
+**Independent review passed.** The genuine tape geometry, both actual endpoint price regimes and the 12 compact cofactor envelopes were reproduced. Original proof keys are audited separately. Fix genuine \(C=03,X=30,Y=40\), three real mixed windows, a single original named path with edge weights \(5,6,6,6,5\), D9 capacity and the true factorial law. Physical dual transports the actual exterior and named path.
 
 The pure windows impose \(L_1<U_1,L_4<U_4\). Each of the 20 true exterior words is uniquely determined by \((a,b,c)\), the counts of lower points before \(U_1,U_2,U_3\), for \(1\le a\le b\le c\le4\). The actual cut is a componentwise lower bound on these counts. It includes the separated order. Type \(31\) is impossible from the actual \(30\) and \(40\) using \(n_3=f_4=1\) in \(n_3+f_3+f_4\le2\); if \(b=1\), true \(11,21\) are empty and capacity forbids three right-bearing names, making that tape empty. Other early tapes can have real weight and are not deleted. The ordered tape register is `LUUULLLU`, `LUULULLU`, `LUULLULU`, `LUULLLUU`, `LULUULLU`, `LULULULU`, `LULULLUU`, `LULLUULU`, `LULLULUU`, `LULLLUUU`, `LLUUULLU`, `LLUULULU`, `LLUULLUU`, `LLULUULU`, `LLULULUU`, `LLULLUUU`, `LLLUUULU`, `LLLUULUU`, `LLLULUUU`, `LLLLUUUU`. A mixed \(ab\) always occupies its actual window interval from \(L_{4-a}\) to one before \(U_{b+1}\). In particular actual right slots 6/7 and \(C03@7\) collisions stay in exact weights.
 
@@ -39,3 +39,5 @@ hybL13 41368,101498 [[0,0],[0,0],[0,0],[0,0],[-963,-873],[-1901,-1771],[-4861,-4
 ```
 
 The limiting group is L,B,T with non-extreme fixed endpoints: reserve **2816**. The actual right head must be left separate from C in the four no-11 hard groups; charging it twice is a failure of a relaxed bound, not a fixed-path counterexample.
+
+In the four two-head families the one-head relaxed bound can actually fail (original-scale deficits 52080,15628,28368,21914); this is a pricing obstruction, not a failure of the fixed-path inequality. Both net columns are necessary for this common guard.
