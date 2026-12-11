@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,483 / 40,637 / 0 in conservative credit, or 15.55% / 84.45% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,627 / 40,493 / 0 in conservative credit, or 15.85% / 84.15% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -269,4 +269,18 @@ Sorted decimal LF SHA-256: `c1e9d27bdfe5d6687da2ea6a6c782a4e5be5664c87887b84ac80
 - q3444, physical reflection: 19946, 19958, 19973, 19976, 19982, 20043, 20046, 20052, 20116, 20119, 20125, 20137, 20298, 20307, 20368, 20377, 20441, 20444, 20450, 20462, 20684, 20687, 20693, 20705.
 - q4444, physical reflection: 19947, 19959, 19974, 19977, 19983, 20044, 20047, 20053, 20117, 20120, 20126, 20138, 20299, 20308, 20369, 20378, 20442, 20445, 20451, 20463, 20685, 20688, 20694, 20706.
 
-Sorted decimal LF SHA-256: `2e2596ae58e42cfe54c4b3ca4d4f619e10296a1b8b83e3b183191f37e0a0c0f7`. Current W6 grades **7,483 paper / 40,637 structured finite / 0 original-only**, of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `2e2596ae58e42cfe54c4b3ca4d4f619e10296a1b8b83e3b183191f37e0a0c0f7`. At that checkpoint the W6 grades were **7,483 paper / 40,637 structured finite / 0 original-only**, of 48,120 normalized original keys.
+
+
+### True 02/10/30 and three mixed windows: three genuine prefixes, net +144 paper keys
+
+The [fixed-path proof](./D9_W6_TRUE_02_10_30_SHARED_C_HEAD_DRAFT_2026-12-11.md) passed independent review. It keeps the same true weight, all actual exterior orders within each of the three source cuts, the genuine third-chart slot 5, and uses the actual incoming head C at most once in the residual path charge. Its uniform bound is H ≤ (139/15) Z and 28Z−3H ≥ Z/5. Physical dual included. The 180 source hits have 36 shallower keys conservatively withheld. The 144 credited original IDs are:
+
+- physical dual 2444: 23236,23248,23263,23266,23272,23333,23336,23342,23406,23409,23415,23427,23588,23597,23658,23667,23731,23734,23740,23752,23974,23977,23983,23995.
+- physical dual 3444: 23237,23249,23264,23267,23273,23334,23337,23343,23407,23410,23416,23428,23589,23598,23659,23668,23732,23735,23741,23753,23975,23978,23984,23996.
+- physical dual 4444: 23238,23250,23265,23268,23274,23335,23338,23344,23408,23411,23417,23429,23590,23599,23660,23669,23733,23736,23742,23754,23976,23979,23985,23997.
+- written orientation 3344: 53883,53904,53937,53949,53961,54021,54033,54045,54129,54141,54153,54183,54297,54321,54381,54405,54489,54501,54513,54543,54741,54753,54765,54795.
+- written orientation 3444: 53884,53905,53938,53950,53962,54022,54034,54046,54130,54142,54154,54184,54298,54322,54382,54406,54490,54502,54514,54544,54742,54754,54766,54796.
+- written orientation 4444: 53885,53906,53939,53951,53963,54023,54035,54047,54131,54143,54155,54185,54299,54323,54383,54407,54491,54503,54515,54545,54743,54755,54767,54797.
+
+Sorted decimal LF SHA-256: `d5bc01003a5b5968250afe9b47fc12e3b7c7de83d92b9ca9f7e928786f6a2759`. Current W6 grades **7,627 paper / 40,493 structured finite / 0 original-only** out of 48,120 normalized original keys.
