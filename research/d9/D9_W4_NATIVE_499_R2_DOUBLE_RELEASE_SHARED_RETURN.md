@@ -1,5 +1,7 @@
 # Native width 4, §5.1 record #499 reference 2: signed double-release columns and a shared true 3-return
 
+> **Dependency update:** [The symbolic sign replacement](./D9_W4_NATIVE_499_R2_PAPER_SIGN_REMOVAL_2026-12-11.md) proves the local bounds used below without a 5124-profile check. This note remains the original true-slot and 3-return derivation; its finite verifier is historical for r2.
+
 **Result:** structured mixed (small five-length local column kernel plus a paper same-exterior repair), not a full source-cutoff scan or an all-paper claim. For each *fixed exterior linear extension*, the complete \(3(N_{54}+N_{78})-2N\) aggregate is at least **108**. Here \(N_{uv}\) counts the event \(u<v\). This note adds only native #499 reference 2; refs 3 and 8 were separately proved. Of the eight remaining when this task began, the true named scores have no further exact duplicate.
 
 ## Native source
