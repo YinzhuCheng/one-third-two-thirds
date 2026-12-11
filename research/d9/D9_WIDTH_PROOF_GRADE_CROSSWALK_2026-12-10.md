@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,711 / 39,409 / 0 in conservative credit, or 18.10% / 81.90% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,881 / 39,239 / 0 in conservative credit, or 18.46% / 81.54% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -432,4 +432,30 @@ The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_D
 - written orientation 2244: 90131,90963,91044,91773,91818,91908,94322,94362,94412,94512.
 - written orientation 2224: 94320,94360,94410,94510.
 
-Sorted decimal LF SHA-256: `e0cf130b44d59b142fa9fdb51214334fc819f538c4a37967ac595a8c6709c2e9`. Current W6 grades **8,711 paper / 39,409 structured finite / 0 original-only** out of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `e0cf130b44d59b142fa9fdb51214334fc819f538c4a37967ac595a8c6709c2e9`. At that checkpoint W6 grades were **8,711 paper / 39,409 structured finite / 0 original-only** out of 48,120 normalized original keys.
+
+
+### True 02/30/40 three-mixed family, all ten cuts: net +170 paper keys
+
+The [audited true-capacity transfer](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#audited-transfer-literal-023040-all-ten-true-cuts) is appended to the same incoming-head proof. True 30 and 40 exclude 31; the earliest crossed word is structurally empty and remaining actual tapes retain their precise weights. Eight coherent envelope roles give a universal strict balance 5769, with all actual cuts and physical dual. Of 290 original hits, 120 all-shallow keys are conservatively withheld; the following 170 depth-four keys are new after the paper-bank anti-join.
+
+- written orientation 1344: 55622,55853,56187,56418,56785,56840,57315,58779,59467,60908,60980.
+- written orientation 1444: 55623,55854,56188,56419,56786,56841,57316,58780,59468,60909,60981.
+- written orientation 2344: 55624,55855,56189,56420,56787,56842,57317,58782,59470,60911,60983.
+- written orientation 2444: 55625,55856,56190,56421,56788,56843,57318,58783,59471,60912,60984.
+- written orientation 3344: 55626,55857,56191,56422,56789,56844,57319,58784,59472,60913,60985.
+- written orientation 3444: 55627,55858,56192,56423,56790,56845,57320,58785,59473,60914,60986.
+- written orientation 4444: 55628,55859,56193,56424,56791,56846,57321,58786,59474,60915,60987.
+- written orientation 1244: 58778,59466,60907,60979.
+- written orientation 2244: 58781,59469,60910,60982.
+- physical dual 2334: 78073,78087,78277,78291,78630,78644,78672,79146,79671,79689,79725.
+- physical dual 2344: 78074,78088,78278,78292,78631,78645,78673,79147,79672,79690,79726.
+- physical dual 2444: 78075,78089,78279,78293,78632,78646,78674,79148,79673,79691,79727.
+- physical dual 3334: 78076,78090,78280,78294,78633,78647,78675,79149,79674,79692,79728.
+- physical dual 3344: 78077,78091,78281,78295,78634,78648,78676,79150,79675,79693,79729.
+- physical dual 3444: 78078,78092,78282,78296,78635,78649,78677,79151,79676,79694,79730.
+- physical dual 4444: 78079,78093,78283,78297,78636,78650,78678,79152,79677,79695,79731.
+- physical dual 2234: 79144,79669,79687,79723.
+- physical dual 2244: 79145,79670,79688,79724.
+
+Sorted decimal LF SHA-256: `352cd6b2f703e637c015b95f55f186c266eb0e4f3d34ee111b73fc2276d431f1`. Current W6 grades **8,881 paper / 39,239 structured finite / 0 original-only** out of 48,120 normalized original keys.
