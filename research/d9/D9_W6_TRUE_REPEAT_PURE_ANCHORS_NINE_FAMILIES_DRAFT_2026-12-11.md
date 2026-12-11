@@ -183,3 +183,10 @@ Substitution gives score upper bounds in order \(k=0,1,2\): separation Cin \((5,
 
 
 **One-left migration boundary (local identity only).** Across the five 10-gated tapes the pure 20 may use gap 2 outside the common 11 core. If the same named 20 is already there, the left shell of actual 21 has insertion mass 2 and directed sign zero against 20. In actual 31 the left shell uses gaps 1 and 2, so the mass is 3 and the directed sign 31-before-20 is 1/3; the only forward unit is gap 1 and the two tied units cancel. If 20 stays in the core, these respective masses are 1 and 2, with deterministic forward sign. These local factors do not by themselves prove the one-left path inequalities. Keep this state in the same core/shell account rather than reusing a right-only bound.
+
+
+For a later three-group version, deterministic inter-group edge signs have a useful exact accounting identity. Index the left shell, shared core and right shell by \(0,1,2\). Along a fixed named path with first and last groups \(s,t\), the sum of unweighted *inter-group* signs is
+\[
+ t-s+N_{2\to0}-N_{0\to2}.
+\]
+It follows by telescoping ordinary group differences: the only disagreements with the sign are direct jumps between the two extreme groups. Since a direct \(2\to0\) edge has one distinct right source and one distinct left destination, \(N_{2\to0}\le\min(n_2-[t=2],n_0-[s=0])\). For the fixed weights \(5,6,6,6,5\), multiply the displayed sign sum by six and subtract exactly the sign of each actual end edge if that edge crosses groups. Same-group edges stay in their own conditional true signed moment; this is not an independent upper budget for each group's extreme. The identity gives a candidate extension for one left-bearing mix, but no extra source credit here.
