@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,723 / 41,397 / 0 in conservative credit, or 13.97% / 86.03% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,759 / 41,361 / 0 in conservative credit, or 14.05% / 85.95% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -23,6 +23,10 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 6/9 paper (66.67%; widths 2,3,7,8,9,10), 1/9 structured finite (11.11%; 6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Most recent audited increment
+
+**W6 shared-left 31→21 with an actual far pure window, +36.** [The same true price theorem, §6](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) reprices the released support and the actual first-edge discount. Separate paper and source checks cover all six type groups \\(L=30/40, B=11/12/13\\), six q4444 keys each. Net original IDs: 3291, 3302, 3305, 3357, 3368, 3371, 3746, 3757, 3760, 3812, 3823, 3826, 5566, 5577, 5580, 5632, 5643, 5646, 9714, 9716, 9750, 9752, 9778, 9780, 9964, 9966, 10084, 10086, 10168, 10170, 10719, 10721, 11049, 11051, 11259, 11261. Sorted decimal LF SHA-256: `e284a5d6421d14a53816e3279c29097a3e81f4567332029b2d2885da2b7a6516`. All keep a genuine 21 on the pure wing; previous 31 groups are disjoint. The conservative paper total is **6,759/48,120**, with 41,361 structured finite and no original-only remainder. This does not include a new credit for the one-mixed extension.
+
+**W4 #498 r8: complete zero-right-cap line transferred to paper.** [The paper supplement at the original signed score](./D9_W4_NATIVE_498_R8_SHARED_PRIVATE_SLOT_GUARD.md) preserves the native mode 0 reference, all true placements and actual named end scores. For \\(h_8=0\\) and \\(1\le h_6=e\le4\\) the score divided by three is at least \\(590-60e\\) on each true exterior word. This retires 252 of 620 old roof shapes; 368 still use the shared finite guard. These are shape obligations, not a whole-width denominator, and r8 remains mixed.
 
 **W6 same-wing pure and actual private-right truncation, +22.** The [true shared-slot theorem](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) treats 13→12/11 using each truncated family's own measure. The source replay matched 24 genuine q4444 whole keys in the 30/40 and 11/12 product. Original keys 3292 and 9722 already have old no-table support and are withheld. The remaining disjoint credits are 4, 6, 6, 6, namely 3309, 3358, 3375, 3747, 3764, 3813, 3830, 5567, 5584, 5633, 5650, 9725, 9758, 9761, 9972, 9975, 10092, 10095, 10727, 10730, 11057, 11060. These 22 IDs have sorted decimal LF SHA-256 `0b0bdaa53d0f1cef9814f085245be8166ecd22c3725995186294074970606267`. The current whole-width ledger is **6,723 / 48,120** paper, **41,397** structured finite and **0** original-only. The 31→21 and one-mixed mathematical extensions are not counted in this entry.
 
