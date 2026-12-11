@@ -1,10 +1,12 @@
-# D9: width 2–10 proof grades, audited snapshot (2026-12-10 JST)
+# D9: width 2–10 proof grades and chronological audit log
 
 **导航：** 本页是按宽度的验收账；请从 [D9 机制证明地图](README.md) 查定理、依赖与可迁移条件。
 
 D9 means maximum incomparability degree at most nine, and widths below refer to **exact** width. These are proof-route counts, not a probability measure on posets. There is no valid weighted average of the different normalized key spaces.
 
 **Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
+
+**Current audited coverage (2026-12-11 JST).** Width 3 has paper scoring attached to the archived routes; the separate structural exhaustion audit is still open. Earlier numbers below retain their original dates and are not alternate current totals.
 
 | Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
 |---|---|---|
@@ -20,9 +22,13 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
-### Reconciliation and current dependencies
+### Most recent audited increment
 
 **W6 true center with two same-wing pure labels and three mixed labels, +360.** The [same-wing closest-gap proof](./D9_W6_REAL_CENTER_SAME_WING_TWO_PURE_PAPER_2026-12-11.md) covers every fixed path and real cut with \(H/Z\le324/35\). Of 496 original q4444 keys, conservatively set aside 136 with old or potentially overlapping coverage, leaving 360 verified new, 180 on each wing. Source replay reads the window and cut signatures, not the old path signs. The 6,317 count and older totals in the historical paragraphs below are previous snapshots.
+
+### Historical reconciliation and prior snapshots
+
+Numbers below are contemporaneous snapshots. Use the current table above for present coverage.
 
 **W6 one real center with four or five mixed windows, +188.** The closest-three-gap paper guard extends to one genuine \(00\) and either five mixed windows or a single pure wing and four mixed windows. At fixed real weights and fixed named path, \(H/Z\le1308/161\) or \(108594/11753\), respectively. With only one pure wing, the remaining mixed windows share the true near gap across the center, preserving the signed one-neighbor charge. This extension is disjoint from the two-pure-wing, three-mixed-window theorem. Source join on the retained book: 306 normalized q4444 hits, 91 already reported plus 21 previously proved but uncredited and six legacy-tagged records withheld for reconciliation. Conservative new credit is 188 (10 and 178). IDs:
 
