@@ -1,10 +1,10 @@
-# Draft: true 02,10,30 with three mixed windows and all three exterior charts
+# Paper theorem: true 02,10,30 with three mixed windows and all three exterior charts
 
-**Pending independent proof-grade review.** The three actual charts and coherent edge calculations from [the real 02/10/20 theorem](./D9_W6_TRUE_02_10_20_THREE_PREFIX_COHERENT_EDGE_PAPER_2026-12-11.md) remain in force, but replace the actual third pure window \(Y\) by \(30\). For all true D9 mixed windows and either actual physical orientation, the proposed bounds on the same fixed named path are
+**Independent analytic review passed.** The three actual charts and coherent edge calculations from [the real 02/10/20 theorem](./D9_W6_TRUE_02_10_20_THREE_PREFIX_COHERENT_EDGE_PAPER_2026-12-11.md) remain in force, but replace the actual third pure window \(Y\) by \(30\). For all true D9 mixed windows and either actual physical orientation, the bounds on the same fixed named path are
 \[
  H\le (139/15)Z,\qquad 28Z-3H\ge Z/5>0.
 \]
-There is no source-key claim in this draft.
+Original-key credit is tracked separately in the [coverage crosswalk](./D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md).
 
 ## The altered true support
 
@@ -58,4 +58,4 @@ At most four regular singles, five regular doubles, two regular triples exist; t
 
 Here the true shell 5 on the third chart is included exactly for right-bearing actual names; both earlier charts use their own common base band. There is no optimization of edges in this boundary calculation.
 
-Thus the whole max-min potential price is at most \(24Z/5\) if \(C\) is smallest, and otherwise at most \(5(1/5+2/3)Z\). The second-rank price is at most \(2Z/3\), since only \(C\) can lie lower and no non-\(Y\) potential is positive. Therefore the true fixed-path potential is at most \(82Z/15\). The positive residual price is at most \(6(2(3/20)+3/9)Z=19Z/5\). Adding them proves the proposed bound, without an original window/path search or averaging a different named score at different cutoffs.
+Thus the whole max-min potential price is at most \(24Z/5\) if \(C\) is smallest, and otherwise at most \(5(1/5+2/3)Z\). The second-rank price is at most \(2Z/3\), since only \(C\) can lie lower and no non-\(Y\) potential is positive. Therefore the true fixed-path potential is at most \(82Z/15\). The positive residual price is at most \(6(2(3/20)+3/9)Z=19Z/5\). Adding them proves the stated bound, without an original window/path search or averaging a different named score at different cutoffs.
