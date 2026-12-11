@@ -30,7 +30,7 @@
 
 | 守卫 | 何时选用 | 例子与边界 |
 | --- | --- | --- |
-| 固定路径的势差、真弦与实边余项 | 同一个真正的锚或终端能吸收部分边价；路径拓扑限制高价边共存 | [宽 6 真中心与深混窗](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md)、[宽 7 真极值余因子](D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md)。真中央锚不存在时，不得用交集虚补。 |
+| 固定路径的势差、真弦与实边余项 | 同一个真正的锚或终端能吸收部分边价；路径拓扑限制高价边共存 | [宽 6 真中心与深混窗](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md)、[宽 7 真极值余因子](D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md)。真中央锚不存在时，不得用交集虚补。锚保留后见[私壳截断与共槽相消](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md)：保留旧共槽的双向换位，余因子按新真窗重估。 |
 | 同余词联合偿付、负源归一 | 单槽或局部层可以负，但同一真实余词能带来互补合法态 | 适用于上述宽 3–5 的真回插及宽 6 的中央化。若一源可达多个供体，用同一源的真实共同分母，再逐供体核负载；[已替换的宽 6 子类](D9_W6_STAIRCASE_THRESHOLD_AND_SHARED_DONOR_UPDATE_2026-12-11.md#normalize-per-debtor-audit-per-donor)不等于全套规则过线。 |
 | 共同阈值删真块 | 最宽域均值低于阈值，每个可删除块均高于它，且质量和评分俱不变 | [宽 6 阶梯六种浅窗的端槽](D9_W6_STAIRCASE_ALL_SHALLOW_ENDS_2026-12-11.md)。不要求被删块互相单调；不可用于内槽或改变权重的裁剪，除非另证相应条件。 |
 
