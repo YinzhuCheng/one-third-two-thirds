@@ -1,0 +1,131 @@
+# Draft for independent audit: one repeated-anchor proof for nine width-six families
+
+Fix \(C=0b\), two distinct, identically supported real anchors \(X=X'=a0\), three genuine mixed labels, \(a,b\in\{1,2,3\}\), true D9 capacity, the true same-gap factorial and a single preassigned original path with weights \(5,6,6,6,5\). Include the physical dual of the whole real configuration. The only anchor order gates are \(L_{4-a}<U_1,L_4<U_{b+1}\). The tape lists below are the actual outer orders under these gates. A real cut keeps a subset including separation. Every literal \(ij\) has the actual interval from \(L_{4-i}\) to one before \(U_{j+1}\). With two actual \(30\) windows, \(n_3=2\) excludes real \(31\); there is no such exclusion for \(a=1,2\).
+
+## Shared moment and path price
+
+Use the [two-named-anchor price](./D9_W6_TRUE_02_20_20_REPEAT_ANCHOR_DRAFT_2026-12-11.md) unchanged; it is an arbitrary-length identity. Put \(d_3(i)=M_{iC}+M_{iX}+M_{iX'}\), \(E_3(i,j)=3M_{ij}-d_3(i)+d_3(j)\). The two equal X rows toward mixed label \(j\) are \(h_j=M_{Xj}+M_{jC}-M_{XC}\); the actual C row is \(-2h_j\), and anchor-only edges have zero residual by exact exchange. For each mixed sender \(i\), let \(r_i\) be its largest positive mixed-to-mixed residual (or zero), and \(T_2\) the sum of two largest values in two different actual named positions (pad zero). Then the scaled residual before weighted edges is at most
+\[
+R_3=T_2(h^+)+2\max h^-+\sum r_i+\max_i(2h_i-r_i)_++T_2((-h-r)_+).
+\]
+The first \(T_2\) prices the two distinct X tails, which cannot use the same actual mixed head. The last term prices two distinct X heads using different mixed sources. The C extra net amount is on a positive \(h_i\) sender whereas the X extras use negative \(h_i\); neither can bill the same row for a nonzero extra. Keep the same named path in all tapes. Set \(P_3\) to five times the actual potential range plus its second-extrema range; no prescribed endpoint is required. The reserve is at least \(28Z-P_3-6R_3\).
+
+All coefficients use the common factorial insertion identity. Freeze real anchors/focals, and insert \(m\) equal remaining intervals \(I\) with \(\prod n_g!(\sum_{I}(n_g+1))^{\overline m}\); fixed-to-band signed comparisons use the same weighted ranks. A distinct focal slot \(g\) adds factor \(n_g+1\), and the next focal slot \(h\) sees \(n_h+1+[g=h]\). Use the entire real interval, including its true optional private slots, before taking any signed extremes. Equal-window exchange cancels only sign, not weight.
+
+## Actual grouped envelopes
+
+With B=11, L=21 or genuinely unique31, A=12, T=13, R=B/A/T, K=22, the groups are right0=(three right-only, at least one B), oneB=(L,B,R), oneNoB=(L,A,A or T), two=(L,L,R), hybB=(K,B or L,B), hybBR=(K,B,A or T), hybLR=(K,L,A or T). Genuine K stays one interval. This partition uses the per-side bearing capacity two and unique full-depth types, not a path list. For family 33 only split the two-left row into actual right depth 1,2,3; otherwise a lower reserve from a different right window would be used to pay the wrong actual cross expenses.
+
+Index a family by \(ba\). Separation is the first tape. Each compact row gives the whole-cut conservative reserve followed by the separated and crossed signed lower coefficients in tape order. A true cut pays only crossed sources it actually contains; using all negative caps proves every cut. The coefficient envelopes follow the same actual insertion rule on these bands and do not decide original-key or original-path signs by search.
+
+**Family 11.** LLLLUUUU, LLLULUUU.
+
+```
+right0 109312 109312,4648
+oneB 115248 115248,5096
+oneNoB 139532 139532,9176
+two 127584 127584,6796
+hybB 121184 121184,5096
+hybBR 130952 130952,6092
+hybLR 147132 147132,9568
+```
+
+**Family 12.** LLLLUUUU, LLLULUUU, LLULLUUU.
+
+```
+right0 142548 142876,4132,-328
+oneB 159576 160248,5820,-672
+oneNoB 198486 198556,15818,-70
+two 187720 189216,8280,-1496
+hybB 161536 162096,5984,-560
+hybBR 179042 179392,8972,-350
+hybLR 220870 221764,20132,-894
+```
+
+**Family 13.** LLLLUUUU, LLLULUUU, LLULLUUU, LULLLUUU.
+
+```
+right0 164232 165544,1288,-984,-328
+oneB 192756 197196,3120,-3540,-900
+oneNoB 236874 240082,15190,-2538,-670
+two 219516 232004,2968,-10428,-2060
+hybB 199920 204920,6158,-4514,-486
+hybBR 224604 227756,8720,-2574,-578
+hybLR 278866 290122,20306,-9426,-1830
+```
+
+**Family 21.** LLLLUUUU, LLLULUUU, LLLUULUU.
+
+```
+right0 129892 129892,5968,700
+oneB 135984 135984,6948,496
+oneNoB 174968 174968,14044,1636
+two 149904 149904,9508,1422
+hybB 143824 143824,7120,1960
+hybBR 161576 161576,9448,2080
+hybLR 181872 181872,16392,2262
+```
+
+**Family 22.** LLLLUUUU, LLLULUUU, LLLUULUU, LLULLUUU, LLULULUU, LLUULLUU.
+
+```
+right0 144440 152584,-1980,-3474,-1652,-1038,0
+oneB 164434 173384,1508,-4524,-3004,-1422,0
+oneNoB 252360 258576,14208,-2928,-758,-2238,-292
+two 194796 209944,2264,-4656,-5684,-3948,-860
+hybB 168514 177256,696,-1392,-5400,-1950,0
+hybBR 200202 208984,4164,-4356,-2702,-1724,0
+hybLR 274596 287148,17196,-3060,-3276,-4604,-1612
+```
+
+**Family 23.** LLLLUUUU, LLLULUUU, LLLUULUU, LLULLUUU, LLULULUU, LLUULLUU, LULLLUUU, LULLULUU, LULULLUU, LUULLLUU.
+
+```
+right0 138500 175756,-14848,-11648,-4956,-3114,0,-1652,-1038,0,0
+oneB 147346 194328,-16122,-12294,-10968,-3894,0,-2800,-904,0,0
+oneNoB 259718 295336,4224,-13502,-6894,-8190,-2142,-2426,-1986,-478,0
+two 147580 223596,-14664,-16896,-21812,-12036,-3572,-4772,-1848,-416,0
+hybB 174344 220092,-11682,-7874,-17674,-5254,0,-2454,-810,0,0
+hybBR 219766 262338,-10026,-13846,-10062,-4866,0,-2498,-1274,0,0
+hybLR 276394 342878,-22,-17558,-18998,-14934,-6614,-4614,-2690,-1054,0
+```
+
+**Family 31.** LLLLUUUU, LLLULUUU, LLLUULUU, LLLUUULU.
+
+```
+right0 138952 139720,6256,140,-768
+oneB 146848 148536,8268,-832,-856
+oneNoB 201020 203132,13388,-332,-1780
+two 166176 166176,11636,358,64
+hybB 160876 160876,7988,2920,1680
+hybBR 184642 184814,10666,1900,-172
+hybLR 214630 215514,17118,654,-884
+```
+
+**Family 32.** LLLLUUUU, LLLULUUU, LLLUULUU, LLLUUULU, LLULLUUU, LLULULUU, LLULUULU, LLUULLUU, LLUULULU, LLUUULLU.
+
+```
+right0 125284 159292,-9332,-10966,-7066,-3272,-2310,-1062,0,0,0
+oneB 141022 178720,-5900,-12378,-8124,-6144,-3164,-1988,0,0,0
+oneNoB 214780 256716,3672,-14034,-10454,-5318,-6054,-3286,-1760,-1030,0
+two 153670 215156,-3752,-15252,-9156,-11764,-9886,-5916,-2980,-1920,-860
+hybB 171554 196048,-3984,-3468,-1226,-9972,-3886,-1958,0,0,0
+hybBR 196418 232528,-2514,-12384,-9030,-6094,-3930,-2158,0,0,0
+hybLR 237054 304824,4272,-15948,-11466,-11232,-11588,-7118,-5428,-3634,-1356
+```
+
+**Family 33.** LLLLUUUU, LLLULUUU, LLLUULUU, LLLUUULU, LLULLUUU, LLULULUU, LLULUULU, LLUULLUU, LLUULULU, LLUUULLU, LULLLUUU, LULLULUU, LULLUULU, LULULLUU, LULULULU, LULUULLU, LUULLLUU, LUULLULU, LUULULLU, LUUULLLU.
+
+```
+right0 71544 177784,-33104,-29904,-16656,-9816,-6930,-3186,0,0,0,-3272,-2310,-1062,0,0,0,0,0,0,0
+oneB 63198 191460,-38184,-28422,-18552,-20436,-9060,-5220,0,0,0,-5124,-2084,-1180,0,0,0,0,0,0,0
+oneNoB 124440 283344,-26036,-39042,-23642,-20430,-19494,-8442,-6354,-2454,0,-5354,-4362,-1838,-1106,-350,0,0,0,0,0
+hybB 117704 219500,-27816,-16218,-6450,-29970,-10118,-4882,0,0,0,-4206,-1530,-606,0,0,0,0,0,0,0
+hybBR 121328 255948,-33292,-32484,-21220,-20286,-11682,-6138,0,0,0,-5074,-2958,-1486,0,0,0,0,0,0,0
+hybLR 52488 315456,-32356,-47230,-30682,-43146,-35446,-19678,-16946,-10266,-4958,-8646,-6226,-3058,-2498,-1226,-606,0,0,0,0
+two1 110324 215188,-32296,-14560,-7280,-30120,-9608,-4804,0,0,0,-4396,-1200,-600,0,0,0,0,0,0,0
+two2 57156 253900,-39564,-41568,-15976,-40436,-25896,-9500,-8512,-2584,0,-6940,-3588,-1188,-796,-196,0,0,0,0,0
+two3 105088 317864,-30640,-34712,-25592,-43260,-27208,-16456,-8360,-5928,-3572,-8380,-4248,-2400,-1016,-600,-404,0,0,0,0
+```
+
+The common conservative reserve over these nine pure-anchor families is **57156**. Independent audit pending; the original-key bank is not credited by this draft.
