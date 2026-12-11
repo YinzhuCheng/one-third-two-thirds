@@ -1,6 +1,6 @@
-# Draft for independent review: true 03/20/40, mixed labels with a left bearing
+# Paper theorem: true 03/20/40, mixed labels with a left bearing
 
-**Do not enter original key credit yet.** This complements [the audited right-only theorem](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md) on the same actual C03/20/40 source gates, six named windows, fixed actual path, true factorial mass and ten genuine cut downsets. Physical dual reverses the path and all actual windows and exterior orders.
+**Independent review passed.** The two actual endpoint cases and every grouped true moment coefficient were reproduced; source-key credit is in the separate crosswalk. This complements [the audited right-only theorem](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md) on the same actual C03/20/40 source gates, six named windows, fixed actual path, true factorial mass and ten genuine cut downsets. Physical dual reverses the path and all actual windows and exterior orders.
 
 The ordered tapes used below are `LLLLUUUU`, `LLLULUUU`, `LLLUULUU`, `LLLUUULU`, `LLULLUUU`, `LLULULUU`, `LLULUULU`, `LLUULLUU`, `LLUULULU`, `LLUUULLU`. Empty terms are included as zero only if a genuine window is empty. Every window \(I_{ab}\) uses the actual interval between \(L_{4-a}\) and one slot before \(U_{b+1}\); \(Y40\) has its genuine outer slot 0 and can share slot 1 with actual \(31\). The complete right \(13\) interval is used before pricing. In particular no negative extra-shell block is charged against a separately chosen central path.
 
@@ -38,3 +38,5 @@ hyb_left11_3 9516 20634 [[185364,175122],[-64340,-56588],[-40456,-36100],[-20456
 hyb_3 40875 57152 [[303342,284300],[-36132,-30878],[-39968,-36138],[-32460,-29736],[-60144,-49178],[-35862,-30692],[-18241,-16775],[-22992,-18979],[-10922,-9832],[-5746,-4940]]
 one_no11 32374 44035 [[231878,216500],[-43382,-37514],[-50319,-45111],[-28317,-25647],[-33926,-26530],[-21906,-18742],[-9212,-8374],[-9384,-7771],[-3058,-2776],[0,0]]
 ```
+
+The independent review confirms that the minimum of the source-dependent displayed reserves over the left-bearing strata is at least 9516. Some genuine no-11 forms use the last true tape; it is never dropped by the method. For the union with the separately proved right-only case, the common conservative reserve is 1000.
