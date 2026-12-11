@@ -46,7 +46,7 @@ It remains to bound \(24Z-25(d_Y-d_C)\ge0\) on the actual whole cut. Its base is
 - doubles: at most 1796 if regular, 178 if they contain 5;
 - triples: at most 1008 if regular, 112 if they contain 5.
 
-At most four regular singles, five regular doubles, two regular triples exist; the additional 5 slots give at most two singles, nine doubles and at most eighteen triples. Even this cost is \(4(676)+2(364)+5(1796)+9(178)+2(1008)+18(112)=18046<23700\). A fifth regular slot forces two distinct full mixed windows and one one-slot mixed window with the same two true capacity inequalities; six slots force \(13,22,31\). Hence the boundary uses only these structural slot inventories. Sum the complete prefix coefficient once in each. The values of \(24Z-25(d_Y-d_C)\) for the boundary, from the pure freeze and true shell lists, are:
+At most four regular singles, five regular doubles, two regular triples exist; the additional 5 slots give at most two singles, nine doubles and at most eighteen triples. Even this cost is \(4(676)+2(364)+5(1796)+9(178)+2(1008)+18(112)=18046<23700\). A fifth regular slot forces two distinct full mixed windows and one one-slot mixed window with the same two true capacity inequalities; six slots force \(13,22,31\). The older diagnostic table below indicates the tight sampling scope; the uniform shell expansion appended below supplies the actual all-scope proof and does not use these complete-window signs. The values of \(24Z-25(d_Y-d_C)\) for the boundary, from the pure freeze and true shell lists, are:
  
 | True mixed inventory | separated | first two charts | all three charts |
 |---|---:|---:|---:|
@@ -59,3 +59,32 @@ At most four regular singles, five regular doubles, two regular triples exist; t
 Here the true shell 5 on the third chart is included exactly for right-bearing actual names; both earlier charts use their own common base band. There is no optimization of edges in this boundary calculation.
 
 Thus the whole max-min potential price is at most \(24Z/5\) if \(C\) is smallest, and otherwise at most \(5(1/5+2/3)Z\). The second-rank price is at most \(2Z/3\), since only \(C\) can lie lower and no non-\(Y\) potential is positive. Therefore the true fixed-path potential is at most \(82Z/15\). The positive residual price is at most \(6(2(3/20)+3/9)Z=19Z/5\). Adding them proves the stated bound, without an original window/path search or averaging a different named score at different cutoffs.
+
+
+### Uniform pure-anchor gap expansion replacing the five inventory rows
+
+The preceding five complete-window rows are historical diagnostic values, not necessary for the endpoint bound. Here is a uniform replacement for \(G=2(24Z-25(d_Y-d_C))\) on the same true cuts. Freeze a true choice of private-slot or base for each of the three mixed names. Their ordinary private slots are \(1,2,6,7\); slot 5 on the third tape is a separate genuine private choice only for a right-bearing mixed name. If the number of frozen private choices is \(k\), set \(m=3-k\). On tapes one and two the unshifted names occupy the core 345 with counts \((x,y,w)\) summing to \(m\); on tape three the core is 34 with counts \((x,y)\). Set \(a=1+x,b=1+y,L=2+\ell,S=2+r+w\) where \(\ell\) is the number of private placements on 1/2 and \(r\) the number on 6. For each composition the common weight is \(m!\) times the frozen private-slot factorials: the multinomial count cancels the in-core occupancy factorials.
+
+Restore the three named pure windows. In separation, with \(Z_0\) the mass at this composition, the insertion formulas are
+\[
+ Z_0=b(a+b+1)(L+a+b+2)+S(a+b)(L+a+b+1),\quad
+ T=L[ab+S(a+b)],\quad Q=b(b+1)(a+b+2).
+\]
+The two \(Z_0\) summands are C in gap 4 or in gaps 5/6. The common tie \(Y=C=4\) has mass \(Q\); the \(X=C\) tie has mass \(Q+K\), with \(K=L b(b+1)\). Exchanging the two named left anchors on their common slots 3/4 leaves the excess \(T+K\) on \(Y<X\); \(K\) cancels in the sum of three edge moments \(M_{YX}+M_{XC}+M_{YC}=2Z_0+T-2Q\). Therefore the signed contribution before the common weight is \(50Q-25T-2Z_0\). On tape two use \(Z_0=(L+a+1)aS,\ T=LaS,\ Q=0\), and on tape three substitute \(r+1\) for \(S\). When a private 5 is occupied on the third tape there is no corresponding private atom on the earlier tapes, where 5 belongs to the common base. True equality and collision mass are retained rather than assigning slot 5 twice.
+
+Sum each polynomial over the indicated compositions. One can do so by \(\sum_{\sum x_i=m}\prod_i(x_i)_{\underline{p_i}}=(\prod_i p_i!)\binom{m+d-1}{d+\sum_i p_i-1}\), with \(d=2,3\); terms vanish when \(\sum p_i>m\). The all-base three-tape credit is 47,400. For use below the negative magnitudes (zero for a positive result) with private-slot factorial removed are:
+\[
+\begin{array}{c|l}
+\text{ordinary singleton }L,6,7 &1352,\ 496,\ 0\\
+\text{ordinary pair }LL,66,67,L6,L7 &1796,\ 1678,\ 772,\ 2142,\ 831\\
+\text{ordinary triple }LL6,LL7,L66,L67&992,\ 540,\ 1008,\ 664\\
+\text{third-only }5&728\\
+55,56,57,5L&178,\ 356,\ 178,\ 259\\
+55L,56L,57L,5LL&85,\ 170,\ 85,\ 112
+\end{array}
+\]
+For a short check, \(LL\) has three tape coefficients \(-440,-1016,-340\), and \(L6\) has \(-507,-1117,-518\). For the no-shell composition the tape totals are \(71124,-20004,-3720\). Both crossed-tape kernels are nonpositive, so bounding all three simultaneously suffices for every true prefix.
+
+Here \(L\) in an inventory denotes one actual left private slot, either 1 or 2. The real type supports away from the core are: \(11\) none, \(21\) slot 2, \(31\) slots 1 and 2, \(12\) slot 6, \(13\) slots 6 and 7, \(22\) slots 2 and 6. At most two real labels bear a left or right increment on each side and \(31,13\) are unique. It follows that there are at most three ordinary left singleton choices, two ordinary 6 choices and one 7 choice, costing at most 5048. In an \(LL\) atom the single true pair can use two same-2 placements (factorial 2) or the distinct 1/2 (weight 1); in \(66\) there is one pair of weight 2; in \(67\) one of weight 1. There are at most six \(L6\) and three \(L7\), giving total ordinary pair cost at most 24,861. For the ordinary triples the weighted counts in the order shown are at most \(3,3,4,2\): choose the unique left or right spanning pair first, and the remaining named label has at most two left choices. This costs at most 9956.
+
+There are at most two third-only singleton choices (total 1456). The third-only pairs have weighted counts at most \(2,2,1,6\) (including the \(55\) collision), for total 2800. The third-only triples are at most two \(55L\), four \(56L\), two \(57L\) and weight three \(5LL\); taking the \(55L\) collision factor gives cost at most 1526. Atoms within any real configuration partition the original full factorial mass. All debits together are at most \(5048+24861+9956+1456+2800+1526=45647\). Consequently \(G\ge1753>0\), uniformly without the older five full-inventory signs. This replaces the endpoint dependency for the same 144 original source keys, not a second credit.
