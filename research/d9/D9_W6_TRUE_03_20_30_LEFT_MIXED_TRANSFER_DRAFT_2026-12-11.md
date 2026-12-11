@@ -30,3 +30,14 @@ one_no11_13 [["2224",149443,-146056],["2234",149443,-146056],["2244",167644,-131
 
 
 Independent review of the tight genuine widest cut \(2224\): \(L,R_2,R_3\) gives \((Z,P_3,R_3)=(43647,684773,64650)\), reserve 149443; the true optional \(F,R_2,R_3\) gives \((7068,175180,28130)\), reserve \(-146056\). The combined reserve is 3387. The tape \(\texttt{LLUULLUU}\) has empty \(I_{11}\) but contributes genuinely in this no-11 case; the admitted final tape with no \(I_{11}\) or \(I_{12}\) also has nonzero support for other actual families. The program-free price proof simply uses one predecessor and one successor per named vertex, with no selected matching or alternative path.
+
+
+### Uniform repair for the 22/11 right-tier seam
+
+For the old hybB_1/2/3 rows, fix actual \(K=I_{22}\) and an actual \(B=I_{11}\). The third actual right interval is \(B\), \(B\sqcup R\), or \(B\sqcup R\sqcup T\), with \(R=I_{12}\setminus B,\ T=I_{13}\setminus I_{12}\), all per true tape. Price its actual disjoint support atoms separately after computing each full six-name factorial matrix, with the same original fixed path and second-maximum dual (or transpose) and shared potential. Exact true-slot coefficients for \(K,B,B\), \(K,B,R\), \(K,B,T\) are respectively
+\[
+(185682,-18726,-8498,-2566,-6670,-1782,-858,0,0,0),\\
+(-10821,-14627,-18655,-4309,-5369,-3747,-801,0,0,0),\\
+(-31446,-21058,-8402,-6180,-5710,-2030,-1624,0,0,0).
+\]
+These are restored from the actual intervals and repeated-slot factorials, and were independently verified by named-slot insertion. Since every genuine cut contains separation, the mandatory first block yields at least 146,582, and any optional increment costs at most 58,329 and 76,450, respectively. The shared lower reserve is 11,803. This proves the whole seam without the three old complete-type signs and without checking any actual cut sum. Other rows use their existing mandatory 21 base and genuinely optional single shared left shell F. No original key is counted again.
