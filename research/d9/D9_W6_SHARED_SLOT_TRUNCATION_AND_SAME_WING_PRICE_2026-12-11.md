@@ -360,3 +360,29 @@ For example, the tight combined \(RR\) has \((Z,P,R_\Sigma)=(13764,64451,5943)\)
 **One price row is paper uniformly.** For \(Y=20\) the row maximum is identically zero. Conditional on actual external gaps, \(Y\)'s support is the true \(X=10\) support plus the immediately preceding gap 2. For a third name \(j\), \(2E_{Yj}\) is the signed triangle \(Y\to j\to X\to Y\). In the part where \(Y\) lies in \(X\)'s support, genuine \(X,Y\) exchangeability cancels that triangle, including all same-gap orders. If \(Y\) is in gap 2, the triangle is \(+1\) exactly when \(j\) is strictly between \(Y\) and \(X\), and \(-1\) otherwise. Conditional on a given \(j\) component, this probability is zero outside gap 2 and the \(X\) core; it is \(1/2\) in gap 2 (true tie order) or for \(j\) uniform on the full \(X\) core; and it is at most \(1/2\) on the true \(C\) suffix of that core. These exhaust the actual or auxiliary mixed-slot supports: each mixed atom weights the full core uniformly and puts its added mass outside the core. The \(X,Y\) columns themselves have zero residual. Hence \(E_{Yj}\le0\) for every column in every genuine lane; summing lanes before pricing preserves the sign. This avoids one entire row of finite comparison checks, but does not settle the other row or potential budgets.
 
 The eleven signs, not any native key, path, or score enumeration, are the remaining finite verification. There is no proof here of a uniform symbolic inequality replacing those finite atom signs.
+
+
+### Right-shell pair: one shared real head, valid for all equal optional weights \(0\le t\le2\)
+
+Give each mixed label the base \(I\) and a real right-shell slot of weight \(t\). This includes both equal-shell \(RR\) and distinct-shell \(RT\) above. On each true lane the exact matrix is \(M^{(0)}+tM^{(1)}+t^2M^{(2)}\). To obtain the coefficients, freeze the mixed labels in \(I\times I\), in the two true mixed choices with exactly one shell, or at both shells, respectively. Preserve their true same-gap factorial; restore all other labels by the same §11 nested product. For example, the coefficient of \(t^2\) in \(RT\) mass is \(3\cdot5\cdot7+2\cdot4\cdot6=153\) in separation and \(1\cdot3\cdot5=15\) in its first crossing. A same-slot \(RR\) doubles those values. At both shells \(M_{AB}\) is zero for \(RR\) but has absolute value \(Z^{(2)}\) for \(RT\). All other quadratic signed moments for \(RT\) are half the \(RR\) values.
+
+Here are the coefficient triples in increasing degree for the six distinct residuals needed after using skew symmetry, \(E_{iX}=-E_{iY}\) and equality of the two mixed rows on nonmixed columns:
+\[
+\begin{array}{c|rrr|rrr}
+&\multicolumn{3}{c|}{s,\ RR}&\multicolumn{3}{c}{s+x,\ RR}\\
+CA&64&577&180&-83&649&210\\
+CY&345&105&19&432&132&24\\
+CV&840&250&44&1026&306&54\\
+AY&147&114&33&195&135&38\\
+AV&390&271&74&495&315&84\\
+XV&75&25&5&90&30&6
+\end{array}
+\]
+Mass is at least \(7422+1974t+153t^2\). For the four-distinct-endpoints potential, the coefficientwise maxima are bounded by \(36000,11100,2500\); the combined \(RR\) maxima from the true coefficients are \(35753,11016,2474\), and separation has smaller maxima. For replication the combined \(RR\) potential coefficient vectors in order \(C,A,B,X,Y,V\) are \((-4930,-2313,-2313,-690,690,1620)\), \((-1330,-1401,-1401,-210,210,480)\), and \((-210,-336,-336,-38,38,84)\); the corresponding separated vectors are \((-4252,-1950,-1950,-603,603,1434)\), \((-1144,-1257,-1257,-183,183,424)\), and \((-180,-306,-306,-33,33,74)\). Use subadditivity of the maximum of the true distinct-endpoint linear forms, not a separate choice of path per coefficient.
+
+Bound row maxima for \(C,X,Y,V\) by \(1050+650t+210t^2,\ 450+140t+40t^2,\ 0,\ 100+30t+6t^2\), respectively. The maximum residual *to the actual label \(V\)* from either mixed name is bounded by \(a=500+315t+84t^2\); any other head is bounded by \(b=200+140t+170t^2\), including the genuine \(RT\) mixed comparison of magnitude at most \(168t^2\). Since \(a-b=300+175t-86t^2>0\) on \([0,2]\), and the same actual path cannot have two incoming edges into \(V\), charge these two outgoing mixed rows just \(a+b\). This covers an absent outgoing edge as well. Combining the true endpoint potential and joint price gives
+\[
+ H\le49800+18750t+5560t^2,\qquad
+ 28Z-3H\ge58416-978t-12396t^2\ge6876.
+\]
+This coefficient inequality handles both right-shell cases without their endpoint atom sign checks. It does not eliminate the nine other atom-pair checks or raise the pure coverage of the original two-mixed family.
