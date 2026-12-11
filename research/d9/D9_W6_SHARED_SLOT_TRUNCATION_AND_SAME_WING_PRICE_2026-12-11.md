@@ -479,3 +479,37 @@ Their shared true \(V\) column is bounded by \(a=495+370t+70t^2\), and all other
 \]
 
 **Conclusion of the paper replacement.** The right-right, left-left, one-shell (including none), and opposite-shell bounds cover the eleven basis pairs of the exact positive expansion, already proved independently on the same genuine factorial model. Every basis term has strictly positive signed balance for the same arbitrary fixed path, so the whole actual two-mixed-window family is strict on each of its two genuine cut options. The explicit moment coefficients are short algebraic evaluations in four grouped inequalities, not the initial eleven independent sign checks. We do not assert the stronger structured numerical threshold \(H/Z\le15/2\) from these newer guards: they directly prove the target \(28Z-3H>0\). Original source-key matching and historical deduplication are separate.
+
+
+## 13. A third genuine mixed window: the shared successor can change with the shell coefficient
+
+**Claim.** Take the real windows \(C=01,X=10,Y=20\) and three actual mixed windows of depth at most four, including at least one actual \(11\). For either normalized cut \(q=4444\) or \(q=3444\), and any fixed named path with weights \((5,6,6,6,5)\), the complete true account satisfies \(28Z-3H\ge3714>0\) in units of \(14!\). Physical reflection, including reversal of the original path, preserves the claim. At least one real \(11\) is essential to this particular proof, not asserted necessary for positivity.
+
+The outer inequalities from \(X\) and \(C\) are \(L_3<U_1\) and \(L_4<U_2\). Only LLLLUUUU and LLLULUUU occur; the first cut keeps the former and the second keeps both. In both charts each mixed window shares the real base band \(I=\{3,4,5\}\), with at most two extra slots from \(1,2,6,7\). There are at most two names with extra slots because one mixed window is a genuine \(11\). For a real extra set \(S\), use the identity \(1_I+1_S=(1-|S|/2)1_I+\tfrac12\sum_{g\in S}(1_I+2\,1_{\{g\}})\). The weights are nonnegative and sum to one. It suffices, by true-weight multilinearity, to cover a chosen shell on each of at most two names with weights \(t_1,t_2\in[0,2]\). The balance for the same fixed path has coefficients at \(1,t_1,t_2,t_1t_2\), including their actual signs.
+
+**Exact common cofactor.** Freeze only \(C,X,Y\) and the names whose shell slots occur in the coefficient. The pure-slot choices are \(\{4,5\}\times\{3,4\}\times\{2,3,4\}\) in separation, and \(\{5\}\times\{3\}\times\{2,3\}\) in the crossing. With frozen counts \(n_g\), \(v=\prod_g n_g!\), \(D=\sum_{g\in I}(1+n_g)=6-[g_Y=2]\), and \(m\) unshifted mixed names, mass is \(vD^{\overline m}\). A frozen name at \(g_f\) compared with an unshifted mixed one has signed fraction \(\sum_{g\in I}(1+n_g)\operatorname{sgn}(g-g_f)/D\), since the distinguished unshifted name may be inserted first. Both names frozen give their exact slot sign; both unshifted average to zero by exchangeability. In particular the \(20\) collision in slot 2 and the two shell names' equal-slot multiplier remain in \(v\); alternating the true right-shell positions makes the signed shell pair nonzero, not a collision. These formulas require only the pure freeze, not the list of full words.
+
+**Price of the coefficients.** Set \(d_i=M_{iX}+M_{iY}\), \(E_{ij}=2M_{ij}-d_i+d_j\). Let \(P_2=5(\max d-\min d)+(\text{second largest }d-\text{second smallest }d)\), with actual distinct endpoint ranks. Telescoping gives \(H\le(P_2+6R_2)/2\), where \(R_2\) bounds the sum of the positive residuals used by the fixed path. In the base coefficient the three unshifted rows all request actual head \(Y\); at most one can use it. In each single-shell coefficient the two unshifted rows instead both request the actual shifted mixed head; at most one can use it. Charge alternatives from that same signed matrix, not from another law. The doubled savings relative to unconstrained row maxima are: base \(588,448\); single shell \(F\) or \(R\), \(486,600\); single shell \(D\), \(336,420\), for separation and the sum respectively. For the double coefficients retain the raw row maxima, including the signed shell pair where the slots differ.
+
+For explicit algebraic verification, put \(F=1,D=2\) and \(R=6\) or \(7\); \(RT\) means distinct right slots. The cofactor formula gives these tuples \((Z,P_2,R_2)\), with the row rebates just described:
+ 
+| Coefficient support | Separation | Separation + crossing |
+|---|---:|---:|
+| B_0 | (7098,50232,1554) | (7980,60900,2492) |
+| F | (906,15138,1950) | (1020,17580,2388) |
+| D | (1056,16680,1704) | (1200,19500,2148) |
+| R | (906,10740,1950) | (1020,12228,2388) |
+| FF | (266,4952,630) | (300,5740,768) |
+| FD | (158,2958,628) | (180,3460,744) |
+| FR | (133,2845,556) | (150,3224,654) |
+| DD | (366,6180,558) | (420,7260,708) |
+| DR | (158,3160,628) | (180,3604,744) |
+| RR | (266,3392,630) | (300,3840,768) |
+| RT | (133,1696,556) | (150,1920,654) |
+
+Thus the complete reserve has a lower bound
+\[
+ 109410-19302(t_1+t_2)-7122t_1t_2
+ \ \ge\ 109410-4(19302)-4(7122)=3714 .
+\]
+The proof does not require a positive reserve for individual signed coefficients; base mass is used only once in this polynomial. It does not require re-optimizing a path in any coefficient and does not treat the bounds as independent accounts. The remaining mode with three shell-bearing names would have a cubic term and is not included.
