@@ -5,7 +5,7 @@ The six actual windows are \(C=01,X=10,Y=y0\) and three arbitrary genuine mixed 
  28Z-3H\ge2772\quad(y=3),\qquad
  28Z-3H\ge4452\quad(y=4).
 \]
-No positional comparison path or original window profile is searched.
+**Audit status:** the complete 30 proof and the 40 proof for at most three extra slots are accepted; the stronger 40 extension to four, five and six slots on this page is a proof draft until separate independent review. No positional comparison path or original window profile is searched.
 
 ## 1. A common true-weight calculation and three independent prices
 
@@ -63,7 +63,7 @@ For the two pure columns, \(E_{CX}=-E_{CY}\), and the freeze gives nonnegative \
 
 ## 3. Whole-cut endpoint prices, never separately funded by a shell
 
-Here \(d_Y=-d_X=Z(Y\text{ in slots }\le2)/2\) in every coefficient: away from these slots the pure \(Y,X\) supports coincide and their interchange cancels; in a left slot \(Y\) precedes \(X\). Also \(d_C\le0\) since \(C\) is later in both endpoints than \(X,Y\). Put \(S=5(d_Y-d_C)\). To compute \(Z,S,d_Y\) without keeping artificial ranks, multiply the pure-freeze factor \(v\) by \((p_F+1)^{[Y=1]}(p_D+1)^{[Y=2]}\) and by the shell-only factorial, where \(p_F,p_D\) count actual shifted labels at those slots. In particular the coefficient after removing the shell-only factorial depends only on \(k=\#\text{shifted}\), \(p=p_F+p_D\). The formula includes \(Y@0\) for 40, with no extra collision normalizer.
+Here \(d_Y=-d_X=Z(Y\text{ in slots }\le2)/2\) in every coefficient: away from these slots the pure \(Y,X\) supports coincide and their interchange cancels; in a left slot \(Y\) precedes \(X\). Also \(d_C\le0\) since \(C\) is later in both endpoints than \(X,Y\). Put \(S=5(d_Y-d_C)\). To compute \(Z,S,d_Y\) without keeping artificial ranks, start from the occupancy factorial of the three pure names alone; multiply it by \((p_F+1)^{[Y=1]}(p_D+1)^{[Y=2]}\) and by the shell-only factorial, where \(p_F,p_D\) count actual shifted labels at those slots. In particular the coefficient after removing the shell-only factorial depends only on \(k=\#\text{shifted}\), \(p=p_F+p_D\). The formula includes \(Y@0\) for 40, with no extra collision normalizer.
 
 For \(Y=30\), the base gives at least 3080 to \(13Z/3-S\). Three left singles cost at most 140 each, at most two left-left pairs cost 240 each (three left slots but \(F,D\) on the same name cannot both be chosen), other pairs cost at most 100 each, triples at most 59. Even \(3(140)+2(240)+12(100)+8(59)<3080\). For \(Z/5-d_Y\) the base gives at least 579, no negative singles occur, and doubles and triples cost at most \(12(24)+8(7)\). Therefore \(S\le13Z/3,\ d_Y\le Z/5\).
 
@@ -92,3 +92,8 @@ Finally six extras force one source arrangement of shell sets, \(FD,DR,RT\). App
  \qquad (23244,114670,(3188,3188,0,754,1340,2392)).
 \]
 This leaves \(28Z-3H\ge132716,111306\). It is the single forced six-slot boundary, not a table of real window-profile verdicts, and completes the stated 40 scope. In particular the coarse per-coefficient endpoint/rank-price failure for \(31,13,11\) at 40 is only a failed bound, not a counterexample to the full actual score.
+
+
+## Independently checked 40 subfamily (at most three extra slots)
+
+For the smaller 40 subfamily a shorter second proof works coefficientwise, and has been independently checked. Use the true fixed-path potential and the unique shared head rule on each coefficient as an inequality on the **same** original path; this restricted proof need not claim that the per-coefficient sum pays the full 40 domain. The table-free budget derived from the same frozen cofactor uses base reserve at least 77658, cost of any single at most 16674, a true \(D\) single at most 13362, and any double at most 8652 (valid for the whole original sum or just separation). With three extras total but at most two bearing names, there are at most two doubles, so the cost is at most \(3(16674)+2(8652)=67326\). With three bearing names all three extras are singletons \(D,D,R\) or \(D,R,R\), and the true third coefficient costs at most 3320. With at least one actual \(D\), the cost is at most \(2(16674)+13362+3(8652)+3320=75986\). The strict reserve is at least 1672. These are not endpoint choices of unrelated real paths.
