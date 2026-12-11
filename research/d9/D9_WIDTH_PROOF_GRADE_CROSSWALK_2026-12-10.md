@@ -11,7 +11,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
-| 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
+| 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,689 / 41,431 / 0 in conservative credit, or 13.90% / 86.10% / 0% |
@@ -20,7 +20,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
 
-Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
+Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 6/9 paper (66.67%; widths 2,3,7,8,9,10), 1/9 structured finite (11.11%; 6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Most recent audited increment
 
