@@ -128,4 +128,4 @@ two2 57156 253900,-39564,-41568,-15976,-40436,-25896,-9500,-8512,-2584,0,-6940,-
 two3 105088 317864,-30640,-34712,-25592,-43260,-27208,-16456,-8360,-5928,-3572,-8380,-4248,-2400,-1016,-600,-404,0,0,0,0
 ```
 
-The common conservative reserve over these nine pure-anchor families is **57156**. Independent audit pending; the original-key bank is not credited by this draft.
+The common conservative reserve is **52,488**, attained by the conservative family 33 / hybLR envelope; 57,156 is the separate family 33 / two2 bound. Independent recomputation agrees with the grouped reserves. The path price is symbolic, but the coefficient bounds here still take finite minima over literal mixed-window types within each band. This is a structured finite guard, not a paper-grade replacement until those minima are controlled by structural inequalities. No new original keys are credited here.
