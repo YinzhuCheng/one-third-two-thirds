@@ -42,9 +42,9 @@ one_no11 32374 44035 [[231878,216500],[-43382,-37514],[-50319,-45111],[-28317,-2
 The independent review confirms that the minimum of the source-dependent displayed reserves over the left-bearing strata is at least 9516. Some genuine no-11 forms use the last true tape; it is never dropped by the method. For the union with the separately proved right-only case, the common conservative reserve is 1000.
 
 
-## Explicit endpoint-aware shell-split replacement candidate
+## Independently checked endpoint-aware shell-split replacement
 
-This is a proposed replacement for the older whole-window minima, with no grade change before independent review. Keep actual \((C,X,Y)=(03,20,40)\), true ten tapes and cap, and the same fixed named path on every tape. For each actual tape write \(B=I_{11},L=I_{21},D=L\setminus B,F=I_{31}\setminus L,K=I_{22},J_2=I_{12},J_3=I_{13},R=J_2\setminus B,T=J_3\setminus J_2\), and \(J_1=B\). Capacity permits at most two left-bearing and two right-bearing mixed labels, and at most one of each full-depth type. Thus exactly one of these candidate role rows accounts for each legal family (if roles overlap, choose any one actual role assignment):
+Independent review rebuilt all 72 reported aggregated entries from the true factorial insertion rule and confirmed the decomposition and path price. This replaces the older 300 whole-window minima by real truncated supports, but still uses finite signed price arithmetic on 284 nonempty support/tape atoms. It is therefore a stronger structured finite proof, not a paper-grade upgrade. Keep actual \((C,X,Y)=(03,20,40)\), true ten tapes and cap, and the same fixed named path on every tape. For each actual tape write \(B=I_{11},L=I_{21},D=L\setminus B,F=I_{31}\setminus L,K=I_{22},J_2=I_{12},J_3=I_{13},R=J_2\setminus B,T=J_3\setminus J_2\), and \(J_1=B\). Capacity permits at most two left-bearing and two right-bearing mixed labels, and at most one of each full-depth type. Thus exactly one of these candidate role rows accounts for each legal family (if roles overlap, choose any one actual role assignment):
 - one11_b = \((L,B,J_b)\), two_b = \((L,L,J_b)\), hyb_b = \((L,K,J_b)\), with \(b=1,2,3\);
 - no11_b = \((L,J_2,J_b)\) with \(b=2,3\);
 - hybB = \((B,K,J_b)\) with \(b=1,2,3\).
@@ -76,4 +76,4 @@ For reproducibility, the table's base is the mandatory atom's exact separated re
 | no11_3 | 163422,-61914,-93666 | 129262,-53206,-68704 |
 | hybB | 208854,-68178,-72756 | 170568,-54330,-37194 |
 
-All displayed reserves after charges are positive; the smallest displayed residue is 3,742 (hyb_2, actual \((Y,C)\)). This proposed proof would apply across the stated named left-bearing scope and physical dual after the true support and arithmetic are independently checked. Until then the provenance and grade of the earlier 328 keys stay unchanged.
+All displayed reserves after charges are positive; the smallest displayed residue is 3,742 (hyb_2, actual \((Y,C)\)). The verified proof applies across the stated named left-bearing scope and its physical dual. The 328 source keys retain their structured finite grade until a uniform sign bound replaces the local atom price kernel.
