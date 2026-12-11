@@ -141,3 +141,33 @@ whenever \(n>x\). For the \(g=7\) forward bound use the actual \(j=h=4,k=l=5\), 
 For the base implication, clip the two actual cutoffs to \(D_0\) on this fixed roof prefix, \(\alpha=\min(h_1,D_0),\ \beta=\min(h_2,D_0)\). In the exact counts of §1, raising \(\alpha\) from \(i-1\) to \(i\) adds \((\beta+2)(U_i+V_i)\) if \(i>\beta\), otherwise \((i+2)(U_i+V_i)+\sum_{s=i}^{\beta}U_s\). The positive prefix inequality just proved gives \(U_s\ge-\lambda V_s\) with \(\lambda=3/(D_0+3)\). Since \(V_s\le V_i\) there, the latter increment is at least \([i+2-(\beta+3)\lambda]V_i\ge0\); the former is also nonnegative. Therefore \(\alpha=0\) can be used for the lower bound on all genuine both-late prefixes, without moving an original reference or choosing incomparable cutoff values cellwise.
 
 **Remaining proof dependency and true control.** At \(\alpha=0\) the remaining increment in \(\beta\) is \(3U_s\), which can change sign. The actual core cutoffs \((h_0,\ldots,h_8)=(0,0,\beta,0,5,3,2,5,3)\) are realized by adjoining a five-point exterior chain \(E_1<\cdots<E_5\) and adding \(i<E_{h_i+1}\) when that endpoint exists. The true width is four (witness \(4,5,6,E_1\)); the original core degree plus external incomparabilities is at most nine, and each exterior is above \(0,1,3\). At \(s=1\), the contributions by actual root-5 gap \(b=1,2,3\) are \(-372,-36,108\), giving \(U_1=-300\). At \(s=2\) the surviving gaps are \(b=2,3\), contributions \(-44,62\), giving \(U_2=18\). Hence the true intermediate cutoff \(\beta=1\) is worse than either endpoint \(0,2\). This is a countercontrol to endpoint minimization, not to positive final score. The old final long-root sign guard is not removed, and neither r1 nor r7 is upgraded.
+
+
+## 5. Paper replacement on the two tight long-root lanes
+
+Take \(h=h_6=4,\ q=h_7=3,\ x=h_4\in\{1,2\},\ y=h_5\ge3\) and any actual \(p=h_8\ge y\). Use the same native reference throughout. After §4 set \(\alpha=0\) only for a lower bound on the true both-late account. The remaining contribution per roof order is \(F=8K+27N+3P+9\), plus \(3(K-sP)\) at every \(s\le\min(a,b,h,\beta)\). Maintain the same actual \(\beta\) across all bands.
+
+Partition actual \(b=g_5,l=g_8\) into six disjoint bands: \(b\le l\le3\), \(b\le3,l=4\), \(b\le3,l=5\), and \((b,l)=(4,4),(4,5),(5,5)\). The first is compulsory; each other band is either entirely present or absent by the true \(y,p\). Within each band \(a=1,\ldots,x\), \(k=a,\ldots,3\). To evaluate the exact sum, fix \(a,b,k\), and intersect the band with the valid \(l\) interval of one of the six named orders. Those intervals follow from
+\[
+ a\le k\le b\le l,\quad
+ a\le b\le k\le l,\quad
+ a\le b\le l\le k,\quad
+ b\le a\le k\le l,\quad
+ b\le a\le l\le k,\quad
+ b\le l\le a\le k ,
+\]
+respectively. Split at \(l=4\); thereafter \(N,L_5,L_7\) are constant in \(l\), so multiply by the actual interval cardinality. For the last three bands the only order is \(4758\): \(N=9,8,7\) and \(K=-6(k+2),7-6(k+2),14-6(k+2)\), respectively, with \(P=-4\). These bands are direct arithmetic sums over the genuine \(k\) interval \(a,\ldots,3\).
+
+On the band let \(U_s\) sum \(K-sP\) over orders whose true \(a,b\ge s\). The resulting elementary sums \((F,U_1,U_2)\) are:
+\[
+\begin{array}{c|r|r}
+ &x=1&x=2\\\hline
+b\le l\le3&(2988,-1077,0)&(9072,-1377,-356)\\
+b\le3,l=4&(-1602,-615,0)&(-2058,-965,-278)\\
+b\le3,l=5&(-1311,-528,0)&(-1669,-832,-234)\\
+(4,4)&(144,-60,0)&(192,-106,-38)\\
+(4,5)&(231,-39,0)&(337,-71,-24)\\
+(5,5)&(318,-18,0)&(482,-36,-10)
+\end{array}
+\]
+Thus all true prefixes on a band are bounded below by the result at the same common \(\beta=x\). Pay the negative optional band values once and discard positive optional values, without treating a missing band as supplying anything. The total both-late lower bounds are \(-6621\) and \(-7021\). Add the disjoint original early-root supplies of §2, totaling \(6645\) and \(7247\) respectively. The resulting native score is at least 24 or 226 on each actual exterior in this slice. This proof uses the actual interval sums and the earlier real reserves, not a scan of the 576 rectangles, and has been independently audited. No other long-root lane or full reference grade changes here.
