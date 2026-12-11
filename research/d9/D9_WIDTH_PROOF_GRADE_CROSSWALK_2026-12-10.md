@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,059 / 39,061 / 0 in conservative credit, or 18.83% / 81.17% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,079 / 39,041 / 0 in conservative credit, or 18.87% / 81.13% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -574,7 +574,7 @@ The [paper replacement](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_202
 - written:3444: 27143,27149,27153,27159,27165,27169,27177,27179,27183,27201,27205,27213,27241,27249,27255,27273,27277,27285,27327,27329,27333,27341.
 - written:4444: 27144,27150,27154,27160,27166,27170,27178,27180,27184,27202,27206,27214,27242,27250,27256,27274,27278,27286,27328,27330,27334,27342.
 
-Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. After the additional 02/30/40 reclassification, current W6 grades **9,059 paper / 39,061 structured finite / 0 original-only** of 48,120 keys.
+Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. After the additional 02/30/40 reclassification, the W6 checkpoint was **9,059 paper / 39,061 structured finite / 0 original-only** of 48,120 keys.
 
 
 ### Native #499 r6 and r7: both retirement audits passed
@@ -585,3 +585,21 @@ The same original #499 fixed-exterior setup now has a [paper proof for the favor
 ### Width-six paper-grade dependency audit (prior credits, no duplicate credit)
 
 The previously credited **144** true 02/10/30 keys retain paper grade: the [common shell moment](./D9_W6_TRUE_02_10_30_SHARED_C_HEAD_DRAFT_2026-12-11.md#uniform-pure-anchor-gap-expansion-replacing-the-five-inventory-rows) replaces the five complete-window endpoint rows on the 30 sensitive keys with one bound by actual shell capacity. The credited **240** true 02/20/30 keys also retain paper grade: the [corrected shared left-shell bound](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#corrected-shared-left-shell-bound-when-the-actual-right-label-is-13) keeps actual 13 intact and supplies the missing bound for 21/11/13 as well as the 31/11/13 branch, 10 keys per branch. The **132** true 02/10/40 keys retain their paper grade; its proof bounds simultaneous focal-slot demands without using complete-window or original-key sign selection. The independently reclassified **170** true 02/30/40 keys remain structured finite. No coverage count is added by these repairs.
+
+
+### True 04,10,20 and three right-only mixed labels: +20 paper keys
+
+The [audited core/shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_2026-12-11.md#audited-paper-migration-c041020-with-three-right-only-mixed-windows) gives uniform reserve 35,682 on the five true retained prefixes and their physical dual, without the former support-atom sign bank. It keeps true endpoint weights and counts shared core extremes by distinct named positions. Of 50 literal source hits, 30 all-shallow are withheld. No old-union or present exact-ID overlap among the retained 20.
+
+- dual:0444: 19935, 20190.
+- dual:1444: 19936, 20191.
+- dual:2444: 19937, 20192.
+- dual:3444: 19938, 20193.
+- dual:4444: 19939, 20194.
+- written:3333: 112498, 112678.
+- written:3334: 112499, 112679.
+- written:3344: 112500, 112680.
+- written:3444: 112501, 112681.
+- written:4444: 112502, 112682.
+
+Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. Current W6 grades **9,079 paper / 39,041 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
