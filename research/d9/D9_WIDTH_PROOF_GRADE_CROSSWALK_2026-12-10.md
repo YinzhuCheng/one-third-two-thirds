@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,021 / 38,099 / 0 in conservative credit, or 20.83% / 79.17% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,669 / 38,451 / 0 in conservative credit, or 20.09% / 79.91% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -533,9 +533,9 @@ The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFI
 Sorted decimal LF SHA-256: `6e06541e5bd1ef6604cd5d842ece812f6a708a04bed10979340b5abe3253db30`. At that checkpoint W6 grades were **9,669 paper / 38,451 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True C01 deep pure pairs 20/30, 20/40, 30/40: net +352 paper keys
+### True C01 deep pure pairs 20/30, 20/40, 30/40: 352 original keys retain structured finite grade
 
-The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET_HEAD_DRAFT_2026-12-11.md) covers three/four true tapes (where C01 genuinely forces L4<U2), all real cuts, and physical dual. Only actual 30+40 excludes the real 31 window. A single C net-head cofactor guard yields minimum residue 101844. Of 512 literal original hits, 160 all-shallow keys are withheld. The following 352 depth-four original keys are disjoint from all previous credits (132,132,88 in the listed pure-pair order).
+The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET_HEAD_DRAFT_2026-12-11.md) covers three/four true tapes (where C01 genuinely forces L4<U2), all real cuts, and physical dual. Only actual 30+40 excludes the real 31 window. A single C net-head cofactor guard yields minimum residue 101844. Of 512 literal original hits, 160 all-shallow keys are withheld. The following 352 depth-four original keys are disjoint from all previous credits (132,132,88 in the listed pure-pair order). This batch was initially entered as paper. A second independent check found all 70 tape floors are proof-bearing finite minima over complete legal mixed-window types. The guard and source coverage stand; the grade is corrected pending a symbolic envelope.
 
 - 20/30 written orientation 2444: 28656,28741,28753,28981,29066,29078,29297,29309,29321,29527,29539,29569,30054,30273,30297,30503,30515,30545,31142,31154,31166,31196.
 - 20/30 written orientation 3444: 28657,28742,28754,28982,29067,29079,29298,29310,29322,29528,29540,29570,30055,30274,30298,30504,30516,30546,31143,31155,31167,31197.
@@ -558,4 +558,4 @@ The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET
 - 30/40 physical dual 3444: 77331,77339,77363,77371,77435,77443,77459,77515,77579,77587,77603.
 - 30/40 physical dual 4444: 77332,77340,77364,77372,77436,77444,77460,77516,77580,77588,77604.
 
-Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. Current W6 grades **10,021 paper / 38,099 structured finite / 0 original-only** of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. Current W6 grades **9,669 paper / 38,451 structured finite / 0 original-only** of 48,120 normalized original keys.
