@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,984 / 42,136 / 0 in conservative credit, or 12.44% / 87.56% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 6,129 / 41,991 / 0 in conservative credit, or 12.74% / 87.26% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,18 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 one true central mark and three true mixed windows, +145.** The scoped paper guard handles \(\{00,a0,0b,I,J,K\}\), \(1\le a,b\le4\), where each of \(I,J,K\) has two nonzero wings and depth at most four; all fixed named paths and real cuts are included. The central mark forces separation. The proof uses the closest left/center/right true moments under a common six-window density and charges only actual mixed–mixed adjacencies. Its strict margin is \(28Z-3H\ge1114Z/11753\). No further depth multiplicity restriction is used for the guard.
+
+Source join on the 48,120 retained keys: 480 hits, all normalized at q4444; 335 old hits (disjoint layers of sizes 270, 36, 10, 18, and 1). This gives 145 new keys, not all 480. The overlap layers are both actual pure depths at least two, remaining bounded true wing depths, remaining exactly-one-high, remaining already-paid long/medium combinations, and the remaining opposite-long case. Net source IDs by oriented pure-wing depths:
+
+- Pure-wing depths (1,1): 4832, 4836, 4839, 4850, 4854, 4875, 4876, 4878, 4882.
+- Pure-wing depths (1,2): 6623, 6652, 6656, 6659, 6670, 6674, 6695, 6696, 6698, 6702.
+- Pure-wing depths (1,3): 7967, 7968, 7970, 7971, 7973, 7975, 7976, 7978, 7979, 7981, 7985, 7986, 7988, 7996, 7997, 7999, 8003, 8014, 8017, 8021, 8024, 8032, 8033, 8035, 8039, 8060, 8061, 8063, 8067.
+- Pure-wing depths (1,4): 8968, 8969, 8971, 8972, 8974, 8976, 8977, 8979, 8980, 8982, 8986, 8987, 8989, 8997, 8998, 9000, 9004, 9015, 9018, 9022, 9025, 9033, 9034, 9036, 9040, 9061, 9062, 9064, 9068.
+- Pure-wing depths (2,1): 5038, 5130, 5155, 5158, 5184, 5188, 5265, 5266, 5268, 5272.
+- Pure-wing depths (3,1): 4960, 4967, 4978, 4982, 4986, 4996, 5003, 5014, 5018, 5022, 5042, 5046, 5050, 5078, 5082, 5086, 5096, 5134, 5142, 5162, 5170, 5198, 5202, 5206, 5216, 5282, 5286, 5290, 5300.
+- Pure-wing depths (4,1): 4962, 4969, 4980, 4984, 4989, 4998, 5005, 5016, 5020, 5025, 5044, 5048, 5053, 5080, 5084, 5089, 5099, 5136, 5145, 5164, 5173, 5200, 5204, 5209, 5219, 5284, 5288, 5293, 5303.
 
 **W4 #499 r9: independently reviewed paper sign replacement.** For the ninth native mode-0 reference \(\texttt{012364578}\), coefficient vector \(\texttt{[[6,1],[8,1]]}\), the original signed total is \(3(N_{54}+N_{46})-2N\). Keep the full true exterior tape and the real relation \(4<8\). The genuine \(e=1\) return moves the named 3 to one legal slot on the same tape; four possible predecessors in the return map together owe at most \(2\cdot15+2\cdot184\), versus a donor of at least 664. For \(e\ge2\), ordinary higher rows can owe at most \(36e\), covered by the true first two rows whenever the higher debt is possible. Three disjoint initial \(012\) layouts each leave at least 20, giving the conservative bound **60 per true exterior**. This removes the shared finite kernel only for r9; r5/r10 still retain it. This is a local reference update, not a width-four percentage.
 
