@@ -142,3 +142,32 @@ We have \(u+v+t\le4\) and \(W\le7-u-v-t\). Substitution of the latter upper boun
 At fixed real exterior word and fixed actual slot of 7, this debt of four has at most three sources (the possible gaps 2 through 4 of 4, keeping \(4<7\)). Move actual 4 into gap 0, after the latest 012 and before actual 5. This realizes \(u=2,v=1,t=0,W=4\) with margin 40, in the same genuine exterior-and-7 class. No caps or predecessor relations are lost. This sole donor covers all at most 12 units of local debt, and its fixed 7 slot identifies the class uniquely. All-earlies \(475,457,547\) are untouched; their true early scores \(220-28e,\ 333-33e,\ 436-32e\) sum to \(989-93e\ge617\).
 
 This retires 69 more formal roof shapes: three choices of \(e=2,3,4\), and for each 21 choices of \(0\le a\le c\le5\) at \(h=0\) plus two \(h>0\) shapes with \(a=c=0\) by the actual width gate. Of the old 620 shapes, 299 still depend on the historical sign verifier (this appendix does not treat \(d=1,b=1\)). The reference remains mixed.
+
+
+## Paper replacement for the complementary \(h_8=h_5=1\) line
+
+This is the same fixed signed native reference as above. Now \(e=2,3,4\), and actual \(5\) may be early (gap 0) or in gap 1. If it is early the earlier proof's local formula applies verbatim, since \(0,1,2<5\) forces the whole real base into gap 0. The new late placements cannot be ignored or charged every time to the same early packet.
+
+First \(h_3=0\). Fix the exact real exterior and real gaps of \(4,7\), with actual \(4<7\) if both are in one gap. Let \(B,A\) be their counts in gaps 0 and 1 respectively, and \(W=e-1+\#\{4,7\text{ in gaps }2,\ldots,e\}\). Place a late actual 5 after \(j\) of the \(A\) labels in gap 1, so the literal shared count is \(v=A+1-j\). The directed term with \([5<3]\) is zero when \(h_3=0\) and 5 late.
+
+* When \(B=0\) and \(g_1=g_2=0\), the private-before count is \(u=j+2\), including the actual first exterior separator. The five early slots of 3 before the latest base label, plus the three after it which add one to \(u\), give late-placement score \(v(8j+19-8W)\).
+* In the same \(B=0\) case, the real optional root packets \((g_1,g_2)=(0,1),(1,0),(1,1)\) have respectively \(3,2,2\) allowed early orders of 3 (including their actual base orders); the latest base is in gap 1, so now \(u=j+1\). The actual original root caps only admit or omit each entire packet. Their sum is bounded below by \(7v\min(0,j+1-W)\). This pays a genuine debt without assuming arbitrary optional packet multiplicities.
+* If \(B\ge1\), both base labels are forced into gap 0 by actual \(4<7\) and the early member's true predecessors. With \(u=B+2+j\), the late-placement score is exactly \(v[5(u-W)+3(B+1)(u+1-W)]\).
+
+Add these contributions for \(j=0,\dots,A\) to the early-5 formula for its actual placements before, among or after the early 4/7 marks. All contributions are nonincreasing in \(W\), so setting \(e=4\) conservatively bounds the real smaller values, without altering any cutoff or assignment. The following table groups only the relative actual gap positions, not roof configurations. Each entry includes all allowed early and late placements of 5 and all real base packets, with optional negative packets bounded as above.
+
+| actual gap of 7 | actual gap of 4 | lower score |
+|---|---|---:|
+| 0 | 0 | 640 |
+| 1 | 0, 1 | 310, 14 |
+| 2 through 4 | 0, 1, 2 through actual gap of 7 | 140, \(-66\), \(-53\) respectively |
+| 5 | 0 | at least 140 |
+| 5 | 1, 2 through 4, 5 | \(-22\), \(-26\), 9 respectively (conservative) |
+
+For instance, with both marks in gap 1, the compulsory early score is 68 and the three late positions have lower scores \(-57,-8,11\), giving 14. If both are in gaps 2 through 4, \(W=5\) at \(e=4\), so the early score is \(-4\) and the late lower score \(-49\). The other rows are immediate substitutions of the actual \(A,B,W,j\), with \(j\) following the same literal order of 4 and 7.
+
+Pay by fixing the actual slot of 7 and the same true exterior. If 7 is at gap \(2,3,4\), the genuine 4-at-gap-0 family supplies at least 140 just once for all sources with this same 7 slot. Remaining debts in these three classes are at most \(0,32,85\). If 7 is at gap 5, the same donor pays \(22+3\cdot26\le140\). Moving actual 4 early in that same stem is legal; both base cutoffs are upper cutoffs, so the actual all-early base exists. Same-gap orders of 4,7 follow the fixed comparison. The donor's actual 7 slot and exterior distinguish all donor blocks. The all-early 4,7 block has not been spent, and it contributes at least 640. Thus the total is at least \(640-32-85=523\).
+
+For \(h_3>0\) the original width-four gate gives \(h_7=0\), so 4 and 7 are both early. The preceding all-early group remains available. An extra late 3 before a late 5 then has \(u\ge4>W\) and so adds a positive term; a late 3 after 5 adds the positive \(v(2u+v+1)\). This completes the actual domain without a cutoff scan.
+
+The complementary \(h_8=h_5=1\) line has another 69 shapes by the same native shape count as the preceding line. The active mixed residue is now 230 old roof shapes, all at \(h_8=2,3\).
