@@ -10,7 +10,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end structured finite in D9 | Pure-paper vs structured-only key fractions not audited; 100% combined structured coverage, no original-only fallback required |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,736 / 42,384 / 0 in conservative credit, or 11.92% / 88.08% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 5,802 / 42,318 / 0 in conservative credit, or 12.06% / 87.94% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -19,6 +19,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 5/9 paper (55.56%; widths 2,7,8,9,10), 2/9 structured finite (22.22%; 3,6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
 
 ### Reconciliation and current dependencies
+
+**W6 fixed-path 11 perturbation: +66.** [The repeated-shallow score theorem](./D9_W6_REPEATED_SHALLOW_TRUE_PATH_PERTURBATION_2026-12-11.md) prices a genuine 11 on the original path under the same full measure. 72 native keys minus six already covered by the older all-cut opposite 20/02 theorem yield 66 distinct keys, including eight with both true extremes at crossed cuts. The separate one-center theorem is not included in this increment.
 
 The [one-center long/medium mixed pair theorem](./D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md) adds a true paper route for its separated window family. Its complete anti-join is kept separate; the aggregate above has not yet been changed for this theorem.
 
