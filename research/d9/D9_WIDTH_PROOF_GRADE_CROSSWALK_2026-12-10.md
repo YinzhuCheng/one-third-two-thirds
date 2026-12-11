@@ -289,3 +289,8 @@ Sorted decimal LF SHA-256: `d5bc01003a5b5968250afe9b47fc12e3b7c7de83d92b9ca9f7e9
 ### Native #499 r4: independently reviewed low-cutoff subdomain
 
 For `h5<=1`, retain the true fixed exterior, mode 0 and the original score `3[4<3]+3[6<4]+6[5<6]-4`. On the `h6=0` slice, at each true insertion ordinal `(j,t)`, the three legal early `012` scaffolds each supply at least 36 against at most five early-3 debits of at most 9 each. The donor blocks at distinct `(j,t)` are disjoint. In the `h6>0` slice a genuine negative row can remain; its own available early `t` prefix pays it. This is a paper upgrade for the stated subdomain only, not for r4 as a whole. Native #499 remains 6/10, and W6 stays at 7,627 paper keys.
+
+
+### Native #499 r4: independently reviewed middle cutoff h5=2
+
+The genuine four-antichain {3,4,5,6} forces the first exterior point above one of these vertices and hence above 0. Fix the original exterior and actual placement v of 3. Three legal early 012 scaffolds with 3 at v retain every debtor's actual insertion ordinal (j,t), although the corresponding physical roof slots must be recounted. On h6≥2, the same-bucket reserve is at least 3·52−5·12−7·5=61; on h6=1 the tight bound is at least 10, and on h6=0 the explicitly checked folded bound at v=0 is at least 30. Later 3 rooms with no pre-latest debt pay their own residual. Original r4 score and mode retained. Together with the prior low-cutoff result, h5≤2 is paper; this does not promote the complete reference. #499 remains 6/10.
