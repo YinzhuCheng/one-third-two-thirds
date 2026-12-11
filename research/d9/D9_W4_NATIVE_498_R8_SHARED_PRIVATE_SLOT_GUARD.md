@@ -95,7 +95,7 @@ The inserted symbols \(9,\ldots,14\) in the verifier are ordered boundary separa
 
 ## Paper replacement for the entire \(h_8=0\) line
 
-The old 620 check above is retained as a historical verifier. In the actual \(\texttt{012354867}\), mode 0 reference, the full \(d=h_8=0\) line is now paper. Only the 368 roof shapes with \(d\ge1\) are still load-bearing in that residual verifier. This is not a whole-reference paper promotion.
+The old 620 check above is retained as a historical verifier. In the actual \(\texttt{012354867}\), mode 0 reference, the full \(d=h_8=0\) line is now paper. After that first replacement, 368 roof shapes with \(d\ge1\) were still load-bearing; the next section narrows this further. This is not a whole-reference paper promotion.
 
 Set \(e=h_6\in\{1,2,3,4\}\). Actual \(5<8\) and the true cap on 8 force 5 into gap 0; actual \(0,1,2<5\) force all three of those labels into gap 0 as well. Fix the real exterior word, and begin by deleting 3,6,8 for the count, retaining the true slots and relative order of \(4,5,7\) with actual \(4<7\). The three true orders of the base are 012, 021, 102, namely all orders respecting \(0<2\).
 
@@ -123,3 +123,22 @@ The entire untouched block where 4 and 7 are early gives the following three ord
 They sum to \(590-60e\), so the true score in each fixed exterior word is at least \(530,470,410,350\) for \(e=1,2,3,4\), respectively. The lower bound is sharp in the genuine stem class: put the exterior chain of \(e\) points above every marked label except actual 6, to which all are incomparable. This forces the original other caps to zero, keeps true width four and gives degree \(5+e\le9\) at 6. The sharpness example is not needed for the proof.
 
 For the original finite verifier's shape count, \(d=0\) forces \(b=0\), the \(h>0\) gate is automatic, and there are 21 choices of \(0\le a\le c\le5\), four of \(e\), and three of \(h\). Thus this replaces a *whole structural line* of \(21\cdot4\cdot3=252\) previously load-bearing shapes, not 252 whole width-four keys. The proof retains the original signed score, cap interpretation and actual exterior word.
+
+
+## Paper replacement for \(h_8=1,\ h_5=0\)
+
+Keep exactly the same native source and sign, with \(e=h_6=2,3,4\). The true \(h_5=0\) still puts 5 and the actual three base labels 012 in gap 0. Use \(u,v\) from the zero-right-cap argument, let \(t\) count actual \(4,7\) in gap 1, and put
+\[
+ V=v+1+t,\qquad W=e-1+\#\{4,7\text{ in gaps }2,\dots,e\}.
+\]
+The early positions of 3 are again counted with the three true base orders, yielding
+\[
+ F=5V(u-W)+3uV(u+1-W)+3v(V+1)(2u+V+2).
+\]
+A genuine 3 in gap 1 is after 5 and adds a shared slot, with positive divided score \((V+1)(2u+V+2)\); a later 3 contributes \(V(2u+V+1)>0\), irrespective of the change of its private-after slot count. Dropping those late positions does not undercount any debt.
+
+We have \(u+v+t\le4\) and \(W\le7-u-v-t\). Substitution of the latter upper bound only lowers \(F\). It gives a quadratic in \(V\) of positive quadratic coefficient \(5+3u+3v\). The first increments in \(t\) when admissible, for \((u,v)=(1,1),(1,2),(2,1)\), are respectively 25, 83, 53. Subsequent increments are no smaller. For typical \(t=0\) and the pairs \((1,1),(1,2),(1,3),(2,1),(2,2),(3,1)\), the resulting lower bounds are \(-4,105,308,40,201,108\). Therefore a deficit can occur only at \(u=v=1,t=0,W=5,e=4\), with both actual 4 and 7 in gaps 2 through 4. Indeed at \(u=v=1,t=0\) the exact formula is \(76-16W\).
+
+At fixed real exterior word and fixed actual slot of 7, this debt of four has at most three sources (the possible gaps 2 through 4 of 4, keeping \(4<7\)). Move actual 4 into gap 0, after the latest 012 and before actual 5. This realizes \(u=2,v=1,t=0,W=4\) with margin 40, in the same genuine exterior-and-7 class. No caps or predecessor relations are lost. This sole donor covers all at most 12 units of local debt, and its fixed 7 slot identifies the class uniquely. All-earlies \(475,457,547\) are untouched; their true early scores \(220-28e,\ 333-33e,\ 436-32e\) sum to \(989-93e\ge617\).
+
+This retires 69 more formal roof shapes: three choices of \(e=2,3,4\), and for each 21 choices of \(0\le a\le c\le5\) at \(h=0\) plus two \(h>0\) shapes with \(a=c=0\) by the actual width gate. Of the old 620 shapes, 299 still depend on the historical sign verifier (this appendix does not treat \(d=1,b=1\)). The reference remains mixed.
