@@ -1,5 +1,7 @@
 # D9: width 2–10 proof grades, audited snapshot (2026-12-10 JST)
 
+**导航：** 本页是按宽度的验收账；请从 [D9 机制证明地图](README.md) 查定理、依赖与可迁移条件。
+
 D9 means maximum incomparability degree at most nine, and widths below refer to **exact** width. These are proof-route counts, not a probability measure on posets. There is no valid weighted average of the different normalized key spaces.
 
 **Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
