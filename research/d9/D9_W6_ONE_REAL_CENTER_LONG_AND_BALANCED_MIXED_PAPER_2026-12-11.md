@@ -60,6 +60,17 @@ Choose the best two gains at distinct positions (use the larger of the two choic
 
 The exact largest upper bound is \(6352123/683298 = 28/3-25325/683298\), at right \(k=4,A@1,B@2\) under the common correction. The separately corrected exceptional assignment gives \(345888/37961\). Checking these six positional bounds uses only the displayed rational prices and two distinct positions, no finite sign checks over actual profiles. Reflection reverses the physical gaps and the original path simultaneously, preserving all scores.
 
-## Scope of ledger credit
+## Audited source accounting
 
-The mathematical scope above is established independently of source listing. The full independent join against the current paper-key ledger is a separate audit; no revised width-six aggregate is asserted in this note. In particular it does not claim new credit for any profile already receiving a paper proof elsewhere.
+The pinned 48,120-row models_w6.tsv (unpacked SHA-256 f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae) has 210 q4444 matches before excluding simultaneous 20 and 02 (30 already paper). Among the remaining 180, the frozen earlier no-table set removes 64: eight shallow-only per ordered high-type pair, plus four with one pure deep type (possibly repeated) for each of (31,21), (31,22), (13,12), (13,22). Its frozen union digest is 85093840608d7091cd29222383359a5e250d24bf5de657d4e52e40d5a5186b9a. The original 872-key paper baseline, the separately audited +66 no-00 perturbation, and all later named paper scopes are disjoint from the resulting 116 keys. Independent source regeneration agrees on sorted ASCII decimal IDs, newline after each: SHA-256 c3606540ddcaf1d819332f9e27aec2aea67ecad3fa99e3e5406c8670ac37ea8e.
+
+| Actual high pair | Newly paper keys |
+|---|---|
+|31,12|3227,3426,3520,3682,3881,3926,4751,4845,5010,5179,5502,5701,5746,6571,6616,6781,9746,9911,10080,10406,10575,11045|
+|31,21|3245,3444,3574,3700,3899,3944,4769,4899,5064,5324,5520,5719,5764,6589,6634,6799,10460,10720|
+|31,22|3249,3448,3578,3704,3903,3948,4773,4903,5068,5328,5524,5723,5768,6593,6638,6803,10464,10724|
+|13,12|3421,3510,3876,4746,4835,5000,5154,5696,5741,6566,6611,6776,9736,9901,10055,10396,10550,10985|
+|13,21|3231,3430,3545,3686,3885,3930,4755,4870,5035,5260,5506,5705,5750,6575,6620,6785,9771,9936,10161,10431,10656,11252|
+|13,22|3431,3546,3886,4756,4871,5036,5261,5706,5751,6576,6621,6786,9772,9937,10162,10432,10657,11253|
+
+Only the association to the original keys uses the directory audit. The signed inequality was proved on the entire stated family without testing its actual signs. The aggregate, including the separate already-credited +66, is 5,918 paper and 42,202 structured finite of 48,120.
