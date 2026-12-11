@@ -70,3 +70,22 @@ for e in range(1,7):
 ~~~
 
 No cutoff sign scan is used. This is a **structured finite** replacement for this exact original r10, not a pure-paper proof of the length-guard sign and not a whole-width result.
+
+
+## Paper replacement: actual 6 has one genuine insertion hole
+
+This is the real ordinal parameter \(e=1\), not an assertion about the source cutoff \(h_6=0\). Keep the original mode-0 reference and signed score. For each true fixed 7 slot \(j\), sum over its actual initial segment \(0\le i\le\min(j,a-1)\) for 4. Write \(Q(B,D)=BD-B(B-1)/2=\sum_{r=0}^{B-1}(D-r)\), with \(B\le D\le9\).
+
+At \(i=j=0\), \(E=3,I=1\); the contribution from \(r=0\) is \(10D+9\), while \(r=1,2\) give \(2D\) and higher \(r\) give zero. This row is exactly \(12D+9=12d+33\ge45\). For \(i=0<j\) one has \(E=2,I=1\). The \(r=0\) subtotal is \(6D+5\), \(r=1\) gives one, and higher \(r\) give \(-(D-r)\); thus the row is \(8D+5-Q(B,D)\).
+
+For \(i\ge1\), \(E=I=1\), and the true extra care at the first hole adds \(D+1\) to the total mass and to the mass with \(r<i+1\). Hence the exact row is
+\[
+ D+1+3Q(\min(B,i+1),D)-2Q(B,D).
+\]
+It is positive when \(i\ge b\), because \(B=b\le i+1\). In the remaining initial segment \(i<b\), \(B,D\) are constant at fixed \(j\). For \(i\ge3\), if \(B>i+1\), the row is at least \(13D-17-D(D+1)>0\) for \(5\le D\le9\); otherwise the row is positive directly. Thus we need only the three initial prefixes through \(i=0,1,2\) as applicable. Using \(Q(B,D)\le D(D+1)/2\), these are at least
+\[
+ 8D+5-\tfrac12D(D+1)>0,\quad
+ 15D+3-\tfrac32D(D+1)\ge3,\quad
+ 25D-5-\tfrac52D(D+1)\ge-5 .
+\]
+These inequalities are concave quadratics on \(2\le D\le9\). A present \(j=1\) uses just the first two cases and gives at least 3. At most five true later \(j\)'s each owe at most five, covered once by the mandatory \(j=0\) reserve on the very same exterior. Thus a nonempty tape has at least 23 (or at least 45 when only \(j=0\) occurs). All tied orders here are actual orders on the stipulated chain. This removes the \(28^2=784\) length obligations with \(e=1\); 3,920 remain finite for \(e\ge2\) at this checkpoint. These are not width-four keys.
