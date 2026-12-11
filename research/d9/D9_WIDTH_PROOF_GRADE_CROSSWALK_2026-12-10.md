@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,355 / 39,765 / 0 in conservative credit, or 17.36% / 82.64% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,383 / 39,737 / 0 in conservative credit, or 17.42% / 82.58% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -382,4 +382,26 @@ The [independently reviewed fixed-path proof](./D9_W6_TRUE_03_20_30_LEFT_MIXED_T
 - written orientation 2244: 90104,90945,91017,91755,91791,91881,94302,94342,94382,94482.
 - written orientation 2224: 94300,94340,94380,94480.
 
-Sorted decimal LF SHA-256: `0914e430a630acc86373475f5fc60fb96c452c157045e4ca780bad7fb88ef2ad`. Current W6 grades **8,355 paper / 39,765 structured finite / 0 original-only** out of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `0914e430a630acc86373475f5fc60fb96c452c157045e4ca780bad7fb88ef2ad`. At that checkpoint W6 grades were **8,355 paper / 39,765 structured finite / 0 original-only** out of 48,120 normalized original keys.
+
+
+### True 03/20/40 right-only mixed family, net +28 paper keys
+
+The [reviewed actual endpoint proof](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md) covers all ten true downsets and the physical dual with three right-only mixed windows. It retains the real slot-7 C/13 collision and the C incoming price, omitting C's outgoing price only when C is actually last. Of 70 source hits, 42 all-shallow keys are withheld. The following 28 original keys are new after anti-join; this is not credit for the left-mixed complement.
+
+- physical dual 1344: 50182,50623.
+- physical dual 1444: 50183,50624.
+- physical dual 2344: 50184,50625.
+- physical dual 2444: 50185,50626.
+- physical dual 3344: 50186,50627.
+- physical dual 3444: 50187,50628.
+- physical dual 4444: 50188,50629.
+- written orientation 2334: 86417,87222.
+- written orientation 2344: 86418,87223.
+- written orientation 2444: 86419,87224.
+- written orientation 3334: 86420,87225.
+- written orientation 3344: 86421,87226.
+- written orientation 3444: 86422,87227.
+- written orientation 4444: 86423,87228.
+
+Sorted decimal LF SHA-256: `e631f3fe11045df3336b6c7d81bd7a2896080d22e951162d0127da576ca2d69d`. Current W6 grades **8,383 paper / 39,737 structured finite / 0 original-only** out of 48,120 normalized original keys.
