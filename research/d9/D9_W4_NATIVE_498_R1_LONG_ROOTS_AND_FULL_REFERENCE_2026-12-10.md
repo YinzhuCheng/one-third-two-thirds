@@ -209,3 +209,39 @@ Using the old root-5-early reserve \(G=78\) and the same true \(T-D+U\), the ori
  \end{array}
 \]
 For the tight \(h=2,x=1,q=2\), the six band floors are \((-192,-896,-896,46,46,46)\) with early support 2536. Keeping the mandatory first band, charging the two negative optional bands and taking no optional credit leaves 552. The interval sums and inherited disjoint debits were independently checked. Combined with the high-\(h_6\) result, the full native long-root room with \(x\le2\) (hence \(y\ge3\)) is paper. This does not yet remove the native \(x\ge3\) guard or promote the complete shared r1/r7 reference.
+
+
+## 6. Reduce the remaining large-left-root room to \(x=q=3\)
+
+For \(x\ge3\), write the following lower guard on one true exterior: take the actual both-late sum after setting \(\alpha=0\), add \(78+T-D+U\) from the disjoint accounts in §2, and leave the same true \(\beta,y,p\) in every term. This lower guard, not the actual total on a changed poset, is weakly increasing along the following operations on its ordinal arguments:
+
+1. Increase the actual top-7 prefix \(q\) by one while \(x\) is fixed and \(q\ge x\). The only new both-late words have \(k=q\) at the new value. Keep the early reserve increment computed from its independent true formulas.
+2. Increase the root-4 prefix \(x\) by one at \(q=x\) (the new value). This adds only actual \(a=x\) words to the both-late account and the actual additional \(U\) reserve. If the new \(\beta\) exceeds the old \(x\), the old both-late sum is unchanged by clipping it at that old \(x\), since every old \(a\) is smaller. Nothing depends on changing a real scored name.
+
+For both operations sum each new \(b,l\) band on its actual roof-order support, with \(F\) and \(U_s\) from §5. A safe signed bound for a block is \(F+3\sum_s\min(0,U_s)\), so no choice of \(\beta\) is made in the estimate. Keep \(b=1,l=1\) mandatory; other \(b\)'s or \(l\)'s need be charged only if their bound is negative. The interval computation is the same as §5, now with either one \(k\) or one \(a\) fixed. In all but one increment it suffices to use this optional-debt rule on each \(l\), after summing over the true six orders.
+
+For clarity the resulting lower increments (including the actual increase of \(78+T-D+U\)) are:
+\[
+\begin{array}{c|rrrr}
+ \text{increment ending at }(x,q)& h=1&h=2&h=3&h=4\\\hline
+ q\uparrow,\ (3,4)&3147&2947&2164&25\\
+ q\uparrow,\ (3,5)&3460&4244&4633&4680\\
+ q\uparrow,\ (4,5)&3981&4815&5266&5429\\
+ x\uparrow,\ (4,4)&496&517&483&558\\
+ x\uparrow,\ (5,5)&521&571&621&671
+\end{array}
+\]
+These are sums of the actual short intervals, not separate tests of true \((y,p,\beta)\) or of original scores. To reproduce the especially small entry for \(h=4,x=3,q=4\), keep each real \(l\)-prefix together before taking the negative parts of the \(U_s\). For the added \(k=4\), the lower values \(F+3\sum_s\min(0,U_s)\) indexed by actual \(p=b,\ldots,5\) in each row \(b\) are
+\[
+ \begin{array}{c|l}
+ b&\text{prefix lower bounds}\\\hline
+ 1&1590,3180,4770,5004,4067\\
+ 2&1581,3162,2832,1538\\
+ 3&1566,786,-724\\
+ 4&-1386,-2934\\
+ 5&-246
+ \end{array}
+\]
+Keeping the mandatory first row and charging every optional negative gives at least \(1590-724-2934-246\). The actual early increment is \(2339\), so at least 25 remains. Ignoring those real row prefixes instead would allow apparent debt that cannot be jointly charged.
+
+Consequently each large-left-root case is bounded below by the guard at \(x=q=3\), with the same \(h,y,p\) and true \(\beta\) clipped at 3 only if necessary. The four remaining small-prefix sign bounds at \(x=q=3\) must still be supplied. This monotone reduction alone does not retire the final large-left-root evidence.
