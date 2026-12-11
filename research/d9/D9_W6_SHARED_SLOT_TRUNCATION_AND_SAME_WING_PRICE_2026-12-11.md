@@ -513,3 +513,64 @@ Thus the complete reserve has a lower bound
  \ \ge\ 109410-4(19302)-4(7122)=3714 .
 \]
 The proof does not require a positive reserve for individual signed coefficients; base mass is used only once in this polynomial. It does not require re-optimizing a path in any coefficient and does not treat the bounds as independent accounts. The remaining mode with three shell-bearing names would have a cubic term and is not included.
+
+
+## 14. Three shell-bearing mixed names: use one endpoint potential, then count true collisions
+
+**Claim.** In §13, allow all three mixed windows to differ from \(11\). With the real D9 capacities kept, the same physical cuts and every same named path satisfy \(28Z-3H\ge336>0\) in factorial units. This is the complement to §13 for this actual pure triple and its physical reflection.
+
+The extra slots of the five possible mixed types \(31,21,22,12,13\) are, respectively, \(FD,D,DR,R,RT\), where \(F=1,D=2,R=6,T=7\). The two D9 inequalities \(n_2+f_2+f_3\le2,\ n_1+f_1+f_2\le2\) bound the number of names containing \(D\) and \(R\) by two. Each of \(F,T\) is unique. For each choice of at most one real extra slot per name, freeze the extra slots and the three pure labels, and insert the remaining identical base bands by the exact cofactor in §13. The true law is the sum of these coefficients with unit weights, not the sum of unrelated extremal measures. A same-slot pair supplies the genuine factorial; when shifted slots are different, their mutual sign is retained.
+
+Here use \(d_i=(M_{iX}+M_{iY})/2\) and \(E_{ij}=M_{ij}-d_i+d_j\) (half the corresponding quantities in §13). Write the actual-path endpoint price on the **whole summed law** as \(P=5(\max d-\min d)+d_{\rm second\,max}-d_{\rm second\,min}\). The coefficient residual budget is the sum of upper bounds \(6R_c\), where \(R_c\) is the sum of positive row maxima of its own signed matrix, with the genuine repeated-row head rebates below. Thus \(H\le P+6\sum_c R_c\); these estimates all apply to the same originally fixed path.
+
+### The whole endpoint price is at most \(14Z/3\)
+
+In a coefficient let \(k\) be the number of shifted names and \(p\) the number at slot \(D\). Apart from a shell-only factorial factor \(\chi=\prod_{g\notin I}(\#\text{shifted at }g)!\le2\), freeze the three pure slots with factorial weight \(v=\prod_g n_{g,\rm pure}!\,(p+1)^{[Y@2]}\) and insert the \(3-k\) unshifted names with \((6-[Y@2])^{\overline{3-k}}\). This accounts for the possibility that the pure \(20\) and the shifted \(D\) slot collide. Specifically \(d_Y=-d_X=Z(Y@2)/2\) in each coefficient: away from slot 2 the two pure slots are exchangeable and at slot 2 the true \(Y\) precedes \(X\). The pure \(C\) is later in endpoint order than the two anchors, hence \(d_C\le0\). From these same frozen pure triples the unmultiplied tuples \((Z,5(d_Y-d_C),Z(Y@2))\) are:
+ 
+| \((k,p)\) | Separation | Separation + crossing |
+|---|---:|---:|
+| 0,0 | (7098,23625,1050) | (7980,28560,1260) |
+| 1,0 | (906,3075,150) | (1020,3720,180) |
+| 1,1 | (1056,4050,300) | (1200,4920,360) |
+| 2,0 | (133,462.5,25) | (150,560,30) |
+| 2,1 | (158,625,50) | (180,760,60) |
+| 2,2 | (183,787.5,75) | (210,960,90) |
+| 3,0 | (23,82.5,5) | (26,100,6) |
+| 3,1 | (28,115,10) | (32,140,12) |
+| 3,2 | (33,147.5,15) | (38,180,18) |
+
+The base credit for \(4Z-5(d_Y-d_C)\) is at least 3360. The costs are at most \(2\cdot120\) from single \(D\), \(240\) from the sole possible \(DD\), \(8\cdot40\) from double coefficients using \(D\) and a different slot, and \(8\cdot56\) from the triples (already allowing \(\chi=2\)). Other coefficients are nonnegative. Thus \(5(d_Y-d_C)\le4Z\). For \(Z/7-d_Y\), the base credit exceeds 489; any negative singles cost at most \(2\cdot9\), all doubles at most \(12\cdot30\), and all triples at most \(8\cdot8\). Hence \(0\le d_Y\le Z/7\).
+
+For each mixed name \(i\), first fix which other names shift. When \(i\) remains on its base, the smallest possible \(d_i/Z\) in the resulting true coefficient is \(-3/7\): in the six \((k,p)=(0,0),(1,0),(1,1),(2,0),(2,1),(2,2)\) groups the unmultiplied combined-cut \(d_i\)'s are \(-2520,-330,-450,-50,-70,-90\), and in separation they are \(-2016,-264,-360,-40,-56,-72\). Divide by the corresponding unshifted masses in the table. Fixing all other actual slots gives at least five total insertion rank positions across the base (from \(C,X\) and its three gaps), and the right shell gives at most three (at most two in \(R\), one in \(T\)). A right shift has \(d_i/Z=-1\), whereas any left shift contributes nonnegative \(d_i\). Thus the true full normalized minimum is at least \(-\frac58\frac37-\frac38=-9/14\).
+
+For its upper bound zero, a name with no left option has negative base and nonpositive right contributions. A name with only \(D\) to the left has nonpositive sum of its base and \(D\) coefficients conditional on the other shifts: the frozen cofactor gives respective upper bounds by number of other shifts \(0,1,2\) of \((-1110,-69,-5)\) in separation and \((-1500,-120,-12)\) in the full cut. Two other \(D\)'s are impossible in this comparison. For the unique \(FD\) name \(31\), the unshifted-other group of its three alternatives (base, \(F,D\)) supplies 204 or 480 toward \(d_i\le0\). With one other shift to a right slot the excess is at most 2 or 0; with one shift to \(D\) it is at most 89 or 60 (only one such other name). With two other shifts the excess is at most 23 or 20, including their true collisions. These same-other-shift sums follow from the pure freeze and, for example, their separation values with other states \((0,D),(0,R),(D,R),(R,R),(R,T)\) are \(89,2,23,12,6\), respectively, where 0 denotes the base band; full-cut values are \(60,0,20,4,2\). At most four one-shift options of the former kind and four two-shift options exist, so the base surplus pays all excess once. Consequently \(d_i\le0\) for every mixed name.
+
+The largest potential is now \(d_Y\), the second largest is nonpositive, and only \(C\) may fall below \(-9Z/14\). The contribution \(5(\max d-\min d)\) is bounded by \(4Z\) if \(C\) minimizes and by \(5(1/7+9/14)Z<4Z\) otherwise. The second-rank contribution is at most \(2Z/3\). This proves the claimed endpoint budget without picking endpoints coefficientwise.
+
+### Residual costs, with the real six-shell inventory
+
+For the base coefficient the three base rows want the actual \(Y\) head; after one obtains it, their remaining two row prices are at most 0 (separation) or 98 (full cut). For any single-shell coefficient the two unchanged rows both request the actual shifted head, which at most one can use. These are distinct from charging the true factorial collision in the coefficient; no source or column price is used twice. For doubles and triples one may use the sum of raw positive row maxima. The frozen formula then gives \(18R_c-14Z_c\) as follows, using actual occupied slot numbers, not window types:
+
+| Slots shifted in coefficient | Separation | Separation + crossing |
+|---|---:|---:|
+| none | −85386 | −89292 |
+| 1, 6, or 7, singly | 4866 | 7212 |
+| 2, singly | 552 | 2532 |
+| 12, 26, 27 | 3440 | 4176 |
+| 16, 17, 67 | 3142 | 3786 |
+| 22 | −102 | 492 |
+| 66 | 1946 | 2712 |
+| 126, 127, 267 | 940 | 1100 |
+| 166 | 1696 | 1972 |
+| 167 | 848 | 986 |
+| 226, 227 | 1056 | 1276 |
+| 266 | 1700 | 1984 |
+
+The notation 22 in this table is actual slots \(2,2\), not the window \(22\). The table follows by the same rank formula in §13 (frozen-to-frozen sign, unchanged-to-unchanged zero), and then \(E_{ij}=M_{ij}-d_i+d_j\) in one measure. Only these triples are possible: there can be no three left-bearing names nor three right-bearing names, by the two capacity inequalities for \(D,R\); \(F,T\) cannot repeat. Same-slot pairs 22 and 66 retain their factorial and the additional pure collision if applicable. The proof uses bounds on total numbers of competing coefficients, not a test of any window-profile or path sign.
+
+In \(6\sum R_c-(14/3)Z\), the separation base supplies 28,462. Even six singles, twelve doubles and eight triples cost at most \(6\cdot1622+12\cdot1147+8\cdot567=28032\). In the combined cut the base supplies 29,764. At most five extra slots across the names yield at most five singles, eight doubles and four triples, for at most \(5\cdot2404+8\cdot1392+4\cdot662=25804\). With six, the actual types must be \(13,22,31\), so the three shell sets are exactly \((R,T),(D,R),(F,D)\). Now count the slots, not the labels' separately optimized debts:
+- singles contribute at most \(4\cdot2404+2\cdot844=11304\);
+- doubles: one \(DD\) at 164, six \(D\)-with-non-\(D\) at most 1392 each, one \(RR\) at 904 and four other doubles at most 1262 each;
+- triples: exactly two with both \(R\)'s at most 662 each, and six others at most 426 each.
+
+The sum is 29,652, leaving at least 112. Therefore \(6\sum R_c\le(14/3)Z-112\) on both true cuts. Joining the two budgets proves \(H\le(28/3)Z-112\), i.e. the claimed true balance at least 336. The real three-shell complement and §13 have now covered the entire actual three-mixed family for the stated pure triple; neither proof claims the removal of a pure anchor.
