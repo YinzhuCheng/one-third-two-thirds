@@ -1,3 +1,7 @@
+## D9 现役入口
+
+D9 当前研究从[机制证明地图](research/d9/README.md)进入；证明等级与原键数字以[宽度验收账](research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。下方历次快照保留原状。
+
 ## 2026-11-10｜Q18 精确 child-u-zero δ_v=3 通道闭合
 
 最新接续：[首 O 前缀 cap 与原律付款](increments/2026-11-10/START_HERE.md)。保存准确原合同、新解析证明及研究内独审、真实负尾反控、来源与[公开边界](increments/2026-11-10/q18-delta3/PUBLICATION_SCOPE.md)。
