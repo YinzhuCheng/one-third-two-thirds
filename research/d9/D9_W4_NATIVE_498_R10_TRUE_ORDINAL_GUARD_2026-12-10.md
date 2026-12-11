@@ -1,4 +1,4 @@
-# Width four §5.1 #498 r10: a structured guard on five real hole lengths
+# Width four §5.1 #498 r10: paper proof by true ordinal extension
 
 The [native r10 reference](./D9_W4_NATIVE_498_R2_R6_R11_SHARED_TRUE_TWO_CHAIN_PAPER_2026-12-10.md) is \(\texttt{012364578}\), original mode 0, \(\texttt{[[6,1],[8,1]]}\), with fixed score \(3([5<4]+[4<6])-2\). Fix the actual exterior tape and the literal placements of \(0,1,2,3\), including actual shared-gap orders. The true marked chains to insert are \(4<7,5<8\); 6 is independent of them and all these names follow \(0,1,2\). Call their genuine physical window lengths \(a,b,c,d,e\) for \(4,5,7,8,6\) after the latest base. Each is a prefix of the ordered real hole list to its exterior deadline. Ignore empty accounts. Actual D9 gives \(1\le a\le c\le7,\ 1\le b\le d\le7,\ 1\le e\le6\) (exterior caps at most 5 for the roofs and 4 for 6, and the at most one extra hole from actual 3).
 
@@ -69,7 +69,7 @@ for e in range(1,7):
     assert min(bounds)==30+15*e
 ~~~
 
-No cutoff sign scan is used. This is a **structured finite** replacement for this exact original r10, not a pure-paper proof of the length-guard sign and not a whole-width result.
+**Historical finite checkpoint.** No cutoff sign scan is used at this step. This was a **structured finite** replacement for this exact original r10, not a pure-paper proof of the length-guard sign and not a whole-width result.
 
 
 ## Paper replacement: actual 6 has one genuine insertion hole
@@ -89,3 +89,20 @@ It is positive when \(i\ge b\), because \(B=b\le i+1\). In the remaining initial
  25D-5-\tfrac52D(D+1)\ge-5 .
 \]
 These inequalities are concave quadratics on \(2\le D\le9\). A present \(j=1\) uses just the first two cases and gives at least 3. At most five true later \(j\)'s each owe at most five, covered once by the mandatory \(j=0\) reserve on the very same exterior. Thus a nonempty tape has at least 23 (or at least 45 when only \(j=0\) occurs). All tied orders here are actual orders on the stipulated chain. This removes the \(28^2=784\) length obligations with \(e=1\); 3,920 remain finite for \(e\ge2\) at this checkpoint. These are not width-four keys.
+
+
+## Paper replacement for every other genuine length of 6
+
+Fix the same actual exterior and native base. Treat the first \(e\) positions of 6 as an ordinal prefix in the actual holes, in order to compare with the first \(e+1\). This is a proof operation on the true-slot formula, not a change of the original poset, tape, terms paid, or type of any mark. At fixed \(i,j\) the terms \(B,D,X=i+1\) do not change. If \('\) indicates the longer prefix, then \(E'-E=1+[i=e]+[j=e]\). The effect in each returning \((r,t)\) is exactly
+\[
+ (1+3[r<X])\,\Delta M-3\Delta U
+\]
+with the real same-hole indicators in \(M,U\).
+
+* If \(i<e\), the quantity \(I=X\) stays fixed; all new \(M\) terms have positive multiplier and there is no loss. In particular the actual \(i=0\) row, at any fixed \(j\), gains at least \(4D_0\) just from its actual choices \(r=0,t=0,\ldots,D_0-1\). Here \(D_0\ge2\).
+* If \(i=e\), the real increase in \(U\) is \(1+[r=e]+[t=e]\), while the increase in \(M\) is at least \(2+[r=e]+[t=e]\). A term with \(r<X\) gains at least 5; a term with \(r\ge X\) can lose at most 1 (then \(\Delta U=1\)). Thus the row gains at least \(6Q(\min(B,X),D)-Q(B,D)\ge0\), using \(X\ge2\) and \(B\le D\le9\). When \(B>X\), the latter follows from \(6(2D-1)-D(D+1)/2>0\).
+* If \(i\ge e+1\), both increases equal \(1+[r=e]+[t=e]\). Each added same-hole indicator has positive sign: \(r=e\) or \(t=e\), with \(r\le t\), gives \(r<X\). For \(i\ge3\) the base increase is at least \(3Q(\min(B,X),D)-2Q(B,D)\ge0\), since if \(B>X\ge4\) it is at least \(-D^2+11D-18\ge0\) on \(5\le D\le9\). Otherwise every term is positive.
+
+Only \(e=1,i=2\) can lose. If \(B\le3\) it does not. Otherwise its base change is at least \(-D^2+8D-9\). The two same-hole additions \(r=1\) and \(t=1\) occur respectively \(D-1\) and two times, with the actual \((1,1)\) using both independent additions, so the total increase is at least \(-D^2+9D-8\ge-8\) on \(4\le D\le9\). A fixed actual \(j\) prefix containing \(i=2\) contains \(i=0\) as well because the true 4 slot set is an initial interval. The gain \(4D_0\ge8\) on that fixed \(j\) pays the one exceptional decrease once. No gain from a different actual exterior or different \(j\) is drawn.
+
+Thus the sum for every fixed true 7 position, and hence the native score on the true exterior, is weakly increasing with \(e\) in the genuine length range. Its \(e=1\) base is strictly positive by the preceding paper argument. The entire original \(r10\) is paper; the remaining 3,920 old tuples do not have to be checked. The archival finite verifier above is a diagnostic and not a proof premise. Fixed references \(r1,r7\) and their shared kernel are unaffected.
