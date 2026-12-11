@@ -1,6 +1,6 @@
-# Draft for independent review: true 01 and the remaining deep same-wing anchors
+# Paper theorem: true 01 and the remaining deep same-wing anchors
 
-**No original-key credit yet.** Fix a named \((C,X,Y)\) among \((01,20,30),(01,20,40),(01,30,40)\), three true mixed windows of depth at most four, genuine D9 capacity, the true same-gap factorial measure and one fixed original path with weights \(5,6,6,6,5\). Physical reflection transports that same path and all real relations.
+**Independent review passed.** All 21 grouped envelopes and actual tape supports agree with the proof's explicit true interval formula. Fix a named \((C,X,Y)\) among \((01,20,30),(01,20,40),(01,30,40)\), three true mixed windows of depth at most four, genuine D9 capacity, the true same-gap factorial measure and one fixed original path with weights \(5,6,6,6,5\). Physical reflection transports that same path and all real relations.
 
 C=01 imposes \(L_4<U_2\); \(X=20\) imposes \(L_2<U_1\), while \(X=30\) only imposes \(L_1<U_1\). Consequently the outer order is fixed by the count of lower points preceding \(U_1\). In the order used below, the tapes are \(\texttt{LLLLUUUU, LLLULUUU, LLULLUUU}\) and (only when \(X=30\)) \(\texttt{LULLLUUU}\). Every genuine cut includes the first and a prefix of these. C's cross-tape slot is real slot 5, not an invented central 00. In \((01,30,40)\) actual \(30,40\) fill the neighboring capacity \(n_3+f_3+f_4\le2\), excluding \(31\). The other two families keep the actual optional \(31\) left slot.
 
@@ -34,4 +34,4 @@ Group by B=11, L=21 or 31 if genuinely permitted, A=12, T=13, R=B/A/T, K=one who
 | 34 | hybBR | 203683 | -10643 / -8822 / -3465 | 180753 |
 | 34 | hybLR | 257533 | -1192 / -21468 / -5899 | 228974 |
 
-Every real cut is strictly covered; the smallest reserve in the shared register is 101844, without needing a per-path scan or any assumption of a virtual anchor. Independent review and source-key anti-join are separate.
+Every real cut is strictly covered; the smallest reserve in the shared register is 101844, without needing a per-path scan or any assumption of a virtual anchor. The original source-key anti-join is reported separately in the coverage crosswalk.
