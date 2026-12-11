@@ -111,3 +111,21 @@ Take prices \((\alpha,\beta)_A=(.10,.13),(\alpha,\beta)_L=(.02,.21)\), \((0,.125
       =37167/4100<28/3 .
 \]
 This proof covers all six actual mixed types without reinstating an old common-slot cancellation or changing the fixed path. There is no source-key credit in this appendix until the scopes are joined and deduplicated.
+
+
+## 6. Repricing the released left shared slots: actual A21
+
+The theorem of §§1–3 extends to actual \(A=21\) while \(B\in\{11,12,13\}\) and \(C,L,P,P'\) are unchanged. This is not an application of automatic shared-slot monotonicity. The formerly shared \(x_3\) with \(L\) must be repriced.
+
+The only old price estimate that worsens is \(L\to A\). On the left let \(D\) be the \(r=1\) or \(2\) private far slots of actual \(L=30\) or \(40\), and \(S\) the two shared near slots. The genuine counterpart of \(D\times S\) includes the shared square. Retain the real \(B,P,P'\), each excluding any moved slot of \(D\). The first-coordinate center transfer is at least
+\[
+ \lambda=2+2/7+2/5+2/5=108/35.
+\]
+For positive-support mass \(J\), the distinct other mass contributions are \(2J/|S|\) from the far-center block, \(\lambda J/r\) from each of the two distinct shared-center directions, \((|S|+1)J/r\) from the true shared square, and \(3\lambda J/(r|S|)\) from double center. Thus
+\[
+ E_{L,A}\le(1+2/|S|+(|S|+1+2\lambda)/r+3\lambda/(r|S|))^{-1}
+  =5/79\text{ or }10/89.
+\]
+Both fit the original row/column prices. The true \(A\) positive potential becomes at most \(13/27\), from the nearest-left rate 2 and next-left rate \(7/3\). The remaining old bounds follow by keeping their actual shared slots or by losing only positive atoms: \(A\to L\) retains the right-to-left block, \(A\to P\) loses a possible left private atom, \(P\to A\) stays nonpositive, the two directions between \(A,B\) keep both shared slots, and \(A\) still excludes the farther right sites needed in \(B\)'s reserve. All moments use the new actual \(Z\).
+
+In §3 only the \(L40\)-first, \(A\)-second, \(B\)-last refund uses the changed direction. Replace its refund by \(5(3/20-10/89)\) on that actual first edge, and use \(V_A\le13/27-.13\). That row becomes \(306959711/33171012<233/25\). The two direct middle-order cases use \(L\to P,A\to B\) or \(A\to P,L\to B\), not the changed direction. Every other displayed bound remains valid. Thus the original two global bounds extend to the actual shared-left deletion after paying for it. No additional original-key count is part of this mathematical extension.
