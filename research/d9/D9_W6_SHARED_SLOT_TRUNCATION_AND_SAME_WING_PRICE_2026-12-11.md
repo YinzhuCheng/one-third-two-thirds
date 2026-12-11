@@ -129,3 +129,64 @@ For positive-support mass \(J\), the distinct other mass contributions are \(2J/
 Both fit the original row/column prices. The true \(A\) positive potential becomes at most \(13/27\), from the nearest-left rate 2 and next-left rate \(7/3\). The remaining old bounds follow by keeping their actual shared slots or by losing only positive atoms: \(A\to L\) retains the right-to-left block, \(A\to P\) loses a possible left private atom, \(P\to A\) stays nonpositive, the two directions between \(A,B\) keep both shared slots, and \(A\) still excludes the farther right sites needed in \(B\)'s reserve. All moments use the new actual \(Z\).
 
 In §3 only the \(L40\)-first, \(A\)-second, \(B\)-last refund uses the changed direction. Replace its refund by \(5(3/20-10/89)\) on that actual first edge, and use \(V_A\le13/27-.13\). That row becomes \(306959711/33171012<233/25\). The two direct middle-order cases use \(L\to P,A\to B\) or \(A\to P,L\to B\), not the changed direction. Every other displayed bound remains valid. Thus the original two global bounds extend to the actual shared-left deletion after paying for it. No additional original-key count is part of this mathematical extension.
+
+
+## 7. When the actual central anchor is absent: a repeated true shallow window suffices in one separated family
+
+This is a second mechanism, not an application of the \(00\) cofactor arguments. In separation take actual \(C=01\), any one mixed window \(A=ab\) with \(a,b\ge1,\ a+b\le4\), actual \(L=d0\) with \(d=3,4\), and three distinct labels with the same **real** pure window \(X=10\) or \(20\) on the wing of \(L\), or the physical dual. Any fixed six-label path with the original weights satisfies \(H/Z<7<28/3\). Only linearly combined signed true moments are used, not independent path maxima in the two \(C\) states. No source credit is asserted by this appendix.
+
+Let \(s=|X|\), \(z\) the true central gap, \(y\) the actual nearest right gap, \(C=z+y\), and \(L=s+\ell\). Under the Gamma factorial functional, \(\ell\) sums the \(k=d-\mathrm{depth}(X)\) real private left gaps. The true weight is \(LACs^3\). Relative to one of the genuine \(X\) labels, take raw potentials \(D_i=M_{iX}\). Each of the three \(X\) labels has the identical potential zero, so its incident residuals vanish by actual exchangeability. Only the three nonzero-label types \(L,A,C\) can have residuals \(E^{\rm raw}_{ij}=M_{ij}-D_i+D_j\). The directed comparison of windows with ordered endpoints uses \(1-|I\cap J|^2/(|I||J|)\); for genuinely nested windows it uses the signed difference between left and right overhangs, divided by the outer length. Both follow by integrating the two true positions.
+
+Suppose first that \(X\subset A\). Write \(A=s+r+y+t_\Gamma\), where \(r\) is the additional left sum with shape \(p=a-\mathrm{depth}(X)\) and \(t_\Gamma\) the additional right sum with shape \(t=b-1\); \(\ell\) includes \(r\). Put \(g=p+t\), \(W=p(k+1)+kt\). The signed raw residuals \(LA,LC,AC\) are the moments
+\[
+ \begin{aligned}
+ &\mathcal L[s^3C(r(\ell-r)-(y+t_\Gamma)\ell)],\\
+ &-\mathcal L[s^2\ell A(sC-z^2)],\\
+ &-\mathcal L[Ls^2((s-z)zy+(r+t_\Gamma)(sC-z^2))].
+ \end{aligned}
+\]
+The directed moments therefore have these explicit values (the \(L,A,C\) subscripts in the final column indicate absolute residuals):
+\[
+\begin{array}{c|l|l}
+&Z &(D_L,\ -D_C,\ D_A)\\\hline
+X=10&3840+588k+480g+84W&
+(588k+84W,\ 1920+308k+240g+44W,\
+480(p-t)-600+84[p(k+1)-kt]-108k)\\
+X=20&10800+1440k+1200g+180W&
+(1440k+180W,\ 7020+960k+780g+120W,\
+1200(p-t)-1560+180[p(k+1)-kt]-240k)
+\end{array}
+\]
+\[
+\begin{array}{c|ccc}
+ & |LA| & |LC| & |AC|\\\hline
+X=10&108k+84kt-84p(k-p)&308k+44W&120+20k+240g+44W\\
+X=20&240k+180kt-180p(k-p)&960k+120W&420+60k+780g+120W
+\end{array}
+\]
+For example use
+\[
+ \mathcal L(s^m z^j y^n)
+ =\frac{(m+j+\mathrm{depth}(X))!\,j!\,n!}{(j+\mathrm{depth}(X))!},
+\]
+with the usual unit-rate Gamma normalization, together with \(\mathbb E(\ell r)=p(k+1)\) and \(\mathbb E(\ell t_\Gamma)=kt\). This combines the actual \(C\) center and shell terms exactly by linearity. The inclusion case has \(k\le3,g\le2,W\le4g\) for \(X10\); \(k\le2,g\le1,W\le3g\) for \(X20\).
+
+The remaining case is \(X=20,A=1b\). Write \(s=z+x+v\), \(I=z+x\), \(A=I+y+t_\Gamma\), where \(x,v\) are the two actual left slots of \(X\). The real \(X\cap A=L\cap A\) is \(I\), not \(s\). Here
+\[
+\begin{aligned}
+ Z&=8280+1110k+1200t+180kt,& D_L&=1110k+180kt,\\
+ -D_C&=5172+714k+780t+120kt,&
+ -D_A&=2988+426k+1200t+180kt,\\
+ |LA|&=426k+180kt,& |LC|&=714k+120kt,\\
+ E^{\rm raw}_{AC}&=336+42k-t(780+120k).
+\end{aligned}
+\]
+The last signed entry is
+\(\mathcal L[Ls^2x(vC-zy)]-\mathcal L[Ls^2t_\Gamma(sC-z^2)]\).
+Use \(|E^{\rm raw}_{AC}|\le\max\{336+42k,t(780+120k)\}\), not the sum of the two separately charged terms. Here \(k\le2,t\le2\). This formula uses the true common slot geometry of all comparisons.
+
+In all three regimes the displayed polynomials give \(D_C\le D_A\le D_L\), \(D_C\le0\le D_L\) and \(|LC|\ge|LA|\). The weighted potential sum telescopes to \(5(d_1-d_6)+(d_2-d_5)\), where \(d_i=D_i/Z\) in actual path order. It is at most \(6(D_L-D_C)/Z\). Among the three named exceptional labels at most two actual path edges occur, and each has weight at most 6. Therefore
+\[
+ H \ \le\ 6\bigl[D_L-D_C+|LC|+\max(|LA|,|AC|)\bigr]
+\]
+in raw units. Substituting the polynomials and their stated parameter ranges makes \(7Z\) minus this bound at least 252 in the \(X10\) inclusion case, 3180 in the \(X20\) inclusion case, and 2172 in the final case. These are uniform algebraic certificates on the given bounds on \(k,g,W,t\); none requires a scan of paths, fixed true endpoint configurations, or an old sign list. The absence of a genuine \(00\) is handled by the genuine repeated \(X\), not by inserting a central anchor that does not exist.
