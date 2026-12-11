@@ -284,3 +284,8 @@ The [fixed-path proof](./D9_W6_TRUE_02_10_30_SHARED_C_HEAD_DRAFT_2026-12-11.md) 
 - written orientation 4444: 53885,53906,53939,53951,53963,54023,54035,54047,54131,54143,54155,54185,54299,54323,54383,54407,54491,54503,54515,54545,54743,54755,54767,54797.
 
 Sorted decimal LF SHA-256: `d5bc01003a5b5968250afe9b47fc12e3b7c7de83d92b9ca9f7e928786f6a2759`. Current W6 grades **7,627 paper / 40,493 structured finite / 0 original-only** out of 48,120 normalized original keys.
+
+
+### Native #499 r4: independently reviewed low-cutoff subdomain
+
+For `h5<=1`, retain the true fixed exterior, mode 0 and the original score `3[4<3]+3[6<4]+6[5<6]-4`. On the `h6=0` slice, at each true insertion ordinal `(j,t)`, the three legal early `012` scaffolds each supply at least 36 against at most five early-3 debits of at most 9 each. The donor blocks at distinct `(j,t)` are disjoint. In the `h6>0` slice a genuine negative row can remain; its own available early `t` prefix pays it. This is a paper upgrade for the stated subdomain only, not for r4 as a whole. Native #499 remains 6/10, and W6 stays at 7,627 paper keys.
