@@ -190,3 +190,24 @@ In all three regimes the displayed polynomials give \(D_C\le D_A\le D_L\), \(D_C
  H \ \le\ 6\bigl[D_L-D_C+|LC|+\max(|LA|,|AC|)\bigr]
 \]
 in raw units. Substituting the polynomials and their stated parameter ranges makes \(7Z\) minus this bound at least 252 in the \(X10\) inclusion case, 3180 in the \(X20\) inclusion case, and 2172 in the final case. These are uniform algebraic certificates on the given bounds on \(k,g,W,t\); none requires a scan of paths, fixed true endpoint configurations, or an old sign list. The absence of a genuine \(00\) is handled by the genuine repeated \(X\), not by inserting a central anchor that does not exist.
+
+
+## 8. The first genuine interleaving when the three repeated windows are 10
+
+Take the family of §7 with three actual \(10\) labels. This section proves every legal cut, retaining the original fixed named path and the physical dual. The \(20\) case may admit a further order and is not included here.
+
+Because \(10\) requires \(L_3<U_1\) and \(01\) requires \(L_4<U_2\), the only possible exterior words are the separated \(LLLLUUUU\) and the interleaved \(LLLULUUU\). The nondecreasing real cut may remove the latter, not the former. Index gaps \(0,\ldots,8\) in either word. On the interleaved word the three \(X\)'s must be at gap 3, the real \(C01\) at gap 5, and \(L30/40\) at its true allowable position at or before gap 3. The position of \(A\) can be retained unchanged: its actual endpoints lie outside the swapped \(L_4,U_1\), and its true allowed gap indices are unchanged.
+
+**Preserve sources and factorials.** For each actual interleaved occupancy vector, send any named subset of the three \(X\)'s to gap 4 in the separated word, and optionally send the actual \(C\) to gap 4. If and only if the actual \(L\) originally occupies gap 3, also allow \(L\) to move to gap 4. Any far \(L\) keeps its original shell. Do not move the spectator \(A\). Every image occupancy vector can be read backward uniquely, because \(X\) goes back to 3, \(C\) to 5, and a central \(L\) to 3. Thus no separated true mass is drawn twice.
+
+Let \(\ell=3+[L\text{ at }3]\), \(n_3=\ell+[A\text{ at }3]\), \(n_5=1+[A\text{ at }5]\), \(n_4=[A\text{ at }4]\). The exact ratio of the sum of separated image mass to that crossed occupancy's mass is
+\[
+ \sum_{i=0}^{\ell}\sum_{j=0}^{1}
+ \binom\ell i\frac{(n_3-i)!}{n_3!}
+ \frac{(n_5-j)!}{n_5!}\frac{(n_4+i+j)!}{n_4!}.
+\]
+The four spectator positions outside \(3,4,5\), at 3, at 4, at 5 give respectively \(14,15/2,50,9\) for \(\ell=3\), and \(20,10,85,25/2\) for \(\ell=4\). These are the four genuine local insertion cases, not an enumeration of window families. In particular \(Z_{\rm sep}\ge(15/2)Z_{\rm x}\).
+
+**A fixed-path crossed bound.** Use one actual \(X\) for the directed potential in the true crossed measure. All three identical windows have zero potential and all their incident residuals vanish by named exchangeability. Remaining residuals are directed triangles with an actual \(X\) as the third label. The cyclic sum of three signed comparisons in a complete order is \(+1\) or \(-1\); this gives absolute mean at most 1 under the true measure including all tied-gap orders. Three exceptional labels can have at most two edges in the real path, with cost at most 12. The potential telescopes to at most \(6\cdot2=12\). Thus \(H_{\rm x}\le24Z_{\rm x}\) and its entire signed debt is at most \(44Z_{\rm x}\), if it owes at all.
+
+The separated paper bound of §7 gives \(S_{\rm sep}>7Z_{\rm sep}\). If the crossed word is actually admissible, its debt is covered once with remaining margin at least \((105/2-44)Z_{\rm x}>0\). If the cut removes it, no debt is drawn. No cut, path or source-score table is used. Original nonseparated key deduplication is a separate audit.
