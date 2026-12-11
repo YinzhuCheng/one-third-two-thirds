@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,141 / 38,979 / 0 in conservative credit, or 19.00% / 81.00% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,229 / 38,891 / 0 in conservative credit, or 19.18% / 80.82% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -558,4 +558,16 @@ The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET
 - 30/40 physical dual 3444: 77331,77339,77363,77371,77435,77443,77459,77515,77579,77587,77603.
 - 30/40 physical dual 4444: 77332,77340,77364,77372,77436,77444,77460,77516,77580,77588,77604.
 
-Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. Current W6 grades **9,141 paper / 38,979 structured finite / 0 original-only** of 48,120 normalized original keys.
+Sorted decimal LF SHA-256: `ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05`. At the audit correction W6 grades were **9,141 paper / 38,979 structured finite / 0 original-only** of 48,120 normalized original keys.
+
+
+### Same three-gap core, true C01 and two named 10 anchors: +88 paper keys
+
+The [paper replacement](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_2026-12-11.md#paper-replacement-for-family-11-two-named-10-anchors-and-one-true-01) bounds all fixed paths on both true cuts using the identical mixed core and a shell-run bound. It needs no finite sign checks by true window type. Exact source incidence finds 120 literal matches; conservatively withhold 32 all-shallow hits, and verify zero overlap with prior paper IDs. Here are the net IDs (22 per direction and cut):
+
+- dual:3444: 15279,15285,15289,15295,15301,15305,15313,15315,15319,15337,15341,15349,15377,15385,15391,15409,15413,15421,15463,15465,15469,15477.
+- dual:4444: 15280,15286,15290,15296,15302,15306,15314,15316,15320,15338,15342,15350,15378,15386,15392,15410,15414,15422,15464,15466,15470,15478.
+- written:3444: 27143,27149,27153,27159,27165,27169,27177,27179,27183,27201,27205,27213,27241,27249,27255,27273,27277,27285,27327,27329,27333,27341.
+- written:4444: 27144,27150,27154,27160,27166,27170,27178,27180,27184,27202,27206,27214,27242,27250,27256,27274,27278,27286,27328,27330,27334,27342.
+
+Sorted decimal LF SHA-256: `1dbe4d85de792c475792144d4de65c96dafd36f41da50519f7b76069c216d003`. Current W6 grades **9,229 paper / 38,891 structured finite / 0 original-only** of 48,120 keys.
