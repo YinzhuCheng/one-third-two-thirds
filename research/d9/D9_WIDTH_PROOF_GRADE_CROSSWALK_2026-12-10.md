@@ -206,3 +206,6 @@ Sorted decimal LF SHA-256 of the 72 source IDs: `654884188fd7803be43a6b0f0eecc35
 - q4444, physical reflection: 19540, 19542, 19546, 19548, 19552, 19560, 19562, 19566, 19582, 19584, 19588, 19596.
 
 Sorted decimal LF SHA-256 of the 48 names: `5cc646b08bbd9762334f44c814792845a668d93b4cb60fb941b335b06e1b28b3`. Current grade totals: **7,099 paper / 41,021 structured finite / 0 original-only**, of 48,120 normalized original proof keys.
+
+
+**Native #498 r1/r7: two more short-root matrices retired.** [The fixed-prefix proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#paper-replacement-for-the-two-low-short-root-matrices) covers exactly `(h4,h5)=(1,2), h6=1,2`. The separately audited tight net is 414, after two distinct admissible early-roof banks each supply 361 on the same actual exterior. Do not count the two references as independent. The remaining shared kernel has seven matrices, four at `(2,1), h6=1..4` and three at `(2,2), h6=2..4`. The native row remains **9/11 references paper**; no ambient width-four rate claimed.
