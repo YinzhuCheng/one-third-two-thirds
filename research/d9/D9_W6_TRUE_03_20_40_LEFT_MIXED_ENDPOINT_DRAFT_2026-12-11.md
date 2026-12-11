@@ -107,7 +107,7 @@ On separation, \((R,R_2,c,u,v)\le(5/6,1/3,1/4,1/8,1/24)\), giving \(H/Z\le7\). O
 This is a single paper proof for the named one11_1 room and its physical dual, not a claim of paper grade for the other eleven mixed-role rooms.
 
 
-## Candidate uniform paper room: actual 11,12 and one left-bearing 21/31
+## Audited uniform paper room: actual 11,12 and one left-bearing 21/31
 
 Keep the actual \(C=03,X=20,Y=40,L=21/31,B=11,A=12\). Use the same affine true weight \(e\in[0,1]\) on L's actual slot-1 shell, the same potential \(d_i=M_{Yi}\) and \(r_{ij}=M_{ij}+d_i-d_j\), as in the preceding proof. The real 11 still empties the last three tapes. On the first five useful tapes, from separation through \(LLULLUUU\), the two extrema of \(d\) are the true \(Y,C\) (ties permitted), and the second range is \(d_A-d_X\). The possible positive residuals into C are paid once by \(c=\max_i (r_{iC})_+\). For the ordinary successors \(L,B\), a per-row X reserve of \(x=r_{XB}\ge (r_{XL})_+\) suffices. The only positive edge between L and B costs at most \(|\lambda|=|r_{LB}|\) by their common real edge; operations with reversed X direction are nonpositive. The true A column then adds at most \(h=\max(0,r_{XA}-x,r_{LA},r_{BA})\), since it has only one actual predecessor. The outgoing A row has no other positive residual than the already paid C guard. The Y row is exactly zero and C is nonpositive outward. Thus for every true path the normal score obeys
 \[
@@ -132,10 +132,10 @@ Remaining tapes 5/6 have masses \(214+45e,74+15e\) and use only trivial path bou
  \left(\tfrac{25}4-\tfrac{35}4\cdot\tfrac9{20}-23\cdot\tfrac1{20}-56\cdot\tfrac1{70}\right)Z_s
  =\tfrac{29}{80}Z_s>0.
 \]
-This is a candidate room-only paper proof, not yet independently accredited.
+An independent audit reproduced the factorial moments, the actual common-head inequalities, and the continuous affine shell bounds. This is a paper proof for this room only.
 
 
-## Candidate uniform paper room: actual 11,13 and one left-bearing 21/31
+## Audited uniform paper room: actual 11,13 and one left-bearing 21/31
 
 This uses a continuous genuine-slot bound, rather than the older complete-shape sign floor. Retain the same real \(C=03,X=20,Y=40,L=21/31,B=11,A=13\), the true slot-1 weight \(0\le e\le1\) for L, and the shared true factorial moments from the preceding room. Use the same one-real-anchor potential \(d_i=M_{Yi}\), with \(r_{ij}=M_{ij}+d_i-d_j\) on each tape. Let
 \[
@@ -150,12 +150,28 @@ is convex in \(e\) because every named \(r_{ij}\) is affine. The potential price
 
 There are two genuine fixed endpoint regimes. In separation, \(Y,C\) stay true extrema for the whole interval, by the affine comparisons of \(d\). Let \(\delta=\min(\min_{i\ne Y}(d_i-d_Y),\min_{i\ne C}(d_C-d_i))\), which is concave. If the actual endpoints are not \(Y,C\), the potential loses at least \(4\delta\) compared to \(P\), using the same end-range argument as in the shared-shell price. Thus add \(12\delta\) to the separation lower bound. For actual \(Y,C\), the head C can only have an actual incoming edge of weight five; add \(3c\) to the separation lower bound. This is concave *after combining* the C discount with the old cost \(6c\): it is just \(5c\). Keep the base guard unchanged on the six other possibly nonempty tapes; tails with actual 11 empty remain zero. In both regimes every real cut keeps the adjusted separated balance. Dropping positive cross terms gives a uniform concave lower function, since the minimum of zero and a concave cross balance is concave. Its two endpoint values suffice, independent of how any legal cut discards actual tapes.
 
-Here the simple true-insertion coefficients needed at the affine interval endpoints are:
+For this particular room no data-dependent maximizing row is needed. In all seven useful tapes one can take the true fixed expression
+\[
+ c=r_{BC},\qquad b=r_{XB}+|r_{LB}|+r_{BA}.
+\]
+Indeed r_{BC} bounds the other actual incoming C entries. The ordinary X reserve is r_{XB}; reserve \((r_{LB})_+\) on L and \((-r_{LB})_+\) on B, with the other non-C, non-A rows nonpositive. The A extra is bounded by the same r_{BA} for either sign of r_{LB}. The X excess is \(r_{XA}-r_{XB}\). For L the unreserved edge \(r_{LA}\le r_{BA}\) throughout all tapes except tape 4; there the true \(\lambda=r_{LB}\) is positive and both affine endpoints give \(r_{LA}-\lambda=240\le r_{BA}\). The B excess is bounded by its full actual r_{BA}. All inequalities are affine across the actual shell except the absolute value in the common price, which is convex. This avoids choosing an optimizing row for either head. The exact named coefficients at \(e=0,1\), as pairs \((c,r_{XB},r_{LB},r_{BA})\), are
+\[
+\begin{array}{r|rrrr|rrrr}
+0&6364&2708&548&3792&7476&3266&38&4464\\
+1&4590&1780&250&1780&5352&2158&-2&2100\\
+2&1844&480&140&880&2228&612&60&1080\\
+3&922&240&70&440&1114&306&30&540\\
+4&868&588&336&492&1018&714&294&582\\
+5&280&128&96&176&340&164&84&216\\
+6&140&64&48&88&170&82&42&108
+\end{array}
+\]
+Here the corresponding true balance coefficients using this fixed price are:
 \[
 \begin{array}{r|rr}
  & F(0)&F(1)\\\hline
 0&131224&149314\\
-1&-64378&-72574\\
+1&-64378&-72610\\
 2&-28500&-33820\\
 3&-14250&-16910\\
 4&-26748&-30102\\
@@ -165,4 +181,4 @@ Here the simple true-insertion coefficients needed at the affine interval endpoi
 c\text{ in sep}&6364&7476
 \end{array}
 \]
-They follow from the exact two-focal cofactor in the preceding section, with \(A=I_{13}\), keeping the same true shell weight in mass and both sides of every comparison. As checks, the separation potential vector at endpoints (C,X,Y,L,B,A order) is \((21456,6212,0,10096,14008,16900)\), then \((24586,7490,0,8158,16222,19498)\); separation masses are 25948 and 29590. The unadjusted signed all-debt lower endpoints are −16236 and −19962. After the non-special endpoint rebate they are at least 38,436 and 41,094; after the special endpoint rebate they are at least 2856 and 2466. Hence the continuous bound gives a uniform minimum at least 2466. This test only concerns the endpoints of **one** concave shell parameter on a fixed actual path, with a common separately proven sign formula; it does not re-price the path by tape or sign any original legal cut. No source credit claimed before independent review.
+They follow from the exact two-focal cofactor in the preceding section, with \(A=I_{13}\), keeping the same true shell weight in mass and both sides of every comparison. As checks, the separation potential vector at endpoints (C,X,Y,L,B,A order) is \((21456,6212,0,10096,14008,16900)\), then \((24586,7490,0,8158,16222,19498)\); separation masses are 25948 and 29590. The unadjusted signed all-debt lower endpoints are −16,236 and −19,998. After the non-special endpoint rebate they are at least 38,436 and 41,058; after the special endpoint rebate they are at least 2856 and 2430. Hence the continuous bound gives a uniform minimum at least 2430. This test only concerns the endpoints of **one** concave shell parameter on a fixed actual path, with a common separately proven sign formula; it does not re-price the path by tape or sign any original legal cut. Independent review reconstructed the exact named coefficients and checked convexity, both true end regimes, and the uniform fixed-head inequalities including the tape-4 L reserve.
