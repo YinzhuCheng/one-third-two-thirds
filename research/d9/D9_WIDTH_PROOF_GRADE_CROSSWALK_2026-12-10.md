@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,147 / 40,973 / 0 in conservative credit, or 14.85% / 85.15% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 7,287 / 40,833 / 0 in conservative credit, or 15.14% / 84.86% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -225,3 +225,23 @@ Sorted decimal LF SHA-256: `23caa040d48ab695be67be256660e9fe6c044711e6211efa9e2e
 
 
 **Native #498 current grade: 11/11 original references pure paper.** The [last equal-short-root proof](./D9_W4_NATIVE_498_R1_ALL_SHORT_ROOT_CUTOFFS_2026-12-10.md#the-last-equal-short-root-guard) retires all three remaining shared matrices, retaining the exact native reference, actual exterior tape and signed comparison. The strict paper margins for (h_6=2,3,4) are at least 1325, 559, 538. Together with the existing zero/long/other short roots, this makes r1 fully paper. The whole-core [physical transport of r7](./D9_W4_NATIVE_498_R7_TRUE_CHAIN_AUTOMORPHISM.md) then makes r7 pure with no independent finite kernel. Previously paper r2–r6 and r8–r11 are unchanged. This is only the original eleven-reference row, not ambient width four or nearby #499.
+
+
+**W6 endorsed credit: deeper true pure anchors with three mixed names, +140.** [The coherent actual-row paper guard](./D9_W6_THREE_MIXED_TRUE_30_40_COHERENT_ROW_PAPER_2026-12-11.md) covers all true `01,10,30` plus three mixed names and, independently, the true `01,10,40` subfamily with at most three extra slots. As in the settled 20 family, two cuts and the actual physical dual are included. The proof for 30 leaves margin at least 2772; the simple independently checked 40 subfamily leaves at least 1672. The current pinned native bank has 120 hits for each anchor overall; for the 30 route conservatively set aside 24 with at least two actual 11s. For 40 do the same within the accepted at-most-three-slot domain; the remaining 52 deeper candidates outside that domain are not yet credited, pending independent review of the broader draft. All counted cases have at least three nonshallow actual names, three mixed names, and no 00. The source anti-join found no hits in the old 3,659-key union or in the newer published exact or scope-based credits. Pinned bank SHA-256 above applies to both.
+
+**(Y=30): 96 new keys.**
+- q3444, written wing: 27569, 27583, 27605, 27613, 27621, 27661, 27669, 27677, 27733, 27741, 27749, 27769, 27845, 27861, 27901, 27917, 27973, 27981, 27989, 28009, 28141, 28149, 28157, 28177.
+- q4444, written wing: 27570, 27584, 27606, 27614, 27622, 27662, 27670, 27678, 27734, 27742, 27750, 27770, 27846, 27862, 27902, 27918, 27974, 27982, 27990, 28010, 28142, 28150, 28158, 28178.
+- q3444, actual physical reflection: 22830, 22832, 22836, 22838, 22842, 22850, 22852, 22856, 22872, 22874, 22878, 22886, 22908, 22914, 22922, 22928, 22944, 22946, 22950, 22958, 23000, 23002, 23006, 23014.
+- q4444, actual physical reflection: 22831, 22833, 22837, 22839, 22843, 22851, 22853, 22857, 22873, 22875, 22879, 22887, 22909, 22915, 22923, 22929, 22945, 22947, 22951, 22959, 23001, 23003, 23007, 23015.
+Sorted decimal LF SHA-256: `d64c0095fc98a28e6cfc675ff60094e4fb64a78cebf2b63808a840b6caa05c67`.
+
+
+**(Y=40), at most three total extra shell slots: 44 new keys.**
+- q3444, written wing: 27573, 27587, 27609, 27617, 27627, 27665, 27737, 27745, 27755, 27849, 27977.
+- q4444, written wing: 27574, 27588, 27610, 27618, 27628, 27666, 27738, 27746, 27756, 27850, 27978.
+- q3444, actual physical reflection: 25322, 25324, 25328, 25330, 25334, 25342, 25364, 25366, 25370, 25400, 25436.
+- q4444, actual physical reflection: 25323, 25325, 25329, 25331, 25335, 25343, 25365, 25367, 25371, 25401, 25437.
+Sorted decimal LF SHA-256: `4031412ffafe6782c61d8d0a38f63b01c18e4fa03aa94f990bbf31a206ccbc79`.
+
+Current conservative W6 grades: **7,287 paper / 40,833 structured finite / 0 original-only**, of 48,120 normalized original proof keys.
