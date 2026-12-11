@@ -24,7 +24,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 9/10 paper.** Only #499 r1 retains its finite guard. These are reference counts within two original rows, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper.** Both original rows now have a paper replacement for every reference. These are reference counts within two original rows, not a whole-width fraction.
 
 ### Most recent audited increment
 
@@ -607,4 +607,9 @@ Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0
 
 **C03 mixed-side re-audit.** The 28 previously credited true 03/20/40 right-only keys retain paper grade because the [single named right-shell expansion](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md#paper-replacement-on-the-13-bearing-credit-one-named-right-shell-at-a-time) replaces both full-window signs with one shared actual endpoint-price regime. The [shared right-tier repair](./D9_W6_TRUE_03_20_30_LEFT_MIXED_TRANSFER_DRAFT_2026-12-11.md#uniform-repair-for-the-2211-right-tier-seam) replaces the three former hybrid base rows when actual 22 and 11 are present in the true 03/20/30 family. Neither adds source credits. The reviewed 328 true 03/20/40 left-bearing keys remain structured finite pending a replacement for the complete legal-window extreme table.
 
-**Native #499 multiplicity erratum.** For r6/r7, at the latest gap s>0 the middle of actual 012/021 can share that gap; the correct pre-source count is at most s+2. The corrected proof retains the necessary true positive K terms on the same A donor. Independent re-audit passes and #499 remains 9/10 paper. [Corrected signed proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-half-for-r6r7-strict-adverse-roof-order).
+**Native #499 multiplicity erratum.** For r6/r7, at the latest gap s>0 the middle of actual 012/021 can share that gap; the correct pre-source count is at most s+2. The corrected proof retains the necessary true positive K terms on the same A donor. Independent re-audit passed and then-current #499 remained 9/10 paper. [Corrected signed proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-half-for-r6r7-strict-adverse-roof-order).
+
+
+### Native #499 r1: paper proof verified; tenth reference closes
+
+The [fixed-score r1 proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-proof-of-r1-a-true-common-prefix-and-its-signed-far-words) covers every true exterior with the three genuine width-four antichain gates. It keeps the same original labels, factors the actual common prefix into explicit rank coefficients, and pays the signed far-word obligations in disjoint true slot families. The final concavity endpoint bound is 395; the written sign at the (m=2,e<i) seam was corrected and the independent audit confirmed it. The 9,602-signature fallback is no longer an input for r1. Hence #499 **10/10 paper**, alongside #498 **11/11 paper**. Neither implies an ambient width-four percentage.
