@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,751 / 39,369 / 0 in conservative credit, or 18.19% / 81.81% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,765 / 39,355 / 0 in conservative credit, or 18.21% / 81.79% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -602,10 +602,10 @@ The [audited core/shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DR
 - written:3444: 112501, 112681.
 - written:4444: 112502, 112682.
 
-Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. After reclassifying the 328 left-bearing 03/20/40 keys, current W6 grades **8,751 paper / 39,369 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
+Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0eb819b3d837a`. After reclassifying the 328 left-bearing 03/20/40 keys, the W6 checkpoint was **8,751 paper / 39,369 structured finite / 0 original-only** of 48,120 normalized keys. No other C04 mixed role receives credit.
 
 
-**C03 mixed-side re-audit.** The 28 previously credited true 03/20/40 right-only keys retain paper grade because the [single named right-shell expansion](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md#paper-replacement-on-the-13-bearing-credit-one-named-right-shell-at-a-time) replaces both full-window signs with one shared actual endpoint-price regime. The [shared right-tier repair](./D9_W6_TRUE_03_20_30_LEFT_MIXED_TRANSFER_DRAFT_2026-12-11.md#uniform-repair-for-the-2211-right-tier-seam) replaces the three former hybrid base rows when actual 22 and 11 are present in the true 03/20/30 family. Neither adds source credits. The reviewed 328 true 03/20/40 left-bearing keys remain structured finite pending a replacement for the complete legal-window extreme table.
+**C03 mixed-side re-audit.** The 28 previously credited true 03/20/40 right-only keys retain paper grade because the [single named right-shell expansion](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_PAPER_2026-12-11.md#paper-replacement-on-the-13-bearing-credit-one-named-right-shell-at-a-time) replaces both full-window signs with one shared actual endpoint-price regime. The [shared right-tier repair](./D9_W6_TRUE_03_20_30_LEFT_MIXED_TRANSFER_DRAFT_2026-12-11.md#uniform-repair-for-the-2211-right-tier-seam) replaces the three former hybrid base rows when actual 22 and 11 are present in the true 03/20/30 family. Neither adds source credits. The reviewed 328 true 03/20/40 left-bearing keys were classified structured finite; see the later audited paper subset below.
 
 **Native #499 multiplicity erratum.** For r6/r7, at the latest gap s>0 the middle of actual 012/021 can share that gap; the correct pre-source count is at most s+2. The corrected proof retains the necessary true positive K terms on the same A donor. Independent re-audit passed and then-current #499 remained 9/10 paper. [Corrected signed proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-half-for-r6r7-strict-adverse-roof-order).
 
@@ -613,3 +613,13 @@ Sorted decimal LF SHA-256: `cd734c785ae07180326e82892e6017819c2bfd4b676635dd25d0
 ### Native #499 r1: paper proof verified; tenth reference closes
 
 The [fixed-score r1 proof](./D9_W4_NATIVE_499_SEVEN_REFERENCES_SHARED_KERNELS_2026-12-11.md#audited-paper-proof-of-r1-a-true-common-prefix-and-its-signed-far-words) covers every true exterior with the three genuine width-four antichain gates. It keeps the same original labels, factors the actual common prefix into explicit rank coefficients, and pays the signed far-word obligations in disjoint true slot families. The final concavity endpoint bound is 395; the written sign at the (m=2,e<i) seam was corrected and the independent audit confirmed it. The 9,602-signature fallback is no longer an input for r1. Hence #499 **10/10 paper**, alongside #498 **11/11 paper**. Neither implies an ambient width-four percentage.
+
+
+### True 03/20/40 with two named 11 and a left-bearing real 31: +14 paper-grade upgrades
+
+The [uniform signed-potential proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#audited-paper-room-two-actual-11-and-exactly-one-left-bearing-2131) directly proves the true 21/31 shell family using the same affine coefficient law, strict lower reserve 23/25 of separation mass, and no finite atom-price sign kernel. The 14 depth-four 31 keys below are exactly in the reclassified +328 original bank, with zero incidence in the other paper key sets and the old union; 14 shallower true 21 keys are withheld. No other room is upgraded.
+
+- dual: 1344:50097, 1444:50098, 2344:50099, 2444:50100, 3344:50101, 3444:50102, 4444:50103.
+- written: 2334:86659, 2344:86660, 2444:86661, 3334:86662, 3344:86663, 3444:86664, 4444:86665.
+
+Sorted decimal LF SHA-256: `5907b629c3fd8b21d3458a3f98ed50f610410f8e9c80b9c664886076fe3de113`. Current W6 grades **8,765 paper / 39,355 structured finite / 0 original-only** of 48,120 normalized keys.
