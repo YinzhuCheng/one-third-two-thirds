@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 32,081 / 16,039 / 0 in conservative credit, or 66.67% / 33.33% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 32,165 / 15,955 / 0 in conservative credit, or 66.84% / 33.16% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1235,3 +1235,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure with left 10 or 20, 30, 30 or 40, double-full (+188)
 
 [Audited true row-prefix signed comparison moments](D9_W6_DUAL_FULL_DEEP_LEFT_10_OR_20_30_30_OR_40_PAPER_2026-12-12.md). Capacity leaves exactly 22/13; true 20 admits a real L3 crossing which the 10 subcase does not. Taking negative parts on individual chambers is too coarse; the real cut enforces a row prefix. Fixed authentic path bound is 8.72Z/9.19Z (strict reserve 1.84Z/0.43Z). Independent audit passed. Net 188 exact models (56/132), sorted decimal LF digest `804388733d131b71d35d8558ca9e567a7e9bb87cd484ef25d921faac03bbed6c`. Current 32,081 paper / 16,039 structured finite / 0 original-only (66.67%).
+
+
+### Exhaustion of no-00 three-plus-one double-full: 10/20/20 left (+84)
+
+[Final audited shape](D9_W6_DUAL_FULL_LEFT_10_20_20_ALL_RIGHT_PAPER_2026-12-12.md) with all true right pure windows, all three differently named full pairs, and one actual endpoint prices family. H≤7.68Z, strict reserve≥4.96Z. Net 84 native keys; sorted decimal LF SHA-256 `a89e9d2f546a6d1ae53052c81140fad7805b4341ffd2996e9e23aca44b1f870e`. The union of already certified shapes equals the exact entire no-00 three-plus-one true-double-full domain: 1,376 distinct legacy keys, digest `2a2caccd0daac72f683d752480111c4ebf7f867c35cf5d8e272bc51837412731`. The whole domain subtotal is not another increment. Current 32,165 paper / 15,955 structured finite / 0 original-only (66.84%).
