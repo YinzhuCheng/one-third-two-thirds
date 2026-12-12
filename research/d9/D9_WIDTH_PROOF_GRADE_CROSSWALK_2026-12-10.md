@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,783 / 17,337 / 0 in conservative credit, or 63.97% / 36.03% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,801 / 17,319 / 0 in conservative credit, or 64.01% / 35.99% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1195,3 +1195,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Dual-full mixed, 20/30 or 20/40 against 03/04 (+40)
 
 [Actual third-cut shared estimate](D9_W6_DUAL_FULL_LEFT_20_30_OR_40_RIGHT_03_04_PAPER_2026-12-12.md), independently audited. Only 31/22 survives capacity; its comparisons to the real 03/04 can saturate in the (2,3) chart, which cannot be discarded by a fictitious 02 cutoff. Uniform H≤8.85Z, strict reserve 1.45Z. Net 40 exact models, four ten-key ranges in the proof, digest `d15239916a34e54b1c4067dc1473d02832ba93150fa82bff30bf4899572073f9`. Current 30,783 paper / 17,337 structured finite / 0 original-only (63.97%).
+
+
+### Dual-full mixed, 20/40 against the actual shorter right 02 wing (+18 after physical dual overlap)
+
+[Common bidirectional grouping bound](D9_W6_DUAL_FULL_LEFT_20_40_RIGHT_02_WING_PAPER_2026-12-12.md) gives H≤9.25Z and strict reserve at least 0.25Z, independently reviewed. Each signed role can use the stronger valid grouping lower bound under the same real weight and names. Complete scope 90 distinct original models; 72 already accepted in the physical dual direction (02/02 or 02/03 at right here). Net 18 for 02/04 and its reflection: 51816–51821,51846–51851,52402–52407, sorted-LF digest `6943f38e68c4e0d634fd206c436e454e405748b2bf617c0a1f21c5f5fa478c20`. Current 30,801 paper / 17,319 structured finite / 0 original-only (64.01%).
