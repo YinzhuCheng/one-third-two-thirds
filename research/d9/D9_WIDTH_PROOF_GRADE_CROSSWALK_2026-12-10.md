@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,023 / 39,097 / 0 in conservative credit, or 18.75% / 81.25% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,119 / 39,001 / 0 in conservative credit, or 18.95% / 81.05% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -411,7 +411,7 @@ The [reviewed actual endpoint proof](./D9_W6_TRUE_03_20_40_RIGHT_ONLY_ENDPOINT_P
 Sorted decimal LF SHA-256: `e631f3fe11045df3336b6c7d81bd7a2896080d22e951162d0127da576ca2d69d`. At that checkpoint W6 grades were **8,383 paper / 39,737 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 03/20/40, left-bearing mixed complement: 328 original keys retain structured finite grade
+### Historical: true 03/20/40 left-bearing bank (328 original keys; since restored below)
 
 The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md) treats the remaining true mixed labels on all ten outer cut downsets and the physical dual. At a true Y40-to-C03 path, the missing C outgoing edge, actual weight-five edge into C, and actual weight-five edge out of Y are three disjoint allowances. No separate charge for a true 31 slot sharing with Y is made. The native paths need no sign scan, but the 300 coefficients are finite minima over complete legal mixed-window types, independently checked. This batch therefore remains structured finite. Of 406 original hits, 78 all-shallow were withheld; the remaining 328 are disjoint from the established paper union.
 
@@ -707,3 +707,18 @@ The pinned models_w6.tsv digest is `f8b556678f73c9a2cd93c409cf0253f16208f423d414
 Sorted decimal LF digest: `e0b37523dd2371ee860e91c562c871c8ff334cb24eda256c3d5aa7f3eb3409e7`. The historical 328 bank now has 232 paper and 96 still structured finite; conservative W6 across the 48,120 keys becomes **9,023 paper / 39,097 structured finite / 0 original-only (18.75% paper)**. Other hybrids are not credited here.
 
 **#353 r1 is paper (1/3 on the exact original row).** The [audited true initial-rank repair](./D9_W4_NATIVE_353_R1_TRUE_INITIAL_RANK_2026-12-12.md) keeps the literal original score and the unique four-antichain gate. Its new actual 4<8 removes the old far-46 donor from #352, so the same initial-segment identity is paired with new genuine 4/6/8 restorations and the unused near-6 single-roof reserve. The conservative surplus is 258. r2/r3 are not upgraded and no ambient width-four percentage follows.
+
+
+### Last true 03/20/40 rooms: +96 removes the old 328-bank finite guard
+
+The shared residual accounting was independently reconstructed by two reviewers using true signed slot cofactors, original named head and tail restrictions, and the same fixed true path on every cut. The [acyclic two-right room](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#acyclic-residual-triangle-two-right-names-without-22) contributes 54 original keys; any true cut has balance at least 4645. The [shared 22 with retained 11 room](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#common-residual-triangle-actual-22-with-retained-11-and-a-second-right-name) contributes 42; its true Y-to-C endpoint reserve is at least 30888, and otherwise at least 37086. Thus the two rooms use separate actual shape conditions but the same no-double-charge argument on real triangle edges.
+
+Reading the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`), both new sets are in the old 328-key bank, disjoint from each other, from the early pinned paper union, and from more recent paper sets. The following intervals list ascending IDs in correspondence with the cuts. Complete labels prior to the three shown are actual 03,20,40; the dual means reflect all actual shapes and cut coordinates.
+- 12,12,31: written 90130–90138 (2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51858–51866 (1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- 12,13,21: written 90962–90970 (2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51331–51339 (1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- 12,13,31: written 91043–91051 (2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51909–51917 (1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- 11,11,22: written 86624–86630 (2334/2344/2444/3334/3344/3444/4444); dual 50159–50165 (1344/1444/2344/2444/3344/3444/4444).
+- 11,12,22: written 87429–87435 (2334/2344/2444/3334/3344/3444/4444); dual 50600–50606 (1344/1444/2344/2444/3344/3444/4444).
+- 11,13,22: written 88030–88036 (2334/2344/2444/3334/3344/3444/4444); dual 50678–50684 (1344/1444/2344/2444/3344/3444/4444).
+
+Sorted decimal LF hashes: 54 set `9f3fb8367fcaa6b70ab7717108e1cc7fb9d54d949a475a3adf7fbe3a07fcb3a7`; 42 set `f906eaad67397a735a5c017b30e1af444867c02a06267107b1507631d86d21e9`; 96-union `fe117d03cae8e25b25df9f98b11670fb22f29955c45bae196bbc90a7d4299104`. With the earlier 232 replacements, original bank 328/328 now has paper proofs, without claiming all width six or all data records with 03/20/40. Current W6 conservative audit: **9,119 paper / 39,001 structured finite / 0 original-only**, denominator 48,120 (paper 18.95%).
