@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥45,596/52,234 verified paper (87.29180%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,400/52,234 verified paper (88.83103%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,137 / 33,983 / 0 in conservative credit, or 29.38% / 70.62% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -930,3 +930,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### C03 and equal left windows: transporting the real cutoff
 
 [The U4 cutoff theorem](./D9_W6_C03_EQUAL_LEFT_WINDOWS_PAPER_2026-12-12.md) keeps the common C04 potentials and charges the removed tail under the same real path. C-incident comparisons gain and lose the same mass before weighting; non-C edges retain their actual tail moments. The proof gives common reserve ≥0.31Z in the four stated mixed rooms. The pinned join adds 176+356+260=792 previously structured original keys across equal-left depths one, two and three. The sorted decimal LF union has SHA-256 `334655e80285746c173d2cb5dfa54ef02f61dde3f5c51f0233865b2ac1cc441d`. Current **14,137 / 48,120 paper (29.38%)**, 33,983 structured finite, 0 original-only.
+
+### Single private child and a common second-layer predecessor
+
+[Exchange the two original minima on the same extension](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md#companion-bound-the-first-reference-element-has-one-private-child). The unique private child bounds the first minimum's unshared successors, and the original fixed majority order contradicts the injection. The disjoint increase is 804 raw-key-normalized obligations, with 1,574 original aliases. Total three-minima paper coverage is 2,875/4,672, and width-four paper coverage is **46,400/52,234 (88.83103%)**; 5,834 obligations remain incompletely classified.
