@@ -32,6 +32,16 @@
 
 ## M3｜同一真实评分下结账
 
+**带类型的比较矩：固定路径上界的代数推论。** 在同一个真实计数测度下，若固定标签子集的反对称比较矩只依赖两标签的实际类型，至多两型时可全部写成势差。恰有三型 \(A,B,C\) 时，选真实类型 \(A\)，取 \(d_i=M_{\tau(i),A}\)，则
+\[
+ M_{ij}=d_i-d_j+\Delta(\mathbf 1_{\tau(i)=B,\tau(j)=C}-\mathbf 1_{\tau(i)=C,\tau(j)=B}),\qquad
+ \Delta=M_{BC}+M_{CA}+M_{AB}.
+\]
+只对固定简单路径中两端都在该子集的实际边使用此式，保留原来的非负边权和每一段的实际端点。若 \(\Delta\ge0\)，正余项的实际边数至多 \(\min\{m_B-\mathbf 1_{t\in B},m_C-\mathbf 1_{s\in C}\}\)，因为每个 B 只出一次、每个 C 只入一次；\(\Delta<0\) 时交换 B、C。其中 \(s,t\) 是全路径首尾。只有余项涉及的某一型唯一时，才能据此保证至多一条正余项边。仅参照 A 唯一不够，例如类型词 \(B,C,A,B,C\)。这不是假设原路径可以换序，也不自动估计两类外部边或局部三角矩。
+
+在三浅混窗中，有真实 \(\texttt{11}\) 且三型齐全时可用它作为参照，两翼型各一枚。无 \(\texttt{11}\) 时须用实际两型，不能推称 \(L_3<U_2\)；[原反控及其修补](D9_W6_THREE_SHALLOW_MIXED_TWIN_PURE_NO11_PAPER_2026-12-12.md) 保留了新增的两个实际 \(J=2\) 外序。双浅锚、三浅混和四混窗的其他细分只作[应用及覆盖索引](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)，不另增机制。
+
+
 | 守卫 | 何时选用 | 例子与边界 |
 | --- | --- | --- |
 | 固定路径的势差、真弦与实边余项 | 同一个真正的锚或终端能吸收部分边价；路径拓扑限制高价边共存 | [宽 6 真中心与深混窗](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md)、[宽 7 真极值余因子](D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md)。真中央锚不存在时，不得用交集虚补。锚保留后见[私壳截断与共槽相消](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md)：保留旧共槽的双向换位，余因子按新真窗重估。无重复浅窗时，见同一笔记的[两个真实标签平均势](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#11-no-repeated-low-pure-window-use-two-actual-labels-as-a-common-potential)。 |
