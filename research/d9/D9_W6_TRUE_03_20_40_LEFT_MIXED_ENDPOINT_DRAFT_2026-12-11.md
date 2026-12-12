@@ -201,3 +201,83 @@ Thus \(H\le P+6(c+x+\lambda+h+w)\), where \(P=5\operatorname{rng}(d)+\operatorna
 The candidate uniform caps by tape region are \(H/Z\le701/100\) in separation, \(23/2\) in crossed tapes 1--3, and 16 in tapes 4--9. The corresponding two crossed mass totals are at most \(13Z_s/25\) and \(7Z_s/40\). In particular the strict resulting universal signed margin would be \((697/100-(13/2)(13/25)-20(7/40))Z_s=(9/100)Z_s\). The independently reproducible initial coefficient diagnostic for \(100(\kappa Z-P-6(c+x+\lambda+h+w))\), using the true gap recovery and the indicated cap \(\kappa\), has the seven/ten nonzero tape minimum values \(29971,689050,99200,27250,458800,23400,2100,90800,1100,62400\); physically empty tapes do not require a positive rate. For \(13Z_s-25Z_{1..3}\) and \(7Z_s-40Z_{4..9}\) the smallest diagnosed paired endpoint reserves are 2673 and 2997.
 
 This is a structural rate target, not a new grade. In the diagnostic, boundary evaluations still span actual right types. To replace them by a genuinely signed coefficient argument, use the true affine moments to bound the fixed C-head alternatives and true \(r_{KR}\) vs. \(r_{XR}-x\) net regimes without deciding signs per complete mixed type. No extra source credit is taken for the diagnostic or this pending proof bridge.
+
+
+## Fixed named prices and a signed coefficient proof for the two-left-bearing room
+
+This section proves the earlier three-band target without choosing any head optimizer for any complete window type. Its scope is exactly the two-left-bearing room above, with actual \(C=03,X=20,Y=40,K=21,L=21\) or \(31,R=11,12,13\), and its physical dual. Source-key accounting is separate.
+
+### Actual coefficient law
+
+For each of the ten fixed tapes in the register, let \(a_i(g)\) give weight 1 to the actual base interval, \(e\) to the optional private slot of \(L\), and \(u,v\) to the two right increments of \(R\) in order, \(0\le e\le1,\ 0\le v\le u\le1\). Empty actual increments do not supply fictitious slots. Use one independent exponential \(G_g\) per real gap and \(P_i=\sum_g a_i(g)G_g\). Then \(Z=\mathbb E\prod_iP_i\) and
+\[
+ M_{ij}=\mathbb E\left[\prod_{k\notin\{i,j\}}P_k
+ \sum_{g<h}(a_i(g)a_j(h)-a_i(h)a_j(g))G_gG_h\right].
+\]
+The extraction rule \(\mathbb E G_g^m=m!\) gives the exact coefficients in \(1,e,u,v,eu,ev\) from actual slot intersections. In particular there is no \(uv\) term: both right increments are options for the **same** name. Same-gap score is zero, but the mass and the other edges retain their factorials.
+
+With \(d_i=M_{Yi}\) and \(r_{ij}=M_{ij}+d_i-d_j\), the real interval order gives \(d_C\ge d_R\ge d_K\ge\max(d_X,d_L)\ge d_Y=0\). Use the second-extremum potential bound \(P^\uparrow=5d_C+d_R-d_X+e(\delta_j u+\epsilon_j v)\). The correction dominates \((d_X-d_L)_+\) without relaxing any other potential. The five columns of the following register are organized by where the tape permits each correction:
+\[
+\begin{array}{c|c|cc|r|cc}
+j & \text{fixed C base}&\beta&\gamma& b_j&\delta_j&\epsilon_j\\\hline
+0& r_{XC}&1328+62e&0&761&0&0\\
+1& r_{KC}&1262&228&389&0&0\\
+2& r_{RC}&0&0&94&30&30\\
+3& r_{RC}&0&0&47&0&30\\
+4& r_{KC}&122&0&0&0&0\\
+5& r_{KC}&96&64&0&0&0\\
+6& r_{KC}&42+6e&78+12e&0&0&0\\
+7& r_{KC}&0&22&0&20&12\\
+8& r_{KC}&0&30+6e&0&4&12\\
+9& r_{KC}&0&0&0&0&12
+\end{array}
+\]
+Put \(c^\uparrow=\mathrm{base}+\beta(1-u)+\gamma(u-v)\), \(x=r_{XK}\), \(h^\uparrow=r_{KR}+b_j(1-u)\), and \(w^\uparrow=e(1-u)[j=1]\). The coefficient rule gives \(c^\uparrow\ge \max_i (r_{iC})_+\), \(x\ge\max(0,r_{XL})\), \(h^\uparrow\ge\max(0,r_{LR},r_{XR}-x)\), and \(w^\uparrow\ge(r_{RL})_+\). There are no other positive edges after charging \(L,K\) once by \(|r_{LK}|\); its signed direction is negative for \(j=0,1,4,5,6\), positive elsewhere. Y residuals vanish identically, and the only remaining checks are \(r_{Ci},r_{KX},r_{LX},r_{RX},r_{RK}\le0\). In these coefficient comparisons one may collect in the six nonnegative monomials formed by multiplying \(1-e,e\) by \(1-u,u-v,v\). To hand-derive them directly for a difference \(A+Bu+Cv+e(D+Eu+Fv)\), the two triples in that collection are \((A,A+B,A+B+C)\) and \((A+D,A+B+D+E,A+B+C+D+E+F)\), using the actual signed cofactor differences, not full-window scores.
+
+For example on separation the true intervals are \(C=[4,7],X=[2,4],Y=[0,4],K,L_{\rm base}=[2,5],R_{\rm base}=[3,5]\), with L increment 1 and R increments 6,7. The six coefficients of \(Z\) in \(1,e,u,v,eu,ev\) are \((23896,3209,4432,4432,701,701)\). The two high C and R competitors cancel by
+\[
+ r_{RC}-r_{XC}-(1328+62e)(1-u)=-(768+326e)u-(3464+622e)v,
+\]
+\[
+ (r_{XR}-x)-r_{KR}-(670+91e)(1-u)=-(182+46e)u-(852+137e)v.
+\]
+The other C competitor satisfies \(r_{KC}-r_{XC}\le-614\), and \(r_{LK}=e(-47+7u+7v)\le0\). Thus there is only one net R price, and its corresponding X edge has already consumed the actual X row price. The two real R increments do not generate independent creditors.
+
+Every fixed path uses C and R as a head at most once, X as a tail at most once, and at most one direction of the L/K edge. Overcounting an absent edge is safe. Thus
+\[
+ H\le P^\uparrow+6(c^\uparrow+x+|r_{LK}|+h^\uparrow+w^\uparrow).
+\]
+The same original path is evaluated on every tape; the upper bound does not choose a different actual path, pair, or endpoints.
+
+### Three bands and signed sum
+
+For \(\kappa_j=701/100,23/2,16\) in the respective regions \(j=0,1\ldots3,4\ldots9\), take \(F_j=100(\kappa_j Z-P^\uparrow-6(c^\uparrow+x+|r_{LK}|+h^\uparrow+w^\uparrow))\). The cofactor rule with the single price above gives these explicit polynomials. Each row is \(a+b u+c v+e(d+f u+g v)\); the final column follows by \(v\le u\), \(e\le1\) and preserving the whole positive term against its negative partner, not by signing the completed legal window types.
+\[
+\begin{array}{c|rrr|rrr|l}
+ j&a&b&c&d&f&g&F_j\text{ lower}\\\hline
+0&1108496&329832&-923568&-46591&-200499&-237699&29971\\
+1&602600&643200&-73800&86450&-76200&-76800&602600\\
+2&200400&-64600&364200&17100&-53700&57300&200400-118300u\\
+3&100200&-58400&52200&8550&-23100&-7500&100200-81500u\\
+4&454000&120400&47200&46100&-7900&-7900&454000\\
+5&16800&95200&84000&6600&2000&1200&16800\\
+6&12000&-6400&92400&-300&-3200&8400&11700-9600u\\
+7&0&90800&75600&0&9500&5700&90800u\\
+8&0&2800&80400&0&-1700&9300&1100u\\
+9&0&0&62400&0&0&5700&62400v
+\end{array}
+\]
+In particular \(F_0\ge1061905+129333u-1161267v\ge29971\), and \(F_1\ge602600+567000u-150600v\ge602600\), illustrating cancellation before bounding the two right increments. Tape 9 with \(v=0\) has zero mass and does not call for a positive rate.
+
+Under the same weights the mass differences are
+\[
+13Z_{\rm sep}-25Z_{1\ldots3}=55648-21884(u+v)+e[2567-5887(u+v)]\ge106,
+\]
+\[
+7Z_{\rm sep}-40Z_{4\ldots9}=87912-33456u-41136v+e(9663-8973u-11013v)\ge2997.
+\]
+Every true cut keeps separation. Since the capped charges are nonnegative, throwing away unavailable crossed tapes never increases the charge. It follows that the signed balance of every true cut is at least
+\[
+ \left(\frac{697}{100}-\frac{13}2\frac{13}{25}-20\frac7{40}\right)Z_{\rm sep}=\frac9{100}Z_{\rm sep}>0 .
+\]
+The independent arithmetic check reconstructed true window lengths and signed factorial cofactors, all actual fixed-price inequalities, and the rate polynomials. Neither the per-shape maximizing path nor the old minima over complete window types are needed. There is no source-key count in this section.
