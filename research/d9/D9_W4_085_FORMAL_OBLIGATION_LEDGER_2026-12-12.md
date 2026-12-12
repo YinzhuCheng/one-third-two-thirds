@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 27,589 / 52,234 formal keys (52.81809%).** The verified stem2 bank contributes 27,458 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 29,191 / 52,234 formal keys (55.88506%).** The verified stem2 bank contributes 29,060 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -8,7 +8,7 @@ Fix the original Fathi v22 Boundary Balance Theorem 1.1 route for exact width 4,
 
 Widths 4 and 5 route by true minima, after removing a forced common prefix/suffix if necessary. Four genuine minima use the four-deadline bank. Three minima use the full second minimal layer. Two minima use the actual private-ideal branches and the singleton stem/fork branches. In each tree, use its source-wide unconditional bank under mode 0; use mode 1 only under true exhaustion of the specified pivot; mode 2 changes stage and is not a new score. A narrower exposed core can live in an ambient exact-width-4 poset, so keep exposed widths **at most 4**, not exactly 4. Singleton stem tails have width at most 3 because the actual singleton is incomparable to every tail point. For the three-minima bank, exposed-layer width at most 4 is a necessary filter; smaller positive-deadline-support filters and realizability are not extra denominator requirements.
 
-The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 52.81809%.
+The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 55.88506%.
 
 | Scoped bank | Source reference occurrences | Normalized keys |
 | --- | ---: | ---: |
@@ -58,3 +58,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Order-ideal bound for the first tail element: 4,077 paper replacements
 
 [The fixed-comparison insertion inequality](./D9_W4_STEM2_IDEAL_BEFORE_FIRST_TAIL_PAPER_2026-12-12.md) covers two three-element shapes of the incomparable ideal of the first tail element. A least element accounts for 1,909 new keys; two minima sharing a common upper element account for 2,168. Both are disjoint from previously accepted lower-degree and low-rank cases. Sorted tuple digest 862f0a6d2a695f53e1d6dc22b8ed26bb1933d67dba47addb60c803632f553fbb. This gives **27,589 paper / 52,234 formal keys (52.81809%)**, with 24,645 not wholly classified. The 6,415 remaining three-incomparable keys in that branch have a two-element chain and an isolated element; the three-element antichain is not allowed by the true width restriction.
+
+### Simultaneous insertion: 1,602 disjoint paper replacements
+
+[The simultaneous-insertion theorem](./D9_W4_STEM2_SIMULTANEOUS_INSERTION_PAPER_2026-12-12.md) conditions on the remaining word after removing b and the first tail element x. It keeps both orders in a common insertion gap and bounds the late contribution by the original degree-nine capacity. Independent review confirmed 805 least-element and 797 two-minima keys at tail incomparable degree at least four, with prior low-rank keys removed; sorted tuple-LF digest 072ae262246f010e0634322c79dbad1677b81e38555b1cc033472aa206978246. The current conservative formal ledger has **29,191 / 52,234 paper keys (55.88506%)**, of which 29,060 are in stem2. The denominator and actual ambient coverage claim are unchanged.
