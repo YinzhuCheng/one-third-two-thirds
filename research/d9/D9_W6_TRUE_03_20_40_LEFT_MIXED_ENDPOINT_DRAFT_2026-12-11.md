@@ -281,3 +281,79 @@ Every true cut keeps separation. Since the capped charges are nonnegative, throw
  \left(\frac{697}{100}-\frac{13}2\frac{13}{25}-20\frac7{40}\right)Z_{\rm sep}=\frac9{100}Z_{\rm sep}>0 .
 \]
 The independent arithmetic check reconstructed true window lengths and signed factorial cofactors, all actual fixed-price inequalities, and the rate polynomials. Neither the per-shape maximizing path nor the old minima over complete window types are needed. There is no source-key count in this section.
+
+
+## Shared two-wing 22: signed price with the actual terminal regime
+
+Replace \(K=21\) in the preceding price by the **actual** \(K=22\), and retain \(L=21\) or \(31\), \(R=11,12,13\), \(C03,X20,Y40\), same tapes, fixed original path, and the physical dual. The two extra effects must be kept separate: \(r_{RK}\) can now be positive (separation, \(L21,R11\): 1350), while \(r_{LR}\) can exceed \(r_{KR}\) (separation, \(L21,R13\): 4996 versus 2830). The R head is still charged once; the new R tail charge pays a genuinely different outgoing edge. The extended K interval is one window, not two virtual labels.
+
+Use the same exponential cofactor from the preceding proof, with full \(I_{22}\) for the newly changed window. Set \(d_i=M_{Yi}\), \(r_{ij}=M_{ij}+d_i-d_j\), \(x=r_{XK}\), \(\lambda=r_{LK}\). Put \((B,A,T)=(1-u,u-v,v)\). Choose c as the fixed C-base plus its indicated \((B,A,T)\) correction, h as \(r_{LR}\) plus a similar correction, and w as the indicated multiple of B:
+\[
+\begin{array}{c|c|l|l|r}
+j&c\text{ base}& c\text{ correction coefficients}&h\text{ correction coefficients}&w/B\\\hline
+0&r_{XC}&(1642+92e,0,0)&(104+725e,64e,0)&1350+187e\\
+1&r_{KC}&(1984+278e,1080+110e,1088(1-e))&(190+389e,0,0)&638+89e\\
+2&r_{KC}&(580+98e,780+110e,0)&(43e,0,0)&438+91e\\
+3&r_{RC}&(0,0,0)&(10+58e,16e,204e)&54+8e\\
+4&r_{KC}&(338+48e,358-338e,416(1-e))&(0,0,0)&0\\
+5&r_{KC}&(128+22e,108+8e,44(1-e))&(0,0,0)&10+3e\\
+6&r_{KC}&(42+6e,78+12e,0)&(0,0,86e)&0\\
+7&r_{KC}&(0,0,0)&(0,14e,182e)&0\\
+8&r_{KC}&(0,30+6e,0)&(0,14e,26+108e)&0\\
+9&r_{KC}&(0,0,0)&(0,0,18+66e)&0
+\end{array}
+\]
+The coefficient law gives \(x\ge(r_{XL})_+,\lambda\ge0,\ c\ge\max_i(r_{iC})_+,\ h\ge\max(0,r_{LR},r_{KR},r_{XR}-x)\), and \(w\ge\max(0,r_{RK},r_{RL},r_{RX})\). Apart from the indicated edges, all residuals are nonpositive; Y residuals are identically zero. In particular if X supplies the incoming R edge, it uses its existing row fee and only the net R demand. There is no second incoming R price from K; w only pays an edge out of R. As in the preceding proof, each raw difference can be collected in the common nonnegative \(1-e,e\) times \(B,A,T\) monomials; the rate proof uses the signed aggregate below, not minima of whole-window scores.
+
+The true potential estimate is \(P^\uparrow=5d_C+d_R-d_X+e(\alpha_j u+\beta_j v)\), with nonzero pairs on \(j=2,3,7,8,9\) respectively \((122,58),(12,42),(66,32),(10,24),(0,18)\). Here \(d_C\ge d_R\ge d_K\ge\max(d_X,d_L)\ge d_Y=0\), with the second smallest true potential handled by that correction. In separation, with the two true extremal names \(Y,C\), the smaller adjacent extremal gap obeys
+\[
+ \delta_s\ge d_C-d_R-(1108-381e)(1-u).
+\]
+This controls the ordinary endpoint rebate without borrowing from any crossed tape.
+
+For a reproducible separation check use intervals \(C[4,7],X[2,4],Y[0,4],K[2,6],L[2,5]+e@1,R[3,5]+u@6+v@7\). In coefficient order \(1,e,u,v,eu,ev\), the nine columns \((Z,d_C,d_R,d_X,r_{XC},x,\lambda,r_{LR},r_{KR})\) read
+\[
+\begin{array}{r|rrrrrrrrr}
+1&27238&22598&15088&6402&5142&2162&1332&644&-1350\\
+e&3737&3215&2309&1287&1047&453&-311&-593&-187\\
+u&5864&5164&5864&1536&1320&656&592&2324&1732\\
+v&5148&4518&5148&1332&1140&452&296&2028&2448\\
+eu&975&885&975&375&327&171&-115&-475&341\\
+ev&838&758&838&318&276&114&-54&-414&478
+\end{array}
+\]
+This gives \(r_{KR}-r_{LR}\le -1588+224u+1312v\le-52\). Including the existing X row price, the other R competitor satisfies
+\[
+ (r_{XR}-x)-r_{LR}-[(104+725e)(1-u)+64e(u-v)]
+ =-1340(1-e)u-(1148-682e)v\le0.
+\]
+For C incoming, \(r_{RC}-r_{XC}-(1642+92e)(1-u)=-(1086+442e)u-(4086+758e)v\), and the two competing left-bearing edges are at most \(r_{XC}\). These are inequalities about the same candidate edges, not extreme scores of six original models.
+
+### Same endpoint regime over the whole cut
+
+Let \(F_j=28Z_j-3(P_j^\uparrow+6(c+x+\lambda+h+w))\). If the actual path ends at C and starts at Y, charge **5c on every available tape**, giving \(F_j^*=F_j+3c_j\). When the fixed actual endpoints differ from \((Y,C)\), keep the uncorrected \(F_j\) on every crossed tape and improve the compulsory separated block by \(12\delta_s\). For the latter estimate consider the potential contribution \(5(d_t-d_s)+d_{\rm prev(t)}-d_{\rm next(s)}\); moving either true extreme off its own endpoint loses at least \(4\delta_s\) relative to five times the full range plus the second-extremal range. The score is always that of the exact same original path.
+
+On \(j>0\), the \(F_j^*\) coefficient rows, in \(1,u,v,e,eu,ev\), are
+\[
+\begin{array}{r|rrrrrr}
+1&-38160&4672&-20122&-3570&14850&20646\\
+2&-20528&-19052&202&-1206&5268&3036\\
+3&-4192&-4880&-5130&-702&906&-1386\\
+4&-20948&-15470&-13766&-142&6244&1344\\
+5&-7816&-15676&-7050&-440&332&740\\
+6&-2780&-3176&-4812&-142&-142&-1422\\
+7&0&-11394&-5722&0&-382&-3160\\
+8&0&-2348&-4368&0&-424&-1728\\
+9&0&0&-3330&0&0&-1194
+\end{array}
+\]
+Pair the \(v,ev\) terms in row 1 to bound it above by \(-38160+4672+14850+524<0\); in row 2 the \(u,eu\) terms are nonpositive and \(v,ev\) cost at most 3238. Other rows are nonpositive after merging each variable with its \(e\) coefficient. Hence \(F_j\le F_j^*\le0\), allowing a single conservative sum over all crossed tapes no matter which actual cut is retained. Unconditionally summing with the compulsory separation guard yields respectively
+\[
+\begin{aligned}
+ \text{other endpoints:}\quad
+ &128480-29852u-84120v+e(28798+50748u+31010v)\ge14508,\\
+ \text{actual Y to C:}\quad
+ &100796-26870u-66240v+e(21760+58158u+30794v)\ge7686 .
+\end{aligned}
+\]
+All work stays in the same true chamber density. Independent reconstruction of the signed factorial moments reproduced the named price inequalities and the full signed polynomials. The bound is an analytic replacement for this room, independent of original per-type sign minima; source intersections are recorded separately.
