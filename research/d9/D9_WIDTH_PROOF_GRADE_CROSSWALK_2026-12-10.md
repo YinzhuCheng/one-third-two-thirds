@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 29,731 / 18,389 / 0 in conservative credit, or 61.79% / 38.21% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,065 / 18,055 / 0 in conservative credit, or 62.48% / 37.52% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1146,3 +1146,12 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Two genuine 20 pure windows and no shallow pure anchor, exactly one full mixed: +463
 
 [The two-index true-window theorem](D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains both genuine exterior crossings and distinguishes the full 22 interval from the clipped shallow 12. Equal-right and unequal-right cases have audited reserves 6.19Z and 1.63Z. Source: 463 literal keys, split 51/102/102/104/104 by right pair, zero old-floor or named overlap. Unchanged hypotheses distinguish all previously credited one-full 2+2 cases with an actual 10 or 01. Exact digest `237c7e283c8653b8d78c50fb6cf099e26d3fff58fb030150fce70971920d73e8`. Current: **29,731 paper, 18,389 structured finite, zero original-only** of 48,120 (61.79%).
+
+
+### Width 4: native record 984, +3 paper obligations
+
+[Actual lower ideal and two fixed comparisons](D9_W4_NATIVE984_TWO_FIXED_COMPARISONS_PAPER_2026-12-12.md), with native records[984] out of phase 0, one-based cid985, ri1–3. The fixed original pair of strict comparison inequalities is contradicted without a relation-by-relation sign test. All six actual branches independently reviewed. Three canonical keys and three raw aliases, digest `0b6425297f2194ee3d4930789efa065c45fbcddf25075e11f88d9160a3141150`; the true s-only successor excludes the prior dominating-root scope. Conservative pure total **47,354/52,234 (90.66%)**; 4,880 remain not fully graded rather than automatically original-only.
+
+### Width 6: nonshallow twin 30 and one full mixed, +334 paper keys
+
+[Unified three-dimensional true-window proof](D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md) applies to actual opposite 03/03,02/03,02/04,03/04. Capacity excludes true A31, and true A13 in two branches. Actual cutoff and joint edge signs give strict reserve ≥0.25Z. Exact anti-join 334 keys, no initial/earlier hit and physical-dual overlap with the prior twin20 family explicitly omitted. Sorted decimal LF SHA-256 `07f2498f34ea4a6fb783ef992597c3ba99e72c1b85721fad0490410fe68faa25`. Current: **30,065 paper, 18,055 structured finite, zero original-only** of 48,120 (62.48%).
