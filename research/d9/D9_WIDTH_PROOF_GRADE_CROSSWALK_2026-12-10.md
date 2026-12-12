@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,817 / 38,303 / 0 in conservative credit, or 20.40% / 79.60% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,169 / 37,951 / 0 in conservative credit, or 21.13% / 78.87% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -24,7 +24,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has all three replacements: 1/3 paper and 2/3 independently structured finite. These are source-native reference counts, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has all three replacements: 2/3 paper (r1/r3) and 1/3 independently structured finite (r2). These are source-native reference counts, not a whole-width fraction.
 
 ### Chronological audit log
 
@@ -537,9 +537,9 @@ The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFI
 Sorted decimal LF SHA-256: `6e06541e5bd1ef6604cd5d842ece812f6a708a04bed10979340b5abe3253db30`. After proof-grade correction the W6 grades are **9,141 paper / 38,979 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True C01 deep pure pairs 20/30, 20/40, 30/40: 352 original keys retain structured finite grade
+### True C01 deep pure pairs 20/30, 20/40, 30/40: 352 original keys now paper
 
-The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET_HEAD_DRAFT_2026-12-11.md) covers three/four true tapes (where C01 genuinely forces L4<U2), all real cuts, and physical dual. Only actual 30+40 excludes the real 31 window. A single C net-head cofactor guard yields minimum residue 101844. Of 512 literal original hits, 160 all-shallow keys are withheld. The following 352 depth-four original keys are disjoint from all previous credits (132,132,88 in the listed pure-pair order). This batch was initially entered as paper. A second independent check found all 70 tape floors are proof-bearing finite minima over complete legal mixed-window types. The guard and source coverage stand; the grade is corrected pending a symbolic envelope.
+The [same independently audited fixed-path proof](./D9_W6_TRUE_C01_DEEP_PURE_NET_HEAD_DRAFT_2026-12-11.md) covers three/four true tapes (where C01 genuinely forces L4<U2), all real cuts, and physical dual. Only actual 30+40 excludes the real 31 window. A single C net-head cofactor guard yields minimum residue 101844. Of 512 literal original hits, 160 all-shallow keys are withheld. The following 352 depth-four original keys are disjoint from all previous credits (132,132,88 in the listed pure-pair order). This batch was initially entered as paper. A second independent check found all 70 tape floors are proof-bearing finite minima over complete legal mixed-window types. The guard and source coverage stood during this historical downgrade. The later independently audited paper replacement below removes those minima on precisely the same source bank.
 
 - 20/30 written orientation 2444: 28656,28741,28753,28981,29066,29078,29297,29309,29321,29527,29539,29569,30054,30273,30297,30503,30515,30545,31142,31154,31166,31196.
 - 20/30 written orientation 3444: 28657,28742,28754,28982,29067,29079,29298,29310,29322,29528,29540,29570,30055,30274,30298,30504,30516,30546,31143,31155,31167,31197.
@@ -853,4 +853,12 @@ Sorted decimal LF SHA-256: `b1d057a83b9d490d01a28f0184364dc083b12b1a423557a647e6
 
 Sorted decimal LF SHA-256: `593ec8d1d3ecb56c23b86f682a36b2dbad5063838ab74fecc020714b958e1ba0`.
 
-Combined 312 hash `08be688a9947cd84800f1bf75522e85f5bd73b2998047608df92ab25a122d068`. Conservative current W6 ledger: **9,817 paper / 38,303 structured finite / 0 original-only** of 48,120 (20.40% paper).
+Combined 312 hash `08be688a9947cd84800f1bf75522e85f5bd73b2998047608df92ab25a122d068`. Conservative W6 checkpoint before the C01 upgrade: **9,817 paper / 38,303 structured finite / 0 original-only** of 48,120 (20.40% paper).
+
+### C01 deep pure pairs: symbolic replacement of all 352 previously structured keys
+
+The [named local signed envelope](./D9_W6_TRUE_C01_DEEP_PURE_PARTIAL_TENSOR_PAPER_2026-12-12.md) bounds actual C head and tail and the positive X/mixed fragments under the same factorial weight. It replaces the finite complete-type minima with proper-subset convex expansion and signed raw coefficients for explicit linear forms. Independent review reproduced the true three/four tape grades; all cuts retain at least (71Z_{mathrm{sep}}/600). The 132+132+88 original bank listed above is unchanged; no extra all-shallow credit. Sorted LF digest ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05. Added **352** pure-paper keys to checkpoint 9,817; live conservative W6 **10,169 paper / 37,951 structured finite / 0 original-only** of 48,120 (21.13% paper).
+
+### Native #353 literal r3: small sign table retired
+
+The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_2026-12-12.md) was independently checked. It preserves native `012345867 / mode 0 / [[5,1],[12,2],[14,1]]`, actual (4<8), independent (h_4,h_5), and the original score. In the a=5 seam one actual bottom reserve pays all eligible rank debts jointly, with minimum lower margin 291 in that seam. This supersedes the earlier structured entry only for r3. Native #353 is now **2/3 paper, 1/3 structured finite**, with no ambient width-4 percentage inferred.
