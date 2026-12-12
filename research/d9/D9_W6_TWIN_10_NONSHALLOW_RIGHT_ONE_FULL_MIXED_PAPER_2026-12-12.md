@@ -259,3 +259,151 @@ No source count or proof-grade promotion is included here.
 ### Source coverage: real 10/20 left pair without 01
 
 258 additional retained keys. Ordered right depth pairs (2,2),(2,3),(2,4),(3,3),(3,4) contain 54/54/54/48/48 keys, none in the old floor. Sorted decimal LF SHA-256 `69d52ed285fdd0cdacdcd770525faeadd64513af1253d642cfe82d8919ff4c1a`. IDs: 20039, 20040, 20041, 20048, 20049, 20050, 20054, 20055, 20056, 20075, 20076, 20077, 20078, 20083, 20084, 20085, 20086, 20103, 20104, 20105, 20109, 20110, 20111, 20133, 20134, 20135, 20139, 20140, 20141, 20145, 20146, 20147, 20154, 20155, 20156, 20209, 20210, 20211, 20212, 20217, 20218, 20219, 20220, 20364, 20365, 20366, 20373, 20374, 20375, 20379, 20380, 20381, 20400, 20401, 20402, 20403, 20408, 20409, 20410, 20411, 20428, 20429, 20430, 20434, 20435, 20436, 20458, 20459, 20460, 20464, 20465, 20466, 20470, 20471, 20472, 20479, 20480, 20481, 20534, 20535, 20536, 20537, 20542, 20543, 20544, 20545, 20668, 20669, 20670, 20689, 20690, 20691, 20695, 20696, 20697, 20746, 20747, 20748, 20749, 20754, 20755, 20756, 20757, 20859, 20860, 20861, 20865, 20866, 20867, 20919, 20920, 20921, 20925, 20926, 20927, 20931, 20932, 20933, 20940, 20941, 20942, 21055, 21056, 21057, 21058, 21063, 21064, 21065, 21066, 37727, 37728, 37729, 37751, 37752, 37753, 37757, 37758, 37759, 37835, 37836, 37837, 37859, 37860, 37861, 37865, 37866, 37867, 37940, 37941, 37942, 38021, 38022, 38023, 38027, 38028, 38029, 44528, 44529, 44530, 44552, 44553, 44554, 44558, 44559, 44560, 44636, 44637, 44638, 44660, 44661, 44662, 44666, 44667, 44668, 44741, 44742, 44743, 44822, 44823, 44824, 44828, 44829, 44830, 49609, 49610, 49611, 49633, 49634, 49635, 49639, 49640, 49641, 49717, 49718, 49719, 49741, 49742, 49743, 49747, 49748, 49749, 49822, 49823, 49824, 49903, 49904, 49905, 49909, 49910, 49911, 69046, 69047, 69048, 69049, 69054, 69055, 69056, 69057, 69190, 69191, 69192, 69193, 69198, 69199, 69200, 69201, 69406, 69407, 69408, 69409, 69414, 69415, 69416, 69417, 77413, 77414, 77415, 77416, 77421, 77422, 77423, 77424, 77557, 77558, 77559, 77560, 77565, 77566, 77567, 77568, 77773, 77774, 77775, 77776, 77781, 77782, 77783, 77784.
+
+
+---
+
+## Longer genuine left pairs 10/30 and 10/40
+
+In the same four-pure shape, leave the original shallow 10 in place and take the other left pure interval to be 30 or 40. Preserve the same fixed path and both mixed labels, exactly one full and one shallow. Then \(H/Z\le8.58\) for equal right pairs, and \(H/Z\le9.05\) for unequal right pairs. In particular the reserve is at least \(0.85Z\). The comparison between the full 31 and the left pure interval includes the true shared early gap. Only 40 adds an exclusive initial gap. On the \(j=3\) right crossing there is no admissible A13 case, so it contributes no term. After the ordinary role bound, the one difficult choice of two ends retains the actual middle signed moments as given below. Both calculations were independently reproduced.
+
+## One true 10 with 30 or 40, two real equal right pure windows, one full and one shallow mixed
+
+## Actual domain and capacity
+
+Use six real labels \(X=10,L=k0,R_1=R_2=0b,A\in\{13,22,31\}, B\in\{11,12,21\}\), \(k=3,4,\ b=2,3\). The two true right labels have identical windows but are distinct names. Keep all true factors, actual cuts, a fixed real path with weights 5/6/6/6/5, and physical dual with path reversal. Then
+\[
+\boxed{H/Z\le8.58,\qquad 28Z-3H\ge2.26Z>0.}
+\]
+
+For L30, \(n_3=1,f_4=0\), and for L40 \(n_3=0,f_4=1\). True A31 gives \(f_3=1\) and makes \(n_3+f_3+f_4=2\) in *both* regimes; it excludes neither. A31 really occupies \([L_1,L_2]\). Double 03 contributes \(n_0=2\) and excludes A13 because \(f_1=1\); double 02 contributes neither and permits it. The middle \(n\) slots may receive at most one B (12 or 21) and their adjacent full slots at most the one A. All other combinations obey the stated capacities. Do not interchange A/B, or the unlike left pure roles.
+
+The real X forces \(L_3<U_1\), and the real shorter endpoint of the right pair forces \(L_4<U_{b+1}\). Thus actual charts are prefixes of \(LLLU^jLU^{4-j}\), \(0\le j\le b\), compulsory separated j=0. For \(K=[L_3,U_2],P=[L_2,L_3],P'=[L_1,L_2],Q=[U_2,U_3],Q'=[U_3,U_4]\), use A's genuine bases \(K+Q+Q',K+P+Q,K+P+P'\) and B's true simplex \(K+uP+vQ\), \(u,v\ge0,u+v\le1\). Both A shells are combined with core on each actual chart before signed optional charging.
+
+## True 30 mother, actual exclusive left and repeated right expansions
+
+On a true chart let \(x=|X|,\ p=|L|-x,\ c=|R|,\ O=(U_1-L_4)_+\). In the actual L30 mother, \(p=|P|+|P'|\). The actual signed nested pure left moment is
+\[
+M_{LX}=\int p x c^2\ell_A\ell_B.
+\]
+Do not replace \(P'\) by an unused gap of this mother: actual A31 uses it too, as do the signed compare areas when appropriate. Choose \(D_X=(Z+M_{XR})/2,D_R=(Z-M_{XR})/2\) identically for the two R names, and \(D_L=D_X+M_{LX}\). Set \(W=(M_{AR}+M_{AX}+M_{BR}+M_{BX})/4\), \(D_A=Z/2+W+M_{AB}/2,D_B=Z/2+W-M_{AB}/2\). Then X/L and X/R have exact zero interior residual; the actual L to R residual is
+\[
+ M_{LR}-D_L+D_R=-\int pc(xc-O^2)\ell_A\ell_B\le0.
+\]
+Its sign does not authorize deleting the L-to-X end moment. The right pair's mutual M and residual are zero, but both true factors and rows remain.
+
+**True 30 to 40.** In each same chart the new L density adds only \(J=[0,L_1]\), independent of every other true window, including A31. Adding J contributes \(+Z_J\) to an \(M_{Li}\) genuinely incident to L, \(-Z_J\) to \(M_{iL}\), and to other comparisons its true signed five-name cofactor with this spectator. Its unit Gamma mean is 1. This is a linear equality of unnormalized same-chart forms, not an average over normalized ratios or a fictitious shared-\(P'\) gap.
+
+**True double 02 to double 03.** For genuine allowed A22,31, on old charts j≤2 the two right names both add \(Q'\), which now lies wholly at or after the true upper endpoints of all four nonright names. If \(c_0=|02|\), \(s=|Q'|\), the spectator product increment is \(2c_0s+s^2\). For a comparison \(i\to R\), retain on the same factor law \(\operatorname{area}(i,R_{02})s+|i|s(c_0+s)\), and reverse the signs on R→i. The \(s^2\) term is the shared-gap second Gamma moment, not two independent first moments. Both true R names in new chart j=3 start at actual L4 inside Q', so both use \([L_4,U_4]\), not all of Q'. In the A13 base 02 geometry retain its own sign and do not introduce a 03 case. The true left J addition and right double-shell addition are combined under the same chart: when both occur the C/L factors are changed on that same measure. Do not subtract independent normalized deficits for these two shifts.
+
+## Verified common real role prices
+
+On each chart compute exact earlier-positive pair area of intervals i,j as \((r_j-\ell_i)_+^2-(\ell_j-\ell_i)_+^2-(r_j-r_i)_+^2+(\ell_j-r_i)_+^2-|I_i||I_j|\), multiplied by the other four real factors. The unit exponential moment rule replaces actual gap products by their exponent factorial products at homogeneous degree 6 and \(14!\) scale. This also reproduces the two exact append operations above. With one genuine full A base and one B primitive fixed, let \(s_{k,b,j}\) be the cleared single role slack in the one true chart. Use
+\[
+ t=\min_{(k,b)\ \mathrm{allowed}}s_{k,b,0}
+       +\sum_{j=1}^3\min\Bigl(0,\min_{(k,b)\ \mathrm{allowed},\,j\le b}s_{k,b,j}\Bigr).
+\]
+A13 has no b=3 admissible term. In each chart it is important that \(s_{k,b,j}\) already includes the true signed left append and repeated right append together; the minimum is only after that. Separation is mandatory, other charts optionally true subsets. Use \(t_K+\min(0,t_P,t_Q)\) on B's true simplex after signed composition, and apply it to each exact admissible full-A density. No full configuration/cut/path sweep is needed.
+
+In order R,X,L,A,B the tables below cap \(E=m_{ij}-d_i+d_j,\ F=5m_{ij}+6d_j,\ G=5m_{ij}-6d_i\), in units \(1/100\) and \(m=M/Z,d=D/Z\). A diagonal R entry refers to the two separate actual R labels, not a loop. X↔L, X↔R, and same R interior are exact 0 as above. For reproduction use \(10^4Z\) times the displayed cap minus the pertinent form, the true interval signed integral and the single joint chart lift. Minimum strict slacks (aside from the exact zeros) are \(1819600,1336000,1316000\) at \(14!\times10^4\) scale, respectively.
+\[
+\begin{pmatrix}0&0&36&12&12\\0&-&0&0&8\\-17&0&-&-8&-3\\0&10&29&-&2\\9&13&24&2&-\end{pmatrix},\quad\begin{pmatrix}116&178&372&225&219\\456&-&575&504&535\\498&745&-&689&692\\419&568&640&-&532\\403&561&591&500&-\end{pmatrix},\quad\begin{pmatrix}-67&-422&-470&-143&-181\\-144&-&-626&-260&-254\\-294&-514&-&-365&-386\\-121&-412&-483&-&-211\\-81&-438&-512&-188&-\end{pmatrix}
+\]
+For original actual endpoints \(s,t\) put \(I=V\setminus\{s,t\}\). On four separately charged true middle names take \(a_i=\tfrac12\max(0,\max_{j\in I\setminus\{i\}}E_{ij}/100)\) and \(c_j=\max(0,\max_{i\in I\setminus\{j\}}(E_{ij}/100-a_i))\). The original path telescopes on its actual middle edges, with actual distinct neighbors \(v,u\in I\):
+\[
+ H/Z\le6\sum_{i\in I}(a_i+c_i)+F_{sv}/100+G_{ut}/100-6(c_v+a_u).
+\]
+The highest class is L first and one real R last; on X,other R,A,B the actual vectors in units \(1/200\) are \(a=(8,12,10,13),c=(13,5,12,12)\), total charge \(510/200\). True v=X and u=other R give 8.58. Next endpoint classes are L,A (7.67), A,R (7.51), X,R (7.35). No new true middle-order or endpoint exception is needed.
+
+## Real old first-edge cap obstruction
+
+At separated true cut take actual L40, X10, right double 03, A31, B12. The real numbers are \(Z=21174,\ M_{LX}=8474,\ D_X=18016\), so \(F_{LX}=150466/21174>6.40\), the former 10/20 left-pair cap. This is an actual first comparison of the fixed path \(L\to X\to A\to B\to R_2\to R_1\), where nevertheless \(H=125134\) and \(28Z-3H=217470>0\). The old price fails, not the original fixed score; the new common actual-end inequality covers the same path.
+
+No source-key accounting is included.
+
+
+---
+
+## A true 10 and 30 or 40, two distinct right pure windows, one full and one shallow mixed
+
+## True domain
+
+Use six true names \(X=10,L=k0,R=0b,S=0d,A\in\{13,22,31\},B\in\{11,12,21\}\), \(k=3,4,\ (b,d)\in\{(2,3),(2,4),(3,4)\}\). Keep all six factors, legal true exterior cuts, and the same fixed original path with weights \(5,6,6,6,5\). Reflection simultaneously reverses the path. The uniform conclusion is
+\[
+\boxed{H/Z\le9.05,\qquad 28Z-3H\ge.85Z>0.}
+\]
+
+True (03,04) fills \(n_0=f_0=1\), so A13 (with \(f_1=1\)) is inadmissible in that right pair, and is admissible otherwise. For actual A31 plus L30, \(n_3+f_3+f_4=1+1+0=2\); for A31 plus L40 it is \(0+1+1=2\); both must be covered. Other caps may have one A full slot and one B near-full slot and are at most 2. A/B are unequal roles and no swapping of their actual type support is used.
+
+True X10 forces \(L_3<U_1\); actual R forces \(L_4<U_{b+1}\). Use exactly the charts \(LLLU^jLU^{4-j}\) as actually retained by the cut, with mandatory \(j=0\) and \(j\le b\). Let \(K=[L_3,U_2],P=[L_2,L_3],P'=[L_1,L_2],Q=[U_2,U_3],Q'=[U_3,U_4],J=[0,L_1]\). A uses one of its three actual bases \(K+Q+Q',K+P+Q,K+P+P'\); B uses \(K+uP+vQ\), \(u,v\ge0,u+v\le1\). Combine A core and both its actual shells on each same chart before charging optional deficits.
+
+## True two-wing chord law and exclusive L append
+
+On that one chart write \(x=|X|,\ p=|L|-x,\ r=|R|,\ e=|S|-|R|\), \(O=(U_1-L_4)_+\). True L30 has \(p=|P|+|P'|\), so A31 actually shares P′ with L30; it is not an independent first-moment addition. The two actual pure moments are
+\[
+M_{LX}=\int px\,r(r+e)\ell_A\ell_B,\qquad
+M_{RS}=\int re\,x(x+p)\ell_A\ell_B.
+\]
+The common part of each nested same-end/same-start pair cancels in its own directed rectangle; both actual other-wing factors stay in the cofactor. For L40 the only new L strip is J, unused by every other label even A31. On a fixed chart its exact signed contribution when L participates is \(+Z_J\) for L→i and \(-Z_J\) for i→L. For all other pairs it is the actual five-name signed cofactor multiplied by that one independent Gamma length (mean 1). Both operations use the true R,S lengths of that chart, not an independently chosen right maximum.
+
+Set \(D_X=(Z+M_{XR})/2,D_R=(Z-M_{XR})/2,D_L=D_X+M_{LX},D_S=D_X-M_{XS}\). Use \(W=(M_{AR}+M_{AX}+M_{BR}+M_{BX})/4\) and \(D_A=Z/2+W+M_{AB}/2,D_B=Z/2+W-M_{AB}/2\). Then X↔L,R,S has exactly zero interior residual, while the pure remaining actual orientations have
+\[
+ E^{\rm unnorm}_{LR}=-\int p(r+e)(xr-O^2)\ell_A\ell_B,\quad
+ E^{\rm unnorm}_{LS}=-\int pr(x(r+e)-O^2)\ell_A\ell_B,\quad
+ E^{\rm unnorm}_{RS}=\int e(x+p)(xr-O^2)\ell_A\ell_B.
+\]
+These follow by subtracting the true pure overlap-squared deficits and incorporating the actual L and R chords; reversed comparison negates its own residual. The first and last *raw* moments still have their two original signed contributions.
+
+## One true-chart lift and four-real-interior pricing bound
+
+For any selected cleared role slack, compute the exact directed earlier-positive area of intervals i,j as
+\[
+(r_j-\ell_i)_+^2-(\ell_j-\ell_i)_+^2-(r_j-r_i)_+^2+(\ell_j-r_i)_+^2-|I_i||I_j|
+\]
+times its four actual named spectators. Gamma integrates each monomial by replacing powers of each actual gap with its factorial (homogeneous degree 6, \(14!\) scale). In each chart the actual right pair uses its real common/personal interval. On \(j\le2\) the common two-right base starts as \([L_4,U_3]\); the right endpoint extensions are \([U_3,U_4]\), \([U_4,U_5]\) as appropriate. When j=3 is allowed, the short right real window is \([L_4,U_4]\), not all of \([U_3,U_4]\). In any actual A13 term preserve all its shared Q′ area. Both the true L30 mother and when appropriate the true J append are already included before bounding signs.
+
+Hold one A basis and one B primitive fixed. With \(s_{k,b,d,j}\) the actual cleared chart slack after both-wing composition, let
+\[
+ t=\min_{\mathrm{allowed}\ k,b,d}s_{k,b,d,0}
+    +\sum_{j=1}^3\min\bigl(0,\min_{\mathrm{allowed}\ k,b,d,\ j\le b}s_{k,b,d,j}\bigr).
+\]
+The allowed family excludes (b,d)=(3,4) when A=13. This is one compulsory chart plus optional chart allowance, with each side's actual tail already composed into a single signed \(s\); it does not choose two separately incompatible normalized wing extrema. Then B's simplex gives \(t_K+\min(0,t_P,t_Q)\); combine the three admissible full A bases, keeping distinct A/B. This is a fixed true cofactor arithmetic, not a scan of all full configurations, true cuts or paths.
+
+In order \(R,X,L,S,A,B\), the tables below cap \(E=m_{ij}-d_i+d_j,\ F=5m_{ij}+6d_j,\ G=5m_{ij}-6d_i\) in units \(1/100\), with \(m=M/Z,d=D/Z\). Apply \(10^4Z\) times each cap minus its relevant form to the common signed integral and genuine chart lift above. The strict slack minima at \(14!\times10^4\) scale are \(1766600,1825000,1422000\), respectively (not counting exact zero X–pure interiors). The cap signs apply to each actual named edge separately, especially the two unequal right labels.
+\[
+\begin{pmatrix}-&0&37&23&12&12\\0&-&0&0&0&8\\-17&0&-&-19&-8&-3\\-7&0&38&-&11&11\\1&11&30&12&-&2\\9&14&25&13&2&-\end{pmatrix},\quad\begin{pmatrix}-&177&375&189&226&220\\458&-&577&455&507&539\\498&749&-&490&694&697\\45&153&364&-&197&193\\421&574&646&423&-&537\\406&566&595&409&504&-\end{pmatrix},\quad\begin{pmatrix}-&-423&-471&55&-134&-169\\-142&-&-630&-121&-258&-256\\-295&-516&-&-265&-365&-388\\-118&-416&-452&-&-167&-213\\-115&-409&-480&-12&-&-201\\-78&-437&-510&-20&-179&-\end{pmatrix}
+\]
+For actual fixed endpoints \(s,t\) put \(I=V\setminus\{s,t\}\), and \(a_i=\tfrac12\max(0,\max_{j\in I\setminus\{i\}} E_{ij}/100)\), \(c_j=\max(0,\max_{i\in I\setminus\{j\}}(E_{ij}/100-a_i))\) for its four real names. With actual distinct first and last neighbors \(v,u\in I\) the three original middle edges telescope and restore original end weights:
+\[
+ H/Z\le6\sum_{i\in I}(a_i+c_i)+F_{sv}/100+G_{ut}/100-6(c_v+a_u).
+\]
+Outside \(s=L,t=S\) its maximum is 8.70, achieved for X,S; next are L,R 8.66 and A,S 8.63. For L,S, on the actual internal names R,X,A,B price vectors in units \(1/200\) are \(a=(12,8,11,14),c=(4,14,12,12)\) and base \(522/200\). The simple upper fails 9.05 only on real \( (v,u)=(X,R),(A,R),(B,R),(X,A),(X,B)\), at \(9.87,9.38,9.41,9.23,9.06\) respectively. These are auxiliary price failures, not counterexamples to the genuine path inequality.
+
+## Repair only L,S, preserving its true expensive middle when necessary
+
+For the real neighbor pairs \((A,R),(B,R),(X,A),(X,B)\) keep the same interior prices but combine the two original ends unnormalized before bounding:
+\[
+ \text{upper numerator for the actual path} =
+ \bigl(6\!\sum_{i\in I}(a_i+c_i)-6(c_v+a_u)\bigr)Z+
+ 5(M_{Lv}+M_{uS})+6(D_v-D_u).
+\]
+Subtract this from \(9.05Z\) using the same true signed chart/cofactor lift; the four exact lower reserves at scale \(14!\times10^4\) are respectively \(8664000,6321200,31789000,43001600\). Thus these pairs pay jointly, without drawing two independent most expensive endpoints.
+
+For the single most expensive real pair (X,R), combining the endpoints but retaining the interior price still gives an inadequate auxiliary estimate (lower bound \(-99761600\) at threshold 9.25). The original middle path from X to R has exactly the two actual mixed names A,B left between those two ends. Keep its true signed compare sum
+\[
+ 5(M_{LX}+M_{RS})+
+ 6(M_{XA}+M_{AB}+M_{BR})
+ \quad\hbox{or}\quad
+ 5(M_{LX}+M_{RS})+
+ 6(M_{XB}+M_{BA}+M_{AR}),
+\]
+according to the original real positions of A and B. Signs of \(M_{AB}\) and \(M_{BA}\) are opposite; this never exchanges unlike names or changes the actual path. In these forms both true wing moments are also kept together before any signed deficit. At threshold \(8.5Z\) the same common signed chart/cofactor lower reserves are \(192010000\) and \(178865000\) respectively on the same scale. Thus the actual only hard neighbor pair has ample positive reserve after retaining its real middle, and the entire fixed path class L,S closes at the common cap 9.05.
+
+The proof covers all stated real families and their dual. No source count or evidence promotion is made here.
+
+
+### Source coverage: left 10/30 or 10/40
+
+516 additional retained keys. Each left pair contributes 258, split as 54/54/54/48/48 by right pair 02/02,02/03,02/04,03/03,03/04. No early-floor overlap. Sorted decimal LF SHA-256 `b7d6e2b2874b719e780d41e9bb3be4a2de1b5040010355b01dd530195bf5a70c`. IDs: 23330, 23331, 23332, 23339, 23340, 23341, 23345, 23346, 23347, 23366, 23367, 23368, 23369, 23374, 23375, 23376, 23377, 23394, 23395, 23396, 23400, 23401, 23402, 23424, 23425, 23426, 23430, 23431, 23432, 23436, 23437, 23438, 23445, 23446, 23447, 23500, 23501, 23502, 23503, 23508, 23509, 23510, 23511, 23655, 23656, 23657, 23664, 23665, 23666, 23670, 23671, 23672, 23691, 23692, 23693, 23694, 23699, 23700, 23701, 23702, 23719, 23720, 23721, 23725, 23726, 23727, 23749, 23750, 23751, 23755, 23756, 23757, 23761, 23762, 23763, 23770, 23771, 23772, 23825, 23826, 23827, 23828, 23833, 23834, 23835, 23836, 23959, 23960, 23961, 23980, 23981, 23982, 23986, 23987, 23988, 24037, 24038, 24039, 24040, 24045, 24046, 24047, 24048, 24150, 24151, 24152, 24156, 24157, 24158, 24210, 24211, 24212, 24216, 24217, 24218, 24222, 24223, 24224, 24231, 24232, 24233, 24346, 24347, 24348, 24349, 24354, 24355, 24356, 24357, 25822, 25823, 25824, 25831, 25832, 25833, 25837, 25838, 25839, 25858, 25859, 25860, 25861, 25866, 25867, 25868, 25869, 25886, 25887, 25888, 25892, 25893, 25894, 25916, 25917, 25918, 25922, 25923, 25924, 25928, 25929, 25930, 25937, 25938, 25939, 25992, 25993, 25994, 25995, 26000, 26001, 26002, 26003, 26147, 26148, 26149, 26156, 26157, 26158, 26162, 26163, 26164, 26183, 26184, 26185, 26186, 26191, 26192, 26193, 26194, 26211, 26212, 26213, 26217, 26218, 26219, 26241, 26242, 26243, 26247, 26248, 26249, 26253, 26254, 26255, 26262, 26263, 26264, 26317, 26318, 26319, 26320, 26325, 26326, 26327, 26328, 26451, 26452, 26453, 26472, 26473, 26474, 26478, 26479, 26480, 26529, 26530, 26531, 26532, 26537, 26538, 26539, 26540, 26642, 26643, 26644, 26648, 26649, 26650, 26702, 26703, 26704, 26708, 26709, 26710, 26714, 26715, 26716, 26723, 26724, 26725, 26838, 26839, 26840, 26841, 26846, 26847, 26848, 26849, 37736, 37737, 37738, 37742, 37743, 37744, 37781, 37782, 37783, 37787, 37788, 37789, 37793, 37794, 37795, 37802, 37803, 37804, 37844, 37845, 37846, 37850, 37851, 37852, 37889, 37890, 37891, 37895, 37896, 37897, 37901, 37902, 37903, 37910, 37911, 37912, 37961, 37962, 37963, 37967, 37968, 37969, 38081, 38082, 38083, 38087, 38088, 38089, 38093, 38094, 38095, 38102, 38103, 38104, 44537, 44538, 44539, 44543, 44544, 44545, 44582, 44583, 44584, 44588, 44589, 44590, 44594, 44595, 44596, 44603, 44604, 44605, 44645, 44646, 44647, 44651, 44652, 44653, 44690, 44691, 44692, 44696, 44697, 44698, 44702, 44703, 44704, 44711, 44712, 44713, 44762, 44763, 44764, 44768, 44769, 44770, 44882, 44883, 44884, 44888, 44889, 44890, 44894, 44895, 44896, 44903, 44904, 44905, 49618, 49619, 49620, 49624, 49625, 49626, 49663, 49664, 49665, 49669, 49670, 49671, 49675, 49676, 49677, 49684, 49685, 49686, 49726, 49727, 49728, 49732, 49733, 49734, 49771, 49772, 49773, 49777, 49778, 49779, 49783, 49784, 49785, 49792, 49793, 49794, 49843, 49844, 49845, 49849, 49850, 49851, 49963, 49964, 49965, 49969, 49970, 49971, 49975, 49976, 49977, 49984, 49985, 49986, 69086, 69087, 69088, 69089, 69094, 69095, 69096, 69097, 69102, 69103, 69104, 69105, 69114, 69115, 69116, 69117, 69230, 69231, 69232, 69233, 69238, 69239, 69240, 69241, 69246, 69247, 69248, 69249, 69258, 69259, 69260, 69261, 69486, 69487, 69488, 69489, 69494, 69495, 69496, 69497, 69502, 69503, 69504, 69505, 69514, 69515, 69516, 69517, 77453, 77454, 77455, 77456, 77461, 77462, 77463, 77464, 77469, 77470, 77471, 77472, 77481, 77482, 77483, 77484, 77597, 77598, 77599, 77600, 77605, 77606, 77607, 77608, 77613, 77614, 77615, 77616, 77625, 77626, 77627, 77628, 77853, 77854, 77855, 77856, 77861, 77862, 77863, 77864, 77869, 77870, 77871, 77872, 77881, 77882, 77883, 77884.
+
+The no-01 true-left-10 branch of 2+2 pure with exactly one full mixed is now complete: (4cdot258=1032) actual keys, not another increment.
