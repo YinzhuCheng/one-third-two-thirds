@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,526/52,234 verified paper (90.98671%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,574/52,234 verified paper (91.07861%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,577 verified paper (98.87%); 543 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2024,3 +2024,7 @@ The [exact rejoin appendix](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#ex
 ### Width 6: final 22 zero-mixed originals, now including a genuine center (+22)
 
 The [pure-wing overlap and fixed-path proof](D9_W6_ONE_TRUE_CENTER_ALL_PURE_SHALLOW_WING_PAPER_2026-12-12.md) retains all true factors and the common-shell collision, giving a within-wing remainder at most 1/7 and positive cross-wing price at most 1/5. The actual central slot prevents the three remaining edges from all pointing right-to-left, and the bound is H≤319Z/35. Audited 22 originals with no old-basis overlap, sorted LF digest `284b450de4e8277a7a977b9a4c36d21300872d9c77231797d9589e11704214d3`. This exhausts the exact source zero-mixed sector. New disjoint paper lower bound **47,577/48,120 (98.87%)**; 543 outside the current explicit basis, digest `4f97c50ddae189bc27f76fb8c6554f315f064504e3f2ec9022b3e5b767c9b726`.
+
+### Width 4: the exclusively c-qualified true dual-private entrance (+48)
+
+The [original five-mark proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_C_QUALIFIED_ORIGINAL_FIVE_PAPER_2026-12-12.md) uses the fixed original sequence a,b,c,d,e, and named inverse weights 1,3,2,1 on that sequence. No relabeling of b and c or skipping b is assumed. Independent review reproduced both true signed moment envelopes, including the full late-a mass. Exact source audit gives 48 complete disjoint keys and all 96 aliases, sorted comma-numeric LF digest `06d158b0bf479614dbcdb1b6447c15fe7ec2e854f685e8dadacf83b571172ba2`. The 25 also b-qualified keys are not counted again. The 220 original two-private-child keys in the new two-blocker gate are now closed (172 b-qualified plus 48 exclusively c-qualified); the 666 candidate single-private-child keys remain outside this theorem. Three_minima 3,427/4,672; overall **47,574/52,234 (91.08%)**.
