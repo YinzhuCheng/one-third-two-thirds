@@ -1,6 +1,6 @@
-# Saturated v-first: one genuine common successor of the isolated roof root
+# Saturated v-first: a common roof branch with a genuine first-successor cutoff
 
-This extends the accepted saturated-isolated-roof theorem in the frozen original v-first route. The true Q is a lower ideal of size 11, T has a,b,u,v as its first four Q names, the true predecessor sets are D(a)=D(b)=∅ and D(u)=D(v)={a}, and v has 9 actual marked incomparables, so all true exterior are above v. Let R=Q minus these four be the actual seven-name roof, all above b,u and incomparable to v. Let r,s be its two actual roots, with original fixed T having r before s. In R'=R minus s, r is the least point. The label s has exactly one genuine roof successor z, which is above r. No additional exterior or T-order restrictions. Use unchanged F=27[u<b]+20[v<u]+11[r<v]+2[s<r]−20, with the four comparisons reversed in the true fixed T.
+This extends the accepted saturated-isolated-roof theorem in the frozen original v-first route. The true Q is a lower ideal of size 11, T has a,b,u,v as its first four Q names, the true predecessor sets are D(a)=D(b)=∅ and D(u)=D(v)={a}, and v has 9 actual marked incomparables, so all true exterior are above v. Let R=Q minus these four be the actual seven-name roof, all above b,u and incomparable to v. Let r,s be its two actual roots, with original fixed T having r before s. In R'=R minus s, r is the least point. The marked successors of s, if any, all lie in the branch and above r. In each fixed retained branch order let z be the first actual marked successor of s and let ℓ be its branch rank (ℓ=∞ if there is none). This is only the cutoff for legal insertions, and is never a comparison selected for the score. The moves of exterior names never change branch order, so z and ℓ are preserved within every block. No additional exterior or T-order restrictions. Use unchanged F=27[u<b]+20[v<u]+11[r<v]+2[s<r]−20, with the four comparisons reversed in the true fixed T.
 
 ## One early cutoff changes
 
@@ -8,7 +8,7 @@ Delete a,b,u,v,s and fix genuine σ on R' plus E. If t is the number of initial 
 
 ## Original true budget and two cases
 
-Strict majority b→u forces a true exterior label not above u, since its sole marked directional blocker is a. Fix a genuine minimal label X of the lower ideal E minus U(u) in the exterior order. It has no exterior predecessor and is incomparable with u and all seven true roof labels. Those eight distinct names already spend eight places, so it has at most one exterior incomparable W. Every other actual exterior name is a successor of X. Also X∥s,r. This is precisely the old budget; the fact that s has one extra true comparable point changes its own slack, not X's actual eight incomparable marks.
+Strict majority b→u forces a true exterior label not above u, since its sole marked directional blocker is a. Fix a genuine minimal label X of the lower ideal E minus U(u) in the exterior order. It has no exterior predecessor and is incomparable with u and all seven true roof labels. Those eight distinct names already spend eight places, so it has at most one exterior incomparable W. Every other actual exterior name is a successor of X. Also X∥s,r. This is precisely the old budget; the fact that s may have additional true successors changes its own slack, not X's actual eight incomparable marks.
 
 ### No early exceptional W
 
@@ -22,7 +22,7 @@ All other words pay separately. No root or named comparison is chosen from sampl
 
 ### There is a unique early exceptional W=Y
 
-Then X∥Y spends the ninth actual incomparable place, forcing b<X (also a,v<X). All E except Y are successors of X, and Y has no exterior predecessor (would force X<Y). Y is incomparable to every nonroot branch name, including z, since it has none as predecessor and cannot be below a marked branch by true idealhood. It may satisfy r<Y or r∥Y.
+Then X∥Y spends the ninth actual incomparable place, forcing b<X (also a,v<X). All E except Y are successors of X, and Y has no exterior predecessor (would force X<Y). Y is incomparable to every nonroot branch name, including all marked successors of s, since it has none as predecessor and cannot be below a marked branch by true idealhood. It may satisfy r<Y or r∥Y.
 
 Delete X,Y as well and fix the same genuine residual word η. Let n count initial branch names before first remaining E. Restore X in every gap p=0,...,n, no later; Y can use every early gap q=0,...,n except q=0 if r<Y, and additionally some true late slots based on its actual successors. Counting first both labels early, include both same-gap named orders.
 
@@ -34,10 +34,21 @@ For each genuinely legal late Y slot, combine all X gaps p=0,...,n once. The p0 
 
 The expected F has now been proved nonnegative. All four reverse events would have probabilities <1/3 under the real original strict majority, forcing negative F. This closes the whole gate paper-only.
 
+
 ## Frozen source selector
 
-In 085 normalized keys (phase,roles,p,mode), choose phase0,roles=(0,1,2,3),mode0,len(p)=11, all roof labels indices 4..10 above b,u (bits1,2) and incomparable v (bit3 absent). Let roof roots r,s be the exactly two indices with no roof predecessors, in T order. Require all roof labels other than r,s to succeed r, and exactly one roof label to succeed s. Rechecked every alias on Original T and native masks. This gives **48 normalized keys, 52 raw aliases**; all have s at index5, even though the formula would accept later s. Key digest of numeric lex sorted frozen full keys, compact JSONL final LF: **7bbccd16e528c4c5a290298a1e4ca3f990911c8ca940de708cc9e6665f125c2f**. This is the (4,0,1) ancestor-split bucket and disjoint from isolated roof and least-roof candidates. The denominator-format compact JSONL, including all aliases, has SHA-256 `fb30b1fc950737b0cbc1820ce38a136d53dd3829440439b2e10a1e089edfdcff`. The source anti-join against the prior ledger is disjoint.
+Read the original 085 v-first catalog under the formal denominator. Restrict to phase 0, literal roles (0,1,2,3), mode 0, eleven marked labels, and literal-normalized first five predecessor masks (0,0,1,1,7). The unique later roof root s has mask 7. Every other roof label has low-five mask 23: it is genuinely above r and not above v. Keep the actual literal order r before s. The count of actual marked successors of s partitions the exact retained aliases as follows. On this frozen source s is always in position 5 (zero-based); the mathematics does not require it to be in that position.
+
+| Actual marked successors | Normalized keys | Original literals | Denominator-format sorted JSONL SHA-256 |
+|---:|---:|---:|---|
+| 0 | 14 | 16 | `faff27cece38b3d30d550a05a55c4028d081e264bcdfe112411b3df35dbf375c` |
+| 1 | 48 | 52 | `fb30b1fc950737b0cbc1820ce38a136d53dd3829440439b2e10a1e089edfdcff` |
+| 2 | 74 | 81 | `1a8b8d1a4203f21bafd7cc8354326897bb7c91acd18e07b248753bbfa68568d2` |
+| 3 | 131 | 171 | `1cbe035edc10fc384f87f0e6cdf86f2373ea30b50174826a06e447804009cbc4` |
+| 4 | 92 | 130 | `0ce8b150937eb6a28af125a4f8ecdc670401b07c9f7fbeaccaf1a1396e2d8666` |
+
+The first two rows were accepted previously. The last three rows add 297 keys and 382 aliases. Their exact normalized predicates are disjoint from older one-blocker, least-roof, two common minima, and four-mark-release credits. No re-credit for the earlier four- or five-exterior examples, the isolated roof, or the single marked successor. The fixed score proof does not classify the other saturated roof structures.
 
 ## Independent review
 
-The exact marked cutoff score, both legal W moves, and the full two-label insertion including n=0,1 were independently rederived. The stated actual root predecessor sets are necessary for the word counts; the frozen source entry supplies them. Without the marked successor, this calculation reduces to [the prior isolated-roof theorem](./D9_W4_ISOLATED_ROOF_ARBITRARY_EXTERIOR_PAPER_2026-12-12.md).
+The marked cutoff accounting, both legal W moves, and the full two-label insertion were rederived independently. With several marked successors, the first one in branch order is invariant under the described exterior moves and under X/Y restoration; its identity and its rank remain for all the relevant insertions. The n=0 and n=1 counts and the actual predecessor sets of the four roots were checked. The no-marked-successor case recovers [the original arbitrary-exterior isolated-roof application](./D9_W4_ISOLATED_ROOF_ARBITRARY_EXTERIOR_PAPER_2026-12-12.md).
