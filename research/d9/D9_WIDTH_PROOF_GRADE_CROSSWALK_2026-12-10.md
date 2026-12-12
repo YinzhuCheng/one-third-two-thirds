@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥20,882/52,234 verified paper (39.97779%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,169 / 37,951 / 0 in conservative credit, or 21.13% / 78.87% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,549 / 37,571 / 0 in conservative credit, or 21.92% / 78.08% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -861,7 +861,7 @@ Combined 312 hash `08be688a9947cd84800f1bf75522e85f5bd73b2998047608df92ab25a122d
 
 ### C01 deep pure pairs: symbolic replacement of all 352 previously structured keys
 
-The [named local signed envelope](./D9_W6_TRUE_C01_DEEP_PURE_PARTIAL_TENSOR_PAPER_2026-12-12.md) bounds actual C head and tail and the positive X/mixed fragments under the same factorial weight. It replaces the finite complete-type minima with proper-subset convex expansion and signed raw coefficients for explicit linear forms. Independent review reproduced the true three/four tape grades; all cuts retain at least (71Z_{mathrm{sep}}/600). The 132+132+88 original bank listed above is unchanged; no extra all-shallow credit. Sorted LF digest ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05. Added **352** pure-paper keys to checkpoint 9,817; live conservative W6 **10,169 paper / 37,951 structured finite / 0 original-only** of 48,120 (21.13% paper).
+The [named local signed envelope](./D9_W6_TRUE_C01_DEEP_PURE_PARTIAL_TENSOR_PAPER_2026-12-12.md) bounds actual C head and tail and the positive X/mixed fragments under the same factorial weight. It replaces the finite complete-type minima with proper-subset convex expansion and signed raw coefficients for explicit linear forms. Independent review reproduced the true three/four tape grades; all cuts retain at least (71Z_{mathrm{sep}}/600). The 132+132+88 original bank listed above is unchanged; no extra all-shallow credit. Sorted LF digest ea0201d3275a7f3c634ff787bba44ea86db2e822b40dd50c65b3bcf6fcd99b05. Added **352** pure-paper keys to checkpoint 9,817; checkpoint before true C04 integration **10,169 paper / 37,951 structured finite / 0 original-only** of 48,120 (21.13% paper).
 
 ### Native #353 literal r3: small sign table retired
 
@@ -870,3 +870,7 @@ The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_20
 ### Width-four formal ledger: stem2 first tail and literal #353 closeout
 
 [First-tail theorem](./D9_W4_STEM2_FIRST_TAIL_TWO_INCOMPARABLES_PAPER_2026-12-12.md) replaces the finite bank on 20,852 actual native reference keys in the fixed formal stem2 denominator. The independent join uses natural tail predecessor masks, no overlap with the v-first reference tree. [Literal #353 r2](./D9_W4_NATIVE_353_R2_SYMBOLIC_ROOT_BANK_PAPER_2026-12-12.md) removes both its coarse cutoff budget and the five retained cutoff rooms by symbolic actual root caps, with minimum verified margin 23, adding one v-first key. Baseline 29 becomes **20,882 / 52,234 formal proof keys (39.97779%)**; no claim of ambient poset percentage. Unlinked work remains ungraded, not original-only. Width 6 pure paper unchanged.
+
+### Width six: real 04 integration closes two original X10 banks
+
+[Fixed named tagged-coefficient proof](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2026-12-12.md) handles four mixed rooms with true 04, actual X10 and actual Y20 or Y30. Integrate L4 and C only once, before separating compulsory and optional true cutoff terms. The independently reconstructed signed inequalities give all true cuts a common margin at least 23Z/50. Source-verified net 160 + 220 = **380**, combined sorted-LF hash 14ae915c33ca5faff1a973bc424447a03015215964705a5da6e7b4e0885231bb; overlaps of 60 earlier Y20 paper keys excluded. **10,549 paper / 37,571 structured finite / 0 original-only**, 48,120 retained keys (21.92%). This does not promote other anchors or any projected all-shallow exclusions.
