@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 29 / 52,234 formal keys (0.05552%).** The audited v-first branch contributes 29 / 2,501 (1.15954%). The numerator is deliberately just a verified baseline from five original rows; it is not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 20,882 / 52,234 formal keys (39.97779%).** The verified stem2 bank contributes 20,852 / 43,495 and the audited v-first branch contributes 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -8,7 +8,7 @@ Fix the original Fathi v22 Boundary Balance Theorem 1.1 route for exact width 4,
 
 Widths 4 and 5 route by true minima, after removing a forced common prefix/suffix if necessary. Four genuine minima use the four-deadline bank. Three minima use the full second minimal layer. Two minima use the actual private-ideal branches and the singleton stem/fork branches. In each tree, use its source-wide unconditional bank under mode 0; use mode 1 only under true exhaustion of the specified pivot; mode 2 changes stage and is not a new score. A narrower exposed core can live in an ambient exact-width-4 poset, so keep exposed widths **at most 4**, not exactly 4. Singleton stem tails have width at most 3 because the actual singleton is incomparable to every tail point. For the three-minima bank, exposed-layer width at most 4 is a necessary filter; smaller positive-deadline-support filters and realizability are not extra denominator requirements.
 
-The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 0.05552%.
+The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 39.97779%.
 
 | Scoped bank | Source reference occurrences | Normalized keys |
 | --- | ---: | ---: |
@@ -43,3 +43,10 @@ All listed references are of phase zero in the v-first packet; row numbers below
 | Distinct conservative baseline | **38** | **29** |
 
 For #498 and #499 the up-to-date native proof links and scopes are in the [grade crosswalk](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md). Counting these 29 descendants neither closes the continuations of #227 nor claims that any 52,205 remaining keys lack a replacement: those keys have not yet been completely crossmatched. Do not file them all under original-only or structure-only. Next, map all older exact source matches and structural replacement results before updating that breakdown. A proof replacing multiple original certificates increments this ledger by the actual distinct keys it discharges, not by the number of new theorems.
+
+## Accepted updates after freeze
+
+- [One first-tail paper rank theorem](./D9_W4_STEM2_FIRST_TAIL_TWO_INCOMPARABLES_PAPER_2026-12-12.md) covers 20,852 distinct native stem2 keys, all singleton aliases. The tilted deletion law and genuine tail incomparable count control the original majority comparison, without a sign check. This branch is disjoint from the old v-first numerator. Join digest ffd85ca500ba17b2a5105f650f7985b8b7b2293aa3be2d288d09c8f669f5b64e.
+- [Literal #353 r2 symbolic bank](./D9_W4_NATIVE_353_R2_SYMBOLIC_ROOT_BANK_PAPER_2026-12-12.md) now independently replaces its entire old finite cutoff guard, adding one distinct v-first key. That original row is now 3/3 paper. The 29-entry table above was the original baseline, not a conflicting active total.
+
+Current exact verified accounting: 20,882 pure paper keys (20,852 stem2 + 30 v-first), 31,352 not yet completely classified by the proof ledger. The latter are not claimed to rely only on the original certificates. Denominator and its index hash did not change.
