@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,992/52,234 verified paper (89.96439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 20,137 / 27,983 / 0 in conservative credit, or 41.85% / 58.15% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 20,605 / 27,515 / 0 in conservative credit, or 42.82% / 57.18% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1033,3 +1033,11 @@ Both papers preserve the actual fixed path, original cutoff and full named measu
 - [Two shallow mixed labels with both true shallow pure anchors, and at least one further pure window full-depth](D9_W6_TWO_SHALLOW_MIXED_DOUBLE_ANCHOR_EXTREME_PAPER_2026-12-12.md): the actual endpoint pairs are estimated jointly. Six classes require retaining the actual three middle edges and are handled by two signed chord expressions. Uniform H/Z≤9.246, reserve at least 0.262Z. Source join gives +84, sorted decimal LF SHA-256 `2608bf18c74fc0d840be11bb79b3858c1bb9776e0890d6afeabbf7a224eb312c`. With the already proved 108 keys whose two extra pure depths are at most three, all 192 double-anchor keys in this scope are paper; 6 were paper before both upgrades.
 
 Audits are on the actual shared counting law, true endpoints and finite local polynomial coefficients, not the original configured sign table. Both new sets are disjoint from the frozen 3,659-paper union and all prior credited key lists. Current **20,137 paper, 27,983 structured finite, 0 original-only** out of 48,120 (41.85% paper).
+
+### Shallow mixed labels with distinct pure windows or one shallow pure anchor: +468
+
+[Three shallow mixed windows with the true 10/20 pair](D9_W6_THREE_SHALLOW_MIXED_X10_Y20_DISTINCT_PAPER_2026-12-12.md) cover opposite pure depths 1–4 with either an actual 11 or two actual mixed types. The exact signed comparison of 10 and 20 is in the potential, not omitted. Independent review reproduced all 48 row and 16 actual endpoint inequalities; reserve at least 1.660Z. Of 224 retained source keys, 50 are in earlier C01/C02 lists and are excluded; 174 net. Sorted decimal LF digest `e8b114234d2d40306e6784845795495ef6ffb4f332a22b41d37953141200e8e5`.
+
+[One actual 10, two opposite pure twins, and two shallow mixed names](D9_W6_TWO_SHALLOW_MIXED_RIGHT_TWINS_02_03_PAPER_2026-12-12.md) covers twin 02 and 03 with the other same-wing pure depth 1–4, including all actual cutoffs without assuming a true 11. The 02 and 03 reserves are 0.172Z and 0.883Z, respectively. The two actual end edges in the six 03 exceptions are combined with the actual weighted comparisons of the middle segment. Of 336 original keys, 42 are in the frozen original paper union, so 294 net. Sorted decimal LF digest `e672089b2915c300386cec6747ebf15d01688029bb55d0bb92d5e134a7ca1d96`. This scope has no 01 on the opposing wing and does not duplicate the 192 double-shallow-anchor keys.
+
+Current **20,605 paper, 27,515 structured finite, 0 original-only** out of 48,120 (42.82% paper). Only the above two audited scopes receive credit.
