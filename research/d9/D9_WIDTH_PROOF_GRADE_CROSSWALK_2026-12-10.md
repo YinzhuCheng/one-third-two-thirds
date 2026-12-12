@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥30,125/52,234 verified paper (57.67316%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 12,063 / 36,057 / 0 in conservative credit, or 25.07% / 74.93% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 12,303 / 35,817 / 0 in conservative credit, or 25.57% / 74.43% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -910,3 +910,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Isolated element below every private successor of the first tail element
 
 [The two-comparison insertion bounds](./D9_W4_STEM2_ISOLATED_BELOW_PRIVATE_SUCCESSORS_PAPER_2026-12-12.md) resolve 934 more actual proof keys of the chain-plus-isolated tail shape. The isolated element is below every actual private successor of the first tail element. Both possible fixed reference directions are covered, with original joint insertion weights and full exterior degree capacity. Disjoint-source digest 118127c9d3f2e01826003e568a9207f825dd8727121857506a8a545eed454be0. Current conservative **30,125 / 52,234 formal paper keys (57.67316%)**, including 29,994 stem2 keys. Of the 6,415 previously remaining keys of this exact three-element shape, 5,481 lack the new hypothesis. No assumption about actual outer comparabilities was used to define this source gain.
+
+### C02/X20/Y40: all exterior orders
+
+[The same-law clipped comparison estimate](./D9_W6_C02_X20_Y40_CLIPPED_COMPARISON_PAPER_2026-12-12.md) integrates the actual L4 and C02 coordinates together and retains the negative tail term at U3. The four fixed comparison bounds were independently reproduced and yield reserve at least 1.27Z. The screened 240 keys, 120 per physical orientation, are disjoint from previously credited banks. Sorted decimal LF digest `49d1f3120e8f1a1c3d6a4cf5b5f54b3d8f4a1d6e74ef5574bab1581467922c96`. The prior 2,134-key common finite guard is thereby fully replaced on its screened domain. Current **12,303 / 48,120 paper (25.57%)**, 35,817 structured finite, zero original-only.
