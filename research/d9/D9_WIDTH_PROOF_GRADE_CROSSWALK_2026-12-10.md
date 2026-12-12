@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥30,125/52,234 verified paper (57.67316%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥43,626/52,234 verified paper (83.52031%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 12,303 / 35,817 / 0 in conservative credit, or 25.57% / 74.43% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -914,3 +914,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### C02/X20/Y40: all exterior orders
 
 [The same-law clipped comparison estimate](./D9_W6_C02_X20_Y40_CLIPPED_COMPARISON_PAPER_2026-12-12.md) integrates the actual L4 and C02 coordinates together and retains the negative tail term at U3. The four fixed comparison bounds were independently reproduced and yield reserve at least 1.27Z. The screened 240 keys, 120 per physical orientation, are disjoint from previously credited banks. Sorted decimal LF digest `49d1f3120e8f1a1c3d6a4cf5b5f54b3d8f4a1d6e74ef5574bab1581467922c96`. The prior 2,134-key common finite guard is thereby fully replaced on its screened domain. Current **12,303 / 48,120 paper (25.57%)**, 35,817 structured finite, zero original-only.
+
+### Two-element private stem: the residual bank is now paper
+
+[The independent first-step proof](./D9_W4_PRIVATE_STEM_THREE_MINIMA_PAPER_2026-12-12.md) uses Fishburn's deletion inequality and counts three equal-mass prefixes plus the remaining stopped words separately. The remaining 13,501 uncredited stem keys all have exactly three actual minimal tail elements; the old five bank digests reproduce and give a disjoint complement. Thus stem2 is entirely paper at 43,495/43,495. With 101 three-minima and 30 v-first keys already accepted, the frozen width-four ledger is **43,626/52,234 pure paper (83.52031%)**. The other 8,608 keys are not fully classified by grade. These are formal proof obligations, not a count or fraction of actual posets.
