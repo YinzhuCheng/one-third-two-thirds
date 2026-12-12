@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 24,672 / 23,448 / 0 in conservative credit, or 51.27% / 48.73% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 24,768 / 23,352 / 0 in conservative credit, or 51.47% / 48.53% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1086,6 +1086,13 @@ Current **23,936 paper; 24,184 structured finite; zero original-only** out of 48
 
 [Actual 20/30/40 on one wing with one opposing pure window](D9_W6_TWO_SHALLOW_MIXED_SAME_WING_203040_PAPER_2026-12-12.md) keeps the newly available exterior charts and the signed pure-window triangle under the same six-window weight, including cases with no 11. The jointly expensive endpoint configurations are handled with their actual middle labels and original endpoint weights. Uniform paper reserve 0.316Z. Exact 332-key join, disjoint from old scope; sorted decimal LF digest `fba8e4f1959678e563f5b2d6384752ccef7e1bef98a623f0b51f29ecf36ac591`.
 
-Current **24,672 paper, 23,448 structured finite, zero original-only** of 48,120 fixed normalized keys (51.27% paper). Both groups passed independent reconstruction of the actual cutoff law and local inequalities; no extra original keys were inferred from the countercontrols.
+At the all-shallow checkpoint, **24,672 paper, 23,448 structured finite, zero original-only** of 48,120 fixed normalized keys (51.27% paper). Both groups passed independent reconstruction of the actual cutoff law and local inequalities; no extra original keys were inferred from the countercontrols.
 
 **Complete balanced-pure split in the all-shallow, two-mixed, no-00 family.** Partition by whether both wings have a real shallow pure window, exactly one does with an opposing twin or unequal pair, or neither does with two twin wings, one twin wing, or both wings unequal. Their actual source counts are 192, 336, 480, 207, 578 and 404. They are mutually exclusive and sum to the full **2,197** retained keys with two pure windows on each wing and two shallow mixed windows, all paper. Full-depth twins of identical type are excluded by the true D9 capacity. This is a completed family count, not additional credit beyond the posted increments.
+
+
+### Double real shallow anchors and two full mixed labels: +96 paper keys
+
+[The common continuous Gamma proof](D9_W6_DOUBLE_SHALLOW_TWO_FULL_MIXED_PAPER_2026-12-12.md) treats the two actual comparisons under the original six-window measure when clipping either extra pure window. The directed inverse area retains the rectangle created by clipping in addition to the shared square. With weights 5,6,6,6,5 and the actual unchanged path, \(H/Z\le9.03\) and \(28Z-3H\ge0.91Z\). Independent derivation verified the polynomial bounds on the continuous rank and retained-shape domain and the two true endpoint bounds. No type-by-type sign verification is required.
+
+Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`): two real pure labels on each wing with 10 and 01 present, exactly two distinct full mixed labels, actual cuts 3444 or 4444. There are 48 keys per cut (27/18/3 with zero/one/two further pure extremes). Sorted decimal LF SHA-256 `dc3c63b9b298a40d9026884381f8499203977e26825d5d7433e49bd39ffc9de7`. No intersection with the initial 3659-key floor; later exact source keys and literal scopes excluded, including all-shallow two-mixed scopes (zero full mixed), three- and four-mixed scopes (wrong number of mixed), and five-member staircase scopes (wrong pure labels). The six double-extreme keys are part of these 96, not an additional increment. New totals: **24,768 paper, 23,352 structured finite, zero original-only** of 48,120 (51.47% paper). The one-full mixed scope is not credited here.
