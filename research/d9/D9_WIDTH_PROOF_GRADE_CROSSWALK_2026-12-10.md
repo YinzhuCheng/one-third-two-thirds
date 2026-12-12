@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,989/52,234 verified paper (89.95865%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,992/52,234 verified paper (89.96439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 17,907 / 30,213 / 0 in conservative credit, or 37.21% / 62.79% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 18,382 / 29,738 / 0 in conservative credit, or 38.20% / 61.80% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1002,3 +1002,13 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Screened four-mixed, full-depth scope: all pure-depth pairs are paper
 
 [The shared 31 incoming comparison](./D9_W6_C02_X10_FOUR_MIXED_SHARED_31_PAPER_2026-12-12.md) gives H/Z≤8.960 for true pure depths one and two, upgrading 150 keys (sorted decimal LF digest `7f7b6df272261fb069877f5a524088d65fbdbe14dba88c47d425b84eaf3bacda`). [The U2 multi-overlap comparison](./D9_W6_C01_X10_FOUR_MIXED_MULTI_SPILL_PAPER_2026-12-12.md) gives H/Z≤9.250 at both true pure depths one, upgrading 50 keys (`298de5eea7ee08499113eadc97fe032249b789d7804f9946ecfb9ec2d9c9eeb1`). Both retain each actual signed overlap and independent endpoint checks. This completes the **3,008 screened original four-mixed keys with one actual pure window per wing and at least one actual depth-four mixed window**. It does not cover the all-shallow tuples that were excluded from this scope. Current **17,907/48,120 pure paper (37.21%)**, 30,213 structured finite, 0 original-only.
+
+### Four shallow mixed windows: five pure-depth pairs, +475 stable paper keys
+
+The [two-shallow-pure proof](D9_W6_TWO_SHALLOW_PURE_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md) covers unordered pure depths (1,1),(1,2),(2,2), with (H/Z\le8.990). The [C04 proof](D9_W6_C04_X20_X30_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md) covers (2,4),(3,4), with (H/Z\le8.889,9.058), respectively. Both preserve each actual cut and the original fixed path under the same counting measure; the actual endpoint estimator is common. Two independent recomputations of the relevant fixed-role coefficient bounds passed. The join is to the original 48,120-key roster: exactly one nonzero pure window on each wing, four actual mixed windows in {11,12,21}, at least one not 11. It is disjoint from the 3,008 full-depth four-mixed keys and the archived 3,659-key union; none of these IDs appear in any previously credited list. Physical reflection does not duplicate keys. The per-pair increments are 16+48+41 and 150+220. Sorted decimal LF hashes: `60e75c96b8a67e0ee222f9f62e3861693e18c7958f632a1e19d9102fe586beb4`, `466726e4c3be14759a1e5c30533503b09904240532503930f7fe51ace08b9277`.
+
+Width 6: **18,382 paper, 29,738 structured finite, zero original-only**, 38.20% paper.
+
+### Width-four three-successor chain prefix: +3 named obligations
+
+[One proof for three literal references](D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_PAPER_2026-12-12.md) replaces the tests for `abcuvdw`, `abcudvw`, `abcduvw`. The independent source join matches metadata entries 8–10 of the original `three_successors_3` bank. The actual private-chain entrance and the original fixed majority reference are still inherited. Width 4 now has **46,992/52,234** verified paper obligations; 5,242 remain not fully graded.
