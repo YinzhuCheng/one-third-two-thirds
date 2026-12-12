@@ -1,0 +1,45 @@
+# Width 4: frozen 085 finite proof-obligation ledger, v1
+
+**Current conservative paper credit: at least 29 / 52,234 formal keys (0.05552%).** The audited v-first branch contributes 29 / 2,501 (1.15954%). The numerator is deliberately just a verified baseline from five original rows; it is not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+
+## Coverage contract
+
+Fix the original Fathi v22 Boundary Balance Theorem 1.1 route for exact width 4, and select only the 085 **v-first** continuation for the singleton/two-leaf case. The b-first tree proves the same entrance by a different route and is not part of this denominator. Do not append the optional two-minima/two-layer shortcut, independent arithmetic implementations, or the 5.1/6.1 locality replacements and later mixture results. The pinned independent global structure audit describes the exhaustive 1.1 entrance split; the independent remainder audit lists the actual finite banks. Analytic routing conditions remain prerequisites, not additional finite tests.
+
+Widths 4 and 5 route by true minima, after removing a forced common prefix/suffix if necessary. Four genuine minima use the four-deadline bank. Three minima use the full second minimal layer. Two minima use the actual private-ideal branches and the singleton stem/fork branches. In each tree, use its source-wide unconditional bank under mode 0; use mode 1 only under true exhaustion of the specified pivot; mode 2 changes stage and is not a new score. A narrower exposed core can live in an ambient exact-width-4 poset, so keep exposed widths **at most 4**, not exactly 4. Singleton stem tails have width at most 3 because the actual singleton is incomparable to every tail point. For the three-minima bank, exposed-layer width at most 4 is a necessary filter; smaller positive-deadline-support filters and realizability are not extra denominator requirements.
+
+The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 0.05552%.
+
+| Scoped bank | Source reference occurrences | Normalized keys |
+| --- | ---: | ---: |
+| Three minima, two-layer ideal | 11,744 | 4,672 |
+| Singleton with two-label stem, allowable tails | 43,495 | 43,495 |
+| Singleton/two-leaf, v-first (terminal scores) | 3,175 | 2,501 |
+| Singleton/three-leaf, terminal scores | 162 | 153 |
+| Minority private two-chain, retained terminal scores | 1,618 | 1,369 |
+| Source small-lemma named comparisons | 42 | 42 |
+| Initial private-two-chain and four-minima banks | 2 | 2 |
+| Total | **60,238** | **52,234** |
+
+The v-first component includes both exposed width 3 and 4. Its 3,175 rows are 2,755 mode-0 plus 420 mode-1. Exactly width-4 exposed cores contribute 1,891 of those before normalization; the eight mode-2 records in the selected domain are already omitted. The 1,891 count is not a second denominator.
+
+## Key rules and verification
+
+Number the exposed ideal in the candidate majority word's order and rewrite each strict predecessor bitmask in that numbering. The word permutes the names, not the actual comparison. Keep the source family, original phase and every fixed starting role's new location, and separate modes 0 and 1. Never merge across distinct starting gates. For the stem, the pinned reference index already stores predecessor masks in the tail reference order and the singleton is fixed in its true original location. Small banks keep their original named domain and directed fixed comparison. Store all original literals and weight vectors behind the keys; alternative witnesses do not create additional entries. Until a genuine transport of the whole score and exterior incidences is proved, credit only keys whose entire recorded alias set is accounted for.
+
+Run [reproduction script](D9_W4_085_FORMAL_OBLIGATION_INDEX.py) on the pinned research-session-20261106-0758-fathi-v22-delta9-audit.zip. It reads the data only, does not execute original verification programs, and emits a deterministically sorted JSONL of the exact key and all raw aliases. The 52,234-line result SHA-256 is 277fbf6032807f788542e57c95555199a7b04ea7348173e58ea297f598c30d64. The pinned v-first packet SHA-256 is 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. The other input hashes are printed before indexing.
+
+### Certified minimum at v1 entry
+
+All listed references are of phase zero in the v-first packet; row numbers below are **zero-based packet records**, not historical aliases. The release grader checks mode, literal score, actual exterior requirements and full alias accounting; no credit comes from similar proof names.
+
+| Native row | Raw paper references | Normalized paper keys |
+| --- | ---: | ---: |
+| #227, [all twelve source scores](D9_W4_NATIVE_227_R1_R2_ROOF_BANK_PAPER_2026-12-10.md) | 12 | 6 |
+| #352, [all three source scores](D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references) | 3 | 2 |
+| #353, literal r1/r3; [r3 rank debt](D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_2026-12-12.md), r2 not yet pure | 2 | 2 |
+| #498, 11/11 | 11 | 9 |
+| #499, 10/10 | 10 | 10 |
+| Distinct conservative baseline | **38** | **29** |
+
+For #498 and #499 the up-to-date native proof links and scopes are in the [grade crosswalk](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md). Counting these 29 descendants neither closes the continuations of #227 nor claims that any 52,205 remaining keys lack a replacement: those keys have not yet been completely crossmatched. Do not file them all under original-only or structure-only. Next, map all older exact source matches and structural replacement results before updating that breakdown. A proof replacing multiple original certificates increments this ledger by the actual distinct keys it discharges, not by the number of new theorems.
