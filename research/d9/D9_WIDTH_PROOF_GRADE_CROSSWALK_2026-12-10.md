@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,059 / 17,061 / 0 in conservative credit, or 64.54% / 35.46% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,239 / 16,881 / 0 in conservative credit, or 64.92% / 35.08% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1205,3 +1205,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 04 (+258)
 
 [Common signed cut and chamber proof](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_04_PAPER_2026-12-12.md), independently audited. True cut j=4 is included; each left 20 keeps a distinct role and endpoint seat. Common estimate H≤9.10Z, reserve at least 0.70Z, with actual endpoint/middle joint payment in the only expensive roles. 258 new exact models, 86 per extra pure depth. Sorted-ID LF digest `641108652687dc16ee01ef1fbf9b2a1f1f42260142631ec43ef4197b296dba7c`. Current 31,059 paper / 17,061 structured finite / 0 original-only of 48,120 (64.54%).
+
+
+### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 03 (+180)
+
+[Independently checked shorter-right common price](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_03_PAPER_2026-12-12.md). The true 03 ends at U4 and does not borrow the 04 private tail or its j=4 chart. Joint common H≤8.45Z leaves 2.65Z; no true-end exception is needed. Exactly 180 new keys and sorted decimal ID LF digest `bac6fc5f8c34e5dac64fbcf73fcc6ac6e4f5933ef282e51a236e9438b47ec576`. Current 31,239 paper / 16,881 structured finite / 0 original-only (64.92%).
