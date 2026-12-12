@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 30,125 / 52,234 formal keys (57.67316%).** The verified stem2 bank contributes 29,994 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 43,626 / 52,234 formal keys (83.52031%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -66,3 +66,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Isolated element below every private successor of the first tail element
 
 [The two-comparison insertion bounds](./D9_W4_STEM2_ISOLATED_BELOW_PRIVATE_SUCCESSORS_PAPER_2026-12-12.md) resolve 934 more actual proof keys of the chain-plus-isolated tail shape. The isolated element is below every actual private successor of the first tail element. Both possible fixed reference directions are covered, with original joint insertion weights and full exterior degree capacity. Disjoint-source digest 118127c9d3f2e01826003e568a9207f825dd8727121857506a8a545eed454be0. Current conservative **30,125 / 52,234 formal paper keys (57.67316%)**, including 29,994 stem2 keys. Of the 6,415 previously remaining keys of this exact three-element shape, 5,481 lack the new hypothesis. No assumption about actual outer comparabilities was used to define this source gain.
+
+### Two-element private stem: the residual bank is now paper
+
+[The independent first-step proof](./D9_W4_PRIVATE_STEM_THREE_MINIMA_PAPER_2026-12-12.md) uses Fishburn's deletion inequality and counts three equal-mass prefixes plus the remaining stopped words separately. The remaining 13,501 uncredited stem keys all have exactly three actual minimal tail elements; the old five bank digests reproduce and give a disjoint complement. Thus stem2 is entirely paper at 43,495/43,495. With 101 three-minima and 30 v-first keys already accepted, the frozen width-four ledger is **43,626/52,234 pure paper (83.52031%)**. The other 8,608 keys are not fully classified by grade. These are formal proof obligations, not a count or fraction of actual posets.
