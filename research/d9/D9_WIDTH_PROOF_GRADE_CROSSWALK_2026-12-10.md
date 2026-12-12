@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,006/52,234 verified paper (89.99119%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,054/52,234 verified paper (90.08309%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 21,463 / 26,657 / 0 in conservative credit, or 44.60% / 55.40% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 23,046 / 25,074 / 0 in conservative credit, or 47.89% / 52.11% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1053,3 +1053,15 @@ Current **20,605 paper, 27,515 structured finite, 0 original-only** out of 48,12
 [Two shallow mixed names, true left 10 and opposite unequal pure windows](D9_W6_TWO_SHALLOW_MIXED_RIGHT_DISTINCT_PAPER_2026-12-12.md) covers the three pure pairs 02/03, 02/04 and 03/04. The jointly expensive actual endpoints use nine exact middle-segment types, preserving the signs of the two possible orders of the actual middle names. The independent lower reserves are 0.541Z, 0.604Z, 0.0334Z, respectively. 480 keys are new (sorted LF digest `13b15738566d3987917109838f53159af39e7f552f9295f625b3f2ef7f1cf0ac`); real-01 and equal-opposite-pure scopes are disjoint.
 
 The accepted width-six total is **21,463 paper, 26,657 structured finite, zero original-only** of 48,120 (44.60% paper). Each theorem preserves one fixed comparison path and all true cutoff weights.
+
+### A genuine marked cutoff in the isolated-roof induction: +48 width-four obligations
+
+[The same real insertion, now with a marked successor](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md), extends the arbitrary-exterior result to the next non-isolated roof family. It retains the original comparison score and adjusts the first real successor cutoff. The exact 48/52 join is in the [formal ledger](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md). This brings the conservative frozen formal rate to 47,054/52,234 (90.08%), not an ambient-width prevalence.
+
+### Deep pure pairs with shallow mixed windows: +1,583 width-six keys
+
+[Three deeper unequal pure pairs with three shallow mixed names](D9_W6_THREE_SHALLOW_MIXED_THREE_DEEPER_PAIRS_PAPER_2026-12-12.md) covers the actual 20/30,20/40,30/40 in one wing and a pure window of depth 1–4 in the opposite wing, including both with and without an actual 11. The smallest uniform reserve is 0.1663Z. The audited original-source join gives **1,408** new keys, with LF digest `d1e1ea713a2bf248350d167bc4925e0977140c4284e34802cb3053053e38c36b`. This completes all **3,304** original no-00 keys having three shallow mixed windows and three pure windows split 1+2 across the two sides. This 3,304 is a complete family size, not an extra grade change.
+
+[Two shallow mixed names and two pure twins on each wing without a shallow pure anchor](D9_W6_TWO_SHALLOW_MIXED_OPPOSITE_TWINS_NO_ANCHOR_PAPER_2026-12-12.md) covers depth pairs 2/2, 2/3 and 3/3 and physical dual. The true cutoff laws include new crossing charts, using the common weight throughout both class potentials. The minimum reserve is 0.460Z. There are 207 raw original matches, 32 in the original paper union, hence **175** new keys; sorted LF digest `54f667837b75eaa1ccbfd720e5480f6f1a3f6508d1bab42091418cfce7ffbfef`.
+
+The accepted width-six ledger is **23,046 paper; 25,074 structured finite; zero original-only** of 48,120, or 47.89% paper.
