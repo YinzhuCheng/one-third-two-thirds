@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 33,581 / 14,539 / 0 in conservative credit, or 69.79% / 30.21% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 33,743 / 14,377 / 0 in conservative credit, or 70.12% / 29.88% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1248,3 +1248,7 @@ The [single genuine endpoint-price proof](D9_W6_TWIN_20_THIRD_PURE_RIGHT04_ONE_F
 ### Width 6: true twin 20, a third left pure window, and one opposite 02 or 03, one full mixed (+774)
 
 The [new shared-price proof](D9_W6_TWIN_20_THIRD_PURE_RIGHT02_OR_03_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains the individual actual cutoff of each pure right window without shortening the real full mixed 13. Reusing the 04 endpoint price fails on an actual separated 02 case; the new common upper bound 8.54 yields reserve at least 2.38Z and is independently audited. The 774 net keys are 306 for true 02 and 468 for true 03, independent of the just-credited true 04. The sorted decimal LF digest is `b066c8248dd3cbcc8e9c60fdb021c4786a837c0d568f30bcc8346cab663f940c`. Current: 33,581 paper / 14,539 structured finite / 0 original-only of 48,120 (69.79%).
+
+### Width 6: true twin 20, a third left pure window, and one opposite 01, one full mixed (+162)
+
+The [actual right-01 proof](D9_W6_TWIN_20_THIRD_PURE_RIGHT01_ONE_FULL_MIXED_PAPER_2026-12-12.md) uses only the three real exterior orders, without trimming the mixed windows at U2. The independently audited endpoint budget gives H≤6.15Z and strict reserve≥9.55Z. The 162 disjoint source keys (54 per third pure depth) give sorted-LF digest `7134dbeec2a1b8dca70f034a93b78fa218947223e83446ebd1dceed05588d566`. Together with all actual right depths 02–04 this covers the full 1,578-key no-00 one-full 3+1 subfamily with true left 20/20/Y for Y=20,30,40, union digest `ed8ecaee206eb98120294d180067cbd05bb95ed5ae0b9374fb055cfa49bd79e2` (do not credit the subtotal again). Current: 33,743 paper / 14,377 structured finite / 0 original-only of 48,120 (70.12%).
