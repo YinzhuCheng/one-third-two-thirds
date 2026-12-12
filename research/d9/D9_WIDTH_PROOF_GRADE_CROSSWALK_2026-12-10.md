@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,519 / 17,601 / 0 in conservative credit, or 63.42% / 36.58% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,537 / 17,583 / 0 in conservative credit, or 63.46% / 36.54% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1165,3 +1165,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Both pure pairs (34,34), one full mixed (+42)
 
 [Joint end-chord proof](D9_W6_BOTH_34_ONE_FULL_MIXED_PAPER_2026-12-12.md), independently audited. Capacity leaves the full mixed window 22, with the second mixed window 11, 12 or 21. Both actual end chords are evaluated under one density; retain the actual clipped 22 and the true middle for exceptional neighbor pairs. Strict reserve at least 0.40Z. The 42 new native model IDs (10/16/16) are 78873–78882, 80014–80029, 82140–82155, with sorted-LF digest `4f75e62125208467a96bbde88adbe30213f4a54a90c34893f93250676a471801`. This closes the exact no-00, two pure windows per wing, one full mixed and one non-full mixed branch. Current: 30,519 paper / 17,601 structured finite / 0 original-only of 48,120 (63.42% paper).
+
+
+### Dual-full mixed with opposite 20/02 pure twins (+18)
+
+[The common double-full moment proof](D9_W6_DUAL_FULL_MIXED_TWINS_20_02_PAPER_2026-12-12.md) handles all three genuinely allowed pairs among 31,22,13 under every true cut and fixed path. Independent review confirmed H/Z≤6.25 and reserve at least 9.25Z. The 22/22 expression is an algebraic basis term, not a legal model. Native keys 39862–39867, 39874–39879, 40334–40339, 18 net after exact source review; sorted-LF digest `57931dd4c966b6d346b6732d7f0aa4ba09330250d8fb8e8ef88c018c1b263210`. Current: 30,537 paper / 17,583 structured / 0 original-only (63.46%).
