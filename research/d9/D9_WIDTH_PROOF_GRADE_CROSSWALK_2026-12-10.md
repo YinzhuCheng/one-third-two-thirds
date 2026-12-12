@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 34,463 / 13,657 / 0 in conservative credit, or 71.62% / 28.38% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 35,499 / 12,621 / 0 in conservative credit, or 73.77% / 26.23% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1256,3 +1256,7 @@ The [actual right-01 proof](D9_W6_TWIN_20_THIRD_PURE_RIGHT01_ONE_FULL_MIXED_PAPE
 ### Width 6: actual left 10/20 plus a third pure depth 2–4, one full and one shallow mixed (+720)
 
 The [true shallow-anchor proof](D9_W6_TRUE_10_20_THIRD_PURE_ONE_FULL_MIXED_PAPER_2026-12-12.md) keeps the smaller real outer domain forced by 10 and retains the signed cofactor between neighboring deeper left windows (zero for true twin 20, positive for 20/30 or 20/40). One fixed-path endpoint budget works on each true right depth, even though the previous same-window endpoint price fails an actual full right 04. Independently audited H≤8.91Z and reserve≥1.27Z. Of 756 exact source keys, 36 in the real 01,10,20,30 class already had the two-shell paper proof (252 / 216 / 252 new by true third pure depth). Gross digest `9c7db549de3bd708bc47b2e1063466017b7442f9975a65f1de1e01d610cdd4e0`; net sorted-LF digest `4c7263e869b14826f7577d9ec951a898928a4247be52b8c6f455a56db4eaa232`. Current: 34,463 paper / 13,657 structured finite / 0 original-only of 48,120 (71.62%).
+
+### Width 6: true short 10/20 with deeper 30 and 30/40, right depth 1–4, one full mixed (+1,036)
+
+The [joint endpoint proof](D9_W6_DEEP_LEFT_10_OR_20_30_30_OR_40_ONE_FULL_MIXED_PAPER_2026-12-12.md) keeps the extra exterior crossings produced by a true 20 rather than a 10, and retains the actual two middle orders for the one tight endpoint pair. Exact capacity excludes full 31. Independently verified H/Z bounds 9.16, 8.17 and 9.20 give uniform reserve at least 0.40Z. The original bank join has 168,168,350,350 keys by left triple, with sorted-LF digest `c2f988ee22f2a882c697f0996e09617036c0821e515fb163b0c24c2610d4b28f`. No earlier credited keys were found in these shapes. Together with the twin-10, twin-20, and true 10/20/Y cohorts, these are all 4,378 no-00 keys with exactly three pure windows on one wing, one opposite pure window, and exactly one full plus one shallow mixed window. The complete family is a subtotal, not an additional increment. Current: 35,499 paper / 12,621 structured finite / 0 original-only of 48,120 (73.77%).
