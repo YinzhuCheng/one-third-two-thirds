@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,989/52,234 verified paper (89.95865%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 17,707 / 30,413 / 0 in conservative credit, or 36.80% / 63.20% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 17,907 / 30,213 / 0 in conservative credit, or 37.21% / 62.79% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -998,3 +998,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Short-pure-window truncations: 03/10 and 02/20
 
 [The U4 short-window estimate](./D9_W6_C03_X10_FOUR_MIXED_ONE_ROW_PAPER_2026-12-12.md) gives H/Z≤8.441 and upgrades 200 original keys (sorted decimal LF hash `065dfd460e83d861d219475282d4b7c00548bbc7b4e3c8051bda26ae22bcb374`). [The U3 estimate at pure depths two](./D9_W6_C02_X20_FOUR_MIXED_TRUE_SPILL_PAPER_2026-12-12.md) keeps the signed tail of the actual 13 window, gives H/Z≤8.821 and upgrades 128 original keys (`580a67b7b9b50daa2684cbc72e0945ebcc4e8a6e979b49e3a3e59e2bddd51d0e`). Both require four genuine mixed labels and at least one genuine depth-four label, and are disjoint after the physical dual is accounted for. Endpoint and signed coefficient inequalities were independently reproduced. Current **17,707/48,120 pure paper (36.80%)**, 30,413 structured, 0 original-only.
+
+### Screened four-mixed, full-depth scope: all pure-depth pairs are paper
+
+[The shared 31 incoming comparison](./D9_W6_C02_X10_FOUR_MIXED_SHARED_31_PAPER_2026-12-12.md) gives H/Z≤8.960 for true pure depths one and two, upgrading 150 keys (sorted decimal LF digest `7f7b6df272261fb069877f5a524088d65fbdbe14dba88c47d425b84eaf3bacda`). [The U2 multi-overlap comparison](./D9_W6_C01_X10_FOUR_MIXED_MULTI_SPILL_PAPER_2026-12-12.md) gives H/Z≤9.250 at both true pure depths one, upgrading 50 keys (`298de5eea7ee08499113eadc97fe032249b789d7804f9946ecfb9ec2d9c9eeb1`). Both retain each actual signed overlap and independent endpoint checks. This completes the **3,008 screened original four-mixed keys with one actual pure window per wing and at least one actual depth-four mixed window**. It does not cover the all-shallow tuples that were excluded from this scope. Current **17,907/48,120 pure paper (37.21%)**, 30,213 structured finite, 0 original-only.
