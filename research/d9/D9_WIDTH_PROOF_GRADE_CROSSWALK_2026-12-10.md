@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,239 / 16,881 / 0 in conservative credit, or 64.92% / 35.08% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,401 / 16,719 / 0 in conservative credit, or 65.26% / 34.74% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1210,3 +1210,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 03 (+180)
 
 [Independently checked shorter-right common price](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_03_PAPER_2026-12-12.md). The true 03 ends at U4 and does not borrow the 04 private tail or its j=4 chart. Joint common H≤8.45Z leaves 2.65Z; no true-end exception is needed. Exactly 180 new keys and sorted decimal ID LF digest `bac6fc5f8c34e5dac64fbcf73fcc6ac6e4f5933ef282e51a236e9438b47ec576`. Current 31,239 paper / 16,881 structured finite / 0 original-only (64.92%).
+
+
+### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 01/02 (+162)
+
+[Shared short-right estimate](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md), independently audited. The 01 and 02 cutoffs differ and must not clip genuine full 13. Fixed-path H≤7.55Z, reserve≥5.35Z, with real signed comparison changes on a shared chart. Exactly 162 normalized keys (54/108) and sorted decimal ID LF digest `e8ee2a31bed2a2acca5dc84531d691a4650cf652715f9071995f62410325985f`. Together with the independently accepted 03 and 04 cases, the scope is 600 keys; the subtotal is not added again. Current 31,401 paper / 16,719 structured finite / 0 original-only (65.26%).
