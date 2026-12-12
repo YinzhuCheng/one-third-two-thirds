@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 47,006 / 52,234 formal keys (89.99119%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 220 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 47,054 / 52,234 formal keys (90.08309%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 268 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -108,3 +108,7 @@ The [shared chain-prefix counting proof](D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_P
 [The independent paper replacement](D9_W4_ISOLATED_ROOF_ARBITRARY_EXTERIOR_PAPER_2026-12-12.md) applies at phase 0, mode 0, to a true saturated lower ideal with the stated original literal roles. A minimal exterior not above the fixed private child has eight specified marked incomparables and at most one additional exterior incomparable. A true exceptional successor is restored jointly with that minimal exterior, with no bound on the number of actual exterior labels. The earlier four- and five-exterior subcases are now instances of this proof.
 
 The complete source filter gives 14 normalized keys and 16 aliases, all in the frozen catalog. Source SHA-256 `faff27cece38b3d30d550a05a55c4028d081e264bcdfe112411b3df35dbf375c` on compact, sorted, LF-terminated JSONL. The entries do not intersect the original 30 keys, the mode-1 single-blocker entries, least/common roof entries, or the four-mark release entries. Current v-first paper subtotal 220/2,501. Overall 47,006 paper, with 5,228 not fully graded. The denominator is unchanged; this is not whole-width-four closure.
+
+### The isolated-roof insertion with one genuine marked successor: +48
+
+[The same four fixed comparisons, with a genuine marked cutoff](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md), work for arbitrary exterior sizes. The original a,b,u,v predecessors are unchanged. The one actual successor of s among the six branch names shortens the same insertion proof; it does not create a new score or an additional case assumption on the exterior. The source join finds 48 normalized keys, 52 original aliases, all phase 0 and mode 0; denominator-format digest `fb30b1fc950737b0cbc1820ce38a136d53dd3829440439b2e10a1e089edfdcff`. No prior credit overlaps. Verified paper subtotal v-first 268/2501; overall 47,054/52,234 (90.08309%), 5,180 not fully graded.
