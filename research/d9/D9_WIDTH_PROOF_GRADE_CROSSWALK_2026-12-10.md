@@ -24,7 +24,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has 1/3 paper and 1/3 independently structured finite. These are source-native reference counts, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has all three replacements: 1/3 paper and 2/3 independently structured finite. These are source-native reference counts, not a whole-width fraction.
 
 ### Chronological audit log
 
@@ -783,3 +783,5 @@ Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e
 | 31,13 | 40 | 85362–85365 (3334/3344/3444/4444) | 26564–26567 (1444/2444/3444/4444) |
 
 Sorted decimal LF SHA-256: 144 deep `b8f39cd700c912e58dd86d08191f829a88e5873deeb8a5c55ba74f5e428be7e9`; 72 shallow `c209cbd92344f7665faf8a0bf22db9a82805518320da427b7e15ceb0b6ef5092`; combined 216 `71578cc057e2080186be81946b603230aa91ba214446dafb9bf6381f8f144e71`. Conservative W6 current **9,505 paper / 38,615 structured finite / 0 original-only** of 48,120 (19.75% paper). No non-22 shape receives credit in this entry.
+
+**Native #353 r2 independently structured finite; this row has a replacement for each original reference.** The [five real rank rooms](./D9_W4_NATIVE_353_R2_FIVE_REAL_RANK_ROOMS_2026-12-12.md) keep the true new 4<8 relation and literal total weight 10. Common roof exchange, true private 7 and the unexchangeable favorable 7<4<8 restore have disjoint accounting. An independently recomputed coefficient guard reduces to five boundary rooms with minimum 23; the exact pinned native witness has original surplus 208. The compact finite guard still bears proof weight. Current native #353: one paper (r1), two structured finite (r2/r3), zero relying solely on the original guard. No ambient width-four inference.
