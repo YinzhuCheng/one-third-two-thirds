@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 40,697 / 7,423 / 0 in conservative credit, or 84.57% / 15.43% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 41,569 / 6,551 / 0 in conservative credit, or 86.39% / 13.61% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1885,3 +1885,7 @@ The [bilateral signed endpoint proof](D9_W6_THREE_TWO_ALL_NONSHALLOW_PURE_ONE_SH
 ### Width 6: nonshallow pure 3+2, one full mixed (+712)
 
 The [full mixed bilateral proof](D9_W6_THREE_TWO_ALL_NONSHALLOW_PURE_ONE_FULL_MIXED_PAPER_2026-12-12.md) preserves both real wing residuals and the full mixed window, which can see the two opposite pure windows differently. True short 03 excludes 13, and two deeper pure left labels exclude 31. Independent endpoint audit gives H≤8.92Z/8.58Z and reserve≥1.24Z/2.26Z depending on the actual shorter right depth. Of 788 original keys, 76 are already in the original pure floor; add the 712 disjoint remaining keys, including 120 actual dual-extreme keys, with sorted-LF digest `75ee35baba79b8cca1323ae67b8b32a2c8d809d1bf40a2a905cb819ab0356e1b`. Together with the 1,030 solely shallow mixed originals, this closes the 1,818-key single-mixed 3+2 domain with no shallow pure windows. Current: 40,697 paper / 7,423 structured finite / 0 original-only of 48,120 (84.57%).
+
+### Width 6: pure 3+2, sole shallow pure 10 on the longer wing, one mixed (+872)
+
+The [shared shallow/full mixed endpoint proof](D9_W6_THREE_TWO_SOLE_SHALLOW_PURE_ON_LONG_WING_ONE_MIXED_PAPER_2026-12-12.md) uses the actual L3<U1 forced by 10 and both genuine wing residuals. The full mixed windows are not shortened along with the actual right pure cutoff. Independent audit confirms H≤9.27Z/9.06Z and reserves≥0.19Z/0.82Z according to the actual short right depth. Exact original credit 872, split 362 full-mixed and 510 shallow-mixed; sorted-LF digest `7b0bb2210508c9558dda56e8b5be455e01a4ac571e935abb7a512424d92fcba3`, with no old paper overlap. Current: 41,569 paper / 6,551 structured finite / 0 original-only of 48,120 (86.39%).
