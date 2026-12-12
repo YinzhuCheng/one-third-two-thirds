@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,760/52,234 verified paper (89.52024%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 15,585 / 32,535 / 0 in conservative credit, or 32.39% / 67.61% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,053 / 32,067 / 0 in conservative credit, or 33.36% / 66.64% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -966,3 +966,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Four mixed windows without 11: all 686 screened 04/30 keys are paper
 
 [The five honest cutoff entrance bounds](./D9_W6_C04_X30_NO_11_FOUR_MIXED_PAPER_2026-12-12.md) use the true 12 and 21 forced by D9 and retain the extra exterior charts absent when 11 is present. The original fixed-path upper bound H/Z≤8.802, end-edge signs, and the C incoming-column charge were verified independently. Source upgrade +114, sorted decimal LF digest `1105c119478ac032b98b6dc6e4fcb7372b9e903633a0ada105e643c6446bf512`, disjoint from the previous +572. All 686 keys for actual 04 and 30 with four mixed labels and at least one depth-four mixed label are now paper. Overall **15,585/48,120 (32.39%) paper**, 32,535 structured finite, 0 original-only.
+
+### Four mixed windows with 04 and 20
+
+[One original-weight comparison budget](./D9_W6_C04_X20_FOUR_MIXED_COMMON_PRICE_PAPER_2026-12-12.md) applies at every shallow-mixed count. All four actual path endpoint estimates and the local comparison bounds were independently reproduced. The genuine 20 window restricts the exterior orders but changes the weight; the 30-window price is not substituted. Source upgrade +468, sorted decimal LF digest `c64c9b3471eb9c799d71f7454eb1bccdd04b12506e4b855fa15cf36d1920c6b2`, identical shore counts, disjoint from the 686-key X30 bank. Current **16,053/48,120 pure paper (33.36%)**, 32,067 structured finite, 0 original-only.
