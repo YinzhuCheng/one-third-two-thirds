@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 36,265 / 11,855 / 0 in conservative credit, or 75.36% / 24.64% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 36,753 / 11,367 / 0 in conservative credit, or 76.38% / 23.62% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1272,3 +1272,7 @@ The [one-center endpoint proof](D9_W6_REAL_CENTER_SHALLOW_RIGHT_DEEP_LEFT_ADJACE
 ### Width 6: four nonshallow pure windows on one wing, one opposite, and one full mixed (+466 conservative)
 
 The [four-plus-one true-endpoint proof](D9_W6_FOUR_NONSHALLOW_PURE_ONE_FULL_MIXED_PAPER_2026-12-12.md) covers real right 02,03,04 and all eligible cuts, retaining each of the named twin 20 windows with separate row and column charges. After subtracting the anchor potential, an additional same-wing pure chord occurs for 20,20,30,40; it is kept. Independent audit confirms H≤8.01Z and reserve≥3.97Z. Gross 796, minus 184 original floor keys and 146 two-extreme keys conservatively withheld without grade changes. New 466 sorted-LF digest `13fe884816175f0beaff3c475424e1e0bcef01390ef51d576f57ac7c7d30cf2f`. Current: 36,265 paper / 11,855 structured finite / 0 original-only of 48,120 (75.36%).
+
+### Width 6: four nonshallow pure windows on one wing, one opposite, and one shallow mixed (+488 conservative)
+
+The [shallow mixed companion](D9_W6_FOUR_NONSHALLOW_PURE_ONE_SHALLOW_MIXED_PAPER_2026-12-12.md) preserves the true zero tails for 11 and 12, but 21 stays legal in the genuinely last order. The old full mixed price fails a true 12 local comparison; recomputed shared actual-cut end prices give H≤8.14Z, reserve≥3.58Z, independently audited. Gross 790, subtract 158 original floor, conservatively withhold 144 genuine dual-extreme keys. The remaining 488 are new relative to all recorded explicit credits, sorted-LF digest `257d3d46309f488273bf3858bdbc32af4de2b0e8f5e9899a9e351933fb2fbb2f`. Current: 36,753 paper / 11,367 structured finite / 0 original-only of 48,120 (76.38%).
