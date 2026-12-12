@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥23,512/52,234 verified paper (45.01283%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,549 / 37,571 / 0 in conservative credit, or 21.92% / 78.08% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,769 / 37,351 / 0 in conservative credit, or 22.38% / 77.62% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -878,3 +878,7 @@ The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_20
 ### Verified paper extension: fixed tail rank and actual minima twins
 
 [Two audited gates](./D9_W4_STEM_MINIMAL_RANK_AND_ACTUAL_MINIMA_TWINS_PAPER_2026-12-12.md) discharge 2,529 full-alias stem2 keys (first-tail k>2, some actual minimal tail y of degree ≤1) and 101 three_minima keys (948 raw aliases), with no overlap. The private rank cap does not rechoose a tail label by conditioned extension. For the second-minima gate, the two selected roots are twins in the original poset, not only in the exposed core. The frozen denominator stays 52,234. Baseline **23,512 paper**, 28,722 not completely classified; no claim on actual poset coverage.
+
+### C04/X10 actual Y40: 220 further paper replacements
+
+The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2026-12-12.md) now covers Y40 in all four rooms. The right-shell interpolant uses an explicitly endpoint-preserving quadratic representative when a cubic occurs, and an independent review using the exact cubic coefficients gives positive lower bounds. In room 1 the C-column charge as true tail uses weight 5, and the single R-column charge is paid once. True reserve at least Z/4. Source exact 220 disjoint screened keys, sorted LF b6279b195844c19fe84ea649bfa9553ee0b0273ba2862178248a337823570fa1. C04/X10 Y20/Y30/Y40 now contributes 600 paper upgrades total (380 already recorded + 220). Live **10,769 paper / 37,351 structured finite / 0 original-only** of 48,120 (22.38% paper).
