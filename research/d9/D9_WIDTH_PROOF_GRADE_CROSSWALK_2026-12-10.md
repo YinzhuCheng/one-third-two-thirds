@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥20,882/52,234 verified paper (39.97779%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥23,512/52,234 verified paper (45.01283%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,549 / 37,571 / 0 in conservative credit, or 21.92% / 78.08% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -874,3 +874,7 @@ The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_20
 ### Width six: real 04 integration closes two original X10 banks
 
 [Fixed named tagged-coefficient proof](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2026-12-12.md) handles four mixed rooms with true 04, actual X10 and actual Y20 or Y30. Integrate L4 and C only once, before separating compulsory and optional true cutoff terms. The independently reconstructed signed inequalities give all true cuts a common margin at least 23Z/50. Source-verified net 160 + 220 = **380**, combined sorted-LF hash 14ae915c33ca5faff1a973bc424447a03015215964705a5da6e7b4e0885231bb; overlaps of 60 earlier Y20 paper keys excluded. **10,549 paper / 37,571 structured finite / 0 original-only**, 48,120 retained keys (21.92%). This does not promote other anchors or any projected all-shallow exclusions.
+
+### Verified paper extension: fixed tail rank and actual minima twins
+
+[Two audited gates](./D9_W4_STEM_MINIMAL_RANK_AND_ACTUAL_MINIMA_TWINS_PAPER_2026-12-12.md) discharge 2,529 full-alias stem2 keys (first-tail k>2, some actual minimal tail y of degree ≤1) and 101 three_minima keys (948 raw aliases), with no overlap. The private rank cap does not rechoose a tail label by conditioned extension. For the second-minima gate, the two selected roots are twins in the original poset, not only in the exposed core. The frozen denominator stays 52,234. Baseline **23,512 paper**, 28,722 not completely classified; no claim on actual poset coverage.
