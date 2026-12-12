@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,401 / 16,719 / 0 in conservative credit, or 65.26% / 34.74% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,617 / 16,503 / 0 in conservative credit, or 65.70% / 34.30% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1215,3 +1215,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 01/02 (+162)
 
 [Shared short-right estimate](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md), independently audited. The 01 and 02 cutoffs differ and must not clip genuine full 13. Fixed-path H≤7.55Z, reserve≥5.35Z, with real signed comparison changes on a shared chart. Exactly 162 normalized keys (54/108) and sorted decimal ID LF digest `e8ee2a31bed2a2acca5dc84531d691a4650cf652715f9071995f62410325985f`. Together with the independently accepted 03 and 04 cases, the scope is 600 keys; the subtotal is not added again. Current 31,401 paper / 16,719 structured finite / 0 original-only (65.26%).
+
+
+### Three-plus-one pure, double-full mixed, left double 10 plus any true pure and right 03/04 (+216)
+
+[True single-gate estimate and independent audit](D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_03_OR_04_PAPER_2026-12-12.md). The real 10 forces L3<U1, Y20/30 add shared early weight, and only Y40 adds a private early gap. The bound H≤8.25Z leaves ≥3.25Z for the fixed true path. Net 216 new original keys and sorted decimal LF digest `61a1ecf66a46a8e2c5bb7d5379249a1fd21b0897b45fcf71c52bb5c3bb9f5e73`. Current 31,617 paper / 16,503 structured finite / 0 original-only (65.70%).
