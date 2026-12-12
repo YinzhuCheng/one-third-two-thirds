@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,505 / 38,615 / 0 in conservative credit, or 19.75% / 80.25% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,817 / 38,303 / 0 in conservative credit, or 20.40% / 79.60% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -785,3 +785,72 @@ Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e
 Sorted decimal LF SHA-256: 144 deep `b8f39cd700c912e58dd86d08191f829a88e5873deeb8a5c55ba74f5e428be7e9`; 72 shallow `c209cbd92344f7665faf8a0bf22db9a82805518320da427b7e15ceb0b6ef5092`; combined 216 `71578cc057e2080186be81946b603230aa91ba214446dafb9bf6381f8f144e71`. Conservative W6 current **9,505 paper / 38,615 structured finite / 0 original-only** of 48,120 (19.75% paper). No non-22 shape receives credit in this entry.
 
 **Native #353 r2 independently structured finite; this row has a replacement for each original reference.** The [five real rank rooms](./D9_W4_NATIVE_353_R2_FIVE_REAL_RANK_ROOMS_2026-12-12.md) keep the true new 4<8 relation and literal total weight 10. Common roof exchange, true private 7 and the unexchangeable favorable 7<4<8 restore have disjoint accounting. An independently recomputed coefficient guard reduces to five boundary rooms with minimum 23; the exact pinned native witness has original surplus 208. The compact finite guard still bears proof weight. Current native #353: one paper (r1), two structured finite (r2/r3), zero relying solely on the original guard. No ambient width-four inference.
+
+
+### True 03/10/Y screened bank closes: +312 non-22 paper keys
+
+The [shared signed rate-and-mass proof](./D9_W6_TRUE_03_10_Y_NO22_FOUR_PREFIX_PAPER_2026-12-12.md) replaces the left-bearing 192-key room and the right-heavy 72- and 48-key rooms, all independently reconstructed. Both named endpoint potential and actual C incident edge charges are kept under the original true weight. Each true prefix has uniform balance at least 22/45 of separation mass in the left-bearing room, and 37/180 in the two right-heavy rooms. Together with the earlier actual K22 proof (216), **all 528 screened original keys** of this recorded bank have paper replacements. This is not a whole-width closure.
+
+Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. The exact below join is the historical 528 set intersected with the three non-22 mixed families; no overlap with the early pinned paper union, the certified 216 actual22 or any other credited key bank. Each interval lists increasing original IDs with the actual cuts in that order.
+
+**192-key room**
+
+| mixed labels | Y | written IDs/cuts | dual IDs/cuts |
+|---|---:|---|---|
+| 11,11,31 | 20 | 84046–84049 (3334/3344/3444/4444) | 19878–19881 (1444/2444/3444/4444) |
+| 11,11,31 | 30 | 84094–84097 (3334/3344/3444/4444) | 23169–23172 (1444/2444/3444/4444) |
+| 11,11,31 | 40 | 84106–84109 (3334/3344/3444/4444) | 25661–25664 (1444/2444/3444/4444) |
+| 11,12,31 | 20 | 84190–84193 (3334/3344/3444/4444) | 20057–20060 (1444/2444/3444/4444) |
+| 11,12,31 | 30 | 84238–84241 (3334/3344/3444/4444) | 23348–23351 (1444/2444/3444/4444) |
+| 11,12,31 | 40 | 84250–84253 (3334/3344/3444/4444) | 25840–25843 (1444/2444/3444/4444) |
+| 11,13,21 | 20 | 84290–84293 (3334/3344/3444/4444) | 20009–20012 (1444/2444/3444/4444) |
+| 11,13,21 | 30 | 84318–84321 (3334/3344/3444/4444) | 23300–23303 (1444/2444/3444/4444) |
+| 11,13,21 | 40 | 84326–84329 (3334/3344/3444/4444) | 25792–25795 (1444/2444/3444/4444) |
+| 11,13,31 | 20 | 84302–84305 (3334/3344/3444/4444) | 20079–20082 (1444/2444/3444/4444) |
+| 11,13,31 | 30 | 84350–84353 (3334/3344/3444/4444) | 23370–23373 (1444/2444/3444/4444) |
+| 11,13,31 | 40 | 84362–84365 (3334/3344/3444/4444) | 25862–25865 (1444/2444/3444/4444) |
+| 11,21,31 | 20 | 84406–84409 (3334/3344/3444/4444) | 19960–19963 (1444/2444/3444/4444) |
+| 11,21,31 | 30 | 84494–84497 (3334/3344/3444/4444) | 23251–23254 (1444/2444/3444/4444) |
+| 11,21,31 | 40 | 84506–84509 (3334/3344/3444/4444) | 25743–25746 (1444/2444/3444/4444) |
+| 12,21,31 | 20 | 84886–84889 (3334/3344/3444/4444) | 20382–20385 (1444/2444/3444/4444) |
+| 12,21,31 | 30 | 84974–84977 (3334/3344/3444/4444) | 23673–23676 (1444/2444/3444/4444) |
+| 12,21,31 | 40 | 84986–84989 (3334/3344/3444/4444) | 26165–26168 (1444/2444/3444/4444) |
+| 13,21,21 | 20 | 85210–85213 (3334/3344/3444/4444) | 20334–20337 (1444/2444/3444/4444) |
+| 13,21,21 | 30 | 85278–85281 (3334/3344/3444/4444) | 23625–23628 (1444/2444/3444/4444) |
+| 13,21,21 | 40 | 85286–85289 (3334/3344/3444/4444) | 26117–26120 (1444/2444/3444/4444) |
+| 13,21,31 | 20 | 85222–85225 (3334/3344/3444/4444) | 20404–20407 (1444/2444/3444/4444) |
+| 13,21,31 | 30 | 85310–85313 (3334/3344/3444/4444) | 23695–23698 (1444/2444/3444/4444) |
+| 13,21,31 | 40 | 85322–85325 (3334/3344/3444/4444) | 26187–26190 (1444/2444/3444/4444) |
+
+Sorted decimal LF SHA-256: `b77531fcb291c9e4c95eec217e99f13c5366cc3ec09ec42c8dff366693a86dd9`.
+
+**72-key room**
+
+| mixed labels | Y | written IDs/cuts | dual IDs/cuts |
+|---|---:|---|---|
+| 12,12,31 | 20 | 84670–84673 (3334/3344/3444/4444) | 20728–20731 (1444/2444/3444/4444) |
+| 12,12,31 | 30 | 84718–84721 (3334/3344/3444/4444) | 24019–24022 (1444/2444/3444/4444) |
+| 12,12,31 | 40 | 84730–84733 (3334/3344/3444/4444) | 26511–26514 (1444/2444/3444/4444) |
+| 12,13,21 | 20 | 84770–84773 (3334/3344/3444/4444) | 20507–20510 (1444/2444/3444/4444) |
+| 12,13,21 | 30 | 84798–84801 (3334/3344/3444/4444) | 23798–23801 (1444/2444/3444/4444) |
+| 12,13,21 | 40 | 84806–84809 (3334/3344/3444/4444) | 26290–26293 (1444/2444/3444/4444) |
+| 12,13,31 | 20 | 84782–84785 (3334/3344/3444/4444) | 20750–20753 (1444/2444/3444/4444) |
+| 12,13,31 | 30 | 84830–84833 (3334/3344/3444/4444) | 24041–24044 (1444/2444/3444/4444) |
+| 12,13,31 | 40 | 84842–84845 (3334/3344/3444/4444) | 26533–26536 (1444/2444/3444/4444) |
+
+Sorted decimal LF SHA-256: `b1d057a83b9d490d01a28f0184364dc083b12b1a423557a647e66c63dd031812`.
+
+**48-key room**
+
+| mixed labels | Y | written IDs/cuts | dual IDs/cuts |
+|---|---:|---|---|
+| 11,11,13 | 20 | 84006–84009 (3334/3344/3444/4444) | 19927–19930 (1444/2444/3444/4444) |
+| 11,11,13 | 30 | 84018–84021 (3334/3344/3444/4444) | 23218–23221 (1444/2444/3444/4444) |
+| 11,11,13 | 40 | 84026–84029 (3334/3344/3444/4444) | 25710–25713 (1444/2444/3444/4444) |
+| 11,12,13 | 20 | 84150–84153 (3334/3344/3444/4444) | 20182–20185 (1444/2444/3444/4444) |
+| 11,12,13 | 30 | 84162–84165 (3334/3344/3444/4444) | 23473–23476 (1444/2444/3444/4444) |
+| 11,12,13 | 40 | 84170–84173 (3334/3344/3444/4444) | 25965–25968 (1444/2444/3444/4444) |
+
+Sorted decimal LF SHA-256: `593ec8d1d3ecb56c23b86f682a36b2dbad5063838ab74fecc020714b958e1ba0`.
+
+Combined 312 hash `08be688a9947cd84800f1bf75522e85f5bd73b2998047608df92ab25a122d068`. Conservative current W6 ledger: **9,817 paper / 38,303 structured finite / 0 original-only** of 48,120 (20.40% paper).
