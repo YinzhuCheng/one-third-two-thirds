@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,801 / 17,319 / 0 in conservative credit, or 64.01% / 35.99% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,059 / 17,061 / 0 in conservative credit, or 64.54% / 35.46% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1200,3 +1200,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Dual-full mixed, 20/40 against the actual shorter right 02 wing (+18 after physical dual overlap)
 
 [Common bidirectional grouping bound](D9_W6_DUAL_FULL_LEFT_20_40_RIGHT_02_WING_PAPER_2026-12-12.md) gives H≤9.25Z and strict reserve at least 0.25Z, independently reviewed. Each signed role can use the stronger valid grouping lower bound under the same real weight and names. Complete scope 90 distinct original models; 72 already accepted in the physical dual direction (02/02 or 02/03 at right here). Net 18 for 02/04 and its reflection: 51816–51821,51846–51851,52402–52407, sorted-LF digest `6943f38e68c4e0d634fd206c436e454e405748b2bf617c0a1f21c5f5fa478c20`. Current 30,801 paper / 17,319 structured finite / 0 original-only (64.01%).
+
+
+### Three-plus-one pure, double-full mixed, left double 20 plus 20/30/40 and right 04 (+258)
+
+[Common signed cut and chamber proof](D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_04_PAPER_2026-12-12.md), independently audited. True cut j=4 is included; each left 20 keeps a distinct role and endpoint seat. Common estimate H≤9.10Z, reserve at least 0.70Z, with actual endpoint/middle joint payment in the only expensive roles. 258 new exact models, 86 per extra pure depth. Sorted-ID LF digest `641108652687dc16ee01ef1fbf9b2a1f1f42260142631ec43ef4197b296dba7c`. Current 31,059 paper / 17,061 structured finite / 0 original-only of 48,120 (64.54%).
