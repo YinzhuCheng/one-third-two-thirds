@@ -671,3 +671,12 @@ Neither relies on the historical split-wing three-mixed or four/five-mixed summa
 - [A true long and a true balanced mixed window](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md): one actual 00, actual 31 paired with 12/21/22, and three lows from 10,01,11,20,02 without both actual 20 and 02, including physical reflection. Gross 180, new to this basis 96, digest `b5cb9db81515cda0a88ee62192a76c11104723579477ee14480eccbead19ac7a`.
 
 The expanded disjoint paper basis is **46,993/48,120 (97.66%)**, sorted-LF digest `3b4fa0a192c3a1993edf2bd6fe435365df29568dd0b7ce10acc916c6bfe3034b`. Its complement has 1,127 keys, digest `82ed119a54781dde7858aaf6f4b3348e652d7e2b338239097e4949670d0f7ae7`, which are unclassified by this basis, not necessarily all awaiting a paper proof.
+
+## Explicit proof of centered four/five mixed, and two centered high-span branches
+
+Add after the 46,993-key basis above:
+
+- [Centered four or five mixed windows](D9_W6_ONE_TRUE_CENTER_FOUR_FIVE_MIXED_DIRECTED_RESIDUAL_PAPER_2026-12-12.md): true single 00 with at least four actual mixed windows. Fixed genuine path, directed residual proof, independently audited. Gross 306; 188 outside the prior basis (sorted decimal LF digest `277014474256dfe48cb688fa6716b6e3ad0a150fa15d03edc4c86680d60c8a2d`). These 188 already appeared as historical paper credit, but the full math is now available and neither uses the old count nor requires finding its missing old proof body.
+- [True opposite 01 and one or two mixed windows](D9_W6_TRUE_CENTER_SHORT_01_SHARED_CONTINUOUS_COFAC_PAPER_2026-12-12.md): 160 originals in the 2+1-pure branch and 100 in the 3+1-pure branch specified there. The previous finite layer is replaced by fixed Gamma-shape polynomial coefficient positivity on the whole continuous geometric domains. This computation does not enumerate complete legal window profiles. The disjoint 260 join digest is `8ae05ffa3ba796235d31f5aead059c8edd592bf9c3bb644a7b512327ac49a292`.
+
+Expanded disjoint paper basis: **47,441/48,120 (98.59%)**, sorted decimal LF digest `cd2bd5301f68534f2cfdb5dc238a30fdd5ff4ead9037bb12d2e4482ae0907c60`. Remaining outside this explicit basis: 679, digest `b80e50ae7e71d026bab5d4e7eb54084eebdf7876099cdfe73fe3de712be16f1d`. The latter number is not certified as the number of mathematical gaps.
