@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,950/52,234 verified paper (91.79845%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,240/52,234 verified paper (92.35364%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2040,3 +2040,7 @@ The [fixed three-inverse proof](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_ABC_FIRST_B_QU
 The final 70 two-mixed originals join the [W6 disjoint basis](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md) via the true-center/twin-10 signed angular guard (H ≤ 6.53Z). All 122 remaining outside the disjoint paper basis have one true 00 and exactly one mixed window.
 
 The last 122 originals join via the [one-true-center, one-mixed, shallow-wing theorem](D9_W6_ONE_TRUE_CENTER_ONE_MIXED_SHALLOW_WING_PAPER_2026-12-12.md), with reserve 0.07Z. The [final disjoint basis](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md) independently matches the entire 48,120-key pinned bank. This grade refers to normalized original proof obligations, not ambient-width prevalence.
+
+### Width 4: two complementary single-private gates (+194 and +96)
+
+The [fixed inverse for true c-supported e](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_SUPPORT_FIXED_DC_PAPER_2026-12-12.md) proves Pr(c<d)>1/3 on the fixed induced order `abdce`; both actual parent types share one analytic rank bound. Independent source replay gives 210 gross less the 16 old four-mark stopping keys, hence 194 keys and 407 complete aliases. The [sole-c-qualified fixed three-inverse proof](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_ABC_FIRST_C_QUALIFIED_PAPER_2026-12-12.md) uses (5,3,2) and covers both authentic extra-parent masks and both blocker orders. Source replay gives 220 gross less 124 old single-blocker keys, net 96 complete keys and 192 aliases. These increments are mutually disjoint (the former requires d before c, the latter c before d). Three_minima now **4,093/4,672**; frozen width-four paper floor **48,240/52,234 (92.35%)**. The other 3,994 keys are outside this verified floor, not necessarily mathematical gaps.
