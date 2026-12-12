@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,989 / 52,234 formal keys (89.95865%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, three_leaf 20 / 153, and one four-minimum standalone. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 46,992 / 52,234 formal keys (89.96439%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -98,3 +98,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### The three-leaf score obligations
 
 [The real insertion and release bounds](./D9_W4_THREE_LEAF_REAL_TERMINAL_AND_FOUR_MARK_PAPER_2026-12-12.md) cover all 13 genuine mode-1 score obligations and seven distinct mode-0 obligations. The original initial fixed-reference certificate is a separate dependency and was not retired. Full source aliases and both exact selectors were independently checked. Net +20, giving three_leaf 20/153, overall **46,989/52,234 paper (89.95865%)**, and 5,245 formal obligations not completely classified by grade.
+
+### Independent literal acceptance: three private-chain small-bank keys
+
+The [shared chain-prefix counting proof](D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_PAPER_2026-12-12.md) replaces tests 8–10 of `three_successors_3`: `abcuvdw`, `abcudvw`, `abcduvw`. The actual three-chain private ideal, the actual three successors and the source majority entrance are unchanged. Digest of compact sorted JSONL bank/literal/directed-score records: `cf5ef58906f1eed63839a43a3f2610cbf3738256cd39bc4000d85854eeb7ed8b`. The three keys are absent from the previous 46,989-key credit; the denominator is unchanged. This is not closure of the whole private-chain bank.
