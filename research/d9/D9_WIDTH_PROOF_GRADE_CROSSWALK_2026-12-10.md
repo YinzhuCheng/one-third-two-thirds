@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥43,626/52,234 verified paper (83.52031%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 12,303 / 35,817 / 0 in conservative credit, or 25.57% / 74.43% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 13,345 / 34,775 / 0 in conservative credit, or 27.73% / 72.27% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -918,3 +918,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Two-element private stem: the residual bank is now paper
 
 [The independent first-step proof](./D9_W4_PRIVATE_STEM_THREE_MINIMA_PAPER_2026-12-12.md) uses Fishburn's deletion inequality and counts three equal-mass prefixes plus the remaining stopped words separately. The remaining 13,501 uncredited stem keys all have exactly three actual minimal tail elements; the old five bank digests reproduce and give a disjoint complement. Thus stem2 is entirely paper at 43,495/43,495. With 101 three-minima and 30 v-first keys already accepted, the frozen width-four ledger is **43,626/52,234 pure paper (83.52031%)**. The other 8,608 keys are not fully classified by grade. These are formal proof obligations, not a count or fraction of actual posets.
+
+### Equal left windows with C04
+
+[The two-label fixed-path proof](./D9_W6_C04_EQUAL_LEFT_WINDOWS_PAPER_2026-12-12.md) keeps both actual named windows and integrates the actual C04 coordinate. The 72 row and eight endpoint coefficient bounds were reproduced separately, giving common reserve ≥0.28Z. The pinned normalized source join is disjoint from preceding credits: +220 for 10/10, +472 for 20/20, +350 for 30/30, each equally split by actual physical reflection. All require at least one depth-four mixed window and one of the established mixed rooms. Sorted decimal IDs, LF-terminated, give union SHA-256 `16e9b48d50f3c3d9f38fdc3812ec007a62c1b2be457d3fdf02b61cc3f005afca`. Current **13,345 / 48,120 pure paper (27.73%)**, 34,775 structured finite, 0 original-only. With the previously audited unequal pairs, the common C04 comparison theorem covers all D9-admissible left-depth pairs in the four mixed rooms; this does not include other rooms.
