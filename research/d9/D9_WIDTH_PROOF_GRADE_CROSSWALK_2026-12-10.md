@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,760/52,234 verified paper (89.52024%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 15,211 / 32,909 / 0 in conservative credit, or 31.61% / 68.39% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 15,471 / 32,649 / 0 in conservative credit, or 32.15% / 67.85% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -958,3 +958,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Four mixed windows with two or three real 11 windows
 
 [The original-window comparison proof](./D9_W6_C04_X30_REPEATED_11_FOUR_MIXED_PAPER_2026-12-12.md) treats actual 04, 30 and four mixed windows with at least one full-depth mixed window. The actual 11 cuts the external chart at U2, which permits signed terms of the same cutoff index to be combined before estimating their negative part. Each real 11 still occupies its own position in the original path. The independently verified bounds for three and two 11 windows are 7.281 and 8.513. The pinned, disjoint join gives 78+234=312 new paper keys, sorted decimal LF hash `ba37faab00ec8dd9a76a81f624e143b0cd33fca2c5938f57d0b6fa9a3fbe3571`. Current **15,211/48,120 (31.61%) paper**, 32,909 structured finite, 0 original-only.
+
+### Four mixed windows with one real 11
+
+[The capacity and signed comparison proof](./D9_W6_C04_X30_SINGLE_11_FOUR_MIXED_PAPER_2026-12-12.md) assigns three actual labels to three short sets of allowed types before interpolation. No original path is changed. The original-scope comparison bound H/Z≤9.019 and its true endpoint terms were independently reproduced. Net disjoint credit +260, sorted decimal LF digest `5a2d7dbc27d6ca3f6f3ae144d382274715eeb0336a44fed87038d602fca83001`. Current **15,471/48,120 (32.15%) paper**, 32,649 structured finite, 0 original-only.
