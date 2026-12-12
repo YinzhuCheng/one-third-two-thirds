@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,434/52,234 verified paper (90.81058%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,466/52,234 verified paper (90.87185%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 43,689 / 4,431 / 0 in conservative credit, or 90.79% / 9.21% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 45,357 / 2,763 / 0 in conservative credit, or 94.26% / 5.74% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1901,3 +1901,11 @@ The [remaining single-mixed proof](D9_W6_THREE_TWO_LONG_WING_REPEATED_10_ONE_MIX
 ### Width 4: three minima, two genuine private children, fixed projected order a,b,c,d,e (+80)
 
 The [five-mark signed-simplex proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABCDE_PAPER_2026-12-12.md) compares the four actual induced reference inversions with fixed weights 10,6,6,3. The portion after the first true exterior coordinate already forces the first inversion; the remainder has a common homogeneous signed moment and is positive on the entire actual rank-difference simplex. The proof is independently audited, not a cutoff sign scan. The real second layer aside from the two genuine a-only children is above b. Requires c genuinely before both children on the fixed original reference. Exact frozen anti-join, applied to every represented alias, found 80 disjoint keys (246 aliases) and no partial keys, sorted comma-numeric LF digest `c28663b6223f743df7b6388fbd37189384669a33332c73b5a35567b712161746`. The preceding three_minima total 3,207 rises to 3,287/4,672; overall **47,434/52,234 (90.81%)**. The separate c-middle and c-last projections are not promoted.
+
+### Width 6: no 00 and zero mixed windows, all pure-wing splits (+1,668)
+
+The [unified true-weight potential proof](D9_W6_ZERO_MIXED_PURE_WINGS_PAPER_2026-12-12.md) uses both actual shortest pure windows and scales only same-wing potentials by 7/10. The real Gamma moment ratio is bounded by 20/29; positive cross-wing residuals cancel after the actual common-weight integration, not necessarily pointwise. Actual exterior restrictions and named endpoint weights then give independently reviewed H≤9.08Z/9.27Z/7.78Z for 3+3, 4+2 and 5+1, respectively. The pure-only original domain is exactly 2,654 (digest `1a93f7bd78e932155ba9c4a19c5ba5512b94d07a12cc10b579eaadf1939c9326`); 986 were in the original pure floor, leaving 464+828+376 new. The new 1,668 exact IDs have digest `89f16ee7868e2aa103dee31534f8db78e342192a8d4f303d3ba5b0ff06880a8c`. With the already exact four-plus-one and three-plus-two unique mixed families, this mathematically and source-wise closes all 11,594 true no-00 original keys with at most one mixed window. Current: 45,357 paper / 2,763 structured finite / 0 original-only of 48,120 (94.26%).
+
+### Width 4: three minima, two private children, projected c-last order (+32)
+
+The [companion five-mark proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABDEC_PAPER_2026-12-12.md) keeps the original fixed order a,b,d,e,c and uses inverse weights 0,1,1,2 under the same original law. Unlike the c-first proof, the real a-after-first-exterior tail is explicitly integrated; its two coefficient payments remain disjoint. Independently audited and normalized per all original aliases. 32 complete disjoint keys and 86 raw aliases, no partial keys, digest `bcee22a17c9a5c0c1bc09bb3850f33d82667547bc9cd3de63dbdf2aa02d909f9`. Three_minima 3,319/4,672, overall **47,466/52,234 (90.87%)**. The c-middle order's 60 keys in the b-qualified subfamily still require a separate proof; they were not counted.
