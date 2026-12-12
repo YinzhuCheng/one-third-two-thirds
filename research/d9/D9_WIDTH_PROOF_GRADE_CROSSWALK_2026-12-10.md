@@ -24,7 +24,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has 1/3 paper. These are source-native reference counts, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has 1/3 paper and 1/3 independently structured finite. These are source-native reference counts, not a whole-width fraction.
 
 ### Chronological audit log
 
@@ -722,3 +722,5 @@ Reading the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f
 - 11,13,22: written 88030–88036 (2334/2344/2444/3334/3344/3444/4444); dual 50678–50684 (1344/1444/2344/2444/3344/3444/4444).
 
 Sorted decimal LF hashes: 54 set `9f3fb8367fcaa6b70ab7717108e1cc7fb9d54d949a475a3adf7fbe3a07fcb3a7`; 42 set `f906eaad67397a735a5c017b30e1af444867c02a06267107b1507631d86d21e9`; 96-union `fe117d03cae8e25b25df9f98b11670fb22f29955c45bae196bbc90a7d4299104`. With the earlier 232 replacements, original bank 328/328 now has paper proofs, without claiming all width six or all data records with 03/20/40. Current W6 conservative audit: **9,119 paper / 39,001 structured finite / 0 original-only**, denominator 48,120 (paper 18.95%).
+
+**Native #353 r3 independently structured finite.** The [joint rank and roof cutoff guard](./D9_W4_NATIVE_353_R3_INDEPENDENT_CUTOFF_GUARD_2026-12-12.md) independently verifies a conservative surplus of 854 with the literal total-weight threshold 4 intact. A truly legal swapped roof pair and a genuinely private negative shell use different banks; actual 4 and 5 must keep separate truncations. The remaining compressed cutoff/ordinal-coefficient guard is load-bearing, so this is not a second paper credit. #353 status: r1 paper, r3 structured finite, r2 no new replacement. No ambient width-four rate is inferred.
