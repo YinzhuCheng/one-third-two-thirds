@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,950/52,234 verified paper (91.79845%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,928 verified paper (99.60%); 192 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,998 verified paper (99.75%); 122 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2036,3 +2036,5 @@ The [opposite pure wings and three mixed proof](D9_W6_ONE_TRUE_CENTER_THREE_MIXE
 ### Width 4: one true private child, b qualified, and original abc before both blockers (+376)
 
 The [fixed three-inverse proof](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_ABC_FIRST_B_QUALIFIED_PAPER_2026-12-12.md) keeps the original a,b,c order and one real private child d. The second actual blocker e has predecessor c or both a and c. When e is shared, only one explicit region is removed, and the same-paper signed expression exactly pays that change without disturbing the actual inverse d<c numerator. Independent audit checked the real late-a region and the three strict Gamma/Newton bounds on the true rank simplex. Both original d/e orders are retained. Exact disjoint source credit: 376 normalized keys/824 raw aliases, no partial keys; sorted normalized comma-numeric LF digest `7c1251c2ab556f5a6de38d1aabcbdd6900790d14428fbfc4137a1ccd920964de`. The source complementary 194 or 96 single-private gates are not claimed here. Three_minima 3,803/4,672. Overall **47,950/52,234 (91.80%)**.
+
+The final 70 two-mixed originals join the [W6 disjoint basis](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md) via the true-center/twin-10 signed angular guard (H ≤ 6.53Z). All 122 remaining outside the disjoint paper basis have one true 00 and exactly one mixed window.
