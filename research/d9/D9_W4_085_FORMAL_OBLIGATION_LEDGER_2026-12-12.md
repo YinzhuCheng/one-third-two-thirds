@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 47,054 / 52,234 formal keys (90.08309%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 268 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 47,351 / 52,234 formal keys (90.65168%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 565 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -112,3 +112,9 @@ The complete source filter gives 14 normalized keys and 16 aliases, all in the f
 ### The isolated-roof insertion with one genuine marked successor: +48
 
 [The same four fixed comparisons, with a genuine marked cutoff](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md), work for arbitrary exterior sizes. The original a,b,u,v predecessors are unchanged. The one actual successor of s among the six branch names shortens the same insertion proof; it does not create a new score or an additional case assumption on the exterior. The source join finds 48 normalized keys, 52 original aliases, all phase 0 and mode 0; denominator-format digest `fb30b1fc950737b0cbc1820ce38a136d53dd3829440439b2e10a1e089edfdcff`. No prior credit overlaps. Verified paper subtotal v-first 268/2501; overall 47,054/52,234 (90.08309%), 5,180 not fully graded.
+
+### Arbitrarily many actual marked successors in the same roof branch: +297
+
+[The first actual marked successor is the only cutoff needed](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md). Exterior moves do not change its rank in the fixed branch word; no comparison in the fixed score changes. This subsumes the isolated and single-successor cases without adding them again. Exact source: 74+131+92 new keys, 81+171+130 aliases, respectively for 2, 3, 4 actual marked successors; hashes and the proof are linked above. The 359 total keys of this family include 14+48 previously accepted. Independent analysis and original role matching were both checked.
+
+The general first-marked-successor theorem covers the previous rows and adds 297 distinct formal v-first obligations; active v-first 565/2,501, overall 47,351 of 52,234, ungraded 4,883.
