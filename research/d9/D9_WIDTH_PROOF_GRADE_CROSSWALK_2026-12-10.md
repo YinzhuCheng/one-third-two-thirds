@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,398/52,234 verified paper (92.65612%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,581/52,234 verified paper (93.00647%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2048,3 +2048,7 @@ The [fixed inverse for true c-supported e](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_S
 ### Width 4: same fixed inverse with d before b (+158)
 
 The [same one-pair theorem](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_SUPPORT_FIXED_DC_PAPER_2026-12-12.md#application-to-the-original-induced-order-adbce) uses only that the original comparison is d before c; it therefore applies to the distinct original `adbce` projection. Independent proof and source replay give 158 new normalized keys, 325 complete aliases, no overlap with the old floor or either intervening single-private result. Sorted tuple-comma-LF SHA-256 `a527d2ead73acfe0748b68e67735662d0790c075e0e3f751527e19328b16c843`. The two projections together contribute 352 original obligations for one theorem. Three_minima **4,251/4,672**; total **48,398/52,234 (92.66%)**. Remaining outside verified paper floor: 3,836.
+
+### Width 4: unique true private child before the second minimum (+183)
+
+The [sharp four-mark insertion theorem](D9_W4_THREE_MINIMA_UNIQUE_FIRST_PRIVATE_BEFORE_B_PAPER_2026-12-12.md) requires no second-layer qualification beyond a unique a-private child. It keeps the two fixed original inversions b before d and c before b, weighted 3 and 4; the common original expected score is at least 12/5, strictly above 7/3. The true four-mark bridge and all Gamma branches were independently audited. Exact source replay: 341 complete keys/690 aliases gross; subtract the already credited 158/325 in `adbce`, now covered by this more general theorem. The other 194 from `abdce` are not subsumed. Net 183/365, sorted comma-LF SHA-256 `a1a4800ac56234c1cabebbcbb0af74d293a0d95834ab61b5609afcc6c3560e71`. Three_minima **4,434/4,672**; total **48,581/52,234 (93.01%)**. Outside this verified paper floor: 3,653.
