@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,743 / 17,377 / 0 in conservative credit, or 63.89% / 36.11% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,783 / 17,337 / 0 in conservative credit, or 63.97% / 36.03% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1190,3 +1190,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Dual-full mixed, left 20/30 with right 02/03 or 02/04 (+54)
 
 [Two genuine pure chords on one measure](D9_W6_DUAL_FULL_LEFT_20_30_RIGHT_02_03_OR_04_PAPER_2026-12-12.md) retains the shared early interval for 31 and shared right interval for 13. Conditional joint coefficient estimates yield 8.61Z and reserve at least 2.17Z. Independent audit passed. The 66 orientation/type mentions normalize to 54 net actual original keys after merging physically reflected (23,23) descriptions. Sorted-LF digest `83ac0f27fdeafa64a4d5c23e060136da8529d499babd044bb2384c73caeee2f4`; current 30,743 paper / 17,377 structured finite / 0 original-only (63.89%).
+
+
+### Dual-full mixed, 20/30 or 20/40 against 03/04 (+40)
+
+[Actual third-cut shared estimate](D9_W6_DUAL_FULL_LEFT_20_30_OR_40_RIGHT_03_04_PAPER_2026-12-12.md), independently audited. Only 31/22 survives capacity; its comparisons to the real 03/04 can saturate in the (2,3) chart, which cannot be discarded by a fictitious 02 cutoff. Uniform H≤8.85Z, strict reserve 1.45Z. Net 40 exact models, four ten-key ranges in the proof, digest `d15239916a34e54b1c4067dc1473d02832ba93150fa82bff30bf4899572073f9`. Current 30,783 paper / 17,337 structured finite / 0 original-only (63.97%).
