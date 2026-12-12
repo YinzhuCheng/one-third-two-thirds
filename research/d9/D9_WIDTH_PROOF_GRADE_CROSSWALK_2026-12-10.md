@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,649 / 17,471 / 0 in conservative credit, or 63.69% / 36.31% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,689 / 17,431 / 0 in conservative credit, or 63.78% / 36.22% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1180,3 +1180,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Dual-full mixed, twin 20 against 03/03 or 03/04 (+40)
 
 [Three-gate joint moment proof](D9_W6_DUAL_FULL_20_TWINS_03_03_OR_04_PAPER_2026-12-12.md). Capacity leaves 31/22 and the real third cut; in that cut the comparisons to the short right pure window saturate, not the mixed-to-mixed comparison. Independent review verifies H≤7.01Z and reserve at least 6.97Z. Net 40 exact keys (four ten-key native ranges listed in the proof), sorted-LF digest `3c68dcb31886bb2b0c5c1a910ad4adfde8482efc36b98fd559663a669135e2d6`. Current 30,649 paper / 17,471 structured finite / zero original-only (63.69%).
+
+
+### Dual-full mixed, twin 30 against 02/03 or 02/04 (+40)
+
+[Shared right-moment estimate](D9_W6_DUAL_FULL_30_TWINS_02_03_OR_04_PAPER_2026-12-12.md) with unique 22/13 and distinct true lower endpoints, under real three-index cuts. The common U3–U4 part of the right interval moments cancels before substituting the private 04 increment. H≤7.91Z and reserve at least 4.27Z passed independent review. Forty net native keys, ID ranges in the linked proof, digest `49edb8e6c4b9d6b68e4ca11878ec301a1cf5bc3b4cab47ff256081a996d4965e`. Current 30,689 paper, 17,431 structured finite, zero original-only of 48,120 (63.78%).
