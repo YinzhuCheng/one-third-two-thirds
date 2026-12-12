@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,992 / 52,234 formal keys (89.96439%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 47,006 / 52,234 formal keys (89.99119%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 220 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -102,3 +102,9 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Independent literal acceptance: three private-chain small-bank keys
 
 The [shared chain-prefix counting proof](D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_PAPER_2026-12-12.md) replaces tests 8–10 of `three_successors_3`: `abcuvdw`, `abcudvw`, `abcduvw`. The actual three-chain private ideal, the actual three successors and the source majority entrance are unchanged. Digest of compact sorted JSONL bank/literal/directed-score records: `cf5ef58906f1eed63839a43a3f2610cbf3738256cd39bc4000d85854eeb7ed8b`. The three keys are absent from the previous 46,989-key credit; the denominator is unchanged. This is not closure of the whole private-chain bank.
+
+### Four fixed comparisons for an isolated roof point: arbitrary exterior, +14
+
+[The independent paper replacement](D9_W4_ISOLATED_ROOF_ARBITRARY_EXTERIOR_PAPER_2026-12-12.md) applies at phase 0, mode 0, to a true saturated lower ideal with the stated original literal roles. A minimal exterior not above the fixed private child has eight specified marked incomparables and at most one additional exterior incomparable. A true exceptional successor is restored jointly with that minimal exterior, with no bound on the number of actual exterior labels. The earlier four- and five-exterior subcases are now instances of this proof.
+
+The complete source filter gives 14 normalized keys and 16 aliases, all in the frozen catalog. Source SHA-256 `faff27cece38b3d30d550a05a55c4028d081e264bcdfe112411b3df35dbf375c` on compact, sorted, LF-terminated JSONL. The entries do not intersect the original 30 keys, the mode-1 single-blocker entries, least/common roof entries, or the four-mark release entries. Current v-first paper subtotal 220/2,501. Overall 47,006 paper, with 5,228 not fully graded. The denominator is unchanged; this is not whole-width-four closure.
