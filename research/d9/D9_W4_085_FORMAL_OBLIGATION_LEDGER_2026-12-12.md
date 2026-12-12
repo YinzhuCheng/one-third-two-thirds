@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,540 / 52,234 formal keys (89.09905%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,875 / 4,672, and v-first 170 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 46,756 / 52,234 formal keys (89.51258%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 3,090 / 4,672, v-first 170 / 2,501, and the one four-minimum standalone obligation. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -82,3 +82,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### v-first: one directional blocker and a common upper set with a least element
 
 [Two fixed-reference paper bounds](./D9_W4_V_FIRST_BLOCKER_AND_LEAST_UPPER_ELEMENT_PAPER_2026-12-12.md) preserve the original lower ideal, the source's genuine exhaustion conditions, and the actual completion multiplicities. The two independently checked joins select 53 and 88 keys, with one shared key and no overlap with the 30 previously credited. Net +140; v-first paper subtotal **170/2,501**. Overall frozen width-four ledger **46,540/52,234 pure paper (89.09905%)**, with 5,694 obligations not yet completely classified by grade.
+
+### Four prescribed minima: a shared inequality and its first-letter application
+
+[The true four-window comparison proof](./D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md) bounds the adjacent inversion sum for each fixed reference under the full law of extensions. It replaces the one original `four_deadlines.py` obligation used to rule out the four-minimum entrance (not unrelated later same-downset tests). Conditioning on the original first letter also discharges 215 disjoint three-minimum keys with two private children and one preceding the second minimum in the reference, all 592 aliases. Net +216. Three-minima subtotal 3,090/4,672, v-first 170/2,501, stem2 43,495/43,495, standalone 1 credited. Overall **46,756/52,234 pure paper (89.51258%)**, with 5,478 not yet completely classified by grade.
