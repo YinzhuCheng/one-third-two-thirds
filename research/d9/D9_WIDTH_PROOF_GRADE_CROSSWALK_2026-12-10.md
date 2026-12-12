@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 35,779 / 12,341 / 0 in conservative credit, or 74.35% / 25.65% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 35,799 / 12,321 / 0 in conservative credit, or 74.40% / 25.60% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1264,3 +1264,7 @@ The [joint endpoint proof](D9_W6_DEEP_LEFT_10_OR_20_30_30_OR_40_ONE_FULL_MIXED_P
 ### Width 6: two pure windows per wing, only one wing with a shallow pure window, two full mixed (+280)
 
 The [one-shallow-wing proof](D9_W6_DOUBLE_FULL_ONE_SHALLOW_PURE_WING_PAPER_2026-12-12.md) uses a true 10 and any other pure left window against 02/02, 02/03, 02/04, 03/03, 03/04 (04/04 is inadmissible). At true 03 as the shorter right window only the 31/22 full pair remains. The audited endpoint estimate H≤8.27Z preserves the actual cut and signed wing moments, giving reserve ≥3.19Z. The source adds 70 keys per second left pure depth, including physical reflections, sorted-LF digest `ccf660d6a34dfa0d5e0d885437ee6576625ccb26561a72b31b848a8b031b2e33`. Current: 35,779 paper / 12,341 structured finite / 0 original-only of 48,120 (74.35%).
+
+### Width 6: true center, sole shallow opposite pure window, adjacent full mixed (+20)
+
+The [one-center endpoint proof](D9_W6_REAL_CENTER_SHALLOW_RIGHT_DEEP_LEFT_ADJACENT_FULL_PAPER_2026-12-12.md) retains the entire center weight, even though it forces the actual exterior sequence to separate. Adjacent full mixed pairs are treated together with a genuine 01 and two same-side deep/shallow pure labels; capacity drops 31 when both left depths are at least three. The independent check gives H≤5.68Z and reserve≥10.96Z. Exact 20-key source join has sorted-LF digest `d12e7aa9787aed89efb95c35639ed004fd9072aebf85b7073e1165029bce2cfc`; disjoint older named keys and source scopes. Current: 35,799 paper / 12,321 structured finite / 0 original-only of 48,120 (74.40%).
