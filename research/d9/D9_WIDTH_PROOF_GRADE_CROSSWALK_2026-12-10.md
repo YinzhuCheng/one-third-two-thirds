@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,756/52,234 verified paper (89.51258%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,760/52,234 verified paper (89.52024%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,899 / 33,221 / 0 in conservative credit, or 30.96% / 69.04% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -950,3 +950,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### C01 and equal left windows: multiple real overlap regions
 
 [The U2 cutoff theorem with the actual two-edge endpoint bound](./D9_W6_C01_EQUAL_LEFT_WINDOWS_MULTI_SPILL_PAPER_2026-12-12.md) preserves the different signed cutoff terms of all overlapping intervals. Of 308 exact depth-screened keys, 88 with equal depth one were already proved. The other 132+88 are disjoint and change grade. Paper **14,899/48,120 (30.96%)**, structured 33,221, original-only 0. The C01–C04 comparisons are instances of the same clipped integral, not four separate comparison principles.
+
+### v-first: two common minimal elements in the upper set
+
+[The equal-completion swap](./D9_W4_V_FIRST_TWO_COMMON_MINIMA_PAPER_2026-12-12.md) adds one fixed comparison and cancels the antisymmetric contribution under an actual same-mass interchange. The two singleton-prefix cases are handled separately. Independent membership and alias checks give +4 keys, 8 original aliases, with no overlap with the previous v-first paper banks. The saturated 420-key remainder does not satisfy this stronger common-successor hypothesis. Current v-first 174/2,501; overall width-four paper **46,760/52,234 (89.52024%)**, other 5,474 keys not yet completely classified.
