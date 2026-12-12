@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,498/52,234 verified paper (90.93311%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥46,993 verified paper (97.66%); 1,127 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,441 verified paper (98.59%); 679 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2006,3 +2006,9 @@ The [fixed two-comparison proof](D9_W4_THREE_MINIMA_MIDDLE_SINGLE_REAL_X_BEFORE_
 ### Width 6: disjoint basis extension, two already proved centered cohorts
 
 The [centered scope appendix](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#two-additional-reviewed-one-center-scopes) adds the actual bounded-coordinate-depth theorem (86 additional keys after anti-join) and the actual long-plus-balanced mixed theorem (96). The disjoint covered basis grows to **46,993/48,120 (97.66%)**, digest `3b4fa0a192c3a1993edf2bd6fe435365df29568dd0b7ce10acc916c6bfe3034b`; the current complement is 1,127 and need not all be mathematical gaps. A claimed full paper result in a historical summary without a recovered proof was not used for this bound.
+
+### Width 6: two new centered paper replacements, disjoint basis adds 448
+
+The [continuous Gamma-domain proof](D9_W6_TRUE_CENTER_SHORT_01_SHARED_CONTINUOUS_COFAC_PAPER_2026-12-12.md) takes the sign of fixed symbolic polynomials on actual geometric domains, not of every actual complete type. It removes the finite minimum over complete actual profile banks. True center and opposite 01 give full-path estimates H≤9.24Z or 9.025Z for the two specified high-span splits. Independent review reproduces the sign coefficients and actual endpoint budget. The source selectors match 160 and 100, both outside the preceding disjoint proof basis (union digest `8ae05ffa3ba796235d31f5aead059c8edd592bf9c3bb644a7b512327ac49a292`).
+
+The [directed four/five-mixed proof](D9_W6_ONE_TRUE_CENTER_FOUR_FIVE_MIXED_DIRECTED_RESIDUAL_PAPER_2026-12-12.md) independently establishes the entire previously summary-only one-real-center family. Keeping the signed mixed-pair residual in both directions gives H≤967Z/105. Of the 306 original keys, 188 are outside the previous basis (digest `277014474256dfe48cb688fa6716b6e3ad0a150fa15d03edc4c86680d60c8a2d`), not another historical +188. Exact updated disjoint basis **47,441/48,120 (98.59%)**, digest `cd2bd5301f68534f2cfdb5dc238a30fdd5ff4ead9037bb12d2e4482ae0907c60`; 679 outside the basis, some possibly with older paper methods. See the [reproducible basis](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md).
