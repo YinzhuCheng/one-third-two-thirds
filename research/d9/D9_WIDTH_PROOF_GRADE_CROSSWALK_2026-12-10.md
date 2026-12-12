@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 23,046 / 25,074 / 0 in conservative credit, or 47.89% / 52.11% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 23,936 / 24,184 / 0 in conservative credit, or 49.74% / 50.26% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1071,3 +1071,11 @@ The accepted width-six ledger is **23,046 paper; 25,074 structured finite; zero 
 [The first actual marked successor is the only cutoff needed](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md). Exterior moves do not change its rank in the fixed branch word; no comparison in the fixed score changes. This subsumes the isolated and single-successor cases without adding them again. Exact source: 74+131+92 new keys, 81+171+130 aliases, respectively for 2, 3, 4 actual marked successors; hashes and the proof are linked above. The 359 total keys of this family include 14+48 previously accepted. Independent analysis and original role matching were both checked.
 
 The conservative width-four formal paper rate is now 90.65%. All actual-branch-root cases covered by the selector are complete, not the remaining saturated roof shapes.
+
+### Two shallow mixed windows with three same-wing pure labels or one twin wing: +890
+
+[Three pure windows on one side and one opposite](D9_W6_TWO_SHALLOW_MIXED_THREE_PURE_SAME_WING_PAPER_2026-12-12.md) covers the actual 10/20/30 or 10/20/40 triple, opposite C01–C04, and two real shallow mixed labels, inclusive of no 11 and all true cutoffs. The three actual pure windows use a signed same-wing triangle on the original law. Reserve at least 1.528Z. Of 336 genuine source keys, 24 were already paperized in the actual 01/10/20/30 family; +312, sorted decimal LF digest `2c3ae348247271dfaac1231e32d65aca0bcdf8db1cdb626255187be9a2219699`.
+
+[One actual twin wing and one unequal pure wing, no true shallow pure anchor](D9_W6_TWO_SHALLOW_MIXED_TWIN_DISTINCT_NO_SHALLOW_ANCHOR_PAPER_2026-12-12.md) treats left twins of depth 2 or 3 and the opposing genuine depth pairs 2/3, 2/4, 3/4, up to physical dual. The actual tied and unequal pure families retain the cross-wing signed triangle, and the two exceptional endpoint combinations keep the true middle labels. Both middle orders are checked in the original comparison measure. Uniform reserve at least 0.118Z. Exact +578 keys, no old or exact-list overlap; sorted decimal LF digest `895bb16b6ec663a59010db6d1a6970e862a4357732ccf8cc7f18f1e929e8f4ef`.
+
+Current **23,936 paper; 24,184 structured finite; zero original-only** out of 48,120 (49.74%). No other shapes are credited in this increment.
