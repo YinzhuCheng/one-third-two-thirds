@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,289 / 38,831 / 0 in conservative credit, or 19.30% / 80.70% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,505 / 38,615 / 0 in conservative credit, or 19.75% / 80.25% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -505,7 +505,7 @@ The [audited fixed-path proof](./D9_W6_C03_X30_Y40_NET_HEADS_DRAFT_2026-12-11.md
 Sorted decimal LF SHA-256: `e03f1ff32b0d41a09d9d3c51d8a26743814a14ba584afaac722b592a6fad1e91`. At that checkpoint W6 grades were **9,141 paper / 38,979 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 03/10/Y (Y=20,30,40), all four prefixes: 528 original keys retain structured finite grade
+### Historical true 03/10/Y (Y=20,30,40) bank: 528 original keys (see later grade restorations)
 
 The [same independently reviewed cofactor proof](./D9_W6_TRUE_03_10_Y_FOUR_PREFIX_DRAFT_2026-12-11.md) covers all three real pure anchors, their three mixed companions, each genuine four-prefix exterior cut and physical dual. It uses exact fixed-path factorials and one net column price; the actual tie of 10 with the common mixed band remains in the weight. Strict uniform reserve 44023. From 720 source hits, 192 all-shallow are withheld. The remaining 528 genuine depth-four keys are disjoint from all previous paper batches; 176 in each Y family. This batch was initially counted as paper; independent revision found all 84 tape floors still use finite minima over actual mixed-window types, so the guard stands and the grade is structured finite.
 
@@ -744,3 +744,42 @@ Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e
 - 13,21,22: written 60979–60987 (1244/1344/1444/2244/2344/2444/3344/3444/4444); dual 79723–79731 (2234/2244/2334/2344/2444/3334/3344/3444/4444).
 
 Sorted decimal LF SHA-256: actual 22 (92) `ae121c3a7f7391cc54f567d2b0b3db6f52b88c5499bb34ea11dfeeee28f96cfa`; no actual 22 (78) `24505f664a43b40145b87737d608b6ebf32f35172c19f8a55773bee80ede3e69`; whole 170-bank `352cd6b2f703e637c015b95f55f186c266eb0e4f3d34ee111b73fc2276d431f1`. Hence the conservative W6 ledger becomes **9,289 paper / 38,831 structured finite / 0 original-only** of 48,120 (19.30% paper).
+
+
+### Actual K22 in true 03/10/Y: +216 screened original keys regain paper grade
+
+The [shared rate-eight K22 replacement](./D9_W6_TRUE_03_10_Y_FOUR_PREFIX_DRAFT_2026-12-11.md#actual-k22-a-common-rate-eight-separation-bound-and-three-true-shortened-tapes) was independently reconstructed on exact factorial support for both (i) a genuine deep left L21/31, and (ii) actual shallow L11. The same original path is retained over all four true tapes and the physical dual, with debt charged only on the genuine possible C outgoing edge in separation. The proof obtains (22Z_s/45) strict surplus by bounding the true shortened-tape masses and the named residuals, not by signing complete original types. The historical 528 bank now has **216 paper / 312 structured finite**.
+
+Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. Exact intersection with the historical 528 bank, anti-joined both to the early pinned pure union and all accepted later exact-key lists. Actual anchors in each row are C03,X10,Y; the listed L,R accompany actual K22. Each range of four IDs is in increasing correspondence with the actual listed cut order before taking the union.
+
+| L,R | Y | written IDs and cuts | physical-dual IDs and cuts |
+|---|---:|---|---|
+| 11,11 | 20 | 84038–84041 (3334/3344/3444/4444) | 19914–19917 (1444/2444/3444/4444) |
+| 11,11 | 30 | 84078–84081 (3334/3344/3444/4444) | 23205–23208 (1444/2444/3444/4444) |
+| 11,11 | 40 | 84086–84089 (3334/3344/3444/4444) | 25697–25700 (1444/2444/3444/4444) |
+| 11,12 | 20 | 84182–84185 (3334/3344/3444/4444) | 20169–20172 (1444/2444/3444/4444) |
+| 11,12 | 30 | 84222–84225 (3334/3344/3444/4444) | 23460–23463 (1444/2444/3444/4444) |
+| 11,12 | 40 | 84230–84233 (3334/3344/3444/4444) | 25952–25955 (1444/2444/3444/4444) |
+| 11,13 | 20 | 84294–84297 (3334/3344/3444/4444) | 20213–20216 (1444/2444/3444/4444) |
+| 11,13 | 30 | 84334–84337 (3334/3344/3444/4444) | 23504–23507 (1444/2444/3444/4444) |
+| 11,13 | 40 | 84342–84345 (3334/3344/3444/4444) | 25996–25999 (1444/2444/3444/4444) |
+| 21,11 | 20 | 84398–84401 (3334/3344/3444/4444) | 19996–19999 (1444/2444/3444/4444) |
+| 21,11 | 30 | 84478–84481 (3334/3344/3444/4444) | 23287–23290 (1444/2444/3444/4444) |
+| 21,11 | 40 | 84486–84489 (3334/3344/3444/4444) | 25779–25782 (1444/2444/3444/4444) |
+| 21,12 | 20 | 84878–84881 (3334/3344/3444/4444) | 20494–20497 (1444/2444/3444/4444) |
+| 21,12 | 30 | 84958–84961 (3334/3344/3444/4444) | 23785–23788 (1444/2444/3444/4444) |
+| 21,12 | 40 | 84966–84969 (3334/3344/3444/4444) | 26277–26280 (1444/2444/3444/4444) |
+| 21,13 | 20 | 85214–85217 (3334/3344/3444/4444) | 20538–20541 (1444/2444/3444/4444) |
+| 21,13 | 30 | 85294–85297 (3334/3344/3444/4444) | 23829–23832 (1444/2444/3444/4444) |
+| 21,13 | 40 | 85302–85305 (3334/3344/3444/4444) | 26321–26324 (1444/2444/3444/4444) |
+| 31,11 | 20 | 84422–84425 (3334/3344/3444/4444) | 20066–20069 (1444/2444/3444/4444) |
+| 31,11 | 30 | 84534–84537 (3334/3344/3444/4444) | 23357–23360 (1444/2444/3444/4444) |
+| 31,11 | 40 | 84546–84549 (3334/3344/3444/4444) | 25849–25852 (1444/2444/3444/4444) |
+| 31,12 | 20 | 84902–84905 (3334/3344/3444/4444) | 20737–20740 (1444/2444/3444/4444) |
+| 31,12 | 30 | 85014–85017 (3334/3344/3444/4444) | 24028–24031 (1444/2444/3444/4444) |
+| 31,12 | 40 | 85026–85029 (3334/3344/3444/4444) | 26520–26523 (1444/2444/3444/4444) |
+| 31,13 | 20 | 85238–85241 (3334/3344/3444/4444) | 20781–20784 (1444/2444/3444/4444) |
+| 31,13 | 30 | 85350–85353 (3334/3344/3444/4444) | 24072–24075 (1444/2444/3444/4444) |
+| 31,13 | 40 | 85362–85365 (3334/3344/3444/4444) | 26564–26567 (1444/2444/3444/4444) |
+
+Sorted decimal LF SHA-256: 144 deep `b8f39cd700c912e58dd86d08191f829a88e5873deeb8a5c55ba74f5e428be7e9`; 72 shallow `c209cbd92344f7665faf8a0bf22db9a82805518320da427b7e15ceb0b6ef5092`; combined 216 `71578cc057e2080186be81946b603230aa91ba214446dafb9bf6381f8f144e71`. Conservative W6 current **9,505 paper / 38,615 structured finite / 0 original-only** of 48,120 (19.75% paper). No non-22 shape receives credit in this entry.
