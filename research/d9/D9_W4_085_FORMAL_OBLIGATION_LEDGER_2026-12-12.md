@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 43,626 / 52,234 formal keys (83.52031%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 45,596 / 52,234 formal keys (87.29180%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,071 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -70,3 +70,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Two-element private stem: the residual bank is now paper
 
 [The independent first-step proof](./D9_W4_PRIVATE_STEM_THREE_MINIMA_PAPER_2026-12-12.md) uses Fishburn's deletion inequality and counts three equal-mass prefixes plus the remaining stopped words separately. The remaining 13,501 uncredited stem keys all have exactly three actual minimal tail elements; the old five bank digests reproduce and give a disjoint complement. Thus stem2 is entirely paper at 43,495/43,495. With 101 three-minima and 30 v-first keys already accepted, the frozen width-four ledger is **43,626/52,234 pure paper (83.52031%)**. The other 8,608 keys are not fully classified by grade. These are formal proof obligations, not a count or fraction of actual posets.
+
+### Three-minimum entrance: the first reference element has no private child
+
+[The exact deletion inequality](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md) applies to 1,970 previously uncredited formal keys (5,063 original aliases) with the full second-layer hypothesis. The three-minima subtotal is 2,071/4,672, and the overall frozen ledger is **45,596/52,234 paper (87.29180%)**. The other 6,638 obligations remain incompletely classified.
