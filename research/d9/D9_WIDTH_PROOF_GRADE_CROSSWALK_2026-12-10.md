@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 38,941 / 9,179 / 0 in conservative credit, or 80.92% / 19.08% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 39,041 / 9,079 / 0 in conservative credit, or 81.13% / 18.87% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1768,3 +1768,112 @@ Union digest `14088289eb07a0f8d385d595e9853f2465be26b671731e991167d277fc227331`.
 ### Width 6: four-plus-one true opposite 01, all single mixed types (+232)
 
 The [actual 01 theorem](D9_W6_FOUR_PURE_ONE_TRUE_OPPOSITE_01_SINGLE_MIXED_PAPER_2026-12-12.md) gives one price for all left pure shapes and all six real mixed choices subject to D9 capacity. True left 10 rules out one of the three possible exterior orders; in either case each mixed endpoint remains its own, not clipped to the pure 01. Independent audit confirms H≤7.11Z and reserve≥6.67Z. Exact source credit 488 gross minus 60 old floor minus 196 earlier named credits, net 232, sorted-LF digest `44a868194827af98986bf724d722c34e01f4b19a7fa0c1e28618c6fb7e0bf994`. Together with the separate 02–04 proof families this closes the mathematical no-00 four-plus-one single-mixed domain. Remaining explicit source-only withholds at this checkpoint are handled separately. Current: 38,941 paper / 9,179 structured finite / 0 original-only of 48,120 (80.92%).
+
+### Width 6: reconcile the remaining real dual-extreme single-mixed keys (+100), completing 4+1
+
+The 110 withheld keys from the [two- or three-10 single-mixed proof](D9_W6_FOUR_PURE_TWO_OR_THREE_10_REMAINING_SINGLE_MIXED_PAPER_2026-12-12.md) have sorted decimal LF digest `3128354c87ff68f2e6af4610ec932644cbfc5ac58e81db21f8b52305afd85fe1`. The old repeated-shallow perturbation proof already credited ten real keys: 12138, 12139, 12140, 12141, 12142, 111398, 111399, 111400, 111401, 111402. These are removed; no other published paper cohort intersects the remainder. This exact previously withheld net set has digest `44d6da958d879bbe597ff0dbe13b54c5b2d6179274c104ffdb230199df11278d`.
+
+The full original no-00 4+1 single-mixed family is now exactly closed: 3,994 keys, with sorted-LF digest `e9a0c18efcd03befc24bd883c4fd49572b23e4be97ac43d2d6ee023600d4f61b`. The independently rejoined disjoint partition is 546 original pure-floor keys, 206 other older paper credits, and 3,242 keys from the new proof collection. The original pure floor includes all 168 genuine four-10 cases, so no additional counting is needed for those. An explicit set union of the eleven disjoint components is the pinned 3,994-key set with no missing or extra key. The aggregate is not another increment. Current: 39,041 paper / 9,079 structured finite / 0 original-only of 48,120 (81.13%).
+
+```text
+12150
+12151
+12152
+12153
+12154
+12162
+12163
+12164
+12165
+12166
+12189
+12190
+12191
+12192
+12193
+12198
+12199
+12200
+12201
+12202
+12215
+12216
+12217
+12218
+12219
+13117
+13118
+13119
+13120
+13121
+13153
+13154
+13155
+13156
+13157
+13170
+13171
+13172
+13173
+13174
+13952
+13953
+13954
+13955
+13956
+13969
+13970
+13971
+13972
+13973
+111438
+111439
+111440
+111441
+111442
+111473
+111474
+111475
+111476
+111477
+111528
+111529
+111530
+111531
+111532
+111548
+111549
+111550
+111551
+111552
+111573
+111574
+111575
+111576
+111577
+112048
+112049
+112050
+112051
+112052
+112108
+112109
+112110
+112111
+112112
+112198
+112199
+112200
+112201
+112202
+112223
+112224
+112225
+112226
+112227
+112338
+112339
+112340
+112341
+112342
+```
