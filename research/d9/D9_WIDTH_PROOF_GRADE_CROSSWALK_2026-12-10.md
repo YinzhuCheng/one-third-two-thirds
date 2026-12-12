@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,847 / 39,273 / 0 in conservative credit, or 18.39% / 81.61% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,899 / 39,221 / 0 in conservative credit, or 18.49% / 81.51% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -676,3 +676,15 @@ Sorted decimal LF SHA-256: `2c3e1d835e5e7e6effd3311d37c638a679e2096c815b92c149d6
 Pinned `packet[0].records[352]` has masks `(0,0,1,1,3,7,23,39,39)` and exactly three original mode-0 references. Its first two literals have exactly the same pointwise native score; a historical r4 label does not name a fourth original reference in this row. The [corrected full r3 proof](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md) uses the true score `3(43+54+76+68)-4`, two genuine antichain gates, and the same 6/7/8 roof signs. Independent rank reconstruction replaces the canonical far-4/near-5 local credit 28 by 22, then plugs the resulting common-roof account into two harmless scalar cutoff seams. The complete inverse signed reserve has minimum lower bound 109; the shared favorable pool is positive at every true real-6 rank. r3 is paper-grade, with no implication yet made for the common r1/r2 score. #498 11/11 and #499 10/10 remain distinct completed source-native rows.
 
 **09:24 JST rotation, Dec 12: native #352 reaches 3/3 paper.** [The identical r1/r2 score and full independent acceptance](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references) use the true rank-segment cofactor and disjoint fixed-6 roof reserves, including the $B=0$ seam. This is one shared proof for two literal references, not two independent kernels. The separately audited r3 stays closed. W6 is unchanged at 8,847 of 48,120.
+
+
+### True 03/20/40 with two left-bearing names: 52 further paper restorations
+
+The independently reconstructed [fixed named prices and signed coefficient proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#fixed-named-prices-and-a-signed-coefficient-proof-for-the-two-left-bearing-room) proves the room with actual (K=21,L=31,R=11,12,13) and physical dual, by combining the two real R layers before evaluating the score and charging the actual R head once above X's row price. The same fixed path is used across the actual cut; the separation margin is at least 9Z_sep/100 after all crossed debts. The coefficient argument uses no whole-type optimizer or per-key sign minimum.
+
+The pinned source models_w6.tsv digest is `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. Exact original-key intersection with the prior structured 328 bank gives 52 keys, with no overlap with the pinned early paper union or other current credited lists:
+- actual R11: written 88597–88603 with true cuts 2334/2344/2444/3334/3344/3444/4444; dual 50240–50246 with cuts 1344/1444/2344/2444/3344/3444/4444.
+- actual R12: written 91817–91825 with true cuts 2234/2244/2334/2344/2444/3334/3344/3444/4444; dual 51049–51057 with cuts 1244/1344/1444/2244/2344/2444/3344/3444/4444.
+- actual R13: written 94410–94419 with true cuts 2224/2234/2244/2334/2344/2444/3334/3344/3444/4444; dual 51105–51114 with cuts 1144/1244/1344/1444/2244/2344/2444/3344/3444/4444.
+
+Sorted decimal LF digest: `71dd34c1f2e719ffc285f00d95c267a159911a9c089058e8f4578ba4e070c7ce`. The mathematically covered second 21 in place of 31 has another 52 source hits outside this previously accepted bank; these are deliberately not counted. Of the old 328 bank, 108 have paper replacements and 220 still retain the finite guard. The audited W6 checkpoint is **8,899 paper / 39,221 structured finite / 0 original-only** of 48,120.
