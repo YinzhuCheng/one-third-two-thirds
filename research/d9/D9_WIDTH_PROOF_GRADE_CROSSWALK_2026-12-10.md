@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 27,984 / 20,136 / 0 in conservative credit, or 58.15% / 41.85% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 28,236 / 19,884 / 0 in conservative credit, or 58.68% / 41.32% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1120,4 +1120,9 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 
 ### True twin 10, a third pure depth 2–4 and exactly one full mixed: +756 paper keys
 
-[The uniform comparison proof](D9_W6_TWO_REAL_10_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains the true interval overlap of full 31, correctly distinguishes the shallow mixed role, and prices the actual four internal vertices of the same path. Strict reserve at least 1.63Z; for the actual third depth 2 reserve at least 5.68Z. Independent true-moment audits agree. Source: 252 each for actual third pure 20,30,40, 756 disjoint from the earlier paper cohorts. Exact source digest `bcb65350d88899498c1c60e6f6e0bd47d13bca4edc0252696081e9f61a3cefdc`, keys in proof. A third real 10 is not included. Current: **27,984 paper, 20,136 structured finite, zero original-only** of 48,120 (58.15%).
+[The uniform comparison proof](D9_W6_TWO_REAL_10_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains the true interval overlap of full 31, correctly distinguishes the shallow mixed role, and prices the actual four internal vertices of the same path. Strict reserve at least 1.63Z; for the actual third depth 2 reserve at least 5.68Z. Independent true-moment audits agree. Source: 252 each for actual third pure 20,30,40, 756 disjoint from the earlier paper cohorts. Exact source digest `bcb65350d88899498c1c60e6f6e0bd47d13bca4edc0252696081e9f61a3cefdc`, keys in proof. A third real 10 is not included. At the previous checkpoint: **27,984 paper, 20,136 structured finite, zero original-only** of 48,120 (58.15%).
+
+
+### Three actual 10 pure labels and exactly one full mixed: +252 paper keys
+
+[The extended real twin-10 theorem](D9_W6_TWO_REAL_10_ONE_FULL_MIXED_PAPER_2026-12-12.md) keeps all three equal intervals separate in the measure and path. For each applicable comparison the third real 10 is the spectator, and the [L2,L3] piece is removed from that one factor, retaining its possible overlap with the full mixed window. A pure-pure interior comparison vanishes; actual end weight and its price are retained. Independent review gives H/Z≤7.20 and reserve ≥6.40Z. Source: 252 exact keys (36/54/72/90 per opposite depth), disjoint from the frozen old floor and other mixed-depth or pure-triple shapes. All four third depths of this true twin-10 one-full family are now covered: 1,008 keys, not a new increment. Current: **28,236 paper, 19,884 structured finite, zero original-only** of 48,120 (58.68%).
