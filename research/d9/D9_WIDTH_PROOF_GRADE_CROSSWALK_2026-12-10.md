@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥27,589/52,234 verified paper (52.81809%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥29,191/52,234 verified paper (55.88506%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 11,209 / 36,911 / 0 in conservative credit, or 23.29% / 76.71% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -890,3 +890,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Width six: X20 transfer when L3 is before U1
 
 [The fixed comparison bound](./D9_W6_C04_X20_WITH_L3_BEFORE_U1_PAPER_2026-12-12.md) uses the same integrated C04 moment, with X20's actual deeper left endpoint. Under the real q1≥3 condition there are 220 new source keys for actual Y30 and 220 for Y40, physical dual included. Independent named moment calculations give reserve at least 349Z/1000 without a configured-cut check. The sorted-LF 440-key digest is d5cde83230374442ccfe65615bcd9e0142edebd771286500c6086c729bf0bfbc. Current **11,209 paper / 36,911 structured finite / 0 original-only** out of 48,120 (23.29% paper). No credit for the original q1=2 case in this update.
+
+### Simultaneous insertion: 1,602 disjoint paper replacements
+
+[The simultaneous-insertion theorem](./D9_W4_STEM2_SIMULTANEOUS_INSERTION_PAPER_2026-12-12.md) conditions on the remaining word after removing b and the first tail element x. It keeps both orders in a common insertion gap and bounds the late contribution by the original degree-nine capacity. Independent review confirmed 805 least-element and 797 two-minima keys at tail incomparable degree at least four, with prior low-rank keys removed; sorted tuple-LF digest 072ae262246f010e0634322c79dbad1677b81e38555b1cc033472aa206978246. The current conservative formal ledger has **29,191 / 52,234 paper keys (55.88506%)**, of which 29,060 are in stem2. The denominator and actual ambient coverage claim are unchanged.
