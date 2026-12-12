@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,240/52,234 verified paper (92.35364%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,398/52,234 verified paper (92.65612%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2044,3 +2044,7 @@ The last 122 originals join via the [one-true-center, one-mixed, shallow-wing th
 ### Width 4: two complementary single-private gates (+194 and +96)
 
 The [fixed inverse for true c-supported e](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_SUPPORT_FIXED_DC_PAPER_2026-12-12.md) proves Pr(c<d)>1/3 on the fixed induced order `abdce`; both actual parent types share one analytic rank bound. Independent source replay gives 210 gross less the 16 old four-mark stopping keys, hence 194 keys and 407 complete aliases. The [sole-c-qualified fixed three-inverse proof](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_ABC_FIRST_C_QUALIFIED_PAPER_2026-12-12.md) uses (5,3,2) and covers both authentic extra-parent masks and both blocker orders. Source replay gives 220 gross less 124 old single-blocker keys, net 96 complete keys and 192 aliases. These increments are mutually disjoint (the former requires d before c, the latter c before d). Three_minima now **4,093/4,672**; frozen width-four paper floor **48,240/52,234 (92.35%)**. The other 3,994 keys are outside this verified floor, not necessarily mathematical gaps.
+
+### Width 4: same fixed inverse with d before b (+158)
+
+The [same one-pair theorem](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_SUPPORT_FIXED_DC_PAPER_2026-12-12.md#application-to-the-original-induced-order-adbce) uses only that the original comparison is d before c; it therefore applies to the distinct original `adbce` projection. Independent proof and source replay give 158 new normalized keys, 325 complete aliases, no overlap with the old floor or either intervening single-private result. Sorted tuple-comma-LF SHA-256 `a527d2ead73acfe0748b68e67735662d0790c075e0e3f751527e19328b16c843`. The two projections together contribute 352 original obligations for one theorem. Three_minima **4,251/4,672**; total **48,398/52,234 (92.66%)**. Remaining outside verified paper floor: 3,836.
