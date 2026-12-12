@@ -23,7 +23,7 @@ Actual 30 and 40 fill \(n_3+f_3+f_4\le2\), so in that case remove 31 from every 
 
 On tape \(j\), give every actual named window \(ab\) the interval of integers \([\mathrm{pos}(L_{4-a}),\mathrm{pos}(U_{b+1})-1]\), with \(\mathrm{pos}(L_0)=0,\mathrm{pos}(U_5)=9\). For a nested list take its minimum interval as atom 0 and each successive set difference as atom 1 or 2. Choose one atom for each name (a singleton list has only atom 0). The simultaneous atom's \(Z\) is \(\sum_{\mathbf g}\prod_m n_m!\) over that atom's allowed gaps; \(M_{ij}\) uses the same summand times \(\mathrm{sgn}(g_j-g_i)\). Equivalently insert names in the displayed role order, multiplying by \(n_m+1\) at each insertion in gap \(m\). Empty atoms contribute zero. There is no deletion of a spectator factor. Replace each active label's single interval by \(I^0+uI^1+vI^2\), meaning a slot weight with \(0\le v\le u\le1\). Recombining the atom moments gives a common multilinear \((Z,M)\); ties have signed mean zero and retain their full factorial count.
 
-Write \(d_i=M_{iY}\), \(r_{ij}=M_{ij}+d_i-d_j\). Below are the exact local comparisons, for each named role in the indicated domain:
+Write \(d_i=M_{Yi}\), \(r_{ij}=M_{ij}+d_i-d_j\). Below are the exact local comparisons, for each named role in the indicated domain:
 * P: \(23Z-30d_C\ge0\) at separation; \(6Z-6d_C\ge0\) otherwise.
 * O: \(d_i\ge0,\ d_C-d_i\ge0\) for all six roles.
 * X: \(-r_{iX}\ge0\) for C and the three mixed names; \(r_{YX}=0\).
