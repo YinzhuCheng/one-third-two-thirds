@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,526/52,234 verified paper (90.98671%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,555 verified paper (98.83%); 565 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥47,577 verified paper (98.87%); 543 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2020,3 +2020,7 @@ The [fixed three-inverse proof](D9_W4_THREE_MINIMA_MIDDLE_SINGLE_REAL_X_AFTER_C_
 ### Width 6: rejoin 114 already proved centered originals, not a new inequality
 
 The [exact rejoin appendix](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#exact-later-rejoin-of-114-prior-paper-keys) restores 24,70,8,12 old mathematically proved source originals outside the preceding 47,441-key basis. They are attached respectively to the actual one-mixed shared-slot construction, the two genuine same-wing slots and re-priced actual 21, the actual 31/13 shallow opposite-long theorem, and its two real split-pure extensions. Exact disjoint filter and sorted-LF digest `50b70dd8030ec00510209b61139d6e5e39f2fa27d2a6a4d5c8c041834458a201`. Current conservative basis **47,555/48,120 (98.83%)** with 565 outside. No prior paper proof is removed and no historic old-source increment is counted twice in this disjoint reconstruction.
+
+### Width 6: final 22 zero-mixed originals, now including a genuine center (+22)
+
+The [pure-wing overlap and fixed-path proof](D9_W6_ONE_TRUE_CENTER_ALL_PURE_SHALLOW_WING_PAPER_2026-12-12.md) retains all true factors and the common-shell collision, giving a within-wing remainder at most 1/7 and positive cross-wing price at most 1/5. The actual central slot prevents the three remaining edges from all pointing right-to-left, and the bound is H≤319Z/35. Audited 22 originals with no old-basis overlap, sorted LF digest `284b450de4e8277a7a977b9a4c36d21300872d9c77231797d9589e11704214d3`. This exhausts the exact source zero-mixed sector. New disjoint paper lower bound **47,577/48,120 (98.87%)**; 543 outside the current explicit basis, digest `4f97c50ddae189bc27f76fb8c6554f315f064504e3f2ec9022b3e5b767c9b726`.
