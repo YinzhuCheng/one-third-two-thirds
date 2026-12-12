@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥29,191/52,234 verified paper (55.88506%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥30,125/52,234 verified paper (57.67316%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 12,063 / 36,057 / 0 in conservative credit, or 25.07% / 74.93% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -906,3 +906,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### C04/X30/Y40: the remaining two exterior cutoff sectors
 
 [The all-exterior-order comparison proof](./D9_W6_C04_X30_ALL_EXTERIOR_ORDERS_PAPER_2026-12-12.md) uses the genuine locations of L2,L3 and the integrated L4/C04 moment. Its fixed comparison coefficient inequalities were independently reproduced, including genuine end-edge bounds and the comparison of both orders of the two middle labels when needed. The positive reserve is at least Z/25. Book 120+120 previously structured keys; the old 110-key first-order sector is not counted again. The entire 350-key screened X30/Y40 bank now has a paper proof. Current **12,063 / 48,120 paper (25.07%)**, 36,057 structured finite, 0 original-only.
+
+### Isolated element below every private successor of the first tail element
+
+[The two-comparison insertion bounds](./D9_W4_STEM2_ISOLATED_BELOW_PRIVATE_SUCCESSORS_PAPER_2026-12-12.md) resolve 934 more actual proof keys of the chain-plus-isolated tail shape. The isolated element is below every actual private successor of the first tail element. Both possible fixed reference directions are covered, with original joint insertion weights and full exterior degree capacity. Disjoint-source digest 118127c9d3f2e01826003e568a9207f825dd8727121857506a8a545eed454be0. Current conservative **30,125 / 52,234 formal paper keys (57.67316%)**, including 29,994 stem2 keys. Of the 6,415 previously remaining keys of this exact three-element shape, 5,481 lack the new hypothesis. No assumption about actual outer comparabilities was used to define this source gain.
