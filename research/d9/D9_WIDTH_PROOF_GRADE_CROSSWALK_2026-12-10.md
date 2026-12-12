@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥29/52,234 verified paper (0.05552% baseline); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥20,882/52,234 verified paper (39.97779%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,169 / 37,951 / 0 in conservative credit, or 21.13% / 78.87% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -28,7 +28,7 @@ The [reproducible 085 v-first denominator](./D9_W4_085_FORMAL_OBLIGATION_LEDGER_
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has all three replacements: 2/3 paper (r1/r3) and 1/3 independently structured finite (r2). These are source-native reference counts, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 now has all three original references pure paper, after independent review of literal r2. These are source-native reference counts, not a whole-width fraction.
 
 ### Chronological audit log
 
@@ -866,3 +866,7 @@ The [named local signed envelope](./D9_W6_TRUE_C01_DEEP_PURE_PARTIAL_TENSOR_PAPE
 ### Native #353 literal r3: small sign table retired
 
 The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_2026-12-12.md) was independently checked. It preserves native `012345867 / mode 0 / [[5,1],[12,2],[14,1]]`, actual (4<8), independent (h_4,h_5), and the original score. In the a=5 seam one actual bottom reserve pays all eligible rank debts jointly, with minimum lower margin 291 in that seam. This supersedes the earlier structured entry only for r3. Native #353 is now **2/3 paper, 1/3 structured finite**, with no ambient width-4 percentage inferred.
+
+### Width-four formal ledger: stem2 first tail and literal #353 closeout
+
+[First-tail theorem](./D9_W4_STEM2_FIRST_TAIL_TWO_INCOMPARABLES_PAPER_2026-12-12.md) replaces the finite bank on 20,852 actual native reference keys in the fixed formal stem2 denominator. The independent join uses natural tail predecessor masks, no overlap with the v-first reference tree. [Literal #353 r2](./D9_W4_NATIVE_353_R2_SYMBOLIC_ROOT_BANK_PAPER_2026-12-12.md) removes both its coarse cutoff budget and the five retained cutoff rooms by symbolic actual root caps, with minimum verified margin 23, adding one v-first key. Baseline 29 becomes **20,882 / 52,234 formal proof keys (39.97779%)**; no claim of ambient poset percentage. Unlinked work remains ungraded, not original-only. Width 6 pure paper unchanged.
