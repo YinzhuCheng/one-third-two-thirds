@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 47,351 / 52,234 formal keys (90.65168%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 565 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 47,354 / 52,234 formal keys (90.65743%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 568 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -118,3 +118,8 @@ The complete source filter gives 14 normalized keys and 16 aliases, all in the f
 [The first actual marked successor is the only cutoff needed](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md). Exterior moves do not change its rank in the fixed branch word; no comparison in the fixed score changes. This subsumes the isolated and single-successor cases without adding them again. Exact source: 74+131+92 new keys, 81+171+130 aliases, respectively for 2, 3, 4 actual marked successors; hashes and the proof are linked above. The 359 total keys of this family include 14+48 previously accepted. Independent analysis and original role matching were both checked.
 
 The general first-marked-successor theorem covers the previous rows and adds 297 distinct formal v-first obligations; active v-first 565/2,501, overall 47,351 of 52,234, ungraded 4,883.
+
+
+## Native record 984: three fixed-comparison obligations
+
+[The complete pure paper proof](D9_W4_NATIVE984_TWO_FIXED_COMPARISONS_PAPER_2026-12-12.md) covers the exact marked ideal and the original two strict comparisons, not other masks. Frozen (phase,cid,ri) = (0,985,1/2/3) (literal zero-based records[984]); three canonical keys have three singleton aliases, digest `0b6425297f2194ee3d4930789efa065c45fbcddf25075e11f88d9160a3141150`. Disjoint from the preceding 359 keys with one true dominating roof root: the actual s-only successor is incomparable with r, not above it. New v-first conservative subtotal 568/2501; overall 47,354/52,234 (90.66%), other 4,880 not fully graded.
