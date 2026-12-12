@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,969 / 52,234 formal keys (89.92036%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, and one four-minimum standalone. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Current conservative paper credit: at least 46,989 / 52,234 formal keys (89.95865%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, three_leaf 20 / 153, and one four-minimum standalone. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -94,3 +94,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Full release of four prescribed marks across three source banks
 
 [The fixed-reference stopping proof and terminal insertion argument](./D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md) preserve all actual predecessor sets and original unequal completion weights. The real lower ideal and, only where needed, actual terminal exhaustion were verified in each source. Independent alias checks give +117 three_minima, +60 two_chain, and +32 v-first, for +209 distinct keys. The active counts are stem2 43,495, three_minima 3,207, two_chain 60, v-first 206, and the four-minimum standalone obligation 1. Total **46,969/52,234 pure paper (89.92036%)**; 5,265 not yet completely graded. No change to the frozen denominator.
+
+### The three-leaf score obligations
+
+[The real insertion and release bounds](./D9_W4_THREE_LEAF_REAL_TERMINAL_AND_FOUR_MARK_PAPER_2026-12-12.md) cover all 13 genuine mode-1 score obligations and seven distinct mode-0 obligations. The original initial fixed-reference certificate is a separate dependency and was not retired. Full source aliases and both exact selectors were independently checked. Net +20, giving three_leaf 20/153, overall **46,989/52,234 paper (89.95865%)**, and 5,245 formal obligations not completely classified by grade.
