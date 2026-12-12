@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥23,512/52,234 verified paper (45.01283%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥27,589/52,234 verified paper (52.81809%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,769 / 37,351 / 0 in conservative credit, or 22.38% / 77.62% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -882,3 +882,7 @@ The [symbolic rank-debt proof](./D9_W4_NATIVE_353_R3_SYMBOLIC_RANK_DEBT_PAPER_20
 ### C04/X10 actual Y40: 220 further paper replacements
 
 The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2026-12-12.md) now covers Y40 in all four rooms. The right-shell interpolant uses an explicitly endpoint-preserving quadratic representative when a cubic occurs, and an independent review using the exact cubic coefficients gives positive lower bounds. In room 1 the C-column charge as true tail uses weight 5, and the single R-column charge is paid once. True reserve at least Z/4. Source exact 220 disjoint screened keys, sorted LF b6279b195844c19fe84ea649bfa9553ee0b0273ba2862178248a337823570fa1. C04/X10 Y20/Y30/Y40 now contributes 600 paper upgrades total (380 already recorded + 220). Live **10,769 paper / 37,351 structured finite / 0 original-only** of 48,120 (22.38% paper).
+
+### Order-ideal bound for the first tail element: 4,077 paper replacements
+
+[The fixed-comparison insertion inequality](./D9_W4_STEM2_IDEAL_BEFORE_FIRST_TAIL_PAPER_2026-12-12.md) covers two three-element shapes of the incomparable ideal of the first tail element. A least element accounts for 1,909 new keys; two minima sharing a common upper element account for 2,168. Both are disjoint from previously accepted lower-degree and low-rank cases. Sorted tuple digest 862f0a6d2a695f53e1d6dc22b8ed26bb1933d67dba47addb60c803632f553fbb. This gives **27,589 paper / 52,234 formal keys (52.81809%)**, with 24,645 not wholly classified. The 6,415 remaining three-incomparable keys in that branch have a two-element chain and an isolated element; the three-element antichain is not allowed by the true width restriction.
