@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,969/52,234 verified paper (89.92036%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,989/52,234 verified paper (89.95865%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,755 / 31,365 / 0 in conservative credit, or 34.82% / 65.18% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -982,3 +982,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Four mixed windows with 04 and 10: the four C04 pure counterparts are paper
 
 [The genuine shortened-left-window proof](./D9_W6_C04_X10_FOUR_MIXED_FIXED_PRICE_PAPER_2026-12-12.md) keeps only the true I=J=0 exterior chart. The row and two real endpoint comparisons were independently reproduced under the short-window weights. Source upgrade +250, sorted decimal LF digest `585d3021c33ecdff3d47fe6bf546c370c0434c98af79a92f02018d75a8371b75`. The four actual-pair banks 04/10, /20, /30, /40 now total **1,856 mutually disjoint paper keys** within the retained class with four mixed windows and at least one depth-four mixed window. Current **16,755/48,120 paper (34.82%)**, 31,365 structured finite, 0 original-only. No conclusion here for other right-pure depths or all-shallow tuples.
+
+### The three-leaf score obligations
+
+[The real insertion and release bounds](./D9_W4_THREE_LEAF_REAL_TERMINAL_AND_FOUR_MARK_PAPER_2026-12-12.md) cover all 13 genuine mode-1 score obligations and seven distinct mode-0 obligations. The original initial fixed-reference certificate is a separate dependency and was not retired. Full source aliases and both exact selectors were independently checked. Net +20, giving three_leaf 20/153, overall **46,989/52,234 paper (89.95865%)**, and 5,245 formal obligations not completely classified by grade.
