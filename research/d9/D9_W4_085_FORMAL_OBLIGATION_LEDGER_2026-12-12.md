@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,760 / 52,234 formal keys (89.52024%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 3,090 / 4,672, v-first 174 / 2,501, and the one four-minimum standalone obligation. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 46,969 / 52,234 formal keys (89.92036%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 206 / 2,501, and one four-minimum standalone. This measures replaced proof obligations, not the proportion of actual D9 posets.
 
 ## Coverage contract
 
@@ -90,3 +90,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### v-first: two common minimal elements in the upper set
 
 [The equal-completion swap](./D9_W4_V_FIRST_TWO_COMMON_MINIMA_PAPER_2026-12-12.md) adds one fixed comparison and cancels the antisymmetric contribution under an actual same-mass interchange. The two singleton-prefix cases are handled separately. Independent membership and alias checks give +4 keys, 8 original aliases, with no overlap with the previous v-first paper banks. The saturated 420-key remainder does not satisfy this stronger common-successor hypothesis. Current v-first 174/2,501; overall width-four paper **46,760/52,234 (89.52024%)**, other 5,474 keys not yet completely classified.
+
+### Full release of four prescribed marks across three source banks
+
+[The fixed-reference stopping proof and terminal insertion argument](./D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md) preserve all actual predecessor sets and original unequal completion weights. The real lower ideal and, only where needed, actual terminal exhaustion were verified in each source. Independent alias checks give +117 three_minima, +60 two_chain, and +32 v-first, for +209 distinct keys. The active counts are stem2 43,495, three_minima 3,207, two_chain 60, v-first 206, and the four-minimum standalone obligation 1. Total **46,969/52,234 pure paper (89.92036%)**; 5,265 not yet completely graded. No change to the frozen denominator.
