@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 39,041 / 9,079 / 0 in conservative credit, or 81.13% / 18.87% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 39,985 / 8,135 / 0 in conservative credit, or 83.09% / 16.91% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1877,3 +1877,7 @@ The full original no-00 4+1 single-mixed family is now exactly closed: 3,994 key
 112341
 112342
 ```
+
+### Width 6: nonshallow pure 3+2, one shallow mixed (+944)
+
+The [bilateral signed endpoint proof](D9_W6_THREE_TWO_ALL_NONSHALLOW_PURE_ONE_SHALLOW_MIXED_PAPER_2026-12-12.md) retains the two genuine wing residuals under one measure (both may be positive). The real shorter right pure window 02 or 03 determines the price constants, not a new path. Independent check gives H≤8.98Z/9.18Z and strict reserve≥1.06Z/0.46Z. From 1,030 pinned original keys, subtract the 86-key original pure-floor intersection, leaving 944; earlier whole-key mathematical scopes and other explicit ID credits are disjoint. The 172 true double extremes here do not require any older structured certificate, and do not intersect the repeated-shallow whole-key cohort. Net sorted-LF digest `61f365265f3359569fcdd68abe5c27e051547e1ee5b57fc87b67bbe27f61a8ce`. Current: 39,985 paper / 8,135 structured finite / 0 original-only of 48,120 (83.09%).
