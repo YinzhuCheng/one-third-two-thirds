@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,400 / 52,234 formal keys (88.83103%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,875 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 46,540 / 52,234 formal keys (89.09905%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,875 / 4,672, and v-first 170 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -78,3 +78,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Single private child and a common second-layer predecessor
 
 [Exchange the two original minima on the same extension](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md#companion-bound-the-first-reference-element-has-one-private-child). The unique private child bounds the first minimum's unshared successors, and the original fixed majority order contradicts the injection. The disjoint increase is 804 raw-key-normalized obligations, with 1,574 original aliases. Total three-minima paper coverage is 2,875/4,672, and width-four paper coverage is **46,400/52,234 (88.83103%)**; 5,834 obligations remain incompletely classified.
+
+### v-first: one directional blocker and a common upper set with a least element
+
+[Two fixed-reference paper bounds](./D9_W4_V_FIRST_BLOCKER_AND_LEAST_UPPER_ELEMENT_PAPER_2026-12-12.md) preserve the original lower ideal, the source's genuine exhaustion conditions, and the actual completion multiplicities. The two independently checked joins select 53 and 88 keys, with one shared key and no overlap with the 30 previously credited. Net +140; v-first paper subtotal **170/2,501**. Overall frozen width-four ledger **46,540/52,234 pure paper (89.09905%)**, with 5,694 obligations not yet completely classified by grade.
