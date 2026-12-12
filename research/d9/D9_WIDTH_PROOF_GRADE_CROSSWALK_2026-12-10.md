@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,737 / 16,383 / 0 in conservative credit, or 65.95% / 34.05% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,893 / 16,227 / 0 in conservative credit, or 66.28% / 33.72% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1225,3 +1225,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure, double-full mixed, left double 10 plus any true pure and right 01/02 (+120)
 
 [Audited common named endpoint price](D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md) charges each missing middle incidence and each true endpoint exactly once. Real R01/R02 cuts differ but 13 retains U4 in both. H≤8.30Z, strict reserve≥3.10Z. Net 120 new normalized original keys (48/72), sorted decimal LF digest `54fbcf8506dcf988bc6b41a5afdae30f97edc1e4523f52a186b0857d5f4c6434`. Complete family with prior long-right cases: 336 distinct keys, subtotal not added again. Current 31,737 paper / 16,383 structured finite / 0 original-only (65.95%).
+
+
+### Three distinct left pure windows 10/20/30 or 10/20/40, one right, double-full (+156)
+
+[Positive pure chord and an endpoint price valid for all actual ends](D9_W6_DUAL_FULL_LEFT_10_20_30_OR_40_ALL_RIGHT_PAPER_2026-12-12.md), independently reviewed. One true six-window law retains the nonzero pure left chord and the actual full 13 tail. H≤9.06Z and strict reserve at least 0.82Z. 168 matched; 12 duplicate the older 01/10/20/30 true two-shell credit, so exactly 156 net. New sorted decimal LF digest `21901748df263a734a8d99fffbab501a4945db0b066e4ba7b0db4bc7786df547`. Current 31,893 paper / 16,227 structured finite / zero original-only (66.28%).
