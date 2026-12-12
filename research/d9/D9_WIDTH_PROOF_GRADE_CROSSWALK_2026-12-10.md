@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,434/52,234 verified paper (90.81058%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 43,689 / 4,431 / 0 in conservative credit, or 90.79% / 9.21% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -1897,3 +1897,7 @@ The [true short-wing theorem](D9_W6_THREE_TWO_SHORT_WING_TRUE_01_ONE_MIXED_PAPER
 ### Width 6: pure 3+2, two or three true 10 on the longer wing, one mixed (+676)
 
 The [remaining single-mixed proof](D9_W6_THREE_TWO_LONG_WING_REPEATED_10_ONE_MIXED_PAPER_2026-12-12.md) retains each named 10 with its own mass, even when their shared left chord vanishes and the opposite chord is positive. The common true endpoint estimate for both shallow and full mixed gives independently audited H≤8.32Z and reserve≥3.04Z. Gross752 minus 76 exact original floor, no other overlap, net676 including actual dual extremes, sorted-LF digest `3891b6648da6cef5447a522dc8d4d77a0fd00cfa3395bcac1d8e70d12de75bb6`. The pinned entire no-00 three-plus-two sole-mixed family now closes exactly: 4,946 keys, digest `df9e52a99d11cf775ee84aecb66ae5a850a388fae387302ceb2da18959bde478`, disjoint partition 298 initial pure floor plus recent gains 944, 712, 872, 1,444, and 676. The subtotal is not an additional increment. Current: 43,689 paper / 4,431 structured finite / 0 original-only of 48,120 (90.79%).
+
+### Width 4: three minima, two genuine private children, fixed projected order a,b,c,d,e (+80)
+
+The [five-mark signed-simplex proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABCDE_PAPER_2026-12-12.md) compares the four actual induced reference inversions with fixed weights 10,6,6,3. The portion after the first true exterior coordinate already forces the first inversion; the remainder has a common homogeneous signed moment and is positive on the entire actual rank-difference simplex. The proof is independently audited, not a cutoff sign scan. The real second layer aside from the two genuine a-only children is above b. Requires c genuinely before both children on the fixed original reference. Exact frozen anti-join, applied to every represented alias, found 80 disjoint keys (246 aliases) and no partial keys, sorted comma-numeric LF digest `c28663b6223f743df7b6388fbd37189384669a33332c73b5a35567b712161746`. The preceding three_minima total 3,207 rises to 3,287/4,672; overall **47,434/52,234 (90.81%)**. The separate c-middle and c-last projections are not promoted.
