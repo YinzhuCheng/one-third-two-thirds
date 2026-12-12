@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,632/52,234 verified paper (93.10411%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,687/52,234 verified paper (93.20940%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2056,3 +2056,7 @@ The [sharp four-mark insertion theorem](D9_W4_THREE_MINIMA_UNIQUE_FIRST_PRIVATE_
 ### Width 4: fixed comparison at genuine two-chain terminals (+51)
 
 The [shared fixed comparison](D9_W4_TWO_CHAIN_TERMINAL_FIXED_COMPARISON_ROTATION_AND_RANK_PAPER_2026-12-12.md) proves Pr(c before y) ≥ 1/3 for one original name y, chosen before conditioning or counting. Actual short-successor rotations, the common tilted insertion-rank bound, and a disjoint true-suffix payment at the nine-name boundary are applications of the same comparison. The source terminal condition is actual Q=K; nothing is inferred for mode 0 or an accidental fiber value. Independent original replay finds 29+14+5+3 disjoint keys, 56 complete aliases, and no intersection with the old 60 two-chain keys. Sorted compact JSON LF SHA-256 `938adf0b42b5474135c7e19a0f398bc1600554a1c94910175506ce784b583f56`. Two_chain **111/1,369**; total **48,632/52,234 (93.10%)**; 3,602 outside the verified floor.
+
+### Width 4: true terminal exchange and arbitrary actual continuation (+55)
+
+The [fixed exchange and true-tail rank argument](D9_W4_TWO_CHAIN_TERMINAL_EXCHANGE_AND_TRUE_TAIL_RANK_PAPER_2026-12-13.md) adds 23 actual terminals using containment of strict successor sets in the complete K, and 32 proper core keys without assuming termination. For the latter the complete original K has size at most 11; in the preserved original word, d true predecessors of the fixed y and j actual b-successors among them suffice when 2d+j ≥9. The true-tail countercontrol distinguishes failure of a local cutoff from failure of the full comparison. Independent source replay gives 55 complete keys/57 aliases with no overlap with the previous 111; compact JSON sorted LF SHA-256 `276b926c6e07fe28768a05aac19c64c1b98ea1698d4248ab424257d36de07ed1`. Two_chain **166/1,369**; width-four total **48,687/52,234 (93.21%)**. Remaining outside verified paper floor: 3,547.
