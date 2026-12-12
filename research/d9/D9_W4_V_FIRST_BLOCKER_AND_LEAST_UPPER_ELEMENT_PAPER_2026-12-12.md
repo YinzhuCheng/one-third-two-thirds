@@ -1,0 +1,44 @@
+# Two fixed-comparison bounds for the original v-first proof
+
+## I. One directional blocker
+
+Let \(P\) be the original D9 poset and \(Q\) the true exposed lower ideal. Fix \(i\parallel j\) with \(i\) before \(j\) in original majority order \(T\). With \(D,G\) denoting strict predecessor/successor sets, the directional blocker set is \((D_P(j)\setminus D_P(i))\cup(G_P(i)\setminus G_P(j))\). The two types are disjoint. The first set lies in \(Q\) because \(Q\) is a lower ideal; each exterior member of the second is incomparable with \(j\) (not below \(j\) by idealhood, not above by definition). The bound is therefore
+\[
+|D_Q(j)\setminus D_Q(i)|+|G_Q(i)\setminus G_Q(j)|+s_j,\qquad
+s_j=9-\operatorname{inc}_Q(j).
+\]
+One may use \(s_j=0\) only on a source entrance that truly exhausts all incomparables of \(j\).
+
+If the bound is at most one, map every extension with \(i\prec j\) to one with \(j\prec i\). When the interval has no blocker, swap \(i,j\): any obstructing crossed predecessor of \(j\) or successor of \(i\) would be a blocker. Otherwise \(x\) is the single globally fixed blocker. If it is low, map \(i\,A\,x\,B\,j\mapsto x\,A\,j\,B\,i\). A crossed predecessor of \(x\) in \(A\) would be below \(j\) but not \(i\), a second low blocker; a crossed predecessor of \(j\) in \(B\) is likewise forbidden. Moving \(i\) right crosses no successor because such an interval successor would be a second, high blocker. The three named relations are preserved because \(x<j,x\parallel i,i\parallel j\). Outside the segment and inside the unchanged subwords nothing changes. For a high blocker use the order-dual map \(i\,A\,x\,B\,j\mapsto j\,A\,i\,B\,x\). Each output has at most one swap preimage (swap back) and one rotation preimage (read \(A,B\) from the fixed three named positions and reverse the fixed rotation). Low and high cannot be separate preimages for the same fixed pair because there is only one global blocker. Thus \(N_{ij}\le2N_{ji}\), contradicting this original strict majority \(i\to j\).
+
+**Source idealhood and gates.** In the original v-first independent/PROOF.md, \(a,b\) are the two true minima, \(b\) is the minority singleton \(P\setminus\uparrow a=\{b\}\), and \(u,v\) are the two immediate private successors of \(a\) in \(P\setminus\uparrow b\). The initial marked ideal is \(\{a,b,u,v\}\) with precisely \(a<u,a<v\). At each phase, the unmarked points incomparable with the current pivot form a lower ideal of the unmarked complement; each admitted minimal point of that ideal is minimal in the complement, so adding it preserves genuine lower-ideal status in \(P\). Phase changes happen on this same ideal after genuine neighborhood exhaustion, not because a particular exterior word happens to give a zero deadline.
+
+The frozen key is (phase,roles,p,mode), with strict predecessor masks p numbered by \(T\) and roles denoting the positions in \(T\) of the native fixed phase names. Phase0 mode1 exhausts role3 (\(v\)); phases1/3/5 have previously exhausted role3 and mode1 additionally exhausts role1 (\(b\)); phases2/4/6 have previously exhausted role3 and role1 and mode1 additionally exhausts role4 (third pivot). Mode0 adds no new exhaustion and mode2 is not a scored key. For each pair \(i<j\) in \(T\) with \(i\parallel j\), compute the displayed bound taking these genuine exhaustions into account. Select the key if some pair has bound \(\le1\). No finite sign check is a proof input.
+
+Anti-join the published 30 original v-first paper keys at native zero-based #227,#352,#353,#498,#499 (including #353 r2). Result 53 normalized / 58 raw: phase0mode1 47, phase2mode1 4, phase4mode1 and phase6mode1 one each. Full frozen key compact JSON lines in numeric lex order, terminal LF SHA256 84173a4a4d623aec918b017aff1ae30680aa8fcd70646898061a96c357186f8f.
+
+## II. Genuine least common roof and true v-exhaustion
+
+In phase0 the first four marks of fixed \(T\) are exactly \(a,b,u,v\) in that order. Original roles are as above. All extra marked labels \(R=Q\setminus\{a,b,u,v\}\) are above \(b,u\) and incomparable to \(v\). Assume nonempty \(R\) has a true least label \(r\), necessarily first in \(T\) within \(R\). Assume either mode1 true exhaustion of \(v\) or \(|Q|=11\). In the latter, \(v\) has exactly nine marked incomparable labels \(b,u,R\), so D9 forces comparability to all exterior labels. In either case true idealhood forces every exterior label \(E=P\setminus Q\) above \(v\).
+
+We prove
+\[
+\Pr(u\prec b)+2\Pr(v\prec u)+\Pr(r\prec v)\ge 4/3
+\]
+in the full original uniform extension law. The three comparisons are fixed original names, and all reverse the original \(T\) directions. Under no balanced pair each probability is less than \(1/3\), giving a contradiction.
+
+Delete \(a,b,u,v\) and fix the actual retained extension word \(\sigma\) on \(R\cup E\). Only consider words with positive numbers of completions. The distribution of \(\sigma\) is tilted by its exact number of legal named extensions; every eligible placement and all allowed orders of same-gap labels have equal weight within that word. All labels except \(a,b\) are above \(a\), so \(a\) is before the first retained label. The only predecessor of \(v\) is \(a\), its successors are \(E\), and it is incomparable with \(b,u,R\). The only predecessor of \(u\) is \(a\); \(b\) is minimal. All \(R\) are successors of both \(b,u\); their successor relations to \(E\) may impose additional actual deadlines, which are not dropped.
+
+* **R-first:** The first retained symbol is \(r\). Let \(n\) be the number of initial \(R\) labels before the first \(E\) (all \(R\) if no \(E\)). Both \(b,u\) are forced before \(r\). If \(v\) is also before \(r\), the initial four-label block consists of exactly the eight orders \(abuv,abvu,aubv,auvb,avbu,avub,bauv,bavu\). This gives 3 counts of \(u\prec b\), 4 of \(v\prec u\), 0 of \(r\prec v\). For each of the \(n\) gaps after one such initial \(R\) label and before first \(E\), \(v\) can be placed in one way with the initial blocks \(abu,aub,bau\), giving counts \(1,0,3\) in that gap. All such completions are legal: putting \(a,b,u\) before all retained labels respects their possible successors; \(v\) has no predecessors except \(a\) and need only precede \(E\). Hence the sum of the signed score (here the nonnegative weighted inversion count, \(1[u\prec b]+2[v\prec u]+1[r\prec v]\)) is \(11+4n\), at least \((4/3)(8+3n)\) over its \(8+3n\) completions.
+
+* **E-first:** Both \(a,v\) are forced into gap zero, \(a\) before \(v\), and \(r\prec v\) is impossible. Condition on the actual gaps of \(b,u\), keeping only genuinely permitted pairs. If \(u\) is in a positive gap, \(v\prec u\) always, so the score is at least 2. For completeness: if \(b\) is also positive and in the same gap the orders there are \(bu,ub\), both valid, with unique zero-gap order \(av\); if the positive gaps are distinct both relative placements are determined; if \(b\) is in gap zero with \(u\) positive the zero-gap orders are \(abv,avb,bav\). If \(u\) is in gap zero and \(b\) positive, the orders at zero are \(auv,avu\). Both have \(u\prec b\), exactly one has \(v\prec u\), so the average score is 2. If both are in gap zero, the same eight four-label orders as above give score total 11 over eight completions. Equal weight is asserted only **within** a fixed genuinely legal pair of gaps, never across the gap pairs.
+
+Averaging these conditional bounds yields the target. No exterior incidence or completion weights have been changed.
+
+### Exact selector
+
+Phase0, roles=(0,1,2,3), \(|p|\ge5\), mode1 or \(|p|=11\). For every \(j\ge4\) require bits 1,2 in \(p[j]\), and optionally directly verify no bit3 (already a phase0 invariant). For every \(j\ge5\) require bit4. All tests are invariant under the whole marked relabeling used in normalization, hence retain the full raw aliases. Anti-join the same original30. Result 88 normalized /117 raw: 61 mode0 size11, 27 mode1 distributed over sizes 5..10 as 1,1,2,4,7,12. Frozen full key JSON lines same convention, SHA256 df68c47bf8af829cbfb39850ed3fd8cb9e386e696944d555e441e9a47f97c821. Rules I and II have a one-key intersection, giving 140 distinct incremental keys relative to those original30. Both proofs, the true ideal and exhaustion gates, and the exact membership and overlap of the two obligations were independently reproduced. No later credits occur in this source family before this update.
+
+### Limit not charged to this result
+
+The large phase0 mode0 size11 common-roof family with the same root prefix has 481 keys. The least roof gate covers 61 of these. If no least roof exists, the fixed \(T\)-first roof mark \(r\) may have rank \(j>1\) in the retained \(R\)-word, and the R-first excess drops by \(3\min(n,j-1)\). Picking the sampled first roof mark instead would change the fixed comparison. No further key credit is claimed.
