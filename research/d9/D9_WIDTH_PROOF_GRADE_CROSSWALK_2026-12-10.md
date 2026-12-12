@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,989/52,234 verified paper (89.95865%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,755 / 31,365 / 0 in conservative credit, or 34.82% / 65.18% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 17,017 / 31,103 / 0 in conservative credit, or 35.36% / 64.64% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -986,3 +986,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### The three-leaf score obligations
 
 [The real insertion and release bounds](./D9_W4_THREE_LEAF_REAL_TERMINAL_AND_FOUR_MARK_PAPER_2026-12-12.md) cover all 13 genuine mode-1 score obligations and seven distinct mode-0 obligations. The original initial fixed-reference certificate is a separate dependency and was not retired. Full source aliases and both exact selectors were independently checked. Net +20, giving three_leaf 20/153, overall **46,989/52,234 paper (89.95865%)**, and 5,245 formal obligations not completely classified by grade.
+
+### Four mixed windows with pure windows 03 and 30
+
+[The independently checked U4 truncation proof](./D9_W6_C03_X30_FOUR_MIXED_TRUE_TRUNCATION_PAPER_2026-12-12.md) keeps the actual J=2 exterior orders and other edges' own signed tail moments. With three actual 11 windows the difference only changes the shared deep-window incoming price; in the remaining cases it changes the C row. The true fixed-path bound is H/Z≤8.472. Scope upgrade +262 original keys, SHA-256 `ed2a2b4130d1611f6734a65375af480d164851a7516a724a5e6e91a1156d5568`. Current **17,017 / 48,120 paper (35.36%)**, 31,103 structured, and 0 original-only.
