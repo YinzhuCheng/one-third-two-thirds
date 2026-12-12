@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 29,191 / 52,234 formal keys (55.88506%).** The verified stem2 bank contributes 29,060 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 30,125 / 52,234 formal keys (57.67316%).** The verified stem2 bank contributes 29,994 / 43,495, three_minima 101 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -8,7 +8,7 @@ Fix the original Fathi v22 Boundary Balance Theorem 1.1 route for exact width 4,
 
 Widths 4 and 5 route by true minima, after removing a forced common prefix/suffix if necessary. Four genuine minima use the four-deadline bank. Three minima use the full second minimal layer. Two minima use the actual private-ideal branches and the singleton stem/fork branches. In each tree, use its source-wide unconditional bank under mode 0; use mode 1 only under true exhaustion of the specified pivot; mode 2 changes stage and is not a new score. A narrower exposed core can live in an ambient exact-width-4 poset, so keep exposed widths **at most 4**, not exactly 4. Singleton stem tails have width at most 3 because the actual singleton is incomparable to every tail point. For the three-minima bank, exposed-layer width at most 4 is a necessary filter; smaller positive-deadline-support filters and realizability are not extra denominator requirements.
 
-The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 55.88506%.
+The bank is an **upper envelope** of the genuine routed finite obligations. Some formal keys may be unreachable for exact width 4. Keep them at v1 for a fixed auditable comparable metric; any future reachability-pruned census is a separately versioned denominator. The proof-grade metric is not an average over overlapping original subfamilies. This construction does not assert that the covered fraction of ambient width 4 is 57.67316%.
 
 | Scoped bank | Source reference occurrences | Normalized keys |
 | --- | ---: | ---: |
@@ -62,3 +62,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Simultaneous insertion: 1,602 disjoint paper replacements
 
 [The simultaneous-insertion theorem](./D9_W4_STEM2_SIMULTANEOUS_INSERTION_PAPER_2026-12-12.md) conditions on the remaining word after removing b and the first tail element x. It keeps both orders in a common insertion gap and bounds the late contribution by the original degree-nine capacity. Independent review confirmed 805 least-element and 797 two-minima keys at tail incomparable degree at least four, with prior low-rank keys removed; sorted tuple-LF digest 072ae262246f010e0634322c79dbad1677b81e38555b1cc033472aa206978246. The current conservative formal ledger has **29,191 / 52,234 paper keys (55.88506%)**, of which 29,060 are in stem2. The denominator and actual ambient coverage claim are unchanged.
+
+### Isolated element below every private successor of the first tail element
+
+[The two-comparison insertion bounds](./D9_W4_STEM2_ISOLATED_BELOW_PRIVATE_SUCCESSORS_PAPER_2026-12-12.md) resolve 934 more actual proof keys of the chain-plus-isolated tail shape. The isolated element is below every actual private successor of the first tail element. Both possible fixed reference directions are covered, with original joint insertion weights and full exterior degree capacity. Disjoint-source digest 118127c9d3f2e01826003e568a9207f825dd8727121857506a8a545eed454be0. Current conservative **30,125 / 52,234 formal paper keys (57.67316%)**, including 29,994 stem2 keys. Of the 6,415 previously remaining keys of this exact three-element shape, 5,481 lack the new hypothesis. No assumption about actual outer comparabilities was used to define this source gain.
