@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 29,268 / 18,852 / 0 in conservative credit, or 60.82% / 39.18% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 29,731 / 18,389 / 0 in conservative credit, or 61.79% / 38.21% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1141,3 +1141,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Left 10/30 or 10/40 versus nonshallow right pure windows, one full mixed: +516
 
 [The expanded single shallow-anchor theorem](D9_W6_TWIN_10_NONSHALLOW_RIGHT_ONE_FULL_MIXED_PAPER_2026-12-12.md) covers these left pairs without discarding their true shared early gap with full 31. Equal-right bound 8.58, unequal-right bound 9.05; the latter preserves the real two mixed positions in the exceptional signed middle. Independent audits passed. Literal source join: 258 original keys per left pair; no initial paper-floor or previously credited keys (an incidental digit string in an earlier SHA is not an identifier). Sorted decimal LF SHA-256 `b7d6e2b2874b719e780d41e9bb3be4a2de1b5040010355b01dd530195bf5a70c`, exact keys in proof. Earlier true left 10/10 and 10/20 (258 each) make this complete no-01 single-shallow-wing 2+2 shape **1,032 keys**, not extra credit. For a true 01 also present use the separate double shallow-anchor theorem. **29,268 paper, 18,852 structured finite, zero original-only** of 48,120 (60.82%).
+
+
+### Two genuine 20 pure windows and no shallow pure anchor, exactly one full mixed: +463
+
+[The two-index true-window theorem](D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains both genuine exterior crossings and distinguishes the full 22 interval from the clipped shallow 12. Equal-right and unequal-right cases have audited reserves 6.19Z and 1.63Z. Source: 463 literal keys, split 51/102/102/104/104 by right pair, zero old-floor or named overlap. Unchanged hypotheses distinguish all previously credited one-full 2+2 cases with an actual 10 or 01. Exact digest `237c7e283c8653b8d78c50fb6cf099e26d3fff58fb030150fce70971920d73e8`. Current: **29,731 paper, 18,389 structured finite, zero original-only** of 48,120 (61.79%).
