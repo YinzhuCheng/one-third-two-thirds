@@ -24,7 +24,7 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. These are source-native reference counts, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. #353 has 1/3 paper. These are source-native reference counts, not a whole-width fraction.
 
 ### Chronological audit log
 
@@ -705,3 +705,5 @@ The pinned models_w6.tsv digest is `f8b556678f73c9a2cd93c409cf0253f16208f423d414
 - L31/R13: written 94510–94519 (2224/2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51986–51995 (1144/1244/1344/1444/2244/2344/2444/3344/3444/4444).
 
 Sorted decimal LF digest: `e0b37523dd2371ee860e91c562c871c8ff334cb24eda256c3d5aa7f3eb3409e7`. The historical 328 bank now has 232 paper and 96 still structured finite; conservative W6 across the 48,120 keys becomes **9,023 paper / 39,097 structured finite / 0 original-only (18.75% paper)**. Other hybrids are not credited here.
+
+**#353 r1 is paper (1/3 on the exact original row).** The [audited true initial-rank repair](./D9_W4_NATIVE_353_R1_TRUE_INITIAL_RANK_2026-12-12.md) keeps the literal original score and the unique four-antichain gate. Its new actual 4<8 removes the old far-46 donor from #352, so the same initial-segment identity is paired with new genuine 4/6/8 restorations and the unused near-6 single-roof reserve. The conservative surplus is 258. r2/r3 are not upgraded and no ambient width-four percentage follows.
