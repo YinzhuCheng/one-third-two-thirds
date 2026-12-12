@@ -1,0 +1,32 @@
+# C04/X10 and C04/X40 with four actual shallow mixed names
+Scope: C04=[L4,1], X10=[L3,U1] or X40=[0,U1], four independently named true mixed windows chosen from {11,12,21}, at least one not 11, genuine D9 and fixed original path of weights (5,6,6,6,5), all genuine cuts and physical dual by simultaneous reflection and reversal of that same path. No sources, paths or whole cutoff signs scanned. The theorem gives H/Z≤8.889 for X10 and ≤9.284 for X40 and their duals.
+
+## True types/atlas and same integrals
+Let n=#actual11. Capacity #12,#21≤2 gives:
+n=0: (12,12,21,21); n=1: (11,12,B∈{12,21},21); n=2: (11,11,A,B∈{12,21}); n=3: (11,11,11,A∈{12,21}). Identical types retain separate original names/factors/ports and assigned once, no rerouting or cofactor deletion.
+
+Actual X10 forces L3<U1 and has only post-elimination reduced chart K=I=J=0, where K,I,J count U before L1,L2,L3. X40 does not force L1<U1. Its true admissible charts lie 0≤K≤I≤J≤1 for n≥1 by 11→L3<U2; when n=0 actual 12 gives L3<U3 and actual21 gives L2<U2, so 0≤K≤I≤1 and I≤J≤2. These true tightenings preserve extension counts. For X40 clamp K=0 when q1≥1, I=0 when q1≥2, J=0 when q1≥3, and J≤1 when q2≥3. Respect actual early U1 before L1; the X10 clamp never applied to X40. Within each of these four (real11) or seven (n=0) entrances, all exactly listed charts admitted for any further real cut. External word: U up to K, L1, U up to I, L2, U up to J, L3, rest U. Tag k of each right gap is following U ordinal−1 (last gap4), b first q_b=4 or sentinel5. Here compulsory k=0 when q1≥3, k≤1 when q1≤2,q2≥3, k≤2 when q2=2, and all optional k enter when k<b, common across charts. Sum each common k across its admitted charts BEFORE optional negative part. Bounds sign fixed cofactor coefficients, not whole cutoffs.
+
+After integrating L4,C once, origin L3, true T=U_b−L3 (or sentinel), R=1−L3, C density min(v,T) on [0,R], F=(R²−(R−T)²)/2. Signed pair area of true other atoms i,j is (r_j−l_i)_+²−(l_j−l_i)_+²−(r_j−r_i)_+²+(l_j−r_i)_+²−ell_i ell_j, times F and each real remaining cofactor. Signed C→j is M_Cj=Q_j−Z with Q_j the actual G(r_j)−G(l_j) moment times other real cofactors, G(u)=(u_+³−(u−T)_+³)/3. Both squares and cubes tag by minimum constituent true right k. Degree7 homogeneous gives exact original 14! by independent unit exponential moments of eight real reduced gaps. Multiply linear forms with exponent recurrence n_(e+unit_i)+=coefficient_i n_e and dot with ∏e_i!. Use density (1-p)1_true12+p1_true21 for each undecided role, affine type d interpolation, not fake moved endpoints. Each scalar price/endpoint coefficient degree≤2 per variable. Tensor Bernstein at 0,1/2,1 uses rows (1,0,0),(−1/2,2,−1/2),(0,0,1); retain signed compulsory sum and optional negative same-k sums. No per-configuration signs.
+
+## X10 price and real two-end
+Type d_C=0,d_X=.800,d_11=.600,d_12=.450,d_21=.740. Named row caps a=(.210,.370,.070,.090,.110,.110); c_C=.100 only. This is the C04/X20 shallow theorem's actual type prices restricted to X10 structure, but with independently recomputed true X10 moments. For true normalized m=M/Z, define F_ij=5m_ij+6d_j−6(a_i+c_i+c_j), G_ij=5m_ij−6d_i−6(a_i+a_j+c_j). On actual s,v,…,w,t, charge only three true internal edges at6 (rows outside {s,w,t}, columns outside {s,v,t}); add actual first and last weight5. Thus H/Z≤6Σ(a+c)+F_sv+G_wt, single C incoming seat. Common F≤4.501/G≤−1.972. Per-row coefficient minima of 1000[(a_i+c_j+d_i−d_j)Z−M_ij] and true end coefficient floors for 1000×unnormalized caps slack:
+0 (2509160,8104160,1211840,1692400,2643080,2643080); (17324188,5858080).
+1 (1856080,6118480,1072400,1001200,1507600,2229040); (14610344,8544480).
+2 (1430400,5282400,852900,1203500,934600,934600); (12631920,10972320).
+3 (1100700,4583700,705300,1009500,1313700,1392000); (14700810,9928800).
+6Σ(a+c)=6.360, so H/Z≤8.889 and reserve≥1.333Z.
+
+## X40: genuine scope reuse for n=0,1 and new true shallow domains for n=2,3
+For n=0 and n=1 apply the already peer-reviewed local coefficient theorem and actual endpoint/fold of [the early-U1 endpoint calculation](./D9_W6_C04_X40_FOUR_MIXED_EARLY_U1_PAPER_2026-12-12.md). This is reuse of the proved *auxiliary product inequalities*, not invocation of its full-depth source scope. Proof thereafter only depends on unchanged real chart gates; n=0 present shallow tuple is the endpoint (A12,real12,real21,D21) of its proved product; n=1 present tuple is (real11,A12,B12 or21,D21), with both B endpoints in the two verified local segments through 22. No proof step requires the source full-depth condition beyond proving those role boxes. Keep its genuine t≠C reflection with actual path reversal, and its actual s=X,t=C endpoint rules/folds unchanged; infer 9.166,9.284 respectively.
+
+For n≥2 the old A full-depth auxiliary support does not contain new real A12/21: do not pass it off as covered. Instead use the two genuine shallow mixtures above and the same X40 chart atlas. Let d_C=0,d_X=.960,d_11=.600,d_12=.442,d_21=.780, c_C=.120 only. n=2 retain old row a=(.200,.414,.068,.068,.091,.091); n=3 use new row a=(.210,.414,.060,.060,.060,.060). On these true domains independent Γ/Bernstein minimum slack coefficients, and endpoints:
+n2: (1174440,607080,832416,832416,329346,329346); F≤5.140, G≤−2.175, floors (1506080,1447260). 6B=6.312 ⇒ 9.277.
+n3: (995100,761880,429600,429600,429600,983340); F≤5.100, G≤−1.950, floors (574080,7338840). 6B=5.904 ⇒ 9.054.
+Overall ≤9.284 (reserve≥.148Z). All price entries and alternative end hats chosen before true chart/path, no double counting.
+
+True local diagnostic for why X10 caps do not directly transport to X40: actual q=(0,2,4,4), (04,40,12,12,21,21) admits early U1 and genuine J=2. Exact true Z=89208 and M_X,21=52920. Even setting d_X=.960 and keeping d_21=.740 from the shorter-anchor old price, residual M_X,21/Z−.960+.740=.3732203… exceeds .370 row allowance, with no c_21. This is genuine D9 width6 (the two actual pure labels anchor opposite wings, all actual depths≤4), and not a path inequality counterexample. Steps/limits documented for independent proof and later source audit.
+
+## Independent audit
+
+Both effective chart sets and the fixed-role coefficients were independently reproduced. The two shallow subfamilies with zero or one actual 11 are within the old auxiliary domain; the two remaining subfamilies use new coefficients. In the stated early-U1 example, the genuine U1<L1 part alone has mass 2184 in the same counting scale.
