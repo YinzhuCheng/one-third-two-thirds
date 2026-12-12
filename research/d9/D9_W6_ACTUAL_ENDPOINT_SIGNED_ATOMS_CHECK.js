@@ -1,5 +1,5 @@
 // D9 W6: fixed actual endpoints of signed true-slot atoms. No original path/model sign checks.
-function compute(C,X,Y,geom,cuts){const rooms=[[[22],X===30?[11,21]:[11,21,31],[11,12,13]],[[11,21],(X===30?[21]:[21,31]),[11,12,13]],[(X===30?[21]:[21,31]),[12],[12,13]],[[11],[11,12],[13]]];
+function compute(C,X,Y,geom,cuts,axes){const rooms=[[[22],X===30?[11,21]:[11,21,31],[11,12,13]],[[11,21],(X===30?[21]:[21,31]),[11,12,13]],[(X===30?[21]:[21,31]),[12],[12,13]],[[11],[11,12],[13]]];
 function ranges(s,w){const L=[0],U=[];[...s].forEach((c,i)=>(c==="L"?L:U).push(i+1)); U.push(9);return Array.from({length:9},(_,i)=>i).filter(i=>i>=L[4-Math.floor(w/10)]&&i<U[w%10])}
 function polys(w,room){const atom=[[C],[X],[Y],...room].map(lst=>lst.map((i,j)=>ranges(w,i).filter(g=>!j||!ranges(w,lst[j-1]).includes(g))));const out=[],cnt=Array(9).fill(0),g=[],ax=[];function mon(i,W,T,z){if(i===6){z[0]+=W;for(let k=0;k<6;k++)for(let l=0;l<6;l++)T[k][l]+=W*Math.sign(g[l]-g[k]);return;}for(const q of atom[i][ax[i]]){cnt[q]++;g[i]=q;mon(i+1,W*cnt[q],T,z);cnt[q]--}}function m(i){if(i===6){const T=Array.from({length:6},()=>Array(6).fill(0)),Z=[0];mon(0,1,T,Z);out.push({ax:ax.slice(3),Z:Z[0],T});return;}for(let j=0;j<atom[i].length;j++){ax[i]=j;m(i+1)}}m(0);return out}
 const all=geom.map(w=>rooms.map(r=>polys(w,r)));
@@ -18,8 +18,9 @@ v=col();return [...u,...v].filter(Number.isFinite).reduce((x,y)=>x+y,0);
 function sum(atoms){const T=Array.from({length:6},()=>Array(6).fill(0));let Z=0;for(const a of atoms){Z+=a.Z; for(let i=0;i<6;i++)for(let j=0;j<6;j++)T[i][j]+=a.T[i][j]}return {Z,T}}const res=[];
 for(let k=0;k<4;k++){
  const m=all[0][k], lengths=m.map(a=>a.ax).reduce((L,a)=>a.map((x,i)=>Math.max(L[i]||0,x)),[]),live=lengths.map((x,i)=>i).filter(i=>lengths[i]);const pp=[];
- for(let mask=0;mask<(1<<live.length);mask++){
- const sel=live.filter((i,l)=>mask>>l&1);if(sel.length===live.length)continue;
+ {
+ const sel=axes[k];
+ if(sel.length>=live.length || sel.some(i=>!live.includes(i))) throw Error('Not a proper partial tier selection');
  const cases=m.map(a=>a.ax).filter(a=>a.every((x,i)=>sel.includes(i)||x===0));
  pp.push({sel,C:cases.map(v=>{
  const atoms=m.filter(a=>sel.every(i=>a.ax[i]===0)).map(a=>a.ax);
@@ -55,7 +56,7 @@ const tests=[
 ];
 for(const [C,X,Y,axes,expected] of tests){
  const [g,c]=shapes(C,X);
- const result=compute(C,X,Y,g,c);
+ const result=compute(C,X,Y,g,c,axes);
  const got=result.map((room,i)=>Math.min(...room.find(v=>String(v.sel)===String(axes[i])).C.map(x=>x[1])));
  if(JSON.stringify(got)!==JSON.stringify(expected)) throw Error("Local floor mismatch: "+JSON.stringify({C,X,Y,got,expected}));
  console.log([C,X,Y,got]);
