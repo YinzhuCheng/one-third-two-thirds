@@ -86,3 +86,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Four prescribed minima: a shared inequality and its first-letter application
 
 [The true four-window comparison proof](./D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md) bounds the adjacent inversion sum for each fixed reference under the full law of extensions. It replaces the one original `four_deadlines.py` obligation used to rule out the four-minimum entrance (not unrelated later same-downset tests). Conditioning on the original first letter also discharges 215 disjoint three-minimum keys with two private children and one preceding the second minimum in the reference, all 592 aliases. Net +216. Three-minima subtotal 3,090/4,672, v-first 170/2,501, stem2 43,495/43,495, standalone 1 credited. Overall **46,756/52,234 pure paper (89.51258%)**, with 5,478 not yet completely classified by grade.
+
+### v-first: two common minimal elements in the upper set
+
+[The equal-completion swap](./D9_W4_V_FIRST_TWO_COMMON_MINIMA_PAPER_2026-12-12.md) adds one fixed comparison and cancels the antisymmetric contribution under an actual same-mass interchange. The two singleton-prefix cases are handled separately. Independent membership and alias checks give +4 keys, 8 original aliases, with no overlap with the previous v-first paper banks. The saturated 420-key remainder does not satisfy this stronger common-successor hypothesis. Current v-first 174/2,501; overall width-four paper **46,760/52,234 (89.52024%)**, other 5,474 keys not yet completely classified.
