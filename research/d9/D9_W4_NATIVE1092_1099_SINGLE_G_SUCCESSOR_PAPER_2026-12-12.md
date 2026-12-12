@@ -83,3 +83,7 @@ Equations (1)–(2) prove every true fixed W-gap contribution in the residual ca
 ## Independent review
 
 The three genuine orders, joint W-slot coefficients, and the signed comparison with early cutoff 1 were independently reproduced. If the true roof predecessor ideals agree, the real single-blocker rotation instead finds the fixed balanced pair D,F. The retained region must itself be width four; the theorem does not cover removed variable points or either whole original key.
+
+## Corollary: three genuinely incomparable successors
+
+Keep the same exact-four retained domain, but let the three actual successors of K2 be an antichain, each incomparable to W. If two have equal genuine roof predecessor ideals, their other predecessors and successors coincide and they are true twins. Their fixed pair is balanced with probability 1/2. Otherwise, fix the actual roof word and sort only their cutoff numbers a≤b≤c. The ideals are distinct and nonempty, so b≥2. The six actual extension orders read the threshold triples (a,b,c), (b,b,c), (a,c,c), (c,c,c), (b,c,c), (c,c,c), counting all actual labels even when numerical cutoffs tie. Each consecutive pair of the first four satisfies the preceding common-carrier bound, while each remaining order has first cutoff at least two and is nonnegative by the same scalar bound. All six keep the same actual W cutoff and the original two marked comparisons. This inference was independently checked; it carries no whole-native-key claim.
