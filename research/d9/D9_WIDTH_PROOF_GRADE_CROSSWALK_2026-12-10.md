@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,540/52,234 verified paper (89.09905%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,756/52,234 verified paper (89.51258%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,679 / 33,441 / 0 in conservative credit, or 30.50% / 69.50% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -942,3 +942,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### v-first: one directional blocker and a common upper set with a least element
 
 [Two fixed-reference paper bounds](./D9_W4_V_FIRST_BLOCKER_AND_LEAST_UPPER_ELEMENT_PAPER_2026-12-12.md) preserve the original lower ideal, the source's genuine exhaustion conditions, and the actual completion multiplicities. The two independently checked joins select 53 and 88 keys, with one shared key and no overlap with the 30 previously credited. Net +140; v-first paper subtotal **170/2,501**. Overall frozen width-four ledger **46,540/52,234 pure paper (89.09905%)**, with 5,694 obligations not yet completely classified by grade.
+
+### Four prescribed minima: a shared inequality and its first-letter application
+
+[The true four-window comparison proof](./D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md) bounds the adjacent inversion sum for each fixed reference under the full law of extensions. It replaces the one original `four_deadlines.py` obligation used to rule out the four-minimum entrance (not unrelated later same-downset tests). Conditioning on the original first letter also discharges 215 disjoint three-minimum keys with two private children and one preceding the second minimum in the reference, all 592 aliases. Net +216. Three-minima subtotal 3,090/4,672, v-first 170/2,501, stem2 43,495/43,495, standalone 1 credited. Overall **46,756/52,234 pure paper (89.51258%)**, with 5,478 not yet completely classified by grade.
