@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,483/52,234 verified paper (90.90439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,498/52,234 verified paper (90.93311%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 45,429 / 2,691 / 0 in conservative credit, or 94.41% / 5.59% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥46,811 verified paper (97.28%); 1,309 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1994,3 +1994,11 @@ Exact normalized source matches by anchor pair are 12/12/12/18/18; none is in th
 53854
 53855
 ```
+
+### Width 6: independently rebuilt the 46,811-key disjoint paper basis
+
+The [scope-by-scope paper and source verification](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md) replaces the older chronological conservative floor for reporting, without adding a new inequality or counting any family twice. No-00 pure math is verified across all 41,138 source keys, including actual three-mixed families whose previously finite pieces were replaced in the cited proof files. Add 2,262 actual multi-center keys and 3,411 disjoint single-center keys from explicitly checked mathematical groups and exact historical credits (2,186 true two-deep-wing, 506 additional low-high-count, 452 additional same-wing three-mixed, 247 additional old pure floor, 20 adjacent-full). Sorted decimal LF digest `4bfb71d537794423335bc921aa54695189ee86a4300ada06bc8a41956456855c`. Do not add this total to the old 45,429. Among the 1,309 originals outside this basis, some may already have paper proofs in the earlier ledger that are not yet reattached. The split-wing three-mixed and four/five-mixed one-center whole scope is not used in this basis.
+
+### Width 4: real second-layer witness before c in the middle-c branch (+15)
+
+The [fixed two-comparison proof](D9_W4_THREE_MINIMA_MIDDLE_SINGLE_REAL_X_BEFORE_C_PAPER_2026-12-12.md) covers one actual extra second-layer name x, outside the upper set of c, with actual full predecessor set {b} or {a,b}. The original reference must place x before c. The two fixed inverse probabilities add to at least 7/10 under one true measure, as independently audited. The normalized complete 15 keys and 30 original aliases are disjoint from prior paper entries, SHA `6229c311a38756f3f8df8ebef66939248254c1498f2d0f34c063b2e93c013f25`; the reverse and multiple-extra branches are not counted. Three_minima 3,351/4,672, overall **47,498/52,234 (90.93%)**.
