@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 23,936 / 24,184 / 0 in conservative credit, or 49.74% / 50.26% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 24,672 / 23,448 / 0 in conservative credit, or 51.27% / 48.73% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1079,3 +1079,11 @@ The conservative width-four formal paper rate is now 90.65%. All actual-branch-r
 [One actual twin wing and one unequal pure wing, no true shallow pure anchor](D9_W6_TWO_SHALLOW_MIXED_TWIN_DISTINCT_NO_SHALLOW_ANCHOR_PAPER_2026-12-12.md) treats left twins of depth 2 or 3 and the opposing genuine depth pairs 2/3, 2/4, 3/4, up to physical dual. The actual tied and unequal pure families retain the cross-wing signed triangle, and the two exceptional endpoint combinations keep the true middle labels. Both middle orders are checked in the original comparison measure. Uniform reserve at least 0.118Z. Exact +578 keys, no old or exact-list overlap; sorted decimal LF digest `895bb16b6ec663a59010db6d1a6970e862a4357732ccf8cc7f18f1e929e8f4ef`.
 
 Current **23,936 paper; 24,184 structured finite; zero original-only** out of 48,120 (49.74%). No other shapes are credited in this increment.
+
+### Two shallow mixed labels without a shallow window in the longer pure wing: +736
+
+[Both pure wings genuinely unequal with no shallow pure anchor](D9_W6_TWO_SHALLOW_MIXED_BOTH_PURE_WINGS_DISTINCT_PAPER_2026-12-12.md) covers all six pairs of depth pairs up to physical reflection. When both actual path ends point left-to-right, the true paired endpoint difference is a signed overlap product in the same full measure. The near-tight same-wing endpoints instead require the actual, unchanged middle path. The uniform paper reserve is 0.106Z. The exact 404-key join is disjoint from the entire prior ledger; sorted decimal LF digest `39f48750533fab95dd1473430888939ab0141a43a0086faadd60564161328cc4`.
+
+[Actual 20/30/40 on one wing with one opposing pure window](D9_W6_TWO_SHALLOW_MIXED_SAME_WING_203040_PAPER_2026-12-12.md) keeps the newly available exterior charts and the signed pure-window triangle under the same six-window weight, including cases with no 11. The jointly expensive endpoint configurations are handled with their actual middle labels and original endpoint weights. Uniform paper reserve 0.316Z. Exact 332-key join, disjoint from old scope; sorted decimal LF digest `fba8e4f1959678e563f5b2d6384752ccef7e1bef98a623f0b51f29ecf36ac591`.
+
+Current **24,672 paper, 23,448 structured finite, zero original-only** of 48,120 fixed normalized keys (51.27% paper). Both groups passed independent reconstruction of the actual cutoff law and local inequalities; no extra original keys were inferred from the countercontrols.
