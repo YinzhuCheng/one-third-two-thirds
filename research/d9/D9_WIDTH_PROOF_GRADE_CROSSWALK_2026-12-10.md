@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,400/52,234 verified paper (88.83103%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,540/52,234 verified paper (89.09905%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,679 / 33,441 / 0 in conservative credit, or 30.50% / 69.50% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -938,3 +938,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### C02 and equal left windows: a mixed window crosses the cutoff
 
 [The common clipped comparison proof](./D9_W6_C02_EQUAL_LEFT_WINDOWS_TRUE_SPILL_PAPER_2026-12-12.md) gives 28Z−3H≥0.79Z while preserving the true spill of 13 above U3. Its row and endpoint inequalities were independently checked. The pinned join upgrades +542 different keys (132,240,170 by the three equal left depths), sorted LF SHA-256 `b52c22807357bb8a85cb46c000b61270a39cfdee2d8d229baefe42433b6ddbae`. Paper **14,679/48,120 (30.50%)**, structured 33,441, original-only 0.
+
+### v-first: one directional blocker and a common upper set with a least element
+
+[Two fixed-reference paper bounds](./D9_W4_V_FIRST_BLOCKER_AND_LEAST_UPPER_ELEMENT_PAPER_2026-12-12.md) preserve the original lower ideal, the source's genuine exhaustion conditions, and the actual completion multiplicities. The two independently checked joins select 53 and 88 keys, with one shared key and no overlap with the 30 previously credited. Net +140; v-first paper subtotal **170/2,501**. Overall frozen width-four ledger **46,540/52,234 pure paper (89.09905%)**, with 5,694 obligations not yet completely classified by grade.
