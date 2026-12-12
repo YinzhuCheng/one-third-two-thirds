@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,992/52,234 verified paper (89.96439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,006/52,234 verified paper (89.99119%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 20,605 / 27,515 / 0 in conservative credit, or 42.82% / 57.18% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 21,463 / 26,657 / 0 in conservative credit, or 44.60% / 55.40% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1041,3 +1041,15 @@ Audits are on the actual shared counting law, true endpoints and finite local po
 [One actual 10, two opposite pure twins, and two shallow mixed names](D9_W6_TWO_SHALLOW_MIXED_RIGHT_TWINS_02_03_PAPER_2026-12-12.md) covers twin 02 and 03 with the other same-wing pure depth 1–4, including all actual cutoffs without assuming a true 11. The 02 and 03 reserves are 0.172Z and 0.883Z, respectively. The two actual end edges in the six 03 exceptions are combined with the actual weighted comparisons of the middle segment. Of 336 original keys, 42 are in the frozen original paper union, so 294 net. Sorted decimal LF digest `e672089b2915c300386cec6747ebf15d01688029bb55d0bb92d5e134a7ca1d96`. This scope has no 01 on the opposing wing and does not duplicate the 192 double-shallow-anchor keys.
 
 Current **20,605 paper, 27,515 structured finite, 0 original-only** out of 48,120 (42.82% paper). Only the above two audited scopes receive credit.
+
+### Width four: arbitrary exterior for an isolated roof, +14
+
+[The paper replacement](D9_W4_ISOLATED_ROOF_ARBITRARY_EXTERIOR_PAPER_2026-12-12.md) retains the actual phase-0 lower-ideal entrance and the same four fixed comparisons under the original law. The least actual exterior not above u consumes eight marked incomparabilities and has at most one exterior incomparable. The argument counts genuine insertions for any exterior size. The prior four- and five-exterior applications are subsumed, not counted twice. The exact frozen source join gives 14 normalized keys, 16 literals, no overlap with prior accepted predicates. See the [formal obligation ledger](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md). **47,006/52,234 verified paper (89.99119%)**, 5,228 not fully graded.
+
+### Width six: deeper pure shoulders and unequal opposite pure windows, +858
+
+[Three shallow mixed names, real 10 with 30 or 40](D9_W6_THREE_SHALLOW_MIXED_X10_Y30_Y40_PAPER_2026-12-12.md) retains the actual 12/21/11 moments and, when allowed, the fifth actual outer chart. With 30 and 40 the independent uniform reserves are at least 2.590Z and 1.060Z. There are 448 literal model keys, 70 already in exact paper lists, none in the frozen 3,659 set, leaving 378 net (sorted LF digest `2f709e77379e31a768cb672f97fc4cf37356baa5a934b7ad151a528e51ff2bf7`).
+
+[Two shallow mixed names, true left 10 and opposite unequal pure windows](D9_W6_TWO_SHALLOW_MIXED_RIGHT_DISTINCT_PAPER_2026-12-12.md) covers the three pure pairs 02/03, 02/04 and 03/04. The jointly expensive actual endpoints use nine exact middle-segment types, preserving the signs of the two possible orders of the actual middle names. The independent lower reserves are 0.541Z, 0.604Z, 0.0334Z, respectively. 480 keys are new (sorted LF digest `13b15738566d3987917109838f53159af39e7f552f9295f625b3f2ef7f1cf0ac`); real-01 and equal-opposite-pure scopes are disjoint.
+
+The accepted width-six total is **21,463 paper, 26,657 structured finite, zero original-only** of 48,120 (44.60% paper). Each theorem preserves one fixed comparison path and all true cutoff weights.
