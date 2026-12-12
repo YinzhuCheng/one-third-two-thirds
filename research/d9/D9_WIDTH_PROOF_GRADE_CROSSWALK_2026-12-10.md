@@ -6,7 +6,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 
 **Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
 
-**Current audited coverage (2026-12-11 JST).** Width at most 3 is now paper-closed within D9. Two independent end-to-end checks cover (i) forced-prefix deletion, the actual two- and three-minimum cases and the fixed M8 comparison, and (ii) signed scoring with the original exterior-word and insertion multiplicities. The 52 genuine single-leaf initial roots are a local routing denominator (47 terminal, 5 continuing), not an ambient width denominator. The extra lift exists exactly for a retained word starting with the unique incomparable partner; when the score involves the removed leaf, the two lifts are scored separately. The old generated route rosters and sign tables are not proof premises. Earlier numbers below retain their original dates and are not alternate current totals.
+**Current audited coverage (2026-12-12 JST).** Width at most 3 is now paper-closed within D9. Two independent end-to-end checks cover (i) forced-prefix deletion, the actual two- and three-minimum cases and the fixed M8 comparison, and (ii) signed scoring with the original exterior-word and insertion multiplicities. The 52 genuine single-leaf initial roots are a local routing denominator (47 terminal, 5 continuing), not an ambient width denominator. The extra lift exists exactly for a retained word starting with the unique incomparable partner; when the score involves the removed leaf, the two lifts are scored separately. The old generated route rosters and sign tables are not proof premises. Earlier numbers below retain their original dates and are not alternate current totals.
 
 | Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
 |---|---|---|
@@ -24,9 +24,9 @@ Counting **whole-width outcomes as nine equally weighted levels**, not counting 
 
 ### Active source-native width-four checkpoints
 
-**#498 is 11/11 paper; #499 is 10/10 paper.** Both original rows now have a paper replacement for every reference. These are reference counts within two original rows, not a whole-width fraction.
+**#498 is 11/11 paper; #499 is 10/10 paper; #352 is 3/3 paper.** The two shared-score #352 references use [one independently accepted replacement](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references); r3 uses the separate true-roof proof. These are source-native reference counts, not a whole-width fraction.
 
-### Most recent audited increment
+### Chronological audit log
 
 **W6 repeated true 10, first genuine crossed cut, +20.** The [two-exterior paper bridge, §8](./D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md) includes the entire q3444 cut, with the separated and crossed scores on the same path. Of 24 matched q3444 whole keys, conservatively withhold four historical A11 cases. The disjoint net IDs are 11987, 11989, 11993, 11995, 11999, 12115, 12117, 12121, 12123, 12127, 27077, 27081, 27091, 27095, 27113, 27117, 27121, 27125, 27129, 27135 (sorted decimal LF SHA-256 `09a416fa2d88e879c9276c50492c80bb7ec5378ead9e16c659eab0d9ef50aeb8`). The distinct q4444 keys are not repeated. **6,843/48,120** paper; 41,277 structured finite; zero original-only. No X20 crossed credit here.
 
@@ -674,3 +674,5 @@ Sorted decimal LF SHA-256: `2c3e1d835e5e7e6effd3311d37c638a679e2096c815b92c149d6
 ### Original #352: exact three-reference row and audited r3
 
 Pinned `packet[0].records[352]` has masks `(0,0,1,1,3,7,23,39,39)` and exactly three original mode-0 references. Its first two literals have exactly the same pointwise native score; a historical r4 label does not name a fourth original reference in this row. The [corrected full r3 proof](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md) uses the true score `3(43+54+76+68)-4`, two genuine antichain gates, and the same 6/7/8 roof signs. Independent rank reconstruction replaces the canonical far-4/near-5 local credit 28 by 22, then plugs the resulting common-roof account into two harmless scalar cutoff seams. The complete inverse signed reserve has minimum lower bound 109; the shared favorable pool is positive at every true real-6 rank. r3 is paper-grade, with no implication yet made for the common r1/r2 score. #498 11/11 and #499 10/10 remain distinct completed source-native rows.
+
+**09:24 JST rotation, Dec 12: native #352 reaches 3/3 paper.** [The identical r1/r2 score and full independent acceptance](./D9_W4_NATIVE_352_R3_TRUE_ROOF_PROOF_2026-12-12.md#independent-acceptance-all-three-literal-references) use the true rank-segment cofactor and disjoint fixed-6 roof reserves, including the $B=0$ seam. This is one shared proof for two literal references, not two independent kernels. The separately audited r3 stays closed. W6 is unchanged at 8,847 of 48,120.
