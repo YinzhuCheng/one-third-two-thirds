@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,119 / 39,001 / 0 in conservative credit, or 18.95% / 81.05% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,289 / 38,831 / 0 in conservative credit, or 19.30% / 80.70% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -439,7 +439,7 @@ The [accepted actual-endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_D
 Sorted decimal LF SHA-256: `e0cf130b44d59b142fa9fdb51214334fc819f538c4a37967ac595a8c6709c2e9`. At that checkpoint W6 grades were **8,711 paper / 39,409 structured finite / 0 original-only** out of 48,120 normalized original keys.
 
 
-### True 02/30/40 three-mixed family, all ten cuts: 170 original keys retain structured finite grade
+### Historical literal 02/30/40 bank: 170 original keys (all ten cuts; paper replacement below)
 
 The [audited true-capacity transfer](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#audited-transfer-literal-023040-all-ten-true-cuts) is appended to the same incoming-head proof. True 30 and 40 exclude 31; the earliest crossed word is structurally empty and remaining actual tapes retain their precise weights. Eight coherent envelope roles give a universal strict balance 5769, with all actual cuts and physical dual. Of 290 original hits, 120 all-shallow keys are conservatively withheld; the following 170 depth-four keys are disjoint from earlier paper entries; initially credited as paper, they are reclassified because independent review established that all 80 tape floors and caps depend on finite extrema over complete true mixed-window triples. The guard and whole-cut coverage remain valid.
 
@@ -724,3 +724,23 @@ Reading the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f
 Sorted decimal LF hashes: 54 set `9f3fb8367fcaa6b70ab7717108e1cc7fb9d54d949a475a3adf7fbe3a07fcb3a7`; 42 set `f906eaad67397a735a5c017b30e1af444867c02a06267107b1507631d86d21e9`; 96-union `fe117d03cae8e25b25df9f98b11670fb22f29955c45bae196bbc90a7d4299104`. With the earlier 232 replacements, original bank 328/328 now has paper proofs, without claiming all width six or all data records with 03/20/40. Current W6 conservative audit: **9,119 paper / 39,001 structured finite / 0 original-only**, denominator 48,120 (paper 18.95%).
 
 **Native #353 r3 independently structured finite.** The [joint rank and roof cutoff guard](./D9_W4_NATIVE_353_R3_INDEPENDENT_CUTOFF_GUARD_2026-12-12.md) independently verifies a conservative surplus of 854 with the literal total-weight threshold 4 intact. A truly legal swapped roof pair and a genuinely private negative shell use different banks; actual 4 and 5 must keep separate truncations. The remaining compressed cutoff/ordinal-coefficient guard is load-bearing, so this is not a second paper credit. #353 status: r1 paper, r3 structured finite, r2 no new replacement. No ambient width-four rate is inferred.
+
+
+### Literal 02/30/40 screened bank: all 170 original keys regain paper grade
+
+The [common residual triangle paper replacement](./D9_W6_TRUE_02_20_30_SIX_CUTS_2026-12-11.md#paper-replacement-for-the-screened-c02x30y40-depth-four-bank) uses the actual C incoming edge and, in separation only, a possible actual C outgoing edge. It keeps original path, the same ten-tape density and the original two weight-five end edges. Its two disjoint independently audited supports are actual 22 (92 keys, uniform reserve 48,312) and the actual 13/no-22 room (78 keys, uniform reserve 23,433). The signs of fully assembled original models are no longer used. This reinstates the entire old screened bank; no additional all-shallow record is assumed covered in this ledger.
+
+Pinned models_w6.tsv SHA-256 `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. Exact shape/cut extraction and intersection with the prior structured 170 list gives the following ranges, ascending and paired with the listed ascending-source cuts; physical dual rows preserve the actual reflected cut. No overlap with the pinned early union or any later paper key bank.
+- 11,11,13: written 55622–55628 (1344/1444/2344/2444/3344/3444/4444); dual 78087–78093 (2334/2344/2444/3334/3344/3444/4444).
+- 11,11,22: written 55853–55859 (1344/1444/2344/2444/3344/3444/4444); dual 78073–78079 (2334/2344/2444/3334/3344/3444/4444).
+- 11,12,13: written 56187–56193 (1344/1444/2344/2444/3344/3444/4444); dual 78644–78650 (2334/2344/2444/3334/3344/3444/4444).
+- 11,12,22: written 56418–56424 (1344/1444/2344/2444/3344/3444/4444); dual 78630–78636 (2334/2344/2444/3334/3344/3444/4444).
+- 11,13,21: written 56785–56791 (1344/1444/2344/2444/3344/3444/4444); dual 78291–78297 (2334/2344/2444/3334/3344/3444/4444).
+- 11,13,22: written 56840–56846 (1344/1444/2344/2444/3344/3444/4444); dual 78672–78678 (2334/2344/2444/3334/3344/3444/4444).
+- 11,21,22: written 57315–57321 (1344/1444/2344/2444/3344/3444/4444); dual 78277–78283 (2334/2344/2444/3334/3344/3444/4444).
+- 12,13,21: written 58778–58786 (1244/1344/1444/2244/2344/2444/3344/3444/4444); dual 79687–79695 (2234/2244/2334/2344/2444/3334/3344/3444/4444).
+- 12,21,22: written 59466–59474 (1244/1344/1444/2244/2344/2444/3344/3444/4444); dual 79669–79677 (2234/2244/2334/2344/2444/3334/3344/3444/4444).
+- 13,21,21: written 60907–60915 (1244/1344/1444/2244/2344/2444/3344/3444/4444); dual 79144–79152 (2234/2244/2334/2344/2444/3334/3344/3444/4444).
+- 13,21,22: written 60979–60987 (1244/1344/1444/2244/2344/2444/3344/3444/4444); dual 79723–79731 (2234/2244/2334/2344/2444/3334/3344/3444/4444).
+
+Sorted decimal LF SHA-256: actual 22 (92) `ae121c3a7f7391cc54f567d2b0b3db6f52b88c5499bb34ea11dfeeee28f96cfa`; no actual 22 (78) `24505f664a43b40145b87737d608b6ebf32f35172c19f8a55773bee80ede3e69`; whole 170-bank `352cd6b2f703e637c015b95f55f186c266eb0e4f3d34ee111b73fc2276d431f1`. Hence the conservative W6 ledger becomes **9,289 paper / 38,831 structured finite / 0 original-only** of 48,120 (19.30% paper).
