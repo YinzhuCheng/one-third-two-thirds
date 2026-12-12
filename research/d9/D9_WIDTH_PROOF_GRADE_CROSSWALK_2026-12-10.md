@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,775/52,234 verified paper (93.37788%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,843/52,234 verified paper (93.50806%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2064,3 +2064,7 @@ The [fixed exchange and true-tail rank argument](D9_W4_TWO_CHAIN_TERMINAL_EXCHAN
 ### Width 4: original middle double-private projection and last abcd single-private projection (+88)
 
 The [extended middle double-private theorem](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_MIDDLE_TWO_EXCEPTION_GATES_PAPER_2026-12-13.md) uses the same fixed three inversions in the original `abdce` sequence; the new C-first balance uses the actual d-before-b contribution to pay the shared release cost, before any sign is taken. This closes 64 new keys/164 aliases across both true second-layer shapes, digest `9bf1aedeea169c0b3abe61874b804080d7524e40e91e5ef444260163521afcec`. The [four-mark abcd theorem](D9_W4_THREE_MINIMA_UNIQUE_PRIVATE_FIXED_ABCD_PAPER_2026-12-13.md) gives positive sign on an entire true rank domain by the fixed 7,5,3 inversions and six symbolic cutoff orders; 24 new keys/48 aliases, digest `b50c5892f29120196956fc7a06e7050439e66259e612ba028831fee9fd436eae`. Independent proof and alias audits confirmed both; the gates are disjoint by true private-child count. Three_minima **4,522/4,672**; width four **48,775/52,234 (93.38%)**. Remaining outside verified paper floor: 3,459.
+
+### Width 4: two actual c-supported children, fixed inverse (+68)
+
+The [single-fixed-pair theorem](D9_W4_THREE_MINIMA_TWO_TRUE_C_SUPPORTED_CHILDREN_PAPER_2026-12-13.md) keeps both genuine lengths under the same tilted measure. Strengthening a private release to a shared release removes only positive signed volume; the full tail then uses the same B I0 mass as the positive inner moments. Independent mathematics and original alias replay give 68 new complete keys, 130 original aliases, source digest `138e458f1d8f5c1b30044b1eb79bc399665b65ef8d08db18b69f93c9f0ae77d8`. This completes the remaining single-private references. Three_minima **4,590/4,672**, with 82 remaining (54 `abcde` and 28 `abdec`, both truly double-private). Overall width-four pure paper **48,843/52,234 (93.51%)**, 3,391 outside the audited floor.
