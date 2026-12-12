@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 46,756 / 52,234 formal keys (89.51258%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 3,090 / 4,672, v-first 170 / 2,501, and the one four-minimum standalone obligation. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 46,760 / 52,234 formal keys (89.52024%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 3,090 / 4,672, v-first 174 / 2,501, and the one four-minimum standalone obligation. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
