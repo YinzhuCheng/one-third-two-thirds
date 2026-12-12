@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,969/52,234 verified paper (89.92036%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,053 / 32,067 / 0 in conservative credit, or 33.36% / 66.64% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,505 / 31,615 / 0 in conservative credit, or 34.30% / 65.70% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -974,3 +974,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Full release of four prescribed marks across three source banks
 
 [The fixed-reference stopping proof and terminal insertion argument](./D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md) preserve all actual predecessor sets and original unequal completion weights. The real lower ideal and, only where needed, actual terminal exhaustion were verified in each source. Independent alias checks give +117 three_minima, +60 two_chain, and +32 v-first, for +209 distinct keys. The active counts are stem2 43,495, three_minima 3,207, two_chain 60, v-first 206, and the four-minimum standalone obligation 1. Total **46,969/52,234 pure paper (89.92036%)**; 5,265 not yet completely graded. No change to the frozen denominator.
+
+### Four mixed windows with actual pure extremes 04 and 40
+
+[The early-U1 and joint endpoint proof](./D9_W6_C04_X40_FOUR_MIXED_EARLY_U1_PAPER_2026-12-12.md) permits all genuine exterior orders, including U1 before L1; physical reflection reverses the same fixed named path. In the actual extreme-start-to-end case, use the first and last comparisons jointly. The independent review reproduced all fixed row and endpoint inequalities and the genuine early-U1 example. The original-scope 452 keys are distinct, sorted LF digest `97191b34482b1012fe255a5d7d46aefa8785a483eb3978c494af20aa6f1fae71`, with no duplication from either orientation. Current **16,505/48,120 paper (34.30%)**, 31,615 structured finite, 0 original-only.
