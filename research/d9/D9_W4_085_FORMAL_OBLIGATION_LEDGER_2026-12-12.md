@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 45,596 / 52,234 formal keys (87.29180%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,071 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
+**Current conservative paper credit: at least 46,400 / 52,234 formal keys (88.83103%).** The verified stem2 bank contributes 43,495 / 43,495, three_minima 2,875 / 4,672, and v-first 30 / 2,501. This numerator records exactly joined proof replacements only, not an estimate of the unlinked work. This is a progress measure of replaced proof obligations. It is not the fraction of actual D9 posets, and it is not yet a reachable-only first-exit census.
 
 ## Coverage contract
 
@@ -74,3 +74,7 @@ Checkpoint after the first-tail theorem: 20,882 pure paper keys (20,852 stem2 + 
 ### Three-minimum entrance: the first reference element has no private child
 
 [The exact deletion inequality](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md) applies to 1,970 previously uncredited formal keys (5,063 original aliases) with the full second-layer hypothesis. The three-minima subtotal is 2,071/4,672, and the overall frozen ledger is **45,596/52,234 paper (87.29180%)**. The other 6,638 obligations remain incompletely classified.
+
+### Single private child and a common second-layer predecessor
+
+[Exchange the two original minima on the same extension](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md#companion-bound-the-first-reference-element-has-one-private-child). The unique private child bounds the first minimum's unshared successors, and the original fixed majority order contradicts the injection. The disjoint increase is 804 raw-key-normalized obligations, with 1,574 original aliases. Total three-minima paper coverage is 2,875/4,672, and width-four paper coverage is **46,400/52,234 (88.83103%)**; 5,834 obligations remain incompletely classified.
