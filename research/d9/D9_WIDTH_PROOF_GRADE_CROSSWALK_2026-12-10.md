@@ -12,9 +12,9 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥43,626/52,234 verified paper (83.52031%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥45,596/52,234 verified paper (87.29180%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 13,345 / 34,775 / 0 in conservative credit, or 27.73% / 72.27% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,137 / 33,983 / 0 in conservative credit, or 29.38% / 70.62% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -922,3 +922,11 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Equal left windows with C04
 
 [The two-label fixed-path proof](./D9_W6_C04_EQUAL_LEFT_WINDOWS_PAPER_2026-12-12.md) keeps both actual named windows and integrates the actual C04 coordinate. The 72 row and eight endpoint coefficient bounds were reproduced separately, giving common reserve ≥0.28Z. The pinned normalized source join is disjoint from preceding credits: +220 for 10/10, +472 for 20/20, +350 for 30/30, each equally split by actual physical reflection. All require at least one depth-four mixed window and one of the established mixed rooms. Sorted decimal IDs, LF-terminated, give union SHA-256 `16e9b48d50f3c3d9f38fdc3812ec007a62c1b2be457d3fdf02b61cc3f005afca`. Current **13,345 / 48,120 pure paper (27.73%)**, 34,775 structured finite, 0 original-only. With the previously audited unequal pairs, the common C04 comparison theorem covers all D9-admissible left-depth pairs in the four mixed rooms; this does not include other rooms.
+
+### Three-minimum entrance: the first reference element has no private child
+
+[The exact deletion inequality](./D9_W4_THREE_MINIMA_NO_PRIVATE_CHILD_PAPER_2026-12-12.md) applies to 1,970 previously uncredited formal keys (5,063 original aliases) with the full second-layer hypothesis. The three-minima subtotal is 2,071/4,672, and the overall frozen ledger is **45,596/52,234 paper (87.29180%)**. The other 6,638 obligations remain incompletely classified.
+
+### C03 and equal left windows: transporting the real cutoff
+
+[The U4 cutoff theorem](./D9_W6_C03_EQUAL_LEFT_WINDOWS_PAPER_2026-12-12.md) keeps the common C04 potentials and charges the removed tail under the same real path. C-incident comparisons gain and lose the same mass before weighting; non-C edges retain their actual tail moments. The proof gives common reserve ≥0.31Z in the four stated mixed rooms. The pinned join adds 176+356+260=792 previously structured original keys across equal-left depths one, two and three. The sorted decimal LF union has SHA-256 `334655e80285746c173d2cb5dfa54ef02f61dde3f5c51f0233865b2ac1cc441d`. Current **14,137 / 48,120 paper (29.38%)**, 33,983 structured finite, 0 original-only.
