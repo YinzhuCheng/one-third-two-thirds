@@ -44,7 +44,7 @@ The near-4 lower reserve and each retained far-4 accounting rule are as follows 
 \begin{aligned}
  L&=50+\sum_{k=1}^{\min(j,b')}(3+\min(h_2,k))+
            \sum_{k=j}^{b'-1}(3+\min(h_2,j)),\\
- G_i&=28+2\!\sum_{k=1}^{\min(i,b')}M(\min(h_1,k),\min(h_2,k),\min(h_1,h_2,k)),\\
+ G_i&=22+2\!\sum_{k=1}^{\min(i,b')}M(\min(h_1,k),\min(h_2,k),\min(h_1,h_2,k)),\\
  D_i&=[b'\ge i]\!\left\{
  \sum_{k=i}^{\min(j,b')}M(r,\min(h_2,k)+[h_2\ge i],t)+
  \sum_{k=j}^{b'}M(r,\min(h_2,j)+[h_2\ge i],t)\right\},
@@ -55,11 +55,82 @@ Here \(L\)'s last sum skips the genuine roof's final same-gap position, where th
 \[
 \begin{array}{c|rrrrr}
 j\backslash b'&1&2&3&4&5\\\hline
-1&53&56&41&25&9\\
-2&53&49&29&-1&-50\\
-3&53&56&21&-28&-86\\
-4&53&56&48&-46&-119\\
-5&53&56&48&20&-149
+1&53&51&35&19&3\\
+2&53&43&23&-13&-62\\
+3&53&56&15&-40&-98\\
+4&53&56&42&-58&-137\\
+5&53&56&42&12&-167
 \end{array}
 \]
-If \(b'\ge4\) is actually attainable, true roofs also occupy the early gaps 1,2,3, with respectively at least 6,4,2 actual choices of minimum gap at fixed real 6. Late roof gaps 4 and 5 supply the corresponding true upper counts 4:2 for \(j\le3\), 10:2 when real 6 splits gap4, and 6:6 when gap5 splits. When h5=4, larger roof slots use the same threshold column 4, not 5. With feasible actual cutoffs, the \(j\le3\) net reserves are at least 624,468,300; the other two cases cost at most 60,136, paid once by the truly available earliest 6 gap's 624 reserve. This proves positivity for the favorable \(h_7\le h_8\) range once the local table is checked; the actual roof correction on this range is nonnegative by the common exchange. The same table on the **common roof** (both actual roofs within cap \(b\)) also gives the inverse-room early reserve by fixed \(j\): the number of genuine pairs with both gaps at least \(u\) is \((b-u+1+[u\le j\le b])(b-u+2+[u\le j\le b])\). Take successive differences for the actual minimum and use the worst earlier \(b'\le u\) column. This part is disjoint from true private 7 shells; no assumption that an inverse private shell is locally positive is made.
+Here 22 is the exact mandatory near-5 supply in a canonical far-4 slot: the 11 true near orders of \(0,1,2,3,5\) all pay \(5<4\), score 2 each in \(S_0\). Do not use 28 without a separate real donor.
+
+For the favorable \(a=h_7\le b=h_8\), retain both actual roofs even on the true 8 private tail and use the nonnegative signed roof correction. For fixed true6 gap \(j\), define \(L_c(u)=(c-u+1)_++[u\le j\le c]\). The true ordered count of both roof gaps at least \(u\) is \(L_a(u)(L_b(u)+1)\): the first support is nested in the second including the true slot split by 6. Difference of consecutive counts gives the true minimum roof gap \(u\); use the least of the first \(u\) columns of the table. If \(a\le3\), every contribution is positive. Otherwise only \((a,b)=(4,4),(4,5),(5,5)\) is possible. For \(j=1,\ldots,5\), the resulting lower vectors (in this cap-pair order) are \((1438,1649,1866),(1198,1347,1372),(1024,1120,1020),(858,890,648),(934,1254,572)\). Thus each true \(j\) can stand alone. This uses the true nesting and all same-gap name orders, not a late-gap reserve borrowed from an absent earlier slot. For the adverse common chunk use \(a=b\) with the same counted formula.
+
+
+## Strict inverse roof: a single true private-slot debt formula
+
+Keep \(h_3=0,h_4,h_5>0,h_7>h_8=b\), and \(e=h_6\), whence \(1\le b\le4,\ 1\le e\le5,\ h_4\le\min(4,e)\). Use the corrected baseline table in the preceding section for the true common roof and for the non-inverse private family. We partition conditionings by actual 6 near/far, which actual roofs are far, and whether actual 7 lies within its common cutoff. When 6 is near all true coefficients are nonnegative (4,1,2 also near), and the empty word supplies 1256. With 8 near and 7 far only 67,467 have negative coefficients, paid by true 6; 46 and 76 remain unused. With 7 near and 8 far the words 8,68,86 and 468,486,846 have nonnegative coefficients. With both roofs far and common, exchange is legal and the side contribution sums to zero. With actual 7 private, the only extra loss is \(8<6<7\), when \(S=S_0-3\). In the complementary non-inverse family \(S=S_0\); if \(b\le3\) its ordinary baseline table columns are nonnegative. For \(b=4\) the only negative ordinary shell terms have true 8 at gap4, 7 at gap5, 6 genuinely before 8, with \(j=2,3,4\). There is one remaining such order for \(j=4\); the other tied order is already in the true inverse family. Thus a single cap \(13+40+58=111\) covers them.
+
+### The 22 true negative private words as a weak-chain cofactor
+
+Fix true private 7 after 6, and actual 8 before 6 at \(u,j\) respectively, \(u\le b,\ u\le j\le e\). Extra far roots come from \(\{1,2,4,5\}\). Since 1,2 precede 5 and 5 precedes 8, these roots either all lie before 8 or only 4 can be between 8 and 6. The near coefficients follow from the actual masks: if 4 and 5 stay near, there are 37 near orders of \(0,1,2,3,4,5\) with 15 paying \(43\), 14 paying \(54\), net \(-61\); if 4 stays and 5 goes far, there are 18 or 5 orders according as 2 stays or goes too, with 7 or 2 paying \(43\), yielding \(-51,-14\). If 4 goes but 5 stays, near mass 11 all pays \(54\), net \(-11\). If both go, conditional near masses \(8,2,3,1\) correspond to neither, 1 only, 2 only, or both 1 and 2 far; sign is \(-4\) per order if \(4<5\), minus one otherwise. This gives the following 22-word absolute coefficient sums grouped by \(k\), the number of roots before 8, and \(q\), the latest position among 1 and 4 in that ordered part (zero if none):
+\[
+\begin{array}{c|l}
+ A\ (\text{none between 8 and 6}) & 00:61,\ 10:51,\ 11:11,\ 20:14,\ 21:32,\ 22:8,\ 31:12,\ 32:20,\ 33:5,\ 42:4,\ 43:8,\ 44:2\\
+ B\ (\text{4 between 8 and 6}) & 00:11,\ 10:8,\ 20:3,\ 21:2,\ 31:1,\ 32:1
+\end{array}
+\]
+For example \(A_{21}=32\) arises from actual 45 ordered before 8 and \(A_{22}=8\) from 54, while \(B_{20}=3\) from 25 before 8 and the sole 4 between 8 and 6.
+
+Choose any \(r_+\ge h_4\) solely as a debt cap. Genuine 1 and 4 after the first exterior have gaps at most \(a=\min(r_+,u)\) here, whereas 2 and 5 may be relaxed to \(u\). Let
+\[
+ W_{kq}(u,r_+)=\sum_{\ell=q}^k \binom{a+\ell-1}{\ell}\binom{u-a+k-\ell-1}{k-\ell}.
+\]
+This sums the weak named-slot chains with \(\ell\) points in the first \(a\) gaps. A zero-length range only admits zero points. Conditional same-gap labelled order has not been dropped. If 4 lies between the fixed 8 and 6 there are at most \((\min(r_+,j)-u+1)_+\) legitimate extra gaps, allowing the same-gap ordinal entry between those two. Only after these genuine conditional counts multiply by the possible actual private 7 gaps. Set
+\[
+ \mathcal D(e,b;r_+)=\sum_{u=1}^b\sum_{j=u}^e
+ (6-\max(j,b+1))\left(
+ \sum A_{kq} W_{kq} +(\min(r_+,j)-u+1)_+\sum B_{kq}W_{kq}
+ \right).
+\]
+This bounds only the negative terms of the genuinely inverse private block. The real near-order sum underlying it has not been repriced by a different roof path.
+
+### Actual supplies from disjoint words
+
+Choose \(r_-\le h_4\) as a lower bound for actual real root availability (and \(r_-\ge1\)). Obtain the following reserves using real gap ranks, not cap-enlarged donors:
+\[
+\begin{aligned}
+ P&=\sum_{j=1}^e\bigl(414-(6-j)(68+14\min(r_-,j))+68\min(r_-,j)\bigr),\\
+ U&=\sum_{u=1}^b(510+304\min(e,u)+118(e-u+1)_+),\\
+ J&=\sum_{u=1}^b\sum_{j=1}^e
+ \left(70[j\le u]\min(r_-,j)+28[j\ge u](\min(r_-,j)+[r_-\ge u])\right),\\
+ F&=118\sum_{j=1}^e\min(b+1,j).
+\end{aligned}
+\]
+Here \(P\) uses actual 6 to pay 67/467 and then the unused actual 46; using \(r_-\) is valid because \(68-14(6-j)\ge0\) for \(j\ge2\), and the \(j=1\) coefficient uses exactly one. \(U\) uses only 8/68/86, \(J\) uses 468/486/846 (the two same-gap orders have genuinely distinct 4 slots), and \(F\) uses true 76 with at least b+1 possible actual 7 gaps. These four sets have an actual near roof and are mutually disjoint. They exclude all genuinely inverse negatives except the separately paid 67/467.
+
+For the shared double-far roof region define \(L_j(u)=b-u+1+[u\le j\le b]\) for \(u\le b\) and zero thereafter. Let \(T\) be the corrected v22 baseline displayed above; then that genuine region gives
+\[
+ C=\sum_{j=1}^e\sum_{u=1}^b
+ \big(L_j(u)(L_j(u)+1)-L_j(u+1)(L_j(u+1)+1)\big)
+ \min_{v\le u}T_{jv}.
+\]
+The extra one in the available rank count when 6 lies in the segment preserves both orders relative to 6; the two true roofs themselves are named and obey the actual common cap. Their paired direction difference cancels, so this is a bound on their one combined signed baseline, even if some constituent positions are negative. No part of \(C\) uses a private 7. Add the genuine empty-word 1256 and pay all inverse-private debts from the above total, as well as the 111 possible non-inverse debt when \(b=4\):
+\[
+ S_{\rm sum}\ \ge \ 1256+P+U+J+F+C-\mathcal D(e,b;r_+)-111[b=4].
+\]
+
+### Small ordinal inequalities, not a scan of source gates
+
+On \(e\le3\), use \((r_-,r_+)=(1,e)\). On \(e=4,5\), use \((1,4)\) except at \((e,b)=(4,2)\) or \((5,3)\), where split \(h_4=1\) by \((1,1)\), and \(h_4\ge2\) by \((2,4)\). The finite arithmetic below is only the explicit common cofactor rule for true ordinal counts, independent of \(h_1,h_2,h_4,h_5\) throughout each envelope. It does not recheck source signatures or choose a key-dependent ordering. Signed reserves **including** the 111 charge on b=4:
+\[
+\begin{array}{c|rrrr}
+e\backslash b&1&2&3&4\\\hline
+1&1806&3258&4780&6229\\
+2&1356&2233&5348&8364\\
+3&1190&548&3196&8985\\
+4&1360&\min(2232,164)&330&7039\\
+5&1944&109&\min(5651,676)&4995
+\end{array}
+\]
+For a hand-check of the latter newly needed split, at \(e=5,b=3\), \(r_-=2,r_+=4\), \((P,U,J,F,C,\mathcal D)=(1312,4770,1526,1652,3976,13816)\). At its companion \(r_-=r_+=1\) these are \((1180,4770,896,1652,3976,8079)\). The positive uniform minimum **109** covers the entire inverse room, including the two adverse real examples from the earlier section. This candidate completes r3 only if the corrected canonical near-5 and full common-prefix bookkeeping pass independent review.
