@@ -1,6 +1,6 @@
 # Width 4: frozen 085 finite proof-obligation ledger, v1
 
-**Current conservative paper credit: at least 47,354 / 52,234 formal keys (90.65743%).** The verified subtotals are stem2 43,495 / 43,495, three_minima 3,207 / 4,672, two_chain 60 / 1,369, v-first 568 / 2,501, three_leaf 20 / 153, one four-minimum standalone, and three private-chain named obligations. This measures replaced proof obligations, not the proportion of actual D9 posets.
+**Live coverage is maintained in the [grade crosswalk](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md).** This file freezes the proof-obligation denominator and records historical source joins. The counts below are dated proof-audit snapshots, not the current paper floor or the proportion of actual D9 posets.
 
 ## Coverage contract
 
