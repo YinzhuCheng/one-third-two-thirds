@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,760/52,234 verified paper (89.52024%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,969/52,234 verified paper (89.92036%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 16,053 / 32,067 / 0 in conservative credit, or 33.36% / 66.64% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -970,3 +970,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Four mixed windows with 04 and 20
 
 [One original-weight comparison budget](./D9_W6_C04_X20_FOUR_MIXED_COMMON_PRICE_PAPER_2026-12-12.md) applies at every shallow-mixed count. All four actual path endpoint estimates and the local comparison bounds were independently reproduced. The genuine 20 window restricts the exterior orders but changes the weight; the 30-window price is not substituted. Source upgrade +468, sorted decimal LF digest `c64c9b3471eb9c799d71f7454eb1bccdd04b12506e4b855fa15cf36d1920c6b2`, identical shore counts, disjoint from the 686-key X30 bank. Current **16,053/48,120 pure paper (33.36%)**, 32,067 structured finite, 0 original-only.
+
+### Full release of four prescribed marks across three source banks
+
+[The fixed-reference stopping proof and terminal insertion argument](./D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md) preserve all actual predecessor sets and original unequal completion weights. The real lower ideal and, only where needed, actual terminal exhaustion were verified in each source. Independent alias checks give +117 three_minima, +60 two_chain, and +32 v-first, for +209 distinct keys. The active counts are stem2 43,495, three_minima 3,207, two_chain 60, v-first 206, and the four-minimum standalone obligation 1. Total **46,969/52,234 pure paper (89.92036%)**; 5,265 not yet completely graded. No change to the frozen denominator.
