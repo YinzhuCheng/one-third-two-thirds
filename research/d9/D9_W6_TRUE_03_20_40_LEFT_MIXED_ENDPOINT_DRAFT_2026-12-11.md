@@ -357,3 +357,74 @@ Pair the \(v,ev\) terms in row 1 to bound it above by \(-38160+4672+14850+524<0\
 \end{aligned}
 \]
 All work stays in the same true chamber density. Independent reconstruction of the signed factorial moments reproduced the named price inequalities and the full signed polynomials. The bound is an analytic replacement for this room, independent of original per-type sign minima; source intersections are recorded separately.
+
+
+## Acyclic residual triangle: two right names without 22
+
+Keep actual \(C03,X20,Y40,L21/31,A12,B12/13\), their true cut weights, the original fixed path, and the physical dual. Take \(e\) on the optional real L31 slot and \(v\) on the optional B13 slot, with \(0\le e,v\le1\). The coefficient bank is the four disjoint actual occupancy atoms \(1,e,v,ev\) from the same true exponential gap formula. With \(d_i=M_{Yi}\) and \(r_{ij}=M_{ij}+d_i-d_j\), the Y row vanishes and the C row never requires a positive fee. Give C precisely one head price \(c\). This leaves only positive residual edges following \(X<L<A<B\).
+
+There is a stronger price than buying separate row maxima. Condition on the actual charged X edge (if absent, an unused first head L is available in the relaxed residual graph). If it goes to L, the residual is at most \(\max(r_{LA}+r_{AB},r_{LB})\); if to A, it is at most \(\max(r_{LB},r_{AB})\), since these compete for the same B head; if to B, it is at most \(r_{LA}\). Thus
+\[
+ Q=\max(r_{XL}+r_{LA}+r_{AB},r_{XL}+r_{LB},r_{XA}+r_{LB},
+ r_{XA}+r_{AB},r_{XB}+r_{LA})
+\]
+is a legitimate bound even when an edge is dropped because its weight, endpoint, or sign differs. It cannot price two different incoming edges to the actual B.
+
+Use the actual baseline \(r_{XA}+r_{LB}\) and add \(v(q_0+q_1e)\), where the only nonzero pairs are \(j0:(0,232),j3:(60,170),j6:(48,0),j8:(22,0)\). Call the bound \(Q^\uparrow\). For C choose \(r_{XC}\) at \(j0\), \(r_{LC}\) at \(j4,j7\), \(r_{AC}\) elsewhere, with \(82(1-e)(1-v)\) added at \(j1\) and \(10(1-e)v+e(64+46v)\) added at \(j7\). These same-name inequalities follow from the four occupancy coefficients before measuring a path; for example in separation the competing \(r_{XA}+r_{AB}\) difference, less its assigned \(232ev\) correction, is
+\[
+ -(1-v)(2374-824e)-1390v(1-e)\le0 .
+\]
+The true potential order \(d_C\ge d_B\ge d_A\ge\max(d_L,d_X)\ge d_Y=0\) gives \(P^\uparrow=5d_C+d_B-d_X+e(p_0+p_1v)\), with nonzero pairs \(j2:(88,40),j3:(4,24),j7:(36,14),j8:(4,6)\). The correction handles only the possible true second minimum change \(d_X-d_L\); no shape-specific rank relay is used.
+
+With every actual path weight preserved and at most six on a charged residual, \(H\le P^\uparrow+6(c+Q^\uparrow)\). The four signed coefficients of \(F_j=28Z_j-3P^\uparrow-18(c+Q^\uparrow)\), in \(1,e,v,ev\), are
+\[
+\begin{array}{r|rrrr}
+0&191402&35296&-4384&3521\\
+1&-33750&3000&-18994&-1332\\
+2&-31520&-1810&-11738&-495\\
+3&-8630&-878&-10458&-3483\\
+4&-23580&2132&-8106&574\\
+5&-12804&-1244&-4554&-490\\
+6&-3108&-402&-4146&-402\\
+7&-4284&-522&-1846&-403\\
+8&-692&-146&-1434&-219\\
+9&0&0&0&0
+\end{array}
+\]
+For each crossed tape the constant dominates any positive coefficients even on the whole unit box, so the prescribed true cut may omit any crossed tape without weakening the all-tape lower bound. Adding the signed polynomials first gives
+\[
+ 73034+35426e-65660v-2729ev\ge4645>0 .
+\]
+No endpoint discount is needed. Independent reconstruction of the disjoint slot atoms and the five competing edge combinations confirmed the sign constraints and the entire polynomial. This proof concerns the named window family only; source scope and de-duplication are separate from the shell calculation.
+
+
+## Common residual triangle: actual 22 with retained 11 and a second right name
+
+Keep \(C03,X20,Y40,K22,A11,B11/12/13\) on the original fixed path, actual cut, and common true factorial law, with both physical orientations. Parameterize the optional actual B increments by \(v\le u\) as above. Only \(j=0,\ldots,6\) can be nonempty; at \(j=7,8,9\) the retained actual 11 is absent from every legal fiber. Define \(d_i=M_{Yi}\), \(r_{ij}=M_{ij}+d_i-d_j\). The true potential order yields \(P=5d_C+d_B-d_X\). Charge \(c=r_{AC}+64(u-v)[j=3]\) once to the head C. The real comparisons show \(r_{Ci}\le0\) and \(r_{iC}\le c\), and the Y residuals are identically zero.
+
+After removing C's incoming edge from the account, positive residual edges are X outgoing to \(K,A,B\) and edges of the triangle on \(K,A,B\). Denote \(x=r_{XA},y=r_{XK},z=r_{XB},a=r_{AK},b=r_{AB},k=r_{KB}\). On \(j=0,1,2,3,5\) we have \(a,b\ge0\); \(k\) is signed. If the actual residual out-edge of X goes to A, then neither K nor B may enter A. The remaining triangle costs at most \(\max(a,a+k,b,b-k)\), since A can only start one branch. If X enters K, the two remaining possible B charges have the same head and cost at most \(\max(b,k)\). If X enters B, the analogous charge to K costs at most \(\max(a,-k)\). If X has no charged edge, the bound for X toward A without x still covers the triangle. On \(j=4,6\), the order is \(K,A,B\), both K-edges are nonnegative, and \(a'=-a\ge0\); after X to A, K, B, the remaining prices are at most \(\max(b,k),\max(a'+b,k),a'\), respectively. This is a single incidence argument about the actual competing heads, not a sum of separately optimized paths.
+
+A uniform upper price for both orientations of the triangle is \(Q=x+b+m\), where \(m=(1-u)|r_{KB}(0,0)|\). Its seven baseline coefficients are \((1110,506,310,44,72,8,8)\), all from the same actual A/B-equal chamber. For the first five tapes of the signed type above, the defining sufficient differences are
+\[
+ x-y,\quad z-x,\quad a,\quad b,\quad m+k,\quad b-k,\quad b+m-a-k,\quad b+m-z+x-a,\quad b+m-z+x+k.
+\]
+These cover all three X choices and the absence of X. For separation, their coefficient triples in \(1-u,u-v,v\) are \((444,468,576),(0,636,1188),(1110,1640,1856),(0,2524,4734),(0,222,2090),(1110,2302,2644),(1110,662,788),(0,248,1690),(0,2110,5636)\). The potentially opposing terms are kept together. For example the seventh is \(1110-448u+126v=1110(1-u)+662(u-v)+788v\); another is \(248u+1442v\). Across \(j=1,2,3,5\) the seventh triples are respectively \((506,274,348),(310,230,172),(44,46,100),(8,70,84)\); the other displayed differences have nonnegative coefficients already in \(1,u,v\). For the DAG rooms \(z=x\), and the needed \(b+m-k,\ x+m-y-a',\ b+m-a'\) are respectively \(70u+54v,\ 96-20u+8v,\ 278u+262v\) at \(j=4\), and \(6u+18v,\ 8-4u,\ 22u+66v\) at \(j=6\). Thus \(H\le P+6(c+Q)\) on the same original path.
+
+All coefficients follow from the earlier exponential cofactor with true disjoint B atoms. For separation the intervals are \(C[4,7],X[2,4],Y[0,4],K[2,6],A/B_{\rm base}[3,5]\), with B alone carrying \(u@6,v@7\). The directly extracted triples in \(1,u,v\) for \((Z,d_C,d_B,d_X,r_{AC},x,y,z,a,b,k)\) are
+\[
+(21944,4414,3878),(17984,3834,3356),(11678,4414,3878),(5188,1166,1012),(5074,1432,1232),
+\]
+\[
+(2224,530,460),(1780,506,352),(2224,1166,1012),(1110,530,216),(0,2524,2210),(-1110,1332,1868).
+\]
+In the ordinary endpoint regime use \(\delta_s\ge d_C-d_B-1118(1-u)\) only on separation, since \(d_C-d_B-d_X=1118-1746u-1534v\). For actual \(Y\to\cdots\to C\) use weight five, rather than six, for the true incoming C edge on **every** tape. For \(F_j=28Z-3P-18(c+Q)\) and \(F_j^*=F_j+3c_j\), the crossed \(F_j^*\) triples are
+\[
+(-17648,-18092,-23470),(-7148,-14864,-10526),(-1384,-3524,-7734),
+(-7476,-7616,-7690),(-1884,-5332,-2822),(-864,-756,-2334).
+\]
+They are nonpositive coefficientwise. Both regimes can therefore safely charge all crossed tapes even when the actual cut keeps fewer. Independent true-cofactor and incidence reconstruction reproduces the totals:
+\[
+\text{other ends: }180714-55994u-87634v\ge37086,\qquad
+\text{actual }Y,C\text{ ends: }152676-50318u-71470v\ge30888.
+\]
+This is a paper replacement for the named K22/A11/B11–13 room; the true original-key join is recorded separately.
