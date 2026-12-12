@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,054/52,234 verified paper (90.08309%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,351/52,234 verified paper (90.65168%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 23,046 / 25,074 / 0 in conservative credit, or 47.89% / 52.11% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -1065,3 +1065,9 @@ The accepted width-six total is **21,463 paper, 26,657 structured finite, zero o
 [Two shallow mixed names and two pure twins on each wing without a shallow pure anchor](D9_W6_TWO_SHALLOW_MIXED_OPPOSITE_TWINS_NO_ANCHOR_PAPER_2026-12-12.md) covers depth pairs 2/2, 2/3 and 3/3 and physical dual. The true cutoff laws include new crossing charts, using the common weight throughout both class potentials. The minimum reserve is 0.460Z. There are 207 raw original matches, 32 in the original paper union, hence **175** new keys; sorted LF digest `54f667837b75eaa1ccbfd720e5480f6f1a3f6508d1bab42091418cfce7ffbfef`.
 
 The accepted width-six ledger is **23,046 paper; 25,074 structured finite; zero original-only** of 48,120, or 47.89% paper.
+
+### Arbitrarily many actual marked successors in the same roof branch: +297
+
+[The first actual marked successor is the only cutoff needed](D9_W4_V_FIRST_ONE_MARKED_ROOF_SUCCESSOR_PAPER_2026-12-12.md). Exterior moves do not change its rank in the fixed branch word; no comparison in the fixed score changes. This subsumes the isolated and single-successor cases without adding them again. Exact source: 74+131+92 new keys, 81+171+130 aliases, respectively for 2, 3, 4 actual marked successors; hashes and the proof are linked above. The 359 total keys of this family include 14+48 previously accepted. Independent analysis and original role matching were both checked.
+
+The conservative width-four formal paper rate is now 90.65%. All actual-branch-root cases covered by the selector are complete, not the remaining saturated roof shapes.
