@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,919 / 39,201 / 0 in conservative credit, or 18.53% / 81.47% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 9,023 / 39,097 / 0 in conservative credit, or 18.75% / 81.25% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -690,3 +690,18 @@ The pinned source models_w6.tsv digest is `f8b556678f73c9a2cd93c409cf0253f16208f
 - actual L21/R13: written 94320–94329 with true cuts 2224/2234/2244/2334/2344/2444/3334/3344/3444/4444; dual 50933–50942 with cuts 1144/1244/1344/1444/2244/2344/2444/3344/3444/4444.
 
 Sorted decimal LF digest for the 72: `ab7479702bf99c645cc03e86bea626647a24c7822b4a6c5eb15f25b21277f8bc`. The second 21 with R11 or R12 has 32 source hits outside this previously accepted bank; these are deliberately not counted. The actual R13 still occupies a full-depth budget even when L is 21. Of the old 328 bank, 128 have paper replacements and 200 still retain the finite guard. The audited W6 checkpoint is **8,919 paper / 39,201 structured finite / 0 original-only** of 48,120.
+
+
+### Shared true 22 with one left and one right name: +104 paper restorations
+
+The [shared-22 endpoint proof](./D9_W6_TRUE_03_20_40_LEFT_MIXED_ENDPOINT_DRAFT_2026-12-11.md#shared-two-wing-22-signed-price-with-the-actual-terminal-regime) preserves the actual fixed path, all viable cut tapes and the original signed factorial multiplicities. The true extra positive R-to-22 edge receives its own outgoing fee; R still has one incoming fee. The actual 40-to-03 endpoint regime charges the last edge's five-weight on every true tape and has margin at least 7686. For all other actual endpoints, only the compulsory separation discount is needed and the margin is at least 14508. These are same-density signed coefficient inequalities, rather than original window sign checks. The pure-paper grading is limited to the following true shapes and cuts.
+
+The pinned models_w6.tsv digest is `f8b556678f73c9a2cd93c409cf0253f16208f423d4149e369e7772865d92b1ae`. Intersecting actual K22, L21/L31, R11/R12/R13 with the old 328-bank, and anti-joining the pinned early paper union and all current credited lists, gives exactly 104 original keys. Each following ID interval is in ascending correspondence with its listed cuts.
+- L21/R11: written 88562–88568 (2334/2344/2444/3334/3344/3444/4444); dual 50302–50308 (1344/1444/2344/2444/3344/3444/4444).
+- L31/R11: written 88667–88673 (2334/2344/2444/3334/3344/3444/4444); dual 50424–50430 (1344/1444/2344/2444/3344/3444/4444).
+- L21/R12: written 91772–91780 (2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51301–51309 (1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- L31/R12: written 91907–91915 (2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51879–51887 (1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- L21/R13: written 94360–94369 (2224/2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51408–51417 (1144/1244/1344/1444/2244/2344/2444/3344/3444/4444).
+- L31/R13: written 94510–94519 (2224/2234/2244/2334/2344/2444/3334/3344/3444/4444); dual 51986–51995 (1144/1244/1344/1444/2244/2344/2444/3344/3444/4444).
+
+Sorted decimal LF digest: `e0b37523dd2371ee860e91c562c871c8ff334cb24eda256c3d5aa7f3eb3409e7`. The historical 328 bank now has 232 paper and 96 still structured finite; conservative W6 across the 48,120 keys becomes **9,023 paper / 39,097 structured finite / 0 original-only (18.75% paper)**. Other hybrids are not credited here.
