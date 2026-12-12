@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,498/52,234 verified paper (90.93311%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥46,811 verified paper (97.28%); 1,309 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | ≥46,993 verified paper (97.66%); 1,127 outside the current disjoint paper basis, all previously covered at least structurally; zero original-only; this complement is not a list of open proofs |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2002,3 +2002,7 @@ The [scope-by-scope paper and source verification](D9_W6_PAPER_COVERAGE_DISJOINT
 ### Width 4: real second-layer witness before c in the middle-c branch (+15)
 
 The [fixed two-comparison proof](D9_W4_THREE_MINIMA_MIDDLE_SINGLE_REAL_X_BEFORE_C_PAPER_2026-12-12.md) covers one actual extra second-layer name x, outside the upper set of c, with actual full predecessor set {b} or {a,b}. The original reference must place x before c. The two fixed inverse probabilities add to at least 7/10 under one true measure, as independently audited. The normalized complete 15 keys and 30 original aliases are disjoint from prior paper entries, SHA `6229c311a38756f3f8df8ebef66939248254c1498f2d0f34c063b2e93c013f25`; the reverse and multiple-extra branches are not counted. Three_minima 3,351/4,672, overall **47,498/52,234 (90.93%)**.
+
+### Width 6: disjoint basis extension, two already proved centered cohorts
+
+The [centered scope appendix](D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#two-additional-reviewed-one-center-scopes) adds the actual bounded-coordinate-depth theorem (86 additional keys after anti-join) and the actual long-plus-balanced mixed theorem (96). The disjoint covered basis grows to **46,993/48,120 (97.66%)**, digest `3b4fa0a192c3a1993edf2bd6fe435365df29568dd0b7ce10acc916c6bfe3034b`; the current complement is 1,127 and need not all be mathematical gaps. A claimed full paper result in a historical summary without a recovered proof was not used for this bound.
