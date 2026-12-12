@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,756/52,234 verified paper (89.51258%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,679 / 33,441 / 0 in conservative credit, or 30.50% / 69.50% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 14,899 / 33,221 / 0 in conservative credit, or 30.96% / 69.04% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -946,3 +946,7 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 ### Four prescribed minima: a shared inequality and its first-letter application
 
 [The true four-window comparison proof](./D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md) bounds the adjacent inversion sum for each fixed reference under the full law of extensions. It replaces the one original `four_deadlines.py` obligation used to rule out the four-minimum entrance (not unrelated later same-downset tests). Conditioning on the original first letter also discharges 215 disjoint three-minimum keys with two private children and one preceding the second minimum in the reference, all 592 aliases. Net +216. Three-minima subtotal 3,090/4,672, v-first 170/2,501, stem2 43,495/43,495, standalone 1 credited. Overall **46,756/52,234 pure paper (89.51258%)**, with 5,478 not yet completely classified by grade.
+
+### C01 and equal left windows: multiple real overlap regions
+
+[The U2 cutoff theorem with the actual two-edge endpoint bound](./D9_W6_C01_EQUAL_LEFT_WINDOWS_MULTI_SPILL_PAPER_2026-12-12.md) preserves the different signed cutoff terms of all overlapping intervals. Of 308 exact depth-screened keys, 88 with equal depth one were already proved. The other 132+88 are disjoint and change grade. Paper **14,899/48,120 (30.96%)**, structured 33,221, original-only 0. The C01–C04 comparisons are instances of the same clipped integral, not four separate comparison principles.
