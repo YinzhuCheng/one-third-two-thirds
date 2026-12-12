@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥46,992/52,234 verified paper (89.96439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 18,382 / 29,738 / 0 in conservative credit, or 38.20% / 61.80% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 18,871 / 29,249 / 0 in conservative credit, or 39.22% / 60.78% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1012,3 +1012,9 @@ Width 6: **18,382 paper, 29,738 structured finite, zero original-only**, 38.20% 
 ### Width-four three-successor chain prefix: +3 named obligations
 
 [One proof for three literal references](D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_PAPER_2026-12-12.md) replaces the tests for `abcuvdw`, `abcudvw`, `abcduvw`. The independent source join matches metadata entries 8–10 of the original `three_successors_3` bank. The actual private-chain entrance and the original fixed majority reference are still inherited. Width 4 now has **46,992/52,234** verified paper obligations; 5,242 remain not fully graded.
+
+### Four shallow mixed windows: last five pure-depth pairs, +489 paper keys
+
+The [C03 comparison proof](D9_W6_C03_ALL_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md) covers actual pure-depth pairs (1,3), (2,3), (3,3) by one fixed-path bound (H/Z ≤ 8.720), so the reserve is at least (1.840Z). The [C04 comparison proof](D9_W6_C04_X10_X40_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md) handles (1,4), (4,4), with reserves at least (1.333Z), (0.148Z), and retains the actual extra early-U1 entrance for X40. Both use the original six named windows, full original counting measure and all genuine cuts, including physical reversal of the same path. Internal weighted row and actual endpoint comparisons were independently replayed without rescanning configurations or paths.
+
+Use the same pinned source selector as for the previous 475 keys, now at the five previously uncredited pairs above. The increments are 64+116+84 and 80+145. Sorted decimal LF hashes: `6e0c736088ca4561251432de35450d812f2ff2668e00cb90e1c8e0a489b6da65`, `ddc1014f613fdfa0e0303ac3d07ed41c35301ae00d9a435cd15b7802ba16f45e`. The anti-join has no match to the old 3,659-key union or previously recorded exact credits. This completes all **964** all-shallow, four-mixed keys with at least one non-11 mixed name; the **116** all-11 keys were already paper. Together with **3,008** full-depth four-mixed keys, this gives **4,088** paper keys for exactly four actual mixed windows, one nonzero pure window on each side and no 00, compared with the conservative whole-width total **18,871 / 48,120 (39.22%)**. This does not cover other flank occupancies or general width six.
