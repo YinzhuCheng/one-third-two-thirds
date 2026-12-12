@@ -663,3 +663,11 @@ No cell remains finite after replacing the stale grade references and reading co
 
 ```
 
+## Two additional reviewed one-center scopes
+
+Neither relies on the historical split-wing three-mixed or four/five-mixed summary. Use the previous certified set first, then apply these predicates to the pinned original keys, removing anything already present:
+
+- [Actual coordinate depths at most two](D9_W6_ONE_REAL_CENTER_BOUNDED_WING_DIRECTED_TOPOLOGY_PAPER_2026-12-10.md): with one true 00, all five other windows have both coordinates at most two. The paper uses a global directed incidence bound and the inequality that among two consecutive edges in the residual three-label segment at least one is cheap. The mathematical scope does **not** inherit the narrower high-count restriction used to claim old net source credit. Gross 561, new to this basis 86, digest `2e11e7d47346b4ef0675f7f96f36fa9c84933e4161ad858b3ac8227e49b4cd46`.
+- [A true long and a true balanced mixed window](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md): one actual 00, actual 31 paired with 12/21/22, and three lows from 10,01,11,20,02 without both actual 20 and 02, including physical reflection. Gross 180, new to this basis 96, digest `b5cb9db81515cda0a88ee62192a76c11104723579477ee14480eccbead19ac7a`.
+
+The expanded disjoint paper basis is **46,993/48,120 (97.66%)**, sorted-LF digest `3b4fa0a192c3a1993edf2bd6fe435365df29568dd0b7ce10acc916c6bfe3034b`. Its complement has 1,127 keys, digest `82ed119a54781dde7858aaf6f4b3348e652d7e2b338239097e4949670d0f7ae7`, which are unclassified by this basis, not necessarily all awaiting a paper proof.
