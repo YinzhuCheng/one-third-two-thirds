@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥29/52,234 verified paper (0.05552% baseline); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 10,169 / 37,951 / 0 in conservative credit, or 21.13% / 78.87% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -21,6 +21,10 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
 
 Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 6/9 paper (66.67%; widths 2,3,7,8,9,10), 1/9 structured finite (11.11%; 6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
+
+### Width-four formal denominator, version 1
+
+The [reproducible 085 v-first denominator](./D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md) normalizes 60,238 source occurrences to 52,234 finite proof-obligation keys; it includes narrower exposed cores and retains true mode and phase. Five source-native rows give a verified baseline of 29 distinct complete alias sets on paper (29/2,501 in v-first). This is a fixed formal upper-envelope catalog, not a census of actual posets or reachable-only exits. Keep unjoined keys ungraded pending source reconciliation.
 
 ### Active source-native width-four checkpoints
 
