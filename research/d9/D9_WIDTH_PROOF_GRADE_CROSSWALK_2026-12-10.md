@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,065 / 18,055 / 0 in conservative credit, or 62.48% / 37.52% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,477 / 17,643 / 0 in conservative credit, or 63.34% / 36.66% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1155,3 +1155,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Width 6: nonshallow twin 30 and one full mixed, +334 paper keys
 
 [Unified three-dimensional true-window proof](D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md) applies to actual opposite 03/03,02/03,02/04,03/04. Capacity excludes true A31, and true A13 in two branches. Actual cutoff and joint edge signs give strict reserve ≥0.25Z. Exact anti-join 334 keys, no initial/earlier hit and physical-dual overlap with the prior twin20 family explicitly omitted. Sorted decimal LF SHA-256 `07f2498f34ea4a6fb783ef992597c3ba99e72c1b85721fad0490410fe68faa25`. Current: **30,065 paper, 18,055 structured finite, zero original-only** of 48,120 (62.48%).
+
+
+### Two distinct pure pairs, a genuine 20 on one side, no shallow anchor, exactly one full mixed: +412
+
+[The signed two-chord theorem](D9_W6_NONSHALLOW_DISTINCT_WINGS_ONE_FULL_MIXED_PAPER_2026-12-12.md) uses both actual pure chords, the correct different truncations of 22 and 12, and the true signed middle in exceptional genuine endpoint combinations. Paper proof independently reviewed; reserve ≥0.25Z. The 412 exact native keys are 51/102/104/51/104 by unordered pure-depth pairs (23,23),(23,24),(23,34),(24,24),(24,34). The uncredited (34,34) case is excluded. Disjoint earlier one-full scopes by no shallow anchor and neither wing a twin. Exact source digest `2d12fb35d595a99e56fe9102ba537162485ebe52aea73882330deed435d0010b`. Current: **30,477 paper, 17,643 structured finite, zero original-only** of 48,120 (63.34%).
