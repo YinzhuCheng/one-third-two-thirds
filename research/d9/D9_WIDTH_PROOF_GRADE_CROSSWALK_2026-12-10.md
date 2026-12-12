@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,466/52,234 verified paper (90.87185%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,483/52,234 verified paper (90.90439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 45,357 / 2,763 / 0 in conservative credit, or 94.26% / 5.74% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -1909,3 +1909,7 @@ The [unified true-weight potential proof](D9_W6_ZERO_MIXED_PURE_WINGS_PAPER_2026
 ### Width 4: three minima, two private children, projected c-last order (+32)
 
 The [companion five-mark proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABDEC_PAPER_2026-12-12.md) keeps the original fixed order a,b,d,e,c and uses inverse weights 0,1,1,2 under the same original law. Unlike the c-first proof, the real a-after-first-exterior tail is explicitly integrated; its two coefficient payments remain disjoint. Independently audited and normalized per all original aliases. 32 complete disjoint keys and 86 raw aliases, no partial keys, digest `bcee22a17c9a5c0c1bc09bb3850f33d82667547bc9cd3de63dbdf2aa02d909f9`. Three_minima 3,319/4,672, overall **47,466/52,234 (90.87%)**. The c-middle order's 60 keys in the b-qualified subfamily still require a separate proof; they were not counted.
+
+### Width 4: c-middle, genuine shared second layer (+17)
+
+The [joint retained-moment proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_MIDDLE_SHARED_SECOND_LAYER_PAPER_2026-12-12.md) requires that every true second-layer point apart from the two genuine a-only private children is above both b and c. The same original three inverse comparisons then have sum of probabilities at least 1; the residual negative term reduces by true Beta–Gamma integration to a single integer quadratic. An explicit positive mixture of three genuine D9-poset ledgers shows that merely excluding a b-only child cannot give one universal nonnegative edge price across the larger c-middle class. It is not a counterexample to the original problem. Independent mathematics and exact source alias audit: 17 complete keys, 92 aliases, no partial. Sorted numeric tuple-comma-LF digest `b9bf1f5b9dfb59474e01f6eb7c94f695e6ac7f6a017f9f270f9aa4cfdb79eb80`. Three_minima 3,336/4,672, overall **47,483/52,234 (90.90%)**. The other 43 c-middle keys are not counted.
