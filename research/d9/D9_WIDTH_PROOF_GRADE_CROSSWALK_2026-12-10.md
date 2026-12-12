@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 37,615 / 10,505 / 0 in conservative credit, or 78.17% / 21.83% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 38,249 / 9,871 / 0 in conservative credit, or 79.49% / 20.51% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1284,3 +1284,7 @@ The [real 10 endpoint proof](D9_W6_FOUR_PURE_EXACTLY_ONE_10_ONE_FULL_MIXED_PAPER
 ### Width 6: four pure on one wing with one or two actual 10 labels, and one shallow mixed (+600 conservative)
 
 The [common named-score proof](D9_W6_FOUR_PURE_ONE_OR_TWO_10_ONE_SHALLOW_MIXED_PAPER_2026-12-12.md) covers one or two actual 10 windows, actual right 02–04, and unique shallow mixed 11/12/21. A second real 10 has zero comparison against the first but retains its own complete mass and row/column allocations. Independent audit gives H≤8.11Z and reserve≥3.67Z. Pinned join: gross 720, original paper-floor overlap zero, conservatively withhold 120 real dual extremes; 600 net (300 each for one/two actual 10), sorted-LF digest `d76592c237fe86cf0c2602d5a766c5841473ed15ab6ca85fa619e531686a4804`. Current: 37,615 paper / 10,505 structured finite / 0 original-only of 48,120 (78.17%).
+
+### Width 6: remaining four-plus-one 02–04 cases with two or three actual 10 windows (+634 conservative)
+
+The [single endpoint bound for three subcases](D9_W6_FOUR_PURE_TWO_OR_THREE_10_REMAINING_SINGLE_MIXED_PAPER_2026-12-12.md) treats two true 10 with one full mixed, or three true 10 with one shallow or full mixed. The source tally splits 262/186/186; gross 744, initial floor overlap zero, 110 true dual extremes conservatively withheld. The 634 exact sorted-LF digest is `d942eb2d6d1dedc669ee3f849328f831433cb754856de73eb849b0f714930a0b`. An actual endpoint price from the old 10 pair fails with three true 10. Recomputed price gives independently audited H≤7.56Z and reserve≥5.32Z. With preceding results and the original four-10 proof, this mathematically covers all no-00 4+1 single-mixed cases with actual opposite 02–04; source grade withheld where overlap is still being resolved. Current: 38,249 paper / 9,871 structured finite / 0 original-only of 48,120 (79.49%).
