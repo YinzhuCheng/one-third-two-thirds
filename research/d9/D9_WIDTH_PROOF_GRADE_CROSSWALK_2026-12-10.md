@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 32,165 / 15,955 / 0 in conservative credit, or 66.84% / 33.16% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 32,807 / 15,313 / 0 in conservative credit, or 68.18% / 31.82% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1240,3 +1240,7 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Exhaustion of no-00 three-plus-one double-full: 10/20/20 left (+84)
 
 [Final audited shape](D9_W6_DUAL_FULL_LEFT_10_20_20_ALL_RIGHT_PAPER_2026-12-12.md) with all true right pure windows, all three differently named full pairs, and one actual endpoint prices family. H≤7.68Z, strict reserve≥4.96Z. Net 84 native keys; sorted decimal LF SHA-256 `a89e9d2f546a6d1ae53052c81140fad7805b4341ffd2996e9e23aca44b1f870e`. The union of already certified shapes equals the exact entire no-00 three-plus-one true-double-full domain: 1,376 distinct legacy keys, digest `2a2caccd0daac72f683d752480111c4ebf7f867c35cf5d8e272bc51837412731`. The whole domain subtotal is not another increment. Current 32,165 paper / 15,955 structured finite / 0 original-only (66.84%).
+
+### Width 6: true twin 20, a third left pure window, and sole opposite 04, one full mixed (+642)
+
+The [single genuine endpoint-price proof](D9_W6_TWIN_20_THIRD_PURE_RIGHT04_ONE_FULL_MIXED_PAPER_2026-12-12.md) retains the actual 11/12/21 shallow cutoff, the complete right span of 22, and the exclusive first gap of 40. True row prefixes are combined on their original cut before discarding a negative part. Independent audit gives H/Z ≤ 9.32 and strict reserve ≥ 0.04Z. The pinned normalized join adds 214 keys for each third left depth 2/3/4. The 642 keys (including true physical reflections) have canonical sorted-LF digest `2407556e87c20273bd7df2d4ebd0e0c87a9ce415b3c82829368094400a1da030`. They are disjoint from the old floor and all documented admitted one-full cases. Current: 32,807 paper / 15,313 structured finite / 0 original-only of 48,120 (68.18%).
