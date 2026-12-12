@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥29,191/52,234 verified paper (55.88506%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 11,713 / 36,407 / 0 in conservative credit, or 24.34% / 75.66% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 11,823 / 36,297 / 0 in conservative credit, or 24.57% / 75.43% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -897,4 +897,8 @@ The same [signed integration theorem](./D9_W6_C04_X10_REAL_C_ELIMINATION_PAPER_2
 
 ### C04/X20: original first cutoff 2 closes the two anchor banks
 
-[The comparison proof for all exterior orders](./D9_W6_C04_X20_ALL_EXTERIOR_ORDERS_PAPER_2026-12-12.md) retains the actual positions of L3 and L4. Its conditional moment uses both endpoints of an inserted interval, including genuinely empty narrow windows. Independent reconstruction gives all-cut reserve at least 181Z/1000; in one end case the two actual remaining interior labels are combined before bounding the signed path. Net 252 Y30 + 252 Y40 = **504** additional screened keys, no overlap with the earlier q1≥3 scope. Digest 9059ae29327fcd462f5103aa29dda6bfcc3453344f5feca30b6886b7e422a689. The two 472-key original banks are now entirely paper. Current **11,713 paper / 36,407 structured finite / 0 original-only** out of 48,120 (24.34%).
+[The comparison proof for all exterior orders](./D9_W6_C04_X20_ALL_EXTERIOR_ORDERS_PAPER_2026-12-12.md) retains the actual positions of L3 and L4. Its conditional moment uses both endpoints of an inserted interval, including genuinely empty narrow windows. Independent reconstruction gives all-cut reserve at least 181Z/1000; in one end case the two actual remaining interior labels are combined before bounding the signed path. Net 252 Y30 + 252 Y40 = **504** additional screened keys, no overlap with the earlier q1≥3 scope. Digest 9059ae29327fcd462f5103aa29dda6bfcc3453344f5feca30b6886b7e422a689. The two 472-key original banks are now entirely paper. Checkpoint **11,713 paper / 36,407 structured finite / 0 original-only** out of 48,120 (24.34%).
+
+### C04/X30/Y40: the sector with L3 preceding U1
+
+[Fixed comparison coefficients](./D9_W6_C04_X30_WITH_L3_BEFORE_U1_PAPER_2026-12-12.md) use X30's actual left endpoint, omit 31 by genuine D9 capacity, and give reserve at least 421Z/1000 for q1≥3. A separate reconstruction verifies all four arrays and the pinned original anti-join yields **110** additional keys, digest 5011daa43c1d3ae136ce383384f1c33ba34959802a05aa2b7192ad872f97178f. q1=1 and 2 are not credited here. Current **11,823 / 48,120 paper (24.57%)**, 36,297 structured finite, zero original-only.
