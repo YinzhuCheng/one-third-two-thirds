@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; many local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,827 / 39,293 / 0 in conservative credit, or 18.34% / 81.66% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 8,847 / 39,273 / 0 in conservative credit, or 18.39% / 81.61% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -656,4 +656,16 @@ The [audited double-shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_
 - dual: 0444:20061, 1444:20062, 2444:20063, 3444:20064, 4444:20065.
 - written: 3333:112728, 3334:112729, 3344:112730, 3444:112731, 4444:112732.
 
-Sorted decimal LF SHA-256: `24ff772154881e9bb2095bb63a2f221dec314cae56876561f7b26e9901db4ad3`. Current W6 grades **8,827 paper / 39,293 structured finite / 0 original-only** of 48,120 normalized keys.
+Sorted decimal LF SHA-256: `24ff772154881e9bb2095bb63a2f221dec314cae56876561f7b26e9901db4ad3`. At that checkpoint W6 grades were **8,827 paper / 39,293 structured finite / 0 original-only** of 48,120 normalized keys.
+
+
+### True 04,10,20 with genuine 11,13 and 21/31: +20 paper keys
+
+The [audited fixed-terminal double-shell proof](./D9_W6_TRUE_REPEAT_PURE_ANCHORS_NINE_FAMILIES_DRAFT_2026-12-11.md#audited-actual-right-13-with-real-left-2131-and-11) retains the actual 13-to-04 tied weight, charges real terminal edges according to one original path, and never prepays with an optional crossed tape. Minimum reserve 4538 over all true prefixes. All 20 literal source keys contain genuine full-depth 13; both real 21 and 31 are in scope. Source anti-join against current exact bank and old union is empty.
+
+- 21 dual: 0444:20017, 1444:20018, 2444:20019, 3444:20020, 4444:20021.
+- 31 dual: 0444:20087, 1444:20088, 2444:20089, 3444:20090, 4444:20091.
+- 21 written: 3333:112853, 3334:112854, 3344:112855, 3444:112856, 4444:112857.
+- 31 written: 3333:112868, 3334:112869, 3344:112870, 3444:112871, 4444:112872.
+
+Sorted decimal LF SHA-256: `2c3e1d835e5e7e6effd3311d37c638a679e2096c815b92c149d6c79ea1386277`. Current W6 grades **8,847 paper / 39,273 structured finite / 0 original-only** of 48,120.
