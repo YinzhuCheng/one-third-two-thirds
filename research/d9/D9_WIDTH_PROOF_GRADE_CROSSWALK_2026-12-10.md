@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,477 / 17,643 / 0 in conservative credit, or 63.34% / 36.66% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 30,519 / 17,601 / 0 in conservative credit, or 63.42% / 36.58% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1160,3 +1160,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Two distinct pure pairs, a genuine 20 on one side, no shallow anchor, exactly one full mixed: +412
 
 [The signed two-chord theorem](D9_W6_NONSHALLOW_DISTINCT_WINGS_ONE_FULL_MIXED_PAPER_2026-12-12.md) uses both actual pure chords, the correct different truncations of 22 and 12, and the true signed middle in exceptional genuine endpoint combinations. Paper proof independently reviewed; reserve ≥0.25Z. The 412 exact native keys are 51/102/104/51/104 by unordered pure-depth pairs (23,23),(23,24),(23,34),(24,24),(24,34). The uncredited (34,34) case is excluded. Disjoint earlier one-full scopes by no shallow anchor and neither wing a twin. Exact source digest `2d12fb35d595a99e56fe9102ba537162485ebe52aea73882330deed435d0010b`. Current: **30,477 paper, 17,643 structured finite, zero original-only** of 48,120 (63.34%).
+
+
+### Both pure pairs (34,34), one full mixed (+42)
+
+[Joint end-chord proof](D9_W6_BOTH_34_ONE_FULL_MIXED_PAPER_2026-12-12.md), independently audited. Capacity leaves the full mixed window 22, with the second mixed window 11, 12 or 21. Both actual end chords are evaluated under one density; retain the actual clipped 22 and the true middle for exceptional neighbor pairs. Strict reserve at least 0.40Z. The 42 new native model IDs (10/16/16) are 78873–78882, 80014–80029, 82140–82155, with sorted-LF digest `4f75e62125208467a96bbde88adbe30213f4a54a90c34893f93250676a471801`. This closes the exact no-00, two pure windows per wing, one full mixed and one non-full mixed branch. Current: 30,519 paper / 17,601 structured finite / 0 original-only of 48,120 (63.42% paper).
