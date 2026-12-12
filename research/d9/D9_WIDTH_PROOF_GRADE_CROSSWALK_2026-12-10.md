@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 37,015 / 11,105 / 0 in conservative credit, or 76.92% / 23.08% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 37,615 / 10,505 / 0 in conservative credit, or 78.17% / 21.83% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1280,3 +1280,7 @@ The [shallow mixed companion](D9_W6_FOUR_NONSHALLOW_PURE_ONE_SHALLOW_MIXED_PAPER
 ### Width 6: four pure windows on one wing, exactly one actual 10, and one full mixed (+262 conservative)
 
 The [real 10 endpoint proof](D9_W6_FOUR_PURE_EXACTLY_ONE_10_ONE_FULL_MIXED_PAPER_2026-12-12.md) uses L3<U1 but keeps the signed comparison between actual 20 and actual 10. Each right pure window 02, 03, or 04 retains its own exterior prefix. The previous nonshallow first edge bound fails on a genuine separated case; the new independently checked H≤8.22Z leaves reserve≥3.34Z. Gross 312, no original floor hits, conservatively withhold 50 with true 40 and 04. The new 262 sorted-LF digest is `2ca30f1641db88dc34b82153bab13c384ff9e968768cdfee9c6fc26fef64d578`. Current: 37,015 paper / 11,105 structured finite / 0 original-only of 48,120 (76.92%).
+
+### Width 6: four pure on one wing with one or two actual 10 labels, and one shallow mixed (+600 conservative)
+
+The [common named-score proof](D9_W6_FOUR_PURE_ONE_OR_TWO_10_ONE_SHALLOW_MIXED_PAPER_2026-12-12.md) covers one or two actual 10 windows, actual right 02–04, and unique shallow mixed 11/12/21. A second real 10 has zero comparison against the first but retains its own complete mass and row/column allocations. Independent audit gives H≤8.11Z and reserve≥3.67Z. Pinned join: gross 720, original paper-floor overlap zero, conservatively withhold 120 real dual extremes; 600 net (300 each for one/two actual 10), sorted-LF digest `d76592c237fe86cf0c2602d5a766c5841473ed15ab6ca85fa619e531686a4804`. Current: 37,615 paper / 10,505 structured finite / 0 original-only of 48,120 (78.17%).
