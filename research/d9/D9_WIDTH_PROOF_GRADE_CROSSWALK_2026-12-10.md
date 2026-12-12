@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,617 / 16,503 / 0 in conservative credit, or 65.70% / 34.30% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 31,737 / 16,383 / 0 in conservative credit, or 65.95% / 34.05% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1220,3 +1220,8 @@ Literal join against the pinned models_w6.tsv (SHA-256 `f8b556678f73c9a2cd93c409
 ### Three-plus-one pure, double-full mixed, left double 10 plus any true pure and right 03/04 (+216)
 
 [True single-gate estimate and independent audit](D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_03_OR_04_PAPER_2026-12-12.md). The real 10 forces L3<U1, Y20/30 add shared early weight, and only Y40 adds a private early gap. The bound H≤8.25Z leaves ≥3.25Z for the fixed true path. Net 216 new original keys and sorted decimal LF digest `61a1ecf66a46a8e2c5bb7d5379249a1fd21b0897b45fcf71c52bb5c3bb9f5e73`. Current 31,617 paper / 16,503 structured finite / 0 original-only (65.70%).
+
+
+### Three-plus-one pure, double-full mixed, left double 10 plus any true pure and right 01/02 (+120)
+
+[Audited common named endpoint price](D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md) charges each missing middle incidence and each true endpoint exactly once. Real R01/R02 cuts differ but 13 retains U4 in both. H≤8.30Z, strict reserve≥3.10Z. Net 120 new normalized original keys (48/72), sorted decimal LF digest `54fbcf8506dcf988bc6b41a5afdae30f97edc1e4523f52a186b0857d5f4c6434`. Complete family with prior long-right cases: 336 distinct keys, subtotal not added again. Current 31,737 paper / 16,383 structured finite / 0 original-only (65.95%).
