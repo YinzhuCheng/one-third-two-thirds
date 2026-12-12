@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,483/52,234 verified paper (90.90439%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 45,357 / 2,763 / 0 in conservative credit, or 94.26% / 5.74% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 45,429 / 2,691 / 0 in conservative credit, or 94.41% / 5.59% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1913,3 +1913,84 @@ The [companion five-mark proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABDEC_PA
 ### Width 4: c-middle, genuine shared second layer (+17)
 
 The [joint retained-moment proof](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_MIDDLE_SHARED_SECOND_LAYER_PAPER_2026-12-12.md) requires that every true second-layer point apart from the two genuine a-only private children is above both b and c. The same original three inverse comparisons then have sum of probabilities at least 1; the residual negative term reduces by true Beta–Gamma integration to a single integer quadratic. An explicit positive mixture of three genuine D9-poset ledgers shows that merely excluding a b-only child cannot give one universal nonnegative edge price across the larger c-middle class. It is not a counterexample to the original problem. Independent mathematics and exact source alias audit: 17 complete keys, 92 aliases, no partial. Sorted numeric tuple-comma-LF digest `b9bf1f5b9dfb59474e01f6eb7c94f695e6ac7f6a017f9f270f9aa4cfdb79eb80`. Three_minima 3,336/4,672, overall **47,483/52,234 (90.90%)**. The other 43 c-middle keys are not counted.
+
+### Width 6: 72 earlier withheld three-mixed originals rejoined to existing paper theorems (+72 source-only)
+
+All sets here have one actual left 10, pure left Y, opposite pure C, exactly two real 11 mixed labels and one full mixed label. For (Y,C)=(20,01), apply [section 13](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#13-a-third-genuine-mixed-window-the-shared-successor-can-change-with-the-shell-coefficient), which permits at least one true 11 and does not forbid two. For (30,01),(40,01), the [complete coherent-row theorem](D9_W6_THREE_MIXED_TRUE_30_40_COHERENT_ROW_PAPER_2026-12-11.md) covers actual repeated base-band labels; one full plus two 11 contributes only the actual two optional slots. For (20,02),(30,02) the [first signed three-chart theorem](D9_W6_TRUE_02_10_20_THREE_PREFIX_COHERENT_EDGE_PAPER_2026-12-11.md) and its [actual 30 companion](D9_W6_TRUE_02_10_30_SHARED_C_HEAD_DRAFT_2026-12-11.md) give all original paths and true cuts, including physical reflection.
+
+Exact normalized source matches by anchor pair are 12/12/12/18/18; none is in the original 3659 paper floor or later credited exact or broader mathematical entries. These were conservatively withheld when earlier batches were credited while possible old shallow overlap remained unresolved. The 72 sorted decimal LF digest is `16c92cfe47cbb1abadeb881c01ebf87354ddbde080e33e5bcf14a199d35b2961`. Current: 45,429 paper / 2,691 structured finite / 0 original-only of 48,120 (94.41%).
+
+```text
+19525
+19526
+19531
+19532
+19535
+19536
+19875
+19876
+19877
+19893
+19894
+19895
+19899
+19900
+19901
+22816
+22817
+22822
+22823
+22826
+22827
+23166
+23167
+23168
+23184
+23185
+23186
+23190
+23191
+23192
+25308
+25309
+25314
+25315
+25318
+25319
+27505
+27506
+27511
+27512
+27515
+27516
+27521
+27522
+27525
+27526
+27541
+27542
+27545
+27546
+27549
+27550
+27555
+27556
+53787
+53788
+53789
+53796
+53797
+53798
+53811
+53812
+53813
+53817
+53818
+53819
+53841
+53842
+53843
+53853
+53854
+53855
+```
