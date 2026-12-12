@@ -14,7 +14,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥47,354/52,234 verified paper (90.65743%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 38,709 / 9,411 / 0 in conservative credit, or 80.44% / 19.56% / 0% |
+| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 38,941 / 9,179 / 0 in conservative credit, or 80.92% / 19.08% / 0% |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -1764,3 +1764,7 @@ Union digest `14088289eb07a0f8d385d595e9853f2465be26b671731e991167d277fc227331`.
 129034
 129035
 ```
+
+### Width 6: four-plus-one true opposite 01, all single mixed types (+232)
+
+The [actual 01 theorem](D9_W6_FOUR_PURE_ONE_TRUE_OPPOSITE_01_SINGLE_MIXED_PAPER_2026-12-12.md) gives one price for all left pure shapes and all six real mixed choices subject to D9 capacity. True left 10 rules out one of the three possible exterior orders; in either case each mixed endpoint remains its own, not clipped to the pure 01. Independent audit confirms H≤7.11Z and reserve≥6.67Z. Exact source credit 488 gross minus 60 old floor minus 196 earlier named credits, net 232, sorted-LF digest `44a868194827af98986bf724d722c34e01f4b19a7fa0c1e28618c6fb7e0bf994`. Together with the separate 02–04 proof families this closes the mathematical no-00 four-plus-one single-mixed domain. Remaining explicit source-only withholds at this checkpoint are handled separately. Current: 38,941 paper / 9,179 structured finite / 0 original-only of 48,120 (80.92%).
