@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,581/52,234 verified paper (93.00647%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,632/52,234 verified paper (93.10411%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2052,3 +2052,7 @@ The [same one-pair theorem](D9_W4_THREE_MINIMA_SINGLE_PRIVATE_C_SUPPORT_FIXED_DC
 ### Width 4: unique true private child before the second minimum (+183)
 
 The [sharp four-mark insertion theorem](D9_W4_THREE_MINIMA_UNIQUE_FIRST_PRIVATE_BEFORE_B_PAPER_2026-12-12.md) requires no second-layer qualification beyond a unique a-private child. It keeps the two fixed original inversions b before d and c before b, weighted 3 and 4; the common original expected score is at least 12/5, strictly above 7/3. The true four-mark bridge and all Gamma branches were independently audited. Exact source replay: 341 complete keys/690 aliases gross; subtract the already credited 158/325 in `adbce`, now covered by this more general theorem. The other 194 from `abdce` are not subsumed. Net 183/365, sorted comma-LF SHA-256 `a1a4800ac56234c1cabebbcbb0af74d293a0d95834ab61b5609afcc6c3560e71`. Three_minima **4,434/4,672**; total **48,581/52,234 (93.01%)**. Outside this verified paper floor: 3,653.
+
+### Width 4: fixed comparison at genuine two-chain terminals (+51)
+
+The [shared fixed comparison](D9_W4_TWO_CHAIN_TERMINAL_FIXED_COMPARISON_ROTATION_AND_RANK_PAPER_2026-12-12.md) proves Pr(c before y) ≥ 1/3 for one original name y, chosen before conditioning or counting. Actual short-successor rotations, the common tilted insertion-rank bound, and a disjoint true-suffix payment at the nine-name boundary are applications of the same comparison. The source terminal condition is actual Q=K; nothing is inferred for mode 0 or an accidental fiber value. Independent original replay finds 29+14+5+3 disjoint keys, 56 complete aliases, and no intersection with the old 60 two-chain keys. Sorted compact JSON LF SHA-256 `938adf0b42b5474135c7e19a0f398bc1600554a1c94910175506ce784b583f56`. Two_chain **111/1,369**; total **48,632/52,234 (93.10%)**; 3,602 outside the verified floor.
