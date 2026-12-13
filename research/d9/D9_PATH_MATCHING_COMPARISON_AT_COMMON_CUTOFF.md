@@ -32,3 +32,17 @@ This application requires the common interval; the displayed identity cannot inf
 (0,0,1,1,7,7,23,39,87,247,375,11,31,2063,6175).
 \]
 The exact counts \((Z_{\mathrm{tot}},N(Y\prec Z),N(J\prec Y))=(502086,124926,188580)\) give equality. Replacing only the mask of \(J\) by \(6207\) adds a second true roof predecessor, removing some of its genuinely earlier legal gaps; the same bank's centered count becomes \(-9384\). Keeping the original \(J\) and appending an element with mask \(14591\) instead gives \(J\) a later true upper bound than the other three, and the same centered count becomes \(-296541\). Both are genuine degree-nine width-four examples, not counterexamples to the conjecture. The sign of the unequal-interval problem is not decided by the matching identity.
+
+## General form: arbitrary early bounds after fixing the same late interval
+
+The restriction to early \(x_1,x_3\) is not needed to identify the possible defect. Keep a common late interval for every marked element but allow any of them its own genuine earlier slots. Put \(A=[x_{n-1}\prec x_{n-2}]\), \(B=[x_n\prec x_{n-1}]\), and write \(I\subseteq[n]\) for the set of marked indices actually early. For the uniform law on genuine completions of the same exterior word,
+\[
+\mathbb E(A+2B)-1
+ =\Pr\!\left(I=[n]\setminus\{n-1\}\right)
+  -\Pr(I=[n-1],\,A=0)
+  +\Pr(I=[n],\,B=1)-\Pr(I=[n],\,A=B=0).
+\tag{*}
+\]
+In particular if the first \(n-1\) marked elements cannot all be early, the fixed \(1:2\) inequality is nonnegative. If \(x_n\) also cannot be early, it is an equality. The condition concerns genuine legal early subsets, not how many early gaps appear on a diagram.
+
+To verify \((*)\), an early subset is an ideal of the induced order. If its greatest index is \(t\), it consists of \([t]\) or \([t-2]\cup\{t\}\) because all indices at least two places before \(t\) must be present. On fixing the actual early positions and order, any surviving consecutive tail has a uniform internal order by the same weak-slot count as before. If the greatest early index is at most \(n-3\), the tail containing the marked edges is such a path on at least three vertices, possibly preceded by an isolated compulsory leading label \(x_{t-1}\); its centered mean is zero. If the greatest early index is \(n-2\), the last two labels have two legitimate internal orders, \(A=0\), and their average \(2B\) is one. If the greatest is \(n-1\) but \(x_{n-2}\) is not early, then \(A=1,B=0\). The other case with this greatest index is exactly \([n-1]\) and gives the displayed deficit. With greatest index \(n\) and \(x_{n-1}\) not early, \(A=0,B=1\), giving the first term. If all labels are early, \(A\) and \(B\) cannot both hold since \(x_{n-2}<_P x_n\), giving the last two terms. This leaves all three exceptional masses under their original common probability law; it does not balance them by comparing independent normalized samples.
