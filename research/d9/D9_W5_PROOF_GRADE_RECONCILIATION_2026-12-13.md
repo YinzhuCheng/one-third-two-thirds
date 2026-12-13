@@ -34,11 +34,11 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,371 | 236 | 1,986 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 340 | 1,070 | 1,314 |
+| two_chain | 1,410 | 355 | 1,055 | 1,297 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **126,766** | **2,929** | **5,394** |
+| Total | 129,695 | **126,781** | **2,914** | **5,377** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The 236 three-minimum residual keys all belong to the separate triple-private c-first family with no previously credited four-mark anchor. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
@@ -138,4 +138,10 @@ The [affine tail proof for native cid510/r1](D9_TWO_CHAIN_510_R1_AFFINE_TAIL_PAP
 
 The V316 archive independently verifies complete original-cutoff **structured finite** substitutes for **53 / 70** other residual obligations (excluding the just-proved affine key). These cover all legal original continuations and match every alias, but their actual signs require exact finite Bernstein/De Casteljau coefficient minima. “No discrete cutoff scan” is not a sufficient reason to call them paper. The reviewed full-source new structured digests are `c341795226cd8826e0c1df6753b602a484fa0860ca28f24777d673f889182472` / `faeda41069992d2494cedb491e36fda0c90d309a83dcc098bb938e96b7302508`. No blanket grade was inferred for the rest of the historical 1,731-row route.
 
-**Active paper union: 126,766 / 129,695 (97.74162%), 227,372 original aliases**, digests `1b5525151d0c2a105cb49098fbe5159d79587d6f6c9c07647127560e564eeb58` / `32597ad3de8574901c937f6aeea6e47b73b820aa05545374df73df482b43cbb8`. **Verified structured finite: 760 / 1,012**, digests `23f30e93470ce6a71db70b488669de7e15e0dd71510774422b07dd00b8b92e29` / `7ae3b7fba960234bee418959db6b11be7e8b478a43133527518ea0ea580a321e`. Unclassified **2,169 / 4,382**, digests `c3da34b914f508bc41453e06634e30567f2bf931eb9391da1fd32757aa5d5696` / `87775ef5059773060b45393239ad7ccf5d68db45bd55f02f85f6f5c4de69f366`. The whole residual is 2,929 / 5,394.
+**At that checkpoint, paper union: 126,766 / 129,695 (97.74162%), 227,372 original aliases**, digests `1b5525151d0c2a105cb49098fbe5159d79587d6f6c9c07647127560e564eeb58` / `32597ad3de8574901c937f6aeea6e47b73b820aa05545374df73df482b43cbb8`. **Verified structured finite: 760 / 1,012**, digests `23f30e93470ce6a71db70b488669de7e15e0dd71510774422b07dd00b8b92e29` / `7ae3b7fba960234bee418959db6b11be7e8b478a43133527518ea0ea580a321e`. Unclassified **2,169 / 4,382**, digests `c3da34b914f508bc41453e06634e30567f2bf931eb9391da1fd32757aa5d5696` / `87775ef5059773060b45393239ad7ccf5d68db45bd55f02f85f6f5c4de69f366`. The whole residual is 2,929 / 5,394.
+
+## Fifteen independently audited symbolic shuffle proofs from the original private bank
+
+The [reviewed V310 subset](D9_PRIVATE_BANK_SYMBOLIC_SHUFFLES_AND_REAL_FIRST_IDEAL_TRANSFER.md) comprises 12/14 whole true two-label shuffle scopes and 3/3 micro affine/polynomial scopes. All **15 paper keys / 17 aliases** are disjoint from the previously accepted paper and any verified finite grades. The source key/alias digests are `c3528cd59b44339c2b450d60f10e589ea20a642a6721895d670b9e765f8e9916` / `59e9ccde53dea9adec2b0333c22bdb56e0e8d99f3a2d0b6cb38c50f58ad154ae`. The remaining original V310 structured groups and the separate V316 coefficients are not assigned paper grade. These 15 proofs cover both exact original ledgers without requiring an exact ambient width.
+
+**Current paper: 126,781 / 129,695 (97.75319%), 227,389 aliases** (key `8445ce8e072095d910a10160b36b8382725f541d74ee985d74775c5cad2f8a55`; raw `83185ca9270208f3052e49bdb46582206d3eb8c21f3cfb9c5152444d141fbbc1`). Complete structured remains 760 / 1,012; unclassified is **2,154 / 4,365**.
