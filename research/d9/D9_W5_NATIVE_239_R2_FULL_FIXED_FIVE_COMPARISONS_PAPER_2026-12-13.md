@@ -40,16 +40,16 @@ For a literal suffix of late base labels from \(\{2,3,5,6\}\), let \(Z\) be the 
 \]
 Each combined row lists the data per literal, not their total. These are local shuffles of at most seven marks; e.g. for 6 the shuffle of \(a,u,v,x\) with \(b,c\) gives 45 (three permissible stems after a, each with \(\binom62=15\)); exactly one of the three stems has \(v<u\), and \(c<v,\ x<c\) each occurs 19 times. For 56 and 65 the stems \(auv,avu\) paired with \(bc\) give \(Z=2\binom52=20\); \(c<v\) has 6+3 places. For 36 use the shuffles of \(a,u,x\) with \(b,c\): \(Z=10\) and \(x<c\) in 4 slots. For suffix 5, shuffle \(bc\) into \(a,b,u,v\) with y following all four, more directly: order the four \(a,b,u,v\) first and insert c after b, y after the four; if that b has rank \(B_0\), there are \(6-B_0\) c slots in the extended stem of length five. If u is before v then \(c<v\) is permitted in \((\operatorname{rank}(v)-\operatorname{rank}(b))_+\) slots (the same formula also applies if \(v<u\)); summing gives 9. The remaining rows reduce to shuffles of the two-list stems \(a\) and \(b,c\), or \(a,v\) and \(b,c\), or \(a,u\) and \(b,c\), and their fixed late letters; this gives the stated \(3\) or \(6\) arrangements and all displayed tallies immediately. For the empty row, use the terminal-slot calculation below.
 
-The four-name stem of \(a,b,u,v\) has eight orders. In each stem insert the true early \(c,x,y\) respectively after \(b,u,\{a,b,u,v\}\), using all same-gap orders. For a resulting seven-letter base word let \(n_7=8-\max(\operatorname{rank}(v),\operatorname{rank}(x))\), \(n_8=8-\operatorname{rank}(y)\), \(k=\min(n_7,n_8)\); the rank is numbered 1 through 7. When 7 and 8 are also early the total placements are \(n_7n_8+k\), and 7<8 has \(\binom{k+1}{2}+(n_7-n_8)_+n_8\) placements. This exact rule also keeps the shared-gap factorial in discrete form. Thus the four columns below sum respectively \(B\), \(n_7(3A-2)\), \(n_8(3A-5)\), and the all-early score. The fifth sums the score with actual 5 late, actual 7 late, and actual 8 returned to the early base: put 5 formally last in the seven-letter base, and then use \(7-\operatorname{rank}(y)\) early slots for 8.
+The four-name stem of \(a,b,u,v\) has eight orders. In each stem insert the true early \(c,x,y\) respectively after \(b,u,\{a,b,u,v\}\), using all same-gap orders. For a resulting seven-letter base word let \(n_7=8-\max(\operatorname{rank}(b),\operatorname{rank}(v),\operatorname{rank}(x))\), \(n_8=8-\operatorname{rank}(y)\), \(k=\min(n_7,n_8)\); the rank is numbered 1 through 7. When 7 and 8 are also early the total placements are \(n_7n_8+k\), and 7<8 has \(\binom{k+1}{2}+(n_7-n_8)_+n_8\) placements. This exact rule also keeps the shared-gap factorial in discrete form. Thus the four columns below sum respectively \(B\), \(n_7(3A-2)\), \(n_8(3A-5)\), and the all-early score. The fifth sums the score with actual 5 late, actual 7 late, and actual 8 returned to the early base: put 5 formally last in the seven-letter base, and then use \(7-\operatorname{rank}(y)\) early slots for 8.
 \[
 \begin{array}{c|r|r|r|r|r}
 \text{actual stem}&B&7\text{ early}/8\text{ late}&8\text{ early}/7\text{ late}&\text{all early}&5,7\text{ late}\\\hline
 0123&-21&42&-27&21&-4\\
 0132&10&69&27&120&8\\
 0213&-21&48&-30&24&-5\\
-0231&-20&28&-30&6&-6\\
+0231&-20&24&-30&0&-6\\
 0312&5&54&18&96&4\\
-0321&8&80&21&138&3\\
+0321&8&72&21&126&3\\
 1023&-24&50&-29&27&-3\\
 1032&15&84&36&144&12\\\hline
 \text{total}&-48&443&-14&558&9
@@ -140,7 +140,7 @@ If y=6 is late, then 7 is early, x is early by x<7, and 8 is late by y<8. So bot
 
 When x,y are early, write \(J=[v<u]+[y<x]\); then \(S=3J-2+3[7<8]\) because x<c. For each fixed actual c gap and each designated actual gap of a late 7 or 8, we can sum early arrangements of the six-label base \(a,b,u,v,x,y\). It is independent of c's late position. The base is counted by a stem of \(a,b,u,v\) and by restoring x after u and y after all four, keeping their two orders if they share the terminal gap. For a true six-letter base let
 \[
-n_7=7-\max(\operatorname{rank}(v),\operatorname{rank}(x)),\qquad 
+n_7=7-\max(\operatorname{rank}(b),\operatorname{rank}(v),\operatorname{rank}(x)),\qquad 
 n_8=7-\operatorname{rank}(y),\qquad k=\min(n_7,n_8).
 \]
 If both 7 and 8 are early, the total return mass is \(n_7n_8+k\), of which \(\binom{k+1}{2}+(n_7-n_8)_+n_8\) has 7<8. If 7 alone is early it contributes \(n_7(3J+1)\); if 8 alone is early it contributes \(n_8(3J-2)\). The small local sums are
@@ -150,15 +150,15 @@ If both 7 and 8 are early, the total return mass is \(n_7n_8+k\), of which \(\bi
 0123&3&1&8&-2&6\\
 0132&2&3&15&9&24\\
 0213&4&1&10&-4&6\\
-0231&4&1&12&-4&8\\
+0231&4&1&10&-4&6\\
 0312&2&3&15&9&24\\
-0321&3&4&27&10&37\\
+0321&3&4&23&10&33\\
 1023&3&1&8&-2&6\\
 1032&2&3&15&9&24\\\hline
-\text{total}&23&17&110&25&135
+\text{total}&23&17&104&25&129
 \end{array}
 \]
-The right-column arithmetic is \(6+24+6+8+24+37+6+24=135\); the 7-early arithmetic is \(8+15+10+12+15+27+8+15=110\). Thus even the conservative bounds 129 and 104 used below are immediate. With both 7,8 late, a fixed literal placement has score 5 if 8<7 and 74 otherwise, since \(3\cdot17-2\cdot23=5\) and \(3\cdot23=69\). All four combined accounts are nonnegative. The 7-early banks used below are taken in their respective literal actual-8 states, with both x and y early in each. A genuine fixed exterior order imposes only the original upper deadlines on all these labels and never prunes legal early slots.
+The right-column arithmetic is \(6+24+6+6+24+33+6+24=129\); the 7-early arithmetic is \(8+15+10+10+15+23+8+15=104\). The slot formulas explicitly require actual b before 7 even when b follows both v and x. With both 7,8 late, a fixed literal placement has score 5 if 8<7 and 74 otherwise, since \(3\cdot17-2\cdot23=5\) and \(3\cdot23=69\). All four combined accounts are nonnegative. The 7-early banks used below are taken in their respective literal actual-8 states, with both x and y early in each. A genuine fixed exterior order imposes only the original upper deadlines on all these labels and never prunes legal early slots.
 
 ### 3. Pay the only adverse x-late account
 
@@ -185,3 +185,7 @@ Every bad arrangement is charged to one fixed c/8 block; the positive subaccount
 ### Closure and normalized source information
 
 Combine with the true c-early account (at least 474 for each genuine exterior order). This gives the entire original mode0 #239 r2 score strictly positive, on all true continuations, without assuming that K is terminal or that all exterior points are above c. The zero-based source #239 and one-based reference r2 are as above; in the original literal the ordered-mask key is \((0,(0,1,2,3,4),(0,0,1,1,2,5,15,79,47),0)\) in family two_chain. Original anti-join/alias completeness and proof status are separate from this mathematical draft; no other reference is being claimed.
+
+### Editorial correction
+
+Both small shuffle calculations explicitly retain the predecessor b of mark 7. The independently rechecked exact columns are 443, −14 and 558 in the early-4 case, and 104, 25 and 129 for the corresponding late-4 banks. The lower-bound arguments already use those conservative amounts, so the proof conclusion and source coverage are unchanged.
