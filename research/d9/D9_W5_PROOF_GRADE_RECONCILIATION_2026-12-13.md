@@ -333,3 +333,9 @@ The exact net at width five is the same **87 keys / 116 aliases**, formerly 69 /
 The two anti-joined transfers are disjoint and have no old paper overlap. Historical complete-union hashes immediately above are retained for their stated snapshots, not reused as hashes for these new exact unions.
 
 **Current exact grades:** paper **128,292 / 129,695 (98.91823%)**, 231,013 aliases; structured finite **639 / 818**; unclassified **764 / 935**; total non-paper **1,403 / 1,753**. Denominator unchanged.
+
+Full independent replay, key / alias SHA-256:
+- Paper: `72b8af70f67828ae6ced125081ce0757c6aca3659673e38b55804823a4ab8c89` / `f23797a43a6c32ed0abe6fff8053f3d0e8420564551372e2fca90dde0f94f873`.
+- Structured finite: `36eeba58aa50a5bd12197b4dc97709be42c22cec8a9b2ed33ba908fe1adac172` / `99420a28e89cd773c8d3a583afed56e07b6cc1df6d904398dc520336e87a0a1b`.
+- Unclassified: `b4b7795159a9b34e47787eaccc7a105f226c1fbbd01b8484e29fbdbf7e74c2dd` / `e485fdf798f9cbe18d58c007dfe619a4464bb38493e87456673a14156009a10d`.
+- Non-paper: `587702999b3891f644ae04e218490f0857bdd3085c60fc8ebaac855cea914446` / `4bace4c74ba87646afa8dd1e85da933398a909148e2d72ec9b140ee017573a73`.
