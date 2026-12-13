@@ -8,19 +8,7 @@ The original two fixed inverse events are \(U=[u\prec b]\) and \(V=[v\prec u]\),
 
 If every \(Y_i\parallel u\), it is roof-free and has nine genuine incomparable elements (seven roofs, \(u,Z\)). Thus the \(Y_i\) form a true chain and every \(C\) is above all of them. Their complete inherited heads are \(a,b,v\) and \(X\), not \(u\). The same statement is true with only one \(Y\). Hold a genuine \(H,C\) word, let \(n\) count the roofs before first \(C\) (or use endpoint), and let \(p\) count the rank of the last actual roof predecessor of \(Z\), with zero if none. Write \(L=n+1-p\).
 
-For \(m\ge2\), take \(w=2\). The only possible insertions before the last head \(u\) are a true initial segment of the chain \(X,Y_1,\ldots,Y_m\), in exactly those three early-\(v\) head orders with \(U=0,V=1\); their individually scaled score \(3wU+3V-(w+1)=2-w\) is zero. Retain every real option, but its contribution vanishes. The remaining true counts are ordered weak slots for the \(m+1\) chain labels, with one actual inserted \(Z\) splitting a slot. At \(v\) after \(e\) roofs put \(t=n-e+1\), \(a=(p-e)_+\). There are
-\[
-F_e=(t-a)\binom{t+m+1}{m+1}
-\]
-such placements. Normalizing the resulting exact binomial sum by \(L\), its main term is
-\[
-\binom{n+m+2}{m+1}\left(6-\frac{3(n+1)}{m+2}\right)\ge0,
-\]
-since \(m\ge2,n\le7\). Its remaining term is strictly positive:
-\[
-3\binom{L+m+1}{m+2}\left(1-\frac{(m+2)(L-1)}{(m+3)L}\right).
-\]
-These evaluations are the hockey-stick sums, splitting \(e\le p\), where the number of \(Z\)-gaps is \(L\), and \(e>p\), where it is \(t\). No independence or extremum over actual placements is used.
+For \(m\ge2\), use the shared chain proof below, which also allows supported labels.
 
 If \(m=1\), use \(w=8\). Only \(X\), or the true initial two-name chain \(X,Y_1\), may enter the extra earlier gap. Their exact count at the three real head orders is \(E_0=L(n+3)\). The same calculation gives the scaled true margin
 \[
