@@ -43,9 +43,9 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 The exact complement of the accepted paper union is not yet classified by the other proof grades. The 341 EC2 candidates are within the 964 three-minimum leftovers, and their partial mathematical coverage does not enter the paper numerator. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
 
-### Verified lower count for structured substitutes (not the whole non-paper grade)
+### Verified complete structural finite substitutes
 
-At least **14 of the residual keys / 15 aliases** have positive, complete, independently reviewed structural finite substitute proofs. These are 12 two_chain native keys (zero-based record, one-based reference: #23 r2; #107 r1/r8 as one normalized key; #108 r1, r5–r8; #110 r1,r2,r4; #112 r1,r2), plus the two standalone small TWO references `abuvwcdx` and `abuvcwxd`. The current set, in the literal scopes just listed, is disjoint from the active paper union. Treat a structured proof as the best currently verified substitute for these keys, not as a proof that later pure replacement is impossible. #229 r3 is already in the active paper set; its historical 3,048-profile dependence is retired and not in these 14. The 3,889 other residual keys are not yet fully classified; in particular, absence of a joined substitute is not yet audited proof of "only the original certificate".
+The initial **14 residual keys / 15 aliases** have positive, complete, independently reviewed structural finite substitute proofs. These are 12 two_chain native keys (zero-based record, one-based reference: #23 r2; #107 r1/r8 as one normalized key; #108 r1, r5–r8; #110 r1,r2,r4; #112 r1,r2), plus the two standalone small TWO references `abuvwcdx` and `abuvcwxd`. The current set, in the literal scopes just listed, is disjoint from the active paper union. Treat a structured proof as the best currently verified substitute for these keys, not as a proof that later pure replacement is impossible. #229 r3 is already in the active paper set; its historical 3,048-profile dependence is retired and not in these 14. After adding the two disjoint archived blocks below, **707 keys / 942 aliases** have verified full structured substitutes; **3,196 keys / 7,417 aliases** are not yet fully classified; in particular, absence of a joined substitute is not yet audited proof of "only the original certificate".
 
 
 ### Disjoint present evidence class for the exact complement
@@ -54,11 +54,11 @@ After the 39 six-mark proofs, four original #23 references and [70 complete cano
 
 | Present evidence | Keys | Aliases |
 |---|---:|---:|
-| Verified full structured finite substitute | 14 | 15 |
+| Verified full structured finite substitute | 707 | 942 |
 | EC2 provides conditional paper applications, not all original continuations | 341 | 1,300 |
-| Best grade not yet established | 3,548 | 7,044 |
+| Best grade not yet established (excluding the separate EC2 row) | 2,855 | 6,117 |
 
-The fourteen-key structured set, after removing #112/r5 and #133/r3 on their paper upgrades, has normalized digest `6c976c49d2ac03282f865c20363965fb630b8ce041a69f648b804927c2d99a26` and full alias payload digest `d96fcc6c3130d2f191b71fa5c15c7b19f92d5f9d58091811df416302f4865ef3`; the earlier 3,697-key ungraded set's digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c` before the latest 74 proofs. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
+The 14-key baseline structured set, after removing #112/r5 and #133/r3 on their paper upgrades, has normalized digest `6c976c49d2ac03282f865c20363965fb630b8ce041a69f648b804927c2d99a26` and full alias payload digest `d96fcc6c3130d2f191b71fa5c15c7b19f92d5f9d58091811df416302f4865ef3`; the earlier 3,697-key ungraded set's digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c` before the latest 74 proofs. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
 
 ### One recovered complete structured substitute: `abuvcwxd`
 
@@ -67,3 +67,15 @@ The original small/TWO model 8, row 8 is one normalized obligation, with one ori
 ### Historical structured receipt for #133/r3, since replaced on paper
 
 Zero-based record #133 and one-based reference 3 has the literal `01235467`, full raw masks `(0,0,1,1,2,5,39,45)` and original mode 1. Its fixed score is three times `[4<5]+2[5<3]+[7<6]` minus four. The archived detailed Terminal133-134 proof verifies an occupied-block expansion and exact finite coefficient signs on seven ordered chambers. It also separately checks the true original h0=0 guard, where the lower numerator is 149. Those checks were load-bearing in that older replacement. The new paper proof above replaces them completely; do not count this key in either structured set or the unknown grade. Key SHA-256 `a5a50535078b6971bf522877c6a91dcb171a6217cbd3abd7ea3855807ae8d298`, alias SHA-256 `1186aca859693b313a1f222982fa420c439b140cc86dd7a1e8f6a0634e86c7fa`. #134 is not added again.
+
+
+## Two recovered complete v-first structured finite proofs
+
+The raw original packet byte hash is unchanged (`31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`). Both archival proofs retain the fixed original reverse events and real equal-slot order. Their exact whole-domain signed computations, rather than the original source's certificate, carry the conclusion. These are complete but not pure-paper replacements.
+
+| Recovered whole proof and load-bearing check | Disjoint residual keys / aliases | Key digest | Full alias digest |
+|---|---:|---|---|
+| Original 702-reference family: authentic D9 cutoff box, two independent signed recursions, minimum 9 | 401 / 528 | `226299956d9d0e3c40b3449b775f4eb314648dcb889d60fc23a65e1d46e8b4d6` | `ff3a9bcb83701bbe9a68402411c153f0ef44f5361cc4fe6600439f207b49c7ee` |
+| Original 834-key family: first actual exterior masks cut by true canonical implication; two independent original-weight recursions, minimum 6 | 292 / 399 | `4291972948a02268e2059e6b2df83aee88c228607d25421f22bc7c16897cebd5` | `d3cd1575aa819dd61bc0c4cf2fb82d1235c2babcdbac89066eb6f5f4183d99fe` |
+
+Each admitted key has every original alias covered, with the exact term list, reference, and mode matched. The groups are mutually disjoint and avoid the paper union and previous 14 structured keys. Thus the additional 693 are a refinement of proof grades, **not** an increase in the paper numerator. The remaining 3,196 unknown keys include 341 with an EC2 paper proof of only part of their original scope. Historical statements describing more v-first proofs as analytic or confirmed whole paper remain subject to review of the actual sign step; a finite Bernstein coefficient check cannot be credited as paper just because it is checked exactly. No inference of “only original certificate” is made for an unmatched key.
