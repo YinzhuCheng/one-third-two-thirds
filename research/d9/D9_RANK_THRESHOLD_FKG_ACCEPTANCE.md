@@ -14,6 +14,12 @@ Hence a true upper cutoff condition can only shift \(N\) upward under the accept
 
 This is a statement about one completion per weak tuple in a fixed retained order. It does not discard any same-gap orders or assume different retained orders have equal total weights. It needs no identical coordinate caps and no auxiliary count of high coordinates chosen among the slots.
 
+## Positive log-supermodular reference weights
+
+The same result holds when the reference counting law is weighted by a strictly positive log-supermodular function \(\mu\) on the bounded tuple lattice. The outer two conditional inequalities still follow by FKG on their respective slices. On the two boundary slices, describe a tuple by its other coordinates \(y\). The bijection leaves \(y\) fixed; the density ratio is \(\mu(J-1,y)/\mu(J,y)\). This is decreasing in \(y\): apply log-supermodularity to the incomparable pair \((J,y),(J-1,y')\) for \(y\le y'\). On the high boundary FKG thus shows that passing to this ratio-weighted law cannot reduce the probability of a decreasing event (evaluate its indicator after lowering, which only improves it). The same adjacent comparison follows. Product coordinate weights are an immediate special case.
+
+Do not impose this result on generic interacting occupancy weights. For instance, if \(w(x)=\prod_g m_g(x)!\), the tuples \((0,2),(1,1)\) have masses 1 and 2, while their meet and join \((0,1),(1,2)\) both have mass 1. This reference weight violates the required lattice inequality. Applications to actual factorial-weighted insertions need a separate argument or an exact change of representation.
+
 ## Application to the true root-free first successor
 
 Use the exact score from the [one unsupported exterior argument](D9_V_FIRST_ONE_UNSUPPORTED_EXTERIOR_RANK_MEAN.md). Fix the two genuine orders on seven roofs and on the remaining exterior labels \(C_1,C_2,\ldots\), where \(C_1\) is the first actual successor of the unique genuine b-only exterior and has no roof predecessor. In these shuffles the true raw score is \(w-2\), where \(w\) counts roofs before \(C_1\). Encode the roof positions by weakly increasing \(x_i\), the number of \(C\) labels before each roof, with \(0\le x_i\le7\) from the actual degree bound. If \(C_2\) has at least \(r\) genuine roof predecessors and \(C_3\) has at least \(s\), the reference caps are \(x_r\le1,\ x_s\le2\). All actual constraints are additional decreasing cutoffs.
