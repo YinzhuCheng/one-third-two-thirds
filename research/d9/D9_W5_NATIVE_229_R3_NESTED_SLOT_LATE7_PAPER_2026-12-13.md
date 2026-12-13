@@ -1,6 +1,6 @@
 # Width five, native #229 r3: a paper replacement for the late-8 ordinal guard
 
-**Candidate for independent review, not yet credited.** This is an elementary signed counting argument. Its intended scope is exactly the remaining late-8 room of the original mode-0 reference, not all of width five. No optimization or check of the atom sign table is needed.
+**Independently checked in mathematics and against the original source.** This elementary signed counting argument covers exactly the remaining late-8 case of the original mode-0 reference, not all of width five. No optimization or check of the atom sign table is needed.
 
 ## 1. Statement and source correspondence
 
