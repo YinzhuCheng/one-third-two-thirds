@@ -590,3 +590,12 @@ The [H47 common proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H47_TRIO_PAPER.md) upgrades 
 Full combined key/alias SHA `e955987097ca754bf26e9f3fe36ab264c40ecb5cbc6692096ce1ff25ad5c16bd` / `25df3d8bc6dec76087ab640cf2d593bbdc660e765a9e3b3aa5cb685adca9a8d6`. No scope extension to different original references. Six of the target eight equal-root four-comparison keys are now paper.
 
 **Current exact grades:** paper **128,475 / 129,695 (99.05933%)**, 231,210 aliases; structured finite **593 / 770**; unclassified **627 / 786**; total non-paper **1,220 / 1,556**. Denominator unchanged.
+
+
+### Four fixed unit inverse comparisons: exact eight-obligation scope complete
+
+The [common-root chain-tail proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H39_TRUE_H_BEFORE_T_CHAIN_PAPER.md) replaces the last two structured signs, ord996/cid288 r1 (T231) and ord997/cid289 r1 (T239), phase 0 / mode 0, literal `012345678`. Both preserve v<u, c<v, r<c, s<r. The proof uses the actual H<T and s<T releases, and the extra v<T only in T239, accounts for H between the two roots separately, and pairs only the common permissible part. Independent mathematical review and exact source replay agree. **+2 keys / 2 singleton aliases**, previously structured finite.
+
+Delta key/alias SHA-256 `0e33e9fbf9b7388e185b2aef95af752aafb3646ca6a64ed82097339fa7d2a1cf` / `15cd6dce2a4ce4e5a4701425909fa68e11e56798dae74472994de1756747f6ee`. The reviewed eight-key scope now has empty paper complement (full key/alias SHA-256 `f295e6de1249cc670c59b81dfe9648e679af7e6cd74e267d2317de40f0a2e07d` / `18c8e18f0bb5fca8edf93e0b65ccfc1940612d77c1d83fe7fdb39cec3e66678f`). The unequal-root ord1119 is not part of this scope.
+
+**Current exact grades:** paper **128,477 / 129,695 (99.06087%)**, 231,212 aliases; structured finite **591 / 768**; unclassified **627 / 786**; total non-paper **1,218 / 1,554**. Denominator unchanged.
