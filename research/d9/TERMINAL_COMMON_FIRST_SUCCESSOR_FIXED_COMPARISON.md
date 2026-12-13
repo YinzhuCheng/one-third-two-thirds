@@ -1,0 +1,75 @@
+# A fixed comparison when exterior labels have a common first successor
+
+The criterion below concerns a finite poset and its uniform linear extensions. It makes no use of a classification by width. It applies only when the indicated successor relations hold in the original poset.
+
+## The weak-slot inequality
+
+Let \(\mathcal A\) be any coordinatewise downward-closed family in
+\[
+ 0\le x_1\le\cdots\le x_k\le M
+\]
+with integer coordinates. Suppose \(f(t)\) has one sign change at most, from nonnegative to nonpositive as \(t\) increases. If the sum of \(f(x_1)\) over all such tuples is nonnegative, the sum over \(\mathcal A\) is also nonnegative.
+
+To see this, write \(r_t\) for the proportion of tuples with \(x_1=t\) that belong to \(\mathcal A\). The conditional remaining tuple is uniform over the weakly increasing \((k-1)\)-tuples in \([t,M]\). Adding the offsets \(0,1,\ldots,k-2\) gives a uniform \((k-1)\)-subset of \([t,M+k-2]\). To increase the lower end by one, keep the subset if it misses \(t\); otherwise replace \(t\) by a uniformly chosen unselected entry greater than \(t\). Symmetry gives the uniform law on the new interval, and every ordered coordinate can only increase. Downward closure gives \(r_t\ge r_{t+1}\). The case \(k=1\) is immediate. Comparing \(r_t\) with its value at a sign cut then bounds the restricted sum below by that common ratio times the unrestricted sum. This proves weak nonnegativity, not automatic strictness.
+
+## Poset hypotheses and signed quantity
+
+The only minimal elements are \(a,b\). The full strict predecessor sets of \(u,v\) both equal \(\{a\}\). The actual lower ideal \(Q=P\setminus U(v)\), where \(U(v)\) is the strict upper set, consists of \(a,b,u,v\) and a set \(H\) whose members are above \(b,u\) and incomparable with \(v\). Every exterior element is thus above \(v\). Partition the exterior into
+\[
+ D=\{x\notin Q:x\parallel u\},\qquad G=\{x\notin Q:u<x\}.
+\]
+Let \(d=|D|\ge1\). Choose a nonempty set \(J\subset G\), of size \(k\), satisfying:
+
+1. Every element of \(J\) succeeds every element of \(D\), and has no strict predecessors outside \(a,b,u,v,D,J\).
+2. Every successor of any element of \(D\) that lies outside \(J\) is above at least one element of \(J\).
+
+There are no restrictions on the internal induced orders of \(D,J,H\). Let \(M\) be a common upper bound for the actual slots of the removed \(J\)-labels against the retained \(H\cup(G\setminus J)\) words. Write \(\delta(A)=3N(A)-|\mathcal L(P)|\), and set \(\alpha=(4+6d)/(3d-1)\).
+
+**Theorem.** If \(S_{d,k}(M)\ge0\), then
+\[
+ \alpha\,\delta(u\prec b)+\delta(v\prec u)\ge0,
+\]
+where, with the convention that binomial coefficients outside their index range vanish,
+\[
+\begin{aligned}
+S_{d,k}(M)={}&(\alpha+4)\binom{M+d+k}{d+k}\\
+ &-\frac{\alpha+4}{d}
+ \left(\binom{M+d+k}{d+k-1}-\binom{M+k}{k-1}\right)
+ -3\binom{M+d+k}{d+k+1}.
+\end{aligned}
+\]
+Both comparisons are fixed on \(P\) and are the inverses of \(b\prec u\prec v\) in that reference. The theorem rules out both original comparisons having probability strictly above \(2/3\); it does not require strict positivity for every retained word.
+
+## Proof
+
+Fix actual internal orders of \(D\) and \(J\), and a true retained \(H\cup(G\setminus J)\) word. For \(J\), there are only retained successor cutoffs; the actual internal order accounts for its internal relations and counts each order of labels in a tied slot separately. Its weak-slot family is therefore downward closed. If its first label is in slot \(t\), that label is the first true successor of every member of \(D\): an outside successor must wait for at least one member of \(J\). No element outside \(D\) and the four heads can precede a member of \(D\), because it would lie above \(u\). Thus the actual \(D\)-slots, for the fixed internal order, are exactly
+\[
+ 0\le y_1\le\cdots\le y_d\le t .
+\]
+No equality of multiplicities between different retained words is used.
+
+For a fixed full exterior and roof word after inserting these slots, let \(q\) count the \(D\)-labels at zero, and let \(m\le y_1\) count roofs before the first exterior label. First put the four heads before all the retained labels. There are eight orders, with \(N(u\prec b)=3\) and \(N(v\prec u)=4\), yielding the pair \((1,4)\) of signed counts. When \(u\) is late, \(v\) must still precede all exterior labels; \(u\) may pass the initial \(D\)-labels but cannot pass a roof or a member of \(G\). With \(b\) early there are three extra orders per position, contributing \((-3,6)\). When \(v\) is late it may pass the initial roofs, but no true exterior; the other three heads must precede those roofs. Each such position contributes \((0,-3)\). These three groups give the base score \(\alpha+4+(6-3\alpha)q-3m\).
+
+For completeness, the remaining head placements cannot decrease this base total. If \(b\) is beyond the first retained label but \(u,v\) are both before the first exterior, the first retained label is exterior and all roofs are later than \(b\). Interchanging \(u,v\) is legal and the two placements contribute \(4\alpha+1\). In the other remaining group \(u\) is after the first exterior, which is necessarily in \(D\). If \(b\) preceded that first \(D\) the placement was already counted. Otherwise a negative placement must have \(b\prec u\), with individual score \(2-\alpha\). Move \(u\) immediately before \(b\): its only predecessor \(a\) is earlier, and moving it earlier cannot cross a successor in the wrong direction. The new placement is still in this group, has score \(2\alpha+2\), and has at most \(d\) inverse positions, since only further labels from \(D\) can separate \(b\) from the old \(u\) before the first roof or \(G\). The inequality \(2\alpha+2>d(\alpha-2)\) completes the comparison. The paid placements do not belong to the base or swap groups.
+
+Replace \(m\) by \(y_1\) only in the lower bound. For the true \(D\)-slots with first successor at \(t\), there are \(C_t=\binom{t+d}{d}\) choices. The exact mean of \(q\) is \(d/(t+1)\) by occupancy symmetry, and the exact mean of \(y_1\) is \(t/(d+1)\) by the symmetry of the \(d+1\) nonnegative spacings between \(0,y_1,\ldots,y_d,t\). Hence the signed lower bound summed over those slots is
+\[
+ f_d(t)=C_t\,t\left(\frac{\alpha+4}{t+1}-\frac{3}{d+1}\right).
+\]
+It has a single sign change from nonnegative to nonpositive. The weak-slot inequality applies on each genuine \(J\) family. Summing \(f_d\) over unrestricted \(J\)-slots is exactly the \(k\)-fold discrete prefix sum through \(M\). The generating function of \(f_d\) is
+\[
+ \frac{\alpha+4}{(1-z)^{d+1}}
+ -\frac{\alpha+4}{d}\frac{(1-z)^{-d}-1}{z}
+ -\frac{3z}{(1-z)^{d+2}} .
+\]
+Multiplication by \((1-z)^{-k}\) and taking the coefficient of \(z^M\) yields the displayed formula. The true retained classes partition the linear extensions, proving the theorem.
+
+## Degree bounds, examples and the actual boundary
+
+If the maximum incomparability degree is \(\Delta\), the safe bound is \(M\le\Delta\): each retained point before the first retained successor of a given \(J\)-label is incomparable with that label. For a true antichain \(J\), the other \(k-1\) labels consume incomparable slots, so \(M\le\Delta-k+1\). For a true chain \(J\), one may use \(M\le\Delta-1\) **only with the extra assumption** that every outside successor of any element of \(D\) lies above the last member of \(J\), or with another proof of the bound. Under that assumption all \(J\)-labels can share any genuine slot of the last member. Every retained point in that initial segment is incomparable with a member of \(D\), which is also incomparable with \(u\).
+
+- For \(d=1\), \(\alpha=5\), and \(f_1(t)=3t(5-t)/2\). The unrestricted \(k\)-fold sum is \(6\binom{M+k+1}{k+2}-9\binom{M+k}{k+2}\), nonnegative for \(M\le2k+5\). In degree 10, \(H\) has at most eight elements, as \(v\) is already incomparable with \(b,u\). Keeping this actual bound improves \(f_1(9)\) by \(3\). Thus two true successor slots with common upper cap \(9\) retain a nonnegative prefix, with unrestricted values \(90,3\) at the caps \(8,9\).
+- For \(d=2\), \(\alpha=16/5\), and \(f_2(t)=t(t+2)(31-5t)/10\). A single true successor slot with cap at most \(8\) suffices. Two slots with cap at most \(9\) also suffice, including the unrestricted \(M=9\) value \(297\). These are local transfers, not completeness statements at degree 10.
+- The stronger chain bound cannot be inferred from the chain order alone. In a genuine width-four, degree-nine example take the heads above, roofs \(r<R_1,R_2\) and \(s<S\) with roofs above \(b,u\); take \(b,v<F_1<F_2\) with \(F_i\parallel u\); take \(G_1\) above \(F_2,u\), \(G_1<G_2\); and put a four-element retained chain \(z_1<z_2<z_3<z_4\) above \(G_1\) and all five roofs. Apart from the head relations take precisely their transitive closure. For \(J=\{G_1,G_2\}\) the hypotheses hold, but a retained word with the five roofs and then the four \(z\)'s gives the last member \(G_2\) nine possible steps after the initial slot. Its nine actual incomparable points are these five roofs and four \(z\)'s. Width four follows from antichain \(\{R_1,R_2,S,G_2\}\) and the four chains \((a,u,r,R_1),(b,s,S),(R_2,z_1,z_2,z_3,z_4),(v,F_1,F_2,G_1,G_2)\). This contradicts the stronger cutoff without the additional assumption, not the signed inequality.
+
+This theorem consolidates the common-first-successor subcases; it does not replace proofs for distinct first successors or assert that any original source mask forces this geometry.
