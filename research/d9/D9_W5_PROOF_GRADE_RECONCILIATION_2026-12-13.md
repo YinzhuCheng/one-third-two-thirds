@@ -421,3 +421,11 @@ Full proof-grade source replay (key / alias SHA-256):
 - Structured finite: `f4da7b21f7838efc635c5801974e0b915a9ddb5013c0c1bccbfbc457cb9c4e36` / `21e120c55664003f46abbd7b56d64c3b0f61e3de7a2cc52b17bdeaa3e799e296`.
 - Unclassified: `efde4ad017d5fbb818628ae350a3b40360d473b169729679c3a8cf29b04acae8` / `24c3a60d75566d128fa60c53c45fca06969127a66c9ec29bb414d10f8535e0a9`.
 - Non-paper: `940ab8a5d63cc8e634591c51f53dab49f0faea233e77912cb5bb5bc8aba00e96` / `c28f08dfbc68066d21a1c05d9e1bb5cc0f2e227c1b061ee7d2b147886c1ab074`.
+
+## Six exact raw39 originals where every remaining roof follows t or W
+
+The [independently audited fixed weighted proof](D9_TWO_CHAIN_W13_T_OR_W_FIXED_COMPARISONS_PAPER.md) uses \(16,16,15\) on \(c\prec R,W\prec c,t\prec W\), not the failed old equal-price extension. It keeps arbitrary actual \(c\)-successors and the true \(b\)-late case. True first-\(c\) words have joint-moment margin at least \(13/4\) in the scaled estimate; actual first-\(t\) and first-\(W\) words pay on the same true law. A minimal genuine omitted point in \(K_c\) above neither \(t\) nor \(W\) would exclude \(c,W,t\) from its true predecessor mask, hence have mask at most 47 and preempt the first marked nonroot (77,79 or111). Under the frozen authentic canonical rule this proves the true entrance for all six aliases.
+
+Net **6 singleton keys / 6 aliases**, phase-0 mode 0 cid332/r3,r4, cid333/r3,r4, cid334/r3,r4; formerly structured finite in both widths. Both original literals have the required three true reverse directions. The previously credited stronger \(q>t\) entries are excluded. Delta key/alias hashes: `0eb611b4408b8deb1e914a1b183420d5eb9d2dcd2d2adfc7de5cee909d8cc5df` / `c440cbb54f1d898c57d6fbf42d1cb177342caace590e879f35a475eae821d9d6`.
+
+**Current exact grades:** paper **128,350 / 129,695 (98.96295%)**, 231,076 aliases; structured finite **611 / 788**; unclassified **734 / 902**; total non-paper **1,345 / 1,690**. Denominator unchanged.
