@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,077/52,234 verified paper (93.95604%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal obligation catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥109,430/129,695 verified paper (84.37488%)](D9_W5_NATIVE_239_240_R4_CROSSING_SIGNED_RETURNS_PAPER_2026-12-13.md); 20,265 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥120,402/129,695 verified paper (92.83473%)](D9_W5_085_THREE_MINIMA_WIDTH_FREE_TRANSFER_2026-12-13.md); 9,293 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2127,3 +2127,8 @@ The two sole native #234/#235 references had previously been [proved by a shared
 
 
 Native [#239 r2, the complete five-comparison reference](D9_W5_NATIVE_239_R2_FULL_FIXED_FIVE_COMPARISONS_PAPER_2026-12-13.md), is paper. The actual 4-early and 4-late fibers each pay on their own true weights and with the same original fixed score. The independently checked disjoint increment is one key and one alias (native zero-based (239,1)); live paper floor **109,430/129,695**, 175,617 aliases, union SHA-256 `36edef8d7f631da182672cf712f471d444d22fd718d0417e31fd766e20a2cc57`. Other sibling references are not implied.
+
+
+### Width five: width-independent three-minimum joins and two new native references
+
+The [width-independent transfer audit](D9_W5_085_THREE_MINIMA_WIDTH_FREE_TRANSFER_2026-12-13.md) adds 6,040 sole-private abcd keys, 2,709 double-private abcde keys and 2,221 sole-private adbc keys, all aliased and mathematically within the earlier statements. This is a disjoint **10,970-key coverage transfer**, not a claim of new proofs for those keys. The [new fixed-score proof for native #240 r1/r2](D9_W5_NATIVE_240_R1_R2_COMMON_SIGNED_SLOT_PAPER_2026-12-13.md) adds two different singleton keys, fully reviewed in mathematics and source. The resulting union is **120,402/129,695**, 207,553 aliases, SHA-256 `2c86de7192c197fbf109feed56595293e44559f5270331de66d0745a9f7f5320`. There are 9,293 keys outside the verified paper floor, not all fully classified.
