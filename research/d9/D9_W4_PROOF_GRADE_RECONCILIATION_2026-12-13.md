@@ -478,3 +478,12 @@ Here actual mode 1 fixes the whole true \(K_v\), not a visible prefix. The exact
 **This completes all 13 original keys / 17 aliases of this one terminal two-private entrance in each width.** It does not close unrelated terminal entrances or the complete width.
 
 **Current exact grades:** paper **51,005 / 52,234 (97.64713%)**, 58,745 aliases; structured finite **387 / 464**; unclassified **842 / 1,029**; total non-paper **1,229 / 1,493**. Denominator unchanged.
+
+## Direct original swap for the three-leaf entrance with first mask 9/11/13/15
+
+The [width-free comparison](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP.md) is \(2\Pr(v\prec u)+\Pr(w\prec v)\ge1\) on the actual full extension law. In the original authentic canonical induction for \(K_w=P\setminus U(w)\), a minimal omitted point missing both \(v,w\) would have complete eligible mask at most 7. Hence a displayed first continuation in \(\{9,11,13,15\}\) forces every actual exterior label above \(v\) or \(w\). In the only negative extension type with \(u\prec v\prec w\), swap the actual labels \(u,v\) in their two positions. No genuine exterior point can be between them, and their complete strict predecessors agree. The inverse accounting is a single injection; no positive completion is reused.
+
+The exact phase-0/mode-0 source filter includes first five full masks \((0,0,1,1,1)\), actual displayed next mask in \(\{9,11,13,15\}\), a further displayed label in this audited source slice, and the genuine original \(a,b,u,v,w\) projection. It yields **23 keys / 26 aliases**, all previously unclassified, with no earlier paper overlap. Keys/aliases: `abb7254bf02380ab069f2a3aeffb52de1ee7c24c0eaae273d95ada0c716d9ed9` / `9bc81791934870050cdb3c44de019da3591fdadd335445fbbc3b980f645f8f27`.
+Genuinely smaller displayed masks that miss (v,w) are not covered. Remaining exact three-leaf obligations: 49 keys / 53 aliases.
+
+**Current exact grades:** paper **51,028 / 52,234 (97.69116%)**, 58,771 aliases; structured finite **387 / 464**; unclassified **819 / 1,003**; total non-paper **1,206 / 1,467**. Denominator unchanged.
