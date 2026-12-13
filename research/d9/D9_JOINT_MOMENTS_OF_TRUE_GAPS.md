@@ -38,6 +38,22 @@ There are two different normalizations:
 
 **A common permitted window.** Given \(A_i=I\) for all new labels, the partition sum becomes \((\alpha(I))^{\overline r}\). Under the resulting normalized occupancy law, the ordered labels can equivalently be sampled conditionally independently with probabilities \(X_g\) on \(I\) under the Dirichlet law of the shapes on \(I\). To see equality of the laws, each fixed assignment then has probability \(\prod_g(\alpha_g)^{\overline{m_g}}/(\alpha(I))^{\overline r}\) by the normalized joint moment. For distinct gaps, the joint descending factorial moment of their occupancies is consequently \((r)_{\underline k}\prod_g(\alpha_g)^{\overline{k_g}}/(\alpha(I))^{\overline k}\) for \(k=\sum_g k_g\). The independent-colour representation applies to a common window; differing window constraints require the exact overlap formula instead.
 
+## A common bound for a joint truncated product
+
+Keep the same independent unit-rate gamma gaps. Let $S=\sum_g\alpha_g$ be their total shape, let $X_i=Y(A_i)>0$ (nonempty true gap sets), $M=\max_i X_i$, and $\beta_i\ge0$ with $d=\sum_i\beta_i$. For any actual truncation $0\le r\le\min_i X_i$,
+\[
+\int_0^r\prod_i(X_i-u)^{\beta_i}\,du
+\le \frac{M}{d+1}\prod_iX_i^{\beta_i}.
+\]
+Indeed each factor divided by its value at $0$ is at most $(1-u/M)^{\beta_i}$, and one can integrate this nonnegative upper bound all the way to $M$. Write $T=\sum_gY_g$. The normalized gap vector $Y/T$ is independent of $T$, and $T\sim\operatorname{Gamma}(S,1)$. The product and $M$ times the product have homogeneous degrees $d$ and $d+1$, respectively. Thus
+\[
+E\!\left[M\prod_iX_i^{\beta_i}\right]
+=(S+d)\,E\prod_iX_i^{\beta_i},\qquad
+E\int_0^r\prod_i(X_i-u)^{\beta_i}\,du
+\le\frac{S+d}{d+1}E\prod_iX_i^{\beta_i}.
+\]
+No independence of the overlapping lengths $X_i$ is assumed. The total shape is that of the actual gamma block in the given common measure; changing a real endpoint or conditioning the proportions on the total may alter it. This is a quantitative bound on one jointly truncated term, not a sign statement about a path.
+
 ## Boundaries
 
 A numerator involving an anchor can first split each \(Y(A_i)\) into its anchor part and its disjoint part; the stated negative-moment denominator applies only to the resulting number of disjoint factors, with that order below \(\alpha_0\). For two genuine nested gap sets the smaller gap sum is the sum on their intersection. This is not true for merely overlapping sets, so the use of a clipped length in the width-five application requires the actual common starting gap. The anchor normalization is already exact because \(X(A)/X_0=Y(A)/Y_0\); it is not divided again by the Dirichlet total shape. An arbitrary normalized weight may not have the gamma/Dirichlet laws above. The formula cannot omit a same-gap order, replace a real legal set by a hypothetical bigger one in a signed sum, or turn two different retained-domain densities into a shared one. It groups several former moment identities into one calculation without changing formal proof grades or claiming priority for the standard gamma moments.
