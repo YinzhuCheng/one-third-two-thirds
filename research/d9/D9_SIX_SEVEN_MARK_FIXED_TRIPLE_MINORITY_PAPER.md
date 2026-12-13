@@ -87,3 +87,29 @@ Every genuine exterior order has strict positive centered signed weight and the 
 The authentic original \(\S4.2\) continuation fixes exactly two true minimal elements and gives \(P(b\prec a)=P(b\text{ first})<1/3\). Thus the original three-event inequality follows from the four-event one under its original premise. Some independent normalized recipients use different old literal weights or a different subset of comparison labels; for them this fixed set of genuine inversions excludes the same original strict majority reference. The weights of such older proofs are not claimed to be identical to the new bank.
 
 The verified shared width-four/width-five transfer has 8 full keys/11 aliases in the six-mark gate and 29 full keys/33 aliases in the seven-mark gate, all disjoint and previously structured finite. The matched true predecessor and first exterior constraints treat omitted real marks as exterior labels, rather than imposing a false canonical exclusion on them. Full normalized delta SHA-256 `33b2f6bb497638895e9215e296ff8ea06f431b5675416b5e7c2728708cfd8bdd`; exact original aliases SHA-256 `c8a3643aca3ec29ef55a17a7df11153a36ffc14775c6b86b4f31fa95b1c5cf8f`.
+
+
+## Variant: the sixth element has exactly the two minimal predecessors
+
+This is an additional fixed weighted comparison, not a claim of original-key coverage. The marked six-point **actual lower ideal** \(a,b,u,v,c,r\) has complete strict predecessor masks \((0,0,1,1,2,3)\). In particular r needs both a,b and has no u parent. The first actual exterior point, whenever present, truly succeeds \(\{a,b,c\}\) or \(\{a,b,r\}\), the upward support family {19,35}. All remaining exterior continuation is arbitrary subject to D9. Then
+\[
+\Pr(v<u)+\Pr(c<v)+2\Pr(r<c)+\Pr(b<a)>5/3.
+\]
+Thus with native \(\Pr(b<a)<1/3\), the first three fixed inverse probabilities with weights \(1,1,2\) are \(>4/3\). On the fixed original reference 0123456 all four actual comparisons are inverse. The additional real edge is on the same original law and not a per-fiber choice.
+
+Fix a true exterior order, and use normalized simplex coordinates, then its homogeneous exponential-gap form. The genuine first gap \(\xi\) is independent shape one before the common Gamma normalization; normalize each low area by \(\xi^{|J|}/|J|!\). In no-exterior case \(J=63\) is the only status. All other low ideals contain 19 or 35. Let \(U,V,R\) be the true respective upper caps after \(\xi\) (relative to \(\xi\)). They are actual nested prefix sums of the **same** independent post-\(\xi\) exponential gaps. On the full genuine law the centered score is \(3[v<u]+3[c<v]+6[r<c]+3[b<a]-5\).
+
+For each low pattern, the following are its exact raw low signed counts with all-positive high-high hits temporarily omitted:
+\[
+\begin{array}{c|rrrrrr}
+J&19&23&27&31&35&39\\\hline
+N_J&0&-3&6&-19&5&11\\
+J&43&47&51&55&59&63\\\hline
+N_J&26&63&11&34&58&136
+\end{array}
+\]
+For direct reproducibility: a low word orders the true base a,b,u,v (if u/v present, both after a). Insert c after b and r after both a,b if the respective mark is low; same-slot two possible orders are both counted when legal. Score a mixed comparison by the actual forced direction, and for low-low use those real placements. Equivalently for a direct elementary integral, fix the coordinates of the true low base in their ordered simplex; low \(c\) ranges over \([b,1]\), low \(r\) over \([\max(a,b),1]\). In the \(c<v\) numerator replace \(1-b\) by \((v-b)_+\) when both low; in the \(r<c\) numerator replace their product by \((1-\max(a,b))^2/2\) when both low. The two base terms are their literal signed orders. For example J23 has six low words and its old centered contribution is \(-6\), with three b<a hits, giving \(-6+9-6=-3\); J31 has twenty low words, old centered contribution \(-23\), eight b<a hits, giving \(-19\). J55 has sixteen low words, old centered contribution \(26\), eight b<a hits, giving \(34\); the all-low row has seventy words, old centered contribution \(116\), thirty b<a hits, giving \(136\). These are low-dimensional common area coefficients, not a sign test over the allowed real exterior.
+
+In J23 only v,r are high, with independent conditional intervals from \(\xi\) to their true cutoffs, because real \(D(r)=\{a,b\}\). Its debt is \(-3VR\). J31 only r is high, yielding \(-19R\). J55 only v is high, earning \(34V\); all-low earns 136. All these use the same Gamma expression after low factorial cancellation. R has shape at most six, because three distinct actual marked points u,v,c are incomparable to r, and an exterior before its first successor is truly incomparable to r. For nested Gamma increments \(E[VR]=(k\ell+\min(k,\ell))\le7\,E[V]\), where \(k\le6\) is the shape of R and \(\ell\) that of V. Thus the aggregate fixed-exterior-order reserve is at least \(136-19\cdot6+(34-3\cdot7)E[V]=22+13E[V]>0\).
+
+Do not apply to r with only a,u or with a,b,u because its real high cutoff budget and J23 mass then change.
