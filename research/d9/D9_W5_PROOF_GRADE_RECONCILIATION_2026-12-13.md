@@ -578,3 +578,9 @@ The [audited common-root proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H39_T103_ORD990_PAP
 Exact **+1 key / 1 alias**, prior structured finite: ord990 / cid284 r1, phase0 mode0, full strict masks `(0,0,1,1,2,7,7,39,103)`, original literal `012345678`. Delta key/alias `a9cb71fe02dd4913d4a52d43bde61401b662095f0bca611c7da13c30ca80bf09` / `1b6aab45a44d3646e69073330b7a5f847c5032e5c7b558b7ac7593b4c3d68b8c`. This is one of the new eight equal-root fixed-bank obligations, not the distinct cid284/r2 score.
 
 **Current exact grades:** paper **128,470 / 129,695 (99.05548%)**, 231,205 aliases; structured finite **598 / 775**; unclassified **627 / 786**; total non-paper **1,225 / 1,561**. Denominator unchanged.
+
+The [common T79/T111 v-parent proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H39_V_PARENT_T79_T111_PAPER.md) closes two more literal four-unit obligations. It accounts for v's genuine truncation of the H donor with a distinct actual v-high reserve, then swaps only in the genuine common root interval. Independent review reproduced the algebra and all low-order counts; no actual cutoff profile scan is used.
+
+Exact **+2 keys / 2 aliases**, both previously structured finite: ord988/cid283 r1 and ord992/cid285 r1, phase0 mode0 T `012345678`, with respective T masks 79 and 111 and true H39. Delta key/alias for ord988 `35378ec9483f64c3dad8bff1852a06922742e760551f45a9145a2b9194f9c1a2` / `189f8b7cc3168569d51f6d541681c54a21ac663e5e598f007b58ce4b2d9da5f5`; for ord992 `905f3a8d78d99b02710787c7203704d7cf978303de1843bc96db7493f65c603b` / `d8d27deccef84fb9f18047416dbf66c46558a6b8a27d10b85d19bd0fc304b078`. The different r2 weighted references remain distinct. Three of the new eight same-bank target keys now paper.
+
+**Current exact grades:** paper **128,472 / 129,695 (99.05702%)**, 231,207 aliases; structured finite **596 / 773**; unclassified **627 / 786**; total non-paper **1,223 / 1,559**. Denominator unchanged.
