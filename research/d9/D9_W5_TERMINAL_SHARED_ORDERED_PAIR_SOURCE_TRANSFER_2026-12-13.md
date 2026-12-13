@@ -35,3 +35,22 @@ These are zero-based original record numbers with one-based reference indices in
 - T8 two-to-one: #174/r6, #180/r6 with literal \(\texttt{01234567}\); #341/r2, #342/r2, #353/r6, #364/r5, #366/r3, #367/r3 with literal \(\texttt{012345678}\): 8 keys / 8 original aliases.
 
 The old detailed T12, T8 and T8 two-to-one proofs were read individually and use no finite sign verification. The original packet “154 of 160” contains mixed proof grades and is not itself a 154-key paper result. The selected 15 keys / 16 aliases have zero intersection with the current 125,739 accepted papers and fifteen verified structured replacements; normalized SHA-256 \(\texttt{7a137b753cbb249a27c9c04e0524cbca9a43aeed563d596b872d4fda7333b7d4}\), full alias payload \(\texttt{f5277a1897e3e34fde519e1cf18eb9648d40114b063a7c2f0b1b6212be49c280}\). This transfer replaces exactly these named score inequalities, not the original terminal routing.
+
+## Four later original receipts, with the same two-label counting formula
+
+The 2026-12-09 proofs for #170/r2, #112/r5, #121/r5 and #373/r2 have now been read in full and matched to the actual mode-1 source masks (zero-based record and one-based reference). Their fixed original literal references are \(01234567\) for the first three, and \(012345678\) for the last. Put \(A=[3\prec2], B=[4\prec3], C=[5\prec4], J=[6\prec5]\). The actual extension scores, before summing, are respectively
+\[
+3(A+B+C)-3,\quad
+3(2A+2B+2C+J)-7,\quad
+3(2A+3B+2C+J)-8,\quad
+3(2A+2B+C)-5 .
+\]
+In particular, an older #373 attachment used an extra \(J\) with a different total weight. It is not used here.
+
+All four proofs use the same ordered-pair insertion count \(W(s)=U_s(\min(t,s))\) with the true first 1-successor index. Their sign arguments, not the source checker, are responsible for the bounds:
+
+- **#170:** with fixed positive actual slot of 7, keep the two labelled orders when 5 and 6 share a positive slot. The exact remaining normalized score is \(15-2u+6v-uv-\min(u,v)\), where \(u,v\le6\) are the two capped true lengths. For \(u\le5\) it is at least 5; for \(u=6\) it is at least \(-3\). Only three positive slots of 7 can be in the latter range. Actual zero placement of 7 yields at least 15 from the same original exterior order, so it pays every possible loss once.
+- **#112 and #121:** the positive 5/6 part retains true tied 6/7 order rather than giving an artificial independent factor. For #121, the exact same-word lower polynomial is \(72+15M+30r^2+(36-19M)r\), where \(0\le M\le7\); square completion and endpoint concavity give a positive bound. For #112, the corresponding initial polynomial is \(105+3M+30r^2+(28-26M)r\). The exact restored-3 slot increments lower its bound by at most 26, after removing the individually nonnegative slots beyond \(r=3\). For \(M\le5\) the polynomial is greater than 33, and at the remaining possible \(M=6\) its integral lower bound is \(-13\). The additional sixth slot requires a genuine tie and restricts the 7 position to \(k\le5\). The common zero-7 mass therefore supplies at least \(216-5(13+26)=21\) and is used only once.
+- **#373:** with both heads fixed in the true zero group, and 7 at a positive slot, the correctly oriented score has exact joint lower expression \(42-2u+34v+14(uv+\min(u,v))\), \(u\le6\), at least 30. The coefficient of the common diagonal retains both named orders of 5 and 6. With actual 7 in zero the analytic reserves are 52 or 62, depending on whether 8 is also truly zero. None of these numbers use the misidentified score from the old attachment.
+
+The combined four normalized keys and four literals are disjoint from all previously credited paper keys. #112/r5 moves from the verified structured category to paper and is not counted in both. Their normalized digest is \(\texttt{001ff8f097f6fc0fe26ec7143918f646a6812213624a2be3499f2e19a80e3b4b}\), full alias digest \(\texttt{e92d68e7df59f80585a842412be2dfed2219a58372d7e0d5882a54a75d6eb269}\). Grouped with the earlier fifteen, the net paper increase over 125,739 is 19 original obligations and 20 raw aliases. This changes the proof grades of the listed original scores, not the validity of their native terminal guard.
