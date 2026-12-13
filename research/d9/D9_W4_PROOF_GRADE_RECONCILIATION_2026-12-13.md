@@ -594,3 +594,7 @@ The [H39/S7/T71 paper comparison](D9_Q9_H39_S7_T71_FIXED_SR_HT_PAPER.md) indepen
 Exact **+1 key / 1 alias**, prior structured finite: ord987 / cid282 r2, phase0 mode0, masks `(0,0,1,1,2,7,7,39,71)`, literal `012345687`. Key/alias `f0b1a8425ea1dd155115f3972d7d0ba2b69b4cc59ae5ac34c0081c2d93eb0954` / `a9fbb30e9ece3c98bf71fa555ea67fed88598576b0e504d4d832225b6b0564a8`. Different T79 is not included.
 
 **Current exact grades:** paper **51,094 / 52,234 (97.81751%)**, 58,842 aliases; structured finite **370 / 446**; unclassified **770 / 950**; total non-paper **1,140 / 1,396**. Denominator unchanged.
+
+The [H39/S7/T79 paper proof](D9_Q9_H39_S7_T79_FIXED_SR_HT_PAPER.md) keeps true v<T and cancels the same cubic overlap in the actual donor and debt. Independently audited exact original **+1 key / 1 alias**, prior structured finite: ord989 / cid283 r2, phase0 mode0, masks `(0,0,1,1,2,7,7,39,79)`, T `012345687`, both fixed unit inverse events retained. Key/alias `b94d8c364aefa83ffbbb1d33002d4cfb17a7c9b5a228b9da08f7e92d56986be8` / `a8295390037dce8d45ad84d178900fd33603d9a569de398ed8337d72567f3709`. The [exact nine-key target](D9_Q9_NINE_FIXED_UNIT_COMPARISONS_THEOREM.md) now has no unpapered remainder, in both widths; other Q9 unit banks are separate.
+
+**Current exact grades:** paper **51,095 / 52,234 (97.81943%)**, 58,843 aliases; structured finite **369 / 445**; unclassified **770 / 950**; total non-paper **1,139 / 1,395**. Denominator unchanged.
