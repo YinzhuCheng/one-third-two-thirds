@@ -11,7 +11,7 @@ The [frozen width-five catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) cove
 | All other families | 4,224 | 19 | 4,205 |
 | Total | 129,695 | 124,526 | 5,169 |
 
-The 4,224 are v_first 2,608, two_chain 1,410, three_leaf 162, small 42, singletons/base 2. The 19 already-admitted keys have not been distributed among these five rows here. Thus between 3,999 and 4,018 of the formal v_first and two_chain keys combined are still outside the admitted paper union. This is not their proof-grade split. The 964 three-minima keys have the three disjoint source shapes 159 / 569 / 236 detailed in the last transfer audit. Do not infer that the entire complement needs new mathematics.
+The 4,224 are v_first 2,608, two_chain 1,410, three_leaf 162, small 42, singletons/base 2. At this starting checkpoint, the 19 admitted keys outside the two large families were 18 two-chain and one four-deadline key, as checked by replay. The exact old v_first and two_chain complement was 2,608 + 1,392 = 4,000 formal keys. This is not their proof-grade split. The 964 three-minima keys have the three disjoint source shapes 159 / 569 / 236 detailed in the last transfer audit. Do not infer that the entire complement needs new mathematics.
 
 ## What the reconciliation must establish
 
@@ -23,3 +23,21 @@ The 4,224 are v_first 2,608, two_chain 1,410, three_leaf 162, small 42, singleto
 ## How this links to the mechanism map
 
 Separate the original entrance (why true conditions are forced), the exact conditioning or insertion identity (why the original law is preserved), and the signed theorem (why the chosen fixed comparisons suffice). Record which branch of a reusable statement discharges each original clause; an instance reached by the same counting method is not automatically a consequence. In particular, the native width-four v-first canonical swap and two-chain insertion theorems are transfer candidates only for targets that satisfy their actual geometric assumptions, not an automatic width-five credit. The EC2 first-exterior work is a useful test of the mechanism but cannot upgrade v_first or two_chain by itself.
+
+
+## Update: exact source complement and the first transfer
+
+Independent reconstruction from the frozen archive reproduced the 124,526-key starting paper union and its exact 5,169-key / 10,058-alias complement: normalized complement key SHA-256 `1070b65e81a7247c361232621ac9983625283a14d7fc69c195b51ab0e8f04f9b`; full alias complement SHA-256 `b9e10e026d5bcbd210e1a2ad74ed4fccb1cd4aabe350193aca00bd6d89c01617`. Then [four width-independent marked-W v-first theorems](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md) matched 207 keys / 268 original aliases with no old-credit overlap.
+
+| Family | Formal | Now paper | Outside now verified paper | Outside aliases |
+|---|---:|---:|---:|---:|
+| stem2 | 88,864 | 88,864 | 0 | 0 |
+| three_minima | 36,607 | 35,643 | 964 | 4,660 |
+| v_first | 2,608 | 207 | 2,401 | 3,201 |
+| two_chain | 1,410 | 18 | 1,392 | 1,712 |
+| three_leaf | 162 | 0 | 162 | 174 |
+| small | 42 | 0 | 42 | 42 |
+| singletons/base | 2 | 1 | 1 | 1 |
+| Total | 129,695 | **124,733** | **4,962** | **9,790** |
+
+The exact complement of the accepted paper union is not yet classified by the other proof grades. The 341 EC2 candidates are within the 964 three-minimum leftovers, and their partial mathematical coverage does not enter the paper numerator. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
