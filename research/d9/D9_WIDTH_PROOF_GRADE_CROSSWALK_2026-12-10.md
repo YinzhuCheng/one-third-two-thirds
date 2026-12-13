@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,843/52,234 verified paper (93.50806%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,871/52,234 verified paper (93.56166%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2068,3 +2068,7 @@ The [extended middle double-private theorem](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_M
 ### Width 4: two actual c-supported children, fixed inverse (+68)
 
 The [single-fixed-pair theorem](D9_W4_THREE_MINIMA_TWO_TRUE_C_SUPPORTED_CHILDREN_PAPER_2026-12-13.md) keeps both genuine lengths under the same tilted measure. Strengthening a private release to a shared release removes only positive signed volume; the full tail then uses the same B I0 mass as the positive inner moments. Independent mathematics and original alias replay give 68 new complete keys, 130 original aliases, source digest `138e458f1d8f5c1b30044b1eb79bc399665b65ef8d08db18b69f93c9f0ae77d8`. This completes the remaining single-private references. Three_minima **4,590/4,672**, with 82 remaining (54 `abcde` and 28 `abdec`, both truly double-private). Overall width-four pure paper **48,843/52,234 (93.51%)**, 3,391 outside the audited floor.
+
+### Width 4: same c-last score without root qualification (+28)
+
+The [first-cutoff extension](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABDEC_PAPER_2026-12-12.md#extension-no-qualification-of-b-is-needed) retains the 0,1,1,2 score. If C is the genuine first cutoff, the two actual private children each stochastically dominate c given the root and all exterior coordinates, and the two corresponding inversions already give at least 3/2. If a cutoff B,D,E is first, all hypotheses of the previously audited common moment are unchanged. The 28 new complete keys/74 aliases (digest `7f4d5474b8f5895648a47ad2bfe3c74b33d31320bd6bc3b7931c6ee7c9eb7c7d`) exhaust the remaining `abdec` originals; the theorem also retains the prior 32, not counted again. Three_minima **4,618/4,672**, leaving only 54 true double-private `abcde` keys. Overall **48,871/52,234 (93.56%)**.
