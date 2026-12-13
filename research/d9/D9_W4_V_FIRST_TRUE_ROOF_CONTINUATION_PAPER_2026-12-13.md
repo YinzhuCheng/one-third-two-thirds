@@ -104,3 +104,109 @@ No further count is needed for unpaired roofs or when both true Z lower gaps are
 **Sharp obstruction to extending just the same comparison.** Use strict transitive masks \((0,0,1,1,7,7,55,119,247,503,3,9,3199,7295,15487)\) for \(a,b,u,v,r,s,t_1,t_2,t_3,t_4,W,Z,E_1,E_2,E_3\). The true roof consists of r,s below the chain t1<t2<t3<t4; the E chain sees exactly r,s,t1 in the roof and is above W,Z. The antichain {r,s,W,Z} and chain cover (a,u,r,t1,t2,t3,t4),(b,s),(v,Z,E1,E2,E3),(W) prove exact width four. The incomparability degrees are (1,4,4,9,4,4,3,6,6,6,9,9,3,3,3), so it really is D9. Here I=J=K=3 and the bound is exactly −294: \(e(P)=21,300,\ N(r<v)=7,002\). The exact counts follow from adding each currently eligible name in the prefix-ideal recurrence; for this event count the legal completions when v is added with r already present. As an independent arithmetic check there are only two roof words and one E word and the paired slot sums give the same result. Both Z and E have the stipulated true relations. The fixed inverse r<v falls below one third; r,s are actual twins, so this is not a counterexample to a balanced pair. In this family two E labels instead give \(e(P)=11,958,N(r<v)=4,168\), margin 546. The fork at three E labels is a real limitation of the stronger naive gate, not just slack in the arithmetic.
 
 The three-ancestor extension and the conditional paired budget were independently audited. In the countercontrol the counts of the original directions \(a\prec b,b\prec u,u\prec v,v\prec r\) are \(14952,14510,14354,14298\) out of \(21300\), all strictly above \(2/3\). Thus the single-inverse obstruction persists even under those fixed strong directions. The same example has the genuine balanced pair \(r,s\); no claim is made against a combined comparison argument or against the existence of a balanced pair. No complete original source key is credited for this continuation theorem.
+
+## Stronger conclusion with a second fixed comparison: all three-ancestor b-only continuations
+
+### The actual source entrance and conclusion
+
+In the same original phase-0 mode-0 continuation gate let Q be the specified genuine lower ideal on a,b,u,v and six roof names R. The actual minima a,b have empty strict predecessor sets, D(u)=D(v)={a}, and all roof names are above b,u and incomparable with v. There are two actual roof roots r,s, and r is below every roof name but s. The original fixed reference puts v before r; under a no-balance hypothesis this says \(\Pr_P(v<r)>2/3\) on the complete, original extension law, not that v<r is a poset relation.
+
+This theorem concerns the true b-only continuation. An actual exterior point W∥v has complete strict predecessor set \(D(W)=\{a,b\}\). In particular W is incomparable with u,v and all six roof names. Therefore its degree-nine bound permits at most one additional outside point Z∥W; all other outside points are above v by the original v-first eight-mark bound and idealhood. If Z exists let E be the points outside Q,W,Z, so
+\[
+ U(W)=E,\quad U(v)=E\cup\{Z\},\quad U(Z)\subseteq E .
+\]
+No E is a predecessor of Z, since W<E<Z would contradict W∥Z.
+
+**Theorem.** The b-only continuation cannot support the original no-balance majority reference if Z is absent, or if Z is present and every actual E point has at least **three actual roof predecessors**. No condition is imposed on the number or true internal order of E, nor on whether the earliest E is a successor of Z. In the count proof, the only comparisons used beyond the stated original direction v before r are the two genuine named roof roots, or the fixed pair W,Z in the elementary blocker case. No compared label is selected from a random extension.
+
+If Z is absent, W,v have at most one true directional blocker (b) and zero in the other direction, so are a fixed balanced pair by the swap/one-blocker repair. If Z exists and has no roof predecessor, then \(D(Z)=\{a,v\}\cup S\), where \(S\subseteq\{b,u\}\). If S is empty, Z is incomparable with b,u,W and all six roof names, exhausting its D9 budget. Hence \(U(Z)=E\). The two true differences between D(W) and D(Z) each have size one and their successor sets agree, so W,Z are a fixed balanced pair. These exits use full original predicates: the predecessor sets are not merely the sets seen inside Q.
+
+For Z with a true roof predecessor we prove \(3N_P(r<v)>e(P)\). For roof-free Z with \(S\ne\varnothing\) we instead prove
+\[
+ 6\bigl(3 N_P(r<v)-e(P)\bigr)+\bigl(3N_P(s<r)-e(P)\bigr)>0. \tag{1}
+\]
+In this second case the proof gives \(\Pr_P(s<r)\le1/2\); thus a reference with a strict majority of s before r is impossible. If the reference puts r before s by strict majority, the second summand in (1) is negative, contradicting simultaneous strict v before r. Equivalently, the two fixed comparisons already suffice under the original v-before-r premise.
+
+### True slot counting with one complete retained order
+
+Delete only v,W,Z, retaining the actual order of all other named points. Since each E point is after at least three roofs, and each roof follows a,b,u, the first three retained points are precisely those three points. Their three possible orders are abu,aub,bau. Keep the remainder fixed and use \((A,B)=(1,2),(1,3),(2,2)\) respectively, where A is the rank of a and B is the larger rank of a,b. A gap number is the number of retained points before the gap. Let C be the gap just before the first E (or 9 when E is empty), so \(C=6,7,8,9\). The true insertions of v,W respectively have allowed gaps A..C and B..C. Let L=4 or 5 be the retained rank of the actual r. It is 5 precisely when s precedes r: each other roof is truly above r, and every E begins later than both head roof positions.
+
+The true gap j for Z runs from its last retained predecessor K until the gap J before its first retained successor (or the end). Its successors are in E, so J≥C. Its lower cutoff K only concerns vertices in a,b,u,R and, if any roof predecessor is present, is independent of the three initial orders. Impose the actual maintained order v<Z within a shared gap as well.
+
+For a genuinely legal Z gap j≤C, the corresponding total and r-before-v counts for a fixed prefix are
+\[
+ z_{A,B}(j)=(j-A+1)_+\bigl(C-B+1+[j\ge B]\bigr)+(j-B+1)_+,
+ \qquad
+ m_{A,B,L}(j)=(C-B+3)(j-L+1)_+.
+\]
+Indeed v can use A..j. W has C-B+1 placements and an additional legal order when it shares either the v or Z gap; coincident v,Z gaps give two extra W-orders, so the three true positions of W relative to v<Z are retained. For the r<v count only v in L..j contributes and both tied gaps are then above B. For legal Z gap j>C, both W,v occur before Z. The corresponding counts have a single additional order on a shared v,W gap, giving the sums over all three initial orders
+\[
+ z^{\rm late}=3C^2-2C-3,\qquad m_L^{\rm late}=(C-L+1)(3C-1).\tag{2}
+\]
+
+Put \(S_C=3C+2\). For early j≥3 the three-prefix total mass if all three prefix placements are permitted is \(z(j)=S_Cj-(C+4)\); for j=1,2 it is \(2C-3,\ 5C-2\), respectively. The algebraic sum over the early ranges before filtering any optional b/u/roof predecessor of Z is
+\[
+ n_C=S_C C(C+1)/2-C^2-4C-3.
+\]
+It is just a sum of the displayed insertion counts before discarding the illegal initial gaps. The actual three-prefix r<v count at an allowed early j≥L is \(S_C(j-L+1)\). These counts retain their original raw weights whenever legal; none is normalized or rescaled.
+
+Pair every true retained roof word beginning sr with the true word obtained by switching these two adjacent incomparable roof names to rs, keeping all other retained names fixed. No E intervenes because at least three roof names precede every E. The true bound J for Z is unchanged. Other skeletons have r actually first and are left unpaired. Thus the two members have L=4,5; all formulas still use the one fixed actual r.
+
+### Z has a true roof predecessor
+
+Define raw score \(A_r=3N(r<v)-N\) in each summand. At a late Z slot (2) gives strictly positive score even at L=5:
+\[
+ 3(C-L+1)(3C-1)-(3C^2-2C-3)\ge6C^2-37C+15\ge9.
+\]
+At an early legal j≥L the score on the three initial orders is \(S_C(2j-3L+3)+C+4\). It is positive for any j≥6 regardless of L, and for L=4 at any j≥5. For unpaired L=4 the full unfiltered early sum equals \(3S_C(C-3)(C-2)/2-n_C\), equal to \(3,126,333,642\) for C=6,7,8,9. Removing illegal j≤4 can only help: at j≤3 there is no r-revenue, and at j=4 the three prefix scores are -C,2-C,0. If K≥5, all actually retained early terms are positive.
+
+For a paired skeleton, if any true roof predecessor of Z is at roof position three or later, then K≥6 on both mates, so their actual permitted terms are positive. Otherwise, Z has a nonempty set of true roof predecessors among r,s. The two genuine lower bounds are \((4,5),(5,4)\), or \((5,5)\), depending on whether it needs one root or both. In particular there cannot be two early j=4 deficits. The j=5 and j=6 contributions are present on both mates and their combined A_r is exactly \(10C+20\). If j=4 is present on one mate its score is \(-2C+2\) (L=4) or \(-11C-4\) (L=5). Hence the genuine j≤6 surplus is at least \(16-C\ge7\). All j≥7 and all actual late gaps are nonnegative. Summation over the actual retained partition proves \(3N_P(r<v)>e(P)\) in this entire case, not just for a symmetric roof or a slow exterior. The two orientations at j=4 use the same r, never a reselected reference.
+
+### Z is roof-free and has a true b or u predecessor
+
+The adjacent rs/sr retained mates now have *exactly equal true completion counts*, since Z's lower bound uses only a,b,u, its upper bound only the genuinely ordered E tail, and W/v constraints ignore roof identity. No unpaired retained word has s before r. Consequently, if \(B_r=3N(s<r)-N\), then \(B_r=N/2\) for a genuine paired group and \(B_r=-N\) for an unpaired skeleton. In particular \(\Pr_P(s<r)\le1/2\). These exact signed counts are for the same original pair r,s in every group.
+
+Take the same fixed score \(6A_r+B_r\). Late true Z gaps are already strictly positive, paired or unpaired. In fact (2) gives respectively
+\[
+ 18(2C-7)(3C-1)-11(3C^2-2C-3)=75C^2-392C+159\ge507,
+\]
+\[
+ 18(C-3)(3C-1)-7(3C^2-2C-3)=33C^2-166C+75\ge267.
+\]
+The two displayed quadratics are increasing for C≥6.
+
+For the early positions, having b as an actual predecessor removes at least \(d_C=4C-7\) candidates from the raw sum \(n_C\), exactly that many when b is the sole additional predecessor: abu removes C-1 candidates, aub removes \(3(C-2)\), and bau none. Requiring u alone removes \(5C-1\): abu removes 3C, aub removes C-2, and bau removes C+1. Requiring both is the union of the two actual exclusion conditions on the same candidates; it only expands the removed set. Every discarded candidate has j≤2 and hence zero r<v revenue. No late position, true same-gap order, or hidden predecessor weight is being altered. Each omission adds 7 to the unpaired lower score for the omitted mass (6 times its increase in A_r, plus 1 in B_r); for equal mates it adds 11 times a one-mate omission (6 times 2 in A_r, minus 1 in the exact paired B_r). The following lower coefficients are direct sums of the preceding formulas; none is computed from a scan of original roofs or exterior orders:
+\[
+\begin{array}{c|r|r|r|r}
+ C&6&7&8&9\\\hline
+ n_C&357&564&837&1185\\
+ (A_r)_{\rm paired,\ before\ early\ clipping}&-174&-24&276&762\\
+ (A_r)_{\rm unpaired,\ before\ early\ clipping}&3&126&333&642\\
+ (6A_r+B_r)_{\rm paired,\ after\ clipping\ at\ least\ }d_C&-500&651&2768&6076\\
+ (6A_r+B_r)_{\rm unpaired,\ after\ clipping\ at\ least\ }d_C&-220&339&1336&2870
+\end{array}
+\]
+Values in the second and third rows are \(3S_C(C-3)^2-2n_C\) and \(3S_C(C-3)(C-2)/2-n_C\), respectively.
+
+Fix genuine retained roof and E orders; for a matched pair keep both head orders, and for an unmatched roof word keep its single actual head order. Denote the last three roof positions by R4,R5,R6. Let I,J0,K0 be the maximal initial E prefix allowed before those positions. A prefix is allowed before Rj exactly when its points have no actual roof predecessor at position j or later. All common exterior points are genuinely above at least three roof points and cannot be predecessors of any roof (Q is a lower ideal). Thus, preserving each of the two held actual orders, the complete legal interleavings are exactly
+\[
+ 0\le i\le I,\qquad i\le j\le J0,\qquad j\le k\le K0
+\]
+for the three cumulative E counts. This condition is necessary and sufficient because all E internal constraints and all roof internal constraints are retained, all other lower roof-predecessor tests are exactly the three displayed prefix conditions, and the first three roofs precede every E. After the r/s switch the very same interleavings are legal. Z was deleted only for this partition; its actual K and J govern the true insertions counted above.
+
+Every E label permitted before R6 is truly incomparable with R6 (cannot be a predecessor by true idealhood and cannot be a successor by earlier placement). R6 already has v,W,Z as genuine incomparable names; for Z this follows from having no roof predecessor and the idealhood of Q. Hence \(K0\le6\). Group all interleavings once, including the *one* actual all-delayed interleaving. For entries \((-\alpha,\beta,\gamma,\delta)\) in either final row of the table, the true early score of that group is at least
+\[
+ \delta+\gamma K0+
+ \sum_{j=1}^{J0}(K0-j+1)\bigl(\beta-\alpha\min(I,j)\bigr).
+\]
+Indeed C=6 uses i>0, C=7 uses i=0<j, C=8 uses i=j=0<k, and C=9 uses only the all-delayed triple. Late gaps have already been shown positive. For an honest lower bound replace I by K0, which can only decrease the expression. As j increases the summands have nonnegative sign followed by nonpositive sign; every partial initial sum is therefore at least the smaller of the empty sum and the full sum through K0. The all-delayed and near-tail terms are each charged once. Thus it is enough to compare the positive \(\delta+\gamma K0\) and the polynomial \(\delta+\gamma K0+\beta\binom{K0+1}{2}-\alpha\binom{K0+2}{3}\). Its forward second difference is \(\beta-\alpha(K0+2)<0\) for both rows and all integers K0≥0, hence on 0..6 its minimum is an endpoint. The respective endpoint values are \((6076,8355)\) and \((2870,5685)\), strictly positive.
+
+These groups partition all genuine retained words and the slot formulas count all original completions, so (1) holds in the unconditioned full P. This supplies the fixed additional comparison exactly where the one-inverse generalization was false.
+
+### Scope and check against the known negative control
+
+The true countercontrol \((0,0,1,1,7,7,55,119,247,503,3,9,3199,7295,15487)\) to using only \(3N(r<v)-e(P)\) has Z roof-free with \(S=\varnothing\), and is covered by fixed W/Z two-way single blocking; indeed \(N(Z<W)=8272\) out of 21300. Its negative one-inverse score −294 remains valid. It does not test the optional-b/u higher-weight formula, nor is it repaired by treating a negative single paired block as positive.
+
+The theorem is a complete true-continuation result for the three-roof premise, not a proof for a true E point with fewer than three actual roof predecessors, a different full predecessor support for W, W absent, or all continuations of any of the 77 formal parent keys. No key, alias, or denominator gain is asserted.
+
+Independent mathematical review confirmed all three exits, the exact equal weight of the two head orders when appropriate, and the common grouped positivity. No complete 77-key claim is implied.
