@@ -1,6 +1,6 @@
 # W13 raw39: true t/W or r-v first support gives one 2:1:2:1 bank
 
-**Independently audited complete proof.** This scope differs from earlier t-or-W only: the actual exterior may have a v-free child of t. We keep the same four fixed original inverse directions and separate true source attribution from mathematics.
+**Independently audited complete proof, with the genuine W-low state retained.** This scope differs from earlier t-or-W only: the actual exterior may have a v-free child of t. We keep the same four fixed original inverse directions and separate true source attribution from mathematics.
 
 ## True scope and canonical interface
 
@@ -11,7 +11,7 @@ The held actual eight-name lower ideal \(a,b,u,v,c,r,W,t\) has full strict prede
 \]
 The four reverse directions are fixed by the actual projected reference \(a,b,u,v,r,c,W,t\); the proof does not use a b-minority hypothesis. It does not cover an original literal with t before W.
 
-For the original canonical K prefix with only two true roots r,W, raw7=39 and actual raw8>39, the stated gate follows by minimal-preemption. Any minimal true K exterior that misses t,W and does not wait for both r,v must follow r and not v. A true predecessor outside the held eight would itself miss t,W,v, contradicting minimality. Thus its full strict predecessor mask is exactly39; it would preempt the actual raw8>39. No assumption about v-parenthood of actual t-descendants is made. Additional live candidates raw8=47 are cid331/r1, r7, r3; the already addressed raw8≥77 subsets must not be counted twice. The mathematical argument requires the full true gate; the exact native references listed here were independently checked against it.
+For the original canonical K prefix with only two true roots r,W, raw7=39 and actual raw8>39, the stated gate follows by minimal-preemption. Any minimal true K exterior that misses t,W and does not wait for both r,v must follow r and not v. A true predecessor outside the held eight would itself miss t,W,v, contradicting minimality. Thus its full strict predecessor mask is exactly39; it would preempt the actual raw8>39. No assumption about v-parenthood of actual t-descendants is made. Additional live candidates raw8=47 are cid331/r1, r7, r3; the already addressed raw8≥77 subsets must not be counted twice. The three stated native references have passed independent exact-source checks.
 
 ## Common genuine measure and moments
 
@@ -61,23 +61,23 @@ If \(C\le S\), the base is \(55.5+(60-4.5c)s+8.25c^2-.75c\). The last three term
 
 ### First true K exterior succeeds r and v, no t/W support needed
 
-Use eight held again. a,b,u,v,r are low, so \(V=0\). The possible masks \(47,63,127,175,191,239,255\) have D coefficients \(-21,0,55.5,-9,51,7.5,114\), with genuine high W<c and t<W income retained. Their exact common expected aggregate is
+Use eight held again. a,b,u,v,r are low, so \(V=0\). The possible masks \(47,63,111,127,175,191,239,255\) have D coefficients \(-21,0,-4.5,55.5,-9,51,7.5,114\), with genuine high W<c and t<W income retained. Their exact common expected aggregate is
 \[
 114+55.5\tau+51s+7.5c-21E[CST]+16.5E[AT]+16.5E[C B_0]
- +60E[B_0]-9E[CS]+21E[A],
+ +60E[B_0]-9E[CS]+21E[A]-4.5E[CT],
 \tag{4}
 \]
-with c,s the true C,S shapes (bounds three and five). Below, the moment shape pair ordering is exactly the actual nested prefix ordering, not a freely chosen partition.
+with c,s the true C,S shapes (bounds three and five). J111 is the real W-low/c,t-high row, not restricted to W-first. Combine its negative mass with J127: \(E CT\le4ET\). For the cone inequalities below replace the combined \(55.5\tau-4.5E[CT]\) by \(37.5\tau\). The moment shape pair ordering is exactly the actual nested prefix ordering, not a freely chosen partition.
 
 - If \(T\le C,S\), then \(A\ge CT/2\), \(B_0=ST-T^2/2\ge ST/2\). The first three cubic terms of (4) together are at least \(-4.5E[CST]\), paid by \(60E B_0\) since \(E CST\le(c+2)E ST\le5 E ST\). Also \(51s-9E CS\ge15s\). 
-- If \(C\le T\le S\), the combined cubic term is \(-4.5E CST-8.25E[CT(T-C)]\). Its exact moments are \(c(\tau+1)(s+2)\) and \(c(\tau-c)(\tau+2)\). Include \(60EB_0\) and minimize the resulting affine s term at \(s=\tau\) (slope \(60\tau-4.5c(\tau+1)\ge0\)). By \(c\le3,\ c(\tau-c)\le \tau^2/4,\ \tau\le5\) this combined block is at least \(2.0625\tau^2-10.5\tau-27\). The 114 and \(55.5\tau\) in (4) pay it, and \(51s-9E CS\ge15s\). 
+- If \(C\le T\le S\), the combined cubic term is \(-4.5E CST-8.25E[CT(T-C)]\). Its exact moments are \(c(\tau+1)(s+2)\) and \(c(\tau-c)(\tau+2)\). Include \(60EB_0\) and minimize the resulting affine s term at \(s=\tau\) (slope \(60\tau-4.5c(\tau+1)\ge0\)). By \(c\le3,\ c(\tau-c)\le \tau^2/4,\ \tau\le5\) this combined block is at least \(2.0625\tau^2-10.5\tau-27\). The 114 and \(37.5\tau\) in this lower guard pay it, and \(51s-9E CS\ge15s\). 
 - If \(S\le T\le C\), the combined cubic term is \(-4.5E CST+8.25E[(C-T)S^2]\ge-90s\), since \(c,\tau\le3\) and \(E CST=s(\tau+1)(c+2)\). Then \(51s-9E CS+60E B_0\ge15s+30s(s+1)\), leaving at worst \(30s^2-45s>-17\), paid by 114.
-- If \(S\le C\le T\), the cubic term is again \(-4.5E CST+8.25E[(C-T)S^2]\); now \(E[(T-C)S^2]=(\tau-c)s(s+1)\). The full (4) is affine in \(\tau\in[c,6]\). At \(\tau=c\) the preceding ordered case already pays. At \(\tau=6\) substituting the exact same-prefix moments into (4) gives \(447+7.5c+(22.5-28.5c)s+(-27.75+8.25c)s(s+1)\). For \(s=0\) this is at least 447. For \(s=1\) it equals \(414-4.5c\ge400.5\). For \(s=2,3\), the coefficient \(7.5-28.5s+8.25s(s+1)\) of \(c\) is respectively 0 and 21, so substitute \(c=s\); the lower bound \(447-5.25s-48s^2+8.25s^3\) is respectively \(310.5,222\). These are the possible endpoint degrees \(0\le s\le c\le3\); no true cap profile is enumerated.
-- If \(C\le S\le T\), then \(A=C^2/2,B_0=S^2/2\). The full true (4) is again affine in \(\tau\in[s,6]\); the endpoint \(\tau=s\) has already been proved. At \(\tau=6\) it is the quadratic in s
+- If \(S\le C\le T\), the cubic term is again \(-4.5E CST+8.25E[(C-T)S^2]\); now \(E[(T-C)S^2]=(\tau-c)s(s+1)\). The full lower guard for (4) is affine in \(\tau\in[c,6]\). At \(\tau=c\) the preceding ordered case already pays. At \(\tau=6\) this lower guard is \(339+7.5c+(22.5-28.5c)s+(-27.75+8.25c)s(s+1)\). Its affine c coefficient for the actual nonnegative integer \(s=0,1,2,3\) is respectively \(7.5,-4.5,0,21\). Choose the justified boundary \(c\in[s,3]\) in the direction of that coefficient: the respective lower bounds are \(339,292.5,202.5,114\), all strict. These are degree endpoints of one affine formula, not cutoff-profile signs.
+- If \(C\le S\le T\), then \(A=C^2/2,B_0=S^2/2\). The full lower guard for (4) is again affine in \(\tau\in[s,6]\); the endpoint \(\tau=s\) has already been proved. At \(\tau=6\) it is the quadratic in s
 \[
-(30+8.25c)s^2+(81-152.25c)s+447+76.5c(c-1).
+(30+8.25c)s^2+(81-152.25c)s+339+76.5c(c-1).
 \]
-At c=0 it is positive. At c=1,2,3, completing the square in these same three fixed degree polynomials gives respective minima over all real s greater than \(413,331,261\). This is a scalar cap-degree inequality, not configuration signs.
+At c=0 it is positive. At c=1,2,3, completing the square in these same three fixed degree polynomials gives respective minima over all real s greater than \(305,223,153\). This is a scalar cap-degree inequality, not configuration signs.
 
 These cone arguments use exactly the legal s/c/t rectangles that share their true endpoints and do not replace the true gap law by independent Gamma cap shapes.
 
