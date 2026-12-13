@@ -34,11 +34,11 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,607 | 0 | 0 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 465 | 945 | 1,164 |
+| two_chain | 1,410 | 504 | 906 | 1,118 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **127,127** | **2,568** | **3,258** |
+| Total | 129,695 | **127,166** | **2,529** | **3,212** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The last 236 three-minimum original keys have now been proved by the separate triple-private c-first theorem and all original aliases have been matched. The full 36,607-key three-minimum bank is paper. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
@@ -196,4 +196,10 @@ The independently reviewed A group spans the genuine V171 one-blocker rotation a
 
 [The independent historical source audit](D9_V311_V313_STRUCTURED_PROOF_GRADE_RECONCILIATION.md) binds all original aliases to complete fixed comparison proofs and verifies their remaining Bernstein/Newton or exact subdivision dependencies. There is no paper credit: the old finite sign assembly still bears weight. The narrowly paperized Q8 aliases are removed before this grade migration, and paper proofs in other source versions are not counted twice. This recovers records, not source-free exhaustion of any continuation tree.
 
-**Current exact grades:** paper **127,127 / 129,695 (98.01997%)**, 229,508 aliases; structured **1,458 / 1,874** (keys / aliases); unclassified **1,110 / 1,384**; total non-paper **2,568 / 3,258**. Paper digests `cbbf449981e162ea1313f919036b009dcd2ccd512e57c1f08b62e9055f9d349e` / `e22253ef654edf5784e9548991bdd592174cd3259b666396cd2d5c00b753a157`; structured `95828eb17981cd7fb885d4371c8fc060ba75a56d618de0f342040c87cd8c25b6` / `b1db9935816b153dbee34e01ab2553a5972f5d2efd35df68582121b36f240233`; unclassified `3960bafe98a2fb23fddc7ab1abe529ba28eb4f259118b7c124715c46ff02facc` / `296a5074455b902cd3fdf61f063184893e1f106e688bb802f34a0c873b663a1f`; full non-paper `f2dacbd5ea7111dfbfeebacbbb0d37c7749fcafe2855ae9c397e41d92ea920c5` / `e9ccbc9e9d7ccf98967237a3f5c4033d0b514708d9c1e3a68ee73f0b6a29798a`.
+**Preceding checkpoint:** paper **127,127 / 129,695 (98.01997%)**, 229,508 aliases; structured **1,458 / 1,874** (keys / aliases); unclassified **1,110 / 1,384**; total non-paper **2,568 / 3,258**. Paper digests `cbbf449981e162ea1313f919036b009dcd2ccd512e57c1f08b62e9055f9d349e` / `e22253ef654edf5784e9548991bdd592174cd3259b666396cd2d5c00b753a157`; structured `95828eb17981cd7fb885d4371c8fc060ba75a56d618de0f342040c87cd8c25b6` / `b1db9935816b153dbee34e01ab2553a5972f5d2efd35df68582121b36f240233`; unclassified `3960bafe98a2fb23fddc7ab1abe529ba28eb4f259118b7c124715c46ff02facc` / `296a5074455b902cd3fdf61f063184893e1f106e688bb802f34a0c873b663a1f`; full non-paper `f2dacbd5ea7111dfbfeebacbbb0d37c7749fcafe2855ae9c397e41d92ea920c5` / `e9ccbc9e9d7ccf98967237a3f5c4033d0b514708d9c1e3a68ee73f0b6a29798a`.
+
+### Six- and seven-mark fixed comparisons, and one additional Q7 application pair
+
+[The independently audited Q9 support-three proof](D9_SIX_SEVEN_MARK_FIXED_TRIPLE_MINORITY_PAPER.md) removes 37 keys/44 aliases from the structured grade in each width: 8/11 with six retained labels and 29/33 with seven. Only the seven-mark proof needs the true cutoff after the first gap of r to have shape at most six. Sources with different literal former banks are excluded by the same fixed genuine inverses, never treated as preserving old weights. The original genuine minority of b is verified on all joined continuations. [The generalized first-c-or-r theorem](D9_FIRST_EXTERIOR_ONE_OF_TWO_LABELS_FIXED_THREE_COMPARISONS.md) independently adds two Q7 singleton keys; the original suffix is one genuine roof mark, and canonical first exterior was verified without assuming any sampled cutoff. One exact unit bank and one alternate fixed unit bank. The two batches are disjoint, and all 39 keys were structured in the preceding grade union.
+
+**Current exact grades:** paper **127,166 / 129,695 (98.05004%)**, 229,554 aliases; structured **1,419 / 1,828** (keys / aliases); unclassified **1,110 / 1,384**; total non-paper **2,529 / 3,212**. Paper digests `23f3b61c6daab9a90cd68f641f0f26215a9f673f731d64ebb171e0639b935540` / `664686120d750ef2c64d5d8eebb2a60a5f97dd3c46f1d3cf9873b31219ceb7b1`; structured `3e0f8bdef94c5fa4b7539245edb5f04802ad3b831349f9b45fdc68f26ba88af4` / `a52b9d62be3b9d7c3a709383b7aad1156c55b30287587dfc4dc7c14794a2fbf7`; unclassified `3960bafe98a2fb23fddc7ab1abe529ba28eb4f259118b7c124715c46ff02facc` / `296a5074455b902cd3fdf61f063184893e1f106e688bb802f34a0c873b663a1f`. The complete remaining set is the disjoint union of the last two grades.
