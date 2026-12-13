@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,113/52,234 verified paper (94.02496%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,114/52,234 verified paper (94.02688%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,526/129,695 verified paper (96.01450%)](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md); 5,169 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2147,3 +2147,7 @@ The [second three-minimum transfer](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRA
 ### Width 4: two-width upper branch, 25 canonical v-first keys (+25)
 
 [Canonical source exclusion, proofs, and source crosswalk](D9_W4_V_FIRST_WIDTH_TWO_CANONICAL_25_AUDIT_2026-12-13.md). No W-free-ancestry or sole-s upper continuation can be assigned to these canonical prefixes. The two possible cases (no W or r<W) are paper proofs using the original fixed reference. All 25 normalized obligations (28 aliases) are disjoint from the precertified 619 v-first keys and 800 aliases; normalized incremental hash `ef6b820f131a09e649a83a887730260c6d2380ef25df8f45e5659b5a9571f455`. Active v-first paper union is 644 keys (828 aliases). Width-four reaches **49,113/52,234 (94.02%)**. This does not credit the neighboring width-one branch or the proofs for excluded W geometries.
+
+### Width 4: neighboring canonical v-first chain profile (+1)
+
+[Original-key audit and exact prior dependencies](D9_W4_V_FIRST_ADJACENT_CHAIN_CANONICAL_SOURCE_AUDIT_2026-12-13.md): common upper minima and true exhaustion, or the marked-successor theorem. One normalized key, two literal aliases, disjoint from the preceding 644/828 v-first set. This is an earlier paper proof newly attached to the source, not a new result about early exterior exceptions. Current v-first union 645 keys / 830 aliases; width-four **49,114/52,234 (94.03%)** paper.
