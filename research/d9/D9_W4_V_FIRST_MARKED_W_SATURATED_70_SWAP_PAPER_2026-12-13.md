@@ -2,12 +2,12 @@
 
 ## Statement
 
-Let Q={a,b,u,v,W}∪R be a true ideal of a width-four, degree-nine poset P, where R has six elements. The only minimal elements are a,b, with D(u)=D(v)={a} and D(W)={a,b}. Every element of R is above b,u and incomparable with v. The genuine least element r of R is incomparable with W. The fixed majority reference has a,b,u,v,r,W in these first six positions. Other relations involving W, including its successors in R, are not discarded.
+Let Q={a,b,u,v,W}∪R be a true ideal of a width-four, degree-nine poset P, where R has six elements. The only minimal elements are a,b, with D(u)=D(v)={a} and D(W)={a,b}. Every element of R is above b,u and incomparable with v. The genuine least element r of R is incomparable with W. The fixed majority reference restricted to Q begins a,b,u,v,r,W. Other relations involving W, including its successors in R, are not discarded.
 
 The nine actual elements incomparable with v are b,u,W, and all six elements of R. Because Q is an ideal, every exterior element is therefore above v. On the original uniform linear-extension distribution,
-[
+$
 2N(v\prec u)+N(r\prec v)\ge |\mathcal L(P)|.
-]
+$
 Thus u before v and v before r cannot both be strict two-thirds majority comparisons.
 
 ## Proof
