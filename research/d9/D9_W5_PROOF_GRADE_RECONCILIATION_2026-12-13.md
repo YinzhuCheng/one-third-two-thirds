@@ -79,3 +79,9 @@ The raw original packet byte hash is unchanged (`31d4fd6c3c8b9f02ade216df0300379
 | Original 834-key family: first actual exterior masks cut by true canonical implication; two independent original-weight recursions, minimum 6 | 292 / 399 | `4291972948a02268e2059e6b2df83aee88c228607d25421f22bc7c16897cebd5` | `d3cd1575aa819dd61bc0c4cf2fb82d1235c2babcdbac89066eb6f5f4183d99fe` |
 
 Each admitted key has every original alias covered, with the exact term list, reference, and mode matched. The groups are mutually disjoint and avoid the paper union and previous 14 structured keys. Thus the additional 693 are a refinement of proof grades, **not** an increase in the paper numerator. The remaining 3,196 unknown keys include 341 with an EC2 paper proof of only part of their original scope. Historical statements describing more v-first proofs as analytic or confirmed whole paper remain subject to review of the actual sign step; a finite Bernstein coefficient check cannot be credited as paper just because it is checked exactly. No inference of “only original certificate” is made for an unmatched key.
+
+Exact sorted union digests (normalized keys / complete original aliases) from the independent replay:
+
+- New structured union 693 / 927: `2a67ee917e6517b76f25d7941dde07b347b1bfbb1346f299cad31c049c2b4856` / `dd58f0a5ac681907f02ab3d2c182cf5d9612d073f6435816e222d29d7c4942bc`.
+- Complete verified structured union 707 / 942: `4e564dd4fe4c5d32bd2e22f762bfeaf4ef3d1fa59b69f83a6c4abd954db8e176` / `d788da3a2cf55a146e3b87c0fae9e970e6492ff3434b2248b04cd5fc83d7d6a0`.
+- Still-unclassified complement 3,196 / 7,417: `61aa7649018765b4172f0667ce3d79126c46fa79f5079515aa57c3e51d8b3896` / `2b8330d9ceb99e1488389cc376d3e4f4d16a424e80e1e24568b1c9a332766759`. Unclassified by family (keys / aliases): two-chain 1,064 / 1,307, v-first 1,042 / 1,314, three minima 964 / 4,660, three-leaf 96 / 106, small 29 / 29, standalone 1 / 1.
