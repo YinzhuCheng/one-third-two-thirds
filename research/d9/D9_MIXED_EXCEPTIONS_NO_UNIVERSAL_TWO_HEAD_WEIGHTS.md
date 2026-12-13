@@ -54,3 +54,11 @@ D&=(-9211,61319,232963,-236699,-406291,-374272).
 \end{aligned}
 \]
 Their positive linear combination \(4C+25D=(-8059,-53833,-101669,-3963323,-21293875,-9818800)\) has every coordinate negative. Consequently no common nonnegative nonzero coefficient vector on this enlarged list succeeds on both examples, even though the examples permit distinguishing the two actual roots. If the reference requires omitting some listed indicators, the same result of course holds for the smaller list. This calculation leaves open an asymmetric use of the root comparisons or a different fixed inverse, as well as structurally determined splits.
+
+### One unsupported exception already gives incompatible same-core weights
+
+Case A has exactly one unsupported exception. The same eleven-label core also admits the full list
+\[
+(0,0,1,1,7,7,23,39,87,247,375,11,511,2059,10255,26655,60159,126975,258047,524287)
+\]
+with six genuine exceptions, just one unsupported. Its maximum degree is nine and it has width four (one antichain is \(9,10,11,12\)). All additional labels are strictly above \(v\), so the actual original marked ideal and literal projection remain unchanged. The genuine order-ideal counts are \((Z,N(u<b),N(v<u),N(b<a))=(1278852,414911,500439,364108)\); the last is below \(Z/3\). This case requires \(\alpha/\beta\le222465/34119=74155/11373\). The same-core case A, which also has \(P(b<a)<1/3\), requires \(\alpha/\beta\ge57/8\). Thus the bound \(\ell\ge2\) for the homogeneous-chain 2:1 argument cannot be replaced by a single other universally selected ratio for the remaining \(\ell=1\) sector.
