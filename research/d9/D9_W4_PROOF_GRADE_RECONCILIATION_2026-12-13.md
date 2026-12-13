@@ -1,6 +1,6 @@
 # Width four: exact formal complement of the audited paper union
 
-The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,957 paper keys and 57,468 original aliases** (95.64077% of formal keys). Remaining totals are exactly **2,277 formal keys and 2,770 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
+The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,963 paper keys and 57,474 original aliases** (95.65226% of formal keys). Remaining totals are exactly **2,271 formal keys and 2,764 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
 
 ## Full family balances (keys / original aliases)
 
@@ -12,13 +12,13 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 | v-first, phase 0 / mode 1 | 351 / 414 | 230 / 269 | 121 / 145 |
 | v-first, other phase / mode 0 | 114 / 116 | 7 / 7 | 107 / 109 |
 | v-first, other phase / mode 1 | 6 / 6 | 6 / 6 | 0 / 0 |
-| two-chain, mode 0 | 1,224 / 1,458 | 168 / 188 | 1,056 / 1,270 |
+| two-chain, mode 0 | 1,224 / 1,458 | 174 / 194 | 1,050 / 1,264 |
 | two-chain, mode 1 | 145 / 160 | 145 / 160 | 0 / 0 |
 | three-leaf, mode 0 | 140 / 149 | 68 / 70 | 72 / 79 |
 | three-leaf, mode 1 | 13 / 13 | 13 / 13 | 0 / 0 |
 | small | 42 / 42 | 11 / 11 | 31 / 31 |
 | base | 2 / 2 | 1 / 1 | 1 / 1 |
-| **Total** | **52,234 / 60,238** | **49,957 / 57,468** | **2,277 / 2,770** |
+| **Total** | **52,234 / 60,238** | **49,963 / 57,474** | **2,271 / 2,764** |
 
 ## Source families in the exact complement
 
@@ -26,24 +26,24 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 |---|---|---:|---:|
 | v-first | mode 0 (all phases) | 996 | 1,244 |
 | v-first | mode 1 | 121 | 145 |
-| two-chain | mode 0 | 1,056 | 1,270 |
+| two-chain | mode 0 | 1,050 | 1,264 |
 | two-chain | mode 1 | 0 | 0 |
 | three-leaf | mode 0 | 72 | 79 |
 | small | not a terminal/continuation split | 31 | 31 |
 | base | not a terminal/continuation split | 1 | 1 |
-| **Total** | | **2,277** | **2,770** |
+| **Total** | | **2,271** | **2,764** |
 
 The remaining v-first rows split into 889 keys / 1,135 aliases, phase-0/mode-1 121 / 145, and other phases/mode-0 107 / 109. The v-first accepted paper subtotal 1,384 keys / 1,786 aliases is reconstructed from the actual accepted transfers, not inferred from subtraction. The entire stem and three-minimum families are already on paper (43,495 keys / 43,495 aliases and 4,672 keys / 11,744 aliases, respectively).
 
 ## Reproducibility and interpretation
 
 - All normalized original obligations and their aliases (paired catalog) SHA-256: `277fbf6032807f788542e57c95555199a7b04ea7348173e58ea297f598c30d64`.
-- Accepted paper keys with family tags: `929e1f9d44e857efba364fbe204b3b8ada38bb35975c4d16fcff058b558a1786`; complete original alias payload: `e7c0dafca07665185163216635a3704227d3a5e7109bcad4f6c28099e9f1df53`.
+- Accepted paper keys with family tags: `c8331711c043932e222b64fea099438cf5139920c8515b12b237aac045f736cd`; complete original alias payload: `c4b7c6b18f0951baf9e91df6c5987af25d1851007406a8c23b06f52c87ea339d`.
 - The complement is the set difference from the above full catalog and exact paper union, whose native family and mode totals are shown here.
 
 The source audit replayed the individual v-first transfers, fifteen two-chain proof batches, and eleven three-leaf proof batches. A remaining key is not a mathematical counterexample, and it does not yet mean that nobody has a paper proof for it. The exact complement identifies the native proof obligation and reference. A further audit grades each complete replacement by whether it eliminates all proof-bearing finite sign checks, still uses a structural finite certificate, or has only the original certificate verified. It does not award a key based on one conditional continuation. In particular the 52-key mixed-root subfamily still requires all genuinely allowed exterior options.
 
-The two largest residual areas are **1,117 v-first** and **1,056 two-chain** obligations (2,173 of 2,277). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
+The two largest residual areas are **1,117 v-first** and **1,050 two-chain** obligations (2,167 of 2,271). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
 
 ## Actual width-free transfer: 45 original keys, 48 aliases
 
@@ -108,4 +108,11 @@ Independent evidence identified **52 existing paper-listed obligations / 128 ali
 
 ## Two archived true-tail references with complete width-four scope
 
-The [same reviewed monotone cutoff proof](D9_ARCHIVED_TRUE_TAIL_MONOTONE_CUTOFF_PAPER_TRANSFER.md) gives 2 new keys / 3 original aliases here (cid417/r1–r2 and cid419/r1), each in phase 0/mode 0 with an exact true early-release tail. These are transfers, not new mathematical proofs. Added keys/aliases: `0262c9fc00bd1ead64c5e83de8966974966f77a02bbf2ae2786a58477b9cdcdc` / `136071cf69cbc16d228481962522ad76994839b96392605e75e5bcba9900ce5b`. Current pure complement: 2,277 / 2,770, with digests `34bb7d7f5d1c3144207db2560077600b03de2c834dc4452812f4ae5104c0a2f7` / `a8a8156f4822a8f24c23ad42cc6f143d2948ac9467d4e5c011eabc40378bbf48`.
+The [same reviewed monotone cutoff proof](D9_ARCHIVED_TRUE_TAIL_MONOTONE_CUTOFF_PAPER_TRANSFER.md) gives 2 new keys / 3 original aliases here (cid417/r1–r2 and cid419/r1), each in phase 0/mode 0 with an exact true early-release tail. These are transfers, not new mathematical proofs. Added keys/aliases: `0262c9fc00bd1ead64c5e83de8966974966f77a02bbf2ae2786a58477b9cdcdc` / `136071cf69cbc16d228481962522ad76994839b96392605e75e5bcba9900ce5b`. At this earlier checkpoint, the pure complement was 2,277 / 2,770, with digests `34bb7d7f5d1c3144207db2560077600b03de2c834dc4452812f4ae5104c0a2f7` / `a8a8156f4822a8f24c23ad42cc6f143d2948ac9467d4e5c011eabc40378bbf48`.
+
+
+## Complete same-law mode-0 proofs: one affine tail and five rooted-ideal lifts
+
+The [native cid510/r1 affine-tail proof](D9_TWO_CHAIN_510_R1_AFFINE_TAIL_PAPER.md) eliminates the old finite initial-group recurrence by a common exact prefix count and then uses the true D9 late-slot bound. One alias, independently matched in this width. Five [precise cid24 rooted-ideal lifts](D9_TWO_CHAIN_ROOTED_IDEAL_FIVE_NATIVE_LIFTS_PAPER.md) from the same earlier paper fixed comparisons retain all their actual first exterior names and reprove the real canonical guards in the larger source; each has one full original alias. Both scopes are disjoint from the previous paper union and from each other. No terminal or arbitrary rooted embedding is inferred. These six proofs are shared with the width-five catalog, not an extra mathematical count.
+
+The active non-paper complement is **2,271 / 2,764**; key/alias digests `f83b9fce1aceea3cc6f7a7ccadf28c8cc9f5cc5e1b4f5de6fe271758dfe0e3c8` / `d5c95cec495c6bddd576a13d28b0ec44413773bcdd5803c17ac1d71cf84cedf2`.
