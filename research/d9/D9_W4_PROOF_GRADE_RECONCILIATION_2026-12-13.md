@@ -1,6 +1,6 @@
 # Width four: exact formal complement of the audited paper union
 
-The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,996 paper keys and 57,510 original aliases** (95.71544% of formal keys). Remaining totals are exactly **2,238 formal keys and 2,728 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
+The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,996 paper keys and 57,510 original aliases** (95.71543% of formal keys). Remaining totals are exactly **2,238 formal keys and 2,728 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
 
 ## Full family balances (keys / original aliases)
 
@@ -131,4 +131,4 @@ Two [explicit V280 real insertion proofs](D9_PRIVATE_BANK_SYMBOLIC_SHUFFLES_AND_
 
 The [unrestricted genuine S case](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) of the same proof adds **eight further complete native keys / nine aliases**, preserving the exact original two unit comparisons in all cases. The true y-after-S same-gap cases sign directly and are not used in the tied exchange. All aliases match mode 0 and the genuine all-exterior-above-a condition, without exact ambient width. Key/alias digests `99de4a73a99ce457748306c5d662c7e001493d491f0c3416f58fb214e14c3a29` / `8ddbb5c4499ddb8c34829652a50b680309792250bd6a044b5feb8ef6f67435c7`.
 
-**Current paper 49,996 / 52,234 (95.71544%); 57,510 aliases.** Current non-paper complement **2,238 / 2,728**, digests `488a3aaebe1055b74b04daf84609be362d8e1cddbc13f94c0494863eac6ac2d9` / `ee8034e265ab20cadc38062888ae78fc44b9ef4ebcd004bf023b2c8193075ff7`.
+**Current paper 49,996 / 52,234 (95.71543%); 57,510 aliases.** Current non-paper complement **2,238 / 2,728**, digests `488a3aaebe1055b74b04daf84609be362d8e1cddbc13f94c0494863eac6ac2d9` / `ee8034e265ab20cadc38062888ae78fc44b9ef4ebcd004bf023b2c8193075ff7`.
