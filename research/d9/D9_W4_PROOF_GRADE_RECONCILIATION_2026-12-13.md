@@ -368,3 +368,11 @@ The [independently checked insertion proof](D9_LATER_PHASE_TWO_REAL_RELEASES_UNI
 Exact additional source increment **4 keys / 4 aliases**, all previously unclassified: phase-1 cid2/r1,r4 and cid3/r1,r4. This has no overlap with the preceding cycle proofs (different original references), even where the complete masks agree. Net delta key/alias hashes: `2b99ff8109ebed171ee7470a1a3d3c20bd2d31fb28e26edd15fef594e756adca` / `b4ca15ca406590b178d54763f10f0757215ed9035e725f329c701ed9afa2e730`.
 
 **Current exact grades:** paper **50,966 / 52,234 (97.57246%)**, 58,705 aliases; structured finite **399 / 476**; unclassified **869 / 1,057**; total non-paper **1,268 / 1,533**. Denominator unchanged.
+
+## A single scored-gate insertion kernel in two true phase-2 entrances
+
+The [independently audited paper replacement](D9_LATER_PHASE_TRUE_SCORED_GATE_INSERTION_PAPER.md) retains the original unit comparisons. Phase 2 exhausts actual pivots \(v,b\), not live \(W\). The nine-label form holds one genuine neutral gate at its true position, with each side of its occupied slot distinguished. Its extra true incomparability reduces the cap for the moving twin by one and compensates the physical slot split. The same signed insertion formula therefore applies to both entrances without dropping the two real same-gap orders. The proof uses the stated polynomial bounds and exact release counts, not a sign scan.
+
+Exact net **4 singleton keys / 4 aliases**, all previously unclassified: phase-2 cid4/r1, cid5/r2, cid7/r3 and cid12/r3. Every original orientation is included literally, with no overlap with any phase-1 transfer or earlier phase-2 mask-11 proof. Delta keys/aliases: `dad9dd7b26c40bf7c0749f39c5e054a33b7f8ebf5407fa70d0d4ce9600d12122` / `bfc95fbea738dddd70e40d34c3b8080ebc0a78141baf6c32948d6e0f7d65d25c`.
+
+**Current exact grades:** paper **50,970 / 52,234 (97.58012%)**, 58,709 aliases; structured finite **399 / 476**; unclassified **865 / 1,053**; total non-paper **1,264 / 1,529**. Denominator unchanged.
