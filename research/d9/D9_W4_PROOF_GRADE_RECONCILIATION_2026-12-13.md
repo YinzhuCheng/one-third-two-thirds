@@ -324,3 +324,9 @@ Full independent replay, key / alias SHA-256:
 - Structured finite: `c317c25683edc0c1253d129f6e7a870fbc97eab3fe85c913c66309a8d0b1fbbc` / `eebef85d0babc1278a4f2df28fca9ac662f24666d6c3533157f7ab9b06a4e1cc`.
 - Unclassified: `9a1237f75c482ebfb5d95aa128442838f22cf77968768d39f607516f5a469310` / `8487ad7ec13999e5cb7c66b7ca67db01ced7d01dcc33b3517774c8bb53196583`.
 - Non-paper: `75c32a459fc7ba277a8be08011d8f3d9d7434e099f3ae1fd18537122bfc4fb20` / `e72fc28937feb64b4c0d85d775e71e9610da5580fe45d3544040127c6b9731f8`.
+
+## Five actual upper points in the terminal two-private family
+
+The [independently audited all-continuation paper theorem](D9_TERMINAL_TWO_EQUAL_ROOTS_EXTERIOR_SLOT_PAPER.md#complete-h5-d2-terminal-two-private-paper-proof-under-d9) finishes the remaining d=2 case for exactly five actual roof points. Its low and high actual donor layers are disjoint. Mode 1 fixes the whole true terminal ideal, not just a prefix. The seven original references are cid512 r5/r6; cid519 r3; cid520 r2/r3 (two separate keys); cid521 r1/r2. Joined with the earlier paper d ranges, this anti-joins exactly **5 keys / 7 aliases**, all previously unclassified, with no earlier paper overlap. Net key and alias hashes: `b4804a65267891e2a5f364e4f5b0f06f883b7931c05f82c3421fe5398c2eda4c` / `afe3565a04f9c55bde06a2b47e4a1f7d097a819b8e266607ca3491a8771caddc`.
+
+**Current exact grades:** paper **50,930 / 52,234 (97.50354%)**, 58,666 aliases; structured finite **418 / 497**; unclassified **886 / 1,075**; total non-paper **1,304 / 1,572**. Denominator unchanged. Full previous union hashes and the exact disjoint current delta are recorded separately.
