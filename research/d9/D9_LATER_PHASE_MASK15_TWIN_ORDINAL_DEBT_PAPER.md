@@ -1,0 +1,26 @@
+# A second analytic ordinal bound with the true additional release
+
+## Exact source and geometry
+Phase 2, mode 0, source cid3/r1 and cid3/r4, native strict masks (0,0,1,1,3,7,7,15), original words 01235467 and 01236457. The first bank is [4<5]-[4<6]+[7<6]; the latter is its genuine 5↔6 conjugate, including its transported exterior incidence. Prior authentic exhausted pivots 3,1 give h0=h1=h3=0 (a true predecessor of 1 inherits its exhaustion); current pivot 4 is not exhausted. Original irreducible degree caps h4≤4, h5,h6≤5, h7≤6. The source defines these all-alias keys by fixed original bank, not by choosing new comparisons after an exterior word.
+
+Fix the complete original exterior order and a literal core containing 0,1,2,3. Count actual insertion slots relative to this retained word, including the relative order of labels that choose one gap. Number the tail after the last of 0,1,2; let d indicate if 3 follows that release. The true bounds for 4,5,6,7 are respectively A≤5+d, B,C≤6+d, D≤7+d; lower limits are 1,1,1,1+d. The extra edge 2<7 removes only early 7 placements already not used in the mask-11 proof. Any actual pre-tail 4 has score [7<6] and is initially reserved. If C≤B, pair 5↔6 on the common prefix [1,C]; elsewhere 6<5 and the signed score is pointwise nonnegative. Suppose C>B. The prefix [1,B] is twin-invariant; reserving just both twin positions in the first 1+d slots gives physical [7<6] counts 3A+9 for d=0 and 4A+12 for d=1, as in the audited 474d proof. (For d=0, 5/6/7 all in the first slot; 7<6 leaves three orders, and extra local insertion of 4 adds 9. For d=1, 7 at slot 2 and before 6, which is also at slot 2; 5 in slot 1 gives one order, 5 in slot 2 gives three; inserting 4 in an eligible slot adds a total of 12 physical splits. Tied orders are distinct words.) Other symmetric words are not needed.
+
+Fix asymmetric positions a≤B<b for labels 5,6. If D<b all words in the layer are score-nonnegative. Otherwise the exact count for 4 outside/between the twins and 7 before/after 6 gives
+ O·E7−K·L7+max(0,min(A,a)−d),
+ K=max(0,min(A,b)−a+1), O=min(A,a)+max(A−b+1,0), E7=b−d+[a>d], L7=D−b+1≤8+d−b.
+The final term counts the extra physical order when 4/7 tie preceding true 5, not a second factorization of the same mass. For a≥2+d either K=0 (if A<a), or the lower bound increases with a and at a=2+d is (b−3)(b−4)≥0 for d=0 or (b−4)²+4>0 for d=1. This leaves only a=1 or a=1,2 respectively; these are true legal whenever a possibly negative layer is examined, because B≥1+d in a live core, and A≥1+d if tail 4 exists.
+
+## d=0: one affine debt on either side of A
+For a=1 there is the exact lower bound
+ F0(A,b)=(A−7)b+A+3 for b≤A,
+         (A+1)b+2−8A for b>A.
+At b=A and b=A+1 both values are −G with G=6−(A−3)^2. The deficits decrease away from these two ordinal points by 7−A and A+1 respectively. Since 1≤A≤5, G≤2(7−A), 2(A+1) (these follow on completing squares; G−2(7−A)=−(A−4)^2−1 and G−2(A+1)=−(A−2)^2−1). Consequently allowing additional unavailable b for an upper bound, all negative weight is ≤2G_++[G−(7−A)]_++[G−(A+1)]_+≤16: both bracket maxima are 2 at integer A. If A≥3 this is strictly below 3A+9≥18. If A≤2 then G≤5, the first bracket is zero and the second is ≤2, giving ≤12≤3A+9. In fact A=1 gives 4 and A=2 gives at most 12, so strict in every live d=0 case.
+
+## d=1: one joint two-piece affine debt across the three actual cores
+Here all core points are in genuine exterior gap zero. The actual words 0123,0213,1023 for fixed exterior give the same A,B,C,D on the retained tail. Only in 0123 and 1023 is there a genuine additional pre-2 position for 4. In each such word it earns 4 units when both twins occupy the first two tail positions and 7 and 6 share position 2 with 7<6. In asymmetric b≥3 with a=1,2, it earns b−1 and b respectively whenever D≥b. Thus the total baseline for the three-core pool is 3(4A+12)+8=12A+44. The joint signed b contribution (counting extra actual early-4 copies once) is at least
+ H(A,b)=3F1(A,b)+2(2b−1),
+ F1=(1+z)(b−1)+(2+z)b−(9−b)(2min(A,b)−1)+1, z=max(A−b+1,0).
+Equivalently, H=(6A−35)b−3A+22 for b≤A, and H=(6A+10)b+25−54A for b>A. The lower-piece endpoint debt is G=38A−6A^2−22, at most 38 on integer A; upper piece starts with possible G−13 and grows by 6A+10. Since G−13−(6A+10)=−6A²+32A−45<0, only its first layer can owe, at most 25.
+On the lower piece b≥3, so for A=2 no possible debtor, for A=3 only the endpoint (38), and for 4≤A≤5 the affine descent bound is at most 57: A=4 has two terms 34 and 23, A=5 has at most three terms 18,13,8. For A=6 the affine value is b+4>0. Thus total debt is <12A+44: for A≤3 use ≤38+25, and for A≥4 use ≤57+25<92. Absent layers create no debt. The possible positive sums discarded everywhere above are from disjoint actual retained words on the unchanged exterior law.
+
+The proof derives and sums the two affine debt profiles analytically; no sign sweep across cap choices or physical admissibility. Source hashes (normalized / complete aliases): 5da25c39238dd409e6c9390f4709b004f131732ee57b9580a265d36c42ccc30b / 8d8aa611f413f9b06632746eae05bba70dc8b20b85821b21045a2b977a7a6988 (two exact original keys in both widths). Do not apply this to genuinely different banks 5584 (central two comparisons), d8fd (one actual gate with 5<7), or 656d (double gate).
