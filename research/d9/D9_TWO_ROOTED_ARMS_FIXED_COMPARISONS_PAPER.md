@@ -97,3 +97,11 @@ The full lower expectation of (4) is therefore at least
 This argument retains true overlap by using the same gaps in every term. In the original R-first subcase, \(\rho=0\); no positive area was dropped, and (4) gives the same analytic lower margin **63** as the archived nested coefficients.
 
 The two branches prove (2) in the full extension law. All Gamma comparisons evaluate a common homogeneous degree and hence have the same sign on the original ordered simplex. The bound **63** agrees with the previously computed load-bearing nested-cap margin without using any subdivision or Bernstein minimum. The low/high formulas and the common moment also apply to any other native source scope that independently forces (1) and the same marked ideal.
+
+## The first outside element cannot simply omit \(v\)
+
+The signed conclusion can fail if the first outside element is instead allowed to have full predecessor set \(\{a,b,u,r\}\), omitting \(v\). In the order \(a,b,u,v,c,r,s,7,\ldots,13\), take the full strict predecessor masks
+\[
+(0,0,1,1,2,7,11,39,167,423,935,1975,4031,8191).
+\]
+The outside elements form a chain. Counting extensions by the order-ideal recursion (or jointly inserting \(c,v,s\) in that chain) gives \((Z,N(v<u),N(c<r))=(1242,291,342)\). The centered score equals \(-585\). The maximum incomparability degree is 9; a chain cover is \((a,u,r,7,\ldots,13),(b,v,s),(c)\). Adding an ordinal-sum five-element antichain at the top makes the width exactly five without changing either probability: every old extension has exactly \(5!\) continuations, and each new element has just four incomparable elements. This is a counterexample to this particular comparison score after relaxing the hypothesis, not to the balance conjecture.
