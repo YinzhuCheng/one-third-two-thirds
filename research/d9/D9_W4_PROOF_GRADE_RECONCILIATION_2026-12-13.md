@@ -414,3 +414,11 @@ The [independently audited fixed weighted proof](D9_TWO_CHAIN_W13_T_OR_W_FIXED_C
 Net **6 singleton keys / 6 aliases**, phase-0 mode 0 cid332/r3,r4, cid333/r3,r4, cid334/r3,r4; formerly structured finite in both widths. Both original literals have the required three true reverse directions. The previously credited stronger \(q>t\) entries are excluded. Delta key/alias hashes: `0eb611b4408b8deb1e914a1b183420d5eb9d2dcd2d2adfc7de5cee909d8cc5df` / `c440cbb54f1d898c57d6fbf42d1cb177342caace590e879f35a475eae821d9d6`.
 
 **Current exact grades:** paper **50,983 / 52,234 (97.60501%)**, 58,722 aliases; structured finite **390 / 467**; unclassified **861 / 1,049**; total non-paper **1,251 / 1,516**. Denominator unchanged.
+
+## Two original unit banks with analytic ordinal repayment
+
+The [analytic ordinal estimate](D9_LATER_PHASE_ORDINAL_INSERTION_DEBT_PAPER.md) applies to native phase-2 mode 0 complete masks \((0,0,1,1,3,7,7,11)\) and keeps the original fixed unit bank \(4\prec5,\ 6\prec4,\ 7\prec6\) and its literal twin conjugate. It preserves the genuine prior exhausted \(v,b\) but not the live \(W\). The common twin prefix is first summed with all legal ties; the last finite ordinal-debt table is then replaced by two explicit concave quadratics and affine branch bounds. This is not an automatic transfer to another bank with those same masks.
+
+Net **2 originally unclassified singleton keys / 2 aliases**, phase-2 cid2/r1,r4. Delta keys/aliases: `50f5d98a9ddd77ab4b18022c9bc5cd4f26708cd7d88e26b4d20d97a8b2f3cab2` / `865d4fc818f6d1cd3d54f6ec68ca6e8ad3aab32a58fa847c7bd3060e1c2fa1e5`.
+
+**Current exact grades:** paper **50,985 / 52,234 (97.60884%)**, 58,724 aliases; structured finite **390 / 467**; unclassified **859 / 1,047**; total non-paper **1,249 / 1,514**. Denominator unchanged.
