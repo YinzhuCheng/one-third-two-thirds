@@ -570,3 +570,11 @@ Exact **+1 key / 1 alias**, prior structured finite: ord987 / cid282 r2, phase0 
 The [H39/S7/T79 proof](D9_Q9_H39_S7_T79_FIXED_SR_HT_PAPER.md) retains true v<T, unlike the independent-v case. Its positive and negative terms cancel the same cubic overlap, with independently audited residual margins. Exact **+1 key / 1 alias**, prior structured finite: ord989 / cid283 r2, phase0 mode0, masks `(0,0,1,1,2,7,7,39,79)`, T `012345687`; fixed original unit pair S<R and H<T. Key/alias `b94d8c364aefa83ffbbb1d33002d4cfb17a7c9b5a228b9da08f7e92d56986be8` / `a8295390037dce8d45ad84d178900fd33603d9a569de398ed8337d72567f3709`. The exact original nine-key Q9 target is fully paper, not the whole Q9 family.
 
 **Current exact grades:** paper **128,469 / 129,695 (99.05471%)**, 231,204 aliases; structured finite **599 / 776**; unclassified **627 / 786**; total non-paper **1,226 / 1,562**. Denominator unchanged.
+
+### Four fixed inverse events, true common root interval: ord990
+
+The [audited common-root proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H39_T103_ORD990_PAPER.md) keeps the four original unit comparisons (v<u,c<v,r<c,s<r). Swapping the two roots only within the common admissible interval preserves T's two-root release and accounts for the changed H length. The actual one-sided remainder is evaluated separately using its genuine cutoffs. No exterior profile signs are used.
+
+Exact **+1 key / 1 alias**, prior structured finite: ord990 / cid284 r1, phase0 mode0, full strict masks `(0,0,1,1,2,7,7,39,103)`, original literal `012345678`. Delta key/alias `a9cb71fe02dd4913d4a52d43bde61401b662095f0bca611c7da13c30ca80bf09` / `1b6aab45a44d3646e69073330b7a5f847c5032e5c7b558b7ac7593b4c3d68b8c`. This is one of the new eight equal-root fixed-bank obligations, not the distinct cid284/r2 score.
+
+**Current exact grades:** paper **128,470 / 129,695 (99.05548%)**, 231,205 aliases; structured finite **598 / 775**; unclassified **627 / 786**; total non-paper **1,225 / 1,561**. Denominator unchanged.
