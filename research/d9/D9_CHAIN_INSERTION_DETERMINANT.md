@@ -1,6 +1,6 @@
-# Counting all legal insertions of a named chain
+# Counting named-chain insertions with the Kreweras determinant
 
-This is a single counting statement for the fixed retained words used by several of the score proofs. It generalizes the two-label triangular count to any chain length, with both true endpoints and all original comparison labels kept. It does not assert signed positivity.
+The determinant itself is classical. This is a single counting statement for the fixed retained words used by several of the score proofs. It generalizes the two-label triangular count to any chain length, with both true endpoints and all original comparison labels kept. It does not assert signed positivity.
 
 ## The exact determinant
 
@@ -25,7 +25,7 @@ A nonintersecting assignment cannot have an inversion: if \(j<j'\) are sent to s
 
 Such a path uses exactly one diagonal step. If it starts that step at column \(g_i\), it encodes permission \(L_i\le g_i\le R_i\). The horizontal-before part of path \(i\) and horizontal-after part of path \(i+1\) share a height; they intersect precisely if \(g_{i+1}+1\le g_i\). Nonadjacent path heights are disjoint. Thus the nonintersecting families correspond exactly to the weakly increasing gap vectors with their true in-gap chain orders.
 
-This is an application of the classical signed path determinant method; see [Gessel and Viennot (1985)](https://www.sciencedirect.com/science/article/pii/0001870885901215). The argument above includes the needed endpoint and cancellation checks.
+The two-sided counting formula is [Kreweras (1965), §2.3.7.1, printed page 56](https://www.numdam.org/article/BURO_1965__6__9_0.pdf#page=49). Reverse the bounds to decreasing partitions, and reverse the matrix rows and columns to obtain exactly the formula above. We prove it here using the classical signed nonintersecting-path argument; see [Gessel and Viennot, *Determinants, Paths, and Plane Partitions*, §2](https://people.brandeis.edu/~gessel/homepage/papers/pp.pdf#page=2). The use in this project is the actual precedence windows, the fixed comparison cut and the induced completion weights, not a claim to a new determinant.
 
 ## Previous local counts as consequences
 
