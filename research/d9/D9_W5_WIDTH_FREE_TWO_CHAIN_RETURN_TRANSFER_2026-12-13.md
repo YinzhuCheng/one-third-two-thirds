@@ -28,3 +28,11 @@ This is a disjoint set, with 91 mode-1 keys / 104 aliases at true exhaustion and
 Normalized increment `a9a90e5e667ba76658b897dfecb919262594f4cb5ac6c97315f97b231a0461e5` and original payload-with-aliases `06dc6ecad0ff8113c9070ba094341ba445e5a02ed90721a8dc501b2bf09a9699` SHA-256. Both key and literal-alias intersections with the 125,427 accepted union are empty.
 
 Total after this batch: **125,586 / 129,695 (96.83180%)**, 224,140 literal aliases; sorted key SHA-256 `163949d0e570b4d5b64a2635439c46e9bdc0f5a0990c96dd9fc7cf4bf87db800`. There is no new credit for an originally retained finite proof merely because the application has similar cutoff names.
+
+## Additional eighteen small and three-leaf keys
+
+The common true four-label release (full true predecessor containment and the fixed inverse word) also covers ten actual mode-0 three_leaf keys: seven old exposed-width-four and three genuinely wider exposed cores. This does not transfer another mode or score just because its predecessor mask is similar.
+
+Eight small keys have independently hand-checkable full mathematical proofs on the original domains: two directions each for the true minority fork and diamond; abcuvdw, abcudvw, abcduvw for the three-successor true chain-prefix; and private_three_fixed_parent case1 for the true shared-stopper entrance. The fixed-score proof for that stopper keeps the original min-zero and actual equality of the two cutoffs, not an assumed prefix symmetry. All 18 keys/18 aliases are disjoint from the 159 above and the earlier paper union. The two-chain base and abuvcwxd are withheld while their detailed paper replacements are recovered; a later assertion that the checks are gone is not itself a proof.
+
+Sorted increment SHA-256 `047392a2302073c359f3a3c769943788a6cbfe8e1500a72cb3be39baf1612a42`, full source records SHA-256 `634c74830dbb36adb68f721264632983a9e2468194d979a55d3962124443847f`. The active combined union is **125,604 / 129,695 (96.84568%)**, 224,158 aliases, normalized keys SHA-256 `d07795c336b30bd46950050e151d7a04be8576d5308e1cf66cb2de5c967d96c8`, full source SHA-256 `4a71f95c670158124c4fccc452da09cde5c8277868f3ce431de255e9cbb9b8e7`. Complement 4,091 / 8,608 aliases.
