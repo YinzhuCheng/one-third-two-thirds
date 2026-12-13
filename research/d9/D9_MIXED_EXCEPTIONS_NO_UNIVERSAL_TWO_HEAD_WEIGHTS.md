@@ -1,0 +1,30 @@
+# Two incompatible fixed head weight requirements in the mixed exception family
+
+This is a boundary for a proof strategy, not a counterexample to any balanced-pair statement. Both examples use the same eleven initial labels \((a,b,u,v,H)\), with complete predecessor masks
+\[
+(0,0,1,1,7,7,23,39,87,247,375).
+\]
+For each complete mask list, a mask is the bit set of all strict predecessors of that label, using the given zero-based label order. Every added element is genuinely above \(v\). Both have the original \(X=11,Z=12\) with \(X\parallel Z\). The further exceptions that are incomparable with \(Z\) consist of a true named chain containing both unsupported elements (incomparable with \(u\)) and supported elements (above \(u\)).
+
+| Case | Full strict predecessor masks | Exceptions | \(Z_{\rm tot}\) | \(N(u\prec b)\) | \(N(v\prec u)\) |
+|---|---|---:|---:|---:|---:|
+| A | \((0,0,1,1,7,7,23,39,87,247,375,11,2047,2059,12287,28671,16383)\) | 1 unsupported, 2 supported | 118260 | 40140 | 34290 |
+| B | \((0,0,1,1,7,7,23,39,87,247,375,11,1535,2059,10251,26799,61439,126975,258047,524287)\) | 2 unsupported, 4 supported | 625787 | 204650 | 234937 |
+
+Both complete lists are transitively closed and have maximum incomparable degree nine. Three-chain covers are:
+\[
+\begin{array}{ll}
+\mathrm A:&(0,2,4,6,8,10,16),\quad(1,5,7,9,12),\quad(3,11,13,14,15);\\
+\mathrm B:&(0,2,4,6,8,10,12,19),\quad(1,5,7,9,18),\quad(3,11,13,14,15,16,17).
+\end{array}
+\]
+The heads \(b,u,v\) form a three-antichain. Appending the ordinal sum with a new four-element antichain makes the width exactly four, changes no former incomparable degree, and multiplies every displayed count by \(4!\). It changes no relative-order probabilities.
+
+To reproduce the exact diagnostic counts, start with \(E(\varnothing)=1\) and extend each reached order ideal \(S\) by every available label \(x\) whose full predecessor mask is contained in \(S\); add \(E(S)\) to \(E(S\cup\{x\})\). To obtain either event count impose the one additional corresponding predecessor relation. Thus no artificial early-cutoff restriction is part of the computation.
+
+For a proposed universal nonnegative nonzero weight vector \((\alpha,\beta)\) on the two inverse head events, the unnormalized centered score is
+\[
+\alpha\bigl(3N(u\prec b)-Z_{\rm tot}\bigr)+
+\beta\bigl(3N(v\prec u)-Z_{\rm tot}\bigr).
+\]
+Case A gives \(2160\alpha-15390\beta\), so nonnegativity requires \(\alpha/\beta\ge57/8\) when \(\beta>0\). Case B gives \(-11837\alpha+79024\beta\), so nonnegativity requires \(\alpha/\beta\le79024/11837<57/8\). If \(\beta=0\), case B rejects every \(\alpha>0\). Thus the same two fixed head weights cannot cover this entire genuinely mixed family, even under one initial marked core. A structural split, or another genuine fixed inverse, remains possible.
