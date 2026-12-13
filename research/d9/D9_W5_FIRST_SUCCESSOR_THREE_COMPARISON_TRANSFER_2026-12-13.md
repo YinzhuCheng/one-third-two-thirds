@@ -40,6 +40,24 @@ Since \(\min(A,D)\ge T\), the integrated three-event score \(3(N_1+N_2+N_3-Z)\),
 \]
 For \(n\le m\) this is \(9/20-m/20+n(6-m)/20+3n^2/40\ge3/20\). For \(n\ge m\) it is \(9/20+7m/40+(nm+3n)/40>0\). These two algebraic cases exhaust the true orders; no individual event was optimized over different retained words. Summing the unnormalized true scores over all retained orders proves the claim.
 
+## The same exact moments when the fixed R is incomparable with v
+
+Drop the assumption \(v<_P R\), with all other hypotheses unchanged. Keep the *same* actual cutoffs and the same named \(R\); the identities for \(Z_*\) and the event volumes above are still exact. They no longer imply \(A\ge B\). Let \(j\) count gaps from \(\xi\) to \(r\), and \(\tau=\min(j,m)\). The two-event score \(3N(b,a)+3N(c,R)-2Z\), for a fixed retained order with \(C>\xi\), is exactly the following times the common positive integral of \(\xi^5\):
+\[
+\frac{11}{30}-\frac m{12}+
+\frac{(5-m)n-\min(n,m)}{40}
++\frac\tau5+\frac{3(n\tau+\min(n,\tau))}{40}.
+\]
+Indeed, before integration this score divided by \(\xi^5\) is
+\(11/30+(5/8)B-(5/12)D-BD/2+(1+3B/2)\min(A,D)\).
+The only new mixed moment uses the intersection of two genuine initial gap segments, of sizes \(n,\tau\); its size is \(\min(n,\tau)\).
+
+If \(m\le4\), the first two terms are at least \(1/30\), and \((5-m)n\ge\min(n,m)\). If \(R\) is not the first retained point, \(j\ge1\), so \(\tau\ge1\) in this branch. Using \(m\le6\), \(11/30-m/12+\tau/5\ge1/15\), while the remaining terms are nonnegative since \((5-m)n-\min(n,m)+3n\tau\ge(7-m)n\). With \(C=\xi\) the event \(c\prec R\) itself makes the two-event score strictly positive. Hence:
+- if the actual set \(K\setminus\{a,b,u,v,c\}\) has at most four elements, the two fixed inverse probabilities always sum to more than \(2/3\), regardless of where the fixed \(R\) sits relative to \(v\) in the poset;
+- with up to six such elements, only words whose **first retained label is the fixed \(R\)** and whose \(c\)-cutoff spans five or six gaps can owe negative mass. No paperwork about source prefixes makes this true-word condition automatic.
+
+A true diagnostic for the second point is supplied by masks \((0,0,1,1,2,7,15,15,15,79,719,19)\), extending raw cid350 with original marked reference \(\texttt{012354786}\). The actual degrees of incomparability in label order are \((2,3,4,5,9,8,5,6,7,5,4,8)\); the antichain \(\{4,5,6,7,8\}\) and chain cover \((0,2,5,9,10),(1,4,11),(3,6),(7),(8)\) certify exact width five. In the real retained word \((5,6,7,9,10,8,11)\), one has \(m=6,n=1,j=0\) and the normalized two-event score is \(-11/60\). But the entire poset has \(Z=31,365\), \(N(b,a)=10,530\), so the whole-poset fixed event \(b\prec a\) already exceeds \(1/3\). This is a failure of pointwise sign, not an obstruction to the global score. No new source keys follow from this extension of the theorem without proving their full admissible continuations.
+
 ## Source applications and scope
 
 The original width-five double-chain convention has \(|K|\le11\) and \(Q_0=\{a,b,u,v,c\}\) as the fixed initial topological naming prefix; the actual full remainder of \(K\) is canonically named by lexicographically minimizing the strict predecessor masks. For the three literal source occurrences below, all displayed additional labels are actually above \(b,u\) and there is a displayed mask at least \(15\) because the fixed \(R\) is actually above \(v\) as well. If a true unmarked \(K\)-label is not above \(b\), choose a minimal such unmarked label. It cannot have a displayed additional predecessor or an unmarked predecessor also above \(b\). Its strict predecessors are among \(\{a,u,v\}\), so its mask is at most \(13\). Move it before the first displayed mask at least \(15\), keeping its true predecessors ahead of it. This contradicts canonicality of the real full naming. The same reasoning for a label not above \(u\) gives mask at most \(11\). Thus *every* legal continuation has the required \(K\)-support, not just the labels shown in the source row. The original source gives \(D(c)=\{b\}\) and the two-minimum assumption before this canonical comparison.
