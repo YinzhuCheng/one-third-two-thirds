@@ -43,3 +43,14 @@ Case C is width four, with antichain \((8,10,12,13)\) and four-chain cover
 (0,2,4,6,12,18),\ (1,5,7,8,14,19),\ (3,11,13,16,17),\ (9,10,15).
 \]
 Case D has width three, for example its cover is \((0,2,4,6,9,10),(1,5,7,8,12,17),(3,11,13,14,15,16)\), and the same ordinal-sum four-antichain construction preserves all probabilities. The centered head vectors are \((55554,-396702)\) and \((-9211,61319)\). They require respectively \(\alpha/\beta\ge396702/55554>7.14\) and \(\alpha/\beta\le61319/9211<6.66\). Thus a proof that changes \(k\) only according to the numbers of each support type still cannot cover all such true continuations.
+
+### Symmetric use of the two roof roots also fails on these same two examples
+
+Let \(\rho,\sigma\) be original raw roof roots 4 and 5. On the same two masks C,D, consider extending the head bank by the symmetric pair of indicators \([X\prec\rho]+[X\prec\sigma]\), the symmetric pair \([\rho\prec v]+[\sigma\prec v]\), or the single indicator \([Y_u\prec u]\) with \(Y_u\) the actual unsupported exception. Center every individual indicator at \(1/3\); a symmetric pair has two such centers. Also allow \([Z\prec Y_u]\), provided it is an inverse in the reference under study. The exact unnormalized vectors, in the order of the two heads, the two symmetric pairs, and the two single indicators, are
+\[
+\begin{aligned}
+C&=(55554,-396702,-1481436,488538,-2784150,-115500),\\
+D&=(-9211,61319,232963,-236699,-406291,-374272).
+\end{aligned}
+\]
+Their positive linear combination \(4C+25D=(-8059,-53833,-101669,-3963323,-21293875,-9818800)\) has every coordinate negative. Consequently no common nonnegative nonzero coefficient vector on this enlarged list succeeds on both examples, even though the examples permit distinguishing the two actual roots. If the reference requires omitting some listed indicators, the same result of course holds for the smaller list. This calculation leaves open an asymmetric use of the root comparisons or a different fixed inverse, as well as structurally determined splits.
