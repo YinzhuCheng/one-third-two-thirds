@@ -55,3 +55,13 @@ The same score fails at degree twelve with the very same first-cutoff geometry. 
 (0,0,1,1,2,7,11,47,175,431,943,1967,4015,8111,16383).
 \]
 Only \(c\) reaches degree twelve. The common true cutoff block has \(\gamma=\sigma\) of shape \(g=k=7\), while \(\rho=0\). No positive high-overlap term is omitted in this case, and the exact new score is \(198+42g-9g(g+1)=-12\). The three counts are \(Z=1152\), \(N(v<u)=450\), \(N(c<r)=248\), from the same four moments. Thus the degree-eleven ceiling is sharp for this fixed weight and all the stated structural assumptions; it does not rule out another weight or comparison at degree twelve.
+
+### A local form, independent of the global maximum degree
+
+Only two incomparability degrees enter the argument. It also proves the same fixed inequality under either local pair of assumptions:
+\[
+\operatorname{inc}(c)\le11,\quad\operatorname{inc}(s)\le14;
+\qquad\text{or}\qquad
+\operatorname{inc}(c)\le12,\quad\operatorname{inc}(s)\le9,
+\]
+with no restriction on the other degrees beyond the stated ideal and first-cutoff condition. In the first case \(g\le6,k\le11\); the \(C\)-first quadratic is concave in \(k\) and is at least \(66\) at the two endpoints \(k=0,11\), while the \(V\)-first bound is \(144-12k\ge12\). In the second case \(g\le7,k\le6\), the \(C\)-first bound is at least \(198\), and the \(V\)-first bound is \(198-30k\ge18\) (using \(\min(g,k)\le k\)). The dimension-free piece is the common true moment identity; the restrictive piece is the pair of actual allowable first-successor ranks.
