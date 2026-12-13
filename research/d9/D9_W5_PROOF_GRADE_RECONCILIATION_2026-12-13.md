@@ -540,3 +540,11 @@ The [fixed five-comparison theorem](D9_THREE_LEAF_POSTW_DOUBLE_SUPPORT_PAPER.md)
 The [b-only post-w continuation](D9_THREE_LEAF_POSTW_B_CHILD_PAPER.md) uses the same fixed five inverse comparisons in both real relative orders; the order-conditioned P+u<x theorem uses its own true cutoff. Native p5=3, p6=9,11,13,15, and the true six-label projection. Gross16/16 minus eight already paper: **+8 keys / 8 aliases**, all previously unclassified, exactly the same net source keys and aliases as width 4 for this theorem. Delta hashes `d9309a9085f4e1d18154a9eacd230d428a866b0e5084cee7d373077049341bce` / `80cc8d0566e1989e13b1a07508cf5590a8b135c8408dafbcd0de08b34ea6e2d8`. The width-four opposite W13 q-before-W key is not transferred.
 
 **Current exact grades:** paper **128,459 / 129,695 (99.04699%)**, 231,193 aliases; structured finite **608 / 785**; unclassified **628 / 788**; total non-paper **1,236 / 1,573**. Denominator unchanged.
+
+### Six H15 keys use one true signed integral
+
+The [fixed unit-pair H15 theorem](D9_Q9_H15_FIXED_SR_HT_PAPER.md) proves the exact original score without the old scalar Bernstein sign checks. The common C-first H/T overlap is integrated with its original release; the true negative release correction is paid in the same rank moment. S-first and H-first use the same fixed comparisons. Both algebra and the complete original source condition were independently audited. The proof uses only D9 and the verified true support, not a width-five assumption; the distinct H39 cases remain outside its scope.
+
+Exactly **+6 keys / 6 singleton aliases**, all previously structured finite. Normalized/alias digests `2b9c37731c4ec211938ec972e52753ca3bc04eb7ed5314b6e3972325bcd4b579` / `14432a738593466c55f1371e6d8ab913a7cf297496b35f653283151a349f3fc3`.
+
+**Current exact grades:** paper **128,465 / 129,695 (99.05162%)**, 231,199 aliases; structured finite **602 / 779**; unclassified **628 / 788**; total non-paper **1,230 / 1,567**. Denominator unchanged.
