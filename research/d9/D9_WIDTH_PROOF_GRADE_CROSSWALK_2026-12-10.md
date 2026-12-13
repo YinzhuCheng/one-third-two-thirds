@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [49,492/52,234 verified paper (94.75055%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 2,742, of which at least 14 now have verified complete structured substitutes. Other best grades are still being audited. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [125,792/129,695 verified paper (96.99063%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 14 verified structured finite, 3,889 not fully classified (341 have conditional paper proofs). Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [49,664/52,234 verified paper (95.07983%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 2,570, of which at least 14 now have verified complete structured substitutes. Other best grades are still being audited. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [125,792/129,695 verified paper (96.99063%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 707 verified structured finite, 3,196 not fully classified (341 have conditional paper proofs). Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2222,3 +2222,8 @@ Four [original #23 references](D9_W5_WIDTH_FREE_TWO_CHAIN_RETURN_TRANSFER_2026-1
 **Remaining 26 shared original scopes.** [The width-four transfer audit](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#remaining-width-independent-transfers-eighteen-native-two-chain-originals-and-eight-small-bank-keys) verifies completely 18 native two-chain obligations and eight small-bank ones. The width-five physical examples do not carry the signs; the original fixed comparisons and true D9 cutoffs do. Current **49,487 / 52,234** verified paper (94.74097%), with 56,890 original aliases. This completes the exact 120-key shared transfer, not a change of denominator.
 
 **Full true-terminal two-chain subcatalog, in both formal ledgers.** [Five final paper scores](D9_TERMINAL_LAST_FIVE_TRUE_FOLLOWER_SCORES_PAPER_2026-12-13.md) retain the actual terminal mode, original three directions and original true labelled completion counts. All **145 normalized keys / 160 original aliases** in this terminal subcatalog now have reviewed paper proofs. Do not move any mode-0 continuation based on this result. The accepted whole-ledger totals are **49,492 / 52,234** for width 4 and **125,792 / 129,695** for width 5, each adding its five exact original keys and five aliases.
+
+
+### Reconciliation at 22:34 JST
+
+Width four adds 172 whole paper keys and 210 original aliases from the complete two-root reference and the independently checked sibling reference. The other root orientation remains a separate obligation. Width five retains its 125,792 paper keys and recovers 693 whole structured finite proofs from prior exact independent computations. Both denominators are unchanged; see the two active detailed ledgers linked above.
