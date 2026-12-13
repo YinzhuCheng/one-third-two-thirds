@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [50,231/52,234 verified paper (96.16533%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 2,003, of which 608 have verified complete structured substitutes and 1,395 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [127,273/129,695 verified paper (98.13254%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 1,315 verified structured finite, 1,107 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [127,507/129,695 verified paper (98.31297%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 1,180 verified structured finite, 1,008 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2234,3 +2234,8 @@ The common fixed three-comparison theorem adds the 132 opposite-reference width-
 
 
 The latest increase is 26 restored width-four keys and 387 complete width-five keys in two three-minima families. An inherited six-mark Bernstein sign test was independently identified and replaced with the new paper proof, including the old true rank-five boundary; earlier keys under that dependency are not added again.
+
+
+### 01:44 JST: width-independent unequal-root transfer
+
+The same two existing proofs for the two original orientations on genuinely unequal roots now join 234 additional width-five paper obligations (314 aliases): 135 formerly structured, 99 formerly unclassified. Width four does not change. The [active width-five reconciliation](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md) gives the exact original entrance, no-overlap audit and grade hashes.
