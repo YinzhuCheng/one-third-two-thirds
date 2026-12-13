@@ -4,15 +4,15 @@
 
 D9 means maximum incomparability degree at most nine, and widths below refer to **exact** width. These are proof-route counts, not a probability measure on posets. There is no valid weighted average of the different normalized key spaces.
 
-**Three mutually exclusive reporting grades:** paper = no proof-bearing machine sign check on the reported scope; structured finite = common structural reduction and finite guard, no need to sign each original key; original-certificate-only = no fully verified replacement for that scope. A retained archival backup is not a necessary dependency if it has been replaced. “Unknown split” never means “zero paper.”
+**Current evidence grades:** paper means a complete proof with no load-bearing computational sign check; structured finite means a complete replacement retaining a documented finite check after structural reduction; only original certificate means that the exact original key has no verified substitute after its relevant sources are audited; not yet classified means the audit is incomplete. A stored archival backup need not remain a proof dependency. A paper proof of just one genuine continuation does not upgrade an entire key.
 
-**Current audited coverage (2026-12-12 JST).** Width at most 3 is now paper-closed within D9. Two independent end-to-end checks cover (i) forced-prefix deletion, the actual two- and three-minimum cases and the fixed M8 comparison, and (ii) signed scoring with the original exterior-word and insertion multiplicities. The 52 genuine single-leaf initial roots are a local routing denominator (47 terminal, 5 continuing), not an ambient width denominator. The extra lift exists exactly for a retained word starting with the unique incomparable partner; when the score involves the removed leaf, the two lifts are scored separately. The old generated route rosters and sign tables are not proof premises. Earlier numbers below retain their original dates and are not alternate current totals.
+**Current audited coverage (2026-12-13 JST).** Width at most 3 is now paper-closed within D9. Two independent end-to-end checks cover (i) forced-prefix deletion, the actual two- and three-minimum cases and the fixed M8 comparison, and (ii) signed scoring with the original exterior-word and insertion multiplicities. The 52 genuine single-leaf initial roots are a local routing denominator (47 terminal, 5 continuing), not an ambient width denominator. The extra lift exists exactly for a retained word starting with the unique incomparable partner; when the score involves the removed leaf, the two lifts are scored separately. The old generated route rosters and sign tables are not proof premises. Earlier numbers below retain their original dates and are not alternate current totals.
 
 | Exact width | strongest confirmed whole-width route | paper / structured finite / original-only |
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,321/52,234 verified paper (94.42317%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [49,321/52,234 verified paper (94.42317%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 2,913, best grades still being audited. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [125,786/129,695 verified paper (96.98601%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 15 verified structured finite, 3,894 not fully classified (341 have conditional paper proofs). Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -20,7 +20,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
 
-Counting **whole-width outcomes as nine equally weighted levels**, not counting proof branches, yields 6/9 paper (66.67%; widths 2,3,7,8,9,10), 1/9 structured finite (11.11%; 6), 2/9 old whole-width fallback (22.22%; 4,5). This does not measure percentage progress on width 4, width 5, or D9 instances.
+The former cross-width snapshot counted width 6 as structured finite. It is now paper-closed on its audited basis. The active unfinished formal paper-grade audits here are widths 4 and 5. Averaging width levels would not measure either audit or the prevalence of balanced pairs.
 
 ### Width-four formal denominator, version 1
 
