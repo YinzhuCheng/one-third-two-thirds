@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,981/52,234 verified paper (93.77226%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,007/52,234 verified paper (93.82203%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2092,3 +2092,7 @@ The [complete-slot extension of the same rank mechanism](D9_W4_TWO_CHAIN_FIXED_M
 ### Width 4: a genuine child of the first of three leaves (+3)
 
 The [shared six-mark moment](D9_W4_THREE_LEAF_TRUE_U_CHILD_ARBITRARY_TAIL_PAPER_2026-12-13.md) uses the genuine early child with actual complete predecessor set {a,u} or {a,b,u}. It proves Pr(v before x)+Pr(w before v)>2/3 for the fixed original reference, without terminal exhaustion or constraints on a true tail. Of six complete mode-0 hits, three already use the old stopping theorem and three are new. Independently replayed exact source digest `d1c032d6af1bd44b67a3d8be403257c6b1b55c2cc274c990f5cdf08ab3b904d3`. Three_leaf **23/153**; width four **48,981/52,234 (93.77%)**. Together with +2 in two_chain the overall improvement since the last stable report is five original obligations.
+
+### Width 4: a genuine v-child between v and w (+26)
+
+The [common two-comparison theorem](D9_W4_THREE_LEAF_TRUE_V_CHILD_FIXED_TWO_COMPARISONS_PAPER_2026-12-13.md) treats all four genuine parent sets {a,v} plus any subset of {b,u}, keeping the original order through v,x,w. The actual clipping of the v window and its common second moment give Pr(v before u)+Pr(w before x)>2/3. No terminal restriction or changing reference is used. Independent mathematical and source checks give 26 newly covered mode-0 keys (all complete aliases), with 4,6,8,8 by actual parent type, compact sorted LF SHA-256 `3c662e4029636638ca3b957f6bb8d35672183cad47460768fa113ac1ac8c0f48`. Three_leaf **49/153**, and width-four **49,007/52,234 (93.82%)**. Seven original middle-x keys with other real parent types are not included.
