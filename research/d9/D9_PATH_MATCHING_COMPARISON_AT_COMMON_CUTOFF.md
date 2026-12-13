@@ -1,6 +1,6 @@
 # A fixed comparison identity for a path of consecutive incomparabilities
 
-Let \(x_1,\ldots,x_n\), \(n\ge4\), be named elements whose induced order satisfies \(x_i<_P x_j\) exactly when \(j-i\ge2\). Fix the same linear extension of all other elements. Assume there is a common interval of genuine late insertion gaps for every \(x_i\), and that only \(x_1,x_3\) may also use gaps strictly before it. Across the common late interval no additional per-label restriction is allowed. The early placements of \(x_1,x_3\) may have arbitrary genuine bounds; their actual order \(x_1<_P x_3\) is retained. Assume the late interval is nonempty on the fibers used. With the uniform law on all genuine completions of the fixed exterior word,
+Let \(x_1,\ldots,x_n\), \(n\ge4\), be named elements whose induced order satisfies \(x_i<_P x_j\) exactly when \(j-i\ge2\). Fix the same linear extension of all other elements. Assume there is a common interval of genuine late insertion gaps for every \(x_i\), and that only \(x_1,x_3\) may also use gaps strictly before it. Across the common late interval no additional per-label restriction is allowed, and no named element can be placed after its common right endpoint. The early placements of \(x_1,x_3\) may have arbitrary genuine bounds; their actual order \(x_1<_P x_3\) is retained. Assume the late interval is nonempty on the fibers used. With the uniform law on all genuine completions of the fixed exterior word,
 \[
 \Pr(x_{n-1}\prec x_{n-2})+
 2\Pr(x_n\prec x_{n-1})=1.
@@ -26,6 +26,9 @@ The conditional right side is one in every nonempty case. Summing with the genui
 ## Width-four example and actual limitation
 
 For the four names \(X,Z,Y,J\), take them in this order. The three comparisons in the induced order are \(X<_P Y\), \(X<_P J\) and \(Z<_P J\). In the application where \(Y\) has no roof predecessor, \(Z\) and \(J\) share one actual roof threshold, and every genuinely later exterior element is above both \(J,Y\), the common admissible late interval ends just before the first such exterior element. The two marked events are \(Y\prec Z\) and \(J\prec Y\).
+
+
+For the width-four application the two true successor cutoffs coincide because every remaining exterior lies above both \(Y\) and \(J\), hence also above \(X,Z\). There are no allowed slots after that common cutoff. The required reference orders are not assumed by the slot proof: the true predecessor set of \(Y\) is contained in that of \(J\), and \(U(J)\subseteq U(Y)\). Swapping \(J\prec Y\) injects into \(Y\prec J\), so a strict-majority reference must place \(Y\) before \(J\). Conversely, in reversing \(Y\prec Z\) the only possible missing predecessor of \(Z\) is the sole roof predecessor \(\rho\); \(U(Y)\subseteq U(Z)\). If \(\rho\) is between \(Y,Z\), rotate their three named slots from \(Y,\rho,Z\) to \(\rho,Z,Y\), and otherwise exchange \(Y,Z\). Each branch is injective and legal in the full poset, so \(N(Y\prec Z)\le2N(Z\prec Y)\). The strict-majority reference must therefore put \(Z\) before \(Y\). The fixed equality excludes that common reference.
 
 This application requires the common interval; the displayed identity cannot infer it from a shared immediate predecessor alone. For one genuine width-four degree-nine model, in label order \((a,b,u,v,r,s,H_3,H_4,H_5,H_6,H_7,X,Z,Y,J)\) the full strict predecessor masks are
 \[
