@@ -7,7 +7,7 @@ The [frozen width-five catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) cove
 | Source family | Formal keys | In the accepted paper union | Outside that union |
 |---|---:|---:|---:|
 | Private stem (stem2) | 88,864 | 88,864 | 0 |
-| Three minima | 36,607 | 36,194 | 413 |
+| Three minima | 36,607 | 36,371 | 236 |
 | All other families | 4,224 | 19 | 4,205 |
 | Total | 129,695 | 124,526 | 5,169 |
 
@@ -32,15 +32,15 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | Family | Formal | Now paper | Outside now verified paper | Outside aliases |
 |---|---:|---:|---:|---:|
 | stem2 | 88,864 | 88,864 | 0 | 0 |
-| three_minima | 36,607 | 36,194 | 413 | 2,670 |
+| three_minima | 36,607 | 36,371 | 236 | 1,986 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
 | two_chain | 1,410 | 334 | 1,076 | 1,320 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **126,583** | **3,112** | **6,084** |
+| Total | 129,695 | **126,760** | **2,935** | **5,400** |
 
-The exact complement of the accepted paper union is not yet classified by the other proof grades. The EC2 family is now split: the 164 (2,1) obligations are fully proved, while the remaining 177 (2,0) obligations stay in the 413 three-minimum residual. Conditional coverage alone does not raise the numerator. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
+The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The 236 three-minimum residual keys all belong to the separate triple-private c-first family with no previously credited four-mark anchor. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
 
 ### Verified complete structural finite substitutes
@@ -55,8 +55,7 @@ After the 39 six-mark proofs, four original #23 references and [70 complete cano
 | Present evidence | Keys | Aliases |
 |---|---:|---:|
 | Verified full structured finite substitute | 707 | 942 |
-| Remaining EC2 (2,0) has conditional paper applications only | 177 | 684 |
-| Best grade not yet established (excluding the separate EC2 row) | 2,228 | 4,458 |
+| Best grade not yet established | 2,228 | 4,458 |
 
 The 14-key baseline structured set, after removing #112/r5 and #133/r3 on their paper upgrades, has normalized digest `6c976c49d2ac03282f865c20363965fb630b8ce041a69f648b804927c2d99a26` and full alias payload digest `d96fcc6c3130d2f191b71fa5c15c7b19f92d5f9d58091811df416302f4865ef3`; the earlier 3,697-key ungraded set's digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c` before the latest 74 proofs. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
 
@@ -123,4 +122,12 @@ The combined non-paper complement (full structured plus not yet classified) is 3
 
 The independent join gives **164 new paper keys / 616 full original aliases**, all actual width five, from 240 / 840 eligible original occurrences after excluding 76 / 224 already settled by a true four-anchor result. Normalized/alias digests `7ab118787770a9be29c7855f403cab91d805cc4e84c2bc2c596f7d6a51bb5c1e` / `afd8756e2884ee66f9a4b138f00bc606fb1b38e34644dba6aff615fd2bb575d4`. The other EC2 shape (2,0), 177 / 684, has no such actual c-side child; neither its original flat score nor a proposed 2:1 subset comparison is universal under genuine later continuations. Failing a fixed score is not a balance counterexample.
 
-**Active paper: 126,583 / 129,695 (97.60052%) with 226,682 original aliases.** Whole digests `e25d19b2e429301ea86b198273de7baad411e82f6d2bd8b7cf10d76528245d3d` / `78738bd16f462855b89aad887b2c4c473bda46aa667ec215b1b884f6061113a6`. The 707 / 942 structured substitutes are unchanged. Unknown **2,405 / 5,142**, digests `e010a894e826911cdd6c05f48376462e55ea7e0b621f44874f257fa74d78b4dc` / `19a41c621cdd0915826815b836d685cd5e286b75f6ffaf4ea74991728ef9761a`. Full non-paper complement 3,112 / 6,084, digests `279d6f28198d9204584063450fcd6be1a6eef78d7726b1c22345539e7db2e0d6` / `4d3703e6d956685cd863192a6c6efe04b9ce2491991366474291b765a23f6e80`.
+**At that checkpoint, paper: 126,583 / 129,695 (97.60052%) with 226,682 original aliases.** Whole digests `e25d19b2e429301ea86b198273de7baad411e82f6d2bd8b7cf10d76528245d3d` / `78738bd16f462855b89aad887b2c4c473bda46aa667ec215b1b884f6061113a6`. The 707 / 942 structured substitutes are unchanged. Unknown **2,405 / 5,142**, digests `e010a894e826911cdd6c05f48376462e55ea7e0b621f44874f257fa74d78b4dc` / `19a41c621cdd0915826815b836d685cd5e286b75f6ffaf4ea74991728ef9761a`. Full non-paper complement 3,112 / 6,084, digests `279d6f28198d9204584063450fcd6be1a6eef78d7726b1c22345539e7db2e0d6` / `4d3703e6d956685cd863192a6c6efe04b9ce2491991366474291b765a23f6e80`.
+
+## The complete two-b-child EC2 original gate
+
+[One common (1:5:4) proof](D9_MIDDLE_C_TWO_REAL_B_DAUGHTERS_PAPER.md) extends the genuine signed cutoff argument to **two actual b-side children**. It preserves the marked (abdce) original reference and all genuine exterior relations. The true higher-degree term is paid by the lower-degree part of the **same** integral. Independent review checked the complete four-dimensional algebra, actual shape caps and tied predecessor corrections without any load-bearing sign table. This does not recycle the disproved flat four-edge or (2:1) scores.
+
+Complete all-alias join **177 new keys / 684 aliases**, digest `182190594824136c7efd1d2f1f2994289832ddc1e401c2c271ae472fd4b942e8` / `3536227720dcd4c1db034a59bc937ebc2e432c5e2fd8807e0b4c952899bf4384`. Together the disjoint 164 and 177 keys close all 341 EC2 original obligations in this bank. No aliases are counted twice.
+
+**Active paper: 126,760 / 129,695 (97.73700%), 227,366 original aliases.** Whole paper digests `c3f08aeb1313497b209f13b37d16877fdebd9612ce155c2757b727b21acd8881` / `2478d0fd8a3cefa651084855142d5166f6beb68a7ca4f9e41045951efccd8413`. The 707 / 942 structured substitutes remain; unclassified **2,228 / 4,458** digests `1d6d04e595c53d02fffaf0246a0f6ce0e65c54d240d5c6462fae6c34ecd6a55c` / `00a69d2825050156b6b4fa9688d74d06ab1d7e17e9abdcdc75f86d02eb35e6e9`.
