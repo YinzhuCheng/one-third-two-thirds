@@ -87,3 +87,93 @@ With the native cid357-type core and fixed real R=5,W=6,Z1=8,Z2=7, append two ac
 Both 9 and 10 genuinely succeed R,v and are incomparable with W; all later points succeed c and 10. Width five follows from antichain \(\{c,W,7,8,9\}\) and chains \((0,2,5,9,10,11,12,13),(1,4),(3,6),(7),(8)\). Exact incomparability degrees are \((2,3,3,6,9,3,9,9,9,4,4,3,3,3)\). For full true \(Z=31218\) the three signed excesses in (1) are \(246,-1572,-10950\), giving \(Q=-29610\). Counts are from the exact ideal recurrence on the displayed masks. This is a whole-law auxiliary-price failure, not a failure of the balanced-pair result: e.g. \(U(W)=\varnothing\subseteq U(9)\) and \(D(9)\setminus D(W)=\{R\}\). With fixed reference W before 9, these are a true dual good pair by Zaguia [arXiv:1610.00809v3, Definition 1 and Theorem 2](https://arxiv.org/pdf/1610.00809v3). The extra point labels are placed after the literal \(012354867\); any source-normalizer qualification of this full continuation is checked separately.
 
 The signed calculation on the four genuine insertion ranges was independently reviewed. In the final displayed obstruction the actual labels 7 and 8 in fact have identical complete predecessor sets and both have no true successors, so swapping their names in an original extension proves their comparison probability is exactly one half. No formal source obligation is credited just from the partial-domain theorem.
+
+
+# Further case: two genuine upper exceptions forming a chain
+
+## Exact scope and calibrated price
+
+Keep the actual two-chain D9 gate and notation of the one-v-tail proof: \(\{a,b,u,v,c\}\) is a true ideal, \(D(u)=D(v)=\{a\}\), \(D(c)=\{b\}\), and every genuine exterior point is above b and above at least one of u,c. Let \(K=P\setminus U(c)\) use the true strict successor set in the full P. The fixed actual \(R,W\in K\) have \(D(R)=\{a,b,u\}\), \(D(W)=\{a,b,u,v\}\). Its other actual K-tail labels are above R and incomparable to v except for exactly two fixed labels \(Y_1<_{P}Y_2\), both genuinely above R and v and both incomparable to W. Keep the prescribed reference \(v<_T R<_T c<_T W<_T Y_1\). No point names depend on a retained word.
+
+Write \(\delta(E)=3N_E-Z\) on the full original linear extension law. Then
+\[
+14\delta(c<R)+12\delta(R<v)+4\delta(W<c)+3\delta(Y_1<W)>0.
+\tag{1}
+\]
+In the proof we divide this by 2, denoting the resulting score by \(Q\). The last coefficient is thus \(3/2\), **not 2**. The lower value addresses a real overcharge when \(Y_1\)'s true lower window lies beyond the c-cutoff. A counterexample to the old value is given at the end.
+
+## True windows and a common score
+
+Delete \(a,b,u,v,c,R,W,Y_1,Y_2\), retaining an actual exterior word \(\theta\). Write \(a_0\) for the count of its retained labels before its first true c-successor, with sentinel at the end when absent. These initial labels are actual K-tail, above R and incomparable to v. The c-degree budget reserves three internal incomparables \(a,u,v\), and the four removed tail marks \(R,W,Y_1,Y_2\), hence \(a_0\le2\).
+
+Use all legal insertion slots of the four exterior marks against \(\theta\), including all legal same-gap orders. Against the retained names alone, the upper gaps of W, Y1 and Y2 are all at least \(a_0\) because none of their true successors can be incomparable to v. Moreover \(h_W\le5\): before its first true retained successor there can only be incomparable retained points (W has no retained predecessor), and the four further true incomparables \(c,R,Y_1,Y_2\) already use four degree units. Y1,Y2 have genuine fixed lower gaps \(d_1\le d_2\) given by their last actual predecessors in \(\theta\), with default gap 0. Their actual upper gaps may be large; this proof does **not** assume a bound of 7 on either, which would incorrectly ignore slots used by true predecessors.
+
+For each completed exterior word, use the same simplex factor \(\int\xi^5\), where \(\xi\) is its own first coordinate. If \(C=\xi\) is the true c-cap, \(c<R\) everywhere and \(Q\ge(9/2)Z>0\). Otherwise the true u-cap is \(\xi<C\), giving the common inner density in the earlier proof. Let \(m,n,r,w\) be the numbers of actual gaps from \(\xi\) through the c-cap, v-cap, R, W, respectively, \(l=\min(r,m), k=\min(w,m), M=\min(n,m)\). In units \(40Q\), the original three comparisons contribute
+\[
+J=40-24m+56l-16k+(12+21l-6k-9m)n+21\min(n,l)-15M
++18[(m+2)(n-r)_++(M-r)_+].
+\tag{2}
+\]
+For reference, this is \(40(21G(l)+18L-6G(k)-9Z)\), with
+\[
+40Z=20/3+8m/3+(2+m)n+M,\quad
+40G(s)=20/3+2n+8s/3+ns+\min(n,s),\quad
+40L=(m+2)(n-r)_++(M-r)_+ .
+\]
+These are the same exact nested-gap moments as in the one-tail proof; \(G(l)=N_{c<R}\), \(G(k)=N_{c<W}\), \(L=N_{R<v}\). The fourth comparison adds \(3(40Z)\) if the actual Y1 is before W, and subtracts \(\tfrac32(40Z)\) otherwise. There is no separate simplex maximization by comparison.
+
+## Case \(a_0=0\): actual first-gap orders
+
+For \(C>\xi\), at least one inserted mark is in gap 0, and \(m\le4\) counts the marks in that gap. The chain \(R<Y_1<Y_2\) means that if R is not in gap 0 then W alone is there: \(m=1,n=0,r\ge2\), so \(G(l)=Z\) and the score is positive. If R is in gap 0 and not first, W is first, \(r=1,n=0,k=0\), and (2) with the fourth term gives \(86-28m\). This is positive for \(m\le3\) and equals \(-26\) for \(m=4\).
+
+If R is first, \(r=0,n\ge1\), and (2) plus the fourth term is
+\[
+\begin{cases}
+60-16m-16k+(54+12m-6k)n+6M,&Y_1<W,\\
+30-28m-16k+(45+\tfrac{15}{2}m-6k)n+\tfrac32 M,&W<Y_1 .
+\end{cases}
+\tag{3}
+\]
+For \(m\le2\) these are positive, using \(k\le m,n\ge1,M\ge1\). At \(m=3\) with W outside gap 0, R,Y1,Y2 are all in it and the first formula gives 42. The other possible \(m=3\) has R,W,Y1 in the first gap and Y2 later: the three legal orders \(R,W,Y_1;\ R,Y_1,W;\ W,R,Y_1\) have combined value \(-7+64+2=59\). At \(m=4\), all marks are in gap 0 and the four true orders \(R,W,Y_1,Y_2;\ R,Y_1,W,Y_2;\ R,Y_1,Y_2,W;\ W,R,Y_1,Y_2\) yield \(-55/2+60+38-26=89/2\). These orders have the same genuine upper/lower-slot legality since W is incomparable to all three other exterior marks. The grouping neither deletes nor duplicates a same-gap order. This settles \(a_0=0\).
+
+## Case \(a_0\in\{1,2\}\): sum a row over all actually early W ranks
+
+R must be in gap 0 because the first retained name succeeds R. Fix any legal Y1,Y2 gaps \(x\le y\) and use the one actual order Y1 before Y2 at a tie (both marks follow R). Let \(e=[x\le a_0]+[y\le a_0]\). Within the actually early W part (W gap at most \(a_0\)), \(m=a_0+2+e\). The prefix without W consists of R, the first \(a_0\) retained labels, and the e early Y names. W can occupy each of the ranks \(w=0,\ldots,m-1\) exactly once relative to this fixed real word; this statement includes the real same-gap orders. Set \(s=x+1\) if \(e\ge1\), the early rank of Y1 before inserting W, and \(s=m-1\) if \(e=0\). For \(1\le w\le s\) W is first among actual v-supporters, so \(r=0,n=w,k=w,M=w\). At \(w=0\), \(r=1,n=0\). For \(w>s\), \(r=0,n=s,k=w,M=s\). The first original v-successor in \(\theta\) cannot be before any of these early W or Y1 positions.
+
+It follows directly from (3) that the early W row total in units \(40Q\) is
+\[
+\begin{split}
+S(m,s)={}&86-28m\\
+ &+\sum_{w=1}^{s}\left[30-28m+\frac{61+15m}{2}w-6w^2\right]\\
+ &+\sum_{w=s+1}^{m-1}\left[60-16m-16w+(60+12m-6w)s\right].
+\end{split}
+\tag{4}
+\]
+There is no dependence on the position of Y2 inside the same early/late class. The only data needed from this explicit sum are as follows, with entries in increasing possible s:
+
+| \(a_0\) | \(e\) | early W row totals |
+|---|---|---|
+| 1 | 0 | 23 |
+| 1 | 1 | \(89/2,179/2\) |
+| 1 | 2 | \(0,144\) |
+| 2 | 0 | 7 |
+| 2 | 1 | \(0,144,144\) |
+| 2 | 2 | \(-149/2,373/2,287\) |
+
+The table is just substitution in (4), a single consecutive-rank arithmetic sum. In particular, **both Y truly late** has a strictly positive early W row at either \(a_0\); it does not borrow from a nonexistent early Y1 slot.
+
+For W late, \(r=0\). If \(e=0\) then \(m=a_0+1,\ k=m,n\ge m\); both true branches of (3) are strictly positive (for the second, the lower bound is \(30+m+\tfrac32m^2\)). If \(e\ge1\), Y1 is actually before W, \(n=s=x+1,\ m=a_0+1+e,\ k=m\). Equation (3) becomes \(60-32m+(60+6m)s\). The only negative entry is \(-10\) when \(a_0=2,e=2,x=0\). There are at most \(h_W-a_0\le3\) late W slots in this case, one true order per slot; charge at most 30.
+
+The remaining early-Y deficit is thus only \(a_0=2,e=2,x=0\), at worst \(-209/2\) after its late W charge, while \(x=1,2\) have lower bounds \(373/2,287\). If \(d_1>0\), the deficient row is absent. If \(d_1=0\), all \(0\le x\le y\le2\) in the early portion with \(y\ge d_2\) are legal. In this \(a_0=2\) case both actual retained K-tail names are before C and all retained predecessors of Y2 are among them: a true point above c cannot be below Y2, which is in K. Therefore \(d_2\le2\), and the \(y=2\) row truly occurs. For \(y=0,1,2\), combined lower bounds (enforcing the real lower gap \(d_2\)) are respectively \(-209/2,82,369\); the last pays the first even if both present. Thus the entire \(e=2\) early block is positive. For \(a_0=1\), all blocks are nonnegative and one is positive: if \(d_2\le1\), take \(x=y=1\); if \(d_1\le1<d_2\), take \(x=1,y=d_2\); otherwise both Y are truly late and the preceding 23 applies to each legal pair.
+
+Every group uses distinct real reinsertions of this one retained word. No lower bound presumes Y1 can occupy an early slot when its real lower cutoff rules it out. Summing these genuine common simplex integrals proves (1).
+
+## Calibration and source limit
+
+The old coefficient 2 for the fourth inverse in the divided score cannot suffice. Even on the strict chain scope there is a true width-five D9 counterposet with zero-based predecessor masks
+\[
+(0,0,1,1,2,7,15,39,39,431,943,511,2559,2559,383,383,23039,43519).
+\]
+Here \(R=5,W=6,Y_1=9,Y_2=10\); both Y marks follow both actual Z labels 7,8. Use the original cid357/r1 reference literal \(012354867\) and append 9,…,17. The incomparability degrees are \((2,3,3,6,9,3,6,6,4,9,9,4,6,6,8,8,5,5)\). The antichain \(\{9,12,13,14,15\}\) and chains \((0,2,5,7,9,10),(1,4,11,12,16),(3,6,13,17),(8,14),(15)\) establish width five. Its two actual exclusive upper points 14,15 of Z1=8 over Z2=7 form a genuine antichain; there are no true twin labels. If 14 is the first actual c-successor among retained labels, it can follow only Z1 and still precede Z2, indeed producing \(d_1>a_0\). Exact \(Z=3933432\) and the four inverse counts in (1) are \(1415672,1508328,1311600,322608\), giving \(-184080\) at old fourth coefficient 2. The new proof does not depend on these counts. Its original-source scope still has to be audited: only the strict two-tail chain \(R,v<Y_1<Y_2\), both incomparable W and with the true original \(W<_T Y_1\), has been proved here. No whole native key is claimed.
+
+Independent check included the actual lower bound of the later exception, the disjoint tied orders, and the old full-model negative score. This case has a different fixed four-comparison score, permissible only when the added comparison really reverses the given original reference. It does not close the other extensions of that source.
