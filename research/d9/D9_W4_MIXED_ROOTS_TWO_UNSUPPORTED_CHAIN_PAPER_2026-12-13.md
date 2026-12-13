@@ -1,0 +1,117 @@
+# Two actual unsupported exteriors in a chain: the entire D9 neighbor range
+
+## Original geometry and precise extent
+
+Use the true canonical mixed-two-root entrance with fixed original reference \(a,b,u,v,W,r,\ldots\), genuine marked lower ideal \(Q\), and
+\[
+ D(u)=D(v)=\{a\},\quad D(r)=\{a,b,u\},\quad D(W)=\{a,b\},\quad W<s,\quad r\parallel s,W.
+\]
+The full actual \(v\)-incomparable roof \(H\), of size 4 through 6, is above \(b,u\), and every one of its names is at or above an actual root \(r\) or \(s\). (This is supplied by the already proved canonical entrance argument even if the original marked ideal has size 9 or 10.) The actual remaining exterior \(E\) is above \(v\). Suppose **exactly two** of \(E\), called \(e_1,e_2\), are above neither \(r\) nor \(W\), with the genuine relations
+\[
+ e_1<e_2<G,\qquad W<G,\qquad G\parallel r
+\]
+for one actual \(G\in E\). Arbitrary further true exterior and roof relations are allowed. Moreover \(e_1,e_2\parallel H\) **on the whole true \(P\)**: a genuine \(h<e_i\) for \(h\in H\) would imply \(r<e_i\) if \(r\le h\), or \(W<s\le h<e_i\) otherwise. A genuine \(e_i<h\) would imply \(v<e_i<h\), contradicting \(v\parallel h\). This is a consequence of actual unsupportedness, not an additional measured cutoff or a feature of the calibration example.
+\[
+ I=\{x\in (H\setminus\{r\})\cup E: x\parallel r\},\quad d=|I|,\quad c=|I\cap H|.
+\]
+The deleted points \(v,W\) are genuinely incomparable with \(r\), so \(d\le7\). Since \(s,e_1,e_2,G\) have the stated true relations, \(s\in I\), the three indicated exterior names are distinct in \(I\), and \(1\le c\le4\).
+
+Define the three original reverse events \(V=[v\prec u],J=[W\prec v],K=[r\prec W]\). On the actual original extension set, the fixed signed statistic
+\[
+ F_\theta=(11+3\theta)V+9J+7K-(9+\theta),\qquad
+ \theta=
+ \begin{cases}
+ 2&c=1,\\
+ 8/5&c=2,\\
+ 4/3&c=3,\\
+ 1&c=4
+ \end{cases} \tag{1}
+\]
+has nonnegative total. Its coefficients sum to three times the constant. Thus the three original opposite directions cannot all be strict two-thirds majorities. The single choice of \(\theta\) depends only on the actual full-poset \(c\), never on any conditioned order or normalized count.
+
+## 1. Exact two-cutoff score and harmless complete words
+
+If an original word has some actual \(E\) before \(u\), then \(V=1\) and (1) is already positive. Restrict to words with \(u\) before all \(E\). Delete \(a,b,u,v,r,W\) and hold one complete actual order \(\eta\) of the remaining names. Let \(A,B\) be the last genuine gap indices for \(r,W\) before the first respective true successor, counting gap zero and both legal same-gap orders. Their actual predecessors are all among the deleted labels, so these two ranges are full initial intervals. In particular \(A\le d\le7\).
+
+If the first held name is an exterior above \(r\) or \(W\), it forces \(A=0\) or \(B=0\), respectively. The simple early root counts below, with at most one genuine roof \(r\) before the first \(E\), give nonnegative contributions. If the first name is unsupported, it must be \(e_1\) since \(e_1<e_2\). The common initial gap rectangle for \(r,W\) handles the both-late words when \(A\le B\): the \(F_0\) part cancels paired terms or has positive extra \(r\prec W\) terms, and the additional \(\theta(3V-1)\) sums positively on each actual pair of late slots. When \(A>B\), both cutoffs are positive and \(B\le2\): every label before both first successors is above neither support, so it must be \(e_1\) or \(e_2\).
+
+Here is the exact joint count for \(A>B\). Let \(\beta\) be the true first \(b\)-successor index of \(\eta\) (one more than length if no such successor). If the earlier of \(r,W\) occupies positive gap \(i\), the number of actual root orders is \(2\nu_i\), where
+\[
+ \nu_i=4+\min(i,\beta-1).
+\]
+The eight roots preceding first \(E\) and the two additional per permitted late \(b\) gap explain this expression; \(V\) has exactly half the mass since \(u,v\) both precede first \(E\). Their score \(F_0\) is \(\pm7\nu_i\) according to the actual \(r,W\) order. Pair the common real rectangle, including both legal tied orders; the unmatched \(F_0\) terms are precisely \(W\) in gap \(i=1,\ldots,B\) and \(r\) in one of the \(A-B\) later gaps. The added \(\theta(3V-1)\) contributes \(\theta\nu_i(A+B-2i+2)\) over the late placements whose earlier gap is \(i\). The early placements have \(F_0\) sum \(43+22B\); the extra raw \(3V-1\) is \(9A+4\) for \(W\)-zero first, \(-2\) for the \(r,W\) true tie in opposite order at zero, and \(+1\) for each of the \(B\) late \(W\) positions with \(r\) in gap zero. Thus the exact score for \(\eta\) is
+\[
+ 43+22B+\theta(9A+2+B)
+   +\sum_{i=1}^B\nu_i\left(\theta(A+B-2i+2)-7(A-B)\right).
+ \tag{2}
+\]
+No late-\(b\) mass or actual tied order is replaced by an assumed equal weight across ordinary extensions.
+
+For \(A\le4\) a positive lower bound is obtained already at \(\theta=1\) (the exact right side is increasing in \(\theta\)); at \(B=1\) a lower bound is \(108-21A\), and at \(B=2\) it is \(255-57A\), using \(\nu_1\le5,\nu_2\le6\) when their coefficients are negative. For \(A\ge5\), throughout \(1\le\theta\le2\) every such coefficient is negative, so the following lower bounds apply:
+\[
+ P_1(A)=100-35A+\theta(14A+8)\quad(B=1),\qquad
+ P_2(A)=241-77A+\theta(20A+14)\quad(B=2).             \tag{3}
+\]
+In particular for \(c=1,\theta=2\) these are positive even at \(A=7\), and for \(c=2,3\) all \(A\le5\) are settled.
+
+## 2. Every held roof-first word is nonnegative
+
+For a restored order let \(t\) be the number of actual roof labels before first \(E\), counting \(r\) if it is there. With \(W\) initially before \(r\) and \(E\), the true root totals are \(N=18+5t,N(V)=9,N(J)=7+5t,N(K)=0\), giving \(\theta(9-5t)\). With \(r\) before \(W\) before first \(E\), and \(j\) roofs before \(W\), they are \(N=11+3t,N(V)=4,N(J)=3(t-j+1),N(K)=N\), giving \(49+\theta+(21-3\theta)t-27j\). This includes the \(j=1\) \(r,W\) initial tie, of score \(22+\theta+(21-3\theta)t\). With \(r\) before first \(E\) before \(W\), they are \(N=8+3t,N(V)=4,N(J)=0,N(K)=N\), giving \(28+4\theta-(6+3\theta)t\). These are the same ordinary eight root orders and three per available later \(v\) gap of the earlier true-slot model, with the \(W\)-first root split counting additional \(u\) orders before first roof/exterior.
+
+If \(A=0\), \(r\) is fixed in gap zero. Both it and the first held roof precede first \(E\), so \(2\le t\le6\). The \(r,W\) initial tie supplies at least \(24+15t\) by \(\theta\le2\), while the single \(W\)-first term may owe at most \(2(5t-9)\). An early \(W\) after \(r\) with \(j\le4\) is positive (the \(\theta=2\) lower bound is \(51+15t-27j\ge3\)); for \(j=5\) there is at most one early slot, owing at most 9. No \(j\ge6\) slot exists since \(s>W\) and \(|H|\le6\). Late \(W\) has \(t\le5\), at most \(7-t\) actual slots by D9 on \(W\) (incomparable with \(u,v\) and all held names before \(W\)). The \(\theta=2\) lower frame for each is \(36-12t\), negative only at \(t=4,5\), and total debt at most 48. For \(t\ge4\), the residual is at least \(24+15t-2(5t-9)-57=5t-15>0\); for \(t=2,3\) there is no additional debt besides the one \(W\)-first term.
+
+If \(A>0\), first roof is above \(W\) because it is not above \(r\), so \(B=0\). Let \(f\ge1\) be the number of held roofs before first \(E\) and put \(t=f+1\) for the \(r,W\) zero-gap tie. The exact complete group is that tie plus \(\min(A,f)+1\) \(W\)-first terms \(\theta(9-5t)\) and \(A-\min(A,f)\) such terms \(\theta(14-5t)\).
+* At \(f=1\), \(t=2\), it is at least \(64-7\theta>0\).
+* If \(f>c\), some one of the early roofs is a true \(r\)-successor, so \(A\le c\) and all \(r\) placements precede first \(E\). The lower bound is \(22+21t+\theta(1-3t+(c+1)(9-5t))\). At the choices (1), these are positive for \(t\le6\): decreasing in \(t\), their values at 6 for \(c=1,2,3,4\) are respectively \(30,20,40/3,26\).
+* If \(2\le f\le c\), both types of \(W\)-first terms are negative, so \(A=7\) is a lower bound. With \(A\ge f\), the exact full score is
+\[
+ \Phi(A,f)=43+21f+\theta\bigl[2+9A-(13+5A)f\bigr].
+ \tag{4}
+\]
+As a function of \(f\), \(\Phi(7,f)\) is decreasing at all choices (1). For \(c=2,3,4\), the terminal values \(\Phi(7,c)\) are \(177/5,2/3,0\), respectively. All are nonnegative.
+
+This proves all such individual roof-first signs. We shall still use selected roof-first positive mass from the same genuinely shuffled prefix below; these individual groups have not been spent elsewhere.
+
+## 3. Two legally free early names followed by genuine lower index cuts
+
+All possible negative \(\eta\) groups occur at \(A=6,7\), or at \(A=5,c=4,B=2\). For such a group fix the actual prefix **label set** at the first genuine \(r\) successor (size \(A\)), the entire actual later suffix, and the two actual internal orders of roof names and exterior names in that prefix. All prefix names are in \(I\), since \(A\) is the first real successor cutoff. For \(A=6,7\), the prefix contains \(e_1,e_2\): omitting \(e_2\) would also omit \(G\), while omitting \(e_1\) would omit both \(e_2,G\), impossible when at most one member of \(I\) is omitted. For the possibly negative \(A=5\) groups both are in the prefix by the actual \(B=2\) condition. Every other prefix exterior is truly above \(W\) because it is not above \(r\) and is not one of the two unsupported names. Every prefix roof is likewise above \(W\).
+
+Write \(a,b'\) for the respective numbers of roof and exterior prefix names, so \(a+b'=A\). A true shuffle between their fixed internal orders has vector \(0\le x_1\le\cdots\le x_{b'}\le a\), where \(x_i\) counts the roofs before actual exterior index \(i\). The only between-order constraints are \(x_i\ge L_i\) for the largest index of an actual roof predecessor of that exterior: \(E\) names above \(v\) cannot be predecessors of a \(v\)-incomparable roof. The true prefix is a lower ideal in the held poset, so all such shuffles retain the entire true suffix. Both \(e_1,e_2\) are incomparable with all prefix roof names (each roof is above \(r\) or \(W\), and every exterior lies above \(v\)), so the two respective \(L_i\) are zero.
+
+The only difficult fixed exterior word begins \(e_1,e_2\) (the one possible other type is treated next). For it, \(x_1=x_2=0\) gives \(B=2\) and lower score \(P_2(A)\); \(x_1=0<x_2\) gives \(B=1\), lower score \(P_1(A)\); \(x_1=f\ge1\) gives the exact roof-first score (4). If \(b'\ge3\), fix \(x_3=t\) and the later coordinates, and combine **all** actual \(x_1,x_2\) slots. The signed lower sum is
+\[
+ T(t)=P_2(A)+tP_1(A)+\sum_{f=1}^{t}(t-f+1)\Phi(A,f).
+ \tag{5}
+\]
+For \(b'=2\) it is simply \(T(a)\).
+
+For \(b'\ge3\) with the actual lower cuts, the fraction of permitted \(x_4,\ldots,x_{b'}\) among weakly increasing tuples in \([t,a]\) (including the indicator \(t\ge L_3\)) is nondecreasing in \(t\). Indeed shifting successive coordinates by \(1,\ldots,b'-3\) identifies each such tuple with a uniform fixed-size subset of an integer interval whose lower endpoint rises with \(t\). Give all integers common independent continuous priorities and select that fixed number of smallest priorities in the allowed interval. Each time the smallest numerical candidate is removed, any selected removed value is replaced by a larger one; the sorted coordinates only increase. This couples every actual lower-index predicate monotonically, including the one at \(t\). We apply this comparison to the **raw** \(T(t)\) carrier after summing all root completions, never to normalized original-extension weights.
+
+Here are the scalar values of (5) needed, scaled by the indicated common denominator. Each row has at most one sign change from negative to positive. For \(b'\ge3\) the unrestricted number of completions at \(t\) is \(\binom{a-t+b'-3}{b'-3}\); the possible \((a,b')\) and the corresponding unrestricted signed lower sums with that same scaling are given in the last column. For \(b'=2\) that column uses \(T(a)\).
+\[
+\begin{array}{c|c|r|l|l}
+ c&A&\text{scale}& \text{scaled }T(0),T(1),\ldots & ((a,b'),\text{scaled sum})\\\hline
+2&6&5&-33,577,1372   &((1,5),478),\ ((2,4),2427)\\
+2&7&5&-258,321,1077  &((2,5),492)\\
+3&6&3&-127,155,572,1015 &((2,4),501),\ ((3,3),1615)\\
+3&7&3&-278,-29,351,733 &((3,4),236)\\
+4&5&1&-30,46,178,349   &((2,3),194),\ ((3,2),349)\\
+4&6&1&-87,-28,86,233,391 &((3,3),204),\ ((4,2),391)\\
+4&7&1&-144,-102,-6,117,240 &((4,3),105)
+\end{array}
+\]
+These are evaluations of the fixed scalar moment (5), not original poset, reference, or cut-profile enumeration. The true ranges in the last column exhaust the needed groups: at \(A=7\) we have \(a=c\); at \(A=6\), \(a=c\) or \(c-1\); and at \(A=5,c=4\) a negative \(B=2\) group has \(e_1,e_2\) present and at most one other \(I\)-exterior (namely \(G\)), yielding \(a=2,3\). Multiplying a signed sequence with one negative-to-positive crossing by a nondecreasing nonnegative retention probability preserves a nonnegative total: bound the factor below on the positive terms and above on the negative ones by one common cutoff probability. Thus the genuinely cut sum is nonnegative for each row and each fixed actual suffix and pair of true inner words.
+
+If the exterior own word starts with a true supported name other than \(e_1\), no exterior-first negative score exists. If it starts with \(e_1\) but its second name is supported instead of \(e_2\), \(B=1\) whenever an exterior is the very first name. Formula (3) shows a negative possibility only at \(c=3,A=7\): all \(c=4\) potentially negative rows have outside prefix order \(e_1,e_2\) and possibly \(G\), which must follow them. At \(c=3,A=7\) we have \((a,b')=(3,4)\). The single-variable lower sequence in \(x_1=f\) (only \(L_1=0\) is needed) is
+\[
+ (-11,260,131,2)/3,\qquad f=0,1,2,3.
+\]
+Sum the true \(x_1=0,\ldots,x_2\) first; the partial sums have one negative-to-positive crossing. The same lower-cut coupling applies with \(t=x_2\). The unrestricted multiplicities at \(f=0,1,2,3\) are \(20,10,4,1\), giving positive lower sum \(2906/3\). This closes the last true order without changing the score.
+
+The positive and signed groups above use a partition by true prefix labels, tails and inner orders. A positive roof-first \(\eta\) placed in such a group is counted only there, not added a second time as a separate positive group. We conclude (1) on the whole original poset in the stated chain subfamily, for every actual \(d\le7\). It does not assert a theorem for two incomparable unsupported names, no shared actual \(G\), or more than two unsupported points, and it does not claim whole frozen-key retirement.
+
+## Original scope, not a complete-key claim
+
+The independent check recovered the exact joint gap count, both same-gap orders, and the monotone retained lower cuts. The signed groups preserve the original labels and true extensions, with no repeated use of the early contributions. The few scalar inequalities used for the parameter \(\theta\) do not scan original configurations.
+
+A native example is one-based cid360/r1, marked strict predecessor masks \((0,0,1,1,3,7,23,55,55)\), literal \(\texttt{012345678}\), followed by actual masks \((9,521,1563)\) for the two unsupported points and \(G\). The true relations \(e_1<e_2<G,\ W<G,\ G\parallel r\) hold. This is a legitimate continuation and not an entire source obligation by itself. The corresponding 52-key mixed-root bank still allows other relations, so this proof does not move its full keys into the paper union.
