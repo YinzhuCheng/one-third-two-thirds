@@ -560,3 +560,9 @@ The [width-five twin theorem](D9_W5_THREE_LEAF_U_ONLY_TWINS_PAPER.md) uses the a
 Exact **+1 key / 2 aliases**, all previously unclassified: phase0 mode0 cid20/r2,r4, true strict masks `(0,0,1,1,1,5,5)`, literals `0123456`, `0123465`; the children share complete lower sets, not necessarily complete upper sets. Delta key/alias `a577418aa0bbc346fd1a7b084d389aa585ee049cc706619513e65ae8c48076e7` / `c57aa94e4eee295aef77a07b7ff50a19943c067ff54e4229bc60539cb599eaba`. This does not cover the native b-only (3,3) twins.
 
 **Current exact grades:** paper **128,467 / 129,695 (99.05316%)**, 231,202 aliases; structured finite **601 / 778**; unclassified **627 / 786**; total non-paper **1,228 / 1,564**. Denominator unchanged.
+
+The [H39/S7/T71 paper comparison](D9_Q9_H39_S7_T71_FIXED_SR_HT_PAPER.md) closes the same fixed native unit bank without assuming v precedes S or T. Its authentic v-late sector retains the separate V factor and its true donor; the independently audited proof accounts for this region rather than borrowing a cutoff from T79.
+
+Exact **+1 key / 1 alias**, prior structured finite: ord987 / cid282 r2, phase0 mode0, raw masks `(0,0,1,1,2,7,7,39,71)`, literal `012345687`. Key/alias `f0b1a8425ea1dd155115f3972d7d0ba2b69b4cc59ae5ac34c0081c2d93eb0954` / `a9fbb30e9ece3c98bf71fa555ea67fed88598576b0e504d4d832225b6b0564a8`.
+
+**Current exact grades:** paper **128,468 / 129,695 (99.05393%)**, 231,203 aliases; structured finite **600 / 777**; unclassified **627 / 786**; total non-paper **1,227 / 1,563**. Denominator unchanged.
