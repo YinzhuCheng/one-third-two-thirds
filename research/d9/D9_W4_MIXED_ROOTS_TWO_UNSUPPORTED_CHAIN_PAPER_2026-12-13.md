@@ -196,3 +196,104 @@ For the supplied calibration \((0,0,1,1,3,7,23,55,183,9,9,91)\), \(c=1\) and the
 
 
 Independent review verified the forced chain of W-supported points, the actual one-point prefix where no such chain is present, and the complete true-prefix weights. In particular, c=5 and a first real cutoff of 6 can genuinely omit one named point; the proof accounts for that case. The fixed-reference paper argument still does not treat a W-supported point above just one of the two unsupported labels.
+
+
+# Unified gate: exactly two unsupported exterior labels
+
+## Main theorem and original hypotheses
+
+Use the true canonical mixed-two-root marked-\(W\) entrance with original fixed reference \(a,b,u,v,W,r,\ldots\) and a genuine marked lower ideal. The fixed roots have
+\[
+ D(u)=D(v)=\{a\},\quad D(r)=\{a,b,u\},\quad D(W)=\{a,b\},\quad r\parallel s,W,\quad W<s.
+\]
+The full real \(v\)-incomparable roof \(H\) consists of 4 through 6 labels above \(b,u\), each at or above an actual root \(r\) or \(s\). Every actual exterior \(E\) is above \(v\). There are exactly two genuine points \(e_1,e_2\in E\) above neither \(r\) nor \(W\). **There is no hypothesis on their true mutual comparison, or on which of them is a predecessor of any actual \(W\)-supported exterior.** In particular, no common supported point above both is needed. D9 is assumed throughout.
+
+Write
+\[
+ I=\{x\in(H\setminus\{r\})\cup E:x\parallel r\},\qquad d=|I|,\qquad c=|I\cap H|.
+\]
+The actual \(r\)-incomparables \(v,W\) are outside \(I\), so \(d\le7\). The point \(s\) and both unsupported names belong to \(I\) (outside points cannot precede \(r\) by idealhood). Thus \(1\le c\le5\). Every member of \(I\setminus H\) other than \(e_1,e_2\) is truly above \(W\), and every member of \(I\cap H\) is truly at or above \(s\). Moreover \(e_i\parallel H\) in the whole actual poset: \(h<e_i\) would give it true \(r/W\) support, whereas \(e_i<h\) would imply \(v<h\).
+
+On the actual full linear-extension law, with the same three original fixed reverse events \(V=[v\prec u],J=[W\prec v],K=[r\prec W]\), the summed score
+\[
+ F_\theta=(11+3\theta)V+9J+7K-(9+\theta),\qquad
+ \theta(1)=2,\ \theta(2)=8/5,\ \theta(3)=4/3,\ \theta(4)=\theta(5)=1,
+ \tag{1}
+\]
+is nonnegative. The coefficient is chosen once from \(c\) in the actual \(P\); no conditioned order modifies it. This excludes strict two-thirds majorities simultaneously for the three original forward directions.
+
+This theorem combines the common-\(G\) and independent-support proofs and adds precisely the cases not covered by those hypotheses. It does not treat three unsupported points or assert full frozen-key retirement.
+
+## 1. Common actual cutoff bookkeeping
+
+Use the real counts of the common-support proof, which have no dependence on a common \(G\) until its later prefix argument. Omit only words with a true \(E\) before \(u\), which have \(V=1\) and positive score. Delete \(a,b,u,v,r,W\) and hold a genuine complete order \(\eta\) of the remaining points. Let \(A,B\) be the actual final insertion gaps of \(r,W\) before their true respective first successors. These are full initial intervals, respecting both genuine orders in a shared gap. The held prefix of length \(A\) is precisely the actual names in \(I\) before the first true \(r\)-successor (or the entire word if no successor), in particular a true lower ideal of the held poset.
+
+When first \(\eta\) is unsupported and \(A>B>0\), we have \(B\le2\), since each of the first \(B\) held names precedes both cutoffs and thus is one of \(e_1,e_2\). The exact joint calculation including optional late \(b\) and real ties is
+\[
+ F_\theta(\eta)=43+22B+\theta(9A+2+B)
+ +\sum_{i=1}^B (4+\min(i,\beta-1))\bigl[\theta(A+B-2i+2)-7(A-B)\bigr],
+\]
+where \(\beta\) is the first actual \(b\)-successor index. For \(A\ge5\) its lower bounds at \(B=1,2\) are
+\[
+ P_1(A)=100-35A+\theta(14A+8),\qquad
+ P_2(A)=241-77A+\theta(20A+14).
+ \tag{2}
+\]
+The common-interval swap when \(A\le B\), the individual check \(A\le4\), and the supported-exterior-first case are nonnegative as in the same paper. For \(c\le3\), \(A\le5\) is already nonnegative, and for \(c=1\) these exterior-first counts are positive at every \(A\le7\).
+
+If \(\eta\) begins with a held roof and \(A>0\), its first roof is in \(I\), hence actually above \(W\) and \(B=0\). For \(f\) held roofs before first \(E\), and \(A\ge f\), its exact score is
+\[
+ \Phi(A,f)=43+21f+\theta\bigl[2+9A-(13+5A)f\bigr]. \tag{3}
+\]
+This is the one \(r,W\) zero-gap tie and the \(W\)-first slots, separately accounting for \(r\) before or after first exterior. If \(f>c\), some early roof lies truly above \(r\), so \(A\le c\) and all \(r\) slots precede first \(E\). The full common-support proof uses only this actual fact and D9 to give each held roof-first word nonnegative for \(c\le4\), including \(A=0\) by the ordinary true late-\(W\) bound. With \(c=5\), \(\theta=1\), that proof still gives nonnegative words at \(A\le5\) (the crude \(77-12(f+1)\) bound), or at \(f\le4\); the only further possible roof-first debt has \(A=6,7\), \(f=5\), and will be included in a complete shuffle group below.
+
+## 2. A true prefix lemma, conditional only on the actual retained names
+
+For a possibly negative \(\eta\) group fix the actual prefix label set before its first \(r\)-successor, its full genuine suffix, and the complete named internal orders of its roof and exterior names. Write \(a,b'\) for these two sizes. Since the prefix is a genuine lower ideal of the held poset, arbitrary legal interleavings inside it restore no lost relation with the suffix. The interleavings are weakly increasing vectors \(0\le x_1\le\cdots\le x_{b'}\le a\), with actual lower cuts \(x_j\ge L_j\) from roof predecessors of each named exterior; no exterior is below a roof because \(v<E\) and \(v\parallel H\). Each present unsupported name has \(L_j=0\).
+
+If the exterior own word starts with both actual unsupported names, sum their first two unrestricted coordinates jointly, keeping the following names in their true order. With \(x_3=t\) fixed when \(b'\ge3\), the lower signed sum is
+\[
+ T_A(t)=P_2(A)+tP_1(A)+\sum_{f=1}^{t}(t-f+1)\Phi(A,f).
+ \tag{4}
+\]
+This is \(B=2\) only for \(x_1=x_2=0\), \(B=1\) for \(x_1=0<x_2\), and genuine roof-first otherwise. If \(b'=2\), the entire sum is \(T_A(a)\). The actual lower cuts on \(x_3,\ldots,x_{b'}\) preserve positive unrestricted signs whenever \(T_A(t)\) has a single crossing from negative to positive. Indeed conditional on the first remaining index \(t\), the feasible retention fraction for later weakly increasing coordinates is nondecreasing: shift the successive coordinates by \(1,2,\ldots\) and couple uniform subsets of their integer intervals by common random priorities as the numerical lower endpoint rises. Coordinatewise values only increase. Comparing this nondecreasing factor at the sign crossing gives a nonnegative cut sum. This is a statement about the raw summed scores of the actual words, not normalized extensions of equal weights. It is exactly the previously proved genuine lower-cut lemma.
+
+For one free unsupported exterior first, with the next exterior a genuine support, \(x_1=0\) gives \(B=1\) and bound \(P_1(A)\) while \(x_1=f\ge1\) gives (3). Hold the true \(x_2\) and combine all \(x_1=0,\ldots,x_2\) instead. The same monotone comparison applies when the resulting partial sums have one negative-to-positive crossing. If there is only one exterior in the prefix, all \(x_1=0,\ldots,a\) occur outright.
+
+## 3. Complete actual case accounting
+
+**\(c=1\).** At \(\theta=2\) the first-exterior bounded score (2) stays positive through \(A=7\), and roof-first is nonnegative. No prefix grouping is needed.
+
+**\(c=2,3\).** The only possibly negative \(A=6\) words have \(B=2\) (the \(B=1\) bound in (2) is positive). Their actual first two held labels are both unsupported, so these labels genuinely belong to the prefix, without any common-successor hypothesis. At \(A=7\) the entire real \(I\) is the prefix, hence both are present again. If their actual exterior order begins with these two names (either legal relative order), use (4) and the old scalar rows:
+\[
+\begin{array}{c|c|c|l}
+ c&A&\text{scale}&((a,b'),\text{scaled true-cut benchmark before restriction})\\\hline
+2&6&5&((1,5),478),((2,4),2427)\\
+2&7&5&((2,5),492)\\
+3&6&3&((2,4),501),((3,3),1615)\\
+3&7&3&((3,4),236).
+\end{array}
+\]
+The scaled \(T\) rows respectively are \((-33,577,1372)\), \((-258,321,1077)\), \((-127,155,572,1015)\), \((-278,-29,351,733)\), displaying the required sign crossing. These scalar moments are independent of what creates the actual lower cuts. Counts of \(a\) listed exhaust the cases since \(A=6\) omits at most one \(I\)-name and \(A=7\) none. If an exterior own order begins with an unsupported name followed by a support before the second unsupported name, \(B=1\) whenever first \(E\) is first held. Only \(c=3,A=7\) can be negative here. The one-coordinate lower sequence is \((-11,260,131,2)/3\); the unrestricted multiplicities at \(f=0,1,2,3\) are \(20,10,4,1\) since \((a,b')=(3,4)\). Its total is \(2906/3>0\), and its partial sums have one negative-to-positive crossing. The one-free-coordinate form of Section 2 applies. A supported exterior first is harmless.
+
+**\(c=4\).** There is at most one W-supported exterior name \(F\) in \(I\), with no assumption on its genuine preconditions. At \(A=5\) negativity requires \(B=2\), so both unsupported names belong to the actual prefix. Its possible \((a,b')\) are \((3,2)\) or \((2,3)\) according as \(F\) is present. Its exterior order for such a group must start with the two unsupported names. Formula (4) gives the same one-crossing scalar terms \((-30,46,178,349)\), with full lower sums \(349\) or \(194\) as before. If \(A=6\) has both unsupported names in the prefix, there are either four roofs and two exterior names, or three roofs and three exterior names. For an exterior order starting with both, (4) gives the old scalar terms \((-87,-28,86,233,391)\), with full lower sums \(391\) or \(204\). At \(A=7\) both unsupported names and \(F\) necessarily belong to the actual prefix; when the outside order begins with both, the analogous terms are \((-144,-102,-6,117,240)\), full sum \(105\).
+
+It remains only the following actual one-free-coordinate groups. In each row the first exterior of the fixed outside order is one of the unsupported names and the next is \(F\); an exterior order beginning with \(F\) can never create negative words. The cases are exhaustive for \(c=4\): at \(A=6\) the prefix omits at most one element of \(I\), hence cannot lack both unsupported names; at \(A=7\) it omits none. If an unsupported name is absent from an \(A=6\) prefix, \(F\) really is present and the outside inner word contains exactly the present unsupported name and \(F\), in their genuine available order.
+\[
+\begin{array}{c|c|c|r}
+ A&(a,b')&\text{pointwise lower values at }x_1=0,\ldots,a
+ &\text{unrestricted signed sum}\\\hline
+ 6&(4,2)&-18,77,55,33,11&460\\
+ 6&(3,3)&-18,77,55,33&480\\
+ 7&(4,3)&-39,81,54,27,0&630
+\end{array}
+\]
+These follow directly from (2)–(3) with \(\theta=1\), taking ordinary shuffle multiplicities \(\binom{a-f+b'-1}{b'-1}\). The partial sums have a single negative-to-positive crossing. The actual cut at \(F\) (and any later cuts) is retained by Section 2, so the corresponding genuine sums are nonnegative. In particular in the formal new case where \(F\) succeeds one fixed unsupported name and not the other, the two possible first unsupported labels are never combined by an assumed symmetry.
+
+**\(c=5\).** There is **no** W-supported exterior in \(I\), since the five genuine roof names and the two unsupported names already use its seven places. At \(A=5,B=2\) both unsupported names are in an otherwise roof prefix; their exact ordinary two-word lower sum is \(T_5(3)=349\). At \(A=6\) either both are included (four roofs, \(T_6(4)=391\)) or exactly one is (five roofs). In the latter case all legal roof/sole-exterior shuffles are actual; the full lower sum is \( -18+77+55+33+11-11=147\). At \(A=7\), five roofs and both actual unsupported names are included, no \(F\) cut exists, and \(T_7(5)=336\). The last roof entry in these actual sums may be negative; these terms are exactly the \(f=5\) held roof-first debts from Section 1, not additional charges. For either relative order of the two unsupported names that truly occurs, the actual groups and weights remain separate.
+
+All groups are indexed by true prefix labels, tails and complete named inner orders. Positive roof-first terms included in their signed prefix group are not also spent elsewhere. The argument combines every required actual order and keeps the same original fixed comparison coefficients throughout the full extension law.
+
+For calibration, the supplied true case with \(F\) above exactly one unsupported point, \((0,0,1,1,3,7,23,55,183,9,9,539)\), lies at \(c=1\). The supplied raw score \(54885>0\) for its original counts is consistent with the fixed \(\theta=2\); no such finite evaluation is used in the theorem.
+
+The independent check confirms that if an actual (A=6) prefix leaves out one of the two named unsupported labels, a supported (F) in that prefix cannot require the absent label. Such a prefix is an actual ideal on its held names. The one freely inserted present unsupported label is still incomparable with all true roof labels; the actual predecessor of (F), if any, remains in its true exterior order, and its actual roof predecessors remain in its true lower cutoff.
