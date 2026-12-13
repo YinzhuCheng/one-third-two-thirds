@@ -36,3 +36,23 @@ The two-sided counting formula is [Kreweras (1965), §2.3.7.1, printed page 56](
 The convention includes \(\binom00=1\): a crossed source and sink can have a length-zero path even though the corresponding nominal interval is empty.
 
 For labels from two independent chains, their joint in-gap order need not be unique. Multiplying two determinants with the same fixed remaining word then discards legal interleavings and does not in general give the true count. Either condition on the actual inserted order of one group and retain its full completion weight, or account for the shared gaps separately. The determinant also does not establish sign of a combination of comparisons and earns no new original proof credit by itself.
+
+## Several independent chains: retain the occupancy marks before coupling
+
+For one chain, give the diagonal step starting in gap \(g\) weight \(z_g\). Path families that exchange tails retain the product of all edge weights, so the same proof gives the chain occupancy generating polynomial
+\[
+D(z)=\det_{i,j} e_{j-i+1}(z_{L_j},\ldots,z_{R_i}),
+\]
+where \(e_d\) is the elementary symmetric polynomial, with the zero-length conventions above. There is one occurrence of \(z_g\) for each chain point in gap \(g\). This is a standard weighted-path determinant; it is also the single-column case of [Gessel and Viennot, §3 Corollary 4](https://people.brandeis.edu/~gessel/homepage/papers/pp.pdf). The unweighted two-boundary formula is written in exactly this orientation in [Pemantle and Wilf (2009), equation (2)](https://www.combinatorics.org/ojs/index.php/eljc/article/download/v16i1r60/pdf#page=2).
+
+Suppose the new labels form several named chains which have no cross-chain relations, with all permissions relative to the same true fixed retained word already included. Write \(D_i(z)=\sum_m d_{i,m}\prod_g z_g^{m_g}\) for each chain. Define
+\[
+E_i(z)=\sum_m d_{i,m}\prod_g z_g^{m_g}/m_g!.
+\]
+With independent unit-rate exponential variables \(Y_g\), the exact total count is
+\[
+Z_\rho=\mathbb E\left[\prod_i E_i(Y)\right].
+\]
+Indeed, for any fixed family of chain occupancies the local number of legal shuffles in a common gap is \((\sum_i m_{i,g})!/\prod_i m_{i,g}!\). The exponential moments contribute the numerator, and the individual normalizations contribute the denominator. More generally, if the gap already contains \(n_g\) fixed old names in a specified order and there is **no further order constraint between that old list and the new names in the same gap**, use independent rate-one gamma variables with shapes \(n_g+1\). The factor is then \((n_g+\sum_i m_{i,g})!/(n_g!\prod_i m_{i,g}!)\), the actual count of interleavings with the old order still fixed. This is the same factorial-weight mechanism as [the joint moments of overlapping gap sets](D9_JOINT_MOMENTS_OF_TRUE_GAPS.md), with the within-chain order already incorporated before taking moments.
+
+If testing two labels from distinct independent chains in one occupied gap, the unmarked multiplicity alone is not the event count. Given its occupancies, project the uniform shuffle onto those two chains. For the \(i\)-th local point of one chain and \(j\)-th local point of the other, the first precedes the second exactly when the first \(i+j-1\) projected positions contain at least \(i\) labels from the first chain. Thus the conditional event ratio is the corresponding hypergeometric tail (it is not generically \(1/2\)). For example, when both chains have length two in the gap, five of the six shuffles place the first point of the first chain before the second point of the second chain. With genuine cross-chain order relations, both the admissible occupancy vectors and the gap orders may shrink, so this product-moment shortcut no longer applies.
