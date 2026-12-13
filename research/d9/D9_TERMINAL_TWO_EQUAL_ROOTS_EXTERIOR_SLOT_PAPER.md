@@ -31,9 +31,15 @@ For the parameter choices above E0≥0 and B0≤0. The lower function is coordin
 
 Each ordered tuple corresponds to a unique occupancy of the nine rank gaps, so E q=d/9 and P(q=0)=8/(d+8). Also the first rank x1 has mean 8/(d+1): express the weakly sorted tuple by the d+1 gaps x1,x2−x1,...,8−xd, which sum to 8 and are symmetric as uniform weak compositions. In particular E k≤8/(d+1). For d=3 it sharpens to E k≤2−1/165 because n≤7 and the all-8 tuple is one of the 165 reference tuples.
 
-For d≥4 with α=0,β=7/2 the reference lower, even paying the possible s-first deduction in every word, is
-   6+2d−36/(d+1)−72/(d+8)>0
-(4/5 at d=4 and increasing). For d=3 with α=0,β=200 use the refined E k; the exact lower is (β−197)/55=3/55>0. Both hold strictly on every real held pair of words, including arbitrary G relations and no assumption on which D labelling precedes b.
+### At least three actual exterior incomparables: one fixed pair
+
+The roof order is unnecessary in this range. Keep only \(\delta_V=3N(v\prec u)-Z\). For the same literal held pair of \(H/G\) and \(D\) orders and every actual \(D\)-slot tuple, the true head contribution is at least \(4+6q-3k\). If \(q>0\), the eight heads before the first exterior give \(4\) and each of the \(3q\) additional true late-\(u\) heads gives \(2\). If \(q=0\) and \(k\ge1\), there are eight early heads and three heads per positive \(v\)-slot up to the first exterior, giving \(4-3k\). The optional late-\(b\) head orders at \(q=k=0\) pay in pairs. In the complementary \(b\)-after-a-\(D\) sector, a true early \(u/v\) exchange contributes one per pair, and each word with late \(u\) contributes two. Thus no root comparison or roof-rank choice is used.
+
+On the actual downward-closed set this lower function is decreasing. The same reference moments and FKG give a mean at least
+\[
+4+\frac{2d}{3}-\frac{24}{d+1}>0\quad(d\ge4).
+\]
+For \(d=3\) the displayed bound is zero; the true roof count \(n\le7\) removes one excess unit of \(k\) at the all-8 reference tuple, improving the bound to \(3/165=1/55>0\). In particular this proves the fixed inverse \(v\prec u\) for arbitrary genuine roofs in this range, including those with private successors on both sides, as long as all roofs are above \(b,u\) and incomparable with \(v\). The smaller \(d\) arguments below have the additional first-root geometry in the theorem.
 
 ## Two true exterior incomparables of (u)
 
