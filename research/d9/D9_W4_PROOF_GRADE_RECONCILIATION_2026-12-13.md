@@ -38,7 +38,7 @@ The remaining v-first rows split into 889 keys / 1,135 aliases, phase-0/mode-1 1
 ## Reproducibility and interpretation
 
 - All normalized original obligations and their aliases (paired catalog) SHA-256: `277fbf6032807f788542e57c95555199a7b04ea7348173e58ea297f598c30d64`.
-- Accepted paper keys with family tags: `632da9e0032b695de1cf0a795b4a62a4719bb4c881efc71ecdadd292ec1a6bb2`; complete original alias payload: `e6bbebfcdd61780d8564aa4788f7d51613ae5767deb40b11e523be7639447000`.
+- Accepted paper keys with family tags: `3405125831e1963fe9d0385e7da03ca2b791547be915acc9f0f38182897a6da0`; complete original alias payload: `e6bbebfcdd61780d8564aa4788f7d51613ae5767deb40b11e523be7639447000`.
 - The complement is the set difference from the above full catalog and exact paper union, whose native family and mode totals are shown here.
 
 The source audit replayed the individual v-first transfers, fifteen two-chain proof batches, and eleven three-leaf proof batches. A remaining key is not a mathematical counterexample, and it does not yet mean that nobody has a paper proof for it. The exact complement identifies the native proof obligation and reference. A further audit grades each complete replacement by whether it eliminates all proof-bearing finite sign checks, still uses a structural finite certificate, or has only the original certificate verified. It does not award a key based on one conditional continuation. In particular the 52-key mixed-root subfamily still requires all genuinely allowed exterior options.
