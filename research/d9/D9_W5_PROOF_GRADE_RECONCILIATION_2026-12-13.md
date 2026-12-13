@@ -34,7 +34,7 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,607 | 0 | 0 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 505 | 905 | 1,113 |
+| two_chain | 1,410 | 465 | 945 | 1,164 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
