@@ -53,3 +53,80 @@ Then \(D(W)=\{a,b\}\), \(D(Z)=\{a,b,v\}\), \(Y>v,W\), \(Y\parallel Z\), and Y ha
 ## Independent source receipt
 
 In the frozen source, require phase 0 and mode 0, ten genuine named elements, the actual prefix `abuv`, normalization by original reference positions, predecessor masks (p_4=p_5=7) and low five bits (23) on (p_6,ldots,p_9). Test actual width three on ({4,6,7,8,9}) after removing the named (s) at position 5. This gives **33 complete new keys, 51 aliases**. The structural predicates exclude each prior credited source family, including the old anchored four-mark gate, whose actual predecessor-containment predicate was independently checked false on every mother key. Exact compact normalized numeric-tuple JSON sorted LF digest: `d97e8faaae0f8c0df32aad5b58c08b0086330ef16f3c4cc217f3f140d8b3fdcd`; phase/cid/ri alias digest `a4c0f871e60aa956efad724f92e42cde1ff490245fd2b91b27fadb32c0556326`. For the representative `(0,778,1)`, masks `(0,0,1,1,7,7,23,23,55,87)` admit the actual antichain at positions `{7,8,9}` after removing (s). No original score sign was used.
+
+## Boundary of the neighboring width gate: a common-tail theorem and a fixed-price obstruction
+
+### Scope and the two fixed prices
+
+Use the true phase-0 mode-0 18-parent structure: Q is the ten-name genuine lower ideal on a,b,u,v and roofs R; D(a)=D(b)=empty, D(u)=D(v)={a}; all roofs are above b,u and incomparable with v. The two actual roots r,s of R have r least in \(R'=R\setminus\{s\}\); width(R)=3 and width(R′)=2. The original global reference fixes b before u before v before r before s, with their strict majority directions assumed in seeking a no-balanced continuation. The branch is literal \(D(W)=\{a,b,u,s\}\), \(W\parallel v\), no other outside point incomparable with v. Since Q+W is a true lower ideal, \(W\parallel R'\). Let \(X\) be an actual minimal outside point not above u; it exists by original strict b-before-u exactly as in the parent memo. It is genuinely above v, incomparable with W and all roof points, and has no true exterior predecessor. The fixed W-before-r reverse orientation is legitimate: original r before s has probability >2/3 and s<W is a real relation, hence \(r<W\) has probability >2/3 as well.
+
+The baseline word score is
+\[
+ F=27[u<b]+20[v<u]+11[r<v]+2[s<r]-20.
+\]
+For any event A adding its centered price means adding \([A]-1/3\) to each full original word. This note shows the W-before-r unit price fails on an entire true poset, and gives a limited positive theorem for the **different** fixed unit price \(F_s=F+[s<r]-1/3\). Neither statement retires all continuations of an original source key.
+
+### Whole true width-four D9 countercontrol to the W unit price
+
+Take exact source phase0 one-based cid787/ri1 with normalized Q masks \((0,0,1,1,7,7,23,23,87,151)\), and append only W=10, X=11 with complete true masks 39,11. Thus D(W)={a,b,u,s} and D(X)={a,b,v}. In \(R'\) the two true branch chains after r are 6<8 and 7<9, with no extra relation; s has no marked roof successor. Degrees in role order are \((1,3,3,9,4,7,6,6,6,6,7,8)\). The antichain \(\{v,W,6,7\}\) and chain cover \((0,2,4,6,8),(1,7,9),(3,11),(5,10)\) verify exact width four. In particular this is not an arbitrary ranking distribution.
+
+Retain the true branch word on R′, delete a,b,u,v and X,s,W. Every one of the \(\binom42=6\) true branch words is equally counted by the following exact root and branch-slot computation, because the actual removed-name incidences to R′ are identical in all six words. Here X,s,W have gaps 0..5; only s<W is imposed among these three. Completion counts preserve exactly the allowed named same-gap orders. Using the analytic counts derived below gives:
+
+| True placement type | Number of three-label placements | Full mass | Raw F | \(W<r\) count |
+|---|---:|---:|---:|---:|
+| X first overall (\(p=0,k=0\)) | 21 | 231 | 153 | 11 |
+| \(p=0,k=1\) | 6 | 66 | -60 | 11 |
+| \(p=0,k=2\) | 1 | 14 | -37 | 14 |
+| \(p\ge1,k=0\) | 35 | 490 | 35 | 0 |
+| \(p\ge1,k=1\) | 50 | 970 | 95 | 0 |
+| \(p\ge1,k=2\) | 55 | 1400 | 210 | 115 |
+| Total per true branch word | | 3171 | 396 | 151 |
+
+Thus on the full original poset \(N=19026\), total F \(=2376\), and \(N(W<r)=906\). The W-unit score has total \(2376+906-19026/3=-3060\), and the largest nonnegative fixed coefficient of the centered W event allowed by this example alone is \(2376/(19026/3-906)=66/151<1/2\). This is incompatibility with demanding the **old local** root-first triple pay by itself at W-price 1, not incompatibility of two whole posets for every coefficient.
+
+Original comparison counts are \(N(a<b)=13356,\ N(b<u)=12474,\ N(u<b)=6552,\ N(u<v)=14616,\ N(v<u)=4410,\ N(v<r)=9306,\ N(r<v)=9720,\ N(r<s)=13590,\ N(s<r)=5436,\ N(r<W)=18120,\ N(W<r)=906\). These follow from the same ordinary retained-order count (or the true ideal recurrence); no abstract completion weights are involved. In particular r-before-W really is strong, but b-before-u and v-before-r are not. The negative score therefore refutes a uniform one-unit bound under the actual structural sector, not the original no-balance conclusion under all fixed strict-majority assumptions. On this example an additional unit of the centered r-before-v event supplies 3378 and makes the W-unit score total 318; that fact does not prove a different universal coefficient.
+
+### Positive common-tail theorem with the original s/r comparison
+
+Assume that every genuine exterior other than W and X is truly above both X and W. Its internal relations and incidences to R′ may be arbitrary, i.e. this does **not** assume an ordinal sum or uniform tails. Then \(b<X\): W and all its true successors are above u, so if b were not a predecessor of X, the original direction b before u would have only the one real blocker a. The complete D(X) is consequently {a,b,v} in this branch. Our claim is
+\[
+ \sum_{\pi\in\operatorname{Ext}(P)} F_s(\pi)\ge0,\qquad F_s=F+[s<r]-1/3.
+\]
+Together with the same fixed original strict-majority comparisons this is a contradiction.
+
+Delete a,b,u,v and X,s,W; fix the complete true retained word on R′ and the other actual exterior names. The former all follow r, and the latter are the actual common successors of X,W. Let n be the number of initial branch names before the first other exterior (or 5 if there is none), so \(0\le n\le5\). Each of X,s,W must be inserted in gaps 0..n; \(s<W\) remains the true order, and s must precede its first actual marked roof successor, if present. These are the only further constraints on their slots: r/W and all branch/W, r/X and all branch/X are true incomparabilities; first true exterior s successors follow W and so are not an extra cutoff before the already fixed first exterior. Thus the legality of the retained skeleton is not changed when clipping s's actual later slots. Every count below is in raw full words with the specified frozen retained word and exactly the actual same-gap orders.
+
+If a placement is X-first (gap p=0 and no s,W before X), a,b,v are forced before X. Either u is in the zero slot (eight actual orders), or u is in the gap directly after X before the next roof (three orders). That next real retained letter after X is necessarily a roof in this scenario, including n=0: s,W both must occur before any other exterior. Hence \(N_0=11\), \(F=1+22[s<r]\). If the placement starts in the roof, let \(k\in\{0,1,2\}\) be the number of s,W actually before X, and p the gap of X. There are \(d=p+k\) roof names before X, the true first v-successor. Let \(\rho\) count s,W before r, exactly the number of s,W in gap 0. The three actual a,b,u orders and eight true zero-slot four-root orders imply \(N_0=8+3d\), with reverse counts
+\[
+ N(u<b)=3+d,\quad N(v<u)=4,\quad N(r<v)=3(d-\rho)_+,\quad
+ N(s<r)=[\rho>0]N_0 .
+\]
+The cutoff r is actual: r is the least in R′ and follows exactly those s,W in gap 0, but it may follow the true v cutoff X. Substitution gives \(F=1+[\rho>0](6d+16)-33\min(d,\rho)\). The count for W<r is \(N_0\) if W is in gap 0, otherwise 0.
+
+Every placement discarded by the real first roof successor of s has s after r: any such successor is in R′ and not r (indeed its branch rank is at least three in this width sector), and s must occur no later than the gap before it. Whenever s is after r, W is also after r and the exact old score is 1, for either X-first or roof-first. Therefore \(F_s=1-N_0/3<0\) in every such clipped placement. Removing these illegal negative placements only increases the true sum. This compares the unnormalized score in the **same** retained word, so no mass ratio or best separate normalization is used.
+
+It remains to sum the enlarged set of slots with no marked cutoff. For p=0, X-first has \(\binom{n+2}{2}\) placements of s<W, exactly n+1 of which have s<r; k=1 has n+1 placements and k=2 one. These give total 3 times \(F_s\)
+\[
+ -8\binom{n+2}{2}+91(n+1)-83.
+\]
+For each \(p=1,\ldots,n\), put \(q=n-p\). In type k the total number of three-label placements is \(M=\binom{p+k}{k}\binom{q+2-k}{2-k}\); those with s before r number \(S=\mathbf1_{k\ge1}\binom{p+k-1}{k-1}\binom{q+2-k}{2-k}\), and those with W before r number \(\mathbf1_{k=2}\). Here \(\rho\le k\le d\), so the total 3 times \(F_s\) is \(M(-5-3(p+k))+(27(p+k)-27)S-99\mathbf1_{k=2}\). This is the same primitive count used in the whole-poset countercontrol with \(F\) instead of \(F_s\).
+
+For clarity one may sum the three types explicitly. Writing \(x=p-1\), the three summands are
+\[
+\begin{aligned}
+ k=0:\;&-(8+3x)\binom{q+2}{2},\\
+ k=1:\;&(q+1)\left(5+7\binom{x}{1}-6\binom{x}{2}\right),\\
+ k=2:\;&-33+75\binom{x}{1}+16\binom{x}{2}-9\binom{x}{3}.
+\end{aligned}
+\]
+Summing by the elementary binomial convolution \(\sum_{x+q=n-1}\binom{x}{i}\binom{q+j}{j}=\binom{n+j}{i+j+1}\) and adding the displayed p=0 term gives the exact enlarged score
+\[
+ \sum F_s=13n+20\binom n2+\binom n3-6\binom n4 .
+\]
+For \(0\le n\le5\) we have \(6\binom n4\le3\binom n3\) and \(\binom n3\le\binom n2\), so this is at least \(13n+18\binom n2\). Thus every actual retained skeleton contributes nonnegatively even after its actual s-slot clipping, and those with n≥1 strictly positively. Legal all-delayed exterior words exist because the entire roof is a true lower ideal within this retained partition, so the full total is in fact strict. Nonnegativity alone suffices against the original strict majority directions.
+
+### Still unproved
+
+This analytic subgate includes arbitrary genuinely common X/W tails, but not a real common-v exterior that succeeds X and is incomparable with W (there can be genuine later W slots past the first such point). It also does not include the single permitted X-exception Y (an early such Y must follow W). The same clipping argument cannot regard these actual extra late slots as absent. No whole normalized source key is credited.
+
+The independent review confirmed the complete original countercontrol and the same-weight common-tail proof. The older three-order local block has total 36 and deficit 24 with every completion satisfying W before r; a unit is necessary for that block alone. The full-poset countercontrol admits at most (66/151) units for this price. These two constraints only refute requiring that local block to be paid by itself, not any possible full-poset fixed comparison combination. No additional source key is credited.
