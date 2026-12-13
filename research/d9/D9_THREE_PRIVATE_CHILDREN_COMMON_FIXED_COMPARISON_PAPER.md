@@ -164,3 +164,10 @@ EFD&(101,180),(102,54),(111,216),(112,36),(121,36),(201,54),(211,36),(001,90),(0
 \end{array}
 \]
 with unlisted differences zero. The contractions, including the negative values above, use only these three abstract role permutations and never a rank profile. No additional anchor or support relation may be inserted or assumed in this symbolic cone.
+
+
+## Original scope and the complete three-minima ledger
+
+The independent native replay uses the complete actual first and second layers, the induced fixed reference `abcdef` with exactly three real a-only children, and every original alias. The actual antichain \(\{b,c,d,e,f\}\) has size five, so these obligations are in the exposed width-five catalog and not width four. The separate older four-mark-anchor cases were already proved and are not added again. The new theorem needs no proof of anchor absence for its mathematics.
+
+This verifies all **236 remaining original obligations / 1,986 aliases** in the exact triple-private scope, disjoint from every prior paper/finite key. Added normalized/full-alias digests `1f8c240c0553796d27cea94071bf08685a88a93953a108b21a03ef643c1a43dc` / `7ee6a84a9bb8a7d1eceb6e5bd7b2643ba7c83f218c9c477628205f8659ddbc32`. Along with the earlier whole-branch results, all **36,607 normalized three-minima obligations / 138,484 raw aliases** in the width-five formal catalog are now paper. Full family digests `c2ab6ab364e80dd4908bf0fb596e4c460b552d07e630a68141eb7c1c64c372f4` / `e1a9f8e7bf9b4435ff833db35c7944a6f3bd8d2cb5d6b8a5eb0a52d1df3450bb`. These are source ledger counts, not frequencies of posets.
