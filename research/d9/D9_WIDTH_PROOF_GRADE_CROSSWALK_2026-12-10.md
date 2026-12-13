@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,058/52,234 verified paper (93.91967%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,062/52,234 verified paper (93.92733%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2104,3 +2104,7 @@ A [width-three true branch](D9_W4_V_FIRST_TRUE_WIDTH_GATE_COMPLETE_CONTINUATION_
 ### Width 4: adjacent true width-three roof gate (+18)
 
 The [complete adjacent-width theorem](D9_W4_V_FIRST_ADJACENT_WIDTH_GATE_COMPLETE_CONTINUATION_PAPER_2026-12-13.md) covers both absence and presence of an actual exceptional exterior, for true width(R)=3 and width(R−s)=2. Width rules out all roof-free exceptional continuations; those with a true r-predecessor reduce to the prior eleven-point theorem. The remaining true s-supported branches and the entire no-W branch keep the full original completion law and an originally fixed comparison score selected only by genuine relations. Independent full-original replay gives 18 whole keys/30 aliases, disjoint from the prior 601, compact sorted tuple JSON LF digest `2d75881033c673f9e01d15991ffe0f38cd752ebc6151d46e93daf794c86d2570`. Active v-first **619/2,501**; width-four paper floor **49,058/52,234 (93.92%)**. The 26 other originals in the 77-key mother gate (true roof width two) are not included.
+
+### Width 4: the middle double-support three-leaf gate (+4)
+
+The [corrected three-leaf fixed guard](D9_W4_THREE_LEAF_MIDDLE_DOUBLE_SUPPORT_FIXED_GUARD_PAPER_2026-12-13.md) uses `D(x)={a,b,u}` and the literal reference `abuvxw`. With weights (1,2,1), the same three original inverse comparisons have total expectation strictly above 4/3. The final genuine order uses the shared smaller-prefix Gamma covariance, not the larger prefix, and its three independently verified raw reserves are 29, 14, and 67/3. Exact source replay: four complete mode-0 keys/aliases, disjoint from the old 49, digest `bd44a398098c637025128f8c617ff32d07698ae34f4d3650776512d12588be6f`. Three_leaf **53/153**; width-four **49,062/52,234 (93.93%)**. Two other actual parent sets for the same x-position are not implied.
