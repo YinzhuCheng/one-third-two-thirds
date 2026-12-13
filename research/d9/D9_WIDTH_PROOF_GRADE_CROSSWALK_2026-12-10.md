@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,112/52,234 verified paper (97.85197%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,122, of which 352 have verified complete structured substitutes and 770 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,487/129,695 verified paper (99.06858%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 582 verified structured finite, 626 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,119/52,234 verified paper (97.86538%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,115, of which 345 have verified complete structured substitutes and 770 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,494/129,695 verified paper (99.07398%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 575 verified structured finite, 626 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2284,3 +2284,9 @@ Exact net **+1 key / 2 aliases**, prior unclassified, native cid9/r3 and cid9/r5
 The [complete audited replacement](D9_V311_A_TWO_FIXED_UNIT_COMPARISONS_PAPER.md) preserves the original fixed unit inverse comparisons u before b and c before r. The two true late marks either force the adverse first-point class to be empty, or are exterior minima whose front moves pay the original signed deficit with disjoint recipient families. The exact shared signed moment and inverse-slot multiplicity replace the final finite signs.
 
 Net **+8 keys / 10 original aliases** in each width, all previously structured finite. Native phase0/mode0 ordinals 331/332/333/340/341/364/366/376/377/400. Full key/alias SHA-256 `205aca82b8fe5331655823e5d5255cdd771096e8c00779acecbfd97a9b530fc4` / `de6c03f5b880c5a352a56fe64ff1b7f0e5e55c0f88351c3cc6046367f521c2be`. Different reference and V311 C keys are not included.
+
+### V311 C: one actual r-successor and the fixed 1:1:2 score
+
+The [complete audited restoration proof](D9_V311_C_TRUE_R_SUCCESSOR_FIXED_112_PAPER.md) keeps the fixed three inverse comparisons v before u, c before v and r before c at weights 1:1:2. Deleting one true named exterior label partitions the original words; restoring its whole actual prefix keeps the original score. The last worst K19 branch has true E mask 47 when the exterior insertion prefix has length eight. Its remaining strict signed margin is 3. No tensor Bernstein sign check remains.
+
+Net **+7 keys / 7 singleton aliases** in each width, all previously structured finite, native phase0/mode0 ordinals 228/230/244/248/250/261/265, literal `01234567`. Full key/alias SHA-256 `af1c5406171c33d2b2955560457316f476274cf5a741a2ee5ae2c104068481df` / `b68dae4e86ebd892e2640d9593e25b419001690a01190257da0cc5cb3d1ff64d`. This is disjoint from the completed V311 A group.
