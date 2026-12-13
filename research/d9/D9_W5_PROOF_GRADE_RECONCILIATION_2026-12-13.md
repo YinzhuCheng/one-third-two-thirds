@@ -606,3 +606,11 @@ Delta key/alias SHA-256 `0e33e9fbf9b7388e185b2aef95af752aafb3646ca6a64ed82097339
 The [independently audited unequal-root proof](D9_Q9_FOUR_FIXED_UNEQUAL_ROOTS_ORD1119_PAPER.md) adds one previously structured key and one original alias in each of widths four and five, native ord1119 = cid323/r1, phase 0 mode 0, literal `012345678`. The real relative releases of u and v determine a new unmatched interval; neither the equal-root geometry nor its canonical outside hypothesis is inherited. The original four unit comparisons remain fixed. Key/alias `bfafd2bd9bbd98397f1c880075c17bf7eb68feb3aae1056d5cf87d46cedac19d` / `13b46277890671f84fe2a5bbb4e0849d61a73b8955dc0ab12841b3d7effed35c`. The other original cid323 references have different banks. This is disjoint from the eight equal-root obligations.
 
 **Current exact grades:** paper **128,478 / 129,695 (99.06164%)**, 231,213 aliases; structured finite **590 / 767**; unclassified **627 / 786**; total non-paper **1,217 / 1,553**. Denominator unchanged.
+
+### True width-five b-only twins, cid9/r3 and cid9/r5
+
+The [complete width-five fixed-comparison proof](D9_W5_THREE_LEAF_B_ONLY_TWINS_FIXED_E_PAPER.md) uses the full original extension law and a true five-antichain to identify the only possible unsupported minimum. If the complete-predecessor label E is present, the native reference determines its early exits or the fixed inverse E before w. The normalized moment bound replaces the old 52-cell sign reduction, and the final explicit one-variable bounds require no sign table. The two independent mathematical corrections are in the final document. This is an alternate fixed exclusion of each original reference, not an identity of scores.
+
+Exact net **+1 key / 2 aliases**, prior unclassified, native cid9/r3 and cid9/r5, phase 0 mode 0, strict masks `(0,0,1,1,1,3,3)`, literals `0123456` and `0123465`. Key/alias SHA-256 `49ac37fc61b06fb17f79a4e797df14895f02cfaf3b87552b25f8f72ba927ecad` / `85919a0bdcf360734a99486dd890ebd4ec208d08d0784e47bb33ffff89831afe`. There is no additional width-four key.
+
+**Current exact grades:** paper **128,479 / 129,695 (99.06242%)**, 231,215 aliases; structured finite **590 / 767**; unclassified **626 / 784**; total non-paper **1,216 / 1,551**. Denominator unchanged.
