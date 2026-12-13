@@ -1,4 +1,4 @@
-# Two fixed comparisons when the actual sole roof root precedes v
+# The actual sole roof root: fixed comparison mechanisms for both references
 
 **True scope.** P is D9, with actual minima a,b, complete strict \(D(u)=D(v)=\{a\}\). The actual ideal \(K_v=P\setminus U(v)\) consists of a,b,u,v and the real roof H, every roof incomparable with v. H has one true minimal element W with complete \(D(W)=\{a,b\}\), so every other real roof is genuinely above W. Nothing assumes that it is above u. All actual exteriors lie above v. Fix original reference \(a\prec b\prec u\prec W\prec v\). Define the two real inverses \(A=[v<W]\), \(B=[W<u]\). Then the original uniform true extension law satisfies
 \[
@@ -124,3 +124,33 @@ For an exterior-first debt use the same lower \(F_s(L)+14\min(0,V_s(L+1))\), sin
 For repayment put the first selected roof after \(j\) of the initial E's, for each \(2\le j\le10\); put the other three in weak ordered slots from \(j\) through eleven. All \(\binom{14-j}{3}\) choices are legal: they come before any remaining roof and before every potentially obstructing successor, since the residual first eleven labels are E's genuinely incomparable with the selected roofs. Tied positions keep the actual internal order. Each such placement gives W cap \(j\) with lower at least \(F_s(j)\); no u-late group owes at these caps. Their sum is \(21836.28\), larger than the debt. The donor begins with at least two E's, never with E followed by a roof as in the roof cross-type repayment. The first four identities and their internal order are recovered from the donor, so disjointness holds even when the four roofs are not a chain. All arithmetic here is from the displayed polynomials and binomial counts, not a scan of cutoff configurations.
 
 This independently audited extension retains the same proof architecture as in D12 and D16. The new ingredient is a joint move of several actual roof labels, not new per-word comparison weights. It proves only the same fixed-reference sole-root structure.
+
+
+## A single weak-slot comparison supersedes the separate late-debt bounds through D20
+
+The same sole-root orientation \(a\prec b\prec u\prec W\prec v\) can be excluded throughout this true structural family at maximum incomparability degree twenty. The [monotone acceptance lemma for the first rank of a weak tuple](TERMINAL_COMMON_FIRST_SUCCESSOR_FIXED_COMPARISON.md#the-weak-slot-inequality) removes the need to match specific late debts to specific early slots. The D12–D17 calculations above are illustrations of legal joint reinsertions, not additional proof dependencies for the following statement.
+
+Use the same \(A,C,H',E,G\). When \(|H'|\le3\) use \(s=5/2\) in \(\delta(A)+s\delta(C)\). The roof lower is positive for \(j\le3\), the exterior endpoint \(F_s(18)=42\), and \(V_s(19)=25.5\); concavity and the initial values give positive exterior bounds throughout the allowed intervals. When \(|E|\le1\) use \(s=5\). The roof lower is then constant \(15\), and the exterior W cap is at most one (two actual slots if u splits it), again nonnegative. For all other \(P\), fix \(s=303/100\).
+
+**Roof-first words.** Delete the first two actual E-labels, keep their same literal internal order, and fix the complete residual word. These E-labels have no retained predecessor: neither a roof nor a G can lie below them, and all surviving E's come after them in the actual E-order being held. The true weak slots satisfy only their genuine upper cutoffs and the requirement to precede surviving E's. At any legal restored rank, the preceding retained labels are truly incomparable with that E-label, with W one further incomparable. Thus all ranks are at most nineteen. In a group with roof-first words the residual begins with a roof, and restricting the first rank to \(t\ge1\) preserves exactly this type. The actual domain is downward closed in the resulting shifted weak-slot box. If the real residual has \(r\) initial roofs, the true v cap is \(\min(t,r)\). Since \(R_s\) decreases, the lower is at least \(R_s(t)\). This has a single sign change from nonnegative to nonpositive. The unrestricted signed sum with the two genuine slots, scaled by \(100\), is
+\[
+ \sum_{t=1}^{19}(20-t)(1500-197t)=22990>0 .
+\]
+The downward acceptance comparison therefore proves the required nonnegativity for this sector, without taking a donor from the other sector.
+
+**Exterior-first words.** A debt is possible only when the true W cap is at least eleven. Delete the first four genuine \(H'\)-labels and hold their literal internal order and the full residual. If the group can owe, that residual starts with at least eleven true E-labels. The chosen labels have no retained predecessors; retain their true upper cutoffs and the requirement to precede all surviving roofs. In a genuine placement every earlier retained name is incomparable with the restored roof, as is \(v\), so the real weak slots have cap nineteen. Restrict to first rank \(t\ge2\); a word of this type at rank one was already nonnegative. Rank zero is roof-first and was not included. The shifted domain is again downward closed and the outer and roof calculations do not use the same words.
+
+For the scaled price write
+\[
+ F_{100}(l)=1500+891l-103l^2,\qquad
+ V_{100}(p)=703+600p-103p(p+1)/2 .
+\]
+There are at most seventeen true positive u positions. With \(l=\min(t,18)\), the lower
+\[
+ f(t)=F_{100}(l)+17\min(0,V_{100}(l+1))
+\]
+is nonnegative through rank ten and then strictly decreasing when negative. The actual W cap is clipped further by the number of initial E's of the held residual (at least eleven in an adverse group); this clipping cannot decrease its signed lower. The unrestricted four-slot sum is
+\[
+ \sum_{t=2}^{19}\binom{22-t}{3} f(t)=1007345>0.
+\]
+The same acceptance lemma proves the exterior-first sector. The comparisons, label identities, and slot masses are the original ones throughout. This is a conditional structural proof through D20; it does not classify arbitrary posets of that degree.
