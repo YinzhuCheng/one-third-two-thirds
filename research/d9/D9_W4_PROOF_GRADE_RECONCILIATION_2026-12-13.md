@@ -560,3 +560,11 @@ The [u-only plus double-support child theorem](D9_W4_THREE_LEAF_U_CHILD_DOUBLE_S
 Exact **+2 keys / 2 aliases**, both formerly unclassified: phase0 mode0 cid21/r2,r4, literals `0123456`, `0123465`, strict masks `(0,0,1,1,1,5,7)`. The different real predecessor sets mean these two literal orientations do not normalize together. Delta hashes `4d9510e2d7efb458e9d7bf3607703970a0394d718dc39f7a837131ea2366b791` / `0f942e521d76f2f7d86eb704b076913bf054321ad3fa0efe9a07352d3f3d2a30`. No transfer to W5: the actual width-four four-antichain supports the true exterior gate.
 
 **Current exact grades:** paper **51,082 / 52,234 (97.79454%)**, 58,830 aliases; structured finite **378 / 454**; unclassified **774 / 954**; total non-paper **1,152 / 1,408**. Denominator unchanged. Width-four three-leaf residual **4 keys / 4 aliases** (the remaining masks are (3,5) and (3,7)).
+
+### b-only child plus double-support child
+
+The [next unequal-predecessor theorem](D9_W4_THREE_LEAF_B_CHILD_DOUBLE_SUPPORT_FORK_PAPER.md) keeps the same original symmetric score in the two true orders u<x and x<u. In the latter order b<x<u, so the b-inverse contributes no positive mass. The same-word early region nonetheless pays the possible debt in the other true order. Independent review re-expanded all six raw polynomials and their fixed endpoint coefficients without scanning actual cutoff configurations.
+
+Exact **+2 keys / 2 aliases**, both formerly unclassified: phase0 mode0 cid11/r2,r4, literals `0123456`, `0123465`, strict masks `(0,0,1,1,1,3,7)`. Delta hashes `2577aeb4e7b15fcc3ebe2b1f7735d44626fbacbed035f624ee9be653df850d1c` / `fda557d517b1e5eedc59eca9a7e64b3567269c30c6d11add20fddff440d8d8d1`. The width-four exterior support does not follow at width five.
+
+**Current exact grades:** paper **51,084 / 52,234 (97.79837%)**, 58,832 aliases; structured finite **378 / 454**; unclassified **772 / 952**; total non-paper **1,150 / 1,406**. Denominator unchanged. Width-four three-leaf residual **2 keys / 2 aliases**, both true (3,5) forks.
