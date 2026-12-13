@@ -483,3 +483,13 @@ Independent replay, key / alias SHA-256:
 - Structured finite: `3dc69c3573b652bb3863f9b64c0e8535ba5f21f030c4d72ef0f782641fbc1e3f` / `b1bdd23ec61bd0eb804cd514db050260db155f5baa921f356051f4798ec87622`.
 - Unclassified: `c3be3d17ef8a7b52c890ca7731c8b11b9436f9193b81e4254b89ce530ddb0df0` / `55925dd49dadc75c5faec2f3ff38e0ddd4c9343492e35b2deb644940323b81ca`.
 - Non-paper: `63fa601b71dc4a5bdcb328707bea94743f209584b198a9d0683ea0da7295ef4f` / `3b5f0ddc9e21939e5e0d95f90dc875bf917e322d5b9d8c53551ebb5fd277738b`.
+
+## Six actual terminal roof points, both roots with a private roof successor
+
+The [complete six-roof theorem](D9_TERMINAL_TWO_EQUAL_ROOTS_EXTERIOR_SLOT_PAPER.md#complete-six-roof-terminal-theorem) now treats all genuine continuations. In \(d=2\), the proof first separates the actual comparability of the two exterior labels that miss \(u\), then the true minimal successor support. At the last comparable entrances, genuine earliest successor labels and their roof roots are fixed from \(P\); high-slot and low-slot payments are disjoint on the same original law. The remaining \(d\) ranges use the already audited head and terminal lemmas. The two original inverse events remain \(u\prec b\) and \(v\prec u\). The type of true support determines their fixed weighting before counting; no weight is chosen per extension.
+
+Here actual mode 1 fixes the whole true \(K_v\), not a visible prefix. The exact native order in every alias has \(b\prec_T u\prec_T v\), and each of the two actual roof roots has a genuine private roof successor. This is the entire six-roof subfamily of the original two-private terminal entrance: cid770/r5; 810/r2; 811/r2; 814/r1; 817/r4; 819/r2; 821/r1,r2. Net **7 keys / 8 aliases**, all previously unclassified, disjoint from the earlier 1/2 with four roofs and 5/7 with five roofs. Exact key/alias delta: `21bcac567a364e496594255206e70ba9c198f36c71361e6bbba214651b5729b7` / `c41639c94345ed7ade0a28d1362bea8a57449de15f8382450ccc8d13ab199c7a`.
+
+**This completes all 13 original keys / 17 aliases of this one terminal two-private entrance in each width.** It does not close unrelated terminal entrances or the complete width.
+
+**Current exact grades:** paper **128,372 / 129,695 (98.97991%)**, 231,099 aliases; structured finite **608 / 785**; unclassified **715 / 882**; total non-paper **1,323 / 1,667**. Denominator unchanged.
