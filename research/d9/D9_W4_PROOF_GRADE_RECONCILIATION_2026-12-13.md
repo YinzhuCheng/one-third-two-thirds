@@ -583,4 +583,4 @@ The [fixed unit-pair H15 theorem](D9_Q9_H15_FIXED_SR_HT_PAPER.md) proves the exa
 
 Exactly **+6 keys / 6 singleton aliases**, all previously structured finite. Normalized/alias digests `2b9c37731c4ec211938ec972e52753ca3bc04eb7ed5314b6e3972325bcd4b579` / `14432a738593466c55f1371e6d8ab913a7cf297496b35f653283151a349f3fc3`.
 
-**Current exact grades:** paper **51,092 / 52,234 (97.81369%)**, 58,840 aliases; structured finite **372 / 448**; unclassified **770 / 950**; total non-paper **1,142 / 1,398**. Denominator unchanged.
+**Current exact grades:** paper **51,092 / 52,234 (97.81368%)**, 58,840 aliases; structured finite **372 / 448**; unclassified **770 / 950**; total non-paper **1,142 / 1,398**. Denominator unchanged.
