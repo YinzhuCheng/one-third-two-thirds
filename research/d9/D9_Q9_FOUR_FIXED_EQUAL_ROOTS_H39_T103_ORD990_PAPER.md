@@ -1,0 +1,79 @@
+# Equal-root Q9, true H39/T103: fixed four-event paper replacement
+
+**Independently audited for ord990 / cid284 r1.** Use the true nine-mark ideal \(a,b,u,v,c,r,s,H,T\) with complete strict masks \((0,0,1,1,2,7,7,39,103)\), D9, all actual exterior above a, and the true source guarantee every exterior is above c,r, or s. The literal \(012345678\) fixes the four actual comparisons \(v<u,c<v,r<c,s<r\) as inverses. Prove
+\[
+\Delta=3([v<u]+[c<v]+[r<c]+[s<r])-4
+\quad\hbox{has}\quad E\Delta>0
+\]
+in the full original uniform extension law. Native common first-support and no-terminal scope are in the independent roster. In this variant H follows r alone among the scored roots, T true follows **both** r and s but not H or v, and v is independently inserted once its real exterior and a are fixed.
+
+## Genuine conditional volumes
+
+Condition on a full true exterior word and use the common exponential spacings via homogeneous integration. Each exact low order with \(j\) marks before the first actual gap \(\xi\) has weight \(E(\xi^j/j!)=1\). True upper excess caps \(C,V,R,S,H,T\), of respective shapes \(c,v,\rho,s,h,\tau\), are common nested gap prefixes. True D9 budgets are \(c,v\le2,\ s,h\le5,\ \tau\le6\); \(R\le H,T,\ S\le T\) by actual parenthood. We use exact nested prefix moments \(E[X_1\cdots X_j]=\prod_{i=1}^j(x_i+i-1)\) for increasing shapes, or equivalent expansion into positive monomials of the real exponential gaps.
+
+Low signed coefficients come from the exact legal low orders: award 3 for each fixed inverse already decided true by the low order and subtract 4 per low word, adding high-high successes later. These are small fixed comparisons, not exterior sign profiles. In the true s-first chart the only negative is J71 (\(-3\)); in the true r-first chart they are J39,J63,J167,J175,J191 (\(-3,-22,-3,-2,-18\)); in c-first the negative rows are J19,J23,J31,J63,J191 (\(-3,-6,-23,-22,-18\)). All masks are decimal in the held raw order. Useful donors are J87 18, J95 56, J111 38, J127 111, J239 36, J255 201, J383 212, J511 673. Additional high-high \(s<r\) bonuses in J19,J23,J31 are respectively 9,18,60; these come from true low counts 3,6,20. All the listed numbers can be obtained by appending each admissible low mark once its full predecessors are present.
+
+### Two reusable r-low debts
+
+Write \(F(S,T)=ST-S^2/2\) for the genuine high s-before-T volume. In J63, C,V,R low and H,T high, true H is independent of the remaining s,T comparison, so its actual volume is \(HF(S,T)\). It is paid by J127's true \(111HT\) since \(22E[HF(S,T)]\le110EHT\). To verify the ratio bound 5, if \(H\le S\le T\) use the exact ratio \((s+1)(1-s/[2(\tau+1)])\) (trivial for \(s\le4\), and \(\tau\le6\) when \(s=5\)). If \(S\le H\le T\), the exact ratio is affine in \(1/h\) and lies between the preceding equal-shape ratio and its limit \(s[1-(s-1)/(2(\tau+1))]\le s\) (zero shape contributes no debt). If \(H\ge T\), the ratio is \(\frac{h+2}{h+1}s[1-(s-1)/(2\tau)]\le5\): for \(s\ge3\) use \(h\ge\tau\), yielding \(\le s\); for \(s\le2\), direct \(3\) bound is enough. J191 has \(F(S,T)\) only and debt \(18EF\le90ET\); J255's true \(201ET\) leaves \(111ET\).
+
+### s-first and r-first
+
+Partition the actual first exterior by c-support, then r-support, then s-support (overlapping supports are not counted twice). For s-first, J71's debt is only \(3E[C F_4]\), where \(F_4\) is the actual degree-four high volume of r,v,H,T; their windows do not depend on high c. Actual J87, with c low, contributes \(18EF_4\), paying the tilt cost because \(c\le2\). All other unresolved wins are bonuses, and J511 strict.
+
+For r-first, keep the r-low donors above, and compare J39 (H high) and J167 (H low). The remaining actual c/v signed summand on their independent true intervals is \(-3CV+9\int_0^V\min(C,z)dz\), multiplied by \(F_3=HF(S,T)\) or \(F_2=F(S,T)\) respectively. For \(C\le V\) this is pointwise nonnegative. For \(V\le C\), the only unequal nonzero shapes are \(v=1,c=2\). Write \(V=X,C=X+Y\), with X,Y independent unit gaps; the signed factor is \(1.5X^2-3XY\). For any actual preparatory monomial, with exponents \(i,j\) in X,Y and \(i+j\le3\), its negative expectation relative to multiplier \(C\) is at most
+\[
+\frac{1.5(1+i)(2j-i)}{2+i+j}\le9/5 .
+\]
+The last bound follows by maximizing j at \(3-i\), yielding largest value \(9/5\) at i=0,1; other i are nonpositive (a smaller maximum for degree two is not needed). Thus J39 costs at most \((9/5) E[CHF(S,T)]\le(72/5)ECHT\), paid by J111 (38 units). J167 together with J175 costs at most \((9/5+2)E[CF(S,T)]\le(133/5)ECT\), paid by J239 (36 units). All these donor roles are distinct and J511 remains.
+
+## c-first: common equal-release swap plus true one-sided shoulder
+
+True a,b,c are low. The two r-low debts are paid as above, leaving \(111ET\). Set
+\[
+I_R=\int_0^R (H-x)(T-x)dx .
+\]
+The true s-low donors J95/J87 give \(56 E I_R+18E(VI_R)\), respectively v low/high. J383 (only H high) gives \(212EH\), and J511 gives 673.
+
+Consider all actual high r,s,H,T rows. R and S have *the same actual lower endpoint* (u if high, zero otherwise); H releases at r and T at \(\max(r,s)\). On the shared cap subinterval up to \(M=\min(R,S)\), pair r and s by swapping their true coordinates, before integrating H. For J31 (u,v low), the bad half \(r<s=x\) and its good image have combined factor
+\[
+(T-x)[-23(H-r)+37(H-x)] .
+\]
+Integrate r from 0 to x, getting \(x(T-x)(14H-25.5x)\). Under density \(x(T-x)\) on \([0,M]\), the mean x is at most \(2M/3\), by comparison with density x. Since \(H\ge M\) and \(\int_0^M x(T-x)dx\le I_R\), this paired net costs at most \(3R I_R\). The last integral comparison follows using H≥M, R≥M: \(\int_0^M (M-x)(T-x)dx=TM^2/2-M^3/6\), larger than the \(x(T-x)\) integral. For J23 the paired factors \(-6(H-r)+12(H-x)\) integrate to \(x(T-x)(6H-9x)\ge0\) in the same weighted mean; v is an independent true cofactor. For J19 fix u before both roots, shift all endpoints by actual u, and apply the same calculation with \(-3,+6\) (half as large); the positive \(v<u\) bonus may be omitted. J27 has positive baseline. Unpaired \(r>S\) wins the root event, making all these low combined rows nonnegative. This swap is only in the shared admissible region and changes H's exact allowed length, which was explicitly counted.
+
+The sole genuine adverse shoulder is \(S>R,\ s>R\). Put \(X=R\), and \(A=H-R,\ B=T-R,\ D=S-R\), now positive gap prefixes measured beyond R, independent of the initial X. For this proof only write \(A_0=h-\rho,\ B_0=\tau-\rho,\ D_0=s-\rho\) for their true shapes (\(D_0>0\)). The true tail integral is \(F'=DB-D^2/2\), with mean \(f=D_0(B_0+(1-D_0)/2)\). Its weighted deficit is at most
+\[
+E\big[(23 H_X+6V H_X+3V H_{Xr})F'\big],\qquad
+H_X=AX+X^2/2,\quad H_{Xr}=AX^2/2+X^3/6.
+\tag{*}
+\]
+For J19 this only enlarges u's legal insertion volume by capping it at actual r, on the negative region, without changing a score. The actual reserve for (*) is \(673+212 h+111\tau+56EI_R+18E(V I_R)-3E(XI_R)\). Here
+\[
+I_R=XAB+X^2(A+B)/2+X^3/3.
+\]
+
+### Scalar proof of the common shoulder inequality
+
+Write \(r=\rho\) only in the following degree arithmetic. If \(V\le R\), then \(E[V X^j]=v(r+1)_j\), where \((x)_j\) is the rising factorial. For the unweighted moment use \(E X^j=(r)_j\). Also \(E[AB]=A_0B_0+\min(A_0,B_0)\), and \(E[AF']\le(A_0+2)f\). Therefore (*) costs no more than
+\[
+\begin{split}
+f\big[
+&23(r(A_0+2)+(r)_2/2)\\
+&+6v((r+1)(A_0+2)+(r+1)_2/2)\\
+&+3v((r+1)_2(A_0+2)/2+(r+1)_3/6)\big].
+\end{split}
+\tag{**}
+\]
+The positive reserve above is exact (use the same moments in \(I_R\)). Its \(AB\) coefficient after the negative pairing charge is \(r[56-3(r+1)]+18v(r+1)>0\).
+
+Increase \(D_0\) for the debt only to \(\min(B_0,5-r)\). On \(0\le B_0\le5-r\), the resulting net is concave: the donor is affine plus a nonnegative multiple of \(\min(A_0,B_0)\), and the cost f is convex quadratic. On \(5-r\le B_0\le6-r\) the cost is affine instead and the same concavity holds. It suffices to check \(B_0=0,5-r,6-r\); zero is automatically positive. At the other endpoints \(A_0\le5-r\le B_0\), so the net is affine in \(A_0\), and in v for each fixed \(A_0\). Thus take \(A_0=0,5-r\) and \(v=0,\min(r,2)\). No sign over a genuine cutoff-profile grid is used.
+
+For \(2\le r\le4\), put \(x=r-2\in[0,2]\). Substituting these affine degree endpoints into the displayed reserve and (**) yields a common coefficient lower bound, in increasing powers of x, of
+\[
+(270,\ 600,\ 115,\ -146,\ -14,\ -1/2).
+\]
+For reproducibility the exact extrema can be bounded directly by expanding the positive reserve \(673+212(A_0+r)+111(B_0+r)+56EI_R+18E(VI_R)-3E(XI_R)\) using \(E AB=A_0(B_0+1)\), and subtracting (**) with \(D_0=5-r\). Across the two \(v=0\) endpoints and two \(v=2\) endpoints in each of \(A_0,B_0\), the actual minimal coefficients are \(270,\ 608+1/3,\ 115+1/4,\ -145-5/6,\ -13.75,\ -1/2\) separately. Consequently the net is at least \(270+600x-237x^2\ge270+126x>0\). If \(r=1,v\le1\), the two nonzero endpoint net functions are \(1026+279A_0+v(-360+24A_0)\) at \(B_0=4\) and \(908+237A_0+v(-594-24A_0)\) at \(B_0=5\), both at least 314.
+
+The only true case \(V>R\) with nonzero R high is \(r=1,v=2\); then \(V=X+Y\) with Y exactly the first independent post-R unit gap. Take the previous v=1 bound and add extra true donor \(18E(Y I_R)\), and charge extra debt \(9[E(YAF')+E(YF')]\), by \(E X=1,E X^2=2,E X^3=6\). Here \(E(YF')=(D_0+1)(B_0+1-D_0/2)\), \(E(YAF')\le(A_0+3)E(YF')\) for \(A_0\ge1\), and zero when \(A_0=0\). The donor \(E(Y I_R)\) is \(B_0+3\) if \(A_0=0\), and otherwise \((\min(A_0,B_0)+1)(\max(A_0,B_0)+2)+A_0+B_0+4\), by genuine nested moments. Enlarge \(D_0\) to \(\min(B_0,4)\); the same concavity reduces to \(B_0=1,4,5\) (positive debt required \(B_0\ge1\)). At these degrees the respective net lower values when \(A_0=0\) are \(1344,657,278\), and for \(1\le A_0\le4\) the exact resulting affine expressions are \(1439+382A_0,\ 378+294A_0,\ -118+177A_0\); all are at least 59. If \(r=0\) the entire high-R shoulder is absent. These are scalar moment endpoints after the true swap and one-sided integration, not a residual configuration-sign certificate.
+
+This proves the same four fixed unit comparisons in all genuine first-exterior charts. The other marked roof variants differ in real v-parenthood or wait for H; they are not claimed by this subtype.
