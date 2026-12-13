@@ -455,3 +455,11 @@ Two additional original phase-2 aliases (cid3/r3,r6) use [exact zero-core moment
 The net **6 singleton source keys / 6 original aliases** are from the previously unclassified grade and disjoint from the earlier variants.
 
 **Current exact grades:** paper **128,360 / 129,695 (98.97066%)**, 231,086 aliases; structured finite **611 / 788**; unclassified **724 / 892**; total non-paper **1,335 / 1,680**. Denominator unchanged.
+
+## Three additional raw39 originals with true r-and-v support allowed
+
+The [corrected and independently audited fixed comparison theorem](D9_TWO_CHAIN_W13_T_W_OR_RV_FIXED_COMPARISONS_PAPER.md) uses \(2,1,2,1\) on \(c\prec R,W\prec c,v\prec u,t\prec W\). Its other actual \(K_c\) roofs truly follow \(t\), \(W\), or both \(R\) and \(v\). The seven-label law when the first exterior waits for \(t\) is a bijective description of that disjoint original population, not a second score for the same word. At first \(R,v\) support the corrected ordered cap endpoint remains strictly positive. A minimal genuine omitted roof outside those three supports is R-only and v-free (or would contradict the genuine two-root entrance); complete mask at most 39 would legally preempt the actual first nonhead at mask 47.
+
+Exact **3 singleton keys / 3 aliases**, all previously structured finite, cid331/r1,r7,r3; original references \(012354678,012354687,012354867\) have the required four fixed directions. This is an alternate fixed bank on the original extension law. The earlier higher-mask variants and the opposite reference do not enter this increment. Delta hashes: `5cc072619ea1b5ab20485424386191860575eb6564adbe36ffc836a4e582cd7b` / `7f30d40f55dd289406ded12a3fc3e5c4722ef5bf670478da448fa276564ba71f`.
+
+**Current exact grades:** paper **128,363 / 129,695 (98.97298%)**, 231,089 aliases; structured finite **608 / 785**; unclassified **724 / 892**; total non-paper **1,332 / 1,677**. Denominator unchanged.
