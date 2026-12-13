@@ -568,3 +568,11 @@ The [next unequal-predecessor theorem](D9_W4_THREE_LEAF_B_CHILD_DOUBLE_SUPPORT_F
 Exact **+2 keys / 2 aliases**, both formerly unclassified: phase0 mode0 cid11/r2,r4, literals `0123456`, `0123465`, strict masks `(0,0,1,1,1,3,7)`. Delta hashes `2577aeb4e7b15fcc3ebe2b1f7735d44626fbacbed035f624ee9be653df850d1c` / `fda557d517b1e5eedc59eca9a7e64b3567269c30c6d11add20fddff440d8d8d1`. The width-four exterior support does not follow at width five.
 
 **Current exact grades:** paper **51,084 / 52,234 (97.79837%)**, 58,832 aliases; structured finite **378 / 454**; unclassified **772 / 952**; total non-paper **1,150 / 1,406**. Denominator unchanged. Width-four three-leaf residual **2 keys / 2 aliases**, both true (3,5) forks.
+
+### Width-four original three-leaf family: complete pure-paper coverage
+
+The [common two-child theorem](D9_W4_THREE_LEAF_TWO_CHILD_FIXED_COMPARISON_THEOREM.md) absorbs the four double-child patterns. For the last (3,5) fork, the two missing head relations determine three disjoint real orders. The aligned branch uses the already proved low-cutoff twin inequality; the other branches use the already proved positive conditional half of each unequal-parent proof. No additional sign arithmetic is needed. Both proof and original-key mapping were independently checked.
+
+Exact net **+2 keys / 2 aliases**, old unclassified: phase0 mode0 cid10/r2,r4, literals `0123456`, `0123465`, raw strict masks `(0,0,1,1,1,3,5)`. Delta hashes `4bda8916c892192a9cb43e1d5662776e5e6f2fb5fa83c41cf6880b9ad58a58ab` / `5645f3ff54c1191d7f16124c1c1765360e073551442653febeb67187daf7be0a`. The exact accepted **width-four formal three-leaf catalog has 153 / 153 paper keys**, including modes 0 and 1. This is not an assertion about any differently defined family, or about the width-five counterparts.
+
+**Current exact grades:** paper **51,086 / 52,234 (97.80220%)**, 58,834 aliases; structured finite **378 / 454**; unclassified **770 / 950**; total non-paper **1,148 / 1,404**. Denominator unchanged. Whole paper hash `5a150053d3a66a46fd601c870a77d9f5a6493da25b49bb27b9dedfcc9e4df2bf` / `fd1b93f1a6f61242f8410b012113379122036445afbacb75f0aa8cc6081a72ce`.
