@@ -422,3 +422,11 @@ The [analytic ordinal estimate](D9_LATER_PHASE_ORDINAL_INSERTION_DEBT_PAPER.md) 
 Net **2 originally unclassified singleton keys / 2 aliases**, phase-2 cid2/r1,r4. Delta keys/aliases: `50f5d98a9ddd77ab4b18022c9bc5cd4f26708cd7d88e26b4d20d97a8b2f3cab2` / `865d4fc818f6d1cd3d54f6ec68ca6e8ad3aab32a58fa847c7bd3060e1c2fa1e5`.
 
 **Current exact grades:** paper **50,985 / 52,234 (97.60884%)**, 58,724 aliases; structured finite **390 / 467**; unclassified **859 / 1,047**; total non-paper **1,249 / 1,514**. Denominator unchanged.
+
+## The same ordinal comparison under the extra true release (distinct source)
+
+The [second analytic ordinal estimate](D9_LATER_PHASE_MASK15_TWIN_ORDINAL_DEBT_PAPER.md) keeps the same original twin-difference unit bank, now with actual label 7 requiring label 2 as well. For the three genuine zero-core orders, the two actual pre-2 extra placements contribute only where they truly exist. After identical true-prefix cancellation and the physical same-slot order bonus, each remaining signed debt is bounded by an affine sequence, with explicit quadratic estimates instead of the inherited table. This proves the two original references with masks ending in 15, not the earlier weighted score on those masks.
+
+Net **2 originally unclassified singleton keys / 2 aliases**, phase-2 cid3/r1 and r4, in both widths. Exact key/alias hashes: `5da25c39238dd409e6c9390f4709b004f131732ee57b9580a265d36c42ccc30b` / `8d8aa611f413f9b06632746eae05bba70dc8b20b85821b21045a2b977a7a6988`.
+
+**Current exact grades:** paper **50,987 / 52,234 (97.61267%)**, 58,726 aliases; structured finite **390 / 467**; unclassified **857 / 1,045**; total non-paper **1,247 / 1,512**. Denominator unchanged.
