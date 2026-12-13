@@ -119,3 +119,15 @@ Using (6) and \(s^2\le Cs\) its integral is at least
 The genuine tilt from \(C J'_1\) gives C shape at least 7 and the true increment v shape at most 4 (real gap count at most three by ranks, plus at most one from y). Dropping the nonnegative u term gives strict positivity.
 
 All components use only genuine fixed retained orders and the same original weighted signed comparison. Summing proves the theorem. No full-window, cap-profile or ancestor-extension sign scan is an input. Native (2,0) coverage/replay remains separately necessary before adding formal keys.
+
+
+## Actual countercontrols for the old comparison weights
+
+Use original labels \(a,b,c,d,e,x,y\) followed by the upper labels in the displayed mask order. Both examples have genuine width five, D9, and the source reference \(a,b,d,c,e\) extends in the indicated rooted order. The columns use the four fixed reverse events \((b\prec a,d\prec b,c\prec d,e\prec c)\).
+
+| Full predecessor masks | Total | Fixed-event counts |
+|---|---:|---|
+| \((0,0,0,1,1,3,3,11,75,463,239)\) | 12177 | \((4537,2517,5081,3923)\) |
+| \((0,0,0,1,1,3,3,9,137,393,909,2047)\) | 12600 | \((3192,5810,3864,4680)\) |
+
+The first whole poset has signed equal four-edge score \(-534\); the second has \(2N(c\prec d)+N(e\prec c)-Z_{\rm ext}=-192\), where \(Z_{\rm ext}\) is the total count. The proved \(1{:}5{:}4\) score above instead gives respectively \(9072\) and \(5550\) in the common unnormalized units \(3[N(d\prec b)+5N(c\prec d)+4N(e\prec c)]-10 Z_{\rm ext}\). They are failures of proposed weights, not failures of the original balance condition. Counts can be checked by the ideal recurrence with the indicated additional comparison.
