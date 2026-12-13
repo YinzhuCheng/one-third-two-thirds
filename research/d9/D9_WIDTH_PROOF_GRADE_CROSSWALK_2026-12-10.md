@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [50,382/52,234 verified paper (96.45442%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,852, of which 512 have verified complete structured substitutes and 1,340 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [127,661/129,695 verified paper (98.43171%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 1,062 verified structured finite, 972 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [50,550/52,234 verified paper (96.77605%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,684, of which 504 have verified complete structured substitutes and 1,180 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [127,830/129,695 verified paper (98.56201%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 984 verified structured finite, 881 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2254,3 +2254,8 @@ The independently checked proof excludes a true deficient cutoff via the origina
 ### 02:14 JST: true three-root comparison family
 
 A single fixed inequality with exact binomial layer counts covers the narrow genuine three-root entrance, adding 37 paper obligations and 38 aliases in each width. The weaker source gate is kept separate; inspecting suffix masks in the display without the canonical bridge would be insufficient.
+
+
+### 02:54 JST: three complete true-source joins
+
+Two distinct-root orientations, the full equal-root terminal proof, and an eight-mark comparison together add 168 paper obligations at width four and 169 at width five. Source modes and all aliases were independently checked. The strict late TWO rank charts have also been retired for that partition only; no full TWO obligation is credited from the latter work.
