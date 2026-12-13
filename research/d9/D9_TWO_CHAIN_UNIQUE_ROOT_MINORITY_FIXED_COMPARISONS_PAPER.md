@@ -64,6 +64,16 @@ Indeed above \(h=2\) this is \( -2h^2+19h-35\), whose discrete increment \(17-4h
 There is therefore no genuine conditional deficiency under the native minority. Integrating the nonnegative conditional bound yields (1). The proof works regardless of whether actual raw6 has mask39 or47, and uses no a cap on the full C-first domain. In contrast, a hypothetical b-minority cannot be checked on the displayed bare core alone; its input is the original whole P.
 
 
+
+### What part of the counting argument transfers
+
+For a fixed removed \(F\), suppose its true restoration count is at most \(Q+1\) and the leading \(K\)-block length in every reduced word is at most \(H\). The exact sum of the displayed lower bounds for all noninitial positions is
+\[
+5q-2\sum_{j=1}^q\min(j,h)
+=5q-d(d+1)-2h(q-d),\qquad d=\min(q,h).
+\]
+This is nonincreasing in \(h\) and concave as a function of the integer \(q\), so its least allowed value is the smaller of zero and its value at \(q=Q,h=H\). This gives the same \(-15\) bound at \(H=5,Q=7\) without separately estimating the two sets of positions. The argument therefore transfers wherever this genuine restoration bound is at least \(-18\): the added initial \(18\) then still contradicts the strict minority assumption. For instance, the displayed D10 family hypotheses together with at most four actual \(K\)-roof names beyond \(r\) give \(H=4,Q\le8\) and reserve at least \(18-12>0\). The same bound holds if instead every eligible minimal \(F\) is incomparable with at most six actual exterior labels, which gives \(Q\le6\) without an \(H\) restriction. At the unrestricted D10 bounds \(H=6,Q=8\), the bound is \(-26\); the following examples realize that obstruction. This is an exact comparison of the scope of the same method, not a new classification.
+
 ## The degree-10 boundary of this fixed comparison
 
 The degree hypothesis cannot simply be relaxed while keeping (1). Keep the same six named points, add \(F\) with complete strict predecessors \(\{a,b,u,c\}\), and add six \(K\) points above \(r,v\), all incomparable with \(c,F\). The first \(d\) of these \(K\) points are mutually incomparable and the remaining \(6-d\) form a chain above those first \(d\), with \(d=3\) or \(4\). Finally add a two-point chain above all six \(K\) points and \(c\), incomparable with \(F\). There are no further defining relations. The width is exactly \(d+1\): the initial \(K\) antichain together with \(c\) gives the lower bound; a cover consists of the chain containing \(a,u,r\), one initial \(K\), the later \(K\) chain and the final two names; the chain \(v\) and a second initial \(K\); the chain \(b,c,F\); and each remaining initial \(K\) separately. Both \(F\) and \(c\) have ten actual incomparable partners and no other point has more. The same actual \(K=P\setminus U_P(c)\) premise holds.
