@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,321/52,234 verified paper (94.42317%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥125,604/129,695 verified paper (96.84568%)](D9_W5_WIDTH_FREE_TWO_CHAIN_RETURN_TRANSFER_2026-12-13.md); 4,091 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥125,643/129,695 verified paper (96.87575%)](D9_W5_THREE_LEAF_SIX_MARK_WIDTH_FREE_TRANSFER_2026-12-13.md); 4,052 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2192,3 +2192,6 @@ Additional [three-leaf opening and true terminal joins](D9_W5_WIDTH_FREE_RELEASE
 
 
 Further source grades: **18** exact [small and three_leaf keys](D9_W5_WIDTH_FREE_TWO_CHAIN_RETURN_TRANSFER_2026-12-13.md#additional-eighteen-small-and-three-leaf-keys) with complete papers. The present W5 paper count is **125,604 / 129,695 (96.85%)**, 224,158 raw aliases. There are 4,091 remaining keys, including at least 14 with independently verified complete structured substitutes. This is not a count of proofs intrinsically requiring computation.
+
+
+[The common six-mark three-leaf entrance](D9_W5_THREE_LEAF_SIX_MARK_WIDTH_FREE_TRANSFER_2026-12-13.md) supplies 39 further complete paper original keys / 39 raw aliases. The common D9 cutoff does not eliminate real exterior labels; five width-independent scores have separate true predecessor/reference hypotheses. Active W5 **125,643/129,695 (96.88%)**, 224,197 aliases; accepted three_leaf 62/162.
