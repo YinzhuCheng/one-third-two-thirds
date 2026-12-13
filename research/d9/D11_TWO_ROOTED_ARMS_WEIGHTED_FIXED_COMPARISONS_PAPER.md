@@ -47,3 +47,11 @@ All signs hold for the original conditional complementary word because the remov
 ## What actually crosses the degree boundary
 
 Increasing the degree bound does not alter the insertion or moment identities. It enlarges the two real rank limits \(g,k\). The old unit score already fails at \(g=k=5\) in a genuine degree-ten example recorded in the linked article. Changing to the single fixed \(2:1\) weight cancels both the isolated high-\(c\) coefficient and the cubic joint coefficient; the two surviving degree bounds then suffice up to eleven. On that actual degree-ten counterexample the new centered score is 138, whereas the old one is \(-8\). No comparison is selected separately for any exterior word.
+
+### Boundary of the fixed \(2:1\) weight
+
+The same score fails at degree twelve with the very same first-cutoff geometry. Lengthen the actual external chain in the degree-ten example to seven elements before the maximum. The corresponding full predecessor masks are
+\[
+(0,0,1,1,2,7,11,47,175,431,943,1967,4015,8111,16383).
+\]
+Only \(c\) reaches degree twelve. The common true cutoff block has \(\gamma=\sigma\) of shape \(g=k=7\), while \(\rho=0\). No positive high-overlap term is omitted in this case, and the exact new score is \(198+42g-9g(g+1)=-12\). The three counts are \(Z=1152\), \(N(v<u)=450\), \(N(c<r)=248\), from the same four moments. Thus the degree-eleven ceiling is sharp for this fixed weight and all the stated structural assumptions; it does not rule out another weight or comparison at degree twelve.
