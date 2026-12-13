@@ -584,3 +584,7 @@ The [fixed unit-pair H15 theorem](D9_Q9_H15_FIXED_SR_HT_PAPER.md) proves the exa
 Exactly **+6 keys / 6 singleton aliases**, all previously structured finite. Normalized/alias digests `2b9c37731c4ec211938ec972e52753ca3bc04eb7ed5314b6e3972325bcd4b579` / `14432a738593466c55f1371e6d8ab913a7cf297496b35f653283151a349f3fc3`.
 
 **Current exact grades:** paper **51,092 / 52,234 (97.81368%)**, 58,840 aliases; structured finite **372 / 448**; unclassified **770 / 950**; total non-paper **1,142 / 1,398**. Denominator unchanged.
+
+The [same original unit pair with the S11/T75 H39 release](D9_Q9_H39_S11_T75_FIXED_SR_HT_PAPER.md) is independently verified; the authentic release is r. The distinct signed donor pays without changing the T predecessor set or using a favorable sector twice. Exact **+1 key / 1 alias**, previously structured finite: ord1054 / cid306 r4, phase0 mode0, raw masks `(0,0,1,1,2,7,11,39,75)`, T `012354687`. Delta key/alias `88acc3506990ef4162cbbbe8b5ba2da7a46a2d7585b01f3ae8b8ee622cf9c085` / `7d058f2e30659ff12650b4559832cac7c302bb24da864beca31f27015fe26bab`. Genuine source support and D9 law apply in both widths; the S7/T71 and S7/T79 cases are not included.
+
+**Current exact grades:** paper **51,093 / 52,234 (97.81560%)**, 58,841 aliases; structured finite **371 / 447**; unclassified **770 / 950**; total non-paper **1,141 / 1,397**. Denominator unchanged.
