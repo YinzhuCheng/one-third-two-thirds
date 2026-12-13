@@ -376,3 +376,11 @@ The [independently audited paper replacement](D9_LATER_PHASE_TRUE_SCORED_GATE_IN
 Exact net **4 singleton keys / 4 aliases**, all previously unclassified: phase-2 cid4/r1, cid5/r2, cid7/r3 and cid12/r3. Every original orientation is included literally, with no overlap with any phase-1 transfer or earlier phase-2 mask-11 proof. Delta keys/aliases: `dad9dd7b26c40bf7c0749f39c5e054a33b7f8ebf5407fa70d0d4ce9600d12122` / `bfc95fbea738dddd70e40d34c3b8080ebc0a78141baf6c32948d6e0f7d65d25c`.
 
 **Current exact grades:** paper **50,970 / 52,234 (97.58012%)**, 58,709 aliases; structured finite **399 / 476**; unclassified **865 / 1,053**; total non-paper **1,264 / 1,529**. Denominator unchanged.
+
+## One weighted original bank with complete core release at label 7
+
+The [audited weighted paper proof](D9_LATER_PHASE_COMPLETE_CORE_RELEASE_WEIGHTED_COMPARISON_PAPER.md) retains the original \(1,1,2\) weights for \(4\prec5,7\prec4,6\prec7\) and the true conjugate. Label 7 has its actual complete four-core release, not the extra dependence on one twin used in the earlier unit-score gate. The exact insertion identity keeps the true early/mixed/late positions. Direct ordinal inequalities settle \(b\ge2\); the required earlier single-slot expense is paid by its same-word reserve at \(b=1\). This assertion applies only to the exact weighted bank and does not transfer to other original weights on the same marks.
+
+Exact **2 singleton keys / 2 aliases**, native phase-2 cid3/r2 and cid3/r5, both previously unclassified and disjoint. Delta key/alias hashes: `25f38a34f6540bbbf174a9ee186bb615128b89d61df16182aa3dee6d2f2d9a3f` / `266ee1ddc1f95b9c2636ca523618d21c5d91e3f9ad0e160ef78e7d173a62dab8`.
+
+**Current exact grades:** paper **50,972 / 52,234 (97.58395%)**, 58,711 aliases; structured finite **399 / 476**; unclassified **863 / 1,051**; total non-paper **1,262 / 1,527**. Denominator unchanged.
