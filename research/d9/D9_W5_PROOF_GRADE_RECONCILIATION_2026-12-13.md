@@ -614,3 +614,11 @@ The [complete width-five fixed-comparison proof](D9_W5_THREE_LEAF_B_ONLY_TWINS_F
 Exact net **+1 key / 2 aliases**, prior unclassified, native cid9/r3 and cid9/r5, phase 0 mode 0, strict masks `(0,0,1,1,1,3,3)`, literals `0123456` and `0123465`. Key/alias SHA-256 `49ac37fc61b06fb17f79a4e797df14895f02cfaf3b87552b25f8f72ba927ecad` / `85919a0bdcf360734a99486dd890ebd4ec208d08d0784e47bb33ffff89831afe`. There is no additional width-four key.
 
 **Current exact grades:** paper **128,479 / 129,695 (99.06242%)**, 231,215 aliases; structured finite **590 / 767**; unclassified **626 / 784**; total non-paper **1,216 / 1,551**. Denominator unchanged.
+
+### V311 A: two unit comparisons with two actual exterior donors
+
+The [complete audited replacement](D9_V311_A_TWO_FIXED_UNIT_COMPARISONS_PAPER.md) preserves the original fixed unit inverse comparisons u before b and c before r. The two true late marks either force the adverse first-point class to be empty, or are exterior minima whose front moves pay the original signed deficit with disjoint recipient families. The exact shared signed moment and inverse-slot multiplicity replace the final finite signs.
+
+Net **+8 keys / 10 original aliases** in each width, all previously structured finite. Native phase0/mode0 ordinals 331/332/333/340/341/364/366/376/377/400. Full key/alias SHA-256 `205aca82b8fe5331655823e5d5255cdd771096e8c00779acecbfd97a9b530fc4` / `de6c03f5b880c5a352a56fe64ff1b7f0e5e55c0f88351c3cc6046367f521c2be`. Different reference and V311 C keys are not included.
+
+**Current exact grades:** paper **128,487 / 129,695 (99.06858%)**, 231,225 aliases; structured finite **582 / 757**; unclassified **626 / 784**; total non-paper **1,208 / 1,541**. Denominator unchanged.
