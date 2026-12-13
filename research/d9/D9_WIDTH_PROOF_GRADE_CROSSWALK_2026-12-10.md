@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,083/52,234 verified paper (93.96753%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,088/52,234 verified paper (93.97710%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,526/129,695 verified paper (96.01450%)](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md); 5,169 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2139,3 +2139,7 @@ The [second three-minimum transfer](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRA
 ### Width 4: three-leaf entrance with v below y (+6)
 
 [Audited insertion proof and exact source crosswalk](D9_W4_THREE_LEAF_POSTW_CHAIN_DOUBLE_PREDECESSOR_V_Y_AUDIT_2026-12-13.md). The two global structural cases differ by whether an exterior element has complete predecessor set {a,b}; both are now paper proofs for v<y. The four inverse comparisons remain fixed. Six complete mode-0 keys (seven aliases) match with zero overlap; normalized digest `94f0939c1e1ddf9ddb51f0c415b757e13ff8691dca263ffa8a99d3bbdd051322`. Active three_leaf **74/153** paper, with five further keys having structured finite replacements; width-four **49,083/52,234 (93.97%)** paper. This does not promote any v-parallel-y keys.
+
+### Width 4: three-leaf entrance with v incomparable to y (+5)
+
+[Audited extension of the insertion formula and exact source crosswalk](D9_W4_THREE_LEAF_POSTW_CHAIN_DOUBLE_PREDECESSOR_V_PARALLEL_Y_AUDIT_2026-12-13.md). All four forced zero-bound faces use the same four inverse events and the single coefficient vector (1,2,2,2). The same-gap order of v and y is included. The five previously structured finite mode-0 keys are now paper, with zero overlap with the previous paper union. This completes the designated eleven-key double-predecessor family, not the full bank. Active three_leaf **79/153** paper, and width-four **49,088/52,234 (93.98%)** paper.
