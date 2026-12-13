@@ -154,3 +154,28 @@ is nonnegative through rank ten and then strictly decreasing when negative. The 
  \sum_{t=2}^{19}\binom{22-t}{3} f(t)=1007345>0.
 \]
 The same acceptance lemma proves the exterior-first sector. The comparisons, label identities, and slot masses are the original ones throughout. This is a conditional structural proof through D20; it does not classify arbitrary posets of that degree.
+
+
+## A degree-parametric criterion, with a D31 instance
+
+The weak-slot proof gives one numerical-parameter theorem on the same real sole-root structure, for every degree cap \(\Delta\) for which the following inequalities hold. It does not introduce a new structural split for each value of \(\Delta\).
+
+Choose integers \(m_H,m_E\ge1\). For the true small cases \(|H'|<m_H\) and \(|E|<m_E\), choose one price \(s\in[2,5]\) for each case so that \(R_s,F_s,V_s\) from the earlier section are nonnegative on its physical ranges. For \(|H'|<m_H\), the real v cap in a roof-first word is at most \(m_H-1\); the other caps retain their safe maxima \(\Delta-2,\Delta-1\). For \(|E|<m_E\), the exterior-first physical W cap is at most \(m_E-1\), and the split W cap at most \(m_E\), while the roof v cap is at most \(\Delta-3\). Endpoint checks suffice for these small cases because the two nonlinear polynomials are concave when \(s\ge2\).
+
+In the remaining genuine mixed case \(|H'|\ge m_H,\ |E|\ge m_E\), fix one price \(s\in[2,5]\). The two sufficient conditions are
+\[
+ R_s\!\left(1+\frac{\Delta-2}{m_E+1}\right)\ge0,\quad
+ \sum_{t=2}^{\Delta-1}\binom{\Delta+m_H-t-2}{m_H-1}
+ \left[F_s(l)+(\Delta-3)\min\{0,V_s(l+1)\}\right]\ge0,
+ \qquad l=\min(t,\Delta-2).
+\]
+For the first condition, use the first \(m_E\) actual exterior labels in E, instead of two. After fixing their true literal order, rank at least one is precisely the roof-first sector on the relevant residuals; genuine cap families are downward closed in this shifted box. The full weak-slot average of the first rank is \(1+(\Delta-2)/(m_E+1)\), by symmetry of nonnegative weak spacings, and \(R_s\) is affine decreasing. Bounds on the actual v cap can only improve this average.
+
+For the second condition, use the first \(m_H\) actual roof labels in \(H'\), instead of four. The number of allowed u-positive placements per held word is at most \(\Delta-3\). Their conditional bound is the displayed \(F_s+(\Delta-3)\min(0,V_s)\), since \(V_s\) is concave on the possible range from zero through \(l+1\) and its initial value is positive. Before clipping at \(\Delta-2\), this signed function is concave: the minimum of the two concave functions \(0,V_s\) is concave. Its value at zero is positive, and its value at one is also positive for \(2\le s\le5\). Accordingly it has at most one sign change, and it decreases after that change. In a residual that can owe, clipping the true W cap further by its initial E count (which must reach the first negative rank) cannot worsen this lower. The shifted rank-two domain is genuinely downward closed, and the rank-one exterior sector is already nonnegative. The width, exterior partial order, and actual internal order of the erased marks are not approximated by the unrestricted test. This proves the two asserted scalar criteria by the same acceptance lemma, with disjoint true sectors.
+
+**Exact instance at \(\Delta=31\).** Take \(m_H=6,\ m_E=4\). If \(|H'|\le5\) use \(s=2\); the roof bound at five is zero and the exterior bounds are linear and positive. If \(|E|\le3\) take \(s=125/28\); \(R_s(28)=0\), \(F_s(3)=186/28\), and \(V_s(4)=219/28\). In the mixed case take \(s=14/5\). The roof unrestricted first-rank average is \(34/5\) and the signed average is \(1/25>0\). For the exterior calculation set \(F_5(l)=75+48l-4l^2\), \(V_5(p)=34+28p-2p^2\), meaning five times the respective true bounds. With \(l=\min(t,29)\) the exact sum is
+\[
+ \sum_{t=2}^{30}\binom{35-t}{5}
+ \left[F_5(l)+28\min(0,V_5(l+1))\right]=21\,747\,996>0.
+\]
+Thus both sufficient conditions hold. This degree-thirty-one instance and its true cap conditions were independently checked. It applies to the stated actual sole-root family and its original fixed reference, not to all posets of degree thirty-one.
