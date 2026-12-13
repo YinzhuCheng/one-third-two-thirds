@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,321/52,234 verified paper (94.42317%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,744/129,695 verified paper (96.18258%)](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md); 4,951 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥125,411/129,695 verified paper (96.69687%)](D9_W5_WIDTH_FREE_RELEASE_AND_FIRST_SUCCESSOR_TRANSFER_2026-12-13.md); 4,284 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2178,3 +2178,8 @@ The [second three-minimum transfer](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRA
 
 
 The same width-independent theorems also check **11 exposed-width-five keys / 30 aliases** that had no width-four exposed-core entry. See the supplemental audit in [the transfer note](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md). Active W5 paper union **124,744 / 129,695 (96.18%)**; active v_first subset 218. Wider exposed cores are checked under their own literal source geometry.
+
+
+### W5: true release, blocker, actual first successor
+
+[Second width-independent transfer](D9_W5_WIDTH_FREE_RELEASE_AND_FIRST_SUCCESSOR_TRANSFER_2026-12-13.md): seven exact source selectors, six overlapping keys removed, **667 net paper keys / 940 aliases**. Actual full-list applicability and all original reference directions, rather than similar exposed shape, supply the bridge. W5 now **125,411 / 129,695 (96.70%)**, 223,946 literal aliases. The v_first accepted subtotal is 803; two_chain accepted subtotal is 100. See reconciliation for exact remaining source families and open proof grades.
