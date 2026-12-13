@@ -407,3 +407,11 @@ The [audited strict original unit comparison](D9_TWO_CHAIN_W13_TRUE_T_SUCCESSOR_
 Net **3 singleton keys / 3 aliases**, phase-0 cid335/r2, cid336/r2, cid337/r1 with original \(T=012354678\). All three were structured finite; the disjoint exact key/alias hashes are `f850ee6a06bb0c6de465999bb70ccef71a0016013913bdac20c2b0039bdb1f6c` / `1da94767fcabcbe3fad77dd1db9681550294fcf846e9b1a0df2e10c12c2145d4`.
 
 **Current exact grades:** paper **128,342 / 129,695 (98.95678%)**, 231,068 aliases; structured finite **617 / 794**; unclassified **736 / 904**; total non-paper **1,353 / 1,698**. Denominator unchanged.
+
+## A three-event original bank using the actual ordered prefix
+
+The [independently rederived paper proof](D9_LATER_PHASE_ORDERED_PREFIX_FIXED_THREE_EVENTS_PAPER.md) retains \(v\prec u,\ 6\prec4,\ 4\prec7\) with unit weights and its true literal twin conjugate. It holds the actual positive position of label 5 when present and the true position of label 4. The extra same-slot order of 6 and 7 is nonnegative, so the ordered prefix lower bound is legitimate. The actual 4-zero reserve pays the possible positive 4-slot debt once for every fixed original 5 placement. This is not the earlier two-event bank for the same complete masks; no other phase-2 reference is inferred by mask equality.
+
+Exact **2 singleton keys / 2 aliases**, phase-2 cid2/r3,r6, both previously unclassified. Key/alias delta `1d0e1b5487a94478286c74ccd8b5979ec083ec7e4a269566d91f1b45bb834b7b` / `5b45e412f8415a7305e05068aa737099cad26d68c63ff8a797a6cfadfcd21fed`.
+
+**Current exact grades:** paper **128,344 / 129,695 (98.95833%)**, 231,070 aliases; structured finite **617 / 794**; unclassified **734 / 902**; total non-paper **1,351 / 1,696**. Denominator unchanged.
