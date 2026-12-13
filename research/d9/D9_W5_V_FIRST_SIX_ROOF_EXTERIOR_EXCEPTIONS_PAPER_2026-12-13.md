@@ -48,3 +48,39 @@ S(n)<0 for n=0,1,2,3 (the only possible positive term is 27 binom(n,3), at most 
 In that diagnostic P, fixing the part (G,6,7,8,9) even after deleting r gives two legal r slots; exact old-score sums are −14 and −56, hence −70. This is an obstacle to a merely r-only return within the same tail, not a counterexample to the complete fixed score or the cross-word gate. The present proof restores the actual G instead and keeps the whole branch order unchanged.
 
 Independent review checked the retention of genuine exterior orders and the Vandermonde reduction for the whole four-exterior subfamily. These local proofs do not cover every continuation of the 71 original references; no source credit has been taken.
+
+
+# Boundary: a second common successor changes the sign of the fixed score
+
+## General true reduction and the source of the sign change
+
+Keep the hypotheses and common score of the six-roof lemma: K_v=P minus the strict successors of v is the genuine ten-point ideal a,b,u,v,R, R has six true v-incomparable roofs above b,u, D(u)=D(v)={a}, and r is the actual least element of the five-letter branch R minus its other minimum s. Both D(r),D(s) are {a,b,u}; the original literal begins a,b,u,v,r,s. Choose the actual E-minimum X above a,b,v and incomparable with u. Y,Z are the only X-incomparable exterior names, both above s and incomparable with r, hence incomparable with the entire five-letter branch by idealhood. The other actual E, called G-set, are all strict successors of X,Y,Z. Score F=27[u precedes b]+20[v precedes u]+11[r precedes v]+2[s precedes r]−20.
+
+Hold a true complete branch word, one true complete G-set word G_1,...,G_m, and a genuine Y/Z order. Let ℓ≥2 be the first actual s-successor rank in the opposite branch (or infinity). For a placement of the G-word among branch letters let g_i count the branch names before its i-th letter. Full legality of these two fixed words is exactly 0≤g_1≤...≤g_m≤5 and g_i≥L_i, where L_i is the last index in the branch word of a true predecessor of G_i (or 0). No opposite G-to-branch edges exist since K_v is a real ideal. Fix n=g_1. Every actual X,Y,Z precedes G_1, and all three are free wrt branch names except true Y/Z mutual order. Their complete signed mass, combining all slots and actual root completions, is S_ℓ(n) from the shared genuine-slot calculation. Thus the exact raw total for the fixed inner words and Y/Z order is
+sum_{n≥L_1} M(n) S_ℓ(n), where M(n) is the number of n≤g_2≤...≤g_m≤5 satisfying all genuine L_i for i≥2.
+No true words with u late are silently discarded; the original B(p,q), A(q) counts all actual root completions.
+
+For one G, M(n)=1; all admissible tails of S_ℓ(n) pass. If no later G lower cutoff is present, M(n)=binom(5−n+m−1,m−1), which puts larger weight on low n. Monotonicity of retention fractions for genuine lower cuts operates relative to this kernel, not a uniform n-law. In particular the real kernel with m=2 is 6−n and can yield a genuinely negative sum.
+
+## Complete true canonical countercontrol
+
+Actual complete predecessor masks in the fixed raw naming (a,b,u,v,r,s,t,z,p,q,X,Y,Z,G1,G2) are
+(0,0,1,1,7,7,23,55,247,503,11,47,47,7215,15407).
+These are transitive masks, not edges of an abstract incomplete distribution. K_v is exactly the first ten labels. Its branch has r below t,z; t,z incomparable; both below p<q. The other roof minimum s is below z,p,q but not t. The complete canonical roster has the shown heads: r and s tie with predecessor mask 7, but the r-first numbering permits t mask 23 instead of at least 39 if s were placed first. Then t before z is forced lexically (23<55), and only p then q remain. All five exterior points are above v and do not alter that roster. The fixed literal a,b,u,v,r,s,t,z,p,q is a legitimate reference on K_v. X has D(X)={a,b,v}. Y,Z have D={a,b,u,v,s}, so both are actual s successors incomparable with all branch points and with X. G_1<G_2 have all three X,Y,Z below them and no branch ancestor.
+
+The maximum degree is nine: the exact incomparability degrees in the listed order are (1,3,3,8,7,4,8,7,6,6,9,7,7,5,5). It has width exactly five: the antichain {t,z,X,Y,Z} and five-chain cover (a,u,r,t,p,q),(b,s,z),(v,Y,G_1,G_2),(X),(Z).
+
+## Independent closed-form score on the complete original P
+
+There are two genuine branch words, with ℓ=2 in r,z,t,p,q and ℓ=3 in r,t,z,p,q. Each has two genuine Y/Z orders, and the real G-chain has its one order. Neither G has lower branch cutoff, so multiply by 6−n. The one-G derivation gives
+S_2(n)=18 C(n,4)+27 C(n,3)−5 C(n,2)−21n−7.
+For a direct ℓ comparison, let q be the branch gap of the earlier of Y,Z and p be X's branch gap. For q=0,1 the ℓ increase from 2 to 3 changes no local term. For q≥2 the early-exception-first term A(q) increases by 1; in the X-first sum B(p,q), p=0,1 each increase by 1, p=2 increases by 2, and p≥3 each increase by 1. Thus the total increase at specified q and Z gap is (n−q+2)+(q+2)=n+4. Summing over the n−q+1 Z gaps and q≥2 yields
+S_3(n)=S_2(n)+(n+4)C(n,2).
+The hockey-stick identity sum_{n=0}^{5}(6−n)C(n,k)=C(7,k+2) gives
+sum (6−n)S_2(n)=18 C(7,6)+27 C(7,5)−5 C(7,4)−21 C(7,3)−7 C(7,2)=−364.
+Since (n+4)C(n,2)=3 C(n,3)+6 C(n,2), the corresponding S_3 total is −364+3 C(7,5)+6 C(7,4)=−91.
+Accounting for both actual Y/Z orders gives full-P fixed-F deficit 2(−364−91)=−910.
+
+An independent elementary true-ideal recurrence reproduces Z=85,456, inverse counts (29,680,27,146,24,654,46,368) and signed total −910. The fixed forward comparisons are not all strict (for example N(u before b)=29,680>Z/3 and N(r before s)=39,088). This is a true full-poset failure of the fixed price only, not a counterexample to the existence of a fixed balanced pair and not a source-key assertion.
+
+Two immediate true positive scope limits follow from the same formula without changing F. If every genuine first G-point has at least four branch predecessors, only n≥4 occurs and all S_ℓ(n)≥S_2(n)>0. For exactly two G-points it suffices that the actual first G forces n≥3: M(3)≤3, M(4)≤2, M(5)=1 when this order is realizable; at n=3, S_2=-58, while n=4,5 supply at least 5,198. More precisely M(n)=6−max(n,L_2), so M(4)≥M(3)−1 and both actual late positive entries remain; even conservatively 198−3·58>0. These are conditional structural subgates, not substitutes for the failed arbitrary-common-upper theorem.
