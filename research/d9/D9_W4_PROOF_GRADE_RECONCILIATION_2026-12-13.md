@@ -384,3 +384,11 @@ The [audited weighted paper proof](D9_LATER_PHASE_COMPLETE_CORE_RELEASE_WEIGHTED
 Exact **2 singleton keys / 2 aliases**, native phase-2 cid3/r2 and cid3/r5, both previously unclassified and disjoint. Delta key/alias hashes: `25f38a34f6540bbbf174a9ee186bb615128b89d61df16182aa3dee6d2f2d9a3f` / `266ee1ddc1f95b9c2636ca523618d21c5d91e3f9ad0e160ef78e7d173a62dab8`.
 
 **Current exact grades:** paper **50,972 / 52,234 (97.58395%)**, 58,711 aliases; structured finite **399 / 476**; unclassified **863 / 1,051**; total non-paper **1,262 / 1,527**. Denominator unchanged.
+
+## Three true raw39 originals with an actual fixed successor of t
+
+The [audited strict original unit comparison](D9_TWO_CHAIN_W13_TRUE_T_SUCCESSOR_FIXED_COMPARISONS_PAPER.md) keeps \(c\prec R,\ W\prec c,\ t\prec W\). Every real later point of \(K_c\) truly follows \(t\), and the indicated actual \(q\) is a fixed exterior-minimal successor of \(t\). The original canonical naming forces this because any minimal missed roof excluding c and t has complete raw mask at most 111 and would preempt raw8. The actual raw8 is 167/175/239 and all three reference orders contain \(W\prec_T t\). A first actual q supplies 42 units, while the true shared-moment calculation allows a loss of at most 8 in at most three reinsertions of that same q. Every other true raw39 geometry is excluded from this theorem unless these assumptions hold.
+
+Net **3 singleton keys / 3 aliases**, phase-0 cid335/r2, cid336/r2, cid337/r1 with original \(T=012354678\). All three were structured finite; the disjoint exact key/alias hashes are `f850ee6a06bb0c6de465999bb70ccef71a0016013913bdac20c2b0039bdb1f6c` / `1da94767fcabcbe3fad77dd1db9681550294fcf846e9b1a0df2e10c12c2145d4`.
+
+**Current exact grades:** paper **50,975 / 52,234 (97.58969%)**, 58,714 aliases; structured finite **396 / 473**; unclassified **863 / 1,051**; total non-paper **1,259 / 1,524**. Denominator unchanged.
