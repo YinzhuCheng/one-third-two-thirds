@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,184/52,234 verified paper (94.16089%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,283/52,234 verified paper (94.35042%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,526/129,695 verified paper (96.01450%)](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md); 5,169 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2155,3 +2155,8 @@ The [second three-minimum transfer](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRA
 ### Width 4: saturated v-first with W already marked (+70)
 
 [Fixed swap proof and exact source audit](D9_W4_V_FIRST_MARKED_W_SATURATED_70_SWAP_PAPER_2026-12-13.md). If r is the actual least element of the other upper marks, exchange u and v only in extensions u before v before r; all exterior points and all other upper marks remain after both labels. This pays the fixed two-edge inequality on the original law. 70 complete keys, 91 literal aliases, zero intersections with the previous 645/830 source union. The ten not-least keys and two partially saturated size classes remain outside. Active v-first 715/921; width-four **49,184/52,234 (94.16%)** pure paper.
+
+
+### W4: non-saturated marked W, canonical least-element swap
+
+[Proof and source audit](D9_W4_V_FIRST_MARKED_W_NONSATURATED_CANONICAL_SWAP_2026-12-13.md). Canonical naming excludes every exterior obstruction to the original u,v exchange when the raw first R label is the actual least. Net +99 distinct native keys and 131 raw aliases (size 9: 19/27; size 10: 80/104), zero overlap with previous paper union. Active v-first paper union 814 keys / 1,052 aliases; width-four **49,283/52,234 (94.35%)**. The ten saturated non-least keys do not enter this paper count.
