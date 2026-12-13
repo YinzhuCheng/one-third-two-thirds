@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [50,778/52,234 verified paper (97.21254%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,456, of which 497 have verified complete structured substitutes and 959 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,064/129,695 verified paper (98.74243%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 811 verified structured finite, 820 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [50,797/52,234 verified paper (97.24892%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,437, of which 497 have verified complete structured substitutes and 940 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,162/129,695 verified paper (98.81800%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 740 verified structured finite, 793 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
