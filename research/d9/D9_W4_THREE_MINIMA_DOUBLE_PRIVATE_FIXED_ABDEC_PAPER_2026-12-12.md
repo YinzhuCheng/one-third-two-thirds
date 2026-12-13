@@ -90,3 +90,38 @@ Consequently every retained simplex has strictly positive true signed integral. 
 Independent review verified the common true integration domain, the extra tail when A is greater than the first true exterior coordinate, and the nonoverlapping coefficient payments. The original no-balanced-pair reference survives projection by strong-majority transitivity. In particular, no choice of the scored comparisons varies across retained words.
 
 Use the same original `minima/coverage.json` and normalization procedure as the [c-first companion](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABCDE_PAPER_2026-12-12.md); source member SHA-256 `87e83f77484aa6dc6048077962394c7ab54681cc74cd2851ab945ac7207206bd`. From the independently reconstructed 172-key, 510-alias b-qualified parent difference, 32 keys and all of their 86 aliases have fixed projected order a,b,d,e,c. These are disjoint from the 80 c-first keys and the earlier 3,207-key three-minimum floor. No partially covered keys occur. The 32 sorted comma-numeric LF tuples have digest `bcee22a17c9a5c0c1bc09bb3850f33d82667547bc9cd3de63dbdf2aa02d909f9`. For example, type 4 normalized (0,0,1,1,0) has original aliases 01342,01432,02341,02431, all eligible. Type 14 (0,0,1,1,0,2) has original aliases 013425,014325, both eligible. The separate c-middle 60 keys and 178 aliases are not added.
+
+## Extension: no qualification of b is needed
+
+Let \(a,b,c\) be exactly the original true minima of a D9 poset, and \(d,e\) the two actual labels with strict full predecessor set \(\{a\}\). Assume the **complete actual second layer outside \(d,e\) is contained in the union of the true strict successor sets of \(b,c\)**. Equivalently for precisely three minima, all other second-layer labels have b or c in their actual full predecessor mask. Fix the original reference restriction \(a,b,d,e,c\), keeping these named roles. On the full original uniform extension law,
+\[
+\Pr(d<b)+\Pr(e<d)+2\Pr(c<e)>4/3.
+\]
+The three forward comparisons cannot all be strict \(2/3\) majorities. No score is chosen per conditioned word.
+
+Delete the five marks and retain a complete genuine exterior order, integrating its whole true simplex, with cutoffs \(A,B,C,D,E\) at the first actual retained successor of each mark or the real endpoint 1. Since no mark has a retained predecessor, their exact joint region is \(a\in[0,A], b\in[0,B], c\in[0,C], d\in[a,D], e\in[a,E]\); \(A\le D,E\). The old real rank bounds still hold: \(r_B,r_C\le6,\ r_D,r_E\le7\), since each already spends four or three marked incomparable places, respectively. Endpoint rank is the actual retained size plus one.
+
+By the full layer assumption, each retained point is above d or e or b or c: choose a true second-layer point weakly below it. Consequently the first real exterior coordinate \(\xi\) satisfies \(\min(B,C,D,E)=\xi\). This is the only change to the earlier b-qualified argument.
+
+**One of B,D,E is a first cutoff.** In this branch \(\min(B,D,E)=\xi\). Use the exact signed five-degree integration from the common five-point moment above, not the earlier stronger theorem hypothesis. Explicitly, with
+\[
+\begin{split}
+J&=\int_0^A(D-t)(E-t)\,dt,\qquad L(U)=\int_0^A(U-t)^2\,dt,\\
+K(T,U,V;z)&=\int_0^z(V-t)[(T-t)^2-(T-U)_+^2]\,dt,\\
+G_{DE}&=L(D)\text{ if }D\le E,\quad 2J-L(E)\text{ otherwise},
+\end{split}
+\]
+its sign integral for \(3([d<b]+[e<d]+2[c<e])-4\) is exactly
+\[
+2BCJ+\tfrac32 C K(B,D,E;\min(A,B))+\tfrac32 BC G_{DE}
+     -3B K(C,E,D;\min(A,C)).
+\]
+This identity uses the actual \(A\), including all \(a>\xi\) mass. The previously checked Gamma proof of positivity uses only \(A\le D,E\), the above rank bounds, and the cutoff-order split from \(\min(B,D,E)=\xi\). In particular its positive fixed rank envelopes were proved over the budget \(\sum g\le6\) or \(\le5\) when C is terminal; for \(A>\xi\) first B is forced, and the same early-gap envelope applies. No original b-qualification enters any of these integrations or inequalities.
+
+**C is a first cutoff.** Now \(C=\xi\le D,E\). Fix genuine exterior coordinates and \(a=t\) where the true mass is positive. The variables c,d,e are conditionally independent uniforms on \([0,C],[t,D],[t,E]\). The last two first-order stochastically dominate c by the endpoint coupling at a uniform parameter. Conditional e is independent of both c and d, so \(\Pr(e<d)\ge\Pr(e<c)\), and \(\Pr(c<e)\ge1/2\). The same real adjacent inverse terms therefore satisfy pointwise
+\[
+\Pr(e<d)+2\Pr(c<e)\ge 1+\Pr(c<e)\ge3/2>4/3.
+\]
+The third inverse \(d<b\) is nonnegative. This pays the whole true marked mass \(BC(D-t)(E-t)\) on this branch, including every \(t>\xi\). Ties may use either valid branch.
+
+Thus the old 32 cases and the new 28 are applications of one real first-cutoff theorem, without swapping \(b,c\), excluding a true layer, or optimizing edge weights per word. The previous 32 are not counted again; the audited source difference is 28 complete new keys / 74 aliases, with sorted numeric tuple-comma-LF SHA-256 `7f4d5474b8f5895648a47ad2bfe3c74b33d31320bd6bc3b7931c6ee7c9eb7c7d`. These keys are the remaining true double-private `abdec` originals. The 18 keys with both extra opposite-supported children and the 10 with only a c-supported extra child share the same extension, regardless of their other true second-layer names.
