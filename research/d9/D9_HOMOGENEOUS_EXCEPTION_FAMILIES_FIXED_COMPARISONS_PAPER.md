@@ -68,4 +68,20 @@ f_w(n)=(n+2)\left(\frac{(n+1)(w+4-n)}2-3(w-2)\right).
 \]
 The true interleaving is the ordered vector whose \(i\)-th entry counts exterior labels before roof \(i\). Each coordinate has only genuine upper bounds (the roof and heads form an ideal), and the reference domain has all entries at most \(j\) and at least two zeros. Apply the [ordered insertion theorem](D9_ORDERED_INSERTION_SUFFIX_SUM_CRITERION.md) to this same domain. At \(w=39/5\) the only negative level is \(n=2\), where \(f_w(2)=-54/5\); the positive levels \(n=3,\dots,7\) have scores \(1,63/5,21,116/5,81/5\). For \(j=4\) their reference layer multiplicities together with that of \(n=2\) are \(56,35,20,10,4,1\); the full reference sum is \(6/5\), hence all suffixes are positive. For \(j<4\) the ratio of its reference multiplicity to the \(j=4\) multiplicity is \(\prod_{i=j}^3 i/(7-n+i)\), nondecreasing in \(n\). The suffix comparison is again valid, and the true upper bounds contribute a further nondecreasing factor. Some genuine extension puts a supported label before \(Z\), since they are incomparable. Thus the sum is strict.
 
-Neither mixed theorem asserts complete source-obligation coverage. The case of just one unsupported label with shallower or larger supported families outside the displayed hypotheses is not covered here.
+
+### Shared singleton predecessor and a common upper continuation
+
+Keep exactly one unsupported label and \(Z\) above every roof. Suppose there are at least two supported labels, each with the same exact roof predecessor ideal \(\{\rho\}\). Suppose \(\rho,\sigma\) are the two true incomparable roof minima, each with a private roof successor (a roof above it and not above the other root). Assume the common continuation \(C\) is above every supported label as well as above \(Z\). Then \(w=6\) gives strict positivity.
+
+There are at most four supported labels: \(\sigma\) is incomparable with \(v,X\), the unsupported label, \(\rho\), and a private successor of \(\rho\), as well as every supported label. Fix the true internal orders of the roofs, the supported labels, and \(C\). Let \(d\le6\) be the rank of \(\rho\) in the true roof order; its private successor occurs later. Since all \(C\) follow both \(Z\) and every supported label, the three fixed words have no remaining restriction apart from the displayed true roof relations. In the sector \(j=0\), where \(Z\) precedes all supported labels, the same exact formula gives \(15w-117=-27\). In sector \(j\ge1\), the first supported label may follow \(n\) roofs for \(d\le n\le7\). The true reference multiplicity is \(\binom{j+6-n}{7-n}\); each completion has the previously computed aggregate head score
+\[
+f_6(n)=-\frac{(n+2)(n-2)(n-7)}2.
+\]
+For \(d\ge2\), all these levels are nonnegative, and \(n=6\) alone supplies \(16j\). For \(d=1\), the full sum divided by \(j\) is
+\[
+-\frac{(j+1)(j+2)(j+3)(j+4)(j+5)}{80}
++\frac5{12}(j+1)(j+2)(j+3)+3(j+1)(j+2)+\frac{21}{2}(j+1)+16 .
+\]
+Since \(1\le j\le4\), first use \((j+4)(j+5)\le72\) and then \(j+3\le7\); the expression is at least \((21/2-23(j+2)/60)(j+1)+16>16\). The sectors \(j=1,2\) alone pay the \(j=0\) debt, giving at least \(-27+16(1+2)=21\) in every retained block. Any other sectors keep their nonnegative score. The proof uses the same two inverse comparisons as above; no change of scores is made within a block. If \(C\) need not be above every supported label, the true multiplicities can be different and this argument does not apply.
+
+None of these mixed-family statements asserts complete source-obligation coverage. The case of just one unsupported label with shallower or larger supported families outside the displayed hypotheses is not covered here.
