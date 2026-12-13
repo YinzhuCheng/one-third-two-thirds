@@ -122,3 +122,74 @@ In the audited phase-0/mode-0 source, the canonical initial masks are \((0,0,1,1
 For example the actual D9 width-four continuation with masks \((0,0,1,1,3,5,19,19,37,15)\) has at once a nonroot on the W side not above \(u\) and a nonroot on the S side not above \(b\). It has 3,178 linear extensions and \(N(b<a)=1,008\); the older candidate three-term count mentioned in the source audit gives 6,034 rather than the required 6,356. The wider theorem here does not require either private branch to be a chain, which also matters for the genuine width-five \(2+2\) private-branch arrangement.
 
 The verified D9 joins below use the original normalized key and aliases only. The forward orientation gives 68 keys / 83 original aliases in each width. The opposite orientation gives 44 / 57 at width four and 45 / 63 at width five. They are disjoint, agree with the actual fixed reference on all four comparisons, and are not obtained by applying the forward weight to the reverse order. A looser initial count of 151 keys did not satisfy both the full-reference and exact source filters.
+
+## The reference with W before v and S after v: S has a roof successor
+
+**Structural entrance.** P is D9, a,b its only minima, complete \(D(u)=D(v)=\{a\}\). The true lower ideal \(K_v=P\setminus U(v)\) carries roof H, wholly incomparable with v. Its two and only true minima W,S have \(D(W)=\{a,b\}\), \(D(S)=\{a,u\}\). Every actual nonroot roof has a genuine ancestor W or S; there is no assumption all such roofs are above b,u, or that the two private sides cannot coexist. Every exterior of the ideal lies above v. Assume at least one actual roof in H strictly succeeds S. Fix original reference \(a\prec b\prec u\prec W\prec v\prec S\). The three genuine inverse comparisons used are
+ \(C=[b<a],\ A=[v<W],\ B=[S<v]\).
+Use the common fixed weights \((18,\eta,3)\), \(\eta=111/16=7-1/16\), equivalently integer \((288,111,48)\); signed raw score is \(3(18 C+\eta A+3B)-(21+\eta)\).
+**Claim:** its sum over original full true linear extensions is strictly positive. In particular the three original directions cannot all be strictly >2/3. The proof below is mathematical; the exact source transfers are recorded in the width ledgers. The additional true S-roof successor hypothesis is precisely used in the last genuine bad-block transfer, not supplied by a favorable conditional word.
+
+### Common true cutoffs
+
+Delete marked a,b,u,v,W,S; hold the actual retained literal word \(\tau\). Every label of \(\tau\) is above a. True marked upper cuts are first actual successors in \(\tau\) (or terminal); denote last allowed positive physical gap by \(h_i\), actual legal gaps \(0,\ldots,h_i\). True lower constraints are exactly the displayed core. Same-physical-gap orders are always separately counted. D9 gives \(h_v≤5\) since v already incomparable with b,u and H, and at most five nonroot roofs remain; \(h_W,h_S≤6\) since W spends u,v,S and S spends b,v,W. There are no undisplayed marked predecessors. If first literal retained name is exterior then \(h_v=0\). Otherwise it is roof and an actual successor of W or S, so respectively \(h_W=h_b=0\) or \(h_S=h_u=0\); if both choose either applicable branch. An empty word is in v-initial branch.
+
+### First exterior: v forced into gap0
+
+Condition on actual u,S physical placements (and their mandatory genuine order if tied). When W is in a positive gap, \(A\) is true. If b initial, the signed raw score over true initial head orders is a fixed reserve for each actual placement of W; if b late, every true positive b insertion before W carries the indicated raw contribution. Exact coefficients are:
+
+| true status of u,S | reserve per W-late position with b initial | per b-late position | signed raw W initial (b necessarily initial) |
+|---|---:|---:|---:|
+| S initial (so u initial) | \(-108+30\eta\) | \(6\eta-54\) | \(144+36(\eta-7)\) |
+| u initial, S late | \(16\eta-60\) | \(4\eta-42\) | \(51+15(\eta-7)\) |
+| both u,S late | \(6\eta-9\) | \(2\eta-21\) | \(31+4(\eta-7)\) |
+
+Verification: when W is late, b0 and S0 give 15 true initial orders of a,b,u,v,S with C count3, B count5, hence the first reserve, whereas b late and S0 give the three initial orders respecting u<S and B counts exactly one. In the second row the initial marks with b0 are a,b,u,v (eight orders, C count2), and with b late only a,u,v (two orders); B is false. In the third row b0 has a,b,v (three orders, C once), b late only a,v. If W initial then all preceding possibilities remain true, and the relevant initial core counts \((N,C,A,B)\) by row are respectively (42,12,26,14), (18,6,11,0), (5,2,3,0). These can be counted by inserting v after a into the actual core; no cutoff table is used.
+
+If S is initial, true b-late choices before W ≤6. Thus each W-late slot already has \(66\eta-432>0\), and W0 is positive. For either other row hold genuine u,S placements and list all genuine positive W insertion places in order after removing b; the actual b late positions before i-th such W place are ≤i (true b initial cutoff can only shorten). This follows by using the identical ordered physical places split by the held u,S names: b has no missing lower positive predecessor, hence before W it may occupy only one of the ordered positions up to W's own place, with their common slot order b<W counted once. If only S is late this list has at most seven places, so average ≤4; the signed W-late margin per place is ≥\(32\eta-228=-6\). Its total debt at most42, paid by its one genuine W0 core reserve \(51-15/16>42\). If both u,S are late, there are at most eight positions, mean ≤9/2 and margin ≥\(15\eta-207/2>0\); W0 reserve is positive. This proves positivity for each such v0 carrier.
+
+### S-roof first: u,S forced initial, b/W may be late
+
+When W is initial, b initial. v initial contributes \(144+36(\eta-7)\); each positive v placement gives \(54-9\eta\), hence total ≥\(162-9\eta>99\) (use \(h_v≤5\)). When W is at positive physical gap \(w\), put \(r=\min(w,h_b)\), the true number of b-late places before W in the absence of a held positive v before W. If v initial or v late after W, this actual r is unchanged. If v positive before W it may only grow. The exact payoffs under the three v statuses are:
+
+| v status | b initial reserve | each b-late true position |
+|---|---:|---:|
+| v initial | \(-108+30\eta\) | \(6\eta-54\) |
+| v positive before W | \(6+8\eta\) | \(2\eta-12\) |
+| v positive after W | \(6-4\eta\) | \(-12-\eta\) |
+
+For v0 this is the first row of the preceding table; for v late, C count in the four initial orders a,b,u,S is once, or C false in the one order a,u,S when b late, while B true, and A indicates actual v before W. If \(w>h_v\), all v-positive positions are before W and add positive score; v0 reserve less its ≤6 b-late debt is \(66\eta-432>0\). Otherwise v before W has w genuine positive positions and v after W has \(h_v-w+1\), including both actual orders inside W's physical gap. Substitute \(h_v≤5\) in the unfavorable after count and use \(r≤w\); lower total is
+ \[
+ -72+6\eta+12\eta w+(3\eta w-126)r
+ \ \ge\ 3\eta w^2+(12\eta-126)w+6\eta-72.
+ \]
+Here \(w≤5\) so the coefficient of r is negative. The latter can be negative only at w1,w2: the two lower debts are \(51+21/16\) and \(30+42/16\); beyond that the quadratic is positive and increasing. One W0 reservoir above 99 pays their total <85, in this same actual \(\tau\). No late relative position used above is counted twice.
+
+### W-roof first: W,b forced initial, u/S handled genuinely
+
+Hold true late u,S positions when u is late (necessarily S late). The core a,b,W has two orders; v0 has five real orders respecting a<v. Among those C twice and A three times, B never, giving \(31+4(\eta-7)=123/4\). In every positive-gap v position, A is false; if all B hits are dropped, its raw score over the two initial orders is at least \(12-2\eta=-15/8\). At most five physical positive v gaps with two actual splits by u,S gives ≤7 real locations. Hence each such u,S pair contributes at least \(141/8>17\). Drop those positive sums except at the boundary below.
+
+For remaining u initial set \(t=h_v≤5,\ s=h_S≤6\). If S initial, v0 gives \(144+36(\eta-7)\); every late v gives \(54-9\eta\). If S at positive gap j, its true v0 core contribution is \(51+15(\eta-7)\). True positive v before S has \(\min(t,j)\) positions and gives \(3-5\eta\) each (initial a,b,u,W has five true orders with C twice); true positive position after S has \((t-j+1)_+\) positions and gives \(48-5\eta\) each. Both orders in their common positive gap are counted if allowed. Therefore exact raw score with u gap0 is
+ \[
+ F(t,s)=144+36(\eta-7)+t(54-9\eta)
+ +\sum_{j=1}^s\{51+15(\eta-7)+(3-5\eta)\min(t,j)+(48-5\eta)(t-j+1)_+\}.
+ \]
+
+Here is a scalar positivity proof, not a cutoff verification. For s≤t the function is concave in s: its exact successive increments are \(15\eta-54+(48-5\eta)(t+1)-45j\) at j=1,…,t, which makes the concavity immediate. Use endpoint s0 (globally ≥99) and s=t, where
+ \[
+ F(t,t)=36\eta-108+(25.5+\eta)t+(25.5-5\eta)t^2
+ \]
+ is concave and positive at t0 and5 (141.75 and 74.25). For s≥t the increment is constant \((15\eta-54)+(3-5\eta)t\). Thus it is enough to check endpoint s5 for \(0≤t≤5\), and beyond that s6. Exact substitution gives
+ \[
+ \begin{aligned}
+ F(t,5)&=111\eta-378+(94.5-39\eta)t+22.5t^2,\\
+ F(t,6)&=126\eta-432+(97.5-44\eta)t+22.5t^2.
+ \end{aligned}
+ \]
+At \(\eta=111/16\), the first is \(392.0625-176.0625t+22.5t^2\), positive by completing its square. The second is \(442.125-207.75t+22.5t^2\), decreasing on [0,3] and its t3 value is \(171/8>0\). Only (t,s)=(4,6),(5,6) can be negative, with respective exact scores \(-231/8,-273/8\). If actual \(h_u≥1\), in these caps \(h_S=6\); u at physical gap1 admits each of the six true S positive gaps. Their independently positive u-late reserves ≥\(6\cdot141/8\) pay the entire possible u0 deficit. Thus for a genuinely negative retained word, u as well as b,W has actual cutoff0.
+
+### Pay the remaining two caps inside the same original poset
+
+The true S-roof successor hypothesis rules out t5,hS6: all five retained possible roofs would then precede the first exterior and would have to avoid S, contrary to the hypothesis. In t4,hS6 there are four real nonroot roofs before first exterior and literally none has S as ancestor (all precede S's actual first successor rank7). Therefore there is exactly one later nonroot roof R, it really succeeds S, and it is last in the true internal H-nonroot order. R is not a new assumption or a per-word changed comparison. Fix order of those five actual roofs and actual retained exterior labels, then vary only true exterior interleaving of this last R. At any bad retained word at least two first actual exteriors precede R (rank≥7), and at most eight do: R is incomparable with v and with every exterior before it in any extension (no exterior can be below a roof). Thus at most seven bad placements of R occur (j=2,…,8), each of debt at most 231/8.
+
+Two genuine donor words are obtained by placing the same R before every exterior or directly after the first exterior, preserving the actual roof and exterior orders. These are both legal because the original roof carrier is a true lower ideal, and moving R earlier cannot create a missing exterior predecessor. The original first true retained rank already was a W and u successor and is unchanged. In the original bad words the first two exteriors were not S-successors (actual c_S=7), so the donors have respectively true (t,s)=(5,4),(4,5). Equation above gives raw margins 169.3125 and 47.8125, even keeping only u0 (u-late never hurts), total \(1737/8=217.125\). Seven bad costs amount to at most \(1617/8=202.125\). Thus at most one fixed carrier of actual roof order and exterior order can draw from each such pair; aggregate surplus ≥15, no multiple charge. This covers all genuinely negative \(\tau\) groups and proves the fixed global sign. The other truth subgate, when S has NO actual roof successor, is not covered by this transfer and needs a separate proof.
