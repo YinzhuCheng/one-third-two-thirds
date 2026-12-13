@@ -1,0 +1,89 @@
+# The same three fixed comparisons with six or seven retained elements
+
+## Whole mathematical theorem
+
+Let \(a,b,u,v,c,r,s\) be a true lower ideal, with complete strict predecessor masks \((0,0,1,1,2,7,11)\) in that order. In particular \(r\) really has predecessors \(a,b,u\), not merely \(a,u\); \(s\) really has \(a,b,v\). Assume the degree of incomparability of r is at most 9. Suppose each possible **first actual exterior to this ideal** has complete predecessors containing at least one of
+\[
+\{a,b,c\},\qquad \{a,b,u,r\},\qquad \{a,b,v,s\}.
+\tag{1}
+\]
+No other upper-layer restriction is used. Then in the full original law
+\[
+\Pr(v<u)+\Pr(c<v)+\Pr(r<c)+\Pr(b<a)>4/3.
+\tag{2}
+\]
+The same result holds in the six-mark variant: omit s entirely from the marked ideal, retain the true first six masks \((0,0,1,1,2,7)\), require only one of the first two supports of (1), and no degree bound on r is needed. In either variant, if the authentic original entrance has \(b\) first with probability below \(1/3\), the **original literal unit triple in (2)** has sum greater than 1. There are only two true minima, a,b, by the ideal and first-exterior premises, so \(b<a\) is exactly the original b-first event. This uses one fixed original comparison, never a different pair on a different word.
+
+## True cutoffs and finite low moments
+
+Fix a complete genuine retained exterior order and integrate its ordered simplex. Write \(\xi\) for the first coordinate (endpoint when empty). All actually possible first supports include a,b; these marks both have the true upper cutoff \(\xi\). The first support caps c, r, or s at \(\xi\), respectively. A cap on r at \(\xi\) truly also caps u, and a cap on s at \(\xi\) caps v. Denote the original upper cutoffs for r,c by \(R,C\). Since r is incomparable to \(v,c,s\), its actual post-\(\xi\) cutoff shape is at most 6; any retained point before its true first successor spends an incomparable place. Endpoints, including empty exterior, follow the same rule.
+
+Split low (at most \(\xi\)) from high using this actual coordinate. a,b are always low. Given a,b and the low u/v (when present), the following exact low intervals, on scaling \(\xi=1\), account for the entire genuine low law:
+\[
+c\in[b,1],\qquad r\in[\max(b,u),1],\qquad s\in[\max(b,v),1].
+\]
+Whenever r or s is low, its own true predecessors force the corresponding u or v low as appropriate. The low u,v themselves range from a to 1; any high u or v automatically satisfies its marked lower bound. High r or s attaches to u/v in its genuine upper interval if that predecessor is also high; that true tail mass is not replaced by an independent product in the proof.
+
+Here is the exact low coefficient computation. Integrate the base a,b and any low u,v in their at most eight fixed symbolic orders: u,v (when present) follow a, and b is inserted in any base position. A low c factor is \(1-b\), a low r factor is \(1-\max(b,u)\), a low s factor is \(1-\max(b,v)\). For the corresponding comparison \(c<v\) with both low, replace c's factor by \((v-b)_+\). For \(r<c\) with both low, replace their two factors by \((1-\max(b,u))^2/2\), their true area in the low rectangle (r has the later lower endpoint). Comparisons \(b<a\) and low \(v<u\) are indicators on these known symbolic orders. For mixed low/high ordinal comparisons, use the true deterministic sign; where both compared names are high, record zero here and preserve their genuine overlap when needed. Each polynomial integral in fixed order is given by
+\[
+\int_{0<x_1<\cdots<x_j<1}\prod_i x_i^{p_i} dx
+=\prod_{i=1}^j (p_1+\cdots+p_i+i)^{-1}.
+\]
+In units \(1/n_0!\) for the \(n_0\) actual low labels, the required elementary coefficients are:
+\[
+\begin{array}{c|rrrrr|r}
+\text{actual high names}&Z_0&b<a&v<u&c<v&r<c&3\text{(hits)}-4Z_0\\\hline
+\varnothing&102&36&51&30&36&51\\
+s&40&15&14&18&14&23\\
+r&40&15&26&12&0&-1\\
+rs&20&8&10&9&0&1\\
+ur&9&4&9&3&0&12\\
+urs&6&3&6&3&0&12\\
+vs&9&4&0&9&3&12\\
+vrs&6&3&0&6&0&3\\
+uvrs&3&2&0&3&0&3\\
+c&22&6&11&0&22&29\\
+cs&11&3&4&0&11&10\\
+vcs&3&1&0&0&3&0\\
+cr&11&3&7&0&0&-14\\
+ucr&3&1&3&0&0&0
+\end{array}
+\tag{3}
+\]
+Zeros in comparisons of two high names in (3) deliberately omit their actual nonnegative comparison area; only the cr row will need it. The last column includes the fixed four-comparison threshold 4. To facilitate exact reproduction, in the base orders \(abuv,aubv,auvb,bauv,abvu,avbu,avub,bavu\), the all-low tuples (mass, b<a, v<u, c<v, r<c) in units \(7!\) are respectively
+\[
+(15,0,0,7,6),\ (12,0,0,4,6),\ (6,0,0,0,3),\ (18,18,0,10,6),\
+(15,0,15,3,4),\ (12,0,12,0,4),\ (6,0,6,0,3),\ (18,18,18,6,4).
+\]
+For the important cr row, the low labels are a,b,u,v,s and the only interval factor is \(1-\max(b,v)\). The same base orders have masses \(1,1,1,1,2,2,1,2\) in units \(5!\), with sum 11. Restrict b<a to the two initial-b orders (mass 3), and v<u to the last four (mass 7); these give the displayed -14 without any check over actual upper tails. The same formulas with s high are exactly the low coefficients for the six-mark version after deleting s from that high-name list: the high volume of s then is simply absent.
+
+## Three genuine first-support arguments
+
+All calculations preserve the same centered score \(3([v<u]+[c<v]+[r<c]+[b<a])-4\). The Gamma conversion uses a common overall degree (7 for the seven-mark ideal and 6 for the six-mark ideal), so comparing its integrals is equivalent to comparing the original simplex integrals. In particular integration of the independent unit-shape \(\xi\) gap cancels each low-volume factorial in (3).
+
+**C first.** c is truly low. In the seven-mark case the table includes every possible high pattern. All coefficients are nonnegative except r alone, which costs one, in units \(1/6!\), times its true high length \(R-\xi\). The all-low coefficient is 51, in units \(1/7!\). The actual rank bound gives a Gamma loss at most 6 against available 51; all remaining tail contributions are nonnegative even after dropping the unneeded upper comparison areas. In the six-mark case use the rows containing s with that high label deleted. Every low coefficient is nonnegative and the all-low coefficient is 23. No r bound is used there.
+
+**R first.** r,u are truly low. Possible high patterns in the seven-mark version are s,c,cs,vs,vcs or empty. All displayed coefficients are nonnegative, with strict all-low contribution51. In the six-mark version use the s-containing alternatives, again with all-low coefficient23. Genuine high \(c<v\) comparisons can be dropped only because the table already pays without them.
+
+**S first (seven-mark only).** v,s are truly low. If u is high then r is high and the ur/ucr rows give nonnegative signs without any high comparison. When u is low, the only potential debt has r,c both high. Put \(\rho=R-\xi,\gamma=C-\xi\). The two high names then occupy genuine independent intervals \([\xi,R]\) and \([\xi,C]\): their actual marked parents are low, and no other high mark remains in this branch. The high comparison area for \(r<c\) is \(\gamma^2/2\) when \(C\le R\) and is at least \(\gamma\rho/2\) when \(R\le C\). Thus the exact joint lower signed Gamma expression before that overlap is
+\[
+51+29\,\mathbb E\gamma-\mathbb E\rho-14\,\mathbb E(\gamma\rho),
+\]
+to which the genuine \(33\) times the true high \(r<c\) area must be added. If \(R\le C\), this gives at least \(51+29\mathbb E\gamma-\mathbb E\rho+(5/2)\mathbb E(\gamma\rho)>0\), since \(\rho\) has shape at most 6.
+
+When \(C\le R\), let \(g,p\) be the actual shapes of \(\gamma,\rho\); \(p\le6\). Their shared true prefix gives \(\mathbb E(\gamma\rho)=g(p+1)\), and the overlap contributes \((33/2)g(g+1)\). The resulting expression is
+\[
+51+29g-p-14g(p+1)+\tfrac{33}{2}g(g+1)
+\ \ge\
+45-\tfrac{105}{2}g+\tfrac{33}{2}g^2>0.
+\]
+The inequality uses \(p\le6\). The last quadratic has positive minimum \(45-(105/2)^2/66>3\) over the entire real line, not just integer ranks. This retains the true \(r<c\) high area and both shared-prefix moments, instead of lower bounding each high event on its own law.
+
+Every genuine exterior order has strict positive centered signed weight and the score is fixed globally. Summing proves (2). Authentic b-minority then gives the original unit triple bound, without any finite Bernstein coefficients.
+
+
+## Original-reference and source interface
+
+The authentic original \(\S4.2\) continuation fixes exactly two true minimal elements and gives \(P(b\prec a)=P(b\text{ first})<1/3\). Thus the original three-event inequality follows from the four-event one under its original premise. Some independent normalized recipients use different old literal weights or a different subset of comparison labels; for them this fixed set of genuine inversions excludes the same original strict majority reference. The weights of such older proofs are not claimed to be identical to the new bank.
+
+The verified shared width-four/width-five transfer has 8 full keys/11 aliases in the six-mark gate and 29 full keys/33 aliases in the seven-mark gate, all disjoint and previously structured finite. The matched true predecessor and first exterior constraints treat omitted real marks as exterior labels, rather than imposing a false canonical exclusion on them. Full normalized delta SHA-256 `33b2f6bb497638895e9215e296ff8ea06f431b5675416b5e7c2728708cfd8bdd`; exact original aliases SHA-256 `c8a3643aca3ec29ef55a17a7df11153a36ffc14775c6b86b4f31fa95b1c5cf8f`.
