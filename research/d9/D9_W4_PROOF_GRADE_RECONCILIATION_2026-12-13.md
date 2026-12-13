@@ -1,6 +1,6 @@
 # Width four: exact formal complement of the audited paper union
 
-The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **50,124 paper keys and 57,661 original aliases** (95.96049% of formal keys). Remaining totals are exactly **2,110 formal keys and 2,577 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
+The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **50,231 paper keys and 57,786 original aliases** (96.16533% of formal keys). Remaining totals are exactly **2,003 formal keys and 2,452 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
 
 ## Full family balances (keys / original aliases)
 
@@ -12,13 +12,13 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 | v-first, phase 0 / mode 1 | 351 / 414 | 230 / 269 | 121 / 145 |
 | v-first, other phase / mode 0 | 114 / 116 | 7 / 7 | 107 / 109 |
 | v-first, other phase / mode 1 | 6 / 6 | 6 / 6 | 0 / 0 |
-| two-chain, mode 0 | 1,224 / 1,458 | 335 / 381 | 889 / 1,077 |
+| two-chain, mode 0 | 1,224 / 1,458 | 442 / 506 | 782 / 952 |
 | two-chain, mode 1 | 145 / 160 | 145 / 160 | 0 / 0 |
 | three-leaf, mode 0 | 140 / 149 | 68 / 70 | 72 / 79 |
 | three-leaf, mode 1 | 13 / 13 | 13 / 13 | 0 / 0 |
 | small | 42 / 42 | 11 / 11 | 31 / 31 |
 | base | 2 / 2 | 1 / 1 | 1 / 1 |
-| **Total** | **52,234 / 60,238** | **50,124 / 57,661** | **2,110 / 2,577** |
+| **Total** | **52,234 / 60,238** | **50,231 / 57,786** | **2,003 / 2,452** |
 
 ## Source families in the exact complement
 
@@ -26,24 +26,24 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 |---|---|---:|---:|
 | v-first | mode 0 (all phases) | 996 | 1,244 |
 | v-first | mode 1 | 121 | 145 |
-| two-chain | mode 0 | 889 | 1,077 |
+| two-chain | mode 0 | 782 | 952 |
 | two-chain | mode 1 | 0 | 0 |
 | three-leaf | mode 0 | 72 | 79 |
 | small | not a terminal/continuation split | 31 | 31 |
 | base | not a terminal/continuation split | 1 | 1 |
-| **Total** | | **2,110** | **2,577** |
+| **Total** | | **2,003** | **2,452** |
 
 The remaining v-first rows split into 889 keys / 1,135 aliases, phase-0/mode-1 121 / 145, and other phases/mode-0 107 / 109. The v-first accepted paper subtotal 1,384 keys / 1,786 aliases is reconstructed from the actual accepted transfers, not inferred from subtraction. The entire stem and three-minimum families are already on paper (43,495 keys / 43,495 aliases and 4,672 keys / 11,744 aliases, respectively).
 
 ## Reproducibility and interpretation
 
 - All normalized original obligations and their aliases (paired catalog) SHA-256: `277fbf6032807f788542e57c95555199a7b04ea7348173e58ea297f598c30d64`.
-- Accepted paper keys with family tags: `97b3a644912bf8df323b1ad749181ecdb4f9e9c92ea148bd05d89b63746a0df4`; complete original alias payload: `191be589e1490c98a37f065320267758e9b92c6a25d7f2b33f0ac0a8668507a0`.
+- Accepted paper keys with family tags: `6f0f1a1224f1c6aad54cf452cdbd500bf5737fd3fddb53d8cab02051a2d695aa`; complete original alias payload: `4662d623314fc638273907a6f5735fb80b2871bbcd53be3651745120fca37b4f`.
 - The complement is the set difference from the above full catalog and exact paper union, whose native family and mode totals are shown here.
 
 The source audit replayed the individual v-first transfers, fifteen two-chain proof batches, and eleven three-leaf proof batches. A remaining key is not a mathematical counterexample, and it does not yet mean that nobody has a paper proof for it. The exact complement identifies the native proof obligation and reference. A further audit grades each complete replacement by whether it eliminates all proof-bearing finite sign checks, still uses a structural finite certificate, or has only the original certificate verified. It does not award a key based on one conditional continuation. In particular the 52-key mixed-root subfamily still requires all genuinely allowed exterior options.
 
-The two largest residual areas are **1,117 v-first** and **889 two-chain** obligations (2,006 of 2,110). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
+The two largest residual areas are **1,117 v-first** and **782 two-chain** obligations (1,899 of 2,003). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
 
 ## Actual width-free transfer: 45 original keys, 48 aliases
 
@@ -175,4 +175,10 @@ The independently reviewed A group spans the genuine V171 one-blocker rotation a
 
 [The independently audited Q9 support-three proof](D9_SIX_SEVEN_MARK_FIXED_TRIPLE_MINORITY_PAPER.md) removes 37 keys/44 aliases from the structured grade in each width: 8/11 with six retained labels and 29/33 with seven. Only the seven-mark proof needs the true cutoff after the first gap of r to have shape at most six. Sources with different literal former banks are excluded by the same fixed genuine inverses, never treated as preserving old weights. The original genuine minority of b is verified on all joined continuations. [The generalized first-c-or-r theorem](D9_FIRST_EXTERIOR_ONE_OF_TWO_LABELS_FIXED_THREE_COMPARISONS.md) independently adds two Q7 singleton keys; the original suffix is one genuine roof mark, and canonical first exterior was verified without assuming any sampled cutoff. One exact unit bank and one alternate fixed unit bank. The two batches are disjoint, and all 39 keys were structured in the preceding grade union.
 
-**Current exact grades:** paper **50,124 / 52,234 (95.96049%)**, 57,661 aliases; structured **712 / 865** (keys / aliases); unclassified **1,398 / 1,712**; total non-paper **2,110 / 2,577**. Paper digests `97b3a644912bf8df323b1ad749181ecdb4f9e9c92ea148bd05d89b63746a0df4` / `191be589e1490c98a37f065320267758e9b92c6a25d7f2b33f0ac0a8668507a0`; structured `9a967b89327a105f83fe7e4a53b299849653bc28c42e2c12de9b993d1a0ca82e` / `9d177e5b72f6b6226471336ac87c3becf54ac492ad9fee7ef0d0c4b5f0c917ef`; unclassified `671deeb90d1f3b2d3dfa492fce66abdec7a957905a20d5cbba1600a25b6336b4` / `32a464729f0644811830446ff2b0e7b4b05656d2fef102a388c5e6dfe2abfdae`. The complete remaining set is the disjoint union of the last two grades, with digests `06bdf3738239e471d336e1e5fd2f3d7a65736736109cc05507eaac040ad0a701` / `987188c44121a4a2ddc9a6a1799192c137fe69750b05917a1ceebe1eb402e999`.
+**Preceding checkpoint:** paper **50,124 / 52,234 (95.96049%)**, 57,661 aliases; structured **712 / 865** (keys / aliases); unclassified **1,398 / 1,712**; total non-paper **2,110 / 2,577**. Paper digests `97b3a644912bf8df323b1ad749181ecdb4f9e9c92ea148bd05d89b63746a0df4` / `191be589e1490c98a37f065320267758e9b92c6a25d7f2b33f0ac0a8668507a0`; structured `9a967b89327a105f83fe7e4a53b299849653bc28c42e2c12de9b993d1a0ca82e` / `9d177e5b72f6b6226471336ac87c3becf54ac492ad9fee7ef0d0c4b5f0c917ef`; unclassified `671deeb90d1f3b2d3dfa492fce66abdec7a957905a20d5cbba1600a25b6336b4` / `32a464729f0644811830446ff2b0e7b4b05656d2fef102a388c5e6dfe2abfdae`. The complete remaining set is the disjoint union of the last two grades, with digests `06bdf3738239e471d336e1e5fd2f3d7a65736736109cc05507eaac040ad0a701` / `987188c44121a4a2ddc9a6a1799192c137fe69750b05917a1ceebe1eb402e999`.
+
+### A fixed fourth inverse plus half of the root comparison
+
+[One fixed-score theorem for genuine s masks 9, 13 and 15](D9_SUPPORT_THREE_FIRST_S_WITHOUT_B_CUTOFF_PAPER.md) keeps the actual nonzero common lower of the high r,c intervals when b can be high. The first-support cases select inequalities in the proof, not different comparisons. For the exact native original comparison reference every term is a genuine inverse, though the original signed bank is not invariably the same. After excluding 21 already-paper true terminal keys, exact joins in each width add 107 keys/125 original aliases, of which 104/121 were structured and 3/4 had no joined grade. Delta digests `f199149547718d3c6cf3dc58d4f9c7705d80d596b923356bce0d6b3a0af4092a` / `a2b32afd822016742a5878b11daa2b3088a6269a8a5aa8fc26238ff7b224c758`. This is a new independently checked inequality plus independent all-continuations source join, not a relabeling of the earlier s-mask11 theorem.
+
+**Current exact grades:** paper **50,231 / 52,234 (96.16533%)**, 57,786 aliases; structured **608 / 744** (keys / aliases); unclassified **1,395 / 1,708**; total non-paper **2,003 / 2,452**. Paper digests `6f0f1a1224f1c6aad54cf452cdbd500bf5737fd3fddb53d8cab02051a2d695aa` / `4662d623314fc638273907a6f5735fb80b2871bbcd53be3651745120fca37b4f`; structured `6ee7b045068ee63b088d2cdc682ce782adfdf5fb674f6faabb6854d63133fb0c` / `fb6516f5125382165e0f432ff319b57425d8285e90b1c1cdd221ac354e4c1963`; unclassified `4d57778bc5b72a671071b3061e92e9a81ee094b4c05926cb3a9e780dcd3267b1` / `b4f6dda8d63667cb8e46fdf14b281d5b677bfdf07ce81541a61bf69b9ff46a04`; full non-paper `a7b1dfef057dba04132577fd42f5066c99aa7be5130dc614117c126ec5e6d166` / `d2d51b7d67939b3a1290292a5089a3c910922757aad095e2d83b2a47ce5d8a42`.
