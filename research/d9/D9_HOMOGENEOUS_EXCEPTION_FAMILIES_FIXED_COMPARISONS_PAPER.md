@@ -1,4 +1,4 @@
-# Homogeneous exterior exception families in the seven-roof D9 structure
+# Exterior exception families in the seven-roof D9 structure
 
 Work in the saturated width-four context with true heads \(a,b,u,v\), \(D(u)=D(v)=\{a\}\), and seven actual roofs \(H\) above \(b,u\) and incomparable with \(v\). These named heads and roofs form a true ideal, and every other element is truly above \(v\). The true first exceptional outsider \(X\) has \(D(X)=\{a,b,v\}\) and a genuine unique exterior incomparable \(Z\). Let \(Y_1,\ldots,Y_m\) be all further real exterior points incomparable with \(Z\). Every \(Y_i\) is above \(X\), and every remaining exterior \(C\) is above \(X,Z\). No \(C\) precedes a \(Y_i\) (as it follows \(Z\)). When \(m\ge2\), the \(Z\) roof ideal is nonempty: otherwise X and the \(m\) Ys and seven roofs already give degree at least ten. If \(d=|D(Z)\cap H|\), then necessarily \(d\ge m-1\), by counting these actual incomparable points and the \(7-d\) incomparable roofs. In particular \(m\le8\). Whenever \(m\ge1\), \(Z\) is above all four heads: if \(d>0\) this follows from a true roof predecessor and \(v<Z\); if \(d=0\), actual incomparabilities with the roofs, \(X\), and \(Y_1\) saturate D9, and the ideal property excludes having an exterior point before a head.
 
@@ -70,7 +70,7 @@ For \(E^*\prec Z\), \(E^*\) must be supported: all \(C\) are truly above \(Z\). 
 \]
 The two cases partition the genuine extensions. This also proves the arbitrary all-unsupported case with \(\ell\ge2\); no separate sign proof for that case is needed. The binomial sign step in the early sector needs only \(n+1\le 2(\ell+2)\); the saturation that forces the chain and all boundary relations must be proved again before migrating to a different degree bound.
 
-## Exactly one unsupported exception: full roof above the first exceptional branch
+## Exactly one unsupported exception when Z is above every roof
 
 Suppose \(Z\) is above all seven roofs, exactly one \(Y_i\) is unsupported, and there are one to four supported labels, each above at least two actual roofs. Then \(w=39/5\) gives strict positivity. No two supported labels are required to share a predecessor.
 
