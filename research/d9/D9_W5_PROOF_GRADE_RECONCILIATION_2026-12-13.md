@@ -34,11 +34,11 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,607 | 0 | 0 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 365 | 1,045 | 1,287 |
+| two_chain | 1,410 | 373 | 1,037 | 1,278 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **127,027** | **2,668** | **3,381** |
+| Total | 129,695 | **127,035** | **2,660** | **3,372** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The last 236 three-minimum original keys have now been proved by the separate triple-private c-first theorem and all original aliases have been matched. The full 36,607-key three-minimum bank is paper. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
@@ -152,4 +152,8 @@ The last **236 original keys / 1,986 aliases** in the three-minima family are pr
 
 In the unrelated two-chain family, two [exact native V280 proofs](D9_PRIVATE_BANK_SYMBOLIC_SHUFFLES_AND_REAL_FIRST_IDEAL_TRANSFER.md) and one [further included original unit proof](D9_TWO_CHAIN_ROOTED_IDEAL_FIVE_NATIVE_LIFTS_PAPER.md) add 3 / 3. Seven additional [shared-successor original references](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) have a complete true-scope proof using the source premise that the complement of the true upper filter of a is exactly the chain b<c. Three preserve literal unit weights; four use the same fixed alternative inverse comparison bank to exclude each unchanged original reference. These 10 / 10 also match width four. No archived grade title is used as a sign proof.
 
-**Current paper union: 127,027 / 129,695 (97.94287%) with 229,385 aliases.** Verified structured remains 760 / 1,012; unclassified **1,908 / 2,369**; total non-paper **2,668 / 3,381**.
+**At that checkpoint, paper union: 127,027 / 129,695 (97.94287%) with 229,385 aliases.** Verified structured remains 760 / 1,012; unclassified **1,908 / 2,369**; total non-paper **2,668 / 3,381**.
+
+The verified 127,027 checkpoint has complete key/alias digests `092803227d811edec82d3b82030dffe94b438000afb1a0cc6c0a31434a6a8950` / `f376639f3d6a3bda1671be287039eb67fdd14e86174836a6b5a5d267c698a52b`. After that checkpoint, [the independently reviewed unrestricted shared-rank variant](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) adds eight original mode-0 keys / nine aliases with the exact literal unit bank (the source node S truly has full predecessor mask 11). All actual exterior points are above a by the original full two-chain hypothesis, not an assumption on sampled exterior words. This is disjoint from the seven shared-successor keys above. Added normalized/alias digests `99de4a73a99ce457748306c5d662c7e001493d491f0c3416f58fb214e14c3a29` / `8ddbb5c4499ddb8c34829652a50b680309792250bd6a044b5feb8ef6f67435c7`.
+
+**Active paper: 127,035 / 129,695 (97.94903%) with 229,394 aliases.** Structured finite currently 760 / 1,012, unclassified 1,900 / 2,360. Complete paper and alias sets, not just counts, are used for each transfer.
