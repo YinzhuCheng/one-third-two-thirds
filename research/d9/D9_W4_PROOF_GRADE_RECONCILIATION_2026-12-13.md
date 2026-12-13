@@ -448,3 +448,9 @@ The [corrected and independently audited fixed comparison theorem](D9_TWO_CHAIN_
 Exact **3 singleton keys / 3 aliases**, all previously structured finite, cid331/r1,r7,r3; original references \(012354678,012354687,012354867\) have the required four fixed directions. This is an alternate fixed bank on the original extension law. The earlier higher-mask variants and the opposite reference do not enter this increment. Delta hashes: `5cc072619ea1b5ab20485424386191860575eb6564adbe36ffc836a4e582cd7b` / `7f30d40f55dd289406ded12a3fc3e5c4722ef5bf670478da448fa276564ba71f`.
 
 **Current exact grades:** paper **50,996 / 52,234 (97.62990%)**, 58,735 aliases; structured finite **387 / 464**; unclassified **851 / 1,039**; total non-paper **1,238 / 1,503**. Denominator unchanged.
+
+Full independent source replay (key / alias SHA-256):
+- Paper: `ceb371b7813f9713410d01eb098a226244263646fc8ceec5114ddf024bfcbabd` / `1c04b0d694f90f82c99e07b28f7d650cf4d848f95772ad98060a32d805e0178c`.
+- Structured finite: `6785eafb69e7212802d27794789cc88a9949b79bd143bee393c1c47d2c797a0d` / `96aba20da05b88373151771a7f4dc53c0db075e96c49c05ba3bf98b1b5f30ee0`.
+- Unclassified: `54784f721570cf869afbbe0a58141339f194b1c1ad66d9ca8593e3b29f7a250a` / `3add222a7c07f105118d30d8de72c1954d9ec6d9e53acc36ca6c77b9adfedb7b`.
+- Non-paper: `9ab692affa55537ab7b199e96ac69254040019e62f07348fe71687740d9adaf2` / `bbb13f3e9aa8267eefb288f453462efdf3f7225b6e47318e439f57fe9e85a570`.
