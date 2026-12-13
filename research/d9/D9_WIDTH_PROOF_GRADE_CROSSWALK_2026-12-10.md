@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,978/52,234 verified paper (93.76651%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,981/52,234 verified paper (93.77226%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2088,3 +2088,7 @@ The [rank-lift extension](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12
 ### Width 4: complete slots for a true release (+2)
 
 The [complete-slot extension of the same rank mechanism](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12-13.md#complete-insertion-of-a-true-release-the-mixed-comparison) proves Pr(c before v)+Pr(v before x)+Pr(b first)>1 on the true original law when the indicated genuine a-only release and b-successor are fixed. Every legal v slot carries its original b,c completion count; no arbitrary mixture of two extremal v ranks is used. The paper theorem overlaps seven old stopping keys and adds 2 complete mode-0 originals, digest `fcc7feae67184637e4af17ebda4d76b810bbc97300edd21a5db72aa48d2475fe`. Two_chain **219/1,369**, width-four floor **48,978/52,234 (93.77%)**. The two stronger v-first continuation results, including the three-ancestor b-only gate, do not add complete keys.
+
+### Width 4: a genuine child of the first of three leaves (+3)
+
+The [shared six-mark moment](D9_W4_THREE_LEAF_TRUE_U_CHILD_ARBITRARY_TAIL_PAPER_2026-12-13.md) uses the genuine early child with actual complete predecessor set {a,u} or {a,b,u}. It proves Pr(v before x)+Pr(w before v)>2/3 for the fixed original reference, without terminal exhaustion or constraints on a true tail. Of six complete mode-0 hits, three already use the old stopping theorem and three are new. Independently replayed exact source digest `d1c032d6af1bd44b67a3d8be403257c6b1b55c2cc274c990f5cdf08ab3b904d3`. Three_leaf **23/153**; width four **48,981/52,234 (93.77%)**. Together with +2 in two_chain the overall improvement since the last stable report is five original obligations.
