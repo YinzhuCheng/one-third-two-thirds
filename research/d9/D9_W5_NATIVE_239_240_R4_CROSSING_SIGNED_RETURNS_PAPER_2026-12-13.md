@@ -14,7 +14,7 @@ Only the true order \(5<4<6<8<7\) has negative score, and it has weight −1. Al
 
 ## 1. Actual 4 late
 
-When 4 is late, the true first exterior point \(e_1\) is in \(K=P\setminus U(4)\). If it is above actual 8, it is above actual 6. Otherwise, since it is first exterior its strict predecessors are in Q, and it is eligible for the native ninth place in the smallest canonical predecessor-mask order **within the true ideal (K=P\setminus U(4)), not in the whole poset**: no predecessor is 8 (by the alternative), or 4 (it is in K). A mask less than the recorded 79 (or 111) would contradict the true canonical prefix. Omitting both 6 and 7 as well as 4 would yield at most 47. Thus \(6<e_1\) or \(7<e_1\). In the former case 6 is early, ensuring [6<4]; in the latter 7 is early, so the unique negative order is impossible. The late-4 account is nonnegative; no mode-1 exhaustion is invoked.
+When 4 is late, the true first exterior point \(e_1\) is in \(K=P\setminus U(4)\). If it is above actual 8, it is above actual 6. Otherwise, since it is first exterior its strict predecessors are in Q, and it is eligible for the native ninth place in the smallest canonical predecessor-mask order **within that true ideal \(K\), not in the whole poset**: no predecessor is 8 (by the alternative), or 4 (it is in K). A mask less than the recorded 79 (or 111) would contradict the true canonical prefix. Omitting both 6 and 7 as well as 4 would yield at most 47. Thus \(6<e_1\) or \(7<e_1\). In the former case 6 is early, ensuring [6<4]; in the latter 7 is early, so the unique negative order is impossible. The late-4 account is nonnegative; no mode-1 exhaustion is invoked.
 
 ## 2. Actual 4 early, common returned-slot account
 
