@@ -495,3 +495,11 @@ For the exact phase-0/mode-0 source with full raw prefix \((0,0,1,1,1,3)\), the 
 Exact net **4 keys / 4 singleton aliases**, cid16–19/r1 with literal \(0123456\), all previously unclassified and disjoint from the first mask≥9 entrance. Delta key/alias fingerprint: `6247e8105b4e190af667fcf7e67621bba40aed5b501bc4dad44735194dd2db95` / `79b67b6949ce896610de5cf4415154a7a3019b3cad33255153e830d1d79e5a15`.
 
 **Current exact grades:** paper **51,032 / 52,234 (97.69882%)**, 58,775 aliases; structured finite **387 / 464**; unclassified **815 / 999**; total non-paper **1,202 / 1,463**. Denominator unchanged; residual three-leaf **45 keys / 49 aliases**.
+
+## True width-four support for both equal-predecessor markers after W
+
+The [independently audited symmetric comparison](D9_W4_W13_DUPLICATE_ROOTS_FIXED_SYMMETRIC_COMPARISONS_PAPER.md) uses the fixed original weights \(6,3,5,2,2\) on \(c\prec R,\ W\prec c,\ v\prec u,\ t\prec W,\ q\prec W\). It neither assumes \(t,q\) have equal successors nor chooses the earlier marker in each extension. In the actual nine-name lower ideal the four names \(c,W,t,q\) form an antichain. Every later true roof must succeed at least one of \(W,t,q\) (otherwise together with c it gives a true five-antichain). This is why the proof transfers only to width four at this entrance. The t-first and q-first domains use the same symmetric score; all real v and W dependencies and literal ties are retained.
+
+Net **1 key / 2 aliases**, cid330/r1,r7, original phase-0 mode 0, exact head \((0,0,1,1,2,7,13,39,39)\). The two original references both put W before the two marked points. This exact source subset was formerly structured finite. Delta key/alias `bc37ff7cd1b026a12c12f1d12f961c1b547bfc3beab024bb171dba3c90b4c262` / `466467414bdf878938b9662e4419c48458ffb5d82819bc488526b3a1f68f70da`.
+
+**Current exact grades:** paper **51,033 / 52,234 (97.70073%)**, 58,777 aliases; structured finite **386 / 462**; unclassified **815 / 999**; total non-paper **1,201 / 1,461**. Denominator unchanged. The opposite q-before-W and t-before-W entries are not covered.
