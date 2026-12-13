@@ -454,3 +454,17 @@ Full independent source replay (key / alias SHA-256):
 - Structured finite: `6785eafb69e7212802d27794789cc88a9949b79bd143bee393c1c47d2c797a0d` / `96aba20da05b88373151771a7f4dc53c0db075e96c49c05ba3bf98b1b5f30ee0`.
 - Unclassified: `54784f721570cf869afbbe0a58141339f194b1c1ad66d9ca8593e3b29f7a250a` / `3add222a7c07f105118d30d8de72c1954d9ec6d9e53acc36ca6c77b9adfedb7b`.
 - Non-paper: `9ab692affa55537ab7b199e96ac69254040019e62f07348fe71687740d9adaf2` / `bbb13f3e9aa8267eefb288f453462efdf3f7225b6e47318e439f57fe9e85a570`.
+
+## Four genuine insertion ranges for one original unit pair
+
+The [independently verified complete proof](D9_LATER_PHASE_FOUR_TRUE_INSERTION_RANGES_PAPER.md) retains the original unit comparisons \(4\prec5,\ 5\prec7\) and their genuine conjugate. In phase-1 mode 0 the actual prior pivot \(v\) is exhausted but \(b\) is live; the neutral twin remains in the original law. The four cases concern the true cap of 5 being zero, the true cap of 7 at least the one of 4, the actual zero outer cap, and the remaining positive reverse gap range. The last uses actual re-exteriorization of fixed label 7, an injective genuine twin replacement for the deleted positive threshold mass, and an explicit bound on the disjoint early reserve. It does not infer signs from the historical archive label or sweep true cutoff configurations.
+
+Exact net **2 previously unclassified singleton keys / 2 aliases**, phase-1 cid3/r7,r8; masks \((0,0,1,1,3,7,7,13)\), literals \(01237546,01237645\). Equal full prefix masks in other original banks do not produce credit. The exact key and alias hashes are `3301f5dc5480f68f90c81b7947f44aa47649da5bfaa2a73111a61c7dd54dc93e` / `b536a156da1088dd9a73feea178ee92ce7c4483b57b780232cc970da2f558b1c`.
+
+**Current exact grades:** paper **50,998 / 52,234 (97.63373%)**, 58,737 aliases; structured finite **387 / 464**; unclassified **849 / 1,037**; total non-paper **1,236 / 1,501**. Denominator unchanged.
+
+Independent replay, key / alias SHA-256:
+- Paper: `26b44df4aa258c51b169d30c6edeba5d741c41b8f35685d023e894b7a22d1aa7` / `1ddbb4d3ab0aa0b49f000426a097e759d434810fe726b2fb024541e9f25ec4ed`.
+- Structured finite: `6785eafb69e7212802d27794789cc88a9949b79bd143bee393c1c47d2c797a0d` / `96aba20da05b88373151771a7f4dc53c0db075e96c49c05ba3bf98b1b5f30ee0`.
+- Unclassified: `425b53cdc5eeb44787eb4ffa35c335e8e6fc791e66ff8f3bc538f8cd95c71f53` / `f8ab61a4ec6b0712004e63595dbb894dc5f910c9066c40d7a73efceba7b151c2`.
+- Non-paper: `9736d86c65c95f9d6a2e71ab11d0620d639de3fefdae59394350a82c2189d1c7` / `e2256c416529721c838a18e9ee7b2506cd0bf655e8bd30c968c67fbe931e8787`.
