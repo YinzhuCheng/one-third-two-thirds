@@ -536,3 +536,11 @@ The [fixed five-comparison theorem](D9_THREE_LEAF_POSTW_DOUBLE_SUPPORT_PAPER.md)
 - [q before W before t](D9_W4_W13_RAW39_Q_BEFORE_W_PAPER.md): genuine width-four four-element antichain limits the first relevant outside element; five fixed inverse comparisons with weights 8:4:6:3:3. **+1 key / 1 alias**, cid330/r3 phase 0 mode 0 literal `012354867`, previously structured finite. Delta hashes `50f0c427c77e3695186513c99b47224844cf87cd1bd121b5e52cee055dcf060e` / `8d52302b8d6f656bb8785dc2a0e2ad9740272b71e7637e776f317abde4ecec26`. Disjoint from the preceding theorem; does not cover cid174/r2 or the new width-five first-support possibility.
 
 **Current exact grades:** paper **51,078 / 52,234 (97.78688%)**, 58,825 aliases; structured finite **379 / 455**; unclassified **777 / 958**; total non-paper **1,156 / 1,413**. Denominator unchanged.
+
+### A complete hidden-sibling split for cid174/r2
+
+The [complete W13 t-before-W theorem](D9_W4_W13_T_BEFORE_W_COMPLETE_PAPER.md) combines the true sole D39 case and the two possible fixed majority directions of an actual hidden sibling with W. With two siblings on the early side, both enter one symmetric fixed score; with one on each side, apply the audited opposite-order theorem with globally fixed names. Width four restricts genuine siblings by the actual antichain with c,W. The complete original lower-ideal and exterior-above-a promises were separately audited.
+
+Exact **+1 key / 1 alias**, old structured finite, no prior paper overlap: phase0 mode0 cid174/r2 literal `01235476`, raw masks `(0,0,1,1,2,7,13,39)`. Key/alias hashes `8c1a22fe98301586a5388e1965926551449ad7782d8df51cfc2b109c6b352004` / `108eaaffa9fded5f7c2b2e547c3dc1f1870ea8665b4e15306dc08ffb291b7475`. The width-five continuation is not paid.
+
+**Current exact grades:** paper **51,079 / 52,234 (97.78880%)**, 58,826 aliases; structured finite **378 / 454**; unclassified **777 / 958**; total non-paper **1,155 / 1,412**. Denominator unchanged.
