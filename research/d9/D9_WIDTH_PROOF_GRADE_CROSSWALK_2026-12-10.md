@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,925/52,234 verified paper (93.66505%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,965/52,234 verified paper (93.74162%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2076,3 +2076,7 @@ The [first-cutoff extension](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABDEC_PAPER
 ### Width 4: all 4,672 three-minimum original keys now paper (+54)
 
 The [common double-private abcde theorem](D9_W4_THREE_MINIMA_DOUBLE_PRIVATE_FIXED_ABCDE_UNIFIED_PAPER_2026-12-13.md) requires only the two genuine a-private children in the full second layer and the fixed original reference. The fixed score (3,3,2,1) strictly exceeds 3 on the common extension law. Six symbolic moment envelopes use the actual rank budget, including the right endpoint, rather than an original-rank or profile sign scan. The 54 complete keys / 162 aliases (sorted tuple-comma-LF SHA-256 `41d16b51ec8c74b306b6c569ef14e4fea540dbde426d1a43a8900dd9f6eef6ee`) are the disjoint original complement of the previous 4,618. Thus three_minima **4,672/4,672**; total **48,925/52,234 (93.67%)**. The other 3,309 width-four original obligations are outside this verified floor.
+
+### Width 4: fixed-majority lift of a true insertion rank (+40)
+
+The [rank lift](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12-13.md) uses additional names preceding a fixed y in the original majority reference. Their probabilities under the same joint reinsertion weight yield a linear improvement of the y rank bound; actual b-successors simultaneously tighten the first b cutoff. No terminal premise is used for a proper core. Independent mathematics and source replay give 12 real terminals and 28 mode-0 keys, 40 complete keys/50 raw aliases outside the old 166, compact sorted LF SHA-256 `0b82acf3d0ba0e60a12b14b3647431c96d320277c325af7e1201537682b17a10`. Two_chain **206/1,369**; overall width-four paper floor **48,965/52,234 (93.74%)**. Remaining outside this floor: 3,269.
