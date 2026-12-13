@@ -1,10 +1,10 @@
-# Two true roof roots: all other roof points above (v)
+# Two true roof roots: all other roof points above \(v\)
 
-Let (P) have maximum incomparability degree nine and exactly two minima (a,b). The complete strict predecessor masks of (a,b,u,v,c,R,W), in that order, are ((0,0,1,1,2,7,15)). Here (P\setminus U(c)) is the true ideal of these seven names and the other roof points. Its only roof roots are (R,W), and every other roof point is above at least one of those roots. The fixed reference is (a\prec b\prec u\prec v\prec R\prec c\prec W). All counts use the original extension law. For a held word on the unmarked labels, place each marked name only before its true earliest held successor (or up to the real terminal gap), retaining all marked predecessor conditions and all legal orders inside a gap. The theorem assumes that every other roof point is above (v).
+Let \(P\) have maximum incomparability degree at most nine and exactly two minima \(a,b\). The complete strict predecessor masks of \(a,b,u,v,c,R,W\), in that order, are \((0,0,1,1,2,7,15)\). Here \(P\setminus U(c)\) is the true ideal of these seven names and the other roof points. Its only roof roots are \(R,W\), and every other roof point is above at least one of those roots. The fixed reference is \(a\prec b\prec u\prec v\prec R\prec c\prec W\). All counts use the original extension law. For a held word on the unmarked labels, place each marked name only before its true earliest held successor (or up to the real terminal gap), retaining all marked predecessor conditions and all legal orders inside a gap. The theorem assumes that every other roof point is above \(v\).
 
-### Larger actual geometric subgate: every true nonhead roof is above v
+## Fixed comparison
 
-Keep exactly the original two-root shape and fixed reference above, but replace the artificial two-roof bound with the actual geometric hypothesis that **every genuine nonhead roof is truly above v**. Under D9 there may now be up to four real nonhead roofs. Use instead the globally fixed bank \(V=[v<u],\,C=[c<R]\) at weights (2,1), i.e. \(\sum(3(2V+C)-3)>0\). No b-minority or hidden common tail assumption.
+Under D9 there may now be up to four real nonhead roofs. Use instead the globally fixed bank \(V=[v<u],\,C=[c<R]\) at weights (2,1), i.e. \(\sum(3(2V+C)-3)>0\). No b-minority or hidden common tail assumption.
 
 The genuine cutoff carrier is unchanged. The only c-incomparables among initial seven are a,u,v,R,W, hence h_c≤4; b is before every genuine retained label. Likewise v has genuine b,u,c,R incomparables so h_v≤5, and W has c,R incomparable so h_W≤7. If the first actual retained label is a roof, it truly follows v and u, as well as a,b and whichever actual root R/W it follows. Thus a,b,u,v are forced initial, and at least one real root is. We never infer v initial on an exterior-first word whose first actual exterior only follows c.
 
