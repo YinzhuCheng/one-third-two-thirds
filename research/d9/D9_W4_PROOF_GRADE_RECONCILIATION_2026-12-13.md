@@ -318,3 +318,9 @@ Exact source increment **87 keys / 116 aliases**, previously 69 / 89 structured 
 The two anti-joined transfers are disjoint and have no old paper overlap. Historical complete-union hashes immediately above are retained for their stated snapshots, not reused as hashes for these new exact unions.
 
 **Current exact grades:** paper **50,925 / 52,234 (97.49397%)**, 58,659 aliases; structured finite **418 / 497**; unclassified **891 / 1,082**; total non-paper **1,309 / 1,579**. Denominator unchanged.
+
+Full independent replay, key / alias SHA-256:
+- Paper: `da2826d72b1d24a9443089952eb1e3702ac1551468fc3fbda4c9e5cf010bc796` / `704bd271f1d5a0cdfaa9309385c52fa29c2f1ae33f36e77e8360e1f34012f11f`.
+- Structured finite: `c317c25683edc0c1253d129f6e7a870fbc97eab3fe85c913c66309a8d0b1fbbc` / `eebef85d0babc1278a4f2df28fca9ac662f24666d6c3533157f7ab9b06a4e1cc`.
+- Unclassified: `9a1237f75c482ebfb5d95aa128442838f22cf77968768d39f607516f5a469310` / `8487ad7ec13999e5cb7c66b7ca67db01ced7d01dcc33b3517774c8bb53196583`.
+- Non-paper: `75c32a459fc7ba277a8be08011d8f3d9d7434e099f3ae1fd18537122bfc4fb20` / `e72fc28937feb64b4c0d85d775e71e9610da5580fe45d3544040127c6b9731f8`.
