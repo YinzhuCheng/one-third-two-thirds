@@ -487,3 +487,11 @@ The exact phase-0/mode-0 source filter includes first five full masks \((0,0,1,1
 Genuinely smaller displayed masks that miss (v,w) are not covered. Remaining exact three-leaf obligations: 49 keys / 53 aliases.
 
 **Current exact grades:** paper **51,028 / 52,234 (97.69116%)**, 58,771 aliases; structured finite **387 / 464**; unclassified **819 / 1,003**; total non-paper **1,206 / 1,467**. Denominator unchanged.
+
+## Three-leaf initial mask 3 with a genuine additional exterior barrier
+
+For the exact phase-0/mode-0 source with full raw prefix \((0,0,1,1,1,3)\), the marked \(x\) has genuine predecessor set \(\{a,b\}\). The ensuing displayed mask 35/39/43/47 forces every true exterior point above \(w\) or \(x\): an eligible minimal counterexample in actual \(K_w\) would miss both \(w,x\) and have complete mask at most 15. The [same exact swap theorem, additional-barrier case](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP.md#a-true-additional-barrier-x-one-swap-also-pays-a-three-event-bank), uses fixed original inverses \(v\prec u,\ w\prec v,\ x\prec w\) with unit weights. Its only negative extension has \(u\prec v\prec w\prec x\), hence no exterior precedes \(w\). Swapping the actual \(u,w\) is legal and injective into score \(+1\).
+
+Exact net **4 keys / 4 singleton aliases**, cid16–19/r1 with literal \(0123456\), all previously unclassified and disjoint from the first mask≥9 entrance. Delta key/alias fingerprint: `6247e8105b4e190af667fcf7e67621bba40aed5b501bc4dad44735194dd2db95` / `79b67b6949ce896610de5cf4415154a7a3019b3cad33255153e830d1d79e5a15`.
+
+**Current exact grades:** paper **51,032 / 52,234 (97.69882%)**, 58,775 aliases; structured finite **387 / 464**; unclassified **815 / 999**; total non-paper **1,202 / 1,463**. Denominator unchanged; residual three-leaf **45 keys / 49 aliases**.
