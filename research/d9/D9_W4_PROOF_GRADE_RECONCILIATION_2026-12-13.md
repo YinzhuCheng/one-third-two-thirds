@@ -430,3 +430,13 @@ The [second analytic ordinal estimate](D9_LATER_PHASE_MASK15_TWIN_ORDINAL_DEBT_P
 Net **2 originally unclassified singleton keys / 2 aliases**, phase-2 cid3/r1 and r4, in both widths. Exact key/alias hashes: `5da25c39238dd409e6c9390f4709b004f131732ee57b9580a265d36c42ccc30b` / `8d8aa611f413f9b06632746eae05bba70dc8b20b85821b21045a2b977a7a6988`.
 
 **Current exact grades:** paper **50,987 / 52,234 (97.61267%)**, 58,726 aliases; structured finite **390 / 467**; unclassified **857 / 1,045**; total non-paper **1,247 / 1,512**. Denominator unchanged.
+
+## Six more true release variants share the same audited prefix estimate
+
+Four original phase-2 references are the [single actual gate above one or both twins](D9_LATER_PHASE_ACTUAL_GATED_TWIN_PREFIX_PAPER.md). These preserve the original twin unit pair and hold actual label 7, with the true predecessor set of 7 followed literally. It is one gate label in both forms; the latter has two required twin predecessors. All normalized affine prefix estimates compare genuine available tied-slot words. Exact aliases: cid5/r1 and cid4/r3 (one true required twin), cid6/r1,r2 (both true required twins). Key and alias digests for the first pair `094172e048634b24fd9d2e1c8993dc416345c5ccb830cf46f2942f05fabfab4c` / `180632b745303b56da1d9ae8f3c21ebde2dbe73604a594aeb1fcc094b5229afc`, second pair `ccd4f318b71b23e437908945d99cb123a24eaf95d62a2ad0349135731cba68bb` / `0f4519a18d10884395640c5567a6dbe889ccee9acce64b93766322587b418f31`.
+
+Two additional original phase-2 aliases (cid3/r3,r6) use [exact zero-core moments plus the independently audited prefix estimate](D9_LATER_PHASE_ZERO_CORE_MOMENTS_ORDERED_PREFIX_PAPER.md). Their original fixed two comparisons are different. The zero-core calculation integrates actual last prerequisites on an ordered simplex; positive neutral-label pins use the genuine shared-gap split and exact affine debt threshold. Their exact key/alias digests are `d11d01d43864325df8e73f1d945c7b42e8851b2366dc5947671dc3c08d4f887d` / `05b40d3ffb23d0979cea9e5ea9f6191b42c65c1dcf7768e85ef3b0174d8fdff2`.
+
+The net **6 singleton source keys / 6 original aliases** are from the previously unclassified grade and disjoint from the earlier variants.
+
+**Current exact grades:** paper **50,993 / 52,234 (97.62415%)**, 58,732 aliases; structured finite **390 / 467**; unclassified **851 / 1,039**; total non-paper **1,241 / 1,506**. Denominator unchanged.
