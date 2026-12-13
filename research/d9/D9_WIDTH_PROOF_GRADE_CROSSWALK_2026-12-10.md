@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,104/52,234 verified paper (97.83666%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,130, of which 360 have verified complete structured substitutes and 770 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,479/129,695 verified paper (99.06242%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 590 verified structured finite, 626 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,112/52,234 verified paper (97.85197%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,122, of which 352 have verified complete structured substitutes and 770 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,487/129,695 verified paper (99.06858%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 582 verified structured finite, 626 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2278,3 +2278,9 @@ The [independently audited unequal-root proof](D9_Q9_FOUR_FIXED_UNEQUAL_ROOTS_OR
 The [complete width-five fixed-comparison proof](D9_W5_THREE_LEAF_B_ONLY_TWINS_FIXED_E_PAPER.md) uses the full original extension law and a true five-antichain to identify the only possible unsupported minimum. If the complete-predecessor label E is present, the native reference determines its early exits or the fixed inverse E before w. The normalized moment bound replaces the old 52-cell sign reduction, and the final explicit one-variable bounds require no sign table. The two independent mathematical corrections are in the final document. This is an alternate fixed exclusion of each original reference, not an identity of scores.
 
 Exact net **+1 key / 2 aliases**, prior unclassified, native cid9/r3 and cid9/r5, phase 0 mode 0, strict masks `(0,0,1,1,1,3,3)`, literals `0123456` and `0123465`. Key/alias SHA-256 `49ac37fc61b06fb17f79a4e797df14895f02cfaf3b87552b25f8f72ba927ecad` / `85919a0bdcf360734a99486dd890ebd4ec208d08d0784e47bb33ffff89831afe`. There is no additional width-four key.
+
+### V311 A: two unit comparisons with two actual exterior donors
+
+The [complete audited replacement](D9_V311_A_TWO_FIXED_UNIT_COMPARISONS_PAPER.md) preserves the original fixed unit inverse comparisons u before b and c before r. The two true late marks either force the adverse first-point class to be empty, or are exterior minima whose front moves pay the original signed deficit with disjoint recipient families. The exact shared signed moment and inverse-slot multiplicity replace the final finite signs.
+
+Net **+8 keys / 10 original aliases** in each width, all previously structured finite. Native phase0/mode0 ordinals 331/332/333/340/341/364/366/376/377/400. Full key/alias SHA-256 `205aca82b8fe5331655823e5d5255cdd771096e8c00779acecbfd97a9b530fc4` / `de6c03f5b880c5a352a56fe64ff1b7f0e5e55c0f88351c3cc6046367f521c2be`. Different reference and V311 C keys are not included.
