@@ -628,3 +628,11 @@ Delta key/alias SHA-256 `0e33e9fbf9b7388e185b2aef95af752aafb3646ca6a64ed82097339
 The [independently audited unequal-root proof](D9_Q9_FOUR_FIXED_UNEQUAL_ROOTS_ORD1119_PAPER.md) adds one previously structured key and one original alias in each of widths four and five, native ord1119 = cid323/r1, phase 0 mode 0, literal `012345678`. The real relative releases of u and v determine a new unmatched interval; neither the equal-root geometry nor its canonical outside hypothesis is inherited. The original four unit comparisons remain fixed. Key/alias `bfafd2bd9bbd98397f1c880075c17bf7eb68feb3aae1056d5cf87d46cedac19d` / `13b46277890671f84fe2a5bbb4e0849d61a73b8955dc0ab12841b3d7effed35c`. The other original cid323 references have different banks. This is disjoint from the eight equal-root obligations.
 
 **Current exact grades:** paper **51,104 / 52,234 (97.83666%)**, 58,852 aliases; structured finite **360 / 436**; unclassified **770 / 950**; total non-paper **1,130 / 1,386**. Denominator unchanged.
+
+### V311 A: two unit comparisons with two actual exterior donors
+
+The [complete audited replacement](D9_V311_A_TWO_FIXED_UNIT_COMPARISONS_PAPER.md) preserves the original fixed unit inverse comparisons u before b and c before r. The two true late marks either force the adverse first-point class to be empty, or are exterior minima whose front moves pay the original signed deficit with disjoint recipient families. The exact shared signed moment and inverse-slot multiplicity replace the final finite signs.
+
+Net **+8 keys / 10 original aliases** in each width, all previously structured finite. Native phase0/mode0 ordinals 331/332/333/340/341/364/366/376/377/400. Full key/alias SHA-256 `205aca82b8fe5331655823e5d5255cdd771096e8c00779acecbfd97a9b530fc4` / `de6c03f5b880c5a352a56fe64ff1b7f0e5e55c0f88351c3cc6046367f521c2be`. Different reference and V311 C keys are not included.
+
+**Current exact grades:** paper **51,112 / 52,234 (97.85197%)**, 58,862 aliases; structured finite **352 / 426**; unclassified **770 / 950**; total non-paper **1,122 / 1,376**. Denominator unchanged.
