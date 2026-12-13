@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,040/52,234 verified paper (93.88521%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,058/52,234 verified paper (93.91967%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2100,3 +2100,7 @@ The [common two-comparison theorem](D9_W4_THREE_LEAF_TRUE_V_CHILD_FIXED_TWO_COMP
 ### Width 4: first complete original v-first gain from a width gate (+33)
 
 A [width-three true branch](D9_W4_V_FIRST_TRUE_WIDTH_GATE_COMPLETE_CONTINUATION_PAPER_2026-12-13.md) closes all continuations of the specified phase-zero mode-0 originals. A real branch antichain rules out an unsupported exceptional exterior; if it exists with a real r-predecessor, the prior eleven-point theorem applies. Otherwise an actual adjacent exchange pays the only obstructed first-exterior block with the same fixed score. This is a complete original-key result, unlike the earlier conditional continuation results. Independent source replay gives 33 complete keys/51 aliases disjoint from the old 568, compact numeric-key JSON sorted LF SHA-256 `d97e8faaae0f8c0df32aad5b58c08b0086330ef16f3c4cc217f3f140d8b3fdcd`. Active v-first **601/2,501** (including the three original native 984 credits); width-four **49,040/52,234 (93.89%)**. The official denominator is unchanged.
+
+### Width 4: adjacent true width-three roof gate (+18)
+
+The [complete adjacent-width theorem](D9_W4_V_FIRST_ADJACENT_WIDTH_GATE_COMPLETE_CONTINUATION_PAPER_2026-12-13.md) covers both absence and presence of an actual exceptional exterior, for true width(R)=3 and width(R−s)=2. Width rules out all roof-free exceptional continuations; those with a true r-predecessor reduce to the prior eleven-point theorem. The remaining true s-supported branches and the entire no-W branch keep the full original completion law and an originally fixed comparison score selected only by genuine relations. Independent full-original replay gives 18 whole keys/30 aliases, disjoint from the prior 601, compact sorted tuple JSON LF digest `2d75881033c673f9e01d15991ffe0f38cd752ebc6151d46e93daf794c86d2570`. Active v-first **619/2,501**; width-four paper floor **49,058/52,234 (93.92%)**. The 26 other originals in the 77-key mother gate (true roof width two) are not included.
