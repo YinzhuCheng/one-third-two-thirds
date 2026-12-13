@@ -46,3 +46,8 @@ If a group contains no negative row, the insert \(h=0\) is always valid. It rais
 ## Exact EC2 applicability
 
 In the original double-private W5 Three-minima middle-c entry, a,b,c are the three true minima, \(D(d)=D(e)=\{a\}\), the fixed reference projection is \(a,b,d,c,e\), and except for d,e there are two actual b/ab children missing c. In the (2,1) subfamily there is one actual c/ac child z missing b, so \(D(z)=\{c\}\) or \(\{a,c\}\), and \(b\parallel a,d,c,z\) holds in the full P. Later nodes may lie in any permitted upper geometry; they remain entirely in the retained original word. Thus the mathematical gate covers the whole (2,1) source branch, with the one fixed inverse \(c\prec d\), not merely a shared-cutoff subbranch. The opposite (2,0) family has no such actual child and is not covered. Source-key credit remains a separate check.
+
+
+## Complete original width-five source join
+
+The full original second-layer gate with two actual b/ab daughters missing c, one c/ac daughter z missing b, and two real a-only children has 240 normalized obligations / 840 original aliases on the fixed projection `abdce`. All have the real hypotheses above and permit every actual upper continuation. After removing 76 / 224 already settled by the earlier genuine four-antichain proof, the independent source replay verifies **164 new complete keys / 616 aliases**, with no partial alias or overlap with the prior paper and structured unions. Key / alias SHA-256: `7ab118787770a9be29c7855f403cab91d805cc4e84c2bc2c596f7d6a51bb5c1e` / `afd8756e2884ee66f9a4b138f00bc606fb1b38e34644dba6aff615fd2bb575d4`. The representative original record is type 96, literal `01324567`. The remaining EC2 (2,0) family has no actual c-side child and remains outside this proof.
