@@ -54,7 +54,7 @@ After the 39 six-mark proofs, four original #23 references and [70 complete cano
 
 | Present evidence | Keys | Aliases |
 |---|---:|---:|
-| Verified full structured finite substitute | 760 | 1,012 |
+| Verified full structured finite substitute | 1,072 | 1,393 |
 | Best grade not yet established | 2,169 | 4,382 |
 
 The 14-key baseline structured set, after removing #112/r5 and #133/r3 on their paper upgrades, has normalized digest `6c976c49d2ac03282f865c20363965fb630b8ce041a69f648b804927c2d99a26` and full alias payload digest `d96fcc6c3130d2f191b71fa5c15c7b19f92d5f9d58091811df416302f4865ef3`; the earlier 3,697-key ungraded set's digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c` before the latest 74 proofs. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
@@ -156,6 +156,11 @@ In the unrelated two-chain family, two [exact native V280 proofs](D9_PRIVATE_BAN
 
 The verified 127,027 checkpoint has complete key/alias digests `092803227d811edec82d3b82030dffe94b438000afb1a0cc6c0a31434a6a8950` / `f376639f3d6a3bda1671be287039eb67fdd14e86174836a6b5a5d267c698a52b`. After that checkpoint, [the independently reviewed unrestricted shared-rank variant](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) adds eight original mode-0 keys / nine aliases with the exact literal unit bank (the source node S truly has full predecessor mask 11). All actual exterior points are above a by the original full two-chain hypothesis, not an assumption on sampled exterior words. This is disjoint from the seven shared-successor keys above. Added normalized/alias digests `99de4a73a99ce457748306c5d662c7e001493d491f0c3416f58fb214e14c3a29` / `8ddbb5c4499ddb8c34829652a50b680309792250bd6a044b5feb8ef6f67435c7`.
 
-**Active paper: 127,035 / 129,695 (97.94903%) with 229,394 aliases.** Structured finite currently 760 / 1,012, unclassified 1,900 / 2,360. Complete paper and alias sets, not just counts, are used for each transfer.
+**Active paper: 127,035 / 129,695 (97.94903%) with 229,394 aliases.** At this pre-reclassification checkpoint, structured finite was 760 / 1,012 and unclassified 1,900 / 2,360; see the new evidence split below. Complete paper and alias sets, not just counts, are used for each transfer.
 
 Independent replay of the complete live union: paper key and alias digests `6a352cd07087058b546864cbbfe3700c02bc5be56002fd414ff25dcbc838ba08` / `ca9fba2c0d7ddd54fb5063efddf67446cb5521387381ee8d973bac7566fec841`; whole non-paper complement `9fdad2906adc14577013fbb84847f4aeb336c8c9a0bbe4ad175f236c5d11d999` / `6194c57afa7c2133b6dfc1a6db1f5d2eb227908d7c5533f9f28f83ab2844556b`; unclassified complement `12fe703c1da8ad3aea0fdb0fdbd79332dbb7403d7b433598cd4172cc2d4fdfd8` / `4e8383f45789a7b779897dd8d90128a1b4a4edbaab4b19192cb409955920d77f`.
+
+
+## Current complete structured evidence
+
+The [full original-source and proof audit](D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md) confirms **312 more complete structured finite keys / 381 aliases** from the three precisely matched cohorts. All retain actual original completions and fixed comparisons, but proof-bearing finite signs remain, so the paper numerator is unchanged. Current known structured **1,072 / 1,393**: key/alias digests `06d98592254bf02eb22a95708a34992f1cb24bc9da2337305acf1088de56f1a1` / `76a0b2e6362b065730084f14d8ad84841a4bf5214941262e823af840bfb9e19c`. Still unclassified **1,588 / 1,979**: `e99d077af2944b122c0a507f255b8b8ae2e5fa36cdccb606ff96a3ee8557c563` / `1923994ed40badfade347193c00da08c45aafd754b626d85ca2693845d9024af`. The full non-paper total remains 2,660 / 3,372.
