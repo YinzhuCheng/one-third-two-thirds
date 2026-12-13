@@ -66,3 +66,90 @@ At a true positive slot \(t\) of 7, let \(v\) count the nominal real positive po
 If \(\gamma=1\), the source guarantees \(\alpha=1\); the positive-7 base is at least \(23-2\beta-2M\ge7\), while the true zero-7 reserve is at least \(22-4\beta-2\cdot6\ge6\). If \(\gamma=0\), only \(M=7\) can create a loss, no more than 3, and only \(t=7,8\) can have it. The true zero-7 term is then at least 21, so the two potential losses are paid once. The proof preserves actual labelled orders, and does not use original scored cutoffs as input. The differences between these five literal rows and #373 are kept; in particular (unlike #373) these rows really do have the \(6\prec5\) term.
 
 The five literal sources jointly have normalized key SHA-256 `e3cafff5d8634295cafb6e90a1dd15dec629d9d275ab3975c906b1f49a7c94c6` and original-alias SHA-256 `13879e8afe5c9d15d747a69ff2a1d55d89d82bb9bc7a3d1ba30b8381ea5250cd`. Each is disjoint from the 125,758 prior paper keys and remaining verified structured substitutes. This makes 24 retrospectively verified paper keys added in this audit, through 25 original aliases; it is not a new theorem about the original terminal routing.
+
+## Four short original tails: the same triangular count
+
+The true terminal references #27/r2, #28/r2, #35/r2, #188/r2 have fixed score \([3\prec2]+[4\prec3]+[5\prec4]-1\); their raw tails after masks \((0,0,1,1,2)\) are \((5,45),(5,47),(7,47),(7,47,111)\), respectively. The first three references are \(0123456\) and the last \(01234567\). Take the actual terminal mode, and fix an original exterior word. The groups where 3 is positive, or 2 positive and 3 is zero, are pointwise nonnegative. In the remaining groups both heads are zero. Use \(W(r)\) from the common formula to count restores of the true pair \(1<4\) preceding an actual retained label's rank.
+
+The fixed zero-gap words when all tail labels are positive are 023 and 032; their score sum is \(-4+3=-1\) for each real positive slot of 5. When 5 is zero and 6 is positive the possible fixed zero-gap words are 0325, 0235, 0253. The \(W(r)\) formula gives \(8,-4,4\) when 1 is not a predecessor of 5, and \(7,-4,3\) when it is. For fixed positive \(g_6=k\), adding all legal placements of 5 thus gives \(8-\min(h_5,k)\) in #27/#28 and \(6-\min(h_5,k)\) in #35/#188. Only one same-gap order is real because \(5<6\). If 6 is zero it appends to the three words (it must follow 5 and both surviving heads); the true first successor of 1 is either absent, 6 at rank 5, or 5. The appended sums are respectively 14, 13 and 10. For #188, a zero 7 appends after 6; only the 03256 word has \(3\prec2\), and its free ordered-pair count increases by four, so this joint sum is 14.
+
+The degree-nine bounds give \(h_5\le6\) for #27/#28, and \(h_5\le7,\ h_6\le8\) for #35; any negative #35 group owes at most one at \(k=7,8\), paid once by the actual zero-6 sum of 10. For #188 also \(h_7\le8\). Only the three pairs \((g_6,g_7)=(7,7),(7,8),(8,8)\) can owe, each at most one, and the true zero-6/zero-7 sum 14 pays at most three. This total is inside the original full exterior word, as a sum of disjoint original groups; no positive group is reused. The four literal and normalized keys coincide one-to-one. The normalized digest is \(\texttt{377945aca5dd1b86ef131f11f106ba74eb6348d61c8201010d1bd1ea23b33038}\) and alias digest \(\texttt{ddef2f37e9368cd9f95fdb83ff5b7a2c7d6bd8cc652c814a7b2525390f9b6750}\).
+
+## Fifteen original equal-weight terminal scores with the finite scope scan removed
+
+## Source and fixed hypotheses
+
+Use Fathi v22's pinned research-session-20261106-0758-fathi-v22-delta9-audit.zip, continuation_085/verification/degree_nine/two_chain/length_two_certificates.json, SHA-256 7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83. Coordinates are zero-based raw record and one-based reference; all are phase 0, **mode 1**, genuinely exhausting the ideal \(K=P\setminus U(c)\). Raw label 4 is the same c in every alias, not a new pivot. Every complete predecessor list begins (0,0,1,1,2), in the source roles (a,b,u,v,c), so labels 2 and 3 have the same full sole predecessor 0, 1 is minimal, and 4 has just predecessor 1. The full marked ideal Q is K; 4 has no successor in Q. No input assumes that a cutoff accidentally zero in one exterior word implies true exhaustion. Ambient width four is not used.
+
+All the following original literal references give the same two actual reverse events \(3\prec2\) and \(4\prec3\), with unit weights. The suffix column appends to the five initial masks, and therefore gives each full raw mask list.
+
+| Original record / reference | Literal | Raw suffix masks |
+|---|---|---|
+| 22 / 6 | 0123456 | 5,11 |
+| 24 / 5 | 0123456 | 5,15 |
+| 30 / 5 | 0123456 | 7,9 |
+| 31 / 5 | 0123456 | 7,11 |
+| 32 / 4 | 0123456 | 7,13 |
+| 32 / 6 | 0123465 | 7,13 |
+| 33 / 4 | 0123456 | 7,15 |
+| 33 / 6 | 0123465 | 7,15 |
+| 166 / 5 | 01234567 | 7,11,39 |
+| 167 / 5 | 01234567 | 7,11,47 |
+| 172 / 12 | 01234567 | 7,13,15 |
+| 178 / 9 | 01234576 | 7,15,15 |
+| 178 / 12 | 01234567 | 7,15,15 |
+| 181 / 4 | 01234567 | 7,15,79 |
+| 182 / 3 | 01234567 | 7,15,111 |
+| 316 / 2 | 012345678 | 7,11,47,239 |
+
+The two #178 literal orders are one normalized obligation, because the two tail labels have identical full masks and no marked successor. Here an identical normalized source key is not used to infer equality of their upper sets in the actual parent: the proof holds separately for each true original alias, with all actual exterior cutoffs unchanged. The exact old formulas are in the 137-of-160 nested packet's T34 Proof.md; the following charge and scope audit do not depend on its accompanying finite zero-occupancy enumeration.
+
+## Exact conditional count
+
+Fix the genuine complete exterior order, the actual set I of labels in gap zero, and the positions and relative orders of all labels in positive gaps. The symbol \(\prec\) in probabilistic events is the order in an actual completion, whereas \(<\) denotes a true poset relation. The raw signed score is \(3[3\prec2]+3[4\prec3]-2\). The native entrance forces \(h_0=0\) and genuine exhaustion forces \(h_4=0\), hence \(h_1=0\). If 3 is positive, or if 3 is zero and 2 is positive, the relevant fixed reverse event already holds and every such word is nonnegative. Otherwise all five head labels are in I.
+
+Delete 1,2,3,4 from the zero gap, and fix any actual retained order there. Call this ordered list the retained zero-gap word; its length is \(m\), it begins with 0 and has at most four other members. Let \(A,B,C\) be the zero-based retained zero-gap word positions of the first actual successors of 2,3,1 respectively; set a missing position equal to \(m\). Restoring 2 and 3 restricts their positions to the first \(A,B\) slots after 0, respectively. Both are permitted orders when they share an allowed slot. After restoring those two heads at retained zero-gap word slots \(g_2,g_3\), label 1 has exactly
+\[
+t=C+1+[g_2\le C]+[g_3\le C]
+\]
+available positions, starting before 0. There are \(D=m+3\) ordered opportunities to insert 4 once both heads are back. Choosing the \(i\)-th available slot for 1 permits the \(i\)-th through the \(D\)-th slots for 4, with the genuine order \(1<4\) if both occupy that same gap. The total and the number with 4 before rank \(r\) of the restored-head list are
+\[
+N(t)=\frac{t(2m+7-t)}2,\qquad W_t(r)=\frac{d(2r+1-d)}2,\quad d=\min(t,r).
+\]
+Consequently the contribution after fixing the two head positions and their true order is
+\[
+(3[3\prec2]-2)N(t)+3W_t(r_3).
+\]
+The inverse insertions do not impose artificial positive-gap restrictions: all four restored names are in the same true zero gap for this group, and each order of its marked names records a distinct genuine extension.
+
+### The common head positions and the only possible residual shape
+
+Pair the assignments in the common shorter head window by interchanging the two heads. This keeps \(t\) fixed and preserves the true orders with the retained retained zero-gap word; even a tied retained zero-gap word slot has the two opposite actual head orders. If \(r_E,r_L\) are the early and late ranks of those two heads, the signed pair sum is
+\(3(W_t(r_E)+W_t(r_L))-N(t)\).
+Here \(r_E\ge2,r_L\ge3\); for \(t=1,2\) the two \(W\)'s sum to at least 5,8, while \(N(t)\le8,15\). For \(t\ge3\) the sum of the \(W\)'s is at least 9. For \(m\le3\), \(N(t)\le21\). At \(m=4\), the listed masks show \(C\le2\), so \(t\le5\), \(N(t)\le25\); at \(m=5\) only record 316 is possible and \(C=1\), so \(t\le4\), \(N(t)\le26\). To see the \(C\) bounds directly, all nonhead masks require 1 except p6=13 in record 172 (the two short p5=5 exceptions have \(m\le3\)); if 172's exceptional label comes first, the next retained zero-gap word label requires 1. Thus all paired scores are positive. If \(A\ge B\), an unmatched slot places 2 after 3, so that score is nonnegative too.
+
+For \(A<B\), the first retained tail label must actually be 5. Indeed the labels 6 in all listed masks require 3. Any displayed later label which does not require 3 already has a true predecessor among the earlier tail labels, so cannot be the first retained tail when its predecessor is absent or later. In record 172 both alternatives 6 and 7 require 3; in 178 they both require it too. This checks the only way for the first tail to miss 3: it is label 5, and it really waits for 2. So \(A=1\) then. With \(p_5=7\) it also waits for 1, hence \(C=1\). The paired assignment contributes \(27-N(4)=21-4m\); each extra 3 position \(j=2,\ldots,B\) has real rank \(j+2\), \(t=3\), and contributes \(9j-6m-3\). The exact total at a retained zero-gap word beginning 05 is therefore
+\[
+D(m,B)=21-4m+\sum_{j=2}^{B}(9j-6m-3).
+\]
+If \(m\le3\), every such total is positive: \(m=2\) gives at least 11 and \(m=3\) at least 6. For \(m=4\), the only negative totals are \(B=2,3\), in both cases −4. For \(m=5\) in this source, the only such retained zero-gap words have \(B=2\) as verified below, giving −14.
+
+### Complete list of structural debt cases
+
+All donations in each row of the following list take place inside the same fixed zero set I and the same fixed positive positions/order. They are specific different actual retained zero-gap words, not abstract terms from another cutoff group.
+
+* **Short exceptions 22 and 24:** \(p_5=5\); both favor the same structural partition. If 05 begins the retained zero-gap word and \(m=2\), then there is no true successor of 1 there, \(C=2,B=2\), and the formula gives +12. If 05 begins the retained zero-gap word and \(m=3\), the only such retained zero-gap word is 056; label 6 actually requires 1 and 3, so \(C=B=2\), and the formula gives −3. The distinct 065 is legal: 6 depends on some heads and not on 5. For 22 it has \(A=2,B=C=1\), paired stock 9 and unmatched stock 24, giving +33. For 24 it has \(A=B=C=1\), giving paired stock +9. In either case 065 is possible only when its members are exactly the required 0,5,6 in zero, so the donor belongs to the same I.
+* **Records 30,31,32,33:** \(p_5=7\), total marked size seven, so \(m\le3\); there is no debt.
+* **Records 166 and 167, and record 316 with \(m=4\):** the relevant zero-tail set is exactly \(\{5,6,7\}\). In 316 this follows from true 5,6,7<8. At most the two retained zero-gap words 0567 and 0576 start 05; each can owe no more than 4. The donor 0657 is legal: \(p_6=11\) omits 5 and 2; 7 may require 5 but not 6. It has \(A=2,B=C=1\). Its paired stock is \(27-N(4)=5\); the unmatched 2 placement gives \(N(3)+9=27\), total 32. It is used just once for both possible debts.
+* **Record 172, \(m=4\):** all three tail points 5,6,7 are mutually incomparable in the original marked ideal. The only 05-start debts are 0567,0576 and each is at most 4. The distinct legal 0657 and 0675 have \(A=B=1,C=2\), hence each gives \(27-N(5)=2\). The distinct 0756 and 0765 have \(A=B=C=1\) and give \(27-N(4)=5\) each. All four donor tails use the same three names, so the sum 14 pays at most 8.
+* **Record 178, \(m=4\):** the same possible debts cost at most 8. Both 0657 and 0756 are legal because p6=p7=15, with no tail-to-tail constraint. \(A=B=C=1\) for each, hence each gives 5. This argument treats both literal aliases independently.
+* **Records 181 and 182, \(m=4\):** raw \(6<7\), so only 0567 can owe. The same-set donor 0657 is legal: 6 does not require 5, 7 follows 6 and may also follow 5. It has \(A=B=C=1\) and pays 5 for a debt of at most 4.
+* **Record 316, \(m=5\):** raw 8 requires 5,6,7, so it must be last in the retained zero-gap word. The only 05-start retained zero-gap words are 05678,05768; their next tail is 6 or 7, each of which really depends on 3, so \(B=2\). Their signed deficits are each 14. The donor 06578 is legal, since 6 does not need 5 and the remaining tail is placed after its required predecessors. It has \(A=2,B=C=1\) and paired stock \(27-N(4)=1\); the one unmatched position of 2 gives \(N(3)+9=30\), total 31, paying at most 28.
+
+These cases exhaust the possible negative contributions: below the described full or forced partial zero-tail sets \(m<4\), except for the two explicit short exceptions. Every donor has the same I and same fixed exterior and positive placements as its debts, contains no missing required zero predecessor in the deleted order, and is a distinct positive retained zero-gap word. Its exact restoration formula enforces any predecessor among the deleted heads. The debts and donations are combined only once in their real conditional sum, including tied gaps. Thus for every full exterior word the original signed total is nonnegative. Under the no-balanced-pair majority hypothesis both actual inverses would have probability strictly below \(1/3\), so non-strict nonnegativity suffices.
+
+## Frozen source anti-join
+
+All 16 raw aliases are above. There are 15 normalized keys, with only the two #178 aliases coalescing. The compact sorted family-key JSONL SHA-256 is 10a4d01b81d9c204cbca11368024bed87db62b1a7d615e7dcb90dada9bd8ff52 and full original alias payload SHA-256 is eae4540a0b7c5d5b713ed88610b2d8bedfb2c453ed02a7fed39bfda7b8756545. Compare key and literal-alias intersections separately against the active 125,763 paper keys and the accepted 15 structured finite alternatives. Both are empty. This source normalization only selects and deduplicates the originals and their raw fixed comparisons; it does not check any inequality by computation.
+
+The two additions supply 19 normalized keys / 20 original aliases, disjoint from one another and from both earlier paper and structured sets. The combined normalized ID digest is `e4e527be364d9238d5ccc539c61e91a6fd0dec0feab7eec5b1a6a596613bb186`, the full literal alias digest is `1d63caedf6013048892713d4a482c27fa2c28546b0e3c82f5ff89de3c05f1d75`.
