@@ -173,3 +173,40 @@ To handle this actual late debt, also delete ρ and G0 and retain the genuine re
 If L≤6 all contributions are nonnegative. Otherwise, for j=1,…,6, the multiplicity divided by C+1 is at least j/6, since C+1≤6. The true normalized early sum is at least
   (2·9 + 3·35/2 + 4·45/2 + 5·21 + 6·10)/6 = 217/4.
 The late n7 positions use multiplicity at most C+1 and there are at most four, costing at most 4·27/2=54 after normalization. Thus the full genuine early-root group has strict reserve (C+1)/4. No late-root word can have n7, and no early donor can be double-counted across retained words or true internal D orders. This proves the original fixed score throughout the common exterior-incidence family.
+
+## Two-label terminal continuations: an obstruction within one asymmetric structural branch
+
+This falsifies a uniform nonnegative combination of the two original inverse comparisons U=[u<b], V=[v<u] over the whole true branch X<Y∥G0. It does not falsify the existence of a balanced pair or any original source theorem. The two actual examples have the same seven-roof ideal, the same X<Y relation, same bare common G0, and differ solely by adding a true low successor Z of G0.
+
+Order the literal labels a,b,u,v,r,r1,r2,s,s1,c,c2,F1,F2,X,G0,Y and in the second poset append Z. Complete strict predecessor masks for the first are
+  (0,0,1,1,7,23,23,7,135,503,1015,11,2059,2047,6159,16383).
+For the second append 22543. The common roof is r<r1,r2 and s<s1, followed by a two-point common chain c<c2 above all five earlier roof labels, so each true roof root has a genuine private branch. The complete terminal Q remains the first eleven labels in both examples. The two true u-free exterior F satisfy F1<F2. X is truly above all roofs and both u,v, but incomparable with both F labels. G0 is the actual bare common F successor. Y truly succeeds X and both F, and is incomparable with G0. The extra Z truly succeeds G0 but is incomparable with X,Y and all H. Thus in either example Y is the unique actual common point incomparable with G0. The complete masks are transitively closed.
+
+Both actual widths equal four: use the antichain {v,r1,r2,s}, along with the four real chains
+  a<u<r<r1<c<c2<X<Y; b<s<s1; v<F1<F2<G0 (<Z in the second); singleton r2.
+Direct incomparability degrees, in literal order, are
+  (1,3,4,9,6,7,7,7,7,4,4,9,9,3,9,1)
+and
+  (1,3,4,9,7,8,8,8,8,5,5,9,9,4,9,2,9).
+In particular both are genuine D9 and are not changed by an invented outer-order distribution.
+
+### Exact arithmetic counts without enumeration of source shapes
+
+The roof alone has e(H)=20: the r-side length-three fork has two true internal orders, and its three names shuffle with the s-side length-two chain in binom(5,3)=10 ways; the final two true roof points c,c2 are after that shuffle. Each ground roof order has precisely the same extension count because all exterior incidents with H are either above all H or incomparable with all H. Hold one genuine roof word.
+
+Delete the four heads and the F pair. The true retained word is the shuffle of the literal chain H_1<…<H_7<X<Y of length nine with either G0 alone (first poset) or the literal chain G0<Z (second). Every such shuffle is legal: X<Y still holds and both G0,Z are incomparable with that entire retained chain. Put G0 at actual gap t=0,…,9 in the length-nine chain. For this fixed gap there is one retained word in the first poset and exactly 10−t actual locations of Z in the second. The latter placements all are after G0 and do not change which common point first cuts off the F pair.
+
+The true common upper F cutoff is K=min(t,8), and the initial roof count is n=min(t,7). The actual F1<F2 slots are 0≤x≤y≤K, with one same-slot order. All four-head words have b before both F labels, because both actual F lower sets include b. Write q=# of zero F slots and k0=min(x,n). The exact true base-head count is Z_h=8+3q+3k0 (eight before earliest, three extra for each leading-F crossing by u or roof crossing by v). All head positions are accounted: other candidate later b-slots are forbidden by b<H, b<F and b<X,Y,G0,Z. The inverse counts from the same head audit are N_U=3+k0, N_V=4+3q. This exact audit can equivalently use δ_U=1−3q, δ_V=4+6q−3k0. The actual D triangle gives C=(K+1)(K+2)/2, Σq=K+2 and Σk0=KC/3−[K=8]. Thus the three exact retained quantities at t are
+  Z_t=(8+K)C+3(K+2)−3[K=8],
+  N_{U,t}=(3+K/3)C−[K=8],
+  N_{V,t}=4C+3(K+2).
+Summing t0..9, and multiplying by the 20 genuine roof words, gives (Z,N_U,N_V)=(64320,21560,20640). Weighting every actual t by 10−t for the actual Z insertion gives (203580,67080,72840). As a secondary check a direct recurrence on genuine order ideals produces these same integers, but the displayed derivation depends only on fixed triangular and shuffle identities.
+
+Therefore δ-vector is (360,−2400) for the first and (−2340,14940) for the second. A fixed price αδ_U+δ_V requires α≥20/3 in the first and α≤83/13 in the second. These intervals are disjoint (20·13=260>249=3·83). Even allowing general nonnegative two-component weights cannot help: if the V coefficient is zero, the opposing signs of U already exclude any nonzero common weight. This obstruction occurs **inside** the true X<Y∥bare-G0 branch, not merely between it and X∥Y or the two-bare branch. Any exhaustive paper replacement must use a real additional structural case or a genuinely richer fixed signed comparison set.
+
+
+### The two v-versus-root comparisons do not rescue the common price either
+
+Set R=[r<v], S=[s<v]. At fixed true roof rank ℓ, the actual v-late head count for that root is 3(k0−ℓ+1)_+: each eligible late v slot has the same three genuine orders for a,b,u. The true twenty roof words have r ranks 1,2,3 with counts 12,6,2, and s ranks 1,2,3,4 with counts 8,6,4,2 (place the first member of each of the two side chains in their real binary shuffle, then multiply by the fork's two orders). Applying the same t and weak-slot counts above gives (N_R,N_S)=(22464,18786) and (60744,49830) respectively. The signed four-vectors on (U,V,R,S) are consequently (360,−2400,3072,−7962) and (−2340,14940,−21348,−54090). The integer combination 13 times the first vector plus 2 times the second vector is (0,−1320,−2760,−211686). This rules out every nonzero common nonnegative price on these four actual inverses as well: any positive second, third or fourth coefficient fails the displayed combination, and a pure U coefficient fails the second true example.
+
+The original direction with literal r before s has another inverse [s<r]. It has signed values +12864 and +40716 in these two examples, because eight out of twenty genuine roof words put s first; this is a genuinely different observable not addressed by the four-coordinate obstruction. Do not infer a uniform price using that extra comparison from just these two cases.
