@@ -1,8 +1,8 @@
-# Width four: two roots incomparable with W, non-saturated marked entrance
+# Two actual roots incomparable with W: a fixed seven-head score
 
 ## Fixed comparisons and conclusion
 
-In the original poset let B={a,b,u,v,W,r,s} be an order ideal. The complete predecessors of u and v are {a}, of W are {a,b}, and of r and s are {a,b,u}. Let H be the retained poset. Assume actual width four and at most nine incomparable points per element. For the fixed original reference a before b before u before v before W before r before s, the score on the uniform original extension law is
+In the original poset let B={a,b,u,v,W,r,s} be an order ideal. The complete predecessors of u and v are {a}, of W are {a,b}, and of r and s are {a,b,u}. Let H be the retained poset. Assume at most nine incomparable points per element. No exact-width hypothesis is needed for the conditioned comparison theorem when its stated first-point condition is verified. For the fixed original reference a before b before u before v before W before r before s, the score on the uniform original extension law is
 S=13[vu]+8[Wv]+6[rW]+3[sr], where [xy]=3N(x before y)−Z.
 
 It suffices that every minimal point of H is above v, above all of b,u,W, above r, or above s. For every real retained word, the sum of S's per-completion scores is at least 42. There is no conditional choice of the labels, score, or configuration weights.
@@ -17,7 +17,7 @@ For three incomparable labels with nested positive-gap prefixes of lengths p,q,t
 Delta(p,q;t)=(q−p)(pt+min(p,t))+p(min(q,t)−min(p,t)).
 The other orientation follows by antisymmetry, not by swapping events in the proof. Actual same-gap orders are kept.
 
-The two prior [saturated first-point cases](D9_W4_V_FIRST_MARKED_W_SATURATED_LAST_TEN_INSERTION_PAPER_2026-12-13.md) apply directly when the first retained point is above v, or above b,u,W. Only their actual gap caps are needed. In the two remaining cases the first retained point forces a,b,u and at least one root to the initial gap. The three remaining labels have true caps j≤4 (v), h≤5 (W), k≤6 (the unforced root). With D(p,q)=pq+min(p,q), put A=330+129j+102h+27D(h,j)+72min(h,j)(j−h). Summing the eight possible subsets on positive gaps gives
+The two prior [saturated first-point cases](D9_W4_V_FIRST_MARKED_W_SATURATED_LAST_TEN_INSERTION_PAPER_2026-12-13.md) apply directly when the first retained point is above v, or above b,u,W. Only their actual gap caps are needed. Indeed the seven labels form an actual ideal, so the same fixed marked order and literal tie orders are determined solely by these caps. The caps of v, W, and the two roots are at most 4, 5, 6, 6 because their fixed incomparable labels use respectively five, four, three, three places. The first-point case forces the same initial marks, independently of the width of the remaining word. In the v-initial case the u-late sector is nonnegative termwise; the remaining common cap shift of b involves exactly the same core and no relation among the retained labels. This use of the saturated calculation is not an assertion of saturation in the present poset. In the two remaining cases the first retained point forces a,b,u and at least one root to the initial gap. The three remaining labels have true caps j≤4 (v), h≤5 (W), k≤6 (the unforced root). With D(p,q)=pq+min(p,q), put A=330+129j+102h+27D(h,j)+72min(h,j)(j−h). Summing the eight possible subsets on positive gaps gives
 F_r=A+9k+6D(j,k)+24D(h,k)+36Delta(h,j;k),
 F_s=F_r+81k+18D(j,k)+99min(h,k)(h−k)+27Delta(k,h;j).
 These are formulas for an identical score with different actual caps, not a transfer of credit across words. The common double-zero situation is counted once.
