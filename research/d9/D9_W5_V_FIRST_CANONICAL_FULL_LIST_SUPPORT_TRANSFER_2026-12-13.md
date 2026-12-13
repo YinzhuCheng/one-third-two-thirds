@@ -1,0 +1,17 @@
+# Width-five v-first: apply the complete canonical support theorem with no marked W
+
+Use [the general canonical-prefix support and swap theorem](D9_CANONICAL_PREFIX_LEAST_ROOT_SWAP_THEOREM.md). These are genuine original phase-0, mode-0 source scopes; the marked ideal is an actual prefix of the **full** canonical list. The original fixed reference is a separate object. In particular no claim uses true exhaustion of the displayed marked ideal or a coincidental zero cutoff in a single linear extension.
+
+## Sixty-six fixed least-root swaps
+
+In every source alias H={a,b,u,v} is the actual first canonical head, with D(u)=D(v)={a} and no strict successor of u inside H. The displayed upper set has true least r at raw label 4, and contains a true nonroot immediately after r. Its predecessor mask contains r's bit, so is at least 16. The minimal exterior blocker v-incomparable and not above r, if it existed, would have complete D(X)⊆{a,b,u}, mask at most 7. Move it before that marked nonroot, genuinely decreasing the complete lexicographic list. All actual exterior points must therefore follow v or r. The original fixed u before v before r is excluded by 2 Pr(v before u)+Pr(r before v)≥1. No condition r above b occurs in this swap.
+
+There are 34 common-b/u keys / 62 raw aliases, 27 mixed keys / 40 aliases, and 5 u-only keys / 7 aliases. All 66 / 109 have the same mathematics. Increment sorted family keys SHA-256 `3b434195d1f0bc48e04dcd7b0ef6ff405bb47cc9fb78b26b4afba44012d5e17d`, full source records `3a9dd327dc3f7e11ed1d3c717e9784569c0699f1b7555c683396a68b8a80a548`.
+
+## Four true common-root continuations
+
+The two marked roots r,s have the true a,b,u predecessors and each marked nonroot is above both. In every complete source list, a first true nonroot contains both root bits. A minimal exterior failure of either upward root condition could depend only on the earlier head and the other root, giving a strictly smaller candidate mask (at most 39 versus at least 55). The full canonical competitor therefore excludes such an exterior point. The entire real ideal of names not strictly succeeding v now has the same two roots and every nonroot truly above both and above b,u. In this actual complete ideal, all points outside it really succeed v by definition; it is not inferred from the displayed Q being terminal. The [two-common-minima theorem](D9_W4_V_FIRST_TWO_COMMON_MINIMA_PAPER_2026-12-12.md) reads only the named original u<b, v<u, r<v, s<r reverse events with the same fixed weights 66,47,22,6. Newly retained roof names are counted with their actual mass; there is no need to fix a new source reference on them. Four complete keys / 14 raw aliases; sorted increment `2391de475c8c87b23073882dd9d8ca423a93914c8b4d7943898faaf8d7f01ab8`.
+
+## Union and boundary
+
+The two scopes are disjoint and all 70 keys / 123 literal aliases are disjoint from the 125,647 accepted paper union. Sorted normalized increment SHA-256 `3fb3dcdefb4006c9a697e7ca5c317b67d19bd2e0302ffeed3bdbaea4667151ef`; full source SHA-256 `a7907e3e2be236605ebd259aeb914c4dd21485da01526c32babd40d799497e5d`. The new W5 paper union **125,717 / 129,695 (96.93280%)**, 224,324 literal aliases, key SHA `54cbc645654c28e08299e1d949944bf8238ff8bcf0f6ab77a3d11e858b6d609d`, full source SHA `a8ecfd68d2ae4279afeb1e2c8d4eb4ab60c7ab998c1e9ed7758b43ec0bc14480`. No source subset with a genuine private branch under just one of two roots is proved here. The seven-point failure of dropping the complete-list prefix assumption is kept in the general theorem.
