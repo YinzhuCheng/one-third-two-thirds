@@ -13,3 +13,14 @@ In particular the genuine original reference \(a,b,u,v,w\) on these five named p
 Here the source's singleton three-leaf rule fixes the first five raw names and lexicographically minimizes the complete strict predecessor-mask sequence of the **actual** \(K_w=P\setminus U(w)\), using the same true upper-ideal complement as the two-chain induction. It does not minimize the original comparison reference. In the source entrance in question the next displayed raw mask is one of \(9,11,13,15\). If an actual exterior point missed both \(v,w\) as predecessors, it would lie in \(K_w\). Choose such an actual point minimal outside the retained five. Its entire strict predecessor set is among the first five and misses \(v,w\), so its complete eligible next mask is at most 7. This would preempt the printed next mask in the original canonical naming, a contradiction. Equivalently this is the [canonical-prefix upper-set lemma](CANONICAL_PREFIX_AND_ACTUAL_UPPER_SETS.md).
 
 The mathematical swap does not require a further displayed point. The source joins below can restrict to a documented original subclass when applying this width-free theorem. No inference is available for raw masks \(3,5,7\) from this guard: such a printed label genuinely misses both \(v,w\), so an actual earlier \(u\)-successor may obstruct the swap.
+
+
+## A true additional barrier x: one swap also pays a three-event bank
+
+Suppose the same five-name head is followed in the marked ideal by \(x\) with complete strict predecessor set \(\{a,b\}\). Suppose every actual point outside the six-name ideal is above \(w\) or \(x\). Then
+\[
+ \Pr(v\prec u)+\Pr(w\prec v)+\Pr(x\prec w)\ \ge\ 1.
+\]
+The only negative word for the unscaled score (the three indicators minus one) has \(u\prec v\prec w\prec x\). Its entire actual exterior is after \(w\), so exchange \(u,w\) in their literal positions. Their complete lower sets coincide, their other marked labels are genuinely incomparable with them (except \(a\), which is earlier), and the moved \(u\) crosses no successor. The image \(w\prec v\prec u\prec x\) pays \(+1\) and has at most one preimage. This is the same exact-law comparison as the first theorem, with a different actual guard and the original three inverses.
+
+In the canonical six-name source prefix the initial mask of \(x\) is 3. If an actual omitted point misses both \(w,x\), a minimal such point belongs to the true \(K_w\). Its entire lower set lies inside the first six names and excludes \(w,x\), so its complete admissible next mask is at most 15. A genuinely larger printed next mask preempts this possibility in the original canonical naming. This proof does not cover a different original reference with \(x\) before \(w\); the direction \(x\prec w\) must be a genuine inverse in the original reference.
