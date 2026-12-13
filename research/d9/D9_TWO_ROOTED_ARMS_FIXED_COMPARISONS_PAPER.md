@@ -105,3 +105,15 @@ The signed conclusion can fail if the first outside element is instead allowed t
 (0,0,1,1,2,7,11,39,167,423,935,1975,4031,8191).
 \]
 The outside elements form a chain. Counting extensions by the order-ideal recursion (or jointly inserting \(c,v,s\) in that chain) gives \((Z,N(v<u),N(c<r))=(1242,291,342)\). The centered score equals \(-585\). The maximum incomparability degree is 9; a chain cover is \((a,u,r,7,\ldots,13),(b,v,s),(c)\). Adding an ordinal-sum five-element antichain at the top makes the width exactly five without changing either probability: every old extension has exactly \(5!\) continuations, and each new element has just four incomparable elements. This is a counterexample to this particular comparison score after relaxing the hypothesis, not to the balance conjecture.
+
+## A true degree-ten boundary, with the first cutoff unchanged
+
+The degree-nine hypothesis cannot be increased to ten for this fixed score, even retaining the full first-cutoff hypothesis. Use the same seven-element ideal, followed outside it by a five-element chain and then a maximum. The first element of this chain has full predecessor set \(\{a,b,u,v,r\}\), and each of the next four has these predecessors and its earlier chain elements. The maximum is above every element. Equivalently the full masks are
+\[
+(0,0,1,1,2,7,11,47,175,431,943,1967,4095).
+\]
+Here \(c\) has exactly ten incomparable elements (five inside and five outside the ideal); all other degrees are at most eight. The retained word is unique, \(R=V=U=\xi\), and both \(C,S\) first hit the retained maximum. Therefore \(\rho=0\) and \(\gamma=\sigma\) is the sum of five actual unit exponential gaps. The exact signed numerator is
+\[
+147+40\cdot5-11\cdot5-10(5^2+5)=-8.
+\]
+For an independent order-ideal count, \((Z,N(v<u),N(c<r))=(742,296,196)\). It can be made exact-width-five by the same ordinal-sum construction above; it is already of width at most three, as seen from chains \((a,u,r,7,\ldots,12),(b,v,s),(c)\). This is a failure of the fixed sum, not of the conjecture. In fact \(N(v<u)/Z=148/371\) is strictly between \(1/3\) and \(2/3\) in this example.
