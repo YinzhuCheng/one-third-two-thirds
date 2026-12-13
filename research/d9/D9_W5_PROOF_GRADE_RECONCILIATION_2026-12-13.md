@@ -566,3 +566,7 @@ The [H39/S7/T71 paper comparison](D9_Q9_H39_S7_T71_FIXED_SR_HT_PAPER.md) closes 
 Exact **+1 key / 1 alias**, prior structured finite: ord987 / cid282 r2, phase0 mode0, raw masks `(0,0,1,1,2,7,7,39,71)`, literal `012345687`. Key/alias `f0b1a8425ea1dd155115f3972d7d0ba2b69b4cc59ae5ac34c0081c2d93eb0954` / `a9fbb30e9ece3c98bf71fa555ea67fed88598576b0e504d4d832225b6b0564a8`.
 
 **Current exact grades:** paper **128,468 / 129,695 (99.05393%)**, 231,203 aliases; structured finite **600 / 777**; unclassified **627 / 786**; total non-paper **1,227 / 1,563**. Denominator unchanged.
+
+The [H39/S7/T79 proof](D9_Q9_H39_S7_T79_FIXED_SR_HT_PAPER.md) retains true v<T, unlike the independent-v case. Its positive and negative terms cancel the same cubic overlap, with independently audited residual margins. Exact **+1 key / 1 alias**, prior structured finite: ord989 / cid283 r2, phase0 mode0, masks `(0,0,1,1,2,7,7,39,79)`, T `012345687`; fixed original unit pair S<R and H<T. Key/alias `b94d8c364aefa83ffbbb1d33002d4cfb17a7c9b5a228b9da08f7e92d56986be8` / `a8295390037dce8d45ad84d178900fd33603d9a569de398ed8337d72567f3709`. The exact original nine-key Q9 target is fully paper, not the whole Q9 family.
+
+**Current exact grades:** paper **128,469 / 129,695 (99.05471%)**, 231,204 aliases; structured finite **599 / 776**; unclassified **627 / 786**; total non-paper **1,226 / 1,562**. Denominator unchanged.
