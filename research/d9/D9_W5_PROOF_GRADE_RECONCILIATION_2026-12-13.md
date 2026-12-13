@@ -375,3 +375,11 @@ The [paper proof and independent derivation of its two true cutoff formulas](D9_
 Exact source increment **4 keys / 4 aliases**, cid3/r2,r3,r5,r6, all previously unclassified. Net delta key/alias hashes: `4a228cf034307792d76392cb0bddf49738ff75b4c34f90520899f3b54f57748d` / `25425461c7b37e331ae8148ab025f7fd17de38393b458139e00fdc15a71410f9`.
 
 **Current exact grades:** paper **128,329 / 129,695 (98.94676%)**, 231,055 aliases; structured finite **620 / 797**; unclassified **746 / 914**; total non-paper **1,366 / 1,711**. Denominator unchanged.
+
+## A shared unit bank under two genuine predecessor releases
+
+The [independently checked insertion proof](D9_LATER_PHASE_TWO_REAL_RELEASES_UNIT_COMPARISON_PAPER.md) retains the original phase-1 mode-0 unit bank \(4\prec5,\ 6\prec4,\ 7\prec6\) and its literal conjugate. The two actual predecessor masks of label 7 are 9 and 13. The latter genuinely requires label 2 as well, so moving 7 into a slot needs an extra release check. The true unpaired late difference is paid with disjoint earlier and later admissible placements; one weighted deficit at the last release is paid by pooling the three actual early core orders, not by changing their law. Previous pivot 3 is truly exhausted but current pivot 1 may be late. Arbitrary true exterior continuations are retained.
+
+Exact additional source increment **4 keys / 4 aliases**, all previously unclassified: phase-1 cid2/r1,r4 and cid3/r1,r4. This has no overlap with the preceding cycle proofs (different original references), even where the complete masks agree. Net delta key/alias hashes: `2b99ff8109ebed171ee7470a1a3d3c20bd2d31fb28e26edd15fef594e756adca` / `b4ca15ca406590b178d54763f10f0757215ed9035e725f329c701ed9afa2e730`.
+
+**Current exact grades:** paper **128,333 / 129,695 (98.94984%)**, 231,059 aliases; structured finite **620 / 797**; unclassified **742 / 910**; total non-paper **1,362 / 1,707**. Denominator unchanged.
