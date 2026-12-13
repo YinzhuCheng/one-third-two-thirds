@@ -1,0 +1,27 @@
+# W5: four true tail minima after a fixed stopping prefix
+
+## Result and proof
+
+Let P be a D9 poset in the original singleton-minority two-private-stem entrance of 085. Thus b is a true minimum, \(A=P\setminus\uparrow b\) is a true ideal and the complete incomparable-to-b private ideal, and \(A=\{a_1<a_2\}\oplus H\). Suppose H has at least four actual minima. Choose four of them once using the original fixed strict majority reference, and name them \(r_1,r_2,r_3,r_4\) in that reference order. Since A is an ideal and each \(r_i\) is a true minimum of H, its **complete strict predecessor set in P** is exactly \(\{a_1,a_2\}\).
+
+Under the original uniform law on all linear extensions, stop at the first appearance of \(a_2\). Condition on the entire actual ordered prefix through \(a_2\), including any b or actual exterior names that already appeared. This is a stopping prefix and its membership is determined without looking at the suffix. Every compatible suffix is one extension of the residual induced P and occurs once, so the conditional suffix law is uniform. The four fixed labels \(r_1,\dots,r_4\) are all still unplaced and have no residual predecessor. The residual incomparable-degree bound is at most nine, because induced deletion cannot increase it.
+
+Apply the independently accepted paper [four specified actual minima theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/d9/D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md) to those same four names in the same reference order in every residual. This theorem allows other true minima. In each true prefix fiber,
+\[
+\mathbf E\big([r_2<r_1]+[r_3<r_2]+[r_4<r_3]\,\big|\,\text{entire stopped prefix}\big)>1 .
+\]
+Therefore the same fixed oriented sum is strictly greater than one under the original unconditional law. Under no balance each of these fixed majority inverses is strictly below \(1/3\); contradiction. This is an existence result for a fixed balanced pair under the original poset law, not a selection of comparison or path after seeing a prefix. The residual varying prefixes may have different other minima and different exact legal insertion cutoffs; none is independently normalized as an artificial uniform mixture.
+
+There are no proof-bearing computations. Width five limits H to at most four minima since b is incomparable to all of H, so the new route precisely targets the width-five four-minimum tail, and the original three-rival argument and smaller shape gates continue to handle the former subfamilies.
+
+## Width-transfer mechanism and scope
+
+The stable part of 8→7→6 is a fixed named directed score under a common true measure; forced central 00 anchors or \(2/3/4\) exterior-incomparability budgets change with width and cannot be assumed at width five (the maximum-antichain exterior budget is then 5). This stem branch is not a two-chain-window transfer. Its replacement structural hypothesis is the **real equality of complete predecessor sets** \(D_P(r_i)=\{a_1,a_2\}\) for four specified points, not their visible rank in an exposed diagram. They become simultaneously genuinely minimal at one fixed stopping event; the weighted order-polytope four-minimum inequality then applies on each true residual law. This explains why the new width-five case structurally simplifies once the fourth true rival exists, rather than extending the width-four three-rival cubic or changing the score across fibers. The reusable operation is: stop once all true prerequisites of the named labels have been consumed, keep complete original-prefix multiplicity, and apply a hereditary bound on that unaltered named comparison.
+
+For comparison, the native #230→#231 route changes an actual predecessor \(1<8\) and needs a signed deletion/release correction in a genuine same-weight fiber. Here no artificial deletion of comparison labels or alteration of their order is needed; the real prefix exposes them exactly at once.
+
+## Coverage and independent checks
+
+The fixed-prefix transport and the applicability of the four-minimum inequality were independently checked. The earlier strictly applicable paper union covers 91,290 formal keys, including 70,729 of 88,864 private-stem keys. In the frozen width-five catalog, the remaining 18,135 private-stem keys all have exactly four actual tail minima; each has one source alias. Their independently replayed sorted family-key SHA-256 is `4d6e38c3c532ee8cf0b9dd58ae8763e5d2ab493dbdd7332dcc92aede9f00aeca`. They are disjoint from the previous paper union. The earlier chain-plus-isolated-point theorem requires an actual comparable pair among its three distinguished remaining points: 776 width-five entries had a three-point antichain instead. The corrected baseline excludes them, and all 776 are covered here by the new stopping theorem.
+
+After joining the full private-stem family, the verified paper floor is **109,425 / 129,695** (84.37102%). It contains 175,612 source aliases; the sorted union SHA-256 is `0d1a13d7b00718ccd0de54cbbde66f2c1957dcf392f66818860a388e319f377f`. The exact remaining 20,270 keys (57,154 aliases) are not all classified by proof grade. Complement SHA-256: `3057794b94e36a0fce8539422eee137d82215e28bdd654ae9a4d6cbfbb2126c5`. Breakdown: three_minima 16,058; two_chain 1,399; three_leaf 162; v_first 2,608; small 42; standalone base 1. This is a formal route ledger, not ambient prevalence.
