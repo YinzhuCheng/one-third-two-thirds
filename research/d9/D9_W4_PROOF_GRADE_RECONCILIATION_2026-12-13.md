@@ -1,6 +1,6 @@
 # Width four: exact formal complement of the audited paper union
 
-The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,664 paper keys and 57,105 original aliases** (95.07983% of formal keys). Remaining totals are exactly **2,570 formal keys and 3,133 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
+The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,796 paper keys and 57,283 original aliases** (95.33254% of formal keys). Remaining totals are exactly **2,438 formal keys and 2,955 original aliases**. The previous independently replayed baseline was 49,321 / 56,667.
 
 ## Full family balances (keys / original aliases)
 
@@ -8,7 +8,7 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 |---|---:|---:|---:|
 | Private stem | 43,495 / 43,495 | 43,495 / 43,495 | 0 / 0 |
 | Three minima | 4,672 / 11,744 | 4,672 / 11,744 | 0 / 0 |
-| v-first, phase 0 / mode 0 | 2,030 / 2,639 | 999 / 1,313 | 1,031 / 1,326 |
+| v-first, phase 0 / mode 0 | 2,030 / 2,639 | 1,131 / 1,491 | 899 / 1,148 |
 | v-first, phase 0 / mode 1 | 351 / 414 | 79 / 97 | 272 / 317 |
 | v-first, other phase / mode 0 | 114 / 116 | 7 / 7 | 107 / 109 |
 | v-first, other phase / mode 1 | 6 / 6 | 6 / 6 | 0 / 0 |
@@ -18,32 +18,32 @@ The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_O
 | three-leaf, mode 1 | 13 / 13 | 13 / 13 | 0 / 0 |
 | small | 42 / 42 | 11 / 11 | 31 / 31 |
 | base | 2 / 2 | 1 / 1 | 1 / 1 |
-| **Total** | **52,234 / 60,238** | **49,664 / 57,105** | **2,570 / 3,133** |
+| **Total** | **52,234 / 60,238** | **49,796 / 57,283** | **2,438 / 2,955** |
 
 ## Source families in the exact complement
 
 | Source | Mode | Remaining keys | Remaining original aliases |
 |---|---|---:|---:|
-| v-first | mode 0 (all phases) | 1,138 | 1,435 |
+| v-first | mode 0 (all phases) | 1,006 | 1,257 |
 | v-first | mode 1 | 272 | 317 |
 | two-chain | mode 0 | 1,056 | 1,270 |
 | two-chain | mode 1 | 0 | 0 |
 | three-leaf | mode 0 | 72 | 79 |
 | small | not a terminal/continuation split | 31 | 31 |
 | base | not a terminal/continuation split | 1 | 1 |
-| **Total** | | **2,570** | **3,133** |
+| **Total** | | **2,438** | **2,955** |
 
-The remaining v-first rows split into phase-0/mode-0 1,031 keys / 1,326 aliases, phase-0/mode-1 272 / 317, and other phases/mode-0 107 / 109. The v-first accepted paper subtotal 1,091 keys / 1,423 aliases is reconstructed from the actual accepted transfers, not inferred from subtraction. The entire stem and three-minimum families are already on paper (43,495 keys / 43,495 aliases and 4,672 keys / 11,744 aliases, respectively).
+The remaining v-first rows split into phase-0/mode-0 899 keys / 1,148 aliases, phase-0/mode-1 272 / 317, and other phases/mode-0 107 / 109. The v-first accepted paper subtotal 1,223 keys / 1,601 aliases is reconstructed from the actual accepted transfers, not inferred from subtraction. The entire stem and three-minimum families are already on paper (43,495 keys / 43,495 aliases and 4,672 keys / 11,744 aliases, respectively).
 
 ## Reproducibility and interpretation
 
 - All normalized original obligations and their aliases (paired catalog) SHA-256: `277fbf6032807f788542e57c95555199a7b04ea7348173e58ea297f598c30d64`.
-- Accepted paper keys with family tags: `e7ee78a4273558ace3cf5322aab247953be76eb0eb4639fdc6c217aa0ba25873`; complete original alias payload: `9e0bfbb0b89d53cfaefc3be6e3f831f39b621ab6ca6a17979e6e8d687dbfcaa2`.
+- Accepted paper keys with family tags: `2401efdd10570bf840537e4d22f0583e28bd79c1ff2e66689412b50a406b589f`; complete original alias payload: `1bff4c61086868985591a0290d48f70a3f611678732af950d51b574925ed6765`.
 - The complement is the set difference from the above full catalog and exact paper union, whose native family and mode totals are shown here.
 
 The source audit replayed the individual v-first transfers, fifteen two-chain proof batches, and eleven three-leaf proof batches. A remaining key is not a mathematical counterexample, and it does not yet mean that nobody has a paper proof for it. The exact complement identifies the native proof obligation and reference. A further audit grades each complete replacement by whether it eliminates all proof-bearing finite sign checks, still uses a structural finite certificate, or has only the original certificate verified. It does not award a key based on one conditional continuation. In particular the 52-key mixed-root subfamily still requires all genuinely allowed exterior options.
 
-The two largest residual areas are **1,410 v-first** and **1,056 two-chain** obligations (2,466 of 2,570). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
+The two largest residual areas are **1,278 v-first** and **1,056 two-chain** obligations (2,334 of 2,438). Their grades should be resolved ahead of smaller uncoupled sketches. The numerical reconciliation itself does not imply a sign theorem. The assignments in the following transfer were verified against complete existing mathematical proofs.
 
 ## Actual width-free transfer: 45 original keys, 48 aliases
 
@@ -83,7 +83,11 @@ The [eight small-bank original proofs](D9_W4_SMALL_EIGHT_FIXED_SOURCE_PAPER_2026
 
 ## One unified v-first theorem and one complete two-chain reference
 
-- [Two unequal actual root predecessor sets](D9_TWO_ROOF_ROOTS_WITH_DIFFERENT_PREDECESSORS_PAPER.md): the fixed score on the original four comparisons replaces the separate cases for zero, one, or more nonroots supported by only the second root. The canonical bridge forces all real nonroots into the union of the two upper sets, including unmarked true continuations. It covers **171 normalized keys / 208 original aliases**, all phase 0 mode 0 with $r\prec_T s$, and no overlap with prior paper. The **132 / 178** opposite-reference keys in the 303 / 386 mother family are not credited. Added normalized/alias SHA-256: `cb882081d7efc3c7abd39a368e8ef1b4e823693b40fb22274fb8f58eee8b8dd2` / `313a41a3067a5eaa4ac97e0affa0648458035bb89d511d77e76f1906e9d9d9e6`.
+- [Two unequal actual root predecessor sets](D9_TWO_ROOF_ROOTS_WITH_DIFFERENT_PREDECESSORS_PAPER.md): the fixed score on the original four comparisons replaces the separate cases for zero, one, or more nonroots supported by only the second root. The canonical bridge forces all real nonroots into the union of the two upper sets, including unmarked true continuations. It covers **171 normalized keys / 208 original aliases**, all phase 0 mode 0 with $r\prec_T s$, and no overlap with prior paper. The **132 / 178** opposite-reference keys in the 303 / 386 mother family were not credited at that checkpoint; see the common theorem below. Added normalized/alias SHA-256: `cb882081d7efc3c7abd39a368e8ef1b4e823693b40fb22274fb8f58eee8b8dd2` / `313a41a3067a5eaa4ac97e0affa0648458035bb89d511d77e76f1906e9d9d9e6`.
 - [Fixed true D7 siblings with pure W](D9_W4_TWO_CHAIN_D7_SIBLINGS_WITH_FIXED_W_PAPER.md): **1 key / 2 aliases**, cid148/r6 and cid148/r14; both complete original references, no assumption of identical real successor sets. Added normalized/alias SHA-256: `7b340ce07307edfc852cebed9ceb72749e810343e0b7b461d29128de9eace1ba` / `bddb5546b34b57777cd4c4a8f7fea47cdeb1a01371ad9068b3c1384f7cce6693`.
 
-The latest complete complement digests are `94889669aadd4a66cc0968853035fe00cf7c0dc02904101c5a0af6604c964830` / `ce3bffb8e549f38260928f504fd551a42ed022188d1b2dfe55f97e96624f54dd`. No change to denominator, mode-1 proof grades, or the verified 14 structured-only-so-far substitutes.
+Before the reverse-reference upgrade below, the complement digests were `94889669aadd4a66cc0968853035fe00cf7c0dc02904101c5a0af6604c964830` / `ce3bffb8e549f38260928f504fd551a42ed022188d1b2dfe55f97e96624f54dd`. No change to denominator, mode-1 proof grades, or the verified 14 structured-only-so-far substitutes.
+
+## Both real reference orientations from the same three comparisons
+
+The [common three-comparison theorem](D9_TWO_UNEQUAL_ROOTS_COMMON_THREE_COMPARISONS_PAPER.md) only uses the second root's incomparability-degree bound (at most 13 suffices) and proves strict positivity separately in every actual retained word. It retains all original comparisons of the fixed form $b\prec_T u\prec_T v\prec_T s$ and does not compare the relative order of $r,s$. The native 303-key / 386-alias family is now all paper. Only its remaining **132 keys / 178 original aliases** are new in this reconciliation. Independent whole-alias replay and exclusion of the active 49,664 keys both passed. Added key/alias digests: `61837a71e29989889229caa623d63de55ac8e44f96923dd599e5706a69f0bb6c` / `703f3d8c4a1fcfe37c746ae75c3b6b9f580d69c2747cbf1c99c4df2c632c3098`. The now-active 2,438-key / 2,955-alias complement has digests `15ef9e494edd662e432e006504d9e1c25d0caa36a61343bab7ae767221eb42a5` / `065e4632ec7afbb1a294a8d58a3a28dacfb9cbe86b76959a332a0742810a8c91`.
