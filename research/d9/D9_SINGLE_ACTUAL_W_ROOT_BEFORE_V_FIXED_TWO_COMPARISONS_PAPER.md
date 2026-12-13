@@ -75,3 +75,34 @@ If both \(E,H'\) are nonempty, use the D11 score \(8\delta(A)+25\delta(C)\) and 
 **Exterior-first debt.** The same head count bounds are nonnegative unless \(W\) has all ten physical late slots, in which case the first ten retained labels are exactly the ten \(E\)-labels. The u-initial lower is \(-90\); with u held in a positive slot the lower is at worst \(-9\) (the W-initial reserve is \(57\) and the eleven-slot sum is at least \(-66\)). Since \(u\) is already incomparable with \(b,v,W\), it has at most nine such genuine positive positions. Each adverse full held word therefore costs at most \(171\). This time group by deleting the first genuine \(H'\)-label. It has no retained predecessor, and \(v\) together with the ten \(E\)-labels consume eleven of its incomparable places. At most one \(G\) can precede it if it is after those ten \(E\)-labels. Hence there are at most two adverse restorations. Place the same roof instead immediately after six or seven actual \(E\)'s, before every later label. These true restorations give W caps six and seven. The u-initial part pays at least \(120+6(69-9\cdot6)=210\) and \(120+7(69-9\cdot7)=162\); the u-late parts are nonnegative at both caps. Their sum pays both old placements.
 
 Each restoration retains the deleted label as first in its own literal \(E\)- or \(H'\)-order. Distinct residual words and deleted labels cannot share a donor; the roof-first and exterior-first groups are disjoint. All comparisons and conditional masses are genuine. This gives nonnegativity for the sole-root structural family in degree twelve, not for arbitrary D12 posets. It is compatible with the no-common-price result because the selected score depends on the actual existence of \(E\) and \(H'\), never on the observed retained word.
+
+
+## A parameterized form of the same two repayments, sufficient through D16
+
+Keep the genuine structural split above. Write \(\delta(A)+s\delta(C)\) for the mixed-case score. The same head counts, with \(L\) the number of physical W gaps and \(p\) the number of actual positive W slots after one fixed u position, give the three scalar lower bounds
+\[
+ R_s(j)=15+(s-5)j,\qquad
+ F_s(L)=15+(18-3s)L+(2-s)L^2,\qquad
+ V_s(p)=4+s+6p+(2-s)\frac{p(p+1)}2.
+\]
+The roof-first part owes at most the negative part of \(R_s(j)\) at the true v cap \(j\); the other u-late parts are nonnegative for the prices here. The exterior-first part is at least \(F_s(L)\) at u early, plus one \(V_s(p)\) for each actually allowed fixed positive u position. There are at most \(\Delta-3\) such positions, and \(p\le L+1\) accounts for a genuine split at the fixed u. These are lower bounds on the original signed numerator, not separately normalized probabilities.
+
+For the roof-first grouping, delete the first genuine E-label and let \(r\) be the initial \(H'\)-prefix length in the actual residual word. Before that deleted label, any restored retained point is genuinely incomparable with it; \(W\) supplies one further incomparable. Thus its restored rank is at most \(\Delta-1\). At ranks at most \(r\) there is exactly one physical insertion per allowed number of leading roofs. At any additional rank the actual v cap is at most \(r\), so at most \(\Delta-1-r\) further placements can charge the last possible debt. Genuine repayments insert the same E-label earlier among those \(r\) roofs, or at the very first position (giving exterior-first W cap one).
+
+For the exterior-first grouping delete the first genuine \(H'\)-label and let \(m\) be the initial E-prefix in the actual residual word. Again any preceding retained point is incomparable with the removed label and \(v\) accounts for one additional place, so the restored rank is at most \(\Delta-1\). The true W cap is the lesser of the restored rank and that literal E-prefix length. Repayments put the same roof earlier after at least two E's. Thus these donors cannot coincide with the cross-type roof repayment, which starts with exactly one E and then a roof. The other roof repayments remain roof-first. Holding the same literal residual and the identity of the first deleted label gives disjoint groups.
+
+Here is the degree-sixteen specialization, independently checked. In the mixed case use \(s=72/25\). In roof-first words the only debt is when \(j\ge8\). For \(8\le r\le13\) its total in the grouped residual is at most
+\[
+ \frac1{25}\left(\sum_{t=8}^r(53t-375)+(15-r)(53r-375)\right)
+ \le \frac{1717}{25}.
+\]
+The expression grows with \(r\) up to 13. Inserting E after the first one to seven genuine roofs pays \(1141/25\); inserting it before all those roofs gives exterior-first W cap one and pays at least \(587/25\). The total \(1728/25\) is greater than the debt, and the donor with W cap one has no adverse u-late blocks.
+
+For exterior-first words,
+\[
+ 25F_s(L)=375+234L-22L^2,\qquad
+ 25V_s(p)=172+150p-11p(p+1).
+\]
+The bounds are nonnegative for \(L\le12\), \(p\le13\), respectively. At \(L=13,14\) the true entire held debt is at most \(795/25,3495/25\), using at most thirteen genuine positive u positions. If the residual begins with fourteen E's, there is just one possible cap-thirteen placement and at most two cap-fourteen placements; if it begins with thirteen, there are at most three indebted positions all at cap thirteen. The worst total is \(7785/25\). The same first \(H'\)-label can be restored after each of the actual initial E counts \(2,\ldots,12\), giving \(\sum_{L=2}^{12}F_s(L)=7865/25\), without any u-late debts. The two kinds of donor are disjoint as proved above.
+
+If \(E=\varnothing\) use weights \(13:50\) on \(A,C\); the initial \(195\) pays thirteen true v slots of cost \(15\) each, while the other groups are nonnegative. If \(H'=\varnothing\), use \(s=11/4\): the two exterior bounds remain nonnegative through \(L=14\), \(p=15\). Thus the reference with \(W\) before \(v\) is excluded throughout this **one actual sole-roof-root family**, even at degree sixteen. The other reference orientation proved above still does not need any degree bound. This is a conditional theorem in arbitrary width, not an ambient proof at degree sixteen.
