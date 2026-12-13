@@ -24,7 +24,7 @@
 
 ## M2｜按真实重数恢复删去的实名点
 
-**固定后缀的拼接双射。** 若保留集 I 是序理想，且补集的一条完整扩张 τ 已固定，则每条 I 的扩张与 τ 拼接，恰得一个具有该后缀的原扩张。这是[固定理想前缀计数](https://github.com/zxcipo753/poset-one-third-two-thirds-width-four-above-eleven-thirty-fifths/blob/v2.0.0/paper/main.tex#L547-L552)的对偶，不要求原偏序是序和。若另有限制，须只计它的合法原像。没有固定完整后缀时，即使 I 是序理想，原扩张限制到 I 也未必均匀。合并不同组时，先加同一固定比较的命中数与总数，再取比；不能逐组改选比较。
+**固定完整前缀或后缀的拼接。** 若保留集 I 是序理想，且补集的一条完整扩张 τ 已固定，则每条 I 的扩张与 τ 拼接，恰得一个具有该后缀的原扩张。这是[固定理想前缀计数](https://github.com/zxcipo753/poset-one-third-two-thirds-width-four-above-eleven-thirty-fifths/blob/v2.0.0/paper/main.tex#L547-L552)的对偶，不要求原偏序是序和。若另有限制，须只计它的合法原像。没有固定完整后缀时，即使 I 是序理想，原扩张限制到 I 也未必均匀。合并不同组时，先加同一固定比较的命中数与总数，再取比；不能逐组改选比较。 若停时只依赖已知原前缀，固定完整实名前缀后，余扩张等权地与剩余诱导偏序的全部扩张一一对应。四枚预先指定的标签都尚未出现，且其完整前驱均已释放时，方可在每个余偏序调用真极小元定理。纤维穷尽入口才按实际补全数回加；未覆盖者另证。[宽 5 双茎四尾极小](https://github.com/YinzhuCheng/one-third-two-thirds/blob/541b08ac576f3107482987def715af305a3f202b/research/d9/D9_W5_STEM2_FOUR_TAIL_MINIMA_FIXED_STOPPING_PAPER_2026-12-13.md)是停于第二茎点的应用，不要求余偏序恰有四个极小元。
 
 **固定保留词，再按真实前驱和后继回插。** 回插集为反链时，同隙权为该隙实际人数的阶乘；置换循环展开把小规模同隙项统一成允许隙交集矩。带内部偏序时，用该隙诱导偏序的扩张数。真重数若有共同底数和附加项，则带符号评分在同一保留词上作相同分解，不能把附加权当独立抽样。
 
@@ -49,7 +49,7 @@
 | 守卫 | 何时选用 | 例子与边界 |
 | --- | --- | --- |
 | 固定路径的势差、真弦与实边余项 | 同一个真正的锚或终端能吸收部分边价；路径拓扑限制高价边共存 | [宽 6 真中心与深混窗](D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md)、[宽 7 真极值余因子](D9_W7_B04_TRUE_EXTREME_COFACTOR_PAPER_2026-12-10.md)。真中央锚不存在时，不得用交集虚补。锚保留后见[私壳截断与共槽相消](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md)：保留旧共槽的双向换位，余因子按新真窗重估。无重复浅窗时，见同一笔记的[两个真实标签平均势](D9_W6_SHARED_SLOT_TRUNCATION_AND_SAME_WING_PRICE_2026-12-11.md#11-no-repeated-low-pure-window-use-two-actual-labels-as-a-common-potential)。 |
-| 同余词联合偿付、负源归一 | 单槽或局部层可以负，但同一真实余词能带来互补合法态 | 适用于上述宽 3–5 的真回插及宽 6 的中央化。若一源可达多个供体，用同一源的真实共同分母，再逐供体核负载；[已替换的宽 6 子类](D9_W6_STAIRCASE_THRESHOLD_AND_SHARED_DONOR_UPDATE_2026-12-11.md#normalize-per-debtor-audit-per-donor)不等于全套规则过线。 [真三点私叉的两笔固定比较](D9_PRIVATE_THREE_POINT_FORK_FIXED_ROOT_RECOVERY_2026-12-11.md)是 3→4 的直接出口例：根对和叉头对都先固定，再用同一真余词合账。 |
+| 固定评分下的合法回插和 | 先固定原比较和系数；同一真实余词或互斥合块中的合法实名插位先合正负，再取欠款。 | 同隙真实次序和完成数必须保留；共享供体只可支付一次真实余额。[宽 4 早外点的统一评分](https://github.com/YinzhuCheng/one-third-two-thirds/blob/938a936e06ff5400bf5dcb91a5e43eb4ed8f6d52/research/d9/D9_W4_V_FIRST_EARLY_EXTERIORS_FIXED_SCORE_2026-12-13.md)替代两种唯一空前驱的分开证明，并覆盖双 {s} 的三种真实前驱；不含混合前驱。宽 6 的局部守卫是历史应用，现役全域另已纸笔闭合。[真三点私叉的两笔固定比较](D9_PRIVATE_THREE_POINT_FORK_FIXED_ROOT_RECOVERY_2026-12-11.md)仍是独立的 3→4 应用。 |
 | 共同阈值删真块 | 最宽域均值低于阈值，每个可删除块均高于它，且质量和评分俱不变 | [宽 6 阶梯六种浅窗的端槽](D9_W6_STAIRCASE_ALL_SHALLOW_ENDS_2026-12-11.md)。不要求被删块互相单调；不可用于内槽或改变权重的裁剪，除非另证相应条件。 |
 
 ### 同一真后继的余价，只收一次
