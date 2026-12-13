@@ -46,3 +46,17 @@ The exact complement of the accepted paper union is not yet classified by the ot
 ### Verified lower count for structured substitutes (not the whole non-paper grade)
 
 At least **14 of the residual keys / 15 aliases** have positive, complete, independently reviewed structural finite substitute proofs. These are 13 two_chain native keys (zero-based record, one-based reference: #23 r2; #107 r1/r8 as one normalized key; #108 r1, r5–r8; #110 r1,r2,r4; #112 r1,r2,r5), plus the standalone small TWO reference `abuvwcdx`. The two-chain subset has key SHA-256 `95d9f2b8c2365ef63b1b80bff7380ae2763443dc4d23a86074d52625478c3a83` and alias SHA-256 `5743b6ecac1c4cca71c37454ad0dfda58e6d66ee3ad7dec790ec1baa48f49b04`, disjoint from the audited paper unions. Treat a structured proof as the best currently verified substitute for these keys, not as a proof that later pure replacement is impossible. #229 r3 is already in the active paper set; its historical 3,048-profile dependence is retired and not in these 14. The 4,077 other residual keys are not yet fully classified; in particular, absence of a joined substitute is not yet audited proof of "only the original certificate".
+
+
+### Disjoint present evidence class for the exact complement
+
+On the 125,604-key base, the 4,091 complement keys (8,608 literal aliases) have these disjoint statuses. These are audit statuses, not an impossibility classification of paper provability.
+
+| Present evidence | Keys | Aliases |
+|---|---:|---:|
+| Verified full structured finite substitute | 14 | 15 |
+| EC2 provides conditional paper applications, not all original continuations | 341 | 1,300 |
+| Three-leaf width-transfer source match, mathematical scope review pending | 39 | 39 |
+| Best grade not yet established | 3,697 | 7,254 |
+
+The structured-evidence union key digest is `a9c14bc03c13ddc9ce3a372073f177849ac9487df17bd19d691bcf412636c732`; the last row's family key digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c`. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
