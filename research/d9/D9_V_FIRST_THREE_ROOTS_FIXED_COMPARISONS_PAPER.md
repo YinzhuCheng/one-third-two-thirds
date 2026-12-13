@@ -1,0 +1,79 @@
+# Three roots with different predecessors: one fixed comparison inequality
+
+**Scope and claim.** Let P be a finite poset of maximum incomparability degree at most nine. Let actual true K_v=P\U(v) consist of heads a,b,u,v and roof H. The only minima of P are a,b; D(u)=D(v)={a}. The three and only actual minima of H are W,S,R with complete strict predecessor sets D(W)={a,b}, D(S)={a,u}, D(R)={a,b,u}. Each true nonroot in H is above both b,u. Every true exterior of K_v is above v. Fix the original reference a<b<u<v<W<S<R; our comparison names/orientations are fixed in this reference and do not depend on any true retained order. Put
+ I=( [u<b], [v<u], [W<v], [S<W], [R<S] ), w=(2,12,8,6,3).
+Then the raw signed sum Σ_extensions(3 w·I−31) is strictly positive. In particular at least one original reference direction is not strictly >2/3. Under the original strong-majority-path argument this gives the desired contradiction, with no need to impose a separate P(b<a)<1/3 in the inequality. The structural proof does not use width beyond the stated true entrance. The mathematical proof was independently audited. Source-side upgrades require the separate implication that the original entrance forces all nonroots above both b and u; the theorem does not assume this for any broader source bank.
+
+**True carrier.** Delete the seven marked names a,b,u,v,W,S,R and hold the actual literal remaining word τ. All τ-labels are genuinely above a. All actual predecessors of the six marked names other than a are displayed. Their faithful insertions therefore come with the true partial order on the seven-name core and initial cutoff c_i, the rank of earliest actual τ-successor, or |τ|+1 if none. Physical gaps below that cutoff are 0 through c_i−1; every legitimate same-gap core order counts separately. We distinguish the true whole order of the original poset from this exact disjoint partition. Since v is incomparable with b,u and every roof, |H|≤7; hence only at most four roof names are in τ, and c_v≤5. W is already incomparable with u,v,S,R and S with b,v,W,R, so c_W,c_S≤6. R is incomparable with v,W,S so c_R≤7. Each earlier τ item before its true cutoff is actual incomparable, as there is no undisplayed predecessor of the marked labels. Also c_W≥c_b, c_S≥c_u, c_R≥max(c_b,c_u). If τ begins with an exterior, c_v=1. Otherwise τ begins with a genuine nonroot roof, c_b=c_u=1 and some true W,S,R predecessor forces its own cutoff to 1. An empty τ gives c_i=1 for all.
+
+## Eliminate genuine late b,u when the first τ-label is exterior
+
+If c_v=1 and u is in a positive gap, then v<u. Its score contribution 24 pays the possible −(2+8+6+3)=−19 pointwise, so we may restrict to u in gap0 in a nonnegative subpartition. Keeping this restriction, all true positive-gap b insertions likewise have positive aggregate; here are explicit counts.
+
+Fix b in a positive physical gap and W in one at or after it (b<W), and consider R's honest positions after b. If S is in gap0, u,v,S have genuinely three orders respecting u<S. Their V average centered value is zero; U=1, W<v false, S<W true and R<S false. Thus S initial gives normalized reserve 15/2 for each fixed b,W,R, when dividing by the two available initial orders of u,v in the S-late terms; we may keep only 3/2. If S is positive, U is true, V averages 1/2 and W<v false, yielding base 2. Its other exact raw normalized value is 9(2[S<W]+[R<S]−1). So each true S place before W gives ≥11; its only negative places W<S<R give −7; after both W,R gives +2. If c_S=1 only the positive initial reserve occurs.
+
+If W is in actual positive gap g≥2 and the negative S places exist, S's prefix contains all positions before W. There are at least g+1≥3 good positions (b lies before W and supplies an extra split). There are at most 6−g≤4 negative positions: no root except R is between W and R in this held word, and S's last positive gap is ≤5. Hence those actual b,W,R placements already have nonnegative signed sum.
+
+The only remaining possibility has b and W both in positive gap1. For any genuine R cutoff (once it is possible to place R after b), two legitimate same-gap R positions are between b and W and after W. If R lies before W in this gap, good S places occur and there is no bad place; retain just +11. If R lies after W in gap1, the two good S places before W, one bad, and one afterR give ≥17, plus at least 3/2 (when c_S≥2). If R has actual positive gap r=2,…,6, the two good places and at most r bad positions give ≥47/2−7r. The smallest total over any true initial prefix of r2..6 is −45/2, which is strictly less in magnitude than 11+37/2. (If c_S=1 every S block is positive directly.) Thus every b-late block is positive before imposing c_b=1. Together with the u-late argument, this proves we may restrict both heads b,u to gap0 in the remaining proof. When the first τ-label was a genuine roof, both were already in gap0.
+
+## Common binomial cubic with no per-cutoff sign checking
+
+Now a,b,u are initial. Keep E, the set of v,W,S,R placed in initial gap0. If v cutoff1 it is forced initial; otherwise at least one actual root W,S,R with cutoff1 is forced initial. Every other marked name is independently assignable to positive physical gaps up to its actual cutoff; for names W,S,R their only needed predecessors b/u are already initial. Even if two names tie in a positive physical gap, their order is genuinely part of the extension and is counted via the chronological order of the late names.
+
+For hand verification, the only core constants are (Z_E,M_E) with Z_E counting actual internal orders of {a,b,u}∪E, and M_E=3 times their total weighted internal I value minus 31Z_E (ignore comparisons until both endpoints present). In numeric subset mask e on (v,W,S,R), the constants are:
+| e | Z_E | M_E |
+|---:|---:|---:|
+|0|3|−87|
+|1|8|−86|
+|2|5|−149|
+|3|18|−42|
+|4|4|−112|
+|5|15|−237|
+|6|9|−189|
+|7|42|18|
+|8|3|−87|
+|9|11|−173|
+|10|8|−236|
+|11|37|−259|
+|12|7|−172|
+|13|33|−483|
+|14|24|−399|
+|15|136|380|
+
+These constants concern the lone fixed core, not any catalogue or true outer word. They can also be generated by the short weighted recurrence: for an actual core ideal T, take Z(∅)=1,K(∅)=0. If j is a true minimal eligible addition in the induced core, add Z(T) to Z(T+j) and K(T)+Z(T) times the total w on inverse comparisons (i before j) whose i∈T to K(T+j). At the prescribed label set put M_E=3K−31Z. For example e0 has actual orders abu,aub,bau, sole U hit in aub gives K=2 and M=−87; e1 admits eight orders with U total3 and V total4, giving K=54, M=−86.
+
+For polynomial evaluation, one forced initial label leaves three potential late names with respective allowed positive lengths sorted as x,x+y,x+y+z. Even if some lengths vanish, keep these available labels in the formal triple and let the zero-length factors remove any actual late placement there. For any chosen actual E containing the forced name, and chronological permutation π of the remaining labels, choose a contiguous split of π into the three ordered physical segments of lengths x,y,z. Segment j may contain only labels whose upper bound is at least its end; count k_j names there in their pre-specified order with C(L_j+k_j−1,k_j) ways. This includes same-physical-gap chronological orders exactly once. It also allows two labels with the same deadline; an arbitrary sorting of the tied active names gives zero intervening segment so the true counts do not change. 
+The signed weight for that split is M_E+3Z_E times the sum of comparison weights with at least one late endpoint whose orientation is realized by all early preceding all late and the given π. Expand each segment using
+ C(L+k−1,k)=Σ_{l=1}^k C(L,l) C(k−1,l−1) for k>0, factor 1 for k=0. Thus the raw score is a cubic in the binomial basis, whose coefficients follow explicitly by multiplying these at most-three-late factors. Neither recursion nor this coefficient expansion inspects full P examples, actual τ rows, or signs of individual cutoff profiles.
+
+For reproducibility the following are coefficient-wise lower envelopes. In the listed order the monomials are
+ (1,z,y,yz,C(y,2),x,xz,xy,xyz,x C(y,2),C(x,2),C(x,2)z,C(x,2)y,C(x,3)).
+A row for fixed forced W,S,R takes the coefficientwise lower bound across the six formal orders of the other three labels; for forced v the partition distinguishes whether W has shortest allowed length. These envelopes can be read from the core constants and the explicit split formula above by summing contributions separately by the degrees in the three segment lengths. No cutoff values are substituted to determine the coefficients.
+| true forced name / length order | 14 lower coefficients in stated basis |
+|---|---|
+| v, W shortest | 380,18,170,−42,78,529,−37,−119,−86,−100,458,−28,−56,132 |
+| v, W not shortest | 380,18,195,−74,50,529,−37,424,−14,116,458,−28,160,132 |
+| W | 380,18,170,−42,54,418,−73,−89,−29,−58,110,−58,−71,−39 |
+| S | 380,18,195,−46,54,550,−93,−97,−40,−80,292,−80,−64,48 |
+| R | 380,74,235,−74,50,562,−94,−94,−60,−66,218,−48,−60,18 |
+
+For instance, if v forced and actual order W,S,R, coefficient of z counts one late R in final segment, with E={v,W,S}. M_E=18 and no new inverse, so it is 18. Coefficient of yz counts late S in second segment and R in third, E={v,W}; M_E=−42, no new inverse, gives −42. Cubic xyz in same order has all of W,S,R late, E={v}, giving −86. With W and S exchanged many terms increase; the min formula explicitly accounts for each possible chronological order through π. These examples illustrate the rule for both signed and positive coefficients.
+
+The physical caps imply x+y+z≤6 and x+y≤5 (among the top two active lengths at least one is a W,S or v length ≤5), and x≤4 when v is not forced. All z-dependence is linear. Drop its positive coefficient on z alone and bound its negative coefficients by replacing z with 6−x−y, to get a convex integer quadratic in y on 0≤y≤5−x. With the generic row represented as
+ (380,Z,A,−B,H,C,−D,−E,−F,−G,I,−J,−K,L)
+ the quadratic is a(x)y²+b(x)y+c(x), where
+ a=H/2+B+(F−G/2)x,
+ b=A−H/2+(−E+G/2+D)x+(J−K)C(x,2)−(6−x)(B+Fx),
+ c=380+Cx+I C(x,2)+L C(x,3)−(6−x)(Dx+J C(x,2)).
+All relevant a(x)>0. Since y≥0, use the uniform square bound \(a y^2+b y+c≥c-\min(b,0)^2/(4a)\). Explicit simplifications for the four rows needing this bound are:
+ 
+| row | a(x) | b(x), plus global real lower bound | c(x) in binomial basis |
+|---|---:|---|---|
+| v, W shortest | 81+36x | 72x²−492x−121≥−962 | 380+344x+420 C(x,2)+216 C(x,3) |
+| W forced | 69 | (45/2)x²−(225/2)x−109≥−250 | 380+53x+24 C(x,2)+135 C(x,3) |
+| S forced | 73 | 48x²−166x−108≥−252 | 380+85x+158 C(x,2)+288 C(x,3) |
+| R forced | 99+27x | 54x²−247x−234≥−517 | 380+92x+214 C(x,2)+162 C(x,3) |
+
+The b bounds follow by completing their scalar squares. For W or S forced, c≥380 for integer x≥0, already greater than 250²/(4·69) or 252²/(4·73), respectively. For R forced and x≥2, c≥778, a≥153, so 778−517²/(4·153)>0. At x0,x1 its triples (a,b,c) are (99,−234,380),(126,−427,472); either square bound is positive. For v forced and W shortest, x≥3 gives c≥2888,a≥189, hence 2888−962²/(4·189)>0. At x0,1,2 the triples (81,−121,380),(117,−541,724),(153,−817,1488) have positive square bounds. Thus no scalar cutoff signs or integer vertices are scanned.
+ 
+For v forced with W not shortest all needed inequalities follow directly without a vertex table: \(380+195y+50 C(y,2)-74yz≥380−274y+99y²>0\) since z≤6−y; \(529x−37xz≥307x\), \(424xy−14xyz≥340xy\), and \(458 C(x,2)−28z C(x,2)≥290 C(x,2)\). Remaining terms are nonnegative. Thus every genuine reduced retained word has strictly positive sum, which restores to the original law by the earlier nonnegative late-head subpartitions. This is a single fixed signed integer inequality on the true entrance; the small fixed-core moment coefficients followed by symbolic square bounds require no cutoff-profile verification.
