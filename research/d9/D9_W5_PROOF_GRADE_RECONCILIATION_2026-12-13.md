@@ -501,3 +501,9 @@ The [width-free direct swap](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP.md) needs on
 Width five's complete source roster was independently checked, not inferred by a width increment. For the phase-0 mode-0 complete raw start \((0,0,1,1,1)\), displayed next mask in that four-value set, a further marked point, and genuine fixed original \(a,b,u,v,w\) projection, there are 45 keys / 50 aliases gross, of which 21 / 22 were already paper. Net **24 keys / 28 aliases**, all unclassified before, no mixed aliases or structured overlap. Delta key/alias fingerprint: `cdbb6b6511d67442dd6266b3ca1f25b2d5db596ac8e939ce5c6e544ff395d2f5` / `410270c65ac9064b240a695369129ef51c9451b247ba9beed982e3ddef0d731c`.
 
 **Current exact grades:** paper **128,396 / 129,695 (98.99842%)**, 231,127 aliases; structured finite **608 / 785**; unclassified **691 / 854**; total non-paper **1,299 / 1,639**. Denominator unchanged; remaining three-leaf **72 keys / 78 aliases**.
+
+## Additional real barrier in the original three-leaf entrance
+
+The [second case of the same direct swap](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP.md#a-true-additional-barrier-x-one-swap-also-pays-a-three-event-bank) is width-free under the genuine support above w or x. Exact width-five comparison to all original aliases independently recovers **4 previously unclassified singleton keys**, cid16–19/r1, complete raw first six `(0,0,1,1,1,3)`, next mask 35/39/43/47, literal `0123456`. These are disjoint from the p5≥9 family. Key/alias delta `6247e8105b4e190af667fcf7e67621bba40aed5b501bc4dad44735194dd2db95` / `79b67b6949ce896610de5cf4415154a7a3019b3cad33255153e830d1d79e5a15`.
+
+**Current exact grades:** paper **128,400 / 129,695 (99.00150%)**, 231,131 aliases; structured finite **608 / 785**; unclassified **687 / 850**; non-paper **1,295 / 1,635**. The exact formal 99% threshold is 128,399 keys. Denominator unchanged; 68 three-leaf keys / 74 aliases still remain.
