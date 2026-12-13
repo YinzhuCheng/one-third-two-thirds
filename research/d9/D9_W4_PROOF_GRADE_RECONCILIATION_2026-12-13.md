@@ -2,6 +2,24 @@
 
 The width-four denominator is the [frozen 085 formal catalog](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md), not a count or frequency of actual width-four posets. The pinned archive has **52,234 formal keys and 60,238 original aliases**. An exact replay of the original family/mode/reference normalization and all accepted proof transfers finds **49,321 paper keys and 56,667 original aliases** (94.42317% of formal keys). Remaining totals are exactly **2,913 formal keys and 3,571 original aliases**.
 
+## Full family balances (keys / original aliases)
+
+| Source and scope | Formal denominator | Audited complete paper | Remainder |
+|---|---:|---:|---:|
+| Private stem | 43,495 / 43,495 | 43,495 / 43,495 | 0 / 0 |
+| Three minima | 4,672 / 11,744 | 4,672 / 11,744 | 0 / 0 |
+| v-first, phase 0 / mode 0 | 2,030 / 2,639 | 760 / 988 | 1,270 / 1,651 |
+| v-first, phase 0 / mode 1 | 351 / 414 | 79 / 97 | 272 / 317 |
+| v-first, other phase / mode 0 | 114 / 116 | 7 / 7 | 107 / 109 |
+| v-first, other phase / mode 1 | 6 / 6 | 6 / 6 | 0 / 0 |
+| two-chain, mode 0 | 1,224 / 1,458 | 124 / 138 | 1,100 / 1,320 |
+| two-chain, mode 1 | 145 / 160 | 95 / 108 | 50 / 52 |
+| three-leaf, mode 0 | 140 / 149 | 66 / 67 | 74 / 82 |
+| three-leaf, mode 1 | 13 / 13 | 13 / 13 | 0 / 0 |
+| small | 42 / 42 | 3 / 3 | 39 / 39 |
+| base | 2 / 2 | 1 / 1 | 1 / 1 |
+| **Total** | **52,234 / 60,238** | **49,321 / 56,667** | **2,913 / 3,571** |
+
 ## Source families in the exact complement
 
 | Source | Mode | Remaining keys | Remaining original aliases |
