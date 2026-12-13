@@ -34,11 +34,11 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,607 | 0 | 0 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 373 | 1,037 | 1,278 |
+| two_chain | 1,410 | 387 | 1,023 | 1,263 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **127,035** | **2,660** | **3,372** |
+| Total | 129,695 | **127,049** | **2,646** | **3,357** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The last 236 three-minimum original keys have now been proved by the separate triple-private c-first theorem and all original aliases have been matched. The full 36,607-key three-minimum bank is paper. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
@@ -156,11 +156,16 @@ In the unrelated two-chain family, two [exact native V280 proofs](D9_PRIVATE_BAN
 
 The verified 127,027 checkpoint has complete key/alias digests `092803227d811edec82d3b82030dffe94b438000afb1a0cc6c0a31434a6a8950` / `f376639f3d6a3bda1671be287039eb67fdd14e86174836a6b5a5d267c698a52b`. After that checkpoint, [the independently reviewed unrestricted shared-rank variant](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) adds eight original mode-0 keys / nine aliases with the exact literal unit bank (the source node S truly has full predecessor mask 11). All actual exterior points are above a by the original full two-chain hypothesis, not an assumption on sampled exterior words. This is disjoint from the seven shared-successor keys above. Added normalized/alias digests `99de4a73a99ce457748306c5d662c7e001493d491f0c3416f58fb214e14c3a29` / `8ddbb5c4499ddb8c34829652a50b680309792250bd6a044b5feb8ef6f67435c7`.
 
-**Active paper: 127,035 / 129,695 (97.94903%) with 229,394 aliases.** At this pre-reclassification checkpoint, structured finite was 760 / 1,012 and unclassified 1,900 / 2,360; see the new evidence split below. Complete paper and alias sets, not just counts, are used for each transfer.
+**Pre-upgrade checkpoint: 127,035 / 129,695 (97.94903%) with 229,394 aliases.** At this pre-reclassification checkpoint, structured finite was 760 / 1,012 and unclassified 1,900 / 2,360; see the new evidence split below. Complete paper and alias sets, not just counts, are used for each transfer.
 
 Independent replay of the complete live union: paper key and alias digests `6a352cd07087058b546864cbbfe3700c02bc5be56002fd414ff25dcbc838ba08` / `ca9fba2c0d7ddd54fb5063efddf67446cb5521387381ee8d973bac7566fec841`; whole non-paper complement `9fdad2906adc14577013fbb84847f4aeb336c8c9a0bbe4ad175f236c5d11d999` / `6194c57afa7c2133b6dfc1a6db1f5d2eb227908d7c5533f9f28f83ab2844556b`; unclassified complement `12fe703c1da8ad3aea0fdb0fdbd79332dbb7403d7b433598cd4172cc2d4fdfd8` / `4e8383f45789a7b779897dd8d90128a1b4a4edbaab4b19192cb409955920d77f`.
 
 
-## Current complete structured evidence
+## Complete structured evidence at the preceding checkpoint
 
-The [full original-source and proof audit](D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md) confirms **312 more complete structured finite keys / 381 aliases** from the three precisely matched cohorts. All retain actual original completions and fixed comparisons, but proof-bearing finite signs remain, so the paper numerator is unchanged. Current known structured **1,072 / 1,393**: key/alias digests `06d98592254bf02eb22a95708a34992f1cb24bc9da2337305acf1088de56f1a1` / `76a0b2e6362b065730084f14d8ad84841a4bf5214941262e823af840bfb9e19c`. Still unclassified **1,588 / 1,979**: `e99d077af2944b122c0a507f255b8b8ae2e5fa36cdccb606ff96a3ee8557c563` / `1923994ed40badfade347193c00da08c45aafd754b626d85ca2693845d9024af`. The full non-paper total remains 2,660 / 3,372.
+The [full original-source and proof audit](D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md) confirms **312 more complete structured finite keys / 381 aliases** from the three precisely matched cohorts. All retain actual original completions and fixed comparisons, but proof-bearing finite signs remain, so the paper numerator is unchanged. At that checkpoint, known structured **1,072 / 1,393**: key/alias digests `06d98592254bf02eb22a95708a34992f1cb24bc9da2337305acf1088de56f1a1` / `76a0b2e6362b065730084f14d8ad84841a4bf5214941262e823af840bfb9e19c`. Still unclassified **1,588 / 1,979**: `e99d077af2944b122c0a507f255b8b8ae2e5fa36cdccb606ff96a3ee8557c563` / `1923994ed40badfade347193c00da08c45aafd754b626d85ca2693845d9024af`. The full non-paper total remains 2,660 / 3,372.
+## Fixed two-chain cutoff: fourteen complete paper upgrades
+
+The [common first-cutoff theorem](D9_TWO_ROOTED_ARMS_FIXED_COMPARISONS_PAPER.md) applies to fourteen remaining keys in each of the frozen width-four and width-five catalogs (fifteen native aliases). Matching checks all alias orientations against the same actual reverse events, the genuine seven-element ideal, and the predecessor sets of every possible first outside element, including omitted marked elements that are physically retained. The original canonical first-cutoff condition lies in the upward closure of raw masks 19 or 11. The argument is width independent and uses true incomparability degree at most nine. Of the net fourteen, eight keys/nine aliases move from verified structured finite and six keys/six aliases from unclassified. Native (cid, reference), phase=mode=0: prior structured `(312,1)/(312,7)` (one key), `(313,3),(314,3),(315,3),(317,1),(169,1),(168,1),(312,3)`; prior unclassified `(316,2),(313,4),(170,1),(314,4),(171,1),(315,4)`. Exact delta digests `18e8398d273acda1b78e2ee6c0e66c623468ba5635dcbbfa49fb18efaecfaa54` / `855d324d36427d7334b71d0e1e6dfe78642ca50525ab264d6a3805f9eb400ba9`. The gate theorem was independently rederived, including same-gap multiplicities. The archived finite sign tests are no longer needed for these keys.
+
+**Current exact grades:** paper **127,049 / 129,695 (97.95983%)**, 229,409 aliases; structured **1,064 / 1,384** (keys / aliases); unclassified **1,582 / 1,973**; total non-paper **2,646 / 3,357**. Paper digests `5f6e39091e1ecad7b36f4a7e6d99faec46d16ade3f8c63285cc006cff51b5e4f` / `3c812616ec5f43193275787969533037f3c7a736a76450947e9582aa55ad3882`; structured `8abf34c178e244f5ae214cb3e57e009dd97efef55b10d61e489ef9576154ed22` / `1de5f75301836ce1de9f53d1f4cf6909e666d17d72f844ae6ded27a73bf8ba54`; unclassified `290bf323116d316638ccd80be074865b3af5127fd3fe7c1b1623238c11cff864` / `6c798249937d7f7bb73976de563034eafb09311188cd62c93459bab66f30f0ea`.
