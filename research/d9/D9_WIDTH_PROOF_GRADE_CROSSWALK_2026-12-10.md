@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,321/52,234 verified paper (94.42317%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥125,717/129,695 verified paper (96.93280%)](D9_W5_V_FIRST_CANONICAL_FULL_LIST_SUPPORT_TRANSFER_2026-12-13.md); 3,978 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [125,720/129,695 verified paper (96.93512%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 14 verified structured finite, 3,961 not fully classified (341 have conditional paper proofs). Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2198,3 +2198,5 @@ Further source grades: **18** exact [small and three_leaf keys](D9_W5_WIDTH_FREE
 
 
 Four [original #23 references](D9_W5_WIDTH_FREE_TWO_CHAIN_RETURN_TRANSFER_2026-12-13.md#exact-original-23-four-extra-complete-fixed-references) and [70 full canonical-prefix v-first scopes](D9_W5_V_FIRST_CANONICAL_FULL_LIST_SUPPORT_TRANSFER_2026-12-13.md) join the paper union. The latter are 66 least-root and 4 true-common-root obligations from the same general support theorem and original fixed comparisons. Active **125,717/129,695 (96.93%)**, 224,324 raw aliases. The lexicographic improvement requires the real marked order ideal to be a full-list prefix, not merely a set with a topological numbering.
+
+**Three further width-five double-chain keys.** The [actual earliest-successor cutoff theorem](D9_W5_FIRST_SUCCESSOR_THREE_COMPARISON_TRANSFER_2026-12-13.md) proves the original three-fixed-comparison readout on cid8/r1, cid34/r1 and cid54/r1 for every legitimate continuation. An independent source audit found zero key or alias intersection with the previous paper union. Current **125,720/129,695 verified paper (96.93512%)**, 224,327 original aliases. The other 192 keys in this source family do not satisfy the actual fixed v<R predecessor relation and are not credited.
