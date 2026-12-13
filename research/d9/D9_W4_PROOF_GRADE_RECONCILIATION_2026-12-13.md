@@ -523,3 +523,9 @@ Exact W4 net **11 keys / 12 aliases**, phase-0 mode 0 full first masks \((0,0,1,
 **Current exact grades:** paper **51,051 / 52,234 (97.73519%)**, 58,796 aliases; structured finite **380 / 456**; unclassified **803 / 986**; total non-paper **1,183 / 1,442**. Denominator unchanged. Exact residual three-leaf 33 keys / 36 aliases.
 
 The first-mask swap source filter does not require a printed p6. The four matching mode-0 rows with no printed p6 (cid5–8/r1) were already paper in both widths and add zero. Key/alias hashes for this overlap: `8601b2be853aae8a04fd3b011d677ba6536e653f03f5c128760402b629a5dc5c` / `5dde3344bea196a89429f27f96c2c9c0cf31249c638ad6fd2177e8dd237d1ff8`. All accepted counts are unchanged.
+
+### 06:14 JST final exact source pass: canonical double support
+
+The [fixed five-comparison theorem](D9_THREE_LEAF_POSTW_DOUBLE_SUPPORT_PAPER.md) is independent of width given D9 and its complete predecessor hypotheses. Its canonical source gate is phase 0, mode 0, p5=7 and p6≥9, with the literal induced six-label reference. It retains both true early/late cutoffs and uses one fixed score throughout. Gross scope 39 keys / 42 aliases; previously paper 21 / 22; exact **+18 keys / +20 aliases**, all formerly unclassified, no partial aliases. Delta hashes `58f6da0bea06e16af46bb1ef8d6dc9924aac248ee2bcf748f067f755674db92d` / `5b00bf2011acd21d40658a9b3d26be01fe35bd25cc264850f8071e086c3dbeeb`. The p6=7 true-twin case is outside the theorem.
+
+**Current exact grades:** paper **51,069 / 52,234 (97.76965%)**, 58,816 aliases; structured finite **380 / 456**; unclassified **785 / 966**; total non-paper **1,165 / 1,422**. Denominator unchanged. Exact residual three-leaf **15 keys / 16 aliases**.
