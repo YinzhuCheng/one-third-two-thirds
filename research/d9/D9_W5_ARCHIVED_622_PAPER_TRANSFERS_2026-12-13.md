@@ -13,3 +13,19 @@ The remaining 12 keys / 21 aliases use the other audited complete arguments: tru
 The new 159 / 185 exact set has normalized/all-alias digest `e9560d62cf1942030abd0b6bcc4c6d288a3301e1d83cf0dc6df60f17a0c14ebc` / `3299c475551216e36f1398c33a162ac90f245b2a1fb17594f6f9247e65b22e24`. Complete original masks, literal references, modes and score terms were matched to the pinned original source. No normalized key with missing aliases is credited, and both normalized and literal intersections with the old paper union and the verified structured group are empty.
 
 The fixed-private-ideal group has digests `b6ad7f6b8af170aa50a5879ae1d8072e6abe727c4c82ff510a3d1804b124f45b` / `8b89f1fab59ca13361043a165fa4ca8a0c68ee75e030f0c8c5e97915363878f2`; the true-frontier group has digests `5d702ba186a6195b0e6cf853d7b20ee2a22a58ae13260a2ef87ad5516647531b` / `6116a95dedea0b386c384e09a2a3d396dd9c0842b8e63e1907b64248f3715935`. The two largest proofs received an independent reread of the count, sign, and full original domain. No theorem here requires exact ambient width five, but any transfer to another width still requires its whole source gate and fixed reference.
+
+## What transfers between the two widths
+
+For the exchange proof, with the orientation chosen so that $x\prec y$ is the fixed reverse comparison, let $L=\max(D(x)\setminus D(y))$ and $H=\min(U(y)\setminus U(x))$. The actual occupied-position swap implies
+\[
+2\Pr(x\prec y)+\sum_{z\in L}\Pr(y\prec z)+\sum_{t\in H}\Pr(t\prec x)\ge 1.
+\]
+A swap from $y\prec x$ can fail only when one of these actual extreme labels blocks it. If $|L|+|H|\le1$ and all the charged events are reverse to the same original reference, this is enough; no separate finite score check is needed. External $y$-successors need only all be above $x$ to drop out of the relevant difference set, rather than requiring every external point to be above $x$.
+
+For the two-step insertion proof, write $K_v=P\setminus U(v)$ and $H=K_v\setminus\{a,b,u,v\}$, with $D(u)=D(v)=\{a\}$ and all $H$ above $u$. Let $B=H\cap U(b)$ and $C=H\setminus B$. The selected $S$ is a real ideal of $C$, and $B_0$ is the subset of $B$ not above all of $S$. The source provides a matching to distinct true predecessors in $C$ leaving at most two elements of $B_0$ unmatched. With $a_S=|S|,d=|B_0|$, the additional size condition is
+\[
+|H|(a_S-d-1)+4a_S+2d+2\ge 0.
+\]
+Only in these hypotheses is the fixed $2[u\prec b]+[v\prec u]$ bound supplied by this particular proof. A finite test of the matching or source gate verifies a hypothesis, not a finite check of the claimed probability inequality.
+
+Of the 159 width-five proofs, **133 keys / 151 aliases** also match the remaining width-four formal catalog with the same whole reference and actual phase-0/mode-1 condition. The cross-width set contains the full 73 / 80 frontier-swap group and 50 / 54 of the two-step insertion group; the other 24 mode-0 keys of that group do not enter this transfer. The ten other transferred keys with 17 aliases use the same original reviewed complete proofs. This mode-1 result refers to the v-first pivot, not to the separate two-chain terminal catalog. The full original-key and alias digests for the width-four transfer are recorded in its width ledger.
