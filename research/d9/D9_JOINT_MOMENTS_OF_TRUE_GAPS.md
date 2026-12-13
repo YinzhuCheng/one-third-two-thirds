@@ -61,3 +61,19 @@ A numerator involving an anchor can first split each \(Y(A_i)\) into its anchor 
 ## Standard background
 
 For the order-polytope representation of uniform linear extensions, see [Stanley (1986), §5, equation (11)](https://math.mit.edu/~rstan/pubs/pubfiles/66.pdf#page=9). The underlying normalized-exponential law for uniform spacings is in [Pyke (1965), §4.1](https://doi.org/10.1111/j.2517-6161.1965.tb00602.x); the ordinary simplex moment integral is [DLMF 5.14.2](https://dlmf.nist.gov/5.14.E2). The partition expansion above is included with its proof to expose the actual overlap contributions; the cited background does not by itself prove any of our fixed signed comparisons.
+
+
+## A held label between two labels with a common release
+
+Let \(t,q\) be incomparable, delete them, and fix an actual retained order that still contains \(W\). If \(t,q\) have the same true last-predecessor gap, their respective admissible gap sets are two initial prefixes of lengths \(a,b\) from that common gap. Let \(\ell\) count the gaps before \(W\) from the common release. Set \(a_-=\min(a,\ell)\), \(b_-=\min(b,\ell)\), and use \(\ell=0\) if \(W\) is before the common release. The second literal order in a shared gap is counted in the denominator:
+\[
+ Z=ab+\min(a,b).
+\]
+But putting \(W\) between the two labels requires distinct sides of the held point, so no equal-gap term is present in these numerators:
+\[
+ N(t\prec W\prec q)=a_-(b-b_-),\qquad
+ N(q\prec W\prec t)=b_-(a-a_-).
+\]
+These are special cases of the joint intersection formula. When the horizons agree the sum is at most \(a^2/2<Z/2\) for \(a>0\); same predecessors alone do not imply equal horizons. For example horizons \(1,b\) and \(\ell=1\) give a between frequency \((b-1)/(b+1)\). A proof using the bound for equal horizons must therefore pay the effect of the actual differing successors.
+
+This term also records the exact price of symmetrizing a comparison. On the original event \(t\prec q\), the difference of the literal indicators \([t\prec W]-[q\prec W]\) is exactly \([t\prec W\prec q]\). A bound proved after choosing the earlier marker in each conditional order is not itself a bound for the average of two fixed original marker comparisons. The displayed numerator is the necessary correction, with the original mass in that retained order.
