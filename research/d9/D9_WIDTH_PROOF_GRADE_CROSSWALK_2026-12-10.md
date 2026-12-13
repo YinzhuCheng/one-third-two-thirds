@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,321/52,234 verified paper (94.42317%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,526/129,695 verified paper (96.01450%)](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md); 5,169 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥124,733/129,695 verified paper (96.17410%)](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md); 4,962 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2170,3 +2170,8 @@ The [second three-minimum transfer](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRA
 ### W4: two roots incomparable with W, non-saturated W-first reference
 
 [Joint three-label insertion and exact source audit](D9_W4_V_FIRST_MARKED_W_DOUBLE_PURE_ROOTS_28_PAPER_2026-12-13.md). The four actual first-point conditions give a retained-word score floor 42. The source audit and independent mathematics agree on **+28 net paper keys / 31 original aliases**: the reference places W before both roots. The separate 25 keys / 26 aliases with W between the roots are uncredited. New v-first paper union **852 / 1,098**; width-four paper floor **49,321 / 52,234 (94.42%)**.
+
+
+### W5: width-independent transfer of four marked-W proofs
+
+[Complete mathematics and original-alias join](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md): **+207** new credits, **268** literal aliases, no overlap. These are previously proved principles verified independently to need only the named D9 and original-reference hypotheses, not exact ambient width four. This makes the accepted W5 paper union **124,733/129,695 (96.17%)**, 222,976 aliases. The 11 additional exposed-width-five candidates are not included. The [exact proof-grade reconciliation](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md) tracks the 4,962 remaining keys separately from the active paper set.
