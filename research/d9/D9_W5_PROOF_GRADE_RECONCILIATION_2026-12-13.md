@@ -552,3 +552,11 @@ Exactly **+6 keys / 6 singleton aliases**, all previously structured finite. Nor
 The [same original unit pair with the S11/T75 H39 release](D9_Q9_H39_S11_T75_FIXED_SR_HT_PAPER.md) is independently verified; the authentic release is r. The distinct signed donor pays without changing the T predecessor set or using a favorable sector twice. Exact **+1 key / 1 alias**, previously structured finite: ord1054 / cid306 r4, phase0 mode0, raw masks `(0,0,1,1,2,7,11,39,75)`, T `012354687`. Delta key/alias `88acc3506990ef4162cbbbe8b5ba2da7a46a2d7585b01f3ae8b8ee622cf9c085` / `7d058f2e30659ff12650b4559832cac7c302bb24da864beca31f27015fe26bab`. Genuine source support and D9 law apply in both widths; the S7/T71 and S7/T79 cases are not included.
 
 **Current exact grades:** paper **128,466 / 129,695 (99.05239%)**, 231,200 aliases; structured finite **601 / 778**; unclassified **628 / 788**; total non-paper **1,229 / 1,566**. Denominator unchanged.
+
+### Width-five u-only twin continuation, with an additional true first-exterior cut
+
+The [width-five twin theorem](D9_W5_THREE_LEAF_U_ONLY_TWINS_PAPER.md) uses the actual five-antichain and canonical ordering to account for a first exterior point following both b and u but missing all four true child-support labels. The signed integral keeps the full b interval. Analytic h/z concavity and fixed univariate discriminants replace the earlier 52 regional coefficient cases; those checks are not a proof dependency. Both the actual cutoff law and the positivity reduction were independently audited. The original extra-cut argument is not a width-four transfer.
+
+Exact **+1 key / 2 aliases**, all previously unclassified: phase0 mode0 cid20/r2,r4, true strict masks `(0,0,1,1,1,5,5)`, literals `0123456`, `0123465`; the children share complete lower sets, not necessarily complete upper sets. Delta key/alias `a577418aa0bbc346fd1a7b084d389aa585ee049cc706619513e65ae8c48076e7` / `c57aa94e4eee295aef77a07b7ff50a19943c067ff54e4229bc60539cb599eaba`. This does not cover the native b-only (3,3) twins.
+
+**Current exact grades:** paper **128,467 / 129,695 (99.05316%)**, 231,202 aliases; structured finite **601 / 778**; unclassified **627 / 786**; total non-paper **1,228 / 1,564**. Denominator unchanged.
