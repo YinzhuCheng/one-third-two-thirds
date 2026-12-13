@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,062/52,234 verified paper (93.92733%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,064/52,234 verified paper (93.93116%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2108,3 +2108,5 @@ The [complete adjacent-width theorem](D9_W4_V_FIRST_ADJACENT_WIDTH_GATE_COMPLETE
 ### Width 4: the middle double-support three-leaf gate (+4)
 
 The [corrected three-leaf fixed guard](D9_W4_THREE_LEAF_MIDDLE_DOUBLE_SUPPORT_FIXED_GUARD_PAPER_2026-12-13.md) uses `D(x)={a,b,u}` and the literal reference `abuvxw`. With weights (1,2,1), the same three original inverse comparisons have total expectation strictly above 4/3. The final genuine order uses the shared smaller-prefix Gamma covariance, not the larger prefix, and its three independently verified raw reserves are 29, 14, and 67/3. Exact source replay: four complete mode-0 keys/aliases, disjoint from the old 49, digest `bd44a398098c637025128f8c617ff32d07698ae34f4d3650776512d12588be6f`. Three_leaf **53/153**; width-four **49,062/52,234 (93.93%)**. Two other actual parent sets for the same x-position are not implied.
+
+The [middle u-child two-inverse theorem](D9_W4_THREE_LEAF_MIDDLE_U_CHILD_TWO_INVERSES_PAPER_2026-12-13.md) covers the separate complete predecessor set `D(x)={a,u}`. It keeps both original comparisons and the true first-exterior cutoff; one same-word positive factorial moment pays the only negative coefficient. Independent original replay gives 2 whole mode-0 keys and 2 aliases, disjoint from the prior 53, digest `e3a07227b173d47f3a09b8ccdbce0484abf27e8061bab6358129808def87d031`. Active three_leaf **55/153**; width-four **49,064/52,234 (93.93%)**. The predecessor set `D(x)={a,b}` remains separate.
