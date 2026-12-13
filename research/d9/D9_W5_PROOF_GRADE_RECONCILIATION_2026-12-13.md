@@ -513,3 +513,18 @@ The [second case of the same direct swap](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP
 The [audited fixed \(100:100:1\) comparison](D9_THREE_LEAF_B_CHILD_BEFORE_V_FIXED_COMPARISONS_PAPER.md) applies with true complete predecessor set \(D(x)=\{a,b\}\) and original projection \(a,b,u,x,v,w\). Its exact early joint moment plus the small fixed third inverse is strictly positive, and the late term has enough reserve at the same fixed price. The proof uses D9 but no narrower width. The width-five source was replayed independently: phase-0 mode 0 cid2/r1, literal \(012534\), complete raw masks \((0,0,1,1,1,3)\), exact prior unclassified singleton. Its complete key and alias are `299b9aa6ddd09c7edf671471c781972b1a8ce993e082222efb8fc8ea3f796660` / `c31dba469fb404238854ac2d9a0a60cad6b4c83b45cc5346f3bd726d929793bc`.
 
 **Current exact grades:** paper **128,401 / 129,695 (99.00227%)**, 231,132 aliases; structured finite **608 / 785**; unclassified **686 / 849**; total non-paper **1,294 / 1,634**. No width-four R/W geometry is transferred here. The denominator is unchanged.
+
+## The true post-w u-child comparison covers all remaining matching width-five originals
+
+The [independently audited fixed \(3:3:3:1\) comparison](D9_THREE_LEAF_POST_W_U_CHILD_FIXED_CLIPPING_PAPER.md) is the same D9 proof as at width four, with no ambient width cap in its estimates. It retains the original reverse directions \(v\prec u,w\prec v,x\prec w,u\prec b\); true \(D(x)=\{a,u\}\) and the original reference puts \(x\) after \(w\). From the whole true canonical ideal, an eligible minimal omitted point failing all three genuine supports \(>v,\ >w,\ >x\) would have complete next mask at most 7 and preempt actual \(p_6\ge9\). The proof's early clipping is part of a disjoint partition of the original integration domain and does not replace actual bounds elsewhere.
+
+Independent full-alias join in width five: gross **29 keys / 30 aliases** in the exact scope, 6/6 previously paper, net **23 keys / 24 aliases** all previously unclassified, no overlap with structured finite. Delta key/alias digests: `53cfd232e2f105a996e7de92cf248ba69baf74cb5c1f5c83354063164271797f` / `106ca818425563843e5b878147ff159adb0dd0bca11d0d119a9c18fe980d53f1`.
+The width-five net contains all eleven newly credited width-four keys and twelve other genuine width-five obligations whose width-four proofs had already been accepted. Those twelve aliases are cid26–29/r1 and cid57–60/r1,r2. No width-four-only R/W proof is transferred.
+
+**Current exact grades:** paper **128,424 / 129,695 (99.02001%)**, 231,156 aliases; structured finite **608 / 785**; unclassified **663 / 825**; total non-paper **1,271 / 1,610**. Denominator unchanged.
+
+Full active source replay, key / alias:
+- Paper: `cf65e6e3414e8ced66cb5020d1f816584750026ad19e0aec63fb72e81f8d96e5` / `a3cc599065bfb899c9d47b3c74d6c378fb914963152ed40bca48d642eb0b8e23`.
+- Structured finite: `3dc69c3573b652bb3863f9b64c0e8535ba5f21f030c4d72ef0f782641fbc1e3f` / `b1bdd23ec61bd0eb804cd514db050260db155f5baa921f356051f4798ec87622`.
+- Unclassified: `26e6758dd9f15aa5ce6312aafba8c05907be4e764983c153ccef0ced2b4fc89a` / `59c02f234489157d4c82861a6d4679342eb86cb21e7cfa2f439126a9b1875929`.
+- All nonpaper: `516c58172787d40c6b52ed6f6728383b3cfd5eef623a58c12babd1d42e768342` / `5112d90cefb773aaf0c0c46294564c20e6aa8bc8f8ab35a062cc470dead968de`.
