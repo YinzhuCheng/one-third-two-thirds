@@ -493,3 +493,11 @@ Here actual mode 1 fixes the whole true \(K_v\), not a visible prefix. The exact
 **This completes all 13 original keys / 17 aliases of this one terminal two-private entrance in each width.** It does not close unrelated terminal entrances or the complete width.
 
 **Current exact grades:** paper **128,372 / 129,695 (98.97991%)**, 231,099 aliases; structured finite **608 / 785**; unclassified **715 / 882**; total non-paper **1,323 / 1,667**. Denominator unchanged.
+
+## Three-leaf first-v-or-w source transfer with full width-five aliases
+
+The [width-free direct swap](D9_THREE_LEAF_FIRST_V_OR_W_DIRECT_SWAP.md) needs only actual exterior support above \(v\) or \(w\), and the original two reverse directions \(v\prec u,w\prec v\). The native canonical mask induction for true \(K_w\) yields that support when the first printed nonhead is 9, 11, 13 or 15, by preempting a minimal omitted genuine mask at most 7. The only negative original words \(u\prec v\prec w\) are paired injectively by the legal original \(u,v\) swap. The score is \(2\Pr(v\prec u)+\Pr(w\prec v)-1\), on the unchanged full law.
+
+Width five's complete source roster was independently checked, not inferred by a width increment. For the phase-0 mode-0 complete raw start \((0,0,1,1,1)\), displayed next mask in that four-value set, a further marked point, and genuine fixed original \(a,b,u,v,w\) projection, there are 45 keys / 50 aliases gross, of which 21 / 22 were already paper. Net **24 keys / 28 aliases**, all unclassified before, no mixed aliases or structured overlap. Delta key/alias fingerprint: `cdbb6b6511d67442dd6266b3ca1f25b2d5db596ac8e939ce5c6e544ff395d2f5` / `410270c65ac9064b240a695369129ef51c9451b247ba9beed982e3ddef0d731c`.
+
+**Current exact grades:** paper **128,396 / 129,695 (98.99842%)**, 231,127 aliases; structured finite **608 / 785**; unclassified **691 / 854**; total non-paper **1,299 / 1,639**. Denominator unchanged; remaining three-leaf **72 keys / 78 aliases**.
