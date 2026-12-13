@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,071/52,234 verified paper (93.94456%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,077/52,234 verified paper (93.95604%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal obligation catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥109,429/129,695 verified paper (84.37411%)](D9_W5_NATIVE_239_240_R4_CROSSING_SIGNED_RETURNS_PAPER_2026-12-13.md); 20,266 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2114,6 +2114,8 @@ The [middle u-child two-inverse theorem](D9_W4_THREE_LEAF_MIDDLE_U_CHILD_TWO_INV
 The [middle b-child full-tail theorem](D9_W4_THREE_LEAF_MIDDLE_B_CHILD_FULL_TAIL_PAPER_2026-12-13.md) covers the remaining complete predecessor set `D(x)={a,b}`. The (u<x) conditional layer is the actual extension law after adding that relation; the (x<u) layer contributes a strictly positive same-weight tail. Independent replay yields one mode-0 key and alias, disjoint from the preceding 55, digest `0120214d1df3ed4abc79ee9e252e3712a4d45ac4fb7848edc447eda7951a27d9`. The middle-x subset is complete; active three_leaf **56/153**, width-four **49,065/52,234 (93.93%)**.
 
 The [post-w chain theorem without the b predecessor](D9_W4_THREE_LEAF_POSTW_CHAIN_NO_B_PARENT_PAPER_2026-12-13.md) covers the fixed (u<x<y) entrance with a real simultaneous first-exterior cutoff. The common signed square is retained on that layer, with positivity from two symbolic polynomial endpoints over a continuous domain. Independent source replay found 6 complete mode-0 keys/aliases disjoint from the preceding 56, digest `b28f78b5f2df27d19b6ff03f44e0335ccb452b98edb6ca4282ae9c0207d8fe43`. Active three_leaf **62/153**; width-four **49,071/52,234 (93.94%)**. The distinct six having (b) as a real predecessor of (y) are excluded.
+
+The [post-w chain theorem with the b predecessor](D9_W4_THREE_LEAF_POSTW_CHAIN_TRUE_B_PARENT_PAPER_2026-12-13.md) accounts for the actual clipped b interval and restores the exact tail at the seventh exterior rank. Independent mathematics and source replay add the six complementary mode-0 keys and aliases, digest `359210ac060345627149c18896dfea493cafdf430c71ef91df9925d92fe4f370`. The designated u-x-y post-w 12-key family is now complete, not the full three_leaf bank. Active three_leaf **68/153**; width-four **49,077/52,234 (93.96%)**.
 
 
 ### Width five: crossing signed returns in two complete references
