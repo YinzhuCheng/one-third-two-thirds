@@ -599,3 +599,10 @@ The [common-root chain-tail proof](D9_Q9_FOUR_FIXED_EQUAL_ROOTS_H39_TRUE_H_BEFOR
 Delta key/alias SHA-256 `0e33e9fbf9b7388e185b2aef95af752aafb3646ca6a64ed82097339fa7d2a1cf` / `15cd6dce2a4ce4e5a4701425909fa68e11e56798dae74472994de1756747f6ee`. The reviewed eight-key scope now has empty paper complement (full key/alias SHA-256 `f295e6de1249cc670c59b81dfe9648e679af7e6cd74e267d2317de40f0a2e07d` / `18c8e18f0bb5fca8edf93e0b65ccfc1940612d77c1d83fe7fdb39cec3e66678f`). The unequal-root ord1119 is not part of this scope.
 
 **Current exact grades:** paper **128,477 / 129,695 (99.06087%)**, 231,212 aliases; structured finite **591 / 768**; unclassified **627 / 786**; total non-paper **1,218 / 1,554**. Denominator unchanged.
+
+
+### Unequal-root Q9, exact ord1119/r1
+
+The [independently audited unequal-root proof](D9_Q9_FOUR_FIXED_UNEQUAL_ROOTS_ORD1119_PAPER.md) adds one previously structured key and one original alias in each of widths four and five, native ord1119 = cid323/r1, phase 0 mode 0, literal `012345678`. The real relative releases of u and v determine a new unmatched interval; neither the equal-root geometry nor its canonical outside hypothesis is inherited. The original four unit comparisons remain fixed. Key/alias `bfafd2bd9bbd98397f1c880075c17bf7eb68feb3aae1056d5cf87d46cedac19d` / `13b46277890671f84fe2a5bbb4e0849d61a73b8955dc0ab12841b3d7effed35c`. The other original cid323 references have different banks. This is disjoint from the eight equal-root obligations.
+
+**Current exact grades:** paper **128,478 / 129,695 (99.06164%)**, 231,213 aliases; structured finite **590 / 767**; unclassified **627 / 786**; total non-paper **1,217 / 1,553**. Denominator unchanged.
