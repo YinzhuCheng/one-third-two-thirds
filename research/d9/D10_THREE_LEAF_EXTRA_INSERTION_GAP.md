@@ -4,7 +4,7 @@ This is a boundary of the proof of the [fixed five-comparison theorem](D9_THREE_
 
 ## The exact loss in the proof
 
-If a held mark has \(m\) genuine incomparable marks, at most \(\Delta-m\) exterior points can occur in a retained linear extension before its first true exterior successor. In the normalization of the five-comparison proof, the Gamma shape of its cutoff length measured from the first exterior point is therefore at most \(\Delta-m\). This also holds when there is no successor, with the right endpoint convention.
+If a held mark has all its genuine predecessors in the retained ideal and has \(m\) genuine incomparable marks there, at most \(\Delta-m\) exterior points can occur in a retained linear extension before its first true exterior successor. In the normalization of the five-comparison proof, the Gamma shape of its cutoff length measured from the first exterior point is therefore at most \(\Delta-m\). This also holds when there is no successor, with the right endpoint convention.
 
 In the true \(W=\xi,V>\xi\) sector, the lower bound is
 \[
