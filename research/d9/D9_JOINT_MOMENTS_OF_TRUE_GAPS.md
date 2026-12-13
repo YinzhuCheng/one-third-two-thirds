@@ -1,0 +1,43 @@
+# Joint moments for sums of true gaps
+
+This identity organizes the *counting* step in several signed comparisons. It is not a general positivity lemma, and none of the original source rows follows from it without its geometric and sign arguments.
+
+## Statement and proof
+
+Let \(Y_g\) be independent unit-rate gamma variables with shapes \(\alpha_g>0\), and set \(Y(A)=\sum_{g\in A}Y_g\), \(\alpha(A)=\sum_{g\in A}\alpha_g\). All sets below are subsets of the **same** finite collection of true gaps, including any that may share more than one label. For integer \(r\ge1\) and sets \(A_1,\ldots,A_r\), let
+\[
+\mathcal M(A_1,\ldots,A_r)
+=\sum_{\pi}\ \prod_{B\in\pi}(|B|-1)!\,
+       \alpha\bigl(\bigcap_{i\in B} A_i\bigr),
+\]
+with \(\pi\) running over set partitions of the \(r\) named factors. Then
+\[
+E\prod_{i=1}^r Y(A_i)=\mathcal M(A_1,\ldots,A_r).
+\]
+Expand the product by assigning each named factor \(i\) an allowed gap \(g\in A_i\). If \(m_g\) factors choose \(g\), the expected product for that assignment is \(\prod_g(\alpha_g)^{\overline{m_g}}\). For a set of \(m\) labels the polynomial \((z)^{\overline m}\) counts permutations with a factor \(z\) per cycle: adding a label creates a new one-cycle or inserts it at one of the \(m-1\) previous positions around cycles. Group the assignments and the permutations by their resulting cycle partition. A block \(B\) can have its cycle written in \((|B|-1)!\) ways and can use just a gap shared by every \(i\in B\), with total weight \(\alpha(\bigcap_{i\in B}A_i)\). Two separate cycles may use the same gap. This proves the formula with the original multiplicities.
+
+There are two different normalizations:
+- If \(Y_0\) is a specified anchor gap not in any \(A_i\) and \(\alpha_0>r\), then
+  \[
+   E\prod_{i=1}^r\frac{Y(A_i)}{Y_0}=
+   \frac{\mathcal M(A_1,\ldots,A_r)}{\prod_{j=1}^{r}(\alpha_0-j)}.
+  \]
+  This uses independence from the anchor and \(E Y_0^{-r}=\Gamma(\alpha_0-r)/\Gamma(\alpha_0)\).
+- If \(X_g=Y_g/S\) with \(S=\sum_gY_g\), then \((X_g)_g\) is Dirichlet and independent of \(S\), so
+  \[
+   E\prod_{i=1}^r X(A_i)=
+    \frac{\mathcal M(A_1,\ldots,A_r)}{(\sum_g\alpha_g)^{\overline r}} .
+  \]
+  The usual gamma change of variables has a product of powers on the simplex and a separate gamma density for \(S\); this also proves independence. Here the sets may contain *any* gap.
+
+## Three direct applications
+
+**Retained labels already occupying a gap.** Let a fixed real word prescribe \(n_g\) positions in gap \(g\), in the labelled counting model in which occupancy carries the factorial of its bucket. Inserting \(r\) further pairwise incomparable labels with legal sets \(A_i\) multiplies the baseline weight by \(\mathcal M\) for \(\alpha_g=n_g+1\). The assignment with \(m_g\) new labels has exact multiplier \((n_g+m_g)!/n_g!\), precisely the gamma rising factorial. This statement uses the given factorial occupancy law; it does not pretend labels may pass retained internal comparabilities without restriction. In the width-six first crossing example with one fixed central label at gap 3, \(\alpha_g=1+[g=3]\). For three labels the partitions are a singleton product, three pair overlaps times a singleton factor, and twice the common three-way intersection. It gives the five-term moment used there, including the triple collision. A signed expression can use indicator-defined subsets in each event product, but can only be bounded after terms are combined with their actual signs.
+
+**Actual early cutoffs with a common anchor.** In the [three fixed comparisons for width five](D9_W5_FIRST_SUCCESSOR_THREE_COMPARISON_TRANSFER_2026-12-13.md), the shared density factor \(\xi^5\) changes the first gap's Dirichlet shape to \(6\); the other gaps have shape \(1\). The two cutoff lengths divided by \(\xi\) are ratios with the same anchor. For true gap sets of respective sizes \(m,n\) and intersection size \(l\) the formula is \(E[B]=n/5\) and \(E[BD]=(nm+l)/20\), rather than the product of two first moments. The direct formula also gives the mixed moment with the true clipped \(R\)-interval. It is the counting part of the proof, not a replacement for the sign estimates or the original fixed-\(R\) restriction.
+
+**A common permitted window.** Given \(A_i=I\) for all new labels, the partition sum becomes \((\alpha(I))^{\overline r}\). Under the resulting normalized occupancy law, the ordered labels can equivalently be sampled conditionally independently with probabilities \(X_g\) on \(I\) under the Dirichlet law of the shapes on \(I\). To see equality of the laws, each fixed assignment then has probability \(\prod_g(\alpha_g)^{\overline{m_g}}/(\alpha(I))^{\overline r}\) by the normalized joint moment. For distinct gaps, the joint descending factorial moment of their occupancies is consequently \((r)_{\underline k}\prod_g(\alpha_g)^{\overline{k_g}}/(\alpha(I))^{\overline k}\) for \(k=\sum_g k_g\). The independent-colour representation applies to a common window; differing window constraints require the exact overlap formula instead.
+
+## Boundaries
+
+A numerator involving an anchor can first split each \(Y(A_i)\) into its anchor part and its disjoint part; the stated negative-moment denominator applies only to the resulting number of disjoint factors, with that order below \(\alpha_0\). For two genuine nested gap sets the smaller gap sum is the sum on their intersection. This is not true for merely overlapping sets, so the use of a clipped length in the width-five application requires the actual common starting gap. The anchor normalization is already exact because (X(A)/X_0=Y(A)/Y_0); it is not divided again by the Dirichlet total shape. An arbitrary normalized weight may not have the gamma/Dirichlet laws above. The formula cannot omit a same-gap order, replace a real legal set by a hypothetical bigger one in a signed sum, or turn two different retained-domain densities into a shared one. It groups several former moment identities into one calculation without changing formal proof grades or claiming priority for the standard gamma moments.
