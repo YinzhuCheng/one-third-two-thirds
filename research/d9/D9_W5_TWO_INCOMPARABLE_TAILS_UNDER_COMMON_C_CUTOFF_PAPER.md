@@ -53,3 +53,20 @@ Direct sums in (C) give \(172/3\) when both Y are late. If one is early, its gap
 Otherwise for each fixed genuine B gap, group the three actual A gaps 0,1,2, retaining both actual orders at a tie. The relative order of A,B is not used to change the price. If B is in gap 1, their three A choices give the early total \(-152+3\cdot130=238\) (two orders at A=B=1). If B is in gap 2 it is \(-152+130+2\cdot337=652\). Discarding all other positive late-W terms, the sole negative A=0 late-W charge is at most \(3\cdot44=132\), leaving both rows positive. If B is truly beyond gap 2, the early total is \(-126+60+181=115\), while the up-to-three W-late debt is at most 113. Every additional legal A gap is itself positive. Thus each retained word has strictly positive fixed balance, and summing all true extension mass proves (B) under (A).
 
 Outside (A), the actual first c-successor may precede one or both Z. This proof never treats later actual Z as an early free slot, and makes no assertion about those true continuation branches or any whole original source count.
+
+
+## A wider reference-exclusion criterion, and its limits
+
+The common-cutoff proof above supplies a quantitative statement for its own fixed pair of events. For the separate question of excluding an original strict majority reference, the existing dual exchange criterion often requires only one label. If for an actual $Z_i$ the original reference has $R\prec_T c\prec_T Z_i$, and every true $c$-successor is above $Z_i$, then
+\[
+2\delta(Z_i\prec c)+\delta(c\prec R)\ge0.
+\]
+Indeed swap $c,Z_i$ in every original extension with $R\prec c\prec Z_i$. All of $Z_i$'s predecessors were already before $c$ in these words, and every true $c$-successor is after the old $Z_i$. The swap is a genuine injection into $Z_i\prec c$. Since $R<_P Z_i$, the three relative orders partition the extensions, giving the displayed inequality. This is one application of the same [fixed exchange criterion](README.md), not a new counting mechanism. Do not select $Z_i$ according to the first successor of $c$ in a particular extension.
+
+The native literal `012354867` puts both named $Z_i$ after $c$, but that fact does not force either upper-set inclusion. For diagnostics below use labels $(a,b,u,v,c,R,W,Z_1,Z_2,Y_1,Y_2,\ldots)$ and prefix masks $(0,0,1,1,2,7,15,39,39)$; each listed tuple is the entire remaining list of strict predecessor masks.
+
+- Tail $(47,175,95,2143)$: true width five and maximum incomparability degree nine. Neither of the two genuine $c$-successors is above a $Z_i$. Ideal recursion gives $(Z,N(R\prec v),N(W\prec c))=(46086,13830,15741)$, so the quantitative $4{:}1$ score is $-17247$. This refutes that score without a common cutoff, not a balance statement.
+- Tail $(47,175,383,255)$: each of the two $c$-successors inherits a different (unique) $Z_i$. A word-dependent choice of $Z_i$ is not a proof of a whole fixed comparison. Here the separate $4{:}1$ score is nevertheless $17749>0$.
+- A stronger caution for the old three coefficients $7,6,2$ on $(c\prec R,R\prec v,W\prec c)$: tails $(303,47,1279,4095)$ and $(47,303,767,4095)$ each give $Z=11156$, the old score $-774$, and excesses $(-3674,3658)$ and $(3658,-3674)$ on the two fixed events $Y_i\prec W$. Thus for any fixed nonnegative prices $p,q$ on those events the two total scores sum to $-1548-16(p+q)<0$. Both examples have true width five and satisfy D9. This only excludes keeping that prescribed $7{:}6{:}2$ part and adding one fixed nonnegative pair of prices. It does not prevent choosing a different fixed proof based on the actual poset or changing the initial three coefficients.
+
+The examples are independently verified by the ideal recursion for total and event-constrained extension counts. They do not assert a failure of canonical-source membership or a counterexample to the $1/3$–$2/3$ conjecture.
