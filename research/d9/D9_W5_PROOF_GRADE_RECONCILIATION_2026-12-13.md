@@ -2,7 +2,7 @@
 
 ## Scope and exact starting balances
 
-The [frozen width-five catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) covers the 085 v-first proof route. Its 129,695 normalized obligations (232,766 source occurrences) are not a census of actual width-five posets. The [last accepted paper union](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md) has 124,526 keys and 222,708 original aliases, verified key digest `d98ccff61b76366ff2c5bbe4b48265e58c6e9959369d4fba0f1b7a`.
+The [frozen width-five catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) covers the 085 v-first proof route. Its 129,695 normalized obligations (232,766 source occurrences) are not a census of actual width-five posets. The [last accepted paper union](D9_W5_085_THREE_MINIMA_SECOND_WIDTH_FREE_TRANSFER_2026-12-13.md) has 124,526 keys and 222,708 original aliases, verified key digest `d98ccff61b76366ff2c5bbe4b48265e58c6e9959369d4fba0e19b028ab0f1b7a`.
 
 | Source family | Formal keys | In the accepted paper union | Outside that union |
 |---|---:|---:|---:|
