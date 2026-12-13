@@ -576,3 +576,11 @@ The [common two-child theorem](D9_W4_THREE_LEAF_TWO_CHILD_FIXED_COMPARISON_THEOR
 Exact net **+2 keys / 2 aliases**, old unclassified: phase0 mode0 cid10/r2,r4, literals `0123456`, `0123465`, raw strict masks `(0,0,1,1,1,3,5)`. Delta hashes `4bda8916c892192a9cb43e1d5662776e5e6f2fb5fa83c41cf6880b9ad58a58ab` / `5645f3ff54c1191d7f16124c1c1765360e073551442653febeb67187daf7be0a`. The exact accepted **width-four formal three-leaf catalog has 153 / 153 paper keys**, including modes 0 and 1. This is not an assertion about any differently defined family, or about the width-five counterparts.
 
 **Current exact grades:** paper **51,086 / 52,234 (97.80220%)**, 58,834 aliases; structured finite **378 / 454**; unclassified **770 / 950**; total non-paper **1,148 / 1,404**. Denominator unchanged. Whole paper hash `5a150053d3a66a46fd601c870a77d9f5a6493da25b49bb27b9dedfcc9e4df2bf` / `fd1b93f1a6f61242f8410b012113379122036445afbacb75f0aa8cc6081a72ce`.
+
+### Six H15 keys use one true signed integral
+
+The [fixed unit-pair H15 theorem](D9_Q9_H15_FIXED_SR_HT_PAPER.md) proves the exact original score without the old scalar Bernstein sign checks. The common C-first H/T overlap is integrated with its original release; the true negative release correction is paid in the same rank moment. S-first and H-first use the same fixed comparisons. Both algebra and the complete original source condition were independently audited. The proof uses only D9 and the verified true support, not a width-five assumption; the distinct H39 cases remain outside its scope.
+
+Exactly **+6 keys / 6 singleton aliases**, all previously structured finite. Normalized/alias digests `2b9c37731c4ec211938ec972e52753ca3bc04eb7ed5314b6e3972325bcd4b579` / `14432a738593466c55f1371e6d8ab913a7cf297496b35f653283151a349f3fc3`.
+
+**Current exact grades:** paper **51,092 / 52,234 (97.81369%)**, 58,840 aliases; structured finite **372 / 448**; unclassified **770 / 950**; total non-paper **1,142 / 1,398**. Denominator unchanged.
