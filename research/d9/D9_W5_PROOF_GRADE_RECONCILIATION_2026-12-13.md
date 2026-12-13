@@ -25,19 +25,19 @@ The 4,224 are v_first 2,608, two_chain 1,410, three_leaf 162, small 42, singleto
 Separate the original entrance (why true conditions are forced), the exact conditioning or insertion identity (why the original law is preserved), and the signed theorem (why the chosen fixed comparisons suffice). Record which branch of a reusable statement discharges each original clause; an instance reached by the same counting method is not automatically a consequence. In particular, the native width-four v-first canonical swap and two-chain insertion theorems are transfer candidates only for targets that satisfy their actual geometric assumptions, not an automatic width-five credit. The EC2 first-exterior work is a useful test of the mechanism but cannot upgrade v_first or two_chain by itself.
 
 
-## Current: exact source complement after the marked-W transfer
+## Current: exact source complement after width-free transfers
 
-Independent reconstruction from the frozen archive reproduced the 124,526-key starting paper union and its exact 5,169-key / 10,058-alias complement: normalized complement key SHA-256 `1070b65e81a7247c361232621ac9983625283a14d7fc69c195b51ab0e8f04f9b`; full alias complement SHA-256 `b9e10e026d5bcbd210e1a2ad74ed4fccb1cd4aabe350193aca00bd6d89c01617`. Then [four width-independent marked-W v-first theorems](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md) matched 207 keys / 268 original aliases with no old-credit overlap. A separate source and mathematical audit of genuine exposed-width-five cores credited 11 further keys / 30 aliases in the same note.
+Independent reconstruction from the frozen archive reproduced the 124,526-key starting paper union and its exact 5,169-key / 10,058-alias complement: normalized complement key SHA-256 `1070b65e81a7247c361232621ac9983625283a14d7fc69c195b51ab0e8f04f9b`; full alias complement SHA-256 `b9e10e026d5bcbd210e1a2ad74ed4fccb1cd4aabe350193aca00bd6d89c01617`. Then [four width-independent marked-W v-first theorems](D9_W5_V_FIRST_WIDTH_INDEPENDENT_MARKED_W_TRANSFER_2026-12-13.md) matched 207 keys / 268 original aliases with no old-credit overlap. A separate source and mathematical audit of genuine exposed-width-five cores credited 11 further keys / 30 aliases in the same note. Then [release, directional blocker, and first-successor proofs](D9_W5_WIDTH_FREE_RELEASE_AND_FIRST_SUCCESSOR_TRANSFER_2026-12-13.md) added a further 667 disjoint keys / 940 aliases (585 v_first and 82 two_chain).
 
 | Family | Formal | Now paper | Outside now verified paper | Outside aliases |
 |---|---:|---:|---:|---:|
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 35,643 | 964 | 4,660 |
-| v_first | 2,608 | 218 | 2,390 | 3,171 |
-| two_chain | 1,410 | 18 | 1,392 | 1,712 |
+| v_first | 2,608 | 803 | 1,805 | 2,364 |
+| two_chain | 1,410 | 100 | 1,310 | 1,579 |
 | three_leaf | 162 | 0 | 162 | 174 |
 | small | 42 | 0 | 42 | 42 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **124,744** | **4,951** | **9,760** |
+| Total | 129,695 | **125,411** | **4,284** | **8,820** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. The 341 EC2 candidates are within the 964 three-minimum leftovers, and their partial mathematical coverage does not enter the paper numerator. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
