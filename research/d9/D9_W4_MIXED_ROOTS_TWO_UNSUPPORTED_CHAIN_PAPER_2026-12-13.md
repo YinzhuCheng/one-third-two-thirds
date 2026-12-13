@@ -119,3 +119,80 @@ For an incomparable calibration with raw masks \((0,0,1,1,3,7,23,55,183,9,9,1563
 The independent checks, including the incomparable case, recovered the exact joint gap count, both same-gap orders, and the monotone retained lower cuts. The signed groups preserve the original labels and true extensions, with no repeated use of the early contributions. The few scalar inequalities used for the parameter \(\theta\) do not scan original configurations.
 
 A native example is one-based cid360/r1, marked strict predecessor masks \((0,0,1,1,3,7,23,55,55)\), literal \(\texttt{012345678}\), followed by actual masks \((9,521,1563)\) for the two unsupported points and \(G\). The true relations \(e_1<e_2<G,\ W<G,\ G\parallel r\) hold here. For the general theorem only \(e_1,e_2<G\) is necessary; the two original exterior orders then have disjoint supports and use the same fixed coefficients. This is a legitimate continuation and not an entire source obligation by itself. The corresponding 52-key mixed-root bank still allows other relations, so this proof does not move its full keys into the paper union.
+
+
+# Further complete case: the W-supported branch misses both exterior points
+
+## Precise true subfamily
+
+Use the canonical mixed-two-root geometry and original fixed reference \(a,b,u,v,W,r,\ldots\). In particular \(D(u)=D(v)=\{a\}\), \(D(r)=\{a,b,u\}\), \(D(W)=\{a,b\}\), \(r\parallel s,W\), \(W<s\); the full true roof \(H\), of size 4 through 6, consists of \(v\)-incomparable names above \(b,u\) and each at or above \(r\) or \(s\). Let \(E\) denote all actual exterior successors of \(v\). Work in exact width four, D9. Exactly two genuine exterior names \(e_1,e_2\) are above neither \(r\) nor \(W\), and they are truly incomparable. Write \(F\) for the actual set of remaining exterior points above \(W\) and incomparable with \(r\). The hypothesis for this gate is that **every member of \(F\) is genuinely incomparable with both \(e_1,e_2\)**; \(F\) may be empty. This includes the requested true case of a unique W-supported exterior \(F\parallel r\), not above either original unsupported name.
+
+As before \(e_i\parallel H\): an actual \(h<e_i\) would support it via \(r\) or \(W\), whereas \(e_i<h\) would imply \(v<h\). Also each \(h\in H\setminus\{r\}\) with \(h\parallel r\) is genuinely below **every** \(f\in F\). Indeed if not, \(f<h\) is impossible because \(v<f\) and \(v\parallel h\); then \(\{e_1,e_2,r,h,f\}\) would be a true five-antichain. The same width argument with \(\{e_1,e_2,r,f_1,f_2\}\) shows \(F\) is a genuine chain. These are relations in the actual poset, not sampled earlier/later constraints. In particular \(s<f\) follows and need not be independently assumed.
+
+Define
+\[
+ I=\{x\in (H\setminus\{r\})\cup E:x\parallel r\},\quad
+ c=|I\cap H|,\quad k=|F|.
+\]
+Every exterior in \(I\) is \(e_1,e_2\) or a member of \(F\), so \(|I|=c+k+2\le7\) by D9 on \(r\) (the other two actual \(r\)-incomparables are \(v,W\)). Thus \(c\ge1\) and \(c\le4\) if \(F\ne\varnothing\); the only new \(c=5\) possibility has \(F=\varnothing\).
+
+On the full original extension law use the fixed readouts \(V=[v\prec u],J=[W\prec v],K=[r\prec W]\), and
+\[
+ S_\theta=(11+3\theta)V+9J+7K-(9+\theta),\qquad
+ \theta(1)=2,\quad \theta(2)=8/5,\quad \theta(3)=4/3,\quad
+ \theta(4)=\theta(5)=1.
+\]
+The signed sum is nonnegative. It exits the same three original forward strong majorities, without choosing a price per retained order.
+
+## 1. The common exact slot count, without any common \(G\) assumption
+
+Discard only positive words with some actual \(E\) before \(u\), then delete \(a,b,u,v,r,W\) and fix a real full retained order \(\eta\). Write \(A,B\) for the actual final insertion gaps of \(r,W\) before their respective first genuine successors. The exact two-cutoff computation of the previous paper uses only that there are exactly two unsupported names, not any common \(G\): when first \(\eta\) is unsupported and \(A>B\ge1\), \(B\le2\) and the original signed sum over its true slots is
+\[
+ 43+22B+\theta(9A+2+B)+
+ \sum_{i=1}^{B}\bigl(4+\min(i,\beta-1)\bigr)
+      \bigl[\theta(A+B-2i+2)-7(A-B)\bigr].
+\]
+Here \(\beta\) is the true first \(b\)-successor index, and the joint count includes both legal same-gap orders. For \(A\ge5\) its respective lower bounds at \(B=1,2\) are
+\[
+ P_1(A)=100-35A+\theta(14A+8),\qquad
+ P_2(A)=241-77A+\theta(20A+14).                       \tag{1}
+\]
+The direct actual bounds for \(A\le4\), for \(A\le B\), and for a supported exterior first remain nonnegative as in that same computation.
+
+For a roof-first \(\eta\) with \(A>0\) the real first roof is above \(W\), so \(B=0\). If \(f\) held roof names occur before first true exterior, and \(A\ge f\), its exact score is
+\[
+ \Phi(A,f)=43+21f+\theta(2+9A-(13+5A)f).               \tag{2}
+\]
+This sums the \(r,W\) initial tie and the actual \(r\) gaps before/after first exterior. The earlier elementary proof of nonnegativity for \(A=0\), and for \(A>0,c\le4\), is unchanged: only first-roof \(W\)-support and the true count \(c\) are used. For \(c=5\), where \(\theta=1\), it still holds whenever \(A\le5\) (the crude one-roof supply leaves at least \(77-12t\ge5\) at \(t=f+1\le6\)), or whenever \(f\le4\) (at \(A=7\) the worst scalar is \(108-27f\ge0\), with \(f=1\) directly safe). Thus the only further possibly negative roof-first words now have \(c=5\), \(A=6,7\) and \(f=5\); these will be included in the same true prefix sums below.
+
+## 2. The genuinely forced order at a W-supported exterior
+
+For the nonnegative proof it suffices to group the possible debt heads with \(A=6,7\), or \(A=5,c\in\{4,5\}\) and \(B=2\). Fix their actual prefix of \(A\) real \(r\)-incomparable labels before the first true \(r\) successor as a **set**, the entire actual later word, and the actual internal orders of the roof and exterior names of this prefix. The prefix is a true lower ideal in the held poset. Consequently any new legal shuffle inside it preserves the full later word and its genuine constraints. The attachments of \(b,u,v,r,W\) are counted by (1)–(2), not by an equal extension mass for different shuffles.
+
+If a prefix contains any \(f_0\in F\), it contains all \(c\) true \(r\)-incomparable roofs, each preceding \(f_0\). In every legal shuffle, the first such support \(F\)-name literally follows all \(c\) roofs. The only exterior names that can precede it in their fixed exterior inner order are the zero, one, or two genuinely unsupported names; all named order restrictions are preserved. Thus:
+* If the outside inner order starts with an \(F\)-name, all \(c\) roofs come before the first exterior and its actual score is \(\Phi(A,c)\), nonnegative from (2) and the previous pointwise bound (here \(c\le4\)).
+* If that order starts with exactly one unsupported point before first \(F\)-name, all its true \(x_1=0,\ldots,c\) placements are available. When \(x_1=0\), the genuine cutoff is \(B=1\); the other positions give \(\Phi(A,x_1)\). For \(c=2\), \(P_1\) is nonnegative throughout. For \(c=3\), only \(A=7\) needs a sum: its lower values are \((-11,260,131,2)/3\), giving \(382/3>0\). For \(c=4\), at \(A=6\) the true lower sum is \(-18+77+55+33+11=158\), and at \(A=7\) it is \(-39+81+54+27+0=123\). The \(c=1\) case was already individually nonnegative.
+* If that order starts with both actual unsupported names before first \(F\)-name, every genuine pair \(0\le x_1\le x_2\le c\) occurs in the same true order of these two labels; the \(F\)-name and all later exterior names have all roofs before them. The total is bounded below by
+\[
+ T_{A,c}(c)=P_2(A)+cP_1(A)+\sum_{f=1}^{c}(c-f+1)\Phi(A,f).       \tag{3}
+\]
+The first term is only the joint \(x_1=x_2=0\) mode, so the shared early roof slots are not paid twice. For \((c,A)=(2,6),(2,7),(3,6),(3,7),(4,6),(4,7)\), the previous exact scalar moment values are respectively \(1372/5,\ 1077/5,\ 1015/3,\ 733/3,\ 391,\ 240\), all positive. The \(c=1\) case has no negative terms. At \(A=5,c\ge4\), an actual prefix containing an \(F\)-name and both unsupported names is impossible (at least \(c+3>5\) labels are required).
+
+In these counts true exterior dependencies or incomparabilities within \(F\), and actual remaining exterior orders, were fixed when taking inner words; none was ignored. Two original relative orders of \(e_1,e_2\) lie in disjoint true internal-order groups. Each is handled with its own actual completions and same fixed \(\theta(c)\); there is no equality-of-weights assumption across them.
+
+## 3. Prefixes with no \(F\)-name
+
+Every prefix exterior is then one of the unsupported names, and each is actually incomparable with every roof. Thus ordinary shuffles of the real two fixed inner words are genuinely allowed. At \(A=5\), negative \(B=2\) requires that both unsupported points occur as the first two true held labels and hence are in this prefix, so there are exactly three roofs; the \(c=4,5\), \(\theta=1\) lower sum from (3) with three roofs is 349. For \(A=6\), if both unsupported names are included then there are four roofs and the same \(\theta=1\) lower sum is 391; if just one is included then there are five roofs, so \(c=5,k=0\), and the full true one-name score is
+\[
+ -18+77+55+33+11-11=147.
+\]
+The \(-11\) here is the actual \(f=5\) roof-first debt already announced; it is not also counted elsewhere. For \(A=7\) with no \(F\)-name, the only possible prefix is five roofs and both actual unsupported names, so \(c=5,k=0\); (3) gives \(336\) because \(P_2(7)=-144\), \(P_1(7)=-39\), and the five positive-index roof values are \(81,54,27,0,-27\). This includes the \(f=5\) roof-first debt in its own true sum.
+
+Every sole unsupported prefix at \(A=6\) therefore falls into an actual whole prefix sum, even though no common \(G\) forces both labels into that prefix. The casework partitions by true label sets, tails and complete named inner orders; a positive held word in any of these grouped sums is not re-used elsewhere. Hence \(S_\theta\) is nonnegative on this true full-poset subfamily for all actual \(d\le7\).
+
+For the supplied calibration \((0,0,1,1,3,7,23,55,183,9,9,91)\), \(c=1\) and the supplied exact counts give \(17N(V)+9N(J)+7N(K)-11Z=35958\). This diagnostic count is not used in the proof.
+
+**Boundary.** The proof does not cover a W-supported exterior \(f\parallel r\) genuinely above exactly one unsupported point, because then the five-antichain implication \(I\cap H<f\) need not hold. Nor does it independently cover a common \(G\) above both (the other paper does) or more than two unsupported names. No whole frozen source key is claimed.
+
+
+Independent review verified the forced chain of W-supported points, the actual one-point prefix where no such chain is present, and the complete true-prefix weights. In particular, c=5 and a first real cutoff of 6 can genuinely omit one named point; the proof accounts for that case. The fixed-reference paper argument still does not treat a W-supported point above just one of the two unsupported labels.
