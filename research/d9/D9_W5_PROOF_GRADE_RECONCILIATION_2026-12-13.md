@@ -34,18 +34,18 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | stem2 | 88,864 | 88,864 | 0 | 0 |
 | three_minima | 36,607 | 36,371 | 236 | 1,986 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 334 | 1,076 | 1,320 |
+| two_chain | 1,410 | 340 | 1,070 | 1,314 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **126,760** | **2,935** | **5,400** |
+| Total | 129,695 | **126,766** | **2,929** | **5,394** |
 
 The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The 236 three-minimum residual keys all belong to the separate triple-private c-first family with no previously credited four-mark anchor. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
 
 ### Verified complete structural finite substitutes
 
-The initial **14 residual keys / 15 aliases** have positive, complete, independently reviewed structural finite substitute proofs. These are 12 two_chain native keys (zero-based record, one-based reference: #23 r2; #107 r1/r8 as one normalized key; #108 r1, r5–r8; #110 r1,r2,r4; #112 r1,r2), plus the two standalone small TWO references `abuvwcdx` and `abuvcwxd`. The current set, in the literal scopes just listed, is disjoint from the active paper union. Treat a structured proof as the best currently verified substitute for these keys, not as a proof that later pure replacement is impossible. #229 r3 is already in the active paper set; its historical 3,048-profile dependence is retired and not in these 14. After adding the two disjoint archived blocks below, **707 keys / 942 aliases** have verified full structured substitutes; **2,569 keys / 5,758 aliases** are not yet fully classified; in particular, absence of a joined substitute is not yet audited proof of "only the original certificate".
+The initial **14 residual keys / 15 aliases** have positive, complete, independently reviewed structural finite substitute proofs. These are 12 two_chain native keys (zero-based record, one-based reference: #23 r2; #107 r1/r8 as one normalized key; #108 r1, r5–r8; #110 r1,r2,r4; #112 r1,r2), plus the two standalone small TWO references `abuvwcdx` and `abuvcwxd`. The current set, in the literal scopes just listed, is disjoint from the active paper union. Treat a structured proof as the best currently verified substitute for these keys, not as a proof that later pure replacement is impossible. #229 r3 is already in the active paper set; its historical 3,048-profile dependence is retired and not in these 14. After adding the two disjoint archived blocks below, **760 keys / 1,012 aliases** have verified full structured substitutes; **2,169 keys / 4,382 aliases** are not yet fully classified; in particular, absence of a joined substitute is not yet audited proof of "only the original certificate".
 
 
 ### Disjoint present evidence class for the exact complement
@@ -54,8 +54,8 @@ After the 39 six-mark proofs, four original #23 references and [70 complete cano
 
 | Present evidence | Keys | Aliases |
 |---|---:|---:|
-| Verified full structured finite substitute | 707 | 942 |
-| Best grade not yet established | 2,228 | 4,458 |
+| Verified full structured finite substitute | 760 | 1,012 |
+| Best grade not yet established | 2,169 | 4,382 |
 
 The 14-key baseline structured set, after removing #112/r5 and #133/r3 on their paper upgrades, has normalized digest `6c976c49d2ac03282f865c20363965fb630b8ce041a69f648b804927c2d99a26` and full alias payload digest `d96fcc6c3130d2f191b71fa5c15c7b19f92d5f9d58091811df416302f4865ef3`; the earlier 3,697-key ungraded set's digest is `4456c18a582e62fadf2d82bfc2abd8c5a4c1935d44230ba08cddaf8bb3aa4c3c` before the latest 74 proofs. The original proof route provides an available certificate on the complement; there is not yet evidence to label any unclassified key as only-original merely because a replacement has not been found. The historical 1731 two-chain occurrences and the prior terminal summary of 126 paper versus 34 finite have no active full literal grade map; recover the signed proof receipts and original mode/reference before inheriting any of those numbers. The three opening banks' 978 cap vectors were genuinely retired, but never counted as continuation keys.
 
@@ -130,4 +130,12 @@ The independent join gives **164 new paper keys / 616 full original aliases**, a
 
 Complete all-alias join **177 new keys / 684 aliases**, digest `182190594824136c7efd1d2f1f2994289832ddc1e401c2c271ae472fd4b942e8` / `3536227720dcd4c1db034a59bc937ebc2e432c5e2fd8807e0b4c952899bf4384`. Together the disjoint 164 and 177 keys close all 341 EC2 original obligations in this bank. No aliases are counted twice.
 
-**Active paper: 126,760 / 129,695 (97.73700%), 227,366 original aliases.** Whole paper digests `c3f08aeb1313497b209f13b37d16877fdebd9612ce155c2757b727b21acd8881` / `2478d0fd8a3cefa651084855142d5166f6beb68a7ca4f9e41045951efccd8413`. The 707 / 942 structured substitutes remain; unclassified **2,228 / 4,458** digests `1d6d04e595c53d02fffaf0246a0f6ce0e65c54d240d5c6462fae6c34ecd6a55c` / `00a69d2825050156b6b4fa9688d74d06ab1d7e17e9abdcdc75f86d02eb35e6e9`.
+**At that checkpoint, paper: 126,760 / 129,695 (97.73700%), 227,366 original aliases.** Whole paper digests `c3f08aeb1313497b209f13b37d16877fdebd9612ce155c2757b727b21acd8881` / `2478d0fd8a3cefa651084855142d5166f6beb68a7ca4f9e41045951efccd8413`. The 707 / 942 structured substitutes remain; unclassified **2,228 / 4,458** digests `1d6d04e595c53d02fffaf0246a0f6ce0e65c54d240d5c6462fae6c34ecd6a55c` / `00a69d2825050156b6b4fa9688d74d06ab1d7e17e9abdcdc75f86d02eb35e6e9`.
+
+## Two-chain paper recoveries and a separate complete finite grade
+
+The [affine tail proof for native cid510/r1](D9_TWO_CHAIN_510_R1_AFFINE_TAIL_PAPER.md) removes the old finite initial-group sign step; the [five precisely matched rooted-ideal uses of the earlier same-law proofs](D9_TWO_CHAIN_ROOTED_IDEAL_FIVE_NATIVE_LIFTS_PAPER.md) reprove the larger source's actual first-exterior guards. Together these add six pure keys / six original aliases, all in mode 0 and all shared with the width-four original catalog. No terminal or arbitrary rooted-ideal embedding was counted.
+
+The V316 archive independently verifies complete original-cutoff **structured finite** substitutes for **53 / 70** other residual obligations (excluding the just-proved affine key). These cover all legal original continuations and match every alias, but their actual signs require exact finite Bernstein/De Casteljau coefficient minima. “No discrete cutoff scan” is not a sufficient reason to call them paper. The reviewed full-source new structured digests are `c341795226cd8826e0c1df6753b602a484fa0860ca28f24777d673f889182472` / `faeda41069992d2494cedb491e36fda0c90d309a83dcc098bb938e96b7302508`. No blanket grade was inferred for the rest of the historical 1,731-row route.
+
+**Active paper union: 126,766 / 129,695 (97.74162%), 227,372 original aliases**, digests `1b5525151d0c2a105cb49098fbe5159d79587d6f6c9c07647127560e564eeb58` / `32597ad3de8574901c937f6aeea6e47b73b820aa05545374df73df482b43cbb8`. **Verified structured finite: 760 / 1,012**, digests `23f30e93470ce6a71db70b488669de7e15e0dd71510774422b07dd00b8b92e29` / `7ae3b7fba960234bee418959db6b11be7e8b478a43133527518ea0ea580a321e`. Unclassified **2,169 / 4,382**, digests `c3da34b914f508bc41453e06634e30567f2bf931eb9391da1fd32757aa5d5696` / `87775ef5059773060b45393239ad7ccf5d68db45bd55f02f85f6f5c4de69f366`. The whole residual is 2,929 / 5,394.
