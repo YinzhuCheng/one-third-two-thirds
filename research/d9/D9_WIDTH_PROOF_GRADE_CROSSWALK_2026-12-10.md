@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,976/52,234 verified paper (93.76268%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥48,978/52,234 verified paper (93.76651%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; local paper/shared finite replacements | No common deduplicated exact-width denominator; no percentages |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2084,3 +2084,7 @@ The [rank lift](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12-13.md) us
 ### Width 4: the same rank lift with a genuine b-successor cap (+11)
 
 The [rank-lift extension](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12-13.md) tightens the b slot cutoff using retained names that are genuine b successors, even when the fixed reference places them after y. Those later names receive no separate rank credit. The original completion measure and fixed comparisons are unchanged, and the piecewise-linear convex interpolation uses just the fixed slot domain. The two independent reviews give 6 nonterminals and 5 actual terminals, 11 complete keys/13 original aliases, no overlap with the previous 206, compact sorted LF SHA-256 `2d16cd1257eefd0f1fbb9b53badc17b4d29b1eeed3082e1f7f11626c6534dfec`. Two_chain **217/1,369**; width 4 **48,976/52,234 (93.76%)**, with 3,258 outside the verified paper floor.
+
+### Width 4: complete slots for a true release (+2)
+
+The [complete-slot extension of the same rank mechanism](D9_W4_TWO_CHAIN_FIXED_MAJORITY_RANK_LIFT_PAPER_2026-12-13.md#complete-insertion-of-a-true-release-the-mixed-comparison) proves Pr(c before v)+Pr(v before x)+Pr(b first)>1 on the true original law when the indicated genuine a-only release and b-successor are fixed. Every legal v slot carries its original b,c completion count; no arbitrary mixture of two extremal v ranks is used. The paper theorem overlaps seven old stopping keys and adds 2 complete mode-0 originals, digest `fcc7feae67184637e4af17ebda4d76b810bbc97300edd21a5db72aa48d2475fe`. Two_chain **219/1,369**, width-four floor **48,978/52,234 (93.77%)**. The two stronger v-first continuation results, including the three-ancestor b-only gate, do not add complete keys.
