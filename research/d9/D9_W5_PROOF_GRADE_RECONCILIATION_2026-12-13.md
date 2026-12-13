@@ -530,3 +530,9 @@ Full active source replay, key / alias:
 - All nonpaper: `516c58172787d40c6b52ed6f6728383b3cfd5eef623a58c12babd1d42e768342` / `5112d90cefb773aaf0c0c46294564c20e6aa8bc8f8ab35a062cc470dead968de`.
 
 The first-mask swap source filter does not require a printed p6. The four matching mode-0 rows with no printed p6 (cid5–8/r1) were already paper in both widths and add zero. Key/alias hashes for this overlap: `8601b2be853aae8a04fd3b011d677ba6536e653f03f5c128760402b629a5dc5c` / `5dde3344bea196a89429f27f96c2c9c0cf31249c638ad6fd2177e8dd237d1ff8`. All accepted counts are unchanged.
+
+### 06:24 JST source pass: the same canonical double-support theorem
+
+The [fixed five-comparison theorem](D9_THREE_LEAF_POSTW_DOUBLE_SUPPORT_PAPER.md) uses D9, not width 4. A full width-5 source anti-join checks the true canonical exterior support and literal original induced reference in every alias. Gross 39 keys / 42 aliases; old paper 12 / 13; new **27 keys / 29 aliases** all previously unclassified, no partial alias classes. Delta hashes `89484a9ce41e5f4190cbe2d82866a124dc41a083f1df6f21ba497714a16be737` / `3af634b6c2ae709a868238ba47c604724a24bb33b1e5a71b4e47de77b64abd02`. The p6=7 genuine two-root continuation is outside the theorem. Widths 4 and 5 have the same gross canonical source scope here, but different prior overlap, not different counting laws.
+
+**Current exact grades:** paper **128,451 / 129,695 (99.04083%)**, 231,185 aliases; structured finite **608 / 785**; unclassified **636 / 796**; total non-paper **1,244 / 1,581**. Denominator unchanged.
