@@ -81,3 +81,17 @@ The closed-form criterion \(S_{d,k}(M)\ge0\) also applies if hypothesis 2 is rep
 In this extension the degree cap \(\Delta-1\) belongs to the actual \(D\)-cutoff \(\min(t,s)\), not necessarily the first \(J\)-slot \(t\). Accordingly one retains the general \(J\)-cap \(M\le\Delta\) or the antichain improvement when it applies; one does not automatically subtract the last \(t=\Delta\) fiber.
 
 This theorem consolidates the common-first-successor subcases; it does not replace proofs for distinct first successors or assert that any original source mask forces this geometry.
+
+## The same comparison by the number of zero slots
+
+There is a companion form of the weak-slot inequality which uses the same proof, with the direction reversed. Let \(\mathcal A\) be a coordinatewise downward-closed subset of the weakly increasing integer \(k\)-tuples in \([0,M]\), and let \(q\) count their zero coordinates. In the unrestricted domain the layer \(q\) has size
+\[
+ B_q=\binom{M+k-q-1}{k-q}\qquad(M\ge1).
+\]
+The acceptance proportion \(r_q=|\mathcal A\cap\{q\}|/B_q\) is nondecreasing in \(q\). To couple the consecutive layers, choose a uniform weak multiset of \(k-q\) positive coordinates, delete one uniformly chosen occurrence, and pad with a zero. A target multiset of size \(k-q-1\), with multiplicities \(m_1,\ldots,m_M\), has total inverse deletion weight \(\sum_{j=1}^M(m_j+1)\), independent of the target. Thus the decreased tuple has the required uniform law, and every coordinate weakly decreases.
+
+If \(f(q)\) is nonpositive before a single crossing and nonnegative afterwards, then \(\sum B_q f(q)\ge0\) implies \(\sum B_q r_q f(q)\ge0\). Compare \(r_q\) with its value at the crossing. This does not by itself give strict positivity, nor does it allow replacing a true prefix by an independently chosen cap in the score. Both the signed lower bound and the acceptance event must be for the same held word and the same literal label order.
+
+For example, the four-roof restoration with six positive slots has \(B_0=126\), \(B_1=56\); the two charges \(-4,+9\) exactly cancel in the unrestricted domain. With seven positive slots these numbers become \(210,84\), and the two charges no longer cancel. This is a boundary of that estimate, not a counterexample in a larger incomparability degree. It separates the degree-free monotone comparison from the degree-dependent ability to pay for the negative layer.
+
+The position constraints used here are standard. For two chains with their actual internal orders fixed and with additional cross relations, the corresponding stochastic comparison can also be read from [Graham, A. C. Yao and F. F. Yao, Theorem 1 and Corollary 2](https://mathweb.ucsd.edu/~ronspubs/80_06_partial_orders.pdf#page=4); the ordered-position lattice appears in [Shepp, equations (2.1)–(2.4) and Lemma 2.5](https://faculty.wharton.upenn.edu/wp-content/uploads/2012/04/Fkg-inequality-and-some-monotonicity-properties-of-partial-orders.pdf#page=3). Establishing the true joint insertion domain is separate. In particular, a varying extra label cannot be left unconditioned in an application of the two-chain statement (Graham–Yao–Yao, §4, Figure 4).
