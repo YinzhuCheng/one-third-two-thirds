@@ -137,3 +137,52 @@ G_{N,M}(x)=\frac{\sum_{u=0}^{x-1}\min(N,u+1)}{N(2M-N+1)/2}.
 | 净并集 | 11／13 | 两档 mode 不同且已双向排旧 | `2d16cd1257eefd0f1fbb9b53badc17b4d29b1eeed3082e1f7f11626c6534dfec` |
 
 数学与来源分别通过独审，two_chain 为 \(217/1369\)，剩真终端 50 与 mode0 1102。两个不等式均在真原完成律下是纸笔恒等与比较，元数据只用于来源分配。
+
+## Complete insertion of a true release: the mixed comparison
+
+### Statement
+
+Let P be a finite poset with distinct labels a,b,c,v,x, strict predecessor sets \(D(c)=\{b\}\), \(D(v)=\{a\}\), and true \(b<x\). Assume the induced remainder \(P-\{b,c,v\}\) has a as its unique minimum, as in the source where every point other than b,c lies in \(\uparrow a\) (including a). No assumption that x is the actual first b-successor. Write \(K=P\setminus U(c)\) with strict U. If \(|K|\le12\), then under the original uniform law on linear extensions,
+\[
+\boxed{P(c<v)+P(v<x)+P(b\text{ first})>1.}
+The unique-minimum hypothesis on the remainder is needed to start the legal gap prefix immediately after a.
+The result remains valid when P has additional minima provided every true remainder word after deleting b,c,v begins with a; in the source this comes from \(P\setminus\uparrow a=\{b<c\}\), which we use explicitly. More generally the proof below requires precisely that \(P-\{b,c,v\}\) have a as its unique minimum. Exactly two minima and \(D(c)=\{b\},D(v)=\{a\}\) alone do not imply this: the source hypothesis \(P\setminus\uparrow a=\{b,c\}\) is part of the statement used here.
+
+Thus in the real two_chain source, for its minority root \(P(b\text{ first})<1/3\), any fixed reference \(x<_T v<_T c\) with real \(b<x\) forces a fixed balanced pair by contradiction under no balance. Indeed \(v\parallel c\); and \(v\parallel x\), since \(x<v\) would make b another predecessor of v while \(v<x\) contradicts the fixed reference. For either a-only marked release u or v as target, the selector is the same. The source D9 condition gives \(|K|\le11\) and is stronger than needed. The requested three-edge score follows with λ=1: \(P(c<v)+P(v<x)>2/3\) before adding \(P(u<b)\). Source anti-join is independent of this proof.
+
+### Exact common weight
+
+Delete b,c,v from a complete word; fix one resulting true word \(\rho\), with a first. This does not impose uniformity on \(\rho\). Let n,m be numbers of its gaps before the first true retained b- and c-successor; if no retained successor use \(|\rho|+1\). Then \(2\le n\le m\). The first inequality follows from a not being above b. The second follows from b<c. Before the first c-successor all retained labels are in K; and b,c,v all belong to K, so \(m\le|K|-2\le10\).
+
+Let V be the first true v-successor rank in \(\rho\), or \(|\rho|+1\) if no successor. The legal gaps for v are exactly \(j=1,\ldots,V-1\) (j counts labels before its gap). Since a is its only predecessor and neither b nor c can be a successor of v, the subsequent b/c completions exactly yield all true original completions, once each. In the new word the two cutoffs are \(n_j=n+[j<n],\,m_j=m+[j<m]\); the rank of v is \(s=j+1\). For a given j the real b/c completion count is
+\[
+Z_j=\sum_{i=0}^{n_j-1}(m_j-i)=n_j(2m_j-n_j+1)/2.
+\]
+The \(c<v\) count is \(C_j=\sum_{i=0}^{\min(s,m_j)-1}\min(n_j,i+1)\); the true b-first count is \(m_j\). The latter is obtained by fixing b to gap 0 and allowing c all of its \(m_j\) gaps, including shared gap 0 in the only legal order b<c. If x has rank t in \(\rho\) then t≥n because true b<x. Hence for every \(j<n\), \(v<x\) is certain. For other j dropping this positive contribution is a valid lower bound, without assuming x is the earliest b-successor.
+
+### Strict bound for the combined completion tally
+
+The column for \(N(c<v)+N(v<x)+N(b\text{ first})-Z\) contributed by the j-block has the following lower bound:
+\[
+\begin{cases}
+m+1+\binom{j+2}{2}&1\le j<n,\\
+m+1-n(m-j)&n\le j<m,\\
+m&j\ge m.
+\end{cases}
+\]
+For the first range the \(v<x\) entry is its full true \(Z_j\) and \(C_j=\binom{j+2}{2}\). For the middle range \(C_j=Z_j-n(m_j-s)=Z_j-n(m-j)\) with \(m_j=m+1\). For the last range c<v is certain in every completion. Each begins at the true gap following a; no gaps may be skipped selectively.
+
+If the prefix finishes within \(j<n\), every term is already positive. Otherwise, let k be its number of terms \(n\le j<m\); any subsequent terms are positive. The lower bound on the sum through this middle prefix is
+\[
+F(n,m,k)=(n-1)(m+1)+\binom{n+2}3-1
+-k\{n(m-n)-m-1\}+\frac{n k(k-1)}2.
+\]
+For k=0 this is positive. For k≥1 its m-coefficient is \((n-1)(1-k)\le0\), so compare to \(F(n,10,k)\) without changing a slot or its weight. For n=2 this bound is \((k-3)^2+5\); for n=3 it is \(31+3k^2/2-23k/2\ge215/24>0\). For n≥4 the initial deposit is at least 52, and \(n(10-n)\le25\) gives middle contribution at least \(2k^2-16k\ge-32\). In particular the true reserve is at least 5 per base word. Summing exact, unnormalized counts over base words proves the stated original-poset inequality.
+
+### Why the earlier relaxation failed
+
+The previous rank-only obstruction (the mixed-root rank relaxation) allowed only two ranks for v, with shares 7/10 and 3/10, under a selected true n,m. It is not a true poset counterexample: the present proof forces every allowed intermediate v slot to occur with precisely its own completion count. No weights, target x, or reference order are picked after seeing a word. The project proof grade is pure paper: the only finite split n=2,3,≥4 is analytic, not a source or path scan.
+
+### Exact source application
+
+The original exposed true a-only target follows a fixed, actual b-successor `x` in the original reference and precedes the true `c`. Independent literal replay across all 1,369 original normalized keys gives 9 complete hits; 7 are already in the four-mark stopping family. The two newly covered keys are mode-0 original zero-based aliases `(1,0),(3,0)`, both fixed reference `012534`, with full x-predecessor sets `{a,b}` and `{a,b,u}`. The exact disjoint 2-key/2-alias digest, sorted compact JSON LF, is `fcc7feae67184637e4af17ebda4d76b810bbc97300edd21a5db72aa48d2475fe`. The mathematical review independently verified the one true common completion law and all prefix bounds. None of the original scores are used to establish positivity.
