@@ -7,7 +7,7 @@ The [frozen width-five catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) cove
 | Source family | Formal keys | In the accepted paper union | Outside that union |
 |---|---:|---:|---:|
 | Private stem (stem2) | 88,864 | 88,864 | 0 |
-| Three minima | 36,607 | 36,371 | 236 |
+| Three minima | 36,607 | 36,607 | 0 |
 | All other families | 4,224 | 19 | 4,205 |
 | Total | 129,695 | 124,526 | 5,169 |
 
@@ -32,15 +32,15 @@ Independent reconstruction from the frozen archive reproduced the 124,526-key st
 | Family | Formal | Now paper | Outside now verified paper | Outside aliases |
 |---|---:|---:|---:|---:|
 | stem2 | 88,864 | 88,864 | 0 | 0 |
-| three_minima | 36,607 | 36,371 | 236 | 1,986 |
+| three_minima | 36,607 | 36,607 | 0 | 0 |
 | v_first | 2,608 | 1,113 | 1,495 | 1,956 |
-| two_chain | 1,410 | 355 | 1,055 | 1,297 |
+| two_chain | 1,410 | 365 | 1,045 | 1,287 |
 | three_leaf | 162 | 66 | 96 | 106 |
 | small | 42 | 11 | 31 | 31 |
 | singletons/base | 2 | 1 | 1 | 1 |
-| Total | 129,695 | **126,781** | **2,914** | **5,377** |
+| Total | 129,695 | **127,027** | **2,668** | **3,381** |
 
-The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The 236 three-minimum residual keys all belong to the separate triple-private c-first family with no previously credited four-mark anchor. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
+The exact complement of the accepted paper union is not yet classified by the other proof grades. Both original EC2 branches are now fully proved. The last 236 three-minimum original keys have now been proved by the separate triple-private c-first theorem and all original aliases have been matched. The full 36,607-key three-minimum bank is paper. The distinction between available formal proofs and the best audited replacement is the purpose of the ongoing reconciliation.
 
 
 ### Verified complete structural finite substitutes
@@ -144,4 +144,12 @@ The V316 archive independently verifies complete original-cutoff **structured fi
 
 The [reviewed V310 subset](D9_PRIVATE_BANK_SYMBOLIC_SHUFFLES_AND_REAL_FIRST_IDEAL_TRANSFER.md) comprises 12/14 whole true two-label shuffle scopes and 3/3 micro affine/polynomial scopes. All **15 paper keys / 17 aliases** are disjoint from the previously accepted paper and any verified finite grades. The source key/alias digests are `c3528cd59b44339c2b450d60f10e589ea20a642a6721895d670b9e765f8e9916` / `59e9ccde53dea9adec2b0333c22bdb56e0e8d99f3a2d0b6cb38c50f58ad154ae`. The remaining original V310 structured groups and the separate V316 coefficients are not assigned paper grade. These 15 proofs cover both exact original ledgers without requiring an exact ambient width.
 
-**Current paper: 126,781 / 129,695 (97.75319%), 227,389 aliases** (key `8445ce8e072095d910a10160b36b8382725f541d74ee985d74775c5cad2f8a55`; raw `83185ca9270208f3052e49bdb46582206d3eb8c21f3cfb9c5152444d141fbbc1`). Complete structured remains 760 / 1,012; unclassified is **2,154 / 4,365**.
+**At that checkpoint, paper: 126,781 / 129,695 (97.75319%), 227,389 aliases** (key `8445ce8e072095d910a10160b36b8382725f541d74ee985d74775c5cad2f8a55`; raw `83185ca9270208f3052e49bdb46582206d3eb8c21f3cfb9c5152444d141fbbc1`). Complete structured remains 760 / 1,012; unclassified is **2,154 / 4,365**.
+
+## Three-minima complete, and ten further shared two-chain paper scopes
+
+The last **236 original keys / 1,986 aliases** in the three-minima family are proved by the [single fixed triple-private comparison theorem](D9_THREE_PRIVATE_CHILDREN_COMMON_FIXED_COMPARISON_PAPER.md). Actual roots and all three children are kept, the reference is `abcdef`, early and late integrations use the same true order-polytope measure, and the positive sign follows from symbolic coefficient identities and analytic rank inequalities, not a rank sign table. New key/alias digests `1f8c240c0553796d27cea94071bf08685a88a93953a108b21a03ef643c1a43dc` / `7ee6a84a9bb8a7d1eceb6e5bd7b2643ba7c83f218c9c477628205f8659ddbc32`. Therefore **all 36,607 / 138,484** original three-minima keys/aliases of this formal width-five catalog are paper (family digests `c2ab6ab364e80dd4908bf0fb596e4c460b552d07e630a68141eb7c1c64c372f4` / `e1a9f8e7bf9b4435ff833db35c7944a6f3bd8d2cb5d6b8a5eb0a52d1df3450bb`). The source's genuine five-antichain prevents a purported width-four transfer of this family.
+
+In the unrelated two-chain family, two [exact native V280 proofs](D9_PRIVATE_BANK_SYMBOLIC_SHUFFLES_AND_REAL_FIRST_IDEAL_TRANSFER.md) and one [further included original unit proof](D9_TWO_CHAIN_ROOTED_IDEAL_FIVE_NATIVE_LIFTS_PAPER.md) add 3 / 3. Seven additional [shared-successor original references](D9_SHARED_SUCCESSOR_SIX_MARK_FIXED_REFERENCE_TRANSFER.md) have a complete true-scope proof using the source premise that the complement of the true upper filter of a is exactly the chain b<c. Three preserve literal unit weights; four use the same fixed alternative inverse comparison bank to exclude each unchanged original reference. These 10 / 10 also match width four. No archived grade title is used as a sign proof.
+
+**Current paper union: 127,027 / 129,695 (97.94287%) with 229,385 aliases.** Verified structured remains 760 / 1,012; unclassified **1,908 / 2,369**; total non-paper **2,668 / 3,381**.
