@@ -4,7 +4,7 @@
  \(U=[u<b],\ V=[v<u],\ A=[W<v],\ B=[S<W]\).
 Then the original exact linear extension law has
  \(\sum_{\pi}[3(5U+14V+9A+5B)-33]>0\).
-In particular not all four original forward comparisons exceed 2/3. This inequality needs no b-first bound and is independent of exact width wherever the displayed true D9 entrance holds. Both reference orders below have been independently checked; each uses one fixed score. The source audit is separate. To use it for W4/W5 credit, the genuine canonical entrance, actual reference and all aliases must be joined separately.
+In particular not all four original forward comparisons exceed 2/3. This inequality needs no b-first bound and is independent of exact width wherever the displayed true D9 entrance holds. All completed reference orders below have been independently checked; each uses one fixed score. The source audit is separate. To use it for W4/W5 credit, the genuine canonical entrance, actual reference and all aliases must be joined separately.
 
 ## True cutoff model
 
@@ -91,6 +91,28 @@ The only unpaid bad v slots are in positive gaps above \(h_u\) and at or before 
 | S; W,v | (33,6,9,0,0) |
 
 Forced v, order W,S, is coefficientwise nonnegative. For v; S,W, if the coefficient of y is nonnegative drop y, otherwise substitute y≤6−x and get \(51-6x+12x^2>0\). For W; v,S use the same safe substitution only when the y coefficient is negative, obtaining \(177-(99/2)x+(15/2)x^2>0\). Otherwise, and throughout W; S,v, the baseline \(33+(57/2)x-(3/2)x^2\) is positive (x≤5 because v is active); y cannot hurt. S forced is coefficientwise positive in both orders. Thus the same true two-label moment closes this other reference with strict sign. No new source keys are implied by a formal reversal alone.
+
+
+## Mixed original reference S≺v≺W (with original b≺u≺v)
+
+All true partial-order hypotheses and cutoff ranges stay as in the first theorem. For this original reference the genuine inverse orientations \((U,A,B)=([u<b],[W<v],[v<S])\) have fixed weights \((4,2,4)\); use signed score \(\sum(3(4U+2A+4B)-10)\). This does not depend on where S is relative to b in the fixed reference; it must be after u by its true predecessor. The argument uses no \(v<u\) event.
+
+**Late heads.** If v initial and u late, S is late and B true; minimum centered score \(8-4-2=2\) pointwise. When v and u initial and b late, U true and minimum \(8-2-4=2\) pointwise. With S forced initial, u already initial; b late again U true pays the other losses pointwise. Thus only W forced initial with u late needs joint placement.
+
+Hold genuine positive gaps of u and S, respecting u<S (including its true one order when they tie). The actual early a,b,W orders are a,b,W and b,a,W. In the five genuine v-initial placements after a, W<v happens twice. U false and v<S true on every one; their aggregate margin is \(5(-4+8)+2(3\cdot2-5)=22\). A positive-gap v has W<v true and U false. Its score is +8 if v<S and −4 if S<v, each for two true initial a,b,W orders. If there is a bad after-S placement, v's true window contains S's positive physical gap r, including positions before S in that gap. There are then ≥r+1 true positive-gap v places before S: r from the first r physical gaps and at least one additional split caused by u, which truly precedes S (even when tied). There are at most 6−r after S, since the last positive gap for v is at most 5 and u never occurs after S. Thus same-word resultant margin is ≥\(22+2[8(r+1)-4(6-r)]=24r-10≥14\); if there are no after-S placements there is no debt. The full proof can again set b and u initial.
+
+**Remaining two-label moment.** In the same formula and order \(e\) for initial subset, \(Z_E=(3,8,5,18,4,15,9,42)\) as before, and the new \(M_E=(-18,-44,-38,-90,-16,66,-54,192)\). The exact segment expansion gives coefficients:
+ 
+| forced and shorter-to-longer | \((1,y,x,xy,\binom{x}{2})\) |
+|---|---|
+| v; W,S | (192,126,296,52,104) |
+| v; S,W | (192,66,296,52,104) |
+| W; v,S | (192,126,170,52,44) |
+| W; S,v | (192,0,170,−8,44) |
+| S; v,W | (192,66,58,−16,−8) |
+| S; W,v | (192,0,58,8,−8) |
+
+The v-forced rows are coefficientwise nonnegative with positive constant. The W-forced lower envelope has \(192+170x-8xy+44\binom{x}{2}≥192+122x\) since y≤6. The S-forced envelope \(192+58x-16xy-8\binom{x}{2}\) is ≥\(192-34x+12x^2>0\) on y≤6−x. This gives strict sign in the full original true law, for the entire actual S≺v≺W reference class. This comparison calculation was independently checked. The exact original source join is separate and no added credit is claimed here.
 
 
 ## Original reference and scope of the canonical source audit
