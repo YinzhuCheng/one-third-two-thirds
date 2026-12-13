@@ -28,3 +28,18 @@ For a proposed universal nonnegative nonzero weight vector \((\alpha,\beta)\) on
 \beta\bigl(3N(v\prec u)-Z_{\rm tot}\bigr).
 \]
 Case A gives \(2160\alpha-15390\beta\), so nonnegativity requires \(\alpha/\beta\ge57/8\) when \(\beta>0\). Case B gives \(-11837\alpha+79024\beta\), so nonnegativity requires \(\alpha/\beta\le79024/11837<57/8\). If \(\beta=0\), case B rejects every \(\alpha>0\). Thus the same two fixed head weights cannot cover this entire genuinely mixed family, even under one initial marked core. A structural split, or another genuine fixed inverse, remains possible.
+
+## Even fixing the numbers of supported and unsupported exceptions does not suffice
+
+The following two true D9 examples have **exactly three** exceptions, **exactly one** unsupported exception, at least one supported exception with a nonempty genuine roof ideal, and both genuine roots have private roof successors. Both also satisfy the genuine two-minimum budget \(P(b<a)<1/3\). They need not have the same actual seven-roof geometry.
+
+| Case | Full predecessor masks | Total | \(N(u\prec b)\) | \(N(v\prec u)\) | \(N(b\prec a)\) |
+|---|---|---:|---:|---:|---:|
+| C | \((0,0,1,1,7,7,23,39,183,39,551,11,767,2059,12287,28671,16383,81919,212991,491519)\) | 2819880 | 958478 | 807726 | 824856 |
+| D | \((0,0,1,1,7,7,23,39,247,87,759,11,1023,2059,10255,26655,64511,130047)\) | 432184 | 140991 | 164501 | 123356 |
+
+Case C is width four, with antichain \((8,10,12,13)\) and four-chain cover
+\[
+(0,2,4,6,12,18),\ (1,5,7,8,14,19),\ (3,11,13,16,17),\ (9,10,15).
+\]
+Case D has width three, for example its cover is \((0,2,4,6,9,10),(1,5,7,8,12,17),(3,11,13,14,15,16)\), and the same ordinal-sum four-antichain construction preserves all probabilities. The centered head vectors are \((55554,-396702)\) and \((-9211,61319)\). They require respectively \(\alpha/\beta\ge396702/55554>7.14\) and \(\alpha/\beta\le61319/9211<6.66\). Thus a proof that changes \(k\) only according to the numbers of each support type still cannot cover all such true continuations.
