@@ -544,3 +544,11 @@ The [complete W13 t-before-W theorem](D9_W4_W13_T_BEFORE_W_COMPLETE_PAPER.md) co
 Exact **+1 key / 1 alias**, old structured finite, no prior paper overlap: phase0 mode0 cid174/r2 literal `01235476`, raw masks `(0,0,1,1,2,7,13,39)`. Key/alias hashes `8c1a22fe98301586a5388e1965926551449ad7782d8df51cfc2b109c6b352004` / `108eaaffa9fded5f7c2b2e547c3dc1f1870ea8665b4e15306dc08ffb291b7475`. The width-five continuation is not paid.
 
 **Current exact grades:** paper **51,079 / 52,234 (97.78880%)**, 58,826 aliases; structured finite **378 / 454**; unclassified **777 / 958**; total non-paper **1,155 / 1,412**. Denominator unchanged.
+
+### True double-support twins in the three-leaf family
+
+The [two-child theorem](D9_W4_THREE_LEAF_TWO_DOUBLE_SUPPORT_CHILDREN_PAPER.md) combines the two actual child orders on the same retained word with the same fixed symmetric child terms. In the large cutoff corner it instead gives a whole-poset balanced pair via one-sided successor differences, selected before any retained word is fixed. Width four supplies the true four-antichain support condition. Symbolic endpoint polynomial positivity and fixed discriminant coefficients were independently reproduced; the proof does not scan actual cutoff configurations.
+
+Exact **+1 key / 2 aliases**, all previously unclassified: cid30/r2,r4 phase 0 mode 0, masks `(0,0,1,1,1,7,7)`, literals `0123456`, `0123465`. The two real successors need not have the same strict upper set. Delta key/alias `e43015798384f7168b0f957cb9fc0707dd3d5df7cffcab0d1d11e8638704694a` / `6136c78fc85ff0566808e1553647c875f8ae6c987437de443bf9d389c61779a2`. The width-five counterpart does not follow.
+
+**Current exact grades:** paper **51,080 / 52,234 (97.79071%)**, 58,828 aliases; structured finite **378 / 454**; unclassified **776 / 956**; total non-paper **1,154 / 1,410**. Denominator unchanged. Width-four three-leaf residual **6 keys / 6 aliases**.
