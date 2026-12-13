@@ -367,3 +367,11 @@ Full source replay after all three transfers, key / alias SHA-256:
 - Structured finite: `7fac389ba7347dc28626744787fcac1c41391b430cc4a3ec6a3f14f8e92b43ef` / `c6d1f66a23a4c7c9baf9791cda5cab12194b9f468d601f0b20920928a114313c`.
 - Unclassified: `59c38a5cad5956d8faf3595dd6f0635e202f4e5248c2da7f385e0893449cf969` / `6114601d85a14f1e55474872ba3d4c054eaa8edcc523d3f626b4fb9ec43aa715`.
 - Non-paper: `14314e9cc001e5f411ad4ead095378c6f7cda127e196d337671b4788c3981e74` / `c1b3d3ee4a41b1a9e3566985b4f8e636c0722874248cc844c417a117be1da751`.
+
+## Two literal cycle banks on the same true eight-name ideal
+
+The [paper proof and independent derivation of its two true cutoff formulas](D9_LATER_PHASE_REAL_TWIN_CYCLE_INSERTION_PAPER.md) treat native phase 1 mode 0 with exact complete masks \((0,0,1,1,3,7,7,13)\). The previous pivot \(v\) is actually exhausted; the pivot \(b\) remains live. The same two twin comparisons are matched on their real common prefix, with unequal true exterior limits permitted. The remaining terms are paid by disjoint real insertions at the two different cutoffs. The bounds use monotonicity and concavity of exact ordinal sums, not a sign test over actual cap configurations. Native banks are retained with unit weights, including the literal conjugates that interchange the two scored marks.
+
+Exact source increment **4 keys / 4 aliases**, cid3/r2,r3,r5,r6, all previously unclassified. Net delta key/alias hashes: `4a228cf034307792d76392cb0bddf49738ff75b4c34f90520899f3b54f57748d` / `25425461c7b37e331ae8148ab025f7fd17de38393b458139e00fdc15a71410f9`.
+
+**Current exact grades:** paper **128,329 / 129,695 (98.94676%)**, 231,055 aliases; structured finite **620 / 797**; unclassified **746 / 914**; total non-paper **1,366 / 1,711**. Denominator unchanged.
