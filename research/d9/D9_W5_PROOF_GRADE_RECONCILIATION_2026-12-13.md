@@ -314,3 +314,11 @@ The [verified actual first-point condition and fixed-score proof](https://github
 Exact width-five net **28 keys / 42 aliases**, formerly 22 / 34 structured finite and 6 / 8 unclassified. Delta hashes `ce5fe322dc25c77366f1585f9acd62afa8c5c0a380e31fc4bef0e8b36bf9324e` / `091c9d61e1e23393afa494ff0252d58201febf522c2e2a5aa6fe8d623ccda346`. The different reference with W between r and s is excluded.
 
 **Current exact grades:** paper **128,190 / 129,695 (98.83959%)**, 230,877 aliases; structured finite **718 / 920** (keys / aliases); unclassified **787 / 969**; total non-paper **1,505 / 1,889**. Complete paper hashes `364d64b013d633a05454043ae74b58b895eab589b54996eea4feeee77736eb77` / `2b9d4ea0fbc8d236b657b16b38b3a695f60e58e9eef9ac87b6e934280444c60c`. The formal denominator did not change.
+
+## Unique actual two-chain root without b (04:34 JST)
+
+The [independently verified degree-free proof and its source gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dddc04f03d1a7e71f6f9976ad720e1492ebdcbb5/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md) cover the actual literal six-head projection `abuvrc`, with complete mask 5 rather than 7 at the unique roof root r. The genuine inverse comparisons u before b and c before r have weights two and one. They account for all real b-late words; the old bound on v and r is not being carried across the changed predecessor set. Canonical source preemption establishes the true unique-root condition for every accepted mode-0 alias.
+
+The exact net at width five is the same **87 keys / 116 aliases**, formerly 69 / 89 structured finite and 18 / 27 unclassified. Delta hashes `b75b2cadff94a975d6003b0eea3015de5c68b2152f2f75937ba0f094dc7b97c6` / `637933e4cac3244e012d9ac87dc6e03422f18089c7e796f3aba844acd445bc06`. Its source is disjoint from the preceding seven-head family. The broader literal-reference replay is separate and no extra case is counted here.
+
+**Current exact grades:** paper **128,277 / 129,695 (98.90667%)**, 230,993 aliases; structured finite **649 / 831** (keys / aliases); unclassified **769 / 942**; total non-paper **1,418 / 1,773**. The counts follow from the two certified disjoint increments; complete grade digest replay is in progress. The frozen denominator is unchanged.
