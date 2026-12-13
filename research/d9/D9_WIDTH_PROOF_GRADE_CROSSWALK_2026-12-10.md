@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | ≥49,077/52,234 verified paper (93.95604%); full key-wise grade split not yet joined. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal obligation catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥109,429/129,695 verified paper (84.37411%)](D9_W5_NATIVE_239_240_R4_CROSSING_SIGNED_RETURNS_PAPER_2026-12-13.md); 20,266 not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal obligation catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [≥109,430/129,695 verified paper (84.37488%)](D9_W5_NATIVE_239_240_R4_CROSSING_SIGNED_RETURNS_PAPER_2026-12-13.md); 20,265 not fully classified. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2124,3 +2124,6 @@ The [native #239/#240 r4 paper proof](D9_W5_NATIVE_239_240_R4_CROSSING_SIGNED_RE
 
 
 The two sole native #234/#235 references had previously been [proved by a shared return account](D9_W4_W5_NATIVE_SHARED_ACCOUNT_CHECKPOINT_2026-12-10.md), independently checked now to include both sides of the real ideal gate. The unrelated 1,008-tuple finite guard in that document concerns W4 #227 r11 only. The two distinct keys are newly credited to this formal denominator, not new theorem claims. Combining the two old-source keys and the two new crossing-slot keys gives four net keys, final union **109,429/129,695**, 175,616 aliases, sorted union SHA-256 `7df674c63ad2604602ac6e09f47a8ff089c07991a9a9d2209cc8a398035625ca`. The remaining 20,266 keys are not fully graded.
+
+
+Native [#239 r2, the complete five-comparison reference](D9_W5_NATIVE_239_R2_FULL_FIXED_FIVE_COMPARISONS_PAPER_2026-12-13.md), is paper. The actual 4-early and 4-late fibers each pay on their own true weights and with the same original fixed score. The independently checked disjoint increment is one key and one alias (native zero-based (239,1)); live paper floor **109,430/129,695**, 175,617 aliases, union SHA-256 `36edef8d7f631da182672cf712f471d444d22fd718d0417e31fd766e20a2cc57`. Other sibling references are not implied.
