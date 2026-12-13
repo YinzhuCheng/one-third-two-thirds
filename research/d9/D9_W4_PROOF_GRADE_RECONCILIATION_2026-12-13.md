@@ -552,3 +552,11 @@ The [two-child theorem](D9_W4_THREE_LEAF_TWO_DOUBLE_SUPPORT_CHILDREN_PAPER.md) c
 Exact **+1 key / 2 aliases**, all previously unclassified: cid30/r2,r4 phase 0 mode 0, masks `(0,0,1,1,1,7,7)`, literals `0123456`, `0123465`. The two real successors need not have the same strict upper set. Delta key/alias `e43015798384f7168b0f957cb9fc0707dd3d5df7cffcab0d1d11e8638704694a` / `6136c78fc85ff0566808e1553647c875f8ae6c987437de443bf9d389c61779a2`. The width-five counterpart does not follow.
 
 **Current exact grades:** paper **51,080 / 52,234 (97.79071%)**, 58,828 aliases; structured finite **378 / 454**; unclassified **776 / 956**; total non-paper **1,154 / 1,410**. Denominator unchanged. Width-four three-leaf residual **6 keys / 6 aliases**.
+
+### Unequal child predecessors, with one additional conditional donor
+
+The [u-only plus double-support child theorem](D9_W4_THREE_LEAF_U_CHILD_DOUBLE_SUPPORT_FORK_PAPER.md) keeps the twin proof's fixed symmetric score. Adding b<x gives the exact aligned conditional law. The only new potentially negative cutoff is paid by a disjoint subset of the opposite true order on the same exterior word; the donor is removed before proving the remaining mass nonnegative. The independent audit corrected the constant in one completed square without changing its strict positivity. No full configuration testing is used.
+
+Exact **+2 keys / 2 aliases**, both formerly unclassified: phase0 mode0 cid21/r2,r4, literals `0123456`, `0123465`, strict masks `(0,0,1,1,1,5,7)`. The different real predecessor sets mean these two literal orientations do not normalize together. Delta hashes `4d9510e2d7efb458e9d7bf3607703970a0394d718dc39f7a837131ea2366b791` / `0f942e521d76f2f7d86eb704b076913bf054321ad3fa0efe9a07352d3f3d2a30`. No transfer to W5: the actual width-four four-antichain supports the true exterior gate.
+
+**Current exact grades:** paper **51,082 / 52,234 (97.79454%)**, 58,830 aliases; structured finite **378 / 454**; unclassified **774 / 954**; total non-paper **1,152 / 1,408**. Denominator unchanged. Width-four three-leaf residual **4 keys / 4 aliases** (the remaining masks are (3,5) and (3,7)).
