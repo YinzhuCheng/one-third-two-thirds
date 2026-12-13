@@ -400,3 +400,9 @@ The [independently rederived paper proof](D9_LATER_PHASE_ORDERED_PREFIX_FIXED_TH
 Exact **2 singleton keys / 2 aliases**, phase-2 cid2/r3,r6, both previously unclassified. Key/alias delta `1d0e1b5487a94478286c74ccd8b5979ec083ec7e4a269566d91f1b45bb834b7b` / `5b45e412f8415a7305e05068aa737099cad26d68c63ff8a797a6cfadfcd21fed`.
 
 **Current exact grades:** paper **50,977 / 52,234 (97.59352%)**, 58,716 aliases; structured finite **396 / 473**; unclassified **861 / 1,049**; total non-paper **1,257 / 1,522**. Denominator unchanged.
+
+Full proof-grade source replay (key / alias SHA-256):
+- Paper: `97da24c1525c86a3ebe93eaf8affdac1c565104c774ed32ea27aa93943727b33` / `0c538fae376bee6c3ba74d65cb91655bad4eeef160e0b34655e1ec432f027c61`.
+- Structured finite: `5a3ae19aefd34174017c1630b786c9af47a485a8ed01d5e7f0857dc8558db2b3` / `d3553d3344ec8ef5721d62a7f023fe27d12ba13567400ced1896e06e2f839bb6`.
+- Unclassified: `3a32b0329025c05af2e6d21387b6725a5c1202e50924b75b78fa352943bd0641` / `eb266894771e05e45d80ffe17173142572a25d72e671e21f626363af9995735a`.
+- Non-paper: `b1c715f5de2aa14c1d3b99afe763cad7011986d0011abde3fb48fa23ab4065ac` / `f177e9abc1641eb32c727804dc5fd92afb9bb32889953089095d61003cf52e5c`.
