@@ -114,3 +114,9 @@ All comparisons of cap roles above only select a proof for the same centered sco
 ### Source status
 
 Mathematics only at first delivery. For any selected native candidate, omitted raw8/9 names are retained as actual exterior; their literal full predecessor masks are independent possible first supports and cannot be excluded by canonical rules for nonnative points. A proof of the appropriate upward family after retaining raw0..6 is required for every alias. No historical finite grade or source count is graded by this argument alone.
+
+### Verified original-source transfer
+
+The full independent alias census finds 128 formal keys/146 original aliases in each width-four and width-five catalog. All genuinely use the indicated true upward first support after keeping every omitted actual label in the exterior. The 21 true terminal-mode keys and aliases were already paper, and no credit is added for them. The net is **107 formal keys/125 aliases** in each width (9/9 for mask 9, 43/50 for mask 13, 55/66 for mask 15). They are genuine original-reference applications; not all old certificate numerators used the same exact comparison weights. Every joined original reference has all five fixed inverse orientations stated in the theorem. Thus the proof provides an alternative fixed comparison when the old score differs; it does not purport to prove that old literal score outside the proven inequality.
+
+Of the net 107/125, 104 keys/121 aliases replace verified structured finite proofs and 3 keys/4 aliases had been unclassified. Net key/alias digests are `f199149547718d3c6cf3dc58d4f9c7705d80d596b923356bce0d6b3a0af4092a` and `a2b32afd822016742a5878b11daa2b3088a6269a8a5aa8fc26238ff7b224c758`. The source implication, the original majority direction and non-overlap with active grades were audited separately from the signed inequality.
