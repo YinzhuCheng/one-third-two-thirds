@@ -513,3 +513,11 @@ The [actual b-only child before v](D9_THREE_LEAF_B_CHILD_BEFORE_V_FIXED_COMPARIS
 Combined with the preceding symmetric width-four row these are **8 keys / 9 aliases** (7/8 previously structured, 1/1 unclassified), after full active anti-join. Combined key/alias SHA `9f87c28271a0d2662f9ca7a27521634ba5edfb7f90409def22c67182a0571277` / `8e2825b3300c9e98ab160896a21bcafaecf6a7a9d5f1ae21abb3a5a0891fc1a0`.
 
 **Current exact grades:** paper **51,040 / 52,234 (97.71413%)**, 58,784 aliases; structured finite **380 / 456**; unclassified **814 / 998**; total non-paper **1,194 / 1,454**. Denominator unchanged.
+
+## True u-child after w: uniform comparison across four real regions
+
+The [independently audited fixed \(3:3:3:1\) theorem](D9_THREE_LEAF_POST_W_U_CHILD_FIXED_CLIPPING_PAPER.md) retains \(v\prec u,w\prec v,x\prec w,u\prec b\) in the original full law. Here \(x\) really has complete lower set \(\{a,u\}\), the genuine original reference puts \(w\) before \(x\), and the full canonical next mask forces every genuine exterior point above \(v,w\), or \(x\). This is not the early b-only child. The two early variables are jointly restricted at the same actual first exterior point only on their original both-early region; the two mixed regions and the both-late region retain the true conditional cutoffs and the same four fixed comparison coefficients. The signed Gamma calculation was independently audited with no shape/profile scan.
+
+Exact W4 net **11 keys / 12 aliases**, phase-0 mode 0 full first masks \((0,0,1,1,1,5)\), \(p_6\in\{9,11,13,15\}\), cid22–24/r1,r3, cid25/r2, cid56/r1,r3,r4, cid61/r1, cid62/r1. Some source lists have a further displayed label; any such label leaves unchanged the genuine canonical induction from the first two nonheads. All were previously unclassified, disjoint from earlier swaps, with exact key/alias delta `a6b4300936a0c564eb11b18fec81e7e5247a7fc60ad28e95f702c292d5e8736d` / `54bb8233d27e768088d78146328725a59c1df9be45e3775b2436392105cf91cb`.
+
+**Current exact grades:** paper **51,051 / 52,234 (97.73519%)**, 58,796 aliases; structured finite **380 / 456**; unclassified **803 / 986**; total non-paper **1,183 / 1,442**. Denominator unchanged. Exact residual three-leaf 33 keys / 36 aliases.
