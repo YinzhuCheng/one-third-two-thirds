@@ -47,4 +47,37 @@ If \(j=0\), the early \(X,Z\) score from (1) can be negative only for \(n=6,7\),
 
 Use \(w=11\). Partition by the actual chronology of all Ys, with \(A\) first and \(B\) second if present. If \(Z\prec B\), keep all other Ys fixed as real exteriors now after \(X,Z\); this adds only those genuine comparisons in the corresponding ordered slice. The independently verified [one-supported-exception theorem](D9_ONE_SUPPORTED_EXCEPTION_FIXED_HEAD_COMPARISONS_PAPER.md) applies to \(A\) (the \(Z\) roof ideal is nonempty if \(m\ge2\)). If \(B\prec Z\), hold the actual placements of every Y as well as the real roofs and other C. Then the legal placements of \(Z\) after \(B\) form a true fixed multiplier for the one-role \(X\) head calculation before \(A\), since all its head predecessors already precede \(A\). Let \(n\) count roofs before \(A\). Because its true ideal is nonempty \(1\le n\le7\). The scaled one-role head sign is \(-12+27n/2-3n^2/2\ge0\), as it has \(F_e=n-e+1\) and one genuine earlier \(X\) insertion in the exceptional head orders. Summing the two true orientations gives a single fixed comparison inequality.
 
-This document does not treat arbitrary mixtures of supported and unsupported exceptions or of empty and nonempty supported predecessor ideals. The separately proved [two-supported case](D9_TWO_SUPPORTED_EXCEPTIONS_FIXED_HEAD_COMPARISONS_PAPER.md) may mix the two supported ideal types when exactly two labels are involved. A source obligation opens only when all its genuinely allowed continuations are now covered.
+For mixtures of empty and nonempty ideals with all labels supported, the separately proved [two-supported case](D9_TWO_SUPPORTED_EXCEPTIONS_FIXED_HEAD_COMPARISONS_PAPER.md) may mix the two supported ideal types when exactly two labels are involved. A source obligation opens only when all its genuinely allowed continuations are now covered.
+
+
+## Mixtures with at least two unsupported exceptions
+
+Suppose exactly \(\ell\ge2\) of the \(Y_i\) are incomparable with \(u\); the remaining \(Y_i\) may have arbitrary actual roof predecessor ideals, and are above \(u\). The fixed weight \(w=2\) gives strict positivity in the original law.
+
+Each unsupported label has nine actual incomparable partners: the seven roofs, \(u\), and \(Z\). These unsupported labels therefore form a chain. Each is below every supported label, since the opposite order would make it above \(u\); and each is below every \(C\), since the opposite order would make it above \(Z\). Together with \(X\) they form one chain of length \(\ell+1\). Every member is above \(a,b,v\). Whenever an initial segment of this chain precedes \(u\), the scaled fixed score \(6U+3V-3\) is zero; count such extensions, but they contribute nothing.
+
+Retain the actual \(H\), supported labels and \(C\), in one fixed order. Let \(E^*\) be the first retained exterior point, using the end as sentinel when there is none. Write \(n\) for the number of roofs before \(E^*\), \(p\) for the rank of the last true roof predecessor of \(Z\) (zero if none). For \(Z\prec E^*\), put \(L=n+1-p>0\), and let \(t=n-e+1\) when \(v\) is placed after \(e\) roofs. The real number of available \(Z\) gaps is \(\min(L,t)\). Each choice splits one chain gap into two, so the shared count is \(F_e=\min(L,t)\binom{t+\ell+1}{\ell+1}\), with both possible relative orders against the chain retained. The scaled score from the head orders is \(9F_0-3\sum_{e=1}^n F_e\). Splitting at \(e=p\) and summing binomial coefficients gives
+\[
+\frac{9F_0-3\sum_{e=1}^nF_e}{L}
+=\binom{n+\ell+2}{\ell+1}\left(6-\frac{3(n+1)}{\ell+2}\right)
+ +\frac{3}{L}\binom{L+\ell+2}{\ell+3}.
+\]
+The first term is nonnegative at \(n\le7,\ell\ge2\); the second is strictly positive. An empty sector contributes zero.
+
+For \(E^*\prec Z\), \(E^*\) must be supported: all \(C\) are truly above \(Z\). All heads and the whole chain precede \(E^*\). The genuine late \(Z\) gaps depend only on the retained order and its actual roof predecessors and \(C\) successors, not on the early insertions. For each late gap the count is \(F_e=\binom{t+\ell}{\ell+1}\); the same score sum is
+\[
+\binom{n+\ell+1}{\ell+1}\left(6-\frac{3n}{\ell+2}\right)>0.
+\]
+The two cases partition the genuine extensions. This also proves the arbitrary all-unsupported case with \(\ell\ge2\); no separate sign proof for that case is needed. The binomial sign step in the early sector needs only \(n+1\le 2(\ell+2)\); the saturation that forces the chain and all boundary relations must be proved again before migrating to a different degree bound.
+
+## Exactly one unsupported exception: full roof above the first exceptional branch
+
+Suppose \(Z\) is above all seven roofs, exactly one \(Y_i\) is unsupported, and there are one to four supported labels, each above at least two actual roofs. Then \(w=39/5\) gives strict positivity. No two supported labels are required to share a predecessor.
+
+Fix the true internal roof order and the true order of \(Z\), the supported labels and \(C\). If \(Z\) is the first of the latter order, the factor for the two real chain labels \(X,Y_i\) with \(v\) after \(e\) roofs is \(\binom{10-e}{2}\). In each of the three head orders with \(v\prec u\) that allow this early chain insertion, nine extra placements have only \(X\) before \(u\), and one has both. The exact head score is \(15w-117=0\). If instead there are \(j\ge1\) supported labels before \(Z\), let \(n\) count the roofs before the first of them. Then \(2\le n\le7\). The head count is \(\binom{n-e+2}{2}\), and each of the three exceptional head orders gains \(n+2\) earlier placements. Summing the head scores gives
+\[
+f_w(n)=(n+2)\left(\frac{(n+1)(w+4-n)}2-3(w-2)\right).
+\]
+The true interleaving is the ordered vector whose \(i\)-th entry counts exterior labels before roof \(i\). Each coordinate has only genuine upper bounds (the roof and heads form an ideal), and the reference domain has all entries at most \(j\) and at least two zeros. Apply the [ordered insertion theorem](D9_ORDERED_INSERTION_SUFFIX_SUM_CRITERION.md) to this same domain. At \(w=39/5\) the only negative level is \(n=2\), where \(f_w(2)=-54/5\); the positive levels \(n=3,\dots,7\) have scores \(1,63/5,21,116/5,81/5\). For \(j=4\) their reference layer multiplicities together with that of \(n=2\) are \(56,35,20,10,4,1\); the full reference sum is \(6/5\), hence all suffixes are positive. For \(j<4\) the ratio of its reference multiplicity to the \(j=4\) multiplicity is \(\prod_{i=j}^3 i/(7-n+i)\), nondecreasing in \(n\). The suffix comparison is again valid, and the true upper bounds contribute a further nondecreasing factor. Some genuine extension puts a supported label before \(Z\), since they are incomparable. Thus the sum is strict.
+
+Neither mixed theorem asserts complete source-obligation coverage. The case of just one unsupported label with shallower or larger supported families outside the displayed hypotheses is not covered here.
