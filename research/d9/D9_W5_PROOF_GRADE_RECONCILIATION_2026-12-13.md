@@ -361,3 +361,9 @@ Net **17 keys / 20 aliases**, all disjoint from older paper and the preceding tr
 Original aliases: cid175/r2; cid176/r1; cid338/r1,r3,r7; cid339/r3,r4; cid340/r3; cid341/r2,r3; cid342/r1; cid343/r1; cid344/r1,r2; cid345/r1,r2; cid347/r1; cid348/r3,r4; cid349/r2.
 
 **Current exact grades:** paper **128,325 / 129,695 (98.94368%)**, 231,051 aliases; structured finite **620 / 797**; unclassified **750 / 918**; total non-paper **1,370 / 1,715**. Denominator unchanged. Exact disjoint deltas are recorded above.
+
+Full source replay after all three transfers, key / alias SHA-256:
+- Paper: `c8ade8d0640994e30df5c54af11197815456d38c87c81aaef571bd6ddc285885` / `b94063da0a3e41543bf7fc4ba7671f9a6e4da5e924cf8dae2ffb38f81739e790`.
+- Structured finite: `7fac389ba7347dc28626744787fcac1c41391b430cc4a3ec6a3f14f8e92b43ef` / `c6d1f66a23a4c7c9baf9791cda5cab12194b9f468d601f0b20920928a114313c`.
+- Unclassified: `59c38a5cad5956d8faf3595dd6f0635e202f4e5248c2da7f385e0893449cf969` / `6114601d85a14f1e55474872ba3d4c054eaa8edcc523d3f626b4fb9ec43aa715`.
+- Non-paper: `14314e9cc001e5f411ad4ead095378c6f7cda127e196d337671b4788c3981e74` / `c1b3d3ee4a41b1a9e3566985b4f8e636c0722874248cc844c417a117be1da751`.
