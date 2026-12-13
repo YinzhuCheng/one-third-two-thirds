@@ -1,6 +1,6 @@
 # Original V181–184 two-chain releases: paper-proof source transfer
 
-The original 33 literal comparison aliases in this batch give 28 normalized mode-0 keys in each of the width-four and width-five catalogs. Each alias keeps **its own original single fixed inverse**. Many are \(3\prec2\); the later variants are not all that same event (they include \(8\prec9\), \(7\prec8\), \(6\prec9\), \(6\prec7\), and \(6\prec8\)). Their common method is to compare permitted earlier insertions to lost later insertion mass after retaining the original exterior word, not to identify differently marked events.
+The original 33 literal comparison aliases in this batch give 28 normalized mode-0 keys in each of the width-four and width-five catalogs. Each alias keeps **its own original single fixed inverse**. Many are \(3\prec2\); the later variants are not all that same event (they include \(8\prec9\), \(7\prec8\), \(6\prec9\), \(6\prec7\), \(6\prec8\), and \(7\prec9\)). Their common method is to compare permitted earlier insertions to lost later insertion mass after retaining the original exterior word, not to identify differently marked events.
 
 ## Common proof step and specific checks
 
@@ -11,6 +11,8 @@ The true successor cutoff and genuine relative roof order determine the admissib
 - Ordinal 1029: the late debt is bounded by \(1114261/624<1787\) on the common measure. Three disjoint earlier layers provide \(1097+614+284=1995\); positive-\(u\) and zero-\(u\) supplies are separate.
 - Ordinal 985: use the corrected original proof. The genuine rank-one \(b\) states remain in the law, and their images in the nondebtor region are deducted from any stock that would otherwise be counted independently.
 - Ordinal 1024: the exact centered change for the actual release prefix of length \(\ell\) is \(\ell(2L-K-\ell)\), computed with the ordinary labelled multiplicity.
+
+For source reproducibility the 24 unlisted aliases below use the actual comparison \(3\prec2\). The exceptions are #985/#1024 \(6\prec8\), #1261 \(7\prec8\), #1331 \(6\prec7\), #1511 \(7\prec9\), #1565/#1705 \(6\prec9\), and #1685/#1689 \(8\prec9\).
 
 These are examples of the same structural proof discipline, not assertions that one of the individual numerical margins proves every other reference. The independently reviewed proof bodies verify each full named source condition; no complete cap-profile sign table is a proof input.
 
