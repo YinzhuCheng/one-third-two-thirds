@@ -1,0 +1,21 @@
+# M183 with two B points and C* omitting both M and z
+
+Keep the genuine native width-four D9 ideal and two-B shell of [the M183 comparison theorem](D9_W4_CID769_M183_CSTAR_M_WITHOUT_Z.md), but now the exceptional $C^*\parallel X_2$ omits both $M$ and $z$. Both actual relations to $X_1$ (incomparable and $X_1<C^*$) are allowed. On the original extension law, the same four fixed reversals with weights $(8,1,3/10,3/20)$ have positive signed sum. In combination with the M-needing companion this treats the two-B $C^*$-omits-$z$ shell of M183, not $C^*>z$ or the entire native key.
+
+The true five-antichain $\{X_2,C^*,z,M,9\}$ would exist if $C^*$ also omitted 9. Thus $C^*$ requires $r,6,9$, with optional actual $s$ and/or 7. There is no additional ordinary $z$-weak point: $z$ already misses nine genuine names $r,6,7,9,M,v,X_1,X_2,C^*$. Relative to the naming after $M,X_1,X_2$ the complete possible masks are $607,639,735,767$ (t0) or $2655,2687,2783,2815$ (t1), without assuming the optional edges are equal.
+
+## Late charges are unchanged; the earlier release is not
+
+For each actual $\tau$ after deleting $s,z$ let $h,p,d$ be the ranks of $M,9$, and the last $\tau$ ancestor of $C^*$. For a first strong gap $K$ the true root domain remains $0\le j\le K-2,\ 0\le i\le\min(j,h-1)$. Here $d\ge p$, and the true release is $d+[i<d]+[j<d]$, raised to $i+1$ when $C^*$ really needs $s$. The special release for $C^*$ waiting for $M$ does not apply. Before 9 appears there cannot be any exceptional-first contribution, so these words incur only the ordinary-first late account.
+
+With [the identical real late head and roof sums](D9_W4_CID769_M183_CSTAR_M_WITHOUT_Z.md#exact-signed-counts-on-true-roof-orders), the early move of 9 preserves the exact strong literal word and the number of strong names before $M$. It crosses only actual ordinary points not requiring 9. There are at most two such strong points before 9, since 9 has seven fixed incomparable labels. The late $C^*$ slots inject under the move because the old slot before 9 is genuinely forbidden, and all actual strong-successor order restrictions are retained. Thus the $K=5$ source with neither $M$ nor 9 yet present has bill at most $436.8$ to a $K=6$ target where $M$ is still late, with true reserve $1828.8$. The disjoint $K=6$ source with $M$ out and 9 still late has bill at most $1824$ to an all-roof-first word, with reserve $3528.9$. There is no early charge against either reserve.
+
+## Earlier C* heads are independently nonnegative
+
+For $9$ already out, the real prefix forces $K\ge5$. Use $G,W$ and their true t1 subtraction from the companion. The row coefficient is $w=-.45+.9[i=0]+.45[j\ge p]$.
+
+- When $p=3,h=5$, the six low rows with $j<p$ have summed $w=0$, all share the same release $d+2$, and the actual optional $s$ cut does not affect them. Upper rows have nonnegative $w$ and positive true head values at their available gaps, even after clipping by $s$.
+- When $p=4,h=5$, $d=4$ and the low ten rows have summed $w=-.9$. At $K=6$ their contribution is at worst $-297.6$ (t0) or $-214.2$ (t1), paid by the genuine $(i,j)=(0,4)$ term at gap six, worth $528.6$ or $511.2$. At $K=7$ the low account is at worst $-1186.5$ or $-820.2$, paid by the two $i=0,j=4,5$ terms at gap seven, worth $1350.6$ or $1316.4$ together. None of those genuine payers is clipped by optional $s$.
+- When $p=5$ only $K=7$ applies, with $h=4$ or 3 and $d=5$. The low $j\le4$ rows have only $n=7$; their counts and summed weights are $(14,-1.8)$ or $(12,-.9)$. The $j=5$ rows have both $n=6,7$, each with $h$ real terms and summed weight $.9$. Using $(G,W)=(12,738),(3,747)$ in t0 and $(30,660),(12,718)$ in t1 gives $(93.9,283.8)$ at $h=4$ and $(745.2,864)$ at $h=3$. None is clipped by the true $s$ release.
+
+Thus all actual early accounts can be kept separate from the positive late balances. A true all-roof-first word exists by the ideal. Independent review checked the eight allowable supports, exact early head signs, preservation of the actual late slots and lack of duplicate payments. The legal calibration appends $(183,11,2059,607,7615)$ to the ten-point core and has exact original score $20393.1$. No whole-source grade is changed.
