@@ -685,4 +685,8 @@ The [complete D3/D5 and D3/D7 source check](D9_W4_TERMINAL_V_FIRST_EXISTING_TWO_
 
 The [exact source audit](D9_W4_TERMINAL_D377_EXISTING_FIRST_SUPPORT_SOURCE.md) identifies 8 formerly unclassified keys and 10 aliases. For each alias the 13:8:6:3 seven-head theorem uses the two D7 roots in the order of the fixed original reference. The case with no retained letter gives 330 in the same fixed score; otherwise the first actual retained label meets the theorem's real support condition. The reversed terminal D3/D7 family was also checked but adds nothing. Tagged key and grouped alias digests are `5893fd706b122a48fc2fd237bc826b13264f91833193138f51cae37cdf8bba72` and `d9f22702afe84a755206a7fa7ca63c7b05819739afa389e39366add2871b832d`.
 
-**Current exact grades:** paper **51,227 / 52,234 (98.07214%)**, 58,986 aliases; structured finite **313 / 384**; unclassified **694 / 868**; total non-paper **1,007 / 1,252**. Denominator unchanged.
+### December 14: the C57 theorem also covers 27 width-four references
+
+The [complete width-four native audit](D9_W4_C57_FIXED_PROJECTIONS_NATIVE_COVERAGE.md) verifies the true three-root support hypothesis on every alias. The same mathematical theorem used in width five is independent of exact width; 14 keys/22 aliases use W-first and 13 keys/19 aliases use W-middle. Fixed labels are chosen by the original reference, not by an extension; actual interposed exterior labels remain in the full measure. All 27 keys and 41 aliases were unclassified. Joint key and alias digests: `45a4f6d0b0d98ce55b8e0e610d3979876b325b1977b314b1805005b120623cf8` / `87096d5848fb93c38e74beb8f784fac868aee5e7140d38d3e136f1eaeaea379c`.
+
+**Current exact grades:** paper **51,254 / 52,234 (98.12383%)**, 59,027 aliases; structured finite **313 / 384**; unclassified **667 / 827**; total non-paper **980 / 1,211**. Denominator unchanged.
