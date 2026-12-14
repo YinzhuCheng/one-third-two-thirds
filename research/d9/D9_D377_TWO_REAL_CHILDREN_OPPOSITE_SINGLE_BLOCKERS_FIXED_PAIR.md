@@ -612,3 +612,8 @@ On each background of positive mass, the \(x\)-density is proportional to \((T-x
  1-\frac{\int_0^1(1-z)^3(1-z^2)dz}{\int_0^1(1-z^2)dz}=\frac{13}{20}.
 \]
 The bound holds for each correct background, then for the whole original law. This includes the preceding true fixture whose conditional comparison exceeded \(2/3\) when \(v\) was held. It is a bounded original continuation class, not a claim that every legal branch has the stated single additional predecessor.
+
+
+
+
+A control with a genuinely earlier held upper bound on \(v\) appends \((167,679,303,27,8191)\) to the nine-point core. The fourth appended label has exact predecessors \(\{a,b,v,W\}\) and is unrelated to both private branches. It gives \(V<T\) at each actual background, while the last named point is a real common top. The exact tuple \((Z,N(y<x),N(b<a))=(62790,23766,20195)\) has true width five and maximum degree nine. Strict \(b\)-minority holds, and this is a real case of the integration theorem in which the upper limit on \(v\) is not set by the common endpoint cap.
