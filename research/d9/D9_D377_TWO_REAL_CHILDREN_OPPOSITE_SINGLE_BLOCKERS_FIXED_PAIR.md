@@ -99,4 +99,28 @@ f(L)\ell^8 c(L)/6,\qquad
 \]
 up to the same constants for the order of the s-successors, with \(f(L)=\min(L,V)-a\). The first factor decomposes into the same positive constant and truncated \(d\) pieces. The second integral is nonincreasing in \(L\), as is \(c(L)\). Thus the benchmark means of \(2d/\ell\) are again at most \(1/2\), using respectively \(\ell^8,d\ell^8,\ell^9\). If \(u\parallel G\), the extra actual sector \(G<L\) has \(v<G<L\), so the s-side mass there is the same as in the \(v\le L\) calculation. Its extra early/late ratio has mean at most \(3/28\) by the preceding \(d^2/\ell^2\) estimate, against the actual \(v\le L\) component. Consequently the two lower bounds are \((15/26)/(1+1/2)=5/13\) or \((15/26)/(1+17/28)=14/39\) as claimed. The upper bound cannot increase when the hit-free sectors are included.
 
-A genuine cid317-shaped instance is obtained by appending the complete masks \(27,79,79\): here \(G\) does not require \(u\), and both additional s-successors require \(v\) and are incomparable. It has width five, maximum incomparable degree eight, total mass 43744 and strict b-minority \(N(b<a)=13824\). The common cutoff is the terminal endpoint and the original nine-point source projection is unchanged. This new branch does not determine the sign when exactly one of the s-successors requires \(v\), or when the five displayed comparator-side caps are genuinely unequal.
+A genuine cid317-shaped instance is obtained by appending the complete masks \(27,79,79\): here \(G\) does not require \(u\), and both additional s-successors require \(v\) and are incomparable. It has width five, maximum incomparable degree eight, total mass 43744 and strict b-minority \(N(b<a)=13824\). The common cutoff is the terminal endpoint and the original nine-point source projection is unchanged. The case of a single v-requirement is addressed next; genuinely unequal comparator-side caps remain separate.
+
+
+## Exactly one of the two s-successors requires v
+
+Keep the common-limit hypotheses of the preceding two-s-successor results. Allow precisely one of the two extra s-successors to require \(v\). If they are comparable, it must be the second, by transitivity. The bound \(14/39\le \Pr(s<W)\le2/3\) still holds for \(u\parallel G\), and the lower bound improves to \(5/13\) for \(u<G\). Together with the preceding cases this covers all three possible counts of actual \(v\)-requirements on the two private s-successors, while still requiring a \(v\)-supported \(G\) and the indicated true outer limits.
+
+To prove this, fix the real heads, exterior coordinates and \(v\). If \(v\le L\), the ordinary W-late hit probability is \(3/5\). Otherwise put \(t=(v-L)/\ell\) and use the preceding scaled coordinates. Let \(k=1\) for incomparable s-successors and \(k=2\) if they form a chain. After dropping the same factor \(1/2\) in both masses in the chain case, the volume beyond an s-coordinate \(s_0\) is \((1-s_0)^2\) for \(s_0\ge t\). For \(s_0<t\) it is
+\[
+(1-t)\bigl(1-t+k(t-s_0)\bigr).
+\]
+Indeed the incomparable volume there is \((1-s_0)(1-t)\). In the chain case integrate \(\int_t^1(z_2-s_0)\,dz_2\) and multiply by two. Thus relative to the preceding both-require-\(v\) formulas, denoted \(A_0(t),B_0(t)\), the W-late mass and hit mass acquire the additions
+\[
+A_k-A_0=\frac{k(1-t)^2t^2(1+t)}4,\qquad
+B_k-B_0=\frac{k(1-t)^2t^2(3+t)}{12}.
+\]
+These follow by integrating \(k(1-t)(t-s_0)\) over \(0\le s_0<t\), with W-late mass \((1-t^2)/2\) and hit mass \((1-t^2)/2-s_0(1-t)\) respectively. The added hit/mass ratio is at least \(2/3\). The original \(A_0,B_0\) on every genuine \(v\)-prefix already have hit/mass at least \(15/26\); therefore the same lower bound holds for the true sum. For the upper bound use the pointwise identity
+\[
+\tfrac23 A_k-B_k=\frac{(1-t)^3}{180}\bigl(2+6t+(22-15k)t^2\bigr)\ge0.
+\]
+For \(k=2\) the final polynomial is \(2(1-t)(1+4t)\); \(k=1\) is larger.
+
+All hit-free W-early estimates are unchanged. The \(v>L\) factor is now the positive truncated integral of \(A_k\), still nonincreasing as the actual \(u\) cutoff moves. If \(G<L\), its true \(v<G<L\) keeps both s-successors' \(v\)-requirement inactive, so the extra ratio at most \(3/28\) is unchanged. Thus the same real-late mass fraction and the stated bounds follow, with no unsigned reweighting substituted for the original law.
+
+Exact source-shaped D9 checks from the nine-point list: appending \((27,71,79)\) gives two incomparable s-successors, \(Z=48728\) and \(N(s<W)=25368\); appending \((27,71,1103)\) gives the two-point chain, \(Z=26856\) and \(N(s<W)=14448\). Both have strict b-minority and max incomparable degree eight. These cases, like the other common-limit statements, do not by themselves credit a complete original key.
