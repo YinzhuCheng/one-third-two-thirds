@@ -238,3 +238,63 @@ For clarity the values follow simply by summing the displayed g,Z from n0..K wit
 The earlier K6/K7 proof remains valid whenever the *actual held gaps* first reach6, with no structural requirement on genuine strong predecessor sets: by those physical gaps all six private/root labels are already present, hence every true strong test is pair-independent and the three tau orders have exactly the same held feasibility. Individually real M requirements are still checked at gap7. Thus that proof applies to its K≥6 sector of this enlarged whole P. Together the two analytic pieces prove all actual t0 C* missing-z continuations of this pinned core with C* full r-arm (optional s) and sole weak normal H ideal within {r,s}, **for arbitrary genuine strong support/chronology**. Still no claim for C* missing an actual r-arm label or a real supported weak private label, or type1.
 
 Concrete earlier witness: append complete masks \((11,2059,735,6159,6655)\) to the native saturated core. Raw13 C*=735 needs full r-arm but not s,z,M; raw14 weak Y=6159 is H-free. Strong raw15=6655 truly needs s,z,r,raw6,raw7 and both Bs, but not raw9,M,C*. Thus in an actual order its first strong physical gap can genuinely be5 (with raw9,M then remaining, not a spurious T order). Strict closure and D9 verified; width4 via antichain (7,8,9,11) and chains (0,2,4,6,9,10),(1,5,8,15),(3,11,12,14),(7,13). Exact subset counts \((N,U,V,S,J,N_{b\,first})=(944884,315222,319898,302332,428364,272204)\); centered \((782,14810,-37888,340208)\), fixed score31572 and strict native minority. This tests actual early strong qualification and true original fourth comparison, no source key migration.
+
+## One omitted real private predecessor in the missing-z case
+
+Analytic true subgate; no source grade. Same exact saturated native H core \((0,0,1,1,7,7,23,23,39,87,1015)\), original r4,s5,z8 and true fourth inverse \(J=[9<8]\). Genuine comparable two B, \(C^*\parallel X_1,X_2\) and misses z. C* has exactly two of the three true r-private r-arm nonroots as H predecessors, hence also genuinely requires r. As raw6<raw9, the one omitted name is either raw7 or raw9 (omitting6 while keeping9 is impossible). C* optional real s support. At most one actual weak Y normal, genuine H predecessor ideal within {r,s}. Every strong normal (above z) genuinely requires the full r-arm (so its first held physical gap \(K\ge6\)); it does **not** need to require M or C*. This note does not infer the strong support condition from native masks.
+
+Use a fixed whole-P choice determined once by genuine complete H ideal of C*:
+\[
+(7,1,3/5,\kappa)\quad\text{on }(U,V,S,J),\qquad
+\kappa=\begin{cases}
+1/5 & \text{raw9 omitted and no true }s<C^*,\\
+1/10 & \text{otherwise}.
+\end{cases}
+\]
+The actual sense of J is unchanged. The extra weight for omitting the literal J endpoint without s is necessary for this formulation: a whole-P counter to the old unchanged score is given at the end.
+
+### Real roof grouping and chronology
+
+K is first strong normal physical gap (genuine terminal7 when absent). Retain the true strong literal word and its physical gaps, all 6 or7, so every τ order is genuinely compatible with held strong qualification (actual M requirements checked at gap7). For the three τ orders (6,9,7),(6,7,9),(7,6,9) within the actual r-side, literal J thresholds are ranks3,4,4. True pair prefix \(0\le i\le j\le4\) as before. C*'s latest τ ancestor rank d differs by the true omitted label: when 7 omitted it is 3,4,4 over the three τ, when 9 omitted it is 4,3,3. The exact C* earliest physical gap in each is \(p=d+[i<d]+[j<d]\), increased to i+1 iff genuinely s required. Unlike full-r-arm case, do not average J over a common p; true eligibility spends the two binary shifts and sometimes selects distinct i,j by τ. Y is incomparable with C*: \(Y<C^*\) transmits X2; \(C^*<Y\) transmits the actual private predecessors. Neither C* nor Y can have actual strong predecessor (would transmit z). Thus early/late chronologies partition real allowed literal orders including tied gaps. Count all late literal slots with their own genuine successor restrictions; these slots at gaps≥6 witness both weak H eligibility predicates automatically (d≤4). There is no assumed position of C* relative to a specific strong exterior.
+
+For exact arithmetic define the per-pair ordinary and C*-first heads \(g,Z,G,W\) at alpha7 as in the prior genuine full-r-arm proof. For each p, and type determined by omitted label and optional s, let \((N_p,S_p,J_p)\) be the number of actual τ/i/j root insertions in that p-stratum and sums of the genuine S and J centered indicators. Here all three tau orders are counted individually and not divided by3. The true threshold test yields:
+| omitted label, C* needs s? | p3 | p4 | p5 | p6 |
+|---|---|---|---|---|
+|7,no|(3,-3,6)|(8,-2,16)|(14,1,10)|(20,4,-20)|
+|7,yes|0|(8,-2,16)|(17,-2,16)|(20,4,-20)|
+|9,yes|0|(16,-4,8)|(19,2,2)|(10,2,2)|
+|9,no|(6,-6,6)|(13,-1,8)|(16,5,-4)|(10,2,2)|
+
+These counts are direct from p and J thresholds above: fixed τ, j; possible i are 0..j, and the p jump occurs at i=d (and possible truncation by s). Where J is evaluated it is the named raw9 rank, not C* rank. Consequently each unit head at p multiplies \((N_p, (3/5)S_p+\kappa J_p)\). For example omit9,no at p3 occurs only in the two τ orders where d3, with i,j≥3 (3 roots each); within each, two cases j4 favor J and one j3 does not, giving aggregate J6. This explicit low stratum is responsible for the need to retune the fourth price, not a floating loss in a conditional average.
+
+### Four actual early/late books, one common sign proof
+
+Use early = before first held strong, literal same-gap order respected. If C* and Y both early, before imposing Y optional genuine roof prerequisites sum the true two orders:
+\[
+(T_{p,K},V_{p,K})=\sum_{n=p}^K\left[\sum_{m=0}^n(g(m),Z_m)+\sum_{m=n}^K(G(n,m),W(n,m))\right].
+\]
+Each tied pair contributes one real order for each orientation, no factorial. For C* early and Y late or absent, the true head pair is \((L_{p,K},M_{p,K})=\sum_{n=p}^K(G(n,K),W(n,K))\), once for each actual later literal Y slot (or no slot factor if absent). Actual independence follows from all late gaps≥6, so no legitimate Y roof blocker is dropped. By the head polynomials the exact inner pair lists for p3,4,5,6 are:
+
+- K6, both early: (288,6720), (153,5103), (78,3426), (33,1719). C* alone early: (141,2163), (72,1656), (33,1119), (12,564).
+- K7, both early: (453,11982), (228,9720), (108,7353), (48,4926). C* alone early: (135,3540), (45,2895), (0,2205), (-15,1485).
+
+These are ordinary binomial head sums at one actual cut, not minima across rank patterns. Combining the true stratum coefficients yields the following whole-book scores, summed over all three actual τ orders:
+
+| omitted, s | both early K6 / K7 before Y cutoff | C* alone early K6 / K7 |
+|---|---|---|
+|7,no|3986.4 / 8899.8|1783.8 / 1497|
+|7,yes|7309.2 / 13419.6|2712.6 / 2694|
+|9,yes|3298.2 / 7818.6|1605.6 / 1104|
+|9,no, \(\kappa=1/5\)|4557.6 / 12911.4|2259 / 2871|
+
+No additional factor of 3 is used in the rows or the loss bounds.
+
+Restore Y genuine r/s optional lower cutoff next. In Y-first, at i>0 any dropped gap m≤i≤4 or m=0 when Y needs r has score ≤ \(g(m)-(1/5)Z_m<0\), because \(\kappa\le1/5\) and S adverse is −3/5. At i0 with r required, only m0..2 for j0 or m0..1 for j≥1 can disappear; with s required only m0. For each actual τ and j, use the positive part of \(g(m)+(6/5+\kappa(3[j\ge p_J]-1))Z_m\) and multiply by at most \(8-p\) corresponding actual C* gaps (this is the true K7 window; K6 only shortens it). Summing the two possible loss bounds with \(p_J\) the τ rank of raw9 gives 1639.8 for omit7 (either s), 1848.6 for omit9 with s (using the same safe i0 p bound as if s absent), 1842.2 for omit9 without s at κ1/5. In C*-first, an r cutoff cannot affect Y at m≥n≥3; an s cutoff can only remove n≤m≤i≤4, hence (n,m)=(3,3),(3,4),(4,4), all on i>0. Their \(G-W/5\) are −21,−23.4,−34.2; thus no new positive loss. All true both-early margins remain positive by the displayed bounds.
+
+When C* is late and Y is early, its late-order constraint is independent of actual Y's early gap (they are genuinely incomparable), so each actual late C* slot gets the true ordinary Y-first sum. Full root triangle has exact total signed S=0 and total centered J=12, hence before Y cutoff ordinary sum at K6 is 2331 or better and K7 is larger. This is \(3\sum_{m=0}^K(15g(m)+4\kappa Z_m)\), which is monotone in κ and has positive added m7 term. The same lost-positive calculation without the C* gap multiplier is at most 636.6 (or626.6 if κ1/5), and the i>0 deletion is nonpositive as above. Thus every true late C* slot signs. With both exterior labels late, or C* late and Y absent, ordinary first normal at K has positive full aggregate \(45g(K)+12\kappa Z_K\); actual late exterior orders may be restricted by strong successors but their multiplicity is independent of all root pairs. This finishes the joint accounting at one fixed price per genuine structural support.
+
+### Exact obstruction to keeping the prior fourth weight indiscriminately
+
+On the exact cid769/r1 saturated core append \((11,2059,223)\). No normals, genuine C*=raw13 with H ideal \(\{r,6,7\}\) (omits actual J endpoint raw9 AND genuinely lacks s), incomparable with both B and missing z. All strict masks closed, degree9, width4 via antichain (7,8,9,11) and true chains (0,2,4,6,9,10),(1,5,8),(3,11,12),(7,13). Exact \((N,U,V,S,J,N_{b\,first})=(109005,37085,31500,32955,49185,31835)\) with strict native minority. Centered \((2250,-14505,-10140,38550)\) gives **−984** at old \((7,1,3/5,1/10)\), corrected to +2871 at the actual-support bank above. Changing only mask223 to 255 inserts the genuine s edge and gives +1104 already at old fourth price. This is a genuine whole-P score failure, not a failure of balanced pairs or an inferred negative from a relaxed rank profile.
+
+Scope limit: if some genuine strong normal can first appear in roof gap≤5, a d3 C* may then still appear before it in some i,j states (true release 3–5), unlike all-r-arm C*. The preceding early-strong theorem cannot be cited unchanged; no such continuation or original source grade is claimed.
