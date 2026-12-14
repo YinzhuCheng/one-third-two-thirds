@@ -1,0 +1,25 @@
+# Five exact width-five native applications of the D7 six-head theorem
+
+Use the checked [D7 root theorem and true degree boundary](D9_W5_SIX_HEAD_D7_ROOT_TWO_FIXED_REVERSALS_PAPER.md), pinned at 80854bd168001fac5431df6e41ed911c63380615, blob ccf9ce3b04e9baa9fc570f834c5c626830aa5f1c. In these genuine whole native entrances, original strict head in physical order \((a,b,u,v,c,R)\) has masks \((0,0,1,1,2,7)\); the new fact \(b<R\) is real. Each first displayed roof \(S\) is physical raw6, of true mask 13 or 15, requiring \(u,v\) but incomparable with \(R\). The second displayed roof really waits for \(R\) or for both \(u,v\). Assume the original native two-chain phase-0/mode-0 entrance, with the printed prefix a true lower ideal and a complete lexicographically minimal naming in \(K_c=P\setminus U_{\rm strict}(c)\); mode 0 is not assumed exhausted. Every genuinely external point other than b,c is above a, as in the original source.
+
+Any minimal omitted offender in \(K_c\) outside \(\uparrow R\) and \(\uparrow u\cap\uparrow v\) has complete strict predecessors in \(a,b,u,v\) and misses at least one of \(u,v\). Such a true available label has mask at most 11, and would preempt the real first D13/D15 roof. The displayed later roof cannot be an offending predecessor because it waits on R or on both u,v. Earlier exact gate arguments are therefore valid on every actual retained word: first retained truly requires c (and b), u,v, or u,R. No genuine point outside \(K_c\) or exterior order has been truncated; \(S\) is a single named actual label throughout. The fixed original-law proof gives \(2\delta(v\prec u)+\delta(R\prec S)>0\). Both directions reverse all five actual literals, which are \(u<v,S<R\); this common score is a valid alternative 2:1 to, not an identity with, the original unit bank.
+
+## Exact original source and prior live grade
+
+Original frozen audit ZIP hash `37ba683847007a7fe80a5682d079ccbccce82c1614487d4ebdd9bb672027cc0c`; exactly replayed original continuation_085 degree-nine two_chain length-two member SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`. Whole native replay gives one original alias per underlying key, all literal `01234657`. The common tag dialect is two_chain with (phase0, prefix (0,1,2,3,4), T-relative masks, mode0). The first five relative masks are `(0,0,1,1,2)`.
+
+| Native literal reference, original ordinal | Physical trailing masks | T-relative tail | Original colex |
+| --- | --- | --- | --- |
+| cid174/r1, 674 | 13,39 | 13,7,71 | [[3,1],[11,1]] |
+| cid175/r1, 680 | 13,47 | 13,7,79 | [[3,1],[11,1]] |
+| cid180/r1, 709 | 15,39 | 15,7,71 | [[3,1],[10,1]] |
+| cid181/r1, 715 | 15,47 | 15,7,79 | [[3,1],[10,1]] |
+| cid183/r1, 725 | 15,111 | 15,7,111 | [[3,1],[10,1]] |
+
+Joint canonical/tagged keys and grouped whole aliases compact UTF-8 JSON+LF SHA-256: `eb045a0e94b1817912dfcbefc053037f361cb4c68318aef03f1213289475e14d` / `accf97eae6b47bf819dcec1c3113203b4eeaf7ac667bedec88145e7d62be3410`. These five are selected exact matches, not a claim on the whole degree-seven-root record family.
+
+Historical signed **finite** proofs exist for all five, not active F admissions. Old V304 ZIP hash `f382c9e4e546735bff4b28fb93655a214ef96683cbdb533bf1bd8e48913fa701`, BIND SHA `6f2a73994ca661a49e023c57a44a9d797c0f773ec3afd9ff3dea37aa9fc57b83` lines 11–12: ord674 continuous-simplex Bernstein minimum 246; ord680 exact-cap tensor Bernstein minimum 231. Old V300 ZIP hash `2c663bfd7c9ec64231e73e067c64edfe480b311f153e08dfff8d2b027ae96d15`, BIND SHA `2079c3b1a306a94e33023b2a1656ddb598f61d94deece2e86e7f4343ba6006bc` lines 1–3: 709/715/725 required the finite degree-five simplex Bernstein branch with 9/8/5 flags and minima 252/234/106. The new theorem uses actual shared-head polynomial identities for all three real gates and no such finite coefficient signs.
+
+These are **current U** and have zero P/F overlap at accepted ledger 300d197487553c080b72dc8fbd2a8d2d7cbe9ff9, blob fb9c7cdfb696cf43cbbd6796c9ac98afd83cf1b7. Independently pre-V311 finite additions are the old 14, the distinct v_first groups and the admitted exact V316 names, not the historic V300 or V304 files. The exact subsequent V311–316 NEW/BIND rosters miss the five; cumulative WHOLE_ORDINALS keeping historical matches are not live grade. For the P anti-join: none of these marked posets contains the required real four-mark antichain or an eligible pre-c true b-successor for the applicable early cohorts; no initial18 or exact later R/W source matches; the neighboring W13/W15 fixed banks require the opposite reference order involving R and c, the s9/13/15 route the opposite order of R,S, and the sole-D7 gate fails since S is truly incomparable to R. The later exact finite-exit source rosters miss these unit-key tags. In particular accepted cid175/r2 is a different original reference. Historical V300/V304 finite acknowledgments are retained and not counted as new P or old active F.
+
+**Five U→P singletons, five complete original aliases, one shared mathematical theorem.**
