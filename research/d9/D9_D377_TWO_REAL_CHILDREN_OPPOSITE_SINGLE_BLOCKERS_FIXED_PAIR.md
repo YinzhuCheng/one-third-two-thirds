@@ -124,3 +124,49 @@ For \(k=2\) the final polynomial is \(2(1-t)(1+4t)\); \(k=1\) is larger.
 All hit-free W-early estimates are unchanged. The \(v>L\) factor is now the positive truncated integral of \(A_k\), still nonincreasing as the actual \(u\) cutoff moves. If \(G<L\), its true \(v<G<L\) keeps both s-successors' \(v\)-requirement inactive, so the extra ratio at most \(3/28\) is unchanged. Thus the same real-late mass fraction and the stated bounds follow, with no unsigned reweighting substituted for the original law.
 
 Exact source-shaped D9 checks from the nine-point list: appending \((27,71,79)\) gives two incomparable s-successors, \(Z=48728\) and \(N(s<W)=25368\); appending \((27,71,1103)\) gives the two-point chain, \(Z=26856\) and \(N(s<W)=14448\). Both have strict b-minority and max incomparable degree eight. These cases, like the other common-limit statements, do not by themselves credit a complete original key.
+
+
+## One genuine earlier cutoff on the W side
+
+Use the true nine-mark cid317 lower ideal
+\[
+(a,b,u,v,W,r,s,x,y),\quad(0,0,1,1,3,7,7,39,39).
+\]
+There are four additional fixed named marks, and their union with the nine-mark set is a true lower ideal. Their complete strict predecessor sets are
+\[
+D(z_1)=\{a,b,u,s\},\quad
+D(z_2)=D(z_1)\cup\{z_1\},\quad
+D(G)=\{a,b,u,v,W\},\quad
+D(C)=D(G)\cup\{G\}.
+\]
+In particular \(s,z_1,z_2\) and \(G,C\) are two real distinct arms; \(C\) is not above \(s\) or any s-private mark. Every remaining actual exterior label is truly above \(C\) and \(z_2\); an exterior may be unrelated to any or all of \(r,x,y\), with arbitrary genuine incidence and order there. No upper-set equality involving \(r,x,y\) is needed. Under precisely this checkable whole-P gate, the fixed original pair \((s,W)\) is balanced, with \(1/3<\Pr(s<W)\le4/7\).
+
+The old twelve-mark geometry has genuine \(W,G\) cutoff C, and its s-side cutoff at the very next true exterior position (or the terminal endpoint). The new proof integrates C itself, rather than declaring equality of those genuine cutoffs or controlling a coordinate-gap ratio. Remaining outside labels, if any, have actual relations to either side as specified above. No appending hypothetical labels.
+
+### True same-measure integration
+
+Fix the actual exterior order and coordinates after reserving the thirteen named marks. Let \(T\) be the common true first exterior successor of \(C,z_2\), or terminal. Thus \(W,G,C\) and \(s,z_1,z_2\), as well as \(a,b,u,v\), are all below T. For fixed true \(a,b,u\) put \(M=\max(a,b)\), \(L=\max(M,u)\), \(d=L-M\), \(\ell=T-L\), \(A=L-a\). The s-arm volume is exactly \(\ell^3/6\). At fixed actual exterior and a,b, the r-side volume \(Q(u)\) of \(r,x,y\) (keeping their actual independent exterior upper windows and actual relation r before the children) is nonnegative and nonincreasing in u: all three are true above u and raising u shrinks the actual domain. Thus their earlier or later genuine cutoffs are kept without equating them to T. This factor is shared by every event below.
+
+Let \(t=G-L\). When W is late (\(W\ge L\)), W ranges over a true span of length \(t\); C, truly after G, has length \(\ell-t\); v, truly before G and after a, has length \(A+t\). When W is early (\(M<W<L\)), replace its factor t by d; G still waits for u and the hit \(s<W\) is impossible. Actual W-late and W-early volumes, organized by the two portions of v, are therefore
+\[
+\begin{array}{c|cc}
+ &\text{late W}&\text{early W}\\\hline
+ A\text{ term}&A\ell^3/6&A d\ell^2/2\\
+ t\text{ term}&\ell^4/12&d\ell^3/6.
+\end{array}
+\]
+They multiply the same \(\ell^3 Q(u)/6\). When v lies in the A portion, the true W arm after L is the chain \(W,G,C\) and the true s arm is the chain \(s,z_1,z_2\), so with late W, the exact s-first probability is \(1/2\). When v lies in the t portion, the W-arm has four marks and exactly two equal-volume internal orders (v then W or W then v, both then G,C). The probability W precedes s with W rank one or two equals \(4/7\) and \((4\cdot3)/(7\cdot6)=2/7\), respectively. Hence the late-W hit \(s<W\) has probability \(4/7\) in that portion. No early-W volume hits, so the upper bound \(4/7\) follows directly.
+
+For the lower bound, if \(u\le M\) there is no early W and both late ratios exceed \(1/3\). If \(u>M\), write \(A=(M-a)+d\) and \(\ell=T-M-d\). Inserting the s-arm factor, disregard its common fixed positive \(1/6\) while doing signed accounting. Use \(3N-Z\). The early-to-late ratios in the constant-A, \(A=d\), and post-L v entries are at most \(3/6,6/6,2/7\), respectively: the late benchmark densities on d are \(\ell^6,d\ell^6,\ell^7\), the actual \(Q(M+d)\) is nonincreasing, and \(d/\ell\) is increasing. The beta averages of \(d/\ell\) under \(\ell^k\), \(d\ell^k\) are \(1/k,2/k\), and any earlier true u trim also reduces these means. The comparisons follow by the covariance inequality and are under the same genuine exterior/head law.
+
+The constant-A term is thus nonnegative after early debt: its own late centered factor is \(3/2-1=1/2\). The most debt possible from \(A=d\) is \(1/2\) of its own late volume \(d\ell^6/6\). The post-L v term has margin at least \((5/7-2/7)\ell^7/12=\ell^7/28\), where the coefficients describe integrated masses against the same \(Q(u)\). In addition
+\[
+\int_{u>M} d\ell^6 Q(u)\,du\ \le\ \frac17\int_{u>M}\ell^7 Q(u)\,du
+\]
+by the same elementary beta expectation, benchmark \(\ell^7\), increasing \(d/\ell\). So the \(A=d\) debt consumes at most \(\ell^7/84\) in that common integral, strictly less than the \(\ell^7/28\) available. Restore a,b and all actual exterior orders. Every nonempty sector handles either pure positive \(u\le M\), or has the stated strict residual. This finishes a genuine one-earlier-slot result with no numerical gap assumption.
+
+### Genuine source-shaped examples (not a source reclassification)
+
+The thirteen-point example appends exact masks \(71,583,31,2079\) to the original nine. Its genuine \(K_v\) retains the two s-private marks while omitting G,C, which are above v; the marked raw prefix is unchanged under canonical naming. The displayed five-antichain persists and one valid cover is \((a,u,r,x),(b,W,G,C),(v),(s,z_1,z_2),(y)\). The real maximum incomparable degree is 9. Here \(Z=79520\), \(N(s<W)=37200\), \(N(b<a)=25760\), by the standard exact ideal recurrence, verifying true strict b-minority and the genuine inequality in this fixture.
+
+An actual fourteenth point can have mask 7775, above both C and \(z_2\), incomparable to each of \(r,x,y\). It gives genuinely different r-side cutoffs (r-side terminal; comparison arms share this actual later letter). The same chain cover extending the C chain works, \(\Delta=9\), and \(Z=111300,\ N(s<W)=51600,\ N(b<a)=36060\). C still strictly shortens W/G by one real exterior rank. These counts are not load-bearing proof certificates. The theorem covers the stated complete incidence, not every feasible exterior in the original cid317 entrance; no source grade.
