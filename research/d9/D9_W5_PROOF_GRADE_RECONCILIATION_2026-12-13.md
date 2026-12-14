@@ -808,4 +808,12 @@ The [complete score proof and native source replay](D9_C77_498_R8_CANONICAL_DOUB
 
 The [paper gap calculation and exact original receipt](D9_W5_NATIVE23_R2_CONCAVE_TRUE_GAP_PAPER.md) cover zero-based #23/r2 (cid24/r2, ordinal 111), the only alias of one active F key. The proof retains the literal 2:1:1 score. Adding one genuine last c-insertion position gives a decreasing sequence of signed increments, reducing the former 371 finite profiles to two analytic endpoints while respecting every genuine C prefix. The old zero-cutoff payments are exact paper dependencies and are unchanged. Neighbouring accepted r1/r3/r4/r5 are not counted. Tag/group `4ff2675ce56a0d37f6d132f9680e8bfe30709d462b689ac6b99ab423344d4c6c` / `27e2d7ee23b883fd0e7283660676abee716ac08ab0de5603522e6e980fe92fc6`.
 
-**Current exact grades:** paper **128,674 / 129,695 (99.21277%)**, 231,455 aliases; structured finite **511 / 668**; unclassified **510 / 643**; total non-paper **1,021 / 1,311**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,674 / 129,695 (99.21277%)**, 231,455 aliases; structured finite **511 / 668**; unclassified **510 / 643**; total non-paper **1,021 / 1,311**. Denominator unchanged.
+
+### December 14: C55 cid500/r1, the six original weighted comparisons
+
+The [paper proof](D9_W5_C55_CID500_R1_TRUE_D55_SIX_TERM_TRANSFER.md) covers the full phase-0, mode-0 continuation. The frozen original occurrence is cid500/r1 (zero-based record #499), literal `012345678`, with physical complete masks `(0,0,1,1,7,7,7,23,55)`. Its colex entries are `[[1,5],[4,1],[6,4],[9,6],[12,4],[15,3]]`. The complete normalized source replay yields one key and a single alias; tag/group SHA-256 `663b89f1d06e62366bffbed77e0a4c1e6c8bb2ec2ffd86dd226392c72ee8ea70` / `c931ede1b5e0103deeaeb76a4acdc253cb2ebbabf773e6bdf956a3e72dfaddd4` and original raw hash `f0664a7429cac9fd19f43174f09cfa482f8cde8f935548afe019933da2ab7bc1`.
+
+The prior active P and F sets have no intersection with this key, including the complete 622, 702 and 834 source cohorts. The historical 3466 continuation used a separate canonical-first finite proof and is not an active F entry. In the new proof complete canonical naming recovers the first two width-four first-point tests and leaves only a repeated complete D55 at the third test. The split true insertion gap of v and the disjoint signed tail sums handle this last case with unchanged weights. Net **U→P: one key, one alias**; no width-four or other C55 reference change.
+
+**Current exact grades:** paper **128,675 / 129,695 (99.21354%)**, 231,456 aliases; structured finite **511 / 668**; unclassified **509 / 642**; total non-paper **1,020 / 1,310**. Denominator unchanged.
