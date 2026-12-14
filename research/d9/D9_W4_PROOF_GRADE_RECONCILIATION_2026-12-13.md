@@ -677,4 +677,8 @@ The [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_
 
 The [all-alias source audit](D9_W4_TERMINAL_V_FIRST_EXISTING_THEOREMS_SOURCE_BINDING.md) certifies genuine exhaustion of the v-incomparability ideal on every reference. The fixed D5/D7 two-root theorem covers 15 keys/19 aliases without assuming the order of the two roots. The fixed D3/D5/D7 three-root theorem covers 3 keys/3 aliases: every actual nonroot of that ideal succeeds both required heads. Joint tagged key/alias digests `121bf789ede7e8b91980b9c76aa97e6d54aab477e52e0def41cb896574b0ae01` / `43995b5abc93f90433bac72dd6edaee94cdf3210579f0378a0dbe5c628a744af`. All were unclassified. These are not nonterminal z obligations.
 
-**Current exact grades:** paper **51,195 / 52,234 (98.01087%)**, 58,952 aliases; structured finite **313 / 384**; unclassified **726 / 902**; total non-paper **1,039 / 1,286**. Denominator unchanged.
+### December 14: two further terminal root patterns
+
+The [complete D3/D5 and D3/D7 source check](D9_W4_TERMINAL_V_FIRST_EXISTING_TWO_ROOT_D35_D37_SOURCE.md) gives 24 disjoint additional keys, each with a singleton alias, all formerly unclassified. True termination is the original whole (K_v) exhaustion, not a conditional zero cutoff. The fixed original orientation (v<W<S) is kept. Exact tagged and alias digests: `89bedc2afacf0460bc0c3dbb48f284dbaa89a34e69a2a343d1c5a043e95e17c6` / `aada6678dd16d41e60781bd2b15c29f4c9d08cc9de648221cbfd3263a968680d`. Together with the earlier D5/D7 and D3/D5/D7 applications, the exact new terminal coverage is 42 keys/46 aliases.
+
+**Current exact grades:** paper **51,219 / 52,234 (98.05682%)**, 58,976 aliases; structured finite **313 / 384**; unclassified **702 / 878**; total non-paper **1,015 / 1,262**. Denominator unchanged.
