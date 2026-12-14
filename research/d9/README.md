@@ -130,3 +130,5 @@
 In width five, [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) extends the same-law child-overlap method: the early negative section and its aligned contribution share one retained exterior order; each late child pays only with its own overlap. The separate (3,5) fork is not a consequence without more work.
 
 **按零坐标数分层的单调权比。** [有序插位的加权后缀判据](D9_ORDERED_INSERTION_ZERO_COUNT_SUFFIX_CRITERION.md)统一旧两点链应用：在固定真实内序且许可域向下封闭时，标记并删除一枚正坐标给出相邻层重数比较。参考层权是多重集的二项式计数；同一固定层评分对所有递减权均非负，当且仅当这些参考尾和均非负。保留各层的真实同隙次序及前缀限制；额外许可隙只改变参考层重数，不能自动把 D9 定理推到 D10。
+
+The [original-reference cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md) shows that existing V311 A and C theorems absorb 15 complete additional original obligations in each width. Compare original directions, not historical coefficients: a new positive fixed combination of the same original inverses excludes the reference without requiring the old score to agree. The [two final (3,5) three-leaf references](D9_W5_THREE_LEAF_OPPOSITE_PARENTS_ACTUAL_THIRD_CHILD_PAPER.md) also close the formal width-five three-leaf application of the same-law overlap method.
