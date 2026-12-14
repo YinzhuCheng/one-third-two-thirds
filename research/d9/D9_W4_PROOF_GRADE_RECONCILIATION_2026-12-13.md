@@ -715,4 +715,11 @@ The [native source tables](D9_W4_SATURATED_ONE_PRIVATE_EACH_Q_ONE_TWO_NATIVE_COV
 
 The same source crosswalk adds cid820/r1–4, one normalized key with four old-unclassified aliases. The six-roof case is genuine terminal. Any seventh roof must share both private parents or preempt the first printed 247 in canonical order, so its only seven-roof case is the reviewed q3 theorem. This is independent of the four previous ten-mark keys.
 
-**Current exact grades:** paper **51,316 / 52,234 (98.24252%)**, 59,107 aliases; structured finite **311 / 382**; unclassified **607 / 749**; total non-paper **918 / 1,131**. Denominator unchanged.
+**Preceding checkpoint:** paper **51,316 / 52,234 (98.24252%)**, 59,107 aliases; structured finite **311 / 382**; unclassified **607 / 749**; total non-paper **918 / 1,131**. Denominator unchanged.
+
+
+### December 14: complete original V312 (39,79) literal bank
+
+The [exact native source binding](D9_V312_39_79_COMPLETE_NATIVE_COVERAGE.md) confirms cid359/r3–r5 (ordinals 1298–1300): **three separate old structured-finite keys, three singleton aliases**. The canonical mode-zero entry retains the same genuine two-minimum/strict-minority conditions and real u<v<r directions. With an actual blocker, the D19 exclusion forces complete D23 and the anchored theorem gives the fixed reverse vu. Without a blocker, the fixed inequality 2δ(vu)+δ(rv)≥0 excludes strict forward majority on both arrows. The method does not use the recorded numeric term bank or redefine the literal. Earlier r1/r2 were already credited and are excluded. Tag/group delta SHA-256 `5ee95653ac42c8080d4cb861d180cec20b1ee00da9609d7a55b59ba9a0140ea0` / `abed9861028bf2dc1e20e4bf70e3114966efb71ebb13e3391e365430b0c1fa36`.
+
+**Current exact grades:** paper **51,319 / 52,234 (98.24827%)**, 59,110 aliases; structured finite **308 / 379**; unclassified **607 / 749**; total non-paper **915 / 1,128**. Denominator unchanged.
