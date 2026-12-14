@@ -644,3 +644,9 @@ The [complete audited restoration proof](D9_V311_C_TRUE_R_SUCCESSOR_FIXED_112_PA
 Net **+7 keys / 7 singleton aliases** in each width, all previously structured finite, native phase0/mode0 ordinals 228/230/244/248/250/261/265, literal `01234567`. Full key/alias SHA-256 `af1c5406171c33d2b2955560457316f476274cf5a741a2ee5ae2c104068481df` / `b68dae4e86ebd892e2640d9593e25b419001690a01190257da0cc5cb3d1ff64d`. This is disjoint from the completed V311 A group.
 
 **Current exact grades:** paper **51,119 / 52,234 (97.86538%)**, 58,869 aliases; structured finite **345 / 419**; unclassified **770 / 950**; total non-paper **1,115 / 1,369**. Denominator unchanged.
+
+### Terminal private roof: eight whole v-first obligations
+
+The [terminal-z source assembly](D9_W4_TERMINAL_Z_SATURATED_EIGHT_WHOLE_PAPER.md) joins the independently reviewed actual one-B and two-B-exception theorems to the previously reviewed cases of no, mixed, or serial unsupported labels. This covers every lawful continuation of the eight named width-four original references, including optional exterior counts and arbitrary actual support of C* within its true ordinary class. Branch selection is by genuine comparisons in P, not by word. Exact **+8 keys / 8 singleton aliases**, all previously unclassified: cid984/r1,r2,r3; cid986/r1,r2,r3; cid992/r1; cid993/r1. Delta key/alias SHA-256 `6e5689fde25fcafe2722cc0f5edc7cf3b08000b0c9676201658d21ddebf76ea8` / `ce42b34572c31783dec754df04cf845c26a2340df559053a0396213b3f0b4bc6`. No credit for the nonterminal-z branch (including cid988/r1,r2), and no width-five promotion.
+
+**Current exact grades:** paper **51,127 / 52,234 (97.88069%)**, 58,877 aliases; structured finite **345 / 419**; unclassified **762 / 942**; total non-paper **1,107 / 1,361**. Denominator unchanged.
