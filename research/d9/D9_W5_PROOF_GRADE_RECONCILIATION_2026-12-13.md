@@ -728,4 +728,11 @@ The [signed roof-bank proof](D9_W4_NATIVE_227_R1_R2_ROOF_BANK_PAPER_2026-12-10.m
 
 The nearby #353 r2 inequality is not transferred: its width-four proof needs at least one zero cutoff among the marked 3,6,7,8. At the actual width-five cid354/r2 entrance, full masks `(0,0,1,1,3,7,23,39,55,55,9)` admit first retained label 9 (mask 55) incomparable with all four, true antichain (3,6,7,8,9), maximum degree eight, and exact extension count 9990, with 3240 b-first. Thus the width-four premise may fail without refuting the fixed comparison itself.
 
-**Current exact grades:** paper **128,647 / 129,695 (99.19195%)**, 231,425 aliases; structured finite **532 / 691**; unclassified **516 / 650**; total non-paper **1,048 / 1,341**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,647 / 129,695 (99.19195%)**, 231,425 aliases; structured finite **532 / 691**; unclassified **516 / 650**; total non-paper **1,048 / 1,341**. Denominator unchanged.
+
+
+### December 14: complete original V312 (39,79) literal bank
+
+The [exact native source binding](D9_V312_39_79_COMPLETE_NATIVE_COVERAGE.md) confirms cid359/r3–r5 (ordinals 1298–1300): **three separate old structured-finite keys, three singleton aliases**. The canonical mode-zero entry retains the same genuine two-minimum/strict-minority conditions and real u<v<r directions. With an actual blocker, the D19 exclusion forces complete D23 and the anchored theorem gives the fixed reverse vu. Without a blocker, the fixed inequality 2δ(vu)+δ(rv)≥0 excludes strict forward majority on both arrows. The method does not use the recorded numeric term bank or redefine the literal. Earlier r1/r2 were already credited and are excluded. Tag/group delta SHA-256 `5ee95653ac42c8080d4cb861d180cec20b1ee00da9609d7a55b59ba9a0140ea0` / `abed9861028bf2dc1e20e4bf70e3114966efb71ebb13e3391e365430b0c1fa36`.
+
+**Current exact grades:** paper **128,650 / 129,695 (99.19426%)**, 231,428 aliases; structured finite **529 / 688**; unclassified **516 / 650**; total non-paper **1,045 / 1,338**. Denominator unchanged.
