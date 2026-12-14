@@ -661,4 +661,8 @@ The [fixed three-comparison proof](D9_V311_D11_TRUE_THIRD_FIRST_SUPPORT_UNIT_THR
 
 The [exact true T restoration](D9_V311_D15_T37_FIXED_THREE_RESTORATION_PAPER.md) preserves all three unit comparisons. T has at most five genuine exterior predecessors in any retained word because of its four fixed marked incomparables. Its actual first-position donor gives at least 60 and the remaining true initial-prefix tails need at most 45. This independently verified proof joins exact ord382/383, cid119/r3,r4, mode0 phase0, literals `01234576` and `01234567`, singleton normalized keys, previously structured finite. **+2 keys / 2 aliases** in each width. The exact six-key roster audit supplies their complete native aliases; neither T39 nor S7 is credited here.
 
-**Current exact grades:** paper **51,131 / 52,234 (97.88835%)**, 58,881 aliases; structured finite **341 / 415**; unclassified **762 / 942**; total non-paper **1,103 / 1,357**. Denominator unchanged.
+### December 14: two further V311 unit-three obligations
+
+[S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) preserves the original three unit comparisons and the true eighth label. The signed integral is strictly positive on each of the three actual first-support branches. The exact source join covers ord294/296 (cid90/r2 and cid91/r2), two old structured-finite keys and two singleton aliases. Key digest `afd3faa38e1a2d7310995b18aa27348de150348ac52503549c7b39ca2075218c`; alias digest `6efd4d304433746bd8766ce6e3f407677a3823791ccb98112d3089dbf34cf6c0`. No overlap with D11 or D15.
+
+**Current exact grades:** paper **51,133 / 52,234 (97.89218%)**, 58,883 aliases; structured finite **339 / 413**; unclassified **762 / 942**; total non-paper **1,101 / 1,355**. Denominator unchanged.
