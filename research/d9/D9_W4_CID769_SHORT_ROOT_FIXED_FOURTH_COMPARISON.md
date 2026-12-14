@@ -67,3 +67,51 @@ In the k2 debt case let \(D\) be the sum of the negative parts of the two K5 p4 
 R_7-4\max(D-R_6,0)\ \ge\ 5991 .
 \]
 Its lower endpoint is actual first weak H-free and second requiring only r, no optional s on either: D=13362, R6=4515, R7=41379. This aggregation is the already proved exact same-P donor over at most four possible b, not a cross-support comparison, and its reserve count is fixed even when there are additional strong exteriors (their held eligibility and literal ordering are preserved). This discharges all genuinely possible debts in normal-first; C*-first is separately analytic. Hence this covers the ENTIRE genuine t0, C*>z branch of the pinned cid769/r1 actual (3,1,1) q1 core at a single fourth bank as a structured-finite candidate. No other source orientation, t1, C* missing z, q0 or grade traffic follows.
+
+## The true (X_1<C^*) orientation, still with (C^*>z)
+
+The same proof grade applies after this transfer: paper for weak ideals in the roots, structured finite for arbitrary weak ideals. The opposite relation to z is not treated here.
+
+Keep the actual native T=0123456789 and H7 core \((0,0,1,1,7,7,23,23,39,87,1015)\) with original r4,s5,z8, L3=9, actual last common M10 above the entire roof. Here comparable true B-only \(X_1<X_2\), \(C^*>z\), \(X_1<C^*\parallel X_2\) (actual **type 1**, not merely a C*-first order choice); every ordinary normal truly above X2. Poset is genuine D9 width4. Use same original fixed centered bank
+\[
+(13/2)\delta_U+\delta_V+(3/5)\delta_S+(1/10)\delta_J,\qquad
+U=u<b,\quad V=v<u,\quad S=s<r,\quad J=[9<8].
+\]
+The source literal and named original J are not altered by the true exception type.
+
+## True normal-first: exact old counts and unchanged donors
+
+An actual first ordinary normal follows both true B labels. If C* is later than that normal, then \(X_1<C^*\) is automatically satisfied, even in the same physical gap: X1 before first ordinary normal before C* is its genuine literal order. Fixing, restoring, or moving roofs does not change that chronology. Thus the entire ordinary true conditional counts are identical, not just bounded by the t0 ones. The q1 z degree permits at most two actual weak normals, same as in t0; as before any such normal is genuinely incomparable with C* (the direction C*<Y would transmit z, and Y<C* would transmit X2). No new exterior chronology or optional weak support is inferred.
+
+Accordingly the old exact same-P lift across K5,K6,K7 applies: a K5 p4 debtor with two early weak normals has raw9 next and actual M last at physical H6,H7, raw9 truly spends eight incomparable labels and permits only one held strong exterior before it, while at most four strong exteriors can precede M. Move 9 earlier for each actual common b to the distinct K6 book, then M earlier for the once-counted K7 book. Those target literal sequences still put both Bs before their true first ordinary normal and C* later, so their type-1 constraint stays satisfied. The donors were all normal-first from the start; they cannot now claim exceptional-first mass. Thus every exact budget down to the tight 1527 analytic margin (or the 5991 structured arbitrary-weak scalar margin) is unchanged; as proved in the main theorem and its structured appendix above.
+
+## True C*-first: exact deleted j=1 chain words
+
+At C* physical roof gap n and first actual ordinary normal's gap m≥n (authentic endpoint7 if absent), the exact preceding t0 head at alpha=13/2 is
+\[
+A=\binom{m+3}{2},\quad B=\binom{m+3}{3}-\binom{m-n+3}{3},\quad
+G_0=\tfrac{21}{2} A-3B-\tfrac{27}{2}(m+3),\quad
+W_0=8A+3B+3(m+3).
+\]
+There are \(j'=1,2,3\) possible initial chain prefixes \(v<X_1<X_2\) before C* in true literal order. Genuine \(X_1<C^*\) removes EXACTLY the \(j'=1\) sector, including when C* and X1 share a physical gap and the forbidden order is C*-then-X1 (the reverse order remains counted). In that sector X1 and X2 had \(R=\binom{m-n+2}{2}\) real weakly ordered placements from gap n through m, and the earlier head has ordinary signed weight \(\alpha+4-3n=21/2-3n\), unsigned mass \(8+3n\) per placement. Thus the exact head, including all legitimate equal-gap orders, is
+\[
+G_1=G_0-(21/2-3n)R,\qquad W_1=W_0-(8+3n)R .
+\]
+This is a deletion of real t0 head completions conflicting with the actual X1 edge, not a crude deletion of an entire observed gap. Its signed component changes sign at n4, which is why just saying "only removed positive mass" would be invalid.
+
+Since C*>z, it is the first genuinely z-needing exterior in this sector. All other actual normals are later, even if some are weak and tied in its physical gap. Their actual eligibility as held labels is pair-independent since s,z both precede C*. For n≤5 the real root prefix is \(0\le i\le j\le t=n-2\), and keep each true eligible tau order individually: a strong exterior at n≤5 may select only some tau orders via true private support. Its worst J threshold is p4 (p3 can only improve a nonnegative J coefficient). The scaled bound is then
+\[
+10M_t G_1+(6A_t-M_t) W_1,\qquad
+M_t=(t+1)(t+2)/2,\quad A_t=(t+1)(2-t/2).
+\]
+For t=0,1,2,3 the mass coefficients \(6A_t-M_t\) are \(11,15,12,2\), all positive. Expanding the exact G1 for fixed n2..5 gives diagonal (6,18,51/2,51/2) and affine slopes in m respectively (9,21/2,9,9/2), so all genuine such curves are positive. This verifies each true tau order without invoking a fabricated common early-cutoff weight.
+
+For n≥6, every held exterior gap is at least6, so genuine H qualification is identical in all three actual tau orders (the entire six private/root roofs are present); M's required presence is tested at 7 only, as before. At t4 keep the three true tau orders (6,9,7),(6,7,9),(7,6,9), which yield literal fixed J thresholds 3,4,4 respectively. Hence total scaled score is \(450G_1+12W_1\) by the same honest root incidences, not changed J. The only physical pairs (n,m)=(6,6),(6,7),(7,7) give:
+\[
+(G_1,W_1)=(15,538),(12,660),(-9,718),\qquad
+450G_1+12W_1=13206,13320,4566.
+\]
+At the final pair G1 negative but the genuine fixed J surplus pays. Thus all C*-first words sign, without using a K5 donor.
+
+Combining the two actual chronological sectors proves this t1 branch at the same bank. If the true weak H ideals are all contained in {r,s}, the normal-first proof is purely analytic, so the whole mathematical gate is analytic. If not, only the previous explicit short rank certificate remains structured finite, with the identical signed t1 head proof above. This does not cover C* missing z, the q0 native possibility, or any full original native key by itself.
+Genuine scope witness (not a negative score): append `(11,2059,2495,6159,22543)` to the pinned core. C* mask2495 is the earlier actual 447 plus true X1 predecessor (bit11), still incomparable with X2, requires z and raw7 but not raw6 or raw9. Both weak normals H-free in a chain. Exact transitively closed D9 width4 counts ((N,U,V,S,J,N_{b<a})=(786588,256716,299640,277038,261288,224436)), centered ((-16440,112332,44526,-2724)), fixed score (159576/5=31915.2). Strict b minority, and J on its own is genuinely negative. This calibrates the new t1 head under early strong support that need not include the full r arm.
