@@ -71,3 +71,18 @@ C={}&(-408,204,-2148,-1536,2244,462,-390,-1554,-2094,-804,-2634,-2229,501).
 \end{aligned}
 \]
 The combination \(8A+16B+7C\) is strictly negative in every coordinate. When the exactly width-five padding is used, take coefficient \(8/120\) on its row. A nonzero nonnegative bank valid everywhere on this designated-child domain is therefore impossible. The argument does not forbid a branch based on the actual number or successor sets of bare children, a fixed ninth comparison, or a direct balanced pair. It proves no source grade change.
+
+
+## Unique bare child: no choice among the actual successors of F suffices
+
+In the order \((a,b,u,v,r_0,r_1,r_2,E,F,Y,X,P,Q,H)\), take the following complete strict predecessor masks (zero-based bits):
+\[
+(0,0,1,1,7,7,7,23,11,267,247,47,2095,287).
+\]
+The masks are transitively closed. The actual \(E\) is the unique point with complete mask 23. The only strict successors of \(F\) are the two incomparable points \(Y,H\), with \(D(Y)\subsetneq D(H)\). Thus each is a minimal actual successor of \(F\); requiring the smaller downset selects \(Y\), not a new candidate. The maximum incomparability degree is nine. The antichain \((r_1,r_2,E,Y,H)\) and chain cover \((a,u,r_0,E,X),(b,r_1,P,Q),(v,F,Y),(r_2),(H)\) prove exact width five. An original linear extension can put \(r_0,r_1,r_2\) first among the three roots in that order, then \(E\). The exact \(b\)-first count is \(79282\).
+
+The ideal recurrence gives \(Z=279934\) and
+\[
+N(E<F)=69822,\qquad N(E<Y)=188320,\qquad N(E<H)=204018.
+\]
+Hence \(E,F\) is below the balanced band in the displayed direction, while both \(E,Y\) and \(E,H\) are above it. A rule that always compares \(E\) to \(F\) or to one of \(F\)'s actual minimal successors cannot close the unique-\(E\) family. This does not refute the [shared-cutoff endpoint lemma](D9_TWO_THREE_CHAINS_FIXED_ENDPOINT_COMPARISON_PAPER.md), or a rule using other labels or a mixture of several fixed comparison events. Complete original-alias source binding is separate; no new proof grade is claimed.
