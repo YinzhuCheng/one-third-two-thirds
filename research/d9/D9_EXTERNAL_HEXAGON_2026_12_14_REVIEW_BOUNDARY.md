@@ -1,0 +1,18 @@
+# External papers on December 14: deadline interfaces and verification boundary
+
+These are two distinct external papers, separate from Chiang's exact-width-three/four route. This note records the primary document statements and one concrete comparison, not independent verification of either paper, a judgment about global validity, or a D9 paper-grade change.
+
+| Version pinned | Statement in the primary record | Verification boundary |
+| --- | --- | --- |
+| [Early prefixes and conditional insertion, 2612.02085v1](https://hexagonmath.org/2612.02085v1) | Proposed computer-assisted proof for all finite nonchains, inclusive \(1/3\)–\(2/3\). The contributor disclaims mathematical credit and credits GPT Astra 6.3 with Swee Hong Chan's strategy. | Publisher records no human understanding of parts; the manuscript states that its mathematical reductions need review. The [publisher source listing](https://hexagonmath.org/src/2612.02085v1/files) currently shows only the root TeX (hash prefix ac2078033a2410f0). The paper names companion notes, integer witnesses and checker programs; their replay and the full mathematical coverage have not been independently checked here. |
+| [Bai–Chan, A finite roadmap, 2612.01981v2](https://hexagonmath.org/2612.01981v2) | Claims widths at most five and at least thirty; separately gives a conditional finite reduction for widths six through twenty-nine. | Authors say the conditional reduction (Theorem 1.2) was human-checked, unlike Theorems 1.3 and 1.4. The [publisher source listing](https://hexagonmath.org/src/2612.01981v2/files) currently shows only the root TeX (hash prefix c82d00610bb96e48). Certificate acceptance and the independent coverage pass are different obligations; the diagnostic options do not stand in for them. |
+
+In [the first paper's original TeX](https://hexagonmath.org/api/v1/works/2612.02085v1/source?path=balancev2.tex), a deadline is the first actual exterior-successor index after conditioning on one literal exterior order (or the final gap). If a fixed named block of length \(r\) is placed among \(z\) slots, its exact multiplicity is \(\binom{z+r-1}{r}\), with the usual empty-block convention. The same block calculation averages rank increments using uniform weak compositions of the separating exterior positions. This is a genuine outside analogue of the project's cutoff vector; it is not a correspondence between source keys.
+
+The distinction in naming can be tested on a genuine width-four cid769 completion:
+\[
+(0,0,1,1,7,7,23,23,39,87,11,1035,1023,5119,3087,19471,52671).
+\]
+The exact uniform-extension total is 677103. The first seven labels in strictly increasing mean rank, read by the original physical indices, are \(0,1,2,3,4,10,5\) (no ties); their recalculated masks are \(0,0,1,1,7,11,7\). Thus even for a lawful completion of our canonical ten-label opening, the publication's mean-rank opening \(0,0,1,1,7,7\) need not be the corresponding prefix. This is a naming comparison on one input, not a purported test of the claimed counterexample reductions.
+
+For a useful replay, track named source files and mathematically admitted hypotheses separately: first validate true labelled insertion weights, including tied and empty deadline blocks; then check all exact arithmetic plus branch coverage. [The Bai–Chan TeX](https://hexagonmath.org/api/v1/works/2612.01981v2/source?path=finite-roadmap_v7.tex) also distinguishes testing an integer certificate from traversing the coverage graph with accepted headers. A publication claim, verified arithmetic on a single row, a complete replay, and an accepted project paper-key are four different evidence states.
