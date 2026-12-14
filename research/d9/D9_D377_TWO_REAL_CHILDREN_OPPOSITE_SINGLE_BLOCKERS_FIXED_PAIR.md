@@ -318,3 +318,139 @@ On the true square \(a,b\le L=u\), \(\int Ad^2=7L^5/60\) and \(\int d^3=L^5/10\)
 ### Exact nonempty native-shaped controls
 
 Append \(71,583,31,1615\) to the nine raw masks, or use \(27\) instead of \(31\). The first has \(Z=66184,N(s<W)=40800,N(b<a)=21352\); the second \(Z=66534,N(s<W)=40800,N(b<a)=21492\). Both have degree nine and true width five by the marked antichain and chains \((a,u,r,x),(b,W,G),(v),(s,z_1,z_2,C),(y)\). Their genuine \(K_v\) contains \(z_1,z_2\) but omits G and C because of actual v support. Literal full canonical naming keeps the nine-mask prefix: the initial other two children remain the actual raw39's, before the available raw71, and r is preferred before s because its true private children give raw39 rather than raw71. The fixed literal reference on the core remains unchanged. Dropping actual v from \(D(C)\) gives mask 1607 and degree 10, not a D9 counterexample or valid D9 simplification. Exact control counts used the ideal recurrence and are not proof signs. No native ledger credit.
+
+
+## Both private stoppers, with independent genuine late intervals
+
+The actual nine-mark cid317 core \((a,b,u,v,W,r,s,x,y)\) has full predecessor masks \((0,0,1,1,3,7,7,39,39)\). Extend to the actual fourteen-mark lower ideal, in physical order
+\[
+(a,b,u,v,W,r,s,x,y,z_1,z_2,G,C_w,C_s),
+\quad (0,0,1,1,3,7,7,39,39,71,583,31,2079,1615).
+\]
+Thus \(G\) has the full D31 \(a,b,u,v,W\) parents, \(C_w\) has only \(D(G)\cup\{G\}\) as strict predecessors, and \(C_s\) has only \(D(z_2)\cup\{z_2,v\}\). The stoppers are truly mutually incomparable with no cross side arm edges. Assume D9 and require every remaining real exterior to be above both \(G\) and \(z_2\), but **not** necessarily above either stopper. The fixed original pair \(s,W\) satisfies
+\[
+1/3<\Pr(s<W)<2/3
+\]
+in this entire stated subfamily, including genuinely different and even reversed true stopper cutoff orders. No native coverage claim follows for continuations that fail the displayed true outside condition.
+
+### Genuine cutoff budget, and its limit
+
+Each x/y already misses exactly \(v,W,s,\text{other child},z_1,z_2,G,C_w,C_s\), all nine. Hence every actual exterior is above both children (none can precede a marked label in a true ideal), therefore above r. Likewise v already misses \(b,u,W,r,s,x,y,z_1,z_2\), all nine, and W already misses \(u,v,r,s,x,y,z_1,z_2,C_s\), all nine. Thus every real exterior lies above v and W as well. This does **not** force membership in the true upper set of either stopper. The condition above G and \(z_2\) ensures a shared cutoff T for all twelve non-stoppers, at the actual first exterior, or terminal. It is a distinct genuine whole-P condition, not inferred from D9 alone. The true cutoffs \(T_w,T_s\) of \(C_w,C_s\) may range separately from T to terminal.
+
+### Joint law with both physical stopper marks below T
+
+Fix the real exterior word and coordinates as well as \(a,b,u\). Put \(L=\max(a,b,u)\), \(M=\max(a,b)\), \(\ell=T-L\), \(d=L-M\), \(A=L-a\). The r/x/y volume \(Q(u)\) under the common cap is \(\ell^3/3\); the proof only needs it nonnegative and nonincreasing as u increases while a,b are fixed. Holding v before or after L, count the true late-W two chains A=\((W,G,C_w)\) and B=\((s,z_1,z_2,C_s)\).
+
+When v is before L, the late-W literal words count \(35\) and the hits \(s<W\) count \(20\). When v is after L, v must occur before G and before \(C_s\). Start with \(280\) interleavings of the two chains and a singleton v. There are \(140\) with G before v (internal A/v order may place v on either side of \(C_w\)), and \(56\) with \(C_s\) before v (B extended by v). In their intersection v is either last, giving \(35\), or followed only by \(C_w\), giving \(15\). Thus \(Z=134\). For the hit the corresponding quantities are \(160,70,35,20,10\), restricting the first arm letter to B in each calculation. Hence \(N=85\).
+
+For W early, its true span is d and there are no hits. The remaining A chain has only \(G,C_w\); v-before-L yields \(15\) shuffles. For v-after-L there are \(105-70-21+(15+5)=34\), with the same two terminal alternatives in the intersection. Thus the both-early-stop table, multiplied by the genuine \(Q(u)\), is
+\[
+\begin{array}{c|cc|c}
+ &Z(W\text{ late})&Z(W\text{ early})&N(W\text{ late})\\\hline
+v<L&A\ell^7/144&A d\ell^6/48&20 A\ell^7/7!\\
+v>L&134\ell^8/8!&34 d\ell^7/7!&85\ell^8/8!
+\end{array}
+\]
+The late-W hit ratios \(4/7,85/134\) are both below \(2/3\), so the reverse sign holds in every actual sector.
+
+For the lower sign, write \(A=(M-a)+d\) when \(u>M\); when \(u\le M\) the W-early mass vanishes, and both rows are positive. At fixed actual a,b, integration of the u-late sectors has early/late beta ratios bounded by \(3/7,6/7,34/134\) in the constant-A, \(A=d\), and v-after-L pieces, respectively. The respective late benchmark densities on \(d\in(0,T-M)\) are \(\ell^7,d\ell^7,\ell^8\); multiplying by the nonincreasing genuine \(Q(u)\) can only decrease the average of \(d/\ell\). Any earlier real cut in u would only decrease these averages as well. The late centered scores are \(5/7\) in the A piece and \(121/134\) in the v-after-L piece. Thus the constant-A piece pays its own debt; \(A=d\) can owe at most \(1/7\) of its late mass \(d\ell^7/144\). On this same r-side law \(\int d\ell^7 Q\le(1/8)\int\ell^8Q\), again by beta and monotone reweighting. That debt is at most \(5/40320\) times the common \(\int\ell^8 Q\), versus \(87/40320\) from the already self-paid v-after-L piece. This is strict whenever the sector is nonempty. Restore a,b; the proof holds at each fixed actual exterior simplex.
+
+### The two independent actual late spans
+
+Now do not require either true stopper to be below T. Partition their real coordinates by \(C_w<T\) or \(C_w>T\) and \(C_s<T\) or \(C_s>T\). If a stopper is past T, its sole independent remaining integration is its real span \(\Theta_w=T_w-T\) or \(\Theta_s=T_s-T\). All its actual predecessors are already below T and no other retained point is its successor. The stoppers are incomparable, so the two independent late spans contribute their product, including both genuine relative orders where applicable. The true cutoffs and spans are fixed by the same held exterior; they are not proxy lengths or assumed equal.
+
+In the both-early sector use the previous paragraph. In the \(C_s\)-late sector the early volume is exactly the genuine W-primary-stopper calculation with r/x/y retained and no s-stopper below T, times \(\Theta_s\). In the \(C_w\)-late sector it is the genuine s-primary-stopper calculation with v supported at \(C_s\), times \(\Theta_w\). In the both-late sector it is the base common-cutoff calculation with D31 G and two private s-chain points, times \(\Theta_s\Theta_w\). These uses are restrictions of the earlier conditional integrals to the actual physical sector; they do not claim comparison probabilities on a poset obtained by deleting marks. Each prior paper proves both signs after restoring the complete heads at the given fixed exterior cutoff T; therefore the factors fixed by this very exterior order can be multiplied without a change of law. Exact earlier conditional proofs:
+- W primary: the preceding proof
+- s primary: the preceding proof
+- neither: the preceding proof
+
+Summing these four disjoint physical sectors and then restoring the actual exterior proves both signs for the same fixed pair. There is no adaptation to which of the real stopper cutoffs comes first.
+
+### True native-shaped controls and scope stop
+
+The fourteen-mark fixture has \(Z=203580,\ N(s<W)=108150,\ N(b<a)=65820\), exact W5 and degree9. A chain cover is \((a,u,r,x),(b,W,G,C_w),(v),(s,z_1,z_2,C_s),(y)\), with the original five-antichain witnessing equality. Genuine \(K_v\) contains \(z_1,z_2\), and omits \(G,C_w,C_s\) because of v support; the literal nine-point prefix is unchanged. Append the two genuine incomparable outside masks \(8191,12287\) to allow different actual stopper limits: the first is above all fourteen except \(C_s\); the second above all except \(C_w\). Both are above G and \(z_2\). The same chain cover can append the first to the W-arm chain and the second to the s-arm chain. Degree remains 9, with \(Z=552864,\ N(s<W)=294300,\ N(b<a)=178752\). Both relative orders of the two exterior limits are real.
+
+For a true scope boundary, append instead a single outside mask \(6591\), truly above \(C_w\) and both x,y but incomparable to \(z_1,z_2,C_s\). This is genuine D9 (same W-side chain cover), \(Z=314880,\ N(s<W)=156004,\ N(b<a)=101880\); it is **not** a counterexample to balance, but proves that the shared **core T** gate is not forced by D9 even with both stoppers. It is not covered by the stated theorem. These sample exact counts use the ideal recurrence, not proof signs. No native source grade.
+
+
+## The true 6591 continuation: s-prefix constraints and a joint four-sector proof
+
+### Whole-poset gate
+
+The fourteen named marks have physical order
+\[
+(a,b,u,v,W,r,s,x,y,z_1,z_2,G,C_w,C_s)
+\]
+and full strict predecessor masks
+\[
+(0,0,1,1,3,7,7,39,39,71,583,31,2079,1615).
+\]
+Thus \(G\) has the full D31 parents \(\{a,b,u,v,W\}\); \(C_w\) follows \(G\) with no new predecessors; \(C_s\) follows \(z_2\) and \(v\); and \(C_w,C_s\) are incomparable.
+
+Adjoin one fixed real \(P\) and require that the resulting fifteen marks form an actual lower ideal. Its complete strict predecessor set is mask \(6591\) plus the first \(p\) physical labels of the true chain \(s<z_1<z_2\), where \(p=0,1,2\). The masks are respectively \(6591,6655,7167\). The base mask contains \(C_w,x,y\) and all their predecessors; \(P\) need not follow \(s\) and never follows \(z_2,C_s\). In particular \(P,C_s\) are truly incomparable. Every remaining actual exterior is required to follow \(C_w,z_2\), but may be genuinely incomparable with \(P\), with \(C_s\), or with both. Assume D9. Then the fixed pair \(s,W\) obeys
+\[
+1/3<\Pr(s<W)<2/3
+\]
+in the original uniform linear-extension law. No choice of comparison or price depends on a remaining word.
+
+In the fourteen-mark lower ideal, each of \(x,y\) has already used nine true incomparable marks: \(v,W,s\), the other printed child, \(z_1,z_2,G,C_w,C_s\). Every later mark must follow both children and therefore follow \(r\). The analogous saturated labels \(v,W\) are also below every later mark. Together with the actual outside requirement above \(C_w,z_2\), this gives a genuine common cutoff \(T\) for the thirteen marks omitting \(C_s,P\): the first remaining exterior coordinate, or terminal. The actual cutoffs of \(P,C_s\) can be different and no earlier than \(T\). Neither the requirement on every remaining exterior nor the possible ordering of stopper cutoffs is assumed from D9 alone.
+
+### Joint four-sector split
+
+Hold the complete actual exterior order and coordinates. Split the two fixed real labels \(P,C_s\) simultaneously at the same \(T\). If one is above \(T\), all its actual predecessors are already below \(T\); it contributes only its actual late span \(\Theta_P\) or \(\Theta_s\). For two late labels use the product of these spans, because the two are truly incomparable and both genuine relative orders are retained. The weights are determined by this one held exterior and may be zero.
+
+If \(P\) is late, its genuine \(s\)-prefix predecessor condition is automatically met since \(p\le2\) and \(z_2<T\). The \(C_s\)-early sector is then the already established both-private-stopper common-\(T\) kernel, and the \(C_s\)-late sector uses the already established W-primary-stopper kernel. These earlier arguments establish strict signs with true heads integrated at fixed exterior and \(T\), so the common late span factors can multiply them without changing the sign:
+- both private stoppers: [Both private stoppers](#both-private-stoppers-with-independent-genuine-late-intervals) (its both-early kernel);
+- W-primary stopper: the preceding proof
+
+It remains to treat \(P<T\) with each of the two genuine \(C_s\) sectors. Put \(b=4\) if \(C_s<T\), so all of \(s,z_1,z_2,C_s\) are below \(T\); put \(b=3\) if \(C_s>T\), so only \(s,z_1,z_2\) are below \(T\) and the sector carries the constant true factor \(\Theta_s\). In the latter sector \(v<C_s\) is true automatically. In the former it remains an active true requirement.
+
+### Exact shuffle identities when \(P<T\)
+
+The symbol \(b\) here denotes s-arm length, not the physical minimum named \(b\) in the core. In the head calculation write \(L=\max(a_{\rm head},b_{\rm head},u)\), \(M=\max(a_{\rm head},b_{\rm head})\), \(A=L-a_{\rm head}\), \(d=L-M\), and \(\ell=T-L\). The W-arm length is \(a=3\) for W late (the length-three chain \(W,G,C_w\)) and \(a=2\) for W early (remove \(W\), whose true earlier span is \(d\)). W early never hits \(s<W\).
+
+Write \(c\) for the count of s-arm marks strictly before the actual \(P\). The genuine constraints are precisely \(p\le c\le b\); this is not a sum where the \(s\)-prefix dependence has been deleted. Before P all \(a\) W-arm marks, the three Roof marks \(r,x,y\), and the s-prefix of length \(c\) interleave. P then occurs and the remaining s-chain tail is fixed. The Roof order has two real versions, since \(x,y\) both follow \(r\) and are incomparable. P is a true named terminal of this prefix.
+
+- **\(v<L\).** The literal word count is twice the multinomial \(\binom{a+3+c}{a,3,c}\). For W late, the hit fraction is \(c/(a+c)\), since the first letter of the W/s two-arm merge must be in the s-arm. The v-before-\(L\) span is \(A\).
+- **\(v>L\), not \((b,c)=(4,4)\).** Either \(C_s\) is late or follows P, so the only effective v deadline in the prefix is before G. There are \(a-1\) actual places for v in the W-arm before G. Put \(q=a+1+c\). The count is
+\[
+2(a-1)\binom{q+3}3\binom q{a+1}.
+\]
+For W late, W has rank 1 or 2 in that enlarged chain, each with equal multiplicity. Thus the hit fraction is
+\[
+1-\frac12\left(\frac{a+1}{q}+
+\frac{(a+1)a}{q(q-1)}\right)\qquad(a=3).
+\]
+- **\(v>L,\ b=c=4\).** Both actual G and \(C_s\) are before P. Use the literal unroofed both-stopper counts \((Z,N)=(134,85)\) for W late, and \((34,0)\) for W early. The former comes by inclusion–exclusion on v missing both deadlines: total \(280-140-56+(35+15)\), hits \(160-70-35+(20+10)\). The latter is \(105-70-21+(15+5)\). Insert the actual Roof word into this complete prefix with multiplier \(2\binom{a+8}{3}\).
+
+These counts concern fixed symbolic mark-order gates, not an enumeration of arbitrary profiles or a reuse of the old D377 sign table. In particular the same post-v placement accounts for G and \(C_s\) only once.
+
+### Restoring the real heads
+
+Let \(n=b+7\), the number above \(L\) other than v when W is late. For the four contributions in order (late-W/pre-v, early-W/pre-v, late-W/post-v, early-W/post-v), the powers of \(\ell\) are \(n,n-1,n+1,n\), divided by their factorials. The associated factors \(A,dA,1,d\) integrate at a fixed \(L\) over genuine head domains to
+\[
+\frac56L^3,\quad\frac5{24}L^4,\quad\frac32L^2,\quad\frac13L^3,
+\]
+respectively. Indeed if \(u\le M\) the nonempty sector has physical \(b_{\rm head}=L\), \(a_{\rm head}<u<L\), and \(d=0\); if \(u=L\), both physical head minima range freely in \([0,L]\). These are all genuine domains because the heads lie before the common true \(T\). After integrating \(L\), the four coefficients are therefore \(5,5,3,2\) times a single common \(T^{n+4}/(n+4)!\), besides the actual late-\(C_s\) factor when \(b=3\).
+
+Summing the displayed multinomial identities over \(p\le c\le b\) yields the following six exact joint pairs in that common positive normalization:
+\[
+\begin{array}{c|c|r|r|r|r}
+b&p& Z&N(s<W)&3N-Z&2Z-3N\\\hline
+4&0&314880&156004&153132&161748\\
+4&1&314080&156004&153932&160148\\
+4&2&308160&154646&155778&152382\\
+3&0&111300&47854&32262&79038\\
+3&1&110500&47854&33062&77438\\
+3&2&104580&46496&34908&69672
+\end{array}
+\]
+Both signs are strictly positive on each actual nonzero sector under the one held exterior measure. Summing the four disjoint physical sectors and restoring the exterior gives the stated whole-P pair theorem. An earlier computed common-cap kernel is applied inside its exact conditioning law, not after deleting a genuine mark from the poset.
+
+### True examples and scope
+
+The fifteen-mark continuation \(P=6591\) has exact \(Z=314880\), \(N(s<W)=156004\), \(N(b_{\rm head}<a_{\rm head})=101880\); it has genuine width five and degree nine. It is outside the earlier both-stopper shared-core gate because this real \(P\) misses \(z_2\). In the current statement it is the actual extra mark and its real z-chain dependence is retained.
+
+A further genuine exterior mask \(8191\) after this \(P\) is truly above \(C_w,z_2\) and incomparable with \(C_s,P\), giving independently available late spans for the latter. The true D9 W5 fixture has \(Z=788800,\ N(s<W)=386408,\ N(b_{\rm head}<a_{\rm head})=255280\). A five-chain cover can put \(P\) after \(C_w\), and this further \(8191\) mark after \(y\), leaving the marked five-antichain \(v,W,s,x,y\). All these added marks that follow \(v\) truly lie outside \(K_v\), preserving the physical nine-mark initial geometry. These exact control counts use the ideal recurrence, not a sign proof by enumeration.
+
+A later true exterior missing \(C_w\) or \(z_2\) is outside this theorem, as are different complete predecessor incidences of \(P\) or a \(P\) that genuinely follows \(z_2\). The proof makes no claim of full cid317 coverage or a source grade.
