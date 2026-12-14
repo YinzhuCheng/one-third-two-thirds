@@ -682,4 +682,9 @@ The [C57 proof for two fixed reference projections](D9_W5_V305_C57_THREE_ROOTS_F
 
 The [independent width-five source replay](D9_W5_C57_COMPLETE_NATIVE_COVERAGE.md) verifies the entire two-projection C57 selection. The same fixed comparison theorem covers **19 additional previously unclassified keys and 31 original aliases**. The 8 archive keys already credited and the 2 already-paper terminal keys are excluded. No extra width-five-only marked shape qualifies. The actual eighth label remains in the exterior law even when its position in the original reference is between the fixed roots. Net tagged-key and full alias digests: `25bde89dc40bd33f5065f3728321319f2aa7afefdba75278f9b287419f846904` / `5d7e6a45c6633bd735c1907a12a95ae4b1f2af10f059f9bd03425378d8f7cfb4`.
 
-**Current exact grades:** paper **128,588 / 129,695 (99.14646%)**, 231,357 aliases; structured finite **535 / 695**; unclassified **572 / 714**; total non-paper **1,107 / 1,409**. Denominator unchanged.
+
+### December 14: two alternative original Q9 references
+
+The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md) verifies that ordinals 993 and 1010 (cid285/r2 and cid292/r2) are covered by the existing paper inequalities in both widths. Only the positions of H and T in the original reference change; all four used inverse directions and the actual input laws are unchanged. These are two previously structured-finite keys and two singleton aliases per width. No denominator change.
+
+**Current exact grades:** paper **128,590 / 129,695 (99.14800%)**, 231,359 aliases; structured finite **533 / 693**; unclassified **572 / 714**; total non-paper **1,105 / 1,407**. Denominator unchanged.
