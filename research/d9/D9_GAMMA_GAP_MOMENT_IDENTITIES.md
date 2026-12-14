@@ -1,0 +1,20 @@
+# Positive polynomial weighting of Gamma gaps
+
+This is elementary probability bookkeeping, not a separate positivity theorem. It gives a common proof of the weighted moments used after conditioning on an actual outer word. In particular it does not license replacing one event's weight by another event's weight.
+
+Let \(X_i\) be independent Gamma variables of rate one and shapes \(\alpha_i>0\). A zero-shape gap can be included as the deterministic zero; omit any monomial vanishing on such a gap. For a finite polynomial \(f(X)=\sum_\nu c_\nu X^\nu\) with \(c_\nu\ge0\) and \(0<Ef<\infty\), use the same weighted law \(dP_f=f\,dP/Ef\) for every term of the comparison. Then this law is the mixture of independent Gamma laws with shapes \((\alpha_i+\nu_i)_i\), with actual mixture weight
+\[
+p_\nu=\frac{c_\nu\prod_i(\alpha_i)_{\nu_i}}{\sum_\mu c_\mu\prod_i(\alpha_i)_{\mu_i}},
+\qquad (a)_j=a(a+1)\cdots(a+j-1).
+\]
+Indeed multiplying a Gamma density by \(x^j\) changes its shape by \(j\) and its unnormalised mass by \((\alpha_i)_j\). Consequently:
+
+1. For a block \(I\), write \(S_I=\sum_{i\in I}X_i\), \(\alpha_I=\sum_{i\in I}\alpha_i\), and \(d_I(\nu)=\sum_{i\in I}\nu_i\). Then \(E_f S_I=\alpha_I+\sum_\nu p_\nu d_I(\nu)\). If \(d_I(\nu)=d_I\) for all retained monomials, \(S_I\) is a Gamma of shape \(\alpha_I+d_I\) and remains independent of all variables outside \(I\) under \(P_f\). The same conclusion holds jointly for disjoint blocks with fixed degrees: condition on the monomial and then use that the joint block-sum law does not depend on it.
+2. For nested blocks \(I\subseteq J\) and a monomial with tilted shapes \(\beta_i\), \(E[S_I S_J]=\beta_I(\beta_J+1)\). This follows from the second moment of \(S_I\) and the independent increment \(S_J-S_I\). Also \(E[S_I/S_J]=\beta_I/\beta_J\) if \(\beta_J>0\), by the common-rate Gamma/Beta identity. For a mixture, integrate the ratios with the **same** \(p_\nu\) (not a ratio of the mixed means).
+3. If \(f\) is homogeneous of degree \(d\), the full sum of gaps remains independent of the normalized gap vector. For each monomial the full sum has the same shape \(\sum_i\alpha_i+d\); independence from the proportions holds conditionally on the monomial, and hence also after mixing. For the original unweighted law, the expectation of a homogeneous signed volume of degree \(d\) is the corresponding simplex expectation times \(E(\sum_i X_i)^d\). This common factor may be canceled only when the degree and all real gap shapes are shared.
+
+In poset applications, genuine ordered simplex coordinates come from an actual retained outer word, with all same-gap labelled extensions already integrated or counted. When the independent gaps all have shape one, their normalized proportions are uniform on that simplex. Repeated covers of a physical gap, or monomial weights for actual completed head coordinates, must arise from the true integration; auxiliary shapes do not add real insertion slots.
+
+**Examples already used.** In the universal six-point C inequality, a true cutoff \(R\) contains at most six exterior gaps. Weighting by the true interval length \(V\), or by the product \(UV\), adds at most one or two to its expected length, giving \(E(VR)\le7EV\) and \(E(UVR)\le8E(UV)\) under the same gap law. In the width-five roof calculation the factor is positively expanded before weighting a true \(\xi\) block and a separate actual interior block: the \(\xi^2\) tilt gives \(E_f\xi=3\) while total degree \(m+1\) inside the other block gives \(E_f(U-\xi)=w+m+1\). Neither estimate allows dropping a signed part of the actual occupied interval or changing the law for the corresponding denominator.
+
+**Boundary.** Nonnegative values of \(f\) do not imply a positive-coefficient expansion in the actual independent gaps. If a polynomial has cancellations, apply the theorem only after a valid positive expansion or to separate common positive masses. Likewise \(E_f[S_I/S_J]\) cannot in general be replaced by \(E_fS_I/E_fS_J\) in a mixture with degrees varying between blocks. This note adds no source proof and no claim about sign until the fixed true comparison is estimated.
