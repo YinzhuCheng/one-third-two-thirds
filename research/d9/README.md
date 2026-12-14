@@ -168,6 +168,19 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 维护规则：通用定理放在对应机制；特例链接回定理与真实原门。只共享语言的证明标「机制相同」，尚缺参数映射或全覆盖者标「待迁移」。原证明、反控和旧证书继续保留，导航调整不是新证明。
 
+**C55｜七条已验收原参考。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。未列的原参考不在此范围内。
+
+| 原参考与 T | 承重证明与迁移边界 |
+|---|---|
+| r1 `012345678` | [六项原分的晚 v 补支](D9_W5_C55_CID500_R1_TRUE_D55_SIX_TERM_TRANSFER.md)。完整规范名恢复前两个首点条件；第三处只余重复完整掩码 55，按真实晚 v 隙结算。 |
+| r4 `012346578` | [旧真前缀证明与宽五规范桥](D9_W5_C55_CID500_R4_R5_PROOF_TRANSFER_INDEX.md#r4-replace-one-width-argument-not-the-prefix-settlement)。唯一宽度门由完整掩码至多 7 可抢在 23 前替换。计数仍跨真实 012 布局，不改原价。 |
+| r5 `012346587` | [旧折叠真前缀证明直接迁移](D9_W4_NATIVE_499_R5_TRUE_FOLDED_PREFIX_PAPER_2026-12-11.md)。标题写宽四，正文只用真下理想、D9 截止和真实边。另见[宽五来源对照](D9_W5_C55_CID500_R4_R5_PROOF_TRANSFER_INDEX.md#r5-no-change-to-the-mathematics-of-the-folded-proof)。 |
+| r6 `012354678` | [两个早根的换位](D9_W5_C55_CID500_R6_R7_EARLY_ROOT_EXCHANGE.md)：重复 D55 将两根压零，保留 r6 的三项原分。 |
+| r7 `012354687` | [同一早根换位](D9_W5_C55_CID500_R6_R7_EARLY_ROOT_EXCHANGE.md)，独立读取 r7 的三项原分；不把两条原分互换。 |
+| r9 `012364578` | [真实孔计数与唯一供体](D9_W5_C55_CID500_R9_R10_SIGNED_HOLE_COUNTS.md#r9-a-short-quadratic-and-one-fixed-layout-repayment)：同一实名 012 布局内偿付。 |
+| r10 `012364587` | [按 8 的真实基隙结清](D9_W5_C55_CID500_R9_R10_SIGNED_HOLE_COUNTS.md#r10-fixed-8-base-gap-without-moving-3)，保留同隙顺序，不调用 r9 的供体。 |
+
+
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) completes the last two rows of the six-row V311 unit-score application. Under the same original extension law, keep the eighth mark and integrate the signed overlap of the (c,v,r,T) rank windows jointly; dropping that overlap is not a valid width transfer.
 
 In width five, [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) extends the same-law child-overlap method: the early negative section and its aligned contribution share one retained exterior order; each late child pays only with its own overlap. The separate (3,5) fork is not a consequence without more work.
