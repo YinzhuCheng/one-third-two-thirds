@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,148/52,234 verified paper (97.92089%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,086, of which 332 have verified complete structured substitutes and 754 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,522/129,695 verified paper (99.09557%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 562 verified structured finite, 611 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,177/52,234 verified paper (97.97641%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,057, of which 313 have verified complete structured substitutes and 744 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,553/129,695 verified paper (99.11947%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 543 verified structured finite, 599 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2322,3 +2322,6 @@ The [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) paper proof remov
 The [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) proof covers the two singleton cid11 references in width five; (3,5) is the remaining three-leaf fork.
 
 The [original-reference cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md) adds 15 obligations per width. The [two final (3,5) three-leaf references](D9_W5_THREE_LEAF_OPPOSITE_PARENTS_ACTUAL_THIRD_CHILD_PAPER.md) close the remaining width-five three-leaf gap.
+
+
+The [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_9_10_PAPER.md) adds 29 verified width-four and 31 verified width-five obligations by the [complete original-reference crosswalk](D9_V311_C_SIX_POINT_UNIVERSAL_NATIVE_COVERAGE.md).
