@@ -886,4 +886,10 @@ The [source and three-gate transfer](D9_W5_NATIVE108_R1_R8_SIX_HEAD_PROOF_APPLIC
 
 The [D47 source and proof application](D9_W5_NATIVE112_R1_R2_D47_TWO_HEAD_APPLICATION.md) covers cid113/r1 and r2, true final masks 13,47, two distinct mode-0 singleton keys. The extra genuine v<S edge does not change the actual condition R<S: the complete canonical gate still preempts an unsupported exterior of mask at most 15, and S cannot take the second b slot after u. The fixed two inverse events retain the 2:1 proof price (not either original numeric bank). Independently checked whole-source replay confirms prior F, zero P overlap. Joint tag/group SHA-256 `cb0f81f1a0d454658d114f9b78951cea956bdc80968c74ab781159465565c0c4` / `176f7e844ffe1f98d988bc3d1fba4080da914c212925d73c0dd5ec892c1b0943`. **F→P: two keys, two aliases**; both are applications, not new counting theorems.
 
-**Current exact grades:** paper **128,696 / 129,695 (99.22973%)**, 231,479 aliases; structured finite **496 / 652**; unclassified **503 / 635**; total non-paper **999 / 1,287**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,696 / 129,695 (99.22973%)**, 231,479 aliases; structured finite **496 / 652**; unclassified **503 / 635**; total non-paper **999 / 1,287**. Denominator unchanged.
+
+### December 15 JST: common true six-head price, exact #108/r7 retirement
+
+The [shared price and source proof](D9_W5_NATIVE108_R7_SIX_HEAD_COMMON_PRICE_PAPER.md) proves the joint bound on the actual retained word under all three canonical gates. This yields the same fixed (2:0:1) on (vu,WR,RS) for both actual literals (01234756). Only cid109/r7 with actual physical tail (13,15), ordinal 342, changes grade; cid108/r7 with tail (13,13) is already P under V292. Exact singleton tag/group e577b8e163ab2191cfacf96fdc5c5e908fa8a9d3765bac155bfdbd86787ee324 / 08a2fc3d717e5368993ea4d4e4a680ab4469b3ddf40d1cd510eab571cb4c4be8, prior F, no P or U intersection. **F→P: one key and one alias.** The paper joint tail calculation now replaces the original V311 Bernstein sign dependency. Not a claim about the complete #108 row.
+
+**Current exact grades:** paper **128,697 / 129,695 (99.23050%)**, 231,480 aliases; structured finite **495 / 651**; unclassified **503 / 635**; total non-paper **998 / 1,286**. Denominator unchanged.
