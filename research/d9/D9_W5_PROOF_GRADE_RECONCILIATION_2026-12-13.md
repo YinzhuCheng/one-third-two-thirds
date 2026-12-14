@@ -796,4 +796,10 @@ The [whole-source grade replay](D9_W5_C77_498_R2_R6_R11_NATIVE_COVERAGE.md) find
 
 The [whole-continuation proof and exact source receipt](D9_W5_NATIVE107_R1_R8_SIX_HEAD_FIXED_COMPARISONS.md) cover ordinals 328 and 335, cid108/r1 and r8 (zero-based #107), the two complete aliases of one active F key. The actual first support in the complete canonical (K_c) leaves three true six-head gates. Retaining the two actual D13 labels in the exterior word preserves their possibly different true cutoff and tied orders. One fixed (9:6:4) combination of three genuine original reversals excludes both original references on the full original law. The old five-term finite analysis is no longer a proof premise. Delta tagged/grouped SHA-256 `cdf73800ec4479e5cf1fc814bc76c20955a71877f8fe23aeb3d0a71429486bba` / `f9277227a558afa8495012e36a78288c1b1ee11368d8d5b901cb30541090245d`.
 
-**Current exact grades:** paper **128,672 / 129,695 (99.21123%)**, 231,453 aliases; structured finite **512 / 669**; unclassified **511 / 644**; total non-paper **1,023 / 1,313**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,672 / 129,695 (99.21123%)**, 231,453 aliases; structured finite **512 / 669**; unclassified **511 / 644**; total non-paper **1,023 / 1,313**. Denominator unchanged.
+
+### December 14: C77 r8 double-zero window transfer
+
+The [complete score proof and native source replay](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md) cover width-five phase-0/mode-0 cid499/r8, the only alias of one active U key. The same original score is retained, with physical inverses (5<3) and (6<8) of weights 1 and 2. The original canonical domain forces the only newly relevant first exterior point to have mask 55; both roots are then in the genuine zero gap. The actual two-window signed sum is strictly positive including the true late slots, so no width-four antichain bound or finite replacement is needed. The old 3466 whole-proof hybrid is historical, not active F. Delta U→P 1 key and 1 alias; tag/group `20b3d2591eb5761376f870ac1fdff581eed8aa497b65897f0ab5da79b8afd80e` / `971e84c9b07fc20b89cebedf0e5899df138d387cb1302c8102a357f28eefe13e`.
+
+**Current exact grades:** paper **128,673 / 129,695 (99.21200%)**, 231,454 aliases; structured finite **512 / 669**; unclassified **510 / 643**; total non-paper **1,022 / 1,312**. Denominator unchanged.
