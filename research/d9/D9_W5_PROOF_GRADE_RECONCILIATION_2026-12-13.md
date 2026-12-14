@@ -630,3 +630,9 @@ The [complete audited restoration proof](D9_V311_C_TRUE_R_SUCCESSOR_FIXED_112_PA
 Net **+7 keys / 7 singleton aliases** in each width, all previously structured finite, native phase0/mode0 ordinals 228/230/244/248/250/261/265, literal `01234567`. Full key/alias SHA-256 `af1c5406171c33d2b2955560457316f476274cf5a741a2ee5ae2c104068481df` / `b68dae4e86ebd892e2640d9593e25b419001690a01190257da0cc5cb3d1ff64d`. This is disjoint from the completed V311 A group.
 
 **Current exact grades:** paper **128,494 / 129,695 (99.07398%)**, 231,232 aliases; structured finite **575 / 750**; unclassified **626 / 784**; total non-paper **1,201 / 1,534**. Denominator unchanged.
+
+### Width-five (7,7) double-support children, including the true optional third child
+
+The [audited fixed-comparison proof](D9_W5_THREE_LEAF_DOUBLE_SUPPORT_THREE_EQUAL_CHILDREN_PAPER.md) treats the actual E as a third child only when its genuine D7 predecessor set and original reference warrant it. It recovers the full actual mass across the three earliest-child cases, then applies Jensen to one common late overlap. When E is absent the true quartet-supported proof is used with both old fixed Bernstein signs replaced by explicit elementary inequalities; both earlier E references use separately verified whole-law proofs. Exact **+1 key / 2 aliases**, previously unclassified in width five: cid30/r2,r4 phase0 mode0, masks `(0,0,1,1,1,7,7)`, original literals `0123456` and `0123465`. Key/alias `e43015798384f7168b0f957cb9fc0707dd3d5df7cffcab0d1d11e8638704694a` / `6136c78fc85ff0566808e1553647c875f8ae6c987437de443bf9d389c61779a2`. No second credit in width four, and no transfer to the different predecessor masks of the other width-five keys.
+
+**Current exact grades:** paper **128,495 / 129,695 (99.07475%)**, 231,234 aliases; structured finite **575 / 750**; unclassified **625 / 782**; total non-paper **1,200 / 1,532**. Denominator unchanged.
