@@ -12,7 +12,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,177/52,234 verified paper (97.97641%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,057, of which 313 have verified complete structured substitutes and 744 are not fully classified. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,195/52,234 verified paper (98.01087%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,039, of which 313 have verified complete structured substitutes and 726 are not fully classified. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,553/129,695 verified paper (99.11947%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 543 verified structured finite, 599 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
@@ -2325,3 +2325,5 @@ The [original-reference cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REF
 
 
 The [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_9_10_PAPER.md) adds 29 verified width-four and 31 verified width-five obligations by the [complete original-reference crosswalk](D9_V311_C_SIX_POINT_UNIVERSAL_NATIVE_COVERAGE.md).
+
+[Two existing root theorems](D9_W4_TERMINAL_V_FIRST_EXISTING_THEOREMS_SOURCE_BINDING.md) now cover 18 more authentic terminal width-four obligations.
