@@ -946,4 +946,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Four exact native obligations](D9_W5_SIX_HEAD_D7_FOUR_ACTIVE_FINITE_APPLICATIONS.md): cid176/r2, cid177/r1, cid178/r1 and cid182/r1 (ordinals 687/690/694/721), singleton aliases with literal `01234657`. True S=raw6; all use the [same signed D7 theorem](D9_W5_SIX_HEAD_D7_ROOT_TWO_FIXED_REVERSALS_PAPER.md), at original inverse 2:1, not the historical full price. Joint key/group `36d4108e662b869460426b13bcab67a62a0f07be9d7d0bbffa32aca81a01f0b2` / `aca66cb622e45a44a2bfce209cf002dd40ef556daef743e8fadaf28a06744441`. Exact genuine active F: V311 BIND lines 222–224 for 687/690/694 and V315 Q8 held255 original-positive for 721. Zero prior P overlap. **F→P four keys and four aliases**, retiring those actual finite hooks for precisely this scope, not all V311 or V315.
 
-**Current exact grades:** paper **128,722 / 129,695 (99.24978%)**, 231,506 aliases; structured finite **483 / 638**; unclassified **490 / 622**; total non-paper **973 / 1,260**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,722 / 129,695 (99.24978%)**, 231,506 aliases; structured finite **483 / 638**; unclassified **490 / 622**; total non-paper **973 / 1,260**. Denominator unchanged.
+
+### December 15 JST: four active finite D7 keys with equal-roof aliases
+
+[Exact eight-alias receipt](D9_W5_SIX_HEAD_D7_EQUAL_ROOF_ALIASES_FOUR_FINITE_APPLICATIONS.md): cid172/r7,r10 (656/659), cid172/r9,r11 (658/660), cid179/r5,r7 (701/703), and cid179/r6,r8 (702/704). Four original canonical groups of two; select actual (S) by original literal, not by a sampled extension or identical successors. Same checked fixed D7 theorem. Joint key/group `5755793038b3a42c3edbadb7e4e2ea6f0292d9cba5b1a7f4b926402d3103fa6f` / `ba1e653d5d1314f9b22bae571e3b3f9a614375d2142af789e29a61f007d6aca4`. Exact admitted live V311 small3 hooks verified on every alias, zero prior P overlap. **F→P four keys and eight aliases.** This removes the corresponding structured sign tests only in these four complete groups.
+
+**Current exact grades:** paper **128,726 / 129,695 (99.25286%)**, 231,514 aliases; structured finite **479 / 630**; unclassified **490 / 622**; total non-paper **969 / 1,252**. Denominator unchanged.
