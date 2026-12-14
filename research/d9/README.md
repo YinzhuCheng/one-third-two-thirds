@@ -140,3 +140,6 @@ The [complete original-reference crosswalk](D9_V311_C_SIX_POINT_UNIVERSAL_NATIVE
 
 
 The [common Gamma moment identities](D9_GAMMA_GAP_MOMENT_IDENTITIES.md) account for actual positive gap weights without changing the signed comparison law. The [two-B subfamily with one weak normal](D9_W4_NONTERMINAL_Z_TWO_B_ONE_WEAK_NORMAL_PAPER.md) instead uses one literal-order prefix sum for both orders of the exception and the weak normal. No complete native key is credited by that subfamily alone.
+
+
+The [complete source and continuation routing](D9_W4_NONTERMINAL_Z_ONE_COMPLETE_SOURCE_ROUTING.md) folds the formerly separate nonterminal z lemmas into one complete width-four application. Select the fixed comparison by true structure of the original poset, not by exterior word. The real two-successor problem remains separate: an additional weak normal can create a real negative local slice under the same proof rule.
