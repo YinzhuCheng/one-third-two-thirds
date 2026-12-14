@@ -118,3 +118,36 @@ c^3\left((1-c)^2/12+c^2/540\right)>0.
 Hence either direction of the actual fixed endpoint comparison has probability strictly below \(2/3\), and therefore strictly above \(1/3\). Restoring the actual outer law preserves both strict inequalities. This does not extend by the same comparison envelopes to two independent unheld successors on a single arm: at \(c=1\), the relaxed density obtained from \((1-s)^2\) compared with \(z^2\) can give an order probability of \(71/105>2/3\). That only limits this bound, not the actual fixed-pair theorem under more general incidence.
 
 For a true unequal-cap width-five, D9 example, take the complete masks \((0,0,1,1,7,7,7,23,11,267,55,3,3391,8191)\) on \((a,b,u,v,r,r_1,r_2,E,F,Y,C,N,Q,T_0)\). In the common conditioning hold the last three true exterior labels \(N,Q,T_0\) and the ancillary \(r_1,r_2\). Both endpoint limits are set by \(T_0\); the held middle limit and actual cap on \(C\) are both set by \(Q\), while the actual limit of \(r\) further waits for \(C\). The full counts are \(Z=133156\), \(N(E<Y)=76752\), \(N(b<a)=40600\), by exact ideal recurrence. The degree is nine and the actual width is five (five-antichain \(v,r,r_1,r_2,N\), with chain cover \((a,u,r,E,T_0),(b,r_1,C,Q),(v,F,Y),(r_2),(N)\)). This is a calibration of the actual new condition, not a claim that any complete original obligation forces it.
+
+
+## Matched actual first-head windows: four private successors per arm
+
+This is a complementary sufficient condition, not an extension to arbitrary unequal first-head windows. Hold the genuine exterior coordinates as in the independent-arm result. The endpoint windows are \((L,T)\) and the base middle windows are \((L,R)\), \(L<R\le T\). The two integrated first-head volumes must both be proportional to the **same** \(A+(s-L)\), \(A\ge0\), as functions of their own middle coordinate \(s\). For instance the genuine first heads have the same lower limit \(L-A\) and no earlier upper cutoff. There are no unheld cross-arm constraints. A private successor of a middle point is unrelated to both endpoints and to the other arm, with actual window \((\max(s,h_i),B_i)\), \(B_i\ge R\). Permit up to four such real names on each arm. Mutually independent private blocks with one common genuine window per block work too, since a block of \(m\) names contributes the window length to power \(m\), times its internal extension count divided by \(m!\). The bound counts names, not blocks.
+
+Normalize \(L=0,R=1\), write \(a=A/(R-L)\ge0\), \(t=(T-R)/(R-L)\ge0\), and ignore zero-mass backgrounds. Each private volume factor \(B_i-\max(s,h_i)\) is nonincreasing; its ratio to \(1-s\) is nondecreasing on \(0<s<1\) (in the region \(s\ge h_i\) the derivative of that ratio is \((B_i-1)/(1-s)^2\)). Therefore the product \(H(s)\) is nonincreasing, and \(H(s)/(1-s)^4\) is nondecreasing, with the unused powers contributing nondecreasing factors. The endpoint density is the primitive of \((a+s)H(s)\) up to \(\min(z,1)\). A ratio of primitives is the running weighted mean of the integrand ratio and preserves its monotonicity. Each true endpoint law is thus stochastically between the normalized densities
+\[
+ g(z)=\int_0^{\min(z,1)}(a+s)(1-s)^4\,ds,
+ \qquad j(z)=a\min(z,1)+\min(z,1)^2/2
+\]
+on \((0,1+t)\). The matched head factor cancels in both comparisons. The two endpoints are conditionally independent, so either order probability is bounded above by \(\Pr(g<j)\).
+
+Put \(G=\int_0^1 g,\ J=\int_0^1j,\ g_1=g(1),j_1=j(1)\). The numerator for \(\Pr(g<j)\) is
+\[
+ \int_0^1 j(z)\int_0^z g(u)\,du\,dz+j_1(Gt+g_1t^2/2),
+\]
+and its denominator is \((G+g_1t)(J+j_1t)\). Two thirds of the denominator minus the numerator is \(p_0+p_1t+p_2t^2\), where
+\[
+ p_0=\frac1{30240}+\frac a{3024}+\frac{5a^2}{1008},\quad
+ p_1=-\frac1{3780}-\frac a{420}+\frac{a^2}{90},\quad
+ p_2=\frac1{360}+\frac a{45}+\frac{a^2}{30}.
+\]
+If \(p_1\ge0\), positivity is immediate. Otherwise \(|p_1|\le(1+9a)/3780\) and
+\[
+ 3780^2(4p_0p_2)\ge\tfrac{21}{4}(1+10a)(1+8a)
+ \ge\tfrac{140}{27}(1+9a)^2>(1+9a)^2 .
+\]
+The quadratic is strictly positive. Integration in the original true outer law preserves both strict inequalities for the fixed pair.
+
+**Five is already false for the named pair.** Ordinally sum \((a<a_1<a_2)\sqcup\{b\}\), then the disjoint middle arms \(u<r<E\) with \(r<C_1<\cdots<C_5\), and \(v<F<Y\), then a five-point antichain. Its true width is five and maximum incomparability degree is eight. The first heads have matching slack and the common upper cutoff comes from the top. In the left middle arm the rank of \(E\) takes each value \(k=3,\ldots,8\) once. Shuffling against the right three-chain gives \(\binom{11}{3}=165\) words per rank, of which \(\binom{k+2}{3}\) put \(Y\) before \(E\). The middle tuple is \((Z,N(E<Y))=(990,665)\). Multiplication by the prefix and top factors \(4\cdot120\) yields \((Z,N(E<Y),N(b<a))=(475200,319200,118800)\), so \(\Pr(E<Y)=133/198>2/3\), even with strict \(b\) minority. The verified full strict masks in the order \((a,a_1,a_2,b,u,r,E,C_1,\ldots,C_5,v,F,Y,\text{five tops})\) are \((0,1,3,0,15,31,63,63,191,447,959,1983,15,4111,12303,32767,32767,32767,32767,32767)\). This refutes extension to five for this pair, not the conjecture or an original C77 key.
+
+**One sufficient unequal-head variant.** Instead allow the two first-head profiles to vary with \(q(s)\) nondecreasing and \(q(s)/s\) nonincreasing after \(L=0,R=1\), as in the preceding unequal-head proof. At most two independent private successors per arm are allowed; on each doubly occupied arm one genuine privatized upper endpoint must satisfy \(B_i-L\ge(8/5)(R-L)\). Comparing the two length factors to \(1-s\) and \(8/5-s\) yields primitives of \((1-s)(8/5-s)\) and \(s\) as the stochastic envelopes. Unused factors in a singly occupied arm preserve the ratio direction. In this normalization the same unscaled two-thirds surplus is \(1/6300-t/216+19t^2/360>0\) (negative discriminant). This is an actual-window condition, not an inferred comparison of rank cutoffs. All these results have been independently checked; no exhaustive enumeration bears the general inequalities and no complete native alias is graded by them here.
