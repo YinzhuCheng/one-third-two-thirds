@@ -126,3 +126,5 @@
 维护规则：通用定理放在对应机制；特例链接回定理与真实原门。只共享语言的证明标「机制相同」，尚缺参数映射或全覆盖者标「待迁移」。原证明、反控和旧证书继续保留，导航调整不是新证明。
 
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) completes the last two rows of the six-row V311 unit-score application. Under the same original extension law, keep the eighth mark and integrate the signed overlap of the (c,v,r,T) rank windows jointly; dropping that overlap is not a valid width transfer.
+
+In width five, [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) extends the same-law child-overlap method: the early negative section and its aligned contribution share one retained exterior order; each late child pays only with its own overlap. The separate (3,5) fork is not a consequence without more work.
