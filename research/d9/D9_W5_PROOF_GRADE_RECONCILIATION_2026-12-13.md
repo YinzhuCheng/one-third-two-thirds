@@ -898,4 +898,10 @@ The [shared price and source proof](D9_W5_NATIVE108_R7_SIX_HEAD_COMMON_PRICE_PAP
 
 The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joins V314 ordinals 839/841/845. All true displayed strict b successors in the relevant ideal follow u; a minimal unmarked short offender would have complete mask 3 or 11 and preempt the true D15. This applies the existing triple-deletion theorem with two fixed original inverse comparisons, independent of the original multi-term prices. All genuine exterior continuations are retained. Joint tag/group e730763d8d2842b16b963dd4edf52c8269a056f902e2f3471a481adb99b9337e / 0c98b16764e660f334f0164ceff64008995ca728fd95e94105bb4a75992bf434. **F→P: two keys, three complete original aliases**, no accepted P overlap. Not a claim about the gross cohort of matches.
 
-**Current exact grades:** paper **128,699 / 129,695 (99.23204%)**, 231,483 aliases; structured finite **493 / 648**; unclassified **503 / 635**; total non-paper **996 / 1,283**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,699 / 129,695 (99.23204%)**, 231,483 aliases; structured finite **493 / 648**; unclassified **503 / 635**; total non-paper **996 / 1,283**. Denominator unchanged.
+
+### December 15 JST: three more exact D5/D15 applications of the three-deletion theorem
+
+[Whole-entrance proof and source receipt](D9_W5_TRIPLE_DELETION_D15_THREE_UNCLASSIFIED_APPLICATIONS.md) verifies cid124/r1, cid242/r2 and cid243/r2, one exact alias per key, frozen ordinals 402/855/857. The true displayed D15 still preempts any unmarked short b successor and W genuinely misses R, distinguishing this from the earlier sole-D5 route. Active prior U was independently established despite historical Q8 held127 (#402) or V310 large3/large4-first (#855/857): neither the admitted Q9 binding nor exact later signed Q8 additions includes the targets. Joint tag/group 713807ea452c13698d3df6f25c0ad94247399aa521c70de6a69ecbd1d64893cb / edc236093caee80c89577cad33fc82180084125aa9f3816b1d0309fc395fdd32. **U→P three keys, three aliases**, no P or F overlap; earlier paper controls within the same true D5/D15 selector are excluded from the delta.
+
+**Current exact grades:** paper **128,702 / 129,695 (99.23436%)**, 231,486 aliases; structured finite **493 / 648**; unclassified **500 / 632**; total non-paper **993 / 1,280**. Denominator unchanged.
