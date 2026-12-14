@@ -12,8 +12,8 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 |---|---|---|
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
-| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,129/52,234 verified paper (97.88452%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,105, of which 343 have verified complete structured substitutes and 762 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,497/129,695 verified paper (99.07629%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 573 verified structured finite, 625 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
+| 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,131/52,234 verified paper (97.88835%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,103, of which 341 have verified complete structured substitutes and 762 are not fully classified. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,501/129,695 verified paper (99.07938%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 571 verified structured finite, 623 not fully classified. The complete original three-minima bank is now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2307,3 +2307,12 @@ The [audited fixed-comparison proof](D9_W5_THREE_LEAF_DOUBLE_SUPPORT_THREE_EQUAL
 ### Exact width-five join for the V311 D11 unit-three proof
 
 The [same genuine D11 proof](D9_V311_D11_TRUE_THIRD_FIRST_SUPPORT_UNIT_THREE_PAPER.md) is width-independent once the actual first-support condition and D9 hold. A full width-five alias replay now confirms both of its native obligations ord318/320 are exactly the previous structured-finite keys, disjoint from the paper and unclassified sets, with the same original unit comparisons and literal as width four. Exact **+2 keys / 2 singleton aliases**, key/alias `198fece1f6f29cd1a1abb1e6781cbad9db7750e6e23e2a1abf8e456b2d28b09f` / `5347876bd3c3656afae9883092fe71173b5411f3db068e91b8a810ddba024e1a`. No inference to D7/D15.
+
+### V311 unit-three, actual S15 and T37
+
+The [exact true T restoration](D9_V311_D15_T37_FIXED_THREE_RESTORATION_PAPER.md) preserves all three unit comparisons. T has at most five genuine exterior predecessors in any retained word because of its four fixed marked incomparables. Its actual first-position donor gives at least 60 and the remaining true initial-prefix tails need at most 45. This independently verified proof joins exact ord382/383, cid119/r3,r4, mode0 phase0, literals `01234576` and `01234567`, singleton normalized keys, previously structured finite. **+2 keys / 2 aliases** in each width. The exact six-key roster audit supplies their complete native aliases; neither T39 nor S7 is credited here.
+
+
+### Width-five D5/D7 fork with a genuine optional third child
+
+The [complete W5 fork proof](D9_W5_THREE_LEAF_U_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) retains the true relative (x<b) case or true aligned law, not a new observed weighting; it uses one fixed three-child comparison bank on the remaining original-reference continuation. Its no-E and earlier-E portions are exact audited dependencies, with the two inherited Bernstein signs replaced by the explicit published Appendix A. The true Jensen late margin and the h=4 early residual were independently rederived. Exact **+2 W5 keys / 2 singleton aliases**, both previously unclassified, native cid21/r2,r4 phase0 mode0 masks `(0,0,1,1,1,5,7)` and original literals `0123456`/`0123465`. Key/alias `4d9510e2d7efb458e9d7bf3607703970a0394d718dc39f7a837131ea2366b791` / `0f942e521d76f2f7d86eb704b076913bf054321ad3fa0efe9a07352d3f3d2a30`. The two W4 equivalents were already accepted there; no credit in W4 here or for the other child-parent configurations.
