@@ -964,4 +964,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Exact early-reference receipt](D9_W5_SIX_HEAD_D7_EARLY_D13_FOUR_FINITE_APPLICATIONS.md): cid33/r1,r2 and cid172/r1,r4 (ordinals 154/155/650/653), four complete singleton native references. The signed D7 theorem uses two original inverse directions of the fixed literals, without asserting that both events appear in the historical witness bank. Joint normalized tag/group `a3b8f7d0e94e1c6de0bc5b64fcd7237f53963c5c348095a57991a9dfa4191547` / `dc79bf32406ad20759a1d38f0ecfb235dcd8035e8d11b5e3babfdc54be7830ca`. Direct active V311 small3/unit proof receipts, no P overlap; in particular the potential older rank-lift path on ord155 was independently excluded by its real rank and literal. **F→P four keys and four aliases.**
 
-**Current exact grades:** paper **128,734 / 129,695 (99.25903%)**, 231,522 aliases; structured finite **471 / 622**; unclassified **490 / 622**; total non-paper **961 / 1,244**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,734 / 129,695 (99.25903%)**, 231,522 aliases; structured finite **471 / 622**; unclassified **490 / 622**; total non-paper **961 / 1,244**. Denominator unchanged.
+
+### December 15 JST: three early D7 keys with D15 and twin D13 roofs
+
+[Exact receipt](D9_W5_SIX_HEAD_D7_EARLY_D15_AND_TWIN_THREE_APPLICATIONS.md): cid34/r1,r2 and cid172/r5 (ordinals 160/161/654), three complete singletons. The same D7 theorem uses fixed true inverse pair v<u,R<S for these early literals; the old event set and price are not assumed. Joint key/group `8604181271ac03f514a8291cc529252d4f4ef3f826d5f25b4c66115f19f9b573` / `7b106b7f14d9568db0b85350959b5d5f3c9bad8952657e977db9e9ff7edd8ec9`. Active F ordinal 161 via exact V311 unit proof and two active U ordinals 160/654, zero overlap with existing P. **One F→P plus two U→P, three aliases.** Related cid320 releases are already P and are not credited.
+
+**Current exact grades:** paper **128,737 / 129,695 (99.26134%)**, 231,525 aliases; structured finite **470 / 621**; unclassified **488 / 620**; total non-paper **958 / 1,241**. Denominator unchanged.
