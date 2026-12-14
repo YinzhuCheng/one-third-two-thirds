@@ -2,7 +2,7 @@
 
 Use the same actual D9 exact-width-four M503 head and double B chain \(X_1<X_2\) as the [three-roof theorem](D9_W4_M503_DOUBLE_B_TWO_INVERSE_THREE_ROOF_PAPER.md), including its true \(t0/t1\) definitions when the optional \(C^*\) is present. The seven roofs are \(r,s,6,7,z,9,M\). Use the original uniform extension law and the fixed inverse comparisons \(U=(u\prec b), V=(v\prec u)\). Assume at most one true ordinary \(O\) fails to wait for 9, and every other ordinary actually waits for 9. All ordinary points genuinely wait for \(u,v,X_2\).
 
-**Two exact cases.** If an exceptional \(O\) has a nonempty true roof ideal, the original score \(8\delta(U)+\delta(V)>0\) on the entire named domain, with arbitrary actual allowed \(C^*\) (or none). The cases with two or more true roof predecessors are [already proved](D9_W4_M503_DOUBLE_B_ONE_LOW_ORDINARY_SUPPORT_TRADEOFF_PAPER.md). If \(O\) has zero roof predecessors and no \(C^*\) exists, \(7\delta(U)+\delta(V)>0\). Thus the no-special part needs no roof minimum on \(O\). Selection of the score uses only its true roof ideal, not an extension. The zero-roof case with a special point, and two actual exceptions, are not covered.
+**Two exact cases.** If an exceptional \(O\) has a nonempty true roof ideal, the original score \(8\delta(U)+\delta(V)>0\) on the entire named domain, with arbitrary actual allowed \(C^*\) (or none). The cases with two or more true roof predecessors are [already proved](D9_W4_M503_DOUBLE_B_ONE_LOW_ORDINARY_SUPPORT_TRADEOFF_PAPER.md). If \(O\) has zero true roof predecessors, \(7\delta(U)+\delta(V)>0\), now also with any actual allowed \(C^*\). Selection of the score uses only its true roof ideal, not an extension. Two actual exceptions are not covered.
 
 ## Shared six-roof completion
 
@@ -30,4 +30,32 @@ If a true \(O\)-first \(m=3\) occurs, the shared completion gives the cumulative
 
 As an exact diagnostic, appending \((503,11,2059,6159,14943,31743,64511,130047)\) to the native ten labels gives true width four, D9 and strict minority. Here \((Z,N_U,N_V,N(ba))=(416274,135950,159924,118558)\). The earlier price 8 gives \(-3894\), while price 7 gives \(4530\); only the changed structural class supports the replacement. These counts are checks, not the positivity proof.
 
-**Proof provenance and scope.** The singleton support proof and the zero-roof no-special counting mechanism were independently checked. This is a structural subdomain of cid769/r1; it neither upgrades the full native obligation nor gives a new balance counterexample.
+**Proof provenance and scope.** The singleton support proof and both zero-roof cases below were independently checked. This is a structural subdomain of cid769/r1; it neither upgrades the full native obligation nor gives a new balance counterexample.
+
+## Zero true roof predecessors, arbitrary optional special point
+
+When \(C^*\) exists, \(O\parallel C^*\): a true \(C^*<O\) would transmit its true roof predecessors and a true \(O<C^*\) would transmit \(X_2<C^*\). Also no other ordinary can be truly before \(O\), as it actually waits for 9. In particular \(O\) still truly waits only for \(u,v,X_2\) and their inherited \(a,b,X_1\). It is incomparable to all seven roofs and \(C^*\); D9 permits at most one other ordinary incomparable to \(O\). All remaining ordinaries actually follow it.
+
+In a fixed held roof/ordinary word (delete \(O\) and the same six head labels), \(F\) is the first other ordinary, \(m\) its roof gap, or \(m=7\) at the actual terminal. If \(C^*\) is after \(F\), the previous \(\sum_{n=0}^m g_7(n)\) is unchanged, and potential \(O\)-after-\(F\) placements all have positive \(g_7(m)\). Here \(g_7\) is the price-7 ordinary-first score listed in the preceding section. A terminal has no \(O\)-after-\(F\) side.
+
+If \(m\le4\) and \(F\) exists, the true \(F\) and \(O\) both genuinely miss at least two of \(s,z,7\), exhausting their D9 budgets. \(C^*\) must genuinely wait for the missed roofs, as do all other normals. Thus \(C^*\) cannot be chronologically before \(F\) in the low groups. The same m3/m4 payments above are genuinely available, with \(C^*\) now held after the six roofs and \(F\)'s selected gap-six side before \(C^*\). None of these payments uses the \(C^*\)-first side of a held word.
+
+For \(C^*\) before \(F\) (or the terminal), let \(a\ge2\) be its actual roof gap, \(a\le m\). The old exact special-first polynomials read at price 7 as
+\[
+\begin{aligned}
+\widehat G_1(m,a)&=g_7(a)+(m-a+1)p(a),&
+p(a)&=(-3a^2+19a-8)/2,\\
+\widehat G_0(m,a)&=\widehat G_1(m,a)+\binom{m-a+2}{2}q(a),&
+q(a)&=11-3a .
+\end{aligned}
+\]
+Indeed reduce the \(U\) price by one in the exact length-one, length-two and length-three prefix sums: the true \(U\) contributions there are \(1,a-2,(a-5)(a+2)/2\), respectively. Every \(O\)-before-\(F\) placement again exists. The exact score on this side is
+\[
+B(a)+\sum_{n=a}^m\widehat G_t(n,a),\qquad
+B(a)=\sum_{n=0}^a g_7(n),
+\]
+including both true same-gap chronological orders of \(O,C^*\) at \(a\). Each possible \(O\)-after-\(F\) placement adds the actual head score \(\widehat G_t(m,a)\). When that score is negative, it is only at \(m=7\); all roofs and \(C^*\) are already held, and any next ordinary genuinely requires \(O\) if the first one is incomparable to it. Thus there is at most one after-\(F\) position in the negative cases.
+
+For \(m\ge5\), the joint bound is explicit. For \(a=2,3\), \(\widehat G_0\ge\widehat G_1>0\) on the respective intervals, and at \(m=5\) the lower sums are \(26,46\) and increase thereafter. For \(a=4\), \(\widehat G_0\le\widehat G_1\) is positive and increasing for \(4\le n\le7\), giving at least \(-20+24+32=36\) at \(m=5\). For \(a=5\), \(\widehat G_0=21+4x-2x^2\ge15\) at \(x=1,2,3\), and \(B(5)=1\). At \(a=6\), the t0 entries are 12 at \(m=6\) and \(-3\) at \(m=7\), with t1 larger, so the additional possible negative side leaves at least \(21+12-3-3=27\) at \(m=7\). Finally at \(a=m=7\) the minimum head is \(-12\); including one before-\(F\) slot on that special-first side and at most one after-\(F\) slot leaves \(30-12-12=6>0\). These are exact head polynomials for two true sides, not tests of any cutoff or outside signature.
+
+The last bound is attained in the stated head sense: append \((503,11,2059,2047,6159,14943)\) to the original ten points. This is true width four, D9, and strict minority; \(C^*\) waits all seven roofs and \(F\) truly waits for \(C^*\), but not \(O\). Exact \((Z,N_U,N_V,N(ba))=(209040,70070,67080,60580)\). The price-7 score is \(390=65\cdot6\), with a genuine after-\(F\) slot. No two-ordinary claim or catalog grade follows.
