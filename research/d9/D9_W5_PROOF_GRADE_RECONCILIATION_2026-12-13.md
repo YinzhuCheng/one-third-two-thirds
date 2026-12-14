@@ -698,4 +698,11 @@ The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md)
 
 The [exact source replay and complete original alias tables](D9_W5_TERMINAL_D35_D37_D377_EXISTING_THEOREMS_NATIVE_COVERAGE.md) add **32 previously unclassified keys / 34 original aliases**. Each actual mode-1 pivot ideal is exhausted, the real source gates and fixed reference directions match the existing proof, and the earlier mode-0 transfers are disjoint. D357 is not part of the delta. Exact delta key / alias SHA-256: `6c3d0ecca73ea44f4c3f0417c0d6d5d3f260b8ed388cb961c9ac1a8ca93b3420` / `87492ee406d0ae47270148db94fc8e772952400c15be8e51e723e98a6ca03eeb`.
 
-**Current exact grades:** paper **128,637 / 129,695 (99.18424%)**, 231,412 aliases; structured finite **533 / 693**; unclassified **525 / 661**; total non-paper **1,058 / 1,354**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,637 / 129,695 (99.18424%)**, 231,412 aliases; structured finite **533 / 693**; unclassified **525 / 661**; total non-paper **1,058 / 1,354**. Denominator unchanged.
+
+
+### December 14: genuine terminal D3/D5/D7
+
+The width-five replay independently matches the three complete singleton aliases [24/r10, 89/r8 and 92/r5 in the terminal source table](D9_W4_TERMINAL_V_FIRST_EXISTING_THEOREMS_SOURCE_BINDING.md#three-actual-d3d5d7-roots-three-singleton-keys). All are genuine phase 0/mode 1 with original head order a,b,u,v,W,S,R and meet the fixed 2:12:8:6:3 [three-root theorem](D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md) (proof pin `be69f7e6eccb8a18401cd661cc37c3db0a9a7aa5`): no remaining marked nonroot, or one true nonroot with mask 23 or 55; all actual exterior points are above v. No new mathematical sign proof or finite check is needed. The earlier W5 D357 +37/38 payload was reproduced checksum-for-checksum from mode 0 only; the new terminal rows are disjoint from it, all other earlier applicable paper routes, the archived 622 cohort, both actual v_first finite manifests, and the just-accepted mode-1 D57/D35/D37/D377 transfers. The three former unclassified keys / three original aliases have delta digests `1d4cfa887d579b65dfacd64199d8c7ace0401a11c5c4aab3953e758980976095` / `d7a04c5d1dd74ac3379f884b2cb76febcca194223e29849112960a364e8d0cf3`.
+
+**Current exact grades:** paper **128,640 / 129,695 (99.18655%)**, 231,415 aliases; structured finite **533 / 693**; unclassified **522 / 658**; total non-paper **1,055 / 1,351**. Denominator unchanged.
