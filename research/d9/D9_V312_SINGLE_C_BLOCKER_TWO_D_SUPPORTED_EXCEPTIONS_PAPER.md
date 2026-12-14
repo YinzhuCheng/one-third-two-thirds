@@ -84,3 +84,14 @@ Thus the scaled complete score in the group is at least
  \ =\ 543-93m\ \ge\ 78.
 \]
 This is one uniform inequality over the real budget \(m\le5\), not sign validation over a table of extensions or profiles. Restoring the original uniform law and using \(39/5=78/10\) gives the stated bound. Strict b-minority again concludes \(\delta(v<u)>0\). Points missing \(s\) that do not follow all of \(c,v,d\), other blocker types, and all-source coverage are outside this lemma.
+
+
+### Sharp bound and the role of b-minority
+
+For the order of labels \((a,b,u,v,c,r,s,d,x,y_1,\ldots,y_5)\), use complete masks
+\[
+(0,0,1,1,2,7,15,39,23,191,703,1727,3775,7871).
+\]
+The five exceptions form a chain above \(c,v,d\) and incomparable to \(x,s\). The degree bound is nine; the three chains starting at \(a,b,v\) can be chosen as \(a,u,r,d,y_1,\ldots,y_5\), \(b,c,x\), and \(v,s\), and \(b,u,v\) are an antichain. A common top antichain of size four or five gives exact width four or five without changing any probability or the stated gate.
+
+Deleting \(x\) leaves one exterior order. This group has \(m=5\), and the first-position, second-position and five later-position restorations give centered score \(-546+426\lambda\) in total. Thus the scaled bound 78 at \(\lambda=13/10\) is attained. In particular \(\delta(v<u)=-546\) before padding, so the strict \(b\)-minority hypothesis cannot simply be dispensed with in the fixed \(v<u\) conclusion. This is not a counterexample to the theorem: its true \(\delta(b<a)=426>0\).
