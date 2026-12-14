@@ -2,7 +2,7 @@
 
 ## Fixed setup and the aligned sector
 
-Let (P) have width five and maximum incomparability degree at most nine. In the three-leaf entrance below, the marked \(a,b,u,v,w,x,y\) form a genuine ideal, a,b are the actual two minima and every other point above a. The actual leaf parents are \(D(u)=D(v)=D(w)=\{a\}\); the two children have \(D(x)=\{a,b\}\), \(D(y)=\{a,b,u\}\). All predecessor sets are complete in the original poset. The original source literal starts a,b,u,v,w then the two children in either order. Any outside label missing all of v,w,x,y is truly incomparable to them; six-antichain exclusion makes the unsupported set have at most one true minimal label \(E\). Its actual parents are in \(\{a,b,u\}\). The canonical original order excludes masks 1,3,5: mask 1 preempts the recorded first child 3, an independent mask 3 remains available even after the first actual D3 and preempts the next D7, as does 5. Therefore \(D(E)=\{a,b,u\}\) if it exists. This is the exact original canonical bridge, not an arbitrary width-five assertion.
+Let \(P\) have width five and maximum incomparability degree at most nine. In the three-leaf entrance below, the marked \(a,b,u,v,w,x,y\) form a genuine ideal, a,b are the actual two minima and every other point above a. The actual leaf parents are \(D(u)=D(v)=D(w)=\{a\}\); the two children have \(D(x)=\{a,b\}\), \(D(y)=\{a,b,u\}\). All predecessor sets are complete in the original poset. The original source literal starts a,b,u,v,w then the two children in either order. Any outside label missing all of v,w,x,y is truly incomparable to them; six-antichain exclusion makes the unsupported set have at most one true minimal label \(E\). Its actual parents are in \(\{a,b,u\}\). The canonical original order excludes masks 1,3,5: mask 1 preempts the recorded first child 3, an independent mask 3 remains available even after the first actual D3 and preempts the next D7, as does 5. Therefore \(D(E)=\{a,b,u\}\) if it exists. This is the exact original canonical bridge, not an arbitrary width-five assertion.
 
 If E is absent use the genuine quartet support in the [width-four (3,7) fork](D9_W4_THREE_LEAF_B_CHILD_DOUBLE_SUPPORT_FORK_PAPER.md) and the table replacements in the appendix below; its only width use is the support condition. If E precedes w in the fixed original reference, use the width-free [early](D9_W4_THREE_LEAF_TRUE_U_CHILD_ARBITRARY_TAIL_PAPER_2026-12-13.md) or [middle](D9_W4_THREE_LEAF_MIDDLE_DOUBLE_SUPPORT_FIXED_GUARD_PAPER_2026-12-13.md) D7 guard corresponding to its fixed position relative to v. Otherwise \(w<_T E\), so mark E as the third child and use the single original inverse bank \(20(v<u)+20(w<v)+4(x<w)+4(y<w)+4(E<w)+15(u<b)\) on centered counts. We divide by 20 in computations. All three child directions reverse the original reference, independently of their literal order. True five-antichain support holds after marking E.
 
@@ -117,7 +117,7 @@ For the first row use \(d\le4-a\) to get \(100a^2-160a+1878>0\). For the second,
 Together with the exact late-\(u\) companion and aligned h4 proof, these are all original true placements for the optional D7 third-child gate, with the one original fixed bank when \(E\) is late in T. All coefficient arrays concern a fixed polynomial formula, not source or cutoff-profile sign checks.
 
 
-## Late sector with (x<u)
+## Late sector with \(x<u\)
 
 Same fixed bank as the three-equal-child proof: 20(v<u),20(w<v),4 on each of the three actual child-before-w comparisons,15(u<b), all centered. Here the first child x has complete \(D(x)=\{a,b\}\), and y,E have \(D=\{a,b,u\}\). Start with the hardest \(x<u\), \(\xi<u<V,W\) section (coordinate inequalities). The actual first exterior must follow x, so \(X=\xi\), and b,x are early. Their true common area is \(aA+A^2/2,\ A=\xi-a\). At fixed a,u the other two children have actual lower endpoint u and true lengths \(Y-u,E_{\max}-u\). The actual conditional mean of x−a is at most \(2A/3\), from its density proportional to a+x-offset on the true early interval. Hence \(P(x<w)\ge1-2A/(3N)\) where \(T=u-a,M=V-a,N=W-a\).
 
@@ -141,7 +141,7 @@ Here \(E[(N-T)M]=(n-j)(m+c+1)\) since that full subinterval is contained in M. S
 \[
 -30n^2+45n+342+(5n-6)m+6\ell(n-1)(m+3).
 \]
-At n=1 use m≤6. At n≥2 put m≥n; for n≤4 the base \(-25n^2+39n+342\) is positive, for n5 add \(6\cdot4\cdot8\), for n6 add \(12\cdot5\cdot9\). This proves the narrow late section on each same true factor. The aligned (u<x) part is handled by the cited (5,7) transfer with its (hle4) bound; the early (x<u) part was handled above.
+At n=1 use m≤6. At n≥2 put m≥n; for n≤4 the base \(-25n^2+39n+342\) is positive, for n5 add \(6\cdot4\cdot8\), for n6 add \(12\cdot5\cdot9\). This proves the narrow late section on each same true factor. The aligned \(u<x\) part is handled by the cited (5,7) transfer with its \(h\le4\) bound; the early \(x<u\) part was handled above.
 
 ### Other late-u relations for the same fixed bank
 
