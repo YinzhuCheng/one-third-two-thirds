@@ -454,3 +454,74 @@ The fifteen-mark continuation \(P=6591\) has exact \(Z=314880\), \(N(s<W)=156004
 A further genuine exterior mask \(8191\) after this \(P\) is truly above \(C_w,z_2\) and incomparable with \(C_s,P\), giving independently available late spans for the latter. The true D9 W5 fixture has \(Z=788800,\ N(s<W)=386408,\ N(b_{\rm head}<a_{\rm head})=255280\). A five-chain cover can put \(P\) after \(C_w\), and this further \(8191\) mark after \(y\), leaving the marked five-antichain \(v,W,s,x,y\). All these added marks that follow \(v\) truly lie outside \(K_v\), preserving the physical nine-mark initial geometry. These exact control counts use the ideal recurrence, not a sign proof by enumeration.
 
 A later true exterior missing \(C_w\) or \(z_2\) is outside this theorem, as are different complete predecessor incidences of \(P\) or a \(P\) that genuinely follows \(z_2\). The proof makes no claim of full cid317 coverage or a source grade.
+
+
+## Two real external points outside the old shared-core gate
+
+### Whole actual incidence slice
+
+The fourteen marked lower ideal of the two-private-stopper model is in physical order
+\[
+(a,b,u,v,W,r,s,x,y,z_1,z_2,G,C_w,C_s)
+\]
+with complete strict masks \((0,0,1,1,3,7,7,39,39,71,583,31,2079,1615)\). Adjoin two actual distinct marks \(P,Q\), require all sixteen marks to form a true lower ideal, and preserve their **complete** preceding masks:
+\[
+D(P)=6591+[p\ge1]\,64+[p=2]\,512,\quad p=0,1,2,\qquad
+D(Q)=10239+2048q,\quad q=0,1.
+\]
+Thus \(P\) truly follows \(C_w,r,x,y\) and precisely the initial \(p\) s-arm marks, but not \(z_2\). The physical \(Q\) truly follows \(C_s,r,x,y,W\), and follows \(G\) iff \(q=1\), but never follows \(C_w\). They are truly incomparable. Consequently **both** added points violate the old condition that every remaining exterior follows \(C_w,z_2\), and do so on distinct arms. Assume D9 and only require that every real exterior beyond these sixteen marks follows both \(C_w,C_s\); it need not follow either \(P\) or \(Q\). Then the fixed pair \(s,W\) is strictly balanced. The statement concerns all six incidence alternatives and all remaining true outer continuations meeting that condition, not just the naked finite controls.
+
+The actual fourteen-point core has common external upper limit \(T\) on any held order of the exterior outside all sixteen marks, because these remaining labels are genuinely above both stopping arms; the already saturated \(x,y\) and their roof predecessors are also below all of them. The independent genuine cutoffs \(T_P,T_Q\) are at least \(T\) and may differ. Any point below a marked label would violate the true lower ideal. This is a checkable outer gate, not inferred for arbitrary continuations from D9.
+
+### Physical split and exact shuffle formulas
+
+Fix any real exterior word and its coordinates. Partition the two physical positions \(P,Q\) as each below or above the genuine \(T\). A late mark contributes only its actual independent span \(\Theta_P=T_P-T\) or \(\Theta_Q=T_Q-T\), all its true predecessors then being below \(T\). Both late contributes their product; their true mutual incomparability permits both orders, and no arbitrary placement is chosen. If both are late use the exact previously proved both-early-private-stopper kernel; if only \(P\) is early use the proved 6591 s-prefix kernel with \(C_s\) early. These kernels are valid after integrating all true heads at each fixed exterior coordinate setting (see [both private stoppers](#both-private-stoppers-with-independent-genuine-late-intervals) and [the 6591 continuation](#the-true-6591-continuation-s-prefix-constraints-and-a-joint-four-sector-proof)). We now derive the distinct case of Q only early and of both early.
+
+Use the actual head notation \(L=\max(a,b,u),M=\max(a,b),A=L-a,d=L-M,\ell=T-L\). The W-arm before either terminal is \((W,G,C_w)\) of length \(h=3\) if W is late, and \((G,C_w)\) of length \(h=2\) if W is early; early W has its true extra span d and never hits \(s<W\). The s arm is the real chain \((s,z_1,z_2,C_s)\) of length four. The Roof has the two literal orders of \(r,x,y\) with r first. When both P,Q are early, split their actual order:
+
+- \(P<Q\): before P, the arm-prefix lengths \((i,j)\) are \(i=h,\ j=p,\dots,4\), and all three Roof marks have occurred. The rest of the s arm follows P and then Q is last. Q's actual W-prefix condition is automatically satisfied since the complete W arm is before P.
+- \(Q<P\): before Q, \(j=4,\ i=h-2+q,\dots,h\), and all three Roof marks have occurred. The rest of the W arm follows Q and then P is last. P's actual s-prefix condition is automatically satisfied. The lower bound \(h-2+q\) genuinely accounts for W already put early or not.
+- When Q only is early, the very same \(Q<P\) prefix formula applies; its early sector omits just the independent late P, while the W-arm suffix remains after Q.
+
+For each first-terminal prefix with arm sizes \(i,j\), the remainder after the first terminal is fixed as just stated, and Roof is entirely before it. If v is before L, the literal count up to the terminal is
+\[
+2\binom{i+j+3}{3}\binom{i+j}{i},
+\]
+and the hit fraction for W late is \(j/(i+j)\), since its first W-side mark is W and the first s-side mark is s. The prefix has at least one complete arm, so this fraction always has a nonzero denominator.
+
+If v is after L then it is truly before the first of \(P,Q\), since both terminals already require v. Let \(k\) W-arm and \(m\) s-arm points lie before v in this prefix (not counting Roof). Legality is exactly
+\[
+0\le k\le \min(i,h-2),\qquad 0\le m\le \min(j,3).
+\]
+In fact G is the \((h-1)\)-th W-arm point and \(C_s\) is the fourth s-arm point, and if either is not in this true prefix the corresponding cap does not reduce the admissible k or m. For fixed k,m the literal count is
+\[
+2\binom{i+j+4}{3}\binom{k+m}{k}\binom{i+j-k-m}{i-k}.
+\]
+If W is late, the accompanying hit fraction is \(m/(k+m)\) when \(k+m>0\), and \(j/(i+j)\) when \(k=m=0\) (v is then first among the two arms plus v). If W is early the hit count remains zero. These exact binomial insertions retain the two real roof orders, and each true v stop is used exactly once where applicable. They give formulas for all counts in the table below, not a simulation or arbitrary-profile sign search.
+
+Restoring real heads uses precisely the same four beta factors as the signed single-extra proof. If n is the number of marks above \(L\) other than v for W late, the late-W/pre-v, early-W/pre-v, late-W/post-v, early-W/post-v contributions have factors \(A,dA,1,d\) with powers \(\ell^n/n!,\ell^{n-1}/(n-1)!,\ell^{n+1}/(n+1)!,\ell^n/n!\). At fixed \(L\), integration over true \(a,b,u\) gives \((5/6)L^3,(5/24)L^4,(3/2)L^2,(1/3)L^3\), respectively. The final coefficients are \(5,5,3,2\) times the same positive \(T^{n+4}/(n+4)!\). Thus the summed closed shuffle identities give:
+
+\[
+\begin{array}{c|c|r|r|r|r}
+p&q&Z&N(s<W)&3N-Z&2Z-3N\\\hline
+0&0&600786&316770&349524&251262\\
+0&1&584644&304954&330218&254426\\
+1&0&599986&316770&350324&249662\\
+1&1&583844&304954&331018&252826\\
+2&0&594066&315412&352170&241896\\
+2&1&577924&303596&332864&245060
+\end{array}
+\]
+For Q early and P late, the corresponding exact counts are \((285906,160766)\) for \(q=0\), and \((269764,148950)\) for \(q=1\). Both strict signs hold in each sector, with its own true common positive scale. Sum the four physical sectors with their real late-span multiplicities under the fixed held exterior, then restore that exterior. This proves the same fixed pair with no per-order reweighting.
+
+### Exact realizations and limitation
+
+For \(p=q=0\) the full masks are
+\[
+(0,0,1,1,3,7,7,39,39,71,583,31,2079,1615,6591,10239).
+\]
+A true chain cover is \((a,u,r,x),(b,W,G,C_w,P),(v),(s,z_1,z_2,C_s,Q),(y)\), with actual maximum antichain \(\{v,W,s,x,y\}\); direct degree maximum is nine. It has true \(N(b<a)=194232<600786/3\). Both added labels are truly above v, so they are outside the complete \(K_v\); the actual canonical nine-mark prefix and both physical child-reference aliases are unchanged. This is a concrete example with **two** separate exteriors outside the previously signed core condition.
+
+One further exterior of actual mask 16383 is above all fourteen base marks but incomparable with \(P,Q\). It permits both independently late spans under the new gate; extend the first chain by this mark. The real W5 D9 counts are \(Z=1608732,\ N(s<W)=849840,\ N(b<a)=520104\). These are controls besides the analytic shuffle theorem and do not imply arbitrary exterior incidence. For all six naked incidences the same chain cover works, max degree stays at most nine (varying p,q only adds true relations), and exact strict b-minority counts in the table's order are \(194232,189052,193972,188792,192052,186872\).
+
+The proof does not cover a later exterior missing one of \(C_w,C_s\), a different full D(P) or D(Q), or a genuine P/Q relation. Those remain separate from this actual full chosen incidence slice. No native source grade.
