@@ -617,3 +617,23 @@ The bound holds for each correct background, then for the whole original law. Th
 
 
 A control with a genuinely earlier held upper bound on \(v\) appends \((167,679,303,27,8191)\) to the nine-point core. The fourth appended label has exact predecessors \(\{a,b,v,W\}\) and is unrelated to both private branches. It gives \(V<T\) at each actual background, while the last named point is a real common top. The exact tuple \((Z,N(y<x),N(b<a))=(62790,23766,20195)\) has true width five and maximum degree nine. Strict \(b\)-minority holds, and this is a real case of the integration theorem in which the upper limit on \(v\) is not set by the common endpoint cap.
+
+
+### The reversed incidence: the unheld predecessor constrains both x-private names
+
+Under the same genuine common endpoints \(L,T\), let the sole additional unheld cross to a private component be \(v\) preceding **both** \(x\)-private names and neither root or \(y\)-private name. Thus \(v\) is incomparable with \(x,y\) and the \(y\)-private name, and otherwise its true relations against the held exterior give an actual interval \((A,V)\) with \(A\le L\). No relative order is assumed between \(v\) and the two roots. The two \(x\)-private names can form a chain or be incomparable; integrate their shared true window with their actual internal extension count, divided by \(2!\). This factor cancels in the normalized law. We claim
+\[
+                       \frac{8}{15}\le\Pr(x<y)\le\frac35 .
+\]
+
+In each genuine background, \(Y\) has the normalized reverse-linear density on \((L,T)\), independently of \(X\). The \(x\)-density is proportional to
+\[
+                         w_V(t)=\int_A^V(T-\max(t,v))^2\,dv .
+\]
+Positive mass entails \(A<V\le T\) (one may replace any larger proposed \(V\) by the true cutoff \(T\) implied by the private successors). The ratio \(w_V(t)/(T-t)^2\) is nondecreasing: for each fixed \(v\) the ratio of the integrands increases with \(t\) until \(t=v\), then is constant. Thus \(X\) is no earlier than the reverse-quadratic root, giving the upper bound \(3/5\).
+
+For \(t_1<t_2\), the ratio \((T-\max(t_2,v))^2/(T-\max(t_1,v))^2\) is nondecreasing in \(v<T\). It is constant below \(t_1\), increases up to \(t_2\) and then equals one. Therefore the conditional law on \(v\) with full cutoff \(T\) moves later as \(t\) moves later. In particular \(w_V(t)/w_T(t)\), its probability of \(v<V\), is nonincreasing in \(t\). Truncating \(v\) at \(V\) consequently makes \(X\) earlier, so the least probability of \(x<y\) is attained when using \(V=T\) as a lower comparator. With \(D=T-L\) and \(z=(t-L)/D\), this full \(x\)-density is proportional to
+\[
+                  (1-z)^2\bigl[(L-A)+D/3+2Dz/3\bigr] .
+\]
+It is a mixture of Beta\((1,3)\) and Beta\((2,3)\) on \([0,1]\), the latter's normalized mass at most \(1/3\) since \(L-A\ge0\). Their respective hit probabilities against the genuine \(Y\) law are \(3/5\) and \(2/5\), by integration of the survival \((1-z)^2\) of \(Y\). This gives \( (2/3)(3/5)+(1/3)(2/5)=8/15\) as the lower bound; integrating over the true held backgrounds proves the claim. The earlier verified real \((175,687,295)\) continuation is an instance of this reversed incidence, with unchanged exact counts. The same conditional integration therefore handles either additional-parent direction (ranges \([3/5,13/20]\) and \([8/15,3/5]\)); neither direction is forced in the original nine-point entry.
