@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,706 / 129,695 (99.23744%) | 489 | 500 |
+| 5 | 128,708 / 129,695 (99.23898%) | 489 | 498 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
