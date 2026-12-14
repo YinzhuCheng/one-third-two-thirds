@@ -170,3 +170,75 @@ by the same elementary beta expectation, benchmark \(\ell^7\), increasing \(d/\e
 The thirteen-point example appends exact masks \(71,583,31,2079\) to the original nine. Its genuine \(K_v\) retains the two s-private marks while omitting G,C, which are above v; the marked raw prefix is unchanged under canonical naming. The displayed five-antichain persists and one valid cover is \((a,u,r,x),(b,W,G,C),(v),(s,z_1,z_2),(y)\). The real maximum incomparable degree is 9. Here \(Z=79520\), \(N(s<W)=37200\), \(N(b<a)=25760\), by the standard exact ideal recurrence, verifying true strict b-minority and the genuine inequality in this fixture.
 
 An actual fourteenth point can have mask 7775, above both C and \(z_2\), incomparable to each of \(r,x,y\). It gives genuinely different r-side cutoffs (r-side terminal; comparison arms share this actual later letter). The same chain cover extending the C chain works, \(\Delta=9\), and \(Z=111300,\ N(s<W)=51600,\ N(b<a)=36060\). C still strictly shortens W/G by one real exterior rank. These counts are not load-bearing proof certificates. The theorem covers the stated complete incidence, not every feasible exterior in the original cid317 entrance; no source grade.
+
+
+## Two genuine earlier W slots and a common-cap degree boundary
+
+The true lower ideal on
+\[
+a,b,u,v,W,r,s,x,y,z_1,z_2,G,C_1,C_2
+\]
+has complete masks
+\[
+(0,0,1,1,3,7,7,39,39,71,583,31,2079,6175).
+\]
+Thus \(s<z_1<z_2\) is a true private chain, G has complete strict predecessor set \(\{a,b,u,v,W\}\), and \(G<C_1<C_2\) are the two actual new W-arm stops with strict predecessor sets \(D(G)\cup\{G\}\) and \(D(C_1)\cup\{C_1\}\). No other relations between these arms and r/x/y are silently added. Assume D9 and that every remaining actual exterior point is truly above \(C_2,z_2\). Then the fixed incomparable pair \(s,W\) is balanced, in fact
+\[
+1/3<\Pr(s<W)\le57/112.
+\]
+This is the prescribed two-early-slot gate, not an all-continuations claim for the native core.
+
+### The real D9 rigidity
+
+Each of x,y is already truly incomparable to precisely nine marked points: \(v,W,s\), the other child, \(z_1,z_2,G,C_1,C_2\). A remaining actual exterior cannot be below a marked point because this is a true lower ideal. Thus every such exterior must be above both x and y, and hence r. Together with its actual successors \(C_2,z_2\) ancestry, it therefore lies above all fourteen marks. In this geometry independent earlier or later r-side true cutoffs are impossible under D9: they must be the same genuine first remaining exterior successor \(T\) (or terminal). Relative to the original twelve marks the W/G cutoff is at \(C_1\); the s chain is uncut until the genuine common \(T\), with \(C_1<C_2\) both lying in the intervening real positions. No assumption bounds their coordinate gap ratio.
+
+### True weighted shuffle with fixed a,b
+
+Hold the true exterior coordinates and the actual \(a,b\), and put \(M=\max(a,b),\ A_0=M-a,\ D=T-M\). For true u let
+\[
+L=\max(M,u),\quad \ell=T-L,\quad d=L-M,\quad A=L-a.
+\]
+The actual r/x/y and s-chain volumes multiply to \(\ell^6/18\). Integrate v at the true G position \(G=L+t\): its Euler factor is \(A+t\), from \(a<v<G\). Conditional W before G has length t for W late (\(W\ge L\)), and length d for W early. The two real ordered marks \(C_1,C_2\) above G give factor \((\ell-t)^2/2\). The exact remaining volume pieces are therefore
+\[
+\begin{array}{c|cc}
+ & W\ {\rm late}& W\ {\rm early}\\\hline
+ A\text{ piece}& A\ell^4/24&A d\ell^3/6\\
+ t\text{ piece}&\ell^5/60&d\ell^4/24.
+\end{array}
+\]
+W early never hits \(s<W\). In the A piece, the two true arms of lengths 4 and 3 interleave uniformly, giving \(3/7\) for \(s<W\). In the t piece, W has physical rank 1 or 2 in its length-five arm, corresponding to the two equally weighted orders with v. The chance W precedes the first s-arm mark in those two cases is the probability of one or two initial W-arm letters, respectively \(5/8\) and \((5\cdot4)/(8\cdot7)\). Thus the t-piece hit probability is \(57/112\), proving the upper bound at once. Let \(\alpha=2/7\) and \(\beta=59/112\) be the late centered scores \(3P-1\).
+
+For \(u\le M\) the actual range is \(a<u<M\), length \(A_0\); \(A=A_0,\ell=D,d=0\). After factoring the common \(1/18\), the lower centered sum contributed by that range is
+\[
+\frac{\alpha}{24}A_0^2D^{10}
++\frac{\beta}{60}A_0D^{11}.
+\]
+For \(u>M\), \(d=u-M,\ell=D-d,A=A_0+d\). The early/late mass ratios in the constant-A, \(A=d\), and t pieces are \(4/10,8/10,(5/2)/11\), from the true beta integrals on \([0,D]\) with late densities \(\ell^{10},d\ell^{10},\ell^{11}\). This u range contributes
+\[
+\frac{\alpha-4/10}{24\cdot11} A_0D^{11}
++\left[\frac{\alpha-8/10}{24\cdot11\cdot12}
++\frac{\beta-5/22}{60\cdot12}\right]D^{12}.
+\]
+Their true combined sum is
+\[
+\boxed{\frac{A_0^2D^{10}}{84}+\frac{617 A_0D^{11}}{73920}
++\frac{5D^{12}}{19712}>0}
+\]
+for every nonempty actual fixed-head sector \(D>0\). Restore the factor \(1/18\), heads and exterior. No source/configuration sign enumeration appears.
+
+### Calibrated continuation boundary
+
+The displayed masks without additional exterior produce true \(Z=186480\), \(N(s<W)=74430\), \(N(b<a)=60480\). They have exact width five by the original marked antichain and the chain cover \((a,u,r,x),(b,W,G,C_1,C_2),(v),(s,z_1,z_2),(y)\); direct true degree maximum is nine. G and both C marks are above v and hence outside the genuine \(K_v\), so their presence does not alter the canonical nine raw marks in this fixture. Counts are exact controls via the usual ideal recurrence, not inputs to the proof.
+
+Optional common-cap boundary (separate from D9 source claims): if the W arm has length \(n\) including W and G, use the two late probabilities \(3/(n+3)\) and \((9n+21)/(2(n+4)(n+3))\), and color their centered scores \(\alpha,\beta\). The volume table becomes \(A\ell^n/n!,A d\ell^{n-1}/(n-1)!\) and \(2\ell^{n+1}/(n+1)!,d\ell^n/n!\) for late/early respectively. The retained r/s arms still give \(\ell^6/18\). The same two u sectors, restoring both heads a,b via beta integrals under the actual common cap, give lower centered sign proportional to
+\[
+5\alpha+\frac{6(n+7)}{n+1}\beta-\frac{5n}{n+6}-2 .
+\]
+For clarity, after u integration the coefficients of \(A_0^2D^{n+6}, A_0D^{n+7},D^{n+8}\) are respectively
+\[
+\frac{\alpha}{n!},\quad
+\frac{2\beta}{(n+1)!}+\frac{\alpha-n/(n+6)}{n!(n+7)},\quad
+\frac{\alpha-2n/(n+6)}{n!(n+7)(n+8)}
++\frac{2(\beta-(n+1)/(2(n+7)))}{(n+1)!(n+8)}.
+\]
+Integrating the two head-order sectors multiplies these by \(2(n+6)!,(n+7)!,2(n+8)!\) times the same positive beta factor. The resulting signs at \(n=4,5,6\) are respectively \(1227/280,75/88,-12/7\) after the positive common normalization. Appending another private C gives the genuine \(D10\) fixture \(Z=393120,\ N(s<W)=136290\), still balanced under the common-cap gate confirmed by saturation; two additional C marks give genuine \(D11\), \(Z=762960,\ N(s<W)=233200<Z/3\). These are failures/successes of the named pair in the specified family, not wider theorems or conjecture counterexamples. No native ledger grade.
