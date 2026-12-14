@@ -56,3 +56,31 @@ Now an exceptional point precedes the first \(s\)-successor. It must follow \(d\
 If \(x\) comes after the first \(s\)-successor, then \(\ell\le3\), so the last score is positive. Otherwise \(\ell\le4\). Every negative word must be \(d\)-first with \(x\) somewhere before the first \(s\)-successor. Move \(x\) to the first position, leaving all other exterior labels in order; this is legal since \(x\) has no exterior predecessor. The target is \(x\)-first with score 60 in the preceding calculation. At most one inverse puts \(x\) second, owing at most 30. At most two other inverses put \(x\) later in that prefix, owing at most 3 each. Thus a target retains at least 24 and is charged only within its own inverse group. With at most one exceptional point, the only negative case is \(d,x,y\) before the first \(s\)-successor, of score \(-15\); its target \(x,d,y\) leaves 45. All the uncharged \(x\)-first words already had score at least 60.
 
 The number of \(x\)-first exterior words is exactly \(|\mathcal L(E\setminus\{x\})|\). Summing the matched groups and the remaining nonnegative words proves the theorem. This covers, for example, a single extra exterior with actual predecessor mask 191 when \(d\) is raw7, but not arbitrary \(s\)-missing points: the true comparisons \(c,v,d<y\) and the upper bound of two such points are proof assumptions. An original source key is not promoted unless all its continuations satisfy a proved branch.
+
+
+## All d-supported exceptions: a different fixed auxiliary price
+
+In the same actual lower-ideal geometry, drop the assumption of at most two exceptional points. Keep their actual incidence hypothesis: every exterior point other than \(x,d\) either is truly above \(s\), or is truly above all of \(c,v,d\) and misses \(s\). Then D9 alone suffices:
+\[
+\delta(v<u)+\frac{13}{10}\delta(b<a)\ge
+\frac{39}{5}|\mathcal L(E\setminus\{x\})|>0.
+\]
+This price is fixed, not selected by a word or by the number of exceptions. Since \(s\) already misses the four distinct points \(c,r,x,d\), it allows at most five such exceptional points. The limiting issue in the previous proof was therefore the fixed price, not necessarily the number two.
+
+Use exactly the same slot formulas with a fixed readout \(\delta(v<u)+\lambda\delta(b<a)\), \(\lambda=13/10\). From the displayed initial counts the six coefficients in the \(x\)-first case are
+\[
+(21+3\lambda,\;14+2\lambda,\;2+5\lambda,\;10+4\lambda,\;-9+3\lambda,\;-6+3\lambda).
+\]
+In the \(d\)-first case the second, fourth and sixth entries become \(5-4\lambda,\;1-2\lambda,\;-3\), respectively. In the \(s\)-supported-first case the four coefficients are \(21+3\lambda,\;5-4\lambda,\;14+2\lambda,\;4-2\lambda\). The only negative coefficient there is \(-1/5\) on \(h\), with \(h\le4\) as before, so that entire case is strictly positive.
+
+Now fix one actual exterior word after deleting \(x\), allowing all actual ways to restore this same \(x\). If the word starts with an \(s\)-supported label, restoring \(x\) first gives \(j=\ell=1\) and a score at least 69; every other restoration stays \(s\)-supported first and has positive score. Otherwise the reduced word starts with \(d\). Let \(m\) be the number of exceptional letters after \(d\) but before its first \(s\)-supported letter (or before the end). Thus \(0\le m\le5\). If \(m=0\), all \(d\)-first restorations with \(j=\ell=1\) have \(H_d=3+15\lambda-3\lambda h>0\), and restoring \(x\) second has nonnegative score; the \(x\)-first score is \(762/10\).
+
+Suppose \(m\ge1\) and work in units of ten times the actual score. Inserting \(x\) first forces \(j=2,\ell=m+2,k=1\), giving \(762+72m\). Inserting \(x\) second gives \(36-123m\). For a later position before the first \(s\)-supported letter, the value is \(117-42m\), with at most \(m\) such positions. For a position after the first \(s\)-supported letter the value is \(159-42m\), with at most \(5-m\) such positions: if such an insertion is legal then the real \(x\) already misses \(v,r,s,d\) and the \(m\) preceding exceptions, and every additional exterior letter preceding \(x\) is also incomparable with it by its complete predecessor set. Different late positions require different numbers of these additional letters. All the displayed scores are obtained by substituting into \(D,T,J\) above with \(h=1\) for \(d\)-first cases with \(j=1\) or \(x\) second. They count true ties. Any unavailable position merely removes a possible charge. The always-legal first \(x\) position is used only in its own group, recovered by deleting \(x\).
+
+Thus the scaled complete score in the group is at least
+\[
+798-51m-m(42m-117)_+-(5-m)(42m-159)_+
+ \ \ge\ 798-51m-93m-51(5-m)
+ \ =\ 543-93m\ \ge\ 78.
+\]
+This is one uniform inequality over the real budget \(m\le5\), not sign validation over a table of extensions or profiles. Restoring the original uniform law and using \(39/5=78/10\) gives the stated bound. Strict b-minority again concludes \(\delta(v<u)>0\). Points missing \(s\) that do not follow all of \(c,v,d\), other blocker types, and all-source coverage are outside this lemma.
