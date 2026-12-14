@@ -354,3 +354,92 @@ With Y, true a=1. For either weak name \(L^5=L^6+[h\ge1]\le 2L^6\); the latter a
 No weak other normal at all, so when C* is late first normal necessarily actual strong at K. K2,3,4 per eligible tau ordinary scores at alpha8 are 60,150,190.8 before any nonnegative J bonus; C* release d+2≥5 makes it late in these groups. K5 p_J3 has C* late and positive grouped ordinary mass, while K5 p_J4 is the debt just treated structurally with now \(a\le2\). At alpha8 one actual K5 p4 C*-early book is −736.8 and one late C* slot −25.2, by the same d3 true p and genuine head formulas. K6 C*-early three-τ score is3204, and one true late C* slot contributes \(45g(6)+12·(1/5)Z_6=1808.4\). With at most four source books per b, and \(L^5_C\le L^6_C+1\), the whole negative bound \(4(736.8+25.2(L^6_C+1))=3048+100.8 L^6_C\) is strictly smaller than the genuine K6 donor \(3204+1808.4L^6_C\). No need to draw from K7, which itself has positive early score5121 and positive late ordinary count. Optional absence of any actual strong normals uses its true K7 terminal, not a fictitious normal slot. This bank choice responds to the actual absence of Y, not the number of weak names appearing early in a conditional book.
 
 Thus the genuine omit-9/no-s branch with root-only possible Y is signed for arbitrary true strong support, including K≤5, at fixed prices chosen once by genuine existence of Y. Other omitted-support cases are not re-proved here. No source grade or conclusion beyond the pinned roof geometry.
+
+## Nonroot predecessors of the weak normal: uniform signed cutoff proof
+
+Use exact native cid769/r1 full genuine roof core \((0,0,1,1,7,7,23,23,39,87,1015)\) with original T=0123456789. Raw4 r,5 s,8 z,9 fixed r-private L3 and 10 M last common above all H. Actual D9,width four, exactly two comparable b-only \(X_1<X_2\); true t0 \(C^*\parallel X_1,X_2\), and \(D_H(C^*)=\{r,6,7\}\) (so C* truly misses s, raw9, z). Exactly one genuine other weak normal Y exists and has at least one true nonroot roof predecessor. All ordinary normals above X2. Fix SAME bank \((7,1,3/5,1/5)\) on \(U=u<b,V=v<u,S=s<r,J=[9<8]\), genuine original inverse events. No root-only proof is assumed for private support.
+
+### True feasibility and exact H/exception relation
+
+Weak Y misses z, thus cannot have true predecessor M. Its nonempty genuine private-predecessor set, within {6,7,9}, is exactly one of \(\{6\},\{7\},\{6,7\},\{6,9\},\{6,7,9\}\), because \(6<_P9\); r then genuinely needed and s optional. Y cannot precede C* (it transmits X2), and \(C^*<Y\) possible only if Y truly needs both6,7. Retain that relation when actual; do not count the other exterior orientation then. In particular Y may require raw9 but not C*; raw9 support doesn't force C* relation.
+
+Genuine minimal witness: append (11,2059,223,6239) to the pinned raw core. C* has exact D as assumed; Y=6239 has true sole private H predecessor raw6 (with r), and Y∥C*. All masks closed, actual Δ9, width four via antichain (7,8,9,11) and cover (0,2,4,6,9,10),(1,5,8),(3,11,12,14),(7,13). Exact \((N,U,V,S,J,bfirst)=(339195,114094,110223,99408,157304,97957)\), strict minority, fixed whole score15043.8. Thus real nonroot support isn't excluded by D9.
+
+### Same true root book, refined late placements and actual order of C*,Y
+
+Fix literal strong normal word (truly above z) and each physical H gap, earliest K or actual 7 sentinel. Strong cannot actually precede C* or Y in P (would transfer z); hence for each W=C*,Y its real strong-prefix cut h_W is the length of the initial actual strong order before the first genuine successor of W (or total strong length if none). Their own relation C*<Y, when true, is imposed in addition and never silently made incomparable. In τ=(r, permutation of 6,7,9, M), r-private order 6<9 gives the three actual tau orders (6,9,7),(6,7,9),(7,6,9); p_J=3,4,4 and C* latest ancestor ranks d_C=4,3,3. Y's actual d_Y is the latest supported private rank in tau, actual 2,3,4. Real i≤j≤t=min(K−2,4). Mark W's release from d_W is \(d_W+[i<d_W]+[j<d_W]\), max with i+1 iff truly needs s. For d≤4 release is always uniform by physical gap6. The harmless K≤4 and K5 p_J=3 contributions are proved below using the same signed cutoff bound; only K5 p_J=4 can owe.
+
+At K5,p_J4, actual H6=raw9 and H7=M. Let a be number of strong names before raw9, b before M. M spends v,X1,X2,C*,Y as true incomparable, so \(1\le a\le b\le4\). If Y DOES NOT need raw9, raw9 spends s,z,raw7,v,X1,X2,C*,Y, and a=1. Both C* and Y then genuinely have p≤5 in this source (d≤3, t3), so the true late slot count of each is \(L_W^5=h_W+[h_W\ge a]+[h_W\ge b]\), target after moving raw9 earlier \(L_W^6=h_W+[h_W\ge b]\). If Y NEEDS raw9, it cannot occur early in this source and has no slot before actual raw9; a≤2, and its true legal late slots inject into K6 late Y slots under the same roof move. C* still has \(L_C^5\le2L_C^6\). Move exactly raw9 before all strong exteriors while retaining M after b of them; K6 true donor. In both cases b and the fixed literal order classify distinct donors; with Y not needing 9 there are ≤2 source τ orders, and with need9 ≤4 source books (two a values times two τ orders). A single K7 donor by moving M before all true held strong names is kept once for this shared literal word across b≤4.
+
+For both late, moving raw9 cannot erase the actual exterior chronology; deleting it from the old slot arrangement can collapse at most two individual positions per mark (immediately differential slots of that roof). Thus old joint late placements ≤4 times target legal joint late count, or ≤2 if Y needs raw9 (then Y cannot be before old raw9, so its slot map is injective). This statement respects true C*<Y versus incomparability; when \(\parallel\) the joint count also equals product plus min of the common eligible prefix lengths if both had full original early release. At K6 and K7 all three actual τ orders are genuinely allowed once the real above-M conditions of their common held strong word are imposed. Each late head weight on that aggregated donor is multiplied by precisely its true joint literal count. The late Y slots by themselves are always \(h_Y+[h_Y\ge b]\) at K6, \(h_Y\) at K7. If C* is early and C*<Y, it automatically precedes all those late Y positions; if Y early and C* late then that whole category is absent. Early two-weak orders count one same-gap placement per genuinely legal orientation, never inventing the invalid reverse.
+
+### Exact signed head coefficients
+
+Alpha7 genuine ordinary two-B head \((g(m),Z_m)\) and genuine t0 C*-first head \((G(n,m),W(n,m))\) are the explicit binomial formulas in the preceding root-only proof. For fixed i,j and actual tau, let \(w=(3/5)(3[i=0]-1)+(1/5)(3[j\ge p_J]-1)\), \(h(m)=g(m)+wZ_m,\ e(n,m)=G(n,m)+wW(n,m)\). Write p,q for actual C*,Y physical release. The four scalar coefficients (both early; per late Y with C* early; per late C* with Y early; both late per real placement) are exactly
+\[
+\begin{split}
+B&=\sum_{n=p}^K\left([\ C^*\parallel Y\ ]\sum_{m=q}^n h(m)+\sum_{m=\max(n,q)}^K e(n,m)\right),\\
+E_C&=\sum_{n=p}^K e(n,K),\qquad
+E_Y=[C^*\parallel Y]\sum_{m=q}^K h(m),\qquad L=h(K).
+\end{split}
+\]
+
+Summing the exact coefficients over the eligible root pairs gives the following fixed values in the K5, p_J=4 source: \(E_C=-796.8,L=-25.2\). Summing across the three donor orders gives \(E_C=2259,L=1898.4\) at K6 and \(E_C=2871,L=1765.8\) at K7. These two coefficients do not depend on the early Y cutoff. In particular the all-late debt is bounded by \(4\cdot2\cdot25.2\) times the same K6 joint placement count, whether there are two sources and factor four or four sources and factor two, and is paid by \(1898.4\) per placement.
+
+### The two signed head kernels and a genuine deletion sign
+
+Keep the actual root prefix 0≤i≤j≤t=min(K−2,4). Write P for the genuine τ=(r,6,9,7,M) book, with (p_J,d_C)=(3,4), and R for either of the two other τ books, with (p_J,d_C)=(4,3). Let p=d_C+[i<d_C]+[j<d_C] and q_d=d+[i<d]+[j<d], where d is Y's true latest predecessor in τ. At a fixed root pair put w=(3/5)(3[i=0]−1)+(1/5)(3[j≥p_J]−1). At an ordinary first-normal gap m let h_m=g(m)+w Z_m; at a C*-first pair of gaps let e_{nm}=G_0(n,m)+w W_0(n,m). Here the explicit integer polynomials are:
+\[
+g(m)=-(m+2)(m-3)(m-8)/2-(m-5)(m+2)/2,quad
+Z_m=(m+1)(m+2)(m+8)/2+3(m+2),
+\]
+\[
+A=\binom{m+3}{2}, L=\binom{m+3}{3}-\binom{m-n+3}{3},quad
+G_0=11A-3L-15(m+3),quad W_0=8A+3L+3(m+3).
+\]
+In formulas where n is a gap we always have n≤m. No other H constraint is dropped.
+
+Adding an actual s predecessor to Y replaces q_d by max(q_d,i+1). Every removed slot has i>0 (because d≥2), and then w≤−1/5. Here h_m<0 for every m≥0: 10(h_m at w=−1/5)=−6m³+29m²−27m−218; for m≥5 group the cubic and quadratic; on m=0..4 the quadratic-cubic term is bounded by its continuous maximum 29³/243<101, sufficient. Also e_{nm}<0 whenever n≥p≥3. Multiply by five: at w=−1/5 this is 47A−18L−78(m+3), decreasing in n. For n=3 its value is −(7m²−25m+222)/2, negative by negative discriminant. Consequently requiring s can only raise B (both early) and E_Y (Y early/C* late), whether or not Y-first is allowed. E_C and the all-late coefficient are unchanged. Coupled late-slot masses are unchanged too, since actual late slots follow at least five roofs whenever a donor is needed and s is already out at those late positions where Y could legally occur. More precisely at K5 in an R book i≤3, and at K6/7 i≤4; s has physical rank i+1≤5, so no subsequent slot is clipped. At K≤4 we use the deletion sign only for the actually early contribution. Hence one may drop the s flag in all lower estimates of these coefficients, not from the true poset or from its placements.
+
+### One rank derivative, not a list of private ideals
+
+For incomparable C*,Y let B_d(K) and E_d(K) denote the no-s head coefficients, separately on P and R with the appropriate root prefix. Sum over each actual (i,j). Increasing d to d+1 removes precisely the following three sets of possible Y gaps:
+\[
+\begin{array}{c|ccc}
+m &d&d+1&d+2\\\hline
+\text{lost root pairs}& i\ge d & i\le d\le j & j\le d .
+\end{array}
+\]
+This follows directly from q_{d+1}−q_d=1+[i=d]+[j=d]; it does not assert that arbitrary such d corresponds to a real ideal. Intersect each displayed set with the actual root prefix. Thus for each lost triple (i,j,m), the removed E term is h_m and the removed B term is
+\[
+[K-\max(p,m)+1]_+ h_m+\sum_{n=p}^{m} e_{nm}.
+\]
+The first term counts the true Y-first orientation, including its own same-gap order; the second counts the other orientation, including its distinct same-gap order. If C*<Y the first term is absent. The d-shift here is only a uniform signed estimate on genuine integer releases; it is not an operating choice of comparisons or price.
+
+For K≥6 all three strips are present within the fixed root prefix t=4 and the removed B term is affine in K: its slope is exactly the removed E term. Evaluating the strip identities gives the following closed differences (scale five, x=K−6):
+\[
+\begin{aligned}
+5(B^P_2-B^P_3)&=1983+1566x,&5(B^P_3-B^P_4)&=6672+5682x,\\
+5(B^R_2-B^R_3)&=-921+9x,&5(B^R_3-B^R_4)&=-7926-597x.
+\end{aligned}
+\]
+For independent reproduction, the first and second polynomials' three strip contributions at x=0 are respectively \((-1236,2175,1044)\) and \((-600,3870,3402)\); the R contributions are \((-3984,975,2088)\) and \((-3600,-90,-4236)\). Their slopes are five times the discounted h sums on exactly these strips. The t=3, K=5 R book gives 5(B_2−B_3)=−1764 and 5(E_2−E_3)=−510; these are the same three strips with j=4 simply absent, not a new support test. Thus for K6/7, B^P decreases and B^R increases in d, and E^P decreases in d while E^R is lowest at d3. For K5 the R source is worst at d2 among d≤3. Since the s-cut is a signed deletion, these are true lower envelopes for every allowable private ideal and both true s flags.
+
+For clarity, the absolute anchors used below are single-kernel values, with an exact way to verify them without minima or rank sign scans: set H(q)=Σ_{m=q}^K h_m and use
+\[
+E_d=\sum_{i≤j≤t}H(q_d),quad
+B_d=\sum_{i≤j≤t}\sum_{n=p}^K
+  \left([q_d≤n]\big(H(q_d)-H(n+1)\big)
+  +\sum_{m=\max(q_d,n)}^K e_{nm}\right).
+\]
+When q_d>n the first summand is zero, and when C*<Y omit it throughout. The endpoint convention is H(K+1)=0. Direct binomial summation gives scale-five anchors: K5 R,d2 (B,E)=(−12681,−2197); K6 P,d4 (21408,8070); K6 R,d2 B=381, R,d3 E=2481, and R,d4 B=9228. With C*<Y the only possible d is the C* rank in each τ if Y omits9, and d4 if Y requires9. The first-only K6 anchor totals for those two possibilities are respectively 10101 and 21273, scale five; the K5 R,d3 first-only B is −7194. These are fixed structural equalities. Finally, changing K6→K7 with the same true release adds precisely E_C(7)+E_Y(7) to B (omit E_Y when C*<Y), by splitting the two real orientations of the new top-gap boundary. Also E_d(7)−E_d(6)=h_7 summed over the full root prefix. This gives grouped E_Y(7)≥4372.2 directly from E_Y(6)≥2606.4 and the grouped h_7=1765.8.
+
+### Revised conservative joint donor invoices
+
+If Y omits9 and is incomparable with C*, each source R book owes at most 2536.2 in B and 439.4 in E_Y. Use the upper bounds twice; no private-set correlation is needed. The actual grouped K6 donor has B≥4434=(21408+2·381)/5 and E_Y≥2606.4=(8070+2·2481)/5. The K7 donor has B≥11677.2=4434+2871+4372.2. Therefore E_Y covers twice the two sources' bill after slot collapse (1757.6); the K6 base unpaid is ≤638.4 per b. The common E_C late-Y invoice is exactly with at most two sources, leaving ≤928.2 per b (at most 1593.6 times the donor's late Y count plus one extra slot, versus 2259 times that count). Thus the unique K7 base alone covers ≤4(638.4+928.2)=6266.4, without using any K7 mixed term.
+
+If Y omits9 and truly C*<Y, the comparability itself fixes both true private predecessors: no other support minimum. Use the no-s baseline uniformly, K6 B≥2020.2, K7≥4891.2, source 2B≥−2877.6. By the actual-order-preserving donor accounting above this leaves 857.4 per b plus 928.2 only if h_Y≥1, and the K7 genuine mixed reserve 2871h_Y suffices.
+
+If Y requires9 and is incomparable with C*, the two R d=4 anchors are forced and the P envelope is B≥4281.6; grouped B≥7972.8. If C*<Y then all three private predecessors are forced and grouped B≥4254.6. In either case use h_Y≤7. Y is always truly incomparable with z and M; no strong label can precede it in P, and the initial h_Y genuinely strong labels preceding its first successor are incomparable. Thus the incomparability budget allows at most seven, even when Y also needs s. In the incomparable branch 928.2(7+1)=7425.6<7972.8. In the comparable branch the actual same K7 reserve is ≥7125.6+2871h_Y; after the K6 payment the excess over the residual is at least 20431.2−841.8h_Y in its positive-debt range, still positive at 7. Retain the original joint late injection (including its real sole order when C*<Y), so no same-gap count or donor source changes.
+
+The earlier K≤4 and P-at-K5 harmless directions can also be checked without enumerating private ideals. Before C* is legal only the ordinary early coefficient matters. At K4 only d2 can occur, with raw h contributions by successive possible gaps −63.6,−60,208.8 (sum 85.2). At K5 P,t=3,d4 has no slot; d2 or3 both retain the whole h5=680.4, their m4 term is nonnegative and negative lower contributions are bounded by 104.4 for d2 or 20 for d3, from the same signed strips. An actual extra s condition cannot worsen these sums. All-late coefficients here are unaffected by the cutoff change. This completes the paper proof for this geometric subgate. The scope does not include other C* roof supports, or arbitrary numbers of weak exterior points.
