@@ -4,7 +4,7 @@ The [independently reviewed three-comparison proof](D9_W5_SIX_HEAD_D7_OPPOSITE_R
 
 Native 085 two_chain, phase 0, mode 0, physical head \(a,b,u,v,c,R,W,S\), masks \((0,0,1,1,2,7,13,13)\), exact width five. The identical last two physical masks only describe predecessors, not actual successors. Both reference-relative mask tuples equal the physical tuple.
 
-| Original alias | Frozen ordinal (zero-based) | Literal | Exact original colex |
+| Original alias | Frozen ordinal (one-based) | Literal | Exact original colex |
 | --- | ---: | --- | --- |
 | cid172/r2 | 651 | 01234576 | [[3,1],[6,1],[8,1],[14,1],[15,1]] |
 | cid172/r12 | 661 | 01234567 | [[3,1],[6,1],[8,1],[11,1],[15,1]] |
