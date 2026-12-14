@@ -251,3 +251,61 @@ Indeed, in the restoration proof all \(L\) retained letters before the first tru
 In the intended canonical setting, the true first eight labels of \(K_c=P\setminus U_P(c)\) force the exterior hypothesis either if \(K_c\) is genuinely exhausted there, or if its ninth full mask is strictly greater than 111. In the latter case a minimal missed exterior would be available after the eight labels with mask at most 111, by the same argument above. A ninth mask greater than 111 in this ideal is one of \(167,175,239\): it contains the full \(d\)-ancestry and may additionally require \(v\), or \(v,s\). The strict threshold is essential to this particular argument. It supplies a source search gate, not a claim that every such word occurs in the frozen catalogue.
 
 As nonempty checks for the extra values, append just 175 or 239 to the true eight-point pattern. Exact original \((Z,N(ba),N(vu),N(rv))\) are respectively \((313,104,104,105)\) and \((219,72,78,63)\). Both have strict minority, maximum incomparability degree seven, and fixed score zero. A genuine top antichain of size four or five attains the corresponding exact ambient width without changing these normalized probabilities or \(K_c\). No original source credit is claimed for these examples.
+
+## Adjacent native model: the equality (39,111) gate
+
+Let \((a,b,u,v,c,r,s,d,w)\) be a genuine lower ideal in a degree-nine poset \(P\), with complete strict masks \((0,0,1,1,2,7,15,39,111)\) in the displayed order. Assume exactly two true minima \(a,b\), strict true \(b\)-minority \(3N(b\prec a)<Z\), and that these nine labels are the prescribed initial segment of a genuine complete lexicographically least topological naming of \(K_c=P\setminus U_P(c)\), where \(U_P(c)\) denotes the strict upper set. The prescribed first five physical labels are retained. The conclusion applies to any original fixed reference **with the physical projection \(u\prec_T v\prec_T r\)**: the two corresponding consecutive forward comparisons cannot both have probability \(>2/3\). We do not assert that the reverse \(v\prec u\) wins throughout this gate.
+
+The supporting exact insertion identities are pinned in [the signed (39,79) paper](https://github.com/YinzhuCheng/one-third-two-thirds/blob/816d457976d9bcff89690ce94aecd9ede99f69db/research/d9/D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md), particularly “Paper closure of the stipulated true (39,79) entrance” and “Native mother theorem with a true D23 anchor.” This is the equality case, not an assumption of a ninth mask \(>111\).
+
+### Two true canonical gates
+
+Every genuine exterior of the seven-point core follows c or r. Otherwise choose a minimal exterior missing both. Every exterior predecessor would be a smaller counterexample, so its full predecessor mask is in the first seven and omits c,r, hence is at most 79. It belongs to \(K_c\), is not d (which follows r), and is already available after the actual first eight labels. Keeping those eight fixed, place it ninth and complete the lawful topological naming of \(K_c\); this strictly preempts 111. In particular all exterior points in this usage follow b.
+
+Every exterior of the first eight marks missing both c and s follows d. Otherwise choose a minimal exterior missing c,s,d. It is not w, which follows s; every outside predecessor would be a smaller such counterexample. Its full predecessor mask lies within the first eight and omits c,s,d, hence is at most 47. This equally preempts ninth mask 111 in \(K_c\). A genuine D18, D19, or D23 point follows c and is not in \(K_c\), so none of these masks themselves preempts any raw position there.
+
+### D18/D19 minority exclusion, with literal adjacent swap
+
+Suppose an actual \(g\) has complete mask 18 or 19. It is above c, incomparable with u,v, and minimal in \(B=P\setminus\{a,b,u,v,c\}\). The original head count gives
+\[
+\delta(ba)\ \ge\ 3e(B+\{u,v\})-2e(B+\{c\}),
+\]
+where \(e\) counts extensions of the indicated actual induced set. For b first, the true prefixes ba,bca give the lower count; any other b-first prefixes help the inequality. For a first, before b only u,v can be inserted since all exterior points follow b and the other marked successors require b. Thus equality here is not required before true a-support is proved. The true contribution on one held \(B\)-word is \(3(UV+\min(U,V))-2H\), with real gap counts U,V,H for u,v,c including zero and both legitimate labeled orders for a tie of u,v.
+
+Hold a true \(B-g\) word. Let L count the labels preceding the first actual c-successor (terminal if none), j be the true v-cutoff, and q be the last g-restoration gap. The fixed c-incomparables \(a,u,v,r,s,d,w\) give \(L\le6\); \(g\parallel u,v\) gives \(q\le7\). Every actual successor of g follows c, so \(q\ge L\) and all gaps \(0,\dots,q\) are legal. The same genuine slot count as the linked D18/D19 argument gives the lower bound
+\[
+16+(4-2L)q+L(L-1)+(6+3q)j+3\min(j,q). \tag{1}
+\]
+In detail, gap zero supplies at least \(16+6j\) because both true head cutoffs increase there; each positive gap p contributes at least \(4+3j+3[p\le j]-2\min(L,p)\). Their exact sum is (1). For \(L=0,1,2,3\) its adverse bound at \(j=0\) is already positive (respectively at least 16,16,18,8).
+
+For \(4\le L\le6\), group the true retained words by the **actual first L labels as a set** and the entire identical suffix. All possible prefix names other than r,s follow r by the first canonical gate. Thus any s-first prefix has r immediately second. Swap the two adjacent truly incomparable labels to inject into r-first words of the same group, without changing the genuine prefix set or suffix. A r-first word has \(j\ge1\) because \(r\parallel v\). The true mean of j in this group is therefore at least \(1/2\). The first g-successor, if one exists, is in the identical c-successor suffix; the true q (including terminal sentinel) is consequently constant, so every member has the same true number of g restorations. Average (1), drop its nonnegative last term, lower the mean to \(1/2\), then use adverse \(q=7\). The strict lower bounds for \(L=4,5,6\) are \(27/2,15/2,7/2\). The actual groups are disjoint. Summing contradicts strict b-minority.
+
+Now if some exterior misses a, choose a minimal such exterior. It must be above c (it cannot be above r) and no exterior predecessor can precede it while missing a by minimality. Its only complete predecessors are b,c, so it is exact D18, impossible. Thus all exterior points follow a. If a real blocker \(u<z\) misses both v,r, choose an actual minimal exterior at or below it. The first support gate forces it above c, and its true full downset is contained in \(\{a,b,u,c\}\). It has mask 19 or 23. D19 is excluded; hence there is an actual D23 anchor \(x\), chosen once from P. No uniqueness of x is assumed.
+
+### The D23 anchor and the only removed shuffles
+
+Keep the fixed bank \(F=\delta(v\prec u)+4\delta(b\prec a)\) of the linked native mother theorem. Its critical condition is at most one exterior point other than x,d that misses **both** s,c, and that point if present follows d. Suppose two such points y,z exist. The seven already named c-incomparables use all other places, so after deleting \(a,b,u,v,c,x\), the complete set not above c is the actual A-group \(\{r,d,y,z\}\) with \(r<d<y,z\), and the B-chain \(s<w\). Here \(d<y,z\) follows from the second canonical gate. The only cross edge at equality 111 is \(r<w\). Indeed, w's complete mask places neither d nor y,z below it; the true nine-point ideal prevents an exterior predecessor entering w or s; and neither y nor z follows s. No other A/B incidences are changed from the linked argument.
+
+Fix the two literal prefix subwords and **the whole actual suffix** starting at the first c-successor. Legal interleavings of the prefix subwords all have this suffix. If w is not in the prefix no shuffle is removed. If it is, r is also present; the extra edge excludes exactly the shuffles with \(w\prec r\). Such a shuffle necessarily starts with s,w before its first A-name r, so every removed shuffle has actual v-cutoff \(j=0\). Consequently the mean of j cannot decrease under the removal. Grouping counts literal retained words once; every x successor lies in the fixed c-suffix, so x's last true restoration slot q (including sentinel) and all earlier restoration availability are common within the group. No weight from an unrelated suffix is used.
+
+Write A,B for the actual two prefix lengths, \(L=A+B\). For \(B>0\) the old unrestricted shuffle lower mean is
+\[
+e_0=\frac{A}{A+B}+\frac{A(A-1)}{(A+B)(A+B-1)}
+\]
+with the second term zero when appropriate, because the first two A-names r,d miss v. The same lower mean holds after the true cross-edge deletion by the preceding zero-cutoff observation. The linked argument gives the true group bound
+\[
+(L+1)(4+3e-L)+3(e+1)+(8-L)\min(0,4+3e-2L).
+\]
+Indeed early x-restorations take all L+1 initial slots; the number of later slots is fixed within this actual group and at most \(8-L\), so the negative part is applied **after** the literal average. The expression is increasing in e. For \(B=2\), the inherited bound is \(A^2-13A+9+30e_0\ge5\) on \(0\le A\le4\). For \(B=1\), the \(A=0,1,2\) cases have strictly positive early supply and nonnegative late term; the \(A=3,4\) bound \(A^2-15A+23+30e_0>0\) gives strictness. For \(B=0\), the literal v cutoff obeys \(j\ge\min(2,A)\), and \(4+3\min(2,A)-2A>0\). These are the same signed native mother theorem estimates, now within the actual restricted shuffle domain. Thus two such y,z contradict strict b-minority.
+
+The final common F calculation from the linked paper requires only this at-most-one missing-c exception above d and the true chain-count bound \(T(j,\ell)\le4\ell\) for \(j=C_v,\ell=C_s\). That bound is unchanged: v's real incomparables \(b,u,c,r,x,d\) give \(j\le5\), and s's real \(c,r,x,d\) give \(\ell\le7\). If \(j\le4\) it is immediate; if \(j=5\), \(T(j,\ell)=5\ell-10\le4\ell\). The genuine w still follows both v and s. All hypotheses of the F restoration now hold, so
+\[
+F\ge36\,|\mathcal L(E\setminus\{x\})|>0,
+\]
+where E is the actual exterior of the seven-point core. Strict b-minority implies \(\delta(v\prec u)>0\), which rules out the designated original strict \(u\prec v\). This is a conclusion on the original law, not a majority assumption inside any held class.
+
+### No-blocker branch and source boundary
+
+Without a true blocker, \(D(u)=D(v)=\{a\}\) and \(U(u)\setminus U(v)\subseteq \{r\}\cup U(r)\). For each true word \(u\prec v\prec r\), exchange those same physical u,v positions. Any u-successor that is not a v-successor follows r or is r, so the later u crosses no true private successor. The exchange is legal and injective. Since \(u<_P r\), the partition into \(u\prec v\prec r,\ r\prec v,\ v\prec u\) yields \(2\delta(v\prec u)+\delta(r\prec v)\ge0\) for the fixed reversals of precisely the stipulated \(u\prec_T v\prec_T r\). This closes the original mathematical scope without claiming a single fixed inverse necessarily wins across both structural branches.
+
+This statement specifies the complete mathematical continuation class; exact original-reference and prior-grade reconciliation is separate.
