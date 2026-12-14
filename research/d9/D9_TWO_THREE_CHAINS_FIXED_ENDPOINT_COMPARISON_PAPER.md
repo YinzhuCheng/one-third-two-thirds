@@ -164,3 +164,31 @@ Fix genuine outer coordinates \(a=.10,b=.20\), ancillary roots of physical indic
 The first profile flattens strictly before the common cutoff and the second does not. The obstruction has positive measure since the relevant inequalities are strict. Simply leaving the two ancillary roots unheld does not give equal affine profiles either: with \(X\) and the top held, their true factor on the \(u\)-head is \((X-\max(b,u))_+(T-\max(b,u))_+\), absent from the \(v\)-head.
 
 Thus equal true middle and endpoint caps in a legal, strict-minority original continuation do not force the matched-head premise. The new four-private-successor comparison alone does not cover this original obligation. This is not a counterexample to balance of the fixed pair (or to the separate old weighted score). Exact source key and grouped original alias digests are \(\texttt{c7646e151adf886544304669a6ef30e58ed0e2f741fcac81b3a9a8522fca900e}\) and \(\texttt{73cb233e164a406dd7e3a97d4497122720cb372c2c9e9bb098338574a6fc2d09}\). No key is promoted.
+
+
+## Two genuinely short successors: integrate the actual ancillary chain
+
+A different unequal-head extension works without the \(8/5\) longer-cap assumption. Retain the \(E\)-arm \(u<r_0<E\), the \(Y\)-arm \(v<F<Y\), the actual ancillary chain \(r_1<X\) with \(u<r_1\), and a two-name chain \(C_1<C_2\) with both \(r_0,r_1<C_1\). All these relations are actual, and no other unheld cross-constraints are allowed. The genuine conditioned lower limit of \(r_0,F,r_1\) is the common \(L\) in addition to their corresponding head predecessors. Both middles have a true held cap \(R\), both endpoints a true cap \(T\), \(L<R\le T\). Require the actual upper caps of \(r_1,X,C_1,C_2\) all to be \(T\). The actual \(u,v\) head weights beyond \(L\) may differ and be truncated, but are nonincreasing (genuine held upper cutoffs suffice), with any nonnegative mass of head positions below \(L\) retained. Crucially do **not** hold \(r_1,X\) fixed. Under these conditions the fixed endpoints \(E,Y\) are strictly balanced.
+
+Normalize \(L=0,T=1\), \(c=(R-L)/(T-L)\). At \(r_0=s\) and effective \(u\)-threshold \(t=\max(0,u)\le s\), integrating the genuine \(X\) and the two ordered private names yields, up to the common factor \(1/2\),
+\[
+                      I_t(s)=\int_t^1(1-z)(1-\max(s,z))^2\,dz .
+\]
+Here \(z\) is the actual unheld coordinate of \(r_1\). For \(s_1<s_2\), the ratio of the two kernels \((1-\max(s_i,z))^2\) increases with \(z\). Hence \(I_t(s)/I_0(s)\), the conditional tail probability \(r_1\ge t\), is nondecreasing in \(s\). For each actual fixed \(t\), the additional cutoff \([s\ge t]\) preserves this ratio direction. Taking primitives and a positive mixture over the head positions shows that the law of \(E\) is stochastically no earlier than the normalized density
+\[
+ P_0(\min(z,c)),\qquad P_0(z)=\int_0^z I_0(s)\,ds
+         =z/4-z^3/3+z^4/4-z^5/20.
+\]
+In the other direction, write the effective \(E\)-middle weight as \(m_0 I_0(s)+\int_0^s w(t)I_t(s)\,dt\), with \(m_0\ge0\) and \(w\) nonincreasing. Dividing by \(s\) yields the sum of a nonincreasing term and the average on \([0,s]\) of an integrand nonincreasing separately in \(t\) and in \(s\); hence the ratio is nonincreasing. Therefore \(E\) is stochastically no later than the normalized density \(g_2(z)=\min(z,c)^2\). The independent \(Y\)-arm, whose integrated head volume is nondecreasing with ratio to \(s\) nonincreasing, is between \(g_1(z)=\min(z,c)\) and \(g_2\).
+
+For the lower bound, \(P(g_2<g_1)\ge2/5\): after cancelling \(c^3\), the surplus over \(2/5\) of the denominator is \((1-c)^2/10\). For the upper bound, let \(F_0(z)=P_0(\min(z,c))\) and compute \(P(F_0<g_2)\). By splitting the single integral at \(c\), two thirds of the product normalization minus the hit numerator is
+\[
+ \frac{c^3}{30240}
+   (3+9y+858y^2+814y^3-81y^4-315y^5-28y^6),\qquad y=1-c .
+\]
+This is strictly positive: the three negative higher powers cost at most \(424y^3\). At \(c=1\) the comparison upper bound is \(557/840\). Both bounds are for one true background after integrating the actual ancillary chain; integrating the held background gives the original fixed-pair conclusion.
+
+For original-shaped width-five D9 controls, use literal marked labels
+\((a,b,u,v,r_0,r_1,r_2,E,X,F,Y,C_1,C_2)\) with full masks \((0,0,1,1,7,7,7,23,39,11,523,55,2103)\). Both stoppers need the actual \(r_1\), and the second also needs the first. The exact tuple \((Z,N(E<Y),N(b<a))=(119070,73359,34650)\) has strict \(b\)-minority. Holding \(r_1,X\) individually can give a legal conditional value above \(2/3\): with \(a>b\), scaled \(r_1=1/100\), no earlier cut elsewhere, the resulting \(E\)-middle density is proportional to \(\min(t,h)(1-\max(t,h))^2\) with \(h=1/100\), whereas the other endpoint density is \(z^2\). For this conditional claim, the sign of \(3N-2Z\) after cancelling positive factors is the sign of the integral against \(1/4-t+3t^4/4\); dividing by \(h\), its untruncated limiting integral is \(1/140\) and the removed initial contribution is at most \(h/4\), with a nonnegative restored contribution. Hence the conditional violation is real. The whole fixed pair in the original fixture is nevertheless balanced.
+
+Append actual masks \(607,16383\) to these thirteen marks for a genuine \(R<T\) calibration: the first is above both middles but not the endpoints, ancillary chain or stoppers, and the second is a common top. Now the independent exact tuple is \((455910,266568,131970)\) with the same genuine width and degree. The canonical initial nine remain correct; the new middle-cap and top points both follow \(v\). No new native key is inferred: forced ancestry and true coincident caps in every continuation still need a source argument.
