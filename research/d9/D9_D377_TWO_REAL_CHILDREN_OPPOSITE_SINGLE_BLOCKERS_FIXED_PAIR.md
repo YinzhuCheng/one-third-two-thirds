@@ -559,3 +559,20 @@ Now apply this before assuming any real stoppers in the original cid317 nine-poi
  n_0+n_x\le5,\qquad n_0+n_y\le5.
 \]
 Hence \(n_0=5\) forces true full twins and \(n_0\ge4\) forces the common fixed pair to be balanced, with no assumptions on the remaining exterior geometry. More generally the theorem resolves the case \(n_x,n_y\le1\) even when \(n_0\) is small. The unresolved source cases under this reduction have \(n_0\le3\) and at least two actual one-sided successors on some side. This is a true scope implication and not yet a complete source-key replacement.
+
+
+## Two private ideals with the same genuine external cutoffs
+
+There is a complementary, degree-free bound using the **same** fixed pair \(x,y\). Suppose the named subposet is the disjoint union of \(x<A\) and \(y<B\), with \(m=|A|,n=|B|\). Allow arbitrary internal order on each of \(A,B\). There are no relations between these two named components. Require that the actual strict predecessor sets of \(x,y\) outside the named subposet are equal, that the actual external predecessor sets of all members of \(A\cup B\) coincide, and that any external strict successor of any named point follows **all** named points. Then
+\[
+ \min\!\left(\frac12,\frac{m+1}{m+n+2}\right)
+ \le \Pr(x<y)\le
+ \max\!\left(\frac12,\frac{m+1}{m+n+2}\right).
+\]
+In particular the fixed pair is balanced for \(1/2\le (m+1)/(n+1)\le2\). Equal private sizes suffice even when the private orders are nonisomorphic.
+
+To prove the statement, realize the original linear-extension law by the uniform volume measure on the order polytope: every simplex for a fixed linear extension has the same volume. Hold all actual exterior coordinates fixed and use their true constraints on named coordinates. Write \(L\) for the common lower cutoff of \(x,y\), \(T\) for the common upper cutoff of all named points, and \(H\) for the maximum of \(L\) and the actual common lower cutoff of the private points. If \(L\ge T\) the conditional mass is zero; if some private point exists and \(H\ge T\), again the mass is zero. If no private points exist the conditional distribution is the ordinary square for \(x,y\) and the claim is immediate. Otherwise put \(\sigma=H-L\), \(\ell=T-H\), \(a=e(A)/m!\), \(b=e(B)/n!\), with \(e(\varnothing)=1\).
+
+If both roots are early (before \(H\)), the weight is \(\sigma^2ab\ell^{m+n}\) and half of it has \(x<y\). If both are late, the weight is \(ab\ell^{m+n+2}/((m+1)(n+1))\). Fixing the actual two internal branch orders before interleaving gives the same first-root probability \((m+1)/(m+n+2)\) for each pair of internal orders. In the two mixed cases the weights for \(x\) early and \(y\) early are respectively \(\sigma ab\ell^{m+n+1}/(n+1)\) and \(\sigma ab\ell^{m+n+1}/(m+1)\). Their joint hit proportion is therefore also \((m+1)/(m+n+2)\). All pieces have been calculated under one fixed true exterior measure. Integrating gives the claimed interval.
+
+For an exact real width-five D9 test, append masks \((175,687,303)\) to the actual nine-mark core \((0,0,1,1,3,7,7,39,39)\). The first two new points form the size-two \(x\)-only chain, the third is the size-one \(y\)-only side. The common external strict predecessor set for the three private points is \(\{a,b,u,v,r\}\), and the upper endpoint is common. Exact \((Z,N(y<x),N(b<a))=(11502,4740,3580)\), confirmed independently; all three extra points are above \(v\), so the actual \(K_v\) naming is unaltered. This geometry is possible even with two one-sided successors, but is not forced elsewhere in the native source: distinct actual lower or upper cutoffs require a different argument.
