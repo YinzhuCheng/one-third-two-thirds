@@ -1,0 +1,29 @@
+# Fixed two-comparison proof for the comparable-normal boundary
+
+Independently reviewed paper theorem for this true comparable-normal family. No complete original-catalog entry is promoted. Keep the genuine seven-roof head model of the published two-comparison theorem: actual b-only chain \(X_1<X_2\), true \(C^*\) above all H and incomparable to \(X_2\), all ordinary normals above both \(u\) and \(X_2\), including \(Y\). The only actual missing-\(u\) exteriors are \(X_1,X_2\), and \(C^*\) actually follows \(b,u,v\). Exactly two actual normals are not above all H; they form \(Y<Z\) and \(Y\) has no H ancestors. No terminal-z condition or fixed shape of H is needed. Both low normals are incomparable to \(C^*\): their being below \(C^*\) would transfer \(X_2\), and their being above \(C^*\) would make them full-H. They cannot have a full-H normal predecessor. The fixed bank is \((25/4)\delta(u<b)+\delta(v<u)\), true original inverse events. This proves the same comparable-normal class as the background 6:1 attempt without its last unpaid slot; it does not claim 8:1 positive.
+
+Fix the true H order and literal word of all full-H normals. Let \(q\) be the last H ancestor position of \(Z\) (zero for empty), and \(a,d,b\) be the actual late permissible prefix lengths for \(Y,Z,C^*\) in that normal word, ignoring \(Y<Z\) for these three individual lengths. The endpoint is the true terminal slot when no successor. The full-H normals cannot precede any of these three in P (the comparison to \(C^*\) would transmit X2); hence they really are prefixes. By \(Y<Z\), \(a\le d\). By D9, \(a\le2\): Y is incomparable to H and C*. If Z has \(h\) H ancestors, its other \(7-h\) H labels and C* already take \(8-h\) incomparable places; hence \(d\le h+2\le q+2\) and \(d\le8\) because \(h\le6\). All prefixes are nonempty.
+
+Write \(F(n)=(n+2)(n-2)(7-n)/2\) for the already exact ordinary-head 6:1 score and \(U_n=(n-5)(n+2)/2\) for exact centered \(U\) at an ordinary first normal gap n. These follow from the published chain prefix counts, including n=0 and n=7. C*-first after all H has exact 6:1 score −27 and centered U 15 if C* is also incomparable to X1, or −16 and 14 if X1<C*. Normal-first after all H has 6:1 score 0 and U 9.
+
+Multiply the proposed score by 4 and set \(V(q)=\sum_{n=0}^6 (4F(n)+U_n)(7-\max(n,q))\). The ordinary early sequence \(4F+U\) is \((-61,-42,-6,35,69,84,68)\) with prefix sums \((-61,-103,-109,-74,-5,79,147)\). Thus \(V(q+1)-V(q)\) is minus that prefix: V first increases then decreases. Direct sums give \(V(0)=-126,V(2)=38,V(7)=0\); hence V≥−126 always and V≥0 for q≥2. The unweighted sum of 4F+U over n=0..6 is 147.
+
+The disjoint actual classes are:
+
+1. Both low normals are early. If \(Y\) is in gap n, \(Z\)'s possible early slots number \(7-\max(n,q)\), with the one true Y-before-Z tie. All \(b\) choices of \(C^*\) late are present. Contribution \(bV(q)\).
+2. Only Y is early (Z cannot be early without Y). The late Z and \(C^*\) genuinely allow both same-gap literal orders, so their count is \(T=db+\min(d,b)\), independently of Y's n. Contribution \(147 T\).
+3. Both are late. Let \(J=\sum_{i=0}^{a-1}(d-i)\) count the genuinely \(C^*\)-first words. It must be in gap zero before the first held full-\(H\) normal (also the sole gap if there is none); place \(Y\) in \(i\) and \(Z\) in \(j\ge i\), with the unique \(C^*\)-first order at a tie. The total late number is \(L=\sum_{i=0}^{a-1}\sum_{j=i}^{d-1}(b+[i<b]+[j<b])\): count one base position and each true tie increment, keeping both in a triple tie. Net late contribution is at least \(-102J+9L\); it equals \((-108+15)J+9(L-J)\) in the adverse branch and \((-64+14)J+9(L-J)\) in the other.
+
+It suffices to prove \(4S_{\rm new}=bV(q)+147T-102J+9L>0\) for the adverse t0 branch.
+
+* \(a=1\): \(J=d,\ L=T+d\). Hence \(4S_{\rm new}\ge b(156d-126)-93d+156\ge63d+30>0\).
+* \(a=2,b=1\): \(J=2d-1,\ L=3d,\ T=d+1\). Therefore \(4S_{\rm new}\ge V(q)+249-30d\). For \(q\le1\), d≤3 and V≥−126 give ≥33. For \(q≥2\), V≥0 and d≤8 give ≥9.
+* \(a=2,b\ge2\): \(J=2d-1,\ L\ge b(2d-1)\), and \(e=\min(d,b)\ge2\). Thus \(4S_{\rm new}\ge b(V(q)+165d-9)-204d+102+147e\ge126d+126>0\), using \(d,e,b\ge2\) and \(V(q)\ge-126\).
+
+Each held H/rest word has strict surplus, including the former possible \((a,b,d,q)=(2,1,\ge6,7)\) gate: the very C*-first configurations that caused the debt get a positive centered-U contribution sufficient to pay it. The proof retains both equal-gap orders wherever legal and does not reassign score by word. The genuine 16-point 8:1 countercontrol has a=d=b=1 and lies in this proof; its failed score does not imply absence of a balanced pair. No original formal entry is credited.
+
+## A single low-roof predecessor of \(Y\)
+
+The same fixed bank is nonnegative if \(Y\) has exactly one true \(H\)-ancestor, provided its rank \(p\) is at most four in **every** genuine \(H\) order. This rank premise holds when the ancestor is one of the two minimal roofs of the \((2,1,2)\) shape. Keep all other hypotheses, in particular \(Y<Z\). Then \(a\le3\) by D9 and \(q\ge p\). In the both-early family require \(n\ge p\). For \(p\le3\) removing terms beyond the \(p=1\) cutoff can only remove negative coefficients; at \(p=1\) the weighted sum is nonnegative on \(q\ge1\) by the same one-turn calculation. At \(p=4\) all retained terms are nonnegative. In the only-\(Y\)-early family the true tail of \(4F+U\) is at least \(208\), by subtracting the actual early prefix with \(p=1,\ldots,4\) from the full sum. The late formulas are unchanged.
+
+If \(a\le2\), the preceding bounds suffice. For \(a=3,b=1\), the exact \(J=3d-3,L=4d-2\) give \(208T-102J+9L=496-62d\ge0\). For \(a=3,b\ge2\), \(J=3d-3,\ L\ge b(3d-3),T\ge db+1\) give at least \(164d+460>0\). A nonnegative signed score suffices to exclude the original two strict comparisons; strictness is not asserted at the last boundary with \(b=1\).
