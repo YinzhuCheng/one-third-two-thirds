@@ -53,3 +53,22 @@ In width-four cid769 with exactly one actual B genuinely waiting for \(b\), ever
 For illustration, append \((183,11,2063)\) to the original cid769 ten-point ideal. Then \(W=3996,\ p=2/9,\ \delta_U=1332\). Appending instead \((503,11,2063,6159,14351)\) gives genuine exact width four and D9 with strict \(b\)-minority; \(W=21450,\ p=4/11,\ (A,B,C)=(51480,29250,21450)\), so \((\delta_U,\delta_V)=(-1950,42510)\). The two cases genuinely use different exits. These exact counts merely illustrate the criterion.
 
 The first new analytical obstruction for two actual misses of \(u\) is precise: \(B/W-1\) then includes a possible second position of the run, not only its first-place probability. The same finite hazard lemma survives, but relates the whole run to a first-place hazard too weakly on its own. The next proof should constrain the actual joint first/second occurrence mass, or use an additional true shared-release condition.
+
+
+## A double-B contradiction from one exact convex inequality
+
+In the two-of-three head theorem, assume every actual remaining point waits for \(b\). In \(R\) let the points missing \(u\) be exactly the true two-point chain \(X<Y\). Let \(\mathcal H\) consist of the actual remaining points missing \(v\) (the roofs, with \(X,Y\) not roofing). All other actual points truly wait for both \(u,v\), and here assume they also genuinely wait for \(Y\) (no special point). Put \(M\) for the number of roofs preceding the first such ordinary in an \(R\)-extension, using the actual terminal roof count when no ordinary exists. Assume \(2\le M\le7\) on all genuine \(R\) words. This is automatic in the native no-special scope with at most seven roofs and every actual ordinary requiring at least two roofs. No other tail relations are restricted.
+
+Set \(x=A/W-1\), \(y=B/W-1\). First delete the true \(X,Y\) from \(R\) and fix the remaining literal word. Here \(M=m\) is read on that exact word. No roof waits for either B: a roof above a B would have inherited \(v\), contradicting that it is a roof. By the true requirement of \(Y\), every ordinary follows both B labels. Hence the \( \binom{m+2}{2}\) ordered placements of \(X,Y\) are genuine, including their literal order in one gap. Conditional on the remaining word under the uniform \(R\) law, the expected number of roofs before \(X\) is \(m/3\): count the two positions of \(X,Y\) as a weak ordered allocation, or use the exchangeable composition of the \(m\) roof labels into the three gaps of the two B labels. The expected initial B length is \((m+1+1)/\binom{m+2}{2}=2/(m+1)\) by precisely counting a leading \(X\) and a leading \(XY\). Therefore with the **same originally tilted** \(M\) on \(\mathcal L(R)\),
+\[
+ x=\tfrac13\mathbb E M,\qquad y=2\mathbb E(1+M)^{-1}.
+\]
+No flat law on the doubly deleted words is assumed.
+
+Suppose both fixed inverse margins were nonpositive. Since \(C=W\), the three-prefix identities give \(y\ge1/3\) and \(3x\ge4+6y\). Writing \(q=\mathbb E(1+M)^{-1}\), this forces \(q\ge1/6\) and \(\mathbb EM\ge4+12q\). But the elementary fixed inequality
+\[
+ m+\frac{24}{m+1}\le10 \quad(2\le m\le7)
+\]
+is equivalent to \((m-2)(7-m)\ge0\), with equality only at the endpoints. It follows that \(4+36q\le10\), hence \(q=1/6\), \(\mathbb E M=6\), and \(M\) is supported on \(2,7\). These equalities require *both* endpoints in the genuine support. This is impossible: the graph of linear extensions of a finite poset is connected by adjacent interchanges of incomparable labels (move the first unmatched desired label left one step at a time). Between two adjacent true words the number of roofs before the first ordinary changes by at most one. Interchanging two ordinary labels can change which is first, but keeps that number. Thus the actual support of \(M\) is an integer interval. This also handles the genuine no-ordinary terminal, where \(M\) is constant. We obtain a strict exit among the original two fixed directions without a separate endpoint convention.
+
+The first genuine obstacles to this particular contradiction are \(M=0,1\) or a special point not waiting for \(Y\): in the former case the same convex inequality is false, and in the latter the \(X,Y\) placements and the first break of the initial roof/B runs are no longer governed by the same single \(M\). Neither obstruction is in itself a counterexample to the two fixed comparisons. A common-law repayment for these cases remains necessary; changing the fixed exit with the exterior word is not an option.
