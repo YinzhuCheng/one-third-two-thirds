@@ -525,3 +525,19 @@ A true chain cover is \((a,u,r,x),(b,W,G,C_w,P),(v),(s,z_1,z_2,C_s,Q),(y)\), wit
 One further exterior of actual mask 16383 is above all fourteen base marks but incomparable with \(P,Q\). It permits both independently late spans under the new gate; extend the first chain by this mark. The real W5 D9 counts are \(Z=1608732,\ N(s<W)=849840,\ N(b<a)=520104\). These are controls besides the analytic shuffle theorem and do not imply arbitrary exterior incidence. For all six naked incidences the same chain cover works, max degree stays at most nine (varying p,q only adds true relations), and exact strict b-minority counts in the table's order are \(194232,189052,193972,188792,192052,186872\).
 
 The proof does not cover a later exterior missing one of \(C_w,C_s\), a different full D(P) or D(Q), or a genuine P/Q relation. Those remain separate from this actual full chosen incidence slice. No native source grade.
+
+
+## A minimum-pair bound before choosing an exterior incidence
+
+The following observation removes a hypothesis from the full fourteen-mark branch, including incidences not covered by the preceding fixed \(s,W\) comparison results. Suppose a finite poset has exactly two minimal elements \(a,b\), actual \(D(u)=D(v)=\{a\}\) and \(D(W)=\{a,b\}\). Require every element other than \(a,b,u,v\) to be above \(b\), and every element other than \(a,b,u,v,W\) to be above \(u\). If all strict successors of \(W\) are above \(v\), and some element other than \(u,v\) is incomparable with \(W\), then \(\Pr(b<a)<1/3\).
+
+Indeed let \(R=P\setminus\{a,b\}\), and let \(e_u,e_v,e_W\) count extensions of \(R\) starting with the indicated label, and \(e_{uv}\) those starting with \(u,v\) in that order. In \(R\) the three possible first labels are \(u,v,W\). Counting the true initial parts up to the arrival of \(b\) gives
+\[
+ N(b<a)=e(R),\qquad
+ Z=2e(R)+e_u+e_v+2e_{uv}.
+\]
+For example the two orders of \(u,v\) before \(b\) have the same legal tail, since both labels have then appeared. The desired inequality reduces to \(e_W<2e_{uv}\).
+
+In a word starting \(W,v\), the next label is forced to be \(u\); replace \(W,v,u\) by \(u,v,W\). Otherwise write the word \(W,u,\sigma,v,\ldots\) and replace that prefix by \(u,v,\sigma,W\). Moving \(v\) earlier is legal in \(R\), and every label crossed by \(W\) is not a successor of \(W\): any such successor would be above \(v\). All target words start \(u,v\). A target with \(W\) immediately after these has at most two preimages, and one with intervening labels at most one. The latter target class is nonempty: after \(u,v\), some label incomparable with \(W\) can be placed before \(W\) (take its predecessors first). This proves strictness.
+
+On the actual fourteen-mark ideal of the preceding sections, the hypotheses for marked points are read from the masks and \(r\parallel W\). The only marked successors of \(W\) are \(G,C_w\), both above \(v\). By saturation of \(v,W,x,y\), every actual exterior is above \(v,W,x,y\) (therefore above \(b,u\)). Thus strict \(b\)-minority is automatic on this entire branch, and cannot itself limit which legal external incidences occur. This proposition does not assert that the pair \(s,W\) is balanced in every such incidence.
