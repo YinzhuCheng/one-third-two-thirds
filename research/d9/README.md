@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,696 / 129,695 (99.22973%) | 496 | 503 |
+| 5 | 128,697 / 129,695 (99.23050%) | 495 | 503 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
@@ -24,7 +24,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 **此前已验收：** 宽 5 [#107 两个原别名共用的六头定理](D9_W5_NATIVE107_R1_R8_SIX_HEAD_FIXED_COMPARISONS.md)保留两枚真实 D13 的不同截止和同隙次序，以三个固定逆向撤去一个有限规范键。
 
-同一固定六头计数也用于 [#110 r4](D9_W5_NATIVE110_R4_THREE_GATE_SIX_HEAD_TRANSFER.md)，保留真实 W、S。另见 [#110 r1/r2 的两逆向复用](D9_W5_NATIVE110_R1_TWO_INVERSE_SOURCE_APPLICATION.md)：没有把 r4 的比较用于 r1/r2。[#112 r1/r2](D9_W5_NATIVE112_R1_R2_D47_TWO_HEAD_APPLICATION.md) 的 D47 仍真等 R，共用同一两逆向真头计数。
+同一固定六头计数也用于 [#110 r4](D9_W5_NATIVE110_R4_THREE_GATE_SIX_HEAD_TRANSFER.md)，保留真实 W、S。另见 [#110 r1/r2 的两逆向复用](D9_W5_NATIVE110_R1_TWO_INVERSE_SOURCE_APPLICATION.md)：没有把 r4 的比较用于 r1/r2。[#112 r1/r2](D9_W5_NATIVE112_R1_R2_D47_TWO_HEAD_APPLICATION.md) 的 D47 仍真等 R，共用同一两逆向真头计数。另见 [#108 r7](D9_W5_NATIVE108_R7_SIX_HEAD_COMMON_PRICE_PAPER.md)：六头联合矩给共同 2:0:1；#107 r7 已在 P，不重复计数。
 
 **此前已验收：** [C77 的双链端点定理](D9_C77_498_R2_R6_R11_CANONICAL_TWO_CHAIN_TRANSFER.md)用完整规范命名排除等掩码的真危险前沿，宽 5 接回两键、三原别名。
 
