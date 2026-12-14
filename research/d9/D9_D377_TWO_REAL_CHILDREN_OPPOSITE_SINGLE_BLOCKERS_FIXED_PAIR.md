@@ -596,3 +596,19 @@ Completing the square leaves \(D(q)/1080\), where \(D(q)=7+42q-153q^2+72q^3-18q^
 
 
 **Unequal-release boundary in actual width five.** Append \((167,679,303,4095)\) to the actual nine-point core. The last mark is a true common top; the \(x\)-only chain has external release \(r\), the one \(y\)-private point has release \(\max(r,v)\), and both roots have actual lower endpoint \(r\). The actual prefix remains canonical since only the \(x\)-chain stays in \(K_v\) (its first mask is 167, so this child is named first). Exact tuple \((Z,N(y<x),N(b<a))=(14750,5436,4700)\), width five and maximum degree nine. On held coordinates \(r<v<T\) with \(v=(r+T)/2\), \(q=1/2\), \(s=0\), giving conditional probability \(161/240>2/3\); an open set of real backgrounds also fails by continuity. In the full original poset the pair is still balanced. This proves that a width-five D9 native-shaped continuation does not automatically enforce the fibrewise length bound. The reversed-release fixture \((175,687,295)\) has \(H_x=\max(r,v),H_y=r\), exact tuple \((12430,5436,3900)\), the same true width and degree; it belongs to the ratio-free case.
+
+
+### Integrating the actual extra predecessor removes the length check for one unequal-release family
+
+Keep the two private \(x\)-side names and one private \(y\)-side name, the genuine common root lower endpoint \(L\), the common upper endpoint \(T\), and assume neither side has a later external lower endpoint than \(L\), except for one genuine unheld point \(v\) required by the \(y\)-private name. The point \(v\) is incomparable with \(x,y\) and both \(x\)-private names. Hold the true exterior coordinates **except \(v\)**. All the other true relations of \(v\) against held names give its actual interval \((a,V)\) with \(a\le L\), where \(a\) denotes the value of its lower cutoff. We require this genuine lower-cutoff inequality, not a comparison of ordinal positions. There is no cross-relation between the arms. Then on the original law
+\[
+                      \frac35\le\Pr(x<y)\le\frac{13}{20}.
+\]
+In particular no bound on the per-\(v\)-fibre release gap is required in this family.
+
+On each background of positive mass, the \(x\)-density is proportional to \((T-x)^2\). Integrating the actual position of \(v\) below the \(y\)-private coordinate \(t\) gives the exact weight \(f(t)=\min(t,V)-a\); since \(t>L\ge a\), this is nonnegative, and if any true background gives mass zero it can be discarded. Consequently the actual \(y\)-density is proportional to \(g(y)=\int_y^T f(t)\,dt\), independent of \(x\) under this conditioning. Since \(f\) is nondecreasing, its average over \([y,T]\) is nondecreasing in \(y\), so \(g(y)/(T-y)\) is nondecreasing. This makes \(y\) stochastically no earlier than the reverse-linear root, giving the lower bound \(3/5\). Also \(f(t)/(t-a)\) is nonincreasing; by the same weighted-average rule on a tail, \(g(y)/\int_y^T(t-a)\,dt\) is nonincreasing. Thus the true \(y\) is stochastically no later than with the full allowance \(f(t)=t-a\). In normalized \(z=(y-L)/(T-L)\), the latter density is a positive linear combination of \(1-z\) and \(1-z^2\), the first coefficient proportional to \(L-a\ge0\). Against the \(x\)-root survival \((1-z)^3\), these densities give, respectively,
+\[
+ 1-\frac{\int_0^1(1-z)^4dz}{\int_0^1(1-z)dz}=\frac35,\qquad
+ 1-\frac{\int_0^1(1-z)^3(1-z^2)dz}{\int_0^1(1-z^2)dz}=\frac{13}{20}.
+\]
+The bound holds for each correct background, then for the whole original law. This includes the preceding true fixture whose conditional comparison exceeded \(2/3\) when \(v\) was held. It is a bounded original continuation class, not a claim that every legal branch has the stated single additional predecessor.
