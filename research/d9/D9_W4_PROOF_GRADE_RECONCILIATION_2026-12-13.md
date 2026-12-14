@@ -722,4 +722,11 @@ The same source crosswalk adds cid820/r1–4, one normalized key with four old-u
 
 The [exact native source binding](D9_V312_39_79_COMPLETE_NATIVE_COVERAGE.md) confirms cid359/r3–r5 (ordinals 1298–1300): **three separate old structured-finite keys, three singleton aliases**. The canonical mode-zero entry retains the same genuine two-minimum/strict-minority conditions and real u<v<r directions. With an actual blocker, the D19 exclusion forces complete D23 and the anchored theorem gives the fixed reverse vu. Without a blocker, the fixed inequality 2δ(vu)+δ(rv)≥0 excludes strict forward majority on both arrows. The method does not use the recorded numeric term bank or redefine the literal. Earlier r1/r2 were already credited and are excluded. Tag/group delta SHA-256 `5ee95653ac42c8080d4cb861d180cec20b1ee00da9609d7a55b59ba9a0140ea0` / `abed9861028bf2dc1e20e4bf70e3114966efb71ebb13e3391e365430b0c1fa36`.
 
-**Current exact grades:** paper **51,319 / 52,234 (98.24827%)**, 59,110 aliases; structured finite **308 / 379**; unclassified **607 / 749**; total non-paper **915 / 1,128**. Denominator unchanged.
+**Preceding checkpoint:** paper **51,319 / 52,234 (98.24827%)**, 59,110 aliases; structured finite **308 / 379**; unclassified **607 / 749**; total non-paper **915 / 1,128**. Denominator unchanged.
+
+
+### December 14: four further V312 original references
+
+The [complete continuation receipt](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md) supplies two exact (39,167) references (cid361/r2,r3) and two exact (39,175) references (cid362/r2,r3), four previously structured-finite keys and four singleton aliases. The eight-mark theorem excludes the literal \(u\prec v\prec r\) via the same two fixed reverse comparisons; the true canonical source gate forces every exterior above \(c\) or \(d\). Net delta SHA-256 (tagged keys / grouped aliases): `6b546d6f0355c2644b312bd25f61c4f722377eeb91909d7df2644bfc237379d1` / `31f8aaabececebaf03a86d32e2fc1eb7972994eeda5cd609556c6e5660c7a7d2`. Previously credited (39,79), (39,239) or forward/terminal entries are not counted again.
+
+**Current exact grades:** paper **51,323 / 52,234 (98.25593%)**, 59,114 aliases; structured finite **304 / 375**; unclassified **607 / 749**; total non-paper **911 / 1,124**. Denominator unchanged.
