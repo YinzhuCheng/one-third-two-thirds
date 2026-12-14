@@ -693,4 +693,9 @@ The [complete width-four native audit](D9_W4_C57_FIXED_PROJECTIONS_NATIVE_COVERA
 
 The [complete source and continuation routing](D9_W4_NONTERMINAL_Z_ONE_COMPLETE_SOURCE_ROUTING.md) proves every actual legal exterior continuation of the 14 native keys, each with a singleton alias. It first uses the correctly scoped existing results for zero, one, multiple or structurally distinct unsupported exteriors. For two comparable B labels, the proof distinguishes the genuine exception, its actual relation to the two labels, and its actual relation to z. The last audited lemma covers the true branch where the exception succeeds z and up to two ordinary exteriors miss it. The weighting is fixed on each actual poset, not selected inside its extension law. All fourteen were unclassified. Delta key/alias SHA `2d49e2ceb3c115c4c6ccd20213f82fe22c11e27c819bc00e0a4a579d93dbbfa5` / `10aef463abf7dce1c53b199aaf43d378096dc40d0441f01083b6ee01d5b2e09d`. The original two-successor family is not included.
 
-**Current exact grades:** paper **51,268 / 52,234 (98.15063%)**, 59,041 aliases; structured finite **313 / 384**; unclassified **653 / 813**; total non-paper **966 / 1,197**. Denominator unchanged.
+
+### December 14: two alternative original Q9 references
+
+The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md) verifies that ordinals 993 and 1010 (cid285/r2 and cid292/r2) are covered by the existing paper inequalities in both widths. Only the positions of H and T in the original reference change; all four used inverse directions and the actual input laws are unchanged. These are two previously structured-finite keys and two singleton aliases per width. No denominator change.
+
+**Current exact grades:** paper **51,270 / 52,234 (98.15446%)**, 59,043 aliases; structured finite **311 / 382**; unclassified **653 / 813**; total non-paper **964 / 1,195**. Denominator unchanged.
