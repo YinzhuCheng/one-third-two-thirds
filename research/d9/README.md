@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,689 / 129,695 (99.22433%) | 501 | 505 |
+| 5 | 128,694 / 129,695 (99.22819%) | 498 | 503 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
@@ -183,7 +183,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 以上与前段 r3/r9 合计覆盖这一个旧 #498 原记录的 9 个规范键、11 条原别名，不代表整个 C77 型。活跃证据等级统一见[宽五验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。
 
-**C55｜七条已验收原参考。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。未列的原参考不在此范围内。
+**C55｜旧 #499 的十条原参考已经验收。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。这里指旧 #499 这一个真实原记录。
 
 | 原参考与 T | 承重证明与迁移边界 |
 |---|---|
@@ -194,6 +194,9 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 | r7 `012354687` | [同一早根换位](D9_W5_C55_CID500_R6_R7_EARLY_ROOT_EXCHANGE.md)，独立读取 r7 的三项原分；不把两条原分互换。 |
 | r9 `012364578` | [真实孔计数与唯一供体](D9_W5_C55_CID500_R9_R10_SIGNED_HOLE_COUNTS.md#r9-a-short-quadratic-and-one-fixed-layout-repayment)：同一实名 012 布局内偿付。 |
 | r10 `012364587` | [按 8 的真实基隙结清](D9_W5_C55_CID500_R9_R10_SIGNED_HOLE_COUNTS.md#r10-fixed-8-base-gap-without-moving-3)，保留同隙顺序，不调用 r9 的供体。 |
+| r2 `012345687` | [旧双放行纸笔](D9_W5_C55_CID500_R2_R3_R8_PROOF_TRANSFER_INDEX.md)：真 (4<8) 截去前段，直接用已经处理该边的公式，不能套 C77。 |
+| r3 `012345867` | [同一真实双放行柱计数](D9_W5_C55_CID500_R2_R3_R8_PROOF_TRANSFER_INDEX.md)证明原单项 `68`，无需宽四门。 |
+| r8 `012354867` | [同一条数学不等式，不同原参考](D9_W5_C55_CID500_R2_R3_R8_PROOF_TRANSFER_INDEX.md)，不把两别名误并为一键。 |
 
 
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) completes the last two rows of the six-row V311 unit-score application. Under the same original extension law, keep the eighth mark and integrate the signed overlap of the (c,v,r,T) rank windows jointly; dropping that overlap is not a valid width transfer.
