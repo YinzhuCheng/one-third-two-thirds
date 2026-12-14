@@ -864,4 +864,10 @@ The [original-source and proof crosswalk](D9_W5_C77_CID499_R3_R9_PROOF_TRANSFER_
 
 The [reference crosswalk](D9_W5_NATIVE110_R1_TWO_INVERSE_SOURCE_APPLICATION.md) verifies one singleton active F key for cid111/r1, literal `01235467`, flattened ordinal 348 zero-based. Both original inverse directions $u<b$ and $c<R$ survive the different original roof order. No relative order of the two true roofs is assumed by the genuine r2 proof. The fixed 2:1 certificate is not the original five-term ratio. Tag/group `73f05ad128f06fb1f56185c165e65dc9e5ac56239cb996d546af9fc2183f59b2` / `3ba27ceb2e3ba9c9549adcefcfb9cf134a6f83f94ba2fbba324a79553c5dd996`. Net **F→P: one key and one alias**, not another new proof.
 
-**Current exact grades:** paper **128,688 / 129,695 (99.22356%)**, 231,471 aliases; structured finite **501 / 657**; unclassified **506 / 638**; total non-paper **1,007 / 1,295**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,688 / 129,695 (99.22356%)**, 231,471 aliases; structured finite **501 / 657**; unclassified **506 / 638**; total non-paper **1,007 / 1,295**. Denominator unchanged.
+
+### December 15 JST: the last original old #498 reference, C77 cid499/r10
+
+The [exact proof and source transfer](D9_W5_C77_CID499_R10_PROOF_TRANSFER_INDEX.md) uses the ordinal paper sections, not the historical 4,704-length verifier. All original hole lengths and the shared row order survive in width five under D9; $delta(54)+delta(46)$ and the real literal 012364578 are unchanged. The original phase-0 mode-0 occurrence is the unique alias of one normalized key, zero overlap with active P and F; compact LF tag SHA-256 `f7afb31ab2f17ec5d9c068062252d57f372512449a9be9bf8839e7a2a9b1ade3`. Net **U→P: one key, one alias**. Thus this particular record's nine normalized keys and eleven original references are all P in width five; this does not assert closure of the larger C77 family.
+
+**Current exact grades:** paper **128,689 / 129,695 (99.22433%)**, 231,472 aliases; structured finite **501 / 657**; unclassified **505 / 637**; total non-paper **1,006 / 1,294**. Denominator unchanged.
