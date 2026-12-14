@@ -69,3 +69,5 @@ As a function of allowable \(r_*\ge c_*\) this decreases; bound by setting \(r_*
 \]
 is strictly positive: the product is nonnegative at every integer \(c_*\ge2\) and the remainder is at least 17; \(c_*=0,1\) give \(649,243\). This is a single signed factorization, not a sign sweep of charts. These cases exhaust the true exterior words and prove (1).
 
+
+The degree-one and degree-two tilted cutoffs above are instances of the [common Gamma moment identities](D9_GAMMA_GAP_MOMENT_IDENTITIES.md).
