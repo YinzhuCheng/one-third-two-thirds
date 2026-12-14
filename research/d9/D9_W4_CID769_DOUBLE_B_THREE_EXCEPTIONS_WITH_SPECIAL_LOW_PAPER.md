@@ -118,3 +118,58 @@ If H1 truly needs L, the H1-early, L-late order is impossible. Per matched H2 la
 At \(a=6,m=7\), both-highs-late low-early score is at least \(P_L+3-18\ge41\), which pays both possible late fees \(2\cdot18\). If a high can move early, keep the fixed H2 site when it is late and use the genuine H1 gap-seven row (or both highs gap seven when both are early) for the same \(P_L+3-18\) reserve. Nonterminal pinned copies are nonnegative as above, cancelling the possible negative low cumulative at H1 gap two with gaps three and four. The reserve pays at most two extra terminal H-first fees of 18 (only possible when their literal relations allow these placements). The arguments never cross a true high predecessor or allow the special on a forbidden side.
 
 This leaves only the true singleton support \(\{s\}\) releasing at roof rank 4, 5 or 6 in late special-first carriers not already covered by the earlier M1015 result. It does not claim a source or width grade change.
+
+
+## Completion of the singleton \(\{s\}\): a disjoint recovery of its actual roof sites
+
+The remaining physical ranks four through six for the low's sole genuine roof predecessor \(s\) are covered at the very same \(6:1\) price. We group actual placements of \(s\), and in one case also of \(M\), in a fixed real carrier. This replaces the previously open boundary in the preceding sections.
+
+In a late special-first carrier \((m,a)\in\{(6,6),(7,6),(7,7)\}\), select the actual chronological high order \(H_1,H_2\). Write
+\[
+P_r=\sum_{n=r}^6g_6(n),\qquad(P_1,\ldots,P_6)=(56,65,65,55,37,16),
+\]
+where \(r\) is the actual roof rank of \(s\). Keep the strong-normal word and all true later placements fixed when summing the earlier slots. In gap seven, the L-first reserve when one or two highs go early is at least \(2P_r-27\) or \(3P_r-27\) for \(a=7\): pin the highs in gap seven and count the original literal orders around the special. For \(a=6,m=7\) pinning any early highs in gap seven gives at least \(P_r+3-18\). The ordinary-first partial low sums at high sites below seven, needed in these bounds, are nonnegative after grouping. The only possible negative cumulative for a singleton is at the first high site two when \(r=1\); it is \(-9\). Sites three and four give \(1+19\) with the same literal multiplicity whenever such a deficit occurs: for two early highs, the true maximum of their releases is at least four, so if the first releases at two, the second is at four or later. This absorbs the negative prefix separately from the held terminal high sites. When the special has a real tie at six, the two extra high pin counts at six are nonnegative by the actual one- or two-mark prefix sum of the same list. At \(m=a=6\) the terminal special-first value is nonnegative and no late repayment is needed.
+
+### Marked carriers: \(z\) last among the six old roofs and \(M\parallel s,z\)
+
+Place in this class all carriers with \(a=m=7\), \(z\) last among the old roofs, and \(M\parallel s,z\). Every possible physical rank-six \(s\) lies here: \(z\) must follow \(s\), and an earlier \(M\) then cannot require \(s,z\). At \(z\), its five old misses, the two B marks, \(L\) and \(M\) exhaust D9. Thus both highs, the special, and every normal require \(z\); no special or normal in a rank-six \(s\) carrier can occur before \(z\).
+
+Fix the true order of the four remaining old roofs \(r,6,7,9\), and the true final special and strong-normal word. We restore \(s,M\) jointly; all roofs precede the special and the first strong normal here. Place \(s\) after \(j\) of the four roofs, \(0\le j\le4\), keeping \(z\) last among old roofs. Let \(d\) be the last index of a true predecessor of \(M\) in the four-roof word; \(d=3,4\) since \(M\) requires \(9\) and its old predecessors, and truly misses \(s,z\). The exact allowed old-six gaps for \(M\) are
+\[
+ d+[j<d]\le k\le6,\qquad r_L=j+1+[k\le j].
+\]
+Here \(k=6\) means \(M\) after \(z\), when both high releases are six; otherwise they are seven. The formula counts the two sides of \(s\) with their proper literal identities. True late placement permissions are unchanged since the special and all strong normals see the same entire roof set. Summing these short arithmetic intervals gives:
+\[
+\begin{array}{c|rr|rr|rr}
+ &\multicolumn{2}{c|}{M\text{ before }z}&\multicolumn{2}{c|}{M\text{ after }z}
+ &\multicolumn{2}{c}{L\text{-first early donor}}\\
+ d&N&P_{\rm sum}&N&P_{\rm sum}&J_1&J_2\\\hline
+ 3&12&588&5&278&1551&2973\\
+ 4&6&294&5&278&1125&2253
+\end{array}
+\]
+For example the five after-\(z\) placements have \(P\) values \(56,65,65,55,37\). Per roof order the one- and two-high early donors are \(2P-27,3P-27\) when the highs first release at seven, and \(3P-27,6P-27\) when they first release at six. These are the counts of the real weakly ordered high sites on the two sides of the special. Thus the table uses fixed true arithmetic and no sign check over continuation masks.
+
+Let \(N,P_{\rm sum}\) without the side qualification denote the totals across both sides. If \(F\) truly needs \(L\) (or is absent), \(L\) is early: the \(k\) early labels including \(L\) give at least \(kP_{\rm sum}-27N\) and the other actual low positions can debit at most another \((k-1)27N\). The mean of \(P\) exceeds 49, which suffices.
+
+If \(F\parallel L\), the six roof misses, special and \(F\) give eight fixed misses of \(L\), allowing at most two legal late sites for it. For each held late \(H_2\) slot with physical index \(j\le6\), if \(H_1\) genuinely needs \(L\), its \(t\le j\) late sites admit at most one late low on the first site and at most two on the rest. When any late \(H_1\) site is legal its first strong gap after \(F\) is legal: no previously passed normal can genuinely precede it, and its low can be restored early first. Thus the both-late debt is bounded with the actual same-site low order by \(t(P_{\rm sum}-81N)+27N\) for \(t>0\) and zero if \(t=0\). After using the true donor \(J_1\) on each \(H_2\) site, the lower bounds are
+\[
+\begin{array}{c|c|c}
+d&\text{bound at site }j&\text{total possible debt over distinct late }H_2\text{ sites}\\\hline
+3&1551+\min(0,459-511j)&34+545+1056<2973\\
+4&1125+\min(0,297-319j)&173+492<2253 .
+\end{array}
+\]
+The different \(H_2\) sites use different donors. The all-highs-early \(J_2\) remains disjoint and pays once.
+
+If \(F\parallel L\) and \(H_1\parallel L\), saturation forces \(H_2\) and every other normal to actually wait for \(L\). Only the first \(H_1\) late site can split the sole strong-normal gap available to the low. Consequently the both-late sum at a fixed \(H_2\) site is bounded by \(j(P_{\rm sum}-54N)-27N\). Allow up to two \(H_1\)-first terminal words at cost \(54N\) (one for the other early literal order, one with \(L\) late). Together with \(J_1\), the net per site is at least \(174-52j\) for \(d=3\) and \(234-22j\) for \(d=4\). The first row has total possible debt \(34+86+138\), paid by at least \(J_2-27N=2514\) after its separate single \(H_1\)-first order, and the second row has no debt. These are genuine aggregate debts, across the exact restored roof family, not a borrowed pointwise lower bound on a different suffix.
+
+### Unmarked carriers: the actual \(s\)-insertion prefix ends by rank five
+
+Remove just \(s\) from the roof/special/normal carrier and hold the real late high sites relative to the first strong normal. The legal roof ranks for \(s\) are an initial interval \(1,\ldots,J\) because it has no retained roof predecessor and goes before its actual roof successors. It always precedes the fixed late-gap special and first strong normal: otherwise \(z>s\) would require two remaining roof places after the special. Each restoration preserves \(a,m\) and actual later site permissions. If this interval reached rank six, \(z\) would be last and \(M\) would actually miss both \(s,z\), and the whole carrier belongs to the marked family, including its M-last restorations. Thus for the unmarked family \(J\le5\). Its mean \(\bar P\) satisfies \(\bar P\ge55.6\) by the displayed list (the minimum is the prefix of length five).
+
+If \(F\) waits for \(L\) or is absent, at \(a=7\) the early unsigned placement of the literal \(L\)-first orders supplies at least \(k\bar P-27\) per roof word on average. It pays the at most \(k-1\) further terminal positions at 27 each. For \(a=6,m=7\), the signed prefix containing the held high gap-seven row supplies at least \(\bar P\) before the negative terminal scores are counted, and \(\bar P>18k\) for \(k\le3\).
+
+If \(F\parallel L\) and \(H_1>L\), for \(a=7\) the one-high-early donor \(2\bar P-27\) on each real \(H_2\) site pays up to \(j\) both-late placements costing at most \(81-\bar P\) each. At the worst mean the negative sites 4,5,6 can total only \(17.4+42.8+68.2=128.4\); the disjoint all-high-early reserve is at least \(3\bar P-27=139.8\). In the case \(H_1\parallel L\), the other strong normals and \(H_2\) genuinely wait for L. All but the first \(H_1\) late placement cost at most \(54-\bar P<0\). Its unique split and the two true H-first terminal words have combined debt at most \(81-\bar P+54\), covered by \(2\bar P-27\) since \(3\bar P>162\). The all-high-early block pays its one additional H-first terminal order independently. For \(a=6,m=7\), each both-late pair has low-early contribution at least \(\bar P+3-18\), exceeding the two late fees of 18. Each nonempty early-high block has reserve at least \(\bar P-15>36\), paying up to two H-first terminal scores. The \(m=6\) case has no terminal negative score as above.
+
+The marked and unmarked groups partition the actual roof carriers and all donor slots used here; in particular the marked M-last/earlier-s restorations are not used again by the unmarked sums. This closes the singleton-\(\{s\}\) case and hence **every actual one-low optional-special double-B carrier** at \(6:1\). Alongside the unrestricted two-low case at \(11/2:1\) and the prior all-high case, all three-exception branches for an actual extra roof are now covered. This still does not assert the no-extra-roof branch or a catalog change.
