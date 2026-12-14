@@ -1,0 +1,105 @@
+# Fixed endpoint comparisons for two three-point chains
+
+## Endpoint comparison lemma
+
+Let two independent endpoint variables have densities on \((0,1)\) proportional to \(D_i(\min(z,c_i))\), where \(D_i(x)=A_i x+\int_0^x(x-t)w_i(t)\,dt\), \(A_i\ge0\), and each \(w_i\) is nonnegative and nonincreasing. If both caps coincide, either order has probability in \([2/5,3/5]\). If the smaller actual cap is at least two thirds of the larger, either order is in \([1/3,2/3]\). Below we derive this law with the true cutoffs of a poset and then prove the bounds. The earlier one-sided interval \([1/2,3/5]\) follows under a common cutoff and an extra decreasing weight on the first chain alone.
+
+## Application and labels
+
+Take the actual finite lower ideal on \(a,b,u,v,r,r_1,r_2,E,F,Y\) with complete masks \((0,0,1,1,7,7,7,23,11,267)\) in that order. In particular the two actual chains are \(u<r<E\) and \(v<F<Y\); they each have their second and third nodes above b, and no cross relation. The other two true roots \(r_1,r_2\) must succeed \(a,b,u\). Here \(D(E)=\{a,b,u,r\}\), \(D(F)=\{a,b,v\}\) and \(D(Y)=\{a,b,v,F\}\). Fix all these labels once from the original P; they are never selected by a true extension.
+
+Let \(\mathcal C\) be the common actual exterior successor set of the six chain marks. More explicitly require that any actual exterior label succeeding at least one of \(u,r,E,v,F,Y\) is a genuine common successor of E and Y. All other exterior labels are genuinely incomparable to the six chain marks, by the lower ideal. Such neutral exterior labels may still follow a or b. Require the actual exterior successors of \(r_1,r_2\) to be in \(\mathcal C\). Extra \(r_1,r_2\)-predecessors are not allowed, and their upper cutoffs need not coincide with each other or with \(\mathcal C\)'s first cutoff. In this geometry \(U(F)=U(E)\cup\{Y\}\), with the full upper sets actually unequal. The genuine previous fixed pair \((E,F)\) theorem therefore cannot be invoked.
+
+Then the fixed original pair \((E,Y)\) is balanced, with
+\[
+\frac12\le P(E<Y)\le\frac35.
+\]
+It is independent of the order of E and Y in the original reference, so in particular works when E's true parent r is first and E is after both other roots in the fixed projection. No extra direction is chosen by a retained word. The theorem is width/degree-free conditional on its exact structural hypotheses; source width and D9 are required only to attach an original obligation.
+
+## Common middle and endpoint cutoffs
+
+The stronger application hypothesis that all six marked cuts coincide is sufficient, but not needed for a fixed E/Y pair. It suffices instead that the **true exterior upper sets of E and Y agree**, and that the **true exterior upper sets of the middle labels r and F agree**. For each actual held exterior order these give common endpoint cutoff T and common middle cutoff \(R\le T\): the inclusions of true successors along each actual chain guarantee that inequality. The common middle cutoff is allowed to be genuinely earlier than T. The actual u and v cutoffs U,V can be distinct and earlier, and the real \(H_1,H_2\) of the u-only children r1,r2 may now be arbitrary (including earlier than R or T). Keep the common marked ideal and the true two independent branches. More generally true later-only children of either first head with the stated same lower endpoints may simply supply separate positive factors on its own branch. No multiplicity or support claim is made for a cross-dependent child.
+
+Condition on the same genuine exterior order/coordinates and actual a,b. On positive conditional mass let \(L=\max(a,b)\), \(\ell=T-L>0\), and \(c=(R-L)/\ell\in(0,1]\); if \(R\le L\) there is no conditional mass. For scaled endpoint \(z=(e-L)/\ell\), split its real first-head integration at L. The actual interval below L contributes a nonnegative scalar \(A_i\) times \(\min(z,c)\) for branch i, including any true truncation of its first-head cap below L; this scalar need not agree across branches. In the real interval above L the available middle width at first-head coordinate \(t\) is \((\min(z,c)-t)_+\). The branch weight \(w_i(t)\) is a nonnegative nonincreasing product of its true factors and head-stop indicators: e.g. on the E side
+\[
+w_E(t)=[L+\ell t<U]\prod_{j=1}^2(H_j-L-\ell t)_+,
+\]
+and on the Y side \(w_Y(t)=[L+\ell t<V]\) if there are no additional children of v. If \(U<L\) the continuous E weight is identically zero while its actual initial atom can be nonzero. This is why one must not assume a common atom or change the initial length to a more favorable value. The common nonnegative densities are exactly proportional to
+\[
+D_i(\min(z,c)),\qquad D_i(x)=A_i x+\int_0^x (x-t)w_i(t)\,dt .
+\]
+Any volume constants removed from this expression are independent of z and positive on the particular conditional region. The endpoints remain independent on that same actual region.
+
+For \(x>0\), \(D_i(x)/x\) is nondecreasing: its integral formula uses \(1-t/x\) on \([0,x]\) with a nonnegative fixed \(w_i\). Also directly
+\[
+D_i(x)/x^2=A_i/x+\int_0^1(1-s)w_i(xs)\,ds
+\]
+is nonincreasing by the true nonincreasing weight and \(A_i\ge0\). Thus the density ratios put **each** endpoint stochastically between the normalized laws with densities
+\[
+g_1(z)=\min(z,c),\qquad g_2(z)=\min(z,c)^2.
+\]
+The first is the earlier law, the second later; covariance with one monotone threshold indicator establishes each distribution comparison without any regularity assumption on the stop indicators. This symmetric version does not require either endpoint to dominate the other. Coupling the independent bounds gives
+\[
+1-P(g_1<g_2)\le P(E<Y)\le P(g_1<g_2).
+\]
+For clarity \(P(g_1<g_2)\) denotes probability for independent variates from the two normalized laws. Their total masses are \(c-c^2/2\) and \(c^2-2c^3/3\). In the order probability numerator the parts before and after c are respectively \(c^5/10\) and \(c^3/2-c^4/2\), by the primitive of \(g_1\). Thus
+\[
+P(g_1<g_2)=\frac{1/2-c/2+c^2/10}{(1-c/2)(1-2c/3)}\le3/5,
+\]
+since after multiplication by the positive denominator the surplus for 3/5 is \((1-c)^2/10\). In particular the fixed original \((E,Y)\) always lies in \([2/5,3/5]\) under these relaxed true cutoff hypotheses. This proves the new branch even with actual early r1/r2 or asymmetric head stops. It still does not turn an unequal pair of middle cutoffs into a common one, and the raw23 source alone does not force either true upper-set agreement. The earlier 1/2 lower conclusion is retained only for its separately established one-sided setup.
+
+
+### Quantified conditional tolerance of unequal middle caps (not a new shape gate)
+
+Keep a common actual endpoint T, but let the two actual normalized middle caps be \(c_E,c_Y\in(0,1]\). Set \(d=\max(c_E,c_Y)\). The same density comparison applies separately with \(g_{1,c_i}(z)=\min(z,c_i)\), \(g_{2,c_i}(z)=\min(z,c_i)^2\). Each of these distribution families shifts stochastically later as its own c increases (the ratio for a larger cap to a smaller cap is nondecreasing in z). Hence if the **actual conditional values** satisfy \(\min(c_E,c_Y)\ge (2/3)d\), both comparison probabilities are at most the comparison of \(g_{1,(2/3)d}\) with \(g_{2,d}\). To see the numerical bound, for \(c=\kappa d\le d\) split the same primitive integral at c and d. The resulting exact probability is
+\[
+\frac{1/2-(\kappa/2)d+d^2(-1/4+\kappa/3+\kappa^4/60)}
+ {1-(\kappa/2+2/3)d+(\kappa/3)d^2}.
+\]
+For \(\kappa=2/3\), subtract its numerator from \(2/3\) of the denominator to obtain \(1/6-d/3+(839/4860)d^2>0\), whose discriminant is negative. Thus that real conditional sector also has the fixed E/Y balance. This proportion is in actual lengths measured above L, not rank counts; it cannot be imposed on a full source only from a shape inequality or by averaging unrelated laws.
+
+
+## Stronger one-sided interval under the stronger cutoffs
+
+## Exact original conditional law
+
+Fix the genuine ordered exterior coordinates. Let T be the coordinate of the first real common successor in \(\mathcal C\), or the true endpoint if \(\mathcal C\) is empty. All six chain labels have that one common **true** upper cutoff, not an arbitrary substitute for individual ranks. Let \(H_1,H_2\ge T\) be the actual full upper cutoffs of \(r_1,r_2\). Further condition on the actual coordinates a,b; their own unequal real upper cutoffs, including any neutral exterior constraints, have already been retained. On a genuinely nonzero conditional region put
+\[
+L=\max(a,b),\qquad \ell=T-L>0,\qquad m=(L-a)/\ell\ge0 .
+\]
+In particular no factor allows an interval where an early root violates b's actual predecessor role. At fixed u, the real r1/r2 intervals are \([\max(b,u),H_1]\) and \([\max(b,u),H_2]\) independently. The exact positive weight they supply is the product of those two lengths. It affects the u branch only, not v. For \(t=(u-L)/\ell\ge0\) write
+\[
+w(t)=(H_1-L-\ell t)(H_2-L-\ell t),
+\]
+nonnegative and nonincreasing on [0,1]. For \(u\le L\) the genuine bound \(\max(b,u)=L\) is constant, of actual total u-span \(L-a\). Cases of endpoint equality are null for the continuous law or give zero marginal contributions. The same proof allows further incomparable marked u-children with complete D=\{a,b,u\} whose true upper cutoffs are at least T: only the nonnegative nonincreasing actual product \(w\) changes.
+
+Scale each chain endpoint to \(z=(\mathrm{endpoint}-L)/\ell\). For E at coordinate z, integrating the actual r position contributes \(E-\max(b,u)\) and then one integrates \(u\) over its true interval; for Y do the same with F,v and with no u-children weight. Thus on exactly the same conditional law the two endpoint densities (up to their distinct positive normalizers) are
+\[
+f_E(z)=m z w(0)+\int_0^z(z-t)w(t)\,dt,\qquad
+f_Y(z)=m z+z^2/2,\qquad 0<z<1.
+\]
+These endpoints are independent after conditioning on the genuine exterior and a,b, since the two real chains have no cross relations and the u-children factor is wholly in the E branch. One may use ordering of continuous uniform original coordinates because each original linear extension has exactly the same simplex volume. No conditional probability measure is swapped between the two comparisons.
+
+## Two distribution comparisons in the same law
+
+The ratio \(f_E(z)/z=mw(0)+\int_0^z(1-t/z)w(t)dt\) is nondecreasing, by retaining the nonnegative integral when z increases and the integrand \(1-t/z\) increases at every old t. Hence the scaled E is stochastically no earlier than the distribution with density \(2z\), namely Beta(2,1). Explicitly, a nondecreasing density tilt increases every positive threshold indicator by the nonnegative covariance of two nondecreasing functions in one law. The Y law is a positive mixture of \(2z\) and \(3z^2\), hence stochastically no later than Beta(3,1).
+
+For the other direction, \(f_E/f_Y\) is the genuine expectation of w(t) in the following auxiliary distribution for a fixed z: atom at 0 of unnormalized mass m, plus a continuous triangular component on [0,z] of mass z/2. The latter has law \(z\,\mathrm{Beta}(1,2)\). As z increases, both its normalized weight and its support increase monotonically; couple with one common uniform variable for the mixture indicator and one for the triangular variate. Thus t is stochastically nondecreasing in z, and the expectation of the nonincreasing \(w\) is nonincreasing. This gives a nonincreasing \(f_E/f_Y\) tilt, so E is stochastically no later than Y.
+
+With the actual conditional independence, the last comparison gives \(P(E<Y)\ge1/2\), using an independent copy of Y as the equal-law baseline. For the upper bound couple independent Beta(2,1) and Beta(3,1) bounds as above:
+\[
+P(E<Y)\le P(\mathrm{Beta}(2,1)<\mathrm{Beta}(3,1))
+ =\int_0^1 z^2\,3z^2\,dz=3/5 .
+\]
+The bounds hold in each nonzero true conditional region, so they persist upon restoring all actual a,b and exterior weights. They produce a fixed pair, without a finite score check.
+
+## Calibration showing why retaining Y matters
+
+In the ten-mark poset itself all stipulations above hold with no real exterior; raw \(Z=2376,\ N(E<F)=528,\ N(E<Y)=1266\). These finite counts can be seen by merging the two three-element chains after a,b, keeping the two extra leaves after u. In detail, after a,b have both appeared, u/v may have already appeared in \((0,0),(1,0),(0,1),(1,1)\) with \(2,1,1,2\) real prefix orders respectively. The numbers of suffix completions are then \(672,420,252,180\); E<Y hit counts in those suffixes \(362,252,110,90\); E<F hit counts \(156,126,30,30\), all preceding multiplicities. Thus \(P(E<F)=2/9\): the old E/F pair can genuinely fail under just one extra successor Y. This is not a failure of the new E/Y pair or the conjecture. If exact width five is desired for an example, append five common maximal points as an ordinal-sum antichain; the original width is at most 5 (cover by chains \((a,u,r,E),(b,r_1),(v,F,Y),(r_2)\)), and the appended top multiplies counts by \(5!\), meets all true common-upper assumptions, and changes no old degree. In the ten-point example the maximum incomparability degree is six. The word \(a,b,v,F,u,r,E,r_1,r_2,Y\) shows a genuine bare b-only F preceding u while F and E are incomparable. E is the unique actual complete D23 child; the new bare Y waits for v,F, not r.
+
+
+## Source restriction
+
+Raw23 forces the actual bare E but does not force a bare \(F=D11\), its true bare successor \(Y=D267\), or common upper caps through the remaining actual exteriors. Thus this is an honest solving branch enclosing unequal E/F upper sets, not proof-grade credit for any complete original obligation. It requires actual Y and scope chosen before any exterior word; it does not retune the old fixed score.
+
+
