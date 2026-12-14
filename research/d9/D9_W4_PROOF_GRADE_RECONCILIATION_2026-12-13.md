@@ -747,4 +747,10 @@ The [independently matched fixed-direction proof](D9_W4_CID357_R7_R11_FIXED_REVE
 
 [Complete paper coverage](D9_W4_CID769_NATIVE_R1_FULL_PAPER_CLOSURE.md) assembles the zero- and one-extra-roof true branches, including the actual two-special arbitrary-free-normal case, with original-law fixed inverse directions (U=u<b,V=v<u). [Exact frozen reference and active-grade receipt](D9_W4_CID769_R1_NATIVE_COVERAGE.md) verifies phase 0/mode 0, physical `(0,0,1,1,7,7,23,23,39,87)`, literal `0123456789`, and precisely one full raw alias. Tagged/group digests `1c04fd78f0eee8a1146858835a8d0094a6c8b8ac703e51b935169da7c08a771e` / `ee780663e60ab42932558b92dc9c974100936883cfb494cd3551c9dbefc3e742`. The active prior grade is U, not F; exact public entrance/alias geometry and current P/F anti-join signed. **One U→P key and one original alias.** No inference about r2–r5.
 
-**Current exact grades:** paper **51,327 / 52,234 (98.26358%)**, 59,119 aliases; structured finite **301 / 371**; unclassified **606 / 748**; total non-paper **907 / 1,119**. Denominator unchanged.
+**Preceding checkpoint:** paper **51,327 / 52,234 (98.26358%)**, 59,119 aliases; structured finite **301 / 371**; unclassified **606 / 748**; total non-paper **907 / 1,119**. Denominator unchanged.
+
+### December 15 JST: the other four actual cid769 literals
+
+[Exact native applications](D9_W4_CID769_R2_R5_NATIVE_COVERAGE.md): four singleton raw aliases r2–r5, phase 0, mode 0, no overlap with r1 or current P/F. All proposed literals keep the same 0123 root order; their later roof order is only the proposed majority word, not a rename of the true head. The full native original-law theorem therefore transfers with the same two global inverse directions. Joint tagged/group digests `4a4e58715ce58f49e69757a6fa860d3494a0ec8998766b3e2e6b800d80576ee0` / `6aed0eb1474c748c532c1cc6b7849afe80f4cead9bfdae2e9388109246c32cb9`. **Four U→P keys, four aliases.** Together with r1, all five original references of this native source row are now paper; not a whole-width closure.
+
+**Current exact grades:** paper **51,331 / 52,234 (98.27124%)**, 59,123 aliases; structured finite **301 / 371**; unclassified **602 / 744**; total non-paper **903 / 1,115**. Denominator unchanged.
