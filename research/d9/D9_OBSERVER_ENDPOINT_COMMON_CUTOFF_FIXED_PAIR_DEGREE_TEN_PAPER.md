@@ -60,3 +60,22 @@ Z=15252+3156k,\qquad N(b<a)=4320+904k,\quad
 N(X<H)=4680+1152k,\qquad N(Y<H)=8340.
 \]
 The advertised normalization follows directly by inserting \(Y\) preceding all the new marks (old observer law) or at one of the \(k\) slots after the first new mark (old no-observer law); the new labels have exactly the same \(k!\) internal orders in both sectors. In particular the strict b-minority persists. At \(k=2\) this gives the true \(D9\) real-late comparison \(Z=43128,\ N(X<H)=13968<Z/3,\ N(Y<H)=16680\). At \(k=3\) the repair still passes (\(3N(Y<H)-Z=1800\)); at \(k=4\), genuine \(D11\), this same fixed-pair repair fails: \(Z=669024,\ N(Y<H)=200160,\ 3N(Y<H)-Z=-68544\). The last example is a failure of the named pair at the next degree, not a balance-conjecture counterexample.
+
+
+## A degree-free fixed inverse in the same geometry
+
+The bound at degree ten concerns the pair \(Y,H\), not the best pair in this family. Under the **same actual lower-ideal and common-cutoff hypotheses**, but without a degree restriction, a fixed root marker \(r_1\) satisfies
+\[
+\frac13\le \Pr(E<r_1)\le\frac12.
+\]
+In the original C77 reference this is an inverse whenever the reference places the specified \(r_1\) before \(E\). The geometry, not the degree, is essential to this argument.
+
+Here is the underlying shuffle lemma. Let an A word consist of a fixed prefix, a free block with \(r,E,r_1,\ldots,r_k\) subject only to \(r<E\), and a fixed suffix. Fix a B word and assume the only condition coupling the two words is that \(r\) must precede one or more specified B marks. Given \(p\) of the \(k\) roots before \(r\) in the free block, the number \(w(p)\) of legal A/B shuffles depends only on \(p\), and cannot increase as \(p\) grows: for the same interleaving of the abstract A and B positions, delaying \(r\) can only tighten its deadlines. The probability of \(r_1<E\) among the A orders at fixed \(p\) is
+\[
+g(p)=\frac12+\frac{p}{2k}.
+\]
+Indeed, \(r_1\) is in the initial \(p\) with probability \(p/k\); otherwise its order relative to \(E\) is uniform in the remaining A tail. Under the unrestricted A law the average of \(g\) is \(2/3\), by the relative orders on \(r,E,r_1\) with \(r<E\). Since \(w\) is nonincreasing and \(g\) nondecreasing, their covariance is nonpositive (expand it using two independent copies). The legal-shuffle mean of \(g\) is therefore at most \(2/3\), and it is at least \(1/2\) pointwise. This proves the stated band for the inverse event.
+
+For the application, condition on actual exterior and head coordinates and on the two early-head indicators. In the common interval the A word has optional initial \(u\), free block \(r,E,r_1,r_2\) with \(r<E\), and final \(X\). For an early \(Y\), hold either true B order \(v,F,Y,H\) or \(v,F,H,Y\), omitting early \(v\). For a late \(Y\), hold \(v,F,H\) and keep the same actual late factor. The only remaining cross condition is \(r<H\); the common simplex mass and any early-head or late-observer factors do not depend on the internal A order. Thus the band holds within each sector and survives restoring all original probabilities. With no observer the same reasoning uses only the latter B word. In the exact D11 example above, \(N(E<r_1)=234384\) out of \(669024\), although \(Y<H\) fails. The exact count is a check, not a premise.
+
+The same physical gaps also give the joint budget \(m-1+t\le\Delta-7\) for the earlier named endpoint estimates. The \(m-1\) interior exterior labels between \(\max(a,b)\) and \(T\) and the \(t\) labels from \(T\) inclusive to \(T_Y\) exclusive are distinct and incomparable with \(Y\). None may precede \(Y\) in the poset because the marked set is an ideal, and none succeeds \(Y\) before \(T_Y\). The other seven incomparable marks were already used. In particular at D11, \(t=4\) forces \(m=1\). This is an exact gap budget, not a bound on a freely assigned simplex length.
