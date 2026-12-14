@@ -47,3 +47,27 @@ Equivalently condition on their common ordered coordinates, with real E cutoff T
 S_{\rm core}(T-r_0)_++\sum_L \lambda_L[3A_L-(T-r_0)_+],
 \]
 where \(A_L\) is just the genuine directed area above. This identifies a reusable dependence between the b-only first cutoff and E's actual overlap, not an independence claim. The scope still open must keep these E inverses (or a separate whole-P routing), since the countercontrols rule out the first term alone even though E's genuine width/D9 geometry was present.
+
+## A designated bare child is not enough without a real multiplicity condition
+
+Three more true controls obstruct one common bank even when the reference explicitly places a designated bare child \(E\) after \(r_0,r_1,r_2\), and the bank may include all three additional inverse directions \(E<v,E<r_1,E<r_2\). The caveat is mathematical: two of these posets contain a second genuinely bare child. The conclusion therefore does not rule out the unique-child subfamily, nor a choice of actual child fixed by the genuine predecessor/successor relations and the original reference.
+
+Use the same first eight full strict masks \((0,0,1,1,7,7,7,23)\) as above, and the following six extra labels in their actual chain order:
+
+| control | six full strict predecessor masks | total \(Z\) before padding |
+|---|---|---:|
+| A | \(11,267,799,1855,3903,8063\) | 10908 |
+| B | \(23,319,831,1855,3967,8063\) | 3518 |
+| C | \(23,319,831,1855,3903,8063\) | 3984 |
+
+These are closed predecessor masks with exact maximal incomparability degree nine. Their widths are 4, 5 and 5, respectively, before padding. Pad A by a five-antichain above every existing label to obtain exact width five; that multiplies every centered score by 120. All have an actual reference with the displayed projection, strict b-minority, and the true first-support cover. The complete upper differences among the three roots preclude the simple root-pair one-blocker exit. In B and C the first chain label also has complete D23, and it genuinely has five more successors than the designated E.
+
+In the ten-coordinate order above followed by \(E<v,E<r_1,E<r_2\), independent exact ideal recurrence gives the unpadded centered vectors
+\[
+\begin{aligned}
+A={}&(-1752,-624,-1524,4104,-6192,-7803,333,-8523,-2577,1305,-10278,-4446,-246),\\
+B={}&(-356,178,-1916,-1382,2008,424,-350,-1088,-1628,-338,-2303,-1943,-125),\\
+C={}&(-408,204,-2148,-1536,2244,462,-390,-1554,-2094,-804,-2634,-2229,501).
+\end{aligned}
+\]
+The combination \(8A+16B+7C\) is strictly negative in every coordinate. When the exactly width-five padding is used, take coefficient \(8/120\) on its row. A nonzero nonnegative bank valid everywhere on this designated-child domain is therefore impossible. The argument does not forbid a branch based on the actual number or successor sets of bare children, a fixed ninth comparison, or a direct balanced pair. It proves no source grade change.
