@@ -298,3 +298,59 @@ When C* is late and Y is early, its late-order constraint is independent of actu
 On the exact cid769/r1 saturated core append \((11,2059,223)\). No normals, genuine C*=raw13 with H ideal \(\{r,6,7\}\) (omits actual J endpoint raw9 AND genuinely lacks s), incomparable with both B and missing z. All strict masks closed, degree9, width4 via antichain (7,8,9,11) and true chains (0,2,4,6,9,10),(1,5,8),(3,11,12),(7,13). Exact \((N,U,V,S,J,N_{b\,first})=(109005,37085,31500,32955,49185,31835)\) with strict native minority. Centered \((2250,-14505,-10140,38550)\) gives **−984** at old \((7,1,3/5,1/10)\), corrected to +2871 at the actual-support bank above. Changing only mask223 to 255 inserts the genuine s edge and gives +1104 already at old fourth price. This is a genuine whole-P score failure, not a failure of balanced pairs or an inferred negative from a relaxed rank profile.
 
 Scope limit: if some genuine strong normal can first appear in roof gap≤5, a d3 C* may then still appear before it in some i,j states (true release 3–5), unlike all-r-arm C*. The preceding early-strong theorem cannot be cited unchanged; no such continuation or original source grade is claimed.
+
+## Earlier strong normals: joint gap 6 and 7 donors when raw9 and s are both omitted
+
+This addendum closes the early-strong gap noted above for the exact omit9/no-s subgate. It was reviewed independently; it does not grade the full native key. Same true saturated H7 \((0,0,1,1,7,7,23,23,39,87,1015)\), true r4,s5,z8, L3=9 and common M10 above every other roof. Comparable true B-only \(X_1<X_2\), actual C* incomparable with both, misses z, and true \(D_H(C^*)=\{r,6,7\}\) (in particular genuinely misses both raw9 and s). There is at most one actual other weak normal Y; its genuine H ideal is contained in {r,s}. All actual ordinary normals lie above X2. No assumption of strong normal H support beyond needs z, or C*-chronology. Authentic original \(U=u<b,V=v<u,S=s<r,J=[9<8]\) unchanged. If real Y exists, keep the previous support-class fixed bank \((7,1,3/5,1/5)\). If Y is truly absent, choose fixed \((8,1,3/5,1/5)\) once on actual structure. This is not a coefficient change depending on which labels happen to appear in a retained word.
+
+As usual, strong means genuinely above z. Work with the true literal strong exterior word, together with physical H gaps; \(K\) first strong gap or true endpoint7. At K≤4 the actual C* release is too late because its latest true tau ancestor is ≥3 and actual j≤2, so use ordinary heads alone. At K5 the only bad actual tau orders are p_J=4 (C* latest tau ancestor then d3). In the other order p_J3, C* latest rank4 forces it late and ordinary heads pay. For K≥6 all true tau tests at each held strong position are independent of tau because physical gap≥6 has the whole six private/root roofs. C*,Y positions after the first strong then have independent qualification as well. The exact book counts below justify those later cases and also provide the donors for the genuine K5 deficit; they do not change what can appear at earlier actual strong positions.
+
+### Held-word full costs and genuine cross-cut preimages
+
+Fix the actual literal strong word and, if present, the one actually named weak Y. Since a true strong predecessor would transmit z, neither C* nor Y has a genuine strong predecessor. The two weak exterior labels are genuinely incomparable (Y<C* transmits X2; C*<Y would transmit r-private H). Hence, for either weak name W, the only extra actual order cutoff against the held strong list is before its first genuine strong successor. Let \(h_W\) be the length of the eligible initial strong prefix before that successor (or length of whole list when absent); this number is fixed across all actual books below. Within H roof supports are exactly retained, not replaced by degree estimates.
+
+In a K5 p_J4 book, physical roofs H6,H7 are raw9,M. Let \(a,b\) be the actual counts of held strong normals before raw9 and before M. The first strong is at physical gap5, so \(1\le a\le b\). Raw9 is truly incomparable with s,z,raw7,v,X1,X2,C* and with Y if present. The incidence with C*/Y is genuine and independent of their observed positions: as exteriors they cannot be below a roof, and their true H ideals omit raw9. Thus D9 gives \(a\le1\) if actual Y exists and \(a\le2\) if none. M misses v,X1,X2,C* and Y if present, so \(b\le4\) with Y and \(b\le5\) otherwise. In each genuine such source, C* earliest gap p≤5 (d3, i≤j≤3) and Y earliest ≤4, so in the late-after-first-strong sector every eligible physical slot truly meets H requirements already. For a weak name with prefix bound h, the number of true late literal slots is exactly
+\[
+ L^5(h)=h+[h\ge a]+[h\ge b].
+\]
+The baseline h counts insertion after each eligible strong from the first through h-th; the two possible extra slots are immediately after the intervening true roofs raw9 and M when within the same eligible strong prefix (even if a=b, the two roof-crossed slots are distinct). For both late weak labels the number of real placements is
+\[
+ T(L_C,L_Y)=L_CL_Y+\min(L_C,L_Y).
+\]
+Their allowed late slots are initial common-prefix intervals, both directions allowed when they share a true slot because these two names are actually incomparable. The extra term is the second legitimate tied order; it is not an extra physical slot.
+
+For each genuinely arising b, move raw9 earlier across precisely the held strong names which precede it, retaining M after exactly b strong labels. Moving a roof earlier above its own retained ancestors never crosses a genuine predecessor in the exterior (true lower ideal); all actual strong-literal order stays unchanged. This yields a single genuine K6 donor book with b strong labels at gap6, others gap7. Its entire three-τ sum is valid because every true strong qualification at gaps≥6 is independent of tau given M's genuine position. Both weak names likewise have their real H eligibility by gap6 in the late sector. Here \(L^6(h)=h+[h\ge b]\). In the K7 donor put M before all held strong normals, retaining their literal order; this is valid once for the fixed true strong word and all three true tau orders, now \(L^7(h)=h\). Source recovery is indexed by the two p_J4 tau orders, counts a,b and fixed held strong literal word; those data determine all the true strong gaps. C*/Y placements are exactly the conditional head sums, not a map choosing new orders or paying source counts as if independent. Thus per b there are at most two source books with Y or four without Y. K6 donor books for different b are genuinely disjoint (physical M/strong interleaving differs); a single K7 donor book is held across this true group. No C*-late slot is assigned to two source categories.
+
+### Actual signed columns with Y, all four chronologies
+
+Retain Y's actual H ideal from {r,s}, and use exact optional lower cutoffs in every count. All numbers below are unscaled true sums of the fixed bank (no sum taken over distinct posets). From the common ordinary head \((g(m),Z_m)\) and t0 exceptional head \((G(n,m),W(n,m))\) at alpha7, with actual \(q=\max(1+[i<1]+[j<1]\text{ if r needed},i+1\text{ if s needed},0)\), partition:
+\[
+\begin{array}{c|l}
+\text{both early}&\sum_{n=p}^K [\sum_{m=q}^n h_{ij}(m)+\sum_{m=\max(q,n)}^K e_{ij}(n,m)]\\
+C^*\text{ early},Y\text{ late}&L_Y\sum_{n=p}^K e_{ij}(n,K)\\
+Y\text{ early},C^*\text{ late}&L_C\sum_{m=q}^K h_{ij}(m)\\
+\text{both late}&T(L_C,L_Y)h_{ij}(K).
+\end{array}
+\]
+Here \(p=d+[i<d]+[j<d]\) for true C* latest tau ancestor rank d (3 or4); no s required by C*. \(h=g+(3\sigma_i/5+\sigma^J_j/5)Z\), \(e=G+(3\sigma_i/5+\sigma^J_j/5)W\), with authentic original centered \(\sigma_i=3[i=0]-1\) and \(\sigma^J_j=3[j\ge\mathrm{rank}_\tau(9)]-1\). Both early includes both genuine equal-gap exterior orders once each. At K5,p_J4 we have actual d3; at K6/7 sum the actual three tau orders (p_J,d)=(3,4),(4,3),(4,3), not a p-independent average.
+
+For reproducibility, direct one-dimensional polynomial sums of these signed heads give four K5 source vectors, in the order early both, C*early/Ylate coefficient, Yearly/C*late coefficient, both late coefficient, normalized to a single actual p4 tau book:
+\[
+\begin{array}{c|rrrr}
+D_H(Y)&\text{both early}&Y\text{ late}&C^*\text{ late}&\text{both late}\\
+\varnothing&-2955.6&-796.8&-581.2&-25.2\\
+\{r\}&-2799.6&-796.8&-530&-25.2\\
+\{s\}&-1386&-796.8&168.6&-25.2\\
+\{r,s\}&-1557&-796.8&18.6&-25.2
+\end{array}
+\]
+These four rows differ by one true Y lower gap in the same exact sums, not by scanning arbitrary source profiles. The corresponding componentwise lower K6 three-τ totals are \(4557.6,2259,3717,1898.4\) (the first/third occur with Y H-free, the others independent of Y support). This follows from summed polynomial heads: e.g. both-early across the four true support options at K6 gives \(4557.6,5406.6,12753.6,11599.2\); Y-early ordinary sums \(3717,3939,6601.8,6002.4\). At K7 all four coefficients are positive and base both-early at least12911.4. Explicitly the both-early K7 values are \(12911.4,13982.4,23992.2,22238.4\); C*-early coefficient 2871 and least Y-early 5482.8, both-late 1765.8. Thus other possible later words pay independently unless allocated to donors.
+
+With Y, true a=1. For either weak name \(L^5=L^6+[h\ge1]\le 2L^6\); the latter addition is at most 1. Then \(T(L^5_C,L^5_Y)\le4T(L^6_C,L^6_Y)\) by the exact product-plus-min identity. The two-source negative bounds are 5911.2 (base), 1593.6 per late Y, 1162.4 per late C*, 50.4 per jointly late. K6 already pays the complete late-C* component because 3717≥2·1162.4, and the jointly late component since 1898.4≥4·50.4. In the Y-late component, donor minus debt is bounded below by
+\(2259 L^6_Y-1593.6(L^6_Y+[h_Y\ge1])\ge-928.2\): if h=0 neither debt nor supply, otherwise L^6≥1. The base remaining debt is at most \(5911.2-4557.6=1353.6\), hence at most2281.8 per actual b. With ≤4 b the total ≤9127.2, paid by the SAME literal order K7 early-both reserve 12911.4 alone (ignoring other nonnegative K7 head components). No term is used for another strong word or Y orientation.
+
+### If Y is actually absent, the alternate fixed alpha8 pays locally
+
+No weak other normal at all, so when C* is late first normal necessarily actual strong at K. K2,3,4 per eligible tau ordinary scores at alpha8 are 60,150,190.8 before any nonnegative J bonus; C* release d+2≥5 makes it late in these groups. K5 p_J3 has C* late and positive grouped ordinary mass, while K5 p_J4 is the debt just treated structurally with now \(a\le2\). At alpha8 one actual K5 p4 C*-early book is −736.8 and one late C* slot −25.2, by the same d3 true p and genuine head formulas. K6 C*-early three-τ score is3204, and one true late C* slot contributes \(45g(6)+12·(1/5)Z_6=1808.4\). With at most four source books per b, and \(L^5_C\le L^6_C+1\), the whole negative bound \(4(736.8+25.2(L^6_C+1))=3048+100.8 L^6_C\) is strictly smaller than the genuine K6 donor \(3204+1808.4L^6_C\). No need to draw from K7, which itself has positive early score5121 and positive late ordinary count. Optional absence of any actual strong normals uses its true K7 terminal, not a fictitious normal slot. This bank choice responds to the actual absence of Y, not the number of weak names appearing early in a conditional book.
+
+Thus the genuine omit-9/no-s branch with root-only possible Y is signed for arbitrary true strong support, including K≤5, at fixed prices chosen once by genuine existence of Y. Other omitted-support cases are not re-proved here. No source grade or conclusion beyond the pinned roof geometry.
