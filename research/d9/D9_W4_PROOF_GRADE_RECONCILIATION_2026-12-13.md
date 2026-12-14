@@ -729,4 +729,10 @@ The [exact native source binding](D9_V312_39_79_COMPLETE_NATIVE_COVERAGE.md) con
 
 The [complete continuation receipt](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md) supplies two exact (39,167) references (cid361/r2,r3) and two exact (39,175) references (cid362/r2,r3), four previously structured-finite keys and four singleton aliases. The eight-mark theorem excludes the literal \(u\prec v\prec r\) via the same two fixed reverse comparisons; the true canonical source gate forces every exterior above \(c\) or \(d\). Net delta SHA-256 (tagged keys / grouped aliases): `6b546d6f0355c2644b312bd25f61c4f722377eeb91909d7df2644bfc237379d1` / `31f8aaabececebaf03a86d32e2fc1eb7972994eeda5cd609556c6e5660c7a7d2`. Previously credited (39,79), (39,239) or forward/terminal entries are not counted again.
 
-**Current exact grades:** paper **51,323 / 52,234 (98.25593%)**, 59,114 aliases; structured finite **304 / 375**; unclassified **607 / 749**; total non-paper **911 / 1,124**. Denominator unchanged.
+**Preceding checkpoint:** paper **51,323 / 52,234 (98.25593%)**, 59,114 aliases; structured finite **304 / 375**; unclassified **607 / 749**; total non-paper **911 / 1,124**. Denominator unchanged.
+
+### December 14: V312 equality (39,111), two original reverse references
+
+The [exact continuation receipt](D9_V312_39_111_TWO_ORIGINAL_REFERENCES_PAPER_COVERAGE.md) verifies phase-0/mode-0 cid360/r4 and r5 (ordinals 1304 and 1305), two distinct singleton keys, previously structured finite. The true equality-mask proof keeps the original \(u\prec_T v\prec_T r\) projection. An adjacent exchange in the actual prefix raises the required cutoff mean; the added \(r<w\) relation removes only zero-cutoff interleavings in the relevant true shuffle group. The old signed finite kernels are not needed. The forward r1/r2 were already paper and are not counted; r3 remains pending prior-grade reconciliation despite the mathematical proof applying. Delta tagged/grouped SHA-256: `a13fe8484ef81ea3a52a158e898ef6b7ce1d80bda3334cfe4f6ff828cf9d56c7` / `12aa0cb4ed8c434fc6c916e3a10304c477686e2c101a42181e3321cd67565981`. Two exact keys and aliases per width, one shared proof.
+
+**Current exact grades:** paper **51,325 / 52,234 (98.25975%)**, 59,116 aliases; structured finite **302 / 373**; unclassified **607 / 749**; total non-paper **909 / 1,122**. Denominator unchanged.
