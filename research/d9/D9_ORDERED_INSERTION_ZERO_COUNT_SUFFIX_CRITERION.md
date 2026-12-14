@@ -1,14 +1,6 @@
-# A sharp suffix-sum criterion for ordered insertions
+# The complete two-point-chain score with additional insertion slots
 
-Let \(P_{n,m}=\{0\le x_1\le\cdots\le x_n\le m\}\), with coordinatewise order, \(n\ge0,m\ge1\). Write \(p(x)\) for the number of zero coordinates. For every nonnegative function \(w\) decreasing in the coordinatewise order (including the indicator of a downset), put \(a_p=\sum_{p(x)=p}w(x)\) and \(b_p=\binom{m+n-p-1}{n-p}\).
-
-**Theorem.** The ratios \(a_p/b_p\) are nondecreasing in \(p\). Consequently a fixed signed score \(h(p)\) has \(\sum_x w(x)h(p(x))\ge0\) for all such \(w\) if and only if
-\[
-\sum_{p=j}^n b_ph(p)\ge0\qquad(0\le j\le n).
-\]
-In particular after normalization, any nonzero \(w\) makes the zero count stochastically no smaller than its uniform law on \(P_{n,m}\).
-
-**Proof.** Mark a positive coordinate in \(x\), delete it and prepend a zero. The resulting tuple \(y\) has \(p(x)+1\) zeros and is coordinatewise no larger than \(x\), so \(w(x)\le w(y)\). If \(x\) had \(p\) zeros, write the remaining \(n-p-1\) positive entries of \(y\) as \(z_1,\ldots,z_d\). The inverse is specified by the place in the positive subsequence and the marked value; the first interval is \([1,z_1]\), the interior intervals are \([z_i,z_{i+1}]\), and the last interval is \([z_d,m]\). For \(d=0\) use \([1,m]\). Here all intervals are inclusive because repeated coordinates still have distinguishable indices. They have \(m+d\) choices in total. Thus \((n-p)a_p\le(m+n-p-1)a_{p+1}\), with equality for \(w=1\); division by the stars-and-bars layer sizes gives the ratio claim. Writing this ratio as a sum of nonnegative jumps proves sufficiency. Taking \(w(x)=1_{p(x)\ge j}\) proves necessity since this is a downset. For stochastic dominance, a normalized increasing tilt of a one-dimensional law increases every upper tail, by the covariance identity.
+This is a quantitative application of the [weighted suffix-sum criterion for ordered insertions](D9_ORDERED_INSERTION_SUFFIX_SUM_CRITERION.md#保序删坐标也允许真实的递减倍数). The reference zero-count layer has size $b_p=\binom{m+n-p-1}{n-p}$. If the true assignment has a coordinatewise decreasing density relative to the reference, all fixed signed scores are tested by the reference suffix sums. The count $a_p$ below is the true layer mass, not a substituted probability.
 
 **Use in a true retained word.** The coordinate encoding must be injective for the extensions being compared after fixing the internal orders of both lists. An actual requirement of the form that a specified element of the moving list precede a specified element of the fixed list is an upper bound for its coordinate and defines a downset. A requirement in the other direction is a lower bound and can fail the theorem: for \(n=m=1\), retaining only \(x_1=1\) destroys the zero-count inequality. If unobserved interleavings change multiplicity, it is not enough that the support is a downset; the total weight itself must be decreasing, or apply the theorem separately in genuine constant-weight strata. A score depending on more than \(p\) requires the same genuine layerwise lower bound before invoking the theorem; it must not vary the original fixed comparisons. The lists may have cross-relations already captured by their true upper bounds.
 
