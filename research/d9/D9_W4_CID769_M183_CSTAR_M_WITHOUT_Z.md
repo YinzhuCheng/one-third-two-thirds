@@ -1,0 +1,35 @@
+# A fixed comparison proof for the M183, two B, C*-needs-M branch
+
+Use the width-four D9 native continuation of cid769/r1: ten-point ideal of complete masks $(0,0,1,1,7,7,23,23,39,87)$, literal $0123456789$, and the actual seventh roof $M$ of mask 183. The physical heads are $a,b,u,v$ and the roofs are $r,s,6,7,z,9,M$. In particular $M$ waits for $s$ and 7, but not for $z,6,9$; $6<9$. Suppose there are two actual $b$-side unsupported points $X_1<X_2$, and one actual ordinary exception $C^*$ incomparable with $X_2$, above $M$ and incomparable with $z$. The two possible modes are $C^*\parallel X_1$ and $X_1<C^*$. All other ordinary points wait for $X_2$, with arbitrary actual strong order and support. Then, in both modes,
+$$8\delta(u<b)+\delta(v<u)+\tfrac3{10}\delta(s<r)+\tfrac3{20}\delta(9<z)>0.$$
+
+The incomparable set already used by $z$ is $r,6,7,9,M,v,X_1,X_2,C^*$; hence every ordinary point other than $C^*$ waits for $z$. The roof predecessor ideal of $C^*$ is $\{r,s,7,M\}$, with optional 6 and then optional 9. The actual exterior predecessor can only be $X_1$, since an ordinary predecessor would transmit $X_2$. In the literal order $M,X_1,X_2,C^*$ the masks for $C^*$ are therefore 1215/1279/1791 or 3263/3327/3839.
+
+## Exact signed counts on true roof orders
+
+Hold the literal strong word and its physical gaps. Let $K$ be the first strong gap, or the true terminal 7. Write $\tau$ for the actual five-name roof order after deleting $s,z$, and $h,p,d$ for the ranks of $M,9$, and the last actual $\tau$ predecessor of $C^*$. Each candidate must meet the full actual predecessor set of each strong point. Since each strong waits for $s,z$, this depends on $s,z$ and the first appropriate prefix of $\tau$. The legal positions $i,j$ of $s,z$ in this $\tau$ are
+$$0\le j\le K-2,\qquad 0\le i\le\min(j,h-1).$$
+The bound on $i$ is the true $s<M$ edge; there is no bound $j<h$. The first allowed physical slot of $C^*$ is $d+1+[j<d]$. Set $w=-.45+.9[i=0]+.45[j\ge p]$, the signed contribution of the two roof comparisons per head completion.
+
+For ordinary-first, the two-head score plus roof terms is $g(K)+wZ(K)$, where
+$$g(n)=-(n+2)(n-3)(n-8)/2,\qquad Z(n)=(n+2)(n^2+9n+14)/2.$$
+For exceptional-first let $n$ be the gap of $C^*$ and $m$ the first strong gap, and write
+$$A=\binom{m+3}{2},\quad L=\binom{m+3}{3}-\binom{m-n+3}{3},\quad R=\binom{m-n+2}{2}.$$
+The score is $G+wW$, with $G=12A-3L-18(m+3)$ and $W=8A+3L+3(m+3)$, subtracting $(12-3n)R$ and $(8+3n)R$ respectively when $X_1<C^*$. The subtraction counts exactly the excluded $X_1$-late placements including the tied order; if ordinary is first both actual B names are already before $C^*$. In our use $m=K$. For fixed $j$, the count of $i$ is $c+1$ with $c=\min(j,h-1)$, and the sum of $w$ over these rows is $.45(1-c)$ if $j<p$ and $.9$ otherwise. This gives all of the following direct short sums. Let $E_C$ be the sum for $C^*$ before the first strong, and $L_0$ the sum per actual late $C^*$ slot (after that strong in literal order even if tied).
+
+- For $K=2,3,4$, $C^*$ cannot be early. Each compatible $\tau$ contributes respectively $20.4,56.25,72$ to $L_0$.
+- At $K=5$ the physical roof prefix beyond $s,z$ consists of $r,6,9$, or $r,6,7$ (in either weak chain order), or $r,7,M$. The corresponding $L_0$ is $474.6,-54.6,56.7$. In the last case $E_C$ is empty if $C^*$ needs 6; otherwise it is $-16.65$ or $47.7$ in the two modes. Indeed $n=4$ occurs at $j=3$, with three root rows and summed $w=-.45$, and $n=5$ occurs on nine rows with summed $w=-.45$.
+- At $K=6$ with $M$ still absent, the three compatible $\tau$ give $L_0=1108.8,360,360$ per genuine late slot; no $E_C$ is present. When only 9 is absent, the $\tau$ words are $(r,6,7,M,9),(r,7,6,M,9),(r,7,M,6,9)$. The three late terms are $-412.8,-412.8,-86.4$. The early account is empty if $C^*$ needs 9. Otherwise its deficits are bounded by $1100.7,1100.7,590.4$. These follow by taking $n=5$ on $j=4$ and $n=6$ on every $j$ for $d=4$; for $d=3$ add $n=4$ on $j=3,4$ and now $n=5$ occurs on every $j$.
+- At $K=7$ the six $\tau$ are all compatible with the actual strong word. The late terms sum to $3528.9$ per real late slot. The three $h=5$ early terms total at least $5714.1$, the two $h=4$ terms are each at least $-826.5$, and the $h=3$ term is at least $729$ by the three possible true values of $d$. Hence $E_C\ge4790.1$ on these real receivers.
+
+## Recovering the real debtors
+
+There are seven fixed names incomparable with 9, and another if $C^*$ omits 9. Thus at most one strong may occur before 9 in the latter case, otherwise at most two. Each move below keeps the entire strong order and uses only allowed slots. True exterior upper bounds for $C^*$ remain in force.
+
+1. For the late debt at $K=5$ with neither $M$ nor 9 in the prefix, move 9 before the first strong. The target is a $K=6$ word with at least one strong still before $M$. At the fixed target the number of strong names before the old 9, the actual $6/7$ order, and the $M/9$ order recover the underlying old placements. When $C^*$ needs 9 its old pre-9 slot is forbidden, and the late map is injective; otherwise at most two such slots can merge. The resulting invoice is at most $8(54.6)=436.8$ against the actual $1828.8$ per late slot.
+2. For $K=6$ with 9 absent, move 9 before the first strong into $K=7$. At fixed strong order the three real $\tau$ above exhaust sources for each old 9 slot. If $C^*$ omits 9 the early bill is at most $2791.8$, since at most one strong precedes 9; otherwise the bill is zero. For the late bill the combination of two possible strong-before-9 counts with injection, or one count with two merging slots, gives at most $2(412.8+412.8+86.4)=1824$ per true late slot.
+3. The early deficit $16.65$ at $K=5$ with $M$ already in the prefix occurs only when $C^*$ omits 6,9. Both 6 and 9 are then after the first but before the second strong if that second exists, by their separate actual incomparable budgets. Move the comparable pair $6<9$ to before the first strong. The receiver and literal strong order determine the old row; at most one extra $16.65$ is thus charged to the *same* early $K=7$ invoice in step 2.
+
+These charges keep the $K=6$ target of step 1 apart from the sources in step 2, which have $M$ in the prefix already. The early and late accounts of $K=7$ are disjoint. Strict remainders are at least $4790.1-2808.45$ and $3528.9-1824$, respectively. The all-roof-first placement exists by the original lower ideal. This proves positivity on the stated branch. It is not a statement about the different M503 geometry.
+
+The genuine calibrations append $(183,11,2059,3263,6447)$ or $(183,11,2059,3263,7615)$. The fixed score is respectively $11297.1$ or $7834.8$; the old lower first coefficient 6 gives $-1119.2$ on the latter. Independent review reproduced the roof-root domains, bills, injectivity bounds and remainders. No entire native key is promoted here; the branches with $C^*>z$ or with $C^*$ omitting $M$ are not claimed.
