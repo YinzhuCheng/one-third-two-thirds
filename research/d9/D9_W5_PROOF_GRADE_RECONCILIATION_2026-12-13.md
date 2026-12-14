@@ -892,4 +892,10 @@ The [D47 source and proof application](D9_W5_NATIVE112_R1_R2_D47_TWO_HEAD_APPLIC
 
 The [shared price and source proof](D9_W5_NATIVE108_R7_SIX_HEAD_COMMON_PRICE_PAPER.md) proves the joint bound on the actual retained word under all three canonical gates. This yields the same fixed (2:0:1) on (vu,WR,RS) for both actual literals (01234756). Only cid109/r7 with actual physical tail (13,15), ordinal 342, changes grade; cid108/r7 with tail (13,13) is already P under V292. Exact singleton tag/group e577b8e163ab2191cfacf96fdc5c5e908fa8a9d3765bac155bfdbd86787ee324 / 08a2fc3d717e5368993ea4d4e4a680ab4469b3ddf40d1cd510eab571cb4c4be8, prior F, no P or U intersection. **F→P: one key and one alias.** The paper joint tail calculation now replaces the original V311 Bernstein sign dependency. Not a claim about the complete #108 row.
 
-**Current exact grades:** paper **128,697 / 129,695 (99.23050%)**, 231,480 aliases; structured finite **495 / 651**; unclassified **503 / 635**; total non-paper **998 / 1,286**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,697 / 129,695 (99.23050%)**, 231,480 aliases; structured finite **495 / 651**; unclassified **503 / 635**; total non-paper **998 / 1,286**. Denominator unchanged.
+
+### December 15 JST: true D5, cid239/r1+r7 and r3 via three-deletion
+
+The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joins V314 ordinals 839/841/845. All true displayed strict b successors in the relevant ideal follow u; a minimal unmarked short offender would have complete mask 3 or 11 and preempt the true D15. This applies the existing triple-deletion theorem with two fixed original inverse comparisons, independent of the original multi-term prices. All genuine exterior continuations are retained. Joint tag/group e730763d8d2842b16b963dd4edf52c8269a056f902e2f3471a481adb99b9337e / 0c98b16764e660f334f0164ceff64008995ca728fd95e94105bb4a75992bf434. **F→P: two keys, three complete original aliases**, no accepted P overlap. Not a claim about the gross cohort of matches.
+
+**Current exact grades:** paper **128,699 / 129,695 (99.23204%)**, 231,483 aliases; structured finite **493 / 648**; unclassified **503 / 635**; total non-paper **996 / 1,283**. Denominator unchanged.
