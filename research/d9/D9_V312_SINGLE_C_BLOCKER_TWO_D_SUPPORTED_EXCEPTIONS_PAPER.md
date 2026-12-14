@@ -95,3 +95,26 @@ For the order of labels \((a,b,u,v,c,r,s,d,x,y_1,\ldots,y_5)\), use complete mas
 The five exceptions form a chain above \(c,v,d\) and incomparable to \(x,s\). The degree bound is nine; the three chains starting at \(a,b,v\) can be chosen as \(a,u,r,d,y_1,\ldots,y_5\), \(b,c,x\), and \(v,s\), and \(b,u,v\) are an antichain. A common top antichain of size four or five gives exact width four or five without changing any probability or the stated gate.
 
 Deleting \(x\) leaves one exterior order. This group has \(m=5\), and the first-position, second-position and five later-position restorations give centered score \(-546+426\lambda\) in total. Thus the scaled bound 78 at \(\lambda=13/10\) is attained. In particular \(\delta(v<u)=-546\) before padding, so the strict \(b\)-minority hypothesis cannot simply be dispensed with in the fixed \(v<u\) conclusion. This is not a counterexample to the theorem: its true \(\delta(b<a)=426>0\).
+
+
+## One genuine exception missing d: the auxiliary coefficient can be 2
+
+Use actual \(x,d\) and the seven-mark lower ideal as above. In addition to the ordinary exceptions supported by all \(c,v,d\), allow one genuine \(y\) above \(c,v\), but not above \(d\) or \(s\). Its relations to \(u,r,x\) are unrestricted. With the original fixed auxiliary readout
+\[
+G=\delta(v<u)+2\delta(b<a)
+\]
+the score is at least \(81|\mathcal L(E\setminus\{x\})|\), before any b-minority premise. In particular this uses the same auxiliary coefficient as the genuine single missing-c and single missing-v cases, rather than a different price for the missing-d case.
+
+From the already displayed initial counts, the true \(x\)-first, \(d\)-first and first \(s\)-supported score formulas are respectively
+\[
+27+18k+12\ell+18D(k,\ell)-3T(j,\ell),\quad
+27-3h+12\ell-3D(h,\ell)-3T(j,\ell)-3J(h,j,\ell),\quad
+27-3h+18k .
+\]
+Group all actual positions of \(x\) by its deletion as before. Every exterior in a leading exception block after a first \(d\) is genuinely above \(c,v\), whether or not actually above \(d\); these physical cutoff counts therefore use just its literal placement after \(d\), not an extra poset assumption. If the retained word begins with \(d\) and \(m\) exceptions precede the first \(s\)-successor, use \(m\le5\). At \(m=0\), the first two restorations of \(x\) give \(114\) and \(12\) and are legal; any other restoration gives \(27-9h\ge-9\), at most five times, hence at least \(81\). For \(m\ge1\) the first two give \(114+24m\) and \(12-6m\); all other allowed positions give \(18\). This gives at least \(126+18m\). If the retained word starts with an \(s\)-successor, restoring \(x\) first gives at least \(90\); all remaining restorations are \(s\)-supported first and give at least \(15\).
+
+The new case is a retained word starting with \(y\). If \(x\) is restored first, the word starts \(x,y\), so \(C_v=1\), \(C_r\ge1\), \(C_s\ge2\). Its score is
+\[
+27+18k+9\ell+18 D(k,\ell)\ge117.
+\]
+For all other restorations \(y\) stays first and \(a,b,v,c\) are in the initial slot. If \(u\) is initial as well, only \(r,s\) can be delayed and the score is \(27+18k+12\ell+18D(k,\ell)>0\). If \(u\) is delayed, then \(r,s\) are also delayed and each true position pattern for the three gives exactly six orders of the initial two chains \(a<v,b<c\). All six hit \(v<u\) and three hit \(b<a\), hence score \(3\cdot6+6\cdot3-3\cdot6=18>0\). This treats all real \(u,r\) incidences, including those making some of these classes empty. The prefixed restoration is always legal and each restoration is in one unique deletion group, proving the bound. Under the strict b-minority premise, \(G>0\) yields \(\delta(v<u)>0\).
