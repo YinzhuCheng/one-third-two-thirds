@@ -708,4 +708,9 @@ The [complete native routing](D9_W4_NONTERMINAL_Z_TWO_COMPLETE_SOURCE_ROUTING.md
 
 The [complete source join](D9_W4_SOLE_ROOT_AND_FORCED_SHARED_SEVENTH_SOURCE_TRANSFERS.md) adds eleven unclassified keys and fifteen native aliases. Five keys have six roof labels shown; canonical naming forces any seventh roof to be common, so the six-roof theorem and all three saturated continuation proofs exhaust the source. The other six keys are two genuine orientations of the actual sole root theorem, including four mode-1 terminal keys. These groups are disjoint from already recorded original references. Exact paper-union key/alias SHA: `0106670be08ff05cbd56a4f1cbdf79ae1d277412e5a2221a76a0b58afb9405cf` / `0cf74c5ce613d646b030e05ddd69e01b222540cded52fce04ae7a9487b51ea4a`.
 
-**Current exact grades:** paper **51,299 / 52,234 (98.20998%)**, 59,079 aliases; structured finite **311 / 382**; unclassified **624 / 777**; total non-paper **935 / 1,159**. Denominator unchanged.
+
+### December 14: a shared seven-roof proof and an exact six-or-seven continuation union
+
+The [native source tables](D9_W4_SATURATED_ONE_PRIVATE_EACH_Q_ONE_TWO_NATIVE_COVERAGE.md) match the [one- or two-successor theorem](D9_W4_SEVEN_ROOF_ONE_OR_TWO_Z_SUCCESSORS_PAPER.md) and the [three-successor proof with both real private parents](D9_W4_SEVEN_ROOF_ALL_THREE_SHARED_ABOVE_BOTH_PRIVATE_PAPER.md) to 12 saturated original keys (18 aliases). Four additional ten-mark keys (six aliases) are complete: a genuinely terminal six-roof continuation uses the existing theorem, and canonical naming excludes a private extra roof, so the only seven-roof continuations have one or two true successors of z. All sixteen keys and 24 aliases were unclassified and the three groups are pairwise disjoint. No finite sign table is a proof dependency.
+
+**Current exact grades:** paper **51,315 / 52,234 (98.24061%)**, 59,103 aliases; structured finite **311 / 382**; unclassified **608 / 753**; total non-paper **919 / 1,135**. Denominator unchanged.
