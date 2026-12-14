@@ -8,6 +8,18 @@
 - 查原入口、完整路径与局部结果如何去重（历史审计，不是现役口径）：[覆盖与依赖对照](D9_COVERAGE_AUDIT_C01_C05_RECONCILIATION_2026-12-10.md)。
 - 查某个证明可否迁移：从下面的机制节点进入。共享模板不是蕴含；每次要重新核对真实条件、权重与参考。
 
+## 已核进展 / Verified progress · 2026-12-14
+
+| D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
+|---|---:|---:|---:|
+| 4 | 51,323 / 52,234 (98.25593%) | 304 | 607 |
+| 5 | 128,654 / 129,695 (99.19735%) | 525 | 516 |
+
+分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
+The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
+
+**最近已验收：** [V312 的统一八点定理](D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#the-structural-hypothesis-only-needs-the-eight-mark-ideal)使两个真实前缀下的[同四条原参考](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md)在宽 4 和宽 5 各从结构化有限转为纯纸笔。分母不变；这不是八份不同证明。以下证明地图列出具体适用条件和反控。
+
 ## M0｜锁定真实入口和固定参考
 
 [规范前缀的最小漏点准则](CANONICAL_PREFIX_AND_ACTUAL_UPPER_SETS.md)只排除真正能抢在下一显示点之前的漏点。由实际向上封闭条件导出真实最小违例的完整前驱掩码；不能把原前缀当作外点穷尽。
