@@ -674,4 +674,8 @@ The [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_
 
 The [roof55 fixed-score proof](D9_W5_V305_ROOF55_FIXED_COMPARE_PAPER.md) preserves the original fixed five-comparison score through the genuine 9, 119 and 183 first-exterior gates. Its final common-law inequalities replace the load-bearing Bernstein signs, including the gate where the first external point succeeds all three roots but not the roof. An independent proof audit and exact all-alias replay give **8 keys / 20 aliases**, all previously structured finite and disjoint from the earlier paper keys. Exact tagged key and grouped alias digests: `3c9cc106c1fb95d3ba0f99bb5002a06266267c55958feb4405b9df3e9c50e3b7` / `ac5117bb31d0ac3a46e5805524789928c3da24c9a4421abdb1651c4e098c3ba8`.
 
-**Current exact grades:** paper **128,561 / 129,695 (99.12564%)**, 231,316 aliases; structured finite **535 / 695**; unclassified **599 / 755**; total non-paper **1,134 / 1,450**. Denominator unchanged.
+### December 14: C57, both original fixed reference projections
+
+The [C57 proof for two fixed reference projections](D9_W5_V305_C57_THREE_ROOTS_FIXED_PROJECTIONS_PAPER.md) covers the four true first supports and the empty exterior. It keeps the D5-only exterior support without assuming a b predecessor and proves the v-only complement by a same-law insertion inequality. No Bernstein sign scan remains. Full normalized key and grouped alias digests `d57d901a9754ff593620e64a0601f9da649bbfd53fcb17f1fef6f14b43971de1` and `545fd06fd87970166b7a2245adeb5e6154be85c42c2e21a96c78a6b06637f938` give 8 previously unclassified keys/10 aliases, disjoint from the roof55 transfer.
+
+**Current exact grades:** paper **128,569 / 129,695 (99.13181%)**, 231,326 aliases; structured finite **535 / 695**; unclassified **591 / 745**; total non-paper **1,126 / 1,440**. Denominator unchanged.
