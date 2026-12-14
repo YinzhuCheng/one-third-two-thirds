@@ -709,3 +709,32 @@ With \(J=\max(v,W,L)\), the true \(y\)-density is proportional to
 For \(J_2\ge J_1\), \(g_{J_2}(y)/g_{J_1}(y)\) is the probability, under the true density proportional to \(t-y\) on \([\max(y,J_1),T]\), that \(t\ge J_2\). It is nondecreasing in \(y\): increasing \(y\) raises the lower cutoff, and on the common support the ratio of the two weights increases in \(t\). Thus adding the true \(W\)-release delays \(y\). The actual \(x\)-shape is no later than the latest comparator above, so the preceding \(B=L\) calculation with the actual \(v\) gives \(\Pr(x<y)>1/3\). Conversely \(g_J(y)/(T-y)\) is nonincreasing, by the two elementary formulas on either side of \(y=J\). Thus \(y\) is no later than the reverse-linear root. Since each of the three actual \(x\) densities has a nondecreasing ratio to the reverse-quadratic density, \(\Pr(x<y)\le3/5\). This is a one-sided \(W\)-release statement, not a claim about arbitrary asymmetry.
 
 A genuine W5/D9 fixture appends \((175,687,295,2367,8191)\), yielding exact \((26315,12727,8330)\). Alternatively append \((175,687,295,2367,95,16383)\), where 95 gives a real earlier upper cutoff on \(v\); the tuple is \((103358,49806,32920)\). With just one true \(v\)-dependent \(x\)-successor, the chain tail \((167,687,295,2367,8191)\) gives \((32465,16675,10455)\); the antichain tail \((167,175,295,2367,8191)\) gives \((58780,29402,18785)\). All controls have \(N(b<a)<Z/3\) and the proof keeps the same named children. No claim of complete cid317 source coverage is made.
+
+
+### The opposite one-sided release: \(W\) required by one or both \(x\)-private names
+
+Assume the same true common root lower endpoint \(L\) and held upper endpoint \(T\) as above. Both \(x\)-private names require the actual \(v\). The \(y\)-private names form a true chain with only the later name requiring \(v\), and neither requires \(W\). No additional unheld cross-relations are dropped. The \(x\)-private names can be incomparable or form a chain. We prove \(1/3<\Pr(x<y)\le3/5\) in the following two genuine support patterns.
+
+**Just one \(x\)-private name requires \(W\).** If the two private names form a chain, this must be the later name. Hold the actual \(v,W\) together with the true exterior. Write \(a_x=\max(x,v,L)\), \(J=\max(v,W,L)\). The true \(x\)-private volume is
+\[
+ \int_{\max(a_x,J)}^T(z-a_x)\,dz
+ \quad\text{for a chain},\qquad
+ (T-a_x)(T-\max(a_x,J))\quad\text{for an antichain}.
+\]
+Its ratio to \(T-a_x\) is nonincreasing in \(x\). For the chain the ratio at \(a_x<J\) is \((T-J)(1-(T-J)/(2(T-a_x)))\), and at \(a_x\ge J\) is \((T-a_x)/2\); the antichain is immediate. Its ratio to \((T-x)^2\) is nondecreasing: when \(x\ge\max(v,L)\) and \(x<J\), the chain ratio is \(\tfrac12(1-((J-x)/(T-x))^2)\); before this range the numerator is constant, and after it the ratio is constant. For the antichain the two factors can be compared separately. Thus \(x\) is no later than a reverse-linear density with a plateau before \(v\), and no earlier than the reverse-quadratic density without a plateau.
+
+For the lower comparison, use the normalized coordinate of the shared-\(v\) section, with early length \(r\). If \(v\le L\), take \(r=0\). The new latest admissible \(x\) comparator has early density \(1\), late density \(1-t\), total \(A=r+1/2\); the true \(y\) still has early \(1-2t\), late \((1-t)^2\), total \(B=r^2+r+1/3\). The hit mass is \(r^3/3+r^2/2+r/3+1/15\), exceeding \(AB/3\) by \(r/18+1/90\). For the upper comparison, the actual \(y\) is no later than a reverse-linear density without a plateau (the density divided by \(1-t\) is nonincreasing in the coordinate normalized from \(L\)). The basic reverse-quadratic versus reverse-linear comparison gives \(3/5\). Both bounds hold on the real held backgrounds.
+
+**Both \(x\)-private names require \(W\).** Now unhold \(W\). Assume its only relations to the other unfixed labels are its two \(x\)-private successor relations, that its actual held lower endpoint is \(B_0\le L\), and that its genuine upper endpoint against the held exterior is \(U\le T\). The \(x\)-private names themselves retain their actual upper endpoint \(T\); \(U\) is not an imposed cap on them. Hold \(v\), and use the two-arm product after integrating \(W\) in the \(x\)-component. The true \(x\)-density, up to the common internal-order factor, is
+\[
+ k_U(x)=\int_{B_0}^U(T-\max(x,v,w))^2\,dw .
+\]
+For \(x_1<x_2\), the ratio of the two integrands at \(x_2,x_1\) is nondecreasing in \(w\): it is constant below \(\max(x_1,v)\), increases up to \(\max(x_2,v)\), and is then one. Thus the probability \(w<U\) in the full-cutoff integral is nonincreasing in \(x\); replacing \(U\) by \(T\) gives a stochastically later comparator for the lower bound. If \(a_x=\max(x,v,L)\), the full \(x\)-density is
+\[
+ (T-a_x)^2\big[(a_x-B_0)+(T-a_x)/3\big].
+\]
+Set the origin for the late coordinate at \(\max(v,L)\). Increasing the distance from this origin to \(B_0\) adds a nonnegative multiple of the earlier reverse-quadratic plateau profile. The extremal later comparator therefore has early density \(1\), late \((1-t)^2(1+2t)\), total \(A=r+1/2\). The unchanged earliest \(y\) has total \(B=r^2+r+1/3\); the hit mass is now \(r^3/3+r^2/2+r/3+1/14\). Its excess over \(AB/3\) is \(r/18+1/63>0\). For the upper bound the exact \(k_U(x)/(T-x)^2\) is nondecreasing by comparison of the integrands for each \(w\), giving the same \(3/5\) as before.
+
+The integration of \(W\) is essential to the second argument. For example, on a real positive-volume background with \(v<L\) and \((W-L)/(T-L)=9/10\), the held-\(W\) hit probability is \(29999/112000<1/3\); nearby strict fibres give the same failure of the conditional bound. This does not constrain the original marginal to be below \(1/3\).
+
+Controls on the same nine-point native geometry, in physical order with \(x=7,y=8\): append \((175,703,295,2351,8191)\) for one genuine \(W\)-supported private name, giving \((Z,N(x<y),N(b<a))=(26645,12112,8440)\). Append \((191,703,295,2351,8191)\) for two, giving \((20810,8992,6705)\). In either place replacing the top by \((95,16383)\) leaves the true private upper endpoint later than the genuine \(v,W\)-successor of mask 95; the corresponding tuples are \((104150,48250,33184)\) and \((88227,39095,28455)\). All have W5, D9 and strict \(b\)-minority. Full canonical naming in \(K_v\) can exchange the two actual children; these remain fixed physical comparisons and are not automatic source-alias identifications.
