@@ -681,4 +681,8 @@ The [all-alias source audit](D9_W4_TERMINAL_V_FIRST_EXISTING_THEOREMS_SOURCE_BIN
 
 The [complete D3/D5 and D3/D7 source check](D9_W4_TERMINAL_V_FIRST_EXISTING_TWO_ROOT_D35_D37_SOURCE.md) gives 24 disjoint additional keys, each with a singleton alias, all formerly unclassified. True termination is the original whole (K_v) exhaustion, not a conditional zero cutoff. The fixed original orientation (v<W<S) is kept. Exact tagged and alias digests: `89bedc2afacf0460bc0c3dbb48f284dbaa89a34e69a2a343d1c5a043e95e17c6` / `aada6678dd16d41e60781bd2b15c29f4c9d08cc9de648221cbfd3263a968680d`. Together with the earlier D5/D7 and D3/D5/D7 applications, the exact new terminal coverage is 42 keys/46 aliases.
 
-**Current exact grades:** paper **51,219 / 52,234 (98.05682%)**, 58,976 aliases; structured finite **313 / 384**; unclassified **702 / 878**; total non-paper **1,015 / 1,262**. Denominator unchanged.
+### December 14: the three-root terminal first-support application
+
+The [exact source audit](D9_W4_TERMINAL_D377_EXISTING_FIRST_SUPPORT_SOURCE.md) identifies 8 formerly unclassified keys and 10 aliases. For each alias the 13:8:6:3 seven-head theorem uses the two D7 roots in the order of the fixed original reference. The case with no retained letter gives 330 in the same fixed score; otherwise the first actual retained label meets the theorem's real support condition. The reversed terminal D3/D7 family was also checked but adds nothing. Tagged key and grouped alias digests are `5893fd706b122a48fc2fd237bc826b13264f91833193138f51cae37cdf8bba72` and `d9f22702afe84a755206a7fa7ca63c7b05819739afa389e39366add2871b832d`.
+
+**Current exact grades:** paper **51,227 / 52,234 (98.07214%)**, 58,986 aliases; structured finite **313 / 384**; unclassified **694 / 868**; total non-paper **1,007 / 1,252**. Denominator unchanged.
