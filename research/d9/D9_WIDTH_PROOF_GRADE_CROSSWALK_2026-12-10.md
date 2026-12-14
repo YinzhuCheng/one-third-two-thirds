@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,316/52,234 verified paper (98.24252%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 918, of which 311 have verified complete structured substitutes and 607 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,646/129,695 verified paper (99.19118%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 533 verified structured finite, 516 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,647/129,695 verified paper (99.19195%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 532 verified structured finite, 516 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2362,3 +2362,5 @@ The separate [terminal D357 replay](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.
 [Terminal sole D3 with W before v](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#december-14-sole-d3-at-true-terminal-with-w-before-v) adds four former unclassified keys and six aliases, bringing active W5 to 128,644 P, 533 structured finite, 518 unclassified.
 
 Two additional [mode-0 sole D3 references](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#december-14-sole-d3-after-v-original-b-after-u) now use the existing after-v fixed comparisons. Active W5: 128,646 P, 533 structured finite, 516 unclassified.
+
+The [width-independent #227 immediate score](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#december-14-the-two-original-227-roof-scores-on-one-width-five-key) upgrades one earlier finite key (two aliases). Active W5: 128,647 P, 532 structured finite, 516 unclassified.
