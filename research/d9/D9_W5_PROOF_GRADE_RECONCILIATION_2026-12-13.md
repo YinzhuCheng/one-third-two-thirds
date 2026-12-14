@@ -687,4 +687,8 @@ The [independent width-five source replay](D9_W5_C57_COMPLETE_NATIVE_COVERAGE.md
 
 The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md) verifies that ordinals 993 and 1010 (cid285/r2 and cid292/r2) are covered by the existing paper inequalities in both widths. Only the positions of H and T in the original reference change; all four used inverse directions and the actual input laws are unchanged. These are two previously structured-finite keys and two singleton aliases per width. No denominator change.
 
-**Current exact grades:** paper **128,590 / 129,695 (99.14800%)**, 231,359 aliases; structured finite **533 / 693**; unclassified **572 / 714**; total non-paper **1,105 / 1,407**. Denominator unchanged.
+### December 14: genuine terminal D5/D7 width-independent applications
+
+[The complete original alias table and active route anti-join](D9_W5_TERMINAL_D57_EXISTING_THEOREM_NATIVE_COVERAGE.md) add 15 keys and 19 original aliases, all previously unclassified. The literal reference orders b,u,v,s as required by the existing 3:2:1 fixed score. All are truly exhausted pivot ideals; this does not repeat the earlier mode-0 D5/D7 transfer. Both actual v_first structured manifests and every applicable prior credited paper route were checked against the exact original keys. The formal denominator is unchanged.
+
+**Current exact grades:** paper **128,605 / 129,695 (99.15957%)**, 231,378 aliases; structured finite **533 / 693**; unclassified **557 / 695**; total non-paper **1,090 / 1,388**. Denominator unchanged.
