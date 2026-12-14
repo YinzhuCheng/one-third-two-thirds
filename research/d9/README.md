@@ -12,13 +12,15 @@
 
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
-| 4 | 51,325 / 52,234 (98.25975%) | 302 | 607 |
-| 5 | 128,668 / 129,695 (99.20814%) | 514 | 513 |
+| 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
+| 5 | 128,669 / 129,695 (99.20891%) | 513 | 513 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
 
-**最近已验收：** [V312 的统一八点定理](D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#the-structural-hypothesis-only-needs-the-eight-mark-ideal)使两个真实前缀下的[同四条原参考](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md)在宽 4 和宽 5 各从结构化有限转为纯纸笔。分母不变；这不是八份不同证明。以下证明地图列出具体适用条件和反控。
+**最近已验收：** 宽 4 [S15 两枚 D39](D9_W4_CID357_R7_R11_FIXED_REVERSE_COMPARISONS.md)以固定权重结清两条原参考；宽 5 [两枚 W15](D9_W5_CID351_R4_R7_TWO_W15_FIXED_COMPARISONS.md)按真实屋顶关系分成两种固定比较证明。两宽各撤一个承重的有限核，各一规范键、两原别名。
+
+**此前已验收：** [V312 的统一八点定理](D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#the-structural-hypothesis-only-needs-the-eight-mark-ideal)使两个真实前缀下的[同四条原参考](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md)在宽 4 和宽 5 各从结构化有限转为纯纸笔。分母不变；这不是八份不同证明。以下证明地图列出具体适用条件和反控。
 
 ## 外部结果的范围与一个真实原入口对照
 **本项目继续优先写自然语言数学证明。** 下面的形式化源码只读对照，借用真前沿、停止理想和计数接口，不用 Lean 重跑或新的存在性结论替代纸笔工作或原目录验收。
