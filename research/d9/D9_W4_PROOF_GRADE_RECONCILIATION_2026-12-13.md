@@ -698,4 +698,9 @@ The [complete source and continuation routing](D9_W4_NONTERMINAL_Z_ONE_COMPLETE_
 
 The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md) verifies that ordinals 993 and 1010 (cid285/r2 and cid292/r2) are covered by the existing paper inequalities in both widths. Only the positions of H and T in the original reference change; all four used inverse directions and the actual input laws are unchanged. These are two previously structured-finite keys and two singleton aliases per width. No denominator change.
 
-**Current exact grades:** paper **51,270 / 52,234 (98.15446%)**, 59,043 aliases; structured finite **311 / 382**; unclassified **653 / 813**; total non-paper **964 / 1,195**. Denominator unchanged.
+
+### December 14: the whole two-successor nonterminal z family
+
+The [complete native routing](D9_W4_NONTERMINAL_Z_TWO_COMPLETE_SOURCE_ROUTING.md) covers all legal continuations. The final case has two comparable b-only labels, the exception misses z, and up to two genuine ordinary labels also miss z. Its [analytic sign appendix](D9_W4_Z_TWO_CSTAR_MISSES_Z_TWO_WEAK_ANALYTIC_SIGN_APPENDIX.md) removes the finite rank checks, keeping the same true counts, fixed comparisons and bounded-preimage transfer. The independently audited critical bound is 3823 < 4160. The latter score case and all other continuations use the same original majority directions. Net +18 keys / 21 aliases, all formerly unclassified; no overlap with the one-successor family or the two Q9 references.
+
+**Current exact grades:** paper **51,288 / 52,234 (98.18892%)**, 59,064 aliases; structured finite **311 / 382**; unclassified **635 / 792**; total non-paper **946 / 1,174**. Denominator unchanged.
