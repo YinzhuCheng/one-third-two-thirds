@@ -124,3 +124,5 @@
 升级一个原键，须同时覆盖其原入口、全部必要固定参考和合法切口，并从旧纸笔并集中去重。**纯解析、结构化有限、只靠原证书**三栏互斥；覆盖总账按宽度保存，不和机制目录重复记数。只掌握一个纸笔子档时，撤去该子档确已替换的依赖，不将整宽比例上调。
 
 维护规则：通用定理放在对应机制；特例链接回定理与真实原门。只共享语言的证明标「机制相同」，尚缺参数映射或全覆盖者标「待迁移」。原证明、反控和旧证书继续保留，导航调整不是新证明。
+
+[S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) completes the last two rows of the six-row V311 unit-score application. Under the same original extension law, keep the eighth mark and integrate the signed overlap of the (c,v,r,T) rank windows jointly; dropping that overlap is not a valid width transfer.
