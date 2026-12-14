@@ -218,3 +218,107 @@ Pinned source packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be4232
 {"family":"v_first","key":[0,[0,1,2,3],[0,0,1,1,7,7,23,23,39,215,119],0],"sources":[[0,985,2,[0,0,1,1,7,7,23,23,39,119,215],[0,1,2,3,4,5,6,7,8,10,9],0,[[4,1],[11,1],[22,1]]]]}
 {"family":"v_first","key":[0,[0,1,2,3],[0,0,1,1,7,7,23,23,215,39,119],0],"sources":[[0,985,3,[0,0,1,1,7,7,23,23,39,119,215],[0,1,2,3,4,5,6,7,10,8,9],0,[[4,1],[21,1]]]]}
 ```
+
+## Width-free lift under D9 by conditioning on the actual K order
+
+### Statement
+
+Let \(P\) be a finite poset of maximum incomparability degree at most nine, with the fixed lower ideal \(Q\) on eleven physical marks
+\[
+(a,b,u,v,r,s,6,7,z,9,10),\qquad
+(0,0,1,1,7,7,23,23,39,119,215)
+\]
+as complete strict predecessor masks, in zero-based physical order. There is no ambient width hypothesis. In the original uniform linear-extension law it is impossible that both \(\Pr(b\prec u)>2/3\) and \(\Pr(u\prec v)>2/3\). The fixed inverse comparisons will always be \(U=[u\prec b]\), \(V=[v\prec u]\), with signed raw masses
+\[
+Q_U=3N(U)-N,\qquad Q_V=3N(V)-N,\qquad N=|{\cal L}(P)|.
+\]
+No endpoint, comparison or price is chosen from a sampled extension.
+
+Write \(R=Q\setminus\{a,b,u,v\}\) for the roof, \(K\) for the exterior labels with no roof ancestor, and \(G=(P\setminus Q)\setminus K\). Because \(Q\) is a true lower ideal, no exterior can precede a roof label, so \(K\) is equivalently the set of exterior labels incomparable with every roof label. Each G point succeeds some actual roof label, and therefore succeeds \(a,b,u\). The point v has exactly nine incomparables in the marked Q, so every exterior point genuinely succeeds v. Also \(K\) is a true lower ideal in the induced exterior poset: an exterior predecessor of a \(K\) point cannot have a roof ancestor. The genuine exterior incomparability allowance of \(z\) is three in the marked Q, so \(k=|K|\le3\). Let \(m\) be the number of points of the **original** \(K\) incomparable with \(u\). Since \(Q\) is an ideal, every other \(K\) point is above u.
+
+If \(m=0\), every successor of b is already a successor of u. In a word with \(b\prec u\), exchange the named b,u positions if a is not between them; otherwise replace the physical positions \(b,a,u\) by \(a,u,b\). Both operations are legal: u's only strict predecessor is a, a is a true minimum, and no strict successor of b can be crossed before u. Each operation has at most one preimage within its own case. Thus \(N(b\prec u)\le2N(u\prec b)\), which gives \(Q_U\ge0\). This single original argument handles \(k=0\) as well.
+
+### Partition and price selection before any word
+
+For \(m>0\), choose the following bank solely by the invariant \((k,m)\) of the original \(P\):
+\[
+\begin{array}{c|c|l}
+k&m&\text{fixed raw bank}\\\hline
+1&1&11Q_U+Q_V\\
+2&1,2&8Q_U+Q_V\\
+3&1&5Q_U+Q_V\\
+3&2&20Q_U+3Q_V\\
+3&3&2Q_U+Q_V.
+\end{array}
+\]
+Partition the original extensions by the actual internal word \(\pi\in{\cal L}(P[K])\). In the given class, adjoin the chain edges of \(\pi\) within K and take transitive closure to make \(P_\pi\). Exactly the original words in this class extend \(P_\pi\); hence raw masses of the same original events add over the classes, with their actual original multiplicities. No conditional majority is asserted. This operation only turns incomparabilities into comparisons, so D9 continues to hold. It does not change the full ideal Q: there is no exterior-to-Q path. Nor does it create a roof ancestor of any K point, because no path into \(K\) from another exterior label can enter from \(G\); both the original exterior ideal property and the new edges, all inside K, preserve this. All existing G roof ancestors remain. Thus the topological objects R,K,G are genuine and unchanged in each class.
+
+In \(P_\pi\) the actual missing-u points of K are exactly the initial \(\pi\) labels before the first **originally** u-supported point; write their number \(m'\). Any originally supported point passes \(u\) to all later K. Conversely a new path from u to a K point can first enter the chain only through an originally supported K point: a route via G into K is impossible and no new Q edge was added. Thus \(0\le m'\le m\) with the complete list of possible nonmatching values being
+\[
+(k,m,m')=(2,1,0),\ (3,1,0),\ (3,2,0),\ (3,2,1).
+\]
+For \(k=1\) or \(m=k\) there is no nonmatch.
+
+### Precise use of the published chain proof
+
+Use the chain-domain calculations of [D9 W4 Native #984: two fixed comparisons](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e565966706bb34623c2500c16f15cafcac30f7d4/research/d9/D9_W4_NATIVE984_TWO_FIXED_COMPARISONS_PAPER_2026-12-12.md), pinned audited blob \(4a970b4cc6de965a66b4c5f375a85495f49774e4\). The dependency is its score nonnegativity proof on a **genuine K chain**, not its outer contradiction phrased for width four. More precisely:
+- “The genuine exterior entrance” uses ambient width only for the step chaining K via the actual roof antichain \(\{6,7,z\}\). The original direct exchange there is only used to avoid \(m=0\) in the remaining cases; its conclusion is not a conditional-majority hypothesis for the ensuing score calculations.
+- “Root reinstatement and genuine insertion laws” uses only the true ideal, \(v\) below every exterior, the roof and G above b,u, the initial \(m'\) missing-u points of a true K chain, and the actual cutoff/degree bounds. The genuine positive-b contributions remain valid.
+- The single-K, two-K mixed, and two-K all-missing sections give the banks \(11Q_U+Q_V\) and \(8Q_U+Q_V\) when applicable, using the actual roof budgets and literal nonK order, not ambient width.
+- “A genuinely bounded exterior prefix” uses only the actual last roof point's available degree budget (at most five), consumption by K, and the actual K-to-G bounds: at most one missed G when a K point misses u, and at most two otherwise. Its suffix argument does not require width.
+- The three-K all-missing and one-missing sections use the nested true slots and the minimum-coordinate argument; their banks are \(2Q_U+Q_V\), \(5Q_U+Q_V\). The separate three-K/two-missing calculation uses \(20Q_U+3Q_V\), including the native roof compensation: every G genuinely follows z after K uses z's three exterior allowances; predecessor relations, including \(s<9\), are never weakened in a roof-word reinsertion.
+
+All of these hypotheses hold in \(P_\pi\). For \(m'=m\) the selected original bank is exactly the bank whose nonnegativity is proved by those chain calculations. We only need the nonmatching overlaps below, using the same original bank.
+
+### Common head-reinstatement formula in every true K-chain class
+
+Hold an actual roof/G word after deleting the heads and K. Let n count the leading roof names before its first G, with n=7 if no G. The true K slots are weakly increasing and have only genuine upper cutoffs after deleting heads, since \(K\) is an exterior ideal and no roof predecessor restricts it. Fix one such actual K-slot restoration. Let \(t\) be the number of leading roof names before the first genuine exterior in the resulting word, so \(t=\min(i_1,n)\) if \(i_1\) is the first K slot. Let \(h\) be the number of initial missing-u K names at the zero gap; \(h\) is the number of genuine positive u placements with b in the zero gap. For b in the zero gap the true contribution is
+\[
+Q_U=1-3h,\qquad Q_V=4-3t+6h. \tag{1}
+\]
+Indeed, with all heads at zero there are eight real orders with \(a\prec u,v\), three U hits and four V hits. Each of the t genuine positive v gaps yields three head orders, with one U hit and no V hit; each of the h genuine positive u gaps yields three, with no U hit and three V hits. These are exhaustive: v precedes every exterior and u precedes the roof, G and the supported terminal part of K.
+
+With b in a genuine positive gap, the earlier retained points are initial K (no roof or G can be earlier than b); a,v must be zero, since v precedes all exterior. With u at zero there are two actual head orders contributing \((4,1)\) to \((Q_U,Q_V)\). An allowed positive u before b contributes \((2,2)\), at b's gap the two allowed same-gap orders contribute \((1,4)\), and after b it contributes \((-1,2)\). The same-gap statement concerns allowed orders; when b and u are incomparable both are real, as here. There are at most k≤3 positive u gaps. Thus every literal positive b gap adds nonnegative \(Q_U,Q_V\) on aggregate, and every bank in the price table preserves this. Only (1) needs to be controlled below.
+
+### The m′=0 overlaps
+
+If \(m'=0\), \(h=0\) in (1). All actual K-slot upper cutoffs are at most 9: each supported K point is incomparable with the seven roof labels and at most two genuine G labels; before its first successor in the held word there can only be such incomparable labels. The terminal case obeys the same count. For the uniform weak ordered k-tuple in \(\{0,\dots,9\}\), the first slot has mean \(9/(k+1)\), because the k+1 spacings are uniform over nonnegative integer compositions of 9. Imposing genuine upper cutoffs on the coordinates cannot increase that mean. To see this, condition on the first coordinate \(s\). The remaining k−1 weak ordered coordinates, after adding offsets \(0,\dots,k-2\), are a uniform \((k-1)\)-subset of \(\{s,\dots,9+k-2\}\). Give the available integers independent priorities and choose the k−1 smallest-priority integers. Removing the smallest available integer either does not change the chosen subset, or replaces that integer by a larger point, so the resulting ordered coordinates are componentwise nondecreasing as s increases. The acceptance probability of all remaining upper cutoffs is thus nonincreasing in s. Including the first upper cutoff continues to give a nonincreasing tilt. The covariance inequality implies the conditional mean cannot increase. This works for any actual nested cutoffs (and, equivalently, their suffix minima).
+
+In the true held family \(t=\min(i_1,n)\le i_1\). Thus \(8Q_U+Q_V=12-3t\) averages at least \(12-3\cdot3=3\) for k=2. For k=3 the bank \(5Q_U+Q_V=9-3t\) averages at least \(9/4\); the bank \(20Q_U+3Q_V=32-9t\) averages at least \(47/4\). These are true per-held-family averages with their own restorations; multiplying back the nonzero number of actual tuples gives the corresponding raw sum. Add the positive b-gap terms as above.
+
+### The k=3, m=2, m′=1 overlap
+
+Keep \(20Q_U+3Q_V\), rather than choosing the k=3 one-missing bank anew in this class. Because \(z\) spends its entire exterior allowance on the three K points, every G is genuinely above z; since \(s<z\), \(n\ge2\) (including n=7 if no G). The true weak three-slot restorations satisfy
+\[
+0\le i\le A,\quad i\le j\le B,\quad j\le l\le C,\qquad
+n\le A\le B\le C\le9.
+\]
+The relation \(n\le A\) is because no K is comparable with any roof point; the increasing actual upper cutoffs come from the true K chain. Only its first member can lack u, so \(h=[i=0]\) and the b-zero form is
+\[
+32-9\min(i,n)-42[i=0].
+\]
+For fixed j and \(M=\min(A,j)\), summing over i has lower bound
+\[
+F(M)=32M-10-\frac92M(M+1),
+\]
+because \(\min(i,n)\le i\). The multiplicity for this true j from the final slot is \(C+1-j\). At \(j=0,1\) the values are \(-10,13\). For \(2\le j\le9\), \(2\le M\le j\), so concavity gives minimum at least \(\min(F(2),F(j))\). These fixed scalar values in order \(j=2,\dots,9\) are
+\[
+27,\ 27,\ 27,\ 15,\ -7,\ -38,\ -78,\ -127 .
+\]
+The first three j terms contribute at least \(30C-37>0\), and all subsequent terms through j=5 are nonnegative. If a negative tail exists (\(B\ge6\)), the positive subtotal through 5 is \(99C-232\). At C=6 this is 362 against at most 7; at C≥7 it is at least 461. The latter against the worst possible tail at C=9 (all j=6,7,8,9) is at most \(4\cdot7+3\cdot38+2\cdot78+127=425\). Thus the overlap is strictly positive without a scan over profiles or using an untrue conditional majority. Reinstating all actual positive b gaps cannot hurt.
+
+### Summing and source boundary
+
+For every actual \(\pi\) the **same original** bank in the table is nonnegative, by the pinned genuine-chain calculations if \(m'=m\) and by the above two overlap arguments otherwise. Raw signed masses add across the disjoint \(\pi\) classes; the original full law therefore has a nonnegative bank. Both desired strict original forward majorities would give both inverse signed masses negative, impossible for these positive weights. Width has not been used anywhere in the lift; D9 and the exact genuine ideal are retained.
+
+The exact mixed nonchain width-five control appends physical masks \((11,2059,15,14639)\) to Q. The missing-u pair is a true chain, the supported K is incomparable with both, and the last point truly succeeds all K and z. Independently replayed exact original counts are
+\[
+(Z,N(U),N(V),N(b\prec a))=(843177,286476,297909,239171),
+\]
+with score \(20Q_U+3Q_V=476670\). This is a control, not a source assertion.
+
+For W5 source application, independently verify at each actual literal alias: phase/mode and canonical entrance are those intended, the full original marked labels realize this exact true lower ideal and mask role mapping, and the literal original reference requires **both physical forward comparisons \(b\prec u\), \(u\prec v\)**. Check all complete aliases per key and keep their true identities; do not infer orientation from a width-four homonym or from name permutations alone. The width-four pinned file lists its own cid985 phase-zero mode-zero ri1,ri2,ri3 references; that is not a W5 alias anti-join. No grade or source count is asserted here.
+
+### Optional distinct bank, not used in the umbrella
+
+The separately checked thin W5 branch with original \(K=\{x,y\}\), \(x\parallel y\) and both missing u, both \(>b,v\), admits \(6Q_U+Q_V\ge0\) by the native roof/gap donor proof. Its bare \(+(11,11)\) calibration has equality for that price (\(Q_U=1638,Q_V=-9828\)). That is an independently useful sharper fixed bank for that geometric subcase, not a replacement for \(8Q_U+Q_V\) inside this width-free conditioning argument and not a second ledger credit.
