@@ -242,3 +242,79 @@ For clarity, after u integration the coefficients of \(A_0^2D^{n+6}, A_0D^{n+7},
 +\frac{2(\beta-(n+1)/(2(n+7)))}{(n+1)!(n+8)}.
 \]
 Integrating the two head-order sectors multiplies these by \(2(n+6)!,(n+7)!,2(n+8)!\) times the same positive beta factor. The resulting signs at \(n=4,5,6\) are respectively \(1227/280,75/88,-12/7\) after the positive common normalization. Appending another private C gives the genuine \(D10\) fixture \(Z=393120,\ N(s<W)=136290\), still balanced under the common-cap gate confirmed by saturation; two additional C marks give genuine \(D11\), \(Z=762960,\ N(s<W)=233200<Z/3\). These are failures/successes of the named pair in the specified family, not wider theorems or conjecture counterexamples. No native ledger grade.
+
+
+## The opposite mismatch: one true earlier s-arm cutoff
+
+Use the nine actual fixed cid317 marks \(a,b,u,v,W,r,s,x,y\) with complete strict predecessor masks \((0,0,1,1,3,7,7,39,39)\). Require them and \(z_1,z_2,G,C\) to form a genuine lower ideal. The complete additional predecessor sets are
+\[
+D(z_1)=\{a,b,u,s\},\quad
+D(z_2)=D(z_1)\cup\{z_1\},\quad
+D(C)=D(z_2)\cup\{z_2,v\},\quad
+D(G)=\{a,b,v,W\}\ \text{or }\{a,b,u,v,W\}.
+\]
+In particular C is a true s-arm successor, v-supported, incomparable to the W/G arm. All remaining actual exterior points are truly above both C and G. Their incidence with \(r,x,y\) is arbitrary. Thus the actual s-side cutoff is C, and the actual W/G cutoff is the next real exterior successor (or terminal), one physical slot later in the twelve-mark view. In this gate the one fixed pair \(s,W\) is strictly balanced:
+\[
+1/3<\Pr(s<W)<2/3.
+\]
+The proof keeps the genuine unequal measurements and never assumes a coordinate interval ratio.
+
+### True degree and its boundary
+
+Before C, v already misses seven of the original labels \(b,u,W,r,s,x,y\), and both \(z_1,z_2\), so D9 spends its entire incomparable budget. If C did not have actual v support (and the stated ideal prevents C from being a predecessor of v), it would be a tenth incomparable. Thus the v-supported C here is not interchangeable with an unsupported s-only continuation. Each x/y has only eight forced incomparable marks in the thirteen-mark set, so D9 alone does **not** force all future marks above x/y or above r; this proof does not impose that conclusion. More precisely each child could still have one actual exterior incomparable. The requirement that all remaining marks are above G and C is a genuine scope condition, rather than asserted from the native data or all these degrees.
+
+### Exact late and early counts after holding actual coordinates
+
+Fix a true order and actual coordinates of the exterior beyond the thirteen marks. Write T for the first one or the terminal endpoint. All of \(a,b,u,v,W,s,z_1,z_2,G,C\) occur under T. Let \(L=\max(a,b,u)\), \(M=\max(a,b)\), \(d=L-M\), \(A=L-a\), \(\ell=T-L\). Let \(Q(L)\) be the conditional \(r,x,y\) volume; all three genuinely start above L and their true individual exterior limits are at least T, not necessarily equal. Then \(Q(L)\) is nonincreasing by domain restriction. Also \(Q(L)/\ell^3\) is nondecreasing: the scaling \(t=L+\ell z\) for each coordinate turns each actual cutoff \(R_i\ge T\) into nondecreasing \((R_i-L)/\ell\) and preserves true order among the three points. No new order is imposed on true r-side exterior labels.
+
+In the G-above-L sector integrate v over its genuine range \(a<v<\min(G,C)\), split at L. For W late, the v-before-L contribution is \(A\) times the volume of two fixed chains of sizes 2 and 4. These have \(Z=15\) shuffles and \(N(s<W)=10\). For v after L, start with 105 unconstrained shuffles of the two chains and free singleton v, subtract 35 shuffles with v after G and 21 with v after C, and add 15 where v is after both. This gives \(Z=64\). For the same hit, the unfiltered count is \(70\), the removed counts are 20 and 15, and the restored count is 10. Hence \(N=45\). These numbers count literal words of the two chains: for example when v follows G, make it the third member of its chain and count shuffles where the length-four s arm is first.
+
+For W early, there is a true factor \(d\). The remaining G acts as length-one arm against the length-four s arm. With v before L there are 5 shuffles and with v after L there are \(30-15-6+5=14\), by the same inclusion-exclusion. These have no hits. Precisely, multiplying each entry by \(Q(L)\), the late/early true volumes and hits are:
+\[
+\begin{array}{c|cc|cc}
+ & Z_{\rm late}&N_{\rm late}&Z_{\rm early}&N_{\rm early}\\\hline
+ v<L &15A\ell^6/6!&10A\ell^6/6!&5dA\ell^5/5!&0\\
+ v>L &64\ell^7/7!&45\ell^7/7!&14d\ell^6/6!&0.
+\end{array}
+\]
+When u is an actual predecessor of G, this covers all sectors. When not, the additional G-below-L sector is handled at the end. Importantly the v-after-L, W-late hit \(45/64\) by itself exceeds \(2/3\); controlling it pointwise would prove the wrong statement.
+
+### Common true integration of heads
+
+For \(2Z-3N\), the sum from the displayed table after dividing out \(Q(L)/720\) is
+\[
+-\ell^7+28d\ell^6+60dA\ell^5 .
+\]
+For \(3N-Z\), divide out \(Q(L)/5040\) to get
+\[
+105A\ell^6+71\ell^7-210dA\ell^5-98d\ell^6.
+\]
+Restore all true \(a,b,u\) with \(a<u\) first fixing their maximum L. If \(u\le M\), the unique nonzero sector has \(b=M=L\) and \(0<a<u<L\), with \(d=0,A=L-a\). Then \(\int du\,da=L^2/2\), \(\int A\,du\,da=L^3/3\). If \(u=L\), \(a,b\) independently range in \([0,L]\), and the integrations of \(1,A,d,dA\) are \(L^2,L^3/2,L^3/3,5L^4/24\). The last follows by splitting the square according to the larger head. These are exact shared real head domains: all three heads have the common upper T because every actual remaining exterior is above both arms.
+
+Set \(t=L/\ell\). After restoring heads at fixed L and removing the respective constant positive factorial factors, the common factor \(Q(L)L^2\ell^7\) multiplies
+\[
+-\frac32+\frac{28}3 t+\frac{25}2 t^2 \quad\text{for }2Z-3N,
+\qquad
+\frac{213}2+\frac{329}6 t-\frac{175}4 t^2 \quad\text{for }3N-Z.
+\]
+For the first sign, tilt the benchmark \(L^2\ell^{10}\) by \(Q(L)/\ell^3\), which is nondecreasing. The displayed polynomial changes from negative to positive just once; relative to its value of the tilt at the sign crossing, the tilt can only improve the signed integral. Its un-tilted mean is
+\[
+-3/2+(28/3)(3/10)+(25/2)(2/15)=89/30>0.
+\]
+For the lower sign the polynomial changes from positive to negative just once. Tilt the benchmark \(L^2\ell^7\) by the nonincreasing \(Q(L)\); again the sign can only improve. Its un-tilted mean is
+\[
+213/2+(329/6)(3/7)-(175/4)(2/7)=235/2>0.
+\]
+These beta means follow by increasing the first shape and decreasing the second for powers of \(L/\ell\). Both tilt functions are positive on every genuine nondegenerate interior sector because all true r-side caps are at least T. This proves strictness without any mesh/profile check.
+
+### G can lack u support
+
+If \(D(G)=\{a,b,v,W\}\), there is one extra true sector \(M<W<G<u=L\). It cannot hit \(s<W\), so it only helps the upper sign. The s arm then freely occupies length-\(\ell\) volume \(\ell^4/24\); v is before G and contributes \(G-a\). The exact earlier volume from v,W,G is
+\[
+\int_M^L(t-M)(t-a)\,dt=A d^2/2-d^3/6.
+\]
+On the true square \(a,b\le L=u\), \(\int Ad^2=7L^5/60\) and \(\int d^3=L^5/10\) (the same two triangles as above). Consequently the lower polynomial gains just \(-35t^3/4\). It still has exactly one positive-to-negative sign change, and its beta mean loses \((35/4)(2/7)=5/2\), leaving \(115>0\). Thus the actual D27 variant has the same strict fixed pair result.
+
+### Exact nonempty native-shaped controls
+
+Append \(71,583,31,1615\) to the nine raw masks, or use \(27\) instead of \(31\). The first has \(Z=66184,N(s<W)=40800,N(b<a)=21352\); the second \(Z=66534,N(s<W)=40800,N(b<a)=21492\). Both have degree nine and true width five by the marked antichain and chains \((a,u,r,x),(b,W,G),(v),(s,z_1,z_2,C),(y)\). Their genuine \(K_v\) contains \(z_1,z_2\) but omits G and C because of actual v support. Literal full canonical naming keeps the nine-mask prefix: the initial other two children remain the actual raw39's, before the available raw71, and r is preferred before s because its true private children give raw39 rather than raw71. The fixed literal reference on the core remains unchanged. Dropping actual v from \(D(C)\) gives mask 1607 and degree 10, not a D9 counterexample or valid D9 simplification. Exact control counts used the ideal recurrence and are not proof signs. No native ledger credit.
