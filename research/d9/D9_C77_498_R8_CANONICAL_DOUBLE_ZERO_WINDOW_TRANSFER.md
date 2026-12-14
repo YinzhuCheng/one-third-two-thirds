@@ -35,3 +35,9 @@ With the three earlier disjoint branches this gives the full original r8 score. 
 ## Scope and examples
 
 The mathematical transfer follows the external return supplied by the project owner; the new inequalities and the canonical admissibility were independently checked here. The original score is retained, not replaced by an arbitrary balanced pair. The two exact diagnostic tails \((55,11,831)\) and \((55,11,1035,831)\) give, respectively, \((Z,N(ba),N(uv),S)=(21360,6336,16215,7143)\) and \((82269,23895,57132,93897)\); both keep the native source gate and are genuinely outside the old width-four antichain inference. They are not a sign certificate. Whole-key accounting is separate.
+
+## Exact width-five source receipt
+
+Independent full 085 replay, phase 0/mode 0, confirms **one normalized obligation and its only complete alias cid499/r8**. Physical prefix `(0,0,1,1,7,7,7,23,39)`, literal `012354867`, bank `[[5,1],[15,2]]`, normalized tag `('v_first',(0,(0,1,2,3),(0,0,1,1,7,7,23,7,39),0))`. Tagged/grouped SHA-256 `20b3d2591eb5761376f870ac1fdff581eed8aa497b65897f0ab5da79b8afd80e` / `971e84c9b07fc20b89cebedf0e5899df138d387cb1302c8102a357f28eefe13e`. True direction 5<3 has weight one, 6<8 weight two.
+
+The active predecessor ledger blob `94bbf9c4acaf790e4150146e09221a20266b6e3f` classifies the key U. Full 622/702/834 manifests give zero normalized and raw intersections. The earlier C77 r2/r4/r5/r6/r11 have distinct tags; the subsequent #107 is a `two_chain` obligation. Audit of earlier published gate transfers and exact accepted references finds no P or F match. The original raw row SHA-256 `ecb57d902cb249bc3cf7981811d20f473d2476a5f67d5410d388b9ee1e2ca3e8` does have a whole-proof match in the separately archived and independently verified 3466 hybrid, with genuine finite subdivision and crop signs. This was not an active F grade; the exact current transition is U→P, not F→P.
