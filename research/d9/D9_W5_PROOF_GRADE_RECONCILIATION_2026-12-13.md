@@ -934,4 +934,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Exact sources and prior-grade receipt](D9_W5_SIX_HEAD_D7_FIVE_NATIVE_APPLICATIONS.md) cover cid174/r1, cid175/r1, cid180/r1, cid181/r1, cid183/r1 (ordinals 674/680/709/715/725), each a distinct singleton with literal `01234657`. The [checked D7 theorem](D9_W5_SIX_HEAD_D7_ROOT_TWO_FIXED_REVERSALS_PAPER.md) retains genuine b<R and handles the increased actual ordinal cap at R; old historical Bernstein charts no longer carry positivity. The same fixed 2:1 bank reverses the true literal in every continuation. Joint key/group `eb045a0e94b1817912dfcbefc053037f361cb4c68318aef03f1213289475e14d` / `accf97eae6b47bf819dcec1c3113203b4eeaf7ac667bedec88145e7d62be3410`. Historical V300/V304 finite proofs do not put these matches in the active F cohort; exact live prior U, no accepted P or F overlap. **U→P five keys and five aliases.** Other D7-root records are not credited by this entry.
 
-**Current exact grades:** paper **128,715 / 129,695 (99.24438%)**, 231,499 aliases; structured finite **487 / 642**; unclassified **493 / 625**; total non-paper **980 / 1,267**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,715 / 129,695 (99.24438%)**, 231,499 aliases; structured finite **487 / 642**; unclassified **493 / 625**; total non-paper **980 / 1,267**. Denominator unchanged.
+
+### December 15 JST: three D7 second-roof references
+
+[Exact native receipt](D9_W5_SIX_HEAD_D7_SECOND_ROOF_THREE_NATIVE_APPLICATIONS.md): cid176/r3, cid177/r2, cid182/r2 (ordinals 688/691/722), complete singleton aliases with literal `01234675`. Select raw7, not raw6, in the same [D7 theorem](D9_W5_SIX_HEAD_D7_ROOT_TWO_FIXED_REVERSALS_PAPER.md): raw7 actually succeeds raw6, waits for both roots and is truly incomparable to R. Complete canonical `K_c` forces the same actual first gates. Joint key/group `dd5e62497b1346fbf46aa7d459eb74bdd068c7056353bb0ee74410dea536108d` / `b7cfd846d1bc05c9837ec7d979ff50e1937a07c0c0f97b6a316fe79e13e7987b`. Historical V304 finite results are distinct from active grade; verified prior U and zero P/F overlap. **U→P three keys and three aliases.**
+
+**Current exact grades:** paper **128,718 / 129,695 (99.24669%)**, 231,502 aliases; structured finite **487 / 642**; unclassified **490 / 622**; total non-paper **977 / 1,264**. Denominator unchanged.
