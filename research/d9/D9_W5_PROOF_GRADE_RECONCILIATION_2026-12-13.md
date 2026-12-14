@@ -958,4 +958,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Exact cid173 receipt](D9_W5_SIX_HEAD_D7_UNEQUAL_13_15_FOUR_FINITE_APPLICATIONS.md): r6/r8/r9/r10 (ordinals 667/669/670/671), four complete singleton whole original references. Original literal chooses the actual S at raw6 or raw7 as listed, so one checked fixed-price D7 theorem applies without assuming equal roof successors. Joint normalized key/group `b01da6fabcc751319fd7122a67e96f6911fcb376fa34dff992e3ca01e2754da0` / `d9c1f88cfa052e8cb18327eb478f7663c0b4cf27304359f8ad0801344267281e`. Independent exact active V311 small3 source and P anti-join. **F→P four keys and four aliases.** The old Bernstein signs for these literal references no longer carry positivity; other cid173 references not covered here.
 
-**Current exact grades:** paper **128,730 / 129,695 (99.25595%)**, 231,518 aliases; structured finite **475 / 626**; unclassified **490 / 622**; total non-paper **965 / 1,248**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,730 / 129,695 (99.25595%)**, 231,518 aliases; structured finite **475 / 626**; unclassified **490 / 622**; total non-paper **965 / 1,248**. Denominator unchanged.
+
+### December 15 JST: four D7 early D13 roof keys
+
+[Exact early-reference receipt](D9_W5_SIX_HEAD_D7_EARLY_D13_FOUR_FINITE_APPLICATIONS.md): cid33/r1,r2 and cid172/r1,r4 (ordinals 154/155/650/653), four complete singleton native references. The signed D7 theorem uses two original inverse directions of the fixed literals, without asserting that both events appear in the historical witness bank. Joint normalized tag/group `a3b8f7d0e94e1c6de0bc5b64fcd7237f53963c5c348095a57991a9dfa4191547` / `dc79bf32406ad20759a1d38f0ecfb235dcd8035e8d11b5e3babfdc54be7830ca`. Direct active V311 small3/unit proof receipts, no P overlap; in particular the potential older rank-lift path on ord155 was independently excluded by its real rank and literal. **F→P four keys and four aliases.**
+
+**Current exact grades:** paper **128,734 / 129,695 (99.25903%)**, 231,522 aliases; structured finite **471 / 622**; unclassified **490 / 622**; total non-paper **961 / 1,244**. Denominator unchanged.
