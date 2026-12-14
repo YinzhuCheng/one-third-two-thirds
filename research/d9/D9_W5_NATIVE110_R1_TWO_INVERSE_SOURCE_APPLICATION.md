@@ -1,0 +1,7 @@
+# #110/r1: the r2 two-inverse theorem applies unchanged
+
+The original phase-0 mode-0 source is cid111/r1 (zero-based #110, flattened ordinal 348 zero-based /349 one-based), with physical downset masks $(0,0,1,1,2,5,13,39)$ on $(a,b,u,v,c,R,W,S)$, and literal reference `01235467`. Both r1 and r2 have the same true original entrance and place $b$ before $u$ and $R$ before $c$; only the order of $W,S$ in their reference suffix changes.
+
+Apply [the original r2 two-inverse insertion theorem](D9_W5_NATIVE110_R2_TWO_INVERSE_TRUE_HEAD_INSERTIONS_PAPER.md). Complete canonical $K_c$ naming forces every genuine exterior above $c$, $R$, or $W$; the two-head pairing retains the actual $W,S$ wherever they occur and never assumes their relative order. Its conclusion on the original law is $2\delta(u<b)+\delta(c<R)>0$. These are both actual inverses of r1. No order between $W,S$ in a sampled extension is inferred from the reference. The new two weights are not the old weights $4:1:5:1:1$ on $21,53,45,64,76$.
+
+Complete source replay: a single alias, a distinct normalized key from r2 and r4, in the active F set (original 14 and V315 held255), no overlap with P. Reference-relative masks $(0,0,1,1,5,2,13,23)$, original colex `[[1,4],[8,1],[9,5],[11,1],[15,1]]`. Normalized tag/group SHA-256 `73f05ad128f06fb1f56185c165e65dc9e5ac56239cb996d546af9fc2183f59b2` / `3ba27ceb2e3ba9c9549adcefcfb9cf134a6f83f94ba2fbba324a79553c5dd996`. This is a separate source application of the same theorem, not another mathematical proof.
