@@ -703,4 +703,9 @@ The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md)
 
 The [complete native routing](D9_W4_NONTERMINAL_Z_TWO_COMPLETE_SOURCE_ROUTING.md) covers all legal continuations. The final case has two comparable b-only labels, the exception misses z, and up to two genuine ordinary labels also miss z. Its [analytic sign appendix](D9_W4_Z_TWO_CSTAR_MISSES_Z_TWO_WEAK_ANALYTIC_SIGN_APPENDIX.md) removes the finite rank checks, keeping the same true counts, fixed comparisons and bounded-preimage transfer. The independently audited critical bound is 3823 < 4160. The latter score case and all other continuations use the same original majority directions. Net +18 keys / 21 aliases, all formerly unclassified; no overlap with the one-successor family or the two Q9 references.
 
-**Current exact grades:** paper **51,288 / 52,234 (98.18892%)**, 59,064 aliases; structured finite **311 / 382**; unclassified **635 / 792**; total non-paper **946 / 1,174**. Denominator unchanged.
+
+### December 14: two existing fixed-comparison mechanisms cover eleven more original keys
+
+The [complete source join](D9_W4_SOLE_ROOT_AND_FORCED_SHARED_SEVENTH_SOURCE_TRANSFERS.md) adds eleven unclassified keys and fifteen native aliases. Five keys have six roof labels shown; canonical naming forces any seventh roof to be common, so the six-roof theorem and all three saturated continuation proofs exhaust the source. The other six keys are two genuine orientations of the actual sole root theorem, including four mode-1 terminal keys. These groups are disjoint from already recorded original references. Exact paper-union key/alias SHA: `0106670be08ff05cbd56a4f1cbdf79ae1d277412e5a2221a76a0b58afb9405cf` / `0cf74c5ce613d646b030e05ddd69e01b222540cded52fce04ae7a9487b51ea4a`.
+
+**Current exact grades:** paper **51,299 / 52,234 (98.20998%)**, 59,079 aliases; structured finite **311 / 382**; unclassified **624 / 777**; total non-paper **935 / 1,159**. Denominator unchanged.
