@@ -1,30 +1,37 @@
-# A nonnegative suffix decomposition for fixed statistics on a lower ideal
+# Decomposition at the first added label
 
-## Statement
+## Counting identity
 
-Let \(P\) be a finite poset with a specified lower ideal \(B\). Write \(H=P\setminus B\), and let \(A\) be a lower ideal of \(B\) contained in the strict predecessor set of every element of \(H\). Both \(B\setminus A\) and \(P[H]\) may be arbitrary posets. Let \(F\) be any real-valued function of the order induced on \(A\) by a linear extension. For any induced subposet \(J\) containing \(A\), put
+Let \(P\) be a finite poset partitioned into induced subposets \(B\) and \(H\). The base \(B\) need not be a lower ideal. Let \(A\) be a lower ideal of \(B\) contained in the strict predecessor set of each element of \(H\). Fix any real statistic \(F\) of the order induced on \(A\), and for any induced subposet \(J\) containing \(A\) write \(M_F(J)=\sum_{\lambda\in\mathcal L(J)}F(\lambda|_A)\).
+
+For \(J\subseteq B\), call it admissible if \(A\subseteq J\) and \(J\) is a lower ideal of \(P\). Equivalently: it is a lower ideal in \(B\), and no point of \(J\) has a predecessor in \(H\). With \(S=B\setminus J\), let \(c(J)\) count the actual extensions of \(P[S\cup H]\) beginning in \(H\); set it to zero for every inadmissible \(J\). If \(H\) is empty, use the single term \(J=B\) of coefficient 1. Then
 \[
-M_F(J)=\sum_{\lambda\in\mathcal L(J)}F(\lambda|_A).
+M_F(P)=\sum_{J}c(J)M_F(J).
 \]
-For an upper ideal \(S\) of \(B\) disjoint from \(A\), define
+For admissible \(J\) and nonempty \(H\), \(c(J)>0\) exactly when some minimal element of \(P[H]\) has no base predecessor in \(S\).
+
+**Proof.** Cut each extension just before its first label in \(H\). The prefix is one of the admissible lower ideals. Conversely, any of its extensions can be concatenated with any of the counted suffixes, since there is no edge from suffix to prefix. The cut is unique, and the statistic stays wholly in the prefix. The first-label test follows by checking minimality in the remaining induced poset. In particular, two different statistics, such as \(1\) and \(\mathbf1_{x\prec y}\), use exactly the same coefficients.
+
+The largest admissible \(J\) is \(B\setminus\{b\in B:\exists h\in H,\ h<b\}\). When \(H\) is nonempty this \(J\) has positive weight: a minimal label of \(P[H]\) cannot have a base predecessor above another label of \(H\). In the original no-back-edge case, it is \(B\) and its weight is \(|\mathcal L(P[H])|\). These facts often supply strictness without reviewing every ideal.
+
+## Sign transfer, including negative terms
+
+If all positive-weight \(M_F(J)\) have the required weak sign, the identity transfers it. Strictness needs a genuine positively weighted strict term.
+
+More generally, fix a sign convention in which nonnegative is favorable. Assign each negatively scored prefix \(J_i\) to a positive prefix \(J_g\). Suppose the actual tail family for \(J_i\) maps into the actual tail family for \(J_g\) with at most \(r_i\) preimages per tail. Then \(c(J_i)\le r_i c(J_g)\). The one check per recipient is
 \[
-c(S)=\#\{\eta\in\mathcal L(P[S\cup H]):\text{the first label of }\eta\text{ is in }H\}.
+M_F(J_g)-\sum_{i:g(i)=g} r_i|M_F(J_i)|\ \ge 0.
 \]
-When \(H\) is empty use \(c(\varnothing)=1\), and all other coefficients zero. Then
-\[
-M_F(P)=\sum_{\substack{S\text{ upper in }B\\S\cap A=\varnothing}}c(S)M_F(B\setminus S).
-\]
+This transfers the sign, strictly if one such remaining strict surplus has positive weight. Different recipient families or different original early ideals cannot share a supposed reserve without an explicit bound. This is a consequence of the counting identity, not an additional counting rule.
 
-## Proof
+## Applications and the first losses of information
 
-Cut each extension immediately before its first label in \(H\). The prefix is an actual ideal \(J\subseteq B\), and it contains \(A\). Write \(S=B\setminus J\). Conversely, any extension of \(J\) can be followed by any extension of \(P[S\cup H]\) beginning in \(H\). No relation goes from the suffix back to \(J\): this holds for the base labels because \(J\) is a lower ideal of \(B\), and for the added labels because \(B\) is a lower ideal of \(P\). All other cross-cut relations are respected by concatenation. The statistic is read entirely in the prefix. The cut is uniquely determined, so both total weight and signed weight give the asserted identity.
+**Unequal releases, no base successors.** In the nested-release D377 model, fix the actual early set. The basis is mask-3071 ideal \(A\) plus a prefix of \(P_2<C<G_1<G_2\). The five \((Z,N(xy))\) are \((7992,3996),(15910,9314),(23312,14508),(28307,18203),(33302,21898)\). Every term has positive \(2Z-3N\); only the empty chain prefix ties \(2N-Z\). The nonempty full base is a positive-weight strict term. This proves the fixed bounds for the stated equal or nested releases, without a separate earliest-value integral for each number of labels.
 
-Equivalently, \(c(S)>0\) precisely when some minimal element of \(P[H]\) has no predecessor in \(S\). For each such eligible first label, the contribution is the number of extensions remaining after deleting it. In particular \(c(\varnothing)=|\mathcal L(P[H])|\) when \(H\ne\varnothing\). Hence a weak signed inequality need only be checked on genuinely positive-weight ideals; a strict inequality on \(B\) then implies a strict one on \(P\).
+**A real base successor.** When \(C_3<G_2\) or \(C_3<G_1\), do not retain any base label requiring early \(C_3\). The remaining base counts in those models are the earlier prefix counts, with repeats when a new full top label is appended. In both cases \(A\cup\{P_2\}\) is admissible and has positive weight when there is an early added label, with two strict margins \(2N-Z=2718\), \(2Z-3N=3878\).
 
-For a pair in \(A\), take \(F=1\) and \(F=\mathbf1_{x\prec y}\) to transport total and hit counts with the same coefficients. If the base complement is two chains, \(S\) is made of two chain tails, but all their real interleavings are counted by \(c(S)\). In general the two remaining lengths do not determine the weight of a given base word. For example, with base antichain \(a,b,c\), added \(z>a,b\) has two placements in the base word \(abc\) and one in \(acb\), despite identical remaining-length vectors after \(a\).
+**One release is removed.** Keep the true \(C_3<G_2\) and \(Q<G_2\), but remove \(Q<C_3\). Now the common ideal is \(A_0=A\setminus\{Q\}\). A true prefix \(A_0\cup\{P_2\}\) has counts \((4418,3268)\), with upper margin \(-968\), so checking every prefix separately no longer suffices. In the tail for a prefix that omits \(Q\), the first added label is necessarily \(C_3\); remove \(Q\) from the tail and put it in the corresponding base prefix instead. This is legal because \(Q\) needs no added label, and all its base predecessors are in \(A_0\). At fixed preserved chain length \(k\) the reverse inserts \(Q\) after the first added label and before \(C_1,C_2,G_2\) when present; there are at most \(4-k\) real gaps. At \(k=1,2,3\), the corresponding positive upper margins \(3878,3100,2005\) pay \((3\cdot968,2\cdot1095,1\cdot1095)\) once, leaving \(974,910,910\). All lower margins are nonnegative, with the positive-weight \(A\cup\{P_2\}\) term strict. This concerns every admissible true external continuation of the specified model, not all two-chain posets.
 
-## D377 application with unequal releases
+In all applications the first *actual exterior* split comes first. Within a fixed early ideal, genuine exterior suffix multiplicity is a common nonnegative multiplier; it cannot be replaced by equal averages across early ideals. Two chain lengths alone need not determine a given base word's multiplicity: with base antichain \(a,b,c\) and added \(z>a,b\), the words \(abc\) and \(acb\) have the same remaining lengths after \(a\), but give two placements and one placement. This is a loss of per-word information, not a failure of the signed sum.
 
-In the marked D377 family with nested releases, the actual first-exterior prefix contains the compulsory twelve labels. After removing cutoff labels it has \(A\) of mask 3071 and a nonempty prefix of \(P_2<C<G_1<G_2\). At each fixed early ideal the number of real exterior suffixes is independent of the early order, so it multiplies both comparison counts equally. The only base ideals required by the theorem have chain-prefix lengths \(s=0,\ldots,4\). The corresponding \((Z,N(xy))\) are \((7992,3996),(15910,9314),(23312,14508),(28307,18203),(33302,21898)\). Each has positive \(2Z-3N\); each nonempty prefix has positive \(2N-Z\), while the empty prefix ties. The theorem therefore yields strict bounds \(1/2<\Pr(x\prec y)<2/3\) in the specified models, regardless of unequal true exterior successors of the cutoff labels. This is an application to a stated continuation family, not a registry update.
-
-The first-added-label cut was supplied in the external D377 reply of 2026-12-14 (proof entitled *不同释放下界下的非负删尾计数*); this note states and verifies its extension to arbitrary internal order on \(H\). No external attachment is reproduced here.
+The first-added-label cut and the extension admitting real back-edges were supplied in the external D377 replies of 2026-12-14, *不同释放下界下的非负删尾计数* and *截点具有真实后继时的固定对证明*. This unified statement records their scope and the independently recalculated base margins. The earlier narrower formulation remains available at commit f9a253b5c1f5b1a7aed83c9d87e8e136678c3139. No external file is reproduced here, and no original key is promoted by this note.
