@@ -20,6 +20,17 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 **最近已验收：** [V312 的统一八点定理](D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#the-structural-hypothesis-only-needs-the-eight-mark-ideal)使两个真实前缀下的[同四条原参考](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md)在宽 4 和宽 5 各从结构化有限转为纯纸笔。分母不变；这不是八份不同证明。以下证明地图列出具体适用条件和反控。
 
+## 外部结果的范围与一个真实原入口对照
+**本项目继续优先写自然语言数学证明。** 下面的形式化源码只读对照，借用真前沿、停止理想和计数接口，不用 Lean 重跑或新的存在性结论替代纸笔工作或原目录验收。
+
+- [Linial（1984）](https://doi.org/10.1137/0213049) 是宽 2（非链）的普通平衡对基线。[Fathi v23](https://zenodo.org/records/24357683/files/Shared_Charges_and_Balanced_Pairs.pdf) 的首退出分解（引理 30.1）是可迁移的计数接口；这里的原目录仍绑定[冻结 v22](https://zenodo.org/records/23933091) 的 D9/085 路由。真来源穷尽、原有限证书、纸笔替代是三件事。
+- [Chiang v1.0，2026-12-13](https://zenodo.org/records/25130210)：Part II 在恰宽 3、给指定极大元末位扩张权重 \(1+t\) 时，对每个 \(t\in[0,1]\) 分别有平衡常数至少 \(67/200\)，含普通律 \(t=0\)；固定一对的结论另限 \([3/5,5/8]\)。Part III 给任意有限恰宽 4 的普通 \([1/3,2/3]\) 存在性，不要求 D9；是计算辅助结果，不保证任何原指定比较。文章与发布的 Lean 4.24.0 源码已作静态对照，未独立构建或重放原生计算。
+- [Wu–Peng v2.0.0](https://github.com/zxcipo753/poset-one-third-two-thirds-width-four-above-eleven-thirty-fifths/blob/c121876dd72707f0b44bc5d2649dfe0fd1a81f98/paper/main.tex) 给宽至多 4 的 \(628573/2000000>11/35\)，仍低于 \(1/3\)；[Peng–Wu v1.0.0](https://github.com/zxcipo753/poset-width-four-one-third-two-thirds/tree/deadc7c1d2145953f885f17f837336128cd0f2aa) 的延迟一位、周期二与半序上界都是各自明确域内的结果，不是全宽 4 的端点证明。[算术张量几何材料](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1)仅启发在同一测度上合并多个读数，不推出有限扩张计数的符号。
+
+**Chiang 如何绕开 cid769/r1 的一个真实难支。** 原目录只显示 Q10 等于 `(0,0,1,1,7,7,23,23,39,87)`，固定参考 `0123456789`、phase 0/mode 0。这里仅取真实续接增加共同屋顶 1015，存在可比 \(X_1<X_2\)、实际 \(C^*>z\)，且普通外点都在 \(X_2\) 后、其中两枚缺 \(z\) 的子域。1015 并非原键所强制。\(v\) 的九个不可比名额已用尽，假设全偏序无平衡对时，真实多数前四名是 \(a,b,u,v\)，第四步的完整前沿为 \(r,s,X_1\)，\(D(X_1)=\{a,b,v\}\)。按 \(X_1\) 先于两根、介于两根、晚于两根，分别直接命中 Chiang 的第四步 q0 记录 196、197，或进 core 根 0；最后一支在第五步命中按 \(X_1\) 与两枚真 D23 点排序的 q2/q0/q0 三条记录。四条 q0 只用真实退出质量、格不等式、等待项和比较因子积；唯一 q2 另用普通共同枢轴停止估计，不用该论文三竞争者的强常数表。依据 [Chiang Part III §§12–16 及源码](https://zenodo.org/records/25130210)，这是对这一真实子域的**另一路有限排除**，不产出指定平衡对、不证明本项目原评分，也不改原键审级。研究上因此可先找决定符号的真实前沿，再决定是否展开截止向量；原截止向量仍保留作计数和验收索引。
+
+**短后缀的反控。** Chiang Part IV §§6–7 的相邻理想耦合只控制两个条件后缀，不是未经条件化的原扩张律。真 cid360/r4 的相邻前缀都让固定比较的两名标签熬过下一步，但已核单步合并率 \(4404689/9489078\)，误差上界约 0.536，大于可用的 \(1/3\) 严格余量约 0.367。因而不能据此撤掉该原项的短窗核验；回到原律仍按真实前缀质量加权。
+
 ## M0｜锁定真实入口和固定参考
 
 [规范前缀的最小漏点准则](CANONICAL_PREFIX_AND_ACTUAL_UPPER_SETS.md)只排除真正能抢在下一显示点之前的漏点。由实际向上封闭条件导出真实最小违例的完整前驱掩码；不能把原前缀当作外点穷尽。
