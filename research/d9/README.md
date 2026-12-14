@@ -24,6 +24,8 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 **此前已验收：** 宽 5 [#107 两个原别名共用的六头定理](D9_W5_NATIVE107_R1_R8_SIX_HEAD_FIXED_COMPARISONS.md)保留两枚真实 D13 的不同截止和同隙次序，以三个固定逆向撤去一个有限规范键。
 
+同一固定六头计数也用于 [#110 r4](D9_W5_NATIVE110_R4_THREE_GATE_SIX_HEAD_TRANSFER.md)，保留真实 W、S。另见 [#110 r1/r2 的两逆向复用](D9_W5_NATIVE110_R1_TWO_INVERSE_SOURCE_APPLICATION.md)：没有把 r4 的比较用于 r1/r2。
+
 **此前已验收：** [C77 的双链端点定理](D9_C77_498_R2_R6_R11_CANONICAL_TWO_CHAIN_TRANSFER.md)用完整规范命名排除等掩码的真危险前沿，宽 5 接回两键、三原别名。
 
 **此前已验收：** 宽 4 [S15 两枚 D39](D9_W4_CID357_R7_R11_FIXED_REVERSE_COMPARISONS.md)以固定权重结清两条原参考；宽 5 [两枚 W15](D9_W5_CID351_R4_R7_TWO_W15_FIXED_COMPARISONS.md)按真实屋顶关系分成两种固定比较证明。两宽各撤一个承重的有限核，各一规范键、两原别名。
@@ -169,6 +171,15 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 维护规则：通用定理放在对应机制；特例链接回定理与真实原门。只共享语言的证明标「机制相同」，尚缺参数映射或全覆盖者标「待迁移」。原证明、反控和旧证书继续保留，导航调整不是新证明。
 
 **C77｜两条直接迁移（宽五 cid499，旧 #498）。** r3 `012345867` 保留 `54+68`，沿用[真柱计数](D9_W4_NATIVE_498_R3_POSITIVE_TRUE_TOP_COLUMNS_PAPER_2026-12-10.md)；r9 `012358467` 保留 `48`，沿用[原单调双链窗口](D9_W4_NATIVE_498_R9_MONOTONE_CHAIN_CUTOFF_PAPER_2026-12-10.md)。[两条完整来源及孔长核对](D9_W5_C77_CID499_R3_R9_PROOF_TRANSFER_INDEX.md)：真 D9 窗口及实际关系不变，没有额外宽度门；各是一个不同规范键的唯一原别名。
+
+**同一 C77 原入口的其他已验收参考**（phase 0/mode 0，完整前驱掩码 `(0,0,1,1,7,7,7,23,39)`）：
+
+- [六项双根零隙](D9_W5_C77_CID499_R1_R7_SIX_TERM_DOUBLE_ZERO_TRANSFER.md)：r1 `012345678`、r7 `012354687` 同键两别名。先在原规范域把坏首点压到重复 D55，再同步搬两条真链及其各自真实后继。
+- [双链端点](D9_C77_498_R2_R6_R11_CANONICAL_TWO_CHAIN_TRANSFER.md)：r2 `012345687`、r6 `012354678` 同键两别名；r11 `012364587` 另键。r2/r11 的 D23 可抢在 D39 前，r6 的等 D39 必须先交换等前驱根。
+- [三秩原分](D9_C77_498_R4_R5_CANONICAL_WIDTH_TRANSFER.md)：r4 `012346578`、r5 `012346587` 各一键一别名。完整规范命名在危险组排除可抢先的 D23，替掉唯一宽四约束。
+- [原两项的双窗口](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md)：r8 `012354867` 一键一别名；重复 D55 迫使两根同时零隙。
+
+只列以上与前段 r3/r9 的已验收参考；未列者不据此推断。活跃证据等级统一见[宽五验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。
 
 **C55｜七条已验收原参考。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。未列的原参考不在此范围内。
 
