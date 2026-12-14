@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,323 / 52,234 (98.25593%) | 304 | 607 |
-| 5 | 128,654 / 129,695 (99.19735%) | 525 | 516 |
+| 5 | 128,657 / 129,695 (99.19966%) | 523 | 515 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
@@ -26,6 +26,8 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 - [Linial（1984）](https://doi.org/10.1137/0213049) 是宽 2（非链）的普通平衡对基线。[Fathi v23](https://zenodo.org/records/24357683/files/Shared_Charges_and_Balanced_Pairs.pdf) 的首退出分解（引理 30.1）是可迁移的计数接口；这里的原目录仍绑定[冻结 v22](https://zenodo.org/records/23933091) 的 D9/085 路由。真来源穷尽、原有限证书、纸笔替代是三件事。
 - [Chiang v1.0，2026-12-13](https://zenodo.org/records/25130210)：Part II 在恰宽 3、给指定极大元末位扩张权重 \(1+t\) 时，对每个 \(t\in[0,1]\) 分别有平衡常数至少 \(67/200\)，含普通律 \(t=0\)；固定一对的结论另限 \([3/5,5/8]\)。Part III 给任意有限恰宽 4 的普通 \([1/3,2/3]\) 存在性，不要求 D9；是计算辅助结果，不保证任何原指定比较。文章与发布的 Lean 4.24.0 源码已作静态对照，未独立构建或重放原生计算。
 - [Wu–Peng v2.0.0](https://github.com/zxcipo753/poset-one-third-two-thirds-width-four-above-eleven-thirty-fifths/blob/c121876dd72707f0b44bc5d2649dfe0fd1a81f98/paper/main.tex) 给宽至多 4 的 \(628573/2000000>11/35\)，仍低于 \(1/3\)；[Peng–Wu v1.0.0](https://github.com/zxcipo753/poset-width-four-one-third-two-thirds/tree/deadc7c1d2145953f885f17f837336128cd0f2aa) 的延迟一位、周期二与半序上界都是各自明确域内的结果，不是全宽 4 的端点证明。[算术张量几何材料](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1)仅启发在同一测度上合并多个读数，不推出有限扩张计数的符号。
+
+**术语。** Chiang 在 [Part III §2](https://zenodo.org/records/25130210/files/Chiang-Balanced-Pairs.pdf?download=1#page=22) 称剩余偏序的全体极小元为 *frontier*，用 *predecessor masks* 编码 *partial record*。本项目的截止向量则在固定真余序后，按首个真实外后继记录插位上界。二者都是有限数据，但不是同一种分类对象。
 
 **Chiang 如何绕开 cid769/r1 的一个真实难支。** 原目录只显示 Q10 等于 `(0,0,1,1,7,7,23,23,39,87)`，固定参考 `0123456789`、phase 0/mode 0。这里仅取真实续接增加共同屋顶 1015，存在可比 \(X_1<X_2\)、实际 \(C^*>z\)，且普通外点都在 \(X_2\) 后、其中两枚缺 \(z\) 的子域。1015 并非原键所强制。\(v\) 的九个不可比名额已用尽，假设全偏序无平衡对时，真实多数前四名是 \(a,b,u,v\)，第四步的完整前沿为 \(r,s,X_1\)，\(D(X_1)=\{a,b,v\}\)。按 \(X_1\) 先于两根、介于两根、晚于两根，分别直接命中 Chiang 的第四步 q0 记录 196、197，或进 core 根 0；最后一支在第五步命中按 \(X_1\) 与两枚真 D23 点排序的 q2/q0/q0 三条记录。四条 q0 只用真实退出质量、格不等式、等待项和比较因子积；唯一 q2 另用普通共同枢轴停止估计，不用该论文三竞争者的强常数表。依据 [Chiang Part III §§12–16 及源码](https://zenodo.org/records/25130210)，这是对这一真实子域的**另一路有限排除**，不产出指定平衡对、不证明本项目原评分，也不改原键审级。研究上因此可先找决定符号的真实前沿，再决定是否展开截止向量；原截止向量仍保留作计数和验收索引。
 
