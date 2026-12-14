@@ -656,4 +656,8 @@ The [complete W5 fork proof](D9_W5_THREE_LEAF_U_CHILD_TWO_DOUBLE_SUPPORT_PAPER.m
 
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) preserves the original three unit comparisons and the true eighth label. The signed integral is strictly positive on each of the three actual first-support branches. The exact source join covers ord294/296 (cid90/r2 and cid91/r2), two old structured-finite keys and two singleton aliases. Key digest `afd3faa38e1a2d7310995b18aa27348de150348ac52503549c7b39ca2075218c`; alias digest `6efd4d304433746bd8766ce6e3f407677a3823791ccb98112d3089dbf34cf6c0`. No overlap with D11 or D15.
 
-**Current exact grades:** paper **128,503 / 129,695 (99.08092%)**, 231,242 aliases; structured finite **569 / 744**; unclassified **623 / 780**; total non-paper **1,192 / 1,524**. Denominator unchanged.
+### December 14: the width-five (3,7) fork
+
+Independent proof review and the full source join for [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) remove two previously unclassified obligations, cid11/r2 and cid11/r4. The real early loss is paid within the same exterior order; the late proof preserves both child overlaps. The exact tagged key and grouped alias digests are `2577aeb4e7b15fcc3ebe2b1f7735d44626fbacbed035f624ee9be653df850d1c` and `fda557d517b1e5eedc59eca9a7e64b3567269c30c6d11add20fddff440d8d8d1`. Each key has a singleton alias. Only the two (3,5) keys remain in the width-five three-leaf family.
+
+**Current exact grades:** paper **128,505 / 129,695 (99.08246%)**, 231,244 aliases; structured finite **569 / 744**; unclassified **621 / 778**; total non-paper **1,190 / 1,522**. Denominator unchanged.
