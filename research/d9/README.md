@@ -13,12 +13,14 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,673 / 129,695 (99.21200%) | 512 | 510 |
+| 5 | 128,674 / 129,695 (99.21277%) | 511 | 510 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
 
-**最近已验收：** [C77 r8 的双根零隙](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md)替掉唯一宽四门并保留原评分，宽 5 新核一键一原别名。
+**最近已验收：** 宽 5 [#23/r2 原加权三比较](D9_W5_NATIVE23_R2_CONCAVE_TRUE_GAP_PAPER.md)用真实末孔的离散凹性把 371 格有限核替换为两个解析端点。净增一个规范键、一个原别名。
+
+**此前已验收：** [C77 r8 的双根零隙](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md)替掉唯一宽四门并保留原评分，宽 5 新核一键一原别名。
 
 **此前已验收：** 宽 5 [#107 两个原别名共用的六头定理](D9_W5_NATIVE107_R1_R8_SIX_HEAD_FIXED_COMPARISONS.md)保留两枚真实 D13 的不同截止和同隙次序，以三个固定逆向撤去一个有限规范键。
 
