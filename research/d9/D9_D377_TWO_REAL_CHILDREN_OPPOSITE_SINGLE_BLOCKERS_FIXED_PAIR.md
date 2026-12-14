@@ -576,3 +576,20 @@ To prove the statement, realize the original linear-extension law by the uniform
 If both roots are early (before \(H\)), the weight is \(\sigma^2ab\ell^{m+n}\) and half of it has \(x<y\). If both are late, the weight is \(ab\ell^{m+n+2}/((m+1)(n+1))\). Fixing the actual two internal branch orders before interleaving gives the same first-root probability \((m+1)/(m+n+2)\) for each pair of internal orders. In the two mixed cases the weights for \(x\) early and \(y\) early are respectively \(\sigma ab\ell^{m+n+1}/(n+1)\) and \(\sigma ab\ell^{m+n+1}/(m+1)\). Their joint hit proportion is therefore also \((m+1)/(m+n+2)\). All pieces have been calculated under one fixed true exterior measure. Integrating gives the claimed interval.
 
 For an exact real width-five D9 test, append masks \((175,687,303)\) to the actual nine-mark core \((0,0,1,1,3,7,7,39,39)\). The first two new points form the size-two \(x\)-only chain, the third is the size-one \(y\)-only side. The common external strict predecessor set for the three private points is \(\{a,b,u,v,r\}\), and the upper endpoint is common. Exact \((Z,N(y<x),N(b<a))=(11502,4740,3580)\), confirmed independently; all three extra points are above \(v\), so the actual \(K_v\) naming is unaltered. This geometry is possible even with two one-sided successors, but is not forced elsewhere in the native source: distinct actual lower or upper cutoffs require a different argument.
+
+
+### Unequal true release in the two-to-one case
+
+Keep the actual common root lower endpoint \(L\) and common outside upper endpoint \(T\), but allow the private members on the \(x\) side (two names) to share a true external release \(H_x\) distinct from the release \(H_y\) of the one private \(y\)-side name. As before, each member is above its own root and there are no unheld cross-arm relations. Clip each release up to \(L\); positive-mass backgrounds give \(L\le H_x,H_y<T\). If \(H_x\ge H_y\), the fixed pair is balanced without a length-ratio test. If \(H_x\le H_y\), a sufficient condition in every actual positive-mass background is
+\[
+ q=(H_y-H_x)/(T-H_x)\le 9/20.
+\]
+This condition concerns actual coordinate lengths, not merely the ordinal gap pattern.
+
+For either direction of release mismatch, an integrated root has density proportional to \((T-\max(z,H_i))^{m_i}\), with \(m_x=2,m_y=1\). Later release moves a root stochastically later by the monotone density ratio for these two profiles. Thus \(X\) is stochastically strictly earlier than the uniform root and \(Y\) is no earlier than the immediately released reverse-linear root. It follows that \(\Pr(X<Y)>1/3\). If \(H_x\ge H_y\), move \(H_x\) down to \(H_y\) for an upper bound; the common-release theorem gives at most \(3/5\).
+
+When \(H_x\le H_y\), set \(s=(H_x-L)/(T-H_x)\). Scale the true plateau densities to one and coordinates to \([-s,1]\) with \(H_x=0\). The \(x\)-density stays at one until zero, then is \((1-z)^2\); the \(y\)-density stays at one until \(q\), then is \((1-z)/(1-q)\). The unnormalized marginal masses are \(s+1/3\) and \(s+(1+q)/2\). Both early roots contribute hit mass \(s^2/2\); the mixed hit mass is \(s(1+q)/2\). For the late sector the missed-order integral is \([5-(1-q)^4]/60\), by integrating the survival \((1-z)^3/3\) of \(x\) against the actual late \(y\) density. Hence two thirds of the product mass minus the full hit mass is exactly
+\[
+ \frac{s^2}{6}+\frac{s(1-3q)}{18}+\frac{5-10q-3(1-q)^4}{180}.
+\]
+Completing the square leaves \(D(q)/1080\), where \(D(q)=7+42q-153q^2+72q^3-18q^4\). This is strictly concave because \(D''=-216(q-1)^2-90<0\), with \(D(0)=7\) and \(D(9/20)=59231/80000>0\). Hence the required strict upper bound holds on the indicated range. The conditional inequalities integrate in the same true outer law. No claim is made that all original cid317 continuations enforce the actual ratio, or that a failed ratio is itself a counterexample.
