@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,688 / 129,695 (99.22356%) | 501 | 506 |
+| 5 | 128,689 / 129,695 (99.22433%) | 501 | 505 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
@@ -179,7 +179,9 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 - [三秩原分](D9_C77_498_R4_R5_CANONICAL_WIDTH_TRANSFER.md)：r4 `012346578`、r5 `012346587` 各一键一别名。完整规范命名在危险组排除可抢先的 D23，替掉唯一宽四约束。
 - [原两项的双窗口](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md)：r8 `012354867` 一键一别名；重复 D55 迫使两根同时零隙。
 
-只列以上与前段 r3/r9 的已验收参考；未列者不据此推断。活跃证据等级统一见[宽五验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。
+- [真序数孔延期](D9_W5_C77_CID499_R10_PROOF_TRANSFER_INDEX.md)：r10 `012364578` 一键一别名。旧纸笔用真实 6 孔的逐格增量，不调用历史有限表；其 D9 输入在宽五相同。
+
+以上与前段 r3/r9 合计覆盖这一个旧 #498 原记录的 9 个规范键、11 条原别名，不代表整个 C77 型。活跃证据等级统一见[宽五验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。
 
 **C55｜七条已验收原参考。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。未列的原参考不在此范围内。
 
