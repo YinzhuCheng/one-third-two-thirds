@@ -642,3 +642,14 @@ The [audited fixed-comparison proof](D9_W5_THREE_LEAF_DOUBLE_SUPPORT_THREE_EQUAL
 The [same genuine D11 proof](D9_V311_D11_TRUE_THIRD_FIRST_SUPPORT_UNIT_THREE_PAPER.md) is width-independent once the actual first-support condition and D9 hold. A full width-five alias replay now confirms both of its native obligations ord318/320 are exactly the previous structured-finite keys, disjoint from the paper and unclassified sets, with the same original unit comparisons and literal as width four. Exact **+2 keys / 2 singleton aliases**, key/alias `198fece1f6f29cd1a1abb1e6781cbad9db7750e6e23e2a1abf8e456b2d28b09f` / `5347876bd3c3656afae9883092fe71173b5411f3db068e91b8a810ddba024e1a`. No inference to D7/D15.
 
 **Current exact grades:** paper **128,497 / 129,695 (99.07629%)**, 231,236 aliases; structured finite **573 / 748**; unclassified **625 / 782**; total non-paper **1,198 / 1,530**. Denominator unchanged.
+
+### V311 unit-three, actual S15 and T37
+
+The [exact true T restoration](D9_V311_D15_T37_FIXED_THREE_RESTORATION_PAPER.md) preserves all three unit comparisons. T has at most five genuine exterior predecessors in any retained word because of its four fixed marked incomparables. Its actual first-position donor gives at least 60 and the remaining true initial-prefix tails need at most 45. This independently verified proof joins exact ord382/383, cid119/r3,r4, mode0 phase0, literals `01234576` and `01234567`, singleton normalized keys, previously structured finite. **+2 keys / 2 aliases** in each width. The exact six-key roster audit supplies their complete native aliases; neither T39 nor S7 is credited here.
+
+
+### Width-five D5/D7 fork with a genuine optional third child
+
+The [complete W5 fork proof](D9_W5_THREE_LEAF_U_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) retains the true relative (x<b) case or true aligned law, not a new observed weighting; it uses one fixed three-child comparison bank on the remaining original-reference continuation. Its no-E and earlier-E portions are exact audited dependencies, with the two inherited Bernstein signs replaced by the explicit published Appendix A. The true Jensen late margin and the h=4 early residual were independently rederived. Exact **+2 W5 keys / 2 singleton aliases**, both previously unclassified, native cid21/r2,r4 phase0 mode0 masks `(0,0,1,1,1,5,7)` and original literals `0123456`/`0123465`. Key/alias `4d9510e2d7efb458e9d7bf3607703970a0394d718dc39f7a837131ea2366b791` / `0f942e521d76f2f7d86eb704b076913bf054321ad3fa0efe9a07352d3f3d2a30`. The two W4 equivalents were already accepted there; no credit in W4 here or for the other child-parent configurations.
+
+**Current exact grades:** paper **128,501 / 129,695 (99.07938%)**, 231,240 aliases; structured finite **571 / 746**; unclassified **623 / 780**; total non-paper **1,194 / 1,526**. Denominator unchanged.
