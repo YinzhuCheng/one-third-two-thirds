@@ -128,3 +128,5 @@
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) completes the last two rows of the six-row V311 unit-score application. Under the same original extension law, keep the eighth mark and integrate the signed overlap of the (c,v,r,T) rank windows jointly; dropping that overlap is not a valid width transfer.
 
 In width five, [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) extends the same-law child-overlap method: the early negative section and its aligned contribution share one retained exterior order; each late child pays only with its own overlap. The separate (3,5) fork is not a consequence without more work.
+
+**按零坐标数分层的单调权比。** [有序插位的加权后缀判据](D9_ORDERED_INSERTION_ZERO_COUNT_SUFFIX_CRITERION.md)统一旧两点链应用：在固定真实内序且许可域向下封闭时，标记并删除一枚正坐标给出相邻层重数比较。参考层权是多重集的二项式计数；同一固定层评分对所有递减权均非负，当且仅当这些参考尾和均非负。保留各层的真实同隙次序及前缀限制；额外许可隙只改变参考层重数，不能自动把 D9 定理推到 D10。
