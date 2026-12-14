@@ -35,4 +35,4 @@ Sorted tagged/completed grouped alias SHA:
 - D35 8/8 U: 7d34cfeecc00b78fdc26c3fc66acdd651bf301b7494180aab144cb3c0c34a550 / 8d4de61f6e47f7652fadb23ffdcd462b3998f7e1a9ccaaf180363f1f9f7e2263.
 - D37 16/16 U: 4d48fd573cc7a39d6685bd77b0f1a5867e6e30e498ab5bd344b67d1604e7ec2e / ae421449cfdb51b7d139f3eab7b11c121cd3912544e0622637ccfa26e3480fe7.
 - Both extra receipts 24/24: 89bedc2afacf0460bc0c3dbb48f284dbaa89a34e69a2a343d1c5a043e95e17c6 / aada6678dd16d41e60781bd2b15c29f4c9d08cc9de648221cbfd3263a968680d.
-- Joint with separately sealed mode1 D57 15/19 and D357 3/3: 42/46 all U→paper; 842ac561c508b61e8f4ed5e92a48d36f3b1b7a23553e11a580aa1bbf5300c0bc / e8863940cc9c8de4906941ac426bab4400c52f4a5afead7409a8d2f1b4123f54. The sets are mutually disjoint by exact phase/mode and full actual root pattern. 
+- Joint with the [separately checked mode1 D57 15/19 and D357 3/3](D9_W4_TERMINAL_V_FIRST_EXISTING_THEOREMS_SOURCE_BINDING.md): 42/46 all U→paper; 842ac561c508b61e8f4ed5e92a48d36f3b1b7a23553e11a580aa1bbf5300c0bc / e8863940cc9c8de4906941ac426bab4400c52f4a5afead7409a8d2f1b4123f54. The sets are mutually disjoint by exact phase/mode and full actual root pattern. 
