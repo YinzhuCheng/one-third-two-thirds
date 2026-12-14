@@ -665,4 +665,8 @@ The [exact true T restoration](D9_V311_D15_T37_FIXED_THREE_RESTORATION_PAPER.md)
 
 [S7, T37/T39](D9_V311_S7_T37_39_FIXED_UNIT_THREE_PAPER.md) preserves the original three unit comparisons and the true eighth label. The signed integral is strictly positive on each of the three actual first-support branches. The exact source join covers ord294/296 (cid90/r2 and cid91/r2), two old structured-finite keys and two singleton aliases. Key digest `afd3faa38e1a2d7310995b18aa27348de150348ac52503549c7b39ca2075218c`; alias digest `6efd4d304433746bd8766ce6e3f407677a3823791ccb98112d3089dbf34cf6c0`. No overlap with D11 or D15.
 
-**Current exact grades:** paper **51,133 / 52,234 (97.89218%)**, 58,883 aliases; structured finite **339 / 413**; unclassified **762 / 942**; total non-paper **1,101 / 1,355**. Denominator unchanged.
+### December 14: additional references covered by the existing V311 A and C theorems
+
+The [complete source cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md) identifies 15 additional singleton source references. It verifies the actual fixed successors and canonical preemption of every unsupported first exterior label. The old reference is impossible by the existing fixed comparisons even when the former certificate used different coefficients. Exactly 7 structured-finite and 8 unclassified references become paper results. The complete tagged key and grouped alias digests are `7c959904c8637d8b8769fae2508bba72c7ed796cacefd5f75a500b892ee0f16f` and `e71d7c4a642b06f56d53091b7818fdfe92c700e8fe53a71647646b80caa3fe2f`.
+
+**Current exact grades:** paper **51,148 / 52,234 (97.92089%)**, 58,898 aliases; structured finite **332 / 406**; unclassified **754 / 934**; total non-paper **1,086 / 1,340**. Denominator unchanged.
