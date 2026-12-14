@@ -13,7 +13,7 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 2 | Classical analytic, even without D9 | 100% / 0% / 0% for the full class (Linial, DOI 10.1137/0213049) |
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,227/52,234 verified paper (98.07214%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 1,007, of which 313 have verified complete structured substitutes and 694 are not fully classified. Not an ambient coverage percentage. |
-| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,561/129,695 verified paper (99.12564%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 535 verified structured finite, 599 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
+| 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,569/129,695 verified paper (99.13181%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 535 verified structured finite, 591 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
 | 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
 | 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
@@ -2332,3 +2332,5 @@ The [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_
 The [roof55 fixed-score proof](D9_W5_V305_ROOF55_FIXED_COMPARE_PAPER.md) removes 8 complete structured-finite width-five obligations.
 
 [Eight authentic terminal three-root references](D9_W4_TERMINAL_D377_EXISTING_FIRST_SUPPORT_SOURCE.md) are another disjoint application of an existing theorem.
+
+The [C57 proof for two fixed reference projections](D9_W5_V305_C57_THREE_ROOTS_FIXED_PROJECTIONS_PAPER.md) adds eight disjoint native width-five obligations.
