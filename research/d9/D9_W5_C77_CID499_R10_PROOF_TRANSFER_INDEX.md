@@ -1,0 +1,13 @@
+# Width-five C77 cid499/r10 (old #498/r10): ordinal guard application
+
+The true marked ideal has physical complete masks $(0,0,1,1,7,7,7,23,39)$. The original phase-0 mode-0 literal is `012364578`, with colex `[[6,1],[8,1]]` and original inverses $\delta(54)+\delta(46)$. This is not C55/r10 with its different shape and top comparison.
+
+Use the last two paper sections of [the old true ordinal guard](D9_W4_NATIVE_498_R10_TRUE_ORDINAL_GUARD_2026-12-10.md): the one-hole base case and the ordinal increment. The archived 4,704-length check is not a premise. Retain the complete real exterior word and the real positions of $0,1,2,3$. Each roof before its first exterior successor sees only true incomparables in that part of the exterior. The four roof degrees inside the marked ideal are four each and the independent root 6 has degree five. By D9, the four exterior gap caps are at most five and the independent-root cap at most four. The actual shared lower release at 012, and at most one genuine hole split by 3, give $1\le a\le c\le7$, $1\le b\le d\le7$, and $1\le e\le6$ on every nonempty placement. These are exactly the old proof's hypotheses; no width-four antichain condition remains.
+
+For each actual first-chain slot choice the old summand $M(1+3[r<X])-3U$ counts real holes of 6 and their actual order relative to both roots. In its increment the only potentially negative row is $e=1,i=2$, paid by the $i=0$ row of the same actual 7 slot, once. Summing the strictly positive base and the nonnegative increments on the original extension law proves strict positivity of the original two scores together. This is a source application, not a new mathematical proof.
+
+## Original scope and prior grade
+
+The frozen singleton-two-leaf packet has SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`. Full phase and mode replay identifies one normalized key and its one original alias. The relative complete masks are $(0,0,1,1,7,7,7,39,71)$, compact LF tag SHA-256 `f7afb31ab2f17ec5d9c068062252d57f372512449a9be9bf8839e7a2a9b1ade3`. This is distinct from every other accepted alias on old record #498 and from the other accepted formal regimes; the legacy 3466 index records a separate historical hybrid with raw SHA-256 `db0a7678a334a275d3c4a7d9f66872b1fcbedeb1767f64f3bfe1186db3249ed4`. It is not active F: direct normalized replay of the accepted 702 and 834 finds zero matches. Prior live grade is U, with no P overlap.
+
+With the other paper applications on this exact record, this covers all nine normalized width-five keys and eleven raw mode-0 aliases of old #498. It does not claim the wider family sometimes called C77.
