@@ -678,4 +678,8 @@ The [roof55 fixed-score proof](D9_W5_V305_ROOF55_FIXED_COMPARE_PAPER.md) preserv
 
 The [C57 proof for two fixed reference projections](D9_W5_V305_C57_THREE_ROOTS_FIXED_PROJECTIONS_PAPER.md) covers the four true first supports and the empty exterior. It keeps the D5-only exterior support without assuming a b predecessor and proves the v-only complement by a same-law insertion inequality. No Bernstein sign scan remains. Full normalized key and grouped alias digests `d57d901a9754ff593620e64a0601f9da649bbfd53fcb17f1fef6f14b43971de1` and `545fd06fd87970166b7a2245adeb5e6154be85c42c2e21a96c78a6b06637f938` give 8 previously unclassified keys/10 aliases, disjoint from the roof55 transfer.
 
-**Current exact grades:** paper **128,569 / 129,695 (99.13181%)**, 231,326 aliases; structured finite **535 / 695**; unclassified **591 / 745**; total non-paper **1,126 / 1,440**. Denominator unchanged.
+### December 14: complete the width-five application of C57
+
+The [independent width-five source replay](D9_W5_C57_COMPLETE_NATIVE_COVERAGE.md) verifies the entire two-projection C57 selection. The same fixed comparison theorem covers **19 additional previously unclassified keys and 31 original aliases**. The 8 archive keys already credited and the 2 already-paper terminal keys are excluded. No extra width-five-only marked shape qualifies. The actual eighth label remains in the exterior law even when its position in the original reference is between the fixed roots. Net tagged-key and full alias digests: `25bde89dc40bd33f5065f3728321319f2aa7afefdba75278f9b287419f846904` / `5d7e6a45c6633bd735c1907a12a95ae4b1f2af10f059f9bd03425378d8f7cfb4`.
+
+**Current exact grades:** paper **128,588 / 129,695 (99.14646%)**, 231,357 aliases; structured finite **535 / 695**; unclassified **572 / 714**; total non-paper **1,107 / 1,409**. Denominator unchanged.
