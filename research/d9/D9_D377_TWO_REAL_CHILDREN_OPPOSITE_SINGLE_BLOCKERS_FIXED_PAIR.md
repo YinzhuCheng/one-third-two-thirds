@@ -680,3 +680,32 @@ For these genuine two-child D377 hypotheses, \(x\) is incomparable to \(v,W,s,y,
 For unequal actual upper bounds \(S_i\) on the \(m\) labels, put \(S=\min(T,S_1,\ldots,S_m)\) and include any actual earlier direct upper bound on \(Z\) in this minimum. On a positive background \(S>L\). The same substitution using \(S\) instead of \(T\) gives nonincreasing normalized lower bounds and **nondecreasing** normalized upper bounds \((S_i-t)/(S-t)\). Hence the lower scaled beta comparator survives on \((L,S)\), while \(W\), extended by zero beyond \(S\), is still nonincreasing. With \(q=(S-L)/(T-L)\) the lower comparison becomes \(\mathbf E[1-(1-qB)^3]\), \(B\sim\mathrm{Beta}(1,m+2)\), which in particular is at least \(3q/(m+5)\) by concavity in \(q\). This relaxation requires an actual length condition on the held backgrounds to conclude balance; no rank-only assertion is made.
 
 True controls, using the original core masks: the tail \((167,679,303,2367,95,6527,32767)\) has an actual extra successor of \(C\) requiring held \(s\), with \((Z,N(x<y),N(b<a))=(213249,104381,67998)\). For the sharp feasible D9 bound \(m=4\), take \((167,679,303,2367,6527,14719,31103,65535)\); the exact tuple is \((81318,34513,25818)\). Both have width five and maximum incomparability degree nine, and the last point is the genuine shared top. With the true earlier \(v\)-cap label 95 present, the fixture \((167,679,303,2367,95,6527,22911,65535)\) instead has \(m=3\), and exact \((374750,166866,119350)\). These fixtures check joint feasibility of the hypotheses; no whole-source conclusion is claimed.
+
+
+### A shared \(v\) predecessor in both two-private-successor branches
+
+Use the fixed actual children \(x,y\) with the same true lower endpoint \(L\). Assume each has exactly two unfixed private successors in its component, all with the same held upper endpoint \(T\), and each branch has at least one private successor requiring \(v\). The four private successors have no residual constraints across the two branches, and no residual dependence on held coordinates except a **common** additional lower bound \(B\ge L\), if any. This includes the genuine \(D9\) shape in which all four additionally require the actual held \(W\). Hold the actual \(v\) coordinate, which may have any true law: the two branch volumes now factor under the same held background. If \(B\ge v\) the two densities agree up to constants, as the private \(v\)-constraint is then already met. If \(B<v<T\), first consider \(B=L\).
+
+In the coordinate \(t=(x-v)/(T-v)\), put \(r=(v-L)/(T-v)\). The exact marginal density of a root, up to a constant, is \((1-t)^2\) on \(0\le t\le1\). On \([-r,0]\) it is \(1\) if both private successors require \(v\), \(1-t\) if precisely one of two incomparable successors requires \(v\), and \(1-2t\) if only the later element of a private chain requires \(v\). The case of a chain whose first element requires \(v\) is correctly in the both-require case. These formulas are the area of the genuine private window; the internal chain factor of \(1/2\) is the same at every root coordinate.
+
+The three densities are ordered from latest to earliest in the displayed order by monotone likelihood ratios. Against each other the worst directed event for balance is a latest-root draw preceding an independent earliest-root draw. Their unnormalized masses are \(A=r+1/3\), \(B_0=r^2+r+1/3\). The event has mass
+\[
+ n=\underbrace{r^3/3+r^2/2}_{\text{both early}}+
+    \underbrace{r/3}_{\text{first early, second late}}+
+    \underbrace{1/18}_{\text{both late}} .
+\]
+In particular \(n-AB_0/3=r^2/18+r/9+1/54>0\). If the common lower bound satisfies \(L<B<v\), the three density shapes are merely frozen for \(t<(B-v)/(T-v)\). The ordering between the shapes is preserved, the latest stays unchanged, and the frozen earliest is no earlier than the unfrozen earliest (their ratio increases up to the freezing threshold and then is one). This proves both strict balance inequalities on every positive background and then in the original law.
+
+For a true W5/D9 fixture with two different \(v\)-incidences, append \((191,703,311,2367,8191)\) to the original nine masks. All four actual names require \(W\), but only the later name of the \(y\) chain needs \(v\). Exact \((Z,N(x<y),N(b<a))=(17000,8122,5543)\). Replacing 703 by 191 makes the actual \(x\)-pair incomparable and doubles these counts. By contrast the four private labels cannot all be unrelated to \(W\) in native \(D9\): \(W\) is already incomparable with six marked labels. The common held lower bound is not forced by the degree bound alone.
+
+### One genuinely asymmetric \(W\)-release also has a fixed comparison
+
+Keep the same common root and private upper endpoints \(L,T\). The two \(x\)-private names both require \(v\), and neither additionally requires \(W\); they may be a chain or incomparable. On the \(y\) side the two private names form a true chain. Only its later member needs \(v\), and precisely that later member additionally requires the actual held \(W\). No other unheld cross-relations or additional private lower bounds are assumed. This time do **not** give \(x\) the later \(W\)-release.
+
+With \(J=\max(v,W,L)\), the true \(y\)-density is proportional to
+\[
+          g_J(y)=\int_{\max(y,J)}^T(t-y)\,dt .
+\]
+For \(J_2\ge J_1\), \(g_{J_2}(y)/g_{J_1}(y)\) is the probability, under the true density proportional to \(t-y\) on \([\max(y,J_1),T]\), that \(t\ge J_2\). It is nondecreasing in \(y\): increasing \(y\) raises the lower cutoff, and on the common support the ratio of the two weights increases in \(t\). Thus adding the true \(W\)-release delays \(y\), and the preceding \(B=L\) conditional calculation with the actual \(v\) gives \(\Pr(x<y)>1/3\). Conversely \(g_J(y)/(T-y)\) is nonincreasing, by the two elementary formulas on either side of \(y=J\). Thus \(y\) is no later than the reverse-linear root. Since \(x\) is no earlier than its untruncated reverse-quadratic root, \(\Pr(x<y)\le3/5\). This is a one-sided \(W\)-release statement, not a claim about arbitrary asymmetry.
+
+A genuine W5/D9 fixture appends \((175,687,295,2367,8191)\), yielding exact \((26315,12727,8330)\). Alternatively append \((175,687,295,2367,95,16383)\), where 95 gives a real earlier upper cutoff on \(v\); the tuple is \((103358,49806,32920)\). In both cases \(N(b<a)<Z/3\) and the proof keeps the same named children. No claim of complete cid317 source coverage is made.
