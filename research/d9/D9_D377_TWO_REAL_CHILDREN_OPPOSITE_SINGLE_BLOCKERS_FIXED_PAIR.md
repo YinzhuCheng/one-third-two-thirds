@@ -71,3 +71,32 @@ The above theorem also covers \(D(G)=\{a,b,v,W\}\) (no \(u<G\)), with lower boun
 \int_M^u (t-M) f(t)\,dt\ \le\ d^2 f(L)/2
 \]
 when \(u>M\); if \(u\le M\) it is empty. This extra early term compares to the true \(f(L)\ell^2/2\) part of the W-late volume by \(d^2/\ell^2\). Use the same \(\ell^8\) and \(d\ell^8\) beta benchmarks and previously proved nonincreasing reweightings. Their means of \(d^2/\ell^2\) are \(2/(8\cdot7)=1/28\) and \(6/(8\cdot7)=3/28\). Thus all early mass together is at most \(1/2+3/28=17/28\) of W-late, whose conditional hit lower is \(3/5\); so \((3/5)/(1+17/28)=28/75\). Here the two no-hit strata are disjoint physical G coordinates. This variant is nonempty in real W5/D9 and the same canonical \(K_v\), with appended masks \(71,583,27\), exact \(Z=29600,\ N(s<W)=16464,\ N(b<a)=9600\); \(G\) is still outside \(K_v\) because \(v<G\).
+
+
+## When both extra s-successors actually require v
+
+There is a related theorem when both private s-successors have full predecessor sets \(\{a,b,u,v,s\}\), with one of the two optionally also requiring the other (a true two-point chain). Keep the same W-only \(G\), either with full \(D(G)=\{a,b,v,W\}\) or with \(u\) added, and the same true common outer limit for \(W,s,z_1,z_2,G\). Keep the actual earlier caps for \(v,u,r,x,y\), and the unrestricted real heads, as above. Under these hypotheses the fixed pair satisfies
+\[
+\frac{14}{39}\le \Pr(s<W)\le\frac35
+\]
+when \(u\parallel G\); if \(u<G\), the lower bound improves to \(5/13\). No degree argument is needed once the actual incidences and shared limits hold. In particular the possibility of the extra s-successors needing \(v\) does not have to be discarded or treated as an independent late-volume factor.
+
+Fix the real exterior coordinates, \(a,b,u\), and initially fix the true \(v\) coordinate. Write \(L,M,T,\ell,d,V\) as in the preceding proof. If \(v\le L\), the W-late hit again has probability \(3/5\). For \(v>L\) write \(t=(v-L)/\ell\). Scale all late coordinates into \([0,1]\). Given the actual first s-coordinate at \(s_0\), the two extra s-successors contribute a factor proportional to \((1-\max(s_0,t))^2\); the proportionality is one or one half according as they are incomparable or a chain, the same in numerator and denominator. The W-late \(G\)-coordinate \(g\) is in \([t,1]\) and the mass of actual W slots is \(g\). Therefore the W-late volume, divided by the common factors, is
+\[
+A(t)=\frac{(1-t)^3(1+t)(1+2t)}6.
+\]
+For hits \(s<W\) integrate \(g-s_0\) from \(g=\max(t,s_0)\) to 1; the regions \(s_0\le t\) and \(s_0\ge t\) give respectively \(t(1-t)^3/2\) and \((1-t)^5/10\). Hence the hit ratio is
+\[
+\frac{B(t)}{A(t)}
+ =\frac35\frac{1+3t+t^2}{1+3t+2t^2}.
+\]
+This is nonincreasing: \(t^2/(1+3t+2t^2)\) is nondecreasing. The true \(v\)-cap truncates the interval for \(t\) to a prefix, so its W-late conditional hit probability is at least the full-interval average \( \int B/\int A=(1/24)/(13/180)=15/26\), and is at most \(3/5\). The same lower and upper bounds hold after mixing the actual \(v\le L\) part.
+
+It remains to keep the W-early mass under its true weight. For fixed \(v\), with \(G\ge L\), the early/late mass ratio is at most \(2d/\ell\): the \(G\)-interval starts at \(\max(v,L)\), and the mean W-late length \(G-L\) is at least \(\ell/2\). After integrating \(v\), the two W-late factors at fixed \(u\) are
+\[
+f(L)\ell^8 c(L)/6,\qquad
+\ell^9 c(L)\int_0^{(V-L)_+/\ell}A(t)\,dt
+\]
+up to the same constants for the order of the s-successors, with \(f(L)=\min(L,V)-a\). The first factor decomposes into the same positive constant and truncated \(d\) pieces. The second integral is nonincreasing in \(L\), as is \(c(L)\). Thus the benchmark means of \(2d/\ell\) are again at most \(1/2\), using respectively \(\ell^8,d\ell^8,\ell^9\). If \(u\parallel G\), the extra actual sector \(G<L\) has \(v<G<L\), so the s-side mass there is the same as in the \(v\le L\) calculation. Its extra early/late ratio has mean at most \(3/28\) by the preceding \(d^2/\ell^2\) estimate, against the actual \(v\le L\) component. Consequently the two lower bounds are \((15/26)/(1+1/2)=5/13\) or \((15/26)/(1+17/28)=14/39\) as claimed. The upper bound cannot increase when the hit-free sectors are included.
+
+A genuine cid317-shaped instance is obtained by appending the complete masks \(27,79,79\): here \(G\) does not require \(u\), and both additional s-successors require \(v\) and are incomparable. It has width five, maximum incomparable degree eight, total mass 43744 and strict b-minority \(N(b<a)=13824\). The common cutoff is the terminal endpoint and the original nine-point source projection is unchanged. This new branch does not determine the sign when exactly one of the s-successors requires \(v\), or when the five displayed comparator-side caps are genuinely unequal.
