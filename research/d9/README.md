@@ -13,7 +13,7 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,685 / 129,695 (99.22125%) | 502 | 508 |
+| 5 | 128,688 / 129,695 (99.22356%) | 501 | 506 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
@@ -167,6 +167,8 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 升级一个原键，须同时覆盖其原入口、全部必要固定参考和合法切口，并从旧纸笔并集中去重。**纯解析、结构化有限、只靠原证书**三栏互斥；覆盖总账按宽度保存，不和机制目录重复记数。只掌握一个纸笔子档时，撤去该子档确已替换的依赖，不将整宽比例上调。
 
 维护规则：通用定理放在对应机制；特例链接回定理与真实原门。只共享语言的证明标「机制相同」，尚缺参数映射或全覆盖者标「待迁移」。原证明、反控和旧证书继续保留，导航调整不是新证明。
+
+**C77｜两条直接迁移（宽五 cid499，旧 #498）。** r3 `012345867` 保留 `54+68`，沿用[真柱计数](D9_W4_NATIVE_498_R3_POSITIVE_TRUE_TOP_COLUMNS_PAPER_2026-12-10.md)；r9 `012358467` 保留 `48`，沿用[原单调双链窗口](D9_W4_NATIVE_498_R9_MONOTONE_CHAIN_CUTOFF_PAPER_2026-12-10.md)。[两条完整来源及孔长核对](D9_W5_C77_CID499_R3_R9_PROOF_TRANSFER_INDEX.md)：真 D9 窗口及实际关系不变，没有额外宽度门；各是一个不同规范键的唯一原别名。
 
 **C55｜七条已验收原参考。** 宽五 `cid500` 即宽四旧文的零基 `#499`，phase 0/mode 0，完整严格前驱掩码 `(0,0,1,1,7,7,7,23,55)`。下表每行一个不同的宽五规范键，T 为唯一原别名；旧审级和散列只在[宽度验收账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)维护。未列的原参考不在此范围内。
 
