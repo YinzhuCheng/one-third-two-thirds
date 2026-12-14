@@ -691,4 +691,11 @@ The [complete source audit](D9_Q9_TWO_ALTERNATIVE_REFERENCES_NATIVE_COVERAGE.md)
 
 [The complete original alias table and active route anti-join](D9_W5_TERMINAL_D57_EXISTING_THEOREM_NATIVE_COVERAGE.md) add 15 keys and 19 original aliases, all previously unclassified. The literal reference orders b,u,v,s as required by the existing 3:2:1 fixed score. All are truly exhausted pivot ideals; this does not repeat the earlier mode-0 D5/D7 transfer. Both actual v_first structured manifests and every applicable prior credited paper route were checked against the exact original keys. The formal denominator is unchanged.
 
-**Current exact grades:** paper **128,605 / 129,695 (99.15957%)**, 231,378 aliases; structured finite **533 / 693**; unclassified **557 / 695**; total non-paper **1,090 / 1,388**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,605 / 129,695 (99.15957%)**, 231,378 aliases; structured finite **533 / 693**; unclassified **557 / 695**; total non-paper **1,090 / 1,388**. Denominator unchanged.
+
+
+### December 14: terminal forward D35, D37 and D377
+
+The [exact source replay and complete original alias tables](D9_W5_TERMINAL_D35_D37_D377_EXISTING_THEOREMS_NATIVE_COVERAGE.md) add **32 previously unclassified keys / 34 original aliases**. Each actual mode-1 pivot ideal is exhausted, the real source gates and fixed reference directions match the existing proof, and the earlier mode-0 transfers are disjoint. D357 is not part of the delta. Exact delta key / alias SHA-256: `6c3d0ecca73ea44f4c3f0417c0d6d5d3f260b8ed388cb961c9ac1a8ca93b3420` / `87492ee406d0ae47270148db94fc8e772952400c15be8e51e723e98a6ca03eeb`.
+
+**Current exact grades:** paper **128,637 / 129,695 (99.18424%)**, 231,412 aliases; structured finite **533 / 693**; unclassified **525 / 661**; total non-paper **1,058 / 1,354**. Denominator unchanged.
