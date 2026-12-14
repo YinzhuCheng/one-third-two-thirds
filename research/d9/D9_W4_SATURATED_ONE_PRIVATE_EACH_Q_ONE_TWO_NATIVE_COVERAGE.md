@@ -52,3 +52,14 @@ All three disjoint groups (10/12, 2/6, 4/6 keys/aliases) were unclassified in th
 The complete raw masks of cid820 are \((0,0,1,1,7,7,23,39,247,247)\). Its four original aliases are r1 \(0123456789\), r2 \(0123456798\), r3 \(0123547689\), and r4 \(0123547698\); they form one normalized key. In the last two, exchange the names \(r,s\) and \(L,z\) together once, according to the fixed original reference. Thus the fixed inverse events are legal in all aliases.
 
 If there is no additional roof, use the exact six-roof dual-private theorem. Otherwise any genuinely new roof that misses either private point cannot follow either of the two printed shared roofs, since both of those require both private points. Its complete raw mask is therefore at most 183 or 119. It would be available before the first printed mask 247 in the full canonical order, a contradiction. The only seventh-roof case has all three actual shared roofs above both private points and is covered by the q3 paper proof. In particular the q2 alternative does not occur here. This contributes one additional old-unclassified key and all four aliases, disjoint from the sixteen keys above.
+
+## Replay of the complete width-four active grades after these transfers
+
+| Set | Keys / aliases | Tagged key SHA256 | Grouped alias SHA256 |
+|---|---:|---|---|
+| Paper | 51,316 / 59,107 | c813629ec9277402ecd11020839408ee674d18ea9a31a010f0086718062924c9 | 4b8c359c508c660306a0e0298bbf9ca69a3a443e70ab10f81872c2d22b858138 |
+| Structured finite | 311 / 382 | ba3aa0134fc24ceff3d1afa02a2d7259e4da197d58d2de8a2db7a8843934c227 | e714c121e95671c1782525aeb36db72480251de758773f136d9ef7aaf96cb7af |
+| Unclassified | 607 / 749 | 2a95a3386ae57eaba93f4a36abe8cbb3666b774f52fa49081e495393712e6f62 | 47c631eca8840e40299ad7722b0f41584e22988aacc7c15081c67215b27472cc |
+| Full nonpaper | 918 / 1,131 | e8648363b27524f6d9baa8ab907b3779fb09a7b7c9fe1f510d55f834a59814ca | 10ff0772b3366156e3ef8ff37e2242ce5cfdadda5f7407e6b9684de2b938e5a9 |
+
+The earlier sixteen-key delta has SHA256 `73331998c4b7569d95708cd3332a75126f07f610321ae5b0b17c58a531554044` / `26038fa19da3c085d5d7f9f6a9d1fbb4dd75921e2a1844cfcd60ff3bfa2f3896`. The final cid820 delta (1/4) has `f3c7912da5da492458347e6c5520cedb30920feeb4b107efd9ada821fe95163f` / `536f2069a1bb172a246dbcb3e67e339c6ef2a72801a8f36f9bd76f2567f8f13c`.
