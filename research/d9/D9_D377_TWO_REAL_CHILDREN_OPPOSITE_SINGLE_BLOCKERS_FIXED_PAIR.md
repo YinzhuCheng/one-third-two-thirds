@@ -640,3 +640,26 @@ It is a mixture of Beta\((1,3)\) and Beta\((2,3)\) on \([0,1]\), the latter's no
 
 
 For exact canonical-compatible controls in the reversed case, name the physical printed children raw7=\(y\), raw8=\(x\), since only the \(y\)-private point remains in \(K_v\). Append \((167,303,1327)\) for the actual \(x\)-private chain or \((167,303,303)\) for its antichain. The exact \((Z,N(x<y),N(b<a))\) are respectively \((12430,6994,3900)\) and \((24860,13988,7800)\). If one further appends the true mask 27, unrelated to the private arms but above \(v,W\), and the common top of mask 8191, the actual cutoff of \(v\) is earlier than \(T\). The tuples then are \((56406,32274,17983)\) and \((112812,64548,35966)\). Exact ideal recurrence checks all four controls; they are true width five and D9, with strict \(b\)-minority. They keep the same original named roles in both early and late orders. None implies whole-source coverage.
+
+
+### A true extra upper constraint on one branch
+
+Keep the two fixed children \(x,y\). The following is a conditional insertion lemma, not a claim that every native continuation satisfies its hypotheses. In each genuine held exterior background of positive mass, assume the previously used common lower endpoint \(L=\max(a,b,u,r)\) and potential upper endpoint \(T>L\). The unfixed \(x\)-component consists of \(x\) and two private successors, both with upper endpoint \(T\), no additional lower bound above \(L\) from the held background, and no restriction linking them to the other unfixed labels. Their internal order may be a chain or an antichain. On the other side, the fixed \(y\)-root has a private successor \(Z\) which also needs the unfixed \(v\); \(v\) has genuine held interval \((a,V)\), and is unrelated to \(x\), its private successors, and \(y\). The extra label \(C\) is above \(Z\) and the held \(W=B\). Its only residual constraints are these two predecessors and an actual upper bound \(S\le T\); \(y,Z\) have no narrower held upper bound than \(T\), and \(Z\) has no additional lower bound above \(L\) beyond \(y,v\). No other unheld cross-relations are suppressed. Use only positive-mass backgrounds, which in particular have \(L<S\), \(B<S\) and \(V>a\).
+
+The conditional volumes factor between the two components. After integrating the actual \(v,C\), the two densities are therefore proportional to
+\[
+ (T-x)^2,\qquad g(y)=\int_y^T f(t)\psi(t)\,dt,\qquad
+ f(t)=\min(t,V)-a,\quad \psi(t)=(S-\max(t,B))_+ .
+\]
+The constant \(x\)-order factor cancels; this follows from the actual joint chamber, not separate marginal bounds.
+
+The ratio \(\psi(t)/(S-t)\) on \((L,S)\) is nondecreasing, and so is \(f\). Thus \(g(y)/[(S-y)^2/2]\) is their nondecreasing weighted tail average up to \(S\). It follows that \(y\) is stochastically no earlier than a reverse-quadratic root on \((L,S)\). For \(q=(S-L)/(T-L)\), the latter is \(L+q(T-L)U\) with \(U\sim\mathrm{Beta}(1,3)\). Using the actual \(x\) survival function,
+\[
+ \Pr(x<y)\ \ge\ 1-\mathbf E(1-qU)^3
+       =\frac{15q-6q^2+q^3}{20}.
+\]
+For the other direction, \(g(y)/\int_y^T f(t)\,dt\) is the weighted tail average of the nonincreasing \(\psi\), hence is nonincreasing on \((L,T)\). The actual \(y\) is no later than in the no-\(C\) comparison above; in that comparison \(f(t)/(t-a)\) is nonincreasing and the upper bound \(13/20\) applies. These stochastic comparisons can be proved by taking the covariance of the monotone density ratio with any increasing indicator. All inequalities use the same held background.
+
+Consequently \(S=T\) gives \([1/2,13/20]\), and it suffices more generally that \(S-L\ge 3(T-L)/5\) on almost every true held background, which gives the uniform interval \([441/1250,13/20]\). Restore the backgrounds under the original law. The last condition is about true coordinates throughout the integration; it is not inferred from \(D9\), a rank condition or the mere existence of a common later top.
+
+For a genuine \(S=T\) fixture, append masks \((167,679,303,2367,95,16383)\) to the displayed core. The extra label \(C\) has mask 2367, and 95 is a distinct actual successor that makes \(V<T\) without clipping the private branches. The tuple \((Z,N(x<y),N(b<a))=(107648,58726,34392)\) is from exact ideal recurrence. The displayed core antichain still has size five and a five-chain cover in zero-based labels is \((0,2,5,7,9,10,14),(1,4,12),(3,11),(6,13),(8)\). Direct inspection gives maximum incomparability degree nine. This is a check that the unequal first-successor incidence occurs in the actual model, not an example of a strictly smaller \(S\), and gives no whole-source credit.
