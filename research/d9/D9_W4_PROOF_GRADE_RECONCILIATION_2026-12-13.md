@@ -656,3 +656,9 @@ The [terminal-z source assembly](D9_W4_TERMINAL_Z_SATURATED_EIGHT_WHOLE_PAPER.md
 The [fixed three-comparison proof](D9_V311_D11_TRUE_THIRD_FIRST_SUPPORT_UNIT_THREE_PAPER.md) retains (S) and the native unit inverse directions v before u, c before v, r before c. True first-exterior support chooses one of three anchored initial domains. The shared weak-gap count gives a strict lower signed total of 21 on every actual word, without the final Bernstein signs. Exact **+2 keys / 2 singleton aliases** in width four, both previously structured finite: ord318/cid101 r2 (T37), ord320/cid102 r2 (T39), phase0 mode0 original literal `01234567`. Key/alias `198fece1f6f29cd1a1abb1e6781cbad9db7750e6e23e2a1abf8e456b2d28b09f` / `5347876bd3c3656afae9883092fe71173b5411f3db068e91b8a810ddba024e1a`. Other S masks and width-five grades not inferred here.
 
 **Current exact grades:** paper **51,129 / 52,234 (97.88452%)**, 58,879 aliases; structured finite **343 / 417**; unclassified **762 / 942**; total non-paper **1,105 / 1,359**. Denominator unchanged.
+
+### V311 unit-three, actual S15 and T37
+
+The [exact true T restoration](D9_V311_D15_T37_FIXED_THREE_RESTORATION_PAPER.md) preserves all three unit comparisons. T has at most five genuine exterior predecessors in any retained word because of its four fixed marked incomparables. Its actual first-position donor gives at least 60 and the remaining true initial-prefix tails need at most 45. This independently verified proof joins exact ord382/383, cid119/r3,r4, mode0 phase0, literals `01234576` and `01234567`, singleton normalized keys, previously structured finite. **+2 keys / 2 aliases** in each width. The exact six-key roster audit supplies their complete native aliases; neither T39 nor S7 is credited here.
+
+**Current exact grades:** paper **51,131 / 52,234 (97.88835%)**, 58,881 aliases; structured finite **341 / 415**; unclassified **762 / 942**; total non-paper **1,103 / 1,357**. Denominator unchanged.
