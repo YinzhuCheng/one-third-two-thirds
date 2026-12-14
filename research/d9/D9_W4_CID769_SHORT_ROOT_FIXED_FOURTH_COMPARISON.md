@@ -115,3 +115,53 @@ At the final pair G1 negative but the genuine fixed J surplus pays. Thus all C*-
 
 Combining the two actual chronological sectors proves this t1 branch at the same bank. If the true weak H ideals are all contained in {r,s}, the normal-first proof is purely analytic, so the whole mathematical gate is analytic. If not, only the previous explicit short rank certificate remains structured finite, with the identical signed t1 head proof above. This does not cover C* missing z, the q0 native possibility, or any full original native key by itself.
 Genuine scope witness (not a negative score): append `(11,2059,2495,6159,22543)` to the pinned core. C* mask2495 is the earlier actual 447 plus true X1 predecessor (bit11), still incomparable with X2, requires z and raw7 but not raw6 or raw9. Both weak normals H-free in a chain. Exact transitively closed D9 width4 counts ((N,U,V,S,J,N_{b<a})=(786588,256716,299640,277038,261288,224436)), centered ((-16440,112332,44526,-2724)), fixed score (159576/5=31915.2). Strict b minority, and J on its own is genuinely negative. This calibrates the new t1 head under early strong support that need not include the full r arm.
+
+
+## When the actual exception misses z: full r-arm and genuinely late strong successors
+
+Analytic conditional theorem only, no source grade. Keep exact saturated native core \((0,0,1,1,7,7,23,23,39,87,1015)\) and original T=0123456789, r4,s5,z8, L3=9, M10 above all other H. D9, genuine width four, comparable two true B-only \(X_1<X_2\), t0 genuine \(C^*\parallel X_1,X_2\) above the b,u,v heads, **missing z**. All ordinary normals follow X2. The extra structural gate is:
+
+1. C* genuinely requires the entire four-name r-arm \(r,6,7,9\), and may or may not require s; it cannot require M because M would transmit z.
+2. Every genuine z-needing normal truly follows **both M and C*** (the set may be empty).
+3. The only possible further z-missing normal Y has genuine H predecessors in {r,s}. (At most one: z spends four H misses, v, both true B and C*, eight slots.)
+
+Use the single fixed bank \(7\delta_U+\delta_V+(3/5)\delta_S+(1/10)\delta_J\), genuine original events \(U=u<b,V=v<u,S=s<r,J=[9<8]\). J names the exact r-private raw9, not the last or first realized private. No score from this note is attributed to the actual continuation outside the stated gate.
+
+### True held order and C*'s two-slot boundary
+
+All strong normals (above z) occur after M, hence physically after all H, and after C*. Fix their genuine literal order. Every legitimate C*/Y word in that fixed order can be counted with all possible true H words: each proper test from the held strong normals holds once all H and C* are before them, and any extra true dependency on Y is enforced by Y's actual position. Y and C* are genuinely incomparable: \(Y<C^*\) would transmit X2, and \(C^*<Y\) would transmit the full r-arm. Y cannot have a genuine strong predecessor (it would transmit z). The three real tau orders after deleting s,z are the two with rank4 for raw9 and one with rank3, and the full i≤j≤4 triangle is exact. Both C* and Y use the same genuine tau rank tests in each of the three (C* latest required tau rank4; Y at most the true r rank1). Thus the three orders can be collected with their actual common completion law; no chosen roof order replaces their weights.
+
+In the fixed pair i,j write p for C*'s earliest physical roof gap. It is \(4+[i<4]+[j<4]\), max with i+1 if C* additionally needs s. Its real gap n ranges over every n=p..7 until the first strong normal. When Y occurs before the first strong normal (or no strong normal exists), the two actual literal possibilities are Y first with Y gap m≤n, or C* first with Y gap m≥n; at a tie each actual order counted once. No other actual normal is inserted between them. When Y is after at least one strong normal, its late position count is the number of legal exterior slots among that fixed all-late strong word, determined by its real successors and genuine admissibility there. The cutoff is independent of tau,i,j and C* n; C* and Y truly incomparable and all slots in question are after every H. C* is then first among the normals/exception with the first ordinary normal gap m7. If Y is absent, the same m7 formula applies (using true terminal 7 if no ordinary normal exists).
+
+The true two-B head polynomials at alpha=7 are written
+\[
+ g(m)=-(m+2)(m-3)(m-8)/2-(m-5)(m+2)/2,\quad
+ Z_m=(m+1)(m+2)(m+8)/2+3(m+2),
+\]
+for Y-first, and \(G(n,m)=11A-3B-15(m+3)\), \(W(n,m)=8A+3B+3(m+3)\) for C*-first, where \(A=\binom{m+3}{2}\), \(B=\binom{m+3}{3}-\binom{m-n+3}{3}\). These are the earlier exact t0 v,X1,X2 head counts; type 1 is not being silently treated here. Conditional normal head stops at the true first exterior, and both literal Y/C* orders are counted on their respective actual carriers.
+
+### Positive common signed sum, even allowing a genuine early weak minimum
+
+For calculation divide the three-order book by 3, a common harmless positive factor. Thus for each i,j the J centered coefficient averaged over its three actual equal-weight tau orders is \(w_j=-1,-1,-1,0,2\) for j0..4. The S coefficient is \(\sigma_i=2\) at i0 and −1 else. This exact average is valid because the actual C*/Y true roof qualifications (latest tau ranks 4 and at most1) are independent of this tau permutation, and all other actual exterior qualifications are after M. With C* missing s additionally, the true p strata have:
+\[
+\begin{array}{c|rrr}
+p&\#(i,j)&\sum\sigma_i&\sum w_j\\\hline
+4&1&-1&2\\
+5&4&-1&8\\
+6&10&2&-6
+\end{array}
+\]
+These follow from sole p4 i=j4, p5 j4,i0..3, others p6. If C* truly needs s, the sole p4 term moves into p5 (at i4, physical s rank5); no other entry changes.
+
+Temporarily allow early Y without extra r/s roof cutoff (retaining every true C* cutoff and the exterior order). The two early orientations contribute exact signed and unsigned inner sums
+\[
+ T_p=\sum_{n=p}^7\left[\sum_{m=0}^n g(m)+\sum_{m=n}^7G(n,m)\right],\quad
+ W_p=\sum_{n=p}^7\left[\sum_{m=0}^n Z_m+\sum_{m=n}^7W(n,m)\right].
+\]
+For p4,5,6 respectively, these are \((228,9720),(108,7353),(48,4926)\), by the displayed binomial polynomials. They are both true same-gap order sums; no scanning of poset completions. Using the root table, the true weighted sum before restoring Y's extra H role is 1678.2 when C* misses s and 2505 when it needs s. If Y needs r, its cutoff removes certain Y-first positions with m≤2; no C*-first after-Y placement is affected because n≥4. For i>0 every removed ordinary term is negative; \(\sigma_i=-1,w_j\le2\) and \(g(m)-.4Z_m<0\) for m≤4. For i0 the first true rank2/3 of r makes some losses: at j0 disallow m0..2, at j1..4 disallow m0..1. Positive losses per j, already multiplied by **all** possible C* gaps n=p..7, are at most \(195.6,49.2,49.2,56.4,108\), respectively, exact from \(g(m)+(6/5+w_j/10)Z_m\) at those m. So total lost positive mass at most458.4.
+
+If Y truly needs s, it further disallows Y-first gap m≤i. At i>0 terms for m≤4 are all negative, as just shown; at i0 only m0 is forbidden, positive solely at j4 where its value is 0.6. This affects at most 3 different C* n choices there (p5), hence ≤1.8 extra loss. C*-first optional Y s cutoff could additionally remove only m=n=4 at i=j4, in the case C* misses s; there \(G(4,4)-(2/5)W(4,4)<0\), not a lost reserve. Thus the true genuine early book has margin at least \(1678.2-458.4-1.8=1218>0\), with no donor from an incompatible exterior support configuration.
+
+Finally if Y is absent or occupies one of its legitimate true positions after the first strong normal, use \((\sum_{n=p}^7G(n,7),\sum_{n=p}^7W(n,7))=(45,2895),(0,2205),(-15,1485)\) respectively at p4,5,6. Summing against the same true p strata gives 69 or300 according as C* misses or needs s. These are positive per true actual late Y slot (or in the no-Y case). A positive Y position has not been counted also in the two early sums: the literal chronology relative to the first strong label separates actual equal physical gap7 orderings. This completes the fixed-bank sign on the stated genuine subgate.
+
+In particular the exact prior native obstruction to 8:1:1/4 with appended \((11,2059,735,6159)\) belongs to this theorem (strong set empty). Its true fourth bank signs. No claim is made if a true strong normal fails C* support or can precede M, if C* omits an r-arm predecessor, or if a weak Y genuinely requires an r-private roof. These are real upper/lower blockers, not equivalent refinements of the original mask.
