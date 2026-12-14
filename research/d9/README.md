@@ -13,12 +13,14 @@
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,326 / 52,234 (98.26167%) | 301 | 607 |
-| 5 | 128,671 / 129,695 (99.21046%) | 513 | 511 |
+| 5 | 128,672 / 129,695 (99.21123%) | 512 | 511 |
 
 分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
 
-**最近已验收：** [C77 的双链端点定理](D9_C77_498_R2_R6_R11_CANONICAL_TWO_CHAIN_TRANSFER.md)用完整规范命名排除等掩码的真危险前沿，宽 5 接回两键、三原别名。
+**最近已验收：** 宽 5 [#107 两个原别名共用的六头定理](D9_W5_NATIVE107_R1_R8_SIX_HEAD_FIXED_COMPARISONS.md)保留两枚真实 D13 的不同截止和同隙次序，以三个固定逆向撤去一个有限规范键。
+
+**此前已验收：** [C77 的双链端点定理](D9_C77_498_R2_R6_R11_CANONICAL_TWO_CHAIN_TRANSFER.md)用完整规范命名排除等掩码的真危险前沿，宽 5 接回两键、三原别名。
 
 **此前已验收：** 宽 4 [S15 两枚 D39](D9_W4_CID357_R7_R11_FIXED_REVERSE_COMPARISONS.md)以固定权重结清两条原参考；宽 5 [两枚 W15](D9_W5_CID351_R4_R7_TWO_W15_FIXED_COMPARISONS.md)按真实屋顶关系分成两种固定比较证明。两宽各撤一个承重的有限核，各一规范键、两原别名。
 
