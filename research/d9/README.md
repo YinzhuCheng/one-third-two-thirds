@@ -137,3 +137,6 @@ The [original-reference cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REF
 
 
 The [complete original-reference crosswalk](D9_V311_C_SIX_POINT_UNIVERSAL_NATIVE_COVERAGE.md) now records the [six-point fixed comparison theorem](D9_V311_C_SIX_POINT_UNIVERSAL_FIXED_10_9_10_PAPER.md) in its complete audited native scope. The six-point mathematical hypotheses absorb both the old designated-successor source application and its no-designated-successor counterpart; the native key and alias accounting stays width-specific. The [joint two-cut width-four lemma](D9_W4_NONTERMINAL_Z_TWO_SUPPORTED_WEAK_NORMALS_PAPER.md) has no remaining profile sign table within its scope, but has no complete original-key credit.
+
+
+The [common Gamma moment identities](D9_GAMMA_GAP_MOMENT_IDENTITIES.md) account for actual positive gap weights without changing the signed comparison law. The [two-B subfamily with one weak normal](D9_W4_NONTERMINAL_Z_TWO_B_ONE_WEAK_NORMAL_PAPER.md) instead uses one literal-order prefix sum for both orders of the exception and the weak normal. No complete native key is credited by that subfamily alone.
