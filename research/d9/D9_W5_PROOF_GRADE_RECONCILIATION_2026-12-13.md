@@ -976,4 +976,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Exact two-alias receipt](D9_W5_SIX_HEAD_D7_OPPOSITE_ROOFS_NATIVE_COVERAGE.md): cid172/r2,r12 (ordinals 651/661), both original phase-0 mode-0 aliases of one normalized key. Earlier D7 orientation cannot transfer because both native literals place R before either eligible D13 roof. The independent pure-paper proof uses 10:6:4 on fixed true inverse directions v<u, c<v, R<c, with a genuine full-law failure of the older 9:6:4 price. Exact normalized tag/group `22260118f5cd9f40b606a313ea7e69e3803d270bcc527b176f6b249507979463` / `4cb5d7c85c993066508165ea64c6e5a696a3440e1298c9e068a6e0dd1bb600be`. Active V315 held255 with sweep/59 min 155/32 on the exact scope; no P overlap. **One F→P; two complete aliases.** Not a retirement of the whole V315 nucleus.
 
-**Current exact grades:** paper **128,738 / 129,695 (99.26211%)**, 231,527 aliases; structured finite **469 / 619**; unclassified **488 / 620**; total non-paper **957 / 1,239**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,738 / 129,695 (99.26211%)**, 231,527 aliases; structured finite **469 / 619**; unclassified **488 / 620**; total non-paper **957 / 1,239**. Denominator unchanged.
+
+### December 15 JST: two additional opposite D7 keys
+
+[Exact three-alias receipt](D9_W5_D7_OPPOSITE_ADJACENT_THREE_ALIAS_COVERAGE.md): cid173/r2 (one-based ordinal 663) and cid320/r2,r4 (1096/1098), two full original phase-0 mode-0 keys. Their actual first-point gates give the already checked 10:6:4 score on the fixed inverse directions v<u, c<v, R<c. Prior genuine V315 Q8 held255 and V314 Q9 support2 retained479, respectively, zero overlap with the active paper set. Joint normalized key/group `5eceddd73238b688d69d29c7a05f55b389e4403a379f263b4fb5ef4890ca892b` / `6cd88173c848bb2dedb6ea7b7e3efbbb7b0661dc74f1daf76c9a5bbdcec06aff`. **F→P two keys, three complete aliases.** Counters are whole-key counts, not numbers of aliases.
+
+**Current exact grades:** paper **128,740 / 129,695 (99.26366%)**, 231,530 aliases; structured finite **467 / 616**; unclassified **488 / 620**; total non-paper **955 / 1,236**. Denominator unchanged.
