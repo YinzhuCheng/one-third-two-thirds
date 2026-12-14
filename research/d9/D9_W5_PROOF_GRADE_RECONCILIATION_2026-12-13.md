@@ -660,4 +660,10 @@ The [complete W5 fork proof](D9_W5_THREE_LEAF_U_CHILD_TWO_DOUBLE_SUPPORT_PAPER.m
 
 Independent proof review and the full source join for [the (3,7) three-leaf proof](D9_W5_THREE_LEAF_B_CHILD_TWO_DOUBLE_SUPPORT_PAPER.md) remove two previously unclassified obligations, cid11/r2 and cid11/r4. The real early loss is paid within the same exterior order; the late proof preserves both child overlaps. The exact tagged key and grouped alias digests are `2577aeb4e7b15fcc3ebe2b1f7735d44626fbacbed035f624ee9be653df850d1c` and `fda557d517b1e5eedc59eca9a7e64b3567269c30c6d11add20fddff440d8d8d1`. Each key has a singleton alias. Only the two (3,5) keys remain in the width-five three-leaf family.
 
-**Current exact grades:** paper **128,505 / 129,695 (99.08246%)**, 231,244 aliases; structured finite **569 / 744**; unclassified **621 / 778**; total non-paper **1,190 / 1,522**. Denominator unchanged.
+### December 14: existing V311 coverage and the last width-five three-leaf fork
+
+The [original-reference cross-check](D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md) adds 15 disjoint singleton references, exactly 7 structured finite and 8 unclassified. No new positivity check is needed: the true hypotheses of the existing inequalities exclude the same original majority directions.
+
+The [two final (3,5) three-leaf references](D9_W5_THREE_LEAF_OPPOSITE_PARENTS_ACTUAL_THIRD_CHILD_PAPER.md), cid10/r2 and cid10/r4, are paper after the independent score audit and exact native alias join. The first-support geometry permits either true D5 or true D7 optional child. The unique missed early sign is compensated by a disjoint part of the same exterior order. The key and grouped alias digests are `4bda8916c892192a9cb43e1d5662776e5e6f2fb5fa83c41cf6880b9ad58a58ab` and `5645f3ff54c1191d7f16124c1c1765360e073551442653febeb67187daf7be0a`. Both were unclassified. The frozen width-five three-leaf family is now entirely paper.
+
+**Current exact grades:** paper **128,522 / 129,695 (99.09557%)**, 231,261 aliases; structured finite **562 / 737**; unclassified **611 / 768**; total non-paper **1,173 / 1,505**. Denominator unchanged.
