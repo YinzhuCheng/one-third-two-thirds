@@ -6,7 +6,7 @@ The audit uses the frozen Fathi v22 native `continuation_085/verification/degree
 
 Pinned theorem `research/d9/D9_V311_C_TRUE_R_SUCCESSOR_FIXED_112_PAPER.md` commit `6151f65ac9ae5e7d7692c5a758f0780e77781278`. The actual first six masks are (0,0,1,1,2,3); named S=raw6 and E=raw7. E has actual complete D={a,b,r} plus some of {u,v}, hence belongs to the theorem, fixing the label before any exterior word. Every actual exterior is truly above c or r or above v and at least one of b,u: otherwise choose a minimal counterexample; its whole strict predecessor set lies in the first six (a predecessor outside them would otherwise qualify too) and omits c,r; if it sees v then b,u must both be absent, so its full mask is at most 9; if it misses v then at most 7. By true lexicographic preemption this point cannot coexist with the displayed raw6=11/13/15. Each actual fixed original literal has u<T v<T c<T r and these three compared pairs are actual incomparables. So the C theorem's positive bank (3([v<u]+[c<v]+2[r<c])-4) contradicts simultaneous original strict majorities, even when the original archived weights differ. This does not assert the sign of the old literal score.
 
-| Original cid/ref | S full D | E full D | T | V311 ordinal evidence | W4 old grade |
+| Original cid/ref | S full D | E full D | T | Native flattened ordinal | W4 old grade |
 |---|---:|---:|---|---:|---|
 |59/r2|11|35|01234567|224|F|
 |60/r2|11|39|01234567|226|F|
@@ -14,12 +14,12 @@ Pinned theorem `research/d9/D9_V311_C_TRUE_R_SUCCESSOR_FIXED_112_PAPER.md` commi
 |77/r2|15|35|01234567|259|F|
 |79/r2|15|43|01234567|263|F|
 |60/r1|11|39|01234576|225|F|
-|78/r1|15|39|01234576|not from V311|U|
-|61/r1|11|43|01234576|not from V311|U|
-|71/r1|13|43|01234576|not from V311|U|
-|79/r1|15|43|01234576|not from V311|U|
-|62/r1|11|47|01234576|not from V311|U|
-|80/r1|15|47|01234576|not from V311|F|
+|78/r1|15|39|01234576|260|U|
+|61/r1|11|43|01234576|227|U|
+|71/r1|13|43|01234576|247|U|
+|79/r1|15|43|01234576|262|U|
+|62/r1|11|47|01234576|229|U|
+|80/r1|15|47|01234576|264|F|
 
 W4 gross 28/28 = 9 previously paper, 7 already registered original C, 12 new matches with proof supplied by the theorem. The seven old F are cids59/r2,60/r1/r2,70/r2,77/r2,79/r2,80/r1. Five old U are 61/r1,62/r1,71/r1,78/r1,79/r1.
 - Whole new 12/12 tagged / complete alias SHA: `f5eb365653bffe100aad16f1d9c1b4adbc591faa912822344b132d569e0847b3` / `c9807ba74ee972b20374331aa2b5d12224b17c2a3dc06ba16734ab9c63ae4935`.
