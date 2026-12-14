@@ -49,3 +49,28 @@ In the amended D377 model, additionally remove \(Q<C_1\) and add \(W<Q\). In lab
 The core has \((Z,N(xy),2Z-3N)=(2467350,1638432,19404)\). However the true lower ideal of mask 24575 (labels 0 through 12 and label 14) has \((23657,15953,-545)\). Add a real exterior point \(E\) with that exact mask; it is above both \(P_2,Q\). The resulting true width-five D9 poset has \((8049149,5369671,-10715)\), so this fixed pair exceeds \(2/3\). A chain cover is \(a<u<r<x<P_1<P_2<G_1<G_2;\ b<W<C_3;\ v<C<E;\ s<C_1;\ y<Q<C_2\), and \(\{v,W,s,x,y\}\) is an antichain. Exact predecessor closure, degree and counts can be checked by the usual ideal recurrence. This is a failure of the original fixed comparison in the **neighboring** structure, not a counterexample to the decomposition, the earlier application, or the balance conjecture. The test demonstrates why the signs of the actual positive-weight parts matter even when the full marked core has a positive sign.
 
 The first-added-label cut and the extension admitting real back-edges were supplied in the external D377 replies of 2026-12-14, *不同释放下界下的非负删尾计数* and *截点具有真实后继时的固定对证明*. This unified statement records their scope and the independently recalculated base margins. The earlier narrower formulation remains available at commit f9a253b5c1f5b1a7aed83c9d87e8e136678c3139. No external file is reproduced here, and no original key is promoted by this note.
+
+## A replacement fixed pair on the failed D377 continuations
+
+Keep the boundary model in the preceding section (masks \(Q=311,C_1=1023,C_3=2047,G_2=155647\)), or replace \(Q=311\) by \(Q=359\). The old comparison \(x,y\) fails in genuine examples, but \(1/2<\Pr(v<x)<3/5\) for every stated continuation. If instead \(Q=319,C_1=1015\) with the other masks fixed, we still have \(1/2<\Pr(v<x)<2/3\) although the strong upper bound can fail. In the first two cases, the [common-window calculation](CONDITIONAL_COMPARISON_AND_TRUE_MARGINAL.md) explains the new pair. The proof of all three cases uses the same counting identity in this note.
+
+Fix the actual set \(I\) before the first exterior (or the entire marked ideal when there is no exterior) and keep its true exterior suffix factor. It contains \(P_2,Q\) because every exterior waits for them. In \(I\) cut at the first label from \(\{C,G_1,G_2,C_2,C_3\}\). These labels all wait for the set \(A\) of mask \(959\), which contains \(v,x\). For a nonempty cut suffix the first such label can only be \(C,C_2,C_3\). The prefix can add to \(A\) only \(s,P_2,Q,C_1\); it must contain \(P_2\) or both \(s,Q\), and if it contains \(C_1\) it contains \(s\). In the \(Q=359\) model, keeping \(Q\) also forces \(s\). If none of the distinguished labels is in \(I\), take the whole \(I\) as prefix; it includes \(P_2,Q\) and allows one additional mask 4079 only for \(Q=359\). These necessary conditions suffice to bound all actual prefixes without asserting each occurs with positive weight.
+
+Each entry below follows by the ordinary ideal recurrence on the indicated induced prefix. Set \(L=2N(vx)-Z,\ U=3Z-5N(vx),\ V=2Z-3N(vx)\). In the first two models the displayed values are minima over whichever of the two allows the mask.
+
+| Prefix mask | \(L\), first two | \(U\), first two | \(L\), third | \(V\), third |
+|---|---:|---:|---:|---:|
+|1983|117|−4|117|113|
+|2047|778|264|778|1042|
+|3071|572|1456|1530|136|
+|4031|215|140|333|108|
+|4095|1525|1880|2641|1286|
+|10239|1165|594|865|2359|
+|11263|959|1786|1617|1453|
+|12287|3649|4260|5123|5098|
+|4079|175|160|not allowed|not allowed|
+
+The one bad prefix, 1983, has actual first added label \(C\). Move \(z=Q\) to the prefix when \(Q=311\), and \(z=s\) when \(Q=359\). In the latter case \(Q\) is already in \(I\) and needs \(s\), so the donor is available there also. Both enlarged prefixes are actual ideals. Moving \(z\) preserves the first label and gives at most seven inverse gaps, since the original tail has at most eight labels. The donor has score at least 140 and the sole possible debt is 4 per inverse, leaving \(140-7\cdot4=112\). This is exactly the legal-gap corollary, now for another fixed statistic and a different comparison. The third model needs no repayment since both columns for ordinary balance are strictly positive. The proof needs the actual exterior waits for \(P_2,Q\), not a new use of D9.
+
+Source for this replacement calculation: the external proof shared 2026-12-14, *共同后继下的固定比较 \(v\prec x\)*. The marked-prefix counts and admissible first-label argument were independently checked. This application does not promote an original key.
+
