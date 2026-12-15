@@ -11,4 +11,15 @@
 | W5 **cid449/r1**，一基 ord1526，零基 `records[448].rows[0]`，`two_chain` phase 0/mode 0；原字 `0123547698`，一原别名。 | [真八点归约、替代纸笔证明及冻结原键](https://github.com/YinzhuCheng/one-third-two-thirds/blob/753638caf4cf3c07bfc41b437cff4f98ca2f2ec2/research/d9/D9_W5_CID449_R1_EIGHT_POINT_NATIVE_TRANSFER_2026-12-15.md#L1-L22)。完整规范 K_c 强制真八点入口；两条固定逆向的 2:1 不等式排除同一原参考。没有断言旧十点评分恒正。 | **已接受 P**，[该键 F→P 接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/20f0ea95a67a35f74c572fccae8ba125d495edc6/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L985-L989)明记 W5 一键一别名。V315 Q10 旧接收与后续逐键排重均已独核；无 W4 接收。 |
 
 
+## 现役成员凭据：已核变更区间
+
+按冻结等级核对的**规范键**比较，下面 16 批实际变更（W4 六批、W5 十批）均未涉及 cid165/r8（two_chain）或 cid770/r3（v_first）。计数只用于定位区间，顺序为纸笔 P／结构化有限 F／未分类 U：
+
+| 冻结变更记录 | 段首 P／F／U | 段末 P／F／U |
+| --- | --- | --- |
+| [W4，第 718–756 行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/79c9f9f8bd96194ee3c545c531e16c891ad144a2/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L718-L756) | 51,316／311／607 | 51,331／301／602 |
+| [W5，第 931–991 行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/20f0ea95a67a35f74c572fccae8ba125d495edc6/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L931-L991) | 128,710／487／498 | 128,741／466／488 |
+
+因此，两原键各在两个宽度的待查等级没有在对应区间内变动。下一步只须取得**四项逐键成员凭据**：对每个（宽度，规范键），以段首或段末任一可复核快照定级；若用段首，沿上表完整变更记录推到段末。凭据应能核对键、原别名、宽度及版本下的 P/F/U 成员资格，不能用汇总数或集合哈希单独代替。区间内无变更**不等于**不在目录、不在 P 或当前在 F；在取得上述凭据前，四项都仍未知，不再重复检查本区间，也不回头重做整项正性。
+
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
