@@ -1318,3 +1318,13 @@ Frozen 085 `v_first`, phase 0/mode 0, raw `records[319][1][3]`, only original re
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,776 / 129,695 (99.29141%)**, 231,567 aliases; structured finite **431 / 579**; unclassified **488 / 620**; total non-paper **919 / 1,199**. Denominator unchanged.
+
+### December 16 JST: width-five ord632 / cid166 r7, three original comparisons (F → P)
+
+The [independently audited true-slot paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f841badd56c90042c340f16b27cfeefde5a76911/research/d9/D9_W4_W5_CID166_R7_ORD632_SIGNED_THREE_SCORE_PAPER_2026-12-15.md) retains the literal score `3([v≺u]+[R≺T]+[W≺R])-3` and proves a total of at least 543 per fixed complete physical exterior word. It uses the original W11/T15 predecessor sets, the full native canonical eighth-point condition for the weak support, and disjoint early-word payments for late real holes, including both legal same-hole orders when present. The earlier 40 Bernstein sign flags no longer carry the proof. A true width-four D9 exterior word attains 543 without the minority condition; the separate W11/T13 experiment has different true predecessor edges and is not part of the intake.
+
+Frozen 085 `two_chain` phase 0/mode 0, zero-based `records[165].rows[6]`, cid166/r7, physical masks `(0,0,1,1,2,7,11,15)`, sole reference `01234756`, colex `[[3,1],[11,1],[13,1]]`, normalized tuple `(0,(0,1,2,3,4),(0,0,1,1,2,15,7,11),0)`. Tagged key / singleton group SHA-256 `b2bccea19888be36a35c41d50530ab86b5fee16adf8ad317f47ade7d2c432e50` / `10b0a589d915971d7e65b3ea2de302fa1ed3f15eb907c3025a7900264f8cafb2`. V311 BIND206, full eight, `proof/small3-audit.md` L295 `632 831/2 40 0`. Source review independently reconstructed the width-five official V311 98-key / 126-alias net group and later paper anti-join. The differently weighted same-reference W9 entry 588 has a genuinely different first support (73 rather than its W11 closure 75); 626, 630, 631, and 633 charge other original directions. No other reference, width, or external score row is counted in this entry.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,777 / 129,695 (99.29219%)**, 231,568 aliases; structured finite **430 / 578**; unclassified **488 / 620**; total non-paper **918 / 1,198**. Denominator unchanged.
