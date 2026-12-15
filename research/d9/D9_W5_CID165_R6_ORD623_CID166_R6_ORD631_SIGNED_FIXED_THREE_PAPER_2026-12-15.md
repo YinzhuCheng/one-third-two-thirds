@@ -1,0 +1,133 @@
+# W5 ord623 / cid165 r6 and ord631 / cid166 r6: original three-inverse proof with a genuine D11 roof
+
+**Independent mathematical sign for two distinct singleton native keys.** This manuscript freezes the paper proof and exact historical bindings. It does not change an official source grade, reference count, index, or analytical-rate numerator.
+
+## 1. The two exact original objects
+
+Use physical labels \(a,b,u,v,c,R,W,T=0,1,2,3,4,5,6,7\), forming a true lower ideal \(H_8\). Masks encode complete strict predecessors, with the least significant bit at raw label zero. A D11 roof really waits exactly for \(\{a,b,v\}\); a D13 roof really waits exactly for \(\{a,u,v\}\); and a D15 roof really waits exactly for \(\{a,b,u,v\}\). In particular **\(W\) has D11 in both keys**: it may occur before \(u\). A first exterior support *containing* 13 means that \(a,u,v\) are true predecessors of that exterior label, without forbidding other prerequisites; full support exactly 13 in particular does not require \(b\).
+
+Both rows are native 085 \(\texttt{two_chain}\), phase 0 / mode 0, of the same frozen \(\texttt{length_two_certificates.json}\) member (SHA-256 \(\texttt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\)). Each normalized key has exactly its listed original alias:
+
+| Original alias | One-based ordinal | Complete physical masks | Exact literal | Original colex | True \(T\)-roof |
+| --- | ---: | --- | --- | --- | --- |
+| cid165/r6, \(\texttt{records[164].rows[5]}\) | 623 | \((0,0,1,1,2,7,11,13)\) | \(\texttt{01235476}\) | \(\texttt{[[8,1],[13,1],[15,1]]}\) | D13 |
+| cid166/r6, \(\texttt{records[165].rows[5]}\) | 631 | \((0,0,1,1,2,7,11,15)\) | \(\texttt{01235476}\) | \(\texttt{[[8,1],[12,1],[14,1]]}\) | D15 |
+
+In both rows the literal places \(R,c,T,W\) in that order; it is not ord625, whose literal, alias and original bank differ. The colex terms in each of the two rows are exactly the physical inverses \((4,5),(6,7),(7,4)\), each at weight 1. With \(\prec\) denoting extension order, put
+\[
+Q=[c\prec R]+[W\prec T]+[T\prec c]-1,\qquad \mathcal R=3Q.
+\]
+This is the original fixed score, not a new comparison bank.
+
+| Ordinal | Normalized tag SHA-256 | Full colex-keeping singleton group SHA-256 | Exact historical V311 binding/audit |
+| --- | --- | --- | --- |
+| 623 | \(\texttt{666c44e1703cbffb8c47b347d1c4241a7bbbe189b34b3594a45cc4f46ed06bd0}\) | \(\texttt{7bcd50c9ae98e6b63aa00357aa8dfde9a6caa0e35a3491daf0fcc854c06d6087}\) | BIND L203, small3 audit L292: \(873/16,\ 38,\ 0\) |
+| 631 | \(\texttt{4d9fce50a4184ea3fab288ee7a3132a78e576644b605cf104cb855bdbc744f1e}\) | \(\texttt{b99a9cf59c9e8a9f1540eb5609bfa147f4dce4b360b7de5d9a516a4af8452b55}\) | BIND L205, small3 audit L294: \(105/16,\ 32,\ 0\) |
+
+In the same encoding convention used by the [ord668 acceptance note](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1640bed0934e263f580b6e9495dec74bb9e8d517/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1056), the two-key batch has normalized-keys digest \(\texttt{5959ac7c50493bb05e018d2c80c0da012821501e1aa466978b5107fd168cdef8}\), and full source-group digest \(\texttt{a70ff143993a837c8f3d127e3dfa83d10a8437c97f6fd415f3ceb6b3147be095}\). These are batch digests for **two** keys, not a claim that the two references are aliases of one key. The cited note supplies context for the historical Q8 cohort, not a final grade for either of the present rows. The mathematical proof below does not use the former flags.
+
+## 2. Fixed genuine exterior and actual release conditions
+
+Assume D9, the original two-chain premise \(P\setminus\uparrow a=\{b,c\}\) with \(a\in\uparrow a\), and the stated complete canonical prefix in \(K_c=P\setminus U_{\rm strict}(c)\). Fix a genuine complete exterior word \(E\), namely one complete ordered list of the actual points outside \(H_8\) that occurs in an extension. We show strict positivity of the sum on all original completions of this same \(E\). Such restrictions do not make different exteriors equally weighted.
+
+When \(E\ne\varnothing\), let \(e_1\) be its first point, and call marks *early* or *late* according as they precede or follow \(e_1\). Late holes are numbered in the exterior order starting at the hole immediately after \(e_1\), and include the terminal hole. Let \(h_j\) be the number of exterior points before the first actual exterior successor of \(j\), or \(|E|\) if it has none. Then the exterior-cutoff allowance for a late \(j\) is exactly the initial interval of holes \(1,\ldots,h_j\), with marked releases and true same-hole orders still enforced. Set
+\[
+x=h_c,\qquad y=h_W,\qquad z=h_T,\qquad H=h_v.
+\]
+D9 gives \(x\le3\) and \(y\le5\): \(c\) already has six marked incomparable partners, and D11 \(W\) has four (\(u,c,R,T\)). Both roofs really wait for \(v\), so \(H\le\min(y,z)\). No equality of the two roof cutoffs is used. Empty \(E\) has all marks early and zero late holes.
+
+If \(e_1\) waits for none of \(c,R,W,T\), it belongs to \(K_c\) and its full predecessor mask is supported on \(a,b,u,v\), including \(a\). If it were missing \(u\) or \(v\), its mask would be at most 11. The canonical prefix through raw label 6 would leave it available, and its mask would strictly preempt raw label 7, whose mask is 13 or 15. This contradicts full canonical naming. Thus \(e_1\) in this branch really waits for \(a,u,v\). For the D15 last mark, it must also wait for \(b\), as otherwise its available mask 13 would preempt 15. For the D13 last mark there need not be a \(b\)-requirement. If \(e_1\) waits for at least one of the four named marks instead, retain that actual relation.
+
+## 3. \(R\) early: signed sums from the fixed eight-point head
+
+Here \(a,b,u\) are early. The table gives the genuine early-word count and the three already-decided hit counts, in order \(c\prec R,\ W\prec T,\ T\prec c\). The last four rows are common to the two keys.
+
+| Actual late set | \(W11/T15\) | \(W11/T13\) |
+| --- | ---: | ---: |
+| none | \((336,207,186,114)\) | \((348,213,186,126)\) |
+| \(c\) | \((60,0,33,60)\) | \((64,0,33,64)\) |
+| \(W\) | \((87,54,0,27)\) | \((91,56,0,31)\) |
+| \(T\) | \((102,66,102,0)\) | \((102,66,102,0)\) |
+| \(cW\) | \((19,0,0,19)\) | \((21,0,0,21)\) |
+| \(cT\) | \((22,0,22,0)\) | \((22,0,22,0)\) |
+| \(WT\) | \((40,26,0,0)\) | \((40,26,0,0)\) |
+| \(vWT\) | \((9,6,0,0)\) | \((9,6,0,0)\) |
+| \(cWT\) | \((11,0,0,0)\) | \((11,0,0,0)\) |
+| \(cvWT\) | \((3,0,0,0)\) | \((3,0,0,0)\) |
+
+These are fixed prefix coefficients, not exterior-cutoff signs. To obtain them by paper insertion, take the three orders \(\texttt{abuR},\texttt{aubR},\texttt{bauR}\). When \(v\) is early, insert it after \(a\) in respectively four, four and three holes. When \(c\) is early, insert it after \(b\) in the resulting word; record if its hole precedes \(R\). In a resulting bottom word of length \(\ell\), let \(L_W\) be the later position of \(b,v\), and \(L_T\) the latest position of the respective D13 or D15 predecessor set. If both roofs are early their legal hole counts multiply with an extra contribution for each common hole (two distinct orders). The strict \(W\prec T\) count is \(\sum_{j=L_T}^{\ell}(j-L_W+1)_+\). To count \(T\prec c\) retain only \(T\)-holes before \(c\), preserving both \(W,T\) orders in common holes as applicable. When \(v\) is late, both roofs are necessarily late, and the calculation uses the three four-letter base orders directly. In particular no rule erroneously forces \(u\prec W\).
+
+Fix an actual late \(T\) hole \(k=1,\ldots,z\). Write
+\[
+\alpha=\min(y,k),\quad \beta=(y+1-k)_+,\quad
+p=\min(x,k),\quad q=(x+1-k)_+,\quad m=\min(H,k).
+\]
+The first two numbers count the two orders of \(W,T\) using the actual intervals; \(p,q\) play the same role for \(c,T\). In their common hole the two orders are each counted. In units of \(Q\), the exact early-\(R\) sum is
+\[
+L+33x-Jy+\sum_{k=1}^z D_k,
+\qquad (L,J)=(171,6)\ \hbox{or }(177,4)
+\]
+for D15 or D13 \(T\), respectively, with
+\[
+\begin{aligned}
+D_k={}&66+22q+(26+11q)\alpha-(14+11p)\beta\\
+&+(6+3q)\left(m\alpha-\tbinom m2\right)
+ -3\bigl((1+p)m+\min(x,m)\bigr)\beta .
+\end{aligned}
+\]
+Indeed the late sets \(T,cT,WT,cWT\) contribute \(66,22q,26\alpha-14\beta,11(\alpha q-p\beta)\). If \(v\) is late, the allowable \(v\)-hole \(\ell\le m\) gives \(\alpha-\ell+1\) placements with \(v\prec W\prec T\); summing yields the triangular term. If \(T\prec W\), there are \(\beta\) choices of \(W\) for each \(v\)-hole. In the \(cvWT\) row the summand is \([W\prec T\prec c]-[c\prec T\prec W]\), with the last negative order also requiring that \(c,v\) be before \(T\). Hence \(\min(x,m)\) counts the second order of those two incomparable marks in a true common hole. This is the complete same-hole correction.
+
+When \(\beta=0\) the contribution is nonnegative. Otherwise \(\alpha=k\) and \(\beta\le6-k\). Increase the negative factors by these bounds and by \(\min(x,m)\le m\). The result is a concave function of \(m\in[0,k]\), with endpoint values
+\[
+\begin{aligned}
+U_k&=66+22q+(26+11q)k-(14+11p)(6-k),\\
+V_k&=U_k+(6+3q)k(k+1)/2-3(2+p)k(6-k).
+\end{aligned}
+\]
+For \(k=4,5\), \(q=0\), and the pairs are respectively \(142-22p,154-46p\) and \(182-11p,242-26p\); both entries are positive. For \(k=1,2,3\), each expression is affine on the two applicable \(x\)-ranges \(x\le k-1\) and \(x\ge k\). Direct comparison gives \(D_1\ge-36,\ D_2\ge-51,\ D_3\ge-36\). For example at \(k=2,\ x\ge2\), the smaller endpoint is \(-104+53(x-1)\ge-51\); at \(x=0,1\) the minima are 32 and \(-36\). The minima for \(k=3,\ x=0,1,2,3\) are \(84,24,-36,-23\). These are evaluations of the uniform bound, not cases of exterior structures. Thus the complete early-\(R\) score is at least
+\[
+171-30-36-51-36=18>0.
+\]
+Absence of any hole contributing one of these negative lower bounds is harmless, including when \(E\) is empty.
+
+## 4. \(R\) late: two disjoint payments, including possible late \(b\)
+
+The only negative order of the scoring labels is \(R\prec c\prec T\prec W\), with score \(-1\) in units of \(Q\); if \(R\) is late then all four are late in such a word. Thus a negative word implies the first-support branch with \(a,u,v\) early. Fix the genuine \(R,T\) holes \(i,k\) and write \(d=\min(x,k)\). For negative words one needs \(i\le d,\ k\le y\) and the actual \(R,T\) cutoffs. When \(b\) is early, eight early orders of \(a,b,u,v\) are possible. When \(b\) is late, there are two early orders of \(a,u,v\); \(b\) has at most \(i\) choices before \(R\), retaining the permitted same-hole order. Given these, \(c\) has at most \(d-i+1\) choices between \(R,T\), and \(W\) at most \(y-k+1\) after \(T\). The negative order is fixed in a common hole. Thus the deficit is bounded by
+\[
+(8+2i)(d-i+1)(y-k+1)\le 10\min(3,k)(6-k),
+\]
+because \((8+2i)(d-i+1)\) is nonincreasing for \(1\le i\le d\le3\). In the D15-\(T\) key the first-support argument could exclude late \(b\) in a negative word, but the same bound works for both keys.
+
+Use two disjoint real groups with the exact same \(i,k\):
+
+1. **Only \(R,T\) late.** The early ideal \(a,b,u,v,c,W\) has 40 orders. This can be obtained from the 20 orders of \(a,b,u,v,c\) by inserting D11 \(W\) after \(b,v\), not after \(u\) unless \(u\) actually precedes the chosen hole. The direct three-word calculation below explicitly retains the possible \(W\prec u\) orders. Every genuine restored word with \(R,T\) in their given holes has \(c\prec R,W\prec T\) and contributes at least one, hence at least 40.
+2. **Only \(R,T,W\) late.** The early ideal is \(a,b,u,v,c\), with exactly \(2\binom{5}{2}=20\) orders, interleaving \(a<(u,v)\) with \(b<c\). Insert \(W\prec T\) in any of the first \(k\) holes, and count both orders with \(R\) in hole \(i\). If \(i=k\), at least two of the genuine three-label common-hole orders still have \(W\prec T\). This contributes at least \(20(k+1)\) units. The extra hole is legal because \(i\le k\le y\).
+
+The sets have distinct actual late labels, and each completion has a unique pair of \(R,T\) holes, so donors are not repeated. Their margin is at least
+\[
+40+20(k+1)-10\min(3,k)(6-k)>0
+\]
+(the first three lower margins are 30, 20 and 30; later ones increase). Groups without negative words are nonnegative. The early-\(R\) band is always nonempty since the true core is a lower ideal; adding both bands gives strict positivity of the original score on each complete exterior.
+
+For completeness, the 40 constant can be verified by exact fixed-head insertion: for each of the 20 interleavings of \(a<(u,v)\) with \(b<c\), count \(6-\max(\operatorname{pos}b,\operatorname{pos}v)\) legal holes. Equivalently, removing \(u,c\) leaves precisely \(abvW,avbW,bavW\); the double-insertion counts with \(u\) after \(a\) and \(c\) after \(b\) are \(15,10,15\), respectively. This count is made entirely on the fixed six-label ideal.
+
+## 5. True D9 calibrations and the non-transfer to two D15 roofs
+
+For each original key append the true exterior chain with complete masks \((15,351,1023)\), cumulative core supports \((15,95,255)\). Hence \(C_W=2,\ C_T=3\) in both real models, where \(C_j=h_j+1\). Both have width five by the antichain \(\{c,R,W,T,e_1\}\) and four core chains plus the exterior chain; both have maximum incomparability degree 7. Each has 750 extensions with \(b\prec a\). Original hit counts and scores are:
+
+| Ordinal | Original completions | \(c\prec R\) | \(W\prec T\) | \(T\prec c\) | \(\sum\mathcal R\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 623 | 2370 | 1611 | 1491 | 717 | 4347 |
+| 631 | 2310 | 1575 | 1491 | 657 | 4239 |
+
+The genuine late-\(b\) obstruction occurs already in D9. In 623 change only the first exterior support from 15 to 13, using complete exterior masks \((13,351,1023)\). Now \(b\) is actually late in some words. In the true \((i,k)=(1,1)\) group the eight negative words counted with early \(b\) are joined by two late-\(b\) negative words, giving 10, not the former bound 8. For example \((0,2,3,8,1,5,4,7,6,9,10)\) is a complete original negative word. That loss is paid by §4; it refutes only the former local estimate.
+
+**Two D15 roofs have a genuine sixth-hole obstruction even under D9.** This is not a model of 623 or 631, because neither has D15 \(W\). Take the full predecessor masks
+\[
+(0,0,1,1,2,7,15,15,39,39,959,1983,4031,8127).
+\]
+The first two exterior letters are incomparable; both precede the remaining exterior chain. The eight cutoffs in either true complete exterior are \((1,1,1,3,3,1,7,3)\), so \(y=h_W=6\). The point \(W\) has three marked incomparables and all six exterior ones, hence still degree 9; the full degree vector is \((2,3,3,6,8,4,9,5,5,5,1,1,1,1)\). The width is exactly five: \(\{c,W,T,e_1,e_2\}\) is an antichain, and a five-chain cover is \((a,u,R,e_1,e_3,e_4,e_5,e_6),(b,c),(v,W),(T),(e_2)\). The canonical marked prefix admits both exterior masks 39 after the two displayed 15s.
+
+There are 6032 full extensions with hit counts \((2192,1680,2110)\) and \(\sum\mathcal R=-150\); each of the two genuine fixed exteriors has 3016 words and score \(-75\). The 1976 words with \(b\prec a\) are strictly fewer than \(6032/3\). Thus even a true D9 poset with the minority premise can defeat this *fixed* three-term bank once \(W\) changes to D15 and gains its sixth legal late hole. This does not disprove the two signed D11 cases, the 1/3–2/3 conjecture, or the old cid179/r1–r4 one-term source results: those use a different fixed comparison \(c\prec7\), which has 3922 hits here.
+
+Independent review checked both native source-score orientations, the distinct true cutoffs, the fixed early moments and shared-hole count, the 40 and \(20(k+1)\) disjoint late payments, and both physical failure checks. Apart from the fixed head coefficients, positivity is proved uniformly, not by cutoff enumeration or old small3 sign flags. Official source acceptance and any D9 grade/count changes are separate.
