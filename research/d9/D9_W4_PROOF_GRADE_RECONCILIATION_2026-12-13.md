@@ -808,3 +808,13 @@ Frozen 085 `two_chain`, phase 0/mode 0, zero-based `records[165].rows[0]`, cid16
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **51,337 / 52,234 (98.28273%)**, 59,129 aliases; structured finite **295 / 365**; unclassified **602 / 744**; total non-paper **897 / 1,109**. Denominator unchanged.
+
+### December 16 JST: width-four ord618 / cid165 r1, four-comparison paper proof (F → P)
+
+The [independently audited full paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/70045895fbfeea854c0bdf36085c8b8372199f12/research/d9/D9_W4_W5_CID165_R1_ORD618_SIGNED_FOUR_SCORE_PAPER_2026-12-15.md) retains `3(3[v≺u]+[R≺c]+[T≺R]+3[W≺T])-8` and proves strictly positive total on every fixed complete true exterior word. The W11 and T13 roots have different actual release prerequisites: W genuinely waits for b and T genuinely waits for u, in addition to their shared a,v. The proof preserves the same-hole multiplicity instead of identifying their releases. In the strong c gate the two payments are confined to the same actual R or u placement; in the weak b-late part the true early-R payment stays within the same exterior word and c placement. The width-four source interface is literal: the four-point antichain c,R,W,T rules out a first exterior point incomparable with all four, so the weak supports do not actually occur. The old 54 sign groups no longer carry this obligation.
+
+Frozen 085 `two_chain` phase 0/mode 0, `records[164].rows[0]` (zero-based), cid165/r1, unique original reference `01234576`, physical complete predecessor masks `(0,0,1,1,2,7,11,13)`, colex `[[3,3],[8,1],[14,1],[15,3]]`, normalization `(0,(0,1,2,3,4),(0,0,1,1,2,7,13,11),0)`. Tagged key / singleton alias-group SHA-256 `b73b9ddd711798349c05a9264f37f9ae220e4ad812a1b0566e8649466eb3e8a4` / `1b2a3d8ebde98b5cd8ab7aa09eaef58205c8c990f581d11946e5d647cede3bef`. V315 BIND141 held255/all eight, `q8_strict.log` L124: `618 255 0 19.5 [[13,30,384.5,null],[19,16,82.9375,null],[39,8,19.5,null]]`. Source review reconstructed membership in the width-four V315 net group (114 keys / 130 aliases), later-paper anti-joins, and the actual native canonical entry. Same-physical neighbors 623 and 625 charge different original directions and are not included. One key and one original alias in this width; the separately audited other width is not counted here.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **51,338 / 52,234 (98.28464%)**, 59,130 aliases; structured finite **294 / 364**; unclassified **602 / 744**; total non-paper **896 / 1,108**. Denominator unchanged.
