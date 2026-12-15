@@ -41,3 +41,15 @@ Both maps have unique inverses, and the images are disjoint by the order of \(a,
 \Pr(g\prec z)\le \frac{1+R_a}{2}\le \frac{1+M^2}{2}<\frac59 .
 \]
 This independently checked injection covers arbitrary permitted extra predecessors of \(g\). It does not prove \(W\ge1/3\Rightarrow\Pr(g\prec z)\ge1/3\); the lower endpoint is still the bearing analytic obligation in this branch.
+
+## Paper-only lower endpoint: the full \(W\ge1/3\) exit is now analytic
+
+**Independently audited.** The contributed *gz-analytic.pdf* proves the former finite lower row without a sign scan of rank parameters. Under the same unrestricted original hypotheses,
+\[
+2(3Z-1)\ \ge\ 3(3W-1)+5(3p-2)+(1-3X)+(1-3M)+(M-3R_a),\quad Z=\Pr(g\prec z).
+\]
+Together with \(R_a\le M^2\) and the separate upper injection above, this proves \(1/3<Z<5/9\) when \(W\ge1/3,\ p>2/3,\ M,X<1/3\). The contributing manuscript also has a valid but numerically weaker upper bound. This upgrade applies only to the direct \((g,z)\) exit; the \((r,b)\) and \((g,h)\) exits are still backed by the preceding finite certificate, not this argument.
+
+The fixed score is \(9+6[g\prec z]-9[g\prec x\text{ or }g\prec b]-15[x\prec z]+3[x\prec a]+2[a\prec b]+3[a\prec\max S]\). Its union event is preserved, not replaced by a sum of two comparisons. Cut at the last \(S\) label when \(S\) is complete before \(r\), or at the last member of \(A\cup\{r\}\) otherwise. With active slots fixed, the actual last extra predecessor of \(g\) gives a suffix of admissible slots, and the optional relation \(j<g\) is tracked separately. A fixed \(g\) behind a real \(B\) point is a last-slot marker. The lower limit for \(x\) comes from the last \(V\) point; the upper limits for the remaining forks come from their actual external successors.
+
+Review of the bearing compensation: in the case with \(r\) preceding the last \(S\) point, the two fork orders are kept distinct. The first uses at most 27 from a disjoint 35-point both-late block. In the other fork order, the only dangerous extra words have \(g\prec j\) and \(x\) early. Move **both** \(g,x\) to after \(j\), keeping the active slots and exterior positions. The first new tail slot is the former \(j\) slot, after both old release positions, so all extra \(g\)-predecessors are safe. All donor words counted for the resulting \(j\prec g\) block permit the required limits. That block has signed score at least 89 and is charged once, against a total deficit at most \(4\cdot3\cdot4=48\), not once for each negative word. When \(S\) is complete before \(r\), the separate \(r\)-first block contributes at least 36 against the at-most-23 loss of the remaining disjoint three word types; the \(b\)-first group is not charged again. The short-tail sums are fixed named-word identities in three to six slots, not checks over the attainable true exterior cutoffs. Thus these are paper replacements of both bearing finite rows for the \((g,z)\) exit. No D9 source grade is changed.
