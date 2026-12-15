@@ -28,4 +28,7 @@
 
 [单私有后继模型中固定 \(x\prec z\) 的锐下界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c12a1a019470e142f2e8d46ef37856a06ab6c9c7/research/d9/UNRESTRICTED_SHARED_RELEASE_SHARP_XZ_LOWER_BOUND_2026-12-15.md)（纸笔、独审通过）：在完整共同放行模型中，\(m=|V|\) 任意，原概率下确界为 \(2(m+3)/((m+2)(m+5))\)。两次 FKG 比较连接真实上界与统一放行；真族说明下界可趋近。\(m\le2\) 排除 \(p\le1/3\)，\(m=3\) 已有 \(p<1/3\)；低概率域的固定选对仍是另一个问题。无目录等级变化。
 
+- [规范首支持的有限见证（纸笔、独审）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a9f60e5936032b9ec313f47c79fde4c17ed1582/research/d9/D9_NATIVE_WITNESS_AND_SINGLE_D_RB_REVIEW_2026-12-15.md#L5-L16)：完整前驱至多两对并列时，除指定首出点外，至多再保留并列对数枚真实首出候选，保持原实名规范前缀。首次分歧点不一定是有效见证。只保规范入口与 D9 度数限制，不承诺精确宽度、停规或评分。
+- [单枚私有后继后的反向固定比较（计算机辅助、独审）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a9f60e5936032b9ec313f47c79fde4c17ed1582/research/d9/D9_NATIVE_WITNESS_AND_SINGLE_D_RB_REVIEW_2026-12-15.md#L17-L35)：在原题目标区，任意真实截止仍有 `1/3 < Pr(b≺r) < 2/3`。新原律不等式配合承重的 67,037 组整数核；不是把旧纸笔证明直接搬到加点后。未证明目标区一般非空或允许多枚。
+
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
