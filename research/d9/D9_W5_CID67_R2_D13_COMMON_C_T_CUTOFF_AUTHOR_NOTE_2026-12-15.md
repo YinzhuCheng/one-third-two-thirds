@@ -230,3 +230,64 @@ These minimal representatives are **not** an exhaustive list of literal support 
 The three mathematical gates prove strict positivity for every fixed exterior on this exact stated native domain, and hence strict positivity after summing all genuine extensions. All three gates were mathematically independently signed: the first-\(r\) review included the \(d=0,1,2\) completions and both 35/51 calibration models; the first-\(a,b,c\) review included the late \(s,t\) band and both 19/23 calibration models; the first-\(u,v\) review signed the stronger \(C_s\)-only cutoff statement and the correction \((33-6d)_+\). The literal raw-score and exhaustive first-support bridge have been reconstructed independently of the old sign calculation. **Formal live source acceptance and any directory-grade change are separate; this manuscript does not make or count either.**
 
 The numerical restrictions have not all been removed outside D9. The uniform first-\(u,v\) lemma uses \(C_s\le6\) but not \(C_c\le4\). The first-\(r\) lemma needs the stated bound on the number of exterior labels before the first \(c\)-successor in its \(c\)-late analysis. The first-\(a,b,c\) lemma uses the original \(r,s,t\) miss budgets (the \(8\)- and \(6\)-hole bounds). No general unrestricted-degree analogue, different native reference, or other source-level case is asserted.
+
+
+## Mechanism extension: first support contains \(a,u,v\), with \(C_s\le9\), without D9
+
+**Independent paper sign.** This strengthens only the first-\(u,v\) mechanism in the [signed D9 three-gate proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/14a3568c8b79617fa3ee06b47461706a20096d8e/research/d9/D9_W5_CID67_R2_D13_COMMON_C_T_CUTOFF_AUTHOR_NOTE_2026-12-15.md#L101). It makes no change to the D9 directory grade or count.
+
+Take the same true marked lower ideal \(a,b,u,v,c,r,s,t\), with complete predecessor masks \((0,0,1,1,2,3,13,13)\) in that order, and the same score \(\mathcal R\). A **real exterior word** \(E=(e_1,\ldots,e_h)\) is one complete order of the actual unmarked labels that occurs in an original extension; the \(E\)-fiber consists of **all** genuine full extensions whose exterior projection is that same \(E\). Define \(C_x=\min\{j:x<e_j\}\) or \(h+1\) if there is no exterior successor, and let \(G_x=e_{C_x}\) with a terminal sentinel in the latter case. Assume \(a,u,v<e_1\) (equivalently, the first support contains mask 13) and \(C_s\le9\). There is **no** D9 assumption, no \(C_c\) cap, and no other ordering assumption on the cutoffs. We prove that the full \(E\)-fiber has strictly positive original score. In fact, every true remaining-word group described below has strictly positive reduced score.
+
+### Proof
+
+Set \(A=[r\prec c]+[s\prec r]+[c\prec t]\). Both \(u,v\) occur before the first exterior and interchange legally without changing \(A\), so the full-fiber original score is \(\frac12\sum(6A-5)\). To estimate this last sum, delete \(b,c,s\) and fix a complete real remaining word \(\omega\), distinguishing all remaining label identities and preserving the entire \(E\). A group is the set of all legal restorations of this same \(\omega\). Write \(w\) for the later of \(u,v\). As in the signed base proof, all restorations have \(A\ge1\) if \(r\prec t\), \(G_c\prec t\), or \(G_s\prec r\). Otherwise
+\[
+w\prec t\prec r\prec G_s,\qquad t\prec G_c.
+\]
+Let \(d\) count the actual \(\omega\)-holes after \(t\) and before \(\min_\prec(r,G_c)\), including the hole immediately after \(t\). Then \(1\le d\le C_s\): only genuine exterior labels can occur between \(t,r\), and there are at most \(C_s-1\) exterior labels before \(G_s\).
+
+Restore \(b\), in turn, in all its real holes before \(r,G_b\). Let \(L,M\) be the legal hole counts of \(c,s\) after that restoration, \(K\) the number of the \(s\) holes before \(r\), and \(D\) the number of the \(c\) holes between \(t,r\). Since
+\[
+A=1+[s\prec r]-[t\prec c\prec r],
+\]
+one restoration per pair of holes contributes \(Q=(6K+M)L-6MD\). On a legal common hole the second order is also a genuine original completion. If the common hole is between \(t,r\), the second order scores \(1\); if it is before \(t\) and after \(w\), it scores \(7\). More generally any ignored common-hole contribution is nonnegative: the sole negative contribution would require a \(c\) hole between \(t,r\) without \(s\prec r\), impossible in a shared hole.
+
+Let \(\epsilon=[G_c\prec r]\) and \(\eta=[r\prec G_c]\). Exactly one is 1. When \(\epsilon=1\), the real letter \(G_c\) provides one more hole for \(s\) before \(r\). When \(\eta=1\), the real letter \(r\) provides one more hole for \(c\) before \(G_c\), whether that cutoff is real or terminal. Both contributions are in addition to the \(d\) identified holes. Since there are at most eight exterior letters before \(G_s\), the total \(s\) hole count is at most 11 if \(b\prec w\), allowing \(t,r\), and at most 12 otherwise, allowing \(b\) as well.
+
+* **Three \(b\)-holes before \(w\).** They are all legal: the preceding marks are only \(a\) and the earlier of \(u,v\), with no exterior before \(w\). From left to right write \(i=3,2,1\). Then \(L\ge d+1+i+\eta\), \(K\ge d+1+\epsilon\), \(M\le11\), and \(D=d\).
+* **The \(b\)-hole immediately after \(w\).** It is still before the first exterior and before \(r\), hence legal; \(L\ge d+1+\eta\), \(K\ge d+2+\epsilon\), \(M\le12\), and \(D=d\).
+
+Each of these four necessary early \(b\) holes has all \(d\) common holes between \(t,r\), and at least one common hole after \(w\) and before \(t\). Thus the second orders add at least \(d+7\) for each. In \(Q\), lower \(L,K\) first; their lower bounds for \(L\) are at most \(6d\), allowing the stated upper bound on \(M\) in the remaining signed coefficient. If \(\epsilon=1\), the four early holes therefore contribute at least
+\[
+3\big[(6d+23)(d+3)-66d\big]+(6d+30)(d+1)-72d+4(d+7)
+=24d^2-107d+265.
+\]
+When \(\eta=1\), the same computation exceeds this by 15.
+
+* **Other \(b\)-holes between \(w,t\).** If present, there are at least two original \(w,t\) holes. Thus each extra legal position has \(K\ge d+3+\epsilon\), \(L\ge d+1+\eta\), \(M\le12\), \(D=d\), and the same \(d+7\) additional common-hole credit. The resulting minimum, attained by using the \(\epsilon\) bound, is \(6d^2-29d+43>0\).
+* **Late \(b\)-holes.** Since \(G_b\preceq G_c\) and \(b\prec r\), every legal late hole is among the \(d\) above. Index them from the right by \(i\le d\); a hole need not be legal. For each legal hole, \(D=i\), \(L\ge i+\eta\), \(K\ge d+2+\epsilon\), \(M\le12\). There are \(i\) common-hole second orders of score 1. For \(\epsilon=1\) this gives \(Q+i\ge(6d-41)i\); for \(\eta=1\) the lower bound exceeds it by at least \(6d+24-6i\ge24\). Only possible negative late-hole contributions are deducted, not gains from missing holes.
+
+Combining all real positions of \(b\), the group score is at least
+\[
+24d^2-107d+265-(41-6d)_+\frac{d(d+1)}2\ge22.
+\]
+Indeed, when the deduction is nonzero, put \(x=d-3\). The expression is \(22+3x^3+(67/2)x^2-(15/2)x\); for integer \(x\ge-2\) the extra terms are nonnegative (if \(x<0\), group the cubic with the square; if \(x\ge1\), group the square with the linear term). With zero deduction the quadratic is at least \(265-107^2/96>22\). This proves strict positivity, counting every legal original restoration once.
+
+### Physical checks and the two distinct failure boundaries
+
+In each model described by cumulative core support \(m_j\), the exterior is the genuine chain \(e_1<\cdots<e_h\); the complete predecessor mask of \(e_j\) is \(m_j+256(2^{j-1}-1)\). There are no other comparisons except those from the displayed core and supports. This specifies the full poset, not an assumed list of weights.
+
+1. **Outside D9, inside the theorem.** The supports \(15^5,255\) give complete masks \((15,271,783,1807,3855,8191)\), with \(C_b=1\) and \(C_c=C_r=C_s=C_t=6\). The point \(c\) has 11 incomparable partners. There are 34,440 original words, with inverse hits \((17220,16800,15288,19488)\) and total \(\mathcal R=68628\). For \(d=5,6\), the real \(\omega=a,u,v,t,e_1,\ldots,e_{d-1},r,e_d,\ldots,e_6\) has 414 restorations. Their reduced sums are 888 and 906.
+2. **An individual restoration group first fails at \(C_s=10\).** In the support family \(141^2,159,191^{S-4},255\), \(C_b=C_c=3\), \(C_r=4\), \(C_t=1\), and \(C_s=S\). Fix \(\omega=a,u,v,t,e_1,e_2,e_3,r,e_4,\ldots,e_S\). The scores by the actual seven \(b\) holes, for the reduced score \(6A-5\), are
+   
+   | \(S\) | restorations | scores in order | sum |
+   | --- | ---: | --- | ---: |
+   | 9 | 340 | \(99,58,17,-14,-69,-46,-23\) | \(22\) |
+   | 10 | 368 | \(88,46,4,-28,-84,-56,-28\) | \(-58\) |
+
+   At \(S=10\) the complete \(E\)-fiber still has 4,824 restorations with original score \(2868\). Thus this example falsifies word-group positivity beyond the cap, not full-fiber positivity.
+3. **The whole original score can fail.** In the support family \(141^4,159^5,191^9,255\), the same cutoff convention gives \((C_b,C_c,C_r,C_s,C_t)=(5,5,10,19,1)\). All 24,158 original completions of its true exterior give hits \((12079,6888,7170,5758)\) and original total \(-947\). This refutes unconditional full-fiber positivity for this fixed score, not existence of a balanced pair.
+
+The independent reviewer signed the \(C_s\le9\) paper proof and the physical integer checks, including the \(22\) equality, the two different \(C_s=10\) signs, and the \(C_s=19\) full-fiber negative. A separate finite recurrence claims full-fiber positivity through \(C_s=18\); its exhaustive scope and scan are **pending independent replay**, not a used lemma or a paper result here.
+
+**Concrete regrouping; open criterion.** In the \(S=10\) example the adjacent legal \(r\) hole just before \(G_c=e_3\) has 463 restorations and reduced score \(+61\); the hole just after it has 368 and \(-58\). Keeping both real \(r\) holes while freezing everything else in \(\omega\) gives a disjoint sum \(+3\), or equivalently 1662 original words of total \(+3\) after including both \(u,v\) orders. This worked example suggests testing whether the true \(r\)-window straddles \(G_c\) and what \(c,s\) can actually cross there; no general two-hole repayment condition beyond this example is claimed.
