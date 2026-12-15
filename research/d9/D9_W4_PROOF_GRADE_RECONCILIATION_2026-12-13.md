@@ -818,3 +818,13 @@ Frozen 085 `two_chain` phase 0/mode 0, `records[164].rows[0]` (zero-based), cid1
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **51,338 / 52,234 (98.28464%)**, 59,130 aliases; structured finite **294 / 364**; unclassified **602 / 744**; total non-paper **896 / 1,108**. Denominator unchanged.
+
+### December 16 JST: width-four ord586 / cid156 r5, audited literal W9/T15 transfer (F → P)
+
+The [existing independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8711e9a93646b2ff9a5d109805d6cc74549384d0/research/d9/D9_W5_CID156_R5_ORD586_SIGNED_FIVE_SCORE_PAPER_2026-12-15.md#L5-L28) does not assume exact width five. It retains the literal original score `3([v≺u]+[R≺v]+[c≺R]+[W≺c]+[T≺W])-5` and gives original total at least 5 in every fixed complete real exterior word. Width four lies in exactly that D9 and native canonical entrance. In particular W9 does not truly wait for b, whereas T15 does: the proof counts the two actual W/T orders, and is not a relabeling or strengthening borrowed from the different-structure ord630. For width four the bare weak support 15 is impossible when no genuine successor of c,R,W,T has appeared, since otherwise that outside point enlarges their four-point antichain to five.
+
+Frozen 085 `two_chain` phase 0/mode 0, `records[155].rows[4]` (zero-based), physical complete masks `(0,0,1,1,2,7,9,15)`, sole literal reference `01235467`, colex `[[3,1],[7,1],[8,1],[11,1],[15,1]]`. Canonical tagged key / full singleton alias-group SHA-256 `938436f069508054c42f6ccd9ee98eb298a48ef4d9a14aa2bdc096ac1e514d1c` / `5b110c247541c3099eba3b5b9270bca7af60660ec75a88ceae925ce993701356`. V315 BIND128 held255/all eight, `q8_strict.log` L111: `586 255 0 10`, 48 old sign groups across three branches. Independent source review checked the actual W4 width filter and the [distinct W4 admitted V315 net group](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a0bc733b5e8396702f0f876fd851ffedac199962/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L9-L18) (position 102 of 114 sorted keys); earlier rank and anchor families and subsequent exact width-four paper transfers did not include it. The width-five acceptance was already recorded and is not repeated here. No hypothesis or sharper bound from the later 630 draft is needed.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **51,339 / 52,234 (98.28656%)**, 59,131 aliases; structured finite **293 / 363**; unclassified **602 / 744**; total non-paper **895 / 1,107**. Denominator unchanged.
