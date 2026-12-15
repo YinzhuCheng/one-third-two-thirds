@@ -1,10 +1,10 @@
 # One private successor: reverse-majority audit (2026-12-15)
 
-**Status:** cross-checked computer-assisted result for the specified unrestricted double-blocker geometry. Not a paper-only closure and not a D9 source-ledger upgrade. Source of the reverse argument: the contributed manuscript *private-successor-reverse.pdf* and its companion integer checker. This note records the independent audit and the proof dependency; it does not redistribute those attachments. The [forward-majority proof](UNRESTRICTED_DOUBLE_BLOCKER_ONE_PRIVATE_SUCCESSOR_FIXED_DIRECTION.md) remains a separate paper result.
+**Current status:** independently checked paper-only closure for the specified unrestricted reverse double-blocker geometry with one private successor; not a D9 source-grade upgrade. The earlier computer-assisted proof remains a historical reference. Source of the reverse argument: the contributed manuscript *private-successor-reverse.pdf* and its companion integer checker. This note records the independent audit and the proof dependency; it does not redistribute those attachments. The [forward-majority proof](UNRESTRICTED_DOUBLE_BLOCKER_ONE_PRIVATE_SUCCESSOR_FIXED_DIRECTION.md) remains a separate paper result.
 
 ## Original scope and falsified route
 
-Use the same \(x,z,a,b,i,j,r,h,g,A,V,B,S\) and full predecessor/successor equalities from the linked forward theorem, with \(p=\Pr(x\prec z)>2/3\) and \(M=\Pr(a\prec b)<1/3\). The one-sided inclusion estimate gives \(R_a=\Pr(a\prec\max S)\le M^2\). The rotation splitting at \(i\prec x\) or \(x\prec i\prec a\) puts every \(x\prec a\) word into \(a\prec x\) with multiplicity at most two, hence \(X=\Pr(x\prec a)\le2/3\). There is no general reverse \(8p\) bound even with additive slack \(1/9\).
+Use the same marked labels and full predecessor/successor equalities as in the linked forward theorem. **Notation change:** this reverse note writes \(A\) for the forward theorem's \(A'\), i.e. \(A=(D(x)\cap D(z))\setminus\{r\}=S\setminus\{i,j\}\); its cut never includes \(r\) merely because \(r\in D(x)\cap D(z)\). The reverse branch assumes \(p=\Pr(x\prec z)>2/3\) and \(M=\Pr(a\prec b)<1/3\). The one-sided inclusion estimate gives \(R_a=\Pr(a\prec\max S)\le M^2\). The rotation splitting at \(i\prec x\) or \(x\prec i\prec a\) puts every \(x\prec a\) word into \(a\prec x\) with multiplicity at most two, hence \(X=\Pr(x\prec a)\le2/3\). There is no general reverse \(8p\) bound even with additive slack \(1/9\).
 
 A completely specified control: take a chain \(t_1<\cdots<t_{100}\), a singleton \(v\), and the nine marked labels. Add
 \[
@@ -25,9 +25,9 @@ The original-law reduction fixes the left word, exterior labels and the union of
 
 An independent direct enumeration of each threshold group (filtering explicit legal permutations, not using the supplied four-dimensional prefix sums) reproduced **21,714** nonempty parameter groups, **8,534,892** counted parameter/permutation incidences, and the six signed minima **0, 6, 5, 1, 0, 0**. These are certificate groups, not distinct original posets. The six inequalities average with genuine original multiplicities. The inequalities for the first branch give \(1/3<\Pr(g\prec z)<2/3\); those for the second bound both directions of \((r,b)\) above \(1/3\). For the third, put \(G=\Pr(g\prec h)\). Swapping \(g,h\) when \(g\prec h\) and both \(x,b\) are before \(g\) proves \(G-W\le1-G\); the certificate supplies the lower bound. Thus the reverse case has a fixed balanced pair in the exact scope.
 
-## Next mathematical obligation
+## Historical proof task, superseded
 
-Replace the six groupwise signed inequalities by a structural argument, or replace the switch thresholds by a direct structural fixed-pair theorem. The countercontrol rules out simply increasing the original reverse \(8p\) score by \(1/9\). No source grade changes.
+The original replacement target was to remove the six finite inequalities. The sections below now supply every required paper bound, sometimes with a stronger simpler bound than the original row. The genuine reverse-score countercontrol remains relevant to scope; no D9 grade follows.
 
 ## Paper-only improvement: the upper endpoint of the \((g,z)\) branch
 
@@ -341,3 +341,6 @@ is 48,96 for \(s=1,2\) and positive thereafter. When \(r\) is right but \(b\) le
 The bounds concern disjoint true heads except for this explicitly once-only cross-order payment. All fixed moments, virtual-slot conventions and contested payments were independently checked. Original-word averaging proves the row. Thus \(E_0>1/3\) for \(J\ge0,p>2/3,X,M<1/3,R\le M^2\).
 
 **Integration.** With the separately signed \(W\ge1/3\) exit for \((g,z)\), the \(F<0\) or \(J<0\) exits for \((g,h)\), and the two now-signed directions of \((r,b)\) when \(F,J\ge0\), the full original reverse certificate has a paper replacement. This refers to the stated one-private-successor structure, not D9 grade admission or a coverage theorem for arbitrary finite posets.
+
+
+**Independent splice check.** For the stated \(p>2/3,M<1/3\), first take the fixed \((x,a)\) if \(X\ge1/3\) by its original two-image upper bound \(X\le2/3\), including both endpoints. Otherwise \(X<1/3\). If \(W\ge1/3\), choose \((g,z)\) by its paper lower bound and paper upper bound. If \(W<1/3\) and both \(F,J\ge0\), the two independently checked rows yield both directions of \((r,b)\) strictly greater than \(1/3\). If \(W<1/3\) and a selector is negative, choose \((g,h)\), use the \(F<0\) lower bound when applicable and the \(J<0\) lower bound otherwise; the upper bound is \(G\le(1+W)/2<2/3\). Overlap when both selectors are negative is assigned to the \(F\) case but both select the same pair. No omitted boundary case and no dependence on the finite grid in this splice.
