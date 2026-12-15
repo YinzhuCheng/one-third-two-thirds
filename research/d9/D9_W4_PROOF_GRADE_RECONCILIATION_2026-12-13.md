@@ -868,3 +868,13 @@ Frozen 085 `two_chain` phase 0/mode 0, `records[164].rows[6]`, cid165/r7, comple
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **51,343 / 52,234 (98.29421%)**, 59,135 aliases; structured finite **289 / 359**; unclassified **602 / 744**; total non-paper **891 / 1,103**. Denominator unchanged.
+
+### December 16 JST: width 4, cid145–148 four complete double-reference keys (F → P)
+
+The [audited common paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/12df6df0de6d1185da2141559dcfc63314752e04/research/d9/D9_CID145_148_DOUBLE_ALIAS_SINGLE_CUTOFF_MATH_2026-12-16.md) retains the three original comparisons for both actual references of each key. It keeps the complete native canonical prefix and the separately named real exterior releases. In the physical terminal-mask cases 9, 11, 13 and 15 the respective sharp score bounds are 663, 621, 534 and 486. No exterior cutoff sign flags are used; the frozen proof records genuine negative subgroups, the same-word compensation and the limits of the real cutoff bound.
+
+Frozen 085 phase 0/mode 0, cid145–148, complete original groups r1+r15: ord472/486, 488/502, 504/518 and 520/534. The native reference identities, full masks and alias map are displayed in the proof. Each width's V311 admitted finite group was independently reconstructed as 98 keys/126 aliases, with these four at one-based positions 81, 83, 84 and 89. Exact four-key and eight-alias SHA-256: `a2c0a1f3d40c3c196f9fd8e0ea71b177f816e01acbc3db49c74465fbb265c553` and `e14b77c018ec8aa8283a7f71489c251946fa681543a74ae9ce8cb34cc4f7178f`. The later original-reference paper cohorts were anti-joined in this width, including the different cid148 r6/r14. The 500 former checks belong to these eight references collectively and are not a combined total across widths.
+
+Exact transfer: **+4 paper keys and +8 original aliases, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **51,347 / 52,234 (98.30187%)**, 59,143 aliases; structured finite **285 / 351**; unclassified **602 / 744**; total non-paper **887 / 1,095**. Denominator unchanged.
