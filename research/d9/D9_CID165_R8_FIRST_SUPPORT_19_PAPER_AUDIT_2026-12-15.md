@@ -58,3 +58,30 @@ Here \(F\) waits for \(a,b,u,R\). When \(c\) is low, the low stratum and the mar
 The same-hole terms with early \(T\) require \(v,T,S\) in that order; with late \(T\) they require \(v,S,T\). Both are counted once. Replace \(L\) by 6; the resulting expression is concave in \(r\), and the endpoint values are \(15+33i\) and \(15+15\binom{i}{2}\). Both are at least 15. The marked coefficients and the physical-hole logic were independently recomputed. The total original score is at least \(618\) for each complete genuine exterior word in this support branch.
 
 The source audit has matched ord625 exactly to both W4 and W5, one historical alias each. The V315 held255 proof's finite Bernstein step is load-bearing on supports 13,19,39. Thus 19 and 39 now have signed paper replacements; support 13 is the outstanding historical gate, and native admission additionally needs the precise entry and current per-key grade. No net change is recorded.
+
+
+## Added: independently checked first exterior support containing 13
+
+Here \(F\) waits for \(a,u,v\); \(b\) need not be low. Fix \(H\subseteq\{b,c,R,S\}\) to be the actual high labels, and freeze their named interleaving with the complete exterior word. Sum over the low-core orders and over the true positions of \(T\). Let \(\delta\) count the two original comparisons \(R\prec c,\ S\prec R\) whose endpoints are both high and whose direction is attained.
+
+With each tuple \((N,A;n,C)\) denoting the number and \(g\)-sum of words for \(T\) low, then the number and \(g\)-sum for a single high hole later than \(S\), all omitting the high–high contributions, the fixed core moments are:
+\[
+\begin{array}{c|c|c}
+H\cap\{c,R\}& b,S\text{ low}&b\text{ low},\ S\text{ high}\\\hline
+\varnothing&(348,447;102,-15)&(91,187;40,-50)\\
+\{R\}&(91,150;40,24)&(30,60;20,-20)\\
+\{c\}&(64,125;22,11)&(21,57;11,-6)\\
+\{c,R\}&(21,36;11,6)&(10,20;8,-8).
+\end{array}
+\]
+When \(b\) is high all four labels in question are high, and the tuple is \((2,4;2,-2)\). These are moments on the given eight-point ideal only. They follow by deleting possible last labels of each low ideal, keeping a comparison's sign only while its endpoints are still present, or directly by conditioning the 348 core orders on the indicated high suffix. For example \(H=\{S\}\), \(T\) high and late, gives 40 low words and 14 successes in each of \(v\prec u,R\prec c\), hence \(C=4\cdot14+14-3\cdot40=-50\).
+
+Low \(T\) is always legal. High \(T\) needs no further core predecessor and has no core successor (all its core predecessors \(a,u,v\) are low); its true high holes are stopped by the first exterior point that waits for it. There are at most \(5+|H|\) high holes because \(T\) is incomparable to \(b,c,R,S\) in \(Q\), so at most five exterior points can precede \(T\). Same exterior holes with several high labels are counted by their actual possible orders. The low contribution is \(A+N\delta\); a high hole contributes \(C+n\delta+3n[T\prec S]\).
+
+If \(S\) is low, only \(H=\varnothing\) can lose mass; that group is unique and has at least \(447-5\cdot15=372\). If \(S\) is high and \(\delta\ge1\), then \(C+n\delta\ge0\): the only such high sets are \(\{R,S\}\), \(\{c,R,S\}\), or all four. If no late \(T\) hole is legal, there is also no loss. Otherwise assume \(\delta=0\) and a late hole is available. All early holes are then available. Any high \(R\) is before \(S\); if \(c,R\) are both high, \(c\prec R\); and any high \(b\) precedes all three. Thus the count \(i\) of early holes is at least
+\[
+1+[R\in H]+[\{c,R\}\subseteq H]+[b\in H].
+\]
+The total in this group is at least \(A+3ni+(5+|H|)C\); the four \(b\)-low lower bounds are \(7,40,48,28\), and the \(b\)-high bound is \(10\). All groups are disjoint. Thus each complete true exterior word has original score at least \(1116\) when the first support contains 13.
+
+The bound is sharp on this containing-support domain: take an exterior five-point chain whose first point waits for all of \(Q\) except \(T\) (mask 127). Its completions are \(348+5\cdot102=858\), with total \(g=447-5\cdot15=372\). The construction is D9. This is the third signed mathematical branch of the historical 13/19/39 kernel. Whether the native entry has any other obligations, and whether it lies in the current grade ledger, remain distinct questions.
