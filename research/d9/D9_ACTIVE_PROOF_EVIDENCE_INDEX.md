@@ -116,6 +116,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [原律附记 §7.30（已独审；55 分支允许任意额外 23）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fe97911c3eeb987a1253801defac248a8dcd1474/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1826)无最早外段、固定 383→895 时，允许任意 23、55、63、127 段长（至少一枚 23 为锚）；按首次满足 63 的真切口与 4 前真实通过的 55 数分组。180 个低阶六分量向量的固定整数核仍承重，原锐界 183055376 不变；本节并未扩到 31 分支或其他尾序，不增整序。
 
+[原律附记 §7.31（已独审；无早段 55 分支的 383→511 尾）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e036ab3d550998e90d79936479a7893deae21dbd/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1922)一枚 23 时按真实末孔和 8、10 的合法配对承接 §7.28–7.29；额外 23 再用 §7.30 与 110 个低阶联合指标的两处负项补偿。任意真段长的锐总分差为 6283588542，只在各可变段长全零时取得。固定整数计算仍承重，不含 31 分支或其它尾序，不增整序。
+
 [原律附记 §7.23（已独审；55 整组补偿及六头两步迁移）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3ae10b33e280e7632c19fdbd014f3aec13644e93/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1273)固定同一真实外词：先补 5 的完整真下闭包，再给余下的支持 55 增加真前驱 4。两步排除集不交；后一步用同一删名尾内的整组补偿，允许单词为负。六头各六尾无重复，净增 36 条，全部在原首七域；不添新的承重判号矩，旧公共面及原上游仍承重。另一个真边界：早支持 23 可使 55→63 的增量为负；所给对照的两个完整原分都为正，不计新顺序。
 
 [原律附记 §7.22（已独审；八头接回各自已签公共面）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0141622aac124159ebf0dfdbf20295b29d4ae4dc/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1238)固定原外词和实名，仅给含 6、漏 5 的外点增加 5 及其全部真前驱，把支持 43、47 收紧到 63；保留词的原分不动，删去的原词按首枚违反新增要求的外点计一次，每词为正。八个头各六尾序，扣去 §7.12 已计六条，净增 42 条，全部在原 198 条内。本批不新增承重判号矩，仍依靠各自已签公共面及原上游。
