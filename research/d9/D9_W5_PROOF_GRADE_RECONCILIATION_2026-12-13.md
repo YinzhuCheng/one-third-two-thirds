@@ -1298,3 +1298,13 @@ Exact frozen 085 `two_chain` phase 0/mode 0, `records[165].rows[4]`, cid166/r5, 
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,774 / 129,695 (99.28987%)**, 231,565 aliases; structured finite **433 / 581**; unclassified **488 / 620**; total non-paper **921 / 1,201**. Denominator unchanged.
+
+### December 16 JST: width-five ord327 / cid107 r1, complete nonnegative paper proof (F → P)
+
+The [independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/75eaa9c30f2f6ee50689575512376e4f7c1780a2/research/d9/D9_ORD327_SUPPORT_23_55_63_127_PAPER_2026-12-15.md#L129-L225) gives nonnegative original total for every complete true exterior word. It preserves the exact score `3([u≺b]+3[v≺u]+3[c≺v]+3[R≺c]+2[W≺R])-12`. The true c-first family includes 15 nonempty support forms from the four-support budget proof, 40 from the actual earlier W closing hole, and 48 from real early-u/late-u payments. The empty flag is a fixed naked-core moment. If the first exterior label does not truly wait for c, the original full K_c canonical prefix forces it to wait for both R and W; that other gate is handled by independent true late c/T slots. Thus none of the previous 104 exterior flags requires sign checking. The physically realized zero group (7,274 words) is retained, not declared strictly positive. Nonnegativity suffices: if all five fixed inverse directions were strictly below one third, their weighted original expected score would be strictly negative.
+
+Frozen 085 `two_chain` phase 0/mode 0, zero-based `records[106].rows[0]`, cid107/r1, sole original reference `01234567`, physical masks `(0,0,1,1,2,5,11,111)`, source colex `[[1,1],[3,3],[6,3],[9,3],[12,2]]`, normalized physical head `(0,(0,1,2,3,4),(0,0,1,1,2,5,11,111),0)`. Tagged key and complete singleton alias-group SHA-256 `5bfa9282b4fba374a4d7484c0112f4f9161dcad8f8cb9bcd9519a872a272c2d4` / `ece432514a5b6a56d9de6045cf77676ed74e22672e708ff7dc2d74c3a9b8607d`. V315 BIND52 held255/all eight, raw weak L1 `327 255 0 [[19,104,0,null]]`. Independent source audit reconstructed the exact width-five 117 / 139 admitted net group, excluded previous paper intake and later original-reference transfers, and confirmed that no width-specific entrance hypothesis was changed. One key in this width only; the other width is independently recorded.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,775 / 129,695 (99.29064%)**, 231,566 aliases; structured finite **432 / 580**; unclassified **488 / 620**; total non-paper **920 / 1,200**. Denominator unchanged.
