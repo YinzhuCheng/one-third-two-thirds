@@ -51,6 +51,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 **宽五 ord573／cid154 r8：同一原参考，独立正式验收。** [七种真实首支持的原评分纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/15a169e70f662e72bfa5ac8c8add80d65b27204f/research/d9/D9_W5_ORD573_THREE_WEAK_FIRST_SUPPORT_GATES_PAPER_2026-12-15.md)补齐宽四未涵盖的三个首支持（11、13、15；首个实际外点都不等待 c、R、W、T）。若首外点等待其中任一枚，才进入原四类强支持，沿用真孔计数；不把宽四的穷尽性搬到宽五。弱支持 13 只在同一条固定完整外词内用互不重叠的两批补全各补一次，原分仍只要求弱非负。旧 V315 第 127 项的有限核只作历史。[宽五正式接收](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0ae318857cbb57c7017fb525714244d56630c458/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1241-L1251)只计一键一原参考，宽四不重计。
 
+**ord327／cid107 r1：只替换部分外部截止判号，整项仍为结构化有限。** [实际累计支持只取 23、55、63、127 的原评分纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a612670c576f398ea300663b0b944040a0010d7/research/d9/D9_ORD327_SUPPORT_23_55_63_127_PAPER_2026-12-15.md#L1-L105)统一允许段长为零，覆盖 15 个非空段型；空外词只用固定核心矩。唯一零分段长为 (2,3,1,2)，真例有 7,274 条原扩张，未假设 b 先于 a 的概率小于 1/3。含 19、27、31、91、95 等支持的另 88 个非空段型仍由旧有限判号承担，不计新增纸笔键。
+
 ## 现役成员凭据：已核变更区间
 
 **宽五已接收，接题先排除（two_chain，phase 0/mode 0）。** [十四键批次的逐原参考接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/40a7ff44721a25a1ecadfe8c47e5e7065b36f220/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L167-L169)已将原字 `01235467` 的 **cid169/r1（ord644）** 从 F 升 P，将 **cid170/r1（ord646）**、**cid171/r1（ord648）** 从 U 升 P。ord644 的 V315 第 150 项是历史 F，不是现役 F；ord648 的旧首槽是 V314 第 8 项（held 127），V315 只继承；实体末掩码 111 和规范重排后的 95 是同一键，不改变接收等级。**ord645（cid169/r2）和 ord647（cid170/r2）原字均为 `01234567`，不在该批次**；两枚 r2 则在下列旧三逆向批次已接收为 P。
