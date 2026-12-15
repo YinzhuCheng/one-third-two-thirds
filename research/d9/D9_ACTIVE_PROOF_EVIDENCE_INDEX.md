@@ -103,7 +103,9 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [原律附记 §7.25（已独审；只去掉高次前缀的后缀逐系数判号）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/157a1c2f7413f74c03fa6ecf2837fc053ae66493/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1412)前缀次数至少 2 时，改对每条固定实际后缀证明四个取值非负；用合法的跨 7 移位和同外孔交换 9、10 补偿，不要求各二项式系数非负。前缀固定整数计算、旧公共面及上游仍必需；该节未动一次和零次判号。没有新增整序或纯纸笔升档。
 
-[原律附记 §7.26（已独审；一次前缀）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1478)用同一条真实尾词的联合界，将一次前缀所用的十二张后缀评分表换成三个固定低次计数式与六个例外列；四个一次前缀向量、零次判号、旧公共面及上游仍承重。[另经独审的早 5／7 单调](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1565)只限固定 1325647 的六尾，含首 23 缺席、首 55 缺席的真实边界，不外推、不增整序。
+[原律附记 §7.26（已独审；一次前缀）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1478)用同一条真实尾词的联合界，将一次前缀所用的十二张后缀评分表先缩成三个固定低次计数式及六个例外列（其后的一维替代见 §7.27）；四个一次前缀向量、零次判号、旧公共面及上游仍承重。[另经独审的早 5／7 单调](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1565)只限固定 1325647 的六尾，含首 23 缺席、首 55 缺席的真实边界，不外推、不增整序。
+
+[原律附记 §7.27（已独审；一次前缀的三计数式降为一维）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/35e66c6a6b9cb9c4bcff380fdf9f5eb7365f637b/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1573)分别计真新增孔与旧孔的真实秩增，把 §7.26 的三变量系数表及六列补偿换为八个一维边界向量的有限整数核验。仍保留一维整数差分、零前缀、旧公共面及上游；不是纸笔去掉全部有限核，也不增整序。
 
 [原律附记 §7.23（已独审；55 整组补偿及六头两步迁移）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3ae10b33e280e7632c19fdbd014f3aec13644e93/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1273)固定同一真实外词：先补 5 的完整真下闭包，再给余下的支持 55 增加真前驱 4。两步排除集不交；后一步用同一删名尾内的整组补偿，允许单词为负。六头各六尾无重复，净增 36 条，全部在原首七域；不添新的承重判号矩，旧公共面及原上游仍承重。另一个真边界：早支持 23 可使 55→63 的增量为负；所给对照的两个完整原分都为正，不计新顺序。
 
