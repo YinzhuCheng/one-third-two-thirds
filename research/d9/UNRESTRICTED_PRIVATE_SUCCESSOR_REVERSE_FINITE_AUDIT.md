@@ -28,3 +28,16 @@ An independent direct enumeration of each threshold group (filtering explicit le
 ## Next mathematical obligation
 
 Replace the six groupwise signed inequalities by a structural argument, or replace the switch thresholds by a direct structural fixed-pair theorem. The countercontrol rules out simply increasing the original reverse \(8p\) score by \(1/9\). No source grade changes.
+
+## Paper-only improvement: the upper endpoint of the \((g,z)\) branch
+
+The finite certificate remains sufficient, but its upper endpoint for \((g,z)\) is no longer necessary. On original words with all of \(S\) before \(a\), inject \(g\prec z\) into \(z\prec g\) **in that same set of words**.
+
+- If \(r\prec g\), swap the positions of \(g,z\). The moved \(z\) has all of \(S\) and \(r\) by the old \(g\) position, and \(g\) moves later without crossing a successor because \(U(g)\subseteq B\), all after \(z\).
+- If \(g\prec r\), the four actual slots \(a,g,r,z\) are in that order. Refill them by \(r,z,a,g\). \(D(r)\subseteq A\subseteq S\), so \(r\) is eligible at the old \(a\) position. The moved \(z\) has \(S\) and \(r\). The moved \(a\) stays before \(h\) (which was after the old \(r\)) and before \(g\), hence before all its successors. \(g\) moves later, preserving even arbitrary extra predecessors, and still precedes all of \(B\). No other slots move in either mapping.
+
+Both maps have unique inverses, and the images are disjoint by the order of \(a,z\): the swap image has \(a\prec z\), while the four-slot image has \(z\prec a\). If \(R_a\) is the original mass where not all of \(S\) is before \(a\), it follows that
+\[
+\Pr(g\prec z)\le \frac{1+R_a}{2}\le \frac{1+M^2}{2}<\frac59 .
+\]
+This independently checked injection covers arbitrary permitted extra predecessors of \(g\). It does not prove \(W\ge1/3\Rightarrow\Pr(g\prec z)\ge1/3\); the lower endpoint is still the bearing analytic obligation in this branch.
