@@ -1328,3 +1328,13 @@ Frozen 085 `two_chain` phase 0/mode 0, zero-based `records[165].rows[6]`, cid166
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,777 / 129,695 (99.29219%)**, 231,568 aliases; structured finite **430 / 578**; unclassified **488 / 620**; total non-paper **918 / 1,198**. Denominator unchanged.
+
+### December 16 JST: width-five ord624 / cid165 r7, three-comparison paper proof (F → P)
+
+The [independently audited original-law proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/811e098f6189993c2bd72c50a62f19cf2713dec2/research/d9/D9_W4_W5_CID165_R7_ORD624_SIGNED_THREE_SCORE_PAPER_2026-12-16.md) retains `3([v≺u]+[R≺T]+[W≺R])-3` and proves total at least 507 for every genuine fixed complete exterior word. It counts the true T-before-b deletion group with both same-hole orders where allowed. For a genuine bare 13 first support, the auxiliary relation b<T does not preserve the native canonical choice; the proof handles its true late-b group separately rather than invoking the other reference on an invalid entrance. The 507 equality witness has 1,074 words and satisfies strict b-minority. The old 46 exterior flag checks no longer carry the proof.
+
+Frozen 085 `two_chain` phase 0/mode 0, `records[164].rows[6]`, cid165/r7, complete physical masks `(0,0,1,1,2,7,11,13)`, unique original reference `01234756`, colex `[[3,1],[11,1],[14,1]]`. Tagged canonical key and singleton alias-group SHA-256 `304bf39bdc22832162aaa93fcf62da8ac25d71e76951a4192889bb644c5c9cd8` / `9debeb9aaefc774614f154b25695d572da91f6e57ff44558670288fbbf2cba98`. V311 BIND204, all eight, `proof/small3-audit.md` L293 `624 363 46 0`. Independent source reconstruction matched this width's accepted V311 98-key / 126-alias net group (sorted position 53) and excluded prior paper intake. Neither the W11/T15 ord632 comparison domain nor the distinct references 618, 623 and 625 are counted again. This is one key and alias in this width only.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,778 / 129,695 (99.29296%)**, 231,569 aliases; structured finite **429 / 577**; unclassified **488 / 620**; total non-paper **917 / 1,197**. Denominator unchanged.
