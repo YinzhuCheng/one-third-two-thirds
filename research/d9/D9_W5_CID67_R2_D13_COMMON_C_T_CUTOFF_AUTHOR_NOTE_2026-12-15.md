@@ -1,6 +1,6 @@
 # W5 ord236: the genuine common c,t cutoff within the first-u,v branch
 
-**Independently reviewed subtheorem.** One complete original exterior word at a time. The first exterior label actually waits for both \(u,v\), and \(c,t\) have the same actual first exterior successor \(G\). The part of the first-\(u,v\) branch with different \(c,t\) cutoffs and the other first-support branches remain open in this note. No native grade is changed.
+**Independently reviewed subtheorem.** One complete original exterior word at a time. The first exterior label actually waits for both \(u,v\), and either \(c,t\) have the same actual first exterior successor or the companion orientation \(C_c<C_t<C_s\) holds. Other cutoff and first-support branches remain open in this note. No native grade is changed.
 
 ## Original score and true cutoff
 
@@ -58,3 +58,41 @@ since \(\ell\ge1\) and \(m\le5\). The other bands already have strictly larger m
 Appending complete masks \((13,159)\) gives a true common \(c,t\) cutoff in the fixed exterior \((8,9)\), with \(C_s=C_r=h+1\). The three actual bands (\(s\) early, \(r\) early but \(s\) late, both late) have (completion count, signed original total) \((2256,4524),(420,354),(168,132)\), hence \((2844,5010)\) in all. The true word \(0,2,3,8,1,7,4,9,5,6\) shows why a simple swap of \(t,s\) or \(c,r\) cannot settle the common-cutoff problem.
 
 The hard interval \(g<C_r<C_s\) also occurs in a true D9 continuation. Append complete masks \((13,159,35,77)\) and hold the actual exterior order \((8,9,10,11)\). Label 9 gives the common \(c,t\) cutoff; label 10 first waits for \(r\) and label 11 first waits for \(s\). Exact counting on this fixed word gives \(3348\) restorations and signed total \(5304\). The degree vector is \((2,7,5,5,9,8,7,7,8,5,8,7)\); the full poset has \(Z=58464\) and \(N(b\prec a)=18360\), although the subtheorem does not require this strict minority premise. Both calibrations retain every true original restoration multiplicity. No cutoff sign table is used above.
+
+## Independently signed companion: \(C_c<C_t<C_s\)
+
+Here the first exterior still waits for both \(u,v\), but the \(c\)-cutoff is strictly before \(G\), which is now defined to be the actual \(t\)-cutoff. Assume \(G\) is strictly before the \(s\)-cutoff. No order between \(C_r\) and these cutoffs is imposed. This extension still concerns one fixed genuine whole exterior at a time.
+
+The \(u,v\) involution and the reduction to the sum of \(A-5/6\) above are unchanged. If \(s\) is early (before \(G\)), the zero-to-two involution swapping \(s,t\) is still legal in its stated direction, leaves the actual location of \(c\) fixed, and preserves whether \(r\) is early. Thus both bands with early \(s\) have mean at least one.
+
+In the \(r\)-early, \(s\)-late band freeze the same four actual slots \(b,c,t,r\). The only zero-hit orders are \(btcr,tbcr\). If only the former is possible, restore \(brct\): \(c\) stays in the third slot, so its earlier cutoff is not crossed. If \(tbcr\) is possible, all eight orders above are possible except potentially
+\[
+brtc,\quad btrc,\quad tbrc.
+\]
+These are precisely the three orders with \(c\) in slot four, each has one hit, and either all survive or none survives. Indeed \(tbcr\) verifies the first slot is after \(a,u,v\), the second slot is before \(b\)'s cutoff, the third slot is before \(c\)'s cutoff, and the fourth is before both \(r\)'s cutoff and \(G\). No other order among the eight can violate a real constraint. The shortened group has two zeros, two ones and a two, so the mean is at least \(4/5\). If neither zero is possible there is no loss. The entire band therefore has a deficit on \(A-5/6\) of at most \(1/30\) per completion.
+
+Delete \(r,s\) and write \(\omega=E+a,b,u,v,c,t\). All six heads are before \(G\). In the double-late band the three-slot restoration \(b,c,t\) is still legal whenever any is: \(c\) moves no later, \(b\) no later, and \(t\) stays before its true \(G\). Hence \([c\prec t]\) has mean at least \(1/3\), as before. Write \(g\) for the index of \(G\), \(m=C_s-g\), and let \(L_r,L_s\) count the respective legal early holes (retaining any \(r\)-cutoff). There is a true exterior before \(G\), so \(m\le4\) and \(L_s\ge3\). Also \(L_r\ge1\), since the genuine \(r\)-cutoff, even if before \(G\), follows both \(a,b\). The two early hole sets are nested if \(C_r\ge g\) and need not be nested if \(C_r<g\); in all cases their product is a lower bound for the number of joint early restorations.
+
+If \(C_r\le g\), there is no double-late band. If \(C_s\le C_r\), it is nonnegative by the same late exchange as above. Either way the both-early credit alone is at least \(L_rL_s/6\), paying the \(r\)-early, \(s\)-late debit \(L_rm/30\) and leaving strict surplus.
+
+It remains \(g<C_r<C_s\). Put \(\ell=C_r-g\), so \(1\le\ell<m\le4\), and now \(L_r\ge2\), because \(c\) or \(t\) follows the later of \(a,b\). The genuine completion counts for both early, just \(s\) early, just \(r\) early and both late are respectively
+\[
+L_rL_s+\min(L_r,L_s),\quad L_s\ell,\quad L_rm,\quad \ell(m+1).
+\]
+The count of the late hit \(s\prec r\) is \(\ell(\ell+1)/2\). The first formula includes the additional order in each true shared hole. Sum the four band bounds with their actual weights, not necessarily wordwise in \(\omega\): the local grouped mean bounds are applied to the full band, and the exact size of each band is summed over \(\omega\). The remaining credit per \(\omega\) is at least
+\[
+\begin{split}
+&\frac{L_rL_s+\min(L_r,L_s)+\ell L_s}{6}
+-\frac{mL_r}{30}-\frac{\ell(m-\ell)}2\\
+&\qquad \ge \left(\frac12-\frac m{30}\right)L_r
+  +\frac{\min(L_r,3)}6 +\frac{\ell(1+\ell-m)}2
+\ge\frac43-\frac m{15}-1 \ge \frac1{15}.
+\end{split}
+\]
+Thus the original score is strictly positive on this entire orientation. The independent reviewer checked the three deleted permutations, the real same-hole count and shortest-case split, and recovered the same strict \(1/15\) bound.
+
+### Physical calibration for the companion orientation
+
+Append true complete masks \((13,19,159,479)\) and keep the complete exterior \(E=(8,9,10,11)\). Then \(C_c=2\), \(C_t=3\), \(C_s=4\), \(C_r=5\) (terminal). The full original count is \(41932\), with \(13952\) words starting at \(b\); the fixed exterior has \(6030\) completions and score \(11679\). The degree vector is \((2,6,5,5,7,9,7,6,7,8,5,3)\). The width is exactly five: \(c,r,s,t,8\) are an antichain and a five-chain cover is \((0,2,6,11),(3,7,10),(1,4,9),(5),(8)\). The true \(K_c\) keeps the actual mask-13 alternative and no smaller new support. In the subfiber with prefix \(0238\) or \(0328\) and the four slots \(\_\_\_\,9\,\_\,10,6,11\) for \(b,c,r,t\), exactly the five listed surviving orders occur on each prefix. The signed original total is \(-1\) over the ten words. This validates the \(4/5\) boundary without implying that the whole exterior is negative.
+
+The numerical worst pair \((\ell,m)=(1,4)\) is used only as a safe inequality. An exterior starting with support \(31\) can witness that pair in the wider first-\(u,v\) hypothesis, but is not claimed to witness a new literal 13 mask or another source key. This appendix does not treat the reversed cutoff orientation, first exteriors not waiting for both \(u,v\), or the whole native key.
