@@ -1348,3 +1348,13 @@ Frozen 085 phase 0/mode 0, cid145–148, complete original groups r1+r15: ord472
 Exact transfer: **+4 paper keys and +8 original aliases, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,782 / 129,695 (99.29604%)**, 231,577 aliases; structured finite **425 / 569**; unclassified **488 / 620**; total non-paper **913 / 1,189**. Denominator unchanged.
+
+### December 16 JST: width 5, cid223 six-reference key (F → P)
+
+The [independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ebe88483f6f5dd76b564ff3ea658c07c5532f630/research/d9/D9_CID223_THREE_ROOFS_SINGLE_CUTOFF_MATH_2026-12-16.md) keeps all six fixed original scores `3([v≺u]+[A≺B]+[B≺C])-3`, with the roof roles read separately from each original reference, and proves a total of at least 276 for every fixed genuine exterior word. It counts the first support that waits for c but not a with the true late-a multiplicity. The 276 equality example is in D9 and satisfies strict b-minority; the seven-hole zero and eight-hole negative examples are outside D9 and are not counted.
+
+Frozen 085 phase 0/mode 0, core masks `(0,0,1,1,2,15,15,15)`, normalized key `["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,15,15,15],0]]`. Complete references r2/r4/r5/r6/r7/r8 are ord805/807/808/809/810/811, not r1/r3 (which belong to another key). The V311 BIND records L248–253 and audit L337–342 each carry `168 36 20`; the 216 old flags and 120 subdivisions belong to the six references collectively and are not combined across widths. Independent source review matched this width's admitted V311 98-key / 126-alias net group, checked this key at one-based position 74, and anti-joined later original-reference paper intakes. Source snapshot `eeaded32079a80a2069e1eda3eb25a09f7611aa4`; tagged key / full alias-group SHA-256 `6dc218314742f739136e9e1ca5bab298d00e690bdcaafbd5a10bfdc932828b19` / `9ae909979c15c9f3fe6577c8aacde62f25b662a94815a44189da71919a54108e`.
+
+Exact transfer: **+1 paper key and +6 original aliases, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,783 / 129,695 (99.29681%)**, 231,583 aliases; structured finite **424 / 563**; unclassified **488 / 620**; total non-paper **912 / 1,183**. Denominator unchanged.
