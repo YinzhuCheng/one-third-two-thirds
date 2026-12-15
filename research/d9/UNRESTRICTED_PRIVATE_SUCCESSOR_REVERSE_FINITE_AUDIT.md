@@ -344,3 +344,14 @@ The bounds concern disjoint true heads except for this explicitly once-only cros
 
 
 **Independent splice check.** For the stated \(p>2/3,M<1/3\), first take the fixed \((x,a)\) if \(X\ge1/3\) by its original two-image upper bound \(X\le2/3\), including both endpoints. Otherwise \(X<1/3\). If \(W\ge1/3\), choose \((g,z)\) by its paper lower bound and paper upper bound. If \(W<1/3\) and both \(F,J\ge0\), the two independently checked rows yield both directions of \((r,b)\) strictly greater than \(1/3\). If \(W<1/3\) and a selector is negative, choose \((g,h)\), use the \(F<0\) lower bound when applicable and the \(J<0\) lower bound otherwise; the upper bound is \(G\le(1+W)/2<2/3\). Overlap when both selectors are negative is assigned to the \(F\) case but both select the same pair. No omitted boundary case and no dependence on the finite grid in this splice.
+
+
+## How forward and reverse compose, and the opposite \(x,z\) orientation
+
+The [forward proof](UNRESTRICTED_DOUBLE_BLOCKER_ONE_PRIVATE_SUCCESSOR_FIXED_DIRECTION.md) and the independently checked reverse splice share the same true model after translating the common-set notation at the top of this note. For \(p=\Pr(x\prec z)>2/3\), choose \(a,b\) if \(M=\Pr(a\prec b)\in[1/3,2/3]\); use the original-law forward proof with its signed one-coordinate estimate if \(M>2/3\); and use the reverse splice if \(M<1/3\). For \(p\in[1/3,2/3]\), simply take \(x,z\). Thus no restriction on the internal poset \(V\) is needed when an entry already gives \(p\ge1/3\).
+
+There is also a short direct extension to **all** orientations in the subdomain where \(V=D(x)\setminus D(z)\) is a true chain \(v_1<\cdots<v_k\). This last assertion is a root-checked elementary additional argument, separate from the independently signed reverse splice. Write \(v_{k+1}=x\) and \(q_i=\Pr(v_i\prec z)\). Every \(v_i\) is incomparable to \(z\): being below it contradicts the difference of predecessor sets, and being above it implies \(z<x\). On \(z\prec v_1\), exchanging the two labels is legal: \(D(v_1)\subseteq D(z)\) and every successor of \(z\) belongs to \(B\), waits for \(x\), hence was after \(v_1\). This gives \(q_1\ge1/2\). For adjacent labels in the chain with \(v_{k+1}\) included, the event \(v_i\prec z\prec v_{i+1}\) injects into \(v_{i+1}\prec z\) by exchanging \(z,v_{i+1}\). All prerequisites of \(v_{i+1}\) are in \(D(z)\) or are earlier chain labels, and every successor of \(z\) was after \(v_{i+1}\). Hence
+\[
+q_i=q_{i+1}+\Pr(v_i\prec z\prec v_{i+1})\le2q_{i+1}.
+\]
+If \(q_{k+1}=p<1/3\), choose the last fixed index \(i\) with \(q_i\ge1/3\). Then \(1/3\le q_i<2/3\), so \((v_i,z)\) is a fixed balanced pair. This is not a reduction of arbitrary posets to this true geometry, and does not treat \(p<1/3\) with arbitrary branching \(V\).
