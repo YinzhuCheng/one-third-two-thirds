@@ -1,6 +1,6 @@
 # Seven roofs in width four: the q183/q247 D9 reduction
 
-**Status.** Independently reviewed mathematics for the two displayed cores, including the comparable two-point branch. This note presents the reduction and its precise two-point interface, not a catalog grade edit. The detailed two-point proof is a separate component; no promotion is inferred from this note alone. The scope is the full original uniform extension law.
+**Status.** Independently reviewed mathematics for the two displayed cores, including the comparable two-point branch. This note presents the reduction and its precise two-point interface, not a catalog grade edit. The [detailed two-point proof](D9_W4_Q183_Q247_COMPARABLE_TWO_POINT_BRANCH.md) is a separate component; no promotion is inferred from this note alone. The scope is the full original uniform extension law.
 
 Let \(P\) have width four and maximum incomparability degree nine. Suppose an eleven-element ideal has complete zero-based predecessor masks
 \[
@@ -51,7 +51,7 @@ For \(k\ge3\), fix the remaining word after also deleting the chain. There are \
 
 ## Exact interface when \(k=2\)
 
-The comparable pair \(X<Y\) is above \(b,v\), incomparable with \(u,H\). Ordinary points wait for \(b,u,v,Y\). There is at most one \(C\parallel Y\), also above \(b,u,v\), with either \(X<C\) or \(X\parallel C\) (\(C<X\) would give \(u<X\)). The reviewed comparable-two-point lemma under exactly these hypotheses supplies \(p\delta_U+\delta_V>0\) with \(p\) fixed by the actual model.
+The comparable pair \(X<Y\) is above \(b,v\), incomparable with \(u,H\). Ordinary points wait for \(b,u,v,Y\). There is at most one \(C\parallel Y\), also above \(b,u,v\), with either \(X<C\) or \(X\parallel C\) (\(C<X\) would give \(u<X\)). The [reviewed comparable-two-point lemma](D9_W4_Q183_Q247_COMPARABLE_TWO_POINT_BRANCH.md) under exactly these hypotheses supplies \(p\delta_U+\delta_V>0\) with \(p\) fixed by the actual model.
 
 For traceability of that interface, let \(h=|H\cap D(C)|\) and let \(d\) be the minimum number of roof predecessors among ordinary points, with \(d=\infty\) if none. The price is \(5\) for an existing \(C\) with \(h\le1\), \(8\) otherwise if \(d\ge2\), and \(131/20\) otherwise if \(d=1\). If \(d=0\), fix a minimal ordinary point \(D\) waiting for no roof. Use \(27/4\) only if \(C\) exists with \(h\ge2\) and no ordinary point distinct from \(D\), incomparable with \(C\), waits for at most three roofs; otherwise use \(16/3\). The cases refer to \(P\), not to its extensions. In the late \(d=0\) payment the compulsory supporting gap pair for \(R=6\) is \((6,7)\), not \((6,6)\). The latter is optional.
 
