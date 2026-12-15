@@ -1,6 +1,6 @@
 # D9 原义务证据索引
 
-这是选题和接手用的导航，列出十七个已核对的整项义务，并单列不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。
+这是选题和接手用的导航，列出十八个已核对的整项义务，并单列不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。
 
 | 原义务（宽度及精确来源） | 数学覆盖、旧核及来源 | 接收证据 / 下一步 |
 | --- | --- | --- |
@@ -17,6 +17,7 @@
 | W5 **cid172/r6+r8（ord655/657）**，`two_chain` phase 0/mode 0、零基 `records[171].rows[5]` 与 `rows[7]`，真实原字分别为 `01235467`、`01235476`，同一规范键的两条完整别名。 | [保留原三项评分的完整纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dc3e9021c6a1e8a0877e71cc2cfc23ef81d048f3/research/d9/D9_W5_CID172_R6_R8_ORD655_657_SIGNED_FIXED_THREE_PAPER_2026-12-15.md)；按原字选两枚真屋顶的角色后，各保留真实外部截止，首支持 13 不强制 b 早出。同一对晚孔上的两批真词支付含晚 b 的损失。 | **W5 已接受 P**，[精确源核对及 F→P 接收](https://github.com/YinzhuCheng/one-third-two-thirds/blob/961d149d49d1109b485d89dea5d46cd04cd6fdd8/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1070-L1078)只计一键、两别名。V311 BIND 209/211 的旧有限判号 各 48 旗、三次细分退出；JSONL 全原分组与六字段旧组的两种摘要不生成第二键。未转计宽四。 |
 | W5 **cid165/r6（ord623）**，`two_chain` phase 0/mode 0，零基 `records[164].rows[5]`，原字 `01235476`，尾部真实掩码 11、13，colex `[[8,1],[13,1],[15,1]]`，一原别名。 | [共用原三项评分的全入口证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6af9b56b4f16ad6296c09c154e8ea48f8c0f0c24/research/d9/D9_W5_CID165_R6_ORD623_CID166_R6_ORD631_SIGNED_FIXED_THREE_PAPER_2026-12-15.md)。掩码 11 的屋顶可早于 u，按实际前驱重新计数；保留真晚 b、同孔顺序。既有 ord625 为同记录 r8 的四项评分，不是本键。 | **W5 已接受 P**，[批次正式接收](https://github.com/YinzhuCheng/one-third-two-thirds/blob/411250dc60328faf940d2681a3b086d93739661a/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1080-L1090)对此单独 F→P 一键一别名。V311 BIND 203、原验算 38 旗、无细分；不转计宽四。 |
 | W5 **cid166/r6（ord631）**，`two_chain` phase 0/mode 0，零基 `records[165].rows[5]`，原字 `01235476`，尾部真实掩码 11、15，colex `[[8,1],[12,1],[14,1]]`，一原别名。 | [与 ord623 共用的全入口纸笔稿](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6af9b56b4f16ad6296c09c154e8ea48f8c0f0c24/research/d9/D9_W5_CID165_R6_ORD623_CID166_R6_ORD631_SIGNED_FIXED_THREE_PAPER_2026-12-15.md)保留此键自己的顶点真实前驱和截止；首支持省略其他屋顶时，末掩码 15 还强制 b。相同原字、相同数学稿均不合并原键。 | **W5 已接受 P**，[同一批次对本键单独 F→P](https://github.com/YinzhuCheng/one-third-two-thirds/blob/411250dc60328faf940d2681a3b086d93739661a/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1080-L1090)，一键一别名。V311 BIND 205、原验算 32 旗、无细分；两单键合计 +2，不同于 cid172 的一键两别名。 |
+| W5 **cid166/r8（ord633）**，`two_chain` phase 0/mode 0，零基 `records[165].rows[7]`，原字 `01234567`，colex `[[1,1],[3,3],[6,3],[8,2],[11,2],[14,2]]`，一原别名。 | [保留原六项评分的全入口纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/68f08ab7068c1a51230c666618fffd79b2272090/research/d9/D9_W5_CID166_R8_ORD633_SIGNED_SIX_SCORE_PAPER_2026-12-15.md)，按首支持 15、19、39、75 的互斥真入口处理，允许屋顶的真实第六晚孔。不是同形但换参考的 ord631，也不借用 ord625 原四项评分。 | **W5 已接受 P**，[一键一别名正式接收](https://github.com/YinzhuCheng/one-third-two-thirds/blob/40a7ff44721a25a1ecadfe8c47e5e7065b36f220/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1092-L1100)。V315 Q8 第 145 项、held 255；独立规范键摘要 `961527b6e01e61d6ea5419c6495dbd7af8a95baac025e91caa1361c1e82d165a`，完整原别名摘要 `3199126d181e984d0e2f2ba3f4a99361c3e2f04c3d6cef48f7b0572530421c4e`。由宽五净 117/139 名单及后续接收排重，不转计宽四。 |
 
 cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/00238af40791c605e8e5fb42d51ad00d46081fca/research/d9/D9_W5_CID291_R3_SUPPORT103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)、[零例外（无 103）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/048a54c3871514e61518a4ccc508dfaeb824dd8f/research/d9/D9_W5_CID291_R3_NO103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)、[单例外（有 103）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dd92980cf8d17bf8dfc623a148d3aaee3b0e95c7/research/d9/D9_W5_CID291_R3_SUPPORT103_ONE_S_FREE_EXTERIOR_DRAFT_2026-12-15.md)及[单例外（无 103 且与 r 不可比）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/accfe1dae9abc3a90358497ba9cff953d568823c/research/d9/D9_W5_CID291_R3_NO103_ONE_INDEPENDENT_EXTERIOR_DRAFT_2026-12-15.md)为历史子域证据，不再界定整项验收范围。
 
@@ -75,9 +76,11 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 ### Early Prefixes §13.4：首条 type-d 的截止顺序
 
-对象：`seven/rows.txt` 首条 type-d 原评分的固定截止顺序；已独审，对任意非负段长。54/360 只是该行，旧底面的固定整数系数及上游仍承重。
+对象：`seven/rows.txt` 首条 type-d 原评分的固定截止顺序；已独审，对任意非负段长。120/360 只是该行，旧底面的固定整数系数及上游仍承重。
 
-共九头各六序，即**首条 type-d 原评分行 54/360**。33 个同型候选头、198 条中余 24 头的 144 条，另有 162 条非该前段。沿用的先前底面仍需精确核固定整数系数，该比例不代表整个 §13。上游、整行、检查文件和 D9 等级均未改。
+共计**首条 type-d 原评分行 120/360**：原同型 198 条内已证 84、余 114；另 162 条内已证 36、余 126。沿用的先前底面仍需精确核固定整数系数，该比例不代表整个 §13。上游、整行、检查文件和 D9 等级均未改。
+
+[原律附记 §7.21（已独审；两条逐词收紧桥）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e77d41ff1f804e771670e095c22a3f9649119a79/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1187)六个已有证明的前五截止顺序，各接 12 条完整原顺序；减掉 §7.20 已计六条，净增 66 条（原 198 条范围内 30，范围外 36）。第一桥只要求实际外点也等点 6，不删点且同一完整原词的评分不变；排除的词逐条为正，故不需新增判号矩，但仍需已签底面和原证明上游。第二桥要求真实点 5 到齐，尚未挂接完整原截止顺序，不再计数。
 
 [原律附记 §7.20（已独审；支持 95 的六尾序）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4d5f9273a9b0cef0e574d21bbbdbb2bae84e2207/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1139)第九个头为 1,3,2,4,5,7,6。将支持 95 收紧到 127，就是要求点 6 也先于对应外点；外点不删、评分不变，只舍掉部分原词。收紧后逐词落入已独审的旧 63 段为零的情形；舍掉的原词逐条为正，所以新增六序无需另核整数系数。同节另证“相对把 95 段取零”的最优分差，仍依赖固定整数矩，不是六序的绝对锐下界。截断在作者同机试验反而慢约 8.9%，不外推。六序只计一次；旧底面及上游不撤，不计 D9 升档。
 
