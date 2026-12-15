@@ -107,6 +107,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [原律附记 §7.27（已独审；一次前缀的三计数式降为一维）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/35e66c6a6b9cb9c4bcff380fdf9f5eb7365f637b/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1573)分别计真新增孔与旧孔的真实秩增，把 §7.26 的三变量系数表及六列补偿换为八个一维边界向量的有限整数核验。仍保留一维整数差分、零前缀、旧公共面及上游；不是纸笔去掉全部有限核，也不增整序。
 
+[原律附记 §7.28（已独审；零前缀的一个真尾窗口）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/44b8c7a6f46446e6d3d703c1dd308ef96c75636e/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1657)无更早外段、恰一枚 23、无 127、固定尾序 383→895 时，用四个实际底矩和一维整数边际替代多轴分片；允许任意枚 55，锐总分差为 183055376（不是逐词下界）。额外 23、出现 127 或其他尾序不在此结论内；保留这些有限计算与旧面／上游，不增整序。
+
 [原律附记 §7.23（已独审；55 整组补偿及六头两步迁移）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3ae10b33e280e7632c19fdbd014f3aec13644e93/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1273)固定同一真实外词：先补 5 的完整真下闭包，再给余下的支持 55 增加真前驱 4。两步排除集不交；后一步用同一删名尾内的整组补偿，允许单词为负。六头各六尾无重复，净增 36 条，全部在原首七域；不添新的承重判号矩，旧公共面及原上游仍承重。另一个真边界：早支持 23 可使 55→63 的增量为负；所给对照的两个完整原分都为正，不计新顺序。
 
 [原律附记 §7.22（已独审；八头接回各自已签公共面）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0141622aac124159ebf0dfdbf20295b29d4ae4dc/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1238)固定原外词和实名，仅给含 6、漏 5 的外点增加 5 及其全部真前驱，把支持 43、47 收紧到 63；保留词的原分不动，删去的原词按首枚违反新增要求的外点计一次，每词为正。八个头各六尾序，扣去 §7.12 已计六条，净增 42 条，全部在原 198 条内。本批不新增承重判号矩，仍依靠各自已签公共面及原上游。
