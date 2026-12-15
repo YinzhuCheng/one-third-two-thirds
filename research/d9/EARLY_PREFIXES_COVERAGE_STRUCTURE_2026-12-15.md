@@ -164,3 +164,23 @@ But \(h_8>h_7\) and the D9 midpoint bound is \(h_8\le6.75\). This argument depen
 For \(D(7)=\{1,2\}\), the already noted containment case applies: \(7\parallel8\), \(D(8)=\{1\}\subseteq D(7)\). The two earlier predecessors give \(h_7>17/3\), and [§8(16)](https://hexagonmath.org/pdf/2612.02085v1#page=22) implies \(h_8>(5/4)(17/3)-1.5/4+1/3=169/24>6.75\), even discarding the intervening-predecessor term.
 
 The **remaining** true shape is \(D(7)=\{2\}\), together with the previously proved \(8\parallel9,10\) and the ninth incomparable partner of 8 at a later label. In that shape there is no predecessor containment \(D(8)\subseteq D(7)\). Formula (18) has the original event \(B=\Pr(f(7)<f(1))\le\Pr(f(2)<f(1))<1/3\), but the coarse \(h_7>16/3\), \(h_1\le1.5\) and even the formal \(B=0\) endpoint give a lower bound starting at \(53/8<6.75\), not a contradiction. Closing this shape needs extra true-law information or a different comparison; no claim about its completion or the native catalog is made.
+
+
+**One saturated private successor: a fixed pair in the residual support.** Use the same true early-8 shape of [§4](https://hexagonmath.org/pdf/2612.02085v1#page=12), with \(D(7)=\{2\}\), \(D(8)=\{1\}\), the nine incomparable partners of 8, and the original-law input \(h_1\le1.5,\ \Pr(f(2)<f(1)),\Pr(f(8)<f(2))<1/3\). Do not assume the sign or strength of the comparison of 7 and 8. A structural sufficient condition is
+\[
+ U(7)=U(8)\mathbin{\dot\cup}\{w\},\qquad
+ s<w\quad\text{for every other point }s\parallel 8,\ s\ne w.
+\]
+Then \((7,8)\) is strictly balanced.
+
+For the exact two-way exchange, set \(A=\{f(7)<f(1)\}\), \(B=\{f(8)<f(2)\}\), \(C=\{f(w)<f(8)\}\). The blocked forward words are \(A\cup C\), the blocked reverse words are \(B\), whence
+\[
+ 2\Pr(f(7)<f(8))-1=\Pr(A\cup C)-\Pr(B).
+\]
+The relation \(U(7)\subseteq U(1)\) follows from \(1<8\) and \(1<3<w\). Thus in \(A\) one can swap 1 and 7: the swap crosses no successor of 7, and 2 stays before both swapped positions. Its injective image stays in \(\{f(2)<f(1)\}\) and is disjoint from \(A\), so \(\Pr(A)\le\Pr(f(2)<f(1))/2\).
+
+Freeze a genuine word after deleting 8. To contribute to \(C\), \(w\) must occur before every successor of 8 in that word. On such a word \(w\) is exactly at **actual rank** 10: it follows the other eight incomparable partners and also 1, and all other labels are successors of 8. There are \(11-r\) true slots for 8, where \(r=f(1)\) is unchanged on reinsertion; precisely one puts it after \(w\). Since 3,4,5 and \(w\) follow 1 in that ten-letter initial segment, \(1\le r\le6\). The pointwise chord bound \(1/(11-r)\le 1/10+(r-1)/50\), with zero contribution on the ineligible words, gives \(\Pr(C)\le11/100\) after averaging with the original projection weights. Hence the signed comparison lies strictly between \(-1/3\) and \(1/6+11/100=83/300<1/3\).
+
+For comparison, \(U(7)\subseteq U(8)\) supplies a different, one-sided exit under the strict counterexample assumptions. With all other order-polytope coordinates fixed, 7 and 8 are independently uniform on their respective true intervals. On \(f(1)<f(2)\) both ends of 8's interval are weakly to the left of the respective ends for 7. Thus the conditional \(7\)-before-\(8\) probability is at most \(1/2\). Averaging with the original fiber weights gives at most \((1+\Pr(f(2)<f(1)))/2<2/3\). This excludes the strict-majority branch, but alone does not assure both endpoints for a fixed comparison in a general poset.
+
+**Physical calibration.** The complete masks \((0,0,1,1,7,15,2,1,63,319,895,2047)\) have degrees \((2,4,4,5,4,3,8,9,2,2,1,0)\). Prefix/suffix ideal recurrence and direct original-word recursion independently give \(1205\) extensions, rank sums \((1600,2910,4170,4744,7380,7888,8020,8030,10062,11596,13130,14460)\), and \(N(7\text{ before }8)=605\). The true mean ranks therefore respect the displayed labeling. Here \(w=11\), \(U(7)=\{11,12\}\), \(U(8)=\{12\}\), and the counts of \(A,B,C,A\cap C\) are \(40,155,125,5\), respectively. This model realizes the residual geometry, not strict imbalance; it is a calibration for the new sufficient condition. When \(w\) does not wait for all other incomparable points of 8, the one post-\(w\) slot may turn into several. One then needs the actual earliest-successor cutoff and the number of eligible slots after each missed label; the preceding bound does not claim to cover that case.
