@@ -13,3 +13,32 @@ The four minimal marked ideals before \(F\) are 9, 11, 13, 15, with prefix pairs
 After \(F\) let \(a,b,d,c\) be the last true gaps of marks \(6,7,8,9\), with \(a\le4,\ b,d\le3,\ c\le5\). At the end of gap \(t=\min(a,b,d)\) at least one of \(6,7,8\) has occurred. Same-ideal and same-suffix contributions that can be removed by earlier tests on \(1,2,4,5\) are first replaced by their nonpositive part, then the earlier tests may be relaxed. The fixed recurrence is the same operator principle as for [second-exterior G11](D9_7D0C8B_G11_CUTOFF_SUMMATION_AUDIT_2026-12-15.md), but with these new prefix moments. No other branch's reserves enter the arithmetic.
 
 On a genuine held \(7,9\) tape, the 383 group pays its possible 95 debt from restoring \(5,8\); deleting them identifies the tape uniquely. A late 4/7 debt uses the 447 group only when 8 was already placed at the cut. In the other case 447 is available exactly once on the held \(6,9\) tape and combines with one \(8\prec6\) position against later 8 positions; cases are disjoint. Both same-slot orders are retained where legal. For \(t=0,1,2\) the lower-bound sum is decreasing in the number of true later 9 columns, yielding uniform lower bounds 2835, 2101, 11444 respectively. For \(t=3\), the surviving three coefficient groups alone give at least 37179. The proof retains fixed marked-ideal coefficients and elementary quadratic endpoints, not a sign table on true tail cutoff profiles. Other F-first masks and the whole native source obligation remain distinct.
+
+## New application of the same summation: first-exterior mask 13
+
+**Independent SIGN.** The same lower bound 2101 holds for first-exterior mask 13, i.e. \(D(F)=\{0,2,3\}\). The same four caps and fixed-exterior restriction apply: \(F\) misses all of \(6,7,8,9\). At a positive-cut stage at least one of these three marks \(6,7,8\) has been placed and hence so have both 1 and 2. Restrict the fixed initial moment \(f_I(s)=B_I+N_Is\) to actual ideals containing 13 rather than 9. Apply the same true-gap operator \(\Phi\), clipping only as before when a zero-gap state lacks one of \(1,2,4,5\); the occurrence and disjointness of genuine suffix tapes are unchanged. Adding \(F\) before the rest of the already fixed exterior word still preserves exactly the same original completions; the newly propagated marked ancestors are already before \(F\).
+
+For transparency, the following are the **changes from mask 9 to mask 13**, not recomputed signs over cutoffs. At \(t=0,1,2\) the original proof uses precisely the following named coefficients and shifts:
+ 
+| Fixed marked mask and shift | \(t=0\) | \(t=1\) | \(t=2\) |
+|---|---:|---:|---:|
+| 1023,0 | 275 | 2655 | 13897 |
+| 511,0 | 130 | 1160 | 5522 |
+| 447,0 | 33 | 203 | 846 |
+| 895,0 | −18 | 54 | 708 |
+| 383,0 | −42 | −52 | 162 |
+| 639,0 | 24 | 124 | 492 |
+| 127,0 | 24 | 100 | 368 |
+| 95,0 | 0 | 20 | 84 |
+| 319,0 | 24 | 100 | 368 |
+| 303,0 | 0 | 20 | 84 |
+| 767,0 | 163 | 1166 | 5012 |
+| 255,0 | 139 | 879 | 3354 |
+| 223,0 | 0 | 109 | 415 |
+| 191,0 | 99 | 531 | 1692 |
+| 159,0 | 23 | 104 | 285 |
+| 303,6 | 0 | 0 | 0 |
+| 191,6 | 9 | 70 | 275 |
+| 159,6 | 0 | 5 | 21 |
+
+For \(t=3\) the only used coefficients 1023,511,447 at zero shift rise by 52203,18856,2676 respectively. The two apparent exceptions in the earlier rows lie wholly in the paid late-7 sector: 895 only needs to be nonnegative (at \(t=0\) it is 3069), while 383 was used to cover at most 1680 from 95. In the new mask, 95 at zero shift is exactly zero and its shifted values are nonnegative, so no reserve at all is required. The remaining bounds of the earlier summation, point by point on genuine suffix tapes, are retained. Hence the full F-first 13 branch has the same strict \(2101\) bound. This uses a fixed moment identity, not an actual gap-profile sign check or a transfer from a second exterior. First masks 11 and 15, and whole-key closure, require separate attention.
