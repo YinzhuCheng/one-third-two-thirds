@@ -131,6 +131,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [§7.41 正式验收（330→360，净增 30 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/672a9bbe6d5feee0628f75ef6cf8429c85a4cad1/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3234-L3414)：用 151、159、183 三种实际外点的长度增量接回 §7.38 等已证基面。数学覆盖原剩余 34 条，其中 4 条已由 §7.40 接收，按原义务扣重。12 个新增负系数由对应真支持供体偿付；1,918 个访问前缀和 16 个精确补查供体仍承重，故仅闭合这一个评分行的有限替代，不改变其他评分行、原论文上游或 D9 指标。
 
+[§7.42 同一首行的统一锐界（已独审；不另计覆盖）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b48f8f2c72942ec84a8c85cd39a754638d106805/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3415-L3552)：每条完整真外词的原总分至少 2,333,279,964，唯一取等的实际非终外词是 31、63、383、随后七枚 895（规范顺序不唯一）。支持是外点累计真等待的核心实名集合；有七类支持的一阶长度差不总为正，任意阶混差的最小例外集有四种，各九元。仍依赖 1,675 个固定基础系数、71 个叶组和四个特支及旧上游；这是对同一范围的另一份结构化有限证明，不把两份覆盖相加，也未将首行纸笔化。
+
 [原律附记 §7.24（已独审；首个支持 23 的真锚点）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232d6f332b192c163b0feba94db42ab613b74faa/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1336)固定真实外词，按首枚支持 23 的实名在 4 前出现来定位排除词，同一原词只计一次。正性依赖 249 条固定骨架的整数矩及系数判号；按锚点直接计数与对完整组取差的两种算法逐项核对，故是**结构化有限**，不是纯纸笔。净增 36 条，补齐首七实名恰为 [7] 的范围；另一个完整原分旁证与这 36 条重叠，不另计。
 
 [原律附记 §7.25（已独审；只去掉高次前缀的后缀逐系数判号）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/157a1c2f7413f74c03fa6ecf2837fc053ae66493/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1412)前缀次数至少 2 时，改对每条固定实际后缀证明四个取值非负；用合法的跨 7 移位和同外孔交换 9、10 补偿，不要求各二项式系数非负。前缀固定整数计算、旧公共面及上游仍必需；该节未动一次和零次判号。没有新增整序或纯纸笔升档。
