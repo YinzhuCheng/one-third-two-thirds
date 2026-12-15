@@ -533,3 +533,45 @@ Here a present \(e\) truncates the leading \(A\)-run before it; in the all-left-
 All other \(k>0\) groups have their own nonnegative credit. Summing these disjoint packets and the strict nonempty \(k=0\) class proves the claimed bound without transferring any \(k=0\) reserve or equating projected probabilities.
 
 **Physical check and sharp method boundary.** Complete masks in raw labels are \((0,0,1,1,7,7,23,87,247,503,1015,11,2059,127,6159,6399,24575)\), with \(B=\{12,13\}\), \(e=14,f=15,g=16,H=\{17\}\). The omitted labels are \(9,10,11\), and all H assumptions hold. The first seven rank sums \((391386,694004,946248,1269009,1615866,2128854,2163082)\) strictly increase and are below the later minimum \(2181868\); maximum incomparable degree is nine. In \(21385\) genuine \(S\)-words there are \(700\) words with \(k=3,e\) late, \(f\) early, and \(392\) with \(k=3,e,f\) both early. The true original completion counts are \((\sum F,\sum G,\sum H')=(304232,101017,108106)\). For example the actual tail \(9,10,11,e,17\) after \(g\), with \(A\)-prefix word \(5,6,7,8\), gives exactly one late-\(e\) bad group and all four disjoint post-\(g\) \(f\)-gaps. This is a physical calibration, not a strict-imbalance example. For comparison, at \(k=4,e\) late the same packet arithmetic would have early-\(f\) excess \(19\) on \(20\) words, whereas each late-\(f\) receiver has conditional score \(u+6v=4\) and no credit at all. That is only a boundary of this payment, not a physical counterexample or a claim about four omissions.
+
+
+### 9.10. Current common mechanism: cut at the first fully (or nearly fully) waiting point
+
+**Independently checked.** This replaces the omission-by-omission proof *for the following geometry*; §§9.6–9.9 remain as historical proofs and calibrations, not inputs to this bound. Keep \(A\) of size seven, the two-point chain \(B\), and \(X=A\cup\{e\}\), pointwise incomparable with \(B\). In the auxiliary poset \(S\), \(e\) has only \(A\)-predecessors. The label \(f\) waits the two \(B\) points and no \(X\), and \(f\parallel g\); \(g\) waits both \(B\)'s and is the sole other potentially partial point at the cutoff. For a tier \(k\in\{0,1,2\}\), require each remaining common point in \(H\) to wait \(B,f\) and at least \(7-k\) actual \(A\) labels, and require \(g\) to wait at least \(k+1\) actual \(X\) labels. The omitted \(A\) sets of distinct \(H\) points may differ. In the saturated D9 setting, \(H\) follows \(f\) automatically: \(f\) spends its incomparable budget on the eight \(X\) labels and \(g\), and any \(H<f\) would imply that \(f\) waits a true \(A\)-point. No other restrictions on the \(e,g\) relations of \(H\) are needed.
+
+Then the original leading \(A\)- and \(B\)-run expectations in uniform \(S\) satisfy
+\[
+ \boxed{u+\frac{24}{5}v<\frac{18}{5}.}
+\]
+The original comparison consequences [§5.3, from the unchanged \(F,G,H'\)](https://hexagonmath.org/pdf/2612.02085v1#page=17) require \(u>2+3l,\ 3v>1+4l\) in a strict counterexample and hence contradict this. No fixed comparison outside that argument is asserted. The \(k=0\) tier imposes no limit on the number of original \(A\)'s missed by \(g\); the zero-support case for \(g\) is the independent delimiter case of §9.5.
+
+**The true cut.** Cut each \(S\)-word just before its first \(H\)-label, or at the end when \(H=\varnothing\). Freeze the *whole actual suffix* and the actual order of the left labels occurring before the cut; their set is determined by the suffix. The prefix contains \(B,f\) and at least \(7-k\) genuine \(A\)'s when \(H\ne\varnothing\), and may also contain \(e\). Thus the left word is made of actual \(A\) labels and possibly \(e\), with length \(n\in\{5,6,7,8\}\) and \(n\ge7-k\). There is no left-arm comparison with \(B,f\). In this geometry \(g\) cannot precede any left-arm point: an \(A\)-successor of \(g\) would be common, and \(g<e\) would force \(B<e\). Nor can a point of \(H\) precede \(g\), because it follows \(f\). If \(g\) is early, all its true \(X\)-predecessors are in the left word, so its last required left index \(d\) is at least \(k+1\). Thus when \(e<g\) and \(e\) is late this early carrier is empty. Genuine prerequisites of late \(A\) and \(e\), and the true late order of \(e,g,H\), are not erased or weakened. End-cut carriers have \(n=8\) and both \(f,g\) early, and use exactly the same formula.
+
+If \(i\) left points precede the second \(B\), there are \(i+1\) true positions of the first \(B\). Their mean leading left run is \(i/2\); the mean leading \(B\)-run is \(2\) for \(i=0\), and \(1/(i+1)\) otherwise. The actual \(A\)-run is bounded above by the left run; late \(A\)'s cannot affect this initial run because \(B\) is already before the cut. The prefix completion weight for each of those \(i+1\) choices is
+\[
+ W(i)=
+ \begin{cases}
+ n+1-i,&g\text{ late},\\
+ (n+2-i)(n+1-\max(i,d)),&g\text{ early}.
+ \end{cases}
+\]
+Indeed only \(f\) needs inserting when \(g\) is late. When \(g\) is early, its legal slots form a subinterval of the slots for \(f\), and their common slots have two true orders. This is why the score combines both \(f,g\) orders, rather than trying to pay each order separately.
+
+**A finite-length analytic sign.** Set \(N=\sum_i(i+1)W(i),\ U_2=\sum_i i(i+1)W(i),\ V=W(0)+\sum_i W(i)\), so the signed count initially using the whole left run is
+\[
+ Q=36N-5U_2-48V=\sum_i c_i W(i),\qquad
+ c_0=-60,\quad c_i=-5i^2+31i-12\quad(i>0).
+\]
+For paired insertion, \(Q(d+1)-Q(d)=-\sum_{i\le d}(n+2-i)c_i\). The latter partial sum starts negative, increases through the positive range \(1\le i\le5\), and if it decreases afterwards it is still positive at \(i=n-1\). Thus the sign changes of the first differences allow no interior minimum. With \(d_{\min}=\max(1,8-n)\), the only arithmetic needed is
+\[
+\begin{array}{c|r|r|r|r|r}
+ n&d_{\min}&Q\text{ (f only)}&Q(d_{\min})&Q(n)&\sum_{i\le n-1}(n+2-i)c_i\\\hline
+5&3&20&102&90&54\\
+6&2&84&190&148&160\\
+7&1&108&84&132&212\\
+8&1&48&240&-12&156
+\end{array}
+\]
+These are the displayed finite sums, not a table of exterior supports. At \(n=8\), \(e\) occurs in the left word. In paired insertion there are exactly two words with all eight left labels before both \(B\)'s: take \(i=8\), put the first \(B\) after the last left label, and use the two same-hole \(f,g\) orders. Each loses at least one unit when changing the left run to the actual \(A\)-run, so the true scaled score gains at least \(20\). The last row is therefore positive as well. Averaging each genuinely positive carrier with its actual cardinality proves the assertion.
+
+**Physical check and remaining limits.** The complete raw masks \((0,0,1,1,7,7,23,87,247,503,1015,11,2059,255,6159,6271,32767)\) give \(A=5,\ldots,11,\ B=\{12,13\}, e=14,f=15,g=16,H=\{17\}\). The model is D9, and the strictly increasing original rank sums on the first seven labels are \((306352,543128,741720,994508,1265544,1680668,1693732)\), below the next smallest \(1701784\). The point \(g\) waits just 5,6,7 on \(A\). There are 240 genuine \(S\)-words with all four omitted \(A\)'s late after \(g\) and \(f\prec g\prec e\). The actual \((N,\sum U,\sum V)=(16720,28756,6032)\) give the original completion counts \((238124,78916,84976)\). This calibrates genuine four-omission geometry, not strict imbalance. At \(n=6,d=1\) the uncorrected paired score is \(-192\), and at \(n=4\) the \(f\)-only score is \(-50\); these are boundaries of the paper score, not claims of physically failed balance. No \(H\) with fewer than five true \(A\)-predecessors, or below-tier \(g\) support, is covered by the stated tiers. No original catalog grade changes.
