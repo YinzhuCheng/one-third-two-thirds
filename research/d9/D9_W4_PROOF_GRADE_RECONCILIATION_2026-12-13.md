@@ -888,3 +888,15 @@ Frozen 085 phase 0/mode 0, core masks `(0,0,1,1,2,15,15,15)`, normalized key `["
 Exact transfer: **+1 paper key and +6 original aliases, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **51,348 / 52,234 (98.30379%)**, 59,149 aliases; structured finite **284 / 345**; unclassified **602 / 744**; total non-paper **886 / 1,089**. Denominator unchanged.
+
+### December 16 JST: width 4, cid201 and cid212, two one-weaker-roof keys (F → P)
+
+The [independently audited common paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d4b0669b67d190f3c599dac304de34cbb4acca15/research/d9/D9_CID201_212_ONE_WEAKER_ROOF_MATH_2026-12-16.md) proves at least 429 per fixed genuine exterior word for C11 and at least 330 for B13. It retains each original score `3([v≺u]+[A≺B]+[B≺C])-3`, with roles taken from the original reference; the deleted-word contributions have independent paper proofs. Moving the weak 13 roof to C instead of B can produce total −54 in a genuine D9 exterior word, so that role assignment is not included. C11's 429 witness need not satisfy strict b-minority; B13's 330 witness does.
+
+Frozen 085 `two_chain` phase 0/mode 0, physical initial masks `(0,0,1,1,2)`. Complete cid201 r1/r4 are ord766/769, literal references `01234576`/`01234567`, physical and normalized roof masks `(11,15,15)`, colex `[[3,1],[12,1],[13,1]]`/`[[3,1],[10,1],[13,1]]`, and BIND/audit L234–235/L323–324. Complete cid212 r3 is ord787, literal reference `01234756`, physical roofs `(13,15,15)` but **normalized roofs `(15,13,15)`**, colex `[[3,1],[10,1],[12,1]]`, BIND/audit L241/L330. In each key the fixed tag has phase 0, initial reference `[0,1,2,3,4]`, and mode 0. The 112 old cutoff flags are 38+38+36 for these three references, not a total across widths.
+
+Both complete keys are in this width's original V311 98-key/126-alias net group (positions 48 and 72), independently reconstructed with its full pair of hashes. The later proof intakes were anti-joined as of freeze `2cb1b74af52c8cc8d3e5d86bd1924868d9eb7987`; in particular, the unrelated v_first cid769 is not ord769. Tagged two-key / three-alias group SHA-256 `3b93ea6a25db123347487dceb4b55a499edf3a0b2e73cf580b9cdd5652d0849f` / `d35859a7669af190431d021bd90ee921ea313525b221c0102f3802bb0720e421`.
+
+Exact transfer: **+2 paper keys and +3 original aliases, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **51,350 / 52,234 (98.30762%)**, 59,152 aliases; structured finite **282 / 342**; unclassified **602 / 744**; total non-paper **884 / 1,086**. Denominator unchanged.
