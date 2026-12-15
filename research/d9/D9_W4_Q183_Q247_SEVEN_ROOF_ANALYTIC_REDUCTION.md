@@ -56,3 +56,19 @@ The comparable pair \(X<Y\) is above \(b,v\), incomparable with \(u,H\). Ordinar
 For traceability of that interface, let \(h=|H\cap D(C)|\) and let \(d\) be the minimum number of roof predecessors among ordinary points, with \(d=\infty\) if none. The price is \(5\) for an existing \(C\) with \(h\le1\), \(8\) otherwise if \(d\ge2\), and \(131/20\) otherwise if \(d=1\). If \(d=0\), fix a minimal ordinary point \(D\) waiting for no roof. Use \(27/4\) only if \(C\) exists with \(h\ge2\) and no ordinary point distinct from \(D\), incomparable with \(C\), waits for at most three roofs; otherwise use \(16/3\). The cases refer to \(P\), not to its extensions. In the late \(d=0\) payment the compulsory supporting gap pair for \(R=6\) is \((6,7)\), not \((6,6)\). The latter is optional.
 
 This applies after the missing-\(b\) reduction and exhausts the genuine outside-order cases. In a no-balance proof only the two positive signed-score alternatives contradict the prescribed majority orders; the automorphism case supplies its own fixed balanced pair. Source mapping and catalog grading are separate.
+
+## Exact source correspondence (grade not asserted)
+
+The frozen 085 width-four index (52,234 data rows, SHA-256
+\(\texttt{277fbf60…30d64}\), see the [formal obligation ledger](D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md)) gives the following rows in one-based file order:
+
+| Reference | Row | Normalized last two masks |
+|---|---:|---|
+| cid1093/r1 | 51295 | 183,343 |
+| cid1100/r1 | 51304 | 247,343 |
+| cid1093/r2 | 51310 | 343,183 |
+| cid1100/r2 | 51311 | 343,247 |
+
+The normalized form is \(\texttt{["v_first",[0,[0,1,2,3],[0,0,1,1,7,7,23,39,87,i,j],0]]}\). All four are distinct singleton keys, not four aliases of fewer keys. The audit used the existing serialization convention (first reproduced on a prior source receipt). The tagged digest is \(\texttt{e957f83bc5037f6d38ce4138f7e81fe3161bef3d9dc6227e3095ca5f69fed028}\), grouped raw digest \(\texttt{803e1fcca05672f523420bec2be1098a266671775b11d9b2d305f77114d39593}\), and grouped with original prices \(\texttt{2d8550d2a36d53dcdfa3f91722b45faf8da57580fa4faf066c725ffe9d03e785}\).
+
+An earlier audit lists these as unclassified, but no current key-grade map bonded to the aggregate snapshot was located. Do not infer the four current grades from aggregate counts or promote them without a current map or a reproducible baseline and complete accepted key-delta chain. Source identity and the theorem's conditional coverage are now checked; the exact grading baseline is the remaining receipt blocker.
