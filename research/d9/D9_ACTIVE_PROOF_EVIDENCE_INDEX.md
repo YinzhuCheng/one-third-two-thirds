@@ -93,11 +93,13 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 ### Early Prefixes §13.4：共享系数生成
 
-对象：同一真实核心、原评分、固定实名尾序的共享系数；独审通过。仅替换支持 11 共同部分的差分取值办法，仍用固定整数计数与符号核验。
+对象：同一真实核心、原评分和固定实名尾序的系数。以下三个替换已独审：支持 11 的共同部分及门 9 的混合部分改用可复核的生成或下界，仍用固定整数计数与符号核验。
 
 [原律附记 §7.17（已独审；固定整数核仍在）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/86456a4da56dfba700e077683f859680f7f1d6d5/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L968) 在真正已出的实名理想上直接生成二项式系数，分别记严格非末占用、一次同孔伸长与一次末孔秩增，不先对段长逐点定标再做差分。仅替换支持 11 的共同部分；独立复算 4,757 个系数项，实名接续转移数 19,265→6,104 是操作计数，不是运行时间。首条评分行仍为 48/360；没有撤掉整数判号、整表或 D9 原键。
 
 [原律附记 §7.18（已独审；固定判号仍在）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4a45a9e13ee77b2a82dbbdb2b3d4c4e212cd3601/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1037)用两轮安全截断处理同一支持 11 的共同核：先识别需要保留的负项，再精确恢复相关输出。共有 350 个非零输出得到精确值，其余只取可证明的下界；接续实名的转移次数从 6,104 降到两轮合计 1,215，不是运行时间。仍须核准固定整数及已知负项的补偿；没有多覆盖任何截止顺序，首条评分行仍为 48/360，D9 原目录不变。
+
+[原律附记 §7.19（已独审；门 9 的真混合项）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9ec0bac5919ad9cd2122056dced97b233d2badd4/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1088)只处理两个实名支持都出现的系数：支持 9 真等点 1、4，支持 11 再真等点 2。两轮接续实名的转移数由 13,256 降至合计 4,775，不是运行时间；3,137 个非零输出精确，其余只取下界。段长总和至多 3 且两支持均出现时，已有保护覆盖全部所需前缀，不值得启用截断。固定判号仍承重，48/360 与 D9 等级均不变。
 
 [§7.16（独审；结构有限）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fbb9bc15fe637f53bf8d288648c0de6efe1e4a8f/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L923)再补两头十二序，按真实等待的实名集合顺序和正差分指标复用固定整数系数（同样多的前驱不一定相同）；把参数段取零不等于从给定真偏序删外点、再更改后续前驱。
 
