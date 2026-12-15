@@ -646,3 +646,39 @@ At \(r=8\) the corrected endpoint score \(P_8(d)\) is nonnegative, with equality
 The first identity is the nested partial sum from the lost \(g\)-slot per \(i\le d\), including the vanishing boundary carrier \(n=d\). These differences for \(P_2\) are \(2114,156,-1090,-1484,-1176,-516\); for the combined sum they are \(2320,528,-648,-1098,-958,-502\). Hence a minimum occurs at \(d=2\) or \(8\). The two endpoint values are \(1996,0\) for \(P_2\), and \(446,88\) for the combined sum. This uses only polynomial moment sums and the endpoint signs; no exterior shape or extension-word table is used. Recombine the complete \(X\)-words with their actual total extension counts.
 
 **Physical calibration.** Complete one-based raw masks \((0,0,1,1,7,7,23,119,87,503,1015,11,2059,2047,6159,16383,22623)\) give \(B=\{12,13\},e=14,f=15,g=16,H=17\). Here \(H\) waits exactly the two \(A\)'s 5,7 (and \(B,f\)), while \(g\) waits every \(X\) and is incomparable with \(H,f\). D9 holds; the first seven actual rank sums \((90516,160074,219219,298917,377394,480215,507483)\) strictly increase and lie below the later minimum \(507927\). The true complete left word \((5,7,6,8,9,10,11,14)\) has \(r=2,d=8\), with \((N,\sum U,\sum V)=(700,1238,267)\) and \(Q'=88\). Full original completion counts \((70317,23226,24939)\) were also checked by ideal recurrence. This illustrates the endpoint of the genuine combined cutoff family, not a strict counterexample. Neither several \(H\)'s nor \(r=1\) or \(d=1\) are covered, and no catalog grade changes.
+
+
+### 9.14. Two \(H\) labels with the same true \(X\)-support
+
+**Independently checked extension of the complete-\(X\) mechanism.** Keep the geometry of §9.13 but take two common labels \(h_1,h_2\), each waiting \(B,f\) and having the same complete \(X\)-predecessor set. Both that set and \(D(g)\cap X\) have size at least three. The \(H\)-labels can be genuinely ordered or incomparable. Fix their actual order in the word, writing \(h_1\) for the earlier label; any relation to \(g\) is read in the true poset, not from this fixed order. Then under uniform \(S\) the original \(A,B\) run means satisfy \(u+(14/3)v\le32/9\), enough to exclude the strict imbalance inequalities from [the original \(F,G,H'\) law](https://hexagonmath.org/pdf/2612.02085v1#page=17). This is a two-label result with equal \(X\)-support, not an arbitrary multi-\(H\) transfer.
+
+**True suffix multiplicities.** Fix the complete \(X\)-word. Let \(r\) be the common last required \(X\) index for \(h_1,h_2\), and \(d\) that for \(g\). Cut just before \(h_1\), with \(n\ge r\) left labels already present. Put \(m=9-n\), and \(\ell=9-\max(n,d)\). If \(g\) is early, it must have \(n\ge d\); the paired insertion prefix is exactly as in §9.13. All requirements of \(h_2\) in \(X\) are already met, so there are \(m\) true gaps for it in the fixed remaining left word. Denote the corrected §9.13 scores by \(Q_p(n,d)\) (zero when \(n<d\)) and \(Q_f(n)\). The early score is at least \(mQ_p(n,d)\).
+
+If \(g\) is late, the prefix has score at least \(Q_f(n)\) and its exact multiplier is
+\[
+ T(n,d)=
+ \begin{cases}
+ 0,& g<h_1,\\
+ \ell(\ell+1)/2,& g\parallel h_1,\ g<h_2,\\
+ (m+1)\ell,& g\parallel h_1,\ g\parallel h_2 .
+ \end{cases}
+\]
+No \(h_j<g\) is possible because \(f<h_j\) and \(f\parallel g\). In the middle case the \(\ell\) allowed \(g\) holes are a terminal subinterval of the \(m\) holes for \(h_2\); they allow successively \(\ell,\ell-1,\ldots,1\) placements of \(h_2\), with only \(g\) first allowed in a common hole. In the last case both orders in a common hole are counted. These formulas preserve all actual edges, whether the fixed \(H\)-order was forced or one of two legal choices. No multiplication of independent after-cut probabilities is involved.
+
+**Signed mixture.** Let \(P_r=\sum_{n=r}^8 mQ_p(n,d)\), and \(J_r\) be the appropriate late contribution \(\sum_{n=r}^8 T(n,d)Q_f(n)\). For each fixed \(d\ge3\), the relevant sums \(P_r+J_r\) have a minimum at \(r=3\) or \(8\): for the first case the paired terms have the same sign pattern as in §9.13; in the latter two cases the terms through \(n=4\) are nonpositive and those from \(n=5\) onward are nonnegative. For the only early small positive paired entry, \(n=d=4\), the contribution \(5\cdot26\) is smaller than the negative \(f\)-only contribution even with the smaller late multiplier \(\ell(\ell+1)/2\). At \(r=8\) every sum is nonnegative.
+
+At \(r=3\), first check the no-late case and the last, fully incomparable case. With \(C_n(d)=\sum_{i\le d}(n+2-i)c_i\) and \(c_i\) as in §9.13, their differences in \(d\) are respectively
+\[
+ \Delta P_3=-\sum_{n=d}^8(9-n)C_n(d),\qquad
+ \Delta(P_3+J_3)=\Delta P_3-\sum_{n=3}^d(10-n)Q_f(n).
+\]
+The five differences for \(d=3,\dots,7\) are \((1246,-2310,-3080,-2128,-756)\) and \((2408,-728,-1778,-1498,-738)\). Thus both minima are at a \(d\)-endpoint. The respective values at \(d=3,8\) are \((7028,0)\) and \((2520,186)\). These are moment differences of the exact shuffle weights, not counts of posets or an assumption of equally weighted carriers.
+
+For the middle true-edge pattern at \(r=3\), write \(J_3^{\rm middle},J_3^{\rm free}\) for its late score and that of the last case. Direct subtraction gives
+\[
+ J_3^{\rm middle}-\tfrac12J_3^{\rm free}
+ =-\frac{9-d}{2}\sum_{n=3}^{d-1}(d-n)Q_f(n)\ge0.
+\]
+The inner sum starts at zero at \(d=3\), has increments \((-166,-236,-180,-12,192)\), and ends at \(-402\) at \(d=8\); hence it is nonpositive throughout. Therefore the middle total is at least the average of the already nonnegative first and last totals. Recombining all fixed \(X\)-words and actual \(H\)-orders by their true extension cardinalities proves the claim.
+
+**Physical calibration.** Complete raw masks \((0,0,1,1,7,7,23,87,247,503,1015,11,2059,255,6159,6271,24575,90111)\) give \(B=\{12,13\},e=14,f=15,g=16\), and \(17<18\) the two \(H\)'s. Both wait precisely \(A\) on \(X\), and \(g\) is incomparable with both. This is D9, with first-seven original rank sums \((489688,868232,1186580,1589496,2025106,2692050,2710854)\) below the next smallest \(2713240\). Fixing the actual \(X\)-word \((5,6,7,8,9,10,11,14)\) gives \(r=7,d=3\): the exact \((N,\sum U,\sum V,Q')=(3110,5232,1176,6080)\) includes genuine words with \(g\) before, between, and after the two \(H\)'s. Full original completion counts \((380636,126038,136222)\) agree with ideal recurrence. This calibration is not strict imbalance. The present bound does not cover \(r=2\), \(d=2\), unequal supports, or more than two \(H\)'s; no catalog grade changes.
