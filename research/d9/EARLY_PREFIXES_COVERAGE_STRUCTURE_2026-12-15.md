@@ -232,3 +232,44 @@ For a true structural control in [§13.4](https://hexagonmath.org/pdf/2612.02085
  (1,2,3,4,5,7,9,6,10,8,11,12)
 \]
 admits the true single-label motion of 12 to immediately after 10. Yet the exterior word changes from \((11,12)\) to \((12,11)\), and the two roots have genuinely different left cutoffs: 6 lies between 9 and 10 and is a predecessor only of 10. The paper's \(1500F\) changes from \(-7685521\) to \(-7442521\), because this move increases only the named rank of 8 by one and changes no comparison indicator. Both individual scores are negative. This is a control to the *transfer assumptions*, not a negative full exterior sum or a strict-majority counterexample. It shows exactly why legality of a single move does not certify a nonnegative recipient. A transfer to this score must either hold the exterior projection fixed, or budget two exterior families jointly, and separately handle the left-cutoff split at 6 and the rank terms.
+
+
+## 9. §5.5 in D9: two real common releases by the second side choice
+
+**Scope.** Use the [Early prefixes §5.3–5.5 hypotheses](https://hexagonmath.org/pdf/2612.02085v1#page=17): the only minima are 1,2, the only complete predecessor sets \(\{1\}\) occur at 3,4, there are no complete codes 2 or 3, and the mean-rank prefix is \((0,0,1,1,7,7,23)\). Impose D9. Put \(S=P\setminus[4]\), and let \(A,B,C\) be its points above 3 only, above 4 only, or above both, respectively. Take \(C\cap\min S=\varnothing\). The new, deterministic condition is:
+
+> For every legal two-letter prefix of \(S\) whose letters \(a,a'\) both belong to \(A\), there are at least two different \(c\in C\) with \(D_S(c)\subseteq\{a,a'\}\).
+
+The two \(c\)'s can depend on this true prefix; no *comparison* depends on it. This condition does not require a unique minimum in either side and allows both common releases to wait for the second point. Under it the genuine strict-counterexample branch is empty.
+
+**Keep the two probability laws separate.** On the uniformly sampled \(S\)-word write \(U,V,L\) for the initial lengths that avoid successors of 4,3,2, and \(u,v,l\) for their expectations. These auxiliary means are not means under the original projected law. In §5.3, for \(A_0=\min(U,L),B_0=\min(V,L)\), the original completion counts are
+\[
+\begin{aligned}
+ F&=8+3(U+V)+2L+(U+V)L+A_0+B_0,\\
+ G&=3+U+2L+UL+A_0+B_0L-\tbinom{B_0}{2},\\
+ H'&=4+3V+L+VL+B_0.
+\end{aligned}
+\]
+In particular \(\Pr_P(3\prec2)=\mathbb E_S G/\mathbb E_S F\) and \(\Pr_P(4\prec3)=\mathbb E_S H'/\mathbb E_S F\). The source deduction from \(3\mathbb E_S G<\mathbb E_S F\) and \(3\mathbb E_S H'<\mathbb E_S F\) gives \(u>2+3l\) and \(3v>1+4l\). We use the weaker \(u>2,v>1/3\), not a new deduction with \(L\) set to zero. This is the same original weighting as in the [frozen original-law addendum, §3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/eef6b5a3c53a468f5913faf54eb00cd85b0b1b1d/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#3-%C2%A75-%E7%9A%84-b0%E6%99%9A%E5%AD%90%E7%95%8C%E6%97%A9%E5%87%BA%E5%85%B1%E5%90%8C%E7%82%B9%E5%8F%8A%E4%B8%80%E4%B8%AA%E5%9B%BA%E5%AE%9A%E5%AF%B9%E8%AF%95%E7%82%BC).
+
+**Proof.** Let \(\alpha,\beta\) be the probabilities in uniform \(S\) that the first point belongs to \(A,B\). They sum to one. The original first-probability monotonicity retains total hazard at least \(\beta\) for the initial \(B\) minima along every genuine pure \(A\) prefix; the dual statement for a pure \(B\) run gives \(v\le\beta/(1-\beta)\). Hence \(\beta>1/4,\ \alpha<3/4\). This uses the uniform conditional *tail* of a fixed legal prefix, not the uniform law on arbitrary erased words.
+
+After two successive \(A\)'s, the two released common points remain available until the run stops. A currently available point in a D9 conditional tail has conditional first probability at least \(1/10\): erasing it gives at most ten legal holes per true word, and each erased word has exactly one restoration with it first. Thus the common releases and the retained \(B\) minima give a disjoint stopping probability at least \(\beta+1/5\) at every such prefix. Consequently
+\[
+ u\le\alpha+\frac{\Pr_S(U\ge2)}{\beta+1/5}
+ \le\alpha+\frac{\alpha^2}{\beta+1/5}
+ <\frac34+\frac{9/16}{9/20}=2.
+\]
+The middle bound uses the earlier one-step \(A\) continuation probability at most \(\alpha\), not independence. This contradicts the needed \(u>2\). Thus the two original fixed reverse-direction comparisons cannot both be \(<1/3\) in this true subdomain of the strict-counterexample setup; we need not claim that one specified pair is always balanced in arbitrary orders.
+
+A more precise boundary datum is the genuine second-step event \(E_j\) that \(U\ge2\) and exactly \(j\) members of \(C\) are already available then. The same argument gives
+\[
+ u\le \alpha+\sum_{j\ge0}\frac{\Pr_S(E_j)}{\beta+j/10}.
+\]
+Indeed, the released labels in each such prefix persist on continuation so the geometric estimate is conditional on that very prefix. This identifies a second-step statistic one can retain for partial coverage; the proof does not control \(\Pr_S(E_0)+\Pr_S(E_1)\) in the general case.
+
+**Physical calibration with \(L>0\).** Complete one-based masks are
+\[
+ (0,0,1,1,7,7,23,9,63,63,95,95).
+\]
+Here \(A=\{5,6,7\}\) with \(5<7\), \(B=\{8\}\), and \(C=\{9,10,11,12\}\). The pure \(A\) two-letter sets \(\{5,6\}\), \(\{5,7\}\) release respectively \(\{9,10\}\), \(\{11,12\}\), and no one-letter prefix can release a common point. The full degrees are \((1,4,3,5,3,6,5,9,5,5,5,5)\); the original first seven rank sums are strictly increasing, \((18240,33720,42840,59160,73480,88040,102600)\), all below the later sums. The genuine \(S\)-law has \(960\) words, \(u=2,\ v=l=1/8\), with \(L=1\) precisely when 8 is first. Summing the true completion formulas gives \((\sum F,\sum G,\sum H')=(14280,5160,4560)\), also recovered by original ideal recurrence; in particular \(\Pr_P(3\prec2)=43/119\). This calibration meets the structural assumptions, not strict majority imbalance. No \(\texttt{post.txt}\) replay, full §5 closure, catalog change, or independent proof grade is claimed.
