@@ -291,3 +291,53 @@ i;\quad ri,bi;\quad rbi,bri,rxi;\quad brxi,rbxi,rxbi.
 The \(i\) main tail is \(\gamma_1\). Sum \(ri,bi\) using \(\gamma_0+12,\alpha_1-36\) (these are per-word offsets) to obtain \(L=(178,178,132,110,10)\). Add \(rbi,bri\) using \(\alpha_0+15,\alpha_0-36\) to obtain \(K'=(90,90,30,59,10)\). The absolute \(x\)-rank is measured from the same one-fork group start, not from each shortened head: first \(x\) is rank 3 after \(ri,bi\) and rank 4 after \(rbi,bri\). Both sign runs are \(+--++\) with first row \((16,16,30,33)\), so the actual suffix is nonnegative. A fork upper bound of only 1,2,3 admits \(\gamma_1,\gamma_1+L,\gamma_1+K'\), respectively, plus any nonnegative \(rxi\). At upper bound 4, \(rxbi\) is nonnegative. If the loss \(brxi=(-138,-138,-92)\) is feasible, so is \(rbxi=(15,15,10)\) and \(x\) is legal by rank 3. Thus \(\gamma_1,K'\) can both be taken in full, with combined net vector \((5,5,0,161,12,-8)\), whose prefix sums are all positive. No other fibers supply these payments.
 
 The case distinctions, offsets, fixed moments, rank cutoffs and no-double-use claims were independently checked. Adding the raw original bags proves the row for every genuine allowed external relation. With \(F\ge0,\ p>2/3,\ X,M<1/3,\ R\le M^2\), it implies \(D_0>1/3\). This replaces this one row's finite sign check.
+
+
+## \((r,b)\), second direction when \(J\ge0\): independently checked paper row
+
+With \(E_0=\Pr(b\prec r,\ \text{at least one of }r,b\text{ after last }A)\), the original row is
+\[
+95(3E_0-1)-3J+280C_1+155C_2+18C_3+113C_4\ge0.
+\]
+The following proof uses original-word sums. Cut after the last \(A\); freeze its prefix, all external labels, and the union of active slots. The tracked score is
+\[
+331+285[E_0]-240[V_0]-30[K]+180[W]
+-840[x\prec z]+465[x\prec a]-59[a\prec b]+339[R].
+\]
+Keep actual \(i,j\) upper bounds, \(x,g\) lower bounds and optional \(j<g\). Frozen left \(g\) retains its original events. Past a fixed outside \(B\) point, the virtual late \(g\) must use \(W=0\); it is not moved before \(B\).
+
+**Fixed moments.** After both forks, \(\alpha,\beta,\gamma\) have \(a,b\) states “only \(a\), only \(b\), both”, respectively. The flag \(R\) is zero except the already-early-\(a\) \(\beta\) case, where \(R=M=1\); retain actual \(M\) in \(\gamma\). An originally-left \(r\) needs no offset; if \(b\) is left and \(r\) has appeared, dropping \(+45\) is safe. When both were right, use \(-\) for \(r\) already before \(b\) (subtract 30 per word) and \(+\) for \(b\) already before \(r\) (add 255). Subscript \(r\) retains \(r\): \(\alpha_r\) has \(b\) on the left, \(\alpha_r^*\) has \(b\) already out on the right. Cumulative totals by the \(s\) last permitted \(g\) slots follow; after the semicolon is the first \(x\)-rank part, with parentheses for \(x\) preceding an earlier \(a\).
+\[
+\begin{array}{c|l|l}
+\alpha&308,616,532,385&-132,-264,-352\\
+\beta&688,1376,2784,4912,7040&-687,-1374,-1881,-2028\ (708,1416,2304,3552)\\
+\gamma&900,1800,2604,3008,2424&-588,-1176,-1316,-1085\\
+\alpha_-&68,136,-128,-365&-222,-444,-592\\
+\beta_-&448,896,2064,3952,5840&-777,-1554,-2151,-2388\ (618,1236,2034,3192)\\
+\gamma_-&0,0,84,8,-816&-828,-1656,-1976,-1835\\
+\alpha_+&2348,4696,6142,6760&633,1266,1688\\
+\alpha_r&116,232,46,22,10&\\
+\alpha_r^*&2426,4852,6556,7792,8410&\\
+\beta_r&1366,2732,4998,8344,11690,15036&\\
+\gamma_r&63,126,451,1228,639,256&
+\end{array}
+\]
+For rechecking, permute the active \(x,a,b\), append \(h\), insert \(z\), then insert \(r\) if active before both \(x,z\). Insert \(g\) in slot \(k>\operatorname{pos}(a)\), adding \(180[k\le\max(\operatorname{pos}(x),\operatorname{pos}(b))]\) to the score without \(W\). Previously seen labels have position zero. The actual \(x\) rank is its bottom rank plus one if \(g\) is inserted before it. Six branch/order types have rank signs \(--++,-+++,---++\) for \(\alpha,\beta,\gamma\) and their minus variants; zero signs are allowed. The possibly negative minus tails need their first \(x\)-rank still present. \(\beta_r,\gamma_r\) have signs \(-+++,---++\) after discarding an identically zero first row; \(\alpha_r,\alpha_r^*\) have \(+?++\), and excluding the first admissible rank costs at most 8, or \(633,1266,1688\) for \(\alpha_r^*\), still leaving nonnegative totals. Positive undebited tails remain nonnegative under true \(x\) cutoff.
+
+**Early \(g\).** The fixed-early \(g\) totals for \(\beta,\beta_-,\beta_r\) are \(2128,1888,3346\) with possible first-\(x\) losses at most \(147,237,237\). The negative active early-\(g\) head is precisely the potentially negative type \(a\prec x\prec j,\ g\prec j\). Remove \(x,g\) from that head. Its first new tail slot is the **old \(j\)'s preceding active slot**, no earlier than either erased slot; both real lower bounds are open. For a fixed payer there are at most three such insertions of \(x,g\), since \(a\prec g,\ i\prec a,\ r\prec x\). The loss is at most \(441\) for a \(\beta\) payer or \(711\) for \(\beta_-\), only when \(s\ge5\); totals then are \(7040,5840\). After pairing the possible \(xj\) and early-\(g\) loss, the \(\beta_-\) minimum for \(s=1,2,3,\ge4\) is \(-329,-658,-87,0\) or better. The ordinary \(\beta\) combination is nonnegative. No such charge exists if \(j<g\).
+
+**Ordinary head.** When \(r\) is left, a lone \(i\) with \(b\) out pays \(xi\) from \(\alpha\); with \(b\) in, \(b\)-first reduces to the preceding case and \(i\)'s \(\gamma\) pays \(xi,xbi\). A lone \(j\) uses the \(\beta\) rule if \(a\) is out, otherwise first \(a\) reduces to it and \(j\)'s \(\gamma\) pays \(xj\); \(xaj\) is positive. For two live forks first \(i,j\) reduce separately if \(x\) cannot be first. If \(x\) can be first, \(i,j\) both have upper bound at least two and \(ij,ji\) are both real payers. When \(i\) can reach three, \(jbi\) pays at most two \(\gamma\)-first losses and three \(\alpha\)-first losses; when \(j\) can reach three, \(iaj\) pays two \(\gamma\)-first losses. If \(iaxj\) is feasible, then \(ixaj,xiaj\) are both feasible positive corrections, paying its loss at most 2028. Early \(g\) is debited at most once to the relevant \(\beta\) head. The signed bound
+\[
+2\gamma+\min(0,\alpha-2|\gamma_{\rm first}|-3|\alpha_{\rm first}|)
++\min(0,\beta-2|\gamma_{\rm first}|-441[s\ge5])
+\]
+is 48,96 for \(s=1,2\) and positive thereafter. When \(r\) is right but \(b\) left only \(i\) can be missing: \(i\)-first gives \(\alpha_r\), \(r\)-first reduces to the prior case.
+
+**Both \(r,b\) right.** First split the true fork orders. If a fork is left, delete its letter from the heads below and deduplicate. With lone \(j\) and \(a\) left, \(j\)'s \(\beta_r\) pays the \(rj\) combined \(\beta_-\) head; a real debt gives all the indicated \(x\) positions.
+
+- Order \(ji\): \(ji\) gives \(\gamma_r\). If \(i\) admits slot 3, \(jbi\) gives \(\alpha_r^*\) with at most two \(\gamma_-\) debts \(jri,rji\). If \(i\) admits slot 4, \(jbri\) gives \(\alpha_+\), at most two \(\alpha_-\) full debts and three \(\gamma_-\)-first debts. With slot 5, \(jbrxi\) is positive and at most five \(\alpha_-\)-first debts occur. Availability of these debts admits the true \(x\) positions of \(jbi,jbri\). With \(i\) only to slot 3 the available \(\alpha_r^*\) covers \(2\cdot816\); with slot 4, the minimum for \(s=1,2\) is \(2426+2348-3\cdot828-5\cdot222=1180\) per column. For \(s\ge3\) the remainder is at least \(6556+6142-2\cdot816-2\cdot365-3\cdot1976-5\cdot592=1448\).
+- Order \(ij\): \(ij\) gives \(\gamma_r\). If \(j\) reaches 3 then \(iaj\) gives \(\beta_r\), with at most two \(\gamma_-\) debts. At slot 4 at most \(m\le3\) combined \(\beta_-\) heads \(iarj,iraj,riaj\) and \(n\le m\) first-\(x\) \(\gamma_-\) heads \(irxj,rixj,rxij\) occur. If \(i\) only reaches slot one, only \(irxj\) is possible; if \(i\) was frozen, dedup leaves \(n\le1\). At slot 5 each of the latter heads permits inserting \(a\) just before \(j\), giving distinct positive \(x\prec a\) corrections. With a genuine debt, \(x\) is open by slot 4. For \(s\ge4\) we have \(\beta_r\ge8344>2\cdot816+3\cdot1976\). For \(s=3\), slot-4 \(\beta_-\) pays \(1976\) by \(2064\); at slot 5 the \(2034\) corrections leave at most \(3\cdot87\). For \(s=1,2\), at slot 4 the first-\(x\) net losses total at most \(3(828-448)=1140<1366\). At slot 5 the starting amount is \(63+1366-329m-(828-618)n\), nonnegative for \(n\le2\). The possible loss of 188 per column requires \(n=3\), and therefore **the actual head \(rxij\)**. This requires \(x\) open by slot two, \(i\) reaching three, \(j\) reaching five: the opposite-order head \(jbi\) really exists, its earliest tail \(x\) is at absolute slot five, and the last \(s\) possible \(g\) slots are identical. The previously proved \(ji\) net budget is at least 1180 per column (at least 2426 if \(i\) only reaches three), after paying its own debts. Use 188 of that one surplus, with no repeated receiver.
+
+The bounds concern disjoint true heads except for this explicitly once-only cross-order payment. All fixed moments, virtual-slot conventions and contested payments were independently checked. Original-word averaging proves the row. Thus \(E_0>1/3\) for \(J\ge0,p>2/3,X,M<1/3,R\le M^2\).
+
+**Integration.** With the separately signed \(W\ge1/3\) exit for \((g,z)\), the \(F<0\) or \(J<0\) exits for \((g,h)\), and the two now-signed directions of \((r,b)\) when \(F,J\ge0\), the full original reverse certificate has a paper replacement. This refers to the stated one-private-successor structure, not D9 grade admission or a coverage theorem for arbitrary finite posets.
