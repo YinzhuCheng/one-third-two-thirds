@@ -403,6 +403,13 @@ Use the exceptional-\(e\), two-point \(B\) geometry of §9.2, with \(X=A\cup\{e\
 
 **A genuine delimiter with an unbounded partial tail (independently checked).** If there is no such \(g\), put \(f\) at the end of the right arm \(B\cup\{f\}\). This entire three-point arm is incomparable with \(X\), and all remaining common points wait the entire arm, even if they do not wait \(X\). The signed private-side prefix lemma of §9.2 gives \(u'\le8/4=2\), contradicting the original requirement \(u>2+3l\), since \(u\le u'\). If exceptional \(g\) exists but also has zero \(X\) support, it too has spent all nine incomparable slots on \(X\cup\{f\}\). No other common label can be before \(g\): that label is above \(f\) and would force \(f<g\). Thus every remaining common point is above both \(f,g\). The same argument applies to the four-point right arm \(B\cup\{f,g\}\) and gives \(u'\le8/5\). The arm lemma fixes each genuine arm word; it does not require that this four-point arm be a chain.
 
+**Exact remaining two-state interface (independently checked).** When \(g\) exists, put \(H=C'\setminus\{f,g\}\), fix the true \(X\)- and \(H\)-words, and cut just after \(f\). Both \(B\) labels precede \(f\), and no \(H\) label does. Let \(q\) be the number of \(X\) labels that precede \(f\), \(\sigma=[g\prec f]\), and \(d\) the last \(X\)-predecessor index of \(g\) in the fixed word. The true prefix multiplicities ending at \(f\) are
+\[
+ P_0(q)=\binom{q+2}{2},\qquad
+ P_1(q)=\sum_{i=0}^{q}(i+1)(q+1-\max(i,d))_+ .
+\]
+For the second expression \(i\) is the number of \(X\) labels before the second \(B\); the \(i+1\) positions of the first \(B\) are independent of the legal \(g\)-slots before \(f\). Let \(T_\sigma(q)\) be the true suffix count on the remaining \(X\)-word, the fixed \(H\)-word, and \(g\) if still absent. It depends only on the displayed state and fixed words, not on how the true prefix was interleaved. Each \(T_\sigma\) is nonincreasing in \(q\) by prepending the next \(X\) label; when \(q\ge d\), prepending the now available \(g\) to a suffix gives \(T_0(q)\ge T_1(q)\). Consequently the exact masses are \(P_\sigma(q)T_\sigma(q)\). These are not interchangeably \(\sigma\)-free. For example, when \(\sigma=0\) the conditional means are \(u'=q/3,\ v=2/(q+1)\), so a pointwise score \(u'+6v\le4\) is already false at \(q=0,1,2\). This is a conditional obstruction only: the actual tail weights still have to be used to decide the combined bound.
+
 **What cannot be erased when \(g\) has genuine support (independently checked).** The complete one-based masks
 \[
  (0,0,1,1,7,7,23,119,247,503,1015,11,2059,2047,6159,7167,24575)
