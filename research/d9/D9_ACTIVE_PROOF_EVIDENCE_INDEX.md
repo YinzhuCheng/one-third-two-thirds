@@ -24,6 +24,8 @@
 
 ## 不计入 D9 的机制结果
 
+**外部证明的工作参照：Early prefixes。** [全覆盖依赖图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01c9b6661d1c9cba7efadb8f667d82989ef06990/research/d9/EARLY_PREFIXES_COVERAGE_STRUCTURE_2026-12-15.md)附首源引文，区分原偏序必进入某个合法分支和原词必进入该支的唯一条件组；不是本项目独审、有限核复跑或纯纸笔全证。§9 (21) 的一个九标签父型仅是 D9 试炼提案，未替换原秩项。与之并读：[原律条件化与首后继停点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2047adb143e967730b095769a0ed4da78ec50f0e/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_STOPPING_TAIL_2026-12-15.md)区分 §5.3 固定真实前缀与 §6 固定完整外部投影；早 8 在保留已出理想 `J` 后可省去固定完整尾词，晚出的 `x` 只通过尾秩进入评分。迟 8 的尾贡献另列。该恒等式不是新的评分正性，也不改 D9 等级或计数。
+
 [单私有后继模型中固定 \(x\prec z\) 的锐下界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c12a1a019470e142f2e8d46ef37856a06ab6c9c7/research/d9/UNRESTRICTED_SHARED_RELEASE_SHARP_XZ_LOWER_BOUND_2026-12-15.md)（纸笔、独审通过）：在完整共同放行模型中，\(m=|V|\) 任意，原概率下确界为 \(2(m+3)/((m+2)(m+5))\)。两次 FKG 比较连接真实上界与统一放行；真族说明下界可趋近。\(m\le2\) 排除 \(p\le1/3\)，\(m=3\) 已有 \(p<1/3\)；低概率域的固定选对仍是另一个问题。无目录等级变化。
 
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
