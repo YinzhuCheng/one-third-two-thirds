@@ -4,6 +4,33 @@
 
 All probabilities use the original uniform law on linear extensions of the stated poset, unless explicitly evaluating the uniform residual word as a summation device. A fixed comparison is selected from the entire real poset, not separately in each conditioned word.
 
+## Current proof map: reduction, fixed comparisons and certified scopes
+
+### One common accounting principle, three different jobs
+
+For a fixed comparison event \(E\), let \(Z_\gamma\) and \(N_\gamma(E)\) be actual counts in disjoint groups of entire linear extensions. Both endpoint inequalities have to use the same original pair:
+\[
+Z/3\le N(E)\le 2Z/3
+\iff
+\sum_\gamma (3N_\gamma(E)-Z_\gamma)\ge0,\qquad
+\sum_\gamma (2Z_\gamma-3N_\gamma(E))\ge0 .
+\]
+A lower bound above \(1/3\) alone gives a balanced pair only with the complementary upper bound, or gives a contradiction **if** the original comparison was assumed to be in the minority of a no-balanced-pair majority order. Per-group comparisons chosen differently do not add. A legal rearrangement pays counts only with disjoint images or a verified multiplicity bound. This is the shared accounting principle, not a theorem that one mechanism implies another.
+
+1. **Main unrestricted route: enter and advance.** In a putative counterexample, the \(>2/3\) order is transitive by the union bound. An initial pair with identical strict predecessor sets is available after the initial repeatedly unique minimum chain; orient it by the majority order. Subsequent comparisons use predecessor containment, under which the actual swapped/unmatched mass gives branch information. A single private upper-head branch can advance; several branches require control of a *fixed* next label, not just the probability that some branch leads. A bounded-fork path after an actual low-margin majority-to-majority step can continue; two starting donors alone do not force entry, as the 59-label fixed-pivot example shows. Equality of the two full donors' predecessor sets supplies a different balanced pair, and certain chains of exclusive predecessors give a downward route. The 22-label example rules out the obvious small pivot list without ruling out balancing. **Missing bridge:** on a general branching stall, either produce a fixed balanced pair, or select a different ordered pair that actually meets an entry condition and reduces a common finite measure. A decreasing measure by itself does not supply a next step.
+2. **A separate transfer tool: preservation of a comparison through gluing.** Exact multiplication by original four-head completion weights is essential. For a truly detached block, small size plus a strict block-level margin is enough; at a balance endpoint one must know the sign. In the one-omission-per-successor model, the last label of the block determines the completion surplus, including repeated omissions; touched prefixes on the whole word still need their own signed count. Cumulative support deadlines give a sufficient sign criterion for the particular two-color branch family; they are not a theorem for all overlapping components. This tool can serve the main route only after an actual block representation with its real supports has been produced. Two equal unweighted residual probabilities can straddle the original endpoint.
+3. **An independent stress test: the full fixed score in §13.4.** Freeze the real tail, partition by the real prefix set, and restore all removed labels and rank changes together. Submitted full rank-eight and rank-nine window arguments, and the unbounded same-release block with a true cutoff at \(w\), cover their respective domains; independently recounted fixtures are not independent proof audits of all cases. All same-release cardinalities and genuine blocker ideals fit one mechanism. Mixed releases and other true front sets remain. This track improves one source score; it is not an unrestricted covering reduction and is not a prerequisite for the main route.
+
+### Safe preliminary reduction: uniformity within a module
+
+Call a nonempty subset \(M\) a module for this note if every outside label is below all of \(M\), above all of \(M\), or incomparable with all of \(M\). For any actual extension, freeze the positions occupied by \(M\) and the exact word outside; replacing the word in those positions by **any** internal extension of \(M\) preserves every real relation. Thus inside comparisons in \(P\) have exactly their probabilities in \(M\), not an error-bound approximation. In a minimum-cardinality counterexample every proper module must therefore be a chain, including each comparability-graph component. This does not authorize contracting such chains under the unweighted law; their slot weights must be retained.
+
+In fact the comparability graph of a minimum-cardinality counterexample is connected. If disconnected and all components are chains, take any two of lengths \(a\ge b\ge1\). Their interleaving stays uniform by freezing their combined positions and the rest of the word. For their \(i\)-th and first labels the probability \(q_i\) that the \(i\)-th long-chain label precedes the first short-chain label is the probability that the first \(i\) colors are all long-chain. Then \(q_1=a/(a+b)\ge1/2\), and \(q_i-q_{i+1}\le ab/[(a+b)(a+b-1)]\le1/3\) for \(a+b\ge3\): the successive gap ratios are \((a-i)/(a+b-i-1)\le1\). Use the zero sentinel \(q_{a+1}\) only to show that the first crossing into the closed balance interval occurs at a real long-chain label; for \(a=b=1\) use \(1/2\). Also, a nontrivial ordinal-sum cut cannot occur in a minimum counterexample, by the same internal uniformity (if both factors are chains, so is the sum).
+
+### Next proof target
+
+Concentrate on a **change of pivot at a genuinely coupled branching stall** in a minimum counterexample with no proper non-chain module. Use the two directional *actual* swap-blocker masses to identify the first inequality that cannot be signed. Prove one reusable transition under stated structural hypotheses before asserting exhaustiveness or advancing the rank accounting. Keep the gluing criterion as a candidate tool when such a family is truly present; keep D9 and the analogous score windows as test beds; do not use them as an unrestricted covering claim.
+
 ## 1. Four heads: stopping mass versus overlap
 
 **Returned contribution.** For head \(a,b,u,v\), with strict predecessor sets \(\varnothing,\varnothing,\{a\},\{a\}\), count the initial runs \(A,B,L\) of residual labels not above \(v,u,b\), respectively. When every residual label waits for at least one of \(u,v\), the exact re-insertion weight is
@@ -91,4 +118,4 @@ With two omission groups, write \(G_1,G_2\) for the whole outside-branch support
 
 **Overlap obstruction independently recomputed.** Old colors are 26 H and 11 K singleton labels, \(t=2\), two outside chains of 100 labels each, and each chain waits for 7 outside K labels. Changing the waited sets' intersection from 6 to 4, without changing those margins, moves the signed original score \(3\Pr_P-1\) from \(25047929413850801501335/6066277603230543315119861\) to \(-79713955963722055723059085/32533832855665441432349983439\). Both residual probabilities exceed \(1/3\) and retain the last-label law. The aggregate shift changes after original four-head restoration; the length-two touched-prefix contribution is already negative, not evidence against the conditional count.
 
-**Next proof target.** Derive a structural reduction broad enough to use one of these exact original-law comparisons even when private branches have different external predecessor supports, or when the rooted components share successors. Do not impose a degree cap just to obtain a positive first-candidate mass.
+See the proof map above for the current proof target and for the distinct scope of transfer results.
