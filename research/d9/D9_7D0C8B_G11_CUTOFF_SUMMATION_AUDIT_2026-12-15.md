@@ -19,3 +19,17 @@ The fixed-ideal recurrence sums empty and nonempty named words in a single gap; 
 The first support transfers use the same downstream real caps. At \(A=1\), the 319 underpayment pairs with an actual 303 word by inserting 4 after \(F\); at \(A=3\), combine the 11/15 terms and use \(m\le3\) actual positions for 2. The remaining comparisons of fixed affine prefix moments use their endpoints. This is fixed finite algebra, not a load-bearing sign check over varying true gap/rank profiles. The independently reviewed status applies only to the G11 branch and its four support pairs.
 
 The next audit target in this same original obligation is G9's dependence on G11: its existing transfer explicitly debits the old modular 3824 component, so the new 6982 full sum is not a drop-in replacement until any local reserves it uses are re-identified.
+
+## Independently signed follow-on: G9 no longer needs the old G11 local envelope
+
+The previous paragraph records why the old transfer could not just substitute a larger total. A different direct splice does work. For the sole G9 pair \((1,9)\), add the genuine relation \(1<F\), keeping the same fixed exterior word. This is exactly the original subfamily in which 1 occurs before \(F\), and belongs to G11 with \(A=1\). It gives a reserve \((4/3)6982\). The only additional original prefixes have ideal masks 9 or 13. Their complete signed sum, on a fixed suffix tape of \(4,5,6,7,8,9\), is
+\[
+X(w;r,s)=(-20+2w)(rs+\min(r,s))+24\sum_{u=1}^{r}\min(s,u)+(12+6w)r,
+\quad
+w=3[7\prec5]+6[6\prec7]+6[8\prec6].
+\]
+Here \(r,s\) are the true slots of 1 and 2 before the earlier of 4 and 5; this counts both same-slot orders. The I9/I13 moments are \((2,-20)\) and \((6,12)\). If \(k\) is the actual gap of that earlier point, \(r,s\le k+1\le3\). Evaluating the two closed expressions for \(r\le s\) and \(r\ge s\) gives losses at most \(4,24,64\) for \(w=0,\ k=0,1,2\), respectively, at most 2 for \(w=3\), and no loss for \(w\ge6\). For example, \(X(0;r,s)=r(12r+4-20s)\) for \(r\le s\), and \((4s+12)r-12s^2-8s\) otherwise; the \(w=3\) expressions follow by adding \(3(2rs+2\min(r,s)+6r)\). They are minimized at the stated integer interval boundaries, not via a cutoff sign table.
+
+For \(w=0\), the first marked positions of the tape read \(4,5\) in either order, then \(7,6\); 8 and 9 both follow 6. If 6 is in gap \(i\), then at a fixed \(k\le i\) the middle two gaps before 6 have at most \(\binom{i-k+2}{2}\) choices. There are at most \(3-i\) choices for 8 and \(6-i\) for 9 after fixing 8; the latter includes both orders when tied with 8. Summing \(2\binom{i-k+2}{2}(3-i)(6-i)\) over \(i=k,\ldots,2\) bounds the numbers of tapes by 144, 44, 8. For \(w=3\), the order begins \(4,7\), then 5 and 6 in either order; 8 and 9 follow both. The corresponding bound is \(2\sum_{i=0}^2\binom{i+3}{3}(3-i)(6-i)=196\). These are upper bounds on physical tape counts, not a new weight or a transfer of positives across exterior words.
+
+The total signed debit is at most \(4(144)+24(44)+64(8)+2(196)=2536\). Together with the restricted G11 sum the original G9 total is at least \(6982(4/3)-2536=\mathbf{20320/3}>0\). The two sets of originals are disjoint by \(1\prec F\) versus \(F\prec1\). Thus G9 and G11 now both avoid the old finite rank envelope; the remaining original 7d0c8b branches still need separate coverage and grade reconciliation.
