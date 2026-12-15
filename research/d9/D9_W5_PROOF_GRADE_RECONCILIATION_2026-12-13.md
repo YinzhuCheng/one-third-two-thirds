@@ -982,4 +982,10 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 [Exact three-alias receipt](D9_W5_D7_OPPOSITE_ADJACENT_THREE_ALIAS_COVERAGE.md): cid173/r2 (one-based ordinal 663) and cid320/r2,r4 (1096/1098), two full original phase-0 mode-0 keys. Their actual first-point gates give the already checked 10:6:4 score on the fixed inverse directions v<u, c<v, R<c. Prior genuine V315 Q8 held255 and V314 Q9 support2 retained479, respectively, zero overlap with the active paper set. Joint normalized key/group `5eceddd73238b688d69d29c7a05f55b389e4403a379f263b4fb5ef4890ca892b` / `6cd88173c848bb2dedb6ea7b7e3efbbb7b0661dc74f1daf76c9a5bbdcec06aff`. **F→P two keys, three complete aliases.** Counters are whole-key counts, not numbers of aliases.
 
-**Current exact grades:** paper **128,740 / 129,695 (99.26366%)**, 231,530 aliases; structured finite **467 / 616**; unclassified **488 / 620**; total non-paper **955 / 1,236**. Denominator unchanged.
+**Preceding checkpoint:** paper **128,740 / 129,695 (99.26366%)**, 231,530 aliases; structured finite **467 / 616**; unclassified **488 / 620**; total non-paper **955 / 1,236**. Denominator unchanged.
+
+### December 15 JST: cid449/r1 via its true eight-point projection
+
+[Exact independently checked source and paper receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/753638caf4cf3c07bfc41b437cff4f98ca2f2ec2/research/d9/D9_W5_CID449_R1_EIGHT_POINT_NATIVE_TRANSFER_2026-12-15.md): W5 phase-0 mode-0 physical cid449/r1, one-based ordinal 1526, sole original alias for this normalized key. Canonicality of the full (K_c) forces the true eight-point entrance in every native continuation. Its fixed (2:1) reverse comparisons exclude the very same literal reference; the old ten-point colex score is not asserted positive. V315 Q10 admission was reconstructed as 37/45 from 38/69 by removing the unique 24-alias group; this singleton was included and no later P/U migration matched it. Exact tag/group `7bad064143cdc3e4bb4f462b29012bad3024a87fbf35b0647a1cbedaaf392a1c` / `c87c4608c6cc23d132337fe2c056ea2d06a3b38e8305fa256662d9dfa2654b12`. **F→P one key, one original alias, W5 only.**
+
+**Current exact grades:** paper **128,741 / 129,695 (99.26443%)**, 231,531 aliases; structured finite **466 / 615**; unclassified **488 / 620**; total non-paper **954 / 1,235**. Denominator unchanged.
