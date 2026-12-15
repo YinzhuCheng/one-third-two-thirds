@@ -611,3 +611,38 @@ Slide the single \(h\) past the **fourth** actual late \(X\), preserving the ord
 Both types have a strict surplus. The genuine inverse multiplicities, rather than conditional selection of a different comparison, justify the aggregate sign. This does not handle multiple \(H\)'s or \(n=2\).
 
 **Physical calibration.** The complete raw masks \((0,0,1,1,7,7,23,119,87,503,1015,11,2059,1023,6159,16383,22655)\) give \(B=\{12,13\}, e=14,f=15,g=16,h=17\), and \(h\) waits exactly \(5,6,7\) on \(A\). Here \(g\) waits all \(X\) but not \(f\), so the calibration exercises the late-\(g\) type only. D9 holds, with original first seven rank sums \((179128,316792,433478,590952,746588,944874,1004070)\) strictly increasing below the later minimum \(1006115\). The true left word \((5,6,7)\) and suffix \((17,8,9,10,11,14,16)\) give the negative carrier \(Q=-102\); moving 17 past 8–11 gives the positive \(Q=108\) carrier. Full original completion counts are \((139156,46008,49232)\), not a strict-counterexample model.
+
+
+### 9.13. Current one-\(H\) mechanism: sum all cuts in one complete true \(X\)-order
+
+**Independently checked.** Keep the saturated single-\(H\) geometry of §§9.11–9.12. The two-point chain \(B\) is incomparable with \(X=A\cup\{e\}\), of size eight. The point \(f\) waits both \(B\)'s and no \(X\); \(f\parallel g\); \(g\) waits \(B\). The sole other common point \(H\) waits \(B,f\). Assume that both \(H\) and \(g\) have at least **two genuine strict \(X\)-predecessors**. For \(H\), two \(A\)'s suffice but are not necessary: one \(A\) and \(e\) also work. In the D9 saturation geometry, \(f<H\) follows from the full incomparable budget of \(f\) and the nonempty true \(X\)-support of \(H\). Then, for the original \(A,B\) runs under uniform \(S\),
+\[
+ \boxed{u+\frac{14}{3}v\le\frac{32}{9}.}
+\]
+This is enough to contradict the strict \(u>2,\ v>1/3\) from the unchanged [original \(F,G,H'\) completion argument](https://hexagonmath.org/pdf/2612.02085v1#page=17). It is one proof for this single-\(H\) domain, not a further cutoff-by-cutoff repair. The earlier narrower proofs are retained as distinct historical mechanisms and calibrations.
+
+**Freeze the complete left word.** Fix one genuine full \(X\)-word of length eight. Let \(r,d\) be the last strict \(X\)-predecessor indices of \(H,g\), respectively, so \(r,d\ge2\). A common label cannot precede a private \(A\), \(e\) has no predecessor outside \(A\) in \(S\), and \(H<g\) is impossible since \(f<H\) and \(f\parallel g\). These exclusions are why the suffix can now be described exactly using the fixed left word. If \(n\) left labels precede \(H\), the allowed \(n\) range from \(r\) to eight; \(B,f\) are already out. There is one paired-insertion carrier for \(g\) early if \(n\ge d\), with the remaining left suffix uniquely fixed. If \(g<H\) in the true poset these are the only carriers. If \(g\parallel H\), there are also \(9-\max(n,d)\) different actual late \(g\)-placements into the fixed remaining left word, giving that many \(f\)-only carriers. This is a count of real suffixes, not an assumption of equal \(g\)-placement regardless of predecessors.
+
+Use the same internal slots and \(N,U_2,V\) as in §9.10. In particular \(U_2/(2N)\) is the mean of the leading **left** run, bounding the leading \(A\)-run from above. Here the scaled score is
+\[
+ Q'=64N-9U_2-84V=\sum_i c_i W(i),\qquad
+ c_0=-104,\qquad c_i=-9i^2+55i-20 \quad(i>0).
+\]
+In an \(n=8\) carrier restore the guaranteed genuine \(A\)-run loss from the all-left-first words: \(+18\) for its unique \(f\)-only word or \(+36\) for the two paired words. Write \(Q_f(n),Q_p(n,d)\) for the resulting score lower bounds, including these corrections. For the fixed complete \(X\)-word the true score is bounded below by \(P_r(d)\) if \(g<H\) and by \(P_r(d)+J_r(d)\) if \(g\parallel H\), where
+\[
+ P_r(d)=\sum_{n=\max(r,d)}^8 Q_p(n,d),\qquad
+ J_r(d)=\sum_{n=r}^8 \bigl(9-\max(n,d)\bigr) Q_f(n).
+\]
+
+**Endpoint proof of the summed signs.** In increasing \(n=2,\ldots,8\), the \(f\)-only scores are \((-206,-166,-70,56,168,204,102)\). For \(d=2\) the paired sequence is \((-230,-380,-338,-44,474,1064,1450)\). For \(d\ge3\), the only negative feasible paired entries with \(n\le4\) are \(Q_p(3,3)=-126\) and \(Q_p(4,3)=-60\); \(Q_p(4,4)=26\). The paired entries with \(n\ge5,\ d\ge3\) are nonnegative by the same endpoint argument in \(d\) as §9.10: for fixed \(n\), \(\sum_{i\le d}(n+2-i)c_i\) increases through its positive terms \(i=1,\ldots,5\) and then decreases while still positive at \(i=n-1\). Evaluation at \(d=3,n\) gives minima \(182,280,240,0\) for \(n=5,\ldots,8\). Thus \(P_r(d)\) has its minimum over \(r\) at \(2\) or \(8\). For the combined sum, the removed terms are negative through \(n=4\) (the paired \(26\) is dominated by the \(f\)-only contribution there), and positive for \(n\ge5\) (the paired \(-44\) at \(n=5,d=2\) is offset by \(4\cdot56\)). This also puts its minimum at \(r=2\) or \(8\).
+
+At \(r=8\) the corrected endpoint score \(P_8(d)\) is nonnegative, with equality allowed at \(d=8\); \(J_8(d)=102\). At \(r=2\), put \(S_d=\sum_{i=0}^d c_i,\ T_d=\sum_{i=0}^d i c_i\). Then for \(2\le d<8\)
+\[
+ \begin{aligned}
+ P_2(d+1)-P_2(d)&=-(9-d)\bigl((d+12)S_d/2-T_d\bigr),\\
+ J_2(d+1)-J_2(d)&=-\sum_{n=2}^d Q_f(n).
+ \end{aligned}
+\]
+The first identity is the nested partial sum from the lost \(g\)-slot per \(i\le d\), including the vanishing boundary carrier \(n=d\). These differences for \(P_2\) are \(2114,156,-1090,-1484,-1176,-516\); for the combined sum they are \(2320,528,-648,-1098,-958,-502\). Hence a minimum occurs at \(d=2\) or \(8\). The two endpoint values are \(1996,0\) for \(P_2\), and \(446,88\) for the combined sum. This uses only polynomial moment sums and the endpoint signs; no exterior shape or extension-word table is used. Recombine the complete \(X\)-words with their actual total extension counts.
+
+**Physical calibration.** Complete one-based raw masks \((0,0,1,1,7,7,23,119,87,503,1015,11,2059,2047,6159,16383,22623)\) give \(B=\{12,13\},e=14,f=15,g=16,H=17\). Here \(H\) waits exactly the two \(A\)'s 5,7 (and \(B,f\)), while \(g\) waits every \(X\) and is incomparable with \(H,f\). D9 holds; the first seven actual rank sums \((90516,160074,219219,298917,377394,480215,507483)\) strictly increase and lie below the later minimum \(507927\). The true complete left word \((5,7,6,8,9,10,11,14)\) has \(r=2,d=8\), with \((N,\sum U,\sum V)=(700,1238,267)\) and \(Q'=88\). Full original completion counts \((70317,23226,24939)\) were also checked by ideal recurrence. This illustrates the endpoint of the genuine combined cutoff family, not a strict counterexample. Neither several \(H\)'s nor \(r=1\) or \(d=1\) are covered, and no catalog grade changes.
