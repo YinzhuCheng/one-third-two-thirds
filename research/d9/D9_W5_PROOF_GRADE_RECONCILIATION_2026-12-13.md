@@ -1288,3 +1288,13 @@ Frozen 085 `two_chain` phase 0/mode 0, `records[164].rows[0]` (zero-based), cid1
 Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,773 / 129,695 (99.28910%)**, 231,564 aliases; structured finite **434 / 582**; unclassified **488 / 620**; total non-paper **922 / 1,202**. Denominator unchanged.
+
+### December 16 JST: width-five ord630 / cid166 r5, five original comparisons (F → P)
+
+The [independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a196eae01b1a31307fd29f610fa5b61d64e3838f/research/d9/D9_W4_W5_CID166_R5_ORD630_SIGNED_FIVE_SCORE_PAPER_2026-12-15.md) retains `3([v≺u]+[R≺v]+[c≺R]+[W≺c]+[T≺W])-5` and proves every fixed complete true exterior word has score at least 90. It uses the original numerical bounds on the actual c and T closing holes (3 and 6), and genuine same-hole/order counts within the same exterior word. In this width the actual full canonical eighth point T15 reduces the no-strong-hit case to genuine weak support 15, which the proof includes. Both exceptional zero-endpoint estimates in the late-R subcase are covered by explicitly reserved original-word contributions. The 48 old Bernstein sign groups no longer carry this obligation. The true six-label tail attains 90; the extra single T hole turning a width-four group negative is a degree-ten boundary, not a D9 counterexample.
+
+Exact frozen 085 `two_chain` phase 0/mode 0, `records[165].rows[4]`, cid166/r5, sole original reference `01235467`, physical masks `(0,0,1,1,2,7,11,15)`, colex `[[3,1],[7,1],[8,1],[10,1],[14,1]]`, normalized tuple `(0,(0,1,2,3,5),(0,0,1,1,7,2,11,15),0)`. Tagged key / singleton group SHA-256 `17d069b0e961960e6f1da6384a8ca6e93e537b2756c596b6ba94bc4f60d9bee3` / `7b64d58237f74431eb62fdc383d201f760545155c702d7d8476795a96a64b046`. V315 BIND144 held255/all eight, raw strict L127: `630 255 0 14.046875 [[15,24,18.90625,null],[19,16,86.5,null],[39,8,14.046875,null]]`. Independent source review matched the 117 / 139 official V315 net group, checked later paper transfers, and retained the exact native canonical entrance. The same physical core with original ord626, 631 or 633 charges different comparisons; the same price at ord586 uses a different predecessor set for W. None is counted here, and the separate other-width intake is not included in this entry.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,774 / 129,695 (99.28987%)**, 231,565 aliases; structured finite **433 / 581**; unclassified **488 / 620**; total non-paper **921 / 1,201**. Denominator unchanged.
