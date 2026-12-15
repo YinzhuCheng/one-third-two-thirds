@@ -424,3 +424,28 @@ After deleting \(h\), these two real \(S\)-words have identical order on the who
 \end{array}
 \]
 The corresponding actual weights are 2 and 3. The position of the last true predecessor among \(11,f\) changes, despite identical retained internal orders and cutoff statistic \(j=2\). Thus erasing an arbitrary partial successor of \(f\) and restoring it by a single weight depending only on \(j\), as if it waited the entire base in §9.3, is not an exact reduction. A further relative-release statistic is needed. This is visible already in the auxiliary endpoint: full enumeration of just this model gives \(1710\) deleted-\(h\) \(S\)-words with \(\sum V=555\), and \(3813\) restored \(S\)-words with \(\sum V=1293\). Thus \(v\) moves from \(37/114<1/3\) to \(431/1271>1/3\); the groupwise change is not merely an immaterial absolute normalization. The full original completion counts are \((\sum F,\sum G,\sum H')=(55992,18642,19131)\); this is not an imbalance counterexample, since in particular \(\Pr_P(4\prec3)=19131/55992\in[1/3,2/3]\). No result for the remaining genuine-support case is claimed here.
+
+
+### 9.6. Moving the fully delayed cutoff from \(X\cup B\) to \(A\cup B\)
+
+Stay in the exceptional-\(e\), two-point \(B\)-chain geometry of §9.2; \(X=A\cup\{e\}\) has eight labels. Let \(f\in C'=C\setminus\{e\}\) wait no \(X\) label and assume every label of \(C'\setminus\{f\}\) waits all **seven** actual \(A\) labels (as well as both \(B\) labels, as is forced by saturation). In particular one may have the incomparable \(g\), a true successor \(h>f\), and arbitrary originally full tail; \(g,h\) are allowed to miss \(e\). The independently checked bound, in the auxiliary uniform \(S\)-law, is
+\[
+ \boxed{u+6v\le\frac{179}{45}<4.}
+\]
+Here \(u\) counts leading \(A\), **not** leading \(X\). Since the unchanged [original \(F,G,H'\) law](https://hexagonmath.org/pdf/2612.02085v1#page=17) requires \(u>2+3l\) and \(3v>1+4l\) in a strict counterexample, the bound rules this out even when \(L\) is not identically zero.
+
+**Change the fully delayed block.** Take the new base to be \(K_0=A\cup B\). The only two potentially early labels outside it are \(e,f\): \(e\) may require real \(A\)-predecessors but is incomparable with \(B\) and \(f\); \(f\) requires both \(B\) labels and is incomparable with \(A\) and \(e\). Every other common label waits all of \(K_0\). No such tail label can precede \(e\) (it would force \(b<e\)) or \(f\) (it would force \(f\) to wait all of \(A\)). Fix its genuine inner word and an order \(ef\) or \(fe\). The exact argument of §9.3 writes restoration as a nonnegative cutoff mixture allowing respectively neither, just the first, or both early labels to occur before the end of \(K_0\). The inactive labels append uniquely after \(K_0\) and all active labels in their prescribed inner order. Crucially the coefficient of the tranche allowing **both** is \(t_2=1\) for each of \(ef,fe\), since with both already before the base cutoff there is exactly one restoration of the fixed tail word. Thus the two true orders combine at equal coefficient in that tranche, even though the singleton and empty weights can depend on which order was fixed. No equality of successor sets for \(e,f\) is needed.
+
+**One bound in each actual tranche.** After deleting the forced suffix, take actual internal arm words. The arms are pointwise incomparable and their shuffles are uniform. For a comparison with the initial \(B\)-run, the right arm is \(B\) if \(f\) is absent and the chain \(B_1<B_2<f\) otherwise; the initial \(B\)-run then counts at most its first two labels. The left arm is \(A\) if \(e\) is absent, and the true \(X\)-word if \(e\) is present. In the latter case an initial \(X\)-run is truncated just before \(e\), losing at least one on the genuine event that all eight \(X\) labels precede the right arm. The resulting bounds are:
+\[
+\begin{array}{c|c|c|c}
+ \text{active labels}&u\text{ (upper bound)}&v&u+6v\text{ (upper bound)}\\\hline
+ \varnothing&7/3&1/4&23/6\\
+ f&7/4&3/10+(3/10)(2/9)=11/30&79/20\\
+ e&8/3-1/\binom{10}{2}=119/45&2/9&179/45\\
+ e,f&2-1/\binom{11}{3}=329/165&3/11+(3/11)(2/10)=18/55&653/165
+\end{array}
+\]
+The leading-arm means before truncation are the expected first gaps of a uniform shuffle. The extra label \(e\), when active, can occur at any of its actual legal ranks in \(X\); each one satisfies the same bound. Since the original \(u,v\) are unchanged by restoring the fully delayed tail and the same linear inequality holds across every retained tranche, genuine cardinality-weighted averaging proves the assertion.
+
+**Calibration.** The complete mean-rank sorted masks \((0,0,1,1,7,7,23,11,119,139,375,1399,3447,655,8191,7551,32767)\) give \(B=\{8,10\}\), \(f=14\), \(g=15\), \(e=16\), \(h=17\). Here \(g<h\), \(f<h\), and both \(g,h\) miss \(e\), while both wait all seven \(A\) labels. D9 holds and all mean-rank sums strictly increase. The true \(S\) counts \((N,\sum U,\sum V)=(1674,3360,537)\) give the original completion counts \((\sum F,\sum G,\sum H')=(25083,8382,8307)\), also obtained by ideal recurrence. This example even has \(u>2\), so the proof really uses the common linear statistic rather than an unconditional \(u\)-bound. This section does not control a common label that misses one of the seven actual \(A\) points beyond \(f\), or the general three-partial domain. In the §9.5 negative control, \(h\) does wait all seven \(A\) labels, but \(g\) omits raw label 11; that control is outside this common-score argument.
