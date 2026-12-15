@@ -452,3 +452,188 @@ No claim is made that the old exact length-increment constants are
 reproduced, that all short-length 23/151 families are covered, that
 §7.41 is free of its other fixed integer dependencies, or that the
 first-row 360/360 coverage or any D9 statistic has changed.
+
+## 7. Follow-on: the exact whole tightening test (negative cuts allowed)
+
+Sections 2–3 characterize positivity **of each individual cut**.
+For the sum of all the disjoint cuts, there is a sharper, still
+one-test criterion. This section uses the same homogeneous block of
+\(x\) fixed 183 labels as (1)–(2), the same actual first-cut state
+\((m,b)\), and the same unbounded family \(191^r255^dM^s\), with
+\(M\in\{511,767\}\). Nothing here changes the source or proof-grade
+boundary in Section 6.
+
+Put \(n=x+r\). In the \(k\)th cut let \(i\) count the subsequent 191
+labels before 7, including the later old 183 labels already represented
+as 191 in that cut. Then
+\[
+ \ell=k+i,\qquad 1\le\ell\le n,\qquad
+ 1\le k\le a_\ell:=\min(x,\ell),\qquad h=n+d-\ell+1 .
+\]
+All these \((k,i)\) are genuine and disjoint parts of the same
+deleted set. With \(w=29418750,\ e=486000,\ f=38736000\) as above,
+the shifts depending on \(k,i\) in (3) and (8) combine as
+\[
+ (k-1)(w+e)+wi=w(\ell-1)+e(k-1).
+\]
+At fixed \(\ell\) each \(k\) has the same actual count \(m h(h+1+s)\)
+and the same remaining two-label rank and orientation contribution
+in (3). Hence the whole conditional denominator is
+\(m\sum_{\ell=1}^{n}a_\ell h(h+1+s)\). In the mean for this amount
+one must replace \(wi\) in (3) by
+\(w(\ell-1)+e(a_\ell-1)/2\) and use the true weights
+\[
+ a_\ell h(h+1+s).
+ \tag{12}
+\]
+This calculation weights all early and late cuts by their actual numbers.
+It does not assume that each cut contributes nonnegatively.
+
+**Monotonicity in \(r,d\).** At fixed \(\ell\), the ratio of new to old
+weights when either \(r\) or \(d\)
+increases by one is
+\[
+ \frac{(h+1)(h+2+s)}{h(h+1+s)},
+\]
+which is nondecreasing in \(\ell\). Only increasing \(r\) adds a new
+largest \(\ell\). Thus the \(\ell\)-law shifts to the right in either
+case. The \(h\)-law shifts to the right as well, for a different reason:
+in \(h\)-coordinates the weight is
+\(\min(x,n+d+1-h)\,h(h+1+s)\) on \([d+1,d+n]\).
+On the overlap after either increment, its ratio is
+\(\min(x,u+1)/\min(x,u)\) with \(u=n+d+1-h\), nondecreasing in \(h\).
+Increasing \(r\) adds a new highest \(h\); increasing \(d\) removes
+the lowest \(h\) and adds a higher one. The stated distribution shifts
+follow from these likelihood ratios with endpoint additions/removals.
+In particular both expectation claims apply to the *same* true
+weight (12), not to separately normalized families.
+
+For 511, (5) now takes the whole-cut mean form
+\[
+ \Phi^{\rm all}_{511}=
+ \frac{\gamma}{2}+\frac{e+f}{2}(n+d-1)
+ +\mathbb E\!\left[\beta(\ell-1)+e(a_\ell-1)/2\right]
+ +\frac{fs}{2}
+ -\frac{(\gamma+f)s}{2}\,
+       \mathbb E\!\left[\frac1{h+1+s}\right],
+ \tag{13}
+\]
+where \(\beta=w-(e+f)/2>0\). The middle expectation cannot decrease
+under either increment, and the last expectation cannot increase.
+Thus for each \(s\), 511 minimizes in \(r,d\) at zero. For 767, the
+additional term in (3) is nonnegative; increasing \(s\) favors smaller
+\(h\), hence larger \(\ell\), so the base mean is at least its value
+at \(s=0\). At zero the common base is minimized at \(r=d=0\) by
+the same argument. This proves the reductions over all nonnegative
+\(r,d\).
+
+**Exact final-axis minimum.** At \(r=d=0\), \(a_\ell=\ell\) and
+\(h=x-\ell+1\). Vandermonde gives the two weights and moments
+\[
+\begin{aligned}
+ N_0&=\sum_{\ell=1}^x \ell h(h+1)=2\binom{x+3}{4},
+ &\quad \mathbb E_0(\ell-1)&=\frac{2(x-1)}5,\\
+ N_1&=\sum_{\ell=1}^x \ell h=\binom{x+2}{3},
+ & \mathbb E_1(\ell-1)&=\frac{x-1}{2}.
+\end{aligned}
+\]
+For example the corresponding moment numerators are
+\(4\binom{x+3}{5}\) and \(2\binom{x+2}{4}\), by multiplying
+\(\ell\) by \(\ell-1\) in the same convolution. Let
+\[
+ A_x=89473500+23631300(x-1),\quad D_x=(x+3)/2,\quad
+ B_x=1005075(x-1)-108841500 .
+\]
+At these values of \(r,d\), direct substitution in (13) yields
+\[
+ \Phi^{\rm all}_{511}=A_x+19368000s+\frac{sB_x}{D_x+s}.
+\]
+For \(B_x\ge0\) this increases in \(s\). If \(B_x<0\), then for
+\(s\ge1\) the increment is at least \(19368000-108841500/6
+=1227750>0\), using \(D_x\ge2\) just as in Section 2. Thus the
+exact least mean is
+\[
+ \boxed{C_x=\min_{s=0,1}
+        \left(A_x+19368000s+\frac{sB_x}{D_x+s}\right).}
+ \tag{14}
+\]
+The choice \(s=1,M=511\) minimizes for \(1\le x\le5\), and the
+empty final axis minimizes for \(x\ge6\): the sign of the difference
+\(s=1\) minus \(s=0\) is the sign of \(10689075x-61426575\).
+The unnormalized sum in (2) equals its strictly positive denominator
+times \(b/m+\Phi^{\rm all}_M\). Therefore
+\[
+ \boxed{\text{the whole tightening difference in (2) is \(>0\)
+ for every such unbounded continuation}\quad
+   \Longleftrightarrow\quad b+C_xm>0.}
+ \tag{15}
+\]
+Necessity uses the actual minimizing continuation. Over a restricted
+class such as D9, (15)'s right side suffices, but necessity is not
+asserted unless that continuation is simultaneously admissible.
+Using (10) with arbitrary \(H\) and \(C_6=207630000\), this is a
+larger six-block margin for the total, whereas Section 3's margin
+still applies to every individual cut. The five-block negative
+whole control in Section 3 remains, so the integer threshold is
+unchanged.
+
+**True strict separation.** Take the original exterior chain through
+\(T\) with \(H=23^3,\ x=5\). The actual first-cut state is \(m=80\)
+and \(b=-14472223360\), so \(b/m=-180902792\).
+It fails the first-cut test with \(c_4=177725250\), but passes
+the whole test with \(C_5=182402460\). For the empty continuation
+the direct original counts are
+\[
+ \begin{array}{c|r|r}
+ &N&S\\\hline
+ H183^5&250864&13331909862712\\
+ H191^5&239664&13297235693112
+ \end{array}
+\]
+and the five disjoint original cuts are:
+\[
+ \begin{array}{c|r|r}
+ k&N&S\\\hline
+ 1&5600&-17794235200\\
+ 2&3200&14925665600\\
+ 3&1600&20009732800\\
+ 4&640&13022653120\\
+ 5&160&4510353280
+ \end{array}
+\]
+The first cut really is negative, while the total is \(34674169600\).
+This comparison does not mix different posets or different exterior
+words. Its original maximum incomparable degree is 13, so the
+separation is stated in the unbounded true domain, not asserted as
+a D9 separation. In view of (15), the total remains positive even
+if one inserts the minimizing final-marker continuation.
+
+**Nonhomogeneous precision boundary.** Do not reuse (12) by simply
+merging early and late appearances of 8 in a block mixing 55 and 183.
+For a true example take the complete exterior chain \(55,183,T\)
+with \(T\) after all of \(Q\); the original maximum degree is seven.
+In the cut \(g_1\prec4\prec g_2\), where \(g_1,g_2\) are the two
+specified markers, the first-marker prefix can have ideal 55
+(8 not yet present, eight prefixes) or ideal 183 (8 present,
+11 prefixes). Split by \(i=[g_2\prec7]\). Actual suffix filling
+counts per prefix are
+\[
+ \begin{array}{c|rr}
+ &i=0&i=1\\\hline
+ 8\text{ present}&6&2\\
+ 8\text{ absent}&24&4
+ \end{array}
+\]
+Indeed when \(i=0\) an early 8 leaves two gaps for 9 and 10;
+a late 8 either precedes 7 with two orders relative to 4
+(\(2\cdot6\)), or follows 7 and splits the first of the two
+gaps, giving \(3\cdot4\) further fillings. When \(i=1\), 9 and 10
+occur after 7 and have two possible orders; a late 8 can take
+either order with 4 before \(g_2\), while an early 8 cannot be
+placed again. The numbers and supports can equivalently be checked
+by the recurrence in Section 5. The factor for late prefixes
+relative to early ones is 4 versus 2, so weighting a prefix by
+an \(\ell\)-independent factor cannot reproduce both groups.
+At least this true release information must be carried beyond the
+homogeneous state. This example does not decide a more refined
+short-test conjecture for nonhomogeneous blocks.
