@@ -47,3 +47,14 @@ Fix \(R\)'s actual original high hole \(d\le5\). Insert it into the fixed exteri
 The reduction uses \(1\le b\le i\le6\) and \(j\ge1\); the author's preliminary claim that the minimum always occurs at \(j=1\) is not used. If there is no negative word, retain nonnegativity directly.
 
 The \(R\)-high strata are nonnegative and are disjoint from the positive \(R\)-low stratum; the latter is always present for an allowed full exterior word (all of \(Q\) can be placed before its first exterior point). Thus each fixed complete exterior word in this support branch has original bank at least \(3\cdot206=618\). This proof concerns support containing 19 only. Status on 15,39,75,141 and the exact historical finite admission is separate.
+
+
+## Added: independently checked first exterior support containing 39
+
+Here \(F\) waits for \(a,b,u,R\). When \(c\) is low, the low stratum and the marked high tails are exactly the R-low strata above and give at least 206. When \(c\) is high, freeze its actual high hole and use the resulting base word. If \(S\) is low its contribution is \(125+11L\), where \(L\le6\) is the true number of high holes for \(T\) in that base word. Let \(S\) be high in hole \(i\), and \(0\le r\le i\) the number of available high holes for \(v\) before \(S\). Also \(i\le6\). If \(L<i\) no negative late-\(T\) term occurs. Otherwise the exact marked low-core sum is
+\[
+57+27i-6(1+r)(L+1-i)+3\sum_{k=1}^i\min(k,r).
+\]
+The same-hole terms with early \(T\) require \(v,T,S\) in that order; with late \(T\) they require \(v,S,T\). Both are counted once. Replace \(L\) by 6; the resulting expression is concave in \(r\), and the endpoint values are \(15+33i\) and \(15+15\binom{i}{2}\). Both are at least 15. The marked coefficients and the physical-hole logic were independently recomputed. The total original score is at least \(618\) for each complete genuine exterior word in this support branch.
+
+The source audit has matched ord625 exactly to both W4 and W5, one historical alias each. The V315 held255 proof's finite Bernstein step is load-bearing on supports 13,19,39. Thus 19 and 39 now have signed paper replacements; support 13 is the outstanding historical gate, and native admission additionally needs the precise entry and current per-key grade. No net change is recorded.
