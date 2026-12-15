@@ -187,3 +187,59 @@ j\prec i&xji,jxi,xjbi,jxbi,jbxi&1884
 **尚有 \(e\) 的子组。** 当 \(k+[a\text{ 活动}]>0\)，按真正的活动首字分拆为 \(e\)、\(z\)、\(x,b,a\) 中仍合法者；若首字不是 \(e\)，将 \(e\) 的截止同步减一。首字为 \(e\) 时进入无 \(e\) 型；若 \(x\) 已出则 \([x\prec e]=1\)，否则 \(k\ge1\)。终止组 \(k=0,a\) 不活动且 \(e\) 仍活动时，已知 \([x\prec e]=1\)。无 \(z\) 时两链 \(eg,hc\) 的六词按 \(e\) 秩有 \((N,\sum\sigma)=(3,6),(2,-4),(1,-2)\)。有 \(z\) 时是 \((8,20),(6,0),(4,-8),(2,-4)\)，可直接按 \(z<c\) 的孔数恢复。各个非空截止前缀均达 \(1/7\)，唯一例外是无 \(z\) 且全开，原分 0。初始不可能是此例外，因为末点在 \(D(x)\) 时 \(x\) 活动，为 \(j\) 时 \(b\) 活动，为 \(i\) 时 \(a,e\) 活动。递归中的例外只能由 \(k+[a\text{ 活动}]=1\)、无 \(z\) 的父组去掉唯一的 \(x,b,a\) 得到。同父的 \(e\)-首出组必真实合法，唯一活动点若是 \(x,b\)，四词原分至少 4；若为 \(a\)，三词原分 6。该组足以一次偿付例外的 \(6/7\)，不与其他父组共享。由首字递归完成。
 
 故原概率 \(3Y+12G\ge5+1/7\)，原有限证书的这条数值余量也可纸笔保留。上下端均已分别独审；隔离这一个双单点不可比子支，\(G,X,M<1/3\) 时纸笔可改选固定 \((x,e)\)。**不宣称一般 \(J<0\) 的原固定 \((g,h)\) 下端、两侧多阻断版或 D9 目录等级因此闭合。**
+
+
+## Original fixed \((g,h)\) when \(J<0\): paper replacement independently checked
+
+Keep the complete original reverse model. Set \(V_0=\Pr(r^+,b^-)\), \(K=\Pr(r^+,b^+)\), \(J=80V_0+10K-60W-13\), and
+\[
+C_1=2-3p,\quad C_2=3X-1,\quad C_3=3M-1,\quad C_4=3R-M.
+\]
+The proof below replaces the original lower row, rather than changing the candidate pair:
+\[
+69(3G-1)+J+613C_1+292C_2+72C_3+171C_4\ge0.
+\]
+For \(p>2/3,X,M<1/3,R\le M^2,\ J<0\), all terms after \(69(3G-1)\) are nonpositive and the \(J\) term is strictly negative. Thus \(G>1/3\). The earlier swap gives \(G\le(1+W)/2<2/3\) if \(W<1/3\). This removes the true exterior cutoff sign table for this row, not the two \((r,b)\) rows.
+
+### Frozen original word and fixed short-tail moments
+
+Cut at the last \(A\) point; freeze its true prefix, every outside label and its order, and all active slots. The row is the mean of
+\[
+\sigma=780+80[r^+b^-]+10[r^+b^+]-1839[x\prec z]
++876[x\prec a]+45[a\prec b]+513[a\prec\max_\prec S]
++207[g\prec h]-60[g\prec x\text{ or }g\prec b].
+\]
+Retain upper bounds for \(i,j\), both true lower bounds on \(x,g\), and the real optional \(j<g\). A fixed \(g\) to the left can be represented by the early virtual extreme with a decrease of 147 in the score; a fixed late \(g\) beyond the \(B\)-block has the same score as the late virtual extreme. These devices use no extra copies of original words. In particular, \(j<g\) forbids treating an unavailable early slot as a donor.
+
+After both forks have appeared, write \(\alpha,\beta,\gamma\) for the short tails where the only \(a,b\) still present are respectively \(a,b,\{a,b\}\). Add a subscript \(r\) when \(r\) is still unplaced; \(\alpha_r^*\) denotes the \(b i\)-first exception described below. The tails include \(x,g,z,h\). With \(g\) taken by its true rightmost allowed slots, their fixed increment vectors, read backwards in the \(g\)-rank, are
+\[
+\begin{array}{c|r}
+\alpha&(549,1791,198,-897)\\
+\beta&(1509,2751,2925,2685,2685)\\
+\gamma&(4113,9081,3942,-345,-1419)\\
+\alpha_r&(91,1747,141,-1314,-657)\\
+\beta_r&(1955,3611,3932,3572,3572,3572)\\
+\gamma_r&(46,8326,1982,-3990,-4277,-2071)\\
+\alpha_r^* &(-679,977,-489,-1734,-867).
+\end{array}
+\]
+These are fixed marked moments, obtained without scanning exterior thresholds. Order \(x,a,b\) (retaining only the active letters), append \(h\), then insert \(z\) anywhere and, if present, \(r\) before the earlier of \(x,z\); call the bottom word \(\omega\). Insert \(g\) in slot \(k\) after \(a\) if present, and add
+\(207[k\le\operatorname{pos}_\omega(h)]-60[k\le\max(\operatorname{pos}_\omega(x),\operatorname{pos}_\omega(b))]\)
+to its bottom score. If a label has already occurred its position test is false in the current tail. The actual \(x\)-rank is \(\operatorname{pos}_\omega(x)+[k\le\operatorname{pos}_\omega(x)]\). \(\alpha_r\) has the 80 term, \(\beta_r,\gamma_r\) have the 10 term, and \(\alpha_r^*\) has only 10 since \(b\) has just occurred on the right. In \(\alpha,\alpha_r\) the \(a\)-before-\(b\) and early-\(a\) terms are zero; \(\beta,\beta_r\) in the early-\(a\) base case have both equal to one; in \(\gamma,\gamma_r\) retain the actual order.
+
+For an actual \(g\) tail of size \(s\), sum the first \(s\) table terms and remove ranks earlier than \(x\)'s bound. The sign runs in increasing \(x\)-rank for \(\alpha,\beta,\beta_r,\gamma_r,\alpha_r^*\) are respectively \((--++),(-+++),(0--++),(0---++),(0--?+)\), allowing zeros. In \(\alpha_r^*\) the fourth rank can be \(-51\) for \(s\ge5\), to be combined with the fifth-rank \(+5622\); thus its lower bounds are \(-679\) for \(s\le2\) and \(-2792\) for \(s\ge3\). In \(\alpha_r\) the second rank contributes at most 4 and the later signs are \(-++\); the untruncated minimum is 8. In \(\gamma\) the \(x=1,\ldots,5\) vectors are
+\[
+(-1284,-42,204,27),\ (-234,1008,-585,-2601),\
+(816,2058,-1374,0,-2601),\ (4815,6057,0,-1614,-762),\
+(0,0,5697,3843,1944).
+\]
+For a nonempty tail these give at least 4113 if \(s=1\). If \(s\ge2\), and \(x\)'s cutoff admits rank four, the bound is at least \(13194-774-2874=9546\); if it admits only rank five, at least 5697. These fixed lists are used only as signed moment and prefix bounds under genuine restrictions.
+
+An early \(x\) preceding the final remaining fork yields the \(x=1\) row of the corresponding tail without that \(x\), provided \(g\) has not crossed the last fork. In \(\alpha,\beta,\gamma\) these rows are \((-549,-135,48)\), \((-1503,-1089,-942,-1062)\), \((-1284,-42,204,27)\); their losses are bounded by 684,4596,1326. For \(\beta\) with \(x\prec a\) while \(a\) has since occurred, add 876 in every word: the reverse-rank increments become \(1125,1539,1686,1566\). The fixed early \(g\) layers in \(\beta,\beta_r\) have \(x\)-rank contributions \((-1062,777,2970)\) and \((-1032,119,4485)\); removing earliest \(x\) positions preserves nonnegativity.
+
+### True prefix payments
+
+* With \(r\) already out, one remaining fork \(i\) with \(b\) out uses the \(i\)-first \(\alpha\) tail to pay \(xi\). At \(s=1\) the pair is \(549-549\), and otherwise the available positive tail is at least 1641 against at most 684. For one remaining \(j\) with \(a\) out, the \(j\)-first \(\beta\) tail pays \(xj\); at \(s=1,2,3,4\) the resulting remainders are \(6,1668,3651,5274\). At \(s\ge5\) the possible extra \(xgj,gxj\) cost at most \(2\cdot1062\) against \(12555-4596\). The \(gj\) tail itself is nonnegative after any true \(x\) cutoff. If the other branch label is still in the tail, taking it first gives the previous one-fork situation; the \(\gamma\) main tail instead pays \(xi,xbi\) or \(xj\), respectively. Prefixes \(xaj,xagj\) are positive by the preceding \(x\prec a\) correction. When two forks remain, split by their genuine order. In order \(ji\) at most two charges each of 1326 and 684 occur, for 4020 against a \(\gamma\) tail of at least 4113; in order \(ij\) at most 2652 is needed, and the \(x\prec a\) prefixes again have no debt. Existence of an early debt word makes the same-order early fork slots genuinely legal.
+* If \(r\) has not yet occurred and both forks remain, first allowed letters \(r,i,j\) reduce to the foregoing or to one remaining fork. For a lone \(j\), an \(r\)-first subword is the previous case, a \(j\)-first subword uses \(\beta_r\) or \(\gamma_r\), and an \(a\)-first subword fixes \(a\) as left in the shorter tail. With \(g\) first, the \(gj\) tail is nonnegative, and \(grj\) (2765) pays \(grxj\) (loss at most 1032); when the latter is feasible the former admits all corresponding \(x\) slots. With lone \(i\) and \(b\) already out, split \(r/i\) and use \(\alpha_r\). With lone \(i\) and \(b\) still in the active part, the \(i\)-first \(\gamma_r\) tail is nonnegative, and \(bri/brxi\) and \(rbi/rbxi\) use their own \(\alpha\) tails. The exception \(bi\) uses \(\alpha_r^*\); it and \(rxi,rxbi\) use a *single* \(ri\) main \(\gamma\) tail. Total charge is at most \(679+1326+684<4113\) if \(s\le2\), and \(2792+1326+684<5697\) otherwise. If the \(bi\) debt occurs, swapping the first \(b\) with the subsequent \(r\) witnesses a feasible \(ri\) tail: \(r\)'s predecessors are in \(A\), \(j\) is already out, and the delayed \(b\) stays before \(x,z\), hence before \(h\) and \(B\). Real \(i,x,g\) slots do not move. This witness proves the payer is nonempty; the image is not a second payment.
+
+These are disjoint physical first-letter groups within each frozen exterior bag. Empty or truly forbidden groups supply nothing. The fixed moments, availability, rank truncations, and all payments were independently checked, including the sign change inside \(\alpha_r^*\). No run over the 21,714 exterior parameter groups is required.
