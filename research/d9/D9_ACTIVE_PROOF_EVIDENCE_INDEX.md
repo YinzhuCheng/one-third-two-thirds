@@ -25,6 +25,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 ## 现役成员凭据：已核变更区间
 
+**宽五已接收，接题先排除（two_chain，phase 0/mode 0）。** [十四键批次的逐原参考接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/40a7ff44721a25a1ecadfe8c47e5e7065b36f220/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L167-L169)已将原字 `01235467` 的 **cid169/r1（ord644）** 从 F 升 P，将 **cid170/r1（ord646）**、**cid171/r1（ord648）** 从 U 升 P。ord644 的 V315 第 150 项是历史 F，不是现役 F；ord648 的旧首槽说明也不改变接收等级。**ord645（cid169/r2）和 ord647（cid170/r2）原字均为 `01234567`，不在该批次**；须分别核自己的现役状态。
+
 按冻结等级核对的**规范键**比较，下面 16 批实际变更（W4 六批、W5 十批）均未涉及 cid165/r8（two_chain）或 cid770/r3（v_first）。计数只用于定位区间，顺序为纸笔 P／结构化有限 F／未分类 U：
 
 | 冻结变更记录 | 段首 P／F／U | 段末 P／F／U |
