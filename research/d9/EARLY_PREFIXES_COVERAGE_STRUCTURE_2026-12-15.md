@@ -62,3 +62,34 @@ Under [§7's general two-child hypotheses](https://hexagonmath.org/pdf/2612.0208
 For §9.3 specifically the bounds \(h_2\le2.75\), \(M(\{1,2\})\le3.15\) and displacement at most \(1.694\) give \(h_y\le7.375\) or \(8.075\), against \(h_y\ge8.306\) if the first such label is late. No choice of a row or of its first exterior word is needed; even the restrictions on which labels have predecessor 2 and on the successor of 4 are unused in this D9 exclusion.
 
 **Effect and limit.** In §9 the marked Type 1, Type 2 and Type 3 tests each require both global presence of a code 2/3 and its absence in a named prefix of at least nine labels. This physical branch is therefore empty in D9; the 17,892 comparisons for (21) are not needed for that restriction. This does not establish their width-free inequality by another argument, exclude the Type-0 branch in general, or match any item in the distinct native D9 catalog. The imported §1 and §7 inputs are retained. No verifier, path enumeration, or finite rank-comparison table was run.
+
+
+## 6. Third child: D9 truncates §§4 and 10.1 differently
+
+Let \(m\) be the first mean-rank label after 4 with \(D(m)=\{1\}\), if it exists. As in §5 above, work under the original strict-counterexample hypotheses, with only minima 1 and 2. The [§2.1 bound](https://hexagonmath.org/pdf/2612.02085v1#page=4) \(h_1\le1.5\) only needs those minima and \(q=\Pr(f(2)<f(1))\le1/3\): deletion monotonicity keeps the next-step probability for 1 at least \(1-q\) at each original prefix avoiding 1. Thus this bound applies before the third child is excluded; it does not borrow the later two-child hypothesis from §7. The rank midpoint estimate and [§1](https://hexagonmath.org/pdf/2612.02085v1#page=2) now give
+\[
+  m-1.79301\ \le\ h_m\ \le\ \tfrac12(h_1+\iota(m)+3)
+  \ \le\ \tfrac12(h_1+12)\ \le\ 6.75 .
+\]
+In particular \(m\le8\); it is the mean-rank comparison, not the purely topological position bound of §4 above, that stops the true D9 entrance at 8.
+
+- **[External §10.1–10.2, pp. 28–29](https://hexagonmath.org/pdf/2612.02085v1#page=28).** Before §10.1, the continuation of fifth codes 2, 3 and 5 has already reached the remaining eight-label words in the `live` files; each has exactly the code-1 labels 3 and 4 **among the first eight** (TeX lines 2112–2132). A third child, if any, has \(m\ge9\). Thus the true D9 domain of §10.1 is empty on those parents. No `late.py` bound or `third.txt` marked score of §10.2 is needed there to infer \(d=2\). The preceding ordinary frontier proof and the subsequent two-child continuation are unaffected; this does not retroactively rule out third children in shorter words by degree alone.
+- **[External §4, pp. 12–14](https://hexagonmath.org/pdf/2612.02085v1#page=12).** The starting word is only \((0,0,1,1,7)\) (TeX lines 881–907). The absence of a third child through label 8 is not an initial assumption. The special caps, start-event score and the \(\eta=21\) rows require \(m\ge9\) and \(m>n\) (TeX lines 968–992). This marked domain is empty in D9. At \(n=7\) the traversal expressly sends \(d_8=1\) to a separate branch. A first third child at 6 or 7 is also allowed by the structural opening; neither can enter an \(\eta=21\) test. In the source these early cases are covered by the ordinary traversal, not by the late comparison. \(\eta=0\) means the **ordinary score**, not a predicate equivalent to \(m\le8\); only the marked late slice can be replaced wholesale. The published prose does not identify a specific ordinary row for either \(m=6\) or \(m=7\).
+
+**Two early exclusions, not a full replacement.** The original displacement bound gives \(\iota(m)\ge 2m-8.08602\). To sharpen it, [§3's claim](https://hexagonmath.org/pdf/2612.02085v1#page=10) applies under \(\delta(P)\le1/3\) without any third-child or width restriction and gives displacement at most \(1.688\). Thus \(\iota(m)\ge2m-7.876\). A code-1 label \(m\) has exactly \(m-2\) earlier incomparable labels, which gives the following **necessary** budgets.
+
+| \(m\) | Minimum total incomparable degree | Minimum number of later incomparable labels |
+|---|---:|---:|
+| 6 | 5 | 1 |
+| 7 | 7 | 2 |
+| 8 | 9 | 3 |
+
+So an actual remaining \(m=8\) case would saturate the D9 budget. For example, \(m=8\) with at most two later labels incomparable to 8 is impossible under the stated original-law hypotheses.
+
+A separate early subcase permits this degree to be nine. Suppose \(m=8\) and \(D(7)\) contains even one label strictly above 1 (for example label 3). Then \(7\parallel8\), \(D(8)=\{1\}\subseteq D(7)\), and the strict-counterexample comparison gives \(\Pr(f(8)<f(7))<1/3\). Apply [§8, Eq. (16), p. 22](https://hexagonmath.org/pdf/2612.02085v1#page=22) to \(x=7,y=8\). Its count \(\#\{v\in D(7):D(8)\subseteq D(v)\}\) is at least one. Therefore
+\[
+ h_8\ \ge\ h_7+\tfrac14(h_7-h_1)+\tfrac13+\tfrac{5}{24}
+ \ \ge\ 1.25(5.312)-0.25(1.5)+\tfrac13+\tfrac{5}{24}
+ \ =\ \tfrac{1021}{150}\ >\ 6.75 .
+\]
+This early condition is compatible with actual topological prefix data even when 8 has degree nine: take the complete masks \((0,0,1,1,7,15,31,1,127,383,895)\). The last three labels form a chain above the first seven and are incomparable with 8. This is a true D9 model with those structural relations, not a claim that the displayed order satisfies the counterexample's mean-rank conditions. In general \(m=6,7,8\) are not fully excluded by the present argument and still require the early proof or a further structural theorem. No external certificate was run and no native D9 entry was changed.
