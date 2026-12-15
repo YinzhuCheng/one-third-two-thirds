@@ -14,7 +14,7 @@
 ## 已审子类／未升档
 
 - **W5 cid291/r3（ord1007，唯一原别名）仍为 F。** 冻结身份为 phase 0 / mode 0，零基 `records[290].rows[2]`，原字 `012354678`。旧核定位：V314 bind #66；归档 `proofs/d9-w313-q9-support2-audit.md:162`，held383 四旗 Bernstein 最低 \(503/2\)。[邻近的 r1 接收记录](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41389f5f1b9e06f6a6a699e85bc31a527eefcbc1/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L588-L590)明确只覆盖不同原参考，不能作为 r3 的升档证据。
-- [真实 103 且 \(U(c)\subseteq U(s)\) 的原评分纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/00238af40791c605e8e5fb42d51ad00d46081fca/research/d9/D9_W5_CID291_R3_SUPPORT103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)已独审：同一真实余词恢复两根的合法孔，唯一负型的分数 \(-1\) 由唯一逆像的合法移位送到 \(+4\)；全组原评分严格正。4,135 条原词的独立复算只校准，不承担证明。**没有真实 103，或存在不等 \(s\) 的 \(c\) 后继，仍未覆盖**；这些域仍依赖旧核，不改 D9 分子。
+- **在 \(U(c)\subseteq U(s)\) 的整子域，原评分严格正。** [有真实 103](https://github.com/YinzhuCheng/one-third-two-thirds/blob/00238af40791c605e8e5fb42d51ad00d46081fca/research/d9/D9_W5_CID291_R3_SUPPORT103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)与[无真实 103](https://github.com/YinzhuCheng/one-third-two-thirds/blob/048a54c3871514e61518a4ccc508dfaeb824dd8f/research/d9/D9_W5_CID291_R3_NO103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)两个纸笔子域均已独审。按各自同一删 \(c\) 的实名骨架归组，三种亏型用 \(-1\to+4,\ -3\to+3,\ -4\to+3+12\) 的真孔补偿，不重复计受体。真宽五校准（两枚 \(c,s\) 共同后继均不等 \(r\)）有 67,620 条原词、原评分和 63,552；复算不承重。**仅剩外部补域：存在不等 \(s\) 的 \(c\) 后继。** 旧四旗有限核仍覆盖未替换部分，原项仍为 F，净增 0。
 
 ## 现役成员凭据：已核变更区间
 
