@@ -34,3 +34,11 @@ This proves the criterion with a fixed pair, without any choices made within ind
 ## Consequence for width
 
 Under D9 a frontier of size at least eight uses at least seven incomparability places per member, so it satisfies the criterion. Every maximum antichain \(H\) is the full frontier after the ideal \(\bigcup_{h\in H}D(h)\): all of \(H\) is eligible and no frontier is larger than the width. Therefore **D9 posets of width at least eight have a balanced pair**, or equivalently every D9 counterexample has width at most seven. Nothing here assumes the same bounds when the degree cap is removed; in particular this is not an unconditional width-eight theorem.
+
+### Spacing between seven-point frontiers in a D9 counterexample
+
+This additional consequence is independently reviewed. Let \(I\subsetneq J\) be comparable ideals with seven-point frontiers and \(d=|J-I|\). Any initial frontier point \(x\) surviving outside \(J\) is still in the terminal frontier. It is incomparable with every point of \(J-I\): if a point preceded \(x\), it would lie in \(I\) because \(x\) was eligible there, while if \(x\) preceded a point of \(J\), the ideal property would put \(x\) in \(J\). Thus every survivor already misses the \(d\) added labels and six terminal frontier mates.
+
+For \(d=2\), at least five initial labels survive and have at most one missing point in \(I\) or beyond the terminal frontier, combined. Partition them by whether they have a missing point in \(I\). Two in the same class have equal complete past or equal complete future, and each directed set difference on the other side has size at most one, so the multiplicity-two rotation proves balance. For \(d=3\) at least four survive, and all have complete past \(I\) and complete future \(P-(J\cup F(J))\), so any two are exchanged by an automorphism. For \(4\le d\le6\) some initial point still survives, contradicting the budget. For \(d\ge7\), none survives.
+
+Accordingly, along any single linear extension of a D9 counterexample, the prefix lengths whose frontiers have seven points are singleton runs or runs of two consecutive lengths, and the distance from the end of one run to the start of the next is at least seven. The associated frontiers across runs are disjoint. This does not compare incomparable ideals and does not by itself settle width seven.
