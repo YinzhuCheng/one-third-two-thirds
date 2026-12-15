@@ -243,3 +243,51 @@ An early \(x\) preceding the final remaining fork yields the \(x=1\) row of the 
 * If \(r\) has not yet occurred and both forks remain, first allowed letters \(r,i,j\) reduce to the foregoing or to one remaining fork. For a lone \(j\), an \(r\)-first subword is the previous case, a \(j\)-first subword uses \(\beta_r\) or \(\gamma_r\), and an \(a\)-first subword fixes \(a\) as left in the shorter tail. With \(g\) first, the \(gj\) tail is nonnegative, and \(grj\) (2765) pays \(grxj\) (loss at most 1032); when the latter is feasible the former admits all corresponding \(x\) slots. With lone \(i\) and \(b\) already out, split \(r/i\) and use \(\alpha_r\). With lone \(i\) and \(b\) still in the active part, the \(i\)-first \(\gamma_r\) tail is nonnegative, and \(bri/brxi\) and \(rbi/rbxi\) use their own \(\alpha\) tails. The exception \(bi\) uses \(\alpha_r^*\); it and \(rxi,rxbi\) use a *single* \(ri\) main \(\gamma\) tail. Total charge is at most \(679+1326+684<4113\) if \(s\le2\), and \(2792+1326+684<5697\) otherwise. If the \(bi\) debt occurs, swapping the first \(b\) with the subsequent \(r\) witnesses a feasible \(ri\) tail: \(r\)'s predecessors are in \(A\), \(j\) is already out, and the delayed \(b\) stays before \(x,z\), hence before \(h\) and \(B\). Real \(i,x,g\) slots do not move. This witness proves the payer is nonempty; the image is not a second payment.
 
 These are disjoint physical first-letter groups within each frozen exterior bag. Empty or truly forbidden groups supply nothing. The fixed moments, availability, rank truncations, and all payments were independently checked, including the sign change inside \(\alpha_r^*\). No run over the 21,714 exterior parameter groups is required.
+
+
+## \((r,b)\), first direction when \(F\ge0\): independently checked paper row
+
+Put \(D_0=\Pr(r\prec b,\ \text{at least one of }r,b\text{ after last }A)\). Under the complete reverse hypotheses,
+\[
+17(3D_0-1)-3F+24C_1+8C_2+6C_4\ge0.
+\]
+This section does not cover the other direction. Set \(u_0=[r^-b^+]\), \(k_0=[r^+b^+]\); the original-word expression is
+\[
+38+3u_0+(51[r\prec b]-36)k_0+12[W]-72[x\prec z]+24[x\prec a]+18[R]-6[a\prec b].
+\]
+Freeze the true prefix through the last \(A\), the outside labels, and the absolute active slots. Both forks have the real upper bounds, \(x,g\) have their real lower bounds, and preserve optional \(j<g\). At least one of the two \(i,a\), \(j,b\) branches remains, since their retained predecessors together cover \(A\). If \(g\) is in the frozen left prefix, using a virtual late slot replaces \(W=1\) by zero and discards exactly 12 per word. If a \(B\) label lies before the final active slot, every active label except \(g\) must precede that \(B\) label; take \(g\) fixed at the late slot, and preserve true outside restrictions by the choice of slots. A virtual slot is a score device, not a swap across true successors.
+
+### Fixed short tails
+
+After \(i,j\) are available, \(\alpha,\beta,\gamma\) retain only \(a\), only \(b\), or both, respectively. Use subscript 1 if \(r\) is still active and 0 when it was on the left. The constant parts are \(38\) for \(\alpha\), \(41\) for \(\beta_0,\gamma_0\), and \(2+51[r\prec b]\) for \(\beta_1,\gamma_1\). The early \(a\) and \(a\prec b\) flags are zero in \(\alpha\), one in \(\beta\), and counted genuinely in the double-tail type (its early-\(a\) flag is zero). Form the bottom ordering by permuting \(x\) and the remaining \(a,b\), adjoining \(h\), inserting \(z\) freely and \(r\), if present, before \(x,z\). Insert \(g\) at a permissible hole after \(a\). For a bottom length \(l\), insertion after bottom rank \(s\) adds to \(x\)-rank \(t_x+[s<t_x]\) and reverse \(g\)-rank \(l+1-s\) the value
+\[
+c_0-72[t_x<t_z]+24[t_x<t_a]+18[R]-6[a\prec b]+12[s<\max(t_x,t_b)].
+\]
+A label already to the left is assigned rank zero, with the events defined in the full word. The reverse \(g\)-rank vectors summed across \(x\)-ranks, and signs of cumulative \(g\)-columns by successive \(x\)-rank, are:
+\[
+\begin{array}{c|r|c}
+\alpha_0&(40,40,12,6)&--++\\
+\alpha_1&(10,10,-6,12,6)&--++\\
+\beta_0&(64,64,112,160,160)&-+++\\
+\beta_1&(58,58,118,190,190,190)&--++\\
+\gamma_0&(204,204,174,122,16)&--+++\\
+\gamma_1&(38,38,52,102,2,-8)&+--++ .
+\end{array}
+\]
+The first \(x\)-row of \(\gamma_1\) is \((16,16,30,33)\). All actual \(x\)-suffixes and \(g\)-prefixes of these sums are nonnegative; for \(\gamma_1\) check the total and the total after removing row one. The bottom counts before \(g\)-insertion are \(8,11,8,11,30,52\), independently recomputed.
+
+### Earlier-fork payments
+
+If \(r\) is already on the left, use a separate principal tail for each genuine fork order. \(\alpha_0\) pays \(xi\)'s \((-30,-30,-20)\). \(\gamma_0\) pays at most two early-\(x\) prefixes with neither \(a,b\) out, each bounded by \((-80,-80,-42,-3)\); retained amount \((44,44,90,116,16)\). With last fork \(i\) and \(b\) out but \(x\) not, \(bi\) or \(jbi\) gives \((64,64,30,15)\); if \(x\) is also earlier there are at most three losses \((-21,-21,-14)\), so combine the resulting \((1,1,-12,15)\) with the retained amount from \(\gamma_0\). If an early-\(x\) loss truly exists, \(x\)'s first slot in each payer is no earlier and all those \(x\) positions are allowed.
+
+With last fork \(j\) and \(a\) placed before it, \(x\prec a\prec j\) contributes nonnegatively. For \(a\prec x\prec j\) with \(g\) still out, the vector is \((-57,-57,-45,-21)\); early-\(g\) variants cost at most 21 each only in the fifth and sixth reverse columns. The \(\beta_0\) payer leaves \((7,7,67,139,139,-21)\) or better. If \(j<g\) these early-\(g\) costs are absent. For \(g\prec j\) with \(x\) not yet out use the fixed \(g\) tail with re-evaluated \(x\) lower bound in the remaining actual slots; the virtual late position just calculates the score, and the real \(W\) adds 12 per word. Payments do not combine or duplicate different true fork orders.
+
+If \(r\) is still on the right and both forks remain, first \(r\) reduces to the preceding situation with an extra 12 in each word, and first \(i\) or \(j\) leaves one fork. With lone \(j\), an early \(a\) is frozen first; \(j\)-first gives \(\beta_1\) or \(\gamma_1\). An early \(g\) requires early \(a\); if \(x\) precedes \(j\) the score is at least \(53+12+18-6-72=5\), and if not then the fixed early-\(g\) tail is treated with the \(x\) cutoff in the remaining actual slots. With lone \(i\) and \(b\) already out, \(i\)-first gives \(\alpha_1\); \(r\)-first has the earlier calculation.
+
+For lone \(i\) with \(b\) still active, the actual strings through \(i\) are
+\[
+i;\quad ri,bi;\quad rbi,bri,rxi;\quad brxi,rbxi,rxbi.
+\]
+The \(i\) main tail is \(\gamma_1\). Sum \(ri,bi\) using \(\gamma_0+12,\alpha_1-36\) (these are per-word offsets) to obtain \(L=(178,178,132,110,10)\). Add \(rbi,bri\) using \(\alpha_0+15,\alpha_0-36\) to obtain \(K'=(90,90,30,59,10)\). The absolute \(x\)-rank is measured from the same one-fork group start, not from each shortened head: first \(x\) is rank 3 after \(ri,bi\) and rank 4 after \(rbi,bri\). Both sign runs are \(+--++\) with first row \((16,16,30,33)\), so the actual suffix is nonnegative. A fork upper bound of only 1,2,3 admits \(\gamma_1,\gamma_1+L,\gamma_1+K'\), respectively, plus any nonnegative \(rxi\). At upper bound 4, \(rxbi\) is nonnegative. If the loss \(brxi=(-138,-138,-92)\) is feasible, so is \(rbxi=(15,15,10)\) and \(x\) is legal by rank 3. Thus \(\gamma_1,K'\) can both be taken in full, with combined net vector \((5,5,0,161,12,-8)\), whose prefix sums are all positive. No other fibers supply these payments.
+
+The case distinctions, offsets, fixed moments, rank cutoffs and no-double-use claims were independently checked. Adding the raw original bags proves the row for every genuine allowed external relation. With \(F\ge0,\ p>2/3,\ X,M<1/3,\ R\le M^2\), it implies \(D_0>1/3\). This replaces this one row's finite sign check.
