@@ -273,3 +273,51 @@ Indeed, the released labels in each such prefix persist on continuation so the g
  (0,0,1,1,7,7,23,9,63,63,95,95).
 \]
 Here \(A=\{5,6,7\}\) with \(5<7\), \(B=\{8\}\), and \(C=\{9,10,11,12\}\). The pure \(A\) two-letter sets \(\{5,6\}\), \(\{5,7\}\) release respectively \(\{9,10\}\), \(\{11,12\}\), and no one-letter prefix can release a common point. The full degrees are \((1,4,3,5,3,6,5,9,5,5,5,5)\); the original first seven rank sums are strictly increasing, \((18240,33720,42840,59160,73480,88040,102600)\), all below the later sums. The genuine \(S\)-law has \(960\) words, \(u=2,\ v=l=1/8\), with \(L=1\) precisely when 8 is first. Summing the true completion formulas gives \((\sum F,\sum G,\sum H')=(14280,5160,4560)\), also recovered by original ideal recurrence; in particular \(\Pr_P(3\prec2)=43/119\). This calibration meets the structural assumptions, not strict majority imbalance. No \(\texttt{post.txt}\) replay, full §5 closure, catalog change, or independent proof grade is claimed.
+
+
+### 9.1. Joint first/second release gate, including zero and one
+
+Keep the same original \(F,G,H'\) and no-balance implications, and take \(C\cap\min S=\varnothing\). All first- and second-prefix probabilities below are taken in the auxiliary uniform \(S\)-law, not in the projection weighted by \(F\). Put \(a=|A|\le7\) because 4 is incomparable with every member of \(A\) and also with 2 and 3. Similarly \(|B|\le7\). On a pure \(A\) prefix of length \(m\), let \(\kappa_m\) be the number of available genuine \(C\) points, capped at 2. Define
+\[
+ f_i=\Pr_S(\kappa_1=i\mid U\ge1),\qquad
+ \tau_{ij}=\Pr_S(U\ge2,\ \kappa_1=i,\ \kappa_2=j),\quad 0\le i\le j\le2 .
+\]
+These probabilities are not independent. Already released \(C\) labels remain available along the run.
+
+**Two signed-off bounds.** Using only the persistent D9 hazard of each released point, the one-letter bound is
+\[
+ u\le \alpha\sum_i\frac{f_i}{\beta+i/10}
+ < 3-\frac67 f_1-\frac43 f_2
+ \qquad(\beta>1/4,\ \alpha=1-\beta).
+\]
+If \(q_j=\sum_i\tau_{ij}\), \(\mu=f_1+2f_2\), then
+\[
+ u\le \alpha+\sum_j\frac{q_j}{\beta+j/10}
+ < 2-\frac{\mu}{6}+\frac{16}{9}q_0+\frac{40}{63}q_1 .
+\]
+Indeed, after a first letter with \(\kappa_1=i\), the conditional chance of a second \(A\) is at most \(\alpha-i/10\); hence \(\sum_j\tau_{ij}\le\alpha f_i(\alpha-i/10)\). Summing bounds the total second-prefix mass by \(\alpha(\alpha-\mu/10)\). Use \(\beta>1/4\) and \(\alpha<3/4\), and subtract the \(j=2\) baseline from the \(j=0,1\) terms. Thus \(32q_0/3+80q_1/21\le\mu\) suffices to exclude the strict counterexample, and neither \(q_0\) nor \(q_1\) is required to vanish. Positive \(l\) can be retained via \(\beta>(1+4l)/(4+4l)\) and the actual target \(u>2+3l\).
+
+**Improved joint bound from actual incomparable losses.** Once a common point \(c\) is available after a pure \(A\) prefix, every additional \(A\) letter is truly incomparable with \(c\). It cannot be a predecessor of this already available \(c\), nor its successor, since a successor of \(c\) is also above 4. If there have been \(t\) subsequent \(A\) letters, the first probability of \(c\) in the conditional tail is at least \(1/(10-t)\), by its actual remaining hole count. For a true two-letter prefix with \((\kappa_1,\kappa_2)=(i,j)\), retain any \(i\) witnesses from the first release and any \(j-i\) new witnesses. On \(t\) additional \(A\) letters beyond the second, the first witnesses have each lost \(t+1\), the new ones each \(t\), genuine incomparable partners. The contributions are disjoint from those of initial \(B\) minima. Hence, for \(r\ge0\), define
+\[
+ \mathcal T_{ij}(r;\beta)=
+ \sum_{d=0}^{r}\prod_{t=0}^{d-1}
+ \left(1-\beta-\frac{i}{9-t}-\frac{j-i}{10-t}\right)_+ ,
+\]
+where the empty product is one. Summing the conditional survival bounds, with at most \(a\) pure \(A\) letters in any true word, gives
+\[
+ \boxed{u\le \alpha+\sum_{i\le j}\tau_{ij}\mathcal T_{ij}(a-2;\beta).}
+\]
+If \(a<2\), there is no second term. This retains the joint first/second probabilities even when the old \(j=2\) structural condition fails. The one-letter analogue uses products of \((1-\beta-i/(10-t))_+\) up to \(d=a-1\), against \(\alpha f_i\); a smaller known residual incomparable degree immediately after release may replace 9 in the corresponding denominators. In particular if every possible first \(A\) releases even one \(C\), then at the loose endpoint \(\beta=1/4,\ a=7\) the bound is
+\[
+ \frac34\sum_{d=0}^{6}\prod_{t=0}^{d-1}\left(\frac34-\frac1{10-t}\right)
+ =\frac{4064087}{2064384}<2 .
+\]
+This does not require any release on the \(B\) side. The joint bound and its one-release corollary have separate internal proof checks; the short products are analytic bounds, not an exterior-rank table.
+
+**A genuine mixed case.** Use complete masks \((0,0,1,1,7,7,23,87,215,39,11,11,3083,63)\); the first seven labels are the actual mean-rank first seven (later labels here just name the relations). The six \(A\) points are 5–10, the three \(B\) points are 11–13, and the one common point 14 has \(D_S(14)=\{5,6\}\). D9 holds. Among \(15360\) genuine \(S\)-words, \(\beta=3/10\), all first releases are zero, and \(\tau_{00}=7/40,\ \tau_{01}=7/24\) are both positive. The first-letter finite bound at the actual \(\beta\) is \(2058819/1000000>2\), but the joint bound is \(1477829/800000<2\). Holding the actual \(\alpha=7/10\) and using only the loose \(\beta\ge1/4\) in the joint products gives \(1082653/552960<2\); treating both \(\tau\) classes as if they released nothing would instead yield \(1631/768>2\). Direct tail completion and original ideal recurrence both give \((\sum F,\sum G,\sum H')=(213120,70400,78720)\). The model calibrates the gate, not strict imbalance. For the one-release corollary with \(L>0\), use \((0,0,1,1,7,7,23,9,87,31,47,351)\): all first \(A\) release one \(C\), whereas \(5,7\) still leaves only one. These are true mean-rank labels, with \(672\) \(S\)-words, \(l=1/8\), and \((\sum F,\sum G,\sum H')=(9996,3612,3192)\). That model does not satisfy the strict-counterexample requirements.
+
+**Where the release-only estimate stops.** For a pure \(A\) prefix of length \(r\), any original \(B\)-minimum \(b\) has lost exactly those \(r\) incomparable \(A\) partners. If \(p_b\) is its initial \(S\)-first probability and \(\iota_S(b)\) its incomparable count in \(S\), one can replace the constant \(\beta\) in the continuation hazard by the true lower bound
+\[
+ \beta_r=\sum_{b\in\min B}\max\left(p_b,\frac1{1+\iota_S(b)-r}\right).
+\]
+This follows from the original first-probability monotonicity and the true remaining slot count separately for each \(b\); it does not require a common release. For illustration take complete masks \((0,0,1,1,7,7,23,87,215,39,39,11,11,6155,16383)\). They give the same physical initial seven, \(|A|=7\), \(B\) with two minima followed by its top, and \(C\) with one point above both whole blocks. The auxiliary law has \(\alpha=7/10,\ \beta=3/10,\ u=7/4,\ v=3/8,\ l=0,\ \tau_{00}=7/15\). Even with true \(\tau_{00}\) and the finite truncation the release-only test gives \(1036273/500000>2\), while using \(\beta_r\) for \(r=2,\dots,6\) gives \(434/225<2\). This failure is of the coarse bound, not of balance. In fact, whenever \(|A|=7\) and \(B\) has two minima, each such minimum exhausts D9 on \(A\), child 3 and the other \(B\) minimum. Hence both have true \(D=\{1,2,4\}\) and both must precede every point of \(C\) or of nonminimal \(B\) (the converse would contradict their minimality in \(S\)). Their complete \(U\)'s coincide, giving the fixed original comparison \(1/2\) by swapping them. The general remaining low-release branch, without either the improved hazard gate or a structural comparison, is not claimed closed.
