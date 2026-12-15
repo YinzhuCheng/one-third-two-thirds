@@ -1268,3 +1268,13 @@ Independent source and transfer review identifies frozen 085 `two_chain`, phase 
 Exact transfer: **+1 paper key and +1 original alias, F→P**; the unclassified set and denominator are unchanged.
 
 **Current exact grades:** paper **128,771 / 129,695 (99.28756%)**, 231,562 aliases; structured finite **436 / 584**; unclassified **488 / 620**; total non-paper **924 / 1,204**. Denominator unchanged.
+
+### December 16 JST: width-five ord626 / cid166 r1, five real late holes (F → P)
+
+The [independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b56fe247846b0f1412c79c8a71cff6c83a4b4211/research/d9/D9_ORD626_FIVE_TRUE_HOLES_PAPER_2026-12-15.md#L1-L96) retains the literal original score `3(15[v≺u]+3[R≺c]+[T≺R]+10[W≺T])-29`. Every complete true exterior word has original score at least 2517: the point W has four physical core incomparabilities and therefore at most five genuinely late exterior holes. A negative group is paid only by true reconstructions on the same complete exterior word, using the same fixed R hole where needed. Here the proof includes the genuinely possible bare support 15 using the original full K_c canonical prefix. The proof does not impose the b-minority hypothesis on the individual exterior word, and replaces all 48 old sign flags; its only fixed arithmetic is the naked-core moments and elementary slot sums. The separately audited six/seven-hole extension is not part of this intake.
+
+Frozen 085 `two_chain`, phase 0/mode 0, zero-based `records[165].rows[0]`, cid166/r1, only original reference `01234576`, physical masks `(0,0,1,1,2,7,11,15)`, original `[[3,15],[8,3],[13,1],[14,10]]`. Normalized tuple `(0,(0,1,2,3,4),(0,0,1,1,2,7,15,11),0)`, tagged key/singleton alias-group SHA-256 `6adcfaca0eb745dd823db160ea13d282cc91e14b02b3e31c9e523c89bf6d9583` / `0eb5b8da0ac0391620e50ea95cf7c92520c77e09d318d94054a9df24dba77086`. V315 `NEW_NATIVE_BINDS` #143, held 255/all eight, `q8_strict.log` L126: `626 255 0 2517 [[15,24,2517,null],[19,16,2517,null],[39,8,2517,null]]`. The independent source reconstruction checked the 125 keys / 148 aliases original candidate roster and the 117 keys / 139 aliases officially admitted net roster in this width, and excluded previous P intakes and later original-reference upgrades. This is not a transfer from the different scores of 631 or 633. The separately tracked other width is not counted in this entry.
+
+Exact transfer: **+1 paper key and +1 original alias, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **128,772 / 129,695 (99.28833%)**, 231,563 aliases; structured finite **435 / 583**; unclassified **488 / 620**; total non-paper **923 / 1,203**. Denominator unchanged.
