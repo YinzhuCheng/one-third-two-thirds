@@ -42,3 +42,25 @@ For transparency, the following are the **changes from mask 9 to mask 13**, not 
 | 159,6 | 0 | 5 | 21 |
 
 For \(t=3\) the only used coefficients 1023,511,447 at zero shift rise by 52203,18856,2676 respectively. The two apparent exceptions in the earlier rows lie wholly in the paid late-7 sector: 895 only needs to be nonnegative (at \(t=0\) it is 3069), while 383 was used to cover at most 1680 from 95. In the new mask, 95 at zero shift is exactly zero and its shifted values are nonnegative, so no reserve at all is required. The remaining bounds of the earlier summation, point by point on genuine suffix tapes, are retained. Hence the full F-first 13 branch has the same strict \(2101\) bound. This uses a fixed moment identity, not an actual gap-profile sign check or a transfer from a second exterior. First masks 11 and 15, and whole-key closure, require separate attention.
+
+## First-exterior mask 15: lower bound 1294 with the same tail pairing
+
+**Independent SIGN.** For \(D(F)=\{0,1,2,3\}\), all the true cutoff arguments above apply. Change only the fixed prefix plane to ideals containing 15. The old late-7 account is nonnegative with the new moments (95 and 303 at zero shift, and 303 at shift 6, are zero); the held 447 term may all be used in the late-8 account.
+
+For \(t=0,1,2\) put \(n=3-t\), \(A=\max(0,-G_{767}(0))\), \(B=-G_{255}(0)-nG_{223}(0)\), \(P=G_{191}(6)\), \(D=-G_{191}(0)-(n+1)G_{159}(0)\), \(H=\min(K+P,D)\), \(K=G_{447}(0)\). The new \(G_{159}(6)=0\), so \(P\) is the positive per-position credit when 8 comes before 6. \(M_0=G_{1023}(0)\), \(L=G_{511}(0)\). These are the same genuine slots and clipping scheme as for mask 9. The elementary bound on the \(j\)-th real later-9 column is
+\[
+\Delta_j=L-nB+jH-\tfrac12Dj(2n+3-j)\quad(1\le j\le n);
+\]
+the later-column value is \(\Delta_{\rm tail}=\Delta_n+nD\). No column beyond the actual 9 cutoff is included. The leading differences equal \(H-D(n+2-j)\le0\), so the entire remaining sum is at least
+\[
+M_0-nA-nB+n\min(0,\Delta_n)
+\]
+as soon as the tail difference is nonnegative. Independent fixed-moment arithmetic gives:
+
+| \(t\) | \(M_0-nA-nB\) | \(\Delta_n\) | \(\Delta_{\rm tail}\) | lower bound |
+|---:|---:|---:|---:|---:|
+| 0 | 8080 | −2262 | 159 | 1294 |
+| 1 | 17098 | −1647 | 1701 | 13804 |
+| 2 | 34020 | 2923 | 5843 | 34020 |
+
+At \(t=3\) the three remaining stock terms are positive with \(M_0=67758\). This is one symbolic estimate in the actual 9 cutoff using only fixed marked moments. There is no enumeration of tube profiles or varying exterior parameters. The original F-first masks 9,13,15 are now covered on every true exterior order, independently of the already separate second-exterior masks 9 and 11. The F-first mask 11 and whole original key have not been admitted.
