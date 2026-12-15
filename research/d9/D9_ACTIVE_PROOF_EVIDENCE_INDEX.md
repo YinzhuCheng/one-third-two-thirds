@@ -111,11 +111,11 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [论文 §13 的真前沿插位桥（已独审）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/67e571d66bc99abfe629c0e52f7d5c41ccd567de/research/d9/D9_TRUE_FRONTIER_INSERTION_BRIDGE_EARLY_PREFIXES_SECTION13_2026-12-15.md#L104)以真合法孔给概率下界，仍保留原论文严格反例的平均秩方向；覆盖 §13.1 指定小码、d 型首 40 个选择及 §13.3 指定的 p 九／s 三正晚码分流。[八点四比较（已独审）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ba955007580d43a596d470ef418cdd5d0fe53391/research/d9/D9_EIGHT_POINT_FOUR_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L123)补上四个 d 父序余下 84 个选择和 s 型 r=63 的 28 个普通延伸，保留固定裸矩和一元端点代入。40 和 84 是同一范围的互补入口，不重算已有 40 或 p／s 分流。两枚早 31 的真反控只否定这四指标的统一非负定价。两项均为论文的 D9 子域替代，不计下方 §13.4 的规范截止覆盖，也不计宽四／宽五目录。
 
-**论文 §13.3 的 s 型六比较（均已独审）。** [三个真正外部门槛的正性证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L39)仍需检验 66,183 条累计前驱支持链，是结构化有限。[只对 s63 的 479→511 尾段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L82)可用纸笔：前段的累计支持都包含于 479、每枚外点仍等 6、7、8 中至少一枚，479 类真标签补等 6，按实际多出的原补全求差。不能据此替掉三个父序的整个有限核，也不重复计入已列的 s63 普通域四比较。
+**论文 §13.3 的 s 型六比较（均已独审）。** [三个真正外部门槛的正性证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L39)仍需检验 66,183 条累计前驱支持链，是结构化有限。[只对 s63 的 479→511 尾段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L82)可用纸笔：前段的累计支持都包含于 479、每枚外点仍等 6、7、8 中至少一枚，479 类真标签补等 6，按实际多出的原补全求差。不能据此替掉三个父序的整个有限核，也不重复计入已列的 s63 普通域四比较。[普通 r31、r55 的九点四比较（已独审纸笔）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/28c804e0c9ad47f2b4455934e84f2ab2e4e8dde6/research/d9/D9_TYPE_S_R31_R55_NINE_POINT_FOUR_COMPARISON_PAPER_SECTION13_2026-12-15.md#L3)把真实实名 8 放进外词，首枚须真等 4、5、6 中至少一枚，分别覆盖 r31 的一个十点父域、r55 的 29 种十一点支持；加上旧 s63 的 28 种，D9 下三个普通入口都已有独立纸笔路径，不再依赖上面的六比较有限核。66,183 仍是原六比较在更宽逐外词门槛下的独立有限结论。正晚码另见真前沿桥，不重复计。
 
 ### Early Prefixes §13.4：首条 type-d 的截止顺序
 
-对象：`seven/rows.txt` 首条 type-d 原评分的固定截止顺序；已独审，对任意非负段长。现已验收 326/360（尚余 34）：首七实名是 1 至 7 的 198/198，其余 128/162；按门 2／5／9 分别为 144/160、112/126、70/74。只统计这一评分行，旧底面及上游仍保留。
+对象：`seven/rows.txt` 首条 type-d 原评分的固定截止顺序；已独审，对任意非负段长。本评分行现已验收 360/360（已无剩余）：首七实名是 1 至 7 的 198/198，其余 162/162；按门 2／5／9 分别为 160/160、126/126、74/74。全数为该行的结构化有限替代，仍有固定整数核和原论文上游，不是全纸笔、整篇闭合或 D9 目录覆盖率。
 
 §7.24 验收时共计**首条 type-d 原评分行 234/360**：首七实名恰为 [7] 的 198 条已有替代证明（198/198，含本批 36 条结构化有限）；其余仍为 36/162。沿用的先前底面仍需精确核固定整数系数，该比例不代表整个 §13。上游、整行、检查文件和 D9 等级均未改。
 
@@ -125,7 +125,11 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [§7.38 正式验收（数学及来源均独审；在旧 270 条上新增 50 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c6f3c82f0bb283d05f160a79b5f05de6f2959a51/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L2454)：25 个前六实名顺序各接两种真实末序。十个直接入口每新增一枚真正的 191 类外点，原分锐增量至少 1,377,878,582；其余十五个入口补上 5 及其全部真前驱后，只得完整原分严格正，不宣称自身的锐增量。191 段长度为零时接原来 127 段长度为零的基面，保留 63 段。14 项负系数不重复偿付；新固定核仍需对 200 个前向量配 6 个后向量判号，旧基面仍承重。属于结构化有限替代，未闭合整行，不计 D9。
 
-[§7.39 正式验收（数学及来源均独审；在旧 320 条上新增 6 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/057f9b1b00d48c8ad38936307c90dff5e3376d1a/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3017-L3129)：前五为 13258 或 21358，各接三种后序；先按 §7.21 给真正已等 7 的 223、479 类补 6，再用新增一枚实际 151 类外点的长度差退至 151 零长，接回 §7.37 的已证基面。仍有 38×38 固定整数配对（1,437 正、7 零），是结构化有限替代。早 151 经 159 再进入 191 的四条未覆盖；不计 D9。
+[§7.39 正式验收（数学及来源均独审；在旧 320 条上新增 6 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/057f9b1b00d48c8ad38936307c90dff5e3376d1a/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3017-L3129)：前五为 13258 或 21358，各接三种后序；先按 §7.21 给真正已等 7 的 223、479 类补 6，再用新增一枚实际 151 类外点的长度差退至 151 零长，接回 §7.37 的已证基面。仍有 38×38 固定整数配对（1,437 正、7 零），是结构化有限替代。早 151 经 159 再进入 191 的四条当时未覆盖，后见 §7.40；不计 D9。
+
+[§7.40 正式验收（历史：326→330，净增 4 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/08fcb40ef03b46c158747d2e861b501bf1c8f210/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3131-L3232)：早 151 经 159 再进入 191 的两头各两尾用两次真实长度差接回旧基面；按 6 完成时的真实分层，混差可负，不能代替两类固定整数核。
+
+[§7.41 正式验收（330→360，净增 30 条）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/672a9bbe6d5feee0628f75ef6cf8429c85a4cad1/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L3234-L3414)：用 151、159、183 三种实际外点的长度增量接回 §7.38 等已证基面。数学覆盖原剩余 34 条，其中 4 条已由 §7.40 接收，按原义务扣重。12 个新增负系数由对应真支持供体偿付；1,918 个访问前缀和 16 个精确补查供体仍承重，故仅闭合这一个评分行的有限替代，不改变其他评分行、原论文上游或 D9 指标。
 
 [原律附记 §7.24（已独审；首个支持 23 的真锚点）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232d6f332b192c163b0feba94db42ab613b74faa/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1336)固定真实外词，按首枚支持 23 的实名在 4 前出现来定位排除词，同一原词只计一次。正性依赖 249 条固定骨架的整数矩及系数判号；按锚点直接计数与对完整组取差的两种算法逐项核对，故是**结构化有限**，不是纯纸笔。净增 36 条，补齐首七实名恰为 [7] 的范围；另一个完整原分旁证与这 36 条重叠，不另计。
 
