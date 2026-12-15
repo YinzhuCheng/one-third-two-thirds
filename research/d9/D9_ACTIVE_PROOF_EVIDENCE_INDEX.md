@@ -1,6 +1,6 @@
 # D9 原义务证据索引
 
-这是选题和接手用的导航，列出五个已核对的原义务，并单列不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。
+这是选题和接手用的导航，列出五个已核对的整项义务，并单列未升档的已审子类及不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。
 
 | 原义务（宽度及精确来源） | 数学覆盖、旧核及来源 | 接收证据 / 下一步 |
 | --- | --- | --- |
@@ -10,6 +10,11 @@
 | W4 **cid769/r1（M311 所属原义务）**，零基 `records[768].rows[0]`，phase 0/mode 0；物理末掩码 87，参考 `0123456789`。 | [原键回执](https://github.com/YinzhuCheng/one-third-two-thirds/blob/60e227ab127892c6836e6230688e0663ee246f5a/research/d9/D9_W4_CID769_R1_NATIVE_COVERAGE.md)；[零/一额外屋顶的完整纸笔闭合](https://github.com/YinzhuCheng/one-third-two-thirds/blob/60e227ab127892c6836e6230688e0663ee246f5a/research/d9/D9_W4_CID769_NATIVE_R1_FULL_PAPER_CLOSURE.md)。[M311 的旧 t0/t1 子域](https://github.com/YinzhuCheng/one-third-two-thirds/blob/60e227ab127892c6836e6230688e0663ee246f5a/research/d9/D9_W4_CID769_M311_CSTAR_NEEDS_Z_T0_T1.md)只记录部分析解，不是单独原键。整项用两个真逆向排除原参考，并非重证旧评分恒正。 | **已接受 P**，[该键 U→P 接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/60e227ab127892c6836e6230688e0663ee246f5a/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L746-L750)明记一键一别名。r2–r5 另有[独立接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/60e227ab127892c6836e6230688e0663ee246f5a/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L752-L756)，不能从 r1 推断；不是末掩码 119 的 cid770/r3。 |
 | W5 **cid449/r1**，一基 ord1526，零基 `records[448].rows[0]`，`two_chain` phase 0/mode 0；原字 `0123547698`，一原别名。 | [真八点归约、替代纸笔证明及冻结原键](https://github.com/YinzhuCheng/one-third-two-thirds/blob/753638caf4cf3c07bfc41b437cff4f98ca2f2ec2/research/d9/D9_W5_CID449_R1_EIGHT_POINT_NATIVE_TRANSFER_2026-12-15.md#L1-L22)。完整规范 K_c 强制真八点入口；两条固定逆向的 2:1 不等式排除同一原参考。没有断言旧十点评分恒正。 | **已接受 P**，[该键 F→P 接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/20f0ea95a67a35f74c572fccae8ba125d495edc6/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L985-L989)明记 W5 一键一别名。V315 Q10 旧接收与后续逐键排重均已独核；无 W4 接收。 |
 
+
+## 已审子类／未升档
+
+- **W5 cid291/r3（ord1007，唯一原别名）仍为 F。** 冻结身份为 phase 0 / mode 0，零基 `records[290].rows[2]`，原字 `012354678`。旧核定位：V314 bind #66；归档 `proofs/d9-w313-q9-support2-audit.md:162`，held383 四旗 Bernstein 最低 \(503/2\)。[邻近的 r1 接收记录](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41389f5f1b9e06f6a6a699e85bc31a527eefcbc1/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L588-L590)明确只覆盖不同原参考，不能作为 r3 的升档证据。
+- [真实 103 且 \(U(c)\subseteq U(s)\) 的原评分纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/00238af40791c605e8e5fb42d51ad00d46081fca/research/d9/D9_W5_CID291_R3_SUPPORT103_COMMON_S_EXTERIOR_DRAFT_2026-12-15.md)已独审：同一真实余词恢复两根的合法孔，唯一负型的分数 \(-1\) 由唯一逆像的合法移位送到 \(+4\)；全组原评分严格正。4,135 条原词的独立复算只校准，不承担证明。**没有真实 103，或存在不等 \(s\) 的 \(c\) 后继，仍未覆盖**；这些域仍依赖旧核，不改 D9 分子。
 
 ## 现役成员凭据：已核变更区间
 
