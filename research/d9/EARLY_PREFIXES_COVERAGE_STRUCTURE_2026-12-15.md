@@ -93,3 +93,52 @@ A separate early subcase permits this degree to be nine. Suppose \(m=8\) and \(D
  \ =\ \tfrac{1021}{150}\ >\ 6.75 .
 \]
 This early condition is compatible with actual topological prefix data even when 8 has degree nine: take the complete masks \((0,0,1,1,7,15,31,1,127,383,895)\). The last three labels form a chain above the first seven and are incomparable with 8. This is a true D9 model with those structural relations, not a claim that the displayed order satisfies the counterexample's mean-rank conditions. In general \(m=6,7,8\) are not fully excluded by the present argument and still require the early proof or a further structural theorem. No external certificate was run and no native D9 entry was changed.
+
+
+## 7. Two actual ideals and a one-sided D9 alternative
+
+**Reading the two-ideal proof.** [Early prefixes §3, pp. 10–12](https://hexagonmath.org/pdf/2612.02085v1#page=10), [source lines 675–879](https://hexagonmath.org/api/v1/works/2612.02085v1/source?path=balancev2.tex). Assume \(\delta(P)\le1/3\). If necessary dualize so an index \(m\) realizes the largest absolute displacement as \(D_*=m-h_m\). Bottom ordinal padding preserves this and the original waiting times. The two cuts are the actual mean-rank ideals \(I_l=[m-l]\), for **both** \(l=0,4\) in this one poset. There is no choice of a favorable sampled prefix, and no assertion that their projected laws are independent. With \(t_j=h_m-h_{m-j}\), \(u_j=w_{m-j}\), the cut displacement is \(D_*-l+t_l\). Thus the companion rank note's weighted ideal bound, used once per cut, gives
+\[
+ D_*+1\le \tau+l-t_l+\sum_{j\ge l}F_{lj},\qquad
+ F_{lj}=\Gamma_{lj}-\lambda_{lj}(t_j-t_l+\tau),\quad\tau=.65.
+\]
+Here the main text describes \(\lambda_{lj},\Gamma_{lj}\) as the last-place probability and truncated sum from Appendix C, zero when \(m-j\) is not maximal in the ideal. Algebraically weighting the **two upper bounds** by .9 and .1 proves
+\[
+ D_* \le -.35+.1(4-t_4)+.9\sum_{j\ge0}F_{0j}+.1\sum_{j\ge4}F_{4j}.
+\]
+The contribution of the second ideal is a charge at the same wait sequence but with a different, constrained span \(t_j-t_4\), not the same cut rescaled.
+
+What is imported versus computed:
+
+1. The ranks companion (Appendices A–C) supplies the input \(D_*\le1.79301\), pair spacing and insertion inequalities, and the ideal charges (including the nine offset lines in \(\lambda\)). The separate minima note supplies four-label spacing. Together with maximality these give \(\max(.7j-.072,j-3.587)\le t_j\le j\). In particular they are not consequences of an incomparability graph count.
+2. The pair refinement \(g\) uses the checked parameter intervals in `gates.dat` and their rounded affine/constant envelopes in `check_g.py`. Both wait coordinates matter. For comparable \(i<j\), \(h_j-h_i\) is at least both waits: \(j\) is a successor of \(i\), and \(i\) is a predecessor of \(j\); the first-successor identity yields the bound for \(w_i\), and the predecessor maximum gives the bound for \(w_j\). This justifies the comparable-pair cap before adjoining the original \(g_0\).
+3. In each cut only positive charges need be kept; at the boundary \(j=l\) the paper uses \(1-\tau/u_l\). Above the boundary it upper bounds the charge by lower spans, upper wait, and compatible affine constraints in the one parameter \(\lambda\). The positive part vanishes past \(j=44\) because the span grows faster than the maximum wait. A finite state calculation (`replay.cpp`) retains lower wait/span and an upper accumulated charge, using the same step at the two cuts. At the second cut it incorporates .1\((4-t_4)\) by summing .1 times each step loss \(1-(t_j-t_{j-1})\) through \(j=4\). Dominance pruning is valid because weakening lower coordinates only relaxes future transitions and retaining a higher accumulated bound never loses an upper bound. The reported final weighted charge with the correction is \(2.03775440\), giving \(D_*\le 1.68775440\). This note does not rerun either finite calculation. The public main text identifies the companion inputs but does not reproduce Appendix C's definition of the truncated sum or its offset table here.
+
+**A directly checkable original-law cut moment.** For any true ideal \(I\) of size \(k\) and each maximal \(a\in I\), freeze a complete real extension \(\rho\) of \(P-a\). Let \(L\) be the last rank of \(I-a\) in \(\rho\) (zero when empty), \(S\) the first strict successor rank of \(a\) there (or \(|P|\)), and \(K=(S-L)_+\). The eligible slots making \(a\) last in \(I\) have \(L\) through \(S-1\) old labels before \(a\); all strict predecessors of \(a\) are already in \(I-a\). If \(\lambda^P_a\) is the probability under the **whole** poset law of this last-place event and \(Q_a\) its first rank moment, counting actual completions gives, with the expectation uniform on \(P-a\),
+\[
+ \lambda^P_a=\frac{e(P-a)}{e(P)}\,\mathbb E K,\qquad
+ Q_a=\frac{e(P-a)}{e(P)}\,\mathbb E\!\left[K\frac{L+S+1}{2}\right].
+\]
+For \(I=[k]\), put \(C_a=Q_a-(h_a-1)\lambda^P_a\) and \(Y_I=\#\{v\notin I:f(v)<\max_{i\in I}f(i)\}\). Then
+\[
+ k-h_k+1=\sum_{a\in\max I}\big(C_a-\lambda^P_a(h_k-h_a)\big)-\mathbb E Y_I .
+\]
+Indeed the sum of the \(Q_a\) is \(k+\mathbb E Y_I\), and the last-place events partition the original extensions. This exact identity isolates an original cut mass, a rank moment, and a nonnegative crossing correction. It is an independently derived interface; in the absence of the companion definitions, \(C_a\) is **not** identified with the external \(\Gamma_{lj}\), and no companion charge bound is claimed for it.
+
+**D9 trial: the directional cut at a small-support label.** Retain from §1 only that in the mean-rank order of a strict counterexample the reverse pair probabilities are below \(1/3\). Do not use the numerical displacement. For a label \(k\) with \(s=|D(k)|\), the exact signs are
+\[
+ k-h_k=\sum_{i<k,\,i\parallel k}\Pr(f(k)<f(i))-
+             \sum_{i>k,\,i\parallel k}\Pr(f(i)<f(k)).
+\]
+The \(k-1-s\) earlier incomparable partners give \(h_k\ge(2k+1+s)/3\); the *later* incomparable count bounds the opposite displacement. Combining this lower bound with the midpoint upper bound of §5 gives in D9 \(k\le(3M(D(k))+s+31)/4\). With the same input caps as above this alone puts codes 1, 2, 3 by labels 9, 10, 10 respectively, not yet 8, 9, 9.
+
+More precisely, let \(A_k\) be the sum of \(1/3-\Pr(f(k)<f(i))\) over the earlier incomparable \(i\); let \(B_k\) be the sum of \(\Pr(f(i)<f(k))\) over the later incomparable \(i\). Let \(J_k\) count the incomparable partners after the first true successor of \(k\) in the original extension (zero if none). In each erased word the latest possible rank is \(s+\iota(k)+1-J_k\), and \(J_k\) is unchanged by reinserting \(k\). Consequently
+\[
+ A_k+B_k+\tfrac12\mathbb E J_k
+ =\tfrac12\big(M(D(k))+s+\iota(k)+2\big)-\tfrac{2k+1+s}{3}.
+\]
+The imposed D9 caps bound the right side by \(3/4\) for code 1 at 8, \(1/12\) for code 1 at 9, and \(17/120,\ 77/150\) for code 2, 3 at 10 respectively. These are the actual one-sided budget targets. By comparison, a uniform displacement would need to be \(<2.25\) to remove code 1 at 9, \(<1.82\) to remove both codes 2/3 at 10, and \(<1.25\) to remove code 1 at 8 by the midpoint alone. Different bounds are sufficient for the structural §8 subcase (see §6 above).
+
+A paper route **does** cover the actual §9.3 Type-3 trial without any numerical displacement: for \(k=10\) of code 2 or 3, assume \(D(k)\subseteq D(9)\). This holds in the (21) branch because \(2<9\) and the absence of an earlier code 2 forces \(1<9\). First assume code 2: \(h_9\ge20/3\), so [§8 (16)](https://hexagonmath.org/pdf/2612.02085v1#page=22), even dropping its nonnegative intervening-predecessor term, gives \(h_{10}\ge20/3+1/3+(20/3-2.95)/4>7.475\), contrary to the midpoint upper bound. For code 3 use \(h_9\ge7\) and \(M(D(10))\le3.36\), giving \(h_{10}\ge7+1/3+(7-3.36)/4>8.18\). Here \(9\parallel10\) by the small support, and the original reverse comparison is within the hypothesis of (16). For the third-child trial with \(k=8\) or 9, if one earlier label \(i\ge7\) lies above 1, it has at least two predecessors (otherwise it is an earlier third child). Then \(h_i\ge17/3\), and the same bound gives \(h_k\ge169/24>6.75\). For \(k=8\) this uses \(i=7\). These are conditional structural replacements, not a new unconditional displacement theorem.
+
+**Missing data at the boundary.** Fixed crossing edges do not determine the defect \(J_k\) or even the signed pair mass. For a true cut \(I=\{a,b\}\) take \(a<b,\ a<c,\ b<d\), with \(b\parallel c\). If \(c<d\) there are two original words and \(\Pr(c\text{ before }b)=1/2\), \(\mathbb E J_b=0\). If instead \(c\parallel d\) there are three original words and the corresponding values are \(1/3\) and \(1/3\). In both models the *same* single pair crosses the cut as an incomparable pair; the position relative to the actual successor \(d\) changes. This is a countercontrol to reconstructing original weights from cross-edge counts, not to a proposed strict-counterexample theorem. For the branches not meeting the predecessor containment above, the missing step is an original-law lower bound on a fixed directional margin (e.g. \(\Pr(f(9)<f(i))\le1/4\) for an earlier incomparable \(i\) at a code-1 position 9, together with the other strict bounds), or on the corresponding successor-crossing term in the exact budget. No full replacement or catalog grade is asserted.
