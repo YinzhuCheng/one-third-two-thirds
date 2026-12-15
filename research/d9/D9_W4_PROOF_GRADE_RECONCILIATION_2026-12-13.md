@@ -900,3 +900,15 @@ Both complete keys are in this width's original V311 98-key/126-alias net group 
 Exact transfer: **+2 paper keys and +3 original aliases, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **51,350 / 52,234 (98.30762%)**, 59,152 aliases; structured finite **282 / 342**; unclassified **602 / 744**; total non-paper **884 / 1,086**. Denominator unchanged.
+
+### December 16 JST: width 4, cid145/r7+r8, ord478–479 weighted three-roof key (F → P)
+
+The [full independently audited paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8fdc6fb975775d4a65d7b5df1b234a1299422da9/research/d9/D9_CID145_R7_R8_ORD478_479_SIGNED_WEIGHTED_ROOFS_PAPER_2026-12-16.md#L98-L126) keeps `3(3[v≺u]+[A≺B]+2[B≺C])-6` in each fixed original direction. Four successive strengthenings partition the deleted original words into disjoint first-failure groups. The last two may have negative score; their true cutoff deficits, and the unpaired late-head deficit on the common D15 base, are covered by the original-law positive groups. All actual cutoff orders, including the originally unordered ones, are handled, without renaming the roof roles. The first support is constrained by the original complete native canonical ideal, not by renumbering a strengthened or smaller poset. The width-four hard-gate calibration includes a genuinely negative third deleted group; its counts are not used to prove the bounds.
+
+Frozen 085 `two_chain` phase 0/mode 0, physical masks `(0,0,1,1,2,7,7,9)`, normalized key `["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,9,7,7],0]]`. The complete original aliases are cid145/r7 ord478, reference `01234756`, roles `(6,5,7)` and colex `[[3,3],[11,1],[15,2]]`; and cid145/r8 ord479, reference `01234765`, roles `(5,6,7)` and colex `[[3,3],[11,1],[16,2]]`. V311 BIND L171–172 and audit L265–266 each give `1071 62 0`. The **124** old flags belong to the two references collectively, not to each width separately.
+
+Independent source review reconstructed this width's admitted V311 Q8 98-key/126-alias net group with this key at one-based position 47 and anti-joined subsequent original-reference paper receipts (frozen source `d981d6eb253174c43072e09e7895d56b3e531c4d`). This is not the already accepted cid145/r1+r15 key. Tagged key/full alias-group SHA-256 `95b7f23dc29caae12b16f217ad4293449f72cee2645e894370c4f70eb05b98cf` / `928d2f3d397839a4b8a67d161563b83beb20d6202e5377d0828688c4f4c384a4`.
+
+Exact transfer: **+1 paper key and +2 original aliases, F→P**; unclassified and denominator unchanged.
+
+**Current exact grades:** paper **51,351 / 52,234 (98.30953%)**, 59,154 aliases; structured finite **281 / 340**; unclassified **602 / 744**; total non-paper **883 / 1,084**. Denominator unchanged.
