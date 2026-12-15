@@ -135,6 +135,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 **论文 §13.3 的 s 型六比较（均已独审）。** [三个真正外部门槛的正性证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L39)仍需检验 66,183 条累计前驱支持链，是结构化有限。[只对 s63 的 479→511 尾段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ab64f27ca9adfa48083fa7146a235e5e7f93ea12/research/d9/D9_TYPE_S_SIX_COMPARISON_CERTIFICATE_SECTION13_2026-12-15.md#L82)可用纸笔：前段的累计支持都包含于 479、每枚外点仍等 6、7、8 中至少一枚，479 类真标签补等 6，按实际多出的原补全求差。不能据此替掉三个父序的整个有限核，也不重复计入已列的 s63 普通域四比较。[普通 r31、r55 的九点四比较（已独审纸笔）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/28c804e0c9ad47f2b4455934e84f2ab2e4e8dde6/research/d9/D9_TYPE_S_R31_R55_NINE_POINT_FOUR_COMPARISON_PAPER_SECTION13_2026-12-15.md#L3)把真实实名 8 放进外词，首枚须真等 4、5、6 中至少一枚，分别覆盖 r31 的一个十点父域、r55 的 29 种十一点支持；加上旧 s63 的 28 种，D9 下三个普通入口都已有独立纸笔路径，不再依赖上面的六比较有限核。66,183 仍是原六比较在更宽逐外词门槛下的独立有限结论。正晚码另见真前沿桥，不重复计。
 
+**D9 限域机制｜[指定累计支持55→63 的 D9 单标判据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a2ddc26d582dacfb187df5b956dcbea0a3793b56/research/d9/D9_EP13_4_SUPPORT55_SHORT_TEST_511.md)。** 只在 §13.4 原评分的 D9 子域：固定一个可实现的真实外前缀 H 及指定累计支持为 55 的实名 g，只给 g 增加真前驱 4。在所有与该同一前缀相容的真实 D9 续接上，删组原分都严格正，当且仅当随后只取一枚 511 的测试严格正；511 不是最低平均。证明用 D9 不可比预算及固定前缀整数矩。两个真实前缀的非负线性混合可使 511 分为正而 383 分为负；这不是一个真实单前缀或单偏序的反例。此判据不替代论文无度界分支或任何原目录项，不计 D9 或首行 360/360 的进度。
+
 ### Early Prefixes §13.4：首条 type-d 的截止顺序
 
 对象：`seven/rows.txt` 首条 type-d 原评分的固定截止顺序；已独审，对任意非负段长。本评分行现已验收 360/360（已无剩余）：首七实名是 1 至 7 的 198/198，其余 162/162；按门 2／5／9 分别为 160/160、126/126、74/74。全数为该行的结构化有限替代，仍有固定整数核和原论文上游，不是全纸笔、整篇闭合或 D9 目录覆盖率。
