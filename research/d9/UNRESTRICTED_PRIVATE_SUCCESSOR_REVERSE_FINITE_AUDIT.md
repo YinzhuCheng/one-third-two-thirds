@@ -67,3 +67,24 @@ For \(p>2/3,\ X,M<1/3,\ R_a\le M^2,\ F<0\) this gives \(G>1/3\). The valid separ
 If \(g\) has only its final slot and \(r\) is already on the left, the bad \(ji\) block can lose 475. Its two genuine early-\(x\) orders certify the release of the inverse \(ij\) block: when \(j\) can reach its third slot, the \(iaj\) group in particular is available and the inverse block supplies at least 523; with an earlier \(j\) ceiling the baseline is larger. Use that entire inverse block once, never per negative word. If \(r\) is on the right, a naive group with \(r\) first changes the total by \(-16\) for each of 126 words and is genuinely negative. Instead hold the two-fork order and let \(r\) occupy the other legal slots. For \(y=i\), the \(jbri\) prefix has genuine \(x\) release and pays 558 once against the two early debts. For \(y=j\) the lower bound of 330 can be insufficient only when the three early \(x\) placements all occur. In that case, a further putative negative block guarantees the later real \(j\) slot, so the \(rxiaj\) positive family supplies 282 once. It is not among the negative families, all of which require \(a\prec x\). The cases \(r\) still after the last fork and \(r\) already before it, both actual fork orders, and each fixed original prefix are disjoint.
 
 **Independent checks.** The fixed signed short-tail coefficients reproduce by literal permutation counting. Separately, an independent order-ideal DP reproduced all original counts of the 110-point calibration and the 113-point augmentation (base extension counts 68407728 and 46879163753076). Their total signed scores under this row are respectively 897651029 and 642399411551460. These examples check the scope and genuine negative subgroups; they do not supply the sign of the theorem. No D9 source-grade change follows.
+
+
+## 原词交换的精确余项：单侧私有链的备用比较（2026-12-15）
+
+**状态：纸笔推导，待独审。** 不替换一般 \(J<0\) 的原固定 \((g,h)\) 下端；在下述整类改用一个固定比较则够，不依赖 \(F,J\) 或有限秩表。
+
+设 \(x,b<h,\ g\parallel x,b,h,\ U(g)\subseteq U(h)\)，且
+\[
+D(h)\subseteq D(x)\cup D(b)\cup D(g)\cup\{x,b\}.
+\]
+反向模型满足这些关系：\(i<a<g,\ j<b\)。令 \(W=\Pr(g\prec x\text{ 或 }g\prec b)\)、\(G=\Pr(g\prec h)\)，令 \(L\) 为 \(h\prec g\) 方向中，在 \(h,g\) 之间出现 \(D(g)\setminus D(h)\) 或 \(U(h)\setminus U(g)\) 的原词质量。交换 \(g,h\) 的两个成功域互为双射。正向阻断恰为 \(W\)：若 \(x,b\prec g\)，上述前驱包含保证所有 \(h\) 前驱已到；若有一枚在 \(g\) 后，则它确实阻断。故
+\[
+2G=1+W-L.
+\]
+特别地 \(W<1/3\) 直接给 \(G<2/3\)。
+
+**只有私有上点，且成链。** 若 \(D(g)\subseteq D(h)\) 且 \(U(h)\setminus U(g)=\{c_1<\cdots<c_k\}\)，置 \(T_i=\Pr(g\prec c_i)\)。各 \(c_i\parallel g\)，由余项得 \(2G=W+T_1\)。交换 \(c_k\prec g\) 的两点给 \(T_k\ge1/2\)：\(g\) 前驱都在 \(h\) 前，\(c_k\) 后继都等 \(g\)。在 \(c_i\prec g\prec c_{i+1}\) 中交换 \(c_i,g\) 也合法：\(c_i\) 后继或者等 \(g\)，或者是尚未出现的更晚链点。该单射给 \(T_{i+1}-T_i\le T_i\)。若 \(G<1/3\)，则 \(T_1<2/3\)，首次达到 \(1/3\) 的固定链位不可能越过 \(2/3\)，可改比该实名与 \(g\)。
+
+**只有私有下点，且成链。** 若 \(U(g)=U(h)\) 且 \(D(g)\setminus D(h)=\{e_1<\cdots<e_k\}\)，置 \(P_i=\Pr(e_i\prec h)\)。各 \(e_i\parallel h\)，且 \(2G=W+P_k\)。交换 \(h\prec e_1\) 给 \(P_1\ge1/2\)，因为 \(D(e_1)\subseteq D(h)\) 且 \(U(h)\subseteq U(e_1)\)（经 \(g\)）。在 \(e_i\prec h\prec e_{i+1}\) 中交换 \(h,e_{i+1}\) 合法：\(e_{i+1}\) 前驱都在 \(D(h)\) 或不晚于 \(e_i\)，而 \(h\) 的后继都等 \(g\)。所以 \(P_i-P_{i+1}\le P_{i+1}\)。若 \(G<1/3\)，从 \(P_k<2/3\) 逆向走到首次达到 \(1/3\)，所得实名与 \(h\) 平衡。
+
+若两私有集均空，则 \(2G=1+W\)。以上每一选点都依全局原概率，不逐词选点。有双侧私有点时，\(L\) 是并事件而非两项之和；有同侧分叉时，相邻交换可能又被另一支阻断。两者暂不覆盖。
