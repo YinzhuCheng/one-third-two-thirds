@@ -85,7 +85,7 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 ## 不计入 D9 的机制结果
 
-**固定比较路径：收紧真实前驱时的逐词权重条件（已复核）。** [证明与真对照](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41ce862fe96788562cd63d973fca822489070e56/research/d9/D9_FIXED_ROOF_PATH_EXACT_DELETION_CONE_MATH_2026-12-16.md)。把一列互不可比上点收紧为都等齐指定头点。给定头部比较方向和一项“上点早于所漏头点”的删除见证，先在条件头偏序中求前驱下闭；若路径右侧有必须等待该头点的上点，只须命中到最近这点之间最便宜的一条边，否则无额外边权。取所有见证的最小命中权 \(L_*\)，则 \(mL_*\ge T\)（\(T\) 为总权）恰刻画对所有相容真实外词的删词逐词非负。固定外词的删词总分另外依赖头点放行：双缺校准为 336 原词、72 删词、总分 +162；同一组上点截止下，仅加 \(v<F\) 即使删组原分从 −9 变为 +18。它不判定整组原分，尚未对应原目录键或外部证明有限核。
+**固定比较路径：收紧真实前驱时的逐词权重条件（已复核）。** [证明与真对照](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41ce862fe96788562cd63d973fca822489070e56/research/d9/D9_FIXED_ROOF_PATH_EXACT_DELETION_CONE_MATH_2026-12-16.md)。把一列互不可比上点收紧为都等齐指定头点。给定头部比较方向和一项“上点早于所漏头点”的删除见证，先在条件头偏序中求前驱下闭；若路径右侧有必须等待该头点的上点，只须命中到最近这点之间最便宜的一条边，否则无额外边权。取所有见证的最小命中权 \(L_*\)，则 \(mL_*\ge T\)（\(T\) 为总权）恰刻画对所有相容真实外词的删词逐词非负。固定外词的删词总分另外依赖头点放行：双缺校准为 336 原词、72 删词、总分 +162；同一组上点截止下，仅加 \(v<F\) 即使删组原分从 −9 变为 +18。它不判定整组原分，尚未对应原目录键或外部证明有限核。 [§5 的有向图推广](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2c759ec98291a8ca401aeb46c9dc2c0cfca4a1d8/research/d9/D9_FIXED_ROOF_PATH_EXACT_DELETION_CONE_MATH_2026-12-16.md#5-从路径推广到有向无环比较图)：真关系与固定外词顺序为不可翻的硬边；硬边和软基准边合并后若无环，逐词最小命中权等于最小割，若有环还须计割的两侧各自的最小排序代价。仍不判定原律聚合，不计目录项。
 
 **外部证明的工作参照：Early prefixes。** [全覆盖依赖图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01c9b6661d1c9cba7efadb8f667d82989ef06990/research/d9/EARLY_PREFIXES_COVERAGE_STRUCTURE_2026-12-15.md)附首源引文，区分原偏序必进入某个合法分支和原词必进入该支的唯一条件组；不是本项目独审、有限核复跑或纯纸笔全证。
 
