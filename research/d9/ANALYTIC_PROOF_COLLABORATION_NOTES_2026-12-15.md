@@ -320,3 +320,18 @@ The thirteen-point integer proof applies to an **inclusion-maximal** seven-eleme
 Let \(c=335460/240520\), the exact certified path cap. After global majority orientation, all six Hamilton-path scores are nonnegative, so its smallest is at most \(c/6\) and its second-smallest at most \(c/5\). The resulting first comparison has probability in \([18461/48104,1-18461/48104]\); after excluding any one prescribed unordered pair, some other fixed comparison has probability in \([43357/120260,1-43357/120260]\). The two selected pairs need not be vertex-disjoint.
 
 For a genuine extension by one point, suppose every actual old word has between \(\ell>0\) and \(u\) legal insertions. If the old fixed comparison probability is in \([a,1-a]\), then on the original reweighted law its probability and its reverse are each at least \(a/(a+(u/\ell)(1-a))\). It therefore remains balanced if \(u/\ell\le2a/(1-a)\). The first comparison tolerates \(36922/29643\); the backup tolerates \(86714/76903\). These bounds require a uniform statement about actual old words, not an average or unconstrained cut. No catalog grade changes.
+
+### Equal successors: the shared-release square bound needs no least upper label
+
+**Independently reviewed.** Let distinct \(a,b\) in any finite poset have exactly the same strict successor set \(U\), possibly empty. They are incomparable. With \(M=\Pr(a\prec b)\) and \(q=\Pr(D(a)\cup D(b)\prec b\prec a)\), the original uniform law satisfies \(q\ge M(1-M)\). There is no degree or width restriction.
+
+Use the order polytope on the original labels and fix the exterior coordinates \(z\). The common latest permissible coordinate is \(H(z)=\min(\{z_h:h\in U\}\cup\{1\})\). Put \(u=H(z)-x_a,\ v=H(z)-x_b\). For fixed \(z\), this reflection-translation has unit absolute Jacobian and a unique inverse. Crucially the **joint** region in \((z,u,v)\) is convex: in addition to the exterior order-polytope constraints and \(u,v\ge0\), impose
+\[
+ u+z_d\le z_h\quad(d\in D(a)\cup\{0\},\ h\in U\cup\{1\}),\qquad
+ v+z_d\le z_h\quad(d\in D(b)\cup\{0\},\ h\in U\cup\{1\}),
+\]
+with virtual coordinates 0 and 1. The equivalence holds even when the minimizing upper label changes. Integrating the indicator of this full region proves that the original marginal density \(f(u,v)\) is jointly log-concave and coordinatewise decreasing. No mixture of separately normalized densities or Jensen step is needed.
+
+For \(J(\xi)=\int_0^\infty t f(t\xi)\,dt\), one has \(q=J(1,1)\) by integrating each genuine rectangle over \(0<u<v<\min(L_a,L_b)\). The two orders have masses \(\int_0^1 J(1,s)\,ds=M\) and \(\int_0^1 J(s,1)\,ds=1-M\). The previously reviewed harmonic-quantile argument gives convexity and homogeneity of \(J^{-1/2}\). A supporting linear form at the diagonal has nonnegative coefficients by monotonicity; normalize them to \(\lambda,1-\lambda\). Integration of their reciprocal squares gives \(\lambda M\le q\) and \((1-\lambda)(1-M)\le q\), which imply \(q\ge M(1-M)\) by multiplying by \(1-M\) and \(M\), respectively.
+
+The strengthened premise is equality of the complete successor sets, not equality of predecessor sets and not the existence of a distinguished successor. This extends the **square lemma**; arguments elsewhere in the complementary-blocker model which used the actual \(h\)-slot still require their own verification if \(h\) is removed. Unequal successor sets, even one private successor, are a new question.
