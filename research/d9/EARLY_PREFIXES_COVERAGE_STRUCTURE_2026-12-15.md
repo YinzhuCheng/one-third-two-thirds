@@ -449,3 +449,31 @@ Here \(u\) counts leading \(A\), **not** leading \(X\). Since the unchanged [ori
 The leading-arm means before truncation are the expected first gaps of a uniform shuffle. The extra label \(e\), when active, can occur at any of its actual legal ranks in \(X\); each one satisfies the same bound. Since the original \(u,v\) are unchanged by restoring the fully delayed tail and the same linear inequality holds across every retained tranche, genuine cardinality-weighted averaging proves the assertion.
 
 **Calibration.** The complete mean-rank sorted masks \((0,0,1,1,7,7,23,11,119,139,375,1399,3447,655,8191,7551,32767)\) give \(B=\{8,10\}\), \(f=14\), \(g=15\), \(e=16\), \(h=17\). Here \(g<h\), \(f<h\), and both \(g,h\) miss \(e\), while both wait all seven \(A\) labels. D9 holds and all mean-rank sums strictly increase. The true \(S\) counts \((N,\sum U,\sum V)=(1674,3360,537)\) give the original completion counts \((\sum F,\sum G,\sum H')=(25083,8382,8307)\), also obtained by ideal recurrence. This example even has \(u>2\), so the proof really uses the common linear statistic rather than an unconditional \(u\)-bound. This section does not control a common label that misses one of the seven actual \(A\) points beyond \(f\), or the general three-partial domain. In the §9.5 negative control, \(h\) does wait all seven \(A\) labels, but \(g\) omits raw label 11; that control is outside this common-score argument.
+
+
+### 9.7. One genuinely omitted \(A\)-point: two true orders repay the hole
+
+Keep the two-point \(B\) chain and exceptional-\(e\) geometry of §9.6. The point \(f\) waits none of \(X=A\cup\{e\}\) and is incomparable with the sole exceptional \(g\in C'\). Take \(g\) to wait both \(B\)'s and exactly six of the seven original \(A\)'s, missing \(a_0\). Every other \(C'\) point except \(f,g\) waits all seven \(A\)'s and both \(B\)'s; they may miss \(e\). No extra relation between \(e\) and \(a_0\) or \(g\) is assumed. The independently checked bound is
+\[
+ u+6v<4
+\]
+in the uniform \(S\)-law, for the original \(A\)-run \(u\), not the \(X\)-run \(u'\). As above this contradicts the strict-counterexample inequalities derived from the unchanged original [§5.3 completion counts](https://hexagonmath.org/pdf/2612.02085v1#page=17).
+
+The missing point \(a_0\) must be maximal in \(A\): if \(a_0<a\) in \(A\), then \(a_0<a<g\). It is genuinely incomparable with \(g\), since a common point cannot precede an \(A\)-point. Also, \(A\setminus\{a_0\}\) and \(B\) are lower ideals of \(S\) (their strict predecessors in \(S\) remain on their respective sides), so their union is a true lower ideal. Partition the genuine \(S\)-words into two orders.
+
+- **\(a_0\prec g\).** These are exactly the words of the true refinement adding \(a_0<g\). No other relationship required in §9.6 is lost, and now \(g\) also waits all \(A\) and \(B\). Hence \(u+6v\le179/45\) in this uniform conditional law. The class is nonempty because \(a_0\parallel g\).
+- **\(g\prec a_0\).** Freeze the actual suffix after \(g\), fixing whether \(e\) and \(f\) have already appeared. Each other common point waits \(a_0\), so the remaining prefix before \(g\) consists exactly of the six \(A\setminus\{a_0\}\) labels and possibly \(e\), versus the two \(B\)'s and possibly \(f\). These two arms are genuinely incomparable; \(e\) has only \(A\)-predecessors in \(S\), and \(f\) waits only the two \(B\)'s in \(S\). A possible true edge \(e<g\) merely forces \(e\) to be in the prefix. For each actual inner arm word, the prefix shuffles are equally completable with the fixed \(g\) and suffix. The common point \(g\) stops both initial runs if neither has stopped yet. The true prefix computations are
+\[
+\begin{array}{c|c|c|c}
+  (e,f)\text{ before }g &u\text{ (upper bound)} &v&u+6v\text{ (upper bound)}\\\hline
+  (0,0)&2&2/7&26/7\\
+  (0,1)&3/2&5/12&4\\
+  (1,0)&7/3-1/36=83/36&1/4&137/36\\
+  (1,1)&7/4-1/120=209/120&11/30&473/120
+\end{array}
+\]
+When \(e\) is present, the \(A\)-run truncates the left arm at \(e\); at least one point is lost in the all-left-first shuffle, of probability \(1/\binom{9}{2}\) or \(1/\binom{10}{3}\). As in §9.6, when \(f\) is present only the first two right-arm points count toward \(v\).
+
+Average using the actual cardinalities of suffix/arm groups and then of the two \(g,a_0\) classes. The first contributes a strict bound and has positive mass; no different comparison or auxiliary weighting is chosen on different groups.
+
+**Physical checks.** The signed §9.5 mask example has raw \(a_0=11,\ g=16\). Its old class has \(2889\) uniform \(S\)-words; the two new classes with \(e\) absent have \(420\) and \(504\) words, respectively, and the \(504\)-word class really attains \(u+6v=4\) in its conditional mean. If one changes just the complete mask of \(e=14\) from \(2047\) to \(1023\) (removing \(11<e\)), the other true masks and degree bound are preserved. The first seven rank sums are strictly increasing, \((114252,201468,273672,383880,475044,557940,640836)\), below every later sum; the original \((\sum F,\sum G,\sum H')=(88698,29562,30102)\). All four new-arm classes occur, with respective \(S\)-counts \(672,756,216,360\) in the table's order. These are calibrations of the genuine partition, not hypothetical strict-imbalance models. The argument does not cover \(g\) missing two \(A\)'s, or altering \(f\parallel g\).
