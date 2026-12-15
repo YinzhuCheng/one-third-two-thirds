@@ -100,7 +100,9 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 [原律附记 §7.24（已独审；首个支持 23 的真锚点）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232d6f332b192c163b0feba94db42ab613b74faa/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1336)固定真实外词，按首枚支持 23 的实名在 4 前出现来定位排除词，同一原词只计一次。正性依赖 249 条固定骨架的整数矩及系数判号；按锚点直接计数与对完整组取差的两种算法逐项核对，故是**结构化有限**，不是纯纸笔。净增 36 条，补齐首七实名恰为 [7] 的范围；另一个完整原分旁证与这 36 条重叠，不另计。
 
-[原律附记 §7.25（已独审；只去掉高次前缀的后缀逐系数判号）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/157a1c2f7413f74c03fa6ecf2837fc053ae66493/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1412)前缀次数至少 2 时，改对每条固定实际后缀证明四个取值非负；用合法的跨 7 移位和同外孔交换 9、10 补偿，不要求各二项式系数非负。前缀固定整数计算、一次和零次的判号、旧公共面及上游仍必需。没有新增整序或纯纸笔升档。
+[原律附记 §7.25（已独审；只去掉高次前缀的后缀逐系数判号）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/157a1c2f7413f74c03fa6ecf2837fc053ae66493/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1412)前缀次数至少 2 时，改对每条固定实际后缀证明四个取值非负；用合法的跨 7 移位和同外孔交换 9、10 补偿，不要求各二项式系数非负。前缀固定整数计算、旧公共面及上游仍必需；该节未动一次和零次判号。没有新增整序或纯纸笔升档。
+
+[原律附记 §7.26（已独审；一次前缀）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1478)用同一条真实尾词的联合界，将一次前缀所用的十二张后缀评分表换成三个固定低次计数式与六个例外列；四个一次前缀向量、零次判号、旧公共面及上游仍承重。[另经独审的早 5／7 单调](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1fdf0a988db4da151c5a1a8d6e0a1d165b04267/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1565)只限固定 1325647 的六尾，含首 23 缺席、首 55 缺席的真实边界，不外推、不增整序。
 
 [原律附记 §7.23（已独审；55 整组补偿及六头两步迁移）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3ae10b33e280e7632c19fdbd014f3aec13644e93/research/d9/EARLY_PREFIXES_ORIGINAL_LAW_EQ16_ADDENDUM_2026-12-15.md#L1273)固定同一真实外词：先补 5 的完整真下闭包，再给余下的支持 55 增加真前驱 4。两步排除集不交；后一步用同一删名尾内的整组补偿，允许单词为负。六头各六尾无重复，净增 36 条，全部在原首七域；不添新的承重判号矩，旧公共面及原上游仍承重。另一个真边界：早支持 23 可使 55→63 的增量为负；所给对照的两个完整原分都为正，不计新顺序。
 
