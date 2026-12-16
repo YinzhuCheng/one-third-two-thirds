@@ -1956,3 +1956,72 @@ Hence take \(D\ge C\). For \(n=i\) sum (25.2) over \(2\le i\le\min(k,j)\) to obt
 All are strict because each negative linear term is covered by the constant and quadratic coefficients via \(x\le1+\binom{x}{2}\). This uses three short closed sums, not a cutoff grid. Together with the Abel branch and the first-word positives it proves (25.1) by summing the actual returns; bottom words are never given equal probability independently of their return counts.
 
 For a true calibration use the complete masks \((0,0,3,1,7,1)\), so the bottom word is \(a,e\). The two real \(w\)-holes have \(9\) words of score \(+219\) and \(23\) words of score \(-27\), respectively; the actual combined score is \(+192\). The three hit counts are \(12,14,9\), and the rank sum is \(174\). This is why the sign is proved for a whole group, not each hole separately. Allowing \(v\) also to wait for \(s\) is not part of this result. The three exact original keys are disjoint from the 311 previously accepted here; with these local replacements all fifteen \(t=m=2\) source rows have paper routes, while the source's upper bounds and other branches are not retired. No total of retired parameter evaluations is asserted.
+
+## 26. Six two-minimum terminals: return \(z,d,y\) in this order
+
+The six [frozen original author rows](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L16-L49) have \((t,m)=(2,3)\). Write \(a,x,y\) for labels 1,2,3; \(a,y\) are the only true minima and \(D(x)=\{a\}\). Of labels 4,5, let \(d\) be the one with \(D(d)=\{a\}\) and \(c\) the one with \(D(c)=\{a,x\}\). Label \(z\) is 6; there is no cap on the size, width, or degree of the true continuation.
+ 
+| Original rows | Physical labels | Last three complete masks |
+|---|---|---|
+| 21,24,25 | \(d=4,\ c=5\) | \((1,3,7),(1,3,13),(1,3,15)\) |
+| 41,46,47 | \(c=4,\ d=5\) | \((3,1,7),(3,1,21),(3,1,23)\) |
+
+Thus \(D(z)=\{a,x,y\},\{a,y,d\}\), or \(\{a,x,y,d\}\). Label \(c\) remains in the actual bottom word throughout. We prove for the original law
+\[
+384\Pr(y\prec x)+h_d+16h_z>260. \tag{26.1}
+\]
+Only the original A.6 majority \(\Pr(y\prec x)\le q_0=.333334\) and A.9 absolute rank limits \(h_d\le6.8,\ h_z\le7.8\) are needed at this terminal: they give the conflicting upper bound \(259.600256\).
+
+### Exact return counts and the short region
+
+Count with \(F=384[y\prec x]+f_d+16f_z-260\). Fix a real bottom word \(\rho\) after removing \(y,d,z\). If \(a\) is not first in \(\rho\), every return begins with \(y\), and \(F>0\) individually. Otherwise let \(r=f_\rho(x)\ge2\); let \(A,B,H\) be the bottom holes immediately before the first true bottom successor of \(y,d,z\) respectively, with the last hole used for an empty successor set. Hole 1 precedes \(a\). Return \(z\) at hole \(j\) (from \(r+1\) if \(x<z\), else from 2, through \(H\)). In the resulting word, return \(d\) at a hole
+\[
+2\le k\le\begin{cases}
+B+[j\le B],&d\not< z,\\
+\min(B,j),&d<z.
+\end{cases}
+\]
+The first line includes the two real orders at a shared bottom hole when both are admissible; the second keeps only \(d\prec z\). In the second line \(k\le j\) accounts for \(d<z\) even when \(z\) precedes the first bottom successor of \(d\). Set \(n=\min(A,j)\). The actual initial segment for returning \(y\) contains \(K=n+[k\le n]\) holes, since \(y<z\) but \(y\parallel d\). If \(P\) counts the returns hitting \(y\prec x\), and \(Q\) those hitting \(d\prec y\), then
+\[
+Q=(K-k)_+,\qquad \sum f_d=(k+1)K-Q,\qquad \sum f_z=(j+1+[k\le j])K.
+\]
+In particular the actual \((j,k)\) group has score
+\[
+G=384P+\bigl(16(j+1+[k\le j])+k+1-260\bigr)K-Q. \tag{26.2}
+\]
+Deletion is inverse to these choices, so there are no omitted or repeated original words.
+
+If \(r\ge3\), the rank of \(x\) before the last return is at least 3, giving \(P\ge\min(K,3)\). For \(K\le3\) every word is positive; otherwise \(f_z\ge K+1\) gives \(G/K\ge1152/K+16(K+1)-260>0\) by AM–GM. Take \(r=2\) from now on. If \(j=2\) is legal then \(y<z\prec x\); if \(A=1\) all returns hit \(y\prec x\) as well. Both groups are individually positive. In the remaining case \(A\ge2,\ j\ge3\), the exact number of hits is \(P=2+[k=2]\): only \(k=2\) pushes \(x\) one place later, and \(K\) never truncates these hits. The first \(d\)-hole is genuine in every such \(z\)-hole (\(B\ge2\)).
+
+For \(j\ge10\), use \(K\le j+1,\ Q\le K\) when \(k\le j\), and \(K\le j,\ Q=0\) otherwise. The respective lower bounds
+\[
+768+\min(0,16j-226)(j+1),\qquad 768+\min(0,17j-242)j
+\]
+are positive (start at 42 and 48, increase until their constant branches). For \(3\le j\le9\) and \(k\le j\) the coefficient of \(K\) in (26.2) is negative, and \(Q\) is nondecreasing in \(K\); increasing \(n\) to \(j\) gives a lower bound. When \(k>j\), \(Q=0\), and a positive coefficient of \(K\) gives at least 768 without changing \(n\). Thus define
+\[
+U_j(k)=768+384[k=2]+(16j+k-228)(j+1)+k,\qquad
+V_j(k)=768+(16j+k-243)j.
+\]
+The lower bound is \(U_j(k)\) for \(k\le j\) and \(\min(768,V_j(k))\) for \(k>j\).
+
+### Pay the real negative slices only once
+
+**If \(d<z\).** We take the triangle \(2\le k\le\min(B,j)\). Its first column \(k=2\) is always positive. If \(B=2\) only that column occurs. If \(B\ge3\), the actual \(j=3\) row contains \(k=3\), worth 63; in rows 4–8 every entry with \(k\ge3\) is negative, so rounding out these rows to the full triangle gives a valid lower bound. For rows \(3,\ldots,8\), the sums \(\sum_{k=2}^j U_j(k)\) are \(505,282,2,-236,-333,-190\), with initial sums \(505,787,789,553,220,30\). These values follow by substituting \(\sum_{k=2}^j k=j(j+1)/2-1\). Thus every actual prefix ending by 8 is positive. At \(j=9\) the first entry is 334 and all remaining negative entries together are only \(-90\); the longer rows are already positive. This proves strict positivity regardless of the true terminal hole \(H\).
+
+**If \(d\not< z\).** Here \(x<z\), so the only remaining case \(r=2\) starts at \(j=3\). Each actual column \(k\le B\) runs over all \(3\le j\le L=\min(H,9)\), while the extra split column \(k=B+1\) runs only through \(j\le B\), a genuine prefix. The first column \(16j^2-210j+928\) is positive; its first three entries \(442,344,278\) total 1064. For \(k=3,4,5,6\), the respective prefix sums, obtained by joining the portions \(V\) and \(U\) at \(j=k\), are
+\[
+\begin{array}{c|rrrrrrr}
+k\backslash L&3&4&5&6&7&8&9\\\hline
+3&63&29&-70&-202&-335&-437&-476\\
+4&195&167&75&-49&-173&-265&-293\\
+5&198&270&185&69&-46&-128&-145\\
+6&201&277&260&152&46&-26&-32
+\end{array}
+\]
+When \(L\le4\) there is no debt; otherwise pay \(476+293+145+32\) from the genuine 1064 once, leaving 118. At \(k=7\) the entries \(204,80,-12,-72,-97,-62,5\) have positive prefixes. For \(k\ge8\), lower bounds in the seven rows, preserving the \(j<k\) and \(j\ge k\) formulas, are \(207,84,-7,-66,-93,-80,-33\); all prefixes are positive. These are evaluations of two explicit polynomials on a short fixed range, with \(k\)-monotonicity on either side of \(k=j\), not a table over exterior cutoff vectors. All nonempty bottom-word groups are therefore positive. The full-law sum uses their usual multiplicities, not an equally weighted average of bottom words, proving (26.1).
+
+### True controls and source boundary
+
+For L25 append four mutually incomparable exterior labels, each with complete predecessor mask 3. The complete masks are \((0,1,0,1,3,15,3,3,3,3)\). Exact scores by actual \(z\)-hole \(3,\ldots,8\) are \(60600,33840,240,-28320,-39960,-22800\), on \(960,1800,2880,4200,5760,7560\) words respectively: the whole score is \(3600\) on \(23160\) words, or \(30\) per each of 120 bottom words. This attains the last triangle-prefix bound, despite three negative layers.
+
+L27/29/43/49 do not enter this argument: \(z\) has the further real predecessor \(c\), so the third hole may not exist. In the true L29 model with masks \((0,1,0,1,3,31,3,3)\), the score is \(-844\) on 336 original words. The weighted combination of two true L43 models in the review only obstructs fixed nonnegative linear separation using its four stated coordinates; such a mixture is **not** one poset or a counterexample to the conjecture. None of those four rows is included here. The six exact rows above have zero overlap with the 314 previous accepted source keys; only their local terminal checks are replaced.
