@@ -525,3 +525,91 @@ For fixed actual \(a,b,c,d\), the only nonaffine \(t\)-terms are \(-.022A\omega/
 |.127–.210|.00704|1.787812|
 
 Consequently \(D_*<1.7907+.69(D_*-1.793)_+\). This first precludes \(D_*\ge1.793\), then gives \(D_*<1.7907\). Independent reviews separately checked the actual common-antichain and terminal-gap steps, the rational support rows, the nonadjacent numerator sign, the adjacent \(k\) cutoff including \(\Delta=0\), and the rational chord ceilings. Sections V–VI do not invoke the old offsets or recurrence on their stated domains; no legacy verifier was run.
+
+## VII. Arbitrary earlier distances when the fourth nonfirst distance is at least eight
+
+**Independently checked conditional result.** With the original \(q_0=.333334\), true extremal ideal \(I=[m]\), and exactly the six maximal-label distances
+\[
+(0,p_1,p_2,p_3,j,L),\qquad 0<p_1<p_2<p_3<j<L,\quad j\ge8,
+\]
+assume all five nonfirst terms are positive at \(\tau=.25\). Then \(D_*<1.7907\); if \(p_3>3\), in fact \(D_*<1.782\). This section is the signed correction and freeze of the fixed director result 01a27c61-e109-754f-b31a-bd846bf2fab5. It retains the original spacing and A.8 bounds. No general six-maxima conclusion or realizability under all author premises is asserted.
+
+### Actual skipped labels pay for their own gap deficit
+
+Use \(p_0=0\), \(r_i=p_i-p_{i-1}-1\), \(n_i=\sum_{s\le i}r_s\), \(N=n_3=p_3-3\), and \((a,b,c,d,e,f)=(u_0,u_{p_1},u_{p_2},u_{p_3},u_j,u_L)\). Let \(g(u,v)=.387+.0735(u+v)\), \(G(u)=\max(\rho,.44+.0938u)\), \(\rho=.6666\), and \(g_i=g(v_{i-1},v_i)\) for \((v_0,v_1,v_2,v_3)=(a,b,c,d)\). If \(r_i\ge1\), the actual span is at least \(G(v_{i-1})+(r_i-1)\rho+G(v_i)\); if \(r_i=0\), it is at least \(g_i\). Relative to \(g_i+r_i\rho\), let \(\delta_i\) be zero for \(r_i=0\) and otherwise
+\[
+ \delta_i=[g_i+\rho-G(v_{i-1})-G(v_i)]_+ .
+\]
+One has \(\delta_i\le.0756\) and \(v_i\delta_i\le.192\): for either variable before taking the positive part the expression is increasing up to \((\rho-.44)/.0938\) and decreasing thereafter. Maximizing in both proves the first bound. Maximizing just the previous variable and using \(G(v_i)\ge .44+.0938v_i\) gives \(\delta_i\le(.1246-.0203v_i)_+\); the quadratic product gives the second. In particular each inherited skip increases the lower bound for span by at least \(\rho-.0756=.591\).
+
+Here is the ratio correction using the **actual** tight neighbor, not the preceding retained maximum. Write \(Y_i=\sum_{s<i}g_s\), \(T_i=t_{p_i-1}\), \(\gamma_i=t_{p_i}-t_{p_i-1}\), and \(\sigma_i=(g_i-\gamma_i)_+\). If \(r_i\ge1\), then \(\gamma_i\ge G(v_i)\) and \(G(v_{i-1})-\sigma_i\ge \rho-\delta_i\): for \(\sigma_i>0\) use \(G(v_{i-1})+G(v_i)-g_i\), and for \(\sigma_i=0\) use \(G(v_{i-1})\ge\rho\). The actual gaps preceding \(\gamma_i\) therefore give \(T_i-Y_i-\sigma_i\ge .591 n_i\). If \(r_i=0\), \(\sigma_i=0\), and the same inequality follows from the preceding full spans. Positivity of the actual term requires \(v_i>t_{p_i}+.25\), so the actual ratio
+\[
+ R_i=\frac{T_i+.486}{v_i-\gamma_i+.236}
+\]
+is strictly below one. Its denominator differs from the compressed denominator \(D_i^0=v_i-g_i+.236\) by at most \(\sigma_i\); the inequality \(T_i-Y_i\ge\sigma_i\) ensures \(D_i^0>0\). Since \(D_i^0\le v_i\),
+\[
+ R_i-\frac{Y_i+.486}{D_i^0}
+ =\frac{T_i-Y_i-R_i(g_i-\gamma_i)}{D_i^0}
+ \ \ge\ \frac{.591 n_i}{v_i}.
+\tag{30}
+\]
+Thus A.8.6 subtracts at least \(.62(.591)n_i/v_i\) compared with the compressed ratio.
+
+### Late geometry and payment without counting the same contribution twice
+
+Use \(A,R,\omega,B,C,D,t,z,k,\Delta\) as in §VI, with \(z=j+1-t_j-.44-.0938e\), \(t=(.9062e-.204)^{-1}\), \(k=j-8\), \(\Delta=(D_*-1.793)_+\). Here \(t\in[.027,.21]\), \(W_*<40\), \(z<6.76\), and the real \(z\) coefficient and bound by \(.42\Delta\) from §VI are unchanged. The terminal bound (29) remains valid **without** the first four-label bonus. Indeed the true gap into \(j\) gives
+\[
+ z\le (1-\rho)j+.7866-.1876e .
+\]
+In the nonadjacent terminal calculation its numerator \(j+D+A(H'-z)\) is therefore greater than
+\[
+ D+A\{.1876(8\rho+.25)-.7866\}
+ =2136669841/18882942500>0 ,
+\]
+using \(e>t_j+.25\). The terminal \(H'\) is still furnished by the real windows *after* \(j+1\) with true final maximum \(L\), not by a first window. Thus the denominator comparison and sensitivity proof in §VI apply directly. The \(z<.45,\ r<9\) deduction still uses \(j+D-.45A\) as its stronger numerator lower bound. For adjacent terminal labels the real equations for \(Y,U\), the \(k\) cutoff and the non-strict correction at \(\Delta=0\) are identical to §VI.
+
+Write \(\delta=\sum_i\delta_i\). If \(p_3\le j-2\), the gap immediately after \(p_3\) costs at least \(.44+.0938d\) and the remaining gaps cost \(\rho\) each; hence \(t_{j-1}\ge \rho j+x-\delta\) with \(x=g_1+g_2+g_3-5\rho+.44+.0938d\). In (27)–(28), use \(x-\delta\) in place of \(x\). If \(p_3=j-1\), use \(x=g_1+g_2+g_3-4\rho\), so again \(t_{j-1}\ge \rho j+x-\delta\), and \(N\ge4\). The actual entering gap is at least \(g(d,e)=.44+.0938e+\sigma\), where \(\sigma=.0735d-.0203e-.053\) may be negative. Use that bound for the gap sum in (27); the denominator in (28) can still use the unaltered max-wait lower bound. The resulting additional terms in the losses are \(.022A\sigma\) and \(.62Rt\sigma\), respectively. This does not redefine the real \(z\) or change its coefficient.
+
+In either case the total possible early-span deficit in the late bounds is charged at most \(A(.022+.62t)\delta<.457\delta\). Assign \(.457\delta_1\) and \(.457\delta_2\) to the first and second contribution improvements (30), respectively; each alone pays its own charge since \(r_i\ge1\) for any nonzero charge and \(v_i\delta_i\le.192\). Use the **separate third ratio** with all earlier actual gains \(n_3=N\) to pay \(.457\delta_3\). It leaves at least
+\[
+ \frac{(.62\cdot.591-.457\cdot.192)N}{d}
+ =\frac{.278676 N}{d} \quad(N\ge1),
+\]
+which is greater than \(.24N/d\). No one ratio improvement is spent twice.
+
+### Ten rational supports, on the same scalar interval
+
+Define \(B_3=2.11-.25/a-.62\sum_{i=1}^3 (Y_i+.486)/D_i^0\). If \(N=0\) use §VI. For \(N\ge1\), \(p_3\le j-2\), set
+\[
+ U_1=B_3-.24/d+C+.1485-.022\{A(x+.1876e-.12)-8\}
+        -.62(Ax+B)t .
+\]
+For \(p_3=j-1\) set
+\[
+ U_4=B_3-.96/d+C+.1485-.022\{A(x+.1876e-.12)-8\}
+        -.62(Ax+B)t-(.022A+.62Rt)\sigma .
+\]
+Here always \(e=(1/t+.204)/.9062\), and each \(x\) is as just specified. The preceding proof gives \(D_*\le U_i+.69\Delta\). The true \(z\) coefficient in both derivations is still \(.113-.022A-.62Rt\), so its contribution is bounded exactly as in §VI even under the signed \(\sigma\) substitution.
+
+For fixed \(t\) each function is jointly concave in the four log-waits on the larger positive-denominator domain. This uses the same ratio concavity argument as §VI, the negative reciprocal term \(-c/d\), and coefficients of nonconstant terms involving the waits of the correct sign, including the \(-(.022A+.62Rt).0735d\) term in the adjacent case. In the table the four coordinates of each support are divided by \(10^5\). Exact two-sided checks with the same \(1.000001\) factor give free absolute log gradient \(<1.6\cdot10^{-6}\). With log displacements \(<4\) one can pad each point by \(.000026\).
+
+| \(t\) | \(U_1\) center | Strict point upper bound | \(U_4\) center | Strict point upper bound |
+|---:|---|---:|---|---:|
+|.027|320186,338672,665320,1050001|1.564059|331928,351332,694047,1340712|1.607991|
+|.047|288854,305386,578759,894612|1.719843|299450,316699,603478,1161152|1.734490|
+|.075|258691,273596,500158,757450|1.767722|267998,283430,520926,996735|1.760962|
+|.125|224043,237420,415621,614364|1.772631|231732,245439,431987,819352|1.739305|
+|.210|189437,201694,337339,486240|1.768655|195453,207880,349656,655483|1.697639|
+
+For fixed waits the only nonaffine term in \(t\) is a negative reciprocal: its coefficient in magnitude is \(.022A\omega\) for \(U_1\), and the smaller \(.022A(.1673/.9062)\) for \(U_4\). The §VI reciprocal chord formula gives the following rational ceilings (signs after squaring were independently checked). Add the ceiling to the larger padded endpoint.
+
+| Interval | Chord error upper bound | Worst combined upper bound |
+|---|---:|---:|
+|.027–.047|.02965|1.764166|
+|.047–.075|.01263|1.780378|
+|.075–.125|.00926|1.781917|
+|.125–.210|.00571|1.778367|
+
+Thus for \(N\ge1\), \(D_*<1.782+.69(D_*-1.793)_+\), first excluding \(D_*\ge1.793\) and then proving \(D_*<1.782\). For \(N=0\), all three early distances are consecutive and §VI proves \(D_*<1.7907\). This does not settle arbitrary profiles with \(j<8\) or with further maxima.
+
+**D9 and review scope.** Erasing a label leaves at most one plus its true incomparability degree in possible holes. The original-law wait identity (1) therefore bounds every wait by \(5.5\) in D9, whereas \(e>8\rho+.25=5.5828\) under this profile's positivity. The domain here is already impossible in D9; no catalogue credit or grade claim follows. The independent structural review checked the ratio correction (30), separate deficit payments, true terminal geometry and the signed adjacent gap. The independent support review checked the ten rational centers and all four chord ceilings. No original verifier was run.
