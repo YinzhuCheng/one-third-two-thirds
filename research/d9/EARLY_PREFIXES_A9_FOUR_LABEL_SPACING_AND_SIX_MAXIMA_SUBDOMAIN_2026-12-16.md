@@ -174,3 +174,109 @@ positive even at \(x_*\) for these two caps. All denominators are positive. With
 The first cap \(W_*<40\) and (15) give \(D_*<1.86\). Hence \(.0938 W_*-.56\le D_*\) gives \(W_*<26\); the second cap gives \(D_*<1.48+.311=1.791\). No upper bound on \(L\) was assumed beyond its being a real label distance.
 
 **Independent review receipt.** The three/four-label argument and specified six-maxima argument were checked separately against the original-law source, including the comparable use of A.2.3, the true-antichain hypothesis at each invocation, the \(t_7\) and \(K\) thresholds, the actual floor boundaries, and the final rational inequalities. The proof is for the stated conditional domain only.
+
+## III. Complementary arbitrary-\(j,L\) subdomain via additive real-window surplus
+
+**Status:** independently checked. This is a separate conditional criterion using the same original A.2 and A.6–A.8 bounds. It neither requires nor implies the hypotheses (7)–(8) as stated. No realization under all author premises is asserted, and no general six-maxima or width-six claim is made.
+
+### How to reuse the four-label inequality
+
+Index actual labels by distance from \(m\) as in Part II. Define \(E_j=t_j-\rho j\), \(\rho=.6666\). The actual increments of \(E_j\) are nonnegative. For a real four-label window \(C\), let \(A(C)\) be any true antichain of frontier maxima incomparable to all four labels, and put \(S(C)=\sum_{a\in A(C)}(2w_a-1)^{-1}\). By (1) this is a lower bound for its true common immediate probability mass. Define
+\[
+\phi(S)=\min\{2.3332,\max(2.043+.882S,1.896+1.47S)\}-1.9998.
+\]
+Formula (5) gives at least \(\phi(S(C))\) in surplus across the three actual gaps of \(C\). If windows \(C\) in a real distance interval \([a,b]\) have nonnegative weights \(\theta_C\), and every actual gap is in windows of total weight at most one, then
+\[
+\boxed{E_b-E_a\ge\sum_{C\subseteq[a,b]}\theta_C\phi(S(C)).}
+\tag{17}
+\]
+Indeed, multiply the window inequalities and sum; the coefficient of each nonnegative actual increment is at most one. Windows can share endpoints or overlap under this explicit constraint, but the gaps are not independent resources.
+
+### Exact new entrance
+
+Keep the original \(q=.333334\), extremal ideal \([m]\), at most six true maxima, and \(\tau=.25\). Require that the five nonfirst positive terms have real distances \(1,2,3,j,L\) with \(4\le j<L\), without separate upper bounds on \(j,L\). Set \(\eta=1-\rho=.3334\) and
+\[
+ E=t_{j-1}-\rho(j-1),\qquad
+ H=t_{L-1}-t_{j+1}-\rho(L-j-2)\quad(L\ge j+2).
+\]
+Here \(H\) is nonnegative and excludes the two gaps around distance \(j\); it is zero at \(L=j+2\). The relevant criterion is
+\[
+\boxed{
+  L=j+1:\ E\ge .95;\qquad
+  L\ge j+2:\ E\ge .95,\quad E+.27H\ge1.78.
+}
+\tag{18}
+\]
+Under the appropriate branch, \(D_*<1.7921\), with \(D_*<1.7683\) in the adjacent branch. As in Part II, both original A.7 spacing columns and the base \(\rho\) remain in use.
+
+The leading three terms still use real consecutive gaps, so the first four gaps and \(t_4\le4\) give (12) without the lower threshold on \(t_4\). With the positive weights \(p_i\) from Part II, the exact right side of (14) is \(36895729279239/15906193692500<2.3196\). The same Cauchy step, now with just \(t_1\ge\rho,\ t_2\ge2\rho\), gives
+\[
+ K>\frac{(.14677+.22790+.35159+.45129)^2}{2.3196}
+ =\frac{554649601}{927840000}>.5977.
+\]
+The four radical lower bounds follow by squaring against \(.25p_0,\ .62p_1(.486),\ .62p_2(1.1526),\ .62p_3(1.8192)\). Thus
+\[
+ \tau-1+F_0+F_1+F_2+F_3<.25+1.86-.5977=1.5123.
+\tag{19}
+\]
+
+### Two delayed terms: elimination of the actual distances
+
+Put \(x=u_j,\ V=u_L,\ X=.9062x-.204,\ Z=.9062V-.204\), and \(r=\rho/\eta\). Their denominators are positive; (14a) still applies using each actual tight neighbor. The two true gaps around \(j\) give \(t_{j+1}\ge t_{j-1}+.88+.1876x\), and \(t_{j+1}\le j+1\) gives
+\[
+ t_{j-1}\ge(1+r)E+r(.1876x-1.12).
+\tag{20}
+\]
+In the delayed branch \(L\ge j+2\) the two gaps around \(j\) are both before the interior segment defining \(H\). Consequently the surplus by distance \(L-1\) is at least \(E+.1876x-.4532+H\). Apply the same real-neighbor elimination (20) at distance \(L\) with this surplus. With
+\[
+ k=.1876/.9062,\quad \alpha=rk,\quad h=(1+r)k,\quad
+ \beta=(1+r)E+r(.204k-1.12)+.486,\quad C=(1+r)(.204k-.4532),
+\]
+the two estimates (14a) become
+\[
+F_j+F_L\le1.24(1-\alpha)-.62\left(
+\frac{\beta}{X}+\frac{\beta+C+(1+r)H+hX}{Z}\right).
+\tag{21}
+\]
+The quantities \(\beta\) and \(\beta+C+(1+r)H\) are positive: the first uses \(E\ge .95\); for the second, \(E+H\ge1.78\) by (18) and \(H\ge0\), and substitution at \(1.78\) in the affine expression gives a positive lower bound.
+
+If \(W_*\le W\), set \(Z_W=.9062W-.204\), replace \(Z\) by \(Z_W\) in the losses and apply AM–GM to \(\beta/X+hX/Z_W\). With \(T_W(E,H)\) denoting the resulting upper bound, this gives
+\[
+ F_j+F_L\le T_W(E,H)
+ :=1.24(1-\alpha)-.62\left(
+ \frac{\beta+C+(1+r)H}{Z_W}+2\sqrt{\beta h/Z_W}\right).
+\tag{22}
+\]
+This is nonincreasing in each of \(E,H\). For \(.95\le E\le1.78\) use \(H=(1.78-E)/.27\); the expression is affine minus the square root of a positive affine function of \(E\), hence convex and maximized at an endpoint. For \(E\ge1.78\) use \(E=1.78,H=0\). The exact rational threshold comparisons, obtained by isolating the square root with its correct sign and squaring, are:
+ 
+| \(W\) | \(T_W(.95,.83/.27)\) | \(T_W(1.78,0)\) |
+|---:|---:|---:|
+| \(40\) | \(<.3923\) | \(<.3731\) |
+| \(26.5\) | \(<.2705\) | \(<.2797\) |
+
+The original six-maxima initial bound \(W_*<40\) proved in Part II uses neither (7) nor (8). With (19) the first line gives \(D_*<1.9046\); two-sided spacing \(.0938W_*-.56\le D_*\) then gives \(W_*<26.5\). The second line gives \(D_*<1.5123+.2797=1.7920<1.7921\). Floor endpoints are treated as actual universal endpoints as before.
+
+### Adjacent terms: spend the shared gap once
+
+If \(L=j+1\), the three actual gaps from \(j-1\) to \(j+2\) have sum at least
+\[
+ (.44+.0938x)+(.387+.0735(x+V))+(.44+.0938V)
+ =1.267+.1673(x+V).
+\]
+Here the inner gap is counted only once. Combining this with \(t_{j+2}\le j+2\) and \(t_{j-1}=\rho(j-1)+E\) yields \(t_{j-1}+.486\ge K_0(X+Z)+b\), where
+\[
+K_0=.1673r/.9062,\qquad b=(1+r)E+.486+.408K_0-1.733r>.021 .
+\]
+The second previous span is \(t_j\ge t_{j-1}+.44+.0938x\). Put \(H_0=.0938/.9062\). In (14a) the combined loss subtracted from \(1.24\) is therefore at least
+\[
+ .62\left(2K_0+K_0 Z/X+(K_0+H_0)X/Z+b/X+(b+.44+.204H_0)/Z\right).
+\]
+AM–GM and \(W_*<40\) give
+\[
+ F_j+F_{j+1}\le 1.24-.62\left[
+    2K_0+2\sqrt{K_0(K_0+H_0)}
+    +\frac{2b+.44+.204H_0}{.9062\cdot40-.204}\right]<.256.
+\]
+The last inequality uses \(E\ge .95\) and is checked by a rational square after isolating the positive radical. Equation (19) now gives \(D_*<1.7683\).
+
+**Scope and review.** The real-window accumulation rule, exact leading denominator budget, delayed elimination and both rational endpoint rounds, and the single use of the shared adjacent gap were independently checked. Criterion (18) does not use the special conditions (7)–(8), and those special conditions have not been assumed to imply (18). Only within this additional criterion are the original A.8.7 offsets and A.9 recurrence unnecessary. No original checker was run.
