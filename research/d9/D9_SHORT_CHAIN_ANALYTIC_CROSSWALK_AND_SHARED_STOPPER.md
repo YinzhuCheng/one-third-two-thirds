@@ -629,3 +629,71 @@ Adding the omitted nonnegative late-\(a\) words maintains these bounds. The orig
 | (0,5,9,0,13) | 1251,187,308,1215 | −3 |
 
 The second leaves D9 at \(v\), while the fourth tests the uncapped-chain extension, not D9. Without the first gate the true complete masks \((0,0,1,1,2,1,33,97)\) give \(560,140,140,340\), score \(-100\), and a real first letter waiting only for \(a\). Conversely, the original-shaped calibration \((0,0,1,1,2,18,5,69,197,471,983)\) gives \(938,288,400,345\), score \(137\). Of the 90 words whose exterior starts with \(d\), seven truly have \(a\) later and account for 28 of their score of 72. This is why deleting \(d\) from the head cannot be modeled by globally replacing \(A\) with zero.
+
+## Complete successor-set split for the three ONE entrances
+
+This is a structured-finite replacement route for the **same three original singleton obligations** in the earlier ONE section: model 7/r4 (\(\texttt{15term\_short}\)), model 9/r2 (\(\texttt{case2}\)) and model 9/r3 (\(\texttt{case3}\)); their common literal is \(\mathtt{abuvcwd}\). Do not conflate the three native banks or include the equal-stopper parent \(\texttt{case1}\) a fourth time. The proof uses only native hypotheses common to these entries, so it no longer uses the short/long test to select a score, nor assumes the unequal-stopper identities \(C=D\) or \(C=\min(D,W)\). Declaring an alternative score does not assert equality to every original score.
+
+### 1. Read one true successor-set decision in the complete poset
+
+Keep the true lower ideal \(H=(a,b,u,v,c,d,w)\) with full masks \((0,0,1,1,2,18,5)\) and the actual ONE first-exterior gate as in the original section: a real first exterior point waits for \(b\), \(v\), or \(w\) (all wait for \(a\)). Real cutoffs in each full exterior word obey \(h=(0,B,U,V,C,D,W)\), \(B\le C\le D\le5,\ U\le W\le5,\ V\le4,\ \min(B,V,W)=0\).
+
+Let \(F_d,F_w\) be the complete exterior sets that do not wait for \(d,w\), respectively. Each has at most five points by D9, since the two labels already have four head incomparables apiece. If \(F_d=F_w\), use the [existing paper proof for the common stopper](#paper-proof-for-the-shared-stopper) and select the fixed inverse \(d\prec w\). Otherwise their intersection has at most four points, and the actual initial \(\min(D,W)\) exterior letters all belong to it. In this entire poset use one fixed price
+\[
+Q_*=9\delta(vu)+10\delta(cv)+4\delta(wc).
+\]
+All three comparisons are actual incomparable inverses of the native literal. The rest of the note proves strict positive score for each full exterior word under the sole extra cap \(\min(D,W)\le4\). The switch reads the complete true successor sets *once*, not the observed exterior word; different branches neither donate to nor average with one another.
+
+### 2. Late \(u\): six actual \(w\)-position payments
+
+Fix a late gap \(i\ge1\) of \(u\). It suffices to prove positivity for the lower per-word price \(q=27[vu]+30[cv]+12[wc]-23-\tfrac52\). If \(v\) is forced before \(u\), or \(c\) is forced before \(u\), every word hits at least one of \(vu,cv\), so \(q\ge3/2\). Otherwise \(V>0\), while \(U>0\) entails \(W>0\); the true first gate forces \(B=0\). Fix the actual position of \(d\) in the exterior skeleton and the actual position of \(u\), leaving \(a,b\) in the first gap. If \(d\) precedes \(u\), use the direct positive case. Otherwise, before inserting \(w\), the late real slot lengths \(y,z\) for \(c,v\) satisfy \(1\le y,z\le5\): the \(c\)-interval is cut at \(d\) and \(C\le5\), and \(d\) adds at most one \(v\)-slot since \(V\le4\) and \(i\ge1\). The late \(w\) interval has at most six slots, including a possible split at \(d\).
+
+For the \(j\)-th actual \(w\) slot after \(u\), put \(r=y+[j\le y],s=z+[j\le z],k=\min(r,s),d_0=(r-j)_+\). The same-hole split means \(r,s\ne j\). At the first possible late \(u\) gap, \(a,b\)'s two orders give 16 restorations with both \(v,c\) early (eight in each relative order), five early slots for only \(v\), five for only \(c\), and two \(a,b\) orders when both are late. For instance at \(a\prec b\), the two early intervals have lengths \(3,2\) and overlap 2: \(3\cdot2+2=8\); with \(b\prec a\) the lengths reverse. A later actual \(u\) only adds early hit words, all with \(q>0\). With both late there are \(rs+k\) genuine restorations, \(ks-\binom{k}{2}\) with \(c\prec v\), and \(d_0s+(k-j)_+\) with \(w\prec c\). Thus twice the lower score at slot \(j\), with these genuine multiplicities, is at least
+\[
+528+15r+45s-102(rs+k)+120(ks-\tbinom{k}{2})
+  +24(5d_0+2(d_0s+(k-j)_+)).
+\]
+Over \(1\le r,s\le6,\ r,s\ne j\), six fixed local evaluations by slot give lower bounds \(660,435,126,-159,-546,-465\), with minimizing pairs \((2,2),(6,3),(6,4),(6,5),(6,4),(5,4)\). The cumulative bounds \(660,1095,1221,1062,516,51\) are all positive. The legal \(w\)-slots form a nonempty initial interval, so actual sums are positive. This part still uses these six fixed small calculations, but never reads the original window tables.
+
+### 3. Early \(u\): true \(D\) breakpoints and ordered \(b\) layers
+
+Use only \(u\) in gap zero. Fix the actual exterior word, the holes \(i\le j\le k\) of \(b,c,d\), and the legal first-gap order with \(a,u\), before adding \(v,w\). In this five-label skeleton let \(\alpha,\upsilon,\gamma\) be the zero-based positions of \(a,u,c\), counting actual exterior letters. For a cutoff \(t\) put
+\[
+E(t)=t+2+[i\le t]+[j\le t]+[k\le t].
+\]
+The true slot \(r\) for \(v\) runs from \(\alpha+1\) to \(E(V)\), inclusive. After restoring \(v\), let \(\upsilon'=\upsilon+[r\le\upsilon]\), \(\gamma'=\gamma+[r\le\gamma]\). The exact \(w\)-length is \(A=E(W)+[r\le E(W)]-\upsilon'\), and the \(wc\) hit length is \(p=\min(A,(\gamma'-\upsilon')_+)\). The contribution is \((27[vu]+30[cv]-23)A+12p\), read after \(v\) is placed. Thus for \(k>C\) moving the real \(d\) never moves it before \(a,u,c\), and it affects these formulas only by crossing \(V,W\). Once a \(C\)-slice and a fixed \(i\) are specified, the sum as a function of \(D\) is affine between \(C,V,W,M\), where \(M=4\) if \(W=5\), otherwise \(M=5\). The end of the additive length interval is \(D\), so its exact minimum is at one of \(\{C,V,W,M\}\cap[C,M]\). There is no such reduction in \(C\); all its genuine integer values remain.
+
+For fixed \(V,W\), compute \(L_i\), the minimum early score for \(b\) in its actual hole \(i\), over \(i\le C\le M\) and the just-described \(D\) breakpoints. True \(b\) positions form an initial interval and \(B=0\) if both \(V,W>0\), giving the conservative common bound
+\[
+L_0+\sum_{i=1}^{M}\min(0,L_i)
+\]
+in the former two first-gate classes and just \(L_0\) when \(V,W>0\). This permits different \(C,D\) at different \(b\) layers only in a lower bound, never treats them as one real word.
+
+For reproducibility, independently one can use the simple ideal-and-exterior DP in the earlier ONE section for each of these **same** locations. Force \(a,u\) to gap zero and \(b\) to its prescribed \(i\). Start at \((Z,S)=(1,-23)\); when appending \(u,v,c\) add \(Z\) times respectively \(27[v\text{ already out}],30[c\text{ already out}],12[w\text{ already out}]\). Other head steps add zero; a true next exterior step is allowed only after the actual cutoff requirements. At each state sum the \(Z,S\) contributions. This gives exactly the same early score and keeps all true same-slot orders.
+
+| Actual first gate | \((V,W)\) lower bounds | Lowest |
+| --- | ---: | ---: |
+| \(V=0\) | 6 | 156 |
+| \(V>0,\ W=0\) | 4 | 298 |
+| \(V,W>0,\ B=0\) | 20 | 68 |
+
+There are exactly **677** local parameter locations, **79** ordered \(b\) blocks and **30** resulting bounds. The prior 935 full early profiles and 2,810 full unequal-caps profiles are only larger diagnostics. For example at \(V=0,W=4\) the genuine ordered-layer minima are \(1496,-814,-378,-129,-19,14\); charge just the negative parts to obtain \(156\). Combining with the disjoint late \(u\) layers proves the desired original-word positivity. These residual checks carry this replacement proof; it is **not** a paper upgrade.
+
+### 4. Calibrations and the separate TWO research boundary
+
+For the native seven-head order above, the following are exact full predecessor masks of an appended true exterior chain, not only deadline vectors. \(Q_2=6\delta(vu)+5\delta(cv)\) is the older two-inverse price.
+
+| Complete exterior masks | \(Z\) | \(N(ba)\) | \(Q_2\) | \(Q_*\) | \(\delta(dw)\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 13,141,397,909,2015 |2310|594|690|156|−390|
+| 13,141,397,909,1951 |2694|698|1122|−1092|162|
+| 7,143,399,911,2015 |2645|918|170|227|−170|
+| 7,143,399,911,1999 |2711|935|−178|68|−236|
+
+In the second line \(F_d=F_w\) genuinely, and the common-stopper route, not \(Q_*\), works. The fourth fails the unconditioned older \(Q_2\) price. The latter two lines are arithmetic controls under the true gates, not examples asserted to pass strict \(b\) minority.
+
+Do **not** transfer the eight-head variant under the native TWO weak first gate \(\min(B,U,V)=0\). Under the stronger \(\min(B,V,W,X)=0\) the analogous two-end calculations for \(Q_*+\lambda\delta(xw)\) use 2,132 early locations, 308 ordered \(b\) blocks and the same six late-\(u\) bounds; the strict interval in that stronger domain is \(111/55<\lambda<547/220\). Here all of \(B,C,D,W,X\) have cap 4 and \(V\) cap 3. For the two endpoints use \(55Q_*+111\delta(xw)\) and \(220Q_*+547\delta(xw)\). In the early recovery hold the actual backbone up to \(v\), replace the single \(w\)-count \(A\) by \(AA'+\min(A,A')\) for \(w,x\) with equal start, use \(pA'+\min(p,A')\) for \(wc\) and \(\min(A,A')(A+1)-\binom{\min(A,A')+1}{2}\) for \(xw\). Add \(X\) as a \(D\)-breakpoint; minimize in each true \(b\) layer as above. The two endpoint minima are nonnegative and have disjoint zero cases: \((B,U,V,C,D,W,X)=(4,0,0,4,4,4,4)\) and \((4,0,0,4,4,0,4)\). Interior \(\lambda\) is a strict convex combination; the late-\(u\) proof uses the lower \(q\) above since \(\lambda<5/2\) and a single word's \(xw\) center is at least \(-1\). In that proof keep the real \(x\) in the fixed outside skeleton with \(d\); its at most one extra split is paid by the lowered cap. The two true cutoff-end examples have appended masks \((13,269,781,1805)\) and \((77,333,845,1869)\) on the eight-head \(H\) with added \(x\) of complete mask 5. They give \((Q_*,\delta(xw))=(-15984,7920),(4376,-1760)\), so neither endpoint can be included for strict positivity.
+
+The strong gate follows from the whole native poset having true width at most four, not merely from the displayed head's width. Indeed a genuine first exterior point failing to wait for each of \(b,v,w,x\) lies in \(P\setminus\uparrow b\), truly waits for \(u\) and is incomparable with \(v\). It is a third actual minimal distinguisher: no \(w,x\) or earlier exterior distinguishers are below it. With \(b,v,w,x\) it gives a genuine five-antichain, impossible at width four. At width five the two appended complete chains \((5,269,845,1869)\) and \((5,333,845,1869)\) of the same eight-head give \(Z=16280,11880\), \((Q_*,\delta(xw))=(-11344,880),(3312,-1980)\), requiring incompatible \(\lambda>709/55\) and \(\lambda<92/55\). The third chain \((5,269,781,1805)\) gives \(4Q_*+9\delta(xw)=-127812\). These are true D9 controls for the bare weak gate, not the full reference-majority input: in each \(wc\) exceeds one third. The TWO note here is a research boundary, **not** a change to the currently accepted TWO two-inverse proof or to its grade.
+
+Only the three stated ONE entries are offered the new complete successor-set route. Their previous three-score proof is retained as historical verification and no grade changes in this document.
