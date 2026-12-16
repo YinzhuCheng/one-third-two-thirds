@@ -1535,3 +1535,70 @@ R_j=(k+[j\le k])(j-29/5)+\min(j,k).
 | L415／\(51^4 55^{11},11^7\) | 40,532,624 | \(b:227,967,168\) | 5,638,611 | 1,525,240,827 | 149 删词，−194 |
 
 甲 \(h_y=37/8<24/5\)，乙 \(h_b=227967168/40532624<29/5\)。这些是分组层次的真校准，并未要求模型同时满足作者其余均秩和多数上游。甲′ L343→344、乙′ L347→348 允许原来等待 \(x\) 的那枚 \(c\) 或 \(b\) 早到，本节不证。三对的删组正性不等于十三头共同价、全行判号或完整原键验收；不限度数 B.6 局部核替代范围仍是 245/831。
+
+## 19. Earlier release of \(c\) or \(b\): the two remaining deleted groups
+
+Use exactly \(\mathcal Q\) of §17, absolute one-based ranks and the true edge indicator in its last term. In the [frozen source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L343-L348) the complete heads have masks \((0,0,0,1,1,9)\) (L343) and \((0,0,0,1,1,17)\) (L347), on \(a,x,y,b,c,z\). Both \(b,c\) wait only for \(a\), and tightening adds the actual edge \(x<z\), taking the last mask to 11 or 19. Thus the difference at one unchanged score consists exactly of the original words \(z\prec x\).
+
+- **甲′ L343→344:** the deleted group is strictly positive on **each** fixed complete true exterior word, with no mean-rank assumption.
+- **乙′ L347→348:** the deleted group is strictly positive under the original whole-law bounds \(h_y\le24/5,\ h_b\le29/5\). No \(h_c\) bound or rank ordering is needed; a fixed-exterior-word version is false even in a model meeting both bounds.
+
+### 甲′: pay the first, intermediate and later \(c\)-holes together
+
+Delete \(y,c\) and fix the full remaining word, hence ranks \(A<B<Z<X\) of \(a,b,z,x\). A further hole means immediately before the next actual bottom-word label (or the actual endpoint). The true \(y\)-holes are \(1,\ldots,K\) and the true \(c\)-holes \(A+1,\ldots,C\): \(y\) is minimal, \(a\) is the only predecessor of \(c\), and \(y,c\) are incomparable. In any exterior word the whole deleted group is nonempty, since a legal six-head prefix with \(z\prec x\) can precede the exterior.
+
+If \(K\le X\), \(y\prec x\) in every restoration. Only \(y\prec b\prec c\prec z\prec x\) can have negative score. For a fixed word with everything except \(c\) restored, let \(u\ge3\) be \(b\)'s rank and \(m\) the number of true \(c\)-slots between \(b,z\). If \(m>0\), the slot just before \(b\) is legal and scores at least \(1820+773-2059=534\). The \(m\) designated slots together owe at most
+\[
+\sum_{i=1}^m(239-3-15u-3(u+i)-12(u+m+1))\le m(132.5-13.5m)<326.
+\]
+Here the summed \(c\)-ranks are at least \(u+i\) and the \(z\)-ranks at least \(u+m+1\). The donor belongs to exactly that \(c\)-deleted word; the other restorations are already strictly positive.
+
+If \(K>X\), put \(c\) into actual hole \(j\) first. Let
+\[
+n=K+[j\le K],\quad u=B+[j\le B],\quad w=Z+[j\le Z],\quad t=X+[j\le X].
+\]
+The indicator in \(n\) retains the **two actual orders of a shared hole**, not one artificial weight. Summing over \(y\), the \(c\)-hole contributes
+\[
+F(j)=3\binom{n+1}{2}+(15u+3j+12w+773[j\le B]+270[j>Z]-542)n
+ +1820t-1502u+3\min(j,n)+12w .
+\]
+For instance \(b\prec y\) has \(n-u\) hits and the \(b\)-rank grows in \(u\) of the restorations; this accounts for \(-1502u\). Each \(j<B\) is positive, since \(c\prec b\) and at least one of \(y\prec x,\ b\prec y\) holds. Keep the actual donor \(j=B\) once if it exists; that slot is itself positive.
+
+For \(B\le j\le Z\), hold \(p=Z-B\) and \(j-B\) fixed, lower \(X\) to \(Z+1\) and then move \(B,Z,X,j\) together down to \(2,p+2,p+3,2+(j-B)\) in the **formula**, not the poset. Monotonicity follows since each additional common rank increases the expression by at least \(30n+1820-1502>0\). When \(C<Z\), lower \(Z\) to \(C\) in this bound and let \(p=C-B\), because all retained holes are still before \(z\); if there is a late hole all intermediate holes were truly present. The donor alone is enough if there is no intermediate hole. Otherwise summing the donor and \(p\ge1\) intermediate holes with \(n=K+1\) gives the lower bound \(L\) with
+\[
+2L(p,n)=(3p+3)n^2+(639-910p+27p^2)n+5632+12303p+3667p^2.
+\]
+For \(p\ge33\) all coefficients are positive. For \(p=1,2,3\) the negatives of its discriminant are \(458912,465287,211008\); for \(4\le p\le32\), setting \(r=p-4\) gives the negative discriminant
+\[
+211199+294760r+376778r^2+r^3(81480-729r)>0.
+\]
+
+For \(j>Z\) with \(j>K\), reduce ranks as before keeping \(j\) fixed, then use \(j\ge K+1\) and \(p\ge1\). The lower bound \(4.5K^2+(-210.5+12p)K+1832p+2480\) is positive already at \(p=1\) by its discriminant. For \(Z<j\le K\), move \(j\) with the other ranks, keeping \(i=j-Z\ge1\) fixed and \(X\ge Z+1\). The bound is
+\[
+1.5n^2+(-210.5+15p+3i)n+1835p+2486+3i+1820[i=1].
+\]
+When \(p\ge2\), use \(p=2\) and test \(i=1,2\) as the two endpoints of the two expressions (\(i\ge2\) is monotone); both quadratics have strictly negative discriminant. For \(p=1\), sum the true consecutive \(q\ge1\) holes after \(z\) through \(\min(C,K)\) **with** the existing \(L(1,n)\). The doubled lower bound is
+\[
+(6+3q)n^2+(3q^2-388q-244)n+25242+8645q+3q^2.
+\]
+The coefficients suffice for \(q\ge130\). The negative discriminant for \(1\le q\le129\) is \(546272+321040q-45268q^2+2364q^3-9q^4\). For \(q\le7\) combine the second and third terms, and the third- and fourth-degree pair, which are positive. For \(8\le q\le129\) put \(r=q-8\) and get \(1390944+32208r+8012r^2+r^3(2076-9r)>0\). Thus all late holes have been handled without using the first donor twice.
+
+For a genuine cancellation check, append a chain with successive core supports \(3^9\,59^{38}\) to L343; powers mean repeated core support, with every earlier chain label a true predecessor as well. At \(p=1,n=53\) the true hole scores begin \(26431,-13669,155,-1503,-1341,-1179\); the remaining seven are \(-1017,-855,-693,-531,-369,-207,-45\). The deleted group has 689 words and total \(5177>0\). A single middle or post-\(z\) hole need not be positive.
+
+### 乙′: distinguish whether \(b\) has arrived in the true prefix
+
+Delete \(y\) and fix the complete true projected prefix \(\pi\) through \(x\); it contains \(a\prec c\prec z\prec x\). If \(b\) has not arrived, its actual feasible slots are the post-\(x\) ones and its unique predecessor \(a\) is present. The §18乙 two-label joint restoration applies on this very prefix, including the early branch if an actual \(y\)-successor is already in \(\pi\). For the complete late group use the existing normalized-rank lemma with \(h_b\le29/5\), never on an individual suffix slice. If \(c\prec b\prec x\), both early and late \(y\) pay word by word using \(773[c\prec b]\), the true \(90[c<z]\), and respectively the \(1820\) or \(1517\) hit.
+
+It remains that \(a\prec b\prec c\prec z\prec x\). Early \(y\) after \(b\) scores at least \(1368\). Early \(y\) before \(b\) scores \(3f_y+15f_b+3f_c+12f_z-149\), hence can be negative only if \(f_b=3\). In that case \(a,y\) are the first two labels, in either order, with losses at most 29 each. If \(\pi\) already contains a real \(y\)-successor and such a loss is possible, its first two projected labels are \(a,b\); restoring \(y\) immediately after \(b\) is truly legal and pays both losses. No late donation is used in this branch.
+
+Otherwise \(\pi\) is a true lower ideal prefix of the original word. Only on its **complete late restoration law** add \(50(g_y-24/5)\); §18 gives a nonpositive total for this addend. Fixing the rest of a genuine suffix now only factors the sum: for \(q\) late slots use the three early \(y\)-slots immediately before \(c,z,x\) (each \(\ge1368\)), and charge at most \(58\) for the other negative early restorations. Each late word scores at least \(-452+105=-347\): the actual rank contributions are at least \(15\cdot2+3\cdot3+12\cdot4+3\cdot6=105\). Omitting those actual rank terms would not close the discriminant. The modified sum is at least
+\[
+3(1368)-58-347q+50\{q(q+1)/2-(24/5)q\}=25q^2-562q+4046>0,
+\]
+with discriminant \(-88756\). Reassemble all suffixes with the true projected prefix, then remove the added nonpositive term. This uses \(h_y\) for the new arrived-\(b\) branch and \(h_b\) for the prior branch, and never uses \(h_c\) or \(h_b<h_c\).
+
+### True separation of local and whole-law signs
+
+For L347 take a chain of core supports \(51^9\,55^8\) and a second, mutually unrelated chain of support \(13^8\), always adding all earlier labels of the same chain as actual predecessors. Direct ideal counting gives \(Z=263449901\), \(y,b\) rank sums \(1224785068,1410753136\), within the two bounds. The entire deleted group has \(69917419\) words and score \(39360301188\). Fix instead the actual exterior word with the first chain entirely before the second: the late cumulative support is 63, and the negative deleted group remains exactly 307 words with score \(-3252\). Without the second chain those same 307 deleted words have rank sums \((2400,3848,672,1016)\) for \(y,b,c,z\) and hits \((87,0,91,292,0)\) in §17 order, which directly verify that sign. This is a counterexample to a **per-exterior-word** strengthening, not to the whole-law result.
+
+These are analytic statements about two deleted groups only. They do not prove either endpoint's original total score, resurrect the thirteen-head universal price, or accept a new exact B.6 row. Unbounded local replacement remains 245/831.
