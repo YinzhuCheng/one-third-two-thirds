@@ -576,3 +576,56 @@ For the following full models use the double-predecessor head in the physical or
 The first model has \((N,N(ub),N(cw))=(260,64,100)\) in its last gap; the second has \((175,56,60)\) there and has \(834\) extensions in total with \(275\) having \(b\prec a\). Thus the latter even has strict \(b\) minority. Both refute per-gap positivity, not the genuine final-window statements.
 
 Neither result changes any native proof grade or rate. Applying either to new original keys requires the separate full-source check of the true ideal, its window cap, and the original reference directions.
+
+## Paper replacement for the first model-6 score: the same-hole double-leaf count
+
+The exact original obligation is the original model-6 section's first three-chain row, not the already-paper second row: model 6, metadata L482, native \(\texttt{three\_chain\_base}\), original triples \([[3,0,3],[1,3,1],[2,4,1]]\), singleton tagged digest 8c9ffe162e6228f61ff21c985cf662406e357f84aad1a07a3073da6900ba0ddc and complete-source digest 4f076e881fa85a33c17ee514f4d37166988472095498b914537fc4cfe2822b1b. The earlier whole-domain finite proof is preserved in [the exact frozen model-6 section](https://github.com/YinzhuCheng/one-third-two-thirds/blob/03d1d766bd21349944de0de3fd071f1931b8de8f/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L175-L215).
+
+Retain the genuine five-point lower ideal \(H=(a,b,u,v,c)\), masks \((0,0,1,1,2)\); fix a complete genuine exterior word including the actual \(d\). Let \(A,B,U,V,C\) be its genuine last-hole numbers for the five head points. We prove, without upper bounds on \(A,B,C\),
+\[
+\min(B,U,V)=0,\quad U\le8,\quad V\le6
+\quad\Longrightarrow\quad
+Q_E=3\delta_E(ba)+\delta_E(ub)+\delta_E(vc)\ge6.
+\]
+Here \(\delta_E(ij)=3N_E(i\prec j)-Z_E\). Real predecessor inclusion gives \(A\le U,V\) and \(B\le C\). In the native source \(P\setminus\uparrow a\) is the **complete** chain \(b<c<d\), and \(P\setminus\uparrow b\) above \(a\) has exactly the two actual minima \(u,v\). If the first actual exterior letter is \(d\) or waits for \(b\), then \(B=0\). Otherwise it lies outside the complete \(b\)-chain, is above \(a\) and belongs to \(P\setminus\uparrow b\), hence truly waits for \(u\) or \(v\). So the first gate holds for every true word (empty exterior included). Each leaf has three true head incomparabilities; D9 gives \(U,V\le6\) in this five-head accounting. No reweighting or resampling of the exterior word is used.
+
+**Common restoration.** Any later-\(a\) word has \(A>0\). Then \(U,V>0\) force \(B=0\), so \(b\prec a\) and its original word score is at least \(9-5=4\). Leave these words aside. When \(a\) is in the first hole, let \(x=U+1,\ y=V+1\). Fix the real \(a,b,c\) skeleton and its exterior. If \(u,v\) have initial legal slot lengths \(P,L\) after their common predecessor \(a\), and the hit intervals \(u\prec b,\ v\prec c\) have lengths \(p,q\), the recovery count and hit counts are \(PL+\min(P,L),\ pL+\min(p,L),\ qP+\min(q,P)\), respectively. The intersection terms count the second real order at a shared slot. The fixed-skeleton score is therefore
+\[
+\Phi_\epsilon(P,L,p,q)=(9\epsilon-5)(PL+\min(P,L))
+ +3\bigl(pL+\min(p,L)+qP+\min(q,P)\bigr),\qquad\epsilon=[b\prec a].
+\]
+
+Write \(i,j\) for the actual exterior holes of \(b,c\); \(0\le j\le C,\ 0\le i\le\min(B,j)\). Denote by \(f_{ij}\) the restored score for that pair of holes, summing all its legal first-hole orders. At \(i=j=0\) there are \(bca,bac,abc\), yielding
+\[
+\begin{aligned}
+f_{00}&=\Phi_1(x,y,0,0)+\Phi_1(x+1,y+1,0,1)+\Phi_0(x+2,y+2,1,2)\\
+ &=3(xy+\min(x,y)+x-y)+11\ge17.
+\end{aligned}
+\]
+At \(i=0,\ j>0\), put \(P=x+[j<x], L=y+[j<y],q=\min(y,j+1)\). The two real first-hole orders give \(\Phi_1(P,L,0,q)+\Phi_0(P+1,L+1,1,q+1)\), namely
+\[
+f_{0j}=-PL-\min(P,L)-2P-2L+2+3q+6Pq+6\min(P,q).\tag{M6.1}
+\]
+At \(1\le i\le j\), the exact score is
+\[
+f_{ij}=\Phi_0(x+[i<x]+[j<x],\,y+[i<y]+[j<y],\,\min(x,i+1),\,\min(y,j+1)+[i<y]).\tag{M6.2}
+\]
+Both appearances of a head point splitting a common exterior hole count actual positions, including when \(i=j\).
+
+**The three true first gates.**
+- \(B=0\): only \(f_{0j}\) remain. If \(y=1\), (M6.1) is \(3P+8\). If \(y\ge2\), \(q\ge2,L\le8\) give \(f_{0j}\ge P-2\ge-1\). At \(j\ge2\), either \(y=2,L=2\) is positive directly or \(q\ge3\) saves at least \(3+6P\). Thus only \(j=1\) may lose 1 and the bound is \(16\).
+- \(U=0\): now \(x=1\), \(f_{00}=17\); for \(j<y\), \(f_{0j}=11-3y+9j\) and \(f_{ij}=3j+3-2y\) for \(i>0\). For \(j\ge y\) they are \(5+6y\) and \(1+y+[i<y]\). With \(y\le7\), the three initial lower bounds for \((f_{0j}, f_{ij}\ (i>0))\) are \((-1,-8),(8,-5),(17,-2)\), giving \(-9,-2,11\) across all existing \(i\)'s, since at most \(j\) positive \(i\) positions occur. A missing whole layer never creates a new debt. For \(j\ge4\) every term is nonnegative. The total is at least \(17-9-2=6\).
+- \(V=0\): now \(y=1\), \(f_{00}=6x+11\). For \(j<x\), \(f_{0j}=3x+11\), and \(f_{ij}=3i-2x\) for \(i>0\). For \(j\ge x\), \(f_{0j}=3x+8\); \(f_{ij}=3i-2x+2\) for \(0<i<x\), and \(x+1\) otherwise. Thus each \(j<x\) has lower bound \(3x+11-\sum_{i\ge1}(2x-3i)_+\), and each \(j\ge x\) has lower bound \(3x+8-\sum_{i\ge1}(2x-2-3i)_+\). These are concave on \(1\le x\le9\) (the sums have uniformly finite support), with endpoints \(14,-7\) and \(11,0\), respectively. The unbounded tail adds no debt, and altogether \(6x+11-7(x-1)=18-x\ge9\).
+
+Adding the omitted nonnegative late-\(a\) words maintains these bounds. The original native obligation is therefore covered by these three formulas and the one-dimensional endpoint argument, with **no exterior cutoff sign chart**. The historical 1,624 profiles are not inputs to this proof. This paragraph does not itself change any source grade.
+
+**True calibration and two budget boundaries.** With the five head labels in the order above, append a real exterior chain of \(\max(A,B,U,V,C)\) labels, adding each head point immediately before its first exterior successor with index equal to its rated cutoff (zero-based; no edge if the cutoff is the chain length), and take transitive closure. For the following monotone cutoffs the original full counts are:
+
+| \((A,B,U,V,C)\) | \(Z,N(ba),N(ub),N(vc)\) | \(Q_E\) |
+| --- | --- | ---: |
+| (0,2,0,6,2) | 144,44,60,50 | 6 |
+| (0,2,0,7,2) | 159,49,66,50 | −6 |
+| (0,5,8,0,13) | 1143,170,308,1110 | 69 |
+| (0,5,9,0,13) | 1251,187,308,1215 | −3 |
+
+The second leaves D9 at \(v\), while the fourth tests the uncapped-chain extension, not D9. Without the first gate the true complete masks \((0,0,1,1,2,1,33,97)\) give \(560,140,140,340\), score \(-100\), and a real first letter waiting only for \(a\). Conversely, the original-shaped calibration \((0,0,1,1,2,18,5,69,197,471,983)\) gives \(938,288,400,345\), score \(137\). Of the 90 words whose exterior starts with \(d\), seven truly have \(a\) later and account for 28 of their score of 72. This is why deleting \(d\) from the head cannot be modeled by globally replacing \(A\) with zero.
