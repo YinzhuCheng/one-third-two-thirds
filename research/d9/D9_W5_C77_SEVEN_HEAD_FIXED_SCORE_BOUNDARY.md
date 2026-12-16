@@ -231,3 +231,44 @@ This proof does not cover replacing the exact \(D(g)\) with a larger set.
 Use labels \((a,b,u,v,r_0,r_1,r_2,E,F,Y,X,H,g)\) with first twelve complete masks \((0,0,1,1,7,7,7,23,11,267,247,287)\), zero-based. With final mask \(2335\), \(g\) waits for \(H\), and the original counts are \(43092\) in total, \(16740\) for \(Y\prec H\), \(3564\) for \(Y\prec r_0\), and \(12136\) for \(b\prec a\). The three-slot lower inequality is attained. With final mask \(779\), \(g\) waits for \(Y\) instead, and the original counts are \(48764\) in total, \(35588\) for \(Y\prec H\), \(18848\) for \(g\prec H\), and \(13736\) for \(b\prec a\). Thus the old \(Y,H\) pair actually exceeds \(2/3\) in the second model, while the fixed new pair is balanced. Both models have exact width five (the preceding five-point antichain and its chain cover, appending \(g\) to the \(H\) or \(Y\) chain, respectively), maximum incomparable degree eight, and the same genuine native \(v\)-incomparability ideal and two reference aliases as above.
 
 Both directions and the true counts were independently checked. These are conditional actual-structure results, not a native whole-key proof, an official current F/U determination, or a change in D9 coverage. No old verifier is needed.
+
+
+## A separate nonroof branch: two roots before each minimal \(F\)-successor
+
+Use the exact nine-label ideal \(K_v=P\setminus U(v)\) in the order \((a,b,u,v,r_0,r_1,r_2,E,X)\), with complete masks \((0,0,1,1,7,7,7,23,247)\). Suppose the induced exterior \(P\setminus K_v\) has a unique minimal point \(F\), with \(D(F)=\{a,b,v\}\), and that every true minimal element of \(U(F)\) succeeds at least two of \(r_0,r_1,r_2\). If \(U(F)\) is empty the latter condition is vacuous. Then the single fixed comparison satisfies
+\[
+ \boxed{\frac13<\Pr(u\prec b)<\frac12}.
+\]
+No width or incomparable-degree bound is needed for this conditional lemma. The roof points \(Y,H\) from the preceding sections are not assumed.
+
+**Condition on the true remaining coordinates.** In the uniform order polytope hold \(E,X\) and every exterior point except \(F\) fixed. Since \(F\) is the unique minimal exterior point, all other exterior points truly succeed \(F\). Let \(T\) be the earliest of their coordinates, or 1 if none. That earliest point is a true minimal element of \(U(F)\); hence at least two of the three root upper cutoffs \(R_i\) from fixed successors satisfy \(R_i\le T\) (an absent cutoff is 1). If \(T=1\) all cutoffs are already at most \(T\). Each \(r_i\) has exact predecessors \(a,b,u\); no exterior point lies below it, since that would imply \(F<_P r_i\). The cuts of \(E,X\) on \(a,b,u\) are already imposed by their true root predecessors, not by new constraints on \(v,F\). Every other fixed exterior point is after \(T\); any of its requirements on \(a,b,v,F\) are automatic from \(D(F)\), and any requirement on \(u\) is automatic since \(u\) must precede the two roots with cutoff at most \(T\).
+
+Scale \(T\) to 1, scaling the root cutoffs by the same factor. Put \(m=\max(u,b)\). The three true root lengths multiply to \(W(m)=\prod_{i=0}^2(R_i-m)_+\), since \(u\) already waits for \(a\). Both \(u\) and \(b\) are at most 1: \(b<_P F\) and \(u\) is below one of the capped roots. The remaining constraints are \(a<u\), \(a<v<F<1\), and \(b<F\). The factor from scaling is identical for the two comparison orders.
+
+On \(u\prec b\), put \(m=b\) and integrate \(0<a<u<m<F<1,\ a<v<F\). The resulting density before multiplying by \(W\) is
+\[
+ f(m)=\int_0^m(m-a)\int_m^1(F-a)\,dF\,da
+      =\frac{m^2}{4}-\frac{m^3}{6}-\frac{m^4}{12}.
+\]
+On \(b\prec u\), put \(m=u\) and integrate \(0<a<\min(m,F)\), \(0<b<\min(m,F)\), \(a<v<F\). Splitting \(F\) at \(m\) gives the other exact density
+\[
+ g(m)=\int_0^1 \min(m,F)
+       \left(F\min(m,F)-\frac{\min(m,F)^2}{2}\right)dF
+      =\frac{m^2}{2}-\frac{m^3}{2}+\frac{m^4}{8}.
+\]
+Thus the two original masses at the fixed coordinates are \(\int_0^1 W f\) and \(\int_0^1 W g\); the common total weight is not omitted.
+
+**Both endpoints are strict in the same original law.** For \(m>0\),
+\[
+ f-g=\frac{m^2}{24}(-6+8m-5m^2)<0,\qquad
+ 2f-g=\frac{m^3}{24}(4-7m).
+\]
+The first gives the strict upper endpoint in every positive-volume fibre. For the lower, \(W(m)/(1-m)^2\) is nonincreasing: each of two capped factors \((R_i-m)_+/(1-m)\) is nonincreasing for \(R_i\le1\), and the remaining factor is nonincreasing and strictly decreasing on a positive initial interval. In a positive-volume fibre all three factors are initially positive, so the product is strictly decreasing on some interval. Against the density proportional to \(m^3(1-m)^2\), namely \(\mathrm{Beta}(4,3)\), the mean of \(m\) is \(4/7\). Its centered decreasing function \(4-7m\) thus has strictly positive covariance with \(W(m)/(1-m)^2\); equivalently, \(\int W(2f-g)>0\). This proves the strict lower endpoint in the same fibre. Recombining with the actual order-polytope masses keeps both strict inequalities.
+
+**A true width-five native diagnostic with no \(Y,H\) roof.** In order \((a,b,u,v,r_0,r_1,r_2,E,X,F,G_1,G_2,G_3,H_1,H_2)\), take the complete masks
+\[
+ (0,0,1,1,7,7,7,23,247,11,575,575,575,623,8815).
+\]
+The four minimal \(F\)-successors \(G_1,G_2,G_3,H_1\) wait respectively for \(r_0,r_1\) or \(r_1,r_2\). They and \(X\) form a true five-antichain. The chains \((a,u,r_0,E,X),(b,r_1,G_1),(v,F,G_2),(r_2,H_1,H_2),(G_3)\) cover the model, proving exact width five; maximum incomparable degree is nine. Independent original counts are \(e(P)=772938\), \(N(b\prec a)=219990\), and \(N(u\prec b)=262836\). The nine-point \(K_v\) and the native projected references cid505/r1 (`012345678`) and cid505/r2 (`012346578`) agree with the earlier controls.
+
+This is a different signed structural branch, not a claim that the two references force its unique exterior minimum, its two-root condition, or any whole-key proof. No live official F/U or proof-grade receipt is asserted, and no D9 rate, other scope, or old verifier is changed.
