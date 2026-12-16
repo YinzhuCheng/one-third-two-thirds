@@ -144,3 +144,75 @@ For s≤3, use \(ECF\le(c+2) EF,\ EF\le s(s+1)/2\), and drop the nonnegative \(4
 For c=2 it is concave on \([0,3]\), and the two endpoint values are 763.5,43.5. For c=0,1 the positive constant alone dominates the quadratic debt even after dropping the nonnegative linear and cubic terms. At s=4 the EF coefficient of (8) vanishes. With c≤1, \(ECF\le3\cdot9=27\), and the non-v term is at least 1584.5 (or immediately positive at c=0, where C terms vanish), so (8) is paid. With c=2 the non-v term is 1479.5. If v≤2, EF≤7 and ECF≤28; if v=3, EF=9, ECF≤36 and the true \(V\ge C\) gives \(G=C^3/6\), E G=4. In the latter case the permitted debt is \(43.5\cdot36-45\cdot4=1386<1479.5\); the former gives a smaller debt. This closes every k.
 
 These exactly exhaust the true early-t case, and the q-case is symmetric under label interchange in the formula, not an assumed symmetry of the actual poset or its exterior. Prioritize c, then W, then either real t/q successor when multiple first supports occur; zero-volume statuses are harmless. Empty exterior gives all-low. Each complete genuine exterior word has strictly positive integral of the **same five fixed inverse reads**, so summing the true original weights proves (1).
+
+## Width-five structured alternative: the same side of both true 39 marks
+
+This supplemental route does **not** change the original width-four paper result, nor displace the existing W5 finite proof for the same-side reference pair. Use a genuine nine-point lower ideal \(H=(a,b,u,v,c,R,W,t,q)\) with complete strict masks \((0,0,1,1,2,7,m,39,39)\), \(m\in\{9,11,13,15\}\), full D9 and true width at most five. Use the complete native canonical \(K_c=P\setminus U_{\rm strict}(c)\) entrance and the true private chain \(P\setminus\uparrow a=\{b,c\}\). The two reference literals have \(W\) before both \(t,q\); the fixed inverse directions below are legal for both such references. No majority or equality of the two upper sets is assumed by this alternative argument.
+
+Define the whole-poset set
+\[
+M=\{e\notin H:\ e\notin U(c)\cup U(W)\cup U(t)\cup U(q)\}.
+\]
+It is an ideal of the exterior induced order. Every member is incomparable with all of \(c,W,t,q\), by the true ideal property of \(H\). An incomparable pair in \(M\) would give a six-antichain; and \(c\) already has seven incomparable head points. Thus \(M\) is a true chain of length at most two. If it is nonempty its first point \(X_{\min}\) has no exterior predecessor. Its complete support is 39 or 47: it cannot wait any of \(c,W,t,q\); if it did not wait \(R\), then an available point of the original \(K_c\) with support at most 15 would preempt the selected original 39. With \(R\) present, support 39 is mandatory and the only possible additional marked predecessor is \(v\). This argument needs no stronger exclusion from further canonical tie-breaking among equal 39 masks.
+
+Use \(\delta(pq)=3[p\prec q]-1\) and fix one price **on the whole poset**, before any exterior word or extension is read:
+\[
+P_0=10\delta(cR)+8\delta(Wc)+\delta(tW)+\delta(qW)+10\delta(Rv),
+\qquad
+P_1=16\delta(cR)+12\delta(Wc)+22\delta(vu)+7\delta(tW)+7\delta(qW).
+\]
+Use \(P_0\) if \(M=\varnothing\) or \(D(X_{\min})=39\); use \(P_1\) if \(D(X_{\min})=47\). For any actual complete exterior word let the integer cutoffs be \((0,b,u,v,c,r,w,t,q)\), with the first exterior hole after all initially early head letters; lowercase letters stand for cutoff lengths here. Put \(g=\min(c,w,t,q)\). If \(g>0\), the first exterior point must be \(X_{\min}\), giving \(r=b=u=0\) and \(v=0\) precisely in the 47 branch. If \(g=0\), either price must pay that exterior; there is no word-by-word change of price. In either case the first true support requires at least one of \(c,R,W\).
+
+### Late \(R\): paper payments within each real exterior
+
+Here \(t,q\) must be late. For \(P_0\), if \(c\) is early then \(c\prec R\) alone gives nonnegative score (\(20-8-1-1-10=0\)). Otherwise \(W\) is early and each word scores \(30[c\prec R]-6\). Fix a real restoration with \(c\) deleted, retaining \(c\) late in the recovery. If there is any actual negative \(c\)-position after \(R\), move \(c\) to the legal late slot immediately before \(R\), still after \(b\) since \(b<R\). This donation is valid even within a shared true hole; moving left preserves the \(c\)-cutoff. There are at most four after-\(R\) choices (the two true base late holes allowed by \(c\)'s D9 cap, plus the \(t,q\) splits), so \(24-4\cdot6\ge0\). No donor is assumed in a group with no such negative position.
+
+For \(P_1\) with \(W\) early, \(v\) is early. If \(u\) is late \(v\prec u\) holds; otherwise swapping the early orders \(u\prec v\) into \(v\prec u\) preserves real eligibility: both only wait for \(a\), and if \(W\) also waits for \(u\), it was already after both. Thus at least half hit \(vu\). If \(c\) is late, \(Wc\) gives mean lower bound \(-16+24+11-14=5\); if \(c\) is early, \(cR\) gives \(32-12+11-14=17\).
+
+It remains that \(c\) is early and \(W\) late. Dropping the two roof hits gives the lower bound \(66[vu]-16\). If \(u\) is late, deleting \(v\) gives three first-hole \(a,b,c\) orders \(abc,bac,bca\), with six total early \(v\) places; the number of \(v\) positions after late \(u\) is at most six per order (three \(v\)-holes, and the split places of \(R,t,q\), truncated by actual \(W\)). The required hit fraction is at least \(6/(6+18)=1/4\). If \(u\) is early, remove \(v,W\) and fix the genuine exterior and late \(R,t,q\) positions. The six first-hole \(au,bc\) interleavings yield twenty early \(v\) positions, ten before \(u\). For \(d\le8\) actual late \(W\) slots, these create \(20d\) early-\(v\) words with \(10d\) hits; the number of late-\(v\) orders is at most \(6\sum_{i=1}^d\min(i,6)\), as the \(i\)-th true \(W\) slot permits at most \(i\) earlier positions, and \(v\) has at most six. Their score is at least \(340d-96\sum_{i=1}^d\min(i,6)\ge-448\), by the quadratic for \(d\le6\) and affine continuation to 8.
+
+The same genuine deletion group includes the following first-hole bare recoveries of \(W\) early (evaluate the six-label ideal \(a,b,u,v,c,W\) by legal orders):
+ 
+| \(m\) | Words | \(N(vu)\) | \(N(Wc)\) | \(66N(vu)+36N(Wc)-16Z\) |
+|---:|---:|---:|---:|---:|
+| 9 | 45 | 30 | 19 | 1944 |
+| 11 | 40 | 26 | 14 | 1580 |
+| 13 | 30 | 15 | 10 | 870 |
+| 15 | 28 | 14 | 8 | 764 |
+
+In this subdomain \(cR\) is already true; keeping the stronger bound with \(36[Wc]\) pays the whole late-\(W\) deficit by the minimum 764. The earlier analysis of \(W\) early was an independent lower bound; these actual early words are used only once.
+
+### Early \(R\): a single tightened head, with the actual cutoffs held fixed
+
+In the early-\(R\) group, \(a,b,u\) are already in hole zero. Keep the same actual exterior word and the same cutoff data. On the actual marked restores impose the extra orders \(b<W,u<W\) where needed; this gives precisely the early-\(R\) group with the common \(m=15\) head **at these same cutoffs**, since \(b,u\) are early. This is a subset of actual restorations, not an independently reweighted poset. The excluded words have \(v<W<R\). For \(P_0\), at a fixed deleted-\(c\) skeleton, \(c\) before \(W\) gives 0, between \(W,R\) gives 24, and after \(R\) gives \(-6\). In a skeleton with a negative \(c\) restoration a valid earlier \(W\prec c\prec R\) slot exists after both \(W,b\), even in a common first hole. There are at most five negative spots (a first-hole position, two true later \(c\)-holes, and the two roof splits), so each such skeleton owes at most six. There are 26/22/21/19 first-hole bare orders on \(a,b,u,v,R,W\) at these four masks, at most seven more than in \(m=15\). Reinstating \(t,q\) gives at most \(6\cdot6+6=42\) choices per bare order, counting both common-hole orders; total possible loss is at most 1764. For \(P_1\) each excluded word with \(W\prec u\) hits \(vu\) and is positive even with the other hits omitted. Otherwise \(u\prec W\prec b\), and the exchange \(u,v\) inside the first hole gives at least half hits of \(vu\); \(Wc\) already holds. Consequently no loss is charged in \(P_1\).
+
+For \(P_0\) an early-\(R\) word with \(v\) late already hits \(Rv\) and gives nonnegative score. At \(g=0\) restrict \(v\) to hole zero; at \(g>0\) the 39 branch allows at least hole 1 and we may cap its late portion at that hole. For \(P_1\), use its true allowed \(v\le\min(3,w)\) with \(v=0\) when \(g>0\). In the common \(m=15\) restoration subset, use the safe cap \(w\le5\) from the original \(m\), not a recalculated cap from the tighter head. The remaining exact parameter shape is
+\[
+(0,0,0,v,c,0,w,t,q),\quad 0\le c\le2,\quad 0\le w\le5,\quad 0\le t\le q\le5.
+\]
+Sorting the last two integers is only a symmetry of this score computation, not a relabelling of a full poset or its comparable sets. The finite verification is:
+
+| Price | \(v\) | Required condition | Exact positions | Minimum original score | Sum of scores |
+|---|---:|---|---:|---:|---:|
+| \(P_0\) | 0 | \(g=0\) | 228 | 2184 | 2106360 |
+| \(P_0\) | 1 | \(g>0\) | 150 | 12240 | 4895490 |
+| \(P_1\) | 0 | all | 378 | 3004 | 13370373 |
+| \(P_1\) | 1 | \(g=0\) | 165 | 6528 | 4961500 |
+| \(P_1\) | 2 | \(g=0\) | 132 | 2528 | 4295650 |
+| \(P_1\) | 3 | \(g=0\) | 99 | 1900 | 3726446 |
+
+To reproduce, keep a state \((i,I)\) with \(i\) outside letters already passed and \(I\) the remaining marked labels. The next marked label \(s\) is available when \(D(s)\cap I=\varnothing\). The score for selecting it then increases by \(\sum_{s q}\lambda_{s q}(3[q\in I]-1)\); multiply by the exact continuation count. Passing the next exterior letter is allowed for all \(s\in I\) only if \(i<h_s\). Stop with count 1 and score 0 when \(I\) is empty. Take exterior length \(\max h_s\), since a longer finished tail has no choices. This evaluates the 378 \(P_0\) positions and the 774 \(P_1\) positions without identifying same-hole orders. Even after its separate early-\(R\) allowance, \(P_0\) leaves \(2184-1764=420>0\); \(P_1\) needs no such debit. The late-\(R\) parts are nonnegative, so the chosen price works on each actual exterior word and hence on the full original measure. The 1152 positions and four short-head word counts remain load-bearing; this is structured finite.
+
+### Native evidence and true boundary (no grade change)
+
+Only W5 \(\texttt{two_chain}\) cid330/r1+r7 at physical \(m=13\) is joined here: one phase-0 mode-0 key, two aliases \(\texttt{012354678}\) and \(\texttt{012354687}\), ord1139/1145. Their original colex arrays are \(\texttt{[[8,1],[10,1],[14,1],[18,1]]}\) and \(\texttt{[[8,1],[10,1],[17,1],[18,1]]}\); neither alternative is advertised as an identity with these scores. Exact tag/group \(\texttt{bc37ff7cd1b026a12c12f1d12f961c1b547bfc3beab024bb171dba3c90b4c262}\) / \(\texttt{466467414bdf878938b9662e4419c48458ffb5d82819bc488526b3a1f68f70da}\). The original W5 V312 large34d6 entries 28/29 (source archive SHA-256 \(\texttt{8803996e074033151e25960b4525f0670688e018d5c62299f2a9522522472340}\)) use 96 flags on each source presentation, with minimum \(369/2\); they remain the default current finite evidence, not retired. [W4 already paper](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fd309d25236b4ed4d268b344f627bf09124c2c30/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L499-L505). This does not touch the separately accepted W5 r3 (\(q\) before \(W\)), and no original source join for \(m=9,11,15\) is claimed here.
+
+For a true calibration, take the same \(m=13\) head and the actual exterior complete masks shown below. The old width-four symmetric price is \(Q_4=6\delta(cR)+3\delta(Wc)+5\delta(vu)+2\delta(tW)+2\delta(qW)\), not the old native unit colex price. The following three true width-five D9 models all have a unique exterior order and strict \(b\)-minority:
+ 
+| Appended complete masks | \(Z\) | \(N(ba)\) | \(Q_4\) | \(P_0\) | \(P_1\) |
+|---|---:|---:|---:|---:|---:|
+| \(47,559,1663,3711,7807\) | 18558 | 5826 | −1170 | −15300 | 10080 |
+| \(47,559,1663,3711,7935\) | 16152 | 5069 | 1593 | −10896 | 18678 |
+| \(39,639,1663,3711\) | 9708 | 3180 | −2394 | 20664 | −15612 |
+
+The first pair of rows differ only by the true relation \(t<e_5\); the 2406 removed original words have \(Q_4=-2763\), explaining the change of sign. The actual first member of \(M\) gives the 47 branch in the first two rows and the 39 branch in the third. The unselected price can fail; this is a real selection issue, not a counterexample to a balanced comparison or to all fixed prices. No source or grade count changes.
