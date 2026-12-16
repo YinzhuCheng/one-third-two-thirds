@@ -697,3 +697,131 @@ Do **not** transfer the eight-head variant under the native TWO weak first gate 
 The strong gate follows from the whole native poset having true width at most four, not merely from the displayed head's width. Indeed a genuine first exterior point failing to wait for each of \(b,v,w,x\) lies in \(P\setminus\uparrow b\), truly waits for \(u\) and is incomparable with \(v\). It is a third actual minimal distinguisher: no \(w,x\) or earlier exterior distinguishers are below it. With \(b,v,w,x\) it gives a genuine five-antichain, impossible at width four. At width five the two appended complete chains \((5,269,845,1869)\) and \((5,333,845,1869)\) of the same eight-head give \(Z=16280,11880\), \((Q_*,\delta(xw))=(-11344,880),(3312,-1980)\), requiring incompatible \(\lambda>709/55\) and \(\lambda<92/55\). The third chain \((5,269,781,1805)\) gives \(4Q_*+9\delta(xw)=-127812\). These are true D9 controls for the bare weak gate, not the full reference-majority input: in each \(wc\) exceeds one third. The TWO note here is a research boundary, **not** a change to the currently accepted TWO two-inverse proof or to its grade.
 
 Only the three stated ONE entries are offered the new complete successor-set route. Their previous three-score proof is retained as historical verification and no grade changes in this document.
+
+## M4/r1 and M5/r1: fixed original four-price with a 162-location replacement kernel
+
+This note covers the original \(\mathtt{abuvwc}\) at M4 metadata L158 and \(\mathtt{abuvwcd}\) at M5 metadata L270, not their neighboring banks. Keep the original inverse score
+\[
+Q=\delta(ub)+\delta(vu)+\delta(wv)+\delta(cw)
+\]
+using the original extension counts. Fix each complete actual exterior word relative to the genuine lower ideal \((a,b,u,v,w,c)\), with \(a<u,v,w\) and \(b<c\) as its only generating relations. Use real last holes \((A,B,U,V,W,C)\). M4 gives \(A=0\), \(B\le C\le5\); in M5 the unmarked third chain element \(d\) belongs to this actual exterior word. When it is not first, \(A=0\). When it is first, \(B=C=0,A=1\), and it genuinely does not wait for the leaves, so \(U,V,W\ge1\). All other exterior points genuinely wait for \(a\). The true D9 bounds give \(V\le6\) on these entrances (in the six-head ideal \(v\) already has four incomparables). The claims, even for unbounded \(U,W\), are:
+\[
+\begin{array}{c|c}
+A=0,\ 0\le B\le C\le5,\ V\le6 & Q(E)\ge58\\
+A=1,\ B=C=0,\ U,V,W\ge1,\ V\le6 & Q(E)\ge270 .
+\end{array}
+\]
+The second mathematical domain has the actual M5 first \(d\) shape. No assumption on the remaining exterior's internal partial order is needed once the real word and cutoff sets have been fixed.
+
+### Three-leaf same-hole recovery
+
+Write \(T_n=n(n+1)/2\), \(P(x,y)=T_y-T_{(y-x)_+}\), \(D_2(x,y)=xy+\min(x,y)\), and \(Z_3(x,y,z)=x_{(1)}(x_{(2)}+1)(x_{(3)}+2)\) on sorted lengths. Insert leaves in increasing cutoff order to obtain \(Z_3\): each already inserted leaf splits its slot in the longer true initial interval. Fix the actual \(a,b,c\) skeleton. The leaf slot lengths \(x,y,z\) for \(u,v,w\) all start after \(a\); \(p,q\) are the lengths before \(b,c\). Use zero when the event is impossible. Set
+\[
+P_3(x,y,z)=zP(x,y)+P(\min(x,z),y)+P(x,\min(y,z)).
+\]
+The first oriented pair has \(P(x,y)\) hits and the last two terms count its two genuine separate effects splitting the third leaf's allowed positions. The exact score of this skeleton is
+\[
+G(x,y,z;p,q)
+=3\{Z_3(\min(p,x),y,z)+P_3(y,x,z)+P_3(z,y,x)-Z_3(x,y,\min(q,z))\}-Z_3(x,y,z).
+\tag{M45.1}
+\]
+Here the last \(Z_3\) inside braces uses the complement of \(c\prec w\). Both real orders in a common slot survive. For example the true \(A,B,U,V,W,C=0,0,0,4,4,5\) has \(Q=308\); raising \(U\) to 1 gives 267. The 908 extra words retain zero \(ub\) hits and give increments \((344,454,399)\) in the other three comparisons, hence \(-41\). This is why \(U=0,1\) will be separate.
+
+### Late b: pay within its actual layer, not across b positions
+
+For now \(U,V,W\le6,A=0\). At actual \(b,c\) holes \(1\le j\le k\le C\) the skeleton is unique up to its recorded exterior: \(p=j+1,q=k+2\). Each leaf's length is \(h+1+[j\le h]+[k\le h]\), hence at most 9 and never equal to \(p\) or \(q\). An added \(w\) slot after \(c\) gives a separate nonnegative group. Fix \(w\) there; the resulting \(u,v\) lengths \(X,Y\le10\) give, even omitting \(wv\),
+\[
+\lambda_2(X,Y):=3\{\min(2,X)Y+\min(2,X,Y)+P(Y,X)\}-D_2(X,Y)\ge7.
+\]
+Indeed for \(X\le Y\), \(X=1\) gives \(2Y+5\), otherwise the expression is \((6-X)Y+6+(3X^2+X)/2\), bounded using \(Y\le10\). For \(X>Y\) use \(P(Y,X)=XY-T_{Y-1}\) and \(X\ge Y+1\). Earlier \(w\) restorations are unchanged.
+
+For \(w\) confined before \(c\), write \(G_0=G(x,y,z;p,z)=3Z_3(\min(p,x),y,z)-Z_3+3D_*\), with \(D_*=N(wvu)-N(uvw)\). Swap \(u,w\) within their common legal slot square. For \(x<z\) the remaining \(uvw\) terms use a \(w\) placement in the exclusive tail; \(wvu\) cannot use that tail. Summing the true ordered triple gives \(-D_*\) as
+\[
+(z-x)T_y\ (y\le x),\quad
+\frac{x}{2}[(z-x)(y+1)+(y-x)(z-y+1)]\ (x\le y\le z),\quad
+\frac{x(z-x)(z+2)}2\ (y\ge z).
+\tag{M45.2}
+\]
+For \(x>z\) exchange \(x,z\) and negate. In particular \(-D_*/Z_3\le(z-x)/(z+2)\) for \(x<z\). For \(x\ge z,y\ge z\), (M45.2) gives \(D_*/Z_3\ge(x-z)/22\) since \(x,y\le9\). As a function of one positive length \(x\), \(Z_3(x,y,z)/x\) is nonincreasing, directly from its three piecewise joined factors \(x,x+1,x+2\). Thus truncating \(x\) to \(p\) keeps at least \(\min(1,p/x)\) of the count.
+
+These facts give \(G_0\ge0\) for \(p\ge3,z\le7\): if \(x\ge z\), use \(x\le9\) and \(D_*\ge0\). If \(x<z\) and \(x\le3\), the hit contribution is full and \(2-3(z-x)/(z+2)\ge0\); otherwise the relative lower bound is at least \(((x-5)^2+2)/(3x)>0\).
+
+They give \(G_0\ge5\) for \(p\ge2,z\le5\) as follows; by monotonicity take \(p=2\).
+- \(x<z\): \(y=1\) gives exact \(G_0=3(\min(2,x)+1)(z+2)-(x+1)(z+2)-3(z-x)\ge5\). For \(y\ge2,\ x\le2\), use the full hit and \(Z_3\ge3(z+2)\), so the lower bound is at least \(3(4+3x-z)\ge6\). For \(x=3,4\), use \(6/x-1-3(z-x)/(z+2)\) with \(Z_3\ge2(x+1)(z+2)\), giving at least 5 in the worst \(x=4,z=5\).
+- \(z\le x\le5\): discard \(D_*\ge0\). For \(x\le4\), \(Z_3\ge2(x+2)\) gives at least 5 with the full hit or \(6/x-1\). For \(x=5\) the same ratio suffices if \(Z_3\ge25\). Otherwise \((y,z)=(1,1),(1,2),(2,1)\); the exact truncated \(Z_3\) term gives 10 or 15.
+- \(x\ge6,\ y\ge z\): the relative bound is \(6/x-1+3(x-z)/22\), at least \(2\sqrt{9/11}-37/22>1/9\) for \(z\le5\). If \(z\ge2\), \(Z_3\ge48\). If \(z=1\), the bound improves by \(12/22\), more than enough for \(Z_3\ge16\).
+- \(x\ge6,\ 2\le y\le z\): \(G_0\) is affine in \(x\), and at \(x=6,9\) is decreasing in \(z\ge y\). At \(z=5\) its respective lower expressions are \(42-6y+\tfrac32y(y+1)\), \(42-24y+6y(y+1)\), both greater than 5. For \(y=1,z\ge2\) the expression is \((4-x)z+16+2x\ge9\); at \(y=z=1\) it is \(x+17\).
+
+For \(j\ge2\), clipping \(w\) before \(c\) gives \(z\le q\le7\) and the first bound is enough; any \(w\) after \(c\) adds at least 7. For \(j=1\), use the second bound up to \(q=5\). At \(q=6,7\) evaluate the two local tables \(G_0(x,y,6;2)\), \(G(x,y,8;2,7)\) on \(x,y\in\{1,3,4,5,6,7,8,9\}\), excluding 7 in the latter. These are 64 and 49 exact location evaluations of (M45.1). Column-wise minima over \(x\) are:
+
+| \(y\) | first | second |
+| ---: | ---: | ---: |
+|1|4|25|
+|3|15|32|
+|4|16|40|
+|5|3|15|
+|6|−4|−5|
+|7|0|—|
+|8|0|0|
+|9|0|18|
+
+When \(q=6\), a true \(z\) is either at most 5, or at least 7 with an after-\(c\) addition paying the −4. When \(q=7\), \(z\le5\) is already positive, \(z=6\) loses at most 4, and \(z\ge8\) loses at most 5 by the second table and further positive positions. Thus only \(j=1,k=5\) can owe up to 5; its same true \(b\)-layer \(k=1\) exists and pays at least 5. All late \(b\) layers aggregate nonnegatively.
+
+### b in the first gap: isolate U=0 and U=1 and pay all later u
+
+For a real \(u\) after \(b\), restore \(v,w\) with lengths \(x,y\), using the count \(A_0\) of slots before \(u\) and \(H_0\) before \(c\) in that fixed skeleton. Let \(a_*=\min(x,A_0),m=\min(y,H_0)\). The true score is
+\[
+F(x,y;A_0,H_0)=3\{a_*y+\min(a_*,y)+P(y,x)-xm-\min(m,x)\}-D_2(x,y).
+\tag{M45.3}
+\]
+The score increases in \(A_0\) and decreases in \(H_0\). Fix a newly allowed \(u\)-hole \(i\ge2\) and true \(c\)-hole \(k\). For the two first \(a,b\) orders \(n=1,2\), the unrecovered \(v,w\) lengths are \(X=V+n+[k\le V]\), \(Y=W+n+[k\le W]\). In the branch with \(u\prec c\) if sharing a hole, take the minimum of
+\[
+F(X+\epsilon,Y+\eta;\ 2+n+[k<2],\ k+n+[2\le k])
+\]
+over \(\epsilon\in\{0,[V\ge2]\},\ \eta\in\{0,[W\ge2]\}\): these include the actual added slots and the two \(A_0,H_0\) bounds are in the safe directions. For \(k\ge2\) **add** the negative part of
+\[
+F(X+[k\le V],Y+[k\le W];\ k+n+1,\ k+n),
+\]
+for the additional \(c\prec u\) same-hole case. This is actual when \(i=k\); when absent, adding a negative part is conservative. At \(k=0\) additionally include the \(bca\) first-hole order, contributing at least \(\min_{\epsilon,\eta}F(V+1+\epsilon,W+1+\eta;3,0)\). Denote the summed lower terms by \(D_k\).
+
+For any six true per-\(k\) lower terms set
+\[
+\mathcal L(f)=\min(f_0,\ f_0+f_1+\textstyle\sum_{k=2}^{5}\min(0,f_k)).
+\]
+It lower-bounds every actual initial segment \(\sum_{k=0}^{C}f_k\). Compute \(P_0,P_1\) by (M45.1) at \(B=0\) with \(U=0,1\) and then \(\mathcal L\); compute \(D\) as \(\mathcal L(D_k)\). For the \(A=1\) first-\(d\) case \(B=C=0\), the extra late-\(a\) skeleton is exactly \(bcda\), of leaf lengths \(U,V,W\) and \(p=q=0\). Include its exact \(G(1,V,W;0,0)\) in the \(U=1\) start \(P_a\), and for each next \(u\) hole add \(\min_{\epsilon,\eta}F(V+\epsilon,W+\eta;2,0)\) to \(D_0\), obtaining \(D_a\). This is one signed whole-group addition, not omission of the late-\(a\) words.
+
+### Genuine unbounded late tails and the last shared 49 locations
+
+To extend \(W\) above 6 while \(U\le6\), the new \(w\) hole follows all other held head positions, so \(cw\) is true and \(wv\) false in every such word. Its exact score at a held skeleton equals \(\lambda_p(x,y)=3\{m y+\min(m,y)+P(y,x)\}-D_2(x,y)\), \(m=\min(p,x)\). At late \(b\) use \(\lambda_2\ge7\) above. For \(b\) first and \(c\) late, the pair of actual first-hole orders gives \(\lambda_1(x+1,y+1)+\lambda_0(x,y)\). When \(x\le y\le8\) this is \(3x^2+3x+7+2(1-x)y\ge3x^2-13x+23>0\). For \(x>y\) even \(\lambda_0(x,y)=2xy-\tfrac32y(y-1)-y>0\). For \(b,c\) both first, combine \(bca,bac,abc\) with lengths \(x,y\), \(x+1,y+1\), \(x+2,y+2\) and \(p=0,0,1\). If \(A=1\) add \(bcda\) with lengths \(x-1,y-1\) and \(p=0\). When \(x\le y\le7\), twice the first sum is \(9x^2+15x-6xy+26\ge9(x-1)(x-2)+8\); with \(bcda\) included it is \(12x^2+12x-8xy+2y+26\ge4(x-2)(3x-5)\) as \(x\ge2\). When \(x>y\), use the same positive \(\lambda_0\) in each skeleton. This proves a nonnegative genuine \(w\)-tail slope \(D_W\).
+
+For a \(u\) hole above 6 with \(W\le6\), \(vu=1,ub=0\). With real \(v,w\) lengths \(x,y\) in the held skeleton, put \(m=\min(q,y)\). The exact score for that hole is
+\[
+H(x,y;q)=3\{P(y,x)+x(y-m)+\min(x,y)-\min(x,m)\}-D_2(x,y).
+\]
+For \(A=0\), group by \(c\)-hole \(k\), include the sum of all the actual early-\(b\) \(H\)'s and the negative parts of the possible \(H\)'s for \(b\)-holes \(j=1,\ldots,k\). The leaf lengths are just their true \(h+1\) plus the actual held \(b,c\) splits before their deadlines (and the number of held first-gap labels after \(a\)). Apply \(\mathcal L\) to these six bounds, calling the result \(D_\infty\); this keeps negative possible late-\(b\) slopes even though they may not all be legal simultaneously. For \(A=1\) the all-\(i\) bound \(D_a\) already applies. In either case this gives a positive \(u\)-tail slope.
+
+When both leaves extend beyond 6, the \(u,w\) tail ranges of lengths \(r,s\) share a genuine initial slot run. Each both-tail word has score \(2\), since precisely \(vu,cw\) hit. For each fixed restored non-tail skeleton the number of such tail pairs is \(rs+\min(r,s)\). Thus, with \(Z_*\) the number of these skeletons in the actual exterior word,
+\[
+Q(6+r,6+s)=Q(6,6)+rD_U+sD_W+2Z_*(rs+\min(r,s)).
+\]
+There is no mixed-tail sign check.
+
+The common 49 positions \(0\le V,W\le6\) in the short calculations above are shared across six functions (not 49 single signs). Their six minima over \(W\), indexed by \(V\), are:
+
+| \(V\) | \(P_0\) | \(P_1\) | \(D\) | \(D_\infty\) | \(P_a\) | \(D_a\) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+|0|84|121|37|37|—|—|
+|1|58|164|58|58|270|98|
+|2|71|105|79|79|323|139|
+|3|127|122|82|100|376|150|
+|4|160|230|85|121|429|161|
+|5|179|252|88|142|482|172|
+|6|198|274|90|163|535|183|
+
+Here \(P_a,D_a\) are evaluated only when \(V,W\ge1\). The independent recovery (M45.1), (M45.3), and exact \(H\) recursions reproduce all values and the 64+49 earlier short positions. The total 162 counts **parameter locations**, not unique scalar inequalities or all individual slot restorations. \(U=0,1\) have separate safe bounds; every additional \(u\) hole has its computed uniform payment. With late \(b\) nonnegative in the bounded box and the two single slopes plus exact double tail, the complete native two-key statement follows. The new proofs remain structured finite, not paper; the old common 4,661 checks can cease being necessary **for these two prices only** once the source receipts switch.
+
+### True endpoints and countercontrols
+
+For a declared \((A,B,U,V,W,C)\), use the six-head above, a true appended exterior chain of length the maximum cutoff, and let its \(i\)-th letter wait for exactly those head labels with \(h_X<i\) plus the preceding exterior. This generates the true cutoff \(0,0,0,1,3,5\), with \(Z=620\) and hits \((200,222,215,209)\), thus \(Q=58\). The noncanonical full model with complete masks \((0,0,1,1,1,2,34,7,143,399,927,1951)\) realizes that same fixed-word case and full \(Q=1372\), but without strict \(b\)-minority. The A=1 lower bound 270 is attained at \((1,0,1,1,1,0)\) in the same chain construction, with real first letter \(d\).
+
+If \(C=6\), a true complete model \((0,0,1,1,1,2,7,71,207,463,991,2015)\) has \(Z=1026\), \(N(ba)=308\), hits \((332,287,377,366)\), and \(Q=-18\); only the degree of \(c\) reaches 10, so this is outside D9. At \((A,B,U,V,W,C)=(1,0,1,7,170,0)\) the true chain model has \(Z=17410\), \(N(ba)=9710\), hits \((1925,3485,555,17246)\) and \(Q=-7\). This latter model is not strictly \(b\)-minority and only limits the stated unbounded mathematical extension.
