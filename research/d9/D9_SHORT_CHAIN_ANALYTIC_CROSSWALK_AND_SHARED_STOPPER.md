@@ -965,3 +965,80 @@ Appending to the true seven masks a genuine chain of masks \(13,141,397,909,1933
 The complete 12-point masks \((0,0,1,1,2,18,5,7,135,13,655,1935)\) instead have actual width four, D9, \(F_d=F_w\), \(Z=15465\) and true hits \(N(ba),N(vu),N(cv),N(wc)=(5115,5295,5180,4525)\). In the full original law \(Z-3N(ba)=120>0\), yet \(2\delta(vu)+\delta(cv)+\delta(wc)=-975\). The selected original-law price \(A=6360>0\), whereas \(G=-3030\). This is a countercontrol to replacing the genuine successor-set decision by a uniform weaker fixed score, not to existence of a balance. It is not obtained by averaging restricted exterior orders as if they retained the original minority.
 
 The matched whole original keys are ONE M7/r3 \(\mathtt{abuvcdw}\) (metadata 572), M7/r4 \(\mathtt{abuvcwd}\) (\(\texttt{15term_short}\), 592), and M9/r2, M9/r3 \(\mathtt{abuvcwd}\) (853/868). Price \(A\) is a fixed legitimate replacement; in the other branch \(G\) equals the original M9/r3 price and the current unequal-successor price of the previous structured replacement, not literally all four original scores. The M7/r3 5880 check is the remaining use on **this** key, not a new exit for the two TWO keys. For the other three this supersedes the previously accepted 677 early positions/79 \(b\)-groups/30 terminal lower bounds/six late local checks on the relevant route; historical 4631 is not counted again. M9/r1's separately signed common-stopper argument is untouched.
+
+## M4/r1 and M5/r1: the common short-word coefficient proof
+
+This is a second proof of positivity for the **same** four original inverse comparisons and complete original extensions. It has a different scope from the [162-location route](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dcd39aa7326552a32f217fc1df75f4e9de8e9bb3/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L701-L827): it allows \(a,b\) both to remain available past the first hole and arbitrary exterior shape, but assumes
+\[
+A\le\min(U,V,W),\quad B\le C,\qquad U,V,W,C\le5.
+\]
+Here \(H=(a,b,u,v,w,c)\) is a genuine lower ideal with complete head masks \((0,0,1,1,1,2)\). Capitals denote the six actual exterior cutoffs in this order. The score is \(Q_E=\delta_E(ub)+\delta_E(vu)+\delta_E(wv)+\delta_E(cw)\), with \(\delta_E(ij)=3N_E(i\prec j)-Z_E\). Positivity is claimed for each fixed true exterior word \(E\). The complete masks imply \(A\le U,V,W,\ B\le C\); each of \(u,v,w,c\) already has four incomparable head labels, so the four caps hold in actual D9. In M5 the rest of the true private chain (including \(d\)) stays in \(E\), with no artificial conditional reweighting. Thus this proof covers both full native D9 obligations. It does not replace the stronger old numerical lower bounds \(58/270\) or the widened old unbounded-\(U,W\) statement.
+
+### Late \(b\): dispense with the two cutoff tables
+
+At a fixed \(a\)-first skeleton use the preceding (M45.1), (M45.2) with the genuine \(b,c\) holes \(j_0,k_0\), \(p=j_0+1,\ q=k_0+2\), and denote the three true leaf slot lengths by \(x,y,z\) in this paragraph only. They are at most 8. For \(j_0\ge2\) the existing \(p\ge3,\ z_{\rm before\ c}\le7\) inequality is already algebraic; for \(j_0=1,\ z_{\rm before\ c}\le5\) the lower bound is 5. Each newly allowed genuine \(w\)-slot after \(c\) adds at least 7 by \(\lambda_2\) in that same derivation. The only remaining local bounds are
+\[
+G_0(x,y,6;2)\ge-4,\qquad G(x,y,8;2,7)\ge-5.
+\]
+In the second case \(q=7\) means \(k_0=5\), so a true leaf length cannot be 7.
+
+For \(2\le x\le y\le6\), both expressions are
+\[
+\tfrac32 b_0x^2-D(y)x+6b_0(y+1),\quad
+D(y)=(c_0+\tfrac32z)(y+1)+\tfrac32y(z-y+1),
+\]
+with \((z,b_0,c_0)=(6,8,8)\) or \((8,10,7)\), by (M45.2). Complete the square. On \(2\le y\le5\), the normalized \(D(y)/\sqrt{y+1}\) is increasing: the concave quadratic \(2(y+1)D'(y)-D(y)\) is positive at both endpoints. The continuous minima at \(y=5\) are \(45/16\) and \(72/5\); dividing by \(6\) at \(y=5\) and multiplying by \(y+1\ge3\) shows the uniform bounds **\(45/32\)** and **\(36/5\)**. At \(y=6\) the expressions are \(12x^2-128x+336\) and \(15x^2-160x+420\); the integer minimum is attained at \(x=5\), giving \(-4,-5\).
+
+For \(2\le y\le x\le6\) both expressions are affine in \(x\), with the already covered endpoint \(x=y\), and at \(x=6\) the values \(48-8y\), \(60+8y-3y^2\), respectively. For the \(z=6\) bound with \(2\le x\le6\le y\), the remaining slope in \(y\) is \(7(3\min(2,x)-x)\ge0\). If \(x\ge6,\ 2\le y\le6\), the value is affine in \(x\) and the extra endpoint \(x=8\) is \(48-19y+3y^2>0\). If \(x,y\ge6\), (M45.2) gives \(D_*/Z_3\ge(x-6)/20\); the resulting relative bound is
+\[
+6/x-1+3(x-6)/20=(x-6)(3x-20)/(20x)\ge0
+\]
+on the **integer** lengths \(6,7,8\), not on the whole real interval. For the \(z=8,q=7\) bound the remaining lengths greater than 6 can only equal 8: \(x=8,\ 2\le y\le6\) gives 60; \(y=8,\ 2\le x\le6\) gives \(15(x-6)^2\); double 8 gives 90. The length-one endpoints follow directly from (M45.1): on \(x=1\) both expressions increase with \(y\), starting from 17 and 25; on \(y=1\) their \(x=1\) values are the same, and for \(x\ge2\) use \(46-5x\) through \(x=6\), then \(40-4x\), in the first expression, and \(59-4x\) through \(x=6\), then the legal \(x=8\) value 30, in the second.
+
+It follows that \(q=6\) with a genuinely late \(w\)-slot pays \(-4\) by its extra slot. Only \(q=7\) can retain up to 5 debt: the actual \(j_0=1,k_0=1\) layer exists whenever \(k_0=5\) exists and gives at least 5 within the same true \(b\)-hole. Thus the late-\(b\) sum is nonnegative without either old 64- or 49-location table.
+
+### Early \(b\): fixed short words, not cutoff locations
+
+Partition by the earlier actual hole of \(a,b\), subtract that exterior-prefix length from all cutoffs, and call the current hole zero. This partition retains the original prefix and has a unique inverse. The branch \(a\) now, \(b\) later uses the preceding late-\(b\) inequality. For the remaining branch \(b\) now, the four residual cutoffs of \(u,v,w,c\), placed in numerical order without renaming their labels, have consecutive gaps \((x,y,z,t)\), with largest cutoff \(x+y+z+t\le5\). Let \(B_j(n)=\binom{n+j-1}{j}\) for \(j>0\), with \(B_0(n)=1\). An ordered block of \(j\) names distributed among \(n\) consecutive holes has \(B_j(n)\) true recoveries.
+
+We need lower polynomials \(P_*,E_*\). For \(P_*\), put \(a,b\) both in hole zero and use their actual six-point bare words with their true original weights. To obtain \(E_*\) at a later hole of \(a\), keep all \(c\) after \(a\), with bare four-label weights \(3([v\prec u]+[w\prec v]+[c\prec w])-4\), and retain two \(c\)-before-\(a\) positions, with bare three-label weights \(3([v\prec u]+[w\prec v])-1\) in each. Here \(b\) precedes all of these. In both constructions form a suffix of respectively \(l,i,j,k\) named letters in the four positive-hole blocks, whose permitted sets are nested of sizes \(4,3,2,1\). Sum the signed weights of all legal bare words and take the coefficientwise minimum over all 24 true named orders of the four cutoff labels. This defines the following fixed coefficients: row \(ijk\) multiplies \(B_i(y)B_j(z)B_k(t)\), and each tuple lists the coefficients of \(B_l(x)\) in increasing \(l\).
+ 
+| \(ijk\) | \(P_*\) | \(E_*\) |
+|---|---|---|
+| 000 | 84,84,72,54,24 | 36,36,36,36,12 |
+| 100 | 47,35,18,0 | 10,10,10,0 |
+| 010 | 25,13,3,−6 | −1,−1,−1,−3 |
+| 001 | 6,−6,−12,−12 | −6,−6,−6,−6 |
+| 200 | 16,0,−12 | −4,−4,−6 |
+| 110 | 0,−12,−16 | −10,−10,−8 |
+| 101 | −10,−15,−14 | −7,−7,−7 |
+| 020 | 2,−6,−8 | −4,−4,−4 |
+| 011 | −11,−12,−10 | −5,−5,−5 |
+| 300 | 0,−12 | −6,−6 |
+| 210 | −9,−14 | −7,−7 |
+| 120,201 (each) | −9,−10 | −5,−5 |
+| 111 | −9,−8 | −4,−4 |
+
+This has 84 fixed short-word coefficients, including zeros, not 84 physical cutoff positions. It can be reproduced by the displayed suffix rule on 90 six-point bare words, the four-name permutations, and the three-name permutations. In row \(010\) the allowed two-label set \(\{v,c\}\) gives a total three lower than the one using \(\{w,c\}\) in the first two \(P_*\) entries; retaining original labels gives \(25,13\). The \(E_*\) coefficient at \(010,\ l=3\) has true minimum \(-3\). Permutations of equal cutoffs do not change any actual count; the coefficientwise minima remain valid.
+
+The three base quantities \(2P_*(0,y,z,5-y-z)\), \(2P_*(1,y,z,4-y-z)\), and \((P_*(1,y,z,4-y-z)+E_*(0,y,z,4-y-z))\) have coefficients \((a,b,c)\) as quadratics \(az^2+bz+c\):
+\[
+\begin{array}{c|lll}
+& a&b&c\\\hline
+1&24+9y&-70-57y+18y^2&228-47y+9y^3\\
+2&54+15y&-158-71y+30y^2&444-144y+13y^2+15y^3\\
+3&30+9y&-96-53y+18y^2&234-98y+y^2+9y^3
+\end{array}
+\]
+Their \(4ac-b^2\) values are respectively \(16988-4284y-2421y^2+2916y^3,\ 70940-26900y-1393y^2+8280y^3,\ 18864-13512y-2761y^2+3024y^3\). They are positive at \(y=0,1\) and have positive coefficients in \(y-2\) for integer \(y\ge2\). Replacing the actual \(t\) by its upper bound only decreases these lower polynomials, apart from \(P_*(0,0,0,t)=84+6t>0\); indeed only the constant-in-\(x,y,z\) term of the \(P_*\) slope in \(t\) can be positive, and it is already dominated as soon as one of the integer variables is positive.
+
+For \(x\ge1\), write \(\Delta P_*(x)=P_*(x+1,y,z,t)-P_*(x,y,z,t)\). Both \(\Delta P_*\) and \(\Delta P_*+E_*\) have nonpositive slope in \(t\); take \(t=4-x-y-z\) when both \(x,x+1\) are admissible. On putting \(x=1+s\), all coefficients of positive powers of \(s\) in either expanded polynomial are nonnegative, from the displayed binomial tuples. The constant-in-\(s\) polynomials are bounded below by
+\[
+288-23y-40z+15y^2+21z^2,\qquad
+372-58y-73z+13y^2+30z^2-23yz.
+\]
+Both are positive by completing squares (use \(23yz\le8y^2+17z^2\) in the second).
+
+Finally, if \(a\) is in a later hole \(i\) no later than the cutoff of \(c\), then \(1\le i\le x\); there are \(i+1\ge2\) actual positions for \(c\) before \(a\). The two kept positions and all after-\(a\) positions together give at least \(E_*(x-i,y,z,t)\). The omitted before-\(a\) positions are nonnegative: with \(cw\) automatic, \(ub\) absent, and all three leaf lengths at most 5 after this later \(a\), their group is \(2Z_3+3D_*\ge(2/7)Z_3>0\), using (M45.2) and \(-D_*/Z_3\le4/7\) if \(D_*<0\). When \(a\) lies beyond the cutoff of \(c\), all its allowed cases are of this latter type. Thus the full contribution of the \(b\)-now branch is bounded below by \(P_*(x,y,z,t)+\sum_{l=0}^{x-1}\min(0,E_*(l,y,z,t))\). The three base inequalities handle \(x=0,1\), and the two positive differences handle each increment of \(x\). In particular the true earliest possible hole has a strictly positive contribution and no other group is negative. Summation over exterior words uses their actual numbers of completions.
+
+Only formula positivity on the native two-key domain is obtained by this route. The old strict \(58/270\) numerical guarantees and the true degree-ten \(-18\) cap countercontrol remain in the previous section. The 84 fixed signed coefficients still carry the early proof, so this is structured finite, not paper-only. It retires the earlier 162 cutoff locations as inputs for these two native prices, not the distinct uses of the older shared large domain.
