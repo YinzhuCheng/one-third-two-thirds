@@ -206,3 +206,133 @@ the fourteen genuine common reverse directions have centered scores
 All fourteen **are legal** but negative, so no nonzero nonnegative combination supported only on the shared directions can certify all three references on this domain. For \(p=39\) one more common direction is \(74=TW\); in \(p=55\) its opposite is a true relation, so it cannot be migrated as a scoring comparison. The different final reference orders are genuinely relevant; this is a scoring obstruction, not a counterexample to the conjecture.
 
 The old seven-row replay is retained unchanged as historical exact evidence. The two r3 proofs above do not need cutoff-vector signs, but the shared 4,032 and 5,605 parameter families are not declared wholly retired for the other rows.
+
+## Appendix B. The four r1/r2 obligations: structured finite replacements only
+
+The following proof separates the remaining r1/r2 prices from the paper r3 result. The two original r2 prices are retained exactly. Both r1 prices are replaced by one legal reverse score; for phase 4 this replacement has an existing separate finite proof. No line here upgrades an r1/r2 key to paper or changes the previously recorded phase-6 r4 price.
+
+Keep the same two complete true nine-heads \((0,0,1,1,3,7,7,p,47)\), \(p=39,55\), with all exterior points above \(a,b,v\) and no exhaustion of \(W\). For shorthand use \(Y=\delta(WR)+\delta(SW)\), \(G=\delta(TS)\). The original r1 reference is `012354678`, last order \(S,T,z\); the original r2 reference is `012354687`, last order \(S,z,T\). All directions in each applicable row are true incomparable reversals of that same full reference:
+
+| Source | Original price | Proof input for the replacement |
+| --- | --- | --- |
+| phase 4 cid4/r1 | \(2Y+2G+\delta(zT)\) | \(A=3Y+2G+\delta(zT)\), [existing unit-fourth proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5911b3ecd9bdb0850820a8958d7a69f365f98c3e/research/d9/D9_PHASE3_4_YOUNG_HEAD_LATE_R_PAPER_2026-12-16.md#L158-L221), common 120 actual-cutoff vectors and two tests at each, under its actual \(a,b,v\) exhaustion |
+| phase 6 cid4/r1 | \(\delta(WR)+\delta(zT)\) | \(A=3Y+2G+\delta(zT)\), new structured finite common calculation below |
+| phases 4 and 6 cid4/r2 | \(B=2Y+\delta(zS)+\delta(Tz)\) | Same original score \(B\), new structured finite common calculation below |
+
+The price is fixed for an entire original entrance. The proof below shows each applicable score is positive on every **complete** true exterior word \(E\); partial \(z\)-position layers may be negative. The proof uses no conditional majority or minority assumption.
+
+### B.1. Signed pair counts, actual \(v\) position and the prefix mean
+
+Fix \(E\). First insert every head label other than \(W,S\) in a true skeleton. In particular \(R<T,z\) is genuine, and \(T,z\) are incomparable. Let \(r\) be the actual \(R\) hole relative to \(E\). If either \(W\) or \(S\) cannot reach this hole, the original word necessarily satisfies at least one of \(WR,SW\), so \(Y\ge1\) as a per-word score; \(A,B\) are nonnegative word by word. Otherwise let \(n,m\) be the early \(W,S\) positions before \(R\), and \(x,y\) their late positions after \(R\), counting the appropriate sides of split holes. \(S\)'s early positions are a suffix of \(W\)'s; both late ranges are initial segments. Let \(c_T,c_z\) count the late positions **before** the respective fixed labels. In \(p=55\) truncate \(x\) to \(\min(x,c_T)\) because \(W<T\). Set \(k=\min(x,y)\) and \(\epsilon=[T\prec z]\).
+
+The exact total for restoring \(W,S\) is
+\[
+Z_0=nm+m+ny+mx+xy+k .
+\]
+The added \(m,k\) are the second legal order in each same-hole region. The signed triple count for \(Y\) then gives
+\[
+Y_0=Z_0+3\bigl(\binom{m+1}{2}-ky+\binom{k}{2}\bigr).
+\]
+The number with \(Q\prec S\), for \(Q=T,z\), is \(L(c_Q)\), where
+\[
+L(c)=(n+x)(y-c)_++(k-c)_+ .
+\]
+The last term counts the extra same-hole order when the true \(S\) slot lies beyond \(Q\). Therefore, with \(D_0=\binom{m+1}{2}-ky+\binom{k}{2}\),
+\[
+A_0=3(1-\epsilon)Z_0+9D_0+6L(c_T),\qquad
+B_0=3\epsilon Z_0+6D_0+3L(c_z). \tag{B.1}
+\]
+This is only a rewrite of the original integer weight in each group, using the exact same \(Z_0\).
+
+For a true prefix group, (B.1) is linear in its five moments \((N,\sum n,\sum m,\sum nm,\sum\binom{m+1}{2})\). For \(R\) first, with \(v\) early relative to \(R\), use \((8,18,11,26,14)\). For each actual place of a later \(v\), use \((3,5,3,5,3)\). These follow by the early position pairs in Appendix A, including their actual shared early slots. At a later \(R\) hole, \(v\) is necessarily first. Fix the **actual \(u\) hole** and all actual \(R,T,z\) positions. If \(u\) is first, first-later-\(R\) values are \((8,26,19,63,33)\); for \(u\) late the three prefix orders give at least \((3,11,3,11,3)\). An even later \(R\) cannot remove early positions given their real cutoffs reach \(R\). Consequently their **average** is bounded by \((4,13,4,13,4)/4\) coordinatewise, with the first coordinate exactly one. Use this averaged bound multiplied by the real number of prefixes; it does not change their original total \(N\) to four. In (B.1), only the terms independent of \(n,m,nm,\binom{m+1}{2}\) can have negative coefficients, so keeping the actual first-coordinate normalization is essential. A payoff established for this common fourfold-mean lower bound certifies every true group with its own actual count.
+
+### B.2. Complete rectangles in the same true exterior word
+
+Use \(w,s\) for the cutoffs of \(W,S\) in \(E\) before either \(T,z\) is inserted, and \(t,j\) for the actual \(T,z\) holes relative to \(E\). For any fixed \(r\) where \(w,s\ge r\), both \(T,z\) have their real holes \(t,j\ge r\). When the holes coincide, keep both orders. The counts before any later \(v\) split are
+\[
+\begin{split}
+x&=w-r+1+[j\le w]+[t\le w],\qquad y=s-r+1+[j\le s]+[t\le s],\\
+c_T&=t-r+1+[z\prec T],\qquad c_z=j-r+1+[T\prec z].
+\end{split}
+\]
+When \(r=0\), first account for \(v\) already before \(R\). There is a genuine later-\(v\) branch before both \(T,z\), adding 1 to \(x,y,c_T,c_z\) prior to the \(p=55\) clip. A **second** later-\(v\) branch exists only at \(t=0\) and \(T\prec z\), with \(v\) between \(T\) and \(z\). It adds 1 to \(x,y,c_z\) but **not** \(c_T\); if \(p=55\), the late \(W\) cutoff still ends at \(T\). In fact \(v\) cannot be after \(z\) and cannot cross the first true exterior point. These are all true choices and their own weights, not a Cartesian product with an imaginary \(v\) slot.
+
+D9 gives \(w\le3\) for \(p=39\), \(w\le4\) for \(p=55\), \(s\le4\), \(t\le5\) for \(p=39\), \(t\le6\) for \(p=55\), and \(j\le6\) in both. For \(r\ge1\), subtract \(r-1\) uniformly from these four cutoff/hole numbers and work with \(r'=1\). The genuine rectangular endpoint is preserved in the new coordinates, the maxima above are only relaxed, and true early-prefix means are still those for the original \(r,u\) positions. On the first hole partition \(s=0,1\), \(s=2\), \(s=3\), \(s=4\); on a later hole take a common lower bound over both \(w,s\). At each fixed \(t,j\) first **sum** the actual \(T,z\) orders (both if the same hole) and the actual prefix branches, then lower the result by minimizing the local score over the indicated \(w,s\) group. For \(A\) use only \(p=55\); for \(B\) use either head where that position exists. This is a minimization of signed lower bounds, not a per-position choice of price in the original law.
+
+After fixing \(E\) and \(r,u\) (or the first \(R\) slot as above), the true \(T,z\) choices run through a rectangular initial block: there are no exterior predecessors in the true ideal, and the first true exterior successors impose two independent upper cutoffs. Both named orders at a shared hole remain valid as skeleton choices, with \(W<T\) then enforced in the explicit late clip. The common rectangle lower bounds are:
+
+| Group | \(A\), minimum | \(B\), minimum |
+| --- | ---: | ---: |
+| first, \(s=0,1\) | 870 | 666 |
+| first, \(s=2\) | 1518 | 942 |
+| first, \(s=3\) | 1578 | 822 |
+| first, \(s=4\) | 192 | 309 |
+| later, fourfold-mean lower bound | 402 | 273 |
+
+They are exact integers. In particular all actually present rectangles in these groups add positive original score. For fixed \(E\), a first-\(R\) group always occurs (e.g. all head labels in its first hole respecting their true order), so the total is strictly positive. If any later group lies outside \(w,s\ge r\), it has already been covered pointwise and need not contribute. This reasoning accounts for the whole true original extension weight.
+
+### B.3. Reproducible remaining finite calculation
+
+The proof requires \(4\cdot7^2+6^2=232\) rectangle endpoints, each for **two** prices (464 positivity checks), derived from **3,001** local parameter combinations, 1,200 at head 39 and 1,801 at head 55. Counts for equal-hole orders and actual \(v\) branches are already inside each local evaluation, not additional keys. This is the structured finite kernel for the three rows governed by (B.1). The separate phase-4 r1 link retains its **120 vectors × two expressions** as its own load-bearing kernel. The small exact evaluator for this appendix is:
+
+```python
+from itertools import product
+INF = float("inf")
+
+def value(p, x, y, ct, cz, eps, q):
+    if p == 55:
+        x = min(x, ct)
+    k = min(x, y)
+    N,n,m,nm,lm = q
+    Z = nm+m+n*y+m*x+N*(x*y+k)
+    D = lm+N*(-k*y+k*(k-1)//2)
+    L = lambda c: (n+N*x)*max(0,y-c)+N*max(0,k-c)
+    return 3*(1-eps)*Z+9*D+6*L(ct), 3*eps*Z+6*D+3*L(cz)
+
+low = [[[[INF,INF] for _ in range(7)] for _ in range(7)] for _ in range(5)]
+sizes = []
+for p,maxw,maxt in [(39,3,5),(55,4,6)]:
+    nn = 0
+    for r in (0,1):
+        for w,s,t,j in product(range(r,maxw+1),range(r,5),range(r,maxt+1),range(r,7)):
+            nn += 1
+            sums = [0,0]
+            for eps in ((1,) if t<j else (0,) if t>j else (0,1)):
+                x = w-r+1+(j<=w)+(t<=w)
+                y = s-r+1+(j<=s)+(t<=s)
+                ct = t-r+2-eps
+                cz = j-r+1+eps
+                if r:
+                    terms = [(x,y,ct,cz,(4,13,4,13,4))]
+                else:
+                    terms = [(x,y,ct,cz,(8,18,11,26,14)),
+                             (x+1,y+1,ct+1,cz+1,(3,5,3,5,3))]
+                    if t == 0 and eps:
+                        terms += [(x+1,y+1,ct,cz+1,(3,5,3,5,3))]
+                for a,b,c,d,q in terms:
+                    vals = value(p,a,b,c,d,eps,q)
+                    sums = [u+v for u,v in zip(sums,vals)]
+            group = 4 if r else max(0,s-1)
+            if p == 55:
+                low[group][t][j][0] = min(low[group][t][j][0],sums[0])
+            low[group][t][j][1] = min(low[group][t][j][1],sums[1])
+    sizes.append(nn)
+
+minima = []
+for group in range(5):
+    r = int(group == 4)
+    pref = [[[0,0] for _ in range(8)] for _ in range(8)]
+    best = [INF,INF]
+    for t,j in product(range(r,7), repeat=2):
+        for q in range(2):
+            pref[t+1][j+1][q] = (low[group][t][j][q] + pref[t][j+1][q]
+                                + pref[t+1][j][q] - pref[t][j][q])
+            best[q] = min(best[q],pref[t+1][j+1][q])
+    minima.append(tuple(best))
+assert sizes == [1200,1801]
+assert minima == [(870,666),(1518,942),(1578,822),(192,309),(402,273)]
+```
+
+For a complete true boundary on the 55 head, append the six masks \((47,559,1583,3711,7807,15999)\). Directly restoring all original words gives width four, degree nine, \(Z=27824,N(ba)=8475\), and total \(A=5631,\ B=8628,\ C=22110\). Yet \(B=-213\) in the real \(z\)-hole 3, and \(A=-840,-2193,-3546\) at holes 4,5,6. The new bounds do not assert positivity of those separate \(z\) layers: it is the fixed price's same-word rectangular sum that is positive.
+
+The original seven-row note and its exact replay stay frozen as historical evidence. Appendix A proves the two r3 rows by paper. For these four r1/r2 prices this appendix records dependency substitutions **within structured finite**; it does not close phase-6 r4, promote any of the four rows to paper, or add any keys to the accepted union.
