@@ -228,3 +228,50 @@ In the frozen original phase-0/mode-0 \(\texttt{two_chain}\) scope, the other ex
 | 15 | cid357/r7+r11, ord1280/1284, original \(\texttt{012354687}\), \(\texttt{012354678}\), one key \(\texttt{5b81d67965603642cafdb3260c76abbdbdc0dfe76e0f0195c64322a98da140da}\), two aliases | W4 P, W5 F |
 
 All three physical heads are \((0,0,1,1,2,7,m,39,39)\); each actual reference puts \(W\) before both 39 labels, and all fixed \(P_0,P_1\) inverses are legal. The [former finite-proof cohort](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fd309d25236b4ed4d268b344f627bf09124c2c30/research/d9/D9_V311_V313_STRUCTURED_PROOF_GRADE_RECONCILIATION.md#L9-L18) remains the default where finite; for W4 \(m=15\) the [existing paper acceptance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fd309d25236b4ed4d268b344f627bf09124c2c30/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L740-L744) is unchanged. The other \(m=15\) W-between references cid357/r1+r9 already have a different W5 paper proof and are not in this crosswalk. No native matching physical head was found at \(m=9\) in the specified source scope, though the mathematical theorem allows it. Thus this is one structured alternative for **three existing W5 F keys / six original aliases**; no primary historical certificate or grade is retired by the join.
+
+## A paper selector from the true six-label ideal
+
+Let \(H=(a,b,u,v,c,R)\) have complete predecessor masks \((0,0,1,1,2,7)\) and be a lower ideal of a true D9 poset. Suppose every exterior point is above at least one of \(c,R,v\). Write \(\delta(xy)=3N(x\prec y)-Z\) in the original uniform law. Choose between two scores once for the whole poset:
+\[
+ \begin{array}{ll}
+ \text{some }F\notin H\text{ is incomparable with both }R,v:
+      &\delta(cR)>0,\\
+ \text{no such }F:
+      &2\delta(vu)+\delta(Rv)\ge0 .
+ \end{array}
+\]
+This needs neither the strict \(b\)-minority nor the old finite cutoff proof. No choice is made from one exterior word to another.
+
+**No witness.** Fix the entire original word after deleting \(u,v\). Both reinsertions start after \(a\), with \(x,y\) legal holes respectively. Write \(r\) for the number of holes after \(a\) and before \(R\), so \(x\le r\). Counting both real orders in a common hole gives
+\[
+ Z_0=xy+\min(x,y),\quad N_0(vu)=\sum_{i=1}^x\min(i,y),\quad N_0(Rv)=x(y-r)_+ .
+\]
+For \(D_0=2\delta_0(vu)+\delta_0(Rv)\), this gives \(D_0/3=y(x-y)\) if \(x\ge y\), and \(D_0/3=-x(\min(r,y)-x)\) otherwise. If \(x<r\), the first genuine \(u\)-successor cutting its interval lies before \(R\). It therefore cannot wait for \(R\), and the no-witness hypothesis makes it wait for \(v\); consequently \(y\le x\). Thus the only negative shape, \(x<\min(r,y)\), cannot occur. Sum these fixed-word inequalities.
+
+**Witness.** Fix an exterior-minimal \(F\) among those incomparable with \(R,v\). Every exterior predecessor of such a point also misses \(R,v\), so \(F\) is genuinely exterior-minimal, and \(c<F\). In a complete true exterior word \(E\), use \(C,V,r\) for the actual cutoffs of \(c,v,R\), respectively. The degree bound gives \(C,V\le5\) from their four incomparable core points each. For the local score \(\delta_E(cR)\), its first exterior point yields the following bounds (apply any one true support that is present):
+\[
+\begin{array}{c|l}
+ \text{first waits for }c & 38+40r+9V+12(rV+\min(r,V))\\
+ \text{first waits for }R & 38-11C+9V-3(CV+\min(C,V))\\
+ \text{first waits for }v & 38-11C .
+\end{array}
+\]
+In the first row \(b,c\) are early. All early, only \(R\) late, only \(v\) late, and both \(R,v\) late have respectively 40,20,9,6 true bare words per retained pattern. The all-early and only-\(v\)-late groups have 26 and 6 hits, and every word of the other two groups hits \(cR\). The latter double insertion has \(rV+\min(r,V)\) actual orders, with both same-hole orders. Every omitted late \(u\) forces late \(R\), with \(c\) early. In the second row \(a,b,u,R\) are early; with only \(c\) late the 11 bare orders all miss, with only \(v\) late the 9 words give score 9, and with both late the 3 bare orders all miss. Restore the independent \(c,v\) slots, including their genuine shared holes.
+
+In the third row \(a,v\) are early. The all-early and only-\(c\)-late contribution is \(38-11C\). Every remaining group contains late \(R\); fix its actual hole \(k\ge1\). If \(k>C\), \(cR\) always hits. For \(k\le C\le5\), with \(b,u\) both early, the score is at least \(40+8(2k-(C-k+1))\ge16\). With \(b\) late and \(u\) early, for each true \(b\)-hole \(i\le k\), the \(c\) slots before \(R\) are at least \(k-i+1\), and at most \(C-k+1\) lie after; the signed losses sum to at most eight. Indeed the two early orders of \(a,u,v\) give twice \(3k-2i+1-C\) at each \(i\), and for \(C\le5\) only the last possible \(i\)-values at \(k\le3\) can be negative. With \(u\) late and \(b\) early, per fixed \(u\)-hole it truthfully splits a \(c\) slot before \(R\), giving at least \(12+3(2(k+1)-(C-k+1))\ge9\). When \(b,u\) are both late, the \(b\)-positions per fixed \(u\) count at most \(k+1\); the signed contribution for each is at least \(k-4\): at least one legal \(c\)-slot lies between \(b\) and \(R\), and at most \(C-k+1\) follow \(R\). Thus the loss is at most six. Group the first two and last two subcases to get nonnegativity for each \(k\). These recoveries count real positions next to \(R\) separately.
+
+Now delete just the fixed \(F\) from the exterior word. Its true restoring gaps form an initial segment \(0,\ldots,q\) with \(q\le7\): every exterior point before its first strict successor is incomparable with \(F\), and the two core points \(R,v\) already use two of its nine slots. At \(j=0\) put \(L=V\) in the restored word; \(1\le L\le5\), \(r\ge1\), and the first table row gives \(90+21L\). In all later restoring gaps \(j\), \(V\le L\), \(C\le\min(j,5)\), since \(F\) is a real successor of \(c\). The three bounds give conservative successive contributions \(27,16,-4,-18-3L,-17-9L,-17-9L,-17-9L\). Substituting \(C\le\min(j,5)\) in the second row gives the worst bounds; the other two rows are no smaller. If initially positive gaps are not all present the available initial sum is already positive. If they are present, subtracting the rest of the entire negative tail leaves at least \(60-9L\ge15\). Every exterior word and its original head recoveries belong to exactly one group indexed by the word without \(F\). This proves strict positivity for \(cR\).
+
+### Exact native scope and a boundary of the one-price route
+
+The original \(K_c\) first six real labels are \(H\). In the two same-side double-39 heads, the next physical mask \(m=13\) or 15 already waits for \(v\), and the two displayed 39 points wait for \(R\). In the double-15 head both physical 15 roofs wait for \(v\) and its displayed 39 point waits for \(R\). In either form, choose a minimal exterior counterexample to the support condition if one exists. No other exterior predecessor can belong to it, since being above \(c,R,v\) propagates to a successor. Its full mask is at most 7 (only \(a,b,u\)), it lies in the full \(K_c\), and it would preempt the actual first physical 13/15 after the six marks. This uses the true original selection; it does not exhaust \(K_c\) or promote a projected core to canonical status. No label is deleted from the full probability law.
+
+| Head | Exact W5 key, original aliases | Actual references |
+|---|---|---|
+|\(m=13\), two same-side 39 | cid330/r1+r7, ord1139/1145 | \(\texttt{012354678},\texttt{012354687}\) |
+|\(m=15\), two same-side 39 | cid357/r7+r11, ord1280/1284 | \(\texttt{012354687},\texttt{012354678}\) |
+|two 15 roofs and a 39|cid351/r1+r3, ord1226/1228| \(\texttt{012354867},\texttt{012354876}\) |
+
+Each original literal has raw \(2\prec 3\prec 5\prec 4\), so \(vu,Rv,cR\) are all fixed genuine inverses. Nonnegative \(D=2\delta(vu)+\delta(Rv)\) excludes having both inverse probabilities strictly below \(1/3\); equality with both at \(1/3\) is itself admissible. The selector is not identical to the original colex prices. The old \(P_0/P_1\) structured calculation for the double-39 cases and the structured original-price calculation for the double-15 case are different proofs, not ingredients of this paper argument.
+
+A fixed \(D\) without selection really can fail, even with strict whole-poset \(b\)-minority. Append the complete masks \(23,77,1101,3167,3167\) to the true \(m=13\) nine-label head, or \(23,79,1103,3167,3167\) to the \(m=15\) head; these are both width-five D9. The counts \((Z,N(ba),N(vu),N(Rv),N(cR))\) are \((126916,37908,52676,20220,69664)\) and \((114876,37908,46656,20220,63744)\), respectively. In both \(D=-4032\), while \(\delta(cR)=82076,\ 76356\), respectively. Equality for the second branch also occurs, so do not claim a strictly positive global \(D\) or a one-price theorem. No neighboring W-between key or width-four grade is transferred here.
