@@ -188,3 +188,73 @@ assert run(True)==(150,65,27879)
 print(run(False))
 print(run(True))
 ```
+
+## 7. Paper replacement for the two same-release keys
+
+This appendix replaces only the mathematical use of the shared \(432+150\) signs in §3, not the source identity or canonical-frontier proof in §4. The physical source and the two keys/four original aliases are those frozen in §1. Each reference keeps its original four-price \(Q=2\delta(WR)+2\delta(SW)+\delta(TS)+\delta(zT)\) in **its own** labeled roles. Work per complete real exterior word and use units \(Q/3\). We do not define a score by changing the reference or labels after observing a word.
+
+**Signed exchange.** Fix the restored seven-head skeleton and delete the same-predecessor twins. Write \(A_0,B_0\) for the genuinely shorter- and longer-cap twins; their allowed initial slot intervals have lengths \(A\le B\) and the same start. Compare two already fixed reference prices. On the common slot square, swapping complete twin positions, including each of the two same-slot orders, shows the same total. Off that square \(A_0\prec B_0\); only \(B_0\) uses the extra range. The long-first price minus the short-first price in units \(Q/3\) is \(1+[B_0\prec S]-[A_0\prec S]=1-[A_0\prec S\prec B_0]\). Thus short-cap-first is a true lower bound for both separately fixed prices. Below it suffices to use \(t\le l\), with \(t,l\) the actual \(T,z\) deadlines in that bound. This is a comparison of sums, not wordwise relabeling of the fixed original price.
+
+**True first and later \(R\) fibers.** Keep the original first-gap \(R\) nine-head and the true five-head with its genuine extra \(W\) recovery from §3. In the later \(R\) fiber first discard the nonnegative words excluded there, including \(W\prec u\) when \(u,R\) share their true slot; on the retained subgroup their five-head occupants in this slot follow \(u\). In a five-head word with \(W\) first, move that actual \(W\) into the original first gap immediately after the last of \(a,b\), leaving \(v\) and all others in place. Its unique inverse returns to the genuine later \(R\) gap, after \(u\) when shared but before the rest of the five labels. The score agrees as \(WR=1,SW=0\); these extra words are different from retained words and one another.
+
+For the nine-head and the weighted five-head respectively let \((n,w_{\max},s_{\max})=(6,3,4),(5,2,3)\), as in §3. The caps on late \(W,S,T,z\) are \(w,s,t,l\). Fixed bare coefficients may be obtained by summing \(q\) over each of the 640 nine-head naked orders and 40 five-head naked orders whose suffix is the indicated word; in the latter summation use weight \(1+[W\text{ first}]\). Count any allowed order with no late letters toward the empty suffix. The needed constants (from these fixed heads, not an external cutoff check) are:
+
+| fiber | empty \(B\) | \(c\) | \(e\) | \(b_0\) | \(\tau\) | \(\alpha\) | \(\beta\) | \(g\) | \(f\) | \(\gamma\) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| first \(R\) | 286 | 11 | 2 | 9 | 161 | 124 | 28 | 39 | 46 | 83 |
+| later \(R\) | 22 | 1 | 0 | 1 | 11 | 8 | 2 | 3 | 4 | 7 |
+
+Here \(T,zT,ST,STz,WT,TW,TS,W\) have coefficients \(\tau,\alpha,-e,-\beta,g,g,f,\gamma\). For each fixed late suffix, all unprinted names remain in gap zero; these conventions are exactly those of the §3/§6 recurrence.
+
+**\(T\) in gap zero.** Use the \(t=0\) calculation of §3, which is already symbolic and depends on no cutoff sign table. When \(W\) also stays in gap zero its reserve is \(B+3cs+b_0l-e(sl+\min(s,l))\ge B\). When \(W\) has positive gap \(i\), take \(L=l+[i\le l]\) and pair the two late-\(S\) sides of \(i\) using the nonincreasing weight \(L+[k\le l]\); at \(k=i\) the real orders cancel. For \(i\ge2\) at most one negative term remains in the first-\(R\) head and none in the later-\(R\) head, paid by \(\gamma+cL\). For \(i=1\) the total debts are bounded by 115 and 9 and are paid by \(B\). Hence this whole part is strictly positive.
+
+**Fixed positive \(T\) gap \(i\le t\).** Set \(L=l-i+1,\ p=\min(w,i),\ q=\min(s,i),\ U=(w-i+1)_+,\ V=(s-i+1)_+\). The slots before \(T\) in the \(T\)-gap and after \(T\) in that same gap are distinct legal positions: \(p,q\) count the late slots before \(T\), \(U,V\) those after \(T\). Initially include neither \(W\) nor \(S\) after \(T\). If \(p>q\), each extra \(W\) position is after every eligible \(S\), so \(SW=1\) and its words are nonnegative; reduce \(p\) to \(q\). For \(p\le q\) the exact score in this restriction is
+\[
+C=\tau+\alpha i+q[-e+b_0(i+1)-\beta L]+p[g+\beta(i+1)]
++c\{(i+3)p(p-q)-Lp(2q-p+1)\}. \tag{7.1}
+\]
+The first three terms collect, respectively, no late \(W,S\), only late \(S\), and only late \(W\). In the latter two terms an existing late name before \(T\) splits one of the \(i\) slots for \(z\prec T\), giving \(i+1\); \(z\succ T\) then has its \(L\) actual positions. When both names are late and before \(T\), the two true orders \(SW,WS\) have multiplicities \(p(p+1)/2,\ p(2q-p+1)/2\), including both legal orders in a shared slot. The early \(z\) coefficient and the \(i+2\) actual slots for late \(z\prec T\) give \(i+3\) times their difference with coefficient \(c\). Late \(z\succ T\) contributes zero after \(SW\), and \(-2c\) after \(WS\), giving the last term.
+
+For \(p\le q\) the score in (7.1) is nonincreasing in \(L\), so use \(L=n-i+1\). It is affine in \(q\); bound the polynomial on the whole interval \(0\le q\le i\) at its endpoints. At \(q=0\) the constant is strictly positive, the quadratic coefficient in \(p\) is positive, and the first- and later-\(R\) linear coefficients are \(39i-10\) and \(3i-1\). At \(q=i\) the two polynomial bounds are
+\[
+\begin{aligned}
+110p^2+(11i^2-148i-10)p+37i^2-65i+161,\\
+9p^2+(i^2-12i-1)p+3i^2-3i+11 .
+\end{aligned}
+\]
+Using \((i-3)^2\ge0\) makes the linear terms at worst \(-(82i+109)p\) and \(-(6i+10)p\). Completing the square in \(p\) leaves a positive multiple of \(9556i^2-46476i+58959\) and \(72i^2-228i+296\), respectively. Their \(4ac-b^2\) are \(93630240,33264>0\). Thus \(C>0\) in the exact pre-\(T\) domain.
+
+**Return the late \(W,S\) without double payment.** Fix the true gap \(k\) of an \(S\) after \(T\). With \(W\) early its donation is exactly \(f(i+1)+b_0H\), where \(H=L+[k\le l]\), not uniformly \(L+1\): the extra actual \(z\) slot exists only when \(S\) splits a legal position. For each already fixed \(W\) late before \(T\), a negative restoration with that same \(S\) requires \(z\succ T\), and costs at most \(cH\). Thus these disjoint types give at least
+\[
+f(i+1)+(b_0-cp)H\ge f(i+1)+(b_0-ci)(n-i+2)=:C_i
+\]
+using \(p\le i\) (here the actual before-\(T\) count, untruncated), \(b_0-ci\le0\) and \(H\le n-i+2\). The first- and later-\(R\) formulas for \(C_i\) are \(11i^2-51i+118\), \(i^2-4i+11\).
+
+When both \(W,S\) are after \(T\), exchange their positions on their common slot square. In the two legal orders \(TS=1\); the scores \(1+[zT]\) and \(-1+[zT]\) have nonnegative sum. Unmatched \(W\prec S\) can occur only with \(S\) using its extra slots, at most \(U(V-U)_+\le V^2/4\) pairs. A negative word must have \(z\succ T\), giving at most \(L+2\) real slots for it and cost \(c\) per order, hence total at most \(c(n-i+3)V^2/4\). Compare to \(VC_i\). In the first-\(R\) case \(i\ge2\), the per-\(S\) cost is at most \(11\cdot7\cdot3/4<58<C_i\); in the later-\(R\) case it is at most \(7\cdot3/4<7\le C_i\). At first-\(R\), \(i=1\), \(C_i=78\) versus at most 88 per \(S\), for at most 40 unmatched debt in all. If \(U=0\) that debt is absent. Otherwise keep one actual post-\(T\) \(W\) with \(S\) early: its independent contribution is at least \(g+\beta i=67\), from \(TW\) with \(z\) early and \(zTW\) with \(z\) in one of its \(i\) legal slots before \(T\). Other \(W\)-after-\(T,S\)-before-\(T\) words are individually nonnegative. These remaining donor and debt sets are disjoint from each other and from (7.1).
+
+Combining true \(T\) layers gives strict positivity for every complete real exterior word, and the signed comparison of the two original prices completes the two-key proof. No 432- or 150-parameter sign scan is needed; the fixed naked-head moments and one-variable inequalities are the proof inputs. The 5,212-profile diagnostic was never an active proof input. This appendix alone does not record a catalog transfer.
+
+### Checked boundaries, not added hypotheses or source keys
+
+In the ordinary twin head with real exterior chain masks \((47,959)\), the actual \(T\)-gap 1, \(S\)-gap 2 and isolated early \(W\) give \(l=1,\ L=1,\ H=1\). Its donation is \(46(2)+9=101\), not 110. This exercises the strict shared-slot correction used above.
+
+A full common-directions control has complete masks
+\[
+(0,0,1,1,3,7,7,47,47,47,559,1599,3647,7807,15999).
+\]
+With the fixed references \(012354678,012354687\) it has \(Z=34156\), \(N(ba)=10300\), and the fifteen shared true inverse events (in physical pair order as listed below) have centered counts:
+\[
+\begin{array}{c|rrrrrrrr}
+xy&10&21&31&32&42&53&43&63\\ \hline
+\delta&-3256&-1660&-12136&-220&-22252&-3352&-11740&-22780\\
+xy&45&65&64&74&84&76&86&\\ \hline
+\delta&-916&-17020&-1456&-17542&-17542&-2836&-2836&
+\end{array}
+\]
+Both separate original four-prices are \(9498\). Thus a nonzero nonnegative fixed price using only the shared inverses would fail, but the signed comparison of the two original prices is not such a price.
+
+If shared ancestors are allowed, two already break the original price while remaining mutually incomparable and incomparable with \(R,W,S\). In physical order \((a,b,u,v,W,R,S,y_1,y_2,T,z,e_1,\ldots,e_6)\) use complete masks
+\[
+(0,0,1,1,3,7,7,15,15,431,431,47,2111,6271,15359,31743,64511).
+\]
+The full width is five and maximum incomparable degree is nine. An exact full ideal count gives \(Z=235572\), \(N(ba)=68978\) and \(N(WR,SW,TS,zT,zS,Tz)=(94562,83700,37160,70782,24536,164790)\), where this notation records six separate hit counts. The fixed prices are \(-20034,\ 224118\), so one cannot pay the first with the second. Changing both ancestor masks from 15 to 11 keeps a true model, with \(Z=273106,\ N(ba)=82010,\ Q=-1242\). Neither a larger sufficient domain nor a minimum extended counterexample is asserted here.
