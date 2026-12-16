@@ -113,3 +113,65 @@ For direct reproducibility: a low word orders the true base a,b,u,v (if u/v pres
 In J23 only v,r are high, with independent conditional intervals from \(\xi\) to their true cutoffs, because real \(D(r)=\{a,b\}\). Its debt is \(-3VR\). J31 only r is high, yielding \(-19R\). J55 only v is high, earning \(34V\); all-low earns 136. All these use the same Gamma expression after low factorial cancellation. R has shape at most six, because three distinct actual marked points u,v,c are incomparable to r, and an exterior before its first successor is truly incomparable to r. For nested Gamma increments \(E[VR]=(k\ell+\min(k,\ell))\le7\,E[V]\), where \(k\le6\) is the shape of R and \(\ell\) that of V. Thus the aggregate fixed-exterior-order reserve is at least \(136-19\cdot6+(34-3\cdot7)E[V]=22+13E[V]>0\).
 
 Do not apply to r with only a,u or with a,b,u because its real high cutoff budget and J23 mass then change.
+
+## Appendix: six-point recovery with an actual independent-roof witness
+
+This is a separate fixed two-inverse theorem, not the earlier \(Rc\) price or the seven-mark support gate above. Write
+\[
+ H_6=(a,b,u,v,c,R),\qquad (0,0,1,1,2,7)
+\]
+for a true lower ideal with the given complete predecessor masks. Assume true D9, all exterior points genuinely above \(a\), and every exterior point not above \(c\) genuinely above both \(u,v\). For a complete actual exterior word \(E\), set \(\delta_E(i j)=3N_E(i\prec j)-Z_E\), and use
+\[
+ Q_E=2\delta_E(vu)+\delta_E(cR).
+\]
+All words have original weights. The theorem is that \(Q(P)>0\) if there is **any actual exterior point incomparable with \(R\)**, with no width or strict-minority hypothesis beyond the given D9 and true support. For the original independent-roof heads below, there is a stronger statement: \(Q_E>0\) for each complete actual exterior word of the genuine eight-mark ideal.
+
+### 1. Exact negative fibres after holding the real six-point exterior
+
+Put \(C=h_c,V=h_v,r=h_R\), actual maximum allowed numbers of exterior labels before \(c,v,R\). Each label counted before its true first exterior successor is genuinely incomparable with it. The four head incomparables of \(c\) are \(a,u,v,R\), and those of \(v\) are \(b,u,c,R\), so \(C,V\le5\). If the first true exterior waits for \(c\) then \(C=0\); otherwise it waits for \(u,v\) and both are early, so \(C+V\le5\) (also true for an empty exterior).
+
+After fixing true late labels and actual holes, keep each lawful same-hole order. The unit score is \(Q/3=2[vu]+[cR]-1\). Removing the possible true maximal last labels of the six-head word gives the small early-prefix table:
+
+| Late suffix | Early word count | \(N(vu)\) | \(N(cR)\) | sum \(Q/3\) |
+|---|---:|---:|---:|---:|
+| empty |40|14|26|14|
+| \(R\) only |20|10|20|20|
+| \(c\) only |11|4|0|−3|
+| \(v\) only |9|0|6|−3|
+
+For a direct count the only maximal last labels are \(R,c,v\); splitting by them yields \(20,11,9\). The \(R\)-last word uses an unconstrained \(u,v\) exchange in the early block. With \(c\) last, for \(v\prec u\) the early ordered \(a,v,u,R\) allows four placements of \(b\) before \(R\). With \(v\) last, \(c\prec R\) occurs in the six interleavings of the actual two chains \(a<u\) and \(b<c\) followed by \(R\).
+
+When \(C=0\), \(b,c\) are early and every word with late \(R\) gains a nonnegative \(c\prec R\) price. If \(R\) is early the only possible late label left is \(v\), since \(a,b,u\) must precede \(R\). When \(C>0\), \(a,u,v\) are early. With \(R,c\) both late, interchange \(u,v\) in the true early block, holding \(b\) and all late holes/order unchanged. No early label distinguishes \(u\) from \(v\); in particular all early \(u,v\) precede the late \(R\). Thus \(2N(vu)-Z=0\) in that actual group, and it retains only nonnegative \(N(cR)\). If \(c\) is early and \(R\) late the same pointwise nonnegativity as before holds; if \(R\) is early, only \(c\) may be late. Consequently
+\[
+ \frac{Q_E}{3}\ge14+20h_R-3(h_c+h_v)\ge20h_R-1 .
+\]
+When \(r=0\) the listed terms exhaust the word, so the first displayed lower bound is exact. The only possible negative true exterior has \(h_R=0,\ h_c+h_v=5\), and there its exact original \(Q_E=-3\).
+
+### 2. Recover one true exterior witness, keeping the same lower law
+
+If any exterior point is incomparable with \(R\), all such points form an exterior ideal (none can be below the marked \(R\), and being above it would propagate upward). Fix one actual minimal point \(X\) of this ideal; it is also minimal in the whole exterior. Delete \(X\) and hold all other exterior names in a complete true order \(\tau\). Its actual reinsertion places form an initial interval \(0,\ldots,L\), clipped by its first genuine exterior successor or the actual end. Every earlier label at the terminal permitted position is truly incomparable to \(X\); charging \(R\) already gives \(L\le8\). At place 0, \(X\) does not wait for \(R\), so \(h_R\ge1\) there and the bound is at least 19 in units \(Q/3\). Every other place costs at most 1. Thus the full return of the same real label pays \(\ge19-L\ge11\) in each group, and every original word has a unique shortened word and return place. The sharper \(L\le6,7\) holds when \(D(X)=13,15\) with respect to \(H_6\), since \(X\) then misses respectively \(b,c,R\) or \(c,R\) in the head.
+
+### 3. Exact native entrance and whole eight-point original-law result
+
+For the matched phase-0 mode-0 sources, the genuine physical nine-mark ideal is
+\[
+(a,b,u,v,c,R,X,Y,T),\qquad(0,0,1,1,2,7,m,15,47),\quad m=13,15.
+\]
+The true private ideal \(P\setminus\uparrow a=\{b<c\}\) puts all exterior points above \(a\). To justify the other assumed support, suppose some exterior point of \(H_6\) lacks \(c\) and at least one of \(u,v\) in its true predecessor set. Take a minimal such point in the exterior; the set of violators is downward closed there, so all its actual predecessors are within \(H_6\). It belongs to the complete \(K_c\). If it does not wait for \(R\), its complete mask is at most 11, and would preempt the actual 13 or 15 in the prescribed canonical \(K_c\) prefix. If it waits for \(R\), then it waits for \(u\), so it misses \(v\) and its mask is at most 39, preempting the genuine 47 after the two independent roofs. The actual \(X,Y,T\) all wait for \(u,v\), so none can be this omitted name. This argument uses the true whole canonical \(K_c\), not its exhaustion at the nine labels.
+
+For each fixed true exterior word of \(H_8=H_6\cup\{X,Y\}\), keep the real \(T\) in that word. Insert \(Y\) into each legal position while leaving \(X\) temporarily erased. For each such actual word apply §2 to the one fixed \(X\parallel R\), whose complete predecessor set is 13 or 15 within \(H_6\). The resulting components are disjoint and exhaustive, including the lawful \(X,Y\) orders in a shared hole. No equality of their upper sets is imposed, and \(b\parallel X\) for \(m=13\) is not replaced by \(b<X\). This gives strict \(Q_E>0\) for every actual eight-point exterior. In particular the same fixed two genuine inverses are legal for the original full literals \(\texttt{012354678}\), \(\texttt{012354687}\), and \(\texttt{012354768}\); they are an alternative, not equality to those old scores.
+
+### 4. Reproducible true controls and scope
+
+For the two native physical heads append the same complete masks \((47,559,1855,3903,8063)\). Both models are true width-five D9, with strict original \(b\)-minority. Ideal recursion with fixed exterior order, independently cross-checked against recursion deleting actual maximal elements, gives:
+
+| \(m\) | \(Z\) | \(N(ba)\) | \(N(vu)\) | \(N(cR)\) | \(N(Xc)\) | \(19\delta(cR)+4\delta(Xc)\) | \(Q\) |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 13 |15702|4866|6069|5106|4680|−13944|4626|
+| 15 |15432|4866|5934|5052|4410|−14052|4464|
+
+In both, the genuine \(Y\) of mask 15 misses \(c,R,X\), so the old single-designated-roof gate does not hold. Each complete model has 144 actual six-point exterior words; exactly 36 are negative, all with \((h_a,h_b,h_u,h_v,h_c,h_R)=(0,0,0,0,5,0)\). Each such group gives \((Z_E,N_E(vu),N_E(cR))=(95,34,26)\), score −3. To reproduce, enumerate all actual linear orders of the exterior induced poset; in the full-ideal recursion allow each exterior addition only when it is the next fixed name of that order, accumulating the two hit counts. The new proof does not depend on any of these enumerations.
+
+With all exterior points above \(R\), the six-point equality \(Q_E=3(14-3(h_c+h_v))\) applies. For example append the absolute masks \((47,111,239,495,1007)\) directly to \(H_6\): there is a unique true exterior word, \(Z=95,N(ba)=30,\delta(vu)=7,\delta(cR)=-17\), so the complete \(Q=-3\) despite true D9 and strict \(b\)-minority. Another actual chain \((55,119,247,503,1015)\) gives \(h_c=0,h_v=5\), \(Z=85,N(ba)=35\), again \(Q=-3\); it is not a strict-minority example. Neither negative example refutes a balanced pair. Both mark the boundary of this fixed score without a witness.
+
+This paper argument is the six-head short algebra plus true witness reinsertion. It has no residual external cutoff grid. The native proof-grade crosswalk, when accepted, is separate from the mathematical arbitrary-witness extension; the distinct ord1107, a different roof entry, is not covered by that intake.
