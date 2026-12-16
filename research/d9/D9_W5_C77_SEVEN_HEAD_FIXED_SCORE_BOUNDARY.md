@@ -857,3 +857,123 @@ The frozen archive SHA-256 is \(\texttt{37ba683847007a7fe80a5682d079ccbccce82c16
 - \(\texttt{[family,key,sources]}\) SHA-256: \(\texttt{d087fcbf82b605bbcf786a23cc4008d8ba6289468e28e4fff990b83529284132}\).
 
 The type counts are \(14\) keys/\(21\) aliases for \(39\), and \(19\) keys/\(40\) aliases for \(55\), per width. This appendix records just the two new exact source transfers and the common entrance boundary; the separate 247 proof and subsequent scope are unchanged.
+
+## Dual-support C77 entrance: two fixed-score branches
+
+This is the independently reviewed **structured finite** replacement for the \(\{23,39\}\) boundary above. It is separate from the 39/55 paper replacement. In the physical source transfer there are **8 distinct keys / 11 full aliases per width**, disjoint from the 33-key slice. The two mathematical branches and the source bridge were checked independently. The tables below retain their finite proof dependencies.
+
+### 1. The nine-point branch: a true \(R\)-only child exists
+
+Let the seven-point restriction of the fixed original reference be \(a,b,u,v,R,T,S\). Use the nine marked labels \(a,b,u,v,R,T,S,E,H\) with complete strict predecessor masks
+\[
+(0,0,1,1,7,7,7,39,23).
+\]
+Thus \(D(E)=\{a,b,u,T\}\) and \(D(H)=\{a,b,u,R\}\). Assume that each point outside the nine marks is above at least one of \(v,R,T,S\), and that \(S\) has at most nine incomparable points. There is no further cap on \(v\), no private-successor count condition, and no bound on the size of the exterior. For \(Z=e(P)\) and \(\delta(p,q)=3N(p\prec q)-Z\), the conclusion is
+\[
+11\delta(u,b)+4\delta(T,R)+5\delta(S,T)+\delta(R,v)>0.
+\tag{C77.11}
+\]
+These are original fixed reverse comparisons, not a choice of a pair inside an exterior group.
+
+In every original extension cut just before the first strict \(S\)-successor, or at the end if none exists. Fix the prefix label set, the relative order of its exterior points and the complete suffix. The prefix label set is a true ideal. Each of its legal internal orders glues to that same suffix, preserving the first \(S\)-successor if any. The resulting groups partition the original extensions without reweighting.
+
+The prefix contains \(S\). Its marked part is an ideal \(K\) of the nine-point core; its exterior length is \(t\le4\) because \(S\) already misses \(v,R,T,E,H\). Regarded as a specified chain \(z_1,\ldots,z_t\), the prefix exterior requires accumulated marked supports \(D_1\subseteq\cdots\subseteq D_t\subseteq K\). These are marked ideals, omit \(S\), and intersect \(\{v,R,T\}\). Complete predecessor sets of the marks exclude exterior predecessors of marks. Accordingly the only constraints on inserting the specified exterior chain into a fixed legal \(K\)-word are these accumulated supports. The union over earlier exterior labels is exact: the earlier label must already have been inserted, so each of its marked requirements holds before the current one.
+
+For reproducibility, enumerate the ideals \(K\ni S\) and nested supports satisfying these conditions. In the fixed \(K\)-word, let \(L_j=\max_{x\in D_j}\operatorname{pos}(x)\), for slots \(0,\ldots,|K|\). With \(F_0(h)=1\), set \(F_j(h)=\sum_{i=L_j}^{h}F_{j-1}(i)\); this counts all nondecreasing choices of slots, including same-slot points in their fixed order. A marked comparison internal to the prefix is decided by that \(K\)-word. If just one endpoint is in the prefix its order relative to the other is fixed; if both are in the suffix, count no hit as a conservative lower bound. All four weights are positive. The independent count instead generates words in the poset on \(K,z_1,\ldots,z_t\), with predecessor requirements \(D_j\cup\{z_{j-1}\}\) for \(z_j\) (omit \(z_0\)); it keeps the same comparison rule. The two counts agree on these diagnostics, where minima are for the unnormalised integer score of one form:
+
+| \(t\) | Forms | Sum of word counts | Sum of scores | Minimum score |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 18 | 1,654 | 7,008 | 15 |
+| 1 | 117 | 64,592 | 201,657 | 63 |
+| 2 | 445 | 776,936 | 1,988,688 | 69 |
+| 3 | 1,268 | 5,551,850 | 12,551,622 | 75 |
+| 4 | 3,029 | 29,224,573 | 61,490,919 | 30 |
+| Total | 4,877 | 35,619,605 | 76,239,894 | 15 |
+
+In particular the groupwise lower bound is strictly positive, and summing gives (C77.11). Some legal numerical forms are relaxations, not additional physical posets. The minimum 15 is attained by the ten-point physical model above: take \((R,T,S)=(5,4,6)\) and suffix \(9,3,5,4,7,8\). Its three completions have centre vector \((0,-3,6,-3)\); both comparisons scored with their two endpoints in the suffix have zero actual hits here.
+
+### 2. The eight-point backup: no true \(R\)-only child is required
+
+Use the same seven labels and the single mark \(E\), of mask \(39\), with complete marked masks \((0,0,1,1,7,7,7,39)\). Assume the same exterior entrance, and \(\nu(S),\nu(v)\le9\). Put \(B_R=U(R)\setminus U(S)\).
+
+If \(|B_R|\le1\), the original pair \(S\prec R\) has probability at least \(1/3\). From \(R\prec S\), swap \(R,S\) if no \(R\)-only successor lies in the interval; otherwise rotate the unique \(g\) there via \(R,g,S\longmapsto S,R,g\). Shared complete predecessors make the early placement valid. Every strict successor of the unique \(g\) is a shared successor, so none lies before the old \(S\). The two maps are separately injective. This costs at most two preimages per \(S\prec R\) image.
+
+If \(|B_R|\ge2\), the same cut and exact insertion counts prove
+\[
+328\delta(u,b)+97\delta(T,R)+127\delta(S,T)+21\delta(R,v)>0.
+\tag{C77.12}
+\]
+Now \(S\) already misses four marks, so \(t\le5\). The exterior-support conditions are as above, with \(H\) absent. In addition, \(D_j\) must contain both \(v,R\) for \(j\ge4\). The mark \(v\) already has six marked incomparable points, giving at most three outside points that do not wait for \(v\). The actual \(|B_R|\ge2\) reserves two of the at most five \(S\)-incomparable exterior points for true successors of \(R\), even if they occur in the suffix; \(E\) itself is not a successor of \(R\). Thus at most three of the exterior prefix can fail to wait for \(R\). This proves the support rule without assuming that either of the two reserved labels actually occurs before the cut.
+
+The same two counting schemes give:
+
+| \(t\) | Forms | Sum of word counts | Sum of scores | Minimum score | Forms retaining no mask \(23\) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 12 | 538 | 77,658 | 408 | 12 |
+| 1 | 60 | 13,606 | 1,618,398 | 1,557 | 54 |
+| 2 | 190 | 117,738 | 12,753,807 | 1,695 | 172 |
+| 3 | 467 | 655,879 | 68,609,706 | 1,833 | 427 |
+| 4 | 478 | 1,474,504 | 125,741,208 | 5,598 | 433 |
+| 5 | 668 | 3,090,218 | 225,428,772 | 6 | 605 |
+| Total | 1,875 | 5,352,483 | 434,229,549 | 6 | 1,703 |
+
+When there is no complete \(D23\) outside point in the marked naming, any occurrence of cumulative \(23\) would force the first exterior point to have complete \(D23\): no smaller subset of \(23\) is a legal marked support meeting \(\{v,R,T\}\), and the first exterior point in the prefix has no earlier exterior predecessor. Thus 172 forms can be omitted in the no-\(H\) branch. The true minimum remains 6: \(K=127\), supports \((11,31,31,63,63)\) give 970 words and centre vector \((-4,-61,137,-484)\). With the complete eight-point masks above, append \(11,287,799,1855,3903,8063\) for width four or \(11,31,31,1855,3903,8063\) for width five. Both are D9, lack \(D23\), and have this group at exterior-prefix order \(8,9,10,11,12\), full suffix \(13,7\). Their full counts \((Z,N(b\prec a))\) are \((6622,1854)\) and \((27760,7840)\), respectively.
+
+### 3. What the four directions and the degree cap cannot lose
+
+Use physical core order \(a,b,u,v,T,R,S,E,H\) and complete physical masks \((0,0,1,1,7,7,7,23,39)\). The following complete models append five marked-by-index continuation labels \(9,\ldots,13\). Here \(P,Q,W\) are all width four, have maximum incomparability degree nine, satisfy the nine-point entrance and have 13 as the sole strict successor of \(S\).
+
+| Model | Complete appended masks | \(Z\) | \(N(b\prec a)\) |
+| --- | --- | ---: | ---: |
+| \(P\) | \(11,523,1547,3647,79\) | 216,816 | 61,172 |
+| \(Q\) | \(151,295,63,2111,79\) | 221,940 | 66,420 |
+| \(W\) | \(11,559,1583,3647,79\) | 143,004 | 40,498 |
+
+Fix the following five true groups of the nine-point cut. The full group data are given by the complement of the indicated suffix and the stated exterior-prefix order.
+
+| Group | Model | Exterior-prefix order | Complete suffix | Words | Hits \((ub,TR,ST,Rv)\) | Score (C77.11) |
+| --- | --- | --- | --- | ---: | --- | ---: |
+| \(A\) | \(P\) | \(9,10,11,12\) | \(13,7\) | 8,126 | \(2495,3042,3438,1107\) | 3,084 |
+| \(B\) | \(Q\) | \(10,11,12,9\) | \(13\) | 3,810 | \(1324,1290,980,2250\) | 612 |
+| \(C\) | \(W\) | \(9,10,11,12\) | \(13,7\) | 5,233 | \(1750,1360,2247,1107\) | 1,203 |
+| \(D\) | \(P\) | \(9,10,11\) | \(13,5,8,4,12,7\) | 53 | \(13,0,53,0\) | 111 |
+| \(E'\) | \(W\) | \(9,10,11,12\) | \(13\) | 28,197 | \(9492,10701,8829,6240\) | 666 |
+
+For the ten fixed seven-head inverse directions ordered as \((ub,TR,ST,vu,Rv,Tv,Sv,SR,ba,vb)\), use **actual** group comparison hits, even for pairs lying in the fixed suffix. The following nonnegative combinations of the five centred vectors have just the indicated positive coordinate:
+
+| Coefficients on \((A,B,C,D,E')\) | Positive coordinate | Value | Largest remaining coordinate |
+| --- | --- | ---: | ---: |
+| \((0,5,4,0,1)\) | \(ub\) | 1,157 | \(-28\) |
+| \((2,6,0,0,1)\) | \(TR\) | 6,266 | \(-31\) |
+| \((2,7,6,0,0)\) | \(ST\) | 7,334 | \(-46\) |
+| \((7,36,3,108,0)\) | \(Rv\) | 60,745 | \(-23\) |
+
+Any nonzero, fixed nonnegative price on the ten inverse directions that is nonnegative in every true group must therefore give each of the four named directions positive weight: omitting one makes the dot product with its row strictly negative. This does not preclude whole-law compensation, additional marked labels, or another partition.
+
+For the degree cap use the same physical nine-point core, now appending \(11,523,1547,3631,7727\) in model \(U\), and \(303,815,1839,3887,7999\) in model \(V\). Both are width four and only \(S\) reaches degree ten; all other degrees are at most nine. Their true counts \((Z,N(b\prec a))\) are \((83070,23370)\) and \((6106,1802)\). The **full** original centred vectors satisfy
+\[
+\delta_U+19\delta_V
+=(-415,-739,-4066,-889,-2371,-76522,-127345,-80218,-26260,-67369).
+\]
+Thus allowing degree ten at \(S\) precludes any uniform nonzero, nonnegative price on those ten seven-head directions, even with all true groups combined. It is not a counterexample to finding a balanced pair.
+
+### 4. Exact source scope and no grade change
+
+All eight native keys below are phase 0/mode 0. The physical canonical \(K_v\) rules are as in the preceding appendices, and need not exhaust \(K_v\) in mode 0. In each row, if some exterior point is not above any of \(v,R,T,S\), take a true minimal such point. It cannot have an unmarked predecessor (minimality and upward propagation), nor wait for the displayed exterior marks (which already wait for a root). Its complete predecessors are among \(a,b,u\). Its mask is at most 7, contradicting the actual physical \(23\) entry immediately after the seven physical head labels. This proof of the exterior entrance compares true physical names, not the numeric masks of a re-ordered reference.
+
+| Record | Complete alias group | Entry |
+| --- | --- | --- |
+| cid228 | r5, r7 | true \(H\) if present; eight-point backup or exchange otherwise |
+| cid499 | r10 | same split |
+| cid499 | r11 | same split |
+| cid499 | r1, r7 | forced \(H\) |
+| cid499 | r2, r6 | forced \(H\) |
+| cid499 | r3 | forced \(H\) |
+| cid499 | r8 | forced \(H\) |
+| cid499 | r9 | forced \(H\) |
+
+For the first three keys, the fixed \((R,T,S)\) and original words are those in the preceding appendix's four-reference table. \(E=\mathrm{raw}\,7\); a physical \(H\) must have mask \(39\) for cid228/r5 and \(71\) for the other three aliases. In cid499/r10,r11 the displayed physical mask \(39\) at raw 8 waits for \(S\), so raw 8 is not \(H\). If no \(H\) exists, (C77.3) also applies except possibly with a second \(T\)-only \(D23\) point in the physical naming: a true minimal violation would need to be \(R\)-only or \(T\)-only in the reference naming. For cid499 the second physical 23 contradicts the displayed canonical \(23,39\). For cid228 at width four two \(T\)-only children \(E,E_1\) would give the five-antichain \(v,R,S,E,E_1\). The remaining cid228 width-five case is genuinely possible, so the general backup is needed when its exchange condition is absent. For example, after the physical eight-point masks \((0,0,1,1,7,7,7,23)\), append \(23,47,47\) for r5 or \(23,79,79\) for r7; both examples have width five, maximum incomparability degree seven, \((Z,N(b\prec a))=(9520,2800)\), no \(H\), and \(N(S\prec R)=2716<Z/3\).
+
+For the five forced keys the complete physical start is \((0,0,1,1,7,7,7,23,39)\). For r1,r2,r3 use \((R,T,S)=(4,5,6)\), \((E,H)=(8,7)\). For r6,r7,r8,r9 use \((R,T,S)=(5,4,6)\), \((E,H)=(7,8)\). These roles preserve all four fixed inverse directions even when a displayed child intervenes in the reference. Under the same original role selection, the complete ten-point fixture in the preceding appendix has both residual supports \(23,39\) for all eight keys. Thus it defeats the 39/55 entrance (C77.3) for each of them. The independent comparison of normalised keys and all aliases also gives zero overlap with the frozen 33-key slice. The resulting mathematical union is \(33+8=41\) distinct keys per width, not a grade increment.
+
+The separate source reconciliation used the frozen [W4 source receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/edd8dd40926e6edf1af9c590f3c79091d655fb76/research/d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md#L32-L45) and [W5 source receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/edd8dd40926e6edf1af9c590f3c79091d655fb76/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L789-L873). It found prior paper acceptance for all eight width-four keys and seven of the width-five keys; that reconciliation did not establish the width-five cid228/r5+r7 key's own membership. No current grade is inferred for that key, and no grade or numerator is modified here. The two newer cross-group prices are not used in this appendix.
