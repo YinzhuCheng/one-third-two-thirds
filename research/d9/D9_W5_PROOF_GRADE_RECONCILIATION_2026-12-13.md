@@ -1382,3 +1382,13 @@ Independent source review reconstructed this width's admitted V311 Q8 98-key/126
 Exact transfer: **+1 paper key and +2 original aliases, F→P**; unclassified and denominator unchanged.
 
 **Current exact grades:** paper **128,786 / 129,695 (99.29912%)**, 231,588 aliases; structured finite **421 / 558**; unclassified **488 / 620**; total non-paper **909 / 1,178**. Denominator unchanged.
+
+### December 16 JST: width 5, SMALL four_chain model 3, two original scores (U → P)
+
+[Full independently audited paper replacement and source reading](https://github.com/YinzhuCheng/one-third-two-thirds/blob/faf998f056ead8c6742b61e4a04c20615990ad66/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L43-L121), blob `5c3d2305cfaef3fc8cc73425e80c99f28676b6af`. Frozen 085 original `two_min_private/READING.md` L3 and L24–30 give the complete minority ideal \(P\setminus\uparrow a=\{b,c,d,e\}\), a true four-chain, not just a printed subchain. The two genuine leaves satisfy \(D(u)=D(v)=\{a\}\); the displayed seven labels form an ideal and every true exterior point is above \(a\). The proof retains both literal scores on the original law: r1 uses the decreasing full-tuple reserve with observer multiplicities and r2 uses the shared-prefix gap sum. The old 5,250-profile verification is not a proof input. No additional width restriction is needed.
+
+Original SMALL metadata model 3, complete label order `auvbcde`, strict predecessor masks `(0,1,1,0,8,24,56)`, no phase/mode normalization. The two separate singleton aliases and canonical keys are `["small",["four_chain","cv+vu"]]`, raw `[[4,2,1],[2,1,1]]`, proving Pr(c≺v)+Pr(v≺u)≥2/3; and `["small",["four_chain","ba+vc"]]`, raw `[[3,0,1],[2,4,1]]`, proving Pr(b≺a)+Pr(v≺c)≥2/3. Read the pinned archive (`37ba6838…`, metadata `bbab5dbd…`) directly; the two full sources are disjoint from the previously admitted `small` paper and finite keys in this width, including model 5 and model 8. Joint tagged/source SHA-256 `8823204720bd07f87d2391602856b39026b6100eb082b72d2f6f80b57ad52d2a` / `ab14a9e904b0758cd53f2348b0662e50455c53b39182ac28200853b68162cc31`.
+
+Exact transfer: **+2 paper keys and +2 original aliases, U→P**. The accepted proof union increases by two; no existing structured-finite key changes grade. Only these two model-3 keys are added, not the later models or analogous fixed banks.
+
+**Current exact grades:** paper **128,788 / 129,695 (99.30067%)**, 231,590 aliases; structured finite **421 / 558**; unclassified **486 / 618**; total non-paper **907 / 1,176**. Denominator unchanged.
