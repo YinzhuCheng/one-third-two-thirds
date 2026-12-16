@@ -815,3 +815,45 @@ Without \(E\), take \(N=7-k\); its \(A_j\)'s are even larger than in the present
 The bounds are used only for the endpoints that can really occur; including a larger safe interval of \(b\) requires no new case enumeration. Thus the selected price is strictly positive groupwise, and the three ray prices are nonnegative. For a price satisfying all three strict rows, its expansion in the columns of \(V\) has positive coefficients; because the selected price is already strictly positive, no real group can have all three ray scores zero. The preceding three true boundary witnesses prove necessity. This is the same narrow cone assertion as before, for fixed directions and groupwise positivity, not optimality under true cross-group compensation.
 
 The first price row is now proved by the missing-root ratio, and the second and third by the two exact \(Q(k)\) endpoints. Only binomial identities, real insertions, and transparent finite substitutions in \(h\le3,\ k\le4\) are used. No 329-parameter scan is needed, so this is a **paper mathematical replacement** for the 39/55 slice. It does not change the separate 247 proof, the frozen 31/59 slice's scope, a live grade, or any numerator.
+
+## Source-only extension of the 39/55 paper slice: 33 native keys
+
+This appendix adds exactly the phase-0, mode-0 singleton aliases **cid500/r9** and **cid500/r10** to the frozen \(31\)-key/\(59\)-alias source slice, in each of the width-four and width-five catalogues. It changes the applicability of the paper replacement just proved, not its mathematics or any evidence grade. In particular these two native keys were already paper-accepted in both catalogues (frozen [W4 receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/45b258589737c7ba65c4955adc96c6a72f465423/research/d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md#L41-L42), [W5 receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/45b258589737c7ba65c4955adc96c6a72f465423/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L843-L845)). No native numerator changes. The historical 3,086-form count is not an additional dependency of the paper transfer.
+
+### The physical canonical comparison
+
+Both aliases have physical complete masks \((0,0,1,1,7,7,7,23,55)\). The original reference words are respectively \(\texttt{012364578}\) and \(\texttt{012364587}\). In both let \(R=\mathrm{raw}\,6,\ T=\mathrm{raw}\,4,\ S=\mathrm{raw}\,5,\ E=\mathrm{raw}\,7\). The eighth **physical** point \(E\) waits only for \(T\) of the three roots and has reference mask \(39\); the other displayed point, raw \(8\), waits for \(T,S\) and is removed by \(U(S)\). These assertions use complete strict predecessor sets.
+
+Consider a minimal point of the true remainder after removing the seven head labels and \(U(v)\cup U(S)\). Its full predecessor set lies in the head: a predecessor cannot lie in either removed strict upset unless the point itself lies in that upset. It cannot wait for \(v,S\). The following exclusions are in the actual canonical \(K_v=P\setminus U(v)\), with the prior-stage head fixed; they do not reorder either reference word.
+
+* If it waits for neither \(R\) nor \(T\), its physical support mask is at most \(7\). It can be put immediately after the seven head labels and preempts \(23\).
+* If a second point other than \(E\) waits for \(T\) only among the roots, its physical mask is \(23\). Place it immediately after \(E\), giving \(23,23\) instead of \(23,55\).
+* If it waits for \(R\) only among the roots, its physical mask is \(71\). In the comparison of legal **physical** names, exchange raw \(5\) and raw \(6\): their complete predecessor sets are both \(D7\). This leaves the first seven masks unchanged. Raw \(4\) stays in place, so \(E\) stays at physical position eight with mask \(23\). The point that waited for the old raw \(6\) now needs the bit at raw position \(5\) and has mask \(39\); all its real predecessors have already been listed. Put it ninth and extend this legal initial sequence over the whole true \(K_v\). The resulting \(23,39\) is lexicographically smaller than \(23,55\). This is a comparison of two legal numberings, not a claim that these roots have the same successors or that the swapped list is already canonical.
+
+Thus the displayed \(E\) is the only remaining minimum of reference support \(39\), and each other remaining minimum waits for both \(R,T\), so has reference support \(55\). Every outside point not above \(v,S\) is either one of these minima or above one of them. This gives exactly (C77.3). All original fixed reverse directions are retained. In the event order \((u\prec b,T\prec R,S\prec T,S\prec R)\), the zero-based colex indices are \((1,6,9,8)\) in **each** alias. This closes the source transfer for these two aliases without a new kernel or a change to the proof's score.
+
+### A true \(\{23,39\}\) boundary
+
+The complete physical mask string
+\[
+(0,0,1,1,7,7,7,23,39,71)
+\]
+gives a true model with no strict \(v\) successor, so \(K_v=P\). Its complete least physical mask string is exactly that displayed: the first two minima precede positive masks; among the two \(D1\) labels the one waited for by the three \(D7\) roots must receive physical position \(2\) rather than \(3\); all three roots come before any of their leaves; and the remaining single-root leaves are then ordered by the masks \(23,39,71\). Permuting the roots along with their leaves gives the same minimum string in six labelings. The max incomparability degree is \(8\) and the width is exactly four: \(\{v,\mathrm{raw}\,4,\mathrm{raw}\,5,\mathrm{raw}\,6\}\) is an antichain, and a four-chain cover is \((a,u,4,7),(b,5,8),(6,9),(v)\). Direct true-ideal counts are \(e(P)=2340\) and \(N(b\prec a)=720\), so the latter event has probability \(4/13<1/3\). An ordinal sum with a five-point antichain above this model gives exact width five, preserves the whole \(K_v\) and the pair probabilities, and keeps the maximum incomparability degree at most nine.
+
+| Frozen alias | Original word | Physical \((R,T,S)\) | Actual minima after removing the head and \(U(v)\cup U(S)\) |
+| --- | --- | --- | --- |
+| cid228/r5 | \(\texttt{01235476}\) | \((5,4,6)\) | raw \(7,8\) |
+| cid228/r7 | \(\texttt{01236475}\) | \((6,4,5)\) | raw \(7,9\) |
+| cid499/r10 | \(\texttt{012364578}\) | \((6,4,5)\) | raw \(7,9\) |
+| cid499/r11 | \(\texttt{012364587}\) | \((6,4,5)\) | raw \(7,9\) |
+
+In all four rows the two actual minima are respectively the \(T\)-only and \(R\)-only leaves. Ordering just the seven head labels by the reference gives the mask set \(\{23,39\}\); in the two shorter references an originally displayed \(E\) can precede \(S\), which does not change that ordering of the seven head labels. The \(R\)-only leaf violates (C77.3), so the existing entrance cannot be used. This is a boundary of the entrance hypotheses, not a counterexample to a full-law inequality or a claim that these models have no balanced pair.
+
+### Frozen provenance
+
+The frozen archive SHA-256 is \(\texttt{37ba683847007a7fe80a5682d079ccbccce82c1614487d4ebdd9bb672027cc0c}\); its \(\texttt{singleton\_two\_leaf/independent/packet.json}\) SHA-256 is \(\texttt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). The physical name rule is that archive's \(\texttt{singleton\_two\_leaf/independent/PROOF.md}\), lines 11–17. With numerical normalized-tuple sorting, compact JSON and one LF per row, the two width projections of this **33-key / 61-alias** slice have identical receipts:
+
+- \(\texttt{[family,key]}\) SHA-256: \(\texttt{2699ae7fac7d68aa50d1ed5b6893a5fb0e4fac3220f5664b86021ccdd6819f4b}\).
+- \(\texttt{[family,key,sources]}\) SHA-256: \(\texttt{d087fcbf82b605bbcf786a23cc4008d8ba6289468e28e4fff990b83529284132}\).
+
+The type counts are \(14\) keys/\(21\) aliases for \(39\), and \(19\) keys/\(40\) aliases for \(55\), per width. This appendix records just the two new exact source transfers and the common entrance boundary; the separate 247 proof and subsequent scope are unchanged.
