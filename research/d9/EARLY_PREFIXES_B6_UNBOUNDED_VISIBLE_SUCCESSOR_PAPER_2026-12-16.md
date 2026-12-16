@@ -2691,3 +2691,48 @@ K+\frac{45}{K}(R+2/3)+H+\frac{16}{3}
 The inverse exchange is unique across the two loss patterns. Donors have \(x\prec z\), so they are never losses. Remove their early blocks from the ordinary bound and count all \(r>J\) blocks exactly once. This partitions the original law. For example, L700 with a true external chain of head supports \(63^9,127\) has bottom prefix \(a,u,b,z,x\) with score sum 606 on 16 recoveries, versus prefix \(a,u,b,x,z\) with 1423 on 32; the ratio is \(2029/48\), not an equal average of the two means.
 
 The four immutable \((t,m,D)\) keys are pairwise distinct and absent from the prior \(408\) paper and \(29\) structured-finite obligations in the unrestricted 831-row source. Their local B.6 certificate dependencies are replaced by this independently reviewed paper argument, leaving **441/831 = 412 paper + 29 structured finite** in the unrestricted track. A.6, A.7, the original unrestricted A.9, and the perturbation remain inputs. There is no numerical claim about the old per-row sign calls; no common interpolating price for the two types is asserted. The D9-restricted track, native width ledgers, and the separate 105 candidates do not change.
+
+## §37. Eighteen three-predecessor heads: joint recovery and the side-label payment
+
+The exact [frozen source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) shows six actual labels of an \(m=7\) entry, with \(z=5,w=6,y=7\), \(y\) the genuine last minimum, \(S=D(w)\subseteq[4]\) of size three, and \(e\) the unique member of \([4]\setminus S\). These are actual labels, not a virtual zero. Use one of the following whole-poset branches:
+
+| Branch | Exact original lines | True condition | Fixed score beyond \(2f_y-1+46[y\prec w]\) |
+|---|---|---|---|
+| A |258,278,686,696,704,713,714,735,742| \(e\in D(z)\) | \(8[w\prec z]\) |
+| B |250,251,683,685,693,695,702,705,734| \(D(z)\subsetneq S\), \(S\setminus D(z)\) has unique maximum \(r\) | \(10[w\prec z]+2[z\prec r]+\tfrac{13}4[z\prec e]\) |
+
+The A.7 gap and general A.9 bound \(h_8\le9.79301\) give \(2h_y-1<16.102\) as in §36 (for seven points \(h_y\le7\)). All other terms are fixed original inverse directions, so A.6 at \(q_0=.333334\) gives upper bounds \(34.102036\) and \(36.5187075\), respectively. We prove the contrary lower bounds \(34.2,\ 36.53\), working under arbitrary true finite continuations without bounds on width or degree.
+
+Delete \(w,y\), fixing a full true bottom word. Let \(R\) be the last rank of a member of \(S\), \(q\) the rank of \(z\), and \(J\) the rank of the first true successor of \(y\) (or the real end hole). At \(w\)-insertion rank \(j\) the number of \(y\) restorations is \(J+[j\le J]\), since \(w\parallel y\). The ranks \(j>J\) score at least 47 individually. Let \(d>0\) be the number of legal ranks \(j=R+1,\ldots,R+d\) with \(j\le J\). Put \(K=J+1\) and \(g=(q-R)_+\). On these \(dK\) actual extensions, the mean score with price \(v\) for \(w\prec z\) and other last terms \(H\) is
+\[
+ K+\frac{46}{K}\bigl(R+(d+1)/2\bigr)+v\min(1,g/d)+H
+ \ge L_v(R,g,d)+H,\qquad
+ L_v=2\sqrt{46(R+(d+1)/2)}+v\min(1,g/d).
+\]
+The formula includes the two genuine orders in a shared hole. The lower bound increases in \(R,g\); for \(d\le g\) it increases in \(d\), and for \(d>g\) its derivative has the sign of \(d^2/\sqrt{R+(d+1)/2}-2vg/\sqrt{46}\). Compare the neighboring integers at the sign change and the first endpoint. In particular the minima of \(L_8(3,2,d),L_8(4,1,d)\) occur at \(d=1,2\), respectively, and exceed 35.129, 35.811. For \(L_{10}(3,2,d),L_{10}(3,1,d),L_{10}(4,1,d)\) use \(d=4,3,3\); the floors rounded downward are 36.811, 33.664, 36.559. These are fixed scalar inequalities, not scans over a continuation-size domain.
+
+### A. The true side point waits before \(z\)
+
+When \(q>R\), \(R=3\) implies \(e\) is after all of \(S\) but before \(z\), so \(g\ge2\); otherwise \(R\ge4,g\ge1\). When \(q<R\), the order \(e<z\) forces \(R\ge5\). The radical alone exceeds 34.2 for \(R\ge6\) or for \(R=5,d\ge2\). Only \(R=5,d=1,q<5\) remains, with the five named points filling the first five positions. Fix the actual order after deleting \(z\) from this prefix and fix the entire suffix. The last point of that four-name order is a member of \(S\). There are \(1\le p\le3\) true positions for \(z\) earlier than fifth, and there is also the legal fifth position. The former give one \(w\) hole each (rank 6); the latter gives two (5,6), with one \(w\prec z\) hit. The two true upper cutoffs and \(K\) do not change. The joint mean is bounded below by
+\[
+ 2\sqrt{46(6-1/(p+2))}+8/(p+2)
+ \ge 2\sqrt{46\cdot29/5}+8/5>34.268,
+\]
+since \(2\sqrt{46(6-t)}+8t\) increases on \(1/5\le t\le1/3\). The four-name order and full suffix determine the group; its fifth-position donor is not reused.
+
+### B. A unique last remaining predecessor
+
+When \(q>R\), use the three scalar cases above. In the \(R=3,g=1\) case in particular, all of \(S\) precede the fourth point \(z\), so \(z\prec e\) adds \(13/4\). When \(q<R\) the last predecessor of \(w\) must be \(r\), because all of \(D(z)\) precede \(z\) and \(r\) succeeds the other members of \(S\setminus D(z)\). Thus \(H\ge2\). If \(R\ge6\) or \(R=5,d\ge2\), the radical with that extra 2 exceeds 36.53. At \(R=4\), necessarily \(z\prec e\) and \(H=21/4\), so \(d\ge2\) is safe; the same \(H\) pays at \(R=5,d=1,z\prec e\). Only the next two classes remain.
+
+**I. \(R=4,d=1\).** The first four labels are exactly \(S,z\). If \(S\setminus D(z)=\{r\}\), exchange the adjacent \(z,r\). In the two other rows L683/685, name \(S=\{a,x,r\}\) with \(a<r,\ x<z\). Use respectively the distinct true correspondences \(axzr\to axrz,\ xazr\to xarz,\ xzar\to arxz\); the last is a legitimate whole-prefix reorder, not a swap that violates \(a<r\). The source and donor ranks are 5 and \((4,5)\), each with the original \(K\). Exactly one donor rank hits \(w\prec z\), the source earns 2 for \(z\prec r\), and all three ranks earn \(13/4\). The mean is at least \(2\sqrt{46\cdot14/3}+7.25>36.553\).
+
+**II. \(R=5,d=1,e\prec z\).** Put \(A_0=S\setminus\{r\}\). For the singleton-difference rows \(A_0=D(z)\). For L683/685, \(e\) waits for \(a\) and \(z\) waits for \(x\); thus \(e\prec z\) again forces \(A_0=\{a,x\}\) before \(z\). In L734, \(r<e\) makes this class empty. Fix the exact suffix after the five named points. Let \(n\) count legal early orders of \(A_0,e\) followed by \(z,r\). Swapping the adjacent \(z,r\) gives \(n\) first donors. Independently, each legal \(S\)-order followed by \(e,z\) gives a second donor. The two donor classes have distinct fourth labels \(r,e\); they are legal on these exact heads. In the source order 250,251,683,685,693,695,702,705,734 the pairs \((n,M)\) are \((1,2),(2,1),(3,3),(3,3),(3,3),(3,3),(2,3),(3,2),(0,\text{unused})\), by counting the two actual three-label orders. In particular \(M\ge n/2\), with equality at L251.
+
+The prefix sets are unchanged, so both upper cutoffs and \(K\) are shared. Source holes have ranks \((6)\), first donor \((5,6)\), second donor \((4,5,6)\). Their counts of \(w\prec z\) hits are \(0,1,2\); the only other reward is 2 on each source hole. Assign coefficients \(\alpha_i\in[0,1]\) to the **entire original score sums and counts** of the \(M\) second donors with \(\sum_i\alpha_i=n/2\). This is a linear bound, not a half-extension or an assumed equality of actual group sizes. The combined scores and masses give the mean bound
+\[
+ K+\frac{46}{K}\,\frac{49}{9}+\frac{44}{9}
+ \ge 2\sqrt{46\cdot49/9}+44/9=36.539762\ldots>36.53.
+\]
+All complementary \((1-\alpha_i)\) portions still receive the ordinary \(q>R\) bound. Classes I and II are disjoint by the observed order of \(e,z\); within a class the actual suffixes separate the groups. Once their early portions are assigned, every later hole keeps its independent positive bound. For L251 the full model with ten appended true chain supports \(63^9,127\) gives a two-bottom-word adjacent-swap mean \(36.29166\ldots\), below the original \(36.5187075\) upper threshold. The two source/donor pairs plus the single three-hole donor have mean \(5262/144\), validating why the extra term is needed.
+
+The independent frozen-source reconstruction found **28** matching semantic keys (actual six displayed labels and \(D(w)\subseteq[4]\) of size three) in the 831-key blob \(\texttt{5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae}\). Ten already had paper proofs: L288/765 in §33 and L257/263/264/277/285/711/741/760 in §34. The listed eighteen are the exact complement, with zero intersection against the prior \(412\) paper and \(29\) finite keys. The replacement is local to the listed terminals; original A.6/A.7/A.9 remain inputs and no old call count is asserted. A single-price claim relying only on the side-point probability remains open. Restricted D9, the separate 105 candidates, and native grade ledgers are unchanged. The unrestricted local checkpoint becomes **459/831 = 430 paper + 29 structured finite**.
