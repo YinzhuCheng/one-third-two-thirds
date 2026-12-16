@@ -317,3 +317,56 @@ Indeed, freeze all those additional points along with the previously frozen labe
 With mask \(247\) at \(X\), there is a stronger conclusion. A minimal extra label \(z\) (in the induced set of extra labels) either truly follows \(X\), or is available already at slot nine. In the latter case its predecessors lie among the first eight labels and cannot include \(v\); its mask is at most \(255-8=247\). The canonical minimum at slot nine forces this mask to be exactly \(247\), so \(z\) waits for \(E,r_1,r_2\) as well as \(r_0\). Repetition of a complete mask is legal; this does not imply \(X<z\). This checks the root hypothesis in a true canonical full \(K_v\) under the named head, not the exterior hypothesis on \(F\) or its minimal successors.
 
 Both extensions were independently checked. They are extensions of the original conditional annex, not proofs of the full native key, current alias membership, a live F/U grade, or any change to a D9 count. No original verifier is used.
+
+
+## Nonroof extension without a unique exterior minimum; short-chain switch
+
+Use the complete ten-point head \((a,b,u,v,r_0,r_1,r_2,E,X,F)\) with masks \((0,0,1,1,7,7,7,23,247,11)\). Remove \(a,b,u,v,r_0,r_1,r_2,F\), and call the entire remaining set \(W\) (so \(E,X\in W\)). Assume D9, every \(w\in W\) truly waits for \(b,u\), there is no point with complete predecessors \(\{a,b,u,v,F\}\) (mask \(527\)), and
+\[
+ |U(r_1)\setminus U(r_2)|\ge2.
+\]
+Then \(1/3<\Pr(u\prec b)<1/2\). This does not require \(F\) to be the unique exterior minimum, a two-root condition on its minimum successors, or any width bound.
+
+### The exact exterior-word score
+
+Fix one true exterior word \(\rho\) on \(W\), of length \(n\). Let \(p\le q\le s\) be the sorted one-based positions of the first actual successors of the three roots, and let \(k\) be the corresponding position for \(F\); use \(n+1\) when absent. For a list of positions let \(M(t_1,\ldots,t_d)=\prod_{\ell=1}^d(t_{(\ell)}+\ell-1)\), with the arguments sorted in the product. The **integer contribution of this actual word** is
+\[
+ 3N_\rho(u\prec b)-Z_\rho=M(p,q,s,k)-3M(p,q,s).
+\tag{C77.1}
+\]
+
+For the integral, hold \(\rho\)'s coordinates fixed and write \(R_i,T,V\) for the resulting exterior upper bounds on \(r_i,F,v\), or 1 when absent. For \(m=\max(u,b)\), all fixed coordinates, and hence all these bounds, are at least \(m\). The root-length product is \(\prod_i(R_i-m)\). At \(F\ge m\), writing \(t=\min(F,V)\), the two remaining densities (in orders \(u<b\), \(b<u\) of the coordinates, respectively) are \(m^2t/2-m^3/6\) and \(m^2t-m^3/2\). Twice the first minus the second is \(m^3/6\); the first minus the second is at most \(-m^3/6\). At \(F<m\), only the second order contributes, with density \(F^3/2\), because \(V\ge m\). Integration over \(F\) therefore both eliminates the extra \(v\) cutoff in the score and gives a strict upper endpoint \(1/2\) by the same fibres. The score kernel, before integrating over \(m\) and the exterior, is
+\[
+ \frac{m^3}{24}(4T-7m)\prod_i(R_i-m).
+\]
+Write the exterior coordinates as \(m+(1-m)t_j\) in their fixed order. The uniform-order moment for a product of \(d\) of the \(t_j\) (allow repeats and \(t_{n+1}=1\)) is \(M/[(n+1)\cdots(n+d)]\); this follows by conditioning on the largest indexed coordinate and applying its Beta moments inductively. Multiplying the true simplex volume by \((n+8)!\) returns the number of original words. The two coefficients of \(M\) are exactly \((n+8)!\mathrm B(4,n+5)/(6(n+4)!)=1\) and \(-(n+8)!\mathrm B(5,n+4)/(8(n+3)!)=-3\), giving (C77.1). In particular \(p=k=1\) gives \(6-s(q-1)\), which can be negative.
+
+### Real recovery of \(E,X\)
+
+Erase \(E,X\) from \(\rho\) and fix the retained word. Insert \(E,X\) after \(i,j\) retained labels, respectively. Their complete relations within \(W\) give exactly \(0\le j\le J,\ 0\le i\le\min(j,I)\), with \(E\) first if they share a hole. D9 gives \(I\le5,\ J\le7\): \(E\) is already incomparable with \(v,F,r_1,r_2\), and \(X\) with \(v,F\). Let \(\alpha\) be the first successor position of \(r_0\) in the retained word and \(\beta\le\gamma\) the sorted first successor positions of \(r_1,r_2\). The latter roots already miss \(v,F,E\) and their two fellow roots, so \(\gamma\le5\). If \(\beta>3\), both also miss the first three retained labels, leaving \(r_2\) room for at most one more incomparable; this contradicts that it misses at least two successors of \(r_1\). Thus \(\beta\le3\).
+
+If the first retained label does not follow \(F\) (including an empty retained word), then \(k\ge2\). All three full cutoffs are at most six, from the \(E\) cutoff for \(r_0\) and the D9 incomparable count for the other roots. The ratio \(M(p,q,s,k)/M(p,q,s)\) is at least \(2(7/6)(8/7)(9/8)=3\) when \(p\ge2\), by monotonicity in the extra cutoff and the formula at \(k=2\). When \(p=1\), inserting a cutoff \(k\ge2\) gives a ratio strictly larger than 3. In particular the configuration \(i=j=0\) gives strict positivity. If the first retained label truly follows \(F\), it must wait for a root: a first retained label that did not could not wait for \(E\) or \(X\) either, so its complete predecessors would be precisely the excluded mask \(527\). Therefore \(\alpha=1\) or \(\beta=1\).
+
+In this second case \(j=0\) contributes \(36\). For \(j\ge1\) let \(C=\min(\gamma+1,j+2)\). When \(i=0\), \(E\) is first and the retained label is second, so \(p=1,k=2\); when \(i\ge1\), \(p=k=1\) and use \(6-s(q-1)\).
+
+- If \(\alpha=1,\ \beta=2\), the \(i=0\) contribution is \(3(C+7)\). For \(i\ge1\), the two other cutoffs are at most \(3,C\), so each contribution is at least \(6-2C\) (at most five such \(i\)). The lower sum \(51-7C\) is positive.
+- If \(\alpha=1,\ \beta=3\), put \(B=\min(4,j+2)\). The \(i=0\) contribution is \(3(B+C+4)\). There are at most two later contributions bounded below by \(6-3C\) and at most three bounded below by \(6-2C\), since the \(\beta\)-cutoff drops to at most 3 when \(i\ge3\). The total is at least \(3B+42-9C\ge0\): for \(j\ge2\), \(B=4,C\le6\); for \(j=1\), \(C\le3\).
+- If \(\beta=1\), the \(i=0\) contribution is \(3(C+6)\). The other two cutoffs at each \(i\ge1\) are \(x=\min(\alpha,i+1)\) and \(y=\min(\gamma+[\gamma>i],j+2)\). Regardless of their relative order, \(\max(x,y)(\min(x,y)-1)\le(x-1)y\le iC\). The first four \(i\)'s have cumulative deficit at most \(\sum_{i=1}^4(iC-6)_+\le6C\) (since \(C\le6\)); the fifth, if present, has \(x\le6,y\le5\), thus deficit at most 18. Consequently rows \(j\le4\) are nonnegative, with \(j=1\) at least \(24\). If any of \(j=5,6,7\) is present, rows \(j=0,1\) both exist, and their at least \(60\) strictly exceeds the later deficits, at most \(54\).
+
+These estimates debit only the possible negative part when an insertion is absent. They prove strict positivity for every complete retained group, not every ungrouped exterior word. Equation (C77.1) adds the original integer contributions without replacing the projection law by a uniform law. Together with the strict fibrewise upper endpoint this proves the claim. No integer sign table is needed.
+
+### True checks and a separate fixed short-chain comparison
+
+The following tails are complete strict predecessor masks appended to the same ten masks. Counts were checked by original order-ideal counting and, for the score, true exterior-word moments. All three are width five with maximum incomparable degree nine; their roles below concern the conditional assertion, not the entire key.
+
+| Additional masks | \(Z\) | \(N(b\prec a)\) | \(N(u\prec b)\) | \(3N(u\prec b)-Z\) | Negative exterior words |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \(559,1583,63,95,111\) | 1177560 | 337620 | 403560 | 33120 | 48 |
+| \(543,543,3615,7711,15999\) | 67660 | 18932 | 22540 | \(-40\) | 28 |
+| \(527,1551,559,575,607\) | 1276007 | 358951 | 424013 | \(-3968\) | 408 |
+
+The first meets the new conditions despite having multiple exterior minima and real negative words. The second has no root difference (\(r_1,r_2\) are true twins), so it diagnoses the use of the directional root condition. The last has the genuine short-chain obstruction and fails this fixed \(u,b\) comparison, not the original reference scoring: the two frozen five-term scores in the last example are \(1126830,1681893\) for the two original references, both positive.
+
+For that last example name the added points \(G,L,H,J,K\) in the displayed order and put \(C=\{a,b,u,v,F\}\). Then \(D(G)=C,\ D(L)=C\cup\{G\},\ U(G)=\{L\},\ U(L)=\varnothing\). The complete private predecessor sets over \(C\) of \(H,J,K\) are respectively \(\{r_1\},\{r_0,r_1\},\{r_0,r_2\}\); each of these three points has empty strict successor set. The extra predecessors' external predecessors are in \(C\). Hence the earlier signed lemma A applies with its \(Y=G,\ g=L\) and its \(H\) given any of these three labels. A fixed choice is \((L,H)\), with \(\Pr(L\prec H)\in(1/3,1/2]\) and exact numerator \(504394\). The other two counts are \(532098,561865\) (upper bound \(3/5\) each). Here \(U(v)=\{F,G,L,H,J,K\}\), so the physical \(K_v\) is exactly the nine displayed native labels, with the same two reference aliases; the true directional root difference has size two in one direction but only one in the other. The switch to A does not depend on that direction.
+
+The exterior-word proof and the short-chain application were independently reviewed separately. Neither gives all mask-527 continuations, a full native key, a current F/U receipt, or a change in a proof-grade count; no old verifier is used.
