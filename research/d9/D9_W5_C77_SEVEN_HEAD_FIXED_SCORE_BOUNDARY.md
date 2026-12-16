@@ -623,3 +623,33 @@ For **W4**, the [frozen grade ledger](https://github.com/YinzhuCheng/one-third-t
 The remaining **25 W4 keys / 50 aliases and 18 W5 keys / 32 aliases lack a verified per-key grading result in this check**. They are not known to be uncovered, F, or U on that account. No grade or numerator is changed.
 
 The [historic 702/834 receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/45b258589737c7ba65c4955adc96c6a72f465423/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L72-L80) records a disjoint residual union of 693 keys / 927 aliases, but this check has the summaries, not the original member files. A proposed auditable substitute is a 326-byte membership bitmap in a specified order of the 2,608 normalized W5 v-first keys. With the frozen ordering and alias expansion, it would reconstruct the historical union and permit checking its count and union digest (or two separate bitmaps to check the two published batch digests). No such bitmap is supplied here, and any recovered historic membership still needs comparison with the later P acceptances.
+
+
+### Five additional source transfers of the same 39/55 theorem
+
+The already archived [26-key scope and proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/45b258589737c7ba65c4955adc96c6a72f465423/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L476) is unchanged, as is the preceding [positive P overlap check](https://github.com/YinzhuCheng/one-third-two-thirds/blob/780c180d5ccb8bed08a307631da7299fbba39b61/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L619). A separate complete source check and independent review of the real entry give **five more normalized keys with seven complete original aliases**, the same set in W4 and W5. These are transfers to the original **3,086-form** structured finite theorem, not a new arithmetic proof or compression of that kernel.
+
+All the entries below are original v-first phase 0, with code \((0,0,1,1,7,7,7)\) through the first seven physical labels. Each line is one distinct normalized key. In the last column the suffix is the final portion of the raw complete mask string **after encoding by the original reference**; it is not used in place of the physical code in the entry argument.
+
+| Original key's complete alias group | Literal reference(s) | Mode | Physical tail | Reference-encoded tail |
+| --- | --- | ---: | --- | --- |
+| cid500/r6 | `012354678` | 0 | \(23,55\) | \(7,39,55\) |
+| cid500/r7 | `012354687` | 0 | \(23,55\) | \(7,55,39\) |
+| cid500/r8 | `012354867` | 0 | \(23,55\) | \(55,7,39\) |
+| cid509/r1,r2 | `012345678`, `012354678` | 1 | \(55,183\) | \(7,55,183\) |
+| cid510/r1,r2 | `012345678`, `012354678` | 1 | \(55,247\) | \(7,55,247\) |
+
+For cid500 in all three references \((R,T,S)=(\mathrm{raw}5,\mathrm{raw}4,\mathrm{raw}6)\), and the physical \(E=\mathrm{raw}7\) with \(D23\) has the theorem's reference type \(39\). A real minimal unmarked point violating (C77.3) could only wait for \(a,b,u\) and at most one of \(R,T\). Its physical mask is at most \(7+\max(2^5,2^4)=39\). It would preempt the actual ninth mask \(55\) in a topological numbering preserving the first eight identities, contrary to the frozen phase's complete canonical numbering. In r8 the actual ninth label precedes \(S\) in the **reference**, which does not change the physical comparison of mask strings.
+
+For cid509/510 the reference root tuples are \((4,5,6)\) and \((5,4,6)\); \(E\) has type \(55\). The mode-1 actual \(v\)-exhaustion condition is used only for labels **outside the nine already shown**, all truly above \(v\). The displayed ninth label \(X\) in cid509 has mask \(183\), so it truly waits for \(E,R,T\) but does not wait for \(v\) or \(S\). It satisfies (C77.3) and can belong to the exterior chain of a prefix before the first \(S\)-successor. The \(X\) of cid510 has mask \(247\) and truly waits for \(S\) as well as \(E,R,T\); it cannot be in that prefix. Both situations already lie in the original theorem's domain. The frozen mode semantics and physical canonical policy are the same ones cited in the previous section, not inferences from a local deadline.
+
+The directions \((u\prec b,T\prec R,S\prec T,S\prec R)\) are complete true incomparable inverses of every listed original reference; the last is included for the single-private-root outlet. In the frozen original colex numbering the tuple is \((1,6,8,9)\) for each cid500 alias and for r2 of cid509/510; it is \((1,6,9,8)\) for r1 of cid509/510. Thus the source match uses actual fixed directions rather than a rearranged original-score claim.
+
+The original `[family,key]` and `[family,key,sources]` serializations (sorted numerical key, compact JSON, one LF per line, original source order) give the following digests for the **combined 31-key, 59-alias slice**:
+- Tagged key SHA-256: `128fbe5f0a501af8d5b00834995a2ce4d2b872dfe5494889286e5f3bc4a15add`.
+- Complete alias SHA-256: `17c8e7c5ef668220a47016c713a28595de1a285f2b348a90bfc3150a76198ce5`.
+- Complete alias grouping of the five added keys alone: `53bf8e38f539e0cb47ccbc5ac8c139ae74b8c4e6c00da3ac9e6dba34f47e8de1`.
+
+The combined split is 12 keys / 19 aliases for \(39\) and 19 keys / 40 aliases for \(55\), in either width. The original proof-status audit above stays a check of its original 26-key slice; no separate live grade or net increment is claimed for these five transfers.
+
+**A further sufficient source geometry, not an exhaustive search.** Keep the actual seven-name head and remove it and \(U(v)\cup U(S)\). If the remaining induced order is nonempty and all its minimal elements have full predecessor masks \(39\) or \(55\) in the fixed reference root order, with at most one \(39\), take that unique \(39\) as \(E\) if present, and otherwise any one of the \(55\)'s. Each remaining point either truly follows \(E\), is \(E\), or is at or above another such minimum, which waits for \(R,T\). Points removed through either upper set already satisfy (C77.3). This is a sufficient geometric entry to the same theorem, not a claim that all matching native records have been found, and it adds no graded keys.
