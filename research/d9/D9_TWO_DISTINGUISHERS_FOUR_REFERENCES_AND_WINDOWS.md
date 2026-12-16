@@ -123,3 +123,69 @@ has \(Z=7390\) and hits \(N(ba),N(ub),N(cw)=(2255,3074,2698)\), hence score 2536
 Each literal has \(b\prec u\) and \(w\prec c\). The common new inverse bank is exactly the old one only for TWO r6 and ONE r2. TWO has physical source order \(\mathtt{auvbcdwx}\) and masks \((0,1,1,0,8,24,3,3)\); ONE uses \(\mathtt{auvbcdw}\) with the final 3 deleted. The two minimal distinguishers \(w,x\) in TWO are selected actual labels, not an assumption that there are exactly two in the full poset. The historical model counts 5,900 and 3,780 are shared profile counts, not proof parameters or new catalogue counts.
 
 Frozen source: 085 SMALL metadata SHA-256 `bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4`, models 8 (TWO) and 7 (ONE) and the row numbers above; eight-tag and complete-source sorted JSONL SHA-256 respectively `b115edaef25b1c21218d43d37ebde316e619f0d6632b0a76e5524161a6b125de` and `3fa1ac1718d17804d1f33aaf9f885914f18e742be6992ba192b977273788be83`. Each tag serializes the SMALL model and literal; complete-source rows retain physical labels, masks, old score triples and historical profile count. This adds no grade or rate entry; source admission is separate.
+
+## TWO and ONE: a seven-point finite certificate for three further references
+
+This second result has a different score and a different projection. It is **structured finite**: the explicit integer check below is part of the proof. It neither uses the old eight-point scores nor extends the preceding paper proof to a different bank.
+
+### Fixed real exterior and a single replacement bank
+
+In TWO retain the genuine lower ideal \(H=(a,b,u,v,c,d,x)\), with complete masks
+\[
+ (0,0,1,1,2,18,5).
+\]
+It consists of the arms \(a<u<x,\ a<v\) and the entire private chain \(b<c<d\). Keep \(w\) in the full original exterior word. In ONE the unique selected original \(w\) is the last label of \(H\); it plays the role named \(x\) in the counting formulas, with the same complete predecessors \(\{a,u\}\). This is a change of notation, not a replacement of a label in an original word. In particular the proof never swaps \(w,x\) across fixed exterior words in TWO, even if an instance makes them true twins.
+
+Use the fixed inverse directions \(v\prec u,\ c\prec v,\ x\prec d\) and define
+\[
+ Q_B(E)=3\bigl(N_E(vu)+N_E(cv)+N_E(xd)-N_E\bigr)
+\]
+on the original legal completions of a single full exterior word \(E\). Each direction is genuinely incomparable. All exterior points truly follow \(a\). For the actual gaps defined above write \(h=(h_a,h_b,h_u,h_v,h_c,h_d,h_x)\). Complete successor nesting and the D9 budgets give
+\[
+ h_a=0,\qquad 0\le h_b\le h_c\le h_d\le5,\qquad
+ 0\le h_u\le h_x\le5,\qquad 0\le h_v\le4.
+ \tag{B}
+\]
+Indeed, the private-chain labels and \(x\) each already use four incomparable labels within \(H\), and \(v\) uses five. Counting the actual initial exterior labels before the corresponding first true successor is therefore valid even when the exterior word is not a chain in the poset. These bounds cover every original exterior word; a formal vector satisfying (B) need not itself occur in the native model. There are \(\binom83\binom72\cdot5=5{,}880\) vectors in this conservative domain.
+
+### Two exact recurrences and their common certificate
+
+Erase \(x\) temporarily. A six-label backbone now includes an ordered placement of the six retained labels among the exterior labels. Let \(t=h_x\), \(p_u,p_d\) the one-based positions of \(u,d\) in this backbone, and \(m_t\) the number of actual vacant positions after \(u\) and before the first exterior successor of \(x\). This includes all distinct legal same-gap positions, not only their exterior gap index. The \(x\prec d\) positions are the first \(\min(m_t,B)\) positions, where \(B=(p_d-p_u)_+\); if \(d\prec u\) this number is zero. Thus the exact contribution to \(Q_B/3\) is
+\[
+ q_t=\min(m_t,B)+\epsilon m_t,\qquad
+ \epsilon=[v\prec u]+[c\prec v]-1.
+ \tag{C}
+\]
+The backbone contributes exactly \(m_t\) original words. For a bare six-label word with weakly increasing gap sequence \(g\), the backbone position of its \(k\)-th label is \(k+g_k\). Consequently \(m_t=t+\#\{k:g_k\le t\}-p_u+1\), since the last valid insertion follows precisely that exterior prefix and its core positions. The genuine constraint \(g_u\le h_u\le t\) ensures the formula is nonnegative. Formula (C) applies before any normalization. It accounts for every reconstructed word exactly once.
+
+For an independent integer count, use the ideal state \((j,I)\), with \(j\) fixed exterior labels already passed and \(I\subseteq H\) the true core labels already placed. Let \(L=\max h_y\); the exterior suffix after the relevant gaps is deterministic and contributes no further multiplicity. From a state carry \(Z\), the number of paths to it, and \(S\), the sum of all three hit counters over those paths. Put \(Z(0,\varnothing)=1\) and \(S(0,\varnothing)=0\). Forward updates, using \(d_i\) for the complete core predecessor mask of \(i\), are:
+
+~~~text
+for j = 0..L:
+  for I in increasing binary-mask order:
+    if j < L and every i with h[i] == j belongs to I:
+      add (Z,S) at (j,I) to (j+1,I)
+    for i outside I with d_i subset I and j <= h[i]:
+      k = number of pairs (first,second) in [(v,u),(c,v),(x,d)]
+          with second == i and first in I
+      add (Z,S + k*Z) at (j,I) to (j,I ∪ {i})
+return Z, 3*(S-Z) at (L,H)
+~~~
+
+The second procedure takes each of the 40 bare six-label words and all of its weakly increasing gap strings respecting the six caps. For each such string add \(m_t\) to the count and \(3q_t\) to its unnormalized score. No exterior order can be chosen or reweighted by either procedure. The two counts agree for all \(5{,}880\) vectors:
+
+| Maximum cap | 0 | 1 | 2 | 3 | 4 | 5 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Vectors checked | 1 | 23 | 156 | 620 | 1,825 | 3,255 |
+
+The all-vector diagnostic sums are \(26{,}705{,}500\) completions and \(36{,}637{,}728\) score units. In the relaxed integer domain the minimum score is **150**, attained only at \(h=(0,0,0,0,0,0,0)\), with \(N_E=105\) and sum of the three hit counts 155. These all-vector sums are reproducibility checks, **not** probabilities for any poset. Actual exterior words are added with their original completion counts. Hence the three fixed inverse probabilities have sum strictly greater than one in the original complete law, excluding a majority reference orienting all three oppositely.
+
+### Native source closure
+
+| Frozen source row (one-based) | Literal reference | Original inverse bank |
+| --- | --- | --- |
+| TWO model 8, r9 (metadata L780) | abuvcwdx | \(cv+xd\) |
+| TWO model 8, r10 (L795) | abuvcdwx | \(cv+xw+wd\) |
+| ONE model 7, r3 (L572) | abuvcdw | \(vu+cv+wd\) |
+
+Both TWO literals order \(u\prec v\prec c\) and \(d\prec x\), making all three replacement directions legitimate inverses. For ONE, \(x\) in (B)–(C) is the original \(w\), so the old and new banks coincide after the notational change. Neither original TWO score is claimed identical to the new score. These two TWO rows and one ONE row are disjoint from the eight in the preceding section and from TWO r7 and r8. Their three-tag sorted JSONL SHA-256 is `f8ad56134dac84034b329e307d2458f4674d89a8628ba6d4840bb7c0c185cfde` and complete-source SHA-256 is `dc9fd85a3b3ca975351136149f216f48fbe3d093c6a01e6ab6a1b5579737117f` (same 085 metadata and serialization above). The historical counts 5,900 and 3,780 are respectively the old TWO and ONE model profile counts, not additional obligations or this new kernel's cardinality. No claim about caps above (B), the status of an original window chart, or any live grade or rate follows from this certificate alone.
