@@ -2774,3 +2774,77 @@ In the remaining case \(R=4,q<4\), precisely the four actual labels occupy the f
 Distinct full suffixes give disjoint groups. Donor early holes are charged only once and every late hole retains its separate positive bound. The **uniform** minimum is attained: L662 with a true exterior chain of head supports \(31^8,63\), each point also waiting for all earlier exterior points, gives \(K=14,\rho=3/2\) for the single joint group, with 112 original words and \(2\sum Q=7237\). We do not register separate per-head sharp bounds or further conjectural heads.
 
 Independent frozen-source review matched all four distinct semantic \((t,m,D)\) keys and found no overlap with the 459 already accepted; they are exactly four new local paper replacements. **Unrestricted B.6: 463/831 = 434 paper + 29 structured finite.** No historical per-terminal sign-call count is asserted. The D9-limited track, native width ledgers and the separate 105 candidates are unchanged.
+
+## §39. Six terminals with a complete union of the two true predecessor sets
+
+The exact [frozen terminal source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) gives the following semantic keys. In the first five, the true labels are \(a,x,u,z,w,y\); in the last, \(z,w,y\) are physical labels 5,6,7. In all cases \(y\) is the true last minimum.
+
+| One-based row | \(t,m\) | Frozen \(D\) |
+|---|---|---|
+|194|\(2,6\)|\((0,1,1,3,5,0)\)|
+|199|\(2,6\)|\((0,1,1,5,3,0)\)|
+|661|\(3,6\)|\((0,0,1,3,5,0)\)|
+|667|\(3,6\)|\((0,0,1,5,3,0)\)|
+|653|\(3,6\)|\((0,0,1,2,5,0)\)|
+|712|\(3,7\)|\((0,0,1,1,7,9)\)|
+
+In L712, the displayed six-mask tuple is the whole frozen source key. The zero for the genuine physical minimum \(y\) is added only when drawing the seven-label head, not to the source key.
+
+Set \(Q=2f_y-1+43.5[y\prec w]+10.5[w\prec z]\), the common comparison score also used in §38, not the author's historical sparse scoring coefficients. A.6 at \(q_0=.333334\), A.7 and unrestricted A.9 imply \(\mathbb E Q<32.273414\) for \(m=6\), as in §38. L653 adds \(2[x\prec a]\), so its corresponding upper cap is \(32.940082\). For L712 use 12 in place of 10.5, and the true \(m=7\) cap \(2h_y-1<16.102\) from §36, so its upper cap is \(34.602037\). All comparisons are actual fixed inverse directions. The local inequalities below use no width/degree or continuation-size limit.
+
+### Recovery on a fixed real exterior word
+
+Fix the actual order of all exterior labels and delete \(y\) alone. In a legal bottom word let \(j\) be the actual rank of \(w\), and \(K\) the rank of the first true \(y\)-successor (or the real end hole). It has \(K\) restorations, an absolute-rank sum \(\sum(2f_y-1)=K^2\), and \(\min(j,K)\) hits of \(y\prec w\); \(w\prec z\) and the optional early direction are constant across these restores. Hence the mean for \(Q\) is
+\[
+ K+43.5\min(j,K)/K+10.5[w\prec z].
+\]
+When \(j>K\) it is at least \(44.5\). In the first five rows, \(w\prec z\) implies \(j\ge3\) from \(D(w)\), giving at least \(2\sqrt{43.5\cdot3}+10.5>33.34\) for \(j\le K\). If \(z\prec w\), since \(D(z)\cup D(w)=[3]\) all five core labels are complete at \(w\). Thus if two or more exterior labels precede \(w\), \(j\ge7\) and the radical bound exceeds \(34.89\). Only \(z\prec w\) with zero or one exterior label before \(w\) may need joint payment.
+
+Let \(e\) be the first actual exterior point when present. If \(e>y\), any potentially bad word with \(e\prec w\) has \(j>K\) and is already safe. There are no true \(y\)-successors in the core. In the joint groups below, either all core labels are completed before \(e\), or the core together with \(e\) is completed before the next exterior label. If \(e\not>y\), its movement within this block leaves the rank of the first \(y\)-successor (or the end hole) unchanged. The entire block therefore uses the original common \(K\); when \(e>y\), the untouched all-core-before-\(e\) group has exactly \(K=6\).
+
+In the bare core with all five labels before \(e\), let \(N\) be the number of orders, \(T\) their \(w\)-ranks summed, \(V\) their \(w\prec z\) hits, and \(M\) the sum of \(5-f_z\) over the core words ending in \(w\). A removed first exterior point required to wait for \(z\) has at most \(5-f_z\) places to return before \(w\) in each such word. The direct short core counts are
+\[
+\begin{array}{c|rrrr}
+ &N&T&V&M\\\hline
+194,199&6&26&3&4\\
+661&9&40&4&7\\
+667&9&38&5&5\\
+653&10&45&4&10
+\end{array}
+\]
+These counts use the legal five-label prefixes only (e.g. L194: \(12345,12354,12435,13245,13254,13524\)); they are not tests on exterior words.
+
+If \(e\) actually waits for \(z\) but not \(w\) or \(y\), each bad word \(z\prec e\prec w\) projects on deleting \(e\) to a core word ending in \(w\). Its \(w\)-rank is 6. The additional number of such words is the true \(p\), with \(0\le p\le M\), never necessarily \(M\) if \(e\) also waits for other core labels. The combined mean of the bare and added groups is
+\[
+ K+\frac{43.5(T+6p)}{(N+p)K}+\frac{10.5V}{N+p}.
+\]
+Its minimum at fixed \(K\) is at one of the two endpoints because it is fractional linear in \(p\). If \(e\) waits for \(w\), there is no early loss; similarly the empty exterior needs only the bare group.
+
+If \(e\) waits for neither \(z\) nor \(w\) nor \(y\), use a disjoint payment. Among bad words with one exterior point before \(w\), fix the order of \(a,x,u,e\) after deleting \(z\), and keep the remaining real exterior suffix. Move \(z\) immediately after \(w\). This is legal: \(e,w\) do not wait for \(z\) and its genuine predecessors are already present. The \(p'\) loss positions for \(z\) have \(w\)-rank 6; the single donor has rank 5 and the \(w\prec z\) reward. Here \(1\le p'\le3\) with two predecessors of \(z\), or \(1\le p'\le4\) on L653. At the same \(K\) their true joint mean is
+\[
+ K+\frac{43.5(6p'+5)}{(p'+1)K}+\frac{10.5}{p'+1}.
+\]
+This exceeds \(33.56\) for \(p'\le3\), and \(33.03\) for \(p'\le4\), since the averaged rank is at least \(5.5\). The donor has \(e\) before the last core point, so it never lies in the no-early-exterior block. Its four-label order and actual suffix are unique. Remove each used donor from the independently positive \(w\prec z\) groups before summing. All grouped holes are counted with their actual \(K\), once.
+
+### Exact endpoint values and the two remaining releases
+
+For the first four rows the endpoints reduce to \(K+A/K+B\). The consecutive difference \(1-A/(K(K+1))\) gives the exact minima:
+\[
+\begin{array}{c|rr|rr}
+ &A_{p=0}&B_{p=0}&A_{p=M}&B_{p=M}\\\hline
+194,199&188.5&5.25&217.5&3.15\\
+661&580/3&14/3&222.9375&2.625\\
+667&551/3&35/6&1479/7&3.75
+\end{array}
+\]
+They occur at \(K=14\) and \(15\) respectively. Comparing them and the safe bounds proves sharp minima \(653/20\) (L194/199), \(682/21\) (L661), and \(4597/140\) (L667), all above \(32.273414\). They are attained by true exterior chains: \(31^8,63\) gives the bare endpoint; \((D(z)\cup\{z\}),31^8,63\), expressed in head masks, gives the expanded endpoint. Each chain point also waits for all earlier exterior points. Thus these are whole-law extrema for the four named heads, not extrapolation from an exterior sample.
+
+For L653 the bare \(E_0=31^8,63\) model gives \(Z=140\), \(\sum(2f_y-1)=1960\), 45 hits of \(y\prec w\), and 56 of \(w\prec z\). The unaugmented common score gives \(9011/280<32.273414\), while \(N(x\prec a)=56\) violates the relevant A.6 assumption. This is not a counterexample to the full author entrance or a claim about the old sparse score. With the fixed added \(2[x\prec a]\), the bare group has four early hits among its ten orders, giving \(K+195.75/K+5\), minimized at \(K=14\) with \(32.982142\ldots\). In the actual early-\(e\) branch with \(e\) waiting for \(z\), each of the six \(w\)-last bare words admits \(e\) just before \(w\): all possible true head prerequisites other than \(w,y\) are already present. Therefore at least three added words hit \(x\prec a\). With \(0\le p\le10\), bound the combined mean below by
+\[
+ K+\frac{43.5(45+6p)}{(10+p)K}+\frac{42+14}{10+p}.
+\]
+At \(p=0\) this exceeds the bare bound, and at \(p=10\) its integer minimum is \(33.025\) at \(K=15\). The other groups were already positive enough, so \(32.982142\ldots>32.940082\) closes the row.
+
+For L712, \(D(z)=\{1,2,3\}\), \(D(w)=\{1,4\}\). With the 12 reward, \(w\prec z\) gives \(2\sqrt{43.5\cdot3}+12>34.847\) (or the saturated bound when \(j>K\)). When \(z\prec w\), at least one exterior label ordered before \(w\) implies rank at least 7, giving \(2\sqrt{43.5\cdot7}>34.899\). The remaining all-core-before-the-first-exterior block has \(N=26,T=132,V=15\), hence mean at least \(2\sqrt{43.5\cdot132/26}+12\cdot15/26>36.64\). For a short check, when physical label 4 is respectively second, third, fourth in the first four labels, there are \(2,3,3\) orders; the respective \((N,T,V)\) per order are \((4,18,3),(3,15,2),(3,17,1)\). Include that block as a whole rather than also charging its \(w\prec z\) portion separately. All three bounds exceed \(34.602037\).
+
+These six frozen \((t,m,D)\) keys are distinct and have zero overlap with the preceding 463 accepted keys. The amended local unrestricted checkpoint is **469/831 = 440 paper + 29 structured finite**. Original A.6, A.7, unrestricted A.9 and their perturbation remain prerequisites for the terminal exclusions. No unresolved side-label conjecture, historical per-row sign-count estimate, D9-limited coverage, or native width grade is included.
