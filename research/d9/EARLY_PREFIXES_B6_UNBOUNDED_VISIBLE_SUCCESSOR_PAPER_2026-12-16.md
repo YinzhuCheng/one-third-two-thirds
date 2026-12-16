@@ -2288,3 +2288,63 @@ For L94 and L93, take the genuine three-point exterior chain with successive ful
 The older conjectured \(23.81\) bound on \(F_0=f_w+26P+12Q+7U\) is false even in a true full model of L93. Append 41 chain points with complete masks \(75+128(2^{i-1}-1)\), \(1\le i\le41\), to the seven-name head (each point waits for \(a,x,b,w\) and all prior chain points). The full original counts are \((49364,3870,43516,49182,207704)\) in the same moment order, giving \(\sum F_0=1174790\) and \(100\sum F_0-2381N=-56684\). Only the old fixed score is falsified, not the original majority entrance or the balanced-pair assertion.
 
 The L95 change \(D(w)=\{a,x,c\}\) removes the automatic \(b\prec y\) payment when \(w\prec y\). A structural negative control for these four unconditional coordinates comes from two actual L95 exterior chains: masks \((3,131,431,943)\) and \((7,175)\). Their moment vectors are \((1056,336,360,342,9264)\) and \((195,90,42,72,1460)\); two copies of the first plus one of the second give \((2307,762,762,756,19988)\), below every comparison or rank budget. This obstructs a common nonnegative four-coordinate linear separation, not any single poset, and adds no coverage; L95's separate §29 proof is unchanged. Only original L93's local terminal verification is replaced here, with the author A.6 and A.9 still inputs.
+
+## 31. Seventeen new terminals from a real first-successor rank, including the end hole
+
+The [frozen source rows](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L58-L104) here have \((t,m)=(2,3)\), initial complete masks \((0,1,0,3)\), and only \(a=1,y=3\) minimal. Thus \(D(x)=\{a\}\) for \(x=2\) and \(D(b)=\{a,x\}\) for \(b=4\). Choose a true name \(c>4\) with \(D(c)=\{a,x\}\) and an actually displayed successor \(r\le7\) of \(c\). The check on complete masks is: \(D_c=3\), and the bit for label \(c\) is present in \(D_r\). The new source rows are
+ 
+| Original lines | Chosen \(c\) | Actual \(r\) |
+|---|---:|---:|
+| 58–61 | 5 | 7 |
+| 62–65 | 6 | 7 |
+| 66–69 | 5 (6 also works) | 7 |
+| 80,82,86 | 5 | 7 |
+| 101,103 | 5 | 6 |
+
+The frozen \(831\) original \((t,m,D)\) are unique. The same criterion finds precisely ten previously paper-proved rows, 81/83/87/95/96/97/98/100/102/104, besides these seventeen disjoint new keys. Two possible choices of \(c\) on one row do not create a second key. In particular on L62–65 the comparison involving \(c\) uses literal label 6, and the last two rows need no displayed seventh label.
+
+### First-successor rank and exact original weight
+
+In a full actual extension let \(L_b,L_c\) be the ranks of the first genuine strict successors of \(b,c\), or the full word length plus one when the successor set is empty. Put \(P=[y\prec x],Q=[b\prec y],R=[c\prec b]\). Deleting \(b\) fixes a true remaining word. Its complete predecessors \(a,x\) finish at \(x\); its returns therefore give exactly the consecutive ranks \(f_x+1,\ldots,L_b-1\) uniformly on that deletion fiber, with both \(f_x\) and \(L_b\) unchanged among the returns. A missing true successor gives exactly the same formula with the end sentinel. Summing with the actual return weights yields \(\mathbb EL_b=2h_b-h_x\). The pointwise inequality \(f_x\ge2+[y\prec x]\) and A.9 give \(\mathbb EL_b\le9.6-\mathbb EP\). The real edge \(c<r\) gives \(L_c\le f_r\), hence \(\mathbb EL_c\le8.8\). We prove for the actual full original law, before using any majority conditions,
+\[
+\mathbb E(1125P+750Q+600R+5L_b+25L_c)>1092.
+\]
+It conflicts with the author A.6/A.9 upper bound \(2470q_0+48+220=1091.33498\). The proof does not require that \(y\) have a shown successor or even that \(b\) have any successor. A.9 and its own computational dependencies are still inputs.
+
+### Joint deletion and six true cutoff orders
+
+Delete \(y,b,c\) and fix a complete real bottom word. If \(y\) is forced early relative to \(x\) then the \(1125P\) term is already sufficient; otherwise keep two legal early \(y\)-holes and drop any extra positive early returns. Let \(Y,B,C\) be the actual numbers of late holes after \(x\) for \(y,b,c\) respectively, including the real end hole if needed. Reuse §29's exact \(N,N_P,N_Q,N_R,H_j\) formulas, which keep both same-hole orders and all six triple same-hole orders. In particular \(H_j=(2+j)N+N(\min(Y,j),B,C)+N(Y,\min(B,j),C)+N(Y,B,\min(C,j))\). For \(j=B,C\) the cut is the actual first remaining successor or the actual end sentinel, even when it was not displayed in the source row. Neither other deleted point can really be a successor of the deleted child. The base absolute rank of \(x\) is only lowered to 2; the three terms count precisely the actual insertions before the cut, so these are legitimate lower sums for \(L_b,L_c\). Thus it suffices to show
+\[
+G=1125N_P+750N_Q+600N_R+5H_B+25H_C-1092N>0.
+\]
+
+Order the positive cutoff counts as \(1+u,\ 1+u+v,\ 1+u+v+t\); put \(s=u+v\). Define
+\[
+ A=630+141s-27s^2+30s^3,\quad D=-418-247s+55s^2,\quad
+ E=216+168s+30s^2,\quad J=952-182s+35s^2 .
+\]
+For \(B\) or \(C\) minimal, direct sum of the genuine insertion formulas gives \(G/(1+u)\) as follows:
+ 
+| Order | Exact lower-score polynomial |
+|---|---|
+| \(B\le Y\le C\) | \(A+(-465+30s-5s^2)v+[D+(350-5s)v]t+(100+25s)t^2\) |
+| \(B\le C\le Y\) | \(A+(-465+30s-5s^2)v+[E-(315+5s)v]t\) |
+| \(C\le Y\le B\) | \(A+(1050+75s-25s^2)v+[J-(125+25s)v]t+(20+5s)t^2\) |
+| \(C\le B\le Y\) | \(A+(1050+75s-25s^2)v+[E+(225-25s)v]t\) |
+
+At fixed \(s,t\) these are affine in \(v\); only the two endpoints matter. At \(v=0\) the positive \(A,E,J\) leave only the first row with a potentially negative linear term \(D\). For \(s\ge6\) it is nonnegative; on integers \(0,\ldots,5\), \(4A(100+25s)-D^2\) gives \(77276,14900,147536,693104,1868924,3891716\). At \(v=s\) the first two constants are \(630-324s+3s^2+25s^3\), with values \(630,334,194,360\) through \(s=3\), then increasing. The first linear coefficient is negative only for \(s=0,1,2\), with completion-of-square remainders \(77276,96775,116256\); the second linear coefficient \((s-3)(25s-72)\) is nonnegative on the integers. At the same endpoint rows 3,4 have constant \(630+1191s+48s^2+5s^3\); row 4 has all coefficients positive. In row 3 the linear coefficient is positive for \(s=0,1\); for \(s\ge2\), the remainder \(-855904+692408s-85629s^2+7500s^3\) increases (its derivative is a quadratic with negative discriminant and positive leading coefficient) from \(246396\).
+
+If \(Y\) is minimal, let \(H=1068-267u-279u^2+90u^3,\ I=744-192u+90u^2\). The two \(G\)'s for \(Y\le B\le C\) and \(Y\le C\le B\), respectively, have \(v\)-constant terms equal to \(1+u\) times the first and third \(v=0\) polynomials above (with \(s=u\)); their other terms are
+\[
+\begin{aligned}
+&v[H+(-106-402u+110u^2)t+(75+25u)t^2]+v^2[I+(165+55u)t]+(90+30u)v^3,\\
+&v[H+(1414-42u+70u^2)t+(15+5u)t^2]+v^2[I+(105+35u)t]+(90+30u)v^3.
+\end{aligned}
+\]
+Here \(I>0\) and \(H\) takes \(1068,612,138,186\) at \(u=0,1,2,3\), then increases. Only the first \(v\)-linear coefficient needs payment. Its internal \(t\)-linear term is positive for \(u\ge4\); at \(u=0,1,3\) its completion-of-square remainders are \(309164,86396,7916\). At \(u=2\) the integer minimum of \(138-470t+125t^2\) is \(-302\) at \(t=2\). Keep the existing \(I(2)v^2=720v^2\) of this *same* conditional score, which pays \(302v\) because \(v\) is an integer. The constant was already positive. This proves strict positivity in all six cutoff orders without any scan of actual exterior vectors.
+
+### True long tail, and the scope that is not removed
+
+In actual L80 append two exterior points of complete masks 43,171. On the fixed real bottom word \(a,x,z,e_1,e_2,w\), the three late cutoffs are \((Y,B,C)=(5,1,4)\). The exact retained-group moments are \((N,N_P,N_Q,N_R,H_z,H_w)=(45,10,29,9,220,400)\); the old §29 price has score \(-55\) here. Append a genuine chain after \(w\), with true predecessors including \(b,c,z,w\) but not \(y\), preserving \(B=1,C=4\) on the extended fixed bottom. Then \(N=5Y+20\), the three hits are \(10,5Y+4,Y+4\), and the real cut-rank sums at \(z,w\) are \(22Y+110,40Y+200\). The old price is \(310-73Y\), whereas the new lower-score calculation \(G\) gives exactly 360 for all \(Y\ge4\). This explains why an unbounded \(y\)-tail need not force a new cutoff check. These are conditional true-word groups, not counterexamples to the full author hypotheses.
+
+L79 \((0,1,0,3,3,11,15)\) and L84 \((0,1,0,3,3,11,43)\) lack the actual displayed \(c\)-successor of rank label at most seven. On the corresponding bare seven-point models the surrogate score \(1120P+750Q+600R+10f_b+25f_w-1102\) has totals \(-1412,-806\) on 41,28 words, with respectively 13,7 hits of \(w\prec c\) (strictly below \(1/3\)). Thus adding a nonnegative multiple of that single centered reverse does not repair the surrogate; this is not a claim about the full original theorem or other scores. Neither row is added. Only the seventeen named local terminal obligations are replaced; exact old per-row sign leaves were not published, and the A.6/A.9 upper-bound arguments remain in force.
