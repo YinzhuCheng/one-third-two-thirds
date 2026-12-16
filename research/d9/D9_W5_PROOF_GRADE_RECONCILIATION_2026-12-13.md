@@ -1624,3 +1624,13 @@ Exact source and pre-transfer grade readback: [model 4 original F bank](https://
 Exact transfer: **3 F → P keys / 3 singleton aliases**. Paper +3; structured finite −3; accepted union and U unchanged. In the same SMALL denominator of 42 singleton keys, the current split is **29 paper + 13 structured finite + 0 U**.
 
 **Current exact grades:** paper **128,868 / 129,695 (99.36235%)**, 231,670 aliases; structured finite **441 / 580**; unclassified **386 / 516**; total non-paper **827 / 1,096**. Accepted proof union **129,309 / 129,695 (99.70238%)**, 232,250 aliases. Denominator unchanged.
+
+## Phase 2 same-release twins: two original keys now paper
+
+[Accepted proof §7, with complete original weights](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1b7eb80ce4a982be2e105dc2f3fed514d0bbb085/research/d9/D9_PHASE2_TWIN_SUFFIX_AND_CANONICAL_FRONTIER_FOUR_SCORE_2026-12-16.md#L192-L260), frozen/live proof blob `2ff23584b1a14dcd4ab22367a7ce8dc9546de75e`. The [original F receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4b132045be316aa7ebd3a008f2054710fdfebbbf/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1539) and subsequent receipts identify and preserve exactly the two current F keys, each with both original aliases, no other intervening admission for these banks. Both are `v_first`, phase 2, mode 0: cid7 r1+r2 (47/47, `012354678` and `012354687`), cid12 r1+r2 (79/79, `012364578` and `012364587`). Tagged/full sorted source SHA-256 `f4f1da3c70cbf728e1f298b9096f1dfd2a6b7706b06eddf24a5429f503818b79` / `6155a22ac22c92ee7a1886be59885b9b7f179eb80b5db66d0010116351ee3d7b`.
+
+The exact original four-price `2δ(WR)+2δ(SW)+δ(TS)+δ(zT)` stays fixed in each reference's original roles. Compare the two separate prices on the same full exterior word by true shared-slot exchange; the later-`R` early-`W` donor retains the actual `u` restriction. Use two quadratic completions and the true `S`-split term `H=L+[k≤l]` in each actual later `T` fiber. The entire shared **432+150** positive-cap sign table exits use for these two keys, replaced by fixed naked-head moments and polynomial inequalities. The 5,212 values were always diagnostic; the prior three already-paper cross-head keys and the extended shared-ancestor countermodels are not additional receipts.
+
+Exact transfer: **2 F → P keys / 4 original aliases**. The accepted proof union, the denominator and U are unchanged.
+
+**Current exact grades:** paper **128,870 / 129,695 (99.36389%)**, 231,674 aliases; structured finite **439 / 576**; unclassified **386 / 516**; total non-paper **825 / 1,092**. Accepted proof union **129,309 / 129,695 (99.70238%)**, 232,250 aliases. Denominator unchanged.
