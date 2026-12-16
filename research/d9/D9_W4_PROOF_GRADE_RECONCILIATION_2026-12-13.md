@@ -1133,3 +1133,13 @@ The source-grade baseline is frozen at `222c07d265cb0e82452b7772cf6ed148bc92a665
 Exact transfer: **2 F → P keys / 2 aliases**, paper +2, structured finite −2; accepted union +0 and unclassified +0. No historical material changed.
 
 **Current exact grades:** paper **51,426 / 52,234 (98.45311%)**, 59,229 aliases; structured finite **304 / 365**; unclassified **504 / 644**; total non-paper **808 / 1,009**. Accepted proof union **51,730 / 52,234 (99.03511%)**, 59,594 aliases. Denominator unchanged.
+
+## Four original unit Wz keys: true first-successor paper acceptance
+
+[Complete original-domain proof, §§1–3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f5e3469877634d020bbe78dfbc59fe92e833dfe0/research/d9/D9_WZ_FIRST_TRUE_SUCCESSOR_FOUR_NATIVE_PAPER_2026-12-16.md#L1-L79). Exactly four `v_first` mode-0 singleton keys: phase 2 cid4/r2 (`01235746`, eight-head 47), phase 2 cid5/r3 (`01236745`, eight-head 79 with fixed whole-role renaming), phase 4 cid3/r4 (`012358467`, true head 39/15), phase 6 cid3/r4 (same literal, true head 55/15). All preserve their exact original sole `δ(Wz)` price; phase 6 cid3/r5 is already P and explicitly excluded. Tagged/full SHA-256 `cef47374793c4513c6468bdac96c75a069d81e685c1de3b02234b45817549672` / `703351f807f1863ebd6fbf987e29052d4539ce8624eeee15a8f8a97a64442194`.
+
+The exact U/U audit incorporates the pre-admission head `ffc60bb9c852c560611451bd72faba0d7ac70c8b`, width-4 blob `fd2bf3275b5aa864b94830d4d3b23f106538ff04`, active-identical before acceptance. All four original singleton aliases are disjoint from the latest previous source admissions; earlier historical paper bindings exist and are not being claimed as new first proofs. The proof fixes the true first W-successor cut, entire exterior and suffix, and pays each legal head prefix with the ten exact bare moments and the short insertions. The 55/15 last compensation retains the true S-after-T shared slot and the late R before T, with strict lower margins 19 and 206. This gives the required lower endpoint only. The separate backup-price extension and its real T-degree threshold are not additional keys or proof-grade changes.
+
+Exact transfer: **4 U → P keys / 4 aliases**; paper +4, structured finite +0, accepted union +4. No historical material changed.
+
+**Current exact grades:** paper **51,430 / 52,234 (98.46077%)**, 59,233 aliases; structured finite **304 / 365**; unclassified **500 / 640**; total non-paper **804 / 1,005**. Accepted proof union **51,734 / 52,234 (99.04277%)**, 59,598 aliases. Denominator unchanged.
