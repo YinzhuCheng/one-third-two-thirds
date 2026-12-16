@@ -336,3 +336,149 @@ assert minima == [(870,666),(1518,942),(1578,822),(192,309),(402,273)]
 For a complete true boundary on the 55 head, append the six masks \((47,559,1583,3711,7807,15999)\). Directly restoring all original words gives width four, degree nine, \(Z=27824,N(ba)=8475\), and total \(A=5631,\ B=8628,\ C=22110\). Yet \(B=-213\) in the real \(z\)-hole 3, and \(A=-840,-2193,-3546\) at holes 4,5,6. The new bounds do not assert positivity of those separate \(z\) layers: it is the fixed price's same-word rectangular sum that is positive.
 
 The original seven-row note and its exact replay stay frozen as historical evidence. Appendix A proves the two r3 rows by paper. For these four r1/r2 prices this appendix records dependency substitutions **within structured finite**; it does not close phase-6 r4, promote any of the four rows to paper, or add any keys to the accepted union.
+
+## Appendix C. One true two-terminal price for the four r1/r2 keys
+
+The only native obligations addressed here are phase 4/6 cid4 r1/r2, one original alias each. In each original reference let \(A\) be its earlier terminal and \(B\) its later terminal (so physical \(A,B=T,z\) for r1 and \(z,T\) for r2). The common fixed reverse price is
+\[
+\mathcal D=2\delta(WR)+2\delta(SW)+\delta(AS)+\delta(BA).
+\]
+It is the **exact original price** for each r2; for each r1 it is a fixed legal replacement using true inverse incomparable directions, not an identity with the archived price. The physical ideal and fixed exhausted pivots are as recorded above. In fact the argument works for all nine ordered pairs of complete terminal masks \(39,47,55\) in role order \((a,b,u,v,W,R,S,A,B)\). This enlargement is mathematical only. All exterior points truly wait for \(a,b,v\); \(W\) need not be exhausted. The only independent exterior caps needed are \(h_S\le4,\ h_B\le6\), both guaranteed at the native entries. Each mask waits for \(R\); 47 also waits for \(v\), whereas 55 waits for \(W\) but **not** for \(v\). No cap-vector grid is needed for the proof.
+
+### C.1. Exact simultaneous recovery and safe truncation
+
+Fix a complete true exterior word. Delete \(W,S\) and hold the other actual labels in order. Before/after \(R\), write \(n,x\) for the actual slot lengths of \(W\), \(m,y\) for \(S\). A terminal that waits for \(W\) cuts the \(W\) slots at its real position. The \(m\) slots of \(S\) before \(R\) form a subset of \(W\)'s, since only \(S\) must also wait for \(u\); after \(R\) both sets start at the same gap. With \(k=\min(x,y)\), the actual total and signed \(WR,SW\) excess are
+\[
+Z_0=nm+m+ny+mx+xy+k,\qquad
+D_0=N(WR)+N(SW)-Z_0=\binom{m+1}{2}-ky+\binom{k}{2}.
+\]
+The excess is \(+1\) on \(S\prec W\prec R\) and \(-1\) on \(R\prec W\prec S\), including the exact oriented same-slot orders. If \(c\) is the number of \(S\) slots after \(R\) and before \(A\), and \(e=[B\prec A]\), the fixed skeleton has exact score, in units \(\mathcal D/3\),
+\[
+2D_0+(n+x)(y-c)_++(k-c)_++eZ_0. \tag{C.1}
+\]
+The second positive-part term counts the split slot of \(W\) shared with \(S\) after \(A\). If \(W\) or \(S\) is forced before \(R\), \(WR\) or \(SW\) hits on every word and the score is nonnegative. The remaining skeletons have both labels able to reach the \(R\) gap.
+
+First clip \(h_A\) to \(\min(h_A,h_B)\) in this same real exterior-word completion problem. The removed words have \(B\prec A\), so with \(e=1\)
+\[
+Z_0+2D_0\ \ge\ nm+m+m(m+1)+ny+mk-ky+k^2
+\]
+by \(x\ge k\). Fix the true \(R\) gap, post-\(R\) skeleton and, if \(u\) is late, its actual gap. The post-\(R\) lengths do not depend on early order. In gap zero the two naked moments, with the actual late \(v\) position fixed in the second row, are:
+
+| prefix | count | \(\sum n\) | \(\sum m\) | \(\sum nm\) | \(\sum\binom{m+1}{2}\) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| \(v\prec R\): \(a,b,u,v\) | 8 | 18 | 11 | 26 | 14 |
+| \(R\prec v\): \(a,b,u\) | 3 | 5 | 3 | 5 | 3 |
+
+For late \(R\), \(v\) is in gap zero. If \(u\) is also in gap zero the eight true prefixes have at least one additional pre-\(R\) slot beyond their gap-zero counts. If \(u\) is later and held in its actual hole, the three actual orders \(abv,avb,bav\) have \(n\ge4,3,4\), respectively, and \(m\ge1\). Thus in any such fixed back part \(\bar n\ge5/3,\bar m\ge1\). Since \(1\le y\le8\) (five original \(S\) slots plus two terminals and possibly \(v\)), the averaged last four terms are at least \(5y/3-(y-1)^2/4>0\), by completing the square in \(k\); the concave lower has positive endpoints at \(y=1,8\). This proves nonnegative payment for **the actual removed group**, including real \(W\) truncations. Then clip \(h_W\) to \(\min(h_W,h_S)\); every removed word of this second, disjoint part hits \(SW\), hence is nonnegative. These operations censor placements with the same real exterior word; they do not assert a new poset with unchanged unrelated cutoffs. Now \(h_A\le h_B\le6,\ h_W\le h_S\le4\).
+
+### C.2. Real post-R slots and the later-R bound
+
+For actual hole \(r\) of \(R\), shift its gap to zero. Let \(w,s\) be the remaining \(W,S\) caps, \(i,j\) the actual \(A,B\) holes, and \(e=[B\prec A]\). For now omit a \(v\) later than \(R\); if present it is treated by the next subsection. The true lengths are
+\[
+c=i+1+e,\quad c_B=j+2-e,\quad
+x=w+1+[i\le w]+[j\le w],\quad y=s+1+[i\le s]+[j\le s].
+\]
+Clip \(x\) at \(c\) or \(c_B\) if the corresponding terminal waits for \(W\); then \(x\le y\). At a common hole use both physical orders. When fixing \(i\), all \(j\le i\) in the \(B\prec A\) direction really exist by \(h_A\le h_B\), including its same-hole order. For \(A\prec B\), retain the negative part and extend the count to the maximal cutoff only as a lower bound.
+
+For \(r\ge1\) there is no late \(v\), \(s\le3\), \(i,j\le5\). The prefix argument above now gives, in units of four times an actual prefix mean, moment lower bounds \((4,13,4,13,4)\) in the table's order: \(\bar n\ge13/4,\ m\ge1\) imply both mixed bounds. In (C.1) each coefficient of a prefix moment is nonnegative, so these are legitimate in either terminal order. With \(c=i+1,\ i\le s\), every one of the \(c\) actual \(B\prec A\) supplies (here \(y=s+3\)) contributes at least
+\[
+25+13y+13(y-c-1)-(c+1)^2.
+\]
+For \(A\prec B\), the negative part is no worse than \(8+13(y-c)-(y+c+1)^2\), by completing the square in the real \(x\); the concave expression is bounded on \(c+1\le y\le6\) at its ends. Using at most \(7-c\) such losses gives:
+
+| \(c\) | each supply | each loss lower bound | row lower bound |
+| ---: | ---: | ---: | ---: |
+|1|73|0|73|
+|2|81|−21|57|
+|3|87|−53|49|
+|4|91|−87|103|
+
+If \(i>s\), at least \(s+2\) earlier \(B\) slots have supply \(\ge37+7s\): omit the nonnegative \(AS\) term, complete the square in \(25+13y+4x(x+1-y)\), and use \(y=s+1\) or \(s+2\). The late debts have \(y=s+1\), and \(x\le y\) gives at least \(8-4y(y+1)=-4s(s+3)\) per slot. The row lower bound \((s+2)(37+7s)-4(5-s)s(s+3)\) is \(74,68,84,146\) at \(s=0,1,2,3\). Thus every actual later-\(R\) row is strictly positive in its own group.
+
+### C.3. First-R arithmetic with the two actual v prefixes
+
+For \(r=0\), combine the eight prefixes with \(v\prec R\) and the three with \(v\) immediately after \(R\) (but before either terminal). The latter adds one to \(x,y,c\), even when a terminal truly cuts \(W\). Using (C.1) and the two true prefix moments, set
+\[
+J(x,y,c)=(26+11x)(y-c)_++11(x-c)_+,
+\]
+\[
+\begin{aligned}
+P(x,y,c)&=28-6y+11x(x-1)-22xy+J(x,y,c),\\
+H(x,y,c)&=87+20y+11x^2+(17-11y)x+J(x,y,c).
+\end{aligned}\tag{C.2}
+\]
+The first sum is for \(A\prec B\) and the second for \(B\prec A\). An additional \(v\) position, when genuinely present in the first gap, uses the three-prefix function
+\[
+V_e(x,y,c)=6+3x(x-1)-6xy+(5+3x)(y-c)_++3(x-c)_+
+ +e(8+5y+6x+3xy).
+\tag{C.3}
+\]
+In particular \(V_1\ge14+5y-\tfrac34(y-1)^2>0\) for \(y\le8\). One can omit unneeded positive \(B\prec A\) extra positions, but not the \(B\prec v\) donations identified below. Extra \(v\) positions for \(A\prec B\) can occur only if \(i=0\), since \(v\) is in the real first gap.
+
+**First terminal i=0.** Write \(y=s+3\) when \(j\le s\), and use \(y-1\) for \(j>s\). When \(A\) waits for \(W\), \(x=1\) for the \(A\prec B\) common term, whose score is \(9(y-1)\); any \(v\) after \(A\) leaves \(x=1\) and is nonnegative by (C.3). The actual earlier-\(B\) group is strictly positive by the argument of C.1. Otherwise suppose \(A\) does not wait for \(W\). When \(j\ge1\), the only extra \(v\) position can be after \(A\) and before \(B\), of score \(V_0(x+1,y+1,1)=2y+3x^2-3xy\), with the row's actual \(y\). In evaluating losses use
+\[
+\min(0,P(x,y,1),P(x,y,1)+2y+3x^2-3xy).
+\]
+The integers nearest the two quadratic vertices (or a truncated endpoint if outside \(1\le x\le y\)) give, for \(y=2,3,4,5,6,7\), respectively \(0,0,0,-16,-36,-67\). At \(y=7\) limiting \(x\le3\) increases the lower bound to \(-56\).
+
+If \(B\) waits for \(W\), the same-hole \(B\prec A\) supply uses the true \(B\prec v\prec A\) position, available since \(B=55\) does not wait for \(v\). Its cut remains \(x=1\) at \(B\), so the combined donation is \(H(1,y,2)+V_1(1,y+1,3)=56y+47\). The opposite common order gives \(P(2,y,1)=13-2y\); the two optional extras (between the terminals and after both) give \(12-4y,\ 3-y\). These are nonpositive for \(y\ge3\), so even if some extras are absent the lower bound is \(28-7y\). In the tight \(s=4,j=1\) case the true cutoff at \(B\) gives \(x\le3\), hence that loss at most 56; three subsequent \(j\le4\) losses are at most 67 each and two \(j>4\) losses at most 36. The row thus has
+\[
+439-21-56-3\cdot67-2\cdot36=89.
+\]
+For \(s=0,1,2,3\), the same counts with the table give at least \(222,271,288,213\) respectively. In particular the donation is uniformly at least 89 in the only branch that can later accumulate debts.
+
+If \(B\) does not wait for \(W\), the \(B\prec A\) common donor has \(x\ge3\) and score at least \(H(3,y,2)=46y+130\). At \(j=0\) there can be two extra late-\(v\) positions, so allow one more loss of at most 22 (the minimum of \(V_0(x+1,y+1,1)\) on \(y\le7,\ x\ge3\)). The bound is \(46y+130+(s+1)M(y)+(6-s)M(y-1)-22\), where \(M\) is the above loss table. Even at \(s=4\) this is \(452-5\cdot67-2\cdot36-22=23\); the smaller \(s\) values are larger. This closes the first row.
+
+**Middle rows \(1\le i\le s\).** Put \(c=i+1,\ y=s+3\), so \(2\le c\le5,\ c+2\le y\le7\). Now \(A\prec B\) has no extra late \(v\). The (C.2) vertex for \(x\ge c\), and monotonicity up to \(c\) for \(x<c\), give
+\[
+P(x,t,c)\ge L_c(t)=28+20t-37c-\tfrac{11}{4}(t+c)^2,\qquad t=y,y-1.
+\]
+Including the same-hole \(A\prec B\) order, the full allowed count of negative contributions is bounded below by
+\[
+T_c(y)=(y-c-1)L_c(y)+(9-y)L_c(y-1).
+\]
+All these \(L_c\) are negative in this range, so extending the cutoff to count possible missing positions is conservative.
+
+If \(w\ge i\) and \(B\) does **not** wait for \(W\), each of the \(c\) true \(B\prec A\) donors has \(x\ge c+1\), even when \(A\) itself cuts \(W\). As \(H\) is increasing there, the row is at least \(cH(c+1,y,c+1)+T_c(y)\). If \(w\ge i\) and \(B\) **does** wait for \(W\), the \(j\le i\) donors have \(x=j+1\); \(j=0\) supplies the extra \(B\prec v\) term \(V_1(1,y+1,c+2)\), feasible before the real \(A\) in positive gap \(i\). For the actual same-hole \(A\prec B\) term, the true \(W<B\) further gives \(x\le c+1\), and hence reclaims \(11(y-c-2)^2/4\) relative to the unconstrained vertex \((y+c)/2\). Therefore this row is at least
+\[
+\sum_{j=0}^{c-1}H(j+1,y,c+1)+V_1(1,y+1,c+2)+T_c(y)+\tfrac{11}{4}(y-c-2)^2 .
+\]
+The following are *four times* the endpoint bounds at \(y=c+2,7\); the second differences of the two scaled polynomials in \(y\) are \(-220+22c\) and \(-198+22c\), respectively:
+
+| \(c\) | \(B\) does not wait \(W\) | \(B\) waits \(W\) |
+| ---: | ---: | ---: |
+|2|597,180|369,171|
+|3|532,374|−156,−190|
+|4|1075,1122|−317,−219|
+|5|2490,2490|106,106|
+
+Concavity gives the interval lower bounds. Integer rounding leaves respective uniform bounds \(43,-47,-79,27\) in the \(B\)-waits branch, while all four bounds in the other branch are positive.
+
+If \(w<i\), then \(x\le c-1\) for every \(A\prec B\) term, so evaluate that quadratic at \(x=c-1\), using monotone decrease up to this point. For each \(B\prec A\) term minimize \(H(x,y,c+1)\) at the integer nearest its true vertex (here \(x=1,1,2,2\) for \(c=2,3,4,5\)). At \(c=2\), total donations are at least 376 and there are at most six losses each \(\ge-19\); at \(c=3\), the corresponding bounds are 591, five, and \(-108\). The three larger cases give these exact short arithmetic bounds:
+
+| \((c,y)\) | donors | negative part | extra if \(B\) waits \(W\) | donors if \(B\) does not wait \(W\) and \(w=i-1\) | loss if \(w\le i-2\) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| (4,6) |804|−841|42|872|−610|
+| (4,7) |988|−906|52|1056|−620|
+| (5,7) |995|−1026|44|1165|−850|
+
+In the \(B\)-waits case the extra donor is the same real \(B\prec v\) in gap zero. Otherwise \(w=i-1\) gives \(x\ge c-1\) for every \(H\) donor, explaining the stronger column; \(w\le i-2\) gives \(x\le c-2\) on \(P\), explaining the other. These disjoint alternatives supply all low-\(w\) rows.
+
+**Final rows \(i>s\).** In the earlier-\(B\) order \(y\in\{s+1,s+2\},c_A\ge y\), so \(J=0\) and \(H\) reduces to one integer quadratic over \(1\le x\le y\); for \(y=1,\ldots,6\) the minima are \(124,133,142,151,155,153\). There are at least \(s+2\) such donors. In the later-\(B\) order \(y=s+1,\ x\le y,\ c\ge y\); the decreasing quadratic gives at least \(28-17(s+1)-11(s+1)^2\) per debt, with at most \(6-s\) possible debts. These give row bounds \(248,149,80,107,254\) for \(s=0,\ldots,4\).
+
+In the only branch with possible middle debts, use the **initial segment of real \(A\)-positions**, not individual pole positivity. If the \(c=3,4\) middle rows with their two negative bounds occur, the \(c=2\) predecessor is a genuine row as well (and its low-\(w\) bound is even stronger). The successive total lower bounds are \(89,\ 89+43,\ 89+43-47,\ 89+43-47-79=6\); later rows add positive terms. In the other branch all rows are positive. Strict first-\(R\) positivity and nonnegative remaining fibers give \(\mathcal D_E>0\) for every complete actual exterior word, with its own original extension multiplicity.
+
+### C.4. True boundary and exact scope
+
+For clarity, the extra \(B\prec v\) position is not an artificial extension of the fiber. It follows exactly from the native complete \(B=55\) predecessor set, and is disjoint from both early \(v\) types in the common proof of (C.2). To see the limit, keep the common seven-head prefix masks \((0,0,1,1,3,7,7)\), follow with the listed \(A,B\) masks and then the actual complete exterior masks below. The counts are on the full true words; define \(Y=\delta(WR)+\delta(SW)\).
+
+| \(D(A),D(B)\) | complete exterior masks | \(Z\) | \(N(ba)\) | \(Y\) | \(\delta(AS)\) | \(\delta(BA)\) | \(\mathcal D\) |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+|39,47|47,559,1583,3647,7935,16127|33202|9927|−1868|8894|4103|9261|
+|39,47|175,703,1727,3775,7935,16127|5847|1832|−828|6003|−3864|483|
+|39,55|47,559,1583,3775,7935,16127|21532|6605|−1019|9632|−6832|762|
+|39,63|same as previous|21034|6421|−1076|9410|−7504|−246|
+
+The first is true width five, the others width four, all with maximum incomparable degree nine and strict \(b\) minority. In the first, requiring that the fourth exterior letter genuinely precede both terminals gives \(Z=2504,N(ba)=754,Y=-202,\delta(AS)=-1454,\delta(BA)=-521\), a score of \(-2379\) in that true slice. In the last pair replacing 55 by 63 adds only \(v<B\), deleting 498 full words. They carried \(57,222,672\) in the last three centered quantities, hence \(1008\) original score. Here the full score becomes negative, not just a conditional slice.
+
+The proof uses fixed true prefix moments, explicit one-variable polynomial inequalities and the displayed endpoint calculations. It does not use the old per-cutoff proofs of either Appendix B branch. In these actual four keys it can replace the \(120\times2\) signs (phase 4/r1), and the three others' common \(232\times2\) signs with their 3,001 local estimates. The five-head mathematical extension using the former proof, the phase-6/r4 shared historical 5,605 obligation, and earlier independently accepted r3 proofs are not amended here. No new original key, source receipt or official grade is declared by this appendix.
