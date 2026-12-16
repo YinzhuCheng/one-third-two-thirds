@@ -2389,3 +2389,84 @@ If \(r\ge2\), the conditional mean of \(f_z+18[f_x=1]+3[x\prec a]\) is at least 
 The exact new keys are L366 \((0,0,0,1,2,18)\), L367 \((0,0,0,1,2,19)\) and L403 \((0,0,0,2,11)\); L402 \((0,0,0,2,10)\) already has its own paper proof. The extra waiting of L368–371 does not belong to this chain calculation. Its proposed rank compensation is not proved here, and it is not a source addition.
 
 All eleven new full keys are outside the old 355, in addition to the nine F→P replacements just identified. Both arguments replace only local terminal verifications; the original waiting and displacement inputs are not retired. The terminal-level old sign-call counts were not published.
+
+## 33. Actual release and last-minimum compensation: 21 new local paper exits
+
+All comparisons and average ranks below use the original uniform extension law. We keep the original A.6 mean-rank order at \(q_0=0.333334\), A.9 displacement, and the author’s [original rank caps](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L43-L61). In particular the first term in \(\mathsf H\) gives the valid, sometimes weaker, unrounded upper bound
+\[
+\mathsf H\le .68(m+2.8)-.097-.063d_*,\qquad
+ h_r\le\mathsf H-\max\{.666(m-1-r),.700(m-1-r)-.072\}\quad(r<m).
+\]
+Here \(d_*\) is the size of the true predecessor set of label \(m-1\), or the authorized weak value 1 when it is not shown. For \(m=7\) the program’s virtual label 0 is not an original point; the last minimum \(y=7\) is genuine even when not in the displayed mask tuple. For \(m=8\), the skip representation omits true label 6 from the displayed prefix; it is **not** deleted from any genuine word used here. Label 8 is the actual last minimum. The frozen semantic keys are \((t,m,D)\) from the [original 831-key certificate](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), blob \(\texttt{5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae}\).
+
+### 33.1. Two real predecessors, all early hits retained (six keys)
+
+Let \(a,x\) be genuine minima, \(D(v)=\{a,x\}\), and \(v<z\). Delete \(x,v\) together and hold a complete actual bottom word. Write \(r\) for the bottom rank of \(a\); \(A,B\) are the positions of the first remaining true successors of \(x,v\), using the end hole if no such successor remains. Then \(A\le B\). We number bottom holes by the position of the next bottom letter, so \(v\)'s actual hole is \(j=r+1,\ldots,B\); restore \(x\) before \(v\), in hole \(i\le\min(A,j)\), including the legal \(x,v\) order in their common hole. This accounts for every real expansion exactly once. Its total mass and \(x\prec a\) hit mass are
+\[
+ W=\sum_{j=r+1}^B\min(A,j),\qquad
+ M=(B-r)\min(A,r).
+\]
+Consider bottom words of positive mass \(W\). If \(A\le r\), all are hits. Otherwise \(W\le\sum_{j=r+1}^B j\) and
+\[
+ M/W\ge\frac{2r}{B+r+1}\ge\frac2{B+2}.
+\]
+Because the true \(z\) succeeds \(v\), its bottom rank is at least \(B\) and both returned names precede it. Thus \(f_z\ge B+2\). Average the last bound with **the original \(W\)-biased distribution of bottom words**. Convexity of \(1/s\) gives \(\Pr(x\prec a)\ge 2/E(B+2)\ge2/h_z\). In particular
+\[
+h_z\Pr(x\prec a)\ge2.
+\]
+This cannot be proved by counting only the restored words with \(x\) at absolute position 1: the true \(r\) may be larger. The bare five-point \((0,0,1,3,11)\) gives \(Z=7,\ N(x\prec a)=3,\ \sum f_5=33\). The bare L677 masks \((0,0,1,7,15,0)\) instead give \(18,6,105\), product \(35/18<2\); the extra true prerequisite of \(v\) removes initial holes. This example does not assert the full author entry.
+
+For L663/664 (\(t,m=3,6\), masks \((0,0,1,3,11/15,0)\)), L743/744 (\(3,7\), masks \((0,0,1,3,11/15)\)), and L811/812 (\(3,8\), same shown masks), \(v=4,z=5\). The lower bound \(2/q_0>5.99998\) beats \(h_5\le5.824,5.838,5.852\), respectively. The \(5.824\) used for \(m=6\) is explicitly conservative: the displayed fifth-label \(d_*\) is 3 or 4, not assumed to be 1 in the original certificate.
+
+### 33.2. L697: two intermediate names and one real first-place probability
+
+L697 is \((3,7,(0,0,1,1,3,19))\) on actual labels \(a,x,b,c,v,z\), followed in mean-rank numbering by the real minimum \(y=7\). Put \(p=\Pr(x\prec a)\), \(Q=\Pr(v\prec c)\), \(R=\Pr(c\prec b)\), \(G=\Pr(f_y=1)\). The fixed score claim is
+\[
+ h_z+16p+Q+\tfrac13R-\tfrac92G\ge107/9.
+\]
+Use the same two deletions as in §33.1. On a held bottom word \(R\) is now its actual indicator. The true \(b,c\) each wait for \(a\); if \(R=1\) the rank of \(c\) is at least \(r+1\), and if \(R=0\) it is at least \(r+2\). Thus every restored word in the first one or two available \(j\)-rows is a \(Q\)-hit. To lower bound its mass, one may replace \(A\) by \(B\): on each row the true-to-enlarged ratio is \(\min(A,j)/j\), nonincreasing in \(j\), so the true early-row proportion cannot be smaller. Also the \(p\)-hit ratio cannot be smaller, since for \(A\le r\) it is 1 and for \(A>r\) the hit numerator is unchanged while the denominator grows. If \(r=1\), \(G=0\) on this group; if \(r\ge2\), \(G\) is at most the fraction not restoring \(x\) first, and enlarging \(A\) increases that upper bound. With \(W_0=(B-r)(B+r+1)/2\), the group lower bound is therefore
+\[
+B+2+\frac{32r}{B+r+1}+
+\frac{r+1+(1-R)(r+2)\mathbf1_{B\ge r+2}}{W_0}
++\frac R3-\frac92\mathbf1_{r\ge2}\left(1-\frac{2}{B+r+1}\right).
+\]
+For \(r=1\) the part without \(Q,R\) is \(B+2+32/(B+2)\), at least 12 outside \(B=3,4,5\). At these three integers the smaller two-order \(Q+R/3\) contributions are \(11/15,5/9,5/14\); the total is at least \(107/9\). For \(r=2\) the corresponding base is \(B-5/2+73/(B+3)\), above the target except possibly \(5,6,7\); the respective contributions \(7/12,7/18,7/25\) suffice. For \(r\ge3\) the base is at least \(B-5/2+105/(B+4)\ge2\sqrt{105}-13/2>107/9\). All returns are then averaged with their actual mass, not the relaxed \(W_0\).
+
+In the real bare model with \(y\) included, the held orders \(a,b,c,z,y\) and \(a,c,b,z,y\) both have nine restorations and three \(p\)-hits. They have respectively \(5,2\) \(Q\)-hits and \(0,9\) \(R\)-hits, so the two-readout compensation on each is \(5\). Dropping \(R\) from the second group would leave only \(104/9\).
+
+For a true minimum \(y\), deletion leaves a legal initial interval of \(K_y\) holes. Conditional first-place probability is \(1/K_y\) and conditional mean rank is \((K_y+1)/2\). Under the true mass-biased bottom law this gives \(G\ge1/(2h_y-1)\). Here \(h_y\le8.8\) and \(h_z\le6.378\). The original A.6 caps on the three inversions now bound the score by \(6.378+(52/3)q_0-4.5(0.06)=11.885789\ldots<107/9\).
+
+### 33.3. Real final predecessor and the last minimum (fourteen keys)
+
+Put \(z=m-2,\ w=m-1,\ y=m\). Suppose \(D(z)=[z-1]\), and a true \(v<z\) has \(\varnothing\ne D(w)\subseteq D(v)\), allowing equality. Delete \(w\) and hold the actual bottom word. Let \(R_0\) be the actual bottom rank of its last predecessor, \(K\) its number of true legal holes, and \(U_0=f_\rho(z)-R_0\). Since \(v\) is distinct from the last true predecessor and is strictly before \(z\), \(U_0\ge2\). Their complete predecessor sets make \(w\parallel z\): \(w\notin D(z)\) and \(z\notin D(w)\). On an actual group the hit probability is \(\min(1,U_0/K)\) and the mean rank is \(R_0+(K+1)/2\), so for \(C>0\)
+\[
+ 2h_w+C\Pr(w\prec z)
+ =E\left[2R_0+1+K+C\min(1,U_0/K)\right],
+\]
+with the bottom words weighted by their real \(K\). Let \(I_y\) denote the genuine first-place event of \(y\). \(w\) has a real predecessor so it never takes first place; \(I_y\) is preserved by deleting it.
+
+**Ten \(m=7\) cases.** Here \(z=5,w=6\). Every row admits \(v=4\) with the complete \(D(6)\subseteq D(4)\), including for the physical masks 2, 5, and 7 in the true three-minimum rows. With \(R'=R_0-I_y\) we have \(R'\ge1\) and \(R'+U_0\ge5\). Use \(C=18\). For \(R'=1,2,\ge3\), respectively \(U_0\ge4,3,2\), and integer minimization of the displayed expression without \(2I_y\) gives lower bounds \(3+17,\ 5+103/7,\ 7+12\). These account also for the clipped regime \(K<U_0\), where the probability term is 18. Hence \(h_6\ge(19-18q_0)/2+1/16.6>6.5602\), beating the conservative \(h_6\le6.504\). The exact keys and masks are:
+
+| True \(t,m\) | Author lines | Displayed masks |
+|---|---|---|
+| \(2,7\) | 260–261 | \((0,1,1,3,15,1/3)\) |
+| \(2,7\) | 286–288 | \((0,1,3,7,15,1/3/7)\) |
+| \(3,7\) | 761–765 | \((0,0,1,7,15,1/2/3/5/7)\) |
+
+**Three \(m=6\) cases with \(D(5)=\{1\}\).** These are L204 \((0,1,1,7,1,0)\), L234 \((0,1,3,7,1,0)\), and L672 \((0,0,1,7,1,0)\); they have true \(v=3<z=4\). With actual indicator \(I=\mathbf1_{1\prec2}\), if \(I=1\) then the distinct labels 2 and 3 both lie between the real predecessor 1 and \(z\), so \(U_0\ge3\). If \(I=0\), then \(R_0\ge2\) and \(U_0\ge2\). \(I_y\) raises the bound on \(R_0\) by one in both cases because \(y\) is neither 1 nor 2. Use \(C=22\) and the integer minima \(K+66/K\ge65/4,\ K+44/K\ge93/7\), or the larger clipped bound. This gives
+\[
+2h_5+22\Pr(5\prec4)\ge128/7+(27/28)\Pr(I=1)+2G_y.
+\]
+Now \(\Pr(I=1)\ge1-q_0\), \(G_y\ge1/14.6\), so \(h_5>5.8661>5.824\).
+
+**L235 needs a real before-\(z\) event, not merely first place.** The exact masks are \((0,1,3,7,3,0)\) and \(t=2,m=6\). Here the actual last predecessor of \(w\) is 2, and \(1<2<3<z=4\). The distinct label 3 supplies the intervening rank \(U_0\ge2\). Work with \(J=\mathbf1_{y\prec z}\) on the bottom word. If \(y\prec2\) then \(R_0\ge3\); if \(2\prec y\prec z\) there are two distinct intervening names (3 and \(y\)), giving \(U_0\ge3\). These are disjoint cases. With \(C=18\) either gives at least two extra units above the baseline 17, so
+\[
+2h_5+18\Pr(5\prec4)\ge17+2\Pr(y\prec4).
+\]
+Delete the real \(y\) instead; \(z\)'s rank on that bottom word is at least 4 due to its complete true predecessors \(1,2,3\). Its true relative-hit proportion is at least \(\min(1,4/K_y)\). Do not presume \(K_y\ge4\), because a different unseen successor can come earlier. For all \(K_y\ge1\),
+\[
+ \min(1,4/K_y)\ \ge 8/14.6-4K_y/14.6^2.
+\]
+For \(K_y\ge4\) this is a tangent lower bound; otherwise the right side is below 1. Since \(EK_y=2h_y-1\le14.6\) under the actual biased law, \(\Pr(y\prec4)\ge4/14.6\). Thus \(h_5\ge5.499994+4/14.6>5.77396>5.761\).
+
+**Exact terminal scope.** The six, one, and fourteen keys above are pairwise distinct, and all 21 lie outside the previous 366 accepted semantic keys. No conclusion is recorded for L236/L257/L285 (the common-predecessor case without a distinct intervening release). This replaces only the named local terminal checks by paper arguments; author A.6, A.9 and the original rank-cap derivation, including their historical upstream computations, remain inputs. The D9-restricted result and the native width catalogues are unaffected. No old per-terminal number of sign evaluations is inferred.
