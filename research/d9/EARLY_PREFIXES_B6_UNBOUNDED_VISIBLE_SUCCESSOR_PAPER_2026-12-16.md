@@ -2635,3 +2635,59 @@ Read only the genuine labels from the [831 frozen source keys](https://github.co
 | **Total** | **51** | **12** | **8** | **31** | |
 
 The 20 exact intersections were all already paper: §33 L204/234/235/260/261/286/287/672/761/762/763/764 and §34 L216/248/255/276/284/709/739/758. The other 31 are pairwise distinct semantic \((t,m,D)\) and have no overlap with the previous 406 accepted keys. This replaces their named local terminal verifications only; A.6, A.7 and the unrestricted displacement theorem including its own inputs remain live. No native D9 result or width catalogue advances, and the old per-terminal sign-call count is not asserted.
+
+## §36. Four seven-head terminals: an adjacent swap pays for one missing hole
+
+The originals are [L700–701](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L700-L701) and [L732–733](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L732-L733). All have \((t,m)=(3,7)\), with the genuine seven-label ideal in the source order \(a,x,u,b,z,w,y\); \(y\) is the last minimum, not a dummy. The complete displayed predecessor masks are:
+
+| Source row | Displayed tuple | \(D(b)\) | \(D(w)\) |
+|---|---|---|---|
+|700| \((0,0,1,1,5,3)\) | \(\{a\}\) | \(\{a,x\}\) |
+|701| \((0,0,1,1,5,5)\) | \(\{a\}\) | \(\{a,u\}\) |
+|732| \((0,0,1,3,5,3)\) | \(\{a,x\}\) | \(\{a,x\}\) |
+|733| \((0,0,1,3,5,5)\) | \(\{a,x\}\) | \(\{a,u\}\) |
+
+Always \(D(u)=\{a\}\), \(D(z)=\{a,u\}\) and \(D(y)=\varnothing\). Write \(C\) for \(D(w)=\{a,x\}\) and \(S\) for \(D(w)=\{a,u\}\). In one complete original extension let
+\[
+Q=2f_y-1+45[y\prec w]+16[w\prec z]+H,\qquad
+H_C=5[u\prec x]+3[z\prec b],\qquad
+H_S=[b\prec u]+4[z\prec b]+3[z\prec x].
+\]
+Here \(f_y\) is its one-based rank. The choice of \(H\) is by the true head, not by the extension. The original A.6 upper bounds apply to all these reverse directions, including any comparable pairs (whose inverse event then vanishes). Each comparison price has total coefficient 69. By the A.7 wait gap and original A.9 \(h_8\le9.79301\), as in §35, \(2h_y-1\le 2(9.79301-.44)/1.0938-1<16.102\); if there is no eighth point, \(h_y\le7\) suffices. Thus the perturbed \(q_0=.333334\) entry gives \(\mathbb E Q<39.102046\). We prove \(\mathbb E Q\ge39.15\) for every genuine finite continuation, irrespective of width or degree, without using these upper bounds inside the insertion argument.
+
+### Exact restoration and the six ordinary bounds
+
+Delete \(w,y\) and fix a complete true bottom word. Let \(R\) be the rank of the last predecessor of \(w\), \(q\) the rank of \(z\), and \(J\) the rank of the first successor of \(y\) (or one past the word). The legal \(w\)-insertion ranks are consecutive from \(R+1\) up to its own true cutoff. Restoring \(y\) after inserting \(w\) in rank \(r\) gives exactly \(K_r=J+[r\le J]\) choices, including both genuine same-hole orders when legal. At \(r>J\), \(y\prec w\) always and \(Q\ge46\) on each extension. For the first \(d\ge1\) legal ranks with \(r\le J\), \(K=J+1\) is constant. Within each rank the mean of \(2f_y-1\) is \(K\) and exactly \(r\) choices give \(y\prec w\); exactly \(\min(d,(q-R)_+)\) ranks give \(w\prec z\). On these \(dK\) extensions the mean is therefore
+\[
+K+\frac{45}{K}\left(R+\frac{d+1}{2}\right)+16\min(1,(q-R)_+/d)+H
+\ \ge\
+L(R,(q-R)_+,d)+H,
+\qquad
+L(R,g,d)=2\sqrt{45(R+(d+1)/2)}+16\min(1,g/d).
+\]
+
+For \(q>R\) use side labels \(u,b\) in type \(C\) and \(x,b\) in type \(S\). Let \(A\) count those strictly before rank \(R\), and \(B\) those after \(z\). Then \(R\ge2+A,\ g=q-R\ge3-A-B\). The following lower bounds apply; the last column is rounded downward.
+
+| \((A,B)\) | \((R,g,H)\) lower bounds | Minimizing integer \(d\) for the listed \(R,g\) | Combined lower bound |
+|---|---|---:|---:|
+| \(0,0\) | \(2,3,0\) |1|39.237|
+| \(0,1\) | \(2,2,3\) |5|39.400|
+| \(0,2\) | \(2,1,7\) |3|39.166|
+| \(1,0\) | \(3,2,0\) |5|39.263|
+| \(1,1\) | \(3,1,4\) |3|39.333|
+| \(2,0\) | \(4,1,1\) |3|39.196|
+
+For type \(S\), \(R\) is the rank of \(u\): both late pay \(4+3\); a split pays \(1+3\) or \(4\); both early pay \(1\). One late pays at least \(3\). For type \(C\), \(u\) is genuinely before \(z\), so both cannot be late. If \(u\) is before \(R\), the last predecessor of \(w\) must be \(x\), giving \(5\); a late \(b\) pays \(3\). These give every tabulated \(H\) bound. The scalar lower bound increases in \(R,g\); for \(d\le g\) it increases in \(d\). For \(d>g\) its derivative has the sign of \(d^2/\sqrt{R+(d+1)/2}-32g/\sqrt{45}\), strictly increasing. Bracketing that sign change and comparing the neighboring integers and \(d=1\) give the six small evaluations displayed above. No continuation-size grid enters.
+
+### Actual adjacent swap, with the \(3K\) original weight
+
+The case \(q<R\) occurs only in type \(C\): the bottom word has \(a\prec u\prec z\prec x\), \(R=f_x\), and \(H=5+3[z\prec b]\). Equality \(q=R\) is impossible. If \(R\ge6\), the radical alone with \(H\ge5\) gives \(2\sqrt{315}+5>39.15\); for \(R\ge5,d\ge2\) use \(2\sqrt{292.5}+5\). At \(R=4\) one has \(H=8\), and \(d\ge2\) gives \(2\sqrt{247.5}+8\). The remaining \(R=5,d=1,H=8\) also pays. Only \((R,d,H)=(4,1,8)\) and \((5,1,5)\) can lose. Their initial words are respectively \(a,u,z,x\), and \(a,u,b,z,x\) with either allowed order of \(u,b\).
+
+Exchange the adjacent incomparable \(z,x\) in either case. Neither is a successor of \(w\) or of \(y\), so the upper cutoffs do not move. The last predecessor of \(w\) remains \(x\) but moves one rank earlier. Consequently the original early block has rank \(R+1\), and the donor early block has ranks \(R,R+1\); both use exactly the same \(K\), the same \(H\), and exactly one of these three ranks gives \(w\prec z\). The combined mean, on the actual \(3K\) original extensions, is
+\[
+K+\frac{45}{K}(R+2/3)+H+\frac{16}{3}
+\ \ge\ 2\sqrt{210}+5+\frac{16}{3}>39.15.
+\]
+The inverse exchange is unique across the two loss patterns. Donors have \(x\prec z\), so they are never losses. Remove their early blocks from the ordinary bound and count all \(r>J\) blocks exactly once. This partitions the original law. For example, L700 with a true external chain of head supports \(63^9,127\) has bottom prefix \(a,u,b,z,x\) with score sum 606 on 16 recoveries, versus prefix \(a,u,b,x,z\) with 1423 on 32; the ratio is \(2029/48\), not an equal average of the two means.
+
+The four immutable \((t,m,D)\) keys are pairwise distinct and absent from the prior \(408\) paper and \(29\) structured-finite obligations in the unrestricted 831-row source. Their local B.6 certificate dependencies are replaced by this independently reviewed paper argument, leaving **441/831 = 412 paper + 29 structured finite** in the unrestricted track. A.6, A.7, the original unrestricted A.9, and the perturbation remain inputs. There is no numerical claim about the old per-row sign calls; no common interpolating price for the two types is asserted. The D9-restricted track, native width ledgers, and the separate 105 candidates do not change.
