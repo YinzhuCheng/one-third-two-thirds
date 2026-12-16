@@ -812,3 +812,68 @@ Here is a reproducible finite kernel. For each of the 40 bare linear extensions 
 The four sums over states are \(4951915,5017117,8697010,10118333\). There are exactly 7 negative slices in price 1 and 13 in price 2, all with \(t=0,g=6,w\ge0\). The three labels \(W,s,x\) already incomparable to \(y\) leave six places. Every \(E'\)-label before \(L\) would consume one more: it cannot be above \(y\) and occur before its actual prerequisites, and cannot be below \(y\) (true idealhood for exterior points, and the true pair \(v\parallel y\) for the retained \(v\)). Thus \(g=6\) forces \(E'\) to have **nothing** before \(L\). All three consecutive prefixes \(abu,aub,bau\) are legal and yield the same late-\(W\) state \(P\). In \(abu,bau\), and only in those two, there is also a single early \(W\)-position after the second label and before \(u\), each with the \(w=-1\) score \(P_-\). Under the same \(E'\) and actual cutoffs merge exactly \(3P+2P_-\), not a freely chosen weighting and not an extra donor reused elsewhere. The repaired 7 and 13 minima are \(1,38\), respectively. Every other present slice is already strictly positive, so the chosen fixed score is positive in the original complete law.
 
 The true-support inclusion argument is paper; the four-score replacement is **structured finite**, carrying the 5040-state count and the 20 actual prefix payments. Source identity, exact original-reference coverage and proof-grade transfer to W5 are separate; nothing here changes the native denominator or grades.
+
+## A sharp true prefix-weight threshold, and an alternative lower-dimensional check
+
+Here the part under the five true labels is a finite lower ideal \(I\), with a proper lower ideal \(J\subsetneq I\). The full head \(I\cup\{W,r,s,x,y\}\) is a genuine lower ideal with
+\[
+D(W)=J,\qquad D(r)=D(s)=I,\qquad D(x)=D(y)=I\cup\{r\}.
+\]
+Assume true D9. Use the four fixed scores of the preceding section on the same five-label reference projections. This is a mathematical continuation class; neither canonical naming in an original catalogue nor the original fixed reference of a particular appended model is inferred from the head alone. Write \(e(K)=|\mathcal L(K)|\) and
+\[
+\rho(I,J)=\frac{e(I\cup\{W\})-e(I)}{e(I)}.
+\]
+
+### True weights and sharpness
+
+Fix the complete actual exterior order \(E'\) after deleting the head, and project out \(W,r,s,x,y\). Cut after the last point of \(I\), at its position in this projected word, not its eventual full rank. After the cut, the five-label last-hole parameters still lie in the 5040-state domain above: \(r\)'s cap is no greater than either child's, \(s\) has four incomparable labels among the five, \(x,y\) each have three, and \(W\) has the other four plus at least one in \(I\setminus J\). If \(W\) is placed early, its actual position is fixed and its remaining four-label contribution uses \(w=-1\). Only the 20 indicated late-\(W\) states with \(t=0,g=6\) can be negative.
+
+On these dangerous states, the three actual head incomparabilities \(W,s,x\) of \(y\) leave six budget places. The \(g=6\) tail already uses six; each actual exterior point before the cut would be another, since the full \(D(y)\) excludes it and it cannot be a successor of \(y\) before \(I\) is complete. Thus these states have **no exterior point before the cut**. For a given \(E'\), all \(e(I)\) orders of \(I\) give the same late-\(W\) state \(P_i\); exactly \(e(I\cup\{W\})-e(I)\) orders give a true early \(W\) and the same early score \(P_{i,-}\), since the orders with \(W\) last among those labels are precisely the \(e(I)\) being subtracted. Both contributions apply at the same actual tail cutoff; no prefix gets counted as a new donor elsewhere. Their actual total is
+\[
+ e(I)(P_i+\rho P_{i,-}).
+\]
+This weight identity is used only for the dangerous states, not as an assertion about all exterior words. By signed early payments on those states,
+\[
+11P_1+7P_{1,-}\ge0,\qquad 43P_2+16P_{2,-}\ge0.
+\]
+Thus, over all admissible D9 continuations of the stated geometry, the respective sufficient strict thresholds are \(\rho>7/11\) and \(\rho>16/43\). Equality guarantees nonnegativity, not strict positivity. Prices 3 and 4 have no such threshold. On the original physical head \(e(I)=3\) and \(e(I\cup\{W\})-e(I)=2\), so \(\rho=2/3\).
+
+Both thresholds are necessary for a uniform strict inequality in this mathematical continuation class. Append six chain points \(e_1<\cdots<e_6\) waiting for all of \(I\), every preceding chain point, and exactly the displayed marked points whose cutoff \(h_X<i\) at \(e_i\). In label order \((W,r,s,x,y)\) use respectively \(h=(0,0,0,1,6)\) for price 1 or \(h=(0,0,3,0,6)\) for price 2. The listed complete predecessor sets are transitive. The original \(I\) points and \(W\) gain no new incomparability, \(y\) has precisely its three head incomparabilities plus six chain points, \(x\) gains at most one, \(r\) gains none and \(s\) at most three. Each new point is comparable with \(I\) and the rest of its chain, so genuine D9 is preserved for any admissible head. The exterior order is unique and the formulas are exactly
+\[
+Q_1=e(I)(-7+11\rho),\qquad Q_2=e(I)(-16+43\rho).
+\]
+For these critical states the late/early denominators and four hit counts are respectively \(166:(59,83,39,38)\) and \(43:(43,0,9,9)\) for price 1; \(199:(61,69,73,57)\) and \(53:(53,0,17,15)\) for price 2. In the original \(3{:}2\) true prefix shape the combined integer payments are \(1\) and \(38\), respectively.
+
+For reproducible complete controls the following \(I\)-masks are in zero-based order, \(J\) is given as its mask on \(I\), and the rest of each model is generated by the specified head and the six-chain rule just given. Complete ideal counting checks all four width-four, degree-nine cases:
+
+| \(I\) complete masks | Mask of \(J\) | Chain test | Late/early prefix weights | \(Z\) | \((Q_1,Q_2,Q_3,Q_4)\) |
+| --- | ---: | --- | --- | ---: | --- |
+| \((0,0)\) | 1 | price 1 critical | \(2,1\) | 375 | \((-3,207,471,639)\) |
+| \((0,1,0)\) | 3 | price 2 critical | \(3,1\) | 650 | \((163,-5,430,533)\) |
+| \((0,0,0,3,7,15)\) | 31 | price 1 equality | \(22,14\) | 4254 | \((0,2490,5484,7158)\) |
+| \((0,0,0,1,2,3,63,39)\) | 127 | price 2 equality | \(258,96\) | 56430 | \((14778,0,37800,46368)\) |
+
+### Lower-dimensional signed mechanism (still structured finite)
+
+After fixing the actual hole \(h\) of \(r\), assign \(W,s\) to allowed sides and put both children after \(r\). Each side has initial intervals with the same origin. For \(k\) labels on a side, sort the actual available lengths \(l_1\le\cdots\le l_k\) and write \(d_i=l_i+i-1\). By inserting in that order, with real same-hole sequences distinct, the denominator is \(\prod d_i\). When \(i<j\),
+\[
+\Pr(j\prec i)=\frac12\prod_{q=i}^{j-1}\frac{d_q+1}{d_{q+1}}.
+\]
+The initial mean insertion rank of label \(i\) is \((d_i+1)/2\), each subsequent insertion multiplies its existing mean rank by \(1+1/d_q\), and the last step for this comparison divides by \(d_j\). If the comparison crosses \(r\), its order is deterministic. Multiply by the true product of the two side denominators before summing. In particular for three labels sharing the origin and lengths \(a\le b\le c\le7\), any two-step path of reverse comparisons sums to at least \(1/2\): either it includes a comparison with mass at least \(1/2\), or the sum is \((a+1)/[2(b+1)]+(b+2)/[2(c+2)]\ge\sqrt{2/(c+1)}\). This pays a two-step path plus a certain hit in a four-term score.
+
+For late \(W\), the \(r\)-layers \(h\ge1\) can be separated by \(W,s\) both after \(r\), one before, or both before. When each can reach \(r\), putting \(M=h+1\) gives \(A+M(B+C)+M(M+1)D\), with \(D\) averaged over the two genuine orders of \(W,s\) before \(r\). In units of the two-child denominator, \(D\) is at least \(13/14\) for price 1, at least 2 for prices 2 and 3, and \(5/2\) for price 4. The \(W\)-early-only part is nonnegative by the path bound; in the first three prices it pays at least half its three-label denominator. The \(s\)-early-only part can lose at most \(4/7\) of its denominator, which is at most eight times the two-child denominator. Hence \(M\) can be reduced to 1 for a lower bound: in price 1 pay the first increase with the \(W\)-early-only term when the first child length is 1 (that three-label denominator is at least twice the two-child one), and otherwise use \(D\ge8/7\). With \(W\) forced before \(r\), the worst two-early price is paid by \(1/(h+2)+1/(8-h)>1/3\); with only \(s\) forced early, in price 1 the early-\(W\) part per true \(s\)-position and child word is at least \((h+2)(1/2+3/[2(h+2)]+3/7)\), versus a debt at most \(4(7-h)/7\). The reduced \(M=1\) first-hole check has \(g\le5\).
+
+For fixed early \(W\) the first price needs a whole initial sum, not each later \(r\)-layer individually. When \(s\) lies before \(r\), the two-child signed numerator on \(c\le d\) is \(D(c,d)=c(3c+1-2d)/2\), where \(c,d\) are their remaining lengths, and it is positive for \(c>d\). The after-\(r\) path repays enough to leave a per-layer deficit at most \(5,3,2,1,0,0\) for \(h=1,\ldots,6\), except when \(s\) has already reached its cutoff, where its actual \(b=s_0+1\) before-\(r\) positions multiply \(D\). Thus the total debt for \(b\ge2\) is at most \(11+(b-1)\sum_{h=b}^{4}(5,3,2,1)_h\). The true first-hole bound \(3c(c+1)/2+(b-2)c(d+1)/2\) with \(c=f+1,d=g+1\) pays it for \(c\ge3\); \(c=2\) has only one possible later layer and \(c=1\) none. For \(b=1\), the first-hole expression is \(3c^2+3c+7+2d(1-c)\ge11\); equality can occur at \(c=2,d=7\), where the later debt is at most 5. Prices 2–4 use the two-step path or two decided hits. This proves the positive early-\(W\) initial sums, not per-layer positivity of price 1.
+
+The late-\(W\) **first hole still uses a finite sign step**. Sort the four lengths \(w+1,s_0+1,f+1,g+1\), breaking ties by \(W,y,x,s\). For sorted positions set \(L_1=1,\ L_{i+1}=L_i+\epsilon_i\), where \(\epsilon_i=1\) for each adjacent reversed priority. Then the shifted lengths form a weakly increasing list. At \(h=0\) the four genuine splits of \(W,s\) have pre-\(r\) multiplicities \(1,1,1,2\). Twice the sign sum on each split is an integer polynomial of degree at most four: in \(2N(j\prec i)\) replace the \(d_{i+1},\ldots,d_j\) factors by \(d_i+1,\ldots,d_{j-1}+1\). For the clipped ordered domains use nonnegative barycentric coordinates on vertices that start with a sequence of the common lower endpoint followed by the common upper endpoint, then homogenize to degree four. Propagate the actual caps \(5,6,7,7\) backwards by the \(\epsilon_i\). If coefficients certify strict positivity, stop; otherwise fix the next shortest length at each of its legal integers and repeat.
+
+| Fixed lengths | Domains | Price polynomials | Still unresolved by coefficients | Minimum among passed coefficients |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 24 | 96 | 6 | 8 |
+| 1 | 20 | 30 | 8 | 106 |
+| 2 | 25 | 41 | 13 | 4 |
+| 3 | 48 | 59 | 20 | 4 |
+
+This uses 226 polynomials and 8,680 coefficient positions, plus 20 one-variable intervals on the last axis \(g\), not 20 total sign checks. On those affine intervals the \(g=5\) minima are 5 and 2; values increase towards smaller \(g\). At \(g=6\) the endpoints are exactly the earlier \(7+13\) negative slices, with the proportional early payments above. If \(t\ge1\) in a slice with \(r\) having an actual second allowed hole, the minimum of the combined first two late-\(W\) layer sums over those slices is 6 for price 1 and 36 for price 2; additional layers are strictly positive. Thus interval validation includes the true enlarged first-hole sum when \(t\) is not zero, not an assumption that a lost first hole is independently positive.
+
+This mechanism reduces the dimension of the remaining cutoff sign assessment; it does not certify a reduced count of arithmetic tests. It is an alternative structured-finite explanation. It does not change the accepted 5040-state implementation or the existing native source/grade receipt.
