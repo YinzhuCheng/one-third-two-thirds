@@ -280,3 +280,87 @@ AM–GM and \(W_*<40\) give
 The last inequality uses \(E\ge .95\) and is checked by a rational square after isolating the positive radical. Equation (19) now gives \(D_*<1.7683\).
 
 **Scope and review.** The real-window accumulation rule, exact leading denominator budget, delayed elimination and both rational endpoint rounds, and the single use of the shared adjacent gap were independently checked. Criterion (18) does not use the special conditions (7)–(8), and those special conditions have not been assumed to imply (18). Only within this additional criterion are the original A.8.7 offsets and A.9 recurrence unnecessary. No original checker was run.
+
+## IV. All actual terminal distances in the \((0,1,2,3,7,L)\) profile
+
+**Status:** independently checked. In the original \(q_0=.333334\) setup of Parts I–II, take the true extremal ideal \(I=[m]\) whose **complete** maximal-label distance profile is \((0,1,2,3,7,L)\), \(L\ge8\). All five nonfirst contributions at \(\tau=.25\) must be strictly positive. Under these assumptions,
+\[
+\boxed{D_*<1.790.}
+\]
+This proof does not require (7), (8), or (18). It does not prove that all these premises are jointly realizable, and it does not settle other six-maxima profiles. Retain the author's true A.2 law, all three original spacing inputs and the A.8.1–2 bounds. The A.8.6 intersection argument (14a) applies at \(\tau=.25\) by its algebra; no original A.8.7 offsets or A.9 grid are used for this profile.
+
+### True shared antichain for the three omitted labels
+
+Write \((a,b,c,d,e,f)=(u_0,u_1,u_2,u_3,u_7,u_L)\). As in Part II, the six true maxima imply \(D_*\le3.1,\ W_*<40\). If \(d>4\), distances \(4,5,6\) are each incomparable to the three true maxima at \(3,7,L\). For distances \(7,L\) this follows from maximality and their smaller mean ranks. For distance 3, \(t_3\ge2\rho+.44+.0938d>2.1484\) and \(t_6\le6\). An omitted label below this maximum would need mean gap at least \(d>4\), incompatible with \(t_6-t_3<3.8516\); the opposite true order is forbidden by mean rank.
+
+Set \(S=(2d-1)^{-1}+(2e-1)^{-1}+1/79\). Since \(F_7>0\) implies \(e>7\rho+.25\), one has \(1/79<S<.28\). The following lower bound holds:
+\[
+ t_6-t_4\ge B,\qquad
+ B=\begin{cases}
+ 1.3332,&d\le4,\\
+ .774+.0735\bigl(2+5.828(.7+S)/.85^2\bigr),&d>4.
+ \end{cases}
+\tag{23}
+\]
+For \(d\le4\) use the base gap twice. For \(d>4\), if the omitted labels form an antichain, their true immediate probabilities \(p_4,p_5,p_6\) sum to at most \(1-S\), by (1) on the union with the three true maxima. Applying weighted Cauchy to (1) gives \(u_4+2u_5+u_6\ge2+(3+2\sqrt2)/(1-S)\). The tangent inequality \(1/(1-S)\ge(.7+S)/.85^2\) and \(3+2\sqrt2>5.828\) give (23) by the two original sum-wait estimates. If an adjacent omitted pair is comparable the span is at least \(1+\rho\); if only its two endpoints are comparable, (3) with the three true maxima gives at least \(2-2q+S\). Each exceeds the \(d>4\) expression in (23) on \(1/79\le S\le.28\): the first comparison is weakest at \(S=.28\), with exact margin \(2972629/18062500>0\); the second is weakest at \(S=1/79\), with margin \(14082433/5707750000>0\).
+
+### Two rational supporting planes for the first five maxima
+
+Use
+\[
+\begin{array}{ll}
+g_1=.387+.0735(a+b),&g_2=.387+.0735(b+c),\\
+g_3=.387+.0735(c+d),&g_4=.44+.0938e,\quad
+T=g_1+g_2+g_3+.44+.0938d+B,\quad h=T+2g_4 .
+\end{array}
+\]
+These are lower bounds on actual gaps as needed: \(T\le t_6\), \(h\le t_7+g_4\le t_8\le8\). Set
+\[
+ K=\frac{.25}{a}
+ +\frac{.62(.486)}{b-g_1+.236}
+ +\frac{.62(g_1+.486)}{c-g_2+.236}
+ +\frac{.62(g_1+g_2+.486)}{d-g_3+.236}
+ +\frac{.62(T+.486)}{e-g_4+.236}.
+\]
+The physical terms have positive denominators, by positivity and the actual A.8.6 bounds. Formula (14a), \(F_0\le1-.25/a\), and \(D_*+1\le\tau+\sum_iF_i\) give \(D_*\le2.73-K+F_L\).
+
+For \(\mu>0\), \(J_\mu=2.73-K+\mu(8-h)\) is concave in the logarithms of the five variables on the larger domain of positive denominators. Indeed each denominator is a positive monomial times \(1\) minus a sum of positive monomials; its logarithm is concave and this domain is convex in log coordinates. Numerators are positive sums of log-convex monomials and, in the \(d>4\) formula, positive multiples of \((2v-1)^{-1}\), also log-convex for \(v>1/2\). Thus each ratio is log-convex and consequently convex, as is \(h\). On the low branch the formula for \(B\) is its constant extension, also used when taking a test step across \(d=4\); for the high branch use its rational expression. The support centers need not obey the additional physical bound \(h\le8\), which is imposed only on the actual comparison points.
+
+| Actual branch | Rational support point \((a,b,c,d,e)\) | \(\mu\) | Strict upper bound on \(J_\mu\) there | Certified log-gradient |
+|---|---|---:|---:|---|
+| \(d\le4\) | \((2.34254,2.48050,4.39230,4,12.44201)\) | .12882 | 1.565182 | absolute \(<4\cdot10^{-6}\) except \(d\), which is in \((.34251,.34253)\) |
+| \(d>4\) | \((2.28305,2.41847,4.25858,6.12683,10.22366)\) | .21219 | 1.616263 | all absolute \(<6\cdot10^{-6}\) |
+
+One exact check of the derivative bounds multiplies or divides a single support coordinate by \(r=1+10^{-6}\). The forward and backward log-slopes enclose the log derivative by concavity; substitute \(10^{-6}-10^{-12}<\log r<10^{-6}\) with the appropriate sign in each rational comparison. All evaluations are on the positive-denominator domain. In the low branch the positive \(d\) gradient has nonpositive supporting-plane increment because actual \(d\le4\). All other coordinate log displacements have absolute value \(<4\), since the centers and actual waits are in \([1,40)\). Thus \(J_\mu<1.565182+4(4\cdot10^{-6})(4)\) in the first row and \(J_\mu<1.616263+5(6\cdot10^{-6})(4)\) in the second. Since both \(\mu\ge.125\) and \(8-h\ge0\) at the actual points,
+\[
+ 2.73-K\le1.61639-.125(8-h).
+\tag{24}
+\]
+
+### Terminal estimate for every actual \(L\)
+
+Put \(z=8-h\ge0,\ y=t_{L-1}\). Equation (14a) and maximum-wait spacing show \(F_L\le .62(1-(y+.486)/(.9062f-.204))\). Establish
+\[
+F_L\le .173+.125z+.27(D_*-1.790)_+ .
+\tag{25}
+\]
+For \(8\le L\le20\), take lower and upper bounds \(y\ge Y,\ f\le U\) as follows.
+
+* \(L=8\): \(y=t_7\), and \(2t_7-h\ge t_6\ge3.9996\); take \(Y=(h+3.9996)/2\). Also \(h\le y+.44+.0938e\), and the two true gaps from distance \(7\) to \(9\) give \(9\ge y+.827+.0735e+.1673f\). Substitution for \(e\), then for \(y\) with coefficient \(1-.0735/.0938>0\), gives \(U=(8.173-Y-(.0735/.0938)(h-Y-.44))/.1673\).
+* \(9\le L\le17\): use \(Y=h+\rho(L-9)\) from \(h\le t_8\). The two gaps around the final maximum and \(t_{L+1}\le L+1\) give \(U=(L+.12-Y)/.1876\).
+* \(18\le L\le20\): in the preceding bound for \(Y\), add \(.162\) using the three disjoint gap windows \([8,11],[11,14],[14,17]\). Their common true singleton maximum is distance \(L\), of immediate probability \(>1/79\); (5) gives each window more than \(.054\) extra. Keep the same formula for \(U\).
+
+All occurrences of \(t_{L+1}\) above (including \(t_9\) at \(L=8\)) are valid when the cutoff is the virtual universal bottom: use \(t_m=h_m-h_0\), \(h_0=0\), and its true boundary gap bound. For the three finite terminal ranges, if \(.447-.125z\le0\) then \(.62\) already implies (25). Otherwise the sufficient inequality is
+\[
+ .62(Y+.486)-(.447-.125z)(.9062U-.204)>0 .
+\]
+It is affine in \(L\) within each of the two ranges \(9\)–\(17\) and \(18\)–\(20\). At \(L=8,9,17,18,20\) it is a quadratic in \(z\) with positive leading coefficient; the all-real minima, multiplied by \(10^6\) and rounded down, are respectively \(391962,1058442,370325,553921,11802\), by evaluating the constant term minus the squared linear coefficient over four times the leading coefficient. This proves (25) without its final positive-part term for \(L\le20\).
+
+For \(L\ge21\), first replace the **actual** \(y\) by the controlled lower bound \(Y=h+12\rho=15.9992-z\). Let \(\Delta=(D_*-1.790)_+\). Then \(f\le25.1+\Delta/.0938\) by the same global two-sided spacing. At \(f=25.1\) the terminal upper bound with this \(Y\) has intercept \(9387451/56354050<.16658\) and slope \(31000/1127081<.028\) in \(z\). For \(v\ge25.1\), \(Y+.486\le16.4852<.9062(25.1)-.204\le.9062v-.204\). Thus, after replacing \(y\), the derivative in \(\Delta\) at \(v=25.1+\Delta/.0938\) is at most
+\[
+\frac{.62(.9062)}{.0938(.9062(25.1)-.204)}
+=\frac{140461000}{528600989}<.27.
+\]
+Together these bounds give (25) for \(L\ge21\).
+
+Combining (24) and (25) gives \(D_*\le1.78939+.27(D_*-1.790)_+\), which rules out \(D_*\ge1.790\). Independent reviews recomputed the two support rows and actual branch signs, the true omitted-label antichain and floor use, and the rational terminal cutoffs; the long-distance derivative is only used after replacing \(y\) by \(Y\). No legacy verifier was run.
