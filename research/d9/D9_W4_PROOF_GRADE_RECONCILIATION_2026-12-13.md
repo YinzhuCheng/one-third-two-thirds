@@ -1194,3 +1194,13 @@ The original base script (frozen SHA-256 prefix `be6d0d36`, L6–30) uses the ge
 Exact native transfer in this width: **1 U → P key / 1 original alias**. No change to the structured finite tier \(F\) or to the denominator.
 
 **Current exact grades:** paper **51,441 / 52,234 (98.48183%)**, 59,246 aliases; structured finite **294 / 353**; unclassified **499 / 639**; total non-paper **793 / 992**. Accepted proof union **51,735 / 52,234 (99.04468%)**, 59,599 aliases. Denominator unchanged.
+
+## The final cid4 phase-6 r4 unit score: one exact paper upgrade
+
+Exact original phase 6 / mode 0 cid4/r4, one original alias with literal \(\texttt{012358467}\), physical masks \((0,0,1,1,3,7,7,55,47)\), colex \([[13,1]]\), and normalized key \([6,[0,1,2,3,6,4,7,8],[0,0,1,1,7,31,3,7,87],0]\). Tagged / complete original alias SHA-256 `b585bc841f1721fd99eee598733dcd56d499c9f9b14971b390485ea2e9bc941f` / `ff4340dd216aec054533e9e58b9f2a46606fc4bf25cc0d723871e35a094bfdfb`. The independent source audit confirms this exact singleton in the current F grade in both widths, distinct from phase-4 cid4/r4 and the same-literal phase-6 cid3/r4.
+
+[Appendix E of the original cid4 proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6b22b2b82c0787462dd06cbbe4cd3cec6860db45/research/d9/D9_LATER_PHASE_CID4_ORIGINAL_PRICE_FINITE_2026-12-16.md#L605-L613), proof blob `b2f98ba0e1262aa201d65f48abd2ea94c4f10989\), keeps the exact fixed unit \(\delta(Wz)\). Early \(T\prec v\) scores +2 per word; on \(v\prec T\) add that true relation, remove \(T\) from the head, and partition the original law by its actual exterior position for the signed true eight-point 47 proof. No conditional minority, new canonical entrance, or equal weighting of the resulting words is needed.
+
+**Exact transfer: 1 F→P / 1 original alias** in this width. Only the old **5,605** checks of this remaining score (original minimum 823) cease to carry it; the prior six transfers are not counted again. Accepted proof union, U, and denominators are unchanged.
+
+**Current exact grades:** paper **51,442 / 52,234 (98.48375%)**, 59,247 aliases; structured finite **293 / 352**; unclassified **499 / 639**; total non-paper **792 / 991**. Accepted proof union **51,735 / 52,234 (99.04468%)**, 59,599 aliases. Denominator unchanged.
