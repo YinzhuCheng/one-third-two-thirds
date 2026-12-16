@@ -2139,3 +2139,94 @@ Use the two exact terminal checks of §27: all coefficients nonnegative with pos
 The complete residual is \(12\cdot126=1512\) calibration positions, 136 leaves including 105 quadratic leaves and 158 integer minimum checks, depth at most 15. The minimum **whole leaf bound** is 2489; an auxiliary one-variable minimum can be 20. Alternative finite verification of L102/L104 is not a dependency of their two paper proofs and is not added to these figures.
 
 For the genuine uncovered case with \(z\) waiting only \(b\) among the two children, L89 itself has complete masks \((0,1,0,3,3,15,3)\), \(Z=64\), hits \((24,20,23,18)\), and rank sums \((282,332,412)\). Its score is \(-4456\), and dropping \(T\) and its corresponding budget still leaves \(-1644\). Since \(18<64q_0\), increasing only the coefficient of the centered conditional \(T\) cannot make it positive. This is a boundary of this price, not a full original-majority or no-balanced-pair example. It adds no source coverage. Only the three stated local author obligations are replaced; their old sign-call counts are not measured.
+
+## 29. Ten paper terminals: three joint insertions or two real successors
+
+In the [frozen original B.6 source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L81-L100), the ten distinct \((t,m)=(2,3)\) keys below are disjoint from the preceding 327. Label the seven real names \(a,x,y,b,c,z,w\) in source order. Their first five complete masks are \((0,1,0,3,3)\); \(a,y\) are the only minima and \(b,c\) are incomparable. The last-mask pairs are
+\[
+\begin{array}{c|rrrrrrrrrr}
+\text{line}&81&83&87&94&95&96&97&98&99&100\\\hline
+D_6&11&11&11&15&15&15&15&15&15&15\\
+D_7&23&31&63&15&19&23&27&31&47&63
+\end{array}
+\]
+Keep the original A.6 actual mean-rank comparison bounds at \(q_0=.333334\) and A.9 absolute rank caps \(h_z\le7.8,\ h_w\le8.8\), including the latter's existing upstream dependence. The local replacements below require no width or incomparability-degree bound and no cutoff grid.
+
+### Eight rows: the three-return formula and a genuine rank transfer
+
+Write \(P=[y\prec x], Q=[b\prec y],R=[c\prec b]\). For \(b<z,\ c<w,\ (y<z\text{ or }y<w)\), prove that the original-law mean of
+\[
+F=450P+270Q+240R+f_z+10f_w-417
+\]
+is strictly positive. Its author's upper bound from the three comparisons and two caps is \(960q_0+7.8+88-417=-1.19936\). This covers L95–98/100 by \(y<z\) and L81/83/87 by \(y<w\).
+
+Delete \(y,b,c\) but retain the actual \(z,w\) in a fixed true complete bottom word. Number the holes after \(x\) by \(1,2,\ldots\). Let \(Y,B,C\) be the actual late-hole counts up to each first real bottom successor or the end sentinel. When \(y\) cannot be late, \(P=1\) pays every return; otherwise retain just two of its legal early holes, since any additional early \(y\) gives a positive word. Both children start after \(x\). For the retained group the exact counts, including the two or six orders in a shared hole, are
+\[
+\begin{aligned}
+N(Y,B,C)&=(Y+2)BC+\min(Y,B)C+\min(Y,C)B+(Y+2)\min(B,C)+2\min(Y,B,C),\\
+N_P&=2(BC+\min(B,C)),\\
+N_Q&=\sum_{i=1}^Y\sum_{j=1}^{\min(i,B)}(C+[j\le C]+[i\le C]),\\
+N_R&=\sum_{j=1}^B\sum_{k=1}^{\min(j,C)}(Y+2+[k\le Y]+[j\le Y]).
+\end{aligned}
+\]
+The \(Q,R\) double sums first place the compared pair in their true order, then add the remaining letter's split holes. The lower absolute rank sum of the \(j\)-th point after \(x\) (using the true \(f_\rho(x)\ge2\)) is
+\[
+H_j=(2+j)N+N(\min(Y,j),B,C)+N(Y,\min(B,j),C)+N(Y,B,\min(C,j)).
+\]
+It increases with \(j\); moreover \(H_{j+k}-H_j\ge kN\). Each added term counts the returns of one name really preceding that point; true equal-hole orders are still counted.
+
+For \(y<z\) use \(G=450N_P+270N_Q+240N_R+H_{\max(Y,B)}+10H_C-417N\). To display the unbounded proof, order the three cutoffs as \(1+x,\ 1+x+v,\ 1+x+v+t\), let \(s=x+v\), and define
+\[
+A(s)=300+68s-19s^2+11s^3,\quad D(s)=-138-103s+21s^2,\quad
+E(s)=68+58s+12s^2,\quad J(s)=426-70s+12s^2.
+\]
+For the four orders with \(B\) or \(C\) smallest, direct summation of the displayed counts gives \(G/(x+1)\):
+ 
+| Cutoffs | Lower polynomial (exact for this lower-rank calculation) |
+|---|---|
+| \(B\le Y\le C\) | \(A+(-195+15s)v+(D+135v)t+(40+10s)t^2\) |
+| \(B\le C\le Y\) | \(A+(-195+15s)v+(E-120v)t+(2+s)t^2\) |
+| \(C\le Y\le B\) | \(A+(420+30s-10s^2)v+(J-(50+10s)v)t+(4+s)t^2\) |
+| \(C\le B\le Y\) | \(A+(420+30s-10s^2)v+(E+(90-10s)v)t+(2+s)t^2\) |
+
+Every row is affine in \(v\) at fixed \(s,t\); examine only \(v=0,s\). At zero, \(A,E,J>0\), and the only exceptional linear coefficient \(D\) is nonnegative for \(s\ge7\); for \(s=0,\ldots,6\) the completion-of-square remainders \(4(\text{constant})(t^2\text{ coefficient})-(t\text{ coefficient})^2\) are \(28956,23600,39920,109836,265244,538016,960000\). At \(v=s\), the first two constants are \(300-127s-4s^2+11s^3>0\) (first four values \(300,180,118,180\), then increasing). Their negative-linear cases have remainders \(28956,28775,28220\) for row 1 at \(s=0,1,2\), and \(1824,3500\) for row 2 at \(s=2,3\). Rows 3 and 4 have constant \(300+488s+11s^2+s^3>0\); row 4 has positive coefficients, while for row 3 the linear term is positive at \(s=0,1,2\) and its remainder thereafter equals \(45864+u(41972-9116u+540u^2)>0\) with \(u=s-3\).
+
+For \(Y\le B\le C\) or \(Y\le C\le B\), expand \(G\) in powers of \(v\). Its constant is respectively \((x+1)(A(x)+D(x)t+(40+10x)t^2)\) or \((x+1)(A(x)+J(x)t+(4+x)t^2)\), already treated. Its linear coefficient respectively is
+\[
+H(x)+(-2-154x+42x^2)t+(30+10x)t^2,\quad
+H(x)+(592-22x+24x^2)t+(3+x)t^2,\quad H(x)=539-28x-118x^2+33x^3.
+\]
+Here \(H\) has first five integer values \(539,426,275,284,651\), then increases. Only the first coefficient has a possible loss, and at \(x=0,1,2,3\) its remainders are \(64676,55164,34836,60764\). The quadratic coefficients in \(v\) are \(328-77x+33x^2+(63+21x)t\) and \(328-77x+33x^2+(36+12x)t\); both cubic coefficients are \(33+11x\). Thus the last two orders also give strict positivity.
+
+For \(y<w\), the real rank contribution is \(H_B+10H_{\max(Y,C)}\). This is no smaller than the former one if \(Y\le B\) or \(C\le B\). In the first two rows of the table the actual cut difference \((H_{\min(Y,C)}-H_B)/(x+1)\) is respectively
+\[
+v((s+3)(s+6)+(s+5)t),\qquad v((s+3)(s+6)+(s+3)t),
+\]
+from the same rank counts: it includes the real \(y,c\) terms between the two cuts. Subtract it. In row 1 the resulting polynomial still has affine \(v\) and at \(v=s\) its constant and linear term are \(300-145s-13s^2+10s^3\) and \(-138+27s+20s^2\). The constant has first five values \(300,152,38,18,152\), then increases. At the only negative-linear cases \(s=0,1,2\), the remainders are \(28956,22119,9104\). In row 2 retain also \(9(H_Y-H_C)\ge9tN\), where \(N/(x+1)=(s+2)(s+5+t)\). The same affine endpoint \(v=s\) has the same positive constant and a positive linear coefficient \(158-2s+20s^2\); the square term is positive, and \(v=0\) is covered by the earlier bound. This proves the full \(F\) score for all eight rows, with neither an exterior reweighting nor a change of fixed comparisons.
+
+### Two rows: the two true successors use a nonincreasing common weight
+
+For L94 both \(z,w\) have complete predecessors \(\{a,x,y,b\}\); L99 has \(z<w\) instead, with \(D(z)=\{a,x,y,b\}\). Remove \(y,b,z,w\) and use a fixed true complete bottom word with the actual late cutoffs \(Y,B,Z,W\); again retain two early \(y\)-holes when there are any late ones (forced early and omitted early extras pay individually). If the first and second successors take holes \(j\le\ell\), keep each actual same-hole order. With \(m_j=\min(B,j),n_j=\min(Y,j)\), the genuine early \(b,y\) insertions have
+\[
+N_j=m_j(n_j+2)+\min(m_j,n_j),\quad N_{P,j}=2m_j,\quad
+N_{P,j}/N_j\ge2/(j+3).
+\]
+The common factor \(\rho_j=N_j/(j(j+3))\) is nonnegative and nonincreasing: before either cap it is 1; when only \(B\) is passed it is \(B/j\); when only \(Y\) is passed it is \((Y+2+Y/j)/(j+3)\); after both caps its numerator is fixed. The formulas join at both caps. Therefore if all allowed unweighted initial sums are positive, multiplying their differences by the actual \(\rho_j\) preserves positivity by Abel summation.
+
+For L99, \(z\prec w\) and \(f_w\ge\ell+5\), so the lower score for \(h_w+24\Pr(P)>17\) is the \(\rho_j\)-weighted sum of
+\[
+j(W-j+1)\{48+(j+3)((j+W)/2-12)\},\qquad 1\le j\le\min(Z,W).
+\]
+At \(W\ge8\) the bracket is positive by completing the square at \(W=8\), and increases in \(W\) at fixed \(j\). At \(W\le7\) it is nonincreasing in \(j\), so the full sum through \(W\), equal to \(\binom{W+2}{3}\,2((W-4)^2+1)/5>0\), guarantees every nonempty shorter initial sum. The original caps give only \(8.8+24q_0=16.800016\).
+
+For L94 use \(U=[w\prec z]\). In the direction \(z\prec w\) we have \(\ell\le W,\ f_w\ge\ell+5\). In the direction \(w\prec z\) we have \(\ell\le Z,\ f_w\ge j+4\) and the true \(U\) hit. Thus for \(h_w+26\Pr(P)+7\Pr(U)>20\) the unweighted row is bounded below by
+\[
+j\{(W-j+1)[52+(j+3)(j+W-30)/2]+(Z-j+1)(j^2-6j+25)\}.
+\]
+For any initial section \(1\le j\le M\le\min(W,Z)\), replace \(Z\) by \(M\) in the positive second part and write \(d=W-M\). Summing and dividing by \(\binom{M+2}{3}\) gives
+\[
+(7M^2-71M+224)/10+\frac{d}{M+2}\{2M^2-19M+11+(M+5)d\}.
+\]
+The constant is positive; the linear term is nonnegative at \(M\ge9\). For \(M=1,\ldots,8\) its adjusted square-completion remainders \(4(M+5)(M+2)(7M^2-71M+224)-10(2M^2-19M+11)^2\) are \(11160,8710,4000,342,760,7990,24480,52390\), strictly positive. Restore the exact shared \(\rho_j\) and obtain the contradiction with \(8.8+33q_0=19.800022\). The two actual directions have their own real cutoffs; no exchangeability of \(z,w\) in the full poset is assumed.
+
+Only these ten original local proofs are replaced; no original per-row parameter total has been measured. L93 does not require both successors to wait for \(y\) and can have \(w\prec y\prec z\); the proposed extra-comparison compensation is open and does not enter the count. No part of this local intake removes A.9's own upstream computation.
