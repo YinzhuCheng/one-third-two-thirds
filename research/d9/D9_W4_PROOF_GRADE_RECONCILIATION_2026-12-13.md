@@ -1123,3 +1123,13 @@ The exact pre-admission grade audit is frozen at `fa512c7e8b4ab5f63e8583a5817fcd
 Exact transfer: **3 U → P keys / 3 aliases**, paper +3, structured finite +0, accepted union +3. No historical material changed.
 
 **Current exact grades:** paper **51,424 / 52,234 (98.44929%)**, 59,227 aliases; structured finite **306 / 367**; unclassified **504 / 644**; total non-paper **810 / 1,011**. Accepted proof union **51,730 / 52,234 (99.03511%)**, 59,594 aliases. Denominator unchanged.
+
+## Same phase 4/6 cid4/r3 pair: two exact keys F → P
+
+[Paper replacement in the existing proof's Appendix A](https://github.com/YinzhuCheng/one-third-two-thirds/blob/280154654daaff8c10c8e979ca090d866be906a0/research/d9/D9_LATER_PHASE_CID4_ORIGINAL_PRICE_FINITE_2026-12-16.md#L134-L208). This is the same two `v_first` mode-0 singletons already included in the [seven-key finite receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7e04ed07b664b1b5935ef4f66b1ee24aeefb41ab/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md), not new keys. Each literal is `012354867`, true masked tail (39,47) in phase 4 or (55,47) in phase 6. Use `C=δ(WR)+δ(zW)+δ(Sz)` on both. In phase 4 its three terms are fixed legitimate reverse alternatives to the old `δ(TS)+δ(Sz)`; in phase 6 they are the exact original price. Tagged/full SHA-256: `2cdaa2caaa142a97087e8ba6d69356ab4de57454e940c254061eafadd7ec960c` / `fbd2d53a4b20f9782e9a720a8b8c18f1eb9918008bcc524eb20151db793a34fa`.
+
+The source-grade baseline is frozen at `222c07d265cb0e82452b7772cf6ed148bc92a665`, width-4 blob `bb224b41f0067e4362f95bb00596af0a6f9d03f3`, unchanged immediately before this transfer. Independent source review binds these exact two existing F singletons. Keep the same true full exterior (all exterior points wait for a,b,v; W is not assumed exhausted). The true relation R<z rewrites the fixed score as (C/3=N(Sz)-N(RWz)); exactly matching late same-hole multiplicities cancel. The two possible late-v positions use their actual z indices; the genuine first-hole (z\prec T) group gives strictness. Only the two **r3 score checks**, namely 4,032 in phase 4 and 5,605 in phase 6, are replaced. Their shared cutoff parameter banks remain proof inputs for the other recorded prices at this stage. Do not infer any r1/r2 or r4 transfer, whole-grid retirement, or newly accepted source.
+
+Exact transfer: **2 F → P keys / 2 aliases**, paper +2, structured finite −2; accepted union +0 and unclassified +0. No historical material changed.
+
+**Current exact grades:** paper **51,426 / 52,234 (98.45311%)**, 59,229 aliases; structured finite **304 / 365**; unclassified **504 / 644**; total non-paper **808 / 1,009**. Accepted proof union **51,730 / 52,234 (99.03511%)**, 59,594 aliases. Denominator unchanged.
