@@ -119,3 +119,55 @@ F(H)=715(H+3)-3\sum_{p=1}^H D_p-2\binom{11-H}{4}.
 Pascal differences give \(D_p-D_{p+1}=(p+2)\binom{10-p}{2}\), and hence \(F(H+2)-2F(H+1)+F(H)=(3H+7)\binom{9-H}{2}>0\) for the required interior differences. Since \((F(2),F(3),F(4))=(227,4,54)\), every integer \(1\le H\le6\) has \(F(H)\ge4>0\). This is an **unrestricted proxy sum**, not an assertion that the actual restricted raw minimum is 4. It makes the true conditional mean positive and finishes the original r1 proof.
 
 Finally sum the two positive raw residues over all real surviving words, separately for each original row. This yields the stated original probability inequalities \(P(c\prec v)+P(v\prec u)\ge2/3\) and \(P(b\prec a)+P(v\prec c)\ge2/3\); the original strict small directions \(P(b\prec a),P(v\prec u)<1/3\) therefore make the same true pair \(c,v\) balanced. No profile-dependent comparator choice, additional case enumeration, or change to either width denominator is used.
+
+## Two-point private chain with three immediate leaves: four structured-finite SMALL/model-4 signs
+
+This is a **structured-finite replacement** for the four fixed comparison banks, not a claim that their sign kernel has been removed. It does not change any source grade or catalogue count. In particular it does not replace or weaken a separate analytic proof of the \(\texttt{abuvcw}\) bank where that proof applies.
+
+**Frozen entrance.** The 085 \(\texttt{small\_lemmas/metadata.json}\) (SHA-256 \(\texttt{bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4}\)), lines 146–253, gives model 4 \(\texttt{three\_successors\_2}\), physical label order \(\texttt{auvwbc}\), complete predecessor masks \((0,1,1,1,0,16)\), and four original literal rows. The true source domain is the complete two-chain \(P\setminus\uparrow a=\{b,c\}\) with \(b<c\), and three genuine immediate private leaves \(u,v,w\) with complete predecessors \(\{a\}\); the set \(Q=\{a,b,u,v,w,c\}\) is a true lower ideal. See the frozen \(\texttt{two\_min\_private/READING.md}\), lines 34–40 (SHA-256 \(\texttt{367951fdcdc0e6fecaf51d321a375b11f413f3d9ea2189bf7e84552d83657681}\)). All actual outside labels are above \(a\). Each of the three leaves has four actual core incomparables (the other two leaves and both chain labels); each chain label has the four actual core incomparables \(a,u,v,w\).
+
+The original score for a row of \(k\) unit inverse comparisons is \(3\sum_{xy}\!N(x\prec y)-kN\), always in actual original-extension counts. In particular row 4 keeps **all four original comparisons**, not just a shorter same-sign alternative.
+
+| Original literal (source line) | Original unit directions, in the displayed order | Exact minimum over the 4,536 vectors |
+|---|---|---:|
+| \(\texttt{abuvwc}\) (158) | \(vu,ub,wv,cw\) | 58 |
+| \(\texttt{abuvcw}\) (183) | \(vu,cv,wc\) | 81 |
+| \(\texttt{abucvw}\) (203) | \(cu,wv,vc\) | 126 |
+| \(\texttt{abcuvw}\) (223) | \(ba,vu,uc,wv\) | 156 |
+
+### Exact real-slot interface and finite certificate
+
+Hold one actual complete exterior word \(E\) after deleting \(Q\). Give a gap index \(j\) meaning that \(j\) held exterior labels precede a placed core label. For a core name \(i\), \(h_i\) is the number of held exterior labels before its first true successor (or \(|E|\) if none). Because \(Q\) is an ideal, no core name has an exterior predecessor; each nonsuccessor outside it is genuinely incomparable. Thus admissibility consists exactly of the true core order plus the upper gaps, with every same-gap core order counted separately. Authentic source assumptions and D9 imply
+\[
+h_a=0,\qquad 0\le h_b\le h_c\le5,\qquad
+0\le h_u,h_v,h_w\le5.
+\]
+All actual profiles lie in this 4,536-element box with the chain restriction: \(\binom{7}{2}\,6^3=4536\). Testing the whole box is conservative; not every profile need have an independently realizable full source example.
+
+One exact enumeration is by the \(90=\binom62\,3!\) genuine bare extensions of \(Q\), interleaving the two-chain with the four-name fork. For each bare word \(\pi\), start \(f(0)=1,\ f(j)=0\) for \(j>0\). For each successive named core label \(i\) in \(\pi\), use
+\[
+f_{\mathrm{new}}(j)=[j\le h_i]\sum_{r=0}^{j}f_{\mathrm{old}}(r).
+\]
+Then \(\sum_j f_{\mathrm{final}}(j)\) is exactly the number of original completions having that bare word, since the gap labels must be weakly increasing. Multiply this count by the row's bare-configuration score \(\sum_{xy}(3[x\prec_\pi y]-1)\) and take the sum over the ninety bare words.
+
+A second independent calculation traverses states \((I,j)\), where \(I\) is the true core ideal already placed and \(j\) exterior labels have been read. Place an available named core label \(i\notin I\) in gap \(j\) if \(D_Q(i)\subseteq I,\ j\le h_i\); or read the next exterior label, requiring that no needed expired core label is left behind. Finish with every core label placed; after the greatest cap there is at most a unique forced exterior suffix. Put each hit \(x\prec y\) on the edge inserting \(y\) when \(x\in I\); sum the forward count times the backward completion count for these edges. The two computations agree over the exact domain. The table gives the per-row minimum **integer** score at each \(L=\max_i h_i\), not the minima of conditional probabilities:
+
+| \(L\) | Profiles | row 1 | row 2 | row 3 | row 4 (original) |
+|---:|---:|---:|---:|---:|---:|
+|0|1|84|135|135|156|
+|1|23|90|132|135|163|
+|2|138|96|129|135|170|
+|3|478|102|126|135|177|
+|4|1235|93|123|135|184|
+|5|2661|58|81|126|191|
+
+For one minimizer per row in cap order \((a,b,u,v,w,c)\), exact \((h,N,\text{hit counts in row order})\) are, respectively:
+\[
+\begin{array}{c|r|l}
+(0,0,0,1,3,5)&620&(222,200,215,209)\\
+(0,2,0,1,5,2)&609&(203,178,255)\\
+(0,0,0,1,5,0)&246&(110,71,107)\\
+(0,0,0,0,0,0)&90&(30,45,52,45).
+\end{array}
+\]
+For example the last line gives \(3(30+45+52+45)-4\cdot90=156\) with the **original** row 4. These are certificate witness profiles, without claiming all four are separately realized by a complete source continuation. Sum the positive raw scores for the chosen **fixed** row over the original exterior words, without changing directions by word or averaging normalized probabilities. Each original literal is thus excluded when all of its fixed inverse probabilities are at most \(1/3\). The finite sign table over the 4,536 profiles still carries the present proof; neither a larger box nor another SMALL model enters this result.
