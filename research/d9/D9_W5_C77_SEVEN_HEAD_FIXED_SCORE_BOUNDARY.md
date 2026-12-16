@@ -370,3 +370,104 @@ The first meets the new conditions despite having multiple exterior minima and r
 For that last example name the added points \(G,L,H,J,K\) in the displayed order and put \(C=\{a,b,u,v,F\}\). Then \(D(G)=C,\ D(L)=C\cup\{G\},\ U(G)=\{L\},\ U(L)=\varnothing\). The complete private predecessor sets over \(C\) of \(H,J,K\) are respectively \(\{r_1\},\{r_0,r_1\},\{r_0,r_2\}\); each of these three points has empty strict successor set. The extra predecessors' external predecessors are in \(C\). Hence the earlier signed lemma A applies with its \(Y=G,\ g=L\) and its \(H\) given any of these three labels. A fixed choice is \((L,H)\), with \(\Pr(L\prec H)\in(1/3,1/2]\) and exact numerator \(504394\). The other two counts are \(532098,561865\) (upper bound \(3/5\) each). Here \(U(v)=\{F,G,L,H,J,K\}\), so the physical \(K_v\) is exactly the nine displayed native labels, with the same two reference aliases; the true directional root difference has size two in one direction but only one in the other. The switch to A does not depend on that direction.
 
 The exterior-word proof and the short-chain application were independently reviewed separately. Neither gives all mask-527 continuations, a full native key, a current F/U receipt, or a change in a proof-grade count; no old verifier is used.
+
+
+## Whole-key replacement for cid505/r1 and r2: one true first-successor cut, two native aliases
+
+This section proves the complete mathematical obligation for these two frozen references of the **same** normalized W5 C77 key, not a new score identity for the earlier five weights. It uses a **structured finite** kernel of 1,381 forms; it does not remove the formwise integer sign check. The previous conditional, paper-only lemmas remain distinct.
+
+### An eight-point true-poset theorem
+
+Let \(A=(a,b,u,v,r_0,R,S,E)\) be eight actual labels with complete strict predecessor masks \((0,0,1,1,7,7,7,23)\) in this order. Assume only that \(S\) has at most nine incomparable points and that every \(z\notin A\) truly satisfies \(S<_P z\) or \(v<_P z\). Put \(B=U(R)\setminus U(S)\) using complete strict successor sets, \(Z=e(P)\), and \(\delta(i,j)=3N(i\prec j)-Z\) in the full original extension law. Then
+\[
+\begin{cases}
+ \Pr(S\prec R)>1/3,& |B|\le1,\\[2mm]
+ 66\delta(u,b)+11\delta(R,r_0)+13\delta(S,R)
+       +2\delta(E,S)+6\delta(v,u)>0,& |B|\ge2.
+\end{cases}
+\tag{C77.2}
+\]
+No width cap, no extra condition on the incomparable degrees of other labels, and no \(F,Y,H\) or short-chain hypothesis is needed.
+
+For \(|B|\le1\), \(R,S\) have identical complete predecessors. From \(R\prec S\), swap their slots unless the unique private successor \(J\in B\) is between them; when it is, replace the slots \(R,J,S\) by \(S,R,J\). In either branch all true predecessors of the moved labels remain earlier, and all true successors remain later. In the second branch \(R\) crosses only labels before the old \(J\), where no \(R\)-successor can have appeared: \(J\) is the unique private one and a common successor waits for the later \(S\). Moving \(J\) to the old \(S\)-slot crosses no successor of \(J\), since every successor of \(J\) is also a nonprivate successor of \(R\) and so waits for \(S\). The two maps are each injective into \(S\prec R\). If \(B=\varnothing\) the first branch alone gives at least \(1/2\). Otherwise \(J\notin A\) and \(S\not<_P J\), so the entry condition gives \(v<_P J\). There exists a true extension containing \(S\prec R\prec v\prec J\), as the imposed order on these labels respects the true induced order. It is not a rotation image, since the inverse would put \(J\) in the old \(R\)-slot ahead of \(v\). Thus the two images have total size strictly less than \(2N(S\prec R)\), giving the stated strict lower bound.
+
+For \(|B|\ge2\), there are only five possible exterior points not above \(S\): all are incomparable to \(S\) by the complete \(D(S)\), and \(S\) already misses \(v,r_0,R,E\) in \(A\). At least two of these five are in \(B\), so at most three exterior points are above neither \(R\) nor \(S\). Cut each original word immediately before its first true \(S\)-successor, or at the end if there is none. Fix the entire prefix's vertex set, its exterior labels' exact relative order, and the entire real suffix. The prefix is an ideal containing \(S\); any legal internal rearrangement with this data has the same first true \(S\)-successor and can be joined to the same suffix. This both preserves all original completion multiplicity and partitions the original words.
+
+Let \(K\) be the prefix's subset of \(A\), and write its remaining labels as \(z_1,\ldots,z_t\) in their fixed order. Then \(0\le t\le5\); all these exterior labels wait for \(v\), not \(S\). Replacing the marked predecessors of \(z_j\) by the accumulated true support
+\[
+ D_j=A\cap \bigcup_{\ell\le j}D(z_\ell)
+\]
+does not change any legal word of the group, in either direction, because the earlier \(z_\ell\) are already required to precede \(z_j\). All unmarked predecessors within the prefix are already respected by their fixed order. The possible \(K\)'s are exactly the ideals of the marked eight containing \(S\), and the support candidates are exactly its ideals containing \(v\) but not \(S\):
+\[
+\begin{aligned}
+ {\cal K}&=\{71,79,87,95,103,111,119,127,215,223,247,255\},\\
+ {\cal D}&=\{9,11,13,15,31,47,63,159,191\}.
+\end{aligned}
+\]
+Use only \(D_1\subseteq\cdots\subseteq D_t\subseteq K\). If \(j\ge4\), then \(R\in D_j\) because among the first \(j\) exterior labels at least one must wait for \(R\). This budget uses true successors in the full poset, even if some private successors themselves lie in the fixed suffix. The parameter domain is allowed to contain impossible continuation shapes; none of the actual ones are deleted.
+
+### The integer kernel, exact counting, and attainable tight shapes
+
+Use the five comparisons of (C77.2) in the displayed order. If both labels are in the prefix, count the exact indicated order. If just the first is in the prefix, count every word; if just the second is there, count none. If both are in the suffix, conservatively count none; since all weights are positive, this bounds the true integer score from below.
+
+A direct reproducible recurrence (local mask bits for \(A\), then \(z_1,\ldots,z_t\)) is:
+
+~~~text
+for t in 0..5, K in admitted marked ideals:
+    for nondecreasing support chain D[1..t] in admitted supports:
+        skip unless D[t] ⊆ K if t>0; require R∈D[j] for j≥4
+        V = K ∪ {z_1,...,z_t}
+        req[a marked label] = its listed true predecessor mask
+        req[z_j] = D[j] ∪ ({z_(j-1)} if j>1 else ∅)
+        ways[empty]=1; hit[empty,e]=0 for each of the five edges e
+        for subset I of V in increasing cardinality:
+            for j in V\I with req[j]⊆I:
+                J = I∪{j}
+                ways[J] += ways[I]
+                for e=(x,y) with x,y∈K:
+                    hit[J,e] += hit[I,e] + [j=y and x∈I]*ways[I]
+        N = ways[V]
+        H[e] = hit[V,e] if x,y∈K else [x∈K and y∉K]*N
+        score = sum_e weight[e]*(3*H[e]-N)
+        record (N, score) for this (K,D)
+~~~
+
+A separate insertion count can use only the linear extensions of the marked \(K\). For each marked word let \(d_j\) be the position of its last label in \(D_j\). The real placements of the exterior chain have nondecreasing slots \(h_1,\ldots,h_t\) with \(d_j\le h_j\le |K|\). Starting with one empty insertion, sum over the preceding slots by a prefix sum to count the placements; multiply the marked word's fixed comparison score by this exact weight. The counts and scores match the subset recurrence in each form; a further independent enumeration generated the same totals by appending available marked labels or an exterior label whose cumulative mask is now satisfied.
+
+| Exterior prefix points \(t\) | Forms | Minimum integer score | Sum of the integer scores | Prefix words in the kernel |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 12 | 18 | 5779 | 538 |
+| 1 | 36 | 286 | 116374 | 9094 |
+| 2 | 124 | 234 | 1166969 | 84272 |
+| 3 | 327 | 59 | 7704490 | 512371 |
+| 4 | 361 | 372 | 17124244 | 1233862 |
+| 5 | 521 | 12 | 37131692 | 2686541 |
+| Total | 1381 | 12 | 63249548 | 4526678 |
+
+These 4,526,678 words count the finite prefix kernel, not new original catalogue cases. The tight form \(K=127,\ (D_j)=(11,11,31,63,63)\) has \(N=1470\) and center counts \((-102,303,195,-1470,636)\), giving \(12\). For \(K=247,\ t=0\), the \(36\) words have hits \((12,12,18,12,0)\) and score \(18\). Positivity of all groups gives (C77.2) in the complete original law by addition, without comparing conditionally chosen labels.
+
+Both tight shapes occur in **one real width-five D9 poset**. In order \((a,b,u,v,r_0,R,S,E,X,z_1,z_2,z_3,z_4,z_5,T)\) take full masks
+\[
+ (0,0,1,1,7,7,7,23,247,11,11,1567,3647,7743,15999).
+\]
+An antichain is \(\{r_0,R,S,z_1,z_2\}\); the five chains \((a,u,r_0,E,X),(b,R,z_4,z_5,T),(v,z_1,z_3),(S),(z_2)\) prove the upper width bound. The actual \(K_v=P\setminus U(v)\) is exactly the first nine labels; \(Z=71262,\ N(b\prec a)=20002\). Fix suffix \(T,E,X\) and exterior condition \(z_1\prec z_2\) to get the \(1470\)-word form, with hits \((456,591,555,0,702)\). Fix suffix \(X,v,z_1,z_2,z_3,z_4,z_5,T\) for the \(36\)-word form. These are actual prefix groups, not merely attainable inequalities on cutoffs; their counts were also checked directly in the whole poset.
+
+### Physical native entry, the two references, and proof-grade scope
+
+The [frozen native source pointer](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a2fd40c4dfc1f50bc855b0e2e441020ef6981b64/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L52) identifies one `v_first` phase 0/mode 0 key, with nine displayed complete masks \((0,0,1,1,7,7,7,23,247)\) and exactly two frozen references `012345678` and `012346578`. In each reference let \(R,S\) be raw5 and raw6 in **that reference's order**, so \(S\) is raw6 in r1 and raw5 in r2. The ninth label \(X\) really waits for \(E,R,S\).
+
+To obtain the whole theorem's entry condition, use canonical numbering of the **complete** \(K_v=P\setminus U(v)\), not of the displayed ideal alone. If an undisplayed \(K_v\) label does not wait for \(S\), choose a true minimal such label \(z\). The ideal property excludes any predecessor from outside \(K_v\). An undisplayed predecessor would also not wait for \(S\), contradicting minimality, and \(X\) cannot be a predecessor because \(S<X\). Thus \(D(z)\subseteq A\setminus\{v,S\}\), where \(v\) is excluded because \(z\in K_v\). The complete support mask is a proper submask of \(247\), hence strictly smaller. Under the same first eight physical names it is available where \(X\) was placed; inserting it first extends to a true topological numbering and violates lexicographic minimality. This works for either orientation of the tied root names. Undisplayed \(K_v\) labels truly wait \(S\), while labels outside \(K_v\) truly wait \(v\); \(X\) itself waits \(S\). Thus even mode 0 with omitted \(K_v\) labels satisfies the geometric hypothesis.
+
+The weighted comparisons and their reversed raw-label pairs are:
+
+| Weight | Comparison | r1 reversed pair | r2 reversed pair |
+| ---: | :--- | :--- | :--- |
+| 66 | \(u\prec b\) | \(21\) | \(21\) |
+| 11 | \(R\prec r_0\) | \(54\) | \(64\) |
+| 13 | \(S\prec R\) | \(65\) | \(56\) |
+| 2 | \(E\prec S\) | \(76\) | \(75\) |
+| 6 | \(v\prec u\) | \(32\) | \(32\) |
+
+In the original colex list of incomparable pairs, the new comparison \(v\prec u\) has index 3 in both references. The complete replacement scores in ascending colex notation are r1 `[[1,66],[3,6],[6,11],[9,13],[12,2]]` and r2 `[[1,66],[3,6],[8,11],[9,13],[11,2]]`. All five are genuine fixed reference inverses. The singleton branch likewise gives the fixed inverse \(S\prec R\). Hence the whole mathematical obligation (excluding all reference inversions at or below \(1/3\)) follows, but **not** positivity of the original five-term weights. Same-record r3/r4 have canonical suffix `39,247`, a different normalized key not claimed here.
+
+The integer proof and the physical source bridge were checked independently. This is whole-key **mathematics** with a structured finite replacement. The live W5 \(P\) union and the 702/834 frozen per-key exports still have no completed anti-join for this key. No new P/F/U grade or current coverage increment is inferred, no shared index is edited, and no old verifier is used.
