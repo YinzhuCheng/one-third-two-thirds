@@ -1631,3 +1631,103 @@ With numeric-key ordering and compact JSON followed by one LF per record, the fu
 | W5 remaining seven tagged keys | \(\texttt{28b67ae804ea53dc94e04c8f3b5360575501fc874c474975194cd1e512a49140}\) |
 
 The earlier 33-key and 8-key source families are subdomains of this split, not additional keys to add to these totals. In particular the \(66/127\) and \(76/155\) figures are counts of applicability of the stated union of proof mechanisms within the selected frozen three-root domains. They do not assert that all such proofs are paper-only, that all keys have already received any present grade, or that any live numerator moves. Current per-key grade receipts are separate.
+
+## Final seven frozen three-root keys: four-point release and the \(Y\)-first replacement
+
+The last width-five **7 keys / 56 full aliases** of the preceding frozen three-root split have independent mathematical proofs and a separate frozen-source check. Five keys / 44 aliases use a paper common-release argument; two keys / 12 aliases use a structured finite four-direction replacement. This completes the **mathematical applicability and exact source scope** of that selected three-root domain, not its current per-key grading.
+
+### 1. Four-point paper score for five keys
+
+Use the physical stage head \((a,b,u,v)\) with masks \((0,0,1,1)\). In cid227 the reference has four points with complete predecessor set \(\{a,b,u\}\). In cid123 or cid186 the true raw4 label is \(Y\), with complete predecessor mask \(3\) or \(5\), respectively; the other three points, named \(R,T,S\) in reference order, have complete predecessor set \(\{a,b,u\}\). All four chosen points are genuinely pairwise incomparable, regardless of the exterior.
+
+For a fixed reference path \(x_1,x_2,x_3,x_4\) of these labels, use the three fixed inverses \(x_{i+1}\prec x_i\), \(i=1,2,3\). The [four-point seven-hole lemma](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f4a71cdf130e37a34e68afea637b920ff36dac2a/research/d9/D9_EARLY_PREFIXES_B6_SIX_POINT_AND_COMMON_RELEASE_CLOSURE_2026-12-16.md#L20-L46) applies to any such fixed path, with the order by last hole used only for counting. To recall the operative mechanism, if the actual release is common after conditioning, put the four legal initial window lengths in nondecreasing order \(d_1,\ldots,d_4\). Each is at most seven because three of each point's D9 incomparable places are the other marks. Inserting in that order gives exactly \(\prod_{i=1}^4(d_i+i-1)\) words. Tracking earlier rank as in (C77.22) shows that the later-window point precedes the earlier-window point with probability \(\tfrac12\prod_{k=i}^{j-1} t_k\), where \(t_k=(d_k+k)/(d_{k+1}+k)\). The contiguous-block argument of the lemma, with each intervening gap independently cut with probability \(1-t_k\), then gives an expected lower bound \(t_1+t_2+t_3\) for twice the three-direction sum on the **fixed** path. For seven holes this is at least \(141/70\), so the actual three-direction sum is at least \(141/140>1\). The elementary seven-hole inequality follows by putting \(s=d_2+1,t=d_3+2\) in \(2/s+(s+1)/t+(t+1)/10\): the AM–GM lower bound excludes \(t\le6\) or \(t\ge8\), and for \(t=7\) the remaining difference reduces to \((2s-7)(s-4)/(14s)\ge0\) at integer \(s\). This is a paper bound, not a four-point sign table.
+
+For cid227 the marks have the same complete predecessors, so the lemma applies after each fixed real exterior word. For cid123 and cid186 with \(Y\) second or third, divide into true groups according to \(Y\)'s position relative to \(m=\max_\prec(b,u)\).
+
+* **Late \(Y\).** Fix the whole word after deleting \(Y,R,T,S\), and restrict insertion of \(Y\) to after \(m\). It then has the same effective release as the three roots, since \(D(Y)\subseteq\{a,b,u\}\). If a true \(Y\)-successor already lies before \(m\), this group has no late words. Otherwise the same seven-hole argument applies; the count product is the actual weight of the group, not a uniform draw of deleted exterior words.
+* **Early \(Y\).** For path \(R,Y,T,S\), \(Y\prec R\) is sure; delete \(S\) and restore it, using \(S\prec T\) as the other fixed hit. For \(R,T,Y,S\), \(Y\prec T\) is sure; delete \(T\) and restore it, using \(T\prec R\). In each fixed true word after that deletion, the root is free from just after \(m\), and that first legal gap makes the desired root comparison true. All true predecessors of the root are \(a,b,u\), and every true successor must follow them, so that gap exists. The early \(Y\) condition survives every re-insertion. The erased root already misses \(Y\) before release, leaving at most eight incomparable exterior labels in its post-release interval and therefore at most nine true slots. Thus early words have a three-direction sum of at least \(1+1/9\).
+
+If \(p\) is the original mass of early \(Y\), the whole-law lower bound is \(141/140+(131/1260)p>1\). The path does not change between these groups. In particular the nine-hole argument for early \(Y\) does not pretend those words have the common seven-hole law.
+
+The nine-hole endpoint is genuine. Start in physical order \((a,b,u,v,Y,R,T,S)\) with masks \((0,0,1,1,3,7,7,7)\).
+* Append \(127,383,895,1919,3967\). After deleting \(S\), the true word \(0,1,4,2,6,3,5,8,9,10,11,12\) has nine slots and only the first gives \(S\prec T\).
+* Instead append \(191,447,959,1983,4031\). After deleting \(T\), the true word \(0,1,4,2,5,3,7,8,9,10,11,12\) has nine slots and only the first gives \(T\prec R\).
+
+Both models are width-five D9. Changing \(D(Y)\) to mask \(5\) and replacing the opening exterior segment by \(0,2,4,1\) gives the corresponding endpoint examples there too.
+
+### 2. \(Y\) first: real failures of the adjacent path, and a fixed four-direction price
+
+Here the original path is \(Y,R,T,S\) within reference \(a,b,u,v,Y,R,T,S\). Its equal-weight adjacent score really can be negative. In the physical order \((a,b,u,v,Y,R,T,S,\ldots)\) use the following complete checks. Both are width-five D9 and have strictly fewer than one third of their full words with \(b\prec a\); the full \(K_v\) starts with the physical eight-point source in each case.
+
+| \(D(Y)\) | Complete physical masks | \(Z\) | \(N(b\prec a)\) | \(N(Y\prec v)\) | \(N(R\prec Y)\) | \(N(T\prec R)\) | \(N(S\prec T)\) | Equal-weight adjacent score |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 3 | \(0,0,1,1,3,7,7,7,27,283,831,1855,3967\) | 5,354 | 1,780 | 2,180 | 1,035 | 1,905 | 2,379 | \(-105\) |
+| 5 | \(0,0,1,1,5,7,7,7,21,277,823,1855,3903\) | 10,564 | 2,448 | 7,210 | 1,980 | 3,280 | 5,282 | \(-66\) |
+
+In the first \(K_v\) is exactly the eight-point head; in the second it also contains the actual canonical continuation \(21,277,823\). These are failures of the whole-law adjacent score, not only of one exterior group. The fixed replacement is
+\[
+\mathcal F=\delta(Y,v)+\delta(R,Y)+2\delta(T,R)+3\delta(S,T)>0.
+\tag{C77.25}
+\]
+Its four directions are reference inverses for both keys. In the two checks above its full raw scores are \(5008,20840\).
+
+### 3. Genuine pruning for the four-direction price
+
+Reindex the eight marks internally as \(a,b,u,v,R,T,S,Y\), solely to express the cutoff masks. This does not alter the reference directions in (C77.25). Cut immediately before the first real \(S\)-successor or at the end if none exists. Fix the original prefix set, its exterior order, and the full suffix. As before, a prefix ideal with fixed suffix and order has precisely its true completion weight. Since \(\{v,R,T,S,Y\}\) is a true five-antichain, width at most five forces every exterior point to be comparable to one of these marks. Its direction must be above such a mark, because their complete predecessors are in the eight-point head. This is a true structural entrance, not an assumption about a normalized prefix. \(S\) already misses four marks, hence \(t\le5\) exterior prefix labels.
+
+The following cases remove **all** groups with some mark missing; in each the stated bound is on the actual raw score, or on its original-word conditional expectation.
+
+1. **\(T\) is absent.** \(S\prec T\) is certain, giving per-word score at least \(3\cdot3-7=2\).
+2. **\(T\) is present and \(R\) absent.** \(T\prec R\) is certain. \(R\) already misses \(v,T,S,Y\), and when absent from the prefix it misses all its exterior labels and the cut label too. The latter cannot precede \(R\) by \(D(R)\), or require \(R\) that has not appeared. Thus \(t\le4\) in a genuine group of this kind. Temporarily delete \(S\) from the prefix. Its earliest hole just after the true common release makes \(S\prec T\) and is legal. There are at most \(4+3=7\) prefix labels after release when \(S\) is deleted (the exterior plus the possible fellow marks \(v,T,Y\)), so at most eight insertion holes before the cut. Thus the raw score per original completion averages at least \(3(2+3/8)-7=1/8>0\).
+3. **All three roots are present, but \(Y\) or \(v\) absent.** Then \(R\prec Y\) or \(Y\prec v\) is certain. If \(v\) is absent, its six marked incomparables and the extra cut label imply \(t\le2\); if \(Y\) is absent, its five marked incomparables and the cut label imply \(t\le3\). These missing cases really have a cut label, since otherwise the prefix is the whole word. Fix the rest of the prefix after deleting \(R,T,S\). The three have the same actual release, with window lengths \(a,b,c\), and \(1\le a,b\le c\le6\) since no prefix point waits for \(S\) and at most one of \(Y,v\) is present. If \(a\le b\), the common-hole formula gives
+   \[
+   2P(T\prec R)+3P(S\prec T)
+   =\frac{a+1}{b+1}+\frac{3(b+2)}{2(c+2)}
+   \ \ge\ \frac2{b+1}+\frac{3(b+2)}{16}\ \ge\ \frac{17}{12}.
+   \]
+   The last difference is \((b-2)(9b-23)/(48(b+1))\ge0\) for positive integer \(b\). If \(a>b\), insert \(T,R,S\) in that order, giving \(2P(T\prec R)=2-(b+1)/(a+1)\ge8/7\), and \(3P(S\prec T)\ge3(b+1)/(2(c+2))\ge3/8\); in particular the sum exceeds \(10/7\). Equivalently, one can cut the excess \(R\)-holes above \(b\), each of which already guarantees \(T\prec R\). Both cases give strictly more than \(4/3\), so the certain unit comparison and these root terms contribute strictly more than \(7/3\) before centering.
+
+Only the true \(K=255\) groups remain. Their cumulative base supports are nested ideals, omit \(S\), and meet \(\{v,R,T,Y\}\). Require \(v\) from the fourth exterior label onwards and \(Y\) from the fifth onwards: \(v\) already misses six marked points and so at most three exterior labels can fail to wait for it; \(Y\) already misses five marked points and has at most four such exterior labels. These are genuine incomparable-budget deductions for the original poset. Thus the number of support sequences in each branch falls from \((1,20,111,372,958,2095)\) to \((1,20,111,372,867,1469)\). Both proofs count only the latter 2,840 forms, not the former 4,238 or an unpruned source bank. For exact reproduction, generate the ideals on \((0,0,1,1,7,7,7,3)\) or \((0,0,1,1,7,7,7,5)\) with the preceding conditions; for each nested list use \(D_j\) and the preceding true exterior label as the requirements for that label, and compute the four centred hits by forward ideal recurrence or by the fixed-marked-word slot sum of section (C77.11). Both ways agree form by form. All comparison endpoints are now in the prefix.
+
+| \(t\) | Forms, each branch | Words, \(D(Y)=3\) | Minimum, \(D(Y)=3\) | Words, \(D(Y)=5\) | Minimum, \(D(Y)=5\) |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1 | 558 | 1719 | 522 | 1611 |
+| 1 | 20 | 26,962 | 1532 | 25,092 | 1440 |
+| 2 | 111 | 303,798 | 1345 | 281,658 | 1269 |
+| 3 | 372 | 1,932,352 | 1158 | 1,788,222 | 1098 |
+| 4 | 867 | 8,237,942 | 971 | 7,660,470 | 927 |
+| 5 | 1,469 | 21,415,414 | 642 | 19,798,560 | 648 |
+| Total | 2,840 | 31,917,026 | 642 | 29,554,524 | 648 |
+
+The two finite kernels still carry these two proofs; the preceding pruning is a paper reduction of their size, not an analytic grade conversion.
+
+### 4. Exact source attachment and completed applicability totals
+
+All seven keys are frozen \(\texttt{v\_first}\), phase 0, mode 0, with the physical reference head \(\texttt{0123}\). The extra raw4 in cid123 is the physical \(D3\) mark, in cid186 \(D5\); allow only the originally fixed reference role when choosing \(R,T,S\). For cid227 all four remaining physical marks are \(D7\). The appendix above gives the archive, packet, seven-phase and normaliser receipts; the complete **new** canonical alias groups are:
+
+| Frozen record | Complete aliases of one key | Reference tail restriction | Proof / status of price |
+| --- | --- | --- | --- |
+| cid227 | r1–24 | four \(D7\) labels in their fixed reference order | paper; original three unit inverses |
+| cid123 | r7,8,10,11,13,14 | \(R,Y,T,S\) | paper; original three unit inverses |
+| cid186 | r7,8,10,11,13,14 | \(R,Y,T,S\) | paper; original three unit inverses |
+| cid123 | r9,12,15,16 | \(R,T,Y,S\) | paper; three-inverse **replacement** price |
+| cid186 | r9,12,15,16 | \(R,T,Y,S\) | paper; three-inverse **replacement** price |
+| cid123 | r1–6 | \(Y,R,T,S\) | structured finite; (C77.25), with changed weights |
+| cid186 | r1–6 | \(Y,R,T,S\) | structured finite; (C77.25), with changed bank and weights |
+
+For each of the last two groups, in r1 through r6 order, the colex indices of the new ordered tuple \((Y\prec v,R\prec Y,T\prec R,S\prec T)\) are
+\[
+(5,7,10,14),(5,7,13,14),(5,9,10,13),
+(5,9,14,13),(5,12,13,10),(5,12,14,10).
+\]
+In cid123 the original score already included \(Y\prec v\); on these four directions its coefficients were \((1,1,1,2)\), not the new \((1,1,2,3)\). In cid186 the old score instead used \(u\prec b\) (colex \(1\)) in place of \(Y\prec v\), with unit weights on its four directions. Thus a legitimate inverse of a given reference is not necessarily a term of that reference's historical score. The old-equal-path countercontrols above are not claims about negativity of each historical four-term score.
+
+These are exactly the seven previously omitted width-five keys and their 56 aliases, disjoint from its 76-key/155-alias union immediately above. There is no corresponding omitted width-four key. The complete mathematical applicability/source totals in this frozen selection are therefore **W4 \(66/127\)** and **W5 \(83/211\)** (keys/full aliases). The seven-key / 56-alias subset has canonical grouped-object SHA-256
+\[
+\texttt{3ce5084c1995880db38fe588c6c952ada53001fccca3d654dec7d096312280a9}.
+\]
+For all 83 W5 keys and their 211 aliases the grouped-object SHA-256 is
+\[
+\texttt{63ea9f824191ac81b6d157954694f28e76a3e4d5cb93af842bdd0fd699340d3c}.
+\]
+These use compact JSONL objects with fields \(\texttt{family,key,sources}\), numeric normalized-key order, one LF per object and the frozen packet traversal order for each sources list. They are grouped-object receipts, not the distinct tagged-key receipts earlier in the file. None of these source or mathematical totals is a current grade, a proof-grade increment, or a claim that every mechanism in the full frozen split is paper-only.
