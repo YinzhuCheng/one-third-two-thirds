@@ -272,3 +272,48 @@ The first gives the strict upper endpoint in every positive-volume fibre. For th
 The four minimal \(F\)-successors \(G_1,G_2,G_3,H_1\) wait respectively for \(r_0,r_1\) or \(r_1,r_2\). They and \(X\) form a true five-antichain. The chains \((a,u,r_0,E,X),(b,r_1,G_1),(v,F,G_2),(r_2,H_1,H_2),(G_3)\) cover the model, proving exact width five; maximum incomparable degree is nine. Independent original counts are \(e(P)=772938\), \(N(b\prec a)=219990\), and \(N(u\prec b)=262836\). The nine-point \(K_v\) and the native projected references cid505/r1 (`012345678`) and cid505/r2 (`012346578`) agree with the earlier controls.
 
 This is a different signed structural branch, not a claim that the two references force its unique exterior minimum, its two-root condition, or any whole-key proof. No live official F/U or proof-grade receipt is asserted, and no D9 rate, other scope, or old verifier is changed.
+
+
+## Two extensions of the conditional roof and nonroof lemmas
+
+### A. One private successor versus \(m\) extra predecessors
+
+Let \(Y,g,H\) be distinct labels and let \(C,A\) be disjoint from them and from each other, with \(|A|=m\ge1\). Use the following **complete** strict sets:
+\[
+\begin{gathered}
+ D(Y)=C,\qquad D(g)=C\cup\{Y\},\qquad D(H)=C\cup A,\\
+ U(g)=U(H)=S,\qquad U(Y)=S\mathbin{\dot\cup}\{g\}.
+\end{gathered}
+\]
+Assume every predecessor of a label of \(A\) which is outside \(A\) belongs to \(C\). No internal order on \(A\) is prescribed. Then
+\[
+ \boxed{\frac13<\Pr(g\prec H)\le\frac{m+1}{m+3}.}
+\]
+In particular the same fixed pair is balanced for \(m\le3\). This is a structural statement without a width or incomparable-degree bound.
+
+Work in the full original order polytope, and fix the actual coordinates outside \(A\cup\{Y,g,H\}\). Write \(L=\max C\) and \(T=\min S\) for the actual coordinate bounds, using \(0,1\) at empty ends. On a positive-volume fibre, conditional on the fixed exterior, the pair \(Y,g\) occupies the triangle \(L<Y<g<T\). It is independent of the \(A,H\) variables in this fibre: the complete sets above, and the external predecessor assumption for \(A\), leave no relation coupling the two groups. All genuine upper constraints on \(A\) from the exterior remain in force.
+
+For \(h\in(L,T)\) let \(Q(h)\) be the volume in the \(A\) variables with all of them below \(h\), including their real exterior upper and lower constraints and their own internal partial order. The \(H\)-density is proportional to \(Q(h)\), and \(Q\) is nondecreasing. For \(L<h_1\le h_2<T\), compress every coordinate above \(L\) towards \(L\) with factor \(\lambda=(h_1-L)/(h_2-L)\), leaving lower coordinates fixed. This increasing piecewise affine map preserves the order on \(A\), preserves every exterior lower bound (all at most \(L\)) and can only improve exterior upper bounds. Its image lies in the \(h_1\) region. The Jacobian on each piece is \(\lambda^k\ge\lambda^m\), where \(k\) is the number of compressed coordinates. Thus \(Q(h_1)\ge\lambda^m Q(h_2)\), or \(Q(h)/(h-L)^m\) is nonincreasing.
+
+On the rescaled unit interval, the \(g\)-CDF is \(z^2\), and the \(H\)-density is proportional to \(Q(L+(T-L)z)\). Comparing this nondecreasing density with the uniform law gives \(\mathbb E[z^2]\ge 1/3\); dividing it by \(z^m\) gives a nonincreasing likelihood ratio to density \((m+1)z^m\), so \(\mathbb E[z^2]\le(m+1)/(m+3)\). Both comparisons follow from the sign of the covariance of the density ratio with \(z^2\) under the reference law. To see strictness of the lower bound in the original law, \(C=D(Y)\) is a true ideal, so it can occupy the initial positions. Choose any extension doing so, and an open subset of its coordinate simplex. In positive original measure, the projected exterior then admits insertions in which some label of \(A\) has coordinate strictly above \(L\) and all of \(A\) precede \(H<T\). These positive-volume insertions are removed from \(Q\) when \(h\) is lowered sufficiently inside \((L,T)\). Thus \(Q\) is not constant on a set of fibres of positive original mass. Weighting by the true fibre volumes retains strictness. For \(m=4\) the union of the disjoint chain \(Y<g\) and four mutually incomparable predecessors of \(H\) gives \(Q(h)=h^4\) on the unit interval, so the fixed comparison is \(5/7>2/3\); the balance claim cannot simply include \(m=4\).
+
+**Real width-five check with the third private predecessor.** Using the same label order \((a,b,u,v,r_0,r_1,r_2,E,F,Y,X,H,g)\) as in the previous roof section, take the complete masks
+\[
+ (0,0,1,1,7,7,7,23,11,267,39,319,779).
+\]
+Here \(C=\{a,b,v,F\}\) and \(A=\{u,r_0,r_1\}\). The antichain \(\{r_2,E,Y,X,H\}\) and the chain cover \((a,u,r_0,E),(b,r_1,X),(v,F,Y,g),(r_2),(H)\) prove exact width five. The original counts are \(Z=97758\), with \((27630,76356,43200)\) hits for \((b\prec a,Y\prec H,g\prec H)\). The old comparison is above \(2/3\), but the fixed new comparison is balanced. These exact mask and probability checks do not establish a native canonical mode or live grade.
+
+### B. The two-root nonroof lemma with additional \(K_v\) labels
+
+Keep \(K_v=P\setminus U(v)\) and the moving labels \(a,b,u,v,r_0,r_1,r_2,F\) with the same complete predecessor geometry as in the preceding nonroof section: \(a,b\) are minimal, \(D(u)=D(v)=\{a\}\), \(D(r_i)=\{a,b,u\}\), and \(D(F)=\{a,b,v\}\). Suppose \(F\) is the unique minimal element of \(P\setminus K_v\), and every true minimal \(F\)-successor waits for at least two of the three roots. Allow any number of other points of \(K_v\), assuming **every** such point outside the moving set waits for at least one true root. Then the same fixed pair satisfies
+\[
+ \boxed{\frac13<\Pr(u\prec b)<\frac12}.
+\]
+
+Indeed, freeze all those additional points along with the previously frozen labels. Such a point can cut off \(a,b,u\) only redundant to a real root cutoff, since some root lies below it. It cannot cut off \(v\) or \(F\), by the definition of \(K_v\) and \(v<F\). It cannot impose a new lower bound on the moving labels, by their complete predecessor sets. Thus it contributes only to the corresponding real \(R_i\) and to the weight of the frozen exterior. All exterior points other than the unique minimum \(F\) are truly above \(F\). The earliest actual true \(F\)-successor still bounds two of the \(R_i\), or if absent the boundary is \(1\). The preceding exact densities \(f,g\) and the decreasing \(W(m)/(1-m)^2\) argument therefore apply to each positive-volume fibre, with unchanged signs and genuine fibre weights.
+
+**When the canonical full \(K_v\) forces this root property.** Suppose its complete strict-predecessor mask string is lexicographically least among the permitted topological numberings with at most the first seven head identities fixed (the eighth and ninth slots are not fixed). For the displayed head \((a,b,u,v,r_0,r_1,r_2,E,X)\) take the first eight masks \((0,0,1,1,7,7,7,23)\) and the ninth mask one of \(39,55,247\). Both \(E,X\) then wait for true roots. If an extra label did not wait for any root, take a minimal such extra label. Its strict predecessors cannot include root-waiting labels by transitivity, cannot include other root-avoiding extras by minimality, and cannot include \(v\) because it is in \(K_v\). Its possible predecessors are therefore only \(a,b,u\). It would be available after the first seven labels with mask at most \(7\), contradicting the canonical eighth mask \(23\). This argument requires actual lexicographic minimization in the entire \(K_v\), permitting the comparison at slot eight; it does not follow from canonicalizing just the displayed labels.
+
+With mask \(247\) at \(X\), there is a stronger conclusion. A minimal extra label \(z\) (in the induced set of extra labels) either truly follows \(X\), or is available already at slot nine. In the latter case its predecessors lie among the first eight labels and cannot include \(v\); its mask is at most \(255-8=247\). The canonical minimum at slot nine forces this mask to be exactly \(247\), so \(z\) waits for \(E,r_1,r_2\) as well as \(r_0\). Repetition of a complete mask is legal; this does not imply \(X<z\). This checks the root hypothesis in a true canonical full \(K_v\) under the named head, not the exterior hypothesis on \(F\) or its minimal successors.
+
+Both extensions were independently checked. They are extensions of the original conditional annex, not proofs of the full native key, current alias membership, a live F/U grade, or any change to a D9 count. No original verifier is used.
