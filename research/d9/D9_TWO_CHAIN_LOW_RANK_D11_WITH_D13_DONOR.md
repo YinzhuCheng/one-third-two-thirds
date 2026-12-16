@@ -18,3 +18,134 @@ In any such bad word, the nine incomparable names of \(c\) are exhausted by \(u,
 With masks \((0,0,1,1,2,5,3,11,13,39,67)\), the poset is truly width five and D9, and \((Z,N(ub),N(cR),N(ba))=(29600,8460,12660,9800)\), so the full fixed score is \(-60\). This violates (H) even though it has the real D13 donor. With masks \((0,0,1,1,2,5,11,75,75,335,239)\), (H) holds but no D13 exists, and \((3160,770,1588,980)\) gives \(-96\). This second poset has width four and D9; adding five mutually incomparable common top labels (mask 2047) gives width five and multiplies the score by \(5!\). Neither is a counterexample to the presence of a balanced pair, nor assumed to have the specified canonical entrance; both are failures of this fixed unrestricted score.
 
 In a complete canonical \(K_c\) prefix with fixed first five marks and true D5 at position six, an unmarked D1 or D3 would preempt that display. A minimal potential violator of (H) must consequently have precisely \(a,b,v\) in its full predecessor set. Thus a real displayed D13 supplies the structurally needed donor. The independently checked theorem does not by itself establish any new live key: the cited #110 and #112 references are already P.
+
+## Appendix: the aligned D11 three-direction price
+
+This appendix is independent of the opening \(2\delta(ub)+\delta(cR)\) argument. In particular, \(cR\) from that older mechanism is **not** an inverse for the aligned original references considered here. Write \(H=(a,b,u,v,c,R,S)\) for the true lower ideal with complete masks \((0,0,1,1,2,5,11)\). Assume D9 and the true two-chain entrance \(P\setminus\uparrow a=\{b<c\}\), with actual minima \(a,b\). Thus \(D(R)=\{a,u\}\), \(D(S)=\{a,b,v\}\), and every exterior point is genuinely above \(a\). For every actual complete exterior word \(E\), require its first point, if any, to wait for \(c\), \(R\), \(S\), both \(u,v\), or both \(b,v\). The complete native canonical \(K_c=P\setminus U(c)\) with these seven actual prefix labels gives this condition: a true first exterior point not waiting for \(c,R,S\) has full predecessors among \(a,b,u,v\); a usable mask below the recorded 11 preempts it in \(K_c\). The possible nonpreempting masks are 11,13,15. The ideal need not be exhausted.
+
+Set \(\delta_E(xy)=3N_E(x\prec y)-Z_E\) and \(J_j=j\delta(vu)+\delta(cv)+\delta(Rc)\), using the same complete source law and the indicated directions. The principal conclusion is the **paper** bound
+\[
+ Q_E=3\delta_E(vu)+2\delta_E(cv)+2\delta_E(Rc)\ \ge156
+\]
+for every true exterior word, without a width or minority hypothesis. The empty exterior attains 156. A separate argument in §4 proves \(J_3(P)>0\) under strict original-law \(b\)-minority; it still uses a finite endpoint kernel and is not a stronger grade of any native key.
+
+Throughout write \(B,U,V,C,r,s\) for the actual final exterior gaps for \(b,u,v,c,R,S\). They obey
+\[
+ 0\le B\le C\le4,\qquad 0\le U\le r\le5,\qquad 0\le V\le5,\qquad \max(B,V)\le s\le6.
+\]
+Indeed all points before a head label's first exterior successor are genuine incomparables of that label; \(c,R,S,v\) have respectively 5,4,3,4 such points in the whole seven-head ideal. The true relations \(b<c,\ u<R,\ b,v<S\) provide the coupled inequalities. The first-gate condition gives \(C=0\), \(r=0\), or \(V=0\) and at least one of \(U,B\) zero (a first point waiting for \(S\) gives \(B=V=0\)).
+
+### 1. Fixed short words and true late orders
+
+Place the actual head labels around the whole true exterior order. Early means before its actual first point. Given the late head sequence \(\pi\), give its labels nondecreasing positive hole numbers up to their actual caps. Each such assignment and each bare head word whose last labels are \(\pi\) give a distinct real full word. In particular same-hole permutations are not identified. All short scores quoted below can be recovered by summing the corresponding unit score over the 111 bare orders of the seven-head ideal; equivalently generate them by adding one actual minimal label of the remaining ideal at a time. The unit score for \(Q\) is \(9[vu]+6[cv]+6[Rc]-7\).
+
+| Late suffix \(\pi\) | empty | \(S\) | \(R\) | \(RS,SR\) each | \(c\) | \(cS,Sc\) each | \(cR\) | \(Rc\) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Sum \(Q\) | 156 | 48 | 26 | 4 | 82 | 30 | −14 | 52 |
+
+For the \(c,R,S\) suffix the sums for \(R\prec c\) and \(c\prec R\) are respectively 28 and −20 per order. A \(b,c,S\) suffix gives 6, and adding \(R\) gives respectively 7 and −5 on those orientations. In each place that we use a price, the real labels and price are fixed, not selected by the exterior word.
+
+### 2. The whole paper bound
+
+**If \(C=0\).** Both \(b,c\) are early. When \(u\) is late it is followed by \(R\); the \(u,R\) suffix gives 36 and each permissible \(u,R,S\) order gives 30. A late \(v\) forces \(S\) late. Holding the true \(u,R,S\) skeleton and its holes, only the returns with \(u\prec v\) can be negative (−3 apiece); before \(S\) and after \(u\) there are at most five physical holes and the extra slot split by \(R\). The \(30\) payment covers them separately on each skeleton. We may therefore retain only the \(u\)-early group.
+
+There are \(L=V(s+1)-\binom{V+1}{2}\) real late \(v,S\) pairs; each gives \(14\), or \(-6\) per extension by a late \(R\), with at most \(r+2\) return slots. Thus
+\[
+ Q_E\ge156+26r+48s+4(rs+\min(r,s))+(2-6r)L. \tag{A}
+\]
+The \(r=0\) case is immediate. For \(1\le r\le5\), replace \(L\) by \(\binom{s+1}{2}\); the lower bound is concave in \(r\). At \(r=1\) the resulting expression is \(\ge156\) on \(0\le s\le6\); at \(r=5\) the concave quadratic on \(0\le s\le5\) is bounded by its two ends \(286,226\). Consequently these bounds cover the region \(s\le5\). When \(s=6\), keep instead the actual \(L\le20\) from \(V\le5\). The resulting bound is affine on \(1\le r\le5\), with endpoints 418 and 154; the integer locations \(r\le4\) are therefore at least 220. At \(r=5\), (A) gives at least 154. If \(V\le4\) then \(L\le18\) and already suffices. If \(V=5\), there is a true pair in which \(v\) uses hole 1 and \(S\) hole 6. The latter does not split a true \(R\)-slot at cap 5, saving 6. That saving may be added after the same endpoint bound for this single \(r=5\) case.
+
+**If \(r=0\).** Then \(u,R\) are early. Late \(v,S\) gives 14. The \(c,S\) skeleton contributes 30: the only negative v-returns have \(v\prec c,S\), at most five at −4. The \(b,c,S\) skeleton contributes 6: the same negative prerequisite leaves at most five holes plus the split at \(b\), at −1. The other late arrangements contribute nonnegatively. This leaves at least the complete all-early 156.
+
+**If \(V=0,\ U=0\) or \(B=0\).** If \(u\) is late, the true \(v\prec u\) contributes at least 2 per word regardless of the other two inversions; hence retain \(u,v\) early. The terms without late \(c\) give
+\[
+ 156+26r+48s+4(rs+\min(r,s)).
+\]
+If \(c\) is at actual late hole \(j>r\), every related late group is nonnegative: all \(R\)-returns are before \(c\). If \(1\le j\le r\), sum all \(R\)-returns for each fixed remaining skeleton. With \(b,S\) early the sum is \(82+52j-14(r-j+1)=68+66j-14r\). With \(b\) early and \(S\) late it is at least
+\(-10+48j-20r+48[S\prec c]\); with \(b\) late (so \(S\) late) at least \(3+12j-5r+12[S\prec c]\). To obtain the latter two bounds, count the \(j\) opportunities before \(c\), with an additional split when \(S\prec c\) (and always an additional split from late \(b\prec c\) for late \(b\)). After \(c\) there are at most \(r-j+1\) opportunities plus a split from \(S\) if it is in range and after \(c\). Keeping an extra possible negative slot only lowers the bound.
+
+For \(r\le4\) all \(j\ge2\) terms are nonnegative. If the first \(c\)-hole exists with \(j\le r\), the \(b,S\)-early reserve is at least64; late \(S\) with \(b\) early costs at most \(42(s+1)\); late \(b\) costs at most \(5s\) (the extra order \(S\prec c\) in the common hole is nonnegative). Even retaining only \(156+48s\) from the terms without late \(c\) then gives \(178+s\). If no such \(j=1\) term exists, do not draw on that reserve; the original \(156\) remains. For \(r=5\) and actual \(j=1\), the \(b\)-early late-\(S\) case is bounded below by \(-62s-14\), including the possible one order \(S\prec c\); late \(b\) costs at most \(10s\). Together with the \(b,S\)-early term 64 and the original reserve \(286+68s\), this gives \(336-4s\). If \(j=2\) occurs, its additional early \(S\) term 130 pays its late-\(S\) cost at most \(14s\) and all late-\(b\) terms are nonnegative. Later terms are nonnegative. These groups are separated by the fixed actual \(c\)-hole and the \(R\)-erased skeleton. This completes the lower bound without a cutoff scan; 1,720 conservative vectors were only a cross-check.
+
+### 3. True scope checks
+
+Append these absolute complete masks to \(H\), in the given order. The first two checked examples are width five, D9 and strict \(b\)-minority; both genuinely miss the former \(c,R,S\) first-support rule (the earliest outer mask is 13 or 15). Actual-ideal deletion independently gives:
+
+| Added masks | \(Z\) | \(N(ba)\) | \(N(vu),N(cv),N(Rc)\) | \(J_1\) | \(Q\) |
+|---|---:|---:|---|---:|---:|
+| 13,141,415,415,415 | 14970 | 4068 | 7290,2736,4332 | −1836 | 3228 |
+| 15,143,415,415,415 | 13032 | 4068 | 6372,2736,3438 | −1458 | 3168 |
+
+Each has six true exterior words and \(Q_E=538,528\), respectively. \(Q=2J_1+\delta(vu)\). The biggest late \(c,R,S\) zone itself still owes 672 under \(Q\) per true exterior word; the other same-word recoveries matter.
+
+### 4. A separate finite-endpoint theorem: strict full-law minority implies \(J_3(P)>0\)
+
+Two true D9 pressure models obtained by adding \((23,151,407,919,1943,4031)\) or \((37,165,421,933,1983,4031)\) to the same \(H\) give \((Z,N(ba))=(2291,966),(1960,406)\) and \((\delta(ba),J_3)=(607,-541),(-742,289)\). The integer combination with coefficients \(742,607\) is \((0,-225999)\). This refutes any single common additive minority price that works at each conditional model. It is not a single original poset; indeed the first pressure model is not a minority model.
+
+Let \(M\) be the actual exterior points not above \(c\), an ideal in the exterior, and \(m=|M|\le4\) by the five head incomparables of \(c\). Read \(m\) from the whole poset once and use \(L_\lambda=J_3+\lambda\delta(ba)\), with \(\lambda=1,3/4,3/8\) at \(m\le2,m=3,m=4\), respectively. We will show \(L_\lambda(P)>0\). This allows removal of the minority term only under the strict original-law assumption.
+
+**The 32 \(C=0\) endpoints.** The late-\(u\) groups may be dropped: the \(u,R,S\) skeleton gives \(33+3\lambda\), each of at most six negative late-\(v\) returns gives \(-6+3\lambda\), and the \(u,R\) group is positive. With \(D(q,t)=qt-\binom q2,\ L=D(V,s),\ k=\min(V,r)\), the remaining sum is
+\[
+\begin{aligned}
+M'&=rL+D(k,s)+D(k,\min(s,r)),\\
+F_\lambda&=150-3\lambda+(70+5\lambda)r+24s
+ +(17+4\lambda)(rs+\min(r,s))-(4-\lambda)(2L+3M').
+\end{aligned}
+\]
+For \(M'\), count the actual legal \(R\)-slots on each \(v,S\) late pair: \(r\) baseline slots plus separate splits by \(v\) and \(S\) when those labels are within its cap. Both extra slots exist if the same physical hole holds both labels.
+
+When \(r=k\) take \(V=\min(s,5)\), which lowers the sum; the resulting expression is discretely concave in \(s\) (the increments in \(L\) as \(s\) reaches 5 and then 6 are both 5), so use \(s=k,6\); the last difference is \((10\lambda-16)+(22\lambda-55)k<0\). When \(V=k\), the expression in \(s\) is affine on each side of \(r\); take \(s=k,r,6\). The cases \(s=k,6\) are affine in \(r\), allowing \(r=k,5\). For \(s=r\) the coefficient on \(r\) is
+\(111+9\lambda-(4-\lambda)(8k-3\binom k2)>0\); if the quadratic coefficient is nonnegative take the left end, otherwise take the two ends. Thus there are 32 distinct triples after deduplicating
+\[
+ (V,r,s)=(k,k,k),(k,k,6),(k,5,k),(k,5,5),(k,5,6),(5,k,6),\qquad 0\le k\le5.
+\]
+Taking integer floors of the minima over \(\min(V,r)\le j\) gives:
+
+| \(\lambda\), \(C=0\) | \(j=0\) | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| 1 |147|147|129|108|87|66|
+| \(3/4\) |147|112|62|13|−37|−86|
+| \(3/8\) |147|55|−37|−129|−222|−314|
+
+**The 50 \(C>0\) endpoints.** First take \(r\ge1\). The gate gives \(V=0\) and \(U=0\) or \(B=0\). Any retained \(u\)-late word has \(v\prec u\), and \(J_3+\lambda\delta(ba)\ge4-\lambda>0\) at that word (using the two other minimum contributions \(-1\)). Thus retain \(u,v\) early. The \(c\)-early reserve is at least \(147+70r+24s\). The \(b,S\)-early group at a real \(c\)-hole always gives at least \(56-8\lambda\ge48\), since its \(R\)-return terms are positive. For \(j\le r\), with \(b\) early and \(S\) late, the bare term is \(15-6\lambda\), each \(R\prec c\) return adds \(20-2\lambda\), and each \(c\prec R\) return adds \(-4-2\lambda\). With \(b\) late these become \(3-3\lambda,5-2\lambda,-1-2\lambda\), and the real late \(b\) splits a further good slot before \(c\). With at least \(j\) (or \(j+1\)) good slots and at most \(r-j+2\) bad slots, the lower bounds at \(j=1\) are \(-9,-12\); at \(j=2\) they are \(15,-6\); later all are nonnegative. If \(j>r\) the entire placement is nonnegative. At \(j=1\), there are at most \(s+1\) late \(S\) placements, each with at most one attached late \(b\) return, so their debt \(\le21(s+1)\) is paid by the base and the 48 early-\(S\) reserve. This leaves at least \(244+3s\); at \(s=0\) no late-\(S\) debt exists and there is already at least 265. At \(j=2\) each fixed \(c,S\) placement with \(b\) early covers the at most two late-\(b\) attachments for that very placement (not only two attachments for the entire second hole). If \(C\ge2\), another actual 48 is available from \(j=2\) with \(S\) early. Thus these \(r\ge1\) cases exceed all relevant lower bounds below.
+
+Now take \(r=0,\ U=0\). The short coefficients needed for the only nonzero late suffixes are:
+
+| Suffix | \(L_\lambda\), per literal order |
+|---|---:|
+| empty, \(S\), \(c\) | \(150-3\lambda,\ 24,\ 56-8\lambda\), respectively |
+| \(cS,Sc\) | \(15-6\lambda\) |
+| \(vS\) | \(-8+2\lambda\) |
+| \(cvS\) | \(4-\lambda\) |
+| \(vcS,vSc\) | \(-8-\lambda\) |
+| \(bcS,bSc\) | \(3-3\lambda\) |
+| \(bcvS\) | \(1-\lambda\) |
+| other legal \(b,v,c,S\) orders | \(-2-\lambda\) |
+
+If \(V=0\), allowing \(b\) to go late can only add nonnegative terms, so take \(B=0\); the minimum is at \(s=0\), as the \(S\)-dependent terms left over are nonnegative. This is checked directly, not counted among the 50 endpoints. If \(V\ge1\), each added legal \(b\)-hole cannot increase the total for the lower-bound calculation. Hold its true hole and the fixed \(c,S\) skeleton. There is at least one true late \(v\)-return before both \(c,S\): at the earliest positive hole before those names (and before \(b\), if needed). If no profitable type \(c\prec v\prec S\) occurs, even one negative return pays the no-late-\(v\) term, since \(3-3\lambda-(2+\lambda)=1-4\lambda<0\). This includes \(S\prec c\). If there is a return \(c\prec v\prec S\), then \(V\) reaches the actual \(c\)-hole, and both sides of the real \(b\) position before \(c\) give separate \(v\)-returns before \(c\). There are at most five \(v\)-returns between \(c,S\), priced \(1-\lambda\). The only possible positive residual under these bounds is \(1/4\) at \(\lambda=3/8\), requiring all five latter slots and only two former. This requires \(b,c\) in hole 1 and \(V=5\), with \(S\) in hole 5 or 6. For the same \(b,c\) positions use the genuine \(b,S,c\) order in hole 1. It has two true \(v\)-slots before \(S\), and gives \(3-3\lambda+2(-2-\lambda)=-1-5\lambda\); it pays even both possible \(1/4\) residues, with no reuse across \(b,c\) positions. Hence one may set \(B=\min(C,s)\).
+
+For \(s\ge\max(C,V)\) any added \(S\)-slot is strictly after the retained \(b,c,v\) placements, not another split of their old holes, so the extra amount per slot is constant and \(B=C\) there. It suffices to use
+\[
+ 1\le C\le4,\ 1\le V\le5,\quad V\le s\le6,\qquad s\le\max(C,V)\ \text{or }s=6.
+\]
+These are exactly 50 \((C,V,s)\) endpoints. For every listed suffix, start with one empty hole sequence and for each next label count weakly increasing holes up to its true cutoff. Multiply the number of sequences by its short coefficient and sum. The floor of the relevant minima, also including \(V=0\) directly, is:
+
+| \(\lambda\), \(C>0\) | \(C=1\) | 2 | 3 | 4 |
+|---|---:|---:|---:|---:|
+| 1 |195|159|—|—|
+| \(3/4\) |197|221|33|—|
+| \(3/8\) |201|254|208|10|
+
+These two small kernels use 32+50 distinct parameter positions shared by the prices, not 82 grades, and not the 1,720-vector consistency check of the paper theorem.
+
+**Return to the full original law.** For \(m\le2\) the tables for \(\lambda=1\) already give strict positivity for all actual words, since \(C\le m\). For \(m=3,4\) fix an actual word on \(M\) and one on the other exterior labels. Put \(q_i\) equal to the number of non-\(M\) labels before the \(i\)-th \(M\) label. Because \(M\) is a true ideal, the possible joins are exactly weakly increasing \(q_i\ge0\) with true upper cutoffs determined by the \(M\)-labels' first successors in the other word (or its real end). Each \(q_i\le8\): those earlier non-\(M\) labels are incomparable with this \(M\) label, and \(c\) is another incomparable. Each accepted tuple gives exactly one complete exterior word.
+
+If \(q_1>0\) then \(C=0\). The first \(M\)-label is an actual possible first exterior label (no earlier \(M\) predecessor and no predecessor outside \(M\)), so it waits for \(R\) or \(v\) by the genuine gate and its lack of \(c\). Thus \(\min(V,r)\le q_1\). If \(q_1=0\) and the tuple is nonzero, \(1\le C<m\). The all-zero tuple has positive reserve (at least 33 or 10). Apply the two tables on the other tuples to the following decreasing lower bounds by \(q_1\):
+
+| \(m\) | 0 | 1 | 2 | 3 | 4 | \(\ge5\) |
+|---|---:|---:|---:|---:|---:|---:|
+| 3 |190|110|60|10|−40|−90|
+| 4 |200|55|−37|−129|−222|−314|
+
+On the weakly increasing lattice \(0\le q_1\le\cdots\le q_m\le8,\ q_m\ge1\), the true upper cutoffs form a decreasing event, as are the displayed lower-bound functions. Uniform FKG yields that the accepted nonzero tuples have lower-bound average no smaller than the unrestricted nonzero lattice, when accepted tuples exist. The counts by \(q_1=0,\dots,8\) are \((44,36,28,21,15,10,6,3,1)\) and \((164,120,84,56,35,20,10,4,1)\); their respective weighted sums are \(11810,10308\). Thus every pair of fixed real internal exterior orders gives strictly positive score, also when only the all-zero tuple is accepted. This averages integer surpluses of true complete exterior words, not conditional probabilities with changed weights. Therefore \(L_\lambda(P)>0\) and strict original \(b\)-minority gives \(J_3(P)=L_\lambda(P)-\lambda\delta_P(ba)>0\).
+
+**Source boundary.** The aligned comparisons \(vu,cv,Rc\) are genuine inverse events on the matched literal direction, unlike the opposite \(cR\) mechanism above. The frozen physical/role crosswalk at this stage is 25 normalized keys and 26 aliases, including known old P entries, not 25 additional grades. This appendix neither registers live P/F/U membership nor retires any native computational dependency. The 82-endpoint conditional-minority theorem does not alter the paper scope of the leading \(Q_E\) result.
