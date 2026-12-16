@@ -738,3 +738,77 @@ Set the origin for the late coordinate at \(\max(v,L)\). Increasing the distance
 The integration of \(W\) is essential to the second argument. For example, on a real positive-volume background with \(v<L\) and \((W-L)/(T-L)=9/10\), the held-\(W\) hit probability is \(29999/112000<1/3\); nearby strict fibres give the same failure of the conditional bound. This does not constrain the original marginal to be below \(1/3\).
 
 Controls on the same nine-point native geometry, in physical order with \(x=7,y=8\): append \((175,703,295,2351,8191)\) for one genuine \(W\)-supported private name, giving \((Z,N(x<y),N(b<a))=(26645,12112,8440)\). Append \((191,703,295,2351,8191)\) for two, giving \((20810,8992,6705)\). In either place replacing the top by \((95,16383)\) leaves the true private upper endpoint later than the genuine \(v,W\)-successor of mask 95; the corresponding tuples are \((104150,48250,33184)\) and \((88227,39095,28455)\). All have W5, D9 and strict \(b\)-minority. Full canonical naming in \(K_v\) can exchange the two actual children; these remain fixed physical comparisons and are not automatic source-alias identifications.
+
+## True exterior support, a four-direction countercontrol, and fixed child-path scores
+
+Retain the nine-point **true lower ideal** \(H=(a,b,u,v,W,r,s,x,y)\) with complete masks \((0,0,1,1,3,7,7,39,39)\), and put \(O=P\setminus H\). In the original \(W\)-between reference \(\tau\), the seven-label projection is \(a,b,u,v,r,W,s\). The relative order of the *six* labels \(v,r,W,s,x,y\) therefore begins with \(v\) and has \(r<_{\tau}W<_{\tau}s,\ r<_{\tau}x<_{\tau}y\); \(x,y\) here are named once in their true reference order. The six possible projections on \(r,W,s,x,y\) are treated below without selecting or renaming a child per extension. Write \(\delta(ij)=3N(i\prec j)-Z\) on the indicated original extension group; \(i\prec j\) is extension order, whereas \(i<j\) is true poset order.
+
+### A paper lower endpoint from the original support gate
+
+Assume the original support gate: each exterior point waits for at least one of \(v,r,s\), or waits for all of \(b,u,W\). If
+\[
+U(v)\cap O\subseteq U(x)\cup U(y),
+\]
+then \(\delta_P(rv)>0\). This only gives the fixed direction \(\Pr(r\prec v)>1/3\); it does not assert its upper endpoint.
+
+Delete \(r,v\), and fix a true complete remaining word. Let \(L\) be the last of \(a,b,u\). No exterior point can precede \(L\): if it waits for \(v\), the inclusion says it waits for a real child of \(r\); otherwise the support gate already makes it wait for all of \(a,b,u\). Also \(s,x,y\) need \(L\), so at most \(W\) can precede \(L\) in addition to those three. Insert \(r\) into its \(k\ge1\) actual consecutive slots after \(L\) and before its first real successor. For the earliest slot, let \(j_0\le4\) be the number of \(v\)-slots after \(a\) and before the inserted \(r\). The corresponding counts for the \(k\) slots are \(j_0,\ldots,j_0+k-1\). Every real \(v\)-successor waits for a child of \(r\), so all the \(r\)-slots precede the first \(v\)-successor. Consequently the total number \(p\) of possible \(v\)-slots is constant across the \(r\)-choices, and \(p\ge j_0+k+1\): for the latest \(r\)-slot count one slot after \(r\) and another after a genuine child before the first \(v\)-successor (use the true word-end sentinel if absent). In each restored word \(r\prec v\) holds for \(p-j\) choices. The exact signed sum and lower bound are
+\[
+2kp-3kj_0-\tfrac32 k(k-1)\ \ge\ k(4-j_0+(k-1)/2)\ \ge0 .
+\]
+A true remaining word beginning \(a,b,u\) has \(j_0\le3\), so gives strict positivity.
+
+The set \(M=\{z\in O:x\nless z,\ y\nless z\}\) is a lower ideal of \(O\), by transitivity. If \(K_v=P\setminus U(v)=H\), the inclusion says exactly \(M=\varnothing\), but a genuine canonical first nine is not the same assumption as \(K_v=H\). For instance append complete masks \((71,175,1199)\). The actual first exterior point waits for \(s\) and no \(v,x,y\); the other two wait for \(v,x\). This gives \(|M|=1\), with \(Z=15148,\ N(ba)=4760,\ \delta(rv)=9212,\ \delta(yx)=-2569\). It is true width five and D9: the original five-antichain survives, and after the nine head points the mask-71 point can extend the chain through \(s\) while the last two extend the chain through \(x\). In the full \(K_v\), the original root choice gives \(39,39,71\) at the tail, and its swap gives \(39,71,71\), so the original nine-point entrance remains canonical. This is a physical example, not an alias claim.
+
+### A genuine nineteen-point obstruction to the four-direction list
+
+With physical order \(a,b,u,v,W,r,s,x,y,9,\ldots,18\), use the complete masks
+\[
+(0,0,1,1,3,7,7,39,39,\ 13,559,703,1727,7935,6143,8191,4095,8191,16383).
+\]
+They are transitive, all exterior points truly wait for \(v\), and the original two mask-39 children precede the lex alternative with both masks 71 after swapping the roots. In particular \(K_v=H\). The incomparable degree vector is \((1,4,3,7,8,4,9,6,9,6,5,5,4,5,6,5,6,5,4)\). The antichain \(\{v,W,s,x,y\}\) and the five chains \(a<u<r<x<11<16,\ b<W<13<18,\ v<9<10<12<14,\ s<15,\ y<17\) certify width five. The true reference literal \(\texttt{012354678}\) is legal.
+
+Complete ideal recurrence gives \(Z=22668120,\ N(ba)=6590880\) (strict minority) and these whole-law values:
+
+| Direction | Hit count | \(\delta\) |
+| --- | ---: | ---: |
+| \(r\prec v\) | 6808560 | −2242440 |
+| \(v\prec u\) | 7551480 | −13680 |
+| \(s\prec W\) | 7555920 | −360 |
+| \(W\prec r\) | 7554240 | −5400 |
+| \(y\prec x\) | 7374240 | −545400 |
+| \(x\prec y\) | 15293880 | 23213520 |
+
+Thus \(x\parallel y\) but \(\Pr(x\prec y)>2/3\), and every one of the four proposed escape directions is negative (maximum \(-360\)); no nonzero combination with nonnegative weights on only those four can help. This is **not** a no-balanced-pair example. For example \(xs\) has \(\delta(xs)=13816080\) and the first score below gives \(13264920>0\) in this very model.
+
+### A structured-finite path allowing the actual children
+
+Assume the genuine nine-point D9 geometry stated above. According to the fixed reference **once**, choose this score; all listed terms are true incomparable reversals. No support inclusion from the paper lower endpoint is needed.
+
+| \(\tau\) restricted to \(r,W,s,x,y\) | Fixed score |
+| --- | --- |
+| \(r,W,s,x,y\) | \(\delta(Wr)+\delta(sW)+\delta(xs)+\delta(yx)\) |
+| \(r,W,x,s,y\) | \(\delta(Wr)+\delta(xW)+\delta(sx)+\delta(ys)\) |
+| \(r,W,x,y,s\) | \(\delta(Wr)+\delta(xW)+\delta(yx)+\delta(sy)\) |
+| \(r,x,y,W,s\); \(r,x,W,y,s\); \(r,x,W,s,y\) | \(\delta(sW)+\delta(Wx)\) |
+
+Delete \(W,r,s,x,y\), fix the resulting true projected word, and cut just after its last \(a,b,u\), called \(L\). Equivalently fix the actual complete exterior order \(E'\) after deleting the three marked \(a,b,u\) from that projection, **retaining \(v\) in \(E'\)**, and fix the positions of \(a,b,u\) *in the five-deleted projection*, not their eventual absolute ranks. The four \(r,s,x,y\) must follow \(L\); \(W\) can be restored before or after it if truly allowed. For late \(W\), the residual five labels \((W,r,s,x,y)\) have internal masks \((0,0,0,2,2)\). Their last legal post-\(L\) holes \((w,t,s_0,f,g)\) satisfy
+\[
+0\le w\le4,\qquad 0\le s_0\le5,\qquad 0\le t\le\min(f,g),\quad f,g\le6.
+\]
+For \(W\) count four incomparable labels \(r,s,x,y\) inside the residual five *and* \(u\) already in the projection; for \(s\) count its four internal incomparabilities. For \(x,y\) count the three internal incomparabilities each. The \(r\)-cap inequality is true predecessor inclusion. A last hole bounds the number of successive out-of-head points crossed before the first actual successor, or just the tail length when there is none. An infeasible late-\(W\) entry gives no late words. An early \(W\) at a given feasible projected position contributes the \(w=-1\) row: \(W\) fixed ahead of the other four and no extra choice of its hole. The number of earlier physical \(W\)-positions is restored only once. Same-hole child orders remain distinct when legal.
+
+Here is a reproducible finite kernel. For each of the 40 bare linear extensions \(\pi\) of the residual five, weakly increase its hole assignments. With \(F_6(j)=1\) and \(h=(w,t,s_0,f,g)\), compute \(F_i(j)=\sum_{j\le\ell\le h_{\pi_i}}F_{i+1}(\ell)\), with empty sums zero. Multiply \(F_1(0)\) by \(3\) times the number of that price's hits in the bare ordering minus the number of its terms. For \(w=-1\), restrict to \(W\) first and require its formal hole zero; that one fixed position represents the early \(W\). Include every state \(w=-1,\ldots,4,\ s_0=0,\ldots,5,\ 0\le t\le f,g\le6\), exactly \(36\sum_{t=0}^6(7-t)^2=5040\). Equivalently realize the post-\(L\) projected word as a fixed chain, impose the indicated true cutoffs, and count on ideals. The two counts agree. The per-\(t\) minima before the early/late repair are:
+
+| \(t\) | States | Price 1 | Price 2 | Price 3 | Price 4 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 | 1764 | −22 | −46 | 4 | 8 |
+| 1 | 1296 | 6 | 36 | 58 | 20 |
+| 2 | 900 | 7 | 80 | 125 | 40 |
+| 3 | 576 | 17 | 140 | 227 | 70 |
+| 4 | 324 | 41 | 224 | 371 | 112 |
+| 5 | 144 | 83 | 336 | 564 | 168 |
+| 6 | 36 | 147 | 480 | 813 | 240 |
+
+The four sums over states are \(4951915,5017117,8697010,10118333\). There are exactly 7 negative slices in price 1 and 13 in price 2, all with \(t=0,g=6,w\ge0\). The three labels \(W,s,x\) already incomparable to \(y\) leave six places. Every \(E'\)-label before \(L\) would consume one more: it cannot be above \(y\) and occur before its actual prerequisites, and cannot be below \(y\) (true idealhood for exterior points, and the true pair \(v\parallel y\) for the retained \(v\)). Thus \(g=6\) forces \(E'\) to have **nothing** before \(L\). All three consecutive prefixes \(abu,aub,bau\) are legal and yield the same late-\(W\) state \(P\). In \(abu,bau\), and only in those two, there is also a single early \(W\)-position after the second label and before \(u\), each with the \(w=-1\) score \(P_-\). Under the same \(E'\) and actual cutoffs merge exactly \(3P+2P_-\), not a freely chosen weighting and not an extra donor reused elsewhere. The repaired 7 and 13 minima are \(1,38\), respectively. Every other present slice is already strictly positive, so the chosen fixed score is positive in the original complete law.
+
+The true-support inclusion argument is paper; the four-score replacement is **structured finite**, carrying the 5040-state count and the 20 actual prefix payments. Source identity, exact original-reference coverage and proof-grade transfer to W5 are separate; nothing here changes the native denominator or grades.
