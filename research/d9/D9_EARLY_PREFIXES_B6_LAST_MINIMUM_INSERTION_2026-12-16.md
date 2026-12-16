@@ -205,3 +205,176 @@
  \Pr(y\prec F)\le \frac32p+\frac{30}{77}(1-\pi_F).
 \]
 所以只要某个**固定** \(F\) 满足 \(\pi_F\ge51500231/90000000\)，即得 \(\Pr(y\prec F)\le2/3\)。对多于两枚外部极小元，本文未从两两多数推出这项首出概率，也不宣称关闭该情形。这是同前驱外部极小元的结构子类，不作任何 B.6 整行升级。
+
+## 补充：三枚同前驱外部极小元的 724 型精确证书
+
+这是下述 D9 子域的**结构化有限证书**，不覆盖任意更大的外部前沿。
+The model below retains the same original probabilities and fixed named comparisons. Retain the original
+uniform linear-extension law. The four-point ideal is
+\(Q=\{a,b,x,y\}\), where \(a,b,y\) are true minima and \(D(x)=\{a\}\).
+In the induced poset \(P\setminus Q\), assume the complete set of minima
+is exactly \(\{F,G,H\}\), and that each has the same **full** predecessor
+set \(D(F)=D(G)=D(H)=\{a,b,x\}\). The intended majority reference
+has \(x\) before \(y\) before \(F,G,H\), with the three latter labels
+fixed in that order. The comparison bound below uses only the four
+specified original reverse caps, not an independently chosen order in
+each exterior group.
+
+### 原律投影与真实截止
+
+Delete \(a,b,x\), and write \(R=P\setminus\{a,b,x\}\). Its true
+minima are \(y,F,G,H\). Every label outside \(Q\) is one of \(F,G,H\)
+or lies above one of them, so all three deleted labels precede every
+exterior label. Each fixed word on \(R\) lifts to three original words
+if \(y\) is not first in \(R\): only the three orders of \(a,b,x\)
+with \(a\prec x\) are free. If \(y\) is first in \(R\), it may be
+in any of the four real positions among these three labels before
+the first point of \(P\setminus Q\), giving twelve lifts. Dividing
+these lift counts by the same factor three retains the exact projected
+weight \(1+3[y\text{ first in }R]\).
+
+Among the twelve lifts in the latter case, exactly eight have
+\(y\prec x\), as \(x\) has rank \(2,3,3\) in its three bare orders.
+In the former case none has \(y\prec x\). Therefore, when probabilities
+are taken under the **original** law,
+\[
+  \Pr(y\text{ first in the projection onto }R)
+     =\tfrac32\Pr(y\prec x).
+ \tag{6a}
+\]
+This is not the probability that \(y\) is first in the whole original
+word, nor is the projection uniform on the extensions of \(R\).
+
+Now fix a complete legal word \(E\) after deleting the four minima
+of \(R\). Each restored minimum has an initial interval of available
+gaps. Its number \(d_v\) of gaps is the one-based position in \(E\)
+of its first true successor (or \(|E|+1\) if there is none).
+Before that cutoff all exterior points are incomparable to the
+minimum in question. The original \(y\) is already incomparable to
+\(a,b,x,F,G,H\), giving \(d_y\le4\) in D9. Each of \(F,G,H\) is
+already incomparable to the other three retained minima, giving
+\(d_F,d_G,d_H\le7\). If \(E\) is nonempty, its first label is not
+a true minimum of \(R\), yet has no predecessor in \(E\); hence
+at least one of the four cutoffs is 1. For empty \(E\) all four are
+1. This yields the enlarged set of \(4\cdot7^3-3\cdot6^3=724\)
+integer profiles. The check need not suppose every profile is
+physically realizable.
+
+### 精确比较计数与有限证书
+
+For any list of \(k\) deadlines \(p\), let
+\[
+ C(p)=\prod_{i=1}^k(p_{(i)}+i-1),
+\]
+with \(p_{(i)}\) in nondecreasing order. Inserting the true minima
+in that order gives \(p_{(i)}+i-1\) choices at step \(i\), since every
+already inserted minimum is before the current deadline and splits
+one available gap. The insertion sequence is recovered uniquely
+from the full word, including both orders within any common gap.
+
+If the desired order is \(i\prec j\), shorten the longer deadline
+of this pair to the shorter one in a new list \(p'\). The two
+minima now have identical *conditional windows* in the fixed word
+\(E\). Exactly half of the new fillings have \(i\prec j\). Hence
+the count \(A(p;i,j)\) in the original unweighted group is
+\(C(p')/2\) if \(p_i\ge p_j\), and \(C(p)-C(p')/2\) otherwise.
+Indeed when the longer-window point precedes the shorter-window
+point both necessarily lie in the shorter window. This does not
+change the real poset; equal windows are used only inside this
+one conditional counting problem.
+
+In the list \(p=(d_y,d_F,d_G,d_H)\), put \(p_3=(d_F,d_G,d_H)\).
+Forcing \(y\) first in \(R\) leaves exactly \(C(p_3)\) unweighted
+fillings, with the other three cutoff windows unchanged relative
+to \(E\). Write \(N\) for the completion count with projected
+weights after the common factor three has been removed. The five
+required counts are exactly
+\[
+\begin{aligned}
+ N&=C(p)+3C(p_3),&
+ N_y&=4C(p_3),\\
+ N_{Fy}&=A(p;F,y),&
+ N_{GF}&=A(p;G,F)+3A(p_3;G,F),\\
+ N_{HG}&=A(p;H,G)+3A(p_3;H,G).
+\end{aligned}
+\]
+Here \(N_y\) counts \(y\) first in \(R\). The term \(N_{Fy}\)
+requires no correction, as it is disjoint from \(y\) first.
+All corrections use the same completions, with the same sign.
+
+The following independent integer loop specifies the whole
+finite check. Labels are indexed from zero in the displayed
+deadline lists; // is exact integer division for the even
+shortened pair count.
+```python
+from itertools import product
+from math import prod
+
+def count(p):
+    return prod(d + i for i, d in enumerate(sorted(p)))
+
+def ordered(p, i, j):
+    pp = list(p)
+    pp[i] = pp[j] = min(p[i], p[j])
+    twins = count(pp)
+    assert twins % 2 == 0
+    return twins // 2 if p[i] >= p[j] else count(p) - twins // 2
+
+zeros = []
+positive = []
+seen = 0
+for p in product(range(1, 5), range(1, 8), range(1, 8), range(1, 8)):
+    if min(p) != 1:
+        continue
+    seen += 1
+    p3 = p[1:]
+    c3 = count(p3)
+    N = count(p) + 3 * c3
+    fy = ordered(p, 1, 0)
+    y1 = 4 * c3
+    gf = ordered(p, 2, 1) + 3 * ordered(p3, 1, 0)
+    hg = ordered(p, 3, 2) + 3 * ordered(p3, 2, 1)
+    margin = 13 * (3 * (fy + y1) + 2 * (gf + hg)) - 51 * N
+    assert margin >= 0
+    if margin == 0:
+        zeros.append((p, N, fy, y1, gf, hg))
+    else:
+        positive.append(margin)
+
+assert seen == 724 and min(positive) == 31
+assert zeros == [((1, 1, 3, 7), 208, 50, 144, 57, 60)]
+```
+Thus the original-weighted score
+\[
+ 3\big[\Pr(F\prec y)+\Pr(y\text{ first in }R)\big]
+       +2\big[\Pr(G\prec F)+\Pr(H\prec G)\big]
+ \ \ge\ \frac{51}{13}
+ \tag{6b}
+\]
+in every fixed group and after averaging over the real exterior
+words in proportion to their original weights.
+
+For a **true** equality profile, take labels in order
+\(a,b,x,y,F,G,H,E_1,\ldots,E_6\) with zero-based complete
+predecessor masks
+\[
+ (0,0,1,0,7,7,7,31,159,447,959,1983,4031).
+\]
+The \(E_i\) form a true chain; their first true waits for
+\(y,F,G,H\) respectively are at \(1,1,3,\text{none}\).
+Its maximum incomparable degree is nine and it has \(624=3N\)
+original extensions. This is a sharpness calibration for (6b),
+not a candidate satisfying all source majority assertions.
+
+Under the original majority/mean-rank hypothesis for the fixed
+directions, \(\Pr(y\prec x),\Pr(F\prec y),\Pr(G\prec F)\) and
+\(\Pr(H\prec G)\) are all at most
+\(q_0=.333334\). Equation (6a) makes the upper bound in (6b)
+\[
+  3(q_0+\tfrac32q_0)+4q_0=\tfrac{23}{2}q_0
+        =3.833341<51/13,
+\]
+a contradiction. The proof is the stated true three-exterior-minimum
+branch with a new small integer certificate. It does not settle a
+general four-or-more frontier, alter prior paper-only proofs, or
+claim source-row, appendix, or catalogue credit.
