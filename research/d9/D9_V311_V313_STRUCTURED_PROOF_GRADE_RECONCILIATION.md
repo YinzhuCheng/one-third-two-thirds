@@ -103,3 +103,94 @@ Since \(h_R-t\le B-t+m\) (the further exterior points not waiting for \(R\) are 
 If \(m=0\), every nonleak waits for \(R\), so \(h_R=t\) when \(t\ge1\). For \(t\le3\), \(54-9t(t-1)\ge0\) and the \(h_c-t\) contribution is nonnegative. In addition the actual eighth label can start an exterior word (its full predecessors are in \(Q\), since \(K_c\) is a true ideal), so there is a positive \(t=0\) exterior group. Hence the full original score is strictly positive even for **\(B=3,m=0\)**. No larger class with \(m>0\) is concluded from the equal canonical mask alone.
 
 Two exact D9 controls on the same seven-point head clarify the boundary. With appended complete masks \((39,79,335,847)\), the appended physical labels \(8,9,10\) are the three leaks, and \(m=0\); \((Z,N(ba),N(vu),N(Rc))=(1302,360,570,766)\), giving \(S=480\). Add a single label of complete mask 1887: it is \(c\)-only, so the actual \(K_c\) and its canonical sequence do not change. The true exterior order \(\texttt{8,9,10,11,7}\) then has \((t,h_R,h_c)=(3,4,3)\), with 424 original completions of total score \(-72\); nevertheless the full counts are \((1726,475,770,924)\), giving \(S=408>0\). Exhaustive original-word counts on these small fixtures reproduce both totals and each exterior group; both have maximum incomparability degree 9. Thus this last example refutes an unqualified *per-exterior* conclusion, not positivity of the full original score. No source key, historical flag count, or live grade is changed by this subsection.
+
+### Equality 79 with a real eighth \(R\)-successor: the common \(5:2:1\) comparison
+
+Let \(Q=(a,b,u,v,c,R,W)\) be the same true seven-point lower ideal, with complete masks \((0,0,1,1,2,7,13)\). A *leak* is an exterior point above neither \(c\) nor \(R\). Assume D9, assume that every leak has \(Q\)-support 79, and assume there is a genuine exterior minimum \(g\) with complete predecessor mask 39 or 47 in \(Q\). Thus \(R<g\) and \(c\parallel g\); no condition is put on the remaining exterior order beyond these true relations. Write
+\[
+\Delta_\alpha=\alpha\delta(ba)+2\delta(vu)+\delta(Rc),\qquad
+\delta(ij)=3N(i\prec j)-Z
+\]
+on the full original words, or on any indicated group with its own raw count \(Z\). Then \(\Delta_5>0\). The proof gives \(\Delta_\alpha>0\) for \(5\le\alpha<766/135\) and \(\Delta_{766/135}\ge0\); \(766/135\) is the largest possible coefficient for uniform nonnegativity with the other two coefficients fixed.
+
+**Physical entry.** This includes the equal-79 native entry of the preceding subsection: in the *complete* physically canonical \(K_c\), the first seven labels are \(Q\), the eighth is above \(R\), and the ninth complete mask is 79. The eighth label is a true exterior minimum because \(K_c\) is a lower ideal and its earlier points are just \(Q\). The ninth label has no exterior predecessor, so it could take the eighth position if the eighth mask exceeded 79. The eighth mask contains 39 and is different from 79, hence it is 39 or 47. Any truly minimal leak has complete mask at most 79 and can take the ninth position; canonicality forces equality. Every other leak is above a minimal one, cannot have \(c\) or \(R\) as a predecessor, and hence has the same \(Q\)-support 79. These are statements about the full physical masks, not about a shorter recanonicalized restriction or a reference relabeling.
+
+**A first exterior point above \(c\) or \(R\).** Fix a full exterior order, then fix its actual first exterior point, the set \(I\) before it, and the whole named suffix beginning there. All original completions of this data are the internal linear extensions of \(I\), each once. The twelve prefix bounds already displayed give the following vector lower counts for \((\delta(ba),\delta(vu),\delta(Rc))\):
+ 
+| \(I\) | lower count vector | \(\Delta_6\) lower bound |
+|---:|:---|---:|
+| 18 | \((2,-1,-1)\) | 9 |
+| 19 | \((3,-3,-3)\) | 9 |
+| 23 | \((3,-6,-6)\) | 0 |
+| 27 | \((3,12,-6)\) | 36 |
+| 31 | \((4,10,-20)\) | 24 |
+| 39 | \((0,-3,6)\) | 0 |
+| 47 | \((-2,1,22)\) | 12 |
+| 55 | \((3,-9,0)\) | 0 |
+| 63 | \((5,2,2)\) | 36 |
+| 95 | \((0,15,-30)\) | 0 |
+| 111 | \((-6,6,42)\) | 18 |
+| 127 | \((-1,23,14)\) | 54 |
+
+Set \(\epsilon=6-\alpha\), so \(44/135\le\epsilon\le1\). Only 23 and 55 become negative, each by \(3\epsilon\). Replace the prefix group \(I=23\) or 55 by \(I'=I\cup\{v\}=31\) or 63, respectively, deleting \(v\) from its actual suffix while fixing every other suffix label in order. This is legal: \(D(v)=\{a\}\) is already present, advancing \(v\) does not violate any true successor constraint, and all linear extensions of the new prefix ideal allow the same reduced suffix. An inverse group reinserts \(v\) strictly after the first exterior point and before its first true successor, including \(W\). There are at most five exterior points before the first exterior successor of \(v\) (it already has four incomparable points in \(Q\)); the only possible other intervening core label is \(R\), and only for \(I=23\). Thus one group 31 has at most six incoming groups, and one group 63 at most five. The two receiver classes are disjoint and the rest of the suffix is part of the receiver data. Their respective bounds \(24-4\epsilon\) and \(36-5\epsilon\) cover \(18\epsilon\) and \(15\epsilon\), without using the all-core group \(I=127\), whose score is strictly positive. This also proves the new price on the older no-leak domain under D9, without requiring an exterior \(g\). The old groupwise proof alone cannot justify the change of price: its exact rows 39 and 95 force the second coefficient to be twice the third, and exact row 55 then forces the first to be at least six times the third. It is the extra regrouping, not a separate choice of comparison per group, that makes the new weights possible.
+
+**The groups with initial leaks.** Delete the exterior \(g\) from the *exterior projection only*, and fix the entire remaining true exterior order \(E'\). Let \(t\) be its initial leak count and let \(P\) be the number of its points before its first true \(g\)-successor (or the full length). The actual \(g\) holes are exactly \(j=0,\ldots,P\), where \(j\) counts exterior points before \(g\). Every full word belongs to one such \(E'\) and one \(j\). Since \(c\) has five incomparable core points and also misses \(g\), the total leak count \(B\) is at most three. Let \(m=|U(c)\setminus U(R)|\); \(R\) has three incomparable core points, so \(B+m\le6\). The first \(P\) exterior points are incomparable with \(g\): \(g\) has no exterior predecessor. Therefore \(P\le6\) for mask 39 and \(P\le7\) for mask 47. If \(t=0\), every restored exterior starts with a nonleak and the preceding proof applies to each of them. This includes the empty continuation, with \(g\) as its first exterior.
+
+For \(t>0\), the cut before the first nonleak after \(i\ge1\) initial leaks has possible core sets only 95, 111, 127. The raw count vectors below are grouped by the number \(h\) of remaining core labels past the last required label of 79 in the actual internal core order. For fixed initial leak order, multiply column \(h\) by \(\binom{i+h}{h}\), not by a constant across the columns: this is the number of legal interleavings past that last required label. If the required core labels finish and the complete exterior itself ends in leaks, use the same computation with \(I=127\).
+
+| \(I\) | \(h=0\) | \(h=1\) | \(h=2\) |
+|---:|:---|:---|:---|
+| 95 | \((4,10,-20)\) | \((-4,5,-10)\) | |
+| 111 | \((-2,1,22)\) | \((-4,5,20)\) | |
+| 127 | \((5,2,2)\) | \((2,11,2)\) | \((-8,10,10)\) |
+
+Here the unweighted word counts by \(h\) are \((20,10),(11,10),(40,31,20)\). For \(j=0\), \(g\) precedes the first leak of \(E'\); at that leak the core is instead \(111\) or \(127\), in either case with \(g\) also present. The same small prefix counts give the following exact banks.
+
+| mask of \(g\) | \(I=111\) with \(g\): \(N;(\delta(ba),\delta(vu),\delta(Rc))\) | \(I=127\) with \(g\): \(N;(\delta(ba),\delta(vu),\delta(Rc))\) |
+|---:|:---|:---|
+| 39 | \(35;(-8,4,70)\) | \(192;(-3,15,120)\) |
+| 47 | \(32;(-8,7,64)\) | \(174;(-6,33,102)\) |
+
+These are fixed small-head counts: successively append a label whose full predecessor mask is in the current ideal, add each comparison hit when its second endpoint is appended, and in the three leak rows separate the finished words by \(h\). In row 95 the absent \(R\) follows \(c\); in row 111 the absent \(c\) follows \(R\). For \(j=0\), row 111 can restore the missing \(c\) in exactly \(h_c^0\) places strictly after the first leak, where \(h_c^0\) is the number of labels of \(E'\) before its actual first \(c\)-successor (or the length). After that first leak \(c\) is the only missing core label, and only its true first successor is an upper stop. Row 127 has one continuation. Thus \(\Delta_6=132+30h_c^0\) at \(j=0\), and the \(ba\) component is strictly negative.
+
+If the first nonleak of \(E'\) is \(c\)-only, let \(\ell=h_R^0-t\) with \(h_R^0\) the number of exterior labels of \(E'\) before its first true \(R\)-successor (or the length). Then \(1\le\ell\le6-t\), \(h_c^0=t\), and \(P\ge t+\ell\) since every \(g\)-successor is an \(R\)-successor. Let \(s_i=54-9i(i-1)\). The exact old scores in the actual holes are
+\[
+ \begin{cases}
+ 132+30t, & j=0,\\
+ s_j+(18+6j)(t+1-j), & 1\le j\le t,\\
+ s_t-24t\min(j-t,\ell), & t< j\le P.
+ \end{cases}
+\]
+Indeed, for \(j\le t\) the first nonleak is \(g\), and for \(j>t\) it remains the \(c\)-only point. The rank of the first genuine \(R\)-successor then gives \(\min(j-t,\ell)\) allowable restorations of the sole missing \(R\) from row 95; the analogous \(c\) restoration comes from row 111. This is the same full \(E'\) across every \(j\), with its actual multiplicities. In the three rows the respective \(ba\) components with \(i\) leaks are \(-4i,-6-4i,-4i^2-10i-1\), so lowering the first coefficient only helps. If the first nonleak is instead above \(R\), then \(h_R^0=t\): for \(j>t\) the negative term is zero and any extra restoration of the missing \(c\) is nonnegative. The early \(g\) terms \(j=0,\ldots,t\) are strict in this case as well. If all of \(E'\) consists of leaks, there are only these early \(g\) terms, with \(c\) free to the end and no later deficit.
+
+For the \(c\)-only first nonleak, each late term with \(r=j-t\ge1\) increases at the new price by
+\[
+\epsilon\bigl(4t^2+10t+1+4t\min(r,\ell)\bigr).
+\]
+Its coefficient on \(\min(r,\ell)\) stays negative. We may therefore lengthen \(\ell\) to \(6-t\) for a lower bound; then the late terms are nonincreasing in \(r\). The minimum of their partial sums over all possible numbers of late holes is attained at zero or the longest allowed sum. This is an endpoint argument, not a sweep of exterior words or cutoff profiles. For \(g=47\), the early sums and the full endpoint after extending to \(P=7\) are:
+ 
+| \(t\) | early \((\Delta_6,-\delta(ba))\) | longest-total \((\Delta_6,-\delta(ba))\) |
+|---:|:---|:---|
+| 1 | \((240,39)\) | \((84,209)\) |
+| 2 | \((360,108)\) | \((-132,405)\) |
+| 3 | \((480,225)\) | \((-168,601)\) |
+
+At \(\epsilon=44/135\) the only zero endpoint is the middle longest-total row; larger \(\epsilon\) makes it strict. For \(g=39\), \(P\le6\) and the same longest-total bounds already at the old price are \(150,24,48\); their early bounds are positive as before. This completes the common price proof.
+
+**Full original-law boundary and sharpness.** At the old price, direct use of the same three late sums shows that negative merged groups require \(P=7\) and \((t,\ell)=(2,3),(2,4),(3,2),(3,3)\); their exact scores are \(-36,-132,-24,-168\). In particular a full negative original score requires at least fifteen points (the seven core points, \(g\), and seven real preceding exterior labels), and at least five in \(B+m\), in this stated family. The following are complete physical continuations of the seven masks; all counts are of the original full words. In the construction there are \(B\) independent true leaks of mask 79, a chain of \(m\) \(c\)-only points first waiting for *all* leaks, then a chain of common points waiting for every earlier point except \(g\). The width is \(B+2\): \(\{c,g\}\) together with the leaks is a true antichain, while \(a<u<R<g\), \(b<c<\) the \(c\)-only and common chains, \(v<W<\) the first leak, and the other singleton leaks give a chain cover. All displayed continuations have maximal incomparability degree 9 and strict \(b\)-minority. Their complete \(K_c\) really is the seven-point head followed by 47 and the printed repetition of 79; with the first five fixed this is the lexicographically minimum physical mask string.
+
+| Width | complete exterior masks after \(Q\) | \(Z;N(ba),N(vu),N(Rc)\) | \(\Delta_6\) |
+|---:|:---|:---|---:|
+| 4 | \((47,79,79,863,1887,3935,8031,16255)\) | \(5442;1544,2520,1934\) | \(-264\) |
+| 5 | \((47,79,79,79,1887,3935,8031,16255)\) | \(19626;5340,9120,8262\) | \(-1008\) |
+| 4 | \((47,79,79,863,1887,3935,8063,16255)\) | \(5242;1488,2420,1934\) | \(-72\) |
+| 5 | \((47,79,79,79,1887,3935,8063,16255)\) | \(18906;5148,8760,8262\) | \(-144\) |
+
+The last two rows attain the minimal \(B+m=5\) and fifteen points simultaneously. For a direct count check of the first two rows, the following entries are \((Z;N(ba),N(vu),N(Rc))\) for a single fixed leak order, listed by the actual exterior hole of \(g\) from first to last:
+ 
+- Width four: \((238;72,95,156),(224;63,100,128),(294;81,135,148),(303;86,141,107),(353;100,166,107),(403;114,191,107),(453;128,216,107),(453;128,216,107)\).
+- Width five: \((270;80,108,188),(255;70,114,159),(335;90,154,189),(415;110,194,209),(424;115,200,158),(484;131,230,158),(544;147,260,158),(544;147,260,158)\).
+
+The row multiplicities are exactly \(2!\) and \(3!\), respectively. Removing the final common point removes the final duplicate hole, and the original scores become \(48\) and \(288\), with counts \((4536;1288,2088,1720)\) and \((16362;4458,7560,7314)\). In the first full row \(\delta(ba)=-810\), so increasing \(766/135\) makes its full score negative, while the stated endpoint gives zero. This is a failure of the old fixed **weights**, not of all three comparisons or of balance existence.
+
+A separate mathematical review checked the true suffix-to-prefix recovery, the nested prefix and hole counts, the endpoint sign, and the full-width boundary by original ideal recursion. This subsection gives a positive replacement on the stated equal-79 physical entrance, with independently checkable fixed-head counts. It does not establish that any native catalogue key lies entirely in this domain, does not reassign an old score or bound on any key outside the stated domain, and changes no source counts or current proof grades.
