@@ -714,3 +714,104 @@ The last subtraction is exact duplication between the two surviving domains. The
 | Total | 329 | — | 15 |
 
 The only two zero-reaching form types in this **residual** kernel are the actual D55 cases already calibrated above: \((31,31,63,63,63)\) and \((11,11,31,31,63)\), with centered vectors \((189,-105,-495)\) and \((-498,1536,141)\), and selected scores 15 and 99. The first limiting row is now served by the analytic missing-root bound; these other two rows still rely on the remaining parameter check for sufficiency. The minimum 15 is for the residual kernel, not an upgraded minimum for every earlier group (the analytic boundary includes the former score 6). No change in original-law weighting, source coverage, or live proof grades follows.
+
+
+### A paper proof of all three 39/55 price bounds
+
+This section removes the **329 residual checks** (and hence the original 3,086-form kernel) as mathematical dependencies for the previously frozen 39/55 theorem and its already established **31 keys / 59 aliases** in each width. The older computations remain useful checks, not premises in the proof below. The physical entries, original-law weights, and directions are unchanged. No previously ungraded key is classified here.
+
+Keep exactly the **conservative** group score above, which counts a comparison with both labels absent from the prefix as zero hits, not as the actual suffix score. Use the already proved leading \(11^k\) domination and missing-root and absent-\(v\) bounds. Those arguments are analytical (the true \(15\to11\) exception to actual-score domination is unchanged). Thus only forms with \(v,R,T,S\) present need the following proof. The support chain has \(k\) leading copies of \(11\), followed by \(n\) active exterior labels whose first support already names a root; \(0\le k\le4,\ n\le5-k\).
+
+Write the three prices as \((x,y,z)\), in comparison order \((u\prec b,T\prec R,S\prec T)\). It suffices to prove nonnegativity on the three columns of \(V\) from the price section and strict positivity for \((210,62,67)\). All four prices lie in
+\[
+ .294<y/x<.296,\qquad .318<z/x<.320,
+\]
+and satisfy the first price inequality \(-25x-73y+146z\ge0\). The same inequalities apply to their positive combinations. In what follows a claimed positive contribution is a **fixed rear interleaving with its full real head completions**, not an assertion about each individual complete word.
+
+**True \(S\) insertion.** Temporarily remove \(S\), and set aside the leading \(k\) exterior copies of \(11\) and the head counted by (C77.7). Fix a legal word of the remaining root-side labels and active exterior chain. Its length is
+\[
+ N=n+2+\mathbf1_{\{E\in K\}}\le8-k .
+\]
+Let \(h\) be the number of root-side labels before the first active exterior point, or all those labels if no active point exists. Thus \(1\le h\le3\), and \(h\le2\) if \(E\) is missing. With \(W_h=\binom{h+k}{k}\), define
+\[
+ D_h=W_h(1-3k/(h+1)),\qquad
+ M_h=W_h(8+3h/(k+1)+3k/(h+1)),\qquad
+ F_h(q)=xD_h+qM_h,\quad G_h=F_h(y/2-z).
+\]
+These are exactly the real head formulas (C77.7). No prefix exterior support waits for \(S\), so each of its \(N+1\) positions after the head is legal. Its first \(h+1\) slots use \(D_{h+1},M_{h+1}\); the remaining \(N-h\) use \(D_h,M_h\). Keep these weights when adding the two comparison directions. In this residual domain, if \(k=0\) and a first active support does not require \(T\), it must be \(31\) and require \(v,R\), as already noted above. One may keep the entire prior analytic \(k=0\) exchange exit as well.
+
+**Exchangeable words.** First consider any rear word with \(T\prec R\). Its root score after any placement of \(S\) is at least \(2y-z\), so its contribution is strictly positive. In fact \(D_h/M_h\ge-14/53\) when \(k\le3,\ h\ge1\), as is seen by clearing the positive denominator:
+\[
+ 53(1-3k/(h+1))+14(8+3h/(k+1)+3k/(h+1))
+ =165+\frac{42h}{k+1}-\frac{117k}{h+1}\ge0.
+\]
+If \(k=4\), the only possible active support is after both roots, so for any involving slot \(h\ge2\) and the same bound is stronger. The price rectangle gives \((2y-z)/x>14/53\).
+
+Now pair a rear word \(R\prec T\) with its root exchange whenever that exchange is legal. In either type \(E\) waits for \(T\); moving \(T\) earlier is safe, and moving \(R\) later is safe unless an exterior successor of \(R\) is crossed. In type \(55\) the true \(E\) itself waits for both, so is not crossed. Exchange partners have the same \(h\). Their two \(T\) positions are the original two root slots. At least three insertions of \(S\prec T\) in total use one of the first \(h+1\) slots. If \(h=1\), one root occupies slot 1 and the other is at least third, so there is also at least one \(S\prec T\) hit using \(M_h\). Therefore the pair's real contribution is at least
+\[
+ P_h=2(h+1)G_{h+1}+2(N-h)G_h+9zM_{h+1}+[h=1]\,3zM_h.
+\tag{C77.8}
+\]
+Indeed the two centered \(T\prec R\) scores average to \(y/2\) before the base \(-z\); each extra \(S\prec T\) hit adds \(3z\) times its actual weight. \(G_h<0\) since \(D_h/M_h\le1/8\) and \(y/(2x)-z/x<-.170\). Thus it suffices to bound at \(N=8-k\). The following entries follow from (C77.8) by setting \(x=1000\), using \(G_h\ge1000D_h-173M_h\) and \(z\ge318\), with only \(k=0,\ldots,4\) to substitute:
+
+| \(h\backslash k\) | 0 | 1 | 2 | 3 | 4 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 32232 | 41436 | 44304 | 56460 | 93528 |
+| 2 | 19944 | 40392 | 50352 | 56250 | 80136 |
+| 3 | 18150 | 58542 | 108894 | 165144 | 245280 |
+
+Unpaired words with \(T\prec R\) are already positive by the preceding bound. If the first active support requires \(T\), every later support does too by cumulative inclusion, and every \(R\prec T\) word can be exchanged. Otherwise the first support is \(31\) and requires \(R\) alone among the two roots. The only unpaired \(R\prec T\) words now have at least one active exterior point before \(T\).
+
+**Exact late-\(T\) slots.** In this last case let \(b\) be the largest number of active exterior points which can precede \(T\) in a legal rear word (when \(E\) is present this incorporates its true cutoff), and let \(c\) be the corresponding number for \(E\) if present. We have \(1\le b\le n\); with \(E\) present, \(b\le c\le n\) since \(E\) follows \(T\). The real domain has \(k\le3\) because the fifth exterior in either type cannot have the \(R\)-only first active support. In type \(55\) one even has \(b\le4-k\) since the fifth exterior must wait for both roots. For counting lower bounds it will be harmless to use a slightly larger numerical interval.
+
+Take \(T\) immediately after \(j\) active exterior points, \(1\le j\le b\). In both \(E\) shapes it is before \(E\), so the fixed rear word has \(h=1\). There are 2 insertions of \(S\) before the first active exterior, \(j\) more between that exterior and \(T\), and \(N-1-j\) at or after \(T\), where the last phrase means after the actual \(T\) label in the new word. The exact contribution is
+\[
+ A_j=2F_2(2z-y)+jF_1(2z-y)+(N-1-j)F_1(-y-z),\qquad
+ A_{j+1}-A_j=3zM_1>0.
+\tag{C77.9}
+\]
+When \(E\) is absent, the group is the root pair before the first exterior plus the late slots, with score \(P_2+\sum_{j=1}^b A_j\). When \(E\) waits for both roots, the group score is
+\[
+ \Phi_{55}=P_3+cP_2+\sum_{j=1}^b(c-j+1)A_j.
+\tag{C77.10}
+\]
+For \(P_3\) both roots and \(E\) are all before the first active exterior; in \(cP_2\) both roots are before it and \(E\) occupies any of the \(c\) later permitted gaps. In these paired orders (C77.8) gives precisely the score. At each late \(j\), \(E\) can occupy exactly the \(j,\ldots,c\) exterior gaps, with same-gap order \(T,E\) mandatory. This gives the **true** \(c-j+1\), not an independent multiplicity for same-gap orders. If \(E\) waits only for \(T\), the only newly possible root-side order is \(T\prec E\prec R\). Since \(R\) is before the first active exterior, all three labels in that order are before it. The extra true contribution, for the unmatched order, is
+\[
+ 4F_4(2y-z)+3zM_4+(N-3)F_3(2y-z)>0 .
+\]
+Consequently (C77.10) is also a lower bound for type \(39\), without an unjustified equality between the two shapes.
+
+**Two numerical endpoints, not a formwise sign check.** For fixed \(k,b,c\), increasing \(n\) adds \(2G_h<0\) to \(P_h\) and \(F_1(-y-z)<0\) to \(A_j\) per extra exterior point. Hence take \(n=5-k\) in the lower bound. For the present-\(E\) formula (\(N=8-k\)), \(A_2<0\). To see this, the coefficient triples on \(x,y,z\), for \(k=0,\ldots,4\), are \((9,-105,45),(-6,-204,144),(-42,-324,324),(-96,-462,606),(-165,-615,1011)\); the rectangle gives the result term by term. Any third permissible slot has \(k\le2\), and \(A_3>0\). For \(k=0,1\) use the corresponding triples \((9,-105,78),(-6,-204,210)\); for \(k=2\) the first (analytic) price bound gives
+\[
+ A_3=-42x-324y+432z\ \ge\ (4668/146)x-108y\
+ > (84/18250)x>0 .
+\]
+Together with the positive slope (C77.9) this makes only the first two slots relevant for negative contributions. Keeping those possible negative terms, even if some allowed numerical slots are not physically present, lowers (C77.10) to
+\[
+ P_3+c(P_2+A_1)+(c-1)_+ A_2.
+\]
+Its slope decreases at \(c=1\); it is concave, so on the safe enlarged interval \(0\le c\le n\) only endpoints matter. The endpoint \(c=0\) is the positive \(P_3\). The other is \(Q(k)=P_3+nP_2+nA_1+(n-1)A_2\). Substitution of the binomial formulas gives:
+
+| \(k\) | \(Q(k)\) |
+| ---: | :--- |
+| 0 | \(189x-105y-495z\) |
+| 1 | \(6x+432y-411z\) |
+| 2 | \(-498x+1536y+141z\) |
+| 3 | \(-1152x+3156y+948z\) |
+| 4 | \(-1689x+5157y+1344z\) |
+
+For \(k=1,3,4\) the rectangle, \(x=1000\), gives positive lower bounds \(1488,77328,254550\), respectively. For \(k=0,2\) these are exactly the other two price rows, nonnegative on the three columns and strictly positive (15 and 99) at the chosen price. The \(k=4\) row is just safe outer arithmetic, not an actual nonexchangeable geometry.
+
+Without \(E\), take \(N=7-k\); its \(A_j\)'s are even larger than in the present-\(E\) formula with the same \(k,n\), so again no need to retain \(j\ge3\). The two endpoints \(P_2+A_1\), \(P_2+A_1+A_2\) have rectangle lower bounds at \(x=1000\):
+
+| \(k\) | first | second |
+| ---: | ---: | ---: |
+| 0 | 10818 | 8968 |
+| 1 | 27294 | 21510 |
+| 2 | 49092 | 42900 |
+| 3 | 100254 | 107570 |
+| 4 | 220534 | 265898 |
+
+The bounds are used only for the endpoints that can really occur; including a larger safe interval of \(b\) requires no new case enumeration. Thus the selected price is strictly positive groupwise, and the three ray prices are nonnegative. For a price satisfying all three strict rows, its expansion in the columns of \(V\) has positive coefficients; because the selected price is already strictly positive, no real group can have all three ray scores zero. The preceding three true boundary witnesses prove necessity. This is the same narrow cone assertion as before, for fixed directions and groupwise positivity, not optimality under true cross-group compensation.
+
+The first price row is now proved by the missing-root ratio, and the second and third by the two exact \(Q(k)\) endpoints. Only binomial identities, real insertions, and transparent finite substitutions in \(h\le3,\ k\le4\) are used. No 329-parameter scan is needed, so this is a **paper mathematical replacement** for the 39/55 slice. It does not change the separate 247 proof, the frozen 31/59 slice's scope, a live grade, or any numerator.
