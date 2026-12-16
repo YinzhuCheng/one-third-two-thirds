@@ -385,3 +385,85 @@ For \(j>p\), separately restore the real split positions of \(u\) if \(c\) or \(
 If \(j>D\) it is positive directly. If \(3\le j\le D\), use **both** endpoint bounds: \(7+3D\) at \(C=0\), and \(15+5D-2(D-3)(D-2)\) at \(C=D,\ j=3\) (thereafter nondecreasing in \(j\) through \(j=D\)). Both are positive for integer \(3\le D\le6\) by the two end values in \(D\). Only \(p=1,j=2\le D\) may cost anything. Its two endpoint bounds are \(7+3D\) and \(13+3D-2(D-2)(D-1)\); the latter costs at most 9 on \(2\le D\le6\). This case implies \(h_v\ge2\), so in this very same real word the \(j=p\) term of (6.tie) is present and alone pays the deficit once. No payment crosses to another \(u\) gap or exterior word.
 
 All actual \(u\)-gaps and their original \(v\) prefixes have now been counted or conservatively paid on their own exterior word. In particular the expected earlier finite minimum 23 in the residual gate is attained by \(p_{\max}=h_u=0,\ h_v=1,\ C=D=6\), now also realized by the complete masks \((0,1,1,0,8,24,11,79,207,463,975,1999)\) in the same physical order followed by six exterior chain labels. The first exterior point waits for \(a,u,b\) but not \(v\); the second waits for \(v\); none waits for \(c,d\). The two latter core labels each have nine incomparable points and no other point has more. Full ideal counting gives \(N=464,\ (N(vu),N(cv))=(164,153)\), hence 23. This is a check, not an input to the bound. The fixed r2 numerator is strictly positive under the complete native \(\min(h_b,h_v)=0\) gate by this completion and the \(h_v=0\) argument. No grading or wider-entry claim is made.
+
+## The ONE terminal route: a finite short-window certificate and the two unequal stoppers
+
+This section gives a single reproducible **structured finite** proof for three frozen SMALL rows: model 7, r4 (short entrance), and model 9, r2/r3 (the two unequal-stopper parents). It uses the recorded prices, not a surrogate whose directions or domain differ. The equal-stopper parent is already proved in [the paper proof above](#paper-proof-for-the-shared-stopper) and is not another entry here.
+
+### 1. The actual entrance and selection of one global bank
+
+Use the retained lower ideal \(H=(a,b,u,v,c,d,w)\) with complete masks
+\[
+ (0,0,1,1,2,18,5).
+\]
+Thus \(b<c<d\) is the full private chain outside \(\uparrow a\), the two immediate leaves are \(u,v\), and \(w\) is above \(u\) with complete lower set \(\{a,u\}\). The **unique minimal** distinguisher assumption in this entrance means that every exterior point in \(P\setminus\uparrow b\) that is above \(u\) but not above \(v\) waits for \(w\): the set of such distinguishers has unique minimum \(w\). In particular an exterior point not waiting for \(b\) or \(v\) waits for \(w\). To see this, it lies in the down ideal \(P\setminus\uparrow b\), and in that ideal every point above \(a\) lies above a genuine immediate leaf \(u\) or \(v\). All exterior labels really lie above \(a\). This proves the true **first-exterior** condition, not an assumption on a uniformly sampled deleted poset.
+
+Take a fixed complete original exterior word. Its actual gap cutoffs, in physical head order, are \(h=(0,B,U,V,C,D,W)\), where \(h_i\) is the last gap before the first genuine exterior successor of \(i\), or the final gap if none. The structural caps are
+\[
+ 0\le B\le C\le D\le5,\qquad 0\le U\le W\le5,\qquad
+ 0\le V\le4,\qquad \min(B,V,W)=0.                       \tag{S}
+\]
+Every private-chain label and \(w\) already has four core incomparables; \(v\) has five. As the head is an ideal, earlier exterior points not above a core label are genuinely incomparable to it. The last condition is from the first-exterior condition (and is automatic for an empty exterior). These caps define 3,080 conservative gap vectors, not necessarily realizable continuations.
+
+The common majority literal is \(\mathtt{abuvcwd}\). Write \(N\) for the number of completions of the actual exterior word and \(N(ij)\) for the number having \(i\prec j\). Define \(\delta(ij)=3N(ij)-N\). There are two exhaustive alternatives.
+
+- **No actual long exterior word**: every actual exterior word misses at least one of \(C\ge4,D=5,W\ge4\). Use only the raw short score
+  \[
+  S_0=5N(vu)+3N(ub)+6N(cv)+N(wc)-5N.
+  \]
+  It is one third of the corresponding weighted sum of the \(\delta\)'s. The proof below checks every short vector satisfying (S).
+- **At least one actual long exterior word**: let \(R=P\setminus H\) and \(F_i=R\setminus U_P(i)\), where \(U_P(i)\) is the complete strict successor set. The first five exterior labels of a long word exhaust \(F_d\), and the first four lie in \(F_c\cap F_w\); moreover \(F_c\subseteq F_d\) and \(|F_w|\le5\). Thus choose the following branch from actual sets in the complete poset, **before** summing any conditional scores:
+  1. If \(F_d=F_w\), use \(\delta(dw)\) and the previously proved shared stopper.
+  2. Otherwise \(|F_d\cap F_w|=4\). If \(|F_c|=4\), then necessarily \(F_c=F_d\cap F_w\); use \(Q_2=6\delta(vu)+5\delta(cv)\).
+  3. In the remaining case \(F_c=F_d\); use \(Q_3=9\delta(vu)+10\delta(cv)+4\delta(wc)\).
+
+For every original exterior word, its cutoff \(h_i\) is the length of its initial run in \(F_i\). Consequently case 2 gives
+\[
+ C=\min(D,W)\le4
+\]
+on **every** word, including short ones. Case 3 gives
+\[
+ C=D,\qquad \min(D,W)\le4
+\]
+on **every** word. The same bank is used throughout each whole poset in the long alternative; the short score is not used as a credit in it. The displayed directions are genuine incomparable pairs against the literal: in particular the literal has \(w\prec d\), \(u\prec v\prec c\), \(b\prec u\), and \(c\prec w\). Strict positivity of the selected bank after summing over the original law is incompatible with every one of its inverse directions having probability \(<1/3\).
+
+### 2. Integer certificate in actual gaps
+
+The three short rows below form a disjoint partition of the complement of the actual long shape within (S). The long rows are determined by complete sets as above; they are not additional disjoint samples of short continuations. The minima are raw, in the score units displayed in §1.
+
+| Domain relative to (S) | Score | Vectors | Minimum | One minimizing \((B,U,V,C,D,W)\) |
+| --- | --- | ---: | ---: | --- |
+| \(C\le3\) | \(S_0\) | 2,440 | 80 | \((0,0,1,3,5,5)\) |
+| \(C=D=4\) | \(S_0\) | 205 | 137 | \((0,0,0,4,4,0)\) |
+| \(C\ge4,\ D=5,\ W\le3\) | \(S_0\) | 226 | 2 | \((0,0,1,5,5,3)\) |
+| \(C=\min(D,W)\le4\) | \(Q_2\) | 815 | 170 | \((0,0,1,4,5,4)\) |
+| \(C=D,\ \min(D,W)\le4\) | \(Q_3\) | 945 | 68 | \((0,0,1,5,5,4)\) |
+
+Two distinct counts give these entries. For the first method, in each of the 105 bare linear extensions of \(H\) let \(f_0(j)=[j=0]\); use gaps \(j=0,\ldots,\max_i h_i\). On the next bare label \(i\), apply
+\[
+ f_{\rm new}(j)=[j\le h_i]\sum_{k=0}^j f_{\rm old}(k).
+\]
+The sum of the final \(f\) is exactly the multiplicity of the bare word. This counts all weakly increasing gap sequences, keeping each allowed same-gap order as a distinct bare word. Add this multiplicity to the corresponding hit counts. The fixed exterior suffix after the largest cap contributes no multiplicity.
+
+For the second method let \(A(j,I)\) count paths with exactly the first \(j\) real exterior labels passed and core ideal \(I\) restored, carrying also the five totals for \(vu,ub,cv,wc,dw\). Start at \((0,\varnothing)\) with count 1 and all hit totals zero. From \((j,I)\) place a core label \(i\notin I\) if \(j\le h_i\) and the complete core predecessors of \(i\) are in \(I\). On this move inherit every hit total and add the present path count to each hit whose second label is \(i\) and whose first label is in \(I\). Alternatively pass the next exterior label if no unplaced core label has cutoff \(j\), inheriting all counts. At \((\max h_i,H)\) evaluate the score in each applicable table row. The two methods agree on the raw vector of counts for all 3,080 vectors in (S). To reproduce the domains, iterate \(D=0,\ldots,5,\ C=0,\ldots,D,\ B=0,\ldots,C,\ W=0,\ldots,5,\ U=0,\ldots,W,\ V=0,\ldots,4\), retaining the true first-exterior test in (S), then apply the displayed row predicates. No old native verifier or assertion of a pure-paper replacement is needed.
+
+### 3. Complete-mask calibrations and the indispensable case-2 gate
+
+Use physical order \(a,b,u,v,c,d,w\), then the listed exterior chain. The first five rows below realize the minimizing vectors, with the count shown; the last is a control. The supplied masks are **complete** predecessor masks of the new exterior labels.
+
+| Domain/check | Exterior masks | \(N\) | Selected raw score |
+| --- | --- | ---: | ---: |
+| short, \(C\le3\) | \(7,143,399,927,1951\) | 2,878 | \(S_0=80\) |
+| short, \(C=D=4\) | \(79,207,463,975\) | 435 | \(S_0=137\) |
+| short, \(W\le3\) | \(7,143,399,975,1999\) | 2,247 | \(S_0=2\) |
+| case 2 | \(7,143,399,911,2015\) | 2,645 | \(Q_2=170\) |
+| case 3 | \(7,143,399,911,1999\) | 2,711 | \(Q_3=68\) |
+| omit the case-2 cap \(\le4\) | \(7,135,399,911,1935\) | 4,155 | \(Q_2=-315\) |
+
+In the final fixture the actual cutoff is \((B,U,V,C,D,W)=(0,0,2,5,5,5)\), with \(N(vu)=1005,N(cv)=1820,N(dw)=1558\). It is a true width-four D9 poset. It has \(C=\min(D,W)\) but not \(C\le4\); the 875-vector domain with only the equality has minimum \(-315\) at precisely this vector. This is the **equal-stopper** parent, where the correct bank instead gives \(\delta(dw)=519\). In the case-3 fixture the case-2 bank also gives \(-178\), while the correct bank gives 68. These are tests of incorrect routing, not failures of the properly chosen bank or of the balanced-pair conjecture. The raw calibrations do not assert all the upstream majority assumptions on each fixture.
+
+### 4. Frozen source and limits of this replacement
+
+The 085 SMALL metadata SHA-256 is `bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4`. The common source physical order is \(\mathtt{auvbcdw}\) with masks \((0,1,1,0,8,24,3)\); this is the same head as above with a different indexing order. The frozen rows are model 7 r4 `15term_short` (metadata L592), model 9 r2 `case2` (L853), and model 9 r3 `case3` (L868), all attached to the literal \(\mathtt{abuvcwd}\) by their routes. The short score and both parent prices agree with those rows. The three tagged-key/full-source sorted JSONL SHA-256 values (full-source model-profile convention) are `41b57c9b0ebdd0d51b2c931259d8917a8b317e3d10652a353bbd378a54c555b9` and `dc14d1893b90609071b3ada62892453d21ecfe1ab52a2427622349037cf67538`. The source tags distinguish the three original banks despite the common literal. They are disjoint from the separate ONE/TWO eleven-bank replacement.
+
+The [historical terminal routing](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5d50d800f248554a44bb5c50daf8b47965741e5b/research/d9/D9_TWO_LEAF_TERMINAL_BANKS_AND_WIDTH3_M8_UPDATE.md#L3-L21) records the abstract 3,499/3,780 old short-window check and the 2,082/945 old parent profile occurrences. This proof restricts to the physically forced first-exterior gate and, in case 2, the true set intersection. It does not claim to have checked the larger old abstract tables. The explicit new finite certificate remains load-bearing; there is no claim here about a change of any live grade, count, or rate.
