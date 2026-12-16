@@ -950,7 +950,7 @@ The [exact application](D9_W5_CID239_TRIPLE_DELETION_TWO_KEY_APPLICATION.md) joi
 
 ### December 15 JST: four active finite D7 keys with equal-roof aliases
 
-[Exact eight-alias receipt](D9_W5_SIX_HEAD_D7_EQUAL_ROOF_ALIASES_FOUR_FINITE_APPLICATIONS.md): cid172/r7,r10 (656/659), cid172/r9,r11 (658/660), cid179/r5,r7 (701/703), and cid179/r6,r8 (702/704). Four original canonical groups of two; select actual (S) by original literal, not by a sampled extension or identical successors. Same checked fixed D7 theorem. Joint key/group `5755793038b3a42c3edbadb7e4e2ea6f0292d9cba5b1a7f4b926402d3103fa6f` / `ba1e653d5d1314f9b22bae571e3b3f9a614375d2142af789e29a61f007d6aca4`. Exact admitted live V311 small3 hooks verified on every alias, zero prior P overlap. **F→P four keys and eight aliases.** This removes the corresponding structured sign tests only in these four complete groups.
+[Exact eight-alias receipt](D9_W5_SIX_HEAD_D7_EQUAL_ROOF_ALIASES_FOUR_FINITE_APPLICATIONS.md): cid172/r7,r10 (656/659), cid172/r9,r11 (658/660), cid179/r5,r7 (701/703), and cid179/r6,r8 (702/704). Four original canonical groups of two; select actual S by original literal, not by a sampled extension or identical successors. Same checked fixed D7 theorem. Joint key/group `5755793038b3a42c3edbadb7e4e2ea6f0292d9cba5b1a7f4b926402d3103fa6f` / `ba1e653d5d1314f9b22bae571e3b3f9a614375d2142af789e29a61f007d6aca4`. Exact admitted live V311 small3 hooks verified on every alias, zero prior P overlap. **F→P four keys and eight aliases.** This removes the corresponding structured sign tests only in these four complete groups.
 
 **Preceding checkpoint:** paper **128,726 / 129,695 (99.25286%)**, 231,514 aliases; structured finite **479 / 630**; unclassified **490 / 622**; total non-paper **969 / 1,252**. Denominator unchanged.
 
@@ -1467,3 +1467,27 @@ Frozen pre-replacement current-grade basis `4f60833a87c3d7657c6f79179d7ae42b29ac
 Exact transfer: **four U→P, +4 paper keys and +4 original aliases**. Accepted proof union increases by four; structured-finite count does not move. Only these four exact keys are accepted; no other phase-3 key, SMALL key, or scope extension enters this receipt.
 
 **Current exact grades:** paper **128,803 / 129,695 (99.31223%)**, 231,605 aliases; structured finite **437 / 574**; unclassified **455 / 587**; total non-paper **892 / 1,161**. Accepted proof union **129,240 / 129,695**, 232,179 aliases. Denominator unchanged.
+
+### December 16 JST: width 5, later-phase six-point common score, 20 original keys (U → P)
+
+[Independently signed whole-original-law paper proof and frozen native applicability](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9b4d01b7c127cac5dda914e87ec60cf86dabaef9/research/d9/D9_LATER_PHASE_SIX_POINT_COMMON_SCORE_PAPER.md#L1-L185), frozen/live blob `7dba1ac666534fd28a38fb50b47f75593b087bb8`; [exact 20 source coordinates](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9b4d01b7c127cac5dda914e87ec60cf86dabaef9/research/d9/D9_LATER_PHASE_SIX_POINT_COMMON_SCORE_PAPER.md#L171-L185). The two audited additional z-gap corrections are in the proof. It proves positivity on the complete original law by a fixed replacement \(3\delta(vu)+2\delta(Sz)+\delta(ub)\), not equality with the old reference scores. The old local cutoff grids 4,900 / 5,467 / 5,131 are not proof inputs; the retained arithmetic is one-dimensional fixed boundary evaluation, not the original verifier.
+
+Frozen original 085 `singleton_two_leaf/independent/packet.json` SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, and `independent/PROOF.md` SHA-256 `6562a0340e9cbaaa4e423b3f35d5acf37f2adc339b2252df5afd4b6d7e2e3bc9`, L3–5 (all real exterior points are above a), L11–15 (actual ideal and marked W). The true six-label lower ideal uses the complete masks `(0,0,1,1,7,m)` with heads 9 / 11 / 13; z is the last physical label and choose an actual S of complete raw mask 7 occurring after z in the given original literal. If there are two, the smaller physical name suffices. Every row has \(b\prec_{\rm lit}u\prec_{\rm lit}v\) and \(z\prec_{\rm lit}S\), so all three selected fixed inverses contradict the same original majority reference over its entire domain, without imposing a new split on allowed continuations. In all five head-13 keys the actual exterior label 4, W, has **complete** \(D(W)=\{a,b\}\) and does not wait for u. Neither head 15 nor a same-spelling reference with true full last mask 47 is admitted.
+
+Exact original entries below are `v_first`, mode 0, cid/r one-based. The six-label mathematical head is separate from the original complete normalized key: phase, positions of the fixed starting names, full reference-ordered strict masks, and mode. Each of the 20 has exactly one original alias in this width.
+
+| Phase | Original coordinates | Complete original literal(s) in r order |
+| --- | --- | --- |
+| 1 | cid2/r2,r3,r5,r6 | `01235476`, `01235746`, `01236475`, `01236745` |
+| 3 | cid2 and cid3, each r3,r5 | `012354867`, `012385467` |
+| 4 | cid2/r3,r4,r5 | `012354867`, `012358467`, `012385467` |
+| 5 | cid2 and cid3, each r3,r4,r5 | `012354867`, `012358467`, `012385467` |
+| 6 | cid2/r3,r4,r5 | `012354867`, `012358467`, `012385467` |
+
+Independent frozen-source normalization gives 114 original keys / 116 aliases in the nonzero-phase mode-0 mother set, and 36 applicable singleton keys (12 each of heads 9, 11, 13); 16 already P and zero F. This exact disjoint U remainder is 9 / 6 / 5 by head. It excludes all of phase-3 r2/r4 previously enrolled, including the two r4s already independently in the applicable P set. The 20-key tagged and complete-source sorted compact JSONL SHA-256 are `239aecc1de12d2d2972ca52f738179b5bf51922d4b66b34a1018f2a7eaac8178` and `682216a8fb78fa9f944e30df3a57eddc989c5a71f89351ea4790bd7672cebca0` in each width, as independently recomputed using the original complete packet and formal normalizer.
+
+Frozen pre-transfer grade checkpoint `4edf2c0d1a404b2586dcf736af24f190dc57fbcb`, width-5 blob `53667758feabdbd630b3c8eedfee508f268814e0`, was verified byte-for-byte equal to this width's active grades immediately before transfer. Independent reconciliation matched each complete normalized key and sole alias against width-five's baseline paper and finite sets, all subsequent exact reviewed admissions, and this frozen active endpoint; none of the 20 is P or F before this intake. The 16 previously paper keys are removed before counting the U remainder.
+
+Exact transfer: **20 distinct U → P keys and their 20 original aliases**. Accepted proof union increases by 20; structured-finite count is unchanged. Identical original keys underlie the two width receipts; this is not 40 mathematical cases. Head 15, actual head 47, and any new finite-checker pilot are not part of this transfer.
+
+**Current exact grades:** paper **128,823 / 129,695 (99.32765%)**, 231,625 aliases; structured finite **437 / 574**; unclassified **435 / 567**; total non-paper **872 / 1,141**. Accepted proof union **129,260 / 129,695**, 232,199 aliases. Denominator unchanged.
