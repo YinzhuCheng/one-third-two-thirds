@@ -364,3 +364,164 @@ For \(L\ge21\), first replace the **actual** \(y\) by the controlled lower bound
 Together these bounds give (25) for \(L\ge21\).
 
 Combining (24) and (25) gives \(D_*\le1.78939+.27(D_*-1.790)_+\), which rules out \(D_*\ge1.790\). Independent reviews recomputed the two support rows and actual branch signs, the true omitted-label antichain and floor use, and the rational terminal cutoffs; the long-distance derivative is only used after replacing \(y\) by \(Y\). No legacy verifier was run.
+
+## V. All actual terminal distances in the \((0,1,2,3,6,L)\) profile
+
+**Independently checked conditional result.** Keep the original \(q_0=.333334\) hypothesis, the actual extremal ideal, complete profile \((0,1,2,3,6,L)\), \(L\ge7\), and all five nonfirst terms positive at \(\tau=.25\). Then \(D_*<1.7925\). This uses both original A.7 columns, the base spacing and A.8 bounds; it does not use A.8.7 or the A.9 grid in this profile. Source development: director's fixed turn 01a27c49-8d92-70b3-b3ad-71fa17fb1fc3. No realization under all the author hypotheses is asserted.
+
+### Front bound, with changing signs at the new offset
+
+Let \((a,b,c,d,e,f)=(u_0,u_1,u_2,u_3,u_6,u_L)\) and \(\rho=.6666\). Put
+\[
+(g_1,g_2,g_3,g_4)=(.387+.0735(a+b),.387+.0735(b+c),.387+.0735(c+d),.44+.0938e),
+\quad T=g_1+g_2+g_3+.44+.0938d+\rho .
+\]
+Here \(T\le t_5\), and for the **actual** \(h=t_6+g_4\), \(z=7-h\ge0\), we have \(h\ge h_0=T+2g_4\). Use \(\tau=.5\) in A.8.4 and the same algebra as (14a), now with \(\tau+.236=.736\). Let \(I\) consist of the positive new terms among \(1,2,3,6\). The front (including \(\tau-1+F_0\), excluding \(F_L\)) is at most
+\[
+ B_I=.5-.5/a+\sum_{i\in I}\left(.62-.62\,\frac{Y_i+.736}{v_i-g_i+.236}\right),
+ \qquad (v_i;Y_i)=(b,c,d,e;\ 0,g_1,g_1+g_2,T),
+\]
+where the fourth entries and \(g_4\) correspond to distance 6. The omitted terms are bounded by zero. If 6 is omitted, \(F_6(.25)>0\) still gives \(e>t_6+.25\); together with \(h\ge T+.88+.1876e\) it gives
+\[
+ h\ge h_1=\frac{1.0938(T+.88)-.1876(.19)}{.9062}.
+\]
+
+For zero or one omitted term use the following rational supports for the function, jointly concave in the log coordinates, \(B_I+\mu(7-h_0)\), replacing \(h_0\) by \(h_1\) when 6 is omitted. Concavity on the larger positive-denominator log domain follows by the same monomial factorization as in §IV. The supports themselves need not have \(h_0\le7\). The strict point values, the free log-gradients \(<7\cdot10^{-6}\) in absolute value, and the indicated boundary signs follow from the two exact difference quotients at multiplication and division by \(1.000001\) (the log enclosure in §IV). Each boundary gradient has nonpositive increment on the specified actual domain; the omitted-6 coordinate \(e\) has exactly zero derivative. Since actual waits and these centers are in \([1,40)\), padding by \(.00015\) suffices, with \(\mu\ge.17\) and \(z\ge0\).
+
+| Case | \((a,b,c,d,e)\) | \(\mu\) | Strict support value upper bound |
+|---|---|---:|---:|
+| all positive | \(3.02446,2.76654,4.34817,5.78603,8.61533\) | .27146 | 1.606003 |
+| all positive, \(e\le7.5\) | \(3.24845,2.96874,4.75610,6.40220,7.5\) | .20101 | 1.588339 |
+| omit 1 | \(3.45835,1,4.43749,6.07961,9.49777\) | .21523 | 1.340565 |
+| omit 2 | \(3.95232,3.46219,1,6.24643,9.91969\) | .19383 | 1.450426 |
+| omit 3 | \(4.06549,3.71802,6.10286,1,10.35510\) | .17462 | 1.551856 |
+| omit 6 | \(3.49532,3.19268,5.22133,7.11678,1\) | .20302 | 1.545056 |
+
+For at least two omissions, use the **actual** front contributions with \(t_{r-1}\ge\rho(r-1)\) at \(r=1,2,3,6\), not the enlarged \(Y_i\)-based bound. In \(h_0=3.1476+.0735a+.147b+.147c+.1673d+.1876e\), put \(k_r=(.147,.147,.1673,.1876)\). After adding \(.17z\), the constant is \(.5+.17(7-3.1476)=1.154908\). The head loss \(.5/a+.17(.0735)a>.158\). All four \(u_r>\rho r+.25\) by old positivity, giving the all-omitted baseline loss \(\sum_r .17k_r(\rho r+.25)=.261984807\). An active term may gain at most \(.62\) minus the excess of \(2\sqrt{.62(\rho(r-1)+.736)\cdot .17k_r}\) above its baseline, by (14a) and the denominator bound \(\le u_r\). The four excesses exceed \(.1906,.2552,.3180,.4317\). Taking the two largest possible gains gives a bound \(<1.529123193\) after adding \(.17z\). In particular the total front obeys, in all cases,
+\[
+ \mathrm{front}< \begin{cases}1.58850-.17z,& e\le7.5,\\1.60616-.17z,&e>7.5.\end{cases}
+\tag{26}
+\]
+
+### Real windows and terminal estimate
+
+As before \(W_*<40\). From \(5\rho+2g_4\le7\) follows \(e<14.857\). In the use domain **\(L\ge17,\ e>7.5,\ z\le.3\)**, \(t_6+e=h-.44+.9062e>13.0565\); thus distance 6 is incomparable with every real label at \(7,\ldots,13\), by the true comparable wait bound and mean-rank order. Distance \(L\) is incomparable with all labels in \(7,\ldots,16\) by maximality and mean-rank order. The real nonoverlapping gap windows \([7,10],[10,13],[13,16]\) each have singleton \(L\) mass at least \(1/79\), and the first two have in addition distance 6 mass at least \(1/29\). By (17) their combined excess is greater than \(3(.0432+.882/79)+2(.882/29)>.2239\); the affine branch of (5) is safely below the cap at these selected lower masses. Use \(H=.223\) in this domain, \(H=.162\) otherwise for \(17\le L\le19\), and \(H=0\) for \(L\le16\).
+
+Write \(y=t_{L-1}\). At the new offset, if \(F_L>0\), it is at most \(.62(1-(y+.736)/(.9062f-.204))\), and otherwise it contributes at most zero. For \(L=7\), use
+\[
+Y=(h+3.333)/2,\quad U=\bigl(7.173-Y-(.0735/.0938)(h-Y-.44)\bigr)/.1673 .
+\]
+Indeed \(2t_6-h\ge t_5\ge3.333\), and the real gaps from 6 to 8 give \(8\ge y+.827+.0735e+.1673f\). Substitute \(e=(h-y-.44)/.0938\) and then \(y\ge Y\), whose coefficient \(1-.0735/.0938\) is positive. For \(8\le L\le19\), the true lower bound \(t_7\ge h\), windows and real last two gaps instead give
+\[
+Y=h+\rho(L-8)+H,\quad U=(L+.12-Y)/.1876.
+\]
+Thus \(y\ge Y,\ f\le U\) in each relevant case. The actual final gaps can include the virtual universal bottom at distance \(m\). Put \(A=.1863\) for \(e>7.5\), and \(A=.194\) otherwise. The target \(F_L\le A+.17z\) is immediate when \(F_L\le0\) or \(.62-A-.17z\le0\); otherwise it follows from positivity of
+\[
+ Q(z)=.62(Y+.736)-(.62-A-.17z)(.9062U-.204).
+\]
+The expression is affine in \(L\) along each interval and quadratic in \(z\). Rational completion of the square (or the endpoint \(z=.3\) where the indicated constraint is active) gives the following strict lower bounds. Increasing \(A\) is harmless on the actual positive-denominator domain, so the rows with \(A=.1863\) also cover the smaller-\(e\) branch when the \(H\) bound used is valid.
+
+| \(L\) | \(A\) | \(H\) and constraint | \(Q\) lower bound |
+|---:|---:|---|---:|
+|7|.1863|0|.8225|
+|8|.1863|0|1.5189|
+|16|.1863|0|.2174|
+|17|.1863|.162|.3352|
+|18|.1863|.162|.1264|
+|19|.1863|.162, \(z\ge.3\)|.2298|
+|19|.1863|.223|.0069|
+|19|.194|.162|.0117|
+
+The least exact minimum among the checks is \(162350243/23450000000\). For \(L\ge20\) four disjoint real windows with the last singleton give \(y\ge Y=h+12\rho+.216\). First replace \(y\) by this \(Y\); then \(f\le25.1+(D_*-1.790)_+/.0938\). At \(f=25.1\) the resulting upper bound is \(<.18127+.028z\); the derivative in \((D_*-1.790)_+\) with this fixed \(Y\) is \(<.188034<.27\). Combining with (26) gives \(D_*<1.79246\) for \(L\le19\), and \(D_*<1.78743+.27(D_*-1.790)_+\) for larger \(L\), the latter forcing \(D_*<1.790\). This proves the stated bound for all actual \(L\) in this profile.
+
+## VI. Uniform result for \((0,1,2,3,j,L)\), \(8\le j<L\)
+
+**Independently checked conditional result.** For exactly these six distances in the actual extremal ideal and five positive nonfirst terms at \(\tau=.25\), under the same original \(q_0\) hypothesis, \(D_*<1.7907\). This uses one continuous scalar with six support points, not a table indexed by \(j,L\). It is not a general six-maxima theorem or a realization assertion. Source development: director's fixed turn 01a27c58-89a7-7153-b8be-70843fc15095.
+
+### Common structure before the first long distance
+
+Let \((a,b,c,d,e,f)=(u_0,u_1,u_2,u_3,u_j,u_L)\). Use the same \(g_1,g_2,g_3\) as above, and let
+\[
+ \eta=1-\rho,\quad A=\eta^{-1},\quad R=\rho A,\quad \omega=.1876/.9062,\quad
+ B=.486+R(.204\omega-.12),\quad C=.62(1-R\omega),\quad
+ D=1.486+R(.204\omega-1.12).
+\]
+Here \(D\) is a constant, not \(D_*\). The real labels at \(4,5,6,7\) are incomparable with the two later maxima. Since \(W_*<40\) and \(e>8\rho+.25\), (5) gives the excess \(H(e)=.0432+.882/79+.882/(2e-1)\) over \(3\rho\) on that window (this selected lower mass leaves that affine part below the cap). Set
+\[
+ x=g_1+g_2+g_3+.44+.0938d-5\rho+H(e),\qquad
+ z=j+1-t_j-.44-.0938e\ge0 .
+\]
+Then \(t_{j-1}\ge \rho j+x\). The two real gaps around \(j\) imply
+\[
+ j\ge A(x+.1876e+z-.12).
+\tag{27}
+\]
+For \(t=(.9062e-.204)^{-1}\), therefore \(t\in[.027,.21]\), equation (14a) gives
+\[
+F_j\le C-.62(Ax+B+Rz)t .
+\tag{28}
+\]
+
+### Uniform elimination of the terminal distance
+
+Put \(k=j-8,\ \Delta=(D_*-1.793)_+\). We claim
+\[
+ F_L\le .1485-.022k+.113z+.27\Delta .
+\tag{29}
+\]
+For \(L\ge j+2\) let \(r=L-j-2\) and put \(H'=.162\) if \(r\ge9\), zero otherwise. Starting from the true gap immediately after \(j\), \(t_{L-1}\ge j+1-z+\rho r+H'\); the bonus comes from three nonoverlapping real four-label windows, each with true common maximum \(L\) of mass \(>1/79\). Use the two true gaps around \(L\) and \(t_{L+1}\le L+1\) (with the virtual bottom if needed) to eliminate \(r\). This gives
+\[
+ F_L\le C-.62\,\frac{N}{.9062f-.204},\qquad N=j+D+A(H'-z)>0 .
+\]
+For the sign before increasing \(f\), the early four-label bonus gives \(t_{j-1}\ge\rho(j-1)+H(e)\), and the true gap into \(j\) then gives \(z\le\eta j+.7866-H(e)-.1876e\). Thus \(N\ge D+A(H'+H(e)+.1876e-.7866)>.3097\) using \(e>8\rho+.25\) and \(H(e)\ge .0432+.882/79\). Set \(s=.62/(.9062\cdot25.1-.204)\). Above \(f=25.1\), the true waiting bound gives \(f\le25.1+\Delta/.0938\). Also \(F_L>0\) in the actual word bound implies \(N<C(.9062\cdot40-.204)/.62\), since \(W_*<40\). Consequently the derivative of the displayed upper bound with respect to \(\Delta\), at \(v=25.1+\Delta/.0938\), is at most \(\frac{.9062C(.9062\cdot40-.204)}{.0938(.9062\cdot25.1-.204)^2}<.2491<.27\). This derivative bound applies even if the upper bound at the artificial point \(v=25.1\) is negative.
+ 
+At cap \(25.1\), when \(r\ge9\), \(C-s(8+D+.162A)<.14837\), \(s>.022\), \(sA<.083\), and these prove (29). For \(r<9,\ z\ge.45\), the added \(z\) slope from \(sA\) to \(.113\) pays \(.162As<.01337\). For \(r<9,\ z<.45\), the true late gaps give \(.1876 f\le1.12+z+\eta r\) so \(f<22.6\). Also \(N>8+D-.45A\); replacing the cap \(25.1\) by \(22.6\) saves \(>.01838\), again exceeding \(.162As\). These are fixed rational comparisons.
+
+If \(L=j+1\), there is no intervening window. Define
+\[
+ Y=((1+\rho)j+1-\rho-z)/2,\quad
+ U=(j+1.173-Y-(.0735/.0938)(j+.56-z-Y))/.1673 .
+\]
+Here \(t_j\ge Y\) follows from \(2t_j\ge t_{j-1}+j+1-z\); \(f\le U\) follows from the actual two next gaps, \(t_{j+2}\le j+2\) and \(e=(j+.56-z-t_j)/.0938\), using the positive coefficient of \(t_j\) in the resulting inequality. Let \(p(k)=.022\min(k,20)+.01(k-20)_+\). The sufficient comparison
+\[
+ .62(Y+.486)-(.62-.1485+p(k)-.113z)(.9062U-.204)>0
+\]
+is immediate if the coefficient of \(.9062U-.204\) is nonpositive. The quadratic expression is concave in \(k\) on each of its two affine-\(p\) pieces. The coarse bounds \(D_*\le3.1,\ W_*<40\), \(t_L\ge L-2D_*\) and \(f>t_L+.25\) give \(k\le37\). At \(k=0,20,37\) the full-real quadratic minima in \(z\) are \(>.2697,.3847,2.4386\), respectively. This proves the intermediate target \(.1485-p(k)+.113z\). Finally \(f\le(D_*+.56)/.0938\) and \(f>t_L+.25\ge L-2D_*+.25\) give \(k<19.422+12.661\Delta\) (constant \(2.353/.0938+3.586-9.25\)). Hence \(.012(k-20)_+\le .152\Delta\), including \(\Delta=0\). This proves (29) also for adjacent maxima.
+
+### Exact supports and interpolation for the single remaining parameter
+
+The front through distance 3 is bounded by
+\[
+ B_3=2.11-.25/a-.62\left(
+ \frac{.486}{b-g_1+.236}+
+ \frac{g_1+.486}{c-g_2+.236}+
+ \frac{g_1+g_2+.486}{d-g_3+.236}\right).
+\]
+Recover \(e=(1/t+.204)/.9062\) when defining
+\[
+ U(t)=B_3+C+.1485-.022\{A(x+.1876e-.12)-8\}-.62(Ax+B)t .
+\]
+By (27)–(29), \(D_*\le U(t)+(.113-.022A-.62Rt)z+.27\Delta\). The \(z\) coefficient is nonpositive at \(t\ge .038\); below this value \(e>29\), giving \(\Delta>.3672\). Also \(z\le1+2D_*-.44-.0938e<6.76\) by \(t_j\ge j-2D_*\); using \(t\ge.027\), the possible positive \(z\) term is \(<.42\Delta\).
+
+For fixed \(t\), \(U\) is concave in \(\log(a,b,c,d)\) on the larger log-convex denominator-positive domain by the same proof as before. Rational supports are as follows; the multiplication/division \(1.000001\) check with the §IV log enclosure gives every absolute log-gradient \(<9.101\cdot10^{-7}\), hence padding \(.00002\) suffices using displacements \(<4\).
+
+| \(t\) | \((a,b,c,d)\) | Strict support value upper bound |
+|---:|---|---:|
+|.027|\(3.17088,3.35346,6.57545,9.90431\)|1.580004|
+|.050|\(2.82311,2.98454,5.62026,8.24808\)|1.746053|
+|.071|\(2.59901,2.74858,5.03751,7.26712\)|1.780390|
+|.093|\(2.41948,2.56062,4.58928,6.52861\)|1.787216|
+|.127|\(2.20988,2.34247,4.08696,5.71831\)|1.780752|
+|.210|\(1.87865,2.00082,3.33945,4.54829\)|1.754420|
+
+For fixed actual \(a,b,c,d\), the only nonaffine \(t\)-terms are \(-.022A\omega/t\) and \(-A(.022+.62t)\,.882(.9062)t/(2-.4982t)\). The latter has absolute second derivative \(<2\) over the interval, from its derivative magnitude \(A(.882)(.9062)(4(.022)(.4982)+8(.62))/(2-.4982t)^3\). Thus on \([p,q]\) the excess above the chord is at most \(.022A\omega(p^{-1/2}-q^{-1/2})^2+(q-p)^2/4\), using the exact maximal chord error for the reciprocal and the second derivative bound. The five chord ceilings below are checked with rational squaring after sign isolation. In each interval add its ceiling to the larger padded endpoint support value.
+
+| Interval | Chord error upper bound | Combined upper bound |
+|---|---:|---:|
+|.027–.050|.03571|1.781783|
+|.050–.071|.00718|1.787590|
+|.071–.093|.00319|1.790426|
+|.093–.127|.00335|1.790586|
+|.127–.210|.00704|1.787812|
+
+Consequently \(D_*<1.7907+.69(D_*-1.793)_+\). This first precludes \(D_*\ge1.793\), then gives \(D_*<1.7907\). Independent reviews separately checked the actual common-antichain and terminal-gap steps, the rational support rows, the nonadjacent numerator sign, the adjacent \(k\) cutoff including \(\Delta=0\), and the rational chord ceilings. Sections V–VI do not invoke the old offsets or recurrence on their stated domains; no legacy verifier was run.
