@@ -171,3 +171,60 @@ For one minimizer per row in cap order \((a,b,u,v,w,c)\), exact \((h,N,\text{hit
 \end{array}
 \]
 For example the last line gives \(3(30+45+52+45)-4\cdot90=156\) with the **original** row 4. These are certificate witness profiles, without claiming all four are separately realized by a complete source continuation. Sum the positive raw scores for the chosen **fixed** row over the original exterior words, without changing directions by word or averaging normalized probabilities. Each original literal is thus excluded when all of its fixed inverse probabilities are at most \(1/3\). The finite sign table over the 4,536 profiles still carries the present proof; neither a larger box nor another SMALL model enters this result.
+
+## Three-point private chain with two immediate leaves: two SMALL/model-6 signs
+
+These are the two original \(\texttt{three\_chain\_base}\) scores. The first has a structured-finite proof on its whole domain; the second has a paper subdomain, with an **840-profile sign kernel still carrying the rest**. The complete 1,344-profile integer calculation is retained as an independent check on the combined second proof. This section makes no catalogue-grade change.
+
+**Frozen source and real cutoff gates.** In the same 085 metadata (SHA-256 \(\texttt{bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4}\)), model 6 starts at line 470, physical order \(\texttt{auvbcd}\), complete strict predecessor masks \((0,1,1,0,8,24)\). The two original rows are at lines 482 and 502:
+\[
+\begin{array}{c|c|c}
+\text{literal row} & \text{native triples} & \text{raw fixed score}\\ \hline
+3ba+ub+vc & [[3,0,3],[1,3,1],[2,4,1]] & 3(3N(ba)+N(ub)+N(vc))-5N\\
+vu+cv & [[2,1,1],[4,2,1]] & 3(N(vu)+N(cv))-2N .
+\end{array}
+\]
+The fixed tagged key digests in order are \(\texttt{8c9ffe162e6228f61ff21c985cf662406e357f84aad1a07a3073da6900ba0ddc}\), \(\texttt{020ae29cb824ffdcc7fc08ecefc7a588c895d65e12cbac8214091bb2387edee6}\); singleton full-source digests \(\texttt{4f076e881fa85a33c17ee514f4d37166988472095498b914537fc4cfe2822b1b}\), \(\texttt{c0f0f876feb5b8c7046d5d187978585c52f4e317c178f785b34038f0b42d98a7}\). The latter source payload has the shared model count 1,624; the actual row-2 count is 1,344.
+
+The frozen \(\texttt{two\_min\_private/READING.md}\) (SHA-256 \(\texttt{367951fdcdc0e6fecaf51d321a375b11f413f3d9ea2189bf7e84552d83657681}\)), lines 3, 34–40 and 46–48, uses the true ideals \(A=P\setminus\uparrow b,\ B=P\setminus\uparrow a\), with \(B\) the **complete** chain \(b<c<d\). The only minimal points of \(A\setminus\{a\}\) are \(u,v\); both have complete predecessors \(\{a\}\). The marked set \(Q=\{a,u,v,b,c,d\}\) is an actual lower ideal, and all exterior labels are above \(a\). Each outside point not in \(A\) succeeds \(b\), and each outside point in \(A\) succeeds \(u\) or \(v\). In the narrower second entrance no true distinguisher in \(A\) above \(u\) and incomparable to \(v\) exists. A point of \(A\) not succeeding \(v\) would then succeed \(u\) and be incomparable to \(v\) (it cannot be a predecessor of the minimal \(v\) in \(A\setminus\{a\}\)), which is forbidden. Thus on **each** actual exterior word, with true first-successor gap ceilings in physical order \((h_a,h_u,h_v,h_b,h_c,h_d)\), one has
+\[
+h_a=0,\quad 0\le h_u,h_v\le5,\quad 0\le h_b\le h_c\le h_d\le6,\qquad
+\begin{cases}
+\min(h_b,h_u,h_v)=0 &\text{row 1},\\
+\min(h_b,h_v)=0 &\text{row 2}.
+\end{cases}
+\]
+The leaf and chain degree limits follow by subtracting their four and three internal incomparables, respectively, from nine. Empty exterior words have all caps zero. This uses the first **actual** exterior point, not the first point of a relabelled reference or a sampled suffix.
+
+### Original counts: two independent finite recurrences
+
+Apply the slot recurrence of the preceding section, now to the \(40=\binom63\,2!\) legal orders of the three-chain and three-point fork. Given a true held exterior word, each bare-order completion has a weakly increasing slot vector bounded by its named \(h\)'s. The recurrence \(f_{\rm new}(j)=[j\le h_i]\sum_{r\le j}f_{\rm old}(r)\) counts them exactly for each fixed bare order. Multiply by the corresponding **original** integer score and sum. In the independent ideal-by-gap recurrence, each edge either restores one legal core point at its current actual gap or advances to the next held exterior point. The exact oriented hit counts are accumulated at the insertion edge for the second comparison label. Both procedures retain all genuine same-gap orders, preserve all original multiplicities, and agree on the following complete comparison table (sizes and raw minimum scores indexed by \(L=\max_i h_i\)):
+
+| \(L\) | row 1 profiles | row 1 min | row 2 profiles | row 2 min | row 2: \(h_b=0<h_v\), profiles | row 2: \(h_b=0<h_v\), min |
+|---:|---:|---:|---:|---:|---:|---:|
+|0|1|37|1|58|0|—|
+|1|14|44|13|68|6|68|
+|2|59|51|52|76|30|78|
+|3|156|58|134|75|84|88|
+|4|325|65|275|66|180|81|
+|5|586|72|491|48|330|57|
+|6|483|122|378|20|210|23|
+|All|1624|37|1344|20|840|23|
+
+Row 1's all-zero profile gives \(N=40\) with hits \((20,5,14)\) in order \(ba,ub,vc\). For row 2 the minimum over all profiles is witnessed by \(h=(0,0,0,6,6,6)\), \(N=440\), hits \(vu,cv=(220,80)\); the residual branch minimum uses \(h=(0,0,1,0,6,6)\), \(N=464\), hits \((164,153)\). The all-zero row-1 kernel is realized by the bare six-point core. The row-2 minimum profile is also realizable: take six genuine exterior labels above \(a,u,v\), incomparable to the full chain, with their own internal order of width three or four. Every fixed outside word then has this cap, the chain uses exactly nine incomparable names per point, and the resulting poset has width four or five. No realization assertion is needed for the residual sign minimum.
+
+### Row 2: analytic payment when \(h_v=0\) (504 profiles)
+
+First keep \(u\) in gap zero. Restoring \(u\) in any additional positive gap puts \(v\prec u\) and contributes at least one unit of raw score per new original completion, so lowering \(h_u\) to zero gives a conservative bound. For each fixed chain-gap vector let \(i\) be the number of chain names in gap zero. Interleave those \(i\) chain labels with \(a\) followed by the two leaf orders. The gap-zero completion counts at \(i=0,1,2,3\) are
+\[
+N_i=(2,8,20,40),\qquad N_i(vu)=N_i/2,\qquad N_i(cv)=(0,0,9,26).
+\]
+For example \(N_i(cv)=\sum_{r=2}^i[(r+1)(i-r+1)+\binom{r+2}{2}]\), by placing \(r\) chain labels before \(v\) and using either genuine leaf order. Hence the original integer residues for \(i=0,1,2,3\) are \((-1,-4,17,58)\).
+
+Put \(D_0=h_d\). There is exactly one all-zero chain vector and exactly \(D_0\) vectors with two zeros (only \(d\) in a positive gap). At most \(\binom{D_0+1}{2}\) vectors have one zero and at most \(\binom{D_0+2}{3}\) have no zero, using the true weak gap order with all later gaps at most \(D_0\). Thus on each held real exterior word the row-2 raw residue is at least
+\[
+F(D_0)=58+17D_0-4\binom{D_0+1}{2}-\binom{D_0+2}{3}.
+\]
+Its second finite differences are negative for \(D_0\ge0\). On the integer interval \(0\le D_0\le6\), the minimum is therefore at an endpoint; \(F(0)=58,\ F(6)=20\). This pays the whole \(h_v=0\) subdomain directly, with all true multiplicities. The other subdomain \(h_b=0<h_v\) is still covered by its 840-case exact table, minimum 23; no proof avoiding that kernel is used here.
+
+Finally sum integer scores separately for each original fixed row over all complete exterior orders, never giving normalized conditional probabilities equal weight. The two entrances and their ancestor hypotheses remain separate: a new exterior point waiting for \(a,u\) alone would still allow the first gate but is a genuine distinguisher, not a continuation of the second.
