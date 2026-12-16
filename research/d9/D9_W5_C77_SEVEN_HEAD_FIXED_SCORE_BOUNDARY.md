@@ -182,3 +182,52 @@ The sign is strict on an initial subinterval of any positive-volume fibre. If \(
 take full masks \((0,0,1,1,7,7,7,23,11,267,247,287,303)\), zero-based. The antichain above and the chain cover \((a,u,r_0,E,X),(b,r_1,J),(v,F,Y),(r_2),(H)\) give exact width five, and the maximum incomparable degree is at most nine. Independent original-word counts are \(70128\) in total, \(38530\) for \(Y\prec H\), \(19816\) for \(b\prec a\), and \(6932\) for \(Y\prec r_0\). The genuine private \(J\) succeeds \(r_1\) but not the entire five-antichain and does not succeed \(Y\) or \(H\). The actual nine-point \(v\)-incomparability ideal still has masks \((0,0,1,1,7,7,7,23,247)\) in the displayed native order, with the two projected reference aliases identified above.
 
 This proves a larger structural subcase with the same fixed pair, not the whole cid505 key. The native reference does not guarantee the exact \(D(Y),D(H)\) and common \(U(Y)=U(H)\) needed here, and no current official F/U or paper grade is claimed. It changes no D9 coverage figures or other proof scopes, and does not rerun the old verifier.
+
+
+## Unequal roofs: one orientation keeps \(Y,H\), the other switches to \(g,H\)
+
+Keep the preceding complete strict predecessor assumptions on \(u,v,r_0,F,Y,H\), in particular \(D(Y)=D(F)\cup\{F\}\) and \(D(H)=D(Y)\cup\{u,r_0\}\). The results below distinguish two directions of a single private successor. Neither concludes the whole native key.
+
+### A private successor on \(H\): keep \(Y,H\) in width five
+
+Suppose \(U(H)=U(Y)\dot\cup\{g\}\) and keep the width-five antichain and real \(u<_P r_1,r_2,E\) assumptions of the preceding section. Arbitrarily many other \(F\)-only successors are allowed; write \(\mathcal J=U(F)\setminus(\{Y,H,g\}\cup U(Y))\). Every \(J\in\mathcal J\) is incomparable with \(Y,H\), so width again forces it to succeed at least one of \(r_1,r_2,E\), and hence \(u\). Also \(u<_P H<_P g\).
+
+Hold \(g,\mathcal J\) and the other exterior coordinates fixed. Let \(T\) remain the first true common upper coordinate (or 1); set \(\tau=\min(T,g)\), and let \(j=\min(\tau,\min_{J\in\mathcal J}J)\). Then \(H\)'s upper stop is \(\tau\), \(Y\)'s remains \(T\), and the true \(F\) cutoff is \(j\). The exterior \(u\)-ceiling satisfies \(U_*\le j\), through \(H\) for \(g\) and the common successors, and by the width argument for each \(J\). Use the same joint lower-coordinate integrations \(q,Q\), with the actual \(r_0\) stop retained. Scale \(L,T\) to 0,1. For a positive-volume fibre \(0<j\le\tau\le1\), and \(Q_F(h)=\int_0^h(h-f)q(f)[f<j]\,df\) as before. The original masses now integrate only to \(\tau\):
+\[
+ N=\int_0^\tau Q Q_F,\qquad D=\int_0^\tau Q\bigl(Q_F+(1-h)Q_F'\bigr).
+\]
+The same integration by parts gives
+\[
+ 2D-3N=(1-\tau)Q(\tau)Q_F(\tau)
+       +\int_0^\tau(1-h)(Q Q_F'-Q'Q_F)\,dh .
+\]
+The boundary term is nonnegative. On the actual interval, the same two monotonicities relative to \(G_j(h)=\int_0^h\min(s,j)\,ds\) hold because \(U_*\le j\), so the integral is strictly positive on the initial subinterval of every positive fibre, whether \(L=a\) or \(L>a\). Recombine with the original fibre masses to obtain \(\Pr(Y\prec H)<2/3\).
+
+For the lower end, map every \(H\prec Y\) word into \(r_0\prec Y\prec H\). Swap \(H,Y\) directly unless \(H\prec g\prec Y\); in that case replace the three slots \(H,g,Y\) by \(Y,H,g\). Moving \(Y\) earlier preserves its nested predecessors, and every other true successor of \(H\) and every successor of \(g\) is common, hence already later than the old \(Y\). Both maps are legal and injective within their own branch; at most two sources use a given image. If \(p=\Pr(Y\prec H)\) and \(a_0=\Pr(Y\prec r_0)>0\), then \(1-p\le2(p-a_0)\), giving
+\[
+ \boxed{\frac13<\frac{1+2a_0}{3}\le p<\frac23.}
+\]
+The strict positivity of \(a_0\) follows from the actual incomparability \(Y\parallel r_0\).
+
+### A private successor on \(Y\): compare \(g,H\) instead
+
+Suppose instead \(U(Y)=U(H)\dot\cup\{g\}\), \(U(g)=U(H)\), and **exactly** \(D(g)=D(Y)\cup\{Y\}\). No width bound is required for this implication. In particular \(g\parallel H\), and neither \(u\) nor \(r_0\) is an extra predecessor of \(g\).
+
+Hold the complete exterior and also \(F=f\) at their original coordinates, leaving \(u,v,r_0,Y,H,g\) to integrate. Use \(L,T\) as before. On each positive-volume fibre, \(H\) and \(g\) are independent: after integrating \(u,r_0\), the \(H\)-density is proportional to \(Q(h)\) on \((f,T)\); after integrating \(Y\in(f,g)\), the \(g\)-density is proportional to \(g-f\) on the same interval. Integrating \(v\) contributes a separate factor \(q(f)\). Any genuine additional exterior cutoff on \(F\) restricts its held value \(f\), not this factorization. The nesting and equality of the specified complete \(D,U\) sets are what make the factorization true.
+
+On the scale \(z=(h-f)/(T-f)\), the distribution function of \(g\) at \(h\) is \(z^2\). The \(H\) law is biased to the right of uniform since \(Q(h)\) is nondecreasing. It is biased to the left of density \(3z^2\) since, on \((f,T)\),
+\[
+ \frac{Q(h)}{(h-f)^2}=
+ \frac{Q(h)}{(h-L)^2}\left(\frac{h-L}{h-f}\right)^2
+\]
+is nonincreasing: the first factor is the preceding true-stop monotonicity, the second strictly decreasing for \(f>L\). The latter inequality on \(f\) holds almost everywhere and gives a strict upper comparison of the expectation of \(z^2\) on each positive fibre. For a strict lower comparison after weighting, \(F\parallel r_0\) gives positive original mass with \(F\prec r_0\). Projecting that open set leaves positive mass of fibres on which \(u,r_0\) can be inserted with \(f<r_0<h<T\), so \(Q(h)\) is not constant in \((f,T)\) there. The original expectation of \(z^2\) is therefore strictly between its uniform and density-\(3z^2\) values, giving the fixed switch
+\[
+ \boxed{\frac13<\Pr(g\prec H)<\frac35.}
+\]
+This proof does not cover replacing the exact \(D(g)\) with a larger set.
+
+### Exact real checks; native scope unchanged
+
+Use labels \((a,b,u,v,r_0,r_1,r_2,E,F,Y,X,H,g)\) with first twelve complete masks \((0,0,1,1,7,7,7,23,11,267,247,287)\), zero-based. With final mask \(2335\), \(g\) waits for \(H\), and the original counts are \(43092\) in total, \(16740\) for \(Y\prec H\), \(3564\) for \(Y\prec r_0\), and \(12136\) for \(b\prec a\). The three-slot lower inequality is attained. With final mask \(779\), \(g\) waits for \(Y\) instead, and the original counts are \(48764\) in total, \(35588\) for \(Y\prec H\), \(18848\) for \(g\prec H\), and \(13736\) for \(b\prec a\). Thus the old \(Y,H\) pair actually exceeds \(2/3\) in the second model, while the fixed new pair is balanced. Both models have exact width five (the preceding five-point antichain and its chain cover, appending \(g\) to the \(H\) or \(Y\) chain, respectively), maximum incomparable degree eight, and the same genuine native \(v\)-incomparability ideal and two reference aliases as above.
+
+Both directions and the true counts were independently checked. These are conditional actual-structure results, not a native whole-key proof, an official current F/U determination, or a change in D9 coverage. No old verifier is needed.
