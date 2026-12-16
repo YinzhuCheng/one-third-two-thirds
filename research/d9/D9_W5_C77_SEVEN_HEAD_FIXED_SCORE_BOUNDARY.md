@@ -1502,3 +1502,132 @@ In order \((a,b,u,v,R,T,S,Z_0,q_1,\ldots,q_6)\), use complete masks
 This has width four and is D9, with \(Z=2655,\ N(b\prec a)=795\), full hits \(N(S\prec T)=1060,\ N(T\prec R)=885\), and full raw score \(525\). The true exterior order \((a,b,u,q_1,v,q_2,\ldots,q_6)\) has 220 completions and score \(-5\). Moving \(v\) to \((a,b,u,v,q_1,\ldots,q_6)\) yields 440 completions, hits \(180,165\), and score exactly \(155\). Thus both the bad local sign and the stated receiver lower bound occur in a genuine model satisfying (C77.18).
 
 The proposed original-reference applications are cid228/r6,r8 and cid499/r4,r5; their ownership of the original two oriented terms and their full source domain are not independently admitted by this appendix. This is a paper mathematical bridge under the explicit hypotheses, not a statement about either native catalogue total, any current evidence grade, or the separate late-\(v\) theorem.
+
+## Late \(v\): two paper bridges and the frozen three-root source split
+
+This appendix records the two independently checked late-\(v\) mathematical bridges and the independent frozen-source attachment. The two bridges are paper proofs. The attached earlier cases use a mixture of paper and structured finite results; joining their true source domains does not change a proof grade.
+
+### 1. The common release and a real insertion formula
+
+Use the complete marked data
+\[
+D(a)=D(b)=\varnothing,\qquad D(u)=D(v)=\{a\},\qquad
+D(R)=D(T)=D(S)=\{a,b,u\}.
+\]
+The original stage also has the following actual property: **every point other than \(a,b\) is strictly above \(a\)**. This is used in the second bridge, not inferred just from the seven marked masks. The original D9 condition is in force. There is no requirement that every exterior point wait for \(v\) or for one of the chosen three roots; any fourth root remains in the fixed exterior word. The two projections of the reference give these fixed inverses:
+\[
+\begin{array}{c|l}
+\text{Projection on the actual marks}&\text{Original-law score}\\ \hline
+R,v,T,S&F_I=\delta(v,R)+\delta(T,v)+\delta(S,T),\\
+R,T,v,S&F_{II}=\delta(v,T)+\delta(T,R).
+\end{array}
+\tag{C77.21}
+\]
+Here and below \(\delta(p,q)=3N(p\prec q)-e(P)\); the claim is strict positivity of the indicated score in the full original law.
+
+Fix a complete real exterior word, holding \(S\) in it for \(F_{II}\), and let \(m\) be the later of \(b,u\) in that word. The roots are released just after \(m\). The real \(v\)-holes run from just after \(a\) until the first actual exterior successor of \(v\), using the end when there is none. Let \(h\) count the holes before \(m\) in which \(v\) can precede that release, and \(d\) count its holes after the release. The late root hole lengths are \(x,y,z\) for \(R,T,S\) where used. All these hole intervals are actual; in particular \(d=0\) is a genuine possibility, not a positive window to be silently supplied. If \(d>0\), at least one pre-release hole for \(v\) exists (\(h\ge1\)): \(a\) is before \(u\), and the true upper endpoint cannot precede an allowed late hole.
+
+If \(d=0\), every word has \(v\) before the roots. In the first projection its total score is \(3N(S\prec T)>0\), since in each fixed exterior there is a legal completion putting \(S,T\) at release in that order. In the second projection \(v\prec T\) alone gives each word score at least 1. Below suppose \(d\ge1\).
+
+For later use, to insert just the late marks into the fixed exterior, take them in nondecreasing order of their hole lengths \(l_i\). At insertion \(i\) all previous marks were within that same allowed initial interval, hence the available gap count is \(q_i=l_i+i-1\). The product of these gap counts is exact; the multiple placements in an old common gap represent distinct real orders. The \(i\)-th inserted mark initially has mean position \((q_i+1)/2\) in the segment after release. Each intermediate insertion \(k\) multiplies this expected position by \(1+1/q_k\): conditional on a current position \(r\), exactly \(r\) of its \(q_k\) gaps are before that mark. Therefore the probability that the \(j\)-th insertion precedes the \(i\)-th, for \(j>i\), is
+\[
+\frac{q_i+1}{2q_j}\prod_{i<k<j}\frac{q_k+1}{q_k}.
+\tag{C77.22}
+\]
+Each slot history contributes exactly one of the original completed words. Choosing an early \(v\) instead multiplies the root-only count by \(h\), with \(v\) before all roots.
+
+### 2. Projection \(R,v,T,S\): individual exterior positivity
+
+Here \(z\le7\), because \(S\) already misses \(v,R,T\) and each additional exterior label passed before its late cutoff is incomparable to \(S\). Likewise \(d\le5\), as \(v\) already misses \(b,u,R,T,S\). In the following order, truncate late holes of \(T\) beyond \(z\), of \(v\) beyond \(z\), of \(R\) beyond \(d\), and then of \(R\) beyond \(y\), when any of these exist. The first three deleted families force \(S\prec T,\ T\prec v,\ v\prec R\), respectively. In the last family \(T\prec R\), so at least one of \(T\prec v,\ v\prec R\) must occur. Every omitted word therefore has **nonnegative** score \(3([vR]+[Tv]+[ST])-3\); strictness is not asserted for these words.
+
+The remaining lengths satisfy \(x\le\min(y,d)\) and \(y,d\le z\). The late product uses the insertion order \(R,T,v,S\) if \(y\le d\), and \(R,v,T,S\) otherwise; with \(v\) early the root-only product is \(x(y+1)(z+2)\). Applying (C77.22) to the same three comparisons in those products gives
+\[
+\begin{aligned}
+\frac{2F_I}{3x}={}&(y+2)\big[(x-y)(z+3)+(y+1)(d+3+h)\big]\\
+&+(y-d)_+\big[(y-d)(z+3)-2y+z-1\big].
+\end{aligned}
+\tag{C77.23}
+\]
+For \(y\le d\) the bracket in the first line is bounded below by its value at \(x=1,z=7,h=1,d=y\), namely \(y^2-5y+14>0\). For \(d<y\), first take \(x=h=1\). The resulting coefficient of \(z\) in (C77.23) is \(d^2-2dy-d+2<0\), so use \(z=7\). The lower bound simplifies to
+\[
+(d+2)y^2+(8-15d)y+10d^2-4d+28.
+\]
+Its discriminant in \(y\) is \(-d(40d^2-161d+320)-160<0\); the inner quadratic has positive leading coefficient and negative discriminant, and \(d\ge1\). Thus the truncated score is strictly positive for each real fixed exterior word, and restoring the deleted nonnegative words preserves the sign.
+
+### 3. Projection \(R,T,v,S\): three real layouts, counted in original weights
+
+In this case \(S\) stays in the fixed exterior word. The bound is \(d\le6\) from \(v\)'s four active/core incomparable points \(b,u,R,T\) (one need not subtract the held \(S\) separately). Truncate \(T\) beyond \(d\), then \(R\) beyond \(y\): omitted words respectively force \(v\prec T\) and \(T\prec R\), so have nonnegative score. For \(x\le y\le d\) the late product is \(x(y+1)(d+2)\); the early alternative has \(h\,x(y+1)\) words. In (C77.22) the late \(v\prec T\) hit proportion is \((y+2)/(2(d+2))\), and \(T\prec R\) has proportion \((x+1)/(2(y+1))\) in both products, while \(v\prec T\) is sure in the early product. This gives
+\[
+\frac{2F_{II}}{x}=3dx-4dy-d+h(3x+2y+5)+6x+3y^2+y+4.
+\tag{C77.24}
+\]
+
+If \(h=1\) and \(d>0\), the common release immediately follows \(a\) in the exterior order. It cannot be \(b\) directly after \(a\), because \(u\) must follow \(a\) and would have to precede that \(b\). Hence \(b\) occurs before \(a\) and the release is \(u\). The actual stage property that every other label waits for \(a\) now forces the exterior prefix \(b,a,u\). Keeping the entire rest of that exterior word fixed, the prefixes \(a,b,u\) and \(a,u,b\) are also legal. These three layouts all have the **same true late lengths** \(x,y,d\), and the same truncations; their early \(v\)-hole counts are \(1,2,2\). The real labels \(a,b,u\) have no additional predecessor among themselves beyond \(a<u\), and no true \(v\)-successor has moved across the release. Different triples cannot share an exterior word, because its complete suffix after these three labels is fixed and there is only one \(h=1\) layout in that triple.
+
+Sum the three **raw integer** scores in (C77.24), keeping its common factor \(x/2\); affineness permits replacing \(h\) by \(5/3\) in the *average raw score*. This is not an average of conditional probabilities with potentially different denominators. All remaining words have \(h\ge2\), for which the same lower bound applies to the raw score. The coefficient of \(x\) in the right-hand side is \(3(d+h+2)>0\); the coefficient of \(d\) is \(3x-4y-1<0\). Thus \(x=1,d=6,h=5/3\) give the lower bound
+\[
+\frac{9y^2-59y+106}{3}>0,
+\]
+by discriminant \(-335\). The original groups and the three-layout bundles are positive; the excluded words were nonnegative. This proves the second line of (C77.21). Direct slot cross-checks of the formulas agree, but neither bridge relies on a finite sign-kernel.
+
+### 4. Frozen seven-phase source attachment
+
+Use the frozen 085 archive and its \(\texttt{singleton\_two\_leaf/independent/packet.json}\), with their SHA-256s stated in the earlier source appendix (\(\texttt{37ba683847007a7fe80a5682d079ccbccce82c1614487d4ebdd9bb672027cc0c}\), \(\texttt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\)). The round uses seven frozen phases, omits mode 2, and takes complete physical rows with at least three actual \(D7\) roots. Group by the [frozen official normaliser](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0d9e4550c55cbf3d5b0b6d8f34a22907a9bb0377/research/d9/D9_W4_085_FORMAL_OBLIGATION_INDEX.py#L35-L43), requiring all aliases of a selected normalised key. The shape source is the actual physical mask data, not the appearing order in a reference.
+
+| Frozen range | W4 keys / full aliases | W5 keys / full aliases |
+| --- | ---: | ---: |
+| Whole \(\texttt{v\_first}\) family | 2,501 / 3,175 | 2,608 / 3,469 |
+| At least three physical \(D7\) roots | 66 / 127 | 83 / 211 |
+| Early \(v\), proved true support entrance | 64 / 117 | 69 / 131 |
+| Late \(v\), projection \(R,v,T,S\) | 1 / 6 | 6 / 20 |
+| Late \(v\), projection \(R,T,v,S\) | 1 / 4 | 1 / 4 |
+| Early \(v\), true support gap (not covered here) | 0 / 0 | 7 / 56 |
+| **Total mathematical applicability in the selected range** | **66 / 127** | **76 / 155** |
+
+For mode 0, the specified first four physical identities are fixed while the *complete* \(K_v\) is canonically named. If a hidden exterior \(K_v\) label does not wait for any of the three roots, a true minimal such label has complete support among the four fixed heads, with no bit for \(v\), so its mask is at most 7. When the shown eighth mask is greater than 7 it could legally preempt it. If the shown eighth mask is at least 55, a single-root bare child would give a smaller eighth mask 23 by assigning its true root raw position 4 among the equal-predecessor roots. For a displayed \(23,\ell\) with \(\ell>23\), a second bare child of raw 4 could preempt that \(\ell\). If \(\ell\ge55\), a bare child of one of the other two roots can similarly be made physical 39 by permuting just those two roots, retaining the physical 23. Such a comparison preserves a legal full prefix in the original \(K_v\); one never compares only reference-recoded masks or replaces original comparison labels. Mode 1 instead uses true \(v\)-neighbourhood exhaustion. These tests, and the displayed mandatory incidences, give the following disjoint early fine classes:
+
+| Early entrance | Frozen record / full indicated reference aliases | W4 | W5 |
+| --- | --- | ---: | ---: |
+| Mode 1, true exhaustion | 58/r11–16 | 1 / 6 | 1 / 6 |
+| No single-root bare child | 229, 230, 506–510, 761–766, all included references | 22 / 50 | 22 / 50 |
+| Displayed \(T\)-only bare child | 228/r5,7,11,12; 499/r10,11; 500/r6–10; 501,502 each r5–8; 503–505 each r3,4 | 17 / 25 | 17 / 25 |
+| Displayed \(R\)-only and \(T\)-only children | 499/r1,2,3,6,7,8,9 | 5 / 7 | 5 / 7 |
+| \(R\)-only child before \(S\) in the reference | 228/r1–4 | 2 / 4 | 2 / 4 |
+| Unique \(R\)-only child after \(S\) | 228/r9,10; 500/r1–5; 501,502 each r1–4; 503–505 each r1,2 | 14 / 21 | 14 / 21 |
+| Displayed \(R\)-only and \(S\)-only children | 499/r4,5 | 2 / 2 | 2 / 2 |
+| Displayed \(S\)-only child; \(R\)-only child may be hidden | 228/r6,8 | 1 / 2 | 1 / 2 |
+| Repeated \(R\)-only; both after \(S\) | 498/r1,2,4,5 | — | 1 / 4 |
+| Repeated \(R\)-only; a displayed one before \(S\) | 498/r3,6,7,8 | — | 2 / 4 |
+| Repeated \(T\)-only | 498/r9–14 | — | 2 / 6 |
+| **Early total** | | **64 / 117** | **69 / 131** |
+
+The \(S\)-only classes use (C77.19) with the actual pivot \(v\) satisfying (C77.18). This preserves unit weights on the original two inverses: in physical directed-pair notation 228/r6 has \(46,65\), 228/r8 has \(45,56\), and 499/r4,r5 have \(64,56\). A hidden \(R\)-only label is not used in their scores.
+
+The seven late-\(v\) keys are all phase 0, mode 0. The rows below specify complete alias groups; semicolons separate keys.
+
+| Frozen record | Complete aliases | Applicable projection |
+| --- | --- | --- |
+| 58 | r1,2,4,5,7,8 | \(R,v,T,S\) |
+| 58 | r3,6,9,10 | \(R,T,v,S\) |
+| 123 | r17,18; r19,20 | \(R,v,T,S\) |
+| 186 | r17,18; r19,20 | \(R,v,T,S\) |
+| 227 | r25–30 | \(R,v,T,S\) |
+
+For the two cid58 keys each of the ten original alias scores was independently checked by physical colex: the directions and unit weights in (C77.21) are the **original** ones. The five other keys use replacement scores. In the late cid227 class choose the first three roots in its reference restriction; the fourth root remains in the exterior and the proof makes no exterior support assumption.
+
+The seven unclosed width-five keys are exclusively the early-\(v\) support gap: cid123/r1–16 (three keys, true displayed \(D3\)), cid186/r1–16 (three keys, true displayed \(D5\)), and cid227/r1–24 (one key, a fourth physical \(D7\) root). These are **56 different aliases**, not late-\(v\) aliases or evidence of a failure of the just-proved bridges.
+
+### 5. Reproducible scope receipts and boundaries
+
+With numeric-key ordering and compact JSON followed by one LF per record, the full group records use the official \(\texttt{family,key,sources}\) object format. The frozen source receipts are:
+
+| Frozen set | SHA-256 |
+| --- | --- |
+| Selected W4 three-root tagged keys | \(\texttt{3a9c0a8ebe5145c9e400a9391fdecc285825f234eb63fd4a97905cd36050fb43}\) |
+| Selected W5 three-root tagged keys | \(\texttt{d82305cb528defa9cdf9f7ae9cfee8c092b3c2af3d67a4ec4bfcdf4bf801e76c}\) |
+| W4 late-\(v\) grouped objects | \(\texttt{a080ee5f942d6f4fcf2bd24aa3ce77326065fd858c83c3aae163c3b1e8fa97c3}\) |
+| W5 late-\(v\) grouped objects | \(\texttt{d056d031366850245415ae0f668f865dafbd31fe091bf5443463bfd0fd44cf35}\) |
+| W5 covered 76-key grouped objects | \(\texttt{4c0e9dfece880b3f97afbc616026a6a0faadfe02e1f247fdce5304097d5a51a3}\) |
+| W5 remaining seven tagged keys | \(\texttt{28b67ae804ea53dc94e04c8f3b5360575501fc874c474975194cd1e512a49140}\) |
+
+The earlier 33-key and 8-key source families are subdomains of this split, not additional keys to add to these totals. In particular the \(66/127\) and \(76/155\) figures are counts of applicability of the stated union of proof mechanisms within the selected frozen three-root domains. They do not assert that all such proofs are paper-only, that all keys have already received any present grade, or that any live numerator moves. Current per-key grade receipts are separate.
