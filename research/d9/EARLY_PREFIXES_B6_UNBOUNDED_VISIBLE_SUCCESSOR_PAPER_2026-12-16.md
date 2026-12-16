@@ -2470,3 +2470,83 @@ Delete the real \(y\) instead; \(z\)'s rank on that bottom word is at least 4 du
 For \(K_y\ge4\) this is a tangent lower bound; otherwise the right side is below 1. Since \(EK_y=2h_y-1\le14.6\) under the actual biased law, \(\Pr(y\prec4)\ge4/14.6\). Thus \(h_5\ge5.499994+4/14.6>5.77396>5.761\).
 
 **Exact terminal scope.** The six, one, and fourteen keys above are pairwise distinct, and all 21 lie outside the previous 366 accepted semantic keys. No conclusion is recorded for L236/L257/L285 (the common-predecessor case without a distinct intervening release). This replaces only the named local terminal checks by paper arguments; author A.6, A.9 and the original rank-cap derivation, including their historical upstream computations, remain inputs. The D9-restricted result and the native width catalogues are unaffected. No old per-terminal number of sign evaluations is inferred.
+
+## 34. Two deletions and consecutive real holes: nineteen new paper exits
+
+Read every name below in the true original mean-rank order at \(q_0=0.333334\), retaining A.6 and the original displacement and rank-cap inputs. Here \(y=m\) is the actual last minimum, \(w=m-1\). The [author’s B.9.2 gap input](https://www.stevenheilman.org/~heilman/papers/one_third_two_third.pdf#page=72), with its wider comparison cutoff \(t=.334\), gives \(h_{m+1}\ge1.092 h_y+.43\), since the waiting parameter of a true minimum is \(h_y\). For the other side use the [author's A.5.1 displacement bound at \(q_0\)](https://www.stevenheilman.org/~heilman/papers/one_third_two_third.pdf#page=43), proved in A.6–A.9: it is below 1.8, so \(h_{m+1}\le m+2.8\). This uses the stronger authorized displacement at \(q_0\), not the weaker displacement used separately in Appendix B.9. If a next label is needed at the true end, append the author's common top chain without changing any original rank or comparison. Consequently \(2h_y-1\le14.330\) for \(m=6\), and \(\le16.162\) for \(m=7\) (unrounded upper bounds \(14.329670329\ldots\), \(16.161172161\ldots\)). These are the original [certificate \(\mathsf{caps}\)](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L43-L61); the virtual bottom label in the \(m=7\) encoding never enters a true word.
+
+### 34.1. Consecutive true holes after two deletions
+
+The later mean rank of the true minimum \(y\) guarantees \(w\parallel y\): it cannot be above \(w\) by minimality, nor below \(w\) by the mean order. Delete both and hold one complete actual bottom word. Let \(R\) be the bottom rank of the last true predecessor of \(w\), \(D\) the number of its actual legal holes, and \(J\) the rank of the first remaining true successor of \(y\), taking the real end hole if none. First restore \(w\) at a hole \(r=R+1,\ldots,R+D\). The actual number of \(y\)-holes is then \(K_r=J+\mathbf1_{r\le J}\). This includes the separate real order before versus after \(w\) in a common bottom hole. Within that row,
+\[
+ \sum(2f_y-1)=K_r^2,\qquad \sum[y\prec w]=\min(K_r,r),
+\]
+and a fixed comparison not involving \(y\) has the same truth value in all its \(K_r\) actual restorations. Thus for a score \(2h_y-1+C\Pr(y\prec w)+E\Phi\) the rows with \(r>J\) contribute at least \(C\) per true word whenever \(\Phi\ge0\). The earlier rows \(r\le J\) are exactly the first \(d\) consecutive available \(w\)-holes, all with equal, genuine multiplicity \(K=J+1\). If this segment exists, its score average is
+\[
+ K+C\bigl(R+(d+1)/2\bigr)/K+\overline\Phi_d
+ \ \ge\ 2\sqrt{C\bigl(R+(d+1)/2\bigr)}+\overline\Phi_d .
+\]
+This lower bounds the original-law score when combined according to actual word masses. It does not assume all bottom words are equally probable, and the proof uses no grid in \(J,D\) or the exterior size.
+
+### 34.2. Three true prerequisites of \(w\): eleven original keys
+
+For \(m=6\), let \(z=4\) with \(D(w)=D(z)=[3]\). Take \(C=54,\ \Phi=9[w\prec z]\). Since \(R\ge3\) and \(z\) is after all three actual prerequisites, the \(d\)-hole group has at least one such hit. Its lower bound \(2\sqrt{54(3+(d+1)/2)}+9/d\) is \(>35.5\) for \(d=1,2,3,4\) (the minimum of these four is \(35.6769\ldots\)); the radical alone is at least 36 for \(d\ge5\). But the author upper bound is \(14.330+63q_0=35.330042\). This closes L207 \((0,1,1,7,7,0)\), L236 \((0,1,3,7,7,0)\), and L676 \((0,0,1,7,7,0)\).
+
+For \(m=7\) take \(z=5\), \(D(w)\subseteq D(z)\), and \(b\) the other one of the first five names not among \(w\)'s three genuine prerequisites. Use \(C=54,\ \Phi=9[w\prec z]+5[w\prec b]\). If \(R=3\), both \(z,b\) are later in the held word and the genuine relative order gives at least \((9+5\min(d,2))/d\) on the first \(d\) holes (the smaller of the two possible orders). With \(R=3\), the sum with the radical exceeds 38.85 for \(1\le d\le6\), the smallest being \(39.1966\ldots\) at \(d=3\). At \(d\ge7\) the radical alone exceeds 38.85. If \(R\ge4\), \(z\) is still after \(R\) and grants at least \(9/d\). At \(R=4\), the \(d=1,\ldots,5\) sums are at least \(41.86,38.96,39,39.71,40.68\), using equality 39 at \(d=3\); the radical alone suffices from \(d=6\). The upper bound \(16.162+68q_0=38.828712\) is contradicted.
+
+| Author row \((t,m)\) | Genuine displayed masks | The other name \(b\) |
+|---|---|---:|
+| 257 \((2,7)\) | \((0,1,1,3,7,7)\) |4|
+| 263 \((2,7)\) | \((0,1,1,3,15,7)\) |4|
+| 264 \((2,7)\) | \((0,1,1,3,15,11)\) |3|
+| 277 \((2,7)\) | \((0,1,3,3,7,7)\) |4|
+| 285 \((2,7)\) | \((0,1,3,7,7,7)\) |4|
+| 711 \((3,7)\) | \((0,0,1,1,7,7)\) |4|
+| 741 \((3,7)\) | \((0,0,1,3,7,7)\) |4|
+| 760 \((3,7)\) | \((0,0,1,7,7,7)\) |4|
+
+In L264 the true prerequisites of \(w\) are \(\{1,2,4\}\); using 4 as the second comparison instead of 3 would not describe the same term.
+
+### 34.3. Two true prerequisites: relative order with a second early name
+
+For L216 \((2,6,(0,1,3,3,3,0))\), let \(b=3,z=4,w=5\). Their complete predecessor sets are all \(\{1,2\}\). Put \(V_0=[w\prec z],W_0=[w\prec b],S_0=[z\prec b]\); take \(C=45,\ \Phi=14V_0+5W_0+2S_0\). With either real order of \(b,z\), the comparison contribution on the first \(d\) holes is at least
+\[
+ A(d)=\min\left\{
+ (14\min(d,2)+5)/d,\ (14+5\min(d,2))/d+2
+ \right\}.
+\]
+In the first order \(b\prec z\) at least two early holes (if they exist) hit \(w\prec z\); in the second \(z\prec b\) the corresponding extra hole instead hits \(w\prec b\), and \(S_0=1\) throughout. With \(R=2\) the lower bound \( \sqrt{90(d+5)}+A(d)>36.4\) on \(d=1,\ldots,9\) by exact squaring (minimum \(36.46049\ldots\) at \(d=4\), and \(d=9\) gives \(39.16314\ldots\)). The radical alone suffices **from \(d=10\)**. The A.6 upper bound is \(14.330+66q_0=36.330044\).
+
+For \(m=7\), write \(a,x,u,b,z,w,y=1,\ldots,7\), with \(D(w)=\{a,x\}\), \(a<b\), and \(D(z)\supseteq D(w)\). Set \(I=[z\prec u]\) and \(B=[b\prec x]\). One of \(x<b\) or \(u<z\) is a true edge in the source rows; thus at least one of \(B,I\) is identically zero on the whole original poset, so \(E(I+B)\le q_0\). Give the one fixed score \(C=45,\ \Phi=14V_0+5W_0+2S_0+3I+3B\).
+
+- **\(R=2\).** The actual \(u,b,z\) are all later and \(B=0\). If \(I=1\), use the preceding \(A(d)\) bound plus 3. If \(I=0\), then \(u\prec z\) in the held word. With \(b\prec z\), \(z\) is at least third after the two prerequisites; with \(z\prec b\) it is at least second and \(b\) at least third. Therefore use
+  \[
+  \min\left\{
+    (14\min(d,3)+5)/d,\ (14\min(d,2)+5\min(d,3))/d+2
+  \right\}.
+  \]
+  Together with \(\sqrt{90(d+5)}\) the minimum for \(1\le d\le12\) is \(39.29759\ldots\) at \(d=6\); \(d=5\) gives exactly 39.4, and \(d=9,10,11,12\) give at least \(40.7187,41.4423,42.2200,43.0318\). For these last four use the full \(\sqrt{90(d+5)}+47/d\), not just the radical. The radical alone suffices **from \(d=13\)**. All these bounds exceed 39.2.
+- **\(R\ge3,\ b\) after \(R\).** Both \(b,z\) follow \(R\), giving \(A(d)\) again. With \(\sqrt{90(d+7)}\), the minimum for \(d\le10\) is \(39.46335\ldots\) at \(d=5\); \(d=7,8,9,10\) respectively exceed \(40.21,40.86,41.61,42.41\). The radical alone suffices from \(d=11\).
+- **\(b\) before \(R\).** Because \(a<b\), this means \(b\prec x\), so \(B=1\) and the source requirement forces \(I=0\). For \(R=3\), the actual \(a,b,x\) fill the first three positions, so \(u\prec z\) makes \(z\) at least second after them. The resulting bound is \(\sqrt{90(d+7)}+14\min(d,2)/d+3\), exceeding 39.2 for \(1\le d\le7\), with the radical plus 3 alone sufficient from \(d=8\). For \(R\ge4\) use \(\sqrt{90(d+9)}+14/d+3\); \(1\le d\le5\) pass, and radical plus 3 suffices from \(d=6\).
+
+All finite displayed inequalities are scalar square comparisons, not searches over actual exterior states. All late segments independently contribute at least 45. Consequently this fixed full-law score is \(>39.2\), whereas the authorized comparison and rank budgets give \(16.162+69q_0=39.162046\). These are the exact \(m=7\) keys:
+
+| Author row, \(t\) | Genuine displayed masks | Comparisons identically zero |
+|---|---|---|
+| 248, 2 | \((0,1,1,3,3,3)\) | \(B\) |
+| 255, 2 | \((0,1,1,3,7,3)\) | \(B,I\) |
+| 276, 2 | \((0,1,3,3,7,3)\) | \(B,I\) |
+| 284, 2 | \((0,1,3,7,7,3)\) | \(B,I\) |
+| 709, 3 | \((0,0,1,1,7,3)\) | \(I\) |
+| 739, 3 | \((0,0,1,3,7,3)\) | \(B,I\) |
+| 758, 3 | \((0,0,1,7,7,3)\) | \(B,I\) |
+
+L261, L287, L763 also have these true comparison conditions but are already P via §33 and receive no new credit.
+
+### 34.4. True local controls and acceptance boundary
+
+On the L248 seven-label head take a true outer chain of eight names whose complete head predecessor masks are \(63^7,127\) (and each name truly waits for all earlier chain names). Fix the actual bottom prefixes \(a,x,z,b,u\) and \(a,x,u,b,z\), followed by that same chain. In both, \(R=2,\ D=4,\ J=13,\ K_r=14\), giving 56 true recoveries with eighteen \(y\prec w\) hits. The first group has \(V_0,W_0,S_0,I\) hit counts \(14,28,56,56\), the second \(42,28,0,0\). Their scores without \(3I\) are respectively 2042 and 2322; including that term raises only the first, to 2210. Thus keeping the actual order in the same bottom and the signed compensation matters.
+
+For L236, a smaller countercontrol to the former one-deletion argument starts with true \(1<2<3\) and equal-release \(z,w\) above all three, followed by an extra point above \(z\) but incomparable to \(w\). Continue with six common top labels forming a chain (twelve labels total in this component), and put in an independent actual minimum \(y\). The three equal-weight orders around \(z,w\) and the extra point before adding \(y\) give \(\Pr(w\prec z)=1/3\) and \(h_w=5\) on that component; uniform shuffling of \(y\) gives \(h_y=7,\ h_w=70/13\), and \(\Pr(y\prec w)=5/13\). This does not satisfy the full original mean-order entry and is not a counterexample to the newly proved bound.
+
+The [frozen author lines](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) for the nineteen distinct \((t,m,D)\) above have zero intersection with the previous 387 accepted rows. The analyses of L691 and L700 are not closed and supply no new credit. Only these nineteen local obligations are replaced. A.6, A.9 and the author's rank-cap derivation and its computational inputs continue to be used; there is no verified old per-key check count. No native D9 result or width catalogue is changed.
