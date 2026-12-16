@@ -63,3 +63,88 @@ Expression (2) decreases in \(c_j\), so replace \(c_j\) by \(\min(j,4)\) in each
 The unique genuine donor \(18L+18\) pays its restored-word family with nonnegative reserve, even at L=1. Families never share a donor because fixed F-deletion recovers their reduced word. If h=0 all terms are already nonnegative. Therefore whenever such F exists the true \(b<a\) probability is at least 1/3, contradicting the strict native minority. No deficient snapshot can occur, so integrating the exact two-interval inequality proves (1).
 
 This proof does not cover p=13 with genuine first s-successor support: then s needs u instead of b, so such a first exterior point can leave real b high. That is a genuinely different native W13 bank, not implicitly included.
+
+## Appendix: the complete \(c,R,S\) first-support gate with the \(Rv\) inverse
+
+The earlier two-support proof above is retained on its original domain. This appendix works on the real lower ideal
+\[
+ H=(a,b,u,v,c,R,S),\qquad (0,0,1,1,2,7,11).
+\]
+Keep two actual minima \(a,b\), the actual private chain \(P\setminus\uparrow a=\{b<c\}\), and D9. Assume that each true exterior point waits for at least one of \(c,R,S\). This is equivalent to that condition for every possible first actual exterior point, by choosing an exterior-minimal member of the ideal of exceptions. Then under the strict **whole original-law** minority \(\delta_P(ba)=3N_P(b\prec a)-Z_P<0\),
+\[
+ Q_P=2\delta_P(vu)+\delta_P(Rv)>0.
+\]
+Neither a width bound nor a prescribed extra successor of \(S\) is needed. In particular an \(S\)-successor may also genuinely wait for \(u\); exchanging the two roots without retaining that condition would not give this result.
+
+Write \(D=Q/3=2N(vu)+N(Rv)-Z\) and \(L=D+2\delta(ba)\) in each actual counting group. The coefficient 2 on the auxiliary term is fixed, and strict minority will only be used after full recombination.
+
+### 1. Real short-prefix contributions
+
+Fix the complete actual exterior word \(E\). The early seven-head portion forms a true ideal \(I\) and contains \(a,b\): all exterior labels follow \(a\) by the private chain, and every first support forces \(b\). Fix the late labels' actual physical holes and literal order, including both orders in any shared hole. The early portion then has exactly all its real bare orders. The table uses the minimum \(D_I\) over licensed late orders where two compared endpoints are late. It is obtained by the actual seven-head ideal recurrence, or by summing the unit scores over the true bare head words of each fixed suffix. For example there are 102 fully early words with \(N(ba)=36,N(vu)=51,N(Rv)=15\), giving \(D=15,L=27\).
+
+| \(I\) mask | Early words | \(\delta_I(ba)\) | lower \(D_I\) | lower \(L_I\) |
+|---:|---:|---:|---:|---:|
+|19|3|3|−3|3|
+|23|6|3|−6|0|
+|27|6|3|6|12|
+|31|20|4|0|8|
+|39|3|0|0|0|
+|47|11|−2|0|−4|
+|55|9|3|0|6|
+|63|40|5|0|10|
+|75|3|0|3|3|
+|79|11|−2|3|−1|
+|91|9|3|9|15|
+|95|40|5|12|22|
+|111|22|−4|3|−5|
+|127|102|6|15|27|
+
+Write \(C,r,s,V\) for the true late caps of \(c,R,S,v\), respectively. Here \(C\le4\) because \(c\) already misses \(a,u,v,R,S\) in the full head. Put \(K(i,j)=ij+\min(i,j)\) for two truly independent late labels, so a shared hole counts both literal orders.
+
+* **First point waits for \(c\).** Only masks \(19,23,27,31,55,63,91,95,127\) appear; the table gives \(L_E\ge0\). If \(r,V\ge1\) and \(s=\ell\ge1\), retain masks \(31,55,63,95,127\) to obtain
+  \[
+   L_E\ge8K(r,\ell)+6\ell+10\ell+22r+27\ge24\ell+57.
+  \]
+  For mask 55 the late labels are \(v,S\). Fix \(v\) at its true first late hole, then restore \(S\) in each of its \(\ell\) holes, keeping \(v\prec S\) even in the common hole.
+* **First point waits for \(R\).** Now \(a,b,u,R\) are early. Retain masks \(47,63,111,127\) and drop the nonnegative \(39,55\) contributions. Here \(c,S\) in mask 47 are genuinely independent. This gives
+  \[
+   L_E\ge27+10s-5C-4K(C,s)
+    =27-5C+(10-4C)s-4\min(C,s).
+  \]
+* **First point waits for \(S\).** Now \(a,b,v,S\) are early. From masks \(79,95,111,127\) (dropping positive \(75,91\)), the genuinely independent late \(c,R\) in mask 79 give
+  \[
+   L_E\ge27+22r-5C-K(C,r)
+    =27-5C+(22-C)r-\min(C,r)\ge7.
+  \]
+  Requiring \(u\) at some specific \(S\)-successor would only restrict the set of actual early masks; no such condition is built into this bound.
+
+### 2. A real first-position payment in the original law
+
+If every exterior point waits for \(R\) or \(v\), then masks 19 and 23 cannot occur before the first exterior letter. These are the only negative \(D_I\) rows, and the real all-early group has \(D=15>0\) per outer word. This includes the empty exterior.
+
+Otherwise choose one fixed exterior-minimal \(F\) among points not above \(R\) or \(v\). This set is an exterior ideal, so \(F\) is truly exterior-minimal. It waits for \(c\), since it cannot wait for \(R,S\) (the latter would imply waiting for \(v\)). The true ideal condition and its support give \(F\parallel R,v,S\). Delete \(F\) and hold the entire actual exterior word \(\tau\) of the others. Its lawful places are one initial interval \(j=0,\ldots,q\), with \(q\le6\) because the points passed before its first genuine successor are incomparable with \(F\), in addition to the three head names \(R,v,S\).
+
+At place 0 the \(c\)-first bound applies with \(r,V,\ell=s\ge1\), since \(F\) misses all three, so the genuine donor gives \(L_0\ge24\ell+57\). Moving \(F\) later cannot increase the actual \(S\)-cap (it is incomparable with \(S\)); each later \(s\le\ell\). A later first point above \(c\) or \(S\) has nonnegative \(L\); otherwise it waits for \(R\). In an \(R\)-first group, \(F\) truly follows \(c\) so its placement bounds \(C_j\le\min(j,4)\). The \(R\)-first expression decreases in \(C\). At \(j=1,2\) it is bounded below by 22,13, which can be ignored; at \(j=3\) it is at least \(12-2s-4\min(3,s)\ge-2\ell\), and at \(j=4,5,6\) it is at least \(7-6s-4\min(4,s)\ge-9-6\ell\). Thus each actual reinsertion family has score
+\[
+ \sum_{j=0}^q L_j\ge24\ell+57-2\ell-3(9+6\ell)=4\ell+30>0.
+\]
+The bound pessimistically includes absent negative positions. Each family has one actual fixed deletion and every actual complete outer word occurs once, so \(\sum L_E=L(P)>0\). Only now apply strict \(b\)-minority to obtain \(D(P)=L(P)-2\delta_P(ba)>0\). There is no appeal to minority within an individual exterior order.
+
+### 3. Canonical native 39/75 and 39/79 entrances; true boundary controls
+
+The two physical nine-name heads are \(H\) followed by actual masks \(39,75\) or \(39,79\). The real 39 point waits for \(R\); the actual 75 and 79 points wait for \(S\), with 79 additionally waiting for \(u\). If an actual exterior point of the seven-point head waited for none of \(c,R,S\), choose a minimal one in that exterior order ideal. Its full predecessor set lies in the seven head names, omitting \(c,R,S\), hence its mask is at most 15. It belongs to the complete canonical \(K_c\), and would preempt the actual 39 after the seven fixed names. This argument does not presume that \(K_c\) is exhausted. Both original extra marks remain genuine exterior labels in the theorem, not deleted from the original law. The matched original literal \(\texttt{012354678}\) ranks \(u,v,R\) in that order, so both fixed comparisons really are inverse directions. They need not equal the old scores.
+
+On each of the two nine-name heads append the absolute masks in the first column (already closed). These true original-law counts are independently reproduced by deletion of actual maximal points:
+
+| Extra masks | Tail \(m\) | \(Z,N(ba)\) | \(2\delta(vu)+\delta(cR)\) | \(Q=2\delta(vu)+\delta(Rv)\) |
+|---|---:|---|---:|---:|
+| \(167,679,1727,3839\) |75| \(3122,1034\) | 48 | 630 |
+| same |79| \(3095,1024\) | −78 | 549 |
+| \(167,679,1727,1727,1791\) |75| \(22660,7530\) | −840 | 4212 |
+| same |79| \(22498,7470\) | −1596 | 3726 |
+| \(23,535,1559,3607\) |75| \(19332,7740\) | 33210 | −972 |
+| same |79| \(19089,7644\) | 31806 | −1701 |
+
+The first two pairs have true D9 and strict minority; their widths are respectively three and four. In the short pair, changing 75 into 79 removes exactly 27 true words (the ones with the 75 point before \(u\)); the losses in \((Z,N(ba),N(vu),N(Rv),N(cR),N(Sc))\) are \((27,10,27,0,15,21)\), not 27 proportional cancellations. The longer pair has the same deletion data multiplied by 6. The final two examples violate minority and show that it cannot simply be omitted from this fixed-score result. Conversely, adding just the complete mask 5 to the seven-head ideal gives true D9 and \(Z=438,N(ba)=140,N(vu)=174,N(Rv)=76\), hence \(Q=-42\) despite strict minority: the actual first point is outside the required \(c,R,S\) support. These are fixed-score failure controls, not counterexamples to balanced pairs.
+
+The proof uses fourteen fixed prefix values, exact real recovery and a one-dimensional initial-segment payment; it has no exterior cutoff scan. The source scope is the two matched original references, not other certified or conjectural roof groups.
