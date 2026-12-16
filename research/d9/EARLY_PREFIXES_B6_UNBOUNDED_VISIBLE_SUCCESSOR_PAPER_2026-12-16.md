@@ -2736,3 +2736,41 @@ The prefix sets are unchanged, so both upper cutoffs and \(K\) are shared. Sourc
 All complementary \((1-\alpha_i)\) portions still receive the ordinary \(q>R\) bound. Classes I and II are disjoint by the observed order of \(e,z\); within a class the actual suffixes separate the groups. Once their early portions are assigned, every later hole keeps its independent positive bound. For L251 the full model with ten appended true chain supports \(63^9,127\) gives a two-bottom-word adjacent-swap mean \(36.29166\ldots\), below the original \(36.5187075\) upper threshold. The two source/donor pairs plus the single three-hole donor have mean \(5262/144\), validating why the extra term is needed.
 
 The independent frozen-source reconstruction found **28** matching semantic keys (actual six displayed labels and \(D(w)\subseteq[4]\) of size three) in the 831-key blob \(\texttt{5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae}\). Ten already had paper proofs: L288/765 in §33 and L257/263/264/277/285/711/741/760 in §34. The listed eighteen are the exact complement, with zero intersection against the prior \(412\) paper and \(29\) finite keys. The replacement is local to the listed terminals; original A.6/A.7/A.9 remain inputs and no old call count is asserted. A single-price claim relying only on the side-point probability remains open. Restricted D9, the separate 105 candidates, and native grade ledgers are unchanged. The unrestricted local checkpoint becomes **459/831 = 430 paper + 29 structured finite**.
+
+## §38. Four six-label terminals: the real multiplicity threshold
+
+Let \(H=(a,x,u,z,w,y)\) be the actual six-label lower ideal, with \(y\) minimal, \(D(w)=\{a,x,u\}\) and \(D(z)\subseteq\{a,x,u\}\). On its first four labels let \(M\) count legal words ending in \(z\) and \(n\) the remaining words. For the four [frozen original terminals](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) the complete source identity and the real multiplicities are:
+
+| Original row | \(t,m\) | Complete masks | \(M,n\) |
+|---|---|---|---|
+|195| \(2,6\) | \((0,1,1,3,7,0)\) | \(2,1\) |
+|201| \(2,6\) | \((0,1,1,5,7,0)\) | \(2,1\) |
+|662| \(3,6\) | \((0,0,1,3,7,0)\) | \(3,2\) |
+|669| \(3,6\) | \((0,0,1,5,7,0)\) | \(3,1\) |
+
+Use the fixed score \(Q=2f_y-1+(87/2)[y\prec w]+(21/2)[w\prec z]\), with \(f_y\) its original one-based rank. Original A.7 and unrestricted A.9 give \(h_7-h_y\ge .44+.0938h_y\), \(h_7\le7+1.79301\), so \(2h_y-1\le2(8.35301)/1.0938-1<14.273378\); without a seventh point \(h_y\le6\). The two comparisons are actual original inverse directions. Original A.6 with \(q_0=.333334\) therefore gives \(\mathbb EQ<14.273378+54q_0=32.273414\). All these original inputs and their perturbation remain active in this exclusion.
+
+**Paper criterion.** If \(2M\ge3n\), every genuine finite continuation has \(\mathbb EQ\ge7237/224>32.273414\), with no width, degree, or original rank/inverse-probability assumptions needed inside the criterion.
+
+Fix the complete true bottom word after deleting \(w,y\); let \(R\) be the last rank of a member of \(D(w)\), \(q\) the rank of \(z\), and \(J\) the first true \(y\)-successor rank (or the real end hole). Inserting \(w\) at a legal rank \(j\), then \(y\), gives exactly \(J+[j\le J]\) restorations, including the separate legal orders in a shared hole, since \(w\parallel y\). For \(j>J\) all restorations score at least 44.5. The other legal ranks form \(R+1,\ldots,R+d\), each of mass \(K=J+1\). The mean of \(2f_y-1\) at a rank is \(K\), the \(y\prec w\) hit count is \(j\), and precisely \(\min(d,(q-R)_+)\) ranks hit \(w\prec z\). The complete early block therefore has mean
+\[
+ K+\frac{43.5}{K}\left(R+\frac{d+1}{2}\right)+10.5\min(1,(q-R)_+/d).
+\]
+For \(q>R\) use \(R\ge3,q-R\ge1\). The resulting radical lower bound \(2\sqrt{43.5(3+(d+1)/2)}+10.5/d\) has integer minimum \(d=3\), giving \(2\sqrt{217.5}+3.5>32.995\): the derivative has the sign of \(d^2/\sqrt{3+(d+1)/2}-21/\sqrt{43.5}\), strictly increasing and changing sign between 2 and 3, and compare these two integers. If \(q<R\) and \(R\ge5\), the radical alone gives \(\sqrt{1044}>7237/224\). Equality \(q=R\) is impossible.
+
+In the remaining case \(R=4,q<4\), precisely the four actual labels occupy the first four positions. Fix the full suffix after them and restore all legal first-four orders. They are all legal with that suffix; the fixed prefix set keeps both true upper cutoffs, and thus \(K\), unchanged. The \(n\) losses release \(w\) after position 4; the \(M\) donors release it after position 3. Thus the donors have \(d+1\) early holes against the losses' \(d\), all with the same actual \(K\). When \(n=0\) the previous ordinary estimate suffices. Otherwise define \(\rho=M/n\ge3/2\).
+
+- For \(d=1\), combine rank 5 of each loss with ranks 4,5 of each donor; only rank 4 hits \(w\prec z\). The mean on the true mass \(K(n+2M)\) is
+  \[
+  F_1=K+\frac{43.5}{K}\frac{5+9\rho}{1+2\rho}+\frac{10.5\rho}{1+2\rho}.
+  \]
+  For true \(K\ge6\) the \(\rho\)-derivative is \((10.5-43.5/K)/(1+2\rho)^2>0\). At \(\rho=3/2\) the expression is \(K+201.1875/K+3.9375\). Its consecutive integer difference is \(1-201.1875/(K(K+1))\). Because \(13\cdot14<201.1875<14\cdot15\), the exact minimum is at \(K=14\), with value \(7237/224\).
+- For \(d\ge2\), keep the first two loss ranks 5,6 and first three donor ranks 4,5,6; again only rank 4 hits \(w\prec z\). Their mean is
+  \[
+  F_2=K+\frac{43.5}{K}\frac{11+15\rho}{2+3\rho}+\frac{10.5\rho}{2+3\rho}.
+  \]
+  For true \(K\ge7\), the derivative \((21-130.5/K)/(2+3\rho)^2\) is positive. Set \(\rho=3/2\) and use the radical bound \(2\sqrt{43.5\cdot67/13}+31.5/13>32.369\). Each remaining early rank is at least 7 and independently pays \(2\sqrt{304.5}>34.89\).
+
+Distinct full suffixes give disjoint groups. Donor early holes are charged only once and every late hole retains its separate positive bound. The **uniform** minimum is attained: L662 with a true exterior chain of head supports \(31^8,63\), each point also waiting for all earlier exterior points, gives \(K=14,\rho=3/2\) for the single joint group, with 112 original words and \(2\sum Q=7237\). We do not register separate per-head sharp bounds or further conjectural heads.
+
+Independent frozen-source review matched all four distinct semantic \((t,m,D)\) keys and found no overlap with the 459 already accepted; they are exactly four new local paper replacements. **Unrestricted B.6: 463/831 = 434 paper + 29 structured finite.** No historical per-terminal sign-call count is asserted. The D9-limited track, native width ledgers and the separate 105 candidates are unchanged.
