@@ -24,3 +24,18 @@ All four occur individually in the V310 finite binding tables `ledger/BIND.jsonl
 | Disjoint union | 4 / 4 | 6b546d6f0355c2644b312bd25f61c4f722377eeb91909d7df2644bfc237379d1 | 31f8aaabececebaf03a86d32e2fc1eb7972994eeda5cd609556c6e5660c7a7d2 |
 
 The same four original references upgrade in both exact widths; this is one common mathematical mechanism, not eight independent proofs. No denominator change or global retirement of the older certificate is implied.
+
+## W5 only: four later V316 bindings, same whole eight-mark proof
+
+The four singletons below are **additional W5 transfers only**, distinct from cid361/362 above. The physical first nine masks are \((0,0,1,1,2,7,15,39,175)\), with the named first eight \((a,b,u,v,c,R,s,d)\). In the complete real canonical \(K_c\), if an actual point outside the eight-name ideal waits for neither \(c\) nor \(d\), choose a minimal such point. The failing set is downward closed among outsiders, so all its predecessors are in the eight-point ideal and its complete mask is at most 111. It would preempt the real ninth mask 175 with the same preceding physical labels, including if there are later printed or unprinted points. Thus **all** true exteriors of the eight-point ideal above satisfy \(c<x\) or \(d<x\). The ninth and tenth points are kept in the original law, not removed.
+
+Under the original two-minimum and strict \(b\)-minority entrance, the [already proved eight-point theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/14f605f3afa2725be00632ec99337c0b524be248/research/d9/D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#L245-L253) rules out its true blocker and gives the fixed \(2\delta(vu)+\delta(Rv)\ge0\). Every matched original word ranks \(u\prec_Tv\prec_TR\), so these are two fixed real inverses; nonnegativity suffices to rule out both original strict majorities. This is full source reuse, not an equality to the V316 score and not a new mathematical case proof.
+
+| Original two_chain phase 0/mode 0 | Tenth physical mask | Exact original literal | Original colex | Earlier V316 member, retained value |
+|---|---:|---|---|---|
+| ord1534, cid454/r1 | 239 | `0123547698` | `[[8,1],[12,1],[13,1],[17,1]]` | 14, `support4_high` held 1023 |
+| ord1535, cid454/r2 | 239 | `0123547689` | `[[7,1],[8,2],[12,1],[13,1]]` | 15, `support4_low` held 255 |
+| ord1536, cid455/r1 | 431 | `0123547689` | `[[7,1],[8,3],[12,2],[13,1]]` | 16, `support4_low` held 255 |
+| ord1537, cid456/r1 | 495 | `0123547689` | `[[7,1],[8,2],[12,1],[13,1]]` | 17, `support4_low` held 511 |
+
+These one-based native ordinals come from the original length-two packet (SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`). The compact sorted typed key and complete colex-explicit group SHA-256 are `3b24fec905ce6c49cdf5573924aefe820954f9029dfc954797e7e047f452354c` / `5db9136303b8b6c6da0462fdc10c58b55a4f1a8f48db47b78ee0911165288678`. The V316 items above are one-based JSON-array entries, not text line numbers, in `ledger/FINAL_71_NATIVE_BINDS.json` (SHA-256 `9fa94af6d402bbf47b35f52deffa9fa0a35fee7ae9b4549bbe5bdd871fc66196`, archive `c367ed4b7b6463df92e58433fc2fb2bdbeecb329c9274e72a4bfccbf6cd92505`). They were in the independently reconstructed exact accepted W5 finite roster. Only these four old binding-specific obligations are replaced; the larger V316 bank and W4 are not changed.
