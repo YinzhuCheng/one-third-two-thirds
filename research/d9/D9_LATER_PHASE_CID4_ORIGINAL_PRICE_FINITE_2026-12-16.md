@@ -482,3 +482,122 @@ For clarity, the extra \(B\prec v\) position is not an artificial extension of t
 The first is true width five, the others width four, all with maximum incomparable degree nine and strict \(b\) minority. In the first, requiring that the fourth exterior letter genuinely precede both terminals gives \(Z=2504,N(ba)=754,Y=-202,\delta(AS)=-1454,\delta(BA)=-521\), a score of \(-2379\) in that true slice. In the last pair replacing 55 by 63 adds only \(v<B\), deleting 498 full words. They carried \(57,222,672\) in the last three centered quantities, hence \(1008\) original score. Here the full score becomes negative, not just a conditional slice.
 
 The proof uses fixed true prefix moments, explicit one-variable polynomial inequalities and the displayed endpoint calculations. It does not use the old per-cutoff proofs of either Appendix B branch. In these actual four keys it can replace the \(120\times2\) signs (phase 4/r1), and the three others' common \(232\times2\) signs with their 3,001 local estimates. The five-head mathematical extension using the former proof, the phase-6/r4 shared historical 5,605 obligation, and earlier independently accepted r3 proofs are not amended here. No new original key, source receipt or official grade is declared by this appendix.
+
+## Appendix D. A terminal genuinely waiting for both v and W: square sums and a one-hole extension
+
+Retain the nine-point true lower ideal \((a,b,u,v,W,R,S,A,B)\) of complete masks \((0,0,1,1,3,7,7,p,63)\) with \(p\in\{39,47,55,63\}\), and all true exterior points waiting for \(a,b,v\). Keep the same fixed four-price \(\mathcal D=2\delta(WR)+2\delta(SW)+\delta(AS)+\delta(BA)\). For every complete real exterior word \(E\), with \(h_X\) its actual last allowable exterior hole, assume \(h_S\le4\). Then either
+\[
+h_A\ge h_B,\quad h_B\le9,\qquad\text{or}\qquad h_A=h_B-1,\quad h_B\le6
+\tag{D.1}
+\]
+suffices for \(\mathcal D_E>0\). The four-head uniform threshold 9 for the first alternative is sharp; no assertion that each of its four separate thresholds is sharp is needed. There is no width assumption or other absolute degree bound in this mathematical statement, and \(W\) is not assumed exhausted.
+
+### D.1. A true exterior-set test, including the one-step extremizer
+
+Let \(R_0=P\setminus H\), \(M=R_0\setminus U(B)\), and \(J=M\cap U(A)\). This \(M\) is an exterior lower ideal. Define \(d=0\) for empty \(J\), otherwise \(d=|M|-\min_{Y\in J}|D(Y)\cap R_0|\). Then
+\[
+d=\max_E(h_B(E)-h_A(E))_+ .
+\tag{D.2}
+\]
+Indeed, when \(h_A<h_B\) the first real \(A\)-successor \(Y\) belongs to \(J\); at that occurrence all its exterior predecessors have appeared, and the \(h_B\)-prefix still lies in \(M\). This gives the upper bound. For equality choose \(Y\in J\) with minimum exterior predecessor size \(k\), list this true predecessor ideal, then \(Y\), then complete \(M\), then the rest of the exterior. Every step is possible by ideality and the chosen predecessor set. No exterior predecessor of this \(Y\) can already lie in \(J\): it would have a strictly smaller exterior predecessor ideal. Hence in the same complete word \(h_A=k,\ h_B=|M|\), including the convention of appending a final off-word boundary if \(B\) has no true exterior successor. When \(J\) is empty the inclusion \(U(A)\cap R_0\subseteq U(B)\cap R_0\) instead gives \(h_A\ge h_B\) in every true word. The equality \(d=1\) is equivalently \(J=\{Y\}\) with \(Y\) strictly above every other member of \(M\): equality forces its predecessor ideal to be \(M\setminus\{Y\}\), which precludes any second member of \(J\).
+
+### D.2. Real insertion functions and the late-R exception
+
+Use the exact two-leaf restoration of (C.1). As there, a forced early \(W\) or \(S\) gives wordwise nonnegativity; clipping \(h_W\) to \(h_S\) discards only words with \(SW\) already hit. In the remaining groups \(x\le y\); use the same real prefix moment vectors \((8,18,11,26,14)\), \((3,5,3,5,3)\) for \(v\prec R\) and \(v\) immediately after \(R\) in gap zero. The latter increases \(x,y,c\) together by one. Denote the two aggregate functions from (C.2) by \(P\) for \(A\prec B\) and \(H\) for \(B\prec A\); for this appendix these letters denote scores, not new posets. In particular, no \(B\prec v\) is legal: \(v<B\) is now true.
+
+For a fixed late \(R\) hole and actual \(u\) hole, the moment lower bound in units of four times the same prefix mean is \((4,13,4,13,4)\) as in C.2. Write \(P',H'\) for its two functions under (C.1). Substitution gives
+\[
+11P'-4P=24(y-1)+39(y-c)_+\ge0,\qquad
+11H'-4H=-73+63y-24x+39(y-c)_+ .
+\]
+The second comparison is positive for \(y\ge2\), since \(x\le y\). **For \(y=1\) it is not a valid transfer bound:** actual \(x=1\), \(P'=0,\ H'=42\) by direct substitution, so these cells are nonnegative separately. The normalization factor \(4/11\) can be applied to a full sum of the other real cells; it is constant for the chosen late-\(R\) prefix fiber. No mixing of different \(R\) holes is needed.
+
+A group removed by clipping \(h_A>h_B\) to \(h_B\) has true \(B\prec A\). Its \(H\) is at least \(87+20y-(11y-17)^2/44>0\) for \(1\le y\le7\) by the two endpoints of the concave polynomial, with the separate late-\(R\), \(y=1\) payment just given. There is no extra late \(v\) after \(B\) in such a group. Both clips merely restrict the completion set of the same exterior word. After shifting the actual \(R\) gap to zero, the two relative cases in (D.1) now reduce to an equal cutoff or a one-hole larger \(B\) cutoff, with the same upper bound on the latter's remaining hole.
+
+Write \(w,s\) for the remaining \(W,S\) caps, and \(i,j\) for real \(A,B\) holes. Before any extra \(v\)-position use
+\[
+c=i+1+e,\quad c_B=j+2-e,\quad
+y=s+1+[i\le s]+[j\le s],\quad
+x=\min(w+1+[i\le w]+[j\le w],c_B),\quad e=[B\prec A].
+\]
+Both orders in a common true hole are retained. If \(A\) also waits for \(W\), clip \(x\) to \(c\); for \(B\prec A\) the earlier true \(B\) already does so more tightly. For \(A\prec B,\ x\ge c\), the identity \(P(x,y,c)-P(c,y,c)=11(x-c)(x-y)\le0\) shows this extra clipping improves the \(P\) lower bound (and if \(x<c\) it changes nothing). This also improves the scaled lower bound in the later branch; at \(y=1\) both versions have the same nonnegative direct values.
+
+Any extra \(v\) order in the first \(R\) gap can only be \(R\prec A\prec v\prec B\), requiring \(i=0,e=0\) and an \(A\) not waiting for \(v\). Substitution into (C.3) gives \(2y+3x^2-3xy\) if \(A\) does not wait for \(W\), and \(2y\) otherwise. For \(j\le s\) the base \(y\le7\); for \(j>s\) it is \(\le6\). The first polynomial's integer vertex gives losses at most 22 and 15 respectively. It is safe to deduct these amounts even when that optional order is absent; in the late-\(R\) estimate this can equally be done before applying the positive scale.
+
+### D.3. The square and the one actual extra column
+
+Set \(g=s+1,\ a=w+1\), \(1\le a\le g\le5\). At layer \(l=\max(i,j)\), the added square boundary includes \(A\prec B,\ j=l,\ 0\le i\le l\) and \(B\prec A,\ i=l,\ 0\le j\le l\). At \(i=j=l\) these are exactly the two disjoint real orders. With a one-hole longer \(B\) cutoff, restore the square to \(l-1\) and only the actual extra column \(A\prec B,\ j=l,\ i<l\); no same-hole order at \(i=j=l\) is then legal.
+
+For \(l\le s\), put \(d_0=l+1,\ y=g+2,\ a_0=\min(a,d_0)\). Let
+\[
+M(d_0,a_0,y)=\sum_{k=1}^{d_0}P(a_0+[k\le a_0],y,k),\qquad
+C(d_0,a_0,y)=M(d_0,a_0,y)+\sum_{k=1}^{d_0}H(\min(k,a_0),y,d_0+1).
+\]
+The square increment is at least \(C-22\); the extra column at least \(M-P(a_0+[d_0\le a_0],y,d_0)-22\). These formulas use one common real \(a_0\), not a worst cutoff chosen separately for each cell. They follow from the actual \(B\) clipping \(x\le c_B\) in the two orientations. Write \(T_d=d(d+1)/2\). For fixed \(d=d_0,y\),
+\[
+\begin{aligned}
+\Delta_a M&=11\{2(d+2)a-(d+1)y-T_d+2\},\\
+\Delta_a C&=\Delta_a M+(d-a)(22a+17-11d).
+\end{aligned}
+\]
+Both are discrete convex, with \(\Delta_a^2 C=55d-44a+5>0\). The extra column is convex as well: away from the last step the subtracted \(P\) term has second difference 22, whereas \(M\)'s is \(22(d+2)\); at the last step the subtracted second difference is \(11(d+3-y)\le11\). Use the nearest integer crossing of the first differences. The scores are affine in actual \(y\) for \(d+2\le y\le7\), so it suffices to take the two endpoints. Arithmetic, already allowing the loss 22:
+
+| \(d_0\) | square at \(y=d_0+2\) | square at \(y=7\) | extra column left | extra column right |
+| ---: | ---: | ---: | ---: | ---: |
+|1|164|340|—|—|
+|2|311|509|−17|−56|
+|3|375|507|−108|−193|
+|4|295|356|−328|−400|
+|5|17|17|−710|−710|
+
+If \(l>s\), write \(l=g+k,\ k\ge0\). In the boundary's first \(g\) cross-hole positions the other label still has \(y=g+1\), giving the same \(C(g,a,g+1)\) or \(M(g,a,g+1)\). At the remaining positions both terminals are after the \(S\) cutoff, and \(y=g,x=a\); neither terminal creates an extra legal \(S\) slot. Put
+\[
+P_0=P(a,g,g)=28-6g+11a(a-1-2g),\qquad
+D_0=P(a,g,g)+H(a,g,g)=115+14g+22a^2+(6-33g)a .
+\]
+The two lower bounds are
+\[
+\Delta_l\ge C(g,a,g+1)+D_0-15+kD_0,\qquad
+X_l\ge M(g,a,g+1)-15+kP_0 .
+\tag{D.3}
+\]
+The square has \(k+1\) such two-order repetitions, while the extra column has only \(k\) additional \(A\prec B\) groups. For \(C,M\), apply the same discrete convex difference at \(y=g+1\); adding \(D_0\) keeps convexity. For the independent slope bounds minimize the displayed quadratic \(D_0\) at the nearest integer vertex and use that \(P_0\) decreases up to \(a=g\). This yields:
+
+| \(g\) | first square tail increment | square slope | first extra column | extra slope |
+| ---: | ---: | ---: | ---: | ---: |
+|1|251|124|−6|0|
+|2|362|105|−49|−50|
+|3|347|59|−177|−122|
+|4|194|−9|−456|−216|
+|5|−141|−99|−897|−332|
+
+The exceptional **late** \(R,\ g=1\) case is not treated by multiplying the \(y=1\) parts of this table. Instead all its \(y=1\) repeats are the actual \(P'=0,H'=42\) cells, and are put aside as nonnegative. The \(y=2\) portion has square bound \(C(1,1,2)-15=127>0\) and column bound \(M(1,1,2)-15=-6\) before the common scale. The first square has \(y=3\) and supplies at least 164 before that same scale. Thus this case is positive for an equal cutoff, and also for a single extra column (at least \(164-6\) before scaling), without an invalid ratio at \(y=1\).
+
+### D.4. Finishing the two absolute ranges without assuming layerwise positivity
+
+For an equal cutoff at most 9 and \(g\le4\), every square increment is positive; even the weakest possible \(g=4\) tail layer is \(194-5\cdot9=149>0\). For \(g=5\) the true \(y\) is 7 in the early square, which supplies
+\[
+340+509+507+356+17=1729 .
+\]
+The negative lower bounds of the five possible \(l=5,\ldots,9\) tail layers cost at most \(5\cdot141+99(0+1+2+3+4)=1695\). Thus each real initial segment is positive, with \(1729-1695=34\) retained if the entire tail is present. Earlier prefixes need not pay any missing tail. At the first \(R\) hole some actual group always exists (the true ideal can be listed first); other \(R\) holes use the fixed prefix-mean bound, with the \(y=1\) exception treated above.
+
+For exactly one extra column with \(l\le6\), use the square through \(l-1\) and then \(X_l\). In the early-part case \(l\le s\), the first donation alone minus the first possible extra-column debt is at least \(164-56=108\); the other early columns are paid by the additional square increments using the first table. For a tail column in the two worst \(g=5\) rows, the bounds are \(1729-897=832\) at \(l=5\) and \(1729-141-897-332=359\) at \(l=6\). More explicitly, for \(g=1,\ldots,5\) the lower minima over \(1\le l\le6\) using the two displayed tables are \(158,108,108,108,284\), respectively (the special scaled late \(g=1\) argument preserves \(158\) before scaling). Hence the one-column extension is also strictly positive on the real complete word. This is the sum of disjoint true position sets with the original fixed score.
+
+Under D9, the mask-63 label \(B\) has the two head incomparables \(S,A\), so \(h_B\le7\); \(h_S\le4\) also follows from its five head incomparables. By (D.2), \(d=0\) fits the first alternative for all actual words. If \(d\le1,\ |M|\le6\), each actual word fits one of the two alternatives. The complete original total is positive by adding real word counts. Without a degree bound on the terminals, equal exterior successor sets give equal cutoffs; more generally the inclusion \(U(A)\cap R_0\subseteq U(B)\cap R_0\) suffices with \(|M|\le9\).
+
+### D.5. Complete sharp controls and source boundary
+
+The following models all use the true nine masks stated above and the listed complete exterior masks. In each, the exterior is a genuine chain so the full original count is for one real exterior word. The hits are ordered \(WR,SW,AS,BA\).
+
+| \(p\) and complete exterior masks | \((h_A,h_B)\) | \(Z\) | \(N(ba)\) | four hits | \(\mathcal D\) |
+| --- | ---: | ---: | ---: | --- | ---: |
+|39: 47,559,1583,3647,7935,16127|4,6|25552|7797|8536,8056,10712,7185|−69|
+|47: 47,559,1583,3647,7807,15999,32511|6,7|36463|11038|12350,11849,10984,13530|−42|
+|47: 47,559,1583,3647,7807,15999|6,6|32090|9730|11080,10154,9670,13530|4464|
+|39: 47,559,1583,3647,7807,16127|5,6|29506|9002|9971,9342,10712,10097|1269|
+|39: 47,559,1583,3647,7807,15999,32383,65151,130687|9,9|63745|19372|21135,21632,15113,26955|336|
+|39: preceding row plus 261759|10,10|75924|23055|25038,26104,16580,32472|−1536|
+
+All have true width four and strict \(b\) minority; the initial four meet D9. In particular \(-42\) already occurs with \(d=1\) and \(h_B=7\) in D9, so the extra-hole cap six cannot be raised uniformly. In the last two models the terminals have the same exterior successor sets (both empty), and \(h_S=4\) still. At ten holes the full incomparable degrees are \((1,3,3,6,8,3,9,14,12,4,4,4,3,2,2,2,2,2,2)\); only the terminals exceed nine. Thus nine is the best **uniform** integer cutoff over the four-head family, not necessarily the best for each head separately, and \(-1536\) is an expanded-domain counterexample, not a D9 counterexample.
+
+The source family check is separate from these true models. In the original same-mechanism \(\texttt{v\_first}\) phase entrance, a newly marked unfixed terminal must be incomparable with the pivot (frozen source PROOF, lines 11–17). At the \(W\) pivot the mask 63 already waits for \(W\), and at the applicable \(v,b\) pivots it waits for them too; this tail is not one of the fixed start roles. Thus this mathematical expansion is not a new native \(\texttt{v\_first}\) case of that family. No statement is made about other catalogue families. This appendix neither alters the four original admissions of Appendix C nor adds source keys, aliases, catalogue grades, or replacement claims for their unrelated kernels.
