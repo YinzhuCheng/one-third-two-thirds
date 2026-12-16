@@ -1048,3 +1048,80 @@ Only formula positivity on the native two-key domain is obtained by this route. 
 For the exact metadata entries M4/r1 L158 (\(\mathtt{abuvwc}\)) and M5/r1 L270 (\(\mathtt{abuvwcd}\)), the argument uses only the **42 coefficients of \(P_*\)** in its 14 blocks. At \(A=0\), \(a\) is in hole zero: \(b\) either shares that hole, paid by \(P_*>0\) via its first two base polynomials and \(\Delta P_*>0\), or appears later, paid by the late-\(b\) proof. The only other native case is when the actual M5 chain point \(d\) starts the exterior word. Then \(A=1,\ B=C=0\) and \(U,V,W\ge1\). If \(a\) uses hole zero, \(b\) is there too; use \(P_*\) again. If \(a\) uses hole 1, every \(c\) recovery precedes \(a\), hence also \(w\). Fix its true earlier position and apply the positive three-leaf bound \(2Z_3+3D_*\ge(2/7)Z_3\) with no comparison change. The 42 \(E_*\) coefficients, third quadratic, and \(\Delta P_*+E_*\) estimate are therefore for the broader theorem only, never inputs to these two native obligations.
 
 The \(P_*\) column can equivalently be generated with just the increasing named cutoff order \(u,v,w,c\), then subtract \(3z(1+x)\). This subtracts 3 at \(010,l=0,1\), where the two-label set \(\{v,c\}\) yields the smaller coefficients \(25,13\) instead of \(28,16\). It is an identity of the coefficientwise lower polynomials, not a claim that every actual word attains its lower bound in one named order. The fixed short-word coefficients remain proof inputs; the native replacement is still structured finite. Neither the 42-coefficient specialization nor the 84-coefficient broader theorem retires the older \(V=6\) or unbounded-\(U,W\) results, or other scores in the same original banks.
+
+## Six SMALL scores: two-root, four-leaf release along a comparison path
+
+Let \(H\) be a true lower ideal with two incomparable minimal roots and four labelled leaves \(x,y,v,w\); the complete strict predecessor set of each leaf is its assigned singleton root. Fix a full actual exterior word. Each head label may use the initial run of holes up to its first actual exterior successor, including the hole immediately before that successor. Suppose the four leaf cutoffs are at most 5 (thus at most 6 actual holes, including the first). The fixed score is three times the sum, over restorations, of
+\[
+S=[y\prec x]+[v\prec y]+[w\prec v]-1.
+\]
+Normalize by naming the parent of \(x\) root 1; write the root assignments in the order \(x,y,v,w\). Exactly \(\mathtt{1111,1121,1211,1212,1221,1222}\) ensure strict positive score on **every** actual exterior word. The word \(\mathtt{1112}\) or \(\mathtt{1122}\) need not give a positive full-law total. Width or any majority assumption is not used in the positive result.
+
+### Same-hole counting and a safe initial-segment truncation
+
+The sole leaf order giving negative \(S\) is \(xyvw\). Shorten the \(v\) cutoff to the smaller of its own and the \(w\) cutoff, then the \(y\) cutoff against \(v\), then the \(x\) cutoff against \(y\). At each step every removed word has a nonnegative score: a negative leaf order would have had nondecreasing exterior hole indices. This leaves monotone cutoffs and a valid lower bound. Partition by the earliest true root hole; after reindexing this hole as 0 let \(1\le a\le b\le c\le d\le6\) denote the residual available leaf lengths in that order. These are numbers, not the names of the native roots. In a nonempty group both roots can be at hole 0 in either actual order. If the second root is at relative hole \(j\), a leaf of length \(\ell\) whose parent is first has \(\min(\ell,j+1)\) possible holes *before* the second root. A leaf after the second root has \((\ell-j)_+\) holes. The common physical exterior hole \(j\) is split by the real second root, so these choices preserve same-hole order. The admissible \(j\)'s form an actual initial segment.
+
+For \(k\) jointly released leaves with nondecreasing true lengths \(\ell_1,\ldots,\ell_k\), restore them from shorter cutoff to longer. Their word count is \(Z_k=\prod_{i=1}^k(\ell_i+i-1)\), because each inserted shorter leaf splits a genuine hole of every later leaf. In the resulting uniform count the adjacent reverse probability from leaf \(i+1\) to leaf \(i\) is \((\ell_i+i)/(2(\ell_{i+1}+i))\): the newly inserted leaf \(i\) has uniform rank over its allowed initial positions, whose mean is \((\ell_i+i)/2\); later insertions multiply all weights equally. These formulas apply in each of the two actual root intervals.
+
+In particular the whole jointly released four-leaf group is positive even for \(d\le7\). Indeed \(t=c+2\) gives
+\[
+\frac{a+1}{b+1}+\frac{b+2}{c+2}+\frac{c+3}{d+3}
+ \ge 2\sqrt{2/t}+1/t+(t+1)/10
+ \ge 17/10+t/42+1/t>2.
+\]
+The second inequality uses the **convex** tangent at \(t=7\) and \(\sqrt{2/7}\ge8/15\), with \(3-t/7>0\); the final inequality is AM–GM.
+
+### Four types where \(x,y\) wait for different roots
+
+This proves \(\mathtt{1211,1222,1212,1221}\). Leaves emitted before the second root can be negative only if their set is a prefix of \(xyvw\); the only possible nonempty such prefix is \(\{x\}\). First earmark the two same-hole root orders with all leaves after them, and the three groups with only \(y,v,w\), respectively, before the second root in that hole (each uses the genuine parent-first order). In units \(a/2\), their total is at least
+\[
+2\{2(c+2)(d+3)+(b+1)(b+2)(d+3)+(b+1)(c+2)(c+3)-2(b+1)(c+2)(d+3)\}
+ +(c+1)(c+2)+2(d+2)+2(c+2)+(b+1)(b+2).
+\]
+These are the joint count and the two- or three-leaf marginal counts above. No selected group is reused. When \(x\) alone is early, its exact loss at \(j<b\) is
+\[
+\frac{\min(a,j+1)(b-j)}2\bigl((c-b)(d-j+2)+(d-c)(c-j+1)\bigr);
+\]
+this is the remaining three-leaf group after its two adjacent probabilities are subtracted from 1. Enlarge the true initial segment of \(j\) to all \(0\le j<b\), and \(\min(a,j+1)\) to \(a\), to get the following upper bound in the same units:
+\[
+T_b\bigl((c-b)(d+2)+(d-c)(c+1)-(d-b)(b-1)/3\bigr),\quad T_b=b(b+1)/2.
+\]
+Here \(\sum_{j<b}j(b-j)=T_b(b-1)/3\).
+
+The surplus lower bound (the displayed supply minus this bound) is affine in \(d\). At \(c=b\) its slope is \(-14(b-1)-10\binom{b-1}{2}-2\binom{b-1}{3}\); moving \(c\) up from \(b\) decreases this slope by \((c-b)(b+1)(b+2)\). Thus it suffices to take \(d=6\). The surplus is then at least \(A c^2+(54-13A)c+E\), where
+\[
+A=(b+2)(b+3)/2,\qquad E=94+19(b+1)(b+2)-60(b+1)+b(b+1)(-b^2+31b-24)/6.
+\]
+Completing the square gives strict \(>22\): \(4A(E-22)-(54-13A)^2\) at \(b=1,2\) is \(1056,384\); for \(n=b-3=0,\ldots,3\) it is \(39+4248n+11845\binom n2+10398\binom n3>0\). Thus the sum of \(S\) exceeds \(11a\) in each retained earliest-root group. The same compensation applies in the two positive types below where it is used; there is no exterior cutoff table.
+
+### The other four types and genuine failure examples
+
+For \(\mathtt{1111}\), fix the unused root's position in the genuine exterior word and then the common parent position. The extra root can split at most one allowed hole of each leaf; use the jointly released bound for \(d\le7\).
+
+For \(\mathtt{1121}\), the supply and \(\{x\}\) loss above remain unchanged. The only new potentially negative early set is \(\{x,y\}\). At a fixed real second root hole \(0\le j<c\) write \(K=j+1,\ A_0=\min(a,K),\ B_0=\min(b,K),\ C=c-j,\ D=d-j\). The \(\{x,y\}\) subtotal is
+\[
+-\tfrac12 A_0C\bigl((B_0-A_0)(D+1)+(B_0+1)(D-C)\bigr).
+\]
+With the same second-root hole, the real \(\{x,y,w\}\) group exists and gives \(A_0C(A_0+1)(K+2)/2\) by the adjacent formula on the early interval. Since \(A_0\ge1,\ B_0\le K,\ d\le6\), the positive part of their joint debt in the units \(a/2\) is at most
+\[
+\bigl[(c-j)\{6+9j-2j^2-(j+2)(c-j)\}\bigr]_+ .
+\]
+Use a further disjoint same-hole group with just \(y,w\) early; its score \(S\) is 1 on each of \(2a(c+1)\) words, supplying \(4(c+1)\) in these units. Total available supply now exceeds \(26+4c\). For \(c=1\) the extra debt bound is 4; for \(c=2,3\) the potential three terms are bounded by \(4,14,12\); for \(c=4,5\) the positive-part sum is \(-18c^2+154c-290<40\); for \(c=6\) it is zero. In every case the remaining supply is positive. This uses the two distinct early sets for distinct payments, with their actual recovery counts.
+
+For the negative controls write complete masks in order root 1, root 2, \(x,y,v,w\), then the true exterior chain. The model
+\((0,0,1,1,2,2,5,69,205,461,991)\) has type \(\mathtt{1122}\), \(Z=1104\), \(N(2\prec1)=320\), hits \((276,305,480)\), total \(3\sum S=-129\). The model \((0,0,1,1,1,2,5,69,205,461,989)\) has type \(\mathtt{1112}\), \(Z=1540\), \(N(2\prec1)=280\), hits \((385,550,476)\), total \(-387\). Each has just one exterior word, true width 4, maximum incomparability degree 9 and strict root minority. The true \(\mathtt{1211}\) calibration \((0,0,1,2,1,1,5,79,207,479,991)\) has \(Z=622\), \(N(2\prec1)=202\), hits \((164,254,246)\), and score \(+126\). The two negative controls defeat this fixed price, not existence of a balanced pair.
+
+### Six exact native uses (not six new coverage keys)
+
+The [frozen M4/M5 original acceptance records](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1396-L1422) retain the true six-head ideal \((a,b,u,v,w,c)\). The complete predecessors are \(D(u)=D(v)=D(w)=\{a\},D(c)=\{b\}\), and each leaf has four incomparable head labels; actual D9 gives the needed cutoff 5. In M5 the true private-chain element \(d\) remains in the complete exterior word, whether first or not. Use \(Q_1=\delta(cu)+\delta(vc)+\delta(wv)\) on path \((u,c,v,w)\) of type \(\mathtt{1211}\); use \(Q_0=\delta(uc)+\delta(vu)+\delta(wv)\) on path \((c,u,v,w)\), physical type \(\mathtt{2111}\) and normalized type \(\mathtt{1222}\). The latter root exchange changes the representation only, never a physical comparison or the original uniform law.
+ 
+| Native key and frozen metadata | Original reference | Original directions | Paper price |
+|---|---|---|---|
+| M4/r3, L203 | abucvw | cu, wv, vc | \(Q_1\), unchanged |
+| M4/r4, L223 | abcuvw | ba, vu, uc, wv | \(Q_0\), fixed alternate |
+| M5/r4, L330 | abucvwd | cu, wv, vc | \(Q_1\), unchanged |
+| M5/r5, L350 | abucvdw | cu, wd | \(Q_1\), fixed alternate |
+| M5/r6, L365 | abucdvw | wv, vd | \(Q_1\), fixed alternate |
+| M5/r7, L380 | abcuvwd | ba, vu, uc, wv | \(Q_0\), fixed alternate |
+
+Each chosen pair is a true incomparable reversal of its own literal; a positive sum of these centered comparisons proves that at least one reversal exceeds \(1/3\), without any pointwise domination of an old score. The original M4 domain of 4,536 positions is contained in M5's 4,661 (125 additional true first-\(d\) positions), not a second domain to be added. The later seven-negative-suffix and two occupancy tables were an alternative argument for the same obligations, not additional original positions. Neither carries this paper proof. This does not affect either model's separately retained r1 coefficient proof or any other original bank. The other positive types and both countercontrols are mathematical results only and have no native receipt here.
