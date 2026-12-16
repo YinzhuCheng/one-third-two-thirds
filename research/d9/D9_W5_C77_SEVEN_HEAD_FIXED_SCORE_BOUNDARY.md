@@ -586,3 +586,31 @@ Here are the **26 individual key groups** by original record and full alias memb
 The independent normalization and alias closure across all seven phases reproduce 9 keys / 16 aliases of type 39 and 17 / 36 of type 55, with no additional alias of these particular keys. Sorting by numerical normalized tuple, compact JSON and one LF per entry, the `[family,key]` SHA-256 is `6c381dc374b3b626367660fe54df611091bd751bb4804b3148d6e95c5ee375d0`; the corresponding `[family,key,sources]` digest is `c76835c8cd8f3ca67a858282696701d3dd1337b5f207395fb4eeeb21c8d34b1c`, with sources kept in original packet order as `[phase,cid,ri,physicalMasks,word,mode,originalTerms]`. Both hashes agree across the two width filters.
 
 This is independently checked structured finite mathematics for the stated 26-key slice, with its original source entrance separately checked. It is not closure of the maximal possible slice, the earlier 247 key's aliases, the old score, or any claim of a current F/P/U upgrade or native count increase. No old verifier was used.
+
+
+## A four-direction obstruction to strengthening the 247 cut proof
+
+This concerns the **first four directions of (C77.2)** with its exact original-word prefix/suffix partition. It does not concern the 39/55 scoring theorem above. The five directions, in the same order as (C77.2), are
+\[
+ (u\prec b,\ R\prec r_0,\ S\prec R,\ E\prec S,\ v\prec u).
+\]
+No nonnegative, nonzero vector supported only on the first four can make the centered score nonnegative on **every** true group of that partition. Here are four full real witnesses; the conclusion is a groupwise obstruction, not a counterexample to a global original-law inequality.
+
+For each model use the physical label order \((a,b,u,v,r_0,R,S,E,X,z_1,\ldots,z_5,T)\) and complete first nine masks \((0,0,1,1,7,7,7,23,247)\). All appended masks below are complete strict predecessor masks in that same indexing. For each selected group, keep \(z_1\prec\cdots\prec z_5\), and fix the displayed entire suffix; \(T\) is the first true \(S\)-successor in all four. In the model column, \((N,m)\) means number of original words and the count \(m=N(b\prec a)\), both before any deletion. In the group column the same notation is restricted to the indicated true prefix group. Let \(D_\rho\) be its five-vector with entries \(3N_\rho(\text{direction})-N_\rho\).
+
+| Complete masks after the first nine | Group suffix | Model \((N,m)\) | Group \((N,m)\) | \(D_\rho\) in the five directions |
+| :--- | :--- | :--- | :--- | :--- |
+| \(31,543,1599,3647,7743,15999\) | \(T,E,X\) | \((13945,3997)\) | \((430,122)\) | \((32,-67,-10,-430,-46)\) |
+| \(11,523,1567,3647,7743,16127\) | \(T,X\) | \((34161,9591)\) | \((9438,2642)\) | \((-522,30,1110,1224,3468)\) |
+| \(31,575,1599,3647,7743,15999\) | \(T,E,X\) | \((10982,3170)\) | \((336,96)\) | \((24,27,-66,-336,-48)\) |
+| \(191,703,1727,3775,7871,16127\) | \(T,X\) | \((2736,816)\) | \((495,147)\) | \((27,0,-135,510,-171)\) |
+
+All four are genuine width-four, maximum incomparable degree nine models with strict \(b\) minority. A common four-antichain is \(\{v,r_0,R,S\}\); a common four-chain cover is \((v,z_1,\ldots,z_5,T),(a,u,r_0,E,X),(b,R),(S)\). All six added labels truly wait for \(v\), so the genuine \(K_v\) is exactly the first nine. Their physical canonical string is unchanged: after the fixed four names, the three roots are eligible with mask 7, and \(E\) is canonically cheapest when \(r_0\) is the first of those roots; \(R,S\) can tie, and \(X\) waits for \(E\) and all three roots. The marked entry and the fixed original comparison labels are not changed in the group calculation.
+
+The two sets of exact counts can be checked by the ordinary ideal recurrence using these masks. For a group count forbid opening its suffix before the specified prefix is completed, add the indicated suffix order and exterior prefix order as required constraints, and count as usual; for a comparison also require its first label before its second. This gives the actual suffix order for pairs with both labels in the suffix, not the conservative lower bound used in one earlier kernel.
+
+The positive linear combination of the four group vectors with coefficients \(9,2,13,11\) is
+\[
+ (-147,-192,-213,-180,4017).
+\]
+For any nonzero nonnegative weight vector on just the first four coordinates, its scalar product with this combination is strictly negative. Consequently at least one group has a negative score with those weights. This is a certificate using separate real groups, not an assertion that their formal combination is another poset or an original law. It leaves open a different partition, true cross-group compensation, and other directions; (C77.2) already uses the fifth direction and gives positive scores \(109,3564,63,21\) on the four groups. No native grade, key count, or old score is changed.
