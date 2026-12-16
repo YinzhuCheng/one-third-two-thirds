@@ -2550,3 +2550,88 @@ On the L248 seven-label head take a true outer chain of eight names whose comple
 For L236, a smaller countercontrol to the former one-deletion argument starts with true \(1<2<3\) and equal-release \(z,w\) above all three, followed by an extra point above \(z\) but incomparable to \(w\). Continue with six common top labels forming a chain (twelve labels total in this component), and put in an independent actual minimum \(y\). The three equal-weight orders around \(z,w\) and the extra point before adding \(y\) give \(\Pr(w\prec z)=1/3\) and \(h_w=5\) on that component; uniform shuffling of \(y\) gives \(h_y=7,\ h_w=70/13\), and \(\Pr(y\prec w)=5/13\). This does not satisfy the full original mean-order entry and is not a counterexample to the newly proved bound.
 
 The [frozen author lines](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) for the nineteen distinct \((t,m,D)\) above have zero intersection with the previous 387 accepted rows. The analyses of L691 and L700 are not closed and supply no new credit. Only these nineteen local obligations are replaced. A.6, A.9 and the author's rank-cap derivation and its computational inputs continue to be used; there is no verified old per-key check count. No native D9 result or width catalogue is changed.
+
+## 35. Two actual obstructions around a shared predecessor set: 31 new paper exits
+
+Retain the author’s original law, \(\delta(P)\le q_0=0.333334\), [strict mean-rank order and inverse probability cap](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L213-L217), [general displacement \(D_*\le1.79301\)](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292), and [max-wait gap \(0.44+0.0938\max(w_x,w_y)\)](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L413-L421). These inputs hold at \(q_0\) by the author’s stated [uniform cutoff](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L350-L354). For the actual last minimum \(y=m\), its wait is \(h_y\), so if a next mean-ranked point exists,
+\[
+ h_y\le \frac{m+1+1.79301-0.44}{1.0938}
+ =\frac{m+2.35301}{1.0938}.
+\]
+If no next point exists, \(h_y\le m\) suffices. Thus the conservative upper bounds on \(2h_y-1\) are \(14.273378\) for \(m=6\), and \(16.101866\) for \(m=7\). This uses the author’s unrestricted input, not any D9-specific improvement. The \(m=7\) virtual zero of the certificate is not a true element or a true hole.
+
+### 35.1. Two obstructions count distinct retained labels
+
+Let \(w=m-1,\ z=m-2,\ S=D(w)\), with \(1\le s=|S|\le2\) and \(S\subseteq D(z)\). All named labels in \(S\) really precede \(w\) in mean-rank numbering. Write \(E=[m-3]\setminus S,\ k=|E|=m-3-s\). In a fixed original word count \(A\) side labels from \(E\) which precede the last actual \(S\)-label, and \(B\) side labels which follow \(z\). These sets are disjoint because \(z\) truly waits for \(S\). The other \(k-A-B\) labels must occur between the actual last \(S\)-label and \(z\). Both counts depend only on real retained labels and hence are unchanged by erasing or restoring \(y,w\).
+
+Use the preceding section’s true two-deletion accounting, where \(R\) is the bottom rank of the last \(S\)-label, \(J\) the first remaining true \(y\)-successor position (or the legitimate end), and the returned \(w\) at hole \(r\) leaves \(K_r=J+\mathbf1_{r\le J}\) actual \(y\)-holes. Indeed \(y\parallel w\) by true minimality and the strict mean order. Each \(r>J\) has \(y\prec w\) in all its true returns, including the real tail case, and thus already has score at least 45 in the following fixed global price:
+\[
+ \mathcal F=2h_y-1+45\Pr(y\prec w)+\lambda\Pr(w\prec z)+\mu\,EA+\nu\,EB.
+\]
+For \(r\le J\), the first \(d\) holes (if any) carry the same true mass \(K=J+1\). Averaging this segment, \(2f_y-1\) contributes \(K\), the \(y\prec w\) term contributes \(45(R+(d+1)/2)/K\). Then arithmetic–geometric means and \(R\ge s+A\) give the radical below. At least \(k-A-B\) true side labels lie between \(R\) and \(z\) in the bottom word; therefore the earliest \(k+1-A-B\) holes after \(R\), including the hole immediately before \(z\) when reached, all hit \(w\prec z\). The true segment mean is bounded below by
+\[
+ \mathcal H_{s,k}(A,B,d)=
+ 2\sqrt{45\left(s+A+\frac{d+1}{2}\right)}
+ +\lambda\min\!\left(1,\frac{k+1-A-B}{d}\right)
+ +\mu A+\nu B.
+\]
+Thus we may bound each group and then sum with its original true multiplicity; nothing replaces it by an equally weighted mixture of bottom words.
+
+### 35.2. All local minima are elementary one-dimensional endpoints
+
+For fixed \(t=A+B\) and \(d\), this bound is concave in \(A\in[0,t]\), so compare only \(A=0,t\). Put \(H=k+1-t\) (always positive). For \(d\le H\) the comparison term is \(\lambda\) and the radical increases, so the minimum there is \(d=1\). On \(d\ge H\) the derivative of the \(d\)-dependent part changes from negative to positive at most once: its sign is that of
+\[
+ 90d^4-4\lambda^2H^2\bigl(2(s+A)+d+1\bigr).
+\]
+Indeed \(d^2/\sqrt{s+A+(d+1)/2}\) strictly increases. Compare the integers immediately surrounding its zero (or the interval endpoint if necessary) and \(d=1\). The fixed prices are \((20,1.5,4.5)\) for either \(m=6\) group, \((26,1,4)\) for \(m=7,s=1\), and \((20,1,4)\) for \(m=7,s=2\).
+
+| \(m,s\) | \(t\) | Minimum \(d\) at \(A=0\) | Minimum \(d\) at \(A=t\) | Rounded-down lower bound for both |
+|---|---:|---:|---:|---:|
+| 6,1 |0|6|6|38.46049|
+| 6,1 |1|5|5|39.33281|
+| 6,1 |2|3|4|38.90456|
+| 6,2 |0|5|5|38|
+| 6,2 |1|4|4|37.96049|
+| 7,1 |0|9|9|44.41890|
+| 7,1 |1|7|8|44.95526|
+| 7,1 |2|6|6|44.87192|
+| 7,1 |3|4|5|43.59980|
+| 7,2 |0|7|7|41.43478|
+| 7,2 |1|5|5|41.86335|
+| 7,2 |2|4|4|41.20526|
+
+These scalar comparisons can be checked by squaring after moving the rational summands to the other side. For the four minima, the actual minimizing substitutions in the table give \(38.46049894\ldots,\ 37.96049894\ldots,\ 43.599800796\ldots,\ 41.20526275\ldots\), respectively, so the true original-law score exceeds \(38.4,37.96,43.5,41.2\) in the four respective cases. This proves the estimates using one continuous critical point test and a few short numerical inequalities, not a finite search depending on exterior size.
+
+### 35.3. Source budget and exact acceptance
+
+For an \(e\in E\), an \(A\)-hit means \(e\) precedes at least one \(i\in S\). It is impossible when \(i\in D(e)\), bounded by \(q_0\) if \(i<e\), and otherwise bounded by \(1\le3q_0\). Intersect the union bound with 1 to obtain
+\[
+ a_e=\min\left(3,\sum_{i\in S\setminus D(e)}\bigl(1\text{ if }i<e\text{, else }3\bigr)\right),
+ \qquad a_*=\sum_{e\in E}a_e.
+\]
+Likewise \(B\) can score only on \(e\notin D(z)\), and \(e<z\) in the true mean order, so with \(b_*=\#\{e\in E:e\notin D(z)\}\) one has \(EA\le a_*q_0,\ EB\le b_*q_0\). No independence among these real comparisons is assumed. Consequently the sufficient entry conditions are
+\[
+ m=6:\ a_*+3b_*\le4,\qquad
+ m=7:\ a_*+4b_*\le10 .
+\]
+The whole-score upper bounds from A.6 and the rank cap are, respectively, \(14.273378+71q_0=37.940092\) for \(m=6\), and \(16.101866+81q_0=43.101920\) or \(16.101866+75q_0=41.101916\) for \(m=7,s=1\) or \(2\). These fall strictly below the appropriate lower estimates.
+
+In L691 the actual displayed masks are \((0,0,1,1,3,3)\) with \(t=3,m=7\); both \(z,w\) have the true pair \(S=\{a,x\}\). The retained side labels \(u,b\) both wait for \(a\), so
+\(A=[u\prec x]+[b\prec x]\) and \(B=[z\prec u]+[z\prec b]\), with exact \(a_*=2,\ b_*=2\). Each pair is permitted to score simultaneously in an original word. This is not the earlier open proposed maximum of several probabilities. For the real seven-point model with \(y\) included, append a true chain with head supports \((1,63^7,127)\), each new name also truly waiting for all previous chain names. Original-law ideal recursion gives
+\[
+ (Z,\ \sum(2f_y-1),\ N(y\prec w),\ N(w\prec z),\ Z\mathbf E A,\ Z\mathbf E B)
+ =(5400,81000,1890,2700,1800,4500)
+\]
+and score \(239850/5400\). The same computation on L700, with true head masks \((0,0,1,1,5,3,0)\) and real chain supports \((21,23,55^7,127)\), gives \((4176,66816,1496,1088,2496,3344)\), score \(171768/4176<41.2\). L700 lacks \(D(w)\subseteq D(z)\), so \(z\) can precede the last actual \(S\)-label; the example has \(1496/4176>q_0\), and is not a failure of the full original author entry. It only bounds the extension of this fixed score. L701 and L733 have the containment but fail the stated budget. L700/L701/L733 are not solved here.
+
+Read only the genuine labels from the [831 frozen source keys](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), blob \(\texttt{5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae}\). Select \(m=6,7\) with the true \(w,z\) displayed, \(1\le|D(w)|\le2,\ D(w)\subseteq D(z)\), and the applicable budget. This scans label incidence only, not certificate prices or signs. The source intersection is as follows (the \(m=7,s=1/2\) totals are each 17: L764 has \(D(w)\) mask 5, which is **two** real predecessors).
+
+| \(m,s\) | All qualifying | Prior §33 P | Prior §34 P | New | New one-based source rows |
+|---|---:|---:|---:|---:|---|
+| 6,1 |9|3|0|6|192,198,215,658,665,673|
+| 6,2 |8|1|1|6|193,205,206,660,674,675|
+| 7,1 |17|4|0|13|247,254,275,283,689,698,707,708,730,737,738,756,757|
+| 7,2 |17|4|7|6|256,262,691,710,740,759|
+| **Total** | **51** | **12** | **8** | **31** | |
+
+The 20 exact intersections were all already paper: §33 L204/234/235/260/261/286/287/672/761/762/763/764 and §34 L216/248/255/276/284/709/739/758. The other 31 are pairwise distinct semantic \((t,m,D)\) and have no overlap with the previous 406 accepted keys. This replaces their named local terminal verifications only; A.6, A.7 and the unrestricted displacement theorem including its own inputs remain live. No native D9 result or width catalogue advances, and the old per-terminal sign-call count is not asserted.
