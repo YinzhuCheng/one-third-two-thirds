@@ -1907,3 +1907,52 @@ In deriving \(W\), the only possible extra loss when replacing \(n=a_0+1\) by \(
 Two complete true calibrations are \((0,0,2,1,1,23,55,119,247)\) and \((0,0,3,1,1,23,55,119,247)\), differing by the added true \(a<u\). Their \((Z,\sum f_v,N(s\prec a),N(v\prec u))\) values are \((44,255,20,11),(38,216,14,11)\): the old L1 price changes from \(+32\) to \(-13\) by deleting six true words \(s\prec u\prec a\) of total \(+45\). The second case has \(A=B=3,C=7\) on its true bottom word, \(\sum f_u=148\), and the new L6 total score is \(+16\). Neither calibration asserts all author upstream conditions. They show why the earlier genuine donor and the integer \(x=4\) both matter.
 
 The frozen identities here are L1, L6 and L10–12 only; L7–9 still use the old proof. Original majority/displacement inputs, the true rank identity and the specified waiting gap remain premises. These are local proof replacements by explicit algebra and integer endpoints, not an independent proof of all early B.6 branches or a measured number of retired old parameter evaluations.
+
+## 25. The last three two-minimum terminals: paying a real late hole with earlier holes
+
+The [three frozen author rows](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L7-L9) are \((t,m)=(2,2)\) with complete strict head masks \((0,0,3,1,2/3/7)\) in the true order of labels \(a,s,u,v,w\). There are exactly two minima \(a,s\), \(D(u)=\{a,s\}\), \(D(v)=\{a\}\), and \(D(w)\) is respectively \(\{s\},\{a,s\},\{a,s,u\}\). The ambient poset need not have bounded width or bounded incomparability degree. Write \(h_w=\mathbb E f_w\) in the full, uniform original law. The following combined inequality replaces the local terminal verification in all three rows:
+\[
+352\Pr(s\prec a)+224\Pr(v\prec u)+192\Pr(w\prec v)+16h_w>365. \tag{25.1}
+\]
+The three comparison probabilities are each at most the original A.6 threshold \(q_0=0.333334\), and \(h_w\le6.8\) by the original A.9 cap in this entrance. Their joint upper bound is \(768q_0+16(6.8)=364.800512\), a contradiction. The A.7 spacing diagnostic is not an input to the new local proof.
+
+### Exhausting the real returns
+
+Let \(F=352[s\prec a]+224[v\prec u]+192[w\prec v]+16f_w-365\). Delete \(s,u,v,w\) and fix one actual complete bottom word. If it does not start with \(a\), every return starts with \(s\), and \(F\ge352+32-365>0\), because \(s<w\). Likewise in L7 remove the positive group with \(w\prec a\). For the remaining words let holes start at 1 (the hole before \(a\)); let \(A,B,C,D\) be the last possible bottom holes of \(s,u,v,w\), namely the hole just before the first actual bottom successor, or the very last hole if there is none. The complete predecessor sets give \(A\le B,D\), and in L9 also \(B\le D\). A bottom word with no admissible return contributes zero; in the \(a\)-first group with a return one has \(C\ge2\).
+
+Fix the actual order of \(u,w\) and their holes \(2\le i\le j\), assigned in that order of occurrence. At \(i=j\) retain the two actual relative orders where legal (L9 retains only \(u\prec w\)). For this fixed pair set
+\[
+n=\min(A,i),\qquad M=C-1+[i\le C]+[j\le C],\qquad E=\min(n,C)-1.
+\]
+There are \(n\) legal positions of \(s\), from hole 1 to just before the first of \(u,w\), with its own cutoff. When \(s\) is in hole 1, \(v\) has \(M\) positions: it follows \(a\), and each fixed label at or before \(C\) splits a hole. Of the other positions of \(s\), precisely \(E\) split one further available hole of \(v\), retaining both real orders in that hole. Thus the total number of returns is \(N=nM+E\) and the number hitting \(s\prec a\) is \(M\). Write \(Q=N(v\prec u)\), \(R=N(w\prec v)\).
+
+**First \(w\), then \(u\).** This order gives \(Q+R\ge N\) and \(\sum f_w=(i+2)N-R\). The group score is bounded below by
+\[
+352M+224Q+176R+(16i-333)N\ \ge\ 352M+(16i-157)N+48Q.
+\]
+For \(i\le C\), the actual slots before \(u\) give \(Q=n(\min(C,j)-1+1)+E\ge ni+E\); for \(i>C\), \(Q=N\). In either case \(48Q\ge(157-16i)_+E\): whenever \(E>0\), both bounds give \(Q\ge3E\) since \(i\ge2,\ n\ge2,\ C-1\ge E\). For \(2\le i\le9\), use \(n\le i\) against the negative coefficient and obtain \(M(352+16i^2-157i)\); for \(i\ge10\), \(352M\) suffices. At a fixed \(u\)-hole \(j\), the allowable \(w\)-holes form an initial segment starting at 2, with \(M\) positive and nonincreasing. The coefficients for \(i=2,\ldots,7\) are \(102,25,-20,-33,-14,37\), with positive partial sums \(102,127,107,74,60,97\); the subsequent coefficients are positive. Discrete Abel summation with these actual nonincreasing weights proves strict positivity on every nonempty such segment. No cutoff exchange is used.
+
+**First \(u\), then \(w\).** Now \(Q=n(\min(C,i)-1)+E\), \(R=n(C-j+1)_+\), and \(\sum f_w=(j+3)N-R\), so the exact score is \(352M+(16j-317)N+224Q+176R\). If \(i>C\) this is \(352(C-1)+(16j-93)N>0\), using \(N\le(j+1)(C-1)\) for \(3\le j\le5\) and the nonnegative coefficient for \(j\ge6\). If \(A=1\) then \(s\prec a\) on every return and there is nothing to pay. Otherwise, in the remaining case \(i\le C\), \(E=n-1\) and the exact expression is
+\[
+\begin{aligned}
+j\le C:\quad&352(C+1)+(16j-317)(n(C+2)-1)+224(ni-1)+176n(C-j+1),\\
+j>C:\quad&352C+(16j-317)(n(C+1)-1)+224(ni-1).
+\end{aligned} \tag{25.2}
+\]
+In the first line the slope in \(C\) is \(352+n(16j-141)>0\), since \(n\le j\); in the second, the slope in \(j\) is strictly positive. Substituting \(C=j=\ell\) in the first line and \(j=C+1,\ C=\ell\) in the second gives
+\[
+U=336\ell+445+n(16\ell^2-285\ell-458+224i),\qquad V=U+157n-368.
+\]
+Here \(n\ge2\); the smaller is \(V\) for \(n=2\), \(U\) for \(n\ge3\). For \(n=2,i\ge3;\ n=3,i\ge4;\ n=4,i\ge5\), the respective positive quadratic lower bounds are \(32\ell^2-234\ell+819,\ 48\ell^2-519\ell+1759,\ 64\ell^2-804\ell+3093\). For \(n\ge5\), use \(i\ge n\); the \(n=5\) lower bound is \(80\ell^2-1089\ell+3755>0\), and its discrete difference as \(n\) increases is bounded below by \(16\ell^2-285\ell-458+224(2n+1)>0\). Each displayed quadratic is positive by completing the square. Thus only the group \(n=i,\ 2\le i\le k:=\min(A,B,C,4)\) might be negative. For a nonempty such group, \(D\ge k\). If \(D<C\), use the positive first-line slope to reduce \(C\) to \(D\); this keeps \(k\) unchanged because \(A\le D<C\), and keeps every retained hole in the first line of (25.2).
+
+Hence take \(D\ge C\). For \(n=i\) sum (25.2) over \(2\le i\le\min(k,j)\) to obtain \(R_j\); write \(P_C=\sum_{j=2}^C R_j\). The rows \(R_j\) strictly increase for \(j>C\). To cover all actual \(D\), it suffices that \(P_C,P_C+R_{C+1},R_{C+2}\) be positive. Directly summing (25.2) gives these three polynomials, in the basis \(1,x,\binom{x}{2},\binom{x}{3}\) with \(x=C-k\):
+ 
+| \(k\) | \(P_C\) | \(P_C+R_{C+1}\) | \(R_{C+2}\) |
+|---:|---|---|---|
+| 2 | \(85,145,156,96\) | \(116,71,220,96\) | \(111,-42,64,0\) |
+| 3 | \(192,153,286,240\) | \(214,-40,446,240\) | \(310,-113,160,0\) |
+| 4 | \(350,260,534,432\) | \(444,-1,822,432\) | \(766,-117,288,0\) |
+
+All are strict because each negative linear term is covered by the constant and quadratic coefficients via \(x\le1+\binom{x}{2}\). This uses three short closed sums, not a cutoff grid. Together with the Abel branch and the first-word positives it proves (25.1) by summing the actual returns; bottom words are never given equal probability independently of their return counts.
+
+For a true calibration use the complete masks \((0,0,3,1,7,1)\), so the bottom word is \(a,e\). The two real \(w\)-holes have \(9\) words of score \(+219\) and \(23\) words of score \(-27\), respectively; the actual combined score is \(+192\). The three hit counts are \(12,14,9\), and the rank sum is \(174\). This is why the sign is proved for a whole group, not each hole separately. Allowing \(v\) also to wait for \(s\) is not part of this result. The three exact original keys are disjoint from the 311 previously accepted here; with these local replacements all fifteen \(t=m=2\) source rows have paper routes, while the source's upper bounds and other branches are not retired. No total of retired parameter evaluations is asserted.
