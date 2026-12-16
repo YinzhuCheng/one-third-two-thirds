@@ -1826,3 +1826,84 @@ For the exact role of the last comparison, the complete masks \((0,0,3,3,1,17,49
 ### Exact source scope and retained inputs
 
 On the [frozen author list](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), the \(t=m=2\) filter by both \(D(3),D(4)\) containing label 2 gives precisely L2–5/L13–15 (seven distinct keys), and the additional pure-chain source is L402, \((3,3,(0,0,0,2,10))\). These eight are separate from the previous 298. The scope remains the author's real entrance with its mean-rank numbering, majority assumptions and absolute displacement caps; the theoretical arbitrary-\(k\) result is not permission to count any other original row. No new cutoff enumeration or chart carries these eight proofs; we do not assign a total number of replaced old parameter checks. No change to D9-limited or native coverage.
+
+## 24. Five more true two-minimum terminals: early recovery and shared waiting
+
+Use the [frozen original rows](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L1-L15) and the strict original mean-rank labels \(a=1,s=2,u=3,v=4,w=5\) when present. The only true minima are \(a,s\) and \(D(v)=\{a\}\). Use \(p=\Pr(s\prec a),r=\Pr(v\prec u),q_0=0.333334\), with original A.6 bounds and the actual A.9 caps, not bounds conditioned on an exterior word.
+
+### L10–12: the short successor-rank route
+
+The true heads \((0,0,3,1,9/11/15)\) share \(s<u,\ v<w\). Deleting the minimal \(s\), each actual bottom word has \(K\) feasible initial slots, uniform in that word and weighted by \(K/e(P)\) in the original law. Its first slot hits \(s\prec a\); thus \(p\ge\mathbb E(1/K)\) and \(2h_s=1+\mathbb EK\), giving \(h_s\ge(1+1/q_0)/2\) by Jensen. The true successor-rank identity of §22 gives \(h_u\ge2h_s\) and \(h_w\ge2h_v-h_a\). The author's spacing gives \(h_v\ge h_u+0.666\) and the strict original ordering gives \(h_a<h_s\le h_u/2\). Consequently
+\[
+h_w>1.5h_u+1.332\ge1.5(1+1/q_0)+1.332>7.33199>6.8.
+\]
+No dependence on which other real predecessors \(w\) may have is needed.
+
+### The same three actual recoveries, with different first allowed holes
+
+Delete \(s,u,v\) and fix a complete true bottom word. If this word does not start with \(a\), its first point must really follow \(s\) (these are the only two minima, and \(v\) cannot release ahead of \(a\)). Thus every restoration in this group starts with \(s\). For the other bottom words let \(A,B,C\) be the first real successor cutoffs of \(s,u,v\), with the end sentinel when absent; \(A\le B\). Put \(u\) at actual hole \(j\), \(v\) at actual hole \(i\ge2\), and retain **both** true orders in a shared hole. Let \(e=[v\prec u]\). The number of \(s\)-slots in this fixed order is \(n=\min(A,j)+e[i\le A]\); only its very first slot hits \(s\prec a\). The contributions to the rank sums of \(u,v\) are \(n(j+1+e)\) and \(n(i+2)\) for \(e=0\), or \(ni+\min(i,n)\) for \(v\)'s sum when \(e=1\). The additional \(\min(i,n)\) is the true number of \(s\)-restorations before \(v\); no same-hole sequence is dropped.
+
+For L1, \(D(u)=\{s\}\), so \(j=1,\ldots,B\) including real \(s\prec u\prec a\). For L6, \(D(u)=\{a,s\}\), so \(j=2,\ldots,B\) and those earlier restorations no longer pay.
+
+### L1: the earlier \(u\) layer really pays
+
+Prove \(h_v+18p+15r\ge17\). When the bottom word does not start with \(a\), its \(s\)-first restorations give positive score individually. Otherwise the sum in a fixed gap and order is
+\[
+F_{ij}=\begin{cases}
+18+(i-15)n,&u\prec v,\\
+18+(i-2)n+\min(i,n),&v\prec u.
+\end{cases}
+\]
+For \(j\le A\) discard only positive \(j>C\) cells, then sum the common square of length \(b=\min(A,C)\) and the appended long strip \(x=C-b\ge0\). Its exact sum is \(N_b+U_bx+P_b\binom{x}{2}\), where
+\[
+P_b=b(b+1)/2,\qquad U_b=18b+(b-14)P_b.
+\]
+When \(b=1\) it has \(N_b=0,U_b=5\). For \(b\ge2\) put \(z=b-2\); then
+\[
+N_b=17+27z+13\binom z2+9\binom z3+6\binom z4,\quad
+8P_bN_b-(2U_b-P_b)^2=399+813z+339\binom z2+2640\binom z3+5034\binom z4+2400\binom z5>0.
+\]
+For a fixed \(j>A\), only the case \(C\ge j\) needs payment (otherwise \(v\prec u\) throughout). Set \(a_0=A,M=C-j+1\). The \(v\prec u\) terms have \(n\ge a_0\) and can be bounded by \(18+a_0(i-2)\); the other terms have \(n=a_0\). Retain the first \(a_0\) positions of the former type and use \(j\ge a_0+1\) in the latter. The lower sum is \(W+UM+a_0\binom M2\), with
+\[
+W=18a_0+a_0^2(a_0-1)/2,\quad U=18+a_0(a_0-14).
+\]
+The positive quadratic remainder \(8a_0W-(2U-a_0)^2\) is \(63,412\) at \(a_0=1,2\), and with \(z=a_0-3\ge0\) it is \(423+66z+167z^2+112z^3\). Thus the original score is nonnegative; the author's \(h_v\le5.8,\ p,r\le q_0\) give just \(16.800022<17\).
+
+### L6: fit the real displacement to the author's A.7 gap
+
+The full head \((0,0,3,1,1)\) gives common sole true predecessor \(a\) of \(v,w\). Their actual waiting times are \(h_v-h_a,h_w-h_a\). The [original A.7 gap estimate](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L416-L421) implies \(1.0735h_v\le0.9265h_w-0.387+0.147h_a\). Write \(E=h_a-1-p\ge0\), the true mean of \(f(a)-1-[s\prec a]\). Thus \(h_w\le6.8\) implies
+\[
+h_v-(0.147/1.0735)E\le5.6909176506\ldots.
+\]
+The original-law lower bound is \(200h_v+h_u+3480p+2700r-30E\ge3204\). In a bottom word not starting with \(a\), the genuine first \(s\) and \(f_v\ge f_a+1\) pay \(200f_v+f_u+3480-30(f_a-2)-3204>0\) before any \(r\) reward. In the other bottom words, both \(u,v\) wait for \(a\), so \(f_a=1+[s\prec a]\) in every restoration and its \(E\)-term vanishes **there only**. The gap sums are
+\[
+G_{ij}=\begin{cases}
+3480+n(200i+j-2803),&u\prec v,\\
+3480+n(200i+j-502)+200\min(i,n),&v\prec u .
+\end{cases}
+\]
+All \(v\prec u\) gaps are positive; at \(i=2\) use \(3480+(j+1)(j-102)>0\). For \(2\le j\le A\), as before retain the square \(b=\min(A,C)\) and the long strip \(x=C-b\), now with \(b\ge2\) (if the region is empty there is no debt). The exact expression is \(N_b+U_bx+P_b\binom x2\); using \(t=b-2\),
+\[
+\begin{aligned}
+P_b&=200(b(b+1)/2-1),\\
+N_b&=2258+3926t+2286\binom t2+1826\binom t3+1208\binom t4,\\
+U_b&=-922-2120t-596\binom t2+602\binom t3.
+\end{aligned}
+\]
+For \(b=2\) the square-completion remainder is \(2190064\). For \(b=3\) the integer quadratic is \(6184-3042x+1000\binom x2\), uniquely minimized at \(x=4\) with **16**, not by a claimed continuous positive minimum. For \(b\ge11\), using \(j'=b-11\), \(U_b=9110+14188j'+4822\binom {j'}2+602\binom {j'}3>0\). For \(4\le b\le10\), at \(j'=b-4\), the remainder \(8P_bN_b-(2U_b-P_b)^2\) is
+\[
+1186544+118231760j'+416410336\binom {j'}2+575511792\binom {j'}3
+ +362330176\binom {j'}4+86894240\binom {j'}5-320\binom {j'}6>0.
+\]
+Here the only negative term, attained at \(j'=6\), is paid by the constant.
+
+For fixed \(j>A\), if \(C<j\) all gaps are already positive. Otherwise let \(a_0=A,\ M=C-j+1\). Dropping the nonnegative \(f_u\) terms, a lower bound for this late group is
+\[
+W+UM+200a_0\binom M2,\qquad
+W=a_0(3480-104a_0+100a_0(a_0-1))-104,\quad U=3480+a_0(200(a_0+3)-3204).
+\]
+In deriving \(W\), the only possible extra loss when replacing \(n=a_0+1\) by \(a_0\) is **one** 104 at the actual \(i=2,\ v\prec u\) slot; other such \(i\)'s increase the bound. It is not a deduction per slot or again in \(UM\). The remainder \(1600a_0W-(2U-200a_0)^2\) is \(1424896\) at \(a_0=1\); for \(t=a_0-2\ge0\), it is \(16798464+4880640t+13507072\binom t2+24000000\binom t3>0\). This proves the original lower bound. With the author's \(h_u\le4.8,\ p,r\le q_0\), it gives \(h_v-0.15E\ge5.6959794\). Since \(E\ge0\) and \(0.15>0.147/1.0735\), this contradicts the A.7 upper bound.
+
+Two complete true calibrations are \((0,0,2,1,1,23,55,119,247)\) and \((0,0,3,1,1,23,55,119,247)\), differing by the added true \(a<u\). Their \((Z,\sum f_v,N(s\prec a),N(v\prec u))\) values are \((44,255,20,11),(38,216,14,11)\): the old L1 price changes from \(+32\) to \(-13\) by deleting six true words \(s\prec u\prec a\) of total \(+45\). The second case has \(A=B=3,C=7\) on its true bottom word, \(\sum f_u=148\), and the new L6 total score is \(+16\). Neither calibration asserts all author upstream conditions. They show why the earlier genuine donor and the integer \(x=4\) both matter.
+
+The frozen identities here are L1, L6 and L10–12 only; L7–9 still use the old proof. Original majority/displacement inputs, the true rank identity and the specified waiting gap remain premises. These are local proof replacements by explicit algebra and integer endpoints, not an independent proof of all early B.6 branches or a measured number of retired old parameter evaluations.
