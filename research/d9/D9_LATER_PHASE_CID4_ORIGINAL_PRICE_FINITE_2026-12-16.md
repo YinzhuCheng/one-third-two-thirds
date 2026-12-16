@@ -130,3 +130,79 @@ if __name__ == "__main__":
     for phase in HEAD:
         print(phase, *check_phase(phase))
 ```
+
+## Appendix A. Two original r3 rows: a common paper replacement
+
+The append-only result below applies **only** to phase 4 and phase 6 cid4/r3, mode 0, under the same exact physical-exterior hypotheses as the original note. Both references are `012354867` (last order \(z,S,T\)), with the original masks and normalized positions already recorded above. With physical \(p=D(T)\), the two heads are \((0,0,1,1,3,7,7,p,47)\), \(p=39,55\), and we keep all genuine exterior relations. The phase-4 original colex entries are \((13,1),(15,1)\), the two-term price \(\delta(TS)+\delta(Sz)\); phase 6 uses \((7,1),(13,1),(14,1)\), the three terms below. Tagged-key / full-source SHA-256 of these two single-alias keys are `2cdaa2caaa142a97087e8ba6d69356ab4de57454e940c254061eafadd7ec960c` / `fbd2d53a4b20f9782e9a720a8b8c18f1eb9918008bcc524eb20151db793a34fa`.
+
+Define the fixed score
+\[
+C=\delta(WR)+\delta(zW)+\delta(Sz).
+\]
+We prove \(C(E)>0\) for every complete true exterior word \(E\). It is a **fixed legal reverse replacement** in phase 4 and the original price in phase 6. All three named directions are incomparable reversals of both original r3 references. We do not impose any conditional strict \(b\)-minority after fixing \(E\). This appendix is independent of the old per-vector r3 checks; it does not provide replacements for the other rows or itself alter the formal grade.
+
+### A.1. Signed pairs on the same true skeleton
+
+Since \(R<z\) genuinely, the per-word \(C/3\) is \([Sz]-[RWz]\), where \([RWz]\) denotes \(R\prec W\prec z\). If \(W\) must precede \(R\) on the actual skeleton, the negative term is impossible; if \(S\) must precede \(R\), both events can occur but their difference is nonnegative per word. Otherwise focus on the groups in which both labels can reach the actual \(R\) hole.
+
+Fix \(E\) and the genuine skeleton obtained by deleting the three labels \(W,S,z\) (so \(T\) keeps its own actual position). Let \(n,m\) be the numbers of \(W,S\) slots strictly before \(R\), and \(x,y\) the numbers of corresponding late slots after \(R\), before inserting \(z\). The early \(S\) slots form a suffix of the early \(W\) slots, since \(S\) waits for \(u\) in addition to \(a,b\). The late positions are initial segments. In the \(p=55\) head both \(R,W<T\) genuinely, so the late \(W\) segment is already clipped to the portion before \(T\); there is no such extra clip for \(p=39\).
+
+Insert \(z\) at a real position \(j\ge1\) after \(R\) (one-based). The real late hole counts for \(W,S\) grow by \([j\le x]\), \([j\le y]\). For \(S<z\), there are \(m+\min(j,y)\) options for \(S\), and \(n+x+[j\le x]\) options for \(W\), plus an extra word for each common authorized hole before \(z\). In \(R<W<z\) there are \(\min(j,x)\) options for \(W\) and \(m+y+[j\le y]\) options for \(S\), plus the extra order in a common late hole before \(z\). The two extra late-hole counts are the **same** \(\min(j,x,y)\); they cancel. The residual early shared-hole count for \(S<z\) is \(m\), because \(S\)'s early slots are contained in \(W\)'s. Thus the original score in this recovered group is exactly
+\[
+C/3=F=(m+\min(j,y))(n+x+[j\le x])+m-\min(j,x)(m+y+[j\le y]).
+\tag{A.1}
+\]
+If \(j>y\) then \(F\ge nm+m\), positive on all groups in the case under consideration: a true early \(S\) slot immediately before \(R\) exists. If \(j\le y\), (A.1) decreases in \(x\le j-1\) and increases in \(x\ge j\), separately. The two endpoint expressions are
+\[
+F_{j-1}=nm+m+nj+(j-1)(j-y-1),\qquad
+F_j=nm+2m+nj+j(j-y).
+\tag{A.2}
+\]
+They provide a bound uniform in the actual \(W\)-cutoff \(x\). In particular clipping at \(T\) for \(p=55\) cannot spoil the endpoint bound, without claiming that a true new edge commutes with unconditional averaging.
+
+### A.2. First and later \(R\) groups
+
+For the first \(R\) hole, \(a,b,u\) are first and before \(R\). If \(v\prec R\), the eight base orders of \(a,b,u,v\) give \((\#, \sum n,\sum m,\sum nm)=(8,18,11,26)\), by the early slot pairs \((3,2),(3,1),(1,1)\) twice each and \((2,2),(2,1)\) once each. There are at most six late \(S\) slots: in the head \(S\) is incomparable to \(v,W,R,T,z\), so at most four actual exterior slots precede its first true exterior successor; inserting \(T\) can split one slot. For the common actual \(j\), summing (A.2) gives
+\[
+48+18j+8j(j-6)\ge20,\qquad
+37+18j+8(j-1)(j-7)\ge27 .
+\]
+The minima are fixed comparisons of integer quadratics. If \(j>y\), \(nm+m\) summed over the same bases is 37, so the 20 bound still holds.
+
+If \(v\) is after \(R\), for a fixed actual place of \(v\) the three early orders \(abu,bau,aub\) give \((3,5,3,5)\). The extra slot split by \(v\) increases the late \(S\) bound to seven. Its position can also shift the real \(z\) index by one: use the \(j\) in the skeleton **after** this insertion for (A.1) and (A.2), rather than assigning the same index to both types. Uniformly over this actual \(j\) the two endpoint sums are
+\[
+11+5j+3j(j-7)\ge-10,\qquad
+8+5j+3(j-1)(j-8)\ge-8 .
+\]
+Again \(j>y\) is nonnegative. For fixed \(E\), and fixed genuine \(T,z\) positions and mutual order relative to \(E\) before adding the first-hole base, a late \(v\) may go between \(R\) and the first of \(T,z\), or between \(T\) and \(z\) only when \(T\) is first-hole and precedes \(z\). There is no third position: \(v\) is before all true outside points (and \(v<z\)). Either case leaves all eight early-\(v\) prefixes available. Thus the whole first-hole group at these fixed \(T,z\) choices has score \(C/3\ge20-2\cdot10=0\). The genuine choice \(z\prec T\) with both in the first hole is always present (they are incomparable, \(R\) first, and no exterior point is yet present). There is then only one late-\(v\) position, so its whole first-hole group contributes at least \(20-10>0\).
+
+For a later \(R\) hole, \(v\) is forced into the very first hole by the entire exterior. At fixed actual \(u\) hole, the base means of \((n,m,nm)\) are at least \((13/4,1,13/4)\) coordinatewise: if \(u\) lies first, in the first later \(R\) hole the eight base orders give \((\#, \sum n,\sum m,\sum nm)=(8,26,19,63)\); if \(u\) is late the three first-slot orders give at least \((3,11,3,11)\). Increasing the \(R\) position only increases available early slots, and the minimum already uses the true \(u\) slot. Now \(y\le5\). For fixed actual \(j\), apply (A.2) to the common late lengths and take these means; four times the respective lower bounds are
+\[
+21+13j+4j(j-5)\ge18,\qquad
+17+13j+4(j-1)(j-6)\ge27.
+\]
+Or, if \(j>y\), use the positive \(nm+m\). No sign check over exterior lengths is used. Combining these disjoint genuine groups with the strictly positive first-hole group proves \(C(E)>0\) for each original \(E\). Summing by original word counts proves the two r3 entries with the fixed reverse score above.
+
+### A.3. Genuine limits of simpler price choices
+
+Use head \(p,47\) and append the same five absolute complete masks \((303,815,1839,3903,8063)\) with \(p=39\) or \(55\). In the latter exactly the true edge \(W<T\) is added, with no changes to the remaining complete masks. Both models are true width four, D9 and strict \(b\)-minority. Independent true-ideal counts using (A.1)'s original statistic (not conditioned probabilities) give:
+
+| \(p\) | \(Z\) | \(N(ba)\) | \(N(TS)\) | \(N(Sz)\) | Old \(TS+Sz\) score | \(C\) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 39 | 6064 | 1806 | 2286 | 2011 | 763 | 2655 |
+| 55 | 4309 | 1311 | 1207 | 1447 | −656 | 1458 |
+
+The addition of \(W<T\) removes 1755 true original words, of which 1079 and 564 meet \(TS,Sz\) respectively. The deleted subfamily's original two-term score is \(3(1079+564)-2\cdot1755=1419\), exactly the old-price loss. This does not make the original phase-4 proof invalid: it obstructs reusing that price for the new head.
+
+There is also a boundary to using only directions shared by **all three** r1/r2/r3 references. For \(p=55,z=47\) append absolute masks \((47,559,1583,3631,8063)\), giving a true width-four D9 model with \(Z=22540,N(ba)=6830\). In physical-direction order
+\[
+(10,21,31,32,42,43,45,53,63,64,65,73,76,84),
+\]
+the fourteen genuine common reverse directions have centered scores
+\[
+(-2050,-1210,-8260,-475,-14425,-6685,-10,-1420,
+  -14980,-400,-11665,-21370,-4270,-7285).
+\]
+All fourteen **are legal** but negative, so no nonzero nonnegative combination supported only on the shared directions can certify all three references on this domain. For \(p=39\) one more common direction is \(74=TW\); in \(p=55\) its opposite is a true relation, so it cannot be migrated as a scoring comparison. The different final reference orders are genuinely relevant; this is a scoring obstruction, not a counterexample to the conjecture.
+
+The old seven-row replay is retained unchanged as historical exact evidence. The two r3 proofs above do not need cutoff-vector signs, but the shared 4,032 and 5,605 parameter families are not declared wholly retired for the other rows.
