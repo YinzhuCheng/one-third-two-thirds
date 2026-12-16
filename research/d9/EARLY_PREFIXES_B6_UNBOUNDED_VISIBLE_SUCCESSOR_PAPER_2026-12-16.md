@@ -1706,3 +1706,59 @@ Static replay of the frozen \((t,m,D)\) tuples, without execution of the origina
 | \(t=2,m=8\), true skipped label | 300 | 1 |
 
 For the first six rows of the table the zero-based static filter is \(m\in\{6,7,8\},\ D[3]=1,\ D[2]\mathbin{\&}1\ne0,\ D[4]\mathbin{\&}8\ne0\). For the last row it is \(m=8,\ |D|\ge6,\ D[4]=1,\ D[5]\mathbin{\&}16\ne0\); interpret its indices through the actual skip rule first. These identities are candidate scope, **not** a final anti-join to the accepted set. Original entrance, A.6, and the specified A.9/caps bounds remain premises. Under separate source review, this paper mechanism can replace local integer signs for a matched original terminal, not the upstream arguments. Until that review and formal acceptance are complete, unrestricted-local B.6 remains 245/831; the D9-limited and native records are unchanged.
+
+## 22. Deleting the whole releasing chain: 19 paper terminal replacements
+
+Use the original B.6 strict mean-rank labels and \(q_0=0.333334\). In the genuinely split-anchor opening \(D(3)=\{1\}\), \(D(4)=\{2\}\), the single deletion of 4 may leave a bottom word \(1\prec3\prec2\). In that bottom word there are **zero** valid slots for \(4\prec3\). The replacement is to remove the true releasing chain and restore it with its complete multiplicity, not to borrow the missing early slot.
+
+### Two deletions: nine original split-anchor rows and two further rows
+
+Let \(s\) be a true minimum, \(D(d)=\{s\}\), \(d<z\), and let \(a\notin\{s,d\}\). Delete \(s,d\), fix the complete true bottom word, and write \(A\le B\) for the first remaining successor positions for \(s,d\). (The deleted labels do not enter these cutoffs, and every remaining \(d\)-successor is also an \(s\)-successor.) Recover \(d\) in the hole just before the \(j\)-th bottom label for \(j=1,\ldots,B\). Then exactly \(\min(j,A)\) slots restore \(s\). Thus the actual weight of this bottom word is \(W/e(P)\), where
+\[
+W=\sum_{j=1}^{B}\min(j,A)\le B(B+1)/2.
+\]
+For every \(j\) the first available slot of \(s\) puts it first in the whole word and hits \(s\prec a\). The conditional fraction is therefore at least \(B/W\ge2/(B+1)\). Both removed labels precede the first actual successor of \(d\) in the bottom word, so every restored word has \(f(z)\ge B+2\). Taking the original weighted mean, Jensen's inequality gives
+\[
+\Pr(s\prec a)\ge2\,\mathbb E[(B+1)^{-1}]
+ \ge 2/(\mathbb EB+1)\ge2/(h_z-1).
+\]
+This holds even when \(a\) is not minimal or \(z\) is not the earliest \(d\)-successor.
+
+For L655–657, L724–726 and L797–799, take \(s,d,z,a=2,4,5,1\). The original A.6 bound on \(2\prec1\) alone gives \(h_5\ge1+2/q_0=6.999988000024\ldots>6.8\), against A.9; the other two adjacent inversions and the actual \(D(3)\) are not needed for this lower bound. For L687/L688 take \(2,5,6,1\). The same lower bound now holds on \(h_6\); the original \(\texttt{caps}\) input at \(m=7\) gives \(h_6\le0.68(9.8)-0.160=6.504\) after weakening \(d_*\) to 1. Dummy-bottom encoding here is not a real extension label.
+
+As a local boundary, the complete masks \((0,0,1,3,11,5,5)\) give an additional actual predecessor of 4. The true recurrence gives \(Z=60\), \(\sum f_{1,2,3,4,5}=(80,130,180,260,370)\) componentwise, and hits \((N(2\prec1),N(3\prec2),N(4\prec3))=(20,20,16)\). Thus the displayed directions and \(h_5<6.8\) can coexist if the single-predecessor hypothesis is dropped. Two other labels precede 5 in the means; this is not a counterexample to the original complete author entrance.
+
+### L772: retain the real sixth label, including a possible predecessor
+
+L772 displays the same six masks as L687 but uses \(m=8\)'s \(\texttt{skip}\) encoding, giving actual labels \(1,2,3,4,5,7\). There is always a true \(2<5<7\); \(D(5)=\{2\}\), since a label of later mean rank cannot be its true predecessor. The unprinted actual label 6 stays in the complete bottom word throughout. Work with the original [caps and label convention](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L26-L59).
+
+If the unprinted 6 is also a true predecessor of 7, the actual \(d_*=\lvert D(7)\rvert\ge3\) in the author's cap derivation. Its second expression gives
+\[
+h_7\le (4/5)(10.37/1.092-5/6)<6.931 .
+\]
+The two-deletion bound \(h_7\ge1+2/q_0>6.99998\) suffices in that case. This uses the true extra predecessor to strengthen the original cap, not a frozen assumption about its position.
+
+If \(D(7)=\{2,5\}\) exactly, apply the following three-deletion argument to \(s,d,z=2,5,7\) and \(a=1\). Delete the three, fix a complete true bottom word and let \(A\le B\le C\) be their first remaining successor positions, using the word-length-plus-one sentinel for absent successors. Place \(z\) at the \(j\)-th hole, \(1\le j\le C\); then \(d\) has \(b=\min(j,B)\) possible holes and \(s\) has \(\min(i,A)\) slots for the \(i\)-th such placement. The actual recovery count is \(W_j=\sum_{i=1}^b\min(i,A)\le b(b+1)/2\), with at least \(b\) hits of \(s\prec a\) from its first slot. Every recovery has \(f(z)=j+2\). The sum of \(f(z)+20[s\prec a]-14\) in this batch is therefore at least \((j-12)W_j+20b\), positive when \(j\ge12\). For \(j\le11\) replacing \(W_j\) by its upper bound gives a lower bound. If \(L=\min(C,11)\le B\), its first \(L\) terms sum to
+\[
+\frac{L(L+1)}{24}(3L^2-41L+146)>0
+\]
+by discriminant \(-71\). If \(L>B\), the sum through \(B\) is positive by the same formula, and the first subsequent term is \(B[2+(B-5)^2/2]>0\); remaining terms increase. Summing with the true original multiplicities gives \(h_7+20\Pr(2\prec1)>14\), hence \(h_7>7.33332>7.184\) under the original inputs. The omitted display label 6 was never deleted in either branch.
+
+### Seven terminals at \(m=4\): the actual minimal-label cutoff
+
+Here the true minima are \(1,2,4\), \(D(3)=\{1\}\), and \(D(5)=\{s\}\) for \(s=1\) or \(2\), with \(5<6\). Let \(T_v,S_v\) be the positions of the last true predecessor and first true successor of \(v\) in a *restored* original word, using 0 and \(|P|+1\) as the empty-set sentinels. The uniform true interval between those endpoints gives \(\mathbb E S_v=2h_v-\mathbb E T_v\), as in the [author's insertion identity](https://hexagonmath.org/api/v1/works/2612.02085v1/source?path=balancev2.tex#L98). Consequently \(h_5\ge2h_s,\ h_6\ge2h_5-h_s\ge(3/2)h_5\).
+
+Delete \(y=4\) and put \(x=3\). On a true bottom word let \(K\) be the actual first \(y\)-successor position (or its real end sentinel), and let \(I=[2\prec x]\). The true bottom rank of \(x\) is at least \(2+I\), hence \(p_\rho=\Pr(y\prec x\mid\rho)\ge\min(1,(2+I)/K)\). For all positive integers \(K\),
+\[
+K+24p_\rho\ \ge\ 69/5+(16/5)I .
+\]
+In the truncated cases the value is at least 25. In the untruncated cases the inequalities follow from
+\[
+K+48/K-97/7=(K-7)(7K-48)/(7K)\ge0,\qquad
+K+72/K-17=(K-8)(K-9)/K\ge0
+\]
+respectively, with \(97/7>69/5\). This argument has no degree bound and no assumption \(K\le10\). With bottom-word weight \(K/e(P)\), the author bounds \(\mathbb EI\ge1-q_0,\ \mathbb E p_\rho\le q_0\) yield \(\mathbb EK\ge17-27.2q_0\). Uniform recovery of a true minimum gives \(h_4=(1+\mathbb EK)/2\ge4.4666576\). Because 4 is a true minimum, its author's waiting parameter is \(w_4=h_4\). The [author's adjacent-rank gap](https://hexagonmath.org/api/v1/works/2612.02085v1/source?path=balancev2.tex#L154) gives \(h_5\ge1.0938h_4+0.44\ge1.092h_4+0.43\). Then \(h_6\ge7.9613851488>7.8\) against A.9. The seventh and later labels play no special role.
+
+### Frozen source identity and dependencies
+
+From the [original frozen terminal list](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), these are the 19 distinct original \((t,m,D)\) keys: L655–657/L724–726/L797–799 (nine), L687–688 (two), L772 (one), and L444–447/L463–465 (seven). The companion \(m=4\) lines 448–451 and 466–468 were already within the earlier displayed-successor intake and are not re-added. The new proof replaces these local signs without a finite cutoff chart, retaining the original bounds on inversions and ranks where explicitly used. It neither proves a general \(k\)-chain inequality nor changes the D9-limited paper proof or either native width denominator.
