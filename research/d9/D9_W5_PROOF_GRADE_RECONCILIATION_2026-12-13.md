@@ -1681,3 +1681,13 @@ The 702 six have separate normalized/complete group digests `8fffbdb660770d69351
 Exact current transfer: **12 F → P keys / 12 original aliases, W5 only**. Each of these exact keys stops relying on its corresponding old finite proof. Other uses of the shared 702/834 checks are unchanged; neither a shared shape count nor the total retired parameter count is inferred here. No change to the accepted proof union, original denominators or W4.
 
 **Current exact grades:** paper **128,888 / 129,695 (99.37777%)**, 231,692 aliases; structured finite **422 / 559**; unclassified **385 / 515**; total non-paper **807 / 1,074**. Accepted proof union **129,310 / 129,695 (99.70315%)**, 232,251 aliases. Denominator unchanged.
+
+## The final cid4 phase-6 r4 unit score: one exact paper upgrade
+
+Exact original phase 6 / mode 0 cid4/r4, one original alias with literal \(\texttt{012358467}\), physical masks \((0,0,1,1,3,7,7,55,47)\), colex \([[13,1]]\), and normalized key \([6,[0,1,2,3,6,4,7,8],[0,0,1,1,7,31,3,7,87],0]\). Tagged / complete original alias SHA-256 `b585bc841f1721fd99eee598733dcd56d499c9f9b14971b390485ea2e9bc941f` / `ff4340dd216aec054533e9e58b9f2a46606fc4bf25cc0d723871e35a094bfdfb`. The independent source audit confirms this exact singleton in the current F grade in both widths, distinct from phase-4 cid4/r4 and the same-literal phase-6 cid3/r4.
+
+[Appendix E of the original cid4 proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6b22b2b82c0787462dd06cbbe4cd3cec6860db45/research/d9/D9_LATER_PHASE_CID4_ORIGINAL_PRICE_FINITE_2026-12-16.md#L605-L613), proof blob `b2f98ba0e1262aa201d65f48abd2ea94c4f10989\), keeps the exact fixed unit \(\delta(Wz)\). Early \(T\prec v\) scores +2 per word; on \(v\prec T\) add that true relation, remove \(T\) from the head, and partition the original law by its actual exterior position for the signed true eight-point 47 proof. No conditional minority, new canonical entrance, or equal weighting of the resulting words is needed.
+
+**Exact transfer: 1 F→P / 1 original alias** in this width. Only the old **5,605** checks of this remaining score (original minimum 823) cease to carry it; the prior six transfers are not counted again. Accepted proof union, U, and denominators are unchanged.
+
+**Current exact grades:** paper **128,889 / 129,695 (99.37854%)**, 231,693 aliases; structured finite **421 / 558**; unclassified **385 / 515**; total non-paper **806 / 1,073**. Accepted proof union **129,310 / 129,695 (99.70315%)**, 232,251 aliases. Denominator unchanged.
