@@ -2076,3 +2076,66 @@ The 15 root trees have respectively \(6,12,2,10,14,5,3,2,2,3,1,1,1,1,1\) termina
 ### Boundary outside these four keys
 
 The same seven single-coordinate caps (adding \([6\prec5]\)) cannot yield a common nonnegative linear separation for all L72/L104 continuations. Six true exterior chains, each with predecessor masks given by its listed cumulative head support plus all earlier exterior bits, suffice. For L72 use \((3,3,11,11,47)\), \((3,3,3,11,47)\), \((3,3,3,11,15)\), \((3,3,15,15,15)\), each once. For L104 use \((11,11)\) with weight 19 and \((11,11,11)\) with weight 2. Their joint integer evidence is \(Z=5601\), four comparison hits \((1854,1863,1852,1863)\) (all strictly below \(Z/3\)), and rank sums \((29070,37263,43610)\) (below the three original caps). This mixes original models only to prove a separation obstruction; it is not a single poset, is not a counterexample to the conjecture, and adds no coverage. No total number of retired old checks is known for these four rows.
+
+## 28. Three common-predecessor terminals: one shared cutoff and a structural price correction
+
+The [frozen author rows](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L72-L104) are three distinct \((t,m)=(2,3)\) keys, L72 \((0,1,0,3,3,7)\), L102 \((0,1,0,3,3,23)\), and L104 \((0,1,0,3,3,31)\); they are disjoint from the preceding 324. In order \(a,x,y,b,c,z\), the only minima are \(a,y\) and the true masks mean \(D(x)=\{a\}, D(b)=D(c)=\{a,x\}\). The three variants of \(z\) wait additionally, beyond \(\{a,x,y\}\), for neither child, for \(c\), or for both. Put \(P=[y\prec x],Q=[b\prec y],R=[c\prec b],T=[z\prec c]\) in the uniform full original law. The 24/14/10 bare-head deadline orders (48 total), or the corresponding raw order-pair loops 576/196/100, are structural source counts, not old verification sign calls.
+
+### First reduce to the suffix after \(x\), without changing the weights of any restored word
+
+Fix an actual complete exterior order and split by the number of its points arriving before \(x\). A group forcing \(y\prec x\) is individually positive for either of the scores below. Otherwise that early exterior prefix cannot require any core point but \(a\): \(b,c,z\) wait for \(x\), and waiting for \(y\) would force the excluded comparison. If nonempty, its first letter truly waits for \(a\), since it is not minimal and no earlier exterior point is available; the rest of the prefix follows it in the fixed exterior order. Set this actual prefix aside and constrain the remaining outside labels to follow \(x\), producing exactly the chosen group's suffixes.
+
+For a reduced return with \(x\prec y\), reinstall the early exterior prefix between \(a,x\), in its given order. For \(y\prec x\), retain the two basic arrangements with \(y\) before \(a\), or immediately after \(a\) before the restored exterior prefix. Those keep the same core comparisons and only increase the scored ranks \(f_b,f_c,f_z\). Every extra interleaving also has \(y\prec x\) and is individually positive. This argument preserves multiplicity after reinstallation; it does not replace the full law by a conditional majority estimate.
+
+### L102/L104: both lower bounds use the same real cutoff
+
+For \(c<z\) we prove \(28\Pr(P)+16\Pr(Q)+12\Pr(R)+h_z>26.5\), contrary to \(56q_0+7.8=26.466704\) from the original A.6 comparisons and A.9 rank cap. Work in the reduced set above, delete \(y,b,c,z\), and fix a real bottom word starting with \(a,x\). In the group with both \(b,c\prec z\), fix the genuine hole \(j\ge3\) of \(z\); then \(f_z=j+3\). Let \(B,C\) be the respective true \(b,c\) cutoffs clipped at \(j\), and \(A\) the similarly clipped \(y\) cutoff. We use conditional probabilities \(p,q,r\) for \(P,Q,R\) in this fixed group.
+
+At \(b,c\) holes \(i,k\), the number of \(y\) recoveries is exactly \(A+[i\le A]+[k\le A]\), for each actual order including both same-hole orders. This is symmetric in \(i,k\). If \(C\le B\), all returns outside the common square favor \(c\prec b\), while the square splits equally. If \(B\le C\), the \((B-2)(B-1)\) placements in the common square split equally; its two marginal hole laws are uniform on \(3,\ldots,B\), including the two same-hole orders in the multiplicities. Its mean \(y\) recovery count is at least that of the \((B-2)(C-B)\) outside placements, which have the same \(b\) marginal but later \(c\) holes. Hence in both cases
+\[
+ r\ge\frac{B-1}{2(j-1)}.
+\]
+No swap of complete successor sets is assumed.
+
+In the very same group delete \(b\) once more and let \(s\) be the rank of \(y\) in the reduced word. The \(b\)-holes start at 3 and number \(L\le B\): at most \(B-2\) bottom holes and at most one extra each from the already inserted \(c,y\) (with \(z\) still serving as the boundary). For \(s>2\), the actual \(b\prec y\) fraction is \(q_\rho=\min(1,(s-2)/L)\). If \(q_\rho<1\), the mean \((f_y-2)_+\) is \(s-2+q_\rho\le(B+1)q_\rho\). If \(q_\rho=1\) the truncated bound is immediate, and if \(s\le2\) the truncated statistic vanishes. Thus \(q\ge \mathbb E\min(1,(f_y-2)_+/(B+1))\) on the original weighted group.
+
+Now instead delete \(y\) from the group, retaining both \(b,c\), with \(K\ge2\) real initial \(y\)-holes in each projection. Exactly the first two hit \(y\prec x\); \(x\) is second on that projection. Taking \(t=B+1\), the same weighted group has a \(28p+16q\) lower bound from
+\[
+\frac{56}{K}+\frac{16}{K}\sum_{s=1}^K\min(1,(s-2)_+/t).
+\]
+For \(K\le t+2\), this is \((56+16/t)/K+8K/t-24/t\), bounded below by \((8\sqrt{28t+8}-24)/t\). For \(K\ge t+2\) it is \(16+(32-8t)/K\), nondecreasing since \(t\ge4\), and agrees at the common endpoint. Thus both estimates apply with this one actual \(B\) and their original return weights.
+
+The full conditional lower bound is
+\[
+g(t)=\frac{8\sqrt{28t+8}-24}{t}+4+\sqrt{24(t-2)},\qquad t\ge4,
+\]
+using \(j+3+6(B-1)/(j-1)\ge4+\sqrt{24(B-1)}\). For verification, \(g'(t)>0\) follows from
+\[
+\sqrt6\,t^2/\sqrt{t-2}>4\sqrt{28t+8}+32/\sqrt{28t+8}-24.
+\]
+The left is at least \(\sqrt{6t}(t+1)\), and the right is less than \(4\sqrt{30t}-21\); after division by \(\sqrt t\) the sufficient inequality holds at \(4\) and its left derivative \(\sqrt6\) exceeds the right derivative, at most \(21/16\). Hence \(g(t)\ge g(4)=2\sqrt{120}-2+\sqrt{48}>26.83\). In L102 also \(z\prec b\) is legal; there \(c\prec z\prec b\), so \(R=1\). At actual hole \(j\), \(f_z=j+2\) and \(y\) has at most \(j+1\) holes, giving lower bound \(12+j+2+56/(j+1)\ge13+2\sqrt{56}>26.5\). L104 has no such branch. The two original terminals are therefore paper, without the following computational kernel.
+
+### L72 only: the remaining finite kernel with a genuine comparable-pair budget
+
+Set \(\eta=[c\not<z]\) in the actual poset. A.6 gives \(\Pr(T)\le q_0\eta\): when \(c<z\) both the event and its budget are zero. Use
+\[
+F=3000P+1660Q+1170R+850T+f_b+5f_c+100f_z-2764-283\eta .
+\]
+With the original A.6 and A.9, its upper bound is \(-0.862780\) on \(\eta=0\) and \(-0.528880\) on \(\eta=1\). This extra conditional coordinate is genuinely new relative to the previous section's fixed budgets: in the six-model obstruction only 4345 of the 5601 weighted words have \(\eta=1\), and \(1863-q_0(4345)=414.66377>0\). The same mixture's new score is \(270556>0\). This is a separation calculation on several distinct posets.
+
+To check the residual L72 case (\(\eta=1\)), reduce past \(x\) as above and use actual cumulative supports starting at mask 3. Omit the final mask 63 and embed each remaining support sequence into a maximal head-ideal chain, allowing zero block lengths. The twelve chains, ordered by increasing added label, are
+\[
+(3,7,15,31),(3,7,15,47),(3,7,23,31),(3,7,23,55),(3,7,39,47),(3,7,39,55),
+\]
+\[
+(3,11,15,31),(3,11,15,47),(3,11,27,31),(3,19,23,31),(3,19,23,55),(3,19,27,31).
+\]
+Use the exact state \((I,k)\) of §27 on each chain, with \((N,H)=(1,-3047)\) initially and score increments using \(\alpha=(0,0,0,1,5,100)\), \(\beta=(0,0,3000,1660,1170,850)\) on rank and the adjacent reverse indicators, respectively. Passing the next exterior point still requires its whole support. The fixed-order polynomial argument of §27 has here at most four nonconstant cumulative insertion coordinates (no exterior point is before both \(a,x\)), so total binomial degree is at most five after adding a rank term. The 126 vectors \(|b|\le5\) per chain recover the coefficients by the same multivariate forward differences.
+
+Use the two exact terminal checks of §27: all coefficients nonnegative with positive constant, or one selected axis carrying all negatives at degree one, with each supplying quadratic checked at its positive integer minimum and the other-index zero fiber strictly positive. The split substitutions are the same \(b_i=0\) and \(b_i=1+b'_i\). If no axis gives a terminal check, postpone the fourth axis whenever a negative coefficient involves any of the first three; minimize the total negative absolute mass of both children among the remaining candidate axes, breaking ties in source chain order. This reproduces the leaf counts
+\[
+6,7,3,3,65,4,9,9,9,3,15,3.
+\]
+The complete residual is \(12\cdot126=1512\) calibration positions, 136 leaves including 105 quadratic leaves and 158 integer minimum checks, depth at most 15. The minimum **whole leaf bound** is 2489; an auxiliary one-variable minimum can be 20. Alternative finite verification of L102/L104 is not a dependency of their two paper proofs and is not added to these figures.
+
+For the genuine uncovered case with \(z\) waiting only \(b\) among the two children, L89 itself has complete masks \((0,1,0,3,3,15,3)\), \(Z=64\), hits \((24,20,23,18)\), and rank sums \((282,332,412)\). Its score is \(-4456\), and dropping \(T\) and its corresponding budget still leaves \(-1644\). Since \(18<64q_0\), increasing only the coefficient of the centered conditional \(T\) cannot make it positive. This is a boundary of this price, not a full original-majority or no-balanced-pair example. It adds no source coverage. Only the three stated local author obligations are replaced; their old sign-call counts are not measured.
