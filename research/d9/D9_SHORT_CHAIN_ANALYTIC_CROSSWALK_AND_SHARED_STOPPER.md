@@ -825,3 +825,37 @@ Here \(P_a,D_a\) are evaluated only when \(V,W\ge1\). The independent recovery (
 For a declared \((A,B,U,V,W,C)\), use the six-head above, a true appended exterior chain of length the maximum cutoff, and let its \(i\)-th letter wait for exactly those head labels with \(h_X<i\) plus the preceding exterior. This generates the true cutoff \(0,0,0,1,3,5\), with \(Z=620\) and hits \((200,222,215,209)\), thus \(Q=58\). The noncanonical full model with complete masks \((0,0,1,1,1,2,34,7,143,399,927,1951)\) realizes that same fixed-word case and full \(Q=1372\), but without strict \(b\)-minority. The A=1 lower bound 270 is attained at \((1,0,1,1,1,0)\) in the same chain construction, with real first letter \(d\).
 
 If \(C=6\), a true complete model \((0,0,1,1,1,2,7,71,207,463,991,2015)\) has \(Z=1026\), \(N(ba)=308\), hits \((332,287,377,366)\), and \(Q=-18\); only the degree of \(c\) reaches 10, so this is outside D9. At \((A,B,U,V,W,C)=(1,0,1,7,170,0)\) the true chain model has \(Z=17410\), \(N(ba)=9710\), hits \((1925,3485,555,17246)\) and \(Q=-7\). This latter model is not strictly \(b\)-minority and only limits the stated unbounded mathematical extension.
+
+## A frontier test for the same two-leaf score with an arbitrary private ideal
+
+This is a mathematical extension of the [five-point same-hole proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/02cd1299c2a31689a4b41def40f2efc8ffb05e1e/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L580-L631), not another whole-key registration. Let \(P\) have exactly two minimal elements \(a,b\) and a genuine lower ideal \(H=(a,b,u,v,c)\) with complete masks \((0,0,1,1,2)\). In all of \(P\), suppose \(u,v\) are the only points whose full strict predecessor set is \(\{a\}\). There is no prescribed shape for the private ideal \(P\setminus(\{a\}\cup U(a))\). Write \(\nu(p)\) for the number of points incomparable with \(p\), and use the preceding five-point definitions of the actual last holes \(A,B,U,V,C\) for each fixed genuine exterior word \(E\).
+
+**Frontier lemma.** Each \(X\in P\setminus H\) lies strictly above at least one of \(b,u,v\). If \(b\nless X\), the only minimal element below \(X\) is \(a\). In \(\{Y:a<Y\le X\}\) choose a minimal \(Y\); all its proper predecessors lie above or equal to \(a\), since none lies above or equal to \(b\). Minimality gives \(D(Y)=\{a\}\), hence \(Y=u\) or \(v\). Since \(X\) is exterior, \(Y<X\). Conversely, any third point with \(D(X)=\{a\}\) is an exterior minimum and can start a genuine exterior word with no release by \(b,u,v\).
+
+Apply the lemma to the first exterior point (the empty word gives all last holes zero). Then \(\min(B,U,V)=0\). In particular, it is not necessary that the first exterior point wait for \(a\). If some exterior point occurs before \(a\) in a restoration, it cannot wait for \(u\) or \(v\), thus it waits for \(b\); such a word has \(b\prec a\) and contributes at least \(9-5=4\). The retained first-hole count is exactly the old one, including both actual orders at a shared hole. The three true head incomparabilities of each root give \(U\le\nu(u)-3,\ V\le\nu(v)-3\). With \(A\le U,V\) and \(B\le C\) from the true edges, the earlier proof applies exactly as written:
+\[
+\nu(u)\le11,\quad \nu(v)\le9
+\quad\Longrightarrow\quad
+Q_E=3\delta_E(ba)+\delta_E(ub)+\delta_E(vc)\ge6,\qquad
+\delta_E(ij)=3N_E(i\prec j)-Z_E.
+\]
+This is per genuine exterior word, with no additional width, degree, or original minority hypothesis. Summing all true restorations gives \(Q(P)\ge6\,|\mathcal L(P\setminus H)|>0\). It is a fixed score, not a conclusion that any one of its three comparisons is balanced.
+
+**Sharp budgets and necessity of the real frontier.** To realize the examples below, append a true chain of length \(\max(A,B,U,V,C)\). Exterior element \(e_i\), indexed from zero, waits for all preceding exterior points and for precisely the head labels whose cutoff is at most \(i\). These give complete predecessor masks, not descriptions for a projected law. Independent ideal counting gives:
+
+| Actual cutoffs \((A,B,U,V,C)\) | \(Z,N(ba),N(ub),N(vc)\) | \(Q_E\) | Boundary |
+| --- | --- | ---: | --- |
+| (0,2,0,6,2) | 144,44,60,50 | 6 | exact integer minimum; true width three, \(\nu(v)=9\) |
+| (0,2,0,7,2) | 159,49,66,50 | −6 | \(\nu(v)=10,\ \nu(u)=3\); only \(v\) is above degree nine |
+| (0,6,9,0,12) | 1244,176,336,1208 | −4 | \(\nu(u)=12,\ \nu(v)=3\); \(c\) has degree 15, so not a D9 counterexample |
+| (0,2,1,4,2) | 228,68,72,100 | −12 | true width four and D9, but \(e_0\) has \(D(e_0)=\{a\}\), an actual third leaf |
+
+In the first example the same exterior word's three actual \(c\)-hole subtotals are \(17,-9,-2\); the early subtotal must be kept with the other two.
+
+**The margin is an integer margin, not a uniform probability gap.** When \(A=V=0,\ B\le U,\ C\ge U\), increase \(C\) by one, holding the other cutoffs fixed; in the actual chain construction this appends a new exterior point that still does not wait for \(c\). For the new \(c\)-hole \(j=C+1\), equation (M6.1) gives \(3U+11\) for \(b\)-hole zero, and (M6.2) gives \(3i-2U\) for each actual \(1\le i\le B\). Thus
+\[
+\Delta_C Q_E=3U+11+\frac{3B(B+1)}2-2UB.
+\]
+Take \(U=8,B=5,C\ge8\). The slope is zero. At \(C=8\) the complete counts are \((708,120,168,675)\). Each new \(c\)-hole has \(32\) words for \(i=0\) (the two first-hole orders with \(10+22\) recoveries), \(11\) words for each \(i=1,\ldots,5\), and \(10\) new \(b\prec a\) hits. Consequently \(Z=87C+12,\ N(ba)=10C+40,\ Q_E=69\), and \(Q_E/Z\to0\) even though the true \(b\) minority is strict. Here only the theorem's two stated leaf budgets are imposed.
+
+**Use at the older two-chain entrance, without a new rating.** The [published description of that source gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f6a82b74b858427f6bd7a712fc1e3003bf3de430/research/d9/D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md#L5-L9) has complete private side \(b<c\) and the two real \(a\)-only leaves. Therefore \(A=0\), and D9 gives \(U,V,C\le6\) with \(B\le C\); the frontier lemma gives the zero in \(B,U,V\). Its 616 conservative parameter positions split as \(7^3+(1+\cdots+6)(7^2-6^2)=343+273\), all within the signed five-point inequality. This only shows mathematical reuse for the stated gate. The 616 bank's exact original-script attachment and operational status are separate from the M6/r1 1,624 domain; neither is re-registered or counted here.
