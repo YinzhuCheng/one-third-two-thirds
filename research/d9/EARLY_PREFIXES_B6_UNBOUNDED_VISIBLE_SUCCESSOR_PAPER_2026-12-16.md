@@ -868,3 +868,209 @@ N=4912+402(k-8),\qquad \sum V=152268+11460(k-8),
 \quad \sum Q=44188-1392(k-8).
 \]
 理由是删 \(c\) 后每枚新增支持 47 的外点已经等待另外五头，故在真实末段只为 \(c\) 增加一孔，且该孔的比较及 \(z\) 真秩不变。从 \(k=40\) 起分数为负。第二反控仍有 \(x<b\)，故失败并不只来自去掉该真边。两反控否定的是无附加首放行条件的评分命题，不满足作者全部原入口（例如第五、六实名的均秩并非该方向）。因此原两行的 §10 证明和不限度数 **209/831** 不变；D9 限定域、其它 105 候选和现役目录均不改。
+
+## 12. 五个不限度数原行：两个迟到秩和一个结构化有限替代
+
+本节仅替换作者 B.6 的五个局部整数证书。保持三个真实极小元、实际均秩编号、A.6 的逆序上界及 A.9 的绝对秩位移上界，不限制宽度或不可比度。作者 [冻结 JSONL](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L341-L364)（blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`）中，下列五个**完整**原键皆为 \((t,m)=(3,3)\)。六点按 \(a,x,y,b,c,z\) 命名，全部为真理想，掩码最低位表示 \(a\)。
+
+| 原行 | 完整前驱掩码 | 真释放 |
+| ---: | --- | --- |
+| 341 | \(0,0,0,1,1,6\) | \(c\) 等 \(a\)；\(z\) 等 \(x,y\) |
+| 342 | \(0,0,0,1,1,7\) | \(c\) 等 \(a\)；\(z\) 等 \(a,x,y\) |
+| 360 | \(0,0,0,1,2,6\) | \(c\) 等 \(x\)；\(z\) 等 \(x,y\) |
+| 361 | \(0,0,0,1,2,7\) | \(c\) 等 \(x\)；\(z\) 等 \(a,x,y\) |
+| 364 | \(0,0,0,1,2,13\) | \(c\) 等 \(x\)；\(z\) 等 \(a,y,b\) |
+
+静态读全 831 行验证 \((t,m,D)\) 皆互异；本五条与 §5 的 193、§8 的六条、§9 的八条和 §10 的二条零交。特别是 L364 的 \(b<z\) 是真前驱，而 \(z\prec x\) 可发生。未使用其它 105 候选。
+
+### 原评分与真实外词的二项式系数
+
+在每条原词上取
+\[
+Q=3f_z+2f_b+f_c+106[y\prec x]+73[x\prec a]+61[b\prec y]+30[c\prec b]+15[z\prec c]-137.
+\tag{12.1}
+\]
+证明每条固定完整真外词的全部恢复之 \(\sum Q>0\)。由于 [作者 A.6](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L215-L217) 给这五个实际均秩逆向概率至多 \(q_0=0.333334\)，而 [A.9](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292) 蕴含所用的 \(h_i\le i+1.8\)，原入口将给
+\(\mathbb E Q\le3(7.8)+2(5.8)+6.8+285q_0-137=-0.19981\)，矛盾。这里不借用额外的 \(h_y\) 下界。
+
+固定外词实名次序后，用此前真要求的累计并集代替本外标的核心支持，不改变任何补全。因三个极小元都在核心，首枚外点的真实核心支持非空。每个累计支持是真核心理想，逐个按包含非减；支撑 63 的整段尾词只能在六点齐备后出现，不移动核心原秩，可剥离。于是每条固定外词对应不同非空真支持的一条链及各自的任意真实非负长度；不是把不同外词作等权。
+
+在核心理想 \(I\) 上保留状态 \((N_I,S_I)\)。核心一步 \(U\) 真实追加一枚可用实名 \(j\)，秩权 \(\alpha=(0,0,0,2,1,3)\)，增分
+\[
+R(I,j)=\alpha_j(|I|+1)+\sum_{(v,j,w)}w[v\in I],
+\]
+比较三元组就是 (12.1) 的五个方向。更新 \((N,S)\mapsto(N,S+NR(I,j))\) 并在同一新理想相加。\(T=1+U+\cdots+U^6\)。在当前理想处经过一个真实外标，把余下核心名字的实际秩加一，故
+\(L(N,S)=(0,N(2[b\notin I]+[c\notin I]+3[z\notin I]))\)。
+\(P_m\) 只留含真支持 \(m\) 的状态，则一个外标的真算子是 \(B_m=(1+L)P_mT\)。起始为空理想的 \((1,-137)\)，最后施加 \(T\) 再取全理想的得分；这恰为真实整数分和。特别可经过连续外标而不新添核心，每个同孔实名次序已由 \(U\) 逐步区分。
+
+对各段用 \(\binom{n}{a}\) 展开 \(B_m^n=(1+(B_m-1))^n\)；保留不同支持段的实际先后，不交换算子。混差系数中可从**晚到早**以 \(D_m=(U+L)P_mT\) 替换 \(B_m-1\)。确实
+\[
+B_m-1-D_m=-(1-U)(1-P_m)T.
+\]
+若紧随的较晚非零差分支持为 \(n\supseteq m\)，它已经替换成 \(D_n\)，而
+\[
+D_n(1-U)(1-P_m)T=(U+L)P_n(1-P_m)T=0.
+\]
+若无任何更晚差分，终读向量 \(e_{63}T(1-U)=e_{63}\) 又直接消掉该余项。故对每条真实链
+\[
+S(\boldsymbol n)=\sum_{\boldsymbol a} A_{\boldsymbol a}\prod_m\binom{n_m}{a_m},
+\]
+其中 \(A\) 按真实顺序连续施加 \(D_m\)。这些系数的 \(N\) 分量非负；每取 \(U\) 消耗一枚核心实名，取 \(L\) 后 \(N=0\) 不可再增一次伸长项，故次数至多七。这个替代针对最终分和，**不**声称 \(B_m-1=D_m\) 作为算子相等。
+
+### 保锥、真实长度分流与承重数
+
+令 \(F(I)\) 是从 \(I\) 开始的最小裸后缀增分，递推 \(F(63)=0,\ F(I)=\min_j(R(I,j)+F(I+j))\)。若每个 \(I\) 有 \(S_I+N_IF(I)\ge0\)，则 \(U\) 保持这一不等式（按 \(F\) 定义），\(P_m\) 仅把某些分量置零，\(L\) 输出 \(N'=0,S'\ge0\)，因此 \(T,D_m\) 与最后读出也保持。可安全整支停止：真实供体系数需要时仍由算子计算，不把已停止的系数置零。按这一规则需展开的支持串数和原负系数如下，第 5 次起无须展开。
+
+| 原行 | 0 次 | 1 次 | 2 次 | 3 次 | 4 次 | 原负系数 |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 341 | 1 | 12 | 38 | 28 | 6 | 26 |
+| 342 | 1 | 14 | 40 | 29 | 6 | 31 |
+| 360 | 1 | 11 | 28 | 22 | 4 | 13 |
+| 361 | 1 | 13 | 28 | 22 | 4 | 17 |
+| 364 | 1 | 10 | 25 | 19 | 1 | 12 |
+
+若一个剩余变量 \(n_j\) 为零，删掉含 \(j\) 的指标；若为正，令 \(n_j=1+u_j\)。真实出现了 \(j\)，所有与其不可比的非空支持长度必为零。在新相容链上的指标 \(p\) 由 Pascal 恒等式给新系数 \(A_p+A_{p+j}\)，其中 \(p+j\) 是插入一枚同名指标（若先前已经平移过，也按重数保留）。因此潜在新负指标只来自本轮负指标本身及从它删掉一枚 \(j\)；每次正分支保留真实全相容性。下列可执行验证器同时给出五棵证书树。左支为长度零，右支为正，星号处要求全部余系数非负、常数严格正。
+
+| 原行 | 叶 | Pascal 判号 | 树查询不同系数 | 全流程不同系数串 | 最小叶常数 |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 341 | 12 | 82 | 104 | 147 | 413 |
+| 342 | 14 | 100 | 127 | 169 | 67 |
+| 360 | 5 | 38 | 63 | 97 | 645 |
+| 361 | 7 | 52 | 78 | 109 | 265 |
+| 364 | 4 | 29 | 49 | 75 | 128 |
+| 合计 | 42 | 301 | 421 | 597 | — |
+
+「树查询」包括叶常数、被检验的负源及需恢复的正供体，不与全流程再相加。单独用原绝对秩逐次恢复并以 589 个真实长度输入复得上述 421 个查询值，只是独立对照。因为叶处各项的非负整值 binomial 基函数保持非负，精确常数提供严格正号；只有这五个指定原终端的旧局部证书可以撤换，新的小整数核仍承重。
+
+### 自包含六点核
+
+```python
+import re
+
+DATA = [
+    # row, complete head, tree, leaf count, Pascal checks, tree reads, combined, min
+    (341, (0,0,0,1,1,6),
+     "3(19(11(9(*,*),27(*,*)),19(*,19(*,*))),1(11(27(*,*),*),3(*,*)))",
+     (12,82,104,147,413)),
+    (342, (0,0,0,1,1,7),
+     "3(19(11(1(9(*,*),*),27(*,*)),19(*,19(*,*))),47(15(11(27(*,*),*),*),11(*,*)))",
+     (14,100,127,169,67)),
+    (360, (0,0,0,1,2,6), "3(27(*,*),1(*,3(*,*)))", (5,38,63,97,645)),
+    (361, (0,0,0,1,2,7), "3(27(1(*,*),*),1(47(*,*),47(*,*)))", (7,52,78,109,265)),
+    (364, (0,0,0,1,2,13), "3(27(*,*),1(*,*))", (4,29,49,75,128)),
+]
+
+def verify(M, syntax):
+    alpha = (0,0,0,2,1,3)
+    pairs = ((2,1,106),(1,0,73),(3,2,61),(4,3,30),(5,4,15))
+    ideals = [I for I in range(64)
+              if all(not (I>>j&1) or (I&m)==m for j,m in enumerate(M))]
+    js = {I:[j for j,m in enumerate(M) if not (I>>j&1) and (I&m)==m]
+          for I in ideals}
+    def reward(I,j):
+        return alpha[j]*(I.bit_count()+1)+sum(w for x,y,w in pairs if y==j and I>>x&1)
+    def blank(): return [(0,0)]*64
+    def plus(u,v): return [(n+a,s+b) for (n,s),(a,b) in zip(u,v)]
+    def U(v):
+        w=blank()
+        for I in ideals:
+            n,s=v[I]
+            for j in js[I]:
+                K=I|(1<<j)
+                a,b=w[K]
+                w[K]=(a+n,b+s+n*reward(I,j))
+        return w
+    def T(v):
+        y=v
+        for _ in range(6):
+            v=U(v)
+            y=plus(y,v)
+        return y
+    def D(v,m):
+        w=[p if (I&m)==m else (0,0) for I,p in enumerate(T(v))]
+        return plus(U(w),[(0,n*sum(a for j,a in enumerate(alpha) if not I>>j&1))
+                         for I,(n,s) in enumerate(w)])
+    F={63:0}
+    for I in reversed(ideals[:-1]):
+        F[I]=min(reward(I,j)+F[I|(1<<j)] for j in js[I])
+    def safe(v): return all(v[I][1]+v[I][0]*F[I]>=0 for I in ideals)
+    def finish(v): return T(v)[63][1]
+    start=blank()
+    start[0]=(1,-137)
+    supports=ideals[1:-1]
+    raw={}
+    bad=set()
+    def collect(p,v):
+        if safe(v):
+            return
+        c=finish(v)
+        raw[p]=c
+        if c<0:
+            bad.add(p)
+        assert len(p)<7
+        for m in supports:
+            if not p or (m&p[-1])==p[-1]:
+                collect(p+(m,),D(v,m))
+    collect((),start)
+    reads=set()
+    def original(p):
+        p=tuple(sorted(p))
+        reads.add(p)
+        if p not in raw:
+            assert all((j&i)==i for i,j in zip(p,p[1:]))
+            v=start
+            for m in p:
+                v=D(v,m)
+            raw[p]=finish(v)
+        return raw[p]
+    def coef(p,sh):
+        if not sh:
+            return original(p)
+        return coef(p,sh[1:])+coef(p+(sh[0],),sh[1:])
+    ts=iter(re.findall(r"\d+|\*|[(),]",syntax))
+    def parse():
+        j=next(ts)
+        if j=="*":
+            return None
+        assert next(ts)=="("
+        left=parse()
+        assert next(ts)==","
+        right=parse()
+        assert next(ts)==")"
+        return int(j),left,right
+    tree=parse()
+    assert next(ts,None) is None
+    checks=0
+    leaves=[]
+    def audit(node,neg,sh,active):
+        nonlocal checks
+        if node is None:
+            assert not neg
+            c=coef((),sh)
+            assert c>0
+            leaves.append(c)
+            return
+        j,left,right=node
+        assert j in active
+        audit(left,{p for p in neg if j not in p},sh,active-{j})
+        active={m for m in active if (j&m) in (j,m)}
+        candidates=set()
+        for p in neg:
+            if set(p)<=active:
+                candidates.add(p)
+                if j in p:
+                    i=p.index(j)
+                    candidates.add(p[:i]+p[i+1:])
+        checks+=len(candidates)
+        sh=sh+(j,)
+        audit(right,{p for p in candidates if coef(p,sh)<0},sh,active)
+    audit(tree,bad,(),set(supports))
+    return len(leaves),checks,len(reads),len(raw),min(leaves)
+
+for row, M, syntax, wanted in DATA:
+    assert verify(M,syntax)==wanted
+```
+
+对 L342，两个真实外标的累计支持 \(3,11\) 给 \(Z=546,\sum Q=67\)，取到统一最小值。相反，不能简单放宽 \(c\) 的真实完整前驱：原 L378 的头 \((0,0,0,1,3,7)\)（加上 \(x<c\)），只加一枚外点、真支持 31，原 \(Z=82,\sum Q=-37\)，七个实名原秩和依次为 \(143,177,224,346,384,473,549\)。这是否定同一价格的直接迁移，不是全猜想或十二头另价猜想的反例。
+
+因此不限度数 B.6 原局部证书的替代为 **214/831＝209 纸笔＋5 结构化有限**。只撤指定五个终端原核；作者 A.6/A.9 等上游仍承重。D9 限定域的 831/831 纸笔、独立 105 候选和 D9 原目录不变。
