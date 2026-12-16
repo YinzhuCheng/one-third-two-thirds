@@ -859,3 +859,109 @@ In the first example the same exterior word's three actual \(c\)-hole subtotals 
 Take \(U=8,B=5,C\ge8\). The slope is zero. At \(C=8\) the complete counts are \((708,120,168,675)\). Each new \(c\)-hole has \(32\) words for \(i=0\) (the two first-hole orders with \(10+22\) recoveries), \(11\) words for each \(i=1,\ldots,5\), and \(10\) new \(b\prec a\) hits. Consequently \(Z=87C+12,\ N(ba)=10C+40,\ Q_E=69\), and \(Q_E/Z\to0\) even though the true \(b\) minority is strict. Here only the theorem's two stated leaf budgets are imposed.
 
 **Use at the older two-chain entrance, without a new rating.** The [published description of that source gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f6a82b74b858427f6bd7a712fc1e3003bf3de430/research/d9/D9_W4_FOUR_MARK_RELEASE_AND_TERMINAL_INSERTION_PAPER_2026-12-12.md#L5-L9) has complete private side \(b<c\) and the two real \(a\)-only leaves. Therefore \(A=0\), and D9 gives \(U,V,C\le6\) with \(B\le C\); the frontier lemma gives the zero in \(B,U,V\). Its 616 conservative parameter positions split as \(7^3+(1+\cdots+6)(7^2-6^2)=343+273\), all within the signed five-point inequality. This only shows mathematical reuse for the stated gate. The 616 bank's exact original-script attachment and operational status are separate from the M6/r1 1,624 domain; neither is re-registered or counted here.
+
+## A paper replacement for the four exact ONE scores
+
+Use the true seven-point lower ideal \(a,b,u,v,c,d,w\), complete masks \((0,0,1,1,2,18,5)\), and the genuine ONE source gate. As in the preceding successor-set section, all exterior points wait for \(a\); the first truly waits for at least one of \(b,v,w\). On any complete exterior word use the actual zero-based last holes
+\[
+0\le B\le C\le D\le5,\quad 0\le U\le W\le5,\quad 0\le V\le4,\quad \min(B,V,W)=0.
+\]
+For a true label \(x\), let \(F_x\) be the **whole** exterior set not above \(x\). Under D9 each of \(F_d,F_w\) has at most five points. Read this relation once on the original poset and choose
+\[
+A=13\delta(vu)+12\delta(cv)\quad(F_d\subseteq F_w),\qquad
+G=9\delta(vu)+10\delta(cv)+4\delta(wc)\quad(F_d\not\subseteq F_w).
+\]
+The first branch forces \(D\le W\) in every actual exterior word. The second has \(|F_d\cap F_w|\le4\), hence \(\min(D,W)\le4\) in every actual exterior word. We prove \(A_E\ge140\) on the first cap domain and \(G_E\ge68\) on the second, with \(\delta_E(ij)=3N_E(i\prec j)-Z_E\) using full recovery weights. These are legal fixed reversals of both original reference shapes. The proof never selects a price by exterior order or by an apparent conditional minority.
+
+### When \(u\) is late
+
+Fix a true positive \(u\) hole and \(u\)'s position in it. If \(v\) or \(c\) is forced earlier, every recovery hits \(vu\) or \(cv\) (unless \(vu\) already hits, \(c\prec u\) implies \(c\prec v\)), giving a positive contribution. Otherwise the source gate forces \(B=0\) since \(V>0\) and \(U\le W\). Hold \(d\) in its actual position; a \(d\) before \(u\) is again immediate. Let \(y,z\in[1,5]\) be the respective true late slot lengths for \(c,v\) before restoring \(w\). The \(c\) interval ends at \(d\); the \(v\) interval can use the added \(d\)-split but \(V\le4\). At the \(j\)-th true \(w\)-slot after \(u\) set
+\[
+r=y+[j\le y],\quad s=z+[j\le z],\quad k=\min(r,s),\quad p=(r-j)_+.
+\]
+Include both orders in shared slots. At the first possible late \(u\) hole the two orders of \(a,b\) give 16 both-early restorations of \(c,v\) (eight in each order), \(5r\) with only \(v\) early, \(5s\) with only \(c\) early, and \(2(rs+k)\) both-late with \(2(ks-\binom{k}{2})\) hits of \(cv\). For a later actual \(u\) the extra early words already hit one of \(vu,cv\). Including a portion of the \(wc\) hits, the two lower scores per \(w\)-slot are
+\[
+\begin{aligned}
+A &: 512+70r+55s-50(rs+k)+72(ks-\tbinom{k}{2}),\\
+G &: 304+20r+35s-46(rs+k)+60(ks-\tbinom{k}{2})+60p .
+\end{aligned}
+\]
+Each bound is increasing in \(s\) for \(s\ge r\). With \(s\le r\) the first becomes \(512+70r+(41-50r)s+36s^2\); the affine \(r\) endpoints are \(s,6\), and the \(r=6\) discriminant bound is \(932-259^2/144>0\). The second becomes \(304+20r+(19-46r)s+30s^2+60p\); for \(r\le5\) use \(r=s,5\), the latter bounded below by \(404-211^2/120>0\). At \(r=6\) one must have \(y=5,j\le5\). Its bound is \(424-257^2/120+60(6-j)\). The legal \(w\)-positions form a true **initial** interval. On any nonempty prefix of its first five positions the mean of \(6-j\) is at least 3, so the prefix sum is positive; a sixth position if present is in the already positive \(r\le5\) case. Thus no six-row sign test remains.
+
+### Early \(u\): true gap sums, not a cutoff chart
+
+Now \(u\) is in hole zero. In the actual exterior word fix \(b,c,d\) in holes \(0\le i\le j\le k\) with \(i\le B,j\le C,k\le D\). Restore \(v,w\) in their true intervals after \(a,u\). The formula for each gap follows from splitting a shared hole whenever a restored label lies in it; for example if \(i=0,j\ge1\), the actual first-hole orders of \(a,u,b\) are \(aub,abu,bau\), with **four** \(u\)-after first-hole slots in total. Below \(T(n)=n(n+1)/2\), and "first \(v\)-hole" means hole zero.
+
+**\(V=0\).** For \(A\) the \(j=0\) sum is \(1080+716W+D(358+214W)\). For \(j\ge1\), the contribution per fixed \(k\) is \(-180-44(W+2)\) at \(i=0\) and \(-36-11(W+3)\) for each \(i>0\). All negative terms can be included at \(B=C=D\) as a lower bound. Thus
+\[
+A_0=1080+716W+D(358+214W)-\sum_{j=1}^{D}(D-j+1)\{180+44(W+2)+j(36+11(W+3))\}.
+\]
+For fixed \(W\) it is discretely concave in \(D\), hence only \(D=0,W\) matter.
+
+For \(G\), put \(M=5-[W=5]\) so \(D\le M\). The \(j=0\) sum is \(G_{00}=756+400W+D(168+80W)+80\min(D,W)\). For \(j\ge1\), put \(e_i=[0<i\le W],e_j=[j\le W],e_k=[k\le W]\). The exact contribution on the true skeleton is
+\[
+g_{ijk}=\begin{cases}
+-30+4[-19(W+e_j+e_k)+24\min(W,j)],&i=0,\\
+-6-19(W+e_i+e_j+e_k)+24(\min(W,j)+e_i),&i>0 .
+\end{cases}
+\]
+For instance at \(i>0\) the three literal first-gap orders of \(a,u,v,w\) contribute \(-6\); each later \(w\)-slot contributes two \(u,v\) orders, base \(-19\) and additional 24 when \(w\prec c\). Define the lower bound \(G_0=G_{00}+\sum_{1\le j\le k\le D,\,0\le i\le j}\min(0,g_{ijk})\). For \(j\le W\) the terms are nonpositive, and adding a \(d\)-slot gives decreasing increment up to \(D=W\). Past \(W\) the increments from old \(j\le W\) terms are constant; for \(j>W\) the three contributions (\(i=0,\ 0<i\le W,\ i>W\)) are \(20W-30,5W-1,5W-6\), so negative terms can accumulate only for \(W=0,1\). This makes the sum piecewise concave with endpoints \(0,W,M\) where admissible. These are sums over genuine repeated layers, with absent negative placements added only as lower bounds.
+
+**Late \(v\) with \(W=0\).** For \(A\) this forces \(D=0\), so every added late word hits \(cv\). For \(G\) fix \(\lambda\ge1\), an actual hole of \(v\). If \(C<\lambda\), \(cv\) already hits in all these words. Otherwise \(j=0\) supplies \(188+118(D+1)\), while each \(k\) of an actually present \(j>\lambda\) can cost at most \(11(j+5)\): the four \(i=0\) carriers, \(j\) later \(b\) sites, and the extra same-hole \(i=\lambda\) order. At \(j=\lambda\) the only possible negative part, \(-3\), is the actual same-hole \(i=j=\lambda<k\) case and must be included. The lower bound
+\[
+188+118(D+1)-11\sum_{j=2}^{D}(j+5)(D-j+1)-3(D-1)
+\]
+is discretely concave with positive values 424 and 4 at \(D=1,5\).
+
+**Late \(v\) with \(W>0\).** Then \(B=0\). For a real \(\lambda\ge2\), \(C<\lambda\) is again immediate; otherwise keep the existing \(j=0,1\) layers and bound the later \(j\)'s through \(C=D\) (padding only negative \(j>\lambda\)). For \(A\), \(W\ge D\). With \(L=13+3W\), every positive-\(j\) relative order has that true \(w\)-restoration count. The \(j=0\) contribution is \(11[10(W+3)+(D+1)(22+6W)]\), the two terms inside brackets divided by \(L\) being at least \(5/2\) and \(17(D+1)/10\). Layer \(j=1\) adds \(11L(D+1)\); the debts from \(j=k=2\), the rest of \(j=2\), and \(j\ge3\) are bounded by \(3L,14L(D-2),25LT(D-2)\). The resulting divided lower sum
+\[
+11[5/2+27(D+1)/10]-3-14(D-2)-25T(D-2)
+\]
+is positive by the two endpoints \(D=2,5\). For \(G\) write \(e=[\lambda\le W]\), \(L=10+3(W+e)\), \(q=4+3\min(W,3)\). The same retained layers and true common-hole counts give the lower sum
+\[
+48+48(D+1)+7[10(W+e+2)+(D+1)(10+6(W+e))]+(D+1)[7(L-3)+84]-9L
+ +(D-2)(-16L+168)+T(D-2)(-23L+12q).
+\]
+The three terms starting at \(-9L\) pay respectively the true \(j=k=2\), the rest of \(j=2\), and later layers. The expression is concave in \(D\), affine in \(e\), concave in \(W\) (the positive coefficient on \(q\) leaves a downward slope change). Its eight outer endpoints \(D=2,5,\ e=0,1,\ W=1,5\) give minimum 362. These are proof inequalities on one-dimensional endpoints, not a physical cutoff grid.
+
+**First-hole plus the actual \(v\)-hole 1.** The only outstanding case is \(B=0,W\ge1,C,D\ge1\); with \(C=0\) the added words have \(cv\). For \(A\), combine the two layers and enlarge the negative \(j\ge1\) part to \(C=D\). The resulting bound is
+\[
+A_1=1080+716W+D(358+214W)-T(D)(180+44(W+2))
+ +11[10(W+3)+(D+1)(22+6W)]
+ -(13+3W)[3+14(D-1)+25T(D-1)] .
+\]
+It is discretely concave in \(D\), so use \(1,W\). For \(G\), the joint \(j=0\) donor is exactly
+\[
+J=G_{00}+48+48(D+1)
+ +7[10(W+3)+D(16+6W)+6\min(D,W)+22+6W].
+\]
+For \(1\le j\le k\le D\), put \(l=7+3(W+[j\le W]+[k\le W])\). The combined score is the actual first-hole term \(g_{0jk}\) plus
+\[
+\begin{cases}
+288-9l,&j=k=1,\\
+204-16l,&j=1<k,\\
+-23l+12(7+3\min(W,j)),&j>1 .
+\end{cases}
+\]
+Here 288 corresponds to the three true \(v,c,d\) orders in the same hole with \(wc\) counts \(10,7,7\); 204 corresponds to the two true \(v,c\) orders with counts \(10,7\). The combined terms are negative; taking \(C=D\) gives the lower bound \(G_1\) by adding them to \(J\). At fixed \(W\), the triangular sums are discretely concave on either side of \(D=W\), so compare \(1,W,M\) in the actual interval.
+
+The remaining one-parameter endpoints are as follows; the simple \(D=0\) values are already \(\ge1080\) for \(A\) and \(\ge756\) for \(G\). Empty cases do not contribute.
+
+| \(W\) | \(A_0(W,W)\) | \(A_1(W,1)\) | \(A_1(W,W)\) | \(G_0(W,W)\) | \(G_0(W,M)\) | \(G_1(W,1)\) | \(G_1(W,W)\) | \(G_1(W,M)\) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 0 |1080|—|—|756|936|—|—|—|
+| 1 |1976|3064|3064|1288|1756|2282|2282|2522|
+| 2 |2652|4183|3890|1590|1728|2813|2746|2188|
+| 3 |2808|5302|3916|1440|1152|3344|2480|1326|
+| 4 |2100|6421|2785|588|156|3875|1181|68|
+| 5 |140|7540|140|—|168|4406|—|836|
+
+All extra late \(u\) and late \(v\) components proved above are positive. Thus \(A_E\ge140\) and \(G_E\ge68\) hold on their actual cap domains. These small integer endpoints/closed sums replace the named finite-cutoff score checks; they are not a claim of zero arithmetic.
+
+### Exact controls and native scope
+
+Appending to the true seven masks a genuine chain of masks \(13,141,397,909,1933\) gives \(A=140,G=-1244\); replacing only the last mask by 1997 gives \(A=-320,G=296\). The change removes 440 actual words and adds the true final \(w\) prerequisite. The true width-four D9 chain tail \(7,143,399,911,1999\) realizes \(W=4,D=5,V=1\), giving \(Z=2711\), actual \(vu,cv,wc\) counts \(841,967,892\), and \(G=68\). These are source-geometry controls, not additional accepted keys.
+
+The complete 12-point masks \((0,0,1,1,2,18,5,7,135,13,653,1935)\) instead have actual width four, D9, \(F_d=F_w\), \(Z=15465\) and true hits \(N(ba),N(vu),N(cv),N(wc)=(5115,5295,5180,4525)\). In the full original law \(Z-3N(ba)=120>0\), yet \(2\delta(vu)+\delta(cv)+\delta(wc)=-975\). The selected original-law price \(A=6360>0\), whereas \(G=-3030\). This is a countercontrol to replacing the genuine successor-set decision by a uniform weaker fixed score, not to existence of a balance. It is not obtained by averaging restricted exterior orders as if they retained the original minority.
+
+The matched whole original keys are ONE M7/r3 \(\mathtt{abuvcdw}\) (metadata 572), M7/r4 \(\mathtt{abuvcwd}\) (\(\texttt{15term_short}\), 592), and M9/r2, M9/r3 \(\mathtt{abuvcwd}\) (853/868). Price \(A\) is a fixed legitimate replacement; in the other branch \(G\) equals the original M9/r3 price and the current unequal-successor price of the previous structured replacement, not literally all four original scores. The M7/r3 5880 check is the remaining use on **this** key, not a new exit for the two TWO keys. For the other three this supersedes the previously accepted 677 early positions/79 \(b\)-groups/30 terminal lower bounds/six late local checks on the relevant route; historical 4631 is not counted again. M9/r1's separately signed common-stopper argument is untouched.
