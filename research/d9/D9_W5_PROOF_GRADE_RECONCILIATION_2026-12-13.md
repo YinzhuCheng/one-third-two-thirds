@@ -1392,3 +1392,13 @@ Original SMALL metadata model 3, complete label order `auvbcde`, strict predeces
 Exact transfer: **+2 paper keys and +2 original aliases, U→P**. The accepted proof union increases by two; no existing structured-finite key changes grade. Only these two model-3 keys are added, not the later models or analogous fixed banks.
 
 **Current exact grades:** paper **128,788 / 129,695 (99.30067%)**, 231,590 aliases; structured finite **421 / 558**; unclassified **486 / 618**; total non-paper **907 / 1,176**. Denominator unchanged.
+
+### December 16 JST: width 5, SMALL three_successors_2 model 4, four original scores (U → F)
+
+[Independently reproduced complete-source structured finite proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d8783d00e94ab76ea2213eb513cdb8e4235e1d74/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L123-L173), frozen/live blob `6f381f2e1ec962176d2d405179db01d137f62900`. The entire minority ideal is the true two-chain \(P\setminus\uparrow a=\{b,c\}\), the three genuine leaves have \(D(u)=D(v)=D(w)=\{a\}\), the six displayed labels are a true ideal, and every real exterior point is above \(a\) (frozen 085 `two_min_private/READING.md` L34–40). These facts give the exact original-law placement interface; one common 4,536-vector cap check is load-bearing, independently reproduced by bare-word and ideal-by-gap recurrences.
+
+Frozen SMALL metadata SHA-256 `bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4`, model 4 (`three_successors_2`), physical order `auvwbc`, complete masks `(0,1,1,1,0,16)`. Four separate singleton keys, with tag `["small",["three_successors_2",literal]]` and original unit directions in source order: `abuvwc` (L158: `vu,ub,wv,cw`), `abuvcw` (L183: `vu,cv,wc`), `abucvw` (L203: `cu,wv,vc`), `abcuvw` (L223: `ba,vu,uc,wv`). The original integer minima are **58 / 81 / 126 / 156**; the last score retains `ba`. These exact four keys were in the independently reconciled SMALL U complement in each width and are disjoint from the two just accepted model-3 keys, the model-8 transfers and all model-5 keys.
+
+Exact transfer: **+4 structured-finite keys and +4 original aliases, U→F**. Paper counts and the full non-paper totals are unchanged. No model 5 or 6 key is transferred; no paper promotion is inferred from a separate analytic subdomain.
+
+**Current exact grades:** paper **128,788 / 129,695 (99.30067%)**, 231,590 aliases; structured finite **425 / 562**; unclassified **482 / 614**; total non-paper **907 / 1,176**. Accepted proof union **129,213 / 129,695**, 232,152 aliases. Denominator unchanged.
