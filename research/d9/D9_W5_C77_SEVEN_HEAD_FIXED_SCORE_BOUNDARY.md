@@ -653,3 +653,64 @@ The original `[family,key]` and `[family,key,sources]` serializations (sorted nu
 The combined split is 12 keys / 19 aliases for \(39\) and 19 keys / 40 aliases for \(55\), in either width. The original proof-status audit above stays a check of its original 26-key slice; no separate live grade or net increment is claimed for these five transfers.
 
 **A further sufficient source geometry, not an exhaustive search.** Keep the actual seven-name head and remove it and \(U(v)\cup U(S)\). If the remaining induced order is nonempty and all its minimal elements have full predecessor masks \(39\) or \(55\) in the fixed reference root order, with at most one \(39\), take that unique \(39\) as \(E\) if present, and otherwise any one of the \(55\)'s. Each remaining point either truly follows \(E\), is \(E\), or is at or above another such minimum, which waits for \(R,T\). Points removed through either upper set already satisfy (C77.3). This is a sufficient geometric entry to the same theorem, not a claim that all matching native records have been found, and it adds no graded keys.
+
+
+### A smaller 39/55 checking kernel: 3,086 forms to 329, with the actual-score boundary retained
+
+This independently checked reduction uses the same 39/55 law, the same three directed comparisons, the same four prices (the three columns of \(V\) and \((210,62,67)\)), and the same **31 keys / 59 aliases** in each width. It reduces the remaining **parameter sign checks** to 329 and does not eliminate them. Neither source status nor any native count changes.
+
+**Which score is compared.** Use throughout the conservative group score defined in the first 39/55 section: an event with both labels in the fixed suffix is given zero hits, even if its actual suffix order would hit. This is a lower bound for each of the four positive prices. The compression does **not** monotonically compare actual group scores with two missing labels. For example use the complete physical masks
+\[
+ (0,0,1,1,7,7,7,55,55,15,591)
+\]
+in order \((a,b,u,v,R,T,S,E,X,F,G)\), fix the suffix \(G,T,R,E,X\), and keep \(K=79\) and the one exterior prefix label \(F\). The indicated suffix has \(T\prec R\). With \(D(F)=15\) there are 19 group words and \(7\) hits of \(u\prec b\); replacing \(15\) by \(11\) gives 22 words and still \(7\) hits. For the selected price the **actual** group score increases \(5322\to5466\), since the actual two-root part per word is \(2y+2z\), making \(-x+2y+2z=48>0\). Both complete masks are legal (the full first model has \(3920\) words, \(1120\) with \(b\prec a\), width four and maximum incomparable degree seven). With the conservative score the missing pair \(T,R\) is scored with zero hits; the lower-bound argument, and hence the original theorem, is unaffected.
+
+**Leading-mask domination.** Fix a form with \(t\le5\) exterior prefix labels and \(r=|K\cap\{R,T,S,E\}|\). Let \(m\) denote the later of \(u,b\) in the original word, and let \(k\) be the number of initial exterior labels strictly before the first cumulative support mentioning any of \(R,T,S,E\). Their supports are drawn from \(9,11,13,15\). For \(0\le j\le k\), let \(W_j\) count the legal interleavings of the \(r\) root-side labels and the last \(t-j\) exterior labels after \(m\), with the head constraints \(a,b,u,v\) already satisfied; use \(C_j\) for the average conservative score of its two root directions. For \(j>0\), \(v\) must have appeared before \(m\). The two head directions have scores \(2x+C_j\) and \(-x+C_j\), respectively. The former is positive since \(C_j\ge-y-z\). The latter is negative: if \(T\) is present, \(S\) has no prefix successor and a swap gives \(\Pr(S\prec T)\le1/2\), hence \(C_j\le2y+z/2<x\) for the four prices. If \(T\) is absent the conservative value is \(C_j=2z-y<x\).
+
+Preserve an initial run of \(d\) copies of \(9\) and change any subsequent \(13,15\) in this leading segment to \(11\). In a split with \(j>d\), this can only lose positive \(u\prec b\) completions (a requirement for \(b\) now appears before the later \(b\)), or add negative \(b\prec u\) completions (removing a requirement for \(u\)); true \(b\)-requiring negative completions already allowed by the old masks are not removed. For the remaining family \(9^d11^{k-d}\), compare \(d\) with \(d+1\) keeping the rear supports fixed. At \(j=d+1\), there are \(d+3\) new head completions in the \(u\prec b\) direction: in the early word with \(a<v\), \(u\) can be before \(v\) or inserted around the \(j\) already-early exterior labels after \(v\). At each \(j\ge d+1\) exactly one further \(b\prec u\) completion appears, by moving the first exterior label that truly requires \(b\) one step later in the exterior order. The exact difference is therefore
+\[
+ (d+3)W_{d+1}(2x+C_{d+1})
+       +\sum_{j=d+1}^k W_j(-x+C_j).
+\tag{C77.5}
+\]
+To estimate \(W_j/W_{j+1}\), fix the order of the root-side labels and consider their placements among the remaining exterior labels. Each root has only an upper slot bound. Exchange the occupancy of the first gap and a larger occupied later gap, maintaining the root order; this moves the affected roots only earlier and respects the bounds. Pairing assignments this way shows that the first gap has average occupancy at least \(r/(t-j)\) for the suffix counted by \(W_{j+1}\). Into a first gap with \(g\) roots, the removed first unrestricted exterior label has **\(g+1\) distinct** reinsertions. This gives \(W_{j+1}/W_j\le(t-j)/(t-j+r)\). The corresponding elementary binomial-ratio tail bound is
+\[
+ \sum_{j=d+1}^k W_j\le W_{d+1}\left(1+\frac{t-d-1}{r+1}\right)
+\]
+(and \(\sum_{j=1}^k W_j/W_0\le t/(r+1)\)); one can sum the telescoping falling-factorial ratios extending the tail to all \(t\) slots. For \(r\ge2\), the bracket in the first bound is at most \(7/3\), and \(9(2x-y-z)>7(x+y+z)\) for each price, so (C77.5) is positive. For \(r=1\), the sole root is \(S\), \(C_j=2z-y>0\), and the bracket is at most \(3\), which also gives positivity. Thus \(11^k\) is enough for a lower bound uniformly over the original leading supports. The reduction changes parameter forms for a lower-bound calculation, not the original poset or its conditioning law. It leaves **465 type-39 and 382 type-55 forms**.
+
+**Two analytic exits.** Assume this leading replacement has been made. If \(v\in K\), let \(M\) be the group word count and \(D\) the centered integer count for \(u\prec b\). Let \(Q\) count the reinsertions with \(j=0\) and \(v\) after \(m\), over the \(W_0\) rear interleavings. The labelled head counts are
+\[
+ D=W_0-3\sum_{j=1}^kW_j,\qquad
+ M=5W_0+3Q+3\sum_{j=1}^kW_j.
+\tag{C77.6}
+\]
+Indeed for \(j=0\) there are five head orders with \(v\) before \(m\), two hitting \(u\prec b\); if \(v\) is later, the three orders of \(a,b,u\) include one hit; for \(j>0\) the leading 11's force \(b\) before the early exterior chain and hence before \(u\), and \(a,b,v\) have three orders. Reinserting \(v\) before the first exterior gap is always allowed and the same occupancy comparison gives \(Q/W_0\ge1+r/(t+1)\). When \(v\notin K\) there is no leading support; the three orders of \(a,b,u\) again have exactly one hit, so \(D=0\).
+
+- If \(T\notin K\), \(C=2z-y\). For \(r=1,\ t\le4\), (C77.6) and the tail bounds give \(D/M\ge-25/73\), attained at the true \(11^4\) form with \(W_0=5,\ Q=6,\ \sum_{j=1}^4W_j=10\). For \(T\) absent but \(R\) present one must allow \(r=2,\ t=5\); the bound is still \(D/M\ge-2/7>-25/73\). Therefore the first price constraint \(-25x-73y+146z\ge0\) suffices here by a direct analytic bound. If \(R\notin K,\ T\in K\), then \(C\ge2y-z,\ r\ge2,t\le4\) and \(D/M\ge-15/66\); all four prices satisfy \(66(2y-z)>15x\). These fractional bounds follow by inserting \(\sum W_j/W_0\le t/(r+1)\) and \(Q/W_0\ge1+r/(t+1)\) in (C77.6) when \(D<0\). The \(v\)-absent cases use \(D=0\) and the same root bounds. The selected price has strict positivity; ray scores are allowed to be zero at the true tight form of the first price constraint.
+- If \(R,T,S\in K\), \(k=0\), and every cumulative support requiring \(R\) already requires \(T\), a true exchange gives \(p=\Pr(T\prec R)\ge1/2\). Removing \(S\) and counting its real insertions after \(m\) gives \(\Pr(S\prec T)\ge(2-p)/10\): every rear word allows at least \(1+[R\prec T]\) such insertions, and has at most ten available. Weight the rear words by their original insertion counts in taking \(p\). Thus \(C\ge y/2-11z/20\) for the four prices. With \(v\) present, \(k=0\) implies \(D=W_0\), and **\(Q\le8W_0\)**, since at most four root-side labels and three exterior non-\(v\)-successors may precede \(v\), giving at most eight gaps per rear word. This yields \(D/M\ge1/29\), and \(20x+29(10y-11z)>0\) for all four prices. If \(v\) is absent, there can be at most three exterior labels; the insertion denominator is at most seven, giving \(C\ge y/2-5z/14>0\), so no head compensation is needed.
+
+Both exits use the conservative score. The remaining domains have all three roots and \(v\), and either \(k>0\) or a cumulative release of \(R\) before \(T\). In the latter case with \(k=0\), the first exterior support already requires \(R\) but not \(T\), and hence also requires \(v\) (it is the support \(31\) from the original allowed sets). In particular an absent \(v\) cannot force a further residual check: all allowed supports lacking \(v\) that require \(R\) also require \(T\).
+
+**The remaining count.** Remove the leading \(k\) copies of \(11\) and fix one legal interleaving of the remaining exterior chain with the root-side labels only, keeping the actual restrictions among those labels. Let \(h\) be the number of root-side labels before the first retained exterior point (or all the root-side labels if none), and \(C\) the conservative root score of this interleaving. In the original residual domain \(v\) must precede the first exterior point, because either \(k>0\) or the first retained support is \(31\). If \(j\) copies of \(11\) are assigned before \(m\), the remaining \(k-j\) can use the \(h+1\) weak gaps before the first retained exterior point. In particular \(W=\binom{h+k}{k}\) for \(j=0\), and summing the \(j>0\) counts gives \(kW/(h+1)\). For \(Q\), insert \(v\) before the first of the \(k\) exterior copies in this prefix (or before the first retained exterior point for \(k=0\)); the mean number of roots ahead of the first of \(k\) ordered labels interleaved with \(h\) roots is \(h/(k+1)\). Thus \(Q=W(1+h/(k+1))\). Substituting into (C77.6) gives the exact summand \(xD+CM\), with
+\[
+ D=W\left(1-\frac{3k}{h+1}\right),\qquad
+ M=W\left(8+\frac{3h}{k+1}+\frac{3k}{h+1}\right).
+\tag{C77.7}
+\]
+
+To reproduce the small kernel, generate the allowed \(K\) and support chains from the original 39 and 55 tables with their ordinal-position constraints, but require the leading support to be \(11^k\) with every remaining support mentioning a root-side label. Drop forms settled by the two analytic exits, and merge the identical forms lacking \(E\) across the types. For each surviving form, sum (C77.7) over all rear interleavings as specified, testing the four prices. Counts proceed
+\[
+ 3086\ \longrightarrow\ 847=465+382\ \longrightarrow\ 381=191+190\
+ \longrightarrow\ 329=381-52 .
+\]
+The last subtraction is exact duplication between the two surviving domains. The independent reconstruction produced:
+
+| Residual domain | Parameters | Minima on the three rays | Minimum at \(210,62,67\) |
+| --- | ---: | --- | ---: |
+| \(E\) absent (shared) | 64 | \(749517,235863,154329\) | 1896 |
+| \(E\) present, 39 | 135 | \(6030255,1906053,1253715\) | 15330 |
+| \(E\) present, 55 | 130 | \(0,0,0\) | 15 |
+| Total | 329 | — | 15 |
+
+The only two zero-reaching form types in this **residual** kernel are the actual D55 cases already calibrated above: \((31,31,63,63,63)\) and \((11,11,31,31,63)\), with centered vectors \((189,-105,-495)\) and \((-498,1536,141)\), and selected scores 15 and 99. The first limiting row is now served by the analytic missing-root bound; these other two rows still rely on the remaining parameter check for sufficiency. The minimum 15 is for the residual kernel, not an upgraded minimum for every earlier group (the analytic boundary includes the former score 6). No change in original-law weighting, source coverage, or live proof grades follows.
