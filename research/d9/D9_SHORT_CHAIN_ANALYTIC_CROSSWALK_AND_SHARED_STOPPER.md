@@ -341,3 +341,47 @@ If \(F\) omits \(v\) or \(w\), all suffixes contribute nonnegatively. To verify 
 - For \(F\supseteq xyvw\), a \(G\) lacking \(yvw\) makes the longest negative usable suffix at most two, giving lower bound \(-19-8s\). For \(G\supseteq yvw\), the relevant two-gap table gives at least 61; enlarging \(G\) can add at most two negative length-four suffix payments, so 50 suffices. The three-, four-, and five-gap negative costs have coefficients at most \(24,11,2\) from the seven-entry table (no \(F\) contains both \(p,q\)). Thus use \(50-24s-11\binom s2-2\binom s3\). Taking the smaller of these two bounds for \(s=0,1,2,3\) gives \(-19,-27,-35,-57\), total cost at most 138, against \(C_1(F)\ge147\).
 
 The worst complete first-gap group over the categories is therefore bounded below by \(0,0,0,-8,-28\) for \(r=0,1,2,3,4\). Each real first occupied gap occurs only once in this sum, apart from the separate empty-late group. This gives \(Q_1(E)\ge3(45-8-28)=27\), \(Q_0(E)\ge3(52-8-28)=48\) on the real gate. The short proof still keeps the displayed fixed integer suffix tables; the section retains the common finite certificate and does not infer any grade or wider cutoff. The seven original source identities are not new coverage entries merely because different proofs or legal fixed directions are recorded here.
+
+### Model 6, row 2: paper completion on the remaining \(h_b=0<h_v\) gate
+
+This supplements rather than edits the original model-6 certificate and its 840-profile receipt above. The independently signed argument below proves the residual case for the **same** score \(S=3N(vu)+3N(cv)-2N\) on the **same genuine source domain**. In conjunction with the prior \(h_v=0\) proof, the 1,344-profile r2 check is now a corroboration and no longer carries the sign. The separate r1 score \(3ba+ub+vc\) is not affected.
+
+Hold the complete original exterior word. Since \(h_a=h_b=0\), both \(a,b\) stay in gap 0. Write \(C=h_c,D=h_d\) with \(0\le C\le D\le6\); let \(p,j\) be the actual gaps of \(u,v\), respectively. Every weak pair of \(c,d\) gap assignments is restored with all allowed same-gap orders. All expressions here are **raw scores of original completions**, not group probabilities.
+
+An elementary partial sum used in both cases is
+\[
+\begin{aligned}
+V_j(C,D)={}&\sum_{i=1}^{\min(C,j-1)}\bigl(D-i+1+[j\le D]\bigr)
+-[j\le C](D-j)\\
+&\ -2\sum_{i=j+1}^{C}(D-i+1),\qquad j\ge1 .
+\end{aligned}
+\tag{6.al}
+\]
+It describes \(c\) in a **positive** gap \(i\) with \(d\) no earlier than \(i\), when \(u\) is already strictly before \(v\) in the held outside-gap order. If \(i<j\), \(cv\) holds, and \(d\) sharing \(j\) adds one positive contribution. If \(i=j\) and \(d>j\), the two named \(c,v\) orders give \(-2+1=-1\); if both chain labels tie with \(v\), the three orders give \(-2+1+1=0\). If \(i>j\) the score is \(-2\) per completion. Thus the formula includes the actual tie orders. \(V_j(C,D)\) increases up to \(i=j-1\), then has nonpositive increments, so its minimum over \(C\) is at \(0\) or \(D\). If \(j>D\), all its terms are nonnegative. For \(1\le j<D\), in the endpoint \(C=D\), shifting \(j\) to \(j+1\le D\) changes \(V_j(D,D)\) by \(3(D-j)+3>0\), directly by its two adjacent gap contributions. These endpoint facts require no profile signs.
+
+**\(u\) in gap \(p=0\).** At \(j=0\), the score from \(c=d=0\) is 58; \(c=0<d\) gives \(17D\); the remaining \(c>0\) vectors give \(-4\) apiece. These are the same first-gap interlacings tabulated in the \(h_v=0\) proof. Thus the \(j=0\) contribution is at least
+\[
+58+17D-2D(D+1).
+\]
+For \(j\ge1\), \(a,u\) form a two-name chain in the initial gap with the initial private chain prefix. When \(c=d=0\) there are ten initial orders; when \(c=0<d\) there are six, and a tied \(d,v\) adds another six. If \(c>0\), the initial \(a,u,b\) has three orders. Therefore the exact \(j\)-score is
+\[
+10+6D+6[j\le D]+3V_j(C,D).
+\]
+For \(j=1\le D\), its two endpoint values at \(C=0,D\) are \(16+6D\) and \(19+6D-3D^2\), with the latter no greater. Hence the combined \(j=0,1\) score is at least \(77+21D-5D^2\), with endpoint minimum 23 on \(1\le D\le6\). If \(D=0\) there is no negative gap-1 case. The true gate \(0<h_v\) makes gap 1 available whenever this payment is needed.
+
+For \(2\le j\le D\), take the **smaller** of the \(C=0\) bound \(16+6D\) and the \(C=D\) bound \(25+6D-3(D-2)(D-1)\) obtained at \(j=2\), using monotonicity in \(j\) on the latter endpoint. Both are positive for integer \(2\le D\le6\) (the concave second expression has endpoints 37 and 1). It would be invalid to use only the latter at \(D=2,3\), when the other endpoint is lower. All \(j>D\) contribute positively. Thus this fixed \(u\)-gap is paid over its genuine \(v\)-prefix.
+
+**\(u\) in gap \(p\ge1\).** If \(j<p\), each word has \(vu\) and hence score at least \(+1\). If \(p>h_v\), there is no \(j=p\) layer and the earlier layers already suffice. Otherwise the actual \(j=p\) layer has the lower bound
+\[
+20+15D-D(D-1)\ge20.
+\tag{6.tie}
+\]
+Indeed, when \(c=d=0\) the four permutations of \(a\) with \(b<c<d\) contribute \(4\cdot5\), because \(u,v\) have two orders and \(cv\) is certain. For \(c=0<d\), there are three initial orders and at least five units per \(d\)-gap (a tie with \(d\) only adds positive weight). If \(c<p\), the \(cv\) hit is certain. If \(c=p\), \(cv\) holds in at least half the true same-hole orders: exchange \(v\) and \(c\) in an opposite word, moving \(c\) earlier without breaking its order with any tied \(d\). The \(vu\) count is exactly half by symmetry of the two leaves in their common gap, so the \(c=p\) part is nonnegative. If \(c>p\), there are two initial \(a,b\) orders and the two leaf orders at \(p\), with raw score \(-2\) for each \((c,d)\) assignment. There are at most \(D(D-1)/2\) such assignments, since \(c\ge2\). This gives (6.tie) rather than treating the tied layer as a probability half without the other multiplicities.
+
+For \(j>p\), separately restore the real split positions of \(u\) if \(c\) or \(d\) occurs in gap \(p\). All such extra interlacings have \(cv\) (because \(p<j\)); retaining just one legal \(u\) position there only lowers the raw score. The initial counts for \(c=d=0,\ c=0<d,\ c>0\) are now 4, 3 and 2. Therefore a lower bound for the held \(j\)-score is
+\[
+4+3D+3[j\le D]+2V_j(C,D).
+\]
+If \(j>D\) it is positive directly. If \(3\le j\le D\), use **both** endpoint bounds: \(7+3D\) at \(C=0\), and \(15+5D-2(D-3)(D-2)\) at \(C=D,\ j=3\) (thereafter nondecreasing in \(j\) through \(j=D\)). Both are positive for integer \(3\le D\le6\) by the two end values in \(D\). Only \(p=1,j=2\le D\) may cost anything. Its two endpoint bounds are \(7+3D\) and \(13+3D-2(D-2)(D-1)\); the latter costs at most 9 on \(2\le D\le6\). This case implies \(h_v\ge2\), so in this very same real word the \(j=p\) term of (6.tie) is present and alone pays the deficit once. No payment crosses to another \(u\) gap or exterior word.
+
+All actual \(u\)-gaps and their original \(v\) prefixes have now been counted or conservatively paid on their own exterior word. In particular the expected earlier finite minimum 23 in the residual gate is attained by \(p_{\max}=h_u=0,\ h_v=1,\ C=D=6\), now also realized by the complete masks \((0,1,1,0,8,24,11,79,207,463,975,1999)\) in the same physical order followed by six exterior chain labels. The first exterior point waits for \(a,u,b\) but not \(v\); the second waits for \(v\); none waits for \(c,d\). The two latter core labels each have nine incomparable points and no other point has more. Full ideal counting gives \(N=464,\ (N(vu),N(cv))=(164,153)\), hence 23. This is a check, not an input to the bound. The fixed r2 numerator is strictly positive under the complete native \(\min(h_b,h_v)=0\) gate by this completion and the \(h_v=0\) argument. No grading or wider-entry claim is made.
