@@ -30,3 +30,53 @@ Exactly one:
 ## Independent active-ledger check
 
 The complete active replay finds exactly 14 formerly unclassified singleton keys, with zero overlap with paper and structured-finite coverage. The tag and full original-alias digests above cover the entire family, not just the last two-B branch. After closing it the width-four paper count is 51,268, with 59,041 aliases; 966 keys and 1,197 aliases remain nonpaper. The denominator stays 52,234.
+
+## Width-five z-one: actual exterior routes and limits of a common fixed score
+
+This section leaves the width-four admission above untouched. Keep the same genuine eleven-point ideal \(a,b,u,v,H\), seven actual roofs in the \((2,1,2)\) geometry, and sole \(s\)-private roof \(z\) with exactly one actual shared **roof** successor. Keep the same complete reference directions \(b<_{\tau}u<_{\tau}v,\ r<_{\tau}s\) and the two named true roots, not merely two equal displayed masks. The degree of \(v\) is exhausted by \(b,u,H\), so all actual exterior is above \(v\). The following are statements on the complete original poset, not per-exterior-word choices of comparison. Write \(U=\delta(ub),V=\delta(vu),S=\delta(sr)\), with \(\delta(ij)=3N(i\prec j)-Z\) and \(\prec\) the actual extension order.
+
+### A complete width-five mathematical split using the existing routes
+
+A point missing one or both of \(b,u\) is incomparable to every actual roof. Call the support types \(N\) (miss both), \(B\) (wait for \(b\) only), \(U'\) (wait for \(u\) only). Each \(N\) saturates its true degree and forms an initial chain ahead of the other exterior types. In the width-five setting, **do not use the old width-four antichain exclusion** when two unsupported points are incomparable: a true three-antichain of roofs together with them is only a five-antichain. Apply the [independent two-direction injection and true twin theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_SATURATED_MULTIPLE_HEAD_MISSING_EXTERIORS.md#L5-L8) instead. The two points spend their last degree slot on one another. Thus all ordinary exterior points really follow both; in mixed \(B,U'\) their lower sets differ only by \(b,u\) and their upper sets agree. Each comparison direction maps into the other via the direct swap or the three-label rotation with the sole actual blocker, each branch injective, so the two-to-one bound works in **both** directions. In same-type incomparable \(B,B\) or \(U',U'\), the rest of the true lower and upper sets agree, so swapping genuine twins gives \(1/2\). None of these conclusions discards an actual preceding \(N\) chain.
+
+In the other structural cases the same original genuine routes apply:
+- With no missing support, or sole \(N,U'\), use the original saturated seven-roof calculation. Once the missing-support points are truly serial, length at least three or length two other than \(B<B\) uses the signed structural result, with any true exception and real upper cutoffs kept. Serializing ordinary points is not a width reduction.
+- For a **sole \(B\)**, decide once in the whole poset whether a roof-free normal can really appear first among normals. If so it uses one \(z\)-missing place and leaves at most two supported weak labels; use the [signed z-one two-supported theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W4_NONTERMINAL_Z_TWO_SUPPORTED_WEAK_NORMALS_PAPER.md#L5-L9), including its \(C^*\)-first branch. Otherwise use its fixed two-term fallback. The split reads whole-poset minimal supports, not the first label of an individual extension.
+- For **\(B<B\) without an exception**, keep the original global selector looking at actual minimal ordinary labels: none, a roof-free minimum, a one-roof minimum without a roof-free one, or all requiring at least two roofs. A sole roof predecessor of such a minimum must be an actual root \(r\) or \(s\); \(r\) already has two private and two shared successors, while \(s\) has \(z\) and the two shared successors. Thus the fixed-price result's requirement of at least three true successors holds.
+- For **\(B<B\) with an exception**, its only genuine possibilities are \(C^*\parallel X_1\) (t0) or \(X_1<C^*\) (t1), and \(C^*\parallel X_2\) in both. The two \(B\)'s, \(v\) and four roofs spend seven \(z\)-incomparabilities. If \(C^*\parallel z\), at most **one** other weak normal remains; the earlier full paper [t0](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W4_NONTERMINAL_Z_TWO_B_ONE_ARBITRARY_WEAK_NORMAL_PAPER.md#L3-L12) and [t1](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W4_NONTERMINAL_Z_TWO_B_T1_ONE_ARBITRARY_WEAK_NORMAL_PAPER.md#L3-L7) arbitrary-support arguments and their zero-weak specializations keep the actual possible orders of that label. If \(z<C^*\), at most **two** weak normals remain. Each is truly incomparable to \(C^*\), since its two possible directions would transfer either \(X_2\) or \(z\). The [existing z-one theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W4_Z_ONE_TWO_B_CSTAR_NEEDS_Z_TWO_WEAK_NORMALS_PAPER.md#L3-L16) has both real t0/t1 cases and every zero/one/two weak configuration with arbitrary true roof supports and compatible actual exterior relations. There is no new finite two-weak proof required here.
+
+The two comparison directions in the swap route are fixed on the actual named pair; any of the other prices is selected **once** by the actual structural case. In branches giving a nonnegative rather than a strictly positive fixed score, nonnegativity is enough against the original strict reverse-comparison premise. This connects the mathematical proof for the fourteen physical width-five entries without asserting any live grade transfer.
+
+For concrete width-five calibrations use the cid988 head \((0,0,1,1,7,7,23,23,39,119,311)\). Append \((11,13)\) for mixed support or \((11,11)\) for true twins. The fixed pair on labels 11,12 has respectively counts \(54144:53376\) and \(54432:54432\), with the actual five-antichain \(\{7,9,10,11,12\}\) in both. The cases appending \((11,2059,303,6399,23295)\) or \((11,2059,2351,6399,23295)\) realize the two \(C^*\)-types with true chained normals. They have \(Z=889152,809374\), respectively, and each keeps a five-antichain \(\{7,9,10,12,13\}\). Here adjoining \(X_1\) to the true \(C^*\)-predecessors changes t0 to t1, without removing the five-antichain. All four examples are genuine D9, width five and strict \(b\)-minority.
+
+### The price \(10U+2V+S\) fails inside the physical fourteen-entry family
+
+In physical zero-based order take complete predecessor masks
+\[
+(0,0,1,1,7,7,23,23,39,119,1015,\ 11,2059,223,15359,15359,15359,15359).
+\]
+The first eleven are cid995/r1 with original T \(\texttt{0123456789a}\), and all exterior points wait for \(v\), so the full \(K_v\) remains exactly the intended ideal. The only \(B\)'s are the true \(X_1<X_2\); \(C^*\) is t0 and waits for \(a,b,u,v,r,L_1,L_2\), but neither \(s\) nor \(z\). Four following normals are true twins, all missing the one roof \(M_z\) of physical index 10. The antichain \(\{10,14,15,16,17\}\) and chain cover
+\[
+(0,2,4,6,9,10),\quad(1,5,8,16),\quad(3,11,12,15),\quad(7,13,14),\quad(17)
+\]
+prove width exactly five. The degrees are \((1,3,4,9,5,7,6,7,8,6,8,9,9,6,4,4,4,4)\).
+
+Complete ideal counting gives \(Z=7125120,\ N(ba)=2071056\), and \(N(ub),N(vu),N(sr)=(2416968,2154096,2395368)\). Thus \(b\) is strictly minority and \((U,V,S)=(125784,-662832,60984)\), so \(10U+2V+S=-6840\). The already signed t0 no-weak price \(8U+V+S/4=358686>0\) on the same model. For a second reading of the negative score, after deleting \(s,z\) the three true roof words are \(r,L_1,L_2,M_0,M_z\), \(r,L_2,L_1,M_0,M_z\), \(r,L_1,M_0,L_2,M_z\). Their actual \((c,d)\) are \((3,3),(3,3),(2,4)\), where \(c\) counts roofs before the first shared one and \(d\) is the last roof prerequisite of \(C^*\). The true first \(z\)-successor at retained rank 5 allows cutoff \(t=4\); the first normal gap is \(K=6\) or 7 with four or one true \(M_z\) recoveries. The paired scores at \(K=6,7\) are \((-513,-2505)\) for each of the first two roof words and \((1566,2565)\) for the last. Hence the entire actual total is
+\[
+4!\,[4(2(-513)+1566)+2(-2505)+2565]=-6840.
+\]
+This identifies the actual unpaid late release, not a negative hypothetical slot slice.
+
+### A stronger obstruction across all true support structures, not a claim about two finite source lists
+
+Take the common nine physical masks \((0,0,1,1,7,7,23,87,39)\) and append the following complete tails. These are transitive, genuine D9, strict \(b\)-minority, two-\(B\) structures. The \(z\)-successor count below refers to actual shared **roofs**.
+
+| Model | Complete tail after the nine masks | Shared \(z\) roofs | Width | \(Z,\ N(ba)\) | \((U,V,S)\) |
+| --- | --- | ---: | ---: | --- | --- |
+| A | \(247,1015,11,2059,223\) | 1 | 4 | \(37680,11000\) | \((780,-4920,-465)\) |
+| B | \(503,1015,11,2059,6159,14367,30751,63999,129535,260607\) | 2 | 3 | \(449430,126530\) | \((-29385,162525,60204)\) |
+| C | \(247,1015,11,2059,223,15103\) | 1 | 4 | \(62310,18130\) | \((1158,-6384,-2637)\) |
+
+Writing \(d_A,d_B,d_C\) for the three signed vectors, \(5d_A+d_B+22d_C=(-9,-2523,-135)\). Therefore any nonzero nonnegative fixed weight on these three genuine inverse directions fails on at least one entire original model. If exact overall width five is required for this *mathematical* obstruction, append a five-antichain above each entire model as an ordinal sum: the numerator triples are multiplied by \(5!\), and the strict minority, old degrees, and the number of designated shared roofs are unchanged. This does not assert source normalization for those appended models.
+
+A and C are mathematical controls outside the fixed fourteen source entries; the three-vector argument rules out a common price on the **whole** single-/double-shared-structure class, not every other possible common price on the two already frozen source lists. The cid995/r1 example alone rules out the specific \(10:2:1\) guess inside the single-successor source family. Neither obstruction invalidates selection by complete true geometry, nor determines the current W5 proof grade of any original key.
