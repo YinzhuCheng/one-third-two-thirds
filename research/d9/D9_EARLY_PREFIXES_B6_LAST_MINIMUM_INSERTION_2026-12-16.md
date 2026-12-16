@@ -378,3 +378,209 @@ a contradiction. The proof is the stated true three-exterior-minimum
 branch with a new small integer certificate. It does not settle a
 general four-or-more frontier, alter prior paper-only proofs, or
 claim source-row, appendix, or catalogue credit.
+
+
+## Analytic replacement of the three-exterior-minimum profile check
+
+This section supplies the proof of (6b) without the 724-profile loop.
+The previous section is retained unchanged: its loop is now a
+cross-check, not an input to the argument. The true exterior word,
+insertion deadlines, original weights, fixed labels, and the
+interface (6a) with \(q_0=.333334\) are all as in (6a)–(6b).
+No other branch of Appendix B.6 or catalogue status is affected.
+
+Write \(C(p)\) and \(A_p(i,j)\) for the exact unweighted window
+count and directed pair count above, and put
+\[
+ \mathcal E=39(N_{Fy}+N_y)+26(N_{GF}+N_{HG})-51N.
+\]
+All \(N\)'s here are in the original weights divided by the common
+factor 3. We prove \(\mathcal E\ge0\) in the following three disjoint
+parts of the admissible deadline box:
+\[
+ \begin{array}{c|c}
+ d_y=1 &343\\
+ d_y>1,\ d_F=1 &147\\
+ d_y,d_F>1,\ \min(d_G,d_H)=1 &234 .
+ \end{array}
+\]
+These are box sizes, not assumptions that every profile is realized.
+
+### 1. The deadline of \(y\) is 1
+
+Sort the three exterior minima by deadline for this calculation.
+Write their full insertion multipliers as \(A,B,C\), so the sorted
+four-slot vector is \((1,A,B,C)\), \(2\le A<B<C\le10\).
+On forcing \(y\) first, the exterior multipliers become
+\((A-1,B-1,C-1)\). Thus \(C_4=ABC\) and
+\[
+ \lambda=\frac{C_3}{C_4}=\frac{(A-1)(B-1)(C-1)}{ABC}\ge\frac14 .
+\]
+In the unweighted law the probabilities that later-deadline
+ranks win the pairs \(21,32,31\) are \(r/2,s/2,rs/2\), with
+\(r=(A+1)/B,\ s=(B+1)/C\); after forcing \(y\) first use
+\(r'=A/(B-1),s'=B/(C-1)\). These formulas follow by shortening
+the longer deadline and taking half the equal-window count.
+In particular \(r'\le r,\ s'\le s\), including ties.
+If \(F\) has sorted rank \(j\), its probability before \(y\) in
+the unweighted law is \(q_j/A\), where \(q_1=1,q_2=r,q_3=rs\);
+the reweighted \(y\)-first words do not contribute to \(F\prec y\).
+
+For fixed starting rank \(j=1,2,3\), the minimum outer reverse
+sum for the two remaining comparisons occurs at paths
+\(123,213,312\), respectively. In these three cases the price
+of reversing the suffix is, respectively,
+\[
+ (1-s)(1-r/2),\qquad (r+s-2rs)/2,\qquad
+ (1-r)(1-s/2).
+\]
+All are nonnegative, and the same holds for \(r',s'\).
+Relative to sorted order, the three minimizing paths increase the
+outer reverse sum by \(0,(1-r)(1-s/2),1-s(1+r)/2\), respectively,
+at least \((1-q_j)/2\) in both laws (use \(q'_j\le q_j\) in the
+second law). The loss at \(F\prec y\) is \((1-q_j)/A\).
+Consequently \(\mathcal E/C_4\) cannot be below its value for
+sorted order: the gain minus loss is at least
+\[
+ \left(\frac{26+78\lambda}{2}-\frac{39}{A}\right)(1-q_j)\ge0.
+\]
+This estimates the original fixed path by a lower envelope; it
+does not select a path separately in different exterior words.
+
+In sorted order the exact normalized margin is
+\(39/A+3\lambda+13(r+s)+39\lambda(r'+s')-51\). Multiplying by
+\(ABC\) gives
+\[
+ C[52A^2-48AB-29A+36B+3]
+ +(52A-39)B^2+(42-29A)B-39A^2+42A-3 .
+\]
+The coefficient of \(C\) is at most \(4A^2-41A+39<0\), by
+\(B\ge A+1\) and \(2\le A\le8\). At \(C=10\) the polynomial
+becomes
+\[
+ Q=(52A-39)B^2+(402-509A)B+481A^2-248A+27.
+\]
+For \(A=2\) this is \((B-5)(65B-291)\ge0\) on integer \(B\ge3\),
+with equality only at 5. For \(A\ge3\), setting \(t=A-3\),
+four times the leading times the constant coefficient minus the
+square of the linear coefficient is
+\(100048t^3+514731t^2+840630t+424791>0\).
+The only equality of the lower envelope has \(A,B,C=(2,5,10)\).
+There \(r,s<1\) and any nonsorted path is strictly worse by the
+inequalities just proved. This recovers the unique actual
+equality profile \((d_y,d_F,d_G,d_H)=(1,1,3,7)\).
+
+### 2. The deadline of \(F\) is 1 but that of \(y\) is not
+
+For this and the next part, it suffices for a lower bound to put
+the earlier-deadline point in the \(G\) role. Indeed if \(d_G\le
+d_H\), all \(H\prec G\) words have a legal swap into \(G\prec H\)
+words, with the weight \(1+3[y\text{ first}]\) unchanged.
+The signed difference \(N_{GF}-N_{HF}\) cancels on these pairs
+and is bounded above by the weight of the unmatched
+\(G\prec H\) words. Thus \(N_{GF}-N_{HF}\le N_{GH}-N_{HG}\),
+so the sum of reverse scores in the order \(F,G,H\) is no larger
+than in \(F,H,G\). This compares lower bounds for two assignments
+of the same roles, without changing the fixed comparison in
+(6b).
+
+Put \(a=d_y,\ b=d_G\le c=d_H\), \(2\le a\le4\). Let
+\(C_4=C(a,1,b,c)\) and \(C_4^*=C(1,a,b,b)\). Pair shortening
+gives exactly
+\[
+ \begin{split}
+ \mathcal E={}&-12C_4-39(b+2)(c+3)
+ +26(\min(a,c)+2)(\max(a,c)+3)\\
+ &+13C_4^*+3(b+1)(c+2)+78(c+2)+39(b+1)(b+2).
+ \end{split}
+\]
+On \(a\le b\le c\) the coefficient of \(c\) is
+\(-(12a+48)b+2a+31<0\). At the lower-bound endpoint \(c=7\)
+the polynomial is
+\[
+ (a-1)(13b^2-55b+98)+(b-3)(65b-161)>0.
+\]
+Here the first quadratic is positive everywhere and the second
+term is nonnegative for integer \(b\ge1\).
+On \(b\le a\le c\) the coefficient of \(c\) is
+\((a+2)(14-12b)-36b+3<0\) (for \(b=1\) it is \(2a-29\)).
+At \(c=7\) the polynomial is
+\((13a+78)b^2-(81a+369)b+166a+385\); it increases with \(a\),
+since \(13b^2-81b+166>0\). Reduce to \(a=b\), already covered
+(with value 192 at the algebraic endpoint \(a=b=1\)).
+Finally on \(b\le c\le a\le4\) the coefficient of \(a\) is
+\((14-12b)(c+2)+13(b+1)(b+2)>0\): for \(b=1\) directly, and
+for \(b\ge2\) use the lower bound \(13b^2-33b+110>0\).
+Reduce to \(a=c\), the previous case. All formulas agree at
+ties. In fact these estimates give \(\mathcal E\ge50\) for
+\(d_y>1,d_F=1\): in the first case \(b=2\) gives at least 71,
+\(b=3\) at least 50, and \(b\ge4\) at least 86; the endpoint
+\(b=1\) above gives 192.
+
+### 3. Neither \(y\) nor \(F\) has deadline 1
+
+Use the same \(G,H\) lower envelope to take \(d_G=1\). Now set
+\(a=d_y,\ b=d_F,\ c=d_H\), with \(2\le a\le4,\ 2\le b\le7,\
+1\le c\le7\). Define
+\[
+ \begin{gathered}
+ C_4=C(a,b,1,c),\quad C_3=C(b,1,c),\quad
+ D_b=C(a,1,1,c),\quad D_c=C(a,b,1,1),\\
+ P=A_{(a,b,1,c)}(F,y).
+ \end{gathered}
+\]
+The exact margin is
+\[
+ \mathcal E=39P-25C_4+81C_3+13(D_c-D_b)+78(b-c).
+\]
+Indeed \(N_{GF}=N-D_b/2-3(c+2)\) and
+\(N_{HG}=D_c/2+3(b+2)\). For each order of \(a,b,c\), compute
+\(C_4=(x+1)(z+2)(w+3)\) if \(x,z,w\) are the successive labels
+in that order, and \(C_3=(\min(b,c)+1)(\max(b,c)+2)\).
+Use \(P=C(a,a,1,c)/2\) if \(a\le b\) and
+\(P=C_4-C(b,b,1,c)/2\) if \(b\le a\).
+At ties either expression gives the same count.
+
+For fixed \(a\), extend each of the six polynomials to the
+indicated rectangle, using the indicated order in all minima,
+maxima and products even outside its order region. It is affine
+in \(c\) and concave in \(b\): if \(a\le b\) it is affine in \(b\);
+if \(b\le a\) the coefficient of \(b^2\) is
+\(-39(c+3)/2\) for \(b\le c\), and \(-39(c+1)/2\) for \(c\le b\).
+Hence every value is at least the minimum of its four corners.
+Each corner is at most cubic in \(a\). Put \(t=(a-2)/2\).
+For values \(v_0,v_1,v_2,v_3\) of the corner at
+\(a=2,8/3,10/3,4\), its cubic Bernstein coefficients on \(0\le
+t\le1\) are
+\[
+ v_0,\quad
+ \frac{-5v_0+18v_1-9v_2+2v_3}{6},\quad
+ \frac{2v_0-9v_1+18v_2-5v_3}{6},\quad v_3 .
+\]
+The minimum coefficient at each corner, in order low–low,
+low–high, high–low, high–high \((b,c)\), is as follows.
+For example the high–high corner in \(abc\) has coefficient
+vector \((1422,832,502,432)\).
+\[
+ \begin{array}{c|c|c|rrrr|r}
+ \text{order}& b\text{ range}&c\text{ range}
+ &\mathrm{ll}&\mathrm{lh}&\mathrm{hl}&\mathrm{hh}&\min\\ \hline
+ abc &[a,7]&[a,7]&642&617&810&432&432\\
+ acb &[a,7]&[a,7]&642&647&942&432&432\\
+ bac &[2,a]&[a,7]&642&617&642&617&617\\
+ bca &[2,a]&[1,a]&631&642&631&642&631\\
+ cab &[a,7]&[1,a]&636&642&1356&942&636\\
+ cba &[2,a]&[1,a]&636&642&636&642&636
+ \end{array}
+\]
+These are corner coefficients from six fixed polynomial formulas,
+not a sign check on exterior deadline profiles. Bernstein basis
+functions are nonnegative and sum to one, so this proves
+\(\mathcal E\ge432>0\) throughout the final part.
+
+The group inequality (6b) now follows from exact original
+insertion counts, a lower-envelope argument, and fixed
+low-degree polynomial algebra. Its unique equality profile and
+the true sharpness example above are unchanged. Both the
+original-weight recombination and the strict \(q_0\)
+contradiction following (6b) still apply verbatim.
