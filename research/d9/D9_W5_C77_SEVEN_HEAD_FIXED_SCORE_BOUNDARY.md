@@ -977,3 +977,119 @@ For the first three keys, the fixed \((R,T,S)\) and original words are those in 
 For the five forced keys the complete physical start is \((0,0,1,1,7,7,7,23,39)\). For r1,r2,r3 use \((R,T,S)=(4,5,6)\), \((E,H)=(8,7)\). For r6,r7,r8,r9 use \((R,T,S)=(5,4,6)\), \((E,H)=(7,8)\). These roles preserve all four fixed inverse directions even when a displayed child intervenes in the reference. Under the same original role selection, the complete ten-point fixture in the preceding appendix has both residual supports \(23,39\) for all eight keys. Thus it defeats the 39/55 entrance (C77.3) for each of them. The independent comparison of normalised keys and all aliases also gives zero overlap with the frozen 33-key slice. The resulting mathematical union is \(33+8=41\) distinct keys per width, not a grade increment.
 
 The separate source reconciliation used the frozen [W4 source receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/edd8dd40926e6edf1af9c590f3c79091d655fb76/research/d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md#L32-L45) and [W5 source receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/edd8dd40926e6edf1af9c590f3c79091d655fb76/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L789-L873). It found prior paper acceptance for all eight width-four keys and seven of the width-five keys; that reconciliation did not establish the width-five cid228/r5+r7 key's own membership. No current grade is inferred for that key, and no grade or numerator is modified here. The two newer cross-group prices are not used in this appendix.
+
+## An alternative three-direction score for the eight-point branch without \(H\)
+
+This is a structured finite **alternative mechanism**, not a reduction of the preceding eight-point kernel or any change of source coverage. The 1,703-form no-\(H\) restriction of (C77.12) remains the smaller kernel. Here the point is a lower integer price, a weaker degree requirement, and a sharp parameter boundary for full original-law positivity.
+
+### 1. True hypotheses and original direction
+
+Retain the eight marks \(a,b,u,v,R,T,S,E\) with complete strict predecessor masks \((0,0,1,1,7,7,7,39)\). The fixed reference puts the seven head labels in the indicated order. Assume every exterior point is above at least one of \(v,R,T,S\) and that no exterior point has complete predecessor set \(\{a,b,u,R\}\) (mask \(23\) in this naming). Equivalently under the exterior entrance, every exterior point is above at least one of \(v,T,S\): a true minimal exterior exception to this latter condition has no exterior predecessor, cannot wait for \(E\), and must have complete mask \(23\). Conversely a complete \(D23\) point would be an exception. In particular any number of \(T\)-only children and additional true \(K_v\) points are allowed.
+
+Write \(\delta(p,q)=3N(p\prec q)-e(P)\), using the full original uniform law, and use the **fixed original inverse directions**
+\[
+(ub,TR,ST)=(u\prec b,\;T\prec R,\;S\prec T).
+\]
+With \(\nu(S)\le9\), one has
+\[
+\begin{array}{ll}
+3\delta(ub)+\delta(TR)+\delta(ST)>0,&\nu(R)\le13,\\[2mm]
+17\delta(ub)+7\delta(TR)+7\delta(ST)>0,&\text{without a cap on }\nu(R).
+\end{array}
+\tag{C77.13}
+\]
+Neither result needs a cap on \(\nu(v)\), a size condition on \(U(R)\setminus U(S)\), or an assumed reference position of \(E\).
+
+### 2. True groups and one shared compensation map
+
+Cut before the first real \(S\)-successor, or at the end if none exists. Fix the true prefix label set, the order of its exterior points and the full suffix. As above, each legal prefix order in this group glues to the same suffix. The marked prefix is an ideal \(K\ni S\), and there are at most five exterior prefix labels because \(S\) already misses \(v,R,T,E\). Their cumulative marked supports form an increasing chain of ideals in \(K\), each omitting \(S\) and meeting \(\{v,T\}\). These are precisely the admissible numerical supports
+\[
+9,11,13,15,31,39,47,55,63,167,175,183,191,
+\]
+subject to the nesting and \(K\) restrictions; the numerical domain is used only as an outer count. There is no extra requirement that a fourth support contain both \(v,R\).
+
+Use the slot and ideal recurrences from the preceding appendix. As there, if both comparison endpoints are in the suffix, zero hits give a conservative lower bound, and partial presence determines the hit exactly. Independent insertion and word-generation checks give the following diagnostics for \((3,1,1)\).
+
+| Exterior prefix length \(t\) | Forms | Sum of word counts | Sum of conservative scores | Minimum score |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 12 | 538 | 727 | 3 |
+| 1 | 54 | 12,490 | 15,625 | 15 |
+| 2 | 172 | 108,453 | 132,282 | 12 |
+| 3 | 427 | 614,929 | 751,633 | 9 |
+| 4 | 911 | 2,685,658 | 3,327,835 | \(-2\) |
+| 5 | 1,751 | 9,751,493 | 12,307,406 | \(-21\) |
+| Total | 3,327 | 13,173,561 | 16,535,508 | \(-21\) |
+
+Only four forms are negative at \((3,1,1)\). All have \(K=79\), so \(R,T,E\) are in the suffix and \(v,S\) in the prefix. All four groups become positive if the actual suffix has \(T\prec R\), which adds \(3N\) to their conservative score. In the following table the fifth possible loss for the parameter cone is also included. Exponent notation repeats a cumulative support.
+
+| Supports | \(K=79\) words | \(K=79\) centre vector | Score \((3,1,1)\) | \(K=95\) words | \(K=95\) centre vector | Score \((3,1,1)\) |
+| --- | ---: | --- | ---: | ---: | --- | ---: |
+| \(11^4\) | 73 | \((-25,-73,146)\) | \(-2\) | 396 | \((-90,-396,792)\) | 126 |
+| \(11^3,15\) | 70 | \((-22,-70,140)\) | 4 | 390 | \((-84,-390,780)\) | 138 |
+| \(11^5\) | 96 | \((-39,-96,192)\) | \(-21\) | 588 | \((-168,-588,1176)\) | 84 |
+| \(11^4,15\) | 93 | \((-36,-93,186)\) | \(-15\) | 582 | \((-162,-582,1164)\) | 96 |
+| \(11^3,15^2\) | 87 | \((-30,-87,174)\) | \(-3\) | 564 | \((-144,-564,1128)\) | 132 |
+
+For a genuinely negative group with \(R\prec T\) in the suffix, remove \(R\) from the fixed suffix and add it to the prefix label set, without changing the exterior-prefix order. The new group has \(K=95\); it is a full group, not a collection counted at an artificial multiplicity. The complete predecessors \(a,b,u\) of \(R\) were already in the prefix, the original prefix has no true \(R\)-successor, and removing \(R\) cannot remove or move the first \(S\)-successor. The data thus yield a legal group of the same original extension partition.
+
+For a fixed receiving group, reverse recovery is by inserting \(R\) **after** the first \(S\)-successor and before \(T\) in the fixed suffix. Every suffix label crossed before such an \(R\) is truly incomparable to it: all actual predecessors of \(R\) were already in the prefix, and no successor may precede \(R\) in an original word. Those labels are distinct from the already charged \(v,T,S,E\) and the \(t\) exterior-prefix labels. The first gap, before the first \(S\)-successor, belongs to the prefix and cannot be an inverse position. Hence there are at most
+\[
+\nu(R)-4-t
+\]
+inverse negative groups (and none when that bound is nonpositive). The fixed receiver determines its entire exterior order and therefore a unique row of the table. Conversely a source determines a unique receiver and no receiver is itself a source: this is a disjoint grouping of complete fibres, not overlapping per-word payments. If \(\nu(R)\le13\), the worst combined margins on the four negative rows are \(116,0,36,120\), respectively. When \(\nu(R)\le9\), only the first of those rows can contribute an actual negative group and it leaves at least \(124\) after compensation. A group with \(K=255\) necessarily exists (put the entire marked ideal first) and is not used by the map. It is strictly positive, giving strict full original-law positivity even at the degree-13 endpoint.
+
+### 3. Exact price cone at \(\nu(R)\le9+d\)
+
+For a nonzero nonnegative price \((x,y,z)\) on the ordered three original directions, fix \(d\in\mathbb Z_{\ge0}\) and retain \(\nu(S)\le9\). Uniform strict positivity over the entire stated domain holds if and only if
+\[
+\begin{aligned}
+32x-67y-10z&\ge0,\\
+40x-161y+79z&\ge0,\\
+24y-21z&\ge0,\\
+(588+96d)(2z-y)&\ge(168+39d)x .
+\end{aligned}
+\tag{C77.14}
+\]
+The boundaries are weak price inequalities, though the actual score on each finite model is strict.
+
+**Sufficiency.** The \(d=0\) cone has the four rational extremal ray directions
+\[
+(549,224,256),\qquad(63,14,16),\qquad(2301,976,824),\qquad(1701,718,602).
+\]
+Evaluation of their four linear scores on the same 3,327 forms is nonnegative except for the five \(K=79\) rows in the table. Their minima on the \(K=255\) forms are respectively \(5502,4116,128301,97773\). The right side of the last constraint after division by \(588+96d\) increases with \(d\), so every later cone is contained in this one. In particular \(x>0\) for every nonzero admissible price, as follows from the first inequality. Write \(q=(2z-y)/x\). Counting at most \(1+d\) senders for \(t=4\) and \(d\) for \(t=5\), the five rows of the compensation table give, in order, the sufficient lower bounds
+\[
+q\ \ge\
+\frac{115+25d}{469+73d},\quad
+\frac{106+22d}{460+70d},\quad
+\frac{168+39d}{588+96d},\quad
+\frac{162+36d}{582+93d},\quad
+\frac{144+30d}{564+87d}.
+\]
+The third is largest: cross-multiplying against the other four gives polynomials with coefficients (constant, linear, quadratic) \((11172,4815,447)\), \((14952,6588,618)\), \((2520,1602,171)\), \((10080,5148,513)\). These comparisons apply only to actual negative source groups, and each unused receiver is already nonnegative. For clarity, those five source forms with the opposite actual suffix order \(T\prec R\) cannot be negative on the admissible cone: their \(x\)-debt per word is at most \(13x/32\), and their other score per word then is \(2(y+z)\). The cone gives \(x\le(7/2)(2z-y)\) and \(y\ge 7z/8\), which make the adjusted score positive. Thus the same disjoint payment works for all admissible prices. The unused positive \(K=255\) group gives strictness.
+
+**Necessity from full laws, not from free mixtures.** For the first three inequalities use the indicated true \(K\) and five-point exterior chain with complete marked predecessor supports:
+\[
+\begin{array}{c|c|c}
+K&\text{supports of the five chain points}&\text{centre vector}\\ \hline
+127&(31,31,63,63,63)&(32,-67,-10)\\
+127&(31,31,31,63,63)&(40,-161,79)\\
+119&(55,55,55,55,55)&(0,24,-21).
+\end{array}
+\]
+In each case append an arbitrarily long chain above \(K\) and all five points, with no further requirements on the other base labels. The unlisted marks remain free to insert along the long tail subject only to their true predecessors/order. Their placements of highest degree in tail length put them after the indicated prefix. They do not change any of \(ub,TR,ST\), all of whose endpoints are in \(K\). The leading term in the full score is therefore a positive scalar times the specified centre vector applied to the price. All three families obey the hypotheses, with \(\nu(R)\le9\) (each of the displayed five points waits for \(R\)); a violation of the corresponding weak inequality makes the full score eventually negative.
+
+For the last row, the exterior is one chain with complete marked supports \(11^5,79^d,95^n\), for arbitrarily large \(n\); every point also waits for all earlier chain members. Here \(\nu(S)=9,\nu(R)=9+d\). Leave \(T,E\) subject to their existing predecessor relation \(T<E\), with neither required by that chain. Their placements along the \(n\)-point tail give the quadratic leading term; putting either in a bounded earlier segment contributes at most linearly. Before the first \(S\)-successor, either \(R\) is present (\(K=95\)) or \(R\) is put after one of the \(d\) initial \(S\)-successors but before the long \(95\)-tail (one \(K=79\) group per position). The leading term is thus a positive scalar times \((-168,-588,1176)+d(-39,-96,192)\) applied to the price. This is the last inequality in (C77.14). This also covers \(d=0\), when there is no late-\(R\) group. These constructions prove necessity without asserting that a limiting group itself is a full original law.
+
+At \(d=4\) the price \((3,1,1)\) meets the last row with equality. With \(d\) unbounded the last row tends to \(96(2z-y)\ge39x\). The smallest nonzero integer price total in this limit is 31, uniquely \((17,7,7)\). For a short integer check with total at most 31, \(y\ge7z/8\) and the first row give \(x\ge549z/256\), so \(1\le z\le7\); \(z=0\) would force the zero price by the limit row. Integrality now gives \(y\ge z\). If \(y\ge z+1\), then \(x\ge(77z+67)/32\) from the first row but \(x\le32(z-1)/13\) from the limit, incompatible for \(z\le7\). Thus \(y=z\), leaving \(77z/32\le x\le32z/13\); only \(z=7,x=17\) admits an integer in these seven intervals, and this price meets all rows.
+
+### 4. Two complete boundaries
+
+* For \(d=5\), take the true chain construction \(11^5,79^5,95^{1019}\) after the eight marks. It has \(\nu(S)=9,\nu(R)=14\) and exact original counts
+  \[
+  (Z,N(ub),N(TR),N(ST),N(ba))
+  =(568581534,125355583,6791238,564774836,163941834).
+  \]
+  The \((3,1,1)\) full-law score is \(-9201\). On this family with length \(n\) of the final section, its score is \(82509+10599n-21\binom n2\), giving \(1578\) at \(n=1018\). The degree-14 effect is a full-law failure, not just the loss of one exterior group.
+* For the genuine \(H\) obstruction use the full physical masks \((0,0,1,1,7,7,7,23,39,303,815,1855,3903)\), ordered first as \(a,b,u,v,T,R,S,E,H\) and then the exterior labels. This is width four and D9, with \(Z=4095\) and \(N(b\prec a)=1215\). Its full centre vector is \((225,-360,-474)\), giving scores \(-159\) at \((3,1,1)\) and \(-2013\) at \((17,7,7)\). Consequently neither price may be transferred into the presence of a genuine \(R\)-only \(D23\) mark by merely ignoring it.
+
+This appendix concerns only the no-\(H\) eight-point branch and its exact three-price cone. It preserves the preceding independent dual-support theorems and their source and grade boundaries.
