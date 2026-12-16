@@ -471,3 +471,118 @@ The weighted comparisons and their reversed raw-label pairs are:
 In the original colex list of incomparable pairs, the new comparison \(v\prec u\) has index 3 in both references. The complete replacement scores in ascending colex notation are r1 `[[1,66],[3,6],[6,11],[9,13],[12,2]]` and r2 `[[1,66],[3,6],[8,11],[9,13],[11,2]]`. All five are genuine fixed reference inverses. The singleton branch likewise gives the fixed inverse \(S\prec R\). Hence the whole mathematical obligation (excluding all reference inversions at or below \(1/3\)) follows, but **not** positivity of the original five-term weights. Same-record r3/r4 have canonical suffix `39,247`, a different normalized key not claimed here.
 
 The integer proof and the physical source bridge were checked independently. This is whole-key **mathematics** with a structured finite replacement. The live W5 \(P\) union and the 702/834 frozen per-key exports still have no completed anti-join for this key. No new P/F/U grade or current coverage increment is inferred, no shared index is edited, and no old verifier is used.
+
+
+## The 39/55 common-entry replacement: a signed slice of 26 native obligations
+
+This is a distinct structured finite theorem and a checked source slice, not a reproof of the earlier cid505/r1–r2 key. The slice contains 26 normalized keys with 52 original aliases in **each** width catalogue, with identical sets, not 52 keys across the two widths. Alias multiplicities within the slice are not uniform. The slice is not claimed maximal.
+
+### True entry, fixed comparisons, and the prefix kernel
+
+Name the three roots \(R,T,S\) in their order in the fixed original majority reference. The eight marked labels \((a,b,u,v,R,T,S,E)\) have complete predecessor masks \((0,0,1,1,7,7,7,e)\), \(e\in\{39,55\}\). Assume \(\nu(v),\nu(S)\le9\) in the full poset and
+\[
+ \forall z\text{ unmarked}:\qquad v<z\ \text{or}\ S<z\ \text{or}\ E<z\
+       \text{or}\ \{R,T\}\subseteq D(z).
+\tag{C77.3}
+\]
+Put \(B_R=U(R)\setminus U(S)\) and \(B_T=U(T)\setminus U(S)\). In type 39 if \(|B_R|\le1\), the single-private-successor swap/rotation used above gives \(\Pr(S\prec R)\ge1/3\). In type 55 it gives the same bound against either fixed root whose corresponding \(B\) has size at most one. These are fixed real inverses; no choice is made inside a conditioned group. In the remaining cases
+\[
+ 210\delta(u,b)+62\delta(T,R)+67\delta(S,T)>0,\qquad
+ \delta(i,j)=3N(i\prec j)-e(P).
+\tag{C77.4}
+\]
+Thus all original inverses cannot be strictly below \(1/3\). The old reference multipliers need not have the same sign as (C77.4).
+
+Cut each original word just before the first true \(S\)-successor, using the whole word if none. As above, fix the actual prefix set, the prefix exterior order, and the entire suffix. The prefix is an ideal; every admissible prefix rearrangement preserving that data glues to the same suffix and has the same first successor. Denote by \(K\) its intersection with the marked set. It is an ideal containing \(S\). Use only the increasing accumulated supports \(D_j\subseteq K\) of the fixed exterior chain, which impose exactly its original marked restrictions. There are at most five such exterior points because \(S\) already misses \(v,R,T,E\). Since \(v\) already misses six marked labels, at most three exterior points are not above \(v\); therefore \(D_j\) contains \(v\) for \(j\ge4\).
+
+- For 39, \(E\) does not wait for \(R\), so the condition \(|B_R|\ge2\) reserves at least two of the five exterior points not above \(S\) to wait for \(R\). Thus \(D_j\) contains \(R\) for \(j\ge4\).
+- For 55, \(E\) already consumes one place in each of \(B_R,B_T\). These conditions reserve one **other** exterior point for each of the two roots, possibly the same exterior point. Thus both roots are required in \(D_j\) only for \(j\ge5\), not for \(j=4\).
+
+The two allowed accumulated support sets, obtained from the marked ideals, are
+\[
+\begin{array}{c|l}
+39&9,11,13,15,31,47,55,63,167,175,183,191\\
+55&9,11,13,15,31,47,55,63,183,191.
+\end{array}
+\]
+In particular the support set does not allow sets containing \(S\), and for \(j\ge4\) or \(j\ge5\) impose the stated type-specific constraints in addition. Every real form lies in this finite domain.
+
+One reproducible count uses the mask recurrence immediately above in this note, with the eight true masks for type \(e\), the present list of supports, and only the three pairs in (C77.4). Explicitly, enumerate \(0\le t\le5\), marked ideals \(K\ni S\), and all \(D_1\subseteq\cdots\subseteq D_t\subseteq K\) satisfying the type rules. On \(K\) and the exterior labels \(z_1,\ldots,z_t\), set the latter's required predecessor mask to \(D_j\cup\{z_{j-1}\}\) (no previous label when \(j=1\)). From an ideal \(I\) with \(n(I)\) words, append each allowed new label, adding \(n(I)\) to the target count and, for each pair whose two labels are both in \(K\), the previous hit count plus \(n(I)\) if the appended label is the pair's second and its first is in \(I\). If only the first comparison label is present count every prefix word; if only the second or neither is present count zero, conservatively in the latter case. Multiply the three centered counts by \(210,62,67\), respectively. A separate combinatorial count fixes the marked \(K\)-word and inserts the exterior chain into nondecreasing slots, starting each exterior label after the latest actual label of its \(D_j\); prefix sums count all insertions.
+
+| Exterior prefix length \(t\) | 39 forms | 39 minimum | 55 forms | 55 minimum |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 12 | 216 | 10 | 216 |
+| 1 | 46 | 945 | 35 | 729 |
+| 2 | 145 | 729 | 109 | 513 |
+| 3 | 363 | 513 | 270 | 297 |
+| 4 | 388 | 4089 | 567 | 6 |
+| 5 | 551 | 1896 | 590 | 15 |
+| Total | 1505 | 216 | 1581 | 6 |
+
+In total **3086 forms and 9,479,915 finite prefix words**; sums of the integer scores are \(299544450\) and \(276501525\). These are computational kernel diagnostics, not native case counts. By positivity in each real group and original-word addition (C77.4) follows. The third, independent count used direct forward generation and agreed with both recurrences; none of these steps runs the old verifier.
+
+### Three attainable extremal constraints and the narrow weight claim
+
+For weights \(x,y,z\) on the same three directions, the formwise conditions reduce to \(A_0(x,y,z)^{\mathsf T}>0\) for
+\[
+ A_0=\begin{pmatrix}-25&-73&146\\189&-105&-495\\-498&1536&141\end{pmatrix}.
+\]
+Here are true witnesses of all three rows, with marked head \((0,0,1,1,7,7,7,55)\) before the listed complete masks. The tail names are \((X,z_1,\ldots,z_5)\) in the listed order. The first group's suffix begins with \(z_5\) and then \(R,T,E,X\), and its four early exterior labels have their chain order. In the other two groups \(X\) is the first \(S\)-successor and is the entire suffix; the five earlier exterior labels keep their chain order.
+
+| Row | Native physical example | Complete continuation masks | Full \(Z\) | Full \(N(b\prec a)\) | Group \(N\); three hits; new score |
+| ---: | :--- | :--- | ---: | ---: | :--- |
+| 1 | cid506 | \(55,11,523,1547,3595,7759\) | 54348 | 15316 | \(73;\ (16,0,73);\ 6\) |
+| 2 | cid508 | \(119,31,543,1599,3647,7743\) | 12217 | 3513 | \(2625;\ (938,840,710);\ 15\) |
+| 3 | cid508 | \(119,11,523,1567,3615,7743\) | 32220 | 9048 | \(7932;\ (2478,3156,2691);\ 99\) |
+
+Their \(K\)'s and cumulative masks are \(79;(11,11,11,11)\), \(255;(31,31,63,63,63)\), \(255;(11,11,31,31,63)\). In the first group the suffix has \(R\prec T\), so the lower treatment of that missing comparison exactly attains zero hit. Each real model is width four, degree at most nine (maximum nine), with the required private successors and strict \(b\) minority. Adding a five-antichain above the whole model preserves the native entry and all comparison probabilities and gives exact width five. The small price \((7,2,2)\) is not valid groupwise: its three negative forms have scores \(-29,-132,-14\), and in particular the real first witness gives \(-29\).
+
+For sufficiency of the three rows, use columns of \(V\) equal to
+\[
+ (82835,24429,26446),\quad (26061,7687,8306),\quad (17155,5073,5474).
+\]
+They satisfy \(A_0V=\operatorname{diag}(6924,6924,20772)\), \(\det A_0=62316\). Evaluate each form's three centered counts against these columns using the same kernel; all scalar products are nonnegative, with exactly two zero scores per column and no zero count vector. Therefore strict positivity of the three rows implies strict positivity on every form, while the three physical examples prove necessity for a groupwise result. The reduction to three rows still uses the finite kernel in the sufficient direction.
+
+The least total of integer weights for this cone is \(339\). Indeed \(d=z-y>0\), all three ray ratios \(y/d\) lie strictly between \(12.11\) and \(12.66\), and each ray's total weight divided by \(d\) is larger than \(339/6\). A total at most \(339\) thus gives \(1\le d\le5\); substituting the seven possible integer pairs in the strict rows and \(x\le339-2y-d\) gives intervals for \(x\):
+\[
+\begin{array}{c|rrrrrrr}
+(d,y)&(2,25)&(3,37)&(4,49)&(4,50)&(5,61)&(5,62)&(5,63)\\\hline
+[\min x,\max x]&[85,84]&[126,125]&[167,166]&[170,169]&[207,206]&[210,210]&[214,208].
+\end{array}
+\]
+This sharpness is only for the **three fixed directions and strict positivity in every true group**. It does not rule out cheaper full-law compensation or different fixed comparisons.
+
+### Exact frozen scope, formal aliases, and why the physical numbering matters
+
+For the source slice use the [frozen 085 denominator](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0d9e4550c55cbf3d5b0b6d8f34a22907a9bb0377/research/d9/D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md#L5) and [formal normalizer](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0d9e4550c55cbf3d5b0b6d8f34a22907a9bb0377/research/d9/D9_W4_085_FORMAL_OBLIGATION_INDEX.py#L35-L43). The original archive SHA-256 is `37ba683847007a7fe80a5682d079ccbccce82c1614487d4ebdd9bb672027cc0c`; its `singleton_two_leaf/independent/packet.json` SHA-256 is `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`. The same frozen archive's `singleton_two_leaf/independent/PROOF.md` lines 11–17 establish the phase-0 pivot \(v=\mathrm{raw}3\), true neighborhood exhaustion for type 1, and minimization of the entire physical pivot-incomparable mask string with the prior stage head fixed.
+
+- **Mode 1:** The claim is conditional on actual exhaustion, not on \(h(v)=0\) in one conditioned word or on the eight displayed labels alone. Every unmarked point is truly above \(v\), so (C77.3) holds. All selected mode-1 aliases are in phase 0.
+- **Mode 0, 39:** The physical marked \(E\) has mask 23, and the given reference puts its root (raw4) second among the three roots, giving reference-redeclared mask 39. Suppose an unmarked point fails (C77.3); choose one truly minimal among such failures. A predecessor failing (C77.3) would contradict minimality, and an unmarked predecessor satisfying one of its clauses would pass that clause upward. Thus all predecessors of the minimal failure are marked, and cannot include \(v,S,E\) or both \(R,T\). Its complete **physical** support mask is at most \(7+\max(2^{\mathrm{raw}R},2^{\mathrm{raw}T})\le71\). In the chosen mode-0 slice the physical ninth mask is at least 103. The minimal failure is available at that physical slot while retaining the first eight identities of the true canonical numbering, contradicting its lexicographic minimum. Comparing against the reference-recoded ninth mask instead of the physical ninth mask is not the argument.
+- **Mode 0, 55:** In each selected reference \(R,T\) are raw4/raw5 in one order or the other, \(S\) is raw6. The same minimal failure has complete physical mask at most \(39\), and already available after the first seven labels because it does not wait for \(E\). It would preempt the physical eighth mask 55. A reference may place \(E\) earlier than \(S\); the argument uses the physical canonical slots, not that reference ordering.
+
+All 52 listed aliases have the fixed true inverses for the single-private comparison and the three-weight proof (C77.4): more explicitly, the frozen incomparable-pair colex indices in the order \((u\prec b,T\prec R,S\prec T,S\prec R)\) are \((1,6,8,9)\), \((1,8,6,9)\) for the two eight-alias groups of 39; and \((1,6,9,8)\), \((1,6,8,9)\) for the two eighteen-alias groups of 55. In each entry the written direction is the inverse of the original reference, regardless of the physical order of the pair's labels. The original initial labels and their reference identities are preserved.
+
+Here are the **26 individual key groups** by original record and full alias membership (semicolon separates distinct keys in one record):
+
+| Raw record | Complete aliases for each included key |
+| --- | --- |
+| cid228 | r11,r12 (mode 1) |
+| cid229 | r1,r3 (mode 0); r7,r8 (mode 1) |
+| cid501 | r5,r7; r6,r8 |
+| cid502 | r5,r7; r6,r8 |
+| cid503 | r3,r4 |
+| cid504 | r3; r4 |
+| cid505 | r3,r4 (not r1,r2) |
+| cid506 | r1,r2,r4,r5; r3,r6 |
+| cid507 | r1; r2; r3; r4 |
+| cid508 | r1,r3; r2,r4 |
+| cid761 | r1,r2,r3,r4 |
+| cid762 | r1,r3; r2,r4 |
+| cid763 | r1,r2 |
+| cid764 | r1,r2 |
+| cid765 | r1,r2,r3,r4 |
+| cid766 | r1,r2 |
+
+The independent normalization and alias closure across all seven phases reproduce 9 keys / 16 aliases of type 39 and 17 / 36 of type 55, with no additional alias of these particular keys. Sorting by numerical normalized tuple, compact JSON and one LF per entry, the `[family,key]` SHA-256 is `6c381dc374b3b626367660fe54df611091bd751bb4804b3148d6e95c5ee375d0`; the corresponding `[family,key,sources]` digest is `c76835c8cd8f3ca67a858282696701d3dd1337b5f207395fb4eeeb21c8d34b1c`, with sources kept in original packet order as `[phase,cid,ri,physicalMasks,word,mode,originalTerms]`. Both hashes agree across the two width filters.
+
+This is independently checked structured finite mathematics for the stated 26-key slice, with its original source entrance separately checked. It is not closure of the maximal possible slice, the earlier 247 key's aliases, the old score, or any claim of a current F/P/U upgrade or native count increase. No old verifier was used.
