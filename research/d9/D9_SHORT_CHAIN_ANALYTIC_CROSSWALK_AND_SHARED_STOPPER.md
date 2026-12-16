@@ -228,3 +228,116 @@ F(D_0)=58+17D_0-4\binom{D_0+1}{2}-\binom{D_0+2}{3}.
 Its second finite differences are negative for \(D_0\ge0\). On the integer interval \(0\le D_0\le6\), the minimum is therefore at an endpoint; \(F(0)=58,\ F(6)=20\). This pays the whole \(h_v=0\) subdomain directly, with all true multiplicities. The other subdomain \(h_b=0<h_v\) is still covered by its 840-case exact table, minimum 23; no proof avoiding that kernel is used here.
 
 Finally sum integer scores separately for each original fixed row over all complete exterior orders, never giving normalized conditional probabilities equal weight. The two entrances and their ancestor hypotheses remain separate: a new exterior point waiting for \(a,u\) alone would still allow the first gate but is a genuine distinguisher, not a continuation of the second.
+
+## Three-point private chain with three immediate leaves: seven SMALL/model-5 banks
+
+This append records one complete **4,661-profile structured-finite fallback** and the independently reviewed short proofs indicated below. Only r2 and r3 here have a proof that removes their dependence on that common finite fallback. The earlier crosswalk remains a historical statement about separate arguments; no source key, grade or coverage statistic is updated by this append.
+
+**Frozen source and original directions.** The same 085 \(\texttt{small\_lemmas/metadata.json}\) (SHA-256 \(\texttt{bbab5dbdfb130a966aecc6a86e03346df73e388b1478ea54399ec8451c93ddf4}\)), model 5 from line 257, has physical word \(\texttt{auvwbcd}\) and complete masks \((0,1,1,1,0,16,48)\). The first seven original rows are listed below; each has one original literal identity. Their sorted tagged-key digest is \(\texttt{12ebacc6b1e1d180cf801d6fdacb303248a864223688df52680fde09db96630e}\), the corresponding frozen full-source digest \(\texttt{b9c28e3ab5dd4b8f8c100515ac713e07a62d2631a9085ee9755113f9482e8382}\). The historic source profile count was 7,000 per row, not the profile count of the new six-label recovery. The original setup also appears in the [three-chain short-chain entrance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1c1fbc640db1f07e780c3adefee5856c93b994d/research/d9/D9_W4_THREE_SUCCESSORS_3_CHAIN_PREFIX_PAPER_2026-12-12.md#L3-L13).
+
+Use \(\delta_E(xy)=3N_E(x\prec y)-N_E\) for integer counts after freezing a whole real exterior word (not an exterior probability). Define four fixed prices
+\[
+Q_3=\delta(ub)+\delta(vu)+\delta(wv)+\delta(cw),\quad Q_2=\delta(vu)+\delta(cv)+\delta(wc),\quad
+Q_1=\delta(cu)+\delta(vc)+\delta(wv),\quad Q_0=\delta(uc)+\delta(vu)+\delta(wv).
+\]
+
+| r, literal (line) | Original inverse comparisons (unit weights) | Fixed price used here |
+|---|---|---|
+| r1 \(\texttt{abuvwcd}\) (270) | \(vu,ub,wv,cw\) | \(Q_3\), same score; finite |
+| r2 \(\texttt{abuvcwd}\) (295) | \(vu,cv,wc\) | \(Q_2\), same score; paper below |
+| r3 \(\texttt{abuvcdw}\) (315) | \(cv,wd\) | \(Q_2\), replacement by three actual inverses of the same literal; paper below |
+| r4 \(\texttt{abucvwd}\) (330) | \(cu,wv,vc\) | \(Q_1\), same score |
+| r5 \(\texttt{abucvdw}\) (350) | \(cu,wd\) | \(Q_1\), replacement |
+| r6 \(\texttt{abucdvw}\) (365) | \(wv,vd\) | \(Q_1\), replacement |
+| r7 \(\texttt{abcuvwd}\) (380) | \(ba,vu,uc,wv\) | \(Q_0\), replacement omitting \(ba\) |
+
+Every new direction above is an inversion of its **own** original named word, not a new choice after exterior conditioning. In particular \(Q_2\) for r3 is not an identity with the original two-term score \(cv+wd\). For r4–r7 the conservative certificate retains the finite fallback and the signed short table below; it does not assert a catalogue grade.
+
+### One common 4,661-profile fallback for the four prices
+
+The real source separator is the entire private chain \(P\setminus\uparrow a=b<c<d\), opposite the three genuine immediate private leaves \(u,v,w\) of \(a\) (full \(D=\{a\}\)); the full retained seven-label set is an ideal. For this calculation retain only the six-point lower ideal \(Q=(a,b,u,v,w,c)\), complete masks \((0,0,1,1,1,2)\), and keep \(d\) **in** the complete actual exterior word. All exterior labels other than \(d\) succeed \(a\). With true upper stopping gaps \(h\) in this six-label physical order, D9 gives \(h_{\rm leaf},h_b,h_c\le5\) (four true internal incomparables each), and \(0\le h_b\le h_c\).
+
+- If \(h_a=0\), the common box has \(\binom72\,6^3=4536\) profiles, exactly the same six-label counting interface as model 4, but with these four prices.
+- Otherwise the first held exterior label is precisely \(d\), the only exterior incomparable to \(a\); consequently \(h_a=1,\ h_b=h_c=0\), and \(1\le h_u,h_v,h_w\le5\) since the earliest exterior label is incomparable to all three. This gives \(5^3=125\) extra profiles. There is no global zero cutoff assumption for any leaf in the first case.
+
+For each price, use the **same** original completion algorithm above: the 90 bare six-point words weighted by the weak-gap recurrence, or the independent ideal-by-gap calculation recording a comparison at the insertion of its second endpoint. This retains all same-hole named orders and the fixed full exterior, including \(d\). The two-shell raw minima are
+\[
+\begin{array}{c|r|rrrr}
+&\#&Q_3&Q_2&Q_1&Q_0\\ \hline
+h_a=0&4536&58&81&126&156\\
+h_a=1,\ h_b=h_c=0,\ 1\le h_{\rm leaf}\le5&125&270&315&315&132\\
+\text{union}&4661&58&81&126&132
+\end{array}
+\]
+so the full certificate is independent of all refinements below. Raw residues are summed over actual exterior words, with their exact completion multiplicities. Do not replace this box by the much larger old source profile table, and do not charge four separate kernels for the one common insertion calculation.
+
+### r2 and r3: corrected first-gap payment, with the sharp conditional bound \(Q_2(E)\ge81\)
+
+First require \(a\) in gap 0 and fix the actual skeleton preserving \(a,b,u,c\) together with the whole exterior word. The two missing leaves \(v,w\) have true initial segments of available positions after \(a\), of lengths \(V,W\). Let \(I,J\) count the actual positions after \(a\) and respectively before \(c,u\) (use \(I=0\) if \(c<a\)). Thus \(p=\min(V,J)\). All split holes produced by the actual \(u\) remain; no older computation treating \(u\) as merely a cutoff rather than a real splitting label is used.
+
+On a single completed word, \(Q_2/3=[v\prec u]+[w\prec c\prec v]-[v\prec c\prec w]\). The first term in this held skeleton has count \(pW+\min(p,W)\), the increment being the second legal same-hole leaf order. The opposite \(c\)-sides in the last terms have no such increment. Their difference gives
+\[
+F=W\bigl(p-\min(V,I)\bigr)+V\min(W,I)+\min(p,W). \tag{5.1}
+\]
+When \(u,c\) both use gap 0, \(b\) also uses gap 0. The six real \(a,u;b,c\) orders \((aubc,abuc,abcu,bauc,bacu,bcau)\) in (5.1) give in order
+\[
+5+3h_v-2h_w,\quad 10+3h_v-h_w,\quad 15+2h_v+h_w,\quad
+4+2h_v-h_w,\quad 8+h_v+h_w,\quad 3+h_w.
+\]
+Thus this always present real group gives \(F_0=45+11h_v-h_w\ge40+11h_v\).
+
+If \(u\) is late and \(c\prec u\), each word already has \(v\prec u\) or \(c\prec v\). If \(u\prec c\), then \(J\ge2,\ W\le9\). Formula (5.1) is nonnegative for \(V\le J\) or \(W\le I\). Otherwise \(V\) cannot equal \(I\): \(c\) is not a true \(v\)-successor and in the skeleton the last admissible position cannot stop between the two sides of \(c\). Separate \(V\le I-1\) from \(V\ge I+1\); (5.1) is decreasing in the first range, increasing in the second. The respective bounds
+\[
+I(I-1)-(I-1-J)W+J,\qquad I(I+1)-(I-J)W+J
+\]
+are at least \((I-5)^2+4,\ (I-4)^2+4\), using the actual ranges. Hence late \(u\) never needs the first-gap reserve.
+
+For \(u\) early and \(c\) at actual late gap \(t\ge1\), write \(x=h_v\). If \(h_w<t\), \(w\prec c\) already holds in each word. Otherwise \(W>I\), and the skeleton score is nonincreasing in \(W\), so use \(h_w=5\) for a lower bound. With \(b\) at gap 0 the actual skeleton prefixes are \(b,a,u;\ a,b,u;\ a,u,b\), with \((I,J)=(t+2,1),(t+3,2),(t+3,1)\). For \(b\) in actual gap \(1\le j\le t\) use \((t+3,1)\), keeping the true same-gap order \(b\prec c\) at \(j=t\). Equation (5.1) gives the following lower values \(A_*,B_*,C_*\) for the three prefixes and \(C_*\) or \(D_*\) for each possible late \(b\):
+\[
+\begin{array}{c|rrrr}
+& A_* & B_* & C_* & D_*\\ \hline
+t\le x & 9-(t+2)(5-x) &20-(t+3)(5-x)&10-(t+3)(5-x)& C_*\\
+t>x &9-(x+2)(6-t)&20-(x+3)(6-t)&10-(x+3)(6-t)&10-(x+2)(6-t)
+\end{array}
+\]
+In the second row use \(C_*\) when \(j\le x\), \(D_*\) otherwise. If \(t\le x-1\), then \(A_*\ge0,\ B_*\ge8\); \(C_*\) can be negative only at \(t=1\) and then at most two terms cost two units each. If \(t\ge x+2\), \(A_*\ge(t-3)^2,\ D_*\ge1,\ C_*\ge(t-2)(t-3)-2,\ B_*\ge8\); at most \(x+1\le4\) terms of \(C_*\) are present. Consequently only the **two actual adjacent layers \(t=x,x+1\)** can require payment.
+
+In those two layers the first three lower terms agree:
+\[
+A_*=x^2-3x-1,\quad C_*=x^2-2x-5,\quad B_*=C_*+10;
+\]
+the second can have one additional late \(b\) term \(A_*+1\). Put \(T_*=A_*+B_*+C_*+x\min(0,C_*)\); the two lower bounds are \(T_*,T_*+\min(0,A_*+1)\), with absent layers or positions charged only by negative part. At \(x=1\) they are \(-11,-13\), and the always real first-gap reserve gives \(51-11-13=27\). Otherwise \(A_*\ge-3,\ C_*\ge-5\) by integer \(x\ne1\); the two possible debts are at most \(3+5x,\ 5+5x\), leaving \(32+x>27\). Thus \(Q_2(E)\ge3\cdot27=81\). If \(h_a=1\), first apply the same proof to the real subfamily with \(a\) in gap 0. In every additional word \(b<c<d<a<u,v,w\) (with the leaves still unordered), hence \(cv=1,\ wc=0\) and \(Q_2/3=[v\prec u]\ge0\).
+
+True boundary checks: the six-point head with complete suffix masks \((5,77,239,495,1007)\) has a unique exterior word and \(Z=609,\ (vu,cv,wc)=(203,178,255),\ Q_2=81\) (private chain length two). The true three-chain full masks \((0,0,1,1,1,2,34,5,141,399,911)\), with \(d\) physical 6, attain these same counts on exterior \(\texttt{7,8,6,9,10}\), but its full score is 969, not 81. The real six-hole control \((0,0,1,1,1,2,5,77,207,495,1007,2031)\) gives \(Z=867,(vu,cv,wc)=(289,197,378),Q_2=-9\); only \(w\) exceeds D9, reaching ten incomparable names. It is a boundary outside D9 (and not a three-chain source counterexample). The proof above uses neither the superseded layer values from the calculation that omitted \(u\)'s hole split nor the 4,661-profile fallback.
+
+### r4–r7: signed seven-negative-suffix reduction
+
+For \(Q_1\) put \((x,y,p,q)=(u,c,b,a)\), for \(Q_0\) put \((x,y,p,q)=(c,u,a,b)\). Here \(p,q\) name the true predecessors of \(y,x\), respectively, and \(v,w\) always wait for \(a\). Each bare word has signed degree \(D=[y\prec x]+[v\prec y]+[w\prec v]-1\) in units of score divided by three. Let \(A(R)\) be the sum of \(D\) over all bare words ending in a given nonempty named suffix \(R\) of length at most five. The empty-late totals for \(Q_1,Q_0\) are respectively \(45,52\). The seven negative suffix values (the same for both prices) are
+\[
+(vw,yvw,pyvw,xyvw,pxyvw,xpyvw,qxyvw):\qquad(-3,-3,-1,-2,-1,-1,-1).
+\]
+They are obtained by restoring whole early prefixes of the only three bare words having negative degree and retaining all positive words with matching suffixes; alternatively use each of the 90 bare words and add its degree to every nonempty proper suffix. All other suffix totals are nonnegative.
+
+In gap \(i>0\) let \(F_i=\{z\in Q:h_z\ge i\}\), nested true upper sets, no positive gap allowing both \(a,b\). For first occupied gap \(i\), put \(F=F_i\); for second occupied gap \(j>i\) put \(G=F_j\). The one-gap total is \(C_1(F)=\sum_{R\subseteq F} A(R)\) over proper nonempty ordered suffixes. The exactly two-gap total \(C_2(F,G)\) multiplies each such \(A(R)\) by the length of the longest final segment of \(R\) lying in \(G\), **capped by \(|R|-1\)** so the first occupied gap is nonempty. For \(k\) additional occupied gaps, at most \(\binom{\ell}{k+1}\) cuts of that final segment of usable length \(\ell\) are possible; apply this bound only to negative \(A(R)\).
+
+The independently checked small sums (two columns \(Q_1/3,Q_0/3\)) are
+\[
+\begin{array}{c|rr@{\qquad}c|rr}
+F&C_1(F)&& (F,G)&C_2(F,G)&\\ \hline
+vw&9&12&(yvw,vw)&-6&-6\\
+xvw&57&75&(pyvw,vw)&-8&-8\\
+qxvw&60&96&(pyvw,yvw)&20&6\\
+yvw&32&28&(xyvw,yvw)&61&62\\
+pyvw&41&28&(pxyvw,yvw)&106&70\\
+xyvw&147&158&(qxyvw,yvw)&75&98\\
+pxyvw&207&170&&&\\
+qxyvw&165&248&&&
+\end{array}
+\]
+If \(F\) omits \(v\) or \(w\), all suffixes contribute nonnegatively. To verify the totals retaining both, for first gap \(i\) and second gap \(j\), set \(r=5-i,\ s=5-j\). The additional columns of cuts cost at most \(\binom{s}{k}\) choices for \(k\) further occupied gaps. The following grouped lower bounds include all possible second and later gaps:
+
+- For \(F=vw,xvw,qxvw\), only \(vw\) can give debt, at most \(3r\) below \(C_1(F)\). For \(F=yvw\), use \(28-6r-3\binom r2\).
+- For \(F=pyvw\), if \(G\) lacks \(yvw\) the deficit after fixing the second gap is at most \(8+4s\); if \(G\) contains \(yvw\), the lower bound is \(6-6s-\binom s2\ge-8-4s\) for \(0\le s\le3\). Thus the combined lower bound is \(28-8r-4\binom r2\).
+- For \(F\supseteq xyvw\), a \(G\) lacking \(yvw\) makes the longest negative usable suffix at most two, giving lower bound \(-19-8s\). For \(G\supseteq yvw\), the relevant two-gap table gives at least 61; enlarging \(G\) can add at most two negative length-four suffix payments, so 50 suffices. The three-, four-, and five-gap negative costs have coefficients at most \(24,11,2\) from the seven-entry table (no \(F\) contains both \(p,q\)). Thus use \(50-24s-11\binom s2-2\binom s3\). Taking the smaller of these two bounds for \(s=0,1,2,3\) gives \(-19,-27,-35,-57\), total cost at most 138, against \(C_1(F)\ge147\).
+
+The worst complete first-gap group over the categories is therefore bounded below by \(0,0,0,-8,-28\) for \(r=0,1,2,3,4\). Each real first occupied gap occurs only once in this sum, apart from the separate empty-late group. This gives \(Q_1(E)\ge3(45-8-28)=27\), \(Q_0(E)\ge3(52-8-28)=48\) on the real gate. The short proof still keeps the displayed fixed integer suffix tables; the section retains the common finite certificate and does not infer any grade or wider cutoff. The seven original source identities are not new coverage entries merely because different proofs or legal fixed directions are recorded here.
