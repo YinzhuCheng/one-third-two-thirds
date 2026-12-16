@@ -1737,3 +1737,35 @@ Each exact source is a singleton in the frozen 085 `two_chain` phase-0 mode-0 ba
 The [earlier V312 cohort](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c9c8dcb08e0b48f6c9439680eb4214e7cef3501b/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L195-L199) is aggregate, and the exact two members come from `ledger/LARGE34D6_AUDIT_BIND.json` (SHA-256 `1d8090eea02977f330360b0a0851081f93f0f48b70c13c7fe8fe88da4a3c60f5`, archive `8803996e074033151e25960b4525f0670688e018d5c62299f2a9522522472340`). They alone stop depending on their 30 and 10 old flags; no claim is made that the shared bank retires. Independent exact source reconciliation found ord854 in neither active paper nor finite cohorts, including later V311–316 bindings. In particular, [ord855 and ord857 already accepted at r2](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c9c8dcb08e0b48f6c9439680eb4214e7cef3501b/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L903-L907) use the opposite cR orientation, not these r1 references. These particular r1 entries also miss the earlier four-antichain, rank, and sole-R paper routes. No other native key or width is counted.
 
 **Current exact grades:** paper **128,903 / 129,695 (99.38934%)**, 231,707 aliases; structured finite **408 / 545**; unclassified **384 / 514**; total non-paper **792 / 1,059**. Accepted proof union **129,311 / 129,695 (99.70392%)**, 232,252 aliases. Two F→P and one U→P, three distinct original aliases; unchanged denominator.
+
+## D11 aligned 3:2:2: ten finite keys and three unclassified keys now paper
+
+The [whole paper theorem on every true exterior word](https://github.com/YinzhuCheng/one-third-two-thirds/blob/741a63bc64bc440c3c29578ab1059337d9b6e9a6/research/d9/D9_TWO_CHAIN_LOW_RANK_D11_WITH_D13_DONOR.md#L22-L78) keeps the genuine \(H=(a,b,u,v,c,R,S)\) lower ideal, complete masks `(0,0,1,1,2,5,11)), and the D9 native canonical \(K_c\). The physical mask 11 imposes the actual (c,R,S,\{u,v\},\{b,v\}) first-support alternatives even when \(K_c\) is not exhausted. The fixed alternate `3δ(vu)+2δ(cv)+2δ(Rc)` has original integer score at least 156 per complete actual exterior word. Each direction is independently checked as a true inverse of the specific original reference below; the opposite `cR` theorem does not authorize this orientation. No claim is made that the alternate equals the old source banks. The [separate strict-minority result](https://github.com/YinzhuCheng/one-third-two-thirds/blob/741a63bc64bc440c3c29578ab1059337d9b6e9a6/research/d9/D9_TWO_CHAIN_LOW_RANK_D11_WITH_D13_DONOR.md#L80-L151) uses 82 endpoints and is **not** a dependency of this paper grade; neither is the Q2 1,720-vector cross-check. Frozen and live new-proof blob `e199b143acff24be4bb892267bb0a1d9432e97fd`.
+
+These exact one-based original coordinates come from the phase-0 mode-0 frozen 085 `two_chain` packet (unpacked SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`). Each alias has the displayed seven masks in physical order followed by its actual final mask if one exists. The pair 305/308 alone normalizes to the same key; all other entries are singletons.
+
+| Raw ordinal | cid/ref | Exact original literal | Final physical mask after H | Original colex | Prior W5 |
+|---:|---|---|---:|---|---|
+| 305 | 98/r1 | `01234576` | 11 | `[[3,4],[9,1],[16,4]]` | F (shared key) |
+| 308 | 98/r4 | `01234567` | 11 | `[[3,4],[9,1],[16,4]]` | F (shared key) |
+| 309 | 99/r1 | `01234576` | 13 | `[[1,1],[3,2],[16,1]]` | F |
+| 310 | 99/r2 | `01237456` | 13 | `[[1,1],[3,1],[14,1]]` | F |
+| 312 | 99/r4 | `01234567` | 13 | `[[3,2],[6,1],[9,1],[12,1],[16,1]]` | F |
+| 313 | 100/r1 | `01234576` | 15 | `[[1,1],[3,2],[15,1]]` | F |
+| 316 | 100/r4 | `01234567` | 15 | `[[1,1],[3,4],[6,1],[9,1],[12,1],[15,2]]` | F |
+| 322 | 103/r2 | `01234567` | 45 | `[[1,1],[3,3],[6,3],[9,3]]` | F |
+| 324 | 104/r2 | `01234567` | 47 | `[[1,5],[3,23],[6,20],[9,19]]` | F |
+| 325 | 105/r1 | `01234567` | 75 | `[[3,1],[6,2],[9,2],[12,2]]` | F |
+| 326 | 106/r1 | `01234567` | 79 | `[[1,1],[3,2],[6,2],[9,2],[12,1]]` | F |
+| 107 | 23/r4 | `0123465` | none | `[[3,1],[12,1]]` | U |
+| 307 | 98/r3 | `01234756` | 11 | `[[3,1],[15,1]]` | U |
+| 315 | 100/r3 | `01234756` | 15 | `[[3,1],[14,1]]` | U |
+
+Independent exact source comparison against the [frozen W5 pre-grade record](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5d5cf4033c1f4dc682a3b9e9c259a853026475db/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1725-L1739) (blob `02b76668776777ba43b07e5b38873a726586dc2e`) reconstructs all 25 compatible native keys/26 aliases as 12 existing P, 10 F and 3 U. This receipt changes only the latter 13 keys. Compact-LF `[family,[phase,positions of raw 0..4,normalized masks,mode]]` key SHA-256 and complete colex-explicit grouped SHA-256, independently matched:
+
+- **10 F keys / 11 aliases:** `17bbcbaa443b80c3f132f286cb80456f25398f454e531fab7afbfa2269db7fcd` / `e01302617a68660d5a2df57c607a6c81d9034edc93ecec440edc4bb2d5149888`.
+- **3 U keys / 3 aliases:** `61e748e928e22f8a722eb00c8f7eb5c6f4737ef8f882b822d5fa0d4f8bc4987a` / `8305d781d792556b58e9a48e7e1ed08ecbdf6d746d951052086b46e9216e9c93`.
+
+The exact [V311 prior structured cohort](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5d5cf4033c1f4dc682a3b9e9c259a853026475db/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L195-L199) binds aliases 305/308/309/310/313 (four keys) in source `BIND` lines 113–118, SHA-256 `b8b44d580a6c13bee89e0907c828a695f7ca0d87f81b887e058355ee42139437`, archive `26561c1eb2fb12bcc2879bcab3fe7085f08cec4a1e6c2983804bac85f2e38d85`. Its `proof/small3-audit.md` lines 227–231 report original flag counts 64/64/72/32/54 in that alias order. The first two describe the same normalized flag pattern by the true D11 relabel, not two independent normalized obligations. The [V315 Q8 structured receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a0bc733b5e8396702f0f876fd851ffedac199962/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_PROOF_GRADE_RECONCILIATION.md#L9-L18) binds the other six (312/316/322/324/325/326): true held255 items 46–51, source SHA-256 `a78180e2973a5357ce39cab0bebf8657af06031e32739343d7a17778fb2d305c`, archive `34996b7595a70ba7138ed98ca0c26d6e08d5b53d435883ecabc3e5f31b58c7`. The strict log lines 31–36 (SHA-256 `abb53a5da304f9fe07cd015d4a70cdd2714536bcfa780d64873a4ad056ce68ae`) record 72/499/13/12/10/15 flags, with one split only for ord316. These named old usages now cease to be required, not the two full shared banks. No old active finite sign usage is attributed to the three U keys. Earlier approved exact P such as ord104 and 306 are not repeated. Width four is not edited.
+
+**Current exact W5 grades:** paper **128,916 / 129,695 (99.39936%)**, 231,721 aliases; structured finite **398 / 534**; unclassified **381 / 511**; total non-paper **779 / 1,045**. Accepted proof union **129,314 / 129,695 (99.70623%)**, 232,255 aliases. Exact change: 10 F→P and 3 U→P, 14 original aliases; structure coverage increases by 3 keys/3 aliases only. Original denominator unchanged.
