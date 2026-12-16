@@ -1423,3 +1423,82 @@ For the same thirteen inverse coordinates the full combination is
 It is again strictly negative in every coordinate, now with the same full physical \(K_v\) in every summand. These four models likewise have exactly two bare \(D23\) children and no \(D39\). The earlier mixed obstruction used \(A,C\) together with the eight-point start \((0,0,1,1,7,7,7,23)\) plus \(11,267,799,1855,3903,8063\). That latter model has only **one** \(D23\), so the mixed obstruction is not evidence restricted to the pure repeated type; the two-model \(D,F\) obstruction is. None of these convex obstructions is a counterexample to a comparison involving another actual label, nor to finding a balanced pair.
 
 The three results, their slot and cutoff conditions, and the countercontrols above are mathematical statements only. Full native alias coverage and membership in any current evidence-grade list are not established here.
+
+## Last-root bare successor: a two-direction paper bridge with a real movable \(v\)
+
+**Corrected hypotheses.** Let \(R,T,S,Z_0\) be four distinct points, with complete strict predecessor sets
+\[
+D(R)=D(T)=D(S)=D,\qquad D(Z_0)=D\cup\{S\}.
+\]
+There must also be a **distinct actual point** \(v\) such that
+\[
+D(v)\subseteq D,\qquad v\parallel Z_0.
+\tag{C77.18}
+\]
+In D9 these conditions imply, for the original uniform law,
+\[
+\delta(S,T)+\delta(T,R)>0.
+\tag{C77.19}
+\]
+In fact the degree cap used below is only \(\nu(Z_0)\le9\). The seven-point C77 head supplies (C77.18) with \(D=\{a,b,u\}\) and \(D(v)=\{a\}\) when \(Z_0\) is the last-root bare child. No first-root bare child, uniqueness of \(Z_0\), or prescribed exterior support family is required. The directions are actual fixed inverses when the reference restricts to \(R,T,S\) in that order.
+
+**The missing hypothesis matters.** Without (C77.18), the bare-child and common-predecessor requirements alone are false as a theorem. In physical order \((R,T,S,Z_0,q_1,\ldots,q_7)\), take complete masks
+\[
+(0,0,0,4,1,17,51,115,243,499,1011).
+\]
+This is width three, with maximum incomparable degree nine. One covering chain begins \(R<q_1<\cdots<q_7\), a second is \(S<Z_0\), and the third is the singleton \(T\); the three roots give an antichain. After deleting the four marks there is just the exterior chain. Its hole lengths, as defined below, are \((1,3,8,8)\). The full count is \(Z=220\), with \(N(S\prec T)=90,\ N(T\prec R)=55\), so the full raw score is \(-5\). In particular the missing point cannot be replaced by an artificial label in the exterior word.
+
+### 1. True truncations and the four-hole formula
+
+Fix a real exterior word obtained by deleting \(R,T,S,Z_0\). The four have the same exterior release, just after the last point of \(D\) (at the start if \(D=\varnothing\)). In this word the available holes up to the first true exterior successor, or the end if none exists, have lengths \(a,b,c,d\) for the four marks. Holes are one-based starting with the hole immediately following the release. These are initial intervals. On restoring marks also impose \(S<Z_0\), in that order if in one hole; this is the only relation among the four. In particular \(c\le d\). The \(d-1\) exterior labels after release and before the \(Z_0\) cutoff are genuinely incomparable to \(Z_0\). The roots \(R,T\) are also incomparable to \(Z_0\), so \(d\le8\).
+
+The score of one word is \(3[S\prec T]+3[T\prec R]-2\). First truncate \(R\) beyond hole \(b\) if \(a>b\); every omitted word has \(T\prec R\). Then truncate \(T\) beyond hole \(c\) if \(b>c\); each omitted word has \(S\prec T\). Truncate \(R\) again if needed. This is a sequence of disjoint deletions of whole words, all having score at least \(1\). It reduces the lower-bound calculation to
+\[
+1\le a\le b\le c\le d\le8.
+\]
+
+On these lengths, insert \(R\) then \(T\), with \(a\) and \(b+1\) choices (the latter includes the split \(R\)-hole). Both are in the \(c\)-window. The next \(S\) has \(c+2\) available slots, and if it uses slot \(j\), the number of legal later \(Z_0\) slots is \(d+3-j\). For \(T\prec R\) there are \(i\) early \(T\) positions at \(R\)-hole \(i\). For \(S\prec T\), sum the later \(Z_0\) slots over the fact that \(T\) can take every rank \(1,\ldots,b+1\) in its window, for each initial \(R\) choice. These counts give, for this fixed word and these truncated holes,
+\[
+\begin{aligned}
+Z_w&=\frac{a(b+1)(c+2)(2d+3-c)}2,\\
+N_w(T\prec R)&=\frac{a(a+1)(c+2)(2d+3-c)}4,\\
+N_w(S\prec T)&=\frac{a(b+1)(b+2)(3d+6-b)}6.
+\end{aligned}
+\]
+Equivalently, its raw score \(F\) obeys
+\[
+\frac{4F}{a}=[3(a+1)-4(b+1)](c+2)(2d+3-c)
++2(b+1)(b+2)(3d+6-b).
+\tag{C77.20}
+\]
+
+### 2. Concave endpoints: just two exceptional hole shapes
+
+For the sign of (C77.20), the displayed expression increases strictly with \(a\), so begin at \(a=1\). Its coefficient of \((c+2)(2d+3-c)\) is then \(2-4b<0\), and this product increases for \(b\le c\le d\); begin at \(c=d\). With \(a=1,c=d\), \(F\) is a concave quadratic in \(d\) on \([b,8]\). Its \(d=b\) value is \(3(b+2)(b+3)/2>0\). At \(d=8\) the eight values at \(b=1,\ldots,8\) are
+\[
+32,\quad 3,\quad -5,\quad 5,\quad 30,\quad 67,\quad 113,\quad 165.
+\]
+Only \(b=3\) needs follow-up: for \(d<8\) the chord from \(d=3\) to \(8\) is already positive at every possible integer \(d\le7\); for \(d=8\), moving \(c\) from 8 to 7 raises the value from \(-5\) to \(0\), and smaller \(c\) is strictly positive. Raising \(a\) to at least 2 in either remaining exceptional shape gives strict positivity directly in (C77.20). Thus the only negative/zero shapes are \((1,3,8,8)\) with \(-5\) and \((1,3,7,8)\) with \(0\). A truncation producing either such shape did not change \(a,b\): \(c\ge7\) excludes truncating \(b\) to 3, and \(b=3\) excludes truncating \(a\) to 1. Hence these are also the only possible exceptions in the actual exterior words. The unconstrained-example failure above is already of the smallest possible size, since an exceptional \(d=8\) requires seven exterior labels in addition to the four marks.
+
+### 3. Move the real \(v\) to the first exterior position after release
+
+In either exceptional case, the nine incomparable places of \(Z_0\) are exhausted by \(R,T\) and the seven exterior labels after release but before its cutoff. The actual \(v\parallel Z_0\) therefore occurs among those seven (it is not \(R,T\)). Moreover \(v\notin D\) since \(v\parallel Z_0\), and \(D(v)\subseteq D\) ensures \(v\parallel R,T,S\). It cannot already be the first exterior label after release because \(a=1\) makes that label a strict \(R\)-successor.
+
+Move \(v\) to the first exterior position after release, keeping every other exterior label in place in the relative order. All true \(v\)-predecessors have appeared by release, so this is a legal complete exterior word. Since the moved \(v\) is incomparable to the four marks, the new lengths have \(a'=2,\ b'\in\{3,4\},\ c'\in\{7,8\},\ d'=8\). Evaluating (C77.20) at these four genuine possibilities gives:
+
+| \(b'\) | \(c'=7\) | \(c'=8\) |
+| ---: | ---: | ---: |
+| 3 | 162 | 155 |
+| 4 | 186 | 175 |
+
+Now group the exterior words by the single receiving word with \(v\) in the new position. Deleting \(v\) fixes every other identity and the release. An exceptional word mapping to this receiver can place \(v\) only at one of the other six positions among the seven pre-cutoff exterior labels; each such position gives at most one distinct old exterior word. The receiver is not itself exceptional. Its score at least 155 more than pays any of the associated groups, each of score at least \(-5\), with no receiver used twice. All other individual exterior groups are already strictly positive. These are sums of actual original completions, so they prove (C77.19). The proof only uses the closed forms, concavity and the displayed endpoint substitutions, not a finite sign-verification kernel.
+
+### 4. A complete true calibration and the source boundary
+
+In order \((a,b,u,v,R,T,S,Z_0,q_1,\ldots,q_6)\), use complete masks
+\[
+(0,0,1,1,7,7,7,71,23,319,831,1855,3903,7999).
+\]
+This has width four and is D9, with \(Z=2655,\ N(b\prec a)=795\), full hits \(N(S\prec T)=1060,\ N(T\prec R)=885\), and full raw score \(525\). The true exterior order \((a,b,u,q_1,v,q_2,\ldots,q_6)\) has 220 completions and score \(-5\). Moving \(v\) to \((a,b,u,v,q_1,\ldots,q_6)\) yields 440 completions, hits \(180,165\), and score exactly \(155\). Thus both the bad local sign and the stated receiver lower bound occur in a genuine model satisfying (C77.18).
+
+The proposed original-reference applications are cid228/r6,r8 and cid499/r4,r5; their ownership of the original two oriented terms and their full source domain are not independently admitted by this appendix. This is a paper mathematical bridge under the explicit hypotheses, not a statement about either native catalogue total, any current evidence grade, or the separate late-\(v\) theorem.
