@@ -1762,3 +1762,67 @@ respectively, with \(97/7>69/5\). This argument has no degree bound and no assum
 ### Frozen source identity and dependencies
 
 From the [original frozen terminal list](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), these are the 19 distinct original \((t,m,D)\) keys: L655–657/L724–726/L797–799 (nine), L687–688 (two), L772 (one), and L444–447/L463–465 (seven). The companion \(m=4\) lines 448–451 and 466–468 were already within the earlier displayed-successor intake and are not re-added. The new proof replaces these local signs without a finite cutoff chart, retaining the original bounds on inversions and ranks where explicitly used. It neither proves a general \(k\)-chain inequality nor changes the D9-limited paper proof or either native width denominator.
+
+## 23. Arbitrary pure releasing chains and eight exact B.6 source terminals
+
+Retain the original true mean-rank numbering, \(q_0=0.333334\), and use absolute one-based ranks in the original uniform extension law. All cutoff sums below keep the actual labels; no width or incomparability bound is imposed.
+
+### A joint cutoff theorem for a true predecessor chain
+
+Let \(v_1<\cdots<v_k\) be actual labels with \(D(v_i)=\{v_1,\ldots,v_{i-1}\}\) exactly; successors outside the chain are arbitrary. Delete the entire chain, fix a genuine complete bottom word of length \(n\), and let \(A_i\) be the position of its first actual successor of \(v_i\), or \(n+1\) if absent. Transitivity gives \(1\le A_1\le\cdots\le A_k\). Every recovery is exactly one weakly increasing list of holes \(1\le j_1\le\cdots\le j_k\), \(j_i\le A_i\), with the chain's forced order in a common hole. The recovered rank of \(v_i\) is \(T_i=j_i+i-1\). Write \(W\) for the number of recoveries, \(C\) for those with \(T_1=1\), and \(S=\sum T_k\). Then
+\[
+\big((k+1)S-kW\big)C\ \ge\ k^2W^2 .
+\]
+
+To prove it let \(g_1=j_1-1,\ g_i=j_i-j_{i-1}\) for \(i\ge2\), \(r=\sum_i g_i\). The finite down-set of true recoveries is given by all nonnegative integer \(g\) with \(\sum_{i\le j}g_i\le A_j-1\). Thus \(T_k=k+r\) and \(T_1=1\) means \(g_1=0\). For real \(L>0\), use
+\[
+F_i(g)=-L^2[i=1]+g_i(2L-r-k+1).
+\]
+The sum of coordinate differences \(F_i(g+e_i)-F_i(g)\) is \(2kL-k^2-(k+1)r\). Summation over the real down-set cancels internal neighbors; the lower boundary contributes just \(L^2 C\). At a recovery \(g\) with a tight prefix, let \(j\) be the **last** tight prefix index. Then all outgoing directions, and only those, are \(i\le j\). Their **combined** upper boundary contribution is
+\[
+-L^2+\left(j+\sum_{i\le j}g_i\right)(2L-r-k).
+\]
+If the second factor is nonpositive the contribution is strictly negative. Otherwise the first factor in parentheses is at most \(k+r\); hence the contribution is at most \(-(L-k-r)^2\le0\). A recovery with no tight prefix has no outgoing term. This gives \(CL^2-2kWL+(k+1)S-kW\ge0\), and taking \(L=kW/C\) proves the claim. In the fixed-bottom-word inequality equality holds **if and only if** all actual \(A_i\) coincide. For a shared cap \(B\), ordinary uniform selection of \(k\) chain positions among \(B+k-1\) gives \(W=\binom{B+k-1}{k}, C/W=k/(B+k-1), S/W=k(B+k)/(k+1)\). If \(A_1<A_k\), the recovery \(g=(A_1-1,0,\ldots,0)\) has its last tight prefix strictly before \(k\); the corresponding outgoing term is strictly negative even when \(2L-r-k>0\), making the inequality strict.
+
+For any actual chain-exterior label \(a\), all \(C\) first-position recoveries hit \(v_1\prec a\). The conditional hit fraction \(p_\rho\) may be larger than \(C/W\). Thus the fixed-word bound implies \(\mathbb E(f_{v_k}\mid\rho)\ge\frac{k}{k+1}(1+k/p_\rho)\). Each bottom word has its original weight \(W/e(P)\); Jensen on \(1/p_\rho\) gives
+\[
+h_{v_k}\ \ge\ \frac{k}{k+1}\left(1+\frac{k}{\Pr(v_1\prec a)}\right).
+\]
+The equality statement above is about the cutoff inequality on a fixed bottom word, not a general equality statement after this additional hit bound and averaging. As a true calibration, complete masks \((0,0,2,6,1,17,49,113,241)\) give the pure chain \(2<3<4\) with \(W=84,C=28,S=630\) and equality.
+
+### Four chain terminals, allowing the additional predecessor only where proved
+
+In L4 the true pure chain is \(2<3<4\), and in L402 it is \(2<4<5\) (complete head \((0,0,0,2,10)\)). Take \(a=1\); the original A.6 bound gives \(\Pr(2\prec1)\le q_0\). Both chain ends have mean rank at least \(\tfrac34(1+3/q_0)=7.4999865\ldots\), contradicting the original A.9 caps \(h_4\le5.8\) and \(h_5\le6.8\), respectively.
+
+L5 and L15 both have \(s=2<u=3<v=4\), but \(v\) also waits for \(a=1\), and in L15 so does \(u\). They are not instances of the pure chain. Delete the three chain labels, fix the actual bottom word, and write \(t=f_\rho(a)\). Fix the real hole \(j\) of \(v\); the hole \(i\) of \(u\) ranges from 1 or \(t+1\) through an actual endpoint \(b\le j\), depending on whether \(u\) waits for \(a\). The recoveries of \(s\) have \(n_i=\min(i,A)\) slots, with \(A\) its earliest actual bottom-word successor cutoff; the number with \(s\prec a\) is exactly \(\min(t,n_i)\), and \(f(v)=j+2\).
+- For \(t\ge2\), the signed sum of \(f(v)+18[s\prec a]-13\) is at least \(j+7>0\) when \(n_i=1\). If \(n_i\ge2\) it is at least \(36+(j-11)n_i\), positive for \(j\ge11\) or by \(36-j(11-j)>0\) for \(j<11\).
+- For \(t=1\) with \(u\) not waiting for \(a\), sum over \(i=1,\ldots,b\). For \(j<11\), the signed total for the same constant 13 is at least \(b[18-(11-j)(b+1)/2]\ge0\) by \(b\le j\) and \((11-j)(j+1)\le36\). Beyond that range all terms are positive.
+- If \(t=1\) and \(u\) waits for \(a\), only \(i=2,\ldots,b\) are retained. For constant 12 and \(j<10\), the sum is at least \((b-1)[18-(10-j)(b+2)/2]\ge0\) by \((10-j)(j+2)\le36\). Again the later terms are positive without this bound.
+
+This establishes \(h_4+18\Pr(2\prec1)\ge12\) for the two genuine extra-predecessor branches, hence \(h_4\ge5.999988>5.8\) under the unaltered A.6 input.
+
+### Four fork terminals: count the same-hole two orders
+
+In L2/L3/L13/L14, \(u=3,v=4\) are truly incomparable and both wait for \(s=2\); each may also wait for \(a=1\) as its full extra prerequisite. The true signed inequality is
+\[
+h_3+h_4+30\Pr(2\prec1)+\Pr(4\prec3)\ \ge 21.
+\]
+Remove \(s,u,v\), retain the actual complete bottom word with \(t=f_\rho(a)\), and put \(u,v\) in holes \(i,j\). Let \(A\) be the first remaining true successor cutoff of \(s\), \(k=\min(i,j)\), \(n=\min(k,A)\). When \(i=j\), use both legal real orders \(uv,vu\). For each fixed order the contribution to the numerator of the inequality, minus its target, is
+\[
+n(i+j-18+[v\prec u])+30\min(t,n).
+\]
+Here \(f(u)+f(v)=i+j+3\) after restoring \(s\), and exactly \(\min(t,n)\) recoveries hit \(s\prec a\).
+If \(t\ge2\), \(n=1\) gives a positive term, and \(n\ge2\) gives payment 60 against debt at most \(k(18-2k)\le40.5\). For \(t=1\) the \(i=1\) or \(j=1\) cells are already positive. The other actual cells form a rectangle \(2\le i\le B,\ 2\le j\le C\) (possibly empty). Cells with \(l=\max(i,j)\ge8\) are also strictly positive: if their coefficient is negative replace \(n\) by \(k\) to get \(30+k(k+l-18)\ge30+k(k-10)\ge5\). Hence truncate the rectangle at seven for testing its possible debt. On the truncated rectangle the coefficient is negative; replacing \(n\) by \(k\) only lowers the sum.
+
+On the largest common square, \(b=\min(B,C)\) for the truncated caps, pair off-diagonal swapped gaps and retain the two distinct diagonal orders. The lower sum and the lowest possible sum along an additional unequal-cap column or row (dropping its nonnegative order term) are
+\[
+P(b)=\sum_{i=2}^{b}\sum_{j=i}^{b}[60+i(2i+2j-35)],\qquad
+R(b)=\sum_{i=2}^{b}[30+i(i+b-17)] .
+\]
+Specifically \(P(2),P(3),P(4)=6,7,2\); from \(b=5+w\), \(P=20w+51\binom w2+39\binom w3+10\binom w4\ge0\). The worst added row/column has its long coordinate at \(b+1\); \(R(2),R(3)=4,3\), and from \(b=4+w\), \(R=2+4w+10\binom w2+5\binom w3>0\). Larger long coordinates only increase the conservative sum. Thus all genuine rectangles pay. The original A.6 and A.9 give instead an upper bound \(4.8+5.8+31q_0=20.933354<21\).
+
+For the exact role of the last comparison, the complete masks \((0,0,3,3,1,17,49)\) give \(Z=60,\ \sum f_3=\sum f_4=315,\ N(2\prec1)=20,\ N(4\prec3)=30\). This hits equality precisely at the real square with cap five. Removing the last comparison term would yield only 20.5 on this original model. It does not satisfy the required adjacent majority bound for \(4\prec3\).
+
+### Exact source scope and retained inputs
+
+On the [frozen author list](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), the \(t=m=2\) filter by both \(D(3),D(4)\) containing label 2 gives precisely L2–5/L13–15 (seven distinct keys), and the additional pure-chain source is L402, \((3,3,(0,0,0,2,10))\). These eight are separate from the previous 298. The scope remains the author's real entrance with its mean-rank numbering, majority assumptions and absolute displacement caps; the theoretical arbitrary-\(k\) result is not permission to count any other original row. No new cutoff enumeration or chart carries these eight proofs; we do not assign a total number of replaced old parameter checks. No change to D9-limited or native coverage.
