@@ -1521,3 +1521,13 @@ Keep \(Y=\delta(WR)+\delta(SW)\), all true original exterior continuations, and 
 Exact transfer: **8 F → P keys / 8 aliases**, accepted proof union +0, unclassified +0.
 
 **Current exact grades:** paper **128,831 / 129,695 (99.33382%)**, 231,633 aliases; structured finite **444 / 581**; unclassified **420 / 552**; total non-paper **864 / 1,133**. Accepted proof union **129,275 / 129,695 (99.67616%)**, 232,214 aliases. Denominator unchanged.
+
+## Phase 4 cid7/r1 and cid8/r1: exact two 175/239 keys U → P
+
+[Paper proof of the same three original inverse terms](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a93c0a17f871543133f1a42c158f6ceb401c49c1/research/d9/D9_LATER_PHASE_175_239_ORIGINAL_THREE_SCORE_PAPER_2026-12-16.md#L1-L152). Admit only `v_first` phase 4 mode 0 cid7/r1 and cid8/r1. Their sole original alias is `012354678` in each; physical final masks are 175/239 (normalized final 159/223 respectively). Original colex `[[7,1],[9,1],[13,1]]` means \(WR,SW,TS\), all unit-weight; no substitute price. Tagged-key / full-source SHA-256 `cd4e809386b5f62f436f2863c4d19fdf5ca17552e94c0f7d3124fcd579df265f` / `2d0f252a93badc22151f4d6280a5149de149840a9c8f15c8366d0ea1bac5bba4`. Exactly the same two normalized keys appear in each width.
+
+Source and grade comparison uses frozen `9eb86c311cf6f7b2cafa27fd580a90cb88fc8b16`, width-5 blob `d34bb5abe6e5e8d84c741ef9e1486393a783a945`, read byte-identical to the active ledger before admission. Independent source review confirms both complete keys were U and that each has exactly one original alias. Full continuation: exterior points all truly wait for \(a,b,v\), without closing the \(W\) pivot; \(T<z\) and \(z\) has no exterior predecessor. The real first-gap sum is taken on the whole exterior word (at least 45 original score after late groups); the later-gap proof is by a fixed affine expression and real disjoint contributions. A 10,928-vector diagnostic is not present or retired as an earlier official proof. Extra external predecessors of \(z\), unrelated transferred models, and a separate open-\(b\) later-gap domain are not admitted.
+
+Exact transfer: **2 U → P keys / 2 aliases**, paper +2, finite +0, accepted union +2. No historical material changed.
+
+**Current exact grades:** paper **128,833 / 129,695 (99.33536%)**, 231,635 aliases; structured finite **444 / 581**; unclassified **418 / 550**; total non-paper **862 / 1,131**. Accepted proof union **129,277 / 129,695 (99.67771%)**, 232,216 aliases. Denominator unchanged.
