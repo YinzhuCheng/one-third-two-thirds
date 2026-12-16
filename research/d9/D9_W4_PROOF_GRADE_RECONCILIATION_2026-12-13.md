@@ -1103,3 +1103,13 @@ The pre-admission grade freeze is `8cf66b286a015359af12e9365c6518664868e671`, wi
 Exact transfer: **9 U → P keys / 9 aliases**, paper +9, structured finite +0, accepted union +9. No historical material changed.
 
 **Current exact grades:** paper **51,418 / 52,234 (98.43780%)**, 59,221 aliases; structured finite **306 / 367**; unclassified **510 / 650**; total non-paper **816 / 1,017**. Accepted proof union **51,724 / 52,234 (99.02362%)**, 59,588 aliases. Denominator unchanged.
+
+## Phase 2 cross heads cid8/9/13 r2: three fixed-T keys U → P
+
+[Paper proof of the three full true continuation domains](https://github.com/YinzhuCheng/one-third-two-thirds/blob/322d9b0d7daac4f1f53e96c3d13aed79ef97c49d/research/d9/D9_PHASE2_CROSS_R2_FIXED_T_AND_FKG_PAPER_2026-12-16.md#L1-L91). Exactly three `v_first` phase-2 mode-0 singletons: cid8/r2 (47/79), cid9/r2 (47/111), and cid13/r2 (79/111), the physical tails. The first pair has literal `012354687`; cid13 has `012364587`, with a fixed true root renaming. The score `Y=δ(WR)+δ(SW)` is a fixed reverse replacement of cid8's native `δ(SR)+δ(Tz)`; cid9 and cid13 retain their original unit weights and directions. These are the r2 (S,z,T) references, not the previously accepted r1 references. Tagged-key / full-source SHA-256 `c92804fd90e42a3a247bb421a60f55b8bc964febfcf7084a3704426ecafd780d` / `54a4801b23ad19953eb96e9c6bcb03cbab5bb5777aee8e5a7268a41abfa32031`.
+
+The independently checked grade baseline, updated after the distinct 55-head admissions, is `c9ca286e6c4368dab3845918d1ee5011ae99f142`, width-4 blob `d9bad00125172db0e4e631d3615717f9befa164a`, byte-identical to the active file before admission. The three original keys were U with one distinct alias each. Fix the complete real exterior including the actual T placement, then restore z and use the genuine first-hole estimate plus the nonnegative later R layers. The common true prefix lower bound is 124 in original integer score; 200 is only the full nine-hole cumulative bound. No canonical first-support gate or multidimensional cutoff grid is a proof input. The separate true-extra-predecessor FKG extension and its two 17-point controls do not add original keys or other proof grades.
+
+Exact transfer: **3 U → P keys / 3 aliases**, paper +3, structured finite +0, accepted union +3. No historical material changed.
+
+**Current exact grades:** paper **51,421 / 52,234 (98.44354%)**, 59,224 aliases; structured finite **306 / 367**; unclassified **507 / 647**; total non-paper **813 / 1,014**. Accepted proof union **51,727 / 52,234 (99.02937%)**, 59,591 aliases. Denominator unchanged.
