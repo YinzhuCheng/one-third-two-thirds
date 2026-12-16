@@ -2230,3 +2230,61 @@ For any initial section \(1\le j\le M\le\min(W,Z)\), replace \(Z\) by \(M\) in t
 The constant is positive; the linear term is nonnegative at \(M\ge9\). For \(M=1,\ldots,8\) its adjusted square-completion remainders \(4(M+5)(M+2)(7M^2-71M+224)-10(2M^2-19M+11)^2\) are \(11160,8710,4000,342,760,7990,24480,52390\), strictly positive. Restore the exact shared \(\rho_j\) and obtain the contradiction with \(8.8+33q_0=19.800022\). The two actual directions have their own real cutoffs; no exchangeability of \(z,w\) in the full poset is assumed.
 
 Only these ten original local proofs are replaced; no original per-row parameter total has been measured. L93 does not require both successors to wait for \(y\) and can have \(w\prec y\prec z\); the proposed extra-comparison compensation is open and does not enter the count. No part of this local intake removes A.9's own upstream computation.
+
+## 30. L93: genuine \(w\)-first returns and a shared sharp conditional bound
+
+The [frozen original source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L93-L95) gives the new \((t,m,D)=(2,3,(0,1,0,3,3,15,11))\) at L93, disjoint from preceding 337 (including L94 in §29). With \(a,x,y,b,c,z,w\) in original order, \(a,y\) are the only minima, \(x\) waits for \(a\), \(b,c\) wait for \(a,x\), and \(z\) waits for \(a,x,y,b\). In L93, \(w\) has exactly \(a,x,b\) as predecessors; in L94 it waits also for \(y\). Write \(P=[y\prec x], Q=[b\prec y], U=[w\prec z]\). We prove
+\[
+\mathbb E(f_w+27P+12Q+9U)\ \ge\ D_*:=2035/82 > 8.8+48q_0=24.800032
+\]
+in the full original law, by proving the lower bound in each fixed true bottom word. It is strict in L93; the author A.6/A.9 inputs are still required for the contradiction. L94 is used to explain conditional sharpness, not enrolled again.
+
+### Keep \(w\prec y\prec z\), and price it before combining with the common part
+
+Delete \(y,b,z,w\), fixing a genuine complete bottom word. If \(y\) is forced before \(x\), \(P=1\) alone suffices. Otherwise retain two legal \(y\)-holes before \(x\) (there are at least two since \(a<x\)); every additional early \(y\) is individually positive. For lower bounds on ranks put \(x\) at its earliest possible position 2. Write \(Y,B,Z,W\) for the actual late cutoffs, with the true end hole allowed if the corresponding successor is absent. In the common group \(y,b\) precede both successors. At a fixed actual order of the two successors with first hole \(j\) and second \(\ell\), put \(m=\min(B,j),n=\min(Y,j),k=\min(m,n)\). Retaining both real orders for permitted same-hole positions gives
+\[
+N_j=m(n+2)+k,\quad N_{P,j}=2m,\quad N_{Q,j}=k(2n-k+1)/2 .
+\]
+The latter follows by summing the \(n-i+1\) true \(y\)-positions after \(b\) placed at each late hole \(1\le i\le k\), including \(b\prec y\) at a shared hole. Define \(K_j=(27N_{P,j}+12N_{Q,j})/N_j\).
+
+The additional L93 returns are exactly \(w\prec y\prec z\). At actual \(w,z\) holes \(j,\ell\) they number \(m(\min(Y,\ell)-j+1)_+\); this includes the appropriate same-hole order. Each has \(P=0,\ Q=1,\ U=1\), and \(f_w\ge j+3\), so its own score is at least \(j+24\ge25>D_*\). None of this supply is needed for the common returns. If \(y\) can be late, the actual first late hole admits \(b,w,y,z\) in that order on L93 (their cutoffs all allow it and no reverse true relation is imposed). This provides strictness on every nonempty remaining bottom group in L93.
+
+### Common returns: bounded early debt and the nonincreasing true weights
+
+The factor \(\rho_j=N_j/(j(j+3))\) is nonincreasing, as in §29: it is 1 before either cutoff, \(B/j\) after only \(B\), \((Y+2+Y/j)/(j+3)\) after only \(Y\), and a fixed numerator divided by \(j(j+3)\) after both. The formulas meet at the cutoffs. Also
+\[
+K_j\ge6+42/(j+3)\quad(j\le6),\qquad K_j+j\ge17.1\quad(j\ge7).
+\]
+For \(m\le n\), \(K_j=(54+6(2n-m+1))/(n+3)\ge6+42/(n+3)\). For \(m>n\), \(K_j=(54m+6n(n+1))/(m(n+2)+n)\). At \(n=1\) it is at least \(16.5\); otherwise it is nonincreasing in \(m\), so substitute \(m=j\). The first bound then follows on multiplying through from \(6(j-n)(7(j+1)-(j+3)n)\ge0\) for \(j\le6,\ n<j\). For the second bound write \(u=j-7\); after multiplying by the positive denominator, the excess is
+\[
+6n^2-74.8n+236.6+(47.8-2.1n)u+(n+2)u^2
+\ \ge\ 6n^2-74.8n+236.6+33.1u+(n-0.1)u^2>0.
+\]
+Use \(n\le7+u\) and the negative discriminant of the constant quadratic. In every instance \(B,Y\) are the same actual cutoffs used in \(N_j\).
+
+For \(j\ge7\), the same-hole \(w\prec z\) term alone gives average excess at least \(30.1-D_*\) on its \(N_j\) returns. On the other direction \(z\prec w\), the possible debts are at \(\ell-j=0,1,2\), at most \(D_*-22.1,D_*-23.1,D_*-24.1\), respectively, since \(f_w\ge\ell+5\). Both directions really have a same-hole return for the common group when \(j\le\min(Z,W)\). Thus the tail row surplus in units \(N_j\) is at least \(99.4-4D_*=27/205>0\). Other nonnegative terms are not used again.
+
+For \(1\le j\le\min(6,Z,W)\), put \(k_j=6+42/(j+3)\). The two directions yield, after factoring out the *same true* \(\rho_j\), the lower row
+\[
+T_j=j(j+3)\{(W-j+1)((j+W)/2+5+k_j-D_*)+(Z-j+1)(j+13+k_j-D_*)\}.
+\]
+Here \(j+13=f_w^{\rm lower}+9\) when \(w\) is first; its full bracket is strictly positive. For an initial segment \(1\le j\le M\le\min(6,Z,W)\) replace \(Z\) by \(M\) in this latter direction and write \(d=W-M\). Direct one-variable summation gives \(82\sum_{j=1}^M T_j\ge A+B d+C\binom d2\):
+ 
+| \(M\) | \(A\) | \(B\) | \(C\) | At \(d=2\) |
+|---:|---:|---:|---:|---:|
+| 1 | 1104 | −432 | 328 | 568 |
+| 2 | 3492 | −2086 | 1148 | 468 |
+| 3 | 7568 | −5096 | 2624 | 0 |
+| 4 | 15108 | −8940 | 4920 | 2148 |
+| 5 | 30408 | −12440 | 8200 | 13728 |
+| 6 | 61432 | −13762 | 12628 | 46536 |
+
+For reproduction set \(s_j=j(j+3)\), \(r_j=82j(6(j+3)+42)\): \(A=\sum (M-j+1)(2r_j+s_j[41(M+j)+410-2035+82j+1066-2035])\), \(B=\sum(r_j+s_j[82(M+1)+410-2035])\), \(C=82\sum s_j\), always \(1\le j\le M\). In each row the integer forward difference \(B+Cd\) changes from negative at \(d=1\) to positive at \(d=2\). So every actual initial sum is nonnegative, and so is its sum with the genuine nonincreasing \(\rho_j\), by Abel summation. Combined with the later strict bound and the separate L93 extra restores, this proves the stated fixed-bottom inequality. When passing to the entire law, sum all bottom groups with their actual \(N\), not with uniform weights on bottom words.
+
+### Sharpness, negative controls, and acceptance boundary
+
+For L94 and L93, take the genuine three-point exterior chain with successive full low-bit masks \((3,131,431)\) on labels after the shown head, and fix the actual bottom word \((a,x,e_1,e_2,e_3,c)\). Its real cutoff tuple is \((Y,B,Z,W)=(3,3,3,5)\). In L94 the tuple \((N,N_P,N_Q,N_U,\sum f_w)=(164,64,50,50,1292)\) gives \(4070/164=D_*\); this is sharpness of the shared **fixed-bottom** bound, not a claim of equality in the unrestricted whole-poset law. In L93 the same construction gives \((179,64,65,65,1364)\), hence \(4457/179>D_*\). No fourth exterior point is included in this calibration.
+
+The older conjectured \(23.81\) bound on \(F_0=f_w+26P+12Q+7U\) is false even in a true full model of L93. Append 41 chain points with complete masks \(75+128(2^{i-1}-1)\), \(1\le i\le41\), to the seven-name head (each point waits for \(a,x,b,w\) and all prior chain points). The full original counts are \((49364,3870,43516,49182,207704)\) in the same moment order, giving \(\sum F_0=1174790\) and \(100\sum F_0-2381N=-56684\). Only the old fixed score is falsified, not the original majority entrance or the balanced-pair assertion.
+
+The L95 change \(D(w)=\{a,x,c\}\) removes the automatic \(b\prec y\) payment when \(w\prec y\). A structural negative control for these four unconditional coordinates comes from two actual L95 exterior chains: masks \((3,131,431,943)\) and \((7,175)\). Their moment vectors are \((1056,336,360,342,9264)\) and \((195,90,42,72,1460)\); two copies of the first plus one of the second give \((2307,762,762,756,19988)\), below every comparison or rank budget. This obstructs a common nonnegative four-coordinate linear separation, not any single poset, and adds no coverage; L95's separate §29 proof is unchanged. Only original L93's local terminal verification is replaced here, with the author A.6 and A.9 still inputs.
