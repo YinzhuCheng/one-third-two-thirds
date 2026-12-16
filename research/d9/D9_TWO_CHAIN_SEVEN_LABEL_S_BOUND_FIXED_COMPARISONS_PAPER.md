@@ -148,3 +148,18 @@ On each of the two nine-name heads append the absolute masks in the first column
 The first two pairs have true D9 and strict minority; their widths are respectively three and four. In the short pair, changing 75 into 79 removes exactly 27 true words (the ones with the 75 point before \(u\)); the losses in \((Z,N(ba),N(vu),N(Rv),N(cR),N(Sc))\) are \((27,10,27,0,15,21)\), not 27 proportional cancellations. The longer pair has the same deletion data multiplied by 6. The final two examples violate minority and show that it cannot simply be omitted from this fixed-score result. Conversely, adding just the complete mask 5 to the seven-head ideal gives true D9 and \(Z=438,N(ba)=140,N(vu)=174,N(Rv)=76\), hence \(Q=-42\) despite strict minority: the actual first point is outside the required \(c,R,S\) support. These are fixed-score failure controls, not counterexamples to balanced pairs.
 
 The proof uses fourteen fixed prefix values, exact real recovery and a one-dimensional initial-segment payment; it has no exterior cutoff scan. The source scope is the two matched original references, not other certified or conjectural roof groups.
+
+## Exact native reuse: four more W5 keys with the same genuine seven-label gate
+
+Keep the whole original poset, the same genuine \(H=(a,b,u,v,c,R,S)\) and complete masks \((0,0,1,1,2,7,11)\). These references have actual physical label 7 with mask 39. Every minimal point outside \(H\) has its complete predecessors in \(H\). If it missed \(c,R,S\), it would lie in \(K_c\) and its mask would be at most 15. It would have been available before the true first choice 39 in the full original \(K_c\) sequence, contradicting that selection. This uses the original canonical selection, not a new canonical assertion about a shortened prefix. The two displayed extra labels remain in the exterior, with their true relations intact, and are not required to occur first in an arbitrary linear extension.
+
+| Ordinal(s) | Exact native source | Actual masks of raw 7 and 8 | Original literal(s) |
+|---|---|---|---|
+|1037, 1043|cid304/r1+r7 (one normalized key)|39, 39| \(\texttt{012354678},\ \texttt{012354687}\) |
+|1039|cid304/r3|39, 39| \(\texttt{012354867}\) |
+|1046|cid305/r3|39, 47| \(\texttt{012354867}\) |
+|1058|cid307/r4|39, 79| \(\texttt{012354687}\) |
+
+In the first three keys both displayed extras genuinely wait for \(R\); the final row has the first extra above \(R\) and the second above \(S\). In every literal raw \(2,3,5\) occur in that order, and \(u\parallel v\), \(v\parallel R\) are actual incomparable pairs. Thus \(2\delta(vu)+\delta(Rv)>0\), by the preceding true-support theorem applied with the original strict whole-poset \(b\)-minority. Both comparisons are genuine fixed inverses of each source reference. This is one fixed alternate price, not equality with the old colex banks. Strict minority is not imposed separately on individual exterior words.
+
+The independently reviewed transfer concerns just the four listed phase-0/mode-0 keys and five original aliases. The sorted typed compact-LF native tagged/colex-explicit grouped SHA-256 values are \(\texttt{98adf52062c68313a8805cf36a7cf5454127423bd3f819b182507ce22ae710ca}\) and \(\texttt{cd3b86403b5b47d853193076c90702a678f0e37acbc31eee2860be0dd30d91d5}\). No broader native family or width-four grade is inferred.
