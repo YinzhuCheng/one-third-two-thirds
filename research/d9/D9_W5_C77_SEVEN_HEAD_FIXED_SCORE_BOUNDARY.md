@@ -1093,3 +1093,152 @@ At \(d=4\) the price \((3,1,1)\) meets the last row with equality. With \(d\) un
 * For the genuine \(H\) obstruction use the full physical masks \((0,0,1,1,7,7,7,23,39,303,815,1855,3903)\), ordered first as \(a,b,u,v,T,R,S,E,H\) and then the exterior labels. This is width four and D9, with \(Z=4095\) and \(N(b\prec a)=1215\). Its full centre vector is \((225,-360,-474)\), giving scores \(-159\) at \((3,1,1)\) and \(-2013\) at \((17,7,7)\). Consequently neither price may be transferred into the presence of a genuine \(R\)-only \(D23\) mark by merely ignoring it.
 
 This appendix concerns only the no-\(H\) eight-point branch and its exact three-price cone. It preserves the preceding independent dual-support theorems and their source and grade boundaries.
+
+## Two fixed seven-head scores on the stated C77 types, and their necessity
+
+This appendix archives the independently checked **structured finite** two-score theorem. It is a mathematical classification for the stated true structures, not a source-catalogue scan, a new native key, or a grade change. The preceding 39/55, dual-support and no-\(H\) results retain their own hypotheses and dependencies.
+
+### 1. The true types and the scores
+
+Take D9 and seven marked labels whose fixed reference restriction is \(a,b,u,v,R,T,S\), with complete predecessor masks \((0,0,1,1,7,7,7)\). Assume every unmarked point is strictly above at least one of \(v,R,T,S\). Write
+\[
+M=P\setminus\bigl(\{a,b,u,v,R,T,S\}\cup U(v)\cup U(S)\bigr),
+\qquad m=|M|.
+\]
+Let \(L\) be the set of complete seven-head predecessor masks of the actual minima of \(M\). They can only be \(23,39,55\): an exterior predecessor of a point of \(M\) belongs to \(M\), and a minimal member of \(M\) must therefore wait for \(R\), \(T\), or both from the marked set. Complete predecessor sets of \(v,S\) exclude an exterior point below either, and \(v\) already misses five marks, so \(m\le4\). As above \(\delta(p,q)=3N(p\prec q)-e(P)\) is the full original centred count. Define
+\[
+\begin{aligned}
+ P_A&=47\delta(u,b)+11\delta(T,R)+11\delta(S,T)+4\delta(v,u),\\
+ P_B&=11\delta(u,b)+4\delta(T,R)+5\delta(S,T)+\delta(R,v).
+\end{aligned}
+\]
+
+| True complete-poset condition | Fixed full-law conclusion |
+| --- | --- |
+| \(23\notin L,\ m\le3\) | \(P_A>0\) |
+| \(23\notin L,\ m=4,\ 39\in L\) | \(P_A>0\) |
+| \(m=4,\ L=\{55\}\) | \(P_B>0\) |
+| \(23,39\in L\) | \(P_B>0\), by [the nine-point theorem (C77.11)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/48ca39ab10bc1d361feaae09c9bda57a594234c0/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L861) |
+| \(23\in L,\ 39\notin L\) | **Not included**; the two scores can both fail |
+
+Each direction is a fixed inverse of the reference restriction. The row is determined by the whole poset, not chosen anew for each exterior word. In the fourth row, choose true children \(E,H\) with masks \(39,23\), respectively. Moving them into the marked set preserves the exterior entrance, so (C77.11) applies without another kernel.
+
+### 2. \(P_A\): a 1,697-form kernel and three disjoint payments
+
+For \(23\notin L\), every unmarked point is above \(v,T\), or \(S\). Indeed any point in \(M\) is above or is a true minimum of \(M\), and these minima all wait for \(T\). Use the seven marks as the entire base. Cut before the first strict \(S\)-successor, or at the end if none exists; fix the prefix label set, its exterior order, and the full suffix. As in the preceding appendices, the prefix is a true ideal and these groups partition the complete original extensions. Let \(K\ni S\) be the marked prefix ideal and \(D_j\) the accumulated marked predecessors of the prefix exterior chain. Now \(S\) already misses \(v,R,T\), so the exterior prefix length \(t\le6\), and the allowable numerical supports are
+\[
+9,11,13,15,31,39,47,55,63
+\]
+with the usual nested-\(D_j\subseteq K\) conditions. If \(j\ge5\), \(D_j\) contains \(v\): this point already misses five marks, so there are at most four exterior labels not above it. If \(v\) is missing from the prefix then \(t\le3\), since the first \(S\)-successor is also incomparable to \(v\). Similarly if \(t=6\), both \(R,T\) are in the prefix. If either were missing it would already miss three marks and six prefix exterior points, and the actual cut point would add a tenth incomparable point. In each of these arguments a missing mark cannot precede the first \(S\)-successor in that word or have it as an actual predecessor, by the complete marked data. If no cut label exists, the prefix is the whole word and no mark is missing.
+
+The slot and independent ideal-word counts of the previous appendices give the following results, with zero hits as the conservative contribution when both comparison endpoints are in the suffix.
+
+| \(t\) | Forms | Sum of word counts | Sum of conservative \(P_A\) | Minimum |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 8 | 202 | 3,020 | 21 |
+| 1 | 27 | 3,024 | 48,102 | 69 |
+| 2 | 75 | 19,816 | 333,491 | 12 |
+| 3 | 166 | 90,074 | 1,607,536 | \(-45\) |
+| 4 | 314 | 324,121 | 6,108,752 | \(-64\) |
+| 5 | 547 | 981,544 | 19,477,937 | \(-333\) |
+| 6 | 560 | 2,401,644 | 47,252,223 | \(-264\) |
+| Total | 1,697 | 3,820,425 | 74,831,061 | \(-333\) |
+
+Only these six numerical forms can be negative:
+
+| \(K\) | Supports | Words | Conservative score |
+| ---: | --- | ---: | ---: |
+| 79 | \(11^4\) | 73 | \(-64\) |
+| 79 | \(11^5\) | 96 | \(-333\) |
+| 79 | \(11^4,15\) | 93 | \(-249\) |
+| 79 | \(11^3,15^2\) | 87 | \(-81\) |
+| 119 | \(55^3\) | 36 | \(-45\) |
+| 127 | \(55^4,63^2\) | 510 | \(-264\) |
+
+1. **Combine actual suffixes with the first \(S\)-successor fixed.** In the four \(K=79\) forms both \(R,T\) lie beyond that successor. Once the prefix set and exterior order and the actual cut label are fixed, the number of prefix completions is the same for every legal remaining suffix. In the latter poset \(R,T\) are minima. In the original poset \(T\) already misses \(v,R,S\), the at least four prefix exterior labels and the cut label. Thus there is room for at most one strict \(R\)-successor there that is not a \(T\)-successor (each such point is incomparable to \(T\)). Swapping or rotating as in the exchange branch above, inside the suffix only, gives \(\Pr(T\prec R)\ge1/3\) averaged over actual suffixes. The other terms do not change. The four average raw-score lower bounds are \(739,723,774,876\), adding \(11N\) to the respective conservative values.
+2. **Move \(v\) back into the prefix.** At \(K=119,\ D=55^3\), \(v\) has already missed five base points, the three prefix exterior labels and the cut point. Therefore no other unprocessed point can precede \(v\); it occurs immediately after the cut point. Remove \(v\) from the suffix and add it to the prefix, retaining the exterior order. Its only predecessor \(a\) is already present, and no current prefix point requires \(v\). The unique receiving group of this operation, for the given exterior order and rest of the suffix, has \(K=127,D=55^3\), 312 words and score \(750\). The inverse returns \(v\) immediately after the unchanged cut label. The bundle has score at least \(705\).
+3. **Move a designated true \(D39\) child to the start of the exterior order.** In \(55^4,63^2\) the first four exterior points are exactly the four points of \(M\), so there is no such negative group when \(m\le3\). In the other covered \(P_A\) case, fix a real minimal \(D39\) point \(E\) of \(M\) once. When this negative form occurs, \(E\) lies second, third or fourth in the exterior order, since the first support is \(55\). It has no exterior predecessor. Move \(E\) to the start of the exterior order, keeping all other data and their relative order. This changes the cumulative supports to \((39,55,55,55,63,63)\) inside \(K=127\): the old first exterior label really had support \(55\), and already contains the extra support of \(E\). The new complete group has 765 words and score \(3333\). At most three source groups map to it, because the original slot of this one designated \(E\) recovers the order. The bundle has score at least \(3333-3\cdot264=2541\).
+
+These payments are on disjoint original groups: the first combines only its own \(K=79\) suffix family; the second receives at \(K=127,t=3\); the third receives at \(K=127,t=6\) with the indicated initial support 39. No receiver can itself be one of the six negative forms from a different payment, and the inverse capacities already account for all senders of its own kind. All remaining forms are strictly positive, which gives strict full-law positivity.
+
+The three capacities are tested by genuine complete posets, each starting with the seven marked masks, with all masks below complete:
+
+| Check | Appended masks | Width | \(Z\) | \(N(b\prec a)\) |
+| --- | --- | ---: | ---: | ---: |
+| Suffix exchange bound | \(11,139,395,907,79,2143\) | 4 | 23,580 | 6,600 |
+| Unique return of \(v\) | \(55,55,55,119\) | 5 | 6,264 | 1,944 |
+| Three legitimate inverses | \(39,55,311,823,1983,4031\) | 4 | 2,295 | 711 |
+
+All are D9. In the first fix \(K=79\), exterior order \(7,8,9,10\), and cut point \(11\); the three legal suffix groups score \(-64,-64,2345\), averaging \(739\) and attaining the exchange bound. The second realises the pair \(-45,750\). In the third the whole original law has four groups, scoring \(3333,-264,-264,-264\); in particular a two-inverse bound would be false.
+
+### 3. \(P_B\) for \(m=4,L=\{55\}\): 324 forms with genuine conditional supports
+
+All four members of \(M\) truly wait for \(R,T\), because each waits for or is a true minimum of \(M\). Fix their original word order \(m_1,\ldots,m_4\) once per group. This inserts no relation into the original poset: after imposing the actual order just in that group, the eleven-point base \(C\) has equivalent masks
+\[
+(0,0,1,1,7,7,7,55,183,439,951).
+\]
+Only these *conditional* masks may be used for the new base. The four labels need not be a chain in the original poset. Every original exterior predecessor of a member of \(M\) belongs to \(M\), so no other exterior point is a predecessor of the eleven base labels.
+
+For the remaining exterior-prefix order \(z_1,\ldots,z_t\), the real completed support is
+\[
+D_j=\downarrow_C\left(C\cap\bigcup_{\ell\le j} D_P(z_\ell)\right),
+\]
+where the down-closure is taken in the **conditional, ordered eleven-point base**. Just intersecting the original predecessor union with \(C\) need not give a conditional ideal. With this closure, exactness follows by fixed insertion slots: each slot must release the accumulated real base requirements, and in the imposed order those requirements release exactly their down-closure. Remaining exterior dependencies are handled by the fixed exterior order; the actual prefix is an ideal, so the original suffix still glues. Exact reconstruction is within each fixed \(M\)-projection, never an average over all \(4!\) orders.
+
+Now \(v\) already misses \(b,u,R,T,S,m_1,m_2,m_3,m_4\), exhausting its true degree budget. Every residual exterior point waits for \(v\), hence \(v\) is before the \(S\)-cut. And \(S\) misses \(v,R,T,m_1,m_2,m_3,m_4\), so at most two residual exterior points can be in the prefix. The prefix base masks and allowed accumulated supports are respectively
+\[
+\begin{aligned}
+ K&\in\{79,95,111,127,255,511,1023,2047\},\\
+ D_j&\in\{9,11,13,15,31,47,63,191,447,959,1983\}.
+\end{aligned}
+\]
+The supports are the conditional base ideals containing \(v\) and omitting \(S\); impose nesting and \(D_j\subseteq K\). Independent ideal recurrences and direct original-group generation give:
+
+| \(t\) | Forms | Sum of word counts | Sum of conservative \(P_B\) | Minimum |
+| ---: | ---: | ---: | ---: | ---: |
+| 0 | 8 | 1,277 | 3,498 | 66 |
+| 1 | 59 | 42,360 | 79,653 | 99 |
+| 2 | 257 | 651,304 | 909,804 | 114 |
+| Total | 324 | 694,941 | 992,955 | 66 |
+
+Treating comparisons whose endpoints both lie in the suffix as zero hits is conservative, so the groupwise lower bound gives \(P_B>0\).
+
+**True calibration for the down-closure.** The complete physical masks
+\[
+(0,0,1,1,7,7,7,55,55,311,823,319,11)
+\]
+give a width-five D9 poset, \(M=\{7,8,9,10\}\), \(Z=39720\), \(N(b\prec a)=11800\) and \(P_B=24585\). In \(M\) one has \(8<9<10\), and 7 is incomparable to those three labels. Raw label 11 has original mask 319, waiting for raw 8 but no other member of \(M\). Fixing \(M\)-order \(7,8,9,10\) forces the conditional release of 7 too, giving 447. When raw 8 is first among \(M\), its reindexed closed support is instead 191. The eight groups give exactly these unreweighted scores:
+
+| Fixed \(M\)-order | Remaining exterior order | Cumulative supports | Words per group | \(P_B\) per group |
+| --- | --- | --- | ---: | ---: |
+| 7 first | \(11,12\) | \(447,447\) | 2,580 | 2,118 |
+| 7 first | \(12,11\) | \(11,447\) | 5,604 | 3,099 |
+| 8 first (three orders) | \(11,12\) | \(191,191\) | 3,900 | 3,030 |
+| 8 first (three orders) | \(12,11\) | \(11,191\) | 6,612 | 3,426 |
+
+### 4. Necessity of two seven-head scores and the omitted type
+
+Take the following two **complete** width-four D9 posets in the marked reference naming, so that the same ten seven-head inverse coordinates are meaningful in both:
+\[
+\begin{aligned}
+ Q_7&=(0,0,1,1,7,7,7,11,139,415,927,1983,4031),\\
+ Q_9&=(0,0,1,1,7,7,7,39,23,287,799,1855,4031).
+\end{aligned}
+\]
+In \(Q_7\), \(M=\varnothing\); in \(Q_9\), the members of \(M\) are the two true bare children of masks \(39,23\). Their full-law data are:
+
+| Model | \(Z\) | \(N(b\prec a)\) | \(P_A\) | \(P_B\) |
+| --- | ---: | ---: | ---: | ---: |
+| \(Q_7\) | 1,974 | 550 | 48 | \(-1371\) |
+| \(Q_9\) | 3,330 | 990 | \(-2721\) | 645 |
+
+In order \((ub,TR,ST,vu,Rv,Tv,Sv,SR,ba,vb)\) the complete centred vectors are
+\[
+\begin{aligned}
+ d_7&=(-162,15,339,942,-1344,-1524,-1614,-417,-324,-192),\\
+ d_9&=(180,-90,-501,-1170,1530,90,-1440,-1665,-360,-1710).
+\end{aligned}
+\]
+Thus \(6d_7+5d_9=(-72,-360,-471,-198,-414,-8694,-16884,-10827,-3744,-9702)\) is strictly negative in every coordinate. Any nonzero nonnegative fixed price on the seven-head inverse directions must give a negative score on at least one of these two whole laws. Together with sections 1–3, this proves that the stated domain needs exactly two such prices, even when true cross-group compensation is allowed. The necessity does not restrict comparisons involving other named labels or different methods for finding a balanced pair.
+
+In the \(m=4,\ L=\{55\}\) row it genuinely matters to use \(P_B\): the complete width-four D9 masks \((0,0,1,1,7,7,7,55,55,311,823,1983,4031)\) have \(Z=2040,\ N(ba)=632\), \(P_A=-1056\), \(P_B=1812\). The omitted \(23\in L,\ 39\notin L\) type is also genuine. The complete width-four D9 masks \((0,0,1,1,7,7,7,23,11,267,799,1983,4031)\) have \(Z=6138,\ N(ba)=1722\) and both \(P_A=-510\), \(P_B=-3282\). The latter example refutes extending these two prices to that type, not the existence of some other fixed comparison. No result for a new subfamily of that type is included here.
