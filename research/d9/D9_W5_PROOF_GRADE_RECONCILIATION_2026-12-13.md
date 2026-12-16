@@ -1553,3 +1553,13 @@ The independent source baseline is `4683ef88ddf46d83c89c447911958108391646ca`, w
 Exact transfer: **4 U → P keys / 4 aliases**; paper +4, structured finite +0, accepted union +4. No historical material changed.
 
 **Current exact grades:** paper **128,840 / 129,695 (99.34076%)**, 231,642 aliases; structured finite **446 / 585**; unclassified **409 / 539**; total non-paper **855 / 1,124**. Accepted proof union **129,286 / 129,695 (99.68464%)**, 232,227 aliases. Denominator unchanged.
+
+## Phase 3/4 cid2/r1 and cid3/r1: four independent terminals U → P
+
+[Paper proof on the complete actual continuations](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5911b3ecd9bdb0850820a8958d7a69f365f98c3e/research/d9/D9_PHASE3_4_YOUNG_HEAD_LATE_R_PAPER_2026-12-16.md#L1-L157). These are four `v_first` mode-0 singleton keys, all with the literal `012354678`: phase 3 cid2 (mask 9), cid3 (mask 13), phase 4 cid2 (mask 11), cid3 (mask 15), each r1. Write `Y=δ(WR)+δ(SW)` and `G=δ(TS)`. The proof keeps the exact `3Y+2G` score for 13/15, replaces `δ(SW)+G+δ(zT)` on 9 and `2Y+G` on 11 by the fixed legal reverse score `3Y+2G`, and does not reinterpret the old weights. Tagged key / full source SHA-256 `a2f77fabb6ec16a41f5f0e00663f68ea93720f41585ba2aaa084944251ebb2a4` / `72339ea06970fd6eba46956f21b017fe4471d938f35af9f17263593b7eb20089`.
+
+The pre-admission grade source freeze `976b720795b25e92d7dc0bb92f6e92509222893f`, width-5 blob `42cdbbeac1eefa696c133cdd23e2d325177f1574`, is byte-identical to the active grade file before transfer; independent exact source review confirms all four U and disjoint from existing admissions. In phase 3 all exterior points wait for a,v, but b may be late; in phase 4 they also wait for b, without exhaustion of W. The late-R calculation averages genuine prefix multiplicities, and the first-R calculation isolates six signed debt shapes paid once by the newly available true R position when z is in hole zero (worst conservative reserve 371). The 21,396 candidate-domain evaluations are diagnostic only, not a retired active certificate. The separate head-47 unit-fourth-term extension still uses a 120-vector finite kernel and is not counted here. No adjacent r2 or r4 alias is included.
+
+Exact transfer: **4 U → P keys / 4 aliases**, paper +4, structured finite +0, accepted union +4. No historical material changed.
+
+**Current exact grades:** paper **128,844 / 129,695 (99.34385%)**, 231,646 aliases; structured finite **446 / 585**; unclassified **405 / 535**; total non-paper **851 / 1,120**. Accepted proof union **129,290 / 129,695 (99.68773%)**, 232,231 aliases. Denominator unchanged.
