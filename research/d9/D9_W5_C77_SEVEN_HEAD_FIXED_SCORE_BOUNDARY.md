@@ -86,3 +86,56 @@ The ideal recurrence gives \(Z=279934\) and
 N(E<F)=69822,\qquad N(E<Y)=188320,\qquad N(E<H)=204018.
 \]
 Hence \(E,F\) is below the balanced band in the displayed direction, while both \(E,Y\) and \(E,H\) are above it. A rule that always compares \(E\) to \(F\) or to one of \(F\)'s actual minimal successors cannot close the unique-\(E\) family. This does not refute the [shared-cutoff endpoint lemma](D9_TWO_THREE_CHAINS_FIXED_ENDPOINT_COMPARISON_PAPER.md), or a rule using other labels or a mixture of several fixed comparison events. The actual full canonical v-incomparability ideal (including a and v) has masks `(0,0,1,1,7,7,7,23,247)`; there are two tied canonical topological namings. The original b-first comparison is strict since `279934−3·79282=42088`. The full replay identifies one normalized live obligation with two native references: cid505/r1 (`012345678`) and cid505/r2 (`012346578`). In both, raw4 is the first root and physical E (raw7) follows both other roots in the original reference. This verifies the source membership of the obstruction; no new proof grade is claimed.
+
+
+## A fixed \(Y,H\) comparison on the genuine two-roof subfamily
+
+This is a **conditional structural result**, not a proof of the entire cid505 key or either native reference. The pair \(Y,H\) is fixed by the following actual relations before sampling an extension. Write \(D,U\) for complete strict predecessor and successor sets. In addition to \(D(u)=D(v)=\{a\}\), require
+\[
+\begin{gathered}
+ D(F)=\{a,b,v\},\qquad D(Y)=D(F)\cup\{F\},\\
+ D(r_0)=\{a,b,u\},\qquad D(H)=D(Y)\cup\{u,r_0\},\\
+ U(Y)=U(H),\qquad U(F)=\{Y,H\}\cup U(Y).
+\end{gathered}
+\]
+The displayed points are distinct. The common strict successor set can be empty or nonempty. Other true successors of \(u,v,r_0\) are allowed and can give different real cutoffs. Then, in the uniform linear extension of the full original poset,
+\[
+ \boxed{\qquad
+ \frac12<\Pr(Y\prec H)<\frac23,\qquad
+ 2\Pr(Y\prec H)-1=\Pr(Y\prec r_0).
+ \qquad}
+\]
+
+**Exact lower endpoint.** Swap \(Y,H\) in the actual words. They have identical full successors, and \(D(Y)\subset D(H)\). All words in the \(H\prec Y\) direction can be swapped. In the other direction the only obstruction is that some member of \(\{u,r_0\}\) lies between them; since \(u<_P r_0<_P H\), this is precisely \(Y\prec r_0\). The displayed full predecessor sets make \(Y\parallel r_0\), so at least one original word realizes that event. This proves the identity and strict lower bound without a conditionally chosen pair.
+
+**Joint original-law fibre.** Use uniform volume on the order polytope, which assigns the same volume to each full linear extension. Hold every coordinate outside \(u,v,r_0,F,Y,H\) fixed, including \(a,b\). In the following integrals letters in lower case denote the associated coordinates. Put \(L=\max(a,b)\); put \(T\) equal to the first fixed common successor coordinate of \(Y,H\), or 1 if there is none. Let \(U_*,V_*,R_*\) be the corresponding real upper stops from fixed successors of \(u,v,r_0\), using 1 when absent. They need not coincide. The actual domains, dropping only zero-volume boundaries, give
+\[
+ q(f)=(\min(f,V_*)-a)_+,\qquad
+ Q(h)=\int_L^h [r<R_*]\,(\min(r,U_*)-a)_+\,dr.
+\]
+Here \(v\) must precede \(F\), \(u\) must precede \(r_0\), and \(r_0\) must precede \(H\). All other variable-coordinate conditions are the displayed roof relations. The full fibre mass and the favourable mass are respectively
+\[
+ \int_L^T Q(h)\int_L^h q(f)(T-f)\,df\,dh,\qquad
+ \int_L^T Q(h)\int_L^h q(f)(h-f)\,df\,dh .
+\]
+In particular the cutoffs remain in the same joint weight and are not averaged independently.
+
+**Strict upper endpoint.** Discard zero-volume fibres and scale \(L,T\) to 0,1, using the same scaling in numerator and denominator. The rescaled \(q(f)\) is nonnegative and nondecreasing. Also \(Q(h)/h^2\) is nonnegative and nonincreasing after scaling: before scaling, for \(s>0\),
+\[
+ \frac{Q(L+s)}{s^2}
+ =\int_0^1\lambda\,\beta(s\lambda)\,d\lambda,\qquad
+ \beta(t)=[L+t<R_*]\frac{(\min(L+t,U_*)-a)_+}{t}.
+\]
+As \(L\ge a\), \(\beta(t)\) is nonincreasing (the untruncated part is \(1+(L-a)/t\), then a nonnegative constant over \(t\), then zero). Layer cake reduces the ratio of the two masses to positive mixtures of pairs of primitive weights \(q(f)=[f\ge\theta]\), \(Q(h)=h^2[h\le\eta]\); primitive pairs of zero denominator are immaterial.
+
+For a fixed primitive pair, integrate \(f\) first. At a given \(h\) the local ratio is \((h-\theta)/(2-\theta-h)\), strictly increasing. The weighted average is therefore largest at \(\eta=1\), and strictly smaller when \(\theta<\eta<1\). Next write \(h=\theta+(1-\theta)z\). Relative to \(\theta=0\), the ratio of integrals is the weighted average of the same increasing function \(z/(2-z)\) under the decreasing tilt \((\theta+(1-\theta)z)^2/z^2\). The tilt cannot increase that average, by the opposite-sign covariance inequality, and decreases it strictly for \(\theta>0\). At \(\theta=0,\eta=1\) the favourable and total integrals are \(1/10\) and \(3/20\), giving \(2/3\).
+
+Strictness is not obtained by discarding a potentially extremal fibre. If \(L=a\), then \(q(L)=0\), so positive primitives have \(\theta>0\). If \(L=b>a\), positive volume gives \(q(L)>0\), \(R_*>L\), and \(\min(L,U_*)>a\). Thus \(Q(L+s)/s^2\) diverges at 0 while finite away from 0, so its decreasing mixture has positive mass on cutoffs \(0<\eta<1\), with positive total mass when paired with the atom \(\theta=0\) from \(q(L)>0\). Hence every positive-volume fibre has strict ratio \(<2/3\). Recombine with the actual total fibre masses; the original ratio is also strict.
+
+**True checks and source boundary.** In the 14-mask example already fixed above, \(e(P)=279934\), \(N(Y\prec H)=152157\), \(N(Y\prec r_0)=24380\), and \(N(b\prec a)=79282\). As an independent calibration with separate true exterior stops, use labels
+\[
+ (a,b,u,v,r_0,F,Y,H,U_{\rm stop},R_{\rm stop},T_{\rm stop},V_{\rm stop})
+\]
+and full masks \((0,0,1,1,7,11,43,63,5,23,255,9)\), zero-based bits. It has maximum incomparable degree 9, \(15820\) original words, \(9200\) with \(Y\prec H\), and \(2580\) with \(Y\prec r_0\). These exact counts verify the same identity in both models; no count is needed for the proof.
+
+The two native references of interest are cid505/r1 (`012345678`) and cid505/r2 (`012346578`), as identified above. Their common raw key does **not** force the extra \(F,Y,H\) roof, its stated full successor equalities, or this cutoff structure on every continuation. The missing part is a proof covering those other genuine continuations and a separate current official grade/reference receipt; neither F nor U status is asserted here. This section adds no native D9 coverage, changes no source grade, and does not run the old verifier.
