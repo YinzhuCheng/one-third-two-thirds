@@ -1602,3 +1602,51 @@ with discriminant \(-88756\). Reassemble all suffixes with the true projected pr
 For L347 take a chain of core supports \(51^9\,55^8\) and a second, mutually unrelated chain of support \(13^8\), always adding all earlier labels of the same chain as actual predecessors. Direct ideal counting gives \(Z=263449901\), \(y,b\) rank sums \(1224785068,1410753136\), within the two bounds. The entire deleted group has \(69917419\) words and score \(39360301188\). Fix instead the actual exterior word with the first chain entirely before the second: the late cumulative support is 63, and the negative deleted group remains exactly 307 words with score \(-3252\). Without the second chain those same 307 deleted words have rank sums \((2400,3848,672,1016)\) for \(y,b,c,z\) and hits \((87,0,91,292,0)\) in §17 order, which directly verify that sign. This is a counterexample to a **per-exterior-word** strengthening, not to the whole-law result.
 
 These are analytic statements about two deleted groups only. They do not prove either endpoint's original total score, resurrect the thirteen-head universal price, or accept a new exact B.6 row. Unbounded local replacement remains 245/831.
+
+## 20. Strict whole-law mean-rank order is not enough for L415→416
+
+Return to [L415–416 in the frozen source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L415-L416). The six true labels \(a,x,y,b,c,z\) have complete masks \((0,0,0,3,1,17)\) before adding \(x<z\). The strict whole-law condition
+\[
+h_a<h_x<h_y<h_b<h_c<h_z<\min_{e\notin H}h_e,\qquad H=\{a,x,y,b,c,z\},
+\]
+does **not** replace §18's absolute mean-rank bound \(h_b\le29/5\) for the same deleted-group score.
+
+### A true family and two opposite signs
+
+Form \(P_r\) by adding \(r\) independent true two-point chains \(u_i<U_i\) with six-head supports \(3,7\), twelve independent two-point chains \(v_j<V_j\) with supports \(3,11\), and three mutually incomparable points with support 51. Take the transitive closure and no other edges. Thus the lower endpoints of the chains both wait for \(a,x\), the two kinds of upper endpoints add respectively \(y,b\), and the three isolated exterior labels wait for \(a,x,z\). All three original minima and all six complete head predecessor sets are unchanged. The first actual release among many lower endpoints can be early even while each individual endpoint has a late mean rank.
+
+The six means below are in the full original extension law. The exterior column is a common lower bound on the original means of **all** exterior labels. The score in the last column alone is averaged over the deleted words.
+
+| \(r\) | Points | \(h_a\) | \(h_x\) | \(h_y\) | \(h_b\) | \(h_c\) | \(h_z\) | Exterior lower bound | \(\Delta/N_{\rm del}\) |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 24 | 81 | 1.5750 | 1.6495 | 9.8135 | 14.5357 | 14.9801 | 28.3852 | 28.7749 | \(+0.305297\) |
+| 25 | 83 | 1.5750 | 1.6476 | 9.8602 | 14.8444 | 15.3134 | 29.0518 | 29.4406 | \(-3.159867\) |
+
+The two exact deleted averages, respectively, are
+\[
+\frac{2560474316409251729597}{8386841457603937042432},
+\qquad -\frac{760309292341408529511173}{240614336320228460331008}.
+\]
+The switch is a genuine addition of one two-point chain, not a reweighting selected at the level of abstract deadline vectors.
+
+### Recovering the counts and proving the exterior means
+
+Cut at the later of \(a,x\). With \(y\) removed the cut prefix must be one of \(ax,xa,acx,aczx\), since both \(b\) and all exterior points wait for both \(a,x\). In each case optionally insert \(y\) in a true prefix hole before its last actual label; if not inserted, it is still in the suffix. This accounts for each real word exactly once. Write \(p\) for the resulting prefix length and \(q=|P_r|-p\) for the suffix length. If \(l\) of \(c,z\) have already arrived, the suffix is a disjoint union of three genuine factors of lengths \(L=2r+[y\text{ not yet present}], B=25, J=5-l\). These consist of the \(y\)-chains plus \(y\) if still present, the \(b\)-chains plus \(b\), and the remaining \(c,z\) plus the three points waiting for \(z\). The last factor has six internal words.
+
+In \(s\) two-point chains sharing a distinguished extra prerequisite for their upper endpoints, the number of internal extensions with \(i\) lower endpoints before that prerequisite is \(A_s(i)=s!/(s-i)!\cdot(2s-i)!/2^{s-i}\): choose and order the \(i\) first lower endpoints, then shuffle the remaining independent chains and single upper endpoints. If \(y\) remains, a fixed \(i,j\) pair for \(y,b\) therefore has true multiplicity
+\[
+W_{ij}=6A_r(i)A_{12}(j)\binom qJ\binom{L+B}L.
+\]
+If \(y\) is already present, use a single \(y\)-row with \(A_r\) replaced by \((2r)!/2^r\). For the \(k\)-th internal point of any length-\(d\) factor the corresponding absolute expected rank is \(p+(q+1)k/(d+1)\). Before the cut, ranks are read directly. For \(b\prec y\) with \(y\) still in the suffix, replace the last binomial in \(W_{ij}\) by
+\[
+\sum_{\ell=0}^{i}\binom{\ell+j}{j}\binom{L+B-\ell-j-1}{L-\ell};
+\]
+\(\ell\) is the true number of \(y\)-factor labels before \(b\). When \(y\) is already present this hit count is zero. The deleted words are exactly the prefixes with bare \(aczx\). On these words \(c\prec b,\ c<z\) and neither \(x\prec a\) nor \(z\prec c\) occurs, so the unchanged score simplifies to
+\[
+3f_y+15f_b+3f_c+12f_z+1820[y\prec x]+1517[b\prec y]-1196.
+\]
+This yields the two exact ratios above by integer-weighted recovery, not by weighting exterior words equally.
+
+For any of the true two-point chains in its factor, its lower endpoint has normalized mean rank at least \(1/3\). To see this, hold fixed the extra prerequisite's coordinate in the factor's uniform order polytope; integrating the endpoints \(s<t\) with the true additional cutoff \(t>d\) shows \(t\) has density proportional to \(t\) above \(d\), and \(s\mid t\) is uniform below it. Hence \(\mathbb E(s)\ge1/3\); if that prerequisite is already in the prefix there is no cutoff. Upper endpoints are later. The three points in the \(J\)-factor each have normalized mean \(2/3,3/5,1/2\) when \(l=0,1,2\), respectively. Thus every exterior mean is at least the original-prefix-weighted average of \(p+(q+1)/3\). The true \(z\) has normalized rank \(2/6\) if \(l=0\), \(1/5\) if \(l=1\), or lies inside the prefix when \(l=2\). The latter two have positive weight and make its mean strictly less than this bound. Hence the six head means really occupy the first six places in both examples. No assertion of a strict order among all remaining exterior labels is needed.
+
+The \(r=25\) model has \(h_b>5.8\) and \(\Pr(x\prec a)\simeq0.483283>q_0\), so it does not respect all author A.6/A.9 inputs, is not a counterexample to the full theorem, and does not show that the \(b\)-bound is the only possible single absolute bound. It shows exactly that strict mean-rank order of the core, even strictly ahead of the exterior, cannot replace **all** absolute rank controls in this deletion argument. No source or proof-grade transfer; unbounded local replacement stays 245/831.
