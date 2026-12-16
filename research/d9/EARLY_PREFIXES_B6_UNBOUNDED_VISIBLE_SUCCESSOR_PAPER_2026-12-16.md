@@ -1650,3 +1650,59 @@ This yields the two exact ratios above by integer-weighted recovery, not by weig
 For any of the true two-point chains in its factor, its lower endpoint has normalized mean rank at least \(1/3\). To see this, hold fixed the extra prerequisite's coordinate in the factor's uniform order polytope; integrating the endpoints \(s<t\) with the true additional cutoff \(t>d\) shows \(t\) has density proportional to \(t\) above \(d\), and \(s\mid t\) is uniform below it. Hence \(\mathbb E(s)\ge1/3\); if that prerequisite is already in the prefix there is no cutoff. Upper endpoints are later. The three points in the \(J\)-factor each have normalized mean \(2/3,3/5,1/2\) when \(l=0,1,2\), respectively. Thus every exterior mean is at least the original-prefix-weighted average of \(p+(q+1)/3\). The true \(z\) has normalized rank \(2/6\) if \(l=0\), \(1/5\) if \(l=1\), or lies inside the prefix when \(l=2\). The latter two have positive weight and make its mean strictly less than this bound. Hence the six head means really occupy the first six places in both examples. No assertion of a strict order among all remaining exterior labels is needed.
 
 The \(r=25\) model has \(h_b>5.8\) and \(\Pr(x\prec a)\simeq0.483283>q_0\), so it does not respect all author A.6/A.9 inputs, is not a counterexample to the full theorem, and does not show that the \(b\)-bound is the only possible single absolute bound. It shows exactly that strict mean-rank order of the core, even strictly ahead of the exterior, cannot replace **all** absolute rank controls in this deletion argument. No source or proof-grade transfer; unbounded local replacement stays 245/831.
+
+## 21. A common true predecessor gives a later-successor rank bound (source candidates only)
+
+Keep the original B.6 strict mean-rank labels, the [frozen list of terminals](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) and the original [label and cap rules](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L13-L59), with exact \(q_0=0.333334\). This is a paper mechanism for the source candidates below, not a change in the currently accepted native or B.6 grades.
+
+### One actual deletion, with the original weight
+
+Assume \(D(d)=\{a\}\), \(a<t\), and \(d<z\). Delete the actual \(d\) and fix a complete true extension \(\rho\) of \(P\setminus\{d\}\). Put
+\[
+T=f_\rho(a),\quad S=\min_{w>d}f_\rho(w),\quad K=S-T.
+\]
+The minimum exists because of \(z\); \(K\ge1\) since all real \(d\)-successors wait for \(a\). The legal holes are exactly \(K\) consecutive positions, after \(a\) through just before the first actual \(d\)-successor. They have equal multiplicity *within* this bottom word, but the bottom word has original weight \(K/e(P)\), where \(e(P)=|\mathcal L(P)|\). The **exact** hit numerator for \(d\prec t\) is \(\min(K,f_\rho(t)-T)\), including when the first actual \(d\)-successor precedes \(t\). Also every restoration has \(f(z)\ge T+K+1\), and \(T=f(a)\) survives restoring \(d\). There is no requirement that \(z\) be the first actual \(d\)-successor.
+
+Use \(a=1,s=2,t=3,d=4,z=5\) for the two main branches and \(I=[a\prec s\prec t]\) on the actual bottom word. Then \(p_\rho=\Pr(d\prec t\mid\rho)\ge\min(1,(1+I)/K)\). For \(I=0\) the integer minimum of \(K+15/K\) is \(31/4\) at \(K=4\). For \(I=1,\ K\ge2\) the integer minimum of \(K+30/K\) is \(11\) at \(K=5,6\); the \(K=1\) cap gives 16. It follows that \(K+15p_\rho\ge31/4+(13/4)I\) pointwise. Taking the correctly weighted full original mean gives
+\[
+h_z\ge h_a+35/4+(13/4)\Pr(a\prec s\prec t)-15\Pr(d\prec t).
+\]
+
+### Two actual rank regimes
+
+* **21 two-minimum terminals.** Their common true front starts \((0,1,1,1)\) or \((0,1,3,1)\), so \(a<s\) and \(\Pr(a\prec s\prec t)=1-\Pr(t\prec s)\). Using \(h_a\ge1\) and the two original A.6 bounds by \(q_0\), obtain \(h_5\ge13-(73/4)q_0=6.9166545>6.8\), against the ordinary A.9 displacement bound. This does not need the later label's displayed first successor or a width/degree cap.
+* **12 three-minimum terminals.** At the common front \(s\) is minimal and not above \(a\). Put \(u=\Pr(s\prec a)\). Then \(\Pr(a\prec s\prec t)\ge1-\Pr(t\prec s)-u\), while \(h_a\ge1+u\). These are distinct effects on the real words: \(s\) getting ahead of \(a\) can remove a hole but also delays \(a\). The net coefficient on \(u\) is \(-9/4\), so the three original A.6 bounds give \(h_5\ge13-(41/2)q_0=6.166653\). Keep the author's early-label \(\texttt{caps}\) input: with \(d_*=\lvert D(m-1)\rvert\) when known and the original fallback 1 otherwise, the weakened cap uses \(d_*\ge1\),
+  \[
+  H\le 0.68(m+2.8)-0.097-0.063d_*,\qquad
+  h_5\le H-\max(0.666(m-6),0.700(m-6)-0.072).
+  \]
+  The resulting bounds at \(m=6,7,8\) are \(5.824,5.838,5.852\). Any dummy bottom used in the source's \(\texttt{m}=7\) integer encoding is not a real label of the original word; after undoing the encoding this is the original absolute \(h_5\).
+
+### The actual skipped label in L300
+
+The source tuple is \((2,8,(0,1,1,3,1,17))\) with displayed actual mean-rank labels \(1,2,3,4,5,7\) by \(\texttt{skip}\), not \(1,\ldots,6\). Restore \(d=5\) with \(a=1,t=4,z=7\). The unprinted real label 6 **remains in every complete bottom word**. The mechanism needs only \(D(5)=\{1\}\), the real displayed support includes \(5<7\), and labels \(2,3,4\) wait for \(1\). It does not require a claim that \(7\) has precisely two true predecessors. Put \(B=[2\prec4]+[3\prec4]\). The true hit fraction is at least \(\min(1,(1+B)/K)\).
+
+For \(B=0,1,2\) the capped minima of \(K+15\min(1,(1+B)/K)\) are \(31/4,\ 11,\ 94/7\), respectively. In particular the last comes from \(K+45/K\) at the positive integer \(K=7\) (at \(K=6\) it is \(27/2>94/7\)). The affine lower bound joining the end cases is \(31/4+(159/56)B\), and is below 11 at \(B=1\). Using \(h_1\ge1\) only, \(\mathbb EB\ge2(1-q_0)\), and \(\Pr(5\prec4)\le q_0\), gives
+\[
+ h_7\ge 2+31/4+(159/28)(1-q_0)-15q_0
+     =8.5357005>7.184 .
+\]
+Here \(7.184\) already follows from the weaker original \(\texttt{caps}\) bound with \(m=8,d_*\ge1\).
+
+### Boundary and frozen candidate scope
+
+The anchor assumption really matters. The complete fourteen-point masks \((0,1,3,3,15,0,7,7,223,479,991,2015,4063,8159)\) give \(D(4)=\{1,2\}\), \(Z=252,\ \sum f_5=1680\), and hits \(N(3\prec2)=0,\ N(4\prec3)=84\). Thus these two majority directions and \(h_5=20/3<6.8\) can hold after adding one true prerequisite: the hole with label 4 restored before label 2 is lost. This is only a countercontrol to the stated local interface with the anchor relaxed, not to the original complete order of labels or all original upstream constraints. For another calibration, the smaller masks \(0,1,1,1,9,0\), \(0,1,3,1,9,0\), and \(0,0,1,1,9,0\) give \((Z,\sum f_5,N(3\prec2),N(4\prec3))=(72,364,36,48),(36,182,0,30),(90,462,36,60)\); they realize the front geometries but do not meet all requisite majority inequalities.
+
+Static replay of the frozen \((t,m,D)\) tuples, without execution of the original scoring kernel, identifies these 34 distinct candidate original terminals:
+
+| Original branch | One-based frozen lines | Candidate count |
+| --- | --- | ---: |
+| \(t=2,m=6\) | 188–191, 212–214 | 7 |
+| \(t=2,m=7\) | 242–245, 270–272 | 7 |
+| \(t=2,m=8\) | 293–296, 319–321 | 7 |
+| \(t=3,m=6\) | 646–649 | 4 |
+| \(t=3,m=7\) | 715–718 | 4 |
+| \(t=3,m=8\) | 788–791 | 4 |
+| \(t=2,m=8\), true skipped label | 300 | 1 |
+
+For the first six rows of the table the zero-based static filter is \(m\in\{6,7,8\},\ D[3]=1,\ D[2]\mathbin{\&}1\ne0,\ D[4]\mathbin{\&}8\ne0\). For the last row it is \(m=8,\ |D|\ge6,\ D[4]=1,\ D[5]\mathbin{\&}16\ne0\); interpret its indices through the actual skip rule first. These identities are candidate scope, **not** a final anti-join to the accepted set. Original entrance, A.6, and the specified A.9/caps bounds remain premises. Under separate source review, this paper mechanism can replace local integer signs for a matched original terminal, not the upstream arguments. Until that review and formal acceptance are complete, unrestricted-local B.6 remains 245/831; the D9-limited and native records are unchanged.
