@@ -1164,3 +1164,13 @@ The exact original four-price `2δ(WR)+2δ(SW)+δ(TS)+δ(zT)` stays fixed in eac
 Exact transfer: **2 F → P keys / 4 original aliases**. The accepted proof union, the denominator and U are unchanged.
 
 **Current exact grades:** paper **51,435 / 52,234 (98.47034%)**, 59,240 aliases; structured finite **299 / 358**; unclassified **500 / 640**; total non-paper **799 / 998**. Accepted proof union **51,734 / 52,234 (99.04277%)**, 59,598 aliases. Denominator unchanged.
+
+## SMALL model 6/r1: same original score, full paper acceptance
+
+Original `three_chain_base` r1 at metadata L482; exact physical order `auvbcd`, complete masks `(0,1,1,0,8,24)`, triples `[[3,0,3],[1,3,1],[2,4,1]]`. [Original exact F receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7d4a8c684ab9a21d26483c159522ef5e798efa43/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L936-L944): this one key and one alias remain F before the current transfer; subsequent paper receipt for model 6/r2 does not include r1. Original singleton tagged/full SHA-256 `8c9ffe162e6228f61ff21c985cf662406e357f84aad1a07a3073da6900ba0ddc` / `4f076e881fa85a33c17ee514f4d37166988472095498b914537fc4cfe2822b1b`.
+
+[Original-score proof on the full true gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/02cd1299c2a31689a4b41def40f2efc8ffb05e1e/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L580-L631), frozen/live proof blob `b67eed01c839cb07616141986511b8121bdb8a16`. Keep the actual `d` in the full exterior word when restoring the five-head ideal; its possibility as the first exterior letter leaves genuine late `a` words. The original price `3δ(ba)+δ(ub)+δ(vc)` remains fixed. True same-hole double-leaf multiplicity and the `B=0/U=0/V=0` branches yield an original exterior-word score at least six without the old 1,624-profile test. The relaxed leaf-budget theorem and true non-transfer examples do not admit other catalogue keys.
+
+Exact transfer: **one F → P key / one original alias**. The 1,624-profile sign check for this single original price ceases to carry the proof. The r2 admission and all other SMALL items are unchanged. Current exact SMALL decomposition: **28 paper + 14 structured finite + 0 U = 42**.
+
+**Current exact grades:** paper **51,436 / 52,234 (98.47226%)**, 59,241 aliases; structured finite **298 / 357**; unclassified **500 / 640**; total non-paper **798 / 997**. Accepted proof union **51,734 / 52,234 (99.04277%)**, 59,598 aliases. Denominator unchanged.
