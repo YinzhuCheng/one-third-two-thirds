@@ -1113,3 +1113,13 @@ The independently checked grade baseline, updated after the distinct 55-head adm
 Exact transfer: **3 U → P keys / 3 aliases**, paper +3, structured finite +0, accepted union +3. No historical material changed.
 
 **Current exact grades:** paper **51,421 / 52,234 (98.44354%)**, 59,224 aliases; structured finite **306 / 367**; unclassified **507 / 647**; total non-paper **813 / 1,014**. Accepted proof union **51,727 / 52,234 (99.02937%)**, 59,591 aliases. Denominator unchanged.
+
+## Phase 4 cid2/r2 and cid3/r2,r3: three extra source keys via the same independent-terminal theorem
+
+[Reuse of the earlier true-head paper theorem, §§1–3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5911b3ecd9bdb0850820a8958d7a69f365f98c3e/research/d9/D9_PHASE3_4_YOUNG_HEAD_LATE_R_PAPER_2026-12-16.md#L1-L157). This is a new exact source binding of that theorem, **not a new mathematical proof**. These three `v_first` mode-0 entries have physical (T=39) and terminal masks 11 or 15. cid2/r2, literal `012354687`, has old unit colex 7,9,17 = `Y+δ(zS)`. cid3/r2, same literal, has old unit colex 7,9,16,17 = `Y+δ(zS)+δ(Tz)`. cid3/r3, literal `012354867`, has old unit colex 7,14,16 = `δ(WR)+δ(zW)+δ(Sz)`. All use the same fixed true reverse replacement `3δ(WR)+3δ(SW)+2δ(TS)`, colex 7,9,13 in each full source reference; the comparisons are true incomparable reversals and no conditional new price is chosen. Tagged-key / full-source SHA-256 `8363a17762fad584f1ba0cab23fb2e2ccb976d042e920da9bab388435b15c256` / `5992df278ce973dd589c5af5516cade562a42ce40d9f9babf3c17d4ed58979b8`.
+
+The exact pre-admission grade audit is frozen at `fa512c7e8b4ab5f63e8583a5817fcd097518dcdc`, width-4 blob `7b0f9a305ac10628cf50d5e24028806493be3129`, unchanged before this intake; the following B.6-only document/index edit changed neither grade ledger. The source audit found all three U with one original alias each. All exterior points genuinely wait for a,b,v, W stays open, and the true T39 head and z masks 11/15 meet every hypothesis of the earlier theorem. These keys are disjoint from its four original r1 receipts, the phase-2 r2 cross references and the independent head-47 fourth-term extension. This intake does not use the §4 finite kernel, create a new proof method or retire any previously recorded kernel.
+
+Exact transfer: **3 U → P keys / 3 aliases**, paper +3, structured finite +0, accepted union +3. No historical material changed.
+
+**Current exact grades:** paper **51,424 / 52,234 (98.44929%)**, 59,227 aliases; structured finite **306 / 367**; unclassified **504 / 644**; total non-paper **810 / 1,011**. Accepted proof union **51,730 / 52,234 (99.03511%)**, 59,594 aliases. Denominator unchanged.
