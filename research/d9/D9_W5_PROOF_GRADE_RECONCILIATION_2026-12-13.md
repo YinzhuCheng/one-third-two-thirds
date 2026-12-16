@@ -1664,3 +1664,20 @@ The original base script (frozen SHA-256 prefix `be6d0d36`, L6–30) uses the ge
 Exact native transfer in this width: **1 U → P key / 1 original alias**. No change to the structured finite tier \(F\) or to the denominator.
 
 **Current exact grades:** paper **128,876 / 129,695 (99.36852%)**, 231,680 aliases; structured finite **434 / 571**; unclassified **385 / 515**; total non-paper **819 / 1,086**. Accepted proof union **129,310 / 129,695 (99.70315%)**, 232,251 aliases. Denominator unchanged.
+
+## Nonterminal one-z-successor v-first bank: twelve W5 paper upgrades
+
+Exact original intake: twelve W5 phase-0/mode-0 v_first singleton keys, each with its one complete original alias. The [fourteen actual heads, fixed reference roles and exact mathematical width-five routes](https://github.com/YinzhuCheng/one-third-two-thirds/blob/53e223b092a7584e4605e5487b49db25446d49d2/research/d9/D9_W4_NONTERMINAL_Z_ONE_COMPLETE_SOURCE_ROUTING.md#L34-L82), frozen/live proof blob `9bebcd6421387d4e71cca27af11863ef5963c455`, are independently signed. The [same frozen source-group section](https://github.com/YinzhuCheng/one-third-two-thirds/blob/53e223b092a7584e4605e5487b49db25446d49d2/research/d9/D9_W4_NONTERMINAL_Z_ONE_COMPLETE_SOURCE_ROUTING.md#L23-L27) lists the complete physical cores and the role of the two shared roofs. All actual exterior points are above v by true saturation. The proof permits whole-poset selection by actual structure; it keeps both incomparable unsupported exits, the actual roof supports and the genuine zero/one/two weak-label regimes. It does not use the disproved common price \(10:2:1\) in all continuations.
+
+The pre-transfer [702 and 834 evidence classes](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1ea84b8dd40b3a45b3f0a3b960de4d8ea1439f77/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L71-L80) have the following exact surviving F entries. The independent source audit checked the complete singleton keys, original literals, physical heads and subsequent admissions, not just a historical proof label. Tag/full archive-format SHA-256 for the twelve original rows: `f47515a5d0051727a5444e60317a9cc4491e6d77cbb91fc12a21d414872aa207` / `005395454c0cb19a72ee5a69fafcd0ad237d403f26302942b99c62cdf818c5e7`.
+
+| Exact old dependency | Six source rows (one-based CID/reference) | Exact old binding |
+| --- | --- | --- |
+| 702 manifest, archive SHA-256 prefix a9c61a4c | 988/r1, 989/r1, 989/r2, 990/r1, 990/r2, 994/r1 | manifest lines 187/279/277/612/611/416, corrected log 204/303/301/662/661/449 |
+| 834 manifest, archive SHA-256 prefix 918eb8b | 991/r1, 995/r1, 1094/r1, 1094/r2, 1101/r1, 1101/r2 | manifest rows 510/511/600/601/610/611 |
+
+The 702 six have separate normalized/complete group digests `8fffbdb660770d693519f4ca2c8d64a93e579ce5c5c729b05d717f61cb1784bf` / `cd9e5a4a36d9e6a379b1098c617eaf021c30a61a40c3f6ff8ea15547c128f491`; the 834 six have `82e3a9578cdb458a96ff77c15d214ded3827eb9e2f72e3f6e40777fed8c1d78c` / `8b6cff95130eb729e759d20d0183b4b26055787de71c740bab6c7daa60ae5af8`. This does not put 988/r2 or 991/r2 into any current grade: they are excluded from this receipt and from its delta. All fourteen W4 originals already have their accepted paper grade.
+
+Exact current transfer: **12 F → P keys / 12 original aliases, W5 only**. Each of these exact keys stops relying on its corresponding old finite proof. Other uses of the shared 702/834 checks are unchanged; neither a shared shape count nor the total retired parameter count is inferred here. No change to the accepted proof union, original denominators or W4.
+
+**Current exact grades:** paper **128,888 / 129,695 (99.37777%)**, 231,692 aliases; structured finite **422 / 559**; unclassified **385 / 515**; total non-paper **807 / 1,074**. Accepted proof union **129,310 / 129,695 (99.70315%)**, 232,251 aliases. Denominator unchanged.
