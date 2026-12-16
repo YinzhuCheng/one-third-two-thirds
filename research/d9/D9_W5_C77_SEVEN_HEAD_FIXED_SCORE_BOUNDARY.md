@@ -1242,3 +1242,184 @@ In order \((ub,TR,ST,vu,Rv,Tv,Sv,SR,ba,vb)\) the complete centred vectors are
 Thus \(6d_7+5d_9=(-72,-360,-471,-198,-414,-8694,-16884,-10827,-3744,-9702)\) is strictly negative in every coordinate. Any nonzero nonnegative fixed price on the seven-head inverse directions must give a negative score on at least one of these two whole laws. Together with sections 1–3, this proves that the stated domain needs exactly two such prices, even when true cross-group compensation is allowed. The necessity does not restrict comparisons involving other named labels or different methods for finding a balanced pair.
 
 In the \(m=4,\ L=\{55\}\) row it genuinely matters to use \(P_B\): the complete width-four D9 masks \((0,0,1,1,7,7,7,55,55,311,823,1983,4031)\) have \(Z=2040,\ N(ba)=632\), \(P_A=-1056\), \(P_B=1812\). The omitted \(23\in L,\ 39\notin L\) type is also genuine. The complete width-four D9 masks \((0,0,1,1,7,7,7,23,11,267,799,1983,4031)\) have \(Z=6138,\ N(ba)=1722\) and both \(P_A=-510\), \(P_B=-3282\). The latter example refutes extending these two prices to that type, not the existence of some other fixed comparison. No result for a new subfamily of that type is included here.
+
+## Only the first root has a bare successor: three fixed-direction results
+
+This appendix concerns the omitted \(23\in L,\ 39\notin L\) type of the preceding two-score theorem, and the indicated extension of one directional branch. It records three independently checked **structured finite** results. It does not identify or re-grade any complete native key. In particular, this is not a source alias scan or a basis for adding to the 247 or 41-key counts.
+
+Use the seven marked head labels \(a,b,u,v,R,T,S\) with complete predecessor masks \((0,0,1,1,7,7,7)\), and preserve that order on the seven-label restriction of the fixed reference. Every outside point must be above at least one of \(v,R,T,S\). Fix an actual \(E\) of complete mask \(23\), so \(D(E)=\{a,b,u,R\}\); "bare" always means the complete strict predecessor set. Continue to use \(\delta(p,q)=3N(p\prec q)-e(P)\) in the original uniform law.
+
+| Conditions and true reference direction | Fixed mathematical conclusion |
+| --- | --- |
+| \(E\) is the unique \(D23\) point, no \(D39\), and the reference has \(S\) before \(E\) | the five-direction score (C77.15) |
+| The reference has \(E\) before \(S\) | the three-direction score (C77.16); extra \(D23\) or \(D39\) points are allowed |
+| Exactly two \(D23\) points \(E,Y\), no \(D39\), both after \(S\) when displayed | the six-direction score (C77.17); undisplayed \(Y\) is a fixed true alternative, not a reference inverse |
+
+In width four there cannot be a second \(D23\) point. In width five there are at most two, since \(v,T,S\) and all complete \(D23\) points form a true antichain. The repeated-bare argument below assumes exactly two; it does not claim to handle additional ones at higher width.
+
+### 1. Unique \(D23\), no \(D39\), reference \(S\) before \(E\)
+
+In D9, it suffices here to cap the actual degrees of \(S,T,v,E\) at nine. The fixed price is
+\[
+55\delta(u,b)+16\delta(T,R)+18\delta(S,T)+2\delta(v,u)+7\delta(E,S)>0.
+\tag{C77.15}
+\]
+In particular this does not require two private successors of \(T\) or exclude additional genuine 55 supports, true successors of \(E\), or undisplayed members of \(K_v\). The directions agree with the earlier 247 proof's reference directions, but the price and proof below are separate.
+
+**Real cut and legal \(E\)-slots.** Use the eight true masks \((0,0,1,1,7,7,7,23)\), cutting immediately before the first strict \(S\)-successor or at the end if there is none. Use the same true prefix set and exterior order as above. Since \(E\parallel S\), removing \(E\) cannot change the first cut label; group the suffixes by the *actual* suffix after removing \(E\). The exterior prefix length \(t\le5\) because \(S\) already misses four marks. Since \(v\) has six marked incomparable points, \(D_j\) must contain \(v\) for \(j\ge4\). If the prefix omits \(v\), then \(t\le2\), and if it omits \(T\), \(t\le4\): the omitted point misses every prefix exterior point and the actual cut point, in addition to its marked incomparables. These restrictions are vacuous for a missing mark when the cut is at the full end.
+
+The accumulated supports form an increasing chain in the marked ideal, omit \(S\), and take values
+\[
+9,11,13,15,31,47,55,63,151,159,183,191.
+\]
+To see why cumulative \(23,39\) cannot occur, start with the first exterior point of a purported prefix chain ending at such a support. It has no exterior predecessor. Its complete support, contained in that mask, must meet \(\{v,R,T\}\) and hence must already be the forbidden bare exterior support \(23\) or \(39\). Other legal numerical supports are used as an outer domain, not asserted individually real.
+
+If \(R\) is absent from the prefix, so is \(E\); fix the actual suffix for those groups. Otherwise let \(K\) denote the marked prefix with \(E\) removed. Fix the suffix after deleting \(E\). If a prefix exterior label waits for \(E\), the \(E\)-absent prefix is invalid and only the \(E\)-present case is counted. Else \(E\) has its full \(D(E)\) already in the prefix. Its admissible late slots are exactly those starting after the cut label and ending before its first real suffix successor, or at the end if none exists. Earlier holes are part of the \(E\)-present prefix, not counted again; for an empty suffix there are no late holes. If \(h\) denotes the number of late slots, then
+\[
+0\le h\le6-t+[v\notin K]+[T\notin K].
+\]
+Every crossed suffix label has to be incomparable to \(E\), which already misses \(v,T,S\) and the \(t\) exterior-prefix labels when absent; \(v,T\) must be added back to the upper bound if they are themselves in the suffix. The exact aggregate raw score on this data is \(F(K\cup\{E\})+hF(K)\), where a missing illegal prefix term is zero. When \(R\) is present each comparison with an endpoint in the suffix is determined from the prefix; there is no unaccounted suffix-only comparison. For \(R\) absent the usual zero-hit rule for two absent endpoints gives a conservative bound.
+
+Use the same insertions and independent ideal-word recurrence as before. For reproducing the finite reduction, enumerate the ideal and support chains with the above bounds; use a single item if \(R\) is absent or if \(E\) is forced by a prefix exterior label, otherwise count both endpoints \(h=0,h_{\max}\) of the affine expression. The 2,491 counted items comprise 253 \(R\)-absent forms, 876 \(E\)-forced forms and two endpoints for each of 681 free paired forms.
+
+| \(t\) | Counted items | Sum of prefix word counts before late-slot weights |
+| ---: | ---: | ---: |
+| 0 | 12 | 538 |
+| 1 | 46 | 10,930 |
+| 2 | 145 | 92,306 |
+| 3 | 354 | 534,241 |
+| 4 | 764 | 2,392,634 |
+| 5 | 1,170 | 8,547,335 |
+| Total | 2,491 | 11,577,984 |
+
+Exactly three endpoint values are negative; the smallest remaining value is 17. The negative entries have the following real repairs.
+
+| \(K\) | Supports | Conservative negative value | Real payment |
+| ---: | --- | ---: | --- |
+| 79 | \(11^4\) | \(-272\) | average the actual suffixes, at least \(896\) |
+| 79 | \(11^3,15\) | \(-158\) | average the actual suffixes, at least \(962\) |
+| 119 | \(55,55\) | \(-294\) | jointly group both positions of \(v,E\), as below |
+
+In the first two, \(R,T,E\) are all beyond the fixed cut label. \(T\) has used all nine incomparable places on \(v,R,S,E\), the four prefix exterior points and the cut label. Each strict \(R\)-successor not waiting for \(T\) is incomparable to it and, in the remaining suffix, only \(E\) can be such a successor. The same swap and three-point rotation as above works entirely within that suffix. It gives \(\Pr(T\prec R)\ge1/3\), with equal numbers of prefix completions for each legal suffix. The two scores improve by at least \(16\cdot73\) and \(16\cdot70\), respectively.
+
+For the third exceptional datum, replace the separate \(E\)-grouping by a joint grouping on the same exterior order and the same suffix after deleting both \(v,E\). The four prefix scores are
+\[
+\begin{array}{c|rrrr}
+K&119&127&247&255\\\hline
+F&-84&146&126&4410 .
+\end{array}
+\]
+When \(v\) is not in the prefix, in the word with \(E\) erased it is forced immediately after the cut label: it has already used all nine incomparables on the six marked ones, two exterior prefix points and that cut label. Any other unused label must wait for \(v\). Thus for the doubly absent case its return slot is fixed, and there are at most five further choices for the late \(E\). The \(K=255\) group matching the same data is unique. Even discarding the positive \(K=127,247\) terms the bundle has score at least \(4410-5\cdot84=3990\). Joint grouping replaces, rather than supplements, the old grouping for these data; the two payments with absent roots and this payment with both roots present are disjoint. This proves (C77.15) with the 2,491-item kernel still load-bearing.
+
+**True calibrations.** Each example starts with the eight actual masks above. All three are width four, D9, unique \(D23\) and no \(D39\).
+
+| Appended complete masks | \(Z\) | \(N(b\prec a)\) | Attained payment |
+| --- | ---: | ---: | --- |
+| \(11,267,779,1803,3919\) | 16,191 | 4,557 | suffix average \(896\) |
+| \(11,267,779,1807,3919\) | 16,101 | 4,527 | suffix average \(962\) |
+| \(55,311,887,1919,3967,8063\) | 2,288 | 708 | five legal late \(E\)-slots |
+
+In the first two use prefix exterior order \(8,9,10,11\), base \(K=79\), and cut label 12. The three real remaining suffix orders begin with two orders having \(R\prec T\), and one with \(T\prec R\); their scores are \((-272,-272,3232)\) and \((-158,-158,3202)\). In the last example take prefix exterior order \(8,9\) and cut label 10; the suffix with \(v,E\) deleted is \(10,11,12,13\). The full model has five groups of score \(-84\), four of score \(146\), one of score \(126\) and one of score \(4410\), for full score \(4700\).
+
+### 2. Opposite direction when the reference puts \(E\) before \(S\)
+
+There is a separate mathematical inequality
+\[
+\delta(S,T)+\delta(R,v)+3\delta(S,E)>0.
+\tag{C77.16}
+\]
+It needs only the true eight-point complete predecessor sets, the original exterior entrance and \(\nu(S)\le9\); repetitions of \(23\) or the presence of \(39\) do not obstruct it. It is a reference score only when \(S\prec E\) really is an inverse of the given reference. In particular it cannot be substituted for the opposite \(E\prec S\) direction of the earlier 247 reference.
+
+Use the same original cut, ideal \(K\ni S\) and true suffix, retaining just this \(E\) as an extra mark. Here there is no absence cap on \(v,T\) or an eventual \(v\)-support requirement. The chain has length \(t\le5\) and its cumulative supports are all eight-base ideals omitting \(S\) and meeting \(\{v,R,T\}\):
+\[
+9,11,13,15,23,31,39,47,55,63,151,159,183,191.
+\]
+Slot and independent word counts, with the conservative zero-hit rule for both endpoints absent, give:
+
+| \(t\) | Forms | Minimum score |
+| ---: | ---: | ---: |
+| 0 | 12 | 21 |
+| 1 | 60 | 45 |
+| 2 | 190 | 57 |
+| 3 | 467 | 69 |
+| 4 | 986 | 75 |
+| 5 | 1,877 | 45 |
+| Total | 3,592 | 21 |
+
+The \(t=0\) minimum is real: append mask \(71\) to the complete eight-point masks and fix the full suffix \(8,3,4,5,7\). The prefix \(K=71\) has three orders, giving \((\delta(ST),\delta(Rv),\delta(SE))=(6,-3,6)\), and hence score \(21\). This is an original-group check of the mathematical inequality; its use as a reference score still requires the stipulated reference orientation.
+
+### 3. Two true \(D23\) points with no \(D39\): keep both real holes
+
+In D9 designate both physical bare children \(E,Y\), as above, and use the nine true masks \((0,0,1,1,7,7,7,23,23)\). The inequality is
+\[
+31\delta(u,b)+10\delta(T,R)+14\delta(S,T)+\delta(R,v)
++4\delta(E,S)+4\delta(Y,S)>0.
+\tag{C77.17}
+\]
+Its coefficients for \(E,Y\) agree, so when both are actually displayed after \(S\), their relative reference order is irrelevant.
+
+The true cut gives \(t\le4\) since \(S\) already misses five marks. Here \(v\) misses seven marks and \(T\) misses five; thus the third and later cumulative supports must contain \(v\), a prefix omitting \(v\) has \(t\le1\), and one omitting \(T\) has \(t\le3\). Nested supports in the base ideal range over
+\[
+9,11,13,15,31,47,55,63,151,159,183,191,279,287,311,319,407,415,439,447.
+\]
+They omit \(S\) and meet \(\{v,R,T\}\). A cumulative bare \(23\) or \(39\) would again force a first exterior point of that complete mask by the previous reasoning; all available bare \(23\) marks are already included.
+
+If \(R\) is not in the prefix then neither child can be there; fix the real suffix and safely count absent-endpoint comparisons as above. If \(R\) is present, fix the genuine suffix with both \(E,Y\) removed. Include every possible marked-prefix subset of the two children consistent with the supports. For a child that is not required by a prefix exterior label, its true late slots form an initial segment after the cut point and before its first true successor, with lengths \(i\) for \(E\), \(j\) for \(Y\). The children are incomparable with identical true predecessors. In addition to its other sibling and the \(t\) prefix outside labels when absent, each has the fixed incomparables \(v,T,S\); the budget gives
+\[
+i,j\le5-t+[v\notin K]+[T\notin K],
+\]
+where \(K\) here is the prefix marked set with both children excluded. Use zero late slots for a child forced into the prefix, and zero for an impossible marked-prefix subset. Counting all assignments to two slots gives \(ij\) when one canonical ordering is used on a tie, and exactly \(\min(i,j)\) extra orders because their initial segments share that many slots. The raw combined score is therefore exactly
+\[
+F_{EY}+iF_Y+jF_E+(ij+\min(i,j))F_{\varnothing}.
+\]
+The equal-hole term is necessary, not an upper-bound correction. For finite checking, range each unforced slot count over all integers from zero to the displayed upper bound. The two exact counting routes give:
+
+| \(t\) | Marked prefix/support forms | Slot parameter groups | Minimum combined score |
+| ---: | ---: | ---: | ---: |
+| 0 | 20 | 202 | 27 |
+| 1 | 110 | 536 | 167 |
+| 2 | 370 | 1,140 | 138 |
+| 3 | 1,037 | 1,991 | 43 |
+| 4 | 1,966 | 1,966 | 152 |
+| Total | 3,503 | 5,835 | 27 |
+
+The minimum has \(K=71\), no prefix exterior labels and three words, with \(R\) absent. It is attained by appending mask \(71\) to the complete nine-point masks and fixing the full suffix \(9,3,4,5,7,8\). The three true orders have centre vector \((0,-3,6,-3,-3,-3)\) in the displayed score order, giving \(27\). Thus every original group is positive. If \(Y\) was **not displayed** and \(S\) occurs before the displayed \(E\), assume all original inverse probabilities are at most \(1/3\). The five other terms of (C77.17) are original inverse terms, so \(\delta(Y,S)>0\). Applying the mathematical inequality (C77.16) to this same true \(Y\) gives \(\delta(S,Y)>0\) because \(ST,Rv\) remain original inverse terms. Hence the fixed true pair \((S,Y)\) is strictly balanced. \(Y\) was selected in the original poset in advance; neither of its orientations is an inverse of a reference in which it was not displayed.
+
+### 4. Full-law obstructions to retaining a single eight-label price
+
+In this paragraph the designated eight labels are \(a,b,u,v,R,T,S,E\), in that reference order, and the other complete \(D23\) child is \(Y=8\). The shared complete nine-point start is \((0,0,1,1,7,7,7,23,23)\). The primary obstruction stays entirely inside the **pure repeated** type with no \(D39\):
+
+| Model | Appended complete masks | \(Z\) | \(N(b\prec a)\) | Six-direction score |
+| --- | --- | ---: | ---: | ---: |
+| \(D\) | \(11,523,1599,3647,8063\) | 42,378 | 11,966 | 22,590 |
+| \(F\) | \(311,831,1855,3967,8063\) | 4,202 | 1,282 | 11,626 |
+
+Both are true width-five D9 posets with exactly two complete \(D23\) points and no \(D39\), with strict \(b\) minority. For example the five-antichain of section 1 has matching covers: in \(D\) put the five appended labels on the chain above \(v\); in \(F\) put them on the chain above \(Y\). In both cases use also the chains \(a<u<R<E\), \(b<T\), the singleton \(S\), and the remaining singleton from \(\{v,Y\}\).
+
+Use the thirteen marked inverse directions
+\[
+(ub,TR,ST,vu,Rv,Tv,Sv,SR,ba,vb,ET,ES,Ev).
+\]
+The independently counted **full** centred vectors satisfy
+\[
+5d_D+23d_F=(-1096,-2152,-1504,-838,-772,-88549,-163834,-109528,-40588,-104500,-147742,-583,-238948).
+\]
+All coordinates are strictly negative. Any fixed nonzero, nonnegative price on just those eight displayed labels must therefore be negative on at least one of these whole original laws, even if one tries to compensate between groups.
+
+A secondary obstruction preserves the entire physical \(K_v\): in each of the next four models \(K_v\) is exactly the nine-point start above, since every appended point waits for \(v\).
+
+| Model | Appended complete masks | \(Z\) | \(N(b\prec a)\) |
+| --- | --- | ---: | ---: |
+| \(A\) | \(319,831,1855,3967,8063\) | 3,518 | 1,054 |
+| \(C\) | \(319,831,1855,3903,8063\) | 3,984 | 1,192 |
+| \(G\) | \(11,523,1547,3631,7807\) | 73,722 | 20,766 |
+| \(H_0\) | \(11,523,1599,3647,7807\) | 49,944 | 14,088 |
+
+For the same thirteen inverse coordinates the full combination is
+\[
+25d_A+26d_C+d_G+4d_{H_0}
+=(-632,-1706,-230,-746,-7796,-153542,-267590,-159620,-61652,-156140,-221915,-1199,-375176).
+\]
+It is again strictly negative in every coordinate, now with the same full physical \(K_v\) in every summand. These four models likewise have exactly two bare \(D23\) children and no \(D39\). The earlier mixed obstruction used \(A,C\) together with the eight-point start \((0,0,1,1,7,7,7,23)\) plus \(11,267,799,1855,3903,8063\). That latter model has only **one** \(D23\), so the mixed obstruction is not evidence restricted to the pure repeated type; the two-model \(D,F\) obstruction is. None of these convex obstructions is a counterexample to a comparison involving another actual label, nor to finding a balanced pair.
+
+The three results, their slot and cutoff conditions, and the countercontrols above are mathematical statements only. Full native alias coverage and membership in any current evidence-grade list are not established here.
