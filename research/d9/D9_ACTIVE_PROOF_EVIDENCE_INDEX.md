@@ -1,6 +1,6 @@
 # D9 原义务证据索引
 
-这是选题和接手用的导航，列出已核对的整项义务，并单列不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。
+这是选题和接手用的导航，列出已核对的整项义务，并单列不计入 D9 的机制结果；不是原义务全集，不是现役等级清单，也不改动解析率。证明适用范围与接收状态必须分别查证。各接收行链接到对应冻结提交，不把旧证明的范围说明当成当前等级。 **先核最近的整项验收：** W5 standalone SMALL/TWO 的冻结模型 8／参考 8，原字 `abuvcwxd`，已是 **P**。[验收表 L923](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4c105f3820e7b6ede4f0b6d4e53aade99887cd2f/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L923) 的 F 仅是相邻 r7 验收时的历史状态；[本键正式 F→P L929](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4c105f3820e7b6ede4f0b6d4e53aade99887cd2f/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L929) 及[精确原键与唯一别名](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f4a248a92ae8125a2335343d04cf678770e450e3/research/d9/D9_W5_SMALL_TWO_R8_WHOLE_SOURCE_PAPER_ACCEPTANCE.md)为准。[同一原评分的整项证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/024d8e2fa101c2b6b3cef3e5423f8e02fe8b3422/research/d9/D9_TWO_DISTINGUISHERS_R8_COMPLETE_ORIGINAL_FOUR_INVERSES_PAPER.md) 保留四条单位逆向，按完整真实外词合计，不要求各负子组单独为正。只影响这一原义务的查找，不把别的参考、局部替代或未证推广当成整项验收。
 
 | 原义务（宽度及精确来源） | 数学覆盖、旧核及来源 | 接收证据 / 下一步 |
 | --- | --- | --- |
