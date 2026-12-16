@@ -139,3 +139,46 @@ Strictness is not obtained by discarding a potentially extremal fibre. If \(L=a\
 and full masks \((0,0,1,1,7,11,43,63,5,23,255,9)\), zero-based bits. It has maximum incomparable degree 9, \(15820\) original words, \(9200\) with \(Y\prec H\), and \(2580\) with \(Y\prec r_0\). These exact counts verify the same identity in both models; no count is needed for the proof.
 
 The two native references of interest are cid505/r1 (`012345678`) and cid505/r2 (`012346578`), as identified above. Their common raw key does **not** force the extra \(F,Y,H\) roof, its stated full successor equalities, or this cutoff structure on every continuation. The missing part is a proof covering those other genuine continuations and a separate current official grade/reference receipt; neither F nor U status is asserted here. This section adds no native D9 coverage, changes no source grade, and does not run the old verifier.
+
+
+## Width five: arbitrary private successors of \(F\) keep the same fixed pair
+
+This extends only the preceding conditional roof result. Keep its exact \(D\) conditions on \(u,v,r_0,F,Y,H\) and \(U(Y)=U(H)\), but do not constrain \(U(F)\) to \(\{Y,H\}\cup U(Y)\). Instead assume width at most five and the true antichain \(\{r_1,r_2,E,Y,H\}\), with \(u<_P r_1,r_2,E\) and none of those three succeeding \(F\). These are structural assumptions on the actual whole poset. Write
+\[
+ \mathcal J=U(F)\setminus(\{Y,H\}\cup U(Y))
+\]
+for all the private successors, with no bound on its size in the statement. The fixed incomparable pair \(Y,H\) still satisfies
+\[
+ \frac12<\Pr(Y\prec H)<\frac23,\qquad
+ 2\Pr(Y\prec H)-1=\Pr(Y\prec r_0).
+\]
+
+**What width pays for.** Any \(J\in\mathcal J\) is incomparable with \(Y,H\): it is not in their common successor set, and their exact predecessor sets exclude \(J\) as a predecessor. It cannot precede \(r_1,r_2,E\), since otherwise \(F<J\) would make that label succeed \(F\). Width at most five forces \(J\) to be comparable with at least one member of the five-point antichain, so it must succeed at least one of \(r_1,r_2,E\). In particular \(u<_P J\) for **every** private successor \(J\); no assumption that \(J\) waits for \(r_0\) is needed.
+
+**Real window with the private cutoffs.** Use the same held coordinates, \(L,T\), \(q(f)\), \(Q(h)\), and fixed-successor upper stops \(U_*,V_*,R_*\) as in the preceding proof. All private successors are among the held coordinates. The extra restriction on \(F\) is its genuine upper cutoff \(j=\min(T,\min_{J\in\mathcal J}J)\), with the empty inner minimum omitted. The fixed upper stop of \(u\) satisfies \(U_*\le j\): \(u\) is below every private \(J\) and below every common successor of \(Y,H\) through \(H\). A true \(r_0<J\) only changes its own correctly retained upper stop \(R_*\).
+
+On a positive-volume fibre scale \(L,T\) to 0,1 and denote the scaled quantities by the same symbols; then \(0<j\le1\). Set
+\[
+ G_j(h)=\int_0^h \min(s,j)\,ds,\qquad
+ Q_F(h)=\int_0^h(h-f)q(f)[f<j]\,df .
+\]
+The favourable mass is \(N=\int_0^1 Q(h)Q_F(h)\,dh\), while the full mass is
+\[
+ D=\int_0^1 Q(h)\bigl[Q_F(h)+(1-h)Q_F'(h)\bigr]\,dh .
+\]
+Indeed the original \(Y\)-lengths are \(h-f\) in the favourable case, and \(1-f=(h-f)+(1-h)\) in the full case. Integration by parts, with zero boundary terms, gives
+\[
+ 2D-3N=\int_0^1 (1-h)\bigl(Q(h)Q_F'(h)-Q'(h)Q_F(h)\bigr)\,dh .
+\]
+
+**Signs with all genuine stops.** \(Q_F'(h)/G_j'(h)\) is the average of the nondecreasing \(q\) on the initial interval of length \(\min(h,j)\), hence nondecreasing. Integrating against \(G_j'\) gives \(Q_F/G_j\) nondecreasing. For \(Q'(s)=W_r(s)\) the true \(r_0\) integrand, \(W_r(s)/\min(s,j)\) is nonincreasing. To see this, in unscaled coordinates its numerator is \([L+t<R_*](\min(L+t,U_*)-a)_+\) and the denominator is \(\min(t,j_{\rm old}-L)\), times an irrelevant constant. Below that cap the ratio is successively a nonnegative decreasing \(1+(L-a)/t\) on its uncapped portion, a nonnegative constant over \(t\), and zero if the \(r_0\) stop is crossed. Above the cap the numerator is already capped at \(U_*\le j_{\rm old}\), or cut to zero; the denominator is constant. Thus \(Q/G_j\) is nonincreasing. Writing \(Q=G_j A\), \(Q_F=G_j B\) gives \(Q Q_F'-Q'Q_F=G_j^2(AB'-A'B)\ge0\) almost everywhere.
+
+The sign is strict on an initial subinterval of any positive-volume fibre. If \(L=a\), \(q(f)\) increases linearly near 0 (otherwise the fibre has zero mass), so \(Q_F/G_j\) increases strictly there, with \(Q>0\). If \(L>a\), the numerator of \(W_r\) has a positive constant term at 0 and is affine on an initial subinterval; \(Q/G_j\) has the form \(c/h+c'\) with \(c>0\) there, and \(Q_F>0\) since \(q(0)>0\) and \(j>0\). Hence \(2D-3N>0\). Recombine with the genuine total fibre masses. The lower swap is unchanged because neither \(D(Y),D(H)\) nor their identical complete successor sets was altered.
+
+**True width-five calibration and unchanged scope.** With labels
+\[
+ (a,b,u,v,r_0,r_1,r_2,E,F,Y,X,H,J)
+\]
+take full masks \((0,0,1,1,7,7,7,23,11,267,247,287,303)\), zero-based. The antichain above and the chain cover \((a,u,r_0,E,X),(b,r_1,J),(v,F,Y),(r_2),(H)\) give exact width five, and the maximum incomparable degree is at most nine. Independent original-word counts are \(70128\) in total, \(38530\) for \(Y\prec H\), \(19816\) for \(b\prec a\), and \(6932\) for \(Y\prec r_0\). The genuine private \(J\) succeeds \(r_1\) but not the entire five-antichain and does not succeed \(Y\) or \(H\). The actual nine-point \(v\)-incomparability ideal still has masks \((0,0,1,1,7,7,7,23,247)\) in the displayed native order, with the two projected reference aliases identified above.
+
+This proves a larger structural subcase with the same fixed pair, not the whole cid505 key. The native reference does not guarantee the exact \(D(Y),D(H)\) and common \(U(Y)=U(H)\) needed here, and no current official F/U or paper grade is claimed. It changes no D9 coverage figures or other proof scopes, and does not rerun the old verifier.
