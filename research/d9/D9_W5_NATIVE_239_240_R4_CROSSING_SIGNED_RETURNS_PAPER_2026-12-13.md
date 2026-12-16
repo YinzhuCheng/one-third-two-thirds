@@ -72,3 +72,119 @@ The first nine form the original Q and all six exterior points are above 4; K=Q.
 The ordered mask keys are respectively \((0,(0,1,2,3,5),(0,0,1,1,5,2,15,79,31),0)\) and \((0,(0,1,2,3,5),(0,0,1,1,5,2,15,95,31),0)\) in two_chain. Replaying the pinned source normalization with exposed width at most five gives each exactly its single named raw alias. Sorted compact tuple JSON/LF family-key union digest 65216977e2c4d795d667539a3b6b61bb19bf69b53a681eb529a4b8bb2ebbb05c. No credit to #239/#240 sibling references or alternate width-five keys.
 
 Independent mathematical review confirmed the fixed oriented score, all genuine shared-slot orders and the signed right-arm debit. Independent source replay confirmed two new normalized keys and two original aliases, disjoint from the preceding 109,425 keys. New sorted union SHA-256 `e24be2240844d675f21568080438b5d1b7e66a7e143ef218e0eff4ff3e49adf5`. The lower bound is now 109,427/129,695. The two exposed cores have width three; the proof applies on their genuine original continuations in the formal route, not to all width-five posets.
+
+## Appendix: fixed \(\boldsymbol{12:4:3}\) price on the D5/D15 head
+
+This is a **different reference orientation** from the r4 argument above.
+Let \(P\) be a true D9 poset, and let \(H=(a,b,u,v,c,R,W)\) be a genuine lower ideal with complete predecessor masks
+\((0,0,1,1,2,5,15)\). Thus \(c\) waits for \(b\), \(R\) for \(a,u\), and \(W\) for \(a,b,u,v\).
+Assume every point outside \(H\) waits for at least one of the three supports
+\[
+19=\{a,b,c\},\qquad47=\{a,b,u,v,R\},\qquad79=\{a,b,u,v,W\}.
+\]
+For a complete, actual linear extension \(E\) of \(P\setminus H\), let \(Z_E\) count its full completions and put
+\(\delta_E(xy)=3N_E(x\prec y)-Z_E\).
+The same three comparisons, all on the original poset, give
+\[
+\boxed{\widehat Q_E=12\delta_E(ba)+4\delta_E(vu)+3\delta_E(Rc)\ \geq\ 8.}
+\]
+No separate D47 witness, width bound, or strict \(b\)-minority is required. This is an integer lower bound on each actual exterior word, not a uniform positive probability gap. Summing over actual \(E\) gives positivity under the original law.
+
+### The genuine native entrance
+
+In the phase-0 mode-0 two-chain entrance let \(K_c=P\setminus U(c)\) be the complete native ideal, with genuine physical prefix
+\((0,0,1,1,2,5,15,47)\). Here the true private ideal \(P\setminus\uparrow a\) is exactly the chain \(b<c\), so every exterior point is above \(a\), and an exterior point above \(c\) waits for support 19. For a minimal point \(Y\) of \(K_c\setminus H\), all its true predecessors lie in \(H\) and omit \(c\). If it waits for \(W\), it waits for support 79. Otherwise its complete mask on \(H\) is at most 47. A smaller mask would already be available in \(K_c\) at the eighth physical position with the same seven fixed names, contradicting canonical preemption; hence it is 47. Every other point of \(K_c\setminus H\) inherits one of these supports from a minimal one. This uses the complete \(K_c\), not an assumed exhaustion at the displayed prefix. The theorem itself needs only the support conclusion, not the existence of the displayed D47 point.
+
+Candidate source links on this orientation are the distinct r1 occurrences of cid240 (ord846, last physical mask 79), cid242 (ord854, 175), and cid243 (ord856, 239), all with full reference word \(\texttt{012345678}\) and the common physical prefix just given. These are one-based source references. \(b\prec a\), \(v\prec u\), \(R\prec c\) are all true incomparable reversals of that same reference; this is a legal fixed alternative, not an identity with the stored numerical scores. In particular the older r2 applications with reference \(\texttt{012354678}\) are not covered by this crosswalk. This appendix records mathematical coverage and the source orientation only; it does not register any current grade, count, or retirement.
+
+### Actual first-exterior cut
+
+Let \(h_X\) be the number of actual letters in \(E\) before its first strict successor of \(X\), or \(|E|\) if there is none. For any \(X\in H\) these earlier exterior letters are truly incomparable with \(X\), so the D9 caps come from the true head incomparabilities. Set \(r=h_R\), \(h=h_c\); then \(r\le5,\ h\le4\).
+
+Cut each completion before the first actual exterior letter, and write \(I\) for the set of early head labels (all of \(H\) if there is no exterior). The true support condition allows exactly the following candidate early ideals. The table gives centered sums on the bare head words of \(I\): an early endpoint precedes a late endpoint; for the only pair with both endpoints late (\(R,c\) in row 79), the initial entry counts no hit and is corrected below. In particular \(Rc\) is already a hit in rows 47 and 111 even though \(c\) is late in both.
+
+| Actual early ideal \(I\) (mask) | Bare words | \(\delta(ba)\) | \(\delta(vu)\) | \(\delta(Rc)\) | \(25:6:5\) | \(12:4:3\) |
+|---:|---:|---:|---:|---:|---:|---:|
+| 19 | 3 | 3 | −3 | −3 | 42 | 15 |
+| 23 | 6 | 3 | −6 | −6 | 9 | −6 |
+| 27 | 6 | 3 | 12 | −6 | 117 | 66 |
+| 31 | 20 | 4 | 10 | −20 | 60 | 28 |
+| 47 | 15 | −6 | 0 | 30 | 0 | 18 |
+| 55 | 10 | 2 | −10 | 2 | 0 | −10 |
+| 63 | 45 | 0 | 0 | 12 | 60 | 36 |
+| 79 | 8 | −2 | 4 | −8 | −66 | −32 |
+| 95 | 28 | 2 | 14 | −28 | −6 | −4 |
+| 111 | 23 | −8 | 4 | 46 | 54 | 58 |
+| 127 | 96 | −6 | 18 | 30 | 108 | 90 |
+
+These constants are finite sums on subideals of one seven-label head, not an exterior parameter search. They are directly recoverable by \(L(I)=\sum_{x\in\max I}L(I\setminus\{x\})\), \(L(\varnothing)=1\); for an incomparable ordered pair both in \(I\), the identical recursion for its hit count adds \(L(I\setminus\{y\})\) on last step \(y\) with \(x\) still in the smaller ideal. For one early endpoint the order is fixed. For each fixed \(I,E\), legal later completions are independent of the bare word on \(I\), with the named late labels kept.
+
+Rows \(127,95,111\) have respectively \(1,r,h\) sets of late positions. In row 79 both \(R,c\) may be put in any of their actual outer holes, with two true orders when they share a hole. Writing \(m=\min(r,h)\) gives total multiplicity and \(Rc\) hits
+\[
+M=rh+m,\qquad N=m(h+1)-m(m+1)/2.
+\]
+For the second identity, fix the late \(R\)-hole \(i=1,\ldots,m\); the \(c\)-hole can be \(i,\ldots,h\), with exactly one hit on the equal hole. There are eight bare words in row 79; correcting their \(Rc\) score adds \(8\cdot 3\cdot3N=72N\) for the new price.
+
+**First exterior letter does not wait for \(c\).**
+The true first support is 47 or 79, so all four roots \(a,b,u,v\) are early. Besides the four retained rows, only 47 and 63 can occur and have positive bare sum. This gives
+\[
+\widehat Q_E\ge90-4r+58h-32(rh+m)+72N .
+\]
+For \(r\le h\) the right hand side is \(90+58h+40rh-36r^2\ge90\).
+For \(r\ge h\) it is \(90+62h+36h^2-(4+32h)r\). By \(r\le5\) this is at least \(70-98h+36h^2\). This is 70 at \(h=0\); its minimum over positive integer \(h\) is 8, at \(h=1\).
+
+**First exterior letter waits for \(c\).**
+Now \(h=0\); if \(u\) is late, only rows 19 and 27 contribute and they have positive bare sums. On the \(u\)-early rows \(127,95,63,31,55,23\), put \(k=h_W\le7,\ v_0=h_v\le\min(k,5)\). When \(v,W\) are both late, their true order \(v<W\) gives
+\[
+L=\sum_{i=1}^{v_0}(k-i+1)\le 11k/3.
+\]
+Indeed for \(k\le5\) use \(k(k+1)/2\), and for \(5<k\le7\) use \(5k-10\). If \(R\) is also late its actual multiplicity is \(rL+J\) with
+\[
+J=\sum_{i=1}^{v_0}\sum_{j=i}^k
+ \big(\mathbf1_{i\le r}+\mathbf1_{j\le r}\big)\le r(k+1).
+\]
+Each of \(v,W\) at a legal \(R\)-hole creates an extra insertion position, including both extra positions when \(i=j\). For each fixed \(R\)-hole \(\ell\), the two contributions number at most \(k-\ell+1\) and \(\ell\) if \(\ell\le k\), and zero otherwise. If only \(R,W\) are late the multiplicity is \(rk+\min(r,k)\). The six rows therefore give
+\[
+\begin{aligned}
+\widehat Q_E&\ge90-4r+36k+28(rk+\min(r,k))-10L-6(rL+J)\\
+&\ge90-10r+36k+22rk-(10+6r)L\\
+&\ge90-10r-\tfrac23 k\ >35.
+\end{aligned}
+\]
+The empty exterior is already the whole-head row \(127\). No conditional masses have been averaged without their true multiplicities.
+
+### What the old price does and does not prove
+
+For \(Q=25\delta(ba)+6\delta(vu)+5\delta(Rc)\), keeping the same four rows as above and dropping the other nonnegative rows gives
+\[
+ Q_E\ge F(r,h)=108-6r+54h-66(rh+m)+120N.
+\]
+For \(r\le h\) this is \(108+54h+(54h-12)r-60r^2\), positive by concavity and the two endpoints \(0,h\) for \(h\le4\); for \(r\ge h\) it is \(108+48h+60h^2-(6+66h)r\). In particular \(h=0\) is strictly positive, and \(r\le3\) is nonnegative.
+
+If a true exterior point \(S\) has complete mask 47, its insertions into a fixed actual word of the other exterior points are one initial segment \(i=0,\dots,q\) because it has no exterior predecessor. As \(S\parallel c,W\), D9 gives \(q\le7\) and the shortened \(c\)-cap \(h_0\le3\). If the shortened \(R\)-cap is \(r_0\), the exact restored caps are
+\[
+ r_i=\min(i,r_0),\qquad h_i=h_0+\mathbf1_{i\le h_0}.
+\]
+When \(r_0\le3\) or \(h_0=0\), the first restored word gives strictly positive reserve and the others are nonnegative. Otherwise use \(r_i=i\) for \(i\le3\) and the lower bound obtained by setting \(r_i=\min(i,5)\) for \(i\ge4\) in the decreasing branch. For \(h_0=1,2,3\), the resulting leading five terms and the repeated final term are:
+
+| \(h_0\) | first five lower bounds | each of the at most three remaining terms | lower bound for the entire length-eight initial segment |
+|---:|---|---:|---:|
+| 1 | \(216,252,72,0,-72\) | −144 | 36 |
+| 2 | \(270,360,330,30,-108\) | −246 | 144 |
+| 3 | \(324,468,492,396,-24\) | −228 | 972 |
+
+Every nonempty initial segment has positive sum, by the single switch from nonnegative to nonpositive terms. This proves positivity of \(Q\) **after summing the legal returns of \(S\)**, not necessarily for a separate \(E\). Each full word has a unique shortened word and real return of \(S\).
+
+For exact checks, append the following complete masks to \(H\), in the displayed order. In these fixtures each mask is already transitively closed. Full original-law counts, independently replayed by deletion of actual maximal points, are shown; superscripts in mask lists mean repeated entries.
+
+| Added masks | Width | \(Z\) | \((N(ba),N(vu),N(Rc))\) | \(Q\) | \(\widehat Q\) |
+|---|---:|---:|---|---:|---:|
+| \(47,79,351^4\) | 5 | 34512 | \(10464,14976,13152\) | 9216 | 19056 |
+| \(79,223^4\) | 5 | 7368 | \(2328,3384,1752\) | −3456 | 192 |
+| \(79,207,495,479^3\) | 4 | 7722 | \(2286,3486,2922\) | 36 | 3708 |
+| \(79,207,495,479^3,7679\) | 4 | 9990 | \(2970,4530,3594\) | −1440 | 3816 |
+| \(79,239,223^4,8191\) | 5 | 28944 | \(8928,12912,9504\) | 2592 | 11952 |
+| \(79,239,223^4,7935\) | 5 | 36312 | \(11256,16296,11256\) | −864 | 12144 |
+| \(79,111,223^4,7935,16127,32511\) | 5 | 54456 | \(16872,24408,16872\) | −2592 | 17472 |
+
+All seven fixtures are true D9 with strict \(b\)-minority. The second attains \(\widehat Q_E=8\) on each of its \(4!\) actual exterior words. In the third and fourth, the hidden 495 has two genuine exterior predecessors; a single extra permitted late return makes the old score negative. In the next two, the hidden 239 has just one exterior predecessor; only its relation to the last point changes, preserving its relation to the first \(c\)-successor. The final fixture has even a minimal hidden point, 111, but it waits for \(W\), so the true return window used for mask 47 need not hold. These are countercontrols to the original \(25:6:5\) score, not to the new price or to existence of a balanced pair.
