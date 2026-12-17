@@ -1652,3 +1652,85 @@ For each incomparable pair \(i,j\), remove the two endpoints and use exactly the
 - **Native C77, same \(K_v\), one actual relation changes the common-chain height.** The exact W5 `v_first` phase 0/mode 0 source [cid498/r1,r2,r4,r5](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d99e44d25eb8a1bab9742acb267d3bcc68c59e09/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1921-L1925) is one accepted F key with four aliases `012345678,012345687,012346578,012346587`. Take complete masks \((0,0,1,1,7,7,7,23,23,151,9,L)\) with \(L=1215\) or \(1727=1215+512\), a single added relation \(q<e\) (physical \(9<11\)). Both have width five and maximum degree eight. In both, the nine-head \(Q\) is \(0,\ldots,8\) and the complete \(K_v=P\setminus U(v)\) consists of \(0,\ldots,9\) for \(v=3\). Its lex-minimal complete mask string with the first four physical names fixed is unchanged. The individually restricted supports of the three exterior labels in \(Q\) are \(151,9,191\) in both; either physical 9 or 10 can be the first exterior label. The original counts \((N,N(1\prec0),N(5\prec6),N(9\prec11))\) are \((23562,6618,13968,15456)\) and \((15456,4388,8786,15456)\). The number of incomparable pairs with heights \(0,1,2,3\) changes from \((27,3,2,0)\) to \((28,0,1,2)\). In particular \(\mathcal C_{5,6}\) is \(\{4,7\}\) before the edge and \(\{4,7,9\}\), with \(4<7<9\), after it. Both models also have \(u=2\) truly before \(v=3\) with probability greater than \(2/3\), but \(b\prec u\) and \(v\prec4\) fail the stronger directed-majority comparisons. Thus this pair of models is not a counterexample to a proposed implication that additionally assumes all prescribed majority constraints.
 
 These controls show that the indicated structural source data, including the complete canonical \(K_v\) in the second test, do not suffice to invoke the common-chain theorem uniformly. They do not contradict any complete native original proof, nor do they constitute a counterexample to a balanced-pair theorem. No proof grades or source denominators change.
+
+## 48. Four marked chain points when a common release misses one true predecessor
+
+Let \(P\parallel Q\) and suppose each of these two pivots has at most nine true incomparable labels. Let \(d\in D(Q)\setminus D(P)\) satisfy \(D(d)\subseteq D(P)\). Fix a chain \(Y=(y_1<y_2<y_3<y_4)\) of true points, each incomparable with \(d\), above every point of \(D(P)\cup(D(Q)\setminus\{d\})\), and below every point of \(U(P)\cup U(Q)\). **No assumption is made about the degree of \(d\) or any exterior label, or about private successors of \(d\).** One of the five fixed pairs
+\[
+ (Q,P),\quad (P,y_2),\quad (P,y_3),\quad (Q,y_3),\quad (Q,y_4)
+\]
+has original probability in \([\,1/3+1/720,\ 2/3-1/720\,]\). All probabilities use the complete original uniform law. The proof uses true hole counts and explicit short inequalities, not a parameter scan.
+
+### Actual three-label recovery, including a private early upper stop
+
+Delete \(P,Q,d\) and fix a real bottom word. Let the actual hole windows be \(I=[a,b]\) for \(P\), \(J_0=[c,e]\) for \(Q\) with \(d\) deleted, and \(H=[u,f]\) for \(d\) with the two pivots deleted. Transitivity gives \(u\le\min(a,c)\) and \(f\le e\); the latter comes from \(U(Q)\subseteq U(d)\). Crucially, **\(f\) need not reach any of the marked points**, because a private true successor of \(d\) can stop its window before \(Y\). Also \(d\parallel P\), since \(P<d<Q\) would contradict \(P\parallel Q\), and \(d\notin D(P)\). Thus \(m=|I|\le8,\ n=|J_0|\le9\) by the pivots' actual degree budgets. Each of \(I,J_0\) contains all marked points' preceding and following holes, so their overlap has at least five holes. The real relation among the three deleted points is just \(d<Q\).
+
+Count each \(d\)-hole strictly before \(\min(a,c)\) as one separate ordinary two-window copy. Such a copy has no extra same-hole split from \(d\) and has at most 80 genuine restores. If there are remaining \(d\)-holes, translate the hole numbers and marked positions by \(\min(a,c)\); now \(\min(a,c)=0\), \(d\) occupies \([0,f]\), and \(y_i\) also denotes the translated bottom-word position of its actual marked label. A hole \(v<y_i\) is before that label. For a fixed \(Q\)-hole \(c\le v\le e\), put
+\[
+ A_v=1+\min(v,f),\qquad B_v=(\min(v,f,b)-a+1)_+,\qquad
+ W_v=(m+[v\in I])A_v+B_v .
+\]
+Here \(A_v\) is the number of real \(d\)-holes at or before \(v\); equal holes still require \(d\prec Q\). A \(P\)-placement then adds one extra position if it shares \(Q\)'s hole, and one if it shares \(d\)'s. If all three share a hole the three orders are \(PdQ,dPQ,dQP\), not six. The real count of \(P\prec y\) at this \(v\) is
+\[
+ P_y(v)=(y-a+[a\le v<y])A_v+(\min(v,f,y-1)-a+1)_+ . \tag{1}
+\]
+For \(Q\prec y\), sum \(W_v\) over \(v<y\). Write \(W=\sum_v W_v\); since \(c\le3,\ n\le9\), we have \(W\le10\sum_{v=c}^e(v+1)\le720\), and \(W\le90(f+1)\) as well. These are disjoint contributions to the complete original extension count. Any average over bottom words or over the ordinary copies uses their actual restoration counts as weights.
+
+### Endpoint and two conditional two-window inequalities
+
+Let \(q=\Pr(Q\prec P)\), \(p_i=\Pr(P\prec y_i)\), \(s_i=\Pr(Q\prec y_i)\). We first prove \(p_2\le2/3-1/720\) and \(p_3\ge1/3+1/720\).
+
+For the upper endpoint at \(y_2\), the basic \(P\)-holes contribute \(3(y_2-a)-2m\le-1\), because \(y_2-a\le m-3\). The possible positive \(d\)-split contributes at most 1 and pays at most this much. A \(Q\)-split in \(I\) contributes \(+1\) before \(y_2\) and \(-2\) after. At most five \(Q\)-holes in \(I\) precede \(y_2\) and at least three follow it, so monotonicity of \(A_v\) leaves a margin at least \(A_{y_2}\). For \(f\ge2\) this is at least 3; for \(f\le1\) it is \(f+1\) with denominator at most \(90(f+1)\). An ordinary early-\(d\) copy has the same split count with \(A_v=1\) and denominator at most 80. All margins give the asserted probability endpoint.
+
+For the lower endpoint at \(h=y_3\), the basic \(P\)-holes give \(3(h-a)-m\ge1\), paying any one-point loss from a late \(Q\)-split. A \(d\)-split before \(h\) gives \(+2\) and after it gives \(-1\). If \(f\ge h-1\), use three actual early \(d\)-holes \(h-3,h-2,h-1\) within \(I\), against at most five later \(d\)-holes there. The number of possible \(Q\)-holes is nonincreasing in the \(d\)-hole, and at \(h-1\) it is at least three, giving a net margin at least 3. If \(f<h-1\) there is no late \(d\)-split. When \(f\ge a\), the early \(d\)-hole \(a\) alone has at least three \(Q\)-choices. When \(f<a\), there is no \(d\)-split in \(I\), and the at least three common early \(Q\)-holes give at least three units each from the basic and \(Q\)-split contributions. These same common holes pay in an ordinary early-\(d\) copy. This proves the lower endpoint with the same true weighting.
+
+Next, re-freeze the actual position of \(d\), so only \(P,Q\) remain to insert. If \(y_3\prec d\), then \(s_3=0\) on this fiber and the two events \(Q\prec P\) and \(P\prec y_3\) are disjoint. Otherwise \(y_3,y_4\) lie in the two true full windows, giving at least two shared slots on or after the \(y_3\) cut and at least three shared slots in all. Reverse the word (with or without swapping the pivots) and apply the first integer inequality of §47: for its notation \(T,A,W\), \(3(T+A)-2W\ge3\) for \(3\le k\le9\), as follows directly from \(n(m-k)+\tfrac32 k(k+1)+(6-2k)(n+1)\) with \(n\le9\). The two-window denominator is at most 90. Thus globally
+\[
+ q+p_3\le4/3-1/90,\qquad s_3-q\le1/3-1/90. \tag{2}
+\]
+
+### First compensation: compare the jump to the fourth marked point
+
+On the normalized three-label contribution put \(h=y_3,\ g=h-y_2,\ r=h-c\), so \(1\le g\le4,\ r\ge g+2,\ e-c\le8\). Let \(\Delta_4\) be the unnormalized contribution to \(s_4-(p_3-p_2)\). Since \(m-g\ge4\), from (1) the portion at \(v\le h\) leaves at least \(4A_v\) after subtracting the \(P\)-jump; at \(v>h\) the debit is at most \(gA_v+g\). If \(f<y_2\), the debit has no extra \(g\) from the \(d\)-split. If \(f\ge y_2-1\), the two early \(d\)-holes \(y_2-2,y_2-1\) each remain available for \(v=y_2-1,\ldots,h\), giving \(2(g+2)\) additional units from the \(B_v\) contribution. Separately, the \(Q\)-splits at \(v=y_2-2,y_2-1\) were not included in the \(4A_v\) bound and give at least three units when \(f\ge1\), or two when \(f=0\).
+
+If \(f\ge h\), the first terms, including the \(2(g+2)\) from the \(d\)-holes, give at least
+\[
+ 4\sum_{v=c}^{h}(v+1)+2(g+2)-g\sum_{v=h+1}^{e}(v+2).
+\]
+For fixed \(g\) this expression is bounded below at \(r=g+2,\ c=0,\ e=8\): moving one late hole to the early side increases it, and its common-translation slope at any allowed \(r\) is at least \(4(r+1)-g(8-r)\ge11\). The resulting four lower amounts for \(g=1,\ldots,4\) are \(6,0,13,48\). If \(f<h\), write \(A=f+1\), use \(A_v\ge A(v+1)/(h+1)\) on the early side and \(A_v=A\) after \(h\). The base margin is at least \(A[2(r+1)-g(8-r)]\ge A[(g-2)^2+2]\). If the extra late \(d\)-split debit exists it is at most \(g(8-r)\le g(6-g)\), paid by \(2(g+2)\). The independent \(Q\)-split supplies the remaining three units, or two plus the positive base margin when \(f=0\). An ordinary early-\(d\) copy has margin at least \(4(r+1)-g(8-r)\ge11\). Consequently \(\Delta_4/W\ge1/240\) and
+\[
+ s_4-(p_3-p_2)\ge1/240. \tag{3}
+\]
+
+### Second compensation: the order-sensitive signed total with an early private stop
+
+Now put \(h=y_3,\ j=y_4,\ g=j-h,\ t=h-a,\ \alpha=m-t,\ r=h-c\). These satisfy \(1\le g\le4,\ 3\le t\le7-g,\ \alpha\ge g+1,\ r\ge3\). Write \(K=7W-9P_3+9S_3-6S_4\) for the unnormalized signed total, where \(P_3,S_3,S_4\) count the actual hit events. For \(v<h\) its leading term is \((t+10\alpha)A_v\), with nonnegative \(Q,d\)-split extras; for \(h\le v<j\) it is \(W_v-9P_h(v)\); for \(v=j\) it is \(7W_v-9P_h(v)\). When \(v>j\), the remaining terms are nonnegative: if \(B_{<h}\) counts the legal \(d\) splits before \(h\), \(B_v\ge B_{<h}\) and \(B_{<h}/A_v\le t/h\le1\), so the lower bound \((7\alpha-2t)A_v+7B_v-9B_{<h}\) is nonnegative.
+
+If \(f\ge h\), set \(D=\min(f-h+1,g+1)\) and \(S=\sum_{i=1}^g\min(i,D)\). In the first three portions the displayed terms sum to the following lower amount, prior to adding the unused early extras:
+\[
+\begin{aligned}
+ F(D)={}&(t+10\alpha)r(2h+1-r)/2
+       +(\alpha+1-8t)gh+(\alpha+2-8t)S-8tg\\
+       &+(7\alpha+7-2t)(h+D)+7D-2t.
+\end{aligned}\tag{4}
+\]
+Indeed \(A_v=v+1\) before \(h\); for \(h\le v<j\), \(A_v=h+\min(v-h+1,D)\), \(B_v=A_v-a\), and the pre-\(h\) part of \(B_v\) is \(t\). At \(v=j\), \(A_v=h+D\). The earlier unused \(Q\)- and \(d\)-split terms at \(v=h-3,h-2,h-1\) contribute at least \(6(t-1)\) (each at least \(2(v-a+1)\)); they are legal even if \(f<j\).
+
+If \(f<h\), set \(A=f+1\) and \(t'=(f-a+1)_+\). The earlier portion has \(A_v=\min(A,v+1)\ge A(v+1)/h\), and \(t'/A\le t/h\). In the middle and at \(v=j\) the exact relevant contributions are \((\alpha+1-8t)A-8t'\) and \((7\alpha+7-2t)A-2t'\). Hence the same three portions give at least \((A/h)F(0)\). This is where a genuinely early private successor of \(d\) needs a separate argument.
+
+For completeness the explicit endpoint check for (4) is small. Its lower value can be taken at \(\alpha=g+1,\ r=3,\ h=t\); the monotonicity in \(\alpha,r\) follows from the displayed positive \(h,r\) form, and after \(r=3,\alpha=g+1\) the \(h\)-coefficient is at least \(9(g-1)^2+42\). After substitution the quadratic coefficient of \(t\) is \(1-8g<0\), also after adding \(6(t-1)\), so use \(t=3\) or \(7-g\). The successive \(D\)-difference is \((7\alpha+14-2t)+(\alpha+2-8t)(g-D)_+\). The minimum for \(0\le D\le g+1\) at these two \(t\) endpoints gives respective rows \((90,81,78,75)\) and \((86,5,14,75)\) for \(g=1,\ldots,4\), while \(D=0\) at these endpoints gives \((90,90,96,108)\) and \((114,60,76,108)\). Thus \(f\ge h\) gives \(K\ge F(D)+6(t-1)\ge29\). For \(f<h\), since \(h\le10,\ W\le90A\), the lower bound \((A/h)60\) gives \(K/(3W)\ge1/45\). In an ordinary early-\(d\) copy, the bound \(r(t+10\alpha)+g(\alpha+1-8t)+(7\alpha+7-2t)\ge42\) follows from \(r\ge3,\alpha\ge g+1,t\le7-g\). With all true restoration weights,
+\[
+ 3p_3-3s_3+2s_4\le 7/3-29/2160 . \tag{5}
+\]
+
+Let \(\epsilon=1/720\). If none of the five named pairs is in the target interval, the endpoints first force \(p_2<1/3+\epsilon,\ p_3>2/3-\epsilon\). By (2), \(q\) and then \(s_3\) must be below \(1/3+\epsilon\) (their upper bounds are already below \(2/3-\epsilon\)). By (3), \(s_4>1/3+\epsilon\), so it must exceed \(2/3-\epsilon\). The left side of (5) then exceeds \(7/3-8\epsilon\), a contradiction. Neither conditional candidate changes with the exterior word, nor is any mixed conditional probability treated as unweighted.
+
+### Full-model calibrations and the limitation of three marks
+
+All masks below are complete strict-predecessor masks, numbered from the lowest bit zero. True widths/degrees and scores were verified independently by a lower-ideal recurrence; the positive theorem does not use these examples as inputs.
+
+1. **True width five, an original window can be empty.** Take \(x_1<\cdots<x_6\), roster \((x_1,\ldots,x_6,P,Q,d,z,w)\), complete masks \((0,1,3,1543,1551,1631,0,256,0,3,3)\), and \(Y=(x_1,x_2,x_4,x_5)\). Maximum degree is nine. The total is 2,640; \(N(Q\prec P)=720\); the counts for \(P\) preceding the four marked labels are \((330,660,1980,2310)\), and the corresponding counts for \(Q\) are \((60,180,1260,1680)\). The fixed word \(x_1x_2zwx_3x_4x_5x_6d\) after deleting \(P,Q\) has the actual \(Q\)-window starting after \(P\)'s first successor \(x_6\); this leaves empty overlap in the original two-pivot windows. The true counts of \(y_4\prec d\) and \(x_6\prec d\) are 162 and 48. In this model the pivot pair and all four \(P\)-mark comparisons miss the stated target interval; a \(Q\)-mark comparison supplies the conclusion.
+2. **True width five with a private successor \(g\) of \(d\) before the marked chain.** Use roster \((x_1,\ldots,x_5,P,Q,d,z,g)\), masks \((0,1,3,263,271,0,128,0,3,128)\), and \(Y=(x_1,x_2,x_4,x_5)\). Here \(d<Q,d<g\), and \(g\) is not a successor of either pivot. Maximum degree is nine. If \(g\) is first in the true bottom word, \(f=0\), so \(H\) need not span any part of \(Y\). The total is 3,360; \(N(Q\prec P)=1260\); the marked counts for \(P\) and \(Q\) are respectively \((480,960,2400,2880)\), \((160,460,2000,2660)\). There are 160 original extensions with \(g\prec x_1\) and 40 with \(x_5\prec d\).
+3. **Three marks no longer suffice for the analogous candidate list.** Take roster \((x_1,\ldots,x_9,P,Q,d)\), masks \((0,1,3,7,15,31,63,127,2815,1,2049,0)\), and three marks \(x_2,x_3,x_8\). This is true width three and degree nine, meets the rest of the hypotheses, and has 512 original extensions. \(N(Q\prec P)=156\), the three \(P\)-mark counts are \((64,128,448)\), and the \(Q\)-mark counts \((19,48,343)\). All seven analogous fixed comparisons miss even \([1/3,2/3]\), while \(d\prec x_3\) has probability \(248/512\). If desired, appending a four- or five-point antichain by true ordinal sum preserves every old probability (all old words have respectively \(4!\) or \(5!\) new continuations), preserves D9, and makes the width exactly four or five. This is not a claim that four marks are necessary for all possible candidate rules.
+
+The two mechanisms in §§47–48 have distinct true hypotheses. In particular the proof of §48 does not replace \(Y\parallel d\) by the false claim that \(d\)'s live window crosses \(Y\). No native reference, proof grade, or directory count is added.
