@@ -1,6 +1,6 @@
 # V315 cid85/r5: the true first-c paper replacement for two roofs
 
-**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §§5–6 replace another **12 + 27 D9 projections** (not whole ten-degree intervals): **269/346** have paper replacements on D9, **77** still have an arithmetic dependency. The width-five normalized cid85/r2+r5 stays structured finite. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
+**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §§5–7 replace another **12 + 27 + 77 D9 projections**: **346/346** of the later intervals have paper replacements on D9. The original ten-degree \(t=6\) part is not replaced. The width-five normalized cid85/r2+r5 stays structured finite. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
 
 ## 1. Original law, and the three distinct counts
 
@@ -224,3 +224,53 @@ The only additional possibility is \(b=c=3\): here \(R\prec b\prec c\), the two 
 | \((3,3)\) | \(3{:}5\) | \(3{:}5\) |
 
 These are **D9 projections** at \(t\le5\), disjoint from the paper slices before this section. The \(t=6\) degree-ten part of each old interval is not removed. Thus the local D9 paper count advances \(242\to269\) of the later 346 intervals, with **77** remaining. The older V315 source-dependency count stays separate, §5's alternate finite route is a different unit, and neither the mixed width-five F nor the historical r2 grade is changed.
+
+## 7. The two genuinely late \(R\)-holes finish all D9 projections
+
+This completes the remaining \(h_a=0,\ h_c,h_u>0,\ h_R\in\{3,4\}\) paper subdomain of the exact r5 \(1:2:2:3\) score, with width at most five and the original D9 budgets. Again \(h_v=0\) by the true antichain \(\{v,c,R,S,T\}\); there is no \(b\)-minority premise. Fix one actual exterior word. Its subfamily in which \(R\) occupies holes 0, 1 or 2 is **exactly** the set of restorations of that same word after adding the single true relation \(R<e_3\), with \(e_3\) its third exterior label. This cuts \(h_R\) to 2 and cuts \(h_u\) to \(\min(h_u,2)>0\), since \(u<R\); the other antecedent relations remain genuine. The subfamily's original count and original score are identical, not equal in distribution by an assumption about the new order. The added edge cannot increase degree or width. The mathematical proof in §6 applies to this very subfamily on each \(ab\) or \(ba\) side; no claim is made about a new canonical catalogue tag under the added edge.
+
+It remains to pay **each** actual \(R\)-hole \(k=3\) or 4 on **each** original side, without borrowing from another hole or another exterior word. For a real six-label skeleton \(a,b,u,v,c,R\), use the exact \(F(x,y,p)\) and \(\beta=3[c\prec v]+6[R\prec c]-8\) of §5. The \(b,c,u\) indices below refer to their actual holes, not their last allowed cutoffs.
+
+- **\(s<k\): all \(S\)-slots precede \(R\).** Put \(d=\max(1,b_{\rm hole},u_{\rm hole})\), so \(p=x\) and \(\gamma=\beta+6\ge-2\). Increasing \(x\) before \(x=y\) increases the score by \(\gamma(y+1)+9(x+1)\ge7x-5>0\). Indeed \(y-x\le(5-s)+2\le6\) since beyond \(s\) only \(c,R\) can add head splits. There really are true examples with six, so do not use a five-hole bound. For \(x\ge y\) the increase is \((\gamma+9)y>0\). Therefore use the smaller \(x=x_d\), where \(y\ge x_d\); the exact score at that \(x\) is \(x_d\{\gamma(y+1)+9(x_d+1)/2\}\). Bound \(y\) by its true minimum \(x_d\) if \(\gamma\ge0\), and by \(x_5\) if \(\gamma<0\). When \(d\ge k\) this case has no actual completions.
+- **\(t<k\le s\): all \(T\)-slots precede \(R\).** Here \(p\ge y,\ x\ge y\), and the exact formula gives \(F\ge y(x+6p-9y/2+5/2)>0\) using only \(\beta\ge-8\). This pays every such individual skeleton.
+- **\(s,t\ge k\): one common polynomial.** All six restored labels are in holes at most \(k\). Let \(z=x_k,\ i=s-k,\ j=t-k,\ w=\min(i,j)\), so \(x=z+i,\ y=z+j\) and \(p=p_k\). After \(k\) no head point can split a later hole. In one fixed actual \((b,c,u)\) group on one side, set \(A=\sum F(z,z,p), L=\sum(\beta+9)z, M=\sum(\beta z+6p), H=\sum\beta\), and \(n=\#\{\text{skeletons}\}\). The exact sum is \(A+iL+jM+(ij+w)H+9n(iw-\binom w2)\). For fixed \(i\) the difference in \(j\) decreases across \(j=i\) by \(H+9n\ge n\). Thus take \(j=0,J=5-k\). The former is at least \(A\); the latter is \(P+iD+9n\binom i2\) with \(P=A+JM,\ D=L+(J+1)H+9n\). A lower bound is \(P+\min(0,D)+[J=2]\min(0,D+9n)\); only the first one or two ordinary differences can matter. This removes the roof-cutoff scan in the high-window case.
+
+### Fixed head moments and true payments
+
+Generate the six-label head skeletons with \(R=k,\ b\le c\le3,\ u\le k\) as actual holes, respecting \(b<c,\ u<R\) even within a hole. Put \(a,v\) into ordered zero-hole gaps, with \(a<u,v\) whenever needed. In the resulting word \(\pi\), with \(q=\max(\pi(b),\pi(u))\), the actual slot counts are \(x_\ell=(\pi(e_{\ell+1})-q)_+\) and \(p_\ell=(\min(\pi(R),\pi(e_{\ell+1}))-q)_+\). Take the tail convention for an absent exterior mark, and use possible extra unsplit slots only for the stated endpoint envelope. This yields **180 and 161 fixed named head orders** on the two sides of the count by late \(R\)-hole \(k=3,4\), respectively (each count includes both \(ab,ba\) sides at that \(k\)). These small fixed head moments are not 180/161 old input intervals or a check over their unknown roof deadlines.
+
+On each side the actual \(b=c=0,\ u=0,1\) groups are always available; they supply a reserve used once. Other actual \((b,c,u)\) groups enter only with their componentwise negative parts, which pays every possible subset required by the actual windows. Each triple below is the lower-\(S\) branch, then the two high-window \(t=k,5\) endpoints, in order:
+
+| \(k\) | Side | Guaranteed reserve | Other \(b=0\) | \(b=1\) | \(b=2\) | \(b=3\) | Net lower bounds |
+|---:|---|---|---|---|---|---|---|
+| 3 | \(ab\) | \((330,1472,1114)\) | \((-96,-12,-473)\) | \((-60,-6,-220)\) | \((-8,-3,-178)\) | \((0,0,0)\) | \((166,1451,243)\) |
+| 3 | \(ba\) | \((330,1270,1124)\) | \((-39,-6,-214)\) | — | — | — | \((291,1264,910)\) |
+| 4 | \(ab\) | \((330,2086,1898)\) | \((-172,-18,-180)\) | \((-95,-9,-81)\) | \((-34,-6,-53)\) | \((0,-3,-22)\) | \((29,2050,1562)\) |
+| 4 | \(ba\) | \((330,1818,1744)\) | \((-68,-9,-81)\) | — | — | — | \((262,1809,1663)\) |
+
+The independent reconstruction uses actual labelled head positions and the three explicit formulas above, and checks these net figures without a variable \(S,T\)-cutoff scan. Each genuinely late hole and each \(ab,ba\) side is therefore strict, separately. With the real \(R<e_3\) early subfamily this proves positivity of the complete original score.
+
+### The final frozen D9 projections
+
+In the following row strings the nine groups are in \((B,C)=(0,1),(1,1),(0,2),(1,2),(2,2),(0,3),(1,3),(2,3),(3,3)\) order. Semicolons separate groups and slashes split their original \(s\)-intervals under the [frozen longest-positive rules](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ee200a8793631d8f4b8d2c5449a9068e2a33c082/research/d9/D9_V315_R5_FIRST_C_TWO_ROOFS_PAPER_2026-12-18.md#L25-L36). This separate source reconstruction is not a sign dependency.
+
+| \(h_R\) | \(U\) | Original \(s\)-intervals |
+|---:|---:|---|
+| 3 | 1 | \(1{:}2/3{:}5;\ 1{:}2/3{:}5;\ 1{:}3/4{:}5;\ 1{:}2/3{:}5;\ 2{:}5;\ 1{:}5;\ 1{:}4/5{:}5;\ 2{:}5;\ 3{:}5\) |
+| 3 | 2 | \(2{:}3/4{:}5;\ 2{:}3/4{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 3{:}5\) |
+| 3 | 3 | all nine \(3{:}5\) |
+| 4 | 1 | \(1{:}2/3{:}5;\ 1{:}2/3{:}5;\ 1{:}3/4{:}5;\ 1{:}3/4{:}5;\ 2{:}5;\ 1{:}5;\ 1{:}4/5{:}5;\ 2{:}5;\ 3{:}5\) |
+| 4 | 2 | \(2{:}4/5{:}5;\ 2{:}3/4{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 2{:}5;\ 3{:}5\) |
+| 4 | 3 | all nine \(3{:}5\) |
+| 4 | 4 | all nine \(4{:}5\) |
+
+This gives \(14+11+9=34\) when \(h_R=3\), and \(14+11+9+9=43\) when \(h_R=4\). The new 77 **D9 projections** advance the later route \(269\to\mathbf{346/346}\) at \(t\le5\). The old ten-degree part \(t=6\) is **not** replaced, and there is no subtraction from historical V315's support flags. On the mathematical D9 domain the actual r5 score is now handled by the original-law paper subproofs; the normalized mixed ledger grade **does not change** here. Current aliases, references and grades still require a separate exact anti-join per width before any W4/W5 credit.
+
+### Two genuinely different failures under a changed weight
+
+All below use the unchanged head \((0,0,1,1,2,5,7,7)\). Here \(\delta(TS)=3N(T\prec S)-N\) in the specified actual group. Changing the final original weight from 3 to \(\lambda\) changes only that group's score by \((\lambda-3)\delta(TS)\).
+
+- **Weight 4:** the complete tail \((9,335,863,1887,3967)\) is true width five D9 and strict minority, \((N,N(ba),Q)=(9074,2654,8933)\). The \(ab\) groups for each of the two distinct \(R\)-holes 3 and 4 have 849 words, original score 285 and \(\delta(TS)=-318\). Under weight 4 they each lose 33, so the other late hole cannot pay the first; the \(ab\) hole 2 has 867 under that altered price and could pay both. Adding only \(c<e_2\) changes 335 to 351 and removes 180 words in each late \(ab\) group, each removed group of score \(-90\) and \(\delta(TS)=-90\). The new whole tuple is \((7271,2240,5729)\); each late \(ab\) side now has 669 words, original score 375, while its \(ba\) side has 320 words, original score 410. This isolates a true one-edge obstruction to the altered late-hole payment, not to the original score.
+- **Weight 2:** the distinct tail \((9,265,795,1823,3903)\) is also true width five D9 and strict minority, with \((N,N(ba),Q)=(27674,7570,33719)\). In the same \(ab\) side, holes 3 and 4 each have 3584 genuine words, original scores 710 and 3860, and both have \(\delta(TS)=1792\). At weight 2 they give \(-1082,+2068\); now the other late hole **does** pay the first, with combined margin 986. These two examples disprove different versions of the altered-price claim, not the fixed original-price result. A separate true check with \(h_u=h_R=4\), tail \((9,265,777,1819,3967)\), gives whole tuple \((32390,8008,45473)\) and original \(ab/ba\) late scores \(5970/2420,4609/2680\).
+
+All calibrations were checked by direct original-word restoration. Neither this mechanism proof nor its true altered-price countercontrols change a formal width-ledger entry.
