@@ -4353,3 +4353,40 @@ Retain the original A.6/A.7/unrestricted A.9 and B.6 rank-cap entrance. The thre
 For the true masks \((0,0,1,5,5,2,47,111,239)\), direct ideal counts give \(Z=60,\ \sum f_v=387\), hit counts \(22,21,15\), and residual 21. On the actual bottom word \(a,e_1,e_2,e_3,e_4\), its \(w\)-holes 2 and 3 have respectively 26/29 restores and residuals 32/\(-12\); the other bottom words together give one. The lemma is a payment over genuine \(w\)-holes, not positivity of each preselected hole. With \(D(v)=7\) instead of 5, the actual seven-point masks \((0,0,1,5,7,3,47)\) give 33 words, all three hit counts 11, \(\sum f_v=186\), and residual \(-12\). This fails the full author entrance (only two minima and an earlier-ranked exterior); it rules out unqualified extension of the local inequality, not the author argument or the still-open L749/L817. The separate shared true-successor condition for \(D(v)=7\) does not certify those full original keys.
 
 **Acceptance.** Only L668, L748, L816 move **U→P**. Unrestricted B.6 becomes **634/831 = 555 paper + 79 structured finite**, 197 remaining. The earlier chain condition \(w<v\) and the finite §67 remaining proof are independent; D9-restricted B.6, both width registers and the other original keys do not change.
+
+## §70. The fifth actual label only waits for \(a\): two paper obligations
+
+The frozen originals [L745](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L745) and [L813](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L813) are \((3,7,(0,0,1,5,1))\) and \((3,8,(0,0,1,5,1))\). They are unique in the author 831 and disjoint from all 634 semantic keys accepted through §69 (compact \([t,m,D]\) JSON+LF SHA-256 `ddcf07547947e40b24867b0d0a12eb612d18336a9a9142ea26f9ae5a156d6a17`). The same-shaped original L665 was already P and is not added. Read actual \(a,x,u,w,v=1,\ldots,5\), actual third minimum \(y=m\), and \(D(a)=D(x)=\varnothing,\ D(u)=\{a\},\ D(w)=\{a,u\},\ D(v)=\{a\}\). The \(m=7\) virtual bottom is not an actual label; the real names absent from the \(m=8\) display are kept in the word.
+
+### One actual deletion, two short layers and no cutoff kernel
+
+Write \(q=\Pr(u\prec x),\ s=\Pr(v\prec w)\). On any true poset with the indicated complete five-point predecessor sets,
+\[
+ 12h_v+32q+108s\ge117. \tag{70.1}
+\]
+Delete only \(v\) and fix the entire true bottom word. Let \(r,t\) be the bottom ranks of \(a,w\), \(B\) the first retained \(v\)-successor's rank (final-hole sentinel when absent), \(n=B-r\), and \(I=[u\prec x]\) on the bottom word. The exact signed total \(12f_v+32[u\prec x]+108[v\prec w]-117\) of its complete restores is \(12n\) times
+\[
+ r+\frac{n+1}{2}+9\min(1,(t-r)/n)+\frac83 I-\frac{39}4.
+\tag{70.2}
+\]
+Indeed the true \(v\)-slots are \(r+1,\ldots,B\); their mean absolute rank and number before \(w\) are exact. No distinct bottom words are averaged equally. With \(C(d)=\min_{n\ge1}((n+1)/2+9\min(1,d/n))\), the function is nondecreasing in \(d\). For \(n\le d\) the expression is at least 10; on \(n>d\) its consecutive difference is \(1/2-9d/[n(n+1)]\). This gives \(C(2)=13/2,\ C(3)=55/7,\ C(4)=9\).
+
+Since \(t-r\ge2\), \(I=1\) already pays (70.2). If \(I=0\), \(x,a,u\) precede \(w\), hence \(t\ge4\). At \(t\ge6\), use \(r+C(2)\) for \(r\ge4\), \(3+C(3)\) for \(r=3\), and \(r+C(4)\) for \(r=1,2\); all exceed \(39/4\). At \(t=5\) only \(r=3,I=0\) remains.
+
+**Fifth layer.** Its bare opening is \(d_1,d_2,a,u,w\) with \(x\) among \(d_1,d_2\). Move the real minimal \(a\) to the front, with every other label held in its order. The inverse puts that same first \(a\) back in third place. All five names are not true \(v\)-successors, so their rearrangement leaves the absolute true cutoff \(B\) fixed. Old actual restore count \(n=B-3\) has normalized debt per restore at most \(1/4\) by \(C(2)\); the donor has \(B-1=n+2\) true restores, each with mean normalized surplus at least \(1/4\) by \(C(4)\). According to the actual restoring multiplicities the net is at least \(6\).
+
+**Fourth layer.** When \(t=4,I=0\) the first four labels are exactly \(a,x,u,w\). Hold the entire true suffix and use the four real beginnings \(xauw,axuw,auxw,auwx\). They share the actual \(B\ge5\), since none of these four waits \(v\). With \(d=B-5\), their counts of \(v\)-restores are \(d+3,d+4,d+4,d+4\). Using (70.2), their whole signed sum is
+\[
+ 24d^2-140d+229=25+4(d-3)(6d-17)\ge25
+\]
+on integer \(d\ge0\), with equality at \(d=3\). These are four true prefix supports, not four numerically defined parameter groups. Each suffix determines each matching donor uniquely; their \(w\)-ranks are 3 or 4, so they are disjoint from the fifth-layer donors. All other families already have nonnegative sum, proving (70.1).
+
+### Original contradiction and independent boundary
+
+A.6 bounds both genuine inverse probabilities by \(q_0=.333334\), so \(h_5\ge(117-140q_0)/12=5.86110333\ldots\). The author B.6 early-rank caps (retaining A.7 and unrestricted A.9) are 5.838 and 5.852 on the true \(m=7,8\) entrances. Both contradict the lower bound, with no new finite sign table.
+
+The complete true masks \((0,0,1,5,1,15,47,111)\) attain the fourth-layer score 25 (\(Z=27,\sum f_v=138,N(u\prec x)=14,N(v\prec w)=10\)). Adding only the true edge \(x<v\) yields masks \((0,0,1,5,3,15,47,111)\), \(Z=21\), the corresponding 122/9/5, and score \(-165\). The removed six true words contribute 190; this is a strict stop on using (70.1) under a changed predecessor set, not an author-entry counterexample.
+
+For the separate \(D(v)=3,7\) geometries with the same first four physical heads, the true union statistic is \(M=\Pr(\exists z\notin\{a,x,u,w,v\}: x<_P z,\ u\nless_P z,\ v\nless_P z,\ z\prec u,v)\), counted once per full extension. The independent mechanism gives \(h_v+21q+15s+8M\ge18\). Its held-exterior proof takes the actual \(a,x,u\) prefixes and uses the extra \(auwxv\) order when \(w\) has zero additional exterior displacement; words with an actual independent release are disjoint from these donors and pay \(8\) once each. In the two original rank layers this leaves the necessary bounds \(M\ge0.020247,0.018497\), respectively. This is a conditional mechanism only; the four neighboring complete originals L747/L749/L815/L817 are not admitted by it.
+
+**Acceptance.** Only L745 and L813 move **U→P**. Unrestricted B.6 becomes **636/831 = 557 paper + 79 structured finite**, 195 remaining. The original rank and comparison inputs stay, and D9-restricted B.6, the extra 105 targets, and both width ledgers do not change. No specific historical whole-verifier call count is inferred.
