@@ -212,3 +212,67 @@ Combining independent late \(r\) payments and the true zero-hole prefix, then su
 Each is phase 0/mode 0 and has exactly one alias. Physical unordered incomparable pairs are enumerated by increasing larger physical label then smaller label, only then oriented against the complete reference: the original colex \([[7,1],[9,1]]\) means \(W\prec r,s\prec W\) in all five. Frozen native phase source SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. Sorted singleton tags / groups without colex / groups with actual colex SHA-256: 7e6c329cfdc1e5ce0f0f3167882fa0dc92639ff5e3a60c37c0eae6016460bca0 / a10630aea6257edb05af690208a7e015a45c3844fd550ee21dc9c2a5e696a1ba / ac1604303ee2ada66008a0e9b535ec887fefa7e0046b9574cc9253e057dc8a19.
 
 The common actual tail \((167,703,1727,3775)\) gives original scores 1343,745,1014 for the three physical supports, with a genuinely negative last \(t\)-layer \(-86\) in each. Naked 119 does not imply \(g\le7\): the true tail \((167,679,1727,3775,7871,16127,32511)\) gives \(Z=8123\) and \(Y=-91\) when \(g=8\). A hidden witness with an additional physical 55 predecessor, full head through 39 followed by \((55,375,167,1199,3263,7359,15871)\), gives \(Z=20994\) and \(Y=-621\). These are failures of the proposed extension of the score, not new graded keys and not counterexamples to the full original conjecture. No 119, hidden witness, cid320/r4, or W5 item enters this receipt.
+
+## Exact cid318/55: two original-price paper proofs and one finite alternate
+
+All three bindings have true strict masks \((0,0,1,1,3,7,7,39,55)\) on \((a,b,u,v,W,r,s,f,t)\), native phase 0/mode 0. The original \(K_v\) conditions and true \(P\setminus\uparrow a=\{b\}\) are retained. Write \(\delta(xy)=3N(x\prec y)-Z\) in a fixed full original group. What follows is separate from both the low 71/87/103 and high 167/183/231/247 cohorts. No conditional minority is invoked.
+
+### Two paper proofs of the unchanged original prices
+
+**r5: \(J_5=\delta(Wr)+\delta(ft)\).** Fix the entire actual exterior order \(E\), then the true word with \(W,f\) removed. If one of \(W\prec r,f\prec t\) is forced, every restoration scores at least one. Otherwise let \(A,B\) be the true early/late \(W\)-holes separated by \(r\), and \(C,D\) the true \(f\)-holes before/after \(t\). Since \(W<t\), \(r<f\), and \(f\) really can follow \(t\), every \(W\)-hole after \(r\) lies in \(f\)'s before-\(t\) interval; hence \(C\ge B\ge1\). \(W,f\) are incomparable, so a shared late \(W\)-hole adds its second actual order, with \(f\prec t\) in either order. Exact calculation yields
+\[
+ J_5=(A-2B)(C+D)+3(A+B)C+B .
+\]
+Now erase the actual minimal \(b\), retaining all other positions. Its true restorations form an initial interval; \(B,C,D\) are unchanged because all count slots after \(r\), and every \(b\) precedes \(r\). There is at most one restoration with \(A=1\): \(b\) sits just before \(r\), since \(a<u<r\) rules out that reason for \(a\). Moving that \(b\) to just before or after \(a\) gives two disjoint actual positions with \(A\ge2\). Thus mean \(A\ge5/3\) on the fixed skeleton, using original number of appearances and the exact weighted formula above, which is affine and increasing in \(A\). The incomparability to the erased \(W\) leaves at most eight more incomparable names for \(f\), hence \(C+D\le9\). Substituting \(A=5/3\) first makes \(A-2B<0\); after applying \(C\ge B\) the mean score is at least \(9(5/3-2B)+3(5/3+B)B+B=3(B-2)^2+3\). True skeletons partition the original \(E\).
+
+**r6: \(J_6=\delta(st)\).** When \(t\) is early, only \(v,s,f\) can be late. For each fixed late order/hole assignment the true bare prefix counts and scores, in the late sets \(\varnothing,s,f,sf,v,vs,vf,vsf\), are
+\[
+ (695,772),(126,-126),(199,239),(45,-45),
+ (91,101),(19,-19),(30,36),(8,-8).
+\]
+Let \(x=h_v\le2,\ y=h_s\le4,\ z=h_f\le5\) be the actual cutoffs. With \(N_{ij}=h_i h_j+\min(h_i,h_j)\), the third late label adds at most \(y+2\le6\) real \(s\)-slots to any fixed \(v,f\) assignment. Hence \(N_{vsf}\le6N_{vf}\); likewise \(239z-45N_{sf}\ge14z\), \(101x-19N_{vs}\ge6x\), and \(N_{vf}\le6x\). The early contribution is at least \(268+6x-12\cdot6x\ge136\).
+
+When \(t\) is late, fix the complete actual word with \(s\) erased. Let \(L\) be the latest of \(a,b,u\), and \(p,q\) the legal \(s\)-positions before/after \(t\). If \(s\) is forced early all words are positive. Otherwise \(r\) truly lies between \(L,t\), so \(p\ge2\); at least one exterior precedes \(t\), and \(s\) can miss only four exteriors, so \(q\le6\), including the possible \(f,v\) slots. For \(p=2\), \(L,r,t\) are consecutive and true \(W<t\) forces \(W\) earlier than \(L\), hence \(L=u\). The first actual exterior is before \(u\) and cannot wait for \(r,s,f,t\). If it did not wait for \(v\) either, its full support would be within \(\{a,b,W\}\), mask at most 19, and it would preempt the actual 39 in complete \(K_v\). Thus \(v\) is truly early and \(q\le5\); the only possible signed loss \(2p-q\) is \(-1\). Move that same \(u\) immediately before \(W\) (its full predecessor set is \(\{a\}\)). This retains the external order, increases \(p\) to at least three, and leaves \(q\) unchanged. The receiving score is at least one; its unique inverse restores \(u\) immediately before \(r\). Receivers with \(p'\ge3\) are not negative sources and are not reused. Together with the independently positive early \(t\) branch this proves every real \(E\) positive.
+
+### r4: structured finite, for a fixed legal substitute rather than the old five-term price
+
+For reference 012354678 use \(G=2\delta(Wr)+\delta(sW)+\delta(fs)\). In a fixed true \(r\)-hole and actual \(t,v\) placements, put \(A\ge B\) for the early \(W,s\) holes with common ending, and \(x,y,z\) for their \(W,s,f\) late lengths, with \(W\) genuinely cut off by \(t\). For \(x,y,z>0\) let \(N=\lambda_1(\lambda_2+1)(\lambda_3+2)\) with the lengths sorted into \(\lambda\); put \(n_{fs}=\sum_{i=1}^y\min(i,z)\) and
+\[
+ M_{fs}=\sum_{i=1}^y\sum_{j=1}^{\min(z,i)}(x+[i\le x]+[j\le x]),\qquad
+ M_{sW}=\sum_{k=1}^x\sum_{i=1}^{\min(y,k)}(z+[i\le z]+[k\le z]).
+\]
+Both corrections are actual shared-hole splits; full ternary same-hole orders are retained. The four exact contributions, indexed by neither, only \(W\), only \(s\), or both early, are the components of
+\[
+ \Phi=(-4N+3(M_{fs}+M_{sW}),\quad
+        2(yz+\min(y,z))+3n_{fs},\quad
+        -xz-\min(x,z),\quad z).
+\]
+The early multiplicity/pricing vector is \((1,A,B,2(AB+B)+3\binom{B+1}{2})\). The fourth entry includes the real early \(s\prec W\) ordered pairs, not two independent choices in a tie.
+
+For \(r\) late, forced early \(W\) scores positively per word. If \(s\) alone is forced early, actual \(W\)-restorations before \(r\) include two early positions, one hitting \(s\prec W\), paying at most six late losses. Otherwise \(v\) must be early: a first ordinary exterior lacking \(v,W,s,r\) has complete support too small to preempt 39, by the same full canonical argument. Delete \(b\) and fix the remaining real prefix. Its \(n\ge4\) names before \(r\) include \(a,u,v\) and an exterior, with \(a\) first because all remaining labels follow \(a\) in the original domain. All \(n+1\) placements of \(b\) before \(r\) have total \(A=2n+n(n-1)/2\); restriction to the true initial interval cannot reduce the average \(A\ge14/5\). Excess \(B>1\) terms are nonnegative: at \(B\ge1\) the increase in the last entry for a new \(B\) is \(2(A+1)+3(B+1)\), which pays \(xz+\min(x,z)\) since \(x\le4\). After taking \(B=1\), the fivefold lower price is \((5,14,5,53)\cdot\Phi\) on \(1\le x\le4,1\le y\le5,1\le z\le6\). All 120 actual local evaluations give lower bound 111, for each of the four \(x\) slices.
+
+For \(r\) in the first hole the true prefix vectors for \(v\prec r\) and \(r\prec v\) are \(a_0=(8,18,11,116)\), \(b_0=(3,5,3,25)\), respectively. In particular the early two-mark comparisons are already counted in their fourth entries. For an actual \(t\)-position \(i\) define the lower function
+\[
+ D_b(i;W_0,S_0,F_0)
+  =\min_{1\le x\le\min(W_0,i)}
+       b\cdot\Phi(x,S_0+[i\le S_0],F_0+[i\le F_0]).
+\]
+Taking the indicated minimum only relaxes the true \(W\)-cutoff; it does not reweight an actual position or change the score. If \(s_0=h_s,\ f_0=h_f,\ T_0=h_t\) before this restore, the early-\(v\) cumulative lower bound is
+\[
+ D_{b_0}(1;6,s_0+2,f_0+2)
+ +\sum_{i=1}^{T_0+1}\bigl(D_{a_0}(i;5,s_0+1,f_0+1)
+                        +D_{b_0}(i+1;6,s_0+2,f_0+2)\bigr).
+\]
+The \(a_0\) positions reach 7, the genuinely split \(b_0\) positions reach 8; the extra initial \(b_0\) term must be retained. All prefixes for each of the 30 pairs \(s_0=0,\ldots,4,\ f_0=0,\ldots,5\) have lower bound at least 697.
+
+For late \(v\) at least one of the original \(W,s,f\) deadlines is zero: the first real exterior point misses \(v\); if it missed \(W,s,f\) too, it would also miss \(t\), which waits for \(W\). Its complete predecessors would lie in \(\{a,b,u,r\}\), of mask at most 39. It could be placed after the displayed \(f\) and would preempt the true 55 in full \(K_v\), even if its mask ties \(f\). Retain the real split: one of the initial \(W_0,S_0,F_0\) is then 1 and the late \(v\) does not add a slot before that true cutoff. Use \(W_0\le6,S_0\le6,F_0\le7\) and the same \(D_{b_0}\) with real \(t\)-prefix through at most 8. For \(W_0=1\) the local lower bound is 36; for \(F_0=1\) the safe bound is 17 by \(z\le2\). For \(S_0=1\) the seven cumulative minimum bounds by \(F_0=1,\ldots,7\) are \(92,107,122,137,152,109,80\). The two fixed-vector case checks and the initial prefix connect exactly as above: among the three vectors there are **209 + 335 + 120 = 664** distinct function evaluations, plus **30 + 7 = 37** actual cumulative inequalities. They are shared within this one structured finite argument, not paper and not repeated for r5/r6. The true 63 extension with tail \((47,559,1583,3695,7807,16127,32511)\) gives \(G=-66\) on its complete law, so the proof is not a 63 transfer.
+
+### Source and separate grades
+
+| Original alias | Original reference | Original colex | W4 proof |
+|---|---|---|---|
+| ord1191, cid318/r5 | 012354687 | \([[7,1],[16,1]]\) | Original \(Wr+ft\), paper |
+| ord1192, cid318/r6 | 012354867 | \([[15,1]]\) | Original \(st\), paper |
+| ord1190, cid318/r4 | 012354678 | \([[6,1],[7,4],[9,5],[13,4],[16,3]]\) | Fixed alternate \(2Wr+sW+fs\), structured finite |
+
+These are three distinct exact W4 singleton aliases, not W5 receipts. The r5/r6 subset tags / raw grouped / colex-explicit SHA-256 is d792c30a9c1b51353d1a0493402609474027a588877eb66191e0c8d18fee6590 / f4ccfd2ee5318ed794392bc0503172002eb33d153bf2ef8cf4f183e11d5f6f4e / 1f39cf246f39eda7634784413ee9030f7c3b873582a93d3e91e38e6a97a7afa7. The distinct r4 singleton digests are e25053b4e2544acc17349a42304835383549c382ae96c74c9d2054df3f72e606 / 79a79465ce7ecbcffeaab19533ef38a3b9e75ef4ac40eec38c7269dece1957ea / ecd04e4f0a4c911d7e81c4b9ab63442540b92dc29042c8a83b8dd419a4c3146f. No active old finite dependency is retired for these formerly unclassified keys.
