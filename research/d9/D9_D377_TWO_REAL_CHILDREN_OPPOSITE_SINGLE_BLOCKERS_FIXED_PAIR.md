@@ -1442,3 +1442,72 @@ Recursive numeric order; compact outer array plus one final LF; typed / grouped 
 * 834 manifest \(\mathtt{918eb8b0cdb743a5ca38eee5675b33dc651ca4efc23e34ee66be82a8e38cbf21}\), L93–97, exact 421/r1+r2, 422/r1, 427/r1+r2. Three old shapes, respectively 18,778/18,352/19,715 finite profile counts and minima \(1140,576,637\); the two original-bank applications on each paired alias do not enumerate distinct input profiles twice.
 
 Exact raw and canonical anti-join keeps both finite routes positive after prior-paper exclusions, disjoint from later paper transfers. In particular the earlier different-root paper intake already requires actual \((5,7)\) rather than original \((5,5)\); a historical double-\(D7\) route is not these keys. Transfer **only** these five F→P bindings, not all 702/834 callers, the neighboring 173/r2, the three other r1 candidates, cid42, or any W4 or B.6 record. The accepted union is unchanged.
+
+## A fixed original three-root unit price: W5 cid42/r5+r6
+
+Independently reviewed paper proof (second team A, final turn \(\mathtt{01a2836a\text{-}8435\text{-}7348\text{-}9a6d\text{-}4b67a5ba46ac}\)). The actual ideal is \((a,b,u,v,R,S,T)\), physical complete masks \((0,0,1,1,5,5,7)\). An actual D5 root waits \(a,u\), and a D7 root waits \(a,b,u\). The mathematical proof needs D9 and all ordinary outside points strictly above \(a\); it does not need exact width, canonical naming, or strict \(b\) minority. It allows additional true unmarked roots of supports 3/5/7; in particular the actual possible extra naked D7 root, including its own true successors, remains in the complete ordinary exterior. This section applies to one W5 normalized key and two original aliases only.
+
+**Original physical gate.** Hold the actual first four names fixed in the original complete \(K_v=P\setminus U(v)\). If any outside point other than \(b\) misses \(a\), choose one minimal with that defect. Its full strict predecessors lie in \(\{b\}\): every predecessor also misses \(a\), and not waiting \(a\) implies not waiting \(v\). Thus a real support at most 2 could appear before actual first root support 5, decreasing the complete canonical masks. All ordinary outside points therefore really wait \(a\). Independently, an outside minimal point outside the true upper sets of \(v,R,S,T\) has support at most 7, so a strictly smaller support would preempt the physical third root 7; equality is **not** excluded. In width at most five there can be at most one further naked 7, by the real antichain with \(v\) and the three printed roots. The proof below needs neither that bound on extras nor actual \(K_v\) exhaustion. Source is the full original 085 \(\mathtt{independent/PROOF.md}\) SHA-256 \(\mathtt{6562a0340e9cbaaa4e423b3f35d5acf37f2adc339b2252df5afd4b6d7e2e3bc9}\), L3/5/9/11/17.
+
+### Insert the three fixed names without forgetting either true slot order
+
+Fix a complete real ordinary exterior word \(E\). Name the three roots \(X,Y,Z\) **once from the original reference**. The original score is \(J=\delta(ub)+\delta(YX)+\delta(ZY)\), where \(\delta=3N-Z_{\rm count}\); per word \(J/3=[ub]+[YX]+[ZY]-1\). Thus the only bad order has \(b<u,\ X<Y<Z\). From the right, cap the actual \(Y\) window by \(Z\)'s, then cap \(X\)'s by \(Y\)'s. A discarded word hits \(ZY\) or \(YX\), so it was nonnegative. This leaves actual initial windows of positive lengths \(x\le y\le z\) (lengths used below after this operation), and does not exchange predecessors or labels. If all three were D5, one may also impose \(b<Z\); every discarded word \(Z<b\) has \(u<Z\), hence \(ub\), and is nonnegative. Read D9 **before** this operation: D5 windows at most 6, D7 at most 7, and \(h_v\le4\).
+
+For three synchronously released roots set
+\[
+\begin{split}
+ A&=x(y+1)(z+2),\\
+ N&=x\big((x+1)(z+2)+(y+1)(y+2)\big)/2,\\
+ D&=\sum_{j=0}^{x-1}(A-N)(x-j,y-j,z-j).
+\end{split}
+\]
+Inserting \(X,Y,Z\) successively splits one, then two real holes, so \(A\) counts the actual restorations and \(N\) counts both root-event hits, with multiplicity. In fact
+\[
+ A-N=\frac x2\big((y+1)(z-y)+(y-x)(z+2)\big)\ge0 .
+\]
+Restore \(v\) first at one of the actual positions \(i=0,\ldots,h_v\); then the three window lengths undergo the real splits \(x_i=x+[i<x]\), and similarly for \(y,z\). Fix the actual \(b\) hole \(\ell\) in the word with \(v\) inserted. If \(u\) or any root must precede \(b\), the group hits \(ub\); otherwise the part with all roots later has lower bound \((\ell+1)N-D\) for \(\ell\ge1\) or \(N-2D\) for \(\ell=0\), using the remaining actual windows in that group. The second \(b<u\) order with \(b<a\) is real only when \(\ell=0\); do not double the \(u<b\) subgroup. For \(\ell\ge1\) the remaining last window is at most 7 even if \(v\) split an eighth original hole. The lower bound \(2N-D>0\) there follows by putting \(w=y-x\):
+\[
+24(2N-D)=x\{96+16z+(128+12z)x+(36-4z)x^2+4x^3+
+ (66-12z+(54-12z)x+12x^2)w+(30+6x)w^2\}.
+\]
+The linear coefficient of \(w\) is at least \(-36\), the quadratic at least \(36\), so their sum is nonnegative on the integers. The other terms are positive.
+
+Let \(t=0,1,2\) indicate whether the D7 is \(X,Y,Z\). For \(\ell=0\) the single D5 root early contributes, by its name, \(A_1=\binom{y+1}{2}\), \(A_2=x(z+1)\), or \(A_3=x(y+1)+\binom{x+1}{2}\). Keeping the two real orders when both D5 roots are early gives \(B_t=(3x,2y,z)_t\). Denote by \(E_t\) the sum of the two permitted single-root terms and \(B_t\). An early \(b\) layer is bounded below by \(H_t=N-2D+E_t\). Save exactly one distinct late \(b\) group: \(i=0,\ell=1\), attaching \(a,v,b\) before the first ordinary exterior point. Even if that point waits \(b\), this is legal. This group has two \(u\) positions with no early root, three \(v\) positions with one early root, and four with both; it yields
+\[
+G_t(x,y,z)=2N-D+3E_t+B_t.
+\]
+It uses original lengths without plus one. Other \(\ell\ge1\) groups were already discharged and are not reused. The true exterior score therefore obeys
+\[
+J_E/3\ \ge\ G_t(x,y,z)+\sum_{i=0}^{h_v}H_t(x_i,y_i,z_i).
+\]
+
+### Integer endpoints, sharp 198 for the original projection, and the two neutral variants
+
+For last window at most seven, \(H_t\) is affine in the last length. With \(w=y-x\), its slope multiplied by 12 is \(10x-6x^2-4x^3-12x(x+1)w\), plus \(0,-12x,12\) for the three \(t\)'s. It is nonpositive except \(t=2,x=y=1\), which is directly positive. At \(z=7\), the quadratics are
+\[
+\begin{aligned}
+12H_0&=160x+74x^2+68x^3-2x^4-(60x+90x^2)y+(12x+6x^2)y^2,\\
+12H_1&=12H_0-132x+30y+6y^2,\\
+12H_2&=12H_0+84-54x-6x^2+(6-12x)y+6y^2 .
+\end{aligned}
+\]
+For \(x\ge3\), writing \(r=x-3\), the discriminant test for \(H_t+6>0\) is bounded by the positive polynomial \(1620+8408r+11456r^2+5648r^3+1109r^4+56r^5-4r^6\) on \(0\le r\le4\) (the last two terms are nonnegative there). \(x=1,2\) give integer minima \((-1,-6),(2,-6),(6,-5)\) for \(t=0,1,2\). Thus \(H_t\ge-6\) on this range.
+
+For the actual cid42 projection \(t=0\), the original \(z\le6\). If \(x\ge2\), the positive formula for \(G_0\) gives at least \(109\) and at most five early layers can cost at most \(30\). If \(x=1\), combine the real unique \(G_0\) with the real \(i=0\) early layer **before** estimating:
+\[
+G_0(1,y,z)+H_0(2,y+1,z+1)
+=68+8z+(19/2-7z)y+(11/2)y^2 .
+\]
+For \(y=1\) this is at least 84; for \(y\ge2\) take \(z=6\), giving an integer minimum 68 at \(y=3\). Each remaining layer has \(x_i=1\), and the only negative option is \(H_0(1,4,7)=-1\). If \(y=3\), at most two such layers exist; if \(y=4\), the combined expression is at least 74 and pays at most four. Therefore **\(J_E\ge198\)** for every complete real ordinary word. With physical head followed by \((71,199,479,991,2015)\), real width 4 and maximum degree 9, the unique ordinary word gives \((x,y,z,h_v)=(1,3,6,2)\), \(Z_{\rm count}=801,N(ba)=212\) and the three centered contributions \(234,-45,9\). Actual group scores in units of three are \(70,-2,-1,-1\), giving 198 exactly. The width-five control with extra true naked 7 followed by \((199,455,967,2015)\) instead gives \(Z_{\rm count}=3046,J=1359\); this real fourth root is not discarded.
+
+For \(t=1\), \(z\le6\) also holds; (the displayed \(G,H\) formulas) give \(G_1\ge32\), so \(J_E\ge6\). For \(t=2\) and \(z\le6\) use \(G_2\ge33\) when \(z\ge2\), and evaluate the all-unit case directly. If the original \(z=7\), the real eighth-hole polynomial is
+\[
+12H_2(x,y,8)=96+116x+74x^2+76x^3-2x^4+(6-84x-102x^2)y+6(x+1)^2y^2.
+\]
+At \(x=1,2,3,4\) the integer minima for \(y\in[x,8]\) are \(2,-25,-44,-24\); \(-26\) for \(x=4\) is only a safe lower bound. For \(x\ge5\) the quadratic discriminant of the sign test is certified positive in its \(4ac-b^2\) form by \(43764+113280r+68748r^2+16872r^3+1681r^4+24r^5-4r^6\), \(r=x-5\), with constant normalization as in the seven-hole test. If original \(x=1\), only \(i=0\) can cost 25 and \(G_2\ge73\). For original \(x\ge3\), \(G_2\ge246\) covers at most \(5\cdot44\). For \(x=2\) at most two layers reach \(x_i=3\), three others cost at most 25: at \(y=2,3,\ge4\) the first two lower bounds are \(-10,-35,-44\), respectively, with reserves \(143,153,173\), all sufficient. These two other projections are mathematical mechanisms only here; neither is a new source grade.
+
+### Exact original aliases and active grade transfer
+
+Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Original W5 cid42/r5 (flat0 255, phase0/mode0) is \(\mathtt{0123645}\), colex \([[1,1],[8,1],[10,1]]\), with exact unit events \(21+46+54\); r6 (flat0 256) is \(\mathtt{0123654}\), colex \([[1,1],[8,1],[11,1]]\), with \(21+56+45\). They swap the actual D5 names, not the proof's choice from each exterior, and share the normalized tag \([\mathtt{v\_first},[0,[0,1,2,3],[0,0,1,1,7,5,5],0]]\). Single-line tag hash \(\mathtt{7cf2a9b9077f5f5abffcaaed8644388ae668bfb7e859674f6deb52f3ef01ff72}\); sorted outer compact array＋LF tag/raw/grouped original colex SHA-256 \(\mathtt{2e10d99d8fabed4149825b85a685777bf45ba39a15e30141332a493679b22913}\) / \(\mathtt{34ba50e668257f1816a8a866f6fd27ea2ffb25e072028dce25cfb774c7a63137}\) / \(\mathtt{35c4716261036c665017d8461afaed8ce18a1fbc466816bb0273da0fc0e4869f}\).
+
+Positive prior F route is the exact 702 manifest SHA-256 \(\mathtt{5d9b2377595debfae5d111cc222a6d2c90d136069be5d2a53ac30b0711766793}\), L585/L252. Old corrected log SHA-256 \(\mathtt{3eaca748e8df11ee4e4ce12b254bd5b4eb5a204473c3bdf3b224bf215972d121}\), L4/L3, records 189,000 profiles and minimum 198 per historical use; do not add them as 378,000 distinct configurations. Independent live anti-join excludes the sibling projections and the recent five distinct double-D5 keys; this proof retires only the two original alias calls of this **one** F→P, not the shared 702 kernel. No width-four or B.6 change.
