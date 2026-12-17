@@ -1,6 +1,6 @@
 # V314 321/r5 and 322/r5: real first c, private chain, and positive Z-rank prefixes
 
-**Scope.** This is an independently reconstructed structured-finite replacement for the first-\(c\) part of two already finite V314 routes. It keeps the original fixed price. It does not upgrade any native key and is not a claim about other first exterior gates.
+**Scope and current status.** This file preserves the independently reconstructed structured-finite predecessor route for the first-\(c\) part of two already finite V314 routes. The final section now gives a **paper** replacement of its 1,152 checks on this branch only. It keeps the original fixed price. It does not upgrade any native key and is not a claim about other first exterior gates.
 
 Take a true nine-label ideal of the complete poset, in physical order \((a,b,u,v,c,R,S,T,Z)\), with complete zero-based predecessor masks
 \[
@@ -64,3 +64,68 @@ Two real negative rank layers show why a separate bound on each rank would fail.
 ## Original reference binding and replacement scope
 
 The source is [the V314 two-chain structured-grade acceptance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L9-L18). These are separate phase 0/mode 0 `two_chain` keys, each with one original alias; both original words are `012345687`. Exact original identities are M39 cid321/r5 (ord1109, V314 new native bind 106, colex `[[8,1],[17,1],[18,2]]`) and M47 cid322/r5 (ord1116, bind 110, colex `[[8,1],[16,1],[17,2]]`). The old 84 and 66 actual-deadline flags are part of the original V314 key bindings, not counts of this prefix check. The older common 3,822-node flow (with 1,345 nonzero edges in that certificate) need not be invoked on this first-\(c\) branch; its node/edge counts and the alternate-input counts 2,426 or 3,202 are not comparable to the number of prefix checks. Other first gates retain their proof routes. Both reference bindings were already admitted as F in both widths, and no P/F/U coverage numerator changes here.
+
+## Paper replacement of the first-\(c\) 1,152-check initial-segment kernel
+
+For the **same two true private-chain heads, first \(c\) gate, and original score** as above, the following short sums supersede the entire preceding fixed finite kernel for this gate. The earlier 1,152 initial-segment checks remain only a historical reproducibility and audit record. Independent audit verified the new paper inequalities without scanning the head cutoff vectors or the original flow. **Every actual \(Z\)-rank prefix now has original total at least 461**, and ranks \(k\ge3\) alone are strictly positive. No native key grade changes: this is only the first-\(c\) branch, not any other original first gate.
+
+### Zero rank and the true before/after split for \(T\)
+
+Write \(s=h_S,\ t=h_T\). In rank 0, take both leaves early and split the fixed first-hole moments by (both roofs early, only \(T\) early, only \(S\) early, both late). The four original moment coefficients are
+\[
+ (2013,750,-216,36)\quad(M=39),\qquad (1965,732,-234,24)\quad(M=47)
+\]
+with multipliers \(1,s,t,st+\min(s,t)\); these retain the extra legal same-hole order. The M39 rank-0 subset with \(v\) late has \(R,Z\) early and both roofs after \(Z\); its 12 fixed early orders contain six \(Rc\) hits, so its total contribution per such true late layout is \(3\cdot6-12=6\ge0\). For \(s\le 5\) both moment sums are nonincreasing in \(t\); putting \(t=5\) gives a common lower bound. In particular rank 0 is at least \(933+930s\) for M39 and \(795+876s\) for M47.
+
+For fixed true \(T\)-deleted recovery, write \(\gamma=3[R\prec c]+3[Z\prec S]-4\). If \(T\) is allowed in the actual \(Z\) hole, split that hole into legal positions before and after \(Z\): if their counts are \(m_<,m_>\), its score is \(m_<(\gamma+6)+m_>\gamma\). It is possible that \(m_<=0\), for example if \(Z\) actually precedes the common release leaf \(v\). When \(k>t\), every genuine word hits \(TZ\), so its score is at least 2 and there is nothing to pay. For \(1\le k\le t\), enlarging \(t\) to 5 adds only \(Z\)-after \(T\) holes. In late-leaf groups \(R\) late gives nonpositive scores in these new holes; \(R\) early averages exactly one point from \(Rc\) in the nine-order group and still gives a nonpositive net score in such holes. The M39 \(Z\prec v\) additional early-\(R\) group is again nonnegative at rank 0 and gives zero for the newly added late holes at positive rank. For the two-early formulas \(E,H_i\) already displayed, the only altered variable is \(B\), and their \(B\)-increments are nonpositive: for \(E\) the increment is at most \(-259-118C+2(D+1)<0\), and for \(H_i\) all \(B\)-increments are negative. Thus the genuine score is bounded below by using \(t=5\) in the following estimates.
+
+### One short sum for all late-leaf debits
+
+Put \(d=\min(s,k)\), \(B=6-k\), \(D=(s-k+1)_+\), \(P_j=3j(j+5)/2\), and write \(x_-=\max(0,-x)\). For roofs released by the later actual leaf, \(A,C\) are the \(T,S\) legal holes before \(Z\), with \(A\ge C\). A fixed early \(R\) layout (mean per early restoration) or a late \(R\) layout (score per early restoration) has respectively
+\[
+ G(A,C)=3C(A+1-B)+6AD,\qquad
+ F(A,C)=2C(A+1)-4BC+5AD-BD-\min(B,D).
+\]
+This is the earlier true-hole product after substituting \(\min(A,C)=C\); the last minimum keeps the genuine ordering of the roofs when both use the same post-\(Z\) hole. For \(1\le j\le d\) take \(A=k-j+1,\ C=d-j+1\) before splitting a hole by \(R\). With \(Z\) after the release leaf the entire debit is bounded by the sum over \(j\) of
+\[
+ 9G(A,C)_-+P_jF(A,C)_-
+ +6(j+2)\bigl(CF(A+1,C+1)_-+(k-d)F(A+1,C)_-\bigr).
+\]
+The terms count disjoint genuine positions of \(R\):
+- For \(R\) early there are nine first-hole orders and the later leaf is \(v\).
+- For \(R\) late but before the release leaf (again \(v\)), at hole \(1\le i\le j\) there are six first-hole orders with \(u\) early and \(3i\) with \(u\) late; \(\sum_i(6+3i)=P_j\) includes \(u\prec R\) in a shared hole.
+- For \(R\) after the release leaf there are twelve first-hole orders with only one late leaf and \(6j\) with both late leaves, counting both true leaf orders when they share a hole. There are at most \(C\) positions splitting both roof windows before \(Z\), and \(k-d\) splitting only \(T\)'s window. Enlarging the allowed \(R\) initial segment separately for these negative parts is only a bound, and does not reuse any positive score as a donor.
+
+The M39 head additionally permits \(Z\prec v\). When \(R\) is late, its extra debit is at most
+\[
+ P_k\sum_{j=k}^{\min(s,4)}
+ \bigl((6-j)(s-j+1)+\min(6-j,s-j+1)\bigr).
+\]
+The bound \(j\le4\) uses real \(v\)'s five head-internal incomparable labels in M39, so still holds when only \(S\)'s degree is enlarged. Here both roofs follow \(Z\). At \(j=k\) this last sum counts only \(Z\prec v\) in their true shared hole, and the earlier sum counts its distinct \(v\prec Z\) order. The early-\(R\) group with \(Z\prec v\) has zero score at such positive ranks. The two bounded short sums give the following arithmetic; the M39 extra term can be used as a bound on both heads without charging it twice.
+
+| Actual \(s\) | \(k=1\) | \(k=2\) | \(k=3\) | \(k=4\) | \(k=5\) |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 666 | 549 | 180 | 0 | 0 |
+| 2 | 675 | 1,356 | 774 | 0 | 0 |
+| 3 | 747 | 1,020 | 759 | 72 | 0 |
+| 4 | 846 | 963 | 612 | 270 | 0 |
+| 5 (ten-degree boundary only) | 945 | 1,050 | 828 | 324 | 0 |
+
+### Pay with the two-early score at the same rank where possible
+
+The first-hole counts and \(E,H_i\) previously displayed are literal true-order identities, not parameter checks. With \(t=5,\ s<k\) their closed lower forms are \(546k-552+(240k-313)s\) and \(180k-508+(120k-344)C_i\), respectively, where \(C_i=s+[i\le s]\). With \(s\ge k\), set \(C=k,\ C_i=k+1\) and use increasing dependence on \(D\). For \(k=1\) the early-\(R\) expression is \(-79+788s\), and the one possible late-\(R\) expression is \(-776+220s\). This gives the safe aggregate \(153+786(s-1)\) for \(s\ge1\), whether or not the late hole is present. For \(k=2,\ s\ge2\), early \(R\) gives at least 1,902 and each of two possible late holes at least \(-120\). For \(k\ge3\), the early layer is at least 1,086 and the late ones nonnegative, including \(D=0\).
+
+These estimates give the following two-early bounds before paying the preceding table: at rank 1 use \(-334\) for \(s=0\), 153 for \(s=1\), and \(153+786(s-1)\) for \(s\ge2\). At rank 2 use 244, 99 and 1,662 in those three cases. At ranks \(3\le k\le t\), use 1,086 in all cases. For D9 \(s\le4\):
+- If \(s=0\), only the first-rank deficit at most 334 needs the true rank-0 reserve at least 795, leaving at least **461**.
+- If \(s=1\), rank 1 and rank 2 owe at most 513 and 450, paid together once from a true rank-0 reserve at least 1,671, leaving 708.
+- If \(s\ge2\), ranks 1 and 2 are each positive using their own two-early terms; specifically for \(s=2\) they leave at least 264 and 306. The previous conservative cross-rank borrowing for the \(s=2\) column is gone.
+- Every actual rank at least 3 is independently positive: through \(t\) the displayed lower amount is at least \(1086-774=312\), and after \(t\) all restored words hit \(TZ\).
+
+The M47 head with full exterior masks \((95,607,1919,3967,8063)\) is true width four, maximum degree nine, and \((N,N(ba))=(4218,1358)\), so it is strict \(b\)-minority. Its actual three rank totals are \((795,-334,244)\): the first nonzero-rank prefix attains **461**. The corresponding M39 scores are \((933,-334,244)\). These are full original signed counts on the actual exterior word, not averages of differently weighted suffixes.
+
+### Only \(S\) at degree ten does not imply an actual larger \(S\) window
+
+For both heads append true masks \((19,607,1919,3967,8063,959,17343,50111,115647)\) and fix the actual exterior order \(9,10,\ldots,17\). The resulting true width-four models each have only \(S\) of degree ten. The last four exterior labels form an actual chain; they wait for all head labels except \(S\), and occur here after the true cutoff of \(S\). The actual \(h_S\) remains 1, not 5. At rank 2 both have comparison counts \((N,N(Rc),N(ZS),N(TZ))=(2919,488,0,1627)\), giving \(J_2=-450\); the complete rank totals are \((1935,-513,-450)\) and \((1671,-459,-450)\). Thus this is a countercontrol to **individual-rank** positivity if only actual degree ten is assumed. Neither complete model is strict \(b\)-minority: their original counts \((N,N(ba))\) are \((363489,134274)\) and \((344673,126350)\).
+
+If instead \(S\) is uniquely allowed degree ten **and \(h_S=5\) on the held actual exterior word**, the \(s=5\) row proves each actual rank positive, using the same early/late inequalities. Appending \((19,543,1855,3903,7999)\) gives an actual \(h_S=5\) example with \(J_2=7740\) for both heads. The distinction is the real first successor position of \(S\), not the unspent total of incomparable labels. Independent exact-head and original-extension reconstructions corroborate both boundaries, but are not used for the paper positivity proof.
