@@ -39,3 +39,22 @@ Under the original two-minimum and strict \(b\)-minority entrance, the [already 
 | ord1537, cid456/r1 | 495 | `0123547689` | `[[7,1],[8,2],[12,1],[13,1]]` | 17, `support4_low` held 511 |
 
 These one-based native ordinals come from the original length-two packet (SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`). The compact sorted typed key and complete colex-explicit group SHA-256 are `3b24fec905ce6c49cdf5573924aefe820954f9029dfc954797e7e047f452354c` / `5db9136303b8b6c6da0462fdc10c58b55a4f1a8f48db47b78ee0911165288678`. The V316 items above are one-based JSON-array entries, not text line numbers, in `ledger/FINAL_71_NATIVE_BINDS.json` (SHA-256 `9fa94af6d402bbf47b35f52deffa9fa0a35fee7ae9b4549bbe5bdd871fc66196`, archive `c367ed4b7b6463df92e58433fc2fb2bdbeecb329c9274e72a4bfccbf6cd92505`). They were in the independently reconstructed exact accepted W5 finite roster. Only these four old binding-specific obligations are replaced; the larger V316 bank and W4 are not changed.
+
+## W4 exact source reuse: eight first-167 keys, nine original aliases
+
+These are eight **W4** residual keys from the [499-key exact source snapshot](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1260-L1275). The complete nine-alias join is disjoint from the later v-first r3/r4 acceptances and the earlier W5 V316 cohort. They are native two_chain phase 0/mode 0, in physical order \((a,b,u,v,c,R,W,d,\ldots)\) with the same first nine masks \((0,0,1,1,2,7,15,39,167)\). Every literal has \(a\prec_T b\) and \(u\prec_T v\prec_T R\); the first condition retains strict \(b\)-minority on the **whole** original law in the assumed no-balanced-pair entrance, not on individual extensions.
+
+For the real eight-point ideal, suppose an actual exterior point is above neither \(c\) nor \(d\). Choose a minimal such exterior point in the true poset. Every predecessor not in the eight would itself miss both, so its complete physical predecessor mask is within the first eight and omits bits 4 and 7, hence at most \(111\). The point is in the original \(K_c=P\setminus U_P(c)\), and is available after the preserved true first eight, so it would preempt the actual ninth mask \(167\). This authentic canonical gate covers displayed and undisplayed continuations without changing the original tail order. Apply the [already-audited eight-point theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/14f605f3afa2725be00632ec99337c0b524be248/research/d9/D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#L245-L253): \(2\delta(vu)+\delta(Rv)\ge0\). Both are genuine incomparable inverses in each literal. Weak positivity is enough against the two strict original forward majorities; this is a fixed alternative bank, not a claim that either recorded old price is positive.
+
+| Native ordinals and exact one-based aliases | Tenth raw mask | Complete original literals |
+|---|---:|---|
+| 1520/1522: cid447/r1+r3, one key | 167 | 0123547698 / 0123547689 |
+| 1523: cid448/r1 | 175 | 0123547698 |
+| 1524: cid448/r2 | 175 | 0123547968 |
+| 1525: cid448/r3 | 175 | 0123547689 |
+| 1527: cid449/r2 | 239 | 0123547689 |
+| 1528: cid450/r1 | 423 | 0123547689 |
+| 1529: cid451/r1 | 431 | 0123547689 |
+| 1530: cid452/r1 | 495 | 0123547689 |
+
+Frozen original length-two packet SHA-256: \(\texttt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). The first seven normalized keys (eight aliases) have colex \(\texttt{[[8,2],[12,1]]}\); the last has \(\texttt{[[7,1],[8,3],[12,1]]}\). Typed compact JSON/LF tagged and full colex-explicit grouped hashes are \(\texttt{b956fc7dbefa1894717a1abf3e556083e5d514a5975939cacf62a210b86c5772}\) and \(\texttt{3b6cf488f4c042e426f340d81402445327ef7a036507e6c1d006eed5c74de721}\). No ord1521 or 1526, no W5 grade transfer and no current finite dependency debit. Only the existing paper theorem, not a newly proposed original-price shortcut or a one-missing-exterior extension, carries this acceptance.
