@@ -2134,3 +2134,43 @@ The final row has the exact counts \(b=(35,15,5,1)\), saturating the interleavin
 **Boundary of the seven displayed labels, without the extra degree hypotheses.** There is a true family in the same three-**chain** anchor model with \(\nu(P)=9\) throughout, in which *none of the pairs within* \(\{P,Q,d,g,y_1,y_2,y_3\}\) can provide a uniform positive margin from \(1/3,2/3\). For \(n\ge2\), start from the preceding generation with an \(n\)-chain \(A\), a three-chain \(K\) and an \(n^2\)-chain tail; put \(A<k_2,k_3\), but \(k_1\parallel A\); use \(g<v_{n+1}\) and no tail edge out of \(Q\). Then \(t=n^2,\ r=w=n\). In the induced word without \(P,Q,d,g,y_1\), there are \(n\) interleavings at \(\ell=2\) and one at \(\ell=3\). In the five-channel count \(L=n^3+n\), \(J=n(n+1)(3n^2+4-n)/6\), and \(N\sim9n^5\) is dominated by the \(\ell=2\) all-right channel.
 
 Write \(P_i=N(P\prec y_i)\) in this family. Direct substitution gives \(3P_2-2N=4J+32n^3+114n^2-130n+160>0\) and \(P_1=P_2/2\). The three \(P/y_i\) probabilities tend respectively to \(1/3,2/3,5/6\). On the dominant true orders \(P,Y\) precede each of \(d,Q,g\), and the fraction with \(Q\prec g\) tends to zero: for each true retained order its all-right numerator has \(O(n^3)\) choices (and only one \(Q\)-first order at a shared hole), hence \(O(n^4)/N\) globally. The other comparisons are genuine edges. This accounts for all seven-label pairs. By contrast the external actual comparison \(P\prec k_3\) tends to \(4/9\): in each dominant group the three real \(y_1\)-holes have equal weight and the corresponding early \(P\) counts are \(3,3,2\) of six. Thus this is a limitation of a particular fixed candidate set, not a no-balance example. Only the bound on \(P\) is imposed here; it is **not** a single degree exception at \(g\). No catalogue entry or grade changes in any of these extensions.
+
+#### Reading the last true anchor gives a uniform slack
+
+Return to **three chained** anchors \(K=(k_1<k_2<k_3)\), with the complete \(D,U,Y\) and four-name assumptions of the three-chain section above. In particular \(D(P)=D(d)=D(g)\setminus\{d\}=A\), \(D(Q)=A\sqcup K\sqcup\{d\}\), \(U(d)\setminus\{Q,g\}\subseteq U(P)\), only \(d<Q,g\) among \(P,Q,d,g\), and three marks \(Y\) incomparable with those four, true after \(A\) and before \(U(P)\), with \(y_1\parallel K\) and \(K<y_2\). Allow arbitrary genuine interleaving of \(A,K\); no additional intermediary is required. **Only** assume \(\nu(P)\le9\), with no imposed right-window bound on \(Q,d,g\). Then one of the two fixed pairs \((P,y_2),(P,k_3)\) belongs to
+\[
+ [1/3+2/129,\ 2/3-2/129].
+\]
+The second choice uses the real last anchor \(k_3\), not a designated name pretending to be last in every order of a nonchain \(K\).
+
+The saturated budget at \(P\) again gives \(D(y_1)=D(P)=A,\ U(y_1)=U(P)\sqcup\{y_2,y_3\}\). Within the event \(P\prec y_2\) the exchange of \(P,y_1\) is a true involution. Since \(k_3<y_2\), it sends \(P\prec k_3\) to \(y_1\prec k_3,\ P\prec y_2\). Thus the latter intersection counts the exact original numerator for the new pair.
+
+Fix a true retained word with \(P,Q,d,g,y_1\) deleted. Let \(\ell\) be the number of \(K\)-labels after the last \(A\)-point. If \(\ell=0\), \(P\prec k_3\) is impossible and the original \(P\prec y_2\) fraction is \(1/2\) (uncut windows, \(m=4,j=2\)). Otherwise \(m=\ell+4,\ j=m-2=\ell+2\) is the common hole count before \(y_2\). Each of the \(\ell\) actual \(y_1\)-holes before \(k_3\) has the same \(P\prec y_2\) numerator \(P_e\), whereas the last \(y_1\)-hole has numerator \(P_l\). If \(R\) counts \(P\prec k_3\) and \(P_2\) counts \(P\prec y_2\), the involution just proved gives
+\[
+ R=\ell P_e,\qquad P_2=\ell P_e+P_l.
+\]
+There is no assumption of equal true weights between the early and last holes.
+
+**One extra common \(Q\)-column versus three that survive.** In the last \(y_1\)-hole \(Q\) can use common column \(v=j-1\); each early hole removes exactly that one additional column and still keeps \(v=j,j+1,j+2\). The channels with \(Q\) to the right are unchanged. For fixed \(Q\)-column \(v\), if \(g\) is right, per actual \(g\) right slot the \(P\prec y_2\) count is \(v(j+2)\) for \(v\le j\), and \(j(v+1)\) for \(v>j\). If \(g\) is common, set \(C_v=v(2m+3-v)/2,\ G_v=v(2j+3-v)/2\); its \(P\prec y_2\) count is
+\[
+ f(v)=
+ \begin{cases}
+ (j+2)C_v+G_v,&v\le j,\\
+ j(C_v+m+2),&v>j.
+ \end{cases}
+\]
+For \(v\le j\), both \(d,Q\) are before the mark and the \(G_v\) term counts the additional early \(g\) positions with real same-hole multiplicities. For \(v>j\) the extra \(d\)-early and \(g\)-early counts sum to \(j(m+2)\) while \(Q\) is late. In the common \(g\) case the three differences from the missing initial column are obtained from \(f(j)-f(j-1)=4j+10,\ f(j+1)-f(j)=-j(j+3)/2,\ f(j+2)-f(j+1)>0\); all three surviving columns are at least the initial one for \(j=3,4,5\). The two simple formulas for right \(g\) give the same comparison without a sign test. Accounting with their actual right-slot multiplicities proves \(0\le P_l-P_e\le P_e/3\), irrespective of the sizes of the right windows.
+
+Let \(W\) be the actual total completions and \(p=P_2/W\). Hence for \(\ell\ge1\),
+\[
+ \frac{\ell}{\ell+4/3}\,p\ \le\ R/W\ \le\ \frac{\ell}{\ell+1}\,p.
+\]
+On any such retained word, \(p\ge j/(m+3)\ge3/8\) by restoring \(P\) last (at least \(j\) early and at most \(m+3\) total actual places). Also \(p\le j/m\): this is the virtual uncut ratio, and the removed common \(Q\) columns have early \(P\)-fraction at least \(j/m\). For the common/common deletion this also follows from the earlier \(F_\kappa\) formula: \(F_\kappa(j)/F_\kappa(m)\ge j/m\) for \(\kappa\le4\), so the removed ratio is at least \((j+2+j/m)/(m+3)\ge j/m\). With \(g\) right the removed ratio is \((j+2)/(m+2)\). Thus the cutoff cannot increase the ratio.
+
+The upper bound on \(R/W\) is at most \(15/28\). For \(p>1/2\) the ratio \(p/(p-1/2)\) decreases as \(p\) increases, so the most demanding endpoint of the displayed affine lower estimate occurs at \(p=j/m\). The slopes for \(\ell=1,2,3\) there are \(18/7,12/5,30/13\). Consequently, including \(\ell=0\) and the trivial case \(p\le1/2\), we have
+\[
+  (30/13)(p-1/2)\le R/W\le15/28 .
+\]
+By original \(W\)-weighted recombination the same linear bounds apply to the complete probabilities. If \(p\le28/43=2/3-2/129\) the \(P/y_2\) pair works by its lower bound. Otherwise the new pair satisfies \(\Pr(P\prec k_3)>(30/13)(28/43-1/2)=15/43=1/3+2/129\), with upper bound \(15/28<28/43\).
+
+In the preceding true family with no uniform margin within the seven display names, \(p>2/3\) and the genuine \(\Pr(P\prec k_3)\) tends to \(4/9\); the new candidate supplies a uniform remedy in this chained scope even when the right windows diverge. Neither the fixed pair nor this tight constant is claimed here for an arbitrary nonchain choice of a named anchor. No catalogue or grade count is changed.
