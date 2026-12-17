@@ -139,3 +139,53 @@ Actual width-four D9 controls after the seven labels: \((13,159,415,991,2015)\) 
 |B|96/3|465|119|`01235467`|`[[1,1],[8,1],[10,1]]`|
 
 In numeric-sorted compact outer JSON array plus LF, typed-only / raw group / original-colex group SHA-256 are \(\mathtt{a01b5d07b804819b5d6d893ca22f5af2d67d1876646207a5f8f63f2b7f81cdf2}\) / \(\mathtt{83ca4892fefc45c72df638207316cab984edcdfa364c283fe536cd953b635c32}\) / \(\mathtt{dfbb08acde79d52c470c6f103a70c31c2c3ec3eae4b19fb736af696de526b510}\). Group records contain [tag, aliases]; the raw alias fields are phase/cid/r/full physical masks/literal as array/mode, with the last digest appending the original colex. The remaining 32 source rows of the same seven-mask prefix are not accepted here.
+
+## A six-head witness, with six sharp floors; native paper replacement for the nine B keys
+
+Take the true ideal \(H_6=(a,b,u,v,W,S)\) with complete masks \((0,0,1,1,3,5)\). Every outside point waits \(a\). The genuine first exterior point of a fixed whole exterior word either waits at least one of \(v,W,S\), or waits both \(b,u\). Assume D9. Choose **once in the whole poset** a true minimal point \(X\) in the exterior with \(X\parallel v\). Its complete predecessors lie in \(H_6\); the first-support alternatives and transitivity leave \(D(X)=7,19,23,37,39,55\). Fix a complete true word \(\tau\) after erasing \(H_6,X\). The fixed score
+\[
+Q=8\delta(ub)+\delta(vu)+3\delta(WS)
+\]
+has respective sharp totals **21, 189, 201, 216, 51, 114** in this order of witness masks, summed over **all** legal restorations of \(X\) and \(H_6\) into that same \(\tau\). No width or strict-minority assumption in the sign proof beyond these true gates and D9. The conclusion does not assert positivity for each exterior word before erasing \(X\).
+
+### Six-head calculation held at a fixed exterior word
+
+Write \((B,U,V,w,s)\) for the genuine cutoffs of \(b,u,v,W,S\); \(B\le w,\ U\le s,\ B,V\le5,\ U,w,s\le6\). In particular \(V=0\) or \(w=0\) or \(s=0\) or \(B=U=0\). Score on one labelled word is \(24[ub]+3[vu]+9[WS]-12\). Let \(F\) be the total and \(F_0=F(0,0,V,w,s)\). Split according to the early set of \(v,W,S\), and for the late ones allow all genuine tied positions:
+\[
+\begin{aligned}
+F_0={}&105+27w+69s+9V+9(Vs+\min(V,s))\\
+&+\sum_{1\le i\le w,\ 1\le j\le s}\bigl(60[i\le j]-12[i\ge j]+(15[i\le j]-12[i\ge j])(V+[i\le V]+[j\le V])\bigr).
+\end{aligned}
+\]
+The two weak inequalities include the two actual orders \(W,S\) at \(i=j\), not two probabilities. Both late with \(v\) early give bare prefix size 8 and scores 60 and \(-12\) in those directions; with all three late there are 3 bare early orders and the actual \(v\)-positions number \(V+[i\le V]+[j\le V]\). The remaining early/one-late constants follow by listing the six-head ideal before the first exterior.
+
+Adding an \(S\)-column \(j\ge3\) increases the sum: if \(w<j\) only positive terms occur, otherwise there are at least three positive orders and at most four negative ones. The constant and \(V\) coefficients are bounded below by \(69+3\cdot60-4\cdot12-4\cdot12\cdot2>0\) and \(9+3\cdot15-4\cdot12>0\). For \(s=0\) the formula is immediately positive. For \(s=1,2\), pair flipped \(i,j\) in \(w\le s\); for \(w>s\) the next \(W\)-column changes the sum by \(27-12\sum_{j\le s}(1+V+[w\le V]+[j\le V])\). It is nonnegative for \(V=0\), nonpositive for \(V>0\), hence only \(w=6\) needs checking in the latter case. The short values are \(291-51V\) at \(s=1\); 363 for \((s,V)=(2,1)\); \(441-84V\) at \(s=2,V\ge2\). Thus \(F_0\ge21\).
+
+If \(w=0\), only the late-\(u\), \(u\prec v\) contributions are negative and the exact subtraction from \(F_0\) is
+\[
+6\sum_{i\le\min(U,V)}\bigl((V-i+1)(s-i+1)+\min(V-i+1,s-i+1)\bigr).
+\]
+For each such \(i\), the two actual prefix orders with \(a,b,W\) early give that coefficient; the min term is the second same-hole order. Bounding the summand by \(s(V-i+2)\) gives \(F\ge105+(69-3V^2)s+9V+9\min(V,s)\ge21\). If \(V,s\ge1\), then \(F\ge189\) (at \(s=1\) exact lower \(177+12V\); at \(s\ge2,V\le4\) use the coarse bound; at \(V=5\) recover at least 84 from the slack in rows 2–5, treating omitted rows as zero). For \(U=0\) the bound is 201.
+
+For \(V=B=0\), the actual late-\(u\) extra is negative only for \(u\prec S\prec W\); its three bare early orders give
+\[
+G(U,w,s)=F_0(0,w,s)-27\sum_{j\le\min(w,s)}\min(j,U)(w-j+1).
+\]
+This is nonincreasing in \(U\), discretely concave in \(w\) (the forward difference is \(27+60(s-w+1)_+-12\min(w,s)-27\sum_{j\le\min(w,s)}\min(j,U)\)). Take \(U=s\) and \(w=0,5\) for \(w\le5\); \(w=0\) gives \(105+69s\), \(w=5\) gives \(240,174,99,69,138,360,729\) for \(s=0,\ldots,6\). At \(w=6\) the same row gives \(267,162,21,-102,-153,-78,177\). If \(B>0,U=0\), late \(b\) adds only positive words. If \(B,U>0\), then \(V=0\): fix real late \(b,W\) slots \(i\le k\) and bound the only negative order \(b\prec u\prec S\prec W\) by \(39+27s-9T(\min(s,k))\), with \(T(n)=n(n+1)/2\). It gives at least 12 at each slot and at least 39 for \(k\le5\); when \(w=6\) the first \(b\) hole provides \(5\cdot39+12>153+21\). Altogether \(F<21\) is possible only for \(B=V=0,w=6\), with \((U,s;F)=(2,3;6),(3,3;-102),(3,4;-72),(4,4;-153),(4,5;-24),(5,5;-78)\), by the \(U\)-difference of \(G\).
+
+### Restore the same true outside witness
+
+Let \(h_z\) be the cutoff in \(\tau\), and \(q\) the final actual hole of \(X\) (none of the remaining outside points precedes \(X\) in the poset). Restoring \(X\) at \(i=0,\ldots,q\) changes each actual head cutoff to \(\min(h_z,i)\) for \(z<X\), or to \(h_z+[i\le h_z]\) for \(z\parallel X\). Sum the **raw** \(F_i\) from these disjoint restorations. All subsequent bounds follow from the displayed \(F_0,G\) and true caps, not a new cutoff sign scan.
+
+| true support of \(X\) | protection of the dangerous \(F_i\) layers | sharp safe total when no such layer needs payment |
+|---:|---|---:|
+|7|\(w\) before restoration is at most 5; danger forces base \(w=5\) with \(b=v=0,u,s\ge2\). Positions 0,1,2 contribute at least 585,249,6; only \(i=3,4,5\) can owe, each at most 153, and 6 if present is safe.|21|
+|39| \(X\) waits \(u,S\) and misses \(W,v\). Danger forces base \(v=0,w=5,u\ge2,s\ge3\); positions 0,1,2 give 276,162,21, to pay \(102,153,153\) at 3,4,5, leaving 51.|51|
+|37| Same as 39; when dangerous its \(b\)-miss adds \(B'_0=1\) and at least \(6\cdot39\) from the true late-\(b\) first slot. When safe, first position has \(U'_0=S'_0=0\) and \(W'_0,V'_0,B'_0\ge1\), giving \(141+39+36\).|216|
+|19,23,55| \(X\) waits \(W\), so danger requires base \(w=6\), \(i\ge6\). Bounds \(q\le6,7,8\) respectively cap debt at one/two/three slots. The first two actual positions supply at least 114 and 222, slots 2–5 each at least 69; net at least 153 even for three debts. For 19/23 the net is at least 306. |189,201,114|
+
+For the last safe row use \(W'_0=0,\ V'_0,S'_0\ge1\) for 19/23 and \(U'_0=0\) in 23; 55 has \(U'_0=W'_0=S'_0=0,\ V'_0\ge1\). All mandatory early positions exist in each dangerous case because the actual index of the later debtor is legal. These bounds can be checked by substituting the actual \(i\)-cutoff via the formulas above; no equality of conditional word counts is needed.
+
+Six **true** attainments after \(H_6\): mask 7 followed by \(71,231,487,999,2031\) (\(Z=813\)); bare 19 (\(Z=90\)), 23 (\(79\)), 37 (\(80\)); 39 followed by \(11,139,395,907,1967\) (\(2735\)); bare 55 (\(51\)). The mask-39 example's six successive true \(X\) restorations have raw scores \(276,162,21,-102,-153,-153\); positivity holds only after the signed total \(51\) on the fixed remaining \(\tau\). The mask-19 equality need not have strict \(b\) minority. Allowing only \(v\), respectively only \(W\), to exceed D9 has true negative controls \((7,71,231,487,999,2023)\), respectively \((7,71,231,487,999,2031,4079)\), with sums \(-63,-120\). The independent 1,206/21,761 diagnostic vectors do not bear the proof.
+
+**Exact native bridge and grades.** Only the **nine B singleton rows** in the previous receipt: cid91/r4,r5,r6, cid92/r3,r4, cid93/r4, cid94/r4, cid95/r3, cid96/r3. Keep entire physical \(K_v\) and all exterior relations from that receipt. Choose \(X=R\), original raw6, a genuine minimal exterior of \(H_6\) with complete mask 7 and \(R\parallel v\). A first exterior point that does not wait \(v,W,S\) lies in the true \(K_v\); it is either this third roof root \(R\), or a true roof nonroot waiting \(b,u\), by the complete physical \(M>37\) preemption. Hence the six-head condition holds for every actual exterior word. Projecting the nine real reference orders to \(H_6\) gives the same true inverses \(ub,vu,WS\). The paper score differs from both the former B-envelope score and the literal original banks. Group raw+colex SHA-256 is \(\mathtt{aaf4981e278e879d0d6e37f30b06bed2c6476f0b14e7fbf2b00a5d8dc752fb65}\) under the preceding outer-array codec. This is **W4 nine F→P**: the B use of the common 2,396 vectors is retired, but the eight A rows remain F and the shared vector set stays live for them. No W5 or other 32-key change.
