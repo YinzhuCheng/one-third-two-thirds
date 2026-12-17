@@ -867,8 +867,59 @@ For exact reproduction use the original four comparison score on each head word 
 | Nonempty fixed coefficient records | 5 | 75 | 370 | 1,140 | 2,104 | 917 |
 | Lower bound for \(\mathcal A(T)+(5-k)\min(\mathcal B(T),0)\) | 635 | 324 | 40 | −120 | −127 | −40 |
 
-The **4,611** fixed coefficient records replace the 9,842-prefix payment scan, not the entire 68,627-block tail argument. Using the multiplicities \(\binom ck\), the payment bounds for \(c=0,\ldots,5\) are \(635,959,1323,1607,1564,780\). Thus \(A_9+aB_{8,9}\ge635\) whenever that signed cross term occurs; the exact 510-block budget-endpoint check has minimum 2174 and is a cross-check of the common bound. All other tail increments are already nonnegative by the separate coefficient signs above. The finite computation uses the exact prefix/slot recurrences, not the historical author verifier.
+The **4,611** fixed coefficient records initially replaced the 9,842-prefix payment scan, not the entire 68,627-block tail argument. The paper payment below now supersedes this coefficient dependency for the negative cross term; retain the numerical table here for replay only. Using the multiplicities \(\binom ck\), the payment bounds for \(c=0,\ldots,5\) are \(635,959,1323,1607,1564,780\). Thus \(A_9+aB_{8,9}\ge635\) whenever that signed cross term occurs; the exact 510-block budget-endpoint check has minimum 2174 and is a cross-check of the common bound. All other tail increments are already nonnegative by the separate coefficient signs above. The finite computation uses the exact prefix/slot recurrences, not the historical author verifier.
 
 **Actual failure of a smaller local grouping.** For L99 with \(E=(39)\) (one exterior label \(g\) whose complete head support is 39), take \(a=3\) and the projected true bottom word \(2,1,6,g,10,5\) after removing the moving labels \(3,4,7\) and the relevant tail labels \(8,9\). In the \(B_{8,9}\) cut, restoring just \(3,4,7\) gives 20 actual words of score \(-5\); the corresponding \(A_9\) cut permits the true \(8\) positions, giving 26 words of score 10. Thus even \(A_9+3B_{8,9}\) on that fixed bottom is \(-5\). On the same projection, allowing actual positions of label 5 gives four disjoint parts (before 6; between 6 and \(g\); between \(g\) and 10; after 10). Their \((A_9,B_{8,9})\) score sums are \((264,1),(67,-5),(34,-5),(10,-5)\), hence the original combined scores are **267, 52, 19, −5**. This is a genuine obstruction to paying each such bottom word separately, not a negative full \(G\) or a D9 counterexample. It records a real release that a later paper proof would need to account for.
 
 **Scope.** This option compresses the high-support tails of **116,878/243,748** existing words; **126,870** words are outside it. Positivity of \(G(E)\) still uses the existing finite prefix computation, and these new coefficient bounds still carry weight. The ten rows remain structured finite, external §12 remains **100P+15F = 115/148**, and no native D9 or unrestricted B.6 count is changed.
+
+#### Paper payment across the true positions of label 5
+
+For the 510 signed \(639\to767\) blocks above, the factor that remained to pay was \(A_9(E)+aB_{8,9}(E)\), multiplied by the positive repeat count \(b\) in the mixed-tail expression. In this subsection its positivity is proved on every genuine bottom-word group by allowing the real positions of head label 5. Thus the previous **4,611 fixed marked-subsequence coefficients** are no longer a proof dependency for that payment: they may still be used as an independent arithmetic check.
+
+Both \(A_9\) and \(B_{8,9}\) have 9 last; the latter additionally fixes 8 next to last. Let \(E\) omit 10 and use only gated supports in \([7]\), let \(c=|E|\le |D(10)|\le5\), and freeze a genuine bottom word \(\rho\) after deleting \(3,4,5,8,9\). Its length is \(n=5+c\); write \(h=n+a\). The D9 budget of 8 imposes \(c+a\le5\), hence \(h\le10\). We also distinguish the larger local domain \(c+a\le10\), giving \(h\le15\). Use the ordinary nominal gaps of \(\rho\), numbered by how many retained points have already appeared. If label 4's true cutoff is no later than label 3's, transpose 3 and 4 from each \(3\prec4\) recovery. Their common lower release is just 1 and the transposition remains in the true windows, with all actual 5/8/exterior placement data retained. If \(H\) is the number of true 8-slots after releasing \([5]\), and \(L\) of these slots are before 7, the paired contribution is \(H+a+6L\); unpaired \(4\prec3\) terms are positive. It remains to consider the strict opposite cutoff order.
+
+**A true three-window sum.** In this latter case \(\rho\) starts with \(12\) or \(21\). An exterior point before the second minimum would have to pass gate 13 and wait for both 3 and 4, making their cutoffs equal; the other retained head points wait for 1 and 2. With \(r=f_\rho(1)\in\{1,2\}\) the three true gap sets for \(3,4,5\) are
+\[
+ [r,u],\quad [r,v],\quad[2,w],\qquad 2\le u<v<P=f_\rho(7).
+\]
+The true \(w\le9\): length ten is possible only for \(c=5,D(10)=[4]\cup\{5\}\), so retained 10 already supplies a true cutoff for 5. Here \(f_\rho\) means the actual one-based rank on \(\rho\). For a fixed triple of gaps, \(j\) denotes their maximum and \(M\) the product of factorials of their same-gap occupancies. In the \(A_9\) count, 8 can be put in \(H=n+1-j\) actual positions, \(L=(P-j)_+\) before 7; in the \(B_{8,9}\) count, 8 is already fixed after 7. In the score \(G\), 9 follows both 8 and 10, hence the total for the triple is
+\[
+ 3ML+(H+a)\Psi,\qquad
+  \Psi=\begin{cases}
+   -M&g_3<g_4,\\
+   2M&g_3>g_4,\\
+   M/2&g_3=g_4 .
+  \end{cases}
+\]
+In particular the comparison is genuinely split in two when 3 and 4 share a gap. Reducing \(P\) to \(v+1\) can only lower the positive \(8\prec7\) contribution. Put \(C_j=h+1-j,\ f_j=3(v+1-j)_+\). After pairing 3,4 in their common window their per-unit contribution is \(P_+(j)=f_j+C_j/2\); the remaining \(g_4>u\) part contributes \(P_-(j)=f_j-C_j\).
+
+**Actual right endpoint, not a fictitious slot.** Let \(S(w)\) be the resulting lower-bound sum over all 5-slots through \(w\), let \(\delta_k\) be the contribution of the 5-slot \(k\) alone, and write \(\ell=u-r+1,\ t=v-u,\ R=h-u\). For \(2\le k\le u\) the common-window cumulative multiplicity through maximum \(j\ge k\) is \((j-r+2)(j-r+3)\). Shifting \(k\) later moves common-window weight towards smaller \(P_+\) and leaves the remaining part fixed, so \(\delta_k\) is nonincreasing there. For \(u<k\le v\), direct real-gap counting gives
+\[
+ \delta_k=\ell(\ell+1)P_+(k)+
+ \ell\left((k-u+1)P_-(k)+\sum_{j=k+1}^{v}P_-(j)\right),
+\]
+which is nonincreasing by the linear slopes of \(P_+,P_-\). At the join \(\delta_{u+1}-\delta_u=(t-2\ell-1)R-2t^2-(3\ell+7)t-\tfrac72(\ell+1)(\ell+2)<0\): if the coefficient of \(R\) is positive, then \(t\ge4\) and \(R\le13<2t+3\ell+7\). For \(k>v\), \(\delta_k=\psi C_k\), where \(\psi=\ell((\ell+1)/2-t)\). If \(\psi>0\), its integrality gives \(\psi\ge\ell/2\), \(\ell\ge2\), and \(\delta_v=3\ell(\ell+t+2)+(\psi-\ell)C_v>0\), using \(C_v\le13\). Hence \(S(w)\ge S(2)\). If \(\psi\le0\) and the **actual \(w<v\)**, first compare \(S(w)\) to \(S(2)\). If \(S(w)\ge S(2)\), take the left bound directly. Otherwise \(\delta_w<0\), since the slot contributions through \(v\) are nonincreasing and the sum after the first slot is negative. Only in this latter case may one extend the arithmetic endpoint to \(v\), as doing so lowers the sum. If \(w\ge v\) already, the later increments are nonpositive. This explicitly justifies using a right endpoint at or beyond \(v\), even when the true deadline for 5 did not reach \(v\).
+
+**The two endpoint inequalities.** At \(w=2\), lowering the common contribution to \(P_+(u)\) gives
+\[
+ S(2)\ \ge\ (\ell+1)\left[(\ell+2)\left(3(t+1)+\frac{R+1}2\right)+t(2t+1-R)\right].
+\]
+Relative to \(t=1\) the bracket increases by \((t-1)(2(t+1)+3\ell+7-R)\ge0\). The value at \(t=1\) is at least \(h+43\), since \(\ell\ge1,\ u\le\ell+1\). Equality can occur at \(r=u=w=2,\ v=3,P=4\), for example with the empty prefix in the tenth-mask-23 head on bottom word \((2,1,10,7,6)\).
+
+At the right endpoint \(W\ge v\) in the \(\psi\le0\) case, the coefficient of \(h\) is \((W+1)\psi\) for \(r=2\) and \((W+1)\psi+t-u-1\) for \(r=1\), both nonpositive. For the latter, if \(t>u+1\) then \(-\psi=u(t-(u+1)/2)>t-u-1\). Thus raise \(h\) to its bound 10 or 15 before extending the arithmetic endpoint to \(W=9\), which can only lower the result. For \(r=2\), summing the 5-weights gives \(X_j+Y_j/2,X_j-Y_j\) in the common and remaining parts, where
+\[
+ X_j=\tfrac32((v+1)(v+2)-j(j+1)),\qquad
+ Y_j=10h-35-\tfrac12j(j+1).
+\]
+These include the two extra 5-orders when its hole coincides with one of the two restored labels. Increasing the common cutoff from \(u-1\) to \(u\ge3\) changes the total by
+\[
+ vX_u+(3u-v-3)Y_u-t(t+1)\{u+(t+2)/3\}.
+\]
+If \(3u-v-3\ge0\), the first term already dominates the last one. Otherwise \(u=3,v=7,8,9\); the first minus the last is at least 530, and the negative middle term is at most \(3\cdot115\) in magnitude. Thus it is enough to take \(u=2\). The difference \(r=1\) minus \(r=2\) is nondecreasing in \(u\), since one newly shared hole replaces a negative weight by two positive ones. At \(u=2\), writing \(z=v-3\), the differences for \(h=10,15\) are \(103+18z+37\binom z2+7\binom z3\) and \(143-27z+37\binom z2+7\binom z3\), both positive over the permitted integers. Finally the \(r=u=2\) scores for \(h=10,15\) are respectively \(57+5z+35\binom z2+7\binom z3\) (minimum 57) and \(57-45z+35\binom z2+7\binom z3\) (minimum **2** at \(z=2\), by its successive differences). The right branch is therefore no worse than the left bound \(h+43\) in D9, and either branch gives at least 2 in the stated wider domain. No scan of real cutoff vectors carries these endpoints.
+
+**True original-word calibrations.** Use L127 with its frozen head and notation for consecutive exterior labels above. \(E=39^2,\ a=3,\ b=1\) has absolute exterior masks \((39,1063,3711,7807,15999,32511)\), width five D9, 89,055 original words and score 115,659. On the genuine projection \((1,2,6,g_1,g_2,10,7)\), the six actual 5-positions after \(2,6,g_1,g_2,10,7\) respectively contribute \(246,112,83,50,13,-20\) to \(A_9+3B_{8,9}\): the last is negative, but the complete projection pays it with total 484.
+
+At the relaxed boundary \(E=39^4,\ a=6\), the literal bottom \((2,1,6,g_1,g_2,7,g_3,g_4,10)\) gives \((r,u,v,w,P,n)=(2,2,5,9,6,9)\). There are 238 \(A_9\) words of score 122 and 50 \(B_{8,9}\) words of score \(-20\), giving exactly **2** when \(c+a=10\). With \(E=39^3,\ a=8\), remove \(g_4\) from that true bottom. The counts are 188 and 45, respectively, with scores \(142,-18\), hence **\(-2\)** when \(c+a=11\). This last local failure is not a full-tail failure: the complete pre-tail coefficients are \(12964,-768\), so \(12964+8(-768)=6820>0\), and the complete \(39^3\,639^8\,767\) order has 533,392 words of score 661,472. The two relaxed cases are not claimed inside the original D9 miss budget. These original counts and all endpoint inequalities were independently checked.
+
+**Dependency update only.** The paper payment replaces the preceding 4,611-coefficient use for the 510 negative mixed blocks; that coefficient proof remains available as a cross-check. The representation and nonnegative coefficient checks of the 68,627 eligible blocks, the old finite proof of \(G(E)>0\), and the other 126,870 normalized outer words are unchanged. This does not remove the whole outer-word kernel, nor change any of the ten row grades; external §12 remains **100P+15F=115/148**.
