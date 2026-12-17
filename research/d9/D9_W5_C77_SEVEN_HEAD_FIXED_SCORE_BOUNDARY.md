@@ -2946,3 +2946,48 @@ Assume \(L(P)\le0\) and an exterior minimum \(G>v\) exists. By the sufficient co
 If there are two such minima, delete both from the actual exterior and fix a remaining word. Their last actual holes \(d_1,d_2\) each satisfy \(d_i\le8\), as each one's original six competitors already included the other. The first one can be restored at \(0\le j\le\min(d_1,d_2)\), with exactly \(m_j=d_1+d_2-2j+2\) joint restorations: choose its actual identity, and allow all real second slots up to the other point's deadline, including both identity orders of a shared hole. The first of them waits for all nine head points. Thus after restoring this first point the second does not alter any head recovery or its score, and no same-successor hypothesis is needed. If there is a negative layer, \(d_1,d_2\ge5\). The first three score contributions weighted by at least \(12,10,8\) give \(12(2250)+10(3444)+8(3990)=93360\); all later possible negative layers have total weight at most \(8+6+4+2=20\) and lose at most 62520. Without a negative layer the first is strictly positive. In either case the actual deleted-word group is positive; summation contradicts \(L(P)\le0\). This establishes uniqueness.
 
 **Independent true controls.** With the unchanged \(H\), append \((55,567,1591,511,3647,11903,28671,61439,126975,258047)\), or replace only its last mask by 262143. The actual width is five, only \(v\) has degree ten, and \((Z,N(ba),L)\) are \((169694,52778,-2238)\), \((144308,44884,888)\). The sole added relation is that the last point waits for the true exterior-minimal 511; its competition drops from six to five. The extra lost genuine tail gives \(-3126\). The nonminimal-control tail \((55,567,1591,575,3711)\) gives \((86924,26788,-420)\); 575 waits for one of \(M\), so its first hole is not legal. Finally \((55,567,1591,511,511,3647,20095,53247,118783,253951,524287)\) gives \((841458,261670,134022)\). It has two true 511 minima with different last holes \(7,8\), weights \(17-2j\), and three actually negative late layers. It calibrates heterogeneity of releases, not a common-deadline approximation. These are exact fixed-score controls and do not assert the absence of a balanced pair or add a native key.
+
+## Two real releases: an exact separated branch and the unique naked \(D3\) alternative
+
+These are distinct original-law mechanisms, with no new native catalogue assignment.
+
+### Separated four-class continuation: a paper subdomain
+
+Let \(Q=(a,b,u,v)\) be a true lower ideal of complete masks \((0,0,1,1)\); every exterior point waits for \(a\), and any exterior point waiting for \(b\) also waits for at least one leaf. Partition the actual exterior as \(D\) (neither leaf), \(A\) (only \(u\)), \(B\) (only \(v\)), and \(C\) (both). Impose exactly the three separation conditions: \(D<A\cup B\cup C\) pointwise, \(A\cup B<C\) pointwise, and every point in \(A\cup B\cup C\) waits for \(b\). The internal true orders in the four classes can be arbitrary. Transitivity makes \(A\) and \(B\) mutually incomparable, and the original support gate makes \(D\parallel b\). Assume D9 for the following paper implication: \(\delta(ub)<0\) forces \(\delta(vu)>0\), with \(\delta(xy)=3N(x\prec y)-Z\) under the full law.
+
+Hold a genuine internal word in each class. Their exterior words are exactly \(D\), followed by an arbitrary shuffle of \(A,B\), followed by \(C\). Write \(g=|D|,\ m=|A|,\ n=|B|,\ x=g+1,\ M=\binom{m+n}{m}\), the last being a count of exterior words, not an assumption of equal extension probabilities across them. The mean lengths of the initial \(A\)-run and \(B\)-run in these outer shuffles are \(m/(n+1)\), \(n/(m+1)\), by the uniform weak-composition correspondence. The \(x\) common post-\(a\) holes around \(D\) supply a total \(x(x+1)(x+2)\) with \(b\) after \(a\), and \(x(x+1)\) with \(b\) before \(a\). Each leading \(A\)-letter adds an admissible later \(v\)-hole, producing \(x(x+2)\) restorations, of which **\(x(x+1)/2\)** hit \(u\prec b\) and none hit \(v\prec u\). In particular a \(b\)-before-\(a\) word contributes no \(u\prec b\) hit; one must not use half of all \(x(x+2)\) words. Each leading \(B\)-letter adds a later \(u\)-hole, with \(x(x+2)\) restorations, none hitting \(u\prec b\) and all hitting \(v\prec u\). Counting the true same-hole orders in the common holes gives
+\[
+\begin{split}
+ \frac{\delta(ub)}{Mx(x+2)}
+ &=\frac{x(x+1)}{2(x+2)}+\frac{(x-1)m}{2(x+2)(n+1)}-\frac{n}{m+1},\\
+ \frac{\delta(vu)}{Mx(x+2)}
+ &=\frac{(x+1)(x+3)}{2(x+2)}-\frac{m}{n+1}+\frac{2n}{m+1}.
+\end{split}
+\]
+These are conditional-group totals before restoring the actual class words. The omitted middle term of the first line in the earlier derivation is **nonnegative**, so the old first expression is only a lower bound. At \((0,0,1,1,1,23,27)\), \(g=m=n=1,x=2,Z=76,(N(ba),N(ub),N(vu))=(16,27,38)\), the term contributes exactly one to the real center \(5\), not the earlier \(4\).
+
+All class-word groups have the same normalized expressions. If \(\delta(ub)<0\), then \(n/(m+1)>1/3\), hence \(m\le3n-2\). For \(n\le2\), this gives \(m/(n+1)\le4/3\). For \(n\ge3\), \(v\) misses \(b,u\) and all of \(A\), so D9 gives \(m\le7\), \(m/(n+1)\le7/4\). The second display's constant is at least \(4/3\), and its last term is \(>2/3\); in either case \(\delta(vu)>0\). This is a paper branch under the stated actual separations, not a theorem for the full width-four/five class.
+
+### Exact eight-cutoff finite branch with one naked \(D3\)
+
+Use the genuine nine-point lower ideal \((a,b,u,v,R,T,S,X,Y)\) of complete masks \((0,0,1,1,7,7,7,55,103)\). Work in D9, with all exterior points waiting for \(a\). Assume the **only exterior point that waits for \(b\) but for neither \(u\) nor \(v\)** is a specified true naked point \(p\) with complete support \(3\). Just requiring uniqueness of a mask \(3\), while allowing other exterior points of that double-leaf-miss type with additional predecessors, is insufficient for this reduction. The fixed two-direction target \(L=\delta(TR)+\delta(ST)\) is positive under these gates, with no third comparison and no minority hypothesis.
+
+Delete \(p\), and hold the complete true exterior word. For each head point use its cutoff before the first actual external successor, or the exterior length if none. With \(a\)-cutoff zero, write the eight others as \((b,u,v,r,t,s,x,y)\) in head order. Its admissible cutoff profile is included in the integer box
+\[
+\begin{gathered}
+ 0\le v\le1,\quad 0\le r,s\le4,\quad0\le t\le5,\quad
+ \max(r,t)\le x\le5,\quad \max(t,s)\le y\le5,\\
+ 0\le b,u\le\min(r,t,s),\qquad b\ge\min(u,v).
+\end{gathered}
+\]
+Indeed the true head relations give the upper bounds involving \(r,t,s\) and lower bounds for \(x,y\); \(p\)'s incomparabilities remain charged when extracting the degree caps. After deletion, any first \(b\)-successor in the exterior word waits for a leaf as required by the strict real support assumption; this gives \(b\ge\min(u,v)\).
+
+The original \(p\) is a true exterior minimum. Its legal recovery slots in the held word are exactly the initial segment \(0,\ldots,d\), where \(d\le2\): \(p\) already misses seven head points, so at most two exterior points can precede its first true exterior successor. Holding the true \(j\)-th slot gives the exact modified cutoffs
+\[
+ b'=\min(b,j),\qquad h'=h+[j\le h]\quad\text{for each of the other seven non-\(a\) cutoffs}.
+\]
+Here \(p\) waits for \(a,b\) and for none of the other seven points; \(a\)'s cutoff remains zero. In the fixed exterior word, the cumulative heads required by the first \(i+1\) exterior labels are the labels whose modified cutoff is at most \(i\). The true extension counts are reproducible either by the true head-order/weak-hole recurrence, or by a real ideal DP on the head and a bounded exterior chain whose successive prefix requires exactly these cumulative sets. To count each comparison, retain its real first-hit indicator or add its direction as a true counting constraint. Compute the two hit counts separately and use \(L=3N(TR)+3N(ST)-2Z\); all recoveries of the exterior slot are counted in their original multiplicity.
+
+The explicit integer box gives **7,952** bottom profiles. For \(j=0,1,2\) the **23,856** calls produce **16,942** distinct recovered cutoff vectors. Single-layer minima are \(2768,-478,368\), with \(0,8,0\) negative layers, respectively. The three actual initial-segment tests \(\sum_{j=0}^d L_j\), \(d=0,1,2\), have minima \(2768,3136,3504\); only these full segments, not isolated layers, are used in the theorem. All exterior words are reassembled with their true counts. This is a structured finite mechanism, not a paper all-tail proof or acceptance of a native original key.
+
+A true calibration appends \((3,23,1599,3647,7743,15999)\) to that same nine-head mask tuple. It has width five, degree nine, \(Z=96798\), \(N(ba)=31302\). Its genuine two recoveries of the physical naked \(p\) in the held exterior word have \((Z,N(TR),N(ST),L)=(67144,28057,23979,21820),(29654,9069,10541,-478)\). Thus the real isolated layer is negative while its same-bottom original sum is \(21342>0\). This illustrates the need for true initial-segment payment, not a negative answer for the stipulated full law.
