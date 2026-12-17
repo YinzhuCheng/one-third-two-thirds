@@ -193,3 +193,56 @@ This counts each bank once. In the five retained rooms the bound for \(b=3\) imp
 ### Independent audit
 
 Independent audit passed the inherited genuine named decomposition and the full symbolic bounds without replaying the old cutoff table. In particular the \(u=1\) arrow sum for \(j=2,r=2\) must count the \(i=2\) order: use \(33+10q\), **not** \(22+5q\), as in the corrected display above. The polynomial sign argument has room for this larger value. Only this native r2 is targeted; this provides no ambient width denominator by itself.
+
+## Joint r2/r3 original prices: first bare 9, then first true wait for 6 in position two or three
+
+**Separate structural-finite mechanism.** The literal r2 paper proof above retains its scope and grade. This result gives the two original prices together on a true exterior subdomain of one common head. It adds no native key; both zero-based `#353` (one-based cid354) references r2 and r3 were already paper within the accepted common-\(b\)-predecessor double-root family in [width four](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9e7a665e4239b3e2280194778d312a82f55e341bf/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L259-L265) and [width five](https://github.com/YinzhuCheng/one-third-two-thirds/blob/703768ee494c4e0ce8ed11801bd35504e72c77fa/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L282-L286). This is not the one-based/zero-based neighbouring head #354.
+
+Use the literal physical true ideal \((0,0,1,1,3,7,23,39,55)\) in a D9 poset and fix an entire real exterior word. Its first label has complete support **exactly 9**. The actual \((k+1)\)-st exterior label, \(k=1\) or \(2\), is the first truly waiting for real 6 and itself still omits 7 and 8. It can come after an independent label that waited for 7 or 8: the restriction is on that actual label, not the cumulative first \((k+1)\) supports. In this setting the genuine scores on the full set of restorations are
+\[
+ Q_2=9N(43)+6N(86)+15N(78)-10N,\qquad
+ Q_3=3N(43)+6N(76)+3N(68)-4N .
+\]
+Here \(N(ij)\) counts \(i\) before \(j\) in this **same** complete exterior word's real restorations, and \(N\) is their total. No global strict-minority condition is needed.
+
+### Exact joint recovery at the true 6 cutoff
+
+Let \(h_i\) denote the actual last legal exterior hole of core name \(i\), hole 0 being before the first exterior point. Then \(h_6=k\), \(h_0=h_3=0\), and the other cutoffs are positive. True ancestors give \(h_1\le\min(h_4,h_5)\), \(h_2\le\min(k,h_5)\), \(h_4\le\min(k,h_8)\), \(h_5\le\min(h_7,h_8)\); the actual D9 budgets give \(h_7\le5,h_8\le6\). When \(k=1\), both \(h_7,h_8\ge2\). When \(k=2\), either may be 1 or at least 3, but not 2.
+
+Just before the real \((k+1)\)-st exterior point the core already includes \(B=\{0,1,2,3,4,6\}\). The additional earlier set \(J\) is precisely one of \(\varnothing,\{5\},\{5,7\},\{5,8\},\{5,7,8\}\). Write \(Z_J\) for its true prefix count and \(P_J\) for its two signed original subtotals, reserving only the \(15[7\prec8]\) term when both roofs are late. Put \(\alpha=(h_5-k)_+,\ \beta=(h_7-k)_+,\ \gamma=(h_8-k)_+\). With \(M(b,c)=bc+\min(b,c)\), \(C(b,c)=\sum_{j=1}^c\min(j,b)\), the full exact reinstatement is
+\[
+\begin{aligned}
+ (Q_2,Q_3)={}&P_{578}+\beta P_{58}+\gamma P_{57}+M(\beta,\gamma)P_5+
+ (15Z_5 C(\beta,\gamma),0)\\
+ &+\sum_{i=0}^{\alpha-1}\bigl(M(\beta-i,\gamma-i)P_\varnothing
+ +(15Z_\varnothing C(\beta-i,\gamma-i),0)\bigr).
+\end{aligned}\tag{1}
+\]
+The last line specifies the actual hole of late 5: start at \(i=0\) because an actual order with the roofs after 5 in its same hole is legal. The two allowed same-hole orders of 7 and 8 enter \(M\); only the one hitting \(7\prec8\) enters \(C\). The prefix classes and 5 holes are mutually disjoint.
+
+### Fixed finite arithmetic and attained minima
+
+To reconstruct the prefix values read only \((h_1,h_2,h_4,\min(h_5,k+1),\min(h_7,k+1),\min(h_8,k+1))\). There are 2 applicable truncated inputs at \(k=1\) and 18 at \(k=2\). For a fixed \(J\), start with the empty true core ideal and no exterior label emitted. At state \((I,j)\), append a real \(i\in(B\cup J)\setminus I\) only if its true ancestors are all in \(I\) and \(j\le h_i\); append the next true exterior label only if \(j<k\) and the current ideal contains all labels whose actual cutoff is at most \(j\). Reject \(J\) if it omits any actual label whose cutoff is at most \(k\). At \((B\cup J,k)\) count the two original inverse-score contributions, adding the determined early/late hits \(6\prec8\) when 8 is late and \(7\prec8\) when 7 alone is early. Use each of the constant terms \(-10,-4\) exactly once per prefix.
+
+For \(Q_2\), the prefix arithmetic for each potentially late doubly restored pair gives \(D\le0\) and \(D+15Z\ge0\), where \(D\) is its first signed component and \(Z\) its count. This makes \(D M(b,c)+15Z C(b,c)\) discretely concave in \(b\): away from the tie use the definition of \(C\), and at the tie control the lost extra same-hole coefficient by \(D+15Z\ge0\). The increment in \(c\) is \(b(D+15Z)\) for \(c\ge b\), and at least \((6-k)D+30Z\) for \(1\le c<b\). Deducting the possible negative increments from the early-7 coefficient gives a net \(c\)-direction margin at least 2,615 or 6,555 for \(k=1,2\). For \(Q_3\) the \(b\)-increment is nonpositive, and \(\Delta_c M\le b+1\) gives net \(c\)-direction margins at least 1,718 or 2,931. A roof forced early has corresponding late-hole number 0, not a direction to vary. Otherwise its late-hole minimum is \(\max(1,\alpha)\), and 7,8 have maxima \(5-k,6-k\), respectively. Thus test \(\beta\) at its two ends and \(\gamma\) only at its true minimum, for the allowed \(\alpha\)'s. These are **9 plus 51 joint endpoints**, not 60 new keys.
+
+| True wait position | Group | Joint endpoints | Minimum \(Q_2\) | Minimum \(Q_3\) |
+|---|---|---:|---|---|
+| second | \(\alpha=0,1,2,3,4\) respectively | \(2,2,2,2,1\) | \(1538,208,3019,11017,25638\) | \(3734,3724,5512,7294,9072\) |
+| third | \((h_1,h_2,h_4)=111\) | 13 | 4016 | 1994 |
+| third | \(112\) | 10 | 4243 | 8410 |
+| third | \(121\) | 7 | 6136 | 8278 |
+| third | \(122\) | 7 | 2409 | 8160 |
+| third | \(212\) | 7 | 3742 | 8332 |
+| third | \(222\) | 7 | 1440 | 8004 |
+
+These minima show **\((Q_2,Q_3)\ge(208,3724)\)** at second-position first wait and **\((1440,1994)\)** at third-position first wait, componentwise. The signs of the fixed prefix/endpoint kernel and the true calibrations were independently reconstructed. Calibration table (absolute full exterior masks, fixed exterior word \(9,10,\ldots\)):
+
+| Exterior masks | True degree | \(N\) | \(N(43),N(86),N(78),N(76),N(68)\) | \((Q_2,Q_3)\) |
+|---|---:|---:|---|---|
+| \((9,607,1919,3967,8063)\) | 9 | 6389 | \(2531,1704,2073,1272,4685\) | \((208,3724)\) |
+| \((9,521,1631)\) | **7** | 11656 | \(3436,3468,6264,4016,8188\) | \((29132,12344)\) |
+| \((9,521,1631,3967,8063)\) | 9 | 16272 | \(4704,4644,6264,4016,11628\) | \((1440,8004)\) |
+| \((9,831,607,3967,8063)\) | 9 | 5473 | \(2176,2937,1436,1625,2536\) | \((4016,1994)\) |
+
+All four models are true width four. The short second row has \(N(ba)=3398\) and actual degree seven, not nine. In the last row exterior labels 10 and 11 are genuinely incomparable; the stated exterior word is legal and taking the other order is not part of that calibration score. In this row an actual second exterior point waits for 8, although the third (the first one to wait for 6) still omits 8. This explains why the scope cannot be described by a cumulative omission at the third point. The finite kernel remains load-bearing for this mechanism result; no directory percentage or grade is changed.
