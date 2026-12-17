@@ -2326,3 +2326,102 @@ The three early orders have identical slot rules. If \(b=0\), \(M(a,h)\le2ah\); 
 The whole net is therefore at least \(203h\). This uses the corrected real split, not a formula assigning the original \(j\) and an extra \(+2\) to both hypothetical halves. It leaves both first-gate lower bounds intact.
 
 Sharp actual models are \(H_A+(63,191,447,959,1983)\) for \(P_0\), with \(N=321,N(ba)=100\), centers \((U,V,T,Y,W)=(-27,-18,69,60,-99)\); and \(H_A+(23,159,447,959,1983)\) for \(P_+\), with \(N=825,N(ba)=273\), centers \((-147,-114,525,-360,21)\). The tails are true chains and both are width-four D9. These certify the bounds 9 and 57 without assigning a source key. The mixed-gate finite classes above stay separate and retain their own dependencies.
+
+## Two actual exterior minima: sharp competitor capacity for the three original directions
+
+Keep the true \(H_A=(a,b,u,v,C,F,G)\) with masks \((0,0,1,1,3,7,5)\) and exactly two genuine exterior minima \(p,q\), with respective complete masks **23, 15**: both wait \(a,b,u\); \(p\) waits \(C\) and misses \(v\), whereas \(q\) waits \(v\) and misses \(C\). The preceding mixed ordinary gate follows here by transitivity. Add complete D9 for the capacity-two certificate, not for the capacity-one paper result. Put \(U=\delta(ub),V=\delta(vu),T=\delta(Cv)\). Of the remaining actual exterior points, \(A\) waits \(p\) only, \(B\) waits \(q\) only, and \(J\) waits both; \(m=|B|\). The two private branches are truly incomparable across branches. Keep the entire real poset and its multiplicities.
+
+- If \(m\le1\), then \(V+T\ge29\) in each group obtained by deleting \(p,q\) and fixing the whole true remainder. This is sharp and paper. In fact this part uses neither an incomparability bound nor a width or strict-minority requirement. \(V+T\) can be negative already at \(m=2\).
+- If \(m\le2\), **whole-law** \(U,V<0\) forces \(T>0\), without strict minority. This separately uses **460 short structured-finite inputs**, not the preceding mixed-gate kernel.
+- At \(m=3\) the conditional conclusion fails in complete D9 models of widths four and five, even with strict \(b\) minority. This rejects the three-direction exit, not existence of a balanced pair.
+
+### The two exact restores and the paper bound
+
+Fix a lawful complete \(\tau\) after deleting \(p,q\). Write \(x,y\) for the true \(\tau\)-cutoffs of \(F,G\). For the finite D9 part, \(x\le4,y\le3\): \(F,G\) already miss three/four head labels and both miss \(p,q\). An initial run of \(A\) of length \(k>0\) allows \(q\) to be inserted after \(j=1,\ldots,k\) of those points; an initial run of \(B\) of length \(-k>0\) does the same for \(p\). For empty \(\tau\) or initial \(J\), put \(k=0\). In every case restore \(pq\tau\) and \(qp\tau\) once each as well. In a \(j\)-th delayed restore use
+\[
+ X_j=x+1+[j\le x],\quad Y_j=y+1+[j\le y],\quad \ell_j=1+\min(j,r),
+\]
+where \(r\) is the actual deadline in \(\tau\) of \(v\) when \(q\) is delayed, and of \(C\) when \(p\) is delayed. The two early restores use \((X,Y,\ell)=(x+2,y+2,1)\). These are actual split holes, not equal weights on cutoff shapes.
+
+For lengths \(i,j\), write \(M(i,j)=ij+\min(i,j)\); write \(L(\ell,X,Y)=d_1(d_2+1)(d_3+2)\) after sorting the three lengths \(d_1\le d_2\le d_3\). These are the two/three-label actual restoration counts, with both same-hole orders when legal. Set \(S_0=1+6X+10Y+12M(X,Y)\). The two \(V+T\) values are
+\[
+\begin{aligned}
+ L_v&=S_0+24\ell+9M(\ell,X)+8M(\ell,Y)+5L(\ell,X,Y),\\
+ L_C&=S_0-39\ell-15M(\ell,X)-10M(\ell,Y)-4L(\ell,X,Y).
+\end{aligned}
+\]
+They follow by charging the real early \(a,b,u,v,C,F,G\) orders once for each true late-label set: the base coefficients for \(\varnothing,F,G,FG\) are \(1,6,10,12\); the four coefficients after adding \(v\) are \(24,9,8,5\), and after adding \(C\) are \(-39,-15,-10,-4\). For example, \(v\) alone late gives 24 early words each scoring \(+1\), while \(C\) alone late gives 33 early words with respective \(V,T\) totals \(-6,-33\). The paired early sum is \(-21+6X+18Y+24M(X,Y)+(a_0+1)(b_0+2)\), with \(a_0=\min(X,Y),b_0=\max(X,Y)\), hence at least 183. All added \(L_v\) values are positive. If one \(B\) point precedes delayed \(p\), there is only one \(L_C\) debt, with lengths \(X-[X=2],Y-[Y=2]\) and \(\ell\le2\). At \(\ell=2\) the combined lower bounds in the four regions \(X=Y=2,\ X=2<Y,\ Y=2<X,\ X,Y\ge3\) are respectively \(39,\ 59Y-103,\ 33X-70,\ 29XY+22a_0-7b_0-18X+8Y-162\). The last increases in each order region and is at least 114. No upper bound on \(X,Y\) was used in any of the four comparisons, so this proves 29 even without the D9 caps. The complete tail \((23,15,335)\) has three true outer orders with respective \((N_E,V_E+T_E)=(639,294),(726,-54),(710,-211)\), hence equality; appending \(847\) gives \(m=2,N=3399,V+T=-321,U=228\).
+
+### Reconstructing the separate capacity-two certificate
+
+For each restore take the vector
+\[
+(8+3X-7Y-6M,\ -28+2Y+9M,\ 29+6X+8Y+3M),\qquad M=M(X,Y).
+\]
+For the \(v\)-late option add \((-2m_Y-2n,-H,2H)\), with \(m_X=M(\ell,X),m_Y=M(\ell,Y),n=L(\ell,X,Y)\) and \(H=24\ell+9m_X+8m_Y+5n\). For the \(C\)-late option add
+\[
+(12\ell+9m_X+m_Y+n,\ -6\ell+m_Y+4n,\ -33\ell-15m_X-11m_Y-8n).
+\]
+Sum the two initial vectors (including respective options) and the actual \(k\)-branch's \(j\)-vectors. The input box is \(k=-2,\ldots,5\), \(x=0,\ldots,4\), \(y=0,\ldots,3\), and \(r=0,\ldots,\min(k,3)\) for \(k\ge0\), or \(r=0,\ldots,-k\) otherwise. The late-minimum degree budget gives \(k\le5\); the actual \(v\) budget gives the bound 3. This is \(20(3+2+1+2+3+4+4+4)=460\) inputs, with 2,305,791 restored words summed over the finite audit (not distinct actual posets). Pricing is chosen once by the full poset's \(|A|\), not per \(\tau\).
+
+- For \(|A|=0\), \(5U+5V+2T\) on \(k=-2,-1,0\) has minima \(75,63,36\).
+- For \(|A|=1\), use \(2U+2V+T\). Only \(k=-2\) can owe; by \(y=0,1,2,3\) the lower bounds are \((-6,-9,-12,-4)\). Remove the sole \(A\) point and hold the true remainder. If its first two points are the two \(B\)'s, restoring \(A\) at positions 0,1 gives \(k=1,-1\), with at most seven subsequent debt positions (fewer if the \(A\) point misses \(v\) or \(G\)). The \(k=-1\) row is \((36,44,58,72)\), the \(k=1\) row \((30,11,13,15)\), and its \(r=0\) minimum is 42. With first \(B\) waiting \(G\), the reserve is \(11+36-7\cdot6=5\). With only the second waiting \(G\), the two bounds are \(30+44-7\cdot9=11\) and \(11+44-6\cdot9=1\). With neither waiting, the four bounds are \(42+44-7\cdot12=2,\ 30+44-6\cdot12=2,\ 42+58-6\cdot12=28,\ 11+58-5\cdot12=9\). Other remainders incur no debt.
+- For \(|A|\ge2\), use \(18U+20V+11T\). Hold the \(A\) branch's true internal order and delete its first two real points. For each held remainder beginning with two \(B\)'s, the exact available holes form \(0\le i\le L_1,\ i\le j\le L_2,\ 2\le L_1\le L_2\le8\), where \(L_1\) is the lesser of the first point's own true last slot and \(L_2\); the points need not have nested true successor sets. Here the bounds allow for the first shared successor and do not identify the two same-hole real orders. The types \((0,0),(0,j\ge1),(1,j\ge1),(2\le i\le j)\) give \(k=2,1,-1,-2\). The finite rows give \(1107\) for the first, \(996\) for the second. If the first \(B\) does not wait \(G\), the third pays at least 544 and each fourth debt is at most 474; otherwise use 402 and 408. The respective concave lower bounds \(1107+(996+544)L_2-474\binom{L_2}{2}\), \(1107+(996+402)L_2-408\binom{L_2}{2}\) have integer end minima 155 and 867. These payments use no other remainder.
+
+This yields one positive price on the original whole law; its coefficients are all positive, so whole-law \(U,V<0\) then force \(T>0\). A fixed nonnegative triple independent of \(|A|\) is impossible even with strict minority: on tails \((23,15,183,759,1783,3839,7935)\), \((23,15,303,815)\), \((23,15,367,1023,2047,367,4095)\), the true triples are \((-468,-1368,3351),(-36,243,-426),(186,-39,-198)\); combining with weights \(5,31,18\) makes every component negative. This is an obstruction to one universal weight vector, not a single counterexample to the conditional statement.
+
+### Two genuine capacity-three stopping lines
+
+Append to \(H_A\) the common first tail \((23,15,183,303,367,367,1535)\), then append either \((8191,8191,8191)\) (wide four) or \((8191,8191,8191,8191,32767,49151)\) (wide five). Both are D9, and the real private \(q\)-branch has three points. Whole-law \((N,\delta(ba),U,V,T)\) are
+\[
+(1829280,-207876,-768,-732,-336),\qquad
+(52232928,-5935416,-25440,-9096,-23136).
+\]
+In both, changing only real mask 1535 to 2047 adds the true wait \(9<13\) (physical zero-based labels), preserves \(m=3\) and \(\delta(ba),U,V<0\), and flips \(T\) to \(31296,925824\), respectively. The added edge joins the unique \(p\)-private point to a real common successor. Thus the competition capacity by itself does not control the sign at three: the common successor's true control of both branches matters. No source keys or grades change.
+
+## The same two minima with saturated common successors: a separate paper price
+
+Use the same true nine-point prefix \((0,0,1,1,3,7,5,23,15)\) and the real private branches \(A,B\) and common part \(J\) above. Put \(n=|A|,m=|B|\). The fixed price now is \(K=5U+5V+2T\), not the capacity-one price \(V+T\) or a rule that changes weights on individual outer orders. Under D9 there are two **paper** statements:
+- If \(n=0\), every true complete \(\tau\) after deleting \(p,q\) gives \(K_\tau\ge36\), sharp. The same bound applies to an individual \(\tau\) starting on the right branch or in \(J\) even when the left branch exists.
+- If \(n=1\), with unique left point \(z\), \(G<z\), and all true minimal points of \(J\) waiting for \(z\) and the **entire** right branch, then for \(m=3,4,5\) the lower bounds for each fixed pair of internal right/common orders are respectively \(15,69,105\), all sharp. These are not bounds on each individual exterior order.
+
+Here there is no width or strict-minority hypothesis. For left count zero the reasoning uses only the explicit cap of five on the right initial segment and the actual \(C\) truncation stated below. For left count one with \(m=3,4\) the proof needs no degree cap, since the relevant initial segments have length at most four; for \(m=5\) retaining at least one true right successor of \(C\) suffices for the sharp bound.
+
+### Shared real hole counts and the right-side initial segment
+
+Use \(M,L\) and the actual restore lengths from the preceding section, including \(\ell_j=1+\min(j,r_v)\) or \(1+\min(j,r_C)\), not just the apparent first hole. Let \(B_0=-42+27X-9Y+21M(X,Y)\). The two precise \(K\)-values are
+\[
+\begin{aligned}
+ K_v&=B_0-24\ell-9M(\ell,X)-18M(\ell,Y)-15L(\ell,X,Y),\\
+ K_C&=B_0-36\ell+15M(\ell,X)-12M(\ell,Y)+9L(\ell,X,Y).
+\end{aligned}
+\]
+These follow from the same fixed actual early-head order computation, now applying \(15N(ub)+15N(vu)+6N(Cv)-12N\). The early-only, \(F\)-late, \(G\)-late and \(FG\)-late coefficients are \((-42,27,-9,21)\); with late \(v\) add \((-24,-9,-18,-15)\), with late \(C\) add \((-36,15,-12,9)\), respectively, for each of those four cases. These are 12 fixed order counts, not a grid of cutoffs.
+
+The two initial genuine \(p,q\) orders give the sum
+\[
+ S=-180+60X-48Y+36XY+30\min(X,Y)-6\max(X,Y)\ \ge36
+\]
+at \(X=x+2,Y=y+2\ge2\). The inequality follows by monotonicity in both order regions; the two initial values at \(X=Y=2\) are \(-165,201\), so omitting one ordering is invalid. \(K_C\) increases in \(X\); at \(X=1\) it is \(39+21Y-12\ell-3\ell Y-3\min(\ell,Y)\), increasing in \(Y\) while \(\ell\le5\). Thus it is at least \(57-15\ell\). Since \(C\) already misses \(u,v,F,G,q\), its D9 budget gives \(r_C\le4\). For a right-branch start of length \(i\le5\), the \(j\)-th delayed \(p\) incurs no less than \(42-15\min(j,4)\). Here \(i\le5\) under D9 since \(p\) already misses \(v,F,G,q\). The exact initial-segment accumulation of these bounds, including the initial 36, is
+\[
+ i=0,1,2,3,4,5:\qquad 36,\ 63,\ 75,\ 72,\ 54,\ 36.
+\]
+For \(i\le4\) the argument only requires \(\ell_j\le1+j\); no degree input is needed. For \(i=5\), a right successor of \(C\) suffices for \(r_C\le4\) in that right-first order. If the latter condition is omitted, the formula for \(K_C(1,Y,6)\) still gives increment at least zero in \(Y\); the last layer bound becomes \(-33\), leaving \(21\) at five (the aligned \(m=5\) bound below becomes 90). The complete bare nine-head gives \((N,N(ba),U,V,T)=(1146,348,-48,-30,213)\), \(K=36\); appending \((367,879,1903,3951,8063)\) gives \((4116,1140,438,72,-1257)\), also 36, with all five actual delayed terms at the stated bounds.
+
+### One left point and true equal waiting
+
+If every actual minimal \(J\)-point waits for \(z\) and the entire right branch, all \(J\)-points do. Hold each true internal right and common word fixed. There are exactly \(m+1\) true complete \(\tau_i\), where \(z\) follows the first \(i\) right points, and each keeps its own actual deadlines. For \(i\ge1\) the preceding positive bounds are \(63,75,72,54,36\). At \(i=0\), \(G<z\) forces \(y=0\); only \(p,z,q,\ldots\) is added to the two initial orders. The latter give \(36+126x\). With \(X'=x+1+[x\ge1]\), \(Y'=1\), \(\ell'\le2\), the extra contribution is at least
+\[
+ K_v(X',1,2)=-192-15X'-24\min(2,X').
+\]
+The net is \(-195\) at \(x=0\), and for \(x\ge1\) is at least \(111x-234\ge-123\). The right groups therefore pay a single left-first group within the same actual internal orders, giving \(15,69,105\). A common successor completing only some of the branch waiters need not preserve those exact layer multiplicities.
+
+The following complete true tails after the nine-head are sharp, with widths four and respective maximum degrees \(8,9,9\). The final slot of the third right tail uses real mask \(15743\), including its wait for \(C\).
+
+| \(m\) | full appended masks | \(N,N(ba),N(ub),N(vu),N(Cv)\) | \(K\) |
+|---:|---|---|---:|
+|3|\((247,367,1391,3439,8191)\)|\(8028,2346,2742,2621,2651\)|15|
+|4|\((247,367,1391,3439,7535,16383)\)|\(11460,3306,3990,3781,3504\)|69|
+|5|\((247,367,1391,3439,7535,15743,32767)\)|\(15576,4446,5508,5177,4457\)|105|
+
+In the \(m=3\) example, using terminal mask 2047 or 4095 instead of 8191 gives \(K=-174,-42\), respectively. The original words removed by the two successive true edges \(11<13,12<13\) contribute \(-132,-57\), so these edges boost the full price. In a different true tail \((151,367,1407,3455,7679)\), adding \(9<13\) by changing 7679 to 8191 instead removes \(+117\) and changes \(K=39\) to \(-78\); the final model has maximum degree **7**, not 8. The latter example has equal waiting at the end but the left label no longer waits for \(G\) and its \(F\)-incidence also differs from the first family. This shows failure of the enlarged domain, not a single-edge deletion experiment on \(G<z\). These controls prevent an unqualified monotonicity claim for adding common-successor edges. No cutoff grid is needed for either paper bound here, and no catalogue grade changes.
