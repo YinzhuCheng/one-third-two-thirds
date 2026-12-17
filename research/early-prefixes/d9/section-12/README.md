@@ -1,7 +1,7 @@
 
 # Early Prefixes §12 under D9: a rank-window replacement and a separate tail inequality
 
-This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 95 of 148 original certificate rows, 91 paper and 4 structured finite** ([L8 in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance), [L6 in §13](#13-l6-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) and [§14 below](#14-l144-five-marks-disjoint-support-classes-and-signed-tail-directions) give the L144 six- and five-mark dependency replacements, without a row-grade change.
+This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 95 of 148 original certificate rows, 91 paper and 4 structured finite** ([L8 in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance), [L6 in §13](#13-l6-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) [§14 below](#14-l144-five-marks-disjoint-support-classes-and-signed-tail-directions), and [§15 below](#15-l144-four-marks-the-complete-blocked-domain-and-the-single-existing-negative-axis) give the L144 six-, five-, and four-mark dependency replacements, without a row-grade change.
 
 ## 1. True witnesses make 91 original §12 rows paper in the D9 subdomain
 
@@ -619,4 +619,52 @@ For the new only-6 range impose no early-part split: keep **all** genuine early 
 
 On the actual chain with masks \((23,1079,3135,7807,16127)\), cumulative support \((23,55,63,639,767)\), the complete exterior word has 55,634 restorations and original score \(10,521,355,379,312\). It is true width four and degree eight. Within direction \(8\prec9\), both \(12\) and \(21\) have score \(-50,080,744\), while the combined late-2 parts leave \(5,079,862,416\); the actual complete direction has positive coefficient \(4,979,700,928\). In this example the first part supports truly wait for 3 wherever they require 4, allowing the 70 strict or one-equality \(142\) terms to have distinct actual \(132\) partners without changing holes. Earlier-4 donors, not interchanging the two early minima, explain why the coarse early split fails. The \(4\prec3\) count is 20,332, so the model fails A.6 and is not a source-entrance counterexample.
 
-**Formal dependency change:** the 8,395 older five-mark per-string sign obligations are retired once. After §12 had left 13,635 old calls over degrees three to five, the new residual is **5,240: 1,232 three-mark and 4,008 four-mark**. The 513 directional checks and 6,060 tight representative checks remain genuinely finite. The earlier six-mark replacement stays as in §12, the older degree-one and degree-two work is unchanged, and **L144 remains F**. The external §12 tally stays **91P + 4F out of 148**. No native D9 or unrestricted B.6 statistic changes.
+**Formal dependency change:** the 8,395 older five-mark per-string sign obligations are retired once. After §12 had left 13,635 old calls over degrees three to five, the residual at this step was **5,240: 1,232 three-mark and 4,008 four-mark**; see §15 for the later four-mark replacement. The 513 directional checks and 6,060 tight representative checks remain genuinely finite. The earlier six-mark replacement stays as in §12, the older degree-one and degree-two work is unchanged, and **L144 remains F**. The external §12 tally stays **91P + 4F out of 148**. No native D9 or unrestricted B.6 statistic changes.
+
+## 15. L144 four marks: the complete blocked domain and the single existing negative axis
+
+**Dependency change in the existing F row only.** Keep the frozen L144 head, original score and complete true-source assumptions of §§3 and 7. This replaces all 4,008 older blocked four-mark support-string checks in §9, after the disjoint six-mark and five-mark retirements. The new proof uses a fixed four-mark representative kernel and the **existing** 55-axis payment of §5. It does not add any native D9 or external §12 accepted row.
+
+### Exact four-mark representative kernel
+
+On \(H=(0,0,1,1,3,7,15,31,63,127)\) enumerate the 856 genuine bare ten-name orders. For each, four strictly occupied nonterminal holes are one of \(\binom74=35\) shapes from holes 3 through 9. One doubled hole in an otherwise strict choice is one of \(3\binom73=105\) shapes: choose three distinct holes and designate the doubled one. Apply the true supports at the respective prefix ideals. Use the exact score of §7: each strict choice contributes \(K_\pi+\sum_j W_\pi(p_j)\); a doubled hole contributes only \(W_\pi(p)\) at that hole. For a bare order \(\pi\),
+\[
+\begin{aligned}
+K_\pi={}&-3260229632+55\cdot1581000+106257000\,r_{10}\\
+&+3567648000[4\prec3]+278649000[6\prec5]+435315000[8\prec7]\\
+&+619965000[9\prec8]+826353000[10\prec9],\\
+W_\pi(p)={}&1581000(10-p)+106257000[p<r_{10}].
+\end{aligned}
+\]
+Here \(r_{10}\) is the actual bare head rank; every comparison is of those fixed real labels. A legitimate same-hole target is counted once, not once per possible strict choice leading to it.
+
+Generate nested true masks \(M=(M_1,\ldots,M_4)\), each containing at least one of \(11,13,19,39\), with \(|M_i|\le5+i\) for the one-based marker \(i\). The exterior blocker flag is \(M_1=23\) or \((M_1,M_2)=(19,23)\). The actual 6 blocker flag is the ordinary capacity test after adjoining true mask 39 to each \(M_i\) containing 3 or 4 (see §9). Fix \(8\prec9\) or \(9\prec8\) as an actual tail direction. Intersect coordinatewise the four actual cut ideals of **all** its legal strict terms to obtain the tight support vector \(U\). Where the exterior flag is present, keep the original one- or two-mask prefix \(23\) or \(19,23\), and intersect backwards with the succeeding ideal if needed to maintain nesting. These adjustments never remove \(M\) from \(U\): \(M\subseteq U\subseteq C\) for each of the original actual strict cut vectors \(C\). The original strict set and all its signed scores are unchanged. Since tightening can only remove positive or zero pure rank contributions, the score of \((\text{direction},U)\) is a lower bound for the original direction. Without any legal strict term a direction is already nonnegative without checking.
+
+| Original blocker flags | Original four-support strings | Original directions with a strict term | Unique tight direction/support checks | Minimum |
+| --- | ---: | ---: | ---: | ---: |
+| Exterior only | 7 | 7 | 3 | 126,903,174,120 |
+| Exterior and 6 | 456 | 738 | 463 | 4,425,944,128 |
+| Only 6 | 3,545 | 5,663 | 3,234 | −762,234,496 |
+
+The independently reconstructed representative sets for the three flags are mutually disjoint. Thus the distinct new check count is **3,700**, not the number of original support strings and not the number of original nonempty directions. None of this uses numerical data from the native D9 catalogue.
+
+### Track the only negative representative, then use the already paid Newton axis
+
+The only negative representative is \(8\prec9,\ U=(55,63,639,767)\). It has the following four actual original support preimages. In direction \(8\prec9\), all four have the same 53 strict terms of total \(-15,242,358,496\); differences are entirely due to the genuinely different double-mark weights.
+
+| Actual support \(M\) | \(8\prec9\) pure rank items | Their true weights | \(8\prec9\) signed coefficient | \(9\prec8\) signed coefficient |
+| --- | ---: | ---: | ---: | ---: |
+| \((55,55,639,639)\) | 820 | 15,561,006,000 | 318,647,504 | 33,148,334,504 |
+| \((55,55,639,767)\) | 767 | 15,393,420,000 | 151,061,504 | 0 |
+| \((55,63,639,639)\) | 812 | 14,647,710,000 | −594,648,496 | 32,235,038,504 |
+| \((55,63,639,767)\) | 759 | 14,480,124,000 | −762,234,496 | 0 |
+
+Support 767 truly waits for 8, unlike 639; if \(9\prec8\), no nonterminal hole remains once the support 767 can pass. When \(8\prec9\), the strict 53 choices still pass, but a move from 639 to 767 removes precisely 53 double-mark terms at the eighth hole of weight \(3,162,000\) each. By contrast moving the second mask from 63 to 55 opens eight valid double marks at the fifth hole, each contributing \(5\cdot1,581,000+106,257,000=114,162,000\). On the hardest two actual support strings \((55,63,639,639)\) and \((55,63,639,767)\), the complete genuine exterior-chain masks are \((55,1087,3711,7807)\) and \((55,1087,3711,7935)\). The complete original word counts are 20,658 and 17,769, and their full original \(J\)-scores are positive, \(4,275,151,509,144\) and \(3,284,888,206,992\). These are genuine width-four models of degree eight and seven, not counterexamples in the full strict A.6 entrance.
+
+The sole remaining negative **complete coefficient** is \((55,63,639,767)\). Pay it by the *same actual global Newton terms* in [§5](#5-l144-six-signed-support-coefficients-instead-of-374-variable-length-leaves), not by another positive allocation: the full coefficient of \((63,639,767)\) in that expansion is \(17,677,679,792\), the four-mark coefficient is \(-762,234,496\), and the coefficient of \((55,55,63,639,767)\) is \(3,945,555,944\). Each coefficient here is the full marked-slot coefficient, including its actual same-hole terms. With \(z=z_{55}\), their sum in the supported expansion is
+\[
+ z_{63}z_{639}z_{767}\left(17,677,679,792-762,234,496z+3,945,555,944\binom z2\right)\ \ge\ 0 .
+\]
+The bracket's minimum on nonnegative integer \(z\) is \(16,915,445,296\). When a common true support is absent the factor vanishes. Those three support strings are disjoint from the other fifteen allocated signed terms in §5. The two positive donor strings are withdrawn once from the unallocated nonnegative remainder; neither a new copy of a donor nor a coefficient from another fixed outer word is used. An independent reconstruction by actual marked holes verifies these three full coefficients exactly.
+
+**Formal residual:** retire **4,008** old four-mark support-string checks once, after the already archived five- and six-mark steps. From **5,240** residual older calls there remain **1,232** (three marks). The four-mark kernel consists of 3,700 unique direction/support checks plus its link to the already paid 55 axis, not a new use of that axis. The current §12 tally remains **91P + 4F out of 148**; L144 stays F. The separate three-mark result under equal waiting for 8 and 9 has no anti-join here and does not reduce the 1,232 residual. Native D9 and unrestricted B.6 statistics do not change.
