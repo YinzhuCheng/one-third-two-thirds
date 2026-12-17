@@ -1596,3 +1596,27 @@ The [sharp two-direction paper theorem and the actual canonical entrance](https:
 **Positive residual join.** The independently rebuilt [frozen 384-key / 506-alias width-four v-first residual](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1260-L1275) matches the published typed and raw digests. [Replay all subsequent width-four transfers](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a5076d9c9b2d297162b61c6484d3e6ff947a290/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1277-L1574): the U-removing v-first transfers consume 75 keys / 77 aliases (F→P steps do not consume U). The resulting \(309/429\) exact v-first U residual (total \(370/504\) across entrances) contains all four groups, with no overlap with subsequent P or F uses. After this transfer v-first U is \(305/421\). The two-chain residual, W5 ledger and unrestricted B.6 remain unchanged.
 
 **Four W4 U→P, eight original aliases.** There is no F→P move or historical kernel retirement in this batch. **Current exact W4 grades:** paper **51,593 / 52,234 (98.77283%)**, 59,408 aliases; structured finite **275 / 334**; unclassified **366 / 496**. Accepted proof union **51,868 / 52,234 (99.29931%)**, 59,742 aliases. The denominators are unchanged.
+
+### Six true D5/D7 labels, no added witness: cid11/r1–r4
+
+The exact originals are frozen 085 \(\mathtt{v\_first}\) phase 0/mode 0, cid11, four normalized keys with one original alias each. Packet SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. They have the same actual physical head \((0,0,1,1,5,7)\). The original banks do **not** determine the reference-relabelled key.
+
+| exact alias, flat0 | original \(T\) | original colex | fixed tag positions | normalized complete masks |
+|---|---|---|---|---|
+| cid11/r1, 74 | \(012435\) | \([[1,1],[5,1]]\) | \((0,1,2,4)\) | \((0,0,1,5,1,7)\) |
+| cid11/r2, 75 | \(012453\) | \([[1,1],[6,1],[7,1]]\) | \((0,1,2,5)\) | \((0,0,1,5,7,1)\) |
+| cid11/r3, 76 | \(012534\) | \([[5,1],[6,1]]\) | \((0,1,2,4)\) | \((0,0,1,7,1,5)\) |
+| cid11/r4, 77 | \(012543\) | \([[1,1],[5,1]]\) | \((0,1,2,5)\) | \((0,0,1,7,5,1)\) |
+
+Numeric-sorted compact outer array plus LF, typed / raw group / full colex group SHA-256:
+\[
+ \mathtt{01941d5d70981b7644af999ab826c898dcf1cb1797ea6249d8eaca0a42ca3f57}
+ \ /\ \mathtt{47207193c1a37f08d64510e4854fdae418c264cfe3ed50825bc48c44f0bcfcfc}
+ \ /\ \mathtt{e55ab2f430eb375cd7bff40dabb7116bcfb4177ff0d304869957be25b3b95ad2}.
+\]
+
+[The true six-label proof and the complete canonical bridge](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b04bb9c2880da2b51a622a3b2e973cc798ed3009/research/d9/D9_TWO_UNEQUAL_ROOTS_COMMON_THREE_COMPARISONS_PAPER.md#L169-L235) use \(F=\mathrm{raw}\,4,C=\mathrm{raw}\,5\) in the actual \(K_v\). A true minimal outsider missing \(u,v\) would carry at most support \(\{a,b\}\) and preempt the printed mask \(5\) after the fixed actual four labels. Thus each real outsider waits for at least one leaf, and \(n=|K_v|-6\in\{0,\ldots,5\}\) is a single whole-poset capacity, not a current word's cutoff and not mode-0 exhaustion. \(n\le3\) uses paper \(18\delta(ub)+5\delta(vu)\) per complete actual exterior word; for \(n=4,5\), \(501\delta(ub)+100\delta(vu)\) is positive after genuine interleavings of each pair of branch orders, not on every word. The late-\(b\) true same-hole reserve is \(15\); the old expression \(\lambda+13\) omits a possible sixth late recovery. Every \(T\) fixes \(b\prec_T u\prec_T v\), with actual \(u\parallel b,u\parallel v\). Both reversals are covered by the original all-incomparable-reversals minority obligation, even though r3's old sparse bank does not include \(ub\). Thus these prices are legitimate fixed replacements, not claims that the original banks agree. This does not include any cid12 original.
+
+**Exact W4 residual and source denominator.** The [frozen original positive residual reconstruction](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1260-L1275) contains all four literal keys; [all later signed exclusions through the 51,593 P baseline](https://github.com/YinzhuCheng/one-third-two-thirds/blob/16552e10e1f762db2b702851206c478fc8fbc985/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1576-L1598) leave these exact originals U. The independently normalized D5/D7 selection has **401 keys / 511 aliases**, not a global W4 denominator. Mode 0 has (341/443=(303/386)cup(199/252)+4/4), with intersection (165/199) between the two prior routes. All (60/68) mode-1 keys/aliases were already P; they are not mode-0 inputs. Hence 397/507 were already P, these 4/4 were U, and none was F. Only the four table rows move; no initially screened F, larger family or imported certificate is charged or retired.
+
+**Four W4 U→P, four singleton aliases. Current W4:** paper **51,597 / 52,234 (98.78049%)**, 59,412 aliases; structured finite **275 / 334**; unclassified **362 / 492**; proof union **51,872 / 52,234 (99.30696%)**, 59,746 aliases. Both width-four denominators are unchanged. W5 has its own source receipt; B.6 does not change.
