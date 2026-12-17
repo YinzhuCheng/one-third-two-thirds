@@ -1094,3 +1094,68 @@ Count using exactly §19's nested gated true supports and **all** original D9 he
 | **Total** | **50,588** | **779** | **35,920** | **7,769** | **28,930** |
 
 In particular the exact D9 cross-check finds minimum first increment 5,416 and minimum later increment 1,117, but the direct low-domain tests are no longer bearing. This covers **36,699** words mathematically and replaces **28,930** live direct full-word tests after exact subtraction of the **7,769** already retired. The old **79,518** direct words are now **50,588** genuine base words with no marker waiting for 10. Their positive \(G(E)\) remains a necessary finite input; every low-domain stretch uses its own such base and the strict append proof above. Other high-support and seven-point block coverage and remaining arithmetic are unchanged, and the dependence already retired in their cross-5 payments is not counted again. External §12 remains **100P+15F=115/148**; no native D9 width or unrestricted B.6 number changes.
+
+#### A fixed strict-hole kernel for three no-10 base entrances
+
+Work inside the **50,588** accepted normalized no-10 base words that still used their exact \(G(E)\) sign in the preceding subsection. Keep the same frozen ten heads, true gated nested supports, full head miss budgets and four original comparison counts in \(G\). Select the following disjoint entrances by the **first** true cumulative support \(S\) of a nonempty fixed exterior word, and retain one empty base per head:
+1. \(S\) contains 9 (and still omits 10).
+2. \(S\in\{191,223,255\}\).
+3. \(S=127\).
+
+The first type contains 808 words, the second 618, the third 318, and the ten empty bases give **1,754** in all. On a no-10 head ideal, the last two cases are exactly the supports of size at least seven that omit 9. Thus it is the **union** of the three nonempty cases, not necessarily each case on its own, that is closed under nonempty actual marked subsequences. A subsequence may, for example, move from a first support of 191 to a first support containing 9. True nesting preserves the union condition, and deleting marks only loosens the genuine per-label miss budgets. There is no new table of raw reference aliases.
+
+### The marked-word reconstruction and which cases really carry integer checks
+
+Fix a bare true head order. For every occupied **nonterminal** head hole of a restoration select its last exterior marker. The resulting subsequence \(T\) occupies strictly distinct, increasing nonterminal holes. Restore an unmarked label in the hole of the next marked label, or in the forced terminal hole if there is no next one. True nesting guarantees this reconstruction and records original same-hole orders exactly. Write \(K(T)\) for the sum of the original \(G\)-values of the bare head orders in which \(T\) is restored in strict holes, counted once per such valid strict insertion. Then
+\[
+ G(E)=\sum_{T\subseteq E} K(T)
+   =\sum_{\mathbf j}K(U_1^{j_1}\cdots U_s^{j_s})\prod_i\binom{a_i}{j_i}
+   \quad\text{if }E=U_1^{a_1}\cdots U_s^{a_s}.
+\]
+The summation is over **actual positions** of the marked subsequence, not only distinct support strings; \(K(\varnothing)=G(\varnothing)\).
+
+For a word \(T=(T_1,\ldots,T_q)\) of nested true ideals, a legal strict restoration exists **if and only if**
+\[
+ |T_i|\le9-q+i\qquad(1\le i\le q).
+\]
+Necessity follows because another \(q-i\) distinct nonterminal holes must follow the \(i\)-th occupied hole. For sufficiency, extend the true nested ideal chain to a bare head word by taking successive linear extensions of its differences. In that word greedily use \(p_i=\max(|T_i|,p_{i-1}+1)\), with the first assigned hole at least \(|T_1|\); the displayed inequality ensures every \(p_i\le9\). To recompute integer \(K(T)\), start with the empty ideal, \((N,G)=(1,-4)\), and close the genuine head moves, accruing the existing four-hit score increments. For the next marked \(T_i\) retain only ideals containing it, append the marker, **require one actual head move immediately after it**, and then close any additional head moves before the next mark. This pairs an inspected hole with its unique first real head step, prevents repeated use of a single head hole, and prevents putting a supposedly strict mark in the terminal hole. Do not compute a new sign for a support sequence failing the strict capacity test: its coefficient is exactly zero.
+
+| Frozen row | Starts with 9 present | Starts at 191/223/255 | Starts at 127 | Nonempty strict-hole keys used | Infeasible strict keys (zero) |
+|---|---:|---:|---:|---:|---:|
+| 95 | 49 | 30 | 14 | 77 | 16 |
+| 96 | 103 | 60 | 30 | 97 | 96 |
+| 97 | 104 | 60 | 30 | 98 | 96 |
+| 98 | 174 | 99 | 55 | 98 | 230 |
+| 99 | 103 | 60 | 30 | 97 | 96 |
+| 123 | 29 | 30 | 14 | 58 | 15 |
+| 124 | 54 | 60 | 30 | 58 | 86 |
+| 125 | 54 | 60 | 30 | 58 | 86 |
+| 126 | 84 | 99 | 55 | 58 | 180 |
+| 127 | 54 | 60 | 30 | 58 | 86 |
+| **Total** | **808** | **618** | **318** | **757** | **987** |
+
+There are exactly **1,744** nonempty \((\text{frozen head},T)\) keys after taking the union of marked subsequences. The capacity test gives **377,250,130** strict nonempty keys in the three first-support classes respectively; all 757 have nonzero integer \(K\) in this frozen calculation. The other 987 are structural zeros. The ten empty matrices are separate (least empty score **2,201**). These are shared strict integer moments still used in the proof, not a count of full exterior-word signs.
+
+### Positivity from these fixed moments
+
+For a word starting with 9 present, every nonempty \(T\) also starts with 9 present. The fixed minima of degrees \(1,2,3,4\), with true zeros allowed, are bounded below by \(-125,0,-28,-16\); degree five is zero. Since 10 is omitted from every mark, the actual length is at most \(|D(10)|\le5\). The expansion gives \(2201-5\cdot125-\binom53 28-\binom54 16=1216\) as a common lower bound.
+
+For a word starting at 191, 223 or 255, let \(b\) count non-511 markers and \(t\) count the marker 511. The possible non-511 supports in this branch lie in \(\{191,223,255,447\}\); 447 can result from a true subsequent addition of 9. A strict subsequence has at most one 511, as it requires the ninth and last nonterminal head hole. All non-511-only interactions of degree at least two are nonnegative. The fixed lower bounds are: any non-511 singleton at least 511, the singleton 511 at least \(-125\), a non-511 paired with 511 at least \(-327\), and two non-511 followed by 511 at least \(-56\). All higher interactions in this branch vanish by the strict capacity bound. Thus
+\[
+ G(E)\ge 2201-125t+511b-327bt-56\binom b2t.
+\]
+Since the coefficient of \(t\) is negative, take \(t=5-b\). The resulting integer polynomial \(1576-859b+159b^2+28b^3\) has minimum **718** at \(b=2\) on \(1\le b\le5\). This suffices in particular for the shared bound 274, without a scan of actual exterior words.
+
+For a word beginning with 127, its true nested sequence is \(127^aV^b511^t\), with \(V=255\) or 383 (if present; these are incomparable head ideals), and \(a+b+t\le5\). From the same fixed matrices, all possible negative terms, and just the positive terms needed to pay them, give
+\[
+\begin{split}
+G(E)\ \ge\ &2201-125t+b(511-271t)\\
+&+a\left(1962-345b-463t-226bt-206\binom b2\right)\\
+&+\binom a2(824-166b-206t).
+\end{split}
+\]
+For reproduction the contributing supports are, respectively, \(511,V,V511;\ 127,127V,127511,127V511,127VV;\ 127^2,127^2V,127^2 511\), with the displayed coefficient bounds; the remaining feasible coefficients for this branch are nonnegative. At \(a=1\) use \(b+t\le4\): the first bracket has total deductions at most 2,794, \(b(511-271t)\ge-302\), and \(t\le5\), so the total is at least **442**. At \(a\ge2\), \(b+t\le3\), both brackets are at least 151 and 206 respectively, and the outside part is positive. The minimum coefficient-based proof bound across the three cases is stronger than the conservative shared **274**.
+
+Direct original-word recomputation is a cross-check, not a proof input for these signs. The respective actual minimum full scores are **1,701, 1,376, 2,193**; the ten empty scores have minimum 2,201. The true attaining L127 word for the whole selected subdomain is \((223,511,511,511)\) with absolute masks \((223,1535,3583,7679)\). It has 4,738 original restorations and four hits \((1904,1968,1311,1593)\), giving exactly \(G=1376\).
+
+**Accounting.** The union and the ten empty bases take **1,754** full-word checks out of the direct **50,588** base kernel, leaving **48,834**. The **757** strict integer matrices and ten empty matrices still carry this structured-finite proof; the above case inequalities are not a computation-free replacement. Starts 79, 95, 111 in the same original no-10 list are disjoint from these accepted entrances and not included in this retirement. Neither the earlier high-support, seven-point and low-append dependency changes nor the external row count are counted again. External §12 remains **100P+15F=115/148** and neither native D9 width nor unrestricted B.6 changes.
