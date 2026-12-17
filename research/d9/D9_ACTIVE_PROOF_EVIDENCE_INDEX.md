@@ -256,4 +256,6 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 - **W5 真私链双 D3：两个规范键、四原别名 F→P。** 只含 cid9/r1+r4（20/23）及 r2+r10（21/29），完整物理头 `(0,0,1,1,2,3,3)`。[固定原字真逆向纸笔接线](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0db963bd906dcddf9f541ce262d7e84ab7e5d869/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L1469-L1480)按每个原参考固定已在 c 前的实名根，逐真外词用主价 \(F\ge198\)，不用独立1092有限分流。[W5 冻结收据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6fddcde78a55163ad1c19e83153ffeebec34d01d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1869-L1875)仅换四原 V311 Q7 绑定；不撤共用 retained-127。ord22/24/27/28 不重复，25/26 未核不接；真五反链排除 W4，结构化总覆盖及分母不变。
 
+- **六屋顶不同真低支点（不计原键）**：[两项原评分的全偏序静态分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/90e44ea4f0baa9e8384c5d0371bd3d447a7e8d3a/research/d9/D9_TERMINAL_TWO_EQUAL_ROOTS_EXTERIOR_SLOT_PAPER.md#L535-L581)。所有 (F) 的单一保留前驱型后继均等两枚 (F)、各由不同真屋顶根支持，排除裸嵌套；根全屋顶内孤立用 61:10，否则用 148:25。真低端 (q+1) 插位、高低供体分账、物理双标记唯一回读。A/C 两个完整真例否定单一固定非负权，未改既有 13 键或任何宽度账。
+
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
