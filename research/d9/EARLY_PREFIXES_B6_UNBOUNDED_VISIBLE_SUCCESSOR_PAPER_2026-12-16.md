@@ -4301,3 +4301,55 @@ For \(k=2\) equation (68.1) reads \(h_v+6\Pr(x\prec a)+9\Pr(u\prec x)\ge11\). Ke
 Appending actual supports \((3,39)\) to the five-label heads ending \(13,15,5\) gives \((Z,\sum f_v,N(x\prec a),N(u\prec x))=(28,176,9,10),(27,172,9,9),(56,304,18,20)\), respectively, as recovered directly on the real models. Residuals against \(11Z\) are \(12,10,-24\); the last deletes \(w<v\) and does not satisfy the lemma. The bare head ending 15 attains the \(k=2\) bound (four words, rank total 20, inverse hits 1 and 2). This does not settle the proposed alternate same-predecessor layouts, and the true controls are not claims about satisfying every author cap.
 
 **Acceptance.** Exactly the six rows above move **U→P**. The unrestricted B.6 scope becomes **631/831 = 552 paper + 79 structured finite**, 200 remaining. The independent §67 finite proof, D9-restricted B.6, the separate 105 source targets, and both width registers do not change. No historical local verification-call count is claimed.
+
+## §69. Two true equal-predecessor successors: three paper terminals
+
+Rejoin [the frozen 831-key author source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) in its literal semantic convention. The unique keys are L668 \((3,6,(0,0,1,5,5,0))\), L748 \((3,7,(0,0,1,5,5))\), and L816 \((3,8,(0,0,1,5,5))\). All three are disjoint from the reconstructed 631 accepted keys through §68; the compact \([t,m,D]\) JSON+LF digest is `c9a134e50d68e07cc48d397d6d4435c3368062dad32403aa9be4a590b783d202`. The true physical \(a,x,u,w,v=1,\ldots,5\) satisfy
+\[
+ D(a)=D(x)=\varnothing,\quad D(u)=\{a\},\quad D(w)=D(v)=\{a,u\}.
+\]
+Their true successors may differ. The third actual minimum is \(y=m\); the m7 artificial lower point does not enter this law, and the m8 omitted actual labels remain in the real word.
+
+The unrestricted local theorem is
+\[
+ h_v+6\Pr(x\prec a)+12\Pr(u\prec x)+6\Pr(v\prec w)\ge14 .
+\tag{69.1}
+\]
+
+### Complete original restoration and common \(u\)-prefix weight
+
+Delete \(x,u,w,v\) and fix the whole real remaining word. Let \(r\) be the rank of \(a\), use \(X,U,W,V\) for the first retained true successor positions (or the final-hole sentinel), with \(U\le W,V\). The actual original holes of \(u,w,v\) are \(i,j,h\) with \(r<i\le U,\ i\le j\le W,\ i\le h\le V\). In a shared \(w,v\) hole both orders are genuine. After this restore let \(d=[w\prec v]\), \(f=h+1+d\), and \(n=X+[i\le X]+[j\le X]+[h\le X]\), the actual \(x\)-restore count. The total signed residual against 14 on this ordered triple is
+\[
+ G=n(f+6(1-d)-14)+\min(f,n)+6\min(r,n)+12(n-i)_+ . \tag{69.2}
+\]
+The hit and rank increments count the physical slots; \(G\) is not divided by \(n\).
+
+The alternative \(X=r\) is impossible because \(a\) is genuinely minimal. For \(X<r\), \(n=X\) and \(G/n=h-5\) or \(h\) according to \(d=1\) or 0. Shared-hole paired scores have sum \(2h-5>0\). The only possibly adverse distinct-hole triple is \(r=2,i=j=3,h=4\), a unit debit, paid by the same \(i=j=3,\ h=3\) true paired restore, with exactly one unit surplus before paying it. For \(X>r\), translate all ranks/cutoffs left by \(r-1\). Each reverse translation increases (69.2) by \(n+f+6(1-d)-6\ge0\), retaining all true tie patterns; it suffices to use \(r=1\).
+
+For fixed \(j,h\), put \(m_0=\min(j,h)\). The unnormalized \(G\) decreases as \(i\) increases. Away from the \(X\) split only its \(u\prec x\) hit part can decrease; across \(i=X\) the \(12(n-i)_+\) hit drops by at least 12, exceeding the largest rise from the other terms. Thus the initial interval of true \(u\)-holes supplies at least the full \(i=2,\ldots,m_0\) sum times the true ratio \(\rho_{m_0}=(\min(U,m_0)-1)/(m_0-1)\). This ratio is nonincreasing, with \(\rho_2=1\). Both directions in the same hole use the same ratio.
+
+### Explicit sums leave only short same-word payments
+
+Denote the full \(i\)-sum of (69.2) by \(A_X(j,h)\) when \(j\le h,w\prec v\), and \(B_X(j,h)\) when \(h\le j,v\prec w\). Summing the constant and linear pieces on either side of \(X\) gives
+\[
+ A_X=\begin{cases}
+ (Xj-1)(h-11)+6(j-1)+6X(X-1),&X<j,\\
+ (j-1)((X+2)(h+1)-6(j+1)),&j\le X<h,\\
+ (j-1)((X+4)h-6j-4),&h\le X ,
+ \end{cases}\quad
+ B_X=\begin{cases}
+ (Xh-1)(h-6)+6(h-1)+6X(X-1),& X<h,\\
+ (h-1)((X+2+[j\le X])(h+5)-5h-5),&h\le X .
+ \end{cases}
+\]
+For example, in the first \(A_X\) branch the \(x\)-restore counts sum to \(Xj-1\) and \(\sum_i(n-i)_+=X(X-1)/2\). For \(h<j\), \(B_X>0\): in the first branch taking \(X=2\) lower-bounds it by \(2h^2-7h+12>0\); the second is positive at \(X=h\). For \(j<h\), the \(A_X\) third branch is nonnegative, and the middle branch has bracket at least \(j^2-2j-2\), with only the short loss \((X,j,h)=(2,2,3)\). In the first branch take \(h=j+1\); for \(X\ge4\) the lower quadratic is increasing in \(j\ge X+1\) and starts at \(X^3-2X^2-10X+9\ge1\). For \(j=h\) add both directions. At \(X\ge j\) their sum is \((j-1)((2X-2)j+5X+6)>0\); for \(X<j\) it is \((Xj-1)(2j-17)+12(j-1)+12X(X-1)\), increasing in \(j\ge X+1\) when \(X\ge3\), and starts at \(2X^3-X^2-17X+15\ge9\).
+
+Thus the only other adverse pieces are the two short \(X\)'s. For \(X=3\), the affine tails and true shared restores give total losses at most \(13,10,2\) on \(j=4,5,6\) only; each same-\(j,\ h=2\) true donor gives \(20\rho_2=20\). For \(X=2\), the corresponding debts on \(j=2,3,4,5,6\) are bounded by \(2,25\rho_3,20\rho_4,9,2\). The \(j=2,h=2\) donor gives 16, of which its own row uses at most 2; the remaining at least 14 and the true \(j=3,h=2\) donor of 13 pay the at-most-25 loss on row 3. For row 4, the \(h=2,3\) donors give \(13+9\rho_3\ge20\rho_4+2\). The last two rows each use their own \(h=2\) donor of 13. Each indicated donor appears whenever its debt appears, by the genuine initial cutoffs, and no positive part is used twice. These are short values of the displayed closed forms, not a length or multi-axis finite sign tree. The actual per-bottom-word full residual is nonnegative, and the original complete sum proves (69.1).
+
+### Original contradiction and actual controls
+
+Retain the original A.6/A.7/unrestricted A.9 and B.6 rank-cap entrance. The three fixed inverses have probabilities at most \(q_0=.333334\); then \(h_5\ge14-24q_0=5.999984\), above the original caps \(5.824,5.838,5.852\) for \(m=6,7,8\). No new finite kernel enters.
+
+For the true masks \((0,0,1,5,5,2,47,111,239)\), direct ideal counts give \(Z=60,\ \sum f_v=387\), hit counts \(22,21,15\), and residual 21. On the actual bottom word \(a,e_1,e_2,e_3,e_4\), its \(w\)-holes 2 and 3 have respectively 26/29 restores and residuals 32/\(-12\); the other bottom words together give one. The lemma is a payment over genuine \(w\)-holes, not positivity of each preselected hole. With \(D(v)=7\) instead of 5, the actual seven-point masks \((0,0,1,5,7,3,47)\) give 33 words, all three hit counts 11, \(\sum f_v=186\), and residual \(-12\). This fails the full author entrance (only two minima and an earlier-ranked exterior); it rules out unqualified extension of the local inequality, not the author argument or the still-open L749/L817. The separate shared true-successor condition for \(D(v)=7\) does not certify those full original keys.
+
+**Acceptance.** Only L668, L748, L816 move **U→P**. Unrestricted B.6 becomes **634/831 = 555 paper + 79 structured finite**, 197 remaining. The earlier chain condition \(w<v\) and the finite §67 remaining proof are independent; D9-restricted B.6, both width registers and the other original keys do not change.
