@@ -2563,3 +2563,71 @@ It is nonnegative. The two explicit quadratics in \(B_0\) give \(B_0\ge16,14\) a
 The original weighted banks are \(ub+TR+ST+ES\) and \(2ub+Rv+2TR+3ST+2ES\). The five new directions in their respective physical orientations are \(21,32,54,65,76\) and \(21,32,64,56,75\), all true inverse incomparable pairs of the complete original word. Both normalized keys keep fixed positions \([0,1,2,3]\), and each is a singleton. Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Numeric compact JSONL＋LF tagged / raw grouped / colex grouped SHA-256 \(\mathtt{fac95a6112c9ed1c5796c3042ba5bca3a47a80a6812b4cae4f056f94c9587c20}\) / \(\mathtt{185d71817ea49e21e09b0fe0ec24de0bc403498978dc04e43ac8196616c49e1a}\) / \(\mathtt{bf7b8d35e17983d3cb6167e943c0ae2003f9e0730b7148ee514689c39965c358}\).
 
 Independent exact accepted-route replay places both W5 keys in U; no accepted 622/624/702/834 member and no applicable previously accepted P route. No existing finite binding retires: the C77.15 2,491 endpoint arithmetic is a distinct mathematical fallback, not prior active F for these two keys, and is not used here. Only these two W5 U→P, no W4 transfer or neighboring reference change.
+
+## Double D23, cid498: optional five-direction certificate with a sharp price interval
+
+This is a separately sufficient **structured finite** alternative for the same [one W5 F key and four native aliases](#exact-current-w5-source), cid498/r1,r2,r4,r5. It does not change the key's grade, make another key eligible, or claim that either earlier finite route is withdrawn. For each actual original word choose \(R,T,S\) in its true reference order once (the interchange of \(T,S\) between aliases follows their respective complete original words); the two actual children have equal prices. These are lawful fixed inverse comparisons, not the historic four-unit bank and not \(K_2\).
+
+The true ideal is \(H=(a,b,u,v,R,T,S,E,Y)\) with complete physical masks \((0,0,1,1,7,7,7,23,23)\), ordinary exterior points above \(a\), true width at most five and D9. The real five-antichain \(\{v,T,S,E,Y\}\) forces each exterior point to wait for at least one of these marks. For any fixed complete genuine exterior \(E_{\rm out}\), write \((t,s,e,y)=(h_T,h_S,h_E,h_Y)\), \(r=h_R\), \(v_0=h_v\). By equal prices of the two literal children one can name the two cutoffs \(e\le y\) in the calculation, without changing any real successor relation. The true bounds are \(t,s\le4,\ e,y\le5,\ r\le e,\ v_0\le2,\ \min(v_0,t,s,e)=0\). With \(\delta\) from the actual original completions of the held exterior, put
+\[
+ L_\lambda=\lambda\delta(ub)+4\delta(TR)+5\delta(ST)+\delta(ES)+\delta(YS).
+\]
+The exact uniform strict interval is \(l<\lambda<h\), where \(l=1123/71,\ h=12838/753\), and \(L_{16}\ge156\) is sharp. No strict-minority hypothesis is used for the sign theorem.
+
+### True prefix weights and corrected analytic compression
+
+For a fixed actual five-mark arrangement let \(D=12[TR]+15[ST]+3[ES]+3[YS]-11\), so \(-11\le D\le16\). In the early-\(b\) group let \(k\) count true positive holes allowing late \(u\), and \(q\) count the extra real \(v\)-slots after all of \(a,b,u\) have come out. The true gate gives \(kq=0\). Five early prefixes contribute \(\lambda+5D\), including two \(ub\) hits; the three other prefixes are available for each of the \(1+q\) remaining \(v\) placements; each real late \(u\) position contributes \(3(D-\lambda)\). The exact score is therefore \(\lambda-3\lambda k+(8+3k+3q)D\).
+
+In a late-\(b\) group \(v\) is early. For fixed \(b\)-hole \(i\) and first actual mark hole \(k\ge1\) let \(h_b=\min(h_u,k)\). The real \(u\) positions give
+\[
+ (2+\min(h_b,i))(2\lambda+D)+(h_b-i+1)_+(D-\lambda);
+\]
+the two literal same-hole orders are both counted. For \(k\le2\) use \(D\ge-11\), giving at least \(4\lambda-55>0\). For \(k\ge3\), if \(R\) is later than the first mark, \(TR\) or \(ST\) is certain. Otherwise fix the children: \(T,S\) each have a single earlier-than-\(R\) slot and respectively \(c,d\le4\) later slots, with \(Z'=2+c+d+cd+\min(c,d)\), \(TR\) hits \(2+d\). If \(c\le d\), \(ST\) hits \(1+c+c(c+1)/2\); hence \(12N(TR)+15N(ST)-9Z'\ge\tfrac32(c-2)(5c-11)\ge0\) on integer \(c\). If \(c>d\), use the tail \(ST\) fraction at least one half. Thus \(\mathbb E D\ge-2\), giving net at least \(2\lambda-14>0\). These late groups do not spend the early-\(b\) reserves.
+
+1. **Remove \(R\)-layers with \(i>\min(t,s)\).** If \(v_0>0\), then \(e=0\) gives \(i=0\) only; otherwise the gate forces \(T\) or \(S\) early and these late \(R\) layers are positive. If \(v_0=0\), partition by the true relative positions of \(T,S\) around \(R\). When both precede \(R\), the sorted early window lengths \(a_0\le b_0\le5\) give \(D=1+15[ST]\), \(\Pr(ST)\ge(a_0+1)/12\), and expected empty preceding holes bounded by
+   \[
+   \sum_{j=1}^{a_0-1}\frac{(a_0-j)(b_0+1-j)}{a_0(b_0+1)}.
+   \]
+   For \(a_0=1,\ldots,5\) the resulting early reserve is \(43.8,29.725,15.65,21.6375,19.6\), using the respective empty-hole bounds \((a_0-1)/2\) for \(a_0\le3\), then \(26/24,4/3\). If only \(S\) precedes \(R\), use \(D=4\). If only \(T\) precedes \(R\), the joint late slots of both children with \(S\) require the safe corrected bound \(\mathbb E D\ge1+6/(8-i)\), not the old \(1+6/(7-i)\). At early length \(a_0\le i\le4\), the \(k\) mean is at most \((a_0-1)/2\), so use \(15.8+8\mathbb ED-48.15(a_0-1)/2\). The one-early to pair-early actual count ratio, after fixing the children, is still at most \((7-i)/(i+2)\) (a different calculation, using at most two late-root slot splits). Lengths 1 and 2 are already positive; lengths 3 and 4 can owe at most \(14.75,36.425\) per restoration, with ratios at most \(4/5,1/2\). The actual reserves leave \(\mathbf{3.85,3.425}>0\), respectively. Thus all of these layers may be dropped without a positive sign contribution being needed elsewhere.
+2. **Shorten \(t\) to \(s\) when \(t>s\).** In the remaining \(i\le\min(r,t,s)\), the discarded \(T\) holes after \(s\) already satisfy \(R,S\prec T\), giving \(D\ge4\). Fix such a true \(T\)-insertion and a real order of the other four marks; their weakly increasing hole tuples form a constrained lower ideal in the common seven-hole domain. Positive association of this finite distributive lattice gives the first empty-hole mean at most the unrestricted \(6/5\). The discarded score is at least \(\lambda+32-3(\lambda-4)6/5>0\).
+3. **For \(1\le t\le s\), extend \(s\) to 4 in the lower bound.** At fixed \(i\le t\), maximizing allowed late-\(u\) holes only lowers the price: in the two equally short early-root windows their true swap gives average \(D=8.5\); in other groups each has \(D\le10\). To check a newly added late \(S\)-hole \(j>t\), hold \(R\) and the children, writing \(h'\) for number of children before \(S\), \(g\) for number at or before cutoff \(t\). Put \(w=i+1,x=t-i+1+g,d=1+3h'\), \(A(w)=wd+(d-12)x\). This is the true sum over \(T\)'s \(w\) early and \(x\) late positions. In a fixed early-child subset, the true one-child weights in the two-child split are a constant plus a nonincreasing same-slot indicator. Thus \(\mathbb E g\ge h'(t-i+1)/(5-i)\), including tied true child orders. For \(i>0\) the new sum
+   \[
+   \lambda(w+x)+8A(w)+3d
+     +3\sum_{a=1}^i\big(A(a)-\lambda(a+x)\big)
+   \]
+   decreases in \(x\); the substituted expression is convex in \(h'\), so the upper bound uses \(h'=0,2\) and the lowest \(t\) at fixed \(i\). On \(15.8\le\lambda\le17.05\) this gives \(8.3,-91.13\ldots,-273\) for \(i=1,2,3\). For \(i=0\) the base upper bound is \(29.79\); the real extra \(v\) just after \(R\) in the opening hole splits another slot, giving mean \(T\)-late length at least \(t+2+h'(t+2)/6\), and contributes \(\le-13\cdot3\). Every held bare arrangement of this type has this true \(v\) insertion. Move \(R\) to the first marked place in the zero hole to inject \(i=1\)'s held skeletons into this \(i=0\) supply, preserving the literal children and their order; the inverse returns it to hole 1 before both children. The paired upper bound is \(29.79-39+8.3<0\). Other \(v\)-restorations at this new \(S\) hole have nonpositive sum. Thus no positive amount is lost in using the longer \(S\)-window for this lower calculation.
+
+### What remains finite, and a reproducible integer test
+
+Let \(Z_i(\mathbf a),D_i(\mathbf a)\) be the real marked count and sum of \(D\) with \(R\) in actual hole \(i\), \(\mathbf a=(t,s,e,y)\). They can be independently evaluated without a count approximation: enumerate the true orders of \(R,T,S,E,Y\) satisfying \(R<E,Y\); place them in weakly increasing actual holes, enforce \(R=i\) and each of the four stated individual deadlines, and count \(TR,ST,ES,YS\) by literal order. This gives all genuine same-hole orders, and returns zero for empty feasible sets. The independently verified shorter product formulas partition the terms by which of \(T,S\) precede actual \(R\), so this direct rule verifies the same \(Z_i,D_i\).
+
+Use \(\mathbf1=(1,1,1,1)\), \((\mathbf a^{[j]})_k=a_k+[j\le a_k]\). Genuine splitting by \(R,v,u\) gives the finite lower bound
+\[
+\begin{aligned}
+ W_0={}&\lambda Z_0(\mathbf a)+5D_0(\mathbf a)+3D_0(\mathbf a+\mathbf1)+3D_1(\mathbf a+\mathbf1)
+       +[t=0\ \text{or}\ e=0]3\sum_{j=1}^2\min(0,D_0(\mathbf a^{[j]})),\\
+ W_i={}&\lambda Z_i(\mathbf a)+5D_i(\mathbf a)+3D_{i+1}(\mathbf a+\mathbf1)
+       +3\sum_{j=1}^i\big(D_{i-j}(\mathbf a-j\mathbf1)-\lambda Z_{i-j}(\mathbf a-j\mathbf1)\big),\\
+ L_\lambda\ &\ge W_0+\sum_{i=1}^{\min(t,e)}\min(0,W_i).
+\end{aligned}
+\]
+The two opening-hole \(R,v\) orders are literal real splits. Possible true outside late \(v\) now lives only in the \(i=0,\ t=0\) or \(e=0\) group, with at most two actual such positions. Treating absent positions by \(\min(0,D_0)\) is safe, not a claim that the missing words occur. The real \(R\)-cutoff is an initial segment; discard any favorable \(W_i\) rather than extending the actual \(R\) cutoff.
+
+The surviving structure inputs are nine root windows \((0,s)\) for \(0\le s\le4\) and \((t,4)\) for \(1\le t\le4\), times 21 child windows \(0\le e\le y\le5\), hence **189**. In the given evaluator the \(W_0\)'s take \(567\) calls, the possible late-\(v\) terms \(258\), and the 105 late-\(R\) terms take \(210\) first calls plus \(168\) late-\(u\) subcalls: **1203 calls, 936 distinct \((i,t,s,e,y)\) inputs**. These are distinct accounting levels. First test the integer
+\[
+ 53463\left[W_0(l)+\sum_i\min(0,W_i(l),W_i(h))\right],
+ \quad 53463=71\cdot753 .
+\]
+This is \(>156\cdot53463\) in 186 structures. The three retained whole-price exceptions have \(s=4,e=y=5\); their \(W_i\) affine pairs (coefficient of \(\lambda\), constant) are:
+
+| \(t\) | \(W_0\) | \(W_1\) | \(W_2\) | \(W_3\) |
+|---:|---|---|---|---|
+|0|\((852,-13476)\)| | | |
+|2|\((1828,-18094)\)|\((-1372,14488)\)|\((-1800,28644)\)| |
+|3|\((2316,-4650)\)|\((-1974,19944)\)|\((-2820,30612)\)|\((-2040,31122)\)|
+
+At \(\lambda=16\) the three bounds are \(156,3534,4740\). The \(t=2\) bounds at the endpoints are \(256062/71,\ 1599342/753\); \(t=0\) reaches zero at \(l\), \(t=3\) at \(h\). The whole lower expression is concave in \(\lambda\); nonnegative ends and strict positive interior at 16 give strict throughout the open interval. This still depends on the 189-structure integer proof, not a paper-only sign statement.
+
+### Two true endpoints and accounting scope
+
+The complete true appended chain \((55,567,1599,3647,7807)\) gives \(Z=21648\), actual hits in order \(ba,ub,TR,ST,ES,YS=(6648,7500,9152,4498,7893,7893)\), hence \(L_\lambda=852\lambda-13476\) and \(L_{16}=156\). The chain \((11,523,1547,3647,7807)\) gives \(Z=71268\) and hits \((20076,22250,22984,30092,22298,22298)\), hence \(L_\lambda=77028-4518\lambda\). Both whole posets are actual width five and D9, with a unique ordinary exterior order. They make each endpoint necessary. Scores and finite counts here refer to this different fixed legal price on the four aliases; they cannot be added to the earlier routes or used to retire them by comparing unlike kernels. The current F record and source denominator are unchanged.
