@@ -1,7 +1,7 @@
 ## S104–S105 当前状态 · 2026-10-10
 
-**MC3 固定菜单（含两步版本）：REFUTED。** [S105 的 54 点真实宽三反例](S105/REPORT.md)满足原双多数前提，五个菜单对全部失衡；菜单外仍有真实平衡对。**MAIN33、WIDTH3、TEN40 继续 OPEN；U58 继续 UNDER_AUDIT。** 反驳固定菜单不反驳主猜想。
-[S104](S104/REPORT.md)保留已审查的双侧条件化、严格联合界与固定标签账本；HALF 和 L 两个充分加强也已被精确反驳。S104 中较早的 MC3 OPEN 状态由 S105 更新，原推理和历史证据保留。
+**MC3 固定菜单（含两步版本）：REFUTED。** [S105 的 54 点真实宽三反例](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d5ff70aa1e6fc9388c75084b76facfef6b942cb8/S105/REPORT.md)满足原双多数前提，五个菜单对全部失衡；菜单外仍有真实平衡对。**MAIN33、WIDTH3、TEN40 继续 OPEN；U58 继续 UNDER_AUDIT。** 反驳固定菜单不反驳主猜想。
+[S104](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d5ff70aa1e6fc9388c75084b76facfef6b942cb8/S104/REPORT.md)保留已审查的双侧条件化、严格联合界与固定标签账本；HALF 和 L 两个充分加强也已被精确反驳。S104 中较早的 MC3 OPEN 状态由 S105 更新，原推理和历史证据保留。
 下一步须允许选择菜单外的实际标签，不再以证明已假菜单为目标。完整原律计数、独立审查及证据边界见 S105 报告。
 
 ## S102 当前增量 · 2026-10-10
