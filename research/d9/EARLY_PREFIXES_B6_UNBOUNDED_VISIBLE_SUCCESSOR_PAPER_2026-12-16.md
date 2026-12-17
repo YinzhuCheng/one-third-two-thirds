@@ -4522,3 +4522,55 @@ For the L222 head \((0,1,3,3,7,0,23)\), extend by the true exterior chain whose 
 Here chain repetition means absolute masks with the earlier true chain labels included. Both six-point exterior chains have the same true \(K=13\), but different actual \(v\prec e\) risk: dropping that price fails even on the full \(23^2\) law. The \(23^6\) model violates some old rank caps, so it is not an upstream counterexample. The true L328-shaped control \((0,1,3,3,15,31,63,0,127,63,575,1599,3647,7743)\) gives \(Z=588,\sum f_y=4410,\sum f_z=7140\), hits \(210,252,112\) and \(63644/588<111.000120\) on directly migrating \(Q'\) to \(m=8\); it has \(h_3=h_4\) and \(h_9=85/7>10.8\). Neither this stop nor any conditional next-layer three-predecessor criterion accepts an \(m=8\) original.
 
 **Acceptance.** Exactly the displayed 17 plus L280 move **U→P**, with no variable tail oracle or new finite sign grid. Unrestricted B.6 becomes **658/831 = 575 paper + 83 structured finite**, 173 remaining. L184/L209/L641/L642 are still outside the \(m=6\) three-predecessor gate. Retain the original A.6/A.9 and their upstream assumptions; D9-restricted B.6, the separate 105 and both width catalogues stay unchanged. No whole-author verifier count was inferred.
+
+## §73. Two independent release names: two paper terminals
+
+The [frozen author table](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) gives the unique L238 \((2,7,(0,1,1,1,1))\) and L267 \((2,7,(0,1,3,1,1))\). Both are disjoint from the entire frozen/live 658-key acceptance through §72. Compact \([t,m,D]\) JSON+LF in the original line order gives SHA-256 `910ed6427c491a57b9db6ed8d76bd059dd8ade27602b38c92be1fbe9e5d741f8`.
+
+The true minima are \(\{1,7\}\) and \(D(4)=D(5)=\{1\}\); labels 2 and 3 both truly wait for 1 and may have either mutual order allowed by their actual predicates. The real label 6 is retained despite not appearing in the display; so is the real label 8, which is nonminimal. If there are just seven names, append a single common true maximum as before, leaving all old ranks and comparisons unchanged. Use the fixed score
+\[
+ R=2(2f_7-1)+2f_8+39[8\prec7]+196[7\prec5]+122[5\prec4]+41([4\prec2]+[4\prec3]).
+\]
+On the complete law the original [A.6](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L215-L217) gives \(q_0=.333334\) on each real inverse; [unrestricted A.9](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292) gives \(h_i<i+1.8\). Thus \(\mathbb E R\le2(16.6)+2(9.8)+439q_0=199.133626\). We prove \(\mathbb E R\ge200\) without a cutoff grid.
+
+### Actual three-delete carriers and the shared first release
+
+Delete 4,5,7 and fix the true full bottom word. Let \(P\) be the rank of 1, \(k,A,B\) the ranks of the first true successors of 7,4,5, respectively, using the bottom-length-plus-one sentinel when absent. Restore 4 and 5 to the consecutive positions from \(P+1\) through \(A\) or \(B\), both orders genuine at a common hole. After this let \(K\) be the true number of 7 slots and \(T\) the actual rank of 8 just before restoring 7. By the joint slot identity,
+\[
+ \mathbb E(39[8\prec7]+2 f_8)=39+2T-37\min(1,T/K)
+    \ \ge\ \min(2K+2,\ 43-74/K).
+\]
+Indeed \(T\ge K\) gives at least \(2K+2\); otherwise 8 cannot wait for 7 and is nonminimal, hence \(T\ge2\). If its coefficient \(2-37/K\) is negative, replacing \(T<K\) by \(K\) gives the first endpoint; otherwise take \(T\ge2\).
+
+If 5 is in a hole after \(k\), \(7\prec5\) is certain and the score is at least \(196+2+4=202\) on each restore. If 5 is in or before \(k\) but 4 is later, \(5\prec4\) is certain and 5 has physical rank at least 2 and before the 7 cutoff. Substituting the two preceding \(z\)-term endpoints gives \(124+4K+392/K\) and \(165+2K+318/K\), both strictly \(>200\) by AM–GM. These two actual late groups are separate.
+
+For the remaining group, both 4 and 5 are in or before \(k\), so \(P<k\). Necessarily \(P=1\): any other first retained point has no predecessor 1 in the bottom word and hence cannot descend from 1 (nor from 4 or 5). As the only true minima are 1 and 7, it must descend from 7; then \(k=1\), impossible. Number the common 4/5 holes after 1 as \(1,\ldots,a\) and \(1,\ldots,b\), with \(a=\min(A,k)-1,\ b=\min(B,k)-1\). Put \(m'=\min(a,b)\), \(N=ab+m'\), and \(K=k+2\) for **every** one of these \(N\) true two-mark restores. The extra \(m'\) counts the second order at each shared hole.
+
+Write \(F=\Pr(5\prec4)\), \(M\) for the mean real rank of 5 before restoring 7, and \(G=\Pr(4\prec2)+\Pr(4\prec3)\) on the unexpanded \(N\) words. Exact counting gives
+\[
+ NF=\frac{m'(2a-m'+1)}2,\qquad
+ M=2+\frac{ab(b+1)+m'(m'+1)}{2N}-F,\qquad
+ G\ge\frac{C(1)+C(2)}N,\quad C(q)=b\min(a,q)+\min(m',q).
+\]
+The two real retained names 2 and 3 are distinct and both after 1, so their occupied ranks are at least the first two distinct positions after the real first release; their exact order is irrelevant. The \(C\) formula counts both genuine tied-hole orders. The early-group bound consequently follows from
+\[
+ S_0=4K+196M/K+2+122F+41G,\qquad
+ S_2=2K+(196M-74)/K+43+122F+41G.
+\]
+Both must bound the score by at least 200.
+
+### Two actual cutoff orders, then only four scalar inequalities
+
+If \(a\le b\), the exact simplification is \(F=(a+1)/(2(b+1)),\ M=2+b/2\), together with \(G\ge3/a\) for \(a\ge2\) and \(G=2\) for \(a=1\). Write \(X=b+1\) and use \((\alpha,v,D)=(4,294,2),(2,220,43)\) for \(S_0,S_2\) respectively. For \(a\ge2\) the lower score is
+\[
+ \alpha K+(98X+v)/K+D+61/X+61a/X+123/a.
+\]
+Spend \(\lambda^3K/(61u)+uX/K+61/X\ge3\lambda\) and \(\mu^4K/[61\cdot123(98-u)]+(98-u)X/K+61a/X+123/a\ge4\mu\). The remaining \(K\)-coefficient \(c=\alpha-\lambda^3/(61u)-\mu^4/[61\cdot123(98-u)]\) is positive, giving \(D+3\lambda+4\mu+2\sqrt{cv}\). For the two rows take \((u,\lambda,\mu)=(20,9,34),(18,7,30)\). For \(a=1\) use \(G=2\) and spend \(\eta^3K/(122\cdot98)+98X/K+122/X\ge3\eta\) with \(\eta=30,25\), respectively. In the first two squared integer comparisons take \(U=61u,V=61\cdot123(98-u),W=\alpha UV-\lambda^3V-\mu^4U\), and subtract \((200-D-3\lambda-4\mu)^2UV\) from \(4vW\). In the \(a=1\) comparisons subtract \((200-D-82-3\eta)^2(122\cdot98)\) from \(4v(\alpha(122\cdot98)-\eta^3)\). These four exact margins (by regime, then by row) are **64964049864, 27400692480, 16406768, 7292560**, all positive. The final integer is the corrected scalar margin, not the earlier hand transcription.
+
+If \(a\ge b\), put \(x=1/(a+1)\). The actual \(F=1-(b+1)x/2,\ M=(b+3)/2+(b+1)x/2\); use \(G\ge3(b+1)x/b\) for \(b\ge2\), and \(G\ge4x\) for \(b=1\). The two lower scores are thus affine in \(x\). Their endpoint at \(a=b\) was proved above (the \(G\)-bounds match there), while at the **algebraic** endpoint \(x=0\) they are bounded by the same late-block lower bounds \(124+4K+392/K\) and \(165+2K+318/K\). No real cutoff is changed. Both actual cutoff orders are positive relative to 200.
+
+Recover the native full law by the actual counts: each early holding has \(NK\) restores, the two late blocks their own word counts. They partition the real original extensions, so their common lower bound 200 contradicts 199.133626. No variable-size sign checks are left, and no extra author spacing condition was added.
+
+The 21-point three-minimum controls for L678 and L719 do not satisfy this true first-release hypothesis. They are not new accepted originals, and the proposed two-score whole-law choice for them is not part of this receipt.
+
+**Acceptance.** Only L238/L267 move **U→P**. Unrestricted B.6 becomes **660/831 = 577 paper + 83 structured finite**, 171 remaining; the original A.6/A.9 chain, 105 separate targets, D9-limited B.6 and both native width ledgers are unchanged. No old whole-verifier call count was inferred.
