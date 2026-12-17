@@ -4776,3 +4776,15 @@ A_E\ge G_v(f)={}&189+49f+27v+14vf+14\min(v,f)-(9+10v)T(f)\\
 真 \(H\) 追加完整掩码 \((13,141,397,909,1933,4015)\) 得宽四 D9，\((Z,\delta(ba),\delta(vu),\delta(Wv))=(3412,-772,1706,-1657)\)，达 49。去首门追加 \((5,133,397,909,1933,4015)\) 得 \(Z=6824,A=-2026\)，不是原规范入口；将锐例末掩码改为 3981 得 \(Z=3960,A=-24\)，只有 \(X\) 的度超过 9（\(b\) 从 8 到 9）。两控制均真宽四且 \(b\) 严格少数，不是原猜想反例。2,670／3,150 孔型复算仅为校对，不承重。
 
 **源收据。** 原 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\)。按上表 \(M\) 升序每行 compact JSON＋LF，typed tag／原别名分组／带原 colex 分组三摘要为 \(\mathtt{f218cebd705c802ffd1872ad86108006b0bf6c1638736b9a2e49b186b8fe117a}\)、\(\mathtt{a2d1a0b0b2ab202d18ac3d99f3477e3c9b5c9bbfb76029ea70393c1d2f7f8d0d}\)、\(\mathtt{5215ea571624f0a817f414a2e530ef8f45f5f6e9c4abe5b287b8e44c92ab2840}\)。分组行 \([tag,aliases]\)，别名含 phase/cid/r/raw masks/reference array/mode（第三摘要再含原 colex）。数学独审通过；2 条用原价、6 条用固定替价，不宣称后一组六原银行判正。
+
+## §24. G7 cid17/r1+r3：真环境宽四排除首 5（一个原键纸笔）
+
+只接 085 原 \(\mathtt{v\_first}\) phase 0/mode 0 的 cid17/r1、r3（0-based flat 118、120）；同一规范键与两完整原别名：
+\[
+[0,[0,1,2,3],[0,0,1,1,3,3,5],0].
+\]
+物理真头 \((a,b,u,v,C,D,F)\) 为 \((0,0,1,1,3,3,5)\)。原字 r1 为 \(\mathtt{0123456}\)，colex \((3,5,8,12)\) 全单位，逆向物理 \(32,43,54,65\)；r3 为 \(\mathtt{0123546}\)，colex \((3,7,8,11)\) 全单位，逆向 \(32,53,45,64\)。即第二别名在定理里取 \(C,D\) 为物理 5、4，保留完整实际外关系；不是在同一外词求和中交换两个标记。两者都照用原四单位分 \(3([v\prec u]+[C\prec v]+[D\prec C]+[F\prec D])-4\)，无需替价。
+
+[原 085 环境契约](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md#L5-L11) 是**整份真偏序**宽至多四，不只七点头或某个显示层宽四。固定真实完整外词。若首实际外点 \(Y\) 等 \(v,C,D,F\) 中至少一个，或外词为空，用已独审的[§10 纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c099ee4a1842e3630e7286d019c91b86207f1ae1/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L422-L999)。其余分支：首点在七点外真实极小，全部前驱只能在 \(\{a,b,u\}\)；它在完整 \(K_v\)，若真实 mask 小于 5，会严格抢在实际 \(F\) 前，违规范（保持前六实名固定）。故只可能为 5 或 7。若为 5，则 \(Y\) 与 \(v,C,D,F\) 真两两不可比，且这四个自身也是反链，构成五反链，违反真实宽四。这里 \(Y\nless F\) 等由七点真下理想保证，不因相同掩码混成一枚。于是低门只能是 7，首外点真等 \(b\)，直接接已独审[§11.2 的 \(t=5\) 早 \(b\) 纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cf77f48e00abb30c9b1d02202c9403e7d95f6396/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L1267-L1301)；它用[§11.1 的真正首 7](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cf77f48e00abb30c9b1d02202c9403e7d95f6396/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L1005-L1265)，不调用 §11.3 的低 5（包括修订版 375 真晚窗）。三组（高、低 7、空）覆盖原宽四整入口，同一分随原词权回加。
+
+这不是 W5 推广：同物理七头后附真 \((5,141)\) 即有第一实际支持 5、真实宽五、全 \(Z=1694,N(b\prec a)=462\)。这个真模型只是阻止搬用宽四排除，不反驳原价或平衡存在。W5 已有 F 收据不变；其它 G7 原键此处不作目录接收。
