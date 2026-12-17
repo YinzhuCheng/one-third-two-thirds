@@ -976,3 +976,57 @@ A given real single mark participates in at most three pairs, three triples and 
 At L96 use \(H=311^4\,823^{24}\), with each absolute exterior mask given by its cumulative support plus all earlier exterior labels. There are exactly four markers omitting 10 and physical 10 still has degree nine, but 8 has degree 32. The original end-at-8 law has 32,536 words and \(A_8(H)=-100\). Thus keeping the true cutoff allowance at 10 does not justify dropping the four-mark range for 8 when a blocker is present. This is a local score failure outside the stated bound, not a counterexample to the conjecture.
 
 **Dependency update only.** The 39,583 existing words here move out of the original direct outer-word scan, leaving **87,287** of its former 126,870-word residual. The **19,428** block coverage, its remaining coefficient signs and the finite prefix proof of \(G(E)>0\) are not retired. Neither the older high-support route's block coverage nor its already-superseded 4,611 payment coefficients are counted again. The ten rows stay structured finite and external §12 still reads **100P+15F = 115/148**; neither native D9 width counts nor unrestricted B.6 change.
+
+#### A fifth mark for the local \(A_8\) inequality, and a separate four-mark use
+
+**Five true D9 marks: a local extension, not a tail retirement.** Normalize \(H\) by deleting the forced final string of 895 at the end-at-8 cut, as above. Keep all ten original head miss budgets, real nested ideals and original four gates. There are **17,915** true normalized rows of length five in the ten fixed heads. The exact append test from §19 is used with no support containing 8 and no support equal to 895; each step appends a nested gated true ideal and subtracts its omitted labels from their individual budgets. Statistically separate the raw words, the blocked words, and the tight representatives of those with a negative strict fifth coefficient:
+
+| Frozen row | Length-five words | With a wait for 9 omitting 10 | Negative fifth coefficient | Tight negative representatives |
+|---|---:|---:|---:|---:|
+| 95 | 1,211 | 0 | 0 | 0 |
+| 96 | 1,533 | 0 | 0 | 0 |
+| 97 | 1,533 | 0 | 0 | 0 |
+| 98 | 3,222 | 1,148 | 136 | 76 |
+| 99 | 1,401 | 0 | 0 | 0 |
+| 123 | 1,277 | 0 | 0 | 0 |
+| 124 | 1,598 | 0 | 0 | 0 |
+| 125 | 1,533 | 0 | 0 | 0 |
+| 126 | 3,151 | 1,077 | 106 | 50 |
+| 127 | 1,456 | 0 | 0 | 0 |
+| **Total** | **17,915** | **2,225** | **242** | **126** |
+
+A wait for 9 while omitting 10 creates the same obstruction to the exchange as before. Use exactly the strict end-at-8 recurrence above on each allowed \(H\), now with each of the five marks put in distinct slots before the fill ideal. On each admissible bare head order the earliest increasing cut sequence is obtained by taking the next maximum of its actual readiness slot and one past the preceding earliest cut. Then intersect the actual prefix ideals across the admissible bare orders at each coordinate. For each fixed complete head and tight support vector the strict placement set and original score are unchanged; use the minimum of the sums of the five original single-mark coefficients \(s(M)\) in its preimages. The independently checked negative fifth coefficient divided by this single-mark sum is at most \(34/10777<1/300\). A sharp ratio identity occurs for L98 with supports \((19,23,23,55,383)\), absolute exterior masks \((19,1047,3095,7223,15743)\): the actual fifth coefficient is \(-34\), the five singleton sum is 10,777, and the complete \(A_8(H)\) is positive at 55,990 on 36,800 words. The 126 count is for **negative tight representatives**, not all blocked words or all strict cut vectors.
+
+All lower marked subwords still use the signed allowances just established for lengths at most four. A given one of five real marks belongs to at most four pairs, six triples, four quadruples, and one quintuple. Thus its total allowance is at most
+\[
+ \frac47+\frac6{20}+\frac4{50}+\frac1{300}=\frac{401}{420}<1.
+\]
+This proves the same \(A_8(H)\ge A_8(\varnothing)>0\) for normalized length five under the stated true D9 budgets, with the tight signed fifth coefficients still load-bearing in the obstructed subdomain. It **retires zero old complete outer-word tests on its own**: any new tail marker of support 895 also omits 8. The true original budget of 8 admits at most five omissions here, so with a nonempty 895 tail the prefix to which \(A_8\) is applied necessarily has length at most four, not five.
+
+**The remaining old complete-word subset with a genuine terminal 895.** Separately take the residual 87,287 normalized words still checked directly after the preceding seven-point supplement. Select exactly those whose first cumulative support containing 10 has size at most six and whose last support is 895. Each has a unique representation \(E\,895^a\) with \(a\ge1\) and \(E\) not ending in 895. The first support containing 10 is already in \(E\), since 895 has size nine. Every marker here omits 8 by true nesting, so \(|E|+a\le5\) and \(|E|\le4\).
+
+On the same original exterior word the exact identity is
+\[
+ G(E\,895^a)=G(E)+aA_8(E).
+\]
+Indeed all appended markers wait for the other nine head labels. Putting every appended marker after the full head gives exactly the original \(G(E)\) subfamily. Otherwise 8 must be last among the head labels and the whole fixed exterior \(E\) must already precede 8. The pre-8 portion of the appended chain is its unique nonempty initial sequence, of any length \(1,\ldots,a\); these choices give the same original score, including both comparisons involving 8. Terms neither duplicate nor mix across underlying exterior words. The previous **four-mark** \(A_8(E)\) result applies, and \(G(E)>0\) is the retained §19 finite proof on this actual prefix. The five-mark result above is not used in this retirement.
+
+For replication enumerate the same nested gated head ideals under the original missing-label budgets in §19, save the position of the first support requiring 10, and group exactly the terminal-895 words with that first support of size at most six. Uniqueness is by the ten-row frozen head plus the complete support word. For each selected word strip its maximal terminal 895 run to get \(E\), de-duplicate within its original head, and apply the signed ideal recurrence if independently comparing the old result. The independent per-row counts and minima are:
+
+| Frozen row | Original full words leaving direct verification | Distinct actual bases \(E\) retained | Min \(G(E)\) (cross-check) | Min \(A_8(E)\) (cross-check) | Min full \(G\) (cross-check) |
+|---|---:|---:|---:|---:|---:|
+| 95 | 1,359 | 996 | 12,181 | 2,626 | 14,807 |
+| 96 | 826 | 604 | 10,566 | 2,266 | 12,832 |
+| 97 | 644 | 490 | 11,772 | 2,541 | 14,313 |
+| 98 | 400 | 308 | 10,422 | 2,241 | 12,663 |
+| 99 | 658 | 469 | 8,082 | 1,896 | 9,978 |
+| 123 | 1,359 | 1,021 | 11,576 | 2,554 | 14,130 |
+| 124 | 827 | 622 | 10,031 | 2,210 | 12,241 |
+| 125 | 644 | 490 | 11,724 | 2,565 | 14,289 |
+| 126 | 400 | 308 | 10,374 | 2,265 | 12,639 |
+| 127 | 652 | 479 | 7,617 | 1,856 | 9,473 |
+| **Total** | **7,769** | **5,787** | **7,617** | **1,856** | **9,473** |
+
+The tight L127 example is \(E=(567)\), \(a=1\), with absolute masks \((567,1919)\). There are 3,972 base restorations of score 7,617 and 817 original end-at-8 restorations of score 1,856 from that same base. The full 4,789 restorations have score 9,473.
+
+**Accounting.** It is this separate connection of a known four-mark inequality to the exact old-word subset that retires **7,769** direct full-word sign judgments, leaving **79,518** of the previous 87,287. In particular the **5,787** bases are not retired; all still belong to, and must be proved by, the retained §19 computation. The positive four-mark payment, the other sign dependencies of the preceding block routes and the role of the new local five-mark check are unchanged. The ten rows remain F; external §12 stays **100P+15F=115/148** and the native D9 widths and unrestricted B.6 are unchanged.
