@@ -1037,3 +1037,46 @@ For \(j=1,2\) the brackets have floored lower bounds 1936 and 733. For \(j=3,4,5
 After \(H\), use the common five private masks \((191,255,1279,319,4415)\) in the displayed order; append either true common chain \((13247,30719)\) or \((3583,19967,52735)\). Both closures have true width five and maximum incomparability degree nine. Their exact counts \((Z,N(ba),N(sW),N(ys))\) are \((113519,36650,37800,53005)\) and \((284212,91768,112560,94598)\). Thus \((\delta(ba),\delta(sW),\delta(ys))=(-3569,-119,45496)\) and \((-8908,53468,-418)\). The very same fourteen-head needs the other of the two pairs in these controls; a new common maximum in the first case equalizes cardinality without changing any count. The actual first common point has a different head support, so these controls do not contradict a rule reading the full projections.
 
 This analytic existence proof uses fixed short-prefix and eleven one-variable binomial endpoint calculations, not the earlier early-prefix scan or the static selector's finite grid. It is not an assertion that the older static implementation or any formal original-key dependency has been removed.
+
+## Static selection, second block: fixed \(y,s\) on 650 true fourteen-heads
+
+This is a **structured finite** replacement for part of the three-versus-two projected selector, not a consequence of the two-pair existence theorem above. Keep its true fourteen-point domain (three \(A\)'s, two \(B\)'s, the same lower ideal and exterior support, width five and D9). Count \(a_0,b_0\) as the numbers of private points on the two sides that truly miss \(s\). Consider \(a_0+b_0\ge2\) only. A static pass below commits to the two opposite directions of the **same actual pair** \(\{y,s\}\) for the whole poset; neither minority nor the chosen pair is varied with the common order.
+
+### A short test on a true early ideal
+
+Fix the actual common order and first condition on one of the true \(B\) orders. Call that order \(B_1\prec B_2\) and include all induced predecessors when forming this conditional model. Do not combine two possible \(B\) orders before checking the test. Cut immediately before the first common point, or at the true end if there is none. Fix the exact early \(A\)-ideal \(I\) of size \(k\), together with the true late-\(A\)/common order. Every legal internal order of this **same** early set has the same available late placements: a late label reads its actual predecessors among the early names, not their ranks within the prefix.
+
+The seven labels of mask 431 are already early. If \(s\) is late, each word hits \(ys\) and scores \(+2\). Otherwise, for \(j=0,1,2\) use \(s\) and the first \(j\) actual \(B\)'s in the early mask. Let \(F_j\) be the true bare \(\delta(ys)\) of this prefix with \(W\) early. Let \(G_j\) be the same score with \(W\) deleted from the early set, if the early set is a true ideal without it. Count a bare score by the actual ideal recurrence \(3N(y\prec s)-Z\); for instance, in deleting a maximal label, deletion of \(s\) contributes all surviving orders to the hit count if \(y\) remains. An impossible late-\(W\) branch contributes nothing. For a possible one take
+\[
+ H_j=F_j+(3-k-j)_+\min(0,G_j).
+\]
+To see the bound, first restore \(B\) in the same deleted-\(W\) suffix. Each of the \(k+j\) early private names and the first common point consumes a different exterior incomparable place of a late \(W\). Its possible late placements therefore number at most \((3-k-j)_+\); a signed debt is paid only with the corresponding original prefix from which \(W\) was deleted. The cut and its multiplicity do not depend on the order within \(I\).
+
+Let \(d\) be the actual number of late \(B_2\) places in the fixed suffix (before restoring a late \(W\)), with \(0\le d\le8-k\). The single late \(B_2\) has weight exactly \(d\). Two late \(B\)'s have at most \(d(d+1)/2\) placements: in a shared outer hole there is exactly the conditioned \(B_1\prec B_2\) order, not two. Both-early is legal and has weight one. Thus the true grouped original score is at least
+\[
+ H_2+dH_1+\tfrac12 d(d+1)\min(0,H_0).
+\]
+Require \(H_1,H_2>0\) and a positive value at \(d=8-k\). Concavity gives strict positivity over the actual interval, including \(d=0\). This certificate evaluates the two ends after conditioning on actual sets and the true \(B\) order; it is not a seven-cutoff sign calculation.
+
+The seven components have the following numbers. The last column counts their old **named** cutoff inputs, with the original bounds \(0\le h_i\le9-\nu_{14}(i)\) and \(h_i\le h_j\) for actual \(i<j\), before any positivity test.
+
+| \((a_0,b_0)\) | Passing true heads | Short records | Minimum at \(d=8-k\) | Old cutoff inputs |
+|---|---:|---:|---:|---:|
+| (3,1) | 115 | 1014 | 1170 | 148112 |
+| (3,0) | 98 | 822 | 1170 | 261133 |
+| (2,2) | 126 | 1066 | 1622 | 158786 |
+| (2,1) | 123 | 968 | 620 | 385186 |
+| (2,0) | 86 | 660 | 620 | 375834 |
+| (1,2) | 69 | 507 | 1 | 207806 |
+| (1,1) | 33 | 167 | 698 | 181333 |
+| **Total** | **650** | **5204** | **1** | **1718190** |
+
+For reproduction take the 106 and 19 genuine side types described above, filter their products by full transitive closure, width and degree to obtain the 1438 true heads, then run the displayed test for every allowed \(B\) order and \(A\)-ideal. Canonicalizing the **heads** by true support-preserving relabeling does not permit identifying distinct late \(B\) orders or sorting unrelated cutoffs in the old input count. The +1 endpoint is reached by appending private masks \((255,175,1791,319,4415)\) to the fixed nine-head, using all three \(A\)'s early. Its three \(H\)'s are \((-1166,1215,11416)\), and \(11416+5(1215)-15(1166)=1\).
+
+### Reverse direction and dependency boundary
+
+Every accepted head has an \(A\)-point missing \(s\); fix one minimal such \(A_0\), which is actually external-minimal by transitivity and the two-side decomposition. For a complete exterior order, take \(k\) to be its first same-side private run, positive on \(A\) and negative on \(B\), zero if the first point is common. With \(w_0,s_0\) the number of actual initial exterior points missing \(W,s\), the nine-head short count uses \(-2\le k\le3,\ 0\le w_0\le3,\ 0\le s_0\le4\). It can be reproduced by the ordinary named ideal recurrence with a true ordered exterior chain: for each chain position \(i\) start with support 431, omit the other child when \(i\le |k|\), and include \(W\) or \(s\) when \(i>w_0\) or \(i>s_0\), respectively. Stop after the last indicated cutoff or initial private run (an additional full common top changes no comparison counts). This computes the exact original score for the fixed exterior order since the complete nine-head supports and actual exterior order determine its head insertions.
+
+Only \(s_0=4\), \(B\)-first runs of length one or two can give negative \(\delta(sy)\), with deficits at most 87 and 250 respectively. For a negative group \(A_0\) must be among the first four exterior points, since it truly misses \(s\) and all four exterior incomparable places of \(s\) are already used. Move this same named point to the first exterior position, preserving the full order of all other names; the actual \(A\)-first receiver is nonnegative on its own, with at least 600. Recovering a preimage by returning \(A_0\) to position two can owe at most 87 (only one \(B\) fits before it), and positions three and four can owe at most 250 each. Thus the fixed-deleted-word group pays \(600-87-2(250)=13>0\), and no receiver is used as a debt source. Both strict directions now hold after summation on the true entire law.
+
+For these **650 heads only**, choosing \(y,s\) no longer requires their \(1{,}718{,}190\) old sign inputs out of \(4{,}711{,}191\); the **5204** short endpoint records and the common short reverse bounds remain load-bearing. The old certificate stays available for other pair signs or uses and for all other heads. The historical exceptional head still has **1425** old inputs and follows its separate genuine-projection/cross-order payment. This section asserts no additional selector block, no catalogue changes and no grade change.
