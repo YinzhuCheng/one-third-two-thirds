@@ -3619,3 +3619,44 @@ For an exact cover replay, regenerate the same 240 projected records including m
 Intersect each pair of independent boundary lines by integer Cramer determinants, make the denominator positive, and test the remaining inequalities after multiplication by that denominator. A nonempty polygon has a vertex, including degenerate cases; pairs and singletons are already allowed. This checks **integer linear dominance only**, not a new score inequality for any of the original records. Exactly 196 records first pass with one representative, 37 need two, and seven need three. For a true three-point example the target \((1026,192,1296)\) (projection \(\texttt{xcabz}\), \(m=1\), no clips) dominates representatives \(1,16,17\) with respective weights \((15,230,394)/639\): the resulting coordinates are \((655614,122688,827328)/639\), with the first two exact and the third strictly smaller.
 
 Thus the 219 cubic sign checks of the direct proof can be replaced by **18 cubic signs plus three squares on representatives**, with a fixed exact convex-cover verification. The 240 structural coverage records are still required. This is a smaller structured finite proof of the same L781/L806, not a paper upgrade, not additional original coverage, and not a retirement of some other certificate.
+
+## 54. The common predecessor of two true side points: two paper terminals
+
+The exact [frozen original lines L767 and L773](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L767-L773) are \((3,8,[0,0,1,1,2,1])\), \((3,8,[0,0,1,1,3,1])\). As in the true skip convention, \((a,x,u,b,z,c,w,y)\) are the actual labels \(1,\ldots,8\), with displayed \(1,\ldots,5,7\), unprinted \(c=6\) and actual last minimum \(y=8\). In both, \(D(u)=D(b)=\{a\}\), \(x<z\), and \(w\)'s only displayed predecessor is \(a\). The optional \(a<z\) makes no difference to this proof. These two exact semantic keys have zero intersection with the 547 previously accepted.
+
+If \(c<w\), true closure and nonminimality make \(D(c)=\{a\}\). Delete \(c\) and restore it uniformly from its real first allowed position through its first actual successor; then \(h_w\ge2h_c-h_a\ge h_a+10(.6666)\ge7.666\), contradicting the original **displayed** cap \(7.184\). The reverse \(w<c\) is impossible by the author mean order. Thus \(D(w)=\{a\}\) and \(c\parallel w\). Keep the fixed price
+\[
+F=2f_y-1+54[y\prec w]+18([w\prec z]+[w\prec c])
+ +\tfrac52\sum_{v\in\{z,c\}}\sum_{d\in\{u,b\}}[v\prec d].
+\]
+All seven priced comparisons are genuine inverse directions in the numbered original entrance (forced zeros pose no problem). A.6, A.7 and unrestricted A.9 still give \(2h_y-1<17.931\) and individual inverse probabilities at most \(q_0=.333334\). The sum of weights is 100, so the upper bound is \(51.2644\). Below we prove the full original \(\mathbb EF>51.4\), without a width, degree or exterior length restriction.
+
+### Real triangular regrouping and the arrival counts
+
+Delete \(a,w,y\), holding the entire actual bottom word unchanged. Insert \(a,w\) at their real holes \(h,k\) numbered from 1, with \(1\le h\le k,\ h\le A,k\le W\) at their actual first-successor cutoffs, and just the true \(a,w\) order in a shared hole. If \(w\) is beyond the first real \(y\)-successor, every \(y\) restoration hits \(y\prec w\) and gives score at least 55. Otherwise both insertions precede that successor and share the same genuine \(K\) restores of \(y\). Write \(D\) for the effective early \(w\) cutoff, \(m=\min(A,D)\), \(v=D-(m-1)/2\), \(n_k=\min(k,m)\), \(N=\sum n_k=mv\), \(S=\sum kn_k\). For this group the weight is exactly \(KN\), and \(f_w^{(-y)}=k+1\). In particular
+\[
+ S/N=(D+1)/2+(m-1)/4-(m^2-1)/(24v)\ge(D+1)/2+(m-1)/6.
+\]
+This and AM–GM give \(K+54(1+S/N)/K\ge\sqrt{108v+324+90(m-1)}\) for the rank and \(yw\) portion.
+
+In the same bottom word the first and second actual targets from \(\{z,c\}\) have positions \(p<q\); let \(i,j\) count side labels \(u,b\) already seen at those two arrivals. Precisely \(4-i-j\) of the four side inverses hit, and \(0\le i\le j\le2\). The true \(x<z\) forces \(q\ge3+j\), while always \(p\ge1+i\). Every early side label follows \(a\), so a target after \(l>0\) side labels has position at least \(m+l\). For \(m\ge2\) also \(p\ge2+i\): if \(i>0\) this follows from the side bound; if \(i=0\), \(z\) needs \(x\), and a first \(c\) without earlier \(x\) must have a predecessor implying \(a<c\), so it cannot be at position 1 when \(A\ge m\). Writing \(f_m(t)=\sum_{k\le t}\min(k,m)\), the true two \(w\)-hit masses sum to \(H=f_m(\min(D,p))+f_m(\min(D,q))\). Thus the actual conditional lower bound is
+\[
+ \sqrt{108v+324+90(m-1)}+18H/N+\tfrac52(4-i-j).
+\]
+
+**If \(q\ge D\)**, take the full 18 from the second hit. Because \(\min(k,m)/k\) decreases in \(k\), early relative mass dominates that of a full triangle. Together with \(S/N\ge(D+1)/2\) the lower bound is
+\[
+ \sqrt{108(D+3)}+18+\tfrac52(2-i)
+ +18\min\{1,(i+1)(i+2)/[D(D+1)]\}.
+\]
+For \(D\ge8\) its first two terms already exceed 51.4. At the seven integer points \(D=1,\ldots,7\) the minima over \(i=0,1,2\), rounded down, are \(56.78,52.23,51.45,52.29,53.49,54.24,54.72\). The tight one is \(\sqrt{648}+26>51.4\) at \(D=3,i=0\).
+
+**If \(q<D\)**, set \(s=i+j\). The real positions above give \(H\ge4+s,\ 8+2s,\ 9+ms\) for \(m=1,2,\ge3\) respectively. In the last case a target with no preceding side uses \(f_m(2)=3\) or \(f_m(3)=6\); if \(l>0\) sides precede it, \(f_m(m+l)\) supplies its base amount and \(ml\). The lower bound at fixed \(v,m\) is affine in \(s\), so only \(s=0,4\) are needed. For \(m=1,2\) the two expressions are bounded by \(\sqrt{108v+324}+72/v+10\) and \(\sqrt{108v+324}+144/v\). For \(\sqrt{108v+h}+L/v+C\), Cauchy and AM–GM give \(t+C+3\sqrt[3]{108L(h-t^2)/(4h)}\); use \(t=10,9\) respectively for lower bounds \(>53.10,>51.85\).
+
+For \(m\ge3,s=4\), take \(h=90m+234,\ L=72+162/m,\ t=15\); \((72+162/m)(h-225)/h>69\) follows from \(270m^2-918m+1458>0\) and gives \(>51.91\). For \(m\ge3,s=0\), use the effective triangle \(N=\ell(\ell+1)/2\). Since \(n_k\le k\), filling the earliest layers minimizes the moment; the partial-triangle moment is the chord of the convex function \(N\sqrt{8N+1}/3\). Hence \(S/N\ge(2\ell+1)/3\). The bound is at least \(\sqrt{144(\ell+2)}+324/[\ell(\ell+1)]+10\). For \(d=\ell+1/2\) use \(\sqrt{144d+216}\ge6+\sqrt{120d}\) and \(\ell(\ell+1)\le d^2\). Weighted AM–GM then gives \(16+\frac54\sqrt[5]{120^2\cdot1296}>51.57\). The real group sums and the late words all give the strict target. The seven explicit integer evaluations and the one-variable inequalities are direct paper endpoints, not a new multi-axis cutoff table.
+
+### Whole-law boundary and source uptake
+
+With complete head \((0,0,1,1,3,9,w,0)\) and exterior-chain cumulative head supports \(59,59,127^7\), compare \(w=1\) with \(w=5\). The single changed relation is the added true \(u<w\). Their counts are \((Z,\sum f_y)=(7854,70686),(3927,35343)\), and the seven hit counts \(yw,wz,wc,zu,zb,cu,cb\) are \((2604,3434,3672,4420,1666,4182,0)\) and \((1638,935,1020,1428,833,1275,0)\). The original-law \(10\sum(F-51.4)\) is \(240164\) and \(-26068\), respectively. The second is a true price failure on the L776 geometry, not a counterexample to the original entrance, since \(1638/3927>q_0\) in the \(y\prec w\) inverse. L770/L776 and their different common-price question remain outside this uptake.
+
+Only L767 and L773 move **U→P**. Unrestricted B.6 becomes **549/831 = 502 paper + 47 structured finite**, leaving 282. No old per-row call count is certified or rerun, and D9-restricted coverage, the separate 105 candidate family and both widths are unchanged.
