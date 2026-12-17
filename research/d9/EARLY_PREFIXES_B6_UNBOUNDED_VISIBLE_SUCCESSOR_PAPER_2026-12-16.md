@@ -2924,3 +2924,64 @@ The bare moments are \(N=15,T=66,N(w\prec z)=5,N(z\prec e)=6,N(u\prec x)=8\), gi
 Only 2,3,11 can fail alone. If 11 is feasible, 15 is feasible as well, and their joint \((N,T,B)=(11,66,28)\) gives \(2\sqrt{270}+28/11=35.408807\ldots>35.273420\). Independently, 2 feasible implies 3 and 7 feasible; their joint tuple is \((15,84,70)\). If 3 but not 2 is feasible, pair 3 with 7 to get \((12,67,61)\). Both bounds are above \(36.41\). There is no reuse between payments: any participating positive cut is deducted from its standalone term. This gives the stated \(35.408807\ldots\) lower bound on the full law.
 
 Thus the six exact semantic \((t,m,D)\) keys, disjoint from the former 469, are new unrestricted local paper replacements: **475/831 = 446 paper + 29 structured finite**. Fixed short prefix moments, the original A.6/A.7/unrestricted A.9, and \(q_0\) perturbation still carry weight. The historical per-row sign-call counts, the open seven-label question, the 105 separate candidates, and all D9-specific ledgers are outside this acceptance.
+
+## §41. Five seven-label forks: exact early-prefix certificate and two later risk cuts
+
+Use the true head \(a,x,u,b,z,w,y\), with \(y\) the last minimum, and side label \(e\) the unique member of the first four missing from \(D(z)\cup D(w)\). These exact \((t,m,D)\) keys come from the [frozen original certificate](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt):
+
+| Source row | \(t,m\) | Displayed complete masks | \(e\) |
+|---|---|---|---|
+|249|\(2,7\)|\((0,1,1,3,3,5)\)|\(b\)|
+|682|\(3,7\)|\((0,0,1,1,2,5)\)|\(b\)|
+|684|\(3,7\)|\((0,0,1,1,2,9)\)|\(u\)|
+|692|\(3,7\)|\((0,0,1,1,3,5)\)|\(b\)|
+|694|\(3,7\)|\((0,0,1,1,3,9)\)|\(u\)|
+
+The true physical \(y\) is added only in the mathematical head; the source tuples have six masks. Rows 684 and 694 are the physical \(u,b\) exchanges of 682 and 692, respectively, carrying all true support sets and the side comparison along with the exchange, not assuming an exterior symmetry. Thus it suffices to use the three representative heads with \(e=b\). Then \(a<e\), \(D(w)=\{a,u\}\), and \(D(z)\cup D(w)=\{a,x,u\}\).
+
+The fixed whole-law score is \(Q=2f_y-1+54[y\prec w]+24[w\prec z]+20[z\prec e]\). Its three comparison directions really are inverse to the original mean-rank names. Original A.6 at \(q_0=.333334\), A.7, and unrestricted A.9 give \(\mathbb E Q<16.102+98q_0=48.768732\), as in the preceding \(m=7\) bounds. We will certify the exact sharp uniform lower bound \(L=56713/1155=49.1021645\ldots\), without use of those upper input constraints in the local proof.
+
+### Real layers, cutoff, and donors
+
+Fix the entire true exterior word \(E=g_1\cdots g_s\). Delete \(y\). In a bottom word let \(j\) be the actual rank of \(w\), \(K\) the number of real initial gaps to restore \(y\), and \(k\) the count of exterior labels before all six remaining core names have appeared. With \(H=24[w\prec z]+20[z\prec e]\), this word contributes \(K^2+54\min(j,K)+KH\) on exactly \(K\) original orders. If \(j>K\) it pays at least 55. Otherwise the mean is \(K+54j/K+H\). A block of bottom words with common \(K\) and moments \((N,T,B)=(\#\text{words},\sum j,\sum H)\) has mean \(K+54T/(KN)+B/N\).
+
+The \(w\prec z\) direction pays at least \(2\sqrt{54\cdot3}+24\); the \(z\prec w\prec e\) direction pays at least \(2\sqrt{54\cdot5}+20\). Only \(e\prec z\prec w\) can lose. There \(w\) is the last core name, \(j=6+k\), so \(k\ge6\) is already safe. Any exterior point before \(w\) that waits for \(y\) gives \(j>K\); if it waits for \(w\), \(w\) cannot be last in that layer. Thus only early points before the first marker waiting for \(w\) or \(y\) can cause debt. All completed layers up to a known such prefix have the same \(K\): there are no true \(y\)-successors among those markers or the six core labels. For any later joint block in this proof, the common \(K\) follows in the same way from the unchanged completion layer and actual fixed suffix.
+
+For \(k=3,4,5\) first consider a potentially losing word with \(z\) after \(g_k\). Delete \(z\), fixing all other positions, and restore it immediately after \(w\). It is a legitimate \(w\prec z\) donor at the **same** \(k\): all first \(k\) exterior points already preceded \(z\), and \(a,x,e\) must be before \(z\) in a loss, so among the remaining core labels only \(u\) can split loss positions after \(g_k\). There are at most two losses per donor. The losing \(w\)-ranks \(6+k\) and the donor rank \(5+k\), with the additional 24 on the donor, give at least \(2\sqrt{54(5.5+k)}+8>L\). The reverse is fixed by the delete-\(z\) word. Subtract the donor from its former independent positive block, including in layer five.
+
+At \(k=5\) with \(z\) already before \(g_5\), only cuts with \(e,z\) both present can lose. Fix the actual ideal at the marker, the identities of the earlier exterior points, and the complete suffix. Move \(z\) immediately before \(e\); if \(x\) has not already arrived there, move \(x\) as well, in order \(x,z,e\). This is legal since \(a<e\), \(x\) is minimal or waits only for \(a\), and both moved names advance, within the same ideal. With at most nine labels before \(g_5\), a donor and all its preimages number at most \(1+9+\binom92=46\), by choosing the old positions of one or two names (with \(x\) before \(z\)). Hence the group has at least a \(1/46\) weight of \(z\prec e\) and pays \(2\sqrt{594}+20/46>L\). The donor belongs to the \(z\)-before-\(g_5\) group, disjoint from the first donor class.
+
+For \(k=3,4\), after the independent cases and the same-layer donor just described, the only risk cuts before \(g_k\) are \(I=27,31\): these contain \(a,x,e,z\), exclude \(w\), and differ only by \(u\). The subsequent core suffix is forced (\(u,w\) or \(w\)). In layer two the remaining potentially weak cut is \(I=11\), with true suffixes \(z,u,w;\ u,z,w;\ u,w,z\), giving \((N,T,B)=(3,23,24)\) per such prefix. Its deficit relative to \(3L\) is less than 1.3. For the other cuts excluding \(w,11,27,31\), direct recovery of the remaining core suffix in the three layouts gives respectively \(8,12,11\) cuts; the lowest individual margins above \(L\) exceed \(3.14,2.69,2.69\). To reproduce these fixed bare moments, recover each legal core suffix from \(I\) with \(w\)-rank \(|I|+2+\) its suffix rank, and apply \(2\sqrt{54T/N}+B/N\). In particular start with a \(+20\) reward if \(z\in I,e\notin I\): that hit has already been forced. If both are already in \(I\), it is safe in this small suffix check to omit any previous positive hit.
+
+### The fixed 82-node certificate
+
+Use actual core ideals numbered by physical six-bit masks. A partial state \(U[I]=(n,t,b)\) has actual prefix count \(n\), known \(w\) absolute-rank sum \(t\) and accumulated reward \(b\). Start at \((1,0,0)\) in the empty ideal. With \(k\) real markers already passed, \(\mathcal T_k\) traverses ideals by size and adds to the state for \(I\cup\{v\}\) for each released missing \(v\) the contribution
+\[
+ (n,\ t+n[v=w](|I|+k+1),\ b+24n[v=w,z\notin I]+20n[v=z,e\notin I]).
+\]
+Retain all intermediate ideals. At the next known marker retain every compatible **proper** ideal (including those already containing \(w\), if the whole core is not finished). The full ideal 63 contributes to the completed layer and is not expanded across another marker. Let \(C_i\) be the cumulative union of actual core supports through marker \(i\); the filter is \(C_i\subseteq I\). This does not assume that physical support sets are nested: all previous supports are already satisfied at the current ideal, so cumulative union gives exactly the same filter. Marker supports in the possible-risk prefix are ideals excluding \(w\); \(y\) is not in these six-bit states. Includes-zero support is allowed as a safe enlargement.
+
+With known cumulative prefix \(P=(C_1,\ldots,C_r)\), let \(U\) be the intermediate vector **after** \(\mathcal T_r\), available for the next filter, and let \(A(P)=(N,T,B)\) sum all completed layers through \(r\). Start at \(r=0\) by applying \(\mathcal T_0\); to advance, filter proper ideals by the next \(C\), apply \(\mathcal T_{r+1}\), and add its completed moments. The relative lower bound for these completed layers is
+\[
+ \Phi(P)=\min_{K\in\mathbb Z_{\ge1}}(KN+54T/K+B-LN),
+\]
+attained at the first positive \(K\) with \(K(K+1)N\ge54T\). The integer choice is exact for the original mass. For the unknown later dangerous cuts put \(c_2=7.54,c_3=5.02,c_4=2.63\), each above \(L-2\sqrt{54(6+k)}\). A fixed-source group at \(I=27,31\) in that layer can lose no more than its negative part \(\min(0,b-c_kn)\). These two ideals already contain \(z,e\), so the stored \(b\) is the actual \(20[z\prec e]\) sum and its forced completion has \(w\)-rank \(6+k\). Write \(D_k(U)=\sum_{I=27,31}\min(0,b_I-c_kn_I)\), and \(U[J]\) for retaining just ideal \(J\). For the allowed proper ideals \(\mathcal J\) excluding \(w\), the safe later budgets are
+\[
+\begin{aligned}
+ R_3(U)&=D_4(U),\\
+ R_2(U)&=D_3(U)+\sum_{J\in\mathcal J} D_4(\mathcal T_3(U[J])),\\
+ R_1(U)&=D_2(U)-1.3n_{11}+\sum_{J\in\mathcal J}D_3(V_J)
+        +\sum_{J,H\in\mathcal J}D_4(\mathcal T_3(V_J[H])),\qquad V_J=\mathcal T_2(U[J]).
+\end{aligned}
+\]
+Each unknown marker passes or rejects an entire group at its actual ideal, so negative-part relaxation is safe. Keep the provenance splits shown in the formulas, coupling \(n,b\) before taking the negative part. A nonexistent marker or one waiting for \(w\) or \(y\) need not produce any debt; allowing it in the lower budget remains safe. No fourth- or fifth-marker support list is evaluated.
+
+A reproducible acceptance procedure is to start at the empty prefix and verify its \(\Phi\) for each head, then visit every legal next cumulative mask \(C\in\mathcal J\) containing the preceding one. At each visited nonempty prefix check \(\Phi\ge0\) in case the open markers end there, and stop if \(\Phi+R_r\ge0\); only otherwise descend. In integer arithmetic, for the indicated minimizing \(K\), the latter sign is the sign of
+\[
+ 115500(K^2N+54T+BK)-5671300NK+1155K(100R_r).
+\]
+Use \(R=0\) for the independent \(\Phi\) test. The independently replayed node counts are \((1,11,0,0)\), \((1,15,10,0)\), \((1,14,27,2)\) for 249,682,692, respectively (prefix lengths 0,1,2,3), **82 nodes** total. Only \((9),(11)\) descend for 682; only \((0),(9),(11),(13),(9,27)\) descend for 692; none descend for 249 after the one-marker inspection. The final two triples have \((N,T,B)=(231,1638,2300)\), \((222,1557,2260)\), each with zero \(R_3\) and nonnegative \(\Phi\) (first exactly zero). The minimum scaled margins over stopped nodes, in head order and by prefix length (empty is its independent test), are \((169012000,53333760,-,-)\), \((245766000,114309930,243780800,-)\), \((211024800,55808620,17898840,0)\). This finite recurrence and the bare second-layer moments remain **load-bearing**.
+
+In the L692 calibration with beginning exterior supports \(9,27\), the single last-cut subblock at \(I=31\) has \((N,T,N(w\prec z),N(z\prec e))=(42,336,0,9)\), whereas the **entire** second layer is \((51,408,0,11)\). Neither may be confused with the early prefix total or averaged with another exterior word. The full actual exterior chain with supports \(9,27,27,63^{10},127\) gives L692 exact \(Z=4620,\sum Q=226852\); the physical exchange uses \(5,23,23,63^{10},127\) for L694 and gives the same counts. Every exterior label also waits for the earlier chain. Thus the certified bound \(L=56713/1155\) really is attained.
+
+The five source identities are distinct and have zero overlap with the old 475. They enter as **structured finite, not paper**: unrestricted B.6 is now **480/831 = 446 paper + 34 structured finite**, with 351 local obligations not yet replaced. Original A.6/A.7/unrestricted A.9 and \(q_0\) remain upstream. This records no old per-row sign-call estimate, open-side-label result, separate 105-candidate credit, D9-limited change or width grade change.
