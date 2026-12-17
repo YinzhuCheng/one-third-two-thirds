@@ -3970,3 +3970,53 @@ Every term of degree five or more is pruned with the same invariant. The 545 rea
 On their separately normalized true-law vectors, the positive convex weights \((100816,729837,114820,54527)/10^6\) make every coordinate strictly less than its same author cap \(8.79301,q_0,q_0,q_0\), by cross-multiplication of the recorded integers. This obstructs uniform strict separation using these four coordinates and nonnegative fixed weights; it is not a single poset, a violation of the original theorem, or another source intake. The two finite routes remain separate.
 
 **Formal acceptance.** Only L484/L485/L498/L499/L517/L518/L531/L532/L548/L567/L586/L598 move **U→F**, after exact semantic anti-join against all 566 previously credited keys. Unrestricted B.6 becomes **578/831 = 516 paper + 62 structured finite**, 253 remaining. Neither the A.6/A.9 inputs nor the source perturbation are bypassed. The old author per-row verifier count is not established or rerun here. Restricted D9, the separate 105-candidate family, and both native widths are unchanged.
+
+## 62. The true sixth rank pays for a late last minimum: twenty paper terminals
+
+Use the [frozen 831 original tuples](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) and [physical label rule](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L12-L35) at \(m=5\). The first five physical labels are \(a,x,u,w,y\); \(z\) denotes actual mean label six, not the first exterior to occur in any random word. The 37 two-minimum and 35 three-minimum originals comprise this layer; 35 were included in §5. In each entrance \(y\) is actually the last minimum. If the complete poset ends at five, use only the author's equivalent end case with a single common maximum appended; every old extension, old rank, and old comparison is unchanged. A five-mask *display* alone does not trigger this extension. Do not append a mask to the frozen original tuple.
+
+| Case | Admitted frozen lines | Actual displayed complete strict predecessors | Count |
+|---|---|---|---:|
+| A | 162 | \(t=2,\ (0,1,1,7,0)\) | 1 |
+| A | 175–178 | \(t=2,\ (0,1,3,7,0,d)\), \(d=1,3,7,15\) | 4 |
+| A | 628–633 | \(t=3,\ (0,0,1,7,0,d)\), \(d=1,2,3,5,7,15\) | 6 |
+| B | 164–168 | \(t=2,\ (0,1,3,3,0,d)\), \(d=1,3,7,11,15\) | 5 |
+| C | 625,626 | \(t=3,\ (0,0,1,2,0),(0,0,1,3,0)\) | 2 |
+| D | 161,627 | \(t=2,3\) respectively, \((0,1,1,5,0),(0,0,1,5,0)\) | 2 |
+
+The true \(D(w)=7\) filter has 23 originals, with twelve old intersections (L179–183 and L634–640). The true \(D(u)=D(w)=3\) filter has eleven, with six old intersections (L169–174). The above counts are the residual eleven and five, plus the exact two C and two D originals, not the mother counts.
+
+**Original upstream.** Retain \(q_0=.333334\), actual mean-rank labeling and inverse bounds (A.6), and unrestricted displacement (A.9), so \(h_z\le7.79301<7.8\). Independently use the real adjacent gap in [the author's Appendix B.9, equation (B.9.2), p. 72](https://www.stevenheilman.org/~heilman/papers/one_third_two_third.pdf#page=72). Its \(0.334\) scope contains \(q_0\); since \(y\) is minimal, \(w_y=h_y\) in the author's waiting notation and \(h_z\ge1.092h_y+.43\). This is an input from the rank-gap argument, not a consequence of displacement or of Corollary B.9.2. Therefore \(2h_y-1<12.5\). No degree or width bound is used.
+
+### A and B: common \(y\)-holes with actual \(z\) rank
+
+Delete \(y\) from a true extension, fix the complete remaining word \(\rho\), and let \(K\) be the number of genuine slots up to the first true remaining successor, or through the true end if absent. With \(r=f_\rho(w),s=f_\rho(z)\), the exact conditional values of \(2f_y-1,[y\prec w],f_z,[z\prec y]\) are respectively \(K,\min(1,r/K),s+\min(1,s/K),(1-s/K)_+\). If \(s<K\), then \(s\ge2\): \(z\) is not minimal, and if \(y<z\) its own rank is already at least \(K\); elsewhere a real other predecessor remains in the bottom word. All conditional means are weighted by the actual \(K\) restorations.
+
+Put \(F=2f_y-1+80[y\prec w]+2f_z+27[z\prec y]\). When \(r\le K\), the \(s\ge K\) group gives \(3K+80r/K+2\) or better. The \(s<K\) mean is \(K+80r/K+27+s(2-25/K)\), affine for \(2\le s\le K\). Thus on every true bottom
+\[
+ \mathbb E_\rho F\ge
+ \min\{3K+80r/K+2,\ K+(80r-50)/K+31\}
+\]
+in the early part, and at least \(80\) if \(r>K\). In A, \(r\ge4\), so AM–GM gives \(\min(2\sqrt{960}+2,2\sqrt{270}+31)>63.86\), against the whole-law \(12.5+2(7.8)+107q_0=63.766738\).
+
+For B take \(G=F+25[w\prec u]\) with whole-law upper bound \(72.100088\). Delete \(w,y\) and retain all other names. Write \(R\ge2\) for the last actual \(w\)-predecessor's rank and \(J\) for the first retained true \(y\)-successor rank (terminal slot when absent). The true \(w\)-holes start at \(R+1\) and are consecutive. After restoring it at \(r\), the true count is \(K_r=J+[r\le J]\); \(r>J\) gives the certain \(y\prec w\) comparison and is kept separately. The \(d\) early rows thus all have the same \(K=J+1\). For this fixed \(K\), both lower expressions have the same linear slope \(80/K\) in \(r\), so their minimum commutes with this equal-\(K\) averaging, using \(\bar r\ge(d+5)/2\). In the first true \(w\)-slot, \(w\prec u\) is actually possible in all \(K\) recoveries: the two names have the same true predecessors, and \(u\) lies strictly after \(R\) before this insertion. At a tied slot the order is \(w,u\). The early mean is therefore at least
+\[
+ \min\{2\sqrt{120(d+5)}+2,\ 2\sqrt{40(d+5)-50}+31\}+25/d.
+\]
+For \(1\le d\le5\) the two sides each strictly exceed \(72.15\). For example, for \(2\sqrt{Ad+B}+c+25/d\) cross-multiplication gives \(40000d^2(Ad+B)-((7215-100c)d-2500)^2>0\); the least slack from the five substitutions is \(275975\). For \(d\ge6\) the two functions increase: \(Ad^2>25\sqrt{Ad+B}\) at \(d=6\) and its ratio only increases. This proves B strictly above its whole-law cap without a cutoff grid.
+
+### C and D: two further true contiguous-prefix payments
+
+In C the true \(x\) is minimal and \(w\) waits for \(x\), possibly also \(a\). Use \(F_C=2f_y-1+36[y\prec w]+28[x\prec a]\), whose upper bound is \(33.833376\). Delete \(x,w,y\), fix the rest and let \(s\) be the bottom rank of \(a\). The true \(w\)-holes \(k\) run consecutively starting at 1 or at \(s+1\) respectively. If \(A\) is \(x\)'s actual first retained successor position, the number of \(x\) inserts at each \(k\) is exactly \(n_k=\min(k,A)\); tied names must occur in the real order \(x,w\). For \(k\le J\), where \(J\) is the first retained \(y\)-successor position, the true \(w\) rank before restoring \(y\) is \(k+1\) and \(K=J+2\). Columns beyond \(J\) instead hit \(y\prec w\) and are independently above the target. For early columns \(K\ge k+1\), so AM–GM and the first \(x\) slot (which hits \(x\prec a\)) give, after taking out the common \(K\), the surplus above \(33.85n_k\)
+\[
+ 28+k\min(0,12\sqrt{k+1}-33.85).
+\]
+The first seven lower values can be taken as \(11.12,1.86,-1.55,-.069,5.71,15.39,28\); all later ones are \(28\). At \(s=1\) any early prefix containing column 3 or 4 contains the distinct true column 2, whose \(1.86\) pays both once. At \(s\ge2\), a potentially negative column with \(n_k\ge2\) has two real slots before \(a\), gaining another reward 28; if \(n_k=1\), the single restore is itself positive. This closes C above \(33.85\).
+
+In D, \(D(u)=\{a\},D(w)=\{a,u\}\), and \(x\) either waits only for \(a\) or is minimal. Take \(F_D=2f_y-1+39[y\prec w]+14[u\prec x]+8[x\prec a]\), with upper bound \(32.833374\). Delete \(u,w,y\) and write \(s,t\) for the true ranks of \(a,x\) in the fixed bottom. The \(w\)-holes begin at \(s+1\), and legal \(u\)-holes are \(s+1\le i\le\min(A,k)\) (the chain \(u,w\) is forced at ties), so \(n_k\le k-s\). The real early \(K=J+2\) and pre-\(y\) \(w\) rank \(k+1\) hold as in C. Late columns again hit \(y\prec w\). If \(t<s\), then \(s\ge2,k\ge3\), and each early restore contributes at least \(2\sqrt{39\cdot4}+8>32.85\). If \(t>s\) each column's first \(u\)-hole hits \(u\prec x\). With \(s=1\), the early surplus column bound is \(14+(k-1)\min(0,2\sqrt{39(k+1)}-32.85)\). At \(k=2,\dots,6\) use \(2.78,-1.741,-.765,4.97,14\); the real first column alone pays both possible later deficits, once. For \(s\ge2\), the two potentially negative \(k=3,4\) columns have \(n_k\le1,2\), respectively, and their bounds are strictly positive; the other columns are already positive. Summing by the true common \(K\), then over actual full bottom words, excludes both D originals. The displayed evaluations are short radical inequalities, not a residual integer verification kernel.
+
+### Boundaries and formal receipt
+
+The true L633 head with six new chain labels each waiting for core support 47 and the entire earlier chain gives \(36\) extensions, \(\sum f_y=234,\sum f_z=195\), and \(12,21\) hits of \(y\prec w,z\prec y\). The old last-minimum rank and first comparison fit their caps, whereas \(21/36>q_0\); this shows why the \(z\) terms cannot just be omitted. For B, append the same actual chain with absolute masks \((15,79,207,463,1007)\) to L153 and L168. The only head difference is the missing true \(x<u\) in L153. Their full \((N,\sum f_y,\sum f_z,N(yw),N(zy),N(wu),\sum G)\) are \((165,990,1260,55,60,55,11730)\) and \((110,660,840,35,40,55,8145)\). The first mean is below \(72.100088\) but fails the original \(z\prec y\) bound. In L153 with only the first four of these chain points, the corresponding tuple is \((150,825,1155,55,45,50,10675)\); it instead fails the original \(y\prec w\) bound. These are exact complete-model failures of a price outside the proved structural domain, not author-entry survivors or source credit.
+
+All twenty exact keys (A/B 16 and C/D 4) have zero semantic intersection with the reconstructed frozen/live 578. They move **U→P**; **unrestricted B.6 is now 598/831 = 536 paper + 62 structured finite, 233 remaining**. This does not add other mother-set rows or settle a possible price involving the seventh real label. Original rank/majority inputs remain; old local call counts are not certified. D9-restricted proofs, the separate 105 candidates, and native widths remain unchanged.
