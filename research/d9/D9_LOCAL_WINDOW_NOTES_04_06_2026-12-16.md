@@ -1470,3 +1470,34 @@ Both are true connected width-two models of degree seven. The second adds only \
  (984,480,732,900,120,324,612),\qquad(130,88,109,123,22,51,87).
 \]
 The first three directions in the second model are each above \(2/3\); \(A_2\prec B_1\) is below \(1/3\) there. \(A_2\prec B_2\) fails in the first model and \(A_2\prec B_3\) in the second. Thus no one of the six pairs can be chosen uniformly from only these identical incidence facts; the actual outside moment distinguishes them. Both full models do have a balanced pair. This is not a statement about every fixed-radius observer, dirty or three-chain terminal cores, or the native D9 catalogue.
+
+## 45. Two genuine three-chain layouts project to the clean two-chain law
+
+Only the following two layouts are intended. The true nonbridge core is the disjoint union of three chains \(A,B,C\), each of length at least two, with **no true comparability between core chains**. In the terminal layout, the connector is the lower endpoint \(a=A_1\) (or dual), and the only off-connector decoration is a true high pendant chain \(H\) of length \(k\) attached at \(p=B_n\). Every \(H\)-name is truly incomparable to \(p\) and above the other core names. Every remaining exterior name is below every core name except \(a\), and none is a true successor of \(a\). These are actual terminal side conditions: directions propagate along real incomparability paths, and a true neighbor of \(a\) above the other core axes would be above \(p\), hence above \(H\), hence above \(a\), impossible. In the isolated layout there may be a low chain of length \(\ell\) attached only at \(a\) and a high chain of length \(k\) attached only at \(p\); they mark two distinct core chains. Low names lie below all other core axes and high names lie above all other axes. This does not assert that arbitrary decorations or a one-element core chain are covered.
+
+For fixed genuine relative word \(S\) on \(A\cup C\) of length \(M\), leave all its original order requirements intact. Delete \(p\) and shuffle \(S\) with the real \(B\) prefix of length \(n-1\). The \(n\) positions relative to that prefix have symmetric occupancy: the last position holds a mean \(M/n\) members of \(S\) under these bare shuffles. The actual legal slots of \(p\) are \(k+1\) plus the size of that last position; \(H\) follows all preceding required names and does not require \(p\). The original count of lifts is
+\[
+ F(M,n,k)=\binom{M+n-1}{n-1}(M/n+k+1)
+          =\binom{M+n}{n}+k\binom{M+n-1}{n-1}.
+\]
+This number is independent of the internal \(A/C\) word. The use of a bare shuffle here is justified by the exact absence of true cross-chain requirements under the specified layout, not by ignoring actual tail comparabilities.
+
+**Terminal layout.** Freeze an actual exterior word and give \(a\) its \(h\ge1\) genuine pre-head slots, including the gap after all of that word. The bare last gap gives \(F(M,n,k)\) lifts of each \(S\). Its \(h-1\) other slots are possible only if \(S\) starts \(a\), then each gives \(F(M-1,n,k)\) lifts. Reassembling by the **uniform genuine exterior-only** word mean \(\bar h\) therefore gives \(A/C\) words with weights proportional to \(1+\rho[S\text{ starts }a]\), where
+\[
+ \rho=(\bar h-1)F(M-1,n,k)/F(M,n,k).
+\]
+This is not the expectation of \(h\) under the already expanded full law.
+
+**Isolated layout.** A genuinely bare full core word has actual leaf multiplier \((1+\ell[a\text{ first}])(1+k[p\text{ last}])\); the two restoration intervals are disjoint since the low chain is below the high chain via a third core axis. At fixed \(S\), the bare coefficient after summing \(B\)-positions is \(F(M,n,k)\). If \(S\) starts with \(a\), the extra \(\ell\) opportunities at the very beginning each have \(F(M-1,n,k)\) lifts; otherwise there are none. Consequently the same relative weight formula holds with \(\rho=\ell F(M-1,n,k)/F(M,n,k)\).
+
+Now apply the fixed \(A/C\) comparison choices of §44 with actual effective \(h_{\rm eff}=1+\rho\). Outside the \((|A|,|C|)=(2,3)\) exception the same length-only pair works for all \(\rho\ge0\). In that exception the switch is between \(A_2\prec C_3\) for \(h_{\rm eff}\le3\) and \(A_2\prec C_2\) otherwise, with overlap \(3/2\le h_{\rm eff}\le3\). The \(A/C\) projection need not be an unweighted order module; its exact tilt is what justifies the choice. These are paper results for the two stated layouts, and do not assert a selector for all terminal three-chain cores. No native grades change.
+
+**Original-law controls.** In each row the fixed comparison is \(A_2\prec C_2\), and within each row its zero-based physical labels are shown to make the exact reproductions unambiguous.
+
+| Layout | Complete true predecessor masks | Labels compared | Original (total, hits) |
+|---|---|---|---|
+| Isolated, one low and one high leaf | \((0,0,3,1,9,1,33,111)\) | \(2\prec6\) | \(162,88\) |
+| Real terminal, one high leaf and two true exterior names | \((0,0,2,7,3,19,3,67,223)\) | \(3\prec7\) | \(282,148\) |
+| Isolated, two true low-chain names and one high leaf | \((0,1,0,7,3,19,3,67,223)\) | \(3\prec7\) | \(204,116\) |
+
+In these true width-three models \(F(4,2,1)=20,F(3,2,1)=14\), and \(h_{\rm eff}=17/10,27/20,12/5\) respectively. The terminal exterior names \(e,r\) have just two real orders, with legal slot counts 1,2. Removing **only** the genuine edge \(e<C_1\) in the terminal model changes the seventh mask from 3 to 2, i.e. the complete vector to \((0,0,2,7,3,19,2,67,223)\); the separate true \(e<C_2\) remains. The terminal side condition now fails. On the six \(A/C\) relative words \(\texttt{AACC,ACAC,ACCA,CAAC,CACA,CCAA}\) the actual extension counts change from \((54,54,54,40,40,40)\) to \((54,63,63,63,63,54)\). The latter are no longer a function of the first chain alone. This is a true countercontrol for omitting the exterior incidence condition; it is not a no-balanced-pair counterexample, and the same tested pair still has probability \(180/360\).
