@@ -3829,3 +3829,55 @@ The numbers in the table are nonzero coefficients / negative coefficients / term
 Both kernels were independently reproduced. Their maximum subdivision depths are 6 and 14; the 880 direct spot substitutions are diagnostic and not part of the sign proof. The complete \(\rho\)-fibers are disjoint and the restored raw weights \(K\) are unchanged, so the separately paid early, middle, and each tail part give \(\mathbb E S\ge33.5\).
 
 **Boundary and uptake.** Appending absolute masks \(29,157\) to the L523 head gives \(N=209,\ 10\sum S=70712\). The three \(c\)-layers over the same true four-deletion word give margins \(1114,23,-440\) relative to \(335N\), totaling \(697\); the negative layer does not contradict the full law. L488/L490, where \(b\) need not wait for \(w\), remain outside this proof. The new source keys are exactly L521/L523 and are disjoint from all 558 accepted semantic keys of §§5–57 in the frozen 831. **Unrestricted B.6: 560/831 = 513 paper + 47 structured finite, 271 remaining.** Local obligations only; no unpublished original per-row check count, no D9-restricted or native-width change and no separate-candidate credit.
+
+## 59. Two retained anchors and one new tied deadline: three structured-finite terminals
+
+The [frozen original keys](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) are L488 \((3,4,(0,0,1,0,3,7,39))\), L490 \((3,4,(0,0,1,0,3,7,55))\), and L588 \((3,4,(0,0,1,0,7,7,39))\). All use the true names \((a,x,w,y,b,z,c)=(1,\ldots,7)\) with actual minima \(a,x,y\), \(D(w)=\{a\}\), and \(D(z)=\{a,x,w\}\). For L488/L490, \(D(b)=\{a,x\}\) and \(c\) really waits for \(z\), also for \(b\) in L490. On L588, \(b\) additionally waits for \(w\). The first two keys use one common new finite kernel; the last uses the already certified §58 proof and an additional tied slice, not the first two keys' kernel.
+
+### 59.1. L488/L490: keep \(a,x\) as separate real anchors
+
+Take the fixed price
+\[
+ U=2f_c+f_b+64[y\prec w]+60[b\prec y]+44[z\prec b]+24[w\prec x]+7[x\prec a].
+\]
+The five indicated comparisons are true reverses in mean-rank order. The author A.6 bound \(q_0=.333334\) and unrestricted A.9 give \(2(8.79301)+6.79301+199q_0=90.712496\); with the relaxed rank caps this is \(90.733466\). The proof below gives \(\mathbb E U\ge363/4=90.75\) with no extra \(h_y\) or degree/width condition.
+
+Delete just \(w,z,y\), and fix a complete true remaining word. Let \(s,t,B,C\) be its ranks of \(a,x,b,c\), and \(H,L,J\) the first retained true successor ranks of \(w,z,y\) (terminal if absent). Then \(B>\max(s,t)\), \(s<H\le L\), \(t<L\), \(C\ge L\). Also \(\min(s,t,J)=1\): a remaining first point other than \(a,x\) must have a deleted predecessor, cannot wait for \(w,z\) without the actual earlier \(a\), and hence waits for \(y\). The genuine holes for \(w,z\) are
+\[
+ s+1\le i\le H,\qquad \max(t+1,i)\le k\le L .
+\]
+There is only the true \(w,z\) order in a tie. Before restoring \(y\), its hole count is \(K=J+[i\le J]+[k\le J]\) and \(b\)'s rank is \(M=B+[i\le B]+[k\le B]\). The true \(c\) rank before \(y\) is \(C+2\); lowering it to \(L+2\) gives the following lower bound for the original weighted sum of the \(K\) restored words:
+\[
+ G(i,k)=K\{2(L+2)+M+1+44[k\le B]+24[i\le t]+7[t<s]\}
+            +2\min(K,L+2)+64\min(i,K)+59(K-M)_+ .
+\]
+Indeed \(b\)'s summed rank is \((M+1)K-(K-M)_+\), and the latter term combines exactly with \(60[b\prec y]\). Each remaining event is an actual interval hit or a fixed comparison in the bottom word. Proving \(P=\sum_{i,k}(4G(i,k)-363K)\ge0\) suffices on that true full word; the final mixture uses the original recovery numbers \(\sum K\).
+
+**Finite domains and degree.** Order \(s,t,B,H,L,J\) subject to \(s<B,t<B,s<H,H\le L,t<L\), with actual ties only among \(H,L,J\). Break a tie in the order \(H,J,L\). Among successive symbols, zero gaps are permitted only for ordered pairs \(HL,HJ,JL\). The first position is 1; the other five coordinates are nonnegative slack after subtracting the required adjacent gaps. This gives 48 ordered domains. Split the \(i,k\) holes at the true ordered cutoff positions. The sign of \(K-M\) is determined by the order of \(J,B\), since \(r\mapsto r+[i\le r]+[k\le r]\) increases. Also \(\min(i,K)\) equals \(i\) for \(i\le J\) and \(J\) otherwise, and \(\min(K,L+2)\) is \(L+2\) for \(J\ge L\), \(K\) otherwise. Thus after block assignment the summand has total degree at most two. Different blocks give a rectangle; the same block gives the weak ordered triangle \(i\le k\), including its true diagonal. Successive finite integer-power sums raise total degree by at most one each, giving degree at most four with no assumed interpolation and with empty blocks interpreted as empty sums.
+
+**Exact certificate.** Apply the binomial coefficient rule and zero/positive splitting defined in §58, to five slack coordinates and total degree at most four (126 evaluation indices per ordered domain). In the recursive split, if the order ends in \(J\), use the largest negative coefficient mass among the first four axes whenever any is nonzero; otherwise use all five. For all cases, ties choose the first axis. The degree argument and the exact sums above specify the complete input to this deterministic certificate.
+
+| First position | Ordered domains | Nonzero coefficients | Initially negative | Domains split | Nonnegative terminal leaves |
+|---|---:|---:|---:|---:|---:|
+| \(s=1\) | 25 | 2026 | 40 | 13 | 79 |
+| \(t=1\) | 15 | 1184 | 16 | 6 | 45 |
+| \(J=1\) | 8 | 259 | 0 | 0 | 8 |
+| Total | 48 | 3469 | 56 | 19 | 132 |
+
+Maximum depth is 8. An independent exact replay explicitly summing each true \(y\)-hole reproduces the coefficients, cases and leaves. The 576 extra substitutions and all short-chain scans are diagnostics only. As a true conditioning control, append a real chain of cumulative core supports \(5^3 13^3\) to L490. The bottom word \(a,e_1,e_2,e_3,x,b,e_4,e_5,e_6,c\) restores 42 words, \(10\sum S=13067\) for the old §57–58 score and \(\sum U=3835\). The old score misses its bound on this group even though both proposed budget inequalities hold there; this does not settle the old score's global two-budget conjecture.
+
+### 59.2. L588: retain §58 and close only \(h=j\)
+
+In the three-deletion coordinates L588 permits \(H=B\), which was excluded above. The true model \((0,0,1,0,7,7,39,8,136)\), with bottom \(a,x,b,e_1,e_2,c\), gives 44 actual returns and \(\sum U=3950\), below \(44(363/4)\); the entire poset has 756 words and \(\sum U=84312\), so this is not a whole-law counterexample. Do not extend the 48-order certificate to that tied deadline.
+
+Instead restore \(x,y,z,c\) as in §58 and use its original score \(S\), bound \(33.5\), and exact author cap \(33.4390256\). The new retained relation \(x<b\) implies \(A\le B\), thus \(h\le j\). The previously signed \(h<j\) cases are unchanged. The only new case \(h=j\) retains the true formulas, \(g\ne j\), and \(j<D\) in the unresolved middle/tail range. In the §58 slack coordinates fix the \(h-j\) difference coordinate to zero and replace its minimum by zero, leaving four active coordinates. The remaining slices and their minimum-coordinate vectors \((r-2,\ldots)\) are:
+
+| Real deadline order | Minimum vector | Middle nonzero / negative / leaves | Tail nonzero / negative / leaves |
+|---|---|---:|---:|
+| \(g<h=j<D\) | \((0,1,1,0,1)\) | 94 / 1 / 4 | 61 / 2 / 5 |
+| \(h=j<g\le D\) | \((0,1,0,1,0)\) | 108 / 3 / 4 | 61 / 3 / 7 |
+| \(h=j<D<g\) | \((0,1,0,1,1)\) | 74 / 1 / 2 | 51 / 2 / 3 |
+
+Use the same §58 deterministic binomial splitting without a preferred axis, with middle degree five and tail degree four. These give 449 nonzero coefficients, 12 initially negative, and **25 new leaves**. The old 168 leaves are a reused dependency, not new checks. In the same true L588 model, the four-deletion bottom \(a,w,b,e_1,e_2\) has \(r=2,\ j=h=1,\ g=2,\ D=4\), with three real \(c\)-column margins 1417,554,296 above \(335\) times their respective counts; this is a diagnostic, not the proof of the tied domains.
+
+**Uptake.** All three frozen \((t,m,D)\) identities are distinct and have zero intersection with the 560 already accepted keys. They move **U→F**, not to paper. **Unrestricted B.6: 563/831 = 513 paper + 50 structured finite, 268 remaining.** Author A.6 and unrestricted A.9 continue to carry the upper bounds; no unpublished old per-row call count, additional scope, D9-restricted grade or W4/W5 change is claimed.
