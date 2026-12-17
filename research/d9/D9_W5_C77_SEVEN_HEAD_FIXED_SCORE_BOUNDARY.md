@@ -2457,3 +2457,109 @@ Each normalized key occurs exactly once in the source; the shared tag prefix is 
 For r1/r2 the positive rotor rows in the 2622/3466 historical index are not active F. Both exact original keys are absent from accepted 622/624/702/834 and the intervening P routes; the independent pregrade reconciliation used the exact relevant accepted routes, not a blanket U export. r3 and r4, by contrast, are positive active finite entries in the accepted 834 family, literal L122/L123 (manifest SHA-256 \(\mathtt{918eb8b0cdb743a5ca38eee5675b33dc651ca4efc23e34ee66be82a8e38cbf21}\)); the archived 3466 rows are the same witnesses, not extra bindings. The old common 12,224 cutoff profiles were evaluated against two separate original scores (minimum 917 and 552); only these two exact accepted finite bindings exit. No broader kernel retirement is claimed. All four keys are distinct from earlier C77 admissions or proof-only listings.
 
 Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Combined tagged / raw grouped / original colex grouped SHA-256 \(\mathtt{447f316c7c7792b35b73a02e26f5d0b2c0e9b53d36b2cc1aaf0aab79b101bbd6}\) / \(\mathtt{f1afa5021fed7923000697a4d6b011dbbaaf42b5b501df58c92a9432df9ac695}\) / \(\mathtt{8f1fd926d27f6522f80d5f1d8e8c412e3f01b78f5a366e4a5b846dc294153a28}\). This is source reuse, two W5 U→P plus two W5 F→P; no W4 or neighboring-key change.
+
+## W5 cid504/r1,r2: the physical D23/D183 gate and a common five-direction paper price
+
+These are distinct 085 \(\mathtt{v\_first}\) phase 0/mode 0 original keys with the complete physical head \((0,0,1,1,7,7,7,23,183)\). Use \(R=\mathrm{raw}\,4,E=\mathrm{raw}\,7,H=\mathrm{raw}\,8\); \(T,S\) are set by the complete original literal once. The first eight physical labels form a true lower ideal, and \(R<E\). Both use the same lawful fixed replacement
+\[
+P_*=6\delta(ub)+\delta(vu)+\delta(TR)+\delta(ST)+\delta(ES),\qquad
+\delta(ij)=3N(i\prec j)-Z.
+\]
+This is neither an equality to the original prices nor a selection depending on a conditional exterior word.
+
+**Full physical canonical gate.** A minimal ordinary exterior point (outside the first eight) that misses \(v\) and fails either \(E\) or both \(T,S\) has no ordinary outside predecessor sharing its defect. Every ordinary predecessor would share the defect, by transitivity, so its complete predecessors are among the first eight. If \(E\) is absent its mask is at most \(119\); otherwise missing both physical raw5/raw6 gives at most \(151\). In genuine \(K_v\) such an actually allowed true point would preempt the physical \(183\) after the unchanged eight-label prefix. Thus every ordinary exterior (including \(H\)) waits \(v\) or waits \(E\) and at least one of \(T,S\). This need not exhaust \(K_v\). In particular the two reference-relative spellings 183 and 215 are not two different physical supports here.
+
+### True slots, the late-\(v\) piece and actual late \(b\)
+
+Fix the entire true ordinary exterior word. In its genuine outer gaps write \(a=1+h_R,\ b=1+h_T,\ c=1+h_S,\ d=1+h_E\) for the four actual lengths (lower-case \(a,b\) denote lengths within formulas), with \(1\le a\le d\le7,\ 1\le b,c\le6,\ h_v\le3\) from the head relations and D9. Define \(p=3([TR]+[ST]+[ES])-3\) per restored word; \(R<E\) makes the triple hit impossible, so \(p\in\{-3,0,3\}\).
+
+If \(h_v>0\), the first actual ordinary point waits \(E\) and \(T\) or \(S\). Then \(a=d=1,\min(b,c)=1\), and all of the true head \(a,b,u\) precede that point. Let \(L\) be their last point. The five early root prefixes with \(v<L\) have sums \((\delta ub,\delta vu)=(1,7)\); the three with \(L<v\) have \((0,-3)\). With all four marks in the first hole there are twelve valid orders with path score sum \(6\); with the free root later the first hole has three kinds, path score sum \(3\). In the latter case the completely late-\(v\) subgroup is zero after its actual prefix restores, including the two true same-hole orders when the free root is also late. Adding actual weights gives
+\[
+96+54(\max(b,c)-1)-18h_v\ge42.
+\]
+
+Now \(v\) is forced into the genuine first hole. For late \(b\) at actual outer gap \(j\ge1\) fix the true rear consisting of the four marks and ordinary word. Let \(k\le5\) be the number of ordinary points before the first roof \(R,T,S\), so \(j\le k\). If \(u\)'s cutoff is before \(j\) then each word hits \(ub\) and is positive (at least \(8\)); otherwise the two first-hole \(u\) choices pay at least \(8+11\), there are \(j\) later positions with \(u<b\) each paying at least \(11\), and at most \(k-j+1\) others at cost at most \(7\). The resulting \(19+11j-7(k-j+1)\) suffices except \(k=5,j=1\). In that case \(T,S\) occupy actual gap 5. If \(R\) is later, \(TR\) is automatic and \(p\ge0\). If \(R\) shares gap 5, averaging over the genuine same-hole orders gives mean \(p=1/2\) when \(E\) also shares it, and \(0\) when \(E\) is later. The number of legal early/late \(b,u\) restorations does not depend on those four-label orders; thus use the nonnegative path score at the whole carrier level, giving \(25+14j-4(k-j+1)>0\). This pays only the true late-\(b\) part.
+
+### Early \(b\): a common weight and three honest cutoff shortenings
+
+Fix an actual four-label rear and its genuine matching same-hole orders. Let \(k\) be its first roof's ordinary gap, \(q\) be the number of four marks in gap 0 (so \(kq=0\)). With \(u\) early the \(v<L\) prefixes give \(13+5p\), and those with \(L<v\) give \(3p-3\) at each of the \(q+1\) actual \(v\) placements among the early marks. With \(u\) late, each available hole gives \(3(p-4)<0\) and there are at most \(k\) such slots. Therefore the common **lower** weight is
+\[
+\omega=13+5p+(q+1)(3p-3)+3k(p-4)
+      =10-12k-3q+(8+3k+3q)p.
+\]
+Extending the late-\(u\) term to \(k\) is a lower bound, not an exact extra restoration.
+
+Process disjoint newly deleted groups with this same weight to reach \(1\le a\le b\le c\le6,\ c\le d\le7\). First, if \(a>b\), the deleted \(R\)-late part hits \(TR\). Fix \(R,E,T\), with \(T\) in gap \(i\). If \(i=0\), the possible zero path cases have \(q\le2\), hence nonnegative. Otherwise restore \(S\). If it cannot reach \(T\), every term is positive. Else \(S<T\) has the genuine first hole plus one in each gap \(1,\ldots,i\); \(E<S\) is also positive. The possible middle debt \(T<S<E\) has at most \(7-i\) placements (including only the true possible split by \(R\)). These give at least
+\[
+40+\sum_{j=1}^{i}(34-3j)-(7-i)(12i-10)
+       =(21i^2-123i+220)/2>0
+\]
+by the negative discriminant. Next trim \(c>d\), if needed. Now \(E<S\) is already hit; fix \(R,E,S\), restore \(T\) from the corresponding genuine \(R\) gap, with good \(T<R\) or \(S<T\) and possible middle \(R<T<S\). Only \(E\) can split an extra debt hole, giving the same bound (if initial gap zero, \(q\le3\) in a zero-path case). The two steps use distinct deleted groups.
+
+Finally trim \(b>c\) by fixing a deleted \(T\) at actual outer gap \(h\ge c\). Here \(ST\) is automatic, and \(T<R\) is positive. In the actual \(R<T\) group let
+\[
+D=d+[h<d],\quad l=\min(a,h+1),\quad
+R\text{ position }i=0,\ldots,l-1,\quad z=\min(c,i),\quad m=(c-i)_+.
+\]
+The \(T\) split of \(E\)'s permitted window is included in \(D\). We have \(c\le5,\ l\le\min(D,6),D\le8\). For a fixed \(i\), restore \(E,S\) with the exact real same-hole orders. The row sums are
+\[
+\begin{aligned}
+U_0 &=D(7c+1)+46c+33\binom c2,\\
+U_i &=(D-i)\{7+10(z-1)-6z(z-1)+(m+[m>0])(10-12i)\}\\
+ &\quad +m(10-12i)+(24+9i)\binom{m+1}{2}\quad(i\ge1).
+\end{aligned}
+\]
+Here \(D-i\) is the real \(E\)-window after \(R\). The first part of the brace sums actual \(S\)-positions before \(R\), and \(m+[m>0]\) counts those at or after its split. Their additional positions given by the actual \(E\) split contribute the \(m\) term; the true \(ES\) hits give the triangle in the last term. At \(i=0\) the displayed separate formula counts the extra gap-zero mark weight. For \(c=1,2\) all actual rows are positive. For \(c=3,4,5\), the first two rows are positive; the first-three-row slopes in \(D\) are \(0,-9,-18\) and subsequent row slopes are negative. Thus compare any longer initial segment at \(D=8\). At this value rows \(i=2,\ldots,5\) are nonpositive; extending to six rows gives totals \(297,150,78>0\). If necessary trim \(a>b\) again as in the first step. The only retained shape inequalities are the ordered ones above; no grid of cutoffs was used.
+
+### The ordered-window polynomial
+
+In the retained windows let \(Z\) be the four-mark count, \(J\) the four-mark path score sum, \(B=b+1,\ C=c+2\), and \(\tau(t)=t(t+1)/2\). For the actual \(R\) position \(1\le i\le a\) the exact restoration sums are
+\[
+\begin{aligned}
+Z_i&=BC(d+3)-(B+1)(C+1)i,\\
+N_i(TR)&=i\{C(d+3)-(C+1)(i+1)\},\\
+N_i(ST)&=\tau(B)(d+3-i)-i(B+1),\\
+N_i(ES)&=B\tau(C-i)-i(C-i).
+\end{aligned}
+\]
+These use successive physical placements: for \(T,S\) at \(j,k\), \(R\)'s current rank is \(i'=i+[j\le i]\); \(E\) has \(d+3-i'-[k\le i']\) actual slots, of which \((k-i')_+\) hit \(ES\). Summing over \(i\) gives \(Z,J\). The lower weight above restores as
+\[
+\Phi=13Z+5J+3(J^+-Z^+)+3\sum_{j=1}^{a-1}(J_{-j}-4Z_{-j}),
+\]
+where the superscript adds one to **all four** windows for the actual valid common initial split, and \(-j\) subtracts \(j\) for the actual release-after-\(u\) window. This is the weighted sum of \(\omega\), not a statement that the original full \(u\) cutoff invariably reaches every padded position.
+
+For explicit coefficient checking write \(x=a-1,\ y=b-a,\ z=c-b,\ x+y+z\le5\), and \(x_j=\binom{x}{j}\) (similarly \(y_j,z_j\)). This is affine in \(d\). Its slope is at most \(6+54x-54x_2-156x_3-(34+56x)(y+z)\), since the difference is
+\[
+11y+27xy+19y_2+26yz+35xyz+37xy_2+70x_2z+131x_2y+
+21x_2yz+33x_2y_2+33x_3z+57x_3y+72x_4.
+\]
+Hence take \(d=7\) except \(y=z=0,\ x=0,1,2\), where the \(d=c\) values are \(96,534,1404\). At \(d=7\) keep the following terms:
+\[
+\begin{aligned}
+\Phi\ &\ge B_0(y,z)+A(x)+B_1(x)y+C_1(x)z,\\
+B_0 &=132-100z+84z_2+(7-21z+33z_2)y+(180+66z)y_2+99y_3,\\
+A &=702x+108x_2-408x_3+144x_4+234x_5,\\
+B_1 &=87x-235x_2+114x_3+174x_4,\\
+C_1 &=-35x-73x_2+69x_3+105x_4 .
+\end{aligned}
+\]
+The difference, obtained directly from the four slot sums, is
+\[
+\begin{aligned}
+&132xz_2+17xyz+33xyz_2+166xy_2+66xy_2z+99xy_3\\
+&+84x_2z_2+41x_2yz+9x_2yz_2+28x_2y_2+18x_2y_2z+27x_2y_3\\
+&+18x_3z_2+69x_3yz+102x_3y_2 .
+\end{aligned}
+\]
+It is nonnegative. The two explicit quadratics in \(B_0\) give \(B_0\ge16,14\) at \(y=0,1\), respectively; for \(y\ge2\) use \(16-14y+180\binom y2>14\). The remaining term is bounded below by \(A+(5-x)\min(0,B_1,C_1)\), zero when \(x=0\), and \(562,1083,1362,1536,1464\) for \(x=1,\ldots,5\). Thus \(\Phi\ge14\). The coefficient identities were independently expanded with exact integers, not certified by a sign table; the retained arithmetic is short one-variable substitution. Combining with the disjoint earlier parts proves \(P_*>0\) for every complete genuine ordinary exterior word with its own actual recovery weights.
+
+### Exact two prior U keys and lawful source maps
+
+| 085 W5 source | flat0 | Original word | Original bank in colex | Normalized tail | Fixed \((T,S)\) |
+|---|---:|---|---|---|---|
+|cid504/r1|1607|012345678|[[1,1],[6,1],[9,1],[12,1]]|23,183|5,6|
+|cid504/r2|1608|012346578|[[1,2],[4,1],[8,2],[9,3],[11,2]]|23,215|6,5|
+
+The original weighted banks are \(ub+TR+ST+ES\) and \(2ub+Rv+2TR+3ST+2ES\). The five new directions in their respective physical orientations are \(21,32,54,65,76\) and \(21,32,64,56,75\), all true inverse incomparable pairs of the complete original word. Both normalized keys keep fixed positions \([0,1,2,3]\), and each is a singleton. Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Numeric compact JSONL＋LF tagged / raw grouped / colex grouped SHA-256 \(\mathtt{fac95a6112c9ed1c5796c3042ba5bca3a47a80a6812b4cae4f056f94c9587c20}\) / \(\mathtt{185d71817ea49e21e09b0fe0ec24de0bc403498978dc04e43ac8196616c49e1a}\) / \(\mathtt{bf7b8d35e17983d3cb6167e943c0ae2003f9e0730b7148ee514689c39965c358}\).
+
+Independent exact accepted-route replay places both W5 keys in U; no accepted 622/624/702/834 member and no applicable previously accepted P route. No existing finite binding retires: the C77.15 2,491 endpoint arithmetic is a distinct mathematical fallback, not prior active F for these two keys, and is not used here. Only these two W5 U→P, no W4 transfer or neighboring reference change.
