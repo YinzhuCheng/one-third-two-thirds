@@ -549,3 +549,68 @@ All absolute tails below use the thirteen physical head masks just stated. Write
 | \((2559,10751,27135,61439)\) | 68,928 | 17,232 | 22,560 | 45,880 | 58,560 | **216** |
 
 All six complete models have true width four and \(N(ba)=N/4\). Only the fourth is outside D9, and **both \(Z_2\) and \(G\)** have degree ten there (the degree of \(X\) is seven). The second has one genuine side point before the common point: the competitor pair is already above \(2/3\), unlike \(Z_1,Z_2\), although the old \(Q\) is still negative. In the fifth model all four exterior labels are a true side chain with no common point at all. The model is full D9 with \(\nu(X)=8\), and \(Z_1,Z_2\) truly fail the upper bound. Adding only \(X<D_1\) to the first of those four labels changes \(2495\to2559\); its later transitive consequences are already present in the other masks. The repaired model remains true D9, and \(Z_1,Z_2\) return inside the interval, with upper slack 216, while \(C_1,C_2\) remain above \(2/3\). All early counts, signed restoration formulas, and complete boundary counts were independently audited. This is a fixed comparison with a real boundary, not a statement about all side chains or a new source-grade receipt.
+
+### Two-sided true recovery: four left points and one independent right point
+
+Keep the same complete thirteen-head ideal, true width four and full D9, and compare the fixed pair \((Z_1,Z_2)\). Use a true chain of exactly four left exterior labels, each waiting for \(C_1\) and genuinely omitting \(C_2\). There is one right label \(D\), genuinely incomparable with the whole left chain, with no exterior predecessor and with **complete** head predecessor mask \(6143\) or \(5887\) in the same physical coordinates. A mask of \(6143\) waits for all thirteen head labels except \(C_1\); \(5887\) additionally omits \(Z_1\). All other exterior labels wait for both \(C_i\); retain their arbitrary true order and their actual relations to the sides.
+
+- With \(D=6143\), a sufficient condition is that at most three common labels can actually precede \(D\) in any complete true exterior word. The unrestricted four-versus-one conjecture is false, even with all the D9 premises and a totally available earliest right slot.
+- With \(D=5887\), full D9 itself supplies that upper bound of three; for this specified mask the entire four-versus-one family has **strictly** \(1/3<\Pr(Z_1\prec Z_2)<2/3\).
+  
+This does not settle general positive guarantees when both sides are chains of arbitrary lengths one to four.
+
+### Restore the right point in the same true exterior word
+
+Fix the complete true word \(E^-\) after deleting \(D\), retaining the genuine common order and its genuine interleaving with the left chain. As \(D\) has no exterior predecessor, its actual available exterior positions are exactly the initial segment up to its first true successor, or the entire word through the end if no such successor exists. Let \(k\) be the number of initial left points before the first common point. If \(k\le3\), when \(D\) is not first the initial one-sided segment ends with the first common point or \(D\), whichever comes first, after at most three left labels. If \(D\) is first, its one right label is followed at the first later exterior step by a left or common point, and this step **cumulatively** forces both \(C_i\) to have appeared. The later left labels need not themselves truly wait for \(C_2\); the argument is on the genuine cumulative supports in this one fixed word. The early-set and true-slot calculation of the preceding comparison therefore applies (with sides exchanged when the right label is first). If \(D\) is after the first common label the initial segment is still the original left segment.
+
+Only \(k=4\) can require a new payment. Put \(x,g,z\) for the true \(X,G,Z_2\) cutoffs on \(E^-\); from the head degree and D9, \(x\le2\) and \(g,z\le3\). For \(j=1,2,3,4\), inserting \(D\) after \(j\) left labels but before the first common point keeps the real cutoffs exactly \((\min(x,j),\min(g,j),\min(z,j))\), because the complete right mask waits for \(X,G,Z_2\). The first requirement for \(C_2\) is at \(D\) or at the first common label. Write \(\ell\) for the number of additional actual right positions after common labels; each duplicates the \(j=4\) restored count, as the three cutoffs are already past. D9 gives \(\ell\le4\) at \(6143\): \(D\) is genuinely incomparable with \(C_1\), all four left points and each common point it can follow. At \(5887\), \(D\parallel Z_1\) consumes one more slot, so \(\ell\le3\).
+
+### The finite twelve-window bound and its genuine negative boundary
+
+Fix one actual order of \(I\), so signed slack is \(U=2N-3N(Z_1\prec Z_2)\) for the refinements of this actual word and \(I\)-order. In the initial right-first position, \(6143\) forces every head point except \(C_1\) before \(D\); \(5887\) leaves \(Z_1,C_1\) able to follow \(D\) in that true order before the first left label. The respective true \((N,N(Z_1\prec Z_2))\) pairs are \((2100,982)\) and \((2182,982)\) per fixed \(I\)-order, so the first-position slacks are \(1254\) and \(1418\). These follow by the same bare true-ideal count as the preceding 12-cell table, with the first right mask (not a symmetry assumption) fixing the early ideal.
+
+For the left-initial positions use exactly that 12-cell table: for the rows in which neither, only \(X\), only \(G\), or both are early, the three naked upper slacks are respectively \((-6,4,26),(-26,23,168),(-16,8,108),(-82,54,792)\). For an initial left length \(j\) use
+\[
+ C L_0+B\sum_{i=1}^j L(i)-A\sum_{i=1}^z\sum_{s=i}^j L(i,s)
+\]
+in each row with entries \(-A,B,C\), and add the rows permitted by the actual cutoffs. All \(L\)'s are the actual late-slot product and intersection counts above. When \(Z_2,C_2\) share a hole only \(Z_2\prec C_2\) is counted. Taking \(z=3\) only enlarges the possible negative part. Denote the resulting lower bound for each left position by \(U_j\). The fixed true base word is paid by
+\[
+ U_{\rm first\ right}+U_1+U_2+U_3+(1+\ell)U_4 .
+\]
+The twelve exact rows at the worst \(z=3\), with each input truncated to its initial length, give:
+
+| \(x\) | \(g\) | \(U_1,U_2,U_3,U_4\) | Min \(6143,\ell\le3\) | \(6143,\ell=4\) |
+|---:|---:|---|---:|---:|
+| 0 | 0 | \(764,654,462,270\) | 3404 | 4484 |
+| 0 | 1 | \(900,735,462,189\) | 3540 | 4296 |
+| 0 | 2 | \(900,816,462,108\) | 3540 | 3972 |
+| 0 | 3 | \(900,816,462,27\) | 3459 | 3567 |
+| 1 | 0 | \(840,690,442,194\) | 3420 | 4196 |
+| 1 | 1 | \(980,735,354,-27\) | 3215 | 3188 |
+| 1 | 2 | \(980,798,310,-178\) | 2630 | 2452 |
+| 1 | 3 | \(980,798,266,-329\) | 1982 | 1653 |
+| 2 | 0 | \(840,726,422,118\) | 3360 | 3832 |
+| 2 | 1 | \(980,753,290,-173\) | 2585 | 2412 |
+| 2 | 2 | \(980,780,158,-464\) | 1316 | 852 |
+| 2 | 3 | \(980,780,70,-685\) | **344** | **−341** |
+
+For \(5887\) the \(\ell\le3\) column increases by \(1418-1254=164\), giving **508**. These signed slack bounds are per actual fixed \(I\)-order, not full-model count summaries. The lower slack \(3N(Z_1\prec Z_2)-N\) is positive in every fixed-position group: right-first reduces to the reversed one-side recovery (its upper slack in the reversed orientation), and the remaining positions use the direct lower slack in the early table. The twelve-window sign check is still **finite and load-bearing for the upper bound**. No claim is made that each left-initial position is positive or that those twelve rows have been retired.
+
+### Complete genuine counterexample, and one-edge repair
+
+Use the same thirteen-head coordinates. The true left chain has absolute masks \((2495,10687,27135,61439)\). Without an inserted right label its original \((N,N(ba),N(Z_1\prec Z_2))\) is \((103520,25880,70840)\), giving \(U=-5480\). Adjoin the independent right label of mask \(6143\), with no common continuation. All five right positions among the four left labels are genuine. Summed over all eight true \(I\)-orders:
+
+| Left points already before the right point | \(N\) | \(N(Z_1\prec Z_2)\) | Upper slack \(U\) |
+|---:|---:|---:|---:|
+| 0 | 16,800 | 7,856 | 10,032 |
+| 1 | 29,120 | 16,800 | 7,840 |
+| 2 | 56,880 | 35,840 | 6,240 |
+| 3 | 85,600 | 56,880 | 560 |
+| 4 | 103,520 | 70,840 | −5,480 |
+| Total | **291,920** | **188,216** | **19,192** |
+
+Removing only \(Z_1<D\) (mask \(5887\)) adds 656 first-position words, all in the opposite comparison direction; \(N\) becomes 292,576, the same 188,216 target words remain, and \(U=20,504\). If instead all three of \(X,G,Z_1\) stop being predecessors (mask \(4799\)), the diagnostic totals are \(N=395,280,\ N(Z_1\prec Z_2)=243,040,\ U=61,440\); **both \(X,G\) have degree ten**, so that comparison does not establish a D9 extension.
+
+Now append the four actual common labels with absolute masks \((131071,393215,917503,1966079)\) after the displayed left-point and right-point labels in the coordinate list. They form a true chain above both \(C_i\) and the four left points, but none truly waits for \(D\). The full model is true width four and D9; \(D\)'s nine incomparable points are exactly \(C_1\), the four left points and those four common points. The five earlier right positions remain, and each of the four new late positions has exactly \((103520,70840)\) full/target restorations, hence slack \(-5480\). The complete original \((N,N(ba),N(Z_1\prec Z_2),U)\) is \((706000,176500,471576,\mathbf{-2728})\). The failing \(x,g,z\) window is the genuinely realized \((2,3,3)\), with fixed-\(I\) slack \(-341\) multiplied by eight. The failure is from **four additional late positions**, not from losing an earlier right-hand donor.
+
+Add only the true edge from \(D\) to the final common point, changing its mask \(1966079\to2097151\). Exactly one late position disappears, giving \((602480,150620,400736,\mathbf{2752})\) in the same order of counts, still true width four and full D9. Thus the shared tail condition cannot be replaced by the mere availability of the earliest right point. All finite rows and complete original counts were independently reconstructed; nothing in this addendum changes a native grade or source total.
