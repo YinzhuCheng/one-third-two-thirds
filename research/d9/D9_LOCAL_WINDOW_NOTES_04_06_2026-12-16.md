@@ -2347,11 +2347,86 @@ At \(p,H,R_h>u\) this is \(>l\) for the theorem's \(\epsilon=1/1000\); \(43/70\)
 
 **Two complete D9 examples of different true selections, and a long right window.** Use the physical order \((P,d,g,k_1,k_2,Q,h,y_1,y_2,y_3)\). The complete strict predecessor masks \((0,0,2,0,8,26,0,64,216,472)\) are true width four, D9, with \(A=U(P)=\varnothing\) and genuine \(h<y_1\). The exact \((N,N(P\prec y_2),N(P\prec h),N(P\prec y_1))\) are \((6870,4722,1574,3148)\). The first pair is high, while the three-position identity \(2\cdot3148=4722+1574\) genuinely selects \(P/y_1\). Changing only the eighth mask \(64\to0\) makes \(h\parallel y_1\) and gives true width five, still D9. Now the original \((N,N(P\prec y_2),N(P\prec y_1),N(y_1\prec k_2),N(P\prec k_2))\) is \((13740,9444,4722,8360,5680)\). The \(Z\)-branch with \(h\parallel k_2\) selects the genuine pair \(y_1/k_2\). Both original-word calculations were independently repeated.
 
-For a true width-four long-right-window example take physical names \((k_1,k_2,y_1,h,y_2,y_3,P,Q,d,g)\) and full masks \((0,1,0,7,15,31,0,259,0,256)\), then attach a true chain of length \(n\) above both \(P,y_3\) and without further predecessors. Thus each tail label truly waits for \(P,y_3\) and all earlier tail labels; \(Q,d,g\) are truly incomparable with every tail label. Four chains \((k_1,k_2,Q),(y_1,h,y_2,y_3,\text{tail}),(P),(d,g)\) cover the whole order, and \(\{P,Q,g,h\}\) is a true four-antichain. Here \(y_1<h<y_2\) and \(k_2<h\), \(\nu(P)=9\), and the true right lengths \(t=r=w=n\) may grow. For \(n=5\) the exact original counts are
-\[
- (N,N(P\prec y_2),N(Q\prec y_2),N(Q\prec y_3),N(P\prec h))
-  =(17325,12267,3240,5040,9738).
-\]
-The three older choices \(P/y_2,Q/y_2,Q/y_3\) are high/low/low, whereas the fixed \(P/h\) inside this new list is tight. The whole family gives the same geometric warning: with growing \(n\) the all-right channel dominates the other four by one power of \(n\), giving \(p\to5/7\), both \(Q\)-mark fractions tending to zero and \(R_h\to4/7\). This family is not claimed to be full D9, and it is not a counterexample to the conjecture. The collation proves only this stated two-anchor, one-extra-label domain; no native source grade or catalogue number changes.
+For a true width-four long-right-window example in which the **three older choices \(P/y_2,P/k_2,P/y_1\)** all fail, take a true \(n\)-chain \(A=(a_1<\cdots<a_n)\), two chained anchors \(k_1<k_2\), and a true \(n\)-point tail \(v_1<\cdots<v_n\). Set \(k_1\parallel A\), \(A<k_2,P,d,y_1\), \(y_1\parallel K\), \(y_1,k_2<h<y_2<y_3<v_1\), \(P<v_1\), \(d<Q,g\), \(k_2<Q\), and close just these relations. The three names \(Q,d,g\) have no tail successor. A four-chain cover and the antichain \(\{P,k_2,y_1,g\}\) give true width four. Only \(P\)'s degree is required to stay nine; the right lengths \(t=r=w=n\) grow. There are \(n\) genuine retained \(A/K\)-orders with \(\ell=1\), and one with \(\ell=2\). For a reproducible algebraic count use the five actual channel multipliers \((1,n,n,n(n+1),n(n+1)(n+2)/3)\). The unweighted channel vectors in order \((N,P/y_2,P/h,P/k_2,P/y_1)\), after summing the true \(y_1\) slots in one retained order, are:
+
+| Channel | \(\ell=1\), each of \(n\) orders | \(\ell=2\), one order |
+|---|---|---|
+| Both common | \((1773,1163,858,393,429)\) | \((3930,2742,2148,1340,1074)\) |
+| \(Q\) common, \(g\) right | \((304,200,148,69,74)\) | \((621,435,342,216,171)\) |
+| \(Q\) right, \(g\) common | \((336,224,168,84,84)\) | \((756,540,432,288,216)\) |
+| \(Q,g\) right, \(d\) common | \((84,56,42,21,21)\) | \((168,120,96,64,48)\) |
+| All right | \((12,8,6,3,3)\) | \((21,15,12,8,6)\) |
+
+In particular \(3N(P\prec y_2)-2N=n^3+19n^2+140n+366>0\); asymptotically \(P/y_1,P/k_2\) go to \(1/4\), \(P/y_2\) to \(2/3\) from above, and \(P/h\) to \(1/2\). Independently recomputing actual ideals gives \((15166,10354,7948,4494,3974)\) at \(n=2\) and \((1902970,1274902,960868,493200,480434)\) at \(n=20\). At \(n=2\), in complete physical order \((a_1,a_2,k_1,k_2,y_1,y_2,y_3,h,v_1,v_2,P,Q,d,g)\), the strict masks are \((0,1,0,7,3,159,191,31,1279,1535,3,4111,3,4099)\). The three old comparisons fail even with the ordinary bounds in both examples, while \(P/h\) is tight. This family is not a full-D9 assertion or a conjecture counterexample; no native grade changes.
 
 For a genuine instance of the required adjacent match (not a D9 restriction on \(g\)), use names \((k_1,k_2,y_1,y_2,y_3,h,t_1,t_2,P,Q,d,g)\) and masks \((0,1,0,7,15,5,287,383,0,1027,0,1024)\). It has true width five and \(\nu(P)=9\); \(g\) has degree ten. The original \((N,P/y_2,h/y_2,P/h,P/k_2,y_1/k_2,h/k_2)\) numerators are \((34676,21676,12260,25062,13544,23900,4400)\), with \(N\) first. In the actual \(h\)-early group, the two \(\ell=2\) adjacent skeletons \(k_1,k_2,h,y_2,y_3,t_1,t_2\) and \(k_1,h,k_2,y_2,y_3,t_1,t_2\) both exist and have \(t=r=w=2\). The displayed five-coordinate expression in the former is \(-54600\); with the latter included, the true sum is \(22250\). Thus this proof genuinely uses the combined group, not the claimed positivity of every literal skeleton.
+
+#### Exchange defect: subtract the obstructions in the two original directions
+
+Let \(D,U\) be the full strict predecessor and successor sets in a finite true poset, and let \(x\parallel y\). On an original linear extension, \(\tau\) exchanges only their two actual slots and leaves every other named slot fixed. When the word has \(x\prec y\), write
+\[
+ B_{xy}=(D(y)\setminus D(x))\cup(U(x)\setminus U(y)),\qquad
+ L_{xy}=\{x\prec y:\text{ some point of }B_{xy}\text{ occurs strictly between }x,y\}.
+\]
+Define \(B_{yx},L_{yx}\) by reversing the names. The exchange is legal exactly outside the relevant \(L\): when \(y\) moves earlier its possibly crossed true predecessors are precisely the points of \(D(y)\setminus D(x)\) in that open interval; when \(x\) moves later the possibly crossed successors are precisely the points of \(U(x)\setminus U(y)\) there. Shared predecessors and successors are already on their correct sides. The legal exchange is its own inverse.
+
+Take any set \(E\) of original words such that the two members of every **legal exchange pair** either both belong to \(E\) or both do not. No claim about an illegal partner is needed. Then, with unnormalized original counts,
+\[
+ 2N(E\cap\{x\prec y\})-N(E)=N(E\cap L_{xy})-N(E\cap L_{yx}).
+\]
+This is an exact cancellation of the paired words. In a group that is not exchange-closed one has the same formula after adding the directional losses from legal exchanges whose images leave the group. All such identities can be averaged with the actual original word counts; the two obstruction zones are not assumed equally weighted or disjoint *as events within one direction*.
+
+**The three cases of the two-anchor swap counted in the same real units.** Apply this to \(x=P,y=y_1\) in the previous section and \(E=\{P,y_1\prec y_2\}\). Both retained slots are before \(y_2\), so any legal partner lies in the same \(E\); true \(y_1<y_2\) also makes \(N(E)=N(P\prec y_2)\). All extra true successor labels \(y_2,y_3\) are outside the exchange interval. If \(h<y_1\) the only directional loss is \(P<h<y_1\) and its count is \(N(P\prec h)\); if \(h\parallel y_1\) there is no loss; if \(y_1<h\) the only loss is \(y_1<h<P<y_2\) in the opposite direction. Hence, with all counts on the complete original law,
+\[
+ 2N(P\prec y_1)-N(P\prec y_2)=
+ \begin{cases}
+ N(P\prec h),&h<y_1,\\
+ 0,&h\parallel y_1,\\
+ -N(h\prec P\prec y_2),&y_1<h.
+ \end{cases}
+\]
+For a real complete check, in physical order \((k_1,k_2,h,y_1,y_2,y_3,v_1,v_2,v_3,v_4,P,Q,d,g)\) take the common last ten complete masks \((15,31,1087,13439,13567,15871,0,4099,0,4096)\). The first four masks and actual counts are:
+
+| First four masks | True width, maximum degree | \(N\) | \(N(P\prec y_1)\) | \(N(P\prec y_2)\) | \(N(P\prec h)\) | Exchange defect |
+|---|---:|---:|---:|---:|---:|---:|
+| \((0,1,0,4)\) | 4, 9 | 14,025 | 6,538 | 9,807 | 3,269 | \(+3,269\) |
+| \((0,1,0,0)\) | 5, 9 | 28,050 | 9,807 | 19,614 | 9,807 | \(0\) |
+| \((0,1,8,0)\) | 4, 9 | 14,025 | 3,269 | 9,807 | 6,538 | \(-3,269\) |
+
+The last row has exactly 3,269 original \(h\prec P\prec y_2\) words. The first and middle rows also give two actual selection paths in the preceding theorem: \(P/y_2\) is high in both. The first selects \(P/y_1=6538/14025\); the middle has genuine \(y_1,h\) symmetry and selects \(y_1/k_2=17792/28050\). A swap can therefore contribute a positive defect, zero, or a negative defect even inside full D9.
+
+**One replacement step for the unrestricted \((g,h)\) exit.** Use the true hypotheses of the [verified private-successor reverse exit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b2dcdd4a/research/d9/UNRESTRICTED_PRIVATE_SUCCESSOR_REVERSE_FINITE_AUDIT.md#L19-L26). Here \(U(g)\subseteq U(h)=B\), \(D(h)=D(x)\cup\{x,i,j,a,b\}\), \(i<a<g\), and \(x,b\parallel g\). On a word with \(g\prec h\), if \(x,b\) already precede \(g\) then all true predecessors of \(h\) are present (in particular \(D(x)\) precedes \(x\) and \(j<b\)), and moving \(g\) later crosses no true successor. Conversely, \(g\prec x\) or \(g\prec b\) puts a genuine missing predecessor in the interval before \(h\), since both are true predecessors of \(h\) but incomparable with \(g\). Thus with \(G=\Pr(g\prec h)\) and \(W=\Pr(g\prec x\ \mathrm{or}\ g\prec b)\) the exact identity is
+\[
+ 2G-1=W-\Pr(L_{hg}),\qquad
+ L_{hg}=\{h\prec g:\ (h,g)\text{ contains a point in }(D(g)\setminus D(h))\cup(B\setminus U(g))\}.
+\]
+It implies the old upper inequality \(2G\le1+W\), and can be strictly stronger. It does **not** replace the separate lower endpoint of the exit, its hypotheses, or its other bearing assertions.
+
+In the complete small structural check, names \((i,j,r,v,x,z,a,b,h,g,u)\) have masks \((0,0,0,0,12,7,1,2,223,1089,0)\). The exact \((N,N(g\prec h),N(W),N(L_{hg}))=(65605,42845,22823,2738)\), and \(L_{hg}\) is exactly \(h\prec u\prec g\). This checks the exchange structure, **not** the probability premises of the exit. For a genuine exit check take names of the linked long-chain model, with \(A=(t_1<\cdots<t_{100})\), \(V=\{v\}\), \(B=\varnothing\), and add to the nine marked names and one extra point \(u\) the following complete set of generating edges other than that chain:
+\[
+ t_{99}<i,\quad t_{100}<r,\quad t_{100},i<a,\quad j<b,\quad a<g,\quad
+ r,v<x,\quad r,i,j<z,\quad x,a,b<h,\quad u<g .
+\]
+Close transitively only. With \(p=\Pr(x\prec z)\), \(M=\Pr(a\prec b)\), \(X=\Pr(x\prec a)\) and \(K,F\) as in the linked proof, exact order-ideal counts, in the order \((N,Np,NM,NX,NW,NG,NK,N(L_{hg}))\), are
+\[
+ (7429014081,\ 4955869035,\ 411927486,\ 2475045603,\ 1978135326,\
+ 4688453762,\ 800617391,\ 30241883).
+\]
+Here \(NU_0=0\) at the true cut after \(A\), \(NF=-35450203017\), so \(p>2/3,\ M,X,W<1/3,\ F<0\) all hold. Both sides of the new identity have original numerator **1,947,893,443**. These counts follow by appending only real minimal remaining labels in the ideal recurrence (retaining an event when its second point appears, \(W\) when \(g\) appears, and \(K,U_0\) at the last \(A\)-label); they were independently recomputed with exact integers.
+
+**Two private relations on one of the two labels.** Suppose \(D(x)=A,\ D(y)=A\sqcup\{u\}\) and \(U(x)=B,\ U(y)=B\sqcup\{v\}\). Thus \(u<y<v\) and \(u,v\parallel x\). With the *complete* original law, let \(a\) be the legal paired count in each direction, \(b=N(x\prec u\prec y)\) and \(c=N(y\prec v\prec x)\). In the first loss exchange \(x,u\), injecting into legal words \(u\prec x\prec y\): all \(D(u)\subseteq A\) are already before the old \(x\)-slot and \(U(x)=B\) is after \(y\). Dually exchanging \(x,v\) maps the opposite loss injectively into legal \(y\prec x\prec v\). Consequently \(0<b,c\le a\), where nonemptiness follows by extending the true incomparable orders \(x<u\) or \(v<x\). The exact ratio \((a+b)/(2a+b+c)\) is **strictly between \(1/3\) and \(2/3\)**. Strictness is stated for the full original law, not asserted in every restricted set \(E\).
+
+There is no universal positive margin from \(1/3,2/3\) under just those relations. Take only \(u<y<v\), another true chain \(c_1<\cdots<c_n<v\), and isolated \(x\). The \((u,y)\) positions before \(v\) are the two chosen positions among \(n+2\) after deleting \(x\), and then \(x\) has \(n+4\) actual placements. Thus
+\[
+ N=(n+4)\binom{n+2}{2},\quad N(x\prec y)=2\binom{n+3}{3},\quad
+ \Pr(x\prec y)=2(n+3)/(3(n+4))\longrightarrow 2/3 .
+\]
+The dual gives the lower endpoint as a limit.
+
+**The two relations belong to different labels.** Now suppose \(D(x)=A,\ D(y)=A\sqcup\{u\}\), \(U(y)=B,\ U(x)=B\sqcup\{v\}\). The same positive direction can be blocked by \(u\) or by \(v\), with the opposite direction unblocked. The combined event is their **union**, not the sum of the two cardinalities. In the full original law \(1/2\le\Pr(x\prec y)\le5/6\), strengthened to \(\le4/5\) if \(u<v\). To see the upper bounds, freeze every other named position and the four actual slots occupied by \(u,y,x,v\). Their proposed refill in the order \(u,y,x,v\) is genuinely legal: \(D(u)\subseteq A\) and \(U(v)\subseteq B\), and the earlier of the original \(x,y\) is in one of the first two slots while the later is in one of the last two, since \(u<y,x<v\). Moving \(u\) earlier and \(v\) later therefore respects all exterior constraints, and both \(x,y\) still lie between their common preceding \(A\) and following \(B\). The four-slot group has at least one reverse word, with at most six orders of the two true chains, or five if \(u<v\). Summing gives the bounds; the exact defect with no reverse loss gives the lower bound.
+
+Both upper endpoints occur in true four-point structures. In physical order \((x,y,u,v)\):
+- Complete masks \((0,4,0,1)\) give six words and \(N(x\prec y)=5\). The two positive obstruction counts are 3 and 3, with overlap 2, union 4.
+- Add only \(u<v\), giving complete masks \((0,4,0,5)\). There are five words and \(N(x\prec y)=4\). The corresponding obstruction counts are 2 and 2, with overlap 1, union 3.
+
+These are original gap calculations and conditional proof simplifications. They change no native catalogue acceptance or proof-grade total.
