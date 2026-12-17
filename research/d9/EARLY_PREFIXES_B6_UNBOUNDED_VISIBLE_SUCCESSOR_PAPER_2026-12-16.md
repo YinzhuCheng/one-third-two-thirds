@@ -3660,3 +3660,55 @@ For \(m\ge3,s=4\), take \(h=90m+234,\ L=72+162/m,\ t=15\); \((72+162/m)(h-225)/h
 With complete head \((0,0,1,1,3,9,w,0)\) and exterior-chain cumulative head supports \(59,59,127^7\), compare \(w=1\) with \(w=5\). The single changed relation is the added true \(u<w\). Their counts are \((Z,\sum f_y)=(7854,70686),(3927,35343)\), and the seven hit counts \(yw,wz,wc,zu,zb,cu,cb\) are \((2604,3434,3672,4420,1666,4182,0)\) and \((1638,935,1020,1428,833,1275,0)\). The original-law \(10\sum(F-51.4)\) is \(240164\) and \(-26068\), respectively. The second is a true price failure on the L776 geometry, not a counterexample to the original entrance, since \(1638/3927>q_0\) in the \(y\prec w\) inverse. L770/L776 and their different common-price question remain outside this uptake.
 
 Only L767 and L773 move **U→P**. Unrestricted B.6 becomes **549/831 = 502 paper + 47 structured finite**, leaving 282. No old per-row call count is certified or rerun, and D9-restricted coverage, the separate 105 candidate family and both widths are unchanged.
+
+## 55. Three marked insertions with a real side point before the common stopper
+
+The [frozen certificate](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L642-L731) and the [physical label rule](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L25-L34) give \(a,x,u,z,w,y=1,\ldots,6\) for \(m=6\) and \(a,x,u,b,z,w,y=1,\ldots,7\) for \(m=7\). In both cases \(t=3\) and \(a,x,y\) are real minima. For \(m=7\) the virtual dummy is not a place in a word, nor is a trailing zero added to the original key. Let \(r\) be the sole true predecessor of \(w\). Use \(Q=2f_y-1+51[y\prec w]+30[w\prec z]\), and let \(B\) be the number of side points \(e=u\) or \(e\in\{u,b\}\) for which \(z\prec e\). All these comparison events are reverse in the physical author order, with forced-zero events retained as zero.
+
+Keep the author A.6, A.7 and unrestricted A.9, at \(q_0=.333334\). If the next actual label is present, \(h_{m+1}\le m+2.79301\) and \(h_{m+1}-h_y\ge.44+.0938h_y\) give \(2h_y-1<14.273378\) or \(16.101866\); if there is no next label use \(h_y\le m\). The corresponding upper scores are therefore strictly below \(41.273432\) and \(43.101920\). These are whole-law caps; none is applied to a conditional bottom word.
+
+**Real triangle after three deletions.** Remove \(r,w,y\) and hold the whole literal bottom. Let \(T\) be the one-based bottom rank of \(z\), and \(A\) the number of actual bottom slots for \(r\) up to just before its first true remaining successor, using the terminal slot when there is none. On restoring \(r,w\) before the first real successor of \(y\), all restores have the same actual \(K\) slots for \(y\). The slots of \(r,w\) satisfy \(1\le i\le k\), \(i\le A\), \(k\le D\), with \(D\) the genuine truncated cutoff for \(w\); their same-hole order is the unique \(r,w\). If \(w\) is after that successor, \(y\prec w\) and the full word has \(Q\ge52\), kept separately. Write \(p=\min(A,D)\), \(n_k=\min(k,p)\), \(N=\sum_{k=1}^D n_k\), \(S=\sum_{k=1}^D kn_k\), and \(v=D-(p-1)/2\). Before inserting \(y\), \(w\) has rank \(k+1\), and \(w\prec z\) precisely when \(k\le T\). The early group has \(KN\) true completions with exact mean
+\[
+ K+\frac{51}{K}\left(1+\frac SN\right)
+    +30\frac{\sum_{k\le\min(T,D)}n_k}{N}.                     \tag{55.1}
+\]
+A group with all \(w\prec z\) already gives \(30+2\sqrt{102}>50.19\).
+
+**Two one-variable bounds.** If only \(T\ge t\) is known, \(n_k/k\) is nonincreasing. Set \(\lambda_d=n_d/d-n_{d+1}/(d+1)\), with the value after \(D\) zero, and \(T_d=d(d+1)/2\). Telescoping \(n_k=k\sum_{d\ge k}\lambda_d\) rewrites the actual average as a convex combination with weights \(\lambda_d T_d/N\). For \(d\ge t\) each real initial triangle, with rank mean \((2d+1)/3\), gives
+\[
+ \sqrt{136(d+2)}+\frac{30t(t+1)}{d(d+1)}
+ \ \ge\ 6+\frac54\sqrt[5]{112^2\cdot120\,t(t+1)}.            \tag{55.2}
+\]
+Indeed, \(s=d+\tfrac12\) has \(d(d+1)\le s^2\) and \(\sqrt{136s+204}\ge6+\sqrt{112s}\); apply five-term AM–GM, with four equal radical terms and the one reciprocal quadratic. Shorter triangles get the whole \(30\) reward. Safe respective bounds for \(t=2,3,4\) are **36.6, 41.34, 45.1**. In particular the \(t=3\) expression is \(41.3402583877\ldots\), not \(41.5\); the lower \(41.34\) also follows from the strict integer check \((112^2\cdot120\cdot3\cdot4)500^5>14136^5\).
+
+When \(T\ge t,\ T\ge p+\eta\) for \(\eta\in\{0,1\}\), restrict to \(T<D\). Then \(N=pv\), \(S/N=(D+1)/2+(p-1)/4-(p^2-1)/(24v)\ge(D+1)/2+(p-1)/6\), and the prefix fraction is \((T-(p-1)/2)/v\). Thus (55.1) is bounded by
+\[
+ \sqrt{102v+h}+L/v
+ \ \ge\ c+3\sqrt[3]{102L(h-c^2)/(4h)},\quad
+ h=306+85(p-1),\quad L=30\bigl(\max(t,p+\eta)-(p-1)/2\bigr).
+\]
+Use Cauchy on the square root for \(c^2<h\), then three-term AM–GM. Both \(h,L\) are nondecreasing once \(p\ge t-\eta\), so only the fixed crossing choices below are needed; there is no scan by actual cutoff or word length.
+
+| \((t,\eta)\) | \(p\) through the crossing | Corresponding \(c\) | Safe bound |
+|---|---|---|---:|
+| (2,0) | 1, 2 | 9, 12 | 38.9 |
+| (3,0) | 1, 2, 3 | 9, 12, 14 | 42.9 |
+| (4,0) | 1, 2, 3, 4 | 9, 12, 14, 16 | 46.3 |
+| (3,1) | 1, 2 | 9, 12 | 43.9 |
+| (4,1) | 1, 2, 3 | 9, 12, 14 | 47.1 |
+
+**Exact source gates and whole-law pooling.** When \(r=a\) on L650/L679 and \(B=0\), a real earlier side point waits for the deleted \(a\). Its bottom rank is at most \(T-1\), genuinely bounding \(A\), hence \(T\ge p+1\). When \(r=x\) on L659/L690, the actual \(x<z\) gives \(T\ge p\). On L666, L699 and L731 use only the first bound with actual \(a,u\) before \(z\) and the real position of \(b\), when present. Do not infer a cutoff from an unrelated side point. Since \(B\) is read on the unchanged bottom, every affine estimate pools with true \(KN\) weights and the positive late group, then A.6 bounds each inverse probability by \(q_0\).
+
+| Original line | Exact original \((t,m,D)\) | Bound before applying available inverse caps | Full lower bound | Intake |
+|---|---|---|---:|---|
+| L650 | \((3,6,(0,0,1,2,1,0))\) | \(43.9-7.3\Pr(z\prec u)\) | 41.4666618 | U→P |
+| L659 | \((3,6,(0,0,1,3,2,0))\) | \(42.9-4\Pr(z\prec u)\) | 41.566664 | F→P |
+| L666 | \((3,6,(0,0,1,5,2,0))\) | \(41.34\) | 41.34 | U→P |
+| L679 | \((3,7,(0,0,1,1,2,1))\) | \(47.1-5.76\,\mathbf E B\) (pointwise \(B=0,1,2\): \(47.1,41.34,36.6\)) | 43.25999232 | U→P |
+| L690 | \((3,7,(0,0,1,1,3,2))\) | \(46.3-3.7\,\mathbf E B\) | 43.8333284 | F→P |
+| L699 | \((3,7,(0,0,1,1,5,2))\) | \(45.1-3.76\Pr(z\prec b)\) | 43.84666416 | U→P |
+| L731 | \((3,7,(0,0,1,3,5,2))\) | same; extra \(x<b\) only clips genuine \(A\) | 43.84666416 | U→P |
+
+Every lower bound strictly exceeds its original cap. As a check on the correction, the true L666 head with cumulative external-chain head supports \(13^3,31^8\) gives \(Z=476,\ \sum (2f_y-1)=8092,\ (N(yw),N(wz),N(zu))=(168,102,0)\), so \(\mathbf E Q=290/7<41.5\). Its centered \(y\)-rank mean is \(17\), outside the original cap; this is not a surviving author model. L642 and L678 are not inferred from the corrected bounds.
+
+Only five keys are new. L659 and L690 leave their prior §44 finite proof dependence; its other ten original keys, its 51-endpoint calculation and its independent historical result remain. No unpublished older per-row check count is claimed. Unrestricted B.6 becomes **554/831 = 509 paper + 45 structured finite**, leaving 277. The D9-restricted domain, the separate 105 candidate family and both width ledgers remain unchanged.
