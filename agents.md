@@ -4,4 +4,4 @@
 
 避免非必要的编码、门限检查、哈希检查和工程设施；优先梳理证明线路与现有文献。数学证明暂时不要求程序性验证。保留不成熟想法、失败尝试及明确的证明缺口。
 
-然后按 `00_START_HERE.md`、`01_PROBLEM_AND_STATUS.md`、`03_DEPENDENCIES.md`、`05_PRIORITIES_AND_CONJECTURES.md`、`09_NEXT_SESSION.md` 进入研究。不要一开始读取全部历史。
+然后从[研究目录](research/README.md)选择专题，再按需查各原稿与历史说明。不要一开始读取全部历史。
