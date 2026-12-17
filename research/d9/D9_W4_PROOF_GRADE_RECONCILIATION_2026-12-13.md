@@ -1500,3 +1500,11 @@ Exactly **17 structured-finite U→F / 17 original singleton aliases**: phase 0/
 All 17 appeared with exact original aliases in the replayed W4 positive unclassified v-first set after the preceding eight D19 exits; no further intake overlaps. The v-first residual changes **356 keys / 478 aliases → 339 keys / 461 aliases**. Numeric-ordered compact outer JSON＋LF SHA-256 tag/raw/original-colex: \(\mathtt{a01b5d07b804819b5d6d893ca22f5af2d67d1876646207a5f8f63f2b7f81cdf2}\) / \(\mathtt{83ca4892fefc45c72df638207316cab984edcdfa364c283fe536cd953b635c32}\) / \(\mathtt{dfbb08acde79d52c470c6f103a70c31c2c3ec3eae4b19fb736af696de526b510}\). This is a W4 receipt only.
 
 **Current exact W4 grades:** paper **51,542 / 52,234 (98.67519%)**, 59,351 aliases; structured finite **292 / 351**; unclassified **400 / 536**; accepted proof union **51,834 / 52,234 (99.23422%)**, 59,702 aliases. All denominators and W5 stay fixed.
+
+### G7 actual-width-four low-tail split: cid17/r1+r3 U→P
+
+Exactly **one W4 v-first native U→P / two original aliases**, phase 0/mode 0 cid17/r1+r3, flat0 118/120, physical head \((0,0,1,1,3,3,5)\), normalized \([0,[0,1,2,3],[0,0,1,1,3,3,5],0]\). The exact original \(\mathtt{0123456}\)/\(\mathtt{0123546}\) banks are all-unit colex \((3,5,8,12)\)/\((3,7,8,11)\), the same fixed comparison rule after naming the literal \(C,D\). Positive original-roster replay plus intervening intake anti-join retained both aliases in one key. Family v-first residual **339 / 461 → 338 / 459**.
+
+The [full W4 paper splice](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9ac3d62461bd79973a06263bcc6b4841e89ae41a/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L4780-L4790) uses the true ambient width-four contract to exclude the only nonpaper branch: actual first mask 5 produces a real five-antichain. Empty and high support use §10; first true mask 7 forces early \(b\) and uses §11.2. No low-5 finite kernel is bearing for this W4 entry. W5 does not inherit this restriction (true width-five control included); neither its F grade nor its proof dependencies are changed.
+
+**Current exact W4 grades:** paper **51,543 / 52,234 (98.67711%)**, 59,353 aliases; structured finite **292 / 351**; unclassified **399 / 534**; accepted proof union **51,835 / 52,234 (99.23613%)**, 59,704 aliases. Denominators stay fixed.
