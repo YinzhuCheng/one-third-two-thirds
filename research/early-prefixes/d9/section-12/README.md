@@ -254,3 +254,42 @@ For an actual cut \(I\), distinguish (a) one directed operation adding a princip
 - For an actual **undirected** obstruction with a mean-ranked head, append \((23,639,1791,447,4543,12735,511)\), all complete true predecessor masks. The full order has \(224134\) words and strictly increasing true mean ranks after ordering the exterior by their original means, with the printed nine head names in their original positions. In the fixed physical exterior word \((10,11,12,13,14,15,16)\), there are 4,483 words of total original score \(174323198024>0\). The genuine cut 23 gives \(240\) words of score \(-313758818280\); the genuine positive undirected neighboring cuts \(31,95,159,223,319\) have scores \(144681460632,17398584008,64902729528,19544643696,53879764032\). The total \(300407181896\) is short by \(13351636384\); it **includes** the real reverse-only 223. Cut 55 remains negative. This is a genuine geometric and mean-order obstruction, not a complete strict entrance counterexample: \(N(4\prec3)=86985>224134/3\), and the actual rank gap from the ninth head to the first exterior point is only \(2595/224134\). The earlier 12-point undirected obstruction of §5 has no correct full mean-rank labeling and is a separate example.
 
 There is no L8 full-row acceptance, no change to the old external grant count and no native D9/B.6 increment.
+
+## 7. L144 high-degree coefficients: a direct insertion proof, and the degree-one check
+
+This replaces the degree-7 and degree-8 part of the fixed negative-support completeness check in §5 by paper. Degrees \(\ge9\) cannot occur. The degree-one calculation below is a fixed, independently reconstructed **26-cut** integer check, not a paper replacement. The degree-2 through degree-6 interval procedure is a separate candidate for compressing the remaining fixed check; it is not accepted here as a full replacement. L144 remains **F**, its historically retired 374 variable-length Pascal leaves remain retired, aggregate §12 remains \(91P+2F\) of 148, and neither D9 native accounting nor B.6 changes.
+
+Keep the original L144 head, all four true gates of §3, and the true absolute-rank score. Its common head rank weight is \(e=1581000\), the extra rank weight of real label 10 is \(D=106257000\), and the score constant is \(-3260229632\). The frozen caps, including \(C_5=6524\), are unchanged. Fix a genuine bare head word \(\pi\), its full source score \(K_\pi\), and the real head rank \(r_{10}\) of 10. The suffix-rank weight of the gap after \(p\) head elements is
+\[
+ W_\pi(p)=e(10-p)+D[p<r_{10}].
+\]
+All admissible nonterminal gaps have \(3\le p\le9\) since any one of the true gates needs at least three core names; the terminal gap has zero rank weight.
+
+For an ordered support string \(M_1,\ldots,M_d\), let \(r_\pi(M_i)\) be the earliest true gap containing its entire support. The exact coefficient is a sum of two kinds of weighted choices. For strictly increasing gaps \(p_1<\cdots<p_d\) with \(p_i\ge r_\pi(M_i)\), use \(K_\pi+\sum_iW_\pi(p_i)\). Also permit exactly one equality \(p_i=p_{i+1}\) in an otherwise strict gap string, under the same true release constraints, with weight \(W_\pi(p_i)\) alone. The first kind marks the last exterior label in each occupied nonterminal gap. For extra rank, mark the actual contributing exterior label as well, identifying it with the gap's last label when they agree. If they differ the earlier marked label contributes the extra weight and the later is the actual last label. This gives precisely the two kinds above, with the rest recovering in their actual order; the linear rank score admits just one such extra mark. This is the physical marked-slot interpretation of the binomial coefficients, not a modification of the frozen original score.
+
+For \(d=8\) the strict choices are impossible, so only nonnegative extra-mark weight remains; for \(d\ge9\) both kinds are impossible. For \(d=7\) the only possible strict choice at each \(\pi\) is \(3,\ldots,9\). If present, delete its \(j\)-th gap and duplicate its \(i\)-th gap for each \(j<i\). Redistributing the original ordered support string across the new slots only delays marks, so each choice meets the actual support requirements. The missing gap and the duplicate gap determine \((j,i)\), hence these are disjoint donations to this one strictly occupied choice. The sum with these same-hole donations is at least
+\[
+ K_\pi+\sum_{i=1}^7 i\,W_\pi(i+2).
+\]
+Since \(D(10)=[7]\), \(r_{10}=8,9,10\). If \(r_{10}=8\), the true \(10\prec9\) hit earns \(826353000\); if \(r_{10}=9\), either that hit holds, or 8 is last and the true \(9\prec8\) hit earns \(619965000\). Dropping all other positive inverse-comparison rewards gives the three lower bounds
+\[
+ -3260229632 +139e+
+ D\!\left(r_{10}+\frac{(r_{10}-3)(r_{10}-2)}{2}\right)
+ +\begin{cases}826353000&r_{10}=8,\\619965000&r_{10}=9,\\0&r_{10}=10,\end{cases}
+ \quad=\quad 229793368,\ 767204368,\ 997295368.
+\]
+A bare word without the strict choice has only nonnegative donations of its own. No degree-7 or degree-8 sign table is therefore needed.
+
+At degree one, let \(P_I\) count **original scores**, not words, of the restorations that place one exterior marker exactly at the true nonterminal ideal \(I\). The coefficient of a true support \(M\) is \(\sum_{I\supseteq M}P_I\). To rebuild, enumerate the 856 true bare orders of the frozen ten-name head, accumulate \(K_\pi+W_\pi(p)\) at each real nonterminal prefix ideal containing a gate, and sum upward. The only negatives are \([447]=11539258856-11763346744=-224087888\), because 511 is its only strict nonterminal upper ideal, and \([511]=-11763346744\). Counts of actual supports, and smallest other coefficient, by support size are:
+
+| Support size | Actual supports | Negative | Smallest remaining coefficient |
+|---:|---:|---:|---:|
+| 3 | 3 | 0 | 673692816720 |
+| 4 | 4 | 0 | 294384753296 |
+| 5 | 4 | 0 | 300172679360 |
+| 6 | 4 | 0 | 234391047336 |
+| 7 | 4 | 0 | 79435251512 |
+| 8 | 4 | 1 | 58030415808 |
+| 9 | 3 | 1 | 49640737968 |
+
+**Remaining fixed-check boundary.** The same slot formula yields a valid grouped lower bound for \(2\le d\le6\). For \(L_i\subseteq M_i\subseteq U_i\), positive strict choices and nonnegative same-hole marks satisfying \(U\) certainly survive at \(M\), and all negative strict choices at \(M\) are contained among those meeting \(L\). Thus the coefficient at any \(M\) is at least \(\sum_\pi(P_\pi(U)-N_\pi(L))\), where \(P_\pi\) aggregates the positive contributions and \(N_\pi\) is the absolute value of the negative strict part. When \(L=U\) this is the exact coefficient. The proposed complete interval split (36,574 intervals / 5,106 exact singleton checks) is not independently signed in full here. The four known higher negative strings and their payments remain as in §5, and the corresponding completeness obligation is retained.
