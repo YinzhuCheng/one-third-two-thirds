@@ -3035,3 +3035,44 @@ For these moments, \(B=10.5V+4W+3S\). The consecutive integer difference in \(K+
 ### Exact admission boundary
 
 The frozen source has 831 distinct semantic keys \((t,m,D)\). L249/682/684/692/694 are exactly the five previously credited structured-finite keys in §41; L703 is absent from the preceding 480. The six now use the separate paper route for their original exclusion: five finite-to-paper reclassifications and one new paper key. Thus unrestricted B.6 is **481/831 = 452 paper + 29 structured finite**; 350 are not yet replaced. The old \(56713/1155\) sharp statement for its different price and its actual 82-node structured certificate remain in §41. It is not needed for the exclusion now, but its separate dependencies are not erased or represented as zero. Original A.6/A.7/unrestricted A.9 remain active. No conjecture about a broader extremum, historical per-key verification count, separate 105 candidates, or D9-restricted/native width change is claimed.
+
+## 43. Seven unrestricted paper terminals by release-side and fork rank bounds
+
+Use the original strict mean-rank numbering, A.6, A.7, unrestricted A.9, and the author perturbation \(q_0=.333334\). The two arguments below apply to unrestricted real continuations, not just D9. All expectations use the uniform law on the full poset; intermediate averages carry the actual number of completions.
+
+### Three terminals: remember the earlier release of the side labels
+
+L252, L706, L736 have true heads \(a,x,u,b,z,w,y\), with \(y\) a final minimal label (actual label 7). Their respective six displayed masks are \((0,1,1,3,3,19)\), \((0,0,1,1,5,21)\), \((0,0,1,3,5,21)\). The corresponding side sets \(E\) are \(\{u,b\},\{x,b\},\{x,b\}\). The true predecessor ideal \(D(w)\) has three labels and includes \(z\); \(E\) consists of the other two among the first five. Each of \(y\prec w,z\prec e\;(e\in E)\) is a reverse comparison in its own physical source order. The test is
+\[
+ Q=2f_y-1+48[y\prec w]+4\sum_{e\in E}[z\prec e].
+\]
+For each actual exterior word delete \(y\); let \(j\) be the absolute rank of \(w\) in the resulting word and \(K\) the number of legal \(y\) insertion slots (including the endpoint if no true successor exists). If \(Z=\sum_{e\in E}[z\prec e]\), the exact mean of the \(K\) recoveries is \(K+48\min(j,K)/K+4Z\). For \(j>K\) it is at least 49. For \(j\le K\), if \(w\) is followed by \(d=1\) or 2 of the other marked points then \(j\ge6-d,\ Z\ge d\). The respective bounds are \(K+240/K+4\ge35\) at integer \(K\) (minimum at 15 and 16), and \(2\sqrt{192}+8>35\). If \(w\) is the last core point but some actual exterior point precedes it, the bound is \(2\sqrt{336}>35\).
+
+Keep the bare group (all six surviving labels before the first exterior point) together; \(K\) is constant there. Fix the orders inside \(D(w)\) and inside \(E\). An interleaving with \(q\) side labels after the last predecessor has \(q+1\) real \(w\) slots, mean \(j=6-q/2\), and \(Z\ge q\). Relative to no cross relations, the three \(q=0,1,2\) weights after \(w\) insertion are \(6,6,3\). Imposing the actual relations only goes from \(D(w)\) to \(E\) (the reverse would contradict predecessor closure). For fixed \(q\) the first two predecessor positions are a uniformly chosen two-subset of the first \(4-q\) slots, and the third is at slot \(5-q\). Take the first two elements of one random ordering restricted to each of those nested sets: as the set shrinks, the ordered pair of positions moves coordinatewise earlier. The legal fraction thus increases with \(q\), and the actual mean \(\mu\) of \(q\) is at least \(4/5\). The bare group contributes at least
+\[
+ 2\sqrt{48(6-\mu/2)}+4\mu\ \ge\ 2\sqrt{48(6-2/5)}+16/5>35;
+\]
+the displayed function increases on \([4/5,2]\). Combining all groups with their actual weights gives \(\mathbb E Q\ge35\).
+
+For each of the three frozen sources the upstream bound \(h_y\le(9.79301-.44)/1.0938\) gives \(2h_y-1<16.102\); the three reverse events give \(\mathbb E Q<16.102+56q_0=34.768704\). This closes exactly the three original exclusions. A check of the mechanism boundary: attach the true exterior chain with head supports \(63^9,127\) (each exterior point additionally waits for all earlier exterior points). Replacing \(z\prec e\) by \(w\prec e\) gives scores \(34.6,\ 827/24,\ 241/7\) respectively, below the required cap, whereas the earlier release score gives \(37,\ 871/24,\ 253/7\). This is failure of a sufficient score, not a claim about all author hypotheses. L688 and L697 already have paper routes and are not counted again.
+
+### Four terminals: a real equal-predecessor fork
+
+Let \(x\) be minimal and let \(D(z)=D(w)=\{x\}\) be complete. For any distinct real \(a\) set \(p=\Pr(x\prec a)\). Then
+\[
+ p\,(4(h_z+h_w)-5)\ge15 .
+\]
+Delete \(x,z,w\), fix the full remaining word and one of the two orders of the children, and call the first and second children \(v_1,v_2\). With genuine weakly increasing holes \(i,t,s\) for \(x,v_1,v_2\), respectively, replace their actual upper cutoffs by successive suffix minima \(A\le B\le C\). Neither child has additional predecessors to impose lower cutoffs. Same-hole orders are exactly the specified order \(x,v_1,v_2\); both admissible child orders are counted separately before mixing. For fixed \(t\), there are \(n_t=(\min(A,t)+1)(C+1-t)\) words, of which \(p_t=C+1-t\) place \(x\) first. The mean of \(X=4(f_z+f_w)-5\) is \(X_t=15+2C+6t\). Set \(N=\sum n_t,\ P=\sum p_t,\ S=\sum n_tX_t\).
+
+At fixed \(B,C\), lowering \(A\) removes high-\(t\) mass without changing \(P\). At every stage (including interpolation between two successive cutoffs), the \(t\)-weights are \(C+1-t\) times a nondecreasing multiplier. Their mean is at least the bare mean \(B(3C+2-2B)/(3(2C+2-B))\ge B/3\). Thus \(2S/N\ge30+4C+4B\ge 15+2C+6B\). The latter bounds the mean \(x_0\) being removed; \(d[(S-\delta x_0)/(N-\delta)^2]/d\delta\ge0\) by this same inequality at all intermediate weights. It suffices to lower-bound \(PS/N^2\) at \(A=B\). Here
+\[
+ N=\frac{(B+1)(B+2)(3C+3-2B)}6,\quad P=\frac{(B+1)(2C+2-B)}2,\quad
+ \frac SN=15+2C+\frac{3B(4C+3-3B)}{3C+3-2B}.
+\]
+Writing \(u=B+2,\ d=C-B\) gives \(PS/N^2-15=3d(u+10+(u+22)d+12d^2)/(u(u+1+3d)^2)\ge0\). Jensen with real group weights \(N\) gives \(\mathbb E X\ge15/\Pr(f_x=1)\ge15/p\), since full first place implies \(x\prec a\). In particular, no equality of group masses or of the two children's later true successor sets is needed.
+
+For the four source rows use \(x=2,a=1,p\le q_0\), so \(h_z+h_w\ge5/4+15/(4q_0)>12.49997\). The complete child masks are both 2 in each row. The original [scope rule](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L25-L61) gives the conservative early-label cap \(h_i\le H-g(m-1-i)\), where \(H=.68(m+2.8)-.160,\ g(r)=\max(.666r,.700r-.072)\). L651 children \(4,5\), L680 children \(5,6\), L720 children \(4,5\), and L793 children \(4,5\) give upper sums \(10.982,12.342,11.010,11.008\), respectively. In particular L793 uses \(H=7.184\), \(g(3)=2.028\), \(g(2)=1.332\). All other labels, including those omitted by the m=7/m=8 display rules, stay in the true bottom word. No dummy is an actual restored label. The m=8 skip rule is not a license to recover omitted predecessors for later label 7; L768 is outside this application.
+
+### Exact admission boundary
+
+The frozen author tuples \((t,m,D)\) are L252 \((2,7;0,1,1,3,3,19)\), L651 \((3,6;0,0,1,2,2,0)\), L680 \((3,7;0,0,1,1,2,2)\), L706 \((3,7;0,0,1,1,5,21)\), L720 \((3,7;0,0,1,2,2)\), L736 \((3,7;0,0,1,3,5,21)\), and L793 \((3,8;0,0,1,2,2)\). A physically restored final minimal point is not an extra mask in the frozen key. These seven are distinct and have zero semantic overlap with the preceding 481. Unrestricted original B.6 is now **488/831 = 459 paper + 29 structured finite**, with 343 residual. The original rank and cap dependencies remain; old per-row sign counts were not verified. This section does not change D9-restricted/native coverage or the separate 105 set, and does not admit either extra-predecessor \(a\) layout on the strength of the equal-predecessor lemma.
