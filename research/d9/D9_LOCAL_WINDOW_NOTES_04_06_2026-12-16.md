@@ -2030,3 +2030,55 @@ To show genuine mixing with \(\ell=0\), prepend the label \(a\) to that roster, 
  (5280,693,3444,876,1671,1698),\quad(10156,1172,7088,1676,3212,4930).
 \]
 In particular \(a\) can be a maximal element of \(B\) in \(A\). Adding only the true relation \(a<k_3\) changes the fourth mask from 6 to 7 and removes exactly the \(\ell=0\) part. The remaining full tuple \((17744,2215,11894,2936,5611,6628)\) makes all three preceding \((P,y_2),(Q,y_2),(Q,y_3)\) comparisons unbalanced while \(6628/17744\) is inside the tightened range for the new pair. Independent original-word counting verifies the two models and the disjoint weights; neither example is a no-balance counterexample. No original catalogue count or grade changes.
+
+#### Arbitrary three-point anchor order: an exchange and then one fixed pair
+
+Keep the stated four-label model, true \(A=D(P)=D(d)=D(g)\setminus\{d\}\), \(D(Q)=A\sqcup K\sqcup\{d\}\), \(U(d)\setminus\{Q,g\}\subseteq U(P)\), with only \(d<Q,g\) among the four. Here \(K\) is **any three-point induced poset**, all below \(y_2\) and all incomparable with \(y_1\). The three marks still form a true chain after \(A\) and before all of \(U(P)\), each incomparable with the four. No condition is added on the interleaving of \(A\) and \(K\), on maxima of \(A\sqcup K\), or on a true intermediary. There are two results with **different** degree hypotheses.
+
+**Only \(\nu(P)\le9\): two fixed choices in the ordinary closed interval.** The nine incomparable points \(Q,d,g,K,Y\) use the whole budget of \(P\); thus all other labels are in \(A\) or \(U(P)\). It follows from the complete true relations that \(D(y_1)=D(P)=A\), and \(U(y_1)=U(P)\sqcup\{y_2,y_3\}\). In any original word with \(P\prec y_2\), swapping \(P,y_1\) is a true legal involution: both precede \(y_2,y_3\) and have the same other predecessor and successor requirements. It exchanges \(P\prec y_1\) with \(y_1\prec P\prec y_2\). Hence
+\[
+ 2\Pr(P\prec y_1)=\Pr(P\prec y_2).
+\]
+For the low bound use the same single retained word and its genuine common window as above; its volume does not depend on how \(K\) is internally ordered once the retained word is fixed. There are \(\ell\) members of \(K\) after the last \(A\)-point, \(m=\ell+4\) common holes and \(j_2=m-2\) before \(y_2\), also when \(\ell=0\). Fix \(Q,g\)'s actual holes and their same-hole order. If either is inside the common window, \(d\)'s legitimate holes form an initial segment through the first such \(Q/g\) hole, with a single \(d\) placement there before the fixed order. The full \(P\) multiplicity \(m+n\) is the same for each of these \(d\)-choices, where \(n\le3\) is the number of restored labels in the common window. The fraction of early \(d\)-holes is at least \(j_2/m\); the original early-\(P\) fraction is therefore at least
+\[
+ \frac{(m-2)(m+1)}{m(m+3)}\ge\frac5{14}
+ \quad(m\ge4),
+\]
+the last difference having numerator \((m-4)(9m+7)\) when put over \(14m(m+3)\). When both \(Q,g\) are right, even conditioning on the actual \(d\) gives early-\(P\) fraction at least \((m-2)/(m+1)\ge2/5\). Mix with the original completion counts. If \(\Pr(P\prec y_2)\le2/3\), choose \((P,y_2)\); otherwise the exchange puts \((P,y_1)\) in \([1/3,2/3]\). Neither the argument nor the conclusion uses a bound on \(\nu(Q)\) or \(\nu(g)\), nor claims the stronger tight constant from the chain result.
+
+**Also \(\nu(Q),\nu(g)\le9\): the single pair \((d,y_1)\) is strictly in \((2/5,3/5)\).** The respective degree calculations of the preceding section now give \(t\le4,\ r\le1,\ w\le\min(t,r)\) for \(Q,g,d\)'s right lengths. Fix the complete true retained word after deleting the four core labels and \(y_1\). In each fixed actual order of \(K\), \(y_1\) has \(\ell+1\) nominal places \(i=1,\ldots,\ell+1\), with \(i\) common holes strictly before the restored \(y_1\). As before \(\kappa=\ell+1\) for \(i\le\ell\) and \(\kappa=\ell\) otherwise, and \(m=\ell+4\). Put \(c=m-\kappa\) and \(F_i=i(2m+1-i)/2=\sum_{z=1}^{m}\min(i,z)\). Every common \(Q\)-hole \(v\) satisfies \(v\ge\kappa+1\ge i\).
+
+The five original channels again use multipliers
+\[
+ 1,\quad r,\quad t,\quad tr+\min(t,r),\quad [w=1,t\ge1](t+1).
+\]
+With \(C_v=v(2m+3-v)/2\), the weights \(W_i\) and \(D_i=N(d\prec y_1)\) per unit multiplier are:
+\[
+\begin{array}{c|cc}
+\text{channel}&W_i&D_i\\\hline
+ Q,g\text{ common}&(m+3)\sum_{v>\kappa} C_v&(m+3)c(F_i+i)\\
+ Q\text{ common},g\text{ right}&(m+2)\sum_{v>\kappa}v&(m+2)ci\\
+ Q\text{ right},g\text{ common}&(m+2)m(m+1)/2&(m+2)F_i\\
+ Q,g\text{ right},d\text{ common}&m(m+1)&(m+1)i\\
+ Q,g,d\text{ right}&m&0
+\end{array}
+\]
+The sums run over common holes through \(m\). In the first row, at fixed \(Q\)-hole \(v\) and common \(g\)-hole \(z\), \(d\) has exactly \(\min(i,z)\) choices before \(y_1\); when \(z=v\) the other true \(Q/g\) same-hole order adds another \(i\). The free \(P\) then gives \(m+3\) slots. The second and third rows count only the restriction from the single common roof; in the fourth \(d\) may use any of its \(i\) early holes and \(P\) has \(m+1\) slots. In the fifth \(d\) is right and never early. This accounts for same-hole weight before any mixing.
+
+For the sum over all actual \(y_1\)-holes \(i\), the two signed sums have these five coefficients in channel order:
+\[
+\begin{array}{c|r|r}
+\ell&5D-2W&3W-5D\\\hline
+0&(140,0,0,-15,-8)&(140,60,60,35,12)\\
+1&(608,21,70,-30,-20)&(328,161,140,90,30)\\
+2&(1620,72,272,-42,-36)&(540,312,232,168,54)\\
+3&(3440,162,684,-48,-56)&(740,522,324,272,84)
+\end{array}
+\]
+The last two multipliers are each at most 5, so the first signed sum is at least \(25,358,1230,2920\) in the four cases. All coefficients of the second signed sum are positive, with the first channel always present. These inequalities are strict after mixing the true retained words by \(W\), proving the asserted bounds for the **same** fixed pair \((d,y_1)\), without naming a middle anchor or choosing a pair per retained word.
+
+**True \(2+1\) anchor example.** In roster \((u,v,z,y_1,y_2,y_3,v_1,\ldots,v_4,P,Q,d,g)\) take full masks \((0,1,0,0,15,31,1087,13439,13567,13823,0,4103,0,4096)\). This has true width five and maximum degree nine, \(A=\varnothing\), with \(K\) consisting of \(u<v\) and \(z\) incomparable with both. In order \((N,N(Q\prec P),N(P\prec y_1),N(P\prec y_2),N(Q\prec y_2),N(Q\prec y_3),N(d\prec y_1),N(y_1\prec u),N(y_1\prec v),N(y_1\prec z))\), the full counts are
+\[
+ (30468,3516,10632,21264,5028,9636,15678,9860,19720,14790).
+\]
+Each of the three actual internal \(K\)-orders \(z,u,v\), \(u,z,v\), \(u,v,z\) contributes 10156 true words and 5226 hits of \(d\prec y_1\). Their three fixed-anchor numerators are respectively \((4930,7395,2465),(2465,7395,4930),(2465,4930,7395)\). In particular a fixed choice of \(u\) as a supposed middle anchor fails, \(9860/30468<1/3\); the single pair \(d/y_1\) gives \(15678/30468\), and the lower-degree exchange identity holds exactly. Independent original-word counts reproduce these values. This tests the nonchain scope only, without a native D9 catalogue acceptance.
