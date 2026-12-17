@@ -3881,3 +3881,36 @@ Instead restore \(x,y,z,c\) as in §58 and use its original score \(S\), bound \
 Use the same §58 deterministic binomial splitting without a preferred axis, with middle degree five and tail degree four. These give 449 nonzero coefficients, 12 initially negative, and **25 new leaves**. The old 168 leaves are a reused dependency, not new checks. In the same true L588 model, the four-deletion bottom \(a,w,b,e_1,e_2\) has \(r=2,\ j=h=1,\ g=2,\ D=4\), with four actual \(c\)-columns \(\ell=3,4,5,6\) of margins 2042,1417,554,296 above \(335\) times their respective counts. The first column is already paid by §58's early branch, and the last three are the newly tested middle segment; this is a diagnostic, not the proof of the tied domains.
 
 **Uptake.** All three frozen \((t,m,D)\) identities are distinct and have zero intersection with the 560 already accepted keys. They move **U→F**, not to paper. **Unrestricted B.6: 563/831 = 513 paper + 50 structured finite, 268 remaining.** Author A.6 and unrestricted A.9 continue to carry the upper bounds; no unpublished old per-row call count, additional scope, D9-restricted grade or W4/W5 change is claimed.
+
+## 60. Three unrestricted paper terminals: early columns of the \(x,z\) chain
+
+The [frozen three original keys](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L550-L555) are L550/L551/L554: \((3,4,(0,0,1,0,7,3,35/39/55))\). The actual seven names are \((a,x,w,y,b,z,c)\), only \(a,x,y\) are minimal, and \(D(w)=\{a\}\), \(D(b)=\{a,x,w\}\), \(D(z)=\{a,x\}\), \(z<c\). In particular \(z\) does not wait for \(w\). The fixed proof price is \(Q=f_c+16[y\prec w]+11[b\prec y]+22[z\prec b]\), an admissible bank of actual reverses in the original mean-rank numbering. Author A.6 at \(q_0=.333334\) and unrestricted A.9 give \(8.79301+49q_0=25.126376\). We show \(E Q>25.27\) on the complete law without a new cutoff or rank table.
+
+**Real double insertion, then the actual \(y\) weight.** Delete only \(x,z,y\) and fix the complete true remaining word. On it write \(s<t<B\) for the ranks of \(a,w,b\), \(C\) for \(c\), and \(A,L,J\) for the first retained true successor ranks of \(x,z,y\) (terminal hole when necessary). Real relations give \(A\le\min(B,L)\), \(L\le C,\ s<L\). An actual \(z\)-hole \(k\in[s+1,L]\) supports \(n_k=\min(k,A)\) actual \(x\)-holes \(i=1,\ldots,n_k\), with the unique true \(x,z\) order in a tie. Last insert \(y\). The number of its legal slots and pre-\(y\) ranks are
+\[
+ K=J+[i\le J]+[k\le J],\quad W_{ik}=t+[i\le t]+[k\le t],\quad
+ M_{ik}=B+1+[k\le B],\quad F_{ik}=C+2 .
+\]
+Use a bar for ordinary averages over the \(N_0=\sum_k n_k\) actual \((i,k)\) returns; let \(u=\overline{[k\le B]}, W=\overline{W_{ik}}, M=B+1+u\). The final true weight is \(N_0\bar K\), not \(N_0\) or one per bottom word.
+
+If \(L<B\) every word hits \(z\prec b\) and \(f_c\ge4\), giving \(Q\ge26\). Equality \(L=B\) would make the incomparable \(b\) a true successor of \(z\), so otherwise \(L>B\). The \(K\)-average in column \(k\) is \(J+[k\le J]+\min(J,n_k)/n_k\), nonincreasing in \(k\). Weighting by it cannot reduce the initial-column mass \(u\). For \(J\le t\) every true last return has \(y\prec w\), giving at least \(L+2+22u+16\). For \(J>t\), \(K\ge W_{ik}\), so \(y\prec w\) has probability \(W/\bar K\), and \(b\prec y\) has probability at least \((1-M/\bar K)_+\) by summing its exact nonnegative parts. The last return adds 1 to \(f_c\) if \(J\le C\), or otherwise \((C+2)/\bar K\); this is exact because \(i,k\le L\le C\). Since \(C+2\ge M\), when \(\bar K\le M\) the extra term is at least \(1+16W/M\). For \(\bar K>M\), interpreting the expression as a convex combination at \(M/\bar K\in(0,1)\) gives at least \(\min\{11,1+16W/M\}\); in the \(J\le C\) branch the constant endpoint is actually 12. Thus in all cases
+\[
+ E(Q\mid\rho)\ \ge\ L+2+22u+\min\{11,1+16W/(B+1+u)\}.
+\]
+
+**Early-column payment and a one-variable lower bound.** Put \(j=B-s\ge2,\ v=L-B\ge1,\ d=j-j(j-1)/(2B)\). Relative to the filled late column of height \(A\), each true early column \(k\in[s+1,B]\) has height ratio at least \(k/B\); the earliest cutoff can coincide with \(B\), but this only attains the lower ratio rather than losing a column. Consequently \(u\ge d/(v+d)\). Every column has \(W\)-mean at least \(t+t/B\), hence \(W\ge(s+1)(1+1/B)\). In particular
+\[
+ L+2+22u\ge B+2+v+22d/(v+d)\ge B+2+\phi(d),\qquad
+ \phi(d)=2\sqrt{22d}-d .
+\]
+For \(B\ge23\), \(L+2\ge26\) suffices. Otherwise \(\phi\) increases on \(0<d\le22\). If \(j\ge3\) then \(B\ge4,\ d\ge9/4,\ \phi(d)>11.82\). The constant branch 11 already suffices. The reciprocal branch, using \(u\le1\) and \(s\ge1\), is at least
+\[
+ 3+\phi(d)+B+16/B+16/(B+2).
+\]
+Tangents to the two reciprocals at \(B=5\) give \(B+16(10-B)/25+16(12-B)/49\). Its slope is positive for \(B\ge4\) and at 4 it exceeds \(10.45\), giving strictly greater than 25.27. If \(j=2,B\ge4\), then \(s=B-2,\ d\ge5/3,\ \phi(d)>10.44\), and \(16W/(B+1+u)\ge16(B-1)(B+1)/(B(B+2))\ge10\), so the full bound is \(>27.44\). If \(j=2,B=3\), then \(W\ge8/3\). For \(u\le2/3\), using \(M\le14/3\) gives \(>5+10.44+1+128/14>25.58\); for \(u>2/3\), use \(L\ge4,\ M\le5\) to obtain \(>6+44/3+1+128/15>30\). Every true bottom word thus clears the same lower requirement and the original recovery weights give the whole-law conclusion.
+
+**Source closure and limits.** In the frozen 831 original semantic keys, the actual seven-mask screen \(t=3,m=4\), first four masks \(0,0,1,0\), and real \(z<c\) (bit 32 in the seventh mask) has exactly 24 entries. Twelve already have a real \(y<c\) and enter §5 (489,491,522,524,552,553,555,571,572,574,589,591). Of the other twelve, 488/490,521/523,569/570/573,588/590 were already admitted. The three named additions are exactly the complement in this screen and disjoint from all 563 accepted frozen keys; the 24/24 exact local family is now covered across its already mixed grades, not 24 new keys or a closure of all seven-point entries or the full B.6 table. Sorted compact semantic JSON+LF SHA-256 for the three new keys: 8ec0c73e64c8c932f01a0f15f726ceba70ea8ed8699b28e4f9ae054f14b83a39.
+
+True diagnostics: L554 with one actual new point of mask 2 has \(N=328,\ \sum f_c=2511\), and the three hit counts are \(137,116,208\), so \(\sum Q=10555\). L548 plus 87 without \(z<c\) gives \(N=112,\ \sum Q=2783\). Giving \(z\) the extra true predecessor \(w\) (L590) with actual chain supports \(23^4\,119^{24}\) gives \(N=2100,\ \sum Q=52765\), below the author cap for this price; it violates the original upstream constraints and does not refute the B.6 theorem. An extra second-moment restriction on the last \(y\) slots remains open and is not used.
+
+**Unrestricted B.6: 566/831 = 516 paper + 50 structured finite, 265 remaining.** Exactly L550/L551/L554 move U→P. The local proof retains A.6 and general A.9, does not assert an old per-row sign-call count, and changes neither the D9 restriction nor either native width or the separate 105 candidates.
