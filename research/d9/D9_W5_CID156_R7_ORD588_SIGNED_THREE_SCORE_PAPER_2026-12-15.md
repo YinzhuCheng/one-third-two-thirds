@@ -440,3 +440,5 @@ S_\lambda=10884-3342\lambda.
 \]
 
 ---
+
+**三原价共用机制（不增加原键）。** [W9/T15 的真实 \(T\) 末孔和低支持扩域](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c651e286158c694beb52c6ed30b826969e3527b3/research/d9/D9_W5_CID156_R8_ORD589_SIGNED_FIVE_SCORE_PAPER_2026-12-15.md#L494-L565)同时保留 r6、r7、r8 的原参考及评分；机制扩域仍有有限承重，不改本原纸笔证明或分宽等级。
