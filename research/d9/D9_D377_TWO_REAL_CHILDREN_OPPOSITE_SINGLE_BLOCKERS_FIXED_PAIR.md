@@ -1762,3 +1762,73 @@ Consequently \(L\) is uniformly nonnegative up to \(c=28\) and \(H\) up to \(c=3
 | \((0,1,38,554,1,5)\) | 554 | 5 | 1525560 | 469560 | 200280 | −212871 | \(L=-3643989,\ H=-1176\) |
 
 In each paired first or second example the only changed relation is the final \(C\)-to-exterior relation. The \(c=323\) example does **not** have strict \(b\) minority, so it does not show sharpness in that smaller domain. The last example does have strict \(b\) minority, shows both endpoints negative at once, and hence defeats the entire original open price interval under the long-tail relaxation. If just \(C\) is relaxed while \(B,V\le4\), the lower endpoint instead remains nonnegative through \(c=100\): the four bearing negative slopes have \(h_u=f=0,V=4,g=5,B=1,2,3,4\) with \((A_0,\beta)=(29973,-66),(32478,-162),(33525,-258),(33684,-354)\). The last gives \(-300\) at \(c=101\), where only \(C\) exceeds degree nine. These are boundaries for the stated fixed prices, not existence counterexamples or accepted native obligations. No directory grade or index changes follow from this mathematical supplement.
+
+## Two children with different complete predecessor sets: fixed-price repair
+
+Use a true ideal \(H_7=(a,b,u,v,C,F,G)\) with complete masks \((0,0,1,1,3,7,5)\); \(F\) waits \(a,b,u\), while \(G\) waits \(a,u\). In the seven-head domain every ordinary outside point \(e\) is above \(a\) and satisfies \(v<e\) or \((u<e\text{ and }(b<e\text{ or }G<e))\), with complete D9. In the eight-head version replace \(G\) by the two actual \(G_1,G_2\), both complete D5, and require D9, width at most five, and that every ordinary outsider above \(a\) waits at least one of \(u,v\). Neither positive result assumes strict minority. These are mathematical domains, not identified original proof obligations.
+
+Write \((V,T,Y,W_i)=(\delta(vu),\delta(Cv),\delta(FC),\delta(G_iF))\), with \(\delta(ij)=3N(i\prec j)-Z\) and \(i\) absent in the seven-head case. The proposed four-direction price \(Q_i=9V+8T+6Y+7W_i\) fails in both domains, even on a true exterior chain and under strict \(b\) minority. The fixed replacement
+\[
+Q_i^*=15V+13T+10Y+12W_i
+\]
+is positive on every fixed complete true exterior: sharp \(Q_E^*\ge21\) for \(H_7\), and sharp \((Q_1^*+Q_2^*)_E\ge432\) for \(H_8\). Use fixed physical labels, and in the latter sum the two prices with the other child **retained** in the original head for either measurement. The result is structured finite.
+
+### Different releases and actual cutoff envelopes
+
+After fixing a true word without \(F,G\), \(F\)'s left endpoint is the later of \(b,u\); \(G\)'s is \(u\). Both right endpoints are the respective first true exterior successor (or the true last hole). Let \(r\) be the actual \(F\)-hole count, \(e\) the number of \(G\)-holes before the first \(F\)-hole, and \(s\) the \(G\)-hole count starting at that \(F\)-hole (possibly zero). If \(p\) of \(F\)'s holes are before \(C\), then the exact counts are
+\[
+Z_0=r(e+s)+\min(r,s),\qquad N_0(GF)=er+\sum_{j=1}^r\min(j,s),\qquad N_0(FC)=p(e+s)+\min(p,s).
+\]
+The common-hole terms distinguish the two real orders; the \(e\) exclusive early positions always hit \(GF\). They are not equivalent to stretching a shared-origin window.
+
+For any fixed complete true exterior, let \(h_x\) be the actual number of exterior points before the first true successor of \(x\), or the exterior length if there is none. Write \((B,U_0,V_0,c,f,g_i)=(h_b,h_u,h_v,h_C,h_F,h_{G_i})\), \(h_a=0\), and retain \(B\le\min(c,f)\) and \(U_0\le f,g_i\). For seven heads the degree caps are \(B,c,g\le5,\ f\le6,\ V_0\le4\). The actual first-point gate gives \(\min(U_0,V_0)=\min(B,V_0,g)=0\). For eight heads the caps are \(B,c,g_i\le4,\ f\le5,\ V_0\le3\); the first point gate gives \(\min(U_0,V_0)=0\), and \(\min(V_0,c,f,g_1,g_2)=0\) since otherwise the actual first exterior joins the actual five-antichain \(\{v,C,F,G_1,G_2\}\). Sorting \(g_1\ge g_2\) is valid only for the **sum of identical prices**, not for selecting a child's label.
+
+For reproduction, use state \((I,j)\) consisting of a true head ideal and the number of true exterior points already used. A head can be inserted iff its real predecessors in the head have appeared and \(j\le h_x\); an exterior step is possible iff every head whose deadline is at most \(j\) has already been used. At insertion of the second endpoint of a scored ordered pair count a hit iff the first is in \(I\). All same-hole orders are retained. The horizon may be cut at \(\max h\) because the unused suffix of the **fixed** word is then forced past the head, not because every suffix point has all head labels as true predecessors. Independent calculations by real weakly increasing head-word placement, ideal-state counting, and multiplication of local same-hole extension counts agree on the price vectors. The load-bearing results are:
+
+| Head and true branch | Distinct cutoffs | Minimum \(Q\) or \(Q_1+Q_2\) | Minimum \(Q^*\) or \(Q_1^*+Q_2^*\) |
+|---|---:|---:|---:|
+| \(H_7,\ V_0=0\) | 1988 | −45 | 21 |
+| \(H_7,\ V_0>0,\ B=0\) | 1008 | 51 | 96 |
+| \(H_7,\ V_0>0,\ B>0,\ g=0\) | 280 | 2853 | 4862 |
+| \(H_8,\ V_0=0\) | 2198 | −240 | 432 |
+| \(H_8,\ V_0>0\) | 1350 | 3420 | 5412 |
+
+Totals are 3,276 and 3,548 cutoff vectors, with \(7,957,851\) and \(30,502,975\) summed restoration counts across envelopes, not distinct external posets. The only nonpositive original-price cutoffs are \(\mathtt{100125}\) and \(\mathtt{1001244}\), respectively, in the displayed coordinate order. The sharp positive price is attained at \(\mathtt{000015}\) and \(\mathtt{0000144}\).
+
+### Complete boundaries and true successor information
+
+For \(H_7\) append the complete masks \((13,159,447,959,1983)\). This is one real exterior chain (width four, D9) with \(Z=990,N(ba)=273\) and \((\delta(ub),V,T,Y,W)=(87,198,-252,-42,63)\), giving \(Q=-45\). Merely adding \(b<e_1\), by replacing 13 with 15, yields \(Z=933,Q=27\). The removed 57 original words have \(Q=-72\), despite including 15 actual late-\(b\) words with \(G\prec b\), all hitting \(GF\). Thus even a real exclusive release donor does not suffice for the original fixed weights.
+
+For \(H_8\) append \((13,287,831,1855)\), a true width-five D9 model. Its degree vector is \((1,6,3,6,6,6,9,9,5,3,2,2)\). Exact counts \(Z=7714,N(ba)=2004\) and \((V,T,Y,W_1,W_2)=(584,-2104,-46,1676,1676)\) give \(Q_1=Q_2=-120\). Both children have empty true successor sets, so choosing either by inclusion cannot repair the equal-set case. Changing only 13 to 15 gives \(Z=7228,N(ba)=2004,Q_1=Q_2=294\). These complete chains realize the single-exterior negative cutoffs: they are not hypothesized input vectors or no-balance counterexamples.
+
+If either child's actual outside miss set has at most three points, fix that real child once. For \(g_i=0,1,2,3\) the corresponding single-price lower bounds are \(3312,2550,1788,993\) (keep the other child in the head). Strict inclusion of two true successor sets is therefore enough to choose the child with more successors. If the successor sets differ but are not nested, the symmetric price also avoids its only dangerous exterior shape: \(g_1=g_2=4\) of one fixed true \(E\) requires the two actual four-point miss sets to coincide. Coincident sets, even with four misses, are not a sufficient condition for failure of the full original law; a real fixed exterior would first have to realize the remaining cutoffs as well.
+
+### Common price cone on the four fixed directions
+
+For nonnegative \(w\) ordered as \((V,T,Y,W)\), use one price at seven heads and the sum of the same two fixed prices at eight. Then strict universal positivity in these two mathematical domains is exactly \(Mw>0\). Each row below is a necessary inequality from a single true D9 exterior chain (five seven-head models and one eight-head model). All have strict \(b\) minority.
+
+| row of \(M\) | head | complete exterior masks | \(Z,N(ba)\) |
+|---|---|---|---|
+| \((36,93,-90,-69)\) | 7 | \((31,191,447,959,1983)\) | \(471,148\) |
+| \((198,-252,-42,63)\) | 7 | \((13,159,447,959,1983)\) | \(990,273\) |
+| \((-18,69,60,-99)\) | 7 | \((63,191,447,959,1983)\) | \(321,100\) |
+| \((-258,-366,1398,-438)\) | 7 | \((39,175,431,943,1967)\) | \(1056,310\) |
+| \((-384,-129,165,507)\) | 7 | \((7,143,415,959,1983)\) | \(2289,688\) |
+| \((-396,1404,-1044,-120)\) | 8 | \((31,319,831,1855)\) | \(3618,1080\) |
+
+The weak cone \(Mw\ge0,\ w\ge0\) has eight primitive rays. Intersect triples of the ten boundary rows and keep feasible one-dimensional rays; in the order of active \(M\)-row triples \(124,126,134,136,245,256,346,456\) the result is
+\[
+\begin{array}{rrrr}
+572187&503750&385995&474028\\
+34489&28846&22529&27488\\
+3693256&3207957&2408031&2829806\\
+193291&167286&134277&151176\\
+28393&23727&18540&22611\\
+341799&285524&223063&272046\\
+1516228&1302067&1044945&1139610\\
+3840248&3151683&2446861&2914182 .
+\end{array}
+\]
+The minima of the exact integer dot products with the 3,276 seven-head vectors are all zero; with the 3,548 eight-head vectors they are \(20816808,0,23304,0,78610812,0,0,0\). These tests carry the weak-cone claim. All rays have positive coordinates; for \(Mw>0\), subtracting a sufficiently small multiple of \(w^*=(15,13,10,12)\) stays in the weak cone. Adding back its strictly positive score proves the stated strict result.
+
+Normalizing each ray by its sum gives strict containing intervals for the four coordinate proportions: \((295,311),(254,265),(198,209),(227,245)\) in units of \(1/1000\). At total integer weight at most 50, intersecting these intervals with the integer lattice and the sum leaves \((12,10,8,9)\) and \((15,13,10,12)\). The former fails rows five and six (\(-15,-144\)), and the latter gives \(21,30,39,96,297,432\) on the six chains. Hence 50 is the unique minimal total weight in this cone, attained by \(15:13:10:12\). The first and last chains also certify the two replacement lower bounds as sharp. No current source key or proof-grade transfer is claimed.
