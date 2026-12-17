@@ -69,6 +69,8 @@
 
 # 1/3–2/3 猜想 · 数学研究主档
 
+**当前研究入口：** [D9 证明地图、现役验收与机制索引](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/d9/README.md)
+
 这是数学研究项目，不是软件工程任务。证明无需先通过程序、哈希、CI或形式化。
 
 **[Notion数学研究工作台](https://app.notion.com/p/3ed05a5b7caa819997e4d1db6d3c7dec)** · **[日常接续协议](TOOLCHAIN.md)** · **[新agent入口](00_START_HERE.md)** · **[当前状态](CURRENT_RESEARCH.md)** · **[下一断点](09_NEXT_SESSION.md)**
