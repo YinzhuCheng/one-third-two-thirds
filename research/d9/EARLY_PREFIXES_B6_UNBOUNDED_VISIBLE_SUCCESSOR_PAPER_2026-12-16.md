@@ -6270,3 +6270,92 @@ D&(r+x,r+x+y,r+x+y+z+1)
  \mathbb E_\pi(\tau_e\mu_e-\eta_e)-\operatorname{Cov}_\pi(\tau_e,\mu_e).
 \]
 各纤维第一项非负，故首后继唯一、真对称纤维或非正协方差时均足；一般不能丢第二项。上述11点例按 \(a,b\) 第一分组，五矩分别 \((231,406,1218,6774,2258)\)、\((20,50,135,915,335)\)，组内未归一余量 \(0,+525\)，而交叉项 \(-2670\)。只有 \(b\) 第一且 \(w\) 晚的5词改变该组分率。没有 D9 或 B.6 目录变化。
+
+## §96. Paper replacements for the two C kernels of §§93–94
+
+**Scope, and what exits.** Four already accepted original terminals, not new coverage: §93 C L239/L290 and §94 C L722/L795. Keep the original two scoring functions, the complete real masks, the upstream rank and probability restrictions, and the original \(K_y\) reweighting. Neither result adds a width/D9 assumption or a D9 catalogue claim. The older Newton certificates remain auditable calibration, no longer needed for these four terminals.
+
+### §93 C: a one-hole formula and three families of early payments (L239, L290)
+
+Fix the complete real bottom word from §93 C. Order and weight are unchanged; reducing label 1's bottom rank to 1 only lowers positive rank terms. Let \(q\) be the real location of 2 relative to 1, \(k,l\) the actual final allowed holes of 4 and 3, and put 5 in one actual hole \(s>q\). Then \(M=k+[s\le k]\), \(L=l+[s\le l]\), and \(s\ne M,L\). For fixed actual hole \(j\) of 4 with \(1\le j\le M\), put \(n=L+[j\le L]\). The complete row sum when restoring 3 is
+\[
+\begin{split}
+A(s,j,n,q)={}&n(10s+j-163+10[j\le s]+105[j>s])
++n(n+1)/2+\min(n,j)\\
+&+10\min(n,s+[j\le s])+100\min(n,q+[j\le q])+120(n-j)_+.
+\end{split}
+\]
+This is the original score excess \(10f_5+f_3+f_4+100[3\prec2]+120[4\prec3]+105[5\prec4]-175\), with 3/4's two same-hole orders kept. Let \(W=\sum_{j=1}^M A\), \(N=ML+\min(M,L)\). Only the \(100\)-term is affected by lowering \(q\) to 1, so first write \(W/N\) at 1.
+
+If \(M\le L\) and \(n=L+1\), summing the rows gives
+\[
+10s-42+(n+M)/2+(M+1)(100/M-59.5)/n
+ +10\min(s,M)/M+105(1-s/M)_+
+ +10\min(1,(s+\min(s,M)/M)/n).
+\]
+For \(M\ge3\) the coefficient of \(1/n\) is nonpositive upon bounding \(s\) by the lower minimizing endpoints \(s=2,M-1\) on the early interval or \(s=M+1\) on the later one, so reduce to \(L=M\). There the two expressions are \(10s+M+4+(100-85s)/M\) for \(s<M\), and \(10s+M-81+100/M\) for \(s>M\). Their only negative possibilities occur at \((M,L,s)=(3,3,4),(4,4,3),(4,4,5)\), whose next \(L=M+1\) values already give positive sums \(16,102,102\) at \(q=1\). The \(M=1,2\) cases are positive directly: at \(M=1\) use \(n/2+81/n\ge\sqrt{162}\); at \(M=2\), \(s=3\) minimizes and gives 1 for \(n=3\), or \(-1+n/2+11.5/n>0\) for \(n\ge4\).
+
+If \(M>L\), put \(n=M+1\); the sum instead gives
+\[
+10s-142+(n+L)/2+100/L+60.5(L+1)/n+
+95(1-(s+\min(1,s/L))/n)_+-10(1-s/L)_+ .
+\]
+The two early slopes are \((10-95/n)(1+1/L)\) and \(10-95/n\); thus the worst early endpoint is \(s=n-2\) at \(n\le9\), or \(s=2\) at \(n\ge10\); the late endpoint is \(s=n\). For the first early endpoint and the late endpoint use
+\[
+10.5n-162+155.5/n+(.5+60.5/n)L+100/L,\quad
+10.5n-142+60.5/n+(.5+60.5/n)L+100/L .
+\]
+The bound \(cL+100/L\ge20\sqrt c\) gives a strictly convex one-variable lower estimate in \(n\). The minimizing integers are among \(5,6\) for the first (derivatives at 5 and 6 have opposite signs), and \(4,5\) for the second; their endpoint estimates are above \(-9\). The first estimate is positive at \(n=9\); the second is positive at \(n=7\) and increases thereafter. With \(s=2,n\ge10,L\ge2\) the exact expression is
+\[
+-37+n/2+L/2+120/L+(60.5-190/L)(L+1)/n.
+\]
+For \(L=2,3\) use \(n=10\), and for \(L\ge4\) use \(n/2+(60.5-190/L)(L+1)/n\ge\sqrt{121L-259-380/L}\). The resulting lower bound is positive at \(L=4,5,6\) by squaring, and for \(L\ge7\) the other two positive terms \(L/2+120/L,\sqrt{121L-259-380/L}\) already exceed 37 in sum. \(L=1\) is directly positive. The only remaining \(L\ge5\) early possibilities are \(n=7,8\): at \((n,L)=(7,5)\) the formal endpoint \(s=5=L\) is impossible, and \(s\le4\) gives positivity; \(n=8,\ L\ge5\) is already positive. Consequently all possible negative holes have \(3\le k\le6,\ 2\le l\le4,\ s\le6\). In this short range \(q\ge2\) improves the lower bound by at least \(100M/N>9\) on every potentially negative \(s\) (when raising \(q\) from 1, the displayed \(X\)-hit contribution increases by at least one per \(j\)). Hence only \(q=1\) needs a true prefix payment, with \(s=2\) its first legal slot.
+
+
+When \(k\le l\), the preceding diagonal analysis leaves only \(k=l=3\) or 4; their debts are \(15+56\) and 40, paid by the genuine first-hole sums 210 and 450. For \(k>l\), put \(n=k+2,\ n'=k+1\). Substituting in the one-variable sum gives the following formulas for the three true portions (\(M\) changes only at \(k\)):
+\[
+\begin{array}{c|l}
+2\le s\le l,\ L=l+1 & nL[-57+(n+L)/2]+100n+(121/2)L(L+1)+s(10n-95)(L+1)\\
+l<s\le k & nl[-47+(n+l)/2]+100n+(121/2)l(l+1)-95l+sl(10n-95)\\
+s=k+1 & n'l[(21/2)n'-142+l/2]+100n'+(121/2)l(l+1)
+\end{array}
+\]
+Every later \(s\) adds \(10n'l\) to the last row expression. The first two portions decrease in \(s\) on the short domain, so any debt in those portions is a suffix, paid only once.
+- \(l=2\), \(5\le n\le8\): the first \(s=2\) gives \(1.5n^2+13.5n-34\ge71\). The second portion's last value \(21n^2-222n+553\) increases from \(-32\); if \(n=5\) only one hole occurs there, if \(n=6\) its penultimate value is 47, and if \(n\ge7\) the whole portion is positive. The third portion starts at \(21n'^2-182n'+363\ge-29\), and its next slot is positive. Even with both liabilities the reserve leaves at least 10.
+- \(l=3\), \(6\le n\le8\): both first-portion slots are positive, the later one \(2n^2+30n-215\ge37\); together they give \(4n^2+10n+45\). The second portion ends at \(31.5n^2-381.5n+1011\), giving \(-144,-116,-25\). At \(n=7,8\) the penultimate values are respectively \(-41,20\), and any earlier one positive. The third starts at \(31.5n'^2-321.5n'+726\), at least \(-94\) for \(n=6\) and \(-69\) for larger \(n\); after that it is positive. If either debt is present, both earlier slots are truly present. Thus \(249-144-94=11\) for \(n=6\), and \(311-157-69=85\) for \(n\ge7\). A prefix that ends before the second slot is already positive.
+- \(l=4\), \(n=7,8\): the first-portion minimum is \(2.5n^2+67.5n-465\ge130\), and its first slot alone is \(2.5n^2-52.5n+675\ge415\). The second portion ends at \(42n^2-540n+1590\ge-132\); only \(n=8\) has a penultimate slot, of value 18. The third starts at \(42n'^2-460n'+1210\ge-38\) and then is positive. The available first-slot reserve gives at least \(245\) after any debts.
+All payments concern the same original bottom word and only its true allowed initial segment; no short cutoff table remains load-bearing.
+
+This proves the same deletion-group bound as §93 C. The true first successor of \(y\) stays in the retained bottom word, or there is a terminal sentinel; expanding \(K_y\) into its original genuine-cutoff indicators reuses the result for each authentic restricted group. The added rank increments of \(5,3,4\) (lowest \(3,2,2\) before reinsertion) give the original \(170/93\), hence \(175+170/93>176.559550\) with exact difference \(499237/1860000\). All original upstream inequalities apply. For the full calibration \((0,1,1,1,3,3,0,39,175,447)\) delete 7 and fix bottom word \(1,2,6,8,9,10\). Then \(q=1,k=4,l=3\) and the four real slots have \(24,24,18,15\) words with scores \(212,37,-144,-94\), respectively: \(81\) words and total \(11\), width five and degree nine. Here the first slot alone would be short by 26; the second is genuine and necessary for this payment. The conjectured universally sharp mean \(11/81\) remains open.
+
+### §94 C: three mutually exclusive real cutoff payments (L722, L795)
+
+Keep the exact §94 C geometry \(1<3<5,\ 2<4\) and its true bottom-word reduction to \(p=1,\ A\le B,\ R\le C\); flattening \(p\) only discards early positive words and lowers real positive ranks. We still score \(40f_5+8f_4+740[2\prec1]+320[5\prec4]-619\). Restore \(3\) at its actual \(r=2,\ldots,R\), and put \(a=A+[r\le A]\), \(b=B+[r\le B]\). After that, restore \(5\) at \(r+1\le k\le C+1\), and set \(m_j=\min(a,j)\). For each fixed \(r,k\), the two sides of \(4,5\)'s true order have total
+\[
+\begin{split}
+U_k(b)&=\sum_{j=1}^{\min(k,b)}\{740+(40k+8j-531)m_j\},\\
+V_k(b)&=\sum_{j=k}^{b}\{740+(40k+8j-243)\min(k,m_j)
+                         +(40k+8j-283)(m_j+1-k)_+\}.
+\end{split}
+\]
+The second side keeps both actual orders \(2\prec5\prec4\) and \(5\prec2\prec4\); \(j=k\) is present on both sides with different actual 4/5 order. These are sums of the three true sequence indicators of §94 C.
+
+For \(3\le k\le9\) and \(d=\min(k,b)\), use \(m_j\le j\) only on the negative coefficients to get
+\[
+U_k(b)\ge740d+d(d+1)(120k+16d-1585)/6.
+\]
+At \(k\ge9\) the initial nine columns are at least their \(k=9\) bounds; at \(j\ge10\) the new columns are positive (if the coefficient is still negative use \(740+(48j-531)j>0\)). For \(V_k\) use \(j+1-k\) and \(k\) as upper bounds on the relevant factors only when their coefficients are negative. At \(k=3,\ 3\le j\le15\), the lower bound is \(8j^2-155j+697\); the negative columns \(8,\ldots,12\) cost 185 altogether, paid by the preceding \(304,205,122,55,4\), and \(j\ge16\) is positive. At \(k=4\) the first lower bound is 445, the later ones at least 364. At \(k=5\) the corresponding bounds are 682 and 659; for \(k\ge6\) every latter-order entry is at least 740. These polynomials leave possible negative amounts only at \((b,k)=(4,4),(4,5),(5,5),(5,6),(6,7)\), bounded below respectively by \(-65,-110,-143,-225,-103\), and require checking the joint same-hole term \(b=k=6\). There \(m_6=6\) gives \(1015-943=72\); \(m_6\le5\) improves the first side by at least 243 and the second is at least 785, giving at least 85. In particular one must not take incompatible minima on opposite sides of the shared hole.
+
+If \(r>B\), \(b=B\) and \(k\ge b+2\), so none of these debts occurs. Otherwise \(b=B+1\) is common and the possible indebted \(r\)'s are a real initial interval beginning at 2. The same \(C+1\) bounds \(k\) throughout.
+- If \(b=4\), \(r\le3\); \(r=2,k=3\) pays at least 375, leaving \(375-2(65+110)=25\).
+- If \(b=5\) and there is a \(k=5\) or 6 debt, necessarily \(C+1\ge5\). Let \(n\in\{1,2,3\}\) count the retained initial \(r\)-layers with this \(b\). The first \(k=3\) pays 497; \(r=2\) and \(r=3\) when present each have a genuine \(k=4\) paying 337. Thus \(497+337\min(n,2)-368n\) gives \(466,435,67\). If \(C+1=3\) the lone layer has no \(k=4\), but there is no debt. Shorter initial portions never require borrowing from a missing position.
+- If \(b=6\), at most four layers can contain a \(k=7\) debt; the first \(k=3\) pays 552 and leaves \(552-4(103)=140\).
+
+The three cutoff cases are disjoint; the reservoirs include only actual words. The existing exact restoration of \(y\) and the \(K_y\)-weighted mean-rank cutoffs therefore give the same lower bound \(629.340737777\ldots > 628.90204\), with no width or degree assumption added. For the true calibration \((0,0,1,2,5,1,0,47,191)\), delete 7 and take bottom word \(1,6,8,9\): at \(r=3\) its two scores are \(-65,-110\), and at \(r=2\) they are \(375,-65,-110\). All 65 words total 25. The model does not certify the full upstream mean-rank premises, and \(25/65\) is not asserted to be a universal conditional sharp lower bound.
+
+### 接收回执：只换四个现役证明等级
+
+- §93 C：[L239](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L239)、[L290](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L290)，真实 `(2,7,[0,1,1,1,3])` / `(2,8,[0,1,1,1,3])`。compact `[line,t,m,D]` 外数组加末单 LF 的语义 SHA-256 `fc7711e1ee6c22e6750417e7945c97f462ccde46dab7641212db1905b16d8005`，含原权 `95e9ec1f49104659f47f5de70433a51005e5efda75d6b6ddc17de3367b87e95a`；退 32 根／63 叶／665 非零叶系数。
+- §94 C：[L722](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L722)、[L795](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L795)，真实 `(3,7,[0,0,1,2,5])` / `(3,8,[0,0,1,2,5])`。同格式语义 `7d6b5393f0d1660439081c6779bb257d4e42b7b8904ed16db0b45be26bd5e5d6`，含原权 `4f862504e396d9f185282687cf21ca2de4ee3fb2382cfee08b602c95823d489e`；退 6 根／25 叶／1226 非零叶系数。
+
+源文件 blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`；两组原始非零乘子为 19 和 18（合 37），不是退出的判号量。两套新稿均有独立逐式审查，保留原真实均秩前提、A.6/A.7/A.9/B.6.1 和原插回权；各校准不代替上游。两旧核合计 **38 根，88 叶，1891 个非零叶系数** 不再承重，未撤其他 B.6 证明。四条全部 **F→P**；不限度数 B.6 仍 **831/831**，由 **631P＋200F** 改为 **635P＋196F**，未覆盖仍为零。D9 两宽目录不动。
