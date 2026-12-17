@@ -4020,3 +4020,72 @@ In D, \(D(u)=\{a\},D(w)=\{a,u\}\), and \(x\) either waits only for \(a\) or is m
 The true L633 head with six new chain labels each waiting for core support 47 and the entire earlier chain gives \(36\) extensions, \(\sum f_y=234,\sum f_z=195\), and \(12,21\) hits of \(y\prec w,z\prec y\). The old last-minimum rank and first comparison fit their caps, whereas \(21/36>q_0\); this shows why the \(z\) terms cannot just be omitted. For B, append the same actual chain with absolute masks \((15,79,207,463,1007)\) to L153 and L168. The only head difference is the missing true \(x<u\) in L153. Their full \((N,\sum f_y,\sum f_z,N(yw),N(zy),N(wu),\sum G)\) are \((165,990,1260,55,60,55,11730)\) and \((110,660,840,35,40,55,8145)\). The first mean is below \(72.100088\) but fails the original \(z\prec y\) bound. In L153 with only the first four of these chain points, the corresponding tuple is \((150,825,1155,55,45,50,10675)\); it instead fails the original \(y\prec w\) bound. These are exact complete-model failures of a price outside the proved structural domain, not author-entry survivors or source credit.
 
 All twenty exact keys (A/B 16 and C/D 4) have zero semantic intersection with the reconstructed frozen/live 578. They move **U→P**; **unrestricted B.6 is now 598/831 = 536 paper + 62 structured finite, 233 remaining**. This does not add other mother-set rows or settle a possible price involving the seventh real label. Original rank/majority inputs remain; old local call counts are not certified. D9-restricted proofs, the separate 105 candidates, and native widths remain unchanged.
+
+## 63. The other order of the two side names: six structured finite terminals
+
+The six previously unclassified semantic keys are exactly [frozen L148–153](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L148-L153), in the same 831-unique-key author blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`. Their exact tuples are \(t=2,m=5,D=(0,1,1,3,0,d)\), \(d=1,3,5,7,11,15\), in that author-line order. This family's other seven keys L154–160 were already admitted in §5. Rebuilding all 598 previously credited semantic keys gives zero intersection with these six. Their compact UTF-8 JSON lines of \([t,m,D]\), one LF after each record, hash to `290faa9520ffa239f097b44e9987e6ff6569c811a880922e1bac740bd00f9699` (author-line order).
+
+The actual six names are \(a,x,u,w,y,z\), with exactly \(a,y\) minimal, \(D(x)=D(u)=\{a\}\), \(D(w)=\{a,x\}\). In particular \(x<u\) is not a true prerequisite, so the shared first-hole payment of §62 B does not apply. The fixed price is selected once by \(D(z)\): A for L148/149 (\(z\) waits for neither \(u\) nor \(w\)); B for L150/151 (waits for \(u\) but not \(w\)); C for L152/153 (waits for \(w\), with or without \(u\)). Write \(X=[u\prec x],U_1=[w\prec u],Y=[y\prec w],Z_1=[z\prec y]\). Use
+\[
+\begin{array}{ll}
+ Q_A=10f_z+23U_1+200Y+202Z_1-220,&
+ Q_B=10f_z+24X+51U_1+210Y+182Z_1-234,\\
+ Q_C=10f_z+30U_1+216Y+152Z_1-211.&
+\end{array}
+\]
+The original A.6 inversions at \(q_0=.333334\) and unrestricted A.9 displacement give \(h_z\le7.8\), hence whole-law upper bounds \(-.33305,\ -.333022,\ -.333068\). This proof does not use Eq. (B.9.2), an independent \(h_y\) bound, or any degree/width hypothesis.
+
+**A paper observation for a true terminal support.** Fix the actual exterior word; its nondecreasing cumulative supports can end in 63's, which all follow all six core names and have no effect on the score, so these may be removed for the sign. If the remaining terminal block has support 47, adding another such exterior name retains each old word by appending it at the end. Every extra restore instead has \(y\) after the new 47; after deleting \(y\) its physical bottom has all other head names before the 47 block. Hence \(f_z,X,U_1\) are unchanged in the increment, while \(Y=0,Z_1=1\). The three incremental scores are respectively \(10f_z+23U_1-18,\ 10f_z+24X+51U_1-52,\ 10f_z+30U_1-59\). The first is positive since \(a<z\). In B delete \(u\) in that group and fix the rest. If \(x\) is after \(z\) every restore hits \(X\) and \(f_z\ge3\); otherwise the \(z\) bottom rank \(\ell\ge3\) increases to \(\ell+1\) because \(u<z\). At \(\ell=3\) the true first hole gains at least 12 before \(x\), covering at most one loss of 12 after \(x\). At \(\ell=4\) its gain is at least 22 against at most two losses of 2, and \(\ell\ge5\) is already positive. True first successors can truncate the interval only at the end. In C, any \(u\) placed after \(w\) yields \(U_1=1\) and \(f_z\ge4\); a placement before \(w\) gives \(f_z=\ell+1\), which is safe for \(\ell\ge5\). At \(\ell=4\) the remaining first four are precisely the real chain \(a,x,w,z\); the three true \(u\) placements before \(z\) have scores \(-9,-9,21\). The last of these exists even if \(u<z\), since no other potential true \(u\)-successor can occur earlier in that chain. Thus every incremental full-word group is nonnegative (the bare L153 first increment attains 3). This is an independent explanation of the existing cone-pruned 47 tail, not another withdrawal of old checks.
+
+**The entire residual structured proof.** Apply the exact ordered true-ideal difference method of §§12,61 to each physical mask tuple and its attached score. Use rank vector \((0,0,0,0,0,10)\), start at the corresponding constant, and use these \((\text{earlier name},\text{later name},\text{reward})\) triples on physical zero-based positions:
+\[
+ \begin{array}{l}
+ A:\ (3,2,23),(4,3,200),(5,4,202),\\
+ B:\ (2,1,24),(3,2,51),(4,3,210),(5,4,182),\\
+ C:\ (3,2,30),(4,3,216),(5,4,152).
+ \end{array}
+\]
+As before, \(B_m=(1+L)P_mT\), \(D_m=(U+L)P_mT\), where \(T=1+U+\cdots+U^6\) and \(L\) adds \(10N_I[z\notin I]\) to the score in a true exterior slot. The residual dies under a later chain support by \(D_n(1-U)(1-P_m)T=0\) for \(m\subseteq n\), or at the true final ideal. The cone test uses the minimum remaining bare score at each actual ideal, as in §61. Hence zero/positive splits use Pascal adjacent coefficients with only compatible supports. In the following complete trees the index is the actual support mask, the left child is length zero, the right child is positive and shifted, and each asterisk certifies nonnegative coefficients with positive constant.
+
+```text
+L148
+11(15(*,31(*,15(31(*,*),15(31(*,*),31(*,31(*,*)))))),31(27(*,11(*,27(*,11(*,27(*,*))))),31(11(15(*,*),11(*,11(*,*))),15(11(*,11(*,31(*,*))),15(11(*,31(*,*)),31(*,*))))))
+
+L149
+11(15(*,31(*,15(31(*,*),15(31(*,*),31(*,31(*,*)))))),31(27(*,11(*,27(*,11(*,27(*,*))))),31(11(15(*,*),11(*,27(*,*))),15(11(*,11(*,31(*,*))),15(11(*,31(*,*)),31(*,*))))))
+
+L150、L151
+31(11(15(*,15(*,15(*,*))),11(15(*,*),27(*,11(*,*)))),15(11(*,11(*,11(*,*))),15(11(*,11(*,*)),15(11(*,31(*,*)),15(31(*,*),31(*,*))))))
+
+L152
+11(15(*,15(*,15(*,15(31(*,*),31(*,*))))),11(15(*,15(*,31(*,*))),11(15(*,31(*,*)),31(11(*,*),*))))
+
+L153
+11(15(*,15(*,15(*,15(31(*,*),31(*,*))))),15(11(*,11(*,31(*,*))),15(11(*,31(*,*)),31(*,*))))
+```
+
+| Original | Initial negative coefficients | Leaves | Pascal signs | Tree reads | All original coefficient reads | Minimum leaf constant |
+|---|---:|---:|---:|---:|---:|---:|
+| 148 | 22 | 29 | 203 | 242 | 266 | 3569 |
+| 149 | 22 | 29 | 205 | 245 | 269 | 1128 |
+| 150 | 19 | 23 | 141 | 129 | 157 | 762 |
+| 151 | 19 | 23 | 141 | 129 | 157 | 208 |
+| 152 | 16 | 17 | 117 | 99 | 139 | 229 |
+| 153 | 13 | 16 | 104 | 82 | 119 | 39 |
+| **Total** | **111** | **137** | **911** | **926** | **1107** | |
+
+The 926 reads are a subset of 1107, not additional signs. A separately implemented absolute-rank ideal/true-length dynamic program followed by forward differences reproduces all 1107 on 1284 actual lengths (311,312,172,172,182,135 per row). Those actual inputs are an independent check, not a further load-bearing grid. Removing the 47 block analytically leaves the same finite certificate; its elimination already follows from the cone. The six strictly positive actual conditional sums contradict their whole-law upper bounds after summing with original multiplicities.
+
+**Separate controls on fixed-price migration.** On actual L153 with chain support \(15^4\), the two inadmissible migrated prices yield \(-210,-60\), while the correct C price gives \(120\). On L148 with \(47^{30}\), A and B give \(12992,7152\), but C gives \(-780\). Each chain name truly waits for all earlier exterior names. A separate five-model obstruction to a single nonnegative price on \((h_z,P(X),P(U_1),P(Y),P(Z_1))\) uses the independently checked counts below:
+
+| True head and cumulative chain supports | \(N\) | \(\sum f_z\) | \(N(X),N(U_1),N(Y),N(Z_1)\) |
+|---|---:|---:|---|
+| L148, \(35\,47^{160}\) | 4175 | 13272 | 1169,1503,121,4096 |
+| L153, \(15^3\,31^2\) | 156 | 1284 | 52,52,66,30 |
+| L148, \(39^4\,47^{160}\) | 6120 | 19494 | 2720,680,232,6006 |
+| L153, \(11^3\,31^2\) | 258 | 2228 | 52,154,102,40 |
+| L153, \(15^6\) | 252 | 2184 | 84,84,77,84 |
+
+On the five separately normalized original laws, the positive weights \((1816,439798,122023,102515,333848)/10^6\) give each coordinate strictly below \(7.79301,q_0,q_0,q_0,q_0\), respectively, by integer cross multiplication. This disproves only separation of these five statistics by one nonnegative fixed linear price at those coordinate bounds. The mixture is not one poset, nor does this show that precisely three prices are necessary. No proposed additional statistic is used by the proof.
+
+**Acceptance.** Only the six above move **U→F**. Unrestricted B.6 becomes **604/831 = 536 paper + 68 structured finite**, 227 remaining. The actual \(m=5\) layer has exactly eleven still uncovered original keys (L147, L163, L606–614), not a new proof claim. The author A.6/A.9 upper-bound inputs remain, historical local call counts are unverified, and D9-restricted B.6, the separate 105 candidates, and both native widths do not change.
