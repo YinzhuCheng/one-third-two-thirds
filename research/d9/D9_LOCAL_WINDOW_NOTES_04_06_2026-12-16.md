@@ -1120,3 +1120,56 @@ The following true full-masks serve as original-law calibrations, not strict-maj
 - \((0,1,3,7,69391,69407,69439,69503,0,256,768,1792,3840,7936,16128,32512,3840)\), \(x=0,a_0=1,A'=(2,\ldots,7),B'=(8,\ldots,13),b_0=14,y=15,z=16\), width 3/degree 9, \(Z=34205\). The true retained \(B'zA'\) order yields \((6,2,6)\) and weights \((1232,161,29,29,5,5)\). Masks are physical names, not necessarily a topological renumbering; \(z\) really precedes some \(A'\).
 
 These calibrations and the theorem are independent of the finite band-window selectors in §§30,32,35 and change no native ledger entry.
+
+## 37. Two private successors under an exact first common release
+
+**Paper inequality, no degree or width hypothesis.** Let \(x\parallel b\), \(D(b)\subseteq D(x)\), and suppose a true common successor \(a\) satisfies
+\[
+ D(a)=D(x)\cup\{x,b\},\qquad
+ U(x)\cap U(b)=\{a\}\cup U(a).
+\]
+If \(m=|U(x)\setminus U(b)|\), then in the complete uniform extension law
+\[
+ \Pr(b\prec x)\ \ge\ \frac{2}{m+4}.
+\]
+In particular \(m\le2\) excludes a strict majority \(x\prec b\). The inequality does not give an upper endpoint for that same pair.
+
+Assign each point a coordinate in \([0,1]\), uniform on the order polytope (all true inequalities). Each linear extension has the same volume. Let \(S=U(x)\setminus U(b)\). Hold every coordinate except those of \(x,b,a\) and \(S\). Put \(L=\max(\{0\}\cup\{t_d:d\in D(x)\})\), and \(A=\min(\{1\}\cup\{t_c:c\in U(a)\})\); on every positive-volume fiber \(L<A\). The first true relation gives the lower bound \(t_a>\max(t_x,t_b)\); its upper bound is \(A\). No private point is comparable to \(b\) or \(a\): a point in \(S\) cannot be below \(b\), above \(a\), or below \(a\) without contradicting the true order or the displayed predecessor set. Each frozen successor of a private point must be a common successor above \(a\), so every frozen upper bound on a point of \(S\) is at least \(A\). The true bounds on \(t_b\) come only from its frozen predecessors and its private successors, together with \(t_b<t_a\); its frozen lower bound is at most \(L\). In particular the cutoff \(t_a<A\) stays in every integral below.
+
+Let \(g(t_x)\) be the conditional volume in the private coordinates, at fixed \(t_x\), before integrating \(a,b\). It is nonincreasing: raising \(t_x\) adds a lower constraint on every private coordinate. Write \(z=t_b\). For \(z\ge L\), on integrating \(a\), the conditional odds of \(x\preceq b\) against \(b\prec x\) are
+\[
+ \frac{\int_L^z g(u)\,du}
+ {\int_z^A g(u)(A-u)/(A-z)\,du}.
+\]
+The numerator is nondecreasing. The denominator is nonincreasing, as is clear after the change \(u=z+(A-z)v\): it becomes \((A-z)\int_0^1 (1-v)g(z+(A-z)v)\,dv\). For \(z<L\), the target \(b\prec x\) holds surely. Thus relaxing the frozen upper bound on \(z\) up to \(A\) cannot increase its target probability; raising its frozen lower bound to \(L\) also cannot increase it, since only sure hits are removed. These operations are conditional comparisons, not changes to the true original relation used in the theorem.
+
+For the relaxed law, the remaining density of \(x\) after integrating over \(a,b\) is \(g(u)\int_L^A(A-\max(u,z))\,dz\). The conditional probability of \(b\prec x\) on that fiber is \(2(u-L)/(A-L+u-L)\), an increasing function of \(u\). The function \(g(u)/(A-u)^m\) is nondecreasing on \([L,A)\). To verify this, split the private coordinates according to which lie below \(A\); fix the coordinates above \(A\). If \(k\) coordinates lie below \(A\), their order constraints are unchanged under \(v_p=(t_p-u)/(A-u)\). Their true lower bounds coming from frozen labels are at or below \(A\) in any nonempty group. The bounds \((t_c-u)/(A-u)\) on \(v_p\) therefore decrease as \(u\) grows. The fixed upper bounds from outside the private set or private coordinates above \(A\) do not constrain the part below \(A\). Hence the resulting volume divided by \((A-u)^k\) is nondecreasing. Multiplying by the nondecreasing factor \((A-u)^{k-m}\) and integrating above-\(A\) choices and summing their sets proves the claim for \(g\).
+
+A nondecreasing likelihood ratio increases the expectation of a nondecreasing function: for a probability measure \(\mu\) and nondecreasing \(f,r\), the covariance identity \(\operatorname{Cov}(f,r)=\frac12\iint(f(u)-f(v))(r(u)-r(v))\,d\mu(u)d\mu(v)\ge0\) gives this comparison directly. Use it with \(r=g(u)/(A-u)^m\). Thus replacing \(g(u)\) by \((A-u)^m\) only lowers the hit probability. Scale \(L,A\) to \(0,1\). The exact comparison integral is
+\[
+ \frac{\int_0^1 u(1-u)^{m+1}\,du}
+ {\tfrac12\int_0^1 (1-u^2)(1-u)^m\,du}
+ =\frac{2}{m+4}.
+\]
+The bound holds on every positive-volume outside fiber, and the true fibers are restored with their actual volumes. No FKG estimate or finite kernel is used.
+
+### 37.1. Sharpness and the two separate interface failures
+
+With two private points, the complete masks \((0,0,1,5,3)\) in physical order \((x,b,p,q,a)\) give \(Z=9,\ N(b\prec x)=3\), attaining \(1/3\). Removing \(p<q\) gives \(Z=18,\ N(b\prec x)=6\) and the same sharp probability. More generally place \(m\) mutually incomparable points above only \(x\) and put \(a\) above \(x,b\), with no other points: the comparison integral is exact, giving equality for every \(m\ge0\).
+
+Two six-point controls show why the two interface equalities cannot be dropped:
+- In physical order \((x,b,e,p,q,a)\) take masks \((0,0,0,1,9,7)\). There are still two true private successors and every common successor other than \(a\) would be above \(a\), but the extra predecessor \(e<a\) does not precede \(x\). The full law gives \(N(b\prec x)/Z=12/38<1/3\).
+- In physical order \((x,b,p,q,a,w)\) take masks \((0,0,1,5,3,15)\). The predecessor condition on \(a\) is exact, but the second common successor \(w\) is incomparable to \(a\) and imposes a genuine upper cutoff on \(q\). The full law gives \(N(b\prec x)/Z=4/13<1/3\).
+These refute the corresponding weakened fixed-comparison bounds, not balance existence.
+
+### 37.2. A span-15 subdomain
+
+Keep the D9 strict-majority-reference setting and notation of §36. Suppose \(x,y\) have span 15, \(C=\varnothing\), \(|A|=|B|=7\), and no true predecessor-side exterior point is incomparable to \(x\), so \(D(x)=I\). If a true \(A\)-minimum \(a\) has exactly one \(B\)-ancestor \(b\), then \(b\) is a true \(B\)-minimum and \(D(b)\subseteq I\). By complete predecessor sets,
+\[
+ D(a)=I\cup\{x,b\}=D(x)\cup\{x,b\}.
+\]
+The seven guaranteed misses of \(a\) are six \(B\)'s and \(y\). Every member of \(U(x)\) that neither equals \(a\) nor succeeds \(a\) must be incomparable to \(a\). There can be at most two of them, including all private successors \(U(x)\setminus U(b)\). If \(m\le1\), use the two-inverse map of §36.2. If \(m=2\), these two private points exhaust the budget: all other common successors actually follow \(a\), exactly the second interface of §37. Thus \(\Pr(b\prec x)\ge1/3\) and the original strict-majority reference on this branch is impossible. The result also holds in the dual branch. Neither this subdomain nor the unrestricted inequality closes span 15 in general or automatically changes a native entry.
+
+Two complete true controls delimit this span-15 transfer.
+- The 16-point masks \((0,0,0,4,12,28,60,124,3,1,513,2047,4095,8191,16383,254)\) in reference \(0,\ldots,15\), with \((x,b,a,p,q,y)=(0,1,8,9,10,15)\), have width 3 and degree 9. The direct extension of the old rotation to both private points can have **three** inverse images. Hold the initial word \(2,\ldots,7\) and final word \(11,\ldots,15\). The three genuine middle words \((0,1,9,10,8),(0,9,1,10,8),(0,9,10,1,8)\) are all sent to \((1,0,9,10,8)\) by moving \(b\) earlier and shifting \(x\) and the intervening private letters right. The correct comparison nevertheless holds: \(Z=23541,\ N(b\prec x)=7917\).
+- The 17-point masks \((0,65536,0,4,12,28,60,124,65539,5,517,67583,69631,73727,81919,65790,0)\), in the genuine reference \(16,0,\ldots,15\), have width 3 and degree 9, with \((x,y,a,b)=(0,15,8,1)\). Real lower outside point \(16\) precedes \(b\) but not \(x\) in the poset, so the hypothesized lower containment fails. The same designated inverse is now \(15880/92244<1/3\). The actual pair \(9,1\) is balanced (\(N(9\prec1)=44772\)), so this is not a strict-majority-reference counterexample.
