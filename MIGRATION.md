@@ -71,6 +71,9 @@ GitHub 已保存核心入口、研究原则、路线与文献说明、S68 完整
 
 后续两次混合移动也只选单份历史记录：[S68 的过程日志，d546467](https://github.com/YinzhuCheng/one-third-two-thirds/commit/d546467ba19182974639a89ac81fe51bc23e6542)；[S71 的探索笔记，3778146](https://github.com/YinzhuCheng/one-third-two-thirds/commit/3778146b6480c7b4b5c67b04ca49004fe0ac47eb)。[历史及核验页](history/2026-09/chain-expansions/README.md)给出真新址、已撤旧地址、原冻结副本和保留的核验入口；其余原证和原运行依赖未迁。
 
+- **以后几批也只移历史字节：** [S82 过程记录](https://github.com/YinzhuCheng/one-third-two-thirds/commit/9ad111a334c3b7a53ac2b30fa9a4a7f7c8b3e52d)，[S92 旧断点](https://github.com/YinzhuCheng/one-third-two-thirds/commit/ba1f2802fdecea0b6f5080917281288cd9235477)，[S96 旧断点](https://github.com/YinzhuCheng/one-third-two-thirds/commit/137badc033bbaa2f92408007cf5fdae3a9d2cc80)，[S98 旧断点](https://github.com/YinzhuCheng/one-third-two-thirds/commit/5f61575d34f5eef5329db180bd5b745cbe9b6a8f)，都已只合入研究分支。原证及核验从 [真窗口历史](history/2026-10/slot-windows/README.md) 或 [S91–99 真放行历史](history/2026-10/gated-release/README.md) 继续进入。已撤的旧历史文本 URL 有固定原件，不宣称重定向。S98 按两布局实跑五条原命令，六个输出文件完全一致；仅两份 stdout 中用到的临时绝对路径做比较归一。
+- **邻批预检，暂不移：** S100、S101 只有各自原报告；S102 的验证日志是反例报告的公开证据链接，共享算式也被后续研究直接引用；S103 有完整发表清单和来源记录。已见的 S109–S112 核验日志均属发表或独立审查包，活路径与冻结包校验暂不可随意拆开。这些暂留不算迁移失败或进度；未新建平行历史页，未动 main 或站点。
+
 ### 旧路径与站点边界
 
 1. 先用固定树的 tracked file 清单，用整支 Git 搜索列出 Markdown 相对路径、branch blob/raw URL、行锚、HTML 资源/站点列表、工作流、脚本固定 CWD、import/readFile/清单，以及已知 Notion 外链。对于明确的旧新路径映射可自动查回链、解析相对路径、比较文件 blob 和调用样例；外网既有分享、Notion 未索引对象、字符串动态拼接及分段数学锚需人工补查。GitHub 默认分支搜索不能替代研究分支扫回链。
