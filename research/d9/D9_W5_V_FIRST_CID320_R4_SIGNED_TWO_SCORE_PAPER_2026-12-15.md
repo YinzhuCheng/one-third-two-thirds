@@ -380,3 +380,101 @@ Each has increasing first integer differences on \(0\le d\le4\) and its minimum 
 Thus \(G_E>0\) on the entire true 55 source domain: no prior 664 local-value or 37 cumulative check is load-bearing. For a boundary only, a **different** 119 head with complete exterior masks \((47,559,1583,3631,7743,16127)\) gives true width four, incomparability degrees \((1,3,3,7,9,3,9,9,8,4,4,4,4,3,1)\), \(Z=26514,\ N(ba)=7999,\ (Y,G)=(3720,-1620)\), where \(Y=\delta(Wr)+\delta(sW)\). Hence \(4G+Y=-2760\) on that whole law; this does not enter the 55 proof or approve an alternative cross-head finite price.
 
 **Exact W4 receipt.** The single source and its prior **F** are unchanged from the [formal original 55 intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1932deb6a20a8f303a4286ea24bfbd304a1dd832/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1405-L1414) and the old proof above: original colex `[[6,1],[7,4],[9,5],[13,4],[16,3]]`, tagged/raw/colex digests `e25053b4e2544acc17349a42304835383549c382ae96c74c9d2054df3f72e606` / `79a79465ce7ecbcffeaab19533ef38a3b9e75ef4ac40eec38c7269dece1957ea` / `ecd04e4f0a4c911d7e81c4b9ab63442540b92dc29042c8a83b8dd419a4c3146f`. One F→P on a fixed legal alternate, with no change to either neighboring 55 alias, another head's proof, W5, or the original five-term price status.
+
+## A sharp common price on four heads, and a separate ten-point selector
+
+This is a **structured finite mathematical extension**, not a new native intake and not the paper proof of the single 55 alias above. Write \(a,b,u,v,W,r,s,f,t\) for the physical labels, and take a true nine-point ideal with complete masks \((0,0,1,1,3,7,7,39,m)\), \(m=55,63,119,127\). The width is at most four and each label has at most nine incomparable points (D9). The true antichain \(\{v,W,s,f\}\) forces every exterior point to wait for at least one of these four. No stronger list of supports, strict minority or canonical exhaustion is needed. Use the fixed comparisons \(Wr,sW,fs\), reverse to the displayed reference \(\mathtt{012354678}\); \(\delta(xy)=3N(x\prec y)-Z\) on the specified set of actual extensions. Write \(Y=\delta(Wr)+\delta(sW)\), \(G=2\delta(Wr)+\delta(sW)+\delta(fs)\). For every fixed complete true exterior word,
+\[
+  G+\lambda Y\ge0
+  \quad\text{for }\frac{2357}{2876}\le\lambda\le\frac{1759}{1009},
+\]
+and it is strictly positive at every interior price. Both ends are sharp already for the full original law.
+
+### One explicit restoration function for the two endpoints
+
+In a complete exterior word hold actual \(r,v,t\) and the order of the other retained marks, then restore \(W,s,f\). With both \(W,s\) allowed after \(r\), their available lengths before \(r\) are \(A\ge B\ge1\), and the three after-\(r\) windows start at a common point and have lengths \(x,y,z\). Put \(T(k)=k(k+1)/2\), \(L(l,m)=T(m)-T((m-l)_+)\). If \(l\le m'\le n'\) is the sorted triple \(x,y,z\), put \(N=l(m'+1)(n'+2)\). In the all-late piece the counts of \(fs,sW\) are
+\[
+\begin{aligned}
+ M_f&=xL(z,y)+L(z,\min(x,y))+L(\min(x,z),y),\\
+ M_s&=zL(y,x)+L(y,\min(x,z))+L(\min(y,z),x).
+\end{aligned}
+\]
+For instance, planting \(f,s\) in their actual ordered holes adds a potential \(W\) slot at each splitter; two coincident cuts may add two separate labelled positions. For each pooled early-prefix class put
+\[
+ (k,p,q,d,d_Y)=\sum_{\rm prefixes}
+ (1,A,B,\ 2(AB+B)+3T(B),\ AB+B+3T(B)).
+\]
+The exact \(G,Y\) contributions \((g,\ell)\) in four mutually exclusive early/late patterns of \(W,s\) are
+\[
+\begin{aligned}
+g={}&k(3M_f+3M_s-4N)+p\{2(yz+\min(y,z))+3L(z,y)\}
+       -q(xz+\min(x,z))+dz,\\
+\ell={}&k(3M_s-2N)+p(yz+\min(y,z))+q(xz+\min(x,z))+d_Yz .
+\end{aligned}
+\]
+The two-early contribution uses \(AB+B\) actual orders, of which \(T(B)\) put \(s\) before \(W\). Denote the endpoint function by \(V_\alpha(x,y,z;D,J)=Dg+J\ell\) for a specified moment vector \(\alpha\). Use \(E_-=(2876,2357)\), \(E_+=(1009,1759)\), and
+\[
+ a_0=(8,18,11,116,79),\quad b_0=(3,5,3,25,17),\quad
+ c_0=(5,14,5,53,34),\quad
+ p_0(x,y,z;E)=V_{a_0}(x,y,z;E)+V_{b_0}(x+1,y+1,z+1;E).
+\]
+The first two moments come from the eight and three initial label orders with \(v\prec r\) and \(r\prec v\), respectively. In \(p_0\), put \(v\) just after \(r\), before the other retained early marks; this order genuinely splits one more slot in all three windows.
+
+The other true groups are handled separately. If \(W\) is forced early its word scores are positive. If just \(s\) is forced early, its first successor before \(r\) must be exterior: its only possible head successor \(t\) waits for \(r\). Thus \(r\) has crossed an exterior mark. There are at most \((h_W+1-1)+[v\text{ late}]+[f\text{ splits}]\le6\) late \(W\) positions, where \(h_W\) is the true number of exterior points before its first exterior successor. The genuine early slots before and after \(s\) give \(G\ge2,5\) and \(Y\ge1,4\), against at worst \((-1,1)\) per late slot. If \(r\) is late and both \(W,s\) can still be late, the first exterior point must wait for \(v\). On the **same deleted-\(b\) backbone**, the legal \(b\) restores form an initial segment. When the backbone has \(n\ge4\) points before \(r\), the averaged \(A\) is at least \((n+T(n))/(n+1)\ge14/5\) (the expression uses the entire initial range for the lower bound). Decreasing \(B\) to 1 decreases the bound: its \(G\) increment at \(B\mapsto B+1\) is at least \((2(A+1)+3(B+1))z-xz-\min(x,z)>0\) since \(x\le4\); its \(Y\) increment is positive. The five-times normalized late-\(r\) lower moment is \(c_0\), **not** a bound on each \(b\) placement. With \(r\) early and \(v\) late use \(b_0\); if legal, the distinct early order \(r\prec t\prec v\) is an additional \(b_0\) group with \(x=1\), not a forbidden placement.
+
+For fixed \(x,y\), it is enough to substitute \(z\) in the distinct set \(\{1,\min(x,Z_*),\min(y,Z_*),Z_*\}\). On the intervals separated by \(x,y\), \(N\) is affine and \(M_f\) is concave. In \(M_s\), it is the **combined** \(L(y,\min(x,z))+L(\min(y,z),x)\) that has the needed curvature: up to \(\min(x,y)\) it is \(z(x+1)\), in the middle its slope is \(y\) if \(y\le x\) and \(0\) otherwise, and later constant. The remaining terms are affine on these intervals or add a positive multiple of the concave \(L(z,y)\). Thus the two scaled prices are bounded below by their endpoint substitutions:
+
+| Labelled function | Ranges (\(x,y\ge1\)) | Inputs | \(E_-\) minimum | \(E_+\) minimum |
+|---|---|---:|---:|---:|
+| \(V_{c_0}\) | \(x\le4,y\le6,Z_*=6\) | 79 | 453585 | 212262 |
+| \(V_{b_0}\) | \(x\le6,y\le7\); \(Z_*=8\) if \(x=1\) or \(y\le2\), else 1 | 79 | 160104 | 31452 |
+| \(p_0\) | \(x\le5,y\le6\); \(Z_*=4\) if \(x\ge3,y\ge5\), else 7 | 96 | 254151 | 284076 |
+
+The antichain gives the second line's cap: a first exterior point waiting for \(W,s,f\) forces \(x=1,y\le2,z=1\), respectively (in the extra \(r<t<v\) group use \(x=1\)). For the third line the remaining dangerous region is \(x\ge3,y\ge5,z\ge5\).
+
+### A single genuine \(W\) cutoff across the two critical slots
+
+For the common \(r,v\)-early group use one-based lengths \(w,s_0,f_0,n_t\) read from the actual exterior word, and \(d=[s<_P t]\), \(e_0=[v<_P t]\). D9 gives \(w\le5,s_0\le5+d,f_0\le6,n_t\le7+d+e_0\). For the \(i\)-th actual \(t\)-position the arguments of \(p_0\) are
+\[
+ x_i=\min(i,w),\qquad
+ y_i=\begin{cases}\min(i,s_0)&d=1,\\s_0+[i\le s_0]&d=0,\end{cases}
+ \qquad z_i=f_0+[i\le f_0].
+\]
+Only \(w=3,4,5\), \(s_0=4+d,5+d\), \(f_0=4,5,6\) can enter the dangerous region. Substituting these and \(1\le i\le8+d\) adds just 33 distinct \(p_0\) inputs to the 254 above: **287 distinct function-tagged triples**, tested at both prices. For \(f_0=4\) the lower endpoint is positive, and at the upper endpoint the first term \(\ge1774698\) covers up to three other losses of \(225393\). For \(f_0=5\), the lower endpoint's first two terms total \(\ge6939228\) against at most three losses of \(1621797\); the upper endpoint's first two terms total \(\ge3993813\) against \(3(946752)+4(225393)\). If the real prefix has one or two terms, its terms already have positive sums.
+
+For \(f_0=6\) take the lower envelope over the three \(w\)'s, but **jointly** for slots 5 and 6 whenever both are present. If the prefix stops exactly at 5, take the one-slot minimum at 5. Compute all shorter prefixes and the longest allowed \(8+d\) from the same four \((d,s_0)\) cumulative shapes:
+
+| \((d,s_0)\) | \(E_-\) shorter minimum | \(E_-\) longest | \(E_+\) shorter minimum | \(E_+\) longest |
+|---|---:|---:|---:|---:|
+| \((0,4)\) | 7348707 | 10482480 | 3140226 | 6359568 |
+| \((0,5)\) | 2515557 | 2076825 | 94269 | 0 |
+| \((1,5)\) | 4449303 | 5522088 | 2402640 | 5519685 |
+| \((1,6)\) | 1621797 | 0 | 2402640 | 1841586 |
+
+Using two unrelated \(w\)'s in the joint cells would overstate the lower- and upper-endpoint debts by 180075 and 44802. The equality possibilities of the two endpoints are disjoint, so linear interpolation is strictly positive in the interior. For sharpness use the following two true exterior chains with absolute predecessor masks; both heads have true width four and D9, and obey strict \(b\)-minority, which the proof does not use.
+
+| \(m\) | Absolute exterior masks | \(Z,N(ba)\) | \((G,Y)\) | Actual \((h_W,h_s,h_f,h_t)\) |
+|---:|---|---|---|---|
+| 127 | \(47,559,1583,3631,7743,16127,32511,65279\) | \(37076,11132\) | \((-2357,2876)\) | \((4,5,5,8)\) |
+| 63 | \(47,559,1583,3647,7807,16127,32511\) | \(33563,10224\) | \((1759,-1009)\) | \((3,4,5,7)\) |
+
+Here \(h_j\) counts the actual exterior points preceding the first true \(j\)-successor (the full length if absent). At 127 all four exterior capacities are used; at 63 only \(W\) has one spare. In the first chain \(t\) delays both \(W,s\), so the positive \(fs\) term cannot pay \(G\)'s \(Wr\) debt; in the second \(t\) leaves \(s\) independently movable and both \(Wr,sW\) are negative. Each final ratio is attained only after summing the real \(t\)-slots in that complete exterior word, with their true counts.
+
+### Ten-point head: a fixed comparison or a same-poset repayment
+
+Use physical \(a,b,u,v,W,r,s,f,e,t\), masks \((0,0,1,1,3,7,7,39,47,319)\), and the same D9/width bounds. Here \(e<_P t\), and \(e\) differs from \(f\) by waiting for \(v\). The fixed reference is \(\mathtt{0123546789}\), so \(ef\) is also a legal inverse. Write \(H=G+Y\).
+
+* If \(U(f)\subseteq U(e)\), compare actual extensions with \(f\prec e\) to those with \(e\prec f\). If \(v\prec f\prec e\), swap \(f,e\). If \(f\prec v\prec e\), rotate the three actual positions to \(v,e,f\). The complete predecessor sets make the early moves legal; the full successor containment permits delaying \(f\). Each map separately has unique inverse. The real extension starting \(a,b,u,v,W,r,s,e,t,f\) cannot be hit by the swap (it would violate \(e<_P t\)), so \(N(fe)<2N(ef)\) and \(\delta(ef)>0\), by paper alone.
+* More generally for the other branch, **any** exterior point not waiting for \(e\) suffices to give \(H>0\), in the full original law. Choose a single such **actual exterior-minimal** \(X\) once for the whole poset; the set not waiting for \(e\) is an exterior downset. It is not required to be a particular \(f\)-successor. The antichain \(\{W,s,f,e\}\) ensures \(X\) waits for at least one of \(W,s,f\).
+
+For the second branch the late-\(r\) and late-\(v\) groups reuse the positive functions above. In the common-early group take zero-based \(w,s_0,f_0,e_1,t_1=h_W,h_s,h_f,h_e,h_t\) with caps \(3,3,4,6,7\), \(\max(w,e_1)\le t_1\), \(\min(w,s_0,f_0,e_1)=0\). Restore the actual \(e,t\) slots \(0\le i\le e_1,\ i\le j\le t_1\); at a common slot only \(e\prec t\) is legal, but they induce two different marks. Put \(L_i^j(d)=1+d+[i\le d]+[j\le d]\). The common-early contribution is
+\[
+ K(w,s_0,f_0,e_1,t_1)=
+ \sum_{i=0}^{e_1}\sum_{j=i}^{t_1}
+ p_0(\min(j+2,L_i^j(w)),L_i^j(s_0),L_i^j(f_0);(1,1)).
+\]
+The term \(\min(j+2,L_i^j(w))\) is the real \(W<_P t\) cap. A local value is \(\ge396\) if \(x\le2\), \(y\le3\), or \(z\le4\). When \(e_1\ge1\) this holds throughout by the last zero-cutoff condition. For \(e_1=0\) the only twelve short prefixes to test have \(w=1,2,3,\ (s_0,f_0)=(2,3),(2,4),(3,3),(3,4)\): their minima over \(w\le t_1\le7\) are respectively \((1272,1131,1962),(756,288,897),(1416,360,264),(0,-2571,-2232)\). Thus any nonpositive group has \((e_1,s_0,f_0)=(0,3,4)\), \(t_1\ge2\), and the debt is at most 2571.
+
+Fix the exterior word with the selected \(X\) removed. Its legal insertion positions form an actual initial interval. If \(X\) does not wait for both \(s,f\), at most one strictly negative insertion is possible: not waiting \(s\) forces \(j_X\le2\) by its exhausted budget at \(h_s=3\); waiting \(s\) but not \(f\) fixes \(j_X=3\); waiting \(f\) but not \(s\) is impossible for a debt; waiting neither forces waiting \(W\), hence \(j_X\ge2\) at any strict debt. Then the true slot \(j_X=0\) has \(h_e=1,h_t\ge3\), and pays at least \(7(396)-2571=201\) net. If \(X\) waits for both \(s,f\), negative positions start at 4; \(X\parallel e,t\) gives \(j_X\le7\). Restore it at the genuine positions \(0,1,2\) for the three lower bounds \(4218,3639,2874\), using \(\min_{0\le w\le3}K(w,0,0,1,3),\min_{0\le w\le3}K(w,1,1,0,3),\min_{0\le w\le3}K(w,2,2,0,3)\). They pay the at most four debts with remainder **447**. A deleted word with no strict debt has a positive first insertion (it has \(h_e\ge1\)); all groups retain their actual counts. The twelve short and three first-position checks use only the same 129 \(p_0\) inputs; no second local kernel or donor reuse. The whole-poset test \(U(f)\subseteq U(e)\) selects the first comparison once; its failure implies the hypothesis of the second route.
+
+As boundary controls, on this complete ten-head, append \((303,1327,3391,7551,15871,32255)\): the true full scores \((Z,N(ba),G,Y,H,\delta(ef))=(30935,9374,-893,-1537,-2430,43147)\) disallow every fixed \(\lambda\ge0\). The exterior \((167,1191)\) gives \((7825,2445,5684,-311,5373,-1297)\), so an unconditional switch to \(ef\) would fail. Append one more mask \(255\) to the first control and obtain \((178246,54129,14210,2044,16254,221687)\), with three negative exterior orders paid within their real deleted-word groups. These controls have true width four, D9 and strict \(b\)-minority. The two branches and the four-head interval remain **zero catalogue/grade changes**; no intermediate \(\lambda=1\) checker is adopted here, and the separate original 55 paper obligation above is unchanged.
