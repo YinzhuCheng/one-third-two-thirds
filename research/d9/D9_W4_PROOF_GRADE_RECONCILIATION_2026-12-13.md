@@ -1562,3 +1562,13 @@ Numeric-sorted compact LF typed / raw-group / fully original-colex SHA-256 \(\ma
 Both were positive members of the exact W4 residual, with the latest F→P-only move unchanged on U. Independent W4 **two U→P**.
 
 **Current exact W4 grades:** paper **51,579 / 52,234 (98.74603%)**, 59,390 aliases; structured finite **285 / 344**; unclassified **370 / 504**. Accepted proof union **51,864 / 52,234 (99.29165%)**, 59,734 aliases. Both original denominators are unchanged.
+
+### Ten remaining weak three-roof A paper bindings from F
+
+The ten exact 085 W4 \(\mathtt{v\_first}\) phase-0, mode-0 singleton originals are cid88/r1,r2,r5; cid89/r1,r4; cid90/r1,r2; cid252/r1,r2,r3. [Complete paper proof and reviewed NEON-D boundary](https://github.com/YinzhuCheng/one-third-two-thirds/blob/79eb8f34b1f90c5b261c45bbfb4f5a39c71008a5/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L569-L674) retains the real seven-head ideal, full \(K_v\) preemption, both actual marked exterior points for cid252, the single fixed legitimate five-direction A replacement, and true original restoration weights. The four disjoint paper pieces cover \(1,988+448+420+100=2,956\) conservative cutoffs with sharp score \(57\). The price is not asserted to be the original sparse bank. [Exact formal bridge](https://github.com/YinzhuCheng/one-third-two-thirds/blob/79eb8f34b1f90c5b261c45bbfb4f5a39c71008a5/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L670-L674) retains the original frozen words and colex, the positive ten-key F relationship, and independent subsequent route exclusions; the three-model obstruction in Q3 is neutral and separate.
+
+Typed / raw group / full colex group SHA-256, recursively numeric-sorted compact outer array plus LF: \(\mathtt{80c5b93759bc186bbfed0d6307b07f3f65e89ccef7c532fbcdbdede0eb27fb58}\) / \(\mathtt{c1cf9e7d595413497d74ed0d21c94b585768323bcfd7145469448c67ce8a0cb1}\) / \(\mathtt{16a5ff1fb19c7cdd1f7f56402f2a87ca17e9706cf2ac9290fd533b97e6f871fc}\).
+
+**Ten F→P, ten aliases.** B's seven bindings were already replaced; all seventeen registered W4 bindings of this weak gate now no longer use their one shared 2,956-cutoff finite kernel. No inference on unpublished callers and no deletion of historical evidence. The older strong-gate 2,396 component is distinct; W5 and B.6 are not affected.
+
+**Current exact W4 grades:** paper **51,589 / 52,234 (98.76517%)**, 59,400 aliases; structured finite **275 / 334**; unclassified **370 / 504**. Accepted proof union **51,864 / 52,234 (99.29165%)**, 59,734 aliases. Both original denominators are unchanged.
