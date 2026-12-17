@@ -3914,3 +3914,59 @@ Tangents to the two reciprocals at \(B=5\) give \(B+16(10-B)/25+16(12-B)/49\). I
 True diagnostics: L554 with one actual new point of mask 2 has \(N=328,\ \sum f_c=2511\), and the three hit counts are \(137,116,208\), so \(\sum Q=10555\). L548 plus 87 without \(z<c\) gives \(N=112,\ \sum Q=2783\). Giving \(z\) the extra true predecessor \(w\) (L590) with actual chain supports \(23^4\,119^{24}\) gives \(N=2100,\ \sum Q=52765\), below the author cap for this price; it violates the original upstream constraints and does not refute the B.6 theorem. An extra second-moment restriction on the last \(y\) slots remains open and is not used.
 
 **Unrestricted B.6: 566/831 = 516 paper + 50 structured finite, 265 remaining.** Exactly L550/L551/L554 move U→P. The local proof retains A.6 and general A.9, does not assert an old per-row sign-call count, and changes neither the D9 restriction nor either native width or the separate 105 candidates.
+
+## 61. Five six-point cores for twelve full original terminals
+
+The physical author labels in this layer are \(1,\ldots,6\) or \(1,\ldots,7\), with \((t,m)=(3,4)\) and actual minima \(a,x,y=1,2,4\). In the [frozen 831-record source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) (blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`), require that the actual last printed name \(c\) waits for \(b=5\), not for \(y\), and in a seven-name head not for \(z=6\). Read the actual display rule, not an inferred extra mask. Exactly nineteen source tuples pass. Reconstructing the 566 accepted semantic \((t,m,D)\) keys through §60 from the active and frozen receipts gives precisely the seven intersections L444–447/L463–465 (all §22). The following are the remaining twelve distinct previously unclassified keys. All share the first four strict masks \((0,0,1,0)\).
+
+| \((D_b,D_c)\) in the actual core | Six-name original line | Seven-name original lines | Seven-name physical tails after the first four masks |
+|---|---:|---|---|
+| \((3,19)\) | 498 | 484 | \((3,7,19)\) |
+| \((3,23)\) | 499 | 485 | \((3,7,23)\) |
+| \((5,21)\) | 531 | 517 | \((5,7,21)\) |
+| \((5,23)\) | 532 | 518 | \((5,7,23)\) |
+| \((7,23)\) | 598 | 548, 567, 586 | \((7,3,23),(7,5,23),(7,7,23)\) |
+
+**True six-point restore; no renumbering of the rank bound.** Keep the real lower ideal \(I=(a,x,w,y,b,c)\). For a seven-name source, \(z\) is not deleted from the poset: it remains on the complete actual exterior word with all of its real constraints, and contributes one place to \(f_c\) if it occurs before \(c\). In particular \(c\) still has the author's seventh-label bound there. Fix every complete actual exterior word; replacing its individual core supports by cumulative unions preserves exactly the compatible words. The resulting support masks form an inclusion chain, whose first member, if any, is nonempty since all three actual minima are in \(I\). All relative orders in that exterior word remain fixed.
+
+Let \(H=[y\prec w],G=[b\prec y],R=[w\prec x]\). For \(D_b=3,5\) use \(Q_A=10f_c+300H+280G+100R-315\); for \(D_b=7\) use \(Q_B=10f_c+370H+260G+90R-328\). These are fixed on the original full law, not chosen separately on each word. Each comparison is a genuine reverse in the actual mean-rank labeling (or is forced zero). With A.6's \(q_0=.333334\) and A.9's actual unrestricted displacement \(1.79301\), the common safe bound \(h_c\le8.79301\) gives \(\mathbb E Q_A\le-0.40278\) and \(\mathbb E Q_B\le-0.06942\). For the latter one cannot substitute \(1.8\): its upper bound then becomes \(+0.00048\).
+
+**Fixed difference kernel.** Use the exact signed-ideal procedure of §12. Assign each true core ideal \(J\) a count and accumulated score \((N_J,S_J)\). A core transition \(J\to J+j\) raises the score by \(10(|J|+1)[j=c]\) plus the coefficients of the weighted pairs whose second name is \(j\) and whose first name is in \(J\). In zero-based physical order of the six retained names the three pairs are \((3,2),(4,3),(2,1)\). Start with count one and the fixed constant \(-315\) or \(-328\). If \(U\) is the core-step operator, let \(T=1+U+\cdots+U^6\). Write \(P_m\) for the filter demanding that the actual mask \(m\) already be present, and \(L(N_J,S_J)=(0,10N_J[c\notin J])\) for the absolute-rank contribution of one real exterior occurrence. Its full operator is \(B_m=(1+L)P_mT\); the difference operator is \(D_m=(U+L)P_mT\). The identities
+\[
+ B_m-1-D_m=-(1-U)(1-P_m)T,\qquad
+ D_n(1-U)(1-P_m)T=0\quad(m\subseteq n)
+\]
+allow backward removal of the residual term, also when the final read is at the complete ideal. Thus the true integer binomial coefficients come from the ordered \(D_m\)'s on an actual nested chain, not from arbitrary exterior supports independently. A core step consumes one of six names, and a pure \(L\) term has zero count and cannot be lengthened a second time, giving degree at most seven.
+
+For exact pruning, let \(F(J)\) be the least remaining bare score from \(J\) to the full core. The cone \(S_J+N_JF(J)\ge0\) for all \(J\) is preserved by \(U,L,P_m\) (hence by their positive compositions and sums here); any later explicitly needed donor is still read exactly. Split a support length into zero and positive using Pascal: at the positive branch use coefficients \(A_p+A_{p+j}\), inserting the support \(j\) at its actual chain position. Only comparable supports can occur together. All residual signs are certified by the following finite trees, where a star marks a nonnegative coefficient remainder with positive constant, and \(j(l,r)\) denotes the zero and positive branches. The first two cores share the tree shape but not their integer values.
+
+```text
+(3,19),(3,23): 15(5(*,5(*,13(*,*))),15(5(7(*,*),5(*,*)),5(7(*,7(*,*)),5(*,*))))
+(5,21):        15(5(*,5(*,*)),7(*,15(*,7(*,*))))
+(5,23):        15(*,7(*,15(*,7(*,*))))
+(7,23):        15(5(7(*,*),5(*,13(*,5(*,13(*,*))))),15(5(7(*,7(*,*)),5(7(*,*),13(*,5(*,*)))),7(5(*,5(*,5(*,*))),7(5(*,*),7(*,*)))))
+```
+
+| True core | Negative initial coefficients | Terminal leaves | Pascal signs | Tree reads | All source coefficient reads | Minimum leaf constant |
+|---|---:|---:|---:|---:|---:|---:|
+| \((3,19)\) | 15 | 13 | 92 | 106 | 131 | 2520 |
+| \((3,23)\) | 15 | 13 | 92 | 106 | 131 | 1060 |
+| \((5,21)\) | 16 | 7 | 60 | 81 | 106 | 990 |
+| \((5,23)\) | 14 | 5 | 54 | 72 | 97 | 560 |
+| \((7,23)\) | 21 | 23 | 196 | 180 | 204 | 206 |
+| **Total** | | **61** | **494** | **545** | **669** | |
+
+Every term of degree five or more is pruned with the same invariant. The 545 reads are within the 669, not additional. Independently start from actual tape lengths and actual ideal/absolute rank: if \(p\) is the ordered list of occurrences, including each repeated support separately, recover the coefficient by \(\sum_{A\subseteq[|p|]}(-1)^{|p|-|A|}S(p|_A)\). This direct forward difference and absolute-rank dynamic program reproduces all 669 values on 810 distinct true length inputs (163,163,145,112,227 by core). These are independent verification inputs, not additional signs needed by the structured proof. Sum over disjoint actual exterior words, retaining all actual multiplicities. Strict positive sums contradict the author's two respective negative mean bounds.
+
+**Why these four coordinates do not give a single nonnegative price.** The following are four separate genuine full posets. Every exterior point waits for every earlier exterior point in its own chain and the displayed cumulative head support. All \(c\) ranks use the physical seven-name head.
+ 
+| Original head and cumulative exterior supports | \(Z\) | \(\sum f_c\) | \(N(H),N(G),N(R)\) |
+|---|---:|---:|---|
+| L484 with \(83^8\,87^{300}\) | 2218545 | 9395628 | 54258,2196480,97965 |
+| L586 with \(7\,47^3\) | 882 | 8064 | 336,228,294 |
+| L567 with \(5^2\,45^3\) | 3312 | 33444 | 1008,810,1944 |
+| L586 with \(7^2\,47^3\) | 2052 | 20088 | 672,630,684 |
+
+On their separately normalized true-law vectors, the positive convex weights \((100816,729837,114820,54527)/10^6\) make every coordinate strictly less than its same author cap \(8.79301,q_0,q_0,q_0\), by cross-multiplication of the recorded integers. This obstructs uniform strict separation using these four coordinates and nonnegative fixed weights; it is not a single poset, a violation of the original theorem, or another source intake. The two finite routes remain separate.
+
+**Formal acceptance.** Only L484/L485/L498/L499/L517/L518/L531/L532/L548/L567/L586/L598 move **U→F**, after exact semantic anti-join against all 566 previously credited keys. Unrestricted B.6 becomes **578/831 = 516 paper + 62 structured finite**, 253 remaining. Neither the A.6/A.9 inputs nor the source perturbation are bypassed. The old author per-row verifier count is not established or rerun here. Restricted D9, the separate 105-candidate family, and both native widths are unchanged.
