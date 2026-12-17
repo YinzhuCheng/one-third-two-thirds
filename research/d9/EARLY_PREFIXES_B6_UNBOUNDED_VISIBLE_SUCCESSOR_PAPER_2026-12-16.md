@@ -3295,3 +3295,65 @@ B&127&210&1122&7413&8138151
 In the critical A,119 row the added \(C\) event is true in all 37 bare orders, since \(c\) is early and \(b\) late. Removing those 37 units changes \(B=1231\) to 1194 and the same integer remainder from \(6116\) to \(-114985\). This identifies the actual cut that needs the extra comparison. Sum with the real \(KN\) weights to recover the full-law test.
 
 Under the original §46 rank cap and perturbation, \(C\) is one more actual inverse because \(b=4<c=6\) in mean-rank numbering. The six weights sum to 163, and that full-law price is strictly below \(\tfrac54(17.931)+163(.333334)=76.747192<77\). For layout B this establishes only the stated true-release subdomain of [frozen L785](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L785), not that entire key. Layout A is a physical transfer model, not a claim of another author row. The separate single-early-exterior extension retains a finite kernel and is not used here. The unrestricted original count stays 504/831; D9 and all proof grades are unchanged.
+
+## 48. L785: adjacent real \(z\)-slots and the complete fourth-label recovery
+
+The [frozen author row L785](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L785) is exactly \((3,8;(0,0,1,1,7,3))\). Its displayed labels are \(1,2,3,4,5,7\); the real skipped sixth point \(c\) and true final minimum \(y=8\) remain present. In \((a,x,u,b,z,c,w,y)=(1,\ldots,8)\), \(a,x,y\) are minimal, \(D(u)=D(b)=\{a\}\), \(D(z)=\{a,x,u\}\), and \(w\) has displayed predecessors \(a,x\). The branch \(c<w\) is excluded by the true predecessor argument of §45: \(D(c)\) is a nonempty subset of \(\{a,x\}\), and the lower outcomes are \(h_w>7.33279\) for a single predecessor and \(h_w\ge7.0858\) for both, against the displayed cap \(h_w\le7.064\). The second uses the signed [2.043 span for actual consecutive labels \(2,\ldots,5\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c7c71055df36cb8ab5a33590655141e536d94db0/research/d9/EARLY_PREFIXES_A9_FOUR_LABEL_SPACING_AND_SIX_MAXIMA_SUBDOMAIN_2026-12-16.md#L45-L49), not a hidden \(d=3\) cap. The opposite \(w<c\) is incompatible with strict mean-rank numbering.
+
+In the remaining \(c\parallel w\) branch keep the six original reverse probabilities \((p,R,T,V,U,C)\) for \(x\prec a,c\prec z,w\prec c,w\prec z,y\prec w,c\prec b\). Put
+\[
+ \mathcal H=\tfrac54(2h_y-1)+54p+12R+18T+6V+72U+C+h_w/12 .
+\]
+The original A.6/A.7/unrestricted A.9, perturbation \(q_0=.333334\), and true displayed cap give \(\mathcal H<\tfrac54(17.931)+163q_0+7.064/12=77.335858666\ldots<77.35\). If \(z<c\), the original \(R=0\) recovers \(12q_0=4.000008\), giving the strict ceiling \(73.335850666\ldots<73.35\). The following argument gives \(\mathcal H\ge77.35-4[z<c]\) for the actual continuation; it does not assume the earlier §47 special side-point release condition.
+
+### True weights on the four-label recovery
+
+Delete \(x,z,w,y\) and fix the entire real residual word. Write \(r,\ell,t\) for the ranks of \(a,u,c\), and \(A,B,W,Y\) for the four deleted labels' respective first true successor slots, or the final slot. Thus \(A\le B,W,\ \ell\ge r+1\). Insert \(z,w\) at \(j\in[\ell+1,B],k\in[r+1,W]\); \(j\ge r+2\). Let \(v=[w\prec z]\), so take \(v=1\) when \(k<j\), \(0\) when \(k>j\), and both real orders at equality. The legal \(x\) range has \(n=\min(A,j,k)\) slots, and \(p\) hits the first \(\min(n,r)\). Before restoring \(y\), \(w\)'s rank is \(s=k+2-v\), with \(R=[j>t]\), \(T=[k\le t]\). For \(x\) in slot \(i\) the true \(y\)-recovery weight is
+\[
+ K_i=Y+[i\le Y]+[j\le Y]+[k\le Y],
+\]
+including the changes from the inserted marks, not a uniform weight when \(K_i\) varies.
+
+If \(k>Y\), then \(U=1\) and \(f_w\ge k+2\) in the full restorations. The weights \(K_i\) are nonincreasing in \(i\); hence the \(p\)-hit initial segment has weighted probability at least \(\min(n,r)/n\ge1/k\). Restoring \(y\) in its true first segment also gives \(2h_y-1\ge1\) in that conditional group. The three relevant terms and this constant give \(72+5/4+54/k+(k+2)/12>77.35\) by AM–GM. No fixed common \(K\) is substituted in this case.
+
+If \(k\le Y\), then \(K=Y+2+[j\le Y]\) is common to all the restores at fixed \(j\); the \(U\) hit count is \(s\), and \(w\)'s restored mean is \(s+s/K\). Hence \(\frac54K+72s/K+(s+s/K)/12\ge L(s)=\sqrt{360s}+s/12\). If \(n\le r\), every word hits \(p\) and the lower bound \(54+\sqrt{1080}>77.35\) suffices. Otherwise \(A>r\) and \(n>r\) on the remaining true slots. Since \(c\) is nonminimal and necessarily waits for \(a\) or \(x\), we have \(t\ge r+1\) (if it waits for \(x\), \(t\ge A\)). After factoring out the true \(K\), a fixed-order group's excess over 77.35 is at least
+\[
+ 54r+n\{L(k+2-v)-77.35+6v+12[j>t]+18[k\le t]+[r=1,t=2]\}.
+\]
+The last indicator is valid because with \(r=1,t=2\) the real \(b\), which waits for \(a\), follows \(c\) in the bottom word. When \(z<c\) the same estimate can add \(4n\) by using the lower target.
+
+### Independent late groups, and exactly one true neighboring donor
+
+For \(k\ge13\), \(L(k+2-v)+6v\ge L(k+2)\) and \(L(k+2)+54/k>77.35\), so retain \(d=\min(W,Y,12)\). For \(r\ge2,k\le j\), at least one of \(R,T\) hits and \(L(k+2)+108/k+12>77.35\) (for \(k\le12\) use \(108/k\ge126/(k+2)\) and AM–GM). For \(k\ge j+2\) the bound \(L(k+2)+108/(k-2)\) gives more than 1.48 over target at \(k=6,\ldots,12\); for \(k=j+1\) the two hits suffice whenever either occurs. Otherwise the loss per term is less than 2, covered by the one **same \(j\)** order \(k=j,v=0\), with identical \(n,K\) and surplus exceeding 6 per term. This one donor pays only the following-hole group and is removed from any independent score.
+
+For \(r=1\), always \(j\ge3,t\ge2\). If \(j>t\), retain \(R\) and the true second-hole \(T\), keeping also \(C\) if \(t=2\) or the third-hole \(T\) if \(t\ge3\). If \(j<t\), at least \(k\le j+1\) has \(T\). At \(j=t\) with \(z<c\), apply the recovered four units. At \(j=t\) with \(z\parallel c\), if \(j>d\) all retained \(k\)'s have both \(v=T=1\) and are independently paid. Otherwise \(B>t,Y>t\): \(c\) cannot be the true cutoff of \(z\) or of the later minimum \(y\), and \(j=t\) is already legal with \(d\le Y\). Hence \(j=t+1\) is a **real** neighboring \(z\)-slot. Both rows have the same \(K=Y+3\), but have their own \(n=\min(A,j,k)\); the second receives \(R\). For \(3\le t\le6\) use the two rows as one group, with one donor and no double use. In particular at \(t=6\) the \(j=7\) row really belongs to the paired check and is removed from the independently paid large-\(j\) rows.
+
+All other \(j\ge7\) rows pay themselves. If \(j>t\), the second hole gives at least 37.52, the only possible \(k<j\) debts at \(k=3,4,5\) total less than \(9.21+12.03+7.88=29.12\), and \(k\ge j,v=0\) passes \(L(k+2)+54/k+12>77.35\). If \(j\le t,\ j\le d\), the early \(v=T=1\) orders at \(k=2,\ldots,7\) give at least \(13.52,8.79,11.97,22.12,38.59,55.96\); the additional same-hole order gives at least 42.24 (with \(R\) not needed), summing to more than 193.19. The later negative parts at \(k=8,\ldots,12\) total less than \(61.62+54.05+41.62+24.57+3.11=184.97\). If \(j>d\), the later negative orders are absent and all present \(k<j\) terms are positive. No additional exterior-length hypothesis enters the truncation.
+
+### Fixed small integer check and five true row moments
+
+Only \(r=1,j=3,4,5,6\) remain. For each actual \(k=2,\ldots,d\) and its allowed \(v\), take
+\[
+ D=3\operatorname{isqrt}(360000000s)+250s+3000\{6v+12[j>t]+18[k\le t]+[t=2]+4[z<c]\}-232050,\qquad s=k+2-v .
+\]
+Here \(\operatorname{isqrt}\) is the floor square root; the last indicator is used only for the budget-recovery branch. The safe group lower bound after scaling by 3000 is \(162000+\min(2D,\min(j,k)D)\). Let \(F(j,d,t)\) be its sum on the true \(k,v\) range. Minimizing over \(2\le d\le12\) with the named case restrictions, the certificate is
+\[
+\begin{array}{c|rrrrr}
+j&t=2&3\le t<j&t=j,\ d<j&t=j,\ \text{adjacent actual pair}&t=j,\ z<c\\\hline
+3&68385&-&40578&16067&50736\\4&28551&112578&40578&152463&64578\\
+5&25723&112578&40578&490067&64578\\6&67238&112578&40578&985886&64578
+\end{array}
+\]
+The middle interval uses \(t=3\), and the paired column is \(F(j,d,j)+F(j+1,d,j)\), \(d\ge j\), with the true shared \(K\) already factored. For \(t>j\) use only the rewards at \(t=j+1\). At \(j=5,6\) the minima are 29918,40578. At \(j=3,4,A<j\), replacing the upper bound on \(n\) by \(\min(j-1,k)\) gives minima 40578. For \(A\ge j\), all but five row shapes pass this same integer lower bound.
+
+In those five shapes retain \(n=\min(j,k)\) exactly, so \(N\) is the actual number of pre-\(y\) words, \(S=\sum f_w\) before \(y\), and \(M=54N_p+12N_R+18N_T+6N_V\), using just the guaranteed \(T\)'s at \(k\le j+1\). Use the same actual \(K\) **once for the full row** before AM–GM, giving \(\sqrt{360S/N}+S/(12N)+M/N\). For reproduction, sum one \(n\) per allowed \(k,v\), one \(n(k+2-v)\) for \(S\), and \(54+n(18[k\le j+1]+6v)\) for \(M\). The true integer test \(1296000SN-(4641N-5S-60M)^2>0\) gives
+\[
+\begin{array}{c|rrr|r}
+(j,d)&N&S&M&\text{remainder}\\\hline
+(3,7)&20&123&606&69495975\\(4,7)&25&158&738&84587975\\
+(4,8)&29&198&792&32037759\\(4,9)&33&242&846&111856511\\(4,10)&37&290&900&388064711
+\end{array}
+\]
+Thus the late groups, independent rows, genuinely adjacent pairs and five actual row sums pay the two full-law targets. The integer steps in this section remain load-bearing. The proof does not depend on §47's eight bare matrices or the separate 1559 one-early-label checks. Extra asymmetric predecessor layouts are not admitted.
+
+Exactly L785 is new against the preceding 504 accepted frozen semantic keys. Unrestricted B.6 now has **505/831 = 459 paper + 46 structured finite**, 326 residual. Only this original local obligation was replaced, and no old number of per-row signs is asserted. §47's actual side-point subdomain remains as recorded; the D9-restricted/native accounts and the separate 105 set do not change.
