@@ -1810,3 +1810,79 @@ For reproducibility let the seven remaining deadlines be \(z=(b,u,v,y,r,t,s)\) a
 | \(m=5\) | \(107+48+7+2\) | \(363+214+17+2\) | \(1551,2553,4803,14487\) |
 
 Thus this different route uses 580 true trigger parameter groups and 2318 bounded initial-segment signs. It is structured finite, with no reuse of its deleted-\(X\) reserve across different original words. For \(m=3\) apply the actual strict \(ba\)-minority **after** summing all words: \(2L+3\delta(ba)>0\) and \(\delta(ba)<0\) give \(L>0\). For \(m=5\) no minority input is needed. This separate selector does not bear on the paper reduction of \(\mathcal F\) or make any source-grade change.
+
+## The \(R,Y,T,S\) reference: common omissions and genuine exterior mixing
+
+This concerns the already covered \(R,Y,T,S\) original projection, not the \(Y\)-first grades or the independent \(Y\)-first selector. Use the physical ideal \(H=(a,b,u,v,Y,R,T,S)\) with masks \((0,0,1,1,m,7,7,7)\), \(m=3,5\). For cid123 the six original aliases are \(r7,8,10,11,13,14\), represented by the literal \(01235467\); the real original directions \(YR,TY,ST\) are fixed before inspecting the poset. An assertion that \(ST\) is **necessary among head inverses** below means it is the only one of the fifteen genuine inverse comparisons with nonnegative centered score, not a statement about possible outside comparisons. No new key or grade is implied.
+
+Let \(O=P\setminus H\) and \(M=O\setminus(U(T)\cup U(S))\). This is a real lower ideal of \(O\); for any full actual exterior word \(E\), the initial names preceding its first \(T\)- or \(S\)-successor lie in \(M\), and every real \(M\)-word can be extended as the initial block. Thus \(\max_E\min(h_T,h_S)=|M|\). Each of \(T,S\) already misses four genuine head names, so if \(|M|=5\), their entire exterior omission sets are exactly \(M\), giving actual common successors as well as common predecessors. They are then genuine twins, \(h_T=h_S\) for every \(E\), and the original comparison \(ST\) has probability exactly \(1/2\).
+
+### One fewer omission: structured finite fixed price
+
+For \(|M|\le4\) the same legal price for both heads is
+\(G=4\delta(YR)+2\delta(TY)+2\delta(SY)+\delta(Rv)+\delta(ub)\).
+Its complete true-\(E\) minimum is 54/231 for \(m=3/5\), respectively, with no conditional or whole-law minority needed. The true width-five entrance, from \(\{v,Y,R,T,S\}\) and idealhood, forces \(\min(h_v,h_Y,h_R,h_T,h_S)=0\); it does not require exhausting \(K_v\).
+
+Fix an actual \(E\); use \(y=h_Y,\ t=\min(h_T,h_S),s=\max(h_T,h_S)\). The score has equal weights for \(TY,SY\), so this numerical ordering does not permute the fixed reference. Delete only \(T,S\) for the count, holding the true order \(\pi\) of \(a,b,u,v,Y,R\) and their actual exterior gaps \(g_i\). Let \(D\) be the last of \(a,b,u\) in \(\pi\). For \(h=t,s\) the number of true allowed holes is
+\[
+ A(h)=h-g_D+\#\{i:\operatorname{pos}_\pi(i)\ge\operatorname{pos}_\pi(D),\ g_i\le h\}.
+\]
+Write \(A=A(t),B=A(s),C=(g_Y-g_D+\operatorname{pos}_\pi(Y)-\operatorname{pos}_\pi(D))_+\). Then \(Z_0=A(B+1),\ N_0(TY)=\min(A,C)(B+1)\) and \(N_0(SY)=\min(B,C)A+\min(A,C)\); the last summand includes the other actual order in a shared hole. With \(d_{ij}=3[i\prec_\pi j]-1\), that skeleton contributes \((4d_{YR}+d_{Rv}+d_{ub}-4)Z_0+6(N_0(TY)+N_0(SY))\).
+
+For a fixed actual \(R\)-gap \(i\), sum the skeleton formula over \(g_Y=0,\ldots,y\) and true bare \(\pi\) compatible with its gaps, calling the result \(D_{jk\ell}\) when \(g_b=j,g_u=k,g_v=\ell\). The baseline \(D_{000}\) is always present; the lower coefficient is \(D_{000}+\sum_{(j,k,\ell)\ne(0,0,0)}\min(0,D_{jk\ell})\). Each optional gap triple is either fully valid in its own grouped sum or excluded by the actual individual cutoffs. For the bound use \(0\le j,k\le\min(i,t)\), also \(j\le y\) at \(m=3\), \(k\le y\) at \(m=5\); let \(\ell=0\) if \(iyt>0\) by the true first gate and otherwise let \(0\le\ell\le3\). Reconstruct by looping \(y=0,\ldots,4,\ t=0,\ldots,4,\ s=t,\ldots,5,\ i=0,\ldots,5\), and sum the actual available \(R\)-groups. This is explicitly a **structured finite** kernel: 100 common triples, 600 lower-sum checks per head; each has 3,869 internal gap triples, with 27/59 negative ones, respectively. First-hole minima 54/231 occur at \((y,i,t,s)=(2,0,4,5)\), later minima 968/984. The complete common tail \((47,303,831,1855,3967)\) gives \(G=54/231\) for the respective heads. Change the last support to 3903, removing one true wait for \(T\): \(|M|=5\) and \(G=-1114/-906\). These are whole true-poset controls, not contradictions on the signed domain.
+
+With \(m=3\), if all other fourteen inverses are strictly negative, this forces \(|M|=5\). Write \(d=|M\setminus U(Y)|\) and \(k=\min_{A\in M\cap U(Y)}|D(A)\cap O|\). In the true \(E\) with both twin cutoffs 5 the first five outsiders are \(M\). Their possible \(Y\)-cutoffs are exactly the integers in \([k,d]\): take a minimizing \(A\); all its exterior predecessors miss \(Y\) by minimality, and its complete predecessor set can be extended within the neutral ideal to every size \(k,\ldots,d\) before emitting \(A\). In the other direction a first \(Y\)-successor needs all its earlier exterior predecessors and can have at most \(d\) neutral names before it. In particular \(2,3\) both occur iff \(k\le2,d\ge3\).
+
+That simultaneous occurrence is **necessary** in this broader scope. If \(d\le2\) use \(5\delta(YR)+3\delta(TY)+\delta(Rv)\) and when the equal twin cutoff \(t=5\) use \(y\le2\). Its held-skeleton formula is \((5d_{YR}+d_{Rv}-3)Z_0+9N_0(TY)\). If \(k\ge3\), every exterior has \(y\ge\min(3,t)\), by the first actual \(Y\)-successor in \(M\) when \(y<t\); use \(\delta(YR)+4\delta(TY)\), formula \((d_{YR}-4)Z_0+12N_0(TY)\). The same \(D_{000}\)-plus-negative-parts method on \((y,t,t,i)\) gives respectively 28/18 cutoff pairs, **168/108** checks, 1,304/799 internal gap triples, 18/80 negative ones, and minimum first/later lower sums \(228/1203\) and \(340/364\). Both prices contradict the assumed strictly negative constituent comparisons. This is a second structured finite argument, not a paper iff in the broad scope. On the \(m=3\) head, the tail \((47,303,831,815,2879)\) gives \(Z=15924,N(ba)=4836\), with \(ST=7962\) the sole positive centered inverse. Adding only the true edge from exterior 3 to 5 (last mask 3903) keeps the two cutoff levels but changes their exterior-word ratio from \(1:2\) to \(1:1\) and gives \(\delta(YR)=112,\delta(TY)=-461\). Thus the existence of the two levels does not replace their real multiplicities.
+
+
+### Two mobile last names: original-law joint moment
+
+Now fix the \(m=3\) head. In the following narrower domain, the common omission ideal has five genuine names \(M=I\cup\{x,y\}\), with the three neutral names in \(I=M\setminus U(Y)\) and the two other names \(x,y\) genuine \(Y\)-successors. Let \(N=O\setminus M\). Every member of \(N\) must really wait for **all of \(H\) and all of \(I\)**. It need not wait for both \(x,y\). In the first junction take the physical \(M\) masks \((47,47,303,831,1343)\) after \(H\) (first three are \(I\), last two are \(x,y\) respectively). In a uniform actual \(N\)-word let \(p_x,p_y\) be the numbers of legal late positions for the two names, up to their first true successor (these exclude the before-\(N\) position). Define
+\[
+ \mu_x=\mathbb E p_x,\quad \mu_y=\mathbb E p_y,\quad
+ \Gamma=\mathbb E(p_xp_y+\min(p_x,p_y)).
+\]
+The addition \(\min\) is the number of genuine common holes, in each of which both orders of the two actual incomparable names must be counted. These are moments of true \(N\)-orders, not assumed independent.
+
+In the following five true head recoveries all five other head names \(a,b,u,v,R\) are before the first exterior. There are eleven real orders of those five; restore \(Y\) after \(a,b\), and restore \(T,S\) after \(a,b,u\). If their common actual window contains \(D\) holes of which \(K\) precede \(Y\), their count is \(D(D+1)\) and their \(TY\) hit count is \(K(D+1)\). This gives the following bare integer values \(F_{h,t}\) when \(h=h_Y\), \(t=h_T=h_S\):
+ 
+| \((h,t)\) | \(Z\) | \(N(ba)\) | \(\delta(YR)\) | \(\delta(TY)\) |
+|---|---:|---:|---:|---:|
+| \((2,5)\) | 4708 | 1444 | 506 | −658 |
+| \((3,5)\) | 5608 | 1696 | −394 | 197 |
+| \((2,4)\) | 3714 | 1140 | 372 | −84 |
+| \((3,4)\) | 4426 | 1340 | −340 | 776 |
+| \((3,3)\) | 3384 | 1026 | −288 | 1215 |
+
+There are three genuine \(I\)-orders. In two, \(x\) can come before the last neutral name, and in one, \(y\) can; they cannot both do so because their two sets of neutral ancestors together contain all of \(I\). Thus, for **any** original count or centered score \(F\), the four disjoint cases (both before \(N\), only \(x\) late, only \(y\) late, both late) give
+\[
+ \frac{F(P)}{e(N)}
+ =3F_{2,5}+6F_{3,5}
+ +\mu_x(F_{2,4}+3F_{3,4})
+ +\mu_y(2F_{2,4}+3F_{3,4})
+ +3\Gamma F_{3,3}.
+\]
+Each term first counts the genuine integer completions over fixed actual \(N\)-words. In particular \(Z/e(N)=47772+16992\mu_x+20706\mu_y+10152\Gamma\), and
+\[
+ \frac{\delta(TY)}{e(N)}=-792+2244\mu_x+2160\mu_y+3645\Gamma,\qquad
+ \frac{\delta(YR)}{e(N)}=-846-648\mu_x-276\mu_y-864\Gamma .
+\]
+The same five small prefix recoveries give all coefficients strictly negative for the other competitors except \(TY,SY,ST\): on the basis \(1,\mu_x,\mu_y,\Gamma\), the respective rows are \(ba=(-4248,-1512,-1806,-918)\), \(ub=(-2088,-672,-882,-324)\), \(vb=(-19044,-6912,-8484,-4212)\), \(vu=(-3924,-1704,-2100,-1242)\), \(Rv=(-2574,-744,-882,-324)\), \(Yu=(-32436,-11784,-14196,-7290)\), \(Yv=(-15102,-5520,-6366,-3564)\), \(Tv,Sv=(-30114,-9855,-11967,-5238)\), and \(TR,SR=(-22149,-6675,-8082,-3078)\). The twins give \(\delta(TY)=\delta(SY)\), \(\delta(ST)=Z/2\).
+
+Let \(J\) consist of \(N\)-names waiting for neither \(x\) nor \(y\). If it is nonempty, choose one actual minimal element of this true lower ideal. It is minimal in \(N\), already misses \(x,y\), and moving it to the front of a genuine \(N\)-word has at most eight inverse positions by D9. With probability at least \(1/8\) this name is first, so \(\mu_x,\mu_y\ge1/8,\Gamma\ge1/4\). The \(TY\) formula then gives at least \(2679/4>0\). If \(J\) is empty, at least one of \(p_x,p_y\) is zero in every true \(N\)-word, hence \(\Gamma=0\). On this fixed \(I\) geometry, \(ST\) is the only nonnegative head inverse iff \(J=\varnothing\) and \(2244\mu_x+2160\mu_y<792\); at equality the two other inverses \(TY,SY\) are also available.
+
+**Same marginals, different genuine sign.** On the common thirteen-mask \(H,I,x,y\) head above append either \((6143,4095,8191,40959,106495,237567)\) or \((2047,8191,24575,57343,122879,253951)\). Both are true width-five D9 and have \(K_v=H\). Their true \(N\)-word multiplicities for \((p_x,p_y)\) are \(20,5,5\) at \((0,0),(1,0),(0,1)\), or \(5,1\) at \((0,0),(1,1)\). Both have marginals \(1/6,1/6\), but \(\Gamma=0,1/3\). The complete \((Z,N(ba),\delta(YR),\delta(TY))\) are respectively \((1621650,492540,-30000,-1740)\), \((344634,104664,-7728,6942)\). These counts keep the genuine equal-hole orders. Therefore separate first moments cannot replace the joint one.
+
+**Other three-neutral shapes and the exact hypothesis.** Retain the requirement that every \(N\)-name waits for all of \(H\) and \(I\), and allow general two-name \(Y\)-successor releases on a three-point neutral ideal, with each waiting for at least two of its neutral names. Let \(\alpha,\beta\) be probabilities over true uniform \(I\)-words that \(x,y\) respectively are released before the final neutral name, and \(\gamma\) their joint probability. Put \(k_*=\alpha+\beta+2\gamma\). The same true counts give
+\[
+\begin{split}
+ A:=\delta(YR)/(e(I)e(N))={}&506k_*-788+(372\beta-340)\mu_x+(372\alpha-340)\mu_y-288\Gamma,\\
+ B:=\delta(TY)/(e(I)e(N))={}&394-658k_*+(776-84\beta)\mu_x+(776-84\alpha)\mu_y+1215\Gamma.
+\end{split}
+\]
+If \(J\ne\varnothing\) and the two neutral ancestor sets differ, or one is all \(I\), then \(k_*\le1\) and the same \((1/8,1/8,1/4)\) floors give \(B\ge851/4\). If the sets are the same two labels, \(\alpha=\beta=\gamma=d\in\{1/3,1/2,2/3,1\}\), the probability that the omitted neutral point is truly last. At \(d=1/3\) one gets \(B\ge89/12\). For \(d\ge1/2\) the fixed combination
+\(21A+5B=29344d-14578+(7392d-3260)(\mu_x+\mu_y)+27\Gamma\)
+is at least 94. Hence the general assertion here is \(J\ne\varnothing\Rightarrow\max(\delta(YR),\delta(TY))>0\), not that the first geometry's coefficients stay fixed as \(I\) changes.
+
+Being above \(I\) is necessary. On \(H\) followed by \((47,303,47,831,831)\), take the genuine tail \((8191,16383,32767,65535,131071,262143,524287,2047)\). Decrease just its first mask from 8191 to 7167, removing the actual edge from neutral point 10 to the first tail chain name. Both 21-point posets are true width-five D9, \(K_v=H\), and have strict \(b\)-minority, identical \(I\)-shapes, actual \(N\)-orders and the same two marginals and \(\Gamma\). The complete \((Z,N(ba),\delta(YR),\delta(TY))\) goes from \((474128,144092,-5744,178)\) to \((526124,160052,-536,-998)\). The one change introduces exactly 14 real exterior words, all at \((h_Y,h_T,h_S)=(2,4,4)\): the two early orders of \(x,y\) and seven legal later slots of the independent common tail point. Their real increment to \(TY\) is \(14(-84)=-1176\); the weak example has only \(ST\) as a nonnegative head inverse. This identifies a genuine order relation not represented by the two edge moments or their common-hole correction. It neither obstructs actual balance nor changes a source grade.
