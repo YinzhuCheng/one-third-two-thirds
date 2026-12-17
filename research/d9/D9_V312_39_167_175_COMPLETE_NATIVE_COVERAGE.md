@@ -92,3 +92,62 @@ For support 39 use the fixed \(Q+4B_E\), \(B_E=\delta_E(ba)\). If \(X\) is not f
 Assume **only now** the whole original law has \(\delta_P(ba)<0\). There must be an exterior \(Y>d\) missing \(c\). If not, every non-\(X\) exterior waits for \(c\); for \(X\) first the \(C=1\) formula gives \(B_E\ge1+3D\), and otherwise \(c\) is early and all applicable prefix shares of \(B_E\) are nonnegative (the extra early-\(c\) row 167 has zero). Choose one fixed true minimal such \(Y\) in \(P\); its only possible exterior predecessor is \(X\), by minimality and the unique missing-support condition. On any negative exterior word move that same \(Y\) to slot three: the second exterior already waits for \(c,v,W\), so all three unit cutoffs stay at 1 while \(D=2\), giving corrected score 100. The original \(Y\)-position is at least 7 and at most 10: \(Y\parallel c\) and every earlier exterior other than the possible predecessor \(X\) is incomparable with \(Y\). Recovering by the actual \(Y\) slot gives at most four inverse words per donor. The donor is outside the debt case and \(100-4\cdot20>0\). Sum in the full original law before using \(\delta_P(ba)<0\) to obtain \(Q_P>0\); no conditional minority is assumed.
 
 True width-four D9 controls show the boundary. With tails \((39,383,895,1919)\), \((47,495,1007)\), and \((47,303)\), respectively, the tuples \((N,\delta(ba),Q,J)\) are \((1226,13,-12,296)\), \((760,-40,132,-68)\), and \((1260,-45,-27,-225)\). They separate removal of the whole-law minority in support 39, attempted extension of \(J\) to a single missing point, and attempted extension of either price to two missing points. None changes an original key or the status of the existing receipt.
+
+## True ninth 79/111: two missing supports and a three-price repair
+
+This is a paper mechanism for the original marked eight-point ideal \((a,b,u,v,c,R,W,d)\) above, **not another native admission**. Retain the original D9 entrance with true ninth support 79 or 111 in complete canonical \(K_c\). Let \(M\) be the actual outside points above neither \(c\) nor \(d\). It is a lower ideal among the exterior labels and is **nonempty**: the displayed actual ninth label is in \(M\). An exterior-minimal member has all of its true predecessors in the eight marks. A minimal violation of waiting for \(W\) would have full mask at most 47 and would preempt either ninth gate. On the 111 entrance a minimal violation of waiting for \(R\) similarly has mask at most 79 and preempts 111. Thus all members of \(M\) actually wait for \(W\), and on 111 they also wait for \(R\). This does not assume that all members have no external ancestors.
+
+Write \(A=\delta(cR)\), \(B=\delta(dc)\), \(H_W=\delta(Wc)\), \(Q_\alpha=\alpha A+B\), \(K=3A+B+H_W\). Then on true 111 with at most two leaks \(Q_3\ge34\) on each complete real exterior word, and the exact common whole-law range for nonnegativity is \([521/190,121/29]\), with strict positivity for precisely its interior. The three-term price \(K\) is strictly positive on the **whole** original law for both ninth supports, even when there are three leaks. Neither conclusion needs a strict \(b\)-minority. A conditional negative group for \(K\) is possible.
+
+### Fixed-word counts and the two-leak interval
+
+Fix a complete exterior word \(E\); subscripts on scores will be suppressed. Use \(C=h_c,\ D=h_d,\ x=h_v,\ w=h_W\), actual lengths before the first true successor (or the terminal cut). The true D9 budgets are \(C\le3,\ D\le6,\ x\le4,\ x\le w\le6\). If a leak is first and \(R\) is already early, the other early marks include \(a,b,u,v,W\). Put \(n=CD+\min(C,D)\), \(k=\sum_{i=1}^C\min(i,D)\). The four early/late choices for \(c,d\), using both actual same-hole orders, give
+\[
+ \begin{aligned}
+ Z&=186+87D+33C+19n,& A&=72+75D-33C-19n,\\
+ B&=-36-87D+66C+19(3k-n),& H_W&=-6-6D+66C+38n .
+ \end{aligned}
+\]
+For checking the interval put \(L_*=521A+190B,\ U_*=121A+29B\). In the first-leak double-support case \(\min(C,D)\le2\): the initial segment before either \(c,d\) is required consists solely of leaks. If \(D\le C\), use \(n=(C+1)D,\ k=CD-\binom D2\). The three desired expressions are
+\[
+ \begin{aligned}
+ Q_3&=180-33C+(62-19C)D-57\binom D2,\\
+ L_*&=30672-4653C+(9036-2679C)D-10830\binom D2,\\
+ U_*&=7668-2079C+(3702-1197C)D-1653\binom D2 .
+ \end{aligned}
+\]
+They decrease with \(C\), so \(C=3\) and \(D=1,2\) give lower bounds 34, 7881 and 0, respectively. If \(D\ge C\) then \(C=1,2\). Substitution gives \((Q_3,L_*,U_*)=(128+62D,23340+9036D,4392+3702D)\) for \(C=1\), and \((133-14D,26838-4473D,2769+852D)\) for \(C=2\); the bounds follow from \(D\le6\). For \(K\) with no two-leak restriction, \(D\le C\) instead gives \(K=174+33C+(94+19C)D-57\binom D2\), increasing in \(C\). At \(C=D\) this is a concave quadratic in \(D\in[1,3]\), hence at least 320. For \(D\ge C\) use \(K=174-5C+(132-38C)D+57\binom{C+1}2\), increasing in \(D\); reduce to \(D=C\) again. These algebraic inequalities replace a multirow numeric check.
+
+If the first actual point waits for \(c\), \(c\) is early. Late \(R\) gives \(c\prec R\prec d\) and hence \(Q_\alpha=2\alpha-1,\ K\ge4\) per word. Early \(R\) leaves only the following true bare prefix moments, in order \((N,A,B,H_W)\): \(55:(9,9,-9,-9)\), \(63:(40,38,-40,-40)\), \(127:(87,75,-87,-6)\), \(183:(12,6,-3,-12)\), \(191:(66,30,-15,-66)\), \(255:(186,72,-36,-6)\). Each has positive \(Q_2,Q_3,Q_{121/29},K\); all early is always available and already gives \(Q_3=180\).
+
+If instead the first point waits for \(d\), hold \(D=0\) and the true early \(a,b,u,R,d\). Let \(N=xw-\binom x2,\ p_j=\min(j,x)\). The complete restored counts for the late \(c,W\) groups, including possible late \(v\), are
+\[
+ T=14(Cw+\min(C,w))+3\left(CN+\sum_{j=1}^{\min(C,w)}p_j+
+                    \sum_{i=1}^{\min(C,x)}(w-i+1)\right),\qquad
+ T_+=\sum_{j=1}^{\min(C,w)}(C-j+1)(14+3p_j).
+\]
+The two added sums in \(T\) insert \(c\) at the real \(W\)- or \(v\)-hole, and \(T_+\) counts \(W\prec c\). This keeps the allowed orders when all three share a hole. It gives
+\[
+ A=72+30w+6N-33C-T,\quad B=-36-15w-3N+66C+2T,\quad
+ H_W=-6-66w-12N+66C+3T_+-T .
+\]
+In particular \(Q_2=108+45w+9N>0\). Using the true bound \(T\le14(C+1)w+3(C+2)N\) gives \(Q_3\ge81+19w\). Thus the lower endpoint follows by interpolation between \(Q_2\) and \(Q_3\) in this case. For \(U_*=7668+3195w+639N-63(33C+T)\), if \(C\le2\), the same bound and \(N\le4w\) give \(U_*\ge3510+81w>0\).
+
+If \(C=3\) in the \(d\)-first case, \(c\)'s exterior incomparability allowance is exhausted by the first three exterior names, so all leaks are in those names. The actual existence of a leak, all of which wait for \(W\), gives \(w\le2\). Then \(T=56w+15N\) and
+\[
+ U_*=1431-333w-306N,\qquad
+ K=273+65w-42\binom{w+1}2-9\sum_{j=1}^w(j-1)p_j .
+\]
+There is only one upper-end debt: \(x=w=2\), giving \(U_*=-153\). Here the third exterior is the unique leak \(X\), and it is truly exterior-minimal because the first two points do not wait for \(W\) and hence cannot precede \(X\) in the poset. Move \(X\) to the second real exterior position, keeping the complete rest of the word. The same \(C=3,D=0\) and \(x=w=1\) give \(U_*=792\) with a unique reverse and a donor disjoint from debt. This proves the upper endpoint in the whole law, not in every exterior order.
+
+Sharpness uses actual full tails after the eight marks: \((111,111,895,1919,3967,8063)\) has \(Z=2080\), \(A=380,B=-1042\); \((111,111,1007)\) has \(Z=1222\), \(A=-58,B=242\). Both are width four and D9; the second attains \(Q_3=34\) on its two actual exterior words. They pin the two interval ends, while positivity at \(3\) gives strict positivity throughout the interior by interpolation. The true third-leak tail \((111,111,367,1919)\) has \(Z=2754,\ A=-36,B=-387,\ K=1719\), so no nonzero nonnegative two-term combination is universal after that extension.
+
+### Both ninth supports: one fixed three-price sum
+
+When an actual leak is first and \(R\) is early the first formulas already give \(K>0\). In the 79 entrance \(R\) may be late. Fix its and \(d\)'s actual holes and order; with \(a,b,u,v,W\) early, the prefix with \(c\) also early has \(K=136\) (bare ideal 95). With \(c\) late, ideal 79 has eight bare words with scores \(9[c\prec R]+3[d\prec c]-2\ge-2\). Its true \(c\)-restorations number at most \(C+2\le5\), including the extra holes split by actual \(R,d\), so the group keeps at least 56. The \(c\)-first case above remains positive.
+
+The only remaining potential debt is \(d\)-first. Here \(K=174+9w+3N+33C+3T_+-2T\); for \(C=3\) the closed expression above gives at least 259 for \(w\le2\). For \(C=1,w\ge1\) substitution gives \(221-19w-3N+(3-6w)[x\ge1]\ge20\), using \(N\le4w-6\) when \(w\ge4\) and the stronger small-\(w\) bounds \(N\le w(w+1)/2\) otherwise. For \(C=2,w\ge2\) the result is \(310-47w-9N+(15-6w)[x\ge1]+(9-6w)[x\ge2]\). At \(w=2,3\) use \(N\le w(w+1)/2\); at \(w\ge4\) it is bounded below by \(388-95w\). The excluded \(w=0,1\) are nonnegative directly from \(T,T_+\) (for \(C=2\), \(240\) at 0, and \(249,246\) at 1). Thus a negative group has \(C=2,D=0,w=5\) or 6; its debt is at most 87 or 182, respectively.
+
+In any such negative group the first two exterior labels miss \(c,W\) and so are not leaks; they both really wait for \(d\). Since \(c\) can miss at most three exterior labels, there is a **unique** leak \(X\), necessarily exterior-minimal. Fix the complete word with this one actual \(X\) erased. In a negative recovery its position after \(j\) exterior names has \(j\ge5\); it is also at most 7 because \(X\parallel c,d\), and all pre-\(X\) exterior labels are incomparable with the genuinely minimal \(X\). At \(j=5\) at most 87 can be owed (the first \(W\) successor is then precisely \(X\)), and at \(j=6,7\) at most 182 each. The genuine initial interval of recovery holes includes \(j=1,2\); each restores \(C=3,D=0,w\le2\) without changing the actual remaining order, giving at least 259. The two donors thus pay all \(451\) possible debt, leaving \(518-451=67>0\). Removing the same unique true \(X\) recovers the grouping, so different payment groups and other nonnegative contributions are not reused.
+
+A true conditional failure is exhibited by the full tail \((111,167,679,1727,3775,7871)\). It has \(Z=3928,\ N(ba)=1308\), and hit counts \(N(cR),N(dc),N(Wc)=(1200,2046,1262)\). The six genuine positions for its unique actual leak score \(424,296,259,112,35,-42\) on their full restored groups, total 1084. The \(-42\) is an exterior-word group, not a whole-law score or a single extension. A separate width-four D9 boundary with actual ninth 47 has full exterior tail \((47,303,959,1983,4031,8127)\). Its counts \((Z,N(ba),N(cR),N(dc),N(Wc))=(2220,725,750,735,468)\) yield \(K=-741\). Thus the true \(W\)-support requirement cannot be discarded wholesale. The previously handled native keys in this family are not counted again. This mechanism does not change a grade, denominator, old source receipt, or proof dependence of a different native key.
