@@ -882,3 +882,77 @@ The following are complete true models with the indicated head. The chains at bo
 |7|same tail as preceding|\(7170,2130,2670,990\)|\((840,-4200)\)|
 
 The last two models verify a genuine stopping line for dropping \(v<G\) while **retaining \(b<G\)**. The 15→7 change restores exactly 2940 additional words, all \(G\prec v\), with no \(vu\) hit: for each actual hole \(i=0,\ldots,4\) of \(v\), and \(j\le i\) of \(G\) (use \(G\prec v\) when tied), there are \(3(7\cdot8+7)+7=196\) words and 70 hits of \(ub\). Each pair gives \((\Delta U,\Delta V)=(14,-196)\), so the net change in \(4U+V\) is \(-2100\), from \(1260\) to \(-840\). This does not contradict the 5-head, whose second D5 donor is absent in the 7-head. No directory key, grade, or retirement of other certificates is claimed.
+
+## Comparable roofs 39, 47, 55, 63: two comparisons on the actual exterior
+
+Use true order of head labels \((a,b,u,v,F,C,G)\), complete masks \((0,0,1,1,5,7,g)\) with \(g\in\{39,47,55,63\}\). Thus \(C<G\) in all four, and the additional \(v<G\) and \(F<G\) relations are read from the actual \(g\), not inferred from the projected word. Assume **D9 and that every actual exterior point is above \(a\) and truly waits at least one of \(u,v\)**. This is global, not a condition tested only on the chosen exterior order. Fix any complete genuine exterior word \(E\), write \(U_E=\delta_E(ub),V_E=\delta_E(vu)\), and define \(n\) once in the full poset to count actual exterior points missing \(u\). The independently reviewed paper conclusions are:
+\[
+\begin{array}{c|l}
+39&\lambda U_E+V_E>0\text{ universally exactly for }5<\lambda<1020/203\\
+47&9U_E+2V_E>0\\
+55,63&9U_E+2V_E>0\ (n\le2);\quad 4U_E+V_E>0\ (n\ge3).
+\end{array}
+\]
+The price is never changed between actual exterior orders of a given 55/63 poset. No width or strict-minority condition is used. These are mathematical domains, not new source rows.
+
+### Fixed true holes with \(C<G\)
+
+Write \((f,c,\ell,d)=(1+h_F,1+h_C,1+h_G,1+h_v)\), \(z=h_u\). The corresponding caps are \((6,8,8,5),(6,8,9,6),(7,8,9,5),(7,8,10,6)\). The true relations give \(c\le\ell,\ z<\min(f,c)\), \(z>0\Rightarrow d=1\); when present \(F<G\) gives \(f\le\ell\), and \(v<G\) gives \(d\le\ell\).
+
+Late \(b\) can be discarded with positive total in each group fixing all real labels except \(u\). If there is no lawful \(b\prec u\), every word gives at least \(2\lambda-1\), where \(4\le\lambda\le1020/203\). Otherwise \(v\) is truly early and the three marked roofs follow \(b\) in these restores. The three real \(u\prec b\) positions (both sides of \(v\) in the opening hole and the slot just before \(b\)) pay for at most six later \(u\)'s before the first roof; the individual later words contribute \(2-\lambda\). The lower bound is \(3(2\lambda-1)+6(2-\lambda)=9\). The ordinary global gate rules out a late \(v\) coexisting with this late \(u\); these counted restores are genuine.
+
+Place \(C,G\) in actual holes \(0\le i<c,\ i\le j<\ell\), preserving the one true same-hole order \(C\prec G\). Use \(p_a=a+[i<a]+[j<a]\), \(q_a=\min(a,j+1)+[i<a]\), where \(q_a\) requires the new label before \(G\), and \(a\) in these formulas is a length. The pairs \((m,s)\) of true \(F,v\) slots before inserting \(F\) are respectively \((p_f,p_d),(p_f,q_d),(q_f,p_d),(q_f,q_d)\). Inserting \(F\) creates an extra \(v\) slot in exactly \(\min(m,s)\) cases. The eight actual early orders have centers \((1,4)\), and each further \(v\) position contributes \(-3\) summed over the three early orders. If \(F\) is the first marked label in the opening hole, the extra true prefix \(a,u,F,b\) realizes \(s'+2\) actual \(v\) positions with \(s'=s+1\), exactly one \(vu\) hit and all \(ub\) hits. Hence its extra contribution is \(6\lambda+(2\lambda-1)s\); no such extra is inferred from a later \(F\). In sum, with \(k=\min(i,z)\), the exact early-\(b\) score for these holes is
+\[
+ D_\lambda(m,s)-3(\lambda-2)\left(km-\binom{k+1}{2}\right),
+ \quad
+ D_\lambda=(\lambda+7-3s)m-3\min(m,s)+6\lambda+(2\lambda-1)s .
+\]
+Indeed a late \(u\) in the \(h\)-th hole deletes the first \(h\) available \(F\) positions, giving \(m-h\) actual restores. The global gate and the slot formulas preserve both splits when \(C,G\) share a hole.
+
+### Fixed endpoints, not a cutoff scan
+
+If \(z=0\), \(D_\lambda\) is affine in each variable on the two sides of \(m=s\), and the diagonal is a concave quadratic. Over a rectangle \(1\le m\le M,1\le s\le S\), check only four corners and \((\min(M,S),\min(M,S))\). For 39 this gives \(D^*_5(8,7)=0\), and \(\partial D_\lambda/\partial\lambda=m+6+2s>0\). For the others use the following true column bounds, with a factor of two for prices \(\lambda=9/2\):
+
+| head/price | \(M_j,S_j\) | one-dimensional lower bounds by \(j\) | full capped weighted sum |
+|---|---|---|---:|
+|47, \(9U+2V\)|\(M_j=8\) through 5 then 7, \(S_j=\min(j+2,7)\)|\(81,81,81,48,10,-28,-9,-9,-9\)|353|
+|63, \(9U+2V\)|\(M_j=\min(j+2,8),S_j=\min(j+2,7)\)|\(81,81,81,69,36,-9,-28,-28,-28,-28\)|20|
+|55, \(4U+V\), \(i\le4\)|\(M_j=\min(8,j+2)\), \(S_j=7\) before 5 then 6|\(36,34,21,8,-5,-1,-8,-8,-8\)|49|
+
+The first two rows use capped true column count \(\min(8,j+1)\); the third uses \(\min(5,j+1)\) and the separately discarded \(i\ge5\) rows are \(\ge D^*_4(8,5)=12\). Each column sign switches at most once from positive to negative, and the actual-to-capped column count ratio is nonincreasing. Thus taking any true initial truncation and multiplying by the actual column weights preserves strict positivity. For 63 with \(n\ge3\), the actual exterior sets missing \(u\) and missing **both** \(v,F\) are disjoint by the global gate, and both miss \(F\); the real external degree budget of \(F\) is six. Hence \(d\le4\) or \(f\le4\), giving \(s\le5\) or \(m\le5\). The corners \(D_4^*(8,5)=12,\ D_4^*(5,7)=8\) suffice.
+
+If \(z>0\) then \(d=1\). For \(i>0\) use
+\[
+ R_\lambda(m,k)=(\lambda+4)m+8\lambda-4-3(\lambda-2)\left(km-\binom{k+1}{2}\right).
+\]
+For \(i=0\) use \(R_{\lambda,0}(m)=(\lambda+1)m+10\lambda-8\), except for \(i=j=0\) in 39/55 where \(s=3\) and \(D_\lambda(m,3)>0\) is the actual form. The difference in \(k\) is \(-3(\lambda-2)(m-k-1)\); taking \(k=\min(i,f-1)\) is conservative. If \(n\le2\) in 55/63 then instead \(k\le2\), so \(R_{9/2}\ge5/2\) already. For other branches define the concave initial sum
+\[
+ B_\lambda(m,r)=R_{\lambda,0}(m)+\sum_{i=1}^{r-1}R_\lambda(m,i).
+\]
+For \(j<f\) the column is this function with \(m=f+2\) in 39/47 and \(m=j+2\) in 55/63. For \(j\ge f\), bound by the lesser of \(R_{\lambda,0}(f+1)\) and \(B_\lambda(f+1,f)+(8-f)\min(0,R_\lambda(f,f-1))\). Thus for \(f=1,\ldots,5\), the relevant \(B_\lambda(f+2,f)\) and latter \(j\ge f\) expressions at \(\lambda=4\) are respectively \((47,94,127,134,103)\), \((42,87,124,141,126)\); at \(\lambda=1020/203\) multiply by 203 to get \((12245,22618,27445,23042,5725)\), \((11022,21405,28084,27375,9858)\). Affinity or concavity in \(\lambda\) pays all intermediate values. For 55/63 with \(f=6,\lambda=4\) the saturated later bound is 39; \(f=7\) has true successive column bounds \(42,47,52,57,62,67,-48,-90,-90,-90\) (all initial sums positive). These columns use actual split holes, not a uniform shortening of a real order.
+
+For 39/47 \(f=6,c\ge2\) choose the lower concave endpoint 2 on \(j\ge1\); for \(c=1\) all columns are immediately positive. For \(1\le j<6\) use the minimum of \(B_\lambda(8,2),B_\lambda(8,j+1)\); for \(j\ge6\) take the lesser of \(B_\lambda(7,2)\) and \(B_\lambda(7,6)+(\min(8,j+1)-6)\min(0,R_\lambda(6,5))\). Including the actual zero column gives
+\[
+\begin{array}{c|l|r}
+&\text{successive column bounds}&\text{sum}\\ \hline
+39:\ 5U+V&72,135,126,72,-18,-135,-96,-141&15\\
+39:\ 1020U+203V&14716,27470,25528,14376,-4144,-28190,-20233,-29523&0\\
+47:\ 9U+2V&162,257,257,192,62,-113,-43,-102,-102&570 .
+\end{array}
+\]
+Every truncated proper initial sum is positive, and only the complete upper endpoint in 39 can be zero. At \(z=0\) the 39 upper endpoint is already strict, and at \(z>0\) its lower endpoint is strict. Interpolation proves strictness throughout the open interval. These fixed one-variable endpoint calculations, not a cutoff configuration grid, close the proof.
+
+### Real sharpness and genuine stops for a shared fixed price
+
+In the following complete true examples the order of the first seven physical labels is fixed as stated above. Original counts were checked independently by the real head/exterior ideal recurrence. All examples are D9.
+
+| head | appended complete masks | \(Z,N(ba),N(ub),N(vu)\) | \((U,V)\) |
+|---:|---|---|---|
+|39|\((39,167,423,935,2031)\)|\(1195,355,445,165\)|\((140,-700)\)|
+|39|\((11,139,395,907,1931,3999,8095)\)|\(3843,1050,1078,2301\)|\((-609,3060)\)|
+|47|first tail unchanged|\(775,220,295,165\)|\((110,-280)\)|
+|47|\((11,139,395,907,1931,3999,8095,16319)\)|\(4628,1265,1279,2825\)|\((-791,3847)\)|
+|63|\((7,135,391,903,1927,4015,8127,16319,32703)\)|\(8739,2572,3291,1261\)|\((1134,-4956)\)|
+|63|\((11,139,395,907,1931,3979,8095,16319,32703)\)|\(5390,1486,1410,3433\)|\((-1160,4909)\)|
+
+The first two 39-head examples hit the lower and upper endpoints, respectively. In the first tail removing just \(v<G\) goes **from the 47-head to the 39-head**: the 420 newly allowed words have \(G\prec v\) and increment \((N(ba),N(ub),N(vu))=(135,150,0)\). For each ordered true pair of \(G,v\) holes \(0\le j\le h\le4\) there are \(3\cdot9+1=28\) such real words (same-hole only \(G\prec v\)); the remaining roof \(F\) accounts for the nine slots and the one extra genuine prefix. The first 39 test and fourth table row give \(11(140,-700)+2(-791,3847)=(-42,-6)\), so a uniform nonzero nonnegative two-direction price cannot cover both. The two 63 tests have \(n=0,6\), respective selected scores \(294,269\), but center vectors sum to \((-26,-47)\), again forbidding a uniform two-direction nonnegative price. They do not refute existence of a balanced pair. No native grade or source binding has been assigned.
