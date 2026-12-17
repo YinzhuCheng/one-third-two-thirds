@@ -4,22 +4,24 @@
 
 本目录处理最大不可比度至多 9 的有限偏序。**宽度是容量与验收参数，不是证明目录。** 同一个真权恢复或符号守卫只在这里登记一次；各宽度是适用实例。一般的 1/3–2/3 猜想不在本目录的闭合声明内。
 
-- 按原键、原别名或证明机制定位当前证据：[现役原义务证据索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)。这里查适用范围与逐键验收凭据；下方宽度汇总和历史审计不能替代现役逐键核对。
-- 查已核的整宽证明等级或原键数量：[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)。
-- 查原入口、完整路径与局部结果如何去重（历史审计，不是现役口径）：[覆盖与依赖对照](D9_COVERAGE_AUDIT_C01_C05_RECONCILIATION_2026-12-10.md)。
-- 查某个证明可否迁移：从下面的机制节点进入。共享模板不是蕴含；每次要重新核对真实条件、权重与参考。
+**现役宽度账（总数和分母以各页最后一条验收为准）：** [宽四](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md) · [宽五](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。其他宽度和日期快照见[宽度对照](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)。
 
-## 已核进展 / Verified progress · 2026-12-14
+1. **已知原键：** 带上宽度、目录族、phase/mode 和原字，到[现役原义务证据索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)查完整别名、证明和接收。例：W4 `v_first` cid24/r12 是 phase 0/**mode 1**、原字 `0123546`，[不是同名的 mode 0](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L229)。
+2. **只有数学结构：** 从[机制地图（Notion）](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)或下方公开机制进入，先看真实假设与正反对照，再读冻结的 GitHub 证明段。例：[W5 G7 的旧 375 真晚窗](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0321e47c3d1dfb44aa5f5010a1830fffaea30634/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L4786-L4790)只有公开段落记录，没有逐窗坐标清单；不是现役等级或新依赖。
+3. **准备送审：** 注明整项还是子域、纸笔还是结构化有限、哪些检查仍承重，并列全体原别名；不能从缺收据或数学适用性推断现役等级。
+
+<details>
+<summary>2026-12-14 JST 历史验收快照（不是现役）</summary>
 
 | D9 宽度 | 纯纸笔 / Paper-only | 结构化有限 / Structured finite | 尚未完成审级核对 / Unclassified |
 |---|---:|---:|---:|
 | 4 | 51,331 / 52,234 (98.27124%) | 301 | 602 |
 | 5 | 128,740 / 129,695 (99.26366%) | 467 | 488 |
 
-分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。已核数字以[宽度验收账](D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。
+分母是冻结原目录中去重的规范证明义务，**不是**实际偏序的分布或一般猜想的完成百分比。D9 的纯纸笔闭合尚未宣布。本节是历史记录，现役数字只读页首两条活账。
 The denominators are deduplicated obligations in a fixed source catalogue, not proportions of all posets. A complete paper-only D9 closure is not yet claimed.
 
-**最近已验收：** 宽 5 [#23/r2 原加权三比较](D9_W5_NATIVE23_R2_CONCAVE_TRUE_GAP_PAPER.md)用真实末孔的离散凹性把 371 格有限核替换为两个解析端点。净增一个规范键、一个原别名。
+**当时最新验收：** 宽 5 [#23/r2 原加权三比较](D9_W5_NATIVE23_R2_CONCAVE_TRUE_GAP_PAPER.md)用真实末孔的离散凹性把 371 格有限核替换为两个解析端点。净增一个规范键、一个原别名。
 
 **此前已验收：** [C77 r8 的双根零隙](D9_C77_498_R8_CANONICAL_DOUBLE_ZERO_WINDOW_TRANSFER.md)替掉唯一宽四门并保留原评分，宽 5 新核一键一原别名。
 
@@ -33,6 +35,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 **此前已验收：** [V312 的统一八点定理](D9_V312_SINGLE_C_BLOCKER_TWO_D_SUPPORTED_EXCEPTIONS_PAPER.md#the-structural-hypothesis-only-needs-the-eight-mark-ideal)使两个真实前缀下的[同四条原参考](D9_V312_39_167_175_COMPLETE_NATIVE_COVERAGE.md)在宽 4 和宽 5 各从结构化有限转为纯纸笔。分母不变；这不是八份不同证明。以下证明地图列出具体适用条件和反控。
 
+</details>
 ## 外部结果的范围与一个真实原入口对照
 **本项目继续优先写自然语言数学证明。** 下面的形式化源码只读对照，借用真前沿、停止理想和计数接口，不用 Lean 重跑或新的存在性结论替代纸笔工作或原目录验收。
 
@@ -42,7 +45,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 **术语归属。** [Chiang Part III §2](https://zenodo.org/records/25130210/files/Chiang-Balanced-Pairs.pdf?download=1#page=22) 用 *frontier* 称剩余偏序的全体极小元，以 *predecessor masks* 编码 *partial record*；「截止向量」是本项目对固定真实余序后所得插位上界的称呼，不是 Chiang 的分组术语。旧文中的「掩码型」「截点」「允许隙」保留作查找入口；单个截点不是整个截止向量。
 
-**Chiang 如何绕开 cid769/r1 的一个真实难支。** 原目录只显示 Q10 等于 `(0,0,1,1,7,7,23,23,39,87)`，固定参考 `0123456789`、phase 0/mode 0。这里仅取真实续接增加共同屋顶 1015，存在可比 \(X_1<X_2\)、实际 \(C^*>z\)，且普通外点都在 \(X_2\) 后、其中两枚缺 \(z\) 的子域。1015 并非原键所强制。\(v\) 的九个不可比名额已用尽，假设全偏序无平衡对时，真实多数前四名是 \(a,b,u,v\)，第四步的完整前沿为 \(r,s,X_1\)，\(D(X_1)=\{a,b,v\}\)。按 \(X_1\) 先于两根、介于两根、晚于两根，分别直接命中 Chiang 的第四步 q0 记录 196、197，或进 core 根 0；最后一支在第五步命中按 \(X_1\) 与两枚真 D23 点排序的 q2/q0/q0 三条记录。四条 q0 只用真实退出质量、格不等式、等待项和比较因子积；唯一 q2 另用普通共同枢轴停止估计，不用该论文三竞争者的强常数表。依据 [Chiang Part III §§12–16 及源码](https://zenodo.org/records/25130210)，这是对这一真实子域的**另一路有限排除**，不产出指定平衡对、不证明本项目原评分，也不改原键审级。研究上因此可先找决定符号的真实前沿，再决定是否展开截止向量；原截止向量仍保留作计数和验收索引。
+**W4 cid769/r1：整项现役 P；以下 Chiang 子域不评级。** 查[整项现役原键收据](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L14)。 原目录只显示 Q10 等于 `(0,0,1,1,7,7,23,23,39,87)`，固定参考 `0123456789`、phase 0/mode 0。这里仅取真实续接增加共同屋顶 1015，存在可比 \(X_1<X_2\)、实际 \(C^*>z\)，且普通外点都在 \(X_2\) 后、其中两枚缺 \(z\) 的子域。1015 并非原键所强制。\(v\) 的九个不可比名额已用尽，假设全偏序无平衡对时，真实多数前四名是 \(a,b,u,v\)，第四步的完整前沿为 \(r,s,X_1\)，\(D(X_1)=\{a,b,v\}\)。按 \(X_1\) 先于两根、介于两根、晚于两根，分别直接命中 Chiang 的第四步 q0 记录 196、197，或进 core 根 0；最后一支在第五步命中按 \(X_1\) 与两枚真 D23 点排序的 q2/q0/q0 三条记录。四条 q0 只用真实退出质量、格不等式、等待项和比较因子积；唯一 q2 另用普通共同枢轴停止估计，不用该论文三竞争者的强常数表。依据 [Chiang Part III §§12–16 及源码](https://zenodo.org/records/25130210)，这是对这一真实子域的**另一路有限排除**，不产出指定平衡对、不证明本项目原评分，也不改原键审级。研究上因此可先找决定符号的真实前沿，再决定是否展开截止向量；原截止向量仍保留作计数和验收索引。
 
 **短后缀的反控。** Chiang Part IV §§6–7 的相邻理想耦合只控制两个条件后缀，不是未经条件化的原扩张律。真 cid360/r4 的相邻前缀都让固定比较的两名标签熬过下一步，但已核单步合并率 \(4404689/9489078\)，误差上界约 0.536，大于可用的 \(1/3\) 严格余量约 0.367。因而不能据此撤掉该原项的短窗核验；回到原律仍按真实前缀质量加权。
 
