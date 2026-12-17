@@ -1,6 +1,6 @@
 # V315 cid85/r5: the true first-c paper replacement for two roofs
 
-**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §§5–7 replace another **12 + 27 + 77 D9 projections**: **346/346** of the later intervals have paper replacements on D9. The original ten-degree \(t=6\) part is not replaced. The width-five normalized cid85/r2+r5 stays structured finite. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
+**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §§5–7 replace another **12 + 27 + 77 D9 projections**: **346/346** of the later intervals have paper replacements on D9. §8 gives a separate degree-ten endpoint proof at \(t=6\), not a D9 addition. The width-five normalized cid85/r2+r5 stays structured finite in the live ledger pending source-grade reconciliation. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
 
 ## 1. Original law, and the three distinct counts
 
@@ -264,7 +264,7 @@ In the following row strings the nine groups are in \((B,C)=(0,1),(1,1),(0,2),(1
 | 4 | 3 | all nine \(3{:}5\) |
 | 4 | 4 | all nine \(4{:}5\) |
 
-This gives \(14+11+9=34\) when \(h_R=3\), and \(14+11+9+9=43\) when \(h_R=4\). The new 77 **D9 projections** advance the later route \(269\to\mathbf{346/346}\) at \(t\le5\). The old ten-degree part \(t=6\) is **not** replaced, and there is no subtraction from historical V315's support flags. On the mathematical D9 domain the actual r5 score is now handled by the original-law paper subproofs; the normalized mixed ledger grade **does not change** here. Current aliases, references and grades still require a separate exact anti-join per width before any W4/W5 credit.
+This gives \(14+11+9=34\) when \(h_R=3\), and \(14+11+9+9=43\) when \(h_R=4\). The new 77 **D9 projections** advance the later route \(269\to\mathbf{346/346}\) at \(t\le5\). This section does not replace the ten-degree part \(t=6\); see §8 for the separate endpoint proof. There is no subtraction from historical V315's support flags. On the mathematical D9 domain the actual r5 score is now handled by the original-law paper subproofs; the normalized mixed ledger grade **does not change** here. Current aliases, references and grades still require a separate exact anti-join per width before any W4/W5 credit.
 
 ### Two genuinely different failures under a changed weight
 
@@ -274,3 +274,58 @@ All below use the unchanged head \((0,0,1,1,2,5,7,7)\). Here \(\delta(TS)=3N(T\p
 - **Weight 2:** the distinct tail \((9,265,795,1823,3903)\) is also true width five D9 and strict minority, with \((N,N(ba),Q)=(27674,7570,33719)\). In the same \(ab\) side, holes 3 and 4 each have 3584 genuine words, original scores 710 and 3860, and both have \(\delta(TS)=1792\). At weight 2 they give \(-1082,+2068\); now the other late hole **does** pay the first, with combined margin 986. These two examples disprove different versions of the altered-price claim, not the fixed original-price result. A separate true check with \(h_u=h_R=4\), tail \((9,265,777,1819,3967)\), gives whole tuple \((32390,8008,45473)\) and original \(ab/ba\) late scores \(5970/2420,4609/2680\).
 
 All calibrations were checked by direct original-word restoration. Neither this mechanism proof nor its true altered-price countercontrols change a formal width-ledger entry.
+
+## 8. Separate degree-ten endpoint: the sixth true \(T\)-hole
+
+Keep the same r5 score, true eight-point ideal and private chain from §1, width at most five and degree at most nine for all points other than \(T\). Here only \(T\) may have degree ten and its actual exterior cutoff is \(t=h_T=6\). This is **not another D9 projection**. The proof gives \(Q_E\ge328\) on each complete true exterior word and uses no strict \(b\)-minority assumption. Neither the \(T\)-cutoff nor this score identifies another original alias or canonical entrance.
+
+Write \((B,U,V,C,r,s)=(h_b,h_u,h_v,h_c,h_R,h_S)\). Then
+\[
+h_a=0,\qquad B\le C\le3,\quad V\le3,\quad U\le r\le4,\quad \max(B,U)\le s\le5.
+\]
+The first exterior label must wait for a point of the true antichain \(\{v,c,R,S,T\}\). Thus \(t=6\) implies \(\min(V,C,r,s)=0\). The four disjoint cutoff fields are \(C=0\); \(C>0,V=0\); \(C,V>0,r=0\) (so \(U=0\)); and \(C,V,r>0\) (so \(B=U=s=0\)).
+
+### Keep the sixth-hole debt in the same original sum
+
+On a fixed six-label skeleton \(a,b,u,v,c,R\) of the same actual exterior word, put \(\beta=3[c\prec v]+6[R\prec c]-8\). Let \(x_i,p_i\) be the total and pre-\(R\) true \(S\)-holes at cutoff \(i\), and \(y_j\) be the true \(T\)-holes at cutoff \(j\). For \(i\le5\le j\), the \(S\)-window is an initial segment of the \(T\)-window, with the same release. Formula (1), including the genuine same-hole orders, becomes
+\[
+F_j(i)=(y_j+1)(\beta x_i+6p_i)+9\binom{x_i+1}{2}.
+\]
+Adding \(T<e_6\) within this true exterior word keeps exactly the \(F_5(s)\) subfamily. Restoring the sixth hole adds one unsplit \(T\) slot after all other head points, whence \(F_6(s)-F_5(s)=\beta x_s+6p_s\). In particular all added words lose \(T\prec S\); the count of \(S\prec R\) is exactly \(p_s\), not \(x_s\). The same increment formula applies to a seventh hole when it exists. For \(d_i=x_i-x_{i-1}\), \(f_i=p_i-p_{i-1}\), the sixth-hole score has consecutive difference
+\[
+\Delta F_6(i)=(y_6+1)(\beta d_i+6f_i)
+              +9\left(d_i x_{i-1}+\binom{d_i+1}{2}\right).
+\]
+These are actual slot increments including all head splits. For a set \(W\) of actual skeletons in the same word, sum first, \(G_W(i)=\sum_W F_6(i)\). On the available interval \([\ell,L]\) use the single bound
+\[
+\mathcal L(W;\ell,L)=G_W(\ell)+\sum_{i=\ell+1}^{L}\min(0,G_W(i)-G_W(i-1)).
+\]
+Taking the negative part **after** summing each difference retains the payment between different true head orders. No other exterior word pays this debt.
+
+### Fixed head moments, not an endpoint scan
+
+Give \(b,u,v,c,R\) their actual holes, retain \(b<c,u<R\) within holes as well as between them, and insert \(a\) in zero before \(u,v\). The respective maximal lists of holes for \(a,b,u,v,c,R\) in the four fields are \((0,0,4,3,0,4),(0,3,4,0,3,4),(0,3,0,3,3,0),(0,0,0,3,3,4)\). This gives **440 / 701 / 216 / 674 fixed named head orders**. With \(\pi\) their position function and \(q=\max(\pi(b),\pi(u))\), the moments use \(x_i=(\pi(e_{i+1})-q)_+\) and \(p_i=(\min(\pi(e_{i+1}),\pi(R))-q)_+\). Use a virtual \(e_7\) at the end when the exterior word ends at \(e_6\).
+
+For \(X\in\{B,U,V,C\}\), let \(\widehat X=[X>0]\). The required reserve consists of orders with actual \((b,u,v,c)\) holes no larger than \((\widehat B,\widehat U,\widehat V,\widehat C)\), with the full actual \(R\)-initial segment \(0,\ldots,r\). Its lower endpoint is \(\max(\widehat B,\widehat U)\). The other orders are grouped by their actual \((b,u,v,c)\) holes, with the same full \(R\)-initial segment in each group. For each group take \(\ell=\max(\widehat B,\widehat U,b_{\rm hole},u_{\rm hole})\); subtract only the negative part of its bound. The true late cutoffs either include or exclude the whole group. Use \(L=5\) except in the last field, where \(L=0\).
+
+In each cell below record “required reserve, optional-group debit.” The columns in the left field are \((\widehat U,\widehat V)\), and in the right field \((\widehat B,\widehat U)\).
+
+| \(r\) | \(C=0\): 00 | 01 | 10 | 11 | \(C>0,V=0\): 00 | 10 | 01 | 11 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 0 | \(756,0\) | \(1480,0\) | — | — | \(1680,0\) | \(1845,-60\) | — | — |
+| 1 | \(652,0\) | \(2193,0\) | \(328,0\) | \(1926,-216\) | \(2492,0\) | \(2909,-30\) | \(2394,0\) | \(2268,-36\) |
+| 2 | \(1547,0\) | \(2761,0\) | \(1101,-303\) | \(3813,-465\) | \(2714,0\) | \(3605,0\) | \(2870,-846\) | \(2558,-1079\) |
+| 3 | \(1947,0\) | \(3293,0\) | \(2246,-534\) | \(5421,-534\) | \(2936,0\) | \(4301,0\) | \(3993,-2025\) | \(3824,-2778\) |
+| 4 | \(2275,0\) | \(3825,0\) | \(3014,-378\) | \(7029,-378\) | \(3158,0\) | \(4997,-3\) | \(4689,-2619\) | \(4477,-3816\) |
+
+In the third field, for \(\widehat B=0,1\), these figures are \((2710,0),(3826,-117)\). In the fourth field the totals for \(r=1,2,3,4\) are \(4587,5034,5481,5928\). For example in the first field \(V=0,r=1,\widehat U=1\), the starting reserve is 710 at \(s=1\), with differences \((-382,257,896,1535)\); this leaves 328. The tables and all actual original-count calibrations were independently reconstructed with named head placements; the fixed-moment argument replaces the cutoff sign scan under the stated \(T6\) hypotheses.
+
+**Units and scope.** Every one of the 346 intervals in the later replacement of §1 has a nonempty \(T6\) projection. In 36 mixed intervals it occurs only at \(s=0\): the same first-antichain requirement forces \(t=0\) on their \(s>0\) part. The four fields have \(280+561+132+36=1009\) admissible cutoff vectors at \(t=6\); these are not the fixed-head moment counts. The separate D9 projection count is still **346/346 at \(t\le5\)**. The historical V315 240 flags, the r2 source route, and the live mixed grade are not changed by this mathematical receipt.
+
+### Genuine original-law calibrations and the \(T7\) boundary
+
+All tails below consist of a true exterior chain; masks are complete absolute predecessor masks in the same eight-head coordinates.
+
+- **The 328 bound is attained in the wider per-word mathematical domain.** Tail \((27,319,895,1919,3967,8063)\) gives true width five, only \(T\) of degree ten, and \((N,N(ba),Q_E)=(3568,1266,328)\). It is not a strict \(b\)-minority model: \(3\cdot1266>3568\). No sharpness claim in that stricter domain follows.
+- **The same loss can recur at both new holes.** Start with tail \((9,287,831,1919,3967)\) and extend it to the seventh exterior point using masks 8063,16255; use the same fixed exterior word, cutting \(T\) at hole \(5,6,7\) respectively. The exact \((N,N(ba),Q_E)\) are \((8648,2618,5450),(9622,2911,2590),(10596,3204,-270)\). The sixth and seventh steps each add 974 true words and 293 \(ba\) words, with hit increments \((cv,Rc,SR,TS)=(252,323,373,0)\), so each adds \(-2860\) to the exact score. On actual \(R\)-holes \(0,1,2\), the score increments are \(-882,-1144,-834\).
+- **Equal external \(R,S\) successors do not fix eleven degrees.** Tail \((9,283,795,1919,3967,8063,16255)\) has \((B,U,V,C,r,s,t)=(1,3,0,1,3,3,7)\), true width five, only \(T\) of degree eleven, and exactly the same strict exterior successors \(e_4,e_5,e_6,e_7\) for \(R,S\). Cutting the same true exterior word at \(t=5,6,7\) gives \((11240,3500,7472),(12540,3906,3720),(13840,4312,-32)\). The last model satisfies \(3N(ba)<N\). Each extra true hole has \(\sum x=1300,\sum p=614,\sum\beta x=-7436\) and costs 3752. In the subfamily with \(R\) in actual hole 3 there are 296 true \(S\)-slots, but only 231 before \(R\). The common last cutoff does not stop \(R\) from splitting a true slot at that hole. This is a failure of the stated fixed score beyond its degree range, not a counterexample to existence of a balanced pair.
