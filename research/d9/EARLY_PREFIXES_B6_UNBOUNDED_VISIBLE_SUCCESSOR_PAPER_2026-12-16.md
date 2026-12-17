@@ -3493,3 +3493,45 @@ The continuous \(K\)-relaxation is \(12\sqrt{d+2}+2M/[d(d+1)]+4b_0\). Its deriva
 **True calibration and scope of equality.** For L779 use the actual full head \((0,0,1,1,5,21,2,0)\) and a genuine chain of cumulative head supports \(61^2\,127^9\) (each chain point also waits for all earlier chain points). In the true bottom word \(a,u,b,z,c,g_1,\ldots,g_{11}\) one has \(m=D=8,K=19\) and \((N,S,V,T)=(36,240,10,15)\). The 684 actual words score 32036, attaining \(8009/171\) in this group. The whole poset instead has 2736 words scoring 129816, so this is **not** a claimed sharp global lower bound over full posets. In L784 with \(D(c)=1\), the actual tail \((66,383)\) leaves only the initial \(x,w\) order in the indicated bottom word \(g_1,a,u,b,z,c,g_2\); its old B price gives 39.8, the new price 48.8. The full law gives \(Z=6300,\sum F=354012\). The separate chain \(63^2\,127^{10}\) gives \((Z,\sum F)=(6520,319700)\), even though its old A price gives only 45.5 in the fixed two-deletion group from §50. L776 and L777 do not meet the new free-release gate: L777 with true full head \((0,0,1,1,3,19,9,0)\), chain \(59,127^8\), gives \(\sum F=117690\) on 2584 words, below the original ceiling, but several inverse probabilities then exceed \(q_0\). This is only a fixed-price control, not an original-entrance counterexample or accepted key.
 
 The five exact semantic keys have zero intersection with the frozen/live 536 accepted obligations of §50. This direct proof is paper; no original cutoff table was rerun and the old individual sign counts are not certified. The unrestricted B.6 tally is **541/831 = 496 paper + 45 structured finite**, leaving 290. The upstream author results, the D9 restriction, the separate 105 candidate family, and both native width denominators and grades are unchanged.
+
+## 52. A delayed real fork: four paper terminals through one effective triangle
+
+The exact [author rows L771/L777/L782/L787](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L770-L787) are \((3,8,[0,0,1,1,z,9])\), for \(z=2,3,5,7\) respectively. The [actual skip convention](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L25-L34) displays \(1,2,3,4,5,7\) on \((a,x,u,b,z,c,w,y)\), with real \(c=6\) omitted and real terminal minimum \(y=8\). Its normalized source is not padded. These four terminal keys have zero intersection with the frozen/live 541 accepted through §51.
+
+**The same real release point for the proof.** The head has \(D(u)=D(b)=\{a\}\). If \(c\parallel w\) take \(R=w\) with \(D(R)=\{a,b\}\). The original mean order rules out \(w<c\). If \(c<w\), full predecessor closure and the actual three minima give \(D(c)=\{a\}\) or \(\{a,b\}\). In the second case take \(R=c\) with the same exact release set. In the first case, deletion/restoration of the real \(c\) uniformly up to its first true successor gives \(h_w\ge2h_c-h_a\ge h_a+10(.6666)\ge7.666\), contradicting the **displayed** two-predecessor cap \(7.064\) ([frozen source rule](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L45-L61)). Nothing was inferred from a fictitious sixth displayed bit. The minimum \(y\) is incomparable with \(a,x,u,b,R\), by the actual minima and their displayed relations and mean order.
+
+In either true branch use the same fixed expression with the chosen \(R\),
+\[
+ F_R=2f_y-1+57[y\prec R]+46[b\prec u]+7[x\prec a]+\tfrac{81}{8}[u\prec x].
+\]
+Each priced direction is inverse in the actual author numbering. A.6, A.7, the unrestricted A.9 and the original rank caps stay upstream. With \(q_0=.333334\), \(h_9\le10.79301\) and \(h_9-h_y\ge.44+.0938h_y\) give \(2h_y-1\le17.930352898\ldots<17.931\); the terminal eight-point case also satisfies the latter bound. Therefore \(\mathbb E F_R<17.931+(57+46+7+81/8)q_0=57.97274675\).
+
+**Actual three-mark recovery.** Erase \(b,R,y\), retaining the complete true bottom word. Let \(r\) be \(a\)'s one-based rank, \(g\ge1\) the bottom-rank distance from \(a\) to \(u\), and take hole 1 immediately after \(a\). The actual \(b,R\) holes are \(1\le j\le k\) with \(j\le A,k\le W\) at their true cutoffs; a same-hole pair has exactly the order \(b,R\). The no-\(y\) rank of \(R\) is \(r+k+1\), and the inequality below only uses the conservative \(r+k\). For \(R\) after the first \(y\)-successor every word hits \(y\prec R\) and scores at least 58. Otherwise both insertions precede that same true successor or the actual end, so each such pair has \(K=J+2\) recovery positions for \(y\), where \(J\) is its first remaining successor position or the terminal gap. In these early pairs the mean of \(2f_y-1\) is \(K\), and at least \(r+k\) of the \(K\) slots hit \(y\prec R\).
+
+Write \(D\) for the resulting effective early \(R\)-cutoff, \(m=\min(A,D)\),
+\[
+ n_k=\min(k,m),\quad N=\sum_{k=1}^D n_k,\quad S=\sum_{k=1}^D k n_k,\quad M=\sum_{k=1}^D\min(g,m,k).
+\]
+The last expression is the exact \(b\prec u\) hit count before restoring \(y\). Every nonempty early group has true mass \(KN\). Its conditional score is at least
+\[
+ K+\tfrac{57}{K}(r+S/N)+46M/N+7X+\tfrac{81}{8}U,\qquad
+ X=[x\prec a],\quad U=[u\prec x].
+\]
+
+**Effective triangular capacity.** Let \(N=\ell(\ell+1)/2\), with real \(\ell\ge1\). Filling \(n_k\le k\) from the first layer minimizes \(S\). At full triangles the minimum has form \(N\sqrt{8N+1}/3\); between consecutive triangles the partially filled minimum is the secant of this convex function and no smaller. Thus \(S/N\ge(2\ell+1)/3\) and \(D\ge\ell\). If \(g=1\), \(M=D\) and \(M/N\ge2/(\ell+1)\). If \(g,m\ge2\), \(M\ge2D-1\) so \(M/N\ge(4\ell-2)/[\ell(\ell+1)]\). If \(m=1,g\ge2\), \(M=N\) and the \(46\) term plus the positive rank bound is already sufficient. No enlarged triangle is counted as additional original words.
+
+The first two rank terms are at least \(\sqrt{152\ell+76(3r+1)}\). With \(g=1\), the retained \(x\) cannot lie between the consecutive \(a,u\). If \(u\prec x\), use \(r\ge1,U=1\); if \(x\prec a\), use \(r\ge2,X=1\). In either case set \(v=\ell+1\). With \(g,m\ge2,\ell\ge5\), use \((4\ell-2)/[\ell(\ell+1)]\ge4/(\ell+5/3)\) and \(v=\ell+5/3\). For \(2\le\ell\le5\) the same quotient is at least \(4/(\ell+2)\); \(\sqrt{152(\ell+2)}+184/(\ell+2)\) decreases on this interval down to \(\sqrt{1064}+184/7>58\).
+
+The three remaining lower bounds all have form \(\sqrt{152v+h}+L/v+C\). Cauchy and AM–GM give at least \(s+C+3\sqrt[3]{152L(h-s^2)/(4h)}\) for \(0<s<\sqrt h\). For \((h,L,C,s)=(152,92,81/8,9/2),(380,92,7,10),(152/3,184,0,13/10)\) the exact differences \(27\cdot152L(h-s^2)-4h(58-C-s)^3\) are \(128550.4375,959120,41100.192\), all positive. Hence every early group exceeds 58; each late word has at least 58. Sum with the actual original group weights to get \(\mathbb E F_R\ge58\), contradicting the source cap. The argument used three direct one-variable inequalities rather than an external cutoff grid.
+
+### Companion obstructions, not terminal receipts
+
+For the older four-deletion proposal on L776/L777, take actual \(D(c)=\{a\}\); let \(v\) be the waiting side \(u\) or \(b\), \(d\) the other side, and \(H=63-2^{v-1}, J'=97+2^{v-1}\) using their one-based labels. Drop \(a,v,w,y\) and hold these five actual bottom words. Chain points also wait for all previously named chain points. The support/word/length triples are \((H,127^9;\ x,d,z,c,E;\ 648)\), \((H,127^{10};\ x,d,z,c,E;\ 684)\), \((127^{10};\ x,z,c,d,E;\ 450)\), \((J',127^5;\ c,e_1,x,d,z,e_2,\ldots,e_6;\ 42)\), and \((H,127^9;\ c,x,d,z,E;\ 378)\). A positive mixture of the five **group means** with weights \(3,6,8,2,5\) over 24 gives the vector
+\[
+ (215/12,\ 1146737/3447360,\ 16613/50400,\ 4087/12600,\ 661/2100,\ 1/3,\ 139/480)
+\]
+on \(2f_y-1,[y\prec w],[w\prec z],[w\prec c],[z\prec v],[z\prec d],[x\prec a]\). All coordinates are at most the old coordinatewise caps. Thus no nonnegative combination of these seven coordinates can close **every** indicated four-deletion group; this mixture is not a complete original-law model.
+
+A different full L776 control appends the true chain with cumulative head supports \(69,127^8\) to \((0,0,1,1,3,2,5,0)\). It has \(7140\) words, \(\sum(2f_y-1)=121380\), and the four \(F_w\)-hits are \(2180,1785,2380,2380\), so \(8\sum(F_w-58)=-364900\) despite the four listed inverse probabilities being at most \(1/3\). Its actual late mean-rank order fails and \(\Pr(w\prec z)=4284/7140>q_0\); this is not a survivor of the original author entrance. It explains why interchanging the two equal-predecessor real sides is not a valid transfer of the same price. L776 and the other open early-side variants are not accepted here.
+
+These four exact originals move **U→P**, giving unrestricted B.6 **545/831 = 500 paper + 45 structured finite**, 286 remaining. No original table was rerun or per-row historical call count asserted. No change is made to the D9-restricted proof, the separate 105 candidate family, or either native width.
