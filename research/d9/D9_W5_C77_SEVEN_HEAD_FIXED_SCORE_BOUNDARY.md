@@ -2269,3 +2269,56 @@ All three directions \(ST,Rv,SE\) are true incomparable inverse directions in ea
 **Current-grade anti-join.** The four rows above in the 085 immutable packet (SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`) normalize to the two mask arrays \((0,0,1,1,7,23,7,7)\) and \((0,0,1,1,7,7,23,7,23)\), with fixed marked positions \((0,1,2,3)\). Two independent source replays find all four aliases absent from 622, 624, 702 and 834. The early \(+218,+585,+70\) alternative-paper routes fail the true source predicates (no marked D3; no qualifying least or shared-minimal roof; no mode-1 or saturated 11-head route; four-point predecessor containment fails). In a true four-antichain containing \(v\), the first label \(v\) in the reference has only the \(D1\) support; it cannot contain the other supports. The additional 498 antichain omitting \(v\) has two D23 children but first reference label a D7 roof and still fails. The original banks of every displayed alias lack the physical inverse \(2\prec1\), which is required on the relevant \(+65/+16\) routes. Later accepted source-grade receipts are disjoint. Historical 1796/3466 entries record older proof artifacts, not independent positive current P/F admissions for these two keys.
 
 The combined ordered SHA-256 for compact LF tagged keys / raw grouped source / original-colex grouped source is `41da9800975173a24ce239b18d0889d9299bdf6e54c6a916db494372552c1ee4` / `567b9be8444b458f8c50b9708359068c1601c0bce0e037cf12c40afeed1bd37a` / `1b6c6056a12b788b3ddc859b9fba6dd246181fd126dc088754f3a2427bc8f674`. Tags are `[family,key]`; full lines are `[family,key,aliases]` with each alias `[phase,cid,r,D,T,mode,colex]` (omit colex for raw). The two keys are **W5 U→P**, not upgrades to any other C77 row. Exclude already P cid228/r1+r2 and cid498/r7+r8 (distinct earlier source groups), and exclude the separate cid498/r1,r2,r4,r5 current structured proof. The old 3,592-shape proof is not required for this whole-native paper route; these two U→P entries do not retire an accepted active finite dependency. No W4 change.
+
+## Two bare \(T\)-children: the fixed original \(TR\) price and two exact W5 keys
+
+The nine-point ideal in mathematical order \((a,b,u,v,R,T,S,E,F)\) has masks \((0,0,1,1,7,7,7,39,39)\). In particular \(D(E)=D(F)=\{a,b,u,T\}\), with neither child waiting for \(v\) or the other child. Write \(\mathcal E\) for a whole true exterior order, and let \(d_E,d_F\) count each child's actual exterior incomparable points. If \(\nu(S),\nu(v)\le9\) and \(d_E+d_F\le11\), each true \(\mathcal E\) satisfies
+\[
+ \delta_{\mathcal E}(TR)=3N_{\mathcal E}(T\prec R)-Z_{\mathcal E}>0.
+\]
+In native D9 each child has at most five such misses. This proof does not require width, strict \(b\)-minority, identical successor sets of the three roots, or an external chain. In the application \(TR\) is the **only** original inverse in each raw bank; we do not claim the upper balancing endpoint.
+
+### Common release and preservation of the early-\(T\) ratio
+
+Hold all of \(\mathcal E\), the real prefix through \(L\) (the last actual \(a,b,u\)), and the true \(R\)-position among the remaining exterior names. Delete \(S\) and, when still late, \(v\). The roots release together after \(L\). Let \(d\le e\) be the remaining true cutoffs of the two children in \(\mathcal E\), \(t\le d\) that of \(T\), and \(r\) the number of exterior names before the fixed \(R\). The distinct child labels remain in the counts. If the fixed prefix contains \(\ell\) ordinary exterior marks then both children missed all \(\ell\), hence \(d+e\le11-2\ell\). If \(r>t\), \(TR\) is certain. Otherwise in the tape with \(R\) inserted the \(T\)-hole is \(q\le t+1\); ordered child holes are \(q\le i\le d+1,\ i\le j\le e+1\). The multiplicity for \((i,j)\) is 2 if \(j\le d+1\) and 1 otherwise, with the two true named orders at a common hole accounted for. The total for fixed \(q\) is
+\[
+ A_q=(d+2-q)(e+3-q).
+\]
+The \(T\) holes \(0,\ldots,r\) give \(TR\); the next hole at the original \(R\) coordinate belongs to the after-\(R\) half.
+
+After fixing all three named \(T,E,F\) positions the retained \(S\) restore count is \(H_S\); when \(v\) is not already early the true joint count is \(H_SH_v+\min(H_S,H_v)\). These windows have the common lower release at \(L\) and are actual initial intervals. Advancing any of \(T,E,F\) can only add positions before a real first successor of \(S\) or \(v\); the restore count is nonincreasing in these three positions. At fixed \(q,i\), the distribution of \(j\) has the same literal 2/1 weight except for a lower truncation at \(i\); increasing \(i\) shifts it later. Increasing \(q\) likewise only shifts the corresponding \(i\) distribution later by lower truncation. Thus the true mean restore multiplicity \(\overline M_q\) is nonincreasing in \(q\). Reweighting the original integer hits by \(\overline M_q\) cannot hurt an early prefix relative to the late suffix; no two distinct exterior words are combined as if equally weighted.
+
+The worst bare lower bound uses \(r=0\), extending \(T\)'s end to \(d+1\) only by adding \(R\prec T\) groups. The late sum divided by \(A_0\) is
+\[
+ \frac{\sum_{q=1}^{d+1}A_q}{A_0}
+   =\frac{(d+1)(3e+6-d)}{6(e+3)} .
+\]
+This is \(<2\) for \(d\le3\); for \(d=4,e\le7\) it is at most \(115/60<2\). Remaining cases are \(d=e=5\) and \((d,e)=(5,6)\). If \(r\ge1\), an extra actual positive \(q=1\) yields bare scores at least 126 and 137 respectively (the latter \(-7+3\cdot48\)), before beneficial reweighting. At \(r=0,d=e=5\) there is bare equality only at the last \(T\) cutoff. The true \(S\)-window ends by its fourth ordinary exterior miss; at \(q=6\) no \(T,E,F\) position splits it, while \(q=0\) necessarily puts \(T\) in its early initial interval and adds a genuine \(S\) position. Hence \(\overline M_0>\overline M_6\), making the actual score strict; a shorter actual \(T\) cutoff simply removes bare debts. This covers every native D9 case.
+
+### A total miss budget of eleven beyond native D9
+
+The remaining \((d,e)=(5,6),r=0\) has no ordinary exterior point before \(L\) by \(d+e\le11-2\ell\). One can pool the true five prefix orders with \(v\prec L\) and the other three with \(v\) still absent. Put \(C=h_S+2\in[2,6], V=h_v+2\in[2,4]\), including the physical \(R\)-split. In the extended \(T\) cutoff, either both children occupy the first seven ordered slots (168 base orders, 56 \(TR\)) or the longer child uses its exclusive eighth (28 base orders, 7 \(TR\)). Thus \(3\cdot63-196=-7\) before restoring the other names.
+
+If \(N_c\) counts the placements of the three marks in the first \(c\) slots, \(H_c=c+N_c\); let \(\Delta\) be three times the true \(TR\)-sum minus the total for these bare orders. The two classes just counted are uniform seven-slot weak combinations with three or two marks (fix the zero-slot \(T\) in their hit subsets). In a seven-slot weak combination of \(n\) marks, with \(a_1\le b_1\),
+\[
+ \mathbb E N_{a_1}=a_1n/7,\qquad
+ \mathbb E(N_{a_1}N_{b_1})=a_1n/7+(a_1b_1+a_1)n(n-1)/56.
+\]
+These follow by differentiating the weak-composition generating function; on hit subsets include the already fixed \(T\). Hence \(\Delta(H_c)=189-36c\), and with \(a_1=\min(C,V),b_1=\max(C,V)\),
+\[
+ \Delta(H_CH_V+\min(H_C,H_V))=378+162a_1+240b_1-78a_1b_1.
+\]
+The physical prefix sum is \(5(189-36C)+3(378+162a_1+240b_1-78a_1b_1)\). For \(C\ge V\) this is \(2079+486V+(540-234V)C\), minimized at \(C=2\) if \(V=2\), otherwise taking \(C=6\) then \(V=4\). For \(C\le V\) the formula \(2079+306C+(720-234C)V\) decreases to \(C=V\). Thus the new boundary score is at least **1647**. These are explicit one-dimensional endpoints, not a remaining shape kernel. The expanded theorem is separate from native intake: the two children must remain bare, and only the two displayed non-child degree bounds are used.
+
+### Source bridge: both exact double-\(T\) W5 keys
+
+From the frozen 085 original packet (SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`), the physical masks are \((0,0,1,1,7,7,7,23,23)\) and phase/mode are both zero. In every literal choose \(T=\mathrm{raw}\,4\), the first isolated root in the reference as \(R\) (raw5 or raw6), the other as \(S\), and the two actual raw7/8 children as \(E,F\). Re-expressing masks under these roles gives the mathematical 39,39 head above. In the complete original \(K_v\), if the actual retained head's exterior contained a point missing \(v\) and all three roots, choose a true minimal such outsider. It has no exterior predecessor by transitivity, and neither true child can precede it (both wait for \(T\)); its actual complete support is at most 7. In \(K_v\) it is available after the unchanged first seven marks and strictly preempts the first physical D23. Thus there is no missing original support branch. No original labels are erased in making the role assignment.
+
+| Exact aliases (zero-based flat ordinals) | Complete original word in order | Original colex in the same order |
+|---|---|---|
+| cid498/r11,r14 (1562,1565) | `012354867`, `012364857` | `[[6,1]]`, `[[8,1]]` |
+| cid498/r9,r10,r12,r13 (1560,1561,1563,1564) | `012354678`, `012354687`, `012364578`, `012364587` | `[[6,1]]`, `[[6,1]]`, `[[8,1]]`, `[[8,1]]` |
+
+The two true normalized tails are the interposed \((7,7,39,7,39)\) and the end \((7,7,7,39,39)\) after \((0,0,1,1)\). The bank is literally raw \(4\prec5\) on r9–11 and \(4\prec6\) on r12–14. Original aliases are complete for each exact group. In compact **serialized lexicographic tag order**, each followed by LF (interposed 39 first), SHA-256 tag / grouped raw / grouped colex is `e153462eb23ce3e1df6cd1a16434cd1fcff214220eef0cce34e67f64bc42625d` / `c0ed0fdafb1ab0a7d4c0b4cde6cb6eeaf99e35492a2dfae250a17e3a2d0a1635` / `89c984b02ba2242ceb73b376e54bb479bdac8c1c8b587652350de7958dad83b2`. Here grouped records are `[tag,aliases]`, not the three-field flattened codec.
+
+Both source grades are positively reconstructed as W5 U: no matches in frozen 622/624/702/834, no original \(2\prec1\) for the relevant \(+65/+16\) receipts, no D3 or least/common-root entrance for early paper routes, and the early DD4 test fails (with \(v\) first, its D1 misses the roofs; in the four-antichain omitting \(v\) the first isolated D7 misses the two D23 supports). Later relevant exact admissions exclude these six aliases. Old 1796/3466 bank records are historical, not accepted current grades. Disjoint cid498/r1,r2,r4,r5 remain F; r3+r6 and r7+r8 remain previously P. Only the two exact keys above move **W5 U→P**, with no already active finite dependency to retire and no W4 change.
