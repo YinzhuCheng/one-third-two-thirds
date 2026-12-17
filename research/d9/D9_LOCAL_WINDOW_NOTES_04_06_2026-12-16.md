@@ -1501,3 +1501,49 @@ Now apply the fixed \(A/C\) comparison choices of §44 with actual effective \(h
 | Isolated, two true low-chain names and one high leaf | \((0,1,0,7,3,19,3,67,223)\) | \(3\prec7\) | \(204,116\) |
 
 In these true width-three models \(F(4,2,1)=20,F(3,2,1)=14\), and \(h_{\rm eff}=17/10,27/20,12/5\) respectively. The terminal exterior names \(e,r\) have just two real orders, with legal slot counts 1,2. Removing **only** the genuine edge \(e<C_1\) in the terminal model changes the seventh mask from 3 to 2, i.e. the complete vector to \((0,0,2,7,3,19,2,67,223)\); the separate true \(e<C_2\) remains. The terminal side condition now fails. On the six \(A/C\) relative words \(\texttt{AACC,ACAC,ACCA,CAAC,CACA,CCAA}\) the actual extension counts change from \((54,54,54,40,40,40)\) to \((54,63,63,63,63,54)\). The latter are no longer a function of the first chain alone. This is a true countercontrol for omitting the exterior incidence condition; it is not a no-balanced-pair counterexample, and the same tested pair still has probability \(180/360\).
+
+## 46. Real two-pivot windows: what true exterior moments decide
+
+These are two separate original-law statements. In both, count at a fixed complete true exterior word first, then sum **counts** over the genuine exterior words. Averaging each conditional comparison probability equally would in general produce the wrong law.
+
+### Strictly nested releases and a shared upper window: an exact insider selector
+
+Let every point of a genuine exterior poset \(E\) precede the retained real chain \(x_1<\cdots<x_r\), \(r\ge1\). The actual pivots \(P,Q\) are mutually incomparable and incomparable to each \(x_j\), neither has any genuine successor in \(E\), and \(D(Q)\subsetneq D(P)\subseteq E\). For a held exterior word let \(a,b\) be the actual pre-head hole counts for \(P,Q\) respectively. Then \(b\ge a\ge1\); the extra \(Q\)-holes lie strictly to the left of the entire \(P\)-window. Both have the same \(r\) additional shared positions within or after the retained chain. The exact counts are
+\[
+ Z_E=(a+r)(b+r+1),\quad
+ N_E(P\prec x_j)=(a+j-1)(b+r+1),\quad
+ N_E(P\prec Q)=\tfrac12(a+r)(a+r+1).
+\]
+For each legal \(P\)-hole, \(Q\) has its \(b+r\) positions plus the extra actual equal-hole order. The same is true for those \(a+j-1\) holes counted by \(P\prec x_j\). For the last count \(Q\) cannot use an exclusive early hole, and the shared slots allow exactly half the true ordered restores to give \(P\prec Q\).
+
+Use uniform actual exterior-only expectation; set \(M_0=\mathbb E(b+r+1)\), \(M_1=\mathbb E[a(b+r+1)]\), \(M_2=\mathbb E[(a+r)(a+r+1)]\), \(\eta=M_1/M_0,\theta=M_2/M_0\). Thus four primitive moments \(\mathbb E a,\mathbb E b,\mathbb E ab,\mathbb E a^2\) suffice through two normalized ratios, with no claim of minimal dimension. The original probabilities are
+\[
+ \Pr(P\prec x_j)=\frac{\eta+j-1}{\eta+r},\qquad
+ \Pr(P\prec Q)=\frac{\theta}{2(\eta+r)}\le\tfrac12 .
+\]
+If \(\eta\le2r\), select the first fixed \(j\) that reaches \(1/3\). The first probability is at most \(2/3\), the last is at least \(1/2\), and consecutive steps are at most \(1/3\) for \(r\ge2\). For \(r=1\) the one value is already in \([1/2,2/3]\). If \(\eta>2r\), all \(P\prec x_j\) have probability \(>2/3\). Swapping the positions of the pivots in a real \(P\prec x_j\prec Q\) word is a legal injection into \(Q\prec x_j\prec P\): the earlier \(P\)-hole is shared and the later \(Q\)-hole is necessarily shared too. So \(Q\prec x_j\) is at least as likely as \(P\prec x_j\). The only possible insider balanced pair is then \(P,Q\), and it works exactly when \(\theta\ge2(\eta+r)/3\).
+
+The exact eight-label model \((E_1,\ldots,E_5,P,Q,x_1)\) with complete masks \((0,1,3,7,15,7,0,31)\) is connected, true width three and degree seven. Its unique exterior word has \(a=3,b=6,r=1\) and \((Z,N(PQ),N(Px_1),N(Qx_1))=(32,10,24,27)\). No **insider** pair is balanced; this does not rule out a balanced pair elsewhere. The companion positive control \((E_1,E_2,E_3,P,Q,x_1)=(0,1,3,1,0,7)\) gives \((24,10,18,19)\), selecting \(P,Q\). In the actual first-branch control \((E_1,E_2,P,Q,x_1,x_2)=(0,1,1,0,3,19)\) the total is 24, and the hits for \(P x_1,P x_2,PQ,Q x_1,Q x_2\) are \(12,18,10,14,19\).
+
+### A shared release but different true upper stops: the first moment can fail
+
+Here the two incomparable actual pivots instead share the same release and have \(h\) true pre-head slots in each exterior word, but retain different upper stops: their allowed lengths are \(h+a,h+b\) with **fixed** later counts \(a,b\) determined by the chain and their actual upper relations. The overlap has \(h+\min(a,b)\) slots. For \(P\prec x_j\) put \(c=\min(a,j-1)\). Counting both true equal-hole orders gives
+\[
+ Z_E=(h+a)(h+b)+h+\min(a,b),\quad
+ N_E(P\prec x_j)=(h+c)(h+b)+h+\min(c,b).
+\]
+With the actual exterior-only moments \(\mu=\mathbb E h,\ M_2'=\mathbb E h^2\), the original probability is accordingly
+\[
+ \frac{M_2'+(c+b+1)\mu+cb+\min(c,b)}
+      {M_2'+(a+b+1)\mu+ab+\min(a,b)} .
+\]
+This is a different geometry from the common upper stop above; the pivots need not have the same actual successor set.
+
+Use the complete zero-based physical roster \((D_1,D_2,D_3,D_4,I_1,I_2,P,Q,x_1,\ldots,x_6)\), with these two complete vectors:
+\[
+\begin{split}
+ &(0,1,0,7,3,0,15,15,191,447,959,1983,4031,8127),\\
+ &(0,0,3,2,3,1,15,15,191,447,959,1983,4031,8127).
+\end{split}
+\]
+Both are connected true width-four D9 models. **All** actual core/exterior incidence is identical. Both pivots truly wait for the four \(D_i\); \(Q<x_1\), and \(P\) is incomparable to every retained chain label. For \(P\prec x_1\) the counts are \(a=6,b=c=0\), hence \(Z_E=h^2+7h,\ N_E=h^2+h\). The genuine exterior-word histograms at \(h=1,2,3\) are \((20,16,6),(30,20,10)\), giving \((\#E,\sum h,\sum h^2)=(42,70,138),(60,100,200)\). All individual/overlap first moments agree since \(\mu=5/3\) in both. Nevertheless the actual complete \((Z,N(P\prec x_1))\) are \((628,208),(900,300)\); the same pair is below the threshold at \(52/157\) in the first, and exactly \(1/3\) in the second. This refutes selecting or rejecting **that comparison** from the first moment alone, not balanced-pair existence. None of these window results adds catalogue keys.
