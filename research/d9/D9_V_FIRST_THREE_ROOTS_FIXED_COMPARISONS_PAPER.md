@@ -279,7 +279,7 @@ For replay the nonzero debt groups in retained-gap order (restored coordinates r
 
 There are 125 retained groups. The **7,892** actual gap vectors counting face overlaps deduplicate to **6,412**. A separate **6,412**-cutoff full-ideal recurrence (5,392 in its stronger gate) cross-checks the weak envelope, not an extra additive bearing kernel. It finds calibration minimum 2872, attained with actual suffix \((95,479,991,2015)\), width five, D9, \(Z=1417,\delta(ba)=-97\). The installed proof certifies 259, not analytic sharpness of 2872.
 
-True controls after the eight-head: suffixes \((135,399,911,1951,4031)\) and \((31,351,863,1887,3967)\) force conflicting feasible ratios for merely adding \(\lambda\delta(TR)\) to the old bank: \(\lambda\ge13131/10167\) versus \(\lambda\le378/810\). Their new \(P_2\) totals are 9216 and 7884. The true twin control \((15,287,799,2015)\) has whichever fixed old root score \(-2490\), new total 15730. All three are actual width five, D9 and strictly minor at \(b\). This is a separately audited mathematical module only; neither width's original keys nor the earlier 17-item seven-head transfer are affected.
+True controls after the eight-head: suffixes \((135,399,911,1951,4031)\) and \((31,351,863,1887,3967)\) force conflicting feasible ratios for merely adding \(\lambda\delta(TR)\) to the old bank: \(\lambda\ge13131/10167\) versus \(\lambda\le378/810\). Their new \(P_2\) totals are 9216 and 7884. The true twin control \((15,287,799,2015)\) has whichever fixed old root score \(-2490\), new total 15730. All three are actual width five, D9 and strictly minor at \(b\). This is a separately audited mathematical module only; neither width's original keys nor the earlier 17-item seven-head transfer are affected. See the separate [NEON-D9-1217-B comparison countercontrols](#neon-d9-1217-b等长私有链不保证固定比较) for the same head and a different probability target.
 
 ## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
 
@@ -360,3 +360,19 @@ Both tails are genuine complete width-four D9 models with a single real exterior
 |B|90/3|437|37|`01234657`|`[[10,1],[11,2]]`|
 
 Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. The new 2,956 domain remains bearing; no restoration of the older retired strong-gate 2,396.
+
+## NEON-D9-1217-B：等长私有链不保证固定比较
+
+这是同一八点真下理想 \(H=(a,b,u,v,W,S,R,T)\)、真实完整掩码 \((0,0,1,1,3,5,7,7)\) 的**另一概率问题**。对照由氖猫猫发现，项目用独立的真实下理想递推复算；此处公开整理后的证明和完整模型，不含原答卷或原脚本。
+
+固定删去真不可比 \(R,T\) 后的一条实际余词。二者的释放端相同；设合法孔数为 \(m_R,m_T\)，则共同孔数 \(s=\min(m_R,m_T)\)。复原总重数为 \(m_Rm_T+s\)：异孔各一序，同孔有两个实名次序。共同窗口内交换 \(R,T\) 配对，剩下只在较长一边出现的孔，因此 \(N(R\prec T)-N(T\prec R)=s(m_T-m_R)\)。回到整份原律时，必须按各条余词的真实复原重数合并，不能用等长私人链的长度替代截止或权重。
+
+以下各行把整个尾部掩码接在上述八点之后；统计量是**完整原偏序**的线性扩张数与三方向命中，不是估计。两枚私人严格后继在每一侧各成一条链（Q2a、Q2b），却不能由长度相同推出固定比较平衡。
+
+| 模型 | 完整尾掩码 | 真宽度／最大不可比度 | \((Z,N_{RT},N_{SR},N_{ST})\) |
+|---|---|---|---|
+| Q2a | \(71,327,191,1215\) | \(5/8\) | \((9296,5838,3784,4921)\) |
+| Q2b | \(63,319,831,71,2119,1983,10175\) | \(5/9\) | \((48360,32700,27956,36375)\) |
+| Q3 | \(63,103,615,447,2495\) | \(5/8\) | \((13598,8188,8377,9615)\) |
+
+Q2b 的固定 \(R\prec T\) 概率为 \(545/806>2/3\)，但例如 \(S\prec R\) 仍处于普通平衡区间。Q3 是一个真实 13 点模型：所列三个方向的概率都大于 \(3/5\)，前两个仍处于 \([1/3,2/3]\)。不主张 13 点是最小规模，也不否定同头的弱首门有符号评分定理。**零原键、零评级或覆盖变化。**
