@@ -1227,3 +1227,68 @@ For the lower-price expression, the triples of minima in the same endpoint order
 If \(B=0\), the same expressions provide closed inequalities. These are proved endpoints, not assertions of sharp extrema.
 
 **A countercontrol to two proposed upper constants.** Append the complete masks \(15,79,207,463,991,2015\) to this six-point head. This is true width four, with degrees \((2,3,4,4,8,9,2,2,2,2,1,1)\) and four exterior points missing both supports. Complete original ideal counting gives \(Z=486,\ N(ba)=158,\ N(cR)=302\). Here strict \(b\)-minority holds and \(\Pr(c\prec R)=151/243\), which exceeds both proposed upper constants \(359/585\) and \(242/401\). The fixed fallback remains valid. These failed constants do not affect the just-proved paper endpoints or the balanced pair; no sharp uniform extreme or native-grade change is claimed here.
+
+### Sharp strict-minority upper endpoint, with a six-point finite kernel
+
+Keep the same real head \((a,b,u,v,c,R)\) of masks \((0,0,1,1,2,3)\), both roots below every exterior point, and D9. With the additional whole-poset hypothesis \(\Pr(b\prec a)<1/3\), the sharp upper bound is
+\[
+ \Pr(c\prec R)\ \le\ \frac{9071}{13712}.
+\]
+Here the 770-type check below is load-bearing, so the upper bound is **structured finite**, not a further paper-only endpoint calculation. It concerns this mathematical scope, with no native grade inference.
+
+For any original group put \(N=N(c\prec R)\), \(B=3N(b\prec a)-Z\), and \(A=9071Z-13712N\). The preceding short-count table applies to each true exterior word, fixing the late leaf positions and their actual order. In the notation \(C=h_c,D=h_R\) for the exterior-only cutoffs, let \(P,Q\) be their actual **late gap counts after including the fixed late leaves**. Thus \(C\le5,D\le6\), \(P\le7-k,Q\le8-k\) for \(k\) early leaves; for \(k=2\) one has \(P=C,Q=D\). With \(s=\min(P,Q)\) let \(J=PQ+s\) count two late labels and \(F=sQ-s(s-1)/2\) count the \(c\)-before-\(R\) orders, with both true same-hole orders represented. The original group totals are
+\[
+\begin{array}{c|lll}
+k&Z&N&B\\\hline
+0&5+2P+3Q+2J&3+3Q+2F&4+P+3Q+J\\
+1&16+5P+6Q+3J&9+6Q+3F&8+P+3Q\\
+2&70+18P+20Q+8J&38+20Q+8F&20+4Q-2J .
+\end{array}
+\]
+For \(k=0,1\) the minima of \(A+11000B\) on these small rectangles are 48219,109728, and of \(A+60000B\) are 244219,501728. For \(k=2,D\le5\) the first expression is positive everywhere (minimum 8020), and the second is positive after excluding \((C,D)=(5,5)\) (minimum 28814). At \(D=6\), the values in increasing \(C=0,\ldots,5\) are
+\[
+\begin{array}{c|rrrrrr}
+A+11000B&40994&-99928&-131154&-52684&135482&433344\\
+A+60000B&2196994&1370072&652846&45316&-452518&-840656 .
+\end{array}
+\]
+
+### Only one six-point exterior ideal requires a structural census
+
+Let \(F_R\) be the exterior points not above \(R\), an actual exterior lower ideal of size at most six, and let \(q\) count those in \(F_R\) also missing \(c\). If \(|F_R|\le5\), use the first auxiliary price over the entire law. If \(q\le3\), use the second: \(\min(C,D)\le q\) makes \(D=6\) require \(C\le3\), and rules out \((5,5)\). Either nonnegative auxiliary total implies \(A>0\) when the whole \(B<0\). Also \(q\le5\) since \(c\) already has four core incomparables. For \(q=5,|F_R|=6\), the block \(D=6\) has just one \(c\)-successor inside \(F_R\). Delete it, fix the other five-word and the entire complement tail. No other member of \(F_R\) can follow it by a true relation, since all five miss \(c\). Its legal positions are therefore a genuine terminal segment, giving a suffix of \(C=0,\ldots,5\). For \(A+11000B\) the suffix sums, starting with the single \(C=5\) case, are \(433344,568826,516142,384988,285060,326054\), all positive. Late leaves are handled separately as above. This leaves only \(q=4,|F_R|=6\), so write \(F_R=M\cup\{x,y\}\) with four points missing \(c\) and exactly two genuinely above \(c\). The two marked points need not be incomparable.
+
+Fix a complete true order of the exterior complement. In its \(D=6\) block every true order of \(F_R\) is accessible before that complement. In the both-early-leaf group \(C\) is the number of \(M\) points before the first marked point, and does not depend on the complement tail. The following enumeration is in six complete internal predecessor masks, on four neutral labels first and two marked labels last. These are topological labels, not additional physical-order assumptions. Generate all masks for each successive label by allowing precisely lower ideals of its earlier labels; this gives 4,824 labeled descriptions. Quotient by permuting the four neutral labels and the two marked labels, preserving their marked status, to obtain 770 types. For each type take all its topological orders, evaluate the \(k=2,D=6\) formula with \(C\) as just defined, and sum \(A_6,B_6\). Then:
+- 283 pass \(A_6+11000B_6\ge0\).
+- Of the remaining types, 477 pass \(A_6+60000B_6\ge0\).
+- The ten exceptions have no order with \(C<2\), have \(B_6\le0\), and their least average \(A_6+60000B_6\) per six-word order is \(-43281.2\).
+
+For either passing class use its chosen auxiliary price on the whole poset: all earlier layers pass, since \((5,5)\) is impossible for \(q=4\), and all late-leaf blocks also pass. In an exceptional type, if some \(F_R\) point does not wait for a given leaf, choose a minimal such point. It is truly minimal in \(F_R\) and can be moved to its start; at least a sixth of the six-word orders can then restore that leaf just after the first exterior point with the other leaf early. These genuine \(k=1\) groups contribute at least \(501728\) each to the second auxiliary price, on disjoint six-word orders within the same complement word. Since \(501728/6>43281.2\), they cover the full both-early deficit; other late-leaf groups are nonnegative. Thus only the ten types in the actual case where every point of \(F_R\) waits for both leaves require the following extra check.
+
+### Earlier layers, a negative aggregate, and the nine-restore payment
+
+If \(D\ge1\), both leaves are now truly early because the first exterior point is in \(F_R\). If \(D=0\), the first exterior point already waits for \(R\), so the augmented late count **\(Q=0\) even if a leaf is late**. The genuine \(k=0,1\) unassisted \(A\) values there are \(4219+18142P\) and \(21728+45355P\). For \(k=2,D\le4\), the ten types give \(A>0\): when \(C<D\) one has \(C\ge2\), since every first \(c\)-following member of \(F_R\) really waits for at least two \(M\) points, as verified by the \(C\)-minimum of each type. The other \(C\ge D\) cases satisfy the same direct inequality on the \(k=2\) formula.
+
+At \(D=5\), fix the actual missing maximal \(y\in F_R\) and the full suffix after the first five exterior points, including \(y\)'s true later position. The first five points are exactly \(F_R\setminus\{y\}\). Sum the \(D=5\) formula on **every** order of those five; they are all admissible with that suffix because the prefix ideal is fixed. This defines \(A_5,B_5\), not a single word's contribution. In the ten exception types there are 28 such last-label deletions (keeping the deleted identity for each type), all with \(A_5\ge108404\). For reproduction, list all full six-word topological orders ending in the specified maximal \(y\), remove the final \(y\), and sum the \(k=2,D=5\) formula using \(C\) as the rank before the first marked point in that five-word, or 5 if absent. Seven exceptions have \(A_6>0\) and are done. The remaining three, represented in neutral-first internal numbering, have \(B_6=0\):
+\[
+\begin{array}{c|r|l|r|r}
+\text{six internal masks}&A_6&\text{allowed marked }y&A_5&A_5+9A_6\\\hline
+(0,1,0,5,3,3)&-64312&4\text{ or }5&2792552&2213744\\
+(0,1,0,5,3,19)&-32156&5&2792552&2503148\\
+(0,1,1,7,7,5)&-141852&5&1276668&0
+\end{array}
+\]
+In the last row deleting 4 gives \(B_5=8\), not the eligible negative aggregate. Here all \(A_6,B_6,A_5,B_5\) count full true orders, not local representative similarities.
+
+For any of these three types, since the whole \(B<0\) and every entire \(D=6\) complement block has \(B_6=0\), some **earlier** negative contribution exists. If it is in \(D=5\), partition those words by their fixed missing \(y\) and exact full suffix and select a **negative aggregate \(B_5\)**; selecting a single negative word would not justify the table. That aggregate uses one of the allowed marked \(y\) above. If the negativity is earlier, \(D=0\) has no negative \(B\), and for \(1\le D\le4\) a negative \(B\) implies \(C\ge D\) by the both-early formula. Thus neither of the two marked \(c\)-successors precedes the first complement point there; choose an allowed maximal marked \(y\) from the table. In either case the actual first complement point \(e\) in the chosen earlier group is genuinely minimal in the complement, and its exterior predecessor set is contained in \(F_R\setminus\{y\}\). Since \(F_R\) is an ideal and \(e\) does not wait for \(y\), \(e\parallel y\).
+
+Fix this **one** valid pair \(e,y\) for the whole model. For a true complement order in the \(D=6\) groups move \(e\) to first, without altering any other order. All complement points passed this way are incomparable with \(e\). As \(y\) already uses one of \(e\)'s nine slots, at most eight complement points can precede it; the move has at most nine preimages per target word. For each resulting \(e\)-first complement word, use the actual donor group consisting of every order of \(F_R\setminus\{y\}\), then \(e,y\), then that fixed residual complement tail. All predecessors of \(e\) are present, and \(y\) is released with all its internal predecessors present, so these are legal. Distinct target complement words give disjoint donor groups, each of score \(A_5\). Since \(A_6<0\), at most nine negative blocks plus this full positive group have score at least \(A_5+9A_6\ge0\). Remove these used \(D=5\) groups from their independent positive sum; all other earlier words stay independently nonnegative. Thus the whole \(A\ge0\). The nine preimages are true positions, not a ratio of independently chosen exterior models.
+
+### Attainment in a true twenty-one-point model
+
+The complete predecessor masks
+\[
+ (0,0,1,1,2,3,\ 15,79,79,463,479,351,2047,\ 4095,12287,28671,61439,126975,258047,520191,1044479)
+\]
+give a true width-four D9 model, with degree vector \((2,3,4,4,8,9,2,4,3,4,3,5,9,1,1,1,1,1,1,1,1)\). Exact original ideal counting gives \(Z=54848,\ N(ba)=18280,\ N(cR)=36284\), so \(B=-8\) and \(A=0\). The true exterior multiplicities for \((C,D)=(2,6),(3,6),(4,6),(3,5),(4,5)\) are \(18,72,36,2,2\), with both leaves early. Here the payment uses physical \(y=11\) and \(e=12\) as exterior labels (unrelated to the four-label side notation elsewhere). The eight-chain complement is incomparable with \(e\), yielding all nine preimages; the fourth and fifth multiplicities are the one genuine donor group. Consequently \(36284/54848=9071/13712\) really is attained under strict minority.
+
+Only the mathematical sharp upper endpoint is recorded here. The 770-type census, ten exceptional types and 28 exact deletions are structured finite support, not validated original-catalogue memberships or historical checks retired.
