@@ -260,4 +260,6 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 - **六屋顶不同真低支点（不计原键）**：[两项原评分的全偏序静态分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/90e44ea4f0baa9e8384c5d0371bd3d447a7e8d3a/research/d9/D9_TERMINAL_TWO_EQUAL_ROOTS_EXTERIOR_SLOT_PAPER.md#L535-L581)。所有 (F) 的单一保留前驱型后继均等两枚 (F)、各由不同真屋顶根支持，排除裸嵌套；根全屋顶内孤立用 61:10，否则用 148:25。真低端 (q+1) 插位、高低供体分账、物理双标记唯一回读。A/C 两个完整真例否定单一固定非负权，未改既有 13 键或任何宽度账。
 
+- **宽四 D5/D7 裸见证：4 U→P，8 原别名。** 仅 phase0/mode0 的 cid42/r1+r3、r2+r4、r5+r6 及 cid47/r1+r2。[宽四账：真实原字、colex、三摘要及现役正面反接](https://github.com/YinzhuCheng/one-third-two-thirds/blob/16552e10e1f762db2b702851206c478fc8fbc985/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1576-L1598)；[同一原律的真首支持桥](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fcbb6aef0c9b93e6a2c50eb26d792c5ca6866ef0/research/d9/D9_TWO_UNEQUAL_ROOTS_COMMON_THREE_COMPARISONS_PAPER.md#L151-L159)保完真的 K_v、首四及物理码，不把 mode0 当耗尽。八参考均以固定 51δ(ub)+10δ(vu) 合法替价，一切真外词严格正。纸笔 **51,593/52,234**，结构化有限 275，余 366；W5 与不限度数 B.6 不动。
+
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
