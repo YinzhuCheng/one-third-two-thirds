@@ -87,3 +87,55 @@ Because \(K_v\) is an ideal, a minimal omitted roof-root would have its true pre
 The stronger condition really is useful. In the weaker source with raw masks \((0,0,1,1,3,5,7,23)\), append a genuine roof of complete raw mask 37. This is a width-four poset of maximum incomparability degree 7, with total 990 extensions and \(N(b<a)=294\). The added roof is not above \(b\). It is a boundary of the source inference, not a negative-score example.
 
 The narrow source joins exactly **37 new normalized obligations / 38 original aliases in each width**. At the preceding grade, they were all unclassified in width four; in width five, 19 obligations / 20 aliases were structured finite and 18 / 18 were unclassified. No previously paper keys in this narrow join are counted again. The weaker source cohort remains separate.
+
+## Two literal orders on the same three true roots: 17 W4 structured-finite keys
+
+Keep the actual labels \(H=(a,b,u,v,W,S,R)\) and physical masks \((0,0,1,1,3,5,7)\). The earlier paper score is for its own reference only. In the two new orders use the following different fixed scores, with \(\delta(ij)=3N(i\prec j)-Z\) on all restorations of the same true complete exterior word:
+\[
+\begin{array}{c|l|r}
+\text{reference on }H&\text{fixed score}&\min\\
+\mathtt{0123465}&Q_A=13\delta(vu)+9\delta(Wv)+7\delta(RW)+4\delta(SR)&72\\
+\mathtt{0123546}&Q_B=11\delta(ub)+3\delta(vu)+\delta(Sv)+3\delta(WS)&27 .
+\end{array}
+\]
+Each summand is a true incomparable pair in the original reverse direction of its whole reference. Positivity of these replacements is proved per actual exterior word; no independent strict \(b\)-minority is needed.
+
+**Complete native entrance.** All rows have phase 0/mode 0 and the exact physical prefix \((0,0,1,1,3,5,7,M)\) with \(M>37\). Read the full true \(K_v=P\setminus U(v)\) in the original physical numbering, lexicographically minimizing strict-predecessor masks after the first four, not after permuting labels into the reference. An extra true roof root has complete mask at most 7. Once it is excluded, a minimal roof nonroot missing \(u\) can be above only \(W\) among the three roots and has no further nonroot predecessor (that predecessor would also miss \(u\)); its complete mask is at most 19 on \(\{a,b,W\}\). Analogously, a minimal nonroot missing \(b\) has mask at most 37 on \(\{a,u,S\}\). Each is available before the first displayed \(M>37\), strictly improving the canonical word while keeping genuine earlier names. Thus \(W,S,R\) are exactly the roof roots, and every true roof nonroot in \(K_v\) waits \(b,u\) and some roof root. Points outside \(K_v\) wait \(v\); all points outside \(H\) wait \(a\) by the native entrance. Put the displayed \(M\)-point and every other outside point in the actual exterior word, retaining all true relations.
+
+**Load-bearing structured finite verification.** For the fixed word, \(h_i\) is the number of its letters before its first true successor of \(i\), or the entire length if there is none. All true vectors lie in the envelope
+\[
+\begin{gathered}
+h_a=0,\quad 0\le h_b,h_u\le5,\quad 0\le h_v\le4,\quad
+h_b\le h_W\le5,\quad h_u\le h_S\le5,\quad \max(h_b,h_u)\le h_R\le6,\\
+h_v>0\ \Longrightarrow\ h_b=h_u=0\ \text{and}\ \min(h_W,h_S,h_R)=0.
+\end{gathered}
+\]
+The caps use the actual head-incomparable budget and cutoff monotonicity on true head edges; \(b,u\) inherit the \(W,S\) caps. For \(h_v>0\), the first exterior is a nonroot inside \(K_v\), giving the extra conditions. No claim every envelope vector is a native continuation.
+
+For each displayed integer vector, set \(m=\max_i h_i\). Count paths from \((\varnothing,0)\) to \((H,m)\) on states \((I,k)\), where \(I\) is the head ideal already used and \(k\) real exterior letters have been used. Append head \(j\notin I\) iff \(D_H(j)\subseteq I\) and \(k\le h_j\); append the next exterior letter at \(k<m\) iff \(\{j:h_j\le k\}\subseteq I\). Beyond \(m\) all head labels must already have been used, conditional on that actual exterior word; later exterior letters need not be true successors of all heads. Count a hit \(i\prec j\) on a head transition adding \(j\) if \(i\in I\), multiplying the forward count by the backward count across the transition. Genuine distinct same-hole orders stay distinct. Exactly **1,988** vectors have \(h_v=0\), **408** have \(h_v>0\); both scores use the resulting **2,396** shared vectors. An independent ideal recurrence reproduced both minima. Do not multiply vector count by alias count, or call this paper.
+
+Actual width-four D9 controls after the seven labels: \((13,159,415,991,2015)\) gives \(h=(0,1,0,0,1,5,3)\), \(Z=1230\) and \(Q_A\) hits \(506,304,316,507\); \((71,199,487,999,2031)\) gives \(h=(0,0,0,4,5,2,0)\), \(Z=1061\) and \(Q_B\) hits \(385,155,577,366\). These attain 72 and 27 in the mathematical domain, not necessarily for each displayed eight-point native prefix or after imposing another majority constraint.
+
+**Exact source join: eight A and nine B, seventeen singleton aliases.** Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\).
+
+| group | cid/r | flat0 | (M) | full reference | original colex |
+|---|---|---:|---:|---|---|
+|A|91/3|443|39|`01234657`|`[[10,1],[11,2]]`|
+|A|92/2|448|55|`01234657`|`[[5,1],[10,1],[11,2]]`|
+|A|93/2|453|71|`01234657`|`[[3,1],[5,1],[10,1],[11,1]]`|
+|A|93/3|454|71|`01234675`|`[[10,1],[14,1]]`|
+|A|94/2|457|87|`01234657`|`[[1,2],[3,7],[5,6],[10,4],[11,5]]`|
+|A|94/3|458|87|`01234675`|`[[13,1]]`|
+|A|95/2|461|103|`01234657`|`[[3,1],[5,1],[10,1],[11,1]]`|
+|A|96/2|464|119|`01234657`|`[[3,1],[5,1],[10,1],[11,1]]`|
+|B|91/4|444|39|`01235467`|`[[1,3],[7,1],[8,4],[10,3],[14,2]]`|
+|B|91/5|445|39|`01235476`|`[[1,1],[14,1]]`|
+|B|91/6|446|39|`01235746`|`[[1,1],[13,1]]`|
+|B|92/3|449|55|`01235467`|`[[1,3],[7,1],[8,4]]`|
+|B|92/4|450|55|`01235476`|`[[8,1],[13,1]]`|
+|B|93/4|455|71|`01235467`|`[[1,1],[8,1],[10,1]]`|
+|B|94/4|459|87|`01235467`|`[[1,1],[8,1],[10,1]]`|
+|B|95/3|462|103|`01235467`|`[[1,1],[8,1],[10,1]]`|
+|B|96/3|465|119|`01235467`|`[[1,1],[8,1],[10,1]]`|
+
+In numeric-sorted compact outer JSON array plus LF, typed-only / raw group / original-colex group SHA-256 are \(\mathtt{a01b5d07b804819b5d6d893ca22f5af2d67d1876646207a5f8f63f2b7f81cdf2}\) / \(\mathtt{83ca4892fefc45c72df638207316cab984edcdfa364c283fe536cd953b635c32}\) / \(\mathtt{dfbb08acde79d52c470c6f103a70c31c2c3ec3eae4b19fb736af696de526b510}\). Group records contain [tag, aliases]; the raw alias fields are phase/cid/r/full physical masks/literal as array/mode, with the last digest appending the original colex. The remaining 32 source rows of the same seven-mask prefix are not accepted here.
