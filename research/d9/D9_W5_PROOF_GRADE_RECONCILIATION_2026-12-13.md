@@ -2156,3 +2156,20 @@ The [frozen mixed-F entry](https://github.com/YinzhuCheng/one-third-two-thirds/b
 The [independently reviewed paper proof for both fixed prices](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d8f28e9b6d7acf72b5892e883e57b3a0f189338e/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L2100-L2139) uses genuine full-support first gates and sums strictly positively on every complete actual exterior word, without any strict \(b\)-minority assumption in the price bound. It preserves both original two-term scores and their true equal-hole multiplicities. The earlier finite proof remains historical evidence; there is no claim to delete a shared kernel still used on other keys.
 
 **Current W5:** paper **129,004 / 129,695 (99.46721%)**, structured finite **334**, unclassified **357**. Covered proof union unchanged at **129,338 / 129,695 (99.72474%)**. This is one F→P normalized key with **one actually newly paper-proved original alias (r12)**; r11 already had paper evidence. W4 and both external-paper ledgers are unchanged.
+
+## W5 cid352/r1+r3: one normalized key moves from F to P
+
+This is the **distinct r1/r3** original group in frozen 085 \(\texttt{two_chain}\), phase 0/mode 0, \(\texttt{records[351].rows[0]/rows[2]}\). The same physical head \((a,b,u,v,c,R,S,T,Z)\) has complete masks \((0,0,1,1,2,7,15,15,47)\); it is \(R\) that precedes \(c\) in these two **candidate reference words**, not a new poset relation.
+
+| Original alias | One-based flattened ordinal | Full original reference | Original colex | Fixed directions |
+|---|---:|---|---|---|
+| cid352/r1 | 1240 | \(\texttt{012354867}\) | \(\texttt{[[13,1],[15,1]]}\) | \(TS+SZ\) |
+| cid352/r3 | 1242 | \(\texttt{012354876}\) | \(\texttt{[[13,1],[16,1]]}\) | \(ST+TZ\) |
+
+Normalized tag \(\texttt{["two_chain",[0,[0,1,2,3,5],[0,0,1,1,7,2,31,15,15],0]]}\). Compact JSON with terminal LF: bare typed tag \(\texttt{cee5a51765a1e78c55712901813a2a0ca4f5449ee235f48575997cca1c1ac4f5}\); typed singleton list \(\texttt{454ed4a3a570d532570b8b17d683c0145171fcacf0f235f876817f547be4511e}\); full group with both original aliases and colex \(\texttt{0e36b30bd2f111942a6c252a317906de1c406c1ef8b5f3e5d24576e792a27dc6}\).
+
+The [frozen and still-active mixed-F source](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L175) has both aliases. r3/1242 is the prior W185 independently accepted whole-scope paper proof; r1/1240 is V314 retained item 155 (held head 511, completion line 124 and independent audit line 197, \(\texttt{1240 511 0 28 2 0}\)). Exact typed key, dual literal/colex and original-ordinal receipts were checked against subsequent published admissions through blob \(\texttt{a410aa0441f2bc1154eab2cfa15677d080acecfd}\). The distinct r11/r12 and r9/r10 normalized groups are unchanged; equal reference words on different tails are not source matches.
+
+The [exact source application](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c2ce4f07ec949c82500b23d08a4274548741fc8c/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L2141-L2152) reuses the [existing independent four-first-gate proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d8f28e9b6d7acf72b5892e883e57b3a0f189338e/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L2100-L2139). Its true \(K_c\) canonical preemption and actual reinsertion use neither relative candidate order of \(R,c\), and both unchanged original scores are strictly positive per complete exterior word. The old finite route remains historical evidence.
+
+**Current W5:** paper **129,005 / 129,695 (99.46798%)**, structured finite **333**, unclassified **357**. Covered proof union unchanged at **129,338 / 129,695 (99.72474%)**. Exactly **one F→P normalized key; only r1/1240 is an actually newly paper-proved original alias**. The older P evidence for r3 is not counted as another new proof. The other width has its own exact source receipt; B.6 and external §12 are unchanged.
