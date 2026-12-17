@@ -3202,3 +3202,55 @@ L768 has the L774 expression for \(j>r\); the additional allowed \(j\le r\) grou
 ### Admission boundary
 
 Exactly L768/769/774 are distinct and disjoint from the preceding 500 frozen semantic keys. The 144 endpoints remain load-bearing, so these are **three structured finite terminals**, giving unrestricted B.6 **503/831 = 459 paper + 44 structured finite**, 328 residual. L775 is unclosed as a whole and is not admitted. Only the local exclusion for these three rows is replaced; the original upstream rank, spacing/cap and perturbation dependencies and the new shared endpoint kernel remain. No old per-row sign-check count is asserted. D9-restricted/native coverage and the separate 105 set are unchanged.
+
+## 46. L775: true joint recovery of the skipped label and the final minimum
+
+The [frozen L775](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L775) is \((t,m,D)=(3,8,(0,0,1,1,3,3))\). By the real skip convention of §45 the displayed labels are \(1,2,3,4,5,7\); the actual sixth label \(c\) and final minimal label \(y=8\) are not dummy points or extra coordinates in this frozen key. Write again \((a,x,u,b,z,c,w,y)=(1,\ldots,8)\); \(a,x,y\) are minimal, \(D(u)=D(b)=\{a\}\), and \(D(z)=\{a,x\}\). If \(c\parallel w\), then \(D(w)=\{a,x\}\) too. Since \(c\) is not minimal, it waits for at least one of \(a,x\): any of its other possible predecessors \(u,b,z\) gives the same relation by transitivity. It may have \(z<c\).
+
+Use \(p,R,T,V\) from §45 and put \(U=\Pr(y\prec w)\). The new law-level inequality for this actual \(c\parallel w\) scope, with no size, degree or width restriction, is
+\[
+ 2h_y-1+54p+12R+18T+6V+72U\ge72 .
+\]
+The five events are \(x\prec a,\ c\prec z,\ w\prec c,\ w\prec z,\ y\prec w\), all reverse relative to the actual mean numbering \(1<2<3<4<5<6<7<8\); a forced zero is still zero, not an altered source event. The coefficient sum is \(54+12+18+6+72=162\). The same original A.6, A.7, unrestricted A.9 and perturbation give \(2h_y-1<17.931\), hence the author entrance gives strictly less than \(17.931+162(.333334)=71.931108<72\). No separate \(h_w\) cap is needed here. If \(c<w\), apply the true predecessor branch of §45 with the original displayed cap \(h_w\le7.064\). One predecessor gives \(h_w>7.33279\); two use the signed [true four-label span](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c7c71055df36cb8ab5a33590655141e536d94db0/research/d9/EARLY_PREFIXES_A9_FOUR_LABEL_SPACING_AND_SIX_MAXIMA_SUBDOMAIN_2026-12-16.md#L45-L49) on \(2,\ldots,5\), giving \(h_w\ge7.0858\), not relying on a hidden \(d=3\) cap.
+
+### Exact joint word weights
+
+Delete \(x,z,w,y\), fix the whole remaining true word, and let \(r,t\) be the one-based ranks of \(a,c\). Let \(A,B,C,Y\) denote the first actual successor slots of \(x,z,w,y\), with final slot retained if absent. Thus \(A\le B,C\), and both \(z,w\) may reenter starting at slot \(r+1\), with genuine upper caps \(B,C\). Write their slots as \(j,k\), and \(v=[w\prec z]\); take both actual orders at equality. Then \(n=\min(A,j,k)\) true slots restore \(x\), with \(\min(n,r)\) hits of \(p\), and the rank of \(w\) after those restores but before \(y\) is \(s=k+2-v\), independent of the slot of \(x\). The \(R,T\) indicators are \([j>t],[k\le t]\).
+
+If \(k>Y\), then \(y\prec w\) always, so its weight 72 already pays the whole target. If \(k\le Y\), then \(x,w\) occur before the first true \(y\)-successor boundary, while \(z\) does so precisely for \(j\le Y\). The true \(y\) slot count is therefore
+\[
+ K=Y+2+[j\le Y],\qquad s\le K .
+\]
+The mean of \(2f_y-1\) in these \(K\) restores is \(K\), and \(U\) has exactly \(s\) hits. Divide the score by six; \(K/6+12s/K\ge2\sqrt{2s}\). The total six-scaled excess over 12 for this group is bounded below by
+\[
+ K\left(n[\,2\sqrt{2(k+2-v)}-12+v+2[j>t]+3[k\le t]\,]+9\min(n,r)\right).
+\]
+In particular the exact \(K\) weight is kept: the groups with \(j>Y\) and \(j\le Y\) are not equal-mass groups. If \(n\le r\), the bracket plus the \(p\) payment per word is at least \(2\sqrt6-3>0\). Otherwise \(A>r\), and \(t>r\) either because \(a<c\) or because \(x<c\) gives \(t\ge A\).
+
+### Analytic tails and the finite residual
+
+For \(r\ge2\) and \(k\le j\), at least one of \(R,T\) hits, \(n\le k\), and \(2\sqrt{2(k+2-v)}+v\ge2\sqrt{2(k+2)}\). Before subtracting 12, the per-word bound \(2\sqrt{2(k+2)}+2+18/k>12\) holds directly for \(k\ge16\); for \(k\le16\) use \(18/k\ge20.25/(k+2)\) and AM–GM on the two square-root terms and this rational term. For \(k>j\), each real column has constant \(K=Y+3\). Its \(j\)'s range from \(r+1\) to \(\min(B,k-1)\), with mean at most \((k+r)/2\); the aggregate \(p\) credit per true word is thus at least \(18r/(k+r)\ge36/(k+2)\). AM–GM gives \(2\sqrt{2(k+2)}+36/(k+2)\ge3\sqrt[3]{72}>12\). No cross-column equal weighting is used.
+
+For \(r=1\), we have \(A,t\ge2\). All \(k\ge15\) are individually paid by \(2\sqrt{2(k+2)}+9/k\ge12\), allowing \(C'=\min(C,Y,14)\). For an extra row \(j>C'\) the true \(K\) is constant within the row. When \(j\le t\), the \(T\) term gives the lower bound \(2\sqrt{2(k+1)}+4+9/k>12\) (use \(9/k\ge(135/14)/(k+1)\) for \(k\le14\)). When \(j>t\), \(R=1\). Ignoring \(T\), any possibly negative term has bound \(9+k(2\sqrt{2(k+1)}-9)\); for a nonnegative coefficient the constant 9 already suffices. The first five terms starting at \(k=2\) are greater than \(.79,-1.03,-1.71,-1.36,-.11\); all later terms are positive. The worst prefix is greater than \(-3.42\), paid by this same row's \(k=2\) with \(n=2\) and true \(T=1\), worth 6. Hence remove those full rows, keeping \(j=2,\ldots,b=\min(B,C')\) and \(k=2,\ldots,C'\). All remaining terms now have \(K=Y+3\).
+
+With \(A\) still real, the normalized difference when \(t\) moves from \(s_0-1\) to \(s_0\) has sign of \(3b-2C'+1-(\ell-1)/2-1/\ell\), where \(\ell=\min(s_0,A)\) and \(3\le s_0\le b\). Indeed the changed row and column sums are \(\ell(C'+1)-\ell(\ell-1)/2-1\) and \(\ell(b+1)-\ell(\ell-1)/2-1\), with the two real same-hole orders already in those sums, and coefficients \(-2,+3\), respectively. The normalized expression is nonincreasing in \(\ell\ge2\); beyond \(b\) only the positive \(T\) reward can increase. Thus test \(t=2,b\) (deduplicated when \(b=2\)).
+
+For each such pair sum the following integer contributions over \(2\le j\le b,\ 2\le k\le C'\), with both \(v\) terms at a tie:
+\[
+ d=\operatorname{isqrt}(80000(k+2-v))-1200+100v+200[j>t]+300[k\le t],\qquad
+ 900+d\begin{cases}\min(j,k)&d\le0,\\2&d>0.\end{cases}
+\]
+Here \(\operatorname{isqrt}\) is the floor of the positive square root. This is a lower estimate after factoring out the true \(K\) and scaling by 100; it uses \(2\le n\le\min(j,k)\). Starting at \(C'=b\), add columns up to the first nonnegative column increment or the physical cap 14; after \(b\) those increments are nondecreasing because \(v=T=0\). The independently recomputed 25 endpoints, in increasing \(b=2,\ldots,14\), are
+\[
+\begin{array}{c|rrrrrrrrrrrrr}
+t=2&152&501&570&503&852&2197&5320&11171&20492&33285&49012&67859&90022\\
+t=b&-&41&180&1423&4752&11094&21492&34985&51930&71821&93832&119133&148150 .
+\end{array}
+\]
+The least remainder is 41 at \((r,b,t,C')=(1,3,3,6)\) in the relaxed endpoint bound, not a claimed minimum of true whole posets.
+
+### Refutation of the preceding two-gap price, and exact status
+
+The earlier price \(\mathcal F\) of §45 need not reach 17.44 under just \(p,R\le q_0,\ h_c-h_z\ge.6666,\ h_w-h_c\ge.6666\) and \(c\parallel z,w\). The true eleven-point model with complete masks \((0,0,1,1,3,13,3,0,63,319,831)\) gives \(N=2244\), \((N_p,N_R,N_T,N_V,N_G)=(704,748,902,660,204)\), and rank sums \((12456,14736,16632,13464)\) for \(z,c,w,y\). It satisfies the two gap and two probability hypotheses and has \(\mathcal F=3901300/224400=17.385472\ldots\). Keep the same eight-head and instead append a real chain with head supports \(63^3,127^6\) (each point also waits for the earlier chain). It still satisfies those four hypotheses, has \(N=3468,h_y=9\) so \(2h_y-1=17\), and \(\mathcal F=6012100/346800=17.335928\ldots\). Both fail the original bound on \(T\), not the original B.6 entrance. This is why simply adding the final minimum's **global** rank cap to that older price does not repair it; the new price retains the actual relative event \(y\prec w\). No extra-predecessor variant of the new price is admitted.
+
+Exactly L775 is newly accepted, disjoint from all 503 prior semantic keys, with its 25 endpoints still load-bearing. Unrestricted original B.6 is now **504/831 = 459 paper + 45 structured finite**, 327 residual. The three exact keys of §45 are not counted again. The original full-law A.6/A.7/unrestricted A.9, perturbation and displayed-cap inputs continue to apply; no old per-row test count is inferred. No change to the D9-restricted/native results or the separate 105 set.
