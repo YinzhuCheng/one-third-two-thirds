@@ -116,3 +116,67 @@ Group skeletons by their actual \(T\)-slot increment vectors, after dividing eac
 For both native heads the true absolute exterior chain \((63,447,959,1983,4031)\) is width four, D9 and strict minority. On the native 9/weight-2 head the two real \(T\)-ranks contribute **243,96**, with \((N,N(b\prec a),J)=(1520,458,339)\). On the native 11/unit head they contribute **471,−57**, with \((1407,458,414)\). The later-rank bin has exactly the same 414 true words and all five hit counts on both heads; changing its \(\delta(ST)\) weight adds 153 without changing support. The 15/unit true width-four D9 chain \((79,335,847,1887,3967,8063)\) has \((5257,1611,8188)\), with eight true physical slot positions in the indicated split group. This confirms the need for the nominal-window, not a seven-physical-slot, argument.
 
 **Receipts, net zero.** Compact normalized typed keys are \(\texttt{["two\_chain",[0,[0,1,2,3,4],[0,0,1,1,2,5,9,7],0]]}\) (SHA \(\texttt{cec6f0161bac714b49f0f48dd18b5715411958eff85397318bc644a0108ec44e}\)) and the version with \(11,7\) at the end (SHA \(\texttt{ed861f5b326f20ffad9d7868aa7644573c8aecf14209dd0e2a3b116fd9de76ff}\)), each with the complete singleton original alias identified above. Independent exact mathematics is **whole F** on each true entrance. Old V315 items 33/35, held255, original-positive Q8, \(\texttt{receipts/q8\_strict.log}\) L18/20, furnish respectively **136 and 120 historical flags**, from \(9/19/37\) counts \(96/20/20\) and \(11/13/19/37/71\) counts \(40/30/20/18/12\). They have minima 165 and \(639/4\), with no subdivision. These are unlike the new 1125/821 intervals and the two 100-input paper branches: no old-flag retirement number or present grade change follows. Current width-specific grade **unverified**, net zero in both widths. The four-head unit-price mechanism is not a new original-alias receipt; do not add the changed heads or reuse ord280's 1,135 signs.
+
+## Later finer reconstruction: six real-slot boxes for the ord280 original price
+
+Keep the exact native ord280 head and its \(J=\delta(cv)+\delta(Rc)+\delta(SR)+\delta(TS)\) = \(3([cv]+[Rc]+[SR]+[TS])-4\), with the true ideal, true private chain and D9 hypotheses above. Here \(\delta(ab)=3[a\prec b]-1\) for an individual original word. **The new six-box argument treats width four.** There is no extra strict minority assumption.
+
+For a complete actual exterior word write \((B,U,V,C,r,s,t)\) for \(h_b,h_u,h_v,h_c,h_R,h_S,h_T\). The real deadlines satisfy
+\[
+ h_a=0,\quad B\le C\le3,\quad U\le r\le4,\quad V\le t\le4,\quad \max(B,U)\le s\le5 .
+\]
+The first exterior point must wait for at least one point of the genuine four-antichain \(\{c,R,S,T\}\): if it missed them all, the true head ideal would forbid it being their predecessor, forming a five-antichain. Thus take the disjoint gates \(C=0\), \(C>0,r=0\), \(C,r>0,s=0\), and \(C,r,s>0,t=0\). The last implies \(V=0\), and the empty word belongs to the first.
+
+### One actual-hole assignment, two endpoints and one optional debt
+
+Delete only \(T\), retaining the actual head order of all other seven names and the entire fixed exterior word. Let \(\mathbf j\) be the seven real hole indices (including \(j_a=0\)), \(A_{\mathbf j}(z)=\#\{i:j_i\le z\}\), and \(i_v,i_S\) the zero-based ordinal positions of \(v,S\) in this retained word, including its exterior labels. On this very skeleton \(\pi\) and for cutoff \(z\ge j_v\), the exact \(T\) slot number and untruncated count before \(S\) are
+\[
+ n_\pi(z)=z+A_{\mathbf j}(z)-i_v,\qquad p_\pi=(i_S-i_v)_+.
+\]
+Thus
+\[
+ F_\pi(z)=(3[cv]+3[Rc]+3[SR]-4)n_\pi(z)+3\min(p_\pi,n_\pi(z)).
+\]
+The release is after \(v\) because \(D(T)=\{a,v\}\) and \(a<v\). When \(T,S\) share an exterior hole, their two possible sides are represented by actual insertion positions, not counted as one. For the same labelled \(\mathbf j\), all these skeletons move by the same increment in \(z+A_{\mathbf j}(z)\). The sum \(G_{\mathbf j}(z)=\sum_\pi F_\pi(z)\) is concave in that common increment.
+
+For a cutoff box \([\ell,H]\) take \(m_{\mathbf j}=\min(G_{\mathbf j}(\max(\ell_t,j_v)),G_{\mathbf j}(H_t))\). All hole vectors bounded by \(\ell\) on the seven retained names are present in every actual word of the box, whereas some other vectors bounded by \(H\) may be absent. Hence a valid common bound is
+\[
+ \sum_{\mathbf j\le\ell}m_{\mathbf j}+
+ \sum_{\mathbf j\le H,\ \mathbf j\not\le\ell}\min(0,m_{\mathbf j}),
+\]
+where those vector comparisons ignore the \(t\) coordinate. This retains the signed \(S\prec R\) reserve before taking a negative part; no reserve or actual word is paid twice.
+
+For reproduction the seven-head masks are \((0,0,1,1,2,5,7)\) in physical order \(a,b,u,v,c,R,S\); their **144** legal naked orders are the only fixed permutations used. Assign nondecreasing actual hole indices along each such order within the box. A name at zero-based seven-head rank \(i\) in hole \(j_i\) is at position \(i+j_i\) in the actual word. Aggregate each endpoint by the same real vector \(\mathbf j\), then take its smaller endpoint and the applicable optional negative part.
+
+| Disjoint gate | \(\ell\) | \(H\) | Hole patterns | Guaranteed reserve | Optional debt | Lower bound |
+|---|---|---|---:|---:|---:|---:|
+| \(C=r=0\) | \(\texttt{0000000}\) | \(\texttt{0040054}\) | 30 | 469 | −63 | **406** |
+| \(C=0,r>0,V=0\) | \(\texttt{0000100}\) | \(\texttt{0400454}\) | 70 | 628 | −599 | **29** |
+| \(C=0,r>0,V>0\) | \(\texttt{0010101}\) | \(\texttt{0440454}\) | 350 | 753 | −679 | **74** |
+| \(C>0,r=0\) | \(\texttt{0001000}\) | \(\texttt{3043054}\) | 250 | 647 | −201 | **446** |
+| \(C,r>0,s=0\) | \(\texttt{0001100}\) | \(\texttt{0043404}\) | 100 | 922 | −351 | **571** |
+| \(C,r,s>0,t=0\) | \(\texttt{0001110}\) | \(\texttt{3403450}\) | 631 | 1495 | −543 | **952** |
+
+This uses **654 structurally distinct endpoint pairs** (their two actual \(t\) ranks differ), of which **639** have unequal numerical endpoint values, and **1410 optional negative-part captures**, of which **215** are genuinely negative. The finite signed moments still carry the proof; 29 is a bound of this assembly, not a claimed sharp whole-branch minimum. As coverage relative to the earlier **1,135 intervals**, the first three gates account for \(350+220+60=630\) whole intervals; the last uses the \(t=0\) projection of each of the other **505**. The \(505\cdot4=2020\) abstract \(t=1,2,3,4\) windows in that old final gate are legitimate bound inputs for width five, not tested by this six-box argument. This is a finer full mathematical substitute in **width four** only. No inference changes the wider earlier proof, the historical 148 V315 flags, or either current catalogue grade.
+
+**True fourth-gate and late-hole calibrations.** With the original eight-head masks, \((137,397,911)\) is a complete exterior chain of true width four, D9 and strict minority. The first point truly waits for \(a,v,T\), so \(T\) is its only predecessor among \(c,R,S,T\), and the actual \((N,N(ba),N(cv),N(Rc),N(SR),N(TS),J)\) is \((4676,1040,487,2223,2110,4020,7816)\). The true chain \((63,383,895,1919)\) in the same class gives \((1403,443,502,615,481,408,406)\). Its real \(T\)-holes 0 and 1 have respectively 602 and 234 words, of scores 601 and 3; holes 2, 3 and 4 each have 189 words, hit counts \((82,82,66,0)\) and score \(-66\). Above hole 1 each new \(T\)-position is after all seven returned head labels, so the same true debt is paid three times, not replaced by an assertion of positivity in each hole.
+
+## Separate common replacement price for the three original references
+
+Keep the actual full native entrances of ord277, ord280 and ord281 as identified above; in particular the eight-label heads end in the complete \(T\)-mask 9 or 11, **not a degree bound of 11**. On the five named comparisons \((vu,cv,Rc,SR,TR)\), all are genuine incomparabilities and opposite to the three actual reference words in the physical order stated above. This makes \((3,2,2,1,0)\) a common legally chosen replacement weight vector. It deliberately changes the price:
+\[
+ D_\pi=3\delta(vu)+2\delta(cv)+2\delta(Rc)+\delta(SR)
+       =9[vu]+6[cv]+6[Rc]+3[SR]-8.
+\]
+No actual placement of \(T\) changes \(D_\pi\). Therefore a real seven-head skeleton has contribution \(D_\pi n_\pi(t)\). In the mask-9 case the release is after \(v\); in the mask-11 case it is after both \(v,b\), using their actual maximum position. Fix all six non-\(a,T\) deadlines; for a cutoff interval \([d,H]\) group by the vector of actual numbers of seven-head labels in each of the outer holes \(d+1,\ldots,H\). Inside a group \(n_\pi(t)-n_\pi(d)\) is a common discrete position shift. The original group score is affine in this shift even when \(n_\pi(d)\) differs between its terms. Sum the smaller endpoint scores of the groups to obtain a valid bound.
+
+For nonempty words use the same actual canonical \(c,R,S,v\) gates as in the earlier proof. At the last gate for \(T=11\), both \(B,U>0\) would give a first external point of true support 9 and preempt that head in the full real \(K_c\); do not exclude it in the \(T=9\) case. Take the actual lower envelope \(t\ge V\) or \(t\ge\max(B,V)\) respectively, and upper bounds \(4,5\). The all-zero word is included. The fixed-moment endpoint reconstruction gives:
+
+| Actual \(T\)-mask | Bearing intervals in \(c/R/S/v\) gates | Minimum gate bounds |
+|---|---:|---:|
+| 9 | \(350/220/60/505\) | \(665/964/1259/1467\) |
+| 11 | \(350/220/60/286\) | \(393/786/980/426\) |
+
+All groups can use the whole allowed interval apart from the two genuine splits in mask 11's \(v\)-gate. At \((B,U,V,C,r,s)=(0,0,0,1,3,5)\) and \((0,0,0,1,4,5)\), split into \(\{0\}\) and \([1,5]\); the respective bounds on those pairs of intervals are \((2382,1608),(2886,2358)\). These are the exact covering splits used here, so the shared proof uses \(1135+916=\mathbf{2051}\) bearing finite interval bounds on the two heads, not one copy per alias. It is a whole-entry structured-finite argument with the changed score under each original true entrance, not positivity of all three original prices by this calculation.
+
+**A genuine width-five control against a simpler common price.** For the ord281 complete head and absolute exterior tail \((13,287,831,1855,3903)\), independently recompute width five, D9 and strict minority, \(N=9390,N(ba)=2824\). The five centered original counts in the order above are \((2781,-2370,540,-1227,-1569)\). The first four at equal weight score \(-276\) and adding any nonnegative multiple of \(TR\) only worsens that price; the actual new common price gives **3456**. The ord281 old original score is distinct and positive here (4458). This is a boundary to the equal-weight replacement cone, not an original-score or balance counterexample. All checks above were independently reconstructed in actual original integer counts. None changes present width-grade receipts.
