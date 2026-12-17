@@ -1522,7 +1522,7 @@ Fix the true \(r,s\) roles separately from each original reference, never after 
 \[
  A=4U+R+2S+3W_0,\qquad B=3U+R+2S+2W_0 .
 \]
-The proof gives \(A_E\ge175,\ B_E\ge28\) for each complete true exterior word, with no claim of sharpness. It is **structured finite**, not paper-only: 56 early-\(v\) and 60 late-\(v\) shared short endpoint inputs still bear the conclusion.
+The proof gives \(A_E\ge175,\ B_E\ge28\) for each complete true exterior word, with no claim of sharpness. The original certificate used 56 early-\(v\) and 60 late-\(v\) shared short endpoint inputs. The [analytic replacement below](#analytic-replacement-of-the-116-early-b-input-checks) no longer evaluates those individual inputs.
 
 ### Original real restorations and the analytic late-\(b\) bound
 
@@ -1585,7 +1585,57 @@ Take the same seven masks and complete tail \((3,167,423,951,1983,4031)\) with r
 
 Frozen 085 native \(\mathtt{v\_first}\), phase0/mode0. Physical head \((0,0,1,1,5,7,7)\), common normalized mask \((0,0,1,1,7,7,5)\). cid47/r1 (flat0 269), literal \(\mathtt{0123564}\), colex \([[1,4],[6,1],[9,3],[10,2]]\), has the original \(A\) with \(W=\mathrm{raw4}\), \((r,s)=(5,6)\). cid47/r2 (flat0 270), literal \(\mathtt{0123654}\), colex \([[1,3],[7,2],[8,1],[10,2]]\), has the original \(B\) with \((r,s)=(6,5)\). Typed/raw/full original colex group hashes (numeric compact outer array＋LF) are \(\mathtt{df9b7f1beeec116e455b8e3090dcf8f656f878806646a7252458244aea551fd2}\), \(\mathtt{268681dd48a5feedec1703c2440d9216a8894803957e552bdaeab59ab7f68fff}\), \(\mathtt{b188731364a9abf07740ca0162ab2836e50b0dce88159d71c2623f05919f6ee1}\). No alias can be relabeled into the other price simply by exchanging coefficient weights.
 
-The same original physical packet carries the complete \(K_v\) gate just discussed. Historical 2622 exact rows L1042 / L2555 describe the old mixed-pair / canonical-first proofs; the latter's 264,600 old canonical-first profiles are **not** a current receipt retired by this section. 624/622, 702 and 834 have no positive exact match to the current key. The positive +65 route is not fully resolved for this key: the exact phase-0 mode-0 roster, or an exclusive criterion that distinguishes an original bank containing \(ub\) from an original bank with only a single unit term, is missing. Therefore do not infer P, F, or U from historical labels or search absence. This section is an independently reviewed finite **mathematical** mechanism with 116 short input checks, not a formal source transfer; rated key count, proof-grade denominator and all current ledgers are unchanged.
+The same original physical packet carries the complete \(K_v\) gate just discussed. Historical 2622 exact rows L1042 / L2555 describe the old mixed-pair / canonical-first proofs; the latter's 264,600 old canonical-first profiles are **not** a current receipt retired by this section. 624/622, 702 and 834 have no positive exact match to the current key. The positive +65 route is not fully resolved for this key: the exact phase-0 mode-0 roster, or an exclusive criterion that distinguishes an original bank containing \(ub\) from an original bank with only a single unit term, is missing. Therefore do not infer P, F, or U from historical labels or search absence. This is a mathematical proof, not a formal source transfer; rated key count, proof-grade denominator and all current ledgers are unchanged.
+
+### Analytic replacement of the 116 early-\(b\) input checks
+
+The four original insertion lower bounds \(\Phi_A,\Phi_B,\Lambda_A,\Lambda_B\), the actual earliest-slot grouping and the late-\(b\) chord above are unchanged. The different final step below removes the old \(56+60\) separate cutoff inputs: it bounds the same one-variable curves with fixed degree-four Bernstein coefficient inequalities and locates the remaining vertex by differences, rather than substituting every integer \(\alpha\) or testing clipped integer vertices. The fixed-degree algebra and coefficient signs remain part of this proof; this is not a claim that no integer identity is checked.
+
+For the ordinary curves write \(24 f(x)=\sum_{j=0}^{4} c_j x^j\) on the stated interval \([L,R]\) (zero higher coefficients as needed). If \(B_k\) is the degree-four Bernstein coefficient of \(f(L+(R-L)t)\), the exact proof rule is
+\[
+288B_k=\sum_{i=0}^k \frac{12\binom{k}{i}}{\binom4i}(R-L)^i
+                 \sum_{j=i}^4\binom ji c_j L^{j-i}\quad (0\le k\le4).
+\]
+The basis is nonnegative and sums to one on \(0\le t\le1\). To expand the only quartic sum, use
+\[
+Z_* = S_3+(\beta+\gamma-2\alpha+3)S_2+
+(\beta-\alpha+1)(\gamma-\alpha+2)S_1,\qquad S_j=\sum_{k=1}^{\alpha} k^j .
+\]
+Each table entry is the smallest of the *five coefficients*, scaled by 288, not an estimate obtained by sampling the curve. For \(\Phi\) take \(n=5\), for \(\Lambda\) take \(n=6\); use \([0,n]\) except for the one indicated split.
+
+| \((w,r,s)\) | \(\Phi_A\) | \(\Phi_B\) | \(\Lambda_A\) | \(\Lambda_B\) |
+|---|---:|---:|---:|---:|
+| \((a,a,a)\) | 133056 | 102816 | 33120 | 28224 |
+| \((n,a,a)\) | 62496 | 69696 | 33120 | 38592 |
+| \((a,n+1,a)\) | 511488 | 419040 | 121824 | 102816 |
+| \((a,a,n+1)\) | 346752 | 168768 | 133920 | 96768 |
+| \((a,n+1,n+1)\) | 653760 | 481824 | 738720 | 526176 |
+| \((n,n,a)\) | 274176 | 233856 | 109152 | 138816 |
+| \((n,n+1,a)\) | 481248 | 516960 | 121824 | 154656 |
+| \((n,a,n+1)\) | 223752 | 26832 | 219456 | 123984 |
+
+For the last row of \(\Phi_B\), the two coefficient lists on \([0,3]\), \([3,5]\) are \((187488,171360,102600,44712,33984)\) and \((33984,26832,40640,86160,168768)\). The ordinary curve \((n,a,n)\) is already the boundary \(i=n-a\) below.
+
+For the remaining family \((w,r,s)=(n,a,b)\), put \(b=a+i\), \(0\le i\le n-a\). Here \(b\) is a length, not the original head name. The substituted terms include
+\[
+\begin{gathered}
+D_{wr}=a(n+1),\quad D_{ws}=b(n+1),\quad D_{rs}=a(b+1),\quad
+E_{ws}=\binom{b+1}{2},\quad E_{sr}=\binom{a+1}{2},\\
+P_s=(n+2)\binom{a+1}{2},\quad P_w=a(b+1)(b+2)/2,\quad
+T=a(b+1)(n+2),\qquad Z_*=\sum_{k=1}^a k(k+i+1)(k+n-a+2).
+\end{gathered}
+\]
+Use the displayed \(f(i)=f(0)+di+e\binom i2\) from the original reduction. For \(\Phi_A\), \(d+e=57+20a+24\binom a2+20\binom a3>0\), so only \(i=0,1\) can minimize. Their Newton coefficients in \(a\), in increasing order, are \((217,109,-17,16,40)\) and \((175,57,7,36,40)\); the first has forward difference at least \(109-17a>0\) in range. For \(\Phi_B\), \(12\binom a2+14\binom a3\le52a\) on integer \(0\le a\le5\), since the left side divided by \(a>0\) is increasing there with endpoint value 52. Thus \(d+e\le-27-5a<0\) and \(d+2e=39-9a+12\binom a2+14\binom a3>0\) (the linear part is positive through 4; the extra term covers 5). The unconstrained integer minimum is at \(i=2\); using it is a lower bound even if that hole is absent. Its value is
+\[
+122-48a+6\binom a2+32\binom a3+28\binom a4.
+\]
+Its forward difference increases, is \(-4\) at \(a=2\), and \(94\) at \(a=3\). Thus its minimum is 28 at \(a=3\), where \(i=2\) is truly in the interval.
+
+For \(\Lambda_A,\Lambda_B\), \(d+e\) is \(41+11a+54\binom a2\) and \(28-20a+36\binom a2\), respectively; both are positive on the integer range (for the second, use \(a=0\) or \(8+(a-1)(18a-20)>0\)). The two \(i=0,1\) lists for \(\Lambda_A\) are \((115,59,109,81)\), \((129,43,163,81)\); for \(\Lambda_B\) they are \((134,70,74,54)\), \((144,32,110,54)\). The vertex family therefore has the same four lower bounds \(175,28,115,134\), with no per-integer vertex test. Along with the Bernstein bounds, the total true-word scores retain \(A_E\ge175,\ B_E\ge28\) and nonnegative late layers. The existing late-\(b\) concave chord, not an additional five-point check, still supplies that disjoint part of the proof. The old per-window inputs no longer bear this mathematical proof. No current source grade or historical finite binding is inferred: the unresolved \(+65\) question above still applies.
+
+### Degree-ten boundary, preserving the real first gate
+
+The complete masks \((0,0,1,1,5,7,7,11,175,431,1007,2031,4079)\) have the same true head and a single real chain as exterior. Now \((h_a,h_b,h_u,h_v,h_W,h_r,h_s)=(0,0,1,0,6,1,3)\), so the first gate still holds and exactly \(W\)'s late budget has increased from five to six. All ordinary outside points are above \(a\), and the complete \(K_v\) is the head. The degree vector is \((1,4,3,5,10,4,6,4,2,2,1,1,1)\); only \(W\) exceeds nine. A real four-antichain is \(\{3,4,5,6\}\), and the four chains \((0,2,4),(1,5,9,10),(3,7,8,11),(6,12)\) cover the actual model. Two independently reproduced full counts give \(Z=1134\), with hits \((ub,rv,sr,Ws,ba)=(408,186,354,417,302)\). Hence \((U,R,S,W_0)=(90,-576,-72,117)\), and \(A=-9,\ B=-216\) even with strict \(b\) minority. This is a true boundary for both fixed prices when the \(W\) window is relaxed, not a D9 counterexample.
 
 ## Two D5 children under the true first gate: cid23 mathematics, no live source grade
 
