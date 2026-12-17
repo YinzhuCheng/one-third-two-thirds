@@ -1639,7 +1639,7 @@ The complete masks \((0,0,1,1,5,7,7,11,175,431,1007,2031,4079)\) have the same t
 
 ## Two D5 children under the true first gate: cid23 mathematics, no live source grade
 
-The actual ideal \(H=(a,b,u,v,C,F,G)\) has complete masks \((0,0,1,1,3,5,5)\). Fix \(F,G\) by the original reference **before** examining any exterior; no interchange of actual successor sets. Use \(\delta(ij)=3N(i\prec j)-Z\), \(U=\delta(ub)\), \(Y=\delta(vu)+\delta(Cv)+\delta(FC)+\delta(GF)\), and original \(P=U+2Y\). Independently reviewed paper under the true original gate gives a **sharp \(P_E\ge21\) on every fixed complete actual exterior word**. The broader endpoint interval below is a distinct, still structured-finite result. The current receipt of the original key is not decided by either mathematical proof.
+The actual ideal \(H=(a,b,u,v,C,F,G)\) has complete masks \((0,0,1,1,3,5,5)\). Fix \(F,G\) by the original reference **before** examining any exterior; no interchange of actual successor sets. Use \(\delta(ij)=3N(i\prec j)-Z\), \(U=\delta(ub)\), \(Y=\delta(vu)+\delta(Cv)+\delta(FC)+\delta(GF)\), and original \(P=U+2Y\). Independently reviewed paper under the true original gate gives a **sharp \(P_E\ge21\) on every fixed complete actual exterior word**. The broader endpoint interval below is a distinct, still structured-finite result; its [later certificate](#wider-window-follow-up-initial-segment-elimination-and-the-long-tail-boundary) removes the flow network. The current receipt of the original key is not decided by either mathematical proof.
 
 All actual outside points are above \(a\). On a fixed exterior word, write the genuine late cutoffs \((B,U_0,V,c,f,g)=(h_b,h_u,h_v,h_C,h_F,h_G)\) (the score \(U\) must not be confused with window \(U_0\)). D9 supplies \(0\le B,V\le4,\ c,f,g\le5,\ B\le c,\ U_0\le\min(f,g)\). In the original full \(K_v\), a real first outsider missing \(u,v,C\) cannot wait \(F\) or \(G\) (both actually wait \(u\)); it has complete support at most 3, can retain the actual first five names, and preempts the displayed mask 5. Hence \(\min(U_0,V,c)=0\). This gate is needed for the paper proof below, not assumed for the wider endpoint theorem.
 
@@ -1683,7 +1683,7 @@ Sharp true model: append the complete physical masks \((31,159,447,959,1983)\). 
 
 ### Wider window domain: strict interval still has finite endpoint dependencies
 
-Drop the true first gate but retain complete real cutoffs, all ordinary outside points above \(a\), and the stated D9 caps. The interval for \(\lambda U+Y\) strictly positive on every true exterior is \((2/19,17/16)\), with endpoint nonnegativity still **structured finite**. Original endpoint proof uses the actual weakly increasing slot assignments of 160 genuine head words (9,100 raw vectors, \(52,950\) true recovers), with integer coordinate-downward transport of signed deficits and capacity-limited donors. For \(2U+19Y\) it uses all 9,100 vectors, exact demand/flow \(216327\). For \(17U+16Y\) keep the actual \(h_v=0\) stratum separate (1,820 vectors, demand/flow \(27876\)); for true \(h_v\ge1\) combine only slots \(q_v=0,1\) guaranteed simultaneously present (7,280 vectors), deduct reserve 54 and demand/flow is \(189801\). Do not merge arbitrary coordinatewise lower sets: two individual positive lower sets can have a negative union. The independent cumulative true-slot check agreed on the sign, giving upper-endpoint minima 0 (early stratum) and 132 (late stratum), versus the original conservative 54 here; it is a cross-check, not a second load-bearing algorithm.
+Drop the true first gate but retain complete real cutoffs, all ordinary outside points above \(a\), and the stated D9 caps. The interval for \(\lambda U+Y\) strictly positive on every true exterior is \((2/19,17/16)\), with endpoint nonnegativity still **structured finite**. The historical flow proof uses the actual weakly increasing slot assignments of 160 genuine head words (9,100 raw vectors, \(52,950\) true recovers), with integer coordinate-downward transport of signed deficits and capacity-limited donors. For \(2U+19Y\) it uses all 9,100 vectors, exact demand/flow \(216327\). For \(17U+16Y\) keep the actual \(h_v=0\) stratum separate (1,820 vectors, demand/flow \(27876\)); for true \(h_v\ge1\) combine only slots \(q_v=0,1\) guaranteed simultaneously present (7,280 vectors), deduct reserve 54 and demand/flow is \(189801\). Do not merge arbitrary coordinatewise lower sets: two individual positive lower sets can have a negative union. The independent cumulative true-slot check agreed on the sign, giving upper-endpoint minima 0 (early stratum) and 132 (late stratum), versus the original conservative 54 here; it is a cross-check, not a second load-bearing algorithm.
 
 Endpoint equality appears in complete width-four D9 exterior tails \((31,191,447,959,1983)\) with \((Z,N(ba),U,Y)=(520,148,38,-4)\), and \((27,155,447,959,1983)\) with \((755,230,-80,85)\), respectively. On the independently reproduced allowed cutoff envelope, the two exact endpoint scores never simultaneously vanish. Hence every strict convex mixture of endpoints is positive; both true models show the interval cannot extend as a common strictly positive price. The broader finite result is **not** discharged by the paper proof on the original norm-gated domain. Both results are neutral mathematics until an exact live source transfer is separately audited.
 
@@ -1692,3 +1692,73 @@ Endpoint equality appears in complete width-four D9 exterior tails \((31,191,447
 Original packet \(\texttt{31d4fd6c\ldots}\), \(\texttt{v_first}\), phase 0, mode 0. The two literal words are \(\texttt{0123456}\) (flat ordinal 144, zero-based; colex \(\texttt{[[1,1],[3,2],[5,2],[8,2],[12,2]]}\)) and \(\texttt{0123465}\) (145; \(\texttt{[[1,1],[3,2],[5,2],[11,2],[12,2]]}\)). This is one normalized key \(\texttt{["v_first",[0,[0,1,2,3],[0,0,1,1,3,5,5],0]]}\), not two obligations. \(C=\mathrm{raw}\,4\) and \((F,G)=(5,6)/(6,5)\), respectively. The exact original prices on both aliases are \(U+2Y\). Under the original singleton entrance there are two true minimal elements \(a,b\) and every other actual element is above \(a\). On the full canonical \(K_v\), after the actual fixed names, strict mask preemption allows neither an extra bare 1 nor an extra bare 3 ahead of the displayed first D5; it does not forbid actual extra D5/7 points.
 
 Historical 2622 rows 1729 and 1694 encode the same finite shape up to that actual relabeling: 36 ordered pairs of cutoffs, 24 proved algebraically and 12 requiring slot-coefficient signs, with a 16-leaf historical binding. Do not count that twice or infer a **current** F from either receipt. No exact positive hit was found in the current 622/624, 702, or 834 finite manifests. The open source question remains membership in the 47 mode-0 keys of the \(+65\) receipt, or an exclusive selector proving that \(+65\) required the *single* original unit direction \(2\prec1\), not a bank containing it along with other directions. This bank contains that direction and four others. Thus no current P/F/U is inferred for this key here; this section changes no grade, denominator or live dependency binding. Neither \(\texttt{cid23/r3+r5}\) nor any other source group is included.
+
+### Wider-window follow-up: initial-segment elimination and the long-tail boundary
+
+Write \(L=2U+19Y,\ H=17U+16Y\) for the same endpoint prices, not the paper price \(P=U+2Y\) or the seven-point ideal \(H\) above. This structured-finite replacement **does not use a flow network**. It allows \(B\le c\le5\) (in particular \(B\le5\)), \(h_u\le\min(f,g)\), \(V\le4\), \(f,g\le5\), no native first gate. With fixed complete ordinary exterior word, restore the same physical seven labels. After restoring all but \(F,G\), their positions have a common left end and actual lengths \(r,s\); there are \(rs+\min(r,s)\) restores, \(\sum_{j=1}^r\min(j,s)\) hits of \(GF\), and \(ps+\min(p,s)\) hits of \(FC\) when \(F\) has \(p\) positions before \(C\) (zero if \(C\) is before \(u\)). Both physically distinct shared-hole orders remain in the denominator.
+
+For a reproducible certificate use \(q=(q_b,q_u,q_v,q_C,q_F,q_G)\), where each \(q_i\) counts exterior letters before that mark. Enumerate the 160 actual head orders, with \(a\) in zero gap. Assign weakly increasing \(q\) along each such order with six caps \((5,5,4,5,5,5)\), and sum the chosen score \(L\) or \(H\), word by word (\(\delta(ij)\) contributes \(3[ij]-1\)). This generates 54,600 labeled slot assignments. For a box \([l,r]\) delete \(q\nleq r\), replace each other \(q_i\) by \(\max(q_i,l_i)\), and add integer weights with the same resulting vector. Replacing a coordinate by
+\[
+(\mathcal T_i w)(q_{-i})=\min_{l_i\le j\le r_i}\sum_{k=l_i}^j w(q_{-i},k)
+\]
+lowers the full rectangular sum for all admissible cuts in that box: for its actual cutoff each disjoint \(q_{-i}\) fiber contains one of the compared prefixes. Repeat on the five remaining coordinates. This step uses independently minimized prefixes only as lower estimates, not as independent true exterior laws. Missing entries are zero. Boxes below intersect the compatible cutoffs; they partition all 9,555 such cutoffs independently at each price. Use order \((g,h_u,V,f,B,c)\) for \(L\), \((g,h_u,f,V,c,B)\) for \(H\).
+
+| Price | Lower corner | Upper corner | Compatible cuts | Final lower bound |
+|---|---|---|---:|---:|
+| \(L\) | \(\mathtt{000000}\) | \(\mathtt{531553}\) | 2100 | 1650 |
+| \(L\) | \(\mathtt{000004}\) | \(\mathtt{110115}\) | 18 | 0 |
+| \(L\) | \(\mathtt{000024}\) | \(\mathtt{120125}\) | 18 | 162 |
+| \(L\) | \(\mathtt{001004}\) | \(\mathtt{121125}\) | 36 | 1575 |
+| \(L\) | \(\mathtt{000034}\) | \(\mathtt{151155}\) | 174 | 285 |
+| \(L\) | \(\mathtt{000204}\) | \(\mathtt{551555}\) | 1476 | 1314 |
+| \(L\) | \(\mathtt{002000}\) | \(\mathtt{554555}\) | 5733 | 72 |
+| \(H\) | \(\mathtt{000000}\) | \(\mathtt{534553}\) | 5250 | 960 |
+| \(H\) | \(\mathtt{000004}\) | \(\mathtt{014515}\) | 180 | 408 |
+| \(H\) | \(\mathtt{000024}\) | \(\mathtt{052055}\) | 105 | 0 |
+| \(H\) | \(\mathtt{000124}\) | \(\mathtt{050155}\) | 35 | 816 |
+| \(H\) | \(\mathtt{001124}\) | \(\mathtt{052155}\) | 70 | 54 |
+| \(H\) | \(\mathtt{000224}\) | \(\mathtt{052255}\) | 105 | 444 |
+| \(H\) | \(\mathtt{000324}\) | \(\mathtt{052555}\) | 315 | 5157 |
+| \(H\) | \(\mathtt{003024}\) | \(\mathtt{054555}\) | 420 | 1242 |
+| \(H\) | \(\mathtt{100104}\) | \(\mathtt{554555}\) | 3075 | 4152 |
+
+The two zero boxes require \(f\le1\) and \(f\ge2\) respectively, so strict interior prices are positive without the separate paper proof of 21. The actual equality models above give the same sharp open interval \((2/19,17/16)\). There are 4,311/5,665 nontrivial elimination rows and 18,836/19,616 candidate prefixes and 14,525/13,951 actual comparisons by price, with 2,961/4,095 nontrivial first-pass rows. “Seven plus nine boxes” is not sixteen arithmetic tests; the internal integer steps are still load-bearing.
+
+#### Unbounded \(B,V\) and separate sharp \(C\) windows
+
+Retain only the original \(F,G\) degree restrictions (\(f,g\le5\) and \(h_u\le\min(f,g)\)) and the structural assumptions of a true seven-point ideal, all ordinary points above \(a\), \(B\le c\). No width or strict minority is an extra proof premise. Put \(b_0=\min(B,5),v_0=\min(V,5),c_0=\min(c,5)\) and \(x=(B-5)_+,y=(V-5)_+,z=(c-5)_+\), so \(x\le z\). For a chosen endpoint let \(A_0\) be the score at the short cutoffs. After the fifth gap only \(b,v,C\) can occur; contributions of their true orders give the exact score
+\[
+A_0+\alpha y+\sum_{j=1}^{z}\{\beta+\gamma p_j+\eta q_j+\theta r_j+\kappa(p_j q_j+\min(p_j,q_j))+\xi p_j r_j\},
+\quad p_j=\min(j,x),\ q_j=\min(j,y),\ r_j=(y-j+1)_+.
+\]
+This counts the actual order at each real \(C\) gap, including both \(b,v\) orders sharing a gap before \(C\). For \(c_0=5\), with all other cutoffs fixed, let \(W(B,V,c)\) denote the fixed-price integer total and \(R(i,j)=W(i,j,6)-W(i,j,5)\). Use
+\[
+\begin{gathered}
+\alpha=W(b_0,6,5)-W(b_0,5,5),\quad
+\beta=R(b_0,v_0),\quad \gamma=R(6,v_0)-R(5,v_0),\\
+\theta=R(b_0,7)-R(b_0,6),\quad \eta=R(b_0,6)-R(b_0,5)-\theta,\quad
+\xi=R(6,7)-R(6,6)-R(5,7)+R(5,6),\\
+2\kappa=R(6,6)-R(6,5)-R(5,6)+R(5,5)-\xi .
+\end{gathered}
+\]
+Only actual active tails use their coefficients: the pure \(v\)-tail uses \(W(b_0,6,c_0)-W(b_0,5,c_0)\) when \(c_0<5\); \(b_0<5\) forces \(x=0\) and \(v_0<5\) forces \(y=0\). As a separate small-cut base check verify the **whole** score at all 1,911 compatible \(V=5\) profiles. By \(c=0,\ldots,5\) the minima are \((6918,12969,17139,20739,23769,26229)\) for \(L\) and \((1728,9408,18660,23070,27000,30450)\) for \(H\). All fifth-gap increases of \(L\) are positive, minimum 1080; for \(H\) exactly four are negative, all at \(B=c=0,g=5\) and \((h_u,f)=(2,3),(3,3),(3,4),(4,4)\). Their increments are \(-84,-318,-192,-360\), but the respective whole restored \(H\) totals are \(4212,3984,11808,12177\). A fifth-hole increment is not necessarily positive; e.g. from \((B,h_u,V,c,f,g)=(0,4,4,0,4,5)\) to \((0,4,5,0,4,5)\) it is \(-360\) for \(H\). The whole short base is what carries this branch. An actual adjacent-model witness changes the complete tail \((19,147,403,915,1983)\) to \((19,147,403,915,1975)\), removing just the last exterior point's wait for \(v\) and taking \(H\) from 12537 to 12177.
+
+At \(c_0=5\), the minima of the applicable \((\alpha,\beta,\gamma,\theta,\kappa,\xi)\) are \((1080,-1161,-33,681,-72,141)\) for \(L\) and \((372,1674,432,696,84,180)\) for \(H\). The contribution past \(y=z\) increases the score (the \(\eta\) and \(\kappa\) parts are then unchanged), so minimize over \(0\le y\le z\). For \(L\) use \(K=23\); discard positive terms except \(\alpha,\theta\), bound negative \(x,z\) terms by \(K\), and with \(a^-=\min(a,0)\) use
+\[
+ A_0+\alpha y+\beta^-K+\gamma^-\binom{K+1}2+
+ \eta^-\big(Ky-\binom y2\big)+\theta\binom{y+1}2+
+ \kappa^-\big(y\binom{K+2}2-\binom{y+2}3\big).
+\]
+This is discretely convex in \(y\) on the required interval. Among the 3,276 short \(c_0=5\) profiles, 74 have a bearing negative coefficient and 69 require nontrivial one-variable minimization. The minimum lower bound in this check is 2538, at short profile \((5,0,5,5,0,5)\) and \(y=2\). For \(H\), all \(x\) terms are nonnegative. The remaining lower bound is \(A_0+\alpha y+(\beta+\eta y)z-\eta\binom y2+\theta\binom{y+1}2\). In the only 12 profiles with negative \(\eta\) (each \(b_0=0,v_0=5\)), if \(\beta+\eta y<0\) use \(z=317\) and minimize the resulting convex quadratic on the stipulated integer range, giving minimum 1884 at short profile \((0,2,5,5,2,5)\), \(y=25\). These short coefficient and integer minimization checks are additional dependencies of the long-tail claim; neither is replaced by the elimination for \(V\le4\).
+
+Consequently \(L\) is uniformly nonnegative up to \(c=28\) and \(H\) up to \(c=322\), separately. The following true models certify the respective next-integer failures. Given cutoffs \((B,h_u,V,c,f,g)\), append a chain \(e_1<\cdots<e_n\), with complete predecessors of \(e_j\) all earlier chain labels, \(a\), and precisely the six other named marks whose cutoff is \(<j\). This yields width at most five (the exterior is a chain and the head has width four) and preserves the true \(F,G\) degree bounds. The exact original counts are:
+
+| \((B,h_u,V,c,f,g)\) | \(n\) | Width | \(Z\) | \(N(ba)\) | \(U\) | \(Y\) | Relevant score |
+|---|---:|---:|---:|---:|---:|---:|---|
+| \((25,0,7,28,0,5)\) | 29 | 4 | 45276 | 2541 | 74634 | −7608 | \(L=4716\) |
+| \((25,0,7,29,0,5)\) | 29 | 4 | 47663 | 2618 | 78925 | −8321 | \(L=-249\) |
+| \((0,2,30,322,2,5)\) | 323 | 5 | 1221944 | 422484 | −128180 | 136309 | \(H=1884\) |
+| \((0,2,30,323,2,5)\) | 323 | 5 | 1225686 | 423776 | −128562 | 136257 | \(H=-5442\) |
+| \((0,1,38,554,1,5)\) | 554 | 5 | 1525560 | 469560 | 200280 | −212871 | \(L=-3643989,\ H=-1176\) |
+
+In each paired first or second example the only changed relation is the final \(C\)-to-exterior relation. The \(c=323\) example does **not** have strict \(b\) minority, so it does not show sharpness in that smaller domain. The last example does have strict \(b\) minority, shows both endpoints negative at once, and hence defeats the entire original open price interval under the long-tail relaxation. If just \(C\) is relaxed while \(B,V\le4\), the lower endpoint instead remains nonnegative through \(c=100\): the four bearing negative slopes have \(h_u=f=0,V=4,g=5,B=1,2,3,4\) with \((A_0,\beta)=(29973,-66),(32478,-162),(33525,-258),(33684,-354)\). The last gives \(-300\) at \(c=101\), where only \(C\) exceeds degree nine. These are boundaries for the stated fixed prices, not existence counterexamples or accepted native obligations. No directory grade or index changes follow from this mathematical supplement.
