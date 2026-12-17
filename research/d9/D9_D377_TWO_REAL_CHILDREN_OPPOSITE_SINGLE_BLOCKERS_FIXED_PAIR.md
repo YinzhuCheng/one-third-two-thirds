@@ -1511,3 +1511,78 @@ At \(x=1,2,3,4\) the integer minima for \(y\in[x,8]\) are \(2,-25,-44,-24\); \(-
 Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Original W5 cid42/r5 (flat0 255, phase0/mode0) is \(\mathtt{0123645}\), colex \([[1,1],[8,1],[10,1]]\), with exact unit events \(21+46+54\); r6 (flat0 256) is \(\mathtt{0123654}\), colex \([[1,1],[8,1],[11,1]]\), with \(21+56+45\). They swap the actual D5 names, not the proof's choice from each exterior, and share the normalized tag \([\mathtt{v\_first},[0,[0,1,2,3],[0,0,1,1,7,5,5],0]]\). Single-line tag hash \(\mathtt{7cf2a9b9077f5f5abffcaaed8644388ae668bfb7e859674f6deb52f3ef01ff72}\); sorted outer compact array＋LF tag/raw/grouped original colex SHA-256 \(\mathtt{2e10d99d8fabed4149825b85a685777bf45ba39a15e30141332a493679b22913}\) / \(\mathtt{34ba50e668257f1816a8a866f6fd27ea2ffb25e072028dce25cfb774c7a63137}\) / \(\mathtt{35c4716261036c665017d8461afaed8ce18a1fbc466816bb0273da0fc0e4869f}\).
 
 Positive prior F route is the exact 702 manifest SHA-256 \(\mathtt{5d9b2377595debfae5d111cc222a6d2c90d136069be5d2a53ac30b0711766793}\), L585/L252. Old corrected log SHA-256 \(\mathtt{3eaca748e8df11ee4e4ce12b254bd5b4eb5a204473c3bdf3b224bf215972d121}\), L4/L3, records 189,000 profiles and minimum 198 per historical use; do not add them as 378,000 distinct configurations. Independent live anti-join excludes the sibling projections and the recent five distinct double-D5 keys; this proof retires only the two original alias calls of this **one** F→P, not the shared 702 kernel. No width-four or B.6 change.
+
+## Three roots with two true D7 supports: a small endpoint proof, not a source transfer
+
+Project research and independent review, second team B. The true ideal \(H=(a,b,u,v,W,r,s)\) has complete masks \((0,0,1,1,5,7,7)\). Assume full D9, every ordinary outside point strictly above \(a\), and for the given complete real outer word \(E\), \(\min(h_u,h_v)=0\), where \(h_i\) is the actual number of exterior letters before the first actual successor of \(i\) (whole length if none). In particular a genuine extra naked D7 root that waits \(u\), and its true successors, remain in the word. Strict \(b\) minority and exact width are not used in the positive inequalities.
+
+This first gate follows in the relevant complete canonical entrance: a first exterior missing both \(u,v\) has true support in \(\{a,b\}\), so its complete mask 1 or 3 could preempt a displayed D5 after the identical actual four labels in full \(K_v\). Real displayed D7 does not force every further actual exterior to wait a root. The claim here is the mathematical scope for the cid47/r1,r2 references, **not** a present W5 source grade.
+
+Fix the true \(r,s\) roles separately from each original reference, never after seeing which exterior occurs. For \(U=\delta(ub),R=\delta(rv),S=\delta(sr),W_0=\delta(Ws)\) (exact actual hit count centered by \(\delta=3N-Z\)), the two prices are
+\[
+ A=4U+R+2S+3W_0,\qquad B=3U+R+2S+2W_0 .
+\]
+The proof gives \(A_E\ge175,\ B_E\ge28\) for each complete true exterior word, with no claim of sharpness. It is **structured finite**, not paper-only: 56 early-\(v\) and 60 late-\(v\) shared short endpoint inputs still bear the conclusion.
+
+### Original real restorations and the analytic late-\(b\) bound
+
+Use window lengths \(w=h_W,r=h_r,s=h_s\); in formulas for lengths they do not rename the actual roots. By D9 \(w\le5,\ r,s\le6\). For two common-origin initial intervals define
+\[
+D(x,y)=xy+\min(x,y),\qquad
+E(x,y)=m y-\binom m2,\quad m=\min(x,y).
+\]
+The two counts are total restores and first-point-before-second hits. Sort three lengths \(\alpha\le\beta\le\gamma\) for **counting**, not choosing the score; total \(T=\alpha(\beta+1)(\gamma+2)\). A designated event between two points with intervals \(x,y\), with third interval \(z\), has count
+\[
+P(x,y,z)=zE(x,y)+E(\min(x,z),y)+E(x,\min(y,z)),
+\]
+the last two terms being the genuine same-hole breaks. With positive lengths and \(\gamma\le6\), write \(p=(\alpha+1)/(2(\beta+1))\), \(q=(\beta+2)/(2(\gamma+2))\). The reversed shortest/middle/longest pairs have probabilities \(p,q,2pq\), with \(p,q\le1/2\); hence any two consecutive designated comparisons sum to at least \(p+q\ge\sqrt{(\alpha+1)/8}+1/16\).
+
+For actual late \(b\) at hole \(j\), any actual early \(u\) already pays. Where \(u\) may be late, the first gate forces \(v\) early; if \(W\) is before \(b\), \(u\prec b\) is already true. Otherwise fix the actual \(b\) hole and the exact three-root restore, with earliest root hole \(K\) counted from one. Three real earlier \(u\) positions are available (two orders relative to \(v\) in the first hole and one immediately before \(b\) in hole \(j\)), and at most \(K\) late positions. These named positions are distinct, including in a split hole. For the two prices let \(H_A=6[sr]+9[Ws]\), \(H_B=6[sr]+6[Ws]\). The exchange lower totals are \(6+4H_A-10K\) and \(3+4H_B-8K\). By putting the shortest and middle roots first in the counting, \(\mathbb EK\le(\alpha+1)/2-(\alpha^2-1)/(6(\beta+1))\le(\alpha+1)/2-(\alpha^2-1)/42\). Crucially no five-value finite check is needed here: the concave chord \(\sqrt{(\alpha+1)/8}\ge1/2+7(\alpha-1)/80\) on \(1\le\alpha\le5\) lowers the two mean totals to \(12.4-2.9\alpha+(5/21)(\alpha^2-1)\) and \(10.4-1.9\alpha+(4/21)(\alpha^2-1)\), both strictly positive on this interval. Each real donor is used only in its \(b\)-hole and root arrangement.
+
+### Short endpoint certificate for early \(b\)
+
+Write \(D_{ij}=D(i,j)\), \(E_{ij}=E(i,j)\), \(P_s=P(s,r,w)\), \(P_w=P(w,s,r)\), and
+\[
+Z_*=\sum_{\ell=0}^{\alpha-1}(\alpha-\ell)(\beta-\ell+1)(\gamma-\ell+2).
+\]
+Recover the true early ideal, leaving undecided late-root directions to the actual \(D,E,P\) terms. When \(v\) is early, early \(u\) gives the fixed leading part; late \(u\) forces the three roots after its real position, with the available lengths jointly decreasing. The three actual early-prefix orders and the consecutive-pair inequality give debts at most \(20Z_*,14Z_*\). Thus the two integer lower bounds for the \(v\)-early part are
+\[
+\begin{aligned}
+\Phi_A={}&462-49w+219r+177s+4D_{wr}-53D_{ws}+99E_{ws}+81D_{rs}+90E_{sr}-44T+48P_s+72P_w-20Z_*,\\
+\Phi_B={}&357-23w+183r+99s+14D_{wr}-43D_{ws}+66E_{ws}+42D_{rs}+90E_{sr}-37T+48P_s+48P_w-14Z_* .
+\end{aligned}
+\]
+If \(v\) is late then \(u\) is genuinely early. Fix its \(j\)-th actual late hole, use each real split \(h+[j\le h]\) (thus \(w\le6,\ r,s\le7\)), and discard only the nonnegative additional \(rv\) hits of a late \(r\). The two lower bounds in these split lengths are
+\[
+\begin{aligned}
+\Lambda_A={}&115+44r+50s-9D_{ws}+27E_{ws}+20D_{rs}+24E_{sr}-18T+18P_s+27P_w,\\
+\Lambda_B={}&98+6w+37r+34s+3D_{wr}-6D_{ws}+18E_{ws}+10D_{rs}+24E_{sr}-15T+18P_s+18P_w .
+\end{aligned}
+\]
+The independent review reproduced these using the 16 fixed early prefix groups (late-root subsets of three fixed names twice, with \(v\) early/late); no outer-window scan is used to derive them.
+
+Take \(n=5\) for \(\Phi\), \(n=6\) for \(\Lambda\); the individual length caps are \((n,n+1,n+1)\). In each of the six weak ordering sectors, the polynomial in the largest length is affine, so take the middle length or the maximum's named cap, then the corresponding middle-length endpoints. The middle polynomial for a largest-equals-middle face is increasing in the \(wrs,wsr\) sectors; in the other sectors it is concave or convex with nonnegative initial difference (an affine case included). On the upper-cap face it is increasing, concave, concave, convex with an internal vertex, affine, affine in sectors \(wrs,wsr,rws,rsw,swr,srw\) respectively. These give nine one-variable endpoint curves and the \(rsw\) internal minimum:
+\[
+(a,a,a),\ (n,a,a),\ (a,n+1,a),\ (a,a,n+1),\ (a,n+1,n+1),\
+(n,a,n),\ (n,n,a),\ (n,n+1,a),\ (n,a,n+1),
+\]
+where \(0\le a\le n\). For the remaining curve \((n,a,a+i)\), \(0\le i\le n-a\), write the polynomial as \(f(0)+d i+e\binom i2\). The coefficients of \(d\) in the binomial basis of \(a\), the difference \(e\), and the minimum after clipping the integer vertex to that real integer interval, are:
+
+| function | coefficients of \(d\) | \(e\) | curve minimum |
+|---|---|---|---:|
+|\(\Phi_A\)|\((-42,-52,24,20)\)|\(99+72a\)|175|
+|\(\Phi_B\)|\((-93,-105,12,14)\)|\(66+48a\)|28|
+|\(\Lambda_A\)|\((14,-16,54)\)|\(27+27a\)|115|
+|\(\Lambda_B\)|\((10,-38,36)\)|\(18+18a\)|134|
+
+Direct substitution on the nine ordinary curves gives overall minima at least \(217,28,115,98\) respectively. Using both sets, the \(v\)-early part alone gives \(175,28\), and every genuinely existing \(v\)-late hole is nonnegative (indeed at least \(115,98\) on the corresponding lower bounds). Thus the stated scores follow after adding the entirely separate late-\(b\) part. The short endpoint/vertex inputs count \(56+60=116\) shared between prices; in particular the late-\(b\) degree bound just proved by a chord is **not** an extra fifth-point finite scan.
+
+### True boundary for dropping the first gate in a cross-position price
+
+Take the same seven masks and complete tail \((3,167,423,951,1983,4031)\) with root reference order raw \(5,4,6\) (the D5 is now the middle comparison root). The tail itself is a true chain and has only one ordinary outer word. This is an independently counted true width-five, maximum-degree-nine, strict-\(b\)-minority model, with \((Z,N(ba))=(3298,1070)\). For its three fixed directions \((ub,Wr,sW)\), hits are \((1036,1069,1060)\), so the original centered vector \((-190,-91,-118)\) rules out **every** nonzero nonnegative coefficient vector on those three directions. In particular \(3\delta(ub)+\delta(Wr)+\delta(sW)=-779\). Changing the first mask to 39 in that otherwise unchanged tail gives \(Z=1353,N(ba)=395\), centered \((201,-354,-48)\). The two require mutually contradictory \(-190\lambda-209>0,\ 201\lambda-402>0\); not even a common real \(\lambda\) salvages that cross-position comparison family. Naked D3 in the first model would strictly preempt displayed D5 in the **original** complete \(K_v\), so the example is outside the source entrance. It is not a counterexample to its fixed two prices, ordinary balanced pairs, or any D9 existence claim.
+
+### Exact historical words; no joined live grade
+
+Frozen 085 native \(\mathtt{v\_first}\), phase0/mode0. Physical head \((0,0,1,1,5,7,7)\), common normalized mask \((0,0,1,1,7,7,5)\). cid47/r1 (flat0 269), literal \(\mathtt{0123564}\), colex \([[1,4],[6,1],[9,3],[10,2]]\), has the original \(A\) with \(W=\mathrm{raw4}\), \((r,s)=(5,6)\). cid47/r2 (flat0 270), literal \(\mathtt{0123654}\), colex \([[1,3],[7,2],[8,1],[10,2]]\), has the original \(B\) with \((r,s)=(6,5)\). Typed/raw/full original colex group hashes (numeric compact outer array＋LF) are \(\mathtt{df9b7f1beeec116e455b8e3090dcf8f656f878806646a7252458244aea551fd2}\), \(\mathtt{268681dd48a5feedec1703c2440d9216a8894803957e552bdaeab59ab7f68fff}\), \(\mathtt{b188731364a9abf07740ca0162ab2836e50b0dce88159d71c2623f05919f6ee1}\). No alias can be relabeled into the other price simply by exchanging coefficient weights.
+
+The same original physical packet carries the complete \(K_v\) gate just discussed. Historical 2622 exact rows L1042 / L2555 describe the old mixed-pair / canonical-first proofs; the latter's 264,600 old canonical-first profiles are **not** a current receipt retired by this section. 624/622, 702 and 834 have no positive exact match to the current key. The positive +65 route is not fully resolved for this key: the exact phase-0 mode-0 roster, or an exclusive criterion that distinguishes an original bank containing \(ub\) from an original bank with only a single unit term, is missing. Therefore do not infer P, F, or U from historical labels or search absence. This section is an independently reviewed finite **mathematical** mechanism with 116 short input checks, not a formal source transfer; rated key count, proof-grade denominator and all current ledgers are unchanged.
