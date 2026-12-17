@@ -1966,3 +1966,42 @@ The old structured **original-price** proof binds both exact rows at L118/119 of
 Two complete width-five D9 boundary models with the same eight-point head and appended physical masks \((55,55,823)\) and \((183,183,183)\) have \((Z,N(ba))=(3654,1134)\) and replacement \(P=-3318,-5058\), respectively. Both are strictly \(b\)-minority, but fail the real 247 entrance: the first has a naked 55 missing \(E\), the second does not, and neither forces every unmarked label to wait for \(v\) or \(S\). They refute using that single 55 indicator to transport \(P\) across the broader family, not the 247 theorem or existence of a balanced pair. The four earlier true groups, with positive weights \((9,2,13,11)\), prevent simply deleting \(vu\) from a universally nonnegative fixed price in the four remaining directions.
 
 **Receipt.** One W5 key, two complete original aliases, **F→P**; no W4 inference or other C77 grade change.
+
+## The C77 R-first reference: two exact narrow-window criteria
+
+Fix \(m=3\), all exterior genuinely above \(v,R\), and \(|M|=5\). Keep \(H,O,M\) and the fixed \(R,Y,T,S\) reference defined in the common-omissions section. This is independent of that section's 1,200+276 finite signs and of its two-mobile-name \(\Gamma\) formula. First assume the real exterior order forces all \(M\)-names before all \(N=O\setminus M\) names. In this saturation domain every \(N\)-name waits for both \(T,S\); \(M\) is a real exterior lower ideal, and concatenating any true \(M\)-word and \(N\)-word is legal. Thus the true remaining factor is \(e(N)\), not an artificial equal weighting of conditioned head laws. Put \(I=M\setminus U(Y)\), \(A=M\cap U(Y)\), and \(\ell=|I|,\ k=\min_{x\in A}|D(x)\cap M|\); \(A\) is nonempty by the real \(h_Y\le4\) cap. For the actual \(M\)-words let \(n_j\) count those with exactly \(j\) neutral names before the first waiting-for-\(Y\) point. Every such exterior word has \(h_T=h_S=5\) and the remaining varying deadline \(h_Y=j\). The true eleven-word initial head restore gives
+\[
+ Z_j=2908+900j,\qquad
+ \delta_j(YR)=2306-900j,\qquad
+ \delta_j(TY)=\delta_j(SY)=-1423+225j+315\binom j2 .
+\]
+In particular the increment from the \(j\)-th added \(Y\)-hole is 900 words, with \(TY\) count increment \(270+105j\), using the six and five bare release positions and their real shared-hole orders. These are the same fixed fifteen real reference inverses \((ba,ub,vb,vu,Yu,Yv,Rv,YR,Tv,TY,TR,Sv,SY,SR,ST)\) (physical colex, oriented against the actual word). The fixed \(Yv\) direction is below \(YR\) by 1584; apart from these and \(TY,SY,ST\), the other head comparisons are negative. The twin direction \(ST\) is always \(Z_j/2\).
+
+If \(\ell\le2\) then \(YR>0\); if \(k\ge3\) then \(TY>0\). At \(\ell=3,k\le1\) choose a minimal \(A\)-name with at most one neutral predecessor. If that predecessor exists, it is a true minimal name of \(I\). Moving it to the first slot of a neutral word has at most three preimages, and to one of the first two has attainable weight at least \(2/3\) (conditional on the remaining neutral order, its legal slots form a real initial interval). The selected \(A\)-name can be the earlier of the two in at least half of their internal orders. Hence \(n_1\ge n_3/6,n_2\ge n_3/3\) by inserting this named point after the first or second neutral, then keeping the remaining orders. These contributions make \(YR\) at least \((1406/6+506/3-394)n_3=9n_3>0\). At \(\ell=4\) there is only one waiting name: hold the four-neutral order. If the waiting name has no predecessor, its five slots give average \(j=2\) and \(YR>0\). If its last predecessor has rank \(d=1,2,3,4\) in the neutral order, the \(TY\) sums over its true slots are \(-292,906,1564,1367\). When there are at least two predecessors only positive sums occur. If there is just one and it can occupy rank two, that second-rank neutral order count is at least a third of the first-rank count: select an actual neutral minimum incomparable with the predecessor and move it to the front of the other three names, with at most three inverse positions, then switch the two early minima. These two ranks already give \(906/3-292=10>0\). If the predecessor cannot be second then it is always first, and \(YR>0\).
+
+Only \(\ell=3,k=2\) remains, with true \(j=2,3\) and both intervals nonempty. Write \(z_x\) for the remaining neutral name after the two predecessors of a minimal \(x\in A\), \(y_x\) for its other \(A\)-name. Then
+\[
+ n_3=e(I)e(A),\qquad
+ n_2=\sum_{\substack{x\in\min A\\ |D_I(x)|=2}}
+       e(D_I(x))\bigl(1+[z_x\parallel y_x]\bigr).
+\]
+The factor for the two remaining names is one or two according to their true comparability (the waiting name cannot precede the neutral one). The two competing signed sums are \(506n_2-394n_3\) and \(-658n_2+197n_3\), respectively, times the same positive remaining-exterior factor. Hence
+\[
+ ST\text{ is the only nonnegative head inverse}
+ \quad\Longleftrightarrow\quad
+ \ell=3,\ k=2,\quad 197/658<n_2/n_3<197/253 .
+\]
+At either equality a competing direction also meets the threshold. Two genuine complete tails \((47,47,303,831,3903)\) and \((47,47,815,831,3903)\) change only a true neutral relation: they agree on all eight head labels' full exterior successor sets and on \(k=2,\ell=3\), but have \((n_2,n_3)=(2,3),(2,2)\). Their respective full \((Z,N(ba),\delta(YR),\delta(TY))\) are \((26240,7976,-170,-725)\) and \((20632,6280,224,-922)\). Thus even the exact earliest/latest \(Y\)-cutoffs do not determine the sign. Both are width-five D9 strict-minority controls.
+
+**One movable last name of \(M\).** Fix \(M=(47,47,303,831,3903)\) after \(H\), with its actual last name \(y\); every point of the remaining real \(N\) must wait for the entire \(H\) and \(M\setminus\{y\}\), but some may miss \(y\). The fixed last \(M\)-name \(y\) actually waits for each of the first four \(M\)-names; it is not being replaced by a synthetic mark. In this separate domain set
+\[
+ \rho=\frac{e(N\cup\{y\})-e(N)}{e(N)} .
+\]
+This is the true mean number of noninitial positions of \(y\) per \(N\)-word. Putting \(y\) in the initial position gives the fixed aggregate \((-170,-725)\) for \(YR,TY\). Every other actual position moves the first \(T,S\)-successor to just after the first four \(M\) names, while the actual first \(Y\)-successor is still at cutoff 2 or 3. Those two bare rows at \(h_T=h_S=4\) give \((372,-84),(-340,776)\), and their true \(M\) multiplicities are 2 and 3, respectively. Thus
+\[
+ \delta_P(YR)=e(N)(-170-276\rho),\qquad
+ \delta_P(TY)=e(N)(-725+2160\rho).
+\]
+The same bare rows keep every other competing inverse negative (and \(SY=TY\) by true twins). Therefore \(ST\) is the only nonnegative head inverse iff \(\rho<145/432\). If equal, \(TY,SY\) are also usable. This is an exact criterion for the stated fixed geometry and does not replace the broader-domain certificates.
+
+For a stronger real nonlocal control, append the two genuine tails \((4095,8191,16383,8191,8191)\) and \((4095,8191,32767,8191,8191)\) to this same thirteen-name head. Only one relation between two already-\(y\)-waiting tail points changes. The eight head labels and five \(M\) labels keep their full successors, and the unique tail point missing \(y\) keeps its true full predecessors and successors. Nevertheless \(\rho=2/5,3/10\) and the complete \((Z,N(ba),\delta(YR),\delta(TY))\) are \((2071344,629760,-16824,8340)\) and \((1298072,394640,-10112,-3080)\). Both are genuine width-five D9 models with strict \(b\) minority. The flip comes from real tail ordering, not a change of the heads' supports. This narrow mechanism is for an already covered original projection; it supplies no new source-key grade.
