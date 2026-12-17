@@ -4152,3 +4152,46 @@ for the average pre-\(y\) rank of \(w\). The first \(u\)-hole is before the real
 Write \(x_0=B+1\) in this one-variable bound. Its derivative has the sign of \(\sqrt{70}/2-\sqrt{x_0+3}(11/x_0^2+\sqrt{143}/x_0^{3/2})\), which increases strictly on \(x_0>0\). The sign is negative at 4 and positive at 6, since the derivative's second term before multiplication is \(>11/16+11/8\) at 4 and \(<11/36+5/6\) at 6. It therefore suffices to check \(x_0=4,5,6\). The radical pairs in those three values exceed \((22,11.8),(23.6,10.6),(25,9.6)\), respectively, by squaring; adding \(11/x_0\) gives strictly more than 36 in each case. For \(A\ge B\), \(W,H/N,(B+1)/N\) are affine in \(1/(A+1)\) and the root expression is concave in that parameter. Its endpoints \(A=B\) and \(A\to\infty\) suffice; the latter gives \(\sqrt{70(B+3)}+22>38\). Thus the real conditional recovery totals yield \(\mathbb E Q\ge36\). These are elementary one-variable inequalities, not a new integer cutoff certificate.
 
 **Acceptance.** Only L147 and L163 move **U→P**. Unrestricted B.6 becomes **614/831 = 546 paper + 68 structured finite**, 217 still unclassified. The entire original two-minimum \(m=5\) sublayer is now covered (37/37, with mixed grades); the nine remaining three-minimum \(m=5\) originals have no new grade here. No historical verification-call count is asserted. The D9-restricted proof, the separate 105 source targets and both width totals do not change.
+
+## §66. The nine three-minimum \(m=5\) originals: true six-label structured sign proof
+
+In the same frozen [831-record author source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L606-L614) (blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`), L606–614 have \((t,m,D)=(3,5,(0,0,1,1,0,d))\) with \(d=1,2,3,5,7,9,11,13,15\), in that order. The exact compact \([t,m,D]\) JSON+LF digest is `7a42b3a2bc10f9189941dfdb8e2dcee8bc3644967ee0d93bed6d69090aa0127f`. All nine semantic keys are unique and disjoint from the 614-key union through §65; they are exactly the remaining \(m=5\) originals. The six physical labels are \((a,x,u,w,y,z)\) in genuine mean-rank order, with \(y\) the last true minimum and \(z\) genuinely not above \(y\). Nothing is skipped or inserted artificially.
+
+Use the single actual price
+\[
+ R=10(f_y+f_z)+160[u\prec x]+210[w\prec u]+400[y\prec w]+150[z\prec y]-453,
+\]
+with the four written original reverse directions and whole-law A.6/A.9 upper bound (using \(q_0=.333334,\ h_y\le6.8,\ h_z\le7.8\) without B.9.2) \(10(6.8+7.8)+920q_0-453=-.33272\). In particular, the two-minimum proof does not simply migrate: the complete L607 model with true exterior chain supports \(7,15,15,15,15\) has \((N,\sum f_y,\sum f_z)=(924,5544,6660)\) and hits \((286,330,329,369)\) in the order of the four \(R\) terms. The five-name \(Q\) has \(32657/924<35.93338\) there, whereas \(\sum R=5478\). This is not an author-entry survivor.
+
+Use the ordered ideal/preserving-cone difference method of §§12,61,63, now with rank weights on physical names \(5,6\), start constant \(-453\), and the physical one-based score triples (hit direction, then weight) \((3,2,160),(4,3,210),(5,4,400),(6,5,150)\). The cumulative union of the marked predecessor sets of successive real exterior names does not alter their allowable insertions in a fixed actual exterior word. Those cumulative supports are nonempty (all true minima are marked), are true ideals, and nest by inclusion; 63 tails add no rank stretch. If \(U\) is one true core step and \(T=1+U+\cdots+U^6\), the rank-length operator on \(I\) is \(L_I(N,S)=(0,10N([5\notin I]+[6\notin I]))\). Thus \(B_m=(1+L)P_mT,\ D_m=(U+L)P_mT\) for the projection \(P_m\) onto marked ideals containing \(m\), and the exact residual \((B_m-1)-D_m=-(1-U)(1-P_m)T\) vanishes when followed by a compatible later difference or the full ideal read. Stop extending a coefficient prefix when \(S_I+N_IF(I)\ge0\) on every state for the true minimal bare suffix \(F(I)\); all suppressed extensions are nonnegative by preservation under \(U,L,P_m\).
+
+For the irreducible binomial coefficients, write \(\sigma\) for the supports already shifted through their positive branches. A term of order \(r\) contains \(r\) occurrences of \(U\) or \(L\) from the differences. Each \(U\) consumes one of the six physical names. Two \(L\) occurrences have zero composition even with \(U,P_m,T\) in between: the first sends \(N\) to \(S\) with zero outgoing \(N\), and those operators do not send \(S\) back to \(N\). Thus total degree is at most seven. Record an initial coefficient read only after the all-state potential prune, not for the discarded frontier. At each node check that the constant is positive; if its **current** list of strictly negative compatible coefficient strings is empty, terminate. Otherwise choose \(j\) maximizing
+\[
+ \frac{\#\{\text{current negative strings containing }j\}}{1+\operatorname{mult}_\sigma(j)};
+\]
+break ties by smaller mask. In the zero branch discard each negative string containing \(j\). In the positive branch retain only negative strings individually comparable with \(j\), and take each retained string and (if it contains \(j\)) the string deleting one occurrence of \(j\), deduplicate, and recompute by \(C_{\sigma j}(p)=C_\sigma(p)+C_\sigma(p\cup\{j\})\) with ordered support union and true multiplicities. Two nonnegative terms cannot create a new negative one, so these candidates exhaust true Pascal sign branches.
+
+| Original | Initial reads | Initial negative | Leaves | Pascal signs | All original reads | Minimum leaf | Maximum positive shifts |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| 606 | 183 | 74 | 240 | 1187 | 1759 | 15120 | 10 |
+| 607 | 173 | 73 | 489 | 1921 | 2297 | 944 | 13 |
+| 608 | 155 | 65 | 313 | 1340 | 1566 | 2576 | 11 |
+| 609 | 120 | 47 | 164 | 807 | 814 | 5060 | 10 |
+| 610 | 112 | 45 | 206 | 934 | 881 | 1304 | 10 |
+| 611 | 117 | 43 | 58 | 344 | 829 | 5760 | 10 |
+| 612 | 104 | 39 | 50 | 310 | 544 | 2959 | 7 |
+| 613 | 89 | 29 | 42 | 252 | 328 | 3180 | 6 |
+| 614 | 88 | 29 | 40 | 256 | 323 | 1648 | 6 |
+| **Total** | **1141** | **444** | **1602** | **7351** | **9341** | **944** | **13** |
+
+The maximum 13 counts only positive shifts, not total tree depth. The 9,091 distinct tree reads are contained in the 9,341 total; reads are not 7,351 Pascal sign decisions. A separate direct absolute-rank ideal program followed by forward differences on named compatible support strings reads 10,706 actual length inputs (respectively 2121, 2495, 1723, 881, 924, 1134, 679, 387, 362) and matches the 9,341 coefficients. The two independent computations agree exactly. The fixed 1,602-leaf residual remains load-bearing; the nine keys are structured finite, not paper.
+
+### Independent exact \(47\)-tail statistic (not load-bearing)
+
+If the preceding actual cumulative exterior word is \(H\) with supports contained in 47, and \(z\) does not wait for \(y\), then the added \(47^n\) after \(H\) must follow every other core name when \(y\) is deleted. A final 63-block stays after the complete head. In particular the true \(y\)-restore count is \(K=6+|H|+n\) on each such deleted word. Let \(\bar r,\bar s\) be the genuine mean bottom ranks of \(w,z\), and \(p,q\) the original bottom hit probabilities of \(u\prec x,w\prec u\). Then
+\[
+ (\mathbb E R+453)/10=K/2+31/2+\bar s+16p+21q+(40\bar r-14\bar s)/K.
+\]
+The negative \(14\bar s/K\) comes from a single physical insertion: the rank increment of \(z\) and the loss of the fifteen-unit \(z\prec y\) comparison. The consecutive mean difference is exactly \(1/2-(40\bar r-14\bar s)/(K(K+1))\). If that numerator parameter is positive, minimize at the first allowed \(K\) with \(K(K+1)\ge2(40\bar r-14\bar s)\), allowing both consecutive values at equality. Otherwise minimize at the original shortest tail. In real L607 with \(H=(39,39)\) the expression is \(K/2+461/16+555/(4K)\), so the mean is minimized at \(K=17\) (\(n=9\)); the raw score minimum is instead 944 at \(n=8\) (at \(n=9\), 948 on more words). This is a separate exact tail analysis, not a retirement of an extra portion of the reported nine-key kernel. A true single-\(47\) side-change control at \(d=7\) changes \(D(u)\) from \(1\) to \(3\) and the raw score from 2702 to \(-154\) while the means of \(y,z\) and the two tail hit probabilities remain unchanged; the resulting model violates A.6 and is not an original entrance counterexample. No general sharp bound on both extreme layouts is asserted.
+
+**Acceptance.** Only the nine stated originals move **U→F**. Unrestricted B.6 becomes **623/831 = 546 paper + 77 structured finite**, 208 remaining; the original \(m=5\) layer is **72/72 at mixed grades** (35 in §5, 20 in §62, six in §63, two in §65 and nine here). No exact call count of the old author verifier is assumed. D9-restricted B.6, the separate 105 targets and both native widths remain unchanged.
