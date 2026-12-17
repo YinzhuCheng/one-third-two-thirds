@@ -2013,3 +2013,13 @@ Exact 085 \(\mathtt{v\_first}\) phase 0/mode 0, cid504/r1,r2 (flat0 1607/1608, o
 Tagged / grouped raw / original colex group SHA-256 \(\mathtt{fac95a6112c9ed1c5796c3042ba5bca3a47a80a6812b4cae4f056f94c9587c20}\) / \(\mathtt{185d71817ea49e21e09b0fe0ec24de0bc403498978dc04e43ac8196616c49e1a}\) / \(\mathtt{bf7b8d35e17983d3cb6167e943c0ae2003f9e0730b7148ee514689c39965c358}\).
 
 **Current exact W5 grades:** paper **128,976 / 129,695 (99.44562%)**, 231,810 aliases; structured finite **354 / 472**; unclassified **365 / 484**; total non-paper **719 / 956**. Accepted proof union **129,330 / 129,695 (99.71857%)**, 232,282 aliases. Both original denominators and W4 remain unchanged.
+
+### Five double-D5 keys from F: one real edge and an old paper theorem
+
+Five exact 085 W5 \(\mathtt{v\_first}\) phase 0/mode 0 keys and seven original aliases: cid173/r1, cid181/r1, cid421/r1+r2, cid422/r1, cid427/r1+r2. [Frozen original records, complete true entrance and proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9329cd4f6e6471a4880ec604d175f9d9e161c801/research/d9/D9_D377_TWO_REAL_CHILDREN_OPPOSITE_SINGLE_BLOCKERS_FIXED_PAIR.md#L1415-L1444) resolves the physical first nonroot mask 21/23 by full \(K_v\) preemption of any missing-root support at most 7. Inserting only \(b<S\) retains the actual two roots and transfers the existing \((5,7)\) paper result. The exact original fixed replacement is \(20\delta(ub)+20\delta(vu)+11\delta(Rv)+9\delta(SR)\); all omitted \(S\prec b\) words hit \(u\prec b\) and supply nonnegative original mass. The source words and colex banks are kept intact, not equated to the new price. No conditional minority premise is used.
+
+Previous active dependencies were two 702 profiles (580,608 / 846,720) and three 834 shapes (18,778 / 18,352 / 19,715); the two double-alias keys do not double distinct profile counts. Membership and exclusion of other accepted routes independently checked. Compact outer array plus terminal LF typed / raw group / full colex SHA-256 \(\mathtt{098ddd653b6953ba5eee59aae50fc1bebda36ee8a853410a4af19997d39425ff}\) / \(\mathtt{c96065d83a812b313c1dbd8f49a761fa09819fa01e14a8250189a12e45d66f94}\) / \(\mathtt{4cd7aec4192a9b29ef32416c1bf2028ea5dc4bbc58033a767fb8e84244b85457}\).
+
+**Five F→P, seven aliases.** Only these five original bindings are replaced; other uses of their historical finite tests are not retired here. No W4 or B.6 change.
+
+**Current exact W5 grades:** paper **128,981 / 129,695 (99.44948%)**, 231,817 aliases; structured finite **349 / 465**; unclassified **365 / 484**; total non-paper **714 / 949**. Accepted proof union **129,330 / 129,695 (99.71857%)**, 232,282 aliases. Both original denominators are unchanged.
