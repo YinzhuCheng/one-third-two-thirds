@@ -251,3 +251,32 @@ It is discretely concave in \(a\) on either side of \(b'\); use \(a=0,b',7\), gi
 Attainment: actual seven-head suffix \((15,159,415,991,2015)\) forms a unique true exterior chain, \(Z=1154,\delta(ba)=-140\); the centered vector in the order \(ub,vu,Wv,RW,SR\) is \((-44,256,-242,-263,247)\), giving 165, width four and max degree nine. The single-edge comparison with first mask 13 removes 76 real words on changing 13 to 15: the old A score increases by 225 but the new score falls by 231 because all deleted words hit \(ub\). This is why original two banks cannot be identified. The weak-gate first-mask 37 control and the separate weak-gate double-D7 theorem are not source obligations here.
 
 **Exact source and retirement.** Only the eight A singleton rows of the frozen complete 17-row table: cid91/r3, cid92/r2, cid93/r2,r3, cid94/r2,r3, cid95/r2, cid96/r2. For every actual exterior point not above \(v\), it belongs to complete \(K_v\). A minimal offender to the asserted strong gate would have full mask at most 7 if it misses all three roofs, 19 if it misses \(u\), or 37 if it misses \(b\); each contradicts the unchanged genuine physical prefix whose first nonroot mask is \(M>37\). See the exact antecedent of the finite proof; this is not a reverse-order or truncated \(K_v\) argument. The five comparison directions remain the true original-reference inverses \(32,43,64,56,21\). Original-colex group SHA-256 under the preceding numeric-ordered outer-array codec is \(\mathtt{9a592fd4d8086d15e7bb3ca50bc14e780f143f621d026a007cd37014e79a8f20}\). These eight **W4 F→P** leave the shared 2,396 cutoff vectors unnecessary for **this W4 17-key receipt**, whose nine B callers already exited by a different proof. This is not repo-wide deletion or a second retirement of B. No other 32-key or W5 claim.
+
+## Two actual D7 roots under the weaker first gate (structured finite, no grade)
+
+Use a true eight-point ideal \((a,b,u,v,W,S,R,T)\), complete physical masks \((0,0,1,1,3,5,7,7)\), D9, every exterior point above \(a\), and fix the named comparison directions once, not by a conditional order of twins. For every complete genuine exterior word assume only that some actual cutoff of \(v,W,S,R,T\) is zero (equivalently, a nonempty word's first actual exterior point waits one of those marks); **do not** add \(B=U=0\). The fixed path score is
+\[
+P_2=3\delta(ub)+13\delta(vu)+9\delta(Wv)+7\delta(RW)+5\delta(TR)+4\delta(ST).
+\]
+It removes the old edge \(SR\), rather than adding a sole \(TR\) term to the old five-price bank. The two true D7 points stay named even if twins. Per true exterior word a **structured-finite** certification gives \(P_2\ge259\).
+
+In physical cutoff order let \(h=(0,B,U,V,w,s,r,t)\). Safe necessary caps are \(B\le5,U\le6,V\le3,w,s\le4,r,t\le5\), with \(B\le\min(w,r,t)\), \(U\le\min(s,r,t)\). Fix a zero face; take an actual assignment \(g\) of head labels to the genuine exterior gaps in the caps, preserving all weak head precedence inequalities on gap numbers. A tied gap is ordered by the induced true head poset. For a set \(I\) in that gap, let \(z(I)\) count orders and \(d(I)\) their total contribution from same-gap score directions with both endpoints in \(I\). Set \((z,d)(\varnothing)=(1,0)\); delete a true minimal \(i\) of \(I\): add \(z(I-i)\) and add \(d(I-i)\) plus \(z(I-i)\) times every incident direction's \(+2\) for its first endpoint occurring now, \(-1\) for its second, times its fixed price. Thus each direction is recorded at its first occurring endpoint, exactly once. Multiply by all other gap orders and add the cross-gap contributions \(c(3[g_p<g_q]-1)\) times the whole count. Call this raw integer \(D_g\).
+
+For each face choose the three-mark antichain \(K\) below, fix the actual gaps \(d\) of the other marks, and sum \(D_g\) over the three restored marks with real coordinate upper cutoffs \(x\). Their lower ends are the largest actual fixed predecessor gaps, not anonymous starts. Cross-gap infeasibility is excluded before summing. Use exact three-axis initial sums and let \(m_d\) be the least total over all permissible three cutoffs in the envelope. The retained-zero group \(d=0\) always exists, and any other group may or may not occur for the given real exterior. Hence the fixed price is bounded below by \(m_0+\sum_{d\ne0}\min(0,m_d)\). Use only the first applicable face; overlapping coverage does not add raw occurrences.
+
+| true zero face | restored \(K\) | actual gap vectors by face | retained groups | \(m_0\) | total possible debt | guaranteed lower bound |
+|---|---|---:|---:|---:|---:|---:|
+|\(V=0\)|\(W,S,R\)|3892|80|2959|−392|2567|
+|\(w=0\)|\(v,S,T\)|1400|20|2872|0|2872|
+|\(s=0\)|\(v,R,T\)|1400|15|3075|0|3075|
+|\(r=0\)|\(v,W,S\)|600|6|2959|−249|2710|
+|\(t=0\)|\(W,S,R\)|600|4|2959|−2700|259|
+
+For replay the nonzero debt groups in retained-gap order (restored coordinates replaced by zero, eight digits) are:
+- \(V=0\): 00000001:−87; 00000002:−72; 00000005:−149; 01000004:−21; 01000005:−42; 02000005:−21.
+- \(r=0\): 00000001:−249.
+- \(t=0\): 00010000:−2700.
+
+There are 125 retained groups. The **7,892** actual gap vectors counting face overlaps deduplicate to **6,412**. A separate **6,412**-cutoff full-ideal recurrence (5,392 in its stronger gate) cross-checks the weak envelope, not an extra additive bearing kernel. It finds calibration minimum 2872, attained with actual suffix \((95,479,991,2015)\), width five, D9, \(Z=1417,\delta(ba)=-97\). The installed proof certifies 259, not analytic sharpness of 2872.
+
+True controls after the eight-head: suffixes \((135,399,911,1951,4031)\) and \((31,351,863,1887,3967)\) force conflicting feasible ratios for merely adding \(\lambda\delta(TR)\) to the old bank: \(\lambda\ge13131/10167\) versus \(\lambda\le378/810\). Their new \(P_2\) totals are 9216 and 7884. The true twin control \((15,287,799,2015)\) has whichever fixed old root score \(-2490\), new total 15730. All three are actual width five, D9 and strictly minor at \(b\). This is a separately audited mathematical module only; neither width's original keys nor the earlier 17-item seven-head transfer are affected.
