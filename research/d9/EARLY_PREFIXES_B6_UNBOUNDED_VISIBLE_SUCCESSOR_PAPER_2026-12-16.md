@@ -4089,3 +4089,41 @@ The 926 reads are a subset of 1107, not additional signs. A separately implement
 On the five separately normalized original laws, the positive weights \((1816,439798,122023,102515,333848)/10^6\) give each coordinate strictly below \(7.79301,q_0,q_0,q_0,q_0\), respectively, by integer cross multiplication. This disproves only separation of these five statistics by one nonnegative fixed linear price at those coordinate bounds. The mixture is not one poset, nor does this show that precisely three prices are necessary. No proposed additional statistic is used by the proof.
 
 **Acceptance.** Only the six above move **U→F**. Unrestricted B.6 becomes **604/831 = 536 paper + 68 structured finite**, 227 remaining. The actual \(m=5\) layer has exactly eleven still uncovered original keys (L147, L163, L606–614), not a new proof claim. The author A.6/A.9 upper-bound inputs remain, historical local call counts are unverified, and D9-restricted B.6, the separate 105 candidates, and both native widths do not change.
+
+## §64. Two true minima: the first two positions pay the fourth-label rank gap
+
+This unbounded-degree, paper-only intake covers eight exact original terminal obligations. Freeze [the author's 831-record file](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) (blob `5bfa5b7fcad59cbd295950f3f9a9942fad8c81ae`). The rows are unique and the eight \((t,m,D)\) keys below have zero intersection with the reconstructed 604 accepted keys through §63. The compact \([t,m,D]\) JSON+LF SHA-256, in original line order, is `5a95d66d19389305dde4fec82e7fa65c3c6b943663a83a56f81b7bfd0605a1d9`.
+
+| Original line | \((t,m)\) | Original displayed \(D\) |
+|---:|---:|---|
+| 200 | \(2,6\) | \(0,1,1,5,5,0\) |
+| 202 | \(2,6\) | \(0,1,1,5,13,0\) |
+| 203 | \(2,6\) | \(0,1,1,5,15,0\) |
+| 208 | \(2,6\) | \(0,1,1,7,15,0\) |
+| 265 | \(2,7\) | \(0,1,1,5\) |
+| 266 | \(2,7\) | \(0,1,1,7\) |
+| 314 | \(2,8\) | \(0,1,1,5\) |
+| 315 | \(2,8\) | \(0,1,1,7\) |
+
+Use the true mean-rank labels \(a,x,u,w=1,2,3,4\) and last minimum \(y=m\). The exact conditions are \(\min P=\{a,y\}\), \(a<x\), \(D(u)=\{a\}\), and \(u<w\); \(w\) may wait for \(x\) as well. The actual \(w\) need not be the first \(u\)-successor. The \(m=7\) artificial bottom in [the source convention](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L20-L61) is absent from the genuine law and ranks, and every real label 5, 6, 7 remains in the \(m=8\) law even when absent from the displayed key.
+
+**Delete \(u\).** Fix a full real deleted word. Write \(T\) for the bottom rank of \(a\) and \(K\) for the true number of gaps after \(a\) through the gap just before the first retained \(u\)-successor, with equally likely restorations within this word. In all restorations \(f_w\ge T+K+1\). For \(I=[a\prec y\prec x]\) and conditional \(p=\Pr(u\prec x)\), the first gap hits \(u\prec x\); if \(I=1\), so does the next gap when one exists. Thus \(p\ge\min(1,(1+I)/K)\). The positive-integer minima of \(K+9\min(1,(1+I)/K)\) are \(6\) and \(17/2\) at \(I=0,1\), respectively. Mixing with the true multiplicity \(K\) gives
+\[
+h_w+9\Pr(u\prec x)\ \ge\ h_a+7+\tfrac52\Pr(a\prec y\prec x). \tag{64.1}
+\]
+
+**Delete \(y\) separately.** Write \(J\) for the complete actual initial gap count. Under the original, multiplicity-weighted deleted-word law, \(\mathbb E J=2h_y-1\), since the restored rank is uniform on \(1,\ldots,J\). Put \(B=f_a-1+\tfrac52[a\prec y\prec x]\). If \(J=1\), the first bottom label genuinely waits for \(y\), so is not \(a\), and each restoration has \(B\ge2\). If \(J\ge2\), the bottom word starts with \(a\): any newly minimal label created by deleting \(y\) truly waits for \(y\), and would force \(J=1\) if placed first. The first two restorations start \(y,a\) and \(a,y\); they contribute at least \(1\) and \(5/2\) because \(a<x\). Thus \(\mathbb E(B\mid\text{bottom word})\ge7/(2J)\) for \(J\ge2\). For \(M\ge3\) the tangent \(\tfrac72(2/M-J/M^2)\) lies below both bounds, including at \(J=1\). Consequently \(\mathbb E B\ge7/(2M)\) whenever \(2h_y-1\le M\). This averaging uses the true \(J\)-weights; it does not identify the law of either deleted word with the other.
+
+**Original-law contradiction.** By (64.1), \(h_w\ge 8-9\Pr(u\prec x)+7/(2M)\). Author A.6 gives the inversion bound \(q_0=.333334\), and unrestricted A.9 allows \(M=2m+2.6\). Compare with the author's actual fourth-label caps, retaining A.7 and the original perturbation/rank-gap inputs as in §§21/33. Namely the earlier-rank upper bound uses \(H\le .68(m+2.8)-.097-.063d_*\) and subtracts \(\max(.666(m-5),.700(m-5)-.072)\); using the conservative effective \(d_*\ge1\) suffices in each physical label convention.
+
+| \(m\) | \(M\) | Safe lower bound from \(8-9q_0+7/(2M)\) | Author cap at actual label 4 |
+|---:|---:|---:|---:|
+| 6 | 14.6 | \(>5.2397199\) | 5.158 |
+| 7 | 16.6 | \(>5.2108373\) | 5.172 |
+| 8 | 18.6 | \(>5.1881660\) | 5.156 |
+
+The strict comparisons follow directly by multiplying each positive denominator. No integer sign grid remains for these terminal obligations; the historical per-row verification counts were not reconstructed. The strict majority budget in the source is covered by the \(q_0\) bound used here, not assumed independently for conditional deleted words.
+
+**Actual-law checks, not hypotheses.** The complete masks \((0,1,1,5,0,16)\) give 45 words, 15 with \(y\) first, but only 12 with prefix \(y,a\) and 12 with prefix \(a,y\): these true prefix volumes cannot be equated to the first-rank event. For the fourteen-point L266-compatible masks \((0,1,1,7,3,3,0,3,15,3,287,1343,3519,8127)\), independent full-order ideal counts give 40,110 words, 13,230 hits of \(u\prec x\), \(h_y=7.5\), and \(h_w=232875/40110\); the fourteen mean ranks strictly increase in the physical order. This example does not satisfy the original early-label upper cap and is not a terminal survivor.
+
+**Acceptance.** Only L200, L202, L203, L208, L265, L266, L314, L315 move **U→P**. Unrestricted B.6 becomes **612/831 = 544 paper + 68 structured finite**, 219 remaining. The separate seventeen three-minimum candidates do not get coverage from this argument. No D9-restricted B.6 or width-ledger total changes.
