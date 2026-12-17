@@ -1,7 +1,7 @@
 
 # Early Prefixes §12 under D9: a rank-window replacement and a separate tail inequality
 
-This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 95 of 148 original certificate rows, 91 paper and 4 structured finite** ([L8 in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance), [L6 in §13](#13-l6-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) gives the later L144 six-mark dependency replacement, without a row-grade change.
+This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 95 of 148 original certificate rows, 91 paper and 4 structured finite** ([L8 in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance), [L6 in §13](#13-l6-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) and [§14 below](#14-l144-five-marks-disjoint-support-classes-and-signed-tail-directions) give the L144 six- and five-mark dependency replacements, without a row-grade change.
 
 ## 1. True witnesses make 91 original §12 rows paper in the D9 subdomain
 
@@ -528,7 +528,7 @@ The six-mark partition cannot be interpreted as positivity of arbitrary finer gr
 
 In degree five, the genuine exterior chain \((23,1047,3135,7807,16127)\) with cumulative supports \((23,23,63,639,767)\) still gives a deficit \(1,129,849,592\) for the finer fixed projection \(1,2,*,*,*,*,9\), even allowing 7,8,10 to reinsert. The true width-four degree-eight model has 66,837 extensions and positive score \(12,892,100,918,016\). Its \(4\prec3\) count is 24,451, and \(h_5-h_4=18935/66837\); it fails the full A.6/A.7 entrance. The five-mark directional result on a 342-string subdomain receives no credit here.
 
-This retires the **5,282 older six-mark per-string calls once**: the earlier 18,917 blocked-support obligations of §9 now leave **13,635 older per-string calls in degrees three to five**. The separate 26-cut degree-one check, the degree-two proof, and the earlier 374-variable-leaf retirement are not changed. The L144 row remains F, and this L144 step did not change the original external §12 tally (then **91P + 3F out of 148**; see §13 for L6). Native D9 and unrestricted B.6 are unchanged.
+This retires the **5,282 older six-mark per-string calls once**: the earlier 18,917 blocked-support obligations of §9 at this step left **13,635 older per-string calls in degrees three to five** (see §14 for their later five-mark subset replacement). The separate 26-cut degree-one check, the degree-two proof, and the earlier 374-variable-leaf retirement are not changed. The L144 row remains F, and this L144 step did not change the original external §12 tally (then **91P + 3F out of 148**; see §13 for L6). Native D9 and unrestricted B.6 are unchanged.
 
 ## 13. L6: complete structured-finite replacement on the original D9 entrance
 
@@ -578,3 +578,45 @@ The minimum has normalized support word \((255,255)\), attained by genuine absol
 The checked set of 17,058 normalized words remains **load-bearing** for this accepted F route. Partial cutoff/difference compressions remain separate and are not taken as a full withdrawal of this check. The original per-row `check2` leaf denominator has not been established, so no ratio of old leaves to new words is asserted.
 
 **Membership and grade.** Among the 148 distinct frozen \((\text{length},\text{complete head},\text{type})\) keys, L6 is absent from the 91 accepted paper keys, the three previously accepted structured-finite keys L8/L142/L144, and the four repeat-presented L7/L9/L143/L145. Accept **one U→F**, giving **91 paper + 4 structured finite = 95/148**. The 53 frozen rows without counted receipts comprise 49 still awaiting a complete replacement and four repeat presentations. No original native D9 or unrestricted B.6 grade or denominator changes.
+
+## 14. L144 five marks: disjoint support classes and signed tail directions
+
+**Separate retirement of the older five-mark calls.** The original ten-name head, D9 outer entrance, inverse rewards, rank caps, and original marked-slot coefficients of §§7 and 9 are unchanged. This step concerns only the 8,395 strictly feasible **five-marker** support strings with a genuine blocker. It is a structured-finite substitute for the previous per-string sign obligations and is not a paper acceptance or a new L144 source row. In particular it does not use or re-count the retirement of the six-mark calls in §12.
+
+### Exact original support split
+
+Generate five nested true support masks for the frozen ten-name \(H\), each containing one of \(11,13,19,39\), and with \(|M_i|\le 4+i\) for \(1\le i\le5\). Label the exterior blocker by the true initial supports \(23\) or \(19,23\). Label the 6 blocker if replacing each mask meeting bits \(\{3,4\}\) by its union with true mask 39 still satisfies the capacity. The underlying four disjoint counts are 1,719 without either blocker, 111 exterior-only, 7,178 only-6 and 1,106 with both. The original no-blocker proof remains §9.
+
+The old signed directional domain is precisely \(M_4=639,\ M_5\in\{639,767\}\) **among the blocked strings** (the remaining \(767,767\) shape cannot produce a strict group). Its actual intersection with the three blocked classes is 4 exterior-only, 296 only-6 and 42 both. Removing this old exact mask predicate gives the two new disjoint ranges:
+
+| Disjoint domain | Original blocked five-mark supports | How it is checked |
+|---|---:|---|
+| Old fifth/last-support domain | 342 | Directional check on original supports; 513 nonempty signed direction checks |
+| New exterior-blocker domain | 1,171 = 107 exterior-only + 1,064 both | 1,496 distinct tight representative/direction/early-part checks |
+| New only-6 domain | 6,882 | 4,564 distinct tight representative/direction checks |
+| Total | **8,395** | **513** old directional checks plus **6,060** new distinct check identities, not additive with previous per-string checks |
+
+The old 513 have no matching \((\text{support},\text{direction})\) among the 6,060 new checked identities even if the latter's early-part tag is ignored. The 6,060 identities use 4,623 different support vectors \(U\) after forgetting direction and early part; that is not the number of assertions. As always, these support counts describe coefficient obligations of the real L144 reduction, not the count of original posets.
+
+### True marked slots and the tight-representative check
+
+Retain the full original coefficient semantics: enumerate the **856** true bare ten-name orders. Five strict slots use \(\binom75=21\) possible shapes in holes \(3,\ldots,9\). The pure rank term uses four occupied holes, with one of them duplicated, giving \(4\binom74=140\) distinct shapes. At each position of a shape require \(M_i\) to be contained in the true core prefix ideal \(C_i(p)=I_\pi(p_i)\). With the frozen original bare score \(K_\pi\), the strict term contributes \(K_\pi+\sum_i W_\pi(p_i)\), the one-equality term only \(W_\pi(p)\) at its doubled hole, where \(W_\pi(p)=1581000(10-p)+106257000[p<r_{10}]\). In particular the double mark is not a second copy of the full strict score.
+
+Keep the actual tail comparison \(8\prec9\) or \(9\prec8\) fixed. In a class specified by that direction and an early-part tag, intersect all upper vectors \(C(p)\) from the legal strict recoveries of an actual string \(M\), giving \(U\). In the exterior-blocker range keep the original fixed initial support \(23\) or \(19,23\) in \(U\). As in §12, \(M_i\subseteq U_i\); intersecting these nested actual ideals preserves every earlier legal strict word with its exact sign, and forbids any new strict word. A stricter support can only reduce the nonnegative same-hole weights. Therefore the original coefficient for that class is at least the checked integer coefficient at \((U,\text{direction},\text{early part})\). If a class has no strict recovery it needs no sign check.
+
+For the new exterior-blocker range, both true first support patterns force actual 1 and 2 before any exterior label. The possible initial core parts ending with 2 are the two-minimum start \(12\) or \(21\), or \(132,142,1342,1432\) with real 2 late (in \(21\), both minima occur first). Exchange \(12\) and \(21\) only in the first group, keeping every actual occupied hole and its true projected tail direction; both halves have the same score because there is no exterior marker between the minima and all other named rank weights and hit terms are unchanged. Check \(12\) and the combined late-2 group separately. The two scopes below refer to the original last support; each displayed identity is deduplicated by actual representative and retained tags.
+
+| New exterior-blocker case | Actual tail order | \(12\) representatives | Minimum | Late-2 representatives | Minimum |
+|---|---|---:|---:|---:|---:|
+| Last does not wait for 10 | \(8\prec9\) | 358 | 19,418,969,520 | 295 | 22,484,447,048 |
+| Last does not wait for 10 | \(9\prec8\) | 224 | 20,180,133,944 | 173 | 20,686,102,576 |
+| Last waits for 10, outside the old condition | \(8\prec9\) | 135 | 15,456,680,520 | 117 | 17,752,685,048 |
+| Last waits for 10, outside the old condition | \(9\prec8\) | 108 | 6,224,922,136 | 86 | 11,652,293,048 |
+
+For the new only-6 range impose no early-part split: keep **all** genuine early parts in each fixed tail direction. In direction \(8\prec9\), 5,542 words have a strict term, compressed to 2,557 representatives of minimum **14,336,607,944**; the other 1,340 have only nonnegative rank terms. In direction \(9\prec8\) the corresponding numbers are 5,221, 2,007 representatives of minimum **6,165,387,944**, and 1,661 with no strict term. Exact ideal/slot evaluation independently reproduced these counts and minima. The older 342 signed-direction checks have minima \(1,230,963,944\) and \(6,190,683,944\) for the 171 old strings ending 639 in the two directions \(8\prec9,\ 9\prec8\), and \(1,205,667,944\) for the 171 ending 767 in direction \(8\prec9\). Their opposite direction has no nonterminal restoration. In the old domain the early and late-2 parts are **not** independently asserted nonnegative.
+
+### True earlier-release boundary and proof receipt
+
+On the actual chain with masks \((23,1079,3135,7807,16127)\), cumulative support \((23,55,63,639,767)\), the complete exterior word has 55,634 restorations and original score \(10,521,355,379,312\). It is true width four and degree eight. Within direction \(8\prec9\), both \(12\) and \(21\) have score \(-50,080,744\), while the combined late-2 parts leave \(5,079,862,416\); the actual complete direction has positive coefficient \(4,979,700,928\). In this example the first part supports truly wait for 3 wherever they require 4, allowing the 70 strict or one-equality \(142\) terms to have distinct actual \(132\) partners without changing holes. Earlier-4 donors, not interchanging the two early minima, explain why the coarse early split fails. The \(4\prec3\) count is 20,332, so the model fails A.6 and is not a source-entrance counterexample.
+
+**Formal dependency change:** the 8,395 older five-mark per-string sign obligations are retired once. After §12 had left 13,635 old calls over degrees three to five, the new residual is **5,240: 1,232 three-mark and 4,008 four-mark**. The 513 directional checks and 6,060 tight representative checks remain genuinely finite. The earlier six-mark replacement stays as in §12, the older degree-one and degree-two work is unchanged, and **L144 remains F**. The external §12 tally stays **91P + 4F out of 148**. No native D9 or unrestricted B.6 statistic changes.
