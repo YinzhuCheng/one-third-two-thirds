@@ -8,7 +8,7 @@
 
 1. **已知原键：** 带上宽度、目录族、phase/mode 和原字，到[现役原义务证据索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)查完整别名、证明和接收。例：W4 `v_first` cid24/r12 是 phase 0/**mode 1**、原字 `0123546`，[mode 1 单列，不能按 mode 0 查](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L229)。
 2. **只有数学结构：** 从[机制地图（Notion）](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)或下方公开机制进入，先看真实假设与正反对照，再读冻结的 GitHub 证明段。例：[W5 G7 的旧 375 真晚窗](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0321e47c3d1dfb44aa5f5010a1830fffaea30634/research/d9/D9_V_FIRST_DOUBLE_D3_TRUE_FIRST_EXTERIOR_PAPER_2026-12-16.md#L4786-L4790)只有公开段落记录，没有逐窗坐标清单；不是现役等级或新依赖。 无原键的已核反例，按机制名或题包 ID（如 `NEON-D9-1217-B`）查 Notion M2 或[同一机制的公开证据索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L229)，不作现役原键证明。
-3. **准备送审：** 注明整项还是子域、纸笔还是结构化有限、哪些检查仍承重，并列全体原别名；不能从缺收据或数学适用性推断现役等级。
+3. **准备送审：** 注明整项还是子域、纸笔还是结构化有限、哪些检查仍承重，并列全体原别名；不能从缺收据或数学适用性推断现役等级。 [外援答卷怎么归档](MATHEMATICAL_STYLE.md#外援答卷归档)。
 
 <details>
 <summary>2026-12-14 JST 历史验收快照（不是现役）</summary>
