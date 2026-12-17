@@ -435,3 +435,45 @@ A single competitor \(C\) need not wait for both side labels to invalidate the p
 | \((175,959,4031,8127,16319)\) | 4480 | 1120 | 1920 | 1056 | **−32** |
 
 Fix one genuine order of \(I\) and delete the four scored labels together with \(G,C\). For the \(Z_1,Z_2\) and \(Z_2,Z_1\) retained orders, the respective original \((N,Q)\) pairs are \((658,-2),(329,-1)\) in the first model; \((482,8),(280,-2)\) after adding \(Y<C\); and \((280,-2)\) for each order after adding \(Z_2<C\). Consequently the middle model's whole positive score is **not** positivity for each retained group. All three true orders have width four, maximum degree nine and \(N(b\prec a)/N=1/4\). Already in the first model \(S/R\) is genuinely balanced, with \(\Pr(S\prec R)=129/329\); the counterexample is to the proposed **score**, not to balance. The original counts and both edits were checked independently. This subsection reuses the earlier four-loss classification; the new payment adds no new interval dependency, and no catalogue count or grade changes.
+
+### Restore the competitors together: a common \(S\)-wait and the real side boundary
+
+Keep the true head, width at most four, the sole degree bound \(\nu(X)\le9\), and the exact score \(Q=3(N(S\prec R)+N(X\prec Y))-2N\) from the preceding subsection. Keep \(D(G)=I\cup\{S,Y\}\). The old four-loss classification still supplies the only possible nonpositive four-label groups, all of them strictly negative and with actual \(x=8\). The following new proof uses joint original recovery, not another cutoff scan. The ordinary exterior points may have arbitrary true relations among themselves; we fix one actual retained word.
+
+**One competitor.** Let \(C\) truly wait for \(Z_1,S\), genuinely omit \(Z_2,X,G\), and either wait for \(Y\) or omit it. Every remaining exterior point other than \(G,C\) and the two side labels truly waits for \(G,C\). Freeze the actual word after deleting \(R,S,X,Y,Z_1,Z_2,G,C\). The sum of \(Q\) over all original restorations of this word is strictly positive.
+
+Indeed, after the true head comparabilities are removed, \(G,Z_1,C\) must precede the first ordinary exterior point, and their only mutual relation is \(Z_1<C\). Only \(Z_2\) may be on the other side of that ordinary point. If there is no losing four-label recovery, each such recovery is already positive. If one loses, its seven actual retained points after \(I\) and before the first \(X\)-successor, together with the incomparable \(S,Y\), exhaust all nine \(X\)-misses. All four special exterior labels are genuinely incomparable with \(X\); hence they occur before its first true successor in the losing recovery. The fixed ordinary word consequently contributes three ordinary points before that successor (or before the end if it does not exist).
+
+Put all four special labels ahead of the ordinary word. All **12** orders satisfying \(Z_1<C\) are actual, and each uses \(x=8\). Their positive sum is 6 if \(Y<C\), or 33 if only \(S<C\) holds. For reproduction when \(Y<C\) the three familiar groups have multiplicities \(3,5,4\) and scores \(13,-1,-7\). Omitting \(Y<C\) changes only the four orders with \(C\) before \(G\), by the slot calculation below. For any true late position of \(Z_2\), its fixed predecessors \(I,R\) are already accounted for, and its ordinary successors alone determine that position; none of the three orders of \(G,Z_1,C\) can change its feasibility. At each such position before the first \(X\)-successor the three orders have the following original prices:
+
+| Real order before the ordinary word | \(Y<C\) | Only \(S<C\) |
+|---|---:|---:|
+| \(G,Z_1,C\) | 13 | 13 |
+| \(Z_1,G,C\) | −1 | −1 |
+| \(Z_1,C,G\) | −1 | 1 |
+| **Same late position** | **11** | **13** |
+
+After the first \(X\)-successor, \(Z_2\)'s late position instead gives \(x=7\), so every corresponding actual four-label group is already strictly positive. This payment never assumes that the two \(Z\)-orders must be paid separately, nor that different late positions have equal counts.
+
+**Which real edge moves the price.** With the same complete ten-head masks as above, use exterior tails \((175,C,4031,8127,16319)\) with \(C\) as in the first column. Each row is genuinely width four and maximum degree nine with \(N(b\prec a)=N/4\). One true order of \(I\) is fixed in the middle columns; there are eight such orders, with equal counts here because no later mask distinguishes them.
+
+| \(C\) mask | Actual joint orders | One \(I\)-order \((N,Q)\) | Full \((N,N(S\prec R),N(X\prec Y),Q)\) |
+|---:|---:|---:|---:|
+| 287 | 12 | \((987,-3)\) | \((7896,3096,2160,-24)\) |
+| 319 | 12 | \((927,33)\) | \((7416,3096,1936,264)\) |
+| 447 | 12 | \((762,6)\) | \((6096,2736,1344,48)\) |
+| 959 | 8 | \((560,-4)\) | \((4480,1920,1056,-32)\) |
+
+The first edge addition is **only** \(S<C\), not \(Y<C\). It cuts \(S\) early but retains all actual late \(Y\)-holes before \(G\). The second then adds \(Y<C\), cutting those actual \(Y\)-holes. The four affected orders with \(C\) before \(G\) all have \(r=1,x=8\); in the table an entry gives true \((s,y)\) and score per order:
+
+| Number of orders | 287 | 319 | 447 |
+|---:|---:|---:|---:|
+| 1 | \((3,3),-7\) | \((2,3),1\) | \((2,2),-1\) |
+| 1 | \((4,4),-6\) | \((2,4),12\) | \((2,2),-1\) |
+| 2 | \((4,4),-6\) | \((3,4),-1\) | \((3,3),-7\) |
+
+These first two true edge additions change the fixed-\(I\) price by \(+36,-27\), respectively. The last adds \(Z_2<C\), which removes one \(+13\) and three \(-1\) joint orders, for a further \(-10\). It is outside the single-competitor theorem, which required a genuine omission of \(Z_2\).
+
+**Two competitors on the same side.** Let \(C_1,C_2\) each wait for \(Y\) and for exactly one side label, each genuinely incomparable with \(G\) and omitting \(X\). Every ordinary exterior point waits for \(G,C_1,C_2\). If the two wait for the same side, say \(Z_1\), their joint original score on each fixed actual retained word after deleting the four scored labels and \(Z_1,Z_2,G,C_1,C_2\) is nonnegative. To see why they form a chain, if \(C_1\parallel C_2\), they and \(G,X,Z_2\) would give a true five-antichain. Name the resulting order \(Z_1<C_1<C_2\). Only \(Z_2\) can be later than an ordinary point. In a losing recovery, the same saturation of \(\nu(X)\) forces all five special labels before the first \(X\)-successor, leaving exactly two ordinary points before it. All five jointly placed before the ordinary word give 20 true interleavings of the chain \(Z_1<C_1<C_2\) with \(G,Z_2\). The first true \(Y\)-successor is in hole 1, 2 or 3 with respective multiplicities \(4,10,6\). The corresponding true four-hole shapes are \((2,1,8,1),(1,2,8,2),(1,3,8,3)\) and prices \(13,-1,-7\). This total is zero. At a fixed actual late \(Z_2\)-position still before the first \(X\)-successor, all four interleavings of \(G\) with the three-point chain are feasible at that same \(Z_2\)-position; the first contributes 13 and the other three contribute \(-1\) each, net 10. After the cutoff \(x=7\) again gives strictly positive actual groups.
+
+The complete tails \((175,447,2495,8127,16319)\) and \((175,447,703,8127,16319)\) are true width-four D9 calibrations. The first is same-side and attains zero: \((N,N(ba),N(SR),N(XY),Q)=(10128,2532,4528,2224,0)\). The second is split-side: each competitor waits for a different \(Z_i\), and the actual 30 interleavings have multiplicities \(6,12,12\) in the three slot shapes. Their fixed-\(I\) sum is \(-18\), giving \((16128,4032,7008,3696,-144)\) for the whole order. Already \(\Pr(S\prec R)=73/168\) is balanced in the split-side model. These are exact original-count boundaries for the **score**, not for existence of balance. The old four-loss classification remains an upstream dependency; the joint payments and calibrations do not establish any new accepted source key or catalogue grade.
