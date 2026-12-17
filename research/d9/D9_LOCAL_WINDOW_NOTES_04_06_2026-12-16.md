@@ -1428,3 +1428,45 @@ Standalone, for different-chain parents low \(a\) and high \(d\), the same disjo
 | \((0,0,3,1,9,1,33,111)\) | \(2\prec6\) | \(162,88\) |
 
 In the fourth model the tempting alternative \(4\prec7\) has only \(148/804\); its failure does not defeat the fixed pair proved here. This extension permits arbitrarily many disjoint true comparisons in the block but does not fill arbitrary larger blocks. It changes no native D9 key or external-paper grade.
+
+## 44. A clean terminal two-chain block: selection by two true endpoint laws
+
+An additional terminal kind is a genuine incomparability block \(K_{m,n}\) with \(m,n\ge2\), so its actual internal order is precisely two chains \(A_1<\cdots<A_m\) and \(B_1<\cdots<B_n\). In this paragraph the real connector is \(t=A_1\), or the upper-end dual, and there is **no off-connector pendant leaf**. The enclosing component can be considered under its own uniform original law, as in §38; components are ordinal factors. We do not assume a width or degree bound, do not include a middle-chain connector, and do not use the argument for a block with genuine off-connector pendants.
+
+A real exterior point incomparable to \(t\) must be below the other core axes: it compares in the same direction throughout the connected \(K_{m,n}-t\), and it cannot be above \(A_2\) since \(t<A_2\). Propagating along each true exterior incomparability path gives that **all** exterior labels of the component are below every other core name. None can be a true successor of \(t\), since \(t\) is incomparable to the \(B\) chain. For each fixed genuine exterior word \(E\), let \(h\ge1\) be the number of legitimate pre-head slots for \(t\), including after all of \(E\). The order count is the naked uniform \(m\times n\) shuffle (one copy for that last pre-head gap) plus \((h-1)\) more copies of the naked \(t\)-first shuffle. The latter is the \((m-1)\times n\) shuffle after \(t\). For a fixed comparison the two probabilities therefore combine by their **actual** counts as \(H_{\rm late}+hH_{\rm early}\), with the analogous rule for total counts. If a pair works for both the bare law \(h=1\) and the \(t\)-first law (the endpoint \(h\to\infty\)), it works for every actual \(h\). Where the proof uses the scalar \(\bar h=\sum_E h/\#E\), the sum is over **uniform real exterior-only words**, not the exterior projection of the complete original law.
+
+**Fixed pair from the two chain lengths, except one size.** Put \((s)_q=s(s-1)\cdots(s-q+1)\). The pair can be chosen in the following disjoint ranges.
+
+1. If \(m\le2n\) and \(n\le2(m-1)\), take \(A_m\prec B_n\). Its probabilities under the two endpoint laws are \(n/(m+n)\) and \(n/(m+n-1)\), both in \([1/3,2/3]\).
+2. If \(2n<m\le4n\), take \(A_{m-1}\prec B_n\). The endpoint probabilities are \(1-(m)_2/(m+n)_2\) and \(1-(m-1)_2/(m+n-1)_2\), from the failure event that the final two letters are both \(A\). The bare endpoint is at least \(1-(4/5)^2>1/3\); the first-\(t\) endpoint is the larger and at most \(1-(2/3)(3/5)<2/3\).
+3. If \(m>4n\), let \(F(s)=\binom{s+n}{n}\) and \(r_s=s/(s+n)=F(s-1)/F(s)\). Choose the least \(i\) with \(F(m-i)/F(m-1)\le2/3\) and take \(A_i\prec B_1\). This first-\(t\) ratio crosses by residual \(2n-1\), since its product already includes \(r_{2n}r_{2n+1}\le2/3\). The crossing step thus has ratio at least \(2/3\), so the chosen probability is at least \(4/9\). The smaller bare probability is \(r_m\) times it and \(r_m>4/5\), putting both between \(1/3\) and \(2/3\).
+4. If \(n\ge2m-1\) and \((m,n)\ne(2,3)\), choose the least \(q\) with \(\beta(q)=(n)_q/(m+n-1)_q\le2/3\) and take \(A_m\prec B_{n-q+1}\). The first-\(t\) probability is \(\beta(q)\); the bare one is \(\beta(q-1)(n-q+1)/(m+n)\). The crossing occurs by \(q_0=\lfloor(n-m+2)/2\rfloor\): write
+\[
+ \beta(q_0)=\frac{(m+n-1-q_0)_{m-1}}{(m+n-1)_{m-1}}
+ \le(1-q_0/(m+n-1))^{m-1}.
+\]
+For \(m\ge4\) its fraction \(q_0/(m+n-1)>1/6\); for \(m=3\) it is at least \(3/14\); for \(m=2,n\ge4\) it is at least \(1/3\). Each bound yields the crossing. Since \((n-q+1)/(m+n)\ge1/2\) and \(\beta(q-1)>2/3\), the bare probability is \(>1/3\); it is at most the chosen first-\(t\) probability.
+
+**The genuine \(K_{2,3}\) exception.** For chain sizes \((2,3)\), the actual total at \(h\) is \(4h+6\), and in order
+\((tB_1,tB_2,tB_3,A_2B_1,A_2B_2,A_2B_3)\) the actual hit counts are
+\[
+ (4h,\ 4h+3,\ 4h+5,\ h,\ 2h+1,\ 3h+3).
+\]
+The same formulas in \(\bar h\) compute the original probabilities after the appropriate common factor \(\#E\). Select \(A_2\prec B_3\) for \(1\le\bar h\le3\), otherwise \(A_2\prec B_2\). In fact both qualify for \(3/2\le\bar h\le3\). A structural way to bound the moment is to write \(D=D(t)\cap E\) and \(I=E\setminus D\); exactly \(h=1+\#\{I\text{ after the last }D\}\), with a virtual last-\(D\) cut at the start if \(D=\varnothing\). In particular
+\[
+ 1+\frac{|I|}{|D|+1}\ \le\ \bar h\ \le\ 1+|I|.
+\]
+For the lower bound, fix the actual orders of \(D\) and \(I\). True cross-comparisons are only \(D<I\); in the lattice of two-order shuffles ordered by moving \(D\) earlier, the legal shuffles form an increasing set. Under the uniform bare shuffle the last \(D\) gap gets mean \(|I|/(|D|+1)\) by the symmetry of gaps. The number of \(I\) after last \(D\) is increasing for this lattice order, so the conditional expectation can only increase by positive association of the uniform distributive lattice. Reassemble with the real exterior-word counts; the bound holds for each fixed internal pair. The upper bound is pointwise. One can also lower-bound by the number of \(I\) labels actually forced after all \(D\).
+
+**Identical core and exterior incidence, different original choice.** Use the 14-label physical order \((D_1,\ldots,D_6,I_1,I_2,I_3,t,A_2,B_1,B_2,B_3)\). The two complete zero-based predecessor vectors are
+\[
+\begin{split}
+ &(0,1,3,7,15,31,0,64,192,63,1023,511,2559,6655),\\
+ &(0,1,3,7,15,31,0,127,255,63,1023,511,2559,6655).
+\end{split}
+\]
+Both are true connected width-two models of degree seven. The second adds only \(D_i<I_2,I_3\), with no change to any core or core–exterior relation. The real \((\#E,\sum h)\) are \((84,120),(7,22)\), so \(\bar h=10/7,22/7\). The full original counts (total followed by the six hit counts above) are
+\[
+ (984,480,732,900,120,324,612),\qquad(130,88,109,123,22,51,87).
+\]
+The first three directions in the second model are each above \(2/3\); \(A_2\prec B_1\) is below \(1/3\) there. \(A_2\prec B_2\) fails in the first model and \(A_2\prec B_3\) in the second. Thus no one of the six pairs can be chosen uniformly from only these identical incidence facts; the actual outside moment distinguishes them. Both full models do have a balanced pair. This is not a statement about every fixed-radius observer, dirty or three-chain terminal cores, or the native D9 catalogue.
