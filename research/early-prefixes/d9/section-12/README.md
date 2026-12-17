@@ -293,3 +293,63 @@ At degree one, let \(P_I\) count **original scores**, not words, of the restorat
 | 9 | 3 | 1 | 49640737968 |
 
 **Remaining fixed-check boundary.** The same slot formula yields a valid grouped lower bound for \(2\le d\le6\). For \(L_i\subseteq M_i\subseteq U_i\), positive strict choices and nonnegative same-hole marks satisfying \(U\) certainly survive at \(M\), and all negative strict choices at \(M\) are contained among those meeting \(L\). Thus the coefficient at any \(M\) is at least \(\sum_\pi(P_\pi(U)-N_\pi(L))\), where \(P_\pi\) aggregates the positive contributions and \(N_\pi\) is the absolute value of the negative strict part. When \(L=U\) this is the exact coefficient. The proposed complete interval split (36,574 intervals / 5,106 exact singleton checks) is not independently signed in full here. The four known higher negative strings and their payments remain as in §5, and the corresponding completeness obligation is retained.
+
+## 8. L6 first true support 47: two different opening groups
+
+These are further **conditional subdomains** of the exact L6 score in §4. They do not replace the whole row, and they do not close the whole first-support-47 case. A separate signed one-sided deletion argument below adds \(h_7<h_5\) for \(12/21\). Use the frozen nine-head \((0,0,1,1,3,7,15,31,39)\), cap \(C_5=6524\), score constant \(-2512398944\), the frozen inverse terms and **absolute** ranks. For the held complete true exterior word the first point has exact full support \(47=\{1,2,3,4,6\}\). Its five predecessors must be early; hence only \(5,7,8,9\) may come after the first exterior point, with true cutoffs
+\[
+ 1\le h_5\le4,\quad 1\le h_7\le5,\quad 1\le h_8\le6,\quad 1\le h_9\le5,\quad h_5\le h_8 .
+\]
+The equality \(h_5=h_7\) means a shared first true successor in this fixed word, or neither has one. The edge \(5<8\) remains a real same-hole order constraint as well as a cutoff inequality.
+
+The possible two-label openings are \(12,21,13,14\). For \(13/14\), swapping 3 and 4 is legal from every \(14\) word, and from a \(13\) word exactly when 4 precedes 6. In \(12\), the corresponding \(3\prec4\) and \(4\prec3\) words pair except for \(3\prec6\prec4\), and the \(21\) result is identical by the actual swap of the first two minima which preserves the score. Neither later exterior labels nor 7 or 8 can intrude between the old positions in a harmful way: 7 and 8 wait for both 3 and 4, and the fixed first exterior point waits for both. The original \(4\prec3\) reward is \(3000(527032)\) and a 5 in the crossed interval can cost at most \(3000(400539)\). Thus every paired forward swap raises the score by at least \(379479000\); the unmatched \(6\)-first groups still require their actual signed mass.
+
+For a fixed original naked head word and early ideal, name the actual late suffix \(\sigma\). There are 35 possible naked suffixes, **including the empty suffix**, by length \(1,3,7,12,12\). (The nonempty count is 34.) A consecutive segment of \(L\) true gaps used by \(m\) suffix labels in their own given order has
+\[
+ T=\binom{L+m-1}{m},\qquad
+ R_j=(1-j)T+j\binom{L+m}{m+1}
+\]
+restorations and sum of gap numbers for the \(j\)-th label. These come from turning weakly increasing gaps into \(m\) strict positions by adding \(j-1\); a segment starting after \(B\) previous exterior points adds \(BT\) to the rank increment sum. Multiply by the other segments' actual counts, and apply \(3000a_i\) to the resulting rank sums and the naked frozen score to the original count. Equal gaps do not erase different genuine head orders. Split the coefficients by the genuine unmatched group and the legal pair groups, not by artificial equal external weights.
+
+### The \(13/14\) union, including different true cutoffs of 5 and 7
+
+When \(u=h_5=h_7,\ v=h_8,\ z=h_9\), the three cutoff orders \(z\le u\le v,\ u\le z\le v,\ u\le v\le z\) have 43, 37, 37 nonzero fixed coefficients. The only negative term is \(-20828546592(z-v)\) in the last order. On \(1,d,\binom d2\), \(d=z-v\), the unmatched and legal-pair coefficients are
+\[
+ (3778726728,-5033710656,1140552000),\qquad
+ (60134117360,-15794835936,6843312000).
+\]
+The sum \((63912844088,-20828546592,7983864000)\) gives the sharp lower bound \(25378796312\) at \(d=3\); both other orders keep the positive constant whole. This is a one-variable payment, not a check for each actual cutoff.
+
+For different cutoffs the twelve orders permitted by \(h_5\le h_8\) use a fixed coefficient check of 90 nonzero entries per order. Write \(t_1\) for the first cutoff less one and \(t_2,t_3,t_4\) for the successive cutoff differences. Sort the cutoffs, and distribute consecutive pieces of a physical suffix \(\sigma\) to segments of lengths \(1+t_1,t_2,t_3,t_4\) subject to each actual release; apply the preceding \(T,R_j\). Expand \(\binom{t+c}{r}=\sum_a\binom ta\binom c{r-a}\) and \(t\binom ta=a\binom ta+(a+1)\binom t{a+1}\). This reconstructs the fixed coefficient check, not a table of true outer cutoffs. Orders \(5789,5879\) have the same negative linear term in \(t_4\) and \(-389505328t_2t_4\); the latter is paid by \(124072885248t_2\), since \(t_4\le4\). Order \(7589\) has only the linear term. These three retain the same quadratic coefficient \(7983864000\binom{t_4}{2}\). Order \(5897\) has only \(-1899055928t_3t_4\), paid by \(7690332776t_3\). Orders \(5798,5978,5987,7598,7958,9578,9587,9758\) have no negative coefficients. Each has constant \(63912844088\), so the same lower bound holds on the entire \(13/14\) union. The fixed symbolic sign check is still load-bearing in the different-window argument.
+
+The true chain tail \((47,767,1791,3839)\) with its actual exterior order attains \(25378796312\): the two real matched sides give \(496,-329810589224\) and \(496,363090134776\) (count, score), the unmatched side \(210,-7900749240\). For the three mutually incomparable actual exterior points with complete masks \((47,127,255)\), the true poset has 12,071 words, width four, degree seven and strict mean-rank ordering of the named heads. On the fixed physical exterior order the unmatched \(13\) group still has 264 words of total \(-17253324216\). Among true fixed bottom \(\texttt{1324789ABC}\) (outer labels \(A,B,C\)) the four real unmatched scores are \(-825402944,-803814944,-803814944,397802056\), of sum \(-2035230776\). Thus the unmatched group cannot always pay itself: do not drop the legal exchange donors. This control does not satisfy the full source A.6/A.7 gates: \(N(4\prec3)=4722>12071/3\) and the actual rank spacing \(h_6-h_5=5167/12071\) (here the \(h\)'s denote mean ranks, not cutoffs) is too small.
+
+### The \(12/21\) union, only for a common true cutoff of 5 and 7
+
+Keep \(u=h_5=h_7,\ v=h_8,\ z=h_9\). For \(12\), use the same three true cutoff orders and \(43,37,37\) nonzero fixed coefficients; the only negative term is now \(-3293995272(z-v)\) in the last order. The actual unmatched and legal-pair coefficients for \(1,d,\binom d2\) are
+\[
+ (-4889300592,-7951687320,1425690000),\qquad
+ (77215380400,4657692048,5132484000).
+\]
+Their sum is \((72326079808,-3293995272,6558174000)\). The quadratic takes its minimum at \(d=1\), because the successive difference is \(-3293995272+6558174000d\); this gives \(69032084536\) for each of \(12,21\), and \(138064169072\) in the union. The first actual late hole supplies the constant once. This neutralizes all actual common-window lengths without testing each one, but the three small fixed coefficient checks still carry the sign assertion.
+
+The complete masks \((47,767,511)\) with that **fixed** exterior word, \(u=v=1,z=2\), yield exactly \(706\) original \(12\) restorations with the sharp score \(69032084536\) in a true width-four degree-six model (4,587 complete original extensions). They split as \(198,-12840987912\) and a legal pair of groups \(254,-128620613776\), \(254,210493686224\). The true chain \((47,639,1791)\) supplies the separate \(12\) calibration of 1,156 words and \(111572529736\), using the frozen \(6524\) not a sensitivity value. These sharp conclusions are about the specified fixed-word geometric domain, not necessarily the strict upstream A.6/A.7 entrance.
+
+At this point only the common-window \(12/21\) group has been used; a genuine one-sided reduction below extends it.
+
+### One-sided deadline reduction for L6/L8: 7 waits for an earlier exterior point
+
+Use first true support 47 and fixed opening \(12\) or \(21\). If \(h_7<h_5\), shorten \(5\)'s cutoff from \(k\) to \(k-1\) while \(h_7<k\), adding the true comparison \(5<e_k\) to the fixed complete exterior word. The deleted original words are precisely those with 5 in genuine exterior gap \(k\ge2\). The relation \(5<8\) gives 8's true gap \(\ell\ge k\), retaining the correct order in a shared gap. If 7 comes late its own true gap \(i\le h_7<k\). Now fix the gaps of 5,8, and 7 when late, and sum the early orders and all genuine positions of 9. This conditions less than fixing a particular full remainder word after deletion, but more than mixing different exterior words.
+
+If 7 is early the possible late suffixes \(58,589,598,958\) have L6 naked sums \((2990619504,615145280,3199885280,2970280280)\) and L8 sums \((3821891224,-1005422360,3666432640,3098562640)\). L8 has only \(-1005422360\) for \(589\) (five naked words); the real added rank of 9 in gap \(\ge k\) pays \(3000\cdot5\cdot38223\cdot2=1146690000\) or more. If 7 is late, the two fixed naked rank-score columns are:
+| Late suffix | L6 naked score | L8 naked score |
+|---|---:|---:|
+| 758 | 20339224 | 723328584 |
+| 9758 | 444969168 | 723328584 |
+| 7958 | 582732168 | 1064050584 |
+| 7598 | 720495168 | 1404772584 |
+| 7589 | −830348832 | −1398340416 |
+
+For the last four suffixes the early real orders after \(12\) are \(346,364,436\), since the early ideal is exactly 47. If the only bad order \(7589\) occurs, 9 can actually occupy all holes \(1,\ldots,\ell\) before 8 and also the other side of 7 and of 5 in their holes. If \(k=\ell\) the latter extra order is between the true \(5<8\); no forbidden permutation is used. Thus at least \(\ell+2\ge4\) positive slots pay for at most \(h_9-\ell+1\) negative slots. The three naked orders receive \(142569000\) (L6) or \(344007000\) (L8) for each extra gap of 9. With \(h_9\le5,6\) the respective payments are at least \(4(587538168-545210832)=169309344\) and \(4(1067335584)-5(710326416)=717710256\), without the early-9 positive credit. A fixed 7/5/8 group pays itself once. For a true finer control L6 tail \((47,623,1791)\) has 3,970 complete extensions; a fixed full bottom word after deleting 5,7 has two such deleted restores of scores \(-702360944,-700758944\), although the whole actual exterior deletion group has \(56\) words and \(18390427136\) positive. That is a boundary of the finer payment, not a counterexample under all original A.6 and A.7 assumptions.
+
+The new comparison does not change the complete exterior word or 7's true first deadline (7 is not a predecessor of 5). The first support 47 is preserved as \(k\ge2\). Distinct decrements remove disjoint original groups, by the actual gap of 5. At the end the first true successor of 5 is precisely the exterior point already waiting first for 7. Therefore L6 \(12/21\) with \(h_7<h_5\) reduces to the signed common-window lower bound above. For L8 this is a strictly positive signed deletion result, not a new common-window total bound. The other direction \(h_5<h_7\) (advancing 7) remains open, and the separate mixed-difference finite check with first support merely containing 4 is not admitted in this section. L6 and L8 remain unchanged as whole source rows, §12 remains \(91P+2F\) of 148, and native/B.6 grades are unchanged.
