@@ -4195,3 +4195,67 @@ If the preceding actual cumulative exterior word is \(H\) with supports containe
 The negative \(14\bar s/K\) comes from a single physical insertion: the rank increment of \(z\) and the loss of the fifteen-unit \(z\prec y\) comparison. The consecutive mean difference is exactly \(1/2-(40\bar r-14\bar s)/(K(K+1))\). If that numerator parameter is positive, minimize at the first allowed \(K\) with \(K(K+1)\ge2(40\bar r-14\bar s)\), allowing both consecutive values at equality. Otherwise minimize at the original shortest tail. In real L607 with \(H=(39,39)\) the expression is \(K/2+461/16+555/(4K)\), so the mean is minimized at \(K=17\) (\(n=9\)); the raw score minimum is instead 944 at \(n=8\) (at \(n=9\), 948 on more words). This is a separate exact tail analysis, not a retirement of an extra portion of the reported nine-key kernel. A true single-\(47\) side-change control at \(d=7\) changes \(D(u)\) from \(1\) to \(3\) and the raw score from 2702 to \(-154\) while the means of \(y,z\) and the two tail hit probabilities remain unchanged; the resulting model violates A.6 and is not an original entrance counterexample. No general sharp bound on both extreme layouts is asserted.
 
 **Acceptance.** Only the nine stated originals move **U→F**. Unrestricted B.6 becomes **623/831 = 546 paper + 77 structured finite**, 208 remaining; the original \(m=5\) layer is **72/72 at mixed grades** (35 in §5, 20 in §62, six in §63, two in §65 and nine here). No exact call count of the old author verifier is assumed. D9-restricted B.6, the separate 105 targets and both native widths remain unchanged.
+
+## §67. One real release from \(x\): L746 and L814, structured finite
+
+The two exact unbounded-degree originals are [L746](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L746) and [L814](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L814), respectively \((t,m,D)=(3,7,(0,0,1,5,2)),(3,8,(0,0,1,5,2))\); unique rows, zero intersection with the reconstructed 623-key scope through §66. Compact \([t,m,D]\) JSON+LF in original line order SHA-256 `672b825f7ef060b7c0da9b4edc861c242905f9609034595c80ffc3b859f5358a`. In the [author's convention](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L20-L61), the \(m=7\) virtual lower point is not a physical name, while the \(m=8\) display \(1,2,3,4,5,8\) does not delete the real labels 6,7.
+
+The genuine head \(a,x,u,w,v=1,\ldots,5\) has \(a,x\) minimal, \(D(u)=\{a\}\), \(D(w)=\{a,u\}\), \(D(v)=\{x\}\). The separate last true minimum is \(y=m\). The following local theorem requires only the five-label conditions and allows any compatible true continuation, including several incomparable release points:
+\[
+ F=f_v+16[x\prec a]+16[u\prec x]+10[v\prec w],\qquad \mathbb E F\ge 418/21.
+\]
+The original A.6/A.7/unrestricted A.9 and B.6.1 upstream give the real rank caps \(h_5\le5.838/5.852\) and the three genuine inverse probabilities at most \(q_0=.333334\). Keep the author's original entrance \(\delta(P)\le1/3\) for the original early caps; the weaker \(q_0\) is enough for the three inverse terms. The cap formula here is \(.68(m+2.8)-.160-\max(.666(m-6),.700(m-6)-.072)\). The whole-law upper bound \(5.852+42q_0=19.852028\) is strictly below \(418/21\).
+
+### Actual three-delete restoration and reduction
+
+Delete \(x,u,v\), fix the entire real bottom word, and write \(r,s\) for the bottom ranks of \(a,w\). Let \(U,X,V\) be the positions of their deleted labels' first retained genuine successors, matching respectively \(u,x,v\), with the full final-hole sentinel when absent. Thus \(1\le r<U\le s,\ X\ne s\). Restore \(v\) in true hole \(j\le V\), then \(u\) in true physical slot \(i=R+1,\ldots,A\), where \(R=r+[j\le r]\), \(A=U+[j\le U]\). Put \(C=\min(j,X)\). The \(n=C+[i\le C]\) true \(x\)-restorations include the actual same-hole orders. In every such row \(f_v=j+1+[i\le j]\); the three inverse hit counts are \(\min(R,n),(n-i)_+,n[j\le s]\). Thus \(21\sum F-418N_{\mathrm{row}}\) is exactly
+\[
+ B_{ji}=n\{21(j+1+[i\le j]+10[j\le s])-418\}
+            +336\{\min(R,n)+(n-i)_+\}. \tag{67.1}
+\]
+
+If \(X\le r\) all words hit \(x\prec a\); for \(j\le s\) they also hit \(v\prec w\), and for \(j>s\) their \(f_v\ge5\). Now take \(X>r\). The first \(r\) \(v\)-holes have both these hits. For \(j>r\) translate \(s,U,X,j,i\) together to \(r=1\). In each reverse step from the smaller parameters to the larger, \(n,f_v,\min(R,n)\) grow by one and \((n-i)_+\) is unchanged. The increase is \(21(f_0+n_0+1+10[j\le s])-82>0\), since in a late hole \(f_0\ge5\). The missing first normalized column is paid by the actual original \(j=1\), \(i=r+2,\ldots,U+1\), which has exactly \(U-r\) rows of single restore, \(f_v=2\), both \(x\prec a,v\prec w\), and residual 170 each. If there is no \(j>r\) there is no debt. Hence use \(r=1\) for the lower bound.
+
+Shorten the surrogate cutoff \(s\) to \(U+[X=U]\); this only drops nonnegative \(v\prec w\) hits and respects \(X\ne s\). If \(X>U+1\), shorten \(X\) to \(U+1\) with \(s=U\). Beyond \(j=U+1\) there are no same-\(v\)-hole \(u\)'s with \(i>U\), and each extra real \(x\)-slot adds \(21j-40>0\). Thus the analytical comparison reduces to \(U\ge2,\ 2\le X\le U+1,\ s=U+[X=U]\), while the real original prefix length \(V\) may be arbitrary.
+
+### Genuine early intervals and the shared finite tail
+
+For \(j\le s\), the actual \(u\) interval is
+\[
+ 2+[j=1]\ \le i\ \le U+[j\le U].
+\]
+This upper endpoint is essential: if \(X=U,\ j=U+1\), the alleged extra \(i=U+1\) does **not** exist. Each true row in that last early column has \(B_{ji}=(U+1)(21U-145)+336(U+2-i)\ge21U^2-124U+527>0\) by its negative discriminant. In the ordinary early columns each row for \(j\ge2\) is bounded below by \(b_j=336-j(187-21j)_+\); retain the actual extra same-hole relation in (67.1). On columns 1 to 8 this gives \(170,46,-36,-76,-74,-30,56,184\), with nonnegative prefixes, and later values are at least 336. The true first column has \(U-1\) rows at 170 each; \(j=i=2\), if the second column occurs, gives genuine residual 300 rather than 46, paying the missing 170 with surplus 84. Every initial early prefix is positive. Let \(E\) be the exact residual of the complete early part, summed using the corrected interval above.
+
+For \(j>s\), \(i=2,\ldots,U\), set \(n_i=X+[i\le X]\), \(N=\sum_i n_i,\ T=336\sum_i(1+(n_i-i)_+)\), and \(b=(21(s+1)-376)N+T\). The exact residual after \(h\) late columns is
+\[
+ E+hb+21N\binom h2. \tag{67.2}
+\]
+Only \(b<0\) needs a minimum test; take \(h_*=\lceil-b/(21N)\rceil\), with the other adjacent value tying when the next increment is zero.
+
+The initial negative-\(b\) screen is analytical. On \(X=U\) and \(X=U+1\) respectively, \(b=(U-1)(21U^2-145U+2)\) and \((U-1)(21U^2-145U-38)\). For \(X<U\), the exact expression is
+\[
+ b=168X^2+[U(21U-355)-168]X+315U+19.
+\]
+At \(U=11\) this is \(168(X-5)^2+148(X-5)+24>0\) on integer \(X\). For \(U=12,\ldots,16\) the discriminant is negative (already \(672(315U+19)-[U(21U-355)-168]^2=581712>0\) at \(U=12\), increasing there as the absolute linear coefficient falls); \(U\ge17\) is positive by the original \(b\) representation. For \(3\le U\le8,\ 2\le X\le U-1\) both endpoints in \(X\) are negative: the \(X=2\) polynomial is convex in \(U\), and \(b(U,U-1)/U=21U^2-208U+166+355/U\) is convex, with their endpoints at \(U=3,8\) negative. For \(U=9\), \(b(2)=202,b(8)=310\), while the convex \(X=3..7\) range has negative endpoint values \(-620,-548\). For \(U=10\), \(b(2)=605,b(7)=75\); \(b\) increases from 7 onward while the convex range \(X=3..6\) has negative endpoints \(-173,-491\). This derives the complete sign screen independently of the 54 short \((U,X)\) checks made as a reproduction.
+
+The remaining **41 selected late minima** of (67.2) are the one shared bearing integer kernel:
+ 
+| \(U\) | \(X\) with \(b<0\) | Minimum integer residuals (in order) |
+|---:|---|---|
+| 2 | 2, 3 | 441, 36 |
+| 3 | 2, 3, 4 | 103, 1616, 478 |
+| 4 | 2, 3, 4, 5 | 1187, 358, 4326, 2046 |
+| 5 | 2, 3, 4, 5, 6 | 3108, 1840, 2597, 9384, 5404 |
+| 6 | 2, 3, 4, 5, 6, 7 | 5834, 4448, 5357, 7685, 17535, 11280 |
+| 7 | 2, 3, 4, 5, 6, 8 | 9400, 8288, 9591, 12642, 16330, 20112 |
+| 8 | 2, 3, 4, 5, 6, 7 | 13806, 13388, 15378, 19473, 24410, 29156 |
+| 9 | 3, 4, 5, 6, 7 | 19674, 22728, 28072, 34760, 41264 |
+| 10 | 3, 4, 5, 6 | 27195, 31758, 38714, 47139 |
+
+Two independent actual restorations, including an absolute-rank recount, reproduce these minima. In particular the five corrected **diagonal** values are \(441,1616,4326,9384,17535\) at \(U=2,\ldots,6\). The least overall is 36; the two original keys use this same kernel, not 41 twice. The 54 auxiliary entry computations are not the stated 41 terminal tests.
+
+### True boundary checks and receipt
+
+The full masks \((0,0,1,5,2,15,47)\) give 18 words, \(\sum f_v=92\), inverse hits \((6,7,6)\), and actual residual 36. The local bound \(418/21\) is sharp as an infimum: after the same five-label head, take a real chain of cumulative supports \(1^4\,19^k\). The leading extensions as \(k\to\infty\) have both \(u,w\) in the long tail; the other extensions have only linear multiplicity and bounded \(F\). The true \(v\)-holes \(j=1,\ldots,6\) have \(j\) restorations of \(x\), one hit of \(x\prec a\), no hit of \(u\prec x\), and certain \(v\prec w\); the limit is \((112+96+210)/21\). This is only sharpness of the local theorem, not a claim of a sharp original survivor. Replacing \(D(v)=\{x\}\) by \(\{a,x\}\) gives the true control \((0,0,1,5,3,15)\) with \(F\)-mean \(256/13<418/21\), so this local comparison cannot cover that adjacent layout unchanged. The true twelve-name two-release control \((0,0,1,5,2,3,13,0,77,383,895,1919)\) has \(Z=1260\), two early-release counts 408 and 372 and intersection 192; their union 588 exceeds the separate probability budgets. It does not satisfy all the original upper constraints.
+
+**Acceptance.** Exactly L746/L814 move **U→F**. Unrestricted B.6 becomes **625/831 = 546 paper + 79 structured finite**, 206 remaining. Other candidate names are not decided by this intake; the shared 41-check residual, author upstream and earlier mixed \(m=5\) closure are not altered. No historical per-row verification-call count is assumed. D9-restricted B.6 and both native-width ledgers do not change.
