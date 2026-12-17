@@ -1354,3 +1354,18 @@ For \(m=13\), \(X\) waits for both leaves, so \(i\ge3\), giving strict \(Q_2>0\)
 \end{array}
 \]
 The chain models attaining 132, 42 and 105 each have a single genuine ordinary exterior order. The negative equal-weight example still has positive \(Q_2\); it does not refute existence of a balanced pair. Where a source reference actually includes all needed marks, both scored directions are fixed inverses in \(\texttt{0123654}\) (raw \(X=6\)), so the result may be summed without conditional majority. This is a mathematical attachment only: no exact newly matched native key, grade, or finite kernel retirement is inferred.
+
+### Exact native intake: four private-chain Q7 references in both widths
+
+The actual six-head has complete masks \((0,0,1,1,2,3)\) in order \(a,b,u,v,c,R\); the real seventh marked point \(X\) is not removed from the model. The author two-chain entrance keeps the complete private chain \(P\setminus\uparrow a=\{b,c\}\) with \(b<c\), hence every ordinary exterior point genuinely follows \(a\). The actual seven-head is an ideal, the masks are complete, and the ambient degree is at most nine. For the following source rows with \(X\)-mask \(5,9,13\), apply the preceding whole-word \(Q_2=2\delta(cR)+\delta(RX)>0\) in its version that requires only the common waiting for \(a\). No additional waiting for \(b\) is inferred from the reference.
+
+**Mask 7, the extra true \(b<X\) edge.** Use the same genuine skeleton obtained by deleting \(a,b,c,R\), keeping all actual ordinary letters and \(X\). The starts \(ba\), \(bca\) and \(a\)-first are still exhaustive, and the existing three-term \(F_2(P,Q,B,i)\) recovery remains exact: \(X\) can only add a \(b\) successor constraint to the legitimate \(b\) slots. Since \(b<X\), the first genuine \(b\)-successor in the skeleton is no later than \(X\), so \(B\le i-1\). If \(i\ge3\), the previous independent endpoint inequality is positive already on the unrestricted \(B\) range. If \(i=2\), only \(B=0,1\) occur; both were strictly positive on the diagonal and the larger-\(R\) reduction, and on the \(P=7\) endpoint (for \(B=1\), \(F_2/3=3(Q-3)^2+6\)). Thus every real skeleton is positive without the old \(i=2,\ B\ge2\) paired recovery. This is a paper implication from the already signed endpoint argument; no new finite grid carries it. No strict minority is needed inside any fiber.
+
+| Ordinal, phase 0/mode 0 | Original record | Actual \(D(X)\) mask | Unique literal | Original colex |
+|---|---|---:|---|---|
+| 36 | cid10/r7 | 5 | `0126354` | [[8,1],[9,2],[11,1]] |
+| 39 | cid11/r2 | 7 | `0123654` | [[9,1],[10,1],[12,1]] |
+| 48 | cid12/r3 | 9 | `0123654` | [[3,1],[9,1],[13,1]] |
+| 59 | cid14/r2 | 13 | `0123654` | [[3,1],[9,1],[12,1]] |
+
+All four literals have \(X\prec_T R\prec_T c\) on the **actual** raw labels \(X=6,R=5,c=4\); \(RX,cR\) are true incomparable reversals, so the same fixed \(2:1\) alternate price is valid in the full original law. It is not an identity with any of the four old prices. Independently normalized four-key/four-alias compact-LF SHA-256: `a8bc7be79a274fe8bd1d355e633d9a5acd58b6dfca48ce1937015e169e75175b` / `fae48cefd428510d09e122e6e677a104f217671c3c7cb1006d96fe1af76d6f26`. Prior proof obligations were the four literal `small3` Q7 bindings in [the historical V311 net intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4e154f9c54b45e93c96bf0b7f90803344a666e57/research/d9/D9_V311_V313_STRUCTURED_PROOF_GRADE_RECONCILIATION.md#L13-L23). Only these four binding dependencies are replaced; retained mask 127 meant seven true labels, not 127 checks or all Q7 proofs. Ord44/65 are already P/P, while ord31/53 lack a current-grade receipt and are not counted.
