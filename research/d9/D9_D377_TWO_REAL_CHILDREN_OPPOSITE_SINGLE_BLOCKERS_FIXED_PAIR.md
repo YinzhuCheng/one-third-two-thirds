@@ -2837,3 +2837,56 @@ Append the following complete masks to \(Q\). All three are true width four D9 w
 | \((111,239,495,1007,2031)\) | 301 | 80 | \((68,-58,-136,365,206)\) | \(D=9\) |
 
 A direct ideal-count check on 420 short cutoff profiles is independent calibration, not a load-bearing finite sign scan. This theorem is not a repair of the previous multi-minimum single-price proofs, and changes no original key or classification.
+
+## 2026-12-18: a single FC exit on the full bare-15 / bare-23 support domain
+
+**Exact scope (structured finite).** Take the same complete true lower ideal \(H_7=(a,b,u,v,C,F,G)\) with masks \((0,0,1,1,3,7,5)\). All actual exterior points have a head projection containing 15 or 23; work in D9, and fix an actual exterior-minimal bare 23 point \(p\) and bare 15 point \(q\) (their **complete** predecessor masks). Arbitrary other actual minima and true following relations are permitted. No width, strict \(b\)-minority, or bare 47 assumption is added. With \(U,V,T,W\) in the notation above, \(U,V,T\le0\) implies \(0<W<Z\), i.e. \(1/3<\Pr(F\prec C)<2/3\). The preceding bare-minima result remains as the small separate route; that route's earlier invalid generalization is not used. For the upper end here use the already proved seven-head \(4U+Z-W\ge18\) under exactly the shared projection gate and the four head degree caps.
+
+### The complete source gate and real lead supports
+
+If there is no actual bare 47 minimum of \(P\setminus H_7\), fix \(H_9=H_7+(23,15)\); otherwise choose one and fix \(H_{10}=H_9+(47)\). These are both true lower ideals, with fixed physical names \(p,q,o\). Number physical head positions from zero. For a fixed complete real exterior order in the remaining poset, a deadline \(h_i\) is the last truly permitted exterior hole of marked label \(i\), starting from 0. Work in the physical order \(v,C,F,G,p,q[,o]\). The caps are
+\[
+\begin{array}{c|l|l}
+ &\text{caps}&\text{actual dependencies}\\
+H_9&(3,4,4,3,5,5)&\min(h_v,h_C)=0,\quad h_C\le h_p,\ h_v\le h_q\\
+H_{10}&(3,3,4,2,4,4,5)&\min(h_v,h_C)=0,\quad h_C\le h_p,\ h_v\le h_q,h_o,\ h_F\le h_o .
+\end{array}
+\]
+Here \(h_{a,b,u}=0\). Each cap is nine minus the corresponding count of true incomparable points already in the fixed head. More generally require \(h_i\le h_j\) for each true head edge \(i<j\). The base boxes have 3840 and 6525 inputs. Do **not** impose that one of \(p,q[,o]\) is necessarily first in the full exterior order.
+
+The following tables select a fixed price for the entire actual poset. Read each successive support \(m\) as the **complete mask in the physical head** of a true minimal point of the complement, not just a projection of an arbitrary later point. Choose a true point at the first support which exists, and leave earlier supports genuinely absent. Equal numerical supports to an already named head point mean another distinct actual point. The final row needs no new point. All prices are coefficients on \((U,V,T,W)\); every leading coefficient is nonnegative and the last is positive.
+
+| No bare 47: \(H_9\), in priority order | Price | Base inputs | Prefix judgements | Minimum |
+|---:|---|---:|---:|---:|
+| 159 | \(86,67,46,8\) | 1848 | 12264 | 516 |
+| 183 | \(66,51,35,6\) | 2130 | 14046 | 777 |
+| 151 | \(39,32,22,4\) | 1704 | 9474 | 33 |
+| 23 | \(17,16,11,2\) | 1320 | 5960 | 444 |
+| all absent | \(130,117,73,18\) | 2670 | 2670 | 27 |
+
+| With a bare 47: \(H_{10}\), in priority order | Price | Base inputs | Prefix judgements | Minimum |
+|---:|---|---:|---:|---:|
+| 559 | \(47,46,31,10\) | 2280 | 13680 | 981 |
+| 47 | \(3,4,3,2\) | 1680 | 8340 | 2760 |
+| 15 | \(33,31,20,5\) | 1560 | 6015 | 5884 |
+| 159 | \(68,63,42,11\) | 2258 | 11658 | 1768 |
+| 271 | \(64,60,39,10\) | 2068 | 9076 | 198 |
+| 23 | \(19,18,12,3\) | 1608 | 5433 | 1346 |
+| 151 | \(169,153,104,26\) | 2178 | 8258 | 600 |
+| 415 | \(81,75,48,13\) | 2970 | 14904 | 379 |
+| all absent | \(57,52,33,9\) | 3523 | 3523 | 32 |
+
+### Reconstructible kernel with an essential zero prefix
+
+Compute \(R_H(h)=(U,V,T,W)\) by a real head lower-ideal recurrence: state \((I,t)\) has used ideal \(I\) and \(t\) already crossed ordinary exterior points; add a real available head point with deadline at least \(t\), or advance the exterior if every unused point has deadline \(>t\). Once all head labels are placed, the fixed remaining exterior has one order. Add a hit when the second endpoint of a tracked comparison is inserted after its first. Counting the true head restores and centering as \(3N-Z\) gives integer \(R_H\), with distinct same-hole orders preserved. One may equivalently first restore the prescribed \(p,q[,o]\) in reverse hole order (each actual same-hole order separately) and apply the seven-head recurrence.
+
+In a row with a selected actual point \(w\) of complete support \(m\), remove that point only for counting the fixed remaining actual exterior order \(\rho\). Reduce the corresponding cap by one for each head label \(i\ge3\) absent from \(m\): it is a real incomparable point already spent. Enumerate \(\rho\)'s deadline vectors inside those caps and the above relations. Its original true deadline for reinserting \(w\) is some \(d\le9-n+\operatorname{popcount}(m)\), with all \(0,\ldots,d\) allowed (\(n=|H|\)). At actual hole \(j\), update each true deadline to
+\[
+ I(m,j,h)_i=\begin{cases}\min(j,h_i),& i\in m,\\
+                         h_i+[j\le h_i],&i\notin m.\end{cases}
+\]
+Let \(f(h)=7+\sum_{i\ge3:h_i=0}2^i\) and \(B_*\) denote the absent-support lists (initially \(\{47\}\) on the no-47 branch, empty on the other). Crucially, only for **\(d\ge1\)** can the projected first mark \(f(h)\) of a nonempty \(\rho\) be taken as the complete true support of a real complement minimum: \(\rho_1\) is then not a successor of \(w\). When **\(d=0\)** it may wait for \(w\), so its complete support may differ and that case must be counted. Thus set \(d_{\max}=0\) if \(f(h)\in B_*\), otherwise the full cap \(9-n+\operatorname{popcount}(m)\). For every valid vector test each prefix \(\sum_{j=0}^{d} c\cdot R_H(I(m,j,h))\) for \(0\le d\le d_{\max}\), with one price \(c\) selected once for the whole poset. In the last row with no removed point, test \(c\cdot R_H(h)\) unless \(f(h)\in B_*\). If \(\rho\) is empty the all-zero vector gives the full head mask, which none of these exclusions forbids, and only the actual applicable prefix is used.
+
+The independent integer recurrence yields \(9672/44414\) cumulative base/prefix counts on \(H_9\), \(20125/80887\) on \(H_{10}\), hence **29797 branch base inputs / 125301 integer prefix judgements**; these are not distinct full posets. All minima are positive. Payment is within the same actual \(\rho\), and its true restore count is preserved when summing, not averaging different words equally. This proves \(W>0\) under \(U,V,T\le0\); the earlier explicit upper price supplies \(W<Z\).
+
+Two true checks clarify the boundary. The full width-five D9 list \((0,0,1,1,3,7,5,23,15,47,47,1583)\) is on the second \(H_{10}\) row with the extra 47 chosen at raw10. There is no true earlier naked 559 point: the sole first point in its remaining word has complete mask \(1583=559+1024\) and waits for the extra 47. Here \(f(h)=559,\ d=0\) **is retained**. The whole counts are \(Z=27258,\ (U,V,T,W)=(-168,-168,-4074,16674)\); that row's whole price is 19950. Separately, the width-four D9 head \(H_9\) plus \((55,367,303,2943,8063)\) has no bare47 anywhere, \(Z=42519,\ (U,V,T,W)=(-24,-156,-603,10446)\), disproving any alleged necessity of bare47 but not the pair exit. This section accepts only the above support priority kernel and inherited upper end, not separate speculative auxiliary branches. No D9 key, grade, or archived verifier is altered.
