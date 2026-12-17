@@ -1292,3 +1292,65 @@ The complete predecessor masks
 give a true width-four D9 model, with degree vector \((2,3,4,4,8,9,2,4,3,4,3,5,9,1,1,1,1,1,1,1,1)\). Exact original ideal counting gives \(Z=54848,\ N(ba)=18280,\ N(cR)=36284\), so \(B=-8\) and \(A=0\). The true exterior multiplicities for \((C,D)=(2,6),(3,6),(4,6),(3,5),(4,5)\) are \(18,72,36,2,2\), with both leaves early. Here the payment uses physical \(y=11\) and \(e=12\) as exterior labels (unrelated to the four-label side notation elsewhere). The eight-chain complement is incomparable with \(e\), yielding all nine preimages; the fourth and fifth multiplicities are the one genuine donor group. Consequently \(36284/54848=9071/13712\) really is attained under strict minority.
 
 Only the mathematical sharp upper endpoint is recorded here. The 770-type census, ten exceptional types and 28 exact deletions are structured finite support, not validated original-catalogue memberships or historical checks retired.
+
+### A new marked successor on the private-chain head: shared gaps and two fixed prices
+
+Keep the actual seven-label ideal in order \(a,b,u,v,c,R,X\), with complete masks \((0,0,1,1,2,3,m)\), \(m\in\{5,9,13\}\), and true D9. In particular \(D(R)=\{a,b\}\), not the mask-7 head of the separate bare-D7 theorem. All ordinary exterior labels must genuinely follow \(a\); one subdomain also requires that they all follow \(b\). Put \(Q_\lambda=\lambda\delta(cR)+\delta(RX)\) for \(\lambda=1,2\), using original signed counts \(\delta(xy)=3N(x\prec y)-Z\). On each fixed complete ordinary exterior order, the independently checked analytic bounds are:
+\[
+\begin{array}{c|l|l}
+m&\text{ordinary exterior support}&\text{original signed bounds}\\\hline
+5,\ 9&\text{all above }a,b& Q_1\ge105,\ Q_2\ge132\\
+5,\ 9&\text{all above }a& Q_2\ge42\\
+13&\text{all above }a& Q_1>0,\ Q_2>0
+\end{array}
+\]
+The three integer bounds are attained. No strict \(b\)-minority is assumed or passed to a conditional exterior order.
+
+**Exact recovery.** In a fixed ordinary order, hold the complete skeleton after deleting \(a,b,c,R\); it retains \(u,v,X\) and every ordinary label. Write \(B,P,Q\) for the actual numbers of skeleton labels before the first successors of \(b,c,R\), using the real end if no successor exists; \(i\) is the one-based position of \(X\). Then \(B\le\min(P,Q)\), \(P\le7\) (the genuine head already spends two \(c\)-incomparables on \(a,R\)), and \(i\ge2\). For \(p,q\) initial slots for \(c,R\) with common origin and \(r\) the number of \(R\)-slots before \(X\) clamped to \([0,q]\), put
+\[
+ t=\min(p,q),\quad Z_0=pq+t,\quad N_0(cR)=t(q+1)-\binom{t+1}{2},\quad N_0(RX)=pr+\min(p,r),
+\]
+and define \(g_\lambda=3\lambda N_0(cR)+3N_0(RX)-(\lambda+1)Z_0\). The extra common terms count the two distinct real orders at a shared gap. The full score on this actual skeleton is
+\[
+\begin{aligned}
+ F_\lambda(P,Q,B,i)={}&g_\lambda(P+1,Q+1,i)
+ +(2\lambda-1)(Q+1)+3\min(i,Q+1)\\
+ &+\sum_{j=0}^{B}g_\lambda(P+1-j,Q+1-j,i-j).
+\end{aligned}
+\]
+The three contributions are the initial \(ba\), initial \(bca\), and \(a\)-first with \(b\) in its actual gap \(j\). In the middle case \(c\prec R\) is already a hit. All other labels wait for \(a\); hence these starts are exhaustive. The full \(b\) insertion range is essential when exterior labels need not wait for \(b\). The expression is nondecreasing in \(i\).
+
+**Two elementary endpoint reductions.** If \(Q\ge P\), each \(g_\lambda\) in the recovery is nondecreasing as the larger \(R\)-range increases, as are the other terms, so reduce to \(Q=P\). At \(P\ge Q\), \(g_2/3=q(q+1)-(p+1)q+(p+1)r\) decreases as \(p\) increases, allowing \(P=7\). The diagonal is independently nonnegative (in fact positive in the full score). At \(P=7\), \(i=2\), \(B\ge1\),
+\[
+ F_2/3=46+(Q+1)-(7-Q)\left[(B+2)(Q+1)-\binom{B+1}{2}\right].
+\]
+The \(B=0\) value is positive, and the display decreases in \(B\). At \(B=Q\), adding 9 to the displayed expression and doubling yields \((Q-4)(Q^2+2Q-21)\ge0\) for integer \(0\le Q\le7\). At \(B=1,2,3\) the respective short expressions for \(F_2/3\) are \(3(Q-3)^2+6,\ 4Q^2-26Q+40,\ 5Q^2-35Q+54\). Thus the \(i=2\) bounds for \(B=0,1,2,3,4,\ge5\) are strict positive, strict positive, \(-6,-18,-27,-6\), respectively. At \(P=7,B\ge2,Q\ge2\), raising \(i\) from 2 to 3 adds exactly 102; this follows by keeping the two \(j=0\) terms, \(j=1,2\) and the middle branch's additional \(RX\) hit, with later \(j\)'s unchanged. In particular \(i\ge3\) is always positive; for \(B=3,4,\ge5\) the lower bounds are \(84,75,96\).
+
+For \(Q_1\), on \(P\ge Q\) use the affine endpoints \(P=Q,7\), and otherwise the same diagonal reduction. For \(B\le3\) the diagonal reduces to concave quadratic pieces in its range: substitute the clamped \(r\), using the short initial cases separately. For \(B=0,1,2,3\) its minima at \(i=2\) are \(14,43,25,10\); at \(i=3\) they are \(14,43,92,106\). At \(P=7,\ Q\ge\max(1,B),i=2\), the four values of \(2F_1\) in order of \(B=0,1,2,3\) are
+\[
+ 6Q^2-52Q+170,\qquad 9Q^2-81Q+218,\qquad
+ 12Q^2-112Q+246,\qquad15Q^2-145Q+300 .
+\]
+When \(Q=0\) the direct expression is positive. The first two quadratics are positive, and the last two give \(F_1\ge-7,-25\), respectively. At \(i=3\) the endpoint values are positive for all \(B\le3\). In the needed \(B=3\) case the \(P=7\) endpoint is larger by 102, with minimum 77 only at \(Q=5\), and at least 82 otherwise; the diagonal already pays more.
+
+**Real payment, with one compelled packet in every exterior order.** Use \(m=5\); swapping the actual leaves \(u,v\) and their relations proves \(m=9\) without changing a scored direction. For \(X\) in position 2, the skeleton must start \(u,X\). After also deleting \(v\), its only possible underlying order is \(u,X,E\), where \(E\) is the fixed ordinary exterior order. This order is always legal (the genuine head cannot wait for exterior labels), and so is the \(v\)-restore directly after \(X\). Thus each ordinary \(E\) has **exactly one delete-\(v\) skeleton capable of \(i=2\)**, and it really has that case. It also has both actual \(i=3\) donors \(v,u,X,E\) and \(u,v,X,E\). Move \(v\) forward only; it waits just for \(a\). No other delete-\(v\) skeleton can need payment, since its \(i\ge3\) groups are already positive. The two donors are used once within this packet, not reused for each loss. As \(v\) has five head incomparables, there are at most five positions after \(X\) (the first and at most four later ordinary gaps).
+
+Let \(b_0=h_b\) in the ordinary order. The two donors have \(B=b_0+3\). If the late \(v\) follows \(r\) ordinary points, a loss skeleton has \(B=b_0+2+[r\le b_0]\). For \(b_0=0\), only one loss can cost 18 and four cost at most 6, against \(2\cdot84\). For \(b_0=1\), at most two cost 27 and three cost 18, against \(2\cdot75\), giving 42. For \(b_0\ge2\), use \(2\cdot96-5\cdot27=57\). Thus even without every exterior waiting for \(b\), the entire order has \(Q_2\ge42\).
+
+If the exterior also waits for \(b\) then \(b_0=0\). Put \(d=h_R\) in that order. For the two donors and the \(v\)-restore directly after \(X\), \(B=3,Q=d+3\). For the remaining late \(v\)-words \(B=2,Q=d+2+[r\le d]\). The diagonal branch is safe independently. In the possible losing endpoint branch \(P\ge Q\), the \(B=2\) formula is nonnegative when \(d=0\) or \(d\ge2\), and when \(d=1\) at most three words have \(Q=3\) and cost 6 (those with \(Q\ge4\) are nonnegative). This gives \(Q_2\ge2\cdot84-18-3\cdot6=132\). For \(Q_1\), again only the \(P\ge Q\) endpoint risks a loss. Unless the donors have \(Q=5\), their minimum is 82 each, and \(2\cdot82-25-4\cdot7=111\). At \(Q=5\) for a donor one has \(d=2\); among the remaining words at most two have \(Q=5\) and at most two have \(Q=4\). Their costs are 7 and 5 respectively, so \(Q_1\ge2\cdot77-25-2\cdot7-2\cdot5=105\). This payment gives a true uniform bound because the compelled packet is present for every exterior order and all other groups add positively.
+
+For \(m=13\), \(X\) waits for both leaves, so \(i\ge3\), giving strict \(Q_2>0\) directly. For \(Q_1\) and \(B\le3\) the preceding endpoints already give positivity. When \(B\ge4\), the two initial branches and the \(b\)-gaps \(j=0,\ldots,3\) have the very same bound \(\ge77\) as \(B=3,i\ge3\). At extra gaps \(j=4,5,6,7\) the \(c\)-slot caps are \(4,3,2,1\), respectively. Ignoring \(RX\), the minima of \(3N_0(cR)-2Z_0\) at these caps (use \(q\ge p\) monotonicity and the quadratic for \(q\le p\)) are \(-12,-7,-3,-1\), leaving at least 54. This proves the requested positive \(Q_1\) without common waiting for \(b\).
+
+**Whole-law checks at the true boundaries.** The following appended complete masks use the same seven-head with \(m=5\); all are genuine width four, maximum incomparability degree nine. The counts are \((Z,N(ba),N(cR),N(RX))\), with the resulting \(Q_1,Q_2\) in the last column:
+\[
+\begin{array}{l|r|r}
+\text{tail masks}&\text{counts}&(Q_1,Q_2)\\\hline
+71,231,487,999&(970,320,312,390)&(166,132)\\
+15,223,479,991,2015&(887,295,648,287)&(1031,2088)\\
+71,111,495,1007&(988,320,315,458)&(343,300)\\
+69,197,487,999&(1400,400,525,390)&(-55,120)\\
+69,231,487,999&(1020,320,322,390)&(96,42)\\
+71,199,487,999&(1260,400,485,390)&(105,300)
+\end{array}
+\]
+The chain models attaining 132, 42 and 105 each have a single genuine ordinary exterior order. The negative equal-weight example still has positive \(Q_2\); it does not refute existence of a balanced pair. Where a source reference actually includes all needed marks, both scored directions are fixed inverses in \(\texttt{0123654}\) (raw \(X=6\)), so the result may be summed without conditional majority. This is a mathematical attachment only: no exact newly matched native key, grade, or finite kernel retirement is inferred.
