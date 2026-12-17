@@ -3357,3 +3357,51 @@ In those five shapes retain \(n=\min(j,k)\) exactly, so \(N\) is the actual numb
 Thus the late groups, independent rows, genuinely adjacent pairs and five actual row sums pay the two full-law targets. The integer steps in this section remain load-bearing. The proof does not depend on §47's eight bare matrices or the separate 1559 one-early-label checks. Extra asymmetric predecessor layouts are not admitted.
 
 Exactly L785 is new against the preceding 504 accepted frozen semantic keys. Unrestricted B.6 now has **505/831 = 459 paper + 46 structured finite**, 326 residual. Only this original local obligation was replaced, and no old number of per-row signs is asserted. §47's actual side-point subdomain remains as recorded; the D9-restricted/native accounts and the separate 105 set do not change.
+
+## 49. Two three-predecessor roofs: a shared early-marker cutoff (mechanism only)
+
+Use the real eight-point ideal in the actual order \((a,x,u,b,z,c,w,y)\) with complete masks \((0,0,1,1,7,d,e,0)\), \(d\in\{1,2,3,5,7,9,11,13,15\}\), \(e\in\{7,11\}\), and \(c\parallel z,w\). Thus \(w\) waits for either \(a,x,u\) or \(a,x,b\), while \(z\) waits for \(a,x,u\). These are both genuine continuations with three actual predecessors at each roof; neither is the L785 head. Keep the six reverse probabilities \(p,R,T,V,U,C\) of §48 and its fixed value \(\mathcal H=\tfrac54(2h_y-1)+54p+12R+18T+6V+72U+C+h_w/12\).
+
+If every exterior point waits for at least one of \(z,w,y\), the following shared inequality holds without width, degree, exterior length or exterior chain restrictions:
+\[
+ \mathcal H+\tfrac14(2h_y-1)+3R+8U>85.5 .
+\]
+When the original upstream bounds \(2h_y-1\le17.931,\ R,U\le q_0=.333334\) apply, this implies \(\mathcal H>85.5-\tfrac14(17.931)-11q_0=77.350576\). The original full six-probability budget with the displayed three-predecessor cap \(h_w<6.931\) instead gives \(\mathcal H<\tfrac54(17.931)+163q_0+6.931/12=77.324775\ldots\). This is a mechanism-level contradiction within the stated true-support subdomain; A.6, A.7, unrestricted A.9 and the author cap/perturbation inputs are not replaced.
+
+### Real earlier labels, exact weights, and the short mixed certificate
+
+Fix the complete actual exterior word. Let \(g\) be the first real exterior point that waits for \(y\) or \(w\); if none exists, use the final cut (not an added real point). Every earlier exterior label waits for \(z\). Its cumulative true head support is therefore one of \(23,31,55,63\), intersected with the actual head lower-ideal condition. A support includes every earlier true head requirement inherited by that word; replacing by such cumulative unions preserves the exact admissible interleavings. Only containment-increasing sequences are possible, in particular 31 and 55 cannot occur together in one such sequence.
+
+If \(w\) is after \(g\), then \(g\) waits for \(y\), so \(y\prec g\prec w\). Delete \(x,y\) in this true group. For a fixed remaining word, let \(F\) be \(w\)'s rank and \(A\) the number of legal \(x\)-slots. Since \(x<w\), \(A\le F\). For successively later \(x\)-slots, the number of actual \(y\)-restores is nonincreasing: \(x\) can add one \(y\)-slot only by being before \(y\)'s first successor. The first \(x\)-slot hits \(x\prec a\) with weighted probability at least \(1/A\ge1/F\), and the full rank of \(w\) is \(F+2\). The group then has the augmented score at least \(80+3/2+54/F+(F+2)/12>85.5\).
+
+Otherwise hold the actual early core ideal \(I\ni w\) before \(g\) after deleting \(y\), and the entire fixed remaining suffix. Its early words with the given earlier exterior labels have common true \(K\) restoring slots for \(y\). For an actual early word with \(w\)-rank \(s\) before restoring \(y\), we have \(s\le K\), exactly \(s\) hits of \(y\prec w\), and mean restored rank \(s+s/K\). Let \(N\) be the number of early words, \(S=\sum s\), and \(Q\) the sum of the true early-word comparison weights \(54,15,18,6,1\) on \(p,R,T,V,C\) (drop only nonnegative rewards of comparisons with both endpoints still late). The actual restoring mass is **\(KN\)**. Multiplying the augmented conditional excess over 85.5 by \(12KN\) gives the lower polynomial
+\[
+ \Phi_K(N,Q,S)=18NK^2-(1026N-12Q-S)K+961S .
+\]
+For \(N>0\) a sufficient strict check is \(\mathcal D=72N\cdot961S-(1026N-12Q-S)^2>0\).
+
+For an ordered early support string \(E\), denote the real three moments by \(M(E)\) and let \(B(E)=\sum_{J\subseteq[|E|]}(-1)^{|E|-|J|}M(E_J)\) over position subsequences. Then \(M(E)=\sum_J B(E_J)\). The degree bound has a direct labelled-word explanation. Fix a bare core word. For every occupied **nonterminal** external hole distinguish its last actual exterior label; all preceding unmarked labels in that hole receive the same hole when restoring the string. Containment of cumulative supports makes their earlier requirements automatically legal if the last one is legal. Thus selected positions with their distinct nonterminal holes encode the count and core score; trailing labels without a marked hole use the terminal hole. Every early exterior label already waits for the four core labels \(a,x,u,z\), so at most three such holes remain before the unplaced \(b,c,w\). For \(S\) one may additionally distinguish one label before \(w\) that lengthens its actual rank; if it is not one already marked, it lies in a nonterminal hole whose last label is still marked. This explains degrees three for \(N,Q\), four for \(S\), and the pure nonnegative \(S\) fourth term. Identical supports do not identify two positions or change same-hole order.
+
+The checked generators are \(B(\varnothing)\), \(B(\varnothing)+B(h)\), \(B(h)+B(h,i)\) for each true consecutive support pair \(h,i\), and \(B(E)\) of degree at least two (pure \(S\)-only terms nonnegative). In fact the difference \(M(hiE)-M(iE)\) is \(B(h)+B(h,i)\) plus the higher terms \(B(h,E_J)+B(h,i,E_J)\) for nonempty \(J\). Thus \(\Phi_K\) increases upon adjoining the first positional marker to a nonempty string. This **deletion of a first marker uses an algebraic common \(K\)**, not a claim that deleting a real point yields another original-law model with the same \(y\) cutoff. Iterate to a singleton or empty string.
+
+For reproduction, generate the 18 actual cores and the true ideals \(I\ni w\) excluding \(y\); only use actual lower-ideal supports \(h\subseteq I\), with true nesting. At state \(J\subseteq I\) and after \(k\) early markers, insert the next marker when its support is in \(J\), or append an actual eligible next core point \(j\). In the latter case add to \(Q\) the old word count times \(54[j=x,a\notin J]+15[j=c,z\notin J]+18[j=w,c\notin J]+6[j=w,z\notin J]+[j=c,b\notin J]\); add to \(S\) the old count times \([j=w](|J|+k+1)\). The independent mixed reconstruction gives the following exact \((\#,\min\mathcal D)\) over positive count components: bare \((114,75996)\), one-marker raw \((119,2005200)\), second differences \((166,638784)\), third differences \((120,5776055)\). Zero-count differences have zero \(Q\) and nonnegative \(S\). The nine first/second marker combined checks are:
+\[
+\begin{array}{c|rrrrrrrrr}
+(h,i)&23,23&23,31&23,55&23,63&31,31&31,63&55,55&55,63&63,63\\\hline
+\#&50&36&15&18&36&18&15&10&18\\
+\min\mathcal D&1257975&48345503&4800188&24611735&19670972&7830407&1862588&135391356&8378559
+\end{array}
+\]
+This bounded low-order integer kernel remains load-bearing. Equality of marker supports is not equality of the physical positions being counted.
+
+### Narrower 31/63 scope and true boundaries
+
+If every earlier marker also waits for \(b\), then only 31 and 63 occur. Require additionally that a first seal which waits for \(y\) but not \(w\) also waits for \(x\). On this true subdomain
+\[
+ \mathcal H+\tfrac14(2h_y-1)+\tfrac{21}{10}R>\tfrac{1238}{15}.
+\]
+For \(w\) after the seal, \(U=1\); if the true \(K\ge7\), \(72+\tfrac32K+h_w/12\) suffices. If \(K\le6\), the true \(x\)-predecessor relation to the first seal gives a first-slot \(p\) hit of mass at least \(1/6\) by the same deletion argument. For \(w\) early, put \(\Psi_K=90NK^2-(4952N-60Q'-5S)K+4325S\), where the \(R\) weight in \(Q'\) is \(14.1\); all other weights are unchanged. The same moment recurrence with \(10Q'\) integral verifies that all admissible degree-two and higher coefficients have nonnegative \(\Psi_K\), and \(B(h)+B(h,h)\) does too for \(h=31,63\). Thus in the two-variable binomial expansion for \(31^i63^j\) increasing either index beyond 1 is nondecreasing: the first-degree increment is paid by one copy of its same-support double difference, and all additional terms are nonnegative. Test four corner lengths \(\{0,1\}^2\). Every admissible corner has positive discriminant margin except \(e=11,d=13,I=127,E=(31,63)\), with polynomial \(14490K^2-528946K+4826700\). Its continuous minimum is negative; the true integer minimum is **432 at \(K=18\)**. The strict lower bound then uses only \(2h_y-1\le17.931,R\le q_0\): \(1238/15-\tfrac14(17.931)-2.1q_0=77.350581933\ldots>77.35\), with no extra \(U\) upper bound.
+
+The final-minimum budget alone is insufficient. For both cores with \(d=13\), start with a true exterior chain \(E_0=(63)\) or \((31,63)\) of cumulative head supports. Continue it through \(10-|E_0|-1\) supports 127 and end with 255; add one further 127 point above all of \(E_0\), incomparable with that continuation. In each model every chain label also waits for all its own earlier chain labels. The exact original counts and \(60N(\mathcal H-77.35)\) are \((16289,-54144),(27853,387702),(15215,-217035),(25921,94914)\) in order \((e,E_0)=(7,(63)),(7,(31,63)),(11,(63)),(11,(31,63))\). Both negative cases have \(2h_y-1=17.9050279\ldots\), but violate \(R\le q_0\) and the \(c,z\) spacing. This neither refutes the upstream conjunction nor asserts a new catalogue failure. Dropping the true early support restriction also invalidates the simple generator sign: for \(e=11,d=13,I=127,E=(1,63)\) the true mixed term \(B(1,63)=(100,1800,921)\) has \(\Phi_{22}=-5457\), even though the four original padded-chain comparisons themselves stay positive. A broader theorem remains open.
+
+Both branches above use fixed low-order integer moments, so this is structured finite. They carry no new original key and do not change L785, author coverage, grades, or the index.
