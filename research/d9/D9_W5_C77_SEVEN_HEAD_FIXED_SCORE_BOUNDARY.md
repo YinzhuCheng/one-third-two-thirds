@@ -2178,3 +2178,75 @@ An equivalent algebraic check for the genuine retained tape uses \(A=93[ub]+30[T
           +\frac{c}{2d}\Phi(d,d)+12(dx-cy)/d .
 \]
 The equal-length terms are algebra, not licenses to extend a true short child's cutoff. Summed on the original real backbones, their weighted part is positive: at \(e<f\), \(d\ge2\) and it is at least \((K_2+K_{\rm long})/2\ge1423(f+2)/14\); at equal cutoffs the correction vanishes. The shared source receipt and its F grade stay unchanged.
+
+## C77.16: a whole-exterior insertion proof, with sharp equal-root prices
+
+For the true eight-point ideal \((a,b,u,v,R,T,S,E)\) with complete masks \((0,0,1,1,7,7,7,23)\), keep the original true exterior gate: **every** exterior point waits for at least one of \(v,R,T,S\). Assume only \(\nu(S)\le9\); no ambient width, other degree bound, strict minority, or further canonical exhaustion is needed for this sign proof. In a compatible original reference, \(ST,Rv,SE\) are fixed inverse directions (in particular the reference has \(E\) before \(S\)). Here \(E\) denotes the marked child, and \(\mathcal E\) a whole real exterior order. Write \(J_\alpha=\delta(ST)+\delta(Rv)+\alpha\delta(SE)\). We show \(J_{3,\mathcal E}>0\), and also
+\[
+ 318(\delta(ST)+\delta(Rv))+885\delta(SE)\ge31Z,\qquad
+ 397(\delta(ST)+\delta(Rv))+1062\delta(SE)\ge40Z
+\]
+on each complete true exterior order (and therefore in the full law). This is an independent proof of [the C77.16 mathematical inequality](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0ba9c1798ab806b60ecb306af270e8257533899e/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L1324-L1349), not a new source or grade receipt.
+
+### Fixed true restores and the first late \(v\) pair
+
+Fix the exterior order, and the genuine \(R,E\) holes \(i\le j\), permitting only \(R\prec E\) at equality. Let \(t=h_T,s=h_S\), actual external-prefix lengths ending just before the first true corresponding successor (or the full length). Then \(s\le5\) because \(S\) already misses four other head names. In a single retained tape put \(A,B\) for the available \(T,S\) position counts after their common release (the last of \(a,b,u\)), \(g\) for the \(S\) positions before \(E\), \(\epsilon=[R\prec v]\), and \(n=\min(A,B)\). The actual score of \(w(\delta(ST)+\delta(Rv))+y\delta(SE)-kZ\) is
+\[
+ D(A,B,g,\epsilon)=(3w\epsilon-2w-y-k)(AB+n)
+       +3w\left(\binom{n+1}{2}+(A-n)B\right)
+       +3y(gA+\min(g,A)).
+\]
+Both same-hole corrections are physical: the \(n\) extra labelled orders in \(Z\) and \(\min(g,A)\) in the \(SE\) count. Use the three \((w,y,k)\) in order \((1,3,0),(318,885,31),(397,1062,40)\). When \(E\) is past the real \(S\)-cutoff, \(SE\) is certain and the lower per-word score is \(2y-2w-k>0\). If \(\epsilon=1\), \(B\le9,g\ge2\), the \(ST,SE\) fractions are at least \(1/(B+1),g/B\), so \(D/Z\ge w-y-k+3w/10+2y/3>0\).
+
+With \(v\) truly late, the first exterior point must wait for \(R,T,S\) and \(a,b,u\) are early. An \(\epsilon=0\) tape also has \(R\) late. If \(s=0\), \(SE\) is certain. In the remaining possibility \(t=0\), \(A=1\): \(T\) comes before \(v,R,E\). For \(E\) within the true \(S\)-window \(g\ge4\). When \(g\ge5\), \(D/(B+1)\ge-2w-y-k+(3w+18y)/10>0\). When \(g=4\), this is the **unique first late hole** \(j=1\) with \(v,R,E\) in that actual same-hole order. Exchange them to \(R,v,E\) in that hole, which is legal with \(a,b,u\) already released. The values \(A,B,g\) are unchanged, and the second \(\epsilon=1\) tape pays the first; the two normalized contributions sum to at least \(2(-2w-y-k)+(6w+30y)/10+3w>0\). This one-to-one recipient belongs only to this pair, not to an additional positive \(\epsilon=1\) pool. All remaining late-\(v\) tapes are independently positive.
+
+### Early \(v\): an ordered joint release and two one-variable checks
+
+With \(v\) in the first hole, write \(d\) for the actual joint release of \(a,b,u\) after the external prefix. At \(d=0\) the eight legal orders of \(a,b,u,v\) give five with \(v\) before the release, and three with \(v\) after it; the latter must retain every legal same-hole split by \(v\). At \(d\ge1\), dropping the extra individual \(b,u\) deadlines gives \((d+1)+(d+2)+2=2d+5\) actual prefix orders (\(b\) last, \(u\) last, or both in that common hole). The bound \(2d+5\le4d+3\), not equality, permits charging \((4d+3)\min(0,D_d)\).
+
+It remains to take \(j\le s\) (otherwise \(SE\) certainly hits). In the retained tapes, a \(T\) slot past the \(S\)-cutoff has slope \((w-y-k+3w\epsilon)B+3yg\ge0\): for \(\epsilon=0\) the applicable bounds are \(B\le8,g\ge2\) at ordinary early release, \(B\le9,g\ge3\) when \(v\) divides that release before \(R\), and \(B\le7,g\ge2\) at a late joint release. For \(\epsilon=1\) the same slope is positive in the relevant windows. Thus shrink \(t\) to \(\min(t,s)\) **first**. Extending \(s\) to 5 afterward only adds \(S\)-positions after \(T,E\), with negative slope in this early-\(v\) lower bound. These are algebraic relaxations of each fixed tape, not new posets.
+
+Write \(D\) without its last argument when \(\epsilon=0\). For \(j\ge2\), with \(A\) the \(T\)-length without the split at \(v\), the retained lower total is
+\[
+ H_j(A)=5D(A,8,j+2)+3D(A+1,9,j+3)
+       +\sum_{d=1}^{\min(j,A-1)}(4d+3)\min(0,D(A-d,8-d,j+2-d)).
+\]
+The three latter early-prefix terms retained in the second summand use the compulsory available \(v\)-position before \(R\); the other \(\epsilon=1\) restores are already nonnegative. When \(j\) increases, existing \(g\)'s increase, and the first two terms gain at least \(3y(8A+3)\). The one new possible debt has \(B\le5,g=2\). Indeed \(D(a,B,2)\ge-2wa\): extend \(B\) to 5 by adding late \(S\) positions, check \(D(a,5,2)+2wa\) at \(a=1,\ldots,5\), then use the positive affine slope. These five values by price are \((2,7,6,8,13),(243,1440,936,1386,2790),(167,1525,888,1442,3187)\). Since \(j\le5\), a new term costs at most \(23\cdot2wA<3y(8A+3)\), proving \(H_j(A)\ge H_2(A)\). The eight \(A=1,\ldots,8\) values of \(H_2\) are respectively
+\[
+\begin{array}{l}
+ 66,128,173,268,249,287,382,534;\\
+ 12351,22348,25260,50624,36466,44620,68807,111120;\\
+ 11940,20736,19644,49518,27522,36492,70065,121878.
+\end{array}
+\]
+The affine continuation after 8 has nonnegative slopes. These are short single-variable substitutions, not a support-chain scan.
+
+For \(j\le1\), put \(A=t+1+[i\le t]+[j\le t]\). Define \(B_{ij}(t)\) as \(5D(A,8,j+2)\) plus
+\[
+ \sum_{m=0}^{[i=0]+[j=0]}3D(A',9,j'+2,[m>0]),\qquad
+ i'=i+[m=0],\quad j'=j+[m\le1],\quad A'=t+2+[i'\le t+1]+[j'\le t+1].
+\]
+The index \(m\) counts the actual \(R,E\) marks inserted before \(v\). Put \(B_0=B_{00},\,B_1=B_{01},\,B_2=B_{11}+7[t\ge1]\min(0,D(t+2,7,2))\). The last term permits the one late joint release at \(i=j=1\). The real holes are initial intervals and \(R<_P E\): if the \(B_2\) case occurs then \(B_0,B_1\) are both genuinely present. Hence check only \(B_0,B_1,B_0+B_1+B_2\), not \(B_2\) alone:
+
+| \(t\) | \((1,3,0)\) | \((318,885,31)\) | \((397,1062,40)\) |
+|---:|---|---|---|
+| 0 | \(45,243,255\) | \(0,60624,43770\) | \(0,70191,47085\) |
+| 1 | \(51,441,240\) | \(0,113145,9912\) | \(1239,133044,0\) |
+| 2 | \(99,540,314\) | \(13356,140544,23944\) | \(19152,166599,18279\) |
+| 3 | \(189,672,508\) | \(40068,178437,76136\) | \(53739,213255,84198\) |
+| 4 | \(321,837,822\) | \(80136,226824,166488\) | \(105000,273012,197757\) |
+| 5 | \(495,1035,1256\) | \(133560,285705,295000\) | \(172935,345870,358956\) |
+
+The true \(t=1\) tight payment for the last price accounts for \(1239,133044,-134283\) separately. The proof uses just the five auxiliary values, the eight \(H_2\) values and the six common early \(t\)-positions, each evaluated at the stated weights. It no longer depends mathematically on the old 3,592 support shapes, which remain a historical proof, not a source-grade change.
+
+### Sharpness under actual uniform extensions
+
+On this same true head the following complete absolute exterior masks give genuine width four with strict minority:
+
+| Exterior masks | \(Z,N(ba)\) | \((\delta(ST),\delta(Rv),\delta(SE))\) |
+|---|---|---|
+| \(191,447,959,1983,4031\) | \(495,147\) | \((-135,225,-15)\) |
+| \(159,447,959,1983,4031\) | \(630,186\) | \((-75,270,-48)\) |
+| \(9,447,959,1983,4031\) | \(1608,432\) | \((-222,-258,240)\) |
+
+These three are D9. At \(\alpha=295/106\) the first two attain the sharp specified guarantee \(J_\alpha/((2+\alpha)Z)=31/1521\) but their upper-bound curves both decrease. The first gives the decreasing curve \((90-15\alpha)/(495(2+\alpha))\); the third gives the strictly increasing \((-480+240\alpha)/(1608(2+\alpha))\). Their intersection is \(\alpha_*=1062/397\) with common value \(5/232\). This gives an all-price upper bound (and unique optimizer), attained uniformly by the third certified inequality. It applies even to the wider domain where only \(\nu(S)\) is restricted, since the examples are already full D9. Adding the sixth true exterior point of mask \(8127\) to the first chain raises only \(S\) out of D9, adds 51 words, and changes the full \(J_3\) from \(45\) to \(-138\); it is a boundary control, not a D9 failure. No reference without the three written inverses, original alias, or catalogue grade is adopted by this subsection.
