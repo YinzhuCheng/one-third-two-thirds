@@ -1734,3 +1734,38 @@ All masks below are complete strict-predecessor masks, numbered from the lowest 
 3. **Three marks no longer suffice for the analogous candidate list.** Take roster \((x_1,\ldots,x_9,P,Q,d)\), masks \((0,1,3,7,15,31,63,127,2815,1,2049,0)\), and three marks \(x_2,x_3,x_8\). This is true width three and degree nine, meets the rest of the hypotheses, and has 512 original extensions. \(N(Q\prec P)=156\), the three \(P\)-mark counts are \((64,128,448)\), and the \(Q\)-mark counts \((19,48,343)\). All seven analogous fixed comparisons miss even \([1/3,2/3]\), while \(d\prec x_3\) has probability \(248/512\). If desired, appending a four- or five-point antichain by true ordinal sum preserves every old probability (all old words have respectively \(4!\) or \(5!\) new continuations), preserves D9, and makes the width exactly four or five. This is not a claim that four marks are necessary for all possible candidate rules.
 
 The two mechanisms in §§47–48 have distinct true hypotheses. In particular the proof of §48 does not replace \(Y\parallel d\) by the false claim that \(d\)'s live window crosses \(Y\). No native reference, proof grade, or directory count is added.
+
+### Three-mark corollary when the missing predecessor shares the pivot window
+
+Keep the hypotheses of §48 except that only three marks \(y_1<y_2<y_3\) are required, and impose the following **complete** strict-set equalities:
+\[
+ D(P)=D(d)=D(Q)\setminus\{d\},\qquad U(d)\setminus\{Q\}=U(P)\supseteq U(Q).
+\]
+Then at least one of the four fixed pairs
+\((P,y_2),(d,y_2),(Q,y_2),(Q,y_3)\) has an original probability in \([1/3+1/120,2/3-1/120]\).
+Only \(P,Q\) have a degree-nine hypothesis. The last inclusion need not be equality: \(Q\)'s right end can be truly later, including in only some of the exterior words. The unrestricted three-mark obstruction above is not removed by this corollary.
+
+Delete \(P,Q,d\) and fix a full true bottom word \(E\). The \(P,d\) windows coincide with \(m\) holes; prior to imposing \(d<Q\), the \(Q\)-window starts at the same genuine release and has \(t\) extra right-hand holes. The three marks give \(m\ge4\). The \(m-1\) internal exterior points and \(d,Q\) are incomparable with \(P\), while the \(m+t-1\) internal exterior points and \(P\) are incomparable with \(Q\); thus \(m\le8\), \(0\le t\le9-m\). Write \(j_i\) for the common holes before \(y_i\), so \(1\le j_1<j_2<j_3\le m-1\). On the shared window there are \(m(m+1)(m+2)/2\) recoveries: restore all three freely there and keep exactly half by \(d<Q\), including the true same-hole orders. In a right private \(Q\)-hole there are \(m(m+1)\) ordered \(P,d\) recoveries. Set
+\[
+ N_E=m(m+1)(m+2+2t)/2,\qquad \beta=(m+2)/(m+2+2t).
+\]
+On the common denominator \(N_E\), the original comparison proportions in this fibre are
+\[
+ p_i=\frac{j_i}{m},\qquad s_i=\frac{\beta j_i(j_i+1)}{m(m+1)},\qquad
+ d_i=p_i+\frac{\beta j_i(m-j_i)}{m(m+1)}
+\]
+for \(P\prec y_i,Q\prec y_i,d\prec y_i\), respectively. In the shared-window part, the \(P\)-hole is uniform: first fix it and exchange \(d,Q\) among all remaining slots. For \(Q\prec y_i\), both \(d,Q\) must use the first \(j_i\) shared holes, giving \(j_i(j_i+1)/2\) placements followed by \(m+2\) choices for \(P\). For \(d\prec y_i\) on the shared-window part, use the same count plus \(j_i(m-j_i)(m+2)\) with \(Q\) after \(y_i\). On the private-right part \(P,d\) are each uniform on the \(m\) holes, and \(Q\prec y_i\) is impossible.
+
+The five linear bounds used below are each preserved when the fibres are mixed with their true weights \(N_E\):
+\[
+ d_2\ge7/18,\quad d_2-p_2\le1/4,\quad s_2\le7/12,\quad
+ p_2-s_3\le13/45,\quad 1-(p_2+s_3-s_2)\ge p_2/3-7/36.
+\]
+Write \(j=j_2,\ p=j/m\). For the first bound, \(d_2\) increases with \(j\): each unit raises its numerator over \(m(m+1)\) by \(m+1+\beta(m-2j-1)>0\). So take \(j=2,\ t=9-m\). For \(m=4,5\), \(p\ge2/5\) suffices; \(m=6,7,8\) give \(65/147,\ 149/364,\ 7/18\). For the second use \(j(m-j)\le m^2/4\); for the third use \(j\le m-2\) and \((m-2)(m-1)/(m(m+1))\le7/12\).
+
+For the fourth, \(j_3\ge j+1,\ t\le9-m\) give \(p_2-s_3\le F_m(j)=j/m-\beta_{\min}(j+1)(j+2)/(m(m+1))\), where \(\beta_{\min}=(m+2)/(20-m)\). The successive difference \(F_m(j+1)-F_m(j)=1/m-2\beta_{\min}(j+2)/(m(m+1))\) changes sign at most once, and the maximum over \(2\le j\le m-2\) is at \(j=2,3,4,4,4\) respectively for \(m=4,\ldots,8\). The corresponding values are \(11/40,\ 13/45,\ 38/147,\ 73/364,\ 11/72\), proving the bound. For the fifth, the gap \(1-(p_2+s_3-s_2)\) is at least \((2-mp(1-p))/(m+1)\), by \(\beta\le1,\ j_3\le m-1\). At \(m=8\) this lower bound minus \(p/3-7/36\) is \((8/9)(p-5/8)(p-3/4)=(j-5)(j-6)/72\ge0\), since \(j\) is an integer. At \(m\le7\), compare at the same real \(p\) to the \(m=8\) expression: one gains
+\((8-m)/(m+1)\,[1/4-(p-1/2)^2/9]\ge1/36\), while the quadratic is no smaller than \(-1/288\).
+
+Use the five inequalities for the full original probabilities. Put \(\epsilon=1/120,\ \ell=1/3+\epsilon,\ u=2/3-\epsilon\). If \(p_2\in[\ell,u]\), use it. If \(p_2<\ell\), then \(7/18\le d_2<\ell+1/4<u\), so \(d_2\) works. If \(p_2>u\), the fourth forces \(s_3>\ell\) and the third gives \(s_2<u\). If neither \(Q\)-pair lies in \([\ell,u]\), then \(s_2<\ell,\ s_3>u\), so \(1-(p_2+s_3-s_2)<3\epsilon\); the last inequality gives \(1-(p_2+s_3-s_2)>u/3-7/36=3\epsilon\), a contradiction. The proof uses no cutoff or support enumeration.
+
+**True width-five calibration.** On roster \((x_1,\ldots,x_6,P,Q,d,z,w)\) take complete predecessor masks \((0,1,3,1543,1551,1887,0,256,0,3,3)\), with \(x_1<\cdots<x_6\). Then \(U(d)\setminus\{Q\}=U(P)=\{x_6\}\), \(U(Q)=\varnothing\), and the common strict predecessor set after deleting \(d\) is empty. The true width is five and maximum degree is nine. For \(Y=(x_1,x_2,x_3)\), the 2,592 original words give the four named candidate numerators \((648,1008,180,620)\): only \(d\prec y_2\) is balanced and it attains \(7/18\). If instead \(y_3=x_5\), the last numerator is 1,680. Direct ideal counting was used to check this model, not as an input to the theorem. No native reference, proof grade, or directory count is added.
