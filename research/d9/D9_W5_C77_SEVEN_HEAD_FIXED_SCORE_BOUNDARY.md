@@ -2991,3 +2991,31 @@ Here \(p\) waits for \(a,b\) and for none of the other seven points; \(a\)'s cut
 The explicit integer box gives **7,952** bottom profiles. For \(j=0,1,2\) the **23,856** calls produce **16,942** distinct recovered cutoff vectors. Single-layer minima are \(2768,-478,368\), with \(0,8,0\) negative layers, respectively. The three actual initial-segment tests \(\sum_{j=0}^d L_j\), \(d=0,1,2\), have minima \(2768,3136,3504\); only these full segments, not isolated layers, are used in the theorem. All exterior words are reassembled with their true counts. This is a structured finite mechanism, not a paper all-tail proof or acceptance of a native original key.
 
 A true calibration appends \((3,23,1599,3647,7743,15999)\) to that same nine-head mask tuple. It has width five, degree nine, \(Z=96798\), \(N(ba)=31302\). Its genuine two recoveries of the physical naked \(p\) in the held exterior word have \((Z,N(TR),N(ST),L)=(67144,28057,23979,21820),(29654,9069,10541,-478)\). Thus the real isolated layer is negative while its same-bottom original sum is \(21342>0\). This illustrates the need for true initial-segment payment, not a negative answer for the stipulated full law.
+
+## Seven-point two-release payment and its true naked D7/D11 failure
+
+This mechanism is separate from the preceding C77 nine-head branch and from the original cid67 price. Use a true down-set \(H=(a,b,u,v,x,s,t)\) with complete masks \((0,0,1,1,1,23,27)\), all other labels waiting for \(a\), and inclusive principal up-sets \(\uparrow\). In the basic domain assume the **complete true** gates
+\[
+ U(b)=\uparrow s\cup\uparrow t,\quad
+ U(u)\setminus U(v)\subseteq\uparrow s,\quad
+ U(v)\setminus U(u)\subseteq\uparrow t.
+\]
+If \(\nu(s),\nu(t)\le9\), then the original price \(2\delta(ub)+\delta(vu)\) is at least 27 over the restorations of **any one complete true word** after deleting \(b,u,v,s,t\). No conditional \(b\)-minority is used.
+
+Let \(g\) be the one-based actual rank of \(x\) in the held retained word. The word starts with \(a\), so \(g\ge2\). Each of \(s,t\) has exactly \(a,x\) as predecessors there; it already misses the opposite leaf and the other release point. Its real holes are the initial segment \(g\) through its actual first-successor cutoff, which is at most \(2+(9-2)=9\). Restore the actual two release positions and the genuine order if they share a hole. If a release comes before the first common leaf successor, let \(p\) be the short leaf's number of true holes after \(a\) and likewise \(b\)'s after-\(a\) holes; let \(q\ge p\) be the long leaf's count. The original \(b\)-before-\(a\) hole is additional. Put \(A=p(p+1)(q+2), B=p(q+1), C=p(p+1)(p+3)\). The actual \((Z,N(ub),N(vu))\) totals of the two first-release groups are
+\[
+ (A+B,A/2,C/2)\quad(s\text{ first}),\qquad
+ (A+B,p(p+1)(p+2)/2,A+B-C/2)\quad(t\text{ first}).
+\]
+The factors \(p+1,q+2\) count the genuinely split holes after the first relabeled point, not a forced choice of one shared-hole order. Substitution in \(6N(ub)+3N(vu)-3Z\) gives \(3p(p^2+4p+1-2q)/2\) and \(3p(p+1)^2/2\). If the common successor comes before both releases, both leaves have \(h\le p\) real holes. Then \(Z=h(h+1)(p+3)\), \(N(vu)=Z/2\), and \(N(ub)=h(h+1)(h+2)/2+(p-h)h(h+1)\), giving \(3h(h+1)(3p-2h+1)/2\).
+
+Only \(s\) at true hole 2 can create debt (\(p\ge3,\ q\le10\) otherwise). In that case the actual \(t\)-holes run from 2 to their own terminal \(M\le9\); \(q\le j+1\) at hole \(j\). The genuine \(s\)-first layers are bounded below by \(21,15,9,3,-3,-9,-15,-21\) on their initial segment, with every partial sum nonnegative. The distinct \(t\)-first shared-hole order contributes 27. For \(g\ge3\), put both releases at hole \(g\). If they are before the common successor, the \(t\)-first order alone supplies at least 72. If the common successor has already appeared, both orders have \(p=g\) and \(1\le h<g\), and each contributes at least \(3(3g-1)\ge24\) by the same \(h\)-formula. All other groups in this case are positive. The naked seven-point example has \((Z,N(ba),N(ub),N(vu))=(76,16,27,38)\) and real price 48.
+
+Now append an actual naked \(f\), with \(D(f)=\{a,b,u\}\) or \(\{a,b,v\}\) (mask 7 or 11). The complete gate for \(b\) adds \(\uparrow f\), and add it to the matching leaf's private up-set gate, not the opposite one. The two true original directions \(ub,vu\) remain fixed. Under D9, even at true width four and strict whole-law \(b\)-minority, **no common nonzero nonnegative fixed price** in these two directions works for both sides. Two real continuations of the indicated eight-head cases are:
+
+| Naked support | Complete added tail | \((Z,N(ba),N(ub),N(vu))\) | \((\delta(ub),\delta(vu))\) |
+|---|---|---|---|
+| 7 | \((135,391,903,1927,3983)\) | \((5913,1543,2164,1344)\) | \((579,-1881)\) |
+| 11 | \((139,395,907,1931,3983)\) | \((5913,1543,1029,4569)\) | \((-2826,7794)\) |
+
+Their complete original score-vector combination with weights 9 and 2 is \((-441,-1341)\); this excludes even prices with one zero coefficient. The left \(3:1\) price is \(-144\). The true positive reserve when no tail point precedes \(x\) was 513 in the four-tail example with that price; it grows to 545 with the added 3983, but the real later groups total \(-689\) rather than \(-365\), giving the negative full sum. In the right mirror, append one further true mask 8095: the whole counts become \((8346,2206,1386,6538)\) and \(11:4\) gives \(-996\). The two-sided obstruction is about a shared fixed price, not existence of a balanced pair, and does not contradict the no-new-release paper bound. No native source row is claimed.
