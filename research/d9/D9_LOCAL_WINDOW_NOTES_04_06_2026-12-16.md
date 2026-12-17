@@ -1810,3 +1810,50 @@ Use the true weights \(W\) to mix the five bounds into the original probabilitie
 | Earlier than \(P\), with \(U(d)\setminus\{Q\}=\{x_5,x_6\}\) | \((0,1,3,1543,1807,1887,0,256,0,3,3)\) | \((2478,624,1008,180,620)\) |
 
 Both have true width five, maximum degree nine, and only \(d\prec y_2\) inside the stated interval among the four candidates. Their original counts follow from independent true lower-ideal recurrences. The earlier equal-deadline result and the general three-mark candidate obstruction remain separate. No original key, grade, or catalogue count is changed.
+
+### A single true private successor of \(d\): the same four candidates still suffice
+
+Keep the missing-predecessor setup with three marks and only \(P,Q\) subject to the degree-nine bound. Suppose there is a genuine \(d<g\) with
+\[
+ D(P)=D(d)=D(Q)\setminus\{d\}=D(g)\setminus\{d\},\qquad
+ U(d)\setminus\{Q,g\}\subseteq U(P).
+\]
+The original mark conditions from §48 are unchanged: the chain is above the stated common true predecessors, below \(U(P)\cup U(Q)\), and each mark is incomparable with \(d\). There is no degree restriction on \(d\) or \(g\). The four fixed pairs \((P,y_2),(d,y_2),(Q,y_2),(Q,y_3)\) again contain a pair, now in
+\([1/3+1/100,2/3-1/100]\). Unlike the preceding three-mark result, this hypothesis explicitly accommodates a private successor \(g\) and uses its common predecessor release; the two scopes are not identified. Equality in the displayed successor containment is allowed but not necessary.
+
+**Exact real weights.** The predecessor equalities imply \(P,Q,g\) are pairwise incomparable, and \(U(Q)\cup U(g)\subseteq U(d)\setminus\{Q,g\}\subseteq U(P)\). In particular the marks are also incomparable with \(g\), and all four windows in a true bottom word after deleting \(P,Q,d,g\) start together. Their shared window is the entire \(P\)-window, of size \(m\); let \(t,r,w\) be the extra right holes of \(Q,g,d\), respectively. Then \(4\le m\le7\), \(t\le8-m\), \(0\le w\le\min(t,r)\). The \(m-1\) internal exterior labels and \(Q,d,g\) consume the degree budget of \(P\); the \(m+t-1\) internal exterior labels and \(P,g\) consume that of \(Q\). Each mark is strictly inside the common window, so \(1\le j_1<j_2<j_3\le m-1\) counts its preceding common holes. Write \(x^{\overline{k}}=x(x+1)\cdots(x+k-1)\).
+
+First count recoveries with \(d\) in the common window. According as \(Q,g\) are both common, only \(Q\) common, only \(g\) common, or both right-private, the respective weights are
+\[
+ W_{00}=m^{\overline4}/3,\quad W_{01}=r\,m^{\overline3}/2,\quad
+ W_{10}=t\,m^{\overline3}/2,\quad W_{11}=(tr+\min(t,r))\,m^{\overline2}.
+\]
+For the common labels, retain precisely the local orders with \(d\) before \(Q,g\) whenever they are present (one third, one half, one half or all); a shared right-private hole for \(Q,g\) has both actual orders. If \(d\) itself uses a right-private hole, both \(Q,g\) must be right-private. The additional weight is exactly
+\[
+ V=m\sum_{u=1}^{t}\sum_{v=1}^{r}(1+[u=v])\min(u,v,w).
+\]
+For each pair of right holes, the true \(d\)-placement is either before both of them in an earlier hole or immediately in their first occupied hole before both; a shared \(Q,g\) hole still has two genuine orders. The common \(P\)-placement gives the factor \(m\). These five weights are disjoint. One has \(V\le\rho W_{11}\) for \(\rho=(t+1)/(2(m+1))\): replace \(\min(u,v,w)\) by \(u\); the mean of \(u\) is at most \((t+1)/2\) separately in the rectangle and on its shared-hole diagonal.
+
+On each of the five parts the \(P\)-probability before a mark is \(p=j/m\). For the four parts with \(d\) common, the \(d\)-probability is \(1-(m-j)^{\overline{k}}/m^{\overline{k}}\), \(k=3,2,2,1\); \(d\) is first in the ordered \(k\)-label common block without \(P\). The \(Q\)-probability is respectively
+\[
+ s_0(j)=\frac{j(j+1)(3m-j+4)}{2m(m+1)(m+2)},\quad
+ s_1(j)=\frac{j(j+1)}{m(m+1)},\quad0,\quad0.
+\]
+In the first case, with the order of the common \(Q,g\) split equally, \(Q\) is equally the second or third of \(d,Q,g\). Counting those weakly ordered holes gives \(s_0\); in the second it is the second of \(d,Q\), giving \(s_1\). Restoring the free \(P\) adds the same number of possible slots for each choice; its nominal hole is uniform. In the added \(V\) part \(s=d=0\) before each mark, and \(p=j/m\) still.
+
+Put \(a=(m+2)(m+3)/3,\ b=(m+2)/2\). After dividing by \(m(m+1)\), the weight of \(Q\) common is \(a+br\), whereas the complementary weight is at most \(t[b+(1+\rho)(r+1)]\) by \(\min(t,r)\le t\) and the bound on \(V\). Therefore its original fraction \(\beta\) among all five parts is at least \(b/(b+(1+\rho)t)\); indeed \((1+\rho)a/b-b-1-\rho=m/6+\rho(2(m+3)/3-1)>0\). If \(t=0\) this states \(\beta=1\). The extra-late fraction \(\theta\) satisfies \(\theta\le\rho(1-\beta)\).
+
+**Five linear bounds for the original mixtures.** Write \(p_i,s_i,d_i\) for the mark-\(i\) proportions, and put \(j=j_2\) in each fixed exterior word. The following inequalities persist under mixing with the total of the five original weights:
+\[
+ d_2\ge2/5,\quad d_2-p_2\le1/3-(3/7-p_2)/4,\quad
+ s_2\le25/42,\quad p_2-s_3\le3/10,\quad 1-(p_2+s_3-s_2)\ge1/28.
+\]
+For the first, all common-\(d\) parts give \(d_2\ge j/m\), and common \(Q\) gives an additional \(j(m-j)/(m(m+1))\), at least \(2(m-2)/(m(m+1))\). Thus \(d_2\ge(1-\theta)2/m+\beta\,2(m-2)/(m(m+1))\). Use \(t=8-m\) in the lower bound on \(\beta\) and upper bound on \(\rho\); the resulting values for \(m=4,\ldots,7\) are \(2/5,19/45,803/1890,59/140\). For the fourth, use \(s_0\ge s_1\), \(j_3\ge j+1\) and \(s_3\ge\beta s_1(j+1)\). The quadratic \(j/m-\beta_{\min}(j+1)(j+2)/(m(m+1))\) on \(2\le j\le m-2\) has successive difference \(1/m-2\beta_{\min}(j+2)/(m(m+1))\). Its maxima are \(3/10,13/45,2/9,1/7\) for \(m=4,\ldots,7\).
+
+For the other three bounds use the explicit common-window functions before mixing. The componentwise maxima of \(d_2-p_2,s_2,p_2+s_3-s_2\) in the both-common \(Q,g\) part for \(m=4,\ldots,7\) are respectively
+\((3/10,7/20,4/5),(11/35,16/35,61/70),(9/28,15/28,103/112),(1/3,25/42,23/24)\).
+They follow by substituting \(j_3=m-1\) in the increasing last-mark term and taking the successive differences of the resulting polynomials in \(j\). With only \(Q\) common, substitute \(s_1\) instead, giving \(p_2+s_3-s_2\le27/28\), while \(s_2\) and \(d_2-p_2\) do not increase. When \(Q\) is late the sum is \(p_2\le5/7\), also in the \(V\) part. The \(d\)-gap never exceeds its both-common bound. For the stronger slope at \(p_2<3/7\), only \((m,j)=(5,2),(6,2),(7,2)\) occur; \(1/3-(d_2-p_2)\) in the both-common part is respectively \(2/105,1/42,1/28\), each at least \((3/7-p_2)/4\). That completes the five assertions by true-weight recombination.
+
+Put \(\epsilon=1/100,\ \ell=1/3+\epsilon,\ u=2/3-\epsilon\). Use \(P/y_2\) if \(p_2\in[\ell,u]\). If \(p_2<\ell\), then \(d_2\ge2/5\) and the slope bound gives \(d_2<9/14+5\epsilon/4<u\) (as \(9\epsilon/4<1/42\)). If \(p_2>u\), use \(s_3\ge p_2-3/10>\ell\) and \(s_2\le25/42<u\). If neither \(Q\)-pair is in the interval, \(s_2<\ell,s_3>u\) would make the gap \(1-(p_2+s_3-s_2)<3\epsilon<1/28\), a contradiction. The finitely many displayed scalar substitutions are in these short expressions, not a real exterior cutoff enumeration.
+
+**An actual nonempty fifth part.** On roster \((x_1,\ldots,x_6,P,Q,d,g,z)\) with the six-chain and marks \(x_1,x_2,x_5\), use full masks \((0,1,3,1031,1039,1119,0,256,0,256,3)\). This is true width five, degree nine. Its original \((N,N(P\prec y_2),N(d\prec y_2),N(Q\prec y_2),N(Q\prec y_3))=(4620,1320,2492,514,3038)\). Changing 1119 to 1375 adds the true \(d<x_6\) edge, makes the \(P,d\) deadlines coincide, and yields \((4592,1312,2492,514,3038)\). The 28 removed words are exactly the genuine new right-private-\(d\) recoveries. Independent original-word recurrences reproduce both calibrations. No original key or catalogue status is asserted.
