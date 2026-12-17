@@ -149,3 +149,49 @@ If \(q_1>0\) then \(C=0\). The first \(M\)-label is an actual possible first ext
 On the weakly increasing lattice \(0\le q_1\le\cdots\le q_m\le8,\ q_m\ge1\), the true upper cutoffs form a decreasing event, as are the displayed lower-bound functions. Uniform FKG yields that the accepted nonzero tuples have lower-bound average no smaller than the unrestricted nonzero lattice, when accepted tuples exist. The counts by \(q_1=0,\dots,8\) are \((44,36,28,21,15,10,6,3,1)\) and \((164,120,84,56,35,20,10,4,1)\); their respective weighted sums are \(11810,10308\). Thus every pair of fixed real internal exterior orders gives strictly positive score, also when only the all-zero tuple is accepted. This averages integer surpluses of true complete exterior words, not conditional probabilities with changed weights. Therefore \(L_\lambda(P)>0\) and strict original \(b\)-minority gives \(J_3(P)=L_\lambda(P)-\lambda\delta_P(ba)>0\).
 
 **Source boundary.** The aligned comparisons \(vu,cv,Rc\) are genuine inverse events on the matched literal direction, unlike the opposite \(cR\) mechanism above. The frozen physical/role crosswalk at this stage is 25 normalized keys and 26 aliases, including known old P entries, not 25 additional grades. This appendix neither registers live P/F/U membership nor retires any native computational dependency. The 82-endpoint conditional-minority theorem does not alter the paper scope of the leading \(Q_E\) result.
+
+## Exact two-price interval for four true S supports
+
+This is a separate uniform mathematical result in the same two-chain \(D(R)=\{a,u\}\) geometry. Keep the genuine seven-point lower ideal \(H=(a,b,u,v,c,R,S)\), with complete masks \((0,0,1,1,2,5,m)\), \(m\in\{9,11,13,15\}\). Fix any complete real exterior word \(E\) with \(h_a=0,\ h_c\le4,\ h_R\le5\), where \(h_j\) is the last actual exterior hole available to that label. These are the only numerical cutoff bounds used. In the full two-chain setting all exterior points really wait for \(a\) and D9 supplies the two caps (there are five head incomparabilities of \(c\), four of \(R\)); no width bound, conditional or global \(ba\)-minority, or canonical exclusion of extra exterior D5s is used here. Keep the same actual inverses \(vu,RS\) wherever a given original literal allows them.
+
+Let \(L^-_E=15\delta_E(vu)+14\delta_E(RS)\) and \(L^+_E=39\delta_E(vu)+22\delta_E(RS)\). Both are nonnegative; their zero conditions are disjoint. Hence \(4\delta_E(vu)+3\delta_E(RS)=(29L^-_E+11L^+_E)/216>0\) **for every** such real exterior word.
+
+### Joint reinsertion and early endpoint reduction
+
+Use \((\alpha,\beta)=(15,14),(39,22)\). A word hitting either direction alone is already strictly positive because \(2\alpha>\beta,\ 2\beta>\alpha\). For \(m=9,11\), drop the positive \(S\prec u\) words (they have \(v\prec S\prec u\)); the remaining genuine words are exactly the \(u<S\) refinement of these supports, namely 13 and 15. The discarded group exists for each real \(E\) since all marked labels may genuinely precede it. Drop also any word with the actual \(u\)-hole beyond the true \(v\)-cutoff \(V\), or \(S\) beyond the \(R\)-cutoff \(r\); the respective \(vu,RS\) hits are certain.
+
+Erase \(v,R\) from a retained actual word. Let \(n\) be the true \(v\)-slots after \(a\) and before \(u\); \(x\) the slots after \(u\) and before \(S\); \(k\) the initial portion of these \(x\) slots also allowed for \(v\); \(d\) all slots after \(u\) available to \(R\). Then \(n\ge1,\ 1\le k\le x,\ x+1\le d\le9\). The exact true denominator and hits are \(((n+k)d+k,nd,(n+k)x+k)\); the two added \(k\)'s retain both genuine same-hole orders of \(v,R\). Thus the contribution is
+\[
+ G=n[(2\alpha-\beta)d+3\beta x]
+     +k[3\beta(x+1)-(\alpha+\beta)(d+1)].
+\]
+It increases in \(n\) and is affine in \(k\). If \(u\) is late, \(n\ge2\); at \(n=2\) check \(k=1,x\). The first is positive; at \(k=x,d=x+1\) both are positive and at \(d=9\) the two quadratics are \(288+42x^2-164x,\ 1008+66x^2-412x>0\). Even \(n=1\) is strictly positive when \(d\le6\): at \(k=x,d=6\) the two integer minima are 19 and 10 in \(96+42x^2-119x,\ 336+66x^2-295x\). The other \(k\)-endpoint is positive here too. This latter positivity holds even at algebraic \(x+1>d\), since the \(k=x,n=1\) expression decreases with \(d\) for \(x\ge1\).
+
+It remains that \(u\) is early and \(r\ge3\). Let \(i,j\) be the actual \(b,c\) holes (\(i\le j\)). If \(j>r\), then \(r=3\) and the missing \(c\) slot gives \(d\le6\), already paid. Otherwise \(0\le i\le B',i\le j\le C'=\min(h_c,r)\), \(B'=\min(h_b,C')\). Set \(H_0=\min(h_S,r)\). Let \(t=0,\ldots,[i=0]+[j=0]\) count the elements of \(\{b,c\}\) before \(u\). In the true first hole their order is fixed by \(b<c\); the possible actual \(a\)-positions give \(n=1,\ldots,t+1\) once each and \(d=r+4-t\). At fixed \(t\), \(x\) ranges from 1 to \(H_0+1+[i\le H_0]+[j\le H_0]-t\). For 15 and \(t=0\) the true \(b<S\) changes the lower \(x\) bound to \(i+2\); when \(t\ge1\), \(b\) is already early. Thus \(B'\le H_0\) for 15 and there is no further removal.
+
+Put \(D_x=3\beta(x+1)-(\alpha+\beta)(d+1)\) and define
+\[
+ K_t(d,x)=(t+1)\left[\tfrac{t+2}2((2\alpha-\beta)d+3\beta x)+\min(D_x,xD_x)\right].
+\]
+This is the sum over the \(n\)-positions with the lower \(k\)-endpoint taken algebraically. Holding the actual summation ranges above, \(K_t\) is concave in \(r+4\); check the formal endpoints 6 and 9. The formal 6 endpoint is strictly positive by the small-\(d\) argument, even when not a physical cutoff; only 9 can contribute an equality.
+
+### The two cumulative endpoint payments
+
+At 9, use
+\[
+ A_h=\sum_{x=1}^{h}K_0(9,x),\quad
+ B_h=A_{h+1}+\sum_{x=1}^{h}K_1(8,x),\quad
+ C_h=B_{h+1}+\sum_{x=1}^{h}K_2(7,x).
+\]
+The respective \((0,0),(0,j>0),(i>0,j)\) groups are bounded by \(C_{H_0+1}, B_{H_0+1+[j\le H_0]}, A_{H_0+1+[i\le H_0]+[j\le H_0]}\). For support 15 subtract precisely \(A_{i+1}\) in each group to exclude the true \(t=0\) holes below \(i+2\). Negative terms may be enlarged to all \(i\le j\), but retain \(i\le H_0\) for 15; all \(i=0\) groups remain.
+
+* **\(15:14\).** \(A_{i+1}<0\) in all relevant \(i=0,\ldots,4\), so the 15 correction only helps. \(H_0=0\) begins with 516 and owes at most \(10\cdot20\). At \(H_0\ge2\) the initial 2748 suffices for at most \(10\cdot224\), with the other \(i=0\) groups nonnegative. At \(H_0=1\) the exact conservative cumulative row \(j=0,\ldots,4\) is \(1252,1260,960,540,0\).
+* **\(39:22\).** The \(i=0\) correction for 15 costs at most 92 per group; for \(i\ge1\) it only helps. \(H_0=0\) has no adverse late terms, and \(H_0=1\) starts at least \(3572-92\) against debt at most \(784+3(432)+6(96)\). At \(H_0\ge3\) the initial \(8100-92\) covers all \(i>0\) debts if \(C'\le3\); otherwise \(8008+3(1452-92)+(636-92)-10(1020)>0\). At \(H_0=2\) the 13 cumulative row is \(5244,4860,3456,1944,0\). For 15, the real \(i\le2\) gate restricts the debt to \(3(1020)+2(784)\) if \(C'\le3\); otherwise \(5244-92+4(488-92)-3(1020)-4(784)>0\).
+
+These are the one-variable prefix sums of the printed affine/concave expressions; no multidimensional cutoff scan is an input. Equality requires the physical support 13 and the true endpoint \(r=5\), with \(H_0=1\) for the lower and \(H_0=2\) for the upper. Tracking the discarded positive groups also forces \(h_u=0,h_b=h_c=4,h_v=H_0\): a positive \(h_u\) gives actual late-\(u\) words, and at \(i=j=4,S\) in gap \(H_0\), a shorter \(v\) cap gives \(k<x\) where \(D_x<0\), strictly improving the bound. The two true zero shapes thus differ in their \(S\) cutoff.
+
+### Sharp domain, not a canonical source obstruction
+
+For \(m=13\) append the real chains with complete masks \((5,205,461,973,2015)\) and \((5,133,461,973,2015)\), respectively. Both are true width four and D9. Their actual \((Z,N(ba),N(vu),N(RS))\) are \((2040,375,750,605)\) and \((3705,681,1125,1430)\). The signed pairs are \((210,-225)\) and \((-330,585)\). Thus positivity of \(\lambda\delta(vu)+\delta(RS)\) in the nonnegative sense for the whole stated domain forces \(15/14\le\lambda\le39/22\), and the endpoint proofs suffice. For strict positivity the interval is open. Each extremizer has an additional actual bare D5 outside the seven-name ideal, able to preempt the original canonical D13; it is not a counterexample to a frozen D13 source key.
+
+The independent 19,831-cutoff tally is a diagnostic, not a proof input. This appendix records the paper **mathematical** scope only. It admits no additional original key, does not change the six already-paper W5 keys or unresolved W4 grades, and does not replace the preceding D11 rule with the new score on an unverified reference.
