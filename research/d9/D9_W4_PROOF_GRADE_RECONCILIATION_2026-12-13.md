@@ -1552,3 +1552,13 @@ Exact W4 085 \(\mathtt{v\_first}\) phase 0/mode 0, seven singleton original alia
 Tagged / raw group / original colex group SHA-256 \(\mathtt{96ffcf3929f60c33130a75423c45804e3d64e90bba768a996275eac0513827c1}\) / \(\mathtt{5cfa7957b252a040f6c4f7336bb259e1628be7525859b2e9168a876b83d555b6}\) / \(\mathtt{101ddf8b14ab73afae22b60cff9bb3c29a665520e983f8bbd9a0361d7cb50e18}\). Seven W4 F→P, no additional accepted union.
 
 **Current exact W4 grades:** paper **51,577 / 52,234 (98.74220%)**, 59,387 aliases; structured finite **285 / 344**; unclassified **372 / 507**. Accepted proof union **51,862 / 52,234 (99.28782%)**, 59,731 aliases. Both original denominators and W5 are unchanged.
+
+### Two constrained-release original private-branch keys: cid74/r2 and cid232/r1+r3
+
+Exact 085 \(\mathtt{v\_first}\), phase 0/mode 0: cid74/r2 (flat0 384, literal \(\mathtt{01234576}\), colex \([[8,1],[14,1]]\), physical tail \(3,3,19,39\)); cid232/r1+r3 (flat0 966/968, \(\mathtt{01234576}/\mathtt{01235467}\), both \([[6,1],[11,1]]\), physical tail \(7,7,23,39\)). The latter is **one** normalized key with two original aliases; exactly two original keys and three aliases change here. The [paper proof and exact complete source maps](https://github.com/YinzhuCheng/one-third-two-thirds/blob/415c2785c53b24c601da87ab5ab48e4302246105/research/d9/D9_D377_TWO_REAL_CHILDREN_OPPOSITE_SINGLE_BLOCKERS_FIXED_PAIR.md#L1250-L1278) allow the restored point's actual predecessors in the common ideal, using its genuine earliest and latest slots. Each true original price is exactly \(SR+XY\), with 232/r3 choosing opposite fixed branch roles before proof. Only 74's child waits the restored point, not either alias of 232. Both finite/previous-paper routes were excluded, including separately accepted 74/r1 and mode-1 232/r5+r6; no old active finite binding retired.
+
+Numeric-sorted compact LF typed / raw-group / fully original-colex SHA-256 \(\mathtt{93ae2133033d7344e6687ef50fd308e26d572e25ddf278f6168d29962f2377f0}\) / \(\mathtt{ff9fc118d3c9e0633d730a06789f66c7013562e4c845ecbdfb0cc80d6e8fa86a}\) / \(\mathtt{cb5e0ccc2f906deac545af57df846d8be77fb3b48f0d1b5e96fe1b847f029e52}\).
+
+Both were positive members of the exact W4 residual, with the latest F→P-only move unchanged on U. Independent W4 **two U→P**.
+
+**Current exact W4 grades:** paper **51,579 / 52,234 (98.74603%)**, 59,390 aliases; structured finite **285 / 344**; unclassified **370 / 504**. Accepted proof union **51,864 / 52,234 (99.29165%)**, 59,734 aliases. Both original denominators are unchanged.
