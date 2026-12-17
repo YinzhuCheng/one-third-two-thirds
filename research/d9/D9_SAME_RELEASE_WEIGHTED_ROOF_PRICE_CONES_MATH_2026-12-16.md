@@ -477,3 +477,75 @@ These first two true edge additions change the fixed-\(I\) price by \(+36,-27\),
 **Two competitors on the same side.** Let \(C_1,C_2\) each wait for \(Y\) and for exactly one side label, each genuinely incomparable with \(G\) and omitting \(X\). Every ordinary exterior point waits for \(G,C_1,C_2\). If the two wait for the same side, say \(Z_1\), their joint original score on each fixed actual retained word after deleting the four scored labels and \(Z_1,Z_2,G,C_1,C_2\) is nonnegative. To see why they form a chain, if \(C_1\parallel C_2\), they and \(G,X,Z_2\) would give a true five-antichain. Name the resulting order \(Z_1<C_1<C_2\). Only \(Z_2\) can be later than an ordinary point. In a losing recovery, the same saturation of \(\nu(X)\) forces all five special labels before the first \(X\)-successor, leaving exactly two ordinary points before it. All five jointly placed before the ordinary word give 20 true interleavings of the chain \(Z_1<C_1<C_2\) with \(G,Z_2\). The first true \(Y\)-successor is in hole 1, 2 or 3 with respective multiplicities \(4,10,6\). The corresponding true four-hole shapes are \((2,1,8,1),(1,2,8,2),(1,3,8,3)\) and prices \(13,-1,-7\). This total is zero. At a fixed actual late \(Z_2\)-position still before the first \(X\)-successor, all four interleavings of \(G\) with the three-point chain are feasible at that same \(Z_2\)-position; the first contributes 13 and the other three contribute \(-1\) each, net 10. After the cutoff \(x=7\) again gives strictly positive actual groups.
 
 The complete tails \((175,447,2495,8127,16319)\) and \((175,447,703,8127,16319)\) are true width-four D9 calibrations. The first is same-side and attains zero: \((N,N(ba),N(SR),N(XY),Q)=(10128,2532,4528,2224,0)\). The second is split-side: each competitor waits for a different \(Z_i\), and the actual 30 interleavings have multiplicities \(6,12,12\) in the three slot shapes. Their fixed-\(I\) sum is \(-18\), giving \((16128,4032,7008,3696,-144)\) for the whole order. Already \(\Pr(S\prec R)=73/168\) is balanced in the split-side model. These are exact original-count boundaries for the **score**, not for existence of balance. The old four-loss classification remains an upstream dependency; the joint payments and calibrations do not establish any new accepted source key or catalogue grade.
+
+### A fixed comparison of the two side labels in the split-side model
+
+Use the complete true thirteen-head ideal in physical order \((a,b,u,v,R,S,X,Y,Z_1,Z_2,G,C_1,C_2)\) with masks
+\[
+(0,0,1,1,15,15,31,47,31,31,175,447,703).
+\]
+In particular \(D(Z_i)=I\cup\{R\}\), \(D(G)=I\cup\{S,Y\}\); \(C_1\) waits for \(Y,Z_1\) and genuinely omits \(Z_2\), and \(C_2\) is its true opposite-side counterpart. Assume width at most four and full D9. Every exterior point either waits for \(C_1\) but not \(C_2\) (a *side* point), or waits for both (a *common* point). Allow arbitrary retained true relations among exterior points and arbitrary additional true precedence requests on the head, including those on \(X,G,Z_2\).
+
+Fix the complete true exterior word \(E\). Let \(k\) count its **initial consecutive side points before the first common point**, or all its exterior points when there is no common point. If \(k\le3\) for every such \(E\), then the fixed pair obeys
+\[
+ 1/3<\Pr(Z_1\prec Z_2)<2/3
+\]
+in the complete uniform extension law. In particular, at most three side points in total is sufficient, not the same condition: it is the initial segment of the current true word that matters. This includes the one-private-successor theorem and permits that single point to follow a common point. No strict minority or positivity of the old score \(Q\) is a premise.
+
+For \(k=0\), the first exterior point (if present) waits for both \(C_i\), so both \(Z_i,C_i\) are already present in the early block. Exchange \(Z_1,Z_2\) and \(C_1,C_2\) simultaneously within that block. Their head relations are symmetric and their exterior successors all follow the two exchanged slots, so the same actual exterior word is retained and the two directions are equally numerous. This works for the empty word as well.
+
+### Twelve true early counts and actual late holes
+
+If \(k\ge1\) the first point truly waits for \(C_1\), forcing \(I,R,S,Y,Z_1,C_1\) to appear early. The only possibly late head points are \(X,G,Z_2,C_2\). Let \(x,g,z\) be the actual exterior cutoffs of \(X,G,Z_2\); for a point still late the indicated number is the number of its initially available late gaps. The respective head-incomparability counts of \(X,G\) are seven and six, so \(x\le2,\ g\le3\). Also \(z\le k\) and the true cutoff of \(C_2\) is exactly \(k\): all common points wait for \(C_2\) and hence \(Z_2\), while the initial side points genuinely do not wait for \(C_2\).
+
+Fix one actual order of \(I\). The naked counts \((N,N(Z_1\prec Z_2))\) below add real minimal points of the given early ideal and retain only the specified early subset. \(Z_1\prec Z_2\) is automatic if \(Z_2\) is late. All completions of a given early set have the same legal late insertion problem, not merely the same first tag.
+
+| Early points among \(X,G\) | Both \(Z_2,C_2\) late | Only \(Z_2\) early | Both \(Z_2,C_2\) early |
+|---|---:|---:|---:|
+| Neither | \((6,6)\) | \((26,16)\) | \((52,26)\) |
+| \(X\) | \((26,26)\) | \((142,87)\) | \((336,168)\) |
+| \(G\) | \((16,16)\) | \((82,52)\) | \((216,108)\) |
+| Both | \((82,82)\) | \((516,326)\) | \((1584,792)\) |
+
+In every cell \(3N(Z_1\prec Z_2)>N\); multiplying each cell by its genuine late recovery count proves the strict lower bound. For the upper bound denote the three naked values of \(2N-3N(Z_1\prec Z_2)\) in a given row by \(-A,B,C\). If both \(Z_2,C_2\) are late, let their actual outer holes be \(i,j\) with \(1\le i\le z,\ i\le j\le k\). When \(i=j\), the only true same-hole order is \(Z_2\prec C_2\). If only \(C_2\) is late, \(j\) ranges over \(1,\ldots,k\).
+
+Write \(L_0,L(j),L(i,j)\) for the number of actual ways to restore whichever of \(X,G\) are late after zero, one or two of these insertions. Each inserted head label splits one actual hole **only** if its outer hole is within the respective cutoff. The true upper slack in the row is exactly
+\[
+ C L_0+B\sum_{j=1}^k L(j)-
+ A\sum_{i=1}^{z}\sum_{j=i}^{k}L(i,j).
+\]
+If the first side point already waits for \(Z_2\), the negative cell is absent. Similarly, a true early requirement for \(X\) or \(G\) removes the corresponding rows; it does not change the weights of remaining rows. For a uniform lower bound one may enlarge the negative sum to \(z=k\), without pretending that the extra restores are legal original words.
+
+For both \(X,G\) late, put \(m_x=\min(x,k),\ m_g=\min(g,k),\ q=\min(m_x,m_g)\). Here \(L_0=xg+\min(x,g)\),
+\[
+\begin{split}
+ \sum_{j=1}^k L(j)&=kL_0+g m_x+x m_g+2q,\\
+ \sum_{1\le i\le j\le k} L(i,j)
+ &=\binom{k+1}{2}L_0+(k+1)(g m_x+x m_g)+(2k+3)q+m_xm_g .
+\end{split}
+\]
+Indeed the added slots form true initial intervals for \(X,G\); after insertion their joint count is the product of their two real sizes plus the intersection size. This adds both real orders for the incomparable \(X,G\) in a shared hole, while still adding only the \(Z_2<C_2\) order for a pair of side markers in one hole. With one late point of cutoff \(w\), the single sum is \(kw+\min(w,k)\) and the double sum is \(\binom{k+1}{2}w+(k+1)\min(w,k)\). With no late point the counts are \(k,\binom{k+1}{2}\).
+
+For \(k=1\), the respective lower bounds are \(24(xg+\min(x,g))-8(x+g)-28\ge4,\ 165g-29\ge136,\ 100x-24\ge76,\ 764\), since any late point has at least one true available hole. The same exact formulas give:
+
+| Initial \(k\) | Both \(X,G\) late | Only \(X\) early | Only \(G\) early | Both early |
+|---:|---:|---:|---:|---:|
+| 2 | −108 | 81 | 36 | 654 |
+| 3 | −352 | 0 | −40 | 462 |
+
+The both-early row exists on every actual exterior word, since the whole thirteen-head ideal can be placed first. Even after discarding the other rows' possible positive contributions, the fixed-word slack for \(k=2,3\) is at least \(546,70\), respectively. These signed bounds are proved on the complete real restoration of \(E\) and then summed with its genuine integer weight; they do not claim that a row of price \(-108,-352\) is individually positive.
+
+### True boundary and the comparison it does not certify
+
+All absolute tails below use the thirteen physical head masks just stated. Write \(N_{ZZ}=N(Z_1\prec Z_2),N_{CC}=N(C_1\prec C_2)\); \(Q\) remains only the earlier original score \(3(N(S\prec R)+N(X\prec Y))-2N\).
+
+| Absolute exterior tail | \(N\) | \(N(ba)\) | \(Q\) | \(N_{ZZ}\) | \(N_{CC}\) | \(2N-3N_{ZZ}\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \((8127,16319)\) | 16,128 | 4,032 | −144 | 8,064 | 8,064 | 8,064 |
+| \((2495,16319)\) | 32,608 | 8,152 | −512 | 18,816 | 22,576 | 8,768 |
+| \((2559,10751,27135)\) | 56,928 | 14,232 | 17,904 | 36,720 | 46,560 | 3,696 |
+| \((2559,10751,27135,59903)\) | 81,696 | 20,424 | 27,936 | 55,104 | 69,984 | −1,920 |
+| \((2495,10751,27135,61439)\) | 86,224 | 21,556 | 12,448 | 58,360 | 74,160 | **−2,632** |
+| \((2559,10751,27135,61439)\) | 68,928 | 17,232 | 22,560 | 45,880 | 58,560 | **216** |
+
+All six complete models have true width four and \(N(ba)=N/4\). Only the fourth is outside D9, and **both \(Z_2\) and \(G\)** have degree ten there (the degree of \(X\) is seven). The second has one genuine side point before the common point: the competitor pair is already above \(2/3\), unlike \(Z_1,Z_2\), although the old \(Q\) is still negative. In the fifth model all four exterior labels are a true side chain with no common point at all. The model is full D9 with \(\nu(X)=8\), and \(Z_1,Z_2\) truly fail the upper bound. Adding only \(X<D_1\) to the first of those four labels changes \(2495\to2559\); its later transitive consequences are already present in the other masks. The repaired model remains true D9, and \(Z_1,Z_2\) return inside the interval, with upper slack 216, while \(C_1,C_2\) remain above \(2/3\). All early counts, signed restoration formulas, and complete boundary counts were independently audited. This is a fixed comparison with a real boundary, not a statement about all side chains or a new source-grade receipt.
