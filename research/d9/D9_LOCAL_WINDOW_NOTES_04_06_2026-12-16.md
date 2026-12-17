@@ -1361,3 +1361,32 @@ The following complete physical masks give genuine connected examples, all width
 - Standalone fork in physical \((L,x,a,b,c,y,H)\): \((0,0,1,5,5,1,55)\), with \((Z,N(c\prec y))=(63,23)\).
 
 When the only distinguished axes are two internally free labels, the same unrestricted placement argument used for the one-comparison exception projects to the exact uniform law on the whole remaining true block \(Q\); the terminal-parent slot count is \(|Q|+s+1\) and the connector's true restoration count is \(h+|Q|+[p\prec H_1]\). This does **not** force a residual free axis to pair with an axis in a given lower/upper support layer. For physical order \((e,r,s,t,p,z,L_1,L_2,L_3,U_1,U_2,U_3,H)\), masks \((0,0,0,6,7,7,7,7,7,455,455,455,4079)\) give a true connected width-six D9 model. Here \(Z=125496,\ N(z\prec L_1)=35856,\ N(z\prec U_1)=89640\), so those directions have probabilities \(2/7,5/7\); they miss the interval. Yet genuine layer twins are fair, e.g. \(N(L_1\prec L_2)=62748\). The forbidden inference is the free-axis-to-layer choice, not the uniform projection or existence. Zero native directory entries.
+
+## 42. When a sparse head component is a complete component: real exterior sealing
+
+**Exact gate.** Let \(Q\) be a genuine lower ideal of a finite poset \(P\), and let \(C\) be one connected component of the incomparability graph induced on \(Q\). Then \(C\) is a complete incomparability component of \(P\) if and only if
+\[
+ \text{every }F\in\min(P\setminus Q)\text{ truly waits for every maximal label of }C .
+\]
+Here maximal means in the true order induced on \(C\). Necessity: if it is a complete component then \(F\) compares with all of \(C\); since \(Q\) is a genuine ideal the direction can only be from \(C\) to \(F\). Conversely, waiting for the maximal labels of \(C\) makes \(F\) wait for all of \(C\), and every exterior label is above some true exterior minimum. Thus there is no edge from the component to the exterior. A saturated already observed incomparable degree can force the waiting relation for a maximal label; a genuine exhaustion pivot can enforce it when that maximal label is at or below the pivot. These are ways to check the exact gate, not replacements for checking it for **all** true exterior minima and **all** such maximal labels. Neither a single fixed exterior word with a zero cutoff nor a particular fully waiting first exterior point suffices. Once complete, the component really is its own ordinal factor and carries the original uniform law, as in §38.
+
+### Two native source shapes and exact sealed/leaking controls
+
+These are frozen **085 v-first phase-0/mode-1 raw fits**, not newly graded rows. The selected exact original aliases are:
+- \(\texttt{cid4/r3}\), literal \(\texttt{01234}\), complete root \((0,0,1,1,7)\), original colex \(\texttt{[[1,1],[3,1]]}\), price directions \(ub+vu\), typed-source identity \(\texttt{81e1e25374b536ec9977b568be9e757c81bf2270390e61a0d1cca4088205587e}\).
+- \(\texttt{cid15/r3}\), literal \(\texttt{012345}\), complete root \((0,0,1,1,7,23)\), original colex \(\texttt{[[1,2],[3,2],[4,1]]}\), price directions \(2ub+2vu+Wv\) with \(W\) the first roof, typed-source identity \(\texttt{c15cf4cf64641548758b0564c567f2fe52eedca6d3f8588099c486be75677a6d}\).
+
+The displayed supports are physical complete masks, and these two keys' individual current grades are **not established here**. Do not identify them with similarly named keys of another phase. In each model below \(Q=K_v=P\setminus U(v)\) genuinely exhausts the non-\(v\)-successors and is exactly the displayed canonical head. Its incomparability graph is connected and unicyclic; its maximal labels are \(v\) and the final roof.
+
+For the five-head version, append the two true exterior minima \(F,G\) of complete masks \((31,31)\) (sealed) or \((31,11)\) (leaking), then a common top antichain of \(w\) labels, each with complete mask 127. For the six-head version use \((63,63)\) vs. \((63,11)\), then the same construction with top mask 255. Take \(w=4,5\) to obtain the exact true widths; the full models have degree at most four. In each pair one may describe the change as dropping the final roof-to-\(G\) generating comparison while retaining \(b<G\) and \(v<G\), then taking the true closure. It removes \(G\)'s wait for \(u\) and the appropriate roof(s). There is still a true exterior minimum \(F\) which waits for **all** of \(Q\), and the source pivot \(v\) is still genuinely exhausted. In the leaking models \(G\) nevertheless attaches to \(Q\) through its incomparable labels and joins \(F\) as well, making the \(Q\)-containing component have two or three independent cycles respectively. Thus \(Q\) is not a complete unicyclic component. None of these assertions forbids other balance choices (the common top already supplies one).
+
+| True head | Width | Sealed \((Z,N(b\prec a))\) | Leaking \((Z,N(b\prec a))\) |
+|---|---:|---|---|
+| Five | 4 | \((528,144)\) | \((792,216)\) |
+| Five | 5 | \((2640,720)\) | \((3960,1080)\) |
+| Six | 4 | \((672,192)\) | \((1200,336)\) |
+| Six | 5 | \((3360,960)\) | \((6000,1680)\) |
+
+For a check of the actual weight loss, remove the common top (which contributes just \(w!\)). Split by the genuine first choice \(F\prec G\) versus \(G\prec F\). For the five-head models the sealed \((Z,N(u\prec v))\) groups are \((11,7),(11,7)\), and leaking they are \((11,7),(22,11)\). For the six-head models they are \((14,10),(14,10)\) versus \((14,10),(36,21)\). Thus the branch in which the fully waiting \(F\) appears first still shows the original block count; it does not determine the uniform full law after the leak. In the six-head model the full \(u\prec v\) proportion changes from \(5/7\) to \(31/50\). These are real source-entrance calibrations and a real whole-law warning, not assertions of a strict majority on every comparison or of any new original-price proof.
+
+A separate **already paper** W4 mode-1 comparison is [cid24/r12](https://github.com/YinzhuCheng/one-third-two-thirds/blob/28240834972017ef734610d88630e05d69d04886/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1528-L1536), literal \(\texttt{0123546}\) and full head \((0,0,1,1,3,5,7)\). Its exhausted \(K_v\) already has 12 incomparable edges on seven vertices in one component, not a sparse hypothesis of this page; its existing proof is unaffected. Two raw aliases examined, no native promotions, no removed sign kernel.
