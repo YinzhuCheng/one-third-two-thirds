@@ -1748,3 +1748,36 @@ Three complete controls use the same head \(H\):
 3. Append \((77,27,333,863)\). The whole counts \((Z,N(ba),Q_{r4})=(15368,4966,18948)\) are consistent with the true minority and positive original bank. The actual word \((8,9,10,11)\) has 2598 restorations of score \(2964\), but its genuine \(K=1\) slice has 108 restorations and score \(-6\). The needed payment can extend beyond a first-release slice. This is not a full-bank failure.
 
 Neither control nor partial bridge consumes another native key or transfers the other paper's whole classification.
+
+### W5 cid67/r1,r4: a separate complete original-price proof with real \(K\)-weights (structured finite)
+
+Use exactly the two original aliases and the \(Q=2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\) price above; \(X,Y=(T,S)\) for r1 and \((S,T)\) for r4. The frozen native key, masks, original colex and independent grade receipt are unchanged. What follows proves \(Q\ge393\) **per complete true exterior word** with the stated native entrance. It is a new sufficient F route for the existing key, not retirement of the earlier mixed-grade evidence or removal of any already paper-covered alias.
+
+**True source gate and reduced cutoffs.** An exterior point must wait for \(c\), \(R\), or both \(u,v\). Otherwise take a true exterior-minimal violator: its exterior ancestors would also violate the gate, so there are none. It cannot wait for \(X,Y\), which wait for both leaves. Its complete mask is at most 11 and it belongs to \(K_c=P\setminus U(c)\); after the first four true names it is ready, strictly before the first 13, still so if its code ties with the intervening \(R\). This contradicts canonical lexicographic minimality. The core is the actual lower ideal, and \(P\setminus\uparrow a=\{b,c\}\) with inclusive \(\uparrow a\). The cutoff vector \((B,U,V,C,R_0,x,y)=(h_b,h_u,h_v,h_c,h_R,h_X,h_Y)\) therefore satisfies
+\[
+0\le B\le C\le3,\quad B\le R_0\le4,\quad
+0\le U,V\le\min(x,y)\le\max(x,y)\le5,\quad
+C=0\ \text{or}\ R_0=0\ \text{or}\ U=V=0.
+\]
+The caps come from intrinsic misses and the other inequalities from genuine predecessor containment; the disjunction is the first exterior label's true gate.
+
+Restore \(b\) with its actual first successor \(K\) exactly as above. The comparison prices prior to subtracting 6 in the retained word are \(6[vu]+3[Rc]+3[XR]+6[YX]\). We can reduce to \(U\le V,\ x\le y\) without increasing the worst-case price. For the leaves or for the two children, compare two cutoff models on the same ordered exterior, not two claimed native reclassifications. Words in the two short windows admit both orders, and the swap cancels the marked comparison difference there. In the remaining words the long-window label must occur after the short one. Giving the long window to \(v\) costs the \(vu\) hit; giving it to \(Y\) costs the \(YX\) hit (6) and can gain at most 3 on \(XR\). The swaps keep \(c,R\) and the outer positions unchanged, hence keep the true identity of the first \(b\)-release and its rank \(K\). This pays with the genuine weighted words and does not impose conditional minority.
+
+**Fixed-word exact recurrence.** After removing \(b\), the internal seven-label masks of \((a,u,v,c,R,X,Y)\) are \((0,1,1,0,1,7,7)\). Let \(n=\max(B,U,V,C,R_0,x,y)\). Only the first \(n\) labels of the fixed exterior need to be counted: any suffix beyond \(n\) is forced late relative to all heads **in this fixed word's completions**, not necessarily above those heads in the original order. If a true cutoff is the terminal \(h_i=N\) of an \(N\)-label exterior there is nothing to trim. The real first release cannot get lost: \(c,R\) already furnish releases and any exterior release is an exterior index whose one-based number exceeds \(B\).
+
+Use states \((I,j,k)\), for the issued internal ideal, the number of already issued exterior labels and the recorded true first release rank (0 if not yet issued). Each legal head extension respects its genuine internal predecessor mask and its actual cap \(j\le h_i\); each next exterior step requires \(a\) and every retained head whose \(h_i\le j\). Adding \(c,R\), or the \((j+1)\)-th outer point when \(j+1>B\), changes \(k=0\) to \(|I|+j+1\). For every edge, add its price \(\omega\in\{0,\ldots,18\}\), the sum of weights of comparisons whose second endpoint is newly issued and whose first endpoint is present. Carry the path count \(N\) and total hit weight \(A\) by \((N,A)\mapsto(N,A+\omega N)\), adding arrivals. At the end recover \(k(A-6N)\) into the first \(K=1\) component (equivalently the word begins with \(c\)) or the remaining component. No same-hole order is discarded. An independent computation uses full real ideals instead of the head/outer-pointer compression and puts the multiplier on the exact edge first hitting the release set \(c,R,\{j+1>B\}\).
+
+The input count after the two monotonic reductions is **1680**, with disjoint rows:
+\[
+\begin{array}{l|r|rr|r|r}
+&\#&\min Q_1&\min Q_{\ge2}&\text{sum of separate minima}&\min(Q_1+Q_{\ge2})\\\hline
+C=R_0=0&126&-408&726&318&600\\
+C=0<R_0&504&-792&804&12&393\\
+R_0=0<C&378&-408&1248&840&1176\\
+B=0,\ C,R_0>0&252&-108&1854&1746&1854\\
+B>0&420&-108&1890&1782&1920 .
+\end{array}
+\]
+The 504-input row's first minimum occurs at \((0,1,4,0,2,4,5)\); \((0,0,2,0,1,2,5)\) gives its later minimum and total least 393. The separate minimum sum 12 is a safe uniform envelope, not the minimum of the original total. Nor is the compression domain's least total asserted to be sharp over actual posets. The finite sign tests are load-bearing, even though the genuine release lifts identify a single joint statistic to be counted.
+
+**A limitation of smaller retained data.** In the actual width-five, degree-eight model with tail \((15,351,415,2047)\) on the same head, the whole \((Z,N(ba))=(6040,1912)\). The two genuine exterior words \((8,9,10,11)\) and \((8,10,9,11)\) have the same first and last labels and same complete \(K\)-distribution; each has \((Z_{\cal E},N_{\cal E}(ba))=(3020,956)\). But \((Q_{\rm r4},Q_{\rm r1})\) changes from \((6330,9438)\) to \((9438,6330)\) when the children's first actual exterior successors switch. Thus even knowing the full \(K\)-distribution and both exterior endpoints does not read which fixed price is greater. In the same model the retained words \((a,u,v,c,R,S,T,8,9,10,11)\), \((a,v,u,c,S,R,T,8,9,10,11)\) have identical first-release label \(c\), \(K=4\), and last head \(T\), but their r4 single-word scores are \(-6,3\). Finally, in the actual tail \((77,27,333,863)\), r4 in the fixed group \((8,9,10,11)\) has successive weighted \(K\)-scores \((-6,132,234,360,870,828,546)\), and the \(c\)-first component itself has \((-6,-12,54,168,330,360,336)\). These true controls explain why the proof must keep the real cross-layer integer payment. No original-key net change follows.
