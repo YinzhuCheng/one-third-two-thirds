@@ -2047,3 +2047,31 @@ Exact 085 \(\mathtt{v\_first}\) phase0/mode0: cid64/r1; 65/r1, r2; 66/r1+r3, r2+
 Typed / raw group / full colex SHA-256 with compact numeric-sorted outer array ＋ terminal LF \(\mathtt{9340caaf1ee6da691d7be4c9db08e700a780cbe52813ff7ab24107124fadc9f6}\) / \(\mathtt{ca2b680c10e235984f662b75d8c50012b0a3a0fce3aea2ab79e85982a1c99153}\) / \(\mathtt{97be0146734ae0a925f8e22097372e338669f69d3d944fd86a2786e9595edd86}\). **Nine F→P, thirteen aliases.** Replaces only these registered original finite applications, without summing alias logs as distinct inputs, other 702 uses, other high-support sources, or cid17 already handled separately.
 
 **Current W5:** paper **128,992 / 129,695 (99.45796%)**, 231,834 aliases; structured finite **338 / 448**; unclassified **365 / 484**; total non-paper **703 / 932**. Proof union **129,330 / 129,695 (99.71857%)**, 232,282 aliases. W4 and B.6 unchanged.
+
+### D5/D7 bare witness: four width-five keys and twelve genuine aliases, U→P
+
+Keep exactly four W5 085 \(\mathtt{v\_first}\), phase 0/mode 0 normalized keys. The frozen packet SHA-256 is 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. Three keys share the literal obligations and true head already [printed in the width-four receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/16552e10e1f762db2b702851206c478fc8fbc985/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1576-L1598), but are separately verified W5 members: cid42/r1+r3 (flat 251/253; \(0123456/0123546\)), cid42/r2+r4 (flat 252/254; \(0123465/0123564\)), and cid47/r1+r2 (flat 269/270; \(0123564/0123654\)). Their canonical tails after \((0,0,1,1)\) are \((5,5,7),(5,7,5),(7,7,5)\), respectively. Do **not** add cid42/r5+r6 here: its W5 paper route is already formally received above, L2027–2033.
+
+For the fourth key, cid186/r1–6, every alias has true physical and canonical masks \((0,0,1,1,5,7,7,7)\). Fixed positions are \((0,1,2,3)\) as for the other three. The six literal complete records (flat positions zero-based) and original colex are:
+
+| cid186 alias | flat | literal word | original colex |
+|---|---:|---|---|
+|r1|768|\(01234567\)|\([[1,1],[7,1],[10,1],[14,1]]\)|
+|r2|769|\(01234576\)|\([[1,1],[7,1],[13,1],[14,1]]\)|
+|r3|770|\(01234657\)|\([[1,1],[9,1],[10,1],[13,1]]\)|
+|r4|771|\(01234675\)|\([[1,1],[9,1],[13,1],[14,1]]\)|
+|r5|772|\(01234756\)|\([[1,1],[10,1],[12,1],[13,1]]\)|
+|r6|773|\(01234765\)|\([[1,1],[10,1],[12,1],[14,1]]\)|
+
+Typed / raw group / full colex group SHA-256 for these four complete groups, recursively numeric-sorted compact outer array plus terminal LF:
+\[
+ \mathtt{c5da53393b7539da0b2584fa58572bd64c1714324d6eae0f4599a09e86cd6924}
+ \ /\ \mathtt{c3985c8e05160788d95ce85ff6e19b3407dd2c5f0dcb364e02c8b6ecc183a625}
+ \ /\ \mathtt{199ebe2568eb7df45678042bedc9dce8f65593d3882240644e17294bc664c07c}.
+\]
+
+**Real paper entrance.** Use the [same fixed price and independently checked W5 entrance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/be173b7a0c5d302a03127575c84a2ba9c6295f5a/research/d9/D9_TWO_UNEQUAL_ROOTS_COMMON_THREE_COMPARISONS_PAPER.md#L151-167). For cid186 it is the genuine canonical seven labels \(\mathrm{raw}\,0,\ldots,6\), not the first seven symbols of each reference. Take \(F=4,C=5,G=6\); the actual raw7 has complete predecessors \(\{a,b,u\}\) and stays in the whole true exterior word, wherever it actually falls. No true continuation, mode-0 non-exhaustion, or raw7 incidence is discarded. As for the other keys, a minimal true outside point not waiting for \(u\) or \(v\) would have full support in \(\{a,b\}\) and preempt the printed \(5\) in the same complete canonical \(K_v\). Then the theorem applies to every true exterior word. Every reference orders \(b\prec_T u\prec_T v\) with both displayed inverses legitimate, so the strict fixed \(51\delta(ub)+10\delta(vu)\) proves the original implication. [C77's independent \(\ge648\) route on the same six cid186 aliases](https://github.com/YinzhuCheng/one-third-two-thirds/blob/03f76a10c3beb64fd997d0bbb9d8ccbbcad1c2d8/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L1735-L1798) is not a second obligation or a previous active F grade.
+
+**Exact W5 route exclusion.** The four keys and every listed alias were checked against the frozen positive 622/624/702/834 routes and later active P/F receipts up to the [128,992 P/338 F/365 U snapshot](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f259e748032c0fa7710397e6867443f49b4ca06a/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2042-L2049): no match. For the earlier +65 route, its [published all-keys width-four cross-check](https://github.com/YinzhuCheng/one-third-two-thirds/blob/76a1efc533063aa6e4b348b82ac597bf219d97b0/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L103-L106) accounts for all 65 original keys/79 aliases as W4 paper. The three shared keys were instead positively verified in the earlier W4 U residual before their separate new transfer; cid186 has the actual five-antichain \(\{v,\mathrm{raw}\,4,5,6,7\}\), so cannot be one of those +65 width-four members. Thus the four W5 keys are active U, not historical F or a duplicate P. This is a four-key exclusion from positively identified routes, not a public reconstruction of all W5 U.
+
+**Four W5 U→P, twelve original aliases.** **Current W5:** paper **128,996 / 129,695 (99.46104%)**, 231,846 aliases; structured finite **338 / 448**; unclassified **361 / 472**; total non-paper **699 / 920**. Proof union **129,334 / 129,695 (99.72165%)**, 232,294 aliases. Both denominators are unchanged. W4 and B.6 do not change, and this is not a finite-kernel retirement.
