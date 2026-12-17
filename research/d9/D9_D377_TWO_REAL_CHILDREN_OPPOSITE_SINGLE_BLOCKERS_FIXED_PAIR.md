@@ -1637,6 +1637,70 @@ For \(\Lambda_A,\Lambda_B\), \(d+e\) is \(41+11a+54\binom a2\) and \(28-20a+36\b
 
 The complete masks \((0,0,1,1,5,7,7,11,175,431,1007,2031,4079)\) have the same true head and a single real chain as exterior. Now \((h_a,h_b,h_u,h_v,h_W,h_r,h_s)=(0,0,1,0,6,1,3)\), so the first gate still holds and exactly \(W\)'s late budget has increased from five to six. All ordinary outside points are above \(a\), and the complete \(K_v\) is the head. The degree vector is \((1,4,3,5,10,4,6,4,2,2,1,1,1)\); only \(W\) exceeds nine. A real four-antichain is \(\{3,4,5,6\}\), and the four chains \((0,2,4),(1,5,9,10),(3,7,8,11),(6,12)\) cover the actual model. Two independently reproduced full counts give \(Z=1134\), with hits \((ub,rv,sr,Ws,ba)=(408,186,354,417,302)\). Hence \((U,R,S,W_0)=(90,-576,-72,117)\), and \(A=-9,\ B=-216\) even with strict \(b\) minority. This is a true boundary for both fixed prices when the \(W\) window is relaxed, not a D9 counterexample.
 
+### NEON-D9-1217-K: a common coefficient under the first-point gate
+
+This project summary records the independently checked mathematics, not the outside submission or its code. Use the same physical head and full D9 as above, with every ordinary outside point above \(a\). Fix a permutation \((X,Y,Z)\) of \((W,r,s)\) before taking a true exterior word, and put
+\[
+D=\delta(ub),\qquad S=\delta(YX)+\delta(ZY),\qquad J_\lambda=\lambda D+S.
+\]
+For a nonempty complete actual exterior \(E\), require that its actual first point wait \(u\) or \(v\), equivalently \(\min(h_u,h_v)=0\); the empty-word case is included. No width bound or strict minority hypothesis is needed. There are two different proof statements:
+- \(\lambda=3\) is **strictly positive** on each true \(E\) and all six fixed root orders by the independently reviewed insertion argument below. This proof does not establish the sharp numerical minimum 131.
+- The full strict interval is \((2,755/143)\), and the sharp \(\lambda=3\) score is 131, by the independently checked **structured finite** calculation and truth of the following calibration models. No source grade follows.
+
+#### Reproducible finite interval and the second-point obstruction
+
+With \(h_a=0\), the envelope is \(0\le h_b,h_W\le5,\ 0\le h_v\le4,\ h_b\le h_r,h_s\le6,\ 0\le h_u\le\min(h_W,h_r,h_s)\), and the first-point gate above. Enumerate the 5,569 different cutoff vectors in this envelope, each with six fixed references (33,414 scored positions, not new source keys). For a fixed actual exterior use state \((I,j)\), head ideal and used exterior length. A head with its true prerequisites in \(I\) may be inserted iff \(j\le h_i\); the exterior can advance iff every head with \(h_i\le j\) is already present. At insertion of the second endpoint increment that pair's count if the first endpoint has appeared; add the resulting counts at the terminal state. Actual same-hole orders remain separate. This reproducible rule uses no outside code and works with the true first successor deadline, not a uniform distribution on cutoffs. In the 93 input windows with \(D<0\) take the smallest \(S/(-D)\) across their references, yielding \(755/143\); for \(D>0\) the largest \(-S/D\) is 2, and every \(D=0\) position has strict \(S>0\). These endpoint signs are finite evidence, distinct from the proof of interior price 3.
+
+Each below appends full predecessor masks to the same physical head. The hits are listed in the order \(ub,YX,ZY\) for the displayed fixed reference.
+
+| Use | Complete true exterior chain | Reference | Width | \(N\) | Hits | \((D,\delta(YX),\delta(ZY))\) |
+|---|---|---|---:|---:|---|---|
+| Lower equality | \((39,167,423,951,1983,4031)\) | \((r,W,s)\) |4|1353| \(518,333,435\) | \(201,-354,-48\) |
+| Upper equality | \((11,139,395,907,1931,3999)\) | \((W,r,s)\) |4|6060| \(1734,2520,3030\) | \(-858,1500,3030\) |
+| Price 3 sharp (finite) | \((39,167,487,999,2031)\) | \((r,s,W)\) |4|956| \(356,239,330\) | \(112,-239,34\) |
+| Only second-point gate | \((3,167,423,951,1983,4031)\) | \((r,W,s)\) |5|3298| \(1036,1069,1060\) | \(-190,-91,-118\) |
+
+All four satisfy D9. The price-3 model has \((h_b,h_u,h_v,h_W,h_r,h_s)=(0,0,4,5,0,2)\). Replacing the first mask 39 by 3 in the lower-equality chain gives the fourth row, with \(\min(h_u,h_v)=1\). Thus if the gate is relaxed to let the first true waiting point occur by the **second** exterior slot (use the numerical cutoff convention for short words), even the same fixed root order \((r,W,s)\) requires \(\lambda>2\) and \(\lambda<-11/10\) on two true models. This is an empty common-price interval, not a statement about balanced pairs or about the original source gate.
+
+#### What the price-3 paper route uses
+
+Fix the same real exterior and separate the true placements of \(b,u,v\) before counting the three roof positions. When the roofs have a common actual origin, let their available lengths be \(\alpha\le\beta\le\gamma\), sorting lengths only for the count, not the chosen reference. The whole restore weight is \(\alpha(\beta+1)(\gamma+2)\); two different orders in one gap are not a single restore. Distinguish the cases where \(W\) (the D5 roof) is shortest, truly second, or can be placed last in that length ordering. When \(W\) can be last, including a true tie of the other roofs, the corresponding two-path estimate is at least one. Only the truly second case uses \(\beta=w>\alpha\) and \(p<1/2,\ q\ge1/5\) to get \(>7/10\). When \(\alpha=1\), the small-fraction inequality in the early block reduces to \(2(\beta-3)^2\ge\beta-3\), using that \(\beta\) is an integer. The exact short corner is \(S_{\min}(1,1,\gamma)=7-\gamma\).
+
+
+At \(h_u=0\) any late \(b\) has \(ub\), so keep \(h_b=0\) for the possible debit. Reset \(T_0=T(1+h_W,1+h_r,1+h_s)\), \(T(l,m,n)=\alpha(\beta+1)(\gamma+2)\) for sorted lengths; write \(S_0\) for the two-path centered total on the identical physical triple. \(T_1,S_1\) use all three lengths increased by one. With an actual late \(v\) in exterior hole \(t\), increase each length by one only if its original length is \(>t\), giving \(T^{[t]},S^{[t]}\) for that real split. Write \(L_2^{\mathrm{early}},L_2^t\) for the scores of the \(u\prec W\prec b\) groups; the two remaining roots contribute \(T_2(l,m)=\min(l,m)(\max(l,m)+1)\) real restores. With early \(v\), \(b\prec u\) supplies three base and two increased triple groups, while \(u\prec b\prec W\) supplies two base and one increased triple groups. With late \(v\), there are two and one triple groups, respectively. The resulting sum is
+\[
+3T_0+5S_0+3S_1+L_2^{\mathrm{early}}+\sum_t(3S^{[t]}+L_2^t).
+\]
+Here \(L_2\) supplies at least 7 per word if \(X\ne W\), 4 otherwise. For \(X\ne W\), the shortest-length cases \(\alpha\ge3,\ \alpha=2,\ \alpha=1\) are handled separately: all \(S\) are positive in the first, and in the second the late loss is bounded by \(6T_2\) with \(7T_2\) available; the early total uses \(3T_0+5S_0\ge2T_0\). For \(\alpha=1\) use \(3S_1+7T_2(1+r_0,1+s_0)>0\), where \(r_0=1+h_r,\ s_0=1+h_s\); the remaining early reserve is at least \((11/12)T_0+21T_2(r_0,s_0)\). For \(\gamma\le6,\beta\ge2\) the four late charges together are at most \((68/3)(\beta+1)\), below this reserve; for \(\beta=1\) use \(3(7-\gamma_t)+14>0\) on the real split; when \(\gamma=7\), each of the at most four late charges is at most 18, below \(21T_2(r_0,s_0)\ge168\). For \(X=W\) shortest use \(3S+4T_2>0\) on each true group. In the early total, split the \(5S_0\): one \(3S_0\) goes with \(4T_2\), and the residual \(3T_0+2S_0\ge2T_0\); the remaining \(8T_2\) is not reused. The nonshortest \(X=W\) case uses the distinct second-/last-position estimates above.
+
+When \(v\) is early and \(b\) occurs at the actual \(j\)-th late hole, \(h_u<j\) makes all such words hit \(ub\), so that case requires no donor. If \(j>h_W\), the same real \(j\)-th outer label satisfies \(W\prec e_j\prec b\), including the boundary case, also forcing \(ub\). Otherwise when \(h_u\ge j\) the donors are the two orders after \(a\) relative to \(v\), the true earlier \(u\)-holes \(1,\ldots,j-1\), and the true slot immediately before \(b\) in its own hole: \(j+2\) separate restores. Later \(u\)-holes shrink all three root windows together. With \(T(t)\) their full root restore mass at the \(t\)-th late position, the first real cutoff of length \(\alpha_j\) gives \(T(t)/T(j)\le1-(t-j)/\alpha_j\) on the valid range. Charging only within this actual held block leaves at least \(57T(j)/8\). The late-\(b\) payment never exchanges raw root identities or mixes original weights between different \(E\).
+
+
+In the remaining \(h_v=h_b=0\) branch, a legal late \(u\) at position \(t\) has the three actual early prefixes \(bav,abv,avb\). Lower its total with \(3(S_{\min}-3T)\) on triple lengths \((\alpha-t,\beta-t,\gamma-t)\), negative; hence for a lower bound these terms may extend to \(t=\alpha-1\). With \(p=(\alpha+1)/(2(\beta+1)),q=(\beta+2)/(2(\gamma+2))\), write \(S_{\min}=(3(p+q)-2)T\) for the smallest path sum, using \(p,q\) at the applicable lengths. The bound is
+\[
+\begin{aligned}
+\mathcal B={}&3T(\alpha,\beta,\gamma)+5S_{\min}(\alpha,\beta,\gamma)
+ +3S_{\min}(\alpha+1,\beta+1,\gamma+1)\\
+ &+4[3\alpha(\beta+1)+(\alpha+1)(\beta+2)]\\
+ &+3\sum_{t=1}^{\alpha-1}
+ (S_{\min}(\alpha-t,\beta-t,\gamma-t)-3T(\alpha-t,\beta-t,\gamma-t)).
+\end{aligned}
+\]
+
+To check this remaining lower estimate, write \(i=\beta-\alpha\), \(x=\alpha-2\in[0,4]\). Denote that expression by \(\mathcal B\). Its \(\gamma\) slope obeys
+\[
+2\partial_\gamma\mathcal B=-7\alpha^3-2\alpha^2-\alpha-6-i(15\alpha^2+11\alpha+12)<0 .
+\]
+The common endpoint \(\gamma=7\) therefore lowers it to \(C+Di+Ei^2\), where
+\[
+C=2x^4+x^3/2+8x^2+331x/2+276,\quad D=11x^3/2-33x^2/4-369x/4-141,\quad E=9x^2/4+75x/4+33 .
+\]
+Completing the square works **continuously**, since
+\[
+4CE-D^2=x^5(981-49x)/4+21123x^4/16+17475x^3/8+81855x^2/16+33063x/2+16551>0
+\]
+on the real interval. At \(\alpha=1\) there are no late \(u\) terms; the endpoint expression has \(C=120,D=-125/2,E=33/2\) and \(4CE-D^2=16055/4>0\). This removes the old per-\(\beta\) arithmetic in that branch. No per-\(\beta\) table is used to justify strict positivity, whereas the sharp 131 and the two endpoints still depend on their separately stated finite verification.
+
 ## Two D5 children under the true first gate: cid23 mathematics, no live source grade
 
 The actual ideal \(H=(a,b,u,v,C,F,G)\) has complete masks \((0,0,1,1,3,5,5)\). Fix \(F,G\) by the original reference **before** examining any exterior; no interchange of actual successor sets. Use \(\delta(ij)=3N(i\prec j)-Z\), \(U=\delta(ub)\), \(Y=\delta(vu)+\delta(Cv)+\delta(FC)+\delta(GF)\), and original \(P=U+2Y\). Independently reviewed paper under the true original gate gives a **sharp \(P_E\ge21\) on every fixed complete actual exterior word**. The broader endpoint interval below is a distinct, still structured-finite result; its [later certificate](#wider-window-follow-up-initial-segment-elimination-and-the-long-tail-boundary) removes the flow network. The current receipt of the original key is not decided by either mathematical proof.
