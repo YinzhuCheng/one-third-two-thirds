@@ -3019,3 +3019,51 @@ Now append an actual naked \(f\), with \(D(f)=\{a,b,u\}\) or \(\{a,b,v\}\) (mask
 | 11 | \((139,395,907,1931,3983)\) | \((5913,1543,1029,4569)\) | \((-2826,7794)\) |
 
 Their complete original score-vector combination with weights 9 and 2 is \((-441,-1341)\); this excludes even prices with one zero coefficient. The left \(3:1\) price is \(-144\). The true positive reserve when no tail point precedes \(x\) was 513 in the four-tail example with that price; it grows to 545 with the added 3983, but the real later groups total \(-689\) rather than \(-365\), giving the negative full sum. In the right mirror, append one further true mask 8095: the whole counts become \((8346,2206,1386,6538)\) and \(11:4\) gives \(-996\). The two-sided obstruction is about a shared fixed price, not existence of a balanced pair, and does not contradict the no-new-release paper bound. No native source row is claimed.
+
+## Same-side \(fg\) correction and a unique genuine blocker
+
+Keep the previous real eight-head setting: seven-head \((a,b,u,v,x,s,t)\) of complete masks \((0,0,1,1,1,23,27)\), plus genuinely naked \(f\) with support \(7\) (left) or \(11\) (right). The ordinary exterior waits for \(a\); the complete \(b\)-upper gate is \(\uparrow s\cup\uparrow t\cup\uparrow f\), and the two leaf-exclusive gates are the corresponding actual release up-sets, with \(f\) on its own side only. Write \(g=s\) on the left and \(g=t\) on the right. Keep D9 and width at most five. Define \(L=2\delta(ub)+\delta(vu)\) and \(W=4L+\delta(fg)\) in the original law. The results below use no fiberwise \(b\)-minority; several controls also satisfy real strict global minority. They address a different price from the immediately previous *two-item* across-sides obstruction.
+
+### The \(fg\) correction succeeds on the right and fails on the left
+
+The previous two genuine mirrors have \(Z=5913,\ N(fg)=5449\), so \(\delta(fg)=10434\) in both and \(W=7542,19002\). But the actual marginal can owe a real debt: on the left with complete appended masks \((55,55,55,567)\), the true extension data are \((Z,N(ba),N(ub),N(vu),N(fg))=(29340,6660,11124,8424,6180)\), hence \(L=3996,\ \delta(fg)=-10800,\ W=5184\). This alone disproves treating \(\delta(fg)\) as nonnegative or using coefficient one on \(L\) to pay it.
+
+For the full two-release-plus-\(f\) arithmetic, hold the actual word after deleting \(b,u,v\). Before the first true successor of either leaf in this word, only \(a\) may be its predecessor. The deleted \(b\) and the other leaf consume two of its true incomparable slots; hence the long number of after-\(a\) holes is \(q\le 1+(9-2)=8\). If the fixed retained word also deletes \(f\), the leaf not waiting for \(f\) reserves another slot, so that cutoff is at most seven before restoring \(f\). Write \(p\) for the first or short cutoff and \(\varepsilon=[f\prec g]\). When the first real \(b\)-successor comes before the first common leaf successor, the exact \(Z_\sigma\) is \(p[(p+2)q+2p+3]\). The original two-release identities and the constant \(fg\) hit along this retained word give the following \(W\)-sums:
+\[
+\begin{array}{c|l}
+u\text{ side first},\ \varepsilon=1 & p[6p^2+28p+12+(2p-8)q]\\
+u\text{ side first},\ \varepsilon=0 & p[6p^2+22p+3-(p+14)q]\\
+v\text{ side first} & p[6(p+1)^2+(3\varepsilon-1)((p+2)q+2p+3)] .
+\end{array}
+\]
+When the true common leaf successor comes first, with both leaves of true cutoff \(h\le p\), the sum is
+\[
+ h(h+1)[(17+3\varepsilon)p-12h+3+9\varepsilon]>0 .
+\]
+If \(p=1\) on a \(v\)-first release, that release is genuinely the right \(f\) (both \(s,t\) wait for \(x\)), so \(\varepsilon=1\); other \(v\)-first cases are positive by \(q\le8\).
+
+On the **right**, \(g=t\), and any negative cutoff group must have \(s\) first with \(t\prec f\); \(p\ge2\). Fix a real \(b,u,v,f\)-deleted word. The actual \(f\)-holes are its initial segment \(1,\ldots,m\), \(m\le9\): the retained predecessor of \(f\) is only \(a\), and its incomparable opposite leaf \(u\) is already deleted, so at most eight more labels can precede its first successor. Early recovery never crosses a true predecessor. Following \(t\) gives at most \(9-q\) possible bad holes; their cutoff \(q\) is determined by the actual earlier of \(t\) and the common release, neither of which is changed by a still later \(f\). If \(p=2\), \(q=5,6,7,8\) give losses per hole \(18,50,82,114\) respectively, and maximum total debt 164. Any such debt ensures \(f\)'s first two holes really exist; in those positions \(f\) becomes the first \(v\)-release and the other true cutoff is 3, giving exact supplies 52 and 184. For \(p=3\) only \(q=8\) can owe 39, on at most one hole; \(f\)'s first hole then gives real cutoff 4 and supply 58. Other positions have no debt; the initial feasible \(f\)-hole supplies strict positivity also if no debt occurs. Thus the original \(W>0\) on each real deleted-word group on the right, not by picking a different comparison later.
+
+On the **left** append \((55,311,823,1847,3903,8127)\) to the genuine left head. The six exterior points form a real chain satisfying the declared gates; they all wait for \(s\), the last two also wait for \(v\), and only the last waits for \(f\). The true model has width four and degree nine, and \((Z,N(ba),N(ub),N(vu),N(fs))=(3957,905,1505,1033,729)\), so \(W=-738\). On the same actual retained exterior word after deleting \(b,u,v,f,s,t\), the seven true \(f\)-holes have \((Z,W)\) values
+\[
+ (187,74),(1084,902),(542,-362),(542,-362),(542,-362),(542,-362),(518,-266).
+\]
+The first hole genuinely exists; it just cannot pay the later losses. This refutes the **left** fixed price under all the stated true geometric conditions, not balance existence.
+
+### One true blocker, split by its actual reference direction
+
+Assume now \(U(f)\setminus U(g)=\{h\}\). Then \(f<h\), \(g\parallel h\), and \(U(h)\subseteq U(g)\) by transitivity (a point strictly above \(h\) belongs to \(U(f)\) and is not the unique exception). The earlier swap of \(x\prec f\prec g\) can be blocked by \(h\) genuinely between \(f\) and \(g\), so its single fixed-price corollary cannot simply be reused. For example, on the left append \((135,439,951,1975,4031,4095)\): the first true tail point is the unique \(h\), \(Z=3383,\ N(ba)=823,\ L=36,\ \delta(fx)+2\delta(gf)=-2550\).
+
+**Reference \(h\prec_T g\) (paper).** For every true word with \(x\prec h\prec g\), exchange \(g,h\). All of \(g\)'s true predecessors are before the old \(h\) (it waits for \(x\) and shares the other head requirements with \(f<h\)). No successor of \(h\) is crossed, since each waits for \(g\). This is a legal injection into \(g\prec h\). In the remaining \(h\prec g\) words \(h\prec x\) implies \(f\prec x\). Thus \(N(hg)\le N(gh)+N(fx)\), or \(2\delta(gh)+\delta(fx)\ge0\). When these are the legitimate reference inverses, they cannot both be strictly negative.
+
+**Reference \(g\prec_T h\) (structured finite).** In fact the two leaf directions already suffice: the left original score \(3\delta(ub)+\delta(vu)>0\), and on the right \(\delta(vu)>0\). To reconstruct, fix a true full outer word with \(h\) removed, and let \(M\) be the head projection of its actual \(D(h)\). On the left its admissible masks lie in \(135,143,151,159,223\), on the right in \(139,143,155,159,191\). Let \(d_z\) be each true first-successor cutoff in that held word, \(d_a=0\), and keep
+\[
+ 0\le d_z\le9-\nu_H(z)-[z\parallel h],\quad
+ d_b=\min(d_s,d_t,d_f),\quad d_g\le d_f,\quad
+ d_x\le\min(d_s,d_t).
+\]
+Here \(\nu_H\) counts only true head misses; any true head edge gives the corresponding monotonicity of cutoffs. The \(d_g\le d_f\) relation is supplied by the single-blocker condition after deletion. In each cumulative head support \(\{z:d_z\le i\}\), the presence of \(b\) is equivalent to at least one actual release requirement. If just one leaf's bit is present, the corresponding side's release must be present. These are necessary cut conditions on the actual ordinary word.
+
+Restore \(h\) at its actual permitted \(j\), between the last actual exterior predecessor and first actual successor. It gives exact cutoffs \(d'_z=\min(d_z,j)\) for \(z<h\), and \(d'_z=d_z+[j\le d_z]\) if \(z\parallel h\). Enumerate \(0\le j\le n+1\) for \(n=\max d_z\); later positions repeat the same cutoff as \(n+1\), but retain their own positive original multiplicity. At each resulting profile use the actual head-ideal and outer-pointer recurrence: add a head only when its complete true predecessors are present and the exterior pointer does not exceed its cap; add the next exterior label only when all head cutoffs up to that pointer are met. When adding \(b\) with \(u\) present or adding \(u\) with \(v\) present, tally the complete true continuations for the corresponding hit.
+
+On each side there are **5,639** bottom input profiles with their mask (the five mask classes displayed in order have (1000,1115,1004,1120,1400) profiles), **35,833** admissible arithmetic positions, and **3,672** distinct restored cutoffs. On the right all positions score at least 208. On the left the only 41 negative positions have \(M=135,j=0,d_f\ge2\). If \(j=0\) is truly legal, so is \(j=1\): the external predecessor bound cannot obstruct this move, and every actual \(h\)-successor is a successor of \(f\), so the true \(h\) deadline is no earlier than \(d_f\). The two scores from the same deleted outer word then sum to at least 4881; there is just one such pair of slots per outer word and no repeated payment. If the true first slot is forbidden its possible debt never occurs. All other true weights are retained. This proves the two stated prices under the one-blocker gate, so their stated inverse directions are not all strictly below \(1/3\). Neither proof branch adds an original-key receipt, and neither removes the previous unrestricted across-sides negative models.
