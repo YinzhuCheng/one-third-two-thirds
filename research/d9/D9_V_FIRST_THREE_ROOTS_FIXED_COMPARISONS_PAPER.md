@@ -1050,3 +1050,55 @@ For a hand count, besides \(a\) the labels before \(u\) can be \(\varnothing,\{b
 first for each fixed exterior word, and then for the original law. This is a different conclusion from an \(s,v\) endpoint claim with a private \(G\).
 
 The bounds and controls are mechanism statements only; no original source key or grade changes.
+
+## NEON-D9-1217-AC: an exact paper lower endpoint for \(v\prec F\)
+
+Keep the previous true seven-head \((a,b,u,v,F,C,G)\), masks \((0,0,1,1,5,7,g)\), and the true eighth label \(s\) with complete \(D(s)=\{a,b\}\) (mask \(3\)). Here \(g=39,55\), the eight labels are a true ideal, all ordinary exterior points lie above \(a,s\) and at least one of \(u,v\), and D9 holds. Write \(\mathcal U(z)\) for the complete strict successor set, reserving \(U=\delta(ub),V=\delta(vu)\) for centers. If \(\mathcal U(v)\subseteq\mathcal U(F)\), then
+\[
+ \Pr(v\prec F)\ \ge\ \frac{533}{1518}\ >\ \frac13 .
+\]
+If also \(V\le0\), then \(\Pr(v\prec F)\le2/3\). Neither the lower nor the upper argument needs \(U\le0\), a \(b\)-minority condition or a width bound. The lower endpoint is sharp in the stated domain, even retaining \(V\le0\); the known equality model has \(U>0\) and does **not** establish sharpness after adding \(U\le0\).
+
+### Upper endpoint: the true two-window comparison
+
+First fix a complete actual bottom word after deleting the incomparable labels \(v,F\). Their legal hole intervals are \(I_v=[L_v,R_v], I_F=[L_F,R_F]\). In this word \(L_v\) is the gap after \(a\), \(L_F\) the gap after \(u\), so \(L_v<L_F\). Upper ends use the actual earliest true successor or the tail gap. Take zero-based bottom positions. For bottom length \(m\), \(L_v=1+\operatorname{pos}(a)\), \(L_F=1+\operatorname{pos}(u)\), and \(R_x=\min_{z\in\mathcal U(x)}\operatorname{pos}(z)\) with value \(m\) for an empty set. Thus \(O=(\min(R_v,R_F)-L_F+1)_+\). With \(O=|I_v\cap I_F|\), the true count is \(Z_{\rm bot}=|I_v||I_F|+O\): a common hole contributes both real orders. Their signed direction difference is
+\[
+ 2N_{\rm bot}(v\prec F)-Z_{\rm bot}
+ = E+O(R_F-R_v)_+-O(R_v-R_F)_+,\qquad
+ E=\min(L_F-L_v,|I_v|)\,|I_F|.
+\]
+Indeed the \(v\)-holes strictly before \(L_F\) all precede \(u\), contributing \(E\); the common-hole rectangle is symmetric including the two orders in each tie, and only the late remainder on one side changes the signed count. The exact containment \(\mathcal U(v)\subseteq\mathcal U(F)\) gives **\(R_F\le R_v\)**, not the reverse; an unavailable hole is never restored. Across actual bottom words \(\sum E=N(v\prec u)\), so \(2N(v\prec F)-Z\le N(v\prec u)\le Z/3\) under \(V\le0\).
+
+### Lower endpoint: real prefix decomposition and a monotone reduction
+
+Stop each complete extension immediately before the first ordinary point above \(v\), or at the end if none. The chosen prefix set \(J\) is a true ideal. It contains \(a,b,u,v,F,s\): any ordinary point waiting \(v\) also waits \(F\) by the inclusion and waits \(s\) by the exterior condition. It may contain \(C,G\), and \(G\) implies \(C\). Every retained ordinary point \(A\) is incomparable with \(v\) and above \(u,s\). Since \(v\) already has the six head incomparables \(b,u,F,C,G,s\), at most three \(A\)'s can occur. In \(J\) there is no successor of \(v\), and \(D(v)=\{a\}\). Fix the *actual* prefix set \(J\) and the *actual* complete suffix. Every true extension of \(J\) concatenates with that suffix exactly once: no relation goes back into the ideal, and the first ordinary \(v\)-successor in the fixed suffix is unchanged. The original probability is therefore a positive mixture of these prefix ratios with their original completion counts.
+
+In \(J\), add \(F<G\) if \(G\) is present and add \(F<A\) for every retained \(A\); **do not add \(F<C\)**. The relations are consistent since none of those points is below \(F\), whose only strict predecessors are \(a,u\), already below each endpoint. This strengthening cannot increase \(\Pr(v\prec F)\). To see this without a false independence assumption, use the uniform order polytope of \(J\), whose strict order chambers (one per extension) have equal volume. Anchor at \(t_F\) by \(s_0=-t_F\), \(d_i=t_i-t_F\) for \(i\ne F\). The change of coordinates preserves volume. The support is described by \(-1<s_0<0,\ s_0<d_i<s_0+1\), the inequalities \(d_i<d_j\) on true comparisons not incident to \(F\), and \(d_i<0\) or \(d_i>0\) on its true predecessors or successors. This support is closed under coordinatewise minimum and maximum; its uniform density is log-supermodular. The finite-grid FKG inequality, followed by a limit (all boundary hyperplanes have zero volume), gives positive association of increasing events. Both \(t_F<t_v\) and the conjunction of new inequalities \(t_F<t_z\) are increasing in the anchored coordinates, and the new domain has positive volume. Thus conditioning on the new inequalities cannot decrease \(\Pr(F\prec v)\), which proves the desired inequality for the other direction.
+
+### Counting the strengthened ideal by real holes
+
+Fix a word of the actual retained \(A\)'s; let \(E\) denote those labels together with the actually present \(C,G\), and let \(r=|E|\le5\). Fix also one allowed order of \(E\). Its initial length before the first \(A\) is \(\alpha\) (the whole word if \(A\) is empty), so \(\alpha\le2\). Every extra label waits \(a,b,u\); all except \(C\) wait \(F\) after strengthening. Only \(A\)'s wait for \(s\); neither original \(C\) nor \(G\) does.
+
+Delete \(s,v\). Allow all extras after the four core orders \(b\,a\,u\,F;\ a\,b\,u\,F;\ a\,u\,b\,F;\ a\,u\,F\,b\). Restore \(s\) first, after \(a,b\) and before the first \(A\), in \(\alpha+3,\alpha+3,\alpha+2,\alpha+1\) actual holes, respectively, of which \(2,2,1,0\) are before \(F\). Restore \(v\) freely after \(a\), with \(r+4,r+5,r+5,r+5\) positions; the hits \(v\prec F\) are the positions between actual \(a,F\). The base total and hits are exactly
+\[
+ (Z_0,N_0)=((4\alpha+9)(r+5)-\alpha-3,\ 10\alpha+28).
+\]
+If \(C\) is first in \(E\), it may also go immediately before \(F\) in the first three core orders. The number of \(s\)-holes stays the same, the number before \(F\) and the original rank of \(F\) each increase by one in those three. This adds \(((3\alpha+8)(r+5)-\alpha-3,\ 11\alpha+37)\), so a \(C\)-first order gives
+\[
+ (Z_1,N_1)=((7\alpha+17)(r+5)-2\alpha-6,\ 21\alpha+65).
+\]
+Restoring \(v\) after \(s\) in the computation counts both genuine relative orders if they share an old hole. For \(r\le4\), orders not beginning with \(C\) have \(\alpha=0\); their ratio is at least \(28/78\). The \(C\)-first ratio is at least \(107/269\) (minimize at \(r=4,\alpha=2\)). Both exceed \(533/1518\).
+
+Only \(r=5\) remains: both \(C,G\) and all three actual \(A\)'s occur. Fix one real \(A\)-word. The last legal holes \(u_C\le u_G\le3\) of \(C,G\) come from their **actual** first \(A\)-successors or the tail; the order is \(C<G\). Restore in holes \(0\le i\le u_C,\ i\le j\le u_G\), accounting for the sole true same-hole order \(C<G\). Write \(w=u_G\). Then \(i=j=0\) is one \(C\)-first row with \(\alpha=2\); \(i=0<j\) gives \(w\) \(C\)-first rows with \(\alpha=1\). The others are \(L=\sum_{i=1}^{u_C}(w-i+1)\le w(w+1)/2\) non-\(C\)-first rows with \(\alpha=0\). Their exact sum is
+\[
+ (Z,N)=(300+232w+87L,\ 107+86w+28L).
+\]
+Consequently \(1518N-533Z=2526+6892w-3867L\ge2526+6892w-3867w(w+1)/2\ge0\): the last expression is concave on \([0,3]\) with endpoint values \(2526,0\). This proves the lower endpoint for every actual \(A\)-word, then each \(J\), then the original law.
+
+**Equality and old finite evidence.** The complete true masks \((0,0,1,1,5,7,55,3,151,407,919)\) give width four, D9, and original counts \((Z,N(vF),N(vu),N(ub),N(ba))=(1518,533,237,530,468)\). In particular \(V\le0\) but \(U=+72\). The independently checked finite alternative used 3487 generated closure records, with repeats; 1607 distinct ordered masks after deduplication. The four finite bases were neither \(C\) nor \(G\), just \(C\), and both \(C,G\) with \(g=39\) or \(55\); retained extras were at most three actual \(v\)-incomparables in the stated prefix envelope. These inputs are calibration only after this paper proof, not distinct isomorphism classes or a live dependency.
+
+### Q3: swap constraints do not yet decide the genuine model
+
+For the wider true template (ordinary points above \(a\) and at least one of \(u,v\), without assuming they all wait \(s\)), the short displayed initial words ending just before the first \(u\) or \(v\) really are contiguous: no ordinary point may intervene there, and \(F,C,G\) all wait for \(u\). The actual incomparable swaps of \(a,b\), \(s\) with the first leaf, and \(b\) with the first leaf where the relevant short prefix allows it, preserve the complete suffix. In particular the partition gives \(3N(v\prec b\prec u)=-2\delta(ba)-U\) and the real \(s,u\) swap on the \(s\prec u\prec v\) part gives \(N(s\prec u)\le(Z+N(v\prec u))/2<2Z/3\) when \(V<0\). These are partial constraints, not a proof that a named pair is balanced.
+
+An abstract \(g=63\) four-word mixture with weights \(1/4\) on \((bausvCFG,\ abusvCFG,\ aubsvCFG,\ avbusCFG)\) obeys the checked local swap constraints, while its \(s\)-first hit probabilities for \((u,v,F,C,G)\) are \((0,3/4,1,1,1)\), and its \((vF,vC,FC)\) probabilities are \((1,1,0)\). The words are not a uniform extension law of one real poset with the required geometry. This shows insufficiency of those local constraints only; the AC-Q3 main claim remains open. Nothing here transfers an original key or proof grade.
