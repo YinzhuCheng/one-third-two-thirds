@@ -1369,3 +1369,72 @@ The actual six-head has complete masks \((0,0,1,1,2,3)\) in order \(a,b,u,v,c,R\
 | 59 | cid14/r2 | 13 | `0123654` | [[3,1],[9,1],[12,1]] |
 
 All four literals have \(X\prec_T R\prec_T c\) on the **actual** raw labels \(X=6,R=5,c=4\); \(RX,cR\) are true incomparable reversals, so the same fixed \(2:1\) alternate price is valid in the full original law. It is not an identity with any of the four old prices. Independently normalized four-key/four-alias compact-LF SHA-256: `a8bc7be79a274fe8bd1d355e633d9a5acd58b6dfca48ce1937015e169e75175b` / `fae48cefd428510d09e122e6e677a104f217671c3c7cb1006d96fe1af76d6f26`. Prior proof obligations were the four literal `small3` Q7 bindings in [the historical V311 net intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4e154f9c54b45e93c96bf0b7f90803344a666e57/research/d9/D9_V311_V313_STRUCTURED_PROOF_GRADE_RECONCILIATION.md#L13-L23). Only these four binding dependencies are replaced; retained mask 127 meant seven true labels, not 127 checks or all Q7 proofs. Ord44/65 are already P/P, while ord31/53 lack a current-grade receipt and are not counted.
+
+## Two genuine D3 roots of a private two-chain: two paper prices and an independent static rule
+
+Keep the actual lower ideal \(H=(a,b,u,v,c,R,X)\) with complete masks \((0,0,1,1,2,3,3)\), the full private two-chain \(P\setminus\uparrow a=\{b,c\}\) with \(b<c\), and true D9. In particular ordinary exterior points really wait for \(a\), and neither \(R\) nor \(X\) is an alias for the other. The five real labels \(u,v,c,R,X\) are incomparable, so this is a width-five mechanism when imposed within the native width limit. Both roots' actual later successor sets remain unrestricted. On any **complete actual** ordinary exterior order \(E\),
+\[
+  F_E=\delta_E(cR)+2\delta_E(ba)\ge198,\qquad
+  G_E=\delta_E(Rc)+\delta_E(RX)+2\delta_E(ba)\ge4 .
+\]
+These two bounds are paper endpoint inequalities, with no strict minority assumed in any fiber. Here \(\delta_E(st)=3N_E(s\prec t)-Z_E\) is the actual centered count in that fiber. Strict original \(\delta(ba)<0\), if required, is used only after restoring all actual words.
+
+### True three-point insertion and the two endpoints
+
+Fix \(E\) and a true interleaving of \(u,v\) with it, i.e. a bottom word with \(a,b,c,R,X\) deleted. Write \(B,c_0,r_0,x_0\) for the numbers of bottom letters before the respective first true \(b,c,R,X\) successors; retain the final slot if absent. With \(p=c_0+1,q=r_0+1,t=x_0+1\) the true bounds are \(0\le B\le6,\ B+1\le p\le7,\ B+1\le q,t\le8\). For instance \(B\le c_0\) since \(b<c\), and the \(c\)-incomparability budget leaves at most four ordinary exterior incomparables in addition to the two retained leaves. The root budgets allow at most five ordinary incomparables each, in addition to the leaves. These caps count the two actual leaves already restored.
+
+For the common three-point restore \((Z,C,D,L)=\mathcal A(p,q,t)\) count total words and the three events \(cR,Rc,RX\). At fixed \(R\) slot \(j=1,\ldots,q\), put \(h=\min(p,j), f=t+[j\le t], k=\min(p,t)\). The exact contribution is
+\[
+ C_j=hf+\min(h,t),\quad
+ D_j=(p-h+[j\le p])f+(k-j+1)_+,\quad
+ L_j=(t-\min(t,j)+[j\le t])(p+[j\le p])+(k-j+1)_+,\quad
+ Z_j=C_j+D_j .
+\]
+Each inserted singleton splits its actual shared slot; the second same-slot order is retained by the min and positive-part terms. In particular a true common slot has all six real three-letter orders. Sum each coordinate over \(j\). For a fully fixed bottom word \(\sigma\), use subscript \(i\) for \(\mathcal A(p-i,q-i,t-i)\); also write \(J=qt+\min(q,t)\), \(N=\min(q,t)(t+1)-\binom{\min(q,t)+1}{2}\). The three disjoint origins are initial \(ba\) with \(c\) still to restore, initial \(bca\) with only the two roots left (their \(J,N\) counts), and \(a\)-first with \(b\) in its real \(i=0,\ldots,B\) slots. Consequently the two exact full scores are
+\[
+ F_\sigma/3=2J+2C_0-\sum_{i=1}^B D_i,\quad
+ G_\sigma=2J+3N+2(3D_0+3L_0-Z_0)+\sum_{i=1}^B(3D_i+3L_i-4Z_i).
+\]
+
+For \(F_\sigma/3\), the true additional \(R\) slot gives increment at least
+\[
+ 2(1+\min(p,q+1))t-B(p-q)_+(t+2-(B+1)/2)>0 .
+\]
+When \(p>q\), use \(p-q\le6-B,\ q,t\ge B+1\); for \(B\ge3\) the net coefficient of \(t\) is at least \((B-2)^2+2\), and \(B=0,1,2\) directly give positivity. Reduce to \(q=B+1\); the \(C_0\) term is then independent of \(p\) and all \(D_i\) nondecrease with \(p\), so take \(p=7\). The score is affine in \(t\) on \(B+1\le t\le7\), with \(t=8\) the remaining endpoint.
+
+For \(G_\sigma\), put \(H_k(j)=3D_j+3L_j-kZ_j\), using \(k=1\) in the two initial-three-point copies and \(k=4\) in the shifted layers. Inside the intervals split by \(m=\min(p,t), M=\max(p,t)\), \(H_k\) is affine. At a distinct smaller cutoff the drop is \((6-k)(M+2)\) and at the larger cutoff it is \((3-k)m\): beyond both cutoffs the count is \(Z_j=pt+m\), not \(pt\). Across the larger cutoff the two initial pieces and shifted layers therefore have combined drop \(4m-\sum_{i=1}^B(m-i)=(4-B)m+B(B+1)/2\ge0\), using \(B\le m-1\), \(m\le7\). At coincident cutoffs the drop including the two-root term is \((8-2B)p+25+4B+B(B+1)>0\). The two-root term \(2J+3N\) itself has nonincreasing differences, so \(G_\sigma\) is discretely concave in \(q\); keep \(q=B+1,8\).
+
+At \(q=B+1\), a new \(c\) slot lies after the last \(R\) slot. At least half of the new words hit \(R<X\): before the new \(c\) slot splits a shared \(X\) gap, the two-root ranges have \(t\ge q\) and the excess of twice the \(RX\) count over the total is \(q(t-q)\); the extra split, if present, is after all \(R\) slots, so preserves the bound. This pays even the coefficient \(k=4\). A new \(X\) slot is symmetric in \(c,X\) for this part and adds only nonnegative change to \(2J+3N\). Thus increasing \(p,t\) cannot reduce this endpoint.
+
+At \(q=8\), when a new \(c\) slot is gained at \(p\), in layer \(i\) write \(P=p-i,Q=8-i,T=t-i,\epsilon=[p\le t]\). The exact increases are \(\Delta Z=(Q+2)(T+\epsilon)\), \(\Delta D=P(T+\epsilon)+\min(P,T)\), \(\Delta L=(T+\epsilon)(T+\epsilon+1)/2\), from the two real split-slot ranges \(Q+1,T+\epsilon\). Hence the change of the non-\(bca\) part is \(2A(0,1)+\sum_{i=1}^B A(i,4)\), where
+\[
+ A(i,k)=(t-i+2\epsilon)\{3(p-i)+\tfrac32(t-i+3-2\epsilon)\}-k(10-i)(t-i+\epsilon).
+\]
+For \(\epsilon=0,1\) take the smallest allowed \(p=t+1,B+2\), respectively. The resulting quadratics in \(t\) increase from their allowed first integer (their first differences there are nonnegative and the leading coefficients positive); their first values at \(B=0,\ldots,6\) are \((4,2,7,32,90,194,357)\), \((24,4,11,58,158,324,569)\), respectively. The non-\(bca\) part is symmetric in \(p,t\), and \(2J+3N\) nondecreases with \(t\). Thus both \(q\) endpoints may use \(p=t=B+1\).
+
+\[
+\begin{array}{c|rrr|rr}
+B&F:t=B+1&t=7&t=8&G:q=B+1&q=8\\\hline
+0&30&102&114&31&17\\1&69&114&126&111&15\\2&111&99&105&252&2\\
+3&165&111&111&460&12\\4&255&195&195&735&105\\5&420&387&399&1071&367\\6&714&714&756&1456&910
+\end{array}
+\]
+For every real \(E\), both \(uvE\) and \(vuE\) are genuine different bottom words and have \(B\ge2\), since neither leaf waits for \(b\). Each contributes at least 99 and 2, respectively; all other groups are positive. This proves the full original-exterior lower bounds without the former diagnostic cutoff scan. True sharpness controls append respectively \((47,175,431,943)\) and \((95,223,479,991,2015)\): \((Z,N_{ba},N_{cR},N_{RX})=(1220,480,326,930)\) and \((674,294,524,162)\) give \((F,G)=(198,3472)\) and \((1314,4)\). Neither calibration needs strict minority. For a source with a root before \(c\) choose \(F\) with that genuine root named \(R\); when both roots follow \(c\), choose \(G\) with the later reference root named \(R\). These are fixed genuine reverse directions, not necessarily the historical coefficients or a dynamic exchange of names.
+
+### A true failure of root balance, and a separate structured finite static rule
+
+Appending complete masks \((13,141,397,207,2015)\) to \(H\) gives true width five, maximal incomparable degree nine, and \((Z,N_{ba},N_{cR},N_{cX},N_{RX})=(8040,2670,4578,3170,2678)\), so \(\delta(ba)=-30\) but \(\delta(RX)=-6\). The negative score is on the complete law, not only an outer fiber. Its real canonical variant is \((0,0,1,1,2,3,3,13,141,175,397,1983)\) after exchanging the physical roots and reordering the exterior labels; the bad direction changes name, not value. Thus a general double-root balance claim is false.
+
+Under full-law strict \(\delta(ba)<0\), if \(U(R)\not\subseteq U(X)\) for the **complete true** strict successor sets, then \(\delta(RX)>0\). This independent proof is structured finite. On the same bottom word,
+\[
+ L_\sigma=\delta_\sigma(RX)+2\delta_\sigma(ba)
+ =3\{J+N+2L_0-\sum_{i=1}^B(Z_i-L_i)\},\quad
+ \delta_\sigma(ba)=Z_0+2J-\sum_{i=1}^B Z_i.
+\]
+The \(1092\) local inputs \(0\le B\le6,\ B\le c_0\le6,\ B\le r_0,x_0\le7\) are checked by the explicit one-slot formula above. The only negative \((B,c_0,r_0,x_0;L_\sigma)\) are \((2,6,7,2;-6),(3,6,7,3;-57),(4,6,7,4;-45)\). The same checks give: negative \(\delta_\sigma(ba)\) needs \(\min(c_0,r_0,x_0)\ge5\); for \(r_0\le6\), \(\delta_\sigma(Rc)+2\delta_\sigma(ba)=3J+6D_0-3\sum_{i=1}^B C_i\ge24\) (the \(bca\) term counts both \(ba\) hits and \(Rc\) misses). These are load-bearing checks, unlike the endpoint arithmetic for \(F,G\).
+
+A negative \(ba\) skeleton exists by strict global minority; its first five positions furnish at least three ordinary points that wait for none of \(c,R,X\). A negative \(L_\sigma\) skeleton exhausts the four ordinary incomparables of \(c\) and five of \(R\), by its \(c_0=6,r_0=7\) cutoffs with the two genuine leaves. Four ordinary points miss both \(c,R\); exactly one \(W\) of them waits for \(X\), by the \(x_0\) cutoff and the three common neutral points just obtained. The fifth omission of \(R\) is a true \(Y\) that waits for \(c\). Group the negative words by deleting \(W\) and fixing the five neutral labels (three ordinary plus \(u,v\)) in their actual order, then \(Y\), then the full remaining suffix. All three debts together are at most 108. Putting \(W\) after the five neutral labels and before \(Y\) is legal (no neutral label waits for \(W>X\)); it gives \((c_0,r_0,x_0)=(6,7,5)\) and \(L_\sigma\ge69\). If \(Y\) does not wait for \(W\), placing \(W\) after \(Y\) adds a distinct donor of at least 183 or 429 at \((5,7,5)\) or \((5,7,6)\).
+
+If \(W<Y\), choose one true \(e\in U(R)\setminus U(X)\) minimal in that difference, fixed for the full poset. Its ordinary predecessors must miss \(R\) (otherwise they also belong to the difference by transitivity) and cannot be \(W,Y\) (both really follow \(X\)); they are among the three common neutral ordinary points. Also \(e\) waits for \(c\) since the ordinary \(c\)-incomparables were exhausted, and \(e\) is incomparable with \(W,Y\). Move it immediately after the five neutral labels, before \(W,Y\). At \((5,5,6)\) the genuine donor gives at least 855. A preimage returns that same \(e\) to its original place after \(Y\) in the fixed remaining suffix; \(e\) already uses two D9 slots on \(W,Y\), leaving at most seven incomparable suffix points and at most eight return slots. The excess \(855-8(108-69)=543>0\) pays all such groups. The two \(W\) positions and the new early \(e\) cutoff distinguish the donors. Summing all real weights gives \(\delta(RX)+2\delta(ba)\ge0\); strict minority is used here, not within the paid groups.
+
+Thus equal whole successor sets give true twins, with root order probability \(1/2\); mutually noncontaining sets give both strict root directions by exchanging names in the theorem. Under strict containment, the root with the larger successor set has at most four ordinary incomparables because the other root misses those same points and at least one more. Its \(r_0\le6\) then yields the fixed \(Rc\) direction under whole-law minority; it is a legal inverse where the reference puts \(c\) before both roots. Otherwise one may use the already proved \(F\) direction from that reference. This is a static exit, not a universal claim that the two roots balance under strict containment. The separate 1092-input certificate remains in force. This attachment does not certify current catalogue membership for the seven-key/ten-alias candidate group and changes no proof grade or index.
