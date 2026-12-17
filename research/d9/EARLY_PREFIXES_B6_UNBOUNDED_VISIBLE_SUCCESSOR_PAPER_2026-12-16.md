@@ -3741,3 +3741,41 @@ For fixed \(j,d\) this expression is nondecreasing in \(r\): \(c_0\) decreases, 
 For \(j=1,\ldots,7\), exact squaring gives lower bounds \(22.30,22.17,22.55,23.20,23.99,24.87,25.79\). For \(j\ge8\), already \(c_0\ge2.8,\ j-c_0\ge4.5,\ A_*<0.4\), enough even without the positive intercept. These are seven one-variable substitutions, not a cutoff grid. Pooling only with the genuine \(N\bar K\) weights shows \(\mathbb E Q>22.15\) on the whole original law.
 
 **Boundaries and uptake.** L523 loses \(x<b\); appending one real point of mask 21 gives \(Z=152,\ \sum f_7=1134,\ (H_{43},H_{54},H_{65})=(48,74,48)\), \(4\sum Q=13386\), below the cap, but \(74/152>q_0\). L569 loses the common top: the actual chain with cumulative core supports \(101^{11}\) gives \(Z=2394,\ \sum f_7=11286,\ (294,770,2340)\), \(4\sum Q=211812\), and violates both the original \(b\)-rank and \(z\prec b\) bounds. Neither is an upstream survivor or a new key. L574/L591 were already accepted, with \(y<c\). Only L573/L590 move U→P; original author A.6/A.9 stay in force and no old per-row sign count has been recovered. Unrestricted B.6 is now **556/831 = 511 paper + 45 structured finite**, leaving 275. The D9-restricted domain, the separate 105 candidate family and both width ledgers are unchanged.
+
+## 57. Without the common top: the true delayed rank of the fifth label
+
+The [frozen author rows L569 and L570](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L569-L574) are \((t,m,D)=(3,4,(0,0,1,0,7,5,37))\) and \((3,4,(0,0,1,0,7,5,39))\). The actual labels are \((a,x,w,y,b,z,c)=(1,\ldots,7)\), with exactly \(a,x,y\) minimal. In both \(D(w)=\{a\},D(b)=\{a,x,w\},D(z)=\{a,w\}\); \(D(c)=\{a,w,z\}\) or \(\{a,x,w,z\}\), respectively. Thus \(z<c\) really holds but \(b\parallel c,z\): the common-top proof in §56 does not apply.
+
+Use the same fixed substitute price on each entire real law:
+\[
+ S=f_c+\tfrac1{10}f_b+26[y\prec w]+\tfrac{39}{2}[b\prec y]+23[z\prec b]+\tfrac{17}{5}[w\prec x].
+\]
+Under the [original A.6 comparison bounds](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L215-L217), these four reverse events each have mass at most \(q_0=.333334\). The [unrestricted A.9 cap](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292) gives \(h_c\le8.79301,\ h_b\le6.79301\), so \(\mathbb E S\le33.4390256\) (or \(33.4467146\) with caps \(8.8,6.8\)). We prove the unconditional strict lower bound \(33.55\) on every actual restored group. Neither A.7 nor a width or degree assumption enters the replacement.
+
+**Real recovery and a rank identity.** Erase only \(z,y\) and hold the exact complete remaining word. Let \(r\ge2\) be the rank of \(w\), \(B=r+j\) the rank of \(b\), \(C\) the rank of \(c\), and \(r+d\) the rank of the first true \(z\)-successor. Then \(d,j\ge1,\ C\ge r+d,\ d\ne j\). The \(d\) legal \(z\)-slots are \(k=r+1,\ldots,r+d\). If \(J\) is the first true \(y\)-successor's rank (bottom length plus one if absent), slot \(k\) gives exactly \(K_k=J+[k\le J]\) legal \(y\)-returns. This includes both actual orders when the two insertions split a common slot. The original weight is \(d\bar K=\sum K_k\), not the number of bottom words. Write \(u=\min(1,j/d)\), \(M=B+u\), \(p=\Pr(b\prec y\mid\rho)\), \(v=\Pr(z\prec b\mid\rho)\). The \(K_k\) are nonincreasing, so \(v\ge u\); also
+\[
+ \mathbb E(f_b\mid\rho)=B+v+1-p,\qquad
+ p=\frac{\sum_k(K_k-B-[k\le B])_+}{d\bar K}\ge(1-M/\bar K)_+ .
+\]
+The first identity is per-word counting of the inserted labels preceding \(b\). The second lower bound is the positive part of the untruncated sum, using the unweighted count \(du\) of \(z\)-slots preceding \(b\). If \(J>r\), the \(y\prec w\) proportion is \(r/\bar K\). Since \(z<c\), \(c\)'s rank after \(z\) is \(C+1\); the last return adds \(\sum_k\min(K_k,C+1)/\sum_k K_k=\min(1,(C+1)/\bar K)\). This is exact because \(C+1\) is integral and the function of \(K\) is affine between the two successive integers \(J,J+1\), not because it would commute with arbitrary averaging. When \(r=2\), the bottom begins with actual \(a,w\), forcing \(w\prec x\) in every return.
+
+Put \(I=[r=2]\), \(L=r+d+1\). If \(J\le r\) the lower bound is already \(r+d+1+26+23/d\ge29+2\sqrt{23}\). Otherwise the identities above give
+\[
+ \mathbb E(S\mid\rho)\ge
+ L+23u+3.4I+.1(M+1)+26r/\bar K+19.4(1-M/\bar K)_+ +\min(1,L/\bar K).
+\]
+The last three terms are bounded below by the smaller of \(19.4\) and \(26r/M+\min(1,L/M)\). For \(\bar K\le M\) substitute \(M\); for \(\bar K>M\) use concavity in \(s=M/\bar K\) and evaluate the endpoints \(0,1\).
+
+If \(d<j\), then \(u=1,M>L\); the constant branch is immediate, and AM–GM in the other gives \(r+25.1+3.4I+2\sqrt{.1(27r+2)}\). Its \(r=2,3\) bounds exceed \(35.23,33.86\); for \(r\ge3\) it increases. If \(d>j\), then \(u=j/d,L>M\). The constant branch is bounded below by \(r+20.5+3.4I+.1(r+j+1)+2\sqrt{23.1j}\), minimized at \(r=3,j=1\), giving \(24+2\sqrt{23.1}>33.61\). The other branch is
+\[
+ r+2+3.4I+.1(B+1)+d+23.1j/d+26r/(B+j/d).
+\]
+For fixed \(j,d\) it grows for \(r\ge3\), so only \(r=2,3\) are needed. For \(j\ge4\) use \(2\sqrt{23.1j}+26r/(r+j+1)\) for the last three summands. The resulting bound increases in \(j\), since \(26r\sqrt j/(r+j+1)^2\) decreases there and is below \(\sqrt{23.1}\) at 4. At 4 the bounds exceed \(34.75,34.77\). For \(j=1,2,3\), the tangent to \(26r/(B+u)\) at \(u=1/4\), with \(A=26r/(B+1/4)^2\), gives after AM–GM
+\[
+ r+2+3.4I+.1(B+1)+A(B+1/2)+2\sqrt{j(23.1-A)}.
+\]
+The six strict lower estimates by row are \(33.55,33.57,34.33\) at \(r=2\), and \(33.60,33.89,34.59\) at \(r=3\). For direct exact verification, with \(q=(4B+1)^2,\ a_0=416r\), \(T\) the indicated bound in hundredths and \(C_0=(100(r+2)+340I+10(B+1))q+50a_0(2B+1)\), the square remainders \(4000jq(231q-10a_0)-(Tq-C_0)^2\) are \(37243375,81911631,85068191;1283900,438354279,331419375\). These are fixed one-variable substitutions, not a cutoff grid. Mixing the true \(d\bar K\) multiplicities proves \(\mathbb E S>33.55\), with margin \(>0.1109744\) over the exact author cap and \(>0.1032854\) over the relaxed cap.
+
+**Controls and uptake.** On bare L569/L570 the actual counts \((N,\sum f_c,\sum f_b,10\sum S)\) are \((84,528,496,33784)\) and \((77,496,448,30853)\); adding one actual point of mask 23 gives \((176,1224,954,68044)\) and \((168,1188,900,64608)\). For L569 with true chain supports \(101^{11}\) (each point also waits for the preceding chain), the corresponding tuple is \((2394,11286,30856,972766)\), with reverse hits \(294,770,2340,1890\) in score order. The rank term is meaningful: on actual chain supports \(101^{32}109^{96}\) the count is 334548, and deleting \(f_b/10\) leaves mean \(108360408/3345480<32.7667146\); that model violates upstream budgets and does not refute the author entrance. L521/L523, where \(z\) has an additional true predecessor, remain out. L571–574 were already admitted elsewhere.
+
+Reconstruction from the frozen 831 semantic keys and all 556 accepted keys through §56 gives exactly these two distinct, previously unclassified keys and zero overlap. **Unrestricted B.6: 558/831 = 513 paper + 45 structured finite, 273 remaining.** Only the two local certificates are replaced. The D9-restricted domain, native widths, and separate 105 candidates are unchanged; no unpublished old per-row call count is inferred.
