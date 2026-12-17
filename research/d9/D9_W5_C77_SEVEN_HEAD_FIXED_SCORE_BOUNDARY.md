@@ -2793,3 +2793,104 @@ For the unique \(B_*\)-minimal one-predecessor branch (\(s,d,x,z=2,8,7,1\)), use
 For the 16 nonzero \(p\) left endpoints in order use the geometric ratio upper bounds \((.88976,.87145,.86406,.85970,.85681,.85609,.85537,.85394,.85252,.85110,.84968,.84686,.84266,.83713,.82895,.81826)\); compute \(T_{10}=(t^8+t^9)/\sum t^j,\ T_9=(t^7+t^8+t^9)/\sum t^j\) and round the respective tails **up** to five decimal places before the replacements. All comparisons use exact rational arithmetic. This independent sharper run checks 33 cases, 66 segments and **264 values**; its maximum is \(-317337546854930094906483/9765625000000000000000000\), the full-degree right segment of \(.183\le p\le.184\) with multiplier270 at \(t=.77346\). The double-\(Y\) case is strict; the common bound is \(3R\ge N\Rightarrow165L\le329N\).
 
 A true width-four D9 equality model has full masks \((0,0,1,1,7,7,7,119,247,503,1015,2047,11,4107,12299)\). Its complete \(Z=14832\), hits \((ba,ub,vu)=(4284,4944,4950)\), and exterior \((N,L,R)=(990,1974,330)\). A true width-five calibration with full masks \((0,0,1,1,7,7,7,87,7,503,1015,2047,11,4107,12299)\) has exterior \((6600,13160,2200)\) and full \(Z=98880,N(ba)=28560,U=0,V=120\). These satisfy \(3R=N,165L=329N\) exactly, only for the initial-length statistic. The sharp supplement is a distinct structured finite route, not a prerequisite of the 116-value replacement, not an old certificate replay, and not a change to W5 grades.
+
+## Double D23, cid498: a paper proof at the fixed price 16
+
+**Exact scope.** Keep the same nine-point true ideal \(H=(a,b,u,v,R,T,S,E,Y)\) of complete masks \((0,0,1,1,7,7,7,23,23)\), D9, true width at most five, and all ordinary exterior labels truly above \(a\). For each complete real exterior word use its own integer multiplicities. Set
+\[
+ L=16\delta(ub)+4\delta(TR)+5\delta(ST)+\delta(ES)+\delta(YS).
+\]
+Then each such word has \(L\ge156\), with equality in the existing true chain \(55,567,1599,3647,7807\) appended to \(H\) (\(Z=21648\)). The theorem itself needs no strict-minority hypothesis. We use the preceding section's exact definitions of \(D,Z_i,D_i\) and same-hole reinsertion, not its checks over cutoff vectors.
+
+### 1. Put the true word in one of the two branches
+
+The five-antichain \(\{v,T,S,E,Y\}\) gives \(\min(v_0,t,s,e)=0\); an early child is named by \(e\le y\) solely because its price equals that of the other, without changing its real successors. Here \(t,s\le4,\ e,y\le5,\ r\le e,\ v_0\le2\). Retain the late-\(b\) calculation above: at 16 its two regimes give at least 9 and 18 and use no early-\(b\) supply. Next remove \(R\)-layers \(i>\min(t,s)\) using the earlier genuine double-early-group payment at the same fixed price. In particular the conservative three-slot bound \(\mathbb E D\ge1+6/(8-i)\) suffices for the single-early-\(T\) part (the true double-early to single-early weights are not changed). For the length 3 and 4 groups one may reserve 16 and 22 per double-early restoration; the possible single-early-\(T\) debts 14.4 and 36 are multiplied by at most \(4/5\) and \(1/2\), leaving 4.48 and 4. Single-early-\(S\) instead has \(D=4\), with only the length 4 case at \(i=4\) needing a payment, at most 6 per word. At a fixed discarded \(R\)-layer only one of the single-early cases can occur. With late \(v\), the support gate instead gives the positive branch already described above.
+
+If \(t>s\), hold the true \(T\)-hole \(j>s\) and its actual split, then hold the order of the remaining four marks without specifying which side of \(T\) contains each child. Their weakly increasing coordinates range over at most **eight** real holes \(0,\ldots,7\), and the second coordinate is at most \(s\le3\), since both \(R,S\) are before that split. The unconstrained first-coordinate mean in the enlarged lattice with second coordinate \(\le3\) is \(181/215<6/5\) (sum the first coordinate and the counts on \(0\le h_1\le h_2\le3,\ h_2\le h_3\le h_4\le7\)). Restricting by the real upper cutoffs is a decreasing event in this uniform lattice, so the mean cannot increase by positive association. As \(D\ge4\), the deleted group has mean score at least \(16+32-36(6/5)>0\). This argument also works when one child has one extra late hole. It would not justify freezing child-before-\(T\) indicators, which may introduce lower restrictions.
+
+Now \(t'=\min(t,s)\) and the actual remaining \(R\)-layers form \(0,\ldots,r'=\min(r,t,s)\). If \(t'>0\), extend \(s\) to 4 only as a lower estimate. For each added \(S\)-hole, let \(w=i+1,\ x=t'-i+1+g,\ d=1+3h'\), where \(h'\) counts children before this \(S\), and \(g\) those on the early \(T\) side. Set \(A(w)=wd+(d-12)x\). The exact same-hole recovery gives a base upper estimate \(16(w+x)+8A(w)+3d+3\sum_{a=1}^i(A(a)-16(a+x))\). The true early-supply inequality \(\mathbb E g\ge h'(t'-i+1)/(5-i)\) above gives maxima \(25.8,7.5,-94,-279\) at \(i=0,1,2,3\) by the convex endpoints in \(h'\) and the least allowed \(t'\). At \(i=0\) the insertion of \(v\) immediately after \(R\) gives at most \(-36\) more. Advancing \(R\) from layer 1 to the front of layer 0, preserving both actual children and their order, injects the \(i=1\) skeletons into these \(i=0\) skeletons. The combined upper bound is \(-2.7\). If \(r'=0\) only \(i=0\) is used. No new contribution is positive in total.
+
+The resulting windows are \(t'=0\) with five \(s\)'s and 21 child-pairs; \(t'>0,s=4,e=0\) with four \(t'\)'s and six child-pairs; and \(t'>0,s=4,e>0\) with four \(t'\)'s and 15 child-pairs. The first two form the first-hole branch, \(105+24=129\); the third forms the positive-hole branch, 60. These counts identify exactly the retired input **coverage**, not further checks. In the first-hole branch \(r'=0\); in the positive-hole branch \(v_0=0\) and every real prefix length \(0\le r'\le\min(t',e)\) must be retained. In what follows write \(t\) for \(t'\).
+
+### 2. First-hole branch: a common bad endpoint for the actual late-\(v\) splits
+
+Fix the two literal child holes \(p,q\). For the common ordered windows the real \(T,S\) hole counts before either root is added are \(X=t+2+[p\le t]+[q\le t]\), \(H=s+2+[p\le s]+[q\le s]\). Put \(A_j=(j-p+1)_++(j-q+1)_++[p,q\le j]\). With \(R\) at \(i\le t\le s\), the unweighted counts are \(Z=X(H+1)\), \(N(TR)=(i+1)(H+1)\), \(N(ST)=X(X+1)/2\), \(N(ES)+N(YS)=XA_s+A_t\). Multiply a cell by \(1+[p=q]\); it is a second real order, not a duplicated inequality.
+
+Write \(J=16Z_0+5D_0+3D_0(\mathbf a+\mathbf1)+3D_1(\mathbf a+\mathbf1)\) at \(\mathbf a=(t,s,e,y)\). The two potential genuine late-\(v\) terms are \(3D_0(\mathbf a^{[j]})\) for \(j=1,2\) where actually available. Replacing each by its negative part, including a missing term if desired, lowers the bound. For \(t=0\), write \(d(s,e,y)=D_0(0,s,e,y)\). Its individual cells (before the factor \(1+[p=q]\)) are
+\[
+\begin{array}{c|l}
+(0,0)&35-8s\\
+(0,q),\ 1\le q\le s&15-3s-9q\\
+(0,q),\ q>s&18-12s\\
+0<p,q\le s&13+2s-6(p+q)\\
+0<p\le s<q&11-4s-6p\\
+p,q>s,\ p,q>0&15-10s .
+\end{array}
+\]
+Use symmetry for the other axis and mixed cell. For \(1\le s\le5\) the full sum is nonincreasing as \(s\) increases: on one step the corner loses 16, included axis entries lose at least 3, and the only possible gains in the old positive rectangle are bounded by \(2a(b+1)\) when \(a=\min(s,e)\le b=\min(s,y)\le4\). Thus the gain is at most \(-16-3(a+b)+2a(b+1)\le0\); cutoff-crossing cells are nonpositive differences. If \(2\le s\le5\), extending a positive child cutoff also decreases the total: when the new \(q>s\) its column is negative, and for \(2\le q\le s\) the axis is at most \(-9\), the only positive other cell being at most 5 with no positive diagonal gain. Do not apply the \(-9\) axis estimate when \(q>s\). At \(s=0,1\) the full marked sum is nonnegative. It follows that for \(t=0\) the actual negative \(v\)-terms can all be bounded by the same \(\min(0,d_*)\), with \(d_*=d(s+1,e+[e>0],y+[y>0])\).
+
+For \(e,y>0\), expand \(J+c\,d_*\) by shifting both positive child-hole coordinates back one in the extra split groups. For \(d_p=(s-p)_+\), \(h_p=[p\le s]\), the corner, two axis sums, rectangle and extra diagonal respectively use
+\[
+\begin{split}
+H_c&=2250-192s+c(66-18s),\\
+M_c(p)&=552+7c-(156+16c)s+(153+15c)d_p-(3+c)h_p,\\
+K_c(p,q)&=351+5c-(108+10c)s+(84+6c)(d_p+d_q+h_ph_q)
+             -(24+4c)(h_p+h_q).
+\end{split}
+\]
+That is, the total is \(H_c+\sum_{p\le e}M_c(p)+\sum_{q\le y}M_c(q)+\sum_{p\le e,q\le y}K_c(p,q)+\sum_{p\le e}K_c(p,p)\) with all these sums starting at 1. For \(2\le s\le4,\ 0\le c\le9\), each axis, rectangle row or column, and diagonal has nonincreasing prefix averages. Before \(s\) they decrease, then are constant after a possible jump: the axis jump is \(3+c\) against anterior average excess \((153+15c)(s-1)/2\); a rectangle jump, if positive, is \(24+4c\) against at least \((84+6c)/2\); the diagonal crosses down by \(36-2c\). For \(s=0,1\) the direct terms are positive (at \(s=0\) no late negative part is needed).
+
+Let \(A=\sum_{p=1}^E(M_c(p)+K_c(p,p))\), \(B=\sum_{q=1}^5M_c(q)\), \(C_*=\sum_{p=1}^E\sum_{q=1}^5K_c(p,q)\) for an upper bound \(E\ge e\). The total is at least \(H_c+(e/E)A+(y/5)B+(ey/(5E))C_*\). For \(E=5\), put \(x=4-s\); the four quantities are respectively
+\[
+\begin{split}
+&1482-6c+(192+18c)x,\\
+&1293-310c+(327+77c)x/2+(321+27c)x^2/2,\\
+&546-199c+(495+57c)x/2+(153+15c)x^2/2,\\
+&3399-579c+(-672+32c)x+(504+36c)x^2 .
+\end{split}
+\]
+At \(c=0\) this gives \(J\ge1482\). At \(c=6\) the bounds \(1446,-567,-648,-75\) give \(156\); the last uses integer \(x\ge0\), since its excess is \(240x(3x-2)\).
+
+If \(t=0=e\), the unchanged zero child must not inherit the extra \(v\)-cutoff. The direct corner/axis lower bound on \(J+9d_*\) is \(2763-363s\) plus the first \(y\) increments \(576-30s-234q\) for \(q\le s\) and \(606-264s\) for \(q>s\). When \(s\ge2\) their prefix average is nonincreasing (jump 30, earlier excess \(117(s-1)\)), so use the two endpoints of zero or five increments; the latter is \(345+894(4-s)+117(4-s)^2\). At \(s=1\) increments are positive; \(s=0\) needs no debt. The \(c=0\) terms similarly give \(J\ge1482\). This suffices for \(c=6\) by affinity.
+
+If \(e=0,t\ge1\), \(J\) is nondecreasing in \(t\): adding one \(X\) has marked increment at least \(15(X+1)-11(H+1)+3A_s\). For the \(16Z_0+5D_0\) part the weaker bound \(75(X+1)-39(H+1)+15A_s\) is already positive. For the two shifted parts at least one child is at hole zero or one; \(X\ge5\), and \(A_{s+1}\ge s+3\) if both children are included (then \(H+1=s+6\)), else \(A_{s+1}\ge s+1\) and \(H+1=s+5\). The lower bound is nonnegative. At \(t=1\) the empty-child-boundary value is \(3750-330s\); the increments are \(1290-111s\) at \(q=1\), \(408-57(s-2)-195(q-2)\) at \(2\le q\le s\), and \(969-252s\) beyond. Lower bound them using \(s=4\) to obtain \(2430\) at \(y=0\), and \(3276\) at \(y>0\) (the tail \(294,99,-96,-39\) has no negative prefix). Each late split has \(D_0(t',s',0,y')\ge-263\) on \(1\le t'\le s'\le5,y'\le6\): extending \(s'\) is nonincreasing by the cell formula, and at \(s'=5\) increments in \(t'\) are nonnegative for \(t'\ge2\); \(1\to2\) has corner gain 50, no loss in holes 1,2, and at most four losses of 8. At \(t'=1,s'=5\) the corner is 10 and column increments are \(-13,\ -32-12(q-2)\) for \(2\le q\le5\), and \(-60\) at 6. Thus even three late slots leave \(3276-9(263)=909\) for \(y>0\); at \(y=0\) they are nonnegative.
+
+### 3. Positive-hole branch: keep the same actual \(R\)-prefix throughout
+
+Put \(s=4\). With the cell quantities \(X,H,A_j,Z,D\) above, set \(d=H+1+12(i+1)+4X+15/2+3A_4\), \(u_i=\sum_{j=1}^i j,\ w_i=\sum_{j=1}^i j^2\). Combine the restored \(u\) slots, the shifted \(R\) half and the bare slots in
+\[
+P_i=(16-48i)Z+(8+3i)D+3(1-u_i)d+48u_i(X+H+1)
+    +51/2-45w_i/2.
+\]
+This follows by expanding the earlier true shift formula on \(i,t,s,p,q\), using \(Z=X(H+1)\) and the four hit counts. Let \(D^+\) denote \(D\) at \(i=0,t+1,s+1\), and
+\[
+H_{r'}(p,q)=\sum_{i=0}^{\min(r',p,q)}P_i(p,q)+3D^+(p+1,q+1),
+\quad B(j)=3D^+(j+1,0),\quad B_*=6D^+(0,0).
+\]
+The actual prefix sum is \(B_*+\sum_{p=0}^e B(p)+\sum_{q=0}^yB(q)+\sum_{p=0}^e\sum_{q=0}^y(1+[p=q])H_{r'}(p,q)\). This includes both new-origin orders. For the arithmetic, split each child range at \(i,t,4\); \(X,H\) are constant on each allowed rectangle and the integrand \(A+Bp+Cq\) is affine there. Its sum over \(I\times J\) is \(A|I||J|+B|J|\sum I+C|I|\sum J\), with extra diagonal \(A|I\cap J|+(B+C)\sum(I\cap J)\). Thus all displayed endpoints come from at most these fixed boundary sums, not a grid of cutoff pairs.
+
+For \(e=1\) the \(2\times2\) starting total is at least 5454 and each of at most five new columns is at least \(-96-219\); hence at least 3879. For \(e=2\), write \(M_l(j)=B(j)+\sum_{p=0}^lH_{r'}(p,j)\). At \(t=1\), \(M_1(2)\ge543,\ H_{r'}(2,2)\ge0\), and a later column costs at most \(315+159\), for a total at least 4644. For \(t\ge2\), the starting \(2\times2\) total is at least 8910, \(M_1(2)\ge1941\), the diagonal is nonnegative, and a later column costs at most \(315+1329\), giving at least 6216. For clarity, the column endpoint bounds by \(t=1,2,3,4\) for row 0 including \(B\) are \((-96,93,492,1320)\); separating the \(i=0,1\) contributions in row 1 gives \((-51,-30),(84,-303),(384,-411),(984,-99)\); the corresponding row 2 bounds for \(i=0,1,2\) are \((-159,258,0),(-132,-501,-348),(135,-642,-822),(702,-396,-1098)\). Optional positive layers are not counted in lower bounds.
+
+For \(e\ge3\), extend to \((5,b)\), where \(b=5\) or 6, without changing \(r'\). The net added mass is bounded above by
+\[
+2M_3(4)_++3M_3(5)_++2H_{r'}(4,4)_++3H_{r'}(4,5)_++3H_{r'}(5,5)_+ .
+\]
+The weights are the maximum numbers of actual added entries in those components, including the same-hole diagonals. The fixed affine sums give:
+\[
+\begin{array}{c|c|rrrrr|r}
+t&r'&M_3(4)&M_3(5)&H(4,4)&H(4,5)&H(5,5)&\text{loss at most}\\\hline
+1&\text{all}&-51&-84&-261&-333&-189&0\\
+2&\text{all}&-339&-96&-498&-486&-174&0\\
+3&0,1&897&1350&-531&-474&-234&5844\\
+3&2,3&-2949&-1278&-2070&-1680&-540&0\\
+4&0,1&5553&3426&567&138&45&23067\\
+4&2,3,4&1809&861&-2241&-1989&6&6219 .
+\end{array}
+\]
+At \((5,5)\) the \(R\)-layer totals for the four \(t\)'s are \((2592,5952),(11154,-7464,-156),(32406,-11640,-14508,-1518),(66348,-6576,-20040,-11136,48)\). At \((5,6)\) they are \((1395,6543),(10194,-8991,24),(33048,-14130,-16764,-1146),(69957,-8874,-23472,-12681,1026)\). Take only the actual prefixes and subtract the corresponding row loss. The separate lower bounds in row order are \(2592,3534,14922,4740,36705,22377\) for \(b=5\), and \(1395,1203,13074,1008,38016,18711\) for \(b=6\). In particular the entire positive-hole D9 branch gives \(2592\). Independent negative layers from different windows must not be charged together.
+
+### 4. Transfer and separate boundary results
+
+The four native references are precisely cid498/r1,r2,r4,r5 (flat 1552,1553,1555,1556), not the other cid498 keys. Fix \(R=4\); \(T,S=(5,6)\) for r1/r2 and \((6,5)\) for r4/r5. The true \(ub,TR,ST,ES,YS\) are all inverses of each actual reference. Under the source's common minority obligation all are negative, so the single fixed positive price contradicts it. The head is the true canonical ideal. No exterior point can be below any of its five-antichain labels; true width five forces it above one of them and hence above \(a\). There is no additional child-successor assumption. The complete original-source receipt, aliases and old bank hashes are unchanged. The 189 cutoff inputs / 1203 calls / 936 distinct inputs are unnecessary **for this fixed price**. The separately proved sharp price interval and its finite endpoints, and the independent four-head route and its sharp exterior-bound addendum, remain as separate evidence with their own hypotheses.
+
+The first-hole proof also allows \(v_0\le3\) when \(e\le3\): use \(E=3,c=9\); for \(s\le3\) the corresponding \(A,C_*\) are \(261+360w+282w(w-1)\), \(144+552w+690w(w-1)\) with \(w=3-s\), and for \(s=4\) they are \(459,720\). Thus \(J+9d_*\ge1428-1245=183\), with the two \(e=0\) boundaries covered above. This is a separate degree relaxation (for example, \(v\) at most ten and one actual child degree at most seven with the other original caps); the positive-hole branch still has \(v_0=0\). Independently, in the positive-hole branch each child may have degree at most ten with combined budget 19, keeping the other caps, since each has four intrinsic head misses and \(e+y\le11\), hence \(e\le5,y\le6\). The lower bound \(1008\) is attained by the true tail \((11,523,1547,3647,7807,16127)\); replacing only \(16127\) by \(15999\) produces \(-3804\) when both children may have degree ten. These are boundary results about the price, not additional original keys or counterexamples to balance.
