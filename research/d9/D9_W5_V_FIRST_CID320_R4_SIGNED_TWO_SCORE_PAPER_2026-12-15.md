@@ -318,3 +318,65 @@ The complete tail \((167,679,1727,3775,7871,16127,32511)\) on this head has true
 If \(O\not\subseteq U(r)\), fix one real exterior-minimal \(X\) not awaiting \(r\) for all words. It awaits \(v\) and is incomparable to \(r,f,t\). With the full \(X\)-deleted exterior word fixed, there are at most seven true insertions. In a negative shape \(V=3\) forces \(X\) at least third, and \(f\) must be first on \(E_0\): an earlier actual exterior misses \(v,s\) and so would have to wait for \(f\). Thus only one bad \(f\) recovery per \(E\), at worst \(-91\). The first \(X\) insertion is legal and gives \(h_v=0,\ h_r,h_f\ge1\); \(f\) can be on either side of \(X\). If \(h_t=0\) their two contributions are at least \(168+183\) and \(146\); if \(h_t\ge1\) they give at least \(189+329\). All remaining \(f\) restorations have \(V=0\) and are nonnegative. Hence the same physical \(X\)-deleted group is paid by \(497-5\cdot91>0\). This proves the alternative \(Y(P)>0\). The selector never chooses a price separately by a conditional word, and is not needed for the two-source acceptance below.
 
 **Exact W4 source.** Phase 0/mode 0, single alias each: ord1207/cid322/r3, reference \(012354678\), original colex \([[6,1],[7,2],[9,2]]\), old \(D+2Y\); ord1208/cid322/r4, reference \(012354687\), original colex \([[7,3],[15,1]]\), old \(3\delta(Wr)+\delta(ft)\). Their normalized tails on \((0,0,1,1,7,3,7)\) are \((23,119)\) and \((119,23)\). The frozen native 085 packet is SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`. Exact numeric tag / grouped raw U / original colex-explicit SHA-256: `0a34c86b798cf2914128ac33430c601db8c6744fe16f98e5e2a1b721345d8de9` / `79cfe92168a8b04acf0a694b8bcc6f2678cdbb0d4e41412c549ceaa8dc54d253` / `56632c2f2b7c51785e89dbe4ea5f53e21f7cbe2d25edaaa7fe4fe3dd96f0e72e`. Only these two W4 obligations use the new paper price; neither former literal score is claimed positive. The old low-head 24 substitutions and historical V311/V312 are not proof inputs here, so there is no live finite obligation to retire for these unclassified sources.
+
+## Actual 55 ord1190: the same legal alternate price is now paper
+
+Fix only W4 phase-0/mode-0 cid318/r4, ord1190, physical head \((0,0,1,1,3,7,7,39,55)\) on \((a,b,u,v,W,r,s,f,t)\), literal `012354678`. Use the **same** legal alternate \(G=2\delta(Wr)+\delta(sW)+\delta(fs)\) as in the previous exact W4 receipt, not the original five-term colex price. The original complete ideal, true first-exterior restriction, and real bounds from the previous 55 proof remain. The following strictly positive score on every complete genuine exterior word replaces the previous 209+335+120 local evaluations and 30+7 cumulative signs. It uses no \(b\)-minority assumption in its sign argument.
+
+### Normalize the three late insertions, preserving the true shared cutoff
+
+Write \(T(j)=j(j+1)/2,\ H(x,y)=\sum_{i=1}^y\min(x,i)\), and \(l=\min(x,y)\). For legal late \(W,s,f\) lengths \(x,y,z>0\) after \(r\), with the \(W\) window truly cut by \(t\), let \(V_e(x,y,z)=e\cdot\Phi(x,y,z)\) from the previous proof. Equivalently its first term for \(e=(n,p,q,d)\) is \(n(-N-3M_{Ws}+3M_{fs})\), since \(M_{Ws}+M_{sW}=N\), and the last three are \(p(2(yz+\min(y,z))+3H(z,y))-q(xz+\min(x,z))+dz\). All include the real tied orders. The same physical-prefix vectors are
+\[
+  a_0=(8,18,11,116),\quad b_0=(3,5,3,25),\quad c_0=(5,14,5,53).
+\]
+For these let \(Z_e=7,8,6\) respectively, and \(D_e(x,y)=V_e(x,y,Z_e)/Z_e\). On \(x\le Z_e-2,\ y\le Z_e-1,\ z\le Z_e\), all positive integers, the claimed reduction is \(V_e(x,y,z)\ge zD_e(x,y)\), with \(D_e\) decreasing in \(x\).
+
+Indeed with the fixed actual \(f\)-gap \(j\), let \(X=x+[j\le x],Y=y+[j\le y]\). Its true increment is
+\[
+ \Delta_j=-n(XY+\min(X,Y))-3nH(X,Y)
+ +3n\{X(Y-j)_++(\min(X,Y)-j)_+\}
+ +p(2Y+3(Y-j)_+)-qX+d .
+\]
+In each of the three blocks cut at \(\min(x,y),\max(x,y)\) it is nonincreasing. For \(z\ge M=\max(x,y)\) the sum is \(Az+C\), where
+\[
+\begin{aligned}
+ A&=-n(xy+l+3H(x,y))+2py-qx+d,\\
+ C&=n[-2(xy+l)-6H(x,y)+3xT(y)+3l(y+1)]+p(2y+3T(y))-qx .
+\end{aligned}
+\]
+Here \(C>0\): if \(x\ge y\) the first bracket is \(x(3T(y)-2y)-2y\); if \(x\le y\) it contributes \(nx(3T(y)-5y+3x-2)\). In the first case \(y\ge2\) makes the coefficient of \(x\), after the \(-qx\), positive; at \(y=1\) the only negative slope is \(-3x\) for \(a_0\), and \(x\le5\) gives \(C\ge59\). In the second case the bracket is nonnegative except at \(x=y=1\), where \(5p-n-q>0\). Thus the tail norm \(V_e/z=A+C/z\) decreases. If \(x\ge y\), each middle increment is \(A-ny-q<A\), so its left endpoint normalized value is no smaller than the one at \(M\). If \(x<y\), the middle block's mean extra over \(A\) is \(K=-4nx+2p+\tfrac32(nx+p)(y-x+1)\); the normalized endpoint inequality follows from
+\[
+ C-yK=nx(-y+3x-2+\tfrac32xy)+\tfrac32pxy-qx>0.
+\]
+The first block starts at zero; concavity within each block and the two endpoint inequalities give the normalized lower bound on every real \(z\). Finally the \(x\)-difference at \(Z_e\), for \(x\ge y\), is \(ny(\tfrac32y-\tfrac12-Z_e)-q(Z_e+1)\); for \(x<y\) add \(n[-Z_e(1+3(y-x))-3y+1+6x]\). The first expression is negative on the applicable \(x\ge y\) range. In the other range the added factor is at most \(-4Z_e+3y-5\), which also absorbs the possible positive upper value 15 of the first expression at \(b_0,y=7\). Hence the relaxed common \(W\) cutoff is monotone in the required direction.
+
+### Separate true branches
+
+**Late \(r\).** If \(W\) is forced early the score is positive wordwise; if \(s\) alone is forced early, the same actual \(W\)-deleted word has at least two early slots, one giving the \(sW\) inverse, paying at most six losses (early contributions at least 2 and 5). Otherwise the real first exterior waits for \(v\) by the four-antichain \(\{v,W,s,f\}\); it cannot wait for late \(r\) or its true successor \(f\). Use the preceding \(b\)-deleted early mean \(A\ge14/5\) and the nonnegative excess over the first early \(s\)-position. The fivefold lower vector is \(c_0\). By the normalized and \(x\)-monotonic bounds, its positivity reduces to \(V_{c_0}(4,y,6)=186+20(y-1)+12\binom{y-1}{2}\) on \(1\le y\le4\), and 408 at \(y=5\).
+
+**Early \(r\), truly late \(v\).** With the actual \(v\) position fixed, one of the initial remaining lengths \(W_0,S_0,F_0\) is 1, from the real first-exterior four-antichain, and late \(v\) does not insert a split before that genuine cutoff. The true \(t\)-window can reach eight after the \(v\) split. If \(W_0=1\), use \(V_{b_0}(1,y,8)=155+27(y-1)+24\binom{y-1}{2}>0\). If \(F_0=1\), \(z\le2\); for \(x\ge2,z\le y\le x\) the two lower polynomials at \(z=1,2\) are \(36+(6x+10)(y-1)-9\binom{y-1}{2}\) and \(59+3x+(12x+2)(y-2)-18\binom{y-2}{2}\). Their concavity reduces to \(y=z,x\); both endpoints are positive, and beyond \(y=x\) the slope is \(z(22-3x)>0\). The remaining \(y=1,z=2\) has lower bound \(53-6x\ge17\). If \(S_0=1\), the first actual \(t\)-position has \(y=2\), later ones \(y=1\). The rescaled normalized lower sequence is \(182\) followed by \(203-48\min(i,6)\) for \(2\le i\le8\). Every nonempty initial sum is positive: it switches sign once and the full eighth sum is 67. The actual \(f\)-length multipliers \(F_0+[i\le F_0]\) are positive and nonincreasing, so Abel summation preserves strict positivity for each genuine initial segment.
+
+**Early \(r,v\).** Let \(s=h_s+1\le5,\ f=h_f+1\le6,\ n=h_t+1\le7\). Use \(x_i=\min(i,5),y_i=s+[i\le s]\) simultaneously across both physical restoration types, preserving the common \(W\)-cutoff. Set
+\[
+ A_i=8V_{a_0}(x_i,y_i,7),\quad B_i=7V_{b_0}(x_i+1,y_i+1,8),\quad
+ C_i=A_i+B_i,\quad B_*=7V_{b_0}(1,s+2,8).
+\]
+The same actual position \(i\) has genuine \(i+1\) after \(v\) in the second restore, up to eight without an eighth unsplit outer position. One extra first position \(t\prec v\) gives \(B_*\). Thus the rescaled complete signed sum has lower bound
+\[
+ (f+2)B_*+fS_n+J_n+S_{\min(f,n)},\qquad S_n=\sum_{i\le n}C_i,\ J_n=\sum_{i\le n}B_i .
+\]
+Inside the two blocks \(i\le s\), \(i>s\), the columns \(C_i,C_i+B_i,3C_i+B_i\) are decreasing by \(x\)-monotonicity. Across the switch they can pass positive to negative only: at \(s=1,2\) their last pre-switch values are positive (\(A_s>0,\ A_s+2B_s\ge2020\)); at \(s=3,4,5\), both \(C_{s+1}\) and \(B_{s+1}\) are negative, namely \((-1817,-2905),(-5401,-4249),(-7279,-5215)\). Thus the initial sums are bounded by their two edges, zero and the full seven positions.
+
+For explicit coefficient verification, sum (not interpolate) the piecewise affine/quadratic gap expressions using \(\sum_{i\le s}i=T(s)\), \(\sum_{i\le s}i^2=s(s+1)(2s+1)/6\), and \(\sum_{i>s}x_i=25-T(s)\). This gives \(\sum_{i\le7}A_i=27872-1800s-936s^2+288s^3\), \(J_7=-805-5229s-441s^2+105s^3\), \(C_1=6427+\tfrac{1563}{2}s+\tfrac{855}{2}s^2\), \(B_*=1274+273s+84s^2\). With \(d=s-1\) the three bearing endpoints are
+\[
+\begin{aligned}
+ S_7 &=19054-8409d+1962\binom d2+2358\binom d3,\\
+ 3B_*+C_1+S_7+J_7 &=25213-10587d+3699\binom d2+2988\binom d3,\\
+ 5B_*+3S_7+J_7 &=58947-28419d+7104\binom d2+7704\binom d3 .
+\end{aligned}
+\]
+Each has increasing first integer differences on \(0\le d\le4\) and its minimum at \(d=3\), respectively \(2071,7537,2706>0\). Each nonempty \(S_n\) is positive since its first term and its full endpoint are. At \(n=0\) the offsets of the last two expressions give positive values, so the corresponding cumulative inequalities hold for every real \(n\). When \(f=1,2\), \(S_{\min(f,n)}\ge C_1\) because \(n\ge1\) and \(C_2>0\) (\(4919\) at \(s=1\) and \(4706-1662s+555s^2>0\) at \(s\ge2\)), and the proof uses the second endpoint. When \(f\ge3\) drop that positive last sum and use the third. This completes the actual early carrier, not an extrapolation beyond it.
+
+Thus \(G_E>0\) on the entire true 55 source domain: no prior 664 local-value or 37 cumulative check is load-bearing. For a boundary only, a **different** 119 head with complete exterior masks \((47,559,1583,3631,7743,16127)\) gives true width four, incomparability degrees \((1,3,3,7,9,3,9,9,8,4,4,4,4,3,1)\), \(Z=26514,\ N(ba)=7999,\ (Y,G)=(3720,-1620)\), where \(Y=\delta(Wr)+\delta(sW)\). Hence \(4G+Y=-2760\) on that whole law; this does not enter the 55 proof or approve an alternative cross-head finite price.
+
+**Exact W4 receipt.** The single source and its prior **F** are unchanged from the [formal original 55 intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1932deb6a20a8f303a4286ea24bfbd304a1dd832/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1405-L1414) and the old proof above: original colex `[[6,1],[7,4],[9,5],[13,4],[16,3]]`, tagged/raw/colex digests `e25053b4e2544acc17349a42304835383549c382ae96c74c9d2054df3f72e606` / `79a79465ce7ecbcffeaab19533ef38a3b9e75ef4ac40eec38c7269dece1957ea` / `ecd04e4f0a4c911d7e81c4b9ab63442540b92dc29042c8a83b8dd419a4c3146f`. One F→P on a fixed legal alternate, with no change to either neighboring 55 alias, another head's proof, W5, or the original five-term price status.
