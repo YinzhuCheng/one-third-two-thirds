@@ -1504,7 +1504,7 @@ In these true width-three models \(F(4,2,1)=20,F(3,2,1)=14\), and \(h_{\rm eff}=
 
 ## 46. Real two-pivot windows: what true exterior moments decide
 
-These are two separate original-law statements. In both, count at a fixed complete true exterior word first, then sum **counts** over the genuine exterior words. Averaging each conditional comparison probability equally would in general produce the wrong law.
+The window statements below are separate original-law results. In each, count at a fixed complete true exterior word first, then sum **counts** over the genuine exterior words. Averaging each conditional comparison probability equally would in general produce the wrong law.
 
 ### Strictly nested releases and a shared upper window: an exact insider selector
 
@@ -1547,3 +1547,28 @@ Use the complete zero-based physical roster \((D_1,D_2,D_3,D_4,I_1,I_2,P,Q,x_1,\
 \end{split}
 \]
 Both are connected true width-four D9 models. **All** actual core/exterior incidence is identical. Both pivots truly wait for the four \(D_i\); \(Q<x_1\), and \(P\) is incomparable to every retained chain label. For \(P\prec x_1\) the counts are \(a=6,b=c=0\), hence \(Z_E=h^2+7h,\ N_E=h^2+h\). The genuine exterior-word histograms at \(h=1,2,3\) are \((20,16,6),(30,20,10)\), giving \((\#E,\sum h,\sum h^2)=(42,70,138),(60,100,200)\). All individual/overlap first moments agree since \(\mu=5/3\) in both. Nevertheless the actual complete \((Z,N(P\prec x_1))\) are \((628,208),(900,300)\); the same pair is below the threshold at \(52/157\) in the first, and exactly \(1/3\) in the second. This refutes selecting or rejecting **that comparison** from the first moment alone, not balanced-pair existence. None of these window results adds catalogue keys.
+
+### Non-nested, co-directed true windows: the second overlap moment is necessary for this comparison
+
+Let \(P\parallel Q\), fix a complete actual bottom word \(E\) after deleting both, and let their permitted integer hole intervals be \(I_P=[a,c]\), \(I_Q=[b,d]\), with \(a\le b\le c\le d\). Write \(m=|I_P|,\ n=|I_Q|,\ k=|I_P\cap I_Q|\). A pair of distinct holes permits exactly one order of \(P,Q\), and each common hole permits both. For \(Q\prec P\), both chosen holes must belong to the overlap, and each weakly ordered pair of overlap holes contributes exactly once, including the designated order when the holes coincide. Thus
+\[
+ Z_E=mn+k,\qquad N_E(Q\prec P)=\binom{k+1}{2},\qquad
+ \Pr(Q\prec P)=\frac{\mathbb E k^2+\mathbb E k}{2(\mathbb E mn+\mathbb E k)}.
+\]
+Here \(\mathbb E\) is uniform over the legal bottom words, not an unweighted average of the original conditional probabilities: each bottom word's original mass is proportional to \(Z_E\). In particular the lower-third test is \(3\mathbb E k^2+\mathbb E k\ge 2\mathbb E mn\).
+
+The following genuine examples cross that endpoint even with \(\mathbb E m,\mathbb E n,\mathbb E k,\mathbb E mn\) all unchanged. Take a seven-point chain \(x_1<\cdots<x_7\) and four mutually incomparable labels \(P,Q,z,w\). Read a window \([l,u]\) here as allowing exactly \(l,\ldots,u\) chain labels before that point in the chain-only projection. In both models \(P\) has \([0,5]\) and \(Q\) has \([1,7]\). In A, \(z,w\) have \([0,1],[1,3]\), respectively; in B they have \([0,3],[0,5]\). Equivalently the complete zero-based predecessor masks on the roster \((x_1,\ldots,x_7,P,Q,z,w)\) are
+\[
+\begin{split}
+ \mathrm{A}:&\ (0,513,515,1543,1551,1695,1727,0,1,0,1),\\
+ \mathrm{B}:&\ (0,1,3,519,527,1695,1727,0,1,0,0).
+\end{split}
+\]
+A has exact width four: \(P,Q,z,w\) form an antichain, and \(x_1<Q,\ z<x_2<\cdots<x_7,\ \{P\},\ \{w\}\) give a four-chain cover. B has exact width five: \(x_2,P,Q,z,w\) form an antichain and the retained chain plus four singletons give a cover. Every label has a true comparable neighbour in each model, and \(Q\) has just one, so the maximum degree is exactly nine.
+
+| Model | Actual bottom-word frequencies of \((m,n,k)\) | \(\mathbb E k^2\) | Complete \((Z,N(Q\prec P))\) |
+| --- | --- | ---: | ---: |
+| A | \((8,8,6)\times3,\ (8,9,7)\times4\) | \(304/7\) | \((526,175)\) |
+| B | \((8,7,5)\times2,\ (8,8,6)\times8,\ (8,9,7)\times18\) | \(305/7\) | \((2104,702)\) |
+
+Indeed, in each bottom word \(P\) has eight holes before \(x_6\), because both \(z,w\) precede \(x_6\). If \(j\) of those labels occur before \(x_1\), then \(Q\)'s lower endpoint is \(1+j\), giving \(n=9-j,\ k=7-j\). The histograms count the assignments of actual \(z,w\) chain holes, with both orders when the holes coincide. The four common moments are \((8,60/7,46/7,480/7)\). The original probabilities satisfy \(175/526<1/3<702/2104\). This is a counterexample to a criterion for **this one fixed comparison** based on those four moments alone, not to existence of a balanced pair. No native D9 key or proof grade changes.
