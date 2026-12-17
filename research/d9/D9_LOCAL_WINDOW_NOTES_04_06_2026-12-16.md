@@ -2248,3 +2248,110 @@ Thus \(P/y_2\) and \(P/c\) approach the two ordinary boundaries; the other five 
 \end{split}
 \]
 By contrast the fixed \(y_1/c\) comparison works uniformly: \(D(c)=A\) puts \(c\) among the remaining anchors in every group; its mean rank is \((\ell+1)/2\), since the remaining anchors are an antichain with equal original order weights in that group. Multiplying the two bounds on \(W_e/W\) gives \([3/7,1/2]\) for this same named pair in each group and hence globally. This is a countercontrol to a narrower candidate table, not to the wide-list theorem or to the conjecture. Both the interleaving calculation and the complete finite examples were independently checked.
+
+#### Two chained anchors and the one additional \(P\)-incomparable label
+
+Use only \(\nu(P)\le9\), with no right-window bound on \(Q,d,g\). Let \(P,Q,d,g\) be pairwise truly incomparable except \(d<Q,g\), with complete strict relations
+\[
+ A=D(P)=D(d)=D(g)\setminus\{d\},\qquad
+ D(Q)=A\sqcup\{k_1<k_2\}\sqcup\{d\},\qquad
+ U(d)\setminus\{Q,g\}\subseteq U(P).
+\]
+The last inclusion also gives \(U(Q),U(g)\subseteq U(P)\). The three marks \(y_1<y_2<y_3\) are genuinely incomparable with all four, true after all \(A\) and before all \(U(P)\); \(y_1\parallel k_1,k_2\) and \(k_1,k_2<y_2\). Take one more distinct label \(h\parallel P\), with no imposed order relative to the marks or to \(A,K\). The nine named incomparables (the other three core points, both anchors, the three marks, and \(h\)) exhaust \(P\)'s allowance. All remaining points therefore lie in \(A\) or \(U(P)\). In particular \(h\parallel Q,d,g\) by their complete \(D\)'s and the true \(U\)-inclusions, and \(h<k_i\) is impossible since it would give \(h<Q\). Neither a preceding mediator nor \(A<K\) is assumed.
+
+Set \(\epsilon=1/1000\), \(l=1/3+\epsilon,\ u=2/3-\epsilon\). The following list of **seven fixed comparisons** contains one in \([l,u]\) under the complete original law:
+\[
+ (P,y_2),\quad(P,y_1),\quad(P,k_2),\quad(y_1,k_2),\quad
+ (h,y_2),\quad(y_1,h),\quad(P,h).
+\]
+Only a comparison actually in that probability interval is chosen, so the list is also valid when some listed names are truly comparable.
+
+**True window data and the three swaps.** Write
+\[
+ p=\Pr(P\prec y_2),\quad p_1=\Pr(P\prec y_1),\quad
+ R_k=\Pr(P\prec k_2),\quad Z=\Pr(y_1\prec k_2),\quad
+ H=\Pr(h\prec y_2),\ X=\Pr(y_1\prec h),\ R_h=\Pr(P\prec h).
+\]
+Freeze the actual word with \(P,Q,d,g\) removed and use its genuine lower and upper ends, then its exact completion weight \(W\). Let \(\ell\) count the anchors after the last point of \(A\). The real common \(P\)-window has \(m=\ell+4+[h\text{ lies in that window}]\) holes; \(j=\ell+2+[h\text{ lies in it before }y_2]\) of them precede \(y_2\). The virtual \(Q\)-window starts at the same base end before its anchor restriction; its actual part removes the initial columns through its genuine release. For a common \(Q\)-column \(v\) and common \(g\), put \(C_v=v(2m+3-v)/2\). Its weight is \((m+3)C_v\). The original numerator for \(P\) before the mark whose base count is \(s\) is
+\[
+ \begin{cases}
+ (s+2)C_v+v(2s+3-v)/2,&v\le s,\\
+ s(C_v+m+2),&v>s.
+ \end{cases}
+\]
+For \(Q\) common and each fixed right \(g\)-slot use weight \((m+2)v\) and counts \(v(s+2)\) or \(s(v+1)\) respectively. When \(Q\) is right, all three true right channels have original \(P\)-fraction \(s/m\), with their actual nonnegative right-slot multiplicities. These formulas restore the \(d<Q,g\) positions and keep both actual orders where the two unrelated names share a right hole. In the two common channels, removal of a column at or before \(j\) removes an early fraction at least \(j/m\). Thus \(3/8\le p\le j/m\le5/7\) by the exact column fractions: if \(\ell=0\), the uncut ratio is at least \(2/5\); when \(\ell>0\) the allowed \(m,j\) fall in the common-column bounds below. The proof also uses the common lower bounds \(35/81\) for the relevant \(\ell=1\) point groups, \(88/175\) for \(\ell=2\) groups; their minimal ratios come from the appropriate late common columns \(m=6,s=3\) and \(m=7,s=4\). When a named point reliably precedes \(y_2\) in the retained word, its \(P\)-fraction is at most \(p-1/10\le43/70\) if it is in the \(P\)-window, since restoring \(P\) last has at most ten real slots and at least one true slot between the two marks. A target before the window has \(P\)-fraction zero. On a word in which \(h\) lies within the window, some \(P\)-slot precedes it, supplying at least \(1/10\).
+
+Here is how the actual \(P,y_1\) exchange changes in the three cases.
+- For \(h<y_1\), necessarily \(h\parallel K\). Before the last \(A\) use the two genuine orders of \(P,y_1\) inside \(P\prec y_2\). If \(h\) is in the early window use the three genuine orders of \(P,h,y_1\) with \(h<y_1\), keeping the other positions unchanged. This gives the exact identity \(2p_1=p+R_h\). No arbitrary cutoff weight is averaged.
+- If \(h\parallel y_1\), the true \(P,y_1\) transposition works inside \(P\prec y_2\). Thus \(R_k=\Pr(y_1\prec k_2,\ P\prec y_2)\), with the actual original joint event. Also on an early retained word with \(h\) after \(k_2\), \(R_h=\Pr(y_1\prec h,\ P\prec y_2)\) on that word.
+- For \(y_1<h\), use the ordinary transposition inside \(P\prec y_2\) when \(h\) is late there. On early words \(P\prec h\) is the true exchange domain, not all \(P\prec y_2\). If \(h\parallel K\) and \(h\) is early, complete the three genuine orders of \(P,y_1,h\) with \(y_1<h\) within \(P\prec y_2\); two have \(P\prec h\). As \(p\le5/7\), this yields \(5H+9R_h\le 5H+(30/7)H+9(1-H)\le65/7\). The exchange domains are needed: relabelling \(P,y_1\) without retaining the real \(h\)-restriction is not a bijection.
+
+For use below, in the *two-anchor window without an active early \(h\)*, if restoring \(y_1\) before \(k_2\) uses \(\ell\) equal early true configurations, there is one last \(y_1\)-configuration of \(P\prec y_2\) numerator \(P_l\). The early numerator \(P_e\) obeys \(P_e\le P_l\le4P_e/3\): the last one gains only one earliest common \(Q\)-column, and its early numerator is at most each of the next three genuine columns, by the formulas above. The right channels do not change. Hence \(R_k/p\ge3\ell/(3\ell+4)\) wherever the actual exchange applies to this geometry. Using \(p\le( \ell+2)/(\ell+4)\) without that additional early hole gives \(R_k\ge(12/5)(p-1/2)\). In the analogous count of all words \(W_e\le W_l\le4W_e/3\). These statements compare true early/late original sums, not nominal column lengths.
+
+**Case \(h<y_1\).** If \(p\) is high and \(R_h\ge3\epsilon\), the identity puts \(p_1\) above \(l\), and its upper bound is \(43/70\). Otherwise the total original weight of true words with an active \(h\) before \(y_1\) is at most \(30\epsilon\). On their complement use the previous two-anchor affine bound. Dropping its possible positive demand on the exceptional weight loses at most \((12/5)(3/14)\,30\epsilon\), since \(p\le5/7\). Thus \(R_k>(12/5)(p-1/2)-(12/5)(3/14)\,30\epsilon>l\) for \(p>u\), and \(R_k\le43/70\). When \(p\le u\), its lower bound already suffices.
+
+**Case \(h\parallel y_1,\ h\parallel k_2\).** This includes \(k_1<h\). On active early words, group the legitimate \(y_1,h\) layouts by the actual \(k_2\)-position. Consecutive groups differ by one deleted initial \(Q\)-column. If their weights are \(W_0=W_1+a,\ W_1=W_2+b\), then \(0\le a,b\le W_2/3\) from the last group's three surviving columns. For \(\ell=1\) the total/Z multiplicities are \((2,2,2)/(0,1,2)\), giving \(Z\ge5/12\). For \(\ell=2\) with \(h\parallel K\) they are \((2,4,6)/(0,2,6)\), giving \(13/22\); if \(k_1<h\), they are \((2,3,3)/(0,2,3)\), giving \(17/31\). For the potentially high \(\ell=2,m=7,j=5\) geometry the three common/common \((W,P_2)\) columns grouped this way are \((1450,1022),(1240,860),(980,660)\); for common \(Q\) and one right \(g\)-slot they are \((225,159),(198,138),(162,110)\). The stated multiplicities give \(p<7/10\) in the two common channels. In the right-\(Q\) channels \(p=5/7\) and \(Z\ge5/8\), with their true tail weights. With no active early \(h\) use the preceding two-anchor weights (\(Z\ge3\ell/(3\ell+4)\) for the early configurations). These bounds imply \(Z\ge(21/4)(p-3/5)\), so high \(p\) gives \(Z>l\). If \(Z\le u\), choose \((y_1,k_2)\).
+
+The same high-\(Z\) test used below is as follows. Where the actual exchange gives \(R_k=\Pr(y_1\prec k_2,\ P\prec y_2)\), the original \(Z\)-fraction is at most \(2/3\), and at most \(1/2\) on \(\ell\le1\). So \(Z>u\) makes the weight of those lower-\(\ell\) words less than \(6\epsilon\), and their \(Z\)-contribution less than \(3\epsilon\). The early \(P\)-rates of \(88/175\) and \(35/81\) on the two corresponding \(Z\)-groups (no \(Z\) event when \(\ell=0\)) give
+\[
+ R_k\ge(88/175)Z-3\epsilon(88/175-35/81)>l.
+\]
+The true upper bound \(43/70\) then lets \((P,k_2)\) replace an overlarge \(Z\). The same argument works if the subgroup bound on \(R_k\) is given by these numerator ratios instead of equality of the joint event on the whole poset.
+
+**Case \(h\parallel y_1,\ k_2<h\).** For active early \(h\), the \(\ell\) early \(y_1\) positions are followed by two late positions of identical weights \(W_l,P_l\). The same \(W_l\le4W_e/3\) and \(P_l\ge P_e\) give \(3\ell/(3\ell+8)\le Z\le\ell/(\ell+2)\) there. With later \(h\) use \(3\ell/(3\ell+4)\le Z\le2/3\). If a true early \(h\) precedes the end of \(A\), then \(\ell=0,\ p=1/2,\ X=R_h=Z=0\). On the remaining early \(h\) groups, the true exchange gives \(X=1-W_l/W,\ R_h=p-P_l/W\). Here \(W/W_l\ge2+3\ell/4\), \(P_l/W_l\le j/m\le2/5+1/5+3\ell/40\), and \(P_l/W\ge p/(\ell+2)\). For late \(h\), \(X=1,\ R_h\ge p\). Applying the inequalities before recombining by original weights gives
+\[
+ \begin{gathered}
+ Z\ge(15/4)(p-3/5)+(7/20)(1-H),\qquad Z\le2/3-H/6,\\
+ p\le1/2+(3/7)X,\qquad
+ p-1/2+(2/5)X\le R_h\le(15/28)H+(1-H).
+ \end{gathered}
+\]
+For the first line use the three possible \(\ell\)'s and \(p\le j/m\); for the lower \(R_h\) bound use \(j/m-2/5\le (W/W_l)/10\). A high \(p\) with low \(H\) gives \(Z>l\); use \(Z\) if it is tight or the common high-\(Z\) test if it exceeds \(u\). Tight \(H\) itself suffices. For high \(H\), high \(p\) excludes low \(X\). If \(X\) is high, \(R_h\) exceeds \(13/30-7\epsilon/5\); if \(R_h\) too is high, \(1-H>11/39-(28/13)\epsilon\), and the first line gives a tight \(Z\). This is one global selection after weighting all the original words.
+
+**Case \(y_1<h\): five-channel calculation and the necessary adjacent match.** It is useful to retain the following reproducible small geometry, rather than conditioning on arbitrary equal-weight windows. For the actual suffix after the last \(A\), let \(K'\) be empty, \(k_2\), or \(k_1,k_2\) according to \(\ell=0,1,2\). Delete the four core points and \(y_1\). For early \(h\) the common-window skeleton is an actual interleaving of \(K'\) with \(h\), followed by \(y_2,y_3\); insert \(y_1\) in every genuine position before \(h\) and after the last \(A\). For late \(h\) the corresponding skeleton is \(K',y_2,h,y_3\), \(K',y_2,y_3,h\), or \(K',y_2,y_3\) if \(h\) is outside the \(P\)-window. Restore \(y_1\) before \(y_2\). If \(h\parallel k_2\) its inner order is not fixed until the actual skeletons are counted.
+
+The five coordinates below mean \(Q,g\) common/common, common/right, right/common, right/right with \(d\) common, and right/right with \(d\) right. Their original multiplicities, with \(t,r,w\) the true right lengths of \(Q,g,d\), are
+\[
+ 1,\quad r,\quad t,\quad tr+\min(t,r),\quad
+ J=\sum_{i=1}^t\sum_{j=1}^r(1+[i=j])\min(i,j,w).
+\]
+Here \(d<Q,g\) gives the last term, including the two true \(Q,g\)-orders in their common right slot; no cap is put on \(t,r,w\). The common-column formulas above compute each coordinate for \(P_2=N(P\prec y_2)\), \(K_2=N(P\prec k_2)\), \(H_P=N(P\prec h)\) and total \(W\). In each of the last three channels an actual target in the \(P\)-window with \(s\) preceding base holes has fraction \(s/m\); a target outside it has fraction 0 or 1 according to its genuine side. When computing the grouped signed expressions \(H_0W\) means the total weight of retained words with \(h\prec y_2\), so \(H_0\) is 0 or 1 on each displayed group.
+
+For \(H_0=1\) the minima by coordinate over the possible retained \(h\)-positions, at each \(\ell\), of \(18W+9K_2-30P_2\) are \((0,0,0,0,0),(561,93,84,21,3),(540,72,0,0,0)\). For \(H_0=0\) the corresponding coordinate minima of \(82W+45K_2-150P_2\) are \((1960,420,420,140,28),(6252,1184,1155,330,55),(8640,1428,1008,252,36)\). In the late \(h\) groups one also has \(6W+5K_2-12P_2\ge0\) coordinatewise. These calculations give
+\[
+ R_k\ge(10/3)(p-2/3)+2/5-(8/45)H
+\]
+and the direct two-anchor lower bound when \(H=0\).
+
+The necessary lower bound \(R_h\ge3/8\) is **not** applied to an isolated early skeleton. For a real early \(h\) that is incomparable with the anchors, sum the actual possible adjacent orders of \(h\) with \(K'\). In the \(\ell=1\) case \(h,k_2\) and \(k_2,h\) have first-coordinate values of \(8H_P-3W\) equal to \(-430,1545\); their other coordinates also sum positively. At \(\ell=2\) the three possible orders of the chain with \(h\) have first coordinates \(-940,120,5394\). If \(k_1<h\), only the latter two are used and both are positive in every coordinate; if \(k_2<h\) just the last remains. The \(\ell=0\) geometry is already positive in every coordinate. True adjacent swaps preserve all true feasibility and the right lengths, not the original weight of an individual skeleton. Late \(h\) directly has \(R_h\ge p\). These facts give the quoted lower bound under original weighting.
+
+If \(H=0\), \(p\le2/3\) and high \(p\) makes \(R_k\) tight by the two-anchor lower bound. If \(H=1\), \(R_h\le43/70\) as well as \(R_h\ge3/8\). Otherwise choose \(p,H,R_h\) if any is tight. For low \(H\) and high \(p\), the affine bound gives \(R_k>l\), while \(R_k\le43/70\). It remains only that \(p,H,R_h>u\).
+- If \(h\parallel K\), the genuine three-order bound \(5H+9R_h\le65/7\) contradicts the two high probabilities.
+- If \(k_2<h\), the same true column weights give \(Z\ge(21/4)(p-3/5)\), by the three values of \(\ell\). Thus \(Z>l\). If \(Z>u\), use the earlier high-\(Z\) test: within \(y_1\prec k_2\) use the true exchange in \(P\prec \min(h,y_2)\). Its early-\(P\) fractions have the same \(35/81,88/175\) lower bounds for \(\ell=1,2\). This yields a tight \(R_k\).
+- Suppose \(k_1<h\parallel k_2\). For a true early retained order with \(\ell>0\), the two skeletons with \(k_2,h\) and \(h,k_2\) are actual neighbours after deleting the four core names and \(y_1\). They are paired by a true adjacent swap of incomparable labels, keeping \(h,k_2\) after the last \(A\) and before \(y_2\); \(y_1\) is restored in all its real allowed positions on each side. They have the same \(t,r,w\), but they need not have equal \(W\). The signed expression
+\[
+ 156W-160P_2-30H_0W-75H_P+60K_2
+\]
+has per-channel coefficients as follows:
+
+| \(\ell\) | \(k_2,h\) first | \(h,k_2\) first | Sum of the two actual groups |
+|---:|---:|---:|---:|
+| 1 | \((-3452,-656,-1064,-266,-38)\) | \((19976,3500,4088,1022,146)\) | \((16524,2844,3024,756,108)\) |
+| 2 | \((-24240,-4044,-6264,-1392,-174)\) | \((39510,6254,6984,1552,194)\) | \((15270,2210,720,160,20)\) |
+
+  At \(\ell=0\) the early geometry gives zero. On the three late geometries per \(\ell\) this expression is nonnegative; this follows directly from the same five-coordinate formulas, with the \(\ell=2\) outside-window tuple \((5280,864,504,126,18)\). In particular the negative single skeletons in the table are real and cannot be suppressed by an equal-weight assumption. After the true two-group payment and all original recombination,
+\[
+ R_k\ \ge\ 1/3+1/90+(8/3)(p-2/3)+(H-2/3)/2+(5/4)(R_h-2/3).
+\]
+At \(p,H,R_h>u\) this is \(>l\) for the theorem's \(\epsilon=1/1000\); \(43/70\) remains its upper bound. The \(1/90\) in this one signed inequality is not the margin of the full seven-comparison theorem.
+
+**Two complete D9 examples of different true selections, and a long right window.** Use the physical order \((P,d,g,k_1,k_2,Q,h,y_1,y_2,y_3)\). The complete strict predecessor masks \((0,0,2,0,8,26,0,64,216,472)\) are true width four, D9, with \(A=U(P)=\varnothing\) and genuine \(h<y_1\). The exact \((N,N(P\prec y_2),N(P\prec h),N(P\prec y_1))\) are \((6870,4722,1574,3148)\). The first pair is high, while the three-position identity \(2\cdot3148=4722+1574\) genuinely selects \(P/y_1\). Changing only the eighth mask \(64\to0\) makes \(h\parallel y_1\) and gives true width five, still D9. Now the original \((N,N(P\prec y_2),N(P\prec y_1),N(y_1\prec k_2),N(P\prec k_2))\) is \((13740,9444,4722,8360,5680)\). The \(Z\)-branch with \(h\parallel k_2\) selects the genuine pair \(y_1/k_2\). Both original-word calculations were independently repeated.
+
+For a true width-four long-right-window example take physical names \((k_1,k_2,y_1,h,y_2,y_3,P,Q,d,g)\) and full masks \((0,1,0,7,15,31,0,259,0,256)\), then attach a true chain of length \(n\) above both \(P,y_3\) and without further predecessors. Thus each tail label truly waits for \(P,y_3\) and all earlier tail labels; \(Q,d,g\) are truly incomparable with every tail label. Four chains \((k_1,k_2,Q),(y_1,h,y_2,y_3,\text{tail}),(P),(d,g)\) cover the whole order, and \(\{P,Q,g,h\}\) is a true four-antichain. Here \(y_1<h<y_2\) and \(k_2<h\), \(\nu(P)=9\), and the true right lengths \(t=r=w=n\) may grow. For \(n=5\) the exact original counts are
+\[
+ (N,N(P\prec y_2),N(Q\prec y_2),N(Q\prec y_3),N(P\prec h))
+  =(17325,12267,3240,5040,9738).
+\]
+The three older choices \(P/y_2,Q/y_2,Q/y_3\) are high/low/low, whereas the fixed \(P/h\) inside this new list is tight. The whole family gives the same geometric warning: with growing \(n\) the all-right channel dominates the other four by one power of \(n\), giving \(p\to5/7\), both \(Q\)-mark fractions tending to zero and \(R_h\to4/7\). This family is not claimed to be full D9, and it is not a counterexample to the conjecture. The collation proves only this stated two-anchor, one-extra-label domain; no native source grade or catalogue number changes.
+
+For a genuine instance of the required adjacent match (not a D9 restriction on \(g\)), use names \((k_1,k_2,y_1,y_2,y_3,h,t_1,t_2,P,Q,d,g)\) and masks \((0,1,0,7,15,5,287,383,0,1027,0,1024)\). It has true width five and \(\nu(P)=9\); \(g\) has degree ten. The original \((N,P/y_2,h/y_2,P/h,P/k_2,y_1/k_2,h/k_2)\) numerators are \((34676,21676,12260,25062,13544,23900,4400)\), with \(N\) first. In the actual \(h\)-early group, the two \(\ell=2\) adjacent skeletons \(k_1,k_2,h,y_2,y_3,t_1,t_2\) and \(k_1,h,k_2,y_2,y_3,t_1,t_2\) both exist and have \(t=r=w=2\). The displayed five-coordinate expression in the former is \(-54600\); with the latter included, the true sum is \(22250\). Thus this proof genuinely uses the combined group, not the claimed positivity of every literal skeleton.
