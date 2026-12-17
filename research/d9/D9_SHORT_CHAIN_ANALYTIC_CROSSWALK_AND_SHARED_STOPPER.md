@@ -1965,3 +1965,134 @@ Use the true cutoff envelope \(0\le B\le C\le3,\ B\le R_0\le4,\ 0\le U\le V\le x
 True r4 control: append the complete masks \((23,1,519,639,2943,8063)\). It has true width five, only \(Y\) at degree ten, and full \((Z,N(ba),\mathcal Q)=(150232,49182,89694)\). Its true exterior word \((8,9,10,11,12,13)\) has \((8072,3306,-456)\); the local \(\mathcal Q\) really is negative, but there \(G=1846\) and the combined price is \(1390\). This demonstrates why a global minority and a complete outer-word sign are different.
 
 For the degree boundary attach \((5,279,791,1919,3967,8063,16383)\), then remove only the true \(Y\)-edge into the last point (last mask \(16255\)). Both models have true width five and strict whole-law \(b\)-minority; only \(Y\) reaches degree ten and eleven respectively. The original \((Z,N(ba),\mathcal Q)\) changes from \((14138,4686,1338)\) to \((15752,5248,-2130)\); the added 1,614 genuine words score \(-3468\). This is sharpness of this fixed-price degree boundary, not a negative result for balanced-pair existence. There is no change of official keys or native grades.
+
+## W5 cid76/r1+r4: the true two-15 head and the original five-term paper price
+
+**One normalized original key, two exact reference aliases.** The frozen physical down-set is \((a,b,u,v,c,R,S,T)\) with complete masks \((0,0,1,1,2,3,15,15)\), within the genuine private-chain entrance \(P\setminus\uparrow a=\{b,c\}\) (inclusive \(\uparrow a\)), D9 and width at most five. Use the true \(K_c=P\setminus U(c)\) canonical rule. Hold \((X,Y)=(T,S)\) for the original r1 and \((S,T)\) for r4, and retain their **unchanged** price
+\[
+ Q=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(XR)+\delta(YX),
+ \qquad \delta(ij)=3N(i\prec j)-Z.
+\]
+The full original price is at least **322 on each complete true exterior word**, without using even global strict \(b\)-minority in the inequality. The previous mixed-grade entry had a direct paper r1 and retained finite evidence for r4, the only newly paper-proved original alias. This theorem is different from cid67 (notably there is still the \(cv\) term and both true children wait for \(b\)).
+
+**Complete support gates.** A true exterior-minimal point among points missing \(b\), if present, cannot wait for \(c,R,X,Y\), and has no true exterior predecessor because any such predecessor also misses \(b\). It would be in \(K_c\), with complete mask at most 13, preempting the first genuine mask 15. Thus all exterior points really wait for \(b\). Likewise any exterior-minimal violation of the gate “wait for \(c\), \(R\), or both leaves” has no exterior predecessor or \(X,Y\) predecessor and has true mask at most 11, again preempting the first 15. In a fixed actual exterior word use its true first-successor cutoffs
+\[
+ (B,U,V,C,R_0,x,y)=(h_b,h_u,h_v,h_c,h_R,h_X,h_Y).
+\]
+Then \(B=0,\ C\le3,\ R_0\le4,\ U,V\le5,\ U,V\le\min(x,y),\ x,y\le6\), and \(C=0\) or \(R_0=0\) or \(U=V=0\). The disjunction reads the true first outer support. A suffix after the greatest actual cutoff is forced late in the **fixed** word (its prefix has collectively required every marked name); it need not dominate the head as true relations of \(P\).
+
+It is enough to bound the auxiliary case \(U\le V,\ x\le y\). Compare the two placements of swapped cutoff lengths on a fixed true outer word, not two asserted native references. Mutually short-hole placements pair in the two physical orders. The leaf monopolizing the extra long-hole suffix costs 3 on \(vu\) when it is \(v\), and \(cv\) can repay at most 3, only in the competing position of \(c\) between the two leaf locations. Giving the children’s extra suffix to \(Y\) loses 3 on \(YX\) and can gain at most 3 on \(XR\). The real \(b\)-release and true multiplicities of corresponding words stay in the comparison. Thus neither change increases the lower envelope.
+
+After fixing the complete real six-label skeleton other than \(X,Y\), their common true release is after \(a,b,u,v\) have all occurred. If the two actual hole counts are \(P\le D\) and \(p\) is the number of \(X\)-holes realizing \(X\prec R\), then the exact group size and the combined child hit weight are
+\[
+ I=P(D+1),\qquad H=3p(D+1)+\frac32P(P+1). \tag{1}
+\]
+This includes both original same-hole orders. The original skeleton's score is \((3[vu]+3[cv]+3[Rc]-5)I+H\).
+
+### Both \(c,R\) early
+
+When \(C=R_0=0\) and both leaves are early, set \(g=1,2,3\) for the true zero-hole child slots after the common release, including the actual \(b\)-constraint. For each \(g\) the bare triple (number of skeletons, sum of \(vu,cv,Rc\) hits, sum of \(p\)) is
+\[
+ (32,54,0),\quad(22,30,12),\quad(16,16,24).
+\]
+They follow by listing the real orders of \(a,b,u,v,c,R\) before the exterior; in particular if \(b\) is after both leaves the child release is still after \(b\). From (1), the full paired-early contribution is
+\[
+ S(x,y)=478+293x+105x^2-(26+50x)y\ge322-7x+105x^2. \tag{2}
+\]
+For the actual late last-leaf hole \(j\) let \(A=x-j+1,\ D=y-j+1\). In the only single-late negative possibility, \(v\) is late and the full 16-prefix family contributes \(-11A(D+1)+48\binom{A+1}2\); a single late \(u\) contributes \(13A(D+1)+48\binom{A+1}2>0\). For both late, the five-prefix family for each fixed pair of real holes is positive when the leaf orders can be paired: its average is \(\tfrac72 A(D+1)+15\binom{A+1}2\). Otherwise \(u\prec v\), and the **whole five-prefix group** (not one skeleton) has \(-4A(D+1)+15\binom{A+1}2\). There are at most four real earlier positive holes in that unpaired case \(j>U\). Allowing \(D\le6\), only \(A=1,2\) owe anything across these rays, to maxima 81 and 54 respectively. At \(x=0\) there is no late leaf; at \(x=1\) only the single-late debt, at most 29, is possible. Thus this entire branch gives \(Q\ge322\) and supplies the genuine early reserve for the other branches.
+
+
+### \(C=0<R_0\): a possibly negative layer at the first real \(R\)-hole
+
+Keep the true zero-\(R\) reserve of (2). For each positive real \(R\)-hole \(k\), write \(d=y-x\). When the last leaf is in actual positive hole \(j\), put \(t=x-j+1\). Let \(M=-2I+H\) be a solo late \(v\) score and \(N=-I+2H\) the sum for the two leaf orders with the earlier leaf in a specified positive hole. When \(R\) is before the child release,
+\[
+ M=-\mathcal L(t),\quad \mathcal L(t)=t((t+1)/2+2d),\qquad N=t(2(t+1)-d).
+\]
+When \(R\) is after the release and \(k\le x\), splitting its real hole gives \(P=t+1,\ D=t+d+1,\ p=k-j+1\); \(M,N\) increase by at least \(2t+d+5,\ 10t+16+5d\) respectively. Include both real orders when \(j=k\). If the earlier leaf was in hole zero, the six true prefix orders carry \(6M\) unpaired and \(6M+3N\) after adding the other leaf order, because only three of the newly matched prefixes supply the genuine \(cv\) hit.
+
+At fixed \(V\), increase \(U\) by one to \(J=U+1\le V\), with \(t=x-J+1\). In \(k<J\) the true early-v orders and shared release supply the \(J\)-layer; after subtracting the possible later debt \(3\sum_{s<t}\mathcal L(s)\), its net is at least
+\[
+ t\bigl((20+7.5U-.5t)(t+1)+3(U-t)d\bigr)>0
+\]
+using \(U\ge1,\ t+d\le6-U\) (the extra actual \(R,v\) order in hole \(k\) is included). In \(J<k\le x\) the \(J\)-layer gain is at least \(6[N+10t+16+5d]\); the later debt is bounded by \(3\sum_{s<t}\mathcal L(s)+3\mathcal L(t-1)\), the last term allowing the genuine extra same-hole order at \(k\). For \(t\ge2,d\le6-t\) these, divided by \(t\), are respectively at least 72 and at most 61. If \(J=k\le x\), use the early-zero prefix split \(3N_{\rm before}+3N_{\rm after}\) and the actual shared-hole split \(6N_{\rm before}+3N_{\rm after}\), with later debt at most \(6\sum_{s<t}\mathcal L(s)\) (both \(u,R\) orders in that hole). The net is at least
+\[
+ -t^3+30t^2+91t+96+(30-9t-6t^2)d.
+\]
+It is positive at \(t=1\); for \(t\ge2\), \(d\le6-t\) reduces it to \(5t^3+3t^2+7t+276>0\). Thus for \(k\le x\) taking \(U=0\) is a valid lower estimate. If \(k>x\), all \(X\)-holes hit \(XR\), so the late-leaf groups have positive \(M,N\). The two-early groups with one/two remaining zero holes then contribute respectively \(21P(D+1)+18P(P+1)\) and \(4P[2(P+1)-d']\), where \(d'\le7-x\) and the second group has \(P=x+2\). Only at \(x=0\) can the second group owe up to 8, paid by the first.
+
+With \(U=0\) let \(s=x-k+1\) and
+\[
+ M_{\rm after}(t)=(\tfrac52(t+1)-3s)(t+2)+(t+1-3s)d,\quad t\ge s.
+\]
+As \(j\) increases these contributions decrease, the true same-hole \(j=k\) gives the separate negative \(R\)-before term, and all later single-\(v\) terms are negative. Hence the partial sums in \(V\) are bounded below by the smaller of the \(V=0\) and full \(V=x\) endpoints; the latter is only an algebraic extension of the real possible prefix. The all-early contribution and the full-\(V\) endpoint are
+\[
+\begin{split}
+ E_k &= \sum_{g=1}^2[(A_gP_g+B_g(k+g))(P_g+d+1)+D_gP_g(P_g+1)],\\
+ &P_g=x+g+1,\quad (A_1,B_1,D_1)=(-15,36,18),\quad(A_2,B_2,D_2)=(-28,24,12),\\
+ F_k &= E_k+6\left(\sum_{t=s}^{x}M_{\rm after}(t)-\sum_{t=1}^{s}\mathcal L(t)\right).
+\end{split} \tag{3}
+\]
+The true aggregate early matrices for one/two zero-hole slots (both leaf orders) are \((\#,\ vu+cv\text{ hits})=(12,15),(8,4)\), giving the coefficients. The two \(t=s\) endpoints are actual distinct relative orders of \(R,v\). Both \(E_k,F_k\) increase in \(k\): in \(F_k\) reducing \(s\) by one adds \(3(t+d+2)\) to each old later term, and the new term together with the removed old debt is \(3(s+1+d)\).
+
+It suffices to use the following fixed one-variable coefficient identities from (3); they are written in the basis \(1,w,\binom w2,\binom w3\) at the two affine \(d\)-endpoints:
+\[
+\begin{array}{c|c|c|c}
+& w & d=0 & d=6-x\\\hline
+E_1&x-1&(364,8,-26,0)&(299,-151,60,0)\\
+F_1&x-1&(394,-10,-50,-6)&(239,-295,72,30)\\
+F_2&x-2&(834,36,-56,-6)&(778,-223,102,30).
+\end{array}
+\]
+The \(E_1\) left expression is concave and positive at both ends; the right quadratic has negative discriminant. The \(F_2\) left expression is positive at both ends of its concave range, and the right expression has least 434 by increasing first differences. The \(F_1\) left expression decreases to \(-216\), and the right expression has least \(-400\) by increasing first differences. At \(x=1,2\) the latter \(F_1\) lower bounds improve to 239 and \(-56\), respectively. Thus all actual layers \(k\ge2\) are positive and only the first may borrow, at \(x=1,2,\ge3\), respectively from the already real zero-\(R\) reserves at least \(391,593,1111\). Those leave true totals at least \(630,537,711\); \(x=0\) has no layer of type \(k\le x\). No earlier reserve is counted twice.
+
+
+### \(R_0=0<C\), and then both real positive holes
+
+When \(R_0=0<C\), the actual \(c\)-zero group is already paid. At a genuine \(c\)-hole \(k>0\), the \(Rc\) hit is always true. If \(c\) comes before the child release, unpaired late \(v\) hits \(cv\), and paired late \(u\) hits \(vu\); these earlier-release-side contributions are positive. For the remaining \(c\)-after-release slice put \(\epsilon=[k\le x]\), \(d'=y-x+[x<k\le y]\). At a last-leaf hole \(j\) use the true short length \(A=x-j+1+\epsilon\); the solo loss is \(-A((A+1)/2+2d')\), and the mate-pair contribution is \(A(2(A+1)-d')\). Increasing \(U\) adds, in the new hole, gain divided by \(A\) at least \(16.5(A+1)+3d'\), against subsequent debt divided by \(A\) at most \((A-1)((A+1)/3+2d')\). For \(A\le7,\ d'\le6\) the gain dominates. This comparison is only within the \(c\)-after-release slice; if the later holes have \(c\) earlier they were already positive and discarded. We may use \(U=0\) and pay a widened set \(j=1,\ldots,x\), inserting each earlier zero-hole leaf in its five real orders. With both leaves early, for each leaf order there are five options with \(R\) before the common release and four with \(R\) after it. Writing \(P=x+1+\epsilon\) gives
+\[
+ 5P(2(P+1)-d')+
+ 4\bigl[(P+1)(2(P+2)-d')+6(P+d'+2)\bigr]
+ -5\sum_{A=1+\epsilon}^{x+\epsilon}A((A+1)/2+2d'). \tag{4}
+\]
+At \(d'=0,7-\epsilon-x\) this has fixed coefficients in \(1,x,\binom x2,\binom x3\):
+\[
+\begin{array}{c|rr}
+\epsilon & d'=0 & d'=7-\epsilon-x\\\hline
+0&(140,107,26,-5)&(217,-18,14,25)\\
+1&(252,133,21,-5)&(264,-14,39,25).
+\end{array}
+\]
+Use \(\binom x3\le(4/3)\binom x2\) and \(x\le6\). Every such true late-\(c\) hole contributes at least 109, beyond the \(c=R_0=0\) reserve.
+
+Now take \(C,R_0>0\); the true first support forces \(U=V=0\). The early-early and two exactly-one-late modal pieces are the preceding ones. For the residual both-late contribution there are four actual early \(a,b,u,v\) orders for each fixed true leaf order. Hold \(R\) in positive hole \(i\), \(c\) in \(j\). For \(j\le i\le C\), pair each actual \(c\prec R\) choice with the exchanged \(R\prec c\) choice, including the two true orders in a shared hole. When \(i\le x\), the sum per pair of leaf orders/slot exchange is
+\[
+ 2(x+3)(2(x+4)-d)+6(i+j-x)(x+d+4)>0 .
+\]
+For \(x\le2\) use \(i+j\ge2\); otherwise the \(d=6-x\) lower bound \(6x^2-38x+132>0\) suffices (the other affine endpoint is also positive). At \(i>x\) the \(c\prec R\) member has \(p=P\); apply (1) to get at least \(2P(2(P+1)-d')+6(D+1)>0\) with \(d'=D-P\le8\). The remaining \(R\prec c\) choices are positive from (1), since at least one admissible hole of \(X\) lies before the two actual late labels.
+
+Only \(j\le C<i\) remains unpaired. For \(i\le x\) each leaf-order pair is bounded below by \(3x^2-49x+60i-54\); \(i=4\) owes nothing. Put \(D_2=(49x-3x^2-66)_+\), \(D_3=(49x-3x^2-126)_+\). Since \(C=1\) allows at most one \(j\) each for holes 2 and 3 and \(C=2\) at most two for hole 3, the full first-type debt is at most \(4(D_2+D_3)\). At \(x\ge2\) it is paid by the \(105x^2-7x\) reserve in (2), since \(D_3\le D_2\) and \(129x^2-399x+528>0\). For \(i>x\), only \(x=0,1\) can owe, at most 4 or 2 per actual leaf-order pair. There are at most \(C(R_0-C)\le4\) such hole pairs when the overhang is nonempty, hence debts at most 64 or 32, including all four early skeletons. The \(x=0\) debt is paid by one real \(c\)-late 109 layer (which exists in this branch), and \(x=1\) by (2)'s spare reserve. This gives the same overall bound \(Q\ge322\).
+
+**Original-law calibrations.** Append complete tail \((127,383,895,1919,3967,8063)\) to the real original head, with r4's fixed names. Here \(Z=1132,\ N(ba)=428\), and the five original hits \(vu,cv,Rc,XR,YX\) are \((566,354,532,348,194)\), giving the exact fixed-word minimum 322. Append instead \((23,311,823,1847,3967,8063)\): \((Z,N(ba),Q)=(6356,2704,1874)\). Changing only the first mask 23 to 55 adds \(R\)'s wait to that first point and removes a true late-\(R\) group of 1,808 extensions with five hit counts \((604,1086,0,504,686)\), of score \(-400\). Thus the new whole \((Z,N(ba),Q)=(4548,1940,2274)\). All three examples have true width four and degree nine. The sharpness is of the stronger mathematical fixed-word theorem without minority, not claimed in the strict \(b\)-minority source subclass.
+
+### A separate paper extension allowing naked support 13
+
+Drop only the first normalized-15 preemption condition for outer points that miss \(b\). Keep the two genuine D15 children, complete private chain, D9, width at most five and the true four-name exterior gate “wait for \(c\) or \(R\), or for both leaves.” Allow up to three ordinary exterior points genuinely missing \(b\), keeping the original fixed five-term price. This is an **enlarged mathematical domain**, not a condition used for the native-key transfer. The claim here is \(Q>0\) on each complete true outer word, without strict \(b\)-minority, not a 322 sharp bound on the enlargement.
+
+If \(B=0\), use the preceding theorem. Otherwise \(B>0\) and the first true exterior misses \(b\) and hence \(c,R\); therefore \(U=V=0\) by the same genuine support gate. The actual \(b\)-zero group is exactly the previous model with all its real zero-hole \(b\) positions, and already has its supply. In a true later \(b\)-hole \(l\ge1\), all \(c,R,X,Y\) wait for \(b\); starting at the first actual subhole immediately after \(b\) translates their cutoffs to \(C-l,R_0-l,x-l,y-l\). The two leaf orders are early, each with a single specified \(a\)-prefix. The \(cv\) hit is absent, since \(c>b\) is now later than both leaves.
+
+Use \(x'=x-l,\ y'=y-l\). For the residual \(c\prec R\) choices with \(R\)-subhole \(i\le x'\), the real split lengths satisfy \(P=x'+3,\ K=P-p=x'-i+1,\ D+1\le9\). The paired expression has true positive part \(P(2(P+1)-(y'-x'))\) and possible debt \(6K(D+1)\). The positive part is at least \(3(x'+3)(x'+1)\ge9K\), so a pair owes at most \(45K\). The \(R\prec c\) terms are positive. When \(i>x'\), all \(X\) holes hit \(XR\); only \(x'=0\) can contribute a further loss, each at most 3, with total allowance at most 36. The real late-\(b\) segment contains at most one hole with \(x'=0\).
+
+Using \(C\le3,\ R_0\le4\), summing \(K\) across all actual late holes is bounded by
+\[
+ \sum_{l=1}^{\min(3,x)}\sum_{i=0}^{4-l}
+ (\min(i,3-l)+1)(x-l-i+1)_+
+ =
+ \begin{cases}
+ 1&x=1,\\
+ 5&x=2,\\
+ 16x-33&3\le x\le6.
+ \end{cases}
+\]
+The fixed column weights after collecting by displacement \(l+i=1,2,3,4\) are \(1,3,6,6\). Pay the resulting \(45\sum K+36\), together with the genuine double-late \(c,R\) debt where applicable, from the same \(b\)-zero reserve. At \(x=1,2,3\) the conservative balances are at least \(307,387,319\). At \(4\le x\le6\), \(D_2+D_3=98x-6x^2-192\), and the remaining lower bound is \(129x^2-1119x+2539>0\) (discriminant \(-57963\)). These are fixed actual-slot payments, not a finite profile search.
+
+For a true width-five D9 calibration use tail \((13,269,799,1823,3903,8063)\) in the same head. Its \((Z,N(ba),Q)=(20370,6294,10686)\). Changing the first two masks to \(15,271\) forces the real \(b\) earlier; the actual counts become \((18726,6294,10734)\). The removed 1,644 late-\(b\) words really score \(-48\). These original schedules clarify which system is widened, not an extra paper alias or a claim about the remaining normalized keys.
