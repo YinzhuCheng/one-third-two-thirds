@@ -2547,3 +2547,89 @@ In each pair the first-deadline distribution \(c\) stays fixed. The second deadl
 For \(m=5\) the sharp width-four tail \((247,367,1391,3439,3439,3455,2047,49151)\) has \(Z=314028,\Omega=-210\); its three possible minimal up-sets have extra sums \(630,630,540\), giving true minimum \(330\). The width-five tail \((247,367,1391,1391,1391,1407,2047,36863)\) has \(Z=1763316,\Omega=-5112\); four extra sums \(7200,6120,6120,6120\) give minimum \(1008\). Both are genuine minimum realizations with \(D_0=\varnothing,\eta_z\le7\). Concrete same-exterior edge flips also occur: in the tail \((247,367,1391,3439,7535,7551,2047,49151)\), change just 7535 to 7551 and \(K=-45\) becomes 30; in \((247,367,1391,1391,1391,1407,1023,49151)\), change the first 1391 to 1407 and \(K=-1800\) becomes 2190. Each adds a real \(C\)-support to one right point, not an exterior edge.
 
 **The omitted left correction already matters at \(m=3,4\), even with \(D_0=\varnothing\).** For \(m=3\) append \((255,367,1391,3439,7679,15871,32255,65023,130559,1023,263167)\), a true width-four D9 model. Its \(R\) and first part of \(J\) form the true length-eight chain after removing \(z\); the two remaining \(J\)-points waiting \(z\) form the other true chain. The 45 words have \(d=0,\ldots,8\) with multiplicities \(9-d\) and \(c=\min(d,3)\). Thus \(\eta_z=8,\Omega=-375\) and the actual minimum matches \(Z=338385,K=-375+81\cdot45=3270\). Changing 7679 to 7535 gives \(m=4\) with the same two chains, \(c=\min(d,4)\), hence \(\Omega=-1005,Z=362325\), true minimum \(2640\). For either, the tempting replacement \(255\to247\) has \(z\) of true degree 10, with price equal to the negative raw \(\Omega\); it is not a D9 realization. The width-four \(m=3\) instance has antichain \(\{3,4,5,6\}\) and chain cover \((0,2,5,11,12,15,16),(1,4,7,18),(3,8,10,13,14,17),(6,9,19)\). Adding a common terminal antichain of five keeps all old degrees, gives exact width five and multiplies original counts by \(5!\); it preserves the positive-minimum versus negative-\(\Omega\) boundary. Neither an external certificate nor a new original key is implied.
+
+## Two private left points: the exact joint minimum; three points: preservation of positivity
+
+Keep the same true nine-head \(H=(a,b,u,v,C,F,G,p,q)\), complete masks \((0,0,1,1,3,7,5,23,15)\), and price \(K=5\delta(ub)+5\delta(vu)+2\delta(Cv)\). The only first outside minima of the seven-head are \(p,q\). Fix the entire induced order on \(O=L\cup R\cup J\), where each left point is above \(p,G\) and incomparable with \(q\), each right point is above \(q\) and incomparable with \(p\), and common points are above both \(p,q\). There are \(m=3,4,5\) right points, and two or three left points as specified below. Assume this fixed shape has an actual D9 realization with the chosen width upper bound, four or five. The left and right parts are truly incomparable across sides; no common point lies below either private part. No original catalogue or minority assumption is used.
+
+### Two left points: a fixed support choice attains every word's lower bound
+
+For a fixed real outside word starting with \(k\) left points, let \(x\) be the true \(F\) cutoff and \(r_v\) the length before the first true \(v\)-successor (or the word length if there is none). The \(G\) cutoff is zero. In the [23/15 recovery formula](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fb7d8f65842468332ca632b791f980f46f7bcb3f/research/d9/D9_D377_TWO_REAL_CHILDREN_OPPOSITE_SINGLE_BLOCKERS_FIXED_PAIR.md#L2382-L2427), the two first orders sum to \(36+126x\); the \(j\)-th delayed \(q\) uses \(X_j=x+1+[j\le x]\), \(\ell_j=1+\min(j,r_v)\). With the true same-hole split included, the left-first score is
+\[
+ B_k(x,r_v)=36+126x+\sum_{j=1}^k H(X_j,\ell_j),\qquad
+ H(X,\ell)=-78+33X-57\ell-24\ell X-24\min(\ell,X).
+\]
+In its difference from \(x=0\), the \(j\)-th summand is
+\((33-24\ell_j)(X_j-1)-24(\min(\ell_j,X_j)-1)\), plus \(126x\) once for the group. The summands decrease weakly with \(\ell_j\). Use \(\ell_j\le j+1\): for \(k=1\) the difference is at least \(111x-39\) for \(x\ge1\); for \(k=2\) it is at least \(9\) when \(x=1\) and \(72x-126\) when \(x\ge2\). Thus \(x=0\) gives a lower bound, without using a cutoff table. At \(x=0\), \(H(1,\ell)=-69-81\ell\), so retaining only the compulsory true \(v\)-waits minimizes left-first scores.
+
+Write \(\eta(w)=|\{s\in O:s\parallel w\}|\), \(D_v=\uparrow_L\{z:\eta(z)=8\}\), and \(D_C^0=\uparrow_R\{r:\eta(r)=8\}\), with upward closures including the generators. Each private point necessarily misses the opposite minimum. D9 therefore forces left \(\eta=8\) points to wait \(v\) and right \(\eta=8\) points to wait \(C\); transitivity propagates each condition upward. \(C\) already has five internal misses. The set of \(C\)-waiting right points is thus one actual up-set \(D\supseteq D_C^0\) with \(m-|D|\le4\). Choose it once for the whole law. The realizing head masks are \(247/255\) on \(L\setminus D_v/D_v\), respectively, \(367/383\) on \(R\setminus D/D\), respectively, and \(511\) on \(J\). Retain all actual exterior predecessors. These attachments are down-closed in the head and monotone on \(O\), so they preserve the fixed exterior order under transitive closure. The private degrees are their exterior degrees plus one or two (with \(\eta\le8\)); \(v\) uses at most \(6+|L|\le9\) misses, \(C\) at most \(5+m-|D|\le9\), and the remaining degrees do not increase. Any newly possible antichain containing \(v\) and a left point has only left points beside \(v\) and admits \(q\) in place of \(v\) in the original; similarly replace \(C\) by \(p\) on the right. This preserves the width **upper bound** even when earlier equalities of width are not assumed.
+
+For each \(\sigma\in LE(R\cup J)\), let \(c\) be the initial right run before \(J\) (or \(m\)), and \(d_i\) the number of points before the first true successor of \(z_i\) in \(\sigma\) (or \(|\sigma|\)). Let \(r_C\) count the right points before the first \(D\)-point, or \(m\) if none. Only \(\min(j,r_C)\) with \(j\le c\) occurs: if \(D\) does not appear in the initial run, this minimum is just \(j\). By the right-first formula, a run of \(i\) right points gives the lower score
+\[
+ w_i(D,\sigma)=36+\sum_{j=1}^{i}(42-15\min(j,r_C)),
+\]
+attained by these head attachments. Set \(a_i=-114\) if \(z_i\in D_v\), otherwise \(-195\). Set \(b_{ij}=-264\) if \(z_i\in D_v\), \(-426\) if only \(z_j\in D_v\), and \(-507\) if neither is in \(D_v\).
+
+* **Incomparable left points.** Both in hole zero give \(b_{12}+b_{21}\). One in zero gives \(a_1d_2+a_2d_1\). If the first positive hole is \(i\), its two possible leading labels give \(d_2-i+1\) and \(d_1-i+1\) actual choices when both labels can reach \(i\). For \(i>\min(d_1,d_2)\) no such two-label placement exists. Same-hole placements retain both real orders. The earliest left point stops the first right run at \(\min(i,c)\). Therefore
+  \[
+  \Xi_\sigma(D)=b_{12}+b_{21}+a_1d_2+a_2d_1+
+  \sum_{i=1}^{\min(d_1,d_2)}(d_1+d_2-2i+2)w_{\min(i,c)}(D,\sigma).
+  \]
+* **A true chain \(z_1<z_2\).** The successors nest, so \(d_1\le d_2\). Keep only the genuine internal order and use
+  \[
+  \Xi_\sigma^{\rm chain}(D)=b_{12}+a_1d_2+
+  \sum_{i=1}^{d_1}(d_2-i+1)w_{\min(i,c)}(D,\sigma).
+  \]
+  The forced \(v\)-support still uses upward closure, including along this chain.
+
+The actual whole-law minimum is \(\min_D\sum_\sigma\Xi_\sigma(D)\), with the appropriate version. The lower bounds follow from the real recovery groups; the same attachments attain every group simultaneously for the fixed \(D\). One must not take separate minimizing \(D\)'s for different \(\sigma\).
+
+**True checks.** After \(H\), the common six masks \((255,247,367,2415,6511,14703)\) represent two left points followed by the right four-chain. The three remaining masks, and independently recounted whole-law data, are:
+
+| suffix | width | \(Z\) | \(N(ba)\) | \(N(ub)\) | \(N(vu)\) | \(N(Cv)\) | \(K\) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| \(31231,31231,15871\) | 4 | 850500 | 247248 | 292908 | 278284 | 272772 | −1488 |
+| \(31231,32255,14847\) | 4 | 959085 | 278388 | 330993 | 314489 | 304597 | 792 |
+| \(2559,15871,6655\) | 5 | 4826151 | 1416744 | 1636929 | 1570515 | 1634007 | 1890 |
+| \(3583,14847,6655\) | 5 | 3811536 | 1118880 | 1293768 | 1236216 | 1293912 | −25200 |
+
+All have degree at most nine. The first pair's common six \(c=4\) words give total \(-18\). The other two change from \(d_2=3,3\) (scores \(-735,-735\)) to \(d_2=6,5\) (scores \(633,177\)); the total changes by \(2280\) although the left exterior degrees stay \((8,7)\). In the width-five pair only \(c=1,2\) groups change: \((-450,4644)\) becomes \((-13320,-9576)\); \(c=3,4\) stay \((-2286,-18)\). Thus the degree counts and support-size distributions are not substitutes for actual paired deadlines. For the chain, the full added masks \((247,759,367,2415,6511,14703,31231,31231,16383)\) are genuine width four, D9: the eight \(\sigma\)'s reproduce \(K=-4188\) and \((Z,N(ba),N(ub),N(vu),N(Cv))=(312384,91176,107064,101332,103080)\).
+
+### Three left points: the saturated sign survives, not the exact minimum
+
+Keep three real left points and the same support and width hypotheses. Let \(K_{\rm sat}(D)\) be the score of the preceding saturated supports with minimum forced \(D_v\). If \(\min_D K_{\rm sat}(D)>0\), then \(K(P)>0\) for every compatible real \(P\) of width at most four or at most five. This uses original counts summed over all exterior orders; it is not wordwise monotonicity.
+
+To prove it, let \(P^*\) be the saturated support comparison with the **actual** \(v\)-support on \(L\) and actual \(D\) on \(R\); the common points use mask \(511\). At \(x=0\), the left-first cost increases weakly when more left points wait \(v\), and the saturated right-first score only uses \(D\). Thus \(K(P^*)>0\) under the premise. Let \(k\) be the number of left points that miss both \(F\) and \(v\) in \(P\). Such a left point also misses \(q\), hence \(\eta\le6\).
+
+Fix a real left order \(\alpha=(z_1,z_2,z_3)\in LE(L)\) and \(\sigma\in LE(R\cup J)\). For the three actual deadlines \(h_i\) in \(\sigma\), put \(d=\min_i h_i,\ a=\min(h_2,h_3),\ b=h_3\). Thus \(0\le i_1\le i_2\le i_3\) with cutoffs \(d,a,b\), and **\(d\) does not depend on \(\alpha\)**. Let \(T(d)=\binom{d+1}{2}\). The numbers of restores with exactly one, two or three initial left points are \(\sum_{j=1}^{a}(b-j+1)\ge T(d), b,1\). Keep the full true slot restrictions, including actual same-hole order.
+
+Only a left order starting with a point missing both \(F,v\) can lose score on going back from \(P^*\) to \(P\). Otherwise \(x=0\) or \(\ell_j=1\) in the difference above. In the possibly losing orders a one-point initial group gains at least \(72\), and two points do not lose. For three points use the same difference formula with the actual rank \(t\) of the first \(v\)-waiting left point (4 if none), \(x\le4\), and \(\ell_j=1+\min(j,t-1)\) when all three start. At \(x=1,2,3,4\) its four rows are
+\[
+(162,324,486,639),\quad(-6,60,126,207),\quad
+(-54,-108,-114,-81),\quad(-78,-156,-234,-225).
+\]
+If a later left point waits \(F\), its position additionally bounds \(x\) by the length before that point. For \(k=1\) either the second waits \(v\) or \(x\le1\); for \(k=2\) a left point waits \(v\) or \(x\le2\). The maximum losses for \(k=1,2,3\) are therefore \(78,156,234\), respectively. Right-first contributions are bounded below by their saturated values. Consequently every possibly losing left order satisfies
+\[
+ K_{\alpha,\sigma}(P)-K_{\alpha,\sigma}(P^*)\ge72 T(d)-78k.
+\]
+The other left orders have nonnegative differences.
+
+**Common-deadline bound.** The positive right-hand terms in \(P^*\) are at most \(w_i\le36+42\min(i,5)\) each; a right point forced to wait \(C\) makes an unconditional cap of \(75\) invalid. Let \(H_j(d)=\sum_{i=1}^{\min(j,d)}(36+42\min(i,5))\); the three left-first costs at cutoff zero have absolute values \((A_t,B_t,C_t)\), respectively \((114,264,414),(195,426,657),(195,507,819),(195,507,900)\) for \(t=1,2,3,4\). The saturated score is bounded above by
+\[
+ \mathcal B_t(d,a,b)=\sum_{j=1}^{a}(b-j+1)(H_j(d)-A_t)-B_tb-C_t .
+\]
+Indeed, for fixed second hole \(j\), the first positive hole is at most \(\min(j,d)\), with \(b-j+1\) choices for the third. For \(d\le a\le A,\ a\le b\le B\), first take \(b=a\) or \(B\) by affinity. At \(b=B\) the successive difference in \(a\) is \((B-a)(H_{a+1}(d)-A_t)\), with at most a negative-to-positive sign change. On the diagonal \(a=b\) the second difference is \(H_d(d)-A_t\); when it is negative, the first differences are negative since each \(H_j(d)-A_t\le0\). Thus for each \(d\) only \((a,b)=(d,d),(d,B),(A,A),(A,B)\) are needed.
+
+| Case | \((A,B)\) | upper bounds in order \(d=0,1,\ldots\) |
+|---|---|---|
+| \(k=1,t=1\) | \(5,8\) | \(-414,-714,-930,1464,3300,4284\) |
+| \(k=1,t\ge2\) | \(8,8\) | \(-657,-1200,-1740,-1515,1545,4005,5481\) |
+| \(k=2,t\le2\) | \(5,5\) | \(-414,-714,-930,-102,510,756\) |
+| \(k=2,t\ge3\) | \(6,8\) | \(-819,-1443,-2064,-2520,-372,1350,2088\) |
+| \(k=3\) | \(6,6\) | \(-900,-1524,-2145,-2601,-1755,-1017,-771\) |
+
+Every deadline \(h_i\) counts only actual exterior incomparables in \(\sigma\), so it is at most \(8\), or \(6\) for a point missing \(F,v\). If such a point comes after a \(v\)-waiting left point in \(\alpha\), the two are incomparable (transitivity would otherwise force the wait), consuming one more of its misses. For \(k=1,t=1\) this gives \(a\le5\). For \(k=2,t\le2\) the final left point is such a miss, proving \(a,b\le5\). If \(k=2,t\ge3\) some point among the last two is a miss, so \(a\le6\). The smallest corresponding cost triple in grouped \(t\)-rows gives the displayed uniform upper bound. These are **33 one-variable positions**, each with at most four explicit endpoints, not a new multidimensional cutoff scan.
+
+The first two rows imply \(K_{\alpha,\sigma}(P^*)\le31(12T(d)-13)\) for \(k=1\); the next two give \(\le12(12T(d)-26)\) for \(k=2\). For \(k=3\) every saturated group is negative, contradicting the positive premise. For \(k=1,2\), the independence of \(d_\sigma\) from the left order implies from \(K(P^*)>0\) that \(\sum_\sigma(12T(d_\sigma)-13k)>0\). Therefore summing the lower bound on the difference over all real \(\sigma\) pays every possibly losing left order; all other orders already have nonnegative differences. For \(k=0\) no payment is needed. This proves \(K(P)\ge K(P^*)>0\) **under the positive premise**, for either width upper bound.
+
+**Boundary and positive control.** The two true tails \((247,247,247,367,4463,12655,4095)\) and \((215,215,215,367,4463,12655,4095)\) differ by removing the three \(F\)-waits. Their widths are \(4,5\), both D9, with whole scores \(-45540,-46188\). The second has \((Z,N(ba),N(ub),N(vu),N(Cv))=(499332,153084,160272,146520,223986)\). In each left order the three prefix-length differences are \(72,18,-234\) with respective multiplicities \(\binom{c+1}{2},c,1\) for \(c=0,1,2,3\). The six orders give \(-648\) in all, agreeing with the original count. This refutes exact minimization in the **width-at-most-five** domain only; it does not refute it at width at most four or the positive implication. For nonempty positive scope the width-four D9 tail \((255,767,1791,367,4463,12655,29183,61951,127487,258559,520703)\) has \((Z,N(ba),N(ub),N(vu),N(Cv))=(341775,99648,117093,112011,111085)\), giving \(K=1770\). The three left points have exterior degree eight, so all three shown \(v\)-waits are compulsory. The right up-set \(D=\varnothing\) is legal and minimizes the score since adding right \(C\)-waits can only increase \(w_i\); thus the positive threshold is genuine. These are fixed-score comparisons, not statements about all balanced pairs or new catalogue entries.
