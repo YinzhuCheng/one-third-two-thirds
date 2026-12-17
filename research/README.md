@@ -1,0 +1,13 @@
+# 研究目录
+
+先按适用范围选一条线，再进入专题正文和证据。本页只导航，不重复记账。
+
+| 研究线 | 进入专题 | 找原证或验收 |
+|---|---|---|
+| **D9 原目录** · 现役 | [D9 机制与原义务](d9/README.md) | 宽四：[冻结原键与归一](d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md) · [现役验收](d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md)；[宽五现役验收](d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md) |
+| **Early Prefixes／不限度数** · 现役 | [B.6 专题](early-prefixes/unrestricted/b6/README.md) | 专题内分列原行、承重证明、真例和核验器；与 D9 限定版及 D9 原目录分开 |
+| **通用机制** | [结构接口与续接路线](../increments/2026-10-19/START_HERE.md) | 各专题按自己的真假设、证明等级和原证读取，不推入其他目录 |
+
+**历史单列：** [历次快照与原链接](../CURRENT_RESEARCH.md#research-archive) · [MC3 的 S104/S105 原报告](../S105/REPORT.md) · [实体迁移计划](../MIGRATION.md)。历史材料继续可追溯；现役只看上面的原账。
+
+[返回项目入口](../README.md)

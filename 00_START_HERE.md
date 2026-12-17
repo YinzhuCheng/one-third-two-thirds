@@ -1,8 +1,8 @@
 ## 先选研究范围
 
 - [D9 原目录与宽度验收](research/d9/README.md)：查[原字／别名／逐键证据](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)及[宽四现役验收](research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。
-- [Early Prefixes／不限度数 B.6](research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md)：查[作者 B.6 原行、范围与承重证明](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L93)，不与 D9 原目录或 B.6 的 D9 限定版合计。
-- [通用机制](increments/2026-10-19/START_HERE.md)与[历次研究档案](CURRENT_RESEARCH.md#research-archive)。也可返回[研究总入口](README.md)。
+- [Early Prefixes／不限度数 B.6 专题](research/early-prefixes/unrestricted/b6/README.md)：在专题内选现役正文、作者原行与承重索引、独立核验器。B.6 的 831 原行不并入 D9 原目录。
+- [通用机制](increments/2026-10-19/START_HERE.md) · [历史档案](CURRENT_RESEARCH.md#research-archive) · [按层级展开研究目录](research/README.md)。
 
 ## D9 现役入口
 

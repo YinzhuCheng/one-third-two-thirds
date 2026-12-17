@@ -1,10 +1,10 @@
 ## 研究总入口｜按范围进入
 
-- **D9 原目录（现役）**：最大不可比度至多 9，按实际宽度核对原义务。宽四：[冻结原键与归一规则](research/d9/D9_W4_085_FORMAL_OBLIGATION_LEDGER_2026-12-12.md) · [现役验收账](research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md)；另见[宽五现役账](research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)、[原字／别名／证明逐键索引](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)及[D9 机制图](research/d9/README.md)。宽度验收以活账末条为准。
-- **Early Prefixes／不限度数（现役）**：[B.6 不限度数证明正文](research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md) · [B.6 专题及核验器目录](research/early-prefixes/unrestricted/b6/README.md) · [按原行查纸笔、承重有限核与冻结证明](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L93)。文件历史上与 D9 文稿同放，不代表限 D9。作者 B.6 的 831 行在 **D9 限定版**与**不限度数版**分别记账；两者均不是上方 D9 原目录的分母。
-- **通用机制／历史档案**：[跨域结构与一般传递](increments/2026-10-19/START_HERE.md) · [非链原权运输边界（独审）](increments/2026-11-11/reviewed-mechanisms/nonchain/READ_FIRST.md) · [历次研究快照](CURRENT_RESEARCH.md)。这里只按实际定理的适用域读；旧快照与现役账分开。
+- [D9 原目录](research/d9/README.md)：最大不可比度至多 9，按真实宽度查原键与验收。
+- [Early Prefixes／不限度数](research/early-prefixes/unrestricted/b6/README.md)：B.6 专题、原行证明与核验器，不并入 D9 原目录。
+- [通用机制](increments/2026-10-19/START_HERE.md) · [历史档案](CURRENT_RESEARCH.md#research-archive)：按机制续读，旧快照不代替现役验收。
 
-以上托管在研究分支。GitHub 可独立达到原证与验收；Notion 用来找机制与比较路线，不是原证的唯一入口。
+先展开[研究目录](research/README.md)，或查看[起读路线](00_START_HERE.md)。GitHub 保存可独立复核的证明与验收；Notion 用于浏览机制。
 
 ## D9 研究入口：按机制找证明
 
