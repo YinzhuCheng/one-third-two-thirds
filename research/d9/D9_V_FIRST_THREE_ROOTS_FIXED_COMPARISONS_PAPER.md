@@ -311,3 +311,52 @@ Independent exact source replay leaves ten positive U singletons in the 338-key 
 Group codec \([tag,aliases]\), aliases \([phase,cid,r,D,T,mode]\) with colex seventh in last digest. All other bare candidates and all W5 grades are excluded.
 
 Real weak-gate control: \(H_6\) followed by complete masks \((7,19)\), width four and max degree six, \(Z=365,N(ba)=120\). The original legal exterior order \((\mathrm{raw}\,7,\mathrm{raw}\,6)\) has 152 head restorations and score 279; its first exterior is not \(R\), and waits \(W\) but not \(u\). This illustrates the strictly weaker first-point condition, not a missing part of the signed proof. No new finite test is required.
+
+## The weak three-roof finite envelope: seventeen different W4 entries
+
+**Not the retired strong 2,396 envelope.** Same actual seven-point ideal \(H=(a,b,u,v,W,S,R)\), physical masks \((0,0,1,1,3,5,7)\), but first displayed physical \(M\) here is 19, 23, or 37. For the indicated W4 original references, complete \(K_v\) in the physical canonical order forces every outsider above \(a\) and forces a first exterior not waiting \(v\) to wait at least one of \(W,S,R\). Indeed choose a true minimal exterior point missing \(a\), or a true minimal exterior point missing \(v,W,S,R\). An exterior ancestor would share the defect; the former also cannot wait \(v\) since \(a<v\). Its complete predecessors are at most \(\{b\}\), or at most \(\{a,b,u\}\), respectively. Such a real point in \(K_v\) could replace the first displayed \(M\) after the identical physical seven, since its complete mask is at most 2 or 7. The fixed actual physical prefix excludes that. **Do not** demand that the first exterior waits \(b,u\) when \(v\) is late, and do not suppress other genuine late exterior relations.
+
+Set \(\delta(ij)=3N(i\prec j)-Z\) on the original uniform restorations of each complete true exterior word. The fixed prices by literal projection are
+\[
+\begin{array}{c|c|l|r}
+ &H\text{ projection}&\text{fixed legal replacement price}&\min\\
+ A&\mathtt{0123456}&\delta(ub)+32\delta(vu)+21\delta(Wv)+17\delta(SW)+7\delta(RS)&57\\
+ B&\mathtt{0123465}&10\delta(vu)+7\delta(Wv)+6\delta(RW)+4\delta(SR)&126 .
+\end{array}
+\]
+Names and directions are chosen by the full reference once, not by the actual late order or before/after a coefficient sign. These are not the original banks nor the previous strong-gate A/B weights.
+
+**Load-bearing finite test.** For actual true exterior cutoffs \(h=(0,b,u,v,w,s,r)\) include the conservative domains \(b\le5,u\le6,v\le4,w,s\le5,r\le6\), \(b\le\min(w,r),\,u\le\min(s,r)\) (all nonnegative). If \(v>0\), require only \(\min(w,s,r)=0\). Each actual exterior has such a vector; this does not identify all envelope vectors with native continuations. Enumerate the displayed integer inequalities, yielding exactly **1,988** early-\(v\) and **968** late-\(v\) vectors, **2,956** in all. Each price uses the same envelope, not one copy per original key.
+
+Exact seven-head ideal recurrence: take \(m=\max h\); states \((I,k)\) with true used head ideal \(I\) and the first \(k\) genuine exterior letters already placed. From \((\varnothing,0)\), append a missing head \(j\) iff all its true head predecessors are in \(I\) and \(k\le h_j\); read the next exterior letter iff \(k<m\) and every head with \(h_j\le k\) is in \(I\). End at \((H,m)\); any later actual exterior letters are forced to occur after the heads **conditional on this fixed exterior order**, not all declared true successors. Accumulate count \(Z\), and for each head transition to its second comparison endpoint add \(3w\) times the path count when the first endpoint is already present, propagating the score sum through all remaining shifts. Finally subtract \(Z\) times the sum of weights. This recurrence gives the exact raw signed score, not conditional probability; two distinct same-gap legal orders remain two distinct paths. Two independent forward/backward implementations reproduce both minima and the two domain counts. It is an active structured finite kernel; no paper claim.
+
+| price | minimizing real cutoff | true complete tail after the seven-head | \(Z\) | hit counts in price order | late-\(v\) minimum |
+|---|---|---|---:|---|---:|
+|A|\((0,1,0,0,1,4,6)\)|\((13,159,415,927,1983,4031)\)|1668|\(616,702,407,441,609\)|588|
+|B|\((0,1,0,0,1,5,3)\)|\((13,159,415,991,2015)\)|1230|\(506,304,316,507\)|291|
+
+Both tails are genuine complete width-four D9 models with a single real exterior chain. They attain the envelope minima as mathematics, not assertions that these tails match all the originally printed \(M\) masks or an additional majority hypothesis.
+
+**Seventeen exact singleton aliases, phase 0/mode 0, ten A and seven B.** The physical marked points in cid252 are actual D23 and D37, both retained in the real exterior; its third original word puts raw8 before raw6 in the *reference*, not in the physical canonical label sequence. Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\); the original proof's full strict predecessor-mask choice, prefix ideal and original conditional weights apply.
+
+| bank | cid/r | flat0 | physical suffix past H | full reference | original colex |
+|---|---|---:|---|---|---|
+|A|88/1|419|19|`01234567`|`[[1,1],[3,1],[5,1],[8,1],[11,1],[15,1]]`|
+|A|88/2|420|19|`01234576`|`[[3,1],[5,1],[15,1]]`|
+|A|88/5|423|19|`01234756`|`[[3,1],[5,1],[14,1]]`|
+|A|89/1|427|23|`01234576`|`[[5,1],[13,1],[14,2]]`|
+|A|89/4|430|23|`01234756`|`[[5,1],[13,1]]`|
+|A|90/1|435|37|`01234567`|`[[3,1],[5,1],[8,1]]`|
+|A|90/2|436|37|`01234576`|`[[8,1],[15,1]]`|
+|A|252/1|1036|23,37|`012345678`|`[[5,1],[8,1],[11,1],[14,1],[19,1]]`|
+|A|252/2|1037|23,37|`012345687`|`[[5,1],[8,2],[19,2]]`|
+|A|252/3|1038|23,37|`012345867`|`[[8,1],[18,1]]`|
+|B|88/3|421|19|`01234657`|`[[3,1],[5,1],[10,1],[11,1]]`|
+|B|88/4|422|19|`01234675`|`[[5,1],[14,2],[15,1]]`|
+|B|88/6|424|19|`01234765`|`[[5,1],[11,2],[15,1]]`|
+|B|89/2|428|23|`01234657`|`[[3,3],[5,3],[10,2],[11,2]]`|
+|B|89/3|429|23|`01234675`|`[[5,1],[13,2],[14,1]]`|
+|B|89/5|431|23|`01234765`|`[[11,1],[14,1]]`|
+|B|90/3|437|37|`01234657`|`[[10,1],[11,2]]`|
+
+Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. The new 2,956 domain remains bearing; no restoration of the older retired strong-gate 2,396.
