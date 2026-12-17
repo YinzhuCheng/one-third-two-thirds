@@ -1731,3 +1731,82 @@ For all 83 W5 keys and their 211 aliases the grouped-object SHA-256 is
 \texttt{63ea9f824191ac81b6d157954694f28e76a3e4d5cb93af842bdd0fd699340d3c}.
 \]
 These use compact JSONL objects with fields \(\texttt{family,key,sources}\), numeric normalized-key order, one LF per object and the frozen packet traversal order for each sources list. They are grouped-object receipts, not the distinct tagged-key receipts earlier in the file. None of these source or mathematical totals is a current grade, a proof-grade increment, or a claim that every mechanism in the full frozen split is paper-only.
+
+## \(Y\)-first: sharp paper replacement for (C77.25), with a separate selector
+
+Exactly the two mathematical canonical keys in the immediately preceding source table, cid123/r1–6 and cid186/r1–6, are meant here (twelve original aliases). Write the complete physical head as \((a,b,u,v,Y,R,T,S)\), masks \((0,0,1,1,m,7,7,7)\), \(m=3,5\). Name the three roots in this order in each *complete original reference*. The price is still \(\mathcal F=\delta(Yv)+\delta(RY)+2\delta(TR)+3\delta(ST)\), a legal fixed replacement, not either historical reference's old coefficients. On the actual D9 width-at-most-five scope, for every fixed complete actual exterior word \(E\) the integer score has the sharp lower bounds
+\[
+ \mathcal F_E\ge642\quad(m=3),\qquad \mathcal F_E\ge648\quad(m=5).
+\]
+The paper proof needs no strict minority and no exhaustion of \(K_v\). The true ideal and original entrance remain; in particular all actual exterior points are above \(a\). The five-antichain \(\{v,Y,R,T,S\}\) implies at least one of their real cutoffs is zero, using the whole word and true incomparability. Head degree budgets give \(h_v\le3,h_Y\le4,h_R,h_T,h_S\le5\).
+
+### Joint slots and exact label sorting
+
+Fix the rest of the word and let \(L_0\) denote the last actual name of \(a,b,u\). All three roots start after \(L_0\). For three nested slot intervals of lengths \(a\le b\le c\) (using \(a,b,c\) locally as numbers) there are \(a(b+1)(c+2)\) actual completions, since each shorter placement splits a real additional hole for the longer interval. At sorted positions \(i<j\) the probability that the longer-cutoff label precedes the shorter one is \(\frac12\prod_{q=i}^{j-1}(d_q+1)/d_{q+1}\), with \(d_i=l_i+i-1\) and \(l_i\) the ordered lengths. This follows by sequential insertion, using the two actual orders in a shared raw hole. If \(Y\) has already been placed and \(h\) common early holes are before it, the ordered roots have respective probabilities \(t,tp,tpq\) to precede \(Y\), where \(t=h/a,\ p=(a+1)/(b+1),\ q=(b+2)/(c+2)\). The formula is linear in \(h\), so it also applies after combining equally weighted same-hole orders.
+
+For \(t\le1/2\), increasing-length assignment \(R,T,S\) minimizes \(2\Pr(TR)+3\Pr(ST)+\Pr(RY)\). Indeed, relative to the identity assignment, the differences for index triples \((R,T,S)=(1,3,2),(2,1,3),(2,3,1),(3,1,2),(3,2,1)\) respectively are
+\[
+\begin{split}
+ &(3-p)(1-q),\\
+ &(1-p)(2-\tfrac32q-t),\\
+ &(1-p)(\tfrac52-t)+(1-q)(\tfrac12+\tfrac32p),\\
+ &(1-p)(\tfrac12-t)+(1-q)(\tfrac32+p(1-t)),\\
+ &(1-p)(\tfrac52-t)+(1-q)(\tfrac52-tp).
+\end{split}
+\]
+These are nonnegative. This is a numerical lower bound on fixed real hole sizes, not a relabeling of actual relations or a change to the fixed price. Without \(RY\) the same proof uses \(t=0\); with at most seven holes, the root term is at least \(2/(b+1)+(b+2)/6\ge4/3\) for integral \(b\ge1\).
+
+### Noncore payments, including the eighth hole
+
+A word family with \(Y\prec v\) and \(Y\) before the common release already has the certain unit \(Yv\) and at most seven root holes. If \(Y\) lies in the release hole *after* \(L_0\) and \(Y\prec v\), there may be only one common early hole before \(Y\). Use the eight-hole bound \(2/(b+1)+3(b+2)/20\ge1.25\) and the genuine single-hole probability \(\Pr(RY)\ge1/8\); their sum exceeds \(4/3\). This branch does not use a two-hole assumption.
+
+When \(Y\) lies in a later exterior gap than \(L_0\), there are two common early holes before \(Y\) whenever the root can reach that far. With actual \(R,T\) lengths \(a_R,b_T\) and common maximum \(N\le8\), this gives \(\Pr(RY)\ge\min(1,2/a_R)\); earlier shorter root inserts do not reduce the proportion of the early interval. If \(S\) is at least as long as \(T\), the bounds depending on \(a_R\le b_T\) or \(b_T\le a_R\) are respectively
+\[
+\begin{split}
+ &\min(1,2/a_R)+(a_R+1)/(b_T+1)+3(b_T+2)/(2(N+2)),\\
+ &\min(1,2/a_R)+2-(b_T+1)/(a_R+1)
+      +3(b_T+1)(a_R+2)/(2(a_R+1)(N+2)).
+\end{split}
+\]
+If \(S\) is shorter, compare the two \(T,S\) assignments at the fixed \(R\): swapping the inverse \(T,S\) lengths improves the root lower expression. When \(T\) is shortest and \(R\) longest the root terms alone are at least \(2+1/(N+1)\) by the displayed comparison product, so adding the true \(RY\) term at least \(2/8\) gives more than \(7/3\). For \(a_R\ge2\) the first expression is bounded below by \(2/a_R+2\sqrt{3(a_R+1)/20}+3/20>7/3\); the second is affine in \(b_T\), and both endpoints \(1,a_R\) exceed \(7/3\). If \(a_R=1\) the possible deficit needs \(N=8,\ k=0\) (where \(k\) is the genuine exterior gap of \(L_0\)) and \(v<Y\). The root and \(RY\) terms together are then at least \(1+2/(b_T+1)+3(b_T+2)/20\ge9/4\), a loss of at most \(1/4\) per word. In that exceptional geometry \(v\) is in a strictly positive exterior hole: to reach eight, both \(v,Y\) must split actual root slots after \(L_0\); if \(v\) were still in the zero hole after \(L_0\), it would also have split \(R\)'s sole allowed hole, contradicting \(a_R=1\). For each fixed such \(v\) position, place the actual \(Y\) in the zero hole just after \(L_0\). Its complete head predecessors are then present, and moving it earlier preserves all the remaining real constraints. This genuine donor hits \(Yv\), has two \(R\)-holes, \(\Pr(RY)\ge1/2\), and at most seven total root holes, giving at least \(3/2\) per restore. Its number of root restores dominates each deficit position (the \(R\)-hole grows and no other nested root interval shrinks). At most four losing \(Y\)-holes are available, with the present \(v<Y\) order required in a shared hole. Thus the same fixed-\(v\) donor pays \(4/4\) or less; \(v\) is never in the zero hole here, so these donors do not overlap the core below.
+
+### The core and late-release bounds
+
+Sort the three actual base lengths \(1\le a\le b\le c\le6\). For \(i=0,1,2\) put \(A_i=a+i,\ B_i=b+i+1,\ C_i=c+i+2,\ Z_i=A_iB_iC_i\) and \(D_i=3A_i(A_i+1)C_i+\frac92 A_iB_i(B_i+1)-7Z_i\). Here \(D_i\) omits \(RY,Yv\), but counts both \(TR,ST\) with their signed weights. With \(h_*=2\) for \(m=3\) and \(1\) for \(m=5\), the \(v,Y\)-before-release prefix counts for neither, only \(v\), only \(Y\), and both are respectively \(3,5,h_*,2h_*+1\); for both, \(Yv\) hits in \(h_*\) of those orders. If \(v,Y\) are both after release in the zero hole, the two actual orders give respectively one and two holes before \(Y\), so use their average \(3/2\) over \(A_2\ge3\). The exact common first-hole lower formula is
+\[
+ B_h=(2h_*+1)D_0+3h_*Z_0+5(D_1+3B_1C_1)
+       +h_*(D_1+3Z_1)+3(2D_2+3Z_2+9B_2C_2).
+\]
+It is affine in \(c\); at \(c=b\) it is concave in \(b\), so use endpoints \(b=a,6\). For \(c=6\), set \(q_*=a-1,j=b-a\) and expand \(K(q_*)+M(q_*)j+N(q_*)\binom j2\). Coefficients in \(1,q_*,\binom {q_*}2,\binom {q_*}3\) are:
+ 
+| \(h_*\) | \(B_h(a,a,a)\) | \(K\) | \(M\) | \(N\) |
+|---:|---|---|---|---|
+| 2 | 1719,1605,825,180 | 784,728,1051,486 | −142,203,324 | 333,162 |
+| 1 | 1611,1407,669,135 | 756,618,879,405 | −108,174,270 | 297,135 |
+
+At \(a=1\) both minima are \(b=2,c=6\). For \(a\ge2\) the increments have \(M,N>0\), yielding first-hole minima \(642,1512,3291\) for \(a=1,2,\ge3\) at \(m=3\), and \(648,1374,2871\) at \(m=5\).
+ 
+For actual late \(k>0\), \(k\le a-1\) and remaining root lengths are at most \(C=6-k\). A deficit can only have both \(v<Y\) before release (use \(D_0\)), or \(v\) before release and \(Y\) in the release hole after \(L_0\) (use \(D_1+3B_1C_1\)). At remaining shortest length \(a'\), completing the square in the middle length gives respective bounds
+\[
+ a'\left(3(a'+1)(C+2)-\frac{(7(C+2)-9/2)^2}{18}\right),
+\quad
+ (a'+1)\left(3(a'+2)(C+3)-\frac{((7-3/(a'+1))(C+3)-9/2)^2}{18}\right).
+\]
+The brief one-variable bounds at \(k=1,\ldots,5\) are \((-94,-48,-21,-6,0)\) and \((-29,-2,0,0,0)\), with the first improving to \(-68\) for \(k=1,a'=1\). The respective true multiplicities are at most \(2(k+1)+\binom{k+2}{2}\) and \(2k+5\). For the first, at \(m=3\) the possible early orders before final \(u\) are \(abvY,bavY,avbY\); the first exterior is after \(v\), giving the two single and one paired interval choices. At \(m=5\) the first multiplicity is no larger. The second arises by inserting the early \(v\) and the other early or late \(a,b,u\) names before the fixed \(Y\)-release hole. Thus \(a=1\) has no late debt, \(a=2\) costs at most 679, and \(a\ge3\) costs at most 1983, leaving the stated strict floor in either type. Same-hole named orders are counted once. The authentic rear chain with absolute masks \((63,383,895,1919,3967)\) on the two actual heads gives \((Z,N(ba),N(Yv),N(RY),N(TR),N(ST))=(1524,492,642,630,589,440)\) and \((1404,372,546,630,546,408)\), attaining precisely \(642,648\).
+
+This removes both previously reported \(2{,}840\)-shape kernels **as mathematical dependencies of (C77.25)** on these two exact canonical keys. Earlier controls and finite proofs remain available historically. Neither a live F admission nor an independent live P/U grade for the two \(Y\)-first keys is inferred; the formal width totals stay unchanged. In particular the source families with \(Y\) second or third are different original keys.
+
+### Separate structured finite selector: \(\delta(Yv)\) or the original equal path \(L\)
+
+Let \(L=\delta(RY)+\delta(TR)+\delta(ST)\) and choose from the whole actual exterior set \(O\), never from one conditional word. If \(O\subseteq U(Y)\), \(h_Y=0\); every late \(v\) hits \(Yv\), and the two-\(v,Y\)-early zero-release score is \((3h_*-p)Z_0+(2h_*-5)Z_1+3Z_2>0\), \(p=2h_*+1\). At a late release the retained zero-hole prefix hits \(Yv\) in a \(2/5\) share for \(m=3\) or \(1/3\) for \(m=5\), leaving a nonnegative group. Thus \(\delta(Yv)>0\).
+
+Otherwise fix an exterior-minimal \(X\parallel Y\) from the true lower ideal of outsiders not awaiting \(Y\). This time use \(G_3=2L+3\delta(ba)\) and \(G_5=L\). The genuine degree-nine \(m=3\) complete control \((0,0,1,1,3,7,7,7,15,19,567,1591,3711)\) has \(Z=35496,N(ba)=12290,L=-549\); strict \(ba\)-minority fails there, so uncorrected \(L\) is not a valid uniform deleted-word claim.
+
+For reproducibility let the seven remaining deadlines be \(z=(b,u,v,y,r,t,s)\) after fixing \(h_a=0\). Require \(r,t,s\le5,v\le3,y\le4,b,u\le\min(r,t,s)\), \(b\le y\) at \(m=3\) or \(u\le y\) at \(m=5\), all nonnegative, and \(\min(v,y,r,t,s)=0\). The literal ideal/outer-position recurrence reads 6,979 vectors per head, with 1,764 at \(y=0\): add a head point only after all actual predecessors and before its true deadline; advance the exterior position only after every due head point has appeared; on finishing the head the remaining outer suffix has one fixed order. Reweight its true \(L,\delta(ba)\) counts to \(G_m\). For each same real \(X\)-deleted exterior word, the possible supports \(I=D(X)\) on the seven names have 18 types: \(v\) alone among \(v,R,T,S\) plus optional \(b,u\), or a nonempty root subset together with \(b,u\) plus optional \(v\). No type waits \(Y\), all wait \(a\). At actual \(X\) hole \(j\), each \(z_i\) is \(\min(z'_i,j)\) if \(i\in I\) and \(z'_i+[j\le z'_i]\) otherwise. True \(X\) holes form an initial segment through \(q\le9-\#\{i\notin I\}\). Any debt requires \(z'_Y=0\); at the always legal first hole the genuine caps on non-predecessors imply the deleted-word individual caps are each one smaller. Test cumulative sums starting at the first nonpositive restored position. The independent ideal recurrence reproduces the following counts and minimum cumulative totals by actual first support priority \(v,R,T,S\):
+
+| Head | Trigger parameters | Initial segments tested | Minimum cumulative score by first support |
+|---|---:|---:|---|
+| \(m=3\) | \(252+124+29+11\) | \(1087+546+78+11\) | \(936,3036,6123,18936\) |
+| \(m=5\) | \(107+48+7+2\) | \(363+214+17+2\) | \(1551,2553,4803,14487\) |
+
+Thus this different route uses 580 true trigger parameter groups and 2318 bounded initial-segment signs. It is structured finite, with no reuse of its deleted-\(X\) reserve across different original words. For \(m=3\) apply the actual strict \(ba\)-minority **after** summing all words: \(2L+3\delta(ba)>0\) and \(\delta(ba)<0\) give \(L>0\). For \(m=5\) no minority input is needed. This separate selector does not bear on the paper reduction of \(\mathcal F\) or make any source-grade change.
