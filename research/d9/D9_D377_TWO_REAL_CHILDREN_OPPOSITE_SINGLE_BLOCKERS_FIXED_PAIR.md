@@ -2790,3 +2790,50 @@ To reconstruct \(\mathcal G(X,Y,k)=(Z,U,V,T,W)\), use the seven true head masks 
 For either price \(H=A,B\), and a side \(\epsilon=\pm1\), compute \(d_j^\epsilon=\min_\ell H(\mathcal G(X_j,Y_j,\epsilon\ell))\) over the above inclusive bound. A lower bound for every actual restored group is \(H(D_0)+\min_{0\le k\le5}\sum_{j=1}^k d_j^\epsilon\), including the zero prefix. This remains a lower bound if the separate minima are incompatible. Enumerating \(x=0,\ldots,4\), \(y=0,\ldots,3\) gives 20 groups, with \(2+17+19=38\) function occurrences per group, **760 with multiplicity, shared by the two prices**, not 760 distinct profiles or 1,520 evaluations. The independently reconstructed minima for \((A,B)\) are \((81,1521)\) on the left and \((385,954)\) on the right. The empty prefix also bounds all common-first groups. Sum all \(\tau\) with their actual restore counts, not equalized normalized weights.
 
 The earlier candidate price is separately negative in the true width-four D9 model obtained from \((0,0,1,1,3,7,5,23,15)\) by adding \((335,847,1887,3935)\): \((Z,N(ba),N(ub),N(vu),N(Cv),N(FC))=(6869,1880,2547,2504,1649,1717)\), with old \(J=-410\). Its \(U,V>0\), so it does not oppose the above implication. **No extension to additional true exterior minima is asserted.** There one cannot classify all later restores using the two private initial segments: an exterior point may be first before both \(p,q\). Failure of a fixed auxiliary price is not failure of the pair implication. No earlier multivariable scan was used or retired, and no original key or status changes here.
+
+## 2026-12-17: a paper two-pair exit directly on the seven heads
+
+This section has a different hypothesis and conclusion from the preceding two-minimum check. Take the same true lower ideal \(Q=(a,b,u,v,C,F,G)\) with masks \((0,0,1,1,3,7,5)\). Every actual exterior point has a head projection containing mask 15 or 23: it waits for \(a,b,u\) and at least one of \(v,C\). No particular exterior witnesses, width, or minority condition are imposed. Only the four **head** degree caps for \(F,G,C,v\) are used; in particular D9 suffices, but no degree cap on exterior points is used. Write \(S=\delta(GF)\), in addition to \(U=\delta(ub), V=\delta(vu), T=\delta(Cv), W=\delta(FC)\), in each complete true exterior word and on the complete law. The three fixed prices are
+\[
+ A=6V+4T+3W+2S\ge150,\quad
+ B=4U+\delta(CF)\ge18,\quad
+ D=11U+5V+4T+\delta(FG)\ge9
+\]
+even per complete true exterior word. Summing with true integer weights, \(U,V,T\le0\) implies \(W<Z\) from \(B\), \(S<Z\) from \(D\), and \(3W+2S>0\) from \(A\). Thus \(FC\) **or** \(GF\) is strictly balanced. This does not prove a single-\(FC\) exit on this larger support gate.
+
+### Exact layers
+
+Fix the complete true exterior word. For \(x=h_F,y=h_G\), the four maxima for \(x,y,h_C,h_v\) are \(6,5,5,4\): the true seven-head incomparable counts are \(3,4,4,5\), and the heads are a lower ideal, so a cutoff counts only incomparable outside points before the first true successor. At least one of \(h_C,h_v\) is zero by the actual first point, with both zero in the empty word. Use
+\[
+ M(x,y)=xy+\min(x,y),\qquad P(y,x)=\sum_{i=1}^{x}\min(i,y).
+\]
+When both \(F,G\) are late, \(P(y,x)\) counts exactly \(G\prec F\), including that one same-hole order; the opposite count is \(P(x,y)\). Inserting \(v\) or \(C\) into late hole \(j\) makes \(X=x+[j\le x],Y=y+[j\le y]\); now \(M=M(X,Y)\), \(P=P(Y,X)\). For late \(C\) add \(h=\min(j,x)\), \(N=hY+\min(h,Y)\), the count with both late \(F,G\) and \(F\prec C\). Counting the remaining bare seven-head lower ideals before the first true exterior point gives the following complete contributions, where the early row uses \(X=x,Y=y\) and the late rows are per actual hole:
+\[
+\begin{array}{c|l|l|l}
+ &A&B&D\\ \hline
+ C,v\ {\rm early}&225+66x-15y-24M+108P&133+96x+4y+12M&114+15x+39y+27M-54P\\
+ v\ {\rm late}&96+27X+3Y-15M+30P&18+18X-Y+2M&81+18X+18Y+3M-15P\\
+ C\ {\rm late}&78-45X+6Y-48M+48P+135h+72N&15+66X-7Y+20M-45h-24N&-21+24X-6Y+15M-24P
+\end{array}
+\]
+These expressions can be reconstructed by the preceding true-ideal recurrence with \(GF\) added as a tracked comparison. Analytically, for each possible late set, enumerate all linear extensions of its complementary early lower ideal in the seven-head poset. For the one- and two-mark rows use the actual available holes and \(M,P\); when \(C,F\) are both late, exactly \(h\) restored \(F\) positions precede \(C\) and splitting \(G\)'s existing holes adds \(\min(h,Y)\) to \(hY\). The \(CF\) and \(GF\) comparisons are never counted by replacing two different true orders in a shared hole by one.
+
+### One-variable lower bounds
+
+For \(A\), the early row at \(x\le y\) is bounded below by \(150-78x+54x(x+1)\ge150\) for integral \(x\); on \(x\ge y\) it increases in \(x\) from the diagonal. A late \(v\) row is positive: for \(1\le X\le Y\), \(114-63X+15X^2\ge48\), for \(X=0\) directly, and on the other side the slope in \(X\) is positive. For late \(C\) after its first hole, if \(X\ge2\) then \(h\ge2\); use \(M-P=P(X,Y)\le Y(Y+1)/2\) to obtain \(33+150Y-24Y(Y+1)+72\min(2,Y)\ge33\) on \([0,6]\) at the integers. \(X=0,1\) are directly positive. Combine the first late \(C\) hole with the early row rather than discard it: for \(x,y>0\) this is \(495+21x+15y+84P(y,x)-72P(x,y)\); \(x\ge y\) gives the claim immediately, and \(x\le y\) gives \(570-333x+78x^2\ge216\) after taking \(y=5\). At \(x=0\) or \(y=0\) the combined row is at least 150 from the same expressions.
+
+For \(B\), all late \(v\) layers are at least \(12\). In the late \(C\) branch \(h\le X,\ N\le M,\ M\le7X\), so a layer is at least \(15-7X-7Y\). If \(x\ge1\), the early amount \(133+96x+4y\) pays at most five such layers with debt at most \(34+7x\) each, leaving at least 24. If \(x=0\), the exact sum at \(\ell=h_C\le5\) is \(133+4y+15\ell-7(y\ell+\min(y,\ell))\). Its endpoints and breakpoint \(0,\min(y,5),5\) give minimum 18, attained at \(y=\ell=5\).
+
+For \(D\), the early row has minimum at least 66: \(M-2P=x(y-x)\ge0\) for \(x\le y\), and for \(x\ge y\) the nontrivial endpoint \(x=6\) gives \(204-123y+27y^2\ge66\) at the integers. Late \(v\) reduces to the diagonal and \(X=7\) (for \(X\le Y\) the slope in \(Y\) is positive); the latter is \(207-63Y+(15/2)Y(Y-1)\ge42\). For late \(C\) and \(X\ge1\), the diagonal gives \(-21+18X+3X(X+1)\ge3\); on \(X\le Y\) the slope in \(Y\) is positive, and on \(X\ge Y\) reduce to the diagonal, \(Y=0,X=1\), or \(X=7\). The latter expression is **\(147-66Y+12Y^2\ge57\)** at integer \(Y\), not the earlier \(-51Y\) expression. For \(x=0\) the exact total at \(\ell=h_C\) is \(114+39y-21\ell-6(y\ell+\min(y,\ell))\), decreasing in \(\ell\), so at least \(9+3y\ge9\).
+
+### True sharp models
+
+Append the following complete masks to \(Q\). All three are true width four D9 with a single exterior order.
+
+| Extra masks | \(Z\) | \(N(ba)\) | \((U,V,T,W,S)\) | equality |
+|---|---:|---:|---|---|
+| \((63,191,447,959,1983)\) | 321 | 100 | \((-27,-18,69,60,-99)\) | \(A=150\) |
+| \((47,175,431,943,1967)\) | 816 | 230 | \((63,-18,-426,1050,-309)\) | \(B=18\) |
+| \((111,239,495,1007,2031)\) | 301 | 80 | \((68,-58,-136,365,206)\) | \(D=9\) |
+
+A direct ideal-count check on 420 short cutoff profiles is independent calibration, not a load-bearing finite sign scan. This theorem is not a repair of the previous multi-minimum single-price proofs, and changes no original key or classification.
