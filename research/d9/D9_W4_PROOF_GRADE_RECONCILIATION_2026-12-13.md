@@ -1391,3 +1391,13 @@ The [complete paper proof without the 24-endpoint table](https://github.com/Yinz
 The original singleton match is disjoint from every previous W4 intake. Sorted typed tags / grouped aliases / actual colex-explicit groups SHA-256: 7e6c329cfdc1e5ce0f0f3167882fa0dc92639ff5e3a60c37c0eae6016460bca0 / a10630aea6257edb05af690208a7e015a45c3844fd550ee21dc9c2a5e696a1ba / ac1604303ee2ada66008a0e9b535ec887fefa7e0046b9574cc9253e057dc8a19. Only these five original W4 keys are admitted; W5 is unchanged.
 
 **Current exact grades:** paper **51,513 / 52,234 (98.61967%)**, 59,322 aliases; structured finite **275 / 334**; unclassified **446 / 582**; accepted proof union **51,788 / 52,234 (99.14615%)**, 59,656 aliases. Change: **five U→P / five original aliases**.
+
+## Three more W4 D11 unit-price paper admissions
+
+Exact phase-0/mode-0 two_chain singletons ord770/cid202r1, ord772/cid203r1 and ord778/cid207r1, original literal 01234576. The actual head starts \((0,0,1,1,2)\), with last three masks respectively \((11,15,43),(11,15,47),(11,43,47)\). Original colex \([[3,1],[13,1]]\) for 770 and \([[3,1],[12,1]]\) for 772/778 are precisely the two unit reverse events \(v\prec u,\ S\prec T\).
+
+The [same original-price paper proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5bf7f2e98361f5bb2c94f94c3abc136976c32885/research/d9/D9_TWO_CHAIN_LOW_RANK_D11_WITH_D13_DONOR.md#L199-L252) uses the complete true first gate \(c,R\), or \(S\), and the actual \(h_S\le6\). It keeps the late \(R\) groups even where their scores are negative; the \(R\)-early reserve is disjoint and pays those holes only once. The full raw score is at least 232 per true exterior word, without strict \(b\)-minority. Releasing \(S\)'s degree gives a genuine out-of-D9 negative control, not a D9 counterexample and not an optimality claim for the window cap.
+
+All three original aliases match their exact singleton keys in the current W4 U complement. Sorted typed tags / full colex-explicit groups SHA-256 are 2a93a809857511d6d0bbeb5ac911f52b4015edf8fc88ac6609a32df9164e2e9b / 8013218730ec095cee408af194bca50593822c71ceea16a9dc5c1d351c732a32; the grouped W4 U replay without colex is 967c256ff333787b5f96bcc42c9cdc43301239f9fcd9cfeb18b5b7c413b48f86. No W5 credit, active finite debit, or other D11 original reference is included.
+
+**Current exact grades:** paper **51,516 / 52,234 (98.62542%)**, 59,325 aliases; structured finite **275 / 334**; unclassified **443 / 579**; accepted proof union **51,791 / 52,234 (99.15189%)**, 59,659 aliases. Change: **three U→P / three original aliases**. Exact W4 two_chain U residual: 73 keys / 87 aliases.
