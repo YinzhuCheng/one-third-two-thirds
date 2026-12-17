@@ -376,3 +376,71 @@ Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped /
 | Q3 | \(63,103,615,447,2495\) | \(5/8\) | \((13598,8188,8377,9615)\) |
 
 Q2b 的固定 \(R\prec T\) 概率为 \(545/806>2/3\)，但例如 \(S\prec R\) 仍处于普通平衡区间。Q3 是一个真实 13 点模型：所列三个方向的概率都大于 \(3/5\)，前两个仍处于 \([1/3,2/3]\)。不主张 13 点是最小规模，也不否定同头的弱首门有符号评分定理。**零原键、零评级或覆盖变化。**
+
+## Double D7: a common-miss cap and the tight-interval obstruction
+
+This is a different target from both the weak-first-gate path score and NEON-D9-1217-B. Use the real eight-point ideal \((a,b,u,v,C,F,G,e)\), complete masks \((0,0,1,1,3,5,7,7)\), D9, and every actual exterior point strictly above \(a\). Let \(J\) be the exterior points waiting neither \(G\) nor \(e\). This is a downset in the **induced exterior order**, so among complete real exterior words, \(\max_\tau\min(h_G,h_e)=|J|\): the first exterior point that waits either root ends the initial segment in \(J\), and an exterior order can list \(J\) first.
+
+### At most two common misses: structured finite, not paper
+
+Fix a complete actual exterior word \(\tau\), denote its number of completions by \(Z_\tau\), and write \(d_\tau(pq)=53Z_\tau-80N_\tau(p\prec q)\). The one fixed score is
+\[
+L_\tau=d_\tau(uv)+2d_\tau(vC)+2d_\tau(CF)+d_\tau(FG)+d_\tau(Fe).
+\]
+Only the two genuinely symmetric root names can be ordered by their cutoffs in the count; the displayed score is unchanged by switching the two. In the order of the eight head labels a necessary envelope for the actual cutoff vector is
+\[
+a=0,\quad b\le\min(c,g),\quad u\le\min(f,g),\quad
+v\le3,\quad c,f\le4,\quad g\le2,\quad g\le h\le5
+\]
+where \(g,h\) are the sorted two root cutoffs, and the other lower-case letters here are cutoff lengths. No ambient width or separate strict-minority assumption enters this inequality.
+
+On deleting \(G,e\) inside a true carrier, their actual slot lengths have a common lower end. Call them \(A\le B\), and let \(p\) be the number of actual slots before \(F\) from release, zero if \(F\) already occurred. Then \(Z_0=A(B+1)\) and \(N(GF)+N(eF)=(B+2)\min(A,p)+A\min(B,p)\). The extra \(A\) in \(Z_0\) counts the second true same-hole order. The group's exact score is
+\[
+(211-80[uv]-160[vC]-160[CF])\,Z_0+
+80\{(B+2)\min(A,p)+A\min(B,p)\},
+\]
+where the bracketed events are fixed in the carrier. Individual carriers may be negative.
+
+Eight cutoff blocks suffice. Their coordinate endpoints and the results of the common recursion are:
+
+| Lower cutoff | Upper cutoff | Guaranteed base | Removed debt from first gap | From second gap | Bound |
+|---|---|---:|---:|---:|---:|
+| 00000000 | 00034405 | 27240 | 7612 | 0 | 19628 |
+| 00000011 | 02034025 | 26836 | 11199 | 7100 | 8537 |
+| 00000111 | 00230425 | 37096 | 325 | 32079 | 4692 |
+| 00001111 | 02134125 | 58892 | 13289 | 34875 | 10728 |
+| 00001211 | 01031425 | 74066 | 9424 | 62515 | 2127 |
+| 00101211 | 01231425 | 80640 | 10778 | 68023 | **1839** |
+| 00002211 | 02204425 | 107228 | 20305 | 71630 | 15293 |
+| 00012211 | 02234425 | 231516 | 49342 | 69476 | 112698 |
+
+Choose the first applicable branch \(g=0,\ f=0,\ c=0,\ f=1\); next \(c=1\) split by \(u=0\) or \(u\ge1\); finally \(c,f\ge2\) split by \(v=0\) or \(v\ge1\). Coordinate implications give the displayed block bounds. For reproducibility, initially give each word score 371. In a gap restore an ideal \(B\) of the remaining marked set \(D\), summing **all** legal orders of \(B\) within that same gap. In a group of mass \(z\), placing \(i\) subtracts \(zw\) from the accumulated raw score \(t\) for each still-future target of the five respective edges of weights \(80,160,160,80,80\). Call the resulting pair \(\mathcal B(D,B;z,t)\). For a group that first missed its lower cutoff, the conservative continuation \(M\) is
+\[
+M(D,j,z,t)=
+\sum_{k=j}^{\min_{i\in D}H_i^+}
+\min\!\left(0,\ \sum_{\substack{\varnothing\ne B\subseteq D\\ B\ {\rm ideal}}}
+ M(D\setminus B,k+1,\mathcal B(D,B;z,t))\right),
+\]
+with \(M(\varnothing,j,z,t)=t\), and an empty sum zero. A realized \(k\) must combine all its actual ideals before clipping, while a prohibited \(k\) has contribution zero. Summing negative parts therefore gives a lower bound by induction; it does not replace actual exterior weights with equiprobable conditions. To make the table, advance gaps \(0,1,2\), keeping groups still able to meet every lower cutoff; at the first missed lower cutoff apply \(M\) to the remaining head groups. The fully retained base uses only the lower cutoffs, and the gap-2 debit is zero in all rows.
+
+If remaining edge weight is \(w(D)\), prune \(t\ge z w(D)\) as nonnegative and restore all upper possibilities for \(t\le0\) as a lower bound. A remaining singleton needs no sign test; two remaining labels of an edge of weight \(w\) use the same-hole plus early-source expression \(\sum_k\min(0,2t-wz+(H_{\mathrm{target}}^+-k)(t-wz))\), with \(j\le k\le\min(H_{\mathrm{source}}^+,H_{\mathrm{target}}^+)\). In the other mixed cases deduplicate using \((D,k,H^+|_D,(z,t)/\gcd(z,t))\) at **actual first occupied gap \(k\)**, not the recursion start \(j\). The independent check gives respectively \(54,25,18,12,4\) positions for three through seven remaining labels: **113** in total (using \(j\) instead is a different inventory of 101). Thus \(L_\tau\ge1839\) for \(|J|\le2\); the 113 positions still bear the proof. This does not replace the full support-seven route or its 15,568-check family. No original key is added.
+
+### Four common misses: a true tight-interval countercontrol
+
+To the eight physical masks above append
+\[
+(31,319,959,15,895,1023,8191,2111,32767,35071).
+\]
+This is a complete true poset of width five and maximum incomparable degree nine. All actual exterior points wait \(v\), so \(K_v=H_8\). The distinct root successors include raw10 only over \(e\) and raw12 only over \(G\); the common-miss set is the four actual points \(\{8,9,11,15\}\). A five-antichain is \(\{4,5,6,7,11\}\); the five chains \(0<2<5<9<10<14<16,\ 1<4<8<13,\ 3<11<15<17,\ 6<12,\ \{7\}\) cover all points.
+
+The original whole-ideal recurrence gives \(Z=3{,}906{,}950,\ N(ba)=1{,}160{,}106\). For
+\[
+(ab,bu,bv,bF,uv,uC,vC,vF,vG,ve,CF,CG,Ce,FG,Fe,Ge)
+\]
+the exact hit counts are
+\[
+(2746844,2618152,3046726,3670712,2588442,3178746,
+2591640,3086192,3391856,3391856,2591894,3068619,3068619,
+2589975,2589975,1953475).
+\]
+The actual automorphism \((G\ e)(10\ 12)\) also fixes the final \(1/2\). Among all sixteen incomparable head pairs, only \(Ge\) lies in the strict \((27/80,53/80)\) band; the other listed directions exceed \(53/80\). In particular \(Fe\) is still in the **ordinary** \([1/3,2/3]\) interval. This rejects the tight target when discarding \(Ge\), not ordinary balanced-pair existence, the separate \(|J|\le2\) argument, or any original catalogue grade.
