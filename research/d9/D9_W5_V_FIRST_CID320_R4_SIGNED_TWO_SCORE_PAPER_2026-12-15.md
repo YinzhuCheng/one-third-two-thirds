@@ -149,3 +149,66 @@ For the original exterior word \(E\), \(d\le\min(j+1,7)\) and \(0\le j\le g\le8\
 For a diagnostic only, the complete true tail \((47,575,1663,3711,7807,15999)\) yields under the four physical supports \(N=10720,10244,9805,9561\) and \(Q=2571,2061,1476,1221\); the last support has \(N(s\prec W)=3438\). These models are not a cutoff grid. The theorem here does not credit or claim a grade for the alternative weighted price on the lower supports.
 
 **Source check.** The preserved original 085 packet has SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. The four normal tails are \(151,183,215,247\) after the preserved relative prefix \((0,0,1,1,7,3,7,23)\). Relative order of the distinguished first four physical labels is unchanged. The four grouped singleton source records have tagged/colex-explicit SHA-256 07b5e2928fcb48d38c58edf415930b4f31c93e5bb67429f9a6ec15d64e0e977e / 1caf7e25a06606799fd3d2eb7645d2ea834e6fe0c67385e8cba1f5a48a5f5b48; grouped W4 U-replay SHA-256 (without colex) 62b42b051495db4c8f2e45b6187416c6398b008326675d44ce4eeddebbb72598. Exactly four previously unclassified W4 aliases are involved. No W5 grade is inferred and no active finite bank is retired.
+
+## Five low original gates: retain the two unit comparisons, without a cutoff table
+
+This is a different W4 source cohort from the four original three-price high gates above. The physical nine-point ideal on \((a,b,u,v,W,r,s,f,t)\) has complete masks \((0,0,1,1,3,7,7,39,m)\), \(m=71,87,103\). The original unit score per word is \(Y=3([W\prec r]+[s\prec W])-2\). Both events are true inverse directions of every listed reference. We prove strict positivity on each complete actual exterior word of the nine marks. No third comparison, width-specific exclusion or strict minority is needed for this inequality.
+
+### True gate, strengthening, and the original relative deadline
+
+In complete original canonical \(K_v\), any minimal genuine exterior missing all \(v,r,s\) cannot wait for \(f\) (which waits for \(r\)) or \(t\) (which waits for \(s\)); its whole predecessor mask is at most 23, and it would preempt the printed 39. Thus every true exterior waits for at least one of \(v,r,s\). Add the legitimate relations \(W<t,r<t\) and take transitive closure. Every removed old word has \(t\prec W\) or \(t\prec r\). The first forces \(s\prec W\); in the second, either \(W\prec r\) or \(t\prec r\prec W\) so \(s\prec W\). All removed words score at least one. The strengthened true head is 119; we only carry the original gate into it, not a new canonical exhaustion or minimality claim.
+
+Unmark \(f\) but keep it as an actual point in the complete bottom word \(E_0\), and write \(w,\sigma,V,g\) for the true exterior deadlines of \(W,s,v,t\) in this strengthened order. Actual D9 head misses give \(w\le5,\sigma\le6,V\le3\); the six misses of \(v\) are \(b,u,W,r,s,t\). **Before adding the edges**, \(t\parallel v\) and \(t\) misses at least one of \(W,r\). Those two misses are outside \(E_0\), so before strengthening it has at most seven incomparable points in \(E_0\). Strengthening cannot increase that number, hence \(g\le7\) in the actual strengthened word. No point of \(E_0\) is an ancestor of \(t\), so its genuine restorations form exactly the initial interval \(j=0,\ldots,g\). After restoring \(t\) at \(j\), the true cutoffs of \(W,r,s\) are clipped to \(j\); the \(v\)-deadline is \(\ell=V+[j\le V]\) since \(t\parallel v\). The resulting outer word \(E'\), including \(f,t\), still obeys the actual \(v,r,s\) first gate.
+
+### Same-hole counts, and payment inside each late \(r\) hole
+
+Let \(L\) be the last of \(a,b,u\). Hold an actual \(r\) position. In the common release group use \(n\) holes after \(L\) and before \(r\), and \(x,y\) actual initial hole lengths after \(r\) for \(W,s\). Set \(k=\min(x,y)\). Their total recoveries are \(n(n+1)+n(x+y)+xy+k\); \(k\) keeps the second actual order in a common late hole. The centered hit excess is \(\binom{n+1}2-ky+\binom{k}2\) from the two orders \(s\prec W\prec r\) and \(r\prec W\prec s\), respectively. Consequently their raw score is
+\[
+ P_n(x,y)=\tfrac52n(n+1)+n(x+y)+xy+k-3ky+3\binom{k}2 .
+\]
+If \(W\) was already before \(L\), the remaining score is \(M_n(y)=n+y\). If \(W\) cannot be after \(r\) the first event already hits; if \(s\) cannot be after \(r\), either \(W\) is early or \(s\prec W\).
+
+Fix an actual late \(r\)-hole \(e\ge1\) with both \(W,s\) allowed late. The first exterior in \(E'\) then waits for \(v\), so \(v\) is early. When no exterior precedes \(L\) the true late-\(W\) prefix multiplicities give \(5P_{e+1}+3P_{e+2}\): of the eight orders of \(a,b,u,v\) with \(a<u,v\), three have \(v\) after \(L\), where it splits one extra hole. With \(i\ge1\) actual exterior labels before \(L\), that last name can only be \(b\) or \(u\). Their true release provides at most \((i+2)+(i+3)=2i+5\) prefixes after accounting for the other name in the fixed \(a,v\)-and-exterior skeleton. Use \(P_{e-i+1}\) there. Early-\(W\) terms are nonnegative independently.
+
+For the lower bounds one may cut \(x>y\) to \(x=y\), deleting only positively scored later \(W\) holes. For \(x\le y\),
+\[
+ P_n=\tfrac52 n(n+1)+ny+(n-\tfrac12-2y)x+\tfrac32 x^2 .
+\]
+Minimize \(P_2\) and \(P_1\) using \(y\le6\), and complete the square at the neighboring integral \(x\): \(P_2\ge9,\ P_1\ge-11\). Only \(i=e\) can therefore owe. At \(e=1\), \(5P_2+3P_3+7P_1\ge70\): the affine coefficient in \(y\) is nonpositive for integral \(x\ge1\), and \(y=6\) gives \(356-\tfrac{323}2x+\tfrac{45}2x^2\), minimized on integers at \(x=4\). At each subsequent \(e\) the donors increase by at least \(8(P_3-P_2)\) and the added possible debt is at most 22, still within the same actual hole. There is no transfer of credit from the zero hole.
+
+### Zero \(r\) hole: the actual initial segment stays positive
+
+For a restored \(t\) in hole \(j\) let \(x=1+\min(w,j)\), \(y=1+\min(\sigma,j)\). The three disjoint zero-hole \(v\) branches \(v\prec L,\ L\prec v\prec r,\ L\prec r\prec v\) still in zero give late/early \(W\) multiplicities \(5/5,3/2,3/2\). The last simultaneously splits one true hole for each of \(W,s\). Put
+\[
+ E(x,y)=3P_1(x,y)+2M_1(y),\quad
+ B(x,y)=5(P_1+M_1)+3P_2+2M_2+E(x+1,y+1)
+\]
+where the unshifted terms use \(x,y\). A true late \(v\) in hole \(h\) supplies exactly \(E(x+[h<x],y+[h<y])\), keeping the separate legal order on its own side of a split. Thus the complete zero-hole score for this \(j\) is \(B(x,y)+\sum_{h=1}^{\ell}E(x+[h<x],y+[h<y])\).
+
+For fixed \(x\), the backward first difference of \(P_n(x,y)\) is \(n+x+1-3y\) up through \(y=x\), then \(n-2x\). Thus \(E,B\) are discretely concave below \(x\) and decrease above it. Also \(B(x,1)-B(x,x)=(x-1)(11x+10)/2\) and \(E(x,1)-E(x,x)=(x-1)(3x+2)/2\). Therefore, for a cap \(J\ge x,y\), replacing \(y\) by \(J\) is a lower bound: below \(x\) compare its endpoints, above \(x\) use decrease. Apply this separately after each genuine split; \(y+[h<y]\le J+[h<J]\) and \(x+[h<x]\le J+[h<J]\). In particular we may lower by using \(m_0=w+1,\ y_j=1+\min(6,j),\ x_j=\min(m_0,y_j)\). On \(x\le y\) there are the short closed forms
+\[
+ E=17+5y+(\tfrac32-6y)x+\tfrac92x^2,\qquad
+ B=101+17y+(\tfrac{23}2-22y)x+\tfrac{33}2x^2 .
+\]
+
+For \(j\le3\) each lowered layer is positive: \(B>80\) for \(y\le4\) and \(E\ge-4\) for shifted \(y\le5\), by completing the square and checking the two ends of the resulting concave functions of \(y\); at most four \(E\)'s occur. For \(j\ge4\), \(\ell=V\) is fixed. Each term either has constant \(x\) and increasing \(y\) or moves along \(x=y\ge5\), with the corresponding shift if both coordinates are split. There its differences are \(23-11y\) for \(B\) and \(5-3y\) for \(E\). Thus these later layers are nonincreasing; cumulative positivity for the full eight positions implies positivity for every shorter actual prefix, by concavity of the cumulative tail.
+
+For \(j=0,\ldots,7\), \(y_j=1,\ldots,7,7\). Let \(t_0=m_0-4\). Summing \(B(y,y)=101+(57y-11y^2)/2\) through \(m_0\), then the affine \(B(m_0,y)\) through 7 and counting \(B(m_0,7)\) again, gives
+\[
+ \sum B=393+(305t_0+279t_0^2-44t_0^3)/6\ \ge393 .
+\]
+For \(0\le t_0\le2\) the remainder is nonnegative; for negative \(t_0=-a\) use \(a(-305+279a+44a^2)\ge18a\). For any fixed \(1\le h\le V\le3\), let \(D_h=\sum_j E(x_j+[h<x_j],y_j+[h<y_j])\). If \(h\ge m_0\), put \(a=3-m_0\). The unshifted sum is \(2+48a+51\binom a2+12\binom a3\); the shift adds \((5-6m_0)(8-h)\ge-65\). If \(h<m_0\), relative to the sum \(D_0\) that shifts every \(x,y\), omit only the first \(h\) diagonal differences \(5-3y\), whose sum is at most 2. Putting \(u_0=m_0-3\), \(D_0+105=-2u_0(u_0^2-9u_0+5)\ge0\) for the integers \(-1,\ldots,3\). Thus each \(D_h\ge-107\). Finally the single extra \(h=V+1\) term for \(j\le V\) has no split, since \(x_j\le y_j\le j+1\), and \(E(x_j,y_j)>0\) for \(y_j\le4\); \(j=0\) gives 22. The full lowered sum is therefore at least \(393-3\cdot107+22=94\), without using the 24 endpoint scores of the initial proposal.
+
+Combining independent late \(r\) payments and the true zero-hole prefix, then summing the actual positions of the unmarked \(f\) against a fixed original nine-point exterior word, proves the strict original two-price score. The original removed words in the strengthening step never lower the resulting score.
+
+### Exact W4 source and boundaries
+
+| Original ordinals | Exact singleton aliases | Physical \(m\) | Original references |
+|---|---|---:|---|
+| 1195,1196 | cid319/r3 and cid319/r4 | 71 | 012354678, 012354687 |
+| 1199 | cid320/r3 | 87 | 012354678 |
+| 1203,1204 | cid321/r3 and cid321/r4 | 103 | 012354678, 012354687 |
+
+Each is phase 0/mode 0 and has exactly one alias. Physical unordered incomparable pairs are enumerated by increasing larger physical label then smaller label, only then oriented against the complete reference: the original colex \([[7,1],[9,1]]\) means \(W\prec r,s\prec W\) in all five. Frozen native phase source SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. Sorted singleton tags / groups without colex / groups with actual colex SHA-256: 7e6c329cfdc1e5ce0f0f3167882fa0dc92639ff5e3a60c37c0eae6016460bca0 / a10630aea6257edb05af690208a7e015a45c3844fd550ee21dc9c2a5e696a1ba / ac1604303ee2ada66008a0e9b535ec887fefa7e0046b9574cc9253e057dc8a19.
+
+The common actual tail \((167,703,1727,3775)\) gives original scores 1343,745,1014 for the three physical supports, with a genuinely negative last \(t\)-layer \(-86\) in each. Naked 119 does not imply \(g\le7\): the true tail \((167,679,1727,3775,7871,16127,32511)\) gives \(Z=8123\) and \(Y=-91\) when \(g=8\). A hidden witness with an additional physical 55 predecessor, full head through 39 followed by \((55,375,167,1199,3263,7359,15871)\), gives \(Z=20994\) and \(Y=-621\). These are failures of the proposed extension of the score, not new graded keys and not counterexamples to the full original conjecture. No 119, hidden witness, cid320/r4, or W5 item enters this receipt.
