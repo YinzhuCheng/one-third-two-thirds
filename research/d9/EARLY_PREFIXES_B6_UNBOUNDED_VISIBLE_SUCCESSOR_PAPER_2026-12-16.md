@@ -2985,3 +2985,53 @@ Use \(R=0\) for the independent \(\Phi\) test. The independently replayed node c
 In the L692 calibration with beginning exterior supports \(9,27\), the single last-cut subblock at \(I=31\) has \((N,T,N(w\prec z),N(z\prec e))=(42,336,0,9)\), whereas the **entire** second layer is \((51,408,0,11)\). Neither may be confused with the early prefix total or averaged with another exterior word. The full actual exterior chain with supports \(9,27,27,63^{10},127\) gives L692 exact \(Z=4620,\sum Q=226852\); the physical exchange uses \(5,23,23,63^{10},127\) for L694 and gives the same counts. Every exterior label also waits for the earlier chain. Thus the certified bound \(L=56713/1155\) really is attained.
 
 The five source identities are distinct and have zero overlap with the old 475. They enter as **structured finite, not paper**: unrestricted B.6 is now **480/831 = 446 paper + 34 structured finite**, with 351 local obligations not yet replaced. Original A.6/A.7/unrestricted A.9 and \(q_0\) remain upstream. This records no old per-row sign-call estimate, open-side-label result, separate 105-candidate credit, D9-limited change or width grade change.
+
+## §42. One paper restoration for six seven-label forks
+
+Retain the five exact source keys L249/682/684/692/694 of §41 and the additional [frozen L703](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L703), \((t,m,D)=(3,7,(0,0,1,1,5,9))\). In the real seven-label ideal \(a,x,u,b,z,w,y\), \(y\) is the last minimum; it is physically present but does not add a mask to any six-mask source key. Let \(e\) be the unique first-four label missing from \(D(z)\cup D(w)\); in the six rows in order 249,682,684,692,694,703 its actual label number is \(4,4,3,4,3,2\) respectively. In each head \(w\) has two complete predecessors, the union of \(D(w),D(z)\) has three labels, and \(e\) waits for neither \(z\) nor \(w\).
+
+Use the different fixed score
+\[
+ Q'=2f_y-1+48[y\prec w]+\tfrac{21}{2}[w\prec z]+4[w\prec e]+3[z\prec e].
+\]
+The four comparisons are original inverse directions on all six source heads. Original A.6 at \(q_0=.333334\), A.7 and unrestricted A.9 retain their true assumptions and perturbation; as in §41, \(2h_y-1<16.102\), including when there is no eighth point. Thus the original entrance gives \(\mathbb E Q'<16.102+65.5q_0=37.935377\). We prove that on every finite true continuation of these heads,
+\[
+ \mathbb E Q'\ge L'=3243/85=38.15294117\ldots.
+\]
+This is a new paper proof of local exclusion. It is not an alteration of the different, sharp §41 score or its 82-node dependency.
+
+### True restoration with the absolute w rank
+
+Fix an entire genuine exterior word and delete \(y\). In a bottom word let \(j\) be \(w\)'s actual absolute rank, \(K\) the number of genuine initial restoration gaps before the first \(y\)-successor (including the end gap if none), and \(k\) the number of real exterior labels before the six core labels are all present. Write \(H=\tfrac{21}{2}[w\prec z]+4[w\prec e]+3[z\prec e]\). The actual restore mean is \(K+48\min(j,K)/K+H\). For \(j>K\) it is at least 49; otherwise \(2\sqrt{48j}+H\) is a valid lower bound. A block with common \(K\), bottom-word count \(N\), rank sum \(T\), and comparison sum \(B\) has exact average \(K+48T/(KN)+B/N\), not an unweighted mean of groups.
+
+**When \(w\) is not last.** For \(w\prec z\) and \(j=3\), both actual \(w\)-predecessors already appear, hence \(w\prec e\); the bound is \(24+10.5+4=38.5\). For \(j\ge4\) the radical plus 10.5 already exceeds \(38.21\). With \(z\prec w\prec e\) one has \(j\ge5,H=7\), and \(j\ge6\) is safe. The only joint block here has \(j=5\). Its first five names are precisely the five core names other than \(e\), with no exterior point before them. Fix the entire real suffix, and use all legal orders on this first-five set. The two actual maximal labels \(z,w\) can appear in either direction when moving \(z\) last. Each resulting order has at most five reverse choices of the old position of \(z\), so at least one fifth of the block has \(w\prec z\). Throughout \(e\) remains later than both, and \(K\) is unchanged. The weighted bound is
+\[
+ \tfrac45(2\sqrt{240}+7)+\tfrac15(24+10.5+7)>38.68 .
+\]
+Reserve that full block before using the individual estimates; never reuse its positive words.
+
+**When \(w\) is last.** Now \(j=6+k\); \(k\ge2\) is already safe by \(2\sqrt{384}\). For \(k=1\) let \(g\) be the actual first exterior point. If it waits for \(y\), then \(j>K\); if \(z\prec e\), the extra 3 already suffices unless the word is placed into a joint block below. The only loss candidate is \(e\prec z\prec w\), with \(g\) not waiting for \(y,w\).
+
+If \(g\prec z\), remove \(z\), then put it immediately after \(w\), holding the entire other sequence fixed. This is legal: the actual \(g\) was already earlier, \(z\) has no core successor, and no second exterior label is crossed. The original \(e\), \(D(z)\), and their true prerequisites contain at least three first-four labels before \(z\), and \(g\) is also there, giving at most two old \(z\)-slots before \(w\). The donor still has \(e\prec w\); it has \(w\prec z\), \(j=6\), and the same \(K\) (same completed core and \(g\) before the unchanged suffix). Its mean is at least \(2\sqrt{288}+10.5\), paying the at most two deficiencies \(L'-2\sqrt{336}<1.493\) each. These donors are disjoint from the previous first-five group, in which \(e\) is late; remove each used donor from the independent positive group before summing.
+
+If \(z,e\prec g\prec w\), include **all** these last-\(w\) words, even the positive \(z\prec e\) ones, in a block with the \(k=0\) bare-core words for this same \(E\). Both complete the same actual core and \(g\) before their unchanged suffix. Since \(g\) does not wait for \(y\), they have the same \(K\). Write \(H_*=\downarrow\{z,e\}\), with the two named labels included, and \(J=H_*\cup(D(g)\cap[6])\). In each of the six actual heads \(H_*\) is a four-label ideal inside \([5]\); the only further label that could join \(J\) without \(w\) is the remaining genuine \(w\)-predecessor. Hence \(J=H_*\) or \(J=[5]\). The block is exactly obtained by inserting one genuine marker waiting for \(J\) into all the bare-core words. Inserting after the entire core represents \(k=0\); if it inserts earlier then \(w\) must be missing (otherwise all its predecessors and \(H_*\) are present and the core is complete), and \(w\) ultimately comes last. If the exterior is empty or cannot contribute this early block, the bare core is covered on its own. This partitions the original law with the earlier donor group and the independent cases.
+
+### Fixed short moments and the integer hole minimum
+
+The \(N,T\) columns count bare/marker words and true \(w\)-rank sums; \(V,W,S\) count \(w\prec z,w\prec e,z\prec e\). Enumerate legal orders of the six actual core names; for a marker, insert it at each gap with \(J\) already present. This changes the \(w\)-rank by one just when the marker precedes \(w\). No exterior-size grid is used.
+\[
+\begin{array}{c|r|rrrrr|r}
+\text{head}&J&N&T&V&W&S&\text{a minimizing }K\\\hline
+249&-&20&100&9&9&10&15\\249&27&30&170&9&9&15&16\\249&31&28&156&9&9&14&16\\
+682&-&45&231&19&15&19&16\\682&27&71&413&19&15&31&17\\682&31&65&371&19&15&28&17\\
+692&-&42&214&19&14&16&16\\692&27&65&375&19&14&25&17\\692&31&60&340&19&14&23&16\\
+703&-&36&182&18&10&10&16\\703&23&55&315&18&10&15&17\\703&31&51&287&18&10&14&16
+\end{array}
+\]
+Rows 684 and 694 share the moments of 682 and 692 respectively by the true exchange of \(u,b\) in the bare order computation; their \(H_*\) has mask 23. The scored side label and the marker support follow this relabeling; the source inverse directions are checked in their own actual physical orders.
+
+For these moments, \(B=10.5V+4W+3S\). The consecutive integer difference in \(K+48T/(KN)+B/N\) is \(1-48T/(NK(K+1))\), so evaluate at the first positive \(K\) with \(K(K+1)N\ge48T\). The minimum of the listed values is the L703 mask-23 row, exactly \(3243/85\). A true L703 exterior chain with head supports \(23,63^9,127\), each point also waiting for every earlier chain point, attains it: the count is 935, \(\sum(2f_y-1)=15895\), and the four comparison hits in score order are \(315,306,170,255\), giving \(35673/935=3243/85\). This is sharpness for the local six-head family, not a violation of the full author entrance.
+
+### Exact admission boundary
+
+The frozen source has 831 distinct semantic keys \((t,m,D)\). L249/682/684/692/694 are exactly the five previously credited structured-finite keys in §41; L703 is absent from the preceding 480. The six now use the separate paper route for their original exclusion: five finite-to-paper reclassifications and one new paper key. Thus unrestricted B.6 is **481/831 = 452 paper + 29 structured finite**; 350 are not yet replaced. The old \(56713/1155\) sharp statement for its different price and its actual 82-node structured certificate remain in §41. It is not needed for the exclusion now, but its separate dependencies are not erased or represented as zero. Original A.6/A.7/unrestricted A.9 remain active. No conjecture about a broader extremum, historical per-key verification count, separate 105 candidates, or D9-restricted/native width change is claimed.
