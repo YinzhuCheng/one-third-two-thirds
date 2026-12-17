@@ -1171,3 +1171,78 @@ Put the same \(v\) immediately after \(L\) and before that first exterior point.
 For a full-law check append the complete masks \((119,759,1791,3839,7935)\), or replace the last by 8191. Both controls have the genuine canonical nine-prefix while \(K_v\) has eleven points, so they are not instances of \(K_v=H\). The full \((Z,N(ba),N(Wr),N(sW),N(xs),N(yx);P_1)\) are \((4822,1605,2137,2065,1125,1273;512)\) and \((4269,1421,1870,1831,1004,1273;858)\). In the first control, the three real \(v\)-positions relative to the chain give \(\mathcal L_+\) scores \(259,15,-21\). Their total is positive, even though the last actual \(v\)-position is negative. The one added relation \(y<13\) deletes 553 complete words of total original score \(-346\), explaining the full-law change. Neither control is a load-bearing cutoff input.
 
 The two original aliases are W5 phase-0/mode-0 \(\texttt{v\_first}\) ord1183/1184, cid317/r4+r5, with actual references \(\texttt{012354678}\) and \(\texttt{012354687}\). The mathematical proof fixes the two displayed child names once for each original reference literal, by relabeling the true full model, never per extension. They are **one** normalized key, not two. For this key's first price only, the earlier 5,040 shared shape domain and seven negative slices with the \(3{:}2\) prefix payment no longer bear the proof. The other three prices, the separate static selector, and all neighboring original keys are unchanged. The 226-polynomial / 8,680-position route was a separate finite alternative, not a second active dependency being retired.
+
+## Opposite private children of two actual D5 roots: a paper single-degree theorem
+
+This is the separate \(v_{\rm first}\) geometry with **opposite** private children, not the D377 head with two actual children of the same root. Let \(I\) be a nonempty true lower ideal, and \(b\) an actual minimal point incomparable with every point of \(I\). All predecessor sets below are complete:
+\[
+D(R)=D(S)=I,\qquad
+D(X)=I\cup\{R\},\qquad
+D(Y)= I\cup\{S\}\quad\text{or}\quad I\cup\{S,b\}.
+\]
+Call the alternatives the 37 and 39 type, after the native masks. The remaining true relations may be arbitrary. Assume only \(\nu_P(X)\le9\), where \(\nu_P(X)\) counts actual incomparable points. For each complete genuine word \(\sigma\) after removing \(b,R,S,X,Y\), the total of the **original** word score
+\[
+Q(\omega)=3[S\prec R]+3[X\prec Y]-2
+\]
+over all its legal restorations is strictly positive. No width, other degree, canonical-gate or minority premise enters this theorem.
+
+### Actual release and the sole degree bound
+
+Fix \(\sigma\), and let \(L\) be its last point of \(I\). The four marks all release just after \(L\), apart from the actual roof/child relations and, in type 39, \(b<Y\). Their external slot counts from \(L\) to their own first true successors in the retained word are \(r,s,x,y\), with \(1\le r\le x,\ 1\le s\le y\) (use all slots to the end when there is no retained successor). The \(x-1\) retained labels from \(L\) to the cutoff of \(X\) are genuinely incomparable with \(X\): its only strict predecessors are \(I,R\); none of these labels is a successor before the first real successor. They are distinct from its three other incomparable labels \(b,S,Y\). Hence \(x\le7\).
+
+Because \(b\) is a genuine minimum, its legal restorations form an initial segment; in particular it can be put at the start, before \(L\). An early \(b\) does not split the common-after-\(L\) slots. At \(b\)'s genuine late external slot \(j\ge1\), the four actual slot counts change to
+\[
+(r',s',x',y')=(r+[j\le r],s+[j\le s],x+[j\le x],y+[j\le y]).
+\]
+The split is between \(b\)'s actual before and after portions of the same hole, not two indistinguishable copies. Type 37 permits every \(Y\) slot; type 39 permits only \(k>j\) among its \(y'\) actual slots. In particular type 39 with \(j>y\) has **no restorations**, not a positive score.
+
+### A real two-position sum
+
+Write \(r,s,x,y\) for the current actual lengths, now \(x\le8\). Fix \(R\) at actual hole \(i\), \(Y\) at actual hole \(k\). If \(Y\prec R\), then \(S\prec Y\prec R\prec X\), so every complete word scores \(1\). If \(k>x\), every word hits \(X\prec Y\) and scores at least \(1\). For \(i\le k\le x\) first take \(R\prec Y\), and set
+\[
+a_0=\min(s,i),\quad b_0=(\min(s,k)-i+1)_+,\quad c=k-i+1,\quad d=x-k+1.
+\]
+When \(S\) is before \(R\), the \(X\)-positions between \(R,Y\) and after \(Y\) give \(4a_0c+a_0d\). When \(S\) is between \(R,Y\), \(X\) in that interval gives \(b_0c+b_0\) (the \(b_0\) extra count is the genuine second ordering in shared actual holes); \(X\) after \(Y\) gives \(-2b_0d\). If \(i=k\), the other order \(Y\prec R\) in the same hole adds \(a_0d\). Thus the full score is
+\[
+M_{ik}=a_0(4c+d)+b_0(c+1-2d)+[i=k]a_0d.
+\]
+
+For \(i\ge2\), if \(s<i\) this is positive since \(b_0=0\). Otherwise \(a_0=i\ge2\); the diagonal has \(M_{ii}=4i+2+(2i-2)d>0\). Off diagonal \(c\ge2\), and only \(c+1-2d<0\) needs a bound. With \(b_0\le c\) and \(d=x-i-c+2\le8-c\),
+\[
+M_{ik}\ge c^2+9c-(2c-2)d\ge3c^2-9c+16\ge10.
+\]
+At \(i=1\), \(M_{11}=6\). When \(k\ge2\) and the \(b_0\) coefficient is negative, \(b_0\le k\) instead gives the lower bound \(k^2+5k-(2k-1)(x-k+1)\). If that coefficient is nonnegative simply keep \(4k+d\). Thus the only potential losses are at \(k=2,3\), at most \(4,1\) when \(x\le7\), or \(7,6\) when \(x\le8\). For \(k\ge4\) the lower quadratic at \(x=8\) is \(3k^2-14k+9>0\). In particular if \(x\le7\) and the \(Y\) first slot is allowed, the entire group is at least \(6-4-1=1\). All early \(b\) groups meet this requirement.
+
+### The original initial-segment payments
+
+Whenever the first genuine late \(b\) slot is possible, all four actual lengths for it are at least \(2\). There the two \(i=1,2\) groups at \(k=2\), with \(d=x'-1\le7\), have
+\[
+M_{12}\ge14-3d,\qquad M_{22}=10+2d,\qquad M_{12}+M_{22}\ge17.
+\]
+If \(k=3\) is allowed the same pair is at least \(-6+10=4\); if \(k=4\) is allowed it is at least \(1+16=17\). When \(k>x'\), use the positive wordwise score instead (and \(k=3,4\) extra reserves are used below only when \(x'=8\)). These are disjoint actual \((i,k)\) groups; no restore pays twice.
+
+- **Type 39.** At late \(b\) hole 1, \(Y\) starts at \(k=2\), giving reserve at least 17, with each later \(k\) nonnegative after its own indicated pairing. Hole 2, if nonempty, may lose at most 6, since only \(k\ge3\) is possible. Hole \(j\ge3\) is positive if nonempty. The initial-segment property ensures the first hole exists if the second contributes; net late reserve is at least \(17-6\) in that case. All early \(b\) groups add genuine positive mass.
+- **Type 37.** There is no lower \(Y\) cutoff from \(b\); retain the real \(j>y\) restores as well. If the base \(x\le6\) or \(j>7\), the restoring \(x'\le7\) proof applies. Otherwise the base \(x=7\) and only actual \(j\le7\) need payment. If base \(y\ge3\), the first late \(b\) hole has \(x'=8,y'\ge4\); its reserve is at least \(6+17+4+17=44\). Each of at most six other late holes loses at most \(7+6-6=7\), so the sum is at least 2. If \(y\le2\), the first reserve is at least \(6+17=23\), the second can lose at most 7, and the at most five \(j\ge3\) holes have \(y'=y\le2\) and lose at most \(7-6=1\) each. The result is at least 11. If there is no first late hole, all restores are early.
+
+The argument is on a fixed \(\sigma\); the early \(b\) at the start guarantees a nonempty positive contribution even if all putative late holes are disallowed. No conditioning probabilities are averaged without their exact original counts.
+
+### Native W5 source bridge and two different former U keys
+
+In both source entries take \(I=\{a,u\}\) in the complete physical \(H=(a,b,u,v,R,S,X,Y)\) with \(D(H)=(0,0,1,1,5,5,21,m)\), \(m=37,39\). The other genuine exterior marks in the full canonical \(K_v\) do not create new roots: if a true outsider waits none of \(v,R,S\), choose a minimal such outsider. Any outside predecessor also misses all three; it cannot wait \(X,Y\) since those wait a roof. Its full predecessors are therefore among \(a,b,u\), and a real support \(\le7\) can take its available place in \(K_v\) before the true printed 21. This would reduce the complete canonical string, preserving the first six, a contradiction. This native bridge does not presume mode-0 exhaustion; the paper theorem in fact allows the low-support geometry as well. For each ordinary complete exterior word of the eight-print original, further fixing \(a,u,v\) in that word exactly partitions it into the theorem's five-delete \(\sigma\) groups. The same original raw score \(Q_E>0\) follows by adding their actual raw restoring counts once.
+
+| W5 085 source, phase 0/mode 0 \(\mathtt{v\_first}\) | flat0 | literal | physical tail \((X,Y)\) | original colex | normalized tail \((Y,X)\) |
+|---|---:|---|---|---|---|
+| cid172/r2 |746|01234576|21,37|[[8,1],[15,1]]|37,21|
+| cid173/r2 |748|01234576|21,39|[[8,1],[14,1]]|39,21|
+
+The two normalized keys have fixed positions \([0,1,2,3]\), masks \((0,0,1,1,5,5,m,21)\), and mode 0. Each is a single complete original alias and both original banks are exactly the two unit inverses \(5\prec4,6\prec7\), i.e. \(SR,XY\), not an alternative price or an exchange of the true children. Exact independent positive-route replay finds both in W5 U (no exact 622/624/702/834 hits; subsequent and early accepted P routes disjoint). The near 702 cid173/r1 is distinct, as are the same-numbered \(\mathtt{two\_chain}\) P keys. The archived 1,932/2,115 forms are **historical** mathematics, not present F; no active kernel retired. Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Numeric-order compact JSONL＋LF typed / raw group / colex group SHA-256 \(\mathtt{451216f71bfc63d323b05b08284b685ec3106f284d52d3f37736d13554cfe8d1}\) / \(\mathtt{7237be54e598d56436108bedb140d6df551edc252648a574fab1af784c02810e}\) / \(\mathtt{d9d7fdeadeeae3a42b352768f13a168cbf47f732ce9a0fdd018154f5c9960ecf}\).
+
+### Genuine calibration and the one-point sharp boundary
+
+For the native 39 head plus \((29,447,447,447,447)\), fix the actual deletion word \(a,v,u,e_1,\ldots,e_5\). At the three early \(b\) slots, first late slot and second late slot respectively, the true \((Z,Q)\) are \(3\) copies of \((44,5)\), then \((125,29),(35,-1)\). The complete fixed-\(\sigma\) sum is \((292,43)\). This negative slice is paid in the same original word group, not removed by changing its law.
+
+For the general theorem at degree ten, take absolute complete masks
+\[
+(0,0,0,0,15,0,31,31,95,m,127,1151,3839,7935,16127,32511,65279)
+\]
+with \(b,R,S,X,Y\) at \(5,6,7,8,9\), and \(m=159,191\). Independent full-ideal enumeration gives true width five, only \(X\) of degree ten, and respectively \((Z,N(SR),N(XY),Q)=(18528,7248,5088,-48)\) and \((17616,6600,5016,-384)\). These disprove the broad fixed-score assertion if the one degree budget is loosened to ten; neither is a D9 counterexample or a statement about existence of another balanced pair.
