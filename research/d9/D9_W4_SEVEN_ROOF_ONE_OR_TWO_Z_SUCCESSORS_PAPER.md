@@ -122,3 +122,56 @@ For the ordinary aliases, \((r,s,L,z)\) are physical \((4,5,6,7)\), with fixed \
 The source group compact-JSON/LF SHA-256 (numeric tagged-key order, then true alias order in each group) is \(\texttt{631359976c324431e20f99e8d417328509cef3ec05156293d88bb6095b3c3ff1}\) for the tags and \(\texttt{e44a67097ab84d7cb6a53cf730b4cb7c3d9ec8f046cc8c1f787cd204506dfc5e}\) for \(\texttt{[tag,[phase,cid,r,D,T,mode,colex]\ records]}\). The old 834 archived source member SHA-256 \(\texttt{918eb8b0cdb743a5ca38eee5675b33dc651ca4efc23e34ee66be82a8e38cbf21}\), lines 619–632, binds all fourteen aliases, with no 702 overlap. The [formal W5 834 net admission](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f67ac63717abf819d5892ea8cb1785a6f74c5a39/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L71-L86) and later paper anti-join give this exact positive F roster, not merely gross historical membership. The [frozen active W5 snapshot](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f67ac63717abf819d5892ea8cb1785a6f74c5a39/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1893-L1901) is byte-identical to the live grade for this intake.
 
 The new route is recorded only for the **11 live W5 F keys / 14 original aliases** listed above. It formally replaces their old native 834 reliance, while deactivating no other member of the historical 292-key/399-alias net 834 cohort. Per-key historical check totals have not been certified; neither 834, 292, nor any other cited cohort size is a count of checks newly removed. The new certification changes **zero** paper keys, overall structured keys, uncovered keys, aliases, or denominators. The separate cid1114 normalized key and all four of its aliases do not have a signed live W5 classification here. Its historical mixed proof is not a live admission and neither P nor U is inferred. W4 and all neighboring mechanisms are untouched.
+
+## Paper replacement of the shared B endpoint check for the eleven W5 source keys
+
+This paper sharpening applies to the exact fourteen literals in the preceding crosswalk. In their true orientation, \(L\) precedes all three shared roofs and at least one shared roof waits for \(z\). In the mirrored cid1115/r2 this is checked after the simultaneous root/private relabel, not by changing a score inside a continuation. No assumption that exactly one shared roof misses \(z\) is used for the full group. These hypotheses concern the physical ideal; the earlier arbitrary-shared-support theorem and its finite proof remain on record for broader uses.
+
+Use the same genuine carrier \(\Omega\), cutoffs, and restoration formulas as above. Write \(S_0=\sum b_l,\ K_0=\sum k_l b_l\), and let \(E_0\) be the earlier scalar \(E\), not a new exterior word. For real holes \(0\le j\le T,\ 0\le i\le\min(J,j)\), the actual \(sr\)-hit and miss contributions are respectively
+\[
+ D_+=144S_0+12K_0-18E_0,\qquad
+ D_-=24S_0-33K_0-33E_0.
+\]
+Use \(D_+\) on the guaranteed hit holes \(i\le I\) and \(\min(0,D_-)\) thereafter. \(D_+>0\) follows already from the \(l=0\) term. Thus enlarging only the miss range can only lower the estimate. Put \(H=8-m\), with \(T\le4\) if \(e=5\): all five retained roofs then precede the first ordinary point or end, including a real \(z\)-successor. Keep \(J\le2\) for \(e\ge3\), \(J\le3\) for \(e\le2,h\ge3\). Within each column block cut just after \(e\) and \(h+1\), existing \(i\)-terms are constant and rising \(j\) can add terms only in ascending \(i\); those terms start at positive hits and then are nonpositive misses. Consequently the cumulative minimum is at \(0,e,h+1,H\), ignoring repeated or inapplicable boundaries. The following estimates use closed sums, not a loop over actual cutoffs.
+
+**All B predecessors already required (\(c=m\)).** Here \((S_0,K_0)=(n+1,n(n+1)/2)\) for \(m=1\) and \(((n+1)(n+2)/2,n(n+1)(n+2)/6)\) for \(m=2\); \(D_-<0\). For \(e=0,j\ge1,I=1\), the lower column is \(D_+(1)+D_+(0)+(\min(J,j)-1)D_-(0)\) when the range contains \(i=1\). A guaranteed second hit adds its honest improvement. For \(e=1,2\), the lower columns are \(D_+(e+2)+jD_-(e+2)\) for \(j\le e\), and \(D_+(e+1)+eD_-(e+1)+(\min(J,j)-e)D_-(e)\) afterwards, using the enlarged range when appropriate. These affine sums give the following values at \(0,e,H\) when \(e\le2\):
+\[
+\begin{array}{c|rrr}
+ &e=0&e=1&e=2\\ \hline
+m=1&(414,414,1191)&(594,987,951)&(786,1431,501)\\
+m=2&(696,696,-6)&(1290,1995,-315)&(2076,3546,186).
+\end{array}
+\]
+In the two nonpositive \(m=2\) columns, \(T\le5\) gives terminal bounds \(546,663\). At \(T=6\), \(e=0,I\ge2\) gives \(1044\); \(e=0,J\le5\) gives \(168\). At \(e=1,T=6\), \(J=5\) gives \(-57\), while \(J\le4\) gives \(459\). For \(e\ge3\) use at most two misses and \(G=D_++2D_-\). For \(m=2\), \(G=(n+2)((n+1)(96-9n)-252)>0\) at \(4\le n\le7\). For \(m=1\), \(G=(n+1)(192-27n)-252\); it is positive at \(n=4,5\). When \(e=4\) at most three \(n=6\) columns owe \(42\) each against \(j=0\ge1206\); when \(e=5\) at most three \(n=7\) columns owe \(228\) each against \(1434\). Here \(j=1\) has just one possible miss and is positive.
+
+**The incomplete first ordinary requirement (\(c<m\)), with \(h\ge3\).** Now \(d\) is constant within each \(j\)-column since \(i\le J\le3\le h+1\), with \(5\le d\le8\). In the order \((m,c)=(1,0),(2,0),(2,1)\), the closed sums \((S_0,K_0)\) are
+\[
+\begin{split}
+ &(d+1,n(d-(n-1)/2)),\\
+ &\bigl(\tbinom{d+2}{2},\tbinom{d+2}{3}-\tbinom{d-n+2}{3}\bigr),\\
+ &\bigl((n+1)(d+1)-n(n+1)/2,\ (d+1)n(n+1)/2-n(n+1)(2n+1)/6\bigr).
+\end{split}
+\]
+For \(n\ge1\), \(D_-\le0\). At \(e=0,j\ge1\) use \(D_+(1)+D_+(0)+2\min(0,D_-(0))>0\). At \(e=1\) the later-column bounds \(D_+(2)+D_-(2)+2D_-(1)\) are \(108d-114,\ 54d^2-60d-486,\ 120d-612\), hence at worst \(-12\) against \(j=0>1000\) and positive \(j=1\). At \(e=2\), \(G(3,d)+D_-(2)\) gives \(60-12d,\ -6d^2+54d-540,\ 66d-588\). There are at most \(5,4,4\) later columns at the respective losses \(36,492,258\), paid by \(j=0\ge1170,4224,3648\); \(j=1,2\) have \(G(4,d)>0\).
+
+For \(e\ge3\) use \(G(n,d)\), with \(n=e+2\) through \(j=e\), then \(e+1\). The one-miss \(j=1\) is positive: for \(m=1\) use \(K_0\le nS_0\); for \(m=2\) the nonincreasing weights give \(K_0\le4S_0\) and \(84S_0-153(d+2)>0\) (for \(c=1\), \(S_0\ge5(d+1)-10\)). The \(m=1\) polynomial \(G=(192-54n)d+27n(n-1)-60\) gives at most \(2\cdot144\) debt at \(e=3\) (the later \(n=4\) columns give at least \(72\)), \(3\cdot306+3\cdot144=1350<1422\) at \(e=4\), and \(3\cdot414<1662\) at \(e=5\) by \(T\le4\). For \(m=2,c=0\), \(\Delta_d G=(192-54n)(d+2)+27n(n+1)-252\) is decreasing; for \(c=1\), \(G\) is affine. Use endpoints \(d=n+1,8\): \(n=4,5\) are nonnegative and \(n=6,7\) lose at most \(306,120\) respectively. Thus \(e=3\) is positive and \(e\ge4\) is paid by the uniform \(j=0\) bound \(5478>5\cdot306\). The \(5478\) bound covers both \(c=0,1\), rather than using the larger \(c=0\) bound for both.
+
+**The incomplete first ordinary requirement, with \(h\le2\).** Split the fixed structural rectangles at the same cuts in \(i,j\), and also at \(I\) in \(i\). For integer \(i\in[a,b],j\in[l,u]\), the number with \(i\le j\) is
+\[
+ \tau(u-a+1)-\tau(l-a)-\tau(u-b)+\tau(l-b-1),\qquad \tau(x)=x_+(x_++1)/2.
+\]
+Use \(J=H=8-m\), \(I=2\) if \(e=h=0\), \(I=1\) if \(e=0<h\), and \(I=0\) otherwise. On each rectangle \(n,d,D_+,\min(0,D_-)\) are constant, so these triangular coefficients directly give the least of the four cumulative boundary sums:
+ 
+| \((m,c)\) | \((h,e)=(0,0)\) | \((1,0)\) | \((1,1)\) | \((2,0)\) | \((2,1)\) | \((2,2)\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \((1,0)\) | 582 | 750 | 774 | 918 | 954 | 51 |
+| \((2,0)\) | 1278 | 2028 | 1551 | 2946 | 3018 | 237 |
+| \((2,1)\) | 1110 | 1524 | 636 | 1938 | 1587 | 687 |
+
+For instance the \((1,0;2,2)\) cumulative sums at \(0,2,3,7\) are \(978,1683,1683,51\). These are fixed bare shape substitutions in the triangular identity, not a new list of actual \(J,T\) cutoff cases.
+
+**Repayment in the true law.** Precisely the same three possible debts from the earlier proof remain: \(m=c=2,T=6\), with \((e,J)=(0,6)\) and \(i_0=1\) owing at most \(6\), \((e,J)=(1,5)\) owing \(57\), or \((1,6)\) owing \(315\). Let \(F\) denote the actual first shared roof of a debtor carrier. In this source scope \(r<L<F\); prior to \(F\) there are exactly these two roofs and \(k\) ordinary names. Each of those ordinary names is incomparable with \(F\) (no ordinary predecessor of a roof, and it actually precedes \(F\)); with \(v,B_1,B_2\) this implies \(k\le6\). The real \(s\)-cutoff forces \(k\ge3\) for \(J=5\) and \(k\ge4\) for \(J=6\). Move the actual \(r,L,F\) to the front, retaining every other name in its prior relative order. This is legal in the retained word: \(F\) is first shared, every retained predecessor of it is moved with it, and the deleted predecessors \(s,z\) are honored on true restoration. The receiving carrier identifies \(F\) and the remaining literal order. For fixed \(k\), \(r\) was first in the \(e=1\) debts and second in the \(e=0,i_0=1\) debt, leaving at most \(k\) real original \(L\) slots. The receiver has \(e=3,J=2,T\ge2\) since \(r,L\parallel z\), and its first three actual column scores are \(3066+1722+378=5166\); all others are positive by the \(c=m\) calculation. The aggregate debit is at most \(3\cdot57+15\cdot315+15\cdot6=4986\), so the receipt stays positive. The \(e=3\) receivers cannot also be senders, and no word is given a synthetic multiplicity.
+
+For the eight-key/ten-alias subset (both groups of cid1107 and cid1109, cid1110/r1, cid1111/r1, cid1112/r1+r2, and cid1113/r1), the unique shared roof incomparable with \(z\) already gives the stronger restriction \(J\le5\) at \(m=2,T=6\): the six names and \(v,B_1,B_2\) exhaust the degree budget, so this unique shared roof occurs among the six. Only the \(57\) debt survives there and has at most three inverses. It is not a restriction on the two cid1108 groups (two such roofs) or the cid1115 group (none); the preceding three-debt proof covers them too. A genuine negative conditional carrier really occurs for cid1113/r1: append complete masks \((11,2059,6159,14351,30735)\) to its true head. Carrier \((4,13,6,14,15,8,9,10)\) has \((Z,N(ub),N(vu),N(sr))=(1599,480,819,610)\), hence \(-57\), while its receiver \((4,6,8,13,14,15,9,10)\) gives \(6408\) and the whole law gives \(123174\). This is a real degree-nine model of width three, or width five after a common top five-antichain (one fixed top order preserves the conditional scores). It is not a negative whole-law example.
+
+**Grade and scope.** This calculation replaces the \(258\) endpoint checks formerly shared by the B branches of all eleven native W5 obligations. The genuine entry, unchanged non-B routes, original literal inverses, fixed choice based on the complete \(P\), and actual carrier repayment together give paper proofs of the full eleven keys/fourteen aliases, not merely a paper subdomain. The old source bridge, old finite proof, and arbitrary shared-roof theorem remain independently available; there is no reduction claimed for every other user of the older theorems or the original 834 bank. This is a W5-only regrade of the exact source group above; no new structured key and no classification of cid1114.
