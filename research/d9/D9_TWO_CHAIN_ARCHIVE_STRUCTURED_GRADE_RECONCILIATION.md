@@ -71,3 +71,48 @@ The historical V315 archive (SHA-256 \(\texttt{34996b7595a70ba7138ed98ca0c0a26d6
 - **W5**: same frozen key and complete alias; whole original mathematics F, same independent audit; [historical accepted F, row 13 of the matched net roster](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7c52983a337267c1eebc9d2f7aa7d4c6029c30db/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1066), current active grade **unverified**; use the same structured finite dependencies, not an additional kernel for the second width; **net 0**.
 
 The changed mask-11 route has no original key in this receipt and adds no grade. Do not read the active grade from the historic F set alone.
+
+## ord277 and ord281: two genuine \(T\)-frontiers on the same skeleton
+
+These are two distinct whole structured-finite proofs on the original canonical entrances. The frozen 085 two-chain member (SHA-256 \(\texttt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\)) has phase/mode \(0/0\), \(\texttt{records[85].rows[0]}\) for ord277, and \(\texttt{records[86].rows[0]}\) for ord281. The sole full alias of **each distinct key** is \(\texttt{01234576}\). The true physical head on \((a,b,u,v,c,R,S,T)\) is \((0,0,1,1,2,5,7,M)\), with \(M=9\) or 11 respectively. Their physical colex lists are \(\texttt{[[3,1],[6,1],[9,1],[16,1],[17,2]]}\) and \(\texttt{[[3,1],[6,1],[9,1],[15,1],[16,1]]}\); in each head the pair index is taken on **its own** physical incomparable-pair list. Both give the actual directed price
+\[
+ J_\lambda=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(TR)+\lambda\delta(ST),
+ \qquad \delta(AB)=3[A\prec B]-1,
+\]
+with \(\lambda=2\) for ord277 and \(\lambda=1\) for ord281. This is not the four-comparison price of ord280, even when the physical head agrees.
+
+### The real two-cutoff sum and the paper \(S\)-early branch
+
+Freeze the full true exterior order and a legal seven-label skeleton with \(T\) deleted. \(T\) starts after its own complete predecessors, not after \(R\)'s. Let \(n\) be its number of real legal slots, \(r,s\) the numbers of slots before \(R,S\) respectively with no truncation by its upper deadline. Include the physical same-hole orders. Put \(B=3([v\prec u]+[c\prec v]+[R\prec c])-4\). The score for this skeleton is exactly
+\[
+ F_\lambda(n)=(B-\lambda)n+3\min(n,r)+3\lambda(n-s)_+.
+\]
+At \(R\) the slope falls, at \(S\) it rises; either can occur first.
+
+If \(h_S=0\) then \(a,b,u,S\) are all early. With \(v\) late, \(S\prec T\) is forced and \(\lambda=2\) makes the baseline nonnegative. At unit weight, early \(c\) supplies \(c\prec v\), and early \(R\) with late \(c\) supplies \(R\prec c\). Otherwise hold the actual late \(v,T\) placements and recover the two late labels \(c,R\), with \(C,D\) legal slot counts from the common start, and with \(q\) of the \(R\)-slots after \(T\). The total weight is \(CD+\min(C,D)\) and the total three hits \(cv,Rc,TR\) is at least
+\[
+ D+1+\sum_{i=1}^C\min(i,D)+qC .
+\]
+The first term comes from the first true \(c\)-slot before \(v\); the second includes one correct order at a shared hole. If \(q=0\) then \(T\) lies beyond the nominal \(R\)-window, so \(D\le5\); \(C=5\) can only arise if \(v,T\) both split \(c\)'s window, in which case \(h_R\le2,\ D\le3\). Otherwise \(C\le4\). For \(q>0\), \(C\le5,\ D\le6,\ qC\ge C\). When \(D<C\) the surplus \(3(\text{hits})-2(\text{weight})\) is at least \(CD+D+3-\tfrac32 D(D-1)>0\). When \(D\ge C\), its bound is affine in \(D\) with slope \(3-2C\); use \(D=5\) in the \(q=0\) case and \(D=6\) in the \(q>0\) case when \(C\ge2\), and \(D\ge1\) when \(C=1\). These bounds are nonnegative and pay the unit-price debt.
+
+With \(v\) early, take every actually early subset of \(\{c,R,T\}\). On each nonempty subset the true bare prefix already has positive summed score; the last, all-early subset provides strict positivity, and the unsolved late hits are nonnegative. These are fixed moments obtained by summing \(J_\lambda\)'s decided hits over the subideal with \(a,b,u,v,S\) and that subset. The only possibly losing subset (all \(c,R,T\) late) has 11 prefixes and already decided total \(-10\) at unit weight (positive at native \(M=9,\lambda=2\)); it needs the combined late hit fractions \(R\prec c\) and \(T\prec R\) to exceed \(10/33\).
+
+To allow the actual **eight-slot** \(T\)-case, use this count for three genuine windows with the same nominal start, before any one of them is restored. If \(A\) has \(m\) nominal slots, then \(\Pr(A\prec B)\ge1/(m+1)\), under the real three-label count, for any of the other labels \(B\). Fixing the third label first splits at most one hole. If \(B\) had at least two nominal slots, the two-window count gives a ratio at least \(3/(2(m+2))\ge1/(m+1)\). If \(B\) has only the first nominal slot, the third label there yields at least three hits among \(2m+4\) words, with surplus \(m-1\) in the score \((m+1)N(A\prec B)-N\). At each later hole still inside \(A\)'s window the deficit in that same score is one; there are at most \(m-1\) such holes. Holes beyond the window have zero deficit. Thus even here the real combined surplus is nonnegative. In the three-late group \(R,T\) have at most 4 and 6 nominal slots, so the two relevant hit fractions sum to at least \(1/5+1/7>10/33\), **without** bounding the physically split \(T\)-window by seven. Strict positivity follows from the disjoint supplies, and covers 100 cutoff inputs per head with \(h_S=0\).
+
+### Remaining finite dependence and true original controls
+
+For the other genuine words retain the original private-chain \(h_a=0\), the same true bounds \(0\le h_b\le h_c\le3,\ 0\le h_u\le h_R\le4,\ h_v\le4,\ \max(h_b,h_u)\le h_S\le5\). The lower \(T\)-deadline is the maximum of its complete predecessor deadlines, and the upper is \(4,5,5,6\) for \(M=9,11,13,15\). On each nonempty true outer word, if its first label does not wait for \(c\), its complete supported mask must be at least \(M\); otherwise it belongs to \(K_c\) and its smaller available mask would preempt the last displayed head label. The real first support is read with all \(h_i=0\), including \(T\) when its current deadline is zero. Count skeletons by the same true ideal/outer-pointer recurrence as the preceding proof.
+
+Group skeletons by their actual \(T\)-slot increment vectors, after dividing each nonconstant vector by its positive integer gcd. Within such a group \(n(t)=n_0+gD(t)\) with common discrete position \(D(t)\), true initial value \(n_0\), and that skeleton's gcd \(g\). A group whose vectors are zero is constant. In every other group the sum is concave between consecutive \(S\)-rise boundaries. For an outer-rank interval test the endpoints and the nearest actual ranks to either side of each such boundary (the actual rank itself when attained); downward \(R\)-boundaries need no extra point. Sum the independently minimized group bounds using their original weights. Starting from the real lower deadline take the longest positive interval successively. This short exact integer interface was independently reconstructed:
+
+| \(M\), weight \(\lambda\) | Non-paper input groups | Bearing finite intervals | Minimum lower bound |
+| --- | ---: | ---: | ---: |
+| **9, 2** (ord277) | 1035 | **1125** | 3 |
+| **11, 1** (ord281) | 814 | **821** | 9 |
+| 9, 1 (changed price) | 1035 | 1035 | 230 |
+| 13, 1 (changed head) | 694 | 738 | 4 |
+| 15, 1 (changed head) | 590 | 622 | 9 |
+
+For both native heads the true absolute exterior chain \((63,447,959,1983,4031)\) is width four, D9 and strict minority. On the native 9/weight-2 head the two real \(T\)-ranks contribute **243,96**, with \((N,N(b\prec a),J)=(1520,458,339)\). On the native 11/unit head they contribute **471,−57**, with \((1407,458,414)\). The later-rank bin has exactly the same 414 true words and all five hit counts on both heads; changing its \(\delta(ST)\) weight adds 153 without changing support. The 15/unit true width-four D9 chain \((79,335,847,1887,3967,8063)\) has \((5257,1611,8188)\), with eight true physical slot positions in the indicated split group. This confirms the need for the nominal-window, not a seven-physical-slot, argument.
+
+**Receipts, net zero.** Compact normalized typed keys are \(\texttt{["two\_chain",[0,[0,1,2,3,4],[0,0,1,1,2,5,9,7],0]]}\) (SHA \(\texttt{cec6f0161bac714b49f0f48dd18b5715411958eff85397318bc644a0108ec44e}\)) and the version with \(11,7\) at the end (SHA \(\texttt{ed861f5b326f20ffad9d7868aa7644573c8aecf14209dd0e2a3b116fd9de76ff}\)), each with the complete singleton original alias identified above. Independent exact mathematics is **whole F** on each true entrance. Old V315 items 33/35, held255, original-positive Q8, \(\texttt{receipts/q8\_strict.log}\) L18/20, furnish respectively **136 and 120 historical flags**, from \(9/19/37\) counts \(96/20/20\) and \(11/13/19/37/71\) counts \(40/30/20/18/12\). They have minima 165 and \(639/4\), with no subdivision. These are unlike the new 1125/821 intervals and the two 100-input paper branches: no old-flag retirement number or present grade change follows. Current width-specific grade **unverified**, net zero in both widths. The four-head unit-price mechanism is not a new original-alias receipt; do not add the changed heads or reuse ord280's 1,135 signs.
