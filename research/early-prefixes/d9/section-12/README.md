@@ -1,7 +1,7 @@
 
 # Early Prefixes §12 under D9: a rank-window replacement and a separate tail inequality
 
-This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 94 of 148 original certificate rows, 91 paper and 3 structured finite** ([L8 acceptance in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) gives the later L144 six-mark dependency replacement, without a row-grade change.
+This concerns specific branches of the external paper [*Early prefixes and conditional insertion*](https://hexagonmath.org/2612.02085v1), not the native D9 catalogue or the unrestricted B.6 ledger. **Current D9-restricted coverage: 95 of 148 original certificate rows, 91 paper and 4 structured finite** ([L8 in §11](#11-l8-complete-structured-finite-replacement-on-the-original-d9-entrance), [L6 in §13](#13-l6-complete-structured-finite-replacement-on-the-original-d9-entrance)). Sections 1 and 3 record the previous 93-row baseline; earlier partial L8 results retain their own stated scopes. [§12 below](#12-l144-six-marks-one-common-tight-representative-proof-for-all-blocked-classes) gives the later L144 six-mark dependency replacement, without a row-grade change.
 
 ## 1. True witnesses make 91 original §12 rows paper in the D9 subdomain
 
@@ -491,7 +491,7 @@ The exact differences were independently reconstructed from the head and real in
 
 ### Source-grade receipt
 
-The frozen source has 148 unique keys \((\text{head length},\text{complete head},\text{type})\). Independent membership reconstruction places L8 outside the 91 accepted P keys, outside the two previously accepted F keys L142/L144, and outside the four historically repeat-presented L7/L9/L143/L145. Exactly **one U→F** is accepted: **91 paper + 3 structured finite = 94/148**. The 54 frozen rows without a counted receipt comprise 50 still needing a full replacement here and the four repeat-presented rows. No paper grade is newly claimed, no native D9 or unrestricted B.6 statistic changes, and the paper's unrestricted L8 proof is not being replaced outside D9.
+The frozen source has 148 unique keys \((\text{head length},\text{complete head},\text{type})\). Independent membership reconstruction places L8 outside the 91 accepted P keys, outside the two previously accepted F keys L142/L144, and outside the four historically repeat-presented L7/L9/L143/L145. At this step exactly **one U→F** was accepted: **91 paper + 3 structured finite = 94/148**. The 54 frozen rows without a counted receipt comprise 50 still needing a full replacement here and the four repeat-presented rows. The later L6 receipt is in §13. No paper grade is newly claimed, no native D9 or unrestricted B.6 statistic changes, and the paper's unrestricted L8 proof is not being replaced outside D9.
 
 ## 12. L144 six marks: one common tight-representative proof for all blocked classes
 
@@ -528,4 +528,53 @@ The six-mark partition cannot be interpreted as positivity of arbitrary finer gr
 
 In degree five, the genuine exterior chain \((23,1047,3135,7807,16127)\) with cumulative supports \((23,23,63,639,767)\) still gives a deficit \(1,129,849,592\) for the finer fixed projection \(1,2,*,*,*,*,9\), even allowing 7,8,10 to reinsert. The true width-four degree-eight model has 66,837 extensions and positive score \(12,892,100,918,016\). Its \(4\prec3\) count is 24,451, and \(h_5-h_4=18935/66837\); it fails the full A.6/A.7 entrance. The five-mark directional result on a 342-string subdomain receives no credit here.
 
-This retires the **5,282 older six-mark per-string calls once**: the earlier 18,917 blocked-support obligations of §9 now leave **13,635 older per-string calls in degrees three to five**. The separate 26-cut degree-one check, the degree-two proof, and the earlier 374-variable-leaf retirement are not changed. The L144 row remains F, and the current original external §12 tally stays **91P + 3F out of 148**. Native D9 and unrestricted B.6 are unchanged.
+This retires the **5,282 older six-mark per-string calls once**: the earlier 18,917 blocked-support obligations of §9 now leave **13,635 older per-string calls in degrees three to five**. The separate 26-cut degree-one check, the degree-two proof, and the earlier 374-variable-leaf retirement are not changed. The L144 row remains F, and this L144 step did not change the original external §12 tally (then **91P + 3F out of 148**; see §13 for L6). Native D9 and unrestricted B.6 are unchanged.
+
+## 13. L6: complete structured-finite replacement on the original D9 entrance
+
+**Exact external source.** This receipt concerns [frozen `files/twelve/cert.txt` line 6](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/twelve/cert.txt#L6), the nine-name complete strict-predecessor head \((0,0,1,1,3,7,15,31,39)\), type 4, original comparison-gate labels \((2,9)\), and no added terminal event. It does not cover the other types on the same head or the unrestricted paper row outside D9. Keep the original §7 caps, the original mean-rank order and displacement, [§8(16)](https://hexagonmath.org/pdf/2612.02085v1#page=22), A.6 reverse comparisons, and the type-4 assumption excluding true code 5. From the [frozen scorer](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/twelve/verify.py#L12-L83), the cap vector in thousandths is \((1500,2950,4428,5094,6524,7688,8688,9688,10688)\) and the original integer score is
+\[
+\begin{aligned}
+ Q={}&-2512398944+1602000\sum_{i=1}^8 f_i+47523000 f_9\\
+ &+3000\bigl(527032[4\prec3]+400539[5\prec4]+407735[6\prec5]\\
+ &\hspace{28mm}+245338[7\prec6]+161617[8\prec7]+187623[9\prec8]\bigr).
+\end{aligned}
+\]
+Here \(f_i\) are absolute ranks in each complete original extension. The source inequalities give nonpositive original mean score, while the replacement gives a strictly positive sum for **every** actual fixed exterior word in this D9 entrance.
+
+### The actual first support, and a bounded true normalization
+
+The first actual exterior point has no exterior predecessor. If its complete support does not contain \(9,19,39\), it is included in \(\{1,2,3\}\) and has one of masks \(0,1,2,3,5,7\). This follows from the actual head relations: waiting for 4, 5 or 6 respectively forces \(9,19,39\), and waiting for 7, 8 or 9 already forces one of them. The original two genuine minima, exactly two complete code-1 names 3 and 4, and type 4 exclude 0, 1 and 5. For code 2 or 3, \(D(y)\subseteq D(9)\), and 6 is an actual predecessor of L6's 9 that also waits for this support. The §8(16) midpoint bound of §1, using the actual caps \(h_1\le1.5,\ h_2\le2.95\) for the mean ranks, gives \(M\le3.45\) and
+\[
+ h_9\le0.6(3.45)+0.4(2+9+2)-13/30<6.837<7.20699.
+\]
+This contradicts the original displacement lower bound. For code 7, \(D(y)=\{1,2,3\}\), \(y\parallel9\). Freeze each genuine \(y\)-deleted extension: the original D9 budget gives at most ten legal holes. If some actual successor is at or before 9 then all holes are before 9; otherwise there is a true slot just before each of 6, 9 and whichever of 7, 8 genuinely precede 9. All four require \(\{1,2,3\}\). In both cases ten times the conditional probability that \(y\) precedes 9 is at least \(2+[7\prec9]+[8\prec9]\). Mix by the actual recovery counts; since 7 and 8 are both truly incomparable to 9, A.6 gives \(10\Pr(y\prec9)>10/3\), which is impossible. This proof uses the true L6 relation \(6<9\); it does not transpose L8's extra \(4<9\) relation to this head.
+
+Complete any fixed actual exterior word to a chain in its actual order and take transitive closure. The extensions having that word are unchanged, and the supports in the completed chain are the nested actual cumulative prefix ideals on the head. After the last non-full support, the remaining full-support labels are a single forced suffix once the exterior word is fixed. Drop that suffix: every head absolute rank is unchanged, and appending the fixed suffix back restores each original extension once. The empty normalized word is included.
+
+The head-only incomparable degrees are \((1,3,3,5,5,4,4,3,4)\), leaving actual exterior budgets \(b=(8,6,6,4,4,5,5,6,5)\). If the cumulative support of a given exterior label omits core name \(i\), that label is genuinely incomparable with \(i\) in the original poset: it cannot be a predecessor since the head is an ideal, and it does not even wait for \(i\) after completing the exterior chain. The allowable normalized words are therefore covered by the following finite domain: nested sequences of true non-full head ideals containing \(9,19\) or \(39\), in which each \(i\) is omitted at most \(b_i\) times. Exact admissible support masks are
+\[
+ 9,11,13,15,19,23,27,31,39,47,55,63,79,95,111,127,159,191,223,255,295,303,311,319,367,383,447.
+\]
+They all contain 1. Any label missing at the last non-full support was absent from the entire normalized exterior word; every budget other than that of 1 is at most six. Thus the normalized length is at most six. The bounding test may be applied to the whole objective domain; the claim only needs that it includes every actual word, not that it uniquely identifies the original poset.
+
+### Direct fixed integer kernel and acceptance
+
+Enumerate those support words in increasing weak inclusion, allowing a repeated support, and stop extending a word as soon as its next position \(t\) would omit any \(i\) with \(t>b_i\). For a support word \(E=(M_1,\ldots,M_m)\), use pair states \((I,t)\) with \(I\) an actual head ideal and \(t\) exterior labels placed. There are 32 nonempty proper head ideals, plus the empty and full boundary ideals. Start with count 1 and sum \(-2512398944\) at \((\varnothing,0)\). If \(t<m\) and \(M_{t+1}\subseteq I\), append that unique exterior label, carrying the count and score. Append a legal head label \(j\) whenever its complete head predecessors lie in \(I\); the score increment is the original \(3000a_j(|I|+t+1)\) plus the original inverse rewards for true hit terms with first endpoint \(j\) and second endpoint still absent. Multiply this increment by the count entering the transition. The counts and scores arriving at \(([9],m)\) are exactly the original restorations and their exact integer sum. This independent order-ideal dynamic program does not use the source's opaque sign check or enumerate a bounded selection of entire original posets.
+
+| Normalized exterior length | Number of support words | Minimum original score sum |
+| ---: | ---: | ---: |
+| 0 | 1 | 35,967,730,600 |
+| 1 | 27 | 20,991,907,736 |
+| 2 | 225 | **14,617,747,872** |
+| 3 | 1,042 | 16,845,251,008 |
+| 4 | 3,465 | 27,674,417,144 |
+| 5 | 8,420 | 47,105,246,280 |
+| 6 | 3,878 | 261,944,254,072 |
+| Total | **17,058** | **14,617,747,872** |
+
+The minimum has normalized support word \((255,255)\), attained by genuine absolute exterior masks \((255,767)\). That true chain tail gives 837 original extensions and score \(14,617,747,872\); its head-plus-tail model has width three and maximum degree six. It calibrates the direct normalized minimum, not the existence of a model satisfying every strict upstream numerical inequality.
+
+The checked set of 17,058 normalized words remains **load-bearing** for this accepted F route. Partial cutoff/difference compressions remain separate and are not taken as a full withdrawal of this check. The original per-row `check2` leaf denominator has not been established, so no ratio of old leaves to new words is asserted.
+
+**Membership and grade.** Among the 148 distinct frozen \((\text{length},\text{complete head},\text{type})\) keys, L6 is absent from the 91 accepted paper keys, the three previously accepted structured-finite keys L8/L142/L144, and the four repeat-presented L7/L9/L143/L145. Accept **one U→F**, giving **91 paper + 4 structured finite = 95/148**. The 53 frozen rows without counted receipts comprise 49 still awaiting a complete replacement and four repeat presentations. No original native D9 or unrestricted B.6 grade or denominator changes.
