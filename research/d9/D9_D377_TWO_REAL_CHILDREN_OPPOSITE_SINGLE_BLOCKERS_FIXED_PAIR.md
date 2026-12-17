@@ -2131,3 +2131,56 @@ Reducing to each threshold still honors that point's true ancestor window. The 1
 |4|75|14706|7455|6300|25188|
 
 The sharp fourth score 1 occurs on the complete \(H_B\) tail \((3,159,415,927,1951)\), with \(N=1996,N(ba)=608,V=20,Y=-487,D_v=128,D_C=1577\). Since \(V>0\), this witnesses that inequality's sharpness, not a sharp witness for the exit under all its premises. Two larger true tails \((3,159,415,927,1951,4031,8127)\), \((3,31,415,415,159,4031,8127)\) have negatively centered values in all ten common head directions; their \(N\) are 2564 and 25558. In the second, \(N(pv)=7504<25558/3\), whereas \(N(pC)=12264\) really gives balance. Thus the head-only failure is genuine, but not a counterexample to the stated external exit. No new original keys, verification reruns of historical kernels, or proof-grade changes.
+
+## Mixed first gate: the fourth fixed comparison that repairs the true two-price obstruction
+
+This is a different, structured-finite statement on \(H_A=(0,0,1,1,3,7,5)\) or \(H_B=(0,0,1,1,7,5,15)\), both in the seven true labels \((a,b,u,v,C,F,G)\), with complete D9. Every ordinary outside point waits \(a\), and for \(H_A\) it waits \(v\) or waits \(u\) and at least one of \(b,G\); for \(H_B\) it waits at least one of \(u,v\). The exterior has **exactly two** truly minimal points, \(p\) not waiting for \(v\), \(q\) truly waiting for \(v\); their complete predecessor masks in the head are \(m_p,m_q\). In particular this is not the immediately preceding all-exterior-counts statement. At this mixed gate write
+\[
+\begin{gathered}
+(U,V,T,Y,W)=(\delta(ub),\delta(vu),\delta(Cv),\delta(FC),\delta(GF)),\\
+ P_0=33U+28V+16T+5Y,\qquad P_+=13U+5T+2Y+3W .
+\end{gathered}
+\]
+All signs in the next statements are full-law signs. For \(H_B\), \(U<0\) already forces \(P_0>0\). For \(H_A\), under \(U<0\), simultaneous \(P_0<0,\ P_+<0\) and failure of all three fixed pairs \(pq,pG,qG\) are possible, but then the support pair is necessarily \((23,15)\) and the true majority order is \(q\prec G\prec p\). In that case **both** \(vu\) and \(GF\) are strictly balanced, so adding either one fixed pair suffices. The finite proof uses no width or strict minority pruning, and does not upgrade any original key.
+
+### True failure of the uncorrected claim
+
+On \(H_A\) append \((23,15,287,799,1823,3967,8063)\), or change only 3967 to 3935. Both complete models are genuine width four, maximum degree nine, with true chain remainder after deletion of \(p,q\), and satisfy strict \(b\) minority. Their \((N,N(ba),U,P_0,P_+)\) are \((10221,3048,-672,-888,-5712)\) and \((11679,3480,-780,-2022,-2184)\). On their real complete laws the triples of centers for \(pq,pG,qG\) are \((-6000,-912,10377)\), \((-6945,-1230,11859)\): all three fail balance in either model. For the first, increasing the last mask 8063 to 8191 adds just \(p<13\), deletes exactly 1215 words, and restores \(pG\) to centered \(303\); both prices remain negative. Both original negative examples already have \(vu,GF\) strictly balanced, with centers \((2154,5745)\) and \((2604,8661)\). These examples reject the specified price-or-three-pair rule, not existence of some balanced pair.
+
+### Complete real restoration, including the genuine \(v\) deadline
+
+Fix a complete real ordinary word \(\tau\) after deleting \(p,q\). Its first point, if any, truly waits at least one of them (every nonminimal exterior point has a predecessor among the two minima). Always restore \(p,q,\tau\) and \(q,p,\tau\) once each. If only one minimum \(l\) can precede the first \(\tau\)-point without the other, let \(m\) be the delayed minimum. The possible residues of its real insertion positions are one actual initial segment of \(\tau\), of length \(|k|\), with \(k>0\) for \(l=p\), otherwise \(k<0\); \(k=0\) uses only the two first openings. All remaining restores are \(l,\tau_{1:j},m,\tau_{j+1:}\), \(1\le j\le |k|\). Take \(r_i\) as the first actual \(i\)-successor cutoff in \(\tau\) (or its length). In the delayed opening the actual cutoff is
+\[
+h_i=
+\begin{cases}
+0&i<l,\\
+1+\min(j,r_i)&i\nless l,\ i<m,\\
+1+r_i+[j\le r_i]&i\nless l,\ i\nless m .
+\end{cases}
+\]
+The two early openings read the same first actual supporting point. In particular when \(q\) is delayed, \(h_v=1+\min(j,r_v)\), **not** a presumed first-hole value. On \(H_B\), \(v<G\) requires the real \(v\) cutoff no larger than that of \(G\).
+
+Here is the reconstructible integer kernel. Enumerate the actual lower-ideal head masks \(m_p,m_q\) satisfying the stated respective first gates, with no width/minority filtering. For each one enumerate integers \(-1-|D(p)|\le k\le1+|D(q)|\) (actual incomparable budget of the delayed minimum), and nonnegative \(r_i\le c_i-2+[i<p]+[i<q]\) in heads \(c_A=(0,5,6,4,5,6,5)\), \(c_B=(0,5,7,5,6,5,7)\), where \(h_a=r_a=0\) is fixed separately. Retain head-order monotonicity \(r_i\le r_{i'}\) when \(i<i'\). If the early point \(l\) truly waits \(i\), use \(r_i=0\) **only as a normalization of an unused parameter**: \(h_i=0\) in the delayed opening, and the reverse early opening has cutoff 0 or 1 independently of this parameter. At \(k=0\) normalize the union of both support masks this way. Since the supported labels are actual ideals, this does not break head monotonicity. For supported-by-delayed-only labels enforce \(r_i\le |k|\), because the first actual \(\tau\)-successor of that minimum, or the sentinel, ends its legitimate initial segment.
+
+For each reconstructed cutoff compute \(N\) and the true head hits by head-ideal plus exterior-prefix integer DP: place an available head only with prerequisites present and before its cutoff expires, and advance the exterior only after all due head points have been placed. At the right comparison endpoint add the child state's true completion number if the first endpoint is present. To find \(N(G\prec X)\) for the actual exterior point \(X\) at position \(a\), tighten \(h_G\) to \(\min(h_G,a-1)\) and count; subtraction from \(N\) gives the other direction. The exterior order fixes \(pq\) exactly. Sum **every** reconstructed original score for the held \(\tau\) before testing anything. This gives 96,143 \(H_A\) inputs and 144,188 \(H_B\) inputs (distinct together **240,331**, with summed restorations \(861301836,1945224338\), not counts of actual distinct posets).
+
+### Sign certificates selected by complete supports, never by a condition word
+
+Set \(A=\delta(pq), B=\delta(pG), C=\delta(qG)\) for this paragraph's scores; bars denote the reverse centers \(\bar A=N-A,\ \bar B=N-B,\ \bar C=N-C\). They do not rename the physical head. For each complete support pair, first discard any class on which **all** its integer inputs have \(U\ge0\), then test \(P_0\ge0\), then \(P_+\ge0\). The class counts (in that order, then residual) are \(37/27/26/27\) for \(H_A\) and \(68/3/0/1\) for \(H_B\). The three \(H_B\) \(P_0\)-classes have strict minimum 2602; the sole remaining \((7,11)\) has \(P_0+50U\ge15120\) on all its 2,204 inputs. After true-law summation and \(U<0\) these prove the \(H_B\) assertion without a witness-pair test.
+
+If the three pairs are all unbalanced, orient each \(>2/3\) direction. They cannot form a three-cycle since no true word realizes all three and the sum of cycle indicators is at most two. The direction then specifies one complete majority order. For the 22,293 remaining \(H_A\) inputs, the four following expressions are uniformly positive and refute the corresponding orders when both main prices are negative:
+
+| order | grouped integer expression | minimum |
+|---|---|---:|
+| \(Gqp\) | \(P_++A+4C\) |131|
+| \(Gpq\) | \(2P_++6\bar A+5B\) |984|
+| \(qpG\) | \(A+2\bar B\) |1035|
+| \(pqG\) | \(\bar A+\bar C\) |175|
+
+For \(pGq\) use, in order, \(33P_++103\bar B+120C,\ 4P_++9\bar B+4C,\ P_++12\bar B+2C,\ P_++C\). Assign a class to the **first** expression strictly positive on every one of its inputs; the covered support/subclass counts are \(20,8,1,1\), minima \(15,39,310,507\). The extra subclasses come from \((7,27)\): outside \(H,p,q\) fix \(n=\#\{e:G\parallel e,\ p<e,\ q\nless e\}\) of the actual poset. There are only three available misses of \(G\) (two already charged to \(p,q\)), so \(0\le n\le3\); keep \(\min(k,r_G)\le n\) if \(k>0\) and \(\min(-k,r_G)\le3-n\) otherwise. The four respective classes have \(515,872,1194,1420\) inputs and use expressions one, one, two, four. This is one complete-poset subclass, not independently chosen capacities for the two sorts of \(\tau\).
+
+For \(qGp\) use, in order, \(2P_0+11B+15\bar C,\ P_0+5\bar C\) on support pairs other than \((23,15)\); the two counts are \(15,11\) and minima \(73,1437\). In the last pair the 740 inputs instead have
+\[
+N-V\ge1176,\quad \bar C+V\ge450,\quad \bar C+N-W\ge1217,\quad 2\bar C+W\ge57 .
+\]
+Summing these **before** using \(\bar C<0\) in the actual whole law gives \(0<V,W<N\), proving both supplemental pairs strictly balanced. The classified finite inequalities above are still load-bearing. No directory key accepted, no historical kernel retired, and the pure-gate inequalities are separate.
