@@ -4259,3 +4259,45 @@ Two independent actual restorations, including an absolute-rank recount, reprodu
 The full masks \((0,0,1,5,2,15,47)\) give 18 words, \(\sum f_v=92\), inverse hits \((6,7,6)\), and actual residual 36. The local bound \(418/21\) is sharp as an infimum: after the same five-label head, take a real chain of cumulative supports \(1^4\,19^k\). The leading extensions as \(k\to\infty\) have both \(u,w\) in the long tail; the other extensions have only linear multiplicity and bounded \(F\). The true \(v\)-holes \(j=1,\ldots,6\) have \(j\) restorations of \(x\), one hit of \(x\prec a\), no hit of \(u\prec x\), and certain \(v\prec w\); the limit is \((112+96+210)/21\). This is only sharpness of the local theorem, not a claim of a sharp original survivor. Replacing \(D(v)=\{x\}\) by \(\{a,x\}\) gives the true control \((0,0,1,5,3,15)\) with \(F\)-mean \(256/13<418/21\), so this local comparison cannot cover that adjacent layout unchanged. The true twelve-name two-release control \((0,0,1,5,2,3,13,0,77,383,895,1919)\) has \(Z=1260\), two early-release counts 408 and 372 and intersection 192; their union 588 exceeds the separate probability budgets. It does not satisfy all the original upper constraints.
 
 **Acceptance.** Exactly L746/L814 move **U→F**. Unrestricted B.6 becomes **625/831 = 546 paper + 79 structured finite**, 206 remaining. Other candidate names are not decided by this intake; the shared 41-check residual, author upstream and earlier mixed \(m=5\) closure are not altered. No historical per-row verification-call count is assumed. D9-restricted B.6 and both native-width ledgers do not change.
+
+## §68. A real predecessor chain with a common successor: six paper terminals
+
+The frozen [author's 831-key list](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) gives the following unique keys. Their compact \([t,m,D]\) JSON+LF digest in original line order is `db091a7a0d6297e24bd53170fb3fb0e73e781178f660cbc18cd40a13f0d1918e`; the full semantic anti-join against the 625 accepted keys through §67 is empty.
+
+| Actual \(m\) | \(t\) | Original lines | Frozen \(D\) in the same order |
+|---:|---:|---|---|
+| 6 | 3 | L670/L671 | \((0,0,1,5,13,0)/(0,0,1,5,15,0)\) |
+| 7 | 3 | L750/L751 | \((0,0,1,5,13)/(0,0,1,5,15)\) |
+| 8 | 3 | L818/L819 | \((0,0,1,5,13)/(0,0,1,5,15)\) |
+
+Use physical \(a,x,u,w,v=1,2,3,4,5\), with third true minimum \(y=m\). The \(m=7\) artificial bottom is not a physical label and in the \(m=8\) skip convention all unprinted labels remain in the complete real words. The leading complete actual relations are \(D(a)=D(x)=\varnothing,\ D(u)=\{a\},\ D(w)=\{a,u\}\), and \(w<v\). The complete \(D(v)=13\) omits \(x\), while \(15\) really includes it; both cases keep the edge \(w<v\). In contrast with §67 there is no need to identify an early release from \(x\).
+
+### Arbitrary chain length under the true original law
+
+More generally assume \(D(u_i)=\{a,u_1,\ldots,u_{i-1}\}\), \(i=1,\ldots,k,\ k\ge1\), and \(u_k<v\), allowing \(v\) any compatible additional true predecessors. The supported fixed score satisfies
+\[
+ h_v+(k+4)\Pr(x\prec a)+\frac{(k+4)(k+1)}k\Pr(u_1\prec x)\ge2k+7. \tag{68.1}
+\]
+To see this, delete \(x,u_1,\ldots,u_k\) and fix the entire remaining actual word. The bottom ranks of \(a,v\) are \(r<t\). With \(A_i\) the first real retained \(u_i\)-successor's rank, \(r<A_1\le\cdots\le A_k\le t\). The exact chain restorations are weak tuples \(r<j_1\le\cdots\le j_k\) with \(j_i\le A_i\); shared-hole chain order is unique. Let \(X\) be the first retained \(x\)-successor's rank or the true final-hole sentinel. None of the removed \(u_i\) waits for \(x\), so the true \(x\)-restore count after a fixed tuple is \(n=X+\#\{i:j_i\le X\}\). Its actual hit counts are \(\min(r,n)\) for \(x\prec a\), \((n-j_1)_+\) for \(u_1\prec x\), and the original \(v\)-rank total is \((t+k)n+\min(t+k,n)\). These account also for the possible positions of \(x\) in a formerly shared hole. Writing \(\alpha=k+4,\ \beta=(k+4)(k+1)/k\), the complete residual for that tuple is
+\[
+ G=(t-k-7)n+\min(t+k,n)+\alpha\min(r,n)+\beta(n-j_1)_+.
+\]
+
+If \(X\le r\), all restored words hit \(x\prec a\) and have \(f_v\ge k+3\), giving the target pointwise. If \(X>t\), increasing \(X\) beyond \(t\) increases the residual each step by \(t-2+4/k>0\); shorten to \(X=t\). In the remaining \(r<X\le t\) case, \(G=(t-k-6)n+\alpha r+\beta(n-j_1)_+\). Translating \(r,t,X,A_i,j_i\) left by \(\ell=r-1\) increases the original over the smaller residual by \(\ell(t'+n'+\ell-2)\ge0\), where primes denote the translated values. Take \(r=1\).
+
+On the complete weak-chain lattice \(\Omega=\{2\le j_1\le\cdots\le j_k\le t\}\), \(G\) is nonincreasing in each coordinate. Without crossing \(X\), only the first coordinate can lower the hit count; crossing the \(X\)-cut lowers \(n\) and \((n-j_1)_+\) by one, costing \(t-k-6+\beta=t-1+4/k>0\). The real cutoff event \(\mathcal A=\{j_i\le A_i\ \forall i\}\) is lower, and coordinatewise min and max preserve \(\Omega\). Uniform lattice FKG gives \(\mathbb E_\Omega(G\mid\mathcal A)\ge\mathbb E_\Omega G\). Crucially this uses the **total** \(G\) already summed over every genuine \(x\)-position; replacing it by \(G/n\) before giving tuples equal weight would lose original mass.
+
+For the full lattice let \(T=t-1,\ A=X-1\), so \(1\le A\le T\). With \(d=\#\{j_i\le X\}\), symmetric weak compositions give \(\mathbb E d=kA/T\). For \(d=i>0\) the first early position has mean \(2+(X-2)/(i+1)\): take successive differences of the uniformly counted weak early tuple (its \(i+1\) spacings sum to \(X-2\)). Thus \(\mathbb E((n-j_1)_+\mid d=i)=i+(X-2)i/(i+1)\) (zero also for \(i=0\)). Using \(i+1\le k+1\) and substitution,
+\[
+ T\,\mathbb E_\Omega G\ge
+ (A+1)T^2-(5A+1)T-kA+(k+4)A^2.
+\]
+For \(A=1\) this is \(2(T-1)(T-2)\ge0\) on integers \(T\ge1\). For \(A\ge2\) the derivative in \(T\ge A\) is at least \(2A^2-3A-1>0\); at \(T=A\) the polynomial is \(A(A-1)(A+k+1)>0\). This proves the signed sum on each actual bottom word under its true restoring multiplicity, then on their full original union. No finite sign table is required.
+
+### Exact contradiction and boundary
+
+For \(k=2\) equation (68.1) reads \(h_v+6\Pr(x\prec a)+9\Pr(u\prec x)\ge11\). Keep original A.6/A.7/unrestricted A.9, the actual B.6 entrance and the same author upper-rank formula as in §67, retaining the author's actual entrance for that rank cap. The two actual inverses are bounded by \(q_0=.333334\), giving \(h_5\ge 11-15q_0=5.99999\). The original upper bound \(.68(m+2.8)-.160-\max(.666(m-6),.700(m-6)-.072)\) is \(5.824,5.838,5.852\) in the three layers, all smaller.
+
+Appending actual supports \((3,39)\) to the five-label heads ending \(13,15,5\) gives \((Z,\sum f_v,N(x\prec a),N(u\prec x))=(28,176,9,10),(27,172,9,9),(56,304,18,20)\), respectively, as recovered directly on the real models. Residuals against \(11Z\) are \(12,10,-24\); the last deletes \(w<v\) and does not satisfy the lemma. The bare head ending 15 attains the \(k=2\) bound (four words, rank total 20, inverse hits 1 and 2). This does not settle the proposed alternate same-predecessor layouts, and the true controls are not claims about satisfying every author cap.
+
+**Acceptance.** Exactly the six rows above move **U→P**. The unrestricted B.6 scope becomes **631/831 = 552 paper + 79 structured finite**, 200 remaining. The independent §67 finite proof, D9-restricted B.6, the separate 105 source targets, and both width registers do not change. No historical local verification-call count is claimed.
