@@ -2890,3 +2890,126 @@ Let \(f(h)=7+\sum_{i\ge3:h_i=0}2^i\) and \(B_*\) denote the absent-support lists
 The independent integer recurrence yields \(9672/44414\) cumulative base/prefix counts on \(H_9\), \(20125/80887\) on \(H_{10}\), hence **29797 branch base inputs / 125301 integer prefix judgements**; these are not distinct full posets. All minima are positive. Payment is within the same actual \(\rho\), and its true restore count is preserved when summing, not averaging different words equally. This proves \(W>0\) under \(U,V,T\le0\); the earlier explicit upper price supplies \(W<Z\).
 
 Two true checks clarify the boundary. The full width-five D9 list \((0,0,1,1,3,7,5,23,15,47,47,1583)\) is on the second \(H_{10}\) row with the extra 47 chosen at raw10. There is no true earlier naked 559 point: the sole first point in its remaining word has complete mask \(1583=559+1024\) and waits for the extra 47. Here \(f(h)=559,\ d=0\) **is retained**. The whole counts are \(Z=27258,\ (U,V,T,W)=(-168,-168,-4074,16674)\); that row's whole price is 19950. Separately, the width-four D9 head \(H_9\) plus \((55,367,303,2943,8063)\) has no bare47 anywhere, \(Z=42519,\ (U,V,T,W)=(-24,-156,-603,10446)\), disproving any alleged necessity of bare47 but not the pair exit. This section accepts only the above support priority kernel and inherited upper end, not separate speculative auxiliary branches. No D9 key, grade, or archived verifier is altered.
+
+## Pure ten-head lower price: exact same-hole formula and sharp \(K'_E\ge448\) (paper)
+
+Keep the complete true \(H_{10}=(0,0,1,1,3,7,5,23,15,47)\) of the preceding section, with physical order \((a,b,u,v,C,F,G,p,q,o)\) and the real \(15\)-or-\(23\) head-projection gate. In this **pure** application the \(H_7\) complement has exactly the three actual minimal points \(p,q,o\); the fixed nonempty \(H_{10}\) complement word starts with a point not waiting for \(F\). Thus this first point cannot wait for \(o\), and must wait for \(p\) or \(q\); otherwise it would itself be a fourth true \(H_7\)-exterior minimum. In the following cutoff formulas lower-case letters denote actual last legal holes, not point names. The algebra proves the result on the larger domain
+\[
+ 1\le x=h_F\le4,\quad 0\le y=h_G\le2,\quad x\le o\le5,\quad
+ 0\le c\le p\le4,\quad 0\le v\le\min(q,o),\quad pq=0.
+\]
+Here \(q\) may be any nonnegative integer; the true pure D9 bounds are contained in these. The three first head cutoffs are zero. Hold one fixed complete real exterior word \(E\), work over its actual head restores, and use
+\[
+ K'_E=135U+122V+81T+17W.
+\]
+Then \(K'_E\ge448\) sharply. This proves a lower-score exit, not an upper bound in the enlarged domain, and does not establish the old price's sharp inequality or replace the full mixed-support finite route. Source C2B exact `01a2849a-de8e-703d-88e6-2a901d9059ae`, independently checked.
+
+### Fixed real chain, original zero group and actual split
+
+Write \(\tau(r)=r(r+1)/2\), \(A_d(r)=r(d+1)-\tau(r)\). Fix actual holes \(j\le k\) of \(C<p\) if \(q=0\), or \(v<q\) if \(p=0\); both zero is counted once. The free ceilings \(z\) become \(d(z)=z+[0<j\le z]+[0<k\le z]\). Restore \(G\) at its own legal position \(t=0,\ldots,d(y)\); put \(i=j+[0<t\le j], X=d(x)+[0<t\le d(x)], O=d(o)+[0<t\le d(o)]\). Each “+1” corresponds to a real in-hole split; zero-hole order is counted through the truly available initial ideal, not an extra duplicate. The per-word score is \(405[ub]+366[vu]+243[Cv]+51[FC]-355\).
+
+For \(j=0\) each entry \((f_0,f_1,f_2)\) gives \(f_0+f_1O+f_2A_O(X)\). Count the zero-hole head ideal by adding any available label, adding an event hit when the second endpoint is added and the first is present; fixed events across the hole are then forced. With \(F,o\) late, the actual joint hole count is \(\sum_{r=1}^X(O-r+1)=A_O(X)\).
+
+| Status \(j=0\) | \(t=0\) | \(t>0\) |
+|---|---|---|
+| \(k=0\) | \(2343,3033,258\) | \(-401,231,134\) |
+| \(v<q\), \(k>0\) | \(1190,1947,299\) | \(-214,14,70\) |
+| \(C<p\), \(k>0\) | \(-1479,597,-175\) | \(-418,83,64\) |
+
+For late \(C\), \(\ell=\min(i,X)\) counts the \(F\) positions before its real insertion. The respective \(t=0,>0\) scores are
+\[
+ -1115+81O-416A_O(X)+1173A_O(\ell),\qquad
+ -273-13O-161A_O(X)+408A_O(\ell).
+\]
+The last weights are \(51\cdot23,51\cdot8\) from actual zero-hole orders, including \(FC\) in the same true hole. For late \(v\), \(D=O-i,\ B=XD-\tau((X-i-1)_+)\) by summing the \(o\) positions at/after \(\max(i+1,r)\) for actual late \(F\) position \(r\). The respective scores are \(1026D+52B,\ -88D-155B\).
+
+The \(j=k=0\) layer \(N_0\) for \(x\ge y\) is
+\[
+ 2343+3033o+258A_o(x)+y[-401+231(o+1)+134(A_o(x)+o+1)].
+\]
+If \(x<y\) only \(x=1,y=2\), use the two actual late \(G\) contributions \(-401+231O+134A_O(X)\) separately at \(t=1,2\), with \(X=x+[t\le x]\), \(O=o+[t\le o]\); in both cases \(N_0\ge5634\). For \(k>0\) write \(a=x+[k\le x],b=y+[k\le y],d=o+[k\le o]\) solely for the following calculations.
+
+### Late \(C\): constant endpoints and the sharp original layer
+
+If \(j\ge2,X\ge2\), use \(A_O(\ell)\ge2O-1,\ A_O(X)\le\tau(O)\). The resulting two concave quadratics are positive at \(O=2,7\); at \(O=8\) the true \(X\le7\) gives \(A_O(X)\le35\), leaving respectively 2568 and 108. If \(X=1\) the functions are \(-1115+838O\) and \(-273+234O\). If \(O=1\) and late \(G\) exists, its first real split gives \(X=O=2\) and at least 442, paying \(277+3\cdot39\). Only \(x=o=1,y=0\) has unpaired \(j\ge2\) debt, exactly 277 per actual \(j,k\).
+
+For \(a\ge b\) put \(A=A_d(a)\). The \(G\)-summed \(j=0,1\) layers \(P,H\) are
+\[
+ \begin{split}
+ P&=-1479+597d-175A+b[-418+83(d+1)+64(A+d+1)],\\
+ H&=-1115+1254(d+1)-416(A+d+1)\\
+  &\quad+[b>0]\{(b+1)[-273-13(d+2)-161(A+2d+3)+408(d+2)]+408(d+1)\}.
+ \end{split}
+\]
+The last \(408(d+1)\) is the extra actual late split. For \(c=0\) keep \(P\); otherwise \(P+H\) is the charge for the first two \(j\)'s. Fixed \(a,b\) gives affine \(d\). For \(a\ge3\), \(H<0\) at both ends, and the rows of \(P+H\) (columns \(b=0,1,2,3\)) are:
+\[
+\begin{array}{c|r|rrrr}
+a&d&&&&\\\hline
+3&3&-997&-237&-396&-555\\3&6&-2011&-1470&-1842&-2214\\
+4&4&-1926&-1497&-1824&-2151\\4&6&-3784&-4017&-4680&-5343\\
+5&5&-3446&-3606&-4198&-4790\\5&6&-4966&-5715&-6572&-7429
+\end{array}
+\]
+For \(a\le2\), retaining the true \(j=0,1\) split in the original formula, take the minimum over \(b\) and over just \(P\) or \(P+H\). At \(d=1,2,3,6\) the \(a=1\) row is \((-1659,-635,-213,1053)\), the \(a=2\) row is \((\text{not applicable},-810,-563,178)\). The possible \(a<b\) here is \(x=1,y=2\); after \(d=3\) its \(t\)-split conditions are fixed so the same endpoint argument is affine. These are **52** fixed scalar substitution locations (24 large-\(a\), 28 short).
+
+Add actual \(k\) layers, not independently normalized blocks. For \(x=1,o\ge2\), \(8925-4\cdot1659=2289\) suffices. For \(x=o=1,y>0\) the bound is \(6061-810-1659-2\cdot1388=816\). For \(x=o=1,y=0\), \(c=0\) gives \(5634-810-3\cdot1057\), and \(c\ge1\) gives \(5634-659-3\cdot912-6\cdot277=577\) including the unpaid late debt. For \(x=2\), use \(9183-2\cdot2214-2\cdot1659=1437\); for \(x=3\) use \(N_0\ge12990+3807(o-3)\), first three layers at least \(-2151-1596(o-3)\) each and the fourth at least \(-2214\), giving at least2361. For \(x=4\), worst keep \(c=1,p=4\) after dropping nonnegative \(j\ge2\); all \(P+H<0\). The exact sum \(N_0+y(P+H)(5,y+1,o+1)+(4-y)(P+H)(5,y,o+1)\), at \(o=4,5\), gives the respective rows \(y=0:(3271,1256)\), \(y=1:(4803,1068)\), \(y=2:(4607,448)\).
+
+### Late \(v\): discrete concavity and the separate unbounded-tail increment
+
+For \(a\ge b\), the \(j=0\) part of a positive \(k\) layer is \(S_0=1190+1947d+299A_d(a)+b[-214+14(d+1)+70(A_d(a)+d+1)]\). Let \(D=d+1-j,\ n_j=b+[j\le b]\). Then \(G\)-summed positive-\(j\) contribution is
+\[
+ H_j=
+ \begin{cases}
+ [1078-398n_j+(52-155n_j)a]D+(155n_j-52)\tau(a-j)
+    -(n_j-j)_+(243+155j),&j\le a,\\
+ [1026-243b+(52-155b)a]D,&j>a .
+ \end{cases}
+\]
+This uses the actual equivalences \(j\le a\iff j\le x,\ j\le b\iff j\le y\) at \(j\le k\), and \(v\le o\). \(G\) before \(v\) increases both \(O,i\), whereas an actual late \(G\) increases \(D\) and incurs the last correction. Use \(R_r=S_0+\sum_{j=1}^rH_j\) with \(r=\min(v,k)\).
+
+For \(b=0\) all added layers are positive. For \(b=1\), only \(H_1\) may be negative, \(H_1\ge-1008d-398\), and \(S_0\) pays with >123 left. For \(b=2,a=2\), first two \(H\)'s are negative, later terms \(24D\), giving \(R_2=2715+1109(d-2)\). For \(b=2,a\ge3\) all \(H_j<0\) using \(\tau(a-j)\le(a-j)D/2\) for the first range. Thus extend \(r\) to its allowed upper limit: at fixed \(a,r_0\), \(R_{\min(r_0,d)}\) is discretely concave in \(d\) (first terms affine, later terms a negative multiple of \((d+1-j)_+\)). At the major endpoints \((a,d)=(3,3),(3,6),(4,4),(4,5),(4,6),(5,5),(5,6)\), the three columns \(r_0=3,4,5\) are respectively
+\[
+ (2945,2945,2945),(3635,2933,2465),(2530,1780,1780),
+ (2115,615,123),(1700,-550,-1534),(1470,-288,-1296),(410,-2356,-4372).
+\]
+The true layer bounds at \(k=3,4,5,\ge6\) are \(410,-2356,-1534,123\), using \(a\le4\) at \(k=5\) and also \(d\le5\) at \(k\ge6\).
+
+For \(b=3,x\ge2\) only \(k=1,2\), with identical \(a,d\). Compare \(R_1\) and \(R_1+R_2\) (one or two actual layers). For \((a,d)=(3,3),(3,6),(4,4),(4,6),(5,5),(5,6)\), the respective \((R_1,R_2)\) are \((4307,-667),(8831,-2797),(5756,-2004),(8654,-4678),(7146,-3968),(8536,-5932)\), and are affine in \(d\). Prefixes ending at \(j=0\) or \(j=1\) in the second layer cost no more, since the first two \(H_j\) in this case are nonpositive. All actual first-two-layer prefixes are covered. This and the seven locations above give **13** principal scalar endpoint locations.
+
+If \(a<b\), only \(x=1,y=2\). At \(k=1\), \(S_0\ge39+3007d,\ H_1\ge1026d-708(4d+3)\), \(d\ge2\), aggregate ≥317. At \(k\ge2\), \(S_0\ge548+2246d,\ H_1\ge-772d-1349,\ H_2\ge-49(d-1)-486\) if present. Any later \(j\ge3\) is in \(b=2\) and gives \(437D>0\); thus at least \(1425d-1238\ge187\). The base and all possible charges give \(5634-2356-1534=1744>448\) for late \(v\). No old 84 or 1,149 dynamic inputs are required.
+
+A true width-four D9 equality comes from appending \((271,1311,3423,7519,15871)\) to \(H_{10}\). Its true cutoff is \((0,1,4,2,4,0,5)\), \(Z=63602\), \((U,V,T,W)=(454,11290,-17003,-3587)\), giving 448. For the **separate** relaxed-degree \(p=0,q\ge5\) increment, the newly added level \(k=q+1\) has fixed \((a,b,d)=(x,y,o)\), \(r=v\), hence \(K'(q+1)-K'(q)\ge123\). Equality comes from the true chain tail \((151,1175,3287,7383,15607)\) for \(q=5\), then append32511 and then65279 for \(q=6,7\); each raw score increment \((U,V,T,W)\) is \((-1656,-3939,9720,-4887)\), giving \(27574,27697,27820\). These are width-four but \(v\) has degree11 and \(q\) has degree10/11/12: they are not D9 upper controls. Actual word sums preserve the original \(E\)-weights; no D9 catalogue change.
+
+## Genuine bare-15/23 single-FC: eight prices and common late negative-part payment (structured finite alternative)
+
+Keep the exact full-domain hypotheses of the earlier single-FC support section, **not** the pure theorem immediately above. In D9 fix the complete true \(H_7=(0,0,1,1,3,7,5)\), every real exterior point's projection contains the bit set 15 or 23, and actual exterior-minimal *complete* naked \(p=23,q=15\). With no real bare47 use \(H_9=H_7+(23,15)\); otherwise fix one actual \(o=47\) and use \(H_{10}=H_9+(47)\). Arbitrary further actual exterior minima and true followers are allowed; no width or \(b\)-minority requirement. Use exactly the \((U,V,T,W)\), head caps, preceding complete-ideal recurrence, and actual first-support interpretation in the earlier section. As previously, \(U,V,T\le0\) together with positive lower-score and the separate shared seven-head \(4U+Z-W\ge18\) yield \(0<W<Z\).
+
+This is an independent selector with **8 price rows instead of 14**, but **31,057 branch bases and 131,700 potential counted restores** instead of the older 29,797/125,301. The new benefit is fewer preselected branches and one common late negative-part payment, not fewer checks. The older full finite theorem and its upper exit stay as written. C2B director exact \`01a2849c-1c57-702d-ab95-69415b996a39\`; independently rebuilt from complete true head ideal transitions.
+
+In each row, a listed support must be the complete physical predecessor set of an actual minimal point outside the chosen head. If two supported marks in that row exist, choose either once and keep its real successors. For \(H_9\), the two witness rows need only genuine absence of bare47, can overlap, and do not require the other row to be absent. The last row needs the four supports absent too. For \(H_{10}\) denote the witness rows \(A,B,C,D\) in the following order. Choose \(A\) when present. Without \(A\), if \(C\) exists then choose \(B\) when it exists and otherwise \(C\). If neither \(A\) nor \(C\) exists, choose \(D\) when present, otherwise the last row; **do not read \(B\)**. Thus \(B\) only assumes \(A\) absent, \(C\) assumes \(A,B\) absent, \(D\) assumes \(A,C\) absent, no witness assumes \(A,C,D\) absent.
+
+| Head / complete witness supports | Fixed coefficients on \(U,V,T,W\) | Protected \(t\) | Sharp certified lower margins by support | Bases / potential restores |
+|---|---|---:|---:|---:|
+| \(H_9\), 159 or 183 | \((175,135,93,16)\) | 2 | 75 / 734 | 3978 / 26502 |
+| \(H_9\), 151 or 23 | \((116,92,64,11)\) | 1 | 219 / 3600 | 3024 / 15944 |
+| \(H_9\), neither row | \((130,117,73,18)\) | 0 | 27 | 2670 / 2670 |
+| \(H_{10}\) \(A\), 559 or 47 | \((54,51,34,10)\) | 1 | 372 / 1248 | 3960 / 22080 |
+| \(H_{10}\) \(B\), 15 or 271 | \((53,49,32,8)\) | 0 | 7476 / 1016 | 3628 / 15955 |
+| \(H_{10}\) \(C\), 23 or 151 | \((169,153,104,26)\) | 1 | 13238 / 482 | 3786 / 14568 |
+| \(H_{10}\) \(D\), 159 or 415 | \((124,115,74,20)\) | 2 | 270 / 183 | 5228 / 29198 |
+| \(H_{10}\), no selected witness | \((57,52,33,9)\) | 0 | 32 | 4783 / 4783 |
+
+**Kernel and common payment.** When removing an actual witness with mask \(m\), enumerate remaining true cutoff vectors subject to the earlier full-head base bounds, but lower each relevant degree cap by one if its label is not in \(m\) (that point is already incomparable with this actual witness). The previously fixed head relations order the caps individually, and since every old \(H_7\) exterior point waits for \(v\) or \(C\), \(\min(h_v,h_C)=0\). A real \(j\)-th restore splits \(h\) to \(\min(j,h_i)\) for \(i\in m\), otherwise \(h_i+[j\le h_i]\). Read the original new price \(s_j\) on the resulting true head restores, using the ideal-and-exterior-slot recurrence: true legal adds only, a hit when a comparison's second endpoint arrives and its first is present, then \(3N-Z\). In the no-witness row omit vectors whose full first projection \(f(h)=7+\sum_{i\ge3:h_i=0}2^i\) is genuinely forbidden; when deleting a witness, set \(D=0\) if \(f(h)\) is a genuinely absent support in this row, otherwise \(D=9-|H|+\operatorname{popcount}(m)\). The restriction is only for a positive removal prefix: if \(d\ge1\) the first remaining exterior is truly not a successor of the witness, but for \(d=0\) it can wait for it, so **always keep hole 0** even when this \(f(h)\) is absent. A full projected head from empty remainder is not among the exclusions.
+
+For all legal base vectors use the integer lower envelope over (i) the intact shorter prefixes \(0,\ldots,k\) for \(0\le k<t,\ k\le D\), and (ii) \(\sum_{j=0}^{\min(t,D)}s_j+\sum_{j=t+1}^D\min(0,s_j)\). If the actual prefix is shorter than \(t+1\), use (i); otherwise the intact first segment plus any late subcollection has at least (ii). Hence the single envelope certifies both the original true prefixes and the stated stronger retention rule. When there is no witness, simply test the base price. All table minima are independently reproduced. For example with \(m=415\) and \((h_v,h_C,h_F,h_G,h_p,h_q,h_o)=(0,0,3,0,3,0,4)\) the integer sequence is \((2127,1035,-648,-2331,2007,5145,5145)\), protected envelope \(183\); this is a bound in the envelope, **not** an asserted realizing full poset. Sum group weights with the actual original multiplicities, not equal words. H9 has 45,116 counted restores and H10 86,584. All statistics are with row/support repetition, not full-poset counts.
+
+**Why the common stronger rule cannot drop protection of hole 2.** Four true width-four D9 models with strict \(b\) minority, all using \(H_{10}\) and choosing the true witness at raw10 in row \(D\), append these complete masks. In the table \(Z\) is the full law and the last column uses the full unedited score vector.
+
+| Model | Complete tail | \(Z,N(ba)\) | \((U,V,T,W)\) |
+|---|---|---|---|
+| \(A_0\) | \(415,79,2143,6239,14463,31743,64511\) | \(490223,137643\) | \((52438,-27152,-36854,-28310)\) |
+| \(B_0\) | \(159,1183,3551,7647,15871\) | \(33536,10689\) | \((-4562,-236,12007,-14771)\) |
+| \(C_0\) | \(415,623,2671,6767,14975,31743,64511\) | \(86908,25013\) | \((5162,-5827,-15175,57788)\) |
+| \(D_0\) | \(415,351,2399,6495,15871\) | \(81103,23868\) | \((-112,3521,-136,-19039)\) |
+
+In \(C_0\) define actual \(j=2\): exactly two ordinary (neither head nor witness) exterior points before raw10. That actual group has \(8801\) extensions, hits \((ub,vu,Cv,FC,ba)=(3051,2751,2606,4562,2560)\), and centered vector \((352,-548,-983,4885)\). In the **artificial** pressure test delete just this group, not the later ones, to get \(C'_0=(4810,-5279,-14192,52903)\). Then \(76A_0+4274B_0+3362C'_0+5913D_0=(-3736,-541,-658,-535)\), a negative obstruction to any common nonzero nonnegative four-weight price if only 0 and1 are protected under arbitrary later deletions. \(C'_0\) is not a true complete poset distribution; this neither disproves the original full initial segment nor the balance comparison. This is a separate structured finite mechanism, not an optimization of proof size or a D9 directory entry.
