@@ -3254,3 +3254,44 @@ The least remainder is 41 at \((r,b,t,C')=(1,3,3,6)\) in the relaxed endpoint bo
 The earlier price \(\mathcal F\) of §45 need not reach 17.44 under just \(p,R\le q_0,\ h_c-h_z\ge.6666,\ h_w-h_c\ge.6666\) and \(c\parallel z,w\). The true eleven-point model with complete masks \((0,0,1,1,3,13,3,0,63,319,831)\) gives \(N=2244\), \((N_p,N_R,N_T,N_V,N_G)=(704,748,902,660,204)\), and rank sums \((12456,14736,16632,13464)\) for \(z,c,w,y\). It satisfies the two gap and two probability hypotheses and has \(\mathcal F=3901300/224400=17.385472\ldots\). Keep the same eight-head and instead append a real chain with head supports \(63^3,127^6\) (each point also waits for the earlier chain). It still satisfies those four hypotheses, has \(N=3468,h_y=9\) so \(2h_y-1=17\), and \(\mathcal F=6012100/346800=17.335928\ldots\). Both fail the original bound on \(T\), not the original B.6 entrance. This is why simply adding the final minimum's **global** rank cap to that older price does not repair it; the new price retains the actual relative event \(y\prec w\). No extra-predecessor variant of the new price is admitted.
 
 Exactly L775 is newly accepted, disjoint from all 503 prior semantic keys, with its 25 endpoints still load-bearing. Unrestricted original B.6 is now **504/831 = 459 paper + 45 structured finite**, 327 residual. The three exact keys of §45 are not counted again. The original full-law A.6/A.7/unrestricted A.9, perturbation and displayed-cap inputs continue to apply; no old per-row test count is inferred. No change to the D9-restricted/native results or the separate 105 set.
+
+## 47. Two extra-predecessor layouts: an eight-moment release test (no original intake)
+
+In the true numbering \((a,x,u,b,z,c,w,y)=(1,\ldots,8)\), let \(a,x,y\) be minimal and \(D(u)=D(b)=\{a\}\). The two layouts have \((D(z),D(w))=(\{a,x\},\{a,x,u\})\) (A) and \((\{a,x,u\},\{a,x\})\) (B). Let \(p,R,T,V,U\) be the same five full-law probabilities as in §46, and put \(C=\Pr(c\prec b)\). The original question asked whether \(2h_y-1\le17.931\) alone can force \(\mathcal Q\ge72\), where \(\mathcal Q=2h_y-1+54p+12R+18T+6V+72U\). It cannot.
+
+### True budget countercontrol and exchange of two actual names
+
+Use layout A with \(D(c)=\{a\}\), complete head \((0,0,1,1,3,1,7,0)\), and attach a real outer chain with cumulative head supports \(119^{10},247^2\); each chain point also waits for all earlier chain points. This is a genuine 20-point poset. Its original word count is 11698, the \(y\)-rank sum is 110502, and the five hit counts for \(p,R,T,V,U\) are \((3648,6976,3470,4436,3630)\). Hence \(2h_y-1=209306/11698=17.8924602496\ldots<17.931\), yet \(11698(\mathcal Q-72)=-1810\). After deleting \(y\), the counts of bottom words with \(K=18,17\) are respectively 580 and 74, giving \(580\cdot18+74\cdot17=11698\) actual words. Their restored original weights are 10440 and 1258, not 580 and 74. More generally the same chain with \(j\) final 247 supports has word count \(10440+629j\), \(y\)-rank sum \(99180+5661j\), and total excess \(-1584-113j\); the actual budget begins to hold at \(j=2\). For \(j\ge1\) each further 247 adds just one slot to each fixed late-\(b\) completion after the first 247, accounting for the 629 new words and the linear moments.
+
+Exchange \(b,c\), two side labels with the same unique predecessor. The isomorphic unlabeled model has supports \(95^{10},223^2\). Both models have identical \(K\) distributions, identical \(z,w\) rank sums \((60868,68576)\), and identical counts for \(p,V,U\) and for the \(y\)-rank sum. But the \(R,T\) hit counts change from \((6976,3470)\) to \((2268,9034)\). The original total excess changes by \(12(2268-6976)+18(9034-3470)=43656\), from \(-1810\) to \(+41846\). The \(C\) counts at the same time change from 9808 to 1890 out of 11698. The first model fails the author's complete upper bounds, notably \(C\le q_0\); this is a counterexample to the local budget-only conjecture, not an original-law counterexample to the author entrance.
+
+### Release test with eight true bare moments
+
+Assume \(D(b)=D(c)=\{a\}\), and that every exterior point truly waits for \(a,x,u,z,w\), but may additionally wait for any compatible set among \(b,c,y\). Exterior relations are otherwise arbitrary. Both A and B then obey
+\[
+ \tfrac54(2h_y-1)+54p+12R+18T+6V+72U+C\ \ge\ 77.
+\]
+Delete \(y\), fix the actual first-exterior cut, the complete exterior order, the set \(I\) of core labels before that cut, and the full real suffix including any late \(b,c\). The four possible \(I\) masks are \(87,95,119,127\), using the actual zero-based positions \(1,\ldots,7\) shifted by one. They denote respectively neither side point early, only \(b\) early, only \(c\) early, or both early. The head has no \(y\)-successor, so fixing this core set and suffix fixes \(K\), the number of available \(y\) slots. If there is no exterior, use the complete seven-point \(I=127\) and the final slot. The possible prefixes are exactly the bare linear extensions of \(I\): the first exterior's head waits are in \(I\), and the suffix demands only the set, not the order, of its earlier core predecessors. In each bare prefix \(f_w\le K\) and exactly \(f_w\) of the \(K\) real \(y\)-slots occur before \(w\).
+
+Let \(N\) be the number of these bare orders, \(S=\sum f_w\), and \(B\) the summed early-word reward \(54[x\prec a]+12[c\prec z]+18[w\prec c]+6[w\prec z]+[c\prec b]\), using the actual direction when one point is late and a safe zero if both are late. Actual restoring multiplicity is **\(KN\)**, not \(N\). The conditional score has lower bound
+\[
+ \tfrac54K+\frac BN+\frac{72S}{KN}\ \ge\ \frac BN+2\sqrt{\frac{90S}{N}},
+ \qquad 360NS\ge(77N-B)_+^2\ \Longrightarrow\ \text{score}\ge77.
+\]
+The following eight moment rows are reproduced by recursively appending any genuine minimal remaining label of \(I\) until it is exhausted:
+\[
+\begin{array}{c|r|rrr|r}
+\text{layout}&I&N&S&B&360NS-(77N-B)^2\\\hline
+A&87&8&37&324&21296\\
+A&95&37&197&1398&518639\\
+A&119&37&197&1231&6116\\
+A&127&210&1266&6453&1289511\\
+B&87&8&33&336&16640\\
+B&95&37&175&1452&379391\\
+B&119&37&175&1405&245864\\
+B&127&210&1122&7413&8138151
+\end{array}
+\]
+In the critical A,119 row the added \(C\) event is true in all 37 bare orders, since \(c\) is early and \(b\) late. Removing those 37 units changes \(B=1231\) to 1194 and the same integer remainder from \(6116\) to \(-114985\). This identifies the actual cut that needs the extra comparison. Sum with the real \(KN\) weights to recover the full-law test.
+
+Under the original §46 rank cap and perturbation, \(C\) is one more actual inverse because \(b=4<c=6\) in mean-rank numbering. The six weights sum to 163, and that full-law price is strictly below \(\tfrac54(17.931)+163(.333334)=76.747192<77\). For layout B this establishes only the stated true-release subdomain of [frozen L785](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L785), not that entire key. Layout A is a physical transfer model, not a claim of another author row. The separate single-early-exterior extension retains a finite kernel and is not used here. The unrestricted original count stays 504/831; D9 and all proof grades are unchanged.
