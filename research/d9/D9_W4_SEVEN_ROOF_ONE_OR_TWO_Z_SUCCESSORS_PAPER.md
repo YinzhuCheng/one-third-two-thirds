@@ -42,3 +42,48 @@ All stated width/D9 tests are true whole-P conditions, not using conditional cha
 For actual (1,1,3), r has exactly one r-private L, s has exactly one s-private z, and all three actual shared follow both roots; r is indeed least in tau. Any original reference with those actual relations and q=1 or q=2 is within the mathematical theorem. Original keys that also permit q=0 or q=3 require the corresponding separate branch before source credit.
 
 For q3 the actual z cap tightens to t≤2, but z expends only two H misses; degree allows one additional weak exterior in every vulnerable lane. In particular a unique B can have five true weak exteriors, or two comparable B with C*>z can have four weak normals; the q2 multilinear proof cannot be invoked by simply declining to mark the last actual weak label. This is a genuine proof-interface boundary, not a negative score or conjecture counterexample.
+## True B exterior in the seven-roof geometry: a W5-compatible finite subdomain
+
+This is a mathematical continuation theorem, not an extension of the W4 source routing above. Retain the complete lower ideal on \(a,b,u,v\) and seven roofs. The real minima in the head are \(a,b\), \(D(u)=D(v)=\{a\}\), every roof waits for \(a,b,u\) and is incomparable with \(v\). There are two actual roof roots \(r,s\), one \(r\)-private roof \(L\) and one \(s\)-private roof \(z\), with complete roof predecessor sets \(\{r\},\{s\}\) there, and three shared roofs \(F_1,F_2,F_3\) waiting for both roots. Each shared roof may also wait for either or both privates or earlier shared roofs, in any actual compatible order. All exterior points truly wait for \(v\) by saturation. Exactly one or two true B names form the chain \(X_1<\cdots<X_m\) (\(m=1,2\)): they wait for \(b\) and miss \(u\). Every other exterior point, called ordinary here, truly waits for \(b,u,v\). No strict \(ba\)-minority, width upper bound, or independent exterior-chain replacement is needed. The result is
+\[
+ Q=40U+6V+5S>0,\qquad U=\delta(ub),\quad V=\delta(vu),\quad S=\delta(sr)
+\]
+in the original law. It uses a fixed bank; an original reference must separately make all three comparisons genuine inverses.
+
+### Exact retained carrier and head restoration
+
+Each B misses \(u\) and all seven roofs, so at most one ordinary point omits the final B; if it exists its B predecessors are a true initial segment, and every other ordinary point waits for the full B chain. Keep a genuine word \(\Omega\) of \(r,L,F_1,F_2,F_3\) and all ordinary points. Restore the purposely erased \(a,b,u,v,s,z\) and B names. Let \(O_1\) be the first ordinary point, \(c\) the number of B predecessors it really has, and \(e\) the number of retained roofs before it. For \(c<m\) let \(h\) count roofs before the second ordinary point; use the true end (five roofs) if absent. For an empty ordinary part the terminal position has \(c=m,e=5\); for \(c=m\) write \(h=e\).
+
+Restore \(s,z\) by their actual gaps \(i,j\) in \(\Omega\), with \(0\le j\le T,\ 0\le i\le\min(J,j)\) from their true cutoffs. A shared gap has just the order \(s,z\). There are no retained predecessors of \(z\); it misses \(v\) and every B, so \(J\le T\le8-m\). Each shared roof waits for \(s\), giving the conservative \(J_0=2\) if \(e\ge3\), \(3\) if \(e\le2,h\ge3\), otherwise \(8-m\). One must not cut \(J\) at four when \(h\le2\). The actual \(sr\) event is \(i\le i_0\), with \(i_0\) the number of retained names before \(r\). Its conservative lower count \(I\) is zero for \(e>0\), one when \(e=0\) and either \(h>0\) or \(c=m\), and two otherwise. In particular \(c=m,e=0\) guarantees only one ordinary predecessor-in-the-word of \(r\), not two.
+
+The roof count up to \(O_1\) is \(n=e+[i\le e]+[j\le e]\), and up to the second ordinary point is \(p=h+[i\le h+1]+[j\le h+1]\) when \(c<m\); otherwise use \(p=n\). With \(d=n\) for \(c=m\), \(d=p+1\) otherwise, set \(a_*=n\) for \(c>0\), and \(a_*=d\) for \(c=0\). For \(0\le l\le a_*\), take \(k_l=\min(l,n)\), \(b_l=1\) if \(m=1\) and \(d-l+1\) if \(m=2\). Put \(E=3\) or \(3(d+2)\) for \(m=1\) or 2. The exact head/B counts at these restored positions are
+\[
+ U_0=\sum_l b_l-E,\qquad V_0=\sum_l b_l(4-3k_l)+2E,\qquad
+ Z_0=\sum_l b_l(8+3k_l)+E.
+\]
+For a late \(X_1\), the real prefixes \(abu,aub,bau\), at its held gap \(l\), recover \(v\) with total \(8+3k_l\) and contributions \(1,4-3k_l\). \(X_2\) has \(d-l+1\) actual positions in the double case. For an early \(X_1\), \(v\prec u\) and not \(u\prec b\); there are three real \(a,b,v\) orders and in the double case \(X_2\) has one extra position before \(u\), giving \(E\). These are all actual orders, including when the exceptional ordinary point comes first. 
+
+### The 258 cumulative endpoint checks
+
+When \(sr\) hits, use \(D_+=40U_0+6V_0+10Z_0=\sum_l b_l(144+12k_l)-18E>0\); \(l=0\) alone lowers this by at most the shown \(18E\) and leaves \(90\) for \(m=1\) or \(90d+36\) for \(m=2\). On a miss use \(D_-=40U_0+6V_0-5Z_0\). If \(J\le I\) the group is already positive. Otherwise in the cumulative lower sum \(\Phi(K,T)\) take all \(0\le j\le T,\ 0\le i\le\min(j,K)\), with \(D_+\) for \(i\le I\) and \(\min(0,D_-)\) otherwise, recomputing \(n,p\) at each term. Extending \(K\) to \(J_0\) adds only nonpositive terms. Between the switches just after \(e,h+1\), an additional column grows by positive terms first, then nonpositive terms, so the cumulative minimum over a block is at one of its ends. Use distinct \(T\in\{0,e,h+1,8-m\}\), omitting \(h+1\) when \(c=m\). For \(m=c=2,\ e=0,1\) also keep \(T=5\); at \(T=6\) use \(K=5,4\) respectively and handle larger true \(J\) separately below. Enumerate \(e=0,\ldots,5\), \(h=e,\ldots,5\) for \(c<m\), and \(h=e\) otherwise:
+ 
+| \((m,c)\) | Cumulative endpoints | Minimum |
+|---|---:|---:|
+| (1,0) | 78 | 51 |
+| (1,1) | 17 | 414 |
+| (2,0) | 72 | 237 |
+| (2,1) | 72 | 636 |
+| (2,2) | 19 | 168 |
+| Total | 258 | 51 |
+
+Only three real \(m=c=2,T=6\) cases can owe: \((e,J)=(0,6)\) with \(r\) exactly second gives \(-6\), while \(r\) third or later upgrades the same conservative score to \(1044\); \((e,J)=(1,5),(1,6)\) give \(-57,-315\). Denote by \(F\) the first actual shared roof in \(\Omega\). In a debt word \(L\prec F\): otherwise at least four earlier ordinary labels incomparable to \(L\), together with \(F,s,z,v,X_1,X_2\), exceed its degree budget. The prefix of \(F\) therefore contains exactly \(r,L\) and \(k\) ordinary points, \(3\le k\le6\) (the upper cap charges \(v,X_1,X_2\) already missed by \(F\)). Move actual \(r,L,F\) to the first three positions, retaining all other relative orders. They are genuinely available there: \(r<L\), none has an ordinary predecessor, and the first \(F\) has no other shared predecessor in the retained word. Any true dependencies on the removed \(s,z\) remain enforced when they are restored.
+
+The receiver has \(e=3,J=2,T=2,\ldots,6\), with respective lower bounds \(5166,5544,5832,6120,6408\). Fixing it determines the first shared roof and ordinary order. In an inverse with \(e=1\), \(r\) was first; \(k=3\) permits only the \(-57\) case, with at most three placements of \(L\), while \(k=4,5,6\) permit at most \(4+5+6\) placements in the \(-315\) case. For \(e=0,r\) second the same latter bound applies to \(-6\). Hence the total possible debt is \(3(57)+15(315)+15(6)=4986<5166\), disjoint from the \(e=3\) receiver. No ordinary chronology is relabeled, and all payment is in the same full original poset. This proves the stated strict sign with the 258 cumulative tests and the three real debt types still load-bearing.
+
+### Actual score failures and boundary of source use
+
+A real width-five D9 control has complete masks \((0,0,1,1,7,7,23,39,119,503,1015,11,31,6175,6175,6175,63743,129279)\). The unique B is physical 11 and ordinary physical 12 misses it (zero-based labels). The original counts \((Z,N(ba),N(ub),N(vu),N(sr))=(2139540,606528,735198,733836,698100)\) yield \((U,V,S)=(66054,61968,-45240)\), so the single \(S\) fails. Requiring the real exceptional ordinary to wait B by mask \(31\to2079\) gives \(S=59676\); deleting instead the last 129279 point gives \(S=4338\). These controls differ in actual supports, not just their observed rank ordering.
+
+Append instead \((11,2047)\) to the same eleven-head. The original \(Z=1620,N(ba)=486\), and \((U,V,S)=(54,-567,540)\), so the earlier backup \(10U+2V+S=-54\). Appending five true incomparable maxima all with mask 8191 yields genuine width five, keeps D9 and the strict minority, and multiplies the complete counts and sign by \(5!\) (score \(-6480\)). Neither example is a counterexample to a balanced pair.
+
+This is solely a **structured finite mathematical B subdomain**, including the compatible three-shared-roof extension under the stated hypotheses. Independent source census has identified 11 live W5 F keys with 14 aliases in the parent cohort, but entire actual continuation coverage and all original inverse orientations have not been joined to this theorem. The separate live classification of cid1114 is not assumed. Other unsupported support patterns and native obligations have their own routes; no other finite kernel is removed, no additional source key is accepted, and no W4/W5 grade or count is changed here.
