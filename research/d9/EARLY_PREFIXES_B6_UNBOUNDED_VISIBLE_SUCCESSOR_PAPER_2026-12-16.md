@@ -4390,3 +4390,68 @@ The complete true masks \((0,0,1,5,1,15,47,111)\) attain the fourth-layer score 
 For the separate \(D(v)=3,7\) geometries with the same first four physical heads, the true union statistic is \(M=\Pr(\exists z\notin\{a,x,u,w,v\}: x<_P z,\ u\nless_P z,\ v\nless_P z,\ z\prec u,v)\), counted once per full extension. The independent mechanism gives \(h_v+21q+15s+8M\ge18\). Its held-exterior proof takes the actual \(a,x,u\) prefixes and uses the extra \(auwxv\) order when \(w\) has zero additional exterior displacement; words with an actual independent release are disjoint from these donors and pay \(8\) once each. In the two original rank layers this leaves the necessary bounds \(M\ge0.020247,0.018497\), respectively. This is a conditional mechanism only; the four neighboring complete originals L747/L749/L815/L817 are not admitted by it.
 
 **Acceptance.** Only L745 and L813 move **U→P**. Unrestricted B.6 becomes **636/831 = 557 paper + 79 structured finite**, 195 remaining. The original rank and comparison inputs stay, and D9-restricted B.6, the extra 105 targets, and both width ledgers do not change. No specific historical whole-verifier call count is inferred.
+
+## §71. The true sixth label: four structured finite terminals
+
+The [frozen original 831](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) gives these four exact semantic keys, all unique and with zero intersection against the entire frozen/live 636-key acceptance through §70. Compact \([t,m,D]\) JSON+LF in original line order has SHA-256 `4e25013312b6df4849dbc6e8a03f2d2d99a78b871e3ee20941de4089fa1e28e4`.
+
+| Original | \(t,m\) | Frozen displayed \(D\) |
+|---|---|---|
+| L747 | \(3,7\) | \((0,0,1,5,3)\) |
+| L749 | \(3,7\) | \((0,0,1,5,7)\) |
+| L815 | \(3,8\) | \((0,0,1,5,3)\) |
+| L817 | \(3,8\) | \((0,0,1,5,7)\) |
+
+The true first five labels are \(a,x,u,w,v\) with \(D(a)=D(x)=\varnothing,\ D(u)=\{a\},D(w)=\{a,u\},D(v)=d\) as shown. Use the **actual** sixth label \(b\) in the original mean-rank order. The third actual minimum is later (7 or 8), so \(D(b)\ne\varnothing\); every true predecessor of \(b\) must occur amongst the actual first five. The lower-ideal possibilities \(B=D(b)\) are \(1,2,3,5,7,13,15,19,23,31\) for \(d=3\), removing 19 for \(d=7\) because any ideal containing \(v\) must then also contain \(u\). The 19 geometries are not extra originals. \(m=7\) has no physical virtual bottom; the \(m=8\) display skips 6 and 7 but both survive physically in the true word.
+
+### Four fixed scores and the original rank budget
+
+For each true complete extension let \(P,Q,R,T\) indicate \(x\prec a,u\prec x,v\prec w,b\prec v\), respectively. Let \(f_j\) be a label's actual absolute position. The table fixes a score once from the complete true \(d,B\), not from any exterior word.
+
+| Domain | \(d\) | Actual \(B\) | Per-word integer score | Whole-law cap on its positive part |
+|---|---:|---|---|---:|
+| A | 3 | \(1,2,3,5,7\) | \(3f_v+2f_b+50Q+50R+24T-72\) | \(71.925416<72\) |
+| B | 7 | \(1,2,3,5,7\) | \(2f_v+2f_b+32Q+22R+21T-50\) | \(49.740050<50\) |
+| C | 3 or 7 | \(13,15\) | \(3f_b+27P+52Q+26R+16T-60\) | \(59.887414<60\) |
+| D | 3 or 7 | \(19,23,31\) when legal | \(f_w+2f_b+27Q+18R-34\) | \(33.208030<34\) |
+
+The author entrance \(\delta(P_{\rm poset})\le1/3\), A.6, A.7, unrestricted A.9 and B.6.1 remain in use. In particular A.6 bounds every inverse probability by the weaker common \(q_0=.333334\); a truly forbidden inverse is zero. The original [early caps](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L43-L61) give \((h_4,h_5,h_6)\le(5.172,5.838,6.504)\) for \(m=7\) and \((5.156,5.852,6.518)\) for \(m=8\). For \(m=8\) the actual seventh label has \(H\le7.184\); **its true A.7 gap from \(b\)** gives \(h_6\le7.184-.666=6.518\). This step does not mistake the sixth display entry for the actual sixth mean rank. The right column follows using the componentwise shared caps, and contradicts positivity of the real full-law residual. In domain D the real edge \(v<_P b\) sets \(T=0\); the \(w\) rank enters instead, unlike domain C where \(b\) waits for \(w\) but not \(v\).
+
+### True support differences and the remaining finite proof
+
+Fix any complete actual exterior word after erasing the true six-label ideal. Replace successive core predecessor supports by their cumulative unions: the fixed exterior order makes this exactly equivalent for every restoration, even when actual supports were not nested before union. **Include support 0:** the true third minimum is exterior. A suffix of supports 63 can be discarded because it comes after all six and contributes no stretch. Other true supports are six-head ideals ordered by inclusion.
+
+For a row's score write its rank weights \(\alpha_j\), inverse weights \(\beta_P,\beta_Q,\beta_R,\beta_T\), and constant \(-C\) from the table. At a true ideal \(I\), one core step adding legal \(j\) contributes
+\[
+ g(I,j)=\alpha_j(|I|+1)+
+ \beta_P[j=1,\,2\in I]+\beta_Q[j=2,\,3\in I]+
+ \beta_R[j=4,\,5\in I]+\beta_T[j=5,\,6\in I].
+\]
+Use state \((N_I,S_I)\), starting from \((1,-C)\) at the empty ideal; the step \(U\) adds \(N_I g(I,j)\) to its outgoing score. With \(A_0=1+U+\cdots+U^6\), \(P_m\) retaining ideals containing \(m\), and \(L_I(N,S)=(0,N\sum_{j\notin I}\alpha_j)\), the actual external step is \(B_m=(1+L)P_m A_0\). The terminal read is the full ideal after \(A_0\). For difference reads use \(D_m=(U+L)P_m A_0\). The exact residual
+\[
+ B_m-1-D_m=-(1-U)(1-P_m)A_0
+\]
+vanishes before the next compatible later difference \(D_n\), \(n\supseteq m\), or at the full ideal read. Work backward through the ordered factorization to obtain the actual binomial coefficients by consecutive \(D_m\)'s. The degree bound is seven: at most six core steps and at most one count-to-score map \(L\), since later operators never send score back to count.
+
+For a safe early stop use the genuine minimum bare suffix \(J(63)=0,\ J(I)=\min_{j\ {\rm legal}}\{g(I,j)+J(I+j)\}\). The state condition \(S_I+N_IJ(I)\ge0\) on all ideals is preserved by every future \(U,P_m,L\); all descendants thus have nonnegative terminal coefficients. Apply this test **before** registering initial reads; if a later Pascal step needs a specific donor from a pruned prefix, read it anew from the true initial operator, never replace it by zero. For the remaining signed list use the §66 Pascal split: choose \(j\) maximizing the number of DISTINCT **current** negative support strings containing \(j\), divided by \(1+\mathrm{mult}_{\sigma}(j)\) with smaller-mask tie break (\(\sigma\) is the list of already paid units). The zero branch deletes the strings containing \(j\). In the positive branch keep only comparable strings still allowed by the earlier positive constraints; from each current negative \(p\) consider \(p\) and, when present, \(p\) deleting one occurrence of \(j\). Deduplicate and recompute \(C_{\sigma j}(p)=C_\sigma(p)+C_\sigma(p\cup\{j\})\). Only the negative set of this **new** state is passed forward. Retain each actual positive constant, and terminate when there is no negative coefficient. The true nonnegative integer lengths are covered by these fixed alternatives.
+
+| Domain | True heads | Initial negative | Terminal leaves | Positive-branch candidate signs | Distinct original coefficients | Independent absolute-rank words | Minimum leaf constant |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| A | 5 | 85 | 101 | 491 | 762 | 847 | 62 |
+| B | 5 | 43 | 26 | 159 | 306 | 317 | 20 |
+| C | 4 | 12 | 10 | 26 | 184 | 198 | 4 |
+| D | 5 | 0 | 5 | 0 | 102 | 110 | 11 |
+| **Total** | **19** | **140** | **142** | **676** | **1354** | **1472** | **4** |
+
+The maximum of five counts positive shifts, not all split edges. The table includes a direct second computation: on states \((I,k)\) put the next actual core rank at \(|I|+k+1\) and sum over true exterior/core interleavings, without the stretch operator. For a coefficient of a particular support string, take the inclusion-exclusion of those raw scores over subsets of the **positions** of that string, including separately equal supports. Count each comparison from its literal pair \(P,Q,R,T\), not from a positional comparison-bank column. This reproduces all 1,354 coefficients (maximum absolute value 12,660) with the 1,472 distinct direct length inputs shown. The two diagnostics and 676 sign decisions are different, nonadditive counts. All four scores are therefore strictly positive in total on every true complete exterior word in their own domain; summing with their real restoration counts contradicts the original caps.
+
+### Boundaries and exact acceptance
+
+The complete controls \((0,0,1,5,3,2,19)\) and \((0,0,1,5,7,2,2,79,207,479)\), with the same \(B=2\), yield respective \((A,B)\) aggregate price values \((624,-61),(-156,464)\). They test the importance of the actual \(v\) predecessor, not all the B.6 entrance conditions. The other four full models of the author's price test (each with \((0,0,1,5,3,B)\) and \((B;\text{tail})=(3;47,111,239),(31;15,79),(15;3,79,207),(31;15,79,207)\)) have the positive weighted combination with weights \(21,22,6,11\):
+\[
+ (Z,\sum f_w,\sum f_v,\sum f_b,N_P,N_Q,N_R,N_T)
+  =(3969,18056,22795,25851,1323,1323,1321,1323).
+\]
+It lies below the \(m=8\) separate rank and comparison caps, ruling out a common nonnegative separator on just these seven features for all the tested geometries. It is **not** a single poset or a counterexample to the author's true entry. Neither a bound on the earlier event \(M\) nor the proposed additional feature \(J\) is used in the four-key proof.
+
+**Acceptance.** Only L747/L749/L815/L817 move **U→F**. Unrestricted B.6 is now **640/831 = 557 paper + 83 structured finite**, 191 remaining. The 17-row local group of §§67–71 is exactly \(11\) paper plus \(6\) structured finite: §67's two finite, §68's six paper, §69's three paper, §70's two paper, and this section's four finite. This is not a count of every head beginning with these four masks; L665 is already independently accepted outside this 17-row group. The original upstream, D9-restricted B.6, the distinct extra 105 targets and both width registers remain unchanged. No old whole-author verifier call count is claimed.
