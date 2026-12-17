@@ -328,7 +328,7 @@ Names and directions are chosen by the full reference once, not by the actual la
 
 **Load-bearing finite test.** For actual true exterior cutoffs \(h=(0,b,u,v,w,s,r)\) include the conservative domains \(b\le5,u\le6,v\le4,w,s\le5,r\le6\), \(b\le\min(w,r),\,u\le\min(s,r)\) (all nonnegative). If \(v>0\), require only \(\min(w,s,r)=0\). Each actual exterior has such a vector; this does not identify all envelope vectors with native continuations. Enumerate the displayed integer inequalities, yielding exactly **1,988** early-\(v\) and **968** late-\(v\) vectors, **2,956** in all. Each price uses the same envelope, not one copy per original key.
 
-Exact seven-head ideal recurrence: take \(m=\max h\); states \((I,k)\) with true used head ideal \(I\) and the first \(k\) genuine exterior letters already placed. From \((\varnothing,0)\), append a missing head \(j\) iff all its true head predecessors are in \(I\) and \(k\le h_j\); read the next exterior letter iff \(k<m\) and every head with \(h_j\le k\) is in \(I\). End at \((H,m)\); any later actual exterior letters are forced to occur after the heads **conditional on this fixed exterior order**, not all declared true successors. Accumulate count \(Z\), and for each head transition to its second comparison endpoint add \(3w\) times the path count when the first endpoint is already present, propagating the score sum through all remaining shifts. Finally subtract \(Z\) times the sum of weights. This recurrence gives the exact raw signed score, not conditional probability; two distinct same-gap legal orders remain two distinct paths. Two independent forward/backward implementations reproduce both minima and the two domain counts. It is an active structured finite kernel; no paper claim.
+Exact seven-head ideal recurrence: take \(m=\max h\); states \((I,k)\) with true used head ideal \(I\) and the first \(k\) genuine exterior letters already placed. From \((\varnothing,0)\), append a missing head \(j\) iff all its true head predecessors are in \(I\) and \(k\le h_j\); read the next exterior letter iff \(k<m\) and every head with \(h_j\le k\) is in \(I\). End at \((H,m)\); any later actual exterior letters are forced to occur after the heads **conditional on this fixed exterior order**, not all declared true successors. Accumulate count \(Z\), and for each head transition to its second comparison endpoint add \(3w\) times the path count when the first endpoint is already present, propagating the score sum through all remaining shifts. Finally subtract \(Z\) times the sum of weights. This recurrence gives the exact raw signed score, not conditional probability; two distinct same-gap legal orders remain two distinct paths. Two independent forward/backward implementations reproduced both minima and the two domain counts. This remains the active structured-finite proof for A; the later [paper B replacement](#fixed-price-b-on-the-entire-weak-three-roof-domain-paper-seven-exact-w4-keys) removes B's dependence on that sign scan only.
 
 | price | minimizing real cutoff | true complete tail after the seven-head | \(Z\) | hit counts in price order | late-\(v\) minimum |
 |---|---|---|---:|---|---:|
@@ -359,7 +359,7 @@ Both tails are genuine complete width-four D9 models with a single real exterior
 |B|89/5|431|23|`01234765`|`[[11,1],[14,1]]`|
 |B|90/3|437|37|`01234657`|`[[10,1],[11,2]]`|
 
-Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. The new 2,956 domain remains bearing; no restoration of the older retired strong-gate 2,396.
+Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. The 2,956 domain still bears the A proof; the later paper B route changes seven of these precise grades separately. There is no restoration of the older retired strong-gate 2,396.
 
 ## NEON-D9-1217-B：等长私有链不保证固定比较
 
@@ -444,3 +444,122 @@ the exact hit counts are
 2589975,2589975,1953475).
 \]
 The actual automorphism \((G\ e)(10\ 12)\) also fixes the final \(1/2\). Among all sixteen incomparable head pairs, only \(Ge\) lies in the strict \((27/80,53/80)\) band; the other listed directions exceed \(53/80\). In particular \(Fe\) is still in the **ordinary** \([1/3,2/3]\) interval. This rejects the tight target when discarding \(Ge\), not ordinary balanced-pair existence, the separate \(|J|\le2\) argument, or any original catalogue grade.
+
+## NEON-D9-1217-A: two late-\(v\) weak-gate pieces and an independent boundary
+
+Here and below, use the same real ideal \(H=(a,b,u,v,W,S,R)=(0,0,1,1,3,5,7)\), real exterior words and fixed price
+\[
+B=10\delta(vu)+7\delta(Wv)+6\delta(RW)+4\delta(SR)
+\]
+of the [weak three-roof envelope](#the-weak-three-roof-finite-envelope-seventeen-different-w4-entries). Write \(U,V,w,s,r\) for the corresponding true cutoffs of \(u,v,W,S,R\); \(b_0\) denotes the cutoff of \(b\). The first genuine exterior point enforces \(V>0\Rightarrow \min(w,s,r)=0\), not that both leaf-head cutoffs vanish. For a fixed genuine exterior word, positions refer to physical outer holes; when a fixed named point is in a hole the two sides are distinct actual positions. In the following formulas set
+\[
+Z(x,y)=xy+\min(x,y),\qquad N(x,y)=\sum_{j=1}^y\min(x,j).
+\]
+These count the full restorations and the specified first-before-second hits for two nested-from-the-left windows of lengths \(x,y\). In particular the same-hole bonus is counted once in \(N\), twice as orders in \(Z\).
+
+### Q2: the two added late-\(v\) faces (external discovery, independently reviewed)
+
+The externally supplied two pieces are \(V>0,w=b_0=0,U>0\) and \(V>0,s=U=0,b_0>0\). Each contains 280 shapes of the same 2,956-envelope; the arithmetic below, not a sign scan of those shapes, proves positivity.
+
+**First piece, \(w=0\).** Here \(b_0=0\), so \(b\) is forced into the genuine zero hole. With \(u,v\) early the fixed \(W\) is early; the bare scores by late \(S,R\) are \(-69\) (both late), \(126\) (only \(R\)), \(-42\) (only \(S\)), and \(477\) (neither). The two-late score also adds \(216N(s,r)\). Thus if \(s\le r\) the sum is \(39s^2+123s+477+(r-s)(147s+126)\). If \(s=r+t\ge r\), it is \(39r^2+123r+477-t(69r+42)\ge195\) by \(t\le5-r\) (at \(r=0\) the lower bound is \(267\)). With \(u\) early and \(v\) in a fixed late outer hole \(j\), use \(s'=s+[j\le s]\), \(r'=r+[j\le r]\) from the actual split. The corresponding four bare coefficients are \(-30,54,6,192\); the both-late term adds \(60N(s',r')\). This gives \(192+60s'+6(r'-s')(5s'+9)\) if \(s'\le r'\), and \(192+60r'-6(s'-r')(5r'-1)\) otherwise. The latter is at least \(96\) when \(r'\ge1\) (put \(s'=6\), complete the square in \(r'\)), and equals \(192+6s'\) when \(r'=0\).
+
+If the actual \(u\) occupies outer hole \(i>0\), \(S,R\) must follow \(u\), so their left ends agree. For \(s\le r\), swapping the two actual roots sends each \(R\prec S\) restore to a legal \(S\prec R\) restore while retaining the same \(u,v,W\) carrier. If \(v\prec u\), the word contributes at least 3; otherwise \(W\prec v\) makes the half \(SR\) hit enough. The conclusion is for the **same carrier's sum**, not for each word. If \(s=r+t\), \(t>0\), let \(d=r-i+1\). Early \(v\) uses the five actual orders of \(a,b,v,W\), two hitting \(Wv\); \(S,R\) have lengths \(d+t,d\). Its score is \(57Z(d+t,d)+60N(d+t,d)=87d^2+87d+57dt\). Bad late \(v\) can only follow \(u\); each split has \(d't'\le dt+\max(d,t)\) since \(d'\) and \(d'+t'\) receive at most one extra slot and an increase to \(d\) also increases the longer length. The two early orders of \(a,b,W\) then give exact score \(-12d't'\). There are at most four such \(v\) restorations of the fixed \(u\) exterior hole. The net is at least \(87d^2+87d+9dt-48\max(d,t)\ge18\) as \(d\ge1,t\le4\). Late \(v\) before \(u\) gives a hit and is not counted as debt. This proves the first piece and also allows \(U=0\).
+
+**Second piece, \(s=0\).** Now \(u\) is early. Early \(b,W\) give \(477+192V+126r+54Vr+54\min(V,r)\). With \(b\) early and \(W\) in outer hole \(i\le w\), put
+\[
+A=\min(i,V),\quad a'=(V-i+1)_+,\quad D=\min(i,r),\quad d'=(r-i+1)_+.
+\]
+These are the actual before/after lengths for \(v,R\) on either side of \(W\). The early/late \(v,R\) partition gives the exact score
+\[
+E_i=201+195D-75d'-15A+132a'+12Z(A,D)-60Ad'
+        +96a'D+24Z(a',d').
+\]
+For two late labels the four price terms \(12,-60,96,24\) correspond to before/before, before/after, after/before, after/after; opposite sides multiply, same sides include the extra common-hole ordering. For fixed \(V,i\), \(E_i\) increases for \(r<i\); for \(r\ge i\) it is concave in \(r\), so use \(r=i,6\). The jump from \(r=i-1\) to \(i\) is at least \(-72\) and the former bound at least \(141\), hence the \(r=i\) endpoint is positive. At \(r=6\) it decreases with \(V<i\) and increases once \(V\ge i\); the switch \(i-1\to i\) increases by \(144i-99>0\). At \(i=1\) start \(V=1\); at \(2\le i\le5\) use \(V=i-1\). These five values are \(-9,-63,72,351,774\); the only deficits are \(V=1,r=6,i=1,2\), and for \(r\le5\) those two endpoint rows are nonnegative. This bounds early \(b\) when there is no late \(b\).
+
+If \(b\) is in actual late gap \(j\), \(W\) must be after it; for \(j\le i\le r\), put \(z=i-j+1,\ d'=r-i+1,\ A=\min(V,i)+[j\le V]\). With \(v\) early, the score is \(39z-15d'\). With \(v\) late, all negative additions must have \(v\prec W\prec R\), with \(A\) possible \(v\)-positions and \(d'\) \(R\)-positions, each of weight \(-15\). Since these are on opposite sides there is no same-hole duplication of the negative class. Thus the lower bound is \(39z-15d'(1+A)\); for \(i>r\) all words have \(R\prec W\) and score positively. For \(r\le4\), total debit is at most \(15(V+2)\binom{r+2}{3}\), covering all \(j\le i\le r\) and allowing the one real \(b\) split. The early reserve minus this bound is at least \(381\): \(477+126r-30\binom{r+2}3\ge381\) and \(192+54r-15\binom{r+2}3\ge0\). For the two longer \(r\), combine each fixed \(W\) hole with its own early-\(b\) slice, using only the negative parts of the \(j\)-progression:
+\[
+G_i=E_i-\sum_{j=1}^{\min(i,r)}\{15(r-i+1)(1+\min(V,i)+[j\le V])-39(i-j+1)\}_+.
+\]
+The braces are affine separately for \(j\le V\) and \(j>V\), with positive slope 39. Sum the positive tail of each interval arithmetically. For fixed \(r\), \(V=1,2,3,4\), the resulting lower bounds after taking \(\sum_{i=1}^5\min(0,G_i)\) and adding the guaranteed \(b,W\)-early reserve are:
+\[
+r=5:\ (1428,2073,2655,3171),\qquad
+r=6:\ (1242,1662,2568,3513).
+\]
+These are eight short edge substitutions in a closed sum, not the 280 cutoff checks; a bound of \(897\) is not needed. The matched late-\(W\) slices are disjoint for their actual \(i\). A missing true \(b\)- or \(W\)-late hole cannot invalidate these safe clipped sums. This proves the second piece and includes \(b_0=0\).
+
+Independent complete D9, true width-four sharp diagnostics for the original two pieces have respectively suffix \((19,223,479,991,2015)\) with \(Z=701\), hits \((211,400,155,193)\), \(B=909\); and suffix \((37,173,447,959,1983,4031)\) with \(Z=972\), hits \((228,285,245,862)\), \(B=1335\). These confirm true same-hole multiplicity; no diagnostic sign table is a premise.
+
+### Q3: an out-of-gate probability-price control, zero original keys
+
+Extend the same physical \(H\) by \((7,143,415,927,1951)\), with the actual extra root \(X=\mathrm{raw}\,7\). This 12-point true width-five D9 order leaves one ordinary exterior order after deleting \(H,X\). The first genuine exterior \(X\) waits neither \(v\) nor a marked roof. The complete ideal count gives \(Z=3129\), hits \((903,980,818,1628,1039)\) in order \(vu,Wv,RW,SR,ub\), and \(N(ba)=940\). Thus \(B=-2553\) and \(\delta(ub)=-12\): \(B+\theta\delta(ub)\) fails for every \(\theta\ge0\) in this relaxed geometry, while \(SR\) is ordinarily balanced. This does not refute the native first-point gate, the B theorem under that gate, or standard balanced-pair existence. Attribution: Neon A supplied the two Q2 branches and this separate Q3 question/control; the public text and complete-law checks here are independently reconstructed and do not include the private reply or its script.
+
+## Fixed price B on the entire weak three-roof domain (paper, seven exact W4 keys)
+
+The Neon two late-\(v\) faces contributed 560 of the 2,956 source-envelope shapes. The project's local continuation and independent mathematical reviews add 650 to cover all late \(v\) (968, including the original 560) and the early \(v\) zero-roof faces (242). They add the remaining 1,746 with \(V=0,w,s,r>0\) by the separate algebra below. All these counts describe scope, not sign tests. In every branch we prove the same fixed raw score \(B_\tau\ge126\) in **each** complete true exterior word, restoring the true same-hole orders and keeping all cuts in that same word. This says nothing new about the A price.
+
+### Local completion of the zero-roof faces
+
+On \(w=0\), the first Q2 proof already handles \(U=0\) and \(V=0\) (a late \(u\) with \(V=0\) hits \(vu\), so is wordwise positive); the joint early supply is at least \(195\). On \(s=0\) the second Q2 proof includes \(b_0=0\). If \(V=0\), early \(b,W\) give \(477+126r\), early \(b\) with a fixed late \(W\) gives \(201+195\min(i,r)-75(r-i+1)_+\), with at most one deficit of size 54. Late \(b\)'s bound is \(39(i-j+1)-15(r-i+1)\), which can be negative only at \(i=j\le4\) (debts \(51,36,21,6\)); the total is at least \(309\). The late-\(v\) S proof has bounds greater than 126 by its closed sums.
+
+For the remaining \(r=0\) case, \(b,u\) are genuinely forced early. Early \(v\) gives
+\[
+477-42s+201w+21Z(w,s)\ge267.
+\]
+For \(v\) at actual late hole \(j\), put \(A=s+[j\le s],D=w+[j\le w],\ell=\min(j,w)\). The full contribution sharing this actual \(v\)-split is
+\[
+192+6A-15D+147\ell-27 Z(A,D)+63(A\ell+\min(A,\ell)).
+\]
+It follows by restoring \(W,S\) separately around \(v\); with both late their common holes contribute \(Z\), and the true \(W\)-before-\(v\) portion has exactly \(A\ell+\min(A,\ell)\) restores. The latter counts a genuine same-hole order after the split as well. If \(\ell=0\), \(D=0\); if \(\ell\ge2\), \(A,D\le6\) give a lower bound \(396-57A\ge54\). If \(w=\ell=1\), \(D\le2\) gives at least \(255\). Only \(j=1,w\ge2\) can owe anything: if \(A=0\) it is positive, and otherwise the same expression is at least \(312-120A\ge-408\). The same complete exterior word's early \(v\) group has at least \(477-210+402=669\) in that case and pays once, leaving at least \(261\). This covers the remaining zero cases without borrowing from any other exterior word. The 1,210 accounting is \(968+242\), or \(560+650\); the old, stronger 2,396 bank is a different proof domain.
+
+### Early \(v\), three positive roof cutoffs: analytic proof of the remaining 1,746
+
+Here \(v\) is truly in zero hole. Any word with late \(u\) hits \(vu\) and is individually at least \(3\); discard those words for the lower bound. Fix \(u\) early. The small early-head counts for \((Z,N(vu),N(Wv),N(RW),N(SR))\), by the set of early roofs, are
+\[
+\begin{array}{c|rrrrr}
+\varnothing&8&4&0&0&0\\
+W&18&9&7&0&0\\
+S&15&5&0&0&15\\
+WS&42&14&16&0&42\\
+R&11&4&0&11&0\\
+WR&37&13&15&14&0\\
+SR&33&9&0&33&19\\
+WSR&136&36&55&57&74
+\end{array}
+\]
+where an absent endpoint has not yet been compared. These are fixed-head counts, not variable-cutoff evaluations. To see them, after removing \(a,v\), take each legal projected word \(q\) of \(b,u\) and the actual early roofs, length \(m\), with \(\epsilon=[q_1=b]\). Its restoring count is \(m+1+m\epsilon\); its \(vu\) hits are \(\operatorname{pos}(u)+\epsilon(\operatorname{pos}(u)-1)\); its \(Wv\) hits if \(W\) is present are \((1+\epsilon)(m-\operatorname{pos}(W)+1)\). Roof/roof hits retain their fixed relative order and multiply the mass. Indeed \(a\) takes the first hole, except that a leading \(b\) can precede it; \(v\) then has a true choice of every position after \(a\).
+
+**Early \(b\).** The contribution with \(W\) early is
+\[
+F_0=477+126r-42s-69Z(s,r)+216N(s,r).
+\]
+For \(W\) at fixed outer hole \(i\le w\), use \(a'=s+[i\le s]\), \(\beta=r+[i\le r]\), \(z=\min(i,r)\), where the new positions come from the real \(W\) split. Restoring \(S,R\) gives
+\[
+D_i=201+21a'-75\beta+270z-96N(\beta,a')
+      +144(a'z+\min(a',z)).
+\]
+For \(i\ge2\) and \(\beta=1\) this is at least \(396\). Otherwise \(z\ge2,\beta\le7,N(\beta,a')\le a'(a'+1)/2\), so it is at least \(216+261a'-48a'^2+144\min(a',2)\ge342\) for \(1\le a'\le6\); the last bound uses the concave quadratic on \(a'\ge2\) and the value at one. The sum \(F_1=F_0+D_1\), the exact early-\(b\) supply at \(w=1\), is
+\[
+1086+51r+(18+147r)s-156s^2\quad(1\le s\le r),
+\]
+with additional slope \(27-165r\) per \(s\) beyond \(r\). The \(s=0\) endpoint is \(873+51r\); the \(s=1\) endpoint is \(948+198r\). At \(s=5\), \(r\le5\), the value is \(1221-783r+156r^2\ge276\) on integers, and for \(r=6\) it is \(1992\). Concavity in the first segment and the nonincreasing slope at the join control all the actual \(s\) (the increment to the join is \(174-165r\), not smaller than the post-join slope). Thus early \(b\) supplies at least \(276\), or at least \(618\) if \(w\ge2\).
+
+**Late \(b\).** Fix its true outer hole \(j\ge1\). Define \(A=w-j+1,\ D=r-j+1,\ C=(s-j+1)_+\), \(p=\min(s,j)\) (the positive-hole \(S\) positions genuinely before \(b\), including the true same-hole order \(S\prec b\)). The late \(b\) cutoff implies \(A,D\ge1\). Both \(W,R\) wait \(b\). For each actual \(W\) position \(1\le i\le A\) in the portion after \(b\), write \(a'=C+[i\le C],\ \beta=D+[i\le D],\ z=\min(i,D)\). The exact signed mass with early \(u\) is
+\[
+g_i=-15\beta+(54+36p)z-24N(\beta,a')
+          +36(a'z+\min(a',z)).
+\]
+The pieces correspond to \(S\) early (score \(-15\beta+54z\)), \(S\) in a positive hole before the fixed actual \(b\) (score \(36pz\)), and \(S\) after \(b\) (the residual two nested-window terms). The two orders when a real hole splits are counted by the indicators and the \(\min\) term, not by free insertion at the same position twice.
+
+For \(i\ge2,D=1\), the score is at least \(39\), since \(N(1,a')=a'\). If \(D\ge2\) then \(z\ge2,\beta\le7\); for \(s=0\) the two-tail part vanishes and the bound is \(3\). If \(s\ge1\), \(p\ge1\); the same triangular bound yields \(75+60a'-12a'^2+36\min(a',2)\ge75\) on the actual \(0\le a'\le6\). Thus only the **first** \(W\) slot for each actual \(j\) can owe. If \(s<j\) then \(g_1\ge 15j-66\); if \(s\ge j\), use \(\beta\le8-j\), \(a'\le7-j\) in the exact one-slot expression, with \(N(\beta,a')\le a'(a'+1)/2\), to obtain
+\[
+g_1\ge51j-30+24(7-j)-12(7-j)^2.
+\]
+Together these bound the \(j=1,2,3,4,5\) entries below by \(-267,-108,-21,-6,9\). For \(w\ge2\) pay the at most \(402\) debt out of the \(618\) supply, leaving at least \(216\).
+
+For \(w=1\) and a possible late \(b\), only \(j=1\) occurs. For \(1\le s\le r\) its exact score is \(L_1=123-15r-12s^2\); beyond \(s=r\) the total \(F_1+L_1\) has extra slope \(39-189r\). At \(s=0\) the total is \(912+36r\), at \(s=1\) it is \(1059+183r\), and at \(s=5\) it is \(1404-930r+168r^2\) for \(r\le5\) (minimum \(126\) at \(r=3\)), or \(1725\) if \(r=6\). Concavity up to \(r\) and the final nonpositive slope bound all the retained \(s\). If no late \(b\) occurs, the former \(276\) bound applies. All debts in this argument are disjoint and charged only to the early part of the **same** original exterior order.
+
+The genuine complete suffix \((13,159,415,991,2015)\) attains \(126\) on the sole exterior chain: \(Z=1230\), hits in B order \(506,304,316,507\), and \(N(ba)=338\). Its 1,154 early-\(b\) restores give \(276\); its 76 late-\(b\) restores give \(-150\). Thus \(126\) is sharp for the mathematical weak gate, not an assertion about which exact physical printed \(M\) occurs on every original W4 reference. The lower bound now follows without the prior 2,956-cutoff **B** sign scan. The **A** price still relies on that shared envelope and its own signs.
+
+### Exact transfer: the seven already finite B originals, not the ten A originals
+
+The complete source words, raw physical tails, and colex banks are the seven B rows in the [frozen full intake table](https://github.com/YinzhuCheng/one-third-two-thirds/blob/87b4bcd44faa8ee4c135efe815898d3c5ed13db1/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L315-L362): cid88/r3,r4,r6; cid89/r2,r3,r5; cid90/r3, all singleton W4 phase 0/mode 0. Each reference projects to 0123465 and has the same four actual legal inverses \(vu,Wv,RW,SR\) (different from its old original bank). The original full \(K_v\) preemption by a true mask \(\le2\) or \(\le7\) strictly before 19/23/37 proves the complete weak gate as before; it does not imply that \(b,u\) are both forced early. The positive prior F intake has all seven, independently disjoint from subsequent keys. Exact tagged / raw group / original-colex group SHA-256 for the B7 subset (recursively numeric sorted compact outer JSON array + one final LF): \(\mathtt{96ffcf3929f60c33130a75423c45804e3d64e90bba768a996275eac0513827c1}\) / \(\mathtt{5cfa7957b252a040f6c4f7336bb259e1628be7525859b2e9168a876b83d555b6}\) / \(\mathtt{101ddf8b14ab73afae22b60cff9bb3c29a665520e983f8bbd9a0361d7cb50e18}\). This is seven F→P migrations, no new accepted union key, no W5 effect and no declaration that the A-side shared kernel retired.
