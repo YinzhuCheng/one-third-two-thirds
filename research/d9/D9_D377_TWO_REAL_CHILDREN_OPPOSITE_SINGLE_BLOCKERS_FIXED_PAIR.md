@@ -2491,3 +2491,59 @@ L&15&16&17&18&19&20&21&22&23&24\\
 若删下比例 \(\varepsilon V\le c\)，只 \(A\) 在 \(L=5,\ldots,9\) 保留 \(\rho_L\) 的开门槛，联合则仅 \(L=5\) 有门槛（O 的特例保留）。证明仅 \(A\) 的短 \(z\) 部分另读一个可复建的**有限**单晚核：删实际晚 \(v\)，早头掩码 \((0,0,1,3,5,5)\)，状态取已放真下理想和实际外孔，添真可用实名，所有未放实名的截止均大于当前孔才可过下一外点；同孔真序逐个计。用真实 \((N,N(ub),N(FC),N(GF))\) 取 \(A_v=6N(ub)+57(N(FC)+N(GF))-21N\)。从 \(L=5\) 基座至 \(L=9\)，只加 \(\max(c,f,g)\) 的对应新壳，累计 \(1911,3920,7344,12825,21175\) 项，最小 \(1080,1080,924,639,147\)。短 \(z\) 必读所有真实夹短窗，不只 \(c<L\)。
 
 对 \(L\ge6\) 取真实 \(h=(0,0,4,V,0,4,6)\) 及长 \(V\) 外链：每枚等较早链与 \(a,b,C\)，第 5 枚起再等 \(u,F\)，第 7 枚起再等 \(G\)，无真外点等 \(v\)。对 \(V\ge6\)，全 \((N,D,Y)=(378V+2114,-168V-854,156V+1207)\)，所以 \(H'=-360V+4794\)（13 时 \(+114\)，14 时 \(-246\)）。对 \(L\ge10\) 保同窗而令 \(g=10\)，真 \(A=-408V+13665\)，\(V\ge34\) 已负。它们都 \(c=0\)，所以没有正上比例能救对应的不带下比例断言。它们否定固定评分，不否定存在平衡对。本节只留独立复核后可重建的数学，纸笔联合界、两个短有限核和真外链停止线各自标明；不动原键或等级。
+
+## Two genuine deadlines for a fixed two-branch poset: the exact minimum over head supports
+
+Keep the true nine-label ideal \(H=(a,b,u,v,C,F,G,p,q)\) with complete masks \((0,0,1,1,3,7,5,23,15)\). The true first outside minima of the seven-head are \(p,q\). Outside \(H\), there is a unique \(p\)-private point \(z\) with \(G<z\), a true \(q\)-private branch \(R\) of \(m=3,4,5\) points, and a true common part \(J\) waiting \(p,q\). “Private” excludes the other minimum; therefore \(z\) is truly incomparable with every \(R\) point, and it has no predecessor in \(R\cup J\). Fix **all** induced relations on \(O=R\cup J\cup\{z\}\) and suppose some D9 realization of this shape exists with the designated width upper bound (four or five). The price is the same as in the saturated section, \(K=5\delta(ub)+5\delta(vu)+2\delta(Cv)\), on original completions. No strict-minority or source premise is needed.
+
+### The two real deadlines give a common paper lower bound
+
+For \(\sigma\in LE(R\cup J)\), let \(c\) be the number of right points before the first actual \(J\)-point (or \(m\) if none). Let \(d\) be the number of \(\sigma\)-points before the first actual \(J\)-point above \(z\) (or \(|\sigma|\) if none). Then \(d\ge c\), and the complete true positions for restoring \(z\) are exactly \(i=0,\ldots,d\). At \(i=0\) the previously proved left-first formula gives at least \(-195\). At \(i\ge1\), the actual initial right-run length is \(\min(i,c)\), **including zero** when \(\sigma\) already starts in \(J\). The real \(C\) deadline is at most 4 and gives the right-run bounds \(w=(36,63,75,72,54,36)\) proved above. Thus for this held true word,
+\[
+ {\cal C}(c,d)=-195+\sum_{i=1}^d w_{\min(i,c)}
+ =a_c+(d-c)w_c,\qquad
+ (a_0,\ldots,a_5)=(-195,-132,-57,15,69,105).
+\]
+Write \(\Omega=\sum_\sigma {\cal C}(c_\sigma,d_\sigma)\). Every full original extension has a unique real \(\sigma\), a unique \(z\)-placement and its exact head restoration. This is the original sum, not a histogram averaged over shapes.
+
+### The two degree corrections are both required for the reverse direction
+
+Define \(\eta(r)=|\{s\in O:s\parallel r\}|\) for right \(r\) and \(\eta_z=m+|\{j\in J:j\parallel z\}|\). Let \(D=\{r\in R:C<r\}\), \(D_0=\{r:\eta(r)\ge8\}\). Every right point misses \(p\), and if it misses \(C\) too it uses two true head misses. So \(D\) must be an up-set in \(R\) containing \(D_0\); furthermore \(C\) has five internal misses and therefore \(|D|\ge m-4\). Write \(h_D(\sigma)\) for the number of positions before the first \(D\)-point of \(\sigma\), or \(\infty\) when \(D\) is empty. The true \(C\)-length at delayed-\(p\) layer \(j\) of the initial right run is at most \(1+\min(j,h_D(\sigma))\). Using the actual coefficient \(-15\) of that length gives the extra lower shift
+\[
+ \Delta_D(\sigma)=15\sum_{i=1}^{d_\sigma}
+       \sum_{j=1}^{\min(i,c_\sigma)}
+       \left(\min(j,4)-\min(j,h_D(\sigma))\right).
+\]
+It is nonnegative: for \(j\le4\) this is immediate; \(j=5\) requires \(m=5\) and all five right points precede the common part, and the required nonempty \(D\) then has \(h_D\le4\). Increasing \(D\) can only increase the correction. For \(m=5,D_0=\varnothing\), it suffices to choose a singleton actual maximal right point for the **whole** sum, not a different one in each word.
+
+The private left point always misses \(q\). When \(\eta_z=8\), D9 therefore forces \(v<z\). The previously used \(-195\) remains a lower bound but no longer attainable on \(z\)-first. In fact the late-\(v\) length there is 1 rather than 2; \(y=0\) by \(G<z\), the paired initial score is \(36+126x\), and the additional term is \(K_v(X',1,1)=9X'-159\) with \(X'=x+1+[x\ge1]\). Thus the score is at least \(-114\), attained at \(x=0\), an extra 81 on every \(\sigma\).
+
+Consequently the exact minimum over actually attainable head supports is
+\[
+ \boxed{\displaystyle
+ \Omega+81\,|LE(R\cup J)|[\eta_z=8]
+ +\min_{\substack{D\text{ up-set of }R\\D_0\subseteq D,\ |D|\ge m-4}}
+    \sum_\sigma\Delta_D(\sigma).}
+\]
+This is a paper formula in actual exterior orders and real up-sets, not the claim that \(\Omega>0\) is a necessary condition on its own.
+
+To attain it, attach \(z\) to head mask \(247\) for \(\eta_z\le7\), or \(255\) for \(\eta_z=8\); assign \(383\) to \(r\in D\), \(367\) otherwise; all of \(J\) waits the full nine-head (mask \(511\)). These are head intersections of **complete** predecessors; retain every specified \(O\)-predecessor. The head attachments are down-closed; along \(R\) they are monotone because \(D\) is upward closed, and all relations to or inside \(J\) see the full support. Thus taking transitive closure preserves the given \(O\)-order: added relations go from the head toward \(O\), and no path from \(O\) returns into the head.
+
+In this construction the degrees of \(z\) and right \(r\) are their true \(\eta\) plus 1 or 2 as indicated. \(\eta\le8\) follows from the required original miss of \(q\) or \(p\). The degree of \(C\) is \(5+m-|D|\le9\); \(v\) misses at most seven, \(p,q\) have the same actual degree as before, and other head degrees cannot increase. Common points gain only head comparabilities. A new antichain involving \(C\) and a right point has only right points beside \(C\); replace \(C\) by \(p\) to get an equally large original antichain. For the possible new \(v\parallel z\) there is no third point incomparable with both: all \(O\setminus\{z\}\) now waits \(v\), and \(z\) misses only \(q,v\) in the head while \(v<q\). Thus the specified width upper bound is preserved. In the attained construction \(F,G\) have real cutoff zero at right-first and at \(z\)-first. Each right branch contribution reaches the single-column bound with the true \(C\) deadline, and the two \(z\)-first scores reach \(-195\) or \(-114\) exactly. This proves both attainment and the sufficiency of the corrected expression's strict positivity.
+
+### True stopping lines
+
+The following are full appended masks after the same nine-head. All originals and edge edits in this table are D9, with actual original counts checked independently.
+
+| appended true masks | actual width | \(Z\) | \(K\) |
+|---|---:|---:|---:|
+|\((247,367,1391,3439,4095)\)|4|13308|\(-42\)|
+|\((247,367,1391,3439,3583)\)|4|20334|\(180\)|
+|\((247,367,367,367,1391,2047,2047)\)|5|1127952|\(-7380\)|
+|\((247,367,367,367,1391,2047,1535)\)|5|1492704|\(4140\)|
+
+In each pair the first-deadline distribution \(c\) stays fixed. The second deadline extends under the actual edge deletion: the added original scores total \(2\cdot75+72=222\) in width four, and \(60\cdot63+60\cdot75+36\cdot72+12\cdot54=11520\) in width five. These are changes of original restore multiplicities, not monotonicity for arbitrary edge removal.
+
+For \(m=5\) the sharp width-four tail \((247,367,1391,3439,3439,3455,2047,49151)\) has \(Z=314028,\Omega=-210\); its three possible minimal up-sets have extra sums \(630,630,540\), giving true minimum \(330\). The width-five tail \((247,367,1391,1391,1391,1407,2047,36863)\) has \(Z=1763316,\Omega=-5112\); four extra sums \(7200,6120,6120,6120\) give minimum \(1008\). Both are genuine minimum realizations with \(D_0=\varnothing,\eta_z\le7\). Concrete same-exterior edge flips also occur: in the tail \((247,367,1391,3439,7535,7551,2047,49151)\), change just 7535 to 7551 and \(K=-45\) becomes 30; in \((247,367,1391,1391,1391,1407,1023,49151)\), change the first 1391 to 1407 and \(K=-1800\) becomes 2190. Each adds a real \(C\)-support to one right point, not an exterior edge.
+
+**The omitted left correction already matters at \(m=3,4\), even with \(D_0=\varnothing\).** For \(m=3\) append \((255,367,1391,3439,7679,15871,32255,65023,130559,1023,263167)\), a true width-four D9 model. Its \(R\) and first part of \(J\) form the true length-eight chain after removing \(z\); the two remaining \(J\)-points waiting \(z\) form the other true chain. The 45 words have \(d=0,\ldots,8\) with multiplicities \(9-d\) and \(c=\min(d,3)\). Thus \(\eta_z=8,\Omega=-375\) and the actual minimum matches \(Z=338385,K=-375+81\cdot45=3270\). Changing 7679 to 7535 gives \(m=4\) with the same two chains, \(c=\min(d,4)\), hence \(\Omega=-1005,Z=362325\), true minimum \(2640\). For either, the tempting replacement \(255\to247\) has \(z\) of true degree 10, with price equal to the negative raw \(\Omega\); it is not a D9 realization. The width-four \(m=3\) instance has antichain \(\{3,4,5,6\}\) and chain cover \((0,2,5,11,12,15,16),(1,4,7,18),(3,8,10,13,14,17),(6,9,19)\). Adding a common terminal antichain of five keeps all old degrees, gives exact width five and multiplies original counts by \(5!\); it preserves the positive-minimum versus negative-\(\Omega\) boundary. Neither an external certificate nor a new original key is implied.
