@@ -746,3 +746,28 @@ If the third singleton is on the high side it must be at roof2 (interchange roof
 Hence in the no-singleton domain with a pair, at most three suffice. **Pure triples** need the separate four bound: each mask omits a roof, so the four roof-number buckets can be arbitrarily permuted. The canonical order sorts the bucket color strings lexicographically, comparing finite prefixes by padding missing entries with \(+\infty\). For the bucket containing \(F\), retain \(F\) and the true minimum color from each earlier bucket. Those colors are nondecreasing and no larger than \(F\)'s color. The resulting singleton buckets followed by empty buckets are canonical, with at most four retained.
 
 **True sharp controls.** With four independent head roofs the complete true \((0,0,0,0,3,5,6,9,10)\), \(F=\mathrm{raw}\,8\), has width5, max degree6, \(Z=5760\); the masks of containing-\(F\) good subbags in the five physical tail bits are exactly \(19,31\). Hence three are necessary in pure pairs. Complete \((0,0,0,0,7,7,11,13,14)\), \(F=\mathrm{raw}\,8\), has width5, max degree5, \(Z=3672\); the corresponding good masks are \(29,30,31\), hence four are necessary in pure triples. The proof above is paper, with the old finite check retained only as historical calibration in this scope. The coupled-layer true failure and its original five-necessary result remain. No original directory move or grade change.
+
+### AM boundary: one extra low-root predecessor already forces all five marks
+
+A second true single-designated failure, stronger in a different sense than the coupled example above, is the complete-mask poset
+\[
+ (0,0,0,0,1,2,4,8,\ 51,85,119,170,206).
+\]
+Take the first eight true points as \(Q\), empty fixed anchor, original physical numbering, and specify \(F=\mathrm{raw}\,12\) (support206). The head consists of four two-chains; its automorphisms permute the four roofs and simultaneously their matched roots. For all five exterior minima the support consists of its covered roofs and their matching roots, **except that \(F\) has one additional root, raw1**. There are no other unmatched low-root predecessors. This poset's true width is five, max degree nine, and \(Z=596628\) (degree sequence \(8,7,8,9,8,8,8,9,8,8,6,8,7\), in physical order). A witness width-five antichain is the five real exterior minima.
+
+Every outer support waits for at least two actual roofs. Thus in any equal-minimal head prefix, after outputting the four roots, no ready exterior code can compete with the next unset head-roof code: the latter is at most8, the former uses at least two bits at positions \(\ge4\). The four roots have zero mask and the four roofs then follow them in increasing root-bit order. Consequently every equal-code head completion is one of the 24 simultaneous permutations of roots and roofs, with no exterior swap-in. \(Q\) plus each kept bag is a true lower ideal. The complete five-mark sorted support bag \((51,85,119,170,206)\) is canonical, but every proper actual subbag keeping \(F\) rejects the original head.
+
+For reproduction, encode a subbag by its bits in physical tail order. For each permutation \(g\) of \(0,1,2,3\), send bit \(i\) to \(g(i)\) and bit \(i+4\) to \(g(i)+4\), then sort the transformed real marks and take the smallest vector. The following are those minima over the 24 transforms:
+\[
+\begin{array}{c|l@{\qquad}c|l}
+16&(55)&17&(51,205)\\
+18&(51,93)&19&(51,85,174)\\
+20&(55,221)&21&(51,119,205)\\
+22&(51,93,187)&23&(51,85,119,174)\\
+24&(51,87)&25&(51,85,171)\\
+26&(51,87,204)&27&(51,85,170,205)\\
+28&(51,87,238)&29&(51,85,171,221)\\
+30&(51,87,204,238)&31&(51,85,119,170,206)
+\end{array}
+\]
+In particular the single deletion of support119 produces mask27: the involution \((01)(23)\) sends \(206\to205\) and swaps \(85,170\). In the full bag this same involution sends \(119\to187\), so the first difference is instead a loss for its image. The blocking 119 itself has no unmatched low predecessor. This is a failure of a specified-witness rule even with one extra low predecessor, not a failure of the pointwise-fixed-low theorem (the lower labels really move), and not an assertion of uniqueness over wider support classes. The 596628 original words are independently counted by \(E(\varnothing)=1\) and adding \(E(I)\) to \(E(I\cup\{j\})\) for each true point with \(D(j)\subseteq I\). No directory change or external execution is used.
