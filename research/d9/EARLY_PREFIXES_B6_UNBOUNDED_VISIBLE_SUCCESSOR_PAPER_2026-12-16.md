@@ -3076,3 +3076,70 @@ For the four source rows use \(x=2,a=1,p\le q_0\), so \(h_z+h_w\ge5/4+15/(4q_0)>
 ### Exact admission boundary
 
 The frozen author tuples \((t,m,D)\) are L252 \((2,7;0,1,1,3,3,19)\), L651 \((3,6;0,0,1,2,2,0)\), L680 \((3,7;0,0,1,1,2,2)\), L706 \((3,7;0,0,1,1,5,21)\), L720 \((3,7;0,0,1,2,2)\), L736 \((3,7;0,0,1,3,5,21)\), and L793 \((3,8;0,0,1,2,2)\). A physically restored final minimal point is not an extra mask in the frozen key. These seven are distinct and have zero semantic overlap with the preceding 481. Unrestricted original B.6 is now **488/831 = 459 paper + 29 structured finite**, with 343 residual. The original rank and cap dependencies remain; old per-row sign counts were not verified. This section does not change D9-restricted/native coverage or the separate 105 set, and does not admit either extra-predecessor \(a\) layout on the strength of the equal-predecessor lemma.
+
+## 44. Twelve unrestricted fork terminals with an additional true predecessor
+
+Let \(a,x,y\) be three different true minimal points, and \(z,w\) different from them with complete predecessor sets each either \(\{x\}\) or \(\{a,x\}\). In particular \(z,w\) are incomparable. Write \(H=h_z+h_w,\ p=\Pr(x\prec a),\ v=\Pr(w\prec z),\ G=\Pr(f_y=1)\), all on the complete actual poset. Then
+\[
+ H+36p+5v-10G\ge
+ \begin{cases}
+ 51/2&\text{at least one child does not wait for }a,\\
+ 97/4&\text{both children wait for }a .
+ \end{cases}
+\]
+There is no width, degree or length restriction. The proof is **structured finite**: just 51 fixed integer endpoints carry the residual sign test. This closes the L681/L690 three-condition question from the preceding fork analysis, but does not close the new skip-label cases.
+
+### Exact insertion and removal of the unbounded tails
+
+Delete \(x,z,w\) and fix a complete real bottom word. Let \(r\) be the rank of \(a\) in that word and let \(A,B,C\) count the slots before the first remaining true successor of \(x,z,w\), respectively, taking the final slot if the successor is absent. Then \(A\le B,C\). The one-based slots \(j,k\) of \(z,w\) satisfy \(1+r[a<z]\le j\le B,\ 1+r[a<w]\le k\le C\). Fix the actual child order, let \(V=[w\prec z]\), and put \(n=\min(A,j,k)\). There are exactly \(n\) recoveries, the rank sum is \(j+k+3\), and the hit count of \(x\prec a\) is \(\min(r,n)\). Same-hole child orders are separate real recoveries. At \(r=1\) the first point cannot be \(y\); for \(r\ge2\) at most \(n-1\) recoveries start with \(y\), since the first-hole \(x\) recovery does not. Thus the doubled target difference over that group is at least
+\[
+ F(j,k,V)=n(2j+2k+10V-D)+72\min(r,n)+L.
+\]
+Use \((D,L)=(45,0)\) at \(r=1\) or \((65,20)\) at \(r\ge2\); decrease \(D\) by \(5/2\) for the weaker target with both children waiting. For \(j<k\) take \(V=0\), for \(k<j\) take \(V=1\), and for \(j=k\) add both terms. The terms with \(n\le r\) are positive. If \(r\ge4,n>r\), the bound \(4n^2-65n+72r+20\) is positive.
+
+At \(r=3,n>3\), combine the two same-hole sequences **before** testing the diagonal. The diagonal and \(k<j\) then give the positive quadratics \(2(4j^2-60j+236)\) and \(4k^2-53k+236\) when the linear coefficient in \(n\) is nonpositive; positive coefficients are already paid by the constant. For \(j<k\) the lower bound at \(k=j+1\) is \(4j^2-63j+236\) in that sign regime, and at \(k\ge j+2\) the bound \(4j^2-61j+236\) is positive. Hence only the true holes \((7,8),(8,9),(9,10)\) can owe \(9,12,7\). A free child in slot 1 and the other in slot 4 exists whenever one of these holes exists and pays at least 37, in a distinct group of this same bottom word. If both children wait, the weaker price replaces the critical quadratic by \(4j^2-60.5j+236>0\).
+
+For \(r=1,2\), set \((J,K)=(8,10),(12,14)\), respectively, and \(C_r=72r+L\). We may clip to \(j\le J,k\le K\) by deleting only nonnegative groups. Here are precise bounds outside the clip for \(n>r\), using the larger \(D\) (the both-waiting case improves them):
+\[
+\begin{array}{c|l}
+ j<k,\ k>K & C_r-(D-2k)_+^2/8\\
+ j<k,\ j>J & C_r+\min(0,j(4j+2-D))\\
+ k<j,\ j>J & C_r-(D-10-2j)_+^2/8\\
+ j=k>J & 2\{C_r+\min(0,j(4j+5-D))\}.
+\end{array}
+\]
+The first and third are quadratic completions in \(n\). In the others replace \(n\) by \(j\) **only** in a nonpositive coefficient and otherwise retain the positive constant. The minima at or above the indicated edge are positive (respectively at least \(47/8,9,287/8,72\) when \(r=1\), and \(87/8,21,471/8,120\) when \(r=2\)). Inside the clip, whenever \(A>r\) and \(j,k>r\), the coefficient of \(n\) is nonpositive (on the diagonal use the combined coefficient), so the lower estimate may use \(n=\min(j,k)\). If either hole is at most \(r\) then this is already the exact \(n\). This relaxation lowers the signed total; it does not change or normalize away true recovery mass.
+
+If the clipped \(B>C\), handle each extra \(j\)-row separately, with \(k<j\). At \(r=1\) the quadratic \(4k^2-33k+72\) is positive for \(k>r\); at \(r=2\) only \(k=5,\ldots,8\) can owe, at most 12 each via \(4k^2-53k+164\). Each \(j\)-row that owes has \(j\ge6\) and its own genuine \(k=3\) donor, of score at least \(6j+17\ge53\). These donors are different for different \(j\), and belong to the deleted rows, not the retained square. Both-waiting improves the bound. Thus retain \(b=B\le C\), putting \(d=C-b\). If \(b\le r\), all remaining holes have \(n\le r\).
+
+### The single-variable endpoints
+
+For \(b>r\), use types 0, 1, 2 with lower endpoints for \((j,k)\) equal to \((1,r+1),(r+1,1),(r+1,r+1)\), respectively. The first two types have exactly one child that waits for \(a\); type 2 uses the weaker target. If neither waits, discard either one early strip, whose \(n\le r\) score is positive. Use \(n=\min(j,k)\) as justified in the clip. To reproduce the whole certificate, compute \(S\) by summing \(F\) on the legal square up to \(b\), with both terms at ties; \(T=\sum_j F(j,b+1,0)\) over the same allowed \(j\) range and \(U=\sum_j j\). The column \(b+1\) is above all these \(j\)'s; every additional step in the column index adds \(2U\) to its score. Hence the output is \(S+dT+d(d-1)U\). Once the reduced polynomial is obtained, bounding it on all integer \(d\ge0\) suffices for its clipped physical domain. A minimizing endpoint is \(d_*=\max(0,\lceil -T/(2U)\rceil)\).
+
+| \(r\), values of \(b\) | type 0 | type 1 | type 2 (twice the output) |
+|---|---|---|---|
+| 1, 2–8 | 49, 84, 91, 59, 48, 116, 329 | 59, 84, 54, 10, 15, 112, 364 | 52, 97, 98, 112, 240, 591, 1232 |
+| 2, 3–12 | 129, 252, 337, 372, 349, 300, 306, 445, 777, 1380 | 159, 305, 363, 330, 260, 215, 273, 488, 942, 1680 | 110, 236, 296, 252, 180, 206, 462, 1036, 2070, 3740 |
+
+The corrected \(r=2\), type-1, \(b=4\) row has \(S=312,T=-7,d_*=1\), giving 305. At the smallest endpoint, \(r=1\), type 1, \(b=5\), \((S,T,U)=(124,-66,14)\) gives \(10\) at \(d=3\). This proves the two bounds by summing the complete real recovery groups. The table counts 51 fixed endpoint tests, not 51 old obligations or a new sweep over all cutoff rectangles.
+
+### Original caps and exact terminal admission
+
+Deleting \(y\) alone gives \(G=\mathbb E(1/K_y)\ge1/(2h_y-1)\) under the restoration-weighted law, where \(K_y\) is the true number of legal slots. Thus A.6 with \(p,v\le q_0=.333334\) and A.7/A.9 with \(2h_y-1\le 2(m+2.35301)/1.0938-1\) give conservative lower bounds for \(H\) of \(12.9712,12.5339,12.4543,12.3910\) for \(m=3,6,7,8\) with at least one child free, and 1.25 less when both wait. For \(m=7,L681/L690\) already the stated \(2h_y-1\le16.102\) gives \(H\ge25.5-41q_0+10/16.102>12.4543>12.342\). This use of the absolute rank budget is genuine: the full L690 chain with head supports \((13,31^4,63^{74},127)\), with each point also waiting for the earlier chain, passes \(p,v\le q_0\) but has \(H=254736/20640<12.342\) and \(h_y=43.5\).
+
+| Frozen row | \((t,m)\) | Actual displayed \(D\) | \((z,w)\) as actual labels | Bound from the author |
+|---|---|---|---|---:|
+| 396 | 3,3 | 0,0,0,2,2 | 4,5 | 12.6 |
+| 397 | 3,3 | 0,0,0,2,3 | 4,5 | 12.6 |
+| 421 | 3,3 | 0,0,0,3,2 | 4,5 | 12.6 |
+| 659 | 3,6 | 0,0,1,3,2,0 | 4,5 | 10.982 |
+| 681 | 3,7 | 0,0,1,1,2,3 | 5,6 | 12.342 |
+| 690 | 3,7 | 0,0,1,1,3,2 | 5,6 | 12.342 |
+| 721 | 3,7 | 0,0,1,2,3 | 4,5 | 11.010 |
+| 728 | 3,7 | 0,0,1,3,2 | 4,5 | 11.010 |
+| 729 | 3,7 | 0,0,1,3,3 | 4,5 | 11.010 |
+| 794 | 3,8 | 0,0,1,2,3 | 4,5 | 11.008 |
+| 801 | 3,8 | 0,0,1,3,2 | 4,5 | 11.008 |
+| 802 | 3,8 | 0,0,1,3,3 | 4,5 | 11.008 |
+
+Use the ordinary rank bounds for the first three source rows; the others retain the conservative original early-label caps in §43. In particular the two both-waiting rows are 729/802 and use the weaker bound. Apply the frozen scope rule to the displayed words: a skipped label remains in the real bottom word, and the final actual minimal mark is not an appended zero in a semantic source key. The twelve keys are distinct and disjoint from the preceding 488; rows 396/397/421 do not meet the visible true-successor rule of §5. The present unrestricted original result is **500/831 = 459 paper + 41 structured finite**, 331 residual. The original A.6/A.7/unrestricted A.9, perturbation and author caps remain necessary to connect the local result; no old per-key sign count is claimed. Rows 768/769/774/775 and their possible conditional subdomains are not admitted here. No change to D9-restricted/native coverage or the separate 105 set.
