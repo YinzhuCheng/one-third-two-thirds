@@ -1411,3 +1411,34 @@ B(d)=\prod_i(d_{(i)}+i),\qquad B(\varnothing)=1.
 * **只保 \(X\) 九度，即使保留配对也失效。** 取 \(t=(2,2,2,2,1),q=(4,7,8,13,15)\)。给 \(G_i\) 真实掩码 \(2^{17-t_i}-1\)，追加长度 15 的竞争链 \(C_1,\ldots,C_{15}\)：第 \(j\) 枚完整支持是前 17 点、先前竞争链点、以及所有 \(q_i<j\) 的 \(G_i\)。此形全原 \((4862872800,810478800,1776004704,1465918272;23328)\)。再只添共同后继，完整掩码 \(34359738367\)，等待全部 \(G_i\)、\(C_1,\ldots,C_{13}\) 及前 17 点，与 \(C_{14},C_{15}\) 真不可比。真实 \(q\) 不变；该新增实名在去 \(G\) 的真实底词有三个合法位置，实际 \(d_5=13,14,15\)，对应 \(\Omega=-180,-9,162\)。以原权回加 \(144(-180-9+162)=-3888\)，全原 \((13880062800,2313343800,5069240496,4184133408;-3888)\)，真宽六、最大不可比度 20，\(\nu(X)=9\)。这不是 W5 或完整 D9 的反例。
 
 一般反向构造用同一 17 头、真实掩码 \(2^{17-t_i}-1\) 和上述规则的竞争链取长度 \(\max_i q_i\)，不加最后的共同后继。各真截止恰 \(q_i\)，四标记取最坏 \(s=y=3\)，所以 \(Q=144\Omega\) 或共同参数时 \(Q=144m!\Psi\)。宽为 \(\max(5,m+1)\)；在完整 D9 的题定共同预算 \(t+m-1+q\le9\) 内，59 组 \(\Psi\le0\) 均有该真构造（其中 46 组宽五；唯一零点 \((1,7,0)\) 为宽八，不是宽五零）。异质 \(m\le4\) 且真预算内也有这一宽五 D9 反向实现。故阈值锐是**统一充分条件及每个不安全参数的存在性反构**，不是逐给定偏序的必要条件，更不是宽四的反向实现。
+
+## Five W5 double-D5 paper transfers by adding one actual relation
+
+This is a source-grade transfer of the [already proved different-predecessor two-roof theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0da8fd3f823ae44c141fd92d84ef758d2347c7b6/research/d9/D9_TWO_ROOF_ROOTS_WITH_DIFFERENT_PREDECESSORS_PAPER.md#L1-L30), not a change to the earlier \(SR+XY\) theorem, its degree-ten limits, or the two U→P sources above. Five normalized W5 phase-0/mode-0 \(\mathtt{v\_first}\) keys, seven original aliases, all are prior F.
+
+**Actual full source gate.** Physical first six \((a,b,u,v,R,S)\) have complete masks \((0,0,1,1,5,5)\); \(a,b\) are the only actual minima by \(P\setminus\uparrow a=\{b\}\), with the inclusive principal filter. The original independent certificate's complete \(K_v=P\setminus U(v)\), with the physical first four fixed, genuinely minimizes its sequence of full predecessor masks (original \(\mathtt{independent/PROOF.md}\) SHA-256 \(\mathtt{6562a0340e9cbaaa4e423b3f35d5acf37f2adc339b2252df5afd4b6d7e2e3bc9}\), L3,5,9,11,17). If another actual point of \(K_v\) above neither \(R\) nor \(S\) exists outside the six, take a minimal one: its true predecessors lie in \(\{a,b,u\}\) and its full mask is at most 7. Keeping all earlier six actual names, it can precede physical seventh support 21 or 23. That strictly improves the full canonical sequence, not a normalized projection. Thus every further true roof in \(K_v\) follows \(R\) or \(S\), both are above \(u\), and all \(P\setminus K_v\) legitimately follow \(v\); no exhaustion assumption.
+
+**Transfer on the original law.** In the same full \(P\) add only \(b<S\) and take the transitive closure, obtaining \(P^+\). It adds no successor to \(v\) (minimum \(b\) cannot follow \(v\)), so the actual \(K_v\) and its two roof roots persist. No incomparability can be created; \(\nu\le9\) remains true. The full \(D(R)=\{a,u\}\) remains mask 5, and \(D(S)=\{a,b,u\}\) becomes 7. The paper theorem gives strictly positive raw total on \(P^+\) for
+\[
+L=20\delta(ub)+20\delta(vu)+11\delta(Rv)+9\delta(SR),\qquad \delta(ij)=3N(i\prec j)-Z .
+\]
+Every omitted original word has \(S\prec b\); the actual edge \(u<S\) gives \(u\prec b\). Its score is at least \(3\cdot20-(20+20+11+9)=0\). Therefore returning **every** omitted true word at original unit multiplicity keeps the raw full-\(P\) score strictly positive. Dividing by \(Z_P\) gives the original-law inequality with no conditional minority premise. The actual source references all project to \(\mathtt{012345}\) on the six physical names: \(21,32,43,54\) are four legal fixed inverse directions. This is a replacement bank, not an assertion about the old coefficients or majority in the modified law.
+
+### Exact five-key intake and predecessor finite bindings
+
+Original frozen 085 \(\mathtt{packet.json}\) SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). The tag is \([\mathtt{v\_first},[0,[0,1,2,3],D,0]]\) with the full vector below (physical and normalized values agree, including the conjugate aliases). The added \(b<S\) is for proof only, never written into the original tags.
+
+| cid/r | flat0 | full physical suffix after the six | original literal | original colex |
+|---|---:|---|---|---|
+|173/r1|747|21,39|01234567|[[1,1],[8,1]]|
+|181/r1|760|23,39|01234567|[[1,1],[8,1]]|
+|421/r1+r2|1411,1412|21,119,119|012345678 / 012345687|both [[1,2],[5,1],[14,2]]|
+|422/r1|1413|21,119,247|012345678|[[1,3],[5,1],[8,2]]|
+|427/r1+r2|1420,1421|23,119,119|012345678 / 012345687|both [[1,2],[5,1],[13,1]]|
+
+Recursive numeric order; compact outer array plus one final LF; typed / grouped raw / grouped with original colex SHA-256 \(\mathtt{098ddd653b6953ba5eee59aae50fc1bebda36ee8a853410a4af19997d39425ff}\) / \(\mathtt{c96065d83a812b313c1dbd8f49a761fa09819fa01e14a8250189a12e45d66f94}\) / \(\mathtt{4cd7aec4192a9b29ef32416c1bf2028ea5dc4bbc58033a767fb8e84244b85457}\). The separate sorted-tag compact JSONL digest is \(\mathtt{85ef721cd5e17e413f3bf3dcd3721d165457f033118316a8acec32c52fa136a6}\).
+
+* 702 manifest \(\mathtt{5d9b2377595debfae5d111cc222a6d2c90d136069be5d2a53ac30b0711766793}\), L93/692, exact 173/r1 and 181/r1. Original finite \(\mathtt{corrected.log}\) SHA-256 \(\mathtt{3eaca748e8df11ee4e4ce12b254bd5b4eb5a204473c3bdf3b224bf215972d121}\), L49/118: respectively 580,608 and 846,720 profiles, minima \(290,241\).
+* 834 manifest \(\mathtt{918eb8b0cdb743a5ca38eee5675b33dc651ca4efc23e34ee66be82a8e38cbf21}\), L93–97, exact 421/r1+r2, 422/r1, 427/r1+r2. Three old shapes, respectively 18,778/18,352/19,715 finite profile counts and minima \(1140,576,637\); the two original-bank applications on each paired alias do not enumerate distinct input profiles twice.
+
+Exact raw and canonical anti-join keeps both finite routes positive after prior-paper exclusions, disjoint from later paper transfers. In particular the earlier different-root paper intake already requires actual \((5,7)\) rather than original \((5,5)\); a historical double-\(D7\) route is not these keys. Transfer **only** these five F→P bindings, not all 702/834 callers, the neighboring 173/r2, the three other r1 candidates, cid42, or any W4 or B.6 record. The accepted union is unchanged.
