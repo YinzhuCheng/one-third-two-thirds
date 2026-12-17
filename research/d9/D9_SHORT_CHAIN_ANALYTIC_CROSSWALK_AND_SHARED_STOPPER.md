@@ -1596,3 +1596,41 @@ Do not weaken the strong gate merely to demanding that each true exterior waits 
 has five real exterior names with orders \(12345,12435\); all five wait for \(b\). Their exact \((Z_E,N_E(ba),N_E(vu))\) are \((3702,1246,1155)\) and \((2446,801,875)\), giving the **full-law** \(\delta(ba)=-7,\delta(vu)=-58\). If the mask 463 is replaced by 207, exactly the real relation \(e_2<e_4\) is removed and a third exterior order \(14235\) is gained. Its group contributes \((1422,-87,363)\) in \((Z,\delta(ba),\delta(vu))\), bringing the whole \(\delta(vu)\) to \(305\). This diagnoses a first-real-successor release obstruction even with all outsiders waiting for \(b\), not a failure of the strong-gate theorem or of the conjecture.
 
 This is a transferable paper mechanism with an exact full-law boundary, not a new catalogue intake. In particular neither this wider implication nor the weak-gate model changes any already classified obligation, width tally, or proof-grade receipt.
+
+## Four exact W4 \(D(R)=3\) terminals: the fixed four-unit comparison
+
+The true seven-label ideal in physical order \((a,b,u,v,c,R,S)\) has complete predecessor masks \((0,0,1,1,2,3,m)\). Use the full original canonical \(K_c=P\setminus U(c)\), with the first five labels fixed as in the frozen native proof. In the common literal \(\mathtt{0123546}\) the four directions \(vu,Rv,cR,Sc\) are all genuine incomparable reversals, regardless of whether the original bank listed them. The proof uses the fixed score
+\[
+ P_4=\delta(vu)+\delta(Rv)+\delta(cR)+\delta(Sc).
+\]
+For each complete real exterior order of this canonical seven-point prefix the aggregate score is strictly positive at width at most four and D9. The sign proof does not need a strict \(b\)-minority. In the original strict-majority contradiction all four inverse events are strictly below \(1/3\) under the full law, so one fixed score suffices after summing the actual exterior-word subgroups.
+
+### Actual first exterior point and the retained finite envelope
+
+Fix a complete exterior order \(\mathcal E\). For each head label \(j\), let \(h_j\) count the actual exterior names before its first genuine exterior successor (or the whole length if there is no successor). The head is a true ideal, so these names are incomparable with \(j\); thus \(0\le h_j\le9-\nu_H(j)\), where \(\nu_H(j)\) counts only its genuine incomparable head labels. Also \(h_x\le h_y\) on each real head edge \(x<y\). Let \(J_0=\{j:h_j=0\}\) (as a bitmask). For a nonempty \(\mathcal E\) the first point \(F\) is minimal in the actual exterior, so its **complete physical predecessor mask is exactly \(J_0\)**. The true zero set must hit every head four-antichain by the width bound. If \(F\) does not wait for \(c\), it is in the complete \(K_c\). Should its true mask satisfy \(J_0<m\), it cannot wait for \(S\) (which would require bit 6), so it is available before \(S\) immediately after the chosen first six labels. This strictly improves the full canonical tuple at the seventh label, a contradiction. At equality leave both physical resolutions in the envelope; do not re-normalize the selected mathematical subproblem. For the empty exterior all \(h_j=0\), so both stipulated tests already pass. No further restriction such as \(h_a=0\) is needed in this conservative envelope.
+
+For each seven-vector passing these tests, use the real ideal/exterior-index recurrence \((I,k)\) for head ideal \(I\) and the number \(k\) of fixed exterior names already passed. From the empty state, append legal \(j\) iff \(D_H(j)\subseteq I\) and \(k\le h_j\); the next exterior name can be appended iff all \(j\) with \(h_j\le k\) already belong to \(I\). If the next exterior position is tied with one or more head deadlines, this rule uses the actual rank of each insertion; head labels within the same exterior hole occur in all their legal labelled orders, not as a single ordering. Track \(Z\) and the sum of integer hits of the four fixed events by adding the already-placed corresponding first label on entry of each event's second label. Once \(k=\max h_j\) one may stop appending exterior names and finish the head, because any remaining specified exterior tail follows the completed head in every legal word with this fixed exterior order. No extra true comparability is asserted. The terminal value is \(3\sum N(\text{event})-4Z\).
+
+| \(m\) | Bounds \(9-\nu_H\) in physical order | Four-antichain masks | Retained shapes | Lower total |
+|---:|---|---|---:|---:|
+| 5 | \(7,5,5,4,4,5,5\) | \(60,120\) | 3012 | 195 |
+| 7 | \(7,6,5,4,4,5,6\) | \(60,120\) | 3570 | 174 |
+| 13 | \(7,5,5,5,4,5,6\) | \(60\) | 2363 | 109 |
+| 15 | \(7,6,5,5,4,5,7\) | \(60\) | 2688 | 48 |
+
+The finite test is independently reproduced with both ideal and actual gap counts. For the first three the minima occur at the genuine bare heads; at \(m=15\) the minimum envelope vector is \((0,0,0,0,3,1,7)\). A genuine control uses exterior masks \((15,47,303,831,1855,3903,7999)\): the first exterior and \(S\) are true twins, and the actual canonical first seven can use the original \(S\). With that complete real exterior order, \(Z=1632\), the hits are \(816,436,600,340\) and \(P_4=48\). This attains the lower bound in the mathematical domain without a strict minority hypothesis; it does not certify sharpness under the stricter original entrance. Conversely, append the true chains \((5,133,431,959)\) to the \(m=15\) head or \((5,175,431,959,1983)\) to the \(m=13\) head. These are genuine width four, degree eight, with strict \(b\)-minority and raw scores \(-2,-20\) (\(Z=2666,1913\)). In both the actual first exterior point misses \(c\) and has support \(5<m\), so it strictly preempts the printed \(S\) in \(K_c\). They are stops on dropping the true canonical gate, not counterexamples to the native theorem or conjecture.
+
+### Frozen original bank and live W4 scope
+
+All four are independent \(\mathtt{two\_chain}\), phase 0/mode 0, singleton originals with literal \(\mathtt{0123546}\). The original 085 archive digest is `37ba683847007a7fe80a5682d079ccbccce82c1614487d4ebdd9bb672027cc0c`; its two_chain certificate member digest is `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`. The original proof supplies the full \(K_c\) convention, not a canonical check on just the displayed marks.
+
+| Ordinal / coordinate | \(m\) | Literal original colex | Decoded original weights |
+|---|---:|---|---|
+| 33 / cid10r4 | 5 | `[[3,1],[8,1],[9,1],[12,1]]` | \(vu+Rv+cR+Sc\) |
+| 41 / cid11r4 | 7 | `[[3,1],[8,1],[9,2],[11,1]]` | \(vu+Rv+2cR+Sc\) |
+| 60 / cid14r3 | 13 | `[[1,3],[3,7],[8,5],[9,6]]` | \(3ub+7vu+5Rv+6cR\) |
+| 66 / cid15r3 | 15 | `[[3,7],[8,6],[9,10],[10,1]]` | \(7vu+6Rv+10cR+Sc\) |
+
+Here \(P_4\) is literally original only for ord33. The other three are legal fixed alternatives, including the new genuine \(Sc\) on ord60, not assertions that the historical weights themselves are positive. The normalized tags are \(\mathtt{["two\_chain",[0,[0,1,2,3,5],[0,0,1,1,3,2,m],0]]}\). SHA-256 for, respectively, tags, grouped raw aliases, and grouped aliases with original colex is `e62a975fc1385a8d66aa1106910050503fec6a5ff0fedb99f14b3b9a62d41035` / `b69b256c6d2369957e30886d9cea10a582feeda6cb1fe2cd0a4bf227238a12df` / `29d901ef8d68b88708506ca3ab3d2be2cbefd71e38ed282067abb93c52df943a`. Serialization is one compact outer JSON array plus one LF, ordered by \(m\); a grouped raw record is `[tag,[[phase,cid,r,rawH,literalAsArray,mode]]]`, with original colex appended to the alias for the last digest.
+
+The exact independent post-replay join subtracts 50 accepted keys / 54 aliases from the frozen \(115/133\) two_chain \(U\) roster, leaving \(65/79\). The complete four singletons above are all in that live residual. Only these four move **W4 U→F**; the 11,633 retained shape checks across four head types are the **new load-bearing structured certificate**, not an old check retirement or a paper grade. No W5 status is implied, including similarly numbered aliases or earlier private-chain alternatives.
