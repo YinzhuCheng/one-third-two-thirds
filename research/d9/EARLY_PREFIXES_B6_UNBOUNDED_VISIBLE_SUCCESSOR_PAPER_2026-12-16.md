@@ -4455,3 +4455,70 @@ The complete controls \((0,0,1,5,3,2,19)\) and \((0,0,1,5,7,2,2,79,207,479)\), w
 It lies below the \(m=8\) separate rank and comparison caps, ruling out a common nonnegative separator on just these seven features for all the tested geometries. It is **not** a single poset or a counterexample to the author's true entry. Neither a bound on the earlier event \(M\) nor the proposed additional feature \(J\) is used in the four-key proof.
 
 **Acceptance.** Only L747/L749/L815/L817 move **U→F**. Unrestricted B.6 is now **640/831 = 557 paper + 83 structured finite**, 191 remaining. The 17-row local group of §§67–71 is exactly \(11\) paper plus \(6\) structured finite: §67's two finite, §68's six paper, §69's three paper, §70's two paper, and this section's four finite. This is not a count of every head beginning with these four masks; L665 is already independently accepted outside this 17-row group. The original upstream, D9-restricted B.6, the distinct extra 105 targets and both width registers remain unchanged. No old whole-author verifier call count is claimed.
+
+## §72. Joint true slots of the last minimum and the next rank: eighteen paper terminals
+
+The [frozen 831-key source](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt) has 49 keys with \(m=6,\ |D(5)|\ge3\), and 20 with \(m=7,\ D(5)=[4]\), in disjoint actual layers. Against the complete frozen/live 640-key acceptance through §71, the exact intersections are respectively 32 and 19. Thus the entire new set is the following 18 unique keys, with compact source-order \([t,m,D]\) JSON+LF SHA-256 `b9f43d4b542227ac521ab58b373401b916d4adbd9aaafceb5f0c2f0d1db0d644`.
+
+| Actual \((t,m)\) | Exact frozen lines | Original displayed masks |
+|---|---|---|
+| \((2,6)\) | L187 | \(0,1,1,1,7,0\) |
+| \((2,6)\) | L196/L197 | \(0,1,1,3,11/15,0\) |
+| \((2,6)\) | L211 | \(0,1,3,1,7,0\) |
+| \((2,6)\) | L217–L223 | \(0,1,3,3,7,0,c\) for \(c=1,3,7,11,15,23,31\) |
+| \((2,6)\) | L232/L233 | \(0,1,3,3,11/15,0\) |
+| \((2,6)\) | L237 | \(0,1,3,7,15,0\) |
+| \((3,6)\) | L645/L654/L677 | \(0,0,1,1,7,0\); \(0,0,1,2,7,0\); \(0,0,1,7,15,0\) |
+| \((2,7)\) | L280 | \(0,1,3,3,15\) |
+
+All labels below are actual physical labels. \(y=m\) is the last minimum, and \(z=m+1\) is the next actual label whether or not printed. If the poset has exactly \(m\) points and hence no \(z\), append one common true maximum: old ranks, comparisons and balance parameter are preserved, the new pairs are comparable, and the new absolute rank is \(m+1\). In L280 the sixth label really exists and is nonminimal (the two true minima are 1 and 7); the display supplies no constraint on which of the first five it actually waits for. The virtual label used by the \(m=7\) display is not physically restored. L677 was a control for a different criterion earlier in this file, not an admitted key.
+
+### One deleted minimum, shared absolute ranks
+
+Delete only the actual \(y\), holding the complete order of every retained name. Let \(K\) be the bottom rank of its first true successor, or the bottom length plus one if absent. The genuine \(y\)-restores have ranks \(1,\ldots,K\). For a bottom name at rank \(r\), the fraction hit by \(y\prec i\) and the fraction shifted one place are the same \(\lambda_K(r)=\min(1,r/K)\). Also \(\mathbb E(2f_y-1)=K\) in this group. If \(z\)'s true bottom rank is \(T\), its coupled score is therefore
+\[
+ \mathbb E\{C[z\prec y]+Df_z\}
+ =C+DT-(C-D)\min(1,T/K)
+ =\begin{cases}D(T+1),&T\ge K,\\ C+(D-(C-D)/K)T,&T<K.\end{cases}
+\]
+Different deleted words are added with their original restoring multiplicities \(K\), never equally averaged as full-word fibres. A.6 inverse caps are invoked only after this complete original-law sum.
+
+### \(m=6\): the true place taken by \(z\)
+
+Put \(v=5\) and let \(I=[v\prec e]\) if \(D(v)\) omits exactly one \(e\) of the first four names, and \(I=0\) if it omits none. The fixed score is
+\[
+ Q=2f_y-1+108[y\prec v]+10I+43[z\prec y]+3f_z .
+\]
+For the true bottom rank \(R\) of \(v\), let \(j=5-I\in\{4,5\}\). Among the four earlier physical labels \([4]\), exactly \(j-1\) labels precede \(v\); a preceding \(z\) is an additional physical occupant, so \(R\ge j+[T<R]\). If \(K\le R\), \(y\prec v\) is certain and the score already exceeds 95. For \(K>R\), the two cases \(T\ge K\) and \(T<K,\ 3-40/K\le0\) give a lower bound \(3+10I+2\sqrt{432j}\), the latter by using \(T\le K\) with its nonpositive coefficient. Otherwise \(T<K\) and \(3-40/K>0\). If \(T\le j\), then \(T<R\) (actual ranks are distinct); use \(R\ge j+1,T\ge1\). If \(T\ge j+1\), use this true lower bound on \(T\) and \(R\ge j\). Minimizing \(K+A/K\) by AM–GM gives:
+
+| \(j\) | \(T\ge K\) or nonpositive coefficient | Positive coefficient, \(T\le j\) | Positive coefficient, \(T\ge j+1\) |
+|---:|---|---|---|
+| 4 | \(13+2\sqrt{1728}\) | \(56+2\sqrt{500}\) | \(68+2\sqrt{232}\) |
+| 5 | \(3+2\sqrt{2160}\) | \(46+2\sqrt{608}\) | \(61+2\sqrt{300}\) |
+
+These all exceed 95, the least being \(46+2\sqrt{608}\). This handles both original \(t\) families, including the displayed \(z\) supports at L217–223. Under the retained [A.6 comparison cap](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L213-L217) \(q_0=.333334\) and [unrestricted A.9 rank bounds](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292), enlarged to \(h_i\le i+1.8\), the whole-law cap is \(14.6+161q_0+3(8.8)=94.666774<95\). No additional local rank-gap table is used.
+
+### \(m=7\): two independent occupants competing for the early slots
+
+In L280 the fifth label waits for all first four, and the actual sixth is nonminimal. With \(y=7,z=8\) use
+\[
+ Q'=2f_y-1+104[y\prec5]+26[y\prec6]+50[z\prec y]+3f_z .
+\]
+Let \(R_5,R_6,T\) be true bottom ranks. If \(K\le R_5\), the score is at least \(104+1+6=111\). Otherwise put \(B=4R_5+\min(K,R_6)\). If \(R_5=5\), the first five names are exactly the original five, so \(R_6,K\ge6\); otherwise \(R_5\ge6\) and true nonminimality gives \(R_6\ge2\). Thus \(B\ge26\). Moreover \(T\le5\) forces \(R_5\ge6\). If \(R_5=6\), the first six are exactly the five original names plus the competing occupant \(z\); then \(R_6,K\ge7\) and \(B\ge31\). Otherwise \(R_5\ge7\) gives \(B\ge30\). In particular this proof does not silently assume that 5 precedes 6.
+
+When \(T\ge K\), or \(T<K,\ 3-47/K\le0\), the joint slot formula gives \(4K+676/K+3\ge107\). When \(T<K,\ 3-47/K>0\), use \(K+26B/K+50+(3-47/K)T\). The real split \(T\le5\) or \(T\ge6\) lower-bounds it by \(53+2\sqrt{733}\) or \(68+2\sqrt{394}\), respectively, both greater than 107. The original whole-law A.6/A.9 bound \(16.6+180q_0+3(9.8)=106.000120\) contradicts this. Only the single printed L280 key is new in this layer.
+
+### Actual score controls and acceptance
+
+For the L222 head \((0,1,3,3,7,0,23)\), extend by the true exterior chain whose core support is 23 (or, on the last row, 31), giving the following complete uniform-law counts. \(Q_0=Q-10[v\prec e]\).
+
+| True exterior chain | \(Z,\sum f_y,\sum f_z\) | \(N(yv),N(zy),N(ve)\) | \(Q_0,Q\) |
+|---|---|---|---|
+| Empty | \(28,112,184\) | \(18,5,14\) | \(2907,3047\) |
+| \(23^2\) | \(162,810,1200\) | \(78,42,108\) | \(15288,16368\) |
+| \(23^6\) | \(910,6370,8428\) | \(294,308,728\) | \(82110,89390\) |
+| \(31^6\) | \(286,2002,2716\) | \(102,92,104\) | \(26838,27878\) |
+
+Here chain repetition means absolute masks with the earlier true chain labels included. Both six-point exterior chains have the same true \(K=13\), but different actual \(v\prec e\) risk: dropping that price fails even on the full \(23^2\) law. The \(23^6\) model violates some old rank caps, so it is not an upstream counterexample. The true L328-shaped control \((0,1,3,3,15,31,63,0,127,63,575,1599,3647,7743)\) gives \(Z=588,\sum f_y=4410,\sum f_z=7140\), hits \(210,252,112\) and \(63644/588<111.000120\) on directly migrating \(Q'\) to \(m=8\); it has \(h_3=h_4\) and \(h_9=85/7>10.8\). Neither this stop nor any conditional next-layer three-predecessor criterion accepts an \(m=8\) original.
+
+**Acceptance.** Exactly the displayed 17 plus L280 move **U→P**, with no variable tail oracle or new finite sign grid. Unrestricted B.6 becomes **658/831 = 575 paper + 83 structured finite**, 173 remaining. L184/L209/L641/L642 are still outside the \(m=6\) three-predecessor gate. Retain the original A.6/A.9 and their upstream assumptions; D9-restricted B.6, the separate 105 and both width catalogues stay unchanged. No whole-author verifier count was inferred.
