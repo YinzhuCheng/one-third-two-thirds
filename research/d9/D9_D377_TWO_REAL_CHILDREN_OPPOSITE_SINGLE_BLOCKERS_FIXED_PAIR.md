@@ -2184,3 +2184,82 @@ For \(qGp\) use, in order, \(2P_0+11B+15\bar C,\ P_0+5\bar C\) on support pairs 
 N-V\ge1176,\quad \bar C+V\ge450,\quad \bar C+N-W\ge1217,\quad 2\bar C+W\ge57 .
 \]
 Summing these **before** using \(\bar C<0\) in the actual whole law gives \(0<V,W<N\), proving both supplemental pairs strictly balanced. The classified finite inequalities above are still load-bearing. No directory key accepted, no historical kernel retired, and the pure-gate inequalities are separate.
+
+## Pure first gates: paper bounds 9 and 57, not the mixed-input certificate
+
+Keep the two true heads \(H_A,H_B\) and the same fixed \(P_0,P_+\) of the preceding section. Every true exterior point is above \(a\). For each fixed true complete exterior let \((B,U_0,V_0,c,f,g)\) be the actual cutoffs, with \(\min(U_0,V_0)=0\), actual predecessor monotonicity, \((c,f,g)\le(5,6,5)\) for \(H_A\) and \((6,5,7)\) for \(H_B\). In \(H_B\), keep the actual \(v<G\), hence \(V_0\le g\). On this domain the following are **paper** bounds:
+\[
+V_0=0\ \Longrightarrow\ P_{0,E}\ge9,\qquad
+V_0\ge1\ \Longrightarrow\ P_{+,E}\ge57 .
+\]
+No dependence on the mixed 240,331 calculation, a grid of cutoff points, an ambient width bound, or a strict minority. On the whole original law, select \(P_0\) if every true exterior minimal point waits \(v\) (also for empty exterior); select \(P_+\) if each true exterior minimal point **both** misses \(v\) and waits \(u\). Neither pure preselection applies when the real minimal points are mixed.
+
+### True common-hole identities and the short front
+
+Write \(M(x,y)=xy+\min(x,y)\), \(N(x,y,z)=l_1(l_2+1)(l_3+2)\) for sorted lengths, and \(\tau(t)=t(t+1)/2\). Here \(M,N\) count real common-origin restores of the fixed original labels, including both literal same-hole orders. Write \(K(x,y)\) for comparison of the second mark before the first in these two intervals: it is \(\tau(x)\) if \(x\le y\), otherwise \(M(x,y)-\tau(y)\). With a third interval of length \(z\), the same count \(K_3(x,y;z)\) for \(x\le y\) is \(z\tau(x+1)\) if \(z\le x\), \((z+2)\tau(x)\) otherwise; reverse by exact complementation. For either two or three marks its fraction is at least
+\[
+r(x,y)=
+\begin{cases}(x+1)/(2(y+1)),&x\le y,\\1-(y+2)/(2(x+2)),&x\ge y.\end{cases}
+\]
+Also \(xM(y,z)\le N(x,y,z)\le(x+2)M(y,z)\). These are identities or immediate inequalities on the actual holes, not arbitrary probability comparisons.
+
+For early \(v\), words with late \(u\) are individually \(\ge2\) at \(P_0\); with early \(u\) and late \(b\) they are \(\ge17\). For late \(v\), \(u\) is early by the stated gate, and late \(b\) words are individually \(\ge16\) at \(P_+\). They are nonnegative disjoint groups, so the common front keeps \(a,b,u\) in the initial hole. In the following let \(X=M(x,y),\, Z_*=M(x,z),\, I=M(y,z),\, A_*=K(x,y),\, B_*=K(y,z),\, A'=K_3(x,y;z),\, B'=K_3(y,z;x)\), and \(N=N(x,y,z)\). For \(V_0=0\), take \(x=c,y=f,z=g\) and count the actual subsets of \(C,F,G\) left in the first hole. The two exact totals are
+\[
+\begin{aligned}
+119+30x-15y-22z-5Z_*+12I-18X+225A_*-23N+120A' &(H_A),\\
+555+304x-49y+300z+207Z_*-26I-23X+120A_*-23N+120A' &(H_B).
+\end{aligned}
+\]
+These front coefficients are reconstructible by fixing a set of late real names and its particular order, enumerating legal first-hole orders of the other head names, assigning the price to each complete projected order, then multiplying by the true late-hole counts in that order. For \(H_B\) use the \(1/6\) minimum \(FC\) proportion to bound the last four terms below by \(-3X-3N\), with \(X\le6x,I\le6z,N\le7Z_*\); the lower bound is at least 310. For \(H_A\) the two last paired terms are nonnegative when \(x\ge2\) or \(y\le4\). In that part \(119-22z+(25-5z)x+(12z-15)y\ge9\) by \(z=0,1,\ge2\). In the remaining \(x=1,y=5,6\) part the front and tail contribute at least \(54+33z\), \(99-41(z+2)\), giving at least 31.
+
+For \(V_0\ge1\) combine the true \(v\)-holes 0 and 1 first; now \(x=(c-1)_+,y=(f-1)_+,z=(g-1)_+\). Use the same front counting with one fixed separating exterior point, ensuring \(a,b,u\) remain before it. The bits in the table are \([c>0],[f>0],[g>0]\); a dash is impossible in \(H_B\) due to its true \(v\) predecessor of \(G\).
+
+| support | exact \(H_A\) first-two-hole total | exact \(H_B\) first-two-hole total |
+|---|---|---|
+|000| \(874\) | — |
+|001| \(786-120z\) | \(427+175z\) |
+|010| \(1363+363y\) | — |
+|011| \(1260-275z+460y-154I+207B_*\) | \(546+153z+141y-37I+126B_*\) |
+|100| \(1242+229x\) | — |
+|101| \(1155-130z+174x-43Z_*\) | \(741+312z+177x+67Z_*\) |
+|110| \(2409+569y+513x+124X+114A_*\) | — |
+
+The tight zero-support row is \(H_A\)/011 with \(z\ge y\): set \(z=4\) to lower it to \(160-310y+207\tau(y)\), whose integer minimum is 57 at \(y=1\). When \(z<y\), \(B_*\ge I/2\) suffices; all other rows are positive above 57 by \(Z_*\le5x\) or \(I\le5z\). In the all-positive-support row, set \(D_*=-97N+66A'+99B'\). The two exact totals are
+\[
+\begin{aligned}
+2625+501x+793y-362z-86Z_*+123X+198A_*-236I+333B_*+D_* &(H_A),\\
+912+255x+192y+213z+24Z_*+7X+114A_*-119I+252B_*+D_* &(H_B).
+\end{aligned}
+\]
+Here \((x,y,z)\le(4,5,4)\), \((5,4,6)\) respectively. For \(z\le y\), \(B_*\ge I/2,B'\ge N/2\). This gives \(H_A\ge1177+71x-99y/2\); for \(H_B,x\ge y\) use \(A'\ge N/2\) to get \(912+255x+192y+213z-63Z_*+7X+114A_*+7I>57\). For \(H_B,x<y\), use \(N\le(y+2)Z_*\), \(A'\ge (x+1)N/(2(y+1))\), \(Z_*\le x(z+1)\), \(y\le4\); the successive lower affine endpoints are \(\ge912\) at \(z=0\) and \(1764-852x+198x^2\) at \(z=4\), with \(x=2\) giving **852**, not 900. The latter quadratic is \(>847\) on the real line.
+
+For \(z\ge y,x\ge y\) substitute \(B_*=\tau(y),B'=(x+2)\tau(y)\) and \(A'\ge N/2\). The resulting lower expressions are \(1177-549y+531\tau(y)+x(71-162y+99\tau(y))\) for \(H_A\), and (at the decreasing \(z\)-endpoint 6 if \(y\ge1\)) \(2190-864y+168y^2+x(399-391y+99\tau(y))\) for \(H_B\); the \(y=0\) row is directly positive. Both exceed 57 by the displayed quadratic lower bounds and head caps. Finally \(z\ge y\ge x\) is affine in \(z\); the \(z=y\) end was covered, and at the upper cap the two polynomials are
+\[
+\begin{aligned}
+&1177-387y+333\tau(y)+(8-621y/2+99y^2/2)x+297x^2,\\
+&2190-515y+126y^2+(74-1241y/2+99y^2/2)x+321x^2 .
+\end{aligned}
+\]
+Completion of squares gives \(>909\) in the first; in the second for \(0\le y\le3\) it gives \(>260\), and for \(y=4\) the expression \(2146-1616x+321x^2\) is \(>112\). This uses the small fixed front coefficients, not an enumeration of all cutoff vectors.
+
+### Each later actual \(v\)-hole is paid independently
+
+Let \(j\ge2\) be the actual number of exterior points before \(v\). On \(H_A\), the roof lengths after separating \(v\) are \(x=c+1+[c\ge j]\), \(y=f+1+[f\ge j]\), \(z=g+1+[g\ge j]\). If \(C\) fixes hole \(i\), the other two true-gap count is \(M(y+[i\le y],z+[i\le z])\), nonincreasing in \(i\); the real \(C\)-prefix weight before \(v\) is at least \(\min(1,j/x)\). The ordinary three early orders have total \(U=0\); their score is \(-30N+45N(Cv)+18A'+27B'\). The two extra early \(C\) orders together give at least \(-16I\), and the extra early \(G\) one at least \(25X\). Hence the normalized score is at least
+\[
+-30+45\min(1,2/x)+18r(x,y)+27\min((y+1)/16,1/2)-16/x+25/9>0 .
+\]
+For \(y\ge x\ge2\) use \(74/x+43(x+1)/16>30\); \(x=1\) and \(y\le x\le4\) give direct positive estimates; for \(5\le x\le7,\ y\le x\) the lower bound increases with \(y\) and at \(y=1\) decreases with \(x\), still \(>1.72\) at \(x=7\).
+
+On \(H_B\) the exact predecessor \(v<G\) means \(G\) only begins after \(v\). The case \(c<j\) makes \(C\) early and is independently positive. Otherwise the true split uses \(p=j+1,\ a=c-j+1,\ b=(f-j+1)_+,\ h=g-j+1,\ q=\min(p,f+1)\) (local Latin variables here are lengths). The \(p\) pre-\(v\) holes include the first true order in the shared \(v\)-hole; the post-\(v\) initial slot is the other real order. The extra \(a,u,F,b\) order contributes exactly \(37ph+22M(a,h)\). Per copy of an ordinary early order after cancelling their \(U\) term, the four cases of \(C,F\) early/late have lower terms
+\[
+8q(p+1)h,\quad -4qM(a,h),\quad
+pM(b,h)(5+9r(b,h)),\quad
+N(a,b,h)(-10+6r(a,b)+9r(b,h)).
+\]
+The three early orders have identical slot rules. If \(b=0\), \(M(a,h)\le2ah\); the first two ordinary terms in braces can lose only at \(p=3\), at most \(8h\) before multiplying by \(3q\le9\), leaving \(39h\) from \(37ph\) alone. If \(b>0\), \(q=p\) and the early terms together are at least \(h(48p^2-175p+352)\ge259h\). Set \(t=b+1\le5\). Using \(r(b,h)\ge t/14,\ r(a,b)\ge1-(t+1)/(2(a+2))\), and \(N\le(a+2)M(b,h)\), the two remaining groups together are at least
+\[
+3M(b,h)\,[9p-43+24t/7]\ \ge\ -3th(16-24t/7)_+\ \ge\ -56h .
+\]
+The whole net is therefore at least \(203h\). This uses the corrected real split, not a formula assigning the original \(j\) and an extra \(+2\) to both hypothetical halves. It leaves both first-gate lower bounds intact.
+
+Sharp actual models are \(H_A+(63,191,447,959,1983)\) for \(P_0\), with \(N=321,N(ba)=100\), centers \((U,V,T,Y,W)=(-27,-18,69,60,-99)\); and \(H_A+(23,159,447,959,1983)\) for \(P_+\), with \(N=825,N(ba)=273\), centers \((-147,-114,525,-360,21)\). The tails are true chains and both are width-four D9. These certify the bounds 9 and 57 without assigning a source key. The mixed-gate finite classes above stay separate and retain their own dependencies.
