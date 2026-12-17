@@ -1572,3 +1572,74 @@ A has exact width four: \(P,Q,z,w\) form an antichain, and \(x_1<Q,\ z<x_2<\cdot
 | B | \((8,7,5)\times2,\ (8,8,6)\times8,\ (8,9,7)\times18\) | \(305/7\) | \((2104,702)\) |
 
 Indeed, in each bottom word \(P\) has eight holes before \(x_6\), because both \(z,w\) precede \(x_6\). If \(j\) of those labels occur before \(x_1\), then \(Q\)'s lower endpoint is \(1+j\), giving \(n=9-j,\ k=7-j\). The histograms count the assignments of actual \(z,w\) chain holes, with both orders when the holes coincide. The four common moments are \((8,60/7,46/7,480/7)\). The original probabilities satisfy \(175/526<1/3<702/2104\). This is a counterexample to a criterion for **this one fixed comparison** based on those four moments alone, not to existence of a balanced pair. No native D9 key or proof grade changes.
+
+## 47. Two degree-nine pivots with three common chain points: fixed candidates and a strict quantitative margin
+
+Let \(P\parallel Q\) in a finite poset, each with at most nine true incomparable labels. No degree restriction is placed on any other label. Let
+\[
+ \mathcal C=\{x\notin\{P,Q\}: d<x\text{ for every }d\in D(P)\cup D(Q),\
+   x<u\text{ for every }u\in U(P)\cup U(Q)\},
+\]
+where the requirement on each empty side is vacuous and the two sides are imposed independently. Thus every common point is genuinely after *all* actual pivot predecessors and before *all* actual pivot successors; it is automatically incomparable to both pivots. Suppose \(\mathcal C\) contains an actual chain \(y_1<y_2<y_3\). There is a pair with probability in **\([101/300,199/300]\)** among the seven predetermined pairs
+\[
+ \{(P,Q)\}\cup\{(P,y_i),(Q,y_i):i=1,2,3\}.
+\]
+The proof requires no finite sign kernel; the example counts below calibrate the assumptions and the two-point boundary. It does not assert a new native D9 counted obligation.
+
+### Exact conditional counts with two true windows
+
+Fix each actual bottom word \(E\) of the induced poset after deleting the two pivots. Write \(I,J\) for the true legal hole intervals of \(P,Q\), \(m=|I|,\ n=|J|,\ k=|I\cap J|\), and \(M=\max(m,n)\). Each pivot uses one of its incomparable labels on the other pivot; along a fixed bottom word, successive possible slots pass incomparable labels only. Hence \(m,n\le9\). Since all three \(y_i\) occur within both windows, \(k\ge4\), and the numbers \(j_i\) of common holes preceding the three chain labels satisfy \(1\le j_1<j_2<j_3\le k-1\). If \(u,r\) are \(P\)'s left and right exclusive holes, then \(m=k+u+r\). These descriptions allow arbitrary true exterior labels between the marked chain labels.
+
+Let \(W=mn+k\) be the number of real restores; each common hole has the extra legal equal-hole order. Write \(T\) for the number with \(Q\prec P\), \(A\) for those with \(P\prec y_2\), and
+\[
+ G_E=\#(P\prec y_2)-\#(P\prec y_1)+\#(Q\prec y_3)-\#(Q\prec y_2).
+\]
+All \(P\) right-exclusive holes follow every legal \(Q\)-hole. Both pivots in the overlap yield another \(k(k+1)/2\) ordered choices for \(Q\prec P\). The left \(P\)-exclusive holes all precede \(y_2\), as do at least two overlap holes, with \(n+1\) restores of \(Q\) at each of these overlap slots. All holes between consecutive marked chain points belong to the overlap. Therefore
+\[
+ T\ge nr+\tfrac12 k(k+1),\qquad A\ge nu+2(n+1),\quad
+ G_E=(n+1)(j_2-j_1)+(m+1)(j_3-j_2)\le(M+1)(k-2).
+\]
+Consequently,
+\[
+\begin{aligned}
+ 3(T+A)-2W
+   &\ge n(m-k)+\tfrac32 k(k+1)+(6-2k)(n+1),\\
+ 3T+W-3G_E
+   &\ge M(\min(m,n)-k)+\tfrac32 k(k+1)+(6-2k)(M+1).
+\end{aligned}
+\]
+Both right-hand sides have the form \(g(k)+(2k-6)(9-v)+vx\), with \(g(k)=\tfrac32k(k+1)-10(2k-6)\), \(W=k(v+1)+vx\), \(v\le9,\ x\ge0\). Subtracting \(W/20\) leaves at least \(g(k)-k/2=(k-6)(3k-20)/2\ge0\) for the integers \(4,\ldots,9\). Thus both displayed original integer margins are at least \(W/20\) in each genuine bucket.
+
+### Original-weight aggregation and selection
+
+Put \(q=\Pr(Q\prec P)\), \(p_i=\Pr(P\prec y_i)\), \(s_i=\Pr(Q\prec y_i)\) in the complete original law. Summing the preceding integer inequalities and dividing by the total of \(W\), and applying the first one in the dual with the pivot names exchanged, yields
+\[
+ q+p_2\ge 2/3+1/60,\qquad q+1-s_2\ge2/3+1/60,\qquad
+ (p_2-p_1)+(s_3-s_2)\le q+1/3-1/60 .
+\]
+There is no uniform averaging of conditional probabilities over bottom words. For the two outer candidates, the at-least-three overlap holes after \(y_1\) and before \(y_3\) give, conditionally,
+\[
+ \tfrac23-p_{1,E}\ge\frac{9-k}{3W},\qquad
+ s_{3,E}-\tfrac13\ge\frac{9-k}{3W}.
+\]
+Since \(T\ge k(k+1)/2\), we also have \(\tfrac12-q_E\le(mn-k^2)/(2W)\). If \(k\le8\), use \(mn-k^2\le17(9-k)\); if \(k=9\), then \(m=n=k=9\) and \(\tfrac12-q_E\le0\). Thus each of the two outer-candidate margins, averaged with the true restoration weights, is at least \((\tfrac12-q)/(51/2)\).
+
+Set \(\epsilon=1/300\). If \(q\) lies in the target interval use the pivot pair. For the lower branch \(q\le 1/3+\epsilon\), the outer margins just obtained exceed \(\epsilon\), hence \(p_1\le2/3-\epsilon\) and \(s_3\ge1/3+\epsilon\). The first two inequalities give \(p_2\ge1/3+1/60-\epsilon\) and \(s_2\le2/3-1/60+\epsilon\). If all four marked comparisons miss the target interval, necessarily \(p_1,s_2<1/3+\epsilon\) and \(p_2,s_3>2/3-\epsilon\), giving
+\[
+ (p_2-p_1)+(s_3-s_2)>2/3-4\epsilon .
+\]
+But the third inequality gives at most \(2/3+\epsilon-1/60=2/3-4\epsilon\), a contradiction. In the upper branch \(q\ge2/3-\epsilon\), exchange \(P,Q\) before the same argument. At either endpoint the pivot pair itself is an admissible answer. The labels are fixed across all bottom words; the result does not claim that any one prescribed marked comparison succeeds universally.
+
+### True width-five three-point calibration and width-four two-point boundary
+
+A true width-five D9 model for which the longest chain available in \(\mathcal C\) is exactly three uses nine core chain labels, \(P,Q\), and \(z,w\), with complete masks on \((x_1,\ldots,x_9,P,Q,z,w)\)
+\[
+ (0,1,3,7,6159,6175,6719,6783,6911,0,7,7,7).
+\]
+The chain-only windows of \(P,Q,z,w\) are \([0,6],[3,9],[3,4],[3,4]\) (count preceding chain labels). Here \(\mathcal C=\{x_4,x_5,x_6,z,w\}\), with \(x_4,z,w\) an actual antichain below \(x_5<x_6\). The complete original count is \(522\); the pivot reverse hits are 126; the \(P\)-versus-\((x_4,x_5,x_6)\) hits are \((282,402,462)\), and the \(Q\)-versus-chain hits are \((120,240,300)\). The marked comparison \(P,x_4\) works in the stronger interval.
+
+For a genuine two-point boundary, take the twelve-chain and \(P,Q,z\) with windows \([0,7],[5,12],[4,6]\). The complete masks on \((x_1,\ldots,x_{12},P,Q,z)\) are
+\[
+ (0,1,3,7,15,31,16447,20607,20735,20991,21503,22527,0,31,15).
+\]
+Then \(\mathcal C=\{x_6<x_7\}\), since \(z\) does not wait for \(x_5\). The model has width four and degree nine. The three bottom orders of \(z\) give \((m,n,k)=(9,8,3),(9,9,4),(9,9,4)\), with 75, 85, 85 actual restores. Summing yields \(N=245\), with hits \(26\) for \(Q\prec P\), \((177,216)\) for \(P\prec x_6,x_7\), and \((40,80)\) for \(Q\prec x_6,x_7\). All five fixed pivot-and-boundary pairs miss the ordinary \([1/3,2/3]\) interval. This is a counterexample to replacing the three chain points by just two for this candidate list, not a counterexample to the existence of a balanced pair elsewhere. Both models, their antichain widths, complete masks, and original counts were independently reconstructed by ideals.
