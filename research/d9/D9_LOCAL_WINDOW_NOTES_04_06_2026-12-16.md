@@ -1928,3 +1928,48 @@ give true width four and maximum degree nine. Only changing the second mask from
  (7440,1818,5288,2970,4122,6750).
 \]
 The early-\(h\) group \(h<x_1\) (\(\kappa=2\)) has \((2368,530,1676,878,1262,2138)\) in both models. In width four the \(x_1<h\) group (\(\kappa=1\)) has \((2536,644,1806,1046,1430,2306)\); in width five this latter group has exactly twice each count. Equivalently, the true per-\(h\)-hole completion weights on the seven-chain are \(2368,2536\) and \(2368,2536,2536\), not equal. An independent full original-word recurrence verifies masks, widths, degrees and counts. These are mechanism controls only; no native catalogue key or grade changes.
+
+#### A true intervening point below the second mark
+
+Here is the same mechanism on a strictly weaker **geometric** hypothesis, on the common D9 scope of the preceding one-exception result. There is no bound on the number of retained points and no requirement that all but one fall after the entire anchor block. Let \(S\) be the true induced poset after deleting \(P,Q,d,g\), retaining all strict relations between its points. Keep \(d<Q,g\) as the only nontrivial relations among the four, and set
+\[
+ D(P)=D(d)=D(g)\setminus\{d\}=A,\qquad B=D(Q)\setminus\{d\}=A\sqcup K,\qquad B\ne\varnothing.
+\]
+In particular \(A,B\) are actual lower ideals of \(S\). Keep \(U(d)\setminus\{Q,g\}\subseteq U(P)\) (hence \(U(Q),U(g)\subseteq U(P)\)), and assume \(P,Q,g\) each have degree at most nine. Let \(Y=(y_1<y_2<y_3)\) lie in \(S\), each truly incomparable with \(P\), strictly after \(A\) and strictly before \(U(P)\). The two additional requirements are
+\[
+ \max_S B\cap A=\varnothing,\qquad B\subseteq D_S(y_2)
+ \quad\hbox{and}\quad
+ \forall b\in\max_S B\ \exists z_b\in S:\ b<z_b<y_2.
+\]
+Here \(\max_S B\) means the maximal elements **of \(B\)** in the induced order. The intervening point is an actual retained label; the same one may serve several maxima. Neither \(A<K\) nor \(K<y_1\) is required. The preceding one-\(h\) hypotheses with the \(g\)-degree cap imply these new conditions, with \(z_b=y_1\) available; this does not absorb the earlier genuine one-anchor theorem with unbounded degree of \(g\).
+
+Then at least one of \((P,y_2),(Q,y_2),(Q,y_3)\) is in \([1/3+1/800,\,2/3-1/800]\) in the complete original law.
+
+**The two exact gaps in every true retained word.** Fix any extension \(E\) of \(S\), guaranteed to admit full completions since \(S\) is induced. Put \(a=\operatorname{rank}_E(\mathrm{last}\,A)\) (zero if \(A\) is empty), \(c=\operatorname{rank}_E(\mathrm{last}\,B)\), \(\kappa=c-a\), and \(j_i=\operatorname{rank}_E(y_i)-a\). The last \(B\)-point is a true maximum of \(B\), so the first displayed requirement gives \(\kappa\ge1\). Conversely, any maximum of \(B\) in \(A\) can be made the last \(B\)-point, by first extending the lower ideal \(B\) with that maximum last, giving \(\kappa=0\). The other requirements give \(j_2-\kappa\ge2\), because the selected true \(z_b\) lies between the actual last \(B\)-point \(b\) and \(y_2\). Conversely if any point of \(B\) is not truly below \(y_2\), some true retained word puts \(y_2\) no later than that point. If \(B\) is below \(y_2\) but one maximal \(b\) has no intermediate point, \(D_S(y_2)\setminus\{b\}\) is a true lower ideal; order it first, then \(b,y_2\) adjacently, giving gap one. This proves the two wordwise conditions exactly, not just on a sampling of outer orders.
+
+The first holes for \(P,d,g\) (prior to enforcing \(d<g\)) and the virtual \(Q\) window all start just after \(A\). Imposing \(B\) on \(Q\) therefore removes *exactly* its first \(\kappa\) holes. Any extra retained points can move where the real deadlines lie, but the true successor containment keeps their cutoffs for \(Q,d,g\) from falling into \(P\)'s common window. In particular, an extra real predecessor of \(g\) outside the stipulated \(A\sqcup\{d\}\) is not allowed; it would add a different release parameter. The preceding five-cell formulas and the deleted-\(Q\) count \(F_\kappa\) apply unchanged. All three marks fall within the \(P\) window, with \(j_2\ge\kappa+2\) and \(j_2+2\le m\le7\). The last inequality is the actual degree budget: \(P\) is incomparable with \(Q,d,g\) and with all \(m-1\) retained labels splitting its real window. Thus \(\kappa\in\{1,2,3\}\) even with many retained labels. Labels which actually interleave in that interval use the same budget, not additional hypothetical holes.
+
+**A single affine inequality.** The existing calculations for each effective \(\kappa\) give \(p_2\ge12/35,\ s_2\le25/42,\ G=1-(p_2+s_3-s_2)\ge1/245\). We also have, now on *all three* effective counts,
+\[
+    s_3-\frac9{10}p_2\ \ge\ -\frac{7237}{27610}
+             =-\frac4{15}+\frac{377}{82830}.
+\]
+For counts two and three this is precisely the preceding common line. For count one, take the minimum allowed \(j_3=j_2+1\) in the third-mark numerator, and enlarge the right \(Q,d\) lengths to \(t=9-m,\ w=r\); these changes enlarge only the denominator by adding right-\(Q\) words. With \(r\in[0,8-m]\), the surviving third-mark numerator is positive affine in \(r\), and the surviving denominator is convex. Indeed the extra \(V/m\) for each successive \(g\)-right index \(v\) increases by \((t+1)v-v(v-1)/2\), which is increasing on that range; the deletion counts and other weights are affine. The ratio is therefore bounded below by the smaller endpoint ratio. Here are the explicit \((N(Q\prec y_3),N)\) endpoints at those enlarged lengths (using \(R_{00}=(m+3)(m+1)\), \(R_{01}=(m+2)r\) for the deleted hits and total):
+\[
+\begin{array}{c|cc}
+ (m,j_2)&r=0&r=8-m\\ \hline
+ (5,3)&(352,932)&(541,1806)\\
+ (6,3)&(477,1449)&(621,2171)\\
+ (6,4)&(702,1449)&(926,2171)\\
+ (7,3)&(620,2104)&(701,2536)\\
+ (7,4)&(920,2104)&(1046,2536)\\
+ (7,5)&(1250,2104)&(1430,2536)
+\end{array}
+\]
+Subtracting \(9j_2/(10m)\) from each lower ratio gives more than \(-1/4\), which suffices because the true \(p_2\le j_2/m\). This uses fixed elementary endpoints, not a scan over retained orders. Mix the linear inequalities with the true surviving weights of the words. If \(p_2>2/3-1/800\), the affine margin \(377/82830>19/8000\) gives \(s_3>1/3+1/800\). If neither \(Q\)-pair worked, \(s_2<1/3+1/800\) and \(s_3>2/3-1/800\) would force \(G<3/800<1/245\). Otherwise, when \(p_2\le2/3-1/800\), the low bound already selects \(P/y_2\).
+
+**Strict geometric widening and two different failure modes.** The full-mask roster \((k,z,y_1,y_2,y_3,t,u,P,Q,d,g)\) with \((0,5,0,7,15,159,1727,0,513,0,512)\) gives true width four, maximum degree eight. Only changing the second mask \(5\to1\) gives true width five and still degree eight. In both \(k\parallel y_1\) and \(k<z<y_2\). In the coordinate order \((N,N(Q\prec P),N(P\prec y_2),N(Q\prec y_2),N(Q\prec y_3),N(d\prec y_2))\) the original counts are \((3037,675,2003,965,1495,2629)\) and \((4622,1055,3054,1514,2309,4010)\). The actual \(y_1\prec k\) part is \((1452,295,952,416,681,1248)\) in both; the old condition \(K<y_1\) would discard it.
+- **Dropping the intervening point can break the affine line without breaking the candidate table.** Use roster \((k_1,k_2,y_1,y_2,y_3,v_1,v_2,v_3,v_4,P,Q,d,g)\) and full masks \((0,1,0,7,15,543,575,6783,6911,0,2051,0,2048)\), true width four D9. The maximal \(k_2\) has no \(z\) between it and \(y_2\), though \(B<y_2\) and \(\kappa\le3\) in every retained word. The two words with \(y_1\prec k_2\) have \(\kappa=3,j_2=4\) and counts \((2082,227,1354,262,567,1642)\) each, giving \(s_3-(9/10)p_2=-543/1735\), below the claimed line. The other word adds \((2292,335,1510,472,777,1852)\), for full counts \((6456,789,4218,996,1911,5136)\), with the line still failing. Yet \(P/y_2=703/1076\) already lies in the tight interval.
+- **The same missing condition can break all three specified pairs.** Use roster \((k_1,k_2,k_3,y_1,y_2,y_3,v_1,v_2,v_3,v_4,P,Q,d,g)\) and full masks \((0,1,3,0,15,31,1087,13439,13567,13823,0,4103,0,4096)\), true width four D9. The final anchor \(k_3\) has no retained point between it and \(y_2\). The one effective \(\kappa=3\) word gives \((2761,395,1943,641,1025,2431)\); the other three \(\kappa=4\) words give \((2465,259,1715,345,729,2135)\) each. In the full law the three specified probabilities are \((7088,1676,3212)/10156\) (high/low/low), all outside even \([1/3,2/3]\). The different true pair \((y_1,k_2)\) is balanced with \(4930/10156\). This rules out only the candidate table without its intermediate-point condition, not the conjecture.
+
+The full masks, word groups and original counts were independently reproduced. This is a generalization inside this mechanism, not a newly accepted native D9 key or an unrestricted result.
