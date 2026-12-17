@@ -82,7 +82,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 ## M2｜按真实重数恢复删去的实名点
 
 - [D135 单阻断的纸笔替代](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c499124b82ef52996f05badc6b11efa0b4d33593/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L3114-L3143)：裸 135 须合计同一删去 h 的真实外词下的两处插位。仅机制结果，不计原目录键。
-- [两点真孔的四矩选对与边界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/885a4fff8babadbec0594852762eae7ce6869a82/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1505-L1549)：异放行共享截止的四矩准则，与异截止下首矩不足的反例分开。仅机制结果，不计原目录键。
+- [两点真孔：四矩选对与交孔二阶矩](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d99e44d25eb8a1bab9742acb267d3bcc68c59e09/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1505-L1574)：共享截止的四矩准则、异截止的首矩反例，以及同向非嵌套真窗的交孔二阶矩对照。仅机制结果，不计原目录键。
 
 **固定余序才有截止向量。** 设真实余序有 $m$ 枚点，把插位编号为此前已有几枚余点的 $0,\ldots,m$。每枚待回插实名的上界是它第一个实际余序后继的位次减一；没有后继则为 $m$。向量保留这些同时来自同一余序的上界。若有真实余序前驱，下界是最后一个此类前驱的位次；没有则为 0。待回插标签间的真实偏序和同隙的合法实名顺序仍须保留。例：两条独立二点链 $u<x,\ v<y$，固定余序 $xy$ 或 $yx$，截止向量分别是 $(0,1)$、$(1,0)$；把两坐标的可能值各自列完再相乘，却会捏出 $(0,0)$、$(1,1)$。
 
