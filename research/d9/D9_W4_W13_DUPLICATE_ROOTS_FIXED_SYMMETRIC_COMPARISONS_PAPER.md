@@ -395,3 +395,73 @@ Append these thirteen **complete** masks to the actual seven-head:
 The extension is transitive, has true width five and maximum incomparability degree nine. Its three minimal witnesses are raw labels 7, 8 and 11, all actual 47, each with five true outer successors and \(q_X=7\). Using the reference \(\texttt{0123546}\) followed by increasing raw labels would break the tie toward label 7. Exact complete original counts are \(Z=3275915,\ N(ba)=1078544,\ N(cR)=1167042,\ N(Fc)=1186625\); thus \(\delta(ba)=-40283,\ J=509171\). For labels \(7,8,11\), the respective numbers \(N(XF)\) are \(863772,1406453,1520786\), and \(4J+3\delta(XF)\) is \(-17113,4867016,5896013\). Over the 6372 real exterior words, the actual \(P_X\) values are \(215250,718640,600600\); the exterior-weight selector chooses 8. This defeats minimum \(q_X\) with the specified reference tie break; it neither rules out every possible static refinement nor denies a balanced pair in the true poset. It is distinct from the preceding no-witness score obstruction.
 
 This section records three structured-finite mathematical mechanisms only. No native key, current grade, change in either width denominator, or old check retirement is inferred.
+
+## Bare D7: a static three-coordinate exterior selector
+
+Use the preceding real seven-head \(H=(a,b,u,v,c,R,F)\), complete masks \((0,0,1,1,2,7,7)\), genuine D9, and width at most five. Let \(O=P\setminus H\); all its points really follow \(R\). Use \(M=\{e\in O:c\nless e,\ F\nless e\}\) and \(\mathcal X=\min M\). Here \(\mathcal X\ne\varnothing\) and **all** its full masks are 47; a 39 witness may instead use the preceding result. For \(X\in\mathcal X\), let \(n_k(X)\) count its actual exterior successors \(Y\) with \(|D(Y)\cap O|=k\). Write \(d_X=\min\{k:n_k(X)>0\}\), or \(+\infty\) if there is none. Keep \(J=\delta(cR)+\delta(Fc)\), and put \(P_X=4J+3\delta(XF)\).
+
+* A designated \(X\) with \(d_X=1\) has \(P_X>0\), without a strict-minority hypothesis.
+* Designating \(X\) merely because \(d_X=2\) is not sufficient, even under whole-poset strict \(b\)-minority.
+* Under whole-poset \(\delta(ba)<0\), choose **once for the full poset** any lexicographic maximizer of \((n_1,n_2,n_3)\) on \(\mathcal X\). Its \(P_X>0\). The rule reads no number of exterior orders, no completion weights and no conditional comparisons. The proof still uses a finite joint-recovery certificate; it is not the exterior-order weight selector above. As before, native use would require the selected real \(X\) in the relevant original reference and each scored direction to be a valid inverse.
+
+### Single-witness recovery
+
+The preceding bare suffix table defines \(p(C,V,L,q)\) and \(b(C,V,L,q)\) by summing \(P_X\) and \(\delta(ba)\) over all real insertions of the selected 47 witness in a fixed outer word with \(X\) deleted. Here \(C,V,L\) are the actual cutoffs of \(c,v,F\), \(q\) is the final legal slot of \(X\), and we use the effective \(V=\min(V,q)\). Define
+\[
+ T(h,i,\epsilon)=\begin{cases}\min(h,i)&\epsilon=1,\\ h+[i\le h]&\epsilon=0.\end{cases}
+\]
+This is the exact cutoff after a new exterior point is inserted after \(i\) exterior labels, with \(\epsilon=1\) meaning it really follows the relevant mark. The \(c,F\) cutoffs satisfy \(C\le3,L\le5\), \(q\le7\), \(V\le\min(4,q)\), and \(CL>0\Rightarrow V=0\): the first remaining exterior point then belongs to \(M\) and really waits for \(v\), since it lies at or above a minimal 47 of the original \(M\). Applying the suffix table, the \(p\)-minima for \(q=0,\ldots,7\) are \(480,612,744,876,780,434,-570,-2021\). Negative groups require \(q\ge6,C\ge1,L\ge2,V=0\); at \(C=1\), the last two minima improve to \(-74,-650\).
+
+For \(d_X=1\), fix such a \(Y\) globally and a true outer word with \(X,Y\) removed. Restore \(Y\) after \(i\) exterior labels, so its true placements are an initial segment with \(i\le9\), and leave \(X\) to the single-witness recovery with \(q_i=\min(i,h_X)\). Same-hole order is \(X,Y\) only. If any term owes, the real initial segment includes \(i=0,\ldots,5\) with \(q_i=i\), since \(h_X\ge6\). For base \(C\ge2,L\ge3\) their lower bounds are \(480,1175,2052,1970,1202,434\), sum 7313; possible later debt is at most \(570+3\cdot2021=6633\). In the other potentially negative bases, the later debt is confined to the \(C_i=1\) terms, at most \(74+3\cdot650\); the five nonzero early slots already supply at least \(1175+1097+1019+780+434=4505\). These bounds are the same short recovery formula with \(T\) for \(Y\)'s actual head waits; each actual base its own payer. All sums are strict.
+
+For the countercontrol, append the complete masks \((47,47,511,47,1071,3135,7231,15487,31871,65023,130559)\) to \(H\). With zero-based exterior labels \(X=7,Z=8,Y=9\), \(D(Y)\cap O=\{X,Z\}\), \(d_X=2,q_X=7\). The complete original counts \((N,N_{ba},N_{cR},N_{Fc},N_{XF})=(179892,58864,61680,57326,60123)\) give \(P_X=-9633,\delta(ba)=-3300\). Append also mask 261631, which waits for every preceding point except \(Y\); the counts become \((215408,70524,74120,68226,70968)\), yielding \(P_X=-22624,\delta(ba)=-3836\). Both are true width-five D9 posets. The second predecessor of \(Y\) and its real later cutoff are not replaceable by the first-case recovery. Neither model refutes a selector that uses the full static three-coordinate data.
+
+### No short successor, or a two-predecessor successor
+
+The antichain \(\{c,F\}\cup\mathcal X\) has size at most five, so at most three witnesses exist. Let \(X\) be the global maximizer. If \(n_1(X)>0\), use the first result. Otherwise \(n_1=0\) for all witnesses. If \(q_X\le5\), every single-witness group is strict directly.
+
+If \(n_2(X)=0\), it too vanishes for every witness. Use \(p^+=p+7b\), paid by strict minority only in the **complete** original law. Its \(q=0,\ldots,5\) minima are \(543,759,975,1173,1041,279\). For a negative group, \(q=6,7\) and \(C,L\ge2\). The first two points of the base word are therefore the other two minimum witnesses: both in \(M\), with no \(X\) as predecessor among the first \(q\), and a dependence would be a one-predecessor successor. Its third point cannot be in \(M\) (that would add a fourth witness or a one- or two-predecessor successor), and cannot depend on either of the first two. Move this true exterior-minimal point to the start. The negative patterns actually have \(C=2,L=2,\ldots,5\). After the move \(C'=0\), and \(L'=0\) if the point waits for both marks, otherwise \(L'=L\); also \(V'\le1\), \(q'=q\). The suffix function gives negative-group lower bounds \(-675,-1812\) at \(q=6,7\), and donor lower bounds \(1839,2055\) if both waits, \(2079,2109\) otherwise. The reverse moves the same first point back to third place and is unique. Thus \(P_X+7\delta(ba)>0\) and strict original minority gives the claim.
+
+Otherwise \(n_2(X)>0\). Choose one two-predecessor successor \(Y\) of \(X\) **once**, and let \(D(Y)\cap O=\{X,Z\}\). Since no witness has a single-predecessor successor, \(Z\) is exterior-minimal and incomparable with \(X\). On a fixed real exterior word with \(X,Z,Y\) deleted, write \(C,V,L,x,z,\ell\) for the genuine respective cutoffs of \(c,v,F,X,Z,Y\). Let \((\alpha,\beta,\gamma)=([c<Z],[F<Z],[v<Z])\), \((\alpha',\beta')=([c<Y],[F<Y])\). Restore \(Z\) after \(i\), \(Y\) after \(j\) of the base letters, with \(i\le j\); their actual relative order is \(Z<Y\), so \(Y\) uses slot \(j+1\) in the word already containing \(Z\). The exact group score is
+\[
+ \Phi=\sum_{j=0}^{\ell}\sum_{i=0}^{\min(z,j)}
+ p\bigl(T(T(C,i,\alpha),j+1,\alpha'),\
+       \min(q_{ij},T(V,i,\gamma)),\
+       T(T(L,i,\beta),j+1,\beta'),q_{ij}\bigr),\qquad
+ q_{ij}=\min(j+1,x+[i\le x]).
+\]
+Both \(X,Z\) orders when they share a physical hole occur via distinct \(X\) insertions. This counts each actual outer word exactly once. If \(x\le4\) or \(\ell\le4\), all terms are strict by the single-witness bounds. When \(CL=0\) only \(i=0\) can owe; its risky late terms have \(C_{ij}=1\), debt at most \(74+4\cdot650\) against at least 4505 in the first five nonzero terms of that same \(i=0\) line. This again leaves the other actual terms intact.
+
+For the remaining certificate use \(V=0\) and the following inclusive bounds, with all five flags binary:
+\[
+ \alpha\le\alpha',\quad\beta\le\beta',\quad
+ (\alpha,\beta)=(0,0)\Rightarrow\gamma=1,\quad
+ 1\le C\le1+\alpha+\alpha',\ 1\le L\le3+\beta+\beta',\quad
+ x\in\{5,6\},\ 5\le\ell\le7+\alpha'+\beta',\
+ 0\le z\le5+\alpha+\beta+\gamma,\ x,z\le\ell.
+\]
+Additionally \(\alpha=1\Rightarrow C\le z\) and \(\beta=1\Rightarrow L\le z\). These are true bounds on the actual head and removed exterior incomparables, not independent arbitrary new point restrictions. The resulting \(\Phi\) table, independently recomputed from the preceding bare suffix table:
+\[
+\begin{array}{c|c|r|r|r}
+x&\alpha\beta&\#&\min&\#\text{ negative}\\\hline
+5&00&602&4621&0\\
+5&01&570&16096&0\\
+5&10&972&10795&0\\
+5&11&650&10357&0\\
+6&00&476&-22624&14\\
+6&01&480&19601&0\\
+6&10&804&-140&1\\
+6&11&568&-3747&8
+\end{array}
+\]
+All 23 negative patterns have \(x=6,\alpha'=\beta'=1\). Ten (flags \(00\), \(C=2,L=3,4,z\ge3\)) are impossible: \(Z\) and the first two base points also lie in \(M\), the base pair has no deleted predecessors (by the actual cutoffs), and dependence of the second on the first would violate \(n_1=0\). Thus there would be four minimum witnesses. The 13 possible patterns have \(\ell=9\) and either (A) \(Z\in M,C=1,L=3,z=1,4,5,6\), debt at most 5889 and only 1037 when \(z=1\); or (B) \(Z\notin M,C=2,L=3,4,5,z\ge6\), debt at most 3747.
+
+### Disjoint payments with true late releases
+
+If the first six base labels include a true exterior-minimal point outside \(M\), move the first such point to the start. This leaves \(x=6\), clears at least one of \(C,L\), and has at most five inverse positions since the old first letter was in \(M\). The same joint sum gives donor totals at least \(19412,29968,38874\) in (A) \(z=1\), (A) \(z\ge4\), and (B), respectively. Their new \(z'\)'s are 2, at least 4, and at least 6, respectively, with (B) also identified by \(Z\notin M\); hence distinct classes spend different donors. These totals strictly exceed \(5\cdot1037,5\cdot5889,5\cdot3747\).
+
+Otherwise in (A) the first base point is a witness, and the second waits for \(c\) and has to wait for both \(Z\) and this first witness (it is not exterior-minimal and cannot give a one-predecessor successor). This forces \(z=1\) and gives \(Z\) two two-predecessor successors. In (B), the first two base points are witnesses, the third waits for \(c\) and both of them, and the fourth waits for both or is above the third. Each of the two witnesses therefore has at least two two-predecessor successors or one two- and one three-predecessor successor. In either case lexicographic maximality gives \(X\) another successor \(Y'\ne Y\) with at most three true exterior predecessors.
+
+Fix a minimal such \(Y'\) **once in the full poset**, not once per bad group. If it waits for \(Y\), all three exterior predecessors are \(X,Z,Y\), already removed. Otherwise its undeleted true predecessors can only be among the first one or two base labels: the seven incomparables of \(X\) in \(O\) have already been exhausted by \(Z\) and the first six base labels; any nonminimal predecessor among the latter would itself bring too many predecessors for the three-predecessor budget. Thus the following two earlier insertions are real: move \(Y'\) after exactly three, or exactly four, base letters. The new \(X\) cutoffs \(x'=3,4\) distinguish the two donors and separate them from all preceding \(x=6\) donors. In the joint formula it suffices to take \(0\le j\le x'\); other terms have \(q_{ij}\le5\) and are positive. The two lower totals by \(\alpha\beta=00,10,11\) are respectively \((12631,13767),(17725,22813),(10409,14138)\). Each donor can be reversed only by returning that **same named** \(Y'\) to positions 7 through 12 of the original base word: at least 7 because \(x=6\), at most 12 because it has at most two remaining predecessors and nine incomparables. Thus each donor has at most six preimages. In (A) the remaining debt is at most 1037; in (B) even the common lower sum \(10409+13767>6\cdot3747\) suffices. This pays the negative groups without conditioning the strict-minority input or changing the selected comparison.
+
+Only the mechanism is recorded. The 5,122 joint recovery groups, including the signed finite distinctions above, remain part of the proof; no original key or grade, index entry, live width count or old dependency is changed.
