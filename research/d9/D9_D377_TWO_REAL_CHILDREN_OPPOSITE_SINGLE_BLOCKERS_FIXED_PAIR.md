@@ -972,3 +972,68 @@ With fixed priority \(xy,Ws,ys\), the first three accepted blocks have respectiv
 In this last shape use the following true head projection condition: there is a common point \(e\) with \(B_1<e\) and \(s\nless e\). If no such \(e\) exists, choose \(Ws\): both negative \(sW\) vectors require just such a first common point. If it exists, choose \(xy\). The head uses eight of \(s\)'s incomparable places, so \(e\) is the unique common point missing \(s\) and is common-minimal. Fix this actual \(e\) for the whole poset. For a negative \(yx\) word \(h_s=0\), so \(e\) was not first. Move it into the first common position, keeping the same deleted \(e\)-word; now \(h_s=1,h_{B_1}=0\). The 195 receiver inputs give independent minima \((49153,77812)\) in the two child directions. Because \(e\parallel s,A_1,A_3\), at most six additional common incomparables can be crossed, giving **at most six negative preimages** (the first position is not a negative original word). Thus the donor has excess at least \(49153-6\cdot2411=34687>0\). The donor is used once per deleted exterior word. No strict minority is distributed among fibers.
 
 The same exceptional head followed by common chain \((4095,20479,53247,118783)\) gives scores \((-2411,166069,-3458)\) for \(yx,sW,ys\), so only \(Ws\) balances. With common chain \((12735,29183,61951,129023)\) the scores are \((334570,-3353,313294)\), so \(Ws\) fails. These are the same fourteen-head with **different** common-point head projections, not a counterexample to the static rule reading those projections. The true three-pair disjunction and the projection-based selector are established by this structured finite certificate and its one actual cross-order payment. The existing \(rv\) outlet and all catalogue, grade and index records remain unchanged.
+
+## Three-versus-two through five: a two-pair existence proof without the static grid
+
+Keep the complete nine-point ideal \(H=(a,b,u,v,W,r,s,x,y)\) with masks \((0,0,1,1,3,7,7,39,39)\). Every exterior point truly waits for \(v\) and at least one of \(x,y\). Partition the actual exterior into \(A=U(x)\setminus U(y)\), \(B=U(y)\setminus U(x)\), \(C=U(x)\cap U(y)\). In true D9, for \(|A|=3\) and \(2\le |B|\le5\), at least one of \(\{W,s\},\{y,s\}\) is **strictly** balanced. No width bound or \(ba\)-minority assumption is used. More precisely, on each complete actual common order \(E\) the unnormalized centered counts satisfy
+\[
+\delta_E(Ws)>0,\qquad \delta_E(sy)>0,\qquad
+\delta_E(sW)+\delta_E(ys)>0.
+\]
+Sum these three inequalities on the original law to obtain the disjunction; the argument does not select a pair from the head alone, nor require the same individual positive direction in all fibers. The prior projected-support selector and its \(4{,}711{,}191\)-input finite certificate are separate and unchanged.
+
+### The same actual two-hole recovery
+
+Fix \(E\) and the true internal orders of \(A,B\); the two private sides have no cross relations. Cut just before the first common point, with early private lengths \(k,j\); if \(C=\varnothing\), a unique new top may serve as sentinel with unchanged original counts. Fix the full late interleaving; delete just \(W,s\). Both children are before the cut. After \(r\), before restoring \(v\), the early portion interleaves \(x A_1\cdots A_k\) and \(y B_1\cdots B_j\). Let \(h\) be the number of children before the first private point (\(h=2\) when the early private part is empty), and \(\ell\) the one-based position of \(y\) in this interleaving. The true initial allowed lengths \(d,e\) after \(r\) before restoring \(v\) count the places that \(W,s\) can cross, including actual permissible late private/common points when used. Thus \(h\le d\le5,\ h\le e\le6\): \(W,s\) have already used six and five incomparabilities inside \(H\), respectively, and each can cross at most the two other initial children in addition to its remaining exterior budget.
+
+If \(v\prec r\), the initial orders are \(abuv,abvu,aubv,auvb,avub,avbu,bauv,bavu\). Otherwise use \(abu,aub,bau\) and insert \(v\) after \(i\) of the \(h\) initial children, \(0\le i\le h\), before any actual exterior. For each prefix take \(n,m\) as its counts of allowed \(W,s\) gaps before \(r\); in the latter case add one to each for the gap split by \(v\). Put
+\[
+ t=n-m,\quad U=n+d+1,\quad V=m+e+1,\quad b_0=\min(V,m+\ell-\varepsilon),
+ \qquad \varepsilon=0\text{ for early }v,\quad \varepsilon=[i\ge\ell]\text{ otherwise}.
+\]
+With \(T(w)=w(w+1)/2\), true recovery has
+\[
+ Z_0=UV+\min(V,U-t),\quad N_0(Ws)=tV+T(V)-T((e-d)_+),\quad
+ N_0(sy)=b_0U+\min(b_0,U-t).
+\]
+The extra terms count the second allowed order on a common physical hole, not an independent choice from two lists of refined holes. In particular the all-late count for common initial lengths \(p,q\) is \(pq+\min(p,q)\). Use \(3N_0(Ws)-Z_0,\ 3N_0(sy)-Z_0,\ J_0=4Z_0-3N_0(Ws)-3N_0(sy)\), summing over the actual prefixes and \(v\)-placements.
+
+**First direction.** The \(Ws\) score is nondecreasing in \(e\); at \(e=h\), increasing \(d\) only adds misses. At \(d=5,e=h\) the two prefix sums are \(-6,110\) for \(h=1,2\). Hold the early private interleaving with both children deleted. The two orders with both children first pay all at most five \(h=1\) insertions (one per point of its first single-side run). This leaves at least \(220-30=190\) even in the longest run.
+
+**Joint direction.** If either \(W\) or \(s\) is late, \([s<W]+[y<s]\ge1\) in the actual word. Keep only the two-early part. Let \(\alpha,\beta\) be the number of early privates before the first true \(W,s\)-successor respectively (take the entire early length if missing, with the physical end as cap). The budgets give \(0\le\alpha\le3,\ 0\le\beta\le4\). For the two child-first orders the lengths are \(\alpha+2,\beta+2\); for the second child placed after private \(i\) they are \(\alpha+1+[i\le\alpha],\beta+1+[i\le\beta]\). For a \(B\)-first private word every one-child-first group contributes at least 81 and the two child-first groups at least 470 together.
+
+For an \(A\)-first word of first run \(m_0\le3\), lowering \(\alpha\) to zero gives a lower bound on the **joint** sum of those restorations. For a new \(W\)-hole the single-prefix difference is \(4(V+[d<e])-3(e-d)_+-3(b_0+[m+d+1<b_0])\). It is nonnegative if the new \(W\) is after \(y\). The two child-first restorations add at least one per corresponding \(s\)-position. In the remaining orders a new \(W\) before \(y\) has at least four \(s\)-positions on its favorable side (including the favorable same-hole order), at most two strictly after it but before \(y\), and at most one unfavorable same-hole order. A shortage is at most two per prefix and can occur only at the first added hole of a run of length three; the two child-first contributions pay it in the same fixed actual prefix. At \(\alpha=0\) the joint sum is bounded by
+\[
+470-198m_0+(186-124m_0)\beta-124\min(m_0,\beta)
+      +186\sum_{i=1}^{m_0}(\beta-i+1)_+.
+\]
+The four minima for \(m_0=0,1,2,3\) are \(470,272,74,-248\). A possible debt therefore requires all three \(A\)'s early. If any \(B\) is early, use the four starts \(B,AB,AAB,AAAB\) once each; they give \(551+272+74-248=649\), all other starts nonnegative. Fixing the late common order, the true numbers \(N_j\) of late \(B\)-restorations obey \(N_0\le3N_1,\ N_1\le5N_2\). Each \(B\) has at most five common late holes, having already missed \(x\) and all three \(A\)'s. For the first inequality remove its first late point; the earliest remaining hole has mean at most 3, as the suffix's multiplicity versus this hole is nonincreasing and all hole bounds are initial segments. Hence the possibly negative block is bounded below by \(-248N_0+649N_1+649N_2\ge(174/5)N_1>0\) when \(N_1>0\). With \(N_1=0\), \(N_0=0\) and the all-early positive group exists.
+
+**Second direction.** Keep all the actual late gaps. With \(h=1,\ell=1\), minimize in \(d\) at \(1,5,\min(e,5)\); for the two \(h=2\) orders paired the endpoints are \(2,5,\min(e,5)\). This follows from the concavity up to \(d=e\) (the hit-cap hinge can only decrease slope there) and affinity beyond it. For \(e=1,\ldots,6\) the first lower row is \(279,217,155,78,-45,-163\); the child-first paired row is \(-,910,724,538,352,76\). With \(h=1,\ell\ge3\), the lower bounds are 434 at \(\ell=3\) and 558 thereafter: if \(s\) is sealed before \(y\) it always hits; otherwise the \(W\)-hole increment is nonnegative, so use \(d=1\).
+
+For fixed \((k,j)\) count the positions of the second child in the true private interleaving. The preceding four classes give
+\[
+L_k=76\binom{k+j}{k}-163\binom{k+j}{k+1}
+ +558\binom{k+j}{k-1}-124\binom{k+j-1}{k-1},
+\]
+with impossible binomials zero. For \(j\ge3\), let \(b_s\) be the number of \(B\)'s before their first actual \(s\)-successor, or the full length if none. If \(a_s\) is the analogous count for \(A\), \(a_s+b_s\le4\). Add respectively:
+- \(b_s\le2:\ 780\binom{k+j-3}{k}\) (first three \(B\)'s; child-first gain 462 and third late \(x\) gain 318);
+- \(b_s=3:\ 648\binom{k+j-2}{k-2}+517\binom{k+j-4}{k}\) (distinct starts of two \(A\)'s or four \(B\)'s; in the latter, 276 child-first and 241 at the fourth late \(x\));
+- \(b_s=4:\ 834\binom{k+j-1}{k-1}\) (each \(A\)-first start gives the child-first \(e=2\) gain).
+These gains use actual nested cutoffs in the named interleaving; no repeated restoration is added.
+
+Fix late \(B\)'s interleaved with the actual \(E\). The numbers \(M_k\) of ways to restore the \(3-k\) late \(A\)'s satisfy, with \(H_*=8-j\),
+\[
+ M_0\le(H_*+2)M_1/3,\qquad M_1\le(H_*+1)M_2/2,\qquad M_2\le H_*M_3.
+\]
+Indeed each such point already misses \(y\) and the \(j\) early \(B\)'s. The actual cutoff initial segments are nested after taking suffix minima. With both remaining late holes extended to \(H_*\), their minimum has mean \((H_*+2)/3\); shortening a suffix cap only reduces the mean of the first allowed hole. The one-point mean gives the next inequality, and the last is the direct hole bound. Put \(D=L_1+(H_*+2)\min(0,L_0)/3\). The sum is at least
+\[
+ M_2\big[L_2+(H_*+1)\min(0,D)/2+L_3/H_*\big].
+\]
+For \(j=1,2\) the brackets have floored lower bounds 1936 and 733. For \(j=3,4,5\), in order \(b_s\le2,=3,=4\), the three rows are \((3601,220,6560),(5431,3373,6773),(8288,3410,7945)\). The least exact bracket is \(1102/5=220.4\) at \(j=b_s=3\), with \((L_0,L_1,L_2,L_3)=(-413,-240,2072,8797)\). For \(j=0\) all \(L_k>0\). If \(M_2=0\) the first two layers are empty and \(L_3M_3=L_3>0\). All recoveries are of the original complete named words; no conditional uniformity is asserted when summing distinct outer parts.
+
+### Two whole-law controls and boundary of the claim
+
+After \(H\), use the common five private masks \((191,255,1279,319,4415)\) in the displayed order; append either true common chain \((13247,30719)\) or \((3583,19967,52735)\). Both closures have true width five and maximum incomparability degree nine. Their exact counts \((Z,N(ba),N(sW),N(ys))\) are \((113519,36650,37800,53005)\) and \((284212,91768,112560,94598)\). Thus \((\delta(ba),\delta(sW),\delta(ys))=(-3569,-119,45496)\) and \((-8908,53468,-418)\). The very same fourteen-head needs the other of the two pairs in these controls; a new common maximum in the first case equalizes cardinality without changing any count. The actual first common point has a different head support, so these controls do not contradict a rule reading the full projections.
+
+This analytic existence proof uses fixed short-prefix and eleven one-variable binomial endpoint calculations, not the earlier early-prefix scan or the static selector's finite grid. It is not an assertion that the older static implementation or any formal original-key dependency has been removed.
