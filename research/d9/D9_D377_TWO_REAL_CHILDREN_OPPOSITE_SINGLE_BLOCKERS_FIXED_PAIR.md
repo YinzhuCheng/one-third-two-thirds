@@ -2633,3 +2633,61 @@ Every deadline \(h_i\) counts only actual exterior incomparables in \(\sigma\), 
 The first two rows imply \(K_{\alpha,\sigma}(P^*)\le31(12T(d)-13)\) for \(k=1\); the next two give \(\le12(12T(d)-26)\) for \(k=2\). For \(k=3\) every saturated group is negative, contradicting the positive premise. For \(k=1,2\), the independence of \(d_\sigma\) from the left order implies from \(K(P^*)>0\) that \(\sum_\sigma(12T(d_\sigma)-13k)>0\). Therefore summing the lower bound on the difference over all real \(\sigma\) pays every possibly losing left order; all other orders already have nonnegative differences. For \(k=0\) no payment is needed. This proves \(K(P)\ge K(P^*)>0\) **under the positive premise**, for either width upper bound.
 
 **Boundary and positive control.** The two true tails \((247,247,247,367,4463,12655,4095)\) and \((215,215,215,367,4463,12655,4095)\) differ by removing the three \(F\)-waits. Their widths are \(4,5\), both D9, with whole scores \(-45540,-46188\). The second has \((Z,N(ba),N(ub),N(vu),N(Cv))=(499332,153084,160272,146520,223986)\). In each left order the three prefix-length differences are \(72,18,-234\) with respective multiplicities \(\binom{c+1}{2},c,1\) for \(c=0,1,2,3\). The six orders give \(-648\) in all, agreeing with the original count. This refutes exact minimization in the **width-at-most-five** domain only; it does not refute it at width at most four or the positive implication. For nonempty positive scope the width-four D9 tail \((255,767,1791,367,4463,12655,29183,61951,127487,258559,520703)\) has \((Z,N(ba),N(ub),N(vu),N(Cv))=(341775,99648,117093,112011,111085)\), giving \(K=1770\). The three left points have exterior degree eight, so all three shown \(v\)-waits are compulsory. The right up-set \(D=\varnothing\) is legal and minimizes the score since adding right \(C\)-waits can only increase \(w_i\); thus the positive threshold is genuine. These are fixed-score comparisons, not statements about all balanced pairs or new catalogue entries.
+
+## One genuine left point missing \(G\): when its support may be restored on the right
+
+Use the same true nine-head \(H=(a,b,u,v,C,F,G,p,q)\) with complete masks \((0,0,1,1,3,7,5,23,15)\) and the same \(K=5\delta(ub)+5\delta(vu)+2\delta(Cv)\). There is one private left point \(z\) above \(p\), now **\(z\parallel G\)**, \(m=3,4,5\) private right points \(R\) above \(q\), and common \(J\) above both. Fix the full labelled exterior order \(O=\{z\}\cup R\cup J\). All realizations under comparison are actual D9, with width upper bound four or five; no minority condition is used.
+
+### Recover the right price on the true original law
+
+For any actual \(P\), define \(P^+\) by making every point of \(R\cup J\) wait for \(G\), without making \(z\) wait for \(G\). Preserve every other original relation. This saturation is consistent and adds only genuine \(G\)-waits from the head to the exterior: the complement to the old \(G\) successor set is a true down-set of the exterior, and every point above a right/common point stays in \(R\cup J\). Hence original widths and degrees cannot increase. It does not impose \(F\)-saturation. The transferable condition is:
+
+> Every actual minimal point of \(J\) has an actual predecessor in \(R\). Under this condition \(K(P)\ge K(P^+)\), so a strictly positive saturated score is sufficient for the original score to be positive.
+
+Fix \(\sigma\in LE(R\cup J)\); let \(c\) count the real initial right run (or \(m\) when \(J=\varnothing\)), \(d\) the length before the first true \(z\)-successor (or \(|\sigma|\)), and \(h\) the length before the first true \(G\)-successor there (or \(|\sigma|\)). The hypothesis is exactly \(c\ge1\) for every such \(\sigma\), and \(d\ge c\). The interval to restore \(z\) is \(i=0,\ldots,d\). Its true \(G\)-cutoff on restoration in \(P\) is \(y_i=h+[i\le h]\), and the real first right run has length \(\min(i,c)\) when \(i>0\). In \(P^+\), \(h=0\). Since \(G\) misses six head labels and \(z\), \(h\le2\). Failing to distinguish \(c,d,h\), or dropping the true same-hole increment, changes the original law.
+
+For the transfer compare actual \(P\) to \(P^+\) at each \(i\), keeping the real \(F\)-cutoff \(x_i\) (which does not change) and actual \(C\)-cutoff. At \(i=0\), \(G\) has cutoff \(h+1\). Use the [23/15 two-minima restoration](https://github.com/YinzhuCheng/one-third-two-thirds/blob/16fcfa916760df7e7de3e453d16517bef6e2f08a/research/d9/D9_D377_TWO_REAL_CHILDREN_OPPOSITE_SINGLE_BLOCKERS_FIXED_PAIR.md#L2382-L2418) with \(\epsilon=[v<z]\):
+\[
+ A_\epsilon(x,y)=
+ S(x,y)+K_v(x+1+[x\ge1],\,y+2,\,2-\epsilon),\qquad
+ S(x,y)=-180+60X-48Y+36XY+30\min(X,Y)-6\max(X,Y)
+\]
+with \(X=x+2,Y=y+2\) in \(S\). For \(x=0,\ldots,4,\ y=1,2,3\), its two local differences from \(y=1\) are as follows. These are explicit shared restore expressions, not a scan over exterior orders.
+
+| \(x\) | \(\epsilon=0:\ y=2,3\) | \(\epsilon=1:\ y=2,3\) |
+|---:|---:|---:|
+|0| \(-51,-102\) | \(-18,-36\) |
+|1| \(-48,-96\) | \(30,60\) |
+|2| \(6,-15\) | \(114,186\) |
+|3| \(33,66\) | \(156,312\) |
+|4| \(60,120\) | \(198,396\) |
+
+Thus the loss at the left-first hole is at most \(51h\). For every positive hole, the two initial real orders gain at least \(18\) per added \(G\)-slot, by differencing \(S\). In the delayed-\(p\) contribution the \(Y\)-difference is minimized at \(X=1\): in \(K_C\) both \(M(X,Y)\) and the three-mark term \(L(\ell,X,Y)\) have nonnegative mixed differences in \(X,Y\), counting the real new slots in both windows, while the other \(Y\)-terms do not use \(X\). At \(X=1\) the postponed term is
+\[
+ \phi_\ell(Y)=39+21Y-12\ell-3\ell Y-3\min(\ell,Y),
+ \qquad \phi_\ell(Y+1)-\phi_\ell(Y)\ge3
+\]
+for the genuine \(\ell\le5\). All positive holes are therefore nonnegative in the comparison. When \(h=1,2\), use the first positive hole \(i=1\), available since \(d\ge1\), with its actual first right point (\(c\ge1\)). Its first delayed layer has \(\ell\le2\) and genuine \(Y\) grows from \(1\) to \(y_1+2\) (including the two slot splits). Combining this layer and the early orders gives at least \(18y_1+15(y_1+1)-3=33y_1+12\), hence \(78\) or \(111\). This pays \(51\) or \(102\) in the same \(\sigma\), leaving at least \(27\) or \(9\). At \(h=0\) there is no change. Sum over true \(\sigma\) with original counts to get the asserted monotonicity, without relying on a saturated \(F\)-model.
+
+### Minimum supports have coupled degree budgets
+
+For clarity, the alternative exact-support calculation uses the same three true deadlines. Write \(D=\{w\in R\cup J:G\nless w\}\), a true down-set with \(|D|\le2\); \(\eta(w)\) is its actual exterior incomparable degree in \(O\) (whether or not \(w\) lies in \(D\)). Set \(\epsilon=[\eta(z)=7]\). For a fixed permissible \(D\), require \(\eta(z)\le7\), \(\eta(r)+[r\in D]\le8\), \(\eta(j)+[j\in D]\le9\); the \(C\)-waiting upper set \(D_C\subseteq R\) must contain the upward closure of \(\{r:\eta(r)+[r\in D]=8\}\) and satisfy \(m-|D_C|\le4\). Thus \(D_C\) cannot be chosen independently of \(D\). The attaining head masks are \(183+8\epsilon\) for \(z\), \(367-64[r\in D]+16[r\in D_C]\) on \(R\), and \(511-64[j\in D]\) on \(J\); join these to every retained genuine exterior predecessor. The supports are monotone on the fixed exterior order by the two closure conditions. A new antichain involving \(G\) can contain only \(z\) and at most two more exterior points from \(D\); with \(z\) and another point, \(v,q\) are ruled out by that point, and without \(z\) at most \(p\) or \(C\) can join the right points (neither if a common point is present). If it has no \(G\), replace a newly incomparable \(v,z\) or \(C,r\) pair by \(q,z\) or \(p,r\), respectively, as in the previous sections. Thus the construction preserves width at most four or five.
+
+With this attained support, the \(F\) cutoff is zero. Indeed \(S\) and \(K_C\) are nondecreasing in the true \(F\)-length on every right or common first group; at left first each column of \(A_\epsilon(x,y)\) attains its minimum at \(x=0\) by the same five-by-three expressions. In an actual \(\sigma\), \(h\) is the initial run in \(D\). Put \(r\) equal to the number of right points before the first \(D_C\)-point, or \(m\) if none. Then the minimum for fixed \(D,D_C\) is the sum over original \(\sigma\) of
+\[
+ A_\epsilon(0,h+1)+\sum_{i=1}^{d}
+ \left(36+18y_i+\sum_{j=1}^{\min(i,c)}
+  \phi_{1+\min(j,r)}(y_i+1+[j\le y_i])\right),
+\]
+where \(A_0(0,h+1)=-348-51h,\ A_1(0,h+1)=-168-18h\). Setting the least forced \(v\)-wait for \(z\) takes the smaller \(A\), and increasing \(D_C\) increases this lower score. The minimum picks one legal pair \(D,D_C\) for the whole exterior order, not one per word. With \(|D|\le2\) its \(h=1,2\) differences require only the actual first-one/first-two indicators of membership in \(D\). In particular this support computation is separate from the transfer proof, which did not require fixing \(F\) to zero.
+
+### A true width-four stop: \(30\) drops to \(-24\)
+
+After the same nine-head use \((191,367,1407,1391,3455,1023)\) for \(P^+\), and change only the last entry to \(959\) for \(P\). Thus \(P^+\to P\) really deletes \(G<14\); \(z\parallel G\) remains. The independently counted originals have width four, D9 and strict \(b\) minority:
+
+| model | \(Z\) | \(N(ba)\) | \(N(ub)\) | \(N(vu)\) | \(N(Cv)\) | \(K\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \(P^+\) | 90195 | 26760 | 29985 | 29525 | 31620 | 30 |
+| \(P\) | 91026 | 27033 | 30201 | 29825 | 31983 | \(-24\) |
+
+The right part \(10<11<13,\ 10<12\) has three true words. Common point \(14\) waits for \(z\) but for none of the right points. For each true right word, only the common-first \(\sigma\) is affected, with \(c=d=0\) and loss \(18\) (no positive \(z\)-hole). Each of the three differences \((\Delta Z,\Delta N(ba),\Delta N(ub),\Delta N(vu),\Delta N(Cv);\Delta K)\) is \((277,91,72,100,121;-18)\), in the direction \(P-P^+\). So omitting the common-point first-release hypothesis invalidates the sign transfer already in width four. It does not contradict the width-four/width-five result with that hypothesis, nor does it rule out any general balanced-pair assertion. No original key or grade changes.
