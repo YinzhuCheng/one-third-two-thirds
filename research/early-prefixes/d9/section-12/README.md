@@ -177,3 +177,80 @@ Each uses \(z\le1+\binom z2\), since \(c_0\ge c_1,\ c_2\ge c_1\). All eighteen t
  169722129168,\quad17495881104,\quad89698648536,\quad37716202160,\quad53879764032 .
 \]
 Their sum \(368512625000\) is short by \(8165034520\). In particular the neighbor 223 is reached **in reverse** (delete the upset of real label 4 from 223 to get 23); a directed-forward-only bound would omit it and owe \(45881236680\). Negative neighbors 19 and 55 do not supply anything; 2,5,7 have no admitted restorations. This is a true obstruction to that local Hall payment rule at a fixed genuine head and fixed exterior word, even with the undirected neighborhood, not a counterexample under all the original mean-rank entrance assumptions: the first exterior label has original rank sum 39872, strictly earlier in mean rank than physical head 9's 54177. The complete original score stays positive and L8 is not given a complete replacement. No catalogue count changes.
+
+## 6. L8 late-4 domain: two-stage paper family, general fixed-coefficient certificate, and real neighborhood limits
+
+All scores here use the frozen original L8 arithmetic. In particular the fifth rank cap in thousandths is **6524**, yielding constant \(-3185418472\), not a one-unit-wider cap (which would change each raw score by 1095). The true head is \((0,0,1,1,3,7,15,31,47)\). We keep the genuine D9 exterior support gates and the original meanings of complete exterior word and earliest cutoffs. Neither supplement below replaces L8 on all its original rows or changes **91 paper + 2 structured finite / 148**.
+
+### Six disjoint cutoff accounts
+
+Fix a complete true exterior word with \(h_4>0\), and let \(I\) be the actual head ideal just before its first exterior label. The true external cut meets support 19 or 39 (it waits for 5 or 6 when it does not wait for 4). If 3 is actually late, its cuts are \(19,27\) and \(h_6>0\); if 5 is actually late, its cuts are \(39,47,111,303,367\) and \(h_6=0\) with 3 and 6 early. The two latenesses cannot coincide. Even if a cutoff permits late 3 or 5, an actual early restoration of that label is assigned to the early accounts, not those late slices.
+
+When 3 and 5 are both actually early and \(h_6>0\), take these three mutually exclusive groups of genuine first cuts:
+\[
+ \mathcal A=\{23,31,95,159,223,319,511\},\qquad
+ \mathcal B=\{55,63,127,191,383\},\qquad
+ \mathcal C=\{255,447\}.
+\]
+When 3 and 5 are early and \(h_6=0\), use **instead** \(\mathcal D=\{55,63,127,191,255,319,383,447,511\}\). The actual late-3 and late-5 accounts are respectively \(\mathcal E=\{19,27\}\) and \(\mathcal F=\{39,47,111,303,367\}\), as above. Across the modes these exhaust the 21 possible true cuts. In the actual exterior word only the corresponding groups are used: the first three and \(\mathcal D\) are alternatives, even where the cut codes overlap. The earlier all-first-six-early supplies such as 511, 383 and 447 are already in these accounts. One may not use them again as separate supplies or assign the same real restoration independently to different first-blocker arguments.
+
+### Two actual cutoff stages, paper
+
+Assume the exact first support is 23 and
+\[
+ (h_1,\ldots,h_9)=(0,0,0,u,0,z,u,z,z),\qquad 1\le u\le z\le5.
+\]
+The accumulated true supports on the first \(z\) exterior labels are \(23\) for \(u\) labels then \(95\) for \(z-u\) labels. A further suffix is forced late in this fixed word after the actual requirements of its prefix; no true universal order relation is inferred for later labels elsewhere. Use only \(\mathcal A,\mathcal B,\mathcal C\). Set \(t=u-1,\ s=z-u\). In each actual first cut and bare late-label order \(\sigma\), compute its head count and its original score before external rank shifts, as in §4. Allocate the actual ordered late suffix to the two true intervals, allowing each named point only up to its own cutoff and preserving all genuine orders in a common hole. For \(m\) fixed ordered labels in an interval of \(L\) holes the count and the sum of the \(j\)-th hole over the choices are
+\[
+ T=\binom{L+m-1}{m},\qquad (1-j)T+j\binom{L+m}{m+1}.
+\]
+Indeed shift the \(j\)-th weakly ordered choice by \(j-1\) into a strictly increasing subset and use the symmetry of its \(m+1\) gaps. For the later interval add its real offset \(uT\). Multiply by the actual absolute-rank weight of the corresponding label; the head comparisons retain their original named order. The three grouped bare suffix populations are \(40,17,2\).
+
+The following short coefficient certificate in \(\binom ti\binom sj\) displays the full nonzero rows, with \(i\) increasing down each group and \(j\) increasing within a row; trailing zeros are omitted. It follows by the displayed hole identity and bare original head count/score, without a test over each \((u,z)\).
+
+~~~text
+A:
+80632062616 -8406994696 124303057296 144439946616 45486798000
+37029983720 -8685374704 163251889800 126795683352 25992456000
+77255208496 94428435024 142353775224 54588094920 4641510000
+240785975088 196573185936 89059844120 12821640000
+329316258648 138339863320 23399175000
+196041152520 34004085000
+44636370000
+
+B:
+70045353712 67659792264 74294370112 44106084000
+141658402848 33091263576 54116523968 18406476000
+168893741384 66289650280 26396656448 2778336000
+154255583592 46766810896 7461456000
+73855147344 12162096000
+16880256000
+
+C:
+23232300952 769972568 20755089000
+44100174952 20755089000
+20867874000
+~~~
+
+Only \(\mathcal A\)'s coefficients of \(s\) and \(ts\) are negative. Since \(s\le4\), its own constant and first \(t\) term pay both losses, giving at least \(47004083832+2288484904t>0\), without taking any \(\mathcal B,\mathcal C\) supply. The latter are separately nonnegative apart from their positive constants. The total is at least \(140281738496+2288484904t\). These fixed arithmetic identities are a paper payment for this two-stage family, not a retirement of all late-4 coefficient checks.
+
+### All late-4 cutoffs: fixed-coefficient F subdomain
+
+For the six true accounts above, sort only the eligible named late cutoffs (with ties allowed) along an order respecting the corresponding true head comparabilities. The four active sets are \((4,6,7,8,9)\), \((4,7,8,9)\), \((3,4,6,7,8,9)\), and \((4,5,7,8,9)\), with respectively \(18,6,30,18\) legal orders. The first 18 orders are used separately for each of \(\mathcal A,\mathcal B,\mathcal C\); thus 72 orders give 108 distinct account/order evaluations, not 108 original rows. Write the first real interval's length \(1+t_1\) and the rest \(t_j\ge0\), so \(\sum t_j\le5\) under the actual D9 caps. The zero length represents a true tied cutoff, not a missing real restoration.
+
+Reproduce the exact coefficients \(C_\alpha\) of each account in \(\prod_i\binom{t_i}{\alpha_i}\) by summing actual allowed weak hole sequences for each bare head order and first cut. The score is its bare original \(q_\sigma\) plus the true absolute rank shifts. One implementation uses the interval count and moment above, Vandermonde and \(t\binom tj=j\binom tj+(j+1)\binom t{j+1}\); an independent implementation extracts each sign using the forward difference \(\sum_{\gamma\le\alpha}(-1)^{|\alpha|-|\gamma|}\binom{\alpha}{\gamma}F(\gamma)\) for the same true aggregate function. Terms of degree 6 or 7 vanish on the domain. Put \(t_0=5-\sum_{i\ge1}t_i\). For \(|\alpha|\le4\), multiplying the Newton term by \(5-|\alpha|\) is the count of ways of extending its already chosen \(|\alpha|\) labels to four in a five-element pool. Equivalently,
+\[
+ (5-|\alpha|)\prod_{i\ge1}\binom{t_i}{\alpha_i}
+ =\sum_{\substack{|\beta|=4\\ \beta\ge(0,\alpha)}}
+ \binom{\beta}{(0,\alpha)}\prod_{i\ge0}\binom{t_i}{\beta_i}.
+\]
+Use this to raise all lower degrees to four and clear denominators with 60. The minima of the exact resulting coefficients in the six accounts \(\mathcal A,\mathcal B,\mathcal C,\mathcal D,\mathcal E,\mathcal F\) are \(425424231152,260197180224,278787611424,1863168663768,1323142960320,1204746675456\), over 15,792 fourth-degree entries. There are 16,968 fifth-degree entries, with minimum 0. At a real vector the quartic basis weights sum to \(\binom54=5\), so at least one strictly positive contribution occurs, and the fifth-degree part cannot subtract. This is the separately audited **structured finite** result on the full \(h_4>0\) subdomain; it is not a paper proof of the whole L8 row.
+
+### Two additional true neighborhood controls, distinguished by direction and entrance
+
+For an actual cut \(I\), distinguish (a) one directed operation adding a principal down-set or removing a principal up-set from \(I\), and (b) the undirected neighborhood, which also counts cuts that reach \(I\) by one such operation. These differ even over a true fixed exterior word.
+
+- Append \((23,255,511)\) to the same head. Those are three incomparable actual outer labels, with true width four, degree seven, \(Z=7027\) and increasing physical mean ranks. Fix the true exterior word \((10,11,12)\) in one-based names. It has 2,698 restorations of original score \(114677899544\). The cut 23 has \(130\) words of score \(-168034006360\); its positive directed neighbors \(31,159,319\) sum to \(167961680280\), short by \(72326080\). The other directed cuts 55 and 95 have negative scores. But the genuine \(\mathbf{223}\) has score \(7984326464>0\) and reaches 23 by deleting the true principal up-set of head 4. Including it makes the undirected positive budget larger than the debt by \(7912000384\). Thus this is **only a directed** countercontrol. The original strict reverse condition also fails (e.g. \(N(4\prec3)=2794>7027/3\)).
+- For an actual **undirected** obstruction with a mean-ranked head, append \((23,639,1791,447,4543,12735,511)\), all complete true predecessor masks. The full order has \(224134\) words and strictly increasing true mean ranks after ordering the exterior by their original means, with the printed nine head names in their original positions. In the fixed physical exterior word \((10,11,12,13,14,15,16)\), there are 4,483 words of total original score \(174323198024>0\). The genuine cut 23 gives \(240\) words of score \(-313758818280\); the genuine positive undirected neighboring cuts \(31,95,159,223,319\) have scores \(144681460632,17398584008,64902729528,19544643696,53879764032\). The total \(300407181896\) is short by \(13351636384\); it **includes** the real reverse-only 223. Cut 55 remains negative. This is a genuine geometric and mean-order obstruction, not a complete strict entrance counterexample: \(N(4\prec3)=86985>224134/3\), and the actual rank gap from the ninth head to the first exterior point is only \(2595/224134\). The earlier 12-point undirected obstruction of §5 has no correct full mean-rank labeling and is a separate example.
+
+There is no L8 full-row acceptance, no change to the old external grant count and no native D9/B.6 increment.
