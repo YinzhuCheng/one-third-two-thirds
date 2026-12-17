@@ -286,3 +286,34 @@ The two actual phase-0/mode-0 two-chain references have complete physical head \
 | ord1111, cid321/r7 | \(\texttt{012354687}\) | \((0,0,1,1,7,2,13,23,15)\) |
 
 The two references are distinct normalized keys. Both literals place \(u\prec_T v\prec_T R\prec_T c\), with each relevant neighboring pair truly incomparable. Hence \(cR,vu,Rv\) used above are legitimate fixed inverse directions on both original obligations. Select \(\delta(cR)>0\) if a true exterior point misses \(R,v\), otherwise use \(2\delta(vu)+\delta(Rv)\ge0\); the latter contradicts both inverses strictly below \(1/3\). This needs no strict \(b\)-minority and no second 39 point. Neither selected score is asserted to equal the old colex score. Only these two keys and their single aliases in each width are joined here. The separate cid321/r3 structured alternatives and the eight already accepted Universal C comparison keys gain no new credit.
+
+## Mechanism boundary: matched exclusive successors and a bare D5 escape
+
+Keep the real ideal \(H=(a,b,u,v,c,R)\) with masks \((0,0,1,1,2,7)\), and \(D=2\delta(vu)+\delta(Rv)\). Let \(A=(U(u)\setminus(U(v)\cup U(R)))\setminus H\) and \(B=(U(v)\setminus(U(u)\cup U(R)))\setminus H\). On a genuine full word \(\sigma\) of the poset with \(u,v\) deleted, number insertion gaps after \(a\). Define \(\alpha,\beta\) as the gap cutoffs at the earliest \(A,B\) labels, using infinity if absent, and let \(h\) be the earlier cutoff of \(R\) and any common successor of \(u,v\). Put \(p=\min(\alpha,h)\), \(q=\min(\beta,h)\). The shared first-interval counting identity above, with both true same-gap orders, is equivalently
+\[
+ D/3=\sum_\sigma \min(p,q)(p-q).
+\]
+Indeed when \(v\) can continue after \(R\), its farther slots cancel in this score; truncating its cutoff at \(R\) leaves the identity unchanged. The positive and negative sums are weighted by the actual shorter interval, not by the raw numbers of bones.
+
+**Matching criterion.** On the genuine deleted poset \(L\), suppose \(\phi:A\to B\) is an injection inducing a poset isomorphism onto its image. Put \(O=L\setminus(A\cup\phi(A))\). For each \(x\in A\) require
+\[
+ D_L(\phi(x))\cap O\subseteq D_L(x)\cap O,\qquad
+ U_L(x)\cap O\subseteq U_L(\phi(x))\cap O.
+\]
+Then \(D\ge0\); interchanging the two sides gives \(D\le0\). No degree, width or strict minority restriction is needed for this comparison of full counts.
+
+For a negative bone \(p<q\), mark \(1\le i\le p,\ p\le j<q\), where the cut marked \(j\) lies **after** the \(j\)-th bone label following \(a\) (and before the next label). These marks count \(p(q-p)\). Join matched pairs whose unoriented position intervals overlap and whose \(A\)-endpoints are comparable. Select all connected components seeded by an \(A\)-endpoint before the cut. No \(B\) precedes this cut. Pairs with comparable \(A\)-ends but opposite interval orientations must be disjoint, by the internal isomorphism, so all selected pairs have their \(A\)-ends earlier. Exchange their positions simultaneously. The two inclusions with \(O\) permit the moves past all unpaired labels. Relations within an exchanged component are preserved by the isomorphism; any comparable pair from another component has disjoint intervals, so order across components is unchanged. There is no cross \(A\)-to-\(B\) relation by transitivity of exclusive support. The common cutoff stays fixed; the first \(B\) cutoff is now the old \(p\), and no \(A\) precedes the marked cut. Thus the same \(i,j\) mark a positive contribution. Rebuild the component seeds from matched \(B\)-ends before the same cut; the intervals themselves did not change, giving the inverse injection. For singletons this is the predecessor/successor inclusion test, not just equality of their sizes. For example, append \(13,77,205,461,23,27,z_0\) to \(H\), with \(z_0=1087,63,2111\) respectively. These true width-four D9 examples yield \(D=-630,0,630\); their exclusive points have the same own deleted predecessor sets, with variation in actual successor containment.
+
+**A separate seven-label fixed score.** Add one point \(F\) with complete mask 5, namely \(D(F)=\{a,u\}\); every other exterior point must truly follow \(R\). In D9, for the same full original law set \(P=17\delta(ub)+\delta(Rv)+3\delta(cR)\). This fixed price is legal where the original reference orders \(b,u\), \(v,R\), and \(R,c\) in the indicated forward directions. Fix the true exterior word after deleting \(F\) (the head remains to be restored), and put \(c_0,v_0,q\) for the actual cutoffs of \(c,v,F\) there. Complete incomparability gives \(c_0,v_0\le4,\ q\le5\), as \(F\) consumes one additional slot at \(c,v\) and four core points are incomparable with \(F\).
+
+At \(F\)'s first position, split exactly at the first **ordinary** exterior point, not at \(F\). The only potentially late core labels across that ordinary cut are \(c,v\). The four scores for all core early, only \(c\) late, only \(v\) late and each true order of both late are \(351,102,84,27\), on \(144,33,26,7\) true short words respectively. With \(c=c_0,v=v_0,k=\min(c,v)\) this gives \(P_0=351+102c+84v+27(cv+k)\). For every later actual \(F\)-position \(j\ge1\), the first ordinary point now comes first, so \(a,b,u,R\) are already early. The corresponding four short scores are \(-60,-18,-6,-3\) on \(40,11,9,3\) words. Set \(C_j=c+[j\le c]\), \(V_j=v+[j\le v]\); then
+\[
+ P_j=-60-18C_j-6V_j-3(C_jV_j+\min(C_j,V_j)).
+\]
+These formulas count both actual late orders in shared holes. The real restoring positions of \(F\) form \(j=0,\ldots,q\). All late expressions are negative, so their aggregate is bounded below by subtracting the full five-position algebraic tail. Its sums are \(\sum C_j=6c,\ \sum V_j=6v,\ \sum C_jV_j=7cv+k,\ \sum\min(C_j,V_j)=6k\). Consequently the grouped original score is at least
+\[
+ P_0+\sum_{j=1}^5P_j=51-6c+48v+6cv+6k\ge27.
+\]
+This is a fixed short-count argument and does not require strict \(b\)-minority. The complete true masks \((0,0,1,1,2,7,5,47,175,431,943,1983)\) give a width-four D9 equality example: \(Z=740,N(ba)=227\) and \((\delta(ub),\delta(Rv),\delta(cR))=(22,-80,-89)\), whence \(P=27\); the former two prices give \(D=-120,\ \delta(cR)=-89\).
+
+Replacing only mask 5 by 7 adds \(b<F\) and retains a genuine width-four D9 model. Its \(Z=708,N(ba)=227\), and the eight incomparable inverses of the fixed six-point literal \(a,b,u,v,R,c\), in order \(ba,ub,vb,vu,Rv,cu,cv,cR\), have scores \((-27,-42,-255,-6,-69,-438,-258,-75)\). Thus that broader support does not admit a nonzero nonnegative fixed score using only those eight directions. This is a specific score obstruction, not an obstruction to other comparisons, full native cases, or balanced-pair existence. Neither extension adds a native key or changes a grade.
