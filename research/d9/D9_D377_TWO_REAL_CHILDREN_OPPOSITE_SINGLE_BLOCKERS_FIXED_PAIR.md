@@ -1246,3 +1246,33 @@ For the general theorem at degree ten, take absolute complete masks
 (0,0,0,0,15,0,31,31,95,m,127,1151,3839,7935,16127,32511,65279)
 \]
 with \(b,R,S,X,Y\) at \(5,6,7,8,9\), and \(m=159,191\). Independent full-ideal enumeration gives true width five, only \(X\) of degree ten, and respectively \((Z,N(SR),N(XY),Q)=(18528,7248,5088,-48)\) and \((17616,6600,5016,-384)\). These disprove the broad fixed-score assertion if the one degree budget is loosened to ten; neither is a D9 counterexample or a statement about existence of another balanced pair.
+
+## Opposite private branches with a nonminimal restored point: two exact keys in each width
+
+### The release need not be at the start
+
+In the [two-branch paper theorem](#opposite-private-children-of-two-actual-d5-roots-a-paper-single-degree-theorem) replace the genuinely minimal \(b\) by a distinct actual point \(b_*\notin I\) with complete \(D(b_*)\subseteq I\), still incomparable with \(R,S,X\). Keep the nonempty true lower ideal \(I\) and the complete \(D(R),D(S),D(X),D(Y)\) there, with \(Y\) optionally waiting \(b_*\) instead of \(b\). Keep only the one degree cap \(\nu(X)\le9\). The same score \(Q=\delta(SR)+\delta(XY)\) is strictly positive on each complete genuine \(\sigma\) obtained by deleting \(b_*,R,S,X,Y\).
+
+Indeed, in that fixed word let \(L\) be the last actual \(I\) point. All four branch marks release after \(L\), as before. The true lower endpoint for \(b_*\) is just after its last actual predecessor in \(I\), or the first slot if none; its upper endpoint within \(\sigma\) is before its first actual retained successor, or the end. The latter is not before the former (a successor waits all of \(D(b_*)\)). Only \(Y\) adds a possible condition to the four restored labels, and only in the \(b_*\)-waiting type. Immediately after any true release all four marks can be legally restored in their branch order; if \(Y\) waits \(b_*\) and lies in its hole, it uses the **after** order.
+
+Every legal early \(b_*\) position is before \(L\); the four real windows there are unchanged and the early group gives at least \(6-4-1=1\). The eligible late positions, if any, are a genuine initial segment after \(L\), since the release is no later than \(L\). The preceding proof pays each late segment on its own: the waiting-\(Y\) type uses \(\ge17-6=11\) (a position beyond the \(Y\) cutoff gives zero), and the other type uses independent positive groups for base \(x\le6\), or \(\ge44-6\cdot7=2\) when base \(x=7,y\ge3\), or \(\ge23-7-5=11\) when base \(x=7,y\le2\). There is no use of an early contribution to pay a late group. If \(D(b_*)=I\), there is no early group at all, but the very first late hole is available: every retained successor then waits all of \(I\). If no late hole is available the legal early segment is nonempty. Thus nothing in the signed count requires \(b_*\) to be an actual minimum, and no new finite check is needed.
+
+### Complete physical sources, roles, and distinct aliases
+
+All rows are 085 \(\mathtt{v\_first}\), phase 0/mode 0, with fixed original first four labels \((a,b,u,v)\). The complete actual head is an ideal; the theorem needs no assumption that the displayed \(K_v\) exhausts it or that a particular first outsider support occurs. The stricter canonical entrance and all actual continuations are therefore covered. The \(\nu(X)\) budget is read on the actual original label in the chosen role.
+
+| Source | flat0 | Physical head | Original literal | Original colex | Fixed physical \((R,S,X,Y)\) |
+|---|---:|---|---|---|---|
+| cid74/r2 | 384 | 0,0,1,1,3,3,19,39 | 01234576 | [[8,1],[14,1]] | 4,5,6,7 |
+| cid232/r1 | 966 | 0,0,1,1,7,7,23,39 | 01234576 | [[6,1],[11,1]] | 4,5,6,7 |
+| cid232/r3 | 968 | 0,0,1,1,7,7,23,39 | 01235467 | [[6,1],[11,1]] | 5,4,7,6 |
+
+For cid74 take \(I=\{a,b\}\), \(b_*=u\), \(D(u)=\{a\}\), and use the true **waiting-\(b_*\)** \(Y\) type (raw7 waits \(S,u\)). The earlier four labels include the genuine \(v\) as a retained point. For cid232 take \(I=\{a,b,u\}\), \(b_*=v\), \(D(v)=\{a\}\). **Both** printed branches omit \(v\); therefore both aliases have the non-waiting type. In r3 choose the displayed opposite role map **once** before the proof and read the \(X\)-degree on raw7, not raw6. No swapping is done inside a true exterior word. Both r2/r1 original inverse banks are \(5\prec4,\ 6\prec7\), and cid232/r3 is \(4\prec5,\ 7\prec6\), all unit directions. Thus the fixed price is exactly each original score, not a replacement weight.
+
+The two normalized keys are \([0,[0,1,2,3],[0,0,1,1,3,3,39,19],0]\) and \([0,[0,1,2,3],[0,0,1,1,7,7,39,23],0]\), respectively. The latter has **two** original aliases; no later admission of a separate third key follows. The phase-0 source packet SHA-256 is \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Joint sorted compact JSONL plus LF typed / raw grouped / complete original colex grouped digest:
+\[
+\mathtt{93ae2133033d7344e6687ef50fd308e26d572e25ddf278f6168d29962f2377f0}\ /\ 
+\mathtt{ff9fc118d3c9e0633d730a06789f66c7013562e4c845ecbdfb0cc80d6e8fa86a}\ /\ 
+\mathtt{cb5e0ccc2f906deac545af57df846d8be77fb3b48f0d1b5e96fe1b847f029e52}.
+\]
+Independent W4 live residual membership originally includes all three exact aliases, with subsequent intakes disjoint. Independent W5 accepted-P/F-route replay also gives U (zero exact 622/624/702/834 and no later matches); it is not an independent full live U export. Already accepted cid74/r1 and cid232/r5+r6 mode 1 are different. The 1796/2622/3466 rows are historical, not current F. Thus each width has exactly two U→P, three raw aliases, and no existing finite route retirement.
