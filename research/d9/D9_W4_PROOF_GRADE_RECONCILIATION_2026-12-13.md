@@ -1401,3 +1401,14 @@ The [same original-price paper proof](https://github.com/YinzhuCheng/one-third-t
 All three original aliases match their exact singleton keys in the current W4 U complement. Sorted typed tags / full colex-explicit groups SHA-256 are 2a93a809857511d6d0bbeb5ac911f52b4015edf8fc88ac6609a32df9164e2e9b / 8013218730ec095cee408af194bca50593822c71ceea16a9dc5c1d351c732a32; the grouped W4 U replay without colex is 967c256ff333787b5f96bcc42c9cdc43301239f9fcd9cfeb18b5b7c413b48f86. No W5 credit, active finite debit, or other D11 original reference is included.
 
 **Current exact grades:** paper **51,516 / 52,234 (98.62542%)**, 59,325 aliases; structured finite **275 / 334**; unclassified **443 / 579**; accepted proof union **51,791 / 52,234 (99.15189%)**, 59,659 aliases. Change: **three U→P / three original aliases**. Exact W4 two_chain U residual: 73 keys / 87 aliases.
+
+## Three cid318/55 references: two original-price paper proofs and one finite alternate
+
+Precisely three native W4 phase-0/mode-0 singleton keys, physical \((0,0,1,1,3,7,7,39,55)\). Their [exact whole-domain arguments and separately isolated source hashes](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a4d197cefdb5384b0c9a36b8a3dfdf10d0d5f166/research/d9/D9_W5_V_FIRST_CID320_R4_SIGNED_TWO_SCORE_PAPER_2026-12-15.md#L216-L278) carry two different proof grades:
+
+- **Two U→P:** ord1191/cid318r5, original 012354687 with colex \([[7,1],[16,1]]\), retains \(\delta(Wr)+\delta(ft)\); ord1192/cid318r6, original 012354867 with colex \([[15,1]]\), retains \(\delta(st)\). For r5 a true leading \(b\) exchange supplies the required early-hole mean. For r6, the genuine full \(K_v\) rejects a late-\(v\) offender of mask at most 19 in the \(p=2\) branch, and moving the same actual \(u\) pays the sole loss within the same real exterior skeleton. The early reserve is at least 136. No finite cutoff enumerator bears either proof.
+- **One U→F:** ord1190/cid318r4, original 012354678 with colex \([[6,1],[7,4],[9,5],[13,4],[16,3]]\), uses the fixed legally reversed **alternate** \(2\delta(Wr)+\delta(sW)+\delta(fs)\), not its original five-term price. It retains 664 different local values in three vector banks (209/335/120) and 37 true cumulative sign checks (30/7), including the real split eighth position. The fully real 63 extension with alternate score \(-66\) is outside the intake.
+
+Replayed all original aliases and physical colex orientations against the W4 U source snapshot and its subsequent releases, with no overlap. The shared source packet was unchanged; the evidence file separates r5/r6 and r4 digests rather than binding the P subtotal to the full F/P cohort. No W5 grade or active finite debit.
+
+**Current exact grades:** paper **51,518 / 52,234 (98.62925%)**, 59,327 aliases; structured finite **276 / 335**; unclassified **440 / 576**; accepted proof union **51,794 / 52,234 (99.15764%)**, 59,662 aliases. Change: **two U→P and one U→F, three original aliases**.
