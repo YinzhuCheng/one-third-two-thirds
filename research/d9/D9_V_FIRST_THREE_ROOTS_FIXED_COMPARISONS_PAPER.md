@@ -813,3 +813,72 @@ If \(v\le1\), positivity is already local. Otherwise \(j\ge2\) and \(n\ge4\) for
 Move the first actual \(M\)-point to the front of the exterior without reordering the rest. It has no exterior predecessor (since \(M\) is an actual exterior ideal and this is its first point); the move crosses only true incomparable elements. Because \(x=0\) the old first exterior waits \(X\), hence \(u,b\). The new cutoffs are \(v'=0,\ u'=x'=1,\ b'=0\) or \(1\). At \(j=2\) one has \(y\ge3\) since the \(M\)-point cannot itself be the first actual \(Y\)-successor, and moving it leaves \(y'=y\). At \(j=3,4\) one had \(y=2\) and now \(y'=3\). The same explicit recurrence at \(u'=x'=1,v'=0,\ b'=0,\ z'=1,\ldots,7\) gives minima \(235,164,159\) for \(y'=3,4,5\); any actual late-\(b\) amount is positive. Fixing the recipient exterior also fixes the \(M\)-label to move back; each \(j\) yields at most one inverse exterior. For \(y'=3\) the recipient pays at most \(96+41+73=210<235\), and for \(y'=4,5\) only \(j=2\) can charge it. Donor and debt sets are disjoint, so all original integer weights add without reuse. If there are no debt words, taking an exterior minimal \(M\)-point first supplies a strict positive word.
 
 A complete true boundary for strengthening this to local positivity is the tail \((23,151,439,951,11,2059,6155)\). Two competing true exterior chains of lengths four and three have 35 exterior words, ten strictly negative at price 3. The complete law has \(N=45276,N(ba)=12012\), hits \((ub,YX,ZY)=(16632,13209,13071)\), and \(L_3=2148\). For exterior ordinals 1–7 in physical append order, the three exterior words \(\mathtt{1234567},\mathtt{1235467},\mathtt{1253467}\) have respectively \((N_E,L_{3,E})=(854,-73),(802,-41),(889,-74)\) and all map to the same \(\mathtt{5123467}\) with \((1198,235)\); this subgroup sums to \(47\). The fixed-price theorem uses precisely this kind of payment on true words and does not assert positivity on every exterior or on artificial equal-weight averages. No original directory entry or grade changes.
+
+## Two fixed directions at the ordinary first gate: a sharp price interval without the old cutoff kernel
+
+Let \((a,b,u,v,C,F,G)\) be a true lower ideal with complete head masks \((0,0,1,1,7,5,d_G)\) and \(d_G\in\{5,13,15\}\). In the actual D9 poset every outside point waits \(a\) and at least one of \(u,v\). No width or strict-minority hypothesis is needed. Write \(U_E=\delta_E(ub),V_E=\delta_E(vu)\) on the original completions of a fixed complete true exterior word \(E\). For \(d_G=15\), \(4U_E+V_E\ge99\), attained by the bare head. For the three heads together the exact strict interval is
+\[
+ \frac{161}{52}<\lambda<\frac{220}{41}
+ \quad\Longleftrightarrow\quad
+ \lambda U_E+V_E>0\ \text{on every such true exterior}.
+\]
+The same interval is sharp for a uniform whole-poset price. The bounds and endpoints are paper, not additional comparisons to be tested in the earlier D15 finite kernel.
+
+### The real restores and their short moments
+
+For the 15-head put \(c=1+h_C,f=1+h_F,g=1+h_G,d=1+h_v\); the true caps are \(c\le7,f\le6,g\le8,d\le\min(6,g)\). In a fixed actual three-roof arrangement (keeping the genuine same-hole order), \(k\) counts legal positive exterior slots for late \(u\) before the first root, \(s\) counts legal positions of \(v\) in the arranged exterior/roof word before restoring \(b,u\), and \(I=[F\text{ is in the first slot of the zero hole}]\). Fixed \(b\)-late restores have strictly positive total: if any have \(b\prec u\), the real first gate gives early \(v\); deleting \(u\) leaves at least three real early \(u\)-positions (two first-hole orders with \(v\), and just before \(b\)), and at most five \(b\prec u\) positions before \(F\). Their net is at least \(3(2\lambda-1)-5(\lambda-2)=\lambda+7\) on the stated price interval. Every other late-\(b\) word already hits \(ub\).
+
+With \(b\) early, the eight naked early orders before the roots give \((U,V)=(1,4)\). Each added \(v\)-slot costs 3, and each actual late \(u\)-hole contributes \(-3(\lambda-2)\) (only when \(v\) is early). For \(I=1\), the additional real prefix \(a,u,F,b\) provides \(s+2\) genuine \(v\)-positions, exactly one before \(u\), and hits \(ub\) throughout. Thus the contribution is bounded below by
+\[
+ \lambda+4-3(\lambda-2)k-3(s-1)
+ +I\big(6\lambda+(2\lambda-1)(s-1)\big).
+\]
+All groups here have fixed actual arrangement or fixed deleted-\(u\) word, not artificial equal weights. Write \(N\) for number of root arrangements, \(K=\sum k\), \(L=\sum(s-1)\), \(H=\sum I\), \(L_H=\sum I(s-1)\). The bound is \((\lambda+4)N-3(\lambda-2)K-3L+6\lambda H+(2\lambda-1)L_H\).
+
+When \(v\) is restricted to its initial hole, sort only the root lengths as \(\alpha\le\beta\le\gamma\), leaving physical labels unchanged, and put \(D(i,j)=ij+\min(i,j)\). Then
+\[
+\begin{gathered}
+N=\alpha(\beta+1)(\gamma+2),\quad H=D(c,g),\quad J=D(f,g),\\
+K\le\sum_{j=1}^{\alpha-1}(\alpha-j)(\beta-j+1)(\gamma-j+2),\qquad
+L=H+J+2g,\quad L_H=H+g .
+\end{gathered}
+\]
+Indeed each earlier genuine zero-hole \(C,F\) splits a slot before \(G\); the \(2g\) term contains the two true zero-hole orders. The resulting lower bound is
+\[
+ (\lambda+4)N-3(\lambda-2)K+(8\lambda-4)H-3J+(2\lambda-7)g.
+\]
+Each summand of \(K/N\) increases with the three lengths. Its bounds for \(\alpha=1,\alpha\le3,\alpha\le5\), and the full box are \(0,29/40,49/40,45/32\). At \(\alpha=6\) off the maximum \((6,7,8)\), checking only \((6,6,8),(6,7,7)\) gives \(590/432\). Also \(H/N\ge1/8\) by placing \(F\) after fixing the other two, and \(J/N\le1/c\). These bounds give \(4U+V>99\) for \(2\le\alpha\le3\) and \(\alpha\ge4\) using \(N\ge24,120\) respectively. For \(\alpha=1\), either \(H\ge3,N\ge6\) or \(c=g=1\) and the bound reduces to \(13f+86\). At the lower price endpoint the integer-scaled bound is \(369N-171K+1080H-156J-42g>0\). At the upper endpoint it is \(384N-414K+1596H-123J+153g\); for \(\alpha=6\), \(f=6\) and the exact \(J\) gives \(J/N\le1/7\). The moment bounds make it positive except at the maximum, where \((N,K_{\max},H,J,g)=(480,675,63,54,8)\) gives zero.
+
+When \(u\) is restricted to the initial hole, \(K=0\). Fixing the actual \(C,F\) arrangement, inserting \(G\) gives at most \(g+2\) positions, with at most \(d+2\) among the initial \(d\) basic holes with their splits. With \(I=1\), fixing the remaining \(C\) gives at least \(g\) positions, and the first \(d\) basic positions remain available. The corresponding mean bounds are
+\[
+ \bar s\le\sigma=\frac{g+3}{2}-\frac{(g-d)(g-d+1)}{2(g+2)},\qquad
+ \frac{L_H}{H}\ge t=\frac{g+1}{2}-\frac{(g-d)(g-d+1)}{2g}.
+\]
+The lower endpoint after division by \(N\) and multiplication by 52 is at least \(525-156\sigma+(966+270t)/8\), decreasing in \(d\). This is positive at \(d=\min(6,g)\) for \(g\le7\) and for \(g=8,d\le5\). At \(g=8,d=6,c\le6\) all \(C,F\) placements lie in the first six basic holes, so use \(H/N\ge9/70,\bar s\le26/5,L_H/H=14/3\), giving zero. At \(c=7\) **retain the real seventh-hole class**: \(C\)'s seventh hole supplies \(f\) of the \(D(7,f)=8f\) two-roof arrangements. Given the former six holes or the seventh, \(G\) has ten positions and the actual means of \(s\) are \(26/5,49/10\); hence \(\bar s=413/80\). In the \(I=1\) group the seven \(C\) holes have equal count and \(G\) has nine positions (the initial position before leading \(F\) is no longer available); the two genuine means of \(s-1\) are \(14/3,13/3\), thus \(L_H/H=97/21\). With \(N=80f\le480,\ H=63\) the endpoint bound is
+\[
+525-156(413/80)+(21/160)(966+270\cdot97/21)=81/8>0.
+\]
+The ratio \(H/N\ge9/60\) would be false in this class. For example, the true D9 tail \((7,135,391,903,1927,4015,8127)\) has \(Z=10314,U=1440,V=-4365\) and scaled endpoint residual \(4860>0\); it checks the repair rather than contradicting the conclusion. Since \(K=0\) this branch increases strictly with \(\lambda\). For \(\lambda=4\) the bound is \((11-3\sigma)N+(24+7t)H\). The cases \(g=1,2\) are immediate from the early calculation or \(N\ge6,H\ge3\); otherwise if the first coefficient is nonnegative use \(31H\); if negative replace \(N\) by \(8H\), take largest \(d\), and use \(H\ge g+1\). The stipulated nonpositive-coefficient alternatives \(g=5,\ldots,8\) give \(222,399/2,520/3,5787/40>99\). This handles the two actual first gates, including overlap when both deadlines are zero.
+
+### Changing the true predecessor set, and the endpoint witnesses
+
+For \(d_G=13\), impose \(b<G\) for the proof only; omitted real original words have \(u\prec G\prec b\), hence each already contributes at least \(2\lambda-1>0\). For \(d_G=5\), first take \(v\) in its initial hole. On a held \(C,F\) arrangement the extra losses from dropping \(v<G\) are restricted to the initial-hole \(G\) options. If \(j\le2\) roots of the held arrangement are at that hole, the total added \(s\)-debt is at most \(3(1+\cdots+(j+1))\le18\), paid by the real new \(a,u,G,b\) prefix when \(G\) occupies the first available place, which gains at least \(8\lambda-1>18\). No old \(F\) donor is lost.
+
+For the 5-head with \(u\) early, \(d\le5\) and \(s\le d+3\). There are now \(H_*=D(c,g)+D(c,f)+2c\) real donors: \(b\) after either D5 root or after both when they jointly lead in the initial hole. They give \(H_*/N\ge1/4+2/56=2/7\). The initial-hole-weighted mean \(s-1\) on the donors is at least \(d+d/7+d/6\): after choosing a first roof, a remaining roof's legal placement multiplicity at base hole \(i\) is \(h+[i<h]\) for the other length \(h\), so its first \(d\) holes retain at least their uniform fraction; the two-leading-roof donor meets the same bound. Substituting gives
+\[
+ \frac{\lambda U+V}{N}\ge
+ \lambda+7-3(d+3)+\frac27\left[6\lambda+(2\lambda-1)(d+d/7+d/6)\right] .
+\]
+At the lower endpoint this decreases in \(d\le5\), and at 5 the lower bound is \(219/196>0\). This, with the preceding branches, proves nonnegative endpoints and strictly positive interior. In the 15-head the strict interior also follows by the bound at 4; the 13-head inherits it.
+
+The following are complete true models with the indicated head. The chains at both pressure ends make the endpoints fail even for the entire original law.
+
+| \(d_G\) | appended complete masks | \(Z,N(ba),N(ub),N(vu)\) | \((U,V)\) |
+|---|---|---|---|
+|15|empty|\(75,18,33,26\)|\((24,3)\)|
+|15|\((23,151,407,919,1943,4031,8127)\)|\(1511,434,573,289\)|\((208,-644)\)|
+|15|\((11,139,395,907,1931,4015,8127)\)|\(6524,1768,1833,4008\)|\((-1025,5500)\)|
+|15|\((7,135,391,903,2015)\)|\(4230,1185,1620,990\)|\((630,-1260)\)|
+|7|same tail as preceding|\(7170,2130,2670,990\)|\((840,-4200)\)|
+
+The last two models verify a genuine stopping line for dropping \(v<G\) while **retaining \(b<G\)**. The 15→7 change restores exactly 2940 additional words, all \(G\prec v\), with no \(vu\) hit: for each actual hole \(i=0,\ldots,4\) of \(v\), and \(j\le i\) of \(G\) (use \(G\prec v\) when tied), there are \(3(7\cdot8+7)+7=196\) words and 70 hits of \(ub\). Each pair gives \((\Delta U,\Delta V)=(14,-196)\), so the net change in \(4U+V\) is \(-2100\), from \(1260\) to \(-840\). This does not contradict the 5-head, whose second D5 donor is absent in the 7-head. No directory key, grade, or retirement of other certificates is claimed.
