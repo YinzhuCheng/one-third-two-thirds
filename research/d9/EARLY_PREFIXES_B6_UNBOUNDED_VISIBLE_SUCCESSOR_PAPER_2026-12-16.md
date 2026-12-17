@@ -3143,3 +3143,62 @@ Deleting \(y\) alone gives \(G=\mathbb E(1/K_y)\ge1/(2h_y-1)\) under the restora
 | 802 | 3,8 | 0,0,1,3,3 | 4,5 | 11.008 |
 
 Use the ordinary rank bounds for the first three source rows; the others retain the conservative original early-label caps in §43. In particular the two both-waiting rows are 729/802 and use the weaker bound. Apply the frozen scope rule to the displayed words: a skipped label remains in the real bottom word, and the final actual minimal mark is not an appended zero in a semantic source key. The twelve keys are distinct and disjoint from the preceding 488; rows 396/397/421 do not meet the visible true-successor rule of §5. The present unrestricted original result is **500/831 = 459 paper + 41 structured finite**, 331 residual. The original A.6/A.7/unrestricted A.9, perturbation and author caps remain necessary to connect the local result; no old per-key sign count is claimed. Rows 768/769/774/775 and their possible conditional subdomains are not admitted here. No change to D9-restricted/native coverage or the separate 105 set.
+
+## 45. Three actual skipped-label terminals: joint recovery and 144 univariate endpoints
+
+The frozen author certificate rows L768/L769/L774 have \((t,m)=(3,8)\) and raw masks \((0,0,1,1,2,2),\ (0,0,1,1,2,3),\ (0,0,1,1,3,2)\), respectively. Their six displayed labels are \(1,2,3,4,5,7\), not \(1,\ldots,6\). Use \((a,x,u,b,z,c,w,y)=(1,2,3,4,5,6,7,8)\) in original mean-rank order. The actual sixth point \(c\) remains in the poset, \(y=8\) is a real terminal minimal mark, and the original semantic key is not padded with zero. The other two minima are \(a,x\), and \(D(u)=D(b)=\{a\}\). For L768 both \(z,w\) wait for \(x\) only among the displayed labels; L769 additionally has \(a<w\) and L774 instead has \(a<z\). The hidden edge \(c<w\) is permitted. We use the original A.6/A.7/unrestricted A.9 and true B.6 caps, not the D9-specific bounds.
+
+### Full-law caps and the true predecessor branch
+
+Put \(p=\Pr(x\prec a)\), \(R=\Pr(c\prec z)\), \(T=\Pr(w\prec c)\), \(V=\Pr(w\prec z)\), \(G=\Pr(f_y=1)\). Here \(f_s\) is the actual one-based absolute rank, \(h_s=\mathbb E f_s\). Consider
+\[
+ \mathcal F=h_w+(39/2)p+3R+5T+(9/2)V-(21/4)G .
+\]
+All positive comparison terms are fixed reverse events in the actual numbering. Under the author entry they are at most \(q_0=.333334\), including any that vanish by a true edge. Recovering \(y\) as a minimal point, the first genuine successor gives \(K\) slots and conditional mean rank \((K+1)/2\); averaging with the true \(K\) weights gives \(G\ge1/(2h_y-1)>1/17.931\). The cap follows from \(h_y\le(10.79301-.44)/1.0938\) when a ninth label exists, and \(h_y\le8\) otherwise. The same first-slot argument for \(x\), whose first slot implies \(x\prec a\), gives \(h_x\ge(1+1/q_0)/2>1.99999\). If \(d=|D(w)|\), the original cap is
+\[
+ h_w\le\min\{.68(10.8)-.097-.063d,\ .8(10.37/1.092-(2+d)/6)\}.
+\]
+The conservative caps using **only displayed** lower bounds \(d\ge1,2\) are 7.184 and 7.064. Since the four positive weights sum to 32, the respective strict upper bounds for \(\mathcal F\) are 17.557899 and 17.437899.
+
+If \(c<w\), its complete nonempty predecessor set is a subset of the displayed predecessors of \(w\), hence of \(\{a,x\}\). Fix a true \(c\)-deleted bottom word. Restoring \(c\) is uniform from the last predecessor's rank plus one through its first successor position; the latter position is no later than that of \(w\). The predecessors' ranks remain unchanged and \(w\)'s restored rank is its bottom position plus one. Thus \(h_w\ge2h_c-\mathbb E\max_{s\in D(c)}f_s\). If there is one predecessor, use its mean at most \(h_x\) and the four real gaps \(h_c-h_x\ge4(.6666)\) to obtain \(h_w>7.33279>7.184\). If both \(a,x\) are predecessors, this is possible only for L769 in the three-row scope. The signed [unrestricted four-consecutive-label span, Eq. (5)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c7c71055df36cb8ab5a33590655141e536d94db0/research/d9/EARLY_PREFIXES_A9_FOUR_LABEL_SPACING_AND_SIX_MAXIMA_SUBDOMAIN_2026-12-16.md#L45-L49) applies to the actual labels \(2,3,4,5\), and \(h_6-h_5\ge.6666\). Hence \(h_c-h_x\ge2.043+.6666\), and \(\mathbb E\max(f_a,f_x)\le h_a+h_x-1\) gives \(h_w\ge2(2.043+.6666)+1+.6666=7.0858>7.064\). This argument does not replace the original displayed cap by a purported hidden \(d=3\) cap.
+
+### True joint insertion when \(c\parallel w\)
+
+For L774 set \(\eta=0\), for L769 set \(\eta=1\). Delete \(x,z,w\) and fix a genuine complete remaining word, with \(a,c\) at distinct ranks \(r,t\). Let \(A,B,C\) be the first-successor cutoffs in one-based insertion slots (the final slot when absent) of \(x,z,w\); \(A\le B,C\). Use \(j=1+(1-\eta)r,\ldots,B\) for \(z\), \(k=1+\eta r,\ldots,C\) for \(w\), and set \(v=[w\prec z]\). This is 1 for \(k<j\), 0 for \(k>j\), and both independent real orders are present at equality. The number of \(x\) recoveries is \(n=\min(A,j,k)\). The four ingredients are \(f_w=k+2-v,\ N(x\prec a)=\min(n,r),\ [c\prec z]=[j>t],\ [w\prec c]=[k\le t]\). The \(y\)-first count is at most \((n-1)[\min(r,t)>1]\) because the first-hole \(x\) choice cannot be \(y\)-first. With \(g=525[\min(r,t)>1]\), the group contribution to 100 times the excess over \(17.56-.01\eta\) is at least
+\[
+ F=n\{100k-1556+\eta+350v+300[j>t]+500[k\le t]-g\}+1950\min(n,r)+g .
+\]
+When \(n\le r\) this is positive. For \(n>r\), replace \(\eta\) by zero and \(g\) by 525 in its net contribution to get
+\[
+ F\ge n(100k-2081+350v+300[j>t]+500[k\le t])+1950r+525 .
+\]
+All later bounds substitute the largest possible \(n\) into a negative coefficient only. A nonnegative coefficient may be discarded when taking a constant positive lower bound.
+
+For \(r\ge3\) and \(k<j\), one of the two \(c\)-hits occurs, giving \(1950r+525-1431^2/400>0\) by a completed square. At \(k=j\) combine the two real orders, with mean lower bound \(1950r+525-1606^2/400\), positive for \(r\ge4\). With \(k>j\) the eligible early-to-late \(j\) range is \(r+1,\ldots,\min(B,k-1)\), so the column mean is at least \(1950r+525-(2081-100k)_+(k+r)/2\). This is bounded below by \(1950r+525-(2081+100r)^2/800>0\) for \(r=4,5\); for \(r\ge6\) use \(n\le k\) and \(1950r+525-2081^2/400>0\).
+
+At \(r=3\), only diagonal \(k=8\) can owe, at most 146. For \(k=6,\ldots,12\), the per-term debts under the \(k>j\) column mean are at most \(289.5,530,670.5,711,651.5,492,232.5\), sum 3577 (the other columns are nonnegative after the named payments). If \(B\ge6\) and columns 4,5 are both present, let \(N=B-3\). Column 4 gives at least \(2251N+851\), and column 5 gives \(51+1720(N-1)-30\). Their combined \(3971N-848\) covers \(3577N+146\). For \(B=4,5\) there is no eighth diagonal, and the fifth column's possible \(-30\) is paid by its own \(j=4\) contribution 51 plus any other nonnegative terms. Using actual mean \(j\le4.5\) after the fifth column, only column 6 can owe, at most 289.5 per term, paid by column 4. If column 5 is absent no later debts occur. These payments are within the same genuine bottom word.
+
+### The two early ranks and a reproducible endpoint kernel
+
+For \(r=1,2\) clip nonnegative late columns \(k\ge15,19\), respectively. If \(B>C\), remove each full \(j>C\) row separately. For \(r=1\) its \(k\ge2\) lower sequence is \(1950+\min(0,k(100k-906))\), with first four \(538,132,-74,-80\) and positive tail. For \(r=2,t=1\) use \(g=0\) directly. If \(r=2,t\ge3,j\le t\), the \(T\) reward gives \(4425-1231^2/400>0\). If \(j>t\) the lower sequence starting at \(k=3\) is \(4425+\min(0,k(100k-1431))\); its worst prefix is \(-1127\), paid by the actual \(T\) reward 1500 at \(k=3\) (where \(n=3\) when \(n>r\)). Therefore reduce to \(b=B\le C\), with \(b\in[r+1,14]\) or \([r+1,18]\).
+
+Keep \(A\) real until reducing \(t\). Write \(P_0=r(r+1)/2\). For the change \(t=s-1\to s\) with \(r+2\le s\le b\), put \(\ell=\min(A,s)\). After dividing by \(100\ell\), the difference has sign of
+\[
+ 5B-3C+2-(\ell-1)-(5-8\eta)P_0/\ell .
+\]
+Indeed the \(T\) gain in column \(s\) is \(500[\ell(B+1)-\ell(\ell-1)/2-(1-\eta)P_0]\); the \(R\) loss in row \(s\) is \(300[\ell(C+1)-\ell(\ell-1)/2-\eta P_0]\). The repeated diagonal order supplies the displayed \(+1\) in each \(B,C\) factor. The sign can change only from plus to minus as \(\ell\) increases (\(\ell(\ell+1)\ge5P_0\) or \(\ell\) is constant). For \(t>b\), only the \(T\) reward can increase. Hence test distinct \(t\in\{2,b\}\) for \(r=1\), and \(t\in\{1,3,b\}\) for \(r=2\).
+
+For each endpoint \((\eta,r,b,t)\), sum the exact displayed lower expression \(F\) on all its permitted \(j,k,v\). For its bracket \(d_{jkv}\), put \(m_0=\min(j,k)\) and replace \(n\) by \(m_0\) if \(m_0\le r\) or \(d_{jkv}\le0\), otherwise by \(r+1\). This is a lower bound at the same true group weight. Starting at \(C=b\), extend one column at a time until its increment is nonnegative. Beyond \(b\) every term has \(v=0,T=0\), with the bracket increasing in the column index and the lower bound the minimum of two increasing affine forms. Thus subsequent increments are nonnegative. The 144 distinct endpoints, summarized at the minimum over \(t,C\) by the following 58 values, have been independently recomputed:
+    
+| Layout | \(r\) | Values in increasing \(b\) |
+|---|---:|---|
+| L769 | 1 | 2275, 2990, 2475, 1205, 20, 250, 1845, 7700, 19595, 39575, 69985, 110500, 158695 |
+| L769 | 2 | 5280, 8270, 10060, 10140, 8285, 5600, 2520, 660, 2040, 9150, 24980, 53020, 96420, 158300, 242080, 349080 |
+| L774 | 1 | 1434, 1134, 70, 80, 2250, 2878, 6064, 12180, 24224, 44240, 74572, 114960, 162924 |
+| L774 | 2 | 4967, 8276, 9669, 10516, 12405, 13270, 12142, 12940, 15753, 23060, 38761, 66344, 108969, 169755, 252121, 357506 |
+
+L768 has the L774 expression for \(j>r\); the additional allowed \(j\le r\) groups are positive on their own. Consequently the full true-law lower bounds are \(\mathcal F\ge17.56\) on L768/L774 and \(\mathcal F\ge17.55\) on L769 when \(c\parallel w\), contradicting the respective upper bounds. Restore all words with their true weights, not with equally weighted bottom-word means.
+
+### Admission boundary
+
+Exactly L768/769/774 are distinct and disjoint from the preceding 500 frozen semantic keys. The 144 endpoints remain load-bearing, so these are **three structured finite terminals**, giving unrestricted B.6 **503/831 = 459 paper + 44 structured finite**, 328 residual. L775 is unclosed as a whole and is not admitted. Only the local exclusion for these three rows is replaced; the original upstream rank, spacing/cap and perturbation dependencies and the new shared endpoint kernel remain. No old per-row sign-check count is asserted. D9-restricted/native coverage and the separate 105 set are unchanged.
