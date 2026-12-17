@@ -956,3 +956,31 @@ In the following complete true examples the order of the first seven physical la
 |63|\((11,139,395,907,1931,3979,8095,16319,32703)\)|\(5390,1486,1410,3433\)|\((-1160,4909)\)|
 
 The first two 39-head examples hit the lower and upper endpoints, respectively. In the first tail removing just \(v<G\) goes **from the 47-head to the 39-head**: the 420 newly allowed words have \(G\prec v\) and increment \((N(ba),N(ub),N(vu))=(135,150,0)\). For each ordered true pair of \(G,v\) holes \(0\le j\le h\le4\) there are \(3\cdot9+1=28\) such real words (same-hole only \(G\prec v\)); the remaining roof \(F\) accounts for the nine slots and the one extra genuine prefix. The first 39 test and fourth table row give \(11(140,-700)+2(-791,3847)=(-42,-6)\), so a uniform nonzero nonnegative two-direction price cannot cover both. The two 63 tests have \(n=0,6\), respective selected scores \(294,269\), but center vectors sum to \((-26,-47)\), again forbidding a uniform two-direction nonnegative price. They do not refute existence of a balanced pair. No native grade or source binding has been assigned.
+
+## NEON-D9-1217-W: a single static selector for the four comparable-roof types
+
+Keep all actual hypotheses and physical labels of the preceding result, in particular D9 and the **global** condition that every exterior point waits \(a\) and at least one of \(u,v\). With \(n=\#\{e\text{ exterior}:u\nless e\}\), choose once in the full poset
+\[
+ \lambda(n)=
+ \begin{cases}
+ 1020/203,&n\le2,\\
+ 4,&n\ge3 .
+ \end{cases}
+\]
+For **each** complete true exterior order, \(\lambda(n)U_E+V_E>0\) on every \(g=39,47,55,63\). This is a paper replacement of the sign scan for the common selector, not a proof that a fixed pair is balanced. The high endpoint here has a restricted \(n\le2\) domain; it does not change the sharp unrestricted open interval for the 39-head.
+
+Use \(D_\lambda,R_\lambda,R_{\lambda,0},B_\lambda\) and the same genuine early and late slots from above. The late-\(b\) groups have their own positive payment, independent of everything used next. Since \(u<F\), all \(n\) misses of \(u\) also miss \(F\), so \(n\le5\) in 39/47 and \(n\le6\) in 55/63.
+
+**Small \(n\): the high endpoint is strict, order by order.** If \(z=h_u=0\), the preceding early-\(u\) calculations give respectively 5 (nonnegative for 39), \(9/2\) for 47 and 63, or 4 for 55. Every fixed \((i,j)\) has derivative \(\partial D_\lambda/\partial\lambda=m+6+2s>0\), so raising these prices to \(\lambda_*=1020/203\) yields strict positivity on the same true orders. If \(z>0\), then \(d=1\) and \(k=\min(i,z)\le2\). On a fixed column \(j\ge1\) the real \(i=0\) contribution has \(s=2,m\ge2\) and is \(\ge12\lambda_*-6\). If present the \(i=1\) row contributes \(\ge70-5\lambda_*\) (\(k\le1,m\le8\)). The at most six remaining rows each contribute \(\ge106-23\lambda_*=-1942/203\), using the monotonicity of \(R\) in the actual \(k\) and \(m\le8\). With both first rows this gives \(700-131\lambda_*=8480/203>0\). A one-row column directly has positive \(R_{\lambda_*,0}\), and the zero column retains the true \(s=2\) or \(s=3\) formula rather than extending the bound across a false slot.
+
+**Large \(n\): price 4 extends to 39 and 47.** When \(z=0\), let \(r=\min(f-1,d-1)\). The first \(r\) points of the actual exterior miss both \(F\) and \(v\). They are disjoint from the global set of misses of \(u\), since those points must wait \(v\). All these points really miss \(F\). Thus for 39/47, \(n+r\le5\) and \(n\ge3\) imply \(f\le3\) or \(d\le3\), so \(m\le5\) or \(s\le5\). The fixed rectangular endpoint values are \(D_4^*(5,7)=8\) and \(D_4^*(8,5)=12\). For late \(u\), the \(f\le5\) short endpoints above already include 4. At \(f=6\), the genuine zero column has value 52 or 72. For \(1\le j<6\) the concave \(B_4(8,r')\) on \(1\le r'\le6\) has end values 72 and 22. At \(j\ge6\) the first up to six rows have \(m=7\), whose two initial-sum endpoints are both 67; the at most two tail rows have \(m=6,k=5\), each \(-14\). This leaves at least 39. The same large-\(n\) price for 55/63 was already proved with genuine slots in the preceding section.
+
+Two useful actual-word exchanges also hold under this same global gate. With \(B_E=\delta_E(ba)\) and \(Z_E\) the original completion count, \(N_E(b\prec u,b\prec v)=2N_E(b\prec a)\): in the left event the first two actual labels are \(a,b\) in either order, and swapping these two is a true bijection. Taking the complement inside \(b\prec u\) gives
+\[
+ 3N_E(v\prec b\prec u)=-2B_E-U_E.
+\]
+Words \(b\prec v\prec u\) have prefix \(a,b,v\) or \(b,a,v\); moving \(b\) just after \(v\) gives two-to-one onto the genuine subevent of \(v\prec b\prec u\) in which \(b\) precedes the first exterior point. Thus \(N_E(b\prec v\prec u)\le2N_E(v\prec b\prec u)\); equality only requires the latter subevent to exhaust the corresponding target event. The exchanges stay in the same real exterior order and do not supply an unproved \(2/3\) bound.
+
+For a width-four calibration of the need to preselect the price, replace the second 63-head tail in the preceding table by \((11,11,395,907,1931,3979,8095,16319,32703)\). This is true width four D9, with \(Z=10780,\ (N(ba),N(ub),N(vu))=(2972,2820,6866)\) and centers \((B,U,V)=(-1864,-2320,9818)\). Adding this center vector to twice the first 63-head vector in the table gives \((-3910,-52,-94)\); it rules out a fixed nonnegative price on the displayed directions even with these width-four calibrations, not a balanced pair in either poset.
+
+The former structured-finite scan comprised 42,939 **relaxed-box** checks; it is not needed by this proof. It was not a count of actual exterior orders or an assertion about tight endpoint minima on actual posets: it even allowed oversized \(n\) in some inputs and did not enforce all actual \(f\le\ell,d\le\ell\) relations. We do not transfer that box's extrema, nor the separately finite fixed \(43/10\) option for 47/55, to this paper theorem. Only the independently reconstructed sign proof is archived here, not the outside response or its script. No source grade changes.
