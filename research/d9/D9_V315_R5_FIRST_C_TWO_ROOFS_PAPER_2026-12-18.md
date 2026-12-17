@@ -1,6 +1,6 @@
 # V315 cid85/r5: the true first-c paper replacement for two roofs
 
-**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. The other **245** intervals of that replacement still bear weight in this proof route. The width-five normalized cid85/r2+r5 stays structured finite. The independently decoded r2 score is different and is not used or reproved here. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
+**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 below removes a disjoint further **129** on the original D9 route: **230/346** interval checks are retired, **116** still bear weight. The width-five normalized cid85/r2+r5 stays structured finite. The independently decoded r2 score is different and is not used or reproved here. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
 
 ## 1. Original law, and the three distinct counts
 
@@ -81,4 +81,46 @@ Appending the absolute full predecessor masks \((18,311,887,1919,3967)\) to the 
 
 In the extra \(h_a>0\) class, relaxing only \(T\) to degree eleven leaves a distinct structured-finite endpoint: at \(h_T=7\) the 45 inputs give 40/12/3 positive intervals by \(h_a=1/2/3\), with minima 80/1116/12728 by (1). The intermediate \(h_T=6\) is a midpoint since the last two roofs' added \(T\)-slots are both after \(S\)'s last hole and every other non-roof cutoff. Do not remove these 55 intervals. The true width-five chain tail \((18,319,895,1919,3967,8063,16255)\) gives \((N,N(b\prec a),Q)=(5762,2331,629)\) with \(T\) of degree eleven; appending 32639 alone changes it to \((6280,2544,-632)\) with \(T\) of degree twelve. Both models fail the strict minority condition \(3N(b\prec a)<N\), so the second is a score boundary of this enlarged mathematical class, not an original strict-minority or balance counterexample.
 
-Paper credit here is restricted to the true first-\(c\) D9 subdomain and to the named separate extension of that subdomain. The original grade, r2's separate historical paper route, and the wider ten-degree claim are not changed.
+In §§1–3, paper credit is restricted to the true first-\(c\) D9 subdomain and to the named separate extension of that subdomain. The original grade, r2's separate historical paper route, and the wider ten-degree claim are not changed.
+
+## 4. Second paper removal: \(h_a=h_u=0,\ h_c>0\)
+
+In this disjoint original r5 D9 subdomain each complete true outer word has \(Q_E\ge247\). It replaces another **129** of the original replacement's intervals: 60 six-label inputs/77 intervals with \(h_b=0\), and 48 inputs/52 intervals with \(h_b>0\). Together with the preceding 101 on \(h_c=0\), this retires **230/346**, leaving **116** on the original D9 route. The historical V315 finite support audit and the ten-degree version of the 346 count remain untouched.
+
+For fixed genuine \(S,T\) slots use
+\[
+ M(s,t)=st+\min(s,t),\quad C(s,t)=\sum_{j=1}^{s}\min(j,t),\quad
+ F_{B,p}=B M(s,t)+6(pt+\min(p,t))+9C(s,t).
+\]
+Here \(p\) counts the \(S\)-slots before \(R\); the repeated-hole term is an actual extra order, not a uniform multiplier.
+
+### Early \(b\): after the split, no additional loss
+
+The subfamily with \(c\) early is exactly what one obtains by requiring \(c\) before this same first exterior point, so §2's \(b,c,u\) early proof reserves at least **1134**. This is an identity of original-word subfamilies, not borrowing from a different exterior word. Now freeze one actual late \(c\)-hole. Classify genuine early head prefixes by bits \(1,2,4,8\) for \(v,R,S,T\), respectively. The 15 nonzero patterns have fixed \((\text{prefix count},\text{already decided score})\), in mask order:
+\[
+ (8,-64),(4,-8),(15,-30),(3,-6),(11,-22),(7,4),(33,18),(3,3),
+ (11,11),(7,49),(33,231),(6,15),(28,70),(20,104),(114,591).
+\]
+These are the true fixed bare moments: interleave the bare early orders of \(a,u\) (with \(v\) when marked early) and \(b\), then insert the marked early roofs after their specified true releases. No rank-cutoff class is enumerated to establish positivity.
+
+Only masks 1–5 can owe. For masks 2 and 3, \(R\) is early and \(F_{-2,0}\) is increasing in \(s\), bounded below by \(7-2t\). With late \(v\), \(t\le7\) and at most four true \(v\)-slots give at most \(4\cdot4\cdot7=112\) loss in mask 2; early \(v\), \(t\le6\) give \(15\cdot5=75\) in mask 3. In mask 1 the roofs have \(r\le5,\ s,t\le6\) slots. Take just \(R\)'s first true slot for its \(R\prec c\) hit. At \(S\)-hole \(j=1\) this gives at least 15, at \(j=2,3,4\) possible losses are at most \(24,25,9\), and later holes are nonnegative. For \(j\le t\) the two expressions with \(t=6\), per bare prefix, are \(32-16r+(9r-30)j\) if \(j\le r\) and \(48+r(9j-55)\) if \(j>r\); \(j>t\) already hits \(T\prec S\). Thus the whole mask owes at most \(8(24+25+9-15)=344\). In mask 5, \(R,T\) late have bound \(-2M(r,t)+6M(1,t)\ge-28\), hence at most 308. In mask 4, fix \(v,T\) in their genuine slots and restore \(R\) with price \(-2+3[c\prec v]+6[R\prec c]\). Positive runs cover all but possibly \(c\) in its first late hole, \(v\) before it and \(T\) after it; the remaining debt is at most 2. Keeping the true \(T\)-slot and restoring \(v\) immediately after \(c\) in that same hole gives at least 7, and has only the single unpaid predecessor slot for \(v\). This in-mask payment is used once.
+
+Now select one actually required early label in priority \(T,R,S,v\); this prevents counting the same outer word in two gates. For \(T\) none of masks 1–5 occurs; for \(R\) the always-available mask 15 supply 591 pays 2,3; for \(S\) it pays mask 5 after the in-mask-4 payment. On \(v\), mask 9 adds at least 220 (its 11 bare prefixes each allow at least two \(R,S\) recoveries with two \(R\prec c\) hits and at least one \(S\prec R\) hit). Thus \(591+220\) pays \(344+75+308\). All the late-\(c\) words in the early-\(b\) family therefore add nonnegative score.
+
+### Late \(b\): real late-slot grouping, including the sharp bare-37 case
+
+Since \(c,S,T\) wait for \(b\), the first exterior point must require \(R\) or \(v\). If \(R\) is early, \(p=0,\ B=-2+3[c\prec v]\). When \(b\) is late in its \(i\)-th outer hole, sum over all possible \(c\)-holes. With \(v\) early, for \(i=2,3\) the true split when \(c\) shares \(b\)'s hole provides a second \(S\)-slot if needed: at \(i=2\) this supplies at least 3 against the only later possible debt 3, and at \(i=3\) there is no later \(c\)-hole. For \(i=1\) with one base \(S\)-slot the losses per each of the three early \(v\)-prefixes are at most \(1,5,5\), or a total of \(-33\); with at least two base slots the first layer already pays. A late \(v\) before \(b\) duplicates the corresponding \(c\)-hole account. At its second or later late hole after \(b\), the \(c\prec v\) groups are positive and the two same-hole \(c,v\) orders total \(-M+18C\ge10s\), paying the only possibly later debt, at most 7. All those groups clear.
+
+If \(v\) is allowed late in this first-\(R\), late-\(b\) case, the first support is literally 37. Pair the early \(v\) account at \(i=1\) with the now genuine first late \(v\)-hole. With \(s=h_S=1,\ t=h_T\le5\), \(c\) in its first hole gives
+\[
+ 4F_{-2,0}(2,t+1)+F_{-2,0}(3,t+2)+F_{1,0}(3,t+2)=175-19t\ge80.
+\]
+The at most two later \(c\)-holes give at least \(35-12t\ge-25\) each, hence the lower bound **30**. If \(s\ge2\) the four first-hole contributions alone are at least \(4\cdot12\), the two same-hole orders add at least 40, and each later \(c\)-hole has at most \(4\cdot1\) deficit, covered by its split-\(v\) recovery of at least 6.
+
+If \(v\) is early but \(R\) is not fixed early, place \(b,R\) at actual late exterior holes \(i,\ell\); the early order \(a,u,v\) has two possibilities. On \(R\prec b\), at most \(3,4,3\) true \(R,c\) combinations in the three \(i\)-layers can lose, by at most \(5,3,1\) respectively, total at most 60 after both orders. If \(b\prec R\prec c\), the \(6(pt+\min(p,t))\) term with \(p\ge1\) pays the pre-existing debt of at most 7. On \(c\prec R\), put \(L=8-i,\ d=\ell-i+2\); actual slots satisfy \(s,t\le L,\ p\ge\min(s,d)\). If \(s\le d\), the \(S\prec R\) hit gives \(F_{-2,0}\) as a lower price, itself bounded by \(7-2L\). If \(s>d\), set \(p=d\); the resulting real-slot sum is discrete concave in \(t\). The \(t=1\) score is positive; at \(t=L\) it decreases with \(s\) and is bounded below by \((L+1)(6d-7L/2)\). For the genuine \(c\)-hole multiplicities, the three \(i\)-layers are respectively \((1,2,3,3),(1,2,2),(1,1)\) at \(\ell=i,\ldots,4\). The endpoint debts per placement are bounded by \((100,52,7,7),(63,21,5),(33,3)\), giving \(246,115,36\) before the two early orders. These bounds use the short explicit slot formula, not the old interval checks.
+
+Altogether the late-\(b\) debt is at most \(33+60+2(246+115+36)=887\), including the possible \(R\)-early part. The unchanged early-\(b\) reserve gives \(Q_E\ge1134-887=247\) on the same true exterior word.
+
+**True sharp calibration.** The absolute tail \((37,367,879,1919,3967)\) gives \((N,N(b\prec a),Q)=(4554,1290,6372)\), and changing just its first support to 45 gives \((3336,938,3957)\). Both are true width five, D9 and satisfy the strict minority. Their late-\(b\) scores are \(30,-33\); the new first-edge restriction removes 108 late-\(b\) words of total score 63, with \(c\)-hole scores \(83,-10,-10\). These are partial-group signs; neither whole exterior word is negative.
+
+**Acceptance / dependency.** W5 r5, frozen cid85 alias ord276 as in §1; true \(h_a=h_u=0,h_c>0\) subdomain, paper and independently audited. Original active mixed F remains F, while the later full D9 replacement loses another 129 interval checks, not calls from the historical four-support proof. The other head and score r2 are not transferred or recounted. Native grade net: zero.
