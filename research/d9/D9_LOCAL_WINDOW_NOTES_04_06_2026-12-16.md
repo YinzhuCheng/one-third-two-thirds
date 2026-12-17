@@ -2226,3 +2226,25 @@ For instance, with two remaining and \(z\) among them, one path edge has probabi
 | \((0,0,0)\), three-antichain | 6 | \(60936,42528\) | \(N(y_1\prec k)=29580\) for each \(k\), and each internal direction has numerator 30468 |
 
 The actual original-weight argument and these true counts were independently checked. This section changes no native catalogue grade or count.
+
+**A true pressure family for the seven narrower choices.** For the antichain case, one cannot simply replace the three \(y_1/k\) comparisons in the wide list with the three \(P/k\) comparisons and demand any uniform positive margin. Let \(A\) consist of a true 14-chain \(a_1<\cdots<a_{14}\) and a point \(x\) genuinely incomparable with that chain. Use an antichain \(K=\{u,v,c\}\) with exact predecessor sets \(D(u)=\{x,a_1,\ldots,a_7\}\), \(D(v)=\{x,a_1,\ldots,a_{12}\}\), \(D(c)=A\). Require \(A<P,d,y_1,\ K<Q,y_2,\ d<Q,g,\ y_1<y_2<y_3<b_1<\cdots<b_n,\ P<b_1\), and take only these generating relations and their transitive closure. In particular \(A\) is the exact common release of \(P,d,g\) after accounting for \(d<g\). This has true width six: \(K\cup\{y_1,P,g\}\) is a six-antichain and the six chains formed by \(A\)'s 14-chain followed by \(Y\) and the tail, \(x<v\), \(u<Q\), the singleton \(c\), the singleton \(P\), and \(d<g\) cover it. Here \(\nu(P)=9\), but this is neither globally D9 nor width four or five (e.g. \(\nu(x)=14,\nu(u)=13\)).
+
+The true tail has \(t=r=w=n\), so the all-right channel has multiplier \(J=n(n+1)(n+2)/3\) and dominates the other channels, which are \(O(n^2)\). In the retained word with the four names and \(y_1\) deleted, \(c\) always remains after the last \(A\). The counts are \(b_3=90,\ b_2=154+54,\ b_1=180\), where \(u\prec v\) occurs in 140 of the \(b_1\) words. For a direct reconstruction, there are 15 positions for \(x\) amongst the 14 chain labels. If it follows \(a_s\) (with \(s=0\) allowed), the number \(L_q(s)\) of real slots before the last \(A\) that are after both \(x,a_q\) is \(14-q\) when \(s<q\), and \(14-s\) otherwise. The sums for \(q=7,12\) are 77 and 27, with two late orders each. If both \(u,v\) are early, fix \(s\), use their suffixes of lengths \(L_7(s)\ge L_{12}(s)\), and count the two literal orders separately even at a common hole: \(\sum_{i=1}^{L_{12}(s)}(L_7(s)-i+1)\) gives \(u\prec v\), and \(\sum_{i=1}^{L_{12}(s)}i\) the reverse. This gives \(140+40\). All three late have \(15\cdot 3!\) true skeletons.
+
+On each of these actual skeletons the leading all-right counts for \(N,P_2\) are \((\ell+1)m,(\ell+1)(m-2)\) times \(J\), and an anchor of remaining rank \(i\) has \(P/k\) numerator \(i(m-2)J\) and \(y_1/k\) numerator \(imJ\). An internal comparison uses the exact relative order in that skeleton, not the marginal remaining-set probabilities. Summing gives the leading vector, in order
+\[
+ (N,N(P\prec y_2),N(P\prec u),N(P\prec v),N(P\prec c),
+   N(u\prec v),N(u\prec c),N(v\prec c),N(y_1\prec c)),
+\]
+equal to
+\[
+ J(8064,5376,1224,1824,2688,5432,6318,5418,4032)+O(n^2).
+\]
+Thus \(P/y_2\) and \(P/c\) approach the two ordinary boundaries; the other five narrower candidates approach values strictly outside the ordinary interval. Hence this specified seven-pair narrower list has no uniform positive margin over its proposed scope. For finite checks, the complete original vectors at \(n=2,20\) respectively are
+\[
+\begin{split}
+ &(2216568,1451544,354114,503214,690648,1458084,1675056,1433256,1061064),\\
+ &(57992520,38699592,9247698,13486398,19242096,38649060,44703660,38289660,28852272).
+\end{split}
+\]
+By contrast the fixed \(y_1/c\) comparison works uniformly: \(D(c)=A\) puts \(c\) among the remaining anchors in every group; its mean rank is \((\ell+1)/2\), since the remaining anchors are an antichain with equal original order weights in that group. Multiplying the two bounds on \(W_e/W\) gives \([3/7,1/2]\) for this same named pair in each group and hence globally. This is a countercontrol to a narrower candidate table, not to the wide-list theorem or to the conjecture. Both the interleaving calculation and the complete finite examples were independently checked.
