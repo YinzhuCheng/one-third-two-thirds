@@ -1883,6 +1883,75 @@ Nevertheless the rectangle \(6\le q_v\le L,\ L<q_C\le5L\) has deficit 492 **per 
 
 The conjectural bound with the additional restriction \(c\le V+1\) is **not** decided here. It is not equivalent to a near-\(1/2\) probability bound on \(C\prec v\). For example the same actual exterior-chain construction with \(h=(0,L,0,L,L,0,5)\) for \(L\ge5\) has \(c=V\), yet \(\Pr(C\prec v)\to1/3\). In leading order the three marks \(b,C,v\) occupy three distinct long holes (\(\Theta(L^3)\)); the actual relation \(b<C\) gives the normalized \(C\) position density \(2x\), and the \(v\) position is asymptotically independent uniform. The comparison integrates to \(\int_0^1 2x(1-x)\,dx=1/3\). Shared holes and any bounded initial positions have only \(O(L^2)\) completions. These are true mechanism boundaries, not a source-grade or coverage change.
 
+### NEON-D9-1217-O：长尾的 \(c\le V+1\) 子域和精确渐近临界
+
+这是项目复核后的数学补充，不公开外援原稿或核验脚本。沿用上面的真七头 \((0,0,1,1,3,5,5)\)，外部全真等 \(a\)，固定一条完整真实外词。记实际截止 \((0,B,U_0,V,c,f,g)\)，只保 \(0\le B\le c\)、\(0\le U_0\le\min(f,g)\)、\(0\le f,g\le5\) 与真实结构，不对 \(B,V,c\) 加统一度数帽。仍设 \(D=\delta(ub)\)、\(Y=\delta(vu)+\delta(Cv)+\delta(FC)+\delta(GF)\)，三价 \(A=2D+19Y,\ H'=17D+16Y,\ P=D+2Y\)。本节证明：
+- \(c\le V+1\) 时每条真实外词有 \(A,H'\ge0,\ P\ge21\)；三者从真实模型分别取到 \(0,0,21\)。
+- \(A,H'\) 在 \(c\le\rho V\) 下对充分大 \(V\) 同时严格正的最大斜率是 \(\rho_*=\sqrt{133/48}\)，**闭端亦成立**，这里的闭端独立核准为 \(V\ge544\) 足够。对 \(\rho>\rho_*\)，有真外链使 \(A<0\)；没有声称更小 \(V\) 的临界闭端或 \(P\) 有同一渐近临界。
+
+这补足的是前节 L 中未证的附加窗口猜想，不把它等同于任何 \(C\prec v\) 的近 \(1/2\) 概率界；L 的真 \(c=V\) 模型仍允许相应概率趋 \(1/3\)。结论依赖独立短整数矩及无界尾公式，属**结构化有限**，不计原键、评级或旧核撤退量。
+
+#### 真尾系数及各自的短底分母
+
+令 \(x=(B-5)_+, y=(V-5)_+,z=(c-5)_+\)，故 \(x\le z\)，并把 \(B,V,c\) 夹到 5 得 \(B_0,V_0,c_0\)。对固定价格，\(q_0\) 是全部真实早孔的完整短底总分，**不**因没有某种晚标签而置零。晚标签的夹截止必须达 5 才触发对应系数，实际没有该晚孔时其乘子为零。把真尾总分写成
+\[
+q_0+q_v y+q_C z+q_{bC}T_{bC}+q_{Cv}T_{Cv}+q_{vC}T_{vC}
+       +q_{bCv}T_{bCv}+q_{bvC}T_{bvC}.
+\]
+下式每次只按真实顺序计一次，设 \(p_j=\min(j,x), d_j=\min(j,y), e_j=(y-j+1)_+\)：
+\[
+(T_{bC},T_{Cv},T_{vC},T_{bCv},T_{bvC})
+=\sum_{j=1}^z(p_j,e_j,d_j,p_j e_j,p_jd_j+\min(p_j,d_j)).
+\]
+最后的交项包含 \(b,v\) 共享真孔并都在 \(C\) 前的第二份真实恢复：两种 \(b,v\) 次序的短价相等，系数只取其中一个指定真序的矩。若 \(C,v\) 同孔，按实际 \(C\prec v\) 或 \(v\prec C\) 分别进入两列，不把其中一序扔掉。
+
+可复建短矩的整数规则：枚举 160 个真实七头线性扩张，早段逐实名按完整真实次序取非降孔号、满足各自夹截止；每个真实词用同一价一次。某个晚序系数令该晚序恰为头词末序，并把这些名字同收于虚拟固定第六孔，其余名字仍留真实早段；合法的同孔实名顺序由真头词保留。\(q_{bvC}\) 任选一种合法的 \(b,v\) 真顺序，再核对另一种同价，不乘第二次二。独审短底 \(B_0\le c_0\le\min(5,V_0+1)\) 有 \(91\times76=6916\) 形态（91 个实际 \((U_0,f,g)\)），三价最小 \(0,0,21\)。另 \(V_0=5\) 时纯 \(q_v\) 有 1911 形态，三价最小 \(1080,372,114\)；\(V_0=c_0=5\) 的混合系数有 \(6\times91=546\) 形态；真正 \(B_0=5\) 可触发双晚叶时的三次系数只有 91 组。\(y=0,z=1\) 的完整短边带最小 \(28008,33204,3444\)。这些分母分别负担各短断言，不视为扫过任意长尾。三底锐例是同一正本的尾 \((31,191,447,959,1983)\)、\((27,155,447,959,1983)\)、\((31,159,447,959,1983)\)，其原数依次 \(N=520,755,670\)，按 \(ub,vu,Cv,FC,GF\) 的真实命中分别是 \((186,178,198,176,140),(225,331,290,176,238),(225,246,256,176,218)\)。
+
+#### \(c\le V+1\)：真前缀不等式加短矩余量
+
+\(z=0\) 用真正 \(q_v\) 核；\(y=0,z=1\) 用上面的整边带。余下 \(z,y\ge1\) 且 \(z\le y+1\)。当 \(z\le y\)，\(T_{bC}\le T_{vC}\le T_{Cv}\)，且
+\[
+T_{bvC}-2T_{bCv}=\sum_{j=1}^z p_j(3j-2y-1)\le0.
+\]
+完整 \(y\) 项的符号由权 \(j\)、非增 \(p_j/j\) 与非减 \(3j-2y-1\) 的反序 Chebyshev 得出（\(\sum_{j=1}^y j(3j-2y-1)=0\)）。截成真实初段仍非正：在唯一变号前各项非正，变号后被去掉的尾全非负。**不能**说每个初段都不大于全和。若 \(z=y+1\)，则 \(T_{vC}=T_{Cv}+y\)、\(T_{bC}\le T_{Cv}+y+1\)，最后一项给 \(T_{bvC}-2T_{bCv}\le2T_{Cv}+y\)。
+
+对 \(A\)，共同短窗核给 \(q_0\ge26229,q_v\ge4485,q_C\ge-1161,q_{Cv}\ge681,q_{Cv}+q_{vC}\ge792\)，并保同窗合计 \(q_0+q_C\ge28008,q_v+q_C\ge6264,q_v+q_C+q_{vC}\ge6375\)。仅当 \(x>0\) 时才读 \(q_{bC}\ge-33,q_{bCv}\ge141,q_{bvC}\ge-72,q_{bCv}+2q_{bvC}\ge195\)。实际截断负部后的 \(q_{bCv}+2\min(0,q_{bvC})\) 应用下界 **141**，不能照搬 195。若 \(z\le y\)，以合并的二次正额付 \(T_{bC}\)，三次经上述真实初段非负，线性至少 \((4485-1161)y\)。若 \(z=y+1\)，保守余量是
+\[
+27975+6270y+615T_{Cv}+141T_{bCv};
+\]
+其中 \(27975=28008-33,\ 6270=6375-33-72,\ 615=792-33-2\cdot72\)。当 \(x=0\) 相应负项根本未触发，此保守下界仍安全。\(H'\) 与 \(P\) 的其余相关尾系数均非负，唯一可能为负的 \(q_{vC}\) 分别 \(\ge-600,-48\)，而 \(q_{Cv}+q_{vC}\ge912,96\)；\(z=y+1\) 时，多出的一次项分别由 \(q_v+q_C+q_{vC}>0\) 与 \(q_v+q_{vC}>0\) 支付。故二价不低于所需短底，且所有计算均对原词的有符号质量。
+
+#### 渐近斜率与经独审核准的闭端
+
+余下只需 \(z\ge y>0\)。令 \(r=z/y\)，若 \(x>0\) 再令 \(\alpha=x/y\)、\(s=\min(x,y)\)。直接将真实求和按 \(x\le y\) 或 \(x\ge y\) 切开，\(T_{bvC}/T_{bCv}\) 的三次主项比分别为
+\[
+\frac{6r-3-\alpha^2}{3-3\alpha+\alpha^2}\quad(\alpha\le1),
+\qquad 6\alpha r-3\alpha^2-1\quad(\alpha\ge1).
+\]
+在 \(\alpha\le r\) 上各按自己的范围非减，所以至多 \(3r^2-1\)。实际整数余项给精确不等式
+\[
+T_{bvC}\le(3r^2-1)T_{bCv}+(2z+1)s,\qquad
+T_{bCv}\ge s y^2/6,\qquad T_{bC}\le r^2 s y.
+\]
+例如 \(T_{bvC}\) 对其三次主项的补项是 \(s(6z+3\max(x,y)-3s+4)/6\)，而 \(T_{bCv}\) 的补项非负。这样的余差来自含实际同孔项的求和，不是假设连续体积等于离散词数。91 个触发短窗里 \(A\) 恰有八个 \(q_{bvC}<0\)，其比 \(q_{bCv}/(-q_{bvC})\) 最小 \(351/48=117/16\)，下一最小 \(309/33=103/11\)；\(H'\) 两个三次系数均非负。546 个相关二次窗的临界 \(1/2+q_{Cv}/(2|q_{vC}|)\) 只在 \(q_{vC}<0\) 时读，最小为 \(A\) 的 \(285/83\)、\(H'\) 的 \(216/41\)。在 \(r\) 低于这些值时，用 \(T_{Cv}=(y^2+y)/2\)、\(T_{vC}=(r-1/2)y^2+y/2\) 即可逐项看非负。
+
+令 \(1<\rho<\rho_*\)、\(\rho_1=(\rho+\rho_*)/2\)、\(\varepsilon=117/16-(3\rho_1^2-1)>0\)。取
+\[
+V\ \ge\ 5+\left\lceil\max\left(1,\frac{5(\rho-1)}{\rho_1-\rho},
+\frac{6(2\rho_1+1+33\rho_1^2)}{\varepsilon}\right)\right\rceil .
+\]
+从 \(c\le\rho V\) 得 \(r\le\rho_1\)。\(A\) 的正三次差用 \(\varepsilon s y^2/6\) 付尾余量和 \(33\rho_1^2sy\) 的 \(bC\) 债；若 \(q_{bvC}\ge0\)，改用 \(q_{bCv}\ge141\)。二次非负，一次至少 \((4485-1161\rho_1)y>0\)；\(H'\) 各部同样按前述非负并有真正基座／晚 \(v\) 正额。\(x=0\) 没有 \(b\)-尾可欠，\(\rho\le1\) 或 \(z\le y\) 用前节的真实窄窗付清。反向 \(\phi>\rho_*\)，置 \(B=c=\lfloor\phi V\rfloor,U_0=f=0,g=5\)，取长 \(c\) 的真外链，每点完整前驱为全部更早外点、\(a\)、以及其零基外位达到截止的各头点。用上述触发极端窗的同一式，\(A\) 对 \(V\) 的三次系数为 \(133/2-24\phi^2<0\)，故确有完整真外链翻负（仍保两枚孩子的上界，不是完整 D9 反例）。
+
+最后 \(c\le\rho_*V\) 时对 \(y\ge539\) 有 \(r\le\rho_*+10/(3y)\le7/4\)。非极端窗可取 \(\rho_1=7/4,\ \varepsilon=103/11-131/16=207/176\)，对照前一余差界，539 已足。唯一极端窗的 \(A\) 真实向量依次是
+\[
+(50109,15975,-1161,-33,3426,-564,351,-48).
+\]
+在 \(y\ge10\)、\(r\le2\) 下，\(\rho_*\le5/3\) 及 \(T_{bCv}\le y(y+1)(y+2)/6\) 使超出临界的三次损失至多
+\[
+(800/3)(1+1/y)^2(1+2/y)y^2\le387.2y^2.
+\]
+尾余项额外损失至多 \(48(4y+1)y\le196.8y^2\)，\(bC\) 债至多 \(132y^2\)，和为 \(716y^2\)。另一方面真二次净项 \(3426T_{Cv}-564T_{vC}\ge867y^2+1431y\)，一次 \(15975y-1161z>0\)。故极端窗也真严格正；对所有触发窗合起来 \(V=y+5\ge544\) 足够。以上闭端是项目独审的额外论证，不以其他未签的渐近推测作依据。
+
 ## Two children with different complete predecessor sets: fixed-price repair
 
 Use a true ideal \(H_7=(a,b,u,v,C,F,G)\) with complete masks \((0,0,1,1,3,7,5)\); \(F\) waits \(a,b,u\), while \(G\) waits \(a,u\). In the seven-head domain every ordinary outside point \(e\) is above \(a\) and satisfies \(v<e\) or \((u<e\text{ and }(b<e\text{ or }G<e))\), with complete D9. In the eight-head version replace \(G\) by the two actual \(G_1,G_2\), both complete D5, and require D9, width at most five, and that every ordinary outsider above \(a\) waits at least one of \(u,v\). Neither positive result assumes strict minority. These are mathematical domains, not identified original proof obligations.
