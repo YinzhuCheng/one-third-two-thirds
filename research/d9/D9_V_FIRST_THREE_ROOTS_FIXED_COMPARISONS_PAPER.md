@@ -280,3 +280,34 @@ For replay the nonzero debt groups in retained-gap order (restored coordinates r
 There are 125 retained groups. The **7,892** actual gap vectors counting face overlaps deduplicate to **6,412**. A separate **6,412**-cutoff full-ideal recurrence (5,392 in its stronger gate) cross-checks the weak envelope, not an extra additive bearing kernel. It finds calibration minimum 2872, attained with actual suffix \((95,479,991,2015)\), width five, D9, \(Z=1417,\delta(ba)=-97\). The installed proof certifies 259, not analytic sharpness of 2872.
 
 True controls after the eight-head: suffixes \((135,399,911,1951,4031)\) and \((31,351,863,1887,3967)\) force conflicting feasible ratios for merely adding \(\lambda\delta(TR)\) to the old bank: \(\lambda\ge13131/10167\) versus \(\lambda\le378/810\). Their new \(P_2\) totals are 9216 and 7884. The true twin control \((15,287,799,2015)\) has whichever fixed old root score \(-2490\), new total 15730. All three are actual width five, D9 and strictly minor at \(b\). This is a separately audited mathematical module only; neither width's original keys nor the earlier 17-item seven-head transfer are affected.
+
+## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
+
+Keep the true physical seven-point ideal \((a,b,u,v,W,S,R)\) with original masks \((0,0,1,1,3,5,7)\), let \(H_6\) omit \(R\), and fix \(X=R\). The literal \(R\) has full true mask 7, is \(H_6\)-exterior-minimal, and is actually incomparable with \(v\). The [existing six-head witness proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/061a2a5759c4d049ebab356ed5ec74346f18022c/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L143-L189) uses **only** this genuine condition on the first exterior point of \(H_6\): it waits at least one of \(v,W,S\), or it waits both \(b,u\). Under the original D9 budget and actual exterior-above-\(a\) entrance, the same fixed \(Q=8\delta(ub)+\delta(vu)+3\delta(WS)\) is at least 21 on every complete true exterior order **after also erasing** \(X\) and restoring all its legal real placements with the true weights. It need not be positive after conditioning on a single location of \(X\) in the un-erased word.
+
+**Nine mode-0 bridges.** Use the complete original \(K_v=P\setminus U(v)\), with true first four fixed and its physical masks selected by lexicographic minimization, not exhaustion. If an actual first outside point of \(H_6\) misses each of \(v,W,S\) and misses at least one of \(b,u\), all of its strict predecessors lie in \(H_6\) because it is first outside, and their mask is at most 5 on \(\{a,b,u\}\). It is in true \(K_v\) and can be placed after the same first six names but strictly before the actual physical \(R\) of mask 7, improving the complete canonical word. This is impossible, whether \(M\) is displayed or there is no eighth displayed name. The original true singleton-private-ideal entrance ensures each outside point waits \(a\). No assumption that a true nonroot waits both \(b,u\) is introduced here.
+
+**The one mode-1 bridge.** For cid24/r12, the original mode requires actual \(K_v=H_6\cup\{R\}\); every genuinely outside point apart from the fixed witness \(R\) therefore waits \(v\). If \(R\) itself is first, it waits both \(b,u\), so the same first-point condition holds. The historical 1796/3466 row is not an accepted current grade. The exact mode-1 tag is \([0,[0,1,2,3],[0,0,1,1,5,3,7],1]\); do not merge it with a mode-0 tag or infer mode 1 for the other bare rows.
+
+**All ten exact original singleton aliases, phase 0.** Erasing all beyond \(H_6\) from each original reference gives the same \(012354\), hence \(ub,vu,WS\), physical \(21,32,45\), are fixed legal reverse comparisons. The new weights are not the old source bank. Frozen 085 packet SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\).
+
+| cid/r | flat0 | mode | printed (M) | complete original reference | original colex |
+|---|---:|---:|---:|---|---|
+|88/7|425|0|19|`01235467`|`[[1,1],[8,1]]`|
+|88/8|426|0|19|`01235476`|`[[8,1],[15,1]]`|
+|89/6|432|0|23|`01235467`|`[[1,1],[8,1]]`|
+|89/7|433|0|23|`01235476`|`[[8,1],[14,1]]`|
+|90/4|438|0|37|`01235467`|`[[1,1],[8,1],[10,1],[15,1]]`|
+|90/5|439|0|37|`01235476`|`[[1,1],[15,1]]`|
+|90/6|440|0|37|`01235746`|`[[1,1],[14,1]]`|
+|24/1|156|0|—|`0123564`|`[[1,2],[10,2],[11,1]]`|
+|24/3|158|0|—|`0123654`|`[[1,1],[8,1],[11,1]]`|
+|24/12|167|1|—|`0123546`|`[[1,3],[3,1],[8,1]]`|
+
+Independent exact source replay leaves ten positive U singletons in the 338-key / 459-alias W4 v-first remainder after the 27 relevant later exits from the 364/486 snapshot. Numeric-ordered outer compact JSON array＋LF SHA-256 typed / raw grouped / original-colex:
+\(\mathtt{42d76ab8f2f3436144897e46a21898ff96b074cc0026dd8efe34efd2de09b607}\) /
+\(\mathtt{2ff735362395835252caf7fba65f5f85d3de77f72dc395ee966e542bbc3f0f2c}\) /
+\(\mathtt{1a2a426fde1e0a0773f2decab513839393bc6d73df40b66fb463b840bbfb35cf}\).
+Group codec \([tag,aliases]\), aliases \([phase,cid,r,D,T,mode]\) with colex seventh in last digest. All other bare candidates and all W5 grades are excluded.
+
+Real weak-gate control: \(H_6\) followed by complete masks \((7,19)\), width four and max degree six, \(Z=365,N(ba)=120\). The original legal exterior order \((\mathrm{raw}\,7,\mathrm{raw}\,6)\) has 152 head restorations and score 279; its first exterior is not \(R\), and waits \(W\) but not \(u\). This illustrates the strictly weaker first-point condition, not a missing part of the signed proof. No new finite test is required.
