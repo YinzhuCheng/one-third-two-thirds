@@ -984,3 +984,69 @@ Words \(b\prec v\prec u\) have prefix \(a,b,v\) or \(b,a,v\); moving \(b\) just 
 For a width-four calibration of the need to preselect the price, replace the second 63-head tail in the preceding table by \((11,11,395,907,1931,3979,8095,16319,32703)\). This is true width four D9, with \(Z=10780,\ (N(ba),N(ub),N(vu))=(2972,2820,6866)\) and centers \((B,U,V)=(-1864,-2320,9818)\). Adding this center vector to twice the first 63-head vector in the table gives \((-3910,-52,-94)\); it rules out a fixed nonnegative price on the displayed directions even with these width-four calibrations, not a balanced pair in either poset.
 
 The former structured-finite scan comprised 42,939 **relaxed-box** checks; it is not needed by this proof. It was not a count of actual exterior orders or an assertion about tight endpoint minima on actual posets: it even allowed oversized \(n\) in some inputs and did not enforce all actual \(f\le\ell,d\le\ell\) relations. We do not transfer that box's extrema, nor the separately finite fixed \(43/10\) option for 47/55, to this paper theorem. Only the independently reconstructed sign proof is archived here, not the outside response or its script. No source grade changes.
+
+## NEON-D9-1217-AA: exact middle-gap loss and an additional true support
+
+Use the same genuine four heads \(g=39,47,55,63\), physical \((a,b,u,v,F,C,G)\) with complete masks \((0,0,1,1,5,7,g)\). Append \(s\) with complete predecessors \(\{a,b\}\) (mask \(3\)), incomparable with the other old head labels beyond \(a,b\); the resulting eight labels form a true ideal, and all other exterior points are above \(a\). As before \(\delta(ij)=3N(i\prec j)-Z\); write \(B=\delta(ba),U=\delta(ub),V=\delta(vu)\). Three letters inside \(N(\cdot)\) specify their original relative order, not necessarily consecutive letters. All counts below are of actual complete extensions with their original multiplicities.
+
+### The exact middle-gap defect
+
+In this paragraph, each exterior point other than \(s\) waits at least one of \(u,v\) or is above \(s\) (either condition suffices for that point). The true first-word partition is \((b,a)\), \((a,b)\), the event \(u<b\), and the event \(v<b<u\): only \(a,b\) can be minimal, and in the last event \(a,v\) must start the word. Exchanging the first two letters pairs the first two classes, so \(3N(vbu)=-2B-U\). Set \(E_{\rm gap}=N(v<b<u\text{ with an exterior point strictly between }v,b)\), and \(M=N(b<s<v<u)\). In \(b<v<u\) either \(s\) has already appeared (the \(M\) part), or \(v<s\) and the word begins \((a,b,v)\) or \((b,a,v)\). Move \(b\) after \(v\) in the latter two prefixes: the common image begins \((a,v,b)\), every such target has the two stated inverse prefixes, and within \(v<b<u\) the only obstruction to the target prefix is an actual exterior point in the gap. Thus
+\[
+ N(bvu)-2N(vbu)=M-2E_{\rm gap},\qquad
+ 3\big(M+N(vub)\big)=Z+6B+3U+V+6E_{\rm gap}.
+\]
+The last identity follows by taking \(v<u\) as the disjoint union of \(bvu,vbu,vub\). It controls a **sum**; \(vub\) puts both \(v,u\) before \(s\) since \(b<s\), so the identity does not by itself bound \(N(s\prec v)\) or \(N(s\prec u)\) from below.
+
+### The real prefix comparison and the two \(s,v\) endpoints
+
+Now suppose all other exterior points are above \(s\); no width or degree bound is needed in this conclusion. Only \(a,u,v,F\) can occur before \(b\) and \(E_{\rm gap}=0\). Put \((w,x,y,z)=(N(vbu),N(vub),N(uvb),N(ubv))\). The \(M\)-identity implies \(3w+x\le Z/3\) if \(V\le0\). Also \(y\le2z\): a word in \(uvb\) begins \((a,u,v,b)\), \((a,u,v,F,b)\), or \((a,u,F,v,b)\), classified by whether \(F\) appears before \(b\). Moving \(b\) to the near side of \(v\) gives \((a,u,b,v)\) or \((a,u,F,b,v)\), respectively. The image classes are disjoint and have at most two preimages. This changes no actual exterior word, and preserves the true dependencies of \(F\) and the later points. If \(U\le0\), then \(x+\frac32y\le x+y+z\le Z/3\). One third of the first bound plus two thirds of the second proves \(N(v<b)=w+x+y\le Z/3\).
+
+Let \(A=N(s\prec v)\), \(T=N(b\prec v\prec G\prec s)\) for \(g=47,63\) (zero for \(39,55\)), and \(X=N(s\prec v\text{ with some genuine }s\text{-private successor strictly between})\). This identifies the exact two obstructions to exchanging \(s,v\). In \(s<v\), the swap is possible except for the \(X\) words; the true prerequisite \(b\) is already before both. In \(b<v<s\) it is possible except for the \(T\) words. Indeed every exterior successor of \(v\) is already a successor of \(s\) under the exterior hypothesis, and the only possible old-head \(v\)-private successor is \(G\) in the \(47,63\) heads. Therefore
+\[
+ 2A=Z-N(v<b)-T+X.
+\]
+In particular on the \(39,55\) heads, the forward inclusion \(U(v)\subseteq U(s)\) gives \(\Pr(s\prec v)\ge1/3\) under \(U,V\le0\). The opposite inclusion \(U(s)\subseteq U(v)\) gives \(X=0\) and \(\Pr(s\prec v)<1/2\), since \((a,v,b)\) is a genuine initial prefix and \(N(v<b)>0\). When the **complete true** strict successor sets agree both endpoints hold in the \(39,55\) heads. Sharing only exterior successors is not enough for the lower end when \(G\) is private. None of these claims requires a finite cutoff check.
+
+### True boundary models (not conjecture counterexamples)
+
+After the same first eight labels (seven-head and \(s\)), the following are complete appended masks. All hits can be rebuilt by the ordinary ideal recurrence: append each true available point; when a comparison's second point is appended, add the child's extension count if its first point has already appeared. Use the real head and exterior masks without truncating later relationships.
+
+| \(g\) and tail | width / max degree | \(Z\) | \(N(ba),N(ub),N(vu)\) | \(N(su),N(sv),N(sF),N(sC),N(sG)\) |
+|---|---:|---:|---|---|
+| \(55;\ 135,423,1015\) | \(4/9\) | 1409 | \(459,440,229\) | \(304,953,942,963,1341\) |
+| \(39;\ 135,135,1023,183\) | \(5/9\) | 17382 | \(5742,5240,2932\) | \(3870,11670,12648,11760,16122\) |
+| \(47;\ 239,495,1007,2047\) | \(4/8\) | 372 | \(111,123,117\) | \(58,115,265,171,284\) |
+
+The first two fail **all five listed** \(s\)-incident comparisons as balanced candidates, not every possible comparison. Their \(s\prec v\) values are above \(2/3\), so they are not lower-end failures. The last model has \(U,V<0\), the same exterior successors for \(s,v\), and precisely the private head successor \(G\) for \(v\); \(115/372<1/3\) demonstrates the missing lower-end hypothesis. This last count splits in the swap identity as \((N(v<b),T,X)=(78,64,0)\), so the exact obstruction to the lower endpoint is \(78+64>372/3\). Its \(N(s\prec C)=171\) is a separate positive check of the alternative below.
+
+### The private-\(G\) alternative: two true original weights for \(s\prec C\)
+
+For \(g=47,63\), use the alternative hypothesis that every exterior point other than \(s\) is above all of \(s,v,C\). It need **not** be above \(G\). There is no degree, width, minority, or sign condition on the other scores in this alternative. Delete \(F,G\) and hold both a true six-core order and a true complete exterior word \(E\). The six labels \((a,b,u,v,C,s)\), with complete masks \((0,0,1,1,7,3)\), necessarily all come before \(E\). With one-based core rank put
+\[
+ x=7-\operatorname{rank}(u),\qquad
+ y=7-\max(\operatorname{rank}(C),\operatorname{rank}(v)).
+\]
+Let \(K_F,K_G\) be the number of actual \(E\)-points before the first respective true successor, using the word length if there is none. These constants depend on \(E\), not the six-core order.
+
+For \(g=47\), \(F\parallel G\). Their exact restore weight is \((x+K_F)(y+K_G)+y+\min(K_F,K_G)\): the last two terms are the second real same-slot order in their common core and exterior slots. For \(g=63\), \(F<G\), and that weight is
+\[
+ xy-\binom{y}{2}+K_Gx+\sum_{j=1}^{K_G}\min(j,K_F).
+\]
+For each core \(G\)-slot the required \(F\)-slots give the first two terms; its \(j\)-th exterior slot contributes \(x+\min(j,K_F)\). Equal-slot recovery has just the true \(F<G\) order. The weights are nonnegative combinations of the following five original moments.
+
+| core function | total | hits of \(s\prec C\) |
+|---|---:|---:|
+| \(1\) | 37 | 23 |
+| \(x\) | 136 | 79 |
+| \(y\) | 48 | 23 |
+| \(xy+y\) | 228 | 102 |
+| \(xy-\binom y2\) | 169 | 79 |
+
+For a hand count, besides \(a\) the labels before \(u\) can be \(\varnothing,\{b\},\{v\},\{b,v\},\{b,s\},\{b,v,s\}\). The pairs (total, hit) are \((8,4),(12,6),(2,1),(6,3),(4,4),(5,5)\) and the \(u\)-ranks are \(2,3,3,4,4,5\). The sole departure from \(\max(\operatorname{rank}(C),\operatorname{rank}(v))=6\) is when \(s\) is last, as every other label is below \(C\) or is \(v\); then the maximum is 5. Those \(s\)-last counts split \(3,5,3\) at \(u\)-ranks \(2,3,4\) and give no hits. This gives the five displayed moments with no cutoff test. Their nonnegative original-weight mixtures therefore give
+\[
+ 17/38\ \le\ \Pr(s\prec C)\ \le\ 23/37
+\]
+first for each fixed exterior word, and then for the original law. This is a different conclusion from an \(s,v\) endpoint claim with a private \(G\).
+
+The bounds and controls are mechanism statements only; no original source key or grade changes.
