@@ -82,7 +82,7 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 ## M2｜按真实重数恢复删去的实名点
 
 - [D135 单阻断的纸笔替代](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c499124b82ef52996f05badc6b11efa0b4d33593/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L3114-L3143)：裸 135 须合计同一删去 h 的真实外词下的两处插位。仅机制结果，不计原目录键。
-- [两点真孔：四矩与交孔二阶矩](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41cc6e0b9d5ad66aff588d2b23ee5dc4a3fc6033/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1505-L1574) · [两点各至多九枚不可比：三点共同真链的七候选纸笔界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41cc6e0b9d5ad66aff588d2b23ee5dc4a3fc6033/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1576-L1645)。后者保证 `[101/300,199/300]`，并给两点链的真反控。均为机制结果，不计原目录键。
+- [两点真孔：四矩与交孔二阶矩](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41cc6e0b9d5ad66aff588d2b23ee5dc4a3fc6033/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1505-L1574) · [两点各至多九枚不可比：三点共同真链的七候选纸笔界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f8e6bcfa4c1e9136e74889fc6d819059fd7f8fcd/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1576-L1654)。后者保证 `[101/300,199/300]`，并列出两点链和原项迁移的真反控。均为机制结果，不计原目录键。
 
 **固定余序才有截止向量。** 设真实余序有 $m$ 枚点，把插位编号为此前已有几枚余点的 $0,\ldots,m$。每枚待回插实名的上界是它第一个实际余序后继的位次减一；没有后继则为 $m$。向量保留这些同时来自同一余序的上界。若有真实余序前驱，下界是最后一个此类前驱的位次；没有则为 0。待回插标签间的真实偏序和同隙的合法实名顺序仍须保留。例：两条独立二点链 $u<x,\ v<y$，固定余序 $xy$ 或 $yx$，截止向量分别是 $(0,1)$、$(1,0)$；把两坐标的可能值各自列完再相乘，却会捏出 $(0,0)$、$(1,1)$。
 
