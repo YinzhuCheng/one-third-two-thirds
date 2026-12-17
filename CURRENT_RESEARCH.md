@@ -1,3 +1,13 @@
+## 现役路线与历史区分
+
+- **D9 原目录**：从[机制地图](research/d9/README.md)进入；[宽度验收活账入口](research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)与[逐键原证](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)为准。
+- **Early Prefixes／不限度数**：[B.6 证明正文](research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md)，含[单列的范围／承重索引](research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L93)，不是 D9 原目录。
+- **通用机制／历史档案**：[结构接口接续](increments/2026-10-19/START_HERE.md) · [下方日期档案](#research-archive) · [研究总入口](README.md)。
+
+## Research archive
+
+以下是原有导航及日期记录，不作为新的现役数值或覆盖声明。
+
 ## D9 现役入口
 
 D9 当前研究从[机制证明地图](research/d9/README.md)进入；证明等级与原键数字以[宽度验收账](research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md)为准。下方历次快照保留原状。
