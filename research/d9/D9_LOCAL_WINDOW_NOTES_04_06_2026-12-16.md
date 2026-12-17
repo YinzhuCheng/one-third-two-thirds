@@ -1769,3 +1769,44 @@ For the fourth, \(j_3\ge j+1,\ t\le9-m\) give \(p_2-s_3\le F_m(j)=j/m-\beta_{\mi
 Use the five inequalities for the full original probabilities. Put \(\epsilon=1/120,\ \ell=1/3+\epsilon,\ u=2/3-\epsilon\). If \(p_2\in[\ell,u]\), use it. If \(p_2<\ell\), then \(7/18\le d_2<\ell+1/4<u\), so \(d_2\) works. If \(p_2>u\), the fourth forces \(s_3>\ell\) and the third gives \(s_2<u\). If neither \(Q\)-pair lies in \([\ell,u]\), then \(s_2<\ell,\ s_3>u\), so \(1-(p_2+s_3-s_2)<3\epsilon\); the last inequality gives \(1-(p_2+s_3-s_2)>u/3-7/36=3\epsilon\), a contradiction. The proof uses no cutoff or support enumeration.
 
 **True width-five calibration.** On roster \((x_1,\ldots,x_6,P,Q,d,z,w)\) take complete predecessor masks \((0,1,3,1543,1551,1887,0,256,0,3,3)\), with \(x_1<\cdots<x_6\). Then \(U(d)\setminus\{Q\}=U(P)=\{x_6\}\), \(U(Q)=\varnothing\), and the common strict predecessor set after deleting \(d\) is empty. The true width is five and maximum degree is nine. For \(Y=(x_1,x_2,x_3)\), the 2,592 original words give the four named candidate numerators \((648,1008,180,620)\): only \(d\prec y_2\) is balanced and it attains \(7/18\). If instead \(y_3=x_5\), the last numerator is 1,680. Direct ideal counting was used to check this model, not as an input to the theorem. No native reference, proof grade, or directory count is added.
+
+### The same three marks with genuinely different \(P,d\) deadlines
+
+The right ends of the \(P,d\) windows can differ, in either direction. Keep the three-mark version of §48, and assume
+\[
+ D(P)=D(d)=D(Q)\setminus\{d\},\qquad U(Q)\subseteq U(P),\qquad
+ y_i<u\ \ \text{for every }u\in U(d)\setminus\{Q\},\ i=1,2,3.
+\]
+In particular \(y_i\parallel d\) is still required. There is no containment assumption between \(U(P)\) and \(U(d)\setminus\{Q\}\). Only \(P,Q\) have degree at most nine. At least one of the same four fixed pairs \((P,y_2),(d,y_2),(Q,y_2),(Q,y_3)\) has original probability in \([46/135,89/135]\). This is slightly weaker than the preceding equal-deadline bound and does not cover arbitrary three marks in the general missing-predecessor problem.
+
+**True common-denominator counting.** Delete all three labels and freeze the full actual exterior order. Count from 1 at their common genuine first hole. Let \(m,n,w\) be the numbers of holes for \(P,Q,d\), temporarily leaving the constraint \(d<Q\) to be enforced by their insertion. The complete successors give \(m\le n,\ w\le n\); the degree budget gives \(m\le8,\ n\le9\) just as in the preceding corollary. Put \(T=\min(m,w)\), so \(4\le T\le8\). The number of holes before \(y_i\) is \(j_i\), with \(1\le j_1<j_2<j_3\le T-1\), because all three markers lie before every genuine exterior successor terminating either window.
+
+For a fixed \(Q\)-hole \(v\), the number of choices of \(d\), always earlier than \(Q\) even in the same hole, is \(\min(v,w)\). Restoring \(P\) adds a slot for each of \(Q,d\) actually in its own window; a shared hole for three labels has three admissible orders, not four. Define
+\[
+ A=\sum_{v=1}^n\min(v,w),\qquad B=\sum_{v=1}^m\min(v,w),\qquad
+ C=A+n+1,\quad W=mA+2B+(n-m)T.
+\]
+Then \(W\) is the true number of recoveries. The counts that \(P,Q,d\), respectively, precede a mark with \(j\) earlier holes are
+\[
+ P_j=jC,\qquad S_j=(m+2)j(j+1)/2,\qquad D_j=j(m+1)(n+2)-S_j. \tag{6}
+\]
+Indeed \(P_j\) is \(jA\) plus the genuine extra \(Q,d\) placements at early holes. Those extras total \(j(n+1)\): at each \(v\) they are \([v\le j]v+\min(v,j)\). For \(S_j\), \(Q\) is in one of the first \(j\) holes and the count at \(v\) is \((m+2)v\). For \(D_j\), fix \(d\) in an early hole \(k\). Then there are \(n-k+1\) choices for \(Q\) (allow just its true order after \(d\) at \(k\)); the baseline \(m+1\) choices for \(P\) have an additional slot in \(m-k+1\) of these cases. Summing gives the stated result.
+
+With \(p_i=P_{j_i}/W,\ s_i=S_{j_i}/W,\ d_i=D_{j_i}/W\), the following are linear bounds on these proportions. The relevant elementary facts are \(T C\le W\le450,\ C\le55,\ C\ge(m+2)(T+1)/2\). In fact \(W=mC\) if \(w\ge m\), and \(W-wC=(m-w)(A+w)\) otherwise. Each \(Q\)-hole contributes at most \(10v\), giving the upper bounds; the lower bound for \(C\) uses \(A\ge mT-T(T-1)/2\) and \(n\ge m\).
+
+1. **\(s_2\le7/12\).** The first \(j_2+2\) \(Q\)-holes are common and contribute \((m+2)v\) each. Thus \(s_2\le j_2(j_2+1)/((j_2+2)(j_2+3))\le7/12\), since \(j_2\le6\).
+2. **\(d_2\ge19/55\).** For fixed \(m,n\), \(D_j\) increases with \(j\le T-2\), is independent of \(w\), and \(W\) increases with \(w\). Set \(j=2,\ w=n\), giving the lower bound \(4/(n+1)-6/((n+1)(n+2))+(4(n+2)-12)/(m(n+1)(n+2))\). Drop the positive last term and use \(n\le9\) in the decreasing remainder.
+3. **\(2p_2-s_3\le1-1/45\).** Put \(j=j_2\); the signed remainder \(W-2jC+S_{j_3}\) is at least 36 if \(2j\le T\) by \(W\ge TC\). Otherwise it is at least \((T+2)(j+1)(j+2)/2-55(2j-T)\). This decreases with \(j\le T-2\), and at \(j=T-2\) gives \(36,15,10,24,60\) for \(T=4,\ldots,8\). Thus the remainder is at least 10 on \(W\le450\).
+4. **\(1-(p_2+s_3-s_2)\ge p_2/3-7/36\).** Multiply by \(W\). The difference is at least \((43T-48j)C/36-(S_{j_3}-S_j)\). The coefficient of \(C\) is positive for \(j\le T-2,\ T\le8\). Use the lower bound on \(C\) and \(j_3\le T-1\); after dividing by \((m+2)(T+1)/2\), this is exactly the scalar inequality \(43T/36-4j/3-[T(T-1)-j(j+1)]/(T+1)\ge0\). Equivalently \((2-Tp(1-p))/(T+1)\ge p/3-7/36\) with \(p=j/T\), proved above in the equal-deadline argument (with \(m\) there set to \(T\)).
+5. **\(d_2-p_2\le 1/3-2/135\).** The numerator \(E=W-3D_j+3jC\) increases with \(w\), so lower to \(w=j+2\le m\). Then its derivative as an affine function of the integer \(n\) is \((m+1)(2-2j)+3j(j+3)\ge3(j-1)(j-2)+12>0\). Lower \(n\) to \(m\). The leading coefficient in \(m\) is \(2-2j<0\); the minimum on \(j+2\le m\le8\) is at an end. At \(m=j+2\) the value is \((m+2)(m^2-5m+12)/2\ge24\). At \(m=8\), for \(j=2,\ldots,6\), the values are \(20,21,54,110,180\). Hence \(E/(3W)\ge2/135\). These endpoint expressions are fixed scalar algebra, not an exterior-support sign table.
+
+Use the true weights \(W\) to mix the five bounds into the original probabilities. Write \(\ell=46/135,\ u=89/135\). If \(p_2\) is inside \([\ell,u]\), choose it; if below \(\ell\), the second and fifth bounds give \(d_2\in[\ell,u]\). Otherwise \(p_2>u\), so the third bound forces \(s_3>\ell\). If both \(Q\)-pairs miss the target, then \(s_2<\ell\) by the first bound and \(s_3>u\). This makes \(1-(p_2+s_3-s_2)<3/135\) whereas the fourth bound gives \(1-(p_2+s_3-s_2)>u/3-7/36=3/135+1/324\). Thus the stated four candidates suffice, without any exterior-word enumeration.
+
+**Genuine unequal deadlines in both directions.** Use the preceding width-five roster, \(Y=(x_1,x_2,x_3)\), and the same head/auxiliary chain locations. The following are two complete zero-based predecessor-mask lists:
+
+| Compared \(d\)-deadline | Complete masks | \(N,\ N(P\prec y_2),\ N(d\prec y_2),\ N(Q\prec y_2),\ N(Q\prec y_3)\) |
+| --- | --- | --- |
+| Later than \(P\), with \(U(d)\setminus\{Q\}=\varnothing\) | \((0,1,3,1543,1551,1631,0,256,0,3,3)\) | \((2640,660,1008,180,620)\) |
+| Earlier than \(P\), with \(U(d)\setminus\{Q\}=\{x_5,x_6\}\) | \((0,1,3,1543,1807,1887,0,256,0,3,3)\) | \((2478,624,1008,180,620)\) |
+
+Both have true width five, maximum degree nine, and only \(d\prec y_2\) inside the stated interval among the four candidates. Their original counts follow from independent true lower-ideal recurrences. The earlier equal-deadline result and the general three-mark candidate obstruction remain separate. No original key, grade, or catalogue count is changed.
