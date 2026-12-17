@@ -361,3 +361,49 @@ acyclicity of the roof comparison list is assumed. Since all
 inequalities are for fixed labels, fixed original exterior words,
 and actual completion numbers, they can also be averaged over any
 collection of such exterior words using their original weights.
+
+## Four released labels: a width-four antichain and one recovery of \(v\)
+
+This is a separate common-release mechanism, not an extension of the weighted roof cone above. Let \(I\) be a nonempty true lower ideal with four distinct labels outside it whose complete strict predecessor sets are
+\[
+ D(R)=D(S)=I,\qquad D(X)=I\cup\{R\},\qquad D(Y)=I\cup\{S\}.
+\]
+Assume width at most four and **only** \(\nu(X)\le9\), where \(\nu\) is genuine incomparability degree. Fix an actual retained word after deleting \(R,S,X,Y\); the four true windows all start after the last member of \(I\), with respective hole counts \(r,s,x,y\) and \(r\le x,\ s\le y\). Score actual recoveries by \(3[S\prec R]+3[X\prec Y]-2\). Here \(S\prec R\) and \(X\prec Y\) are extension events, not extra edges.
+
+**The prior input, and what is new.** Use the previously audited four-hole sign classification: with \(x\le8\), a nonpositive retained-word group occurs only at \((r,x)=(1,8)\) and \((s,y)=(2,2),(3,3),(3,4),(4,4)\), with exact scores \(-1,-7,-1,-6\), respectively, and no zero case. The \(x\)-cap itself follows from the \(x-1\) retained points after the last \(I\) and before the first retained \(X\)-successor, all truly incomparable with \(X\), and the two further incomparable labels \(S,Y\). We retain that classification as a dependency; the four-antichain exclusion and the one-donor argument **below** are combinatorial proofs, not another cutoff sign scan or a claim that the complete old classification has been made computer-free. For reproducing a named window calculation, count the weakly increasing allowed hole numbers for these six literal orders:
+\[
+ RSXY,\ RSYX,\ RXSY,\ SRXY,\ SRYX,\ SYRX
+\]
+with scores \(1,-2,1,4,1,1\); at a repeated hole the chosen order is one actual recovery.
+
+### A fixed antichain cancels every bad first shape
+
+Suppose \(\{X,Y,A,B\}\) is a true four-antichain, and neither \(A\) nor \(B\) truly waits for \(R\). If the score were nonpositive, \(x=8\) would give seven retained points after the completion of \(I\) and before the first true \(X\)-successor; all seven and \(S,Y\) use the entire degree budget of \(X\). Both \(A,B\) must therefore be among the seven. Let \(F\) be the first retained point after the completion of \(I\). Since \(r=1\), \(R<F\), hence \(F\) is distinct from \(A,B\). The retained order has \(F\) before both. A true relation from \(F\) to either of them would force that label to wait for \(R\), while the other direction would violate the retained order; thus \(F\parallel A,B\). Also \(x=8,y\ge2\) and the true \(D(X),D(Y)\) give \(F\parallel X,Y\). The five points form a true antichain, contradicting width four. This proves strict positivity on **every fixed retained word** in this first scope.
+
+### A different scope: one \(Z\) and one \(v\) instead of the two anchors
+
+Instead of the preceding anchor hypothesis, take distinct \(Z,v\) outside \(I\cup\{R,S,X,Y\}\) with \(D(Z)=I\cup\{R\}\) and \(D(v)\subseteq I\). Fix the true word after deleting \(v,R,S,X,Y\), and now combine **all its legal \(v\) recoveries** with the original weights. If no \(v\)-hole has a loss, strict positivity is immediate. If one does, \(v\parallel X,Y,Z\) by the true predecessor sets; as \(X\)'s nine slots are full, \(v\) must be after \(I\) and before the true \(X\)-cutoff. In that losing restored word the first \(F\) after \(I\) waits for \(R\) and precedes \(v\). If \(F\ne Z\), it precedes \(Z\) as well, since \(Z\) also waits for all of \(I\). Then \(F\parallel v,Z\) by the full predecessor sets and the retained order, and again \(F\parallel X,Y\). This gives a true five-antichain, so in fact \(F=Z\).
+
+On the word with \(v\) still deleted, write \(s_0,y_0\) for the two left-cut hole counts; \(r_0=1,x_0=7\). Moving \(v\) to immediately before \(Z\) is legal: all its true predecessors are already in \(I\), and moving earlier from a real losing position cannot cross a true successor. That one donor has \((r,s,x,y)=(2,s_0+1,8,y_0+1)\). A possible losing \(v\)-hole after \(I\) lies after the \(j\)th point, \(1\le j\le6\), and gives
+\[
+ (r,s,x,y)=(1,\ s_0+[j<s_0],\ 8,\ y_0+[j<y_0]).
+\]
+These are the real split-hole changes before the two respective first successors. With the four earlier loss cases and the six labelled-order counts, the accounts are:
+
+| \((s_0,y_0)\) | One donor immediately before \(Z\) | Maximum total of late losses | Net lower bound when a loss occurs |
+|---|---:|---:|---:|
+| \((2,2)\) | 34 | \(7+5\cdot1=12\) | 22 |
+| \((2,3)\) | 62 | 1 | 61 |
+| \((3,3)\) | 51 | \(2\cdot6+4\cdot7=40\) | **11** |
+| \((3,4)\) | 98 | \(3\cdot1=3\) | 95 |
+| \((4,4)\) | 93 | \(3\cdot6=18\) | 75 |
+
+For example the donor \((2,4,8,4)\) has counts \(30,94,30,22,62,29\) in the displayed six orders, giving 51. The independent check extends the loss range through the final possible \(j=6\). An actual true successor that truncates \(v\)'s allowable slots can only remove some of the charged possible losses. The donor is used once in its own bottom-word account; no transfer across exterior words is needed. This proves strict positivity **after** combining the \(v\)-holes in the same bottom word, not positivity of each such hole. The lower bound 11 is for a group having a loss.
+
+### True calibrations and source boundary
+
+The ten-label roster \((a,b,u,v,R,S,T,X,Y,Z)\), \(I=\{a,b,u\}\), complete masks \((0,0,1,1,7,7,7,23,39,71)\) and absolute tail \((31,1055,3103,7199)\) give a true width-four D9 model in the first lemma with \((A,B)=(v,Z)\). The original \((N,N(b\prec a),N(S\prec R),N(X\prec Y),Q)\) are \((96840,28080,28170,57570,63540)\). The actual exterior points all wait for \(v\), so true \(K_v\) is precisely the displayed ten-label ideal. This is a source-matching clue only: a particular original reference admitting both inverses and current grade would still have to be joined separately.
+
+For the second lemma, use nine head roles \((a,b,u,v,R,S,X,Y,Z)\) and masks \((0,0,1,1,7,7,23,39,23)\). The tail \((447,959,1983,4031,8127)\) gives true width four D9 and full tuple \((1060,320,484,253,91)\). On the actual word \((a,b,u,Z,v,e_1,\ldots,e_5)\) the slots are \((1,3,8,3)\); the six-order counts are \(10,40,10,6,21,8\), totaling 95 words of score \(-7\). The newly allowed negative group is real; the theorem pays it after recovering \(v\), not by denying it.
+
+With the same nine-label head and loose \(v\) tail \((439,951,1975,4023,8119)\), actual width four and \(\nu(X)=9\) but \(\nu(v)=12\), the full tuple is \((1900,600,874,418,76)\). For the projection \((a,b,u,Z,e_1,\ldots,e_5)\) there are **nine** actual \(v\)-holes with scores \((2,2,34,-7,-1,-1,-1,-1,-1)\): 650 original words of score 26. To attain 11 use \(D(v)=I\) instead (the fourth head mask is 7) and tail \((279,951,1975,4023,8119)\). This is true width four with \(\nu(X)=9,\nu(v)=10\). The same projection has seven \(v\)-hole scores \((51,-6,-6,-7,-7,-7,-7)\), 935 original words and net 11; the full order has 2805 words and score 33. Thus the sharp example is in the stated single-degree scope, **not** in full D9. All these literal counts were independently replayed. No original catalogue key or reported grade is changed by this mechanism note.
