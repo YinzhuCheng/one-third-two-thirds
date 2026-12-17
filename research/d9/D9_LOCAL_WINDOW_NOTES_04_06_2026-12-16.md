@@ -1973,3 +1973,60 @@ Subtracting \(9j_2/(10m)\) from each lower ratio gives more than \(-1/4\), which
 - **The same missing condition can break all three specified pairs.** Use roster \((k_1,k_2,k_3,y_1,y_2,y_3,v_1,v_2,v_3,v_4,P,Q,d,g)\) and full masks \((0,1,3,0,15,31,1087,13439,13567,13823,0,4103,0,4096)\), true width four D9. The final anchor \(k_3\) has no retained point between it and \(y_2\). The one effective \(\kappa=3\) word gives \((2761,395,1943,641,1025,2431)\); the other three \(\kappa=4\) words give \((2465,259,1715,345,729,2135)\) each. In the full law the three specified probabilities are \((7088,1676,3212)/10156\) (high/low/low), all outside even \([1/3,2/3]\). The different true pair \((y_1,k_2)\) is balanced with \(4930/10156\). This rules out only the candidate table without its intermediate-point condition, not the conjecture.
 
 The full masks, word groups and original counts were independently reproduced. This is a generalization inside this mechanism, not a newly accepted native D9 key or an unrestricted result.
+
+#### Three chained anchors without an intervening point: two fixed pairs
+
+We can drop the true intervening point from the preceding result in a different geometric scope, by using a different candidate. Assume \(P,Q,d,g\) are pairwise incomparable except \(d<Q,g\); require
+\[
+ A=D(P)=D(d)=D(g)\setminus\{d\},\quad
+ D(Q)=A\sqcup K\sqcup\{d\},\quad K=(k_1<k_2<k_3),\quad
+ U(d)\setminus\{Q,g\}\subseteq U(P).
+\]
+Let \(Y=(y_1<y_2<y_3)\) consist of points incomparable with all four, truly after every point of \(A\) and before all of \(U(P)\); also \(y_1\parallel K\) and \(K<y_2\). **No** true intervening point above \(K\) is required, nor \(A<K\), nor separation \(\max(A\sqcup K)\cap A=\varnothing\). Require degree at most nine for **each of \(P,Q,g\)**, and no degree bound on other labels. Then one of the two fixed pairs \((P,y_2),(y_1,k_2)\) lies in
+\[
+ [1/3+1/624,\ 2/3-1/624]
+\]
+in the complete original law. This is neither a larger scope for the preceding three-pair list nor a directory claim.
+
+**The three degree budgets do different jobs.** \(P\)'s nine incomparable points are precisely \(Q,d,g,K,Y\), so all other labels belong to \(A\) or \(U(P)\). All of \(U(P)\) follows \(A,K,Y\). Fix a true retained word after deleting \(P,Q,d,g,y_1\), and let \(\ell\in\{0,1,2,3\}\) count the anchors after the last actual \(A\)-point (use the initial cut if \(A\) is empty). Real \(A\) and \(K\) may interleave. There are \(\ell\) actual \(y_1\)-holes before \(k_3\), and one after \(k_3\), all before \(y_2\). The virtual common window after restoring \(y_1\) has \(m=\ell+4\) holes and \(j=j_2=m-2\) of them before \(y_2\). The effective deletion of virtual \(Q\)-holes is \(\kappa_e=\ell+1\) in each early \(y_1\)-hole and \(\kappa_l=\ell\) in the late one. In particular \(\ell=0\) and \(\kappa_e=4\) (when \(\ell=3\)) cannot be discarded.
+
+Let \(t,r,w\) count the right extra holes of \(Q,g,d\) beyond the common window. These lengths are fixed across the true \(y_1\)-holes of the retained word: the shift of \(y_1\) changes only the common part, not the exterior deadlines in \(U(P)\). The \(t\) retained labels splitting \(Q\)'s right window are incomparable with \(Q\), which already spends five incomparable points on \(P,g,Y\); hence \(t\le4\). Likewise \(g\) already spends eight on \(P,Q,K,Y\), so \(r\le1\). The order \(d<Q,g\) gives \(w\le\min(t,r)\). These bounds on \(Q,g\) do not follow from the bound on \(P\).
+
+**Five exact channels.** Let \(W\) be the total count of completions of the fixed retained word, \(P_2\) the count of \(P\prec y_2\), and \(V\) the count of \(y_1\prec k_2\). For a specified \(y_1\)-hole, first count the two relevant numerators \((W_\kappa,P_\kappa)\) per unit of each channel below, deleting precisely the first \(\kappa\) virtual \(Q\)-holes. Put \(C_v=v(2m+3-v)/2\). The channel weights and formulas are:
+
+| Channel of \(Q,g,d\) | Multiplier | \((W_\kappa,P_\kappa)\) before deletion | Subtract for each \(Q\)-hole \(v\le\kappa\) |
+|---|---:|---|---|
+| \(Q,g\) both common | \(1\) | \(W_0=(m+3)\sum_{v=1}^m C_v,\quad P_0=jW_0/m\) | \(((m+3)C_v,\,(m+3)C_v-2(C_v+v))\) |
+| \(Q\) common, \(g\) right | \(r\) | \(W_0=(m+2)m(m+1)/2,\quad P_0=jW_0/m\) | \(((m+2)v,\,(j+2)v)\) |
+| \(Q\) right, \(g\) common | \(t\) | same virtual counts as preceding row | no deletion |
+| \(Q,g\) right, \(d\) common | \(tr+\min(t,r)\) | \((m(m+1),\,j(m+1))\) | no deletion |
+| all three right | \([w=1,\ t\ge1](t+1)\) | \((m,\,j)\) | no deletion |
+
+For the first row, fixing \(Q\)'s virtual hole \(v\) allows \(d\)'s holes \(i=1,\ldots,v\); then \(g\) has \(m+2-i\) actual placements, with \(d\) before both and both actual same-hole \(Q,g\) orders retained where legal. The sum is \(C_v\); restoring \(P\) gives \(m+3\) real slots. Of these, the two nominal slots at or after \(y_2\) cost \(2C_v\) early hits and each \(d\)-hole gives exactly two late \(g\)-slots costing another \(2v\). This uses \(v\le\kappa<j\) even for \(\kappa=4\). In the second row \(g\) is right, leaving \(v\) positions of \(d\) and \(m+2\) slots of \(P\), \(j+2\) early. In the fourth row the repeated private hole permits both genuine orders of \(Q,g\), accounting for \(\min(t,r)\); in the fifth \(w=1\) forces \(r=1\), gives a single right \(d\)-hole ordered before both, and there is an extra genuine \(Q,g\) order when their first right hole is shared. Thus none of the five weights approximates the actual same-hole multiplicity.
+
+Within any channel \(W=W_l+\ell W_e,\ P_2=P_l+\ell P_e\), with \(e,l\) denoting the two values of \(\kappa\). Early \(y_1\)-holes have the same count \(W_e\le W_l\) (a single true \(Q\)-hole is removed), and \(V=(\ell-1)_+W_e\). This identity counts precisely those early holes actually before \(k_2\), not all early holes before \(k_3\). Thus \(V/W\le1/2\) after summing all channels. Substituting the table gives the following five coefficients of \(16(19W+7V-32P_2)-W\), in channel order:
+\[
+\begin{array}{c|rrrrr}
+\ell&1&r&t&tr+\min(t,r)&[w=1,t\ge1](t+1)\\\hline
+0&13160&2820&2820&940&188\\
+1&6104&874&-882&-252&-42\\
+2&25584&3840&-504&-126&-18\\
+3&31980&3924&-6768&-1504&-188
+\end{array}
+\]
+The first row is positive. For the next two rows, keeping only their first positive term and bounding the three negative multipliers by \(4,5,5\) gives margins at least \(1106,22848\). For \(\ell=3\), \(r=0\) gives at least \(31980-6768\cdot4=4908\); \(r=1\) gives at least \(31980+3924-6768\cdot4-1504\cdot5-188\cdot5=372\). This proves \(19W+7V-32P_2\ge W/16\) by direct arithmetic on five explicit channels.
+
+**Both sides of the choice, including the four-hole deletion.** For \(\ell=0\) there is no deletion and \(P_2/W=j/m=1/2\). For \(\ell\ge1\), \(j\ge3,m\le7\). In any fixed true restoration of \(Q,g\) (with their actual same-hole order), if either lies in the common window, the possible \(d\)-holes start at its first common hole and end at the first such \(Q/g\) hole, including its single place before the fixed order in that last hole. The other true \(d\)-successors cannot cut off before the common window ends. The number \(n\le3\) of restored labels within that window is the same for every such \(d\)-choice; \(P\) then has \(m+n\) actual slots, and \(d\) is before \(y_2\) on at least \(j/m\) of the choices. This gives early \(P\) fraction at least \((j+j/m)/(m+3)\ge12/35\), including \(\kappa=4\). If both \(Q,g\) are right, \(n\le1\) and the early fraction is at least \(j/(m+1)\ge3/8\). The slot arguments are on actual completions, so all bounds mix with the original \(W\)'s. Write the resulting probabilities \(p=\Pr(P\prec y_2)\), \(v=\Pr(y_1\prec k_2)\). We have
+\[
+ p\ge12/35,\qquad v\le1/2,\qquad 32p\le19+7v-1/16.
+\]
+Set \(\epsilon=1/624\). Either \(p\le2/3-\epsilon\), giving the first fixed pair, or the last bound yields \(v>1/3+\epsilon\), because \(39\epsilon=1/16\); \(v\le1/2\) supplies the opposite endpoint.
+
+**True original-law tests.** The 14-point width-four D9 control at the end of the preceding section is within this new scope. Its \(p=7088/10156\), \(v=4930/10156\); the former and both old \(Q\)-pairs miss \([1/3,2/3]\), while the new true comparison \(v\) is in the tighter interval. It gives \(19W+7V-32P_2=658\) and \(16(19W+7V-32P_2)-W=372\); the fixed constant \(1/624\) is not claimed sharp over arbitrary posets.
+
+To show genuine mixing with \(\ell=0\), prepend the label \(a\) to that roster, giving \((a,k_1,k_2,k_3,y_1,y_2,y_3,v_1,\ldots,v_4,P,Q,d,g)\), with full masks \((0,0,2,6,1,31,63,2175,26879,27135,27647,1,8207,1,8193)\). This is true width four D9. The original tuples in order \((N,N(Q\prec P),N(P\prec y_2),N(Q\prec y_2),N(Q\prec y_3),N(y_1\prec k_2))\) for \(\ell=0,1,2,3\) are respectively
+\[
+ (700,125,350,116,218,0),\quad(2308,350,1362,384,728,0),\quad
+ (5280,693,3444,876,1671,1698),\quad(10156,1172,7088,1676,3212,4930).
+\]
+In particular \(a\) can be a maximal element of \(B\) in \(A\). Adding only the true relation \(a<k_3\) changes the fourth mask from 6 to 7 and removes exactly the \(\ell=0\) part. The remaining full tuple \((17744,2215,11894,2936,5611,6628)\) makes all three preceding \((P,y_2),(Q,y_2),(Q,y_3)\) comparisons unbalanced while \(6628/17744\) is inside the tightened range for the new pair. Independent original-word counting verifies the two models and the disjoint weights; neither example is a no-balance counterexample. No original catalogue count or grade changes.
