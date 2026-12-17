@@ -1102,3 +1102,19 @@ Consequently \(1518N-533Z=2526+6892w-3867L\ge2526+6892w-3867w(w+1)/2\ge0\): the 
 For the wider true template (ordinary points above \(a\) and at least one of \(u,v\), without assuming they all wait \(s\)), the short displayed initial words ending just before the first \(u\) or \(v\) really are contiguous: no ordinary point may intervene there, and \(F,C,G\) all wait for \(u\). The actual incomparable swaps of \(a,b\), \(s\) with the first leaf, and \(b\) with the first leaf where the relevant short prefix allows it, preserve the complete suffix. In particular the partition gives \(3N(v\prec b\prec u)=-2\delta(ba)-U\) and the real \(s,u\) swap on the \(s\prec u\prec v\) part gives \(N(s\prec u)\le(Z+N(v\prec u))/2<2Z/3\) when \(V<0\). These are partial constraints, not a proof that a named pair is balanced.
 
 An abstract \(g=63\) four-word mixture with weights \(1/4\) on \((bausvCFG,\ abusvCFG,\ aubsvCFG,\ avbusCFG)\) obeys the checked local swap constraints, while its \(s\)-first hit probabilities for \((u,v,F,C,G)\) are \((0,3/4,1,1,1)\), and its \((vF,vC,FC)\) probabilities are \((1,1,0)\). The words are not a uniform extension law of one real poset with the required geometry. This shows insufficiency of those local constraints only; the AC-Q3 main claim remains open. Nothing here transfers an original key or proof grade.
+
+### NEON-D9-1217-AF: true countermodels for the enlarged banks, and a surviving pair boundary
+
+Use the same physical comparison names \(a,b,u,v,F,C,G,s\). Every list below is the complete transitive predecessor mask list, not a list of cover edges. Counts refer to the uniform law on all actual linear extensions; \(B,U,V\) mean \(\delta(ba),\delta(ub),\delta(vu)\) with \(\delta(ij)=3N(i\prec j)-Z\).
+
+| Test | Complete masks | Width / maximum incomparable degree | \(Z\) | \((B,U,V)\) |
+|---|---|---:|---:|---|
+| AF-Q2, \(g=39\) | \((0,0,1,1,5,7,39,3,139,167)\) | 4 / 7 | 2350 | \((-133,-166,-430)\) |
+| AF-Q2, \(g=55\) | \((0,0,1,1,5,7,55,3,139,159,135,927,2975)\) | 4 / 8 | 21440 | \((-1760,-902,-1226)\) |
+| AF-Q3, \(g=63\) boundary | \((0,0,1,1,5,7,63,3,135,391,919,407,3999,2463)\) | 4 / 9 | 48484 | \((-130,-5926,-20482)\) |
+
+In the first Q2 model, \(N(v\prec F)=1728>2Z/3\) and \(N(F\prec C)=710<Z/3\). In the second, the four hit counts for \(v\prec F,F\prec C,v\prec C,v\prec G\) are \(14746,14448,16986,20896\), all above \(2Z/3\). These disprove the respective fixed banks on the enlarged Q2 domains, not the Q3 wider bank: for example \(N(s\prec v)=1106\) and \(9434\), respectively, are within the balanced interval.
+
+The \(g=63\) model misses all five \(s\)-pairs: \(N(s\prec u),N(s\prec v),N(s\prec F),N(s\prec C),N(s\prec G)=(12818,32384,35980,41070,48187)\). It also has \(N(F\prec C)=32933>2Z/3\), so adding \(FC\) alone does not rescue this model. The counts \(N(v\prec F)=24263\) and \(N(v\prec C)=31801\) both give balanced pairs. This is a true width-four D9 boundary, not a counterexample to Q3's expanded bank, which remains open.
+
+For exact reproduction, assign weight \(1\) to the empty ideal. Add each truly available point to an ideal and copy its number of prefixes to the larger ideal; for a hit count also copy the running hit count and add the number of prefixes on a transition placing the second endpoint when the first has already appeared. Measure incomparability from the full masks, and width by the largest real antichain. Two independent direct ideal recursions reproduced the listed counts. No new grade, and no external attachment is part of the proof.
