@@ -195,3 +195,58 @@ These are the one-variable prefix sums of the printed affine/concave expressions
 For \(m=13\) append the real chains with complete masks \((5,205,461,973,2015)\) and \((5,133,461,973,2015)\), respectively. Both are true width four and D9. Their actual \((Z,N(ba),N(vu),N(RS))\) are \((2040,375,750,605)\) and \((3705,681,1125,1430)\). The signed pairs are \((210,-225)\) and \((-330,585)\). Thus positivity of \(\lambda\delta(vu)+\delta(RS)\) in the nonnegative sense for the whole stated domain forces \(15/14\le\lambda\le39/22\), and the endpoint proofs suffice. For strict positivity the interval is open. Each extremizer has an additional actual bare D5 outside the seven-name ideal, able to preempt the original canonical D13; it is not a counterexample to a frozen D13 source key.
 
 The independent 19,831-cutoff tally is a diagnostic, not a proof input. This appendix records the paper **mathematical** scope only. It admits no additional original key, does not change the six already-paper W5 keys or unresolved W4 grades, and does not replace the preceding D11 rule with the new score on an unverified reference.
+
+## Three W4 D11 roof references: keep the original two units \(vu+ST\)
+
+Let the actual head be the ideal \(H=(a,b,u,v,c,R,S,T)\), with first six masks \((0,0,1,1,2,11)\), and \(D_S,D_T=(15,43),(15,47),(43,47)\). Use the actual word score
+\[
+ Q=3([v\prec u]+[S\prec T])-2 .
+\]
+Every complete external word \(E\) of the native head has total \(Q_E\ge232\). This is the original unit score, not the different D11 prices above. The math only needs \(h_S\le6\) from D9; it does not need a strict \(b\)-minority. Throughout, \(h_i\) is the count of genuine points of \(E\) preceding the first true \(i\)-successor (all of \(E\) if absent); insertion holes are numbered starting at zero.
+
+**Complete first support.** In the original native domain \(P\setminus\uparrow a=\{b,c\}\). Let \(F\) be the first actual exterior to the head. If \(F\) misses \(c,R,S\), then it misses \(T\) too since \(R<T\). It is in the original complete \(K_c\), with whole mask at most 15; after the preserved \(S\) it would preempt the true \(T=43/47\), even if its mask tied the printed \(S=15\). Thus \(F\) truly waits for \(c,R\), or \(S\). The \(c\) branch will be treated explicitly. Otherwise \(F>R\) forces \(R\) early; in the remaining \(F>S\) branch, \(S=15\) and any \(R\)-late completion has \(S\) early, \(T\) late, so \(S\prec T\) already hits. The empty exterior is covered by the all-early head.
+
+**The \(R\)-early reserve.** Every \(u\)-late word hits \(v\prec u\). In the remaining words \(a,b,u,v,R\) are early. The fixed bare head scores for the three heads are as follows; each row is for one legal fixed late order and uses the actual early ideal in physical labels.
+
+| Remaining special marks late | Early mask(s), \(c\) late/early | Prefix score, \(c\) late / \(c\) early |
+|---|---|---|
+| Both \(S,T\), with \(T\prec S\) | 47 / 63 | \(-1,-1,-1\) / \(-2,-2,-2\) |
+| Both \(S,T\), with \(S\prec T\) | 47 / 63 | \(32,32,32\) / \(118,118,118\) |
+| Only \(T\) | 111 / 127 | \(52,52,44\) / \(240,240,210\) |
+| Only \(S\) | 175 / 191 | \(2,-1,-1\) / \(12,-3,-3\) |
+| Neither | 239 / 255 | \(54,51,43\) / \(306,288,250\) |
+
+For reproducibility, erase \(b,c\) and read the orders after initial \(a\). With neither roof the list is \(uvR,vRu,vuR\). With \(S\) only it is \(uvRS,uvSR,vRuS,vuRS,vuSR\) for the first two heads; for the third it is \(uvRS,vRuS,vRSu,vuRS\). With \(T\) only take \(uvRT,vRuT,vRTu,vuRT\), omitting \(vRTu\) in the last two heads. With both roofs the first head has \(uvRTS,uvRST,uvSRT,vRuTS,vRTuS,vuRTS,vRuST,vuRST,vuSRT\); the second omits \(vRTuS\); the third has \(uvRTS,uvRST,vRuTS,vuRTS,vRuST,vRSuT,vuRST\). If the bare prefix has length \(k\) including \(a\), and \(r_0\) names precede the first displayed roof, there are \(r_0+1\) genuine \(b\) slots (or \(k+1\) if no roof has yet appeared). With \(c\) early, sum the later slots for \(c\) after each \(b\): the weight is \((r_0+1)(k+1-r_0/2)\), with \(r_0=k\) when no roof appears. Summing each corresponding centered score gives the table.
+
+Fix the complete late word with \(S\) erased, preserving \(E\), the early/late status of \(c,T\) and their actual late positions. In the potentially negative groups put \(S\) early; its actual predecessors are already among the original early names. There are at most \(h_S+[c\text{ late}]\) bad late-\(S\) slots per skeleton: only positions after \(T\) count in the both-late case, so the \(T\)-hole contributes just its after half. The early-\(S\) corresponding prefix sum pays that debt; the two classes \(T\) early or late are disjoint, and the \(S\prec T\) late class remains separately positive. The all-early mask 255 is spent only on the 191 partner up to \(h_S\) times; its surviving reserve is at least \(250-3h_S\ge232\). Thus the full \(R\)-early portion has at least 232, without using any late-\(R\) word.
+
+**The \(c\)-first case and actual late \(R\).** Here \(a,b,c\) are in hole zero. Hold the real \(R\)-hole \(r\ge1\), including its order against other names in that hole. Words with \(u\) after \(R\) hit \(v\prec u\), and words with \(S\) before \(R\) hit \(S\prec T\), so they may be dropped in the bound. For the remainder \(u,v\) precede \(R\) and \(S,T\) follow it. Define
+\[
+ L=\min(h_u,r),\quad M=\min(h_v,r),\quad
+ s=h_S-r+1,\quad t=h_T-r+1.
+\]
+If \(s\le0\) no such group occurs. Otherwise the front count and hits, and tail count and hits, are exactly
+\[
+ \begin{gathered}
+ N=20+6(L+M)+3(LM+\min(L,M)),\qquad
+ V_0=10+6L+3\sum_{i=1}^L\min(i,M),\\
+ N'=st+\min(s,t),\qquad
+ W_0=\begin{cases}t(t+1)/2&s\ge t,\\s(2t-s+1)/2&s<t.\end{cases}
+ \end{gathered}
+\]
+The front consists of twenty orders if both early, six per actual hole when only one is late, and three orders of \(a,b,c\) times the jointly restored hole pairs when both are late. The late tail counts both legitimate orders in its common hole. Splitting the actual \(R\)-hole on its two sides leaves these two windows independent at fixed \(E\). If \(h_S\le h_T\), \(W_0/N'\ge1/2\); also \(V_0/N\ge10/(20+6M)\ge10/56>1/6\). The latter starts at \(L=0\), and each new \(u\)-hole contributes proportion \((6+3i)/(9+3M)\) for \(i\le M\), at least the starting ratio, then 1. Hence the \(R\)-late contributions are positive and the preceding reserve suffices.
+
+If \(h_S>h_T=X\), then \(X\le5\), \(r\le X\), and the exact score of the retained group is
+\[
+ t\{(3V_0-2N)(s+1)+\tfrac32N(t+1)\}.
+\]
+Only \(3V_0-2N<0\) can owe. Lower bound by replacing \(s+1\) with \(8-r\) and write \(k_0=2/3-(t+1)/(2(8-r))\). The sign is that of \(V_0-k_0N\). For fixed \(L\), successive \(M\)-increments through \(M=L\) have \((\Delta V_0,\Delta N)=(3(L-j+1),9+3L)\) at step \(j\), then \((0,6+3L)\). These adjusted slopes are nonincreasing, including the change \(-3+3k_0<0\) at the kink. Only \(M=0,r\) are needed. At \(M=0\), \(L=0\) is worst and \(t[10(8-r)-30(t+1)]\le10\). At \(M=r\), \(N=20+6r+(9+3r)L\) and \(V_0=10+(15L+3L^2)/2\ge10+9L\); the affine lower bound in \(L\) takes an endpoint \(0,r\). Writing the resulting debt as \(t(A_0-B_0-B_0t)\), at \(L=0\) we have \(A_0-B_0=50+77r-12r^2<174\), \(B_0=30+9r\ge39\); its maximum is \(<174^2/156<196\). At \(L=r\),
+\[
+ A_0-B_0=50-8.5r+40.5r^2-6r^3\le50+60r,\quad
+ B_0=30+22.5r+4.5r^2.
+\]
+The quadratic maximum is \(<196\) since \(196(4B_0)-(50+60r)^2=21020+11640r-72r^2>0\) for \(1\le r\le5\). There are at most \(X\) such real late \(R\)-holes. In this case use the direct \(R\)-early accounting with \(c\) early: from masks 255, 127, 191, 63 the independent reserve is at least \(250+210X-3h_S-2(h_S+1)X\ge232+196X\). Both routes use disjoint actual \(R\) positions. This pays every late hole and proves the claimed uniform bound.
+
+**True sharpness and grade scope.** In the third head, append real chain masks \(191,447,959,1983,4031,8127\) (all head names except \(S\), then all earlier chain names). Its counts \(Z,N(vu),N(ST),N(ba)=(448,296,80,157)\) give 232 exactly in D9, independently of any minority assumption. The chain \(23,279,791,1983,4031,8127\) on the same third head has early/\(r=1,2,3\) totals \(1540,6,-120,-116\); these are actual intermediate pieces, not a requirement of pointwise positivity. To see why the real \(S\) window cannot simply disappear, on that third head take a chain \(e_1<\cdots<e_m\), \(T<e_1,c<e_4\), with no other relations besides closure. Its absolute strict masks are \(175+256(2^{i-1}-1)+16[i\ge4]\) for \(e_i\). For \(m\ge4\) full counts are \((84m+250,54m+170,122,27m+79)\) in the same order, by applying early masks 175/191/239/255 with multiplicities \(3m+3,m,3,1\). At \(m=63\) the actual \(S\) degree is 66, all others are at most nine, and \(Q=-2\) even with strict \(b\)-minority. This is an out-of-D9 boundary, not a claim of optimality of six.
+
+Exact W4 two_chain singleton references are ord770/cid202r1, ord772/cid203r1, ord778/cid207r1, phase 0/mode 0 and literal 01234576. The corresponding normalized tails after the common first five are \((11,43,15),(11,47,15),(11,47,43)\). Physical colex \([[3,1],[13,1]]\) in the first and \([[3,1],[12,1]]\) in the other two gives the actual original inverse pair \(v\prec u,S\prec T\). The frozen native two-chain SHA-256 is 7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83. Sorted tags / colex-explicit full groups SHA-256 are 2a93a809857511d6d0bbeb5ac911f52b4015edf8fc88ac6609a32df9164e2e9b / 8013218730ec095cee408af194bca50593822c71ceea16a9dc5c1d351c732a32; grouped W4 replay without colex is 967c256ff333787b5f96bcc42c9cdc43301239f9fcd9cfeb18b5b7c413b48f86. Only these three previously unclassified W4 keys are classified; no W5 transfer or finite-bank debit.
