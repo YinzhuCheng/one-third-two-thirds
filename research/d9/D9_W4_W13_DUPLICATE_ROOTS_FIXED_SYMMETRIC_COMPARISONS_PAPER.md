@@ -573,3 +573,29 @@ The independent payment counts, written as (groups, merged positions, negative p
 The lower bound is attained: append complete physical masks \((47,55,311,823,1911,3967,8063,16255)\) to \(H\). For its unique type-47 witness, \((C,L,V,q)=(0,3,4,7)\), the eight actual insertion scores are \(1110,832,442,-110,-561,-561,-561,-561\). The true width-four D9 model has \((Z,N(ba),N(cR),N(Fc),N(XF))=(3597,1407,2246,645,545)\), so strict minority fails but \(\Pi=30\). Individual failure does not refute this sum: appending \((47,47,511,47,1071,3135,7231,15487,31871,65023,130559)\) or \((47,47,319,895,47,2095,6271,14463,30975,63743,2047,133119,395263)\) gives true width-five D9 controls with \((Z,N(ba))=(179892,58864),(3275915,1078544)\). The witness prices are \((-9633,-9633,441204)\) and \((-17113,4867016,5896013)\) respectively, while their symmetric sums are \(421938,10745916\).
 
 **Extra real exterior points.** Allow any exterior \(e\) not above \(R\) provided every such point already waits for \(F\). In the group with all \(R\prec e\), add the actual inequalities \(R<e\). Every new upper incidence ends at one of those points or its true successors, already above \(F\); the seven ideal labels, \(M\), and every real minimum witness stay unchanged, and D9 does not increase. Apply the full result with its same finite dependency. In every complementary word one of these \(e\) is before \(R\), giving \(F\prec e\prec R\prec X\) for all counted \(X\). Since \([c\prec R]+[F\prec c]\ge1\) and no \(XF\) hits, the word scores at least \(m>0\). This is a whole-law extension, not a per-\(E^-\) statement under the weakened exterior premise. No native source obligation, static selector, index, or live grade changes.
+
+## W4 exact U intersection: thirteen more native applications of the six-label selector
+
+This is a source linkage to the [signed paper selector](https://github.com/YinzhuCheng/one-third-two-thirds/blob/afe999669727ac33def64127003722d087fee339/research/d9/D9_W4_W13_DUPLICATE_ROOTS_FIXED_SYMMETRIC_COMPARISONS_PAPER.md#L232-L277), not a positive proof of the old individual prices. Here all native phase/mode values are zero and the real six-head masks, on \((a,b,u,v,c,R)\), are \((0,0,1,1,2,7)\). The physical seventh mark has mask \(9,11,13\) or \(15\), not the position or support of the seventh mark of an arbitrary reference. In the full native \(K_c\), choose a minimal actual exterior point failing to wait for all of \(c,R,v\) in the sense of waiting for **none**. It is in \(K_c\), and by minimality every strict predecessor lies among \(a,b,u\). Its complete physical mask is at most 7 and it would be available before the printed seventh physical mark. That contradicts the source's full lexicographic gate. Thus every actual exterior waits for at least one of \(c,R,v\), whether the displayed prefix exhausts \(K_c\) or not.
+
+The choice is fixed on the **whole** poset. If an actual exterior \(F\parallel R,v\) exists, the signed fixed-witness proof gives \(\delta(cR)>0\). If not, the signed true common-hole comparison gives \(2\delta(vu)+\delta(Rv)\ge0\); it does not claim strict positivity. All sixteen complete references order \(u\prec_T v\prec_T R\prec_T c\), and the three corresponding reversed directions are truly incomparable. This is precisely enough against the original strict forward-majority requirement, not a claim that the old colex scores have the same value or are all positive.
+
+| Native ordinals | Original cid/rows, grouped by normalized key | Physical tail after six marks | Complete original reference(s) | Frozen original colex |
+|---|---|---|---|---|
+| 562/563 | cid153/r5+r6 | 9,9 | 01235467 / 01235476 | [[3,1],[17,1]] |
+| 570 | cid154/r5 | 9,11 | 01235467 | [[3,1],[16,1]] |
+| 578 | cid155/r5 | 9,13 | 01235467 | [[3,2],[16,1]] |
+| 1036 | cid303/r1 | 9,47,239 | 012354678 | [[3,1],[8,1]] |
+| 600 | cid159/r1 | 9,73 | 01235467 | [[8,1],[11,1]] |
+| 571 | cid154/r6 | 9,11 | 01235476 | [[3,1],[16,1]] |
+| 614/615 | cid164/r5+r6 | 11,11 | 01235467 / 01235476 | [[3,1],[15,1]] |
+| 622 | cid165/r5 | 11,13 | 01235467 | [[3,2],[15,1]] |
+| 1134 | cid327/r2 | 13,15,175 | 012354678 | [[8,2],[14,1]] |
+| 1531/1533 | cid453/r1+r3 | 15,39,175,175 | 0123547698 / 0123547689 | [[8,2],[12,1]] |
+| 595 | cid158/r1 | 9,47 | 01235476 | [[3,2],[14,1]] |
+| 577 | cid155/r4 | 9,13 | 01237546 | [[8,3],[14,1]] |
+| 621 | cid165/r4 | 11,13 | 01237546 | [[8,3],[13,1]] |
+
+The exact frozen original packet member SHA-256 is 7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83. Whole-packet source replay gives W4 1,369 keys / 1,618 original aliases for this bank and a static selector screen of 353 / 425; neither number is an intake. In the exact residual 95/112 after the first-167 and twelve-reuse receipts, the all-alias intersection was 13/16. The three subsequent physical \(D(R)=9\) promotions are outside that intersection, so the answer is unchanged against the 92/109 live pre-intake two_chain roster. Physical seventh supports 9,11,13,15 contribute respectively 8/9, 3/4, 1/1 and 1/2. The neighboring already received first-167 keys are excluded; among the small cid453–456 comparison group only the exact listed cid453 key is included.
+
+Numerically sorted compact JSON+LF tags / complete colex-explicit alias groups SHA-256: c27bac03c7e3b595b69d2c2261bb1090b4f0ef1c50ffaf216cf5d7862f37dcbe / e9b17a3040a840d9159fdf730f5d3e22f2ac129f4f94e47e0efe06e011a0761d. On the grouped W4 U-replay schema without colex the digest is 0f90f8306a60646c5e730b716cea832eedf95e9b5c308f518451243799f10679. Only these 13 W4 original obligations enter paper grade; there is no W5 transfer, old active finite retirement or wider catalogue claim.
