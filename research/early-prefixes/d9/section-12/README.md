@@ -667,4 +667,45 @@ The sole remaining negative **complete coefficient** is \((55,63,639,767)\). Pay
 \]
 The bracket's minimum on nonnegative integer \(z\) is \(16,915,445,296\). When a common true support is absent the factor vanishes. Those three support strings are disjoint from the other fifteen allocated signed terms in §5. The two positive donor strings are withdrawn once from the unallocated nonnegative remainder; neither a new copy of a donor nor a coefficient from another fixed outer word is used. An independent reconstruction by actual marked holes verifies these three full coefficients exactly.
 
-**Formal residual:** retire **4,008** old four-mark support-string checks once, after the already archived five- and six-mark steps. From **5,240** residual older calls there remain **1,232** (three marks). The four-mark kernel consists of 3,700 unique direction/support checks plus its link to the already paid 55 axis, not a new use of that axis. The current §12 tally remains **91P + 4F out of 148**; L144 stays F. The separate three-mark result under equal waiting for 8 and 9 has no anti-join here and does not reduce the 1,232 residual. Native D9 and unrestricted B.6 statistics do not change.
+**Formal residual:** retire **4,008** old four-mark support-string checks once, after the already archived five- and six-mark steps. From **5,240** residual older calls there remain **1,232** (three marks). The four-mark kernel consists of 3,700 unique direction/support checks plus its link to the already paid 55 axis, not a new use of that axis. The current §12 tally remains **91P + 4F out of 148**; L144 stays F. The separate three-mark result under equal waiting for 8 and 9 had no anti-join at this four-mark checkpoint; the later complete replacement is in §16. Native D9 and unrestricted B.6 statistics do not change.
+
+## 16. L144 three marks: the remaining old per-string checks come out
+
+**Existing F row only.** On the same frozen L144 head, unchanged original score and complete true-source assumptions, retire the last **1,232** old degree-three blocked support-string checks of §9. A fixed tight-representative kernel and the original two 319-axis payments of §5 replace them. No implication for the distinct degree-one check, the degree-two proof, or the native catalogue is made.
+
+### Reproducible true-slot kernel
+
+Use the 856 true bare words \(\pi\) for the same fixed head as in §15. There are \(\binom73=35\) shapes with three distinct marked holes in \(3,\ldots,9\) and \(2\binom72=42\) shapes with exactly one doubled hole. With true support tuple \(M=(M_1,M_2,M_3)\), accept a shape exactly when each \(M_i\) is contained in its genuine prefix ideal. Use \(K_\pi+\sum_i W_\pi(p_i)\) on a strict choice and \(W_\pi(p)\) on a doubled hole \(p\), with the same integer \(K_\pi,W_\pi\) explicitly given in §15. Reject a shape with no legal real insertion; no extra order is charged for a doubled-hole choice.
+
+The \(M_i\) are nested true ideals, each contains one of \(11,13,19,39\), and \(|M_i|\le6+i\), one-based \(i\). Retain all tuples with a strict term; those with no strict term have only nonnegative doubled-hole terms. Use the two §9 flags: exterior blocker if \(M_1=23\) or \((M_1,M_2)=(19,23)\); 6 blocker if adjoining 39 to each support containing 3 or 4 stays within the respective capacity. There are exactly 1,239 strict-feasible original tuples, including seven with neither flag. The 1,232 genuinely blocked tuples are **1,112 only-6, 120 double, zero exterior-only**. Split them by whether the actual 8 and 9 membership bits agree at *every* support: **407+46=453** agree and **705+74=779** do not.
+
+For each blocked tuple use the following lower-support normalization. All intersections are over true prefix ideals of the tuple's legal strict marked shapes:
+
+- **Equal waiting for 8 and 9.** Group by the actual bare rank \(r_{10}=8,9,10\), take the coordinatewise intersection within each nonempty group, and delete 8 or 9 at any coordinate containing just one of them. These labels are maximal in the relevant strict prefixes, and the original tuple never contains just one. Intersect backwards to maintain nesting. Check the representative \((r_{10},U)\) once, summing actual strict and doubled-hole weights only at that rank.
+- **Unequal waiting.** Form the coordinatewise intersection over all legal strict terms (all bare ranks and both actual orders of 8,9). In the double-flag case preserve the actual one- or two-mask exterior prefix \(23\) or \(19,23\). Intersect backwards to maintain nesting. Check \(U\) once over all bare words.
+
+Each step leaves \(M_i\subseteq U_i\subseteq C_i\) for every original legal strict cut vector \(C\) in the specified group. The signed strict set is thus identical, and tightening only removes nonnegative doubled-hole score. This reduces signs without either admitting a fake strict term or borrowing a score from another exterior word.
+
+| Check group | Original nonempty groups | Distinct tight representatives | Minimum representative score |
+| --- | ---: | ---: | ---: |
+| Equal waiting, \(r_{10}=8\) | 318 | 227 | 86,879,620,352 |
+| Equal waiting, \(r_{10}=9\) | 303 | 254 | 104,178,550,352 |
+| Equal waiting, \(r_{10}=10\) | 364 | 302 | 100,727,948,624 |
+| Unequal waiting, all ranks | 779 | \(657+73=730\) | −4,117,447,584 |
+
+The unequal-waiting sets for the two flags are disjoint. Thus the check identities are **783** rank/support representatives and **730** all-rank support representatives, **1,513** in total. The support strings and these new check identities are deliberately not the same units. An independent reconstruction of the complete marked kernel gives precisely the two negative all-rank representatives below, each with the unique original preimage \(M=U\).
+
+### Use the already allocated 319-axis terms, once
+
+The two negative coefficients (including the actual doubled-hole score) are \((23,319,895):-4,117,447,584\) and \((39,319,895):-2,813,457,616\). For \(b=23,39\), keep the common true run lengths \(z_b,z_{895}\), put \(z=z_{319}\), and use exactly the two already allocated brackets of [§5](#5-l144-six-signed-support-coefficients-instead-of-374-variable-length-leaves):
+\[
+\begin{array}{c|rrr|r}
+ b&\text{coefficient of }1&\text{coefficient of }z&
+    \text{coefficient of }\binom z2&\text{lower bracket}\\ \hline
+23&159942628592&-4117447584&38321086864&155825181008\\
+39&144512613672&-2813457616&33626345816&141699156056
+\end{array}
+\]
+Multiply each row by \(z_b z_{895}\); the lower bracket follows from \(z\le1+\binom z2\), with the missing-common-support case automatically zero. The literal donor strings are \((b,895)\) and \((b,319,319,895)\) in each row. These six terms are disjoint from all other previously allocated terms of §5, and their exact coefficients follow from the same original-law strict/doubled slot calculation at degrees two through four. Take the two positive donors only as those original allocated terms: no second copy is available as an independent lower bound.
+
+**Recorded dependency change.** The old blocked 3–6-mark support-string procedure started at **18,917** calls. The disjoint six-, five-, four-, and three-mark replacements retire **5,282 + 8,395 + 4,008 + 1,232 = 18,917**, so **zero old calls remain in that specific procedure**. New representative checks (including the 1,513 above), the true-support enumeration and the original Newton sign assembly still bear proof weight. This is a change of proof structure, not a claim that total check counts fell or that L144 is pure paper. The external §12 tally stays **91P + 4F out of 148**; native D9 and unrestricted B.6 are unchanged.
