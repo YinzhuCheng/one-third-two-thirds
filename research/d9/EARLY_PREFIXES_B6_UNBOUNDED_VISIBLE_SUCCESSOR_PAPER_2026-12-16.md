@@ -3779,3 +3779,53 @@ The six strict lower estimates by row are \(33.55,33.57,34.33\) at \(r=2\), and 
 **Controls and uptake.** On bare L569/L570 the actual counts \((N,\sum f_c,\sum f_b,10\sum S)\) are \((84,528,496,33784)\) and \((77,496,448,30853)\); adding one actual point of mask 23 gives \((176,1224,954,68044)\) and \((168,1188,900,64608)\). For L569 with true chain supports \(101^{11}\) (each point also waits for the preceding chain), the corresponding tuple is \((2394,11286,30856,972766)\), with reverse hits \(294,770,2340,1890\) in score order. The rank term is meaningful: on actual chain supports \(101^{32}109^{96}\) the count is 334548, and deleting \(f_b/10\) leaves mean \(108360408/3345480<32.7667146\); that model violates upstream budgets and does not refute the author entrance. L521/L523, where \(z\) has an additional true predecessor, remain out. L571–574 were already admitted elsewhere.
 
 Reconstruction from the frozen 831 semantic keys and all 556 accepted keys through §56 gives exactly these two distinct, previously unclassified keys and zero overlap. **Unrestricted B.6: 558/831 = 513 paper + 45 structured finite, 273 remaining.** Only the two local certificates are replaced. The D9-restricted domain, native widths, and separate 105 candidates are unchanged; no unpublished old per-row call count is inferred.
+
+## 58. Reverse release: jointly restore the sixth and seventh labels
+
+The [two frozen author keys](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L521-L524) are L521 \((3,4,(0,0,1,0,5,7,39))\) and L523 \((3,4,(0,0,1,0,5,7,55))\). With actual labels \((a,x,w,y,b,z,c)=(1,\ldots,7)\), the only true minima are \(a,x,y\); \(D(w)=\{a\}\), \(D(b)=\{a,w\}\), \(D(z)=\{a,x,w\}\). Both \(c\)'s wait for \(z\); L523 also waits for \(b\). Use the fixed price \(S\) of §57, with \(f_c+.1f_b\) and coefficients \(26,19.5,23,3.4\) for \(y\prec w,\ b\prec y,\ z\prec b,\ w\prec x\). The author A.6 and unrestricted A.9 upper bound remains \(33.4390256\) at \(q_0=.333334\). We prove \(\mathbb E S\ge33.5\), a margin of at least \(0.0609744\). This proof keeps two explicit finite kernels and **does not** make the two keys paper-only.
+
+**True four-name insertion.** Delete only \(x,y,z,c\) and hold the entire remaining word. On it let \(r=f(w)\ge2,\ B=f(b)=r+j,\ j\ge1\). The first retained successors of \(x,y,z,c\) give actual deadlines \(A,J,L,C\), using the terminal hole when necessary; \(A\le L\le C\) by \(x<z<c\). Put \(L=r+D\). Insert \(c,z,x\) into original bottom holes \(\ell,k,i\) with \(\ell\in[r+1+[{\rm L523}]j,C]\), \(k\in[r+1,\min(L,\ell)]\), \(i\in[1,\min(A,k)]\). The true order in every same hole is \(x\prec z\prec c\); there is no additional order multiplier. Insert \(y\) last. The exact number of \(y\)-placements and the pre-\(y\) ranks of \(b,w,c\) are
+\[
+ K=J+[i\le J]+[k\le J]+[\ell\le J],\quad M=B+[i\le B]+[k\le B]+[\ell\le B],\quad T=r+[i\le r],\quad f_c=\ell+2 .
+\]
+The \(K\) real returns of this triple have combined \(10S-335\) equal to
+\[
+ F(i,k,\ell)=10((\ell+2)K+\min(\ell+2,K))+MK+\min(M,K)
+     +260\min(T,K)+195(K-M)_++230K[k\le B]+34K[i>r]-335K .
+\]
+Thus define \(P_\ell=\sum_{k=r+1}^{\min(L,\ell)}\sum_{i=1}^{\min(A,k)}F(i,k,\ell)\).
+
+**Early ranges.** If \(J\le r\), all returns hit \(y\prec w\). For the \(d=\min(L,\ell)-r\) actual \(z\) columns, their unweighted \(x\)-counts grow at most proportionally to the column number, and their mean \(K\) cannot increase: each is an initial \(x\)-interval and for \(J\le r\) it adds only terms \(J+[i\le J]\). Hence the first, which hits \(z\prec b\), has weight at least \(1/d^2\). The rank bound \(f_c\ge d+4\) gives \(10\mathbb E S\ge260+10(d+4)+230/d^2>335\) for this column group. With \(k\le B\), the \(z\prec b\) term is present regardless of \(J\), and \(\mathbb E f_b=M+1-(K-M)_+/K\) in the fixed triple. If \(K<T\) the \(y\prec w\) award is full. Otherwise, putting \(t=M/K\) on the \(K>M\) branch or using \(K\le M\), one obtains the bound \(281+M+34[i>r]+\min(194,260T/M)\). With \(i\le r\), \(T\ge3\) gives \(281+2\sqrt{780}>335\) on the reciprocal branch; \(i>r\) gives the extra 34 and \(T\ge2\), also sufficient. The constant branch is immediate. Thus only \(J>r,\ D>j\) remains.
+
+**Two actual summations.** Both source heads have the complete genuine middle segment \(B+1\le\ell\le L\), since \(C\ge L\); prove \(\mathcal A=\sum_{\ell=B+1}^L P_\ell\ge0\). L521's extra earlier columns were just paid. For a later column \(\ell>L\), use \(J'=J+[\ell\le J]\) so \(K=J'+[i\le J']+[k\le J']\) exactly. Retain this actual \(J'\) and all \(k,i\), but lower the \(c\) rank to that for \(\ell=L+1\). The other rank and score terms do not change, so the resulting \(\mathcal B(J')\) lower bounds each real late column on its own. In particular \(J'=L+1\) is retained. In either calculation reduce \(A\le r\) to \(A=r\) with the positive scale \(A/r\), because all such \(i\) have the same score per placement. Write \(h=(A-r)_+\) and \(g=J-r\) or \(J'-r\). The remaining domain is \(r\ge2,\ g,j\ge1,\ h\in[0,D],\ j<D,\ h,g\ne j\). These last inequalities follow from \(b\) not being a successor of \(x,y\); the shift \(J'=J+1\) occurs only for \(J\ge\ell>L>B\), so cannot create \(J'=B\).
+
+**Why the slices really are polynomials.** In the \(J>r\) ranges, \(\min(T,K)=T\). Because \(i\le k\le\ell\), the function \(s\mapsto s+\sum_{q\in\{i,k,\ell\}}[q\le s]\) is strictly increasing: this gives the sign of \(K-M\) from the order of \(J,B\) on the middle segment. In the tail both \(\ell\)-indicators are absent from the comparison of \(J',B\) and the same monotonicity applies with two coordinates. On the middle, if \(\ell\le J\), \(K=J+3\) and \(\min(\ell+2,K)=\ell+2\); otherwise \(K\le J+2\) and the minimum is \(K\). The tail uses the same dichotomy at \(J'=L+1\) with both \(i,k\le L\). Thus no shifted rank threshold is hidden inside a chamber.
+
+Fix one of the ordered cutoff slices below. Split the true integer holes into successive intervals between \(r,B,r+h,L,r+g\), with boundary slots assigned once by the displayed weak inequalities. Assign \(i\le k\le\ell\) (or \(i\le k\) in a tail column) to nondecreasing blocks. In an individual block the ranks of the assigned variables form a weak ordered integer simplex; the chain order in a common hole is already fixed. On each assignment all indicators are fixed and the remaining summand is a polynomial of total degree at most two in cutoff and hole variables. Repeated Faulhaber summation over the weak ordered block, from the inside out, raises total degree by at most one for each summed variable. Block endpoints are affine in the slice coordinates; an empty block contributes zero by the same empty-sum convention. This gives degree at most \(2+3=5\) for \(\mathcal A\) and \(2+2=4\) for \(\mathcal B\), not an interpolation assumption.
+
+**Exact finite certificate.** Put \(X_0=r-2\); use the nonnegative slack of the first cutoff (minimum 1 except fixed \(h=0\)) and of successive ordered differences as \(X_1,\ldots,X_4\). Neighboring differences involving \(j\) have minimum 1; when \(g>D\) the last such difference has minimum 1; when \(h=0\), its first following cutoff has minimum 1 and \(X_1=0\). Other differences may be zero. For the \(h=0\) split use a four-dimensional polynomial on the remaining coordinates. Expand the two explicit sums in the binomial basis: for \(|\alpha|\le5\) or 4 the coefficient is
+\[
+ C_\alpha=\sum_{\beta\le\alpha}(-1)^{|\alpha|-|\beta|}
+                  \prod_i\binom{\alpha_i}{\beta_i}\mathcal V(\beta),
+ \qquad \mathcal V=\mathcal A\ \text{or}\ \mathcal B .
+\]
+The numbers in the table are nonzero coefficients / negative coefficients / terminal leaves. For a nonterminal polynomial pick the least index maximizing \(\sum_{C_\alpha<0}(-C_\alpha)\alpha_i\). On \(X_i=0\) retain only \(\alpha_i=0\); on \(X_i\ge1\) pull back by \(X_i\mapsto X_i+1\), adding each old coefficient with \(\alpha_i>0\) also to the one-step lower index. A leaf is accepted exactly when all its binomial coefficients are nonnegative. These deterministic steps specify the sign checks from the original hole counts, without sampling an unbounded domain.
+
+| Cutoff order | Middle \(\mathcal A\) | Tail \(\mathcal B\) |
+|---|---:|---:|
+| jghD | 232 / 9 / 20 | 116 / 5 / 22 |
+| jhgD | 232 / 7 / 7 | 116 / 4 / 8 |
+| gjhD | 204 / 6 / 18 | 107 / 4 / 16 |
+| ghjD | 159 / 2 / 4 | 98 / 2 / 5 |
+| hjgD, \(h>0\) | 204 / 3 / 3 | 107 / 3 / 4 |
+| hjgD, \(h=0\) | 94 / 4 / 6 | 52 / 3 / 6 |
+| hgjD, \(h>0\) | 159 / 3 / 5 | 98 / 3 / 5 |
+| hgjD, \(h=0\) | 73 / 1 / 5 | 46 / 2 / 5 |
+| jhDg | 177 / 6 / 3 | 101 / 4 / 17 |
+| hjDg, \(h>0\) | 145 / 0 / 1 | 94 / 1 / 2 |
+| hjDg, \(h=0\) | 65 / 2 / 3 | 44 / 3 / 3 |
+| **Total** | **1744 / 43 / 75** | **979 / 34 / 93** |
+
+Both kernels were independently reproduced. Their maximum subdivision depths are 6 and 14; the 880 direct spot substitutions are diagnostic and not part of the sign proof. The complete \(\rho\)-fibers are disjoint and the restored raw weights \(K\) are unchanged, so the separately paid early, middle, and each tail part give \(\mathbb E S\ge33.5\).
+
+**Boundary and uptake.** Appending absolute masks \(29,157\) to the L523 head gives \(N=209,\ 10\sum S=70712\). The three \(c\)-layers over the same true four-deletion word give margins \(1114,23,-440\) relative to \(335N\), totaling \(697\); the negative layer does not contradict the full law. L488/L490, where \(b\) need not wait for \(w\), remain outside this proof. The new source keys are exactly L521/L523 and are disjoint from all 558 accepted semantic keys of §§5–57 in the frozen 831. **Unrestricted B.6: 560/831 = 513 paper + 47 structured finite, 271 remaining.** Local obligations only; no unpublished original per-row check count, no D9-restricted or native-width change and no separate-candidate credit.
