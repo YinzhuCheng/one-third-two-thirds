@@ -3535,3 +3535,60 @@ on \(2f_y-1,[y\prec w],[w\prec z],[w\prec c],[z\prec v],[z\prec d],[x\prec a]\).
 A different full L776 control appends the true chain with cumulative head supports \(69,127^8\) to \((0,0,1,1,3,2,5,0)\). It has \(7140\) words, \(\sum(2f_y-1)=121380\), and the four \(F_w\)-hits are \(2180,1785,2380,2380\), so \(8\sum(F_w-58)=-364900\) despite the four listed inverse probabilities being at most \(1/3\). Its actual late mean-rank order fails and \(\Pr(w\prec z)=4284/7140>q_0\); this is not a survivor of the original author entrance. It explains why interchanging the two equal-predecessor real sides is not a valid transfer of the same price. L776 and the other open early-side variants are not accepted here.
 
 These four exact originals move **U→P**, giving unrestricted B.6 **545/831 = 500 paper + 45 structured finite**, 286 remaining. No original table was rerun or per-row historical call count asserted. No change is made to the D9-restricted proof, the separate 105 candidate family, or either native width.
+
+## 53. A true common cutoff for the early-side release: two structured finite terminals
+
+The [exact frozen originals](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt#L781-L806) are L781 \((3,8,[0,0,1,1,5,5])\) and L806 \((3,8,[0,0,1,3,5,5])\). Displayed labels are really \(1,2,3,4,5,7\) in \((a,x,u,b,z,c,w,y)\), with hidden actual \(c=6\) and actual terminal minimum \(y=8\). Both have \(D(u)=\{a\}\), \(D(z)=\{a,u\}\), and \(D(w)\cap[5]=\{a,u\}\); \(D(b)\) is \(\{a\}\) or \(\{a,x\}\). This is not §50's extra-release point.
+
+If the hidden relation is \(c<w\), then \(D(c)=\{a\}\) or \(\{a,u\}\). True deletion/restoration of \(c\) gives \(h_w\ge2h_c-\mathbb E\max_{j\in D(c)} f_j\). The singleton case gives \(h_w\ge h_a+10(.6666)>7.064\). For the double, \(a<u\) makes the maximum \(f_u\). The two real predecessors and the inverses at \(x,b\) give \(h_z\ge3+2(1-q_0)+\Pr(y\text{ first})>4.389\), since for the actual minimum \(\Pr(y\text{ first})\ge1/(2h_y-1)>1/17.931\). Use the [signed true four-label span, labels 3–6](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c7c71055df36cb8ab5a33590655141e536d94db0/research/d9/EARLY_PREFIXES_A9_FOUR_LABEL_SPACING_AND_SIX_MAXIMA_SUBDOMAIN_2026-12-16.md#L45-L49) \(h_c-h_u\ge2.043\) and the \(z,c\) gap .6666 to obtain \(h_w>7.098\). Both contradict the original **displayed** cap 7.064. The reverse \(w<c\) is forbidden by the actual mean order. We may henceforth use \(c\parallel w\) and complete \(D(w)=\{a,u\}\).
+
+Keep the original law and use the following fixed head price (true inverses, with any impossible term zero):
+\[
+F=2f_y-1+57[y\prec w]+\tfrac{27}2[w\prec z]+8[w\prec c]
+ +\tfrac72[z\prec b]+\tfrac{11}2[u\prec x]+\tfrac32[c\prec b]+\tfrac52[x\prec a].
+\]
+The author's A.6, A.7, unrestricted A.9, and the displayed cap and span above are retained. They give \(2h_y-1<17.931\) and each inverse at most \(q_0=.333334\), so \(\mathbb EF<17.931+91.5q_0=48.431061\).
+
+### Exact recovery and analytic long part
+
+Delete \(u,w,y\) and fix the rest of the real word. From \(a\)'s bottom rank \(r\), number its following gaps from 1. The actual \(u,w\) gaps \(j,k\) satisfy \(1\le j\le k,\ j\le A,\ k\le W\) at their true cutoffs, with exactly the order \(u,w\) in a shared gap. Crucially \(A\le z_{\rm bottom}-r\) by the true edge \(u<z\). If \(w\) is after the first genuine \(y\)-successor, every recovery hits \(y\prec w\) and scores at least 58. Otherwise the genuine early groups share \(K=J+2\) slots for \(y\), with \(J\) the first successor in the bottom word or the actual final gap. Their effective \(w\)-cutoff is \(D\), \(m=\min(A,D)\), \(n_k=\min(k,m)\), \(v=D-(m-1)/2\), \(N=\sum_{k=1}^D n_k=mv\), and \(S=\sum_{k=1}^D kn_k\). Ignore empty groups. The true mass is \(KN\). The rank of \(w\) without \(y\) is \(r+k+1\), counting that many \(y\)-slots before \(w\); \(\overline{2f_y-1}=K\). Hence
+\[
+ S/N=(D+1)/2+(m-1)/4-(m^2-1)/(24v)\ge(D+1)/2+(m-1)/6,
+ \qquad K+57(r+1+S/N)/K\ge\sqrt{114v+h},
+ \quad h=114(2r+3)+95(m-1).
+\]
+
+Project the bottom order to the five actual names \(a,x,b,z,c\), with respective positions \((a_0,x_0,b_0,z_0,c_0)\). The 32 allowed orders have \(a_0<b_0,\ a_0<z_0,\ c_0>\min(a_0,x_0)\), by the real predecessor of \(c\), which is either \(x\) or entails \(a\). Dropping L806's extra \(x<b\) only enlarges this finite list. Set \(l=\max(m,z_0-a_0)\), \(s=\max(0,c_0-a_0,(m+1)[z_0<c_0])\), \(e=\min(m,(x_0-a_0)_+)\), and \(f_m(t)=t(t+1)/2\) for \(0\le t\le m\), or \(m(t-(m-1)/2)\) thereafter. The two \(w\) hits are bounded below by \(f_m(\min(D,l))\) and \(f_m(\min(D,s))\). In particular when \(z\prec c\), the real \(u<z\) cutoff guarantees the extra \(m+1\) window for \(w\prec c\) **only up to the actual \(D\)**. The \(u\prec x\) hit count is at least \(eD-\binom e2=ev+e(m-e)/2\). The projection never lengthens the actual distances used for these guarantees, and \(r\ge a_0\).
+
+For the long part use Cauchy and AM–GM:
+\[
+ \sqrt{114v+h}+L/v+C\ \ge\ t+C+3\sqrt[3]{114L(h-t^2)/(4h)},\qquad 0\le t<\sqrt h.
+\]
+For \(m\ge6\) taking only \(w\prec z\) gives \((h,L,C,t)=(1045,47.25,0,25)\). For \(m=5\), start with \(h=950,L=40.5\). If \(x\prec a\) add 2.5; if \(a\prec x\), add at least 1.1 for \(u\prec x\), and either 1.5 for \(c\prec b\) or \(4.8/v\) from at least three \(w\prec c\) restorations when \(a\prec b\prec c\). It suffices to use \((950,40.5,2.5,24)\) and \((950,45.3,1.1,24)\). The three floors exceed 49.44, 49.56, and 49.04. Hence all \(m\ge5\) and arbitrary legal tails are analytic.
+
+### Fixed residual kernel for \(m\le4\)
+
+On each allowed projection put \(r=a_0\) in \(h\), and start with
+\[
+ C=\tfrac72[z_0<b_0]+\tfrac32[c_0<b_0]+\tfrac52[x_0<a_0]+\tfrac{11e}{2m},
+ \qquad
+ L=\big(\tfrac{27}{2}f_m(l)+8f_m(s)+\tfrac{11}{4}e(m-e)\big)/m.
+\]
+If \(D<l\), replace the first fraction in \(L\) by an addition \(27/2\) to \(C\); if \(D<s\), do the same with the second fraction and add 8. A clipped layer count must exceed \(m\); if just one of \(l,s\) is clipped it must be strictly the larger. These rules enumerate the **240** actual projected truncation types of the certificate, not actual outer lengths. Let \(B=48.5-C>0\). If \(B^2\le h\) the square-root part alone passes strictly as \(v>0\). Otherwise take the largest integer \(t\ge0\) with \(t^2+2Bt\le3h\). Since \(B>\sqrt h\), this choice is \(<\sqrt h<B\); applying the preceding inequality reduces the sign to \(27\cdot114L(h-t^2)-4h(B-t)^3>0\).
+
+| \(m\) | Projection/cut types | Distinct \((h,C,L)\) | Squares | Remaining integer signs | Minimum positive sign with scale \(48^3\) |
+|---:|---:|---:|---:|---:|---:|
+| 1 |77|50|16|61|110800908288|
+| 2 |63|48|5|58|67643375616|
+| 3 |53|46|0|53|27803713536|
+| 4 |47|47|0|47|39352353120|
+
+There are 21 direct square comparisons and 219 remaining exact integer signs, all positive. To replay entirely in integers let \(b=48B,\lambda=48L\), both integral; find \(t\) by \(48t^2+2bt\le144h\) and test \(27\cdot114\lambda(h-t^2)48^2-4h(b-48t)^3>0\). Every early true group then exceeds 48.5, and every late word already does. Return unchanged weights \(KN\) to the original law, contradicting the source cap. The 240-type residual is load-bearing: this proof is **structured finite**, and claims no smaller certified kernel.
+
+### Three separate L776 controls, no intake beyond the two sources
+
+1. The old sufficiency claim using extra mean spacing and a roof comparison fails on true core \((0,0,1,1,3,31,5,0)\) and cumulative head supports \(23,87^4,127^4\) on the exterior chain. On 10812 words the five hits \(y w,b u,x a,u x,w z\) are \(3593,2652,3519,3196,2958\), all below \(q_0\); \(2h_y-1=17\) and \(h_w-h_z=14634/10812>1.3332\). Yet \(N(z\prec b)=6664\) and \(h_b>h_z\), so it is not a survivor of the complete original conditions.
+2. With true \(D(c)=1\), chain supports \(59,127^{10}\), the actual fixed bottom word \(a,x,b,z,c,e_1,\ldots,e_{11}\) has \(r=1,D=m=6,K=19\) but \(z_{\rm bottom}-r=3\). The 399-word group gives \(2\sum(F-48.5)=-1007\); the full law has 6498 words and gives \(+6156\). This fails only as a transfer of the per-bottom-word argument.
+3. With true \(D(c)=27\), chain supports \(59,127^8\), the full law of 1581 words gives \(2\sum(F-48.5)=-37\), even with \(2h_y-1=17\). This blocks migration of this price under the last-minimum cap alone, not the original conjecture.
+
+The two exact original keys have zero intersection with the frozen/live 545 already accepted and enter **U→F**. Unrestricted B.6 becomes **547/831 = 500 paper + 47 structured finite**, leaving 284. The original local table was not rerun and its per-row historical call count is not certified. D9-restricted coverage, the separate 105 candidate family, native widths, and the unproved independent-release extensions do not change.
