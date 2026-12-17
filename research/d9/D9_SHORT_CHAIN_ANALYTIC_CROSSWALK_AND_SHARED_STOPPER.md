@@ -1175,3 +1175,55 @@ For minimal failure, keep this same physical head and append the complete masks 
 All three are true width four; the maximum incomparability degrees are \(9,9,8\), respectively. Only the second is a \(q=3\) failure; the last is a separate \(q=4\) canonical-gate countercontrol (first mask 15 preempts 39 and 43). A \(q=3\) negative \(\delta(ba)\) needs at least five exterior points: the late-leaf groups above have positive \(F\), hence positive \(\delta(ba)=(3F+Z)/74\) on their respective genuine words. For two early leaves, the same short recovery for \(\delta(ba)\) is \(20+4D-2(CD+\min(C,D))\). With at most four exterior points and \(\min(C,D)\le3\), the \(D\le3\) branch is at least \(20-6D\ge2\); the alternative \(D=4,C\le3\) is at least 6. The \(q=3\) model with five exterior points thus realizes the minimum size in this true scope.
 
 This independent mechanism records no native grade change, no proof-bearing old kernel retirement, and no width-catalog increment.
+
+### A fallback pair without a bound on shared omissions
+
+Keep exactly the preceding real head \(H=(a,b,u,v,c,R)\) with physical masks \((0,0,1,1,2,3)\), true D9, and every exterior point above **both** \(a,b\). There is no bound on how many exterior points miss both \(c,R\). Write \(\delta(xy)=3N(x\prec y)-Z\). On each fixed actual exterior word, with its original extension counts, the two signed bounds are
+\[
+ \delta(cR)+3\delta(ba)>0,\qquad 4\delta(Rc)+21\delta(ba)>0.
+\]
+They remain strict after summing with original weights. If \(\Pr(b\prec a)\le1/3\), these inequalities give both \(\Pr(c\prec R)>1/3\) and \(\Pr(R\prec c)>1/3\). Otherwise every deleted skeleton has at most twice as many \(ba\) as \(ab\) restorations, so \(1/3<\Pr(b\prec a)\le2/3\). The pair is selected for the whole original poset, not separately for different exterior words.
+
+**Original short weights.** Fix the genuine exterior word and delete \(a,b\). Group by the actual early leaf set (size \(k\), before the first exterior point), fixing the actual positions and order of the \(2-k\) late leaves in the skeleton without \(c,R\). With empty exterior all leaves are early. Let \(C,D\) be the legal late gap counts of \(c,R\), starting immediately after the first exterior. Their exterior cutoffs before adding the fixed late leaves are at most 5 and 6, because \(c,R\) have respectively four and three core incomparables. Each late leaf can split at most one extra gap, so \(0\le C\le7-k,\ 0\le D\le8-k\). The legal gaps are initial segments of the same physical list. Put
+\[
+ s=\min(C,D),\qquad L=CD+s,\qquad J=sD-s(s-1)/2 .
+\]
+Here \(L\) counts both-late orders, including both real orders in their common gap, and \(J\) counts those with \(c\prec R\). A common gap contributes precisely one order to \(J\).
+
+For an individual deleted skeleton let \(i\) be the number of leaves before its first \(c,R\), or exterior point. The exact root restorations are \(i+1\) \(ab\)-words and \(1+[\text{first is }c]\) \(ba\)-words: \(c\) is the only possible extra first name between \(b\) and \(a\). This also proves the \(2/3\) upper bound above. Summing short permutations of the actual early symbols gives triples \((Z,\delta(ba),N(cR))\) before the late-gap multiplication:
+\[
+\begin{array}{c|rrrr}
+ k & \text{neither early} & c\text{ early} & R\text{ early} & \text{both early}\\\hline
+ 0&(2,1,0)&(3,3,3)&(2,1,0)&(5,4,3)\\
+ 1&(3,0,0)&(6,3,6)&(5,1,0)&(16,8,9)\\
+ 2&(8,-2,0)&(20,4,20)&(18,0,0)&(70,20,38)
+\end{array}
+\]
+Either \(c,R\) may be advanced to the early group with the same fixed late leaves and exterior word. In the first column multiply \(Z,\delta(ba)\) by \(L\) and count \(N(cR)\) instead as that column's displayed \(Z\) times \(J\). Multiply the other columns by \(D,C,1\), respectively.
+
+**Polynomial endpoint checks.** The coefficients below are in the basis \((J,L,D,C,1)\). At fixed \(s\) an expression is affine in the larger cutoff, so the three endpoint substitutions are \((C,D)=(s,s),(s,8-k),(7-k,s)\), with \(s\) ranging over integers from \(0\) to \(7-k\). The last column records the exact minima of those three quadratics.
+\[
+\begin{array}{c|l|r|r}
+k & \text{expression} & \text{coefficients}& \text{endpoint minima}\\\hline
+0&\delta(cR)+3\delta(ba)&(6,1,15,1,16)&(16,136,23)\\
+1&\delta(cR)+3\delta(ba)&(9,-3,21,-2,35)&(35,182,23)\\
+2&\delta(cR)+3\delta(ba)&(24,-14,52,-18,104)&(104,316,6)\\
+0&4\delta(Rc)+21\delta(ba)&(-24,37,51,37,88)&(88,496,347)\\
+1&4\delta(Rc)+21\delta(ba)&(-36,24,39,61,188)&(188,461,554)\\
+2&4\delta(Rc)+21\delta(ba)&(-96,22,4,144,524)&(484,2,484)
+\end{array}
+\]
+Test the interval endpoints and, for an upward quadratic with the vertex inside, the neighboring integers of its vertex. The two tight quadratics are \(12s^2-20s+14\) at \(s=1\) and \(48s^2-326s+548\) at \(s=3\). Thus the group scores are at least 6 and 2 respectively. This is fixed endpoint arithmetic, not a scan of actual exterior cutoffs.
+
+
+**Two improved probability endpoints under strict minority.** On the same four-column restoration counts, write \(M=N(cR)\) and \(B=\delta(ba)\). The identical endpoint test also gives
+\[
+ 330M-124Z+761B\ge0,\qquad 985Z+2671B-1479M\ge0 .
+\]
+For the lower-price expression, the triples of minima in the same endpoint order are \((3414,26622,7005)\), \((7074,31707,7920)\), \((7920,15714,0)\) at \(k=0,1,2\). For the upper-price expression they are \((11172,63420,43659)\), \((23817,59160,69393)\), \((57498,0,57498)\). The only tight endpoint families are \(k=2,C=5\) in the lower-price expression, with polynomial \(1320(s-2)(s-3)\), and \(k=2,D=6\) in the upper-price expression, with \(5916(s-3)(s-4)\). Both are nonnegative on the integers. In the whole law, \(B<0\) therefore yields
+\[
+  \frac{62}{165}<\Pr(c\prec R)<\frac{985}{1479}.
+\]
+If \(B=0\), the same expressions provide closed inequalities. These are proved endpoints, not assertions of sharp extrema.
+
+**A countercontrol to two proposed upper constants.** Append the complete masks \(15,79,207,463,991,2015\) to this six-point head. This is true width four, with degrees \((2,3,4,4,8,9,2,2,2,2,1,1)\) and four exterior points missing both supports. Complete original ideal counting gives \(Z=486,\ N(ba)=158,\ N(cR)=302\). Here strict \(b\)-minority holds and \(\Pr(c\prec R)=151/243\), which exceeds both proposed upper constants \(359/585\) and \(242/401\). The fixed fallback remains valid. These failed constants do not affect the just-proved paper endpoints or the balanced pair; no sharp uniform extreme or native-grade change is claimed here.
