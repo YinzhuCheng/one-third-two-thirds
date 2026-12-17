@@ -1827,6 +1827,62 @@ Consequently \(L\) is uniformly nonnegative up to \(c=28\) and \(H\) up to \(c=3
 
 In each paired first or second example the only changed relation is the final \(C\)-to-exterior relation. The \(c=323\) example does **not** have strict \(b\) minority, so it does not show sharpness in that smaller domain. The last example does have strict \(b\) minority, shows both endpoints negative at once, and hence defeats the entire original open price interval under the long-tail relaxation. If just \(C\) is relaxed while \(B,V\le4\), the lower endpoint instead remains nonnegative through \(c=100\): the four bearing negative slopes have \(h_u=f=0,V=4,g=5,B=1,2,3,4\) with \((A_0,\beta)=(29973,-66),(32478,-162),(33525,-258),(33684,-354)\). The last gives \(-300\) at \(c=101\), where only \(C\) exceeds degree nine. These are boundaries for the stated fixed prices, not existence counterexamples or accepted native obligations. No directory grade or index changes follow from this mathematical supplement.
 
+### NEON-D9-1217-L: a sharper block decomposition and the limit of bounded tail transfers
+
+Project reconstruction and independent review; no outside submission or script is reproduced. Take the true ideal \((a,b,u,v,C,F,G)\) with complete masks \((0,0,1,1,3,5,5)\), all ordinary exterior points above \(a\), and write \(h=(0,B,U_0,V,c,f,g)\) for the actual first-successor cutoffs on a fixed complete exterior. Keep \(D=\delta(ub)\), \(Y=\delta(vu)+\delta(Cv)+\delta(FC)+\delta(GF)\) and here \(B'=17D+16Y\), the upper endpoint price (not the cutoff \(B\)). In the full D9 box \(B,V\le4,\ c,f,g\le5,\ B\le c,\ U_0\le\min(f,g)\). The verified Q2 decomposition below concerns \(U_0,V,c\ge1\), the complement of the earlier first-gate faces; it is not inferred from the paper result at the different price \(D+2Y\).
+
+#### Disjoint true blocks for the upper endpoint
+
+The real hole \(q_i\) of mark \(i\) counts exterior labels already used. With \(c'=\min(c,2)\), partition the actual restores in this order:
+- \(O_1\): \(q_b=k\ge1\). Fix the actual \(q_C=C_0\ge k\) and actual \(q_v=v_0\), leaving \(u,F,G\) on their real windows.
+- \(O_2\): \(q_b=0,\ q_C\ge3\). Fix the actual \(q_C\), leaving \(q_v\) under its true cap \(V\).
+- \(O_3\): \(q_b=0,\ q_C\le c',\ q_v\ge2\). Fix the actual \(q_v\).
+- \(O_4\): \(q_b=0,\ q_C\le c',\ q_v\le1\). Keep all these actual short holes, including real distinct orders within each shared hole.
+
+A compact finite reproduction of the first three blocks uses the 160 true head words. Place each word on weakly increasing nonnegative hole indices subject to the fixed coordinates and actual caps just given; sum \(17(3[ub]-1)+16(3([vu]+[Cv]+[FC]+[GF])-4)\). Do not give the same-hole \(O_2/O_3\) words a presumed per-word hit. There are 91 triples \((U_0,f,g)\) with \(0\le f,g\le5,\ 0\le U_0\le\min(f,g)\). Thus the retained finite denominators for \(O_1,O_2,O_3\) are \(70\cdot91=6370\), \(15\cdot91=1365\), and \(6\cdot91=546\) respectively; all counted blocks are nonempty and their minima are **84, 1032, 1476**. The shapes are \(1\le k\le4,\ k\le C_0\le5,\ 0\le v_0\le4\); then \(3\le q_C\le5,\ 0\le V\le4\); then \(2\le q_v\le4,\ c'=1,2\). The finite sums remain part of the proof; this is not another exhaustive sweep of the old common endpoint certificate.
+
+For \(O_4\), set \(m=\max(U_0,c')\). Let \(C_*\) be the integer total with both \(F,G\) in the actual initial segment up through \(m\), and \(A_F,A_G\) the totals with only that root in one fixed later hole. For both in two different fixed later holes use \(J_-,J_+\) for \(F\prec G\) or \(G\prec F\), respectively. In a shared later hole the two real orders have exactly these respective totals. Thus for \(f=m+x\le g=m+x+y\) with both long enough, the exact sum is
+\[
+C_*+x(A_F+A_G)+yA_G+\binom{x+1}{2}(J_-+J_+)+xyJ_- .
+\]
+For \(g=m+x\le f=m+x+z\), replace \(yA_G+xyJ_-\) by \(zA_F+xzJ_+\). Sort no physical labels: these are different affine faces. With \(U_0=1,2,3\) and \(c'=1,2\) the positive \(A_F,J_+\) take the second face to its diagonal, while the negative \(A_G,J_-\) take the first face to \(g=5\), also bounding that diagonal. The following short coefficients are given by the same actual head-word counts above and the two exact affine formulas; this is the only six-polynomial reduction:
+
+| \((c',U_0)\) | \(A_F,J_+,A_G,J_-\) | \((1,x,x^2)\) coefficients on \(g=5\) | Integer minimum |
+|---|---|---|---:|
+| \((1,1)\) | \(2988,1230,-2100,-1842\) | \(3480,-4686,1536\) |252|
+| \((1,2)\) | \(4716,1728,-4116,-2016\) | \(132,-1476,1872\) |132|
+| \((1,3)\) | \(6942,2226,-6306,-2190\) | \(504,2580,2208\) |504|
+| \((2,1)\) | \(4353,1272,-4671,-2664\) | \(4767,-4335,1968\) |2400|
+| \((2,2)\) | \(5076,1920,-5100,-3168\) | \(4164,-5052,2544\) |1656|
+| \((2,3)\) | \(7569,2493,-8607,-3507\) | \(1212,48,3000\) |1212|
+
+The \(m=4,5\) groups \((1,4),(1,5),(2,4),(2,5)\) have minima \(5442,15792,4155,14244\). The only edge band with a root cap below \(m\) has \((c',U_0)=(2,1)\): for \(f=1\), \(g=1,\ldots,5\) gives \(16032,14034,11985,9936,7887\); for \(g=1\), \(f=1,\ldots,5\) gives \(16032,21138,24177,27216,30255\). Integer forward differences of the displayed quadratics suffice on the other ranges and avoid an \(O_4\) scan. The true \(O_4\) sharp model appends \((3,155,447,959,1983)\), \(h=(0,0,2,1,1,2,5)\), and has \(N=2090\) and hits \(570,730,870,666,658\) in order \(ub,vu,Cv,FC,GF\); the full price is 132. No claim is made that the other three blocks have lost their finite dependence.
+
+#### Long tail: exact positive total, but a negative rectangle cannot be paid by bounded direct displacement
+
+Let \(L\ge5\), keep the same seven-head masks, and use \(h_L=(0,0,2,L,5L,2,5)\) with a true chain of \(5L\) outside points. If its next point has zero-based index \(j\), give it all prior outside labels, \(a\), and precisely the other head labels whose cutoff is \(\le j\) as complete predecessors. The head degree bounds of \(F,G\) are retained (six and nine); the other bounds are not assumed. Put \(T=L-5,\ K=5L-5\). Exact true block counts and upper endpoint totals are:
+
+| Real late positions | \(N\) per block | \(B'\) per block |
+|---|---:|---:|
+| both \(q_v,q_C\le5\) (whole short block) |9855|77076|
+| only \(v\) in a fixed later hole |927|22986|
+| only \(C\) in a fixed later hole |1042|4974|
+| both in fixed distinct later holes, \(v\prec C\) |108|−492|
+| both in fixed distinct later holes, \(C\prec v\) |108|4692|
+| both in the same fixed later hole |216|4200|
+
+On a shared later hole both real orders count, one at each of the separately listed \(v\prec C,C\prec v\) totals. Hence the full total is
+\[
+\begin{aligned}
+B'&=77076+22986T+4974K+4692\binom{T+1}{2}
+    -492\big(KT-\binom T2\big)\\
+  &=176556+40116T+132T^2>0.
+\end{aligned}
+\]
+Nevertheless the rectangle \(6\le q_v\le L,\ L<q_C\le5L\) has deficit 492 **per cell**, with positive as well as negative words inside: the four actual scores \(-33,15,18,66\) occur \(56,20,22,10\) times. The total deficit there grows quadratically. A rule whose payments move at most a fixed number of positions in \((q_v,q_C)\), and whose capacity per relevant source cell or word is uniformly bounded, can import only linearly many units across that rectangle's boundary, since its fixed-width boundary strip has only linearly many cells and uniformly bounded real multiplicity. Such a bounded direct payment rule cannot pay the whole rectangle. Multi-step redistribution with a separately justified cross-boundary capacity, other genuinely global maps, and other prices are not ruled out.
+
+The conjectural bound with the additional restriction \(c\le V+1\) is **not** decided here. It is not equivalent to a near-\(1/2\) probability bound on \(C\prec v\). For example the same actual exterior-chain construction with \(h=(0,L,0,L,L,0,5)\) for \(L\ge5\) has \(c=V\), yet \(\Pr(C\prec v)\to1/3\). In leading order the three marks \(b,C,v\) occupy three distinct long holes (\(\Theta(L^3)\)); the actual relation \(b<C\) gives the normalized \(C\) position density \(2x\), and the \(v\) position is asymptotically independent uniform. The comparison integrates to \(\int_0^1 2x(1-x)\,dx=1/3\). Shared holes and any bounded initial positions have only \(O(L^2)\) completions. These are true mechanism boundaries, not a source-grade or coverage change.
+
 ## Two children with different complete predecessor sets: fixed-price repair
 
 Use a true ideal \(H_7=(a,b,u,v,C,F,G)\) with complete masks \((0,0,1,1,3,7,5)\); \(F\) waits \(a,b,u\), while \(G\) waits \(a,u\). In the seven-head domain every ordinary outside point \(e\) is above \(a\) and satisfies \(v<e\) or \((u<e\text{ and }(b<e\text{ or }G<e))\), with complete D9. In the eight-head version replace \(G\) by the two actual \(G_1,G_2\), both complete D5, and require D9, width at most five, and that every ordinary outsider above \(a\) waits at least one of \(u,v\). Neither positive result assumes strict minority. These are mathematical domains, not identified original proof obligations.
