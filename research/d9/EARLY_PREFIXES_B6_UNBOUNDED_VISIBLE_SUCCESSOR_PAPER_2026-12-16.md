@@ -4702,3 +4702,49 @@ The unsaturated lower is \(aK+(un+v)/K+E/n+G/(nK)+D\); the mixed term is genuine
 On the **48 non-saturated** positions (three base states and these two four-way selections), \(W=aUE-x^3L^2\ge1193885\), and the squared integer margin \(4VW-LUE(802-D-3x)^2\ge904643504\). Saturation \(n<e\) is impossible at \(j'=1\); the **36 additional numerical saturations** use \(D+292-38[j'=2]+2\sqrt{a(un_0+v)}\), \(n_0=2\) for \(j'=2\), otherwise 1, with minimum \(823.0302135\ldots\). These are not counted in the 48. The actual same-hole order and common \(nK\) weights remain throughout. This four-key proof is **structured finite**, not a paper-only cast of the scalar calculations.
 
 **Combined acceptance.** Only groups A–D move **16 U→P**; group E moves **4 U→F**. Unrestricted B.6 becomes **680/831 = 593 paper + 87 structured finite**, 151 remaining. This excludes L297–299 and every conditional next-layer conjecture. D9-restricted B.6, the separate 105 targets and both native width registers are unchanged. The original A.6/A.9 and the indicated early-rank/gap proofs remain in force. No whole-author verifier count was inferred.
+
+## 75. L297–L299：实际七点与五点错位放行，一个共用三次有限核
+
+仅接冻结 831 原行 L297、L298、L299：\((t,m)=(2,8)\)，显示 \(D=(0,1,1,3,1,d)\)，\(d=1,3,5\)。原序 compact \([t,m,D]\) 各加 LF 的 SHA-256 为 \(\mathtt{e1daa5eebb8d0693aa6a5c400ed3167e14f8caa819e4a94ff0d51abaaf77248d}\)。实际显示 \(1,2,3,4,5,7\)，真实第六实名必须留在完整底词；\(y=8\) 为最后真极小元，故 6 非极小。显示 \(D_7\) 分别为 \(S=\{1\},\{1,2\},\{1,3\}\)，不能预先删去隐关系 \(6<7\)。精确原键与先前正式 680 键逐 \((t,m,D)\) 反交为零。
+
+保留 [A.6 真逆概率 \(q_0=.333334\)](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L215-L217)、A.7 原间距、[A.9 原绝对位移](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292) 与 [B.6 原显示早秩预算](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/scope.py#L43-L61)。以原秩固定替价
+\[
+Q=\tfrac12 f_5+f_7+\tfrac23 f_6+\tfrac92[7\prec5]+27[5\prec4]+5[4\prec3]+3[7\prec6]+10[6\prec5].
+\]
+实际 \(h_5\le5.852,h_6\le6.518,h_7\le7.184\) 给 \(\mathbb EQ\le30.955366333\ldots\)。
+
+**先走可比分支。** 真均秩方向排 \(7<6\)。若 \(6<7\)，删 6 并按同一底词的真正孔截短，得到 \(h_7\ge2h_6-\mathbb E\max_{i\in D_6}f_i\)。由非空且传递封闭的前驱，只可能 \(D_6=\{1\},\{1,2\},\{1,3\}\)。前两项按实际相邻均秩间距直接给 \(h_1+10(.6666)>7.184\)、\(h_2+8(.6666)>7.184\)。第三项有原显示两前驱帽 \(7.121\)，**不**将隐藏 6 当另一显示前驱；删除 3 后真连续孔数 \(B\) 给 \(\Pr(3\prec2)\ge\mathbb E(1/B)\) 与 \(h_3=h_1+(\mathbb EB+1)/2\)。又最小 \(y\) 首出概率给 \(h_1\ge1+1/18.6\)。Jensen 与 [真四连续实名间距 \(2.043\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c7c71055df36cb8ab5a33590655141e536d94db0/research/d9/EARLY_PREFIXES_A9_FOUR_LABEL_SPACING_AND_SIX_MAXIMA_SUBDOMAIN_2026-12-16.md#L45-L49) 遂给 \(h_7\ge h_3+4.086\ge7.13976044\ldots>7.121\)。所以余域 \(6\parallel7,D_7=S\)。
+
+**真双恢复。** 固定删 5、7 的完整底词，设 1 秩 \(p\)，相对 1 记 \(j,c,g\) 为 4、6、7 最末前驱的位置，令 \(w=[4\prec3]\)。两真孔区是 \(1,\ldots,a\) 和 \(g+1,\ldots,E\)；\(b=E-g\)，\(m=\min((a-g)_+,b)\)，\(N=ab+m\)。必有 \(j\ge3-w+[c<j]\)，\(w=0\) 时 \(g<j\)；\(j,c>0\) 相异，\(g>0\) 时也与二者相异。后一条只在此原放行域使用。
+\[
+\begin{aligned}
+F&=m(2(a-g)-m+1)/2,\\
+A(d)&=b\min(a,d)+\min(m,(d-g)_+),&
+B(d)&=a\min(b,(d-g)_+)+\min(m,(d-g)_+).
+\end{aligned}
+\]
+上三者依次为 \(7\prec5\)、5 和 7 各早于相对位置 \(d\) 的真计数。两孔重合贡献真实第二序。相对位置保留时令 \(p=1\) 取下界，则实际秩和的对应计算为
+\[
+\begin{aligned}
+M_5&=N+ba(a+1)/2+mg+m(m+1)/2+F,\\
+M_7&=(2+g)N+ab(b+1)/2+m(m+1)/2-F,\\
+M_6&=(1+c)N+A(c)+B(c).
+\end{aligned}
+\]
+实际 \(p>1\) 时三个秩和各加 \((p-1)N\)。因此 \(6\sum(Q-31)\) 由以下 \(P\) 放低：
+\[
+P=3M_5+6M_7+4M_6+27F+162A(j)+30wN+18B(c)+60(N-A(c))-186N.
+\]
+
+**仍承重的精确有限核。** 排序五符号 \(G,J,C,A,E\)（对应 \(g,j,c,a,E\)），总是保 \(G\) 在 \(E\) 前、\(w=0\) 时也在 \(J\) 前。同点大小相等可用底词实名先于对应截止表示。相邻步下界：\(J,C\) 为 1；\(G\) 首位为 0 否则 1；\(A,E\) 首位为 1 否则 0。取 \(J\) 截止前的下界和 \(s\)，将 \(d=(3-w+[C\text{ 在 }J\text{ 前}]-s)_+\) 写为截至 \(J\) 的所有弱组成，分配到相邻步下界。实际步数是各下界加独立 \(x_i\ge0\)。此覆盖可重叠，但只用于各片同一不等式，不重复加真实词。形式零窗若无恢复得零。每片的所有 min、正部由该顺序固定，故 \(P\) 为总次不超过三的多项式；用 \(|u|\le3\) 的 56 个多指标节点取前差分 \(C_u=\Delta^uP(0)\)。在 Newton 基 \(\prod_i\binom{x_i}{u_i}\) 若仍有负项，选使当前 \(\sum_{C_u<0}(-C_u)u_i\) 最大的坐标（并列取排序中较前）。分 \(x_i=0\)（只留 \(u_i=0\)）与 \(x_i=x'_i+1\)（Pascal：新 \(C'_u=C_u+C_{u+e_i}\)）。每个终端全部系数非负。
+
+| \(w\) | 初始片 | 非零初系数 | 负初系数 | 实二分 | 非负叶 | 叶中非零系数 |
+|---|---:|---:|---:|---:|---:|---:|
+|0|245|7950|200|818|1063|26756|
+|1|125|3883|84|155|280|7772|
+
+合计 \(370\) 片、\(973\) 次二分、\(1,343\) 叶；\(34,528\) 个叶非零系数，\(20,720=370\cdot56\) 是有片标签的根定标数（可重合），不可把它们相加或按三个键倍计。最大深 16/7。独立实现已复算；因此每底词 \(P\ge0\)，按真实 \(N\) 回加得 \(\mathbb EQ\ge31\)，与原帽矛盾。非纸笔。
+
+若另让真 7 等 4，可能有 \(g=j\)，不能沿用逐底词结论：真实十二点 \((0,1,3,7,1,31,15,0,79,335,847,1871)\) 的指定底词 \((1,2,3,4,9,10,11,12,6,8)\) 九次恢复有 \(6\sum(Q-31)=-39\)；同一完整偏序却有 \(468\) 词、\(6\sum Q=90520\)，全律仍 \(>31\)。该扩域未接。
+
+**正式增量：仅三 U→F。** 不限度数 B.6 为 **683/831＝593P＋90F**，余 148；D9 限度分母、W4/W5 不动。
