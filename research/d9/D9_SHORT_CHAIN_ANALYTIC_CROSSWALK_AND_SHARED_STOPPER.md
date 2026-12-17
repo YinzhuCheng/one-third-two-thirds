@@ -1125,3 +1125,53 @@ The [frozen M4/M5 original acceptance records](https://github.com/YinzhuCheng/on
 | M5/r7, L380 | abcuvwd | ba, vu, uc, wv | \(Q_0\), fixed alternate |
 
 Each chosen pair is a true incomparable reversal of its own literal; a positive sum of these centered comparisons proves that at least one reversal exceeds \(1/3\), without any pointwise domination of an old score. The original M4 domain of 4,536 positions is contained in M5's 4,661 (125 additional true first-\(d\) positions), not a second domain to be added. The later seven-negative-suffix and two occupancy tables were an alternative argument for the same obligations, not additional original positions. Neither carries this paper proof. This does not affect either model's separately retained r1 coefficient proof or any other original bank. The other positive types and both countercontrols are mathematical results only and have no native receipt here.
+
+## True two-point private chain: the first-letter exchange and the two-omission bound
+
+Here the physical six-label ideal \(H=(a,b,u,v,c,R)\) has complete masks **\((0,0,1,1,2,3)\)**: \(R\) waits for \(a,b\), not for a leaf. This differs from the six-point independent-roof head with mask 7 at \(R\). The true private arm is \(P\setminus(\{a\}\cup U(a))=\{b,c\}\) with \(b<c\).
+
+### Two source references, with no degree budget for the short proof
+
+In the [frozen 085 denominator](https://github.com/YinzhuCheng/one-third-two-thirds/blob/10a3c0b5a089644d1a979c31edbfb6911e953feb/research/d9/D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md#L5), ord74 (cid17/r2, seventh mask 39) and ord77 (cid18/r2, seventh mask 43) are mode-0 references with the same actual word \(\texttt{0123546}\). The seventh point waits for \(R\) and respectively \(u\) or \(v\). If an exterior point misses both \(c,R\), a minimal such point has all its true predecessors among \(a,b,u,v\), since every exterior predecessor would also miss both supports. It belongs to the full \(K_c=P\setminus U(c)\), is available with the first six physical labels fixed, and has mask at most 15, strictly preempting 39 or 43. Thus every exterior point waits for \(c\) or \(R\). This argument uses the full original canonical choice, not exhaustion or a projected renaming.
+
+Write \(\delta(ba)=3N(b\prec a)-Z\). In the whole law, delete \(a,b\); let \(L_i\) count the true remaining words with \(i\) leaves before their first \(c\) or \(R\). Here the only possible preceding names are \(u,v\), by the established exterior support. For \(a\prec b\), \(a\) is first and \(b\) can be placed in any of the \(i+1\) slots before that \(c\) or \(R\). For \(b\prec a\), the only starts are \(ba\) and \(bca\) because \(\{b,c\}\) is the **entire** private arm. Consequently
+\[
+ N(ab)=L_0+2L_1+3L_2,\qquad N(ba)=L_0+L_1+L_2+B,\qquad B=e(P\setminus\{a,b,c\}).
+\]
+Any word counted in \(L_2\) starts with the two leaves followed by one of \(c,R\). Move that \(c\) or \(R\) to the first position. After deleting \(a,b\) it is already released and incomparable with both leaves; the result is a true word in \(L_0\) and its inverse is unique. Hence
+\[
+ \delta(ba)=L_0-L_2+2B\ \ge\ 2B>0.
+\]
+The actual word orders \(a\) before \(b\), so this is a valid single fixed inverse for both references, without claiming that their earlier four-term scores agree with it. The mathematical result is source-matched, but there is no accepted current grade for either key inferred here.
+
+### Sharp \(25/74\) bound with at most two points missing both supports
+
+Now allow exterior points that miss both \(c,R\), still require every exterior point to wait for **both** \(a,b\), and assume actual D9. Let \(q\) be the number missing both supports. Fix a true complete exterior word and use \(C,D\) for the late insertion capacities of \(c,R\). Then \(C\le5,D\le6\) by their four and three respective incomparables in this head, and \(\min(C,D)\le q\): all exterior labels before both releases miss both. We prove the bound \(F=74N(ba)-25Z\ge0\) within each original exterior word when \(q\le2\).
+
+After deleting \(a,b\), let \(i\) be the leaf count before the first \(c,R\) or exterior point. Every exterior waits for both deleted minima, so an individual skeleton yields \(i+1\) \(ab\)-words, one \(ba\)-word, and precisely one additional \(bca\)-word if the skeleton begins with \(c\). Its contribution to \(F\) is \(24-25i+49[\text{first is }c]\). Fix the actual early leaf set and all late leaf positions/orders. Before the first exterior, all actually early \(u,v,c,R\) are free in the deleted head. Sum their short permutations to get this exact table; columns fix the early set among \(c,R\):
+\[
+\begin{array}{c|rrrr}
+\text{early leaves}&\varnothing&c&R&c,R\\\hline
+0&24&73&24&97\\
+1&-1&72&23&192\\
+2&-52&92&-6&470
+\end{array}
+\]
+With zero early leaves, every term is positive. With one early leaf, the fixed late leaf splits at most one additional gap for each of \(c,R\), leaving \(C'\le6,D'\le7\). Both late give at most \(C'D'+\min(C',D')\le48\) recoveries, counting both true orders in shared gaps. The both-early payment 192 is legal with that same late leaf and covers the whole negative contribution. With two early leaves, exact late recovery instead gives
+\[
+ F_{EE}=470+92D-6C-52(CD+\min(C,D)).
+\]
+If \(D\le2\), the expression decreases in \(C\), so it is at least \(440-220D\ge0\). If \(C\le2\), it is at least \(354-12D\ge282\); these two cases cover \(\min(C,D)\le2\). Thus \(\Pr(b\prec a)\ge25/74\) after summing the real exterior words. Equality requires every exterior word to force both leaves early and have \(C=5,D=2\).
+
+For minimal failure, keep this same physical head and append the complete masks below. Exact full ideal counting gives:
+\[
+\begin{array}{l|rrrrr}
+ \text{exterior masks}&q&Z&N(ba)&\delta(ba)&F\\\hline
+ 15,79,239,495,1007&2&296&100&4&0\\
+ 15,79,207,495,1007&3&364&120&-4&-220\\
+ 15,79,207,463&4&382&126&-4&-226
+\end{array}
+\]
+All three are true width four; the maximum incomparability degrees are \(9,9,8\), respectively. Only the second is a \(q=3\) failure; the last is a separate \(q=4\) canonical-gate countercontrol (first mask 15 preempts 39 and 43). A \(q=3\) negative \(\delta(ba)\) needs at least five exterior points: the late-leaf groups above have positive \(F\), hence positive \(\delta(ba)=(3F+Z)/74\) on their respective genuine words. For two early leaves, the same short recovery for \(\delta(ba)\) is \(20+4D-2(CD+\min(C,D))\). With at most four exterior points and \(\min(C,D)\le3\), the \(D\le3\) branch is at least \(20-6D\ge2\); the alternative \(D=4,C\le3\) is at least 6. The \(q=3\) model with five exterior points thus realizes the minimum size in this true scope.
+
+This independent mechanism records no native grade change, no proof-bearing old kernel retirement, and no width-catalog increment.
