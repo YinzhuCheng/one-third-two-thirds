@@ -1,6 +1,6 @@
 # V315 cid85/r5: the true first-c paper replacement for two roofs
 
-**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §5 now replaces 12 more **D9 projections** (not whole ten-degree intervals): **242/346** have paper replacements on D9, **104** still have an arithmetic dependency. The width-five normalized cid85/r2+r5 stays structured finite. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
+**Status.** D9 width at most five. Independent audit verified the \(h_c=0\) paper proof on the exact r5 score. For the canonical r5 route this removes **101 of the 346 intervals of the later structured replacement**, not 101 checks from the historical V315 four-support kernel. §4 covers a disjoint **129** further intervals on the original D9 route. §§5–6 replace another **12 + 27 D9 projections** (not whole ten-degree intervals): **269/346** have paper replacements on D9, **77** still have an arithmetic dependency. The width-five normalized cid85/r2+r5 stays structured finite. The r2 bank is a physical relabelling of the r5 bank, but this paper replacement only certifies the actual r5 entrance. See the [frozen mixed-grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L175) and the [historical V315 audit](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L7-L18).
 
 ## 1. Original law, and the three distinct counts
 
@@ -155,8 +155,72 @@ One local calculation must use **the sum of the first three actual \(S\)-slots, 
 
 For each \(r=2,3,4\), \(s=1,\ldots,5\), generate the true six-label restorations in exterior order, allowing actual \(b,c\)-holes at most 3, \(u\) at most \(\min(r,s)\), \(a,v\) in hole 0, \(R\) at most \(r\). For every one of those words, compute its two physical \(y\) values using cutoffs \(t=\max(1,b_{\rm hole},u_{\rm hole})\) and \(t=5\). Take the smaller \(F\) before summing into its bucket (actual \(b,c,u\)-holes and original \(ab/ba\) side). Concavity gives a valid lower bound even if different buckets choose different endpoints. Recover any actual \(U\) using the initial segment of actual \(u\)-holes through \(U\), not by taking equal weights on different original full words. For each of the 35 possible \((r,s,U)\) triple choices, apply these tests:
 - Seven late-\(c\) strips, both original sides. In \((b,c)=(0,2),(0,3),(1,2),(1,3),(2,2),(2,\{2,3\}),(3,3)\) order, the simultaneous lower-bound pairs \((ab,ba)\) are \((1475,589),(1661,655),(86,0),(170,0),(0,0),(0,0),(0,0)\). In the \(b=2\) case use one of the two groups depending on \(C\); never the union as well as the singleton.
-- The early-\(c\) core \(c\le1,\ b\le\min(B,1)\) for \(B=0,1\), both sides. The \(ab\) minima by \(r=2,3,4\) are \(2389/2349,\ 2719/2668,\ 3049/2973\), and the \(ba\) minima are \(1274,\ 1604,\ 1934\) for either \(B\). This yields **490 strip + 140 core integer inequalities**, all independently replayed. It covers the other 81 six-label groups structurally, not on paper. It is a different finite dependency from the interval list in §4.
+- The early-\(c\) core \(c\le1,\ b\le\min(B,1)\) for \(B=0,1\), both sides. The \(ab\) minima by \(r=2,3,4\) are \(2389/2349,\ 2719/2668,\ 3049/2973\), and the \(ba\) minima are \(1274,\ 1604,\ 1934\) for either \(B\). This yields **490 strip + 140 core integer inequalities**, all independently replayed. This alternate finite route covers the other 81 initial six-label groups. §6 provides a paper proof of the \(r=2\) part without relying on these finite inequalities. It is a different finite dependency from the interval list in §4.
 
 **True joint sharpness.** For the actual ordered exterior tail with absolute full predecessor masks \((9,383,895,1919,3967)\), \(b\prec a\) has 1280 full words and original total score 1052; \(a\prec b\) has 3024 full words and original total score 2322. Both equalities are attained on the same true model and the same exterior word; these are not unweighted means. The independent audit used a separate direct original-word recursion and checked the full sign core as well.
 
 **Exact accounting.** The \(r=1\) paper region covers the D9 projections of 12 of the 116 outstanding intervals of the later 346-interval replacement. In the order \((B,C)=(0,1),(1,1),(0,2),(1,2),(2,2),(0,3),(1,3),(2,3),(3,3)\) the original \(s\)-intervals are \(1\!:\!2/3\!:\!5,\ 1\!:\!2/3\!:\!5,\ 1\!:\!5,\ 1\!:\!4/5,\ 2\!:\!5,\ 1\!:\!5,\ 1\!:\!5,\ 2\!:\!5,\ 3\!:\!5\). They are identified with the same fixed six-label groups, but the old endpoints included \(t=6\). **On D9 (\(t\le5\))** the later route now has \(230+12=\mathbf{242/346}\) old projections replaced by paper arguments, leaving **104**; the 12 original ten-degree intervals as a whole are **not** withdrawn. The new \(490+140\) grouped inequalities are a separate structured-finite arithmetic route, not part of either count. No change to the historical V315 support checks, the native mixed F, or the historic r2 paper grade; native grade net zero.
+
+## 6. The next paper subdomain: \(h_R=2,\ h_c,h_u>0\)
+
+Use the authentic r5/ord276 entrance and the fixed \(1:2:2:3\) original comparisons in §1. On D9, \(h_a=0\). The first actual exterior point misses \(u,c\), hence also \(R,S,T\), and the genuine antichain \(\{v,c,R,S,T\}\) forces it to wait for \(v\); so \(h_v=0\). Put \(B=h_b,\ C=h_c,\ U=h_u,\ s=h_S,\ t=h_T\). In this branch
+\[
+ 1\le U\le2,\qquad B\le C\le3,\qquad
+ \max(B,U)\le s,t\le5 .
+\]
+For **each same complete true exterior word**, the disjoint original sums are \(Q_{a\prec b}\ge2697,\ Q_{b\prec a}\ge1462\). Neither proof uses the strict \(b\)-minority.
+
+### One polynomial for both real late roofs
+
+Freeze a true six-label skeleton after deleting \(S,T\). As in §5, let \(x,y\) be the actual \(S,T\)-slot counts, \(p\) the number of \(S\)-slots preceding \(R\), and \(\beta=3[c\prec v]+6[R\prec c]-8\). Use the exact function \(F\) of §5, including the actual same-hole split. For actual \(b\)-hole at most 2, first take \(s=t=2\) and write \(z=x_2=y_2\), \(p_2\le z\). For \(k\ge2\) define \(d(k)=k-2\) when \(c\) is in actual hole at most 2; when \(c\) is in actual hole 3, use \(d(2)=0,\ d(k)=k-1\) for \(k\ge3\), as \(c\) itself splits that hole. Roof extensions beyond hole 2 do not change \(p_2\), since \(R\) is already out. For \(i=d(s),j=d(t),w=\min(i,j)\), the exact group score for \(s,t\ge2\) is
+\[
+ A+iL+jM+(ij+w)H+9n\left(iw-\binom w2\right),
+\]
+where \(A=\sum F(z,z,p_2),\,L=\sum(\beta+9)z,\,M=\sum(\beta z+6p_2),\,H=\sum\beta,\ n=\#\{\text{six-label skeletons}\}\), sums on the same \(ab\) or \(ba\) group. In fact \(x=z+i,y=z+j\); the terms \(w\) and the triangular term come from actual same-hole multiplicities, not artificial slot weights.
+
+The permitted \(i,j\)'s are contained in the integer box from 0 to \(J\), with \(J=3\) in the \(c\le2\) case and \(J=4\) if the actual \(c\)-hole is 3. For fixed \(i\) the polynomial is concave in \(j\) (its crossing difference drops by \(H+9n>0\)); take \(j=0,J\). At 0 the \(i\)-slope is \(L\ge0\). At \(J\) the function of \(i\) is convex, with first difference \(D=L+(J+1)H+9n\ge0\) by the fixed moments below. Thus the entire box is bounded below by \(A+J\min(0,M)\); no assumption that every corner corresponds to an actual exterior word is made. If \(s=1\) is legal, use its real \(x_1,p_1\): the tail slope in \(j\) is \(\sum(\beta x_1+6p_1)\). If \(t=1\) is legal and \(s\ge2\), the slope in \(i\) is \(\sum(\beta+9)y_1\ge0\). These two short intervals are affine, not enumerated old sign intervals.
+
+### Fixed six-label moments
+
+The \(u\)-holes used are always the actual initial segment through \(U=1\) or 2. Compute the following fixed moments and lower bounds; a short-window column is used only when its short cutoff is legal. For the rows with \(c\le1\), the core uses actual \(b=0\) if \(B=0\), respectively \(b\le1\) if \(B\ge1\). For \(ba\) the actual \(b\)-hole is 0. The later layers in the table add nonnegative score at their own true placements.
+
+| Actual \(b,c\)-holes | Side | \(H\) at most | \(D\) at least | \(s=t=1\) | \(s=1,t\ge2\) | \(s\ge2,t=1\) | \(s,t\ge2\) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| \(b=0,c\le1\) | \(ab\) | −530 | 565 | 5269 | 2723 | 7235 | 2865 |
+| \(b\le1,c\le1\) | \(ab\) | −630 | 600 | 5661 | 2697 | 7881 | 2730 |
+| \(c\le1\) | \(ba\) | −279 | 185 | 2582 | 1462 | 3556 | 1557 |
+| \(0,2\) | \(ab\) | −120 | 833 | 1901 | 2065 | 3427 | 4023 |
+| \(0,2\) | \(ba\) | −42 | 265 | 715 | 791 | 1247 | 1500 |
+| \(0,3\) | \(ab\) | −56 | 763 | 1771 | 1933 | 2518 | 3044 |
+| \(0,3\) | \(ba\) | −18 | 257 | 665 | 733 | 925 | 1122 |
+| \(1,2\) | \(ab\) | −60 | 269 | 250 | 266 | 614 | 759 |
+| \(1,3\) | \(ab\) | −28 | 238 | 230 | 258 | 408 | 618 |
+| \(2,2\) | \(ab\) | −48 | 139 | — | — | — | 99 |
+| \(2,3\) | \(ab\) | −24 | 93 | — | — | — | 96 |
+
+For reproduction, first place \(b,u,c,R\) in their actual holes through their indicated cutoffs, respecting \(b<c,u<R\) inside each hole. Then insert \(a,v\) into the two ordered zero-hole positions, allowing \(a,v\) in that same relative order when they share one gap before being restored; \(a\) must precede any zero-hole \(u\). For the resulting skeleton \(\pi\), with \(\ell=\max(\pi(b),\pi(u))\), calculate
+\[
+ x_k=(\pi(e_{k+1})-\ell)_+,\quad
+ p_k=(\min(\pi(R),\pi(e_{k+1}))-\ell)_+\quad(k=1,2),
+\]
+using the slot after the word in place of a missing \(e_{k+1}\). Read \(cv,Rc\) from \(\pi\) and compute the bare moments. For example \(b=c=2\), as \(u\) occupies holes \(0,1,2\), the contributions \((n,H,L,M,A)\) are \((11,-34,146,-52,225),(4,-14,52,-20,90),(6,-30,64,-38,132)\). The actual initial segments give \(D=141,139\) and \(A+3M=99,117\), as required. The independently checked 11 fixed head rows are not the old two-cutoff interval sign kernel.
+
+The only additional possibility is \(b=c=3\): here \(R\prec b\prec c\), the two roofs start after \(b\), each has between two and four actual slots, and \(\beta=-2,p=0\). If \(x\le y\) the exact \(F\) is \(x(\tfrac92(x+1)-2(y+1))>0\); if \(x\ge y\) it is \(y(7x-\tfrac92y+\tfrac52)>0\). This separately nonnegative layer and the late-\(c\) rows leave the two core lower bounds intact.
+
+**Two true controls.** On the actual tail \((9,351,895,1919,3967)\), true width five D9, the \(ab\) side has 3693 original words of score 2697 and the \(ba\) side 1600 words of score 1462. Both attain the claimed lower bound on the very same exterior word. A different true tail \((11,287,895,1919,3967)\) has \((N,N(b\prec a),Q)=(6609,2172,4611)\). Its fixed projection \((a,v,b,E)\) has 1548 true words of score \(-6\), and replacing the weight 3 of the centered \(TS\) term by \(7/2\) gives \(-24\) on that same group. Add only \(S<e_2\), changing 287 to 351. The removed true words are 74 of total \(-181\) on \(c\prec u\) and 350 of total 41 on \(u\prec c\). The group is now 1124 words of score 134 (score 7 under the test weight \(7/2\)); the full new exterior score is 4185 on 4932 words with \(N(b\prec a)=1600\). Both tails satisfy true width five D9 and strict minority. This is a countercontrol to fixed-projection payment or reweighting, not to positivity of the fixed score on the whole true exterior word.
+
+**Exact retirement scope.** The 18 six-label cutoff groups with \(R=2\) give the following 27 original \(s\)-intervals when the frozen longest-positive rule is used. The table locates the covered original inputs; it is not a dependency for proving their sign.
+
+| \((B,C)\) | \(U=1\) | \(U=2\) |
+|---|---|---|
+| \((0,1)\) | \(1{:}2,\,3{:}5\) | \(2{:}3,\,4{:}5\) |
+| \((1,1)\) | \(1{:}2,\,3{:}4,\,5{:}5\) | \(2{:}2,\,3{:}4,\,5{:}5\) |
+| \((0,2)\) | \(1{:}3,\,4{:}5\) | \(2{:}5\) |
+| \((1,2)\) | \(1{:}2,\,3{:}5\) | \(2{:}5\) |
+| \((2,2)\) | \(2{:}5\) | \(2{:}5\) |
+| \((0,3)\) | \(1{:}5\) | \(2{:}5\) |
+| \((1,3)\) | \(1{:}4,\,5{:}5\) | \(2{:}5\) |
+| \((2,3)\) | \(2{:}5\) | \(2{:}5\) |
+| \((3,3)\) | \(3{:}5\) | \(3{:}5\) |
+
+These are **D9 projections** at \(t\le5\), disjoint from the paper slices before this section. The \(t=6\) degree-ten part of each old interval is not removed. Thus the local D9 paper count advances \(242\to269\) of the later 346 intervals, with **77** remaining. The older V315 source-dependency count stays separate, §5's alternate finite route is a different unit, and neither the mixed width-five F nor the historical r2 grade is changed.
