@@ -2684,3 +2684,112 @@ For \(s=3\) the only possible \(c=9\) comes from a unique true \(w_*\) outside \
 No undecided boxes. A true width-four D9 countercontrol to the short-branch quarter claim is \((0,0,1,1,7,23,55,119,247,503,1015,63,11,4107,12303,12319)\), \(Z=79980,U=-1320,V=12180\); its \(a=8\) layer has \(c=9\) throughout. Replacing the final two masks by \(12319,28703\) gives true width three D9 with \(Z=39654\): two \(B_*\) points each have one \(A\)-predecessor, but only the first is \(B_*\)-minimal. This controls the scope of (I)/(II), not the theorem.
 
 Finally, retaining branch sizes alone is genuinely insufficient: complete masks \((0,0,1,1,7,7,7,23,23,503,1015,2047,4095,8191,16383,32767,65535,11,131083,393227,917515,1966091)\) give true width five, \((|X|,|Y|,|J|)=(7,5,6)\), \(Z=5281200,\ N(ba)=1531920,\ U=-24480,V=-66960\); some degrees are 14, hence this is not a D9 counterexample. The whole score route and four aliases are still **W5 F→F with zero net grade change**. None of the shared historical banks has been withdrawn.
+
+### One-variable replacement of the two-\(Y\) box tree (same cid498 F key)
+
+This replaces the 3,473-node/28,993-judgment tree **in the preceding four-head route only**. Keep the exact receipt above: W5 native 085 \(v_{\rm first}\) phase 0/mode 0, cid498/r1,r2,r4,r5, one F key, same four literal true references and same two true inverses \(ub,vu\); the actual five printed roots/children remain in the exterior. Use its canonical complete \(K_v\) gate, D9, \(I,A,B_*,x=|X|,s=|I|,d=|A|,a,z\) and original \(N,L,R\). In particular the two-\(Y\) reductions to \(s=2,3\), or to the separately paper four-mark case, are unchanged. On every complete actual exterior word the initial pure \(X,Y\) lengths are counted with the real multiplicity. A certificate multiplier is chosen once for the entire poset from its \(a\)-survival distribution, not separately for a word or an internal order of \(I\). The source is C2A `01a2848a-a760-7283-b830-95e7b74d898f`, independently reconstructed. The 116 main endpoint values do not depend on the separate 264 extremal values below.
+
+**Envelope and one-variable reduction.** For each \(a\), maximize over the actual conservative cutoff ranges \(a\le b\le8,\ b\le c_1\le9\) (\(b=a\) if \(d=8\)); the \(s=2\) sum does not use \(k\) or \(c_1\):
+\[
+ P_a(C)=\max_{b,c_1}\!
+ \sum_{0\le i\le a,\ i\le j\le b,\ (s=3:\ j\le k\le c_1)}
+ \bigl(165\min(x,i)-K_0-C(1-3[i=0]-3[j=0])\bigr).
+\]
+Here \(C\ge0\) is a proof multiplier, \(K_0=330\) for the main proof and \(329\) only for the sharper one. Each summand is for a real position recovery when the cutoff matches that word; both hats are upper bounds on the corresponding original initial lengths. If \(3R\ge N\), then the summed \(D'=\sum(1-3\widehat R)\le0\). Thus a negative common envelope expectation implies \(165L<K_0 N\).
+
+Write \(S_i=\Pr(a\ge i)\) in the true remainder and \(S_z=1\). By adding a new minimal point with precisely \(B_*\) as successors, the recovery counts at its ranks are \(S_i\) times a common denominator. Its rank log-concavity makes \(S_{i+1}/S_i\) nonincreasing. Anchor at \(z<m\le d\) with \(t=S_m^{1/(m-z)}\) (zero padded ranks as specified below). For \(S_m>0\), \(S_i\ge t^{i-z}\) for \(i<m\); the normalized \(S_{m+j}/(S_m t^j)\) is a decreasing sequence in \([0,1]\), hence a mixture of the truncated tail indicators. For \(S_m=0\), \(t=0\) and all true later survival probabilities are zero; the same upper bound follows directly. For a safe \(P\), raise \(P_{m-2},\ldots,P_z\) in this right-to-left order to at least the next value, so the differences strictly before \(m\) are nonpositive. In the resulting differences, replace every negative difference after the first positive one by zero. If \(\Delta_i\) are the resulting differences, then
+\[
+ \mathbb E P_a\le\max_{m\le e\le d}F_e(t)=\max(F_m(t),F_d(t)),\qquad
+ F_e(t)=P_z+\sum_{i=z+1}^{e}\Delta_i t^{i-z}.
+\]
+The first bound uses the lower early survival, exact \(S_m\), and the true truncated-tail mixture. The equality of maxima follows from the single sign change; the derivative of either polynomial also has at most one negative-to-positive change on \(t>0\), so its largest value on each specified closed interval is at an endpoint. Check **both** polynomials at **both** ends. Raising differences only after the first positive keeps the majorant valid.
+
+**Main proof: 14 cases and 29 intervals (116 exact values).** Use \(m=5\) throughout. The label \(d=7\) covers \(d\le7\) by zero-padding the survival tail, \(x=6\) covers \(x\le6\), and \(z\) can be a lower bound on the true minimum. At the marked breakpoints the neighboring closed intervals both pass. Write an alternating sequence of multipliers and breakpoints, with outer endpoints 0 and1.
+ 
+| \(s,d,x,z\) | Condition / operation | Multipliers and breaks |
+|---|---|---|
+| 2,7,7,1 | basic | 135,.756,250,.780,290 |
+| 2,8,6,1 | basic | 130,.770,290 |
+| 2,8,7,1 | at least two minimal one-predecessor points; last three | 120,.782,270 |
+| 2,8,7,2 | basic | 215,.700,320 |
+| 3,7,7,1 | basic | 100,.900,190 |
+| 3,8,6,1 | basic | 100,.900,195 |
+| 3,8,7,1 | short; repair right segment | 0,.820,105 |
+| 3,8,7,1 | long; last pair | 95,.850,200 |
+| 3,8,7,2 | long | 145,.900,245 |
+| 3,8,7,3 | basic | 185,.870,260 |
+| 2,8,7,1 | unique, \(p\le.18\) | 155,.768,340 |
+| 2,8,7,1 | unique, \(.18\le p\le.19\) | 140,.770,270 |
+| 2,8,7,1 | unique, \(.19\le p\le.20\) | 140,.770,270 |
+| 2,8,7,1 | unique, \(p\ge.20\) | 70,.785,245 |
+
+For clarity the following are reproducible transformations of the envelope, not extra endpoint-network inputs.
+
+1. To use \(\Pr(a=d-1)\ge wS_d\), replace a rising last pair by its common value \((P_d+wP_{d-1})/(1+w)\). With additionally \(\Pr(a=d-2)\ge vS_d\), use \((P_d+wP_{d-1}+vP_{d-2})/(1+w+v)\) on all three when it lowers the receiving top outlier and is no lower than the two other values. The third main row uses \(w=7/12,v=1/2\), from the earlier real movements of two minimal \(B_*\) points.
+2. Three-mark long or absent \(w_*\): use \(c_1=a\) for \(a<3\), and blend \(e_8=P_8|_{c_1=8}\) and \(e_9=P_8|_{c_1=9}\) via \(P_8=e_8+\tfrac34(e_9-e_8)_+\); for \(z=1\), last-pair \(w=7/24\). These are the actual long-predecessor rules above, **not** true in the short branch. Three-mark short, on its designated right segment, put \(h=(e_9-e_8)_+\), \(P_8=e_8\), and add \(h/2\) to all earlier values, by the reversible short-branch inequality \(\Pr(a=8,c_1=9)\le(1-S_8)/2\).
+3. Unique minimal one-\(A\)-predecessor \(w\) of the induced \(B_*\): \(p=\Pr(a=1)=\Pr(\operatorname{rank} w=2)\). Its rank lives in \(2,\ldots,11\). Comparing its log-concave law with the ten-term geometric law having this first mass (the density ratio starts equal and crosses back at most once) bounds its upper tail, and hence \(S_8\), by the geometric tail at rank9. For \(p\ge.18,.19,.20\), use public rational upper limits \(.8598,.8455,.8317\) on that geometric ratio (check \(p\sum_{j=0}^9t^j\ge1\) at the lower endpoint and proposed ratio); give tail caps \(.163,.151,.140\), respectively. If \(S_8\le H\), put \(h=(P_8-P_7)_+\), replace \(P_8\) by \(P_8-h\) and add \(Hh\) to all terms. For the first three \(p\)-bins, let \(p^*\) be their right endpoint, replace the \(i\ge2\) values by \(p^*P_1+(1-p^*)P_i\) and work on the condition \(a\ge2\), \(z=2\). Here \(P_1\ge0\) and negativity at \(p^*\) implies negativity at actual \(p\le p^*\); if \(\Pr(a\ge2)=0\) then \(L/N\le1\) directly. The last row is unconditioned.
+
+For example the first row's middle multiplier250 gives \(P=(675,180,-400,-900,-1155,-690,460)\), with full polynomial \(675-495t-580t^2-500t^3-255t^4+465t^5+1150t^6\). The maximum among all 116 exact checks is \(-1264807199511/2441406250000\), at .756 for this full polynomial; the fourth-degree truncation is smaller there. Thus this main two-\(Y\) result is \(3R\ge N\Rightarrow L<2N\). The true early four-head formulas and late-\(b\) recovery above then give \(U\le0\Rightarrow V>0\) for the same four aliases. This is **F→F**, with 116 explicit one-variable endpoint evaluations load-bearing; the older subdivision tree is historical in this one route, not the distinct previously archived score or shared source bank.
+
+### Independent extremal supplement: sharp \(329/165\) for the initial lengths
+
+This is the same original \((N,L,R)\) on the four-head D9 gate, not a probability bound for the final pair. Here take \(K_0=329\); the main alternative above did not use it. For \(y=|Y|\ge3\) apply the proved order-lattice comparison directly to the increasing statistic \(\min(q_1,7)\). When \(y=3\) the unrestricted mean \(2\) loses one instance out of \(\binom{11}{3}=165\); when \(y\ge4\) the bound \(8/(y+1)\) suffices. For \(y=1\) the original rank survival of the single \(Y\) has \(S_0=1,\ \sum_{i=1}^{8}S_i\le2\) under \(3R\ge N\). The equal-sum truncated geometric sequence (ratios decrease for the actual sequence, so the difference has one crossing) maximizes \(\sum iS_i\); its ratio is less than .68. The geometric weighted average \(\sum_{i=1}^8 i t^i/\sum_{i=0}^8t^i\) is increasing, yielding \(L/N<1.837\). The \(y=0\) antecedent is empty; the true four-mark \(I\) from two additional common points gives at most \(9/5\). It remains to give the independent sharpened two-\(Y\) case.
+
+**True terminal-mass bounds.**
+
+- If \(s=2,d=8,x=7\) and at least two **induced-\(B_*\)-minimal** points have exactly one \(A\) predecessor each, choose two such genuine points. In a true \(a=8\) word \(A\) and \(B_*\) internal order are independent. Each chosen point misses seven \(A\) points and thus has at most two \(B_*\) incomparable points. A minimal point can be moved to first with at most one plus its own incomparable degree preimages. Consequently these two constitute the first two \(B_*\) points in either order with probability at least \((2/3)(1/2)\). Their two unique \(A\) predecessors are \(A\)-minimal; both are in the first \(j\) with probability at least \(j(j-1)/(8\cdot7)\) (with the same ancestor, at least \(j/8\)). One way to see the distinct case is to freeze the true two orders of their \(A\)-ideal and its complement: the uniform interleaving lattice restricted by genuine successor deadlines favors the full ideal earlier. Move the two actual first \(B_*\) points just after the first \(j\) \(A\)'s; the original \(a=8\) state is recovered by moving them back past the \(A\)-block. The two-late-then-earlier movement is disjoint from the one-point move, which has an \(A\) immediately after its entered \(B_*\) point. Adding the single-move receipts gives \(\Pr(a=j)\ge(j/12+j(j-1)/168)S_8\) for \(j<8\). Therefore terminal levels \(8,7,6\) admit the joint average with masses \(168:140:114\). A nonminimal point with one \(A\)-predecessor is not a donor.
+- If the one-predecessor \(B_*\)-minimal point \(w\) is unique, its sole \(A\) predecessor \(x_0\) is \(A\)-minimal and is a true \(X\) point: a common point would have a real \(X\) predecessor, because no such unmarked \(W\) was left in the \(s=2\) case. Then \(x_0\) misses \(v\) and both \(Y\)'s, so D9 and the other seven \(A\) points give an \(A\)-successor of \(x_0\). It cannot be last in \(A\). Write \(p_7'=\Pr(a=7)\). Moving \(w\) to after seven \(A\)'s from those \(a=8\) words in which \(w\) is first \(B_*\) gives \(p_7'\ge S_8/3\). If \(p\ge.16\), the stronger bound is
+\[
+ (65/32)S_8\le S_7+T_{10}(p),\quad
+ T_{10}=(t^8+t^9)/\sum_{j=0}^{9}t^j,\quad p\sum_{j=0}^{9}t^j=1.
+\]
+  If another \(B_*\)-minimal point has at most six \(A\) predecessors, it is first \(B_*\) with probability at least \(1/8\), and its true predecessor ideal lies in the first seven \(A\)'s with probability at least \(2/8\). Its extra \(S_8/32\) movements into the seventh layer are disjoint from those starting with \(w\). The \(a=8\) words not starting their \(B_*\) part with \(w\) have \(\operatorname{rank}w\ge10\), proving this bound. Otherwise \(w\) at rank8 forces seven initial \(A\)'s. With \(f_j=\Pr(\operatorname{rank}w=j)\), \(f_2=p\), \(f_8\le p_7'\). If \(p_7'\le.08\), log-concavity gives \(f_9\le2^{-1/6}p_7'\) and \(S_8\le3p_7'\); combine \(S_8\le f_9+T_{10}\) and \(2^{-1/6}+3/32<1\). If \(p_7'>.08\), **only the tail**, not the point \(f_9\), is bounded by the geometric law: \(S_8\le T_9=pt^7+T_{10}\). Since \(t<.89\), monotonicity in \(t\) and substitution give \(pt^7+T_9/32\le5113451933267421103/66732877643669155296<.08\). This again proves the asserted bound.
+- A minimal \(B_*\) point with \(z=1\) gives last-pair ratio \(w=(d-1)/(d(11-d))\). This is the same earliest-\(B_*\) move, with at most \(11-d\) preimages and chance at least \((d-1)/d\) that its sole ideal predecessor is in the first \(d-1\). Corresponding ratios when \(d=8,z=2,3\) are \(6/32,5/40\) (at most \(10-d+z\) preimages, because this true minimal point misses \(d-z\) in \(A\); the predecessor ideal lies in the first seven with probability at least \((8-z)/8\)). In the two-mark \(d=7,x=7,z=1\) branch, if the fraction of \(a=7\) with \(b=8\) is at most \(3/4\), use \(P_7=e_7+\tfrac34(e_8-e_7)_+\) where the \(e\)'s fix \(b=7,8\). Otherwise the unique point giving eight holes is a single-\(A\)-predecessor \(B_*\)-minimal point: a *different* short minimal first point, available from \(z=1\), would put at least \(1/4\) of these words in the seven-hole case. Moving the actual eight-hole point to after six \(A\)'s yields \(\Pr(a=6)\ge(3/4)(6/7)S_7\); use last-pair \(9/14\) instead. 
+- For the three-mark \(z=3\) case a \(w_*\) with three true \(A\) predecessors yields \(\Pr(a=8,c_1=9)\le\tfrac45(1-S_8)\): same insertion argument as the short branch above, the latest predecessor in the \(A\)-ideal has mean at most \(3(8+1)/(3+1)=27/4\), giving at least \(5/4\) actual earlier holes on average, each uniquely reversible. This is the ordinary ideal-versus-complement lattice comparison. If \(w_*\) has four or more predecessors (or is absent), use \(c_1=a\) for \(a<4\) and at most \(4/5\) nine-hole mass: a true short \(B_*\)-minimal point (distinct from \(w_*\)) can be moved to be first with at most five preimages and forces eight holes (no \(w_*\) forces eight throughout). The long and short rules are not interchangeable.
+
+**Exact endpoint instructions.** Use the common \(F_m,F_d\) procedure with \(K_0=329\). Use \(m=5\) in the next table except its last two rows, which use \(m=6\). A listed last-pair or last-three operation is applied only when the new common average is an upper bound in expectation by the recipient checks above; basic means no such tightening. For a short-branch right segment use the same excess-gap reassignment as the main proof (coefficient \(1/2\), or \(4/5\) for the three-predecessor row). The long branch at \(z\le2\) uses the same initial restriction and terminal blend as the main proof, and at \(z=3\) uses the just-proved \(a<4,4/5\) restrictions.
+
+| \(s,d,x,z\) | Operation | Left multiplier, break, right multiplier |
+|---|---|---|
+| 2,7,7,1 | eight-hole fraction at most \(3/4\) | 135,.760,280 |
+| 2,7,7,1 | last-pair \(9/14\) | 135,.750,255 |
+| 2,8,6,1 | basic | 135,.770,290 |
+| 2,8,7,1 | two distinct minimal points, last-three \(168:140:114\) | 135,.780,260 |
+| 2,8,7,2 | basic | 215,.700,325 |
+| 2,7,7,2 | basic | 215,.700,290 |
+| 3,7,7,1 | last-pair \(3/14\) | 100,.850,165 |
+| 3,8,6,1 | last-pair \(7/24\) | 100,.850,170 |
+| 3,7,7,2 | basic | 140,.800,200 |
+| 3,8,6,2 | basic | 140,.800,205 |
+| 3,8,7,1 | short; repair right segment | 0,.850,120 |
+| 3,8,7,1 | long, last-pair \(7/24\) | 100,.910,215 |
+| 3,8,7,2 | long, last-pair \(6/32\) | 140,.905,230 |
+| 3,8,7,3 | long, last-pair \(5/40\) | 185,.870,245 |
+| 3,8,7,3 | three-predecessor short; repair right segment | 10,.850,205 |
+| 3,8,7,4 | basic | 225,.800,270 |
+
+For the unique \(B_*\)-minimal one-predecessor branch (\(s,d,x,z=2,8,7,1\)), use \(m=6\). `A` means basic, `B` means use the extra seventh-layer inequality above (let \(h=(P_8-P_7)_+\), set \(P_7,P_8\) both to \(P_7+32h/65\), and add \(32hT_{10}/65\) to every layer), and `C` means use the main proof's \(S_8\)-cap transformation with \(T_9\). Always use the cap from the \(p\)-interval's left endpoint. Except in the final row, condition on \(a\ge2\) using its right endpoint \(p^*\) as in the main proof.
+
+| \(p\) interval | Left multiplier/operation | \(t\) break | Right multiplier/operation |
+|---|---:|---:|---:|
+| 0,.160 | 205A | .76000 | 340A |
+| .160,.172 | 185B | .76750 | 310B |
+| .172,.177 | 185B | .77000 | 310B |
+| .177,.180 | 190B | .77150 | 310B |
+| .180,.182 | 190B | .77280 | 310B |
+| .182,.1825 | 190B | .77300 | 310B |
+| .1825,.183 | 190B | .77300 | 270C |
+| .183,.184 | 170B | .77346 | 270C |
+| .184,.185 | 170B | .77330 | 270C |
+| .185,.186 | 170B | .77300 | 270C |
+| .186,.187 | 155C | .77350 | 270C |
+| .187,.189 | 155C | .77450 | 270C |
+| .189,.192 | 155C | .77600 | 270C |
+| .192,.196 | 155C | .77800 | 275C |
+| .196,.202 | 155C | .78200 | 275C |
+| .202,.210 | 155C | .78600 | 275C |
+| .210,1 | 85C | .78000 | 245C |
+
+For the 16 nonzero \(p\) left endpoints in order use the geometric ratio upper bounds \((.88976,.87145,.86406,.85970,.85681,.85609,.85537,.85394,.85252,.85110,.84968,.84686,.84266,.83713,.82895,.81826)\); compute \(T_{10}=(t^8+t^9)/\sum t^j,\ T_9=(t^7+t^8+t^9)/\sum t^j\) and round the respective tails **up** to five decimal places before the replacements. All comparisons use exact rational arithmetic. This independent sharper run checks 33 cases, 66 segments and **264 values**; its maximum is \(-317337546854930094906483/9765625000000000000000000\), the full-degree right segment of \(.183\le p\le.184\) with multiplier270 at \(t=.77346\). The double-\(Y\) case is strict; the common bound is \(3R\ge N\Rightarrow165L\le329N\).
+
+A true width-four D9 equality model has full masks \((0,0,1,1,7,7,7,119,247,503,1015,2047,11,4107,12299)\). Its complete \(Z=14832\), hits \((ba,ub,vu)=(4284,4944,4950)\), and exterior \((N,L,R)=(990,1974,330)\). A true width-five calibration with full masks \((0,0,1,1,7,7,7,87,7,503,1015,2047,11,4107,12299)\) has exterior \((6600,13160,2200)\) and full \(Z=98880,N(ba)=28560,U=0,V=120\). These satisfy \(3R=N,165L=329N\) exactly, only for the initial-length statistic. The sharp supplement is a distinct structured finite route, not a prerequisite of the 116-value replacement, not an old certificate replay, and not a change to W5 grades.
