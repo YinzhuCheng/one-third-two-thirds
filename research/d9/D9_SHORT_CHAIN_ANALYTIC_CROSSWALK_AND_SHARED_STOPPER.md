@@ -1478,3 +1478,60 @@ Only the following two phase-0/mode-0 \(\texttt{two_chain}\) keys are matched he
 | 29 | cid9/r10 | `0123564` | `[[8,1],[12,1],[13,1]]` | 5 | 7 |
 
 Ord20/23 are the single normalized key \((0,(0,1,2,3,5),(0,0,1,1,3,2,3),0)\); ord21/29 form the other normalized key \((0,(0,1,2,3,6),(0,0,1,1,3,3,2),0)\). The compact-LF tagged and full colex-explicit group digests are `879e17ec2d9205c1781ebb1b7a596acf393b6d91c82aed6fa73f510dc771279d` / `79810fb85f87d5d45f8abd00358b560947e2bbb48ba11de7ffae6fe5b751ce80`. Only these four literal V311 comparisons are replaced. Ord22,24,27,28 are already paper; the exact current grade of the ord25/26 group is not established here. There is no W4 admission: \(\{u,v,c,R,X\}\) is a true five-antichain. A retained-127 mask lists seven fixed marks, not the number of previous checks or a shared bank that has been retired.
+
+## M4/r1 and M5/r1: named truncation removes the native short-word coefficient kernel
+
+Keep the real six-point ideal \(H=(a,b,u,v,w,c)\) with complete masks \((0,0,1,1,1,2)\), written in this label order. Use the **original four unit inverses** \(P=\delta(ub)+\delta(vu)+\delta(wv)+\delta(cw)\), where \(\delta(ij)=3N(i\prec j)-Z\) inside the true original recovery group. Fix a complete actual exterior order. In the native two-root first-hole group, \(a,b\) both use hole zero and the true later cutoffs satisfy \(0\le U,V,W,C\le5\) (each leaf and \(c\) have four genuine head incomparabilities). The claim for this group is \(P\ge58\), achieved at \((U,V,W,C)=(0,1,3,5)\).
+
+### True common release and three intact truncations
+
+For a common-release group, order actual slot lengths \(l_1\le\cdots\le l_n\) for counting only; names and score directions are unchanged. Set \(d_i=l_i+i-1\). Successive true insertion gives \(Z=\prod d_i\) and, for \(i<j\), \(\Pr(j\prec i)=\tfrac12\prod_{t=i}^{j-1}(d_t+1)/d_{t+1}\), by updating the mean insertion rank of the earlier inserted label. In particular \(Z_{xy}=\min(x,y)(\max(x,y)+1)\). The real prefix partition has: the two orders with \(a,b\) both before all the leaves and \(c\); \(a\) then a nonempty specified set of leaves before \(b\), retaining their actual order; and the extra \(b,c,a\) prefix. These exhaust the true two-root first-hole group and do not interchange any leaf names.
+
+**Shorten \(U\) to \(V\) if \(U>V\).** Hold an extra \(u\)-slot. Then \(vu\) is certain and \(ub\) absent. In each of the two common-root orders, \(\Pr(wv)+\Pr(cw)\ge1/2\): either one direction already has mass at least half or the product formula gives their sum at least \(\sqrt{(l_{\min}+1)/(l_{\max}+1)}\ge1/2\), with the actual split lengths at most seven. Together these orders pay at least one whole common three-point recovery. In the other prefix groups \(c\) before \(a\), or just \(w\) before \(b\), gives one certain hit. If \(v,w\) are both early their two actual orders give half of the \(wv\) hits. Only \(v\) alone early can owe, at most one \(w,c\) recovery; it is paid by the preceding common reserve, since each such recovery admits at least one genuine \(v\)-slot.
+
+**Shorten \(W\) to \(C\) if \(W>C\).** Hold an extra \(w\)-slot; \(cw\) is certain and \(wv\) can be ignored. Use \(x,y,z\) for the actual remaining \(u,v,c\) lengths. If \(x\ge y\), the common \(vu\) direction has mass at least half and the other prefixes already pay. For \(x<y\) let \(N_{xyz},N_{xy}\) count \(vu\) in the indicated common restorations. The same disjoint prefixes give the bound
+\[
+2(3N_{xyz}-Z_{xyz})+(3N_{xy}-Z_{xy})+2Z_{yz}+2Z_{xz}+7z .
+\]
+The \(7z\) term uses both named orders of the two early leaves. By the product formula this decreases in \(y\) in each of the ranges \(z\le x,\ x\le z\le y,\ y\le z\); substitute \(y=7\) in the corresponding polynomial, extending the last polynomial algebraically, not forcing a different real order. The lower polynomials are
+\[
+\begin{array}{ll}
+(3x^2-7x+13)z+(3x^2-13x)/2,& z\le x,\\
+(3x^2-13x+23)z+(15x^2-33x)/2,& x\le z\le y,\\
+(3x^2-11x+21)z+(15x^2-61x)/2+14,& y\le z.
+\end{array}
+\]
+They are positive on the indicated integer ranges (in the last use \(z\ge x+1\) and its \(z\)-coefficient at least 11).
+
+**Shorten \(V\) to \(W\) if \(V>W\).** This truncates a whole real initial segment, not each extra \(v\)-hole separately. Write \(a_*=U+1,\ y=W+1\), and fix an extra \(v\) at \(y\le t\le V\le5\); \(wv\) hits. First retain the \(u\prec v\) words. Their common lengths for \(u,w,c\) are \(x=\min(a_*,t+1),y,z=C+1+[t\le C]\). Now \(N_{xyz},N_{yz}\) count \(cw\). Real early prefix orders give
+\[
+K=2(3N_{xyz}-Z_{xyz})+2Z_{xy}+2Z_{yz}+3N_{yz}-Z_{xz}+4z .
+\]
+It is nonnegative when \(z\le y\) by the favorable \(cw\) direction. For \(z>y,x<y\) the bound is \(x(3y^2+7y+3-(2y+3)z)+(2y+4)z+7y/2+3y^2/2>0\), using \(x\le y-1,z\le7\). For \(y\le x,y<z\) the bound is \(x(3y^2+y-1-(2y+1)z)+15y(y+1)/2+4z\); when \(z\le x\) there is an additional nonnegative \((2y+1)(x-z)\). The first bound in this latter case is positive for \(y\ge4\) using \(z\le7,x\le6\); otherwise it is at least \(A_y-B_yx\) with \((A_y,B_y)=(43,18),(73,22),(118,20)\) for \(y=1,2,3\).
+
+Now return the genuine \(v\prec u\) words. Each hits \(wv,vu\); the disjoint deleted-\(u\) skeleton count is \(2y(z+1)+y+z\), with at least \((a_*-t)_+\) real \(u\)-positions after \(v\), including the lawful same-hole order. Twice the skeleton count is at least \(B_y\) when \(z>y\). Since \(x=a_*-(a_*-t-1)_+\), the combined lower row at \(t\) is \(A_y-B_ya_*+B_y(a_*-t)_++B_y(a_*-t-1)_+\). It is decreasing in \(t\). The full initial sums \(t=y,\ldots,5\), minimized over integral \(y\le a_*\le6\), are \(17,28,134\) respectively, so every nonempty available initial segment is positive. Indeed \((2,4,0,5)\to(2,5,0,5)\) has score \(399\to388\); single-hole monotonicity would be false even when \(wv\) certainly hits. Applying the three truncations in order \(w,v,u\) preserves every original name and reaches \(U\le V\le W\le C\).
+
+### Ordered first-hole endpoint
+
+For this calculation abbreviate the ordered lengths \(U+1,V+1,W+1,C+1\) by \(u,v,w,c\). The same true common-release counts give
+\[
+\begin{aligned}
+2P={}&21u^2w+48u^2+21uv^2+6v^2+6uvw^2+9uw^2+3vw^2+6w^2\\
+ &-20uvw-5uv+6uw+5vw+26u+16v+8w\\
+ &+c(6u^2w+15u^2+6uv^2+3v^2-16uvw-16uv-12uw-7u-2vw+9v+2w+24).
+\end{aligned}
+\]
+The endpoints in \(c\) are \(w,6\). The quadratic in \(u\) is strictly convex and \(P(3)-P(2)=Av^2+Bv+D>0\): \(A>0\) and \(4AD-B^2\) is respectively \(22319/4+5265w+1292w^2-18w^3-25w^4\), or \(189575/4-5857q+1772q^2-132q^3-9q^4\) for \(q=6-w\), positive on the true cap. Thus it suffices to keep \(u=1,2\). For \(c=w\) and \(v\ge2\) the \(w\) quadratic is concave, leaving \(w=v,6\). The \(w=v=c\) values \(37+39v+8v^2,\ 122+90v+8v^2-2v^3\) exceed 58 on the allowed interval, and \(v=1\) there has minimum 84. The \(w=6\) instance belongs also to the other endpoint.
+
+For \(c=6\) the two \(w\)-quadratics have coefficients
+\[
+\left(\tfrac{9v+15}2,\tfrac{11-123v}2,\tfrac{81v^2-31v+266}2\right),\qquad
+\left(\tfrac{15v+24}2,\tfrac{116-239v}2,69v^2-66v+332\right).
+\]
+After subtracting 58 their \(4AD-B^2\) for \(v\ge3\), \(q=v-3\), are \(971+4167q+(14859/4)q^2+729q^3\) and \((23543/4)-(5771/2)q+(22727/4)q^2+2070q^3\). Both are positive (complete the square for the second). The remaining three integer vertices \((u,v)=(1,1),(1,2),(2,2)\) have minima \(94,58,176\) at \(w=2,4,3\) respectively. The minimum is attained in a true first-hole group: at \((0,1,3,5)\) the true \(Z=620\) and hit counts \(200,222,215,209\) give 58. This is the precise first-hole result; it does not extrapolate to an unbounded number of leaves or release caps.
+
+### Complete original source use
+
+The [signed late-\(b\) analytic initial-group sum](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f87104ba67c148632e15e4f48ca4dd28887bdbd0/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L978-L999) is reused without the short-word coefficients. In the actual M5 first-\(d\) branch keep \(d\) in the real exterior. Its \(A=1,\ B=C=0\) (now capitals are the corresponding head cutoffs); if \(a\) is late then \(c\) precedes it and hence precedes \(w\). Hold the genuine earlier \(c\)-position: the [signed three-leaf group](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f87104ba67c148632e15e4f48ca4dd28887bdbd0/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L1046-L1050) gives \(2Z_3+3D_*\ge(2/7)Z_3>0\) after recovery, not pointwise nonnegativity. These independent parts complete the original four-price proof without changing any actual exterior law.
+
+The exact sources are SMALL metadata M4/r1 L158 \(\texttt{abuvwc}\) and M5/r1 L270 \(\texttt{abuvwcd}\), one alias each in W4 and W5. Only their earlier common **14-block \(P_*\), 42 short-word coefficients**, cease to be inputs to the original proof. The separate 42 \(E_*\) extension coefficients, older cutoff-position mechanisms, and extra-leaf research (including its finite small-leaf domain) are not active parts of these two obligations and are not counted again. No other original key is included.
