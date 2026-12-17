@@ -189,3 +189,65 @@ For the last safe row use \(W'_0=0,\ V'_0,S'_0\ge1\) for 19/23 and \(U'_0=0\) in
 Six **true** attainments after \(H_6\): mask 7 followed by \(71,231,487,999,2031\) (\(Z=813\)); bare 19 (\(Z=90\)), 23 (\(79\)), 37 (\(80\)); 39 followed by \(11,139,395,907,1967\) (\(2735\)); bare 55 (\(51\)). The mask-39 example's six successive true \(X\) restorations have raw scores \(276,162,21,-102,-153,-153\); positivity holds only after the signed total \(51\) on the fixed remaining \(\tau\). The mask-19 equality need not have strict \(b\) minority. Allowing only \(v\), respectively only \(W\), to exceed D9 has true negative controls \((7,71,231,487,999,2023)\), respectively \((7,71,231,487,999,2031,4079)\), with sums \(-63,-120\). The independent 1,206/21,761 diagnostic vectors do not bear the proof.
 
 **Exact native bridge and grades.** Only the **nine B singleton rows** in the previous receipt: cid91/r4,r5,r6, cid92/r3,r4, cid93/r4, cid94/r4, cid95/r3, cid96/r3. Keep entire physical \(K_v\) and all exterior relations from that receipt. Choose \(X=R\), original raw6, a genuine minimal exterior of \(H_6\) with complete mask 7 and \(R\parallel v\). A first exterior point that does not wait \(v,W,S\) lies in the true \(K_v\); it is either this third roof root \(R\), or a true roof nonroot waiting \(b,u\), by the complete physical \(M>37\) preemption. Hence the six-head condition holds for every actual exterior word. Projecting the nine real reference orders to \(H_6\) gives the same true inverses \(ub,vu,WS\). The paper score differs from both the former B-envelope score and the literal original banks. Group raw+colex SHA-256 is \(\mathtt{aaf4981e278e879d0d6e37f30b06bed2c6476f0b14e7fbf2b00a5d8dc752fb65}\) under the preceding outer-array codec. This is **W4 nine F→P**: the B use of the common 2,396 vectors is retired, but the eight A rows remain F and the shared vector set stays live for them. No W5 or other 32-key change.
+
+## The remaining eight A keys: a five-price paper proof on every true exterior word
+
+Use the actual seven-point ideal \((a,b,u,v,W,S,R)\), masks \((0,0,1,1,3,5,7)\). **Strong entrance:** every exterior point waits \(a\) and either \(v\), or both \(b,u\) and at least one of \(W,S,R\). No ambient width or conditional minority is required for the mathematics. The fixed price for the literal seven-name projection \(\mathtt{0123465}\) is
+\[
+P=13\delta(vu)+9\delta(Wv)+7\delta(RW)+4\delta(SR)+3\delta(ub).
+\]
+It adds a legal \(ub\) payment to the finite A score; it is not claimed to equal the original colex bank. For every complete true exterior word \(E\), **\(P_E\ge165\)**.
+
+### True restores, first exterior gate, and late \(b,u\)
+
+Freeze the complete \(E\), denote actual cutoffs by \(B,U,V,w,s,r\) for \(b,u,v,W,S,R\). D9 and true edges give \(V\le4,w,s\le5,r\le6,\ B\le\min(w,r),\,U\le\min(s,r)\). The real first outer point implies \(V=0\), or \(B=U=0\) and \(\min(w,s,r)=0\). Cutoffs count exterior points before first true successor, not total exterior length unless there is no successor. In one word \(P=9[ub]+39[vu]+27[Wv]+21[RW]+12[SR]-36\). Write \(Z(a,b)=ab+\min(a,b)\), \(N(a,b)=\sum_{j=1}^b\min(a,j)\): two independently released marks with actual interval lengths \(a,b\) have these total and first-before-second counts. Both real same-hole orders stay in \(Z\); \(N=ab-\binom a2\) for \(a\le b\) and \(\binom{b+1}{2}\) otherwise.
+
+In the groups with \(v\) early, late \(u\) gives \(vu\) and is pointwise positive. With \(u,v\) early and late \(b\) fixed at \(j\), let \(A=w-j+1,D=r-j+1\). If \(S\) is early, three real early orders give \(-6Z(A,D)+63N(D,A)>0\) since each \(W\) placement permits at least one \(R\) before it among at most \(D+1\le7\) placements. If \(S\) is late but before \(b\), each such real placement gives \(9Z(A,D)+42N(D,A)>0\). For \(S\) after \(b\), take its true length \(C\); fix \(W\)'s \(i\)-th position and let \(a=C+[i\le C],\ b'=D+[i\le D],\ z=\min(i,D)\). If there is no actual \(S\) placement this group is empty. Otherwise \(a\ge1,z\ge1\), and the score
+\[
+-15Z(a,b')+24N(a,b')+42(az+\min(z,a))
+\]
+is at least the same expression with the last term \(42(a+1)\). For \(a\le b'\) the latter grows in \(b'\) and its diagonal is \((a+1)(42-3a)>0\). For \(b'\le a\le6\) it is affine in \(a\); at \(a=6\) the quadratic \(294-105b'+12b'(b'+1)\) is positive. Thus late \(b,u\) add no deficit.
+
+### All-early \(b,u,v\): analytical endpoint reduction
+
+The score of this group, denoted \(F(w,s,r)\), when \(W\) is early is
+\[
+F(0,s,r)=510+105r-36s-72Z(s,r)+216N(s,r).
+\]
+The four terms use bare early remainders of \(S,R\) and actual tied restores; 510 is the all-early score. A fixed late \(W\) position \(i\) adds
+\[
+D(a,b',z)=219+27a-93b'+315z-105Z(a,b')+96N(a,b')+168(az+\min(z,a)),
+\]
+where \(a=s+[i\le s],\, b'=r+[i\le r],\, z=\min(i,r)\). The last term is the actual \(S\) restoration count for \(R\prec W\), including its real same-hole splits. For \(i\ge2\), \(z\ge\min(2,b')\). At \(b'=0,1\) direct substitution gives at least 219. Otherwise put \(z=2\), reduce to \(b'=7\) since the resulting lower expression decreases with \(b'\), and use the discrete concavity in \(a\in[0,6]\) at this fixed end; the ends give 198 and 264. Thus **only from the second late \(W\) position onward** each added \(D\ge198\); it suffices to take \(w=0,1\).
+
+For clarity, the exact change from \(s-1\) to \(s\) at \(w=0\) is
+\[
+-36-72(r+[s\le r])+216(r-s+1)_+.
+\]
+It decreases until \(r\), and after \(r\) is strictly negative; boundary jumps do not introduce a new minimum. At \(w=1,r\ge1\), the increments are \(126(r+1)\) for \(s=1\), \(189+135r-312s\) for \(2\le s\le r\), and \(54-177r\) for \(s>r\). The first-to-second difference within the middle range is \(561-9r>0\), the later changes there decrease, and the final range is negative. At \(w=1,r=0\), \(F(1,0,0)=729\), \(F(1,s,0)=756-9s\) for \(s\ge1\). Hence \(s=0,5\) suffice, including these integer boundary cases. The four scalar end formulas are:
+\[
+\begin{array}{c|l}
+(w,s)&F\\ \hline
+(0,0)&510+105r\\
+(1,0)&729\ (r=0);\ 951+12r\ (r>0)\\
+(0,5)&108r^2-219r+330\ (r\le5);\ 2760\ (r=6)\\
+(1,5)&711\ (r=0);\ 156r^2-903r+1470\ (1\le r\le5);\ 1533\ (r=6).
+\end{array}
+\]
+Only the neighboring integers at the two quadratic vertices need substitution. The minimum is 165 at \(w=1,s=5,r=3\), not a table of varying exterior shapes.
+
+### Actual late \(v\): three exclusive zero faces
+
+If \(v\) is late, \(b,u\) are early and an actual root cutoff is zero. For a fixed late \(v\) hole \(i\) use the first applicable face \(w=0,r=0,s=0\). At \(w=0\), put \(a=s+[i\le s],b'=r+[i\le r]\). The exact score is \(222+9a+54b'-36Z(a,b')+60N(a,b')\), at least 42 by the diagonal, final \(a=6\), and zero ends. For \(r=0\) after excluding \(w=0\), put \(a=s+[i\le s],b'=w+[i\le w],l=\min(i,w)\). The score is
+\[
+222+9a-30b'+189l-36Z(a,b')+81(al+\min(l,a)).
+\]
+The \(b'\) dependence permits \(b'=6\), then the \(a\) ends in each affine piece give at least 96 when \(l\ge2\), and \(-660\) otherwise. If \(w\le2\), keep \(b'\le3\) to get positive; the single potentially negative first hole for \(w\ge3\) is paid once by \(F(w,s,0)\ge330+219w\ge987\). For \(s=0\) after the first two faces, put \(a=r+[i\le r]\), use the same \(b',l\). The score is
+\[
+222+54a-30b'+189l-78Z(a,b')+108(al+\min(l,a))+84N(a,b').
+\]
+It is discretely concave in \(a\) on either side of \(b'\); use \(a=0,b',7\), giving at least \(-507\) for \(l=1\), 420 for \(l\ge2\). With \(w=1\), keep \(b'\le2\) for positivity. Otherwise only the first \(v\) hole can owe, paid once by \(F(w,0,r)\ge729\). The two post-payment remainders are at least 327 and 222 in those cases; these use the same word's early-\(v\) group, not a second copy on another face. This completes the per-word 165 proof.
+
+Attainment: actual seven-head suffix \((15,159,415,991,2015)\) forms a unique true exterior chain, \(Z=1154,\delta(ba)=-140\); the centered vector in the order \(ub,vu,Wv,RW,SR\) is \((-44,256,-242,-263,247)\), giving 165, width four and max degree nine. The single-edge comparison with first mask 13 removes 76 real words on changing 13 to 15: the old A score increases by 225 but the new score falls by 231 because all deleted words hit \(ub\). This is why original two banks cannot be identified. The weak-gate first-mask 37 control and the separate weak-gate double-D7 theorem are not source obligations here.
+
+**Exact source and retirement.** Only the eight A singleton rows of the frozen complete 17-row table: cid91/r3, cid92/r2, cid93/r2,r3, cid94/r2,r3, cid95/r2, cid96/r2. For every actual exterior point not above \(v\), it belongs to complete \(K_v\). A minimal offender to the asserted strong gate would have full mask at most 7 if it misses all three roofs, 19 if it misses \(u\), or 37 if it misses \(b\); each contradicts the unchanged genuine physical prefix whose first nonroot mask is \(M>37\). See the exact antecedent of the finite proof; this is not a reverse-order or truncated \(K_v\) argument. The five comparison directions remain the true original-reference inverses \(32,43,64,56,21\). Original-colex group SHA-256 under the preceding numeric-ordered outer-array codec is \(\mathtt{9a592fd4d8086d15e7bb3ca50bc14e780f143f621d026a007cd37014e79a8f20}\). These eight **W4 F→P** leave the shared 2,396 cutoff vectors unnecessary for **this W4 17-key receipt**, whose nine B callers already exited by a different proof. This is not repo-wide deletion or a second retirement of B. No other 32-key or W5 claim.
