@@ -2848,3 +2848,79 @@ At \(p=0\) this exceeds the bare bound, and at \(p=10\) its integer minimum is \
 For L712, \(D(z)=\{1,2,3\}\), \(D(w)=\{1,4\}\). With the 12 reward, \(w\prec z\) gives \(2\sqrt{43.5\cdot3}+12>34.847\) (or the saturated bound when \(j>K\)). When \(z\prec w\), at least one exterior label ordered before \(w\) implies rank at least 7, giving \(2\sqrt{43.5\cdot7}>34.899\). The remaining all-core-before-the-first-exterior block has \(N=26,T=132,V=15\), hence mean at least \(2\sqrt{43.5\cdot132/26}+12\cdot15/26>36.64\). For a short check, when physical label 4 is respectively second, third, fourth in the first four labels, there are \(2,3,3\) orders; the respective \((N,T,V)\) per order are \((4,18,3),(3,15,2),(3,17,1)\). Include that block as a whole rather than also charging its \(w\prec z\) portion separately. All three bounds exceed \(34.602037\).
 
 These six frozen \((t,m,D)\) keys are distinct and have zero overlap with the preceding 463 accepted keys. The amended local unrestricted checkpoint is **469/831 = 440 paper + 29 structured finite**. Original A.6, A.7, unrestricted A.9 and their perturbation remain prerequisites for the terminal exclusions. No unresolved side-label conjecture, historical per-row sign-count estimate, D9-limited coverage, or native width grade is included.
+
+## §40. Six terminals missing one side label: genuine early-layer payments
+
+In the [frozen original terminal file](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt), the true six-label ideal is \(a,x,u,z,w,y\), with \(y\) the last minimum. Let \(e\) be the unique member of \(\{a,x,u\}\) missing from \(D(z)\cup D(w)\). In these heads \(D(z)\subsetneq D(w)\) and \(|D(w)|=2\).
+
+| Source row | \(t,m\) | Complete masks | \(e\) |
+|---|---|---|---|
+|185|\(2,6\)|\((0,1,1,1,3,0)\)|\(u\)|
+|186|\(2,6\)|\((0,1,1,1,5,0)\)|\(x\)|
+|210|\(2,6\)|\((0,1,3,1,3,0)\)|\(u\)|
+|643|\(3,6\)|\((0,0,1,1,3,0)\)|\(u\)|
+|652|\(3,6\)|\((0,0,1,2,3,0)\)|\(u\)|
+|644|\(3,6\)|\((0,0,1,1,5,0)\)|\(x\)|
+
+For the first five rows choose the fixed score \(Q_A=2f_y-1+43[y\prec w]+13.5[w\prec z]+[w\prec e]+10[z\prec e]\). For L644 choose \(Q_B=2f_y-1+45[y\prec w]+9[w\prec z]+[z\prec e]+8[u\prec x]\). The choice is by source head, not by an extension. The original A.6 inverse budgets at \(q_0=.333334\), A.7 and unrestricted A.9 still give \(2h_y-1<14.273378\) as in §38. Thus the original upper thresholds are \(36.773423\) and \(35.273420\). Prove strict opposite bounds below with no width, degree or outside-length cap. These are fixed replacement prices, not equalities with the author's old sparse prices. In particular, on L644 the true chain of supports \(31^8,63\) (with each additional point also waiting for all previous chain points) has \(Z=210\), rank sum \(\sum(2f_y-1)=2940\), and \(Q_A\) hits \(66,70,56,84\) in score order. Its \(Q_A\)-mean is \(36.280952\ldots\), while \(N(u\prec x)=112\) violates that direction's A.6 budget. This motivates \(Q_B\), not a counterexample to the complete author entrance.
+
+### The true restoration layers
+
+Fix one complete exterior word \(E=g_1\cdots g_s\) and delete only \(y\). In one bottom word let \(j\) denote \(w\)'s absolute rank, \(K\) the number of initial gaps available to restore \(y\), and \(k\) the number of actual exterior labels appearing before the last of the five core labels. For a score \(2f_y-1+A[y\prec w]+H\), the exact mean on the \(K\) restorations is
+\[
+ K+A\,\min(j,K)/K+H .
+\]
+If \(j>K\), the mean is at least \(1+A\). Otherwise on a joint block with common \(K\), \(N\) bottom words, sum \(T\) of \(w\)-ranks, and sum \(B\) of the remaining comparison prices, the mean is
+\[
+ K+\frac{AT}{KN}+\frac BN\ \ge\ 2\sqrt{AT/N}+B/N .
+\tag{*}
+\]
+The true weights are \(K\) in each bottom word. All combined blocks below stay in the same real \(E\), and preserve the set of five core labels and the same first \(k\) exterior points at core completion. If any of these \(k\) points waits for \(y\), all \(w\)-last words in the layer have \(j>K\) and already pay independently. Otherwise none is a \(y\)-successor, no core label is a \(y\)-successor, and the complete common suffix (or actual end hole) gives exactly the same \(K\). This also applies to the donors, after checking their unchanged completion layer.
+
+If \(w\) is not last, the possible orientations of the not-yet-finished labels are \(w\prec z,e\), \(e\prec w\prec z\), and \(z\prec w\prec e\). Their minimum ranks are \(3,4,4\). The corresponding rewards for \(Q_A\) are at least \(14.5,13.5,11\), giving scores above \(37.21\) by (*) on each word. For \(Q_B\) they are \(17,9,9\), since in a word with \(w\prec e=x\) one has \(u\prec w\prec x\). These give scores above \(35.83\). For \(w\) last, \(j=5+k\); \(k\ge3\) with \(Q_A\), and \(k\ge2\) with \(Q_B\), pay unconditionally by their radical terms alone. No bound on \(s\) has been used.
+
+### \(Q_A\): a shared price for five different true heads
+
+In layer zero, the genuine bare moments \((N,T,V,W,Z)\) count words, the \(w\)-rank sum and hits of \(w\prec z,w\prec e,z\prec e\) in that order:
+\[
+\begin{array}{c|rrrrr}
+185,186&12&52&4&4&6\\
+210&8&33&3&4&5\\
+643&18&76&7&7&9\\
+652&16&66&7&7&8 .
+\end{array}
+\]
+Use \(B=13.5V+W+10Z\) in (*); all five means exceed \(37.13\). L186 physically exchanges \(x,u\) from L185 for these counts and the indicated side comparisons, not for any different mean-rank budget.
+
+In layer one, write \(I\) for the true core ideal present at \(g_1\)'s cut. If \(w\in I\), it cannot be the final core label in this layer. For L185/186/210/643, \(D(z)\subseteq D(e)\) and neither \(z\) nor \(e\) is required by another core label. If \(g_1\) does not wait for \(e\), swapping \(e\prec z\) to \(z\prec e\) in \(w\)-last words is a legal injection, retaining the whole-core completion layer, the true exterior word and the common \(K\). At least half hit \(z\prec e\), giving \(2\sqrt{43\cdot6}+5>37.12\). If \(g_1\) does wait for \(e\), use the same swap when both \(z,e\) are already in \(I\). The cut \(I=7\), with the first three labels present, has equally many subsequent orders of \(z,w\) and pays \(2\sqrt{43\cdot5.5}+6.75>37.50\). In L185 coordinates (swap \(x,u\) for L186), the only other weak cut is \(I=5\); it is impossible in L210, since \(e\) also waits for \(x\). When \(I=5\) is allowed by the actual \(g_1\) prerequisites, so are 7 and 15: they are larger allowed ideals and still exclude \(w\). The *entire disjoint cut blocks* \(5,7,15\), at this same \(E,K\), have joint moments \((N,T,V,W,Z)=(13,75,3,0,3)\) for L185/186 and \((17,98,4,0,4)\) for L643. Their lower bounds exceed \(36.92\) and \(37.01\). Remove cuts 7 and 15 from all other independent payments when used this way.
+
+L652 has \(D(z)=\{x\}\), \(D(e)=\{a\}\); instead evaluate its actual first cuts. The fixed tuples \((I;N,T,V,W,Z)\) for those excluding \(w\) are
+\[
+\begin{array}{r|rrrrr}
+0&16&82&7&7&8\\1&8&41&4&3&3\\2&8&41&3&4&5\\3&12&60&6&6&6\\
+5&2&11&1&0&0\\7&6&33&3&0&0\\10&2&11&0&1&2\\11&6&33&0&3&6\\15&6&36&0&0&3.
+\end{array}
+\]
+Each feasible cut satisfies (*) above \(37.12\). These counts need only the fixed short words: enumerate legal five-core orders, keep a prefix of ideal \(I\), insert \(g_1\) immediately after that prefix, and count the **actual** shifted \(w\)-rank and comparison hits. For a feasible \(I\), every such order is used exactly once; the genuine requirements of \(g_1\) are already contained in \(I\). The same method below counts the short \(Q_B\) moments. No arbitrary-size exterior cutoff table is used.
+
+In layer two only \(w\)-last words require payment. If \(g_2\prec z\), delete \(z\) and fix the full rest, then put \(z\) immediately after \(w\); neither exterior point waits for it. At most \(p\le3\) lost positions have \(g_2\prec z\prec w\), since \(z\) also waits for a core label. Their rank-7 words and one rank-6 donor with the \(13.5\) reward have common \(K\); their mean is at least
+\[
+ K+\frac{43(7p+6)}{K(p+1)}+\frac{13.5}{p+1}
+ \ \ge\ 2\sqrt{43\cdot6.5}+\frac{13.5}{4}=36.811506\ldots .
+\]
+In this class the donor still has \(g_2\prec z\). Remove it from the standalone positive \(w\prec z\) group.
+
+If \(z\prec g_2\) and \(z\prec e\), the 10 reward pays directly unless used below. For \(e\prec z\prec g_2\) on L185/186/210/643, delete \(z\) and fix the entire remaining word, then place \(z\) tightly before \(e\), legal by \(D(z)\subseteq D(e)\). There are at most three losing \(z\)-places after \(e\) and before \(g_2\), as \(e\) has a true predecessor. Hence at least a quarter of the combined rank-7 words earn 10, paying \(2\sqrt{43\cdot7}+10/4>37.19\). This donor has \(z\prec g_2\), disjoint from the first class, and is removed from the independent positive group. On L652, if both \(z,e\) occur before \(g_2\), the actual four-core ideal there is 15 with two chains \(a<e,\ x<z\). Their six interleavings split three-three by the \(z,e\) order. The number of legitimate \(g_1\) slots is five per order if its core support is empty; between two and four for a single minimal predecessor; and between one and three for a support of at least two labels. These bounds use the actual first four labels and \(g_1\)'s actual requirement before \(g_2\). Thus at least a quarter of the weighted group again hits \(z\prec e\). If \(e\) is not yet present before \(g_2\), all hits are immediate. The two donor modes and all fixed-rest groups are disjoint; every used positive donor is charged exactly once. This proves the uniform lower bound \(36.811506\ldots>36.773423\).
+
+### L644 and the stronger early comparison
+
+The bare moments are \(N=15,T=66,N(w\prec z)=5,N(z\prec e)=6,N(u\prec x)=8\), giving \(35.80916\ldots\) from (*). Only layer one remains. Use \(B=9N(w\prec z)+N(z\prec e)+8N(u\prec x)\). Its fixed first-cut tuples \((I;N,T,B)\) are
+\[
+\begin{array}{r|rrr}
+0&15&81&115\\1&12&64&106\\2&3&17&9\\3&6&34&18\\5&6&30&78\\
+7&6&33&43\\9&3&17&19\\11&3&18&1\\13&4&22&36\\15&8&48&27 .
+\end{array}
+\]
+Only 2,3,11 can fail alone. If 11 is feasible, 15 is feasible as well, and their joint \((N,T,B)=(11,66,28)\) gives \(2\sqrt{270}+28/11=35.408807\ldots>35.273420\). Independently, 2 feasible implies 3 and 7 feasible; their joint tuple is \((15,84,70)\). If 3 but not 2 is feasible, pair 3 with 7 to get \((12,67,61)\). Both bounds are above \(36.41\). There is no reuse between payments: any participating positive cut is deducted from its standalone term. This gives the stated \(35.408807\ldots\) lower bound on the full law.
+
+Thus the six exact semantic \((t,m,D)\) keys, disjoint from the former 469, are new unrestricted local paper replacements: **475/831 = 446 paper + 29 structured finite**. Fixed short prefix moments, the original A.6/A.7/unrestricted A.9, and \(q_0\) perturbation still carry weight. The historical per-row sign-call counts, the open seven-label question, the 105 separate candidates, and all D9-specific ledgers are outside this acceptance.
