@@ -81,6 +81,9 @@ The denominators are deduplicated obligations in a fixed source catalogue, not p
 
 ## M2｜按真实重数恢复删去的实名点
 
+- [D135 单阻断的纸笔替代](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c499124b82ef52996f05badc6b11efa0b4d33593/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L3114-L3143)：裸 135 须合计同一删去 h 的真实外词下的两处插位。仅机制结果，不计原目录键。
+- [两点真孔的四矩选对与边界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/885a4fff8babadbec0594852762eae7ce6869a82/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L1505-L1549)：异放行共享截止的四矩准则，与异截止下首矩不足的反例分开。仅机制结果，不计原目录键。
+
 **固定余序才有截止向量。** 设真实余序有 $m$ 枚点，把插位编号为此前已有几枚余点的 $0,\ldots,m$。每枚待回插实名的上界是它第一个实际余序后继的位次减一；没有后继则为 $m$。向量保留这些同时来自同一余序的上界。若有真实余序前驱，下界是最后一个此类前驱的位次；没有则为 0。待回插标签间的真实偏序和同隙的合法实名顺序仍须保留。例：两条独立二点链 $u<x,\ v<y$，固定余序 $xy$ 或 $yx$，截止向量分别是 $(0,1)$、$(1,0)$；把两坐标的可能值各自列完再相乘，却会捏出 $(0,0)$、$(1,1)$。
 
 - **何时只证明一个引理。** 标记域是真序理想、评分只读同一组固定的标记比较时，令每个真实隙向量的系数为该隙向量内所有合法实名标记次序的分数和。固定一条余序，真实总分就是这个数组在 $0\le i\le C$ 上的多维前缀和（逐坐标）。三叶 A、B 和 $v$ 与 $y$ 不可比共用此式；更换旧子案只换真实前驱／截止，不重证恒等式。若标记域不是真理想，则必须留下插位下界；如果需要逐项配对，检验所有下集比检验矩形前缀更强，不能反过来当作等价。沿用现有[共同隙矩](D9_JOINT_MOMENTS_OF_TRUE_GAPS.md)和[合法保序删坐标](D9_ORDERED_INSERTION_SUFFIX_SUM_CRITERION.md)索引，后者只在真实向下封闭、真权和固定评分满足其假设时使用。
