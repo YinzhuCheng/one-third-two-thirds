@@ -2430,3 +2430,60 @@ Both upper endpoints occur in true four-point structures. In physical order \((x
 - Add only \(u<v\), giving complete masks \((0,4,0,5)\). There are five words and \(N(x\prec y)=4\). The corresponding obstruction counts are 2 and 2, with overlap 1, union 3.
 
 These are original gap calculations and conditional proof simplifications. They change no native catalogue acceptance or proof-grade total.
+
+#### Multiple private gates: exact true-slot fibres and sharp binomial bounds
+
+For any true incomparable \(x,y\), let \(A=D(x)\cap D(y)\), \(B=U(x)\cap U(y)\) and set
+\[
+ L=D(y)\setminus D(x),\quad R=U(x)\setminus U(y),\qquad
+ r=|L|,\ s=|R|,\qquad C_+=\binom{r+s+2}{r+1}.
+\]
+Let \(C_-\) be the same quantity with \(x,y\) exchanged. There is no nesting or equality assumption on \(D(x),D(y)\) or on the two upper sets. In the complete original law,
+\[
+ \frac1{C_-}\ \le\ \Pr(x\prec y)\ \le\ 1-\frac1{C_+}.
+\]
+
+**The complete physical fibre.** Freeze the actual positions of every point outside \(L\cup R\cup\{x,y\}\), the combined occupied positions \(p_1<\cdots<p_{r+s+2}\), and the actual internal orders of \(L\) and of \(R\). These two gate sets cannot meet: a common point would give \(x<y\). Also \(L\parallel x,\ R\parallel y\), and a true comparison between the two sets, if present, can only run from \(L\) to \(R\). Consider the standard refill
+\[
+  \text{all of }L\text{ in their actual order},\quad y,\quad x,\quad
+  \text{all of }R\text{ in their actual order}.
+\]
+It is legal in **every actual nonempty fibre**, including with arbitrary true external relations. In fact the \(i\)-th \(L\)-point moves weakly earlier. If it moves, some non-\(L\) point occupied one of the first \(i\) slots before its original position; this cannot be \(y\), and any such \(R\)-point already requires an earlier \(x\). Consequently \(x\) was at or before its new slot, so \(A\) is already present. Every outside predecessor of that \(L\)-point belongs to \(A\), and its \(L\)-predecessors stay in their true order. The \(R\)-point proof is dual, since all its outside successors belong to \(B\). The earlier of the two original \(x,y\) must be in or before slot \(p_{r+1}\), and the later in or after \(p_{r+2}\) (the true suborders \(L<y\) and \(x<R\) force these facts). Thus \(A,B\) remain on the correct sides of both new central points. The moved \(y\) goes weakly earlier with all of \(L,A\) present, and the moved \(x\) weakly later with all of \(R,B\) following. This verifies every possible crossing of an external constraint, not only the displayed gate inequalities.
+
+The refill is the unique \(y\prec x\) word of this fibre: that orientation forces all of \(L\) before \(y\) and all of \(R\) after \(x\). All members of the fibre are interleavings of the two fixed orders \((L,y)\), \((x,R)\), at most \(C_+\); actual constraints may cut away some of those interleavings. Hence its negative orientation has at least \(1/C_+\) of the fibre's original mass. Summing with the actual fibre sizes, and applying the same proof in the opposite direction, gives the two stated endpoints. The two independent chains \((L,y)\) and \((x,R)\), with no other constraints, attain the upper endpoint.
+
+**Stronger bounds with the two true exchange defects.** In the full law use \(a\) for the paired mass in **each one** of the two directions; use \(b=\Pr(L_{xy})\), \(c=\Pr(L_{yx})\) as in the preceding section. The same algebra works with unnormalized counts and \(2a+b+c=N\) instead of one. In a complete positive-direction fibre the unique reverse refill occupies \(p_{r+1},p_{r+2}\). If the reverse word is blocked, there is a fixed true reverse obstruction between those slots. Any candidate positive word would put \(x\) no later than \(p_{r+1}\) and \(y\) no earlier than \(p_{r+2}\): it must therefore also cross that reverse predecessor of \(x\) or successor of \(y\), and so cannot be legal. This fibre has just the reverse word. Otherwise the reverse refill is legally swappable and has exactly one matched positive partner in the same fibre; at most \(C_+-2\) other positive words remain and are not swappable. Thus, using complete actual fibres in each orientation,
+\[
+ b\le(C_+-2)a,\qquad c\le(C_--2)a.
+\]
+Equivalently, for \(b,c\) normalized in the original law,
+\[
+ \frac1{C_-}+\left(1-\frac1{C_-}\right)b
+ \ \le\ \Pr(x\prec y)\
+ \le\ \left(1-\frac1{C_+}\right)(1-c).
+\]
+The raw exchange identity itself says the ordinary balance criterion is exactly \(b\le a+2c\) and \(c\le a+2b\); at most one private gate in each direction is consequently sufficient. A genuine reverse private gate gives \(c>0\) on the complete original law: the gate and the opposite point are truly incomparable, so adding the requested between-positions order has an original extension. In that case the coarse upper bound is strict, though it can be approached.
+
+Completeness of the physical fibres matters here, unlike the exact cancellation identity immediately above. An arbitrary set \(E\) closed only under **legal** exchanges is not enough for the endpoint or the strengthened inequality on its conditional law. For the three-point poset \(u<y,\ x\parallel u,y\), the single word \(x,u,y\) forms such a closed \(E\), because its swap is illegal. It consists of an unpaired positive word and contains none of the reverse fibre; its conditional positive probability is one, not the claimed \(2/3\) coarse bound.
+
+**Strict reverse obstruction and a sharp integer family.** Consider only the generated relations
+\[
+ u<x<v,\qquad a_0<y<b_0,\qquad u<c_1<\cdots<c_n<b_0 .
+\]
+Both lower and both upper private sets have exactly one point in their respective direction. For \(n=2\), in physical order \((u,x,v,a_0,y,b_0,c_1,c_2)\) the complete masks are \((0,1,3,0,8,217,1,65)\). The exact original counts are \(N=181,\ N(x\prec y)=121>2N/3\). The paired count in each direction is 41; the positive and reverse lost counts are 80 and 19 respectively. Thus the balance test on the actual losses fails by one, even though the reverse obstruction really occurs. This is an eight-point countercontrol; no assertion of minimality is needed.
+
+For a pencil-and-paper count with \(n\ge1\), let \(i\) count \(a_0,y\) already before \(u\) and let \(j\) count \(x,v\) after \(b_0\). Both range over \(0,1,2\). Once the edge portions are fixed, between \(u,b_0\) are three true chains of lengths \(n,2-i,2-j\), with exactly
+\[
+ W_{ij}=\frac{(n+4-i-j)!}{n!(2-i)!(2-j)!}
+\]
+interleavings. Their positive count is zero if \(i=2\) or \(j=2\). Otherwise it is \(W_{ij}\left(1-1/\binom{4-i-j}{2-i}\right)\): among the two remaining short chains the reverse order is the uniquely concatenated order. At \(n=2\), the full rows \((90,30,6),(30,12,3),(6,3,1)\) have positive-count rows \((75,20,0),(20,6,0),(0,0,0)\). The only term of order \(n^4\) has \(i=j=0\). Its positive fraction is \(5/6\), so this strict nonnested family approaches \(5/6\) on the full original law without dropping the reverse private gates.
+
+**An independent same-outside-window application.** Let two induced branches \(X,Y\) be wholly incomparable across branches, have sizes \(m,n\) and true unique minima \(x,y\). Require every point of **both** branches to have the same complete strict predecessor set outside \(X\cup Y\) and the same complete strict successor set outside \(X\cup Y\); the outside order itself is arbitrary. Once the other actual positions, the shared active positions and each true branch word are fixed, all \(\binom{m+n}{m}\) interleavings of the branch words are genuinely legal and equally weighted in that fibre. In particular \(\Pr(x\prec y)=m/(m+n)\). This uses the *full* original law, not a distribution obtained by deleting the outside poset.
+
+If \(m>2n\), set \(j\) to the first index for which the original probability of the initial \(j\) positions all belonging to \(X\) is at most \(2/3\):
+\[
+ F_j=\prod_{i=0}^{j-1}\frac{m-i}{m+n-i}.
+\]
+If the first \(j\) names of \(X\) are fixed by a true initial chain \(x=x_1<\cdots<x_j\), then \(\Pr(x_j\prec y)=F_j\). The differences \(F_{j-1}-F_j\) are nonincreasing (they are the probabilities of the first \(Y\) at the specified slot); their largest is \(n/(m+n)<1/3\). Since \(F_{j-1}>2/3\), the actual \(F_j\) lies in \((1/3,2/3]\). The converse imbalance uses the symmetric rule. For the true seven-point branch \(X\) with \(x<x_2\) followed by five mutually incomparable maxima, and the three-point branch \(Y\) with \(y\) below two incomparable maxima, all cross comparisons are absent and the outside sets are empty. There are 28,800 original words, \(N(x\prec y)=20,160\), and the **same named** \(x_2\) gives \(N(x_2\prec y)=13,440\).
+
+Equal branch sizes, or equal external sets only for the roots, do not give the same-window conclusion. For instance take the two three-point chains \(x<x_1<x_2\), \(y<w_1<w_2\) and add only \(c_1<\cdots<c_5<w_1\). The two roots have empty predecessor sets and each has exactly two true successors, but the complete external predecessor sets of the branches differ. The 990 original words have \(N(x\prec y)=665>2N/3\). The eight-point, branch-window and unequal-window controls were independently recomputed in the complete original law. No native source grade or catalogue total changes.
