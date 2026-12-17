@@ -390,3 +390,33 @@ The 14,713 with neither blocker need no sign test: the strict part consists of p
 - \(55,63,639,767:\ (15626533568,-30868892064,0,14480124000)\).
 
 It is not enough to rearrange only within a fixed first blocker. For the actual tail \((39,1063,3111)\) on H144 (a real chain with cumulative head support 39), the whole true word count is 33,304 and score \(3506708423872>0\). The fixed real bottom word after deleting 5,6, \((1,2,3,g_1,4,g_2,7,g_3,8,9,10)\), gives eight allowed 6-first restores of total \(-12497570056\). The entire 6-first strict block has 2,400 true words and \(-2288411776800\); the corresponding double marking has 3,900 restores of extra rank score \(382968420000\), so the net is \(-1905443356800\). The strict marks' rank increase is already in the strict words, not added again. This opposes within-blocker payment in the genuine fixed outside word, not the full A.6/A.7 mean-rank source (e.g. \(N(4\prec3)=11192>33304/3\)). Degrees 2–6 are not certified in full by this classification; in particular the open interval-split audit in §7 is not being silently substituted. L144 stays F, with all catalogue counts unchanged.
+
+## 10. L6/L8 first true support 15: tighten either later deadline in the signed subdomain
+
+This is **not** the support-47 case of §8. Work with the same frozen L6/L8 scores, cap \(C_5=6524\), and the true fixed opening \(12\) or \(21\). Require that the first actual exterior point has exact full support \(15=\{1,2,3,4\}\), and that the **earlier** true first exterior successor of 5,7 actually waits for 6. For each fixed complete original exterior word, move the later cutoff in by one; the removed words are exactly those in which that later-release head name has \(k\) actual exterior labels before it, where \(k\) is its old cutoff, including the virtual no-successor deadline. The signed lower bounds below are for each one-step deleted \(12\) group; \(21\) has the same score by the real initial swap. They do not assert the positivity of a common-window total or of a full L6/L8 row.
+
+| Original row | 5 first, tighten 7 | 7 first, tighten 5 |
+|---|---:|---:|
+| L6 | 30457470536 | 14669675792 |
+| L8 | 69872481864 | 19098885840 |
+
+The actual constraints are \(1\le h_6\le h_5<h_7\) in the first direction and \(1\le h_6\le h_7<h_5\) in the second, with \(h_5\le h_8,\ h_6\le h_9\) in both. The edge \(5<8\) remains a true condition within shared gaps. Delete the exterior names: the two heads have 149 and 138 real naked \(12\) orders. Within each naked suffix use its original signed score and add the actual rank shifts \(3000\sum_i a_i g_i\), using \((534,15841)\) or \((365,38223)\) for the ordinary/9 weights. No rank recentering is done.
+
+To reproduce the fixed coefficient check, sort the five actual deadlines \(h_5,\ldots,h_9\), putting the late target before every other name tied to its cutoff. Cut the positive gap range at those deadlines. The first segment and the segment ending at the target have length \(x_i+1\), while all others have length \(x_i\); the two required ones come from the first positive hole and from the strict difference to the earlier deadline. Separate the last hole of the target segment and force the target to it. For every contiguous segment of the actual ordered suffix, use \(T,R_j\) from §8 on its real length; the target gap can still genuinely contain other names in their own orders. Expand the exact sum in \(\prod_i\binom{x_i}{\alpha_i}\) (total degree at most five), equivalently using the corresponding fixed finite differences at zero. This is a fixed coefficient check over a few chambers, not an enumeration of actual outside-word lengths.
+
+For tightening 7 the possible eight ordered chambers have these exact constants and all negative coefficients (indices give exponents in the binomial basis); L8 has no negative coefficient.
+
+| Order(s) | L6 constant | L6 negative coefficients | L8 constant |
+|---|---:|---|---:|
+| 65789 | 70453512176 | \(00001:-3259748008,\ 00010:-2509311384,\ 00011:-2976395600\) | 228127750944 |
+| 65798 | 70453512176 | \(00010:-2509311384\) | 228127750944 |
+| 65879 | 30616587728 | none | 106857586056 |
+| 65897 | 32255826344 | \(00010:-1798355808\) | 69872481864 |
+| 65978, 69578 | 63267240392 | none | 130927362552 |
+| 65987, 69587 | 32255826344 | none | 69872481864 |
+
+For the first two L6 orders, \(x_4+x_5\le4\) and \(x_4x_5\le4\) give remaining amounts at least \(45508937744,60416266640\). In 65897 retain the genuine \(00020\) coefficient \(2891439000\); combined with the one linear cost its integer minimum is attained at \(x_4=1\) and gives the first bound in the table of conclusions. For tightening 5 the four chambers are \(67589,67598,67958,69758\); all coefficients are nonnegative. Their constants are \(40772624144,40772624144,14669675792,14669675792\) in L6 and \(48987365016,48987365016,19098885840,19098885840\) in L8. Both directions preserve the actual earlier deadline: adding a true relation from the late name does not create any new successor of the other (incomparable) name. Consecutive removed groups are disjoint since they come from different actual gaps. This step does not certify a shared-cutoff base theorem by itself.
+
+True complete tail masks achieving the one-step bounds for L6 and L8 tightening 7, then both rows tightening 5, are \((15,703,1983)\), \((15,959)\), and \((15,879)\) for each reverse case. The fixed \(12\) deleted groups have respectively \(206,138,32,30\) original words. In the true L6 tail \((15,703)\), keeping the same exterior word, the two \(6\)-late groups owe \(4678405296\) while the two \(6\)-early groups supply \(35294993024\); their net is \(30616587728\) in 263 words. In particular one cannot simply assert that the finitely many early choices are each positive when the real position of 6 is fixed.
+
+**Do not omit the first gate.** The L8 true chain tail \((7,575,1663,3711,7935)\) has width four, degree eight, and the earlier successor still genuinely waits for 4,6. Nevertheless on the fixed physical outside word the removed \(12\) group has \(1779\) words of score \(-15044195688\), although all openings together yield \(469296740064\) for the deletion. The original first support 7 is excluded by the full type-4 entrance and this model also violates A.6/A.7; it is not a full upstream counterexample. This section signs only the stated first-15 subdomain, retaining its finite symbolic coefficients and not adopting the author's other proposed first-support expansions. Full L6/L8 grades and the \(91P+2F\) of 148 summary do not change.
