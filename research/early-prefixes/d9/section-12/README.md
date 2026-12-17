@@ -708,4 +708,31 @@ The two negative coefficients (including the actual doubled-hole score) are \((2
 \]
 Multiply each row by \(z_b z_{895}\); the lower bracket follows from \(z\le1+\binom z2\), with the missing-common-support case automatically zero. The literal donor strings are \((b,895)\) and \((b,319,319,895)\) in each row. These six terms are disjoint from all other previously allocated terms of §5, and their exact coefficients follow from the same original-law strict/doubled slot calculation at degrees two through four. Take the two positive donors only as those original allocated terms: no second copy is available as an independent lower bound.
 
+### A paper sign rule for adding the true predecessor 7 to support 319
+
+This is a mechanism on the **original marked Newton coefficient**, not on the score of a whole exterior word. Write \(\mathcal H=(H_1,\ldots,H_k)\), \(k\ge1\), for nested true head ideals all contained in \([6]\) (mask 63), with \(H_1=23\) or 39. Let \(R(\mathcal H)\) be the coefficient of the support string \((\mathcal H,319,895)\) minus that of \((\mathcal H,383,895)\), so the actual change on adding 7 is \(-R(\mathcal H)\). Then \(-R\) is strictly positive for \(k=1,2\), strictly negative for \(k=3\), nonpositive for \(k=4\) with equality exactly when \(H_2=63\), and zero for \(k\ge5\).
+
+Every removed term has 319 in hole 7 and 895 in hole 9: the first must wait for \([6]\cup\{9\}\) but not yet for 7, and the second must wait for \([7]\cup\{9,10\}\) in a nonterminal hole. Thus the bare tail is exactly \(9,7,10,8\), and only the genuine first six vary. On this tail the bare price is
+\[
+ K=-1596996632+3567648000[4\prec3]+278649000[6\prec5],
+ \qquad (W_4,W_5,W_6,W_7,W_9)=(115743000,114162000,112581000,111000000,1581000).
+\]
+For a direct hand calculation, the first four ideals are 15, 23, 39, 27, with 8, 5, 3, 5 first-four orders. In ideal 15 the two \(3,4\) orders split 4 and 4. Completing the first six gives the following fixed pairs \((N,\sum K)\) keyed by the actual fourth and fifth ideals:
+\[
+\begin{array}{c|rr@{\qquad}c|rr}
+(15,31)&8&1494618944&(15,47)&8&3723810944\\
+(23,31)&5&-7984983160&(23,55)&5&-7984983160\\
+(39,47)&3&-3955042896&(39,55)&3&-3955042896\\
+(27,31)&5&9853256840&&&
+\end{array}
+\]
+The fourth ideal follows from the two minimal predecessors and the true release of 5 and 6; the fifth ideal is 31, 47 or 55. These fixed prefix sums are not a cutoff sign table. Use \(K\) plus all occupied-hole weights on a strict shape and only the repeated-hole weight on a one-double shape, exactly as above.
+
+- With one earlier mark, the strict shapes use its true available \(p=4,5,6\) and the shared-hole shape uses \(p=7\) with 319. This gives \(R(23)=-12,738,913,136\) and \(R(39)=-10,773,654,184\).
+- With two earlier marks and second support 63, the shapes are strict \((p,6,7,9)\) for \(p=4,5\), or one double in \((6,6,7,9)\) or \((p,7,7,9)\) for \(p=4,5,6\), whenever the true predecessor test passes. Releasing the second earlier only adds \((4,5,7,9)\) strict or doubles in 4 or 5. For first 23 the four possibilities for the second support \(23,31,55,63\) give \(R=-8,466,593,072,\ -4,264,765,912,\ -5,406,385,912,\ -47,128,752\); for first 39, the choices \(39,47,55,63\) give \(-3,532,894,592,\ -2,213,063,696,\ -2,555,549,696,\ -541,260,800\).
+- With three earlier marks, tightening the third to 63 keeps the only possible strict shape \((4,5,6,7,9)\), dropping only nonnegative double terms. With second support 63 the fourth/fifth holes available to the first mark each contribute \(W_6+W_7\), giving bases \(8,048,916,000\) and \(5,589,525,000\). Releasing the second earlier adds only the strict shape and the admissible doubles \((4,5,7,7,9),(4,4,6,7,9),(5,5,6,7,9)\). Substitution in the displayed fixed prefix sums gives minima \(1,865,261,680\) and \(3,939,377,208\) over the four choices of second support. Hence \(R>0\).
+- With four earlier marks only a double can occur. If \(H_2=63\), the last three earlier marks and 319 must fit in holes 6 and 7 with at most one double, impossible. Otherwise the actual first two marks can use 4 and 5 (respectively ideal 23 or 39 followed by one of 31, 47, 55), the third can use 6, and the fourth may join 6 or 7, giving positive weight. With five earlier marks the holes \(4,5,6,7,9\) and one double cannot hold all seven marks.
+
+**Original-law controls.** To the frozen ten-head append absolute masks \((23,1343,3967)\) and \((23,1407,3967)\), changing only the true edge \(7<\) the second exterior point. Both are width four and degree seven. The original \((N,\sum\text{score})\) are \((10731,1007677216008)\) and \((9920,958776270560)\). Although the entire score drops, the relevant three-mark coefficient increases from \(-4,117,447,584\) to \(8,621,465,552\). The lead-19 boundary is real: the width-four degree-eight pair with absolute exterior masks \((19,1047,3391,8063)\) and \((19,1047,3455,8063)\) has original \((N,\sum\text{score})=(36294,7215883050192)\) and \((34139,6798117222152)\); its four-mark coefficient changes by \(-10,098,431,496\). Here the 19 support can already occupy hole 3, which is excluded in the paper rule. No representative check is retired by the supplementary rule.
+
 **Recorded dependency change.** The old blocked 3–6-mark support-string procedure started at **18,917** calls. The disjoint six-, five-, four-, and three-mark replacements retire **5,282 + 8,395 + 4,008 + 1,232 = 18,917**, so **zero old calls remain in that specific procedure**. New representative checks (including the 1,513 above), the true-support enumeration and the original Newton sign assembly still bear proof weight. This is a change of proof structure, not a claim that total check counts fell or that L144 is pure paper. The external §12 tally stays **91P + 4F out of 148**; native D9 and unrestricted B.6 are unchanged.
