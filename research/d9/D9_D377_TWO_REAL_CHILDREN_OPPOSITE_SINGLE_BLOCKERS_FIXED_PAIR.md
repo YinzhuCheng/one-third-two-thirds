@@ -2691,3 +2691,76 @@ After the same nine-head use \((191,367,1407,1391,3455,1023)\) for \(P^+\), and 
 | \(P\) | 91026 | 27033 | 30201 | 29825 | 31983 | \(-24\) |
 
 The right part \(10<11<13,\ 10<12\) has three true words. Common point \(14\) waits for \(z\) but for none of the right points. For each true right word, only the common-first \(\sigma\) is affected, with \(c=d=0\) and loss \(18\) (no positive \(z\)-hole). Each of the three differences \((\Delta Z,\Delta N(ba),\Delta N(ub),\Delta N(vu),\Delta N(Cv);\Delta K)\) is \((277,91,72,100,121;-18)\), in the direction \(P-P^+\). So omitting the common-point first-release hypothesis invalidates the sign transfer already in width four. It does not contradict the width-four/width-five result with that hypothesis, nor does it rule out any general balanced-pair assertion. No original key or grade changes.
+
+## CPI B+: three-left exact support correction; four and five left points preserve a positive saturated score
+
+Return to the true nine-head \((a,b,u,v,C,F,G,p,q)\) of masks \((0,0,1,1,3,7,5,23,15)\), with \(K=5\delta(ub)+5\delta(vu)+2\delta(Cv)\). Fix actual exterior \(L\cup R\cup J\), \(m=|R|\in\{3,4,5\}\): left points wait \(p,G\) but not \(q\); right points wait \(q\) but not \(p\); common points wait both. Assume an actual D9 realization. In particular \(G<L\) is required here: this is **not** the preceding \(z\parallel G\) application. Keep the actual \(v\)-waiting up-set \(D_v\) on \(L\) and \(C\)-waiting up-set \(D_C\) on \(R\) fixed in the comparison. Let \(P^*\) fill all \(F,G\)-waits on the exterior, preserving these supports and all exterior relations.
+
+### Three actual left points: the exact minimum retains a single true \(I_F\)
+
+Let \(I_F=\{z\in L:F\nless z\}\), a true down-set. Once it is fixed, a minimum is attained by saturating every right and common point with \(F,G\). Right-first or common-first terms have nonnegative increments in the \(F,G\) slots: in the right delayed term the \(Y\)-difference at smallest \(X=1\) is \(21-3\ell-3[Y<\ell]\ge3\), and adding \(X\)-positions only adds genuine nonnegative joint-slot increments. For a left-first group of length \(k\), \(G\) has cutoff zero. Let \(r\) be the initial number of left labels before the first true \(v\)-waiter (or the full left order length), and \(x\) the true \(F\)-cutoff. Its exact difference from \(x=0\) in the same group is
+\[
+ \Delta_k(x,r)=126x+\sum_{j=1}^{k}
+ [(33-24\ell_j)(X_j-1)-24(\min(\ell_j,X_j)-1)],
+ \quad X_j=x+1+[j\le x],\quad \ell_j=1+\min(j,r).
+\]
+The extra position at \(j\le x\) is the true same-hole split. Since \(F\) already has five head misses, \(x\le4\). If the initial run of actual \(I_F\)-labels has length \(s<k\), \(x=s\) irrespective of the right and common supports. If \(s\ge k\), their saturation makes \(x=k\). For \(x\ge k\), all \(j\le x\) and \(X_j\ge\ell_j\), so the increment is exactly \(126+\sum_j(33-24\ell_j)\). Its minimum at \(\ell_j=j+1\) is \(111,72,9\) for \(k=1,2,3\). Thus \(x=k\) attains the lower score. The right or common saturation works for every group simultaneously.
+
+For a specified width bound \(w=4,5\), with \(\eta(z)\) the exterior incomparable degree, the legitimate \(I_F\)'s satisfy
+\[
+ \eta(z)+1+[z\notin D_v]+[z\in I_F]\le9,\quad |I_F|\le4,\quad
+ \operatorname{width}(I_F)\le w-2.
+\]
+The other budgets are those of the fixed feasible \(D_v,D_C\), including \(\eta(r')+1+[r'\notin D_C]\le9,\ m-|D_C|\le4\) for the right side. The attaining head masks are \(247+8[z\in D_v]-32[z\in I_F]\) on \(L\), \(367+16[r'\in D_C]\) on \(R\), and \(511\) on \(J\), with all true exterior predecessors retained. These support sets are monotone along the fixed exterior. The width condition is necessary because \(F,q\) and any antichain in \(I_F\) form an actual antichain. It is sufficient: first fully saturate \(F,G\), which does not increase width, then remove \(F\)-waits of exactly \(I_F\). A new antichain includes \(F\) and an \(I_F\) point, cannot use any right or common point, and can add at most one more head point (\(v\) or \(q\), which are comparable). Thus no illicit wider realization is taken as a minimum.
+
+Hold actual \(\alpha=(z_1,z_2,z_3)\) and \(\sigma\in LE(R\cup J)\). Let \(h_i\) be the true first-successor deadline for \(z_i\), with the usual tail convention; put \(d=\min h_i,\ a=\min(h_2,h_3),\ b=h_3\). The allowed left holes are weakly increasing with upper bounds \((d,a,b)\). Set \(A=\sum_{j=1}^{a}(b-j+1)=a(2b-a+1)/2\). There are \(A,b,1\) restorations with respectively one, two or three initial left labels. The exact correction to the saturated score is therefore
+\[
+ {\cal D}_{\alpha,\sigma}(I_F)=A\Delta_1(\min(s,1),r)+b\Delta_2(\min(s,2),r)+\Delta_3(s,r).
+\]
+For \(r=3\) this simplifies to \(72A[s\ge1]+9b\min(s,2)-78s\); for other \(r\) the same formula with at most three explicit terms per \(\Delta\) gives the real answer. To reconstruct the saturated score, let \(c\) count the actual right run before the first common point and \(r_C\) the right labels before the first true \(C\)-waiter (use \(m\) if absent). Put \(w_i=36+\sum_{j=1}^i(42-15\min(j,r_C))\) and \(b_k(r)=36-\sum_{j=1}^k(150+81\min(j,r))\). The saturated subtotal is
+\[
+ \sum_{i=1}^d w_{\min(i,c)}\sum_{j=i}^{a}(b-j+1)+A b_1(r)+b b_2(r)+b_3(r).
+\]
+The minimum is this subtotal summed over all actual \(\alpha,\sigma\), plus the minimum over **one** legal \(I_F\) of the sum of \({\cal D}\) over the same orders. Equal-hole orders are counted by the real left order, not again by a factorial. If the \(v,C\)-supports may also change, minimize over the admissible actual up-sets outside, not separately per word.
+
+**The exact-minimum obstruction now holds within width four.** In each row the full added suffix is the listed three left masks followed by \((367,4463,12655,4095)\). All are true width four and D9, with the same exterior relations.
+
+| first three outside masks | \(Z\) | \(N(ba)\) | \(N(ub)\) | \(N(vu)\) | \(N(Cv)\) | \(K\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \(247,759,1783\) | 64452 | 19560 | 20982 | 19274 | 26999 | −7590 |
+| \(215,759,1783\) | 74582 | 22760 | 24082 | 22136 | 32431 | −7128 |
+| \(215,727,1783\) | 80522 | 24650 | 25892 | 23728 | 35763 | −7386 |
+| \(215,727,1751\) | 83222 | 25514 | 26712 | 24420 | 37331 | −7698 |
+
+Here both left and right are true three-chains and the common point waits every left label but no right. The four actual \(\sigma\)'s have \(c=0,1,2,3\) and \(a=b=c,r=3\). Thus \(\sum_\sigma A=10,\sum_\sigma b=6\). As the initial \(I_F\)-run \(s\) grows \(0,1,2,3\), the successive increments are \(462,-258,-312\). The first positive single-left component cannot be collected again when further \(F\)-waits are removed. With these fixed empty \(D_v,D_C\), the four initial runs are all possible down-sets of the left chain. The exact minimum is therefore \(-7698\); the full saturated support is 108 higher, in width four itself. This upgrades the earlier *boundary observation* (previous countercontrol attained width five), not the whole-law positivity premise.
+
+### Four or five actual left points: strict global comparison after the real weights
+
+For \(n=4,5\), under the same real nine-head and D9, \(K(P^*)>0\) implies \(K(P)\ge K(P^*)>0\). If there is an actual left point missing both \(F,v\), the stronger \(K(P)>2K(P^*)\) is a statement of the **whole original sum**, not each individual exterior interleaving. If none exists, every left-first group has \(x=0\) or \(r=0\) and the difference is nonnegative, as are the right/common differences.
+
+Fix actual left and right/common orders \(\alpha,\sigma\). Their allowable true hole vectors form the weakly increasing integer lattice interval with effective deadlines \(d_i=\min_{j\ge i}h_j\). Let \(N_k\) count exactly \(k\) initial zero holes and \(N=\sum_kN_k\). At positive first hole \(i\), the saturated score is bounded by \(W(i)=36+42\min(i,5)\); at left-first length \(k\), its upper bound is \(36-150k\). The true \(v\)-budget gives \(r\le3\). If the first left point misses both \(F,v\), then \(x\ge1\) in its left-first groups. Evaluating the above \(\Delta_k(x,r)\) minus one further saturated left-first score gives at least
+\[
+ (p_1,\ldots,p_5)=(267,459,651,681,750)
+\]
+for each \(k\) (take \(x=1,\ldots,4,\ r=1,2,3\)). Thus \(K-2K^*\ge\sum_{k\ge1}p_kN_k-W_+\), \(W_+=\sum_{i_1>0}W(i_1)\), still allowing all real positive-hole groups.
+
+For these bounds use finite distributive-lattice positive association (FKG): a smaller effective deadline domain is a down-set of the enlarged weakly increasing-vector domain. Hence enlarged domains increase the average of the coordinate-increasing saturated upper bound, and decrease the average of the coordinate-decreasing lower bound on \(K-2K^*\). This compares the **normalized** averages, not original counts of two different left orders. The following six weak-composition endpoint tallies can be reconstructed by choosing the first positive hole and summing the remaining weakly increasing coordinates subject to the displayed bounds.
+
+| effective bounds | \(N_0,N_1,\ldots,N_n\) | \(N\) | \(W_+\) |
+|---|---|---:|---:|
+| \(6,8,8,8\) | \(325,120,36,8,1\) | 490 | 43032 |
+| \(5,5,8,8\) | \(265,110,36,8,1\) | 420 | 32472 |
+| \(4,4,8,8\) | \(215,100,36,8,1\) | 360 | 24372 |
+| \(3,5,8,8\) | \(230,110,36,8,1\) | 385 | 24912 |
+| \(8,8,8,8,8\) | \(792,330,120,36,8,1\) | 1287 | 99408 |
+| \(5,5,8,8,8\) | \(696,315,120,36,8,1\) | 1176 | 82092 |
+
+Choose one actual minimal doubly missing left point \(z\); the joint miss set is a left down-set. Because it misses \(q,F,v\), its real exterior degree is at most six. If \(z\) occurs in position \(j\) of \(\alpha\), all \(j-1\) earlier left labels are genuinely incomparable with that minimal point. Its deadline in \(\sigma\) is then at most \(7-j\), while all other left deadlines are at most8. In four-left orders beginning with a doubly missing point, the first row therefore gives \((K-2K^*)/N\ge11421/490\); in five-left orders of that kind the fifth row gives at least \(73416/1287\). For the other orders \(K\ge K^*\). In five-left orders with \(z\) not first, the last row gives \(K^*/N\le-5628/1176\). In four-left orders with \(z\) third or later, the third row gives \(K^*/N\le-408/360\). If \(z\) is second, \(d_2\le5\) and either \(d_1\le3\) (fourth row, \(-1008/385\)) or \(d_2\le4\) (third row), or else \(d_1=4,5,\ d_2=5\).
+
+In the only remaining case \(K^*/N\le6552/420=78/5\). Pair \((w,z,z_3,z_4)\) with \((z,w,z_3,z_4)\), keeping the same real \(\sigma\). This exchange is legitimate because \(z\) is a real minimal left point and \(w\parallel z\). The first effective cutoff is unchanged; the latter two are unchanged. When the first cutoff is5, \(N'\ge N\). When it is4, the second cutoff may drop from5 to4. Holding the last two coordinates fixed, this deletes at most \(20-15\) orders: for third coordinate at least5 the front pair goes from \(1+2+3+4+5+5\) to at least \(1+2+3+4+5\), and for smaller third coordinate it loses none. Thus \(N\le(4/3)N'\). The paired original difference is at least
+\[
+ (11421/490)N'-(78/5)N\ \ge\ (1229/490)N'>0 .
+\]
+The exchange is injective for the fixed \(z,\sigma\); no real early-left group is used twice. There is a true left order starting with \(z\), and every order has actual restores (e.g. all zero holes), so combining strict positive groups and the pairing proves the whole-law strict inequality when the double miss exists. No general grid of exterior cutoffs is scanned: only the fixed local differences and six monotone endpoint tallies above are needed. The proof does not rely on a width or minority assumption in the four-/five-left comparison.
+
+Positive examples are real width four D9: the added tails \((255,767,1791,3839,383,8575,24959,57855,123391,254463,516607,1040895)\) and \((255,767,1791,3839,7935,383,16767,49535,115199,246271,508415,1032703,2081279)\) give respectively \(Z=897594,2295591\) and scores \(12792,2334\). Fixed mathematical mechanisms only; no original key or grade changes.
