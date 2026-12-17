@@ -2082,3 +2082,55 @@ The last two multipliers are each at most 5, so the first signed sum is at least
  (30468,3516,10632,21264,5028,9636,15678,9860,19720,14790).
 \]
 Each of the three actual internal \(K\)-orders \(z,u,v\), \(u,z,v\), \(u,v,z\) contributes 10156 true words and 5226 hits of \(d\prec y_1\). Their three fixed-anchor numerators are respectively \((4930,7395,2465),(2465,7395,4930),(2465,4930,7395)\). In particular a fixed choice of \(u\) as a supposed middle anchor fails, \(9860/30468<1/3\); the single pair \(d/y_1\) gives \(15678/30468\), and the lower-degree exchange identity holds exactly. Independent original-word counts reproduce these values. This tests the nonchain scope only, without a native D9 catalogue acceptance.
+
+#### The right window of a degree-exceptional \(g\)
+
+Keep the arbitrary three-anchor model just above, including its full \(D,U,Y\) assumptions. Here the right-window length \(r\) is the **actual** number of private-right \(g\)-holes in a fixed true retained order as defined there; an assertion such as \(r\le3\) requires that bound on every applicable order, not on its average. First keep only \(\nu(P),\nu(Q)\le9\), leaving \(g\) and other points unrestricted. In this scope \(r\le3\) suffices for the fixed \(d/y_1\) to be strictly in \((1/3,3/5)\), but \(r=4\) can fail ordinary balance. For the tight interval, \(r\le1\) suffices by the preceding calculation, and \(r=2\) can fail. If **all labels except \(g\)** additionally have degree at most nine, the thresholds for this fixed pair instead are \(r\le3\) for the strict tight interval \((2/5,3/5)\), and \(r\le18\) for ordinary balance (in fact \((1/3,3/5)\)); the respective first excluded values can genuinely fail.
+
+**Only \(P,Q\) bounded.** We still have \(t\le4\) and \(w\le\min(t,r)\) from the true degree budget of \(Q\) and \(d<Q,g\). For fixed true retained order the first four five-channel multipliers are \(1,r,t,L=tr+\min(t,r)\); the fifth is now
+\[
+  J=\sum_{u=1}^{t}\sum_{v=1}^{r}(1+[u=v])\min(u,v,w).
+\]
+It counts the choices of the new right \(d\)-hole together with its one true place before \(Q,g\), and adds precisely the other \(Q,g\) order when their right hole coincides. The unit score weights from the preceding table are unchanged; in this last channel \(d\prec y_1\) is impossible. Let \(D_\ell,W_\ell\) be the early-\(d\) and total counts (already summing the true \(y_1\)-positions) for such an order. The coefficients of \(R_\ell=3D_\ell-W_\ell\) are
+\[
+\begin{array}{c|rrrrr}
+ \ell&1&r&t&L&J\\\hline
+ 0&140&12&12&-5&-4\\
+ 1&552&49&84&-6&-10\\
+ 2&1404&120&264&0&-18\\
+ 3&2900&234&612&16&-28
+\end{array}
+\]
+The upper bound \(3W_\ell-5D_\ell>0\) follows from the previously displayed positive five coefficients, with no cap on \(r\). For \(r\le3\), \(L\le15,J\le26\), immediately proving positivity of \(R_1,R_2,R_3\). For \(R_0\), the \(r\le1\) case leaves at least \(140-5\cdot5-4\cdot5=95\). At \(2\le r\le3,\ t\ge1\), substitute \(w=\min(t,r)\) in the negative term, then increasing \(t\) gives increments of at least \(r\) in each of \(L,J\), so \(R_0\) cannot increase up to \(t=4\). At \(t=4\) it cannot increase with \(r\), by the same argument with at least four new choices per unit \(r\), and the genuine worst corner \((t,r,w)=(4,3,3)\) gives 45. The \(t=0\) case has no debt. A small separate gate: when \(t\le1\), ordinary balance holds for arbitrary \(r\), since for \(t=1,r\ge1\) both \(L,J\le r+1\) and the displayed \(R_\ell\) all stay positive.
+
+**The ambient bound with only \(g\) exempt.** Here \(d\) has seven forced incomparables \(P,K,Y\), hence at most two more retained labels can split its true private-right slots, so \(w\le2\). There is also a restriction on how often small \(\ell\) can occur. Freeze the actual internal order of \(A\), that of \(K\), and the true right tail. In these fixed orders, write \(b_\ell\) for the number of legal interleavings of \(A,K\) leaving exactly \(\ell\) anchors after the last \(A\)-point. These are combinatorial counts of retained words, **not** the final extension weights. Each such word contributes its actual \(W_\ell,D_\ell\) from the five-channel table; \(t,r,w\) are constant within this fixed-tail group.
+
+No \(K\)-point can truly precede an \(A\)-point (as \(A=D(P)\), \(K\parallel P\)). Since every \(K\)-point is incomparable with \(P,d,g,y_1\), at most five \(A\)-points can be incomparable with it. Thus for each of the three ordered \(K\)-points its legal slots before the end of \(A\) form a suffix of at most five possible holes, followed by the common last hole. Number this padded pre-final suffix \(1,\ldots,5\); the final hole is 6. If the first two true lower limits are \(L_1,L_2\), the number of ways to place them with the second in hole \(s\le5\) is \((s-L_1+1)_+[s\ge L_2]\). Its ratio to the baseline weight \(s\) is nondecreasing in \(s\), while the third anchor has at most \(6-s\) pre-final choices. Hence that average is at most \(\sum_{s=1}^5s(6-s)/\sum_{s=1}^5s=7/3\). Similarly the first anchor alone is uniform among its legal suffix of holes, with at most \(6-s\) pre-final second choices, averaging at most 3. Finally the first anchor has at most five such holes. This proves
+\[
+    b_0\le(7/3)b_1,\qquad b_1\le3b_2,\qquad b_2\le5b_3
+\]
+even when early groups are empty; \(b_3=1\) for a fixed legal order of the three anchors. These inequalities pertain to the exact inherited relations; they do not identify the \(W_\ell\)'s across groups.
+
+For ordinary balance it remains to consider \(4\le r\le18\). The \(t=0\) case is positive. At \(t\ge1\), the worst \(w=\min(2,t)\) gives \(L=(r+1)t,\ J=(2t-1)r+t\), and \(R_1,R_2,R_3>0\) by the displayed coefficients (e.g. \(R_1=552+59r+68t-26tr\ge14\)). If \(R_0<0\), the three interleaving bounds reduce the required normalized sum, after multiplying by 35, to
+\[
+ 35R_0+15R_1+5R_2+R_3
+   =23100+2397r+t(2955-1065r).
+\]
+For \(r\ge4\) its lowest endpoint is \(t=4\); the remainder \(34920-1863r\ge1386>0\). If \(b_0=0\) positivity is direct; otherwise use the lower bounds on \(b_1,b_2,b_3\) in terms of \(b_0\). Mixing these complete groups proves the claim for every actual original law in scope.
+
+For the tight lower bound use \(S_\ell=5D_\ell-2W_\ell\), with the coefficients already recorded in the preceding subsection. If \(r\le2\), \(L\le10,J\le14\); for \(t\ge1\) the sharper \(L\le2t+2,J\le3t+2\) gives \(S_0\ge-122,\ S_1\ge288,\ S_2\ge1428,\ S_3>0\), and the preceding interleaving bounds pay any \(S_0\) debt. The \(t=0\) case is direct. If \(r=3,t\le3\) use \(L\le3(t+1),J\le5(t+1)\). The three later terms are at least \(481-120t,1530-34t,3502+260t\), all positive. For the potential \(S_0\) debt, the weighted combination \(35S_0+15S_1+5S_2+S_3\) has coefficients \((25560,837,3094,-1233,-816)\) in \(1,r,t,L,J\), giving at least \(20292-4685t>0\). At \(r=3,t=4\) the three real \(v\)-rows of \(J\) have upper weights \(5+9+9=23\); \(L=15\) gives \(S_\ell\ge(-269,41,1466,4654)\) and the same weighted sum is at least 3184. The upper tight bound never changed, so this proves the strict two-sided bound.
+
+**Four exact witnesses for the thresholds.** Use the roster \((a_1,\ldots,a_n,k_1,k_2,k_3,y_1,y_2,y_3,v_1,\ldots,v_s,P,Q,d,g)\). Generate two mutually incomparable chains \(A,K\), with \(A<y_1,P,d\), \(K<y_2,Q\), and \(y_1<y_2<y_3<v_1<\cdots<v_s\), \(P<v_1,d<Q,g\). Add only the tail edges specified below, with transitive closure. These are true width-four models: the four chains \(A,P,\text{tail}\), \(K,Q\), \(d,g\), \(Y\) cover them and \(\{P,Q,g,y_1\}\) is a true antichain. The original count \(D\) is for \(d\prec y_1\).
+
+| Points; \(n,s\) | Additional tail edges | \(t,r,w\) | Original \(N,D\) | Failure and degree scope |
+|---|---|---|---|---|
+| 29; \(15,4\) | \(g<v_3\) | \(4,2,2\) | \(1063932,424212\) | below \(2/5\); \(\nu(P),\nu(Q)=9,9\), maximum degree 19 |
+| 90; \(76,4\) | none | \(4,4,4\) | \(113125524,37708056\) | below \(1/3\); \(\nu(P),\nu(Q)=9,9\), maximum 80 |
+| 19; \(5,4\) | \(d<v_3\) | \(4,4,2\) | \(165804,64424\) | \(2N-5D=9488>0\); only \(g\) above nine, of degree 12 |
+| 34; \(5,19\) | \(d<v_3,\ Q<v_5\) | \(4,19,2\) | \(467394,155639\) | \(N-3D=477>0\); only \(g\) above nine, of degree 27 |
+
+The final row has the exact counts \(b=(35,15,5,1)\), saturating the interleaving ratios; these and all four complete original-word counts were independently reconstructed. The first two rows intentionally do not have global D9, nor do they belong to the single-exception ambient class. None is a counterexample to the conjecture; the thresholds concern this one fixed comparison.
+
+**Boundary of the seven displayed labels, without the extra degree hypotheses.** There is a true family in the same three-**chain** anchor model with \(\nu(P)=9\) throughout, in which *none of the pairs within* \(\{P,Q,d,g,y_1,y_2,y_3\}\) can provide a uniform positive margin from \(1/3,2/3\). For \(n\ge2\), start from the preceding generation with an \(n\)-chain \(A\), a three-chain \(K\) and an \(n^2\)-chain tail; put \(A<k_2,k_3\), but \(k_1\parallel A\); use \(g<v_{n+1}\) and no tail edge out of \(Q\). Then \(t=n^2,\ r=w=n\). In the induced word without \(P,Q,d,g,y_1\), there are \(n\) interleavings at \(\ell=2\) and one at \(\ell=3\). In the five-channel count \(L=n^3+n\), \(J=n(n+1)(3n^2+4-n)/6\), and \(N\sim9n^5\) is dominated by the \(\ell=2\) all-right channel.
+
+Write \(P_i=N(P\prec y_i)\) in this family. Direct substitution gives \(3P_2-2N=4J+32n^3+114n^2-130n+160>0\) and \(P_1=P_2/2\). The three \(P/y_i\) probabilities tend respectively to \(1/3,2/3,5/6\). On the dominant true orders \(P,Y\) precede each of \(d,Q,g\), and the fraction with \(Q\prec g\) tends to zero: for each true retained order its all-right numerator has \(O(n^3)\) choices (and only one \(Q\)-first order at a shared hole), hence \(O(n^4)/N\) globally. The other comparisons are genuine edges. This accounts for all seven-label pairs. By contrast the external actual comparison \(P\prec k_3\) tends to \(4/9\): in each dominant group the three real \(y_1\)-holes have equal weight and the corresponding early \(P\) counts are \(3,3,2\) of six. Thus this is a limitation of a particular fixed candidate set, not a no-balance example. Only the bound on \(P\) is imposed here; it is **not** a single degree exception at \(g\). No catalogue entry or grade changes in any of these extensions.
