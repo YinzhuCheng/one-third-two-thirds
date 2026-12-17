@@ -328,7 +328,7 @@ Names and directions are chosen by the full reference once, not by the actual la
 
 **Load-bearing finite test.** For actual true exterior cutoffs \(h=(0,b,u,v,w,s,r)\) include the conservative domains \(b\le5,u\le6,v\le4,w,s\le5,r\le6\), \(b\le\min(w,r),\,u\le\min(s,r)\) (all nonnegative). If \(v>0\), require only \(\min(w,s,r)=0\). Each actual exterior has such a vector; this does not identify all envelope vectors with native continuations. Enumerate the displayed integer inequalities, yielding exactly **1,988** early-\(v\) and **968** late-\(v\) vectors, **2,956** in all. Each price uses the same envelope, not one copy per original key.
 
-Exact seven-head ideal recurrence: take \(m=\max h\); states \((I,k)\) with true used head ideal \(I\) and the first \(k\) genuine exterior letters already placed. From \((\varnothing,0)\), append a missing head \(j\) iff all its true head predecessors are in \(I\) and \(k\le h_j\); read the next exterior letter iff \(k<m\) and every head with \(h_j\le k\) is in \(I\). End at \((H,m)\); any later actual exterior letters are forced to occur after the heads **conditional on this fixed exterior order**, not all declared true successors. Accumulate count \(Z\), and for each head transition to its second comparison endpoint add \(3w\) times the path count when the first endpoint is already present, propagating the score sum through all remaining shifts. Finally subtract \(Z\) times the sum of weights. This recurrence gives the exact raw signed score, not conditional probability; two distinct same-gap legal orders remain two distinct paths. Two independent forward/backward implementations reproduced both minima and the two domain counts. This remains the active structured-finite proof for A; the later [paper B replacement](#fixed-price-b-on-the-entire-weak-three-roof-domain-paper-seven-exact-w4-keys) removes B's dependence on that sign scan only.
+Exact seven-head ideal recurrence: take \(m=\max h\); states \((I,k)\) with true used head ideal \(I\) and the first \(k\) genuine exterior letters already placed. From \((\varnothing,0)\), append a missing head \(j\) iff all its true head predecessors are in \(I\) and \(k\le h_j\); read the next exterior letter iff \(k<m\) and every head with \(h_j\le k\) is in \(I\). End at \((H,m)\); any later actual exterior letters are forced to occur after the heads **conditional on this fixed exterior order**, not all declared true successors. Accumulate count \(Z\), and for each head transition to its second comparison endpoint add \(3w\) times the path count when the first endpoint is already present, propagating the score sum through all remaining shifts. Finally subtract \(Z\) times the sum of weights. This recurrence gives the exact raw signed score, not conditional probability; two distinct same-gap legal orders remain two distinct paths. Two independent forward/backward implementations reproduced both minima and the two domain counts. This was the shared structured-finite proof at intake; [B's paper replacement](#fixed-price-b-on-the-entire-weak-three-roof-domain-paper-seven-exact-w4-keys) and [the subsequent A proof](#weak-three-roof-a-paper) remove its use by the registered 17 W4 bindings.
 
 | price | minimizing real cutoff | true complete tail after the seven-head | \(Z\) | hit counts in price order | late-\(v\) minimum |
 |---|---|---|---:|---|---:|
@@ -359,7 +359,7 @@ Both tails are genuine complete width-four D9 models with a single real exterior
 |B|89/5|431|23|`01234765`|`[[11,1],[14,1]]`|
 |B|90/3|437|37|`01234657`|`[[10,1],[11,2]]`|
 
-Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. The 2,956 domain still bears the A proof; the later paper B route changes seven of these precise grades separately. There is no restoration of the older retired strong-gate 2,396.
+Compact outer JSON array＋LF, recursively numeric-sorted, typed / raw grouped / original-colex SHA-256: \(\mathtt{474451c4e13a86658083dd710b4b08588815dd16de72d5a91482456a6b5fbf68}\) / \(\mathtt{87274f0fe3306a86b3b8bf775418f75611935ccc433d91760233a484c79b0ce2}\) / \(\mathtt{c846029b7f9bd11abe35091d20cc4430c444cbc56e56fc2c2fdddb4ea92183be}\). Groups contain \([tag,[alias]]\) with the usual phase/cid/r/complete physical \(D\)/original reference array/mode (plus original colex for the last digest). Positive W4 source replay locates all 17 singleton obligations in the 328/449 remainder after the distinct ten-key weak-first paper receipt. No key from that receipt, the older high-17, or W5 is included. This is the historical proof and source intake; the subsequent B and A proofs retire the 2,956 scan for these precise registered bindings. There is no restoration of the older retired strong-gate 2,396.
 
 ## NEON-D9-1217-B：等长私有链不保证固定比较
 
@@ -558,8 +558,117 @@ Together these bound the \(j=1,2,3,4,5\) entries below by \(-267,-108,-21,-6,9\)
 
 For \(w=1\) and a possible late \(b\), only \(j=1\) occurs. For \(1\le s\le r\) its exact score is \(L_1=123-15r-12s^2\); beyond \(s=r\) the total \(F_1+L_1\) has extra slope \(39-189r\). At \(s=0\) the total is \(912+36r\), at \(s=1\) it is \(1059+183r\), and at \(s=5\) it is \(1404-930r+168r^2\) for \(r\le5\) (minimum \(126\) at \(r=3\)), or \(1725\) if \(r=6\). Concavity up to \(r\) and the final nonpositive slope bound all the retained \(s\). If no late \(b\) occurs, the former \(276\) bound applies. All debts in this argument are disjoint and charged only to the early part of the **same** original exterior order.
 
-The genuine complete suffix \((13,159,415,991,2015)\) attains \(126\) on the sole exterior chain: \(Z=1230\), hits in B order \(506,304,316,507\), and \(N(ba)=338\). Its 1,154 early-\(b\) restores give \(276\); its 76 late-\(b\) restores give \(-150\). Thus \(126\) is sharp for the mathematical weak gate, not an assertion about which exact physical printed \(M\) occurs on every original W4 reference. The lower bound now follows without the prior 2,956-cutoff **B** sign scan. The **A** price still relies on that shared envelope and its own signs.
+The genuine complete suffix \((13,159,415,991,2015)\) attains \(126\) on the sole exterior chain: \(Z=1230\), hits in B order \(506,304,316,507\), and \(N(ba)=338\). Its 1,154 early-\(b\) restores give \(276\); its 76 late-\(b\) restores give \(-150\). Thus \(126\) is sharp for the mathematical weak gate, not an assertion about which exact physical printed \(M\) occurs on every original W4 reference. The lower bound now follows without the prior 2,956-cutoff **B** sign scan. At the time of this B receipt, A still relied on that shared finite envelope; the later NEON-D section supplies A's full paper replacement.
 
 ### Exact transfer: the seven already finite B originals, not the ten A originals
 
 The complete source words, raw physical tails, and colex banks are the seven B rows in the [frozen full intake table](https://github.com/YinzhuCheng/one-third-two-thirds/blob/87b4bcd44faa8ee4c135efe815898d3c5ed13db1/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L315-L362): cid88/r3,r4,r6; cid89/r2,r3,r5; cid90/r3, all singleton W4 phase 0/mode 0. Each reference projects to 0123465 and has the same four actual legal inverses \(vu,Wv,RW,SR\) (different from its old original bank). The original full \(K_v\) preemption by a true mask \(\le2\) or \(\le7\) strictly before 19/23/37 proves the complete weak gate as before; it does not imply that \(b,u\) are both forced early. The positive prior F intake has all seven, independently disjoint from subsequent keys. Exact tagged / raw group / original-colex group SHA-256 for the B7 subset (recursively numeric sorted compact outer JSON array + one final LF): \(\mathtt{96ffcf3929f60c33130a75423c45804e3d64e90bba768a996275eac0513827c1}\) / \(\mathtt{5cfa7957b252a040f6c4f7336bb259e1628be7525859b2e9168a876b83d555b6}\) / \(\mathtt{101ddf8b14ab73afae22b60cff9bb3c29a665520e983f8bbd9a0361d7cb50e18}\). This is seven F→P migrations, no new accepted union key, no W5 effect and no declaration that the A-side shared kernel retired.
+
+<a id="weak-three-roof-a-paper"></a>
+
+## NEON-D9-1217-D：弱三屋顶 A 价的完整纸笔
+
+这里的真七头、实际截止及 A 价与上面的弱门相同；始终在原偏序的一条完整真实外词上按合法恢复数计分。以下是对氖猫猫发现的独立复核和本项目补证，不含原答卷或脚本。**Q2 全部 \(2,956\) 个 A 价截止包络坐标现在都有纸笔覆盖**：早 \(v\) 的 1,988，以及依次分流的 \(h_W=0\)（448）、\(h_W>0,h_S=0\)（420）、\(h_W,h_S>0,h_R=0\)（100）。这是一个数学覆盖分母，不是每个原键各做一次的判号。氖猫猫的早 \(v\) 路线经独审修正，本项目补足其余三面；已闭合的 B 价是另一支。
+
+### Q2a：早 \(v\)，锐下界 57
+
+写 \(w,s,r\) 为 \(W,S,R\) 的真截止，\(b_0=h_b\le\min(w,r)\)。若实际 \(u\) 晚出，\(v\prec u\) 恒命中，贡献至少 \(2\cdot32-1-21-17-7=18\) 每词。因此只需计 \(a,u,v\) 全在首孔的部分。令 \(B_{ij}\) 固定 \(b,W\) 的实际外孔 \(i,j\)（首孔记 0），再合计 \(S,R\) 的真双孔；\(i>0\) 时只用 \(i\le j\) 并保留同孔 \(b\prec W\)。同孔的第二种合法实名序从不抹去。
+
+设 \(m=\min(s,r)\)。两者皆早时直接恢复给
+\[
+B_{00}=972+90r+114s+204m
++291\!\left(\binom m2+(s-r)_+r\right)
+-87\!\left(\binom m2+(r-s)_+s\right).
+\]
+其中 \(r>s\) 的差 \(B_{00}-972=90r+s(216+189s-87r)\)：\(s\ge2\) 时括号至少 \(72\)，\(s=1\) 给 \(405+3r\)，\(s=0\) 给 \(90r\)；另一半直接用同孔加 \(204m\) 及非负配对。这里不使用旧的 \(r>s\) 放宽。
+
+为复核其余块，令 \(k,\ell\) 是 \(S,R\) 的真孔，固定正的 \(j\)。若 \(i>0\) 且 \(k,\ell>0\)，先把 \(b\) 放在该孔其余字之前，每个实际屋顶序给 \(-54+102[S\prec W]+42[R\prec S]\)；\(k=i\) 尚有 \(S\prec b\) 的合法序，另给 \(48(1+[\ell=j])\)；\(k=0\) 给 \(24(1+[\ell=j])\)。若 \(i=0,k,\ell>0\)，系数改为 \((-231,408,168)\)；\(k=\ell=0\) 给 \(312\)，\(k=0<\ell\) 给 \(99(1+[\ell=j])\)，而 \(\ell=0<k\) 按 \(k<j,=j,>j\) 给 \(330,99,-231\)。
+
+这套计数可用四个列公式核查。把正孔系数写作 \(c,A_1,B_1\)，取 \(s=5\) 时，固定 \(R\) 列 \(\ell<j,\ell=j,j<\ell\le5,\ell=6\) 的正 \(S\) 孔和依次为
+\[
+7c+A_1(j+1)+B_1(7-\ell),\ \
+14c+A_1(2j+1)+B_1(13-2j),\ \
+7c+A_1j+B_1(6-\ell),\ \
+6c+A_1j.
+\]
+晚 \(b\) 再加 \(72(1+[\ell=j])\)，早 \(b\) 再加 \(99(1+[\ell=j])\)。\(S\) 前缀增量在 \(j\) 前后由正转负，故较大的 \(j\) 取 \(s=0/5\) 两端即可：晚 \(b,j\ge3\) 列正，\(j=2\) 的 \(276\) 支付 \(-18,-60,-48\)；早 \(b,j=3\) 的 \(609\) 支付 \(-126,-63\)，\(j=4,5\) 列正。晚 \(b\) 的 \(B_{11}+B_{12}\) 在 \(s\ge2\) 时前两列至少 \(648\)，后四列只欠 \(-54,-138,-222,-198\)（共 \(612\)）；\(s\le1\) 无此债，单列 \(\ell=1\) 也至少 \(72\)。
+
+剩下三个合块 \(B_{00}+B_{01}\)、\(B_{00}+B_{01}+B_{02}\)、\(B_{00}+B_{01}+B_{11}\) 的 \(\ell\ge3\) 列分别是
+\[
+48-318(s-1)+546(s-\ell)_++228[\ell\le s],\
+-48-549(s-2)+714(s-\ell)_++165[\ell\le s],\
+114-372(s-1)+588(s-\ell)_++216[\ell\le s].
+\]
+公式分别从 \(s=1,2,1\) 起；先前短行保留实际早孔。后列对 \(\ell\) 非增，除 \(r=0,1\) 的直接列外只需 \(r=2,6\)，而前 \(\ell=0,1,2\) 三列的分别下界是 \((1029,288,-42),(1077,387,387),(1029,336,-42)\)。在 \(r=6\) 时，按增加的 \(S\) 行 \(k=0,1,\ldots\) 三个行增量序列为
+\[
+(2517,54,546k-2406\ (k\ge2)),\quad
+(3522,1968,-807,714k-4317\ (k\ge3)),\quad
+(2685,468,588k-2796\ (k\ge2)).
+\]
+前缀最低分别 \(267,300,57\)。\(w=0\) 只需 \(B_{00}\)；\(w=1\) 无晚 \(b\) 用第一合块，有晚 \(b\) 用第三；\(w\ge2\) 用第二合块，若有晚 \(b\)，再由独立的 \(B_{11}+B_{12}\) 及上述较大 \(j\) 的支付计入。这些属于同一外词的原权块，不重复调用晚 \(u\) 的正分。故早 \(v\) 全域 \(A\ge57\)。真实末尾 \((13,159,415,927,1983,4031)\) 为唯一外链，在已列 \(Z=1668\) 及命中 \(616,702,407,441,609\) 处取等；计数是锐例，不是逐坐标判号依赖。
+
+### Q2b：晚 \(v\)、\(h_W=0\)
+
+若 \(u\) 实晚，固定删 \(v\) 的底词：把 \(v\) 插在 \(a\) 之后、\(W\) 之前，或 \(W\) 之后、\(u\) 之前，各有一个真实供体，分别至少 \(18,81\)。它们不相交。若 \(u\) 的实际外孔 \(p_u>h_v\)，不存在 \(u\prec v\) 的坏恢复；否则它们至多 \(h_v-p_u+1+2\le6\) 个，各亏至多 \(15\)。同底词余至少 \(99-6\cdot15=9\)。
+
+若 \(u\) 实早，固定实际晚 \(v\) 孔 \(m\)。按 \(S,R\) 的实际外孔 \((k,\ell)=(0,0),(0,+),(+,0)\)，或两者皆正时 \(k<\ell,k=\ell,k>\ell\)，未计 \(v\) 的同孔分裂前，A 的格贡献依次为 \(456,78,54,-72,-39,33\)。遇 \(m=k\) 或 \(m=\ell\) 添一份，三枚同孔恰三份。设这些裸格之和为 \(F_0\)。实际修正在 \(m\le\min(s,r),\ r<m\le s,\ s<m\le r\)、其余四段分别为
+\[
+93+33s-72r,\qquad54+33r,\qquad78-72s,\qquad0.
+\]
+每个实际晚 \(v\) 层 \(F_m\ge-36\)：\(r\le s\) 时裸和至少 \(456\)，修正至少 \(-102\)；\(r\ge s,m\le s\) 可向 \(r=6\) 放低至 \(-36+(s-3)(105s-414)/2\ge-36\)（整数 \(s\)）；\(s<m\le r\) 只需 \(s\le3\)，\(s=2,3\) 下界为 \(273,66\)；\(m>r\) 的剩余无额外负项，裸和最低 \(174\) 或直接正。早 \(v\) 的同外词早 \(u\) 储备 \(B_{00}\ge972\)，只支付这至多四层一次，余至少 \(828\)。它与实晚 \(u\) 的底词供体分开。这个子域在弱门下不需要新的有限判号。
+
+
+### Q2c：晚 \(v\)，\(h_S=0<h_W\)
+
+此面 \(u,S\) 真早。记 \(V=h_v\)，\(r=h_R\)，晚 \(W\) 真孔为 \(i\)。置 \(p=\min(V,i),q=(V-i+1)_+,d=\min(V,r,i),e=(\min(V,r)-i+1)_+\)。对同一外词，\(b,W\) 早的真储备和固定晚 \(W\)、早 \(b\) 的分数分别为
+\[
+\begin{split}
+O&=972+90r+456V+78(Vr+\min(V,r)),\\
+E_i&=312-117p+324q+(99-102p+150q)(r+[i\le r])-102d+150e .
+\end{split}
+\]
+再固定 \(b\) 的真晚孔 \(j\le i\)（若真实 \(b/W\) 同孔，只保符合前驱的序），各孔在同一 \(b,W\) 骨架恢复 \(v\) 的总分
+\[
+L_{ji}=(r-j+1+[i\le r])(K-24[j\le V])-24(d-j+1)_++39e,\quad K=24-24p+39q .
+\]
+这是 \(v\) 早时每个真 \(b,W,R\) 架的 24，加上 \(v\) 晚且在 \(W\) 前/后的 \(-24/39\)；同孔额外贡献保留在 \(d,e\) 项。固定 \(i,j\) 若没有真晚 \(b\) 孔，就没有这组。令 \(\beta=99-102p+150q\)，于是 \(E_i\ge e_i=312-219p+324q+\beta r+\min(0,\beta)\)。若 \(K\ge48\)，每个真实 \(L_{ji}\ge0\)（\(r-j+1\) 足以支付 \(d-j+1\) 的负部）；否则为取下界可舍正部并把**非正**行延到 \(j=i\)，得到
+\[
+\ell_i=(r+1)\sum_{j=1}^i\min(0,K-24[j\le V])-12p(p+1).
+\]
+在 \(K\ge48\) 时取 \(\ell_i=0\)。\(g_i=e_i+\ell_i\) 随 \(i\) 不增：\(p\) 不降、\(q\) 不升，\(K\) 随之下降，新增扣项非正。因此下界 \(O+\sum_{i\le w}g_i\) 对 \(w\) 离散凹，只需 \(w=1,5\)；对 \(r\) 除正系数的 \(\min(V,r)\) 外为仿射，只需 \(r=0,6\)。依 \(V=1,2,3,4\)，首项依次为 \(393+147r,741+297r,1065+447r,1389+597r\)，前五和依次为 \(561+39r,-492-423r,-702-504r,-42-117r\)。代端点得统一下界 \(486\)。真外尾 \((103)\)、截止 \((0,0,0,1,1,0,0)\) 给 \(Z=207\) 及五事件命中 \(77,45,86,121,93\)，原分 \(1947\) 仅为独立校准。
+
+### Q2d：晚 \(v\)，\(h_R=0<h_W,h_S\)
+
+此面 \(b,u,R\) 真早。记 \(V=h_v,s=h_S\)，按 \(W\) 的真孔 \(j\) 分组。第一组
+\[
+T_0=972+114s+456V+54(Vs+\min(V,s)).
+\]
+其中 \(v,S\) 同正孔贡献两序 \(108\)，异孔 \(54\)。晚 \(W\) 固定实际 \(j\ge1\)，令 \(\beta=V+[j\le V],\ \alpha=s+[j\le s],\ x=\min(j,V),\ y=\min(j,s),\ m=\min(\alpha,\beta)\)。真 \(v\) 早、\(v\) 晚且 \(S\) 早、两者皆晚分别给
+\[
+\begin{split}
+&312-231\alpha+561y,\qquad -117\beta+441(\beta-x),\\
+&-168(\alpha\beta+m)+189\big(\alpha(\beta-x)+(m-x)_+\big)
++153\big(\beta y+\min(y,\beta)\big).
+\end{split}
+\]
+最后两个最小项是实际同孔的额外实名序。其和 \(T_j\) 随 \(s<j\) 的增量至少 \(240\)，随 \(s\ge j\) 增量负；所以在 \(s=1,5\) 取下界。\(s=1\) 时 \(j=1\) 得 \(117+519V\)，其余为 \(627+498\beta-630x\ge99\)。\(s=5\) 时 \(j\le V\) 为 \(471V-603+(153V-897)j\)，\(j>V\) 为 \(-1074-1140V+(561+153V)j\)，故四个 \(V\) 的总负部至多 \(1734,1848,984,0\)。对 \(V\ge2,s\ge2\)，\(T_0\) 分别至少 \(2436,3000,3564\)；对 \(V=1,s\le4\) 用同样的 \(s=1,4\) 端点，负部至多 \(885\)，储备至少 \(1650\)；对 \(V=1,s=5\)，为 \(2322-1734=588\)。只在同一外词内支付合法的 \(W\) 层，不宣称逐晚层正。
+
+真尾 \((71,207,463,991,2015)\) 取到 \(588\)，真宽四、度9、唯一外链，截止 \((0,0,0,1,3,5,0)\)。\(Z=802\)，五事件命中 \(275,200,230,297,642\)，按 \(W\) 的四个实际孔原分为 \(2322,-876,-786,-72\)，恰 \(588\)；没有循环借款。四面合计纸笔锐界仍为 \(57\)，由早 \(v\) 真例实现。
+
+### Q3：只排除四个指定方向的共同非负价
+
+三组真宽四 D9 模型共享头 \((0,0,1,1,3,5,7)\)，下表附完整外链掩码。\(Z\) 是原扩张数，五列为原事件命中（并非等权条件词统计）。
+
+| 真外链掩码 | \(Z\) | \(ub\) | \(vu\) | \(Wv\) | \(SW\) | \(RS\) |
+|---|---:|---:|---:|---:|---:|---:|
+|15,143,415,927,1951,4031|2379|806|1020|471|678|1013|
+|71,199,463,975,1999|1296|453|266|358|625|1053|
+|19,151,407,919,1951,4031|3332|684|745|2495|333|1446|
+
+按 \(\delta=3N-Z\)，前三行的原整数差向量取正权 \(4,5,1\) ，则前四列合成 \((-809,-863,-821,-818)\)。所以没有仅用这四个固定方向的非零非负系数，在这三模型上都给非负分。正权组合只是线性不可行性证书，不是一个新偏序；未对其他方向或五项 A 价作此断言（各模型的 \(RS\) 差为 \(660,1863,1006\)）。**Q3 反控本身零原键、零覆盖变化。**
+
+### 精确接合：十个既有 W4 A 项
+
+原 085 \(\mathtt{v\_first}\) phase 0/mode 0，十个正面有限单别名：cid88/r1,r2,r5；cid89/r1,r4；cid90/r1,r2；cid252/r1,r2,r3。完整原字与 colex 见[原接收表](https://github.com/YinzhuCheng/one-third-two-thirds/blob/87b4bcd44faa8ee4c135efe815898d3c5ed13db1/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L340-L353)。它们都投影 \(\mathtt{0123456}\)，物理 \(21,32,43,54,65\) 的实际全原字逆向合法，固定替价并非旧银行。仍保留完整 \(K_v\) 抢先门：缺 \(a\) 或同时缺 \(v,W,S,R\) 的极小真外点，其完整前驱全在头内且支持分别至多 2 或 7；它会严格抢先实际印出的 19/23/37。故与外词分流假设吻合，不加强为早 \(b,u\)。cid252 的两枚真实外点 D23 和 D37 都保留；r3 的另列只在原参考字中换位，不改变物理规范和原权。
+
+递归数值序 compact outer JSON array＋末 LF，typed／raw group／完整原 colex SHA-256：\(\mathtt{80c5b93759bc186bbfed0d6307b07f3f65e89ccef7c532fbcdbdede0eb27fb58}\)／\(\mathtt{c1cf9e7d595413497d74ed0d21c94b585768323bcfd7145469448c67ce8a0cb1}\)／\(\mathtt{16a5ff1fb19c7cdd1f7f56402f2a87ca17e9706cf2ac9290fd533b97e6f871fc}\)。正面在册 F 及后续互斥路径复核见[入账前冻结 W4](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0729f0f35357888861e378ad20eb485ca85c8da8/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1538-L1564)。本次只十 F→P；此前 B 七已迁。原弱门 17 个**已登记 W4 绑定**的共同 2,956 截止核现在全不承重，只退一个共享核、不乘以17，不删历史内容，不动宽五、接受并集或另一个强门 2,396 核。
