@@ -1118,3 +1118,64 @@ In the first Q2 model, \(N(v\prec F)=1728>2Z/3\) and \(N(F\prec C)=710<Z/3\). In
 The \(g=63\) model misses all five \(s\)-pairs: \(N(s\prec u),N(s\prec v),N(s\prec F),N(s\prec C),N(s\prec G)=(12818,32384,35980,41070,48187)\). It also has \(N(F\prec C)=32933>2Z/3\), so adding \(FC\) alone does not rescue this model. The counts \(N(v\prec F)=24263\) and \(N(v\prec C)=31801\) both give balanced pairs. This is a true width-four D9 boundary, not a counterexample to Q3's expanded bank, which remains open.
 
 For exact reproduction, assign weight \(1\) to the empty ideal. Add each truly available point to an ideal and copy its number of prefixes to the larger ideal; for a hit count also copy the running hit count and add the number of prefixes on a transition placing the second endpoint when the first has already appeared. Measure incomparability from the full masks, and width by the largest real antichain. Two independent direct ideal recursions reproduced the listed counts. No new grade, and no external attachment is part of the proof.
+
+### NEON-D9-1217-AI: three-label original-law restores and a finite same-successor-side envelope
+
+**Three incomparable labels in a fixed actual bottom word.** Delete the three labels; let \(J_i\) be their truly legal hole sets in the same remaining word. For a placement in one distinct hole per label there is one true order; a shared double hole gives two, a triple hole gives six. Thus
+\[
+ Z=\prod_i|J_i|+\sum_{\{i,j,k\}=\{1,2,3\},\,i<j}|J_i\cap J_j|\,|J_k|
+     +2|J_1\cap J_2\cap J_3|.
+\]
+Put \(\operatorname{lt}(A,B)=\#\{(a,b)\in A\times B:a<b\}\), and
+\(D_2(A,B)=3\operatorname{lt}(A,B)+2|A\cap B|-|A||B|\). For the fixed real bottom word, with \(k\ne i,j\),
+\[
+ \delta_w(i,j)=|J_k|\,D_2(J_i,J_j)
+ +D_2(J_i\cap J_k,J_j)+D_2(J_i,J_j\cap J_k).
+\]
+The first term retains the real two-label order; the last two account for increasing multiplicity when the third label shares a hole with an endpoint. At a triple tie each term contributes \(1\): three of the six orders hit the comparison, so the centered total really is \(3\). Sum over true bottom words with their actual restores, not normalized equally.
+
+#### The audited \(g=63,\ X_v=\varnothing\) finite section
+
+Use the same complete physical seven-head \((a,b,u,v,F,C,G)\) with masks \((0,0,1,1,5,7,63)\), and the true exterior minimum \(s\) with complete \(D(s)=\{a,b\}\). Every ordinary exterior point waits for \(a\) and at least one of \(u,v\). Here \(X_v=U(v)\setminus U(F)=\varnothing\); hence every ordinary exterior point waits for \(u\), since \(F\) itself does. Use full D9. Write \(B=\delta(ba),U=\delta(ub),V=\delta(vu)\), where \(\delta(ij)=3N(i\prec j)-Z\). The three fixed prices verified in this domain are
+\[
+\begin{aligned}
+ 10\delta(v,F)+B+\delta(s,u)+3\delta(F,s)&\ge0,\\
+ 60\delta(v,F)+5B+6\delta(s,u)+18\delta(F,s)&\ge Z,\\
+ 10\delta(v,F)+2B+U+4\delta(s,F)+16\delta(v,s)&\ge0.
+\end{aligned}
+\]
+These are true restore inequalities on a fixed remaining **actual** word, then summed with its exact multiplicity. Here is an exact reconstructible lower envelope; no claim that every parameter is attained by a full true poset is needed.
+
+Delete \(v,F\), retaining every other real label. Classify retained words by five consecutive regions \(R_0,\ldots,R_4\): before \(a\), strictly between \(a,u\), after \(u\) before the first true \(F\)-successor, from that successor until just before the first true \(v\)-successor, and at/after that \(v\)-successor. Last admissible holes are **before** the corresponding successor; \(G\) is a true successor of both. The first position of nonempty \(R_3\) is a true \(F\)-private ordinary point, not \(b,s,C,G\). Let \(k\) be the ordinary number in \(R_3\), \(g_2\) that in \(R_2\); \(k+g_2\le4\), since \(v\) already misses \(b,u,F,C,s\). Enumerate \(k=0,\ldots,4,\ g_2=0,\ldots,4-k\), and region indices of \(b,s,C\) in \(0,\ldots,4\) with \(s\ge\max(1,b)\), \(C\ge\max(2,b)\) (here comparisons of these indices are only about regions). Forbid any region-3 index when \(k=0\). Define
+\[
+ A=1+[b=1]+[s=1],\quad
+ M=1+[b=2]+[s=2]+[C=2]+g_2,\quad
+ D=k+[b=3]+[s=3]+[C=3].
+\]
+For \(s\) in region 1,2,3, enumerate local offset from \(1+[b\text{ in the same region}]\) through \(A-1,M-1,D-1\), respectively; its rank from \(a\) is that offset plus \(0,A,A+M\). In region 3 the offset 0 is reserved for the required true private first outside point. If \(s\) is in region 4, its effect is represented by \(A+M+D\), since all restored \(v,F\) are already earlier. Within a region the relative placement of \(b,C\) affects no tracked hit here.
+
+Normalize the first \(v\)-hole to 0. Restore \(v\) at \(i=0,\ldots,A+M+D-1\), \(F\) at \(j=A,\ldots,A+M-1\); each pair has multiplicity \(1+[i=j]\), one of the two orders hitting \(v\prec F\) when tied. An inserted point precedes a retained point exactly when its hole index is strictly below that retained rank. The comparisons of \(b,a,u,s\) are read from the regions. The two direct checks are \(Z=M(A+M+D+1)\) and \(\delta(v,F)=M(2A-D+(M+1)/2)\). The finite loop gives **810** parameter entries; for the three displayed left sides, subtract \(Z\) in the middle one and all three integer minima are zero. An independent direct joint-hole evaluation gives the same count and zeros; these 810 checks still bear this restricted result.
+
+**Consequences, not closure.** On the nonpositive original comparison branches with \(B,U,V<0\) and all five \(s\)-comparisons unbalanced, \(s\prec u\) must be low: \(D(u)\subset D(s)\), \(U(s)\subseteq U(u)\), so exchanging \(s\prec u\) injects into \(u\prec s\), forbidding the high side. The AC two-hole identity with \(U(v)\subseteq U(F)\) gives \(2N(v\prec F)-Z\le N(v\prec u)\), equivalently \(2\delta(F,v)+V\ge0\), hence the strict upper end of \(v\prec F\). For \(s\prec F\) high, \(\delta(F,s)<0\) and the first price gives \(v\prec F\) strictly above \(1/3\) (four combinations of the \(s\)-vs-\(v,C\) signs). For \(s\prec F\) low and \(s\prec v\) high, the third price gives that lower end (two combinations). The low/low remaining cases are not all closed. In the remaining branch with \(s\prec v\) low and \(s\prec C\) high, true transitivity of the word order gives \(N(v\prec C)\ge N(v\prec s)+N(s\prec C)-Z\), or \(\delta(v,C)+\delta(s,v)+\delta(C,s)\ge0\). This proves \(\delta(v,C)>0\), but does not rule out its high side. This last implication does not itself need the \(sF\) sign.
+
+In the \(X_v=\varnothing,g=63\) branch the correct deletion-of-\(b\) identity is
+\[
+ 2B+U=-3\,\#\{\rho\in\mathcal L(P\setminus b):v\prec_\rho u,\ v\prec_\rho s\}.
+\]
+Indeed \(a\) is first in each true bottom word. If \(K\) is the number of legal \(b\) holes and \(r=f_\rho(u)\), this group's score is \(3(2-\min(K,r))\). The first \(b\)-successor before \(u\), if any, must be \(s\); before either \(s,u\) only \(v\) can follow \(a\). This gives the stated indicator, not an unrestricted \(v\prec u\) count. The fourteen-point AF calibration above has 2062 actual indicated bottom words, giving \(-6186\), not \(-8472\).
+
+#### Two true boundaries with private successors of \(v\)
+
+| Model | Complete predecessor masks | \(Z\) | \((B,U,V)\) | \(X_v\) actual labels |
+|---|---|---:|---|---|
+| W1 | \((0,0,1,1,5,7,47,3,143,15,7,1423,3999,8191,3583)\) | 166029 | \((-15741,-6063,-2649)\) | \(6,8,9,11\) |
+| W2 | \((0,0,1,1,5,7,63,3,143,15,7,1167,927,8127,415,22463)\) | 1784490 | \((-191049,-17466,-26682)\) | \(8,9,11\) |
+
+Both are true width five D9. The hits in order \(su,sv,sF,sC,sG;vF,vC,FC\) are respectively
+\[
+\begin{aligned}
+ &(28944,54398,122124,110809,154724;\ 139904,134406,66930),\\
+ &(315318,593979,1192848,1342554,1750677;\ 1420527,1521750,1096635).
+\end{aligned}
+\]
+All five \(s\)-directions are unbalanced, and \(vF,vC\) are both high; \(FC\) is truly balanced. In W1 the physical \(G=\mathrm{raw}\,6\) is itself private to \(v\) and must not be omitted from \(X_v\). These countercontrols exclude just the indicated fixed pairs outside the \(X_v=\varnothing\) domain, not the full remaining AF/AI question. No speculative LP, external attachment or broader certification is used; no original-key classification changes.
