@@ -1952,3 +1952,50 @@ The weak cone \(Mw\ge0,\ w\ge0\) has eight primitive rays. Intersect triples of 
 The minima of the exact integer dot products with the 3,276 seven-head vectors are all zero; with the 3,548 eight-head vectors they are \(20816808,0,23304,0,78610812,0,0,0\). These tests carry the weak-cone claim. All rays have positive coordinates; for \(Mw>0\), subtracting a sufficiently small multiple of \(w^*=(15,13,10,12)\) stays in the weak cone. Adding back its strictly positive score proves the stated strict result.
 
 Normalizing each ray by its sum gives strict containing intervals for the four coordinate proportions: \((295,311),(254,265),(198,209),(227,245)\) in units of \(1/1000\). At total integer weight at most 50, intersecting these intervals with the integer lattice and the sum leaves \((12,10,8,9)\) and \((15,13,10,12)\). The former fails rows five and six (\(-15,-144\)), and the latter gives \(21,30,39,96,297,432\) on the six chains. Hence 50 is the unique minimal total weight in this cone, attained by \(15:13:10:12\). The first and last chains also certify the two replacement lower bounds as sharp. No current source key or proof-grade transfer is claimed.
+
+## Two genuine exterior minima: two finite positive subdomains
+
+As a distinct mechanism following the different releases above, keep the two true seven-point ideals in the same order \((a,b,u,v,C,F,G)\):
+\[
+H_A=(0,0,1,1,3,7,5),\qquad H_B=(0,0,1,1,7,5,15).
+\]
+Assume actual D9 and that every ordinary outsider is above \(a,b,u\). The induced exterior has exactly two actual minimal points \(p,q\); their complete predecessor sets are respectively \(\{a,b,u\}\cup P\), \(\{a,b,u,v\}\cup J\) with \(P,J\subseteq\{C,F,G\}\). For \(H_B\) one must have \(G\notin P\), since \(v<G\). Write \((U,V,T,Y,W)=(\delta(ub),\delta(vu),\delta(Cv),\delta(FC),\delta(GF))\). The real exterior cutoffs of \(a,b,u\) are zero; caps on \((C,F,G)\) are \((5,6,5)\) for \(H_A\), \((6,5,7)\) for \(H_B\), with \(v\)-caps 4,5 respectively. No proof here uses a width bound or strict minority; neither verified subdomain is a formal source entry.
+
+### If all other exterior points actually wait for both minima
+
+Fix the same actual order \(\tau\) of the other ordinary points. Only the two literal openings \(p,q,\tau\) and \(q,p,\tau\) occur in this group. Select \(7U+35V+3T+5Y+3W\) if \(J=\varnothing\); otherwise select \(13U+8T+3Y+3W\). Sum this same price on the two sets of **actual original** words; do not average their conditional scores. For a supported roof \(i\in P\cup J\), the real deadline in each opening is 0 or 1 (index of its first supporting point); for an unsupported roof it is \(2+r_i\) in either opening, with \(0\le r_i\le c_i-2\), \(c_i\) its cap. The actual \(v\)-cutoffs in the two openings are 1 and 0.
+
+With the longest unsupported roof varied past the other unsupported roofs, all additional legal holes are after every other head deadline, so the total is affine along the closed range from their highest \(r_i\) to the cap \(c_i-2\) (start at zero if none). It suffices to retain endpoints, deduplicating ties. These are the independently checked finite input counts and bounds:
+
+| \(J\) | \(H_A\) endpoints | \(H_A\) minimum | \(H_B\) endpoints | \(H_B\) minimum |
+|---|---:|---:|---:|---:|
+| \(\varnothing\) |95|36|98|131|
+| \(C\) |32|297|26|624|
+| \(F\) |30|405|32|1287|
+| \(CF\) |12|1101|8|1074|
+| \(G\) |32|2439|16|735|
+| \(CG\) |12|2058|6|**630**|
+| \(FG\) |12|2007|6|714|
+| \(CFG\) |8|1845|4|627|
+
+The 429 remaining sign endpoints carry the conclusion (overall minimum 36); the 784 uncut parameters are a separate cross-check. In the \(H_B, J=\{C,G\}\) line the complete continuation \((55,95)\) gives \(N=209,N(ba)=51\) and centers \((64,-2,-71,112,10)\); hence 630, not the initial tabulation's 1550. The sufficient condition here is the **real common dependency** \(p,q<z\) for every other exterior \(z\), not merely a count of points incomparable with either.
+
+### If \(J\ne\varnothing\) and \(C\notin J\), without common dependency
+
+Use the one fixed price \(4U+2T+Y+W\). Fix the actual remaining exterior word \(\tau\), deleting \(p,q\). If \(\tau\) is empty or its first point waits for both, use the two literal openings above. Otherwise its first point waits for exactly one, call it \(a_0\) (either \(p\) or \(q\)); the other \(a_1\) can be delayed over an initial part of \(\tau\) of length \(l\). The legal exterior restores are the reversal \((a_1,a_0,\tau)\) once, and for each \(0\le j\le l\), \(a_0\) followed by \(\tau\) with \(a_1\) inserted after exactly \(j\) of its points. These are fixed real once-only exterior restores. The relevant degree bound is \(l\le5+|J|\) when delaying \(q\), and \(l\le4+|P|\) when delaying \(p\). Let \(P_0,P_1\) be the roof supports of \(a_0,a_1\); \(r_i\) is the true first-successor cutoff in \(\tau\). If \(i\in P_0\), its roof deadline is zero in the \(a_0\)-first restorations. Otherwise allow \(0\le r_i\le\min(l,c_i-1)\) for \(i\in P_1\setminus P_0\), and \(0\le r_i\le c_i-2\) when neither supports it. The respective real deadlines are
+\[
+0,\qquad 1+\min(j,r_i),\qquad 1+r_i+[j\le r_i].
+\]
+The reverse opening uses the same earlier rules for both-first (0/1 if supported, \(2+r_i\) otherwise).
+
+Crucially, when delaying \(q\) also retain \(r_v\), the actual first \(v\)-successor cutoff in \(\tau\), in \([0,\min(l,c_v-1)]\). The actual \(v\)-deadline is \(1+\min(j,r_v)\); it is zero when \(q\) goes first. In the reverse opening it is 1 or 0 according as the first point is \(p\) or \(q\). For \(H_B\), check \(h_v\le h_G\) on **each** restored cutoff. Forcing \(r_v=0\) would incorrectly fix the deadline of \(v\) at 1 when \(q\) is delayed. For example on the genuine width-four \(H_A+(23,47,151)\), \(N=1600,N(ba)=520\); the three actual restores \(p,q,\tau;\ q,p,\tau;\ p,\tau,q\) give \((N_E,\text{score})=(485,323),(324,123),(791,821)\). The last has \((h_v,h_C,h_F,h_G)=(2,0,2,3)\); the incorrect cutoff 1 would give score 381 instead of 821.
+
+The fixed-price verification uses the following reproducible integer procedure for both subdomains. For every legal \(P,J\), generate the two-openings envelopes above and, in the second subdomain, the two possible delay directions with \(1\le l\le\) the respective cap and the indicated \(r_i,r_v\) ranges. If any \(H_B\) recovery violates \(h_v\le h_G\), discard that envelope input. For each recovery use the actual head masks in state \((I,j)\) (chosen true head ideal and used exterior positions). A head is appended only when its predecessors are in \(I\) and \(j\le h_i\); advance the exterior only when all still-missing heads satisfy \(h_i>j\). When appending the second endpoint of a scored pair with the first present, add that successor state's total completion count to the hit. With all head points placed there is exactly one remaining forced exterior order. Distinct actual same-hole sequences are included. Apply the selected fixed price and sum all listed recoveries as raw original integers. In particular, no averaging over unequally weighted exterior restores or selecting a price per restore is used. Verified input counts and minima after retaining \(r_v\) are:
+
+| \(J\) | \(H_A\) inputs | \(H_A\) minimum | \(H_B\) inputs | \(H_B\) minimum |
+|---|---:|---:|---:|---:|
+| \(F\) |3721|190|3876|466|
+| \(G\) |4197|754|2769|293|
+| \(FG\) |4266|601|3661|270|
+
+The total 22,490 replaces the incomplete 8,762-input envelope, whose fixed \(r_v=0\) missed genuine restorations. The minimum is 190, and the integer checks still carry the result. No conclusion is claimed for the remaining \(J\) branches under arbitrary competition, and these two proofs make no change to directory totals or grades.
