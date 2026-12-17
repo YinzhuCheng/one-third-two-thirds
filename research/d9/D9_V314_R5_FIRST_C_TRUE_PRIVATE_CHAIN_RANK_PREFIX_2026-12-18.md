@@ -1,6 +1,6 @@
 # V314 321/r5 and 322/r5: real first c, private chain, and positive Z-rank prefixes
 
-**Scope and current status.** This file preserves the independently reconstructed structured-finite predecessor route for the first-\(c\) part of two already finite V314 routes. The final section now gives a **paper** replacement of its 1,152 checks on this branch only. It keeps the original fixed price. It does not upgrade any native key and is not a claim about other first exterior gates.
+**Scope and current status.** This file preserves the independently reconstructed structured-finite predecessor route for the first-\(c\) part of two already finite V314 routes. The next-to-last section gives a **paper** replacement of the first-c branch's 1,152 checks; the final section records the other true gates and the complete paper mathematics. Catalogue transfer awaits exact live anti-join. It keeps the original fixed price. It does not upgrade any native key and is not a claim about other first exterior gates.
 
 Take a true nine-label ideal of the complete poset, in physical order \((a,b,u,v,c,R,S,T,Z)\), with complete zero-based predecessor masks
 \[
@@ -129,3 +129,68 @@ The M47 head with full exterior masks \((95,607,1919,3967,8063)\) is true width 
 For both heads append true masks \((19,607,1919,3967,8063,959,17343,50111,115647)\) and fix the actual exterior order \(9,10,\ldots,17\). The resulting true width-four models each have only \(S\) of degree ten. The last four exterior labels form an actual chain; they wait for all head labels except \(S\), and occur here after the true cutoff of \(S\). The actual \(h_S\) remains 1, not 5. At rank 2 both have comparison counts \((N,N(Rc),N(ZS),N(TZ))=(2919,488,0,1627)\), giving \(J_2=-450\); the complete rank totals are \((1935,-513,-450)\) and \((1671,-459,-450)\). Thus this is a countercontrol to **individual-rank** positivity if only actual degree ten is assumed. Neither complete model is strict \(b\)-minority: their original counts \((N,N(ba))\) are \((363489,134274)\) and \((344673,126350)\).
 
 If instead \(S\) is uniquely allowed degree ten **and \(h_S=5\) on the held actual exterior word**, the \(s=5\) row proves each actual rank positive, using the same early/late inequalities. Appending \((19,543,1855,3903,7999)\) gives an actual \(h_S=5\) example with \(J_2=7740\) for both heads. The distinction is the real first successor position of \(S\), not the unspent total of incomparable labels. Independent exact-head and original-extension reconstructions corroborate both boundaries, but are not used for the paper positivity proof.
+
+## Complete original-reference paper proof: true \(R,S,T\) first gates and the empty word
+
+**Mathematical whole-reference closure; the native grade transfer awaits an active-key anti-join.** Combine this section with the immediately preceding paper proof on the first-\(c\) branch. The two original references are exactly \(M=39\), cid321/r5, ord1109, V314 bind **106**, and \(M=47\), cid322/r5, ord1116, bind **110**. Both are phase 0/mode 0 in the original `two_chain` catalogue, each a single alias `012345687`, with colex `[[8,1],[17,1],[18,2]]` and `[[8,1],[16,1],[17,2]]`, respectively. The original positive-support route was admitted under [the V314 two-chain source](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b778e692b9606d2ce5201e7021edbd20b77504d1/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L9-L18). Its 84/66 actual-cutoff flags are whole-obligation counts, split \(32/40/12\) and \(30/24/12\) for the 19, respective \(M\), and 77 anchors. They are not summed with any flow or prefix-check denominator. This section does not update either width's acceptance tally.
+
+Keep the true private chain \(P\setminus\uparrow a=\{b<c\}\), true nine-name ideal with complete masks \((0,0,1,1,2,7,13,15,M)\), true \(K_c=P\setminus U(c)\) canonical prefix, and D9. Work in every fixed complete real exterior word with the original signed score \(J=3N(Rc)+3N(ZS)+6N(TZ)-4N\). Strict \(b\)-minority is not needed for the mathematical positivity below. The canonical source condition is needed for the following first-gate exhaustiveness, not for the positive estimates once a gate has been fixed.
+
+### Exact first-gate and empty-word interface
+
+If an actual exterior word is nonempty, its first exterior label has no exterior predecessor. It waits for \(a\) by the true private chain. If it omits \(c,R,S,T\), it also omits \(Z\) since \(R<Z\). By the true ideal and omission of \(c\), that exterior point is genuinely in \(K_c\), with complete support at most 15. Keeping the first eight names in the displayed canonical physical numbering (separate from the original reference word), it could go before \(Z\), with a smaller ninth mask than 39 or 47, impossible in the original canonical \(K_c\) numbering. Thus one of \(c,R,S,T\) is actually required. Waiting for \(c,S,T\) gives respectively masks containing \(19,77,143\), by the actual predecessors of those core points. If the exterior label waits for \(R\) but none of \(c,S,T\), its support contains 39. For \(M=47\) this support must also contain \(v\) unless it already contains \(Z\) (which itself forces \(v\)); otherwise the same earlier-position test exposes the strictly smaller pure 39 support in \(K_c\). So at least one of the true support anchors \(19,M,77,143\) is always present. The four gates can overlap; use \(r=0\) first, then \(s=0\), then \(t=0\), then \(h_c=0\), or any choice that counts each word only once. Here \(r,s,t\) are real last holes of \(R,S,T\), not mean ranks.
+
+For empty exterior word, true head ideal recovery gives \((N,N(Rc),N(ZS),N(TZ))=(816,456,313,495)\) for 39 and \((774,426,271,495)\) for 47; the scores are respectively 2,013 and 1,965. Thus the source permits the empty tail without any ordinary exterior end label.
+
+### A true zero-\(Z\)-rank reserve and the \(t=0\) gate
+
+Zero-rank \(Z\) forces \(a,b,u,R\) early. With \(v\prec Z\) the fixed initial-order moments are the same for both heads. The following table gives the fixed first-hole bottom sums by which of \(c,S,T\) are also in zero hole, with comparisons involving later roof names read in the applicable true layer.
+
+| Early among \(c,S,T\) | \(N\) | \(Rc\) | \(ZS\) | \(TZ\) | Bare score |
+|---|---:|---:|---:|---:|---:|
+| \(c,S,T\) | 774 | 426 | 271 | 495 | 1965 |
+| \(c,S\) | 174 | 92 | 62 | 0 | −234 |
+| \(c,T\) | 168 | 88 | 168 | 106 | 732 |
+| \(c\) | 51 | 25 | 51 | 0 | 24 |
+| \(S,T\) | 120 | 120 | 41 | 77 | 465 |
+| \(S\) | 32 | 32 | 11 | 0 | 1 |
+| \(T\) | 30 | 30 | 30 | 19 | 174 |
+| none | 11 | 11 | 11 | 0 | 22 |
+
+These short head moments arise by choosing actual currently available head labels on each stated early subset. When \(c\) is early, the true roof hole recovery gives \(1965+732s-234t+24(st+\min(s,t))\ge795\). Holding one real positive \(c\)-hole gives a different family of original words: the score is \(465+174s'+t'+22(s't'+\min(s',t'))\ge465\), with \(s',t'\) the roof-hole counts including any actual split by that \(c\) placement. No reserve is counted before the \(c\) place actually exists.
+
+For the M39-only \(Z\prec v\) group when \(R\) is in hole zero, delete \(c\) and hold the complete actual post-\(R\) suffix. The three legitimate orders of \(a,b,u\) in front of \(R\) are \(abu,aub,bau\); they give \(2,1,3\) real \(c\)-holes before \(R\), respectively. These six words each score \(-1\) because \(ZS\) hits and \(TZ\) does not. Each order admits at least one actual \(c\)-recovery in hole 0 after \(R\), scoring 2. The six deficits are therefore paid exactly once by those three existing recoveries. Further \(c\) recoveries, if any, are positive. This part of the proof works at \(Z\)-rank zero and at positive rank. If \(t=0\), positive \(Z\)-rank words all hit \(TZ\) and score at least 2, concluding this gate.
+
+### The entire \(r=0\) gate, including the pure R wait that omits \(v\)
+
+At positive \(Z\)-rank \(k>t\) each score is at least 2. For \(1\le k\le t\), first take \(v\prec Z\) and \(c,v\) early. Put \(H=t-k+1,\ L=\min(s,k),\ D=(s-k+1)_+\). The fixed first-hole moments for \(S,T\) in the four memberships are the earlier \((312,126),(91,35),(87,33),(40,14)\). Keeping all real roof slots but dropping their positive same-side same-hole extras gives the lower bound
+\[
+ E_0=1002+287k-259H+273L+534D+122kL+242kD-118HL+2HD.
+\]
+If \(c\) is early and \(v\) late at real positive hole \(j\) with \(v\prec Z\), the common roof release is \(v\). There are nine true early head orders, three hitting \(Rc\), so the **exact** score for this fixed release layer is
+\[
+ 27\bigl(2N(TZ)-N(SZ)\bigr),
+\]
+where the counts in this display are of the genuine two-roof recoveries. Replacing the factor 2 by 1 is only a lower bound, not an equality. Its possible debit is at most \(27(t-s)_+(k-j+1)\): if both roofs can reach \(Z\)'s hole this is the direct difference of the true before-\(Z\) windows; if \(S\) closes earlier the debit is at most \(27(s-j+1)(t-k+1)\), still within the stated bound. This uses the common release, so actual same-hole order is kept.
+
+After subtracting those charges from \(E_0\), when \(k\le s\) use \(H\le6-k,\ D\ge1\) for the lower amount \(13.5k^3+186k^2+285.5k-18>0\). For \(k>s\) the same bound is increasing in \(k\) (slope \(546+105s+27s^2\)); at \(k=s+1\) it is \(-6+375s+507\binom{s}{2}+81\binom{s}{3}\). Only \(s=0,k=1\) can owe six.
+
+Finally hold an actual late \(c\)-hole and its true side of \(Z\) within a shared hole, and use split roof windows \(A',H',L',D'\). For early \(v\), the genuine early-subset sizes are 11, 21, 19, 58 in order (both late, only \(S\) early, only \(T\) early, both early); the early-layer lower amount is
+\[
+ 290+105A'-21H'+95L'+152D'+55A'L'+88A'D'-11H'L'+22H'D'.
+\]
+For late \(v\), the only negative pattern here is \(v\prec S\prec Z\prec T\); its total debit is at most \(3H'\binom{L'+1}{2}\), taking just the true permitted order when \(v,S\) share a hole. Since \(A'\ge k,\ H'\le7-k,\ L'\le k+1\), the constant remains at least \(290+105k-21(7-k)>0\) and the coefficient of \(L'\) after the charge is at least \(18+66k-\tfrac32(7-k)(k+2)>0\). This group is nonnegative. Together with the separate \(Z\prec v\) group already handled, the only residual six-point deficit is paid from the genuine zero-rank reserve. This closes \(r=0\).
+
+### The \(s=0\) gate
+
+Here both leaves \(u,v\) are truly early. Retain the \(r=0\) contribution only in the groups with \(R\) early; for the remaining positive \(Z\)-rank groups \(R\) is late in a genuine hole \(i\le k\). If \(k>t\), the hit \(TZ\) makes the words positive. For \(k\le t\), partition by actual \(b,c\) positions.
+
+- For early \(b,c\), the early and late \(T\) first-hole multiplicities are 76 and 30. Since the positive \(T\) window has \(k+1\) legal slots before \(Z\) and \(t-k+1\) after, the signed subtotal for a fixed \(i\) is \(92+180k-120t\). Only ranks \(k=1,2\) can lose, with total debit at most \(328+2\cdot148=624\).
+- If \(b\) is early and \(c\) late, these first-hole multiplicities are 18 and 10. On \(R\prec c\) the early \(T\) supply 90 pays the loss of at most eight true \(T\)-slots of at most \(10\) each. On \(c\prec R\), the \(T\)-window before \(Z\) splits at real \(c,R\), giving at least \(36+60k-40t\). Only ranks 1,2 can lose, in at most one and three real \(c,R\) placements respectively. Total debit is at most 236.
+- If \(b\) is late in true hole \(l\), then \(1\le l\le2\) and \(c,R,T,Z\) all require \(b\). When \(R\prec c\), at least two available pre-\(Z\) \(T\)-slots suffice. For \(c\prec R\prec Z\), each genuine early leaf order contributes \(6k-2l+2-4t\). Taking \(t=5\) and counting the supposed debt only for \(l\le h\le i\le k,\ h\le2\) (real \(c\)-hole \(h\)), each allowed same-hole order only once, gives debts at most \(2(14+3\cdot8+5\cdot2)=96\) for \(l=1\) and \(2(10+2\cdot4)=36\) for \(l=2\).
+
+The common zero-rank reserve really belongs to a disjoint set of restorations. With no late \(c\) it leaves at least \(795-624-6=165\); allowing at least one late \(c\) adds the separate 465 reserve, leaving \(795+465-624-6-236-132=262\). This closes \(s=0\). The remaining gate \(h_c=0\) uses only the immediately preceding paper section.
+
+True calibration: the M39 head followed by pure support 39 gives real width five, degree eight and \((N,N(ba),J)=(3440,1080,8860)\), with true first \(R\) wait omitting \(v\). Appending support 295 instead gives real width four, degree eight, \((1720,540,3698)\), and the first exterior label is before \(v\) in 48 original words. Supports 77 and 143 give genuine \(S\)-only and \(T\)-only first apertures. With sole actual exterior support 77 the M39/M47 counts are \((2304,675,4806)/(2232,648,4716)\); with 143 they are \((2220,675,7830)/(2148,648,7740)\). Each of these four calibrations is true width four and degree eight. These examples are not needed to furnish any signs in the paper argument.
+
+**Status.** The true-source membership gates, the empty word, each of the \(R,S,T\) positivity branches and the preceding first-\(c\) analytic proof have now been checked independently for the original price. This yields a paper replacement of both complete mathematical obligations in their original true route. The historical 84/66 cutoff flags, the earlier 3,822-node shared flow where applicable, and the 1,152 early-rank checks are not proof inputs for this combined route; they are different historical quantities and are not added. **Mathematical whole references signed; catalogue transfer pending exact live old-grade anti-join in both widths.** No native D9 tally is changed by this file.
