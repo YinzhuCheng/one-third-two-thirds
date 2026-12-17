@@ -1030,3 +1030,67 @@ For replication enumerate the same nested gated head ideals under the original m
 The tight L127 example is \(E=(567)\), \(a=1\), with absolute masks \((567,1919)\). There are 3,972 base restorations of score 7,617 and 817 original end-at-8 restorations of score 1,856 from that same base. The full 4,789 restorations have score 9,473.
 
 **Accounting.** It is this separate connection of a known four-mark inequality to the exact old-word subset that retires **7,769** direct full-word sign judgments, leaving **79,518** of the previous 87,287. In particular the **5,787** bases are not retired; all still belong to, and must be proved by, the retained §19 computation. The positive four-mark payment, the other sign dependencies of the preceding block routes and the role of the new local five-mark check are unchanged. The ten rows remain F; external §12 stays **100P+15F=115/148** and the native D9 widths and unrestricted B.6 are unchanged.
+
+#### A true positive append after a low first support for label 10
+
+Keep the ten frozen heads, the four true gates, the same complete original exterior order, and the same alternative score \(G=3([4\prec3]+[8\prec7]+[9\prec8]+[10\prec9])-4\). This supplement treats precisely the normalized words whose **first cumulative support containing 10** has size at most six, disjoint from the high-support and seven-point cases. Let \(E\) be the old exterior word, and append a label with proper cumulative true support \(M\) containing 10. Either it is the first such support and has size at most six, or \(E\) already has such a first support. All supports remain genuinely nested and gated. Then
+\[
+ G(E,M)>G(E).
+\]
+If the appended label instead has full support 1023, its placement is forced after the complete head, and it preserves \(G(E)\) exactly as before. This theorem changes neither the true normalization nor the frozen entrance.
+
+An exterior marker that is the first to wait for 10 with support of size at most six cannot wait for 7, 8 or 9. Waiting for 7 would require \(1,2,3,4,7,10\) and at least one of 5,6 by the true predecessors of 10; waiting for 8 or 9 likewise requires at least seven labels. Since cumulative supports are nested, **no old exterior label waits for 9 while omitting 10**: all markers before the first one waiting for 10 lack 9, and all those after it retain 10.
+
+### Divide at the actual head ideal when the new label appears
+
+The genuine words in which the new label is after all ten head labels are in score-preserving bijection with the restorations for \(E\). Each remaining word has a unique proper actual head ideal \(J\) present as the new label is appended, and \(M\subseteq J\). Keep the full old exterior word before that label. Its actual remaining suffix is the true bare head suffix outside \(J\). Each following sign argument pays just one such \(J\)-group; **there is no separately counted global 9/10 exchange subsidy**.
+
+- If 9 belongs to \(J\) but 7 and 8 do not, the sign already hits \(9\prec8\); 5 has genuinely appeared, and 7 and 8 have identical remaining predecessor requirements and no distinct true successors in the bare suffix, so exchanging them adds the \(8\prec7\) hit in half the suffix weight.
+- If 9 does not belong to \(J\), the sign hits \(10\prec9\). If 8 is present and 7 absent, every word also hits \(8\prec7\). If 7 is present and 8 absent, \(9\prec8\) has fraction at least \(1/3\) in the bare suffix. With 6 present the remaining predecessors of 8 and 9 are the same. Otherwise 5 must be present by the actual 10-support, and the suffix on \(6,8,9\) has just \(6<9\); exactly one of its three true orders has \(9\prec8\).
+- If 9, 7 and 8 are all absent, again \(10\prec9\) holds throughout. With 5 present the bare 7/8 symmetry gives \(8\prec7\) in half the tail weight. If 5 is absent then 6 is already present by the frozen 10-support, so the remaining predecessors of 9 are contained in those of 8, with both remaining upper sets empty. The true interchange of an \(8\prec9\) suffix is legal and gives \(9\prec8\) with fraction at least \(1/2\).
+
+These cases give nonnegative groups. The remaining proper true cuts are **\(735,767,895,959\)**, each handled with its own original suffix:
+
+**\(895\), last head label 8.** Its sign is \(3[4\prec3]+3[10\prec9]-1\). For a negative word exchange 9 and 10; if the genuine 4-deadline obstructs it, use the actual three positions \(9,4,10\) and refill \(4,10,9\). For the heads in question \(D(10)\setminus\{4\}\subseteq D(9)\), and \(3<9\). Each crossed exterior label in the old \(9\prec10\) interval omits 10 and therefore omits 9. The swaps preserve \(J\) and all actual exterior positions, as well as \(3\prec4\) in these losses. Each positive image has at most two unique negative preimages, at cost one each and value two. The genuine head sequence \((1,2,4,3,5,6,7,10,9)\) followed by the old exterior word, the new marker and label 8 is in this cut and hits both remaining comparisons. Its positive count cannot be used by either type of negative preimage. Thus the cut is strictly positive.
+
+**\(959\), last head label 7.** This already has \(8\prec7\). A negative word must have \(3\prec4\) and \(8\prec9\prec10\), so \(4<8\) puts 4 before 9. The ordinary true 9/10 swap now suffices, preserving the cut and all actual exterior placements. Each negative word spends a different image of score at least two. A nonempty cut therefore has strictly positive sum.
+
+**\(735,767\), respectively fixed final head order \(6,9\) or fixed last head label 9.** Both have \(10\prec9\); the group score is \(3[4\prec3]+3[8\prec7]-1\). Remove the fixed head suffix and fixed appended marker, then delete \(3,4,5,8\) from each word to obtain a genuine bottom word \(\rho\), keeping all old exterior labels. Let \(R\) be the true last allowed 8-gap, just before the first old exterior label that waits for 8, or the terminal bottom gap if there is none. That exterior label also genuinely waits for \(3,4,5\); their right deadlines are consequently no later than \(R\). If 7 is after \(R\), every restore of 8 precedes it and the score is positive. Otherwise let \(P\) be 7's actual bottom position, \(q\) the maximum of the three restored gaps and the common release of 8 from labels 1 and 2, and \(M_0\) the factorial same-gap multiplicity for \(3,4,5\). Write \(\Psi\) for the sum of \(3[4\prec3]-1\) in that same-gap count. The contribution is exactly
+\[
+ 3M_0(P-q)_+ + \Psi(R-q+1).
+\]
+This is the earlier three-window cross-5 payment, with \(n=h=R,\ a=0\). Only 8's right gap is truncated; 3,4,5 still have their required true intervals. If 4's deadline is no later than 3's, use the original 3/4 transpose. Otherwise the bottom still begins \(12\) or \(21\), since a gate passing earlier than the second minimum waits for both 3 and 4, giving equal deadlines. The original arithmetic comparison to the right endpoint (including the test of \(S(w)\) against \(S(2)\) before extending an actual \(w<v\)) applies with \(w\le R\le10\). Its left lower bound \(R+43\) and the positive right bound suffice; the argument does not require \(R\ge5\). Thus each nonempty cut is strictly positive, even if there already was an old external deadline for 8.
+
+At least one of \(7,8,9\) is absent from every proper \(M\) containing 10, since their true head predecessors and 10 together cover the full head. Each is truly maximal in the head, and the cut containing every head label except one such missing maximal label contains \(M\). That cut has genuine restorations (complete that core ideal, all old exterior labels and the new one, then the missing maximal label). It is one of the strictly positive cuts just established. This proves strict positivity of the full additive score, not of each original added word.
+
+### One missing-label budget suffices for the proof, exact D9 for the counts
+
+To get \(R\le10\) it is enough to have the **single missing-label budget**
+\[
+ |E|+1\le\max_{i\notin M}(9-\nu_{\rm head}(i)).
+\]
+Every omitted label has been omitted throughout the cumulative head sequence. In particular genuine D9 implies this condition, though the proof itself does not need the other omitted-label budgets. Support \(M\) contains 1 and 2 as predecessors of 10. If 3 is omitted its intrinsic budget is five on the heads where this occurs; among the remaining possibly omitted labels, only 9 in the ninth-mask-63 head can have a budget exceeding five, and that budget is six. Hence \(|E|\le5\), the bottom word has length \(5+|E|\le10\) at cut 767 and one less at cut 735, so the true \(R\) is no larger. The wider numerical cross-check retains the true budget for markers omitting 10 before the first such support, but otherwise replaces the full per-label checks by the displayed maximum condition at each append. This independently gives **1,403 first appends and 73,401 later appends, 74,804 total**, with least recorded increment **1,115**. These numbers are a cross-check, **not** a remaining sign dependency or a reported count in the wider mathematical domain.
+
+**Exact original calibrations.** L127 absolute exterior masks \((551,1647,3839)\) (cumulative supports \(551,623,767\)) give true width four, maximum degree seven, and 8,219 full restorations of score 13,657. At the unique nonterminal new cut 767 there are 1,375 actual added words of score 1,193, the remainder being the old score 12,464. Fixing the true order \((1,3,4,2,6,10,g_1,g_2,g_3,9)\) and restoring 5,7,8 gives 84 words of score \(-24\). Releasing 3 and 4 too, with \((1,2,6,10,g_1,g_2,g_3,9)\) retained, gives 948 actual words, the two hit counts \(324,270\), and score \(834\). This demonstrates the real cross-release payment; it does not label each subword positive.
+
+Outside the single-budget range at L127, take \(E=551^3\,623^{11}\) and append 767. The genuine degree of physical 9 is then 18, although the missed-10 budget is still respected. The 17,948 added restorations at the real cut give **\(-257\)**, but the entire true exterior word still gives 260,782 restorations and score **358,106** (base score 358,363). This is a boundary to the local append inequality, not a negative full score or a D9 counterexample.
+
+### Independent head-by-head anti-join with the prior 895 receipt
+
+Count using exactly §19's nested gated true supports and **all** original D9 head budgets, recording the first occurrence of a support containing 10. In the low-support subfamily, a previous 895-retirement entry is present exactly when the final proper support is 895. No prior high-support or seven-point receipt is shared. The following are counts of fixed true normalized exterior words, not head orders, coefficient blocks or raw aliases.
+
+| Frozen row | Base words with no support containing 10 | First low-support append | Later low-support append | Already retired terminal 895 | Net direct sign checks retired now |
+|---|---:|---:|---:|---:|---:|
+| 95 | 1,191 | 98 | 5,396 | 1,359 | 4,135 |
+| 96 | 4,481 | 79 | 3,201 | 826 | 2,454 |
+| 97 | 4,526 | 76 | 2,682 | 644 | 2,114 |
+| 98 | 11,083 | 60 | 1,652 | 400 | 1,312 |
+| 99 | 4,481 | 52 | 2,189 | 658 | 1,583 |
+| 123 | 1,139 | 116 | 7,456 | 1,359 | 6,213 |
+| 124 | 4,335 | 96 | 4,440 | 827 | 3,709 |
+| 125 | 4,335 | 76 | 3,662 | 644 | 3,094 |
+| 126 | 10,682 | 60 | 2,268 | 400 | 1,928 |
+| 127 | 4,335 | 66 | 2,974 | 652 | 2,388 |
+| **Total** | **50,588** | **779** | **35,920** | **7,769** | **28,930** |
+
+In particular the exact D9 cross-check finds minimum first increment 5,416 and minimum later increment 1,117, but the direct low-domain tests are no longer bearing. This covers **36,699** words mathematically and replaces **28,930** live direct full-word tests after exact subtraction of the **7,769** already retired. The old **79,518** direct words are now **50,588** genuine base words with no marker waiting for 10. Their positive \(G(E)\) remains a necessary finite input; every low-domain stretch uses its own such base and the strict append proof above. Other high-support and seven-point block coverage and remaining arithmetic are unchanged, and the dependence already retired in their cross-5 payments is not counted again. External §12 remains **100P+15F=115/148**; no native D9 width or unrestricted B.6 number changes.
