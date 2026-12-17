@@ -12,9 +12,9 @@
 
 ## 新 agent 如何进入
 
-先读 `00_START_HERE.md`、`01_PROBLEM_AND_STATUS.md`、`03_DEPENDENCIES.md`、`05_PRIORITIES_AND_CONJECTURES.md`、`09_NEXT_SESSION.md`。按需读路线图、反例护栏、文献接口和相关原稿；不要一开始加载全部历史。
+从[研究目录](research/README.md)选择当前分支：D9 原目录、Early Prefixes／不限度数，或通用机制及历史。进入相应专题后，再按需查 `00_START_HERE.md`、`01_PROBLEM_AND_STATUS.md`、`03_DEPENDENCIES.md`、`05_PRIORITIES_AND_CONJECTURES.md`、`09_NEXT_SESSION.md` 和相关原稿；其中旧轮次说明按历史读取，不必一开始载入全部。
 
-截至 S68 的档案状态：主猜想和全部宽度三仍未解决。十点种子十参数链替换的定性 1/3 已有文献推论；非平凡膨胀的 2/5 仍开放。S67/S68 子族结果不能外推成十参数全域证明。后续修改状态必须给出对应论证，而不只是改标签。
+**历史快照（截至 S68，不是现役状态）：**主猜想和全部宽度三仍未解决。十点种子十参数链替换的定性 1/3 已有文献推论；非平凡膨胀的 2/5 仍开放。S67/S68 子族结果不能外推成十参数全域证明。后续修改状态必须给出对应论证，而不只是改标签。
 
 ## 数学上必须清楚的事
 
