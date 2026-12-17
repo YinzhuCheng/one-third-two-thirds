@@ -2122,3 +2122,59 @@ SHA-256 of the tagged key and combined colex-original group are `3508348fb758b22
 The positive old proof is the [W5 702 finite intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/27e98b7c0f3a8e4f9bc5154ff953bc445547b29e/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L71-L86): original table SHA-256 `5d9b2377595debfae5d111cc222a6d2c90d136069be5d2a53ac30b0711766793`, all six complete references and weighted terms, and no rows in 834 or the earlier 1796/622 archive. The admitted 401 net W5 keys were exactly complete 702 classes avoiding the earlier 125,792 paper union and the other source-family finite receipts. The only prior paper paths that could touch \(v_{\rm first}\) were the 218 marked-W transfers, 585 release/blocker/least/saturated transfers, and the 70 canonical least/common-root applications. Here the mode is 0, the four marked roofs \(Y,R,T,S\) are independent, there is no retained nonroot, the head length is eight, and there is neither a least roof nor the required common-root continuation. This excludes the first and last paths and the blocker/least/saturated parts of the middle path. For the four-release part, the five physical four-antichains are masks 120,184,216,232,240; their literal first name is \(v\) or \(Y\) with full mask 1 or 3, and it never contains the required D7 supports. Thus no earlier subtraction removes any alias. The 39 six-mark path was three_leaf, not this family. Later paper routes were checked separately: the nearby marked-D3 W-first continuation with a nonroot needs an actual displayed nonroot above the specified roof (not the third independent D7 root here), and no accepted later source gate or literal group admits these six. The frozen exact source/replay therefore gives a currently F key, not an F label inferred merely from absence of a ledger title.
 
 The historical original 702 replay reports 518,400 formal profiles and minimum 536 for each conjugate bank; do **not** count six distinct retired shape domains. The earlier new-price 2,840-condition mathematical argument is a separate replaced proof, not part of that 702 count. Both finite routes are unnecessary for this one W5 obligation now. **One F→P, six aliases; no change to cid186** (its exact present grade is still not certified by its historical evidence), W4, or catalogue membership.
+
+## Double D23: a second, two-cutoff endpoint proof and a fixed-child option
+
+On the **same complete true nine-head and four aliases** of the [cid498 receipt](#double-d23-w5-cid498-reduced-structured-proof-for-the-complete-true-source), keep the corrected five-antichain gate and the already adopted score \(K_2\), not the original 702 bank coefficients. This is a separately sufficient **structured finite** proof, not a second load-bearing layer added to the 525-check proof. It reduces the number of axes in the final sign test; it does not assert a smaller total number of calculations. There is no new key or grade change.
+
+### Physical two-child restores and the one-dimensional compression
+
+Fix an entire actual exterior word, with \(h_X\) the true cutoff of head point \(X\). Set \(t=h_T,s=h_S,e=\min(h_E,h_Y),f=\max(h_E,h_Y)\). D9 bounds \(t,s\le4, f\le5,h_v\le2\). The pair of child names can be called short and long for counting; this is **not** a choice of new score per exterior word. Use
+\[
+ K_w=93[ub]+30[TR]+42[ST]+3[Rv]-64
+             +(12+w)[\mathrm{short}\prec S]+(12-w)[\mathrm{long}\prec S].
+\]
+\(w=0\) is \(K_2\) (equal child weights), and \(w=-12\) is the price paying only the long child. Late \(b\) is positive by the prior analytical argument: its fixed-mark estimate for \(D\) needs only the nonnegative \(TR,ST\) parts, so it also applies to \(w=-12\). The actual width-five antichain gate is unchanged. In the extra \(t=0,s,e>0,\ i>0,\ h_v>0\) late-\(v\) layer the genuine \(T\) first hole forces \(TR\), while \(ST\) has fraction at least \(1/10\), giving \(D/Z\ge34.2>33\). It supplies no negative debt in either price. The 280 added diagnostic slots \(4\sum_{e=1}^{5}e(6-e)\cdot2\) are not additional sign requirements.
+
+For early \(b\), fix actual \(R\)-hole \(i\), followed in the retained tape by physically ordered child holes \(P\le Q\). Write \(L=(i,P,Q)\), and use the two-root restore formulas above with common release \(a_0\); \(D=30N(TR)+42N(ST)+(12+\lambda)H_1+(12-\lambda)H_2\), where \(H_1,H_2\) are the two actual child hit counts and \(\lambda=w\) if the short child is first, \(-w\) otherwise. Define a signed ordered-tape contribution \(\mathcal C(t,s,L;j,\ell,\lambda)\), with \(j=\min(h_u,i,t,s),\,\ell=h_v\), as follows.
+- Restore at release \(0\) with the bare tape and add \(5D-134Z\); this uses the five first-hole orders where \(v\) is before the last \(a,b,u\), two hitting \(ub\).
+- For \(a_0=1,\ldots,j\) add \(3D-192Z\) at that release (late \(u\) and early \(v\)).
+- For \(z=0,\ldots,\ell\) and each \(b'\) from \(\#\{L_h<z\}\) to \(\#\{L_h\le z\}\), set \(L'_h=L_h+[h\ge b']\) (start indices at 0) and \(t'=t+[z\le t],\,s'=s+[z\le s]\). At release 0 on the new tape add \(3(D-(33-3[L'_0\le z])Z)\). The zero \(z\) here means \(v\) follows the completed \(a,b,u\) group, so it is disjoint from the five first orders. The splitting formula counts both same-hole possibilities, including the true \(R\prec v\) event.
+
+For each fixed \(t,s,i\) and legitimate \(j,\ell\), take short physical hole \(p=i,\ldots,5\); the legitimate search is \(0\le j\le\min(i,t,s)\), \(0\le\ell\le2\) (only zero if \(its>0\)). If \(\ell ts>0\) necessarily \(e=i=0\) by the five-antichain, so only \(p=0\) is needed in those blocks. At fixed \(p\) accumulate actual long holes \(q=i,\ldots,5\): add \(\mathcal C(t,s,(i,q,p);j,\ell,-w)\) for \(q\le p\) and \(\mathcal C(t,s,(i,p,q);j,\ell,w)\) for \(q\ge p\). **At equality add both orders.** For each prefix ending at \(q\ge p\) divide its signed sum by \(q-i+2\), and take the least such value, \(B(p)\). Let \(D[i,p]\) be the minimum over these allowed \(j,\ell\) of \(\sum_{k=i}^{p}B(k)\). The true sum of the entire \(i\)-th \(R\)-hole layer is at least \((f-i+2)D[i,e]\): the real end \(q=f\) was amongst the prefixes in every actual short row. Different minimizing end slots in the lower envelope are not pasted into a new poset.
+
+For \(w=0\), set \(G_i=\min_{i\le p\le5}D[i,p]/(p-i+1)\). The true \(R\)-first layer is required but further layers in its real initial interval can be bounded by their negative parts. The inequalities \((e-i+1)/(e+1)\le(6-i)/6\) and \((f-i+2)/(f+2)\le(7-i)/7\) for used layers give
+\[
+ \frac{42K_{2,\mathcal E}}{(e+1)(f+2)}
+  \ \ge\ 42G_0+\sum_{i=1}^5(6-i)(7-i)\min(0,G_i).
+\]
+Here \(\mathcal E\) denotes the entire fixed exterior order, not the child named \(E\). The right side has these 25 terminal values (rows \(t=0,\ldots,4\), columns \(s=0,\ldots,4\)):
+\[
+\begin{pmatrix}
+37120&20820&6632&1432&4896\\
+64776&48260&23848&7812&152\\
+92432&92188&72132&36498&1344\\
+120088&136116&134780&113281&31395\\
+147744&180044&197428&199896&133689
+\end{pmatrix}.
+\]
+The least terminal value **152 is normalized**; this part alone proves \(K_{2,\mathcal E}>0\), not that the raw value is at least 152. For each price the computation uses 420 auxiliary blocks, 1,292 short rows, 3,384 one-dimensional prefix comparisons and 6,608 ordered-hole contributions (3,384 if equal price contributions are identified by symmetry). These counts describe layers of one calculation, not additive independent certificates. Integral replay can multiply by 420 for the first denominators and by 60 for the second.
+
+### Original-weight pairing preselects one actual child
+
+If the two retained children have actual window lengths \(c\le d\) starting after \(R\) in a fixed deleted-child tape, write \(x=\min(c,p)\), \(y=\min(d,p)\), with \(p\) the real through-\(S\) cutoff counting only placements before \(S\). Their simultaneous multiplicity is \(c(d+1)\), and hits before \(S\) are \(x(d+1)\) and \(cy+x\). The difference is \(dx-cy\ge0\), so \(K_{\rm short}\ge K_2\ge K_{\rm long}\) within the real exterior word (late \(b\) is positive for both weights and nowhere needed to pay a negative early-\(b\) layer).
+
+Retain \(e\) before the last normalization, giving
+\[
+ \frac{7K_{w,\mathcal E}}{f+2}\ge 7D[0,e]+\sum_{i=1}^{e}(7-i)\min(0,D[i,e]).
+\]
+The extra 125 \((t,s,e)\) applications at \(e=0,\ldots,4\) per price use the same functions. The separate minima for \(e=0,\ldots,4\) are \((10438,13553,13442,12228,7531)\) at \(K_2\), and \((-6108,-3750,-2554,-1178,-1098)\) at \(K_{\rm long}\). For \(e=5\) also \(f=5\), so the main normalization is exactly 1; with these *additional* bounds the 152 raw minimum of the 525-proof is preserved. For \(e<f\) we have \(e\le4\), so the selected child has fixed-price raw contribution at least \(7531(f+2)/7\) when short, and at least \(-6108(f+2)/7\) when long.
+
+Let \(n_{ij}\) count the true complete exterior orders having literal child cutoffs \((h_E,h_Y)=(i,j)\). If \(n_{ij}\ge n_{ji}\) for every \(i<j\) in this **one whole poset**, choose the price \(K_E\) paying only child \(E\), once. Pair each unfavorable \((j,i)\) word with one favorable \((i,j)\) word at the same \(i,j\). Their original integer scores add to at least \((7531-6108)(j+2)/7>0\), with each true word used at most once; unmatched words and equal-cutoff words are positive. Exchange the children for the reverse condition. This does not compare conditional probabilities or assert that the exterior-order counts determine a sign of \(\delta(ES)-\delta(YS)\). Indeed the complete head plus exterior masks \((287,255)\) has \(n_{10}=n_{01}=1\) (true width five, maximum degree seven), but weights \(1836,1160\) in the original law and whole \(\delta(ES)-\delta(YS)=-381\). The raw \((Z,N(ba),K_2,K_E,K_Y)=(2996,904,23422,21898,24946)\) illustrate the distinction.
+
+An equivalent algebraic check for the genuine retained tape uses \(A=93[ub]+30[TR]+42[ST]+3[Rv]-64\) and \(\Phi(c,d)=Ac(d+1)+12((d+2)x+cy)\):
+\[
+ \Phi(c,d)=\frac{d+1}{2(c+1)}\Phi(c,c)
+          +\frac{c}{2d}\Phi(d,d)+12(dx-cy)/d .
+\]
+The equal-length terms are algebra, not licenses to extend a true short child's cutoff. Summed on the original real backbones, their weighted part is positive: at \(e<f\), \(d\ge2\) and it is at least \((K_2+K_{\rm long})/2\ge1423(f+2)/14\); at equal cutoffs the correction vanishes. The shared source receipt and its F grade stay unchanged.
