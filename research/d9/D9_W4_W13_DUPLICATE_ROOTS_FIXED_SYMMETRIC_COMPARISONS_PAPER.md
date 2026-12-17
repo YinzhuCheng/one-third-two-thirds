@@ -317,3 +317,81 @@ These formulas count both actual late orders in shared holes. The real restoring
 This is a fixed short-count argument and does not require strict \(b\)-minority. The complete true masks \((0,0,1,1,2,7,5,47,175,431,943,1983)\) give a width-four D9 equality example: \(Z=740,N(ba)=227\) and \((\delta(ub),\delta(Rv),\delta(cR))=(22,-80,-89)\), whence \(P=27\); the former two prices give \(D=-120,\ \delta(cR)=-89\).
 
 Replacing only mask 5 by 7 adds \(b<F\) and retains a genuine width-four D9 model. Its \(Z=708,N(ba)=227\), and the eight incomparable inverses of the fixed six-point literal \(a,b,u,v,R,c\), in order \(ba,ub,vb,vu,Rv,cu,cv,cR\), have scores \((-27,-42,-255,-6,-69,-438,-258,-75)\). Thus that broader support does not admit a nonzero nonnegative fixed score using only those eight directions. This is a specific score obstruction, not an obstruction to other comparisons, full native cases, or balanced-pair existence. Neither extension adds a native key or changes a grade.
+
+## Bare D7: two specified exterior witnesses and a finite exterior-only selector
+
+Use the preceding physical six-head \(H=(a,b,u,v,c,R)\) with masks \((0,0,1,1,2,7)\), plus the bare \(D(F)=\{a,b,u\}\), so the genuine seven-head is \((0,0,1,1,2,7,7)\). Assume true D9 and that every point outside the seven-head really follows \(R\). Write \(M=\{x\text{ outside}:c\nless x,\ F\nless x\}\) and \(\mathcal X=\min M\). Its minimal points are exterior-minimal, since an exterior predecessor of a point in \(M\) also belongs to \(M\). Their full masks are 39 or 47: both wait for \(R\), neither for \(c,F\), and only \(v\) distinguishes the two. Let \(q_X\) count other actual exterior points incomparable with a designated \(X\in\mathcal X\). The objective uses \(J=\delta(cR)+\delta(Fc)\).
+
+### Two fixed witnesses, with finite evidence
+
+For a specified \(X\), the following hold in the full law:
+\[
+ \begin{array}{ll}
+ D(X)\text{ mask }39:&4J+3\delta(XF)+4\delta(ba)>0,\\
+ D(X)\text{ mask }47,\ q_X\le4:&2J+\delta(XF)+2\delta(ba)>0 .
+ \end{array}
+\]
+Neither assertion assumes strict minority inside a fiber. After summing all original orders, an original \(\delta(ba)<0\) allows the auxiliary term to be dropped. In a source application the selected \(X\) must actually be available to compare in the original reference, with \(F\prec_T X\) for the inverse \(XF\); the other scored directions likewise need \(R\prec_T c\prec_T F\) and \(a\prec_T b\). The indicated inequalities do not by themselves certify a source tuple that lacks the selected label or those directions.
+
+Fix the genuine complete outer word \(E^-\) with \(X\) omitted. Its actual cutoffs are \(C,V,L\) for \(c,v,F\). Let \(q\) count labels before the first actual successor of \(X\), or all labels if absent. Legal \(X\) positions are exactly \(j=0,\ldots,q\), using a zero-based gap. Restore it and set
+\[
+ C_j=C+[j\le C],\quad L_j=L+[j\le L],\quad
+ V_j=\begin{cases}V+[j\le V],&39,\\ \min(V,j),&47.\end{cases}
+\]
+All exterior labels wait for \(R\), so \(a,b,u,R\) must precede them. For a specified ordered late suffix \(\sigma\) of the remaining \(c,v,F\), let \((n,b,r,f)\) record the bare-head word count and \((\delta(ba),\delta(cR),\delta(Fc))\) totals. The exact bare table (grouped labels on a row give the same tuple **for each** listed suffix) is
+\[
+\begin{array}{c|rrrr}
+\sigma&n&b&r&f\\\hline
+\varnothing&132&12&111&21\\F&40&5&38&-40\\c&28&-4&-28&56\\v&24&6&21&3\\
+cF&11&-2&-11&-11\\Fc&11&-2&-11&22\\
+vF,Fv&9&3&9&-9\\vc,cv&6&0&-6&12\\
+vcF,cvF,cFv&3&0&-3&-3\\vFc,Fvc,Fcv&3&0&-3&6
+\end{array}
+\]
+Indeed enumerate legal seven-head orders and record every suffix containing only \(c,v,F\), including the empty one. For each row use every weakly increasing real-hole vector \(t_i\) with \(1\le t_i\le h_{\sigma_i}\), \(h=(C_j,V_j,L_j)\); the empty vector is used once. Set \(t_F=0\) when \(F\) is early. Each contributes \((n,b,r,f,n(3[t_F>j]-1))\) to the count and four centers, the final coordinate being \(\delta(XF)\). The separate suffix orders retain all genuine same-hole permutations.
+
+The actual degree bounds give \(C\le3,L\le5\), since \(X\) is another incomparable for \(c,F\). In the 39 branch \(V\le3,q\le6\), and in the specified 47 branch track \(V^*=\min(V,q)\le\min(4,q)\) with \(q\le4\). Sum the stated price over true \(j\) for every allowed integer vector. The two exact finite checks and the selector check below give:
+\[
+\begin{array}{c|rr|rr|rr}
+q & 39:\#&\min&47:\#&\min&\text{selector}:\#&\min\\\hline
+0&96&780&24&276&24&88\\
+1&96&960&48&432&33&2553\\
+2&96&1140&72&588&42&2715\\
+3&96&1320&96&682&51&2816\\
+4&96&1416&120&70&60&2543\\
+5&96&972&-&-&60&1731\\
+6&96&9&-&-&60&919\\
+7&-&-&-&-&60&66
+\end{array}
+\]
+Thus the specified-witness domains have 672 and 360 finite grouped tests with minima 9 and 70. The selector has its own 390 grouped tests and minimum 66. These are mathematically load-bearing conservative domains, not counts of old catalogue obligations or proof-kernel retirements.
+
+### Preselect an exterior witness using actual outer orders
+
+If a 39 witness exists, the first branch permits any such specified witness subject to the reference requirements. Otherwise all minimal witnesses are 47, and \(1\le|\mathcal X|\le|M|\le4\) by \(c\)'s budget. For a complete actual exterior word \(E\), read \(c,F\)'s actual cutoffs \(C_E,L_E\). Set \(g=0\) if either is zero, and otherwise use
+\[
+ \begin{array}{c|rrrrrr}
+ g(C_E,L_E)&1&2&3&4&5&6\\\hline
+ 1&0&105&225&260&245&120\\
+ 2&0&20&305&425&485&485\\
+ 3&0&0&105&480&495&630\\
+ 4&0&0&0&0&0&0
+ \end{array}
+\]
+For each \(X\in\mathcal X\), define \(P_X=\sum_{E_1=X}g(C_E,L_E)\) and \(P_*=\sum_X P_X\), using each **actual exterior word once**, without multiplication by the number of seven-head completions. Choose a witness of maximum \(P_X\) (ties by reference order if available), once for the full poset.
+
+For the certificate, fix \(E^-\) for each \(X\) as above. When \(CL>0\), the first label of \(E^-\) lies in \(M\), and really waits for \(v\): it is or is above a minimal 47 in the original \(M\), even if removal of \(X\) makes it newly eligible. Thus \(V^*=0\) in this subcase. Use \(0\le q\le7\), \(V^*\le\min(4,q)\), and the same \(C,L\) ranges. Set \(G_j=g(C_j,L_j)\). At \(j=0\) the first exterior point is \(X\); for \(j>0\), if the first point is in \(M\) it must be another true minimal witness, and otherwise \(G_j=0\). For the third check in the table, sum over \(j\) the exact grouped expression
+\[
+ 16J_j+12\delta_j(XF)+5\delta_j(ba)+4G_j-16[j=0]G_j .
+\]
+The first three terms are weighted by all true head completions as before; the last two are counted only once for that restored exterior word. The 390 cases in the table use \(CL>0\Rightarrow V^*=0\). Summing gives \(16J+12\delta(XF)+5\delta(ba)+4P_*-16P_X>0\) for each witness. For the selected maximum, \(P_*\le4P_X\); in the full law with strict \(b\)-minority this yields \(4J+3\delta(XF)>0\). This is an exterior-order counting selector with a finite sign certificate, not a counting-free static selection rule and not a paper-only proof.
+
+### A real failure of the minimum-\(q_X\) tie rule
+
+Append these thirteen **complete** masks to the actual seven-head:
+\[
+ (47,47,319,895,47,2095,6271,14463,30975,63743,2047,133119,395263).
+\]
+The extension is transitive, has true width five and maximum incomparability degree nine. Its three minimal witnesses are raw labels 7, 8 and 11, all actual 47, each with five true outer successors and \(q_X=7\). Using the reference \(\texttt{0123546}\) followed by increasing raw labels would break the tie toward label 7. Exact complete original counts are \(Z=3275915,\ N(ba)=1078544,\ N(cR)=1167042,\ N(Fc)=1186625\); thus \(\delta(ba)=-40283,\ J=509171\). For labels \(7,8,11\), the respective numbers \(N(XF)\) are \(863772,1406453,1520786\), and \(4J+3\delta(XF)\) is \(-17113,4867016,5896013\). Over the 6372 real exterior words, the actual \(P_X\) values are \(215250,718640,600600\); the exterior-weight selector chooses 8. This defeats minimum \(q_X\) with the specified reference tie break; it neither rules out every possible static refinement nor denies a balanced pair in the true poset. It is distinct from the preceding no-witness score obstruction.
+
+This section records three structured-finite mathematical mechanisms only. No native key, current grade, change in either width denominator, or old check retirement is inferred.
