@@ -1577,7 +1577,7 @@ Indeed, in each bottom word \(P\) has eight holes before \(x_6\), because both \
 
 Let \(P\parallel Q\) in a finite poset, each with at most nine true incomparable labels. No degree restriction is placed on any other label. Let
 \[
- \mathcal C=\{x\notin\{P,Q\}: d<x\text{ for every }d\in D(P)\cup D(Q),\
+ \mathcal C=\{x\notin\{P,Q\}: d<x\text{ for every }d\in D(P)\cup D(Q),\quad
    x<u\text{ for every }u\in U(P)\cup U(Q)\},
 \]
 where the requirement on each empty side is vacuous and the two sides are imposed independently. Thus every common point is genuinely after *all* actual pivot predecessors and before *all* actual pivot successors; it is automatically incomparable to both pivots. Suppose \(\mathcal C\) contains an actual chain \(y_1<y_2<y_3\). There is a pair with probability in **\([101/300,199/300]\)** among the seven predetermined pairs
