@@ -972,3 +972,62 @@ A two-inverse injection on **full** original words now gives \(N(x\prec b_*)\le2
 (0,0,0,0,2,18,50,114,254,3,515,1551,3599,7935,1551,17935,50943,510)
 \]
 has width four and degree nine with \(x=0,y=17,\ B=1,\ldots,8,\ A=9,\ldots,16\). Fixing the true delete-\((x,2,3)\) bottom word \((1,9,4,5,6,7,10,11,8,12,13,14,15,16,17)\) gives 180 original restorations; the three \(B\)-minimum-before-\(x\) hit counts are \(90,30,30\), so their combined excess over 180 is \(-30\). But the full law has \(Z=7{,}783{,}488\) and the same three directional counts \(5{,}100{,}120,\ 2{,}166{,}324,\ 2{,}166{,}324\). The first genuine root does pay the full lower bound. Thus this is a countercontrol to a pointwise three-root bound, not to the whole strict-reference exclusion or to the conjecture. No directory key or proof grade is added by either long-span branch.
+
+## 35. AO: true four-group conservation and an explicit weighted selector
+
+**Scope.** Use the true order \(j-i\ge4\) on consecutively numbered labels, deleting a matching of complete relations of spans \(5,6,7\). Two retained steps already span at least eight, so these are actual deletions with no implicit new omissions. This section records the independently reconstructed four-group examples and a distinct structured-finite probability guarantee. It does not replace §30's stronger \(1/500\) margin, or certify the separate \(W10\) selection census.
+
+### 35.1. Four original groups, not independent edge effects
+
+At \(n=37,c=18\), use relative labels. First delete
+\[
+M_0=\{(-11,-6),(6,11),(7,12),(-10,-4),(-8,-2)\}.
+\]
+The two additional, truly deletable relations are \(e=(-5,0)\), \(f=(1,8)\). Write \(P_{00},P_{10},P_{01},P_{11}\) for neither, only \(e\), only \(f\), and both removed, respectively. In \(P_{11}\), partition each full word by the two events that the removed relations are reversed, giving disjoint \(G_{00},G_{10},G_{01},G_{11}\). The original group masses (not the four full-poset extension counts) are \(6218531384412172,\ 565872505812280,\ 73806232245252,\ 7721454354640\). For the three comparisons with left endpoint \(\delta=-1,0,1\), let \(N_\delta\) be the forward hit count and \(S_\delta=3N_\delta-2Z\).
+
+In any new true word reversing \(e\), the retained span-four relation \(-5\prec-1\) gives \(0\prec-1\), and \(-5\prec1\) gives \(0\prec1\). In any word reversing \(f\), the retained \(2\prec8\) and \(0\prec8\) give \(2\prec1\) and \(0\prec1\). The sum of the three word scores changes by zero or \(-3\) in each single-reversal group, and by exactly \(-3\) in the double-reversal group. Thus
+\[
+\bigl(\textstyle\sum S_\delta\bigr)(P_{11})-\bigl(\textstyle\sum S_\delta\bigr)(P_{00})
+=-3\bigl(N_{G_{10}}(2\prec1)+N_{G_{01}}(0\prec-1)+|G_{11}|\bigr).
+\]
+This is a partition of full actual words, with neither equal weighting of reduced fibers nor reuse of a double-reversal word. It carries over under common true exterior conditioning when those retained comparisons and group definitions hold in the same actual release system; it is not an assertion that arbitrary cuts have matching state sets.
+
+\[
+\begin{array}{c|r|r|r|r}
+&Z&N_{-1}&N_0&N_1\\\hline
+P_{00}&6218531384412172&3950150635497852&3962443850102532&3946103836676868\\
+P_{10}&6784403890224452&3950150635497852&4528316355914812&4300288634261908\\
+P_{01}&6292337616657424&3998350799632104&4036250082347784&3946103836676868\\
+P_{11}&6865931576824344&3998350799632104&4609844042514704&4300288634261908\\
+M_0+\{(0,5),f\}&6850135844163444&4556149027138124&4036250082347784&4396023480137964
+\end{array}
+\]
+These are full ideal recurrence counts, from which the three debt terms are \(211687708227240,25606068111000,7721454354640\), with total signed change \(-735045692078640\). Replacing \(e\) by its reflected location \((0,5)\) is a different genuine model with the rest unchanged, not a reflection of the entire order. The four-group partition need not be the minimal possible statistic for every purpose.
+
+A separate true \(n=39,c=19\) calibration uses either no deletions or the four deletions \((-7,-2),(-3,2),(-1,4),(3,8)\). Both center endpoints 0 and 1 are unmatched. Yet \((Z,N_0)\) changes from \((33869538335017300,21510375900231784)\) to \((48690513871053440,32599734368177000)\), taking the same center comparison above \(2/3\). Hence an endpoint-only marker is insufficient; this does not exclude the other local candidates, let alone all balanced pairs.
+
+### 35.2. Fixed \(W10\) chooses among six comparisons
+
+Assume the chosen center \(c\) has at least 18 true labels on either side (in particular the centrally chosen \(c=\lfloor(n-1)/2\rfloor\) when \(n\ge37\)). For left comparison endpoint \(x=c+\delta,\ \delta=-3,-2,-1,0,1,2\), use the following upper score \(U_\delta\). For each span \(s=5,6,7\), \(D_s^+\) counts removed edges with right endpoint \(x\) or left endpoint \(x+1\); \(D_s^-\) counts those with left endpoint \(x\) or right endpoint \(x+1\); \(I_s^+\) counts those with left endpoint \(x-3\) or right endpoint \(x+4\). Both contributions of one edge are counted if both match, including the \(s=7\) interior case. Set
+\[
+U_\delta=263/400+\sum_{s=5}^7(\beta_sD_s^+-\kappa_sD_s^-+\gamma_sI_s^+),\qquad
+1000(\beta_s,\gamma_s,\kappa_s)=(30,20,50),(12,7,19),(4,2,6)
+\]
+in increasing span order. These scores need only the real induced \(W10=[c-10,c+10]\) by the span bounds. Choose the least score (fix, for example, the least \(\delta\) on equality), *before* considering the outside completion. Then
+\[
+44/100\le \Pr(x\prec x+1)\le799/1200=2/3-1/1200.
+\]
+The upper guarantee for selecting this comparison follows from a simple weighted inequality once the finite certifications \(\Pr\le U_\delta\) are established. Put \(\alpha_{-3},\ldots,\alpha_2=(1,2,3,3,2,1)/12\) and zero outside. In relative coordinates an edge \((a,b)\) of span \(s\) contributes
+\[
+ (\alpha_{a-1}+\alpha_b)\beta_s-(\alpha_a+\alpha_{b-1})\kappa_s
+             +(\alpha_{a+3}+\alpha_{b-4})\gamma_s
+\]
+to the weighted excess over \(263/400\). In units \(1/12000\), assign vertex allowances \(y(\pm3)=30,\ y(\pm1)=y(\pm2)=10\), zero otherwise. Substituting spans \(5,6,7\) in the displayed formula gives respectively \(6,7,6\) strictly positive edges, each of weight \(\le y(a)+y(b)\); the others are nonpositive. This check uses only \(a,b\in[-10,10]\), \(b-a=s\) and the six explicit \(\alpha\)'s. The matching can spend each vertex allowance at most once, so the weighted mean upper score and hence the smallest upper score are at most \(263/400+100/12000=799/1200\). No optimality of these coefficients or of a C5 linear program is needed.
+
+### 35.3. Rebuilding the finite comparison guarantee
+
+For a rank \(t\) relative to a chosen shifted center, every true ideal contains labels \(\le t-5\), excludes labels \(\ge t+4\), and selects four of the eight live labels \([t-4,t+3]\). This uses the real matching budget: missing a point permits at most three nearby successors and its one removed mate, while a selected sufficiently late point would need too many predecessors. Add one available point \(j\in[t-4,t+4]\) with the true strict predecessors satisfied, require the current lowest bit to be present after addition, then shift one place. This gives the actual integer step matrix. The central cut \(-4\to5\) uses only \(W8=[-8,8]\). The elementary comparisons on it are \((-1,0)\) and \((0,1)\). The left point of the first comparison can already be present at entry, but not its right point. In the second comparison, the right point may still be absent at exit; in that column the left point is necessarily present and the event contributes the entire column. Otherwise mark the hit when adding the right point with the left already in the true ideal.
+
+The \(C5\) left boundary uses five steps from \(-9\) to \(-4\), with all matching possibilities on \([-13,-1]\) consistent with the core. Extra edges originate at a label \(-13,\ldots,-9\), have span \(5,6,7\) and end no later than \(-2\); reject shared endpoints and occupied core endpoints. The nonzero rows over all unit initial states generate the left cone (reduce by gcd and deduplicate). The right uses \(5\to10\), the corresponding reflected/complement dual, with \(t\mapsto1-t\). This local map is valid without a global symmetry. The \(C8\) construction first propagates three more steps on the left, \(-12\to-9\). There are 434 full matching patterns on its affected labels \([-16,-6]\); embed their nonzero unit rows in the common 70 four-bit masks and gcd-normalize, obtaining 104 rays. For each compatible five-step matrix project those rows by the actual mask into that matrix's true initial state set and multiply. Overlooking additional matching compatibility of the two overlapping pieces only enlarges the cone. The right boundary is dual with the extra steps \(10\to13\). Every true boundary comes from nonnegative original prefix/suffix counts in these cones. The ratio at any fixed marked pair is \(L^TNR/L^TAR\), with \(A\) the total central matrix and \(N\) the hit matrix; combine rays using the actual denominator \(L^TAR\), never equal weights. Zero-mass ray pairs may be discarded. There are six shifted placements: the candidate at \(-3\), for example, is the bare comparison \((-1,0)\) with shift \(-2\); the candidate at \(+2\) is the second comparison with shift \(+2\). The maximal boundary read is thus within 18 labels of \(c\).
+
+Enumerate \(W8\) matchings by the first unsettled endpoint, with leave-out or each allowed unoccupied mate of span 5,6,7. The 35,557 literal patterns have 111 self-mirrors and 17,834 reflection representatives; take **both** oriented comparisons per representative (35,668) and transport the certificate by true reflection and order dual. The full independent integer run verified the lower \(44/100\) with \(C5\) alone on 54,240,496 nonzero distinct ray pairs. Its least lower ratio is \(4177216/9349313\), in the relative window with deletions \((-5,0),(-1,4),(3,8)\) at comparison \((-1,0)\); this is a lower ratio in a sufficient ray cone, not a globally attained sharp probability. For the upper signs \(2000N-(2000U_\delta)A\), 24,504 oriented cases already certify over \(C5\), and all other 11,164 certify over \(C8\). One can test each nonzero ray pair directly. The independent speed-up grouped the normalized right rays in integer intervals of mesh \(1/8192\) rounded outward, bounding each signed row by the appropriate endpoints. It certified 6,471,184,002 deduplicated ray pairs via 9,830,905 interval nodes and 127 exact terminal leaf checks; unlike 35,668 these are verification workloads, not distinct window hypotheses. This is a structured finite proof, not a new general D9 paper proof or original-key credit.
