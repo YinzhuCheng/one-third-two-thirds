@@ -189,3 +189,39 @@ For reproducibility the descriptions below give complete strict predecessor sets
   where the last difference refers to the limiting weighted bare counts. Taking parameters large in the specified order yields actual whole-poset counterexamples to a general \(7/18\) lower bound. This is **not** a width-five or D9 counterexample and the iterated limits are not a simultaneous limit claim.
 
 No new original obligations or grades are assigned. The private answer and its programs are not part of this record.
+
+### NEON-D9-1217-T: the exact unrestricted infimum is already approached in width five
+
+Keep the same one-exception hypotheses. With no degree or width bound the actual strict conclusion is
+\[
+ r>\frac{59-6\sqrt{74}}{19}=:r_*,
+\]
+and \(r_*\) is an infimum, not a finite equality. True width-five examples already approach it; no width-six hypothesis is needed for sharpness.
+
+Put \(q_*=(12\sqrt{74}-99)/19=1-2r_*\). Fix the same deletion word and true holes as above, but allow arbitrary early interval length. In addition to \(F_i\), define \(G_5=\binom{l+1}{2}\binom{h+2}{3}\) for five early slots with exactly two low slots below \(e\)'s release, and \(F'_5=F_5+G_5\). Five early slots with at most one low give the full \((N,Q)=(18,4)\), those with exactly two low give \((15,3)\) (precisely the three orders with \(e\) second are removed). At price \(q_*N-Q\), these provide at least \((18q_*-4)F'_5\), since \(15q_*-3\ge18q_*-4>0\).
+
+The only individual fiber that can have \(Q/N>q_*\) is \((13,3)\); all the other nonempty types have \(Q/N\le2/9<q_*\). A \((13,3)\) fiber has the first four slots early with at most one low, and only the last raw hole \(j\) beyond the \(e\) deadline while within the common \(C,R\) deadline. If there are \(k\) such possible late holes, the entire debt is at most \((3-13q_*)kF_4\). As disjoint donors take three early slots from \(F_3\) and the last two weakly ordered slots from those \(k\) late holes. There are \(F_3\binom{k+1}{2}\) such genuine fibers, each with the three early orders of \(b,u,e\), the two late orders of \(C,R\), and \(Q=0\). The five-early, one-late and two-late classes do not overlap.
+
+If \(h=0\) there is no debt. Otherwise let \(a_0=h+2,\ Z_0=\binom{h+2}{3}\). Direct binomial identities give
+\[
+ F_3=Z_0(a_0+3l)/a_0,\quad F_4=Z_0(a_0+1+4l)/4,\quad
+ F'_5=Z_0[(a_0+1)(a_0+2+5l)+10l(l+1)]/20 .
+\]
+Subtracting \(4F_4^2/5\) from \(F_3F'_5\) gives the positive factor \(Z_0^2/(20a_0)\) times
+\[
+ a_0(a_0+1)+6(a_0+1)l+(15-a_0)l^2+10(a_0+3l)l(l+1);
+\]
+the last term absorbs even \(-a_0l^2\). Thus for \(w=kF_4/F'_5\) it suffices that
+\[
+q_*\ge\max_{w\ge0}\frac{4+3w}{18+13w+12w^2/5}.
+\]
+The derivative has sign \(5-48w-18w^2\); the maximum is at \(w=(\sqrt{74}-8)/6\) and equals \(15/(33+4\sqrt{74})=q_*\). With real debt the strict product bound makes the finite payment strict, and without debt each nonempty fiber is already strict. The result is on the original whole law, because all payments happened within a single deletion word before restoring its natural weight.
+
+**A true width-five sharp family.** In the head above take \(D(e)=\{a,u\}\). Keep a chain \(T_1<\cdots<T_m\) waiting only \(a,v\), then a chain \(Z_1<\cdots<Z_s\) with first point waiting \(T_m,b,u,e\) but not \(C,R\), and an \(X\)-chain of length \(n\) whose first point waits \(Z_s,C,R\). Add no other relations except transitivity. The antichain \(\{C,S,R,e,T_1\}\) and chain cover \((a,v,T,Z,X),(u,C),(b,R),(S),(e)\) certify width five. At fixed \(m,s\), let \(n\to\infty\) first. In a held word without \(X\), its first true release \(\max(Z_s,C,R)\) has already received every other label except possibly \(S\). If \(S\) is later it has \(n+1\) slots in the new chain; if earlier there is only one restore. Thus the limiting base words are the actual \(S\)-late class. In its \(a\)-first part, \(a,v,T_1,\ldots,T_m\) form a carrier of exactly \(m+2\) early slots; the \(s\) late slots are the successive \(Z\) locations. The five-mark counts are
+\[
+ Z_a=18\binom{m+6}{5}+13s\binom{m+5}{4}+6\binom{s+1}{2}\binom{m+4}{3},\quad
+ Q_a=4\binom{m+6}{5}+3s\binom{m+5}{4}.
+\]
+These are respectively the all-early, one-last-late, and two-last-late terms from the true slot calculation. In the \(b\)-first part \(Q_b=0\), and its actual count is \(6\binom{m+5}{4}+4s\binom{m+4}{3}+2\binom{s+1}{2}\binom{m+3}{2}=O(m^4)\) when \(s=O(m)\). Now let \(m\to\infty\) with \(s/m\to\alpha=(\sqrt{74}-8)/30\). The leading \(Z_a\) is of order \(m^5\) and \(q\to(4+15\alpha)/(18+65\alpha+60\alpha^2)=q_*\). This reconstructs the infimum by true finite width-five instances with arbitrarily large parameters in the indicated order, not by replacing their original law with an abstract mixture.
+
+**Sharp value at \(\nu(b)=14\).** In the preceding degree-threshold model instead take only \(T_1,\ldots,T_9\) and make \(z\) wait for both \(C,R\) as well as \(T_9,b,u,e\); let the growing \(X\)-chain wait \(z\). The width remains five and \(\nu(b)=14\). With \(S\) late the fixed true count is \(Z=60060,Q=12012\); adjoining \(X_n\) multiplies that class by \(n+1\). The early-\(S\) residual has fixed positive \(Z-5Q\). Hence all finite values are above \(2/5\) and tend to it. It is the normalized residual \((Z-5Q)/Z\), not the unnormalized integer numerator, that tends to zero. Neither of these sharpness families is claimed to meet D9. No directory change.
