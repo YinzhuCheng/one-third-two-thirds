@@ -268,4 +268,6 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 - **NEON-D9-1217-AC（不计原键）**：[三根原律正文的两端纸笔与未闭边界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1e2c9fae632e9efae04c201dcedc037c4ba8e373/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L1054-L1104)。g39/55、全普通外点真的 >s、真 U(v)⊆U(F) 下，Pr(v≺F)≥533/1518；另加 V≤0 得上端2/3。锐例 U=+72，不能把它用于额外 U≤0 的锐性。3487生成记录/1607去重码转独立校准；Q3 四词混合只反局部约束充分性，非真实偏序、主猜想未闭。 [AF 同一三根机制的三份真控制](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7d1d09a8139faaac0c498a86665ba435d3d030c6/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L1106-L1120)：两份宽四真反例否定扩大后的固定 Q2 对组；另 14 点 D9 中五条 s 边及 FC 全失衡但 vF/vC 平衡，不是 Q3 反例。目录不动。
 
+- **W5 双 D23 cid498，同一 F 键的独立备选（F→F）**：[四个真原别名及四头原律重构](https://github.com/YinzhuCheng/one-third-two-thirds/blob/63d52fd44ee05dc8bec957483c9aca6b502c1aa3/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L2635-L2686)。只在 |Y|=2 承重：3473节点、1491通过叶、251真死叶、28993乘子判；B_* 必读诱导极小元，短前驱只用式(9)。不替其他旧核，不动目录统计。
+
 维护时只在出现新的可复核来源后更新相应行：核定规范键与全部原别名，注明适用量词和真实原权；区分旧判号核、整项覆盖与现役接收。只有新接收行能支持等级或净增，局部证明和旧名单不能替代。参见[三轮协作试点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4225de076c59c59e059018519c89ed4a39c49607/research/d9/RESEARCH_HANDOFF_PILOT_2026-12-15.md)与[机制图 M4](https://app.notion.com/p/43305a5b7caa8149abd1f0ff79a74cc6)。
