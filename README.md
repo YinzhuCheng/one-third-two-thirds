@@ -1,7 +1,8 @@
 ## 研究总入口｜按范围进入
 
 - [D9 原目录](research/d9/README.md)：最大不可比度至多 9，按真实宽度查原键与验收。
-- [Early Prefixes／不限度数](research/early-prefixes/unrestricted/b6/README.md)：B.6 专题、原行证明与核验器，不并入 D9 原目录。
+- [Early Prefixes B.6／不限度数](research/early-prefixes/unrestricted/b6/README.md)：原行证明与核验器，不并入 D9 原目录。
+- [Early Prefixes §12／D9 限定](research/early-prefixes/d9/section-12/README.md)：外论文 §12 原行及替代证明，另计于 B.6 与 D9 原目录。
 - [通用机制](increments/2026-10-19/START_HERE.md) · [历史档案](CURRENT_RESEARCH.md#research-archive)：按机制续读，旧快照不代替现役验收。
 
 先展开[研究目录](research/README.md)，或查看[起读路线](00_START_HERE.md)。GitHub 保存可独立复核的证明与验收；Notion 用于浏览机制。
