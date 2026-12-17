@@ -1644,3 +1644,73 @@ This is a full native bridge to the [existing strong-gate paper theorem](https:/
 The paper theorem gives \(L_{vu,\mathcal E}\ge80,71\) on every complete true exterior word respectively. Under the native strict-majority reference \(ba,vu\) are both true inverse events; summing their raw scores rules out that original reference. The two old structured-finite obligations are now independently discharged without their former \(2363,2688\) variable cutoff signs, by the early-prefix and analytic window estimates of the paper theorem. This is **two W4 F→P**, no net coverage gain. The low-head m5/m7 source keys (ord33 and 41) are not part of this receipt; their earlier \(3012,3570\) counts and all other grades are unaffected here. W5 is untouched.
 
 Positive old F is the precise [four-key receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ebb9f0bfeb6135a3d4fc996ceb23a23050a31a6c/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1456-L1462), with no intervening accepted exit for either high key. In increasing \(m\), compact outer JSON plus LF SHA-256 of the two typed tags / grouped raw aliases / original-colex grouped aliases is `90f91bfccd91a68620f8771a226f5d59f9f527240d81f8b82e3860b68b429b66` / `3c9c019b432c165a583866e15268d74737983a4d56463155287aec8d69c7c451` / `cd465b567a35ce3abea14bd88569b3220688d0f3c806e60474a893923c22208a`, using the same codec as above. Each key has exactly one original alias.
+
+### W4 native \(m=5,7\): the other two short-chain keys become paper
+
+For the two **lower** marks in the original four-key finite receipt, retain the true seven-head \(H=(a,b,u,v,c,R,S)\) of masks \((0,0,1,1,2,3,m)\), original two-point private chain \(P\setminus\uparrow a=\{b,c\}\), width at most four and D9. On each complete true exterior word \(\mathcal E\), use
+\[
+ K_4=4\delta(ba)+\delta(vu)+\delta(cR)+\delta(Sc).
+\]
+All four are actual incomparable reversals to \(\mathtt{0123546}\). This is a fixed alternative to both old banks and to the four-unit finite proof. No conditional strict \(b\)-minority is assumed in the signed sums; the full original strict-majority hypothesis is used only after adding them.
+
+### Fixed head moments and the first three real releases
+
+All exterior points wait for \(a\), so \(a\) is truly early before the first exterior point. For its actual early ideal \(I\), put \(Z_I=e(H[I])\) and \(B_I\) equal to its signed count with every not-yet-determined hit of two late labels omitted. In a true late restore adding \(j\) unit hits, the signed contribution is \(B_I+3jZ_I\); the \(ba\) comparison is already decided because \(a\) is early. The following are fixed bare \((Z_I,B_I)\) moments, obtained by the last-name ideal recurrence with actual \(ba,vu,cR,Sc\) hits:
+
+| \(I\) | 9 | 11 | 13 | 15 | 19 | 23 | 27 | 31 | 35 | 39 | 43 | 47 | 51 | 55 | 59 | 63 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| No \(S\) | \(1,-4\) | \(3,0\) | \(2,-11\) | \(8,-20\) | \(3,12\) | \(6,12\) | \(6,30\) | \(20,46\) | \(2,-2\) | \(5,-11\) | \(5,4\) | \(18,-27\) | \(5,10\) | \(16,11\) | \(16,59\) | \(70,89\) |
+
+| \(I\) | 69 | 71 | 77 | 79 | 87 | 95 | 103 | 111 | 119 | 127 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| \(m=5\) | \(1,-4\) | \(4,-4\) | \(3,-9\) | \(15,-9\) | \(10,20\) | \(45,102\) | \(9,0\) | \(42,18\) | \(35,31\) | \(192,240\) |
+| \(m=7\) | — | \(3,0\) | — | \(11,4\) | \(9,21\) | \(40,104\) | \(8,4\) | \(37,35\) | \(33,36\) | \(180,264\) |
+
+The two real four-antichains \(\{u,v,c,R\},\{v,c,R,S\}\) force the actual first exterior to wait for at least one of \(c,R,S,v\). Use that order for the case split on its full support; the actual early ideal can contain other marks too. The empty word gives 240 or 264 directly. Write \(T(n)=n(n+1)/2\), \(Z(p,q)=pq+\min(p,q)\), and \(H(p,q)=\sum_{j=1}^q\min(j,p)\) for the exact two-name restores and first-before-second count. Thus \(H(p,q)+H(q,p)=Z(p,q)\).
+
+* If the first point waits for \(c\), all compatible early moments are positive and remaining hits only help.
+* If it waits for \(R\), \(b\) is early. When \(u\) is late, fix \(u,S\)'s actual positions and restore \(c,v\) in windows \(C,V\le6\). The early moments give at least \(59+4C+10V-2Z(C,V)\ge59+4C+8V-2CV\ge59\) by the rectangle corners. When \(u,v\) are early, the true \(c,S\) windows \(C\le4,S_0\le6\) give \(240+89S_0+18C-27Z(C,S_0)+54H(S_0,C)\ge240+89S_0-27S_0^2/4\), using \(H(S_0,C)-H(C,S_0)\ge-S_0^2/4\). With a fixed late \(v\), the two windows have at most one extra same-hole split each; their bound is \(31+11S'-11Z(C',S')+15H(S',C')\), \(C'\le5,S'\le7\). Its increments in \(S'\) are nonincreasing (the kink of the last two terms has net nonpositive change), so use the zero and maximal endpoint. It is \(\ge-107\), or \(\ge-19\) for \(S'\le3\). There are at most four physical late \(v\) positions. At \(S_0\le2\) the early \(v\) reserve is \(\ge240\); at \(S_0\ge3\) it is \(\ge446.25\). This single reserve pays all such debts in the same exterior word.
+* If it waits for \(S\), \(u\) is early. With \(v\) early, late \(c,R\) lengths \(C,R_0\), and \(h_i=\min(i,R_0),p_i=(R_0-i+1)_+\), the actual lower sum is
+\[
+ A_S=240+102R_0+18C+\sum_{i=1}^C(36p_i-9h_i-9T(h_i))\ge240.
+\]
+Here the part \(9T(h_i)\) conservatively counts late \(b\)'s at most \(k\) real positions before a given \(R<c\) position \(k\); \(C\le4\) gives \(\sum(h_i+T(h_i))\le11R_0\). With an actual late \(v\) fixed, the same split gives \(31+20R_0+\sum_{i=1}^C((8-i)p_i-4h_i-4T(h_i))\), \(C\le5,R_0\le6\), with nonincreasing increments in \(C\). At \(C=5\) the seven \(R_0\) values are \(31,18,3,-7,-5,16,61\); \(C=0\) is positive. Hence the shared early \(v\) sum pays the at most four debts of 7. The \(m=5\) genuinely late \(b\) remains in these groups.
+
+### First \(v\)-release: the joint \(S\) cutoff has just two endpoints
+
+When \(v\) is early and \(u\) late, fix \(u,S\) and restore \(c,R,b\) with \(C\le6,R_0\le7\). The early moments (59,27,43,11 for the \(b\)-early terms) and the per-order \(b\)-late lower \(-4+3[cR]\) give
+\[
+ 59+30R_0+4C+\sum_{i=1}^C((9-i)p_i-4T(h_i))
+ \ \ge\ 59+30R_0-4\sum_{i=1}^{6}T(\min(i,R_0)).
+\]
+The eight values for \(R_0=0,\ldots,7\) are \(59,65,55,37,19,9,15,45\).
+
+If both leaves are early, use \(c_0\le4,r_0\le5\) for the actual \(c,R\) late windows with \(S\) not restored. The whole early \(S\) reserve is the same \(A_S(c_0,r_0)\ge240\). Put \(S\) in the actual late outer hole \(j\le6\). Its true split gives \(C=c_0+[j\le c_0]\), \(R_0=r_0+[j\le r_0]\); the signed lower sum for this \(j\) is
+\[
+ D_j=89+46R_0+\sum_{i=1}^Cd_{ij},\qquad
+ d_{ij}=\begin{cases}
+ -27+(4-5i)p_i-20h_i-11T(h_i),& i\le j,\\
+ 27+28p_i+4h_i-5T(h_i),& i>j .
+ \end{cases}
+\]
+The bare \(c\)-early contributions are \(89\) with \(R\) early and \(46\) per \(R\) late. With \(c\) late, the possible \(R\)-early, \(c,R\)-late \(b\)-early, and all-three-late weights are \(-27+54[Sc]\), \(-20+24[cR]+24[Sc]\), and \(-11+6[cR]+6[Sc]\), respectively. In the last class the both-hit score is positive and can be dropped; count other actual \(b\) slots by the applicable initial interval before \(c,R\). This is the origin of the \(5i,11T(h_i),5T(h_i)\) debts. In \(m=7\) forcing \(b<_P S\) can only remove these charged negative pieces, and improving \(m=7\) early moments were not needed.
+
+For \(D_{j+1}\le D_j\) keep the **old dividing row \(j\)** while crossing the two real cutoffs. If \(j=c_0\), first delete the actual last \(c\)-row \(i=j+1\) still using its second formula: \(27+28p_i+4h_i-5T(h_i)\ge0\). At \(i=5\), \(h_i=5\) gives \(p_i\ge1\), and \(h_i=4\) is impossible at this actual split; smaller \(i\) are immediate by the same bounds. If \(j=r_0\), **next** remove the last \(R\)-position with that same old dividing row. Its lost contribution is
+\[
+ 46+\sum_{i=1}^{\min(j,C)}(4-5i)+28[C\ge j+1]+(C-j)_+(4-5(j+1))\ge12.
+\]
+For \(C\le j\) we have \(C\le4\) at this actual crossing, and for \(C>j\) bounding \(C\le5\) yields \(69+(5j^2-45j)/2\ge19\) on \(1\le j\le4\). In the synchronous crossing \(j=c_0=r_0\) the prior \(c\)-step has already reduced \(C\) to \(j\). **Finally** switch the surviving \(i=j+1\) from the second formula to the first: the difference is \(-54-(24+5i)p_i-24h_i-6T(h_i)\le0\). Consequently the true late-\(S\) cumulative lower bound is discretely concave; only zero and six matter.
+
+At the six endpoint track the **original** \(c\) hole \(i\le c_0\) and the unshifted \(h_i=\min(i,r_0),p_i=(r_0-i+1)_+\). Misses \(c\prec S\) from \(j\ge i\) occur \(7-i\) times with actual row \(i\): \(h_i\) is unchanged and \(p_i\) increases once in exactly \(p_i\) of those arrangements. Hits \(S\prec c\) from \(j\le i\) occur \(i\) times with actual row \(i+1\): \(p_i\) is unchanged and \(h_i\) increases once in exactly \(h_i\) arrangements. The \(j=i\) overlap retains **both** legal same-hole orders. Thus the miss term is \((7-i)d^-(i)+(4-5i)p_i\) and the hit term is \(i d^+(i)+4h_i-10T(h_i)\), with \(d^\pm\) the displayed two row formulas. Adding the early-\(S\) term yields
+\[
+ A_S+\sum_{j=1}^{6}D_j=
+ 774+424r_0+\sum_{i=1}^{c_0}
+ \bigl[54i-171+(68-16i+5i^2)p_i+(24i-145)h_i+(6i-96)T(h_i)\bigr].
+\]
+Here the constant part is \(240+102r_0+6(89)+46(7r_0)\). For \(r_0=0\), at most 189 is lost, giving at least 585. For \(r_0,c_0\ge1\), retain the first positive \(57r_0\), drop other positive \(p_i\) terms, and extend the remaining negative terms to four. The five lower bounds are \(447,241,150,294,775\). When \(c_0=0\) the constant is already positive. These finite one-variable endpoint substitutions and fixed early moments are all paper arithmetic; there is no multiaxis cutoff grid left. Both endpoints are positive, proving \(K_4>0\) on every complete true exterior word.
+
+### Exact low-head receipt and a width boundary
+
+Only ord33/cid10r4 and ord41/cid11r4 move **W4 F→P**. Their original phase-0/mode-0 colex entries are respectively `[[3,1],[8,1],[9,1],[12,1]]` and `[[3,1],[8,1],[9,2],[11,1]]`, as in the [four-key finite receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ebb9f0bfeb6135a3d4fc996ceb23a23050a31a6c/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1456-L1462). Neither had a later exit; the previous paper upgrade concerned only the disjoint higher \(m=13,15\). The two original tag / grouped raw / colex hashes in increasing \(m\) on the same compact outer-JSON-plus-LF codec are `9728617c0073ba8331d2b13a217664b1e5ac0b938af86edf7fc87460be12c777` / `df600ab304e96cdd6386dfd7df3c9918d1d1c3a475bfade2feb33709fd9016ca` / `dda0409fc62c17ac4ddc8c54b4d40feed2bce8943445c837c5acd58c638c2c0f`. The previously active \(3012,3570\) shape checks for these two keys are no longer needed, independently of the high-head transfer. No new coverage or W5 grade is implied.
+
+For the true wider \(m=5\) boundary, the complete masks \((0,0,1,1,2,3,5,5,79,167,167,1719,3775)\) have width five, D9 and strict \(b\)-minority. Here \(Z=29466\), \((\delta(ba),\delta(vu),\delta(cR),\delta(Sc))=(-516,-11946,234,12504)\), giving \(K_4=-1272\) on the whole law. The full \(K_c\) is the first eleven physical labels: interchanging the competing D5 marks replaces the early 79 option by 143 and the two 167 options by 103, so the true full convention chooses the displayed order. The example genuinely prevents indiscriminate removal of width four for \(m=5\); it is not a counterexample in either accepted W4 paper scope.
