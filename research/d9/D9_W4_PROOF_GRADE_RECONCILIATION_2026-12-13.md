@@ -1572,3 +1572,27 @@ Typed / raw group / full colex group SHA-256, recursively numeric-sorted compact
 **Ten F→P, ten aliases.** B's seven bindings were already replaced; all seventeen registered W4 bindings of this weak gate now no longer use their one shared 2,956-cutoff finite kernel. No inference on unpublished callers and no deletion of historical evidence. The older strong-gate 2,396 component is distinct; W5 and B.6 are not affected.
 
 **Current exact W4 grades:** paper **51,589 / 52,234 (98.76517%)**, 59,400 aliases; structured finite **275 / 334**; unclassified **370 / 504**. Accepted proof union **51,864 / 52,234 (99.29165%)**, 59,734 aliases. Both original denominators are unchanged.
+
+### D5/D7 with a genuine bare witness: four width-four originals, U→P
+
+These are precisely the following four W4 \(\mathtt{v\_first}\), phase 0/mode 0 normalized keys of the frozen 085 source (packet SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1). In the table the canonical tail follows \((0,0,1,1)\), with fixed positions \((0,1,2,3)\). Flat positions are zero-based. References and old colex banks are actual originals, not the replacement price.
+
+| exact alias group | flat positions | literal original words | original colex banks in the same order | canonical tail |
+|---|---|---|---|---|
+| cid42/r1+r3 | 251,253 | \(0123456,\ 0123546\) | \([[1,1],[8,1],[11,1]];\ [[1,1],[8,1],[10,1]]\) | \(5,5,7\) |
+| cid42/r2+r4 | 252,254 | \(0123465,\ 0123564\) | \([[1,1],[10,1],[11,1]];\ [[1,1],[10,1],[11,1]]\) | \(5,7,5\) |
+| cid42/r5+r6 | 255,256 | \(0123645,\ 0123654\) | \([[1,1],[8,1],[10,1]];\ [[1,1],[8,1],[11,1]]\) | \(7,5,5\) |
+| cid47/r1+r2 | 269,270 | \(0123564,\ 0123654\) | \([[1,4],[6,1],[9,3],[10,2]];\ [[1,3],[7,2],[8,1],[10,2]]\) | \(7,7,5\) |
+
+Numeric-sorted compact outer array plus one LF, typed / raw group / full colex group SHA-256:
+\[
+ \mathtt{5e06d12293e16235221b18490809aad7caf6481e2dea0754365d9d31ecbb69bc}
+ \ /\ \mathtt{b00376293da8eb8fe8bf83b4f5d1dcb83a28c449c0a5ffcbe9865f100a8c7323}
+ \ /\ \mathtt{2fdf5f62f73b2da5631890d38e42453aea518ba5d3347f973b57c202bd69796d}.
+\]
+
+The [sharp two-direction paper theorem and the actual canonical entrance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fcbb6aef0c9b93e6a2c50eb26d792c5ca6866ef0/research/d9/D9_TWO_UNEQUAL_ROOTS_COMMON_THREE_COMPARISONS_PAPER.md#L48-L159) apply to the complete original law. The two true physical heads are \((0,0,1,1,5,5,7)\) and \((0,0,1,1,5,7,7)\); the genuine \(G\) is of type \(5\) or \(7\) in the theorem's names. A true exceptional continuation missing both \(u,v\) would have a minimal such point with complete support contained in \(\{a,b\}\), hence physical mask at most \(3\), strictly preceding the printed root \(5\) in the same complete \(K_v\) with its first four labels retained. Therefore each actual exterior word has the required first support, without assuming mode-0 exhaustion. Each of the eight literal references gives \(b\prec_T u\prec_T v\), so the fixed reverse directions \(u\prec b,\ v\prec u\) are legitimate. The price \(51\delta(ub)+10\delta(vu)\) is strictly positive for every original exterior word and replaces the old bank for the required implication; it is not an identity of banks. No residual cutoff kernel is charged to these four obligations.
+
+**Positive residual join.** The independently rebuilt [frozen 384-key / 506-alias width-four v-first residual](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1260-L1275) matches the published typed and raw digests. [Replay all subsequent width-four transfers](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a5076d9c9b2d297162b61c6484d3e6ff947a290/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1277-L1574): the U-removing v-first transfers consume 75 keys / 77 aliases (F→P steps do not consume U). The resulting \(309/429\) exact v-first U residual (total \(370/504\) across entrances) contains all four groups, with no overlap with subsequent P or F uses. After this transfer v-first U is \(305/421\). The two-chain residual, W5 ledger and unrestricted B.6 remain unchanged.
+
+**Four W4 U→P, eight original aliases.** There is no F→P move or historical kernel retirement in this batch. **Current exact W4 grades:** paper **51,593 / 52,234 (98.77283%)**, 59,408 aliases; structured finite **275 / 334**; unclassified **366 / 496**. Accepted proof union **51,868 / 52,234 (99.29931%)**, 59,742 aliases. The denominators are unchanged.
