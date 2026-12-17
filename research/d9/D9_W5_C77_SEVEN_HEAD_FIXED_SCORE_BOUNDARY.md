@@ -2017,3 +2017,87 @@ Write \(h_i\) for the number of exterior labels before the first true exterior s
 **Structured finite sharpening.** For each \(m\), retain all integral cutoff vectors satisfying these caps, true head-edge inequalities and the nested-successor inequalities, a conservative family of 846 vectors. For a fixed vector count by states \((I,k)\) of present head ideal and already used exterior names. Append a fixed head label \(j\notin I\) only when its complete head predecessors are in \(I\) and \(k\le h_j\), scoring the four inverse hits by the already present labels; advance the exterior only if every head label with \(h_j\le k\) has appeared. Follow an actual fixed exterior word through \(k=\max h_i\); all farther names are forced after all head labels by the first real successor cutoffs and the fixed word, not necessarily by every farther name being a genuine common successor. This preserves the true full completion count. The two exact minima of \(F_E/Z_E\), by integer cross multiplication, are \(1962/4737\) and \(1919/4411\), both uniquely at \((0,1,1,0,1,1,2,5)\). Thus the two structured quantitative values of \(q\) are \(11707/33159,\ 10932/30877\). These ratios are genuinely attained on the corresponding real heads with the full appended masks \((9,319,895,1919,3967)\); the exact \((Z,N(Yv),N(RY),N(TR),N(ST),N(ba))\) are \((4737,1160,1979,1899,1590,1380)\) and \((4411,940,1979,1776,1487,1054)\). This certifies the signed ratio, not sharpness of the universal best-pair probability.
 
 If a new extension law only reweights each old word by a positive weight with ratio of largest to smallest at most \(r\), an event with old probability \(p\) has new probability between \(p/(p+r(1-p))\) and \(rp/(rp+1-p)\). The same former pair remains balanced whenever \(r\le2q/(1-q)\), namely \(11707/10726\) or \(21864/19945\) for the sharpened bounds. This is a sufficient reweighting criterion, not an assertion that additions of new real poset labels must satisfy the ratio. The old \(Y\)-first source grades, both width totals and all catalogue obligations are unchanged.
+
+## Double D23, W5 cid498: reduced structured proof for the complete true source
+
+On the true ideal \(H=(a,b,u,v,R,T,S,E,Y)\) with complete physical masks \((0,0,1,1,7,7,7,23,23)\), use the same earlier six-direction alternative (C77.17)
+\[
+ K_2=31\delta(ub)+10\delta(TR)+14\delta(ST)+\delta(Rv)
+                  +4\delta(ES)+4\delta(YS).
+\]
+The native literal score in the frozen 702 bank has different weights and directions. For the four accepted aliases choose \(T,S\) once according to their actual reference order; the children \(E,Y\) have equal weights. This proof uses genuine width at most five and D9. It does **not** impose the old auxiliary condition of no bare \(D39\), nor any strict minority premise for signed positivity. The actual \(\{v,T,S,E,Y\}\) is a five-antichain. Since the head is a genuine ideal, every first exterior point waits for at least one of those five; this true gate is invariant under both alias swaps. No unseen support can be removed by merely replacing the physical reference order with its normalized one.
+
+Write \(m=2\) for the number of displayed D23 children (the separate \(m=1\) branch below uses its own hypotheses). For each complete ordinary exterior word, the per-word price is \(D+93[ub]+3[Rv]-64\), where \(D=30[TR]+42[ST]+(24/m)\sum_{\text{child }X}[XS]\). Fix true exterior order throughout.
+
+**Late \(b\), analytical.** If \(b\) is in exterior hole \(j\ge1\), the true first exterior waits for \(v\) (all of \(R,T,S\) and the children wait \(b\)), so \(v\) is early and \(Rv\) never hits. If \(h_u<j\) all words hit \(ub\) and leave at least 29. Otherwise, at fixed restored roots and children, the true \(u\)-positions include \(j+2\) before \(b\) and one immediately after \(b\) in the same hole. In a fixed bare order of the \(3+m\) marks their feasible weak holes start at \(j\) and end by \(7-m\). The first empty-hole interval has mean at most \((7-m-j)/(4+m)\): swapping a larger first interval with any smaller later interval moves only some labels earlier and stays in the legal upper cutoffs. This bounds the average extra late \(u\) positions. When \(T,S\) are jointly restored after fixing \(R\) and the children, both have the same start and at most seven slots before splitting the other's hole. The first \(T\)-slot ensures \(\Pr(TR)\ge1/8\). When \(T\) has at least two slots, the two true same-hole orders give \(\Pr(ST)\ge3/16\); for a single slot \(TR\) is certain. Thus \(\mathbb E D\ge93/8\) in the fixed-mark averaging with the original number of restorations. Keeping the \(D\) gains on the guaranteed \(j+3\) positions only, the lower sum per fixed-mark restoration is
+\[
+ 29(j+2)-64\left(1+\frac{7-m-j}{4+m}\right)+(j+3)93/8>0 ,
+\]
+already \(11/2\) at the worst \(j=m=1\). No late-\(b\) coefficient grid is carried.
+
+### Four true cutoffs and their actual signed sums
+
+Suppose \(b\) is early; write \(t=h_T,s=h_S,e=h_E,y=h_Y\) with \(e\le y\) by equal-priced symmetry. For start \(a\) and actual \(R\)-hole \(i\), write \(\mathcal W_m(a,i;t,s,e,y)=(Z,D)\) for the count and weighted hits. It is zero when \(a>\min(i,t,s)\) or \(i>e\). Restore the children at \(i\le p\le e,\ i\le q\le y\) (use only \(p\) when \(m=1\)); tied children have two real orders. The resulting ordered marked tape \(L\) is \((i,p)\) or \((i,\min(p,q),\max(p,q))\). Write \(A=t-a+1+\#\{L_h\le t\}, B=s-a+1+\#\{L_h\le s\}, k=\min(A,B)\), \(c=\min(A,i-a+1)\). In this tape
+\[
+ Z_0=AB+k,\quad N_0(TR)=cB+\min(c,B),\quad
+ N_0(ST)=\binom{k+1}{2}+(A-k)B.
+\]
+For a child in zero-based tape position \(h\ge1\), its hit count \(X\prec S\) is \(Z_0-d_hA-\min(d_h,A)\), where \(d_h=\min(B,L_h-a+1+h)\). These formulas retain the additional actual order when two restores share a hole. Accumulate \(Z_0\) and hits with weights \(30,42,24/m\).
+
+To count \(v\) in genuine hole \(\ell\), set \(\phi_\ell(x)=x+[\ell\le x]\), and range \(r\) from \(i+[i>\ell]\) to \(i+[i\ge\ell]\), including both same-hole orders. Define
+\[
+\begin{aligned}
+ V_\ell(i)&=3\sum_r (D-(33-3[r\le\ell])Z)\big|_{\mathcal W_m(0,r;\phi_\ell(t),\phi_\ell(s),\phi_\ell(e),\phi_\ell(y))},\\
+ B_i&=(5D-134Z)\big|_{\mathcal W_m(0,i;t,s,e,y)}+V_0(i),\\
+ A_{a,i}&=(3D-192Z)\big|_{\mathcal W_m(a,i;t,s,e,y)} .
+\end{aligned}
+\]
+The five \(B_i\) prefix orders represented before \(V_0\) have \(v\) before the last of \(a,b,u\), two hitting \(ub\); the other three are counted inside \(V_0\). A late \(u\) uses \(A_{a,i}\); a late \(v\) forces early \(u\) at the true first-exterior gate. Each of \(u,v,R\) supplies a physical initial set of possible gaps, so it is safe to include every optional negative part and to discard its positive part.
+
+**Correct true late-\(v\) gate.** The exposed five-antichain forces \(s=0\) or \(e=0\) or \(t=0\) whenever \(v\) is truly late. The formerly omitted subcase \(t=0,\ s,e>0,\ i>0,\ \ell\ge1\) does not require another sign test: \(\phi_\ell(t)=0\), the \(R\)-hole stays positive, and \(A=1\) in the two-root restore. Thus \(TR\) always hits and the true \(ST\) fraction is \(1/(B+1)\ge1/10\) since \(B\le9\). So \(D/Z\ge30+42/10>33\), \(V_\ell(i)\ge0\), and its optional negative part is zero. This supplies the previously missing bare-\(D39\) possibility by actual order, not a new canonical exclusion.
+
+For the retained signs put
+\[
+ B_i^- = B_i+\sum_{a=1}^{\min(i,t,s)}\min(0,A_{a,i})
+          +[s=0\ \lor\ e=0\ \lor\ (i=t=0)]\sum_{\ell=1}^{4-m}\min(0,V_\ell(i)),
+ \qquad
+ \mathcal B_m=B_0^-+\sum_{i=1}^{e}\min(0,B_i^-).
+\]
+The narrower last indicator here is valid only **after** the preceding analytical zero-debt proof for \(m=2\) (or under the separate single-child no-bare-\(D39\) hypothesis). The actual \(R\) first-hole basis is never discarded. Thus \(\mathcal B_2\) lower-bounds the original \(b\)-early sum. The case with no late-\(b\) words is already included.
+
+| \(t\backslash s\) | 0 | 1 | 2 | 3 | 4 |
+|---:|---:|---:|---:|---:|---:|
+| 0 | 7000 | 7278 | 6632 | 1432 | 4896 |
+| 1 | 10398 | 11724 | 11812 | 7812 | 152 |
+| 2 | 13796 | 16360 | 17496 | 17394 | 1344 |
+| 3 | 17194 | 20996 | 23370 | 24316 | 24024 |
+| 4 | 20592 | 25632 | 29244 | 31428 | 32184 |
+
+Entries are the exact minima over \(0\le e\le y\le5\); there are **525** load-bearing four-cutoff signs and 1,400 \(R\)-hole groups. The reduced computation uses 5,154 internal \(\mathcal W_2\) calls, 3,652 distinct unshifted inputs and 2,868 distinct translated inputs; these are implementation counts, not additive sign denominators. The independent cross-check using the broader late-\(v\) indicator evaluates 5,534 calls, 3,788 unshifted inputs, 3,004 translated inputs, and agrees on **all** 525 values. The additional evaluations verify the analytically zero debt; they are not proof-bearing. The unique minimum \(\mathcal B_2(1,4,5,5)=152\) is attained by the true appended chain \((31,575,1599,3647,7807)\), with \(Z=20350,\ N(ba)=5890,\ K_2=152\). The new full-ordinary-word bound 152 and the old 27 are not the same conditional groups.
+
+The native full masks \(H+(39)\) give a real width-five, degree-eight, strict-minority compatible 23,23 canonical entrance (two tied physical orders swapping the children). For r1/r2 this is the precise bare-\(T\) late-\(v\) control omitted by the old indicator. The true totals are \(Z=3120,\ N(ba)=960,\ K_2=15630\); the formerly omitted late layer has 168 words, signed sum 1962. Under r4/r5 the same physical 39 instead waits for \(S\), so already has \(s=0\). The general true-antichain proof covers all four aliases independently of this calibration.
+
+### Exact current W5 source
+
+Frozen native 085 phase 0/mode 0, one \(v_{\rm first}\) normalized key: cid498/r1,r2,r4,r5, flat zero-based ordinals 1552,1553,1555,1556. Actual words `012345678`, `012345687`, `012346578`, `012346587`; their entire original colex lists are `[[6,1],[9,1],[12,1],[16,1]]`, `[[6,1],[9,1],[15,1],[16,1]]`, `[[8,1],[9,1],[11,1],[16,1]]`, `[[8,1],[9,1],[14,1],[16,1]]`. Every new fixed comparison is a valid inverse under the stated actual swaps; the price is not the old four-unit original bank. Exact normalized tag / colex-explicit group SHA-256 `71d5f16dfcff3a397da148ef9e23c91b79862176703785faa14f7daa106db8f8` / `e4800c32dc30e3ba6e6b0049fea22a2c476301116f0809f6c2e40429f7c5e56f`, one compact JSON+LF record, grouping all four original aliases.
+
+All four aliases positively match the [W5 accepted 702 cohort](https://github.com/YinzhuCheng/one-third-two-thirds/blob/27e98b7c0f3a8e4f9bc5154ff953bc445547b29e/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L71-L86), original rows 367/179/512/650 (archive SHA-256 `5d9b2377595debfae5d111cc222a6d2c90d136069be5d2a53ac30b0711766793`). The 834 net candidate intersection is empty and none of the original early or subsequent paper routes admits this key. The 3466 source history also independently binds these original-price rows. The same complete obligation now has the above **F→F** proof route, with no new key or paper increment. The different old 3,503 prefix-support forms and 5,835 late-slot parameter groups of the earlier mathematical alternative do not carry this route; the entire shared original 702 cohort is not withdrawn, and its older literal-price proof is retained as historical evidence.
+
+
+### Single true D23 with two omissions: a separate whole-law mechanism
+
+Here the marked head contains just \(E\) of true complete mask 23, there is **no** bare 39, and every ordinary outside point waits for at least one of \(v,R,T,S\), as in the existing single-child theorem. Let \(L\) be the actual outside points above neither \(v\) nor \(S\). This is a true exterior lower ideal. For the same price \(K\) with \(8\delta(ES)\) replacing the two child terms, \(|L|\ge2\) implies \(K(P)>0\). This does not rectify a failure of the double-child \(J\) price or add any new source grade.
+
+Indeed the same single-child four-cutoff expression \(\mathcal B_1(t,s,e,e)\) on \(0\le t,s\le5,\ 0\le e\le6\) has 252 checks and only four negative cells: \(s=5,e=6,t=1,2,3,4\), respectively \(-312,-2732,-5904,-3666\); every other cell is at least 94. In a potentially deficient actual word the first five outside points exhaust all \(S\)-missing outside points, by D9. Thus the entirety of \(L\) lies in this five-name initial set and misses \(E\) too (as \(h_E=6\)). Since \(v\) already has six true head misses, \(|L|=2\) or 3. A true exterior-minimal member of \(L\) can only have bare support 55: it waits neither for \(v,S,E\), must wait for a root, and cannot be a second bare 23 or a bare 39. Hence all \(L\)-names genuinely wait for \(R,T\).
+
+Take the same five actual initial exterior names, fix the internal \(L,N\) orders with \(N\) the other names of that set, and fix the entire literal suffix. Use only genuine interleavings in this same poset. For \(c_j\), the number with \(j\) \(N\)-labels before the first \(L\)-label, the allowed positions are an initial ideal of weak position tuples. With two \(L\)-names, the tuple \((j,k)\) is constrained only by \(0\le j\le k\le3\) and fixed upper bounds from the true first successors in the \(N\)-word; where the row is admissible, \(c_j=B-j+1\) with \(B\) the second upper bound. Hence \(c_1\le c_0,\ c_2\le c_0/2,\ c_3\le c_0/4\). With three \(L\)-names, \(c_3=0\); if \(c_2>0\) the last possible triple forces all ten to be valid, so \(c_0=6,c_2=1\). The same inequalities hold. This is real finite combinatorics of at most five names, not an assumed distribution across unrelated conditionals.
+
+On the beginning-\(L\) words \(R,T,u\) are truly early and the exact reconstruction gives at least 2407 at the common actual \(h_S,h_E=(5,6)\) (for each of \(h_v=0,1,2,3\)). On a word with \(j>0\), \(v\) is truly early, \(h_u=\min(j,d)\) where \(d\) is the number of fixed first \(N\)-names before their first true \(u\)-successor, or \(|N|\) if none. Keep the full \(b\)-early score with all allowed \(u,R,T\) cutoffs: for \(j=1,2,3\), fixed \(h_u=0,\ldots,j\), range \(h_u\le h_R,h_T\le j\), with \(h_S=5,h_E=6,h_v=0\), using actual \(u\) and \(R\) prefix sums, not the \(B_i^-\) relaxations. The 49 exact inputs \(\sum_{j=1}^3\sum_{u=0}^j(j-u+1)^2\) reduce to minima \((-312,1998)\), \((-312,-2732,-1659)\), \((-312,-2732,-5904,-4964)\). These nine entries use the separate strictly positive late-\(b\) removal above, not a new \(v\)-gate assumption. For \(d=0,1,\ge2\) the respective complete interleaving lower sums are
+\[
+ 2407c_0-312(c_1+c_2+c_3),\quad
+ 2407c_0-2732(c_2+c_3),\quad
+ 2407c_0-1659c_2-5904c_3 .
+\]
+All are positive by the real prefix inequalities, the last at least \(203c_0/2\). Interleaving classes are partitioned by their actual first-five set, paired internal suborders and suffix; words not in any adverse class were already positive. Thus one cannot claim \(K>0\) on every individual fixed exterior word here. The 252 checks and the 49 restoration inputs are a separate structured finite mathematical mechanism; neither enters the 525 double-child main proof.
+
+**One-edge stops.** Use \(J=55\delta(ub)+16\delta(TR)+18\delta(ST)+2\delta(vu)+7C\), where \(C\) is the average child center over all the displayed D23 children. For two children with \(L=\varnothing\), append \((31,575,1599,3647,7935)\) or \((31,575,1599,3647,8191)\). The latter adds exactly one true wait for \(Y\) at the final label; the whole \(J\) score changes \(-796\to3555\), with \(Z=17753,15750\) and \(N(ba)=5143,4566\). For the single-child head with one member of \(L\) and a true bare 55, the tails \((11,267,799,1855,55,8063)\) and \((11,267,799,1855,55,8191)\) keep that same 55 and change \(K:-9062\to24024\) by adding the same sole wait for the lone child. Here \(Z=37898,32874\) and \(N(ba)=10668,9260\). Both pairs are real D9 with strict whole-law \(b\) minority and respective widths five and four. These are stops for the crossed price selectors, not no-balance examples. Neither this single-child mechanism nor its boundary controls reclassifies any original key.
