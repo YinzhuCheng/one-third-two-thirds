@@ -759,3 +759,57 @@ h_b\le\min(h_C,g),\quad h_u\le\min(h_F,g).
 六列加权和为 \((-549706,-594026,-562506,-529786,-541306,-1881386)\)。故不分真实 \(C\) 首门时，在这个包络的五行上不存在一个固定的六方向非零非负权，使所有单词组评分非负。裸系数在 \(h_C=0\)／其余为 \(731:270\)，不是 73:27 的原恢复质量；按各 \(Z\) 归一才对应 \(2335464:2106134\)，也不能假定某个真实模型实现了这份组合。
 
 开放域不止 \(C\) 首门混合：\(\mathbb E_{\rm orig}g>2,\ g\) 非恒 3，且所有真实外极小元都不等 \(C\) 时，也没有由本节得到全域结论。不得把局部有限刻画写成第五类全证、\(Fe\) 的下端或普通平衡。零原键，宽度和 B.6 均不改级。
+
+## Three different roof releases: a static two-price selector with a true outer-word transfer
+
+Let the true ideal \((a,b,u,v,X,Y,Z)\) have complete physical masks \((0,0,1,1,7,5,15)\), and let every ordinary exterior be above \(a\) and above at least one of \(u,v\). Assume complete D9, but no width cap and no strict minority. Use \(\delta(ij)=3N(i\prec j)-N\) with \(N\) the actual extension count, and fix the chosen reference order of the three real roofs before seeing any exterior. If their order in that reference is \((x_1,x_2,x_3)\), write
+\[
+L_\lambda=\lambda\delta(ub)+\delta(x_2x_1)+\delta(x_3x_2).
+\]
+Let \(O\) be the set of ordinary outside points, \(M=\{e\in O:u\nless e\}\), and \(n=|M|\). This is a true ideal in the induced \(O\), not an ideal of all \(P\). Every \(M\)-point waits \(v\) and is truly incomparable with all three roofs, so \(n\le5\) by \(Y\)'s budget. For fixed order \((7,5,15)\) use \(\lambda=5\) if \(n\le2\), and \(\lambda=3\) if \(n\ge3\). For each of the other five orders use \(\lambda=3\) regardless of \(n\). The selected price is strictly positive in the **whole original law**; only the special \((7,5,15),n=3\) case may require combining exterior words. One selection is made on the actual complete poset, never on individual words or by conditional minority. This is structured-finite mathematics without a source-grade claim.
+
+### Why no common real coefficient works
+
+For physical order \((7,5,15)\) set \((D,A,B)=(\delta(ub),\delta(YX),\delta(ZY))\). Exact full-law counts for true D9 models are:
+
+| Complete exterior masks | \(n\) | \(N,N(ba)\) | \(D,A,B\) | \(L_3,L_5\) |
+|---|---:|---|---|---|
+| \((23,151,407,919,1943,4031,8127)\) |0| \(1511,434\) | \(208,-686,-335\) | \(-397,19\) |
+| \((11,139,395,927,1951,4031,8127)\) |3| \(3520,936\) | \(-226,497,284\) | \(103,-349\) |
+| \((23,11,267,779,1803,4031,8127)\) |4| \(13271,3528\) | \(-422,1174,913\) | \(821,-23\) |
+| \((23,151,407,919,11,4031,8127)\) |1| \(6610,1818\) | \(890,-2515,-499\) | \(-344,1436\) |
+
+The first two impose \(\lambda>1021/208\) and \(\lambda<781/226\), incompatible even for real \(\lambda\). The last two contain true interleavings; their integer scores sum with the actual numbers of completed words, not as equally weighted conditional probabilities.
+
+### Actual late-hole reduction and the shared finite arithmetic
+
+For a fixed complete real exterior let \((b,u,v,x,y,z)=(h_b,h_u,h_v,h_X,h_Y,h_Z)\) where \(h_i\) counts exterior points before the first true successor (or all exterior points if none). Upper bounds are \(b,v\le5,\ x\le6,\ y\le5,\ z\le7\), with \(b\le x,z,\ u\le x,y,z,\ v\le z,\ \min(u,v)=0\); \(h_a=0\). The lowercase names in this paragraph refer to actual cutoff numbers, not to a renaming of the literal head.
+
+Late \(b\) is already positive if \(u\) must precede \(b\). Otherwise \(v\) is early and the three roofs can be taken after the fixed \(b\) hole \(j\); an early physical \(Y\) already forces \(u\prec b\). The availability of \(u\) immediately after \(b\), before all three roofs, depends only on \(h_u\ge j\) and is thus common to the real restorations being grouped, not an extra condition on a selected roof arrangement. Keep three distinct early \(u\) donors (the two orders relative to \(v\) in the first hole and just before \(b\) in the \(j\)-th hole). For each actual triple restore there are at most \(K\) late \(u\) holes, with \(K\) the first root hole counted from after \(b\). Put \(T=[x_2\prec x_1]+[x_3\prec x_2]\); the total lower bound for that group is \(3(2\lambda-2)+12T-(\lambda+2)K\). With common-origin lengths \(\alpha\le\beta\le\gamma\) the total restoration count is \(\alpha(\beta+1)(\gamma+2)\); true tail counts give \(\mathbb EK\le(\alpha+1)/2\le3\). The two-path mean is at least \(p+q\), where \(p=(\alpha+1)/(2(\beta+1)),\ q=(\beta+2)/(2(\gamma+2))\): the three longer-before-shorter probabilities are \(p,q,2pq\), and \(p,q\le1/2\). Since \(p+q\ge\sqrt2/3+1/18>1/2\), the whole late-\(b\) block is positive for both prices, independently of the early block.
+
+The rest takes \(b=0\). If \(v>0\) then \(u=0\). For \(v=0\) a new real late \(u\) hole has all three roofs after \(u\); the same path bound gives \(\mathbb ET<3/2\) in that added stratum, whose mean score is \(<-\lambda-2+9/2<0\). Thus use the worst \(u\) endpoint \(\min(x,y,z)\) for price 3, or \(\min(2,x,y,z)\) for price 5 on \(h_u\le2\). A uniquely longest cutoff beyond the other active cutoffs adds only holes after all other marks; its price dependence is affine on that end segment, including its threshold. Retain only \(x\le\max(y,z)\) or \(x=6\); \(y\le\max(x,z)\) or \(y=5\); \(z\le\max(x,y,v)\) or \(z=7\). The \(v\) term must not be dropped from the real \(Z\)-threshold.
+
+For exact reproduction take each of the 75 actual bare head words \(\sigma\), with labels still physical. Use \(f_0(0)=1\) and other initial entries zero; then \(f_k(j)=[j\le h_{\sigma_k}]\sum_{i=0}^j f_{k-1}(i)\). The final sum \(\sum_jf_7(j)\) is that word's true weight. Multiply it by \(\lambda(3[ub]-1)+3T-2\) for the fixed reference under test and sum. Every restored word contributes once; all actual same-hole orders remain distinct. The exact minima are:
+
+| \(v\) | inputs per price | \(7,5,15;\ 3\) | \(5,15,7;\ 3\) | \(15,7,5;\ 3\) | \(15,5,7;\ 3\) | \(7,15,5;\ 3\) | \(5,7,15;\ 3\) | \(7,5,15;\ 5\) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|0|160|68|135|180|165|107|114|64|
+|1|144|24|217|331|298|96|127|236|
+|2|129|−96|312|507|453|113|141|252|
+|3|115|−211|420|708|630|188|156|157|
+|4|102|−312|541|934|829|339|172|72|
+|5|90|−397|675|1185|1050|584|189|19|
+
+At \(v=0\) the two choices of the \(u\) bound contribute 160 each, or 200 after deduplication; the other strata contribute 580. Thus **780 different cutoff vectors**, **740 inputs per price**, **5,180 price positions**; the independent ideal-state calculation agrees. These finite comparisons remain load-bearing. In particular \(h_u\le2\) suffices for local price-5 score \(\ge19\), and \(h_v=0\) for local price-3 score \(\ge68\) (the \(7,5,15\) reference). All other five references are locally positive at price 3. For \(n\le2\) every true exterior has \(h_u\le n\).
+
+### Moving the first actual \(M\)-point, with no repeated payment
+
+In the special reference with \(n\ge3\) let \(j\) be the number of ordinary outside points before its first \(M\)-point. It is **not** \(v=h_v\): the first actual \(v\)-successor may already wait \(u\). The true disjoint degree charges give
+\[
+v\le j,\qquad \min(j,y)\le5-n,\qquad \min(j,z)\le7-n.
+\]
+If \(v\le1\), positivity is already local. Otherwise \(j\ge2\) and \(n\ge4\) forces \(y\le1\). For \(v=2,3,4,5\) the table's restricted \(y\le1\) minima are \(159,149,141,135\). For \(x\ge1\) and \((v=2\text{ or }y\le2)\) the corresponding minima are \(318,473,445,424\); if \(y\ge3\) in the \(n=3,v\ge2\) domain then \(j=v=2\). Thus a debt needs \(n=3,x=0,y\ge2,v\ge2\) (hence \(b=u=0\)). If \(j\ge5\), the budgets give \(y=2,z\le4\); the two \(z\)-endpoint values at \(z=v,4\), for \(v=2,3,4\), are \((194,116),(147,100),(92,92)\), positive. Remaining debts for \(j=2,3,4\) are bounded by \(96,41,73\) respectively, using the same finite recurrence.
+
+Move the first actual \(M\)-point to the front of the exterior without reordering the rest. It has no exterior predecessor (since \(M\) is an actual exterior ideal and this is its first point); the move crosses only true incomparable elements. Because \(x=0\) the old first exterior waits \(X\), hence \(u,b\). The new cutoffs are \(v'=0,\ u'=x'=1,\ b'=0\) or \(1\). At \(j=2\) one has \(y\ge3\) since the \(M\)-point cannot itself be the first actual \(Y\)-successor, and moving it leaves \(y'=y\). At \(j=3,4\) one had \(y=2\) and now \(y'=3\). The same explicit recurrence at \(u'=x'=1,v'=0,\ b'=0,\ z'=1,\ldots,7\) gives minima \(235,164,159\) for \(y'=3,4,5\); any actual late-\(b\) amount is positive. Fixing the recipient exterior also fixes the \(M\)-label to move back; each \(j\) yields at most one inverse exterior. For \(y'=3\) the recipient pays at most \(96+41+73=210<235\), and for \(y'=4,5\) only \(j=2\) can charge it. Donor and debt sets are disjoint, so all original integer weights add without reuse. If there are no debt words, taking an exterior minimal \(M\)-point first supplies a strict positive word.
+
+A complete true boundary for strengthening this to local positivity is the tail \((23,151,439,951,11,2059,6155)\). Two competing true exterior chains of lengths four and three have 35 exterior words, ten strictly negative at price 3. The complete law has \(N=45276,N(ba)=12012\), hits \((ub,YX,ZY)=(16632,13209,13071)\), and \(L_3=2148\). For exterior ordinals 1–7 in physical append order, the three exterior words \(\mathtt{1234567},\mathtt{1235467},\mathtt{1253467}\) have respectively \((N_E,L_{3,E})=(854,-73),(802,-41),(889,-74)\) and all map to the same \(\mathtt{5123467}\) with \((1198,235)\); this subgroup sums to \(47\). The fixed-price theorem uses precisely this kind of payment on true words and does not assert positivity on every exterior or on artificial equal-weight averages. No original directory entry or grade changes.
