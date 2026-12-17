@@ -2005,3 +2005,11 @@ Numeric-sorted compact LF typed / raw-group / fully original-colex SHA-256 \(\ma
 Both W5 U grades were established by exact disjointness from all applicable positive accepted routes, not by a separate complete live U export. Independent W5 **two U→P**.
 
 **Current exact W5 grades:** paper **128,974 / 129,695 (99.44408%)**, 231,808 aliases; structured finite **354 / 472**; unclassified **367 / 486**; total non-paper **721 / 958**. Accepted proof union **129,328 / 129,695 (99.71703%)**, 232,280 aliases. Both original denominators remain unchanged.
+
+### Two W5 cid504 fixed-price paper keys from U
+
+Exact 085 \(\mathtt{v\_first}\) phase 0/mode 0, cid504/r1,r2 (flat0 1607/1608, original words \(\mathtt{012345678}/\mathtt{012346578}\)). Actual physical \((0,0,1,1,7,7,7,23,183)\), exact colex \([[1,1],[6,1],[9,1],[12,1]]\) / \([[1,2],[4,1],[8,2],[9,3],[11,2]]\), normalized terminal 183/215, each with a single complete alias. [Whole canonical proof with the shared fixed five-direction replacement](https://github.com/YinzhuCheng/one-third-two-thirds/blob/fac346cf2dd4240378134e8374c6031a004e60d0/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L2461-L2565) keeps actual preemption by supports at most 119 or 151, exact late \(b\) and \(v\) restoration and the true polynomial shortening; there is no conditional choice of price or rounding of a true hole. Independently replayed all applicable active P/F source paths with no intersection per key. Prior mathematical C77.15 2,491 cutoff fallback and old historical proof do not give either a current F binding. Therefore **two U→P** and no existing finite kernel retirement; W4 is not included.
+
+Tagged / grouped raw / original colex group SHA-256 \(\mathtt{fac95a6112c9ed1c5796c3042ba5bca3a47a80a6812b4cae4f056f94c9587c20}\) / \(\mathtt{185d71817ea49e21e09b0fe0ec24de0bc403498978dc04e43ac8196616c49e1a}\) / \(\mathtt{bf7b8d35e17983d3cb6167e943c0ae2003f9e0730b7148ee514689c39965c358}\).
+
+**Current exact W5 grades:** paper **128,976 / 129,695 (99.44562%)**, 231,810 aliases; structured finite **354 / 472**; unclassified **365 / 484**; total non-paper **719 / 956**. Accepted proof union **129,330 / 129,695 (99.71857%)**, 232,282 aliases. Both original denominators and W4 remain unchanged.
