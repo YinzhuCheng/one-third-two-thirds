@@ -2348,3 +2348,87 @@ One W5 085 \(\mathtt{v\_first}\) phase 0/mode 0 key, \([0,[0,1,2,3],[0,0,1,1,7,7
 With \(D=\{a,b,u\}\), the three roof roots have complete strict predecessors \(D\), and \(D(Z_0)=D\cup\{S\}\) with \(S\) the actual raw4. The retained \(v\) is distinct, \(D(v)=\{a\}\subseteq D\) and \(v\parallel Z_0\). All actual original continuations meet the [C77.18–19 paper hypotheses](https://github.com/YinzhuCheng/one-third-two-thirds/blob/420fad55aa95288d0f3b2d81c54633291c2306be/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L1428-L1504), in particular \(\nu(Z_0)\le9\). The score is the **original** two-unit bank \(\delta(ST)+\delta(TR)\), with the physical role map fixed per literal. It is positive in the full original law. It is not positive on every deleted-four-marks exterior word: the actual exceptional fibers of weight at worst \(-5\) are paid by advancing \(v\) in the same poset, with receiving weight at least 155 and at most six inverse orders. No first-root bare child or stronger exhaustion hypothesis is used.
 
 Independent exact source reconciliation re-read the 085 packet (SHA-256 \(31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1\)). Neither alias enters the positive 622/624/702/834 routes; neither meets the early geometric P selectors, the literal \(2\prec1\) banks of +65/+16, or the later precise accepted slices. The 1796/3466 rows are historical, not active F. The other accepted cid228 groups are distinct keys. This splice is W5 only; W4 was already P.
+
+## W5 cid229/r2+r4 and r5+r6: two-root-supported D55, paper reuse of the same two inverses
+
+### Original words, complete alias groups, and current admission
+
+Both exact 085 W5 obligations are \(\mathtt{v\_first}\), phase 0/mode 0, with normalized keys \([0,[0,1,2,3],[0,0,1,1,7,7,7,87],0]\) (r2/r4) and the same with terminal 103 (r5/r6). All the original physical labels, full masks, and pre-normalization references are retained.
+
+| Alias | flat0 | Literal | Original colex | Fixed physical \((R,T,S)\) | Legal replacement inverses |
+|---|---:|---|---|---|---|
+|229/r2|945|01234657|[[8,1],[9,2]]|(4,6,5)|\(64,56\)|
+|229/r4|947|01235647|[[8,2],[9,1]]|(5,6,4)|\(65,46\)|
+|229/r5|948|01236457|[[6,4],[7,1],[8,2]]|(6,4,5)|\(46,54\)|
+|229/r6|949|01236547|[[6,4],[7,1],[9,2]]|(6,5,4)|\(56,45\)|
+
+The old banks were \(TR+2ST\) and \(2TR+4ST+Rv\), respectively. Frozen 085 packet SHA-256 \(31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1\); exact typed / raw grouped / complete-colex grouped SHA-256 \( \mathtt{fb31b25a4a07ba665d7011c79e64a42da81d14e94ad76adfe70ca6162f5a29e7}\) / \(\mathtt{37247eab783a425c785b1365cd2115f818ac76d4b6f913f4b133f1110af644d9}\) / \(\mathtt{6c2a0be05d24c39b7c7dc6ad2d5f5f998b906724fcb107983d16ccc424c71d73}\). The original 1796/3466 records are historical finite mathematics, not active F. The independent audit matched all four native aliases and excluded their normalized groups from the formal active P/F routes (not a standalone export of all U). No cid228 group or mode-1 neighbor is absorbed; no W4 grade is moved.
+
+### Complete native gate and fixed comparison
+
+Use the actual eight-label head \((a,b,u,v,\text{three roots},H)\), of complete masks \((0,0,1,1,7,7,7,55)\). The three roots have common strict predecessors \(\{a,b,u\}\); write \(R,T,S\) in the order of the literal reference. The head's \(H\) waits the actual pair \(R,S\) for r2/r4, and \(T,S\) for r5/r6. In either pair of references use the **same fixed lawful replacement** \(J=\delta(TR)+\delta(ST)\), where a true word contributes \(3[ T\prec R]+3[S\prec T]-2\); it is not the original weighted bank.
+
+For the complete physical \(K_v\), suppose that an exterior point misses \(v\) and waits fewer than two of \(R,T,S\), and take a minimal such point. Any exterior predecessor would share its defect; it also cannot wait \(H\). Thus its complete strict predecessors are contained in \(\{a,b,u\}\) plus at most one root. It is in the true \(K_v\), and in the one-root case that root can be numbered first among the three identical-mask roots in the canonical minimization (the first four physical labels remain fixed). The offending complete mask is then at most 23, available before the actual 55, strictly improving the complete physical \(K_v\). This rules it out. Only the **canonical argument** reorders root names; the proof keeps the original role map and all physical relations. Hence every exterior point either waits \(v\) or waits two genuine roots; no exhaustion assumption is added.
+
+### Exact restored score with a common release and two roof predecessors
+
+Delete \(R,T,S,H\) after fixing the ordinary exterior order and a retained order of \(a,b,u,v\). Let \(L\) be the actual last point of \(a,b,u\). Start their windows immediately after this common release. The real numbers of base holes for \(R,T,S,H\) are \(a,b,c,d\) in the following formulas (the lower-case variables here are hole counts). First trim the late part of \(R\) beyond \(T\)'s cutoff, then the late part of \(T\) beyond \(S\)'s cutoff, then \(R\) again if needed: each removed full word hits \(TR\) or \(ST\) and scores at least one. This leaves \(1\le a\le b\le c\le d\), and \(d\le9\) since \(H\) is already incomparable to the remaining roof. Trimming by minima commutes with a common one-hole split.
+
+With just \(S<H\) imposed, the existing four-point insertion identity gives
+\[
+F_0=\frac a4\big([3(a+1)-4(b+1)](c+2)(2d+3-c)
+          +2(b+1)(b+2)(3d+6-b)\big).
+\]
+The real extra roof requirement removes positive words; it cannot be discarded. Insert \(R,T,S\) successively in true positions \(i\le a,j\le b+1,k\le c+2\) after the preceding named insertions, with \(TR=[j\le i]\) and \(ST=[k\le j]\). For a required \(T<H\), the removed \(S<H<T\) restores at fixed \(i,j\) have total \((1+3[j\le i])\binom{j+1}{2}\). For a required \(R<H\), summing over \(j\) at fixed \(i\) gives \((b+7+2i)\binom{i+1}{2}\), with the \(j>i\) contribution \(\binom{i+1}{2}\) per \(j\), and both possible actual same-hole orders retained. Thus, identifying the shapes by the complete mask in the specified mathematical root order,
+\[
+F_{103}=F_0-a\binom{b+3}{3}-3\binom{a+3}{4},\qquad
+F_{87}=F_0-\frac{a(a+1)(a+2)(2b+15+3a)}{12}.
+\]
+The labels 87 and 103 here are role-order versions of the same original **physical** 55.
+
+### Reduce the needed inequalities to one-variable expressions
+
+For fixed \(b,c,d\), it is \(F/a\), not \(F\), that is concave in \(a\); both divided penalties are convex cubics. Thus for \(a\ge2\) compare \(a=2,b\) after normalizing: a positive raw endpoint bound \(C\) at \(a=2\) transfers using \(F/a\ge C/2\); for \(a=b\) use the bound on **\(F/b\)** given below. The coefficient of \((c+2)(2d+3-c)\) is negative, so maximize \(c\); on \(c=d\) the resulting expression is concave in \(d\), and on a fixed cap \(c<d\) it is affine in \(d\). At \(a=b\) the 87 penalty is the larger one, and
+\[
+\frac{F_{87}(b,b,d,d)}b
+=\frac{b+1}{12}\big[-3(d+2)(d+3)+(b+2)(18d+21-11b)\big].
+\]
+At \(d=b\) this is \((b+1)(b+2)(b+3)/3\), and at fixed \(d=6,7,8,9\) the bracket is concave in \(b\). In particular, for fixed \(d=7,8,9\), \(2\le b\le d\), the bracket is bounded below by its value at \(b=2\), respectively \(230,242,248\), and \((b+1)/12\ge1/4\). Positivity at \(b=1\) follows by the same two \(d\)-endpoints with \(a=b=1\). At \(a=2,b\ge3\) the 103 penalty is larger. Write \(z=b-4\), \(q=b-3\); the needed endpoints are
+\[
+\begin{array}{c|l}
+(c,d)&F_{103}(2,b,c,d)\\ \hline
+(b,b)&80+24q-3\binom q2-2\binom q3\\
+(6,6)&113+6q+6\binom q2-8\binom q3\\
+(7,7)&110+12\binom q2-8\binom q3\\
+(8,8)&90+8z+10\binom z2-8\binom z3\\
+(8,9)&70+4z+16\binom z2-8\binom z3\\
+(9,9)&59+16\binom z2-8\binom z3 .
+\end{array}
+\]
+In the last three rows the first differences are respectively \(8+14z-4z^2\), \(4+4z(5-z)\) and \(4z(5-z)\): the initial \(-1\) step can decrease, and the remaining relevant steps are nonnegative. The other three rows follow by their first differences or concavity in \(q\). For \(a=1,b\ge2\) again use 103. With \(z=b-3\), the \(c=d=b\) value is \(22+3z-3\binom z2-\binom z3\) (positive for \(2\le b\le7\)); the \((c,d)=(6,6),(7,7),(7,8)\) values are
+\[
+7+3z+3\binom z2-4\binom z3,\quad
+-8+6\binom z2-4\binom z3,\quad
+-23-3z+9\binom z2-4\binom z3.
+\]
+Their first differences locate the minima \(7,-8,-26\) respectively. These identities, together with \(b=1\) or \(c\le2\) directly in the insertion formula, give the bounds used below: positive if \(d\le6\); at least \(-8\) if \(d\le7\); at least \(-26\) if \(d\le8,c\le7\); positive if \(a\ge2,d\le9\); at \(a\ge2\) minima bounded below by 90 for \(d=8\), and 70 for \(c\le8,d=9\). This is an algebraic endpoint proof, not a new grid of cutoff signs.
+
+### Original-weight payment, within one fixed genuine exterior word
+
+Fix a legal order \(E\) of the ordinary exterior labels, leaving \(v\) as a real head label. If the first actual exterior point misses \(v\), it waits two real roots. If it waits \(S\), its deadline gives \(c\le2\); otherwise it waits \(R,T\), with the same real cutoff \(\le2\) for them. The sole possible extra pre-first-exterior hole is made by \(v\); both cases are positive by the short endpoint bounds. No assumption on later true joins is needed.
+
+If first exterior waits \(v\) and all ordinary exterior labels are after \(L\), the windows with \(v\) removed have \(c\le7,d\le8\): \(S\parallel v,R,T\), and \(H\) already misses \(v\) and the unused roof. There are five actual prefixes with \(v<L\), and three with \(L<v\). Indeed \(a<u,a<v\) give eight orders of the four retained labels with \(b\) free; exactly three place \(v\) last. The first ordinary point's retained predecessors are among these four, which are all early in this group, so they cannot reduce those multiplicities. In the latter \(v\) must still precede the first exterior, so splits the common starting hole once for all four marks. This gives the exact weighted sum of retained restores
+\[
+5F_m(a,b,c,d)+3F_m(a+1,b+1,c+1,d+1).
+\]
+It is positive for \(d\le6\), at least \(5(-8)+3(90)=230\) for \(d=7\), and at least \(5(-26)+3(70)=80\) for \(d=8\).
+
+If \(i\ge1\) actual exterior labels precede \(L\), all of them precede all three roots and \(H\) and are incomparable to \(H\). Thus \(d_{\rm rem}\le8-i\) and \(i\ge2\) is already positive. A possible negative group has \(i=1,d_{\rm rem}=7\) exactly. In the **same fixed \(E\)**, the first exterior \(e_1\) is a true missed point of \(H\), and placing it after release rather than before release restores precisely its one extra \(H\)-hole in the unshifted \(i=0\) window. Thus \(d_0=8\) and the guaranteed 80 reserve from the same \(E\) is present. There are at most seven prefix orders with \(e_1<L\): retaining \(a<u,\ a<v<e_1\) and \(b\) free gives 15 (with \(e_1\) after \(L\) in eight). The total deficit is at most \(7\cdot8=56\); the reserve leaves at least 24 and is charged only once, never across ordinary exterior words. The empty exterior case is the same common-release insertion with no ordinary deficit.
+
+True local sign controls (not separate proof dependencies): for lengths \((1,3,6,8)\) and their genuine common split \((2,4,7,9)\), \(F_{87}=-2,119\) and \(F_{103}=-13,92\), giving full true scores \(347\) and \(211\) rather than local positivity. Thus \(J_E>0\) for every complete ordinary exterior order in the full physical source gate, without the old 1,697-form fallback and without claiming the earlier score is strictly positive. The old fallback is not an accepted active F dependency of these two U keys.
+
+### Separately audited controls when the canonical gate is dropped (no original key)
+
+To the true physical head above append respectively \((23,279,855,1887,3935,8031,16255)\) (87, r2 roles) and \((71,335,863,1887,3935,8031,16255)\) (103, r5 roles). Both models have true width four, D9 and strict \(b\)-minority. Their complete \((Z,N(ba),\delta(TR),\delta(ST),J)\) are \((5586,1722,-1527,1449,-78)\) and \((3590,1066,-509,430,-79)\). The hidden v-free one-root point is genuine in each and a lexically smaller true 23 after assigning that root first; neither model is a native counterexample. Adding only \(v<10\) (855→863) or \(v<8\) (71→79) respectively gives \(J=33,95\).
+
+A distinct widened common-ideal control has absolute masks \((0,0,1,1,5,21,55,55,55,247,319,1343,3391,7551,15743,32127,65023)\), with \(v=3\) and \((R,T,S,H)=(8,6,7,9)\). Here every ordinary outsider waits \(v\), so there is no hidden **v-free** singleton-root point (raw10 is a v-waiting single-root point). The shared predecessor ideal is now \(\{0,1,2,4,5\}\). True width four, D9 and strict minority still hold, but \((Z,N(ba),\delta(TR),\delta(ST),J)=(7805,1373,-1934,1810,-124)\). The \(19:5\) ratio counts actual early/late \(v\) **prefixes**, not complete-law weights. Adding only \(S<15\) (32127→32255) gives \(J=292\). In all three negative-score examples \(ST\) remains ordinarily balanced. These controls refute extensions of this **fixed score**, not existence of a balanced pair.
