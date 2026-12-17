@@ -8,6 +8,6 @@
 | **Early Prefixes／不限度数** · 现役 | [B.6 专题](early-prefixes/unrestricted/b6/README.md) | 专题内分列原行、承重证明、真例和核验器；与 D9 限定版及 D9 原目录分开 |
 | **通用机制** | [结构接口与续接路线](../increments/2026-10-19/START_HERE.md) | 各专题按自己的真假设、证明等级和原证读取，不推入其他目录 |
 
-**历史单列：** [历次快照与原链接](../CURRENT_RESEARCH.md#research-archive) · [MC3 历史与核验命令](../history/2026-10/mc3/README.md) · [S68–73 链模块膨胀历史与核验](../history/2026-09/chain-expansions/README.md) · [S78–86 真窗口与附接历史](../history/2026-10/slot-windows/README.md) · [实体迁移计划](../MIGRATION.md)。历史材料继续可追溯；现役只看上面的原账。
+**历史单列：** [历次快照与原链接](../CURRENT_RESEARCH.md#research-archive) · [MC3 历史与核验命令](../history/2026-10/mc3/README.md) · [S68–73 链模块膨胀历史与核验](../history/2026-09/chain-expansions/README.md) · [S78–86 真窗口与附接历史](../history/2026-10/slot-windows/README.md) · [S91–93 真放行与择对历史](../history/2026-10/gated-release/README.md) · [实体迁移计划](../MIGRATION.md)。历史材料继续可追溯；现役只看上面的原账。
 
 [返回项目入口](../README.md)
