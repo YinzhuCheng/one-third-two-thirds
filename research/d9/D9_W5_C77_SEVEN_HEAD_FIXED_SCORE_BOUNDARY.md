@@ -1886,3 +1886,83 @@ If \(J\ne\varnothing\) and the two neutral ancestor sets differ, or one is all \
 is at least 94. Hence the general assertion here is \(J\ne\varnothing\Rightarrow\max(\delta(YR),\delta(TY))>0\), not that the first geometry's coefficients stay fixed as \(I\) changes.
 
 Being above \(I\) is necessary. On \(H\) followed by \((47,303,47,831,831)\), take the genuine tail \((8191,16383,32767,65535,131071,262143,524287,2047)\). Decrease just its first mask from 8191 to 7167, removing the actual edge from neutral point 10 to the first tail chain name. Both 21-point posets are true width-five D9, \(K_v=H\), and have strict \(b\)-minority, identical \(I\)-shapes, actual \(N\)-orders and the same two marginals and \(\Gamma\). The complete \((Z,N(ba),\delta(YR),\delta(TY))\) goes from \((474128,144092,-5744,178)\) to \((526124,160052,-536,-998)\). The one change introduces exactly 14 real exterior words, all at \((h_Y,h_T,h_S)=(2,4,4)\): the two early orders of \(x,y\) and seven legal later slots of the independent common tail point. Their real increment to \(TY\) is \(14(-84)=-1176\); the weak example has only \(ST\) as a nonnegative head inverse. This identifies a genuine order relation not represented by the two edge moments or their common-hole correction. It neither obstructs actual balance nor changes a source grade.
+
+## C77, true ending 247: paper replacement for the same five-term substitute
+
+For the two original cid505 references in (C77.2), fix \(R,S\) once, in the order in which the two later equal-support roots occur in that literal reference. Keep the same five fixed inverse comparisons and replacement weights
+\[
+  P=66\delta(ub)+11\delta(Rr_0)+13\delta(SR)+2\delta(ES)+6\delta(vu).
+\]
+This is **not** the original five-weight price. The true eight-point ideal, complete \(K_v\) preemption for physical 247 and \(|B|\le1\) rotation from the earlier section remain unchanged, where \(B=U(R)\setminus U(S)\). For \(|B|\ge2\) the following closes the original full domain by paper, without the former 1,381-form sign kernel. It needs only the true support rule “every exterior name waits \(v\) or \(S\)” and \(\nu(S)\le9\), not width or a conditional or global \(b\)-minority bound for positivity.
+
+### Fix one honest cut and pay for late \(b\)
+
+Cut each full extension just before the first actual \(S\)-successor, or at the genuine end. Hold fixed the entire prefix set, its true exterior order and the entire suffix; the same restores all fit that suffix. The number \(t\) of prefix exterior points is at most five: \(v,r_0,R,E\) already consume four of \(S\)'s incomparabilities, and all \(t\) wait for \(v\). If \(R\) is in the prefix its true late cutoff \(p\le3\); if not, \(t\le3\): at least two of the at-most-five true \(S\)-missing outsiders wait \(R\). If present, \(r_0,E\) have true cutoffs \(h,q\), with \(h\le q\) when \(E\) is present.
+
+For \(v\) in the prefix, let \(k\ge0\) denote the actual exterior gap of the last of \(a,b,u\), after which all present roots and \(E\) are released. In their root restorations write \(Z_k\) for the count and \(D_k=11\delta_k(Rr_0)+13\delta_k(SR)+2\delta_k(ES)\); a comparison against a suffix label is evaluated literally. The index \(-1\) means \(a,b,u\) all early with \(v\) after them, giving one extra common gap between release and the first exterior, i.e. the same formulas with all root gap lengths increased by one. Three early orders of \(a,b,u\) in this case have \(ub\) once and \(vu\) never. The other five early orders, with \(v\) before the last of \(a,b,u\), have \(ub\) twice and \(vu\) four times. Thus the true early contribution is \(3D_{-1}-18Z_{-1}+5D_0+108Z_0\).
+
+Let \(d_b,e_u\) be the actual late cutoffs of \(b,u\); \(v\) precedes the first exterior. At each true later gap \(k\ge1\), separating by the last of \(u,b\) gives
+\[
+[k\le e_u](3+\min(d_b,k))(D_k-54Z_k)
++[k\le d_b]\big((2+\min(e_u,k))(D_k+144Z_k)-18Z_k\big).
+\]
+The three baseline last-\(u\) orders all hit \(vu\) but not \(ub\); the two baseline last-\(b\) orders are \(auv,avu\), only the latter hitting \(vu\). Each extra legal earlier slot of the other label gives one order, including the respective same-hole order. Since \(-26Z_k\le D_k\le52Z_k\), the last-\(u\) summands are negative. The actual \(Z_k\) are nonincreasing (postpone the common release to shrink the available absolute positions). The last nonempty gap \(\ell\le3\), by \(p\le3\) or \(t\le3\). Increasing \(d_b\) within \(e_u\) by one at \(d\) introduces at least \((118(d+2)-18)Z_d\ge336Z_d\), versus loss at most \(80\sum_{i=d}^{\ell}Z_i\le240Z_d\); beyond \(e_u\) there is no corresponding loss. Thus \(d_b=0,\ e_u=\ell\) lower-bounds the original sum by
+\[
+ \Phi=3D_{-1}-18Z_{-1}+5D_0+108Z_0+
+       3\sum_{k=1}^{\ell}(D_k-54Z_k). \tag{C77.247}
+\]
+No stronger unadjusted ratio bound between late \(Z_i\)'s is used.
+
+If \(R\) is absent, \(D_k\ge13Z_k\). At \(k\ge1\), the ratio \(Z_k/Z_0\le(t-k+1)/(t+1)\): before the unconstrained \(S\) is restored, if another root is present its available gap count shrinks at least that fast; for a retained \(r_0<E\) pair the weak pair count is \(a_ke_k-\binom{a_k}{2}\), with \(a_k=h+1-k\le e_k\), and the other factor after taking out \(a_k\) is nonincreasing. If only \(S\) is present the bound is exact. This gives \(\sum_{k\ge1}Z_k\le(3/2)Z_0\), so \(\Phi\ge (21+173-123\cdot3/2)Z_0>0\).
+
+If \(r_0\) is absent with \(R\) present (then \(E\) is absent too), put \(b_k=p+1-k,\ c_k=t+1-k\). The true count is \(Z_k=b_k(c_k+1)\), and \(D_k=7Z_k+39T(b_k)\), where \(T(n)=n(n+1)/2\). If \(r_0\) is present but \(h>p\), lower the cutoff to \(p\) and handle each later fixed physical \(r_0\)-position separately (also fix \(E\)'s real position when present, preserving \(r_0<E\)). These positions are after every legal \(R\). The extra groups have \(Z_k=b_k(c_k+j)\) with \(j=2\) or 3, and \(D_k\ge7Z_k+39T(b_k)\). Both cases have the lower bound
+\[
+3Z_{-1}+143Z_0-141\sum_{k=1}^{p}Z_k
++39\left(3T(b_{-1})+5T(b_0)+3\sum_{k=1}^{p}T(b_k)\right)>0.
+\]
+For \(p\le2\), \(\sum_{k\ge1} b_k\le b_0\) and \(c_k+j\le c_0+j\). At \(p=3\) the negative difference is at most \((141\cdot6-143\cdot4)\cdot9=2466\), against the triangle term 4875.
+
+### The retained roots: actual tied orders and a paper endpoint reduction
+
+It remains to treat \(0\le h\le p\le3,\ p\le t\le5\), with \(\ell=h\). For each \(k\) let \(a=h+1-k,\ b=p+1-k,\ c=t+1-k\) be gap counts (not point names), and let \(N_1,N_2,N_3\) count \(Rr_0,SR,ES\) in the root restore. Then \(D_k=33N_1+39N_2+6N_3-26Z_k\). If \(E\) is in the suffix,
+\[
+ (Z_k,N_1,N_2,N_3)=(a(b+1)(c+2),\ T(a)(c+2),\ aT(b+1),\ 0).
+\]
+If \(E\) is present, write \(e=q+1-k,\ w=\min(b,e),\ d=e-w,\ K(x)=\binom{x+2}{3}\), and
+\[
+ I=aw-T(a-1),\quad J=T(a)w-2K(a-1),\quad
+ M=a(T(w)+w)-K(a-1)-T(a-1).
+\]
+Restore the physical \(r_0<E\) pair in weak holes \(i\le j\). For \(j\le b\), \(R\) has \(b+2\) positions; otherwise \(b+1\). Restore \(S\) last, with \(c+3\) positions including every real tied order. This gives
+\[
+\begin{aligned}
+ Z_k &= (I(b+2)+da(b+1))(c+3),\qquad N_1=(J+dT(a))(c+3),\\
+ N_2 &= I T(b+2)+daT(b+1),\\
+ N_3 &= I(b+2)(c+3)-M(b+3)
+          + da(b+1)\left(c+1-\frac{w+e+1}{2}\right).
+\end{aligned}
+\]
+These formulas average all restored orders, not just the subfamily \(E\prec S\).
+
+For completeness the algebraic sign reduction is reproducible as follows. Put \(z=p-h\) and \(C_i=\binom{h}{i}\). In (C77.247) the \(t\)-slope for absent \(E\) is \(-158-418h-734C_2-381C_3-(214+358h+240C_2)z\). With \(E\) present the base at \(q=h\) is \(-351-810h-1674C_2-1647C_3-(226+440h+514C_2)z\). The two successive \(q\)-range slope increments are \(-286-738h-1010C_2-345C_3-(148+292h+222C_2)(z-1)\) for \(h<q\le p\), and \(10-154h-566C_2-345C_3-(148+292h+222C_2)z\) for \(q>p\). The first range is nonpositive; the second is positive only at \(h=z=0\), where at most five gains of ten cannot erase the base. Hence take \(t=5\). In each piece of \(q\) the only quadratic dependence in the hit formulas is nonpositive, from \(N_3\), so take \(q=h,p,5\).
+
+Write each reduced expression as \(A+Bz+C\binom z2+D\binom z3\); tuple entries are coefficients of \(1,h,C_2,C_3\), omitted entries zero. Here \(h+z\le3\).
+ 
+| Endpoint | \(A\) | \(B\) | \(C\) | \(D\) |
+|---|---|---|---|---:|
+| Absent \(E\) | \(446,970,-610,84\) | \(-383,-575,-231\) | \(429,429\) | 0 |
+| \(q=h\) | \(21,2325,54,-1698\) | \(63,666,288\) | \(546,858\) | 0 |
+| \(q=p\) | \(21,2325,54,-1698\) | \(1152,1131,-2043\) | \(1428,708\) | 1089 |
+| \(q=5\) | \(3981,6045,-6018,1128\) | \(-1704,-2379,-27\) | \(3549,3003\) | 0 |
+
+The middle rows have positive intercept and nonnegative effective coefficients on the triangular domain. The other two are convex in \(z\); their minima are obtained by the nearest integers to the quadratic vertex, restricted to \(0\le z\le3-h\). The absent-\(E\) row has respective minima \(63,358,12,1610\) at \(h=0,1,2,3\), and the last row has uniform minimum 2277. If \(v\) is absent then \(t=0\); the three early \(a,b,u\) orders give zero total \(ub\) contribution and never hit \(vu\). The six true bare ideals (71,87,103,119,215,247) give positive sums \(21,42,123,72,81,18\) by the same gap expressions. These are fixed bare moments and algebraic endpoint expressions, not a sign scan through exterior-shape vectors. The independent forty substitutions were an arithmetic cross-check, not an extra residual. The two strict tight true groups already displayed above remain 12 and 18.
+
+### Original source, present grade and stops
+
+The 085 phase-0/mode-0 aliases are raw cid505/r1 and /r2 only, zero-based flat ordinals 1611/1612. Their words are `012345678` and `012346578`, complete physical masks `(0,0,1,1,7,7,7,23,247)`, original colex `[[1,4],[4,1],[6,3],[9,4],[12,3]]` and `[[1,4],[4,1],[8,3],[9,4],[11,3]]`, respectively. On the full 085 archive, normalized tagged digest `d7773db393ed92db31fdaac67a7b3bd15a1f669c560f0763d890ec6932448c93` and colex-explicit group `51efa13c88407991de3cf2cb426e6ee3561468cec7aca54f6161e191e2540532` each use one compact JSON+LF line, respectively tag alone and `[tag,[[phase,cid,ri,physicalMasks,word,mode,originalTerms],...]]`.
+
+The old structured **original-price** proof binds both exact rows at L118/119 of the frozen 834 source (SHA-256 `918eb8b0cdb743a5ca38eee5675b33dc651ca4efc23e34ee66be82a8e38cbf21`). The original 702 and 1796 membership joins exclude them; the 3466 retrospective index independently binds them at L2750/2751. The W5 accepted 834 cohort includes both complete original aliases: the early v-first paper gates fail on both, and later accepted paper receipts exclude the exact grouped tag. The 834 old per-alias record gives 18,900 parameter profiles, minimum 792, with the second alias conjugate; do not count these as two independent domains. The 1,381 forms above belong instead to the **previous alternative five-term proof**. On this exact W5 obligation neither finite route is required by the new proof. No wider 834 retirement or positivity of the old original score is asserted.
+
+Two complete width-five D9 boundary models with the same eight-point head and appended physical masks \((55,55,823)\) and \((183,183,183)\) have \((Z,N(ba))=(3654,1134)\) and replacement \(P=-3318,-5058\), respectively. Both are strictly \(b\)-minority, but fail the real 247 entrance: the first has a naked 55 missing \(E\), the second does not, and neither forces every unmarked label to wait for \(v\) or \(S\). They refute using that single 55 indicator to transport \(P\) across the broader family, not the 247 theorem or existence of a balanced pair. The four earlier true groups, with positive weights \((9,2,13,11)\), prevent simply deleting \(vu\) from a universally nonnegative fixed price in the four remaining directions.
+
+**Receipt.** One W5 key, two complete original aliases, **F→P**; no W4 inference or other C77 grade change.
