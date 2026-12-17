@@ -2068,3 +2068,66 @@ The fixed-price verification uses the following reproducible integer procedure f
 | \(FG\) |4266|601|3661|270|
 
 The total 22,490 replaces the incomplete 8,762-input envelope, whose fixed \(r_v=0\) missed genuine restorations. The minimum is 190, and the integer checks still carry the result. No conclusion is claimed for the remaining \(J\) branches under arbitrary competition, and these two proofs make no change to directory totals or grades.
+
+## Cross-exterior D5 capacity, one common price, and a single bare-D3 exit
+
+Use the same two true masked ideals \(H_A,H_B\) and physical names \((a,b,u,v,C,F,G)\) as in the preceding section, but a **different** exterior hypothesis: for the ordinary gate, each ordinary point need only be above \(a\) and above at least one of \(u,v\); it need not be above \(b\) or above both leaves. Assume complete D9. Let \(M=\{e\in O:u\nless e\}\), \(n=|M|\), where \(O\) is the actual exterior. For \(H_B\), put \(L=\{e\in O:v\nless e,\ F\nless e\}\). The actual D5 point is \(F\), which already has four head incomparables \(b,v,C,G\). Both \(M\) and \(L\) consist of real points incomparable with \(F\): for \(M\) use \(u<F\); for \(L\) use \(F\nless e\) and the true ideal. The ordinary gate makes the sets disjoint. Consequently \(n+|L|\le5\) and, for **any two full real exterior words of the same poset**,
+\[
+h_u(E)+\min(h_v(E'),h_F(E'))\le5 .
+\]
+This capacity is paper and does not assume any local mean or conditional-score relationship. At \(H_A\) the same argument uses the actual D5 point \(G\) instead of \(F\). The finite conclusions below for the auxiliary price and the bare-D3 exit apply only to \(H_B\).
+
+### One main price from two auxiliary tests
+
+Use \(U=\delta(ub), V=\delta(vu), T=\delta(Cv),Y=\delta(FC)\), and \(P_0=33U+28V+16T+5Y\). The auxiliary price \(Q_w=wU+28V+16T+5Y\) is \(P_0+(w-33)U\). Choose \(w=93\) if the **actual whole-poset** \(n\le2\), else \(w=78\). Then each complete real exterior has \(Q_{93,E}\ge1995\) or \(Q_{78,E}\ge1635\), respectively. Thus when \(U\le0\) in the original law, summing all words proves the **same** main price \(P_0>0\). These are not two main prices chosen per word. A single unrestricted auxiliary coefficient cannot work throughout: for the two true exterior chains
+\[
+(23,151,407,919,1943,4031,8127),\qquad (11,139,395,907,1931,4031,8127)
+\]
+the two \((n,N,N(ba),U,P_0)\) tuples are \((0,9649,2745,1388,-73240)\) and \((5,5636,1524,-812,38230)\). They force incompatible \(\lambda>73240/1388\) and \(\lambda<38230/812\) for \(P_0+\lambda U\); their opposite extreme capacities cannot both be drawn from one poset.
+
+The signed finite reduction for \(H_B\) is as follows. Lowercase \(b,u,v,c,f,g\) in this paragraph are the physical cutoffs of the like-named labels, not relabelings. The true box has \(b,v\le5,\ c\le6,\ f\le5,\ g\le7,\ b\le c,g,\ u\le c,f,g,\ v\le g\), and \(\min(u,v)=0\); \(h_a=0\). For a fixed late \(b\) hole \(j\), if \(u\prec b\) the score is at least \(2w-49\) per word; if \(F\prec b\) this hit is already forced. Otherwise a true late \(u\) needs \(v\) in the true early hole. Delete \(u\) and fix the actual roofs after \(b\), with all their real same-hole orders. When any late \(u\) exists, \(h_u\ge j\) and there are three distinct earlier \(u\) donors (the two first-hole orders with \(v\), and immediately before \(b\) in its own hole). There are at most \(f-j+1\le5\) late holes before the first roof, since the real \(F\) window gives that cap and no other marked point can split a hole before the first roof here. Every late placement hits \(vu\), with score at least \(35-w\). These restorations pay within one held word, \(3(2w-49)+5(35-w)=w+28>0\). With no late \(u\) they are positive separately.
+
+Thus keep \(b=0\). If \(v>0\), \(u=0\). If \(v=0\), each added true late \(u\) layer has \(b\prec u,\ v\prec u,\ v\prec C\), so its per-word score is \(\le50-w<0\); extend to the lowest endpoint \(u=\min(2,c,f,g)\) in the \(w=93\) branch or \(u=\min(c,f,g)\) in the \(w=78\) branch. The first uses \(h_u\le n\le2\); the second uses the cross-word capacity to give \(f\le2\) when \(v>2\). Let \(f_{\max}\) denote 2 on this second restricted face and 5 otherwise. On the uniquely longest root tail the added marks are all after the other head deadlines, so the gain is an affine function on the closed interval down to that threshold (keep \(v\) when varying \(g\)). It suffices to retain \(c\le\max(f,g)\) or \(c=6\), \(f\le\max(c,g)\) or \(f=f_{\max}\), \(g\le\max(v,c,f)\) or \(g=7\).
+
+| \(v\) | \(w=93\) endpoints | Min score | \(w=78\) endpoints | Min score |
+|---:|---:|---:|---:|---:|
+|0|160|1995|160|1635|
+|1|144|3254|144|2684|
+|2|129|4752|129|3942|
+|3|115|6489|51|5409|
+|4|102|8465|48|7085|
+|5|90|9573|45|8970|
+
+The full conservative counts 5988/5505 become 1716/1554 after the early-\(b\) reduction, then 1386/1134 at the \(u\) endpoints (union 1446), then 740/577 after the affine tail reduction (union **780 true cutoff inputs**, 1317 price positions). The bare head attains the displayed universal strict minima in their respective proofs. These are retained finite checks, not another paper consequence of the capacity lemma.
+
+### Allowing just one actual bare D3 point
+
+Extend \(H_B\) by an actual point \(p\) with complete \(D(p)=\{a,b\}\), a true eight-point ideal with masks \((0,0,1,1,7,5,15,3)\). All other ordinary points retain the ordinary gate and full D9. Now \(p\in M\cap L\) is the only exception to disjointness, so the capacity becomes \(n+|L|\le6\); the proof of the following replacement does not use that capacity. Put \(D_v=\delta(pv),D_C=\delta(pC),D_F=\delta(pF)\) with real full-law weights. For every fixed true exterior of the **eight-point** ideal, the four verified lower bounds are
+\[
+Y+D_F\ge191,\qquad D_C+N-D_F\ge149,\qquad N-D_v\ge468,\qquad
+6V+5Y+5D_v+4(N-D_C)\ge1 ,
+\]
+where \(N\) and all centers are for that true group. With \(V,Y<0\) in the full law, sum these bounds first. If \(0<D_F<N\) we have a fixed strict balance. Otherwise the first inequality forces \(D_F\ge N\); then \(D_C>0\) by the second. If \(D_C\ge N\) as well, the fourth and third force \(0<D_v<N\). Equality at either upper endpoint is passed along, not counted as strict balance. Thus at least one of the three true pairs \((p,v),(p,C),(p,F)\) has its fixed original probability strictly between \(1/3\) and \(2/3\), with no small-\(U\), strict minority, or \(p\)-successor hypothesis.
+
+For independent reproduction the true cutoff envelope \((0,b,u,v,c,f,g,p')\) has
+\[
+0\le b\le4,\quad 0\le u,v\le4,\quad
+\max(b,u)\le c\le5,\quad u\le f\le4,\quad
+\max(b,u,v)\le g\le6,\quad b\le p'\le4,\quad \min(u,v)=0.
+\]
+In particular the new point waits \(b\); it does not increase \(b\)'s incomparable points. The possible unique last cutoff is one of \(c,f,g,p'\). Necessarily keep only these affine endpoints:
+\[
+c\le\max(f,g,p')\text{ or }c=5,\quad f\le\max(c,g,p')\text{ or }f=4,\quad
+g\le\max(v,c,f,p')\text{ or }g=6,\quad p'\le\max(c,f,g)\text{ or }p'=4.
+\]
+Reducing to each threshold still honors that point's true ancestor window. The 10,878 unclipped envelope vectors become 7461, with 29,844 scalar checks across the four prices. The two signed bases share the same exact recurrence: for each real bare head word \(\sigma\) (75 or 384, respectively), let \(f_0(j)=[j=0]\) and \(f_i(j)=[0\le j\le h_{\sigma_i}]\sum_{k\le j}f_{i-1}(k)\), where the sum runs over nonnegative holes. The word has weight \(\sum_jf_{|H|}(j)\); add that weight to the original count and multiply it by \(3[i\prec_\sigma j]-1\) for each scored ordered pair. This formulation and the independent head-ideal / actual exterior-prefix recurrence count exactly the same true words, keeping both orders inside a real shared hole.
+
+| \(u\) | endpoints | \(Y+D_F\) | \(D_C+N-D_F\) | \(N-D_v\) | fourth score |
+|---:|---:|---:|---:|---:|---:|
+|0|5536|191|149|468|1|
+|1|990|1725|1161|1092|801|
+|2|590|4176|2439|2160|4102|
+|3|270|8313|4461|3834|11621|
+|4|75|14706|7455|6300|25188|
+
+The sharp fourth score 1 occurs on the complete \(H_B\) tail \((3,159,415,927,1951)\), with \(N=1996,N(ba)=608,V=20,Y=-487,D_v=128,D_C=1577\). Since \(V>0\), this witnesses that inequality's sharpness, not a sharp witness for the exit under all its premises. Two larger true tails \((3,159,415,927,1951,4031,8127)\), \((3,31,415,415,159,4031,8127)\) have negatively centered values in all ten common head directions; their \(N\) are 2564 and 25558. In the second, \(N(pv)=7504<25558/3\), whereas \(N(pC)=12264\) really gives balance. Thus the head-only failure is genuine, but not a counterexample to the stated external exit. No new original keys, verification reruns of historical kernels, or proof-grade changes.
