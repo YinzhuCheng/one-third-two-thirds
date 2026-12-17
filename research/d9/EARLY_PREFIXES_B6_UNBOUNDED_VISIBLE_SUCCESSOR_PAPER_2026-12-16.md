@@ -4574,3 +4574,131 @@ Recover the native full law by the actual counts: each early holding has \(NK\) 
 The 21-point three-minimum controls for L678 and L719 do not satisfy this true first-release hypothesis. They are not new accepted originals, and the proposed two-score whole-law choice for them is not part of this receipt.
 
 **Acceptance.** Only L238/L267 move **U→P**. Unrestricted B.6 becomes **660/831 = 577 paper + 83 structured finite**, 171 remaining; the original A.6/A.9 chain, 105 separate targets, D9-limited B.6 and both native width ledgers are unchanged. No old whole-verifier call count was inferred.
+
+## §74. Five disjoint true-release groups, sixteen paper and four structured finite terminals
+
+Rejoin the [frozen 831 author keys](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/minima/certs.jsonl.txt). All twenty are unique compact semantic keys, and their exact union has zero intersection with the live/frozen 660 preceding acceptances. Compact source-order \([t,m,D]\) JSON+LF hashes are below; the combined digest is `5fe6cd8c19d81780c10a0a5a2426d11a2528b118aa6d9194909b12f031465799`.
+
+| Group | Original rows | Exact source digest | Grade |
+|---|---|---|---|
+| A: last \(m=6\) cases | 184, 209, 641, 642 | `5fe864430757a3d8baf012f9dadd002dfd1c872635eb2e71b46824b5f36e4cef` | four paper |
+| B: actual sixth rank at \(m=7\) | 246, 273, 281, 727, 752, 753 | `9a0de8200cb1149bf0c21da80ba8b081e0b3ce160bce3fb6daa53e4e40d7059d` | six paper |
+| C: four deletions, common true parent | 289, 316, 678, 766 | `305849938d26805047bd2fb4338941329cbb7c152bb606ca49eeb87c53948f37` | four paper |
+| D: displaced release | 322, 329 | `8ccb4ae8f03cba720ecbe83ab8a9998b26e4eb4d08d0c22d10cabde776f6714f` | two paper |
+| E: the extra real fourth-label occupant | 274, 282, 754, 755 | `763ca3e59dbe65ff05ee81a48161be3555dcfa139c5cdeae820f2a9d48a57ade` | four structured finite |
+
+In all five groups ranks and holes are physical, with the actual next label retained even when hidden; an author's virtual bottom is never counted. When the poset has exactly \(m\) labels, a single new common maximum can supply the missing \(m+1\), preserving all old ranks, comparisons and the balance parameter. Use original [A.6](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L215-L217) and [unrestricted A.9](https://github.com/sheilman77/one_third_two_thirds/blob/9ee56af758bdc2bdad18d5cf91be7c474fbde1c9/files/ranks/width-32-gap.tex.txt#L287-L292); additional early-rank and gap inputs are stated where needed. Here \(q_0=.333334\) bounds actual inverses in the complete law, never each conditional fibre.
+
+### A. Fifth point with one predecessor: the remaining four \(m=6\) keys
+
+For L184/L209/L641 the true \(D(5)=\{1\}\). Use
+\[
+ A=539(2f_6-1)+988f_7+15546[7\prec6]+48752[6\prec5]+27341[5\prec4]+5637([4\prec2]+[4\prec3])+1198[2\prec1].
+\]
+The exact original displacement \(1.79301\) gives \(\mathbb E A\le51253.094734\) (rounding to 1.8 here would raise it by 14.44134). Delete 5 and the true minimum 6, let \(P\) be the retained rank of 1 and \(k,b\) the first true 6-,5-successor cutoffs (or terminal). A 5 hole \(j>k\) yields \(A\ge51267\). For the \(n=\min(b,k)-P>0\) early 5 holes, \(K=k+1\) actual 6-restores are shared by every row. The 5 rank before 6 averages \(P+(n+1)/2\). Set \(p=1+[2\prec1]\), \(s=[4\prec2]+[4\prec3]\). The true first retained point is 1 or (only in the three-minimum shape) 2, because a retained point made minimal by removing 5 still waits for 1, and a 6-successor first would make \(k=1\). Thus \(P\ge p,\ s\le3-p\). For actual \(7\) rank \(T\) before restoring 6, its joint score is \(15546+988T-14558\min(1,T/K)\). The indicator of \(T<K\) is common to these early rows: if 7 tied the original first 6-successor rank then every early 5 restores before it, giving \(T=K\).
+
+The scalar bound is \(F=aK+(24376n+v)/K+D+27341\min(1,e/n)\). For type \(t=0,1,2\), take respectively the 7-term at \(T=K\) (negative slope or \(T\ge K\)), \(T\ge5-s\) when 7 follows 4, and \(T\ge1\) when \(1\prec7\prec4\). Put \(\tau=(0,5-s,1)_t,\ a=1527\) for \(t=0\), otherwise 539, \(v=24376(2p+1)-14558\tau\), \(D=(988\text{ if }t=0,\text{ else }15546+988\tau)+5637s+1198(p-1)\), and \(e=4-p-s+[t=2]\). The possible extra real 5-before-4 hole in type 2 is counted **only** for \(1\prec7\prec4\). The different true L641 geometry \(7\prec1\) gets no extra hole: \(P\ge3,T\ge2,e=2-s\), so \(a=539,v=141516,D=18720+5637s\). If \(n\ge e\), split \(539K=350K+189K\). AM–GM gives
+\[
+ 350K+24376n/K+27341e/n\ge3\sqrt[3]{350\cdot24376\cdot27341e},\quad
+ 189K+141516/K\ge2\sqrt{189\cdot141516}>10200.
+\]
+The two \(s=0,1\) lower bounds are \(52020,52857>51254\). If \(n<e\) instead, \(D+27341+2\sqrt{539\cdot141516}\) suffices.
+
+In the ordinary three types first saturate \(n<e\) directly, obtaining \(D+27341+2\sqrt{a(24376+v)}>51254\). Otherwise put \(E=27341e\) and minimize \(D+E/n+2\sqrt{a(24376n+v)}\). Concavity in \(s\) before the \(K\) minimization restricts to \((p,s)=(1,0),(1,2),(2,0),(2,1)\). The derivative has one zero: its sign is that of \(a\,24376^2n^4-E^2(24376n+v)\), since \(n^4/(24376n+v)\) strictly increases. The four rows of adjacent integer brackets' left entries, in type order, are \((6,8,10),(3,4,6),(5,6,9),(3,4,7)\). At each left and next integer the strict square test is \(4a(24376n+v)n^2>((51254-D)n-E)^2\). In particular the corrected pair of residuals in row 6 is \(8502806780,12236702488\), and in row 12 is \(9620269207,13358816316\). These are the original **12 functions, 24 scalar substitutions**; the repaired L641 layer above introduces no new cutoff grid. Each complete count is restored with its own true \(K\).
+
+L642 instead has the real chain \(2<5\). Use
+\[
+ B=6(2f_6-1)+8f_7+126[7\prec6]+462[6\prec5]+387[2\prec1],
+ \qquad \mathbb EB\le483.000650 .
+\]
+Delete 2,5,6. For the bottom 2-,5-,6-successor cutoffs \(c\le b,k\), restore 5 in \(j\le b\) and 2 in \(i\le\min(j,c)\), with just the one allowed order at a tied hole. Late \(j>k\) gives 484. In the early block \(n=\min(b,k),m'=\min(n,c)\), \(w_j=\min(j,m')\), \(N=\sum_j w_j\), \(M=\sum(j+1)w_j/N\), \(U=n/N\), and \(K=k+2\). The 2-first choice gives \([2\prec1]\) fraction at least \(U\). The identity
+\[
+ 3n\sum_j(j+1)w_j-2nN-4N^2
+   =m'(n-m')(n-m'+1)(3n-2m'+2)/2\ge0
+\]
+gives \(M\ge2/3+4/(3U)\). If 7's true rank is below \(K\), it is nonminimal and cannot rely on 6 for that status, so its retained absolute rank is at least 2. The paired 7-term gives the two endpoints \(8(K+1)\) and \(142-236/K\). Thus use \(aK+v/K+D+616/(KU)+387U\) with \((a,v,D)=(14,308,8),(6,72,142)\); spending \(\lambda^3K/238392\) yields \(D+3\lambda+2\sqrt{v(a-\lambda^3/238392)}\), \(\lambda=141,111\). The integer squared margins \(1148994,839826\) prove \(>483.5\). These four papers complete the whole actual \(m=6\) layer: **91/91 paper**, 54 two-minimum plus 37 three-minimum keys. The old exact coverage was 87 of these 91; complete source digest `6e11a1beec581a230ae50d710445edd16860614697bc9bfe5f06a6794cb9dcd3`.
+
+### B. Six \(m=7\) keys: the real sixth label in the same insertions
+
+Use
+\[
+ Q_*=5(2f_7-1)+6f_8+117[8\prec7]+252[7\prec5]+267[5\prec4]+208[7\prec6]+84[6\prec5].
+\]
+Add \(44[4\prec3]+23[2\prec1]\) for L246/273/281/727/752, or \(35[3\prec2]+11\) for L753. The old bounds using loose \(1.8\) are \(473.467330,473.800642\); the target is 474. The actual \(D(5)\) singleton is 1 for the five and 2 for L753. The actual 6 is nonminimal, never a virtual label.
+
+Delete 5,7. Let \(P\) be the true bottom rank of 5's parent, \(d,r\) the ranks of 4,6, and \(b,k\) the first true 5-,7-successor ranks (terminal if absent). For 5 restored at hole \(j\), \(K=k+[j\le k]\) true 7-slots; from the real 8 rank \(T\) the joint term is \(117+6T-111\min(1,T/K)\), with endpoints \(6K+6,\ 129-222/K\) because \(T<K\) entails a retained actual precursor, \(T\ge2\). If \(j>k\), \(7\prec5\) always. For \(5\prec6\) this gives at least 477; for \(6\prec5\), add 84 and \(7\prec6\) fraction at least \(\min(1,2/K)\), yielding for \(K\ge2\) the bounds \(342+11K+416/K,\ 465+5K+194/K>474\) (the sole \(K=1\) slot is immediate). In the early \(n=\min(k,b)-P>0\) group all \(j\) share \(K=k+1\); thus the 7-before-5 fraction is \((2P+n+1)/(2K)\).
+
+The true orders of 1,2,3,4 supply five conservative triples \((p,e,H)=(1,3,0),(1,2,44),(2,2,11),(2,1,67),(3,1,46)\). For the first five keys take \(p=1+[2\prec1]\), \(s=[4\prec3]\), \(d-P\ge e=4-p-s\), and \(H\le44s+23(p-1)\). In L753 use the respective physical alternatives \(2\prec1,\ 1\prec2\prec3,\ 3\prec2\) with \((p,e,H)=(1,3,11),(2,2,11),(3,1,46)\); the first may safely drop 11. These are true occupied slots, not inferred comparisons from the display.
+
+For the true 6 position the joint terms are \(208\,\mathbb E\min(1,(r+[j\le r])/K)+84(1-h)\), \(h\) the actual fraction of 5 holes at or before \(r\). When \(0<h<1\) this is affine in \(h\), namely \(208(P+(n+1)h)/K+84(1-h)\). At the right endpoint \(h=1\) use type A. If \(P<r<d\), the actual 6 adds a 5-before-4 slot: use type B at \(h=0\) and type A at 1 after dropping that extra nonnegative benefit. If \(r>d\), the true lower end is \(h\ge(e+1)/n\); use type C there and A at 1. If \(r<P\), type D uses \(r\ge2\) and \(P\ge p+1\) by the retained true predecessor of 6 and the distinct early occupant, not an extra 5-before-4 slot. The actual first-recipient argument precludes D in the \(p=1\) rows. At all other unmarked positions use the same affine endpoints, with the real distinct labels ensuring no second occupancy is spent.
+
+Put \(t=0,2\) for the two 8-term endpoints, \(a=11,5\) and \(D_0=6,129\), respectively. The unsaturated bound is \(aK+(un+v)/K+E/n+D\), with \(u=(334,126,126,126)\), \(v=126(2(p+[D\text{ type}])+1)+208(p+1,p,p+e+1,2)_{\rm type}-111t\), \(E=267(e+[B\text{ type}])-84(e+1)[C\text{ type}]\), and \(D=H+D_0+84[\text{not type A}]\). For a saturated slot use \(D+267+2\sqrt{a(u+v)}>474\) in A/B/D; C has \(n\ge e+1\) and does not saturate. For the rest, spend \(x^3 K/(Eu)+un/K+E/n\ge3x\) and minimize the remaining \(K\) term. The **36 direct scalar substitutions** are the displayed pairs \(x\) (for \(t=0,2\)):
+
+| \((p,e,H)\) | A | B | C | D |
+|---|---|---|---|---|
+| 1,3,0 | 129/103 | 101/82 | 63/52 | — |
+| 1,2,44 | 110/89 | 90/74 | 52/43 | — |
+| 2,2,11 | 104/84 | 84/69 | 49/41 | 68/56 |
+| 2,1,67 | 78/64 | 71/58 | 31/26 | 50/42 |
+| 3,1,46 | 74/61 | 67/55 | 29/24 | 49/40 |
+
+Each gives \(D+3x+2\sqrt{v(a-x^3/(Eu))}>474\) (minimum integer square margin 2314280, smallest actual bound \(474.4107666\ldots\)). The fibre uses the actual shared \(nK\) weight. This proof pays the sixth rank within its true common slot window, not by separate uniform averages of the two events.
+
+
+### C. Four deletions with a common true first parent
+
+For L289/L316/L678/L766, \(D(4)=D(5)=\{1\}\), \(D(3)=\{1\}\) or \(\{1,2\}\); 2 either waits for 1 or is the additional true minimum. Write \(y=m\). Use
+\[
+ Q=f_5+\tfrac{23}{2}[5\prec4]+9[4\prec3]+\tfrac73[3\prec2]+(2f_y-1)/80.
+\]
+The original B.6 early-rank cap and true A.6 gap (the applicable two gap lengths use the first bound) give \(h_5\le5.838,5.852\) for \(m=7,8\) respectively. The physically nonminimal \(m-1\) has \(d_*\ge1\) whether printed or not. Keep that upstream and A.9; the uniform cap for \(Q\) is \(13.695626333\ldots\).
+
+Delete 2,4,5,y. With 2 already restored and 1 at rank \(p\), let \(a,b\) be the actual 4/5 hole lengths after 1 and let 3 be the \(d\)-th retained name thereafter. The true two-child count is \(Z=ab+\min(a,b)\). At normalized \(p=1\) write \(T_d\) for the mean of the first three score terms. At \(a\le b\) it is \((b+4)/2+23(a+1)/(4(b+1))+9\min(a,d)/a\). At \(a\ge b\) the respective primitive means are
+\[
+ (b+3)/2+(b+1)/(2(a+1)),\quad 1-(b+1)/(2(a+1)),\quad
+ (b\min(a,d)+\min(b,d))/(b(a+1)).
+\]
+Use the genuine split at each common slot, not two independent insertion probabilities. The bounds are \(T_1\ge79/7,\ T_2\ge13.4\); with short windows \(T_1\ge11.6\) if \(b\le4\), \(T_2\ge13.5\) if \(b\le5\); additionally \(T_1\ge12\) for \(a\ge b\ge2\). To obtain them in the first orientation, put \(X=b+1\) and minimize \(3/2+X/2+23(a+1)/(4X)+9d/a\) for \(a\ge d\); take its neighboring integer minimum for small \(a\) and the true short endpoint if imposed. The continuous lower in \(a\) increases from \(a=4\) for \(d=1\) and from \(a=6\) for \(d=2\); the respective remaining small \(a\)'s, including \(a=1\) with full hit, give the stated bounds. In the second orientation use the two affine endpoints in \(1/(a+1)\) (for \(b=1\), \(T_1=13.5+7.5/(a+1)\)).
+
+Restore each allowed 2 place with its actual \(Z(a',b')\) weight. Between 1 and 3 use \(T_2\); after 3 use \(T_1+7/3\); before 1 use the \(d\ge2\) bound or the increase in 1's rank if \(p\ge2\). At \(p=d=1\) with 2 allowed before 1, 1 and 3 cannot wait for 2, so the first three real positions are all present. They have respectively \((a,b),(a+1,b+1),(a+[a\ge2],b+[b\ge2])\), and means \(T_1(a,b)+1,T_2(a+1,b+1),T_1(a',b')+7/3\). Pay them using distinct rectangle counts. If \(a=1\) or \(b=1\) the first is already enough; if \(a>b\ge2\) the third has at least the first weight and pays its lower bound 13 with \(14+1/3\) or more, while the second already pays by \(T_2\). For \(2\le a\le b\), setting \(X=b+1\), the aggregate excess over \(R\) is exactly
+\[
+ aX(X/2+5/2-R)+23a(a+1)/4+9X
+ +(a+1)(X+1)(X+4+7/3-2R)+23(a+1)(a+2)/2+27(X+1).
+\]
+For \(R=93/7\) its \(X\)-quadratic has \((A,B,C)=(3a/2+1,(704-1261a)/42,(1449a^2+1681a+2500)/84)\); \(7056(4AC-B^2)\) is \(2447856\) at \(a=2\), and for \(u=a-3\ge0\) is \(118268+762948u+7474312\binom u2+4381776\binom u3\). For the short \(b\le4\) target \(R=13.5\), at \((a,b)=(2,2),(2,3),(2,4),(3,3),(3,4),(4,4)\) the remainders are \(38.5,21.5,12.5,86/3,2.5,27\). This proves the \(93/7\) bound before \(y\) and the stronger \(13.5\) bound for short \(b\).
+
+Now the genuine \(y\)-slot multiplicity for a three-mark restore is \(K=k+I_2+I_4+I_5\), with \(k\) its first true successor in the bottom word, terminal if absent, and each indicator placing that mark before it. If no true successor exists all three indicators equal 1. Thus the \(K\)-weighted sum of the preceding score is \(k\) times its original sum plus three true singly clipped sums. Each **nonempty** clipped group satisfies the same bounds. In the critical \(p=d=1\) case a clip on 2 leaves the first three slots because 1 and 3 do not wait for \(y\), hence \(k\ge3\). A genuinely empty clipped group contributes zero. The final \(y\) insertions supply total gain \(\sum_{\rho}(\min(r_\rho,K_\rho)+K_\rho^2/80)\), with \(r_\rho\) the actual pre-\(y\) rank of 5. Divide by \(\sum K_\rho\). At \(k=1\) the gain is at least 1; for \(k\ge2,b\le4\), it is at least \(2\sqrt{2/80}\). For \(b\ge5\), the true rectangle makes \(r_\rho\) dominate the uniform ranks \(2,\ldots,6\); thus the expectation of the min is at least \(2,2.8,3.4\) for \(k=2,3,\ge4\), respectively. Using \(K\le k+3\) and \(\mathbb EK^2\ge(\mathbb EK)^2\) yields gain at least \(.425,2.8/6,2\sqrt{3.4/80}\) in those cases. The overall lower value is \(93/7+\sqrt{17}/10=13.698024848\ldots\), strictly above the original cap. The numerical short substitutions and true three-slot counts are paper arithmetic. Earlier L678 score controls were not an accepted receipt and do not use this score.
+
+### D. The parent of 4 is displaced from the parent of 5
+
+For L322/L329 the actual \(1<2<3\), \(D(5)=\{1\}\), and the true hidden 6,7 remain in the bottom word. Keep the same original \(h_5\le5.852\) cap (A.6/A.7/A.9/B.6). In L322, 4 waits for 2. After deleting 4,5, put actual ranks \(1:p,\ 2:p+g\); their children have eligible lengths \(a,b\) after 2 and 1 respectively. If \(g+a\le b\), each fixed 4 position has precisely \(b+1\) 5 restores with the extra true same-hole order. Then \(\mathbb E f_5=p+(b+2)/2\), \(\Pr(5\prec4)=(a+1+2g)/(2(b+1))\) and \(\Pr(4\prec3)\ge1/a\). With \(X=b+1\), the score \(f_5+\tfrac{27}{2}[5\prec4]+\tfrac{27}{4}[4\prec3]\) is at least
+\[
+ \tfrac32+(X/4+81/(4X))+(X/4+27a/(4X)+27/(4a))\ge51/4>12.6020135 .
+\]
+If the true 4 window extends beyond the 5 cutoff, use the above only for the positive-length intersection \(a'=b-g\), and the remaining true words have \(5\prec4\) certainly and score at least \(2+27/2\). In L329 the real \(1<2<3<4\) precludes \(4\prec3\). Single-delete 5 and use \(f_5+\tfrac{27}{2}[5\prec4]\), bounded below by \(1.5+b/2+13.5\min(1,3/b)\ge21/2>10.352009\) using three actual early hit holes or all when \(b<3\). These are fixed scored full continuations; neither the earlier common-parent price nor an extra omitted rank is used.
+
+### E. Four structured finite releases: mixed actual 6/8 slots
+
+For L274/L282/L754/L755 use
+\[
+ Q=7(2f_7-1)+18f_8+293[8\prec7]+488[7\prec5]+292[5\prec4]+292[7\prec6]+76[6\prec5].
+\]
+Take \(S=Q+87[4\prec3]\) on L274 and \(S=Q+29\) on the other three. Original A.6/A.9 give \(S\le801.934352\) in expectation using \(1.8,q_0\); target 802. Delete 5,7, let \(P\) be the latest actual 5 predecessor rank, \(d,r,T_0\) the bottom ranks of 4,6,8, and \(b,k\) the first true successor cutoffs of 5,7. If 5 uses \(j>k\), \(7\prec5\) always. When \(5\prec6\), score \(\ge823\). When \(6\prec5\), its nonminimality gives a \(7\prec6\) hit fraction at least \(\min(1,2/K)\); the shared 8-rank term has the two endpoints \(18K+18,\ 329-550/K\). This gives \(582+25K+584/K\) or \(893+7K+34/K>802\) for \(K\ge2\); \(K=1\) is immediate. In the early \(n=\min(b,k)-P>0\) group all \(j\le k\) share \(K=k+1\), and \(488\Pr(7\prec5)=244(n+2P+1)/K\).
+
+Base triples \((p,e_0,H)=(2,2,0),(3,1,29),(2,1,87)\) reflect the actual unnamed missing predecessor before 4: after the last 5 predecessor, before it, or L274 with \(4\prec3\). The first drops a nonnegative 29 when present; the last includes the real 87 contribution. For the 8 term \(293+18T-275\min(1,T/K)\), choose \(i=0\) if \(18-275/K\le0\), giving \(18K+18\); otherwise take \(i=1,2,3\) by *bottom* 8 after 4, between 5's last predecessor and 4, or before the last predecessor. Even if some restored \(T\ge K\), the positive lower affine line remains below the true 18-slope continuation. The actual capped lower times are \(t_0=P_*+e+1,2,2\) in these three cases. Choosing a different class at each restored 5 position would lose \(nK\) and is not allowed.
+
+Classify 6's true position by \(h=\min(1,(r-P)_+/n)\), the fraction of 5 holes at or before the retained 6. Its two scores together are \(292\,\mathbb E\min(1,(r+[j\le r])/K)+76(1-h)\), affine in \(h\) in the untruncated middle since \(P+n+1\le K\). Take the right endpoint \(j'=0\) (\(h=1\)); or the left endpoint \(j'=1\) for 6 after 4, \(h\ge(e+1)/n\); \(j'=2\) for 6 between the last predecessor and 4, \(h\ge1/n\); or \(j'=3\) if 6 is before the last predecessor, with actual \(r\ge2\) by nonminimality. For \(j'=1,2\) the left endpoint includes the real rank gain of 6 when 5 is restored before it. When both 8 and 6 occupy the same region they are two different retained labels. Thus put \(P_*=p+[i=3]+[j'=3]\), \(e=e_0+[i=2]+[j'=2]\), and \(t_0=0\) at \(i=0\). Using \(d-P\ge e\) gives the true early hit \(292\min(1,e/n)\).
+
+Use \(a=25\) for \(i=0\), otherwise 7; \(D=H+18+76[j'>0]\) for \(i=0\), otherwise \(D=H+293+18t_0+76[j'>0]\). In \(j'=0,1,2,3\), respectively, use \(u=(536,244,244,244)_{j'}\), \(g=(P_*+1,P_*+e+1,P_*+1,2)_{j'}\), \(f=(0,e+1,1,0)_{j'}\), then
+\[
+ v=244(2P_*+1)+292g-275t_0,\quad E=292e-76f,\quad G=292f.
+\]
+The unsaturated lower is \(aK+(un+v)/K+E/n+G/(nK)+D\); the mixed term is genuinely needed. With \(L=5\) if \(e_0=2\) and 3 otherwise, \(1/n\ge2/L-n/L^2\). Put \(U=uL^2-G,\ V=vL+2G\); spend \(x^3L^2K/(UE)+Un/(L^2K)+E/n\ge3x\) to reach \(D+3x+2\sqrt{(V/L)(a-x^3L^2/(UE))}\). Rows of the two certificates are \(i=0,1,2,3\), columns \(j'=0,1,2,3\):
+\[
+ X_1=\begin{pmatrix}110&47&110&76\\85&35&80&62\\110&50&80&80\\80&35&70&60\end{pmatrix},\qquad
+ X_2=\begin{pmatrix}156&77&110&109\\120&61&80&88\\110&50&80&80\\108&55&80&77\end{pmatrix},
+ \quad x=X_{e_0}(i,j').
+\]
+On the **48 non-saturated** positions (three base states and these two four-way selections), \(W=aUE-x^3L^2\ge1193885\), and the squared integer margin \(4VW-LUE(802-D-3x)^2\ge904643504\). Saturation \(n<e\) is impossible at \(j'=1\); the **36 additional numerical saturations** use \(D+292-38[j'=2]+2\sqrt{a(un_0+v)}\), \(n_0=2\) for \(j'=2\), otherwise 1, with minimum \(823.0302135\ldots\). These are not counted in the 48. The actual same-hole order and common \(nK\) weights remain throughout. This four-key proof is **structured finite**, not a paper-only cast of the scalar calculations.
+
+**Combined acceptance.** Only groups A–D move **16 U→P**; group E moves **4 U→F**. Unrestricted B.6 becomes **680/831 = 593 paper + 87 structured finite**, 151 remaining. This excludes L297–299 and every conditional next-layer conjecture. D9-restricted B.6, the separate 105 targets and both native width registers are unchanged. The original A.6/A.9 and the indicated early-rank/gap proofs remain in force. No whole-author verifier count was inferred.
