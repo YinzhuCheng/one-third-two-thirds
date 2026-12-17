@@ -91,3 +91,61 @@
 [宽四 499 键冻结源审](https://github.com/YinzhuCheng/one-third-two-thirds/blob/472c46ce9cc5cfaaf583611b2242160daa1d46a6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1260-L1275)含这一个真实未接受键；与后续 cid770 及 two_chain 首167 接收均不相交。原 085 仍为 v_first phase0/mode0 cid320/r4，规范键掩码 `(0,0,1,1,7,3,7,103,23)`，同形唯一真别名 `012354687`，原 colex `[[7,1],[16,1]]`，tag `81c6858a457bc29fe3fb806900d8cfb2c4cf1422a4d9a0f33f7588a812db14a0`，数组格式 colex 全组 SHA-256 `e18101d97f0172c08f7d34a4baae5e3c898a12b6fbc5965b6472bd2b55a4be3d`。完整实际 \(K_v\) 的固定首九重放，真实物理头和原价均不变。
 
 [冻结 §1–4](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5282a7c52d18c98a1bdecb7ff4a99cd31877d0df/research/d9/D9_W5_V_FIRST_CID320_R4_SIGNED_TWO_SCORE_PAPER_2026-12-15.md#L3-L70)的 9/87/103/167 首门只借 D9 和真完整 \(K_v\) 的抢位，不借宽五。强9的同外词亏窗、103的断点同孔、87真允许晚 \(t\)、167真早 \(f\)，均保该原义务的真实外词；真早 \(t\) 的共同正额只支付一次。故原价仍逐真实 \(E\) 至少754，接的是原价而非替价。宽五先前已正式 P，其旧2,041,200外窗不是宽四本次退出的现役核。
+
+## Neighboring v_first cid323–326/r2: four high supports, original three-price paper proof
+
+This is a **separate** exact W4 source family, not the preceding cid320/r4 two-price receipt. The actual nine names are \((a,b,u,v,W,r,s,x,y)\) with strict masks \((0,0,1,1,3,7,7,39,\gamma)\); \(\gamma=167,183,231,247\) in cid323,324,325,326 respectively. In each phase-0/mode-0 r2 original alias the reference is 012354678. The physical incomparable-pair bank, counted by increasing larger physical index and then smaller physical index before orienting each pair opposite the reference, has 17,16,16,15 pairs, respectively. In each bank physical colex indices 7,9,13 (zero-based) are exactly the true inverse events \(W\prec r,\ s\prec W,\ x\prec s\). Thus the unchanged original price per legal word is
+\[
+ Q=3\big([W\prec r]+[s\prec W]+[x\prec s]-1\big).
+\]
+There is no use here of an alternate weighted score or lower support rows.
+
+**Actual gate and actual \(y\) position.** In the complete native \(K_v\), any true exterior missing both \(v,x\) has a minimal such real point. It cannot wait for \(y\), because \(x<y\), nor for another exterior predecessor. Its actual predecessor mask therefore lies among the first seven names, omits \(v\), and is at most 119. It is available before the printed ninth name in \(K_v\), contradicting the actual high support. Thus all real exteriors wait for \(v\) or \(x\), without assuming \(K_v\) exhausted. Fix their complete actual word \(E\) and restore \(y\) into each of its true positions once to obtain \(E'\). At external hole \(j=0,\ldots,g=h_y\), the new cutoff of marked \(z\) is \(k_z=\min(h_z,j)\) if \(z<y\), and \(k_z=h_z+[j\le h_z]\) if \(z\parallel y\). The actual head misses give \(g\le8,\ w=k_W\le4,\ t=k_r\le f=k_x\le6,\ s_0=k_s\le5\). The relation \(x<y\) will keep the real \(x\)-cutoff at most \(j\).
+
+**Four-point recovery.** Hold actual \(r\), and let \(L\) denote the latest of \(a,b,u\), all genuine predecessors of \(r,s\). Let \(n\) count available holes from common release before \(r\), and let \(a',b',d\) count the initial eligible hole runs after \(r\) for \(W,s,x\), respectively. In the formulas below write \(a,b\) locally for \(a',b'\). If \(W\) cannot be late or \(s\) cannot be late, the word already has \(W\prec r\) or \(s\prec W\), respectively (in the latter case restrict to \(W\) late), and contributes nonnegatively. The branch with a prescribed early \(W\) is counted separately. For the remaining actual four-point recovery,
+\[
+\begin{split}
+ E_0&=\binom{n+1}{2}d,\qquad M=\sum_{i=1}^b\min(d,i),\\
+ U_0&=\sum_{i=1}^b\{\min(a,i)(d+[i\le d])+\min(a,d,i)\},\\
+ V_0&=\sum_{i=1}^b\{\min(d,i)(n+a+[i\le a])+\min(a,d,i)\},\\
+ P_n&=3(E_0-U_0+V_0),\qquad M_n=3M .
+\end{split}
+\]
+Here \(E_0=N(s\prec W\prec r)\), \(U_0=N(r\prec W\prec s)\), \(V_0=N(x\prec s)\) in the common-release group. In particular \([W\prec r]+[s\prec W]-1\) equals \(+1\) on the first pattern, \(-1\) on the second, and zero otherwise. For fixed late \(s\) in hole \(i\), inserting \(W,s\) can split the original holes for \(x\), including two splits when all marks occupy one actual hole in the allowed order; this yields the bracket terms and the common-minimum terms. With \(W\) already placed before \(L\), the only surviving component is \(3N(x\prec s)=M_n\).
+
+**The late \(r\) rows pay within their own hole.** If \(v\) is before the first letter of \(E'\) and \(r\) is in exterior hole \(e\ge1\), take \(a=w-e+1,\ b=s_0-e+1,\ d=f-e+1\) whenever both marked latenesses are possible. With no exterior letter before \(L\), the five true late-\(W\) prefixes with \(v\prec L\) give \(P_{e+1}\), and the three with \(L\prec v\) give \(P_{e+2}\), the extra hole split by \(v\). The three counted in the second class have \(v\) last among the four, and the other five are the remaining orders with \(a<u,v\). Early-\(W\) groups are nonnegative independently. With \(\ell\ge1\) exterior letters before \(L\), only \(b\) or \(u\) can be \(L\); insert the other into \(a,v,E'_1,\ldots,E'_\ell\). The genuine number is at most \((\ell+2)+(\ell+3)=2\ell+5\), and the corresponding score uses \(P_{e-\ell+1}\).
+
+Here \(P_n\) strictly increases and is discretely convex. We show \(4P_1+11P_2>0\) below, so only \(\ell=e\) can owe. If \(P_1<0\), setting \(\Delta=P_2-P_1\) gives a same-hole total at least
+\[
+ 5P_{e+1}+3P_{e+2}+(2e+5)P_1
+ \ge (13+2e)P_1+(8e+3)\Delta>0,
+ \qquad (8e+3)/(13+2e)\ge11/15.
+\]
+When \(v\) is not before the first letter of \(E'\), the high gate forces \(x\) before that letter, hence \(r,L\) are there too. Fix the genuine late \(v\) position and use the true splits it induces in the remaining cutoffs. Then \(n=1,\ d=1\); after shortening only \(W\) as below, \(a=1\). The base \(a=b=d=1\) gives \(P_1=6>0\) and each extra actual \(s\) hole adds \(3\). Thus no late-\(v\) debt is carried to the zero hole.
+
+**Zero \(r\) hole and paper bounds.** For early \(v\), put \(a=w+1,b=s_0+1,d=f+1\). The actual zero-hole sum is
+\[
+ B_Q=5(P_1+M_1)+3P_2+2M_2
+           +3P_1(a+1,b+1,d+1)+2M_1(a+1,b+1,d+1).
+\]
+The respective disjoint prefix classes are \(v\prec L,\ L\prec v\prec r,\ L\prec r\prec v\), with late/early \(W\) multiplicities \(5/5,3/2,3/2\). In the last class the true late side of \(r\)'s first hole is split by \(v\), increasing all three cutoff parameters together.
+
+If \(a>b\), extra \(W\) slots already hit \(s\prec W\), hence are nonnegative. For \(d<a\le b\), the extra slot contributes \(3d(a-(d-1)/2)>0\) to \(P_n\); \(M_n\) is independent of \(a\). Once \(a\le d<b\), each additional \(s\) slot contributes \(3nd\) to \(P_n\) and \(3d\) to \(M_n\). Thus exact identities and termwise truncation give lower bounds at \(1\le a\le b\le d\), including the jointly shifted triple. Put \(T=b(b+1)/2\), \(K=ab-a(a-1)/2\). There \(P_n/3=dT(n)-(d+2)K+(n+a)T+a(b+1)\), writing \(T(n)=n(n+1)/2\).
+
+For the late-hole bound,
+\[
+ (4P_1+11P_2)/3=(37-15K)d+(26+15a)T-30K+15a(b+1).
+\]
+When \(K\le2\), \(a=1,b=1\) or \(2\), giving \(22d+41\) or \(7d+108\). Otherwise \(d\le6\) lets us reduce to \(d=6\). Completing the square in \(a\) gives the lower bound \(222+26T-15(7b+3-T)^2/16\). With \(u=b-4\in[-3,1]\), 64 times this bound is \(4388+1188u+1717u^2+150u^3-15u^4\ge4388+1188u+1132u^2>4000\).
+
+For the zero hole write \(C_d=B_Q/3\). Substitution gives
+\[
+ C_d=(14-3b-11K)d+(26+11a)T-25K+(14a+2)b+17a+8 .
+\]
+The \(b=1\) value is 53. For \(b=2\) the rows are \(20+14(7-d),-4+25(7-d)\); for \(b=3\) they are \(24+28(7-d),-55+50(7-d),-32+61(7-d)\), in increasing \(a\). For \(4\le b\le6\), at \(d=7\) the difference from \(a=3\) is \(51(a-3)^2+(272+11T-88b)(a-3)\), positive for nonzero integral \(a-3\) because the linear coefficient has magnitude at most 30. At \(a=3\) the value is \(-79+12(b-4)+\tfrac{59}{2}(b-4)(b-5)\ge-79\). For \(a=1\) the \(d=7\) value is \(123-107b+37T\ge65\) and cannot decrease as \(d\) falls; for \(a\ge2\), \(K\ge7\) gives \(C_d\ge-79+75(7-d)\). Consequently \(B_Q\) is at least \(159,135,-15,-237\) under the respective caps \(d\le4,5,6,7\). This replaces the 34 endpoint signs of the new original-price candidate by inequalities; it is not a count of any old author code.
+
+For the original exterior word \(E\), \(d\le\min(j+1,7)\) and \(0\le j\le g\le8\). The zero-hole lower bounds by actual \(y\)-hole form the initial segment of \(159,159,159,159,135,-15,-237,-237,-237\). Every nonempty initial segment is at least 45, including the longest. Adding the independently paid \(r\)-late and \(v\)-late parts proves **\(Q_E\ge45\)** on each complete actual nine-point exterior order. No strict minority or ambient width-four exclusion was used for this inequality.
+
+For a diagnostic only, the complete true tail \((47,575,1663,3711,7807,15999)\) yields under the four physical supports \(N=10720,10244,9805,9561\) and \(Q=2571,2061,1476,1221\); the last support has \(N(s\prec W)=3438\). These models are not a cutoff grid. The theorem here does not credit or claim a grade for the alternative weighted price on the lower supports.
+
+**Source check.** The preserved original 085 packet has SHA-256 31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1. The four normal tails are \(151,183,215,247\) after the preserved relative prefix \((0,0,1,1,7,3,7,23)\). Relative order of the distinguished first four physical labels is unchanged. The four grouped singleton source records have tagged/colex-explicit SHA-256 07b5e2928fcb48d38c58edf415930b4f31c93e5bb67429f9a6ec15d64e0e977e / 1caf7e25a06606799fd3d2eb7645d2ea834e6fe0c67385e8cba1f5a48a5f5b48; grouped W4 U-replay SHA-256 (without colex) 62b42b051495db4c8f2e45b6187416c6398b008326675d44ce4eeddebbb72598. Exactly four previously unclassified W4 aliases are involved. No W5 grade is inferred and no active finite bank is retired.
