@@ -1731,7 +1731,7 @@ Complete true control: \((0,0,1,1,3,7,7,9,39,295,807)\), width four, degree eigh
 
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
-One existing W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) retains this structured-finite classification.
+At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
 
 The true entrance has sole minima \(a,b\), \(P\setminus\uparrow a=\{b,c\}\), \(D(c)=\{b\}\), and original \(\Pr(b\prec a)<1/3\). Delete the real minimal \(b\) and hold any complete retained word. Let \(K\) be the one-based position of its first **actual** \(b\)-successor, so there are exactly \(K\) true recoveries. Every retained word starts \(a\) or \(c,a\), and exactly its first hole gives \(b\prec a\). Hence \(N(ba)=Z_0\), the number of retained words, and strict original minority is exactly \(\mathbb E_{-b}K>3\) on the uniform whole deleted law. The original score reassembles as
 \[
@@ -1778,7 +1778,7 @@ B=0,\ C,R_0>0&252&-108&1854&1746&1854\\
 B>0&420&-108&1890&1782&1920 .
 \end{array}
 \]
-The 504-input row's first minimum occurs at \((0,1,4,0,2,4,5)\); \((0,0,2,0,1,2,5)\) gives its later minimum and total least 393. The separate minimum sum 12 is a safe uniform envelope, not the minimum of the original total. Nor is the compression domain's least total asserted to be sharp over actual posets. The finite sign tests are load-bearing, even though the genuine release lifts identify a single joint statistic to be counted.
+The 504-input row's first minimum occurs at \((0,1,4,0,2,4,5)\); \((0,0,2,0,1,2,5)\) gives its later minimum and total least 393. The separate minimum sum 12 is a safe uniform envelope, not the minimum of the original total. Nor is the compression domain's least total asserted to be sharp over actual posets. The finite sign tests were load-bearing for this historical route, even though the genuine release lifts identify a single joint statistic. The complete paper replacement below no longer uses those tests for this key.
 
 **A limitation of smaller retained data.** In the actual width-five, degree-eight model with tail \((15,351,415,2047)\) on the same head, the whole \((Z,N(ba))=(6040,1912)\). The two genuine exterior words \((8,9,10,11)\) and \((8,10,9,11)\) have the same first and last labels and same complete \(K\)-distribution; each has \((Z_{\cal E},N_{\cal E}(ba))=(3020,956)\). But \((Q_{\rm r4},Q_{\rm r1})\) changes from \((6330,9438)\) to \((9438,6330)\) when the children's first actual exterior successors switch. Thus even knowing the full \(K\)-distribution and both exterior endpoints does not read which fixed price is greater. In the same model the retained words \((a,u,v,c,R,S,T,8,9,10,11)\), \((a,v,u,c,S,R,T,8,9,10,11)\) have identical first-release label \(c\), \(K=4\), and last head \(T\), but their r4 single-word scores are \(-6,3\). Finally, in the actual tail \((77,27,333,863)\), r4 in the fixed group \((8,9,10,11)\) has successive weighted \(K\)-scores \((-6,132,234,360,870,828,546)\), and the \(c\)-first component itself has \((-6,-12,54,168,330,360,336)\). These true controls explain why the proof must keep the real cross-layer integer payment. No original-key net change follows.
 
@@ -1823,3 +1823,82 @@ Thus the two \(m=11\) prices and the last-15 reverse price are strictly positive
 At \(m=11\), appending the full masks \((1,261,773,1847,3967)\) gives \(h=(0,3,1,4,3,3,4,5)\) on its true exterior chain, \(Z=75074\) and \((G,V,C_R,F)=(-2108,226,44,6424)\). The first price is exactly \(614\).
 
 At \(m=15\), append instead \((5,261,775,1847,3903,8063)\). This is true width five and degree nine; \(Z=53390\) and the original hit vector for \(ba,vu,Rc,Rd,SR\) is \((17774,11428,17010,17010,17774)\), giving \((G,V,C_R,F)=(-68,-19106,-4720,-68)\). With the single extra true comparison \(S<13\) (zero-based physical labels, last mask changes \(8063\to8191\)), \(Z=45740\), the hit vector becomes \((15136,10212,14580,14580,17774)\), and the four centers become \((-332,-15104,-4000,7582)\). The removed 7,650 words are exactly the genuine \(R\prec13\prec S\) words: the last point already waits for \(R\). Thus \(\delta(SR)\) rises by exactly 7,650, with its hit count untouched. In both real models \(c,d\) have identical true predecessor and successor sets, so \(\Pr(c\prec d)=1/2\). This is a failure of the stated forward menu, not a no-balanced-pair example or a negative result for any earlier native proof.
+
+## W5 cid67/r1+r4: complete paper replacement of the original joint \(K\) test
+
+**Exact two native aliases, one original normalized key.** Keep the real eight-point head and canonical entrance of the preceding cid67 sections, with fixed \((X,Y)=(T,S)\) or \((S,T)\) according to the corresponding original literal. The old colex scores are unchanged:
+\[
+ \mathcal Q=2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX),\qquad
+ \delta(xy)=3N(x\prec y)-Z.
+\]
+For every complete true exterior word the original extensions above it have score \(\mathcal Q\ge393\). The result proves both **original** alias obligations, without altering W4, the separately paper-covered r2, or any unrelated finite bank. The earlier 1,680-profile route is retained as a historical alternative, but is no longer load-bearing for this original key.
+
+**The real domain and two reductions.** Let \((B,U,V,C,R_0,x,y)=(h_b,h_u,h_v,h_c,h_R,h_X,h_Y)\) be the real first exterior-successor cutoffs, as defined above. All exterior points wait for \(a\). Each waits for \(c\), \(R\), or both \(u,v\): take an exterior-minimal true violator, whose exterior predecessors would also violate the gate; it cannot wait for either child \(X,Y\), so has true predecessor mask at most 11. It lies in \(K_c\) and is ready after the true first four. Even if its mask ties the intervening \(R\), it must preempt the first mask 13. This contradicts the actual normalized canonical entrance, without an exhaustion assumption. Thus
+\[
+ B\le C\le3,\quad B\le R_0\le4,\quad U,V\le\min(x,y)\le\max(x,y)\le5,\quad
+ C=0\ \text{or}\ R_0=0\ \text{or}\ U=V=0 .
+\]
+The degree caps come from real head misses and predecessor relations, as in the earlier \(K\)-test. On the fixed actual outer word place the remaining real labels, including \(b\), before restoring the two children. The comparisons selecting the worse orientation of the two leaf windows or two child windows keep the original \(b\)-release: within the overlap the swaps pair genuine equal multiplicities. A long-window-only placement loses 6 on \(vu\) when the late leaf is \(v\); putting the late child at \(Y\) loses 6 on \(YX\) and can gain at most 3 on \(XR\). Nothing moves \(c,R\) or an outer release. Thus it suffices to bound the auxiliary orientation \(U\le V,\ x\le y\); these are not redefinitions of the frozen \(X,Y\) names or assertions about another canonical source. The exterior word may be truncated after \(\max h_i\) for counting only: by the next exterior position all labels have been required by that exterior prefix, so the remainder of this same real exterior word is forced late, not necessarily above the full head as true relations.
+
+Put \(d=y-x\). In a fixed real skeleton after both leaves, the children have common release and ordered initial hole intervals of lengths \(\xi\le\eta\); let \(p\) count \(X\)'s holes strictly giving \(X\prec R\), using the split real order at any shared hole. Then
+\[
+ Z=\xi(\eta+1),\qquad N(X\prec R)=p(\eta+1),\qquad
+ N(Y\prec X)=\xi(\xi+1)/2 .
+\]
+The two same-hole orders of \(X,Y\) are both included. For matched leaf orders the averaged contribution to \(\mathcal Q/3\) is
+\[
+ [R\prec c]\xi(\eta+1)+\xi(\xi-\eta)+p(\eta+1). \tag{1}
+\]
+An unmatched order \(u\prec v\) incurs an additional \(-\xi(\eta+1)\); an actual solo late leaf then has later cutoffs than the other leaf's overlap. All formulas below are in units \(\mathcal Q/3\).
+
+### The \(C=0\) branches: honest release slots
+
+Here \(B=0\) as well, so \(a,b,c\) are early. Increasing \(V\) up to \(x\) only adds potentially nonpositive new \(u\prec v\) layers: if \(R\not\prec c\), \(p\le\xi\) and (1) with the nonpaired correction is nonpositive; if \(R\prec c\) in such a layer then \(R\) is early, before the late last leaf and both children, so \(p=0\) and the corrected value is \(\xi(\xi-\eta)\le0\). This is a comparison in the bounding cutoff domain; the real canonical source is not changed.
+
+With \(V=x\), increasing \(U\) by one adds the disjoint true layers (i) \(u\) in the new hole \(J=U+1\) with \(v\) earlier; (ii) both leaves in hole \(J\), with both true orders; (iii) \(u\) in \(J\) and \(v\) genuinely later. Here \(t=x-U\ge1\). Holding an actual \(R\)-hole \(k\), the direct bookkeeping from (1) shows that the added total is positive:
+- **\(k=0\).** Write \(M=16+5U,H=7+2U\). Supply (i) is \(M t(t+1)+H t(t+d+1)\); (ii) contributes \(2[2t(t+d+1)-5td]\); the (iii) layers sum \(-\sum_{s=1}^{t-1}s[3(s+1)+8d]\). On division by \(t\) the sum is \((28+7U-t)(t+1)+(5+2U-4t)d\), bounded below by \(23(t+1)-20t>0\), since \(0\le d,t\le5\).
+- **\(1\le k<J\).** The earlier-\(v\) prefix weight is \(M=6+3U+3\); the final 3 is the real additional order with \(v,R\) in the same \(k\)-hole. The three contributions are \(Mt(t+1),-6td,-3\sum_{s=1}^{t-1}s(s+2d+1)\). Their sum is \(t(t+1)(M+1-t-3d)>0\), since \(U\ge1\) and \(d+t\le5-U\).
+- **\(J<k\le x\).** The first two layers give at least \(6[(t+3)(t+2)+2d]\) and \(6[2(t+2)-(t-1)d]\). For the first estimate use that \(X\) has at most \(t-1\) holes failing \(X\prec R\). For the third layer charge the base debt \(3\sum_{s=1}^{t-1}s(s+2d+1)\); the extra \(R\)-after-release layers add at most \(3(t-1)(t+2d)\), including the second order at \(j=k\) without counting the base order twice. The stated lower difference is decreasing in \(d\); at \(d=5-t\) it is at least \(126-9w+33\binom w2+12\binom w3>0\), \(w=t-2\). (Subtracting this latter expression from the displayed combined bound gives \(3(t-1)(10-t)/2\).)
+- **\(k=J\).** For (i) the contributions per true earlier-\(v\) order are \(t(t+1)\) if \(R\) is before \(u\), and \((t+2)^2+d\) if \(u\) is before \(R\), with at least six earlier-prefix orders for each of the two real placements. For (ii) there are six actual skeletons before the shared release and three after, for **each** of the two leaf orders; paired averages are \(-td\) and \(t+2-td\), respectively. In (iii), for each \(j>J\) there are three real orders of the zero-hole labels with \(u\prec R\) at \(J\) and three with \(R\prec u\); setting \(s=x-j+1\) yields six terms \(-s(s+2d+1)\), total debt \(2t(t-1)(t+1+3d)\). The total is at least \(-2t^3+12t^2+38t+36+(6-12t-6t^2)d\), hence at least \(4t^3-6t^2-28t+66>0\) for \(1\le t\le5\) using \(d\le5-t\).
+- **\(k>x\).** All \(X\) holes give \(X\prec R\). The first layer yields at least \(12t(t+1)\), the shared-leaf layer at least \(6t(t+1)\), and the later single-\(v\) layers owe at most \(9t(t-1)\), using \(d+[k\le y]\le6-x\). The remainder is positive.
+
+These counts use the true zero-hole \(a,b,c\) prefix orders (3 with neither leaf early, 6 with one specified early leaf when \(R\) is genuinely late). In positive holes with \(R\) before the child release \(p=0\); writing the pre-split child length as \(s\) gives the paired and solo contributions \(-sd,-s(s+2d+1)\) when \(Rc\) is absent. With \(R\) at or after release and \(k\le x\), use the split length \(\xi=s+1\) and \(\xi-p=x-k+1\), so the paired contribution is \(\xi(\xi+1)-(\xi-p)(\xi+d+1)\), with a further \(-\xi(\xi+d+1)\) in the unmatched order. The two real same-hole orders account for the overlapping endpoint in the partial sums. Thus moving from \(U=0\) to the actual \(U\) cannot reduce the score.
+
+
+It remains to evaluate the \(U=0,V=x\) lower bound on the complete real \(R\)-initial segment. For \(R\) in its zero hole, the fixed one-leaf-order bare matrices at \(g=1,2,3,4\) (available early child-hole counts) have \((\#\mathrm{skeletons},\#(Rc),\sum p)\) equal to \((16,7,0),(11,5,6),(6,3,9),(2,1,5)\). They are obtained by listing the true zero-hole orders of \(a,b,c,R,u,v\), with \(a<R,\ b<R,\ b<c,\ a<u,v\), and fixing the order of the leaves. With both leaves early this yields \(32x^2+192x+358-d(38x+28)\). For a single later \(v\) the real zero-hole \(u\) skeletons number 16, with \(Rc\) hit in 7, giving the later term \(-9t(t+1)-25td\), \(t=x-j+1\). Thus the full zero-\(R\) contribution is
+\[
+ P_0=32x^2+192x+358-d(38x+28)-\sum_{t=1}^x(9t(t+1)+25td). \tag{2}
+\]
+When \(R\)'s true positive hole \(k\) is beyond \(x\), the all-early two-leaf reserve is \(20x^2+80x+84\) and the total late debt is at most \(3(6-x)x(x+1)\le18x(x+1)\); such whole layers are positive. For \(1\le k\le x\), set \(s=x-k+1\), \(t_j=x-j+1\), and \(n_1,n_2,n_3=(6,3,1)\). For either early leaf order, these are the real multiplicities of \(g=1,2,3\) when \(R\) is genuinely late and \(X\) has \(\xi=x+g+1\) true holes. The exact whole contribution is
+\[
+\begin{split}
+ P_k={}&2\sum_{g=1}^3 n_g\big((x+g+1)(x+g+2)-s(x+g+d+2)\big)\\
+       &-6\sum_{j=1}^k\big((t_j+1)d+s(t_j+d+2)\big)
+        -6\sum_{j=k}^x t_j(t_j+2d+1).
+\end{split} \tag{3}
+\]
+In both sums the endpoint \(j=k\) occurs because it contains separate physical orders \(v\prec R\) and \(R\prec v\). The first line is the paired early reserve using \(\xi-p=s\); the two later-loss sums follow (1) with the child release respectively before or after \(R\). No hypothetical slot at \(k>R_0\) is used.
+
+All \(P_0,P_k\) are nonincreasing in \(d\), so upper-bound \(d\) by \(5-x\). Let \(q=\min(R_0,x)\). Summing (2) and (3) over the true initial segment \(1,\ldots,q\) reduces by the sums of consecutive integers and squares to five fixed one-variable identities. In coefficients of \(1,w,\binom w2,\binom w3\), with \(w=x-\max(q,1)\), they are:
+\[
+\begin{array}{c|rrrr}
+q=0&200&61&136&57\\
+q=1&204&-73&176&81\\
+q=2&249&9&321&105\\
+q=3&560&300&514&129\\
+q=4&1434&872&755&153 .
+\end{array}
+\]
+At \(x=0\) use (2) directly, giving at least 218. The only potentially harmful linear term is \(q=1\); \(w=1\) gives 131, and for \(w\ge2\) its quadratic term is at least \(88w\). Therefore the complete \(C=0\) price has \(\mathcal Q\ge3\cdot131=393\), and the \(C=R_0=0\) slice gives at least \(600\). The identities are fixed arithmetic from the exact real-slot sums, not a scan of cutoff vectors.
+
+### The \(C>0\) branches
+
+If \(R_0=0<C\), then \(B=0\). Fix the genuine \(c\)-hole \(k\). Its zero hole yields the \(C=R_0=0\) supply just proved. For each actual \(k\ge1\), \(R\prec c\) always. Both leaves early give nine true early orders per leaf order, 18 in all, and reserve at least \(18(x+1)(x+2)\) in (1). A matched later last-leaf order is positive; only a solo late \(v\) can owe \(\xi(\eta-\xi)\). For fixed late \(v\)-hole \(j>U\), with the early \(u\) in hole 0 there are 5 prefix orders of \(a,b,R,u\); when \(u\) uses a specified positive hole at most \(U\) there are 2 early \(a,b,R\) orders. Only when \(u\)'s positive hole equals \(k\) is there an extra 2, and only when \(v\)'s hole equals \(k>U\) are there up to \(5+2U\) additional orders instead. Both cases cannot occur in the same layer. With \(t=x-U\), when \(k\le x\) the total debt is thus at most
+\[
+ d\left[(7+2U)t(t+3)/2+(5+2U)(t+1)\right].
+\]
+At \(x=1\) only \(U=0\) can owe anything, and it owes at most 96 versus the 108 reserve; at \(x=0\) there is no debt. For \(x\ge2\), \(d\le3\), and replacing the second coefficient by \(7+2U\) gives the bound \(\frac32(7+2U)(t^2+5t+2)\). This last product decreases with \(U\): differentiating at fixed \(x\) gives \(2t^2-4t-31-2U(2t+5)<0\) on \(0\le t\le5\). At \(U=0\), \(x^2+5x+2\le 4(x+1)(x+2)/3\), so the debt is at most \(14(x+1)(x+2)\). When \(k>x\) the exact \(\xi=x-j+1\) and \(\eta-\xi\le6-x\) give debt at most \((5+2U)t(t+1)(6-x)/2\). Its integer forward difference in the first product is \(t(2t-12-4U)\le0\); at \(U=0\) it is strictly below the reserve. Hence all positive \(c\)-holes have a nonnegative total, separately, and the early supply remains.
+
+If both \(C,R_0>0\), the first outer support misses both \(c,R\), so \(U=V=0\) by the canonical gate. Both leaf orders genuinely pair. The \(c,R\)-both-early group also has \(b\) early and supplies the complete zero-\(c,R\) bound. In the other groups, \(Rc\) hit is directly positive in (1). If it is not hit then \(c\prec R\), with \(R\) really late. For \(k>x\), \(p=\xi\) pays directly. For \(1\le k\le x\), all other head labels except the two children are already out before \(R\), so \(\eta-\xi=d,\ \xi-p=x-k+1\le x\). Both leaves precede the first exterior point, hence \(p\ge k+1\ge2,\ \xi\ge x+1\). Formula (1) gives a lower value \(2(x+2)-x(5-x)=x^2-3x+4>0\). Together with the untouched early supply this proves the full result.
+
+**True lower-bound calibration and dependency status.** In the existing head with original r4's \(X=6,Y=7\), append complete exterior masks \((23,311,895,1919,3967)\). The unique exterior chain has true cutoffs \((0,0,2,0,1,2,5)\), genuine width four and degree nine; \(Z=3430\) and \((N(ba),N(vu),N(Rc),N(XR),N(YX))=(1368,1465,1123,834,1052)\), giving exactly 393. This sharpness is for the true fixed-word theorem, not the strict-\(ba\)-minority entrance, since this example is not a strict \(b\)-minority. Real local losses do occur: in the same model, fixing the actual \(v,X,Y\)-deleted word \((0,1,2,4,8,5,9,10,11,12)\) gives the seven true \(v\)-holes \((N,\mathcal Q)=(45,171),(45,171),(45,-99),(32,-84),(21,-69),(12,-54),(5,-24)\), whose sum is \(12\). The proof pays across the specified real groups, not each later hole alone. The original 1,680 prior cutoff inputs are now a reproducibility check/alternate F route only for this key, with neither earlier certificates nor shared history removed.
