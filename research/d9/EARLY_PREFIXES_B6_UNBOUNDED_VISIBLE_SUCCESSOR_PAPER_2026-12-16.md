@@ -3592,3 +3592,30 @@ There are 21 direct square comparisons and 219 remaining exact integer signs, al
 3. With true \(D(c)=27\), chain supports \(59,127^8\), the full law of 1581 words gives \(2\sum(F-48.5)=-37\), even with \(2h_y-1=17\). This blocks migration of this price under the last-minimum cap alone, not the original conjecture.
 
 The two exact original keys have zero intersection with the frozen/live 545 already accepted and enter **U→F**. Unrestricted B.6 becomes **547/831 = 500 paper + 47 structured finite**, leaving 284. The original local table was not rerun and its per-row historical call count is not certified. D9-restricted coverage, the separate 105 candidate family, native widths, and the unproved independent-release extensions do not change.
+
+### §53 supplement: 21 convex representatives for the same fixed residual kernel
+
+The direct 240-type proof above remains an independently valid certificate. Here is a smaller **sign** certificate for the same two structured finite terminals, without deleting the 240 original projection/truncation records. Record a type as \(q=(h,48C,48L)\). For each fixed \(v>0\) the lower bound \(\sqrt{114v+h}+C+L/v\) is concave in \(h\), linear in the other two coordinates, and increasing in all three. Thus if \(q\) dominates a convex combination of representative types **coordinatewise**, its bound is at least the combination of their bounds on the same \(v\). Every representative below occurs among the original 240 records.
+
+In row order, the 21 representatives are
+\[
+\begin{array}{rrr|rrr|rrr}
+570&1296&0&570&648&1296&570&264&2448\\
+570&816&648&570&432&1800&570&504&1416\\
+570&984&384&570&336&2328&798&1152&0\\
+1026&840&0&1026&360&648&665&132&3030\\
+665&264&1932&665&984&192&665&504&1164\\
+893&120&1932&1121&192&972&760&88&2536\\
+760&336&1424&988&120&1680&855&66&2295
+\end{array}
+\]
+Checking them by the same scaled integer rule as above, representatives 1, 9 and 10 pass by a square, and the other 18 by the cubic test. The least positive cubic sign at scale \(48^3\) is \(39352353120\), at representative 21 with \(t=22\).
+
+For an exact cover replay, regenerate the same 240 projected records including multiplicity. Try one representative first, then unordered pairs, then unordered triples. A pair \(p_1,p_2\) is legal iff the three rational inequalities in \(0\le a\le1\), \(p_2+a(p_1-p_2)\le q\), have a nonempty intersection. For a triple test the bounded polygon
+\[
+ a\ge0,\quad b\ge0,\quad a+b\le1,\qquad
+ p_3+a(p_1-p_3)+b(p_2-p_3)\le q .
+\]
+Intersect each pair of independent boundary lines by integer Cramer determinants, make the denominator positive, and test the remaining inequalities after multiplication by that denominator. A nonempty polygon has a vertex, including degenerate cases; pairs and singletons are already allowed. This checks **integer linear dominance only**, not a new score inequality for any of the original records. Exactly 196 records first pass with one representative, 37 need two, and seven need three. For a true three-point example the target \((1026,192,1296)\) (projection \(\texttt{xcabz}\), \(m=1\), no clips) dominates representatives \(1,16,17\) with respective weights \((15,230,394)/639\): the resulting coordinates are \((655614,122688,827328)/639\), with the first two exact and the third strictly smaller.
+
+Thus the 219 cubic sign checks of the direct proof can be replaced by **18 cubic signs plus three squares on representatives**, with a fixed exact convex-cover verification. The 240 structural coverage records are still required. This is a smaller structured finite proof of the same L781/L806, not a paper upgrade, not additional original coverage, and not a retirement of some other certificate.
