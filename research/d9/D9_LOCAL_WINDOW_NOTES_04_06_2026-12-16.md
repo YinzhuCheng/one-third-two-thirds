@@ -2174,3 +2174,55 @@ The upper bound on \(R/W\) is at most \(15/28\). For \(p>1/2\) the ratio \(p/(p-
 By original \(W\)-weighted recombination the same linear bounds apply to the complete probabilities. If \(p\le28/43=2/3-2/129\) the \(P/y_2\) pair works by its lower bound. Otherwise the new pair satisfies \(\Pr(P\prec k_3)>(30/13)(28/43-1/2)=15/43=1/3+2/129\), with upper bound \(15/28<28/43\).
 
 In the preceding true family with no uniform margin within the seven display names, \(p>2/3\) and the genuine \(\Pr(P\prec k_3)\) tends to \(4/9\); the new candidate supplies a uniform remedy in this chained scope even when the right windows diverge. Neither the fixed pair nor this tight constant is claimed here for an arbitrary nonchain choice of a named anchor. No catalogue or grade count is changed.
+
+#### A fixed wide candidate list for each shape of three anchors
+
+Keep the complete \(D,U,Y\) assumptions of the true last-anchor section, replacing the three-chain by **any three-point induced poset \(K\)**. As before \(y_1\parallel K,\ K<y_2\), and \(A,K\) may truly interleave. Only \(\nu(P)\le9\) is needed; there is no cap on the right windows of \(Q,d,g\). Set \(\epsilon=1/1380\). At least one fixed pair in the applicable list below has original probability in \([1/3+\epsilon,\,2/3-\epsilon]\).
+
+| True shape of \(K\) | Fixed candidate pairs |
+|---|---|
+| Has a greatest element \(k\) (a chain or two bottoms and one top) | \((P,y_2),(P,k)\) |
+| One bottom and two incomparable tops \(k,k'\) | \((P,y_2),(y_1,k),(y_1,k')\) |
+| A chain \(u<v\) and an isolated \(w\) | \((P,y_2),(y_1,v),(y_1,w),(P,v)\) |
+| A three-antichain | \((P,y_2)\), the three \((y_1,k)\) pairs, and the three pairs within \(K\) |
+
+This is a **wide** list, which can include \((y_1,k)\) comparisons; it does not require or assert a list restricted to \((P,k)\) and \((P,y_2)\). The preceding independent \(2/129\) estimate for the actual last chained anchor stays in force.
+
+**Weights of the remaining true anchor orders.** Fix the literal retained prefix through the last \(A\)-point and the true tail order after \(y_3\), with \(P,Q,d,g,y_1\) deleted. Let \(\ell\) anchors remain after this prefix. All true linear extensions of these remaining anchors are feasible and have **the same original completion weights** within this fixed prefix/tail group: the common release, \(y_1\) holes, \(Q\)'s real cutoff, and all three right windows depend only on \(\ell\), not on the remaining internal ordering. This is a conditional equality, not an equal weighting of different prefixes, tails, or actual \(y_1\) positions.
+
+Use the same \(m=\ell+4,\ j_2=\ell+2\) and early or last \(y_1\)-hole counts \(W_e,W_l,P_e,P_l\) as before, where \(P\)-counts refer to \(P\prec y_2\). For a remaining order the combined counts are \(W=\ell W_e+W_l,\ P_2=\ell P_e+P_l\). A remaining anchor \(k\) of actual rank \(i\) among those \(\ell\) labels contributes \(iW_e\) hits of \(y_1\prec k\) and, by the \(P,y_1\) exchange inside \(P\prec y_2\), \(iP_e\) hits of \(P\prec k\). An earlier anchor contributes neither. The extra common \(Q\)-column in \(W_l-W_e\) is at \(v=j_2-1\). Its count is at most that of each of the three surviving columns \(j_2,j_2+1,j_2+2\): for common \(g\) the per-column count is \((m+3)C_v\), and for a real right \(g\)-position it is \((m+2)v\); both increase. All \(Q\)-right channels are unchanged. Thus
+\[
+  \frac{3}{3\ell+4}\le \frac{W_e}{W}\le\frac1{\ell+1}.
+\]
+When \(\ell\ge1\), the early-pair fraction \(P_e/W_e\) is at least \(81/160\). In the three surviving common \(Q\)-columns, \(v=j_2\) has early fraction at least \(j_2/m\). For later \(v\) with both common labels the fractions are \(j_2(C_v+m+2)/[(m+3)C_v]\), with respective minima \(81/160,140/243,22/35\) for \(m=5,6,7\). For right \(g\) they are at least \(18/35\), and all \(Q\)-right channels give \(j_2/m\). All these statements are conditional with the actual integer weights of the channels. From the previous release count and exchange, the fraction \(p=P_2/W\) is between \(3/8\) and \((\ell+2)/(\ell+4)\) (with \(p=1/2\) at \(\ell=0\)), and every \(P/k\) fraction is at most \(15/28\), since the rank \(i\le\ell\) and \(P_l\ge P_e\).
+
+**Choosing from the true shape.** Write \(p_2=\Pr(P\prec y_2)\), \(Z_k=\Pr(y_1\prec k)\). If \(p_2\le2/3-\epsilon\), the lower bound on \(p_2\) already works. Below assume \(p_2>2/3-\epsilon\). Bounds stated for fixed prefix/tail groups combine with their original \(W\)'s, including the multiplicity of the remaining anchor orders.
+
+- **Greatest \(k\).** Whenever an anchor remains, \(k\) remains and has rank \(\ell\). The true last-anchor count applies literally: \(N(P\prec k)=\ell P_e\), and the same three-column comparison gives \((30/13)(p_2-1/2)\le\Pr(P\prec k)\le15/28\). This implies the asserted uniform interval.
+- **One bottom, two tops \(k,k'\).** The average \((Z_k+Z_{k'})/2\) has local lower bounds \(0,3/14,9/20,15/26\) for \(\ell=0,1,2,3\): the sole last label is a top, two remaining labels must be the two tops, and with all three remaining the two tops have mean rank \(5/2\). The bounds are each at least \((15/7)(p-1/2)\). Each top's local fraction is at most \(5/8\). After mixing at least one top gives \(>1/3+\epsilon\), since \((15/7)(1/6-\epsilon)>1/3+\epsilon\); the upper bound supplies the opposite endpoint.
+- **A two-chain \(u<v\) and isolated \(w\).** Use \(Z=(3Z_v+2Z_w)/5\). For one remaining label it is \(v\) or \(w\); for two remaining, either both \(v,w\) have mean rank \(3/2\), or \(u,v\) remain with \(v\) at rank 2. For all three the mean ranks of \(v,w\) are \(8/3,2\). With the true early-hole ratios this gives local lower bounds \(0,6/35,9/25,36/65\), each at least \(9/25+3(p-2/3)\). Thus some \(Z_v\) or \(Z_w\) exceeds \(1/3+\epsilon\). The isolated label always has \(Z_w\le1/2\). If the successful lower-end comparison is \(Z_v>2/3-\epsilon\), replace it with \(P/v\): by the \(iP_e,iW_e\) counts this has probability at least \((81/160)Z_v>1/3+\epsilon\) (it suffices that \(\epsilon\le2/723\)), and at most \(15/28\).
+- **A three-antichain.** Every remaining anchor has mean rank \((\ell+1)/2\) so \(Z_k\le1/2\). If all three internal pairs fail, orient the true original majority edges and choose a two-edge path \(x\to y\to z\) in that fixed three-vertex tournament. In the full law \(H=\Pr(x\prec y)+\Pr(y\prec z)-1>1/3-2\epsilon\); the path is not chosen anew in each retained word. Write \(H_{\rm loc}\) for the analogous conditional sum and \(Z_{z,\rm loc}\) for the conditional \(y_1\prec z\) fraction. The following bounds simply use the actual later set of anchors and their equal conditional order weights:
+\[
+\begin{array}{c|c|c|c}
+ \ell&z\text{ remains?}&(H_{\rm loc}\text{ at most},\,Z_{z,\rm loc}\text{ at least})
+ &H_{\rm loc}+8(p-2/3)-\tfrac32(Z_{z,\rm loc}-1/3)\text{ at most}\\\hline
+ 0&\mathrm{no}&(1,0)&1/6\\
+ 1&\mathrm{yes}&(1,3/7)&34/105\\
+ 1&\mathrm{no}&(0,0)&-1/30\\
+ 2&\mathrm{yes}&(1/2,9/20)&13/40\\
+ 2&\mathrm{no}&(-1/2,0)&0\\
+ 3&\mathrm{yes}&(0,6/13)&103/546
+\end{array}
+\]
+For instance, with two remaining and \(z\) among them, one path edge has probability at most \(1/2\); if \(z\) is already early, the second edge is false and the first is equally split. With one remaining not \(z\), at least one edge is false. These cases give the table using the local cap on \(p\). Therefore the full mixed left side is at most \(13/40\). If \(Z_z\) also fails, it must be \(<1/3+\epsilon\), since it is at most \(1/2\). This would give \(H<13/40+(19/2)\epsilon=1/3-2\epsilon\), a contradiction. Thus the fixed list includes a tight pair also in this final case.
+
+**True calibrations across shapes.** Start from the 14-point roster and full masks in the preceding \(2+1\) example, keeping all masks from \(y_1\) onward and changing only the first three as shown. In each model \(P/y_2>2/3\), so its displayed alternative genuinely matters. All have maximum degree nine, but the three-antichain must allow width six (it contains the six-antichain \(K\cup\{y_1,P,g\}\)).
+ 
+| Initial masks on \(K\) | True width | \(N,N(P\prec y_2)\) | Example alternative numerator(s) |
+|---|---:|---|---|
+| \((0,0,3)\), two bottoms and a greatest element | 5 | \(20312,14176\) | \(N(P\prec k_{\max})=10290\) |
+| \((0,1,1)\), one bottom and two tops | 5 | \(20312,14176\) | \(N(y_1\prec k)=N(y_1\prec k')=12325\) |
+| \((0,1,0)\), two-chain plus isolate | 5 | \(30468,21264\) | \(N(y_1\prec v)=19720,\ N(y_1\prec w)=14790\) |
+| \((0,0,0)\), three-antichain | 6 | \(60936,42528\) | \(N(y_1\prec k)=29580\) for each \(k\), and each internal direction has numerator 30468 |
+
+The actual original-weight argument and these true counts were independently checked. This section changes no native catalogue grade or count.
