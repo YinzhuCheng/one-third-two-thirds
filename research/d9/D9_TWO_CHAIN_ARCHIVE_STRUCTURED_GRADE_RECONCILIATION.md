@@ -1030,3 +1030,111 @@ Each multiple-suffix entry gives the indicated moment for each suffix. Only \(cR
 The empty exterior gives \(Z=402,\ J=804\). The four disjoint independently checked gates prove strict positivity of the same original six-term score, proving its frozen W4 obligation under the original inverse-probability hypothesis. There is no variable exterior-deadline sign table in this route. Nothing is asserted here about W5, other literals of cid89, ord289's original price, or retirement of shared historical dependencies.
 
 The original 085 source and V315 raw binding 40 (held 255, original-positive) independently identify the one complete alias at rank 16 of the W4 net Q8 roster. Its typed and colex-complete singleton-group SHA-256 digests are \(\texttt{8d2ae2d0b875ab7039990a655ca18504d31fab8ac3bf27e585b3663dc0f2b9bb}\) and \(\texttt{f1ba9dd26b90813df06538c6b2652efdebe49ae72a7eae0389c236b0dd0794a9}\). Positive W4 F prior to the transfer was checked through live ledger blob \(\texttt{0e63e9e2e6ceb7daa8cdf08130c74543bc63ec37}\); see the [formal receipt](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#w4-ord292-cid89-r4-one-exact-original-key-moves-from-f-to-p). The 72 historical V315 flags remain historical evidence, not a count of separate live calls removed.
+
+## W4 ordinal 288, cid88/r4: the unchanged five-price proof on the H13 head
+
+Frozen 085 two-chain phase 0/mode 0 records[87].rows[3], zero-based flat 287. The unique full original is 01234567, colex [[3,1],[6,1],[9,1],[12,1],[16,1]]. On physical \((a,b,u,v,c,R,S,T)\) with masks \((0,0,1,1,2,5,7,13)\), taking the incomparable pairs in natural physical colex order and orienting opposite to the literal gives exactly
+\[
+J=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(SR)+\delta(TS),\qquad\delta(xy)=3[x\prec y]-1.
+\]
+Here \(u,v<T\), but \(b\parallel T\). Do not import \(b<T\) from the H11 head of ord284 or the H15 head of ord289/292; ord285 uses H13 but a different price/reference. Write \(h_x\) for the number of exterior names before the first genuine exterior successor of \(x\), or the length of the word if none exists. Fix each complete original exterior word \(E\) and its real completion multiplicities. A common exterior hole with incomparable head names allows two genuine orders, and one with a comparable pair only its true order. In the fixed head matrix computations below, extend only true predecessor ideals, with the stated terminal order and the five original directed terms. No matrix entry depends on an exterior window.
+
+### First exterior point above \(c\): \(J_E\ge111\)
+
+The true private chain \(P\setminus\uparrow a=\{b<c\}\) makes \(a\) early, and the gate makes \(b,c\) early. Write \(r,s,t,q=h_R,h_S,h_T,h_v\), respectively. Then \(r\le4,s\le5,t\le5,q\le\min(4,t)\) and \(h_u\le\min(r,s,t)\). Fix the actual late \(u,R,S\) positions and order and remove \(v,T\). The split windows \(x,y\) of \(T,v\) retain all intervening fixed names; \(z\) is the part of \(x\) before \(S\) (zero if \(S\) is early). Let \(k\) be the late \(u\) exterior hole or 0 for early \(u\). These lengths are counted **before** imposing the place after late \(u\). Put \(H(x,y)=y(x+1)-\binom{y+1}{2}\), \(F_k(x,y)=H(x,y)-H(k,\min(k,y))\). Co-located \(v,T\) is always \(v\prec T\). The exact recovery sum is
+\[
+\alpha+\beta(x-k)+\gamma F_k(x,y)+3n_1(z-k)+3n_2F_k(z,\min(y,z))+3n_2(x-k)\min(k,y).
+\]
+The last piece counts \(v\prec u\) among late recoveries. For fixed late order \(L\), the first three constants are scores with head suffixes \(L,LT,LvT\), and the last two the numbers of orders with suffixes \(LT,LvT\):
+ 
+| \(L\) | \((\alpha,\beta,\gamma,n_1,n_2)\) |
+|---|---|
+| empty | \((397,-30,17,144,26)\) |
+| \(R\) | \((133,16,9,40,9)\) |
+| \(S\) | \((147,-66,-8,45,10)\) |
+| \(RS\) | \((12,-43,-12,20,6)\) |
+| \(SR\) | \((102,17,6,20,6)\) |
+| \(uRS\) | \((0,-3,-6,6,3)\) |
+| \(uSR\) | \((0,15,3,6,3)\) |
+
+For late \(u\), \(uSR\) is nonnegative, as is \(uRS\) when the \(S\) hole \(j>t\). Otherwise set \(A=t+3-k,\ B=j+2-k\), \(2\le B\le A\le8-k\). For \(y\le k\) the sum equals \(-3A+18B+(3A+9B)y>0\). For \(h=y-k\ge0\), it is \(-3A+18B+3Ak+9Bk-6H(A,h)+9H(B,\min(h,B))\), concave before \(B\), nonincreasing afterwards. Thus the debt is at most the positive part of \(3A-18B-3Ak-9Bk+6H(A,\min(A,7-k))-9\binom{B+1}{2}\). This is convex in \(A\), negative at \(A=B\), and at \(A=8-k\) decreases with \(B\), with \(B=2\) value \(6k^2-96k+171\). For \(k\ge2\) only the true \(k=i_R=j=2\) case may owe up to 3; put \(S\) in that same hole between \(u,R\), to obtain at least \(15A+18\). At \(k=1\) the analogous earlier \(S\) hole retains the first late \(v\) place whenever there is a debt, giving \(24A+18\). All debts for the same \(u,R\) positions form a convex sum bounded by a chord with endpoints 0 at \(A=1\) and \(81+27=108\) at \(A=7\); that chord is below \(24A+18\).
+
+For early \(u\), discard the nonnegative cases with \(S\) after \(t\), and those with \(R\) after \(t\) of type \(R,SR\). Freeze the retained \(R,S\) positions and \(q\). The remaining sum is affine in \(t\); evaluating at 0 and 5 is algebraic, not a change of physical words. At 0 the all-early term is at least \(397-17\binom42=295\), and the other retained layouts are positive by the displayed formula. At 5 the bare term is \(247+17H(5,q)\). In \(R_i,S_j,RS_{ij},SR_{ij}\), use \(L_m(w)=H(m,\min(m,w))\), \(y=q+[i\le q]+[j\le q]\); the respective terms are
+\[
+229+9H(6,q+[i\le q]),\quad
+135j-249-8H(6,q+[j\le q])+30L_j(q+[j\le q]),\quad
+60j-229-12H(7,y)+18L_{j+1}(y),\quad
+221+60j+6H(7,y)+18L_j(y).
+\]
+The two true \(i=j\) orders remain distinct. The negative triangle terms plus their truncated repairs are concave to the truncation and nonincreasing beyond it. Substituting the two ends of each \(y\) interval bounds \(S_2,\ldots,S_5\) by \(-49,156,291,426\) and the \(RS\) terms for \(j=2,\ldots,5\) by \(-325,-193,-43,71\). For \(i\ge2\), either no \(RS\) debt is possible, or that column has \(R_i,SR_{i1},SR_{i2}\) with at least \(229+281+341\) against at most \(325+193+43\). If \(i=1\), the first two \(S\) holes, on the \(R_1,SR_{11},RS_{11},RS_{12}\) account, give 232 at \(q=0\) and at least \(412+9H(6,q+1)-18H(7,q+2)\ge106\) otherwise; the absent \(RS_{12}\), if any, may be added as a negative lower bound. At \(j=3\) \(S_3+RS_{13}\) can cost at most 37; at \(j=4,5\) the sum is nonnegative. This leaves the bare account: the all-early term plus \(S_1\) is 133 when \(q=0\) and then \(S_2\ge0\); otherwise it is at least \(163+17H(5,q)-8H(6,q+1)\ge160\), so even subtracting 49 leaves 111. The true width-four D9 continuation \((19,279,799,1855,3967)\) has \((Z,J)=(10766,6080)\), including the **fifth** \(T\) layer \(1535/-667\); its late-\(u\) total is \(1782/2493\).
+
+### First exterior point above \(R\), but not \(c\): \(J_E\ge26\)
+
+The complete first supports are \(37,39,45,47,103,111,173,175,239\). They force \(a,u,R\) early; put \(C=h_c,\ B=h_b\), so \(1\le C\le3,\ B\le\min(C,s),\ s\le5,\ q\le\min(4,t),\ t\le5\). In particular \(B>t\) is not ruled out. For late suffixes of \(b,c,S\) fixed at their real positions, the short-head pairs (number, original score) are:
+
+| late string | early \(T\) | early \(v\), late \(T\) | late \(v,T\) |
+|---|---:|---:|---:|
+| empty | \((424,397)\) | \((144,-30)\) | \((26,17)\) |
+| \(c\) | \((84,147)\) | \((33,3)\) | \((7,-5)\) |
+| \(S\) | \((105,147)\) | \((45,-66)\) | \((10,-8)\) |
+| \(cS\) or \(Sc\) | \((30,66)\) | \((15,-15)\) | \((4,-8)\) |
+| \(bcS\) or \(bSc\) | \((5,11)\) | \((3,-3)\) | \((1,-2)\) |
+
+For the two late-\(T\) columns add three times the count on an actual \(T\prec S\) order; the last column also needs the actual \(c\prec v\) addition when \(c\) is late. In early \(v\), the early-\(S\) groups leave at least \(247+162C\). At each late \(S\) hole \(j\), single \(S\) gives at least \(\min(147,135j-249)\), and each of \(C+[j\le C]\) placements of late \(c\) gives \(\min(66,45j-39)\). Late \(b\) is a separate group: early \(T\) gives 11, against at most 6 from late \(T\) (at most eight places and at least \(j+1\) with \(T\prec S\) when \(j\le t\)); \(j>t\) has no such debt.
+
+For genuine late \(v,T\) holes \(k\le l\), define
+\[
+ A=C+[k\le C]+[l\le C],\quad D=s+[k\le s]+[l\le s],\quad
+ x=\min(A,k),\ X=\min(x,D),\ P=\min(D,l+1),\ y=D-P,\ I=\min(A,D),\ Y=(I-P)_+.
+\]
+The whole early-\(b\) price for those fixed holes is
+\[
+17-5A+21x-8D+30y-8(AD+I)+12(xD+yA+X+Y).
+\]
+Only the late-\(b\) words missing both \(cv,TS\) can cost 2. Put \(m=\min(A,P)\), \(r_d=\max(d,k+1)\); their debt is at most
+\[
+2\sum_{d=1}^m\{(A-r_d+1)_+(P-d+1)+(m-r_d+1)_+\}.
+\]
+The second term preserves the extra same-hole order. For \(A=x\ge2\) the group is nonnegative directly. Otherwise adding an \(S\) slot before \(T\) increases the early-\(b\) price by at most \(12x-8A-4\le0\) while not decreasing the debt bound; at \(s\ge l\) new slots are all after \(T\), increasing the lower bound with the debt fixed. So substitute \(s=l-1,l\) subject to the given range. Summing the resulting truncated quadratic sums within each \(k\), the early-\(v\) lower amounts and the late-debt bounds by \(k=1,2\) are:
+\[
+\begin{array}{c|r|r}
+C,s&\text{early supply}&\text{debt by }k=1,2\\\hline
+1&307&136,0\\
+2&475&411,38\\
+3,\ s\le1&643&343,0\\
+3,\ s=2&868&545,168\\
+3,\ s\ge3&1279&735,290
+\end{array}
+\]
+Later \(k\) has no debt. In particular \(475-411-38=26\) is a common safe lower bound. The true width-four tail \((37,359)\) has \((Z,J)=(2035,955)\), including \(15/33\) with early \(T\) but late \(b\), and \(128/-61\) with \(v\) in hole 1 and \(T\) in hole 2. Thus neither adding \(b<T\) nor taking every late layer positive is valid.
+
+### First exterior point above \(S\), but not \(c,R\): \(J_E\ge770\)
+
+The exact first supports 71,79,207 force \(a,b,u,S\) early. Set \(C=h_c\ge1,r=h_R\ge1\). With \(T\) early, the five possible fixed late suffixes empty, \(c,R,cR,Rc\) give respectively \((Z,J)=(424,397),(84,147),(91,133),(21,15),(21,78)\). Both first late holes exist, with two distinct orders if \(c,R\) share them. Therefore the zero-\(T\) part is at least \(397+147+133+15+78=770\).
+
+For actual late \(T\) the early \(b,u\) are already forced by \(S\), so the local H11 restoration proof applies: \(b<T\) and \(u<T\) are automatic on these true words, rather than assumed on the ambient H13 poset. That proof only uses the physical fixed head, the real holes and word count, so does not re-normalize the source. Explicitly for early \(v\), put \(A=C+[j\le C],B=r+[j\le r]\) for the actual late \(T\) hole \(j\); let \(U=AB+\min(A,B)-V\), \(V=\sum_{i=1}^A\min(i,B)\). The price is \(-30+3A+16B-10U+23V\ge6B-4\ge2\) (compare first at \(A=1\) if \(A\le B\), or at \(A=B\) if \(A\ge B\)). For a fixed genuine late \(v\) hole \(q\) before that \(T\) position, put \(A'=A+[q\le A], B'=B+[q\le B], C'=\min(q,A)\); the last number counts the legal \(c\) positions strictly before \(v\). Now \(W=A'B'+\min(A',B')\), \(H=\sum_{i\le A'}\min(i,B')\), and the exact price is \(17-5A'+21C'+9B'-6W+9H+9(C'B'+\min(C',B'))\). Using \(C'\ge1\), the resulting quadratic gives at least 49: for \(B'\le A'\) its bound is \(47+(3B'-5)A'+(33B'-9B'^2)/2\), with the \(B'=1\) end at \(A'=5\) and other \(B'\) reduced to \(A'=B'\); for \(A'\le B'\) use the \(B'=A'\) or \(B'=6\) end according to the sign of \(18-6A'\). A true 207 tail attains \(641/770\). On the true W4/D9 tail \((79,383,895,1919,3967)\) the \(T\) layers are \(641/770,\ 356/47,\ 239/2\) four times, totaling \(1953/825\).
+
+### First exterior point above \(T\), but not \(c,R,S\): \(J_E\ge1313\)
+
+\(a,u,v,T\) are early and \(h_c,h_R,h_S\ge1,\ h_R\le4\). Freeze the late string \(L\) and its nondecreasing genuine exterior holes; completing the early names is the same as a head order with suffix \(L\). A late \(b\) requires later \(c,S\). The fixed prices, separated by the **real** order of \(T,b\), are:
+
+| \(L\) | \(T\prec b\) | \(b\prec T\) |
+|---|---:|---:|
+| empty | 52 | 345 |
+| \(S,R,c\) (individually) | \(15,10,27\) | \(132,123,120\) |
+| \(RS,SR\) | \(-1,5\) | \(13,97\) |
+| \(cS,Sc\) | \(16,16\) | \(50,50\) |
+| \(cR,Rc\) | \(5,11\) | \(10,67\) |
+| \(cRS\) | \(-1\) | \(-4\) |
+| \(cSR,RcS,RSc,ScR\) | 5 each | 20 each |
+| \(SRc\) | 11 | 44 |
+| \(bcS,bSc\) | 11 each | — |
+| \(bcRS\) | \(-1\) | — |
+| \(bcSR,bRcS,bRSc,bScR,RbcS,RbSc\) | 5 each | — |
+| \(bSRc\) | 11 | — |
+
+The three possible debts delete late \(R\) to the donors \(RS\mapsto S,\ cRS\mapsto cS,\ bcRS\mapsto bcS\). The real admissible \(R\) holes given the donor are \([1,\min(h_R,j_S)]\) or \([j_c,\min(h_R,j_S)]\) respectively, keeping the prescribed order within a common hole. Hence each donor pays at most \(h_R\) inverse hole choices, with the two \(T,b\) sides disjoint. Retain all first-hole placements unchanged in this accounting: the all-first-hole donor has exactly one all-first-hole negative inverse, no other inverse, and all other donor groups have nonnegative net. The exact first-hole totals are \(186+1127=1313\) when the first exterior point waits for \(b\), and \(248+1127=1375\) when it misses \(b\). These are attained on the true one-point tails 143/141, respectively; their complete \((Z,J)\) are \(926/1313,\ 952/1375\).
+
+### Coverage and verification
+
+Because the head is a true ideal, an exterior point cannot precede a head point in the poset. The four \(c,R,S,T\) form a real antichain, so width four forces the first exterior point to wait for at least one. Apply the four disjoint gates in the order \(c,R,S,T\). The empty exterior is \(Z=424,J=397\). Each gate uses the same frozen price; add its original integer weights, not equally weighted exterior words. All four gates, genuine late subgroups including the fifth \(T\) hole, and the original 085 identities were independently reviewed. Fixed head counts and explicit algebraic bounds remain; the new width-four proof does not use a sign grid over exterior cutoffs and does not extend to a fifth first-point gate. No historical flags are asserted to be independent calls retired.
