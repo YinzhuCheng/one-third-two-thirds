@@ -2487,3 +2487,31 @@ If \(m>2n\), set \(j\) to the first index for which the original probability of 
 If the first \(j\) names of \(X\) are fixed by a true initial chain \(x=x_1<\cdots<x_j\), then \(\Pr(x_j\prec y)=F_j\). The differences \(F_{j-1}-F_j\) are nonincreasing (they are the probabilities of the first \(Y\) at the specified slot); their largest is \(n/(m+n)<1/3\). Since \(F_{j-1}>2/3\), the actual \(F_j\) lies in \((1/3,2/3]\). The converse imbalance uses the symmetric rule. For the true seven-point branch \(X\) with \(x<x_2\) followed by five mutually incomparable maxima, and the three-point branch \(Y\) with \(y\) below two incomparable maxima, all cross comparisons are absent and the outside sets are empty. There are 28,800 original words, \(N(x\prec y)=20,160\), and the **same named** \(x_2\) gives \(N(x_2\prec y)=13,440\).
 
 Equal branch sizes, or equal external sets only for the roots, do not give the same-window conclusion. For instance take the two three-point chains \(x<x_1<x_2\), \(y<w_1<w_2\) and add only \(c_1<\cdots<c_5<w_1\). The two roots have empty predecessor sets and each has exactly two true successors, but the complete external predecessor sets of the branches differ. The 990 original words have \(N(x\prec y)=665>2N/3\). The eight-point, branch-window and unequal-window controls were independently recomputed in the complete original law. No native source grade or catalogue total changes.
+
+#### Three true roots with at most two private successors each
+
+Let \(x_1,x_2,x_3\) be mutually incomparable in an arbitrary finite poset, with the same **complete** strict predecessor set \(A\). Suppose their complete strict successor sets are \(U(x_i)=B\mathbin{\dot\cup}H_i\), with common \(B\), pairwise disjoint \(H_i\), and \(|H_i|\le2\). The private successors within one \(H_i\) may form a chain or an antichain, and there is no degree or width constraint. Then one of the root pairs, in a fixed direction chosen from the full original law, has probability in \([1/2,35/54]\).
+
+Use the original order polytope, with one coordinate per actual label and its uniform volume. Sorting the coordinates gives the uniform law on the original linear extensions: every extension occupies a simplex of the same volume. Fix the **entire** exterior coordinate vector, leaving only the three roots and their private successors unfixed. The three components \(\{x_i\}\cup H_i\) have no cross relations. For example if a member of \(H_i\) preceded one of \(H_j\), the latter would also be a successor of \(x_i\), contradicting its privacy; a private successor cannot be comparable to a different root for the same reason or because it would compare the roots. All exterior successors of a member of \(H_i\) belong to \(B\), by transitivity. Thus for every positive-volume exterior fibre the component coordinates are independent under its conditional uniform law. Each root has the same actual release and stop \(L=\max_{a\in A}a,\ C=\min_{b\in B}b\) in coordinate notation, using \(0,1\) respectively for empty bounds. Fibres with zero volume need not be assigned probabilities.
+
+Normalize the root coordinate to \(z\in[0,1]\) in this common window. For component \(i\), its section volume \(f_i(z)\), integrating over its private labels, is nonincreasing in \(z\). To compare \(z=s<t<1\), set \(\lambda=(1-t)/(1-s)\). In the original coordinates, send every private coordinate \(r<C\) to \(C-\lambda(C-r)\), while leaving \(r\ge C\) fixed. This strictly increasing map preserves all internal comparisons, and moving a coordinate up preserves every exterior lower bound. It does not cross an exterior upper bound, because such bounds belong to \(B\) and are all at least \(C\). The new gates genuinely lie after the root at \(t\). The map is injective with Jacobian at least \(\lambda^{|H_i|}\ge\lambda^2\), so \(f_i(t)\ge\lambda^2 f_i(s)\). It follows that \(f_i(z)/(1-z)^2\) is nondecreasing. Monotone density gives \(F_i(z)\ge z\) for the normalized root CDF; comparison with the decreasing Beta\((1,3)\) density via this nondecreasing density ratio gives \(F_i(z)\le1-(1-z)^3\).
+
+For any **fixed** distinct \(i,j,k\), write \(Y_j\) for the normalized middle root. Conditional independence and the two CDF bounds give
+\[
+ \Pr(x_i\prec x_j\mid\mathrm{ext})+\Pr(x_j\prec x_k\mid\mathrm{ext})
+ \le 2-\mathbb E[Y_j+(1-Y_j)^3\mid\mathrm{ext}].
+\]
+A nonincreasing density is a layer-cake mixture of uniforms on \([0,u]\), with each layer weighted by its actual mass. For such a uniform,
+\[
+ \mathbb E[Y+(1-Y)^3]
+ =1-u+u^2-u^3/4
+ =19/27+(2-3u)^2(8-3u)/108\ge19/27 .
+\]
+Therefore the two-edge bound \(35/27\) holds for every positive-volume fibre. Integrate it with the **original** exterior volume weights, not equal weights on fibres. Orient the three comparisons by full-law majority (arbitrarily break ties) and choose a directed path of two edges in this three-vertex tournament. Both edge probabilities are at least \(1/2\); their sum is at most \(35/27\), so one fixed edge is at most \(35/54\). This does not claim sharpness of the two-edge or selected-pair constant.
+
+**Why a single prescribed edge can still be quite biased.** Use three disconnected components: the chain \(x_1<a_1<a_2\); the chain \(x_2<b_1<b_2\) with an additional true chain \(e_1<\cdots<e_n<b_1\) incomparable to \(x_2\); and \(x_3<c_1<c_2\), or \(x_3<c_1,c_2\) with incomparable private successors. The three roots have empty common \(A,B\) and exactly two private successors each. In the second component of size \(m=n+3\), the true rank \(j\) of \(x_2\) is uniform on \(1,\ldots,m-2\). A genuine interleaving with the first chain gives the probability of \(x_1\prec x_2\) as
+\[
+ 1-\frac{\binom{m+3}{4}-5}{(m-2)\binom{m+3}{3}}
+ \longrightarrow 3/4 .
+\]
+Indeed, at fixed \(j\) the reverse probability is \(\binom{m+3-j}{3}/\binom{m+3}{3}\). At \(n=2\) the width-four example has \(N=27{,}720,\ N(x_1\prec x_2)=16{,}995\), and the width-five fork version doubles both counts. This is a boundary for a prescribed edge, not a sharpness example for the fixed-pair selection. The result is a general shared-window mechanism, separate from the D9 frontier criteria and from all native catalogue grades.
