@@ -2783,7 +2783,7 @@ For bookkeeping add the real edge \(a_*<c_2\) and call this the tightened model.
 \[
  N=Q+\alpha(W_0+W_B),\qquad Q\ge\tfrac73W_0,\qquad W_0\ge4W_B.
 \]
-For the last inequality, on a true bottom group with \(u,v\) active private gates the mean number of ordinary middle slots for \(c_2\) is \(r_2=n+1\) with \(n=3+u+v\), or \(3(n+1)/4\) if \(v=2\) and \(c_2\) waits for the last gate to follow it. Either is at least four. This is an exact group mean, not a claim about the number of slots in each individual bottom word. Thus \(Q/N\ge28/73>1/3\). If \(Q/N\le2/3\) choose it; if \(Q/N>2/3\) and \(\alpha>2\), then \(Q>2\alpha(W_0+W_B)>4W_0\). The previously proved \(6H_*\ge7Q-16W_0\) implies \(H_*>Q/2>N/3\).
+For the last inequality, on a true bottom group with \(u,v\) active private gates the mean number of ordinary middle slots for \(c_2\) is \(r_2=n+1\) with \(n=3+u+v\), or \(3(n+1)/4\) if \(v=2\) and \(c_2<Y_2\). Either is at least four. This is an exact group mean, not a claim about the number of slots in each individual bottom word. Thus \(Q/N\ge28/73>1/3\). If \(Q/N\le2/3\) choose it; if \(Q/N>2/3\) and \(\alpha>2\), then \(Q>2\alpha(W_0+W_B)>4W_0\). The previously proved \(6H_*\ge7Q-16W_0\) implies \(H_*>Q/2>N/3\).
 
 For \(\alpha\le2\) use again \(F=17-18p_{12}-12p_{23}+9H\), where \(H=H_*/N\). Frozen on the same two-deleted group, the new early/early layer contributes exactly \(\alpha F_E\) per true bottom word, since \(c_1\) is early and the internal comparisons are unchanged. An ordinary late slot of \(c_2\) contributes \(\alpha F_E+r_1F_{ML}\), strictly positive as before (\(F_E\ge-17/5,\ F_{ML}\ge14/5,\ r_1\ge3\)). The combined early/early charge and ordinary middle part on that **same** bottom group is
 \[
