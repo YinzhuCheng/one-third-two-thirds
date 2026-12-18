@@ -2841,6 +2841,21 @@ For comparison, in the earlier special case of a true \(X\)-chain with no added 
 
 As before, masks \((0,1,3,7,0,17)\) for \((x_1,g_1,g_2,g_3,x_2,b)\) give 14 true words, with first-pair and cross-gate counts 10 and 6, even though \(x_1,x_2,b,g_1,g_2,g_3\) has every private gate late. The upper bound is sharp on a true chain \(x_1<h<\cdots\) of length \(|H|+1\) disjoint from the singleton \(x_2\): among the \(|H|+2\) equally likely singleton positions, exactly \(|H|\) place it after \(h\). More generally the same two counts hold for any left private module with \(h\) always at true rank two in its full left word: \(p=(|H|+1)/(|H|+2)\) and \(K=2p-1\), so the lower bound is sharp too. In particular with **five** private successors this true width-two D9 model gives \(K=5/7\), so extending the four-private-successor selection guarantee is false even within D9. In the previous three-maxima D9 boundary the cross-gate count is \(230508\) of \(579600\), but its original fixed list still genuinely fails. This is a general paper mechanism, not a catalogue transition.
 
+**Two incomparable private gates can defeat all four core names.** For \(n\ge3\), let \(c_1<\cdots<c_n\) be a true chain. Add \(x<h_1,h_2\), \(c_1<h_1\) and \(c_n<h_2\) and no other generating edges; let \(y\) be isolated. Thus the two private successors of \(x\) are both truly minimal in the private set. This is a genuine family where none of the four core names \(x,y,h_1,h_2\) forms a balanced pair with another core name, but a fixed external comparison does.
+
+Delete the isolated \(y\). First put \(x\) after exactly \(i\) members of the \(c\)-chain, \(0\le i\le n\). Append \(h_2\) after both \(x,c_n\) and insert \(h_1\) after both \(x,c_1\). The exact number of this last label's holes is \(w_0=n+1,\ w_i=n+2-i\) for \(i\ge1\); call the total \(W=(n^2+5n+2)/2\). Every one of these genuine bottom words has exactly \(n+4\) holes for \(y\), giving \(N=(n+4)W\). The rank of \(x\) in its bottom word is \(i+1\), hence \(N(x\prec y)=\sum_i(n+3-i)w_i\). For fixed \(i\), summing the available holes for \(y\) after \(h_1\) as that gate moves gives \(w_i(w_i+1)/2\). There is exactly one bottom at each \(i\) with \(h_1\) later than \(h_2\); this yields one additional late-\(y\) hole for \(h_2\). Thus
+\[
+\begin{aligned}
+ 3N(x\prec y)-2N&=n+1,\\
+ N-3N(h_1\prec y)&=n+1,\\
+ N(h_2\prec y)&=W+n+1<N/3,\\
+ \Pr(h_1\prec h_2)&=1-(n+1)/W>2/3 .
+\end{aligned}
+\]
+The last strict inequality uses \(W>3(n+1)\) for \(n\ge3\). The two other core pairs are comparable by definition, so the absence of a balanced pair **in that core list** is exact.
+
+Choose the first \(j\) for which \(\sum_{i=0}^{j-1}w_i>W/3\). Such a \(j\le n\) exists since \(w_n=2\), and each real step satisfies \(w_i\le n+1<W/3\). Therefore the fixed pair \((x,c_j)\) has probability \(\sum_{i=0}^{j-1}w_i/W\) strictly between \(1/3\) and \(2/3\) by the original law. The three chains \((c_1,\ldots,c_n,h_2)\), \((x,h_1)\), and \((y)\) cover the poset; \(\{h_1,h_2,y\}\) is an actual antichain. Its true width is three and its maximum incomparable degree is \(n+3\) (attained at the isolated \(y\)). Thus \(3\le n\le6\) gives true D9 examples, all with \(j=2\). At \(n=3\) the masks, in the order \((x,c_1,c_2,c_3,h_1,h_2,y)\), are \((0,0,2,6,3,15,0)\), with original counts \((N,N(x\prec y),N(h_1\prec y),N(h_2\prec y),N(h_1\prec h_2),N(x\prec c_2))=(91,62,29,17,63,56)\). This is a boundary only for fixed comparisons restricted to the four core names, not a counterexample to existence of a balanced pair and not a grade transition.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
