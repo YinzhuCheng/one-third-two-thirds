@@ -673,6 +673,46 @@ T_0=972+114s+456V+54(Vs+\min(V,s)).
 
 递归数值序 compact outer JSON array＋末 LF，typed／raw group／完整原 colex SHA-256：\(\mathtt{80c5b93759bc186bbfed0d6307b07f3f65e89ccef7c532fbcdbdede0eb27fb58}\)／\(\mathtt{c1cf9e7d595413497d74ed0d21c94b585768323bcfd7145469448c67ce8a0cb1}\)／\(\mathtt{16a5ff1fb19c7cdd1f7f56402f2a87ca17e9706cf2ac9290fd533b97e6f871fc}\)。正面在册 F 及后续互斥路径复核见[入账前冻结 W4](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0729f0f35357888861e378ad20eb485ca85c8da8/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1538-L1564)。本次只十 F→P；此前 B 七已迁。原弱门 17 个**已登记 W4 绑定**的共同 2,956 截止核现在全不承重，只退一个共享核、不乘以17，不删历史内容，不动宽五、接受并集或另一个强门 2,396 核。
 
+### Dropping \(ub\): paper at the true first \(W/R\) gates, finite for the ten complete originals
+
+Reuse exactly the weak three-roof physical head \(H=(a,b,u,v,W,S,R)\) of masks \((0,0,1,1,3,5,7)\). On each actual exterior order use the four-direction alternative \(Q_4=32\delta(vu)+21\delta(Wv)+17\delta(SW)+7\delta(RS)\), one fixed price chosen by the true reference. In particular this drops \(ub\) from the five-direction A price but retains \(RS\): it is not the bank ruled out in the preceding Q3. The contribution of one original word is \(96[vu]+63[Wv]+51[SW]+21[RS]-77\). No majority premise on \(b\) is used. For two released names write
+\[
+ A(x,y)=\sum_{j=1}^y\min(x,j),\qquad K(x,y)=xy+\min(x,y)
+\]
+for the first-before-second count and the two-order total on their actual positive holes (an equal hole supports two named orders).
+
+**True first \(W\) (paper).** Here \(a,b,W\) are early. If \(u\) is late, fix the named holes and orders of \(u,S,R\). The early \(v\) part supplies at least 221; \(v\) late before \(u\) only helps, and after \(u\) there are at most six actual \(v\)-slots (including those split by \(S,R\)) costing at most 28 each. If \(u\) is early, the three parts with both \(S,R\) early, only \(S\) late, and only \(R\) late have sums \(964+456v,\ 121s+56K(v,s),\ 87r+78K(v,r)\), with the letters now denoting true cutoffs. On both roofs late, pair their named orders in their common windows. At fixed common holes \(i,j\) the sum is \(216-35(v+[i\le v]+[j\le v])\ge6\); the indicators are the two actual splits of \(v\)'s hole. Extra \(S\)-holes when \(s>r\) are positive. If \(r>s\), the remaining debt is at most
+\[
+ (81+70v)s(r-s)+70\{(r-s)\min(s,v)+s(\min(r,v)-s)_+\}.
+\]
+The brace is at most \(rv\). Subtracting this debt from the three early reserves leaves constant at least \(964-81\cdot9=235\) and \(v\)-coefficient at least \(70s^2-356s+464>0\), using \(r\le6,\ r\ge s\). This is within the same fixed actual exterior order.
+
+**True first \(R\) (paper).** Here \(a,b,u,R\) are early. The full early-\(v\) reserve is \(E=964+121s+300w-232A(w,s)+329A(s,w)\). It is positive: when \(s\le w\) the two \(A\)-terms have nonnegative sum, and when \(0<w\le s\) the lower endpoint estimate at \(s=5\) is \(1569-811.5w+280.5w^2>0\); \(w=0\) is immediate. For \(v\) at actual late hole \(i\) put \(x=\min(w,i),\, y=\min(s,i),\,p=(w-i+1)_+,\,q=(s-i+1)_+\). Separating each roof's placements before and after \(v\) in its same hole gives
+\[
+ L_i=456+56(s+[i\le s])+322x-119p
+     +21A(x,y)+174A(y,x)+21xq-15yp
+     -168A(p,q)-15A(q,p).
+\]
+If \(w,s>0\), the early term and the first late term give \(1993+198s+166w-400A(w,s)+314A(s,w)\ge565\). For \(s\le w\) the lower bound \(1993-86\cdot15=703\) suffices; for \(w\le s\), taking \(s=5\) gives \(2983-1877w+357w^2\) of integer minimum 565. With a zero roof cutoff both first terms are positive. For \(i\ge2\), the displayed formula is nonnegative if \(w<i\), and if \(s<i\le w\), \(456+322i\) alone pays \((119+15y)p\). If both \(w,s\ge i\), set \(x=y=i\) and bound \(1\le p,q\le6-i\). This gives
+\[
+ L_i\ge456+56(i+1)+322i+195\binom{i+1}{2}+21i-(119+15i)(6-i)-183\binom{7-i}{2}.
+\]
+The second layer costs at most 531, and layers 3 and 4 are positive; no other \(v\)-layer occurs in D9. The 565 reserve pays the only possible late debt. Both paper first gates allow the first exterior point also to wait for \(v\).
+
+**Ten exact original domains, not a new grade claim.** Use the ten existing singleton aliases in the original table above (phase 0, mode 0, projection \(\mathtt{0123456}\)): cid88/r1,r2,r5 (true printed 19), cid89/r1,r4 (23), cid90/r1,r2 (37), cid252/r1–3 (23 and 37). The original physical \(K_v\) canonical prefix forces every outsider above \(a\), and a true minimal exterior point missing \(v,W,S,R\) would have complete support \(\le7\) and would legally displace the actual first printed 19, 23 or 37. This uses no assumption of exhaustion of \(K_v\), and keeps both displayed points for cid252.
+
+Remove the \(w=0\) or \(r=0\) cases already proved by the two paper gates. In the residual relaxed cutoff family of the weak envelope, the actual seven-head ideal recurrence and the 136 genuine head orders give the same **2,246** inputs: 1,846 with \(v=0\) and 400 with \(v>0,s=0\). There are no zeros and just these three negative conditional original values:
+
+| \((h_b,h_u,h_v,h_W,h_S,h_R)\) | \(Z_E\) | \(Q_{4,E}\) |
+|---|---:|---:|
+| \((1,0,0,1,4,6)\) | 1668 | −123 |
+| \((1,0,0,2,5,6)\) | 2641 | −227 |
+| \((2,0,0,2,5,6)\) | 2753 | −277 |
+
+Fix one actual printed exterior minimum \(M\), using 23 for cid252. It is truly incomparable with \(R\). Group each original order by the same full **named exterior remainder after deleting \(M\)**. Every negative order has \(h_R=6\), exhausting all six exterior incomparables of \(R\); thus \(M\) must be among the first six. Since its original first point waits for \(v\) and \(M\) does not, \(M\) was in positions 2–6. Each genuine remainder has at most five negative orders and owes at most \(5\cdot277=1385\). Restoring \(M\) first in this **same actual poset** is legal. If \(M=19,23\), the resulting cutoffs have \(h_b=h_W=0,\ h_v=1,\ h_S\in\{4,5\},h_R=6\) and \(h_u=1,0\) respectively; their common minimum score is 3539. For \(M=37\), \(h_u=h_S=0,\ h_v=1,\ h_R=6,\ 1\le h_b\le h_W\le3\); their common minimum is 3299. Hence one first-position donor pays each full remainder group, uniquely. Summing the actual signed restores gives strict \(Q_4>0\) for all ten full original domains. This four-direction route remains **structured finite**: just its first-\(W/R\) pieces are paper, and the residual 2,246 signs still bear the Q4 route. It needs no former Q5 \(W/R\) sign tests for these ten keys; it is not another retirement of the 2,956 shared historical envelope or any unverified current-grade transfer.
+
+**Calibration of actual same-hole orders.** With outside masks \((19,71,9,9)\) the original poset is width five, maximum degree eight, and \((Z,N(ba),Q_4)=(27000,7560,340992)\). In original orders \((e_1,e_2,e_3,e_4)\) and \((e_2,e_1,e_3,e_4)\), respectively, the cutoffs are \((0,0,1,2,0,4,1)\) and \((0,0,0,2,1,4,0)\), and the original \((Z_E,N_E(ba),Q_{4,E})\) are \((732,254,7155)\) and \((575,181,3002)\). The first has the conditional majority \(3N_E(ba)=762>732\). Its two true first-late-hole orders of \(v,R\) have 61 and 51 words of scores 1066 and 225, retaining \(u<R\) even if \(u\) shares the same hole. In the second order the two true first-late-hole orders of \(v,W\) each have 25 words of scores \(-821,601\). A negative finer group is consistent with the signed total used here. No original catalogue count or grade is changed by this alternative proof.
+
 ## NEON-D9-1217-E：两真截止的联动、固定评分与一个真实反控
 
 只收独立复核通过的 Q1、Q2 的前四种条件及 Q3 的上端。不把按真实外词加权的截止当作彼此独立，不把这节写进现役目录。沿用实际八头 \(H=(a,b,u,v,C,F,G,e)\) 的完整掩码 \((0,0,1,1,3,5,7,7)\)。设 \(Z_\tau\) 是固定一条完整真实外词 \(\tau\) 后的原补全数，\(N_\tau(ij)\) 是 \(i\prec j\) 的真命中，定义
