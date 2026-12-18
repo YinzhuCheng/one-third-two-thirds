@@ -1392,7 +1392,61 @@ Let \(A,D\) be the respective actual late root-hole counts in the common remaind
 
 **Checks and precise retirement scope.** The 39 head with respective true tails \((11,271)\), \((11,9,783)\), \((11,9,521,1807)\) gives \((Z,N(bu),2Z-3N(bu))=(1697,780,1054),(8365,3780,5390),(27181,12066,18164)\), all actual width four with maximum degrees 6, 7, 8. The last has two true exceptions, and 521 genuinely waits for the first exception 9. The true local debt \(-12\) is paid by real groups, not deleted.
 
-On the strict release gate and the one-exception release gate, combine this paper upper bound with the preceding paper \(\Delta\) and \(bv\) lower bounds to obtain the **paper fixed two-pair selector**. With two exceptions these arguments prove only \(2Z-3N(bu)>0\) and \(3N(bv)>Z\), not \(\Delta>0\) or a whole selector. The 1385 cutoff checks and 539679 visits are no longer premises for these release-gated consequences. They remain evidence for the **broader** earlier side-door theorem, which allows \(T\) with exterior predecessors and does not impose this true release condition on the other \(v\)-successors. No source key or original \(SR+XY\) paper receipt changes.
+On the strict release gate and the one-exception release gate, combine this paper upper bound with the preceding paper \(\Delta\) and \(bv\) lower bounds to obtain the **paper fixed two-pair selector**. With two exceptions these two arguments prove only \(2Z-3N(bu)>0\) and \(3N(bv)>Z\); the distinct \(\Delta\) argument immediately below supplies the missing step under D9. The 1385 cutoff checks and 539679 visits are no longer premises for these release-gated consequences. They remain evidence for the **broader** earlier side-door theorem, which allows \(T\) with exterior predecessors and does not impose this true release condition on the other \(v\)-successors. No source key or original \(SR+XY\) paper receipt changes.
+
+### Two true release exceptions: the paper \(\Delta\) bound at degree nine and a separate degree-ten extension
+
+Use the same true 37/39 double-D5 head and side-door hypotheses as above, with a genuinely naked \(T\) of complete \(D(T)=\{a,b,v\}\) and now **exactly two** other true \(v\)-successors incomparable with \(T\) and missing \(b\). All other genuine \(v\)-successors truly wait for \(T\). The exceptions need not be incomparable with each other. For full D9 we prove \(\Delta=Z+3(N(bu)-N(bv))>0\) by the stronger bound \(\Delta_\sigma\ge1\) on each real remainder. With the two already proved paper endpoints, this gives a fixed choice between \((b,u)\) and \((b,v)\): if \(3N(bu)\ge Z\) use \((b,u)\); otherwise \(\Delta>0\) gives the required strict \(bv\) upper end. The later extension allows **only \(T\)** to have degree ten, with all other degrees at most nine, and proves **only** the full-law inequality for \(\Delta\).
+
+**Actual remainder and degree-nine bound.** In one true named remainder \(\sigma\) after deleting \(b,v,T\), let \(r\) be \(u\)'s one-based rank and \(B,H,D\) the numbers of retained names before the first true successor of \(b,v,T\), respectively (the remainder length if absent). The first name is \(a\), and every remaining \(b\)-successor waits for \(u\); thus \(B\ge r\ge2\). Restore \(T\) at actual hole \(k=1,\ldots,D\) and \(v\) at \(j=1,\ldots,\ell=\min(k,H)\). Put \(p=\min(k,B)\). Restore \(b\) at \(0,\ldots,p\), allowing both named orders with \(v\) at a shared hole; if \(j=k\) these are \(b,v,T\) and \(v,b,T\). The exact counts at fixed \(j,k\) are
+\[
+ N=p+1+[j\le p],\qquad N(bu)=1+\min(r-1,p)+[j<r,\ j\le p],\qquad N(bv)=1+\min(j,p).
+\]
+The resulting price is nondecreasing in \(r\); for \(r=2\) its sum over \(j\) at fixed \(k\) is
+\[
+ s(p,\ell)=
+ \begin{cases}
+ \ell(p+5)+3-\tfrac32\ell(\ell+1),&p\ge\ell,\\
+ \tfrac32(p-(4\ell+1)/6)^2+4\ell+3-(4\ell+1)^2/24,&p\le\ell .
+ \end{cases}
+\]
+Minimize the first branch at \(p=\ell\), and the second at the nearest allowed integer to its quadratic center. For \(\ell=1,\ldots,8\) the integer lower bounds are \(6,8,8,7,5,1,-4,-10\).
+
+In D9, \(T\) is incomparable with five retained head labels and both exceptions, leaving at most two ordinary exterior names missing \(v\) before its first true successor. The six retained head names and these two possible outside names give \(H\le8\); adding the at most two exceptions gives \(D\le10\). If \(H\le7\), all nonempty initial sums are at least 6 (the repeated term \(-4\) can start only at position 7). If \(H=8\), the first ten initial lower sums are \(6,14,22,29,34,35,31,21,11,1\). Thus every actual remainder is strictly positive under D9, without having to pair any of them.
+
+**Degree ten at \(T\): negative remainders and their same-word-family supply.** Now \(H\le9,\ D\le11\). When \(r\ge3\), each contribution with \(k\ge2\) is at least three greater per \(j\) than the \(r=2\) value, since \(B\ge r\). The first hole is positive anyway. For \(r=2\), only the following four \((H,D)\) cases extend the positive degree-nine estimate; values are the sums of the displayed \(s\) for \(B=2,\ldots,11\), clipping \(B\) at \(D\).
+
+| \((H,D)\) | Complete remainder sums |
+|---|---|
+| \((8,11)\) | \(86,35,7,-2,4,21,45,69,85,93\) |
+| \((9,9)\) | \(70,35,17,12,16,25,35,42,42,42\) |
+| \((9,10)\) | \(78,32,6,-4,-2,8,22,36,45,45\) |
+| \((9,11)\) | \(86,29,-5,-20,-20,-9,9,30,48,57\) |
+
+When \(D=10\) only \((H,B)=(9,5),(9,6)\) can owe, at most 4 per remainder. Freeze the first five real names, the complete suffix after position 10, and the two real interior subsequences of points missing \(b\) (class A) and waiting for \(b\) (class B). The first exception is the last A of this five-point block in a debt group. B cannot be a true predecessor of A. Put all A first, respecting both frozen internal orders: if there are \(1,2,3,4\) class-B names, the real donor gives \(62,79,94,105\). Each distinct frozen group has at most \(\binom5k\le10\) remainders and only one donor is needed.
+
+If \(D=11\), the first eleven names must include all six retained head names, both true exceptions, and three ordinary exterior names missing \(v\). Freeze the first four real names, the complete suffix from position 12, and the two real A/B subsequences in positions 5–11. Negative cases always start with these four A names; the two exceptions occur in the seven-point block. If that block contains \(a\) A names and its first exception is the \(s\)-th A, necessarily \(s<a\). For a negative \((B,H)\), put \(i=B-4,\ j=H-4\). The first B in the block sits at \(i+1\), and the first exception at \(j+1\). Thus the possible multiplicity of this negative case, even before imposing true cross-class edges, is bounded by
+\[
+ \binom{j-i-1}{s-1-i}\binom{6-j}{a-s}.
+\]
+The first binomial counts placements after the first B and before the first exception, and the second those following that exception. Summing only the five negative cases \((B,H,\text{debt})=(4,9,5),(5,8,2),(5,9,20),(6,9,20),(7,9,9)\) yields the fixed table below. The A-first donor is real (no B lies below an A), with cutoffs \(B=4+a,\ H=3+s\).
+
+| \((a,s)\) | Total possible debt | A-first donor |
+|---|---:|---:|
+| \((2,1)\) | 5 | 147 |
+| \((3,2)\) | 44 | 143 |
+| \((4,2)\) | 2 | 163 |
+| \((4,3)\) | 118 | 130 |
+| \((5,3)\) | 4 | 148 |
+| \((5,4)\) | 133 | 110 |
+| \((6,4)\) | 2 | 124 |
+| \((6,5)\) | 54 | 85 |
+
+Only \((5,4)\) needs a second donor. In a negative member of this group the first B precedes the first exception \(A_4\), which itself precedes \(A_5\) in the frozen A order. Thus that B does not require \(A_5\). The true interleaving \(\mathtt{AAAABAB}\) is legal, with \((B,H,D)=(8,7,11)\) and sum \(89\); together the two donors give 199 against at most 133. The frozen prefix, suffix and named subsequences make these actual groups disjoint. All debt groups have strict net supply, while non-debt remainders are positive. This proves the original-law \(\Delta>0\) without a new cutoff scan.
+
+**Actual checks.** The 39-head tail \((11,9,521,1807)\) is true width four, degree eight, and the exceptions occur in the genuine order raw \(9<10\) (zero-based names). Its full \((Z,N(ba),N(bu),N(bv),\Delta)=(27181,4518,12066,12681,25336)\). The separate degree-ten stress model has the 37 head and complete tail \((11,55,247,1271,253,4349,16383)\), with raw \(T=8\), exceptions 12 and 13. It is true width four and only \(T\) attains degree ten. Its full counts are \((96630,13500,29640,58398,10356)\), but the true zero-based remainder \((0,2,4,5,6,9,7,10,12,11,13,14)\) has \((r,B,H,D)=(2,5,8,11)\) and contributes \(385+3(131-260)=-2\). Thus the stricter per-remainder property is genuinely lost beyond D9, even though the full signed sum remains positive.
+
+Neither the degree-nine fixed selector nor the separate degree-ten \(\Delta\) inequality uses the broader 1385-input side-door comparison certificate. That earlier broader domain and its evidence remain unchanged; no cutoff retirement is counted again here. The original \(SR+XY\) paper keys, catalogue and branch status are unaffected.
 
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
