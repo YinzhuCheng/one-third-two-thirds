@@ -673,3 +673,107 @@ The only remaining integer moments are on fixed short head orders, with explicit
 
 **Independent source receipt.** The frozen 085 packet and the V315 binding were independently read from hash-checked original bytes. \(123/141\) full W4 key/reference groups with V315 Q8 evidence, minus \(8/9\) already finite and \(1/2\) already paper, reproduce the original \(114/130\) net roster. Its typed JSONL SHA-256 is \(\texttt{d5ae4fd114523bf797ecb115fba774343144d50ece61606876ba541b33f07c5b}\). At position 13, ord280 has only the literal \(\texttt{01234567}\) with colex \(\texttt{[[6,1],[9,1],[12,1],[17,1]]}\); its colex-complete singleton group has SHA-256 \(\texttt{a5d1f45bcd7d92863dba37ffbaca996553a0004498993272704eb6ff97f4d736}\). Subsequent W4 transfers were independently excluded by original-key replay of named admissions or by their actual source restrictions, from the formal F intake to pre-transfer W4 ledger blob \(\texttt{93187e899d594828e0d537e3f3dcec5f44728105}\). The superficially matching ord279 uses the different original word \(\texttt{01234756}\) and different colex. The historical whole-roster alias fingerprint is not claimed reproduced; the historical typed roster and this complete singleton match exactly. See the [formal W4 ledger receipt](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#w4-ord280-cid86-r4-one-exact-original-key-moves-from-f-to-p). No W5 proof-grade inference is made.
 
+## W4 ord284 (cid87/r4): the five original comparisons at all four true first gates
+
+The frozen 085 \(\texttt{two_chain}\) phase/mode \(0/0\) has \(\texttt{records[86].rows[3]}\), original ordinal 284, sole word \(\texttt{01234567}\) and colex \(\texttt{[[3,1],[6,1],[9,1],[12,1],[16,1]]}\). On the named ideal \((a,b,u,v,c,R,S,T)\), with full predecessor masks \((0,0,1,1,2,5,7,11)\), these are the inverse positions in natural physical colex. The price of a genuine extension is \(J=3([vu]+[cv]+[Rc]+[SR]+[TS])-5\). Keep the original true \(K_c\) entrance, maximal incomparability degree at most nine, width at most four, and the private chain \(P\setminus\uparrow a=\{b<c\}\) for the weak upset, so all true exterior names wait for \(a\). In particular \(v<T\) and \(b<T\) are true; the four-comparison ord280 and the \(TR,ST\) price of ord281 are not used.
+
+Fix the complete true exterior word \(E\). Let \(h_x\) be the number of exterior names before its first point truly above \(x\), or \(|E|\) if no such point exists. Out-of-head names cannot be below a point of the true ideal. As \(c,R,S,T\) form a true four-antichain, the width-four first exterior point must wait for at least one of them. Use the first true wait in the priority order \(c,R,S,T\); a point may wait for additional names, but is counted exactly once. All sums below count complete original extensions in the fixed \(E\), retaining the two real orders of a shared gap when legal.
+
+### First \(c\): retain the late-\(u\) contribution and the fifth \(T\) gap
+
+The names \(a,b,c\) are early. In this gate \(r=h_R\le4,\ s=h_S\le5,\ t=h_T\le5,\ q=h_v\le\min(t,4)\) and \(h_u\le\min(r,s)\). Fix the actual late \(u,R,S\) order and gaps. Write \(x,y\) for the numbers of late \(T,v\) gaps, \(z\) for the number of late \(T\) gaps strictly before \(S\), and \(w=k\) if \(u\) is late in exterior gap \(k\), \(w=0\) otherwise. When \(S\) is early, \(z=0\). The slot sum \(H(x,y)=y(x+1)-\binom{y+1}{2}\) counts the true \(v<T\) pairs for \(y\le x\), including their allowed shared-gap order. The exact price is
+\[
+ \alpha+\beta x+\gamma H(x,y)+3n_1z+
+ 3n_2H(z,\min(y,z))+3n_2H(x,\min(y,w)).
+\]
+The tuples \((\alpha,\beta,\gamma;n_1,n_2)\) in suffix order \(\varnothing,R,S,RS,SR,uRS,uSR\) are
+\[
+ (480,-30,17;144,26),\ (192,16,9;40,9),\ (165,-66,-8;45,10),
+\ (34,-43,-12;20,6),\ (154,17,6;20,6),\
+ (18,-3,-6;6,3),\ (45,15,3;6,3).
+\]
+For the fixed head moments, \(\alpha\) places \(v,T\) early, \((\beta,n_1)\) appends \(T\) beyond the fixed suffix with \(v\) early, and \((\gamma,n_2)\) appends \(v,T\) after it. Sum all genuine early labelled orders. The last \(H\)-term restores the \(vu\) hits in the late-\(u\) layout, not a nonnegative contribution to the total \(\delta(vu)\).
+
+For early \(R\) (hence early \(u\)), the all-early-in-\(R,S\) reserve is \(A=480-30t+17H(t,q)\). Late \(S\) outside the \(T\) window has \(z=x\); in the window it has \(x=t+1,z=j\). For \(j\ge3\) the linear part is at least 174 and the negative quadratic part at most 160. For \(q=0\) the first two late prices are \(234-66t,369-66t\), leaving at least 234 with \(A\). If \(q\ge1\), put \(H_0=H(t,q)\). Gap 1 gives \(256-74t-8H_0\); gap 2 is positive when \(q=1\) and otherwise gives \(451-74t-8H_0\). Deducting only the actually present negative gaps leaves at least 261 (gap 1 alone), 411 (gap 2 alone) or 297 (both).
+
+At a fixed late \(R\) hole \(i\) with \(u\) early, only \(RS\) can owe. For \(i\ge2\), if there is debt, \(i\le s,t\). The actual \(R\)-only case and the \(SR\) recoveries at gaps 1 and 2 give at least \(192+(154+60)+(154+120)=680\). By concavity up to \(y=z\) and decrease after \(z\), the debt at \(S\) gap \(j\) is at most
+\[
+ [207-60j+(336-18\binom{j+2}{2})_+]_+ .
+\]
+Only \(j=2,3,4\) can owe and sum to at most 531. At \(i=1\), group the \(R\)-only and first \(SR\) recoveries with the first \(p=\min(s,t,4)\) \(RS\) terms. Their sum is affine decreasing in \(t\ge\max(p,q)\): at \(q=0\) its slope is \(33-43p\), and for \(q\ge1\) the first debt already gives slope \(3q-13\) before adding the negative slopes of any remaining \(RS\) terms. At \(t=5\), the \(q=0\) endpoint is \(621-207p+30p(p+1)\ge360\); for \(q\ge1,p=1\), 621 pays at most 429. For \(p\ge2\) the \(q\)-increment of the reserve is \(15(5-q)\), while the first two \(RS\) terms decrease by at least \(24(5-q)\) in total and the rest are nonincreasing. At \(q=4\) keep all four negative terms \(60j-531+18\binom{j+2}{2}\); with reserve 981, they leave 69.
+
+Finally if \(R,u\) are both late, fix \(u\)'s actual gap \(k\le i\). Only \(uRS\) with \(S\) still in the \(T\) window can owe. Now \(z=j+2\), \(x\le8\). As a function of \(y\), the three \(H\)-terms have nonnegative sum up to \(k\), are concave between \(k\) and \(z\), and then nonincreasing. Their sum is bounded below by \(\min(0,-144+9\binom{z+1}{2})\) using \(H(x,k)\ge x\). The linear part \(18-3x+18z\) makes every \(j\ge2\) positive. The only remaining debt is at the genuine common gap \(j=i=k=1\), at most 42, paid by the distinct \(uSR\) recovery in that gap, worth at least 45. Thus late \(R\) never borrows the early-\(R\) reserve and the whole gate has \(J_E\ge234\). On the true W4 D9 chain \((63,383,895,1919,3967)\) this is sharp: \(Z=1539\), the five counts are \((507,584,663,534,355)\), and the fifth \(T\) gap alone is \(-96\).
+
+### First \(R\), missing \(c\): pair the real \(v,T\) slots
+
+Here \(h_a=h_u=h_R=0\), \(C=h_c\in[1,3]\), \(s=h_S,t=h_T\le5\), \(q=h_v\le\min(4,t)\), and \(h_b\le\min(C,s,t)\). The fixed moments as \((Z,J)\), by late suffix \(\varnothing,c,S,cS/Sc,bcS/bSc\), are
+\[
+\begin{array}{c|rrr}
+ &T\text{ early}&v\text{ early},\ T\text{ late}&v,T\text{ late}\\\hline
+\varnothing &(438,480)&(144,-30)&(26,17)\\
+c&(81,153)&(33,3)&(7,-5)\\
+S&(111,165)&(45,-66)&(10,-8)\\
+cS/Sc&(26,62)&(15,-15)&(4,-8)\\
+bcS/bSc&(0,0)&(3,-3)&(1,-2)
+\end{array}
+\]
+The late \(T\) column has \(T\) after the specified suffix; the double-late column has \(v\) before \(c,S\), \(T\) after them, with \(b<T\) preserved. Each real added \(cv\) or \(TS\) hit adds three times the corresponding head weight.
+
+For early \(v\), \(S\)-early layouts supply at least \(330+168C\). At a late \(S\) gap \(j\), the \(S\)-only sum is at least \(\min(165,-231+135j)\). With early \(b\) the \(c,S\) layouts come in \(C+[j\le C]\) real orders, each worth at least \(\min(62,45j-43)\). Late \(b\) at \(i\) with \(j\le t\) has lower bound \(9j-6i-15+9[c<S]\), and when \(j>t\), all available \(T\) slots hit \(TS\). The resulting loss is at most \(36+3+6+18+6=69\). Thus early \(v\) supplies at least
+\[
+ 261+168C+\sum_{j=1}^s\bigl(\min(165,-231+135j)
+ +(C+[j\le C])\min(62,45j-43)\bigr).
+\]
+For the double-late \(v,T\) pair at actual exterior gaps \(1\le k\le l\), let
+\[
+ A=C+[k\le C]+[l\le C],\quad D=s+[k\le s]+[l\le s],\quad
+ P=\min(D,l+1),\ I=\min(A,D),\ x=\min(k,A),\
+ y=D-P,\ X=\min(k,I),\ Y=(I-l-1)_+ .
+\]
+Early \(b\) has exact original sum \(17-5A+21x-8D+30y-8(AD+I)+12(xD+yA+X+Y)\); \(I,X,Y\) retain the second order at a genuine common gap. Late \(b\) can owe only when \(v<c\) and \(S<T\); its debt is at most
+\[
+ 2\sum_{d=1}^{\min(A,P)}
+ \bigl[(A-\max(d,k+1)+1)_+(P-d+1)
+       +(\min(A,P)-\max(d,k+1)+1)_+\bigr].
+\]
+For example, for \(c\) at fine gap \(j>x\) the half-debt can equivalently be summed as
+\(\sum_{j=x+1}^A\{P(P+1)/2-\binom{(P-j+1)_+}{2}+j[j\le P]\}\): the first terms are the triangular count of \(b\le j,b\le S\), and the last term is the extra equal-gap order. For \(A=x\ge2\), there is no debt and the early-\(b\) sum is nonnegative. If \(A>x\), then \(x=k\le C\le3\); each new pre-\(T\) \(S\) slot changes the early-\(b\) sum by at most \(12x-8A-4\le0\) and cannot lower the debt. After \(s=l\), extra \(S\) slots only increase that sum and do not increase debt. Thus use the two real monotonic endpoints \(\min(\bar s,l-1)\) and \(l\) (the latter only when within \(\bar s\)), never counting a fictitious extension. Summing the positive parts for \(k\le4,\ k\le l\le5\), using the displayed triangular formula, gives the five aggregate early reserves / double-late debt bounds:
+\[
+ (337,136),\ (507,449),\ (677,343),\ (904,713),\ (1317,1025)
+\]
+for \(C=1,2\), and \(C=3\) with \(s\le1,\ s=2,\ s\ge3\), respectively. Only the fixed-head moments and these explicit endpoint bounds are needed. Hence \(J_E\ge58\). A true W4 D8 control \((37,359)\) has \(Z=2010,\ J_E=1002\), with genuine isolated \(v\)- and \(T\)-layers worth \(-56\) and \(-194\), respectively.
+
+### First \(S\), missing \(c,R\): each true late \(T\) layer pays for itself
+
+The true wait \(D(S)=\{a,b,u\}\) makes \(a,b,u,S\) early, also when the first exterior point additionally waits for \(T\). With \(T\) early, \(v\) is early as well. The five possible late suffixes \(\varnothing,c,R,cR,Rc\) have fixed \((Z,J)\) values \((438,480),(81,153),(102,192),(22,22),(22,88)\); every legal layout contributes positively and the all-early one yields 480.
+
+For each individual true late \(T\) slot, fix its position, then delete \(c,R,v\). The real fine windows of \(c,R\) have sizes \(1\le x\le4,\ 1\le y\le5\): the actual \(T\) splits one of the original holes if it is within that window. The two retained names have \(W=xy+\min(x,y)\) placements, with \(H_*(x,y)=\sum_{i=1}^x\min(i,y)\) hitting \(R<c\); the extra order at a common gap is real. For early \(v\), the five short prices by the same suffixes are \(-30,3,16,-10,23\). Their combined sum is
+\[
+ E_0=-30+3x+16y+33H_*(x,y)-10W.
+\]
+For \(x\ge y\) this increases with \(x\), giving at \(x=y\) the lower bound \(-30+(51y+13y^2)/2\ge2\). For \(x\le y\), it is \(-30+16y+x(-7-10y)+33x(x+1)/2\); \(x=1\) gives \(-4+6y\ge2\), and \(x\ge2\) is minimized over \(y\le5\) at \(y=5\), where \(50-57x+33x(x+1)/2\) is increasing and starts at 35.
+
+For a genuine late \(v\) position, let \(q\) index its slot in the window now also split by \(T\). If \(v,T\) share a raw exterior gap, only the \(v<T\) order is allowed. On restoring \(v\), let \(X=x+[q\le x]\le5,\ Y=y+[q\le y]\le6\) and \(A=\min(q,x)\ge1\). Thus exactly \(A\) genuine \(c\)-slots precede \(v\); the joint late count of \(c<v\) is \(AY+\min(A,Y)\). The same head calculation gives 17 when \(c,R\) are early, \(-5+21[cv]\) for \(c\) late alone, 9 for \(R\) late alone, and \(-6+9[cv]+9[Rc]\) for each double-late layout. The complete sum is
+\[
+ E_1=17-5X+21A+9Y-6W(X,Y)+9H_*(X,Y)+9(AY+\min(A,Y)).
+\]
+Using \(A\ge1\), a lower bound is \(47-5X+(18-6X)Y-6\min(X,Y)+9H_*(X,Y)\). For \(Y\le X\) this is \(X(3Y-5)+47+12Y-9Y(Y-1)/2\): \(Y=1\) gives at least 49 by \(X\le5\), and \(2\le Y\le5\) uses \(X=Y\) and the two concave endpoints to give at least 64. For \(X\le Y\) it is \(47-11X+(18-6X)Y+9X(X+1)/2\): for \(X\le3\), \(Y=X\) gives at least 57, and for \(X\ge3\), \(Y=6\) gives at least 55. Hence each actual late \(T\) slot gives at least \(2+49\,\#\{\text{actual late }v\text{ slots}\}\). For the true W4 degree-seven tail \((79,383)\), the three \(T\) layers are \((Z,J)=(665,935),(356,47),(239,2)\), proving the last-slot minimum is attained. The true one-name tail \((71)\) gives \((665,935),(466,115)\); the late \(T\) layer there has the same-slot split into 47 for early \(v\) and 68 from the one late \(v\) slot.
+
+### First \(T\), missing \(c,R,S\): a single negative fixed short suffix
+
+The first exterior point forces \(a,b,v,T\) early. If \(u\) is late, then \(v<u\) and \(T<S\) (since \(u<S\)), so each genuine word already gives at least \(6-5=1\). When \(u\) is early, only \(c,R,S\) can be late. For their fixed actual positions and genuine shared-gap order \(\sigma\), the true head orders before \(\sigma\) yield the eight-head moment for that late suffix:
+\[
+\begin{array}{c|rrrrrrrr}
+\sigma&\varnothing&c&R&S&cR&Rc&cS&Sc\\
+(Z,J)&(438,480)&(81,153)&(102,192)&(111,165)&(22,22)&(22,88)&(26,62)&(26,62)\\
+\sigma&RS&SR&cRS&cSR&RcS&RSc&ScR&SRc\\
+(Z,J)&(40,34)&(40,154)&(11,-1)&(11,32)&(11,32)&(11,32)&(11,32)&(11,65)
+\end{array}
+\]
+For direct verification of the only negative moment, delete \(u\) from the early part of a \(cRS\) word. The three allowed orders are \(avbT,abvT,bavT\). The respective \(u\)-slot numbers after \(a\) are \(4,4,3\), of which \(3,2,2\) hit \(vu\); among the other four comparisons only \(TS\) hits. Thus the \(cRS\) price is \(3(11+7)-5\cdot11=-1\). A genuine negative late suffix uses ordered holes \(1\le i\le r\le s\), respectively bounded by \(3,4,5\) for \(c,R,S\). There are at most \(\sum_{i=1}^3\sum_{r=i}^4(6-r)=28\) such placements, including their unique \(c<R<S\) order at common holes. All other true suffixes are nonnegative; the always-legal all-early block pays 480. Hence \(J_E\ge452\). The true W4 D9 chain \((139,399,911)\) has \((Z;N(vu),N(cv),N(Rc),N(SR),N(TS))=(3360;1914,487,1431,1614,2704)\), giving \(J_E=7650\).
+
+### Whole original W4 proof and source
+
+Empty exterior gives \((Z,J)=(438,480)\). Together with the four audited fixed-exterior-word bounds, this gives strict positivity of the exact original score in the full law. Under the frozen route's original strict inverse-probability hypotheses that is the required contradiction; it is not a new unconditional choice of one fixed pair. Only the exact W4 origin is accepted here. The fixed small-head moments and explicit integer bounds above are reproducible without the historical variable exterior-cutoff sign kernel.
+
+The frozen original 085 member was independently matched to V315 original-positive binding 36 (held 255), position 14 of the official 114-key/130-alias W4 net roster, then checked against later exact and typed-source receipts through pre-transfer W4 ledger blob \(\texttt{79a991b3d819f6d79e393ee28b1b45879f849480}\). The bare typed SHA-256 is \(\texttt{70e46dd0b63e3095c0cc8280a1dd425a2d62f6014f5bb04b1764736a6c00037f}\) and the colex-complete singleton-group SHA-256 is \(\texttt{c6c16e2b47eec69cf723fb1c7fbef97089bf56130343cf26082bca0e3a7ba9a9}\). See the [formal W4 receipt](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#w4-ord284-cid87-r4-one-exact-original-key-moves-from-f-to-p). The 120 historical flags are not re-counted as retired shared calls. No W5 grade or proof is implied.
