@@ -77,3 +77,23 @@ The three-leaf minimum is attained in the covering vector \((h_a,h_b,h_u,h_v,h_c
 
 **Why the old sign cannot simply be multiplied.** Fix the genuine retained word without the leaves. The leaf intervals begin at the same true \(u\)-release; if their respective numbers of legal gaps in sorted order are \(a_1\le a_2\le a_3\), successively restoring them in increasing interval size gives \(a_1(a_2+1)(a_3+2)\). For an unscored \(z\) with a longest window of \(n_z\) genuine gaps this multiplies the entire two-leaf score of **that** fixed word by \(n_z+2\). The factor need not be constant between words. For the same true bare head, the two retained orders \((a,b,u,v,c,d)\) and \((a,b,c,v,u,d)\) have respective two-leaf \((Z,Q_0)=(20,-20),(6,21)\); adding the third leaf gives \((120,-120),(24,84)\). Their sum flips from \(+1\) to \(-36\). These are two actual subgroups, not a counterexample to the three-leaf whole-word sign. No native key has been matched, and no existing TWO proof grade or D9 count changes.
 
+### NEON-D9-1218-F: fixing the actual \(u,d\) gaps, without fixing \(b,c\)
+
+**Structured-finite refinement of the same score and covering domain; independently reproduced.** Keep the exact heads, width/degree hypotheses, cutoff bounds, and fixed complete actual exterior word from the preceding result. First hold the true exterior gap \(j_u\) of \(u\); then refine by the true exterior gap \(j_d\) of \(d\). A gap records the number of already passed exterior names, not the relative order of any core names sharing it. Use exactly the preceding \((I,k)\) recurrence but allow the distinguished core append only at its designated gap. Other names, in particular \(b,c\), remain in the joint restoration. Count only states giving nonempty complete groups.
+
+| Leaves \(m\) | Covering cutoffs | Nonempty \(u\)-groups / min score | Nonempty \((u,d)\)-groups / min score | Smallest \(Q_0/Z\) in a nonempty \((u,d)\)-group |
+|---|---:|---:|---:|---:|
+| 2 | 5900 | \(9900/52\) | \(38400/21\) | \(27/558\) |
+| 3 | 5280 | \(7120/156\) | \(22730/72\) | \(264/3162\) |
+
+For a direct ratio check, in the physical head order use caps \((0,0,0,0,0,2,1,4)\) at \((j_u,j_d)=(0,2)\), or \((0,0,0,0,1,1,1,3,0)\) at \((0,1)\), respectively. These are minima of the covering calculation, not claims of physical realizability or of achieving both minima simultaneously. The bounds are on the refined **integer score sums**, not copies of the old minimum for a whole word and not retired-check counts.
+
+**What survives on a fixed physical late-\(u\) word.** The actual relation \(u<w\) gives the wordwise four-label identity
+\[
+ [v\prec u]+[c\prec v]+[w\prec c]
+ =1+[c\prec v\prec u]+[v\prec u\prec w\prec c]+[w\prec c\prec v]-[u\prec v\prec c\prec w].
+\]
+In a real \(u\)-gap beyond the true \(v\) cutoff, \(v\prec u\), so the per-word score becomes \(-1+3([cv]+[xw]+[wc])\). Hold the actual word after deleting the leaves. If at least one true \(w\)-hole is before \(c\), write \(n=n_w\), \(n_x\) for the two true hole counts after \(u\) up to the first corresponding external successor (or the word end). The common start gives \(\Pr(wc)\ge1/n\). For \(n_x\ge n\), counting the two genuine same-hole orders gives \(\Pr(xw)=(n+1)/(2(n_x+1))\). Here both counts are at most \(7\): after late \(u\), only \(b,c,d\) and at most \(L-1\) external labels can split a hole, where \(L=6-m\le4\). Thus this sum of two probabilities is at least \(1/n+(n+1)/16\ge9/16>1/2\); if \(n_x<n\), \(\Pr(xw)\ge1/2\) directly and \(\Pr(wc)>0\). This is a bounded true-hole argument, not the false claim \(1/n+(n+1)/(2(n+4))>1/2\) for all \(n\ge2\). For longest-window unscored \(z\), this fixed-word signed contribution is multiplied exactly by \(n_z+2\). No claim is made for the complementary fixed-word case with no \(w\)-hole before \(c\); the whole refinement still uses the finite recurrence.
+
+**A further frozen gap can lose the sign.** On the actual two-leaf head append the complete chain tail \((9,315,895,1919)\) (width four, degree nine). The actual \((j_u,j_d)=(2,1)\) group has \((Z,Q_0)=(40,26)\), but fixing \(j_b=1\) within it gives \((4,-1)\). On the actual three-leaf head append \((269,831,1855)\) (width five, degree nine). The actual \((j_u,j_d)=(0,1)\) group has \((4476,588)\), and its \(j_b=1\) subgroup has \((252,-6)\). A separate full-ideal recurrence with these actual physical gap pins reproduces the signs. This does not contradict the union over legal \(b,c\) restorations. No original key, ledger grade, or proof count moves.
+
