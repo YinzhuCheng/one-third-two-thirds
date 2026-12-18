@@ -399,6 +399,51 @@ The \(R\) example has \(b\) forced early, so a late-\(b\) exception alone cannot
 **Old local call only.** The old \(s=0\) face has 15 retained groups and 1,400 head-gap assignments. Among these, 350 have \(g_v=0\), and another 108 have \(g_w=0,g_v>0\), already in the earlier assignment faces. The 942 remaining assignments have \(g_v,g_w>0\) and are represented by 14 retained groups. These are actual gap labels \(g_i\), not exterior cutoffs \(h_i\), and are not deducted from the 6,412 deduplicated cross-face check. Only the true late-\(v\) \(S\)-first branch with \(w>0\) is replaced here; neither the \(R/T\) faces, the added-edge domain, nor the unknown current grade of frozen cid87 is changed.
 
 
+### The last true \(R/T\)-first faces with \(V,w,s>0\)
+
+Retain the same double-D7 head, eight real labels, and the true first-support gate. On the remaining \(V,w,s>0\) words the first actual exterior waits for \(R\) or \(T\); both alternatives force \(a,b,u\) early together with that chosen roof. The six-price \(P_{2,E}\) and five-price \(P_{2,E}-3\delta_E(ub)\) are strictly positive on each such **complete** actual exterior word. The five-price need not be positive on every finer deleted-label group.
+
+**The named three-point restore.** Freeze the actual remainder after deleting \(W,v,S\), then choose \(W\)'s genuine position. Let \(I_v,I_S\) be the actual allowed intervals, \(c=-41+9[ub]+21[RW]+15[TR]\), \(f(i)=39[vu]+27[Wv]\) at \(v\)'s position \(i\), and \(g(j)=12[ST]\) at \(S\)'s position \(j\). The complete contribution for this \(W\)-position is
+\[
+ |I_S|\sum_{i\in I_v}(c+f(i))+
+ |I_v|\sum_{j\in I_S}g(j)+
+ \sum_{k\in I_v\cap I_S}(c+f(k)+g(k)).
+\]
+The last term is the second actual order at a common hole; \(v,S\) are incomparable and have no comparison in the price. Removing the \(ub\) term replaces \(c\) by \(c+3-9[ub]\) without affecting any of the restores.
+
+**Common moment inequality on the whole exterior word.** Sort the true cutoffs of the four unfixed names, and denote their successive differences from zero by \(d_1,\ldots,d_4\), of total at most 5. With \(a,b,u,R\) or \(a,b,u,T\) held early, use the 600 legal named head orders, their allowed late suffixes, and the 24 cutoff rankings as before. Assign each named suffix to a nondecreasing sequence of allowed segments and use \(\binom{d+n-1}{n}=\sum_{j=1}^{n}\binom{n-1}{j-1}\binom dj\) (empty segment gives 1). This is a fixed integer head-moment calculation; no profiles of true exterior deadlines are input.
+
+Write \(x=d_1,\ q=5-x\). For the six- and five-price, the constant coefficients are \(3075,2985\). The first two pure coefficients and the maximum negative coefficient magnitudes involving \(d_1\) and another variable are:
+
+| price / first roof | \(d_1\) | \(\binom{d_1}{2}\) | \(d_1\)-degree 1, residual degrees \(1,2,3\) | \(d_1\)-degree 2, residual degrees \(1,2\) | \(d_1\)-degree 3, residual degree 1 |
+|---|---:|---:|---:|---:|---:|
+| six / \(R\) | 5115 | 3940 | \(642,679,198\) | \(892,255\) | 261 |
+| six / \(T\) | 5109 | 3547 | \(184,872,225\) | \(503,288\) | 207 |
+| five / \(R\) | 4989 | 3862 | \(687,691,198\) | \(904,255\) | 261 |
+| five / \(T\) | 4983 | 3469 | \(205,878,225\) | \(509,288\) | 207 |
+
+Other pure \(d_1\) coefficients are nonnegative. For \(x\ge2\), Vandermonde bounds a residual degree \(j\) by \(\binom qj\). Using the larger debit at each degree across the two roofs gives six-price debt at most
+\[
+ x(642q+872\binom q2+225\binom q3)
+ +\binom x2(892q+288\binom q2)+261\binom x3q .
+\]
+For five-price the first triple becomes \((687,878,225)\) and the second pair \((904,288)\), with the last coefficient unchanged. After their first two pure reserves, the \(x=2,3,4,5\) balances are respectively \(691,12762,32754,61015\) (six) and \(19,11790,31530,59605\) (five).
+
+For the final three variables group terms by their first nonzero index \(i\), remove \(d_i\) as in the earlier proof, and use the following lower linear bounds and upper normalized residual debits:
+
+| price / roofs | \(d_2\): linear; degrees \(1,2\) | \(d_3\): linear; degree \(1\) | \(d_4\) |
+|---|---|---|---:|
+| six / either | \(2100;\ 345,188\) | \(547;\ 221\) | −29 |
+| five / \(R\) | \(1974;\ 216,114\) | \(613;\ 200\) | 19 |
+| five / \(T\) | \(2013;\ 363,194\) | \(790;\ 180\) | 19 |
+
+When \(x=0\) there is no first-variable debit. For \(x=0\) or \(x\ge2\), the remaining possible debts are at most \(408d_2+337d_3+29d_4\) for six, \(187d_3\) for \(R\) five, or \(603d_2\) for \(T\) five. In the last case \(d_2=5\) forces all the other variables zero, and the pure \(d_2\) coefficients \(2013,769,111,0\) are nonnegative; otherwise \(603d_2\le2412\). The constants pay all these amounts. At \(x=1\), use the two rows separately with \(q=4\): the first-variable debt after its linear contribution is at most 2319 (six) or 2697 (five). In six, \(d_2\) then pays itself and the last two together owe at most \(4\cdot116\), leaving 292. In five, all three pay themselves, leaving at least 288. This proves the two full-word signs using fixed coefficients and common residual-length bounds.
+
+**Original checks and the necessary grouping boundary.** The true width-five tail \((71,135)\), maximum degree eight, has one actual outer order for each of the two first roofs. They each have 2730 words; the six-price values are \(12366,14934\) and the five-price values \(12051,14619\), respectively. In the same \(R\)-first word, with \(v,S\) deleted and all else held, move \(W\) from \(u\prec W\prec R\) to \(R\prec W\prec e_R\). The two genuine 54-word groups go from \(-369\) to \(576\): 54 new \(RW\) hits pay 1134, and seven lost \(Wv\) hits cost 189. This is a real within-word move. Yet in each exterior order, fixing the remainder \(a,u,b,R,T,e_{\rm first},e_{\rm second}\) after deletion of \(W,v,S\) gives 315 words, all with \(ub\) hit, and six/five scores \(1653/-237\). So the finer sign fails in both faces even though both complete exterior words are positive.
+
+**Current dependence, not a grade transfer.** Every original weak-gate word has one zero cutoff among \(v,W,S,R,T\). The preceding \(V=0\), true \(W\), and true \(S\) replacements and these last two faces cover that entire six-price domain. Hence the original outer cutoff/gap certificate for this score (125 retained groups, 6,412 distinct shapes; 7,892 occurrences with face overlaps) no longer bears this route. The overlapping old counts are not additive and no face is retired twice. The fixed 600-head/24-ranking integer moment checks still bear the replacement, so it remains **structured finite for the full source score**, not an original P acceptance. The frozen W5 cid87/r4,r6 are one key under changing \(R,T\) throughout the genuine relations, and the live per-key grade remains unverified. Neither the separate added-edge D15 problem nor any other original acceptance is altered.
+
+
 ## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
 
 Keep the true physical seven-point ideal \((a,b,u,v,W,S,R)\) with original masks \((0,0,1,1,3,5,7)\), let \(H_6\) omit \(R\), and fix \(X=R\). The literal \(R\) has full true mask 7, is \(H_6\)-exterior-minimal, and is actually incomparable with \(v\). The [existing six-head witness proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/061a2a5759c4d049ebab356ed5ec74346f18022c/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L143-L189) uses **only** this genuine condition on the first exterior point of \(H_6\): it waits at least one of \(v,W,S\), or it waits both \(b,u\). Under the original D9 budget and actual exterior-above-\(a\) entrance, the same fixed \(Q=8\delta(ub)+\delta(vu)+3\delta(WS)\) is at least 21 on every complete true exterior order **after also erasing** \(X\) and restoring all its legal real placements with the true weights. It need not be positive after conditioning on a single location of \(X\) in the un-erased word.
