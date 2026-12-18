@@ -1528,6 +1528,41 @@ A late \(T\) means that \(C\) does not wait for \(T\). The real releases missed 
 
 **Why the 39 head is not automatic.** With true head \((0,0,1,1,5,5,21,39)\) and absolute tail \((9,265,779,45)\), the ordinary \(C\) genuinely waits for \(a,u,v,S\) but misses both releases and \(T\). This is true width four and D9. In the real zero-based remainder \((0,2,4,5,11,6,7)\), \(C\) itself misses \(b\); the actual first retained \(b\)-successor is the later \(Y\). The original counts \((Z,N(ba),N(bu),N(bv),\Delta)=(1799,195,509,576,1598)\) give \(3N(bv)-Z=-71\). The **complete** original law has \((31337,3984,10348,11928,26597)\), so \(3N(bv)-Z=4447>0\) there. This is a precise failure of the per-remainder statement on the 39 head, not a whole-law disproof for that separate domain. No original catalogue count or grade changes.
 
+### Three genuine releases on the 39 head: a paper upper endpoint for \(uv\)
+
+Take the actual eight-point ideal \((a,b,u,v,R,S,X,Y)\) with full masks \((0,0,1,1,5,5,21,39)\). There are exactly three designated release names in \(J\), with arbitrary true internal order and complete \(D(x)=\{a,v\}\cup D_J(x)\) for \(x\in J\). The distinct point \(T\) has complete \(D(T)=\{a,b,v\}\cup J\), and is the only exterior \(b\)-successor missing \(u\). Require that **each true \(v\)-successor outside the head and \(J\cup\{T\}\) genuinely waits for \(T\)**. Write ordinary for all exterior names other than \(J,T\). It suffices that \(\nu(b),\nu(v)\le9\); there is no width bound, no bound on the other degrees, and no condition that all ordinary names wait for \(a\). Then the full original law satisfies
+\[
+ \Pr(u\prec v)\le \frac{76}{117}<\frac23 .
+\]
+The proof gives this same upper bound after conditioning on any one true remainder specified below. This is only the \(uv\) upper endpoint, not a two-sided selection theorem or a replacement of the separate finite selector.
+
+**Freeze real words, then restore with the actual \(b\)-weight.** Hold one actual order of the ordinary names and one actual combined remainder \(\sigma\) consisting of that order and the six retained head names \(a,u,R,S,X,Y\) (delete \(b,v,J,T\)). Also hold a true internal order of \(J\). Let \(\alpha\) be the one-based position of \(a\) in \(\sigma\), and \(B\) the number of names before the first retained \(b\)-successor. Indeed \(b\) already has six head incomparables and the three \(J\)-incomparables, so all ordinary names must be above \(b\); the first such retained successor is \(Y\) or the first ordinary name, and \(0\le B\le5\). The legal old \(T\)-holes \(t\) range from \(\alpha\) to its actual last hole, determined by the first true \(T\)-successor or the end of \(\sigma\). Any \(T\)-successor waits for \(a\). Write \(d=t-\alpha\). Ordinary names before \(T\) cannot be \(v\)-successors, and \(v\)'s six head incomparables leave only three ordinary names that miss it. After \(a\) and before \(T\) there are at most those three and the five other retained head names. Thus the true maximum \(n\) of \(d\) is at most 8.
+
+At fixed \(t\) the actual old holes of \(v\) and \(J\) are exactly
+\[
+ \alpha\le j\le i_1\le i_2\le i_3\le t .
+\]
+At a tie put \(v\) before \(J\), use the fixed \(J\)-order, and put \(T\) after them. All retained successors of \(v\) or of a release wait for \(T\), so no hidden cap cuts these holes. In the real word after restoring \(J,T\), but before restoring \(v\), the \(b\)-cutoff is \(p=\min(t+3,B+\#\{i_\ell\le B\})\). Restoring \(v\) adds an allowed \(b\)-slot exactly when \(j\le p\); the full original multiplicity of the tuple is
+\[
+ w=p+1+[j\le p].
+\]
+The extra slot counts both genuine orders of \(b,v\) at their shared hole, not a tie convention. This weight is nonincreasing in each of the four old-hole coordinates.
+
+**First-hole mass and its uniform margin.** Adding offsets \(0,1,2,3\) to the four old-hole coordinates relative to \(\alpha\) identifies unweighted tuples with the \(\binom{d+4}4\) increasing four-subsets of \(\{0,\ldots,d+3\}\). The event \(j=\alpha\) means that the subset contains 0. From a uniform subset not containing 0, remove a uniformly chosen member and insert 0. The recovered subset is uniform among those containing 0, and none of its sorted coordinates increases. For \(d=0\) the event is certain. Thus its weighted probability at each actual \(t\) is at least the unweighted \(4/(d+4)\). This event implies \(v\prec u\), since the retained \(u\) is strictly after \(a\) and \(v\) is in the hole immediately after \(a\).
+
+If \(B<\alpha\), \(w=B+1\) is constant, including when an ordinary name is before \(a\). Otherwise \(\min(4,B)+1\le w\le B+5\), so the maximum weight divided by the minimum is at most 3 over the whole fixed \(\sigma,J\)-order group. Each \(4/(d+4)-1/3\) is nonnegative for \(d\le n\le8\). Summing the excess using the actual tuple weights, and applying this factor 3 only to the lower bound, gives
+\[
+ \Pr(v\prec u)-\frac13
+ \ \ge\ \frac13
+ \frac{\sum_{d=0}^n\binom{d+4}4(4/(d+4)-1/3)}
+      {\sum_{d=0}^n\binom{d+4}4}
+ \ =\ \frac13\left(\frac5{n+5}-\frac13\right)\ \ge\ \frac2{117}.
+\]
+This counts every real restore once; groups are combined with their own original multiplicities. No finite sign table is used for the upper endpoint.
+
+As an actual check, the complete tail \((9,265,777,1803)\) has three chain releases and no ordinary points. It is width four and D9, with \((Z,N(ba),N(bu),N(bv),N(uv))=(12698,1512,4278,4239,6237)\). This endpoint does not extend the earlier \(\Delta\) theorem or claim a sign or retirement for the separate 74-case selector; no original-key grade changes.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
