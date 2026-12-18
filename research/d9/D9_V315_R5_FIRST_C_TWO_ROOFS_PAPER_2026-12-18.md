@@ -329,3 +329,95 @@ All tails below consist of a true exterior chain; masks are complete absolute pr
 - **The 328 bound is attained in the wider per-word mathematical domain.** Tail \((27,319,895,1919,3967,8063)\) gives true width five, only \(T\) of degree ten, and \((N,N(ba),Q_E)=(3568,1266,328)\). It is not a strict \(b\)-minority model: \(3\cdot1266>3568\). No sharpness claim in that stricter domain follows.
 - **The same loss can recur at both new holes.** Start with tail \((9,287,831,1919,3967)\) and extend it to the seventh exterior point using masks 8063,16255; use the same fixed exterior word, cutting \(T\) at hole \(5,6,7\) respectively. The exact \((N,N(ba),Q_E)\) are \((8648,2618,5450),(9622,2911,2590),(10596,3204,-270)\). The sixth and seventh steps each add 974 true words and 293 \(ba\) words, with hit increments \((cv,Rc,SR,TS)=(252,323,373,0)\), so each adds \(-2860\) to the exact score. On actual \(R\)-holes \(0,1,2\), the score increments are \(-882,-1144,-834\).
 - **Equal external \(R,S\) successors do not fix eleven degrees.** Tail \((9,283,795,1919,3967,8063,16255)\) has \((B,U,V,C,r,s,t)=(1,3,0,1,3,3,7)\), true width five, only \(T\) of degree eleven, and exactly the same strict exterior successors \(e_4,e_5,e_6,e_7\) for \(R,S\). Cutting the same true exterior word at \(t=5,6,7\) gives \((11240,3500,7472),(12540,3906,3720),(13840,4312,-32)\). The last model satisfies \(3N(ba)<N\). Each extra true hole has \(\sum x=1300,\sum p=614,\sum\beta x=-7436\) and costs 3752. In the subfamily with \(R\) in actual hole 3 there are 296 true \(S\)-slots, but only 231 before \(R\). The common last cutoff does not stop \(R\) from splitting a true slot at that hole. This is a failure of the stated fixed score beyond its degree range, not a counterexample to existence of a balanced pair.
+
+## 9. The distinct W5 ordinal 275 (cid85/r4): the original four-price proof
+
+This is the **single** original alias 01234756, not either of the two aliases in §1 and not the 346-interval replacement of §§1–7. It is the frozen 085 two-chain phase-0/mode-0 row records[84].rows[3] (zero-based flat 274), with physical head \((a,b,u,v,c,R,X,Y)\), full predecessor masks \((0,0,1,1,2,5,7,7)\), and literal colex [[6,1],[12,4],[14,1],[15,3]]. Colex uses natural physical indices for the incomparable pair; the full reference fixes the orientation. Here \(\delta(pq)=3[p\prec q]-1\), so the unchanged score is
+\[
+J=\delta(cv)+4\delta(XR)+\delta(Yc)+3\delta(RY).
+\]
+The normalized typed key is ["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,7,5,7],0]], compact JSON with final LF SHA-256 **e98d9fa0e9d667aabda37a408109466e001360977bc146a1af85ef0c99c2ca47**. The frozen member SHA-256 is **7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83**.
+
+Fix one complete **true exterior word** \(E\) in the original W5/D9 domain, and let \(h_i\) count external names before the first real exterior successor of \(i\), or the entire word if it has no exterior successor. Physical positions include the real same-hole orders; a virtual end in an inequality never adds an extension. The true eight-head ideal and private chain \(P\setminus\uparrow a=\{b<c\}\) give that all exterior points wait for \(a\). For a true group with \(Z\) completions, writing \(N(pq)\) for the count \(p\prec q\),
+\[
+J=3\{N(cv)+N(Yc)+N(XR)\}+9\{N(XR)-N(YR)\}.
+\]
+If \(h_X\le h_Y\), swap the positions of \(X,Y\) in each \(Y\prec R\prec X\) extension. They have the same true head predecessors \(a,b,u\); the shorter \(X\) cutoff cannot be hurt by moving \(X\) earlier, and the longer \(Y\) cutoff permits the old \(X\) position. This is injective into \(X\prec R\prec Y\). The original head can all be early with \(c\prec v\), so \(J_E>0\), also for empty \(E\). The empty calibration is \((Z,N(XR),N(RY),N(cv),N(Yc),N(ba);J)=(630,294,336,282,261,210;2511)\).
+
+It remains to assume the **reverse** window \(h_X>h_Y\). The four domains \((h_c,h_Y)=(0,0),(0,>0),(>0,0),(>0,>0)\) are disjoint and exhaustive. Every payment below stays within the same \(E\). All fixed head counts can be recovered by extending the true predecessor ideal and by accumulating the original four weighted hits as the second name of each pair is reached; one uses the head relation, the fixed early set, and the indicated tail order only, never a grid indexed by variable exterior cutoffs.
+
+### 9.1. Reverse window, \(h_c=h_Y=0\)
+
+The first external label waits for both \(c,Y\), so \(a,b,u,c,Y\) are all early. The head and D9 give \(h_X\le5,\ h_R\le4,\ h_v\le3\). For a fixed early/late location of \(v\), the following are the sums of the original four terms over the fixed early head orders. With \(g,x\) the actual late \(R,X\) holes, the \(x=g\) column already includes both true orders. In the late-\(v\) row this table first puts \(v\) in a separate hole.
+
+| \(v\) | \(R,X\) early | only \(X\) late | only \(R\) late | \(x<g\) | \(x=g\) | \(g<x\) |
+|---|---:|---:|---:|---:|---:|---:|
+| early | 2511 | −234 | 729 | 216 | −48 | −264 |
+| late | 540 | 0 | 171 | 63 | 18 | −45 |
+
+The first three early-head counts are \(630,144,132\) or \(96,26,24\), respectively; when both roots are late, the counts per root order are \(40\) or \(9\). For example, a real \(v,X\) coincidence doubles the 26-word zero-price group, not the count for a separate \(v\) hole. The early-\(R\) reserve is \(2511-234h_X\ge1341\), plus 540 per actual late \(v\) position. For \(g\ge2\), the early-\(v\) sum is \(729+216\min(g-1,h_X)-48[g\le h_X]-264(h_X-g)_+\ge105\); the separate late-\(v\) sum is \(171+63\min(g-1,h_X)+18[g\le h_X]-45(h_X-g)_+\ge117\). A coincidence with \(X\) can cost at most 45; a coincidence with \(R\) doubles all other \(X\) groups and changes the three-name same-hole sum from 18 to 54. Thus \(g\ge2\) incurs no debt. For \(g=1\) the early-\(v\) sum is at least \(-375\), and the first genuine late \(v\) position gives at least 36 while at most two later positions lose at most 36 each. The total debt is at most 411, hence \(J_E\ge930\). In the true W5/D9 tail \((159,9,521,1545)\), the increasing physical \(E\) has 332 completions of score \(-111\) in the first late \(R\) hole, but early \(R\) gives 1575 and the full \(E\) gives 4011.
+
+### 9.2. Reverse window, \(h_c=0<h_Y\)
+
+The subset with \(Y\) early preserves \(E\) and every true recovery of \(R,X,v\) under the additional valid requirement \(Y<e_1\). The head is an ideal, so closing this requirement adds only the necessary predecessors \(a,b,u\) before \(e_1\), not \(R,X,v\). Apply §9.1 to this subset; it is not a new canonical entry. Now fix any legal late \(Y\) hole \(j\). On an individual word \(J/3=4[XR]+3[RY]+q-3\), \(q=[cv]\). After deleting \(R,X\), positions for \(R\) before the common release of the roofs can be discarded: \(R\) already waits for \(a,u\), so there it is before \(b\), hence before \(Y\). If \(R\) reaches beyond \(Y\), write \(s,d\) for the \(X\) positions before and after \(Y\) following release and \(e\) for the initial \(e\) positions after \(Y\) shared with \(R\). Later \(R\) positions necessarily have \(X\prec R\) and are nonnegative. The retained sum in units of \(J/3\) is
+\[
+F_q=2s(s+1)+qs(s+d+1)+e\{s+2e-3d-1+q(s+d+1)\}.
+\]
+At the \(i\)-th preceding \(R\) position there are \(i\) choices with \(X\prec R\), and at the \(t\)-th shared later position there are \(s+t\) such choices, with \(s+d+1\) total choices including the real split of that position.
+
+For late \(v\), \(q=1,d\le6\): \(F_1=3s(s+1)+sd+2e(e+s-d)\) is at least 10 for \(s\ge2\) by completing the square; if \(s=1,e\ge1\), set \(d=6\) to obtain \(2(e-2)(e-3)\ge0\) on integers; \(e=0\) is positive. For early \(v\), \(d\le5\) and \(d,e\) are independent of the order of the early head and the position of \(u\). With \(u\) early, 9 of the 20 true early orders have \(q=1\) and each gives at least \(27/2\); among the remaining orders only the three with \(j=1\) and \(a\prec v\prec c\prec u,\ b\prec c\) can have \(s=2\), with \(F_0\ge-25/2\); \(s\ge3\) gives \(F_0>0\). This leaves \(84\). Per actual late \(u\) position, the six early orders split equally by \(q\); their paired expression is \(F_0+F_1=5s(s+1)+sd+e(4e+3s-5d-1)\). It is at least 5 if \(s\ge2\); at \(s=1\) the bound \(10+d-(5d-2)^2/16\ge-289/16\) gives integer lower bound \(-18\). Only the actual \(u,Y\) same exterior hole with \(u\prec Y\) can have \(s=1\), so the total late-\(u\) debt is at most 54. The genuine full late-\(Y\) hole therefore gives at least \(3(84-54)=90\) when \(R\) can reach past \(Y\); if it cannot, each word is nonnegative and a genuine \(c\prec v\) order with all other head names early gives strict positivity. This addition is on the **whole** \(R\) pool: for the true W5 tail \((31,415,959,1983)\), the second late \(R\) hole drops from 369 to 345 even though the complete \(E\) rises from 1833 to 3747.
+
+### 9.3. Reverse window, \(h_c>0,\ h_Y=0\)
+
+\(a,b,u,Y\) are early. Fix the actual \(c,v\) positions and same-hole order and delete \(R,X\). Let \(M\) be the true number of late \(X\) positions before restoring \(R\); there are at most five exterior positions plus one split per actual late \(c,v\). For \(R\) late at fine position \(r\), write \(m=M+[r\le M]\) and \(p=\min(r,M)\). Two orders at a shared \(X,R\) position are counted as two words. The fixed early-head contributions to the original score are:
+
+| \(c,v\) | \(R\) early (all \(X\)) | per actual late \(R\) (all \(X\)) |
+|---|---:|---:|
+| both early | \(2511-234M\) | \(729-264m+480p\) |
+| \(c\) early, \(v\) late | \(540\) | \(171-45m+108p\) |
+| \(c\) late, \(v\) early | \(495-27M\) | \(168-66m+132p\) |
+| both late, \(I=[c\prec v]\) | \(87+60I+(-6+21I)M\) | \(36+18I+(-18+9I)m+36p\) |
+
+Indeed the \(X\prec R\) and \(R\prec Y\) terms differ by which roof position crosses \(R\); the remaining \(cv,Yc\) contribution is evaluated in the fixed head/late order. For \(r>M\) the late summands are nonnegative. On \(1\le r\le M\), they are affine increasing in \(r\), with \(m=M+1,p=r\), so on a true initial segment the sum is bounded below by the smaller of the zero-length sum and the sum ending at the last negative term. Adding the first column gives bounds \(966,504,141,147,-63\) for both early, \(c\) early only, \(v\) early only, both late \(I=1\) and both late \(I=0\), respectively (with the maximum \(M\) equal to \(5,6,6,7,7\)). If \(h_v<i\) for a fixed actual late \(c\) hole \(i\le3\), there are at most two negative \(v\prec c\) layouts and the same-\(i\) early-\(v\) supply of 141 suffices. If \(h_v\ge i\), there are at most \(i\) negative layouts including \(v\prec c\) at the same hole; the distinct \(c\prec v\) order in that same actual hole supplies at least 147 in addition to 141. Thus each late \(c\) hole supplies at least 15, and the separately retained all-early \(c,v\) gives \(J_E\ge966+15h_c\ge981\). The true W5 tail \((135,407)\) gives \((Z,J,N(ba))=(2955,8010,1020)\). In the true D9 tail \((135,447,959,1983,4031,8191)\) a \(v\prec c\) same-hole group actually contributes \(-63\) in 159 words, while the corresponding whole \(c\) hole gives 492.
+
+### 9.4. Reverse window, \(h_c>0,\ h_Y>0\)
+
+The first true exterior point misses \(c,X,Y\) and must wait for \(v\) or \(R\), since otherwise it enlarges the true five-antichain \(\{v,c,R,X,Y\}\) to six. The first complete support is 9/11/13/15, 37/39, or 45/47, according as it waits for \(v\) only, \(R\) only, or both. A genuine late \(R\) therefore has \(v\) early, and \(h_R\le4,\ h_c\le3,\ h_X\le5\).
+
+Delete \(X,Y\) and fix the other true placements. After the common release let \(p,q\) be the genuine long and short roof windows, \(L\) the number of fine positions before \(R\) before truncating those windows, \(k\) the \(Y\)-positions before \(c\), and \(e=[c\prec v]\). The fixed bottom word has \((p+1)q\) restorations: with \(Y\) placed first, \(X\) gets one extra position because of the genuine two orders in a shared hole. Its original sum is
+\[
+J/3=(p+1)(qe+k)+4q\min(p,L)+(1-3p)\min(q,L).
+\tag{9.1}
+\]
+This follows by counting \(p+1\) restorations for each \(Y\) choice, \(q\) for each \(X\) choice before \(R\), and then using the expression in §9 for the difference of the two ordered-roof counts.
+
+**Early \(R\).** Late \(b\) places both roofs after \(R\), so no debt. If \(b\) is early, let \(P\) be the number of positions after the common release in the zero hole; \(\lambda=L\le P\), \(q_0=P+1\le q\), and \(0\le p-q\le4+m\), where \(m\) counts the number of actual late names among \(c,v\). For \(c\) late use \(k_0=P+1,e_0=0\); otherwise use its actual \(k_0=k,e_0=e\). Expanding (9.1) gives the following lower bound per early order:
+\[
+(q_0+1)(q_0e_0+k_0+\lambda)-(4+m)(3\lambda-q_0e_0-k_0)_+ .
+\]
+Summing this explicit expression over the fixed early head, the four \((c,v)\) statuses both early, only \(v\) late, only \(c\) late, and both late have (number of early orders, lower bound in units \(J/3\)) \((45,788),(10,259),(15,245),(4,54)\). In the both-late row the actual late placements and same-hole order are fixed before summing. For the reserve use just early \(v\), with \(c\) early or in the first genuine late hole. These groups are disjoint and both exist, so early \(R\) supplies \(3(788+245)=3099\); the other groups need not be spent.
+
+**Late \(R\).** If it precedes the common release its contribution is nonnegative. Otherwise (9.1) is concave in \(p\) for fixed \(q,L,k\), and \(p=q\) is nonnegative. Thus a bound on negative parts comes from the upper endpoint \(h_X=5\), while retaining the actual short window and the proper order of all real positions. The extension to this endpoint is only arithmetic. Denote by \(A,z\) the base long/short windows at that endpoint, and by \(j\) the base \(R\) position, before counting the separately split \(c,R\) positions. Ignore the nonnegative \(cv\) term. If \(c\) is before release, or already in the zero-hole prefix, \(p=A+1\); the bound for the debt in units \(J/3\) is
+\[
+ [j(3A-4z-2)-(A+2)k]_+\ (j\le z),\qquad
+ [z(3A+2-4j)-(A+2)k]_+\ (j>z).
+\]
+If \(c\) is after release at base position \(d\), \(p=A+2\). Substitute the genuine splits in (9.1), retaining both real orders when \(d=j\):
+\[
+\begin{array}{c|l}
+\text{position and order}&\text{debt bound}\\ \hline
+d\le j\le z,\ c\prec R&[(3A-4z-3)(j+1)-(A+3)d]_+\\
+d\le z<j&[(z+1)(3A+1-4j)-(A+3)d]_+\\
+z<j,d,\ c\prec R&z[2A-2-4j]_+\\
+z<j,d,\ R\prec c&z[2A+2-4j]_+
+\end{array}
+\]
+Here \(L=j+1\) if \(c\prec R\) and \(L=j\) otherwise. The other orders cannot give debt: when \(R\prec c\) and both are within the short window use \(3A-4z-3\le A+3\); when \(R\) is in the short window but \(c\) is not, use \(A-z=5-h_Y\le4\).
+
+The following limits give a direct check of the debt **sum**, not a test of the sign of each real \(R\)-layer. Put \(y=h_Y\in\{1,2,3,4\}\). For common release at zero, \(A=5+P,\ z=y+P,\ P+1\le j\le P+4\). With \(c,v\) early and \(e=0\), the \((P,k)=(1,0),(2,1),(3,2)\) prefixes have multiplicities \(3,5,3\); if \(e=1\), \(p+1\ge8\) already pays the possible roof debt, at most \(8q\). With \(c\) late, \(P=1,2\) has multiplicities \(5,3\) and \(P+1\le d\le P+3\). For positive release \(g=\max(g_b,g_u)\le y\) with \(g_b,g_u\) the actual \(b,u\) holes, use \(A=6-g,\ z=y-g+1,\ 1\le j\le5-g\). With \(c\) before release, take \(k=0\) and at most \(6+\sum_{d=1}^{\min(g,3)}(d+3)\) prefixes: six at zero and \(d+3\) for \(b\) before \(c\) at each later actual hole. With \(c\) after release, the at most \(2g+5\) prefixes count the cases of last \(u\), last \(b\), and both true same-hole orders; use \(1\le d\le4-g\). All of these ranges are bounds on nonnegative debts, so shorter true cutoffs do not add debt.
+
+For \(y=1,2,3,4\) the four columns (zero release/early \(c\), zero release/late \(c\), positive release/\(c\) before, positive release/\(c\) after) of these sums are respectively \((264,70,240,168),(126,0,480,128),(0,0,366,0),(0,0,0,0)\). For instance \(y=g=1\) before release gives \(9+9+5+1\) over four base \(R\) positions, times ten prefixes; after release the three nonzero truncated sums give \(8+8+8\) times seven. Thus late \(R\) can cost at most \(3\cdot742=2226\); the disjoint early \(R\) reserve gives \(J_E\ge873\). This removes the **16 variable layer verdicts of the earlier proposed refinement**; the displayed arithmetic is an explicit positive-part summation, not a hypothesis that each layer passes. For the true W5/D9 tail \((15,415,959,1983,4031)\) the three actual \(R\) layers have \((Z,J)=(2352,3747),(1392,573),(807,-63)\); the last layer has a 150-word same-hole \(c,Y\) group of score \(-93\), versus 594 on 450 words for the corresponding first late \(R\) group.
+
+### 9.5. Whole original obligation and evidence boundary
+
+The ordered/equal-window injection and the four reverse-window cases cover every complete true exterior word, positive or empty, with the **same** frozen score. Mix their original integer completion counts, not an average over exterior words. The proof uses explicit real-hole comparisons and fixed head constants, but no remaining sign-verification grid over exterior cutoffs; no strict \(b\)-minority premise was needed. Independent exact-source and mathematical reviews checked the original alias and the four disjoint reverse-window cases, including nonpositive genuine subgroups. The historical V315 210 flags are a different record and are not a count of historical shared computations retired here. This proves the one W5 ordinal-275 mathematical obligation, without claiming a new W4 or other cid85 obligation.
