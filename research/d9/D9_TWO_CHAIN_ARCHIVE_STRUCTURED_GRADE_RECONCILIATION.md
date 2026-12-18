@@ -1177,3 +1177,88 @@ J_t=111-22m+38A+mA+\min(m,C).
 For \(m\le5\) the base is positive and \(A\ge1\). At \(m=6\) the early \(c\) price can be \(-21\); the other contributions at least \(38+7\) pay it, leaving \(\ge24\). The true D9 tail \((79,351,863,1887,3935,8031)\) attains 24 in its sixth \(T\) layer, with \(Z=2397,J=810\) over that complete \(E\). Another same-gate width-five model has outer masks \((79,19,19)\), with \(Z=11928,J=9402\) over the full law.
 
 Each case is a proof of the **same** four original terms, using explicit inequalities and fixed head weights, not a sign test on a varying exterior cutoff grid. All three cases and exact original source were independently reviewed. Original completion counts, not uniform weights on \(E\), give the whole W5 result. No strict \(b\)-minority hypothesis is needed, and no count of historical V315 flags is interpreted as a count of shared computations retired.
+
+## W4 ordinal 285, cid88/r1: the distinct original weighted H13 price
+
+Frozen 085 two-chain phase 0/mode 0 records[87].rows[0], zero-based flat 284, sole original literal 01234576, colex [[6,1],[9,2],[15,2],[16,3]]. Physical names \((a,b,u,v,c,R,S,T)\) have masks \((0,0,1,1,2,5,7,13)\); natural physical colex, then inversion against the literal, gives
+\[
+ J=\delta(cv)+2\delta(Rc)+2\delta(TR)+3\delta(ST),\qquad\delta(ij)=3[i\prec j]-1 .
+\]
+Its tag ["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,5,13,7],0]] is not ordinal 288, despite identical physical masks. Here \(u,v<T\) but \(T\parallel b\). The true private chain \(P\setminus\uparrow a=\{b<c\}\) forces \(a\) early. Fix the entire original exterior word \(E\) and count the actual exterior holes, with \(h_z\) before the first true successor of \(z\), or the whole word if there is none. In what follows every head matrix is obtained by extending true predecessor ideals under the physical head and accumulating the four weights when the second comparison endpoint is added. The fixed terminal strings and same-hole orders remain named.
+
+### First exterior point above \(c\): \(J_E\ge27\)
+
+\(b,c\) are early. Put \(r,s,t,q=h_R,h_S,h_T,h_v\); \(r\le4,s,t\le5,q\le\min(4,t),h_u\le\min(r,s,t)\). For fixed late order \(L\) among \(u,R,S\), the original head prices for suffixes \(L,LT,LvT\), followed by the counts in the latter two, are:
+\[
+\begin{array}{c|rrr|rr}
+L&J(L)&J(LT)&J(LvT)&N(LT)&N(LvT)\\\hline
+\varnothing&1285&711&170&144&26\\
+R&358&94&36&40&9\\
+S&-210&216&64&45&10\\
+RS\text{ or }SR&-33&47&24&20&6\\
+uRS\text{ or }uSR&0&15&12&6&3
+\end{array}
+\]
+With late \(T\), moving it before \(R\) adds 6 per word and before \(S\) subtracts 9; \(T\) must follow \(u,v\), including within their common exterior hole.
+
+Early \(T\) has price \(1285+358r-210s-33(rs+\min(r,s))\ge235+160r\); the minimum term counts the second same-hole order. For early \(v\), fix a late \(T\) hole \(j\). If \(s<j\) all groups are nonnegative. Otherwise set \(m=\min(r,j),D=(r-j+1)_+,Q=s-j+1\). The actual \(R\) positions before and after \(T\) have lengths \(m,D\), and \(Q\) counts the \(S\) positions after \(T\), including the actual \(T\)-hole position following \(T\). The head counts give the lower bound
+\[
+711+216j-189Q+(94+47j)m
+-Q\sum_{i=1}^{m}(133+39i)
++D[334+167j-(13+3j)(Q+1)].
+\tag{285.1}
+\]
+In \(R\prec T\prec S\), up to \(i\) genuine \(u\) holes for the \(i\)-th \(R\) cost the \(39i\) part; for \(T\prec R,S\) the \(+1\) in \(Q+1\) retains the other \(R,S\) same-hole order. The expression decreases in \(Q\); use \(Q=6-j\). For \(j\ge3,r<j\) use the concave \(m\) endpoints 0 and \(j-1\), giving \(405j-423\) and \(113+664\ell+555\binom\ell2+117\binom\ell3\), \(\ell=j-3\). For \(r\ge j\) put \(D=1,m=j\), giving \(345+1063\ell+639\binom\ell2+117\binom\ell3\). At \(j=1,2\), \(r=0\) has debt at most 18; \(r\ge2\) has at most 196 in hole 2 only. If \(r=1\), the second hole owes at most 113. The bound \(-332\) in the first hole improves by 47 from the second actual \(R,S\) order before \(T\), and by 30 from the two real late \(u\) orders there when \(h_u>0\). When \(h_u=0\), the omitted \(39Q\) debt term gives at least the same final bound \(-255\): in the only worst case \(Q=5\), the deleted debt already saves 195, and \(Q<5\) has a higher unsubsidized lower bound. With the early-\(T\) reserve the three respective minima are 217, 27, 359.
+
+For late \(v,T\), fix a true hole pair \(g\le j\); still there is no debt for \(s<j\). Put \(I=[g\le m]\) and keep the same \(m,D\). With \(u\) early and both \(R,S\) before \(T\), the genuine number of copies of the 24-price group is **\((j+2)(m+I)\)**, not \(j(m+I)\): for a pair of outer slots \(i,\ell\) the \(v\) placement count is \(1+[i=g]+[\ell=g]\), with a second real \(R,S\) order at \(i=\ell\). At \(g=i=\ell=j\), each order still gives all three real positions for \(v<T\). For \(R\prec T\prec S\), let \(m_i=\min(h_u,i)\); the debt per \(S\)-after slot is at most \((30+15m_i)(1+[i=g])+15[g\le m_i]\). Thus with \(6-j\) such positions the **updated** true lower bound is
+\[
+V^*=78+90j+(84+24j)(m+I)+(126+54j)D
+ -(6-j)\left(30m+15\binom{m+1}{2}+I(45+15m)\right).
+\]
+For \(r<j\) this increases with \(j\); take \(j=m+1,D=0\). With \(I=0\) get \(168+42m+93\binom m2+45\binom m3\); with \(I=1\), \(x=m-1\), get \(102+174x+168\binom x2+45\binom x3\). For \(r\ge j\), \(m=j,I=1,D\ge1\) gives \(39+129x+153\binom x2+45\binom x3\), \(x=j-1\). This includes \(j=1\) with lower bound 39; no extra same-hole payment is added again. A true W4/D9 tail \((27,319,959,1983,4031)\) gives \(Z=2714,J=170\), with \(T\)-layer prices \(395,-204,-21\). Thus only the same complete true \(E\) account is asserted positive.
+
+### First exterior point above \(R\), missing \(c\): \(J_E\ge733\)
+
+The complete supports are 37/39/45/47/103/111/173/175/239. They force \(a,u,R\) early, with \(C=h_c\in[1,3]\), \(h_b\le\min(C,s)\), \(q\le\min(4,t)\), \(s,t\le5\). Late \(b\) is not cut at \(T\). The three columns (early \(T\); early \(v\)/late \(T\); both late) show (count, price), with an actual late \(S\prec T\) adding 9 per word in the latter columns and late \(c\prec v\) adding 3 in the last column:
+\[
+\begin{array}{c|rrr}
+L& T\text{ early}&v\text{ early},T\text{ late}&v,T\text{ late}\\\hline
+\varnothing&424/1285&144/711&26/170\\
+c&84/426&33/231&7/49\\
+S&105/(-210)&45/(-189)&10/(-26)\\
+cS,Sc&30/12&15/(-30)&4/(-8)\\
+bcS,bSc&5/2&3/(-6)&1/(-2)
+\end{array}
+\]
+The early-\(T\) price is at least \(1285+426C-210s+12(Cs+\min(C,s))\ge733\) at \(C=1,s=5\). For early \(v\) and late \(T\) at \(l\), put \(A=C+[l\le C]\); if \(s<l\) all actual late \(S\)'s hit \(ST\). Otherwise \(Y=s-l+1\le5\). The true \(S\)-before part has \(l\) positions and the shared \(c,S\) terms before \(T\) add \(\min(A,l)\). Allowing late \(b\) on either side costs up to four positions each of at most \((A+1)Y\) copies of debt 6. The resulting bound is \(711+231A+216l+105Al+105\min(A,l)-(213+54A)Y-30(A-l)_+\ge36A-3>0\).
+
+For a fixed double-late pair \(k\le l\), sharing a position requires \(v\prec T\). Let \(A=C+[k\le C]+[l\le C],x=\min(k,A),p=l+1,o=(A-p)_+,y=s-l+1\) when \(s\ge l\); if \(s<l\) no \(ST\) debt. Here late \(b\) can owe 2 only when \(v\prec c\) and \(T\prec S\). It has at most five actual positions and at most \((A-x)y+o\) bad copies per position. Early \(b\) has same-hole \(T\)-after debt at most \(8o\). The whole bound is
+\[
+170+49A+21x+p(64+28A+12x)-y(26+8A-12x)_+-8o-10((A-x)y+o)
+\ge323+15A-18(A-2)_+>0 .
+\]
+Use \(x\ge1,p\ge2,y\le5,o\le(A-2)_+\). On the true W4 tail (37), \(Z=1242,J=3738\), though the single-late \(S\), early-\(T\) group is \(105/-210\) and the genuinely legal \(e_1\prec v\prec T\prec b\) group is \(2/-4\).
+
+### First exterior point above \(S\), missing \(c,R\): \(J_E\ge1285\)
+
+\(a,b,u,S\) are early. Fix the true \(c,R\) holes and their actual shared-hole order. On deleting the exterior word, for the late-\(T\) reference computation put late \(T\) after the \(c,R\) suffix, and in the double-late case put \(v\) before that suffix. This is a legal **head-only** projection, not a claim that the projected order is permitted in the original \(E\). The actual \(v<T\) order is kept. Relative to these head baselines, any comparisons changed in the real restoration only add 6 if \(T\) goes before \(R\), or add 3 if \(v\) goes after \(c\). The counts and prices (early \(T\), late \(T\) with early \(v\), both late) are respectively:
+\[
+\begin{array}{c|ccc}
+\varnothing&424/1285&144/711&26/170\\
+c&84/426&33/231&7/49\\
+R&91/358&40/94&9/36\\
+cR&21/57&11/11&3/3\\
+Rc&21/183&11/77&3/21
+\end{array}
+\]
+Thus the all-early supply 1285 stays; all other true placements are positive. The genuine W4/D9 tail \((79,335,847,1887,3967)\) has \(h_T=5,Z=4784,J=24872\).
+
+### First exterior point above \(T\), missing \(c,R,S\): \(J_E\ge738\)
+
+\(a,u,v,T\) are early; \(C=h_c,D=h_R,E_S=h_S\) are positive with \(D\le4,E_S\le5\). For \(b\) early, the all-early head price is 1285, the three singleton late prices \(426,358,-210\) for \(c,R,S\), the \(cS,Sc\) prices 12 each, \(cR,Rc\) prices 57,183, \(RS,SR\) prices \(-33\) each, and the three-late prices 40 when \(R\prec c\) and \(-20\) otherwise. All early pays the \(S\) holes, leaving 235. Single late \(R\) pays \(RS,SR\), at most \(DE_S+\min(D,E_S)\) named orders, leaving at least \(160D\). On a genuine ordered \(c\prec R\) placement there are at most \(E_S+2\) positions for the optional late \(S\) (two genuine splits); its 57 against \(20(E_S+2)\) owes at most 83. The separate single late \(c\) gives 426 per \(c\) hole and pays at most \(D\) such debts. Hence early \(b\) gives at least \(235+160D+(426-83D)C\ge738\).
+
+If the first point misses \(b\), late \(b\) forces later \(c,S\) and \(T\prec b\). Fix true \(b,c,S\) and their same-hole orders, with actual \(c,S\) holes \(i,j\). Early \(R\) gives 2. For late \(R\), the two early head orders give 8 per \(R\prec c\) position and \(-4\) per \(c\prec R\) position. For \(i>D\) all are positive. Otherwise the two position counts are \(i+1+[S\prec c]\) and \(D-i+1+[c\prec S,j\le D]\), respectively. The resulting whole price is \(6+12i-4D+8[S\prec c]-4[c\prec S,j\le D]\). Only \(i=1,D=4,c\prec S,j\le4\) can owe 2; \(b\) is then in hole 1. The two genuine early-hole \(bcS,bSc\) arrangements supply 8 together and can owe at most three further groups \(j=2,3,4\), leaving 2. The width-four tail \((141,415,927,1951)\) attains 2 in late \(b\). The width-four tail \((143,415,927)\) instead has a \(T\prec b\) subgroup with price \(-4\): it is not a late-\(b\) group and is already handled by the correct split.
+
+### Exact scope
+
+The true antichain \(c,R,S,T\) and the lower-ideal property force the first exterior point in W4 to wait for at least one of these four. The priority \(c,R,S,T\) is disjoint. The empty word gives \(Z=424,J=1285\). The four source gates use only the frozen unit/weighted **four** directions just stated and are independently verified with true original weights. Uniform mixing over exterior words, any extra \(b<T\) relation and any grid of varying exterior-cutoff signs are unnecessary. No W5 admission or historical shared-call retirement is claimed.
