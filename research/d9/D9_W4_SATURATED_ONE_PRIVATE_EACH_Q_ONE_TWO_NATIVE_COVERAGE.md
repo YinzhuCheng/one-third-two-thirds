@@ -20,7 +20,7 @@ Math source for q=1 and q=2: `research/d9/D9_W4_SEVEN_ROOF_ONE_OR_TWO_Z_SUCCESSO
 | 3 | 1114 | 247,503,503 | r1 `0123456789a`; r2 `012345678a9`; r3 `0123547689a`; r4 `012354768a9` |
 | 3 | 1115 | 247,503,1015 | r1 `0123456789a`; r2 `0123547689a` |
 
-q1/q2 labels are r=4,s=5,L=6,z=7. In the q3 aliases of reversed actual root reference, r=5,s=4,L=7,z=6. Every true shared strict mask in q3 contains **both** bit6 and bit7, so all shared lie above both actual L and actual z after either stable relabeling. In cid1114 both F9,F10 require F8 and are incomparable to each other; cid1115 is the chain F8<F9<F10. The q3 branch uses the [all-shared-above-both-private paper proof](D9_W4_SEVEN_ROOF_ALL_THREE_SHARED_ABOVE_BOTH_PRIVATE_PAPER.md); those stronger genuine relations hold on every listed q3 alias.
+q1/q2 labels are r=4,s=5,L=6,z=7. In the q3 aliases of reversed actual root reference, r=5,s=4,L=7,z=6. Every true shared strict mask in q3 contains **both** bit6 and bit7, so all shared lie above both actual L and actual z after either stable relabeling. In cid1114 both F9,F10 require F8 and are incomparable to each other; cid1115 is the chain F8<F9<F10. The q3 branch uses the [all-shared-above-both-private paper proof](D9_W4_SEVEN_ROOF_ALL_THREE_SHARED_ABOVE_BOTH_PRIVATE_PAPER.md); those stronger genuine relations hold on every listed q3 alias. The separate [two-candidate controls](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0734ef6f848e0c4af875b36e9e11d2af92b0421a/research/d9/D9_W4_SEVEN_ROOF_ALL_THREE_SHARED_ABOVE_BOTH_PRIVATE_PAPER.md#L118-L137) test stronger fixed-pair rules only, not these source acceptances.
 
 | Source set | Normalized / original aliases | Tagged SHA | Grouped alias SHA |
 |---|---:|---|---|
