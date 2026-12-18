@@ -701,7 +701,7 @@ The second layer costs at most 531, and layers 3 and 4 are positive; no other \(
 
 **Ten exact original domains, not a new grade claim.** Use the ten existing singleton aliases in the original table above (phase 0, mode 0, projection \(\mathtt{0123456}\)): cid88/r1,r2,r5 (true printed 19), cid89/r1,r4 (23), cid90/r1,r2 (37), cid252/r1–3 (23 and 37). The original physical \(K_v\) canonical prefix forces every outsider above \(a\), and a true minimal exterior point missing \(v,W,S,R\) would have complete support \(\le7\) and would legally displace the actual first printed 19, 23 or 37. This uses no assumption of exhaustion of \(K_v\), and keeps both displayed points for cid252.
 
-Remove the \(w=0\) or \(r=0\) cases already proved by the two paper gates. In the residual relaxed cutoff family of the weak envelope, the actual seven-head ideal recurrence and the 136 genuine head orders give the same **2,246** inputs: 1,846 with \(v=0\) and 400 with \(v>0,s=0\). There are no zeros and just these three negative conditional original values:
+After removing the \(w=0\) or \(r=0\) cases, the original Q4 residual calculation used **2,246** inputs in the relaxed weak envelope, independently verified by the seven-head ideal recurrence and the 136 genuine head orders: 1,846 with \(v=0\) and 400 with \(v>0,s=0\). The next subsection supplies the paper proof of these 400 later cases. There are no zeros and just these three negative conditional original values:
 
 | \((h_b,h_u,h_v,h_W,h_S,h_R)\) | \(Z_E\) | \(Q_{4,E}\) |
 |---|---:|---:|
@@ -709,9 +709,54 @@ Remove the \(w=0\) or \(r=0\) cases already proved by the two paper gates. In th
 | \((1,0,0,2,5,6)\) | 2641 | −227 |
 | \((2,0,0,2,5,6)\) | 2753 | −277 |
 
-Fix one actual printed exterior minimum \(M\), using 23 for cid252. It is truly incomparable with \(R\). Group each original order by the same full **named exterior remainder after deleting \(M\)**. Every negative order has \(h_R=6\), exhausting all six exterior incomparables of \(R\); thus \(M\) must be among the first six. Since its original first point waits for \(v\) and \(M\) does not, \(M\) was in positions 2–6. Each genuine remainder has at most five negative orders and owes at most \(5\cdot277=1385\). Restoring \(M\) first in this **same actual poset** is legal. If \(M=19,23\), the resulting cutoffs have \(h_b=h_W=0,\ h_v=1,\ h_S\in\{4,5\},h_R=6\) and \(h_u=1,0\) respectively; their common minimum score is 3539. For \(M=37\), \(h_u=h_S=0,\ h_v=1,\ h_R=6,\ 1\le h_b\le h_W\le3\); their common minimum is 3299. Hence one first-position donor pays each full remainder group, uniquely. Summing the actual signed restores gives strict \(Q_4>0\) for all ten full original domains. This four-direction route remains **structured finite**: just its first-\(W/R\) pieces are paper, and the residual 2,246 signs still bear the Q4 route. It needs no former Q5 \(W/R\) sign tests for these ten keys; it is not another retirement of the 2,956 shared historical envelope or any unverified current-grade transfer.
+Fix one actual printed exterior minimum \(M\), using 23 for cid252. It is truly incomparable with \(R\). Group each original order by the same full **named exterior remainder after deleting \(M\)**. Every negative order has \(h_R=6\), exhausting all six exterior incomparables of \(R\); thus \(M\) must be among the first six. Since its original first point waits for \(v\) and \(M\) does not, \(M\) was in positions 2–6. Each genuine remainder has at most five negative orders and owes at most \(5\cdot277=1385\). Restoring \(M\) first in this **same actual poset** is legal. If \(M=19,23\), the resulting cutoffs have \(h_b=h_W=0,\ h_v=1,\ h_S\in\{4,5\},h_R=6\) and \(h_u=1,0\) respectively; their common minimum score is 3539. For \(M=37\), \(h_u=h_S=0,\ h_v=1,\ h_R=6,\ 1\le h_b\le h_W\le3\); their common minimum is 3299. Hence one first-position donor pays each full remainder group, uniquely. Summing the actual signed restores gives strict \(Q_4>0\) for all ten full original domains. At this stage the four-direction route used paper first-\(W/R\) pieces and a 2,246-input finite residue. It remains **structured finite** with the 1,846 early-\(v\) signs after the next subsection's first-\(S\) replacement. It needs no former Q5 \(W/R\) sign tests for these ten keys; it is not another retirement of the 2,956 shared historical envelope or any unverified current-grade transfer.
 
 **Calibration of actual same-hole orders.** With outside masks \((19,71,9,9)\) the original poset is width five, maximum degree eight, and \((Z,N(ba),Q_4)=(27000,7560,340992)\). In original orders \((e_1,e_2,e_3,e_4)\) and \((e_2,e_1,e_3,e_4)\), respectively, the cutoffs are \((0,0,1,2,0,4,1)\) and \((0,0,0,2,1,4,0)\), and the original \((Z_E,N_E(ba),Q_{4,E})\) are \((732,254,7155)\) and \((575,181,3002)\). The first has the conditional majority \(3N_E(ba)=762>732\). Its two true first-late-hole orders of \(v,R\) have 61 and 51 words of scores 1066 and 225, retaining \(u<R\) even if \(u\) shares the same hole. In the second order the two true first-late-hole orders of \(v,W\) each have 25 words of scores \(-821,601\). A negative finer group is consistent with the signed total used here. No original catalogue count or grade is changed by this alternative proof.
+
+### The true first \(S\) gate: paper bounds and paper supply for all ten donor configurations
+
+Keep the same physical head, genuine exterior-word conditions and fixed \(Q_4\) above. The true first point waits for \(S\) and misses \(W,R\), so \(a,u,S\) are early. Write \(V=h_v\le4,\ w=h_W\le5,\ r=h_R\le6,\ B=h_b\le\min(w,r)\). All counts below fix one genuine exterior order; they do not suppose any strict minority of \(b\).
+
+**Early \(W\) and early \(R\) reserves; the actual two-late-roof formula.** When \(W\) is early, \(b\) must be early, and the sum over \(v,R\) is
+\[
+ P(V,r)=964+456V+87r+78\{Vr+\min(V,r)\}.
+\]
+If \(W\) is in positive hole \(i\) and \(R\) is early, \(b\) is still early. Early \(v\) contributes 300 and the genuine slots of \(v\) before and after \(W\) give
+\[
+ d_i=300-119\min(V,i)+322(V-i+1)_+ .
+\]
+Now fix the positive genuine roof holes \(i,k\) of \(W,R\), and their actual named order at any common hole. Put \(D_i=90-104\min(V,i)+148(V-i+1)_+\). The early-\(b\) sum is \(\Phi=D_i-104[k\le V]\) when \(R\prec W\) and \(\Phi=D_i+148[k\le V]\) when \(W\prec R\), using the extra real \(v\)-slot split by \(R\) on the appropriate side of \(W\). There are \(m=\min(B,i,k)\) true late \(b\)-slots. Per slot the early \(v\) price is 18, the already counted \(v\)-positions contribute one quarter of the early-\(b\) price outside its early \(v\) component 90, and among the new slots split by \(b\) exactly \(\min(m,V)\) are legal and each costs 26. Thus the **exact** sum at these fixed roof positions and order is
+\[
+ (1+m/4)\Phi-\tfrac92m-26\min(m,V). \tag{S1}
+\]
+The \(-9m/2\) comes from \(18-90/4\). Both named orders in a common \(W,R\)-hole count separately.
+
+**Endpoint reduction, not a cutoff scan.** Let \(\ell(\Phi,M)\) be the lower bound from (S1) at \(m=0,\min(M,V),M\), with \(M=\min(i,k)\). Since the expression is piecewise affine, this bounds all actual \(B\). Sum these roof terms and \(d_i\) for each \(i\le w\), and add \(P(V,r)\); call the result \(G(V,w,r)\).
+
+For \(V=0\) all terms are positive. For \(V>0\), rows with \(i<V\) are positive: \(D_i\ge74\), and only \(V=4,i=3\) can give negative \(R\prec W\) terms. There they owe at most \(30\cdot3+38(1+2+3)=318\), less than \(d_3=587\). For \(i>V\) and \(r\ge1\), if \(V\ge2\) the first \(R\)-hole already costs more than \(d_i\), and the other roof terms are nonpositive. If \(V=1,r=1\) each such row has balance 3 and the first row is positive; for \(V=1,r\ge2\) the later rows are negative. In the relaxed \(r=0\) boundary there is no first \(R\)-hole: for \(i>V\) one uses \(d_i=300-119V\), of constant sign throughout that tail. These patterns give the minimum in \(w\) at \(w=0\) or \(5\), whatever the middle row \(i=V\) contributes. The actual first-\(S\) gate missing \(R\) has \(r\ge1\); \(r=0\) is used only as a mathematically valid bounding endpoint here.
+
+For \(w=5\), consider adding a roof column \(k\le V\). Put \(t_i^-=\min(0,(D_i-226)/4)\), \(t_i^+=\min(0,(D_i+26)/4)\). Since \(m\le k\le V\), the difference of adjacent column increments is
+\[
+ (k+1)t_{k+1}^+-kt_k^-+\sum_{i>k}t_i^- .
+\]
+It is nonpositive: when \(t_k^-\ne0,\ k<V\), the only possibilities are \((V,k)=(3,2),(4,3)\), and \(t_V^-+t_{V+1}^-\) already pays \(-kt_k^-\). The linear-in-\(r\) part and the \(\min(V,r)\) part of \(P\) do not alter the second difference on this range. Thus \(0\le r\le V\) is covered by its endpoints. For \(V<k\le5\) the two split indicators vanish; each \(\ell\) decreases weakly as its allowed \(m\)-interval grows, and the additional same-hole term also decreases weakly since \(D_k=90-104V\) there. Hence the interval \([V,5]\) takes its minimum at an endpoint as well. The sixth \(R\)-column has no tied \(W\)-hole and is computed separately. These are the sixteen explicit evaluations:
+
+| \(V\) | \(G(V,5,0)\) | \(G(V,5,V)\) | \(G(V,5,5)\) | \(G(V,5,6)\) |
+|---:|---:|---:|---:|---:|
+| 1 | 2647 | 2467 | 2383 | 2410 |
+| 2 | 3271 | 2728 | 719 | 310 |
+| 3 | 4336 | 4111 | 2167 | 1735 |
+| 4 | 5842 | 7700 | 6843 | 6846 |
+
+At \(w=0\) the positive reserve \(P\) suffices. Thus the original true first-\(S\) word is strictly positive. These fixed evaluations arise from the affine and concave bounds, not from scanning the 400 cutoffs.
+
+**Connection to the ten-key Q4 proof.** The 400 formerly finite residual inputs with \(v>0,s=0\) are no longer required. The other **1,846** early-\(v\) signs still bear the complete ten-key Q4 proof, including the three actual negative profiles above. The former ten numerical donor checks are separately replaced without subtracting them again from 1,846. For \(M=37\) the first-position donor is genuinely first-\(S\) with \(V=1,r=6\); the endpoint minimum is at least \(\min(2488,2410)>1385\), using \(P(1,6)=2488\) at \(w=0\). For \(M=19,23\) it is genuinely first \(W\), with \(V=1,r=6\) and \(s=4,5\). Its early-\(u\) portion alone gives the first-\(W\) reserve less the same-word debt, namely
+\[
+964+456+121s+56(s+1)+522+546-\{151s(6-s)+70(6-s)\}.
+\]
+This is 1904 or 2604, both above 1385; any late-\(u\) portion is independently positive and is not reused. Thus each unique first-position donor still pays its own genuine remainder class. The separately checked early-\(v\), \(1\le s\le2\) region has 490 inputs with minimum 1227 (the unique minimum is \(h_b,h_u,h_v,h_W,h_S,h_R=(0,0,0,1,2,6)\), \(Z=1077\)). It is a **subset** of the 1,846 still finite, not a second retirement or a paper proof for those cases. This alternative ten-key proof stays structured finite; no new current-grade or source-count claim follows.
+
+**True fixed-order check.** On exact tail \((37,165,421,933,1965,4031,8191)\), true width four and D9, the original \((Z,N(ba),Q_4)=(3149,613,8723)\); the four hit counts are \((425,1034,2746,248)\). Successive actual \(b\)-holes give \((Z,Q_4)\) equal to \((2362,11890),(332,-232),(225,-900),(138,-1014),(71,-763),(21,-258)\). The true \(v,W\) same-hole group in hole 2, for example, separates into \(60\) words of \(-1497\) and \(54\) of \(2061\), not one tie direction. The complete genuine restores, rather than their individual negative pieces, are what the proof signs.
 
 ## NEON-D9-1217-E：两真截止的联动、固定评分与一个真实反控
 
