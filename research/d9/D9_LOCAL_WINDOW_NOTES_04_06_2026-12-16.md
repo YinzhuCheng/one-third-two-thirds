@@ -3014,3 +3014,42 @@ For literal examples use the eight head masks \((0,1,3,7,0,16,48,112)\). The two
 
 In the first model the two common points do not have to follow all \(W\)'s. The original prefix sizes by \(m=1,2,3,4,5\) are \(2520,21000,128040,243540,228800\). The final \(m=5\) layer alone gives \(A_2=83664,B_2=161056\); restoring the other layers makes the original \(3A_2-N=-8\) while \(B_2\) enters the balanced interval. In the second model the first three tested alternatives \(A_2,B_2,D_3\) fail by signed excesses \(-460,1480,-376\), and \(E_3\) balances. Finally the true width-three D9 tail \((1,257,783,1807,3855,497)\) illustrates why the gate is needed for \(B_x\subseteq W\): the last name waits for \(y_4\), not \(x_4\), and inherits a left-biased predecessor. Thus \(|W|=5\) while \(|B_x|=6\). These are true model checks, not replacements for either finite certificate.
 
+#### Four against four with one or more genuine right-only gates
+
+Continue the four-against-four D9 setup in true width at most five, but replace the common-gate assumption by the following exact continuation. There are five actual exterior names \(W\) missing \(y_4\), each truly waiting for \(x_1\). Of the remaining exterior names at least one waits for \(y_4\) but misses \(x_4\); each such right-only name truly waits for at least one of those five \(W\)'s. Every other exterior name waits for both chain ends. The internal orders and all compatible exterior relations are retained. If \(F=N(x_1\prec y_1)>2N/3\), at least one of the same fixed pairs \((x_3,y_2),(x_3,y_3)\) is balanced. Here the five-name hypothesis is an input, not inferred by the old common-gate budget argument.
+
+Fix a **complete real exterior order** and mark the first name genuinely requiring \(x_4\) and the first genuinely requiring \(y_4\). Truncate immediately before the later of these two names in this exterior order, or before their common first name in a tie. At that cut all eight core names have already appeared; reattach the fixed outer suffix. If the \(x_4\)-requirement comes first or in a tie, the prefix has only \(W\)'s and uses the previous two-chain-end prefix certificate. Otherwise the first \(y_4\)-requiring name is truly right-only; the prefix includes it but excludes any name requiring \(x_4\). Each prefix name is therefore truly incomparable to \(x_4\), which already has its four head incomparables in \(Y\). Hence the prefix has at most five names. It has at least two since the right-only gate waits for a genuine \(W\). On this fixed exterior order, taking prefix maxima of the true \(X,Y\) depths preserves all restorations. The right-first prefix data have precisely the following finite bounding domain:
+\[
+ 2\le m\le5,\qquad
+ 1\le p_1\le\cdots\le p_m\le3,\qquad
+ 0\le q_1\le\cdots\le q_m=4,\quad q_1<4 .
+\]
+Even a right-only name waits for \(x_1\) by its \(W\)-predecessor. The term “right-first” compares the first two **exterior gates**; in its true head restorations the first right-only name may itself appear before **or after** \(x_4\), and both groups must be counted.
+
+Here is a second, direct insertion interface for the right-first counts, besides the true \((i,j,\ell)\) prefix-ideal recurrence above. Let \(b\) be the number of exterior labels before the first position with \(q_i=4\), and \(s=m-b-1\) the number after it. Fix the number \(k\) of \(X\)-names already out at that gate and the actual left word interleaving them with the first \(b\) exterior names. Enforce their actual \(X\) requirements, including that of the gate itself. With \(L=b+k\), restore the four \(Y\)-names in weakly increasing holes, with true upper caps
+\[
+ c_i=\min\bigl(\{L\}\cup\{\operatorname{rank}_{\rm left}(w)-1:
+      q(w)\ge i,\ w\text{ is before the gate}\}\bigr),\qquad 1\le i\le4.
+\]
+Here one-based left ranks give zero-based holes. Write \(H(c_1,\ldots,c_j)\) for the weakly increasing hole count with those caps; \(H(\varnothing)=1\), a negative cap gives zero, and \(H(c)=\sum_{a=0}^{c_1}H(c_2-a,\ldots,c_j-a)\). Since the left word starts with \(x_1\), the local counts are \(N=H(c)\) and \(F=H(c-1)\) (shift every cap by one). For \(k<3\) the local \(D_3=E_3=0\). Otherwise \(x_3\) has left rank \(r\); with \(\ell_i=\min(c_i,r-1)\), \(u_i=c_i-r\), the exact counts for the two adjacent \(Y\) ranks are
+\[
+ D_3=H(u_1,u_2,u_3,u_4)+H(\ell_1)H(u_2,u_3,u_4),
+ \qquad E_3-D_3=H(\ell_1,\ell_2)H(u_3,u_4).
+\]
+They have respectively zero or one, and exactly two, \(Y\)-names before \(x_3\). All cut ties remain in their true named order.
+
+After the first right gate, every \(Y\) is already present. Reinsert the remaining \(4-k\) \(X\)-names around the \(s\) genuine exterior suffix names of this prefix. The cap for each such \(X\)-name is the number of suffix names strictly before the first real suffix gate requiring it (or \(s\) if absent). Multiply the displayed local counts by the corresponding \(H\) of those suffix caps, **recomputed for every \(k\)**, and return all left words and all \(k\). Later right-only gates leave the \(Y\) caps unchanged but need not leave this suffix weight unchanged; no assumption that they have equal requirements is made. The after-cut exterior tail is just the original fixed order.
+
+Write \(S_1=3D_3-2N,\ S_2=3F-3E_3-N,\ S_3=9F-8N+6(E_3-D_3)\). The right-first input counts and extremes, obtained by the real two-sided insertion sum and independently by the full prefix ideal recurrence, are:
+
+| \(m\) | Inputs | \(\max(3F-2N)\) | \(\max S_1\) | \(\max S_2\) | \(\max S_3\) |
+|---:|---:|---:|---:|---:|---:|
+| 2 | 24 | −119 | −320 | −208 | −439 |
+| 3 | 140 | −154 | −406 | −240 | −572 |
+| 4 | 510 | −162 | −492 | −270 | −705 |
+| 5 | 1449 | −30 | −578 | −298 | −838 |
+
+Thus the right-first proof uses **2,123 finite prefix inputs**. The other cut orientation retains the earlier prefix certificate; neither is retired by the new counts. On the right-first side the first majority bound also follows separately: for each fixed left word, the true cap event is decreasing on the uniform lattice of ordered \(Y\) holes, so positive association with the decreasing event \(h_1=0\) shows that adding caps cannot increase the probability of \(h_1\ge1\). The unrestricted ratio \(L/(L+4)\) is at most \(2/3\) since \(L\le8\). The remaining signed tests are genuine finite inputs. With the two cut orientations returned at their original integer weights, \(S_1,S_2,S_3\le0\) imply \(E_3>N/3,\ D_3\le2N/3\). If \(D_3<N/3\), the identity \(S_3=3(3F-2N)+2(N-3D_3)+2(3E_3-2N)\) gives \(E_3<2N/3\). Hence the same fixed two-pair selection works for one or several genuine right-only gates.
+
+For calibration use the previous eight-head masks and absolute tail \((7,7,263,63,7,6135)\), true width five and D9. The original \((N,F,D_3,E_3,B_2)\) is \((150264,100836,90804,129684,116040)\). Adding \(x_4<T\) at the last right gate retains \((146304,98316,88704,126504,113184)\), deleting precisely the true \(T\prec x_4\) group \((3960,2520,2100,3180,2856)\). In the deleted group exactly three \(X\)'s precede \(T\). The four \(W\)'s then before \(T\) all wait for \(x_3\) and have just one mutual relation, so their 12 actual left orders contribute \((330,210,175,265,238)\) per order. This does not identify the retained law with the original one. Conversely the true tail \((1,1,769,1807,113,2033)\) has local \(T\prec x_4\) score \(3F-3E_3-N=2228>0\), whereas its full original score is \(-133104\). It has no strict root majority and shows why the sign test is applied only after merging all legal head restorations for the same exterior order. No unrestricted missing-gate or paper-only claim and no native catalogue change is made.
+
