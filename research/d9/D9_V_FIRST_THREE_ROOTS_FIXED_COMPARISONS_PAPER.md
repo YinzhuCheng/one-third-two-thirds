@@ -709,7 +709,7 @@ After removing the \(w=0\) or \(r=0\) cases, the original Q4 residual calculatio
 | \((1,0,0,2,5,6)\) | 2641 | −227 |
 | \((2,0,0,2,5,6)\) | 2753 | −277 |
 
-Fix one actual printed exterior minimum \(M\), using 23 for cid252. It is truly incomparable with \(R\). Group each original order by the same full **named exterior remainder after deleting \(M\)**. Every negative order has \(h_R=6\), exhausting all six exterior incomparables of \(R\); thus \(M\) must be among the first six. Since its original first point waits for \(v\) and \(M\) does not, \(M\) was in positions 2–6. Each genuine remainder has at most five negative orders and owes at most \(5\cdot277=1385\). Restoring \(M\) first in this **same actual poset** is legal. If \(M=19,23\), the resulting cutoffs have \(h_b=h_W=0,\ h_v=1,\ h_S\in\{4,5\},h_R=6\) and \(h_u=1,0\) respectively; their common minimum score is 3539. For \(M=37\), \(h_u=h_S=0,\ h_v=1,\ h_R=6,\ 1\le h_b\le h_W\le3\); their common minimum is 3299. Hence one first-position donor pays each full remainder group, uniquely. Summing the actual signed restores gives strict \(Q_4>0\) for all ten full original domains. At this stage the four-direction route used paper first-\(W/R\) pieces and a 2,246-input finite residue. It remains **structured finite**: the first-\(S\) replacement left 1,846 early-\(v\) signs, and the two long-window arguments below reduce that residue to 800. It needs no former Q5 \(W/R\) sign tests for these ten keys; it is not another retirement of the 2,956 shared historical envelope or any unverified current-grade transfer.
+Fix one actual printed exterior minimum \(M\), using 23 for cid252. It is truly incomparable with \(R\). Group each original order by the same full **named exterior remainder after deleting \(M\)**. Every negative order has \(h_R=6\), exhausting all six exterior incomparables of \(R\); thus \(M\) must be among the first six. Since its original first point waits for \(v\) and \(M\) does not, \(M\) was in positions 2–6. Each genuine remainder has at most five negative orders and owes at most \(5\cdot277=1385\). Restoring \(M\) first in this **same actual poset** is legal. If \(M=19,23\), the resulting cutoffs have \(h_b=h_W=0,\ h_v=1,\ h_S\in\{4,5\},h_R=6\) and \(h_u=1,0\) respectively; their common minimum score is 3539. For \(M=37\), \(h_u=h_S=0,\ h_v=1,\ h_R=6,\ 1\le h_b\le h_W\le3\); their common minimum is 3299. Hence one first-position donor pays each full remainder group, uniquely. Summing the actual signed restores gives strict \(Q_4>0\) for all ten full original domains. At this stage the four-direction route used paper first-\(W/R\) pieces and a 2,246-input finite residue. It remains **structured finite**: the first-\(S\) replacement left 1,846 early-\(v\) signs, and the three long-window arguments below reduce that residue to 590. It needs no former Q5 \(W/R\) sign tests for these ten keys; it is not another retirement of the 2,956 shared historical envelope or any unverified current-grade transfer.
 
 **Calibration of actual same-hole orders.** With outside masks \((19,71,9,9)\) the original poset is width five, maximum degree eight, and \((Z,N(ba),Q_4)=(27000,7560,340992)\). In original orders \((e_1,e_2,e_3,e_4)\) and \((e_2,e_1,e_3,e_4)\), respectively, the cutoffs are \((0,0,1,2,0,4,1)\) and \((0,0,0,2,1,4,0)\), and the original \((Z_E,N_E(ba),Q_{4,E})\) are \((732,254,7155)\) and \((575,181,3002)\). The first has the conditional majority \(3N_E(ba)=762>732\). Its two true first-late-hole orders of \(v,R\) have 61 and 51 words of scores 1066 and 225, retaining \(u<R\) even if \(u\) shares the same hole. In the second order the two true first-late-hole orders of \(v,W\) each have 25 words of scores \(-821,601\). A negative finer group is consistent with the signed total used here. No original catalogue count or grade is changed by this alternative proof.
 
@@ -750,7 +750,7 @@ It is nonpositive: when \(t_k^-\ne0,\ k<V\), the only possibilities are \((V,k)=
 
 At \(w=0\) the positive reserve \(P\) suffices. Thus the original true first-\(S\) word is strictly positive. These fixed evaluations arise from the affine and concave bounds, not from scanning the 400 cutoffs.
 
-**Connection to the ten-key Q4 proof.** The 400 formerly finite residual inputs with \(v>0,s=0\) are no longer required. At the end of this first-\(S\) step the other **1,846** early-\(v\) signs still bore the complete ten-key Q4 proof. The two subsequent long-window proofs below replace two disjoint subsets of them and keep the three actual negative profiles above. The former ten numerical donor checks are separately replaced without subtracting them again from 1,846. For \(M=37\) the first-position donor is genuinely first-\(S\) with \(V=1,r=6\); the endpoint minimum is at least \(\min(2488,2410)>1385\), using \(P(1,6)=2488\) at \(w=0\). For \(M=19,23\) it is genuinely first \(W\), with \(V=1,r=6\) and \(s=4,5\). Its early-\(u\) portion alone gives the first-\(W\) reserve less the same-word debt, namely
+**Connection to the ten-key Q4 proof.** The 400 formerly finite residual inputs with \(v>0,s=0\) are no longer required. At the end of this first-\(S\) step the other **1,846** early-\(v\) signs still bore the complete ten-key Q4 proof. The three subsequent long-window proofs below replace disjoint subsets of them and keep the three actual negative profiles above. The former ten numerical donor checks are separately replaced without subtracting them again from 1,846. For \(M=37\) the first-position donor is genuinely first-\(S\) with \(V=1,r=6\); the endpoint minimum is at least \(\min(2488,2410)>1385\), using \(P(1,6)=2488\) at \(w=0\). For \(M=19,23\) it is genuinely first \(W\), with \(V=1,r=6\) and \(s=4,5\). Its early-\(u\) portion alone gives the first-\(W\) reserve less the same-word debt, namely
 \[
 964+456+121s+56(s+1)+522+546-\{151s(6-s)+70(6-s)\}.
 \]
@@ -811,7 +811,62 @@ There are \(r+[j\le r]\) actual \(S,R\) layouts for a fixed \(S\)-hole \(j\), a 
 
 The new branch replaces exactly 691 previously required profiles: \(191+235+265\) for \(s=3,4,5\), obtained as \(\sum_{w,r}\min(w,r)\min(s,r)\) in each row. They are disjoint from the 355 early-\(b\) cases and from the finite \(s\le2\) region. On the same physical head the true width-four D9 tails \((19,13,269,927,1951,4031,8191)\) and \((19,9,269,927,1951,4031,8191)\) illustrate why the first positive \(u\)-hole matters. Hold the actual zero-based exterior word \((8,9,7,10,11,12,13)\). Removing only \(u<\mathrm{raw8}\) opens this first late hole; the real prerequisite \(u<\mathrm{raw9}\) stays in place. The fixed-word counts go from \((Z,N(ba),Q_4)=(2753,668,-277)\) to \((3609,869,35760)\), with the 856 new original words contributing \(36037\). The original negative profile has \(h_u=0\) and is **not** signed by this theorem.
 
-**Remaining dependencies.** After the first-\(S\) gate the early-\(v\) residue was 1,846. These two disjoint long-window replacements leave \(1846-355-691=\mathbf{800}\) finite profiles for the ten-key \(Q_4\) proof. Of them 210 have this long window, late \(b\), and \(h_u=0\); the other 590 are not in this long-window range (including, not in addition to, the 490 short-\(S\) check). The true negative groups in the residual proof still use the paper donor mechanism above. The entire ten-key \(Q_4\) replacement remains structured finite and no native grade or catalogue count changes.
+**Remaining dependencies.** After the first-\(S\) gate the early-\(v\) residue was 1,846. The first two disjoint long-window replacements left \(1846-355-691=\mathbf{800}\) finite profiles at that stage of the ten-key \(Q_4\) proof, before the final long-window replacement below. Of them 210 have this long window, late \(b\), and \(h_u=0\); the other 590 are not in this long-window range (including, not in addition to, the 490 short-\(S\) check). The true negative groups in the residual proof still use the paper donor mechanism above. The entire ten-key \(Q_4\) replacement remains structured finite and no native grade or catalogue count changes.
+
+### Late \(b\), long \(S\), and \(u\) forced early: the last 210 long-window signs
+
+Retain the same physical head, real exterior word and score. Now \(h_v=h_u=0\), \(3\le s\le5,\ 1\le w\le5,\ 1\le r\le6,\ 1\le B=h_b\le\min(w,r)\). The complete score of this fixed word is strictly positive for \(r\le5\), and is at least \(-300\) for \(r=6\). It need not be positive per word at \(r=6\).
+
+**True same-hole orders and the \(r=B\) prefix.** Fix positive \(W,R\)-holes, their real order even at a tie, and let \(c,d\) be the smaller and larger holes, \(m=\min(B,c)\). Set
+\[
+ L=18+44\min(s,c)+\gamma(\min(s,d)-c+1)_+-16(s-d+1)_+,
+ \qquad \gamma=\begin{cases}-58,&W\prec R,\\86,&R\prec W.\end{cases}
+\]
+The scores from early and late \(b\) are \(4L+18\) and \(mL+44\min(m,s)\), respectively. The extra 18 belongs to early \(b\) (early \(S\) then gives \(90=4\cdot18+18\)); the late term counts the extra true slots of \(S\) split by \(b\). The \(R\)-early reserve is the preceding \(E_0>0\).
+
+For the \(R\)-column \(k\le B\), \(m=c\). A \(W\)-hole above \(k\) contributes positively, so bound the column at \(w=k\). If \(k\le s\), use the \(k-1\) orders \(W\prec R\), both orders at \(k\), and the \(W\)-early term \(384+297s-378k\). In the \(i<k\) terms \(L=102i-42k-16s-56\). Summation gives an affine bound in \(s\); the column lower bounds for \(k=1,\ldots,5\) are \(1027,1394,1679,2283,3359\). If \(k>s\), starting at \(k=s+1\) and adding only positive terms gives respectively \(956,1807,2886,4223\) for \(s=1,\ldots,4\). These bounds allow the shorter \(s=1,2\) for the prefix arithmetic, but this replacement is only for the stated long window. Hence the endpoint \(r=B\) is strictly positive.
+
+**Concavity through \(r=5\).** For a fixed genuine late \(b\)-hole \(j\), put \(x=w-j+1,\ y=(s-j+1)_+,\ t=k-j+1,\ a=x+[t\le x],\ d=y+[t\le y]\). For \(k\ge B\) the actual \(j=1,\ldots,B\) stay fixed. Their contribution in column \(k\) is
+\[
+ D a-58K(a,d)+102A(d,a)
+   +42\bigl(a(y-t+1)_++(\min(x,y)-t+1)_+\bigr),\qquad D=18+44\min(s,j). \tag{3}
+\]
+The first term includes early \(S\) and its true positions before \(b\); the last one preserves actual \(R\prec S\), including ties of hole. With no cutoff crossing this is nonincreasing. At \(t=x<y,\ t=y<x,\ t=x=y,\ t=x>y\), respectively, the old column minus the new one is
+\[
+ D+86a-16(y-t+1),\quad 86+86a-102d,\quad D+28a+42,\quad D+44d,
+\]
+all positive. The only other crossing is \(k=s>w\), where the difference for this late \(b\)-layer is \(-16x\). Before the fifth column this implies \(w\le3\), so the preceding early-\(b\) column difference minus the full late debt is at least
+\[
+ 297-64w-16\sum_{j=1}^B(w-j+1)\ge9 .
+\]
+The complete prefix sum on \([B,5]\) is therefore discretely concave. Only its two endpoints are needed; the sixth \(R\)-hole is handled separately.
+
+**The endpoints \(r=5,6\).** Set \(z=r-j+1\ge x,y\). Summing (3) through the true \(R\)-holes of layer \(j\) gives
+\[
+ L_j=D x(z+1)+(z+2)\{-58K(x,y)+102A(y,x)\}
+       +42\{xT(y)+\min(x,y)(y+1)\}. \tag{4}
+\]
+If \(x\ge y\), then \(A(y,x)\ge K(x,y)/2\), and the middle term costs at most \(49x(z+1)<D x(z+1)\). If \(x\le y\) and \(w\ge3\), divide by \(x\) to obtain
+\[
+ (18+44j)(z+1)-(z+2)(58y-51x+7)+21(y+1)(y+2).
+\]
+It decreases with \(y\le z\) and increases with \(x\); \(y\le6-j,\ x\ge\max(1,4-j)\) and the two \(z\)-endpoints give lower bounds \(164,307,370,546,560\) for \(j=1,\ldots,5\). The early-\(b\) reserve is independently positive. For \(w=1,2\), substitute \(K(w,s)=w(s+1)\), \(A(s,w)=T(w)\), and \(y=s-j+1\) in (4) and the early-\(b\) reserve. The resulting quadratics \(\alpha s^2+\beta s+\eta\) are:
+
+| \((w,r,B)\) | \((\alpha,\beta,\eta)\) |
+|---:|---:|
+| \((1,5,1)\) | \(294,-2123,4690\) |
+| \((1,6,1)\) | \(294,-2494,5149\) |
+| \((2,5,1)\) | \(399,-4070,12112\) |
+| \((2,5,2)\) | \(420,-4397,13254\) |
+| \((2,6,1)\) | \(399,-4731,13453\) |
+| \((2,6,2)\) | \(420,-5116,14803\) |
+
+Completing the square gives continuous lower bounds \(1008311/1176>0\) and \(-164812/1176>-141\) in the first two rows. The last four decrease on \([3,5]\) and give \(1737,1769,-227,-277\) at \(s=5\). For integer \(s=3,4\) the \(r=6\) rows are positive except for \((1,6,1)\) at \(s=4\); the three exact negatives remain those displayed above (\(-123,-227,-277\)). The paper payment only needs the uniform lower bound \(-300\). The original width-four D9 control with tail \((19,13,269,927,1951,4031,8191)\) has full \((Z,N(ba),Q_4)=(6594,1871,20079)\). On its fixed exterior word \((8,9,7,10,11,12,13)\), early \(b\) gives \(2379\) words and \(261\) points; late \(b\) gives \(374\) words and \(-538\), totaling \(2753/-277\).
+
+**Same true exterior remainder and current dependence.** Every potentially negative restored order in the ten original domains has \(r=6\), so \(R\)'s six exterior incomparables are exhausted. Fix the same printed outer minimum \(M=19,23\), or \(37\) (use \(23\) on cid252), and delete it from the actual named exterior word. Because \(M\parallel R\) and misses \(v\), a negative restoration can use only positions 2–6: the actual first exterior point in the negative order waits for \(v\). There are at most five such restorations, owing at most \(5\cdot300=1500\). The unique legal restoration of \(M\) first stays within the identical genuine remainder group. At \(M=19,23\), the first-\(W\) paper reserve above remains at least 1904 (\(s\in\{4,5\}\), \(V=1,r=6\)); at \(M=37\), the first-\(S\) reserve is at least 2410. Each group is strictly positive with at least 404 units left, without reusing a donor.
+
+These 210 profiles have \(B\ge1,h_u=0\), 70 for each \(s=3,4,5\). They are disjoint from the 355 early-\(b\) and 691 genuinely late-\(u\) replacements, and from the short-\(S\) 490. Thus the live residual signs go from \(800\) to **590**. The ten-key \(Q_4\) proof remains structured finite; no earlier shared \(Q_5\) kernel or original key is retired by this calculation.
+
 
 ## NEON-D9-1217-E：两真截止的联动、固定评分与一个真实反控
 
