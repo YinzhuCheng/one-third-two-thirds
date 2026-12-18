@@ -1159,3 +1159,65 @@ For reproduction the contributing supports are, respectively, \(511,V,V511;\ 127
 Direct original-word recomputation is a cross-check, not a proof input for these signs. The respective actual minimum full scores are **1,701, 1,376, 2,193**; the ten empty scores have minimum 2,201. The true attaining L127 word for the whole selected subdomain is \((223,511,511,511)\) with absolute masks \((223,1535,3583,7679)\). It has 4,738 original restorations and four hits \((1904,1968,1311,1593)\), giving exactly \(G=1376\).
 
 **Accounting.** The union and the ten empty bases take **1,754** full-word checks out of the direct **50,588** base kernel, leaving **48,834**. The **757** strict integer matrices and ten empty matrices still carry this structured-finite proof; the above case inequalities are not a computation-free replacement. Starts 79, 95, 111 in the same original no-10 list are disjoint from these accepted entrances and not included in this retirement. Neither the earlier high-support, seven-point and low-append dependency changes nor the external row count are counted again. External §12 remains **100P+15F=115/148** and neither native D9 width nor unrestricted B.6 changes.
+
+#### A shared two-template finite proof for all no-10 bases
+
+This supplies a complete alternative to the remaining **48,834 direct whole-word \(G(E)>0\) signs** for bases omitting 10. The mathematical domain is the full frozen **50,588** true words in §19, including the 1,754 whose direct signs had already been replaced by the preceding strict-hole method. Keep the same ten complete heads, independently proved true gates 11/13/19/39, nested proper true supports, all ten head budgets and original four comparisons in \(G\). This does not claim a paper proof or enlarge the original domain.
+
+**An exact affine tail.** Write any such normalized word uniquely as \(E=H511^b\), where \(H\) is empty or its last true support is not 511. Every non-511 support in \(H\) is still gated and omits 10; once 511 has appeared, all later supports in this no-10 word must be 511. Appending 511 only uses the remaining missing-10 budget. The exact allowed range for the named root \(H\) is
+\[
+ 0\le b\le |D(10)|-|H|,
+\]
+with \(H\) already passing the other head budgets. For a fixed \(H\), let \(A_{10}(H)\) be the sum of \(G\) in the genuine restorations of \(H\) where 10 is literally last. In an actual restoration of the new run, each marker must follow labels \(1,\ldots,9\). If 10 is not last among head labels, or if there is already a marker of \(H\) after 10, all \(b\) markers are forced after the full head together with the original exterior word. Otherwise there are \(b+1\) true ways to split this ordered run around the final 10, retaining the same original score for each. Therefore
+\[
+ G(H511^b)=G(H)+bA_{10}(H).
+\]
+For the integers \(G(H),A_{10}(H)\) use the exact true ideal state \((I,t)\) of §19, with the actual outer order fixed, initial signed score \(-4\), and increment \(+3\) for a scored hit when its later head label appears. \(G(H)\) is the completed state, and \(A_{10}(H)\) is read at actual cut \(I=511\) after the complete pointer in \(H\), then with the real final 10 appended. That last move adds none of the four comparison hits. This is the same original-count law, not a distribution on virtual cutoffs.
+
+**The two candidates and the only switch lengths.** At total length \(c=|H|+b\), define \(T_1(c)=511^c\); for \(c\ge2\) define \(T_2(c)=(79,223,511^{c-2})\). They are both genuinely feasible over their indicated lengths on every frozen head: 79 and 223 are nested gated true ideals and each head label other than 10 is omitted by at most two of these markers, within its real budget. The \(T_1\) intercepts in row order \(95,\ldots,99;\ 123,\ldots,127\) are
+\[
+ (3575,3123,3048,2778,2310;\ 3438,3000,3024,2754,2201),
+\]
+with slope \(-117\) in the first five rows and \(-125\) in the next five. The \(T_2\) values at length 2 are
+\[
+ (8909,7640,7964,7139,4416;\ 8774,7523,7964,7139,4317),
+\]
+with subsequent slope \(-1788\). Thus the smaller real template is \(T_2\) **only** at L98/L126 of length 5 and L99/L127 of length 4; it is \(T_1\) at every other allowed length. There is no equality between the two templates at a common length. In particular the lowest actual value of the lower envelope is **741**, at L127 of length 4.
+
+**One bearing endpoint for each actual affine segment.** On the actual integer \(b\)-range for \(H\), split consecutive lengths just where the controlling template changes. On each segment compare
+\[
+ D_H(b)=G(H)+bA_{10}(H)-\min_i G(T_i(|H|+b)).
+\]
+Here the minimum is only over defined templates and is a single affine expression on this segment. Compare the right endpoint if the difference has negative slope, and the left endpoint otherwise, including a constant difference. There is **one** comparison per segment, not both numeric endpoints. A zero comparison identifies a zero at the selected endpoint (if the slope is nonzero), or its whole segment (if the difference is zero and constant). If a segment with one zero has any other lengths, the next possible positive value on it is given by the absolute integer slope. This allows exact equality and positive-minimum counts without making the original complete words a second bearing sign test.
+
+| Frozen row | True no-10 words covered | Roots \(H\) | Bearing affine endpoints | Equality words | Least strictly positive difference |
+|---|---:|---:|---:|---:|---:|
+| 95 | 1,191 | 965 | 965 | 4 | 669 |
+| 96 | 4,481 | 3,290 | 3,290 | 5 | 243 |
+| 97 | 4,526 | 3,335 | 3,335 | 5 | 320 |
+| 98 | 11,083 | 6,557 | 9,892 | 6 | 22 |
+| 99 | 4,481 | 3,290 | 4,255 | 5 | 2 |
+| 123 | 1,139 | 923 | 923 | 4 | 669 |
+| 124 | 4,335 | 3,196 | 3,196 | 5 | 243 |
+| 125 | 4,335 | 3,196 | 3,196 | 5 | 320 |
+| 126 | 10,682 | 6,347 | 9,543 | 6 | 22 |
+| 127 | 4,335 | 3,196 | 4,119 | 5 | 2 |
+| **Total** | **50,588** | **34,295** | **42,714** | **50** | **2** |
+
+For reproducibility enumerate all nested proper true head ideals that omit 10 and meet a gate in the root, **excluding 511** during root generation, and update each original missing-label budget at every step. Include the empty root. Attach the actual \(b\)-range above and use only the segment endpoint selected by its signed slope. The root integers and these endpoint signs were independently reconstructed. There is exactly one equality word for each frozen head and each legal total length: the actual smaller template. For a true strict-gap control at L99, \(E=(223,511,511)\) has complete absolute exterior masks \((223,1535,3583)\), with 4,255 original restorations and hits \((1644,1779,1289,1615)\), giving \(G=1961\). The same-length templates have scores 1959 and 2628; the strict gap is **2**, also attained at L127. All segments therefore give \(G(E)\ge\min_iG(T_i(c))\ge741>0\).
+
+**Accounting.** This can replace the remaining **48,834** old direct whole-word base comparisons, so that old direct no-10 sign kernel has **zero** entries left. It does not abolish base computation: the **34,295 root pairs of exact integers** and **42,714 selected affine endpoint signs** are still load-bearing, as are the original source gates and budgets. The 1,754 already replaced by the preceding route are not a second net reduction. Nor is this the retirement of the distinct high-support and seven-point block coverage or their remaining finite coefficients. The earlier routes remain usable in their own domains; their counts are not added to this one as concurrent sign dependencies. External §12 remains **100P+15F=115/148**, with no native D9 width or unrestricted B.6 adjustment.
+
+**Optional mechanism for the first supports 79, 95, 111 (not an additional retirement).** In any fixed genuine no-10 word \(E\) of length \(c\), classify the actual restores by the number \(j\) of external markers that pass **before** the first hole where all of \([9]\) have appeared. These are its actual first \(j\) markers \(T=E_{\le j}\), with their true same-hole orders. Let \(\alpha(T),\beta(T)\) be their signed counts with all of them passing before that hole, with 10 respectively not the last or the last head name. The remaining \(c-j\) exterior labels have only the terminal placement in the former case and \(c-j+1\) real splits on the two sides of 10 in the latter case. The \(j=0\) group is the actual \(511^c\) count, and
+\[
+ G(E)=G(511^c)+\sum_{j\ge1}\{\alpha(E_{\le j})+(c-j+1)\beta(E_{\le j})\}.
+\]
+If an early prefix contains 511 its term is zero. The shared alternative for these three first supports uses **1,656** exact non-511 prefixes (lengths \(1,\ldots,5\): \(30,160,440,736,290\)) for these two integer moments. Recompute them on the original ideal states by allowing exterior moves only before \([9]\) is full, and using the separate cut \(I=511\) for \(\beta\). On L99 and L127 for first support 79 at total length 4, combine the \(j=2,3\) terms **with their actual second support fixed**, including the possibility of no third early marker. Their joint possible debit is \(-1188\), attained via \((79,223)\), with complete lower bounds **840,741**, respectively. Taking the two separate minima would spend deficits from incompatible second supports.
+
+| First support | Whole mathematical bases | Lower bounds by lengths \(1,2,3,4,5\) | Actual least full \(G\), for checking |
+|---|---:|---|---:|
+| 79 | 1,430 | \(4485,3633,2529,741,862\) | 741 |
+| 95 | 710 | \(4219,3466,2662,634,2456\) | 1,105 |
+| 111 | 550 | \(4375,3748,3121,2082,1818\) | 2,121 |
+
+This is a structured-finite alternative only on these **2,690** bases, already included in the all-root proof. For example L98 changing the genuine first support 79 to 95 in \((79,223,511^3)\) removes exactly 951 words of score \(-747\), changing the complete score 1775 to 2522; the exterior missing counts at 7,8,9,10 have not changed. The initial true release, not a marginal budget, distinguishes these cases. The optional 1,656 prefix moments are not added to the chosen 42,714-endpoint kernel and **no additional** 2,690 old signs are retired.
