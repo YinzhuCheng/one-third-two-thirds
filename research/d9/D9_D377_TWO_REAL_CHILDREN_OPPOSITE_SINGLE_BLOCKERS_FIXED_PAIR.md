@@ -1715,7 +1715,48 @@ If \(Y\) follows the first ordinary point, \(y\ge B+2\). In \(t=B+1\), when this
 
 **When \(Y\) is before the first ordinary point.** Group by the same actual set of head names in that prefix and the entire fixed remaining suffix. Only the order of that head prefix varies; it remains genuinely legal, since no ordinary point is below the head ideal, and \(D\) does not change. Here \(B=y-1\), so \(\Phi_B(D)\) is exact, not a provisional price. If \(L\le4\) then \(B\le3\). If \(L=5\) and includes \(Y\), the prefix set must be \(\{a,u,R,S,Y\}\); its three orders give \(B=3,4,4\), with net at least \(132-2\cdot63=6\). If \(L=6\), the six actual \(R<X,\ S<Y\) interleavings give \(B=3,4,4,5,5,5\). For \(D=6,7,8,9\) their exact common-prefix sums are \(1320,1020,8385,29325\), respectively. The groups are disjoint and use the same original suffix and weights, so no payment is reused.
 
-Thus \(\Phi>0\) after summing the complete original law, and only now \(3N(bv)\le Z\) gives \(2Z-3N(YT)>0\). This replaces the upper-price sign column on the former 74 inputs. The **lower** \(YT\) sign \(3N(YT)-Z>0\) still uses those same 74 inputs; the conditional \(YT\) proof is still structured finite. The two independently paper \(uv\) endpoints and other gates are not counted again. No catalogue or grade change.
+Thus \(\Phi>0\) after summing the complete original law, and only now \(3N(bv)\le Z\) gives \(2Z-3N(YT)>0\). This replaces the upper-price sign column on the former 74 inputs. At this step the **lower** \(YT\) sign \(3N(YT)-Z>0\) still used those same 74 inputs; the smaller structured-finite replacement follows below. The two independently paper \(uv\) endpoints and other gates are not counted again. No catalogue or grade change.
+
+
+### The \(YT\) lower sign with a small fixed kernel, not the 74 cutoff inputs
+
+Keep the true 39 head, three actual releases and their complete \(J,T\) predecessor restrictions, and full D9. The lower conclusion \(3N(YT)>Z\) uses neither an original \(bu/bv\) premise nor the requirement that every ordinary \(v\)-successor waits for \(T\). In particular it also applies when one ordinary point waits for \(v,J\) but not \(T\). **Only the lower sign has this scope:** the upper endpoint of the preceding selector still uses the strict successor gate and the full-law \(3N(bv)\le Z\).
+
+**Fix the real remainder and keep the \(b\)-weight.** The incomparable budget of \(b\) is exhausted by six head names and the three releases, so every ordinary point waits for \(b\). The roofs \(R,S,X\) can each miss at most the first one, and \(Y\) at most the first two, in any actual ordinary word before their first actual successor. Fix the complete named remainder \(w\) after deleting \(b,u,S,Y,R,X\); it retains \(a,v,J,T\) and all ordinary points. Put \(R<X\) back in their real old holes \(r\le x\) (one named order at a shared hole), and in the new remainder let \(p\) be the hole before the earlier of \(T,O_1\) (use \(T\) if no ordinary \(O_1\)). Recover \(u,S,Y\) in real weakly increasing holes \(i,j,k\), and put \(\lambda=\min(p,k)\). With \(t'\) the true one-based rank of \(T\) in the new remainder, the price of this recovery, including \(b\), is
+\[
+ (3[k<t']-1)\{\lambda+1+[i\le\lambda]+[j\le\lambda]\}. \tag{L1}
+\]
+The last two terms are separate genuine \(b\)-slots split by \(u,S\), not alternative matchings. The \(Y\)-hole is before \(T\) exactly when \(k<t'\).
+
+**At least two ordinary points before \(T\).** Freeze every other restored name, **including its actual \(b\)-position**. If any \(Y\) slot is late, \(Y\) must miss the first two ordinary points, and \(T\) must precede the third if it exists. All other heads except \(Y\) are by then before \(T\): indeed \(b,u,R,S,X\) are before \(O_2\), and the retained \(a,v,J\) are true predecessors of \(T\). There is at most one late \(Y\)-slot. The slots directly before and after \(O_2\) are both real \(Y\)-slots, after \(b,S\) and before \(T\). Each pays 2 against at most one debit of 1, with the other restored names held fixed. If there is no late slot, every actual restore is positive.
+
+**No ordinary point before \(T\).** The retained part through \(T\) is \(a,v,J,T\) with the one actual \(J\) order. For the count use its first two ordinary names after \(T\), if present; when missing, append dummy delimiters **only at the end**. No \(b\)-cutoff changes, since \(T\) already comes before the ordinary names. All actual \(r,x\) belong to holes at most 7 in this completed short word. When taking a lower envelope, let \(Y\) run through the hole after the second delimiter and \(S\) through the hole after the first. In the double-late \(R,X\) case \(u\) may also use holes through the first delimiter, subject still to \(u\prec R\). For each held real roof placement these extensions can add only \(T\)-late \(Y\) words: all ordinary deadlines being relaxed are already beyond \(T\). This is a lower-bound device, not a new original poset.
+
+| Old roof holes | Values in (L1) | Lower contribution |
+|---|---|---:|
+| \(1\le r\le x\le5\) | at \(r=1,\ldots,5\): \(193,318,383,398,375\), with \(6-r\) choices of \(x\) | 4557 |
+| \(1\le r\le5,\ x=6,7\) | for each of the two late \(x\): \(20,-2,-58,-138,-230\) | −856 |
+| \((r,x)=(6,6),(6,7),(7,7)\) | \(-684,-684,-738\) | −2106 |
+
+All early pairs are allowed before \(T\); the late pairs may be truncated by a real ordinary successor, so the lower bound omits the two positive 20s and includes all possible negative entries. Net supply is at least \(4557-856-2106=1595\) in the genuine group.
+
+**Exactly one ordinary point before \(T\).** If \(O_1\) genuinely waits for \(Y\) (that is, \(Y\prec O_1\)), all restores hit \(YT\). Otherwise extend \(Y\) through the slot after a real or terminal-dummy \(O_2\), adding only late \(Y\) words. If \(O_1\prec a\), it misses \(u,R,S,X\) and (L1) gives 1113 on the resulting short word. Otherwise write \(q=1,\ldots,5\) for the number of \(a,v,J,T\) names before \(O_1\). Mark by \(h_u,h_R,h_S,h_X\in\{0,1\}\) which ordinary first cutoffs permit a slot after \(O_1\). The short-word lower sum is \(f(q)=\sum_{\nu=0}^4d_\nu\binom{q-1}{\nu}\):
+
+| \((h_u,h_R,h_S,h_X)\) | \((d_0,d_1,d_2,d_3,d_4)\) |
+|---|---|
+| \((0,0,0,0)\) | \(208,858,1224,476,-456\) |
+| \((0,0,0,1)\) | \(946,2706,1938,-742,-984\) |
+| \((0,0,1,0)\) | \(298,1008,1114,266,-276\) |
+| \((0,0,1,1)\) | \(1636,3381,1186,-991,-216\) |
+| \((0,1,0,1)\) | \(2038,4164,1370,-1324,-342\) |
+| \((0,1,1,1)\) | \(4816,5271,-714,-601,294\) |
+| \((1,1,1,1)\) | \(7042,4296,-582,-328,-42\) |
+
+To reproduce both short-word tables, enumerate the weak roof holes from immediately after \(a\) through the respective true cutoff, then read a retained deadline \(z\) as \(z+[r\le z]+[x\le z]\) after restoring the two roofs. Use the first ordinary for a cutoff flag 0 and the second for flag 1; additionally stop \(u\) immediately before the actual \(R\). Add all the \(u\le S\le Y\) hole triples using (L1), including the true same-hole order and first \(b\)-cut. At \(q=0\) the start for \(R,X\) is the hole after \(a\), not the hole after \(O_1\). The seven rows' first differences at \(q-1=0,1,2,3\) are positive; their lowest start is 208. The only restored roles that can use an extra slot beyond the real word when a terminal \(O_2\) is missing are the genuinely \(T\)-late \(Y\) restores; the other roles are stopped before that delimiter.
+
+**Checks and scope.** On the tail \((9,265,777,1803)\), the same deleted remainder has finer true words \(a,v,F_1,F_2,F_3,T,R,X\) and \(a,R,X,v,F_1,F_2,F_3,T\) when only \(b,u,S,Y\) are erased. Their \((Z,N(YT),3N(YT)-Z)\) are \((851,245,-116)\) and \((303,224,369)\); they cannot be signed separately. The complete tail has \(12698/8057\) for \(Z/N(YT)\). Appending the true bypass 1807 gives \(46176/26141\); adding only \(T<C\) (1807 to 3855) gives \(23178/10143\). Both are checks of the lower sign, not an extension of the upper selector.
+
+Summing the strict lower signs on genuine \(w\) with their actual multiplicities proves \(3N(YT)>Z\). The former 74-input **lower-sign column** is replaced by the \(0/1/\ge2\) true grouping and the displayed fixed small arithmetic kernel. The upper column was already replaced separately. The conditional \(YT\) proof now uses this smaller structured-finite kernel, **not an entirely paper proof**; neither a wider balance selection nor any original-grade or catalogue change follows.
 
 
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
