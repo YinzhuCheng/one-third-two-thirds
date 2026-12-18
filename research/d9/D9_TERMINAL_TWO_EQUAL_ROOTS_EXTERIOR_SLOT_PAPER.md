@@ -609,3 +609,34 @@ For reproducibility, use states \((I,k)\) with a true head ideal \(I\) and \(k\)
 | 3 | \(7700/4512\) | impossible |
 
 Independent replay gives **23,368** bearing finite shapes for the private branch, not two copies for the two aliases. Adding only absolute tail mask 39 gives an actual W4 model of maximum incomparability degree 7 with the same canonical first eight; it has 460 complete words and score 1146 in both original prices. Thus the private branch cannot be discarded by prefix alone. Together with the no-private whole-law branch this is **complete structured-finite mathematics** for the one frozen W4 key. Neither a live pregrade nor a grade change is asserted; no shared finite checks or other keys are retired.
+
+### The first-root cutoff \(h_r=0\): a paper substitute for 5,204 of the private-branch windows
+
+Keep the same W4 D9 original family, full true \(s\)-only chain \(Z_1<\cdots<Z_\ell\) and a fixed complete genuine exterior word \(E\) outside \(H_\ell\). This substitute requires \(h_r=0\): \(r\) must precede the first exterior point, not merely happen to be early in one word. For the first alias write \(J=3\delta(ub)+\delta(rv)+Q\), where \(Q=6[s<X]+9[Y<s]-5\); for the other alias exchange \(X,Y\) in the entire named argument from the start. Delete \(a,b,u,v\) in a fixed real roof word. Let \(m\) count the early roofs, \(\rho\) be the actual one-based position of \(r\) among them, and \(L\) count the actual late slots of \(v\). Use its first true exterior successor, or the ordinary final hole if none, and keep the fine slots divided by individual roofs. The restored price is exactly
+\[
+ 8Q-5+3(Q+2)(L+m+1-\rho).
+\]
+Before the first root there are eight orders of the restored names, three hitting \(ub\). If \(s<v<r\) then \(Q=1\) (neither of \(X,Y\) has passed \(r\)) and the three orders in each such slot cancel. Each true slot after \(r\) contributes \(3(Q+2)\).
+
+**An early release in \(Z\).** Then \(s\) is early. If \(X\) is late, \(Q\ge1\) directly. When \(X,Y\) are early, exchange their two genuine occupied positions in the bad \(X<s<Y\) order to pair \(Q=-5\) with \(Q=10\); \(r\)'s rank and the \(v\)-slots do not change. If only \(X\) is early, freeze the actual \(Y\) slot. With \(p\ge1\) early chain elements the early roofs form the two chains \(r<X\) and \(s<Z_1<\cdots<Z_p\). Their \(\binom m2\) embeddings with \(m=p+3\) have mean \(r\)-rank \((m+1)/3\); only the embedding starting \(r,X\) has \(Q=-5\), all others \(Q=1\). Summing the exact formula gives
+\[
+ \binom m2[3+9L+6(m+1)]-48-18(L+m)>0 \qquad(m\ge4).
+\]
+
+**All \(Z\) late, \(X\) early.** Fix the complete same \(E,Z\) placements and write \(w\) for the \(v\)-slots before restoring \(s,Y\). The eight early \(s,Y\) orders give \(474+99w\). Early \(s\) with late \(Y\) owes at most \(21\) per actual slot, at most \(126\) since \(h_Y+\ell\le6\). For a fixed late \(s\) in fine slot \(j\), with \(B\le6\) available late \(Y\)-slots, put \(A=\min(j,B)\), \(C=(B-j+1)_+\), \(u=w+[j\le w]\), \(\beta_-=\min(j,B,w)\) and \(\beta_+=(\min(B,w)-j+1)_+\). \(A,C\) count the named \(Y<s\) and \(s<Y\) restorations, including both orders when permitted in a shared slot. Including the two early \(Y\) restorations, the exact score is
+\[
+162+36u+(63+18u)A-(63+9u)C+18\beta_- -9\beta_+ .
+\]
+It bounds the first two debts by \(153+9w\) and \(27\); all later slots are nonnegative. The same group therefore retains \(168+90w\).
+
+**All \(Z\) late, \(X\) late.** Freeze the genuine \(X\) slot too; \(Y\) can now have \(B'\le7\) slots. Only \(X<s\) can owe, with a true \(s\)-slot number \(j\ge2\). Keep the early \(Y\) restoration and use the same named-order counts and split indicators with \(B'\). The resulting score on \(X<s\) is
+\[
+63+18u+(45+18u)A-(54+9u)C+18\beta_- -9\beta_+ .
+\]
+Just slots 2 and 3 can owe jointly, at most
+\[
+ [54B'-207]_++[54B'-306]_++9w \ \le\ 33B'+12+9w .
+\]
+The last inequality is the convex endpoint bound at \(B'=0,7\). In the same group the early \(s\) orders give at least \((33+18w)B'\) with \(Y\) late and \(36+27w\) with \(Y\) early, paying that debt without using another exterior word or another carrier. Both orders in each common slot are kept.
+
+The original finite domain, grouped by \(\ell=1,2,3\), has \(512,520,0\) cases with \(h_v>0\) (forcing \(h_r=0\)), \(756,1400,2016\) with \(h_v=0=h_r\), and \(5864,6616,5684\) with \(h_r>0\). Thus \(1032+4172=5204\) of the earlier \(23368\) conservative shapes no longer need their individual sign; **18164** late-root shapes still carry the proof. The comparison is of this certificate's domains, not measured historical calls. In a true width-four degree-seven control with \(H_1\) followed by absolute masks \((11,95)\), keep this particular genuine exterior order: for r1 the early-\(r\) subfiber is \(2772\) words / \(5013\) points, the late-\(r\) subfiber \(702/-216\), and together \(3474/4797\). Changing 95 to 159 makes the actual \(X,Y\) exchange and gives the same control for r3. This defeats separate positivity of that late-\(r\) subfiber, not the full theorem. The whole original route stays structured finite; no grade or live membership changes.
