@@ -1759,6 +1759,41 @@ To reproduce both short-word tables, enumerate the weak roof holes from immediat
 Summing the strict lower signs on genuine \(w\) with their actual multiplicities proves \(3N(YT)>Z\). The former 74-input **lower-sign column** is replaced by the \(0/1/\ge2\) true grouping and the displayed fixed small arithmetic kernel. The upper column was already replaced separately. The conditional \(YT\) proof now uses this smaller structured-finite kernel, **not an entirely paper proof**; neither a wider balance selection nor any original-grade or catalogue change follows.
 
 
+### A wider upper \(uv\) endpoint: ordinary successors may bypass \(T\)
+
+Take the same true 39 head and three true releases with arbitrary internal order, with complete \(D(x)=\{a,v\}\cup D_J(x)\) and \(D(T)=\{a,b,v\}\cup J\). Keep the condition that \(T\) is the only exterior \(b\)-successor missing \(u\). Assume every name except possibly \(T\) has incomparability degree at most nine; the degree of \(T\) is unrestricted. An ordinary true \(v\)-successor may miss any release and may be incomparable with \(T\). Then
+\[
+ \Pr(u\prec v)\le \frac{24}{37}.
+\]
+This holds separately on each nonempty genuine \(T\)-hole group described below, and is stronger than \(76/117\), but is an **upper endpoint only**. It does not extend the earlier lower endpoint, \(YT\) upper selector, or paper balance of a fixed pair to this wider class.
+
+**Exact real weights.** The six head incomparables and three releases saturate \(b\), so every ordinary name waits for \(b\) and, by the exception hypothesis, \(u\). Fix a true named remainder \(\sigma\) deleting \(b,v,J,T\); its first two names are \(a,u\). Fix a genuine \(J\) order and a real hole of \(T\), with \(n\) old names before that hole. Let \(B\) count the old names before the earlier of \(Y\) and the first ordinary point (just \(Y\) in its absence), so \(2\le B\le5\), and set \(B_0=\min(n,B)\). The old holes of \(v,J\) form a weakly increasing four-tuple \(1\le x_1\le x_2\le x_3\le x_4\le n\), with the order at a tie \(v\), then the fixed \(J\) order, then \(T\). Any genuine ordinary successor of an individual name supplies its own actual upper cutoff \(h_i\); keep the four separate requirements \(x_i\le h_i\). There is no hidden ordinary lower constraint because each displayed complete predecessor set has only head or release labels.
+
+Let \(K=\#\{i:x_i\le B_0\}\). The rebuilt \(b\)-window has exactly \(w=B_0+1+K\) available real slots, the basic holes plus one split per actual mark before the relevant cutoff. The event \(E=\{u\prec v\}\) is exactly \(x_1\ge2\). In particular the first hole, even if shared, is before the retained \(u\).
+
+**Individual caps do not raise the weighted hit probability.** Consider first a bare interval \([1,m]\) containing all real slots, with \(B_0\le m\), and its tuples weighted by \(w\). Let \(A\) mean passing all actual caps. Conditional on \(K=k\) the weight is constant, and the low segment \([1,B_0]\) and high segment \([B_0+1,m]\) are independent uniform weak multisets of cardinalities \(k\) and \(4-k\). For fixed \(k\) with \(E\) possible, conditioning on \(E\) moves the low segment weakly right: convert its weak tuple to a strict subset by consecutive offsets; when the subset contains its lowest site, replace that site by a uniformly chosen unused site. The resulting subset is uniform among subsets missing the lowest site, with every sorted coordinate nondecreased. Thus within this layer \(E\) cannot increase acceptance.
+
+Across \(k\), the \(E\)-probability decreases (requiring each low draw to miss 1), whereas the \(A\)-probability increases. For the latter use independent Pólya samples in the two segments, starting with one ball per site. At each length the multiplicity vector is uniform: the probability of a fixed sequence is proportional to the product of its color factorials, canceled when summing the permutations of that vector. Increase \(k\) by one by adding the next low draw and deleting the last high draw; every sorted coordinate moves weakly left. Empty or forced layers need no comparison. The two conditional probabilities therefore have nonpositive covariance under the **original \(K\)-weights**, while the within-layer accept/hit joint probability is at most the product. Hence \(\Pr_w(E\mid A)\le\Pr_w(E)\). No caps are averaged or identified.
+
+**Bound the bare interval without a degree cap on \(T\).** Each of \(v,J\) already misses \(b,u,R,S,X,Y\), and has no ordinary predecessor, so can miss at most three ordinary names. In \(\sigma\), before the fourth ordinary name there are at most six retained head names and three ordinary names; if there is no fourth, the whole word has at most nine names. Thus all four real upper cutoffs are at most 9. We can take \(m=\min(n,9)\), without changing \(B_0\) or \(w\) when \(n>9\). For \(m=1\) the event is empty. For \(m\ge2\), the bare hit fraction is \((m-1)/(m+3)\), and the unconditional and hit-conditioned means of \(K\) are \(4B_0/m\) and \(4(B_0-1)/(m-1)\), by uniform multiset counting. The bare weighted probability is
+\[
+ \frac{m-1}{m+3}\,
+ \frac{B_0+1+4(B_0-1)/(m-1)}
+      {B_0+1+4B_0/m}.
+\]
+For \(m\le8\) the second factor is at most 1 and the result at most \(7/11\). For \(m=9\) it simplifies to \((9B_0+3)/(13B_0+9)\le24/37\) since \(B_0\le5\). Sum the genuine hole, \(J\)-order and remainder groups with their complete original \(b\)-multiplicities, not equal conditional weights.
+
+**True checks.** On this same head the width-four examples give:
+
+| Full absolute tail | \(\nu(T)\) | \((Z,N(uv))\) |
+|---|---:|---:|
+| \((9,265,777,1803,15)\) | 6 | \((90265,44500)\) |
+| \((9,265,777,1803,247,4343,12535,30719)\) | 9 | \((80508,48789)\) |
+| same, with 63487 appended | 10 | \((102068,62649)\) |
+
+In the first row, 15 bypasses \(T\) and misses all three releases. \(T\) itself has six predecessors and no successor; the degree 8 there belongs to the ordinary point 15. For the second row, the genuine zero-based remainder \((0,2,4,5,6,7,12,13,14,15)\) with \(T\) in its last hole gives \((4070,2640)\), exactly \(24/37\) on that hole, not on the whole law. The third row adds \((21560,13860)\); continuing with a genuine chain in which each added point waits for every earlier name except \(T\) adds one such late \(T\)-hole per point. Its fraction is \(9/14\), and the degrees of the other old names do not increase. No original-key grade or catalogue count changes.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
