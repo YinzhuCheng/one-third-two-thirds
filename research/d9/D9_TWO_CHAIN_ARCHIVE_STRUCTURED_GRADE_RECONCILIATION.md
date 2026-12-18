@@ -190,6 +190,64 @@ The true width-four D9 tail \((45,319,831,1855)\) has an actual negative sublayo
 **Independent W4 source closeout.** The [positive formal F intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L136-L138) and hash-checked 085/V315 originals independently give the published \(114/130\) V315 Q8 typed net roster (SHA-256 \(\texttt{d5ae4fd114523bf797ecb115fba774343144d50ece61606876ba541b33f07c5b}\)). Positions 22 and 23 are exactly the two singleton groups: ord277/cid86/r1 (binding 33, original group SHA-256 \(\texttt{2ef8662b27f3b34cf665bafd219ee8af8d68b0b2fecc894dadc9bd0e96686781}\)), and ord281/cid87/r1 (binding 35, \(\texttt{d1263b91027b40df5b60b41c730cfa0990fb381740836cb84500d1e2296899f4}\)). Both bindings are held255, original-positive. Later W4 paper admissions were checked by complete source keys or genuine scope against pre-transfer ledger blob \(\texttt{cbe150b0cbbcf9b0c9588f3cc4633d4ace9c9403}\). The same-literal Q8 transfers only cover distinct three-unit records, the later near-neighbors of the same \(R=5\) head are \(r3\) references \(\texttt{01234756}\), and ord280 is \(r4\), \(\texttt{01234567}\). They are neither of these two original \(r1\) keys. This is an exact replay of the two original singleton groups, not a claim that the old full-bucket alias encoding was recovered.
 
 
+
+### Width five: a second whole structured-finite route for ord281 only
+
+Keep the original \(M=11\) head and \(J_1=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(TR)+\delta(ST)\), not ord280's price. The key is 085 \(\texttt{two_chain}\), phase 0/mode 0, \(\texttt{records[86].rows[0]}\), sole reference \(\texttt{01234576}\), typed SHA-256 \(\texttt{ed861f5b326f20ffad9d7868aa7644573c8aecf14209dd0e2a3b116fd9de76ff}\) and original colex \(\texttt{[[3,1],[6,1],[9,1],[15,1],[16,1]]}\). In the empty exterior \(Z=438\) and \(J_1=546\).
+
+**Same-word chainification and the four original gates.** Fix an actual complete exterior word \(E\) outside the true head ideal \(Q\). Add only the relations ordering those exterior names as \(E\). The new linear extensions are exactly the original extensions with exterior projection \(E\), so the name, price and multiplicity of each completion are unchanged. No degree of incomparability increases and the head-prefix deadlines are unchanged: any new path from a head point to an exterior point first uses an original edge to some exterior point no later in \(E\). If \(F\) is the first exterior point, the width after chainification is
+\[
+ \max\{\operatorname{width}(Q),\,1+\operatorname{width}(Q\setminus D_P(F))\}.
+\]
+Indeed an antichain has at most one exterior point; its head choices are contained in the head points incomparable with \(F\). Taking \(F\) with a maximum antichain of those head points realizes the bound. This is not a claim that the full canonical name ordering is unchanged; the following reuse needs only the frozen physical head, true gate and actual insertion windows.
+
+The only head four-antichains are \(\{v,c,R,S\}\) and \(\{c,R,S,T\}\). First \(c,R,S\), or first \(T\) (which also waits for \(v\)), hits both. On these four mutually exclusive priority gates the chainified poset has width at most four, so the original \(J_1\) slot proofs in the width-four section apply to that *same* fiber. Support \(207\) stays in first \(S\), not first \(T\). Any remaining first point misses \(c,R,S,T\) and is in the actual \(K_c\). Its full predecessors are in \(\{a,b,u,v\}\); any support below 11, including bare 9, would be eligible and strictly preempt the displayed \(T=11\) in that original canonical \(K_c\). The only remaining supports are the true bare \(11,13,15\). All have \(h_T>0\), but their score includes the actual \(T\)-zero-slot completions. Always keep \(b<T\) and all true orders of names in a common slot.
+
+**Bare 11.** Here \(a,b,v\) are early. For late \(u\), freeze its and \(R\)'s actual slots, including their permissible same-slot order. If late \(S,T\) have \(n,m\) slots after \(u\) and \(T\) has \(j\) slots before \(R\), the possible debt, after dropping other nonnegative indicators and truncating the nonnegative \(m>n\) extension, is governed per early order by \(3j(n+1)-2m(n+1)+3m(m+1)/2\). Only \(j=1,n=6\) can require payment; the three early orders owe at most 15, paid by 108 from early \(c,T\) in the same actual \(u,R\) layout. For early \(u\), freeze \(c,R\) and let
+\[
+ B=nm+\min(n,m),\quad H=jn+\min(j,n),\quad C=\sum_{k=1}^{m}\min(k,n).
+\]
+The fixed-layout score is \(A_0+A_S n+A_Tm+A_{ST}B+3d_Tj+3d_{ST}(H+C)\). Here the four \(A\)'s are the fixed-head sums for neither, only \(S\), only \(T\), or both marked late, and \(d_T,d_{ST}\) are the last two multiplicities. In \(c,R\) order classes both early, only \(c\) early, only \(R\) early, \(c<R\) both late, \(R<c\) both late, the tuples are
+\[
+ (546,-15,204,-66;144,45),\ (192,34,16,-43;40,20),\
+ (165,17,60,-15;33,15),\ (22,-1,-10,-28;11,8),\
+ (88,32,23,-4;11,8).
+\]
+Actual slot counts are at most 5, 6 or 7 as zero, one or two of \(c,R\) are late. For a late \(R\) in hole \(g\), \(j=\min(m,g+[c\text{ late and }c<R])\); for early \(R\) the hit is in the early moment instead. The \(n\)-endpoints \(1,m,n_{\max}\), followed by the endpoints and nearest integer vertex in each \(m\)-piece, give the fixed bounds. The same-\(R\)-hole \(c\)-early reserve 396 pays at most 276 when \(R\) is in hole 2, or three debts of 51 at later \(R\) holes. Same-hole \(c,R\) orders are settled together (at least 300). The true tail \((11,283,831,1855)\) gives \((Z,N(ba),J_1)=(8436,2824,6603)\).
+
+**Bare 13.** Now \(a,u,v\) are early. Fix \(c,R,b\)'s real slots and their named order, then restore \(S,T\) in actual intervals \(I_S,I_T\) starting after \(b\) if it is late. Use the first real successor to end each interval. Put \(R_0=\#\{j\in I_T:j<R\}\); for the two-late case the three counts are
+\[
+ Z_{ST}=|I_S||I_T|+|I_S\cap I_T|,\quad
+ C_{ST}=\sum_{j\in I_T}\#\{i\in I_S:i\le j\},\quad
+ C_{TR}=\sum_{\substack{j\in I_T\\j<R}} (|I_S|+[j\in I_S]).
+\]
+The fixed early-head sums for the four early/late \(S,T\) choices and last two multiplicities give
+\[
+ A+|I_S|B_S+|I_T|B_T+3n_TR_0+Z_{ST}B_{ST}
+       +3n_{ST}(C_{TR}+C_{ST}).
+\]
+Here \(B_T,B_{ST}\) omit the late hits added separately. The basis is obtained by ordering the remaining fixed early names with their actual head relations; no early \(T\) is possible when \(b\) is late. For fixed \(R,c\) holes \(g,i\), sum all permissible named orders at \(b=p\) into \(G_p\). Since the real positive \(b\) holes are an initial segment, use \(G_0+\min_{0\le q\le\min(i,s,t)}\sum_{p=1}^{q}G_p\), with the two real \(c,R\) orders at a tie combined **before** the minimum. On \(1\le s=h_S\le5,1\le t=h_T\le5\), the resulting 20 finite lower bounds (rows \(g=0,\ldots,4\), columns \(i=0,\ldots,3\)) are
+\[
+ \begin{pmatrix}414&297&255&255\\396&507&351&351\\456&-356&300&240\\456&-83&-125&300\\456&69&28&28\end{pmatrix}.
+\]
+The true \(c\) initial segment includes holes 0 and 1. Taking only possible debts thereafter gives \(R\)-group bounds \(711,903,100,248,525\), all positive. The true tail \((13,287,959,1983,4031)\) has 297 late-\(b\) words of price \(-6\), but full \(Z=5730,J_1=2814\). This is why the true early-\(b\) class must remain in the carrier.
+
+**Bare 15.** All \(a,b,u,v\) are early. Freeze the actual \(T\) hole \(\ell\), the \(c,R\) holes \(i,j\), and all their true co-slot orders. In a positive \(T\) hole put \(I=[T<R]\). If \(S\) is early, its score is \(\tau+3m(I+1)\); if \(S\) is late, use \((\tau'+3m'I)n_s+3m'p_s\) where
+\[
+ n_s=s+[\ell\le s]+[1\le i\le s]+[1\le j\le s],\qquad
+ p_s=\min(s,\ell)+[1\le i\le s,\ c<T]+[1\le j\le s,\ R<T].
+\]
+\(m,\tau\) are fixed early multiplicity and base score; primes use the late-\(S\) row. When \(T\) is early, use \(\gamma\) for early \(S\) and \(\gamma'(s+[1\le i\le s]+[1\le j\le s])\) for late \(S\); there is no split by \(T\) in that late segment. Reproducible \((\gamma,m,\tau)\) in the late classes \(\varnothing,c,R,S,cR,Rc,cS/Sc,RS/SR,c<R\text{ all late},R<c\text{ all late}\) are respectively
+\[
+\begin{gathered}
+ (546,144,-228),(165,33,-39),(192,40,-104),(-15,45,-66),(22,11,-43),\\
+ (88,11,-10),(17,15,-15),(34,20,-43),(-1,8,-28),(32,8,-4).
+\end{gathered}
+\]
+Restore \(S\) through its real initial segment: whenever its position passes \(T\) the increment loses the same \(ST\) term, so the lower endpoint is at \(s=1\) or \(5\). For \(c\), and then \(R\), keep the compulsory holes 0,1 and only take negative parts for their optional later holes. The 30 fixed \(c\)-summed columns (six \(T\) holes by five \(R\) holes) thereby give the bounds \(1129,224,8,27,67,117\) for \(\ell=0,\ldots,5\). The zero and first holes necessarily exist, hence \(J_{1,E}\ge1353\). The true tail \((15,287,831,1855)\) gives \(Z=6858,J_1=4179\) with actual layer scores \(1772,878,421,368,740\).
+
+**Proof grade and limits.** The route covers every true W5 ord281 continuation with its original fixed price, and sums over \(E\) with original integer multiplicities. The chain argument does not allow a distinct balanced pair to be chosen in each conditional law and then averaged. The bare leaves still use the displayed fixed head moments, short endpoints and 20/30 local finite entries, so this route is **whole structured finite (F)**, not paper. It does not use the earlier 821 joint cutoff signs, but neither deletes that historical proof nor retires a shared kernel. No W5 live-grade receipt or numerical increment is asserted, and no width-five conclusion about ord277 or ord280 is imported.
+
 ## Later finer reconstruction: six real-slot boxes for the ord280 original price
 
 Keep the exact native ord280 head and its \(J=\delta(cv)+\delta(Rc)+\delta(SR)+\delta(TS)\) = \(3([cv]+[Rc]+[SR]+[TS])-4\), with the true ideal, true private chain and D9 hypotheses above. Here \(\delta(ab)=3[a\prec b]-1\) for an individual original word. **The new six-box argument treats width four.** There is no extra strict minority assumption.
