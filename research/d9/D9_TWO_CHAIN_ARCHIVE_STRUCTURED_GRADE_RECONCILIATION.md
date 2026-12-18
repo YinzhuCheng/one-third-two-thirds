@@ -1262,3 +1262,75 @@ If the first point misses \(b\), late \(b\) forces later \(c,S\) and \(T\prec b\
 ### Exact scope
 
 The true antichain \(c,R,S,T\) and the lower-ideal property force the first exterior point in W4 to wait for at least one of these four. The priority \(c,R,S,T\) is disjoint. The empty word gives \(Z=424,J=1285\). The four source gates use only the frozen unit/weighted **four** directions just stated and are independently verified with true original weights. Uniform mixing over exterior words, any extra \(b<T\) relation and any grid of varying exterior-cutoff signs are unnecessary. No W5 admission or historical shared-call retirement is claimed.
+
+## W5 ordinal 536, cid149/r1: the original H39 weighted four-price proof
+
+Frozen 085 two-chain phase 0/mode 0 records[148].rows[0], flat 535, ordinal 536; sole literal 01235467, colex [[7,1],[8,6],[10,6],[14,4]]. The physical head \((a,b,u,v,c,X,Y,T)\) has masks \((0,0,1,1,2,7,7,39)\), so \(D(X)=D(Y)=\{a,b,u\}\), \(D(T)=\{a,b,u,X\}\). In particular \(X<T\), but \(v,c,Y\) are incomparable to \(T\). The natural physical colex followed by inversion against the original reference gives
+\[
+J=\delta(Xv)+6\delta(cX)+6\delta(Yc)+4\delta(TY),\qquad\delta(ij)=3[i\prec j]-1.
+\]
+The normalized tag is ["two_chain",[0,[0,1,2,3,5],[0,0,1,1,7,2,7,23],0]]. This is neither the different original price of ord537 nor the three-unit paper receipt of ord539 on the same physical head.
+
+Use one **complete true exterior order** \(E\) throughout and its actual integer recovery weights. Write \(h_z\) for the count of exterior names before \(z\)'s first real exterior successor, or \(|E|\) if none exists. Two same-hole orders are counted only if both are permitted; \(X<T\) always. The true head ideal and \(P\setminus\uparrow a=\{b<c\}\) force exterior points above \(a\). In a nonempty \(E\), if the first \(F\) waits for \(c\), then \(h_c=0\). If \(F\) misses \(c\) but waits for \(Y\), then \(h_Y=0\). If \(F\) misses both \(c,Y\) it belongs to the full original \(K_c\); also missing \(X\) would force it to miss \(T\) and have complete mask at most 15, preempting the printed 39. Thus it waits for \(X\), and the only first supports still allowed are **39,47,167,175**. All fixed head weights below can be recovered by extending true predecessor ideals and accumulating the four original terms; exterior-varying computations are replaced by the displayed inequalities.
+
+### Two short accounts: \(Y\) early, or \(c,X\) both early
+
+If \(Y\) is early, \(c\) late hits \(Yc\) every time, and \(c\) early with \(X\) late hits \(cX\) every time; either 18-point hit exceeds the standing debt 17. If \(Y,c,X\) are all early, sum the fixed early orders with actual late suffix empty, \(T\), \(v\), \(vT\) or \(Tv\); the corresponding \((Z,J)\) are \((294,1182),(132,267),(45,252),(24,96),(24,96)\). For example one may insert \(b\) into \(a<u\) and extend the head ideal at each subsequent position. These counts are positive for every permitted true late layout, including when \(v,T\) share an exterior hole. The empty \(E\) is exactly the \(294/1182\) group.
+
+In the alternative account where \(c,X\) are early but \(Y\) may be late, fix \(v\)'s real placement when late. With \(m,q\) the genuine late \(T,Y\) windows, put \(Z(m,q)=mq+\min(m,q)\) and let \(N\) be the number of the two-label recoveries hitting \(TY\). The same early ideal count gives the two original sums
+\[
+1182+267m+336q-176Z(m,q)+480N \quad(v\text{ early}),\qquad
+252+96m+84q-18Z(m,q)+108N \quad(v\text{ late}).
+\]
+The two windows start together and \(N=\sum_{j=1}^q\min(j,m)\). For \(m\le q\), \(N\ge Z/2\). For early \(v\) and \(m\ge q\), \(m\le6\); the portion \(336q-176Z+480N\) is at least \(240q^2-656q\ge-416\) for integer \(q\ge1\) (and is zero for \(q=0\)). For late \(v\), \(m\le7\); \(q=1\) loses at most 36 in the double-late part, and for \(q\ge2\) its hit ratio is at least \(3/16\). Thus both prices are positive. These two accounts overlap and are used only on the disjoint parts explicitly indicated below.
+
+### True \(h_c=0\), and true \(h_Y=0\)
+
+\(h_Y=0\) uses the \(Y\)-early account for the entire word. In \(h_c=0\), when \(h_X=0\) use the whole \(c,X\)-early account instead. Otherwise separate the \(Y\)-early account from the actual late \(Y\) words. With \(c\) early, late \(X\) gives positive individual prices (this includes every late \(u\)), but some of those recoveries pay the \(X\)-early debt.
+
+For real early \(u,v\), the late sets \(Y;\ Y,T;\ X,Y,T\) have fixed prices \(336,\ -176+480[TY],\ 20+240[TY]\), and fixed counts \(66,40,20\). Let \(s=h_Y\ge1,t=h_T\le6\), \(W=st+\min(s,t)\) and \(N\) the true \(TY\) count on the two late windows. In each fixed \(Y,T\) layout with \(T\) late, a first-hole \(X\) can be put before \(T\), distinct from the early \(X\) words. If \(Y\) is also in the first hole and before \(T\), both \(X\) orders around \(Y\) are legal, for exactly \(t\) such layouts. After this payment and including the early \(T\) group the price is at least \(336s-156W+720N+20t\). If \(t\ge s\), this is bounded by \(360s^2-396s+120\ge84\), using \(t\le6\); if \(t<s\), \(N\ge W/2\) is stronger. The pair of \(X\) recoveries returns to a unique physical \(Y,T\) placement after deleting \(X\).
+
+For a fixed real late \(v\) position and early \(X,u\), the late \(Y\) price with \(T\) early is 84 per true layout, and with \(T\) late is \(-18+108[TY]\). The fixed \(v\) can add a genuine split at most once to either window; \(m\le7\). If only one \(Y\)-hole exists, the late \(T\) deficit is at most 36; for two or more \(Y\)-holes the hit ratio is at least \(3/16\). Early \(T\) retains a real late \(Y\) position and offsets the former by 84, so each genuine late \(v\) position leaves at least 48. Remaining late \(X\) words have not been double-spent. Thus the \(Y\)-late total gives at least \(84+48h_v\) when nonempty in this case. For the true D9 tail \((31,383,895,1919,3967,8063)\), the late-\(Y\) part has actual early-\(X\) debt \(-416\) and late-\(X\) payment \(+500\); the whole word is 4620.
+
+### First support 47 (and the same actual early-\(v\) slice of support 39)
+
+The proof below reads only that \(a,b,u,v,X\) are genuinely before the first exterior name, and the genuine \(c,Y,T\) windows. This holds at first support 47 and also in the actual early-\(v\) part of support 39. No recanonicalization after adding a relation is used. Put \(p=h_c\le3,\ q=h_Y\le5,\ L=h_T\le6\), all positive in these gates. Define
+\[
+ Z(a,b)=ab+\min(a,b),\qquad U(a,b)=\sum_{i=1}^a(b-i+1)_+.
+\]
+\(U\) counts the first named label before the second, including the prescribed orientation at a common hole. When the early subset of \(c,Y,T\) is empty, \(c,Y,T,cY,cT,YT,cYT\), respectively, the head counts/prices before late-to-late hits are \((11,-178),(40,-176),(28,55),(14,-52),(132,267),(66,336),(51,327),(294,1182)\). For \(T\) at a genuine hole \(t>0\), set \(a=p+[t\le p], b=q+[t\le q], k=\min(p,q)\); the exact original scores are
+\[
+ G_0=1182+336q+327p-52Z(p,q)+252U(q,p),
+\]
+\[
+ G_t=267+55a-176b-178Z(a,b)+198U(b,a)
+ +(480+132a)(q-t+1)_++132(k-t+1)_+ .
+\]
+The last term is one extra \(c\) position when \(T<Y\) at an actual shared hole. \(G_t\) decreases until the cutoffs and has nonpositive jumps at them: for \(p<q\) the two changes are \(46q-198p-641,\ 46p-304\); for \(q<p\) they are \(198q-152p-410,\ -55-20q\); for equality \(26(p+1)-491\). Therefore the genuine score \(G_0+\sum_{t=1}^L G_t\) is bounded by the smaller of the two algebraic endpoints 0 and 6, not counting any nonexistent word. \(G_0\ge246\); the sixth endpoint is
+\[
+2784+712p-896q-1476Z(p,q)+1836U(q,p)
+ +(480+132p)\binom{q+1}{2}+132k(q+1).
+\]
+It increases with \(p\) when \(q\le p\) (reduce to \(p=q\)); for \(p=1,2,3\le q\), the quadratics in \(q\) have lower bounds \(940,132,404\). Hence the genuine score is at least 132. A true W5 continuation \((47,39)\) has layers \((612,2952),(468,972),(468,-36)\) on the increasing \(E\). No claim of positive pointwise \(T\) layers is used.
+
+### First support 39, each actual late \(v\) position
+
+The first point already forces \(a,b,u,X\) early. Keeping \(v\) fixed at one real late position, the three genuine \(c,Y,T\) windows still start together, have lengths \(1\le p\le4,\ 1\le q\le6,\ 1\le L\le7\), and can each be split once by \(v\). For early \(T\) the fixed late subsets of \(\{c,Y\}\) (empty, \(c\), \(Y\), both) have count/price \((45,252),(9,72),(12,84),(3,-6)\), with added \(54[Yc]\) when both late. For late \(T\) these are \((24,96),(6,24),(9,-18),(3,-42)\), with added \(108[TY]\) in the \(Y\) case, and \(54[Yc]+36[TY]\) in the last. Using \(a,b,k\) as in the preceding gate, the exact sums are
+\[
+G_0=252+84q+72p-6Z(p,q)+54U(q,p),
+\]
+\[
+G_t=96+24a-18b-42Z(a,b)+54U(b,a)
+ +(108+36a)(q-t+1)_+ +36(k-t+1)_+ .
+\]
+The last 36 counts the extra same-hole restoration once only. Away from the split jumps \(G_t\) is nonincreasing. The two positive decreases at those jumps are \(174+54p-6q,\ 90-6p\) if \(p<q\), \(132+48p-54q,\ 24+12q\) if \(q<p\), or the one decrease \(156+6p\) if \(p=q\). Use integer concavity of the partial sums to bound the actual endpoint by the smaller of endpoints 1 and 7. At the first, if \(p\le q\) the price is \(42p^2+318p+324+(q-p)(168-12p)\ge684\); if \(q\le p\) it is \(42q^2+318q+324+(p-q)(108+96q)\ge684\). At 7 for \(p\le q\) the price is \(924+186p+270p^2-(6+330p)q+(54+18p)q^2\); after subtracting 684 and completing the square, the positive remainder numerator is
+\[
+51804+p\{19440(p-1)^2+1692p+34056\}.
+\]
+For \(q\le p\) the endpoint is \(924+180q+6q^2(3q-1)+(p-q)(264+174q+18q^2)>684\). Thus every fixed actual late \(v\) slice gives at least 684, and the actual early \(v\) slice is covered by the preceding five-early-name proof. On the true W5/D9 tail \((39,319,831,1855,3903,8063)\), \(Z=4926,J=3588\); late \(v\) alone gives 1620, notwithstanding its actual last \(T\) layer \(-390\).
+
+### First support 167 or 175: \(T\) early
+
+Here \(a,b,u,X,T\) are forced early. In the actual \(c\)-early words use the separate \(c,X\)-early account. For late \(c\) with early \(v\), put \(p=h_c,q=h_Y\le5\). Per real late \(c\) position, early \(Y\) gives 327 (51 head orders); late \(Y\) gives \(252U(q,p)-52Z(q,p)\) over all actual positions. Because \(Z(q,p)\le6p\), the net is at least \(15p\). For each fixed late \(v\), with \(p'=h_c+[k\le h_c]\), \(q'=h_Y+[k\le h_Y]\le6\) after the actual split at its hole \(k\), the corresponding prices are \(72p'\) and \(54U(q',p')-6Z(q',p')\). Since \(Z(q',p')\le7p'\), this leaves at least \(30p'\). Each supply is disjoint in the actual \(c,v,Y\) placements. For true tail \((175,447,959,1983,4031)\), complete \((Z,J)=(759,3129)\) but the 84-word late \(c,Y\) corner gives \(-60\); the true 167 version \((936,4107)\) has the genuinely late-\(v\) part of that corner \(42/78\).
+
+All cases use the same four frozen weights; add the real completion counts over \(E\). The gates and exact original source were independently confirmed. The variable cutoff sign verification is not needed for this W5 key; fixed head counts and explicit bounds are still part of its proof. The 24 historical V315 flags remain source evidence, not a count of shared computations retired.
