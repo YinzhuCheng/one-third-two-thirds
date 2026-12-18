@@ -2,7 +2,7 @@
 
 这条线查作者的 B.6 原终端，不限制宽度或不可比度。它与 B.6 的 D9 限定版、D9 分宽原目录不是同一个验收口径。
 
-- [现役证明正文](../../../d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md) · [原行和承重证据索引](../../../d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L93) · [最近一次冻结的整体验收和等级构成](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db065fb892347bbdfb4ac3c647d38f4626402a93/research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md#L6357-L6361)。
+- [现役证明正文](../../../d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md) · [原行和承重证据索引](../../../d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#early-prefixes-b6-evidence) · [最近一次冻结的整体验收和等级构成](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db065fb892347bbdfb4ac3c647d38f4626402a93/research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md#L6357-L6361)。
 - [本次搬迁对应的冻结九行论证（§81）](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cc29e4c9d0eab852816407de0283ba6eadb63f82/research/d9/EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md#L5165-L5229)；[旧路径的原核验器完整字节及行锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/285637c764f25b8547009a336cd164878315d14d/research/d9/B6_NINE_FOLDED_HEAD_VERIFY_2026-12-17.mjs#L1-L72) 保持不变。
 
 ## 独立核验器
