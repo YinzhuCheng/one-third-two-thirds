@@ -1907,6 +1907,18 @@ The **two** low \(S\)-probabilities can independently be excluded. If \(h_S\le1\
 
 The general survivor is **one low and one high**. A useful exact subcase: let \(C=\sum_E J_0(E)\), and \(E_p\) be the additional \(S\)-before-\(q\) mass in words beginning with \(p\) (sum true \(S\) holes from 1 through \(\min(h_S,r_q-1)\)), with \(E_q\) symmetric. Then \(N(S<p)=C+E_q,\ N(S<q)=C+E_p\), and \(S<p\) low with \(S<q\) high implies \(E_p-2E_q>C\). If \(q\) has at most two true incomparable partners **in \(U\)**, at most two names may be passed by \(S\) before the true minimum \(q\) in such words. Thus \(E_p\le2\sum_{\mathrm{first}\ p}J_1\le C\), excluding this direction. If both minima satisfy this budget, both directions are excluded even with cross edges. The unrestricted asymmetric case is not closed. These are separate mechanism statements, with no native-grade transfer.
 
+#### NEON-D9-1218-S: a real obstruction to the mixed two-name menu
+
+Already in the same true seven-head domain, the two-name menu \((S,p),(S,q)\) **fails**. Take the full strict-predecessor masks
+\[
+ (0,0,1,1,3,7,7,47,175,431,943,1967,4095,63)
+\]
+in physical order \((a,b,u,v,y,R,S,q,q_1,q_2,q_3,q_4,w,p)\). The head is an ideal and all exterior labels wait for \(R\). The true missed set \(U\) is \(q<q_1<q_2<q_3<q_4\) plus the incomparable isolated \(p\); the only point outside the head and \(U\) is \(w>S,q_4\) with \(w\parallel p\). This is actual width four, D9, and has seven exterior words.
+
+Counting full extensions gives \(Z=4430\), \(N(S\prec q)=1465<Z/3\), \(N(S\prec p)=3268>2Z/3\). The named head counts are \(N(y\prec S)=2963,\ N(v\prec R)=3100,\ N(y\prec R)=1454,\ N(S\prec R)=714\); all eleven incomparable head pairs miss the interval. In increasing physical index order the other seven numerators, for \(ab,bu,bv,uv,uy,vy,vS\), are \(3093,3028,3478,2959,3907,3451,3956\). The paired-carrier quantities in P are \(C=1428,E_p=37,E_q=1840\), with \(E_q-2E_p-C=338>0\); the low minimum \(q\) and high minimum \(p\) are **not** forced into the budget that would exclude this direction (the tested high minimum \(p\) has five true incomparable partners in \(U\)). The same complete law has a balanced pair \((y,q)\) of numerator \(2385\) (and also \((S,q_1),(S,q_2),(q_3,p),(q_4,p)\)). Only the designated menu is refuted, not the existence of a balanced pair.
+
+The true model and original counts were independently checked. The two narrower finite positivity proposals in the NEON S return are not certified here. This control does not withdraw the 3960-sign double-high route or the existing J/N inputs and has no native grade effect.
+
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
 At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
