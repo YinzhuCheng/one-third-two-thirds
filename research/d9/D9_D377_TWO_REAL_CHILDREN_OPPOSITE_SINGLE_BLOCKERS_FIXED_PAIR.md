@@ -1281,7 +1281,7 @@ Use the true bounds \(0\le j<h_u\le h_R,h_S\le5\), \(h_R\le h_X\le5\), \(h_S\le 
 | 37 | \(0,1,2,3\) | \(371,146,46,10\) | \(372,1416,4014,9552\) | \(360,1290,3564,8358\) |
 | 39 | \(0,1,2,3,4\) | \(511,211,71,17,2\) | \(273,1037,2915,6878,14412\) | \(261,911,2465,5684,11718\) |
 
-This is **1385** relaxed four-mark cutoff inputs. The **539679** visits to actual order/hole patterns across that test include repetitions across cutoffs and are not a number of distinct posets or original obligations. For each affected exterior order the first inverse's misses already pay the deleted set and the second supplies strict slack. Recombine with the original restoration counts.
+This is **1385** relaxed four-mark cutoff inputs for the broad side-door assertion. The supply argument below replaces this dependency only when \(T\) is truly naked D11 and the other \(v\)-successors meet the stated release gate with at most two exceptions. The **539679** visits to actual order/hole patterns across that test include repetitions across cutoffs and are not a number of distinct posets or original obligations. For each affected exterior order the first inverse's misses already pay the deleted set and the second supplies strict slack. Recombine with the original restoration counts.
 
 **A genuine 48-word deleted set.** On head 39 append absolute masks \((53,11)\) and take \(T\) to be the second of those named exterior points. The full original \((Z,N(ba),N(bu),N(bv))=(2665,448,1008,1687)\) becomes \((2617,432,960,1655)\) upon adding \(u<T\). All 48 deletions come from \(T<u\). The three legal \(b\)-slots among \(a,v\) each give 16 actual suffixes: after \(T,u\) the only constraints are \(R<X,\ S<Y\) and the 53-point waiting for \(R,S\). Starting with \(R\), the second label \(X\) or \(S\) contributes two or six suffixes; starting with \(S\) gives eight. All deleted words hit \(bu\), 16 hit \(ba\), and 32 hit \(bv\). In the actual exterior order \((T,53)\) the two inverse deficits are \(L_1=546,L_2=480\), with \(D=48\).
 
@@ -1298,7 +1298,7 @@ Keep the true 37 or 39 head and all physical side-door assumptions just above, i
 \[
   \Delta=Z+3\bigl(N(b\prec u)-N(b\prec v)\bigr)>0 .
 \]
-Only the strict gate supplies the selector here. Every true successor of \(v\) in it is above \(b\) (there is no such successor in the head). Swapping \(v,b\) when \(v\prec b\) is legal: \(b\) is minimal, and \(v\) cannot cross any successor. Thus \(N(bv)\ge Z/2\). If \(3N(bu)\ge Z\), select \((b,u)\) using the already proved strict upper bound; otherwise \(\Delta>0\) gives \(3N(bv)<2Z\), so select \((b,v)\). The comparison of the upper bounds is paper; the existing 1385-input \(bu\) upper-bound certificate still bears the combined selector. This argument for one exception proves only \(\Delta>0\). The separate lower-bound proof immediately below completes the selector for one exception as well.
+Only the strict gate supplies the selector here. Every true successor of \(v\) in it is above \(b\) (there is no such successor in the head). Swapping \(v,b\) when \(v\prec b\) is legal: \(b\) is minimal, and \(v\) cannot cross any successor. Thus \(N(bv)\ge Z/2\). If \(3N(bu)\ge Z\), select \((b,u)\) using the already proved strict upper bound; otherwise \(\Delta>0\) gives \(3N(bv)<2Z\), so select \((b,v)\). The comparison of the upper bounds is paper. The combined selector can now use the paper \(bu\) upper bound below instead of the broader 1385-input certificate. This argument for one exception proves only \(\Delta>0\). The separate lower-bound proof immediately below completes the selector for one exception as well.
 
 **True restore positions.** Delete \(b,v,T\) and fix a real named remainder. Number its holes by the number of remaining names before them. Let \(p\) be the one-based rank of \(u\), \(e,f,g\) the holes before the first remaining true successor of \(b,T,v\), respectively, or the last hole if absent. The word begins with \(a\); every remaining \(b\)-successor also waits for \(u\), giving \(e\ge p\). Place \(T\) at \(q=1,\ldots,f\), \(b\) in \(0,\ldots,r=\min(e,q)\), and \(v\) in \(1,\ldots,l=\min(g,q)\). Write \(d=\min(r,l)\). The two orders when \(b,v\) share a hole are both before \(T\) when it is there too. The exact counts at fixed \(q\) are
 \[
@@ -1327,7 +1327,7 @@ In each negative remainder the first five names miss \(b\) and \(E\) is at posit
 
 ### The strict \(bv\) lower bound with one or two real exceptions
 
-Retain the same original 37/39 head, D9, unique true \(b\)-successor \(T\) with complete \(D(T)=\{a,b,v\}\) missing \(u\), and the same \(v/R/S\) entrance. Every other true exterior successor of \(v\) waits for \(T\), except for the designated one or two actual names \(L_i\), each incomparable with \(T\) and not above \(b\). There is no prescribed relation among two exceptions. Then \(3N(bv)>Z\), without a \(b\)-minority hypothesis or use of the two upper-bound proofs. In the one-exception case this completes the fixed \((b,u),(b,v)\) selection when combined with the preceding \(\Delta>0\) and the **still active** 1385-input \(bu\) upper bound. The selector as a whole therefore remains structured finite. The two-exception result proves only this \(bv\) lower bound, not a sign for \(\Delta\) or a complete selector.
+Retain the same original 37/39 head, D9, unique true \(b\)-successor \(T\) with complete \(D(T)=\{a,b,v\}\) missing \(u\), and the same \(v/R/S\) entrance. Every other true exterior successor of \(v\) waits for \(T\), except for the designated one or two actual names \(L_i\), each incomparable with \(T\) and not above \(b\). There is no prescribed relation among two exceptions. Then \(3N(bv)>Z\), without a \(b\)-minority hypothesis or use of the two upper-bound proofs. In the one-exception case this completes the fixed \((b,u),(b,v)\) selection when combined with the preceding \(\Delta>0\) and the paper \(bu\) upper bound below. Neither that selector nor the strict-gate selector needs the old 1385-input certificate. The two-exception result proves only this \(bv\) lower bound, not a sign for \(\Delta\) or a complete selector.
 
 **One exception: two invertible maps and a missed word.** Each strict successor of \(L\) is also a \(v\)-successor; it cannot be \(T\), whose complete predecessor set omits \(L\), and every other such successor waits for \(T\), hence for \(b\).
 - In \(v\prec b\prec L\) exchange \(v,b\) in their actual places. The true \(a\)-predecessor remains before \(v\), and nothing before \(b\)'s old position is a successor of \(v\).
@@ -1357,6 +1357,42 @@ Let \(S_f(g)=\sum_{q=1}^fJ(q,\min(g,q))\). For \(g\ge2\) each changing candidate
 | Two actual early exceptions | 6 | 30 | 90 | 210 | 420 | 754 | 1249 | 1943 |
 
 Summing over the frozen late positions, real orders and named remainders uses the original multiplicity of every restore, without an injection credit reused across groups. On the genuine 39-head tail \((11,9,521)\), the full original \((Z,N(ba),N(bu),N(bv))=(14112,2268,5832,6696)\), so \(3N(bv)-Z=5976\); the model is width four of degree eight. Without the physical head and successor conditions the assertion does not follow from D9 and two exclusive upper points alone. For the complete zero-based masks \((0,0,1,5,13,1,33,97,225,481)\), take \(b=1,v=2\). The two exclusive successors of \(v\) are names 3 and 4. This is a true width-three degree-nine poset with \(N(bv)/Z=182/560<1/3\), outside the original head. It is a stop line for the chosen comparison, not a counterexample to balance. Neither lower-bound result changes the two native \(SR+XY\) paper receipts.
+
+### Paper upper \(bu\) bound for naked D11 with up to two release exceptions
+
+Keep the full true 37/39 heads and side-door entrance above: all exterior points wait for \(v,R\) or \(S\); the only \(b\)-successor missing \(u\) is a genuinely naked \(T\), whose complete predecessor set is \(\{a,b,v\}\). All other genuine \(v\)-successors wait for \(T\), except possibly one or two actual points incomparable with \(T\) and missing \(b\). The exceptions may or may not wait for \(u\). We prove \(2Z-3N(bu)>0\), independently of the sign of \(\Delta\).
+
+**The true hole sum and two paying later holes.** Fix one true named remainder after deleting \(a,b,u,v,T\). Let \(h,t,w,e\) be the numbers of retained names before the first respective actual successors of \(u,T,v,b\), or the remainder length if absent. Any remaining successor of \(T\) or \(b\) also waits for \(u\), so \(t,e\ge h\). Put \(T\) into hole \(i=0,\ldots,t\) of this remainder and \(v\) into \(j=0,\ldots,\min(i,w)\), with \(v\prec T\) at the same hole. Restore \(a\) before these names (all remaining points truly wait for it). The numbers of holes for \(u,b\) after \(a\) in the resulting word are
+\[
+ p=h+1+[j\le h]+[i\le h],\qquad q=\min(i+2,e+1+[j\le e]).
+\]
+There is also one \(b\)-hole before \(a\), and both \(b,u\) orders at a shared hole count. Thus \(Z_{ij}=p(q+1)+\min(p,q)\), \(N_{ij}(bu)=p+\sum_{\ell=1}^{p}\min(\ell,q)\). In original counts the upper price is
+\[
+ S(p,q)=
+ \begin{cases}
+ p(4q-3p-1)/2,&p\le q,\\
+ q(3q+1)/2-p(q+1),&p\ge q .
+ \end{cases}
+\]
+For \(i=0,\ldots,h\), \(p=h+3,\ q=i+2\). The unweighted price sum is \(-(h+1)(h+2)\), by the sums of the linear and quadratic terms in \(q\). The individual terms start negative and can cross to positive at most once (the successive differences increase), so every unweighted prefix sum is nonpositive. The actual \(v\)-multiplicity \(\min(i,w)+1\) is nondecreasing. Summation by parts gives the lower bound \(-M(h+1)(h+2)\) for this initial segment, with \(M=\min(h,w)+1\). At each true later hole \(i>h\) there are \(M\) choices \(j\le h\); they have \(p=h+2,\ q\ge p\) and price at least \((h+1)(h+2)/2\) each. The other choices \(j>h\) also have \(q\ge p\). Thus if \(t\ge h+2\), this one remainder already pays its entire initial debt using two later holes.
+
+**Supply from \(R,S\) on the same named remainder.** Also delete \(R,S\) and fix all remaining names in their true order. Denote the first true \(T\)-successor by \(W_0\). If there is no \(W_0\), the four actual names \(R,S,X,Y\), all above \(u\), ensure \(t\ge h+2\). If a nonexceptional exterior point is ahead of \(W_0\), it cannot wait for \(v\) (it would wait for \(T\)), so it waits for a root \(R\) or \(S\). If \(X\) or \(Y\) appears first, it similarly waits for its own root. In either case two actual \(u\)-successors precede \(W_0\), again giving \(t\ge h+2\) as soon as those roofs are in their legal positions. Thus the only remaining remainders have precisely \(k\in\{0,1,2\}\) exceptions before \(W_0\), and no \(X,Y\) there. If any of these exceptions waits for \(u\), any one early root already gives \(t\ge h+2\); with both roots late the displayed \(S(p,q)\) gives 3 for \(k=1\), and 12 or 3 for \(k=2\) according to which waits for \(u\) first.
+
+If all \(k\) early exceptions miss \(u\), they are truly incomparable with \(R,S\), giving all \(k+1\) named early intervals for each root. Evaluating the same formula on those real holes gives:
+
+| \(k\) | Both roots late: one named restore | One root early: each actual early interval in order | Sum over the early intervals | Both roots before the exceptions: each named order |
+|---:|---:|---|---:|---:|
+| 0 | −2 | \(7\) | 7 | 28 |
+| 1 | −6 | \(22,3\) | 25 | 57 |
+| 2 | −12 | \(43,18,2\) | 63 | 94 |
+
+For example the both-late signed sums arise from \((Z,N(bu))=(11,8),(33,24),(69,50)\). In the \(k=1\) case the two true \(T\)-positions give \((14,11),(19,13)\); for \(k=2\) the three actual prices are \(-8,-5,+1\). The rows are fixed local identities of the five-name hole formula, not cutoff scans.
+
+Let \(A,D\) be the respective actual late root-hole counts in the common remainder; both occur before their respective actual successors. The double-late restore has \(AD+\min(A,D)\) ways, including two named orders when the two roots share a hole. Each root is already incomparable with the four deleted names \(b,v,T\) and the other root. Of its at most five incomparable remaining names before the first true successor, \(k\) are the actual early exceptions. Hence \(A,D\le5-k\) and \(AD+\min(A,D)\le (6-k)(A+D)/2\). The debts are bounded by \(6,15,24\) times \(A+D\), respectively, while the disjoint single-early restores in the same group give exactly \(7,25,63\) times \(A+D\). Double-early restores are nonnegative by the two-later-hole bound and have a strict reserve. Strictness of the complete law also follows by choosing one true remainder with all \(R,S,X,Y\) before ordinary points: \(h=0,\ t\ge4\), so the two later holes pay the debt and there are additional positive holes. There is no averaging by exterior word independently of its original restore count.
+
+**Checks and precise retirement scope.** The 39 head with respective true tails \((11,271)\), \((11,9,783)\), \((11,9,521,1807)\) gives \((Z,N(bu),2Z-3N(bu))=(1697,780,1054),(8365,3780,5390),(27181,12066,18164)\), all actual width four with maximum degrees 6, 7, 8. The last has two true exceptions, and 521 genuinely waits for the first exception 9. The true local debt \(-12\) is paid by real groups, not deleted.
+
+On the strict release gate and the one-exception release gate, combine this paper upper bound with the preceding paper \(\Delta\) and \(bv\) lower bounds to obtain the **paper fixed two-pair selector**. With two exceptions these arguments prove only \(2Z-3N(bu)>0\) and \(3N(bv)>Z\), not \(\Delta>0\) or a whole selector. The 1385 cutoff checks and 539679 visits are no longer premises for these release-gated consequences. They remain evidence for the **broader** earlier side-door theorem, which allows \(T\) with exterior predecessors and does not impose this true release condition on the other \(v\)-successors. No source key or original \(SR+XY\) paper receipt changes.
 
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
