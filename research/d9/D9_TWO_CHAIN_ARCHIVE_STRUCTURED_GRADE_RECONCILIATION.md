@@ -454,3 +454,37 @@ To restore a fixed positive \(v\) slot \(4+q\), put \(X=x+[q\le x]\), \(Y=y+[q\l
 The payment is within the same actual gap, not across gap totals or fictitiously equal-weight early orders. In the genuine width-four D9 tail \((79,351,863,1887,4095)\) the three rows at late \(T\) gap 2 have \((Z,J)=(157,2),(149,64),(137,-20)\); the second, not the first, pays for the negative third. On the genuine width-four D9 tail \((79,383,895,1919)\) the original \(J=1103\). Add the true terminal point of absolute mask \(3967\), which waits for all the earlier points except \(T\). Only \(T\) reaches degree ten. The new last gap has 239 words and original hits \((81,107,142,0)\), so the increase is exactly \(34\), giving \(1137\). With the next such point \(8063\) the value is \(1171\). These are checks of the original count, not extra sign tables.
 
 Only the old **60 interval signs for this original ord280 first-\(S\) route** are replaced by the genuine-gap bounds; the fixed short head moments still carry the proof. Do not debit the common-\(D\) first-\(S\) route again, or infer the other original-price gates, whole-key grade, or a change to either live width catalogue.
+
+### The original ord280 price at the true first \(R\) gate
+
+Use the original \(M=9\) head, the frozen \(\texttt{01234567}\) and \(J=3[cv]+3[Rc]+3[SR]+3[TS]-4\). The first real exterior point waits for \(R\) but misses \(c\). It therefore waits for \(a,u,R\), and its full physical mask is one of \(37,39,45,47,103,111,173,175,239\), allowing the actual first point to wait for \(S\) or \(T\) as well. This is not the common-\(D\) proof of the same geometric gate. Fix one complete genuine exterior word \(E\). Write \(C=h_c,\ B=h_b,\ s=h_S,\ q=h_v,\ t=h_T\); in the D9 domain \(1\le C\le3,\ B\le\min(C,s),\ s\le5,\ q\le t\le4\). The signed sums below retain the actual multiplicity of each named completion.
+
+For a fixed real arrangement of late \(b,c,S\), the first column below counts \(J\) with \(T\) early (hence \(v\) early). If \(v\) is early and \(T\) late, its row contributes \(Ln+3mp\), where \(n\) is the number of genuine late \(T\) positions and \(p\) those before \(S\). For late \(v,T\), the last column gives the base score and the coefficient multiplying each new hit among \(cv,TS\) when its endpoint is late. Thus that column's increment for a hit is three times the listed multiplicity. Enumerate the fixed early head by putting the early names into the chain \(a<u<R\), respecting their full predecessors and leaving the named late order fixed:
+\[
+\begin{array}{c|r|rr|rr}
+\text{late }b,c,S&J(T\text{ early})&L&m&\text{base}&\text{multiplicity}\\ \hline
+\varnothing&469&0&144&43&26\\
+c&178&9&33&2&7\\
+S&132&-66&45&2&10\\
+cS,\ Sc&72&-15&15&-4&4\\
+bcS,\ bSc&12&-3&3&-1&1
+\end{array}
+\]
+A late \(b\) must be followed by both \(c,S\), which explains the last row. With \(v\) early, the \(S\)-early reserve is at least \(469+178C\ge647\). If late \(S\) alone has exterior gap \(j\le t\), then \(p\ge j,\ n\le5\). Its row is bounded below by \(132-66\cdot5+135j\), so only the first gap can owe anything, at most 63. With \(c,S\) both late, the analogous lower bounds \(72-15\cdot6+45j\) and \(12-3\cdot7+9j\) are nonnegative. If \(S\) lies beyond the genuine \(T\) window then \(p=n\), and these rows are positive directly.
+
+With \(v,T\) both late, a deficit requires late \(c,S\), with \(v\) before \(c\). For fixed named \(b,c,S\) positions, write \(y\) for the size of the late \(T\) slot column and \(a,d\) for its initial counts of positions before \(c,S\), respectively. The sum in units of the last-column multiplicity over the first \(x\) available \(v\) slots before \(c\) is
+\[
+G(x)=-x(y+1)+\binom{x+1}{2}
++3\left(m(d+1)-\binom{m+1}{2}\right),\qquad m=\min(x,d).
+\]
+This allows \(v,T\) to share a slot only in the genuine order \(v\prec T\). The first differences decrease up to \(d\) and stay nonpositive afterward, so any actual prefix is charged at most \((-G(a))_+\). Restorations with \(v\) after \(c\) are positive. If \(S\) follows the whole \(T\) window, all completions hit \(TS\) and there is no debt. Otherwise, enlarging the \(T\) window to 4 adds only slots after \(S\) and can only increase this debt bound. Put \(i,j\) for the exterior gaps of \(c,S\), \(\beta=[b\text{ late}]\), \(f=[c\prec S]\); on that enlarged window the real split counts are \(y=6+\beta,\ a=i+\beta+1-f,\ d=j+\beta+f\). They distinguish both actual orders when \(c,S\) share a gap. The only nonzero negative parts are for \(S\prec c\), in the five shapes \((i,j)=(1,1),(2,1),(2,2),(3,1),(3,2)\); the unit debts are \(8,12,6,15,9\) with early \(b\), and \(9,13,4,16,7\) with late \(b\). Multiplying the former by 4 and the latter by their at most \(\min(i,j)\) real \(b\) positions gives 200 and 60. This proves
+\[
+J_E\ \ge\ 647-63-200-60\ =\ 324
+\]
+without any rank-grid sign scan on this gate.
+
+**Only \(T\) relaxed.** For \(5\le t\le9\) all late \(b,c,S\) gaps are within the \(T\) column. For early \(v\), start \(F\) at \(469+178C+9C(t+1)\). For only-\(S\)-late gap \(j\le s\) add \(132-66(t+1)+135j\). For each actual \(c,S\) ordering \((i,j,f)\) with \(1\le i\le C,1\le j\le s\), add \(72-15(t+2)+45(j+f)\) for early \(b\) and \(\min(i,j)\min(0,12-3(t+3)+9(j+1+f))\) as a lower bound for its late-\(b\) part. Compute the late-\(v\) debt \(L_{\mathrm{late}}\) using the same positive parts \((-G(a))_+\) with \(y=t+2+\beta\) and the same multipliers. If \(q=0\), use just \(F\); if \(q\ge1\), use \(F-L_{\mathrm{late}}+43t\) because there is a disjoint genuine group with early \(c,S\) and \(v\) in its first late gap. The two bounds are concave in \(t\), so the fixed endpoint arithmetic at \(t=5,9\) suffices. At \(C=1,2,3\), their minima over \(s\) are respectively \((641,800),(885,967),(1129,1114)\) for \(t=5\), and \((35,288),(324,268),(535,118)\) for \(t=9\).
+
+The threshold is sharp for the original \(J\), not a claim about \(D\). Append the genuine chain of absolute masks \((47,319,831,1919,3967,8063,16255,32639,65407,130943)\). The prefix obtained by deleting the last point has \(h_T=9\) and \(J=41\). The full word has \(h_T=10\), true width four and only \(T\) over degree nine (its degree is 15); \((Z,N(ba),N(cv),N(Rc),N(SR),N(TS))=(5101,1499,1474,2957,1071,1230)\), hence \(J=-208\). Its last true gap alone adds \(-249\). The separate extended-chain control with six equal new late layers (447 words and \(J=-345\) each) has full \((Z,N(ba),D,J)=(6163,1742,5083,-100)\); it is not this 47-first chain.
+
+Only this original ord280 first-\(R\) gate stops using its historical 220 exterior interval signs. The five fixed head rows and genuine slot sums still carry the proof, and the \(T\)-only relaxation additionally uses the explicit endpoint arithmetic. Other original-price gates, the common-price proof and the current grade receipts do not move.
