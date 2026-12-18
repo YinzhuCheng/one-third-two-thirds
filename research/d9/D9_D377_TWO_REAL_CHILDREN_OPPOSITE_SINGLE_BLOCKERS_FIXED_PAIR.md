@@ -1613,6 +1613,32 @@ Pay at most eight other early-\(a,u\) debts of 30 and at most two late-\(u\) deb
 The tail \((9,265,777,1803)\) above is the same true check. Both \(uv\) endpoints now follow analytically in this exact full-D9 entrance, without separate finite sign columns for \(uv\). The other candidate or broader release domains are not signed by this argument. No grade, catalogue, or earlier \(\Delta\) theorem changes.
 
 
+### The strict successor gate gives the \(bv\) lower endpoint for one or two releases
+
+Use the true double-D5 head with last mask 37 or 39, full D9, and one or two genuine release names \(J\) with the same complete \(J,T\) predecessor conditions. Every ordinary point waits for \(a\); \(T\) is the only exterior \(b\)-successor missing \(u\); and every ordinary true \(v\)-successor waits for \(T\). This last condition is different from the earlier sufficient condition for the 37 head allowing ordinary points incomparable with \(T\). In the present domain \(3N(bv)\ge Z\) on each true named remainder after deleting \(b,v,J,T\), not just in the full law. This is the lower endpoint alone.
+
+Hold that actual remainder and a genuine internal order of \(J\), write \(q=|J|\), and place \(T\) in old hole \(k\). Every retained successor of a release waits for \(T\), so the release holes run all the way to the true last \(T\)-hole \(D\le9\) (six retained head names and at most three ordinary names missing \(v\)). The first release in hole \(\ell\le k\) permits exactly the \(v\)-holes \(1,\ldots,\ell\), retaining \(v\) before the first release in a shared hole. Its real multiplicity is 1 for \(q=1\), and \(k-\ell+1\) for \(q=2\). After restoring \(J,T\), read the actual \(b\)-cutoff \(p\), not its old hole. Its first successor already waits for \(a\) and either \(u\) or a release. And \(v\), still deleted, has spent one true \(b\)-incomparability. Consequently \(2\le p\le P_k=\min(8,k+q)\). The price counting both genuine \(b,v\) orders at an available shared hole is
+\[
+ L(p,\ell)=3\sum_{j=1}^{\ell}(1+\min(j,p))-\ell(p+1)-\min(p,\ell)
+ =\begin{cases}
+ \ell((3\ell+5)/2-p),&p\ge\ell,\\
+ 2(p+1)\ell+(p-3p^2)/2,&p\le\ell .
+ \end{cases}
+\]
+The second branch is concave in \(p\). For \(\ell\le5\), its endpoint \(p=\ell\) costs no more than \(p=2\); for \(\ell=6,7\), use \(P_k\ge7,8\) respectively, and the bound from the first branch still costs no more than the \(p=2\) endpoint. Thus \(L\ge\ell((3\ell+5)/2-P_k)\) for \(\ell\le7\). For \(\ell=8,9\) use the same concavity on \(2\le p\le8\) to get 43 and 49 respectively.
+
+The actual initial \(T\)-hole sums are bounded below by the following one-variable sums; the first seven in the first row are \(k(k+1)\), and the first six in the second row are \((5-k)\binom{k+2}{3}/4\) using the true factor \(k-\ell+1\).
+
+| \(q\) | \(k=1\) | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 2 | 6 | 12 | 20 | 30 | 42 | 56 | 99 | 148 |
+| 2 | 1 | 3 | 5 | 5 | 0 | −14 | 42 | 141 | 289 |
+
+The only negative layer is paid exactly by its preceding layers through hole 5, in the same real remainder and same internal order. Thus each actual prefix through \(D\) is nonnegative. For the 37 head, the width-five D9 tail \((9,9,779)\) gives \((Z,N(ba),N(bu),N(bv))=(13608,1512,4020,4536)\), so equality is genuinely attained. Adding 1807 gives \((25140,3012,8424,8544)\) and lower price 492; this new ordinary point truly waits for \(T,u\) and can cut off \(b,T\) together.
+
+**Even the strict gate does not recover the old two pairs for three releases.** The true 39 head with tail \((9,265,777,1803,3967,8063)\) has three chain releases; the last two ordinary points form a true chain and both wait for \(T,u,R,S,X\) but miss \(Y\). All degrees are at most nine, width is four, and every ordinary \(v\)-successor waits for \(T\). The full \((Z,N(ba),N(bu),N(bv))=(19754,2268,6540,6255)\) gives lower prices \(-134,-989\) for \(bu,bv\) respectively. In the \(Y\)-early group this tuple is \((12698,1512,4278,4239)\); between the two ordinary points and after both, the separate tuples are each \((3528,378,1131,1008)\). These are genuine integer weights: the two new groups each owe 135 in the \(bu\) price, while the \(Y\)-early group supplies 136 only once. This refutes extending the old \(bu/bv\) selection to this strict three-release domain, not four-width D9 balance; here the preceding independent \(uv\) theorem applies (\(N(uv)=9429\)). It changes neither the other release hypotheses nor an original-key grade.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
