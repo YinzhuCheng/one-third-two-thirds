@@ -1802,7 +1802,7 @@ Both named original scores remain strictly positive: \(Q=1392\) and its \(R,S\)-
 
 #### NEON-D9-1218-G: pick a real outside label when the head-only menu fails
 
-**Returned paper result for a true outside chain; checked original-law boundary for \(S\)'s second outside layer.** Keep the complete true head ideal \(H=(a,b,u,v,y,R,S)\) with masks \((0,0,1,1,3,7,7)\). Write \(O=P\setminus H\) and assume \(R<S\) is an unbalanced comparison (the points \(R,S\) themselves are truly incomparable). First let \(O\) be a true nonempty chain \(o_1<o_2<\cdots\), every outside point actually above \(R\), with D9. There is a fixed balanced comparison \((S,o_1)\) or \((S,o_2)\), chosen from the original law. No exact width is required here.
+**Returned paper result for a true outside chain; checked original-law boundary for \(S\)'s second outside layer.** Keep the complete true head ideal \(H=(a,b,u,v,y,R,S)\) with masks \((0,0,1,1,3,7,7)\). Write \(O=P\setminus H\) and assume \((R,S)\) is an unbalanced incomparable pair. First let \(O\) be a true nonempty chain \(o_1<o_2<\cdots\), every outside point actually above \(R\), with D9. There is a fixed balanced comparison \((S,o_1)\) or \((S,o_2)\), chosen from the original law. No exact width is required here.
 
 **An actual prefix identity and monotone gap weights.** Since \(R<o_1\), every original word with \(S\prec R\) also has \(S\prec o_1\). In a word where both roots occur before \(o_1\), swapping them is a genuine involution (same complete predecessors; both are before all outside successors). Thus \(\Pr(S\prec o_1)=2\Pr(S\prec R)\). This also forces \(\Pr(S\prec R)\le1/2\), and unbalance gives \(\Pr(S\prec o_1)<2/3\).
 
