@@ -318,6 +318,38 @@ This analytic bound replaces the old **80 retained groups / 3,892 gap vectors on
 **Frozen comparisons, without a current grade claim.** The 085 \(\mathtt{v\_first}\) phase-0/mode-0 rows are cid87/r4 and r6 (flat0 407,409), with full physical head \((0,0,1,1,3,5,7,7)\) and no ninth displayed label. The references are \(\mathtt{01234675},\mathtt{01234765}\), with original colex \(\mathtt{[[10,1],[14,1],[15,1]]}\) and \(\mathtt{[[11,1],[13,1],[15,1]]}\). The two actual D7 names exchange \(R,T\) to give one normalized W5 key. The original three unit directions are \(RW,ST,TR\) and \(TW,SR,RT\); the six directions of \(P_2\), with that same exchange on the second representative, are legal inverses of the respective frozen references, **not** equality of the prices. The absence of a ninth display is not exhaustion of the physical exterior. No current per-key W5 receipt is established here, and no U/F/P or W4 change follows.
 
 
+### The true \(W\)-first face with \(V>0\): fixed moments and same-word payment
+
+Keep the same double-D7 head, score and true exterior order. When its first exterior letter waits for \(W\), the actual \(W\)-cutoff is zero, forcing \(a,b,W\) to be early. The cutoff \(V>0\) permits late \(v\), but all its early restores are included as well.
+
+**Late \(u\): pay complete \(S\)-layouts, not chosen tie orders.** Fix the actual ordinary word and the complete named holes and orders of \(u,S,R,T\). In this part all of \(S,R,T\) must follow \(u\), even if they share its hole. Put \(c=15[TR]+12[ST]\), and let \(L_-\), \(L_+\) denote the numbers of true positive \(v\)-slots before and after the actual \(u\)-position. There are five early-\(v\) orders of \(a,b,v,W\), two of them hitting \(Wv\); each late-\(v\) slot has the two early orders of \(a,b,W\). The complete price is
+\[
+ 44+5c+2(25+c)L_-+2(-14+c)L_+ .
+\]
+If \(u\) is in old hole \(i\ge2\) and \(L_+>0\), then \(L_-\ge i\) and \(L_+\le7-i\): the latter includes at most three splits from \(S,R,T\) and uses \(V\le3\). Even with \(c=0\) the price is at least \(78i-152\ge4\). If \(L_+=0\) it is already positive.
+
+When \(u\) is in hole 1, \(L_-=1,L_+\le6\), and a debt can only have \(c=0\), i.e. \(R\prec T\prec S\). Each full \(S\)-layout then owes at most 74. Delete \(S,v\), retaining the same real ordinary word and the same placements and actual order of \(u,R,T\). After \(T\) no other head name can split an \(S\)-hole in this group; as \(T\) is genuinely late and \(h_S\le4\), there are at most four debts. Reinsert \(S\) immediately before \(R\), or immediately before \(T\). Both actual positions follow \(u\), move \(S\) earlier than its original negative position, and are distinct even in one physical hole. Each now has \(c=12\) and, with all its actual \(v\)-restores, yields at least \(178-4\cdot6=154\). Their sum \(308\) pays at most \(296\) in this same deletion group. A group without a debt needs no payment.
+
+**Early \(u\) and fixed head moments.** The zero hole now contains \(a,b,u,W\). Sort the four true cutoffs of \(v,S,R,T\), with adjacent differences \(d_i\) from zero; their sum is at most 5. Apply the fixed binomial expansion from the \(V=0\) proof to the actual named late suffixes now drawn from \(v,S,R,T\): use the 600 legal head orders, the 24 cutoff rankings, and nondecreasing permitted segment assignments, preserving actual same-hole orders. For the six-price \(P_2\) and the five-price \(P_2-3\delta(ub)\), the resulting constant terms are \(3075,2985\). Linear lower bounds and normalized negative magnitudes, in the same convention as above, are:
+
+| price | \(i\) | linear | residual degree 1 | degree 2 | degree 3 |
+|---|---:|---:|---:|---:|---:|
+| six | 1 | 5331 | 286 | 653 | 186 |
+| six | 2 | 2206 | 235 | 162 | 0 |
+| six | 3 | 547 | 221 | 0 | 0 |
+| six | 4 | −29 | 0 | 0 | 0 |
+| five | 1 | 5745 | 136 | 515 | 160 |
+| five | 2 | 2380 | 157 | 144 | 0 |
+| five | 3 | 613 | 200 | 0 | 0 |
+| five | 4 | 19 | 0 | 0 | 0 |
+
+Vandermonde after removing the first factor gives \(4,6,4\) for residual degrees 1, 2, 3. The early-\(u\) six-price bound is \(3075-475d_1+294d_2-337d_3-29d_4\ge700\). The corresponding five-price bound is \(2985+1471d_1+888d_2-187d_3+19d_4\ge2050\). Removing \(3\delta(ub)\) in the late-\(u\) part adds 3 per original word because \(b\) is early; hence the five-price proof is also valid on the true \(W\) face. Neither assertion uses a sign test on the actual exterior cutoffs. The fixed head coefficient arithmetic still bears both conclusions; no five-price \(S\)-face replacement is claimed here.
+
+**Actual calibration and dependence.** The width-five D9 tail \((19,37,71)\) gives \(Z=24360,N(ba)=7560\) on the full poset. Its actual order \(19,37,71\) has \((Z_E,P_{2,E},\delta_E(ub))=(4482,25635,-612)\); the early/late \(u\) parts are respectively \(4197/22527,\ 285/3108\) in count/score. In the first late hole shared by \(u,v\), the two true orders have \(96/48,\ 30/1194\). In the different actual order \(37,19,71\), the original tuple is \((4131,29178,909)\); \(b\)'s first late hole contributes \(150/1317\), including the \(b,v\) shared-hole orders \(48/366,\ 15/-105\), with \(W\) later than \(b\) in their shared hole as required. The second word calibrates actual different first support, not the \(W\)-first proof.
+
+Only the old local \(w=0\) face call is discharged: its 20 retained groups represent 1,400 head-gap assignments. Of these, 350 assignments with \(g_v=0\) are also present in the all-zero-\(v\)-cutoff face's assignment set; the other 1,050 have \(g_v>0\). Here \(g_v\) is the actual assigned gap, not the cutoff \(V\). Indeed \(u\) can occupy gaps 0 through 4, giving \(\sum_{i=0}^4(5-i)(6-i)^2=350\) assignments for each fixed \(g_v\), and fixing only the retained coordinates gives \(\sum_{i=0}^4(6-i)=20\). These are not distinct exterior cutoff tuples and are not subtracted from the 6,412 deduplicated cross-face check. The remaining late faces and the frozen cid87 source/grade status are unchanged.
+
+
 ## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
 
 Keep the true physical seven-point ideal \((a,b,u,v,W,S,R)\) with original masks \((0,0,1,1,3,5,7)\), let \(H_6\) omit \(R\), and fix \(X=R\). The literal \(R\) has full true mask 7, is \(H_6\)-exterior-minimal, and is actually incomparable with \(v\). The [existing six-head witness proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/061a2a5759c4d049ebab356ed5ec74346f18022c/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L143-L189) uses **only** this genuine condition on the first exterior point of \(H_6\): it waits at least one of \(v,W,S\), or it waits both \(b,u\). Under the original D9 budget and actual exterior-above-\(a\) entrance, the same fixed \(Q=8\delta(ub)+\delta(vu)+3\delta(WS)\) is at least 21 on every complete true exterior order **after also erasing** \(X\) and restoring all its legal real placements with the true weights. It need not be positive after conditioning on a single location of \(X\) in the un-erased word.
