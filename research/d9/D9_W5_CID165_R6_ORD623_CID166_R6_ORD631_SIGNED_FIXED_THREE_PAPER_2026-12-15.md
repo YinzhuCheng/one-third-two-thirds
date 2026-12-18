@@ -131,3 +131,38 @@ The first two exterior letters are incomparable; both precede the remaining exte
 There are 6032 full extensions with hit counts \((2192,1680,2110)\) and \(\sum\mathcal R=-150\); each of the two genuine fixed exteriors has 3016 words and score \(-75\). The 1976 words with \(b\prec a\) are strictly fewer than \(6032/3\). Thus even a true D9 poset with the minority premise can defeat this *fixed* three-term bank once \(W\) changes to D15 and gains its sixth legal late hole. This does not disprove the two signed D11 cases, the 1/3–2/3 conjecture, or the old cid179/r1–r4 one-term source results: those use a different fixed comparison \(c\prec7\), which has 3922 hits here.
 
 Independent review checked both native source-score orientations, the distinct true cutoffs, the fixed early moments and shared-hole count, the 40 and \(20(k+1)\) disjoint late payments, and both physical failure checks. Apart from the fixed head coefficients, positivity is proved uniformly, not by cutoff enumeration or old small3 sign flags. Official source acceptance and any D9 grade/count changes are separate.
+
+## 6. A separate double-D15 roof mechanism with at most five late \(W\) holes
+
+Replace the genuine D11 roof by D15: the true eight-label lower ideal on \((a,b,u,v,c,R,W,T)\) now has full predecessor masks \((0,0,1,1,2,7,15,15)\). Fix a complete genuine exterior word as in §2. If it is nonempty, its first point must truly wait for at least one of \(c,R,W,T\). Assume the actual cutoffs \(x=h_c\le3\) and \(y=h_W\le5\); do not assume a numerical bound on \(z=h_T\), or on the number of exterior names, or a \(b\)-minority. Then the sum of the fixed score
+\[
+ \mathcal R=3\bigl([c\prec R]+[W\prec T]+[T\prec c]-1\bigr)
+\]
+is at least **81** in this exterior word. In particular width at most four forces the first-support condition, since \(c,R,W,T\) form a true four-antichain and the first exterior point cannot be below any member of the ideal. D9 forces \(x\le3\): \(c\) already misses six true head points, and the exterior points before its first true successor are all incomparable to \(c\). D15 \(W\) misses three head points, so D9 alone gives \(h_W\le6\), **not** five. The five-hole bound is a separate hypothesis. The result only uses the first-support condition and the two real cutoff bounds beyond the eight-point ideal, so width four and D9 need not themselves be imposed where those conditions are already known.
+
+**Signed proof on the real holes.** Work in units of \(\mathcal R/3\). The only negative order of the four scoring points is \(R\prec c\prec T\prec W\). It cannot occur with \(R\) late, since that would place all four after the first exterior point. In the early \(R\) case, \(a,b,u\) are early. As in §3, start from the three named orders of \(a,b,u,R\); insert early \(v\) after \(a\) and early \(c\) after \(b\). Both early roofs wait for **all four** of \(a,b,u,v\); at a common hole keep both actual orders. These fixed head moments give:
+
+| True late set | Early words | Signed contribution after the indicated late-hole restores |
+|---|---:|---|
+| none | 300 | \(135\) |
+| \(c\) | 54 | \(27x\) |
+| \(W\) | 87 | \(-6y\) |
+| \(cW\) | 19 | \(0\) |
+| \(T\) | 87 | \(54\) per true \(T\)-hole |
+| \(cT\) | 19 | \(19s\) per true \(T\)-hole |
+| \(WT\), \(cWT\) | 40, 11 | \(26\alpha-14\beta,\ 11(s\alpha-p\beta)\) |
+| \(vWT\), \(cvWT\) | 9, 3 | the last two terms of \(D_k\) below |
+
+In \(cW\), the true early \(T\) is before \(c\), so the contribution vanishes. For a true \(T\)-hole \(k\ge1\), put \(\alpha=\min(y,k)\), \(\beta=(y+1-k)_+\), \(p=\min(x,k)\), \(s=(x+1-k)_+\), \(m=\min(h_v,k)\). The terms with \(T\) late add to
+\[
+ D_k=54+19s+(26+11s)\alpha-(14+11p)\beta
+      +(6+3s)\bigl(m\alpha-\tbinom m2\bigr)
+      -3\bigl((1+p)m+\min(x,m)\bigr)\beta .
+\]
+Here \(h_v\le\min(y,z)\) because both roofs truly wait for \(v\). The triangle counts placements of \(W\prec T\) after its actual late predecessor \(v\). The last \(\min(x,m)\) is the second relative order of \(c,v\) on a shared true hole before \(T\), not a bonus for every \(v\)-slot. Thus the full early \(R\) score is \(135+27x-6y+\sum_{k=1}^z D_k\). These are fixed coefficients of genuine eight-label prefix orders and original hole formulas, not a scan of exterior words.
+
+When \(\beta=0\), \(D_k\) is nonnegative. Otherwise \(\alpha=k,\ \beta\le6-k\), and replacing \(\min(x,m)\) by \(m\) in the negative part gives a concave lower bound in \(m\in[0,k]\). Write \(U_k=54+19s+(26+11s)k-(14+11p)(6-k)\); its two endpoint values are \(U_k\) and \(U_k+(6+3s)k(k+1)/2-3(2+p)k(6-k)\). At \(k=4,5\) both are positive for \(0\le x\le3\); for \(k\ge6\) the term \(\beta\) vanishes. The negative parts of the smaller endpoint at the first three holes are respectively \((-14,0,0),(-51,-48,0),(-18,-66,-48),(0,-16,-38)\) for \(x=0,1,2,3\). Add them to \(135+27x-30\) to obtain \(91,33,27,132\). If one of those holes is absent its possible debt vanishes. The minimum 27 in units of \(\mathcal R/3\) gives the claimed 81. These fixed small coefficient and endpoint calculations require no exterior-wide sign table for this mechanism.
+
+**True boundary at the sixth hole.** On this same head take the absolute exterior tail \((39,295,959,1983,4031,8127)\), making the first two exterior points a true chain (in contrast with §5). It has true width four and maximum incomparable degree nine, and \(W\) has six exterior omissions. The actual count vector \((N,N(c\prec R),N(W\prec T),N(T\prec c),N(b\prec a))=(3016,1096,840,1055,988)\) gives \(\mathcal R=-75\). Add just the true edge \(W<e_6\) by replacing the final mask \(8127\) with \(8191\). This preserves true width four and D9, makes \(h_W=5\), and gives \((2682,972,840,945,876)\), hence \(\mathcal R=225\). Both exterior chains obey the same true first-support condition. The obstruction is to the three-comparison price after removing the five-hole restriction, not to balanced-pair existence.
+
+**Source stop line.** This is not an enlargement of either original D11-head obligation above. The three comparison directions are simultaneously permitted for the frozen double-D15 ord706/cid179 r10 and ord707/cid179 r11 (mode 1), with \((W,T)=(7,6)\) and \((6,7)\) respectively. They are two aliases of one normalized key whose **original** bank has only \(c\prec R\); the three terms here are a different valid comparison price on the five-hole domain. The frozen mode-0 ord697–704 do not simultaneously permit these three inverse directions. No whole native key or grade is accepted by this mathematical extension.
