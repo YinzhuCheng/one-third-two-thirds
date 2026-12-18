@@ -374,3 +374,38 @@ At \(V=0,1\) or \(V\ge3\) the late layers are nonnegative by substitution; at \(
 With a true \(S\) tail and \(T\) clipped at the front, its \(A_S\) score is deletion of \(S\) with the front \(T\) cap and then unique restoration at the specified late hole. The same bound applies beyond the last \(T\) gap with the full \(T\) cap, which is at most 5 on the two heads. There is then only one splitting name \(c\), so the preceding true six-slot lower formula with \(z=i\) gives \(56,21,-47\) on the three late-\(c\) groups, and their actual initial segment gives at least 30. Early \(c\) gives 45 and the other early/late \(v,T\) groups are nonnegative. Thus \(A_S\ge75\) when invoked, and every extra \(S\) hole after the last \(T\) also pays at least 75. This proves the single \(S\)-degree relaxation by first clipping \(h_S\) at 5 (a true comparison to the next relevant exterior name, not half of a named same-hole order) and then restoring its additional holes, all after the true \(T\) window. No double degree relaxation is inferred.
 
 **Original-weight checks and accounting.** For either native head the true exterior chain \((37,293,831,1855)\) cuts at \(e_3\); \(s=t_{\rm tail}=2\). The four \((N,A)\) groups in the cut order \(0,S,T,ST\) are \((3060,3411),(540,414),(704,704),(140,74)\) for \(M=9\), and \((2814,2778),(470,269),(704,704),(140,74)\) for \(M=11\). The joint actual tail weight is \(2\cdot2+2=6\), so the full \((Z,N(ba),D)\) are \((6388,1590,6091),(6002,1590,5168)\). Changing only the second mask to 37 makes the first two real exterior names incomparable and interchangeable: the fixed named order has the same counts, and the two true exterior orders give twice the displayed totals in the width-five model. All four are D9. The five previous \(R\)-gate cutoff-rank lower envelopes are not load-bearing for this shared replacement subproof; the four early matrices and six-slot sums are. The historical 220 intervals per head are not a second retirement tally. Nothing here changes the original \(J_\lambda\), another gate, or a native grade.
+
+### Positive \(T\) after the remaining true first \(v\) gates
+
+On the same native heads, canonical real entrances, width at most five, and D9, use the shared \(D\) for these **three exact** positive-\(T\) cases: first exterior complete mask 15 on either \(M=9,11\), or first complete mask 11 on \(M=9\). In the latter, set aside the original words with \(e_1\prec u\); they have true \(v\prec u\) and each scores at least 1, since \(9[vu]-8=1\) and the other terms are nonnegative. On the remaining actual words add \(u<e_1\), closing transitively. The true exterior order is fixed, and the retained completions are exactly the original \(u\prec e_1\) completions, with \(a,b,u,v\) all early. The full 15 first gate forces those four names early directly. No earlier bare branch or \(T\)-waiting zero slot is subsumed by this statement.
+
+**Fixed early sums and real late splits.** Write \(C=h_c,r=h_R,s=h_S,t=h_T\) on the retained fixed exterior word. The true caps are \(C\le3,r\le4,s\le5,\ 1\le t\le4\) or 5 according to the head. Fix the three named gaps \(i,j,k\) of \(c,R,S\), respecting the actual order of names in a common gap, and let \(\sigma\) list the late names among these three. The exact score is
+\[
+ \gamma_M(\sigma)+\tau(\sigma)\bigl(t+[1\le i\le t]+[1\le j\le t]+[1\le k\le t]\bigr).
+\]
+The three extra terms are real split holes, including a split in the last original \(T\) gap. Starting with the eight actual early orders of \(a,b,u,v\), place the still-early \(c,R,S\); place early \(T\) using its true full predecessors for \(\gamma\), or omit it and restore one real late slot for \(\tau\). This gives \((\gamma_9,\gamma_{11},\tau)\):
+\[
+\begin{array}{c|rrr}
+\varnothing&665&552&144\\
+c&299&234&57\\ R&147&129&34\\ S&75&45&3\\
+cR&-4&-11&-19\\ Rc&152&121&47\\
+cS,\ Sc&90&56&15\\ RS&-18&-14&-16\\ SR&117&106&44\\
+cRS&-30&-25&-28\\ cSR,\ ScR&15&8&-4\\
+RcS,\ RSc&60&41&20\\ SRc&105&74&44
+\end{array}
+\]
+These are fixed head moments, including actual negative layers.
+
+For a common lower bound put \(L_\sigma=\min(\gamma_9,\gamma_{11})+\tau(\sigma)(t+|\sigma|[\tau(\sigma)<0])\). This pours every possible split into a negative price, and none into a nonnegative one. The part with early \(R\) is \(B=L_\varnothing+CL_c+sL_S+(Cs+\min(C,s))L_{cS}\). For a late \(R\) at \(i\) put \(x=\min(C,i),y=(C-i+1)_+,X=\min(s,i),Y=(s-i+1)_+\). Its total lower contribution is
+\[
+\begin{split}
+ F_i={}&L_R+XL_{SR}+YL_{RS}+xL_{cR}+yL_{Rc}\\
+ &+(xX+\min(C,s,i))L_{cSR}+xYL_{cRS}
+ +yXL_{SRc}+(yY+(\min(C,s)-i+1)_+)L_{RcS}.
+\end{split}
+\]
+The corrections are the second actual order of \(c,S\) in their common hole on either side of \(R\). Replacing an optional \(R\)-hole by \(\min(0,F_i)\) gives the universal bound \(B+\sum_{i=1}^4\min(0,F_i)\).
+
+For the lower polynomial sum, compare adjacent \(S\) gaps \(j,j+1\) on the same side of \(C\). Moving from \(S\prec R\) to \(R\prec S\) trades the true named-order coefficients \((SR,RS),(cSR,cRS),(SRc,RcS)\); in each case the former price is at least the latter. If \(c\) also occupies the moving hole, pair its extra same-hole position with its elementary position in the adjacent gap, reversing the assignment for \(c\) after \(R\). This keeps the \(F_i\) correction terms; for \(j,j+1>C\) no \(c\) split occurs. The discrete slopes of the summed hole expression thus do not increase within either interval split at \(C\); when moving past the last \(R\) gap the extra term switches off from the nonnegative \(S\prec R\) side (early \(c\) supplies \(106+44t\) against at most four terms \(8-4(t+3)\)). Together with the lower affine-in-\(t\) prices, only \(s=0,C,6\) (a harmless extra \(S\)-gap in this estimate) and \(t=1,5\) need evaluating. For \(C=0,1,2,3\) the resulting two endpoint rows of \(B+\sum\min(0,F_i)\) are \((696,478,369,1483)\) and \((1272,1150,1029,2696)\). Thus each retained early-four-name word group has score at least 369, and the original late-\(u\) part of the 11 gate does not detract from it.
+
+The true width-five chain tail \((15,287,831,1855)\) gives \((Z,N(ba),D)=(7172,2186,4028),(6858,2186,3348)\); its genuine \(S,T\)-both-missing cut group has price \(-50\) on both heads, so separate tail positivity is not claimed. The \(M=9\) physical 11 variant \((11,287,831,1855)\) has \((8476,2688,9004)\); forcing \(u<e_1\) in this model changes only its first mask to 15 and leaves the early group just counted. The five old positive-\(T\) cutoff-rank floors on these three cases can be replaced by the explicit early moments and single-hole sums. This does not count historical 240 full intervals again, extend to both caps being relaxed, record the separate sharp-\(S\) endpoint check, or change native \(J_\lambda\) and live grades.
