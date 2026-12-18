@@ -815,3 +815,98 @@ The **69 fixed nonempty head subsets** (the empty one has one word) and **20 \((
 Three true width-five degree-eight tails \((f,287,831,1855)\) with \(f=11,13,15\) have \((Z,N(ba),J)=(8124,2688,6108),(7260,2186,3930),(6858,2186,3825)\); in each case the actual early-four subfiber has score 3825. In the first of them, the later three exterior names really wait for \(c\), and \(F,T\) are equal-support maximal points of \(K_c\), making \(T\)-first a genuine canonical naming. In the true W5 degree-seven tail \((13,383)\) the complete \((Z,N(ba),J)\) is \((2324,686,1904)\). Its \(T\)-holes \(0,1,2\) respectively give \((974,1604),(926,458),(424,-158)\); the last contributes \(-144\) for early \(b\) and \(-14\) for late \(b\). It is paid within the same full exterior word, not discarded.
 
 **Status and original source.** The two parts together are an independently checked whole W5 **structured finite replacement** for the exact original ordinal 284, not paper. The earlier W5 grade is independently confirmed positive F: [original W5 intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L164-L166), [width-specific net replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1062-L1068), sole original alias at rank 14 of the 117-key/139-alias net W5 roster (typed roster digest \(\texttt{cb6f0207bbb57f35146aa5d9a13849d446ca5b730e4d380f30ec3fcbbceeba7a}\), independently of W4). The exact typed/colex group above matches V315 item 36 and was checked against the later true source predicates and exact admissions up to W5 ledger blob \(\texttt{4f112afa151b9a00338629374038b719a3bf7963}\). This is **F→F with no ledger count change**; the W4 paper acceptance is separate.
+
+## W4 ord289 (cid89/r1): the original five unit comparisons at all four true first gates
+
+The exact 085 \(\texttt{two_chain}\) phase-0/mode-0 reference is \(\texttt{records[88].rows[0]}\), one-based ordinal 289, only literal \(\texttt{01234576}\), original colex \(\texttt{[[3,1],[6,1],[9,1],[14,1],[15,1]]}\). The physical head on \((a,b,u,v,c,R,S,T)\) is \((0,0,1,1,2,5,7,15)\), not the ord281 head ending in 11. Natural physical colex followed by inverse orientation in the literal gives the per-word score \(J=3([vu]+[cv]+[Rc]+[TR]+[ST])-5\).
+
+Keep the native complete \(K_c\), true head ideal, width at most four, D9, and the private chain outside the weak upset of \(a\); every true exterior name is above \(a\). Here \(T\) truly waits for \(a,b,u,v\) and misses \(c,R,S\). The latter form a four-antichain together with \(T\); consequently each nonempty complete true exterior word \(E\) starts with a genuine wait for at least one of them. Partition by \(c\to R\to S\to T\). Let \(h_i\) be the last exterior hole for \(i\), including the true terminal hole when no exterior successor exists. The head's incomparable-degree budgets allow \(h_c\le3,\ h_R\le4,\ h_S\le5,\ h_v\le4\), and **\(h_T\le6\)**, not five; \(h_u,h_b,h_v\le h_T\). In every gate, retain all actual same-gap orders and pay within the exact original \(E\). Short head moments are sums over legal genuine early orders and the fixed late suffix, with the five original comparisons evaluated in the real orientations.
+
+### First \(c\): three disjoint early-\(v\) accounts and a late-\(v\) payment
+
+The first exterior point forces \(a,b,c\) early. Write \(t=h_T,\ q=h_v,\ r=h_R,\ s=h_S\). For early \(v,u,R\), \(S\)-early supplies \(465+204t\); a late \(S\) at actual exterior gap \(j\) contributes
+\[
+ F_j(t)=
+ \begin{cases}21+69t-135j,&j\le t,\\-48-66t,&j>t.\end{cases}
+\]
+The fixed early-\(T\) value is \(-48\), a late-\(T\) placement contributes \(-66\) before the \(ST\) hit of 135, and the true \(S\)-gap split makes \(t+1\) late placements with \(t-j+1\) hits when \(j\le t\). Thus \(G(t)=465+204t+\sum_{j=1}^5\min(0,F_j(t))\) bounds this entire account below. Its values at \(t=0,1,2,3\) are \(225,168,222,366\), and each later increment is at least \(204-66(4-t)_+\), giving at least 504 for \(t\ge4\).
+
+For early \(u,v\) with \(R\) late, fix \(R\)'s true hole \(i\). Its \(R\)-only reserve is \(168+16(t+[i\le t])+120\min(i,t)\). With \(S\) late the fixed early-\(T\) price is 13; the late-\(T\) base is \(-43\), with 60 each for \(TR\) and \(ST\) on the corresponding true recovery. The \(S<R\) order is then nonnegative. In \(R<S\) order, for \(j\le t\) the total is \(-13+17t+60(i-j)\), and otherwise it is \(-30-43t+60i\). The genuine \(j=i\) layout is not in debt; \(i>t\) is likewise harmless. For \(i\ge2\), debt from \(j>i\) is at most \(\sum_{j=i+1}^5[13+43j-60i]_+\le195\), while the \(R\)-only reserve is at least 456 whenever there is debt. If \(i=1\) and there is an actual \(j\ge2\), both \(R,S\) orders at hole 1 are legal and jointly give \(94+34t\); the \(R\)-only reserve is \(304+16t\). The debt of \(j=2,\ldots,5\) at \(t=1,2,3\) is at most \(52,207,302\); at \(t\ge4\) it is at most \(39+82+125+168=414\). This leaves at least 168 for the \(i=1\) group. At \(t=0\), or when the possible late \(S\) debts are absent, the \(R\)-only reserve is already at least 168. Finally, for late \(u\) and early \(v\), \(R,S,T\) must follow \(u\). For fixed actual \(u,R,T\) holes the only indebted order is \(R<T<S\), at \(-3\) per \(S\)-position over the six fixed legal early orders. If any such position exists, the distinct recovery immediately before \(T\) at its own exterior hole is available, still after \(u\), and gives 15; at most five \(S\)-positions follow \(T\).
+
+For late \(v\), \(cv\) is automatic, and a word can owe only if \(u<v,\ R<T,\ T<S\) (price \(-2\)). Fix \(T\)'s actual late exterior hole \(k\) and delete \(S\). If \(s<k\) there is no \(S\)-after-\(T\) debt. Otherwise for \(u\) early and \(R\) late there are at most \(k(k+1)\) actual \(v,R\) layouts, including both allowed shared-gap orders. The \(S\) positions before \(T\) number at least \(k+2\) per layout, those after \(T\) at most \(6-k\); the six early orders give the bound
+\[
+ D_k=6k(k+1)(10-3k)_+ .
+\]
+If \(u\) is late at \(i\le k\), put \(a'=k-i+1\). The \(v,R\) placements number at most \(a'(a'+1)\), at least \(a'+2\) \(S\)-positions are before \(T\) but after \(u\), and there are three early orders. This gives
+\[
+ E_k=3\sum_{a'=1}^k a'(a'+1)(10-2k-a')_+ .
+\]
+The sums \(\sum_{k\le t}(D_k+E_k)\) are \(126,372,534,540,540,540\) for \(t=1,\ldots,6\). When \(u,R\) are early and \(S\) is late, the ten early orders hit \(Rc\) four times; \(S<T\) has at least \(k+1\) actual positions worth 22 each, against at most \(6-k\) later positions worth \(-8\), leaving \(30k-26>0\).
+
+When \(q\ge1\) there is a real \(v\)-first-late donor with \(u,R,S\) early, worth 59 from the 26 early orders per real \(T\) hole. If \(r\ge1\), the group with \(u,S\) early and \(v,R\) in the first actual late hole has two real orders; with \(T\) following both this gives \(18t\) further credit, since each of the nine early orders costs no debt and contributes at least one. Both donor groups have \(S\) early, disjoint from the debt and from the early-\(v\) pool. When \(q=0\) there is no late-\(v\) debt, and when \(r=0\) no charged late-\(R\) or late-\(u\) branch. In the remaining case \(q,r>0\), use \(G(t)+77t+168-\sum_{k\le t}(D_k+E_k)\) for \(t=1,2,3\), giving \(287,172,231\); for \(t\ge4\), \(504+59t-540\ge200\) already suffices. Hence \(J_E\ge168\). The true W4 D9 tail \((63,447,959,1983,4031)\) attains this: the two \(T\)-layers have \((Z,J)=(882,225),(414,-57)\). The true sixth hole is also possible; on \((63,319,831,1855,3903,8063)\) its 369 original completions contribute 549, out of \(3321\) completions and total 1839.
+
+### First \(R\), missing \(c\): one reserved double-late hole pair
+
+Here \(a,u,R\) are early, \(C=h_c\in[1,3]\), \(h_b\le\min(C,s,t)\), and \(q=h_v\le\min(4,t)\). The fixed moments as \((Z,J)\) are
+\[
+\begin{array}{c|rrr}
+\text{late suffix}&T\text{ early}&v\text{ early},\ T\text{ late}&v,T\text{ late}\\\hline
+\varnothing &(402,465)&(144,204)&(26,59)\\
+c &(75,141)&(33,60)&(7,7)\\
+S &(96,-48)&(45,-66)&(10,-8)\\
+cS/Sc &(23,5)&(15,-15)&(4,-8)\\
+bcS/bSc &(0,0)&(3,-3)&(1,-2)
+\end{array}
+\]
+When \(T\) is late in the last two columns the base counts \(ST\) only if \(S\) is early, and on the double-late column the base counts \(cv\) only if \(c\) is early. Each extra true hit adds three times its head weight.
+
+For early \(v\), all early \(T\) contributes exactly \(465+141C-48s+5(Cs+\min(C,s))\). Combine this with early \(b\) at the first late \(T\) hole; if \(s\ge1\), the sum is \(858+231C-(129+10C)s-10\min(C,s)\). The late \(b\) contribution at that hole, when available, is \(6(C+2)-3((C+1)s+\min(C,s))\). Both are bounded below by evaluating at \(s=5\); the latter bound \(-12C-3\) is negative, so it remains valid even if no late \(b\) slot is available. This leaves \(210+159C\ge369\) with the first hole; if \(s=0\), the early \(T\) block alone has at least 606 and the late block is nonnegative. If \(t=0\), the early \(T\) sum already exceeds 296.
+
+For any later \(T\) hole \(l\ge2\), if \(s<l\) all true \(S\) recoveries hit \(ST\). Otherwise there are at least two \(S\)-positions before \(T\) and at most four after. With \(A=C+[l\le C]\), the \(S\)-only debt is at most 126. For \(c,S\) both late and \(b\) early, each \(S\)-position before \(T\) pays 30 against 15 after it, and the shared \(c,S\) extra orders have the same ratio bound. Late \(b\) can occur in at most three actual positions. Each has at most \(4(A+1)\) indebted placements with price \(-3\), whence the entire \(T\)-hole has at least \(204+60A-126-36(A+1)=42+24A>0\).
+
+In the double-late pool fix real \(v,T\) holes \(1\le k\le l\le t\), co-slot order \(v<T\). If \(s<l\) there is no debt. Otherwise for the \(c,S\) fine slots use
+\[
+ A=C+[k\le C]+[l\le C]\le5,\quad x=\min(k,A)\ge1,\quad
+ p=l+1,\quad o=(A-p)_+,\quad y=6-l .
+\]
+The \(p\) pre-\(T\) \(S\)-slots each pay at least \(22+4A+12x\) with early \(b\), each post-\(T\) slot owes at most \((8+8A-12x)_+\), and the extra shared order across the boundary owes at most \(8o\). Late \(b\) owes only if \(v<c\) and \(T<S\), at most two for each of \(p((A-x)y+o)\) recoveries. The early-\(S\) credit is \(59+7A+21x\). This bound increases with \(x\); at \(x=1\) it is at least
+\[
+ 80+7A+p(34+4A)-y(8A-4)-8o-2p((A-1)y+o).
+\]
+For \(l\ge2\), \(y,py,o,po\) are nonincreasing (while the positive \(p\)-term grows), so use \(l=2\), obtaining \(222-37A-14(A-3)_+\ge9\). For \(l=1\) only \(k=1\) is possible, and the bound is at least \(-73\). Pay this one real double-late pair with the early-\(v\) 369, leaving **296**. The true W4 D9 tail \((37,293,805,1847,3903,8063)\) has \(Z=13334,\ J=14834\); the respective \(T,v\) first-hole subgroups have \(1050,-51\) (early \(v\)) and \(359,-22\) (both late). The actual sixth \(T\) hole contributes \(4222\).
+
+### First \(S\), missing \(c,R\): each late \(c\) hole pays for its own deficit
+
+The true complete first supports are \(71,79,207\). The first wait for \(S\) forces \(a,b,u,S\) early. The support 207 also forces \(T,v\) early, but remains here by the stated priority. In the fixed suffixes \(\varnothing,c,R,cR,Rc\), the triples (early-\(T\) sum, early-\(v\)/late-\(T\) multiplicity, that late-\(T\) sum when \(T\) follows all suffix names) are
+\[
+ (465,144,204),(141,33,60),(168,40,16),(19,11,-10),(76,11,23).
+\]
+Each actual late-\(T\) position before \(R\) adds three per short head word. If \(v\) is late, \(T\) is late too, and the per-word price reduces to \(-2+3([cv]+[Rc]+[TR])\). Only \(v<c<R<T\) can owe; its three early orders cost six per true layout.
+
+Fix \(c,R\) both late with actual order \(c<R\) at holes \(1\le i\le j\). If \(j>t\) there is no debt. If \(j\le t\), there are \(j+1\) actual late \(T\) positions before \(R\) and \(t-j+1\) after \(R\), including the split of the actual \(c,R\) holes. With late \(v\), at most \(i\) \(v\)-positions before \(c\) can owe at each such later \(T\) position. Hence the complete \(cR\) group is bounded by
+\[
+ 19+23(j+1)-(10+6i)(t-j+1)
+ \ \ge\ 6i^2-9i-28+(33+6i)(j-i).
+\]
+Only the true shared hole \(j=i\) can owe, at most 31 for \(i\le3\). At the same actual \(c\) hole, the distinct \(R,T\)-early subfiber pays 141, leaving at least 110. All-early 465 is untouched, so \(J_E\ge465+110h_c\). On the true W4 D9 tail \((79,335,847,1887,3967,8063)\), \(Z=5257,\ J=8188\); the sixth \(T\) layer is \((568,496)\), including an 11-word \(cR\) layout with price \(-10\). On deleting the last exterior name, just the \(T\)-early group changes from \((1419,2535)\) at mask 11 to \((1260,2187)\) at mask 15, showing why the added \(u<T\) relation cannot be ignored even before the sixth hole.
+
+### First \(T\), missing \(c,R,S\): disjoint fixed-suffix payments
+
+The first support is exactly 143, so \(a,b,u,v,T\) are early. Only \(c,R,S\) may be late. For each actual late layout freeze its genuine same-hole orders. The fixed short moments, obtained by appending the indicated late suffix after each allowed early eight-head order, are:
+\[
+\begin{array}{c|rrrr}
+\sigma&\varnothing&c&R&S\\
+(Z,J)&(402,465)&(75,141)&(87,168)&(96,-48)\\
+\sigma&cR&Rc&cS/Sc&RS/SR\\
+(Z,J)&(19,19)&(19,76)&(23,5)&(28,13)\\
+\sigma&cRS/cSR/ScR&RcS/RSc/SRc\\
+(Z,J)&(8,-4)&(8,20)
+\end{array}
+\]
+An entry with several suffixes gives the moment for each, not their sum. Pay at most \(5\cdot48\) from the all-early 465 for \(S\) alone. Every negative triple suffix has \(c<R\). For any fixed real \(c\) hole \(i\), there are at most \(5-i\) \(R\) exterior holes and at most \(5+2\) actual \(S\) positions after restoring those two names, including their two possible gap splits. Total debt for this \(i\) is at most \(4\cdot7(5-i)\le112\), paid from the distinct \(c\)-only group worth 141 at that same hole. Hence \(J_E\ge465-5\cdot48=225\). The genuine W4 D9 tail \((143,399,911)\) gives \(Z=2496,\ J=2514\).
+
+### Whole original W4 scope and exact source
+
+The empty exterior has \((Z,J)=(402,465)\). The four disjoint independently checked gates above therefore give a paper proof of the positive original score on the whole exact W4 entrance, retaining the original strict inverse-probability conditions for excluding its native reference. The old same-head, same-price \(M=15,\lambda=1\) structured route (622 interval signs) is not used by this new W4 proof. The older V315 receipt and its historical flags remain in the archive; none are counted here as retired shared dependencies. No W5 claim is made.
+
+The exact source is V315 Q8 original-positive binding 39, held 255, net typed W4 roster rank 37 out of 114 normalized groups with 130 complete aliases. Compact JSON plus LF gives typed SHA-256 \(\texttt{a7558fb694b96bd5bcba819ec4761de6aea648f4cf37bf9b39ab74f1e1a698f1}\) and colex-complete singleton group SHA-256 \(\texttt{c7ce1b7d072fadac363211b62f8aaaa5730ab4dca8c0b49f0d38fc0735c6c539}\). The exact prior W4 F was independently checked up to live blob \(\texttt{cf68712d29fe0a4e7c1550abfc3b69e167bb44c7}\); see [the formal W4 receipt](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#w4-ord289-cid89-r1-one-exact-original-key-moves-from-f-to-p). This does not include ord291/cid89r3 or any \(\texttt{v_first}\) cid89.
