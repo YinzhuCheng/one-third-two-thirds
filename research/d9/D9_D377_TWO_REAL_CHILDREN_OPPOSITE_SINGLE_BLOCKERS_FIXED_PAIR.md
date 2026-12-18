@@ -1448,6 +1448,49 @@ Only \((5,4)\) needs a second donor. In a negative member of this group the firs
 
 Neither the degree-nine fixed selector nor the separate degree-ten \(\Delta\) inequality uses the broader 1385-input side-door comparison certificate. That earlier broader domain and its evidence remain unchanged; no cutoff retirement is counted again here. The original \(SR+XY\) paper keys, catalogue and branch status are unaffected.
 
+### Arbitrary nonempty release poset \(J\): paper \(\Delta\) with only the degree of \(T\) bounded
+
+Keep the actual double-D5 head \((a,b,u,v,R,S,X,Y)\) of masks \((0,0,1,1,5,5,21,m)\), \(m=37,39\), as a true ideal. Take a nonempty set \(J\) of exterior release points with arbitrary true internal partial order, and a distinct exterior point \(T\). Their **complete** strict predecessor sets are
+\[
+ D(x)=\{a,v\}\cup D_J(x)\quad(x\in J),\qquad D(T)=\{a,b,v\}\cup J.
+\]
+Every ordinary exterior point (not in \(J\cup\{T\}\)) is genuinely above \(a\). Require only \(\nu(T)\le9\); no other degree or width limit is needed. Then on **every genuine named remainder after deleting \(b,v,J,T\)**, the original restore sum of \(\Delta=Z+3(N(bu)-N(bv))\) is strictly positive. The same follows for the full original law. Neither endpoint of the earlier \(bu/bv\) selector is asserted in this larger release domain.
+
+**One release point.** Let \(F\) be the sole release. In the fixed actual remainder, \(a\) is first and is the only retained predecessor of \(T\). If \(D_0\) is the number of names before the first actual \(T\)-successor, or the full remainder length if absent, then \(1\le D_0\le1+\nu(T)\le10\): before that first successor every point except \(a\) is genuinely incomparable with \(T\). If \(d_F\) is \(F\)'s actual last hole in the remainder, its eligible holes are \(i=1,\ldots,\min(d_F,D_0)\); for each such \(i\), \(T\) has the original holes \(i,\ldots,D_0\), with only \(F\prec T\) in a shared hole.
+
+For any fixed these restored positions, let \(h_v^{(0)}\) be the original last \(v\)-hole with \(F,T\) still deleted. The effective \(v\)-holes remain \(j=1,\ldots,\ell=\min(h_v^{(0)},i)\), with \(v\prec F\) if \(v\) shares the first release hole. However read the actual \(b\)-cutoff \(p\) and the **one-based** \(u\)-rank \(r\) in the **reconstructed** remainder with \(F,T\) already placed, not in the earlier counter of old holes. This retains the possible new \(b\)-position between release and \(T\), and the new rank of \(u\) if those insertions come earlier. For every fixed \(j\), the original counts are
+\[
+ Z_j=p+1+[j\le p],\qquad
+ N_j(bu)=1+\min(r-1,p)+[j<r,\ j\le p],\qquad N_j(bv)=1+\min(j,p).
+\]
+These include both actual \(b,v\) orders at a common available hole; \(v\prec F\) and \(b\prec T\) remain enforced in all versions of a common original hole. In particular \(p\ge1\) and \(r\ge2\).
+
+The difference is nondecreasing in \(r\). At \(r=2\) its exact sum for fixed restored positions and all \(j\) is the same one-variable expression from the two-exception calculation:
+\[
+ S(p,\ell)=
+ \begin{cases}
+ \ell(p+5)+3-\tfrac32\ell(\ell+1),&p\ge\ell,\\
+ \tfrac32(p-(4\ell+1)/6)^2+4\ell+3-(4\ell+1)^2/24,&p\le\ell.
+ \end{cases}
+\]
+Its integer lower bounds over \(p\ge1\) for \(\ell=1,\ldots,10\) are \(6,8,8,7,5,1,-4,-10,-18,-27\), by taking the minimum allowed integer in the linear part and the nearest allowed integer(s) to the quadratic center. If any deficit occurs, both the actual \(F\)-hole \(i\) and \(h_v^{(0)}\) are at least 7. All six earlier \(F\)-holes then are genuinely allowed in this same remainder. They supply at least \(7\cdot6+6\cdot8+5\cdot8+4\cdot7+3\cdot5+2\cdot1=175\), since each earlier hole \(j\) has at least \(8-j\) actual \(T\)-follows. The total possible debt is at most \(4\cdot4+3\cdot10+2\cdot18+27=109\), as the last allowed old \(T\)-hole is at most 10. If there is no debt, the first release hole supplies strict positivity directly.
+
+**Arbitrary true internal order.** Fix one actual linear extension \(x_1,\ldots,x_s\) of \(J\). For \(s\ge2\), also fix the original holes of \(x_3,\ldots,x_s,T\), and keep their named order even when several share a hole. Let \(M\) be the lesser of the true last hole of \(x_2\) in the non-release remainder and the hole of \(x_3\) (or \(T\) when \(s=2\)). With \(d_1\) the real last hole of \(x_1\), the remaining genuine weakly increasing positions are
+\[
+ i_1=1,\ldots,\min(d_1,M),\qquad i_2=i_1,\ldots,M.
+\]
+There is no additional lower bound from the fixed remainder after \(a\), precisely because the full other predecessors of each \(x_i\) lie in \(J\) or are the deleted \(v\). If the selected true internal extension puts two releases in one hole, only that selected named order is counted there. Every first hole \(i_1\) has \(M-i_1+1\) second-hole restores; the \(v\)-cutoff depends only on the first release hole, and \(M\le D_0\le10\). For each fully restored \(J,T\) word read \(p,r\) anew as above. The same 175 reserve pays the possible debt at most 109 on this fixed later group. Summing over true internal extensions and fixed later holes counts each actual restore only once.
+
+**Original-law calibrations.** All three examples below use head \(m=37\); tuple entries are \(Z,N(ba),N(bu),N(bv),\Delta\). The actual tails and their complete counts are:
+
+| Absolute tail | Release structure | Width / max degree | Complete counts |
+|---|---|---|---|
+| \((9,267,55,247,2295,509,16383)\) | \(J=\{8\},T=9\) | \(4/9\) | \((147140,18480,43130,69858,66956)\) |
+| \((9,9,779,287)\) | \(J=\{8,9\}\) a true antichain, \(T=10\) | \(5/9\) | \((50914,6020,16100,17710,46084)\) |
+| \((9,265,779,55,247,4343,1023,32767)\) | \(8<9\) in \(J\), \(T=10\) | \(4/9\) | \((468860,53676,132002,184874,310244)\) |
+
+Here the labels in the release-structure column are zero-based. For the first model fix the actual remainder \((0,2,4,5,6,10,7,11,12,13,14)\). The nine real \(F\)-holes contribute \(130,132,135,115,78,10,-16,-30,-32\), hence net 522. In actual \(F\)-hole 8 the three possible \(T\)-slots each give \((Z,N(bu),N(bv))=(53,17,38)\), price \(-10\). For the second model the actual remainder \((0,2,4,5,11,6,7)\) has last release holes 4 and 7. The two true internal orders give \((1159,155,419,436,1108)\) and \((739,95,269,256,778)\) in original counts. These are distinct signed restores, not equally weighted release orders. No native original grade or prior broader side-door dependency is changed.
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
