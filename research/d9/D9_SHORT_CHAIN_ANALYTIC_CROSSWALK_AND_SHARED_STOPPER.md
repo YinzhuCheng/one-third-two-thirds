@@ -1755,6 +1755,34 @@ If \(z\) is first, \(a,b,u\) are early. Early \(v\) is the \(V=0\) calculation o
 
 The true width-five D9 tail \((7,167,431,1007,2031)\) gives \(Z=1842,Q=2178\). Here the actual D167 waits for \(R,z\), not \(S,y,v\), so the extra gate is exercised. For r2 exchange \(R,S\) in the **complete actual poset**, including all exterior predecessors and successors, and keep its own original colex references; do not swap roles within an exterior word without also transferring the real relations. The exact frozen source is unchanged. At least one true bare D39/D71 release in width four remains outside this proof; the original whole-key grade and present membership are not verified by this subdomain result.
 
+#### NEON-D9-1218-A: the full width-four seven-head price, including real bare releases
+
+**Returned proof, independently checked; still not a native-grade receipt.** Keep the actual ideal \((a,b,u,v,y,R,S)\) with complete masks \((0,0,1,1,3,7,7)\), exact width four, D9, and all outside points truly above \(a\). In r1 the unchanged original price \(Q=\delta(Rv)+3\delta(yS)+2\delta(SR)\) is at least \(27\) on **each fixed full actual exterior word**, even if there are genuine bare D39 or D71 points. The empty word gives \(411\). The complete r2 argument swaps \(R,S\) in the actual poset, including every external relation and its original reference. No original \(b\)-minority is needed. This replaces the preceding *width-four* no-bare restriction; it does not remove the separate width-five gates.
+
+**Hold the actual word and remove \(y\).** On a fixed genuine retained word let \(B,A\) count its legal \(y\) holes respectively before and after \(S\). Its exact combined price is
+\[
+ B(3+3[Rv]+6[SR])+A(3[Rv]+6[SR]-6).
+\]
+Use the real outer cutoffs \(V,Y,r,s\) of \(v,y,R,S\); in particular \(Y\le5\) because \(y\) already misses four head labels. Below, “early” means before the first actual outside point, and late external gap \(j\) means that \(j\) external labels have been read.
+
+**\(R\) early.** If \(v\) is early, the group with \(S\) early provides \(411-57Y\ge126\) as in the true equal-window calculation above. Each late \(S\) gap \(j\le s\) contributes the exact sum
+\[
+144+42\min(Y,j)-57(Y-j+1)_+
+=\begin{cases}87+99j-57Y,&j\le Y,\\144+42Y,&j>Y.\end{cases}
+\]
+The positive \(42\) term includes the relative order inside the shared gap; the negative term counts late \(y\) gaps \(j,\ldots,Y\). Only \(j=1\) can be negative, at worst \(-99\), leaving \(27\) after summing this family. If \(v\) is late and both roots early, exchange the two true early root names: both orders precede all exterior points, satisfy the same root predecessors and give the same total number of \(y\) holes. The paired price is \(9(B+B')\ge0\), with \(B'\) the before-\(S\) count after swapping. If \(S\) is late while \(v\) is late, \([Rv]=1,[SR]=0\); the exact price is \(6B-3A\). It is nonnegative if there is no after-\(S\) hole. Otherwise \(S\) in late gap \(j\) gives \(B\ge j+2\) (among the earlier names \(b\) is already out before \(R\)), and \(A\le7-j\) (at most five exterior gaps for late \(y\), with the retained late \(v\) and the true order in the \(S\) gap adding at most two positions). Thus \(6B-3A\ge9(j-1)\ge0\). These later-\(v\) terms cannot lower the early-\(v\) reserve.
+
+**\(R\) late.** The true four-antichain \(\{v,y,R,S\}\) forces the first outside point to wait for at least one of these labels, so \(\min(V,Y,r,s)=0\). A late \(R\) already means \(r>0\). If \(s=0\), \(S\prec R\) and every word is nonnegative. If \(Y=0\), \(y\) is early: either \(y\prec S\) gives at least \(3\), or \(S\prec y\prec R\) gives nonnegative price. In the remaining \(V=0\) branch use exactly the genuinely shared late-root window and the separated single-late-\(R\) reserve proved above, with paired price \((12,3,-6)\). Extra \(R\) is nonnegative; the early-\(S\), late-\(R\) reserve \(207r\) pays the extra \(S\) losses of at most \(171\) for \(r=1\) and \(108\) for \(r=2\). No part of the already-closed \(R\)-early block is drawn on a second time. This branch uses true \(V=0\), not the absence of a bare release. Therefore the entire true word retains the \(27\) floor.
+
+**Original-law boundary of smaller fixed menus.** The full closed masks and actual counts below are exact width four D9. Let \(g\) be the first external label in both physical displays and \(h\) the second in the two-bare model. Every comparison listed in the menu column lies outside \([1/3,2/3]\) on the whole original law. The two examples disprove those smaller fixed menus, not the original weighted proof or balanced-pair existence.
+
+| Full masks | \(Z\) | Named menu and original numerators | \(N(y\prec R)\) |
+|---|---:|---|---:|
+| \((0,0,1,1,3,7,7,39,79,335,847,1871)\) | 2569 | \((Rv,yS,SR,gS,gv)=(580,681,1719,161,116)\) | 1001 |
+| \((0,0,1,1,3,7,7,39,71,79,847,1903)\) | 5715 | \((Rv,yS,SR,gS,gv,hR,hv)=(1682,1475,3812,351,406,1848,783)\) | 2125 |
+
+The experiment on \(3,074\) abstract cutoff inputs also gives the floor \(27\), but none of those input signs carries the proof. The original frozen references \(\texttt{0123564}/\texttt{0123654}\) retain their separate true orientations under the actual root exchange; current ledger membership/grade remains unverified. No count or grade change is made here.
+
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
 At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
