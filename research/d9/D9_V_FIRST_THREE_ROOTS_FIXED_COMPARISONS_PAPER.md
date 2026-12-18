@@ -281,6 +281,43 @@ There are 125 retained groups. The **7,892** actual gap vectors counting face ov
 
 True controls after the eight-head: suffixes \((135,399,911,1951,4031)\) and \((31,351,863,1887,3967)\) force conflicting feasible ratios for merely adding \(\lambda\delta(TR)\) to the old bank: \(\lambda\ge13131/10167\) versus \(\lambda\le378/810\). Their new \(P_2\) totals are 9216 and 7884. The true twin control \((15,287,799,2015)\) has whichever fixed old root score \(-2490\), new total 15730. All three are actual width five, D9 and strictly minor at \(b\). This is a separately audited mathematical module only; neither width's original keys nor the earlier 17-item seven-head transfer are affected. See the separate [NEON-D9-1217-B comparison countercontrols](#neon-d9-1217-b等长私有链不保证固定比较) for the same head and a different probability target.
 
+### Replacing the \(V=0\) branch by fixed head moments
+
+Keep exactly the same double-D7 head, true exterior-word scope, and \(P_2\) directions. Here \(V=h_v=0\). A single original word contributes
+\[
+ 9[ub]+39[vu]+27[Wv]+21[RW]+15[TR]+12[ST]-41 .
+\]
+
+**Late \(u\): pay within one named deletion group.** The hit \(vu\) leaves a negative price only if all five other comparisons miss, giving \(-2\). Such a word has \(W\prec R\prec T\prec S,\ u\prec R\); all other head names are already before \(T\). Delete \(S\) and fix the complete actual remaining word. Restore \(S\) immediately before \(T\), still after \(u\) and hence after its complete head predecessors, with no crossing of a true exterior successor. This keeps the other hits and adds \(ST\), giving \(+10\). In the negative restores there is no other head name after \(T\) that could split an \(S\)-hole, \(T\) is in a genuine positive hole, and \(h_S\le4\). There are at most four such negative restores; this same-word donor is used only once.
+
+**Early \(u,b\): fixed moments, not exterior profiles.** Sort the four true roof cutoffs and let \(d_1,\ldots,d_4\) be their differences starting from zero; \(d_i\ge0,\ \sum d_i\le5\). For any fixed named late order, assign its names to nondecreasing segment numbers not exceeding their own cutoff ranks. In a segment of length \(d_i\), the \(n_i>0\) names with fixed order contribute
+\[
+ \binom{d_i+n_i-1}{n_i}=\sum_{k_i=1}^{n_i}\binom{n_i-1}{k_i-1}\binom{d_i}{k_i};
+\]
+an empty segment contributes 1. Equal holes retain their actual named order. The fixed coefficient check starts from the 600 legal head orders: each all-roof suffix of a head order is one possible late order, with everything else in the zero hole. For each of the 24 cutoff rankings, sum the single-word price for its fixed suffix and each allowable segment assignment, multiplying by the displayed factors. No actual exterior cutoff vector is input. The constant is 3075; for a monomial's first nonzero index \(i\), the table gives a lower bound for its linear coefficient and upper bounds on the magnitude of a negative coefficient divided by \(k_i\), at degrees \(1,2,3\) after factoring one \(d_i\).
+
+| \(i\) | linear coefficient | normalized debit at degrees \(1,2,3\) |
+|---:|---:|---:|
+| 1 | 6033 | \(202,794,268\) |
+| 2 | 2100 | \(345,188,0\) |
+| 3 | 547 | \(221,0,0\) |
+| 4 | −29 | \(0,0,0\) |
+
+Factoring \(\binom{d_i}{k_i}=d_i\binom{d_i-1}{k_i-1}/k_i\) leaves total available length at most four whenever this term is nonzero. Vandermonde bounds those three degree sums by \(4,6,4\). Thus the early group is at least
+\[
+ 3075-611d_1-408d_2-337d_3-29d_4\ge20 .
+\]
+The fixed head coefficient signs remain part of the proof; this is not a scan of true exterior deadline profiles.
+
+**Early \(u\), late \(b\).** Freeze a true positive \(b\)-hole. The roofs \(W,R,T\) all follow \(b\), including a shared hole. When \(S\) is in the zero hole, the three-roof order has price \(-21+63[RW]+45[TR]\) after restoring the early head. Each genuine positive \(S\)-slot before \(b\) gives \(2/3\) of that same price. The three-roof coefficient moment has first linear coefficient 198, and its only potentially negative coefficient is \(-21\) on \((1,1,1)\). All terms involve \(d_1\), so the same degree bound gives at least \((198-21\binom42)d_1=72d_1\). If \(S\) is also after \(b\), the four-roof order has price \(-25+42[RW]+30[TR]+24[ST]\). The analogous first linear coefficient is at least 552, with normalized higher debits 18 and 26 at degrees 2 and 3 after factoring \(d_1\); the bound is \(340d_1\). In both calculations the differences \(d_i\) start at the **actual \(b\)-hole**; a shared \(S,b\) hole goes into the appropriate group by its actual order.
+
+The same true width-five D9 tail \((95,479,991,2015)\) gives \(Z=1417,N(ba)=440\), hits \((452,369,590,592,548,494)\) in score order and \(P_2=2872\). Only \(S,T\) can be late. The all-early, \(S\)-only late, \(T\)-only late, and both-late components have respectively \(600/3075,\ 496/-116,\ 136/574,\ 185/-661\) original count/score. The true same-hole \(ST\) and \(TS\) in hole 1 have 37 words each with scores \(223,-221\), not a tied vote.
+
+This analytic bound replaces the old **80 retained groups / 3,892 gap vectors on \(V=0\) only**. The other faces of the original verification are untouched. The old stronger numerical envelope is retained as historical verification, not claimed as the bound of the new branch. This is a local discharge of exterior cutoff signs with fixed head coefficients still verified, not a paper grade for the whole native key.
+
+**Frozen comparisons, without a current grade claim.** The 085 \(\mathtt{v\_first}\) phase-0/mode-0 rows are cid87/r4 and r6 (flat0 407,409), with full physical head \((0,0,1,1,3,5,7,7)\) and no ninth displayed label. The references are \(\mathtt{01234675},\mathtt{01234765}\), with original colex \(\mathtt{[[10,1],[14,1],[15,1]]}\) and \(\mathtt{[[11,1],[13,1],[15,1]]}\). The two actual D7 names exchange \(R,T\) to give one normalized W5 key. The original three unit directions are \(RW,ST,TR\) and \(TW,SR,RT\); the six directions of \(P_2\), with that same exchange on the second representative, are legal inverses of the respective frozen references, **not** equality of the prices. The absence of a ninth display is not exhaustion of the physical exterior. No current per-key W5 receipt is established here, and no U/F/P or W4 change follows.
+
+
 ## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
 
 Keep the true physical seven-point ideal \((a,b,u,v,W,S,R)\) with original masks \((0,0,1,1,3,5,7)\), let \(H_6\) omit \(R\), and fix \(X=R\). The literal \(R\) has full true mask 7, is \(H_6\)-exterior-minimal, and is actually incomparable with \(v\). The [existing six-head witness proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/061a2a5759c4d049ebab356ed5ec74346f18022c/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L143-L189) uses **only** this genuine condition on the first exterior point of \(H_6\): it waits at least one of \(v,W,S\), or it waits both \(b,u\). Under the original D9 budget and actual exterior-above-\(a\) entrance, the same fixed \(Q=8\delta(ub)+\delta(vu)+3\delta(WS)\) is at least 21 on every complete true exterior order **after also erasing** \(X\) and restoring all its legal real placements with the true weights. It need not be positive after conditioning on a single location of \(X\) in the un-erased word.
