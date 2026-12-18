@@ -579,3 +579,33 @@ Ordinary donations recover their own first \(F\)-successor and its literal erase
 \end{split}
 \]
 All have actual width four, degree nine and strict \(3N(b\prec a)<Z\). Their independently recounted \((Z,N(ba),N(ub),N(vu))\) are respectively \((87924,25564,29712,26868)\), \((75148,21836,25376,23120)\), \((161676,45240,50190,75996)\). The new edge \(4<9\) in \(B\) deletes precisely the \(12776\) words with \(9\prec4\), with centered \((U,V)=(232,-1532)\) on that deleted set. Thus the two prices \(148U+25V,\ 61U+10V\) on \(A,B,C\) give \((-3624,732),(340,1900),(14112,-14346)\). Nonnegativity of \(\alpha U+V\) would require \(\alpha\ge610/101\) on \(A\) and \(\alpha\le3684/617\) on \(C\), which are disjoint; \(U\) alone also fails on \(C\). This rules out a single nonzero nonnegative mixture of the two inverse directions, not balanced pairs. The static selector's short slot totals are closed finite algebra, not a multidimensional sign kernel. This extension makes no change to the earlier 13 native keys, their proof dependencies, or any width ledger.
+
+## Width-four cid231/r1+r3: the actual private branch omitted by the equal-root transfer
+
+This is one frozen 085 \(\texttt{v\_first}\) phase-0/mode-0 key with **two** original aliases, not a retrofit of the old [W4 no-\(s\)-only transfer](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L283-L289). In physical order \((a,b,u,v,r,s,X,Y)\), the complete masks are \((0,0,1,1,7,7,23,23)\). Both normalize to masks \((0,0,1,1,7,23,7,23)\) with fixed positions \((0,1,2,3)\). Bare typed and colex-complete group SHA-256: \(\texttt{c186526e336dc33262b8bad7b85af39bc6568eba4d107d8bef88211986d8f48b}\) and \(\texttt{ccc2710e02a4ccb0bb024b0f52469c2cb042d23345015010df2fff9278d393ba}\). The original member is \(\texttt{singleton\_two\_leaf/independent/packet.json}\), SHA-256 \(\texttt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\).
+
+| Original alias | Flat0 / one-based ordinal | Full reference and colex | Fixed price per original word |
+| --- | ---: | --- | --- |
+| cid231/r1 | 958 / 959 | \(\texttt{01234657}\), \(\texttt{[[1,3],[4,1],[8,2],[10,3]]}\) | \(3\delta(ub)+\delta(rv)+2\delta(sX)+3\delta(Ys)\) |
+| cid231/r3 | 960 / 961 | \(\texttt{01234756}\), \(\texttt{[[1,3],[4,1],[8,3],[10,2]]}\) | \(3\delta(ub)+\delta(rv)+3\delta(Xs)+2\delta(sY)\) |
+
+Here \(\delta(ij)=3[i\prec j]-1\) per word. Resolve the branch once in the whole poset \(P\), not separately for each exterior word. If there is **no** real \(s\)-only point in the full true \(K_v=P\setminus U(v)\), every nonroot there follows \(r\) and \(X,Y\) are true \(r\)-only witnesses. The original equal-root theorem above applies to the whole law. Its comparison directions \(ub,vu,rv,sr\) oppose both complete original reference orders. This suffices to exclude the complete strict-majority reference; it does not assert that either displayed frozen price is strictly positive in this branch.
+
+If there **is** a true \(s\)-only point (a point of \(K_v\) above \(s\) but not \(r\)), the canonical full ordering after the four fixed names forces exactly the two roof roots \(r,s\): a smaller new root would preempt the first 7 and a third 7 would preempt the first 23. Every \(s\)-only point is incomparable with \(v,X,Y\), so the \(s\)-only points form a true chain \(Z_1<\dots<Z_\ell\) in width four. Their complete predecessors are \(\{a,b,u,s,Z_1,\ldots,Z_{j-1}\}\) at \(Z_j\). Hence all can be adjoined to the real ideal \(H_\ell\); \(v\)'s six earlier incomparables imply \(1\le\ell\le3\) in D9. The actual \(K_v\), both literal role assignments, and all other exterior relations remain in the original completion measure.
+
+For each actual complete exterior word relative to \(H_\ell\), put \(h_i\) equal to its real number of exterior names before the first successor of \(i\), or the terminal hole when none exists. The finite domain has
+\[
+ h_a=0,\quad h_b\le6,\quad h_u\le7,\quad h_v\le3-\ell,\quad
+ h_r\le7-\ell,\quad h_s\le5,\quad h_X,h_Y\le6-\ell,\quad h_{Z_j}\le5.
+\]
+Use nonnegative integer caps, monotone along every true head relation, plus \(\min(h_b,h_u,h_v)=0\), \(\min(h_v,h_X,h_Y,h_{Z_\ell})=0\), and \(h_v>0\Rightarrow h_r=0\). For the first minimum, an exterior point missing \(b,u,v\) would have full support at most 1 and preempt a listed root; the second uses the real four-antichain. For the last implication the first exterior point is in \(K_v\), and the entire \(s\)-only chain has already been retained, so it must follow \(r\). These are conservative caps, not a claim that every allowed vector is realizable.
+
+For reproducibility, use states \((I,k)\) with a true head ideal \(I\) and \(k\) consumed exterior names. Insert a head point if all its true predecessors are in \(I\) and \(k\le h_i\); insert the next original exterior name only when all \(i\) with \(h_i\le k\) have already been inserted. Retain both original named orders whenever allowed in the same hole. Accumulate counts \(N\) and weighted actual inversion hits \(W\) as each comparison's second endpoint is added. Then the score is \(3W-9N\); a tail after the last nontrivial cap has one continuation in its own exterior order. The two prices are matched by exchanging \(X,Y\) **throughout** this physical-head/cap enumeration, not by asserting a symmetry of an individual real exterior word.
+
+| \(\ell\) | \(h_v=0\) count / minimum price | \(h_v>0\) count / minimum price |
+| ---: | ---: | ---: |
+| 1 | \(6620/1146\) | \(512/1362\) |
+| 2 | \(8016/2400\) | \(520/2805\) |
+| 3 | \(7700/4512\) | impossible |
+
+Independent replay gives **23,368** bearing finite shapes for the private branch, not two copies for the two aliases. Adding only absolute tail mask 39 gives an actual W4 model of maximum incomparability degree 7 with the same canonical first eight; it has 460 complete words and score 1146 in both original prices. Thus the private branch cannot be discarded by prefix alone. Together with the no-private whole-law branch this is **complete structured-finite mathematics** for the one frozen W4 key. Neither a live pregrade nor a grade change is asserted; no shared finite checks or other keys are retired.
