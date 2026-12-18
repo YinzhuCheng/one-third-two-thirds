@@ -14,7 +14,7 @@ For a fixed actual exterior order, write (h_j) for the last allowed gap for mark
 | `abuwvxcd`, `abuvwxcd` | `u<b, c<x` |
 | `abuwvcxd` | `u<b, v<w, c<v` |
 | `abuwxvcd` | `u<b, v<x, c<v` |
-| `abuvwcdx` | `c<w, x<d` |
+| `abuvwcdx` | `c<w, x<d` (historical); [Width-four acceptance and true entrance](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5db8a113b8bcfafa1104c4d577c4a12bfbe3c6de/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1683-L1701): the later whole-key paper proof uses `c<v, x<d`, not this historical bank. |
 
 For each listed reference, the expected sum of the indicators is at least one third times the number of comparisons. This contradicts the assumption that every listed reverse event has probability strictly below (1/3). Seven references were recorded in the [preceding checkpoint](./D9_TWO_DISTINGUISHERS_SEVEN_REFERENCES.md). The two replacements below use the original signs and unit weights.
 
