@@ -1970,6 +1970,20 @@ every initial segment is positive. At \(k=4\) the unique first gate waiting for 
 
 For width-four D9 tail \((47,47,431,191,175,2223)\) in order \((q,p,A_*,Y_*,C_*,d)\), the whole law has \((Z,N(S\prec q))=(28392,9942)\), yet the two actual \(q,B\) carrier totals are \(-7,+7\). The first has original \((Z,Q)=(871,367),(871,264)\) three more times; the second has \((766,328),(766,236)\) three more times and \((661,208)\). Adding just \(p<Y_*\) changes 191 to 447 and gives whole \((23357,8282)\) and the same deficit with the first four donor layers, now \(+44\). This validates the true pairing and its equality boundary, not individual nonnegativity before pairing. The width-four exclusion is separate from the width-independent weighted statement under \(\Pr(S\prec q)<1/3\).
 
+**6. A minimal name with two true incomparable peers.** On the same true seven-head, \(R\) below all exterior names and D9, let \(U\) again be the true exterior ideal missing \(S\). Assume every true minimum of \(U\) waits for \(v\), and \(q\in\min U\) has **exactly two incomparable names in \(U\)**, without a restriction on their mutual order. Then
+\[
+ \Pr(S\prec q)\ \ge\ \frac13+\frac{2}{13065},
+ \qquad
+ \Pr(S\prec q)\ \le\ \frac{235}{132}\Pr(S\prec p)
+ \quad\text{for every exterior }p .
+\]
+
+If \(h_S\le5\), the lower bound follows already from \(264/779\) as in (5): every positive \(S\) hole forces the first exterior name in \(U\) and thus \(v\) early. For \(h_S=6\), all six of \(U\) form the actual complete prefix of the exterior word before its ordinary suffix. Delete the two true incomparable names of \(q\), holding fixed their actual relative order (whether forced or one of two), the full true suffix, and the remaining four-name \(U\)-projection. That projection starts with \(q\), which is below the other three; none of those three can precede either removed name since \(q\) misses them. Their recoveries are two weakly increasing slots \(0\le i\le j\le b\le4\), with \(i\le a\le b\) after clipping its actual last slot to \(b\). Equal slots use only the fixed named order. The three actual numbers of recoveries with \(q\) at exterior ranks \(3,2,1\) are \(1,b,ab-\binom a2\), respectively, with the last at most \(b(b+1)/2\le5b/2\). These count \(q\)'s real placements before the initial ordinary suffix; other words were already in the \(h_S\le5\) part.
+
+On each restored outer word \(Z=346+105h_y\le871\). The score \(3N(S\prec q)-Z\) at these ranks has respective lower bounds \(248,137,-79\) from the positive-hole formulas: start with \(26-21h_y\), add the first \(J_1\) at rank two and \(J_1+J_2\) at rank three, all with coefficient 3. The true deleted group thus pays at least \(248+137b-79(5b/2)\ge6\); it has at most \(\binom62=15\) restorations of exterior order and at most \(15\cdot871=13065\) full extensions. Recombining with the actual original weights proves the uniform margin. For the opposite comparison, only the two real misses can occur in a legal \(S\)-prefix before \(q\), so per exterior word \(N_E(S\prec q)\le J_0+2J_1\le(235/132)J_0\); \(J_0\le N_E(S\prec p)\) holds for any exterior \(p\). This proves the second bound without assuming equal exterior laws. In particular neither orientation of strict one-low/one-high is possible with this \(q\), but this argument alone does not rule out both being high.
+
+True width-four D9 tails \((47,63,63,175,1199,3247)\) and \((47,63,319,175,1199,3247)\) have \(q\) the first appended name; its two missed names are respectively incomparable and chained. In order \((Z,N(S\prec q),N(S\prec x_1),N(S\prec x_2))\) for the next two appended names, the exact counts are \((14580,5284,9540,9540)\) and \((7290,2642,3930,5610)\).
+
 These are signed paper subdomains for **new comparisons**, not a restoration of the two failed candidates. They neither use nor withdraw S's proposed finite certificates, P's 3960 carrier checks, or any native ledger row.
 
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
