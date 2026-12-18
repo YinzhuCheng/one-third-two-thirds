@@ -2805,3 +2805,33 @@ For \(A=B\) the first excursion is always reflectable and \(\pi=1/2\). Absolute 
 For a concrete calibration with \((A,B)=(3,2)\), use the true head \((0,1,3,0,8)\). The bare head, the single equal-depth outside mask 9, the exterior chain of masks \((9,59)\), and the single asymmetric outside mask 11 give original \((N,N(x_1\prec y_1))=(10,6),(35,20),(51,28),(26,16)\), respectively. The last probability \(8/13>3/5\) shows why the main equal-depth premise matters. With the old single mask 9, a new common depth-two terminal chain gives \((35+16k,20+8k)\), so its observed drop per step has cross-product margin 40. Strengthening an old depth is **not** this operation: at \((A,B)=(6,5)\) take four genuine common points forming a chain at depths \((4,5,5,5)\). Changing just its first depth to 5 raises the original fraction from \(1771/3444\) to \(756/1470\); this is not a counterexample to appending a terminal chain.
 
 For several positive depths with genuinely different prefix-maximum sequences of true \(G\)-orders, the general terminal monotonicity question remains **open** here. Layer-specific restoration weights change the proportions of those orders; the proved fixed-order monotonicity cannot simply be averaged. A finite test on 36,000 examples was a search, not a coverage proof. This mechanism has no catalogue-grade effect.
+
+**Eventual decrease with arbitrary old exterior orders and depths.** Keep the same equal-depth two-chain module and append a true terminal chain of length \(k\) waiting for all old \(G\) and common depth \(p_*\). The old \(G\)-order may now vary arbitrarily; the old depths need not be constant on positive values or have the same prefix maxima in different true orders. The result here is eventual strict decrease, not a new claim of monotonicity at every step.
+
+Suppose \(A>B\), put \(n=A+B\), \(p=\max(\{p_*\}\cup\{p_g:g\in G\})>0\) and \(m=n-2p\ge1\). In each original old word let \(L\) be the earliest actual position for the appended chain, **measured by the number of two-chain names before that hole**, not the number of exterior names. This is the cut after the later of the last actual old exterior name and the genuine common release at \(p_*\). Necessarily \(L=2p+i\) with \(0\le i\le m\). Let \(C_i\) count the actual old words at this cut, and \(R_i\) the subset with no internal return of the two-chain path to equality. The release data and the actual holes remain unchanged by reflecting the first excursion. Thus this paired part gives equal first orientations within each original layer, while every no-return word starts on the longer \(X\)-chain. The exact additional-chain multiplicity and identity are
+\[
+ f_i(k)=\binom{k+m-i}{m-i},\qquad
+ 2\pi_k-1=\frac{\sum_{i=0}^m R_i f_i(k)}{\sum_{i=0}^m C_i f_i(k)} .
+\]
+Indeed after the first available hole only the \(m-i\) genuine remaining chain labels can separate the new terminal labels. No original \(G\)-orders are averaged with artificial equal weights.
+
+Here \(R_0=0\), because at chain time \(2p\) both sides must already have released depth \(p\), and this is an internal equality. There is an actual old word counted by \(C_0\): interleave \((XY)^p\), restore all of \(G\) in this hole in one true internal order, and then finish. There is also a word counted by \(R_1\): use the chain prefix \(X(XY)^p\), place all of \(G\) at its end in a true order, then finish first with the remaining \(X\)'s and then with the remaining \(Y\)'s. This prefix has no return, and each side has reached \(p\) at time \(2p+1\). When a needed depth \(p\) comes from the old \(G\) its actual last-name cut fixes \(L\); if it comes only from the new tail then its own depth release does so. Consequently
+\[
+ 2\pi_k-1=\frac{mR_1}{C_0}\frac1k+O(k^{-2}),\qquad
+ 0<2\pi_k-1\le \frac{R_{\rm tot}}{C_0}\frac m{k+m},
+ \qquad R_{\rm tot}=\sum_iR_i .
+\]
+The asymptotic uses the true leading degrees \(m,m-1\) of the denominator and numerator; the bound uses \(f_i(k)\le f_1(k)\) for \(i\ge1\). In particular the same fixed pair is balanced for every integer \(k\ge\max(0,\lceil m(3R_{\rm tot}/C_0-1)\rceil)\).
+
+For a direct sufficient test for decrease at step \(k\to k+1\), require
+\[
+ \sum_{i\ge2}(i-1)C_i f_i(k)<C_0 f_0(k).
+\]
+This makes the current mean of \(i\) over all actual words less than 1; its mean conditional on no internal return is at least 1. The true one-step multiplier \(f_i(k+1)/f_i(k)=1+(m-i)/(k+1)\) is affine decreasing in \(i\), so reweighting strictly decreases the no-return fraction. If \(m=1\) the test holds for every \(k\). For \(m\ge2\) the simpler sufficient condition
+\[
+ (k+m)(k+m-1)C_0>m(m-1)\sum_{i\ge2}(i-1)C_i
+\]
+uses \(f_i(k)/f_0(k)\le m(m-1)/((k+m)(k+m-1))\) for \(i\ge2\), and holds eventually. When \(p=0\) every common depth is zero and the fixed first pair stays at the bare fraction \(A/n\); when \(A=B\) actual reflection keeps it at \(1/2\).
+
+For a check with genuinely different old depth orders, \((A,B)=(3,2)\) and complete masks \((0,1,3,0,8,9,27)\) have two mutually incomparable old labels of depths 1 and 2. At \(p_*\le2\) the true profiles are \(C=(22,51),\ R=(0,7)\); the total and first-comparison numerator after adding the tail are \((73+22k,40+11k)\). With \((A,B)=(5,3)\), masks \((0,1,3,7,15,0,32,96,33,99,231)\) and \(p_*\le3\), the profiles are \(C=(470,1362,3061),\ R=(0,106,449)\). The simpler sufficient test gives \(k\ge3\). The exact ratio \((106k+555)/(470\binom{k+2}{2}+1362(k+1)+3061)\) actually decreases from \(k=0\) in this example. Both profiles were counted on full genuine old words, marking their actual first legal tail hole. General **every-step** monotonicity with several positive depths and different real \(G\)-orders remains open here. This is a paper mechanism, not a catalogue-grade change.
+
