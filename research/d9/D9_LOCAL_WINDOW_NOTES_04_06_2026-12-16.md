@@ -2856,6 +2856,38 @@ The last strict inequality uses \(W>3(n+1)\) for \(n\ge3\). The two other core p
 
 Choose the first \(j\) for which \(\sum_{i=0}^{j-1}w_i>W/3\). Such a \(j\le n\) exists since \(w_n=2\), and each real step satisfies \(w_i\le n+1<W/3\). Therefore the fixed pair \((x,c_j)\) has probability \(\sum_{i=0}^{j-1}w_i/W\) strictly between \(1/3\) and \(2/3\) by the original law. The three chains \((c_1,\ldots,c_n,h_2)\), \((x,h_1)\), and \((y)\) cover the poset; \(\{h_1,h_2,y\}\) is an actual antichain. Its true width is three and its maximum incomparable degree is \(n+3\) (attained at the isolated \(y\)). Thus \(3\le n\le6\) gives true D9 examples, all with \(j=2\). At \(n=3\) the masks, in the order \((x,c_1,c_2,c_3,h_1,h_2,y)\), are \((0,0,2,6,3,15,0)\), with original counts \((N,N(x\prec y),N(h_1\prec y),N(h_2\prec y),N(h_1\prec h_2),N(x\prec c_2))=(91,62,29,17,63,56)\). This is a boundary only for fixed comparisons restricted to the four core names, not a counterexample to existence of a balanced pair and not a grade transition.
 
+#### Two incomparable private gates: an exterior-chain rescue under D9
+
+Assume the **entire** poset consists of incomparable \(x,y\), a true chain \(C=(c_1<\cdots<c_n)\) with \(n\ge1\), two incomparable gates \(h_1,h_2\), and any number of common points. Both \(x\) and \(y\) are truly incomparable with every \(c_i\). Each gate truly waits for \(x\) and a **nonempty** prefix of \(C\), and each is incomparable with \(y\). Every common point truly waits for both \(x\) and \(y\); their other relations can be arbitrary if compatible with the stated skeleton. Under D9, if \(p=\Pr(x\prec y)>2/3\), at least one of the fixed pairs \((x,c_1),(x,c_2)\) is balanced. For \(n=1\) just retain \((x,c_1)\). There is no separate width assumption, no cap on the number of common points, and no requirement that the other three core comparisons fail. Incomparability of \(x,y\) with the chain is essential to the argument: without it the fixed exit could itself be comparable.
+
+Delete \(x,y\) and fix an actual named word \(\omega\) of all remaining points. Write \(u\) for the number of points before the first gate or common point, and \(v\) for the number before the first common point (put \(v=n+2\) when none exists). The first \(u\) points are from \(C\). Restore \(x\) in one of the holes \(0,\ldots,u\), and \(y\) in \(0,\ldots,v\). When they use one hole, keep **both** original named orders. Write \(N\) for total restores and \(F,A,B_2\) for \(N(x\prec y),N(x\prec c_1),N(x\prec c_2)\), omitting \(B_2\) if \(n=1\). The exact word counts are \(N_\omega=(u+1)(v+2)\) and \(F_\omega=\sum_{i=0}^u(v+1-i)\), and their companions are
+\[
+ \frac{F_\omega}{N_\omega}=1-\frac{u+2}{2(v+2)},\qquad
+ \frac{A_\omega}{N_\omega}=\frac1{u+1},\qquad
+ \frac{(B_2)_\omega}{N_\omega}=\min\!\left(1,\frac2{u+1}\right).
+\]
+The first one or two \(x\)-holes give the chain comparisons; hence \(B_2\le 2A\). Since \(y\) is incomparable with \(x\), both gates and every chain member, D9 gives \(n\le6\) and \(v\le8\). If \(u=0\) the first point must be common, so \(v=0\). Otherwise \(1\le u\le6\) and the difference of the first and third ratios is at most \(1-(u+2)/20-2/(u+1)\le19/60\), with this last bound at \(u=5\). Summing with the genuine multiplicities gives \(60(F-B_2)\le19N\); in particular \(p>2/3\) gives \(B_2/N>7/20\).
+
+For \(n\le2\), the same counts give \(F_\omega+A_\omega/2\le N_\omega\): \(u=0\) gives \(v=0\), and for \(u\ge1\), \(v+2\le6\le(u+1)(u+2)\). Hence \(A/N<2/3\) under the majority premise, and \(A/N\ge1/2\) if \(n=1\).
+
+For \(n\ge3\), first fix the actual word \(\sigma\) of the gates and all common points, before restoring the chain. If it starts with a gate, \(c_1\) must precede that gate; then every restoration has \(u\ge1\) and \(A_\omega/N_\omega\le1/2\). If \(\sigma\) starts with a common point, \(u=v\). Restore the chain by weakly increasing hole numbers. Each upper cap is the number of names preceding that chain member's first true successor in \(\sigma\) (all of \(\sigma\) if none); those names are genuinely incomparable with the chain member. Counting \(x,y\) as well gives each actual cap at most 7. There is no lower cap: a gate or common point preceding a chain member would force \(x\) below that member. A chain restoration contributes
+\(\phi(u)=(u+2)(2u-1)=4\binom u2+5u-2\) to \(2N-3A\), with \(u\) the number of chain members in hole zero. On all weakly increasing hole vectors in \(0,\ldots,7\), uniform weights satisfy finite FKG since the domain is a coordinatewise min/max-closed lattice. Imposing the actual caps is a decreasing event, and \(\phi(u)\) decreases when hole numbers increase. The condition of actual caps therefore only increases its average. Before imposing the caps, counting compositions of \(n\) into the eight holes gives \(\mathbb E\binom u j=\binom{n+7}{7+j}/\binom{n+7}{7}\), so
+\[
+\mathbb E\phi(u)=\frac{n(n-1)}{18}+\frac{5n}{8}-2>0
+\qquad(n\ge3).
+\]
+Each legal chain-hole vector has one actual chain restore for the fixed \(\sigma\); its signed contribution already includes the \(x,y\) multiplicities. The sum over actual \(\sigma\)'s proves \(A/N<2/3\), without treating different \(\sigma\)'s as equiprobable. Select \((x,c_1)\) when \(A/N\ge1/3\); otherwise \(B_2\le2A<2N/3\), so the fixed \((x,c_2)\) balances by the lower bound.
+
+Genuine examples, in the physical order \((x,c_1,c_2,c_3,h_1,h_2,y,\text{common names})\), with complete zero-based predecessor masks:
+
+| Masks | \(N\) | \(N(x\prec y)\) | \(N(h_1\prec y),N(h_2\prec y),N(h_1\prec h_2)\) | \(A,B_2\) | Width / max degree |
+|---|---:|---:|---|---|---|
+| \((0,0,2,6,3,7,0,83)\) | 336 | 228 | \(104,56,248\) | \(120,240\) | 4 / 6 |
+| \((0,0,2,6,3,15,0,95)\) | 145 | 97 | \(45,17,117\) | \(46,92\) | 3 / 6 |
+| \((0,0,2,6,3,7,0,95,95,479)\) | 660 | 446 | \(206,90,520\) | \(220,440\) | 4 / 6 |
+
+Of the two candidates, only \((x,c_1)\) works in the first row and only \((x,c_2)\) in the second; the last row attains the two balance endpoints with three genuine common points. The proof uses signed true-hole counts and the lattice comparison, not a finite predicate over release depths. This is a paper mechanism under the stated skeleton, not a grade change.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
