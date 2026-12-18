@@ -31,6 +31,35 @@ Exactly one:
 
 The complete active replay finds exactly 14 formerly unclassified singleton keys, with zero overlap with paper and structured-finite coverage. The tag and full original-alias digests above cover the entire family, not just the last two-B branch. After closing it the width-four paper count is 51,268, with 59,041 aliases; 966 keys and 1,197 aliases remain nonpaper. The denominator stays 52,234.
 
+## Optional common three-term price for cid988/r2 and cid991/r2
+
+On the true eleven-head masks \((0,0,1,1,7,7,23,23,39,119,m)\), take \(m=311\) for cid988/r2 or \(m=503\) for cid991/r2. Both exact frozen reference words are \(\texttt{012345678a9}\), in zero-based physical names; this does **not** include either r1, or the intermediate \(m=375,439\). The genuine incomparable inverse directions common to these two references are \(4\prec3,\ 8\prec7,\ 9\prec10\). In the one-\(B\) or true \(B<B\) route, with no exception or the actual permitted \(C^*\) placement, use the single fixed score
+\[
+ \widehat Q=\delta(4,3)+\delta(8,7)+\delta(9,10),\qquad
+ \delta(i,j)=3N(i\prec j)-Z .
+\]
+This is an optional **structured-finite** simplification of these branches, not a new proof grade or a replacement of the already valid whole-source split above. In particular the mixed unsupported and other routes are not needed as premises of this certificate and are not deduced from it.
+
+**Reproduction on a covering cutoff domain.** Fix the complete real exterior word. Read each \(h_i\) before the first actual exterior successor (or the word's end); all exterior points wait for \(a,b,v\) and at most two \(B\)'s miss \(u\), so \(h_0=h_1=h_3=0,\ 0\le h_2\le2\). Use \(h_i\le h_j\) for all true \(i<j\), and the degree caps \(9-\nu_H(i)\), namely \((8,6,7,0,6,5,4,3,4,5,5)\) and \((8,6,7,0,6,5,5,4,4,5,7)\). The domain **covers** the actual words; not every admissible vector is claimed realizable. Retain the fixed prefix of length \(\max_i h_i\); the rest is forced after the head. The true head-ideal/outer-pointer recurrence places a ready head \(i\) only at \(k\le h_i\) and advances the fixed outer name only if all still absent head names have \(h_i>k\). Charge each hit when its second named endpoint is placed. This retains every genuine same-hole ordering and the true completion weights. The six \((m,h_2;\#,\min\widehat Q_E)\) outputs are
+\[
+ (311,0;6590,6693),(311,1;1780,26787),(311,2;339,70911),\quad
+ (503,0;13010,4137),(503,1;4162,13500),(503,2;1029,34236).
+\]
+The \(26,910\) signs still carry this optional argument; the minimum is \(4137\). Each genuine exterior word has positive score, and they are recombined with their original integer counts.
+
+**What failed, on true models.** The simpler \(Q=\delta(4,3)+2\delta(9,10)\) still works on the \(m=503\) cutoff domain (three minima \(2418,6213,22653\)), but fails on \(m=311\). The following physical absolute tails are all true width four D9, preserve the canonical \(K_v\) since every exterior point really waits for \(v\), and obey strict \(3N(1\prec0)<Z\):
+\[
+\begin{array}{l|l|r}
+ \text{tail on }311&(Z,N(1\prec0))& Q\\\hline
+ (11,3391,7487)&(38564,11376)&-9468\\
+ (11,1343,7487)&(51242,15258)&-12516\\
+ (11,2059,7679,15871)&(86048,24960)&-1842\\
+ (11,2059,1535,15871)&(121188,35464)&-2718\\
+ (11,2059,3583,15871)&(114452,33384)&-3942
+\end{array}
+\]
+The last edge change only adds \(X_1<C^*\), eliminating the positive \(C^*\)-first fiber of the old trial price. On the first control, making roof 10 wait for both \(L\) names and taking true closure changes the tail to \((11,3583,7679)\) and raises \(Q\) from \(-9468\) to \(14337\). These are negative examples for the old trial score, not for \(\widehat Q\) or balanced-pair existence. No new native credit and no change to either width's existing ledger.
+
 ## Width-five z-one: actual exterior routes and limits of a common fixed score
 
 This section leaves the width-four admission above untouched. Keep the same genuine eleven-point ideal \(a,b,u,v,H\), seven actual roofs in the \((2,1,2)\) geometry, and sole \(s\)-private roof \(z\) with exactly one actual shared **roof** successor. Keep the same complete reference directions \(b<_{\tau}u<_{\tau}v,\ r<_{\tau}s\) and the two named true roots, not merely two equal displayed masks. The degree of \(v\) is exhausted by \(b,u,H\), so all actual exterior is above \(v\). The following are statements on the complete original poset, not per-exterior-word choices of comparison. Write \(U=\delta(ub),V=\delta(vu),S=\delta(sr)\), with \(\delta(ij)=3N(i\prec j)-Z\) and \(\prec\) the actual extension order.
