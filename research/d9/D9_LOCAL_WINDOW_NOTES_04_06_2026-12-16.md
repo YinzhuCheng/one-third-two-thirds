@@ -2974,6 +2974,46 @@ If the **complete poset** instead has exactly five private gates, all omitting \
 
 Both true D9 models have \(P,X>0\) but \(3Y-Z=-127,-750\), respectively. The extra bare gate defeats the uniform assertion for \((y,c_1)\), not the existence of balanced pairs. No catalogue grade or width denominator changes.
 
+#### At the short-chain threshold, a fixed bare gate can replace the third comparison
+
+Use the same genuine full skeleton and D9, with \(n=|C|=2\) or 3. Suppose there are exactly \(n\) bare private gates \(g_1,\ldots,g_n\), each with **complete predecessor set \(\{x\}\)**. All remaining private gates truly wait for a nonempty prefix of \(C\) and for **every** bare gate. Common points still wait for \(x,y\) and may have any compatible other relations. Put \(Z=N\), \(A_1=N(x\prec c_1)\), and \(Y=N(y\prec c_1)\). If \(3A_1>2Z\) and \(3Y<Z\) in the full original law, then **every fixed \((y,g_i)\) is strictly balanced**. No premise on \(N(x\prec y)\) is needed. The lower end below is a paper argument even without the two majority premises; the upper end remains structured finite.
+
+**Restore one fixed bare gate and the two roots.** Set \(G=N(y\prec g_i)\) for a fixed choice. Delete \(x,y,g_i\) and fix an actual named remaining word. Let \(u\) count its leading chain points before the first private or common point, \(v\) count all points before its first common point (take the end when none exists), and \(d\) be the last legal hole of \(g_i\) in this remaining word. Its legal holes are exactly \(0,\ldots,d\). If \(g_i\) takes hole \(j\le v\), there are \(s_j=1+\min(u,j)\) possible \(x\)-positions and the original restore counts are \((Z_j,G_j)=(s_j(v+3),s_j(j+2))\). Restoring \(g_i\) splits its old hole: \(j+1\) legal \(y\)-holes lie before it. Every \(x\)-eligible hole before it is one of these \(y\)-holes, and each such shared hole contributes the second actual \(x,y\) order, giving the \(j+2\) factor. For \(j>v\), \((Z_j,G_j)=((u+1)(v+2),(u+1)(v+2))\). Thus for \(j\le v\),
+\[
+3G_j-Z_j=s_j(3j+3-v).
+\]
+The weights \(s_j\) increase weakly, so their weighted average on \(0,\ldots,\min(d,v)\) has hole number at least \(\min(d,v)/2\). When \(d\ge v\) this gives strict positivity, and any later holes themselves give positive scores. When \(d<v\), the first actual successor exhausting \(g_i\)'s holes must be nonbare, which already waits for the other \(n-1\) bare gates and a chain point; hence \(d\ge n\). The true \(y\)-incomparability budget gives \(v\le7\) after deletion of \(g_i\). The average bound is therefore strictly positive for \(d\ge3\), and nonnegative for \(n=2,d=2,v\le6\).
+
+**The only local debt: \(n=2,d=2,v=7\).** Here all four nonbare gates, the other bare gate and both chain names precede the first common point or the end if none. Delete both chain names as well, fixing that same actual residual word. Its other bare gate precedes the first nonbare gate. In each debtor restoration \(c_1\) occurs before that first nonbare gate and \(c_2\) after it; there are at most four true late \(c_2\) positions. At each such position the two early \(c_1\)/other-bare orders give contributions \(-3,-2\), a debt of five. Restore instead both \(c_1,c_2\) before the first nonbare gate. There are exactly three true orders of the two chain names and the other bare gate there, with \(u=0,1,2\) and \(d=3\). The same formula gives \(2,8,15\), a reserve of 25 covering at most 20. Those three donor restorations are removed from the otherwise nonnegative groups and used only in this same residual-word group; neither an early order nor a late debt can be counted twice. If a debt occurs, that group already has strict positive net score. If no debt occurs, there is a strict positive term group as well: put all chain names first in a true word with \(x,y,g_i\) deleted, which is possible because no nonchain point can be their predecessor. Now either the first successor is not before the first common point, or \(d\ge n+(n-1)\ge3\). Thus the complete original law always has \(3G>Z\).
+
+**Finite upper end on the same true weights.** Set \(X=3A_1-2Z,\ D=Z-3Y,\ H_g=3G-2Z\). If there are \(r\) nonbare gates, use the following score over the entire original poset, never a different score for different words:
+\[
+\begin{array}{c|c|c}
+\text{domain}&\text{original count price}&\text{individual extension score}\\
+n=2&H_g+2X+2D&-4+3[y\prec g_i]+6[x\prec c_1]-6[y\prec c_1]\\
+n=3,\ r\ge1&2H_g+7X+4D&-14+6[y\prec g_i]+21[x\prec c_1]-12[y\prec c_1]\\
+n=3,\ r=0&2X+D&-3+6[x\prec c_1]-3[y\prec c_1]\\
+\end{array}
+\]
+Fix the actual independent lists of nonbare gate names and common names in the order they appear in a true word. In each list add that fixed order, preserving exactly the original words with those two lists. The chain depths of the nonbare list are then the cumulative sequence \(1\le a_1\le\cdots\le a_r\le n\); after normalizing, its \(i\)-th gate waits for \(x\), all bare gates, the chain through \(a_i\), and the earlier nonbare gates. An actual common prefix is specified by \((p,M,k)\), respectively its cumulative chain depth, the actual subset of bare gates required, and the prefix length required from the nonbare list, in addition to both roots. The coordinates are nondecreasing (inclusion for \(M\)); \(k>0\) requires \(M\) full and \(p\ge a_k\). Chop off the first fully supported marker and its later fixed suffix, which have exactly one position once the core is complete.
+
+At the \(t\)-th proper common prefix, test \(t\le7-n-\#\{\ell:a_\ell<j\}\) if the chain name \(c_j\) is still omitted; \(t\le9-2n\) for an omitted bare gate; and \(t\le8-n+a_i\) for an omitted nonbare gate \(h_i\). Every one of the first \(t\) common names is then actually incomparable with the omitted point. These budgets are those remaining after the indicated normalized core incomparabilities. The true budget at \(y\) also gives \(r\le8-2n\). Enumerate these nested proper cumulative prefixes for each \(a\), including one empty prefix for each actual choice of \(a\). In the forward ideal recurrence, add the applicable constant once at the empty state. Advance a truly available root, chain point, bare gate, or next nonbare gate, crediting each displayed comparison when its right endpoint enters. Advance the fixed common marker only with its true support already placed. Fix the same actual target, named \(g_1\) for the lookup; the enumeration includes every subset of bare names and can thus be re-used with any one target fixed.
+
+| \(n\) | \(r\) | Normalized cumulative prefixes | Maximum of the stated price |
+|---:|---:|---:|---:|
+| 2 | 0 | 756 | −63 |
+| 2 | 1 | 5994 | −71 |
+| 2 | 2 | 24517 | −79 |
+| 2 | 3 | 72508 | −87 |
+| 2 | 4 | 175439 | −95 |
+| 3 | 0 | 2240 | 0 |
+| 3 | 1 | 25470 | −864 |
+| 3 | 2 | 130797 | −960 |
+
+The **437,721** finite inputs give nonpositive prices under the original law after recombining the fixed lists, not equal weighting across lists. The \(r=0,n=3\) row rules out \(X,D>0\) in that branch. Elsewhere, once \(X,D>0\) hold on the full original law the price inequalities imply \(H_g<0\). Together with the paper lower endpoint this gives the asserted strict interval for each fixed naked gate.
+
+**Why the maximal-successor rule is not the theorem.** In the physical order \((x,y,c_1,c_2,g_1,g_2,h_1,h_2,h_3,h_4)\), take true complete masks \((0,0,0,4,1,1,53,37,165,437)\). This is width four and D9, with **no common point**. The original counts \((Z,N(x\prec y),A_1,Y;G_1,G_2)=(3130,2700,2090,680;1318,1000)\) meet both strict premises and even have \(3N(x\prec y)>2Z\). But \(g_1\) has two real successors \(h_1,h_4\), whereas \(g_2\) has all four; the unique largest-successor choice is \(g_2\), whose probability \(1000/3130<1/3\). The fixed \(g_1\) comparison is balanced. The equal-wait premise fails (not every nonbare gate waits for \(g_1\)), so this refutes the selection rule, not the sufficient condition or the existence of a balanced pair. No native catalogue status changes.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
