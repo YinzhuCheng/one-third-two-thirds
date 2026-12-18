@@ -1334,3 +1334,61 @@ For \(q\le p\) the endpoint is \(924+180q+6q^2(3q-1)+(p-q)(264+174q+18q^2)>684\)
 Here \(a,b,u,X,T\) are forced early. In the actual \(c\)-early words use the separate \(c,X\)-early account. For late \(c\) with early \(v\), put \(p=h_c,q=h_Y\le5\). Per real late \(c\) position, early \(Y\) gives 327 (51 head orders); late \(Y\) gives \(252U(q,p)-52Z(q,p)\) over all actual positions. Because \(Z(q,p)\le6p\), the net is at least \(15p\). For each fixed late \(v\), with \(p'=h_c+[k\le h_c]\), \(q'=h_Y+[k\le h_Y]\le6\) after the actual split at its hole \(k\), the corresponding prices are \(72p'\) and \(54U(q',p')-6Z(q',p')\). Since \(Z(q',p')\le7p'\), this leaves at least \(30p'\). Each supply is disjoint in the actual \(c,v,Y\) placements. For true tail \((175,447,959,1983,4031)\), complete \((Z,J)=(759,3129)\) but the 84-word late \(c,Y\) corner gives \(-60\); the true 167 version \((936,4107)\) has the genuinely late-\(v\) part of that corner \(42/78\).
 
 All cases use the same four frozen weights; add the real completion counts over \(E\). The gates and exact original source were independently confirmed. The variable cutoff sign verification is not needed for this W5 key; fixed head counts and explicit bounds are still part of its proof. The 24 historical V315 flags remain source evidence, not a count of shared computations retired.
+
+## W4 ordinal 266, cid81/r1: the original nested-roof H79 unit score
+
+Frozen 085 two-chain phase 0/mode 0 records[80].rows[0], zero-based flat 265, ordinal 266. Its sole original alias is 01234567 with natural physical colex [[3,1],[6,1],[9,1],[11,1]]. The true head is \((a,b,u,v,c,R,S,T)\) with masks \((0,0,1,1,2,3,15,79)\), so \(S<T\), while \(R\) is incomparable with both roofs. The four inverses against the original literal, all unit weight, are
+\[
+J=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(SR),\qquad \delta(xy)=3[x\prec y]-1.
+\]
+The normalized tag is ["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,3,15,79],0]]. This is not the H47 ordinal 265 or the H111 ordinal 267. Fix a genuine complete exterior word \(E\) with its original completion multiplicities; let \(h_z\) be the number of exterior labels before the first real successor of \(z\), or the whole word if it never occurs. All short-head integers below are sums over the stated fixed terminal order of the eight-head ideal, evaluated using the genuine predecessor relation and the original four terms.
+
+### \(h_c>0\): the actual first exterior point waits for \(S\)
+
+The first exterior \(F\) is genuinely outside-minimal and misses \(c\), so its real predecessors lie in the head and it belongs to the original full \(K_c=P\setminus U(c)\). If it also misses \(S\), it misses \(T\) by \(S<T\). Its support is then contained in \(\{a,b,u,v,R\}\), of physical mask at most 47. This \(F\) could be inserted after the first seven original names and followed by a legal completion of the whole \(K_c\); the next mask would be strictly below 79. That contradicts the original full lexicographic minimum. Therefore \(F\) waits for \(S\), whose true ancestors \(a,b,u,v\) are all early with it.
+
+Fix a genuine \(T\) placement (early or one real late placement), and the named late \(c,R\) placements and order among those two. \(T\) is unpriced and has no true relation to \(c,R\). The following fixed counts/prices for the late string \(L\) use \(T\) at the end only in the bare matrix convention, not as a move of the actual exterior-word position.
+\[
+\begin{array}{c|rr}
+L&T\text{ early}&T\text{ late, fixed}\\\hline
+\varnothing&194/208&124/98\\
+c&34/65&26/37\\
+R&36/45&28/41\\
+cR&8/4&8/4\\
+Rc&8/28&8/28
+\end{array}
+\]
+All these groups are positive, and the all-early group is always available, giving \(J_E\ge208\). A true W4/D9 one-point continuation of complete support 79 gives \(Z=560,J=700\) with original hits \((280,120,268,312)\); the actual early and late \(T\) groups each have \(280/350\). The two equal-code 79 names in this example are compared inside the original \(K_c\); no equivalence on arbitrary exterior tails is assumed.
+
+### \(h_c=0,\ h_v\le h_u\): nested leaf windows
+
+\(a,b,c\) are early (all actual exterior labels follow \(a\) by the native private-chain condition). \(u,v\) have identical true head relations. Let \(D=h_R\le4\); \(h_v\le5\) and \(h_S,h_T\le7\) by their head incomparability counts. If \(T\) is early, then \(S,u,v\) must be early. The all-early \(194/208\) is available and other \(R\) placements have positive score.
+
+For a real late \(T\) hole, \(S\) can be early; then \(u,v\) are early too and the separate \(S\)-early short-head supply is \(98+41D\). Otherwise fix the actual \(S,T\) holes \(s\le t\), with genuine \(S\prec T\) when they share a hole. The following fixed integer prices are for \(R\) early, late before \(S\), or late after \(S\):
+\[
+\begin{array}{c|rrr}
+u,v\text{ status}&R\text{ early}&R\prec S&S\prec R\\\hline
+\text{both early}&20&-23&37\\
+u\text{ only late}&29&3&21\\
+v\text{ only late}&5&-6&12\\
+\text{both late},u\prec v&1&-3&6\\
+\text{both late},v\prec u&16&6&15
+\end{array}
+\tag{266.1}
+\]
+For instance, with both leaves early and all \(R,S,T\) late, the 20 head orders of \(a,b,u,v,c\) hit \(vu,cv\) 10 and 9 times, respectively; \(R\prec S\) then has \(3(10+9)-4\cdot20=-23\).
+
+For just \(v\) late, exchange \(u,v\) to a real \(u\)-late word, keeping the original \(v\) hole (which is at most \(h_u\)) and the actual late roof slots. The \(R\)-early supply is \(5+29=34\), and at most five real \(R\) places can cost \(6-3=3\) each, so at least 19 remains. Unmatched \(u\)-only late words have positive price. For both leaves late, exchange each \(u\prec v\) word with the corresponding real \(v\prec u\) word. The newer \(v\) position is earlier and the newer \(u\) position is still within \(h_u\); the two genuine orders in a shared hole are retained independently. The corresponding pair gives \(17,3,21\) in the three \(R\) types, and unmatched \(v\prec u\) gives positive price. For both leaves early, a particular real late \(S\) hole \(i\) gives at least \(20-23\min(D,i)+37(D-i+1)_+\). The sums of its negative parts up to \(h_S\le7\) are bounded by \(0,18,130,208,251\) for \(D=0,\ldots,4\). The separate \(S\)-early \(98+41D\) supply suffices for each real late \(T\) hole. Thus the real \(T\)-early reserve of 208 is undiminished. The genuine D9 continuation \((19,283)\) has \(h_v=1<h_u=2\) and \(Z=1615,J=1748\).
+
+### \(h_c=0,\ h_v>h_u\): extra real late \(v\) positions
+
+Keep \(S<T\) and the same head matrix (266.1). Fix \(S,T\) late. For each actual late \(u\) hole \(i\le s\), write \(B=\min(D,s)\) and \(\epsilon=[i\le D]\). Only-\(u\)-late restores at least \(29+3(B+\epsilon)\); placing late \(v\) in the same genuine outer hole before \(u\), a distinct legal group because \(i\le h_u<h_v\), supplies at least \(16+6(B+2\epsilon)\). The at most five actual \(u\prec v\) holes including that opposite named order in a common hole cost at most \(2+3B+3\epsilon\) each. The combined reserve leaves \(35-6B\ge11\); different actual \(u\) holes cannot spend the same donor.
+
+For the early-\(u\) side, combine the early-\(v\) and all actual late-\(v\) groups. At a fixed true \(S\) hole \(s\), the actual \(R\)-before-\(S\) count is \(B=\min(D,s)\) without a split at \(v\); the \(R\)-after-\(S\) count is at least \(C=(D-s+1)_+\). For a late \(v\) hole \(j\le s\) its additional usable \(R\)-before position exists only at \(j\le D\). Dropping positive late-\(v\) terms gives
+\[
+ L_D(s)=20-23B+37C+
+ \sum_{j=1}^{\min(5,s)}\min(0,5-6B+12C-6[j\le D]) .
+\]
+Each actual late \(T\) hole \(t\) retains a true first \(S\) hole because \(h_S\ge h_v>0\), and the separate \(S\)-early supply \(98+41D\). Its price is at least \(98+41D+L_D(1)+\sum_{s=2}^{t}\min(0,L_D(s))\), a lower bound by nonnegative-part truncation even if some of those \(S\) holes are unavailable. For \(D=0,1,2,3,4\), the first \(T\) hole gives at least \(118,173,251,329,407\); the sums of the negative parts of all other real \(T\) holes are bounded by \(0,0,113,306,315\), respectively, from this same sum and \(t\le7\). This leaves at least 23, plus independent \(T\)-early reserve 208, so \(J_E\ge231\). In the true width-four D9 continuation \((55,79,207,591,3807,7935)\), \(h_u=0<h_v=1\) for the displayed \(E\); it gives \(614/454\), and the original full law is \(Z=16116,N(ba)=5364\), with strict \(b\) minority.
+
+These three true cases exhaust all complete exterior words; the empty word gives 208. Independent reviews checked the full original key and the same four prices. It uses fixed head counts and explicit real-hole inequalities, without sign tests on a varying exterior cutoff grid. No shared historical computation has been counted as retired, and no other width has been admitted here.
