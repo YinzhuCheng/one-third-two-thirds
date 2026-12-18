@@ -161,3 +161,48 @@ Thus a negative \(U\) alone pays the upper end strictly, regardless of \(V\).
 For the unconditional upper bound in the original release domain, \(q\ge3\). At \(d=1\) the upper slack \(2N_d-3B_d=95\), and at \(d\ge2\) it equals \(15(d+4)^2\). Only groups with the first roof in hole zero can be negative; with \(e\) roofs in that hole the exact loss is \(120+18e\). Fix the roofs in actual holes above 3 and sum over the remaining \(m\) roofs in the actual holes \(0,\ldots,3\): all such nondecreasing choices are feasible because their genuine caps are at least \(q\ge3\). The signed totals by first hole \(0,1,2,3\) are \((-138,95,540,735)\) when \(m=1\), \((-570,285,1080,735)\) when \(m=2\), and \((-1470,570,1620,735)\) when \(m=3\). These are direct interleaving coefficients: for first hole \(i\ge1\) multiply its slack by \(\binom{3-i+m-1}{m-1}\), and for first hole 0 with \(e\) roofs there use \(\binom{m-e+2}{2}\). The group sums are \(1232,1530,1455\), all strict; with no roofs in those holes \(d\ge3\) is already strict. There is no reference to the earlier 27-moment root-price classification.
 
 For the three cid1115 pressure models above, the \(L\prec Y_1\) numerators are respectively \(46599,394986,273684\) against original totals \(103041,865074,603156\). The single new \(Y_4<C_1\) removes \(121302\) true words with \(L\prec Y_1\) and \(140616\) with the reverse order. The two removed groups' \((N(sr),N(zL))\) are respectively \((44445,31185)\) and \((49704,67680)\), so the removal changes the original root/private scores by the sum \((20529,34677)\); the third pair stays balanced. By contrast, without the release-depth gate or the hypothesis \(U<0\), the unconditional upper bound is false: the cid1114 tail \((31,2079,6239,255,16639,49407)\) gives true width four, D9, \(N=763680,\ N(L\prec Y_1)=527760\), upper slack \(-55920\), and \(U=240720\). All integer restores and complete original models displayed here were independently checked. This is a result about the specified true exterior geometry, not an acceptance of a complete native key.
+
+## A nonempty true right set recovers the fixed root pair
+
+Use either genuine eleven-point head from the boundary above, again as a true ideal in full D9 and width at most five. The exterior labels not waiting for \(z\) are **exactly** a true \(Y\)-chain of length \(p=5\) or 6, with complete head supports 31 for its first two labels and 95 thereafter. The other exterior labels wait for \(z\); call them \(C\) if they also wait for \(L\), and \(D\) otherwise. Let \(m=|D|\ge1\). Then the fixed pair \((s,r)\) is strictly balanced, with no strict \(b\)-minority hypothesis. This is a true right-set continuation theorem, not a change of either frozen native grade.
+
+The head exhausts the nine incomparable places of \(v\), so every exterior label waits for \(v\). If \(d\in D\) did not wait for \(r\), it would be incomparable to \(r,L\), the three shared roofs and all \(p\) left labels, at least ten actual names. Thus \(D\) has exact head support \(191\) at each label. A right label can wait for at most the first two \(Y\)'s: denote the length of its true \(Y\) prefix by \(\kappa(d)\le2\). No right label can precede a \(Y\), and neither a common label nor a roof can be its true predecessor: transitivity would give the missing head point \(z\) to a left label, or \(L\) to a right label. Among the common labels at most \(5-p+\kappa(d)\) can omit a given \(d\), by its own degree budget. Each roof is incomparable to all \(Y\)'s and right labels, so the true budgets are \(p+m\le7\) for cid1114 and \(p+m\le8\) for cid1115.
+
+**Upper end by two actual position maps.** In a word with \(s\prec r\prec z\), exchange \(s,r\) in place. In a word with \(s\prec z\prec r\), replace these three names at the same ordered positions by \(r,s,z\). They have the same genuine root release; \(s\) does not cross a true successor before the original \(z\). In the second map \(z\) crosses no true successor either: all its possible exterior successors also wait for \(r\), as do the shared roofs. Each map is separately injective and has image in \(r\prec s\), giving \(N(s\prec r)\le2N(r\prec s)\). A legal completion with \(r\prec L\prec s\prec z\) in the head and all exterior labels later is in neither image: in the first image \(L\) must follow the new \(s\), and in the second it must follow the new \(z\). This gives strictness.
+
+**Lower end when the first common point is early.** Delete \(D\), fix a complete true exterior word \(E\) and one true internal order of \(D\), and let \(q\) be the number of consecutive \(Y\)'s before the first common point in \(E\) (\(q=p\) in its absence). If \(q\le2\), restore the right labels in any legal way and fix a legal order and holes of the three roofs. The genuine common deadline for \(s,z\) is at most \(q\); \(r\) has hole zero. Let \(b\) be the minimum of that deadline and the actual hole of \(F_1\). At hole zero for \(F_1\), the two root-leaf chains are wholly early and exchange symmetrically. At a positive \(F_1\) hole, fix an actual legal \(L\) hole and count the six relative orders interleaving \(r<L,s<z\), assigning nondecreasing hole indices and keeping equally timed names in their real order. If \(w\) of these names are at hole zero, the head-prefix multiplicity is \(8+3w\) as above. The resulting lower slack \(3N(s\prec r)-N\) for an \(L\) hole zero, an \(L\) hole between 1 and \(b\), and an \(L\) hole beyond \(b\), respectively, is
+\[
+ 60-7b(b+1),\qquad 54+3b-11\binom{b+1}{2},\qquad 51+14b-11\binom{b+1}{2}.
+\]
+These are positive in each used range \(0\le b\le2\), giving a paper proof for those complete exterior words.
+
+**Later common point: the finite true-hole box.** If \(q\ge3\), the genuine deadlines on the deleted-\(D\) exterior word for \(a,b,u,v,r\) are zero, for \(L\) are 2, and for \(s,z\) are \(q\). Write \(q\le f_1\le f_2\le f_3\le B_0-m\) for the roof deadlines, with \(B_0=7,8\) for the two heads. On cid1114 the last two roofs can be named in order of their actual deadlines without imposing a precedence edge between them. Let \(k_i\) be the prefix maximum of the actual \(Y\)-release lengths along the fixed \(D\)-order, and \(h_i\) the suffix minimum of the corresponding true exterior deadlines. Nondecreasing placement of this actual \(D\)-order makes both replacements exact. The necessary box conditions are
+\[
+ 3\le q\le\min(6,B_0-m),\quad
+ 0\le k_1\le\cdots\le k_m\le2,\qquad
+ q\le h_1\le\cdots\le h_m,\qquad h_i\le5+k_i .
+\]
+The deadline bound counts all \(p\) left names and at most \(5-p+\kappa(d_i)\) common names that can fail to wait for \(d_i\); the common name that forces the deadline is not counted as an earlier hole. The boxes can include inputs not jointly realized by one poset, but cover every actual deleted word and fixed \(D\)-order.
+
+To reproduce the signed count, use the true eleven-head masks and \(m\) further markers with head support 191, in the prescribed internal \(D\)-order. At state \((I,j)\), \(I\) is the ideal of placed markers and \(j\) is the actual hole in \(E\). Place a true available marker whose release and deadline admit \(j\), or advance to hole \(j+1\) if every marker with deadline \(j\) or earlier has been placed. In a placement of \(s\) before \(r\), add its continuation count to \(N(s\prec r)\); when all markers have been placed there is exactly one continuation of the fixed tail. The per-input outputs and the signed lower bounds are:
+
+| Head | \(m\) | Number of inputs for successive \(q=3,4,\ldots\) | Minimum \(3N(s\prec r)-N\) for the same \(q\)'s |
+|---|---:|---|---|
+| cid1114 | 1 | 240, 90, 24, 3 | 10468, 21728, 34336, 41190 |
+| cid1114 | 2 | 660, 160, 20 | 26160, 68912, 135300 |
+| cid1115 | 1 | 420, 180, 60, 12 | 5234, 10864, 17168, 15386 |
+| cid1115 | 2 | 1320, 400, 80, 6 | 13080, 34456, 67650, 104175 |
+| cid1115 | 3 | 2450, 500, 50 | 27648, 87570, 204300 |
+
+The **6,675** integer groups (of which **1,029** have one right name) remain load-bearing; the independent reverse recurrence is a check, not another case count. The complete original comparison is obtained by restoring each true \(E\) and each true \(D\)-order with its exact count. Thus the result is structured finite overall, although the upper endpoint and the early-common lower endpoint are paper.
+
+For literal checks, take cid1115 and the following exact absolute exterior masks. The first row is the model with the right point removed, a calibration only.
+
+| Model | True absolute tail | \(N,N(ba),N(s\prec r)\) | Width, maximum degree |
+|---|---|---|---|
+| Deleted \(d\) | \(31,2079,6239,14431,30815,8191,8191,73727\) | \(384759,112671,154206\) | \(3,9\) |
+| One \(d\) | \(31,2079,6239,14431,30815,6335,73727,73727,204799\) | \(1767897,514767,686673\) | \(3,9\) |
+| Three true \(D\) points | \(31,2079,6239,14431,30815,6335,6335,6335\) | \(10551600,3052800,3925800\) | \(5,9\) |
+
+In the one-right calibration the \(d\)-hole lies after the later of \(z,Y_2\) and before the first actual common point. In the deleted model the first two common names are the possible first ones. Their respective true word counts \(256506,128253\) expand to \(1178598,589299\) after restoration, with \(457782,228891\) oriented \(s\prec r\). This real reweighting explains why adding \(d\) lowers the comparison from \(154206/384759\) to \(686673/1767897\); there is no claim of arbitrary monotonicity. All three masks are closed and all displayed whole-poset counts were independently reproduced. No original-source transition is asserted.
+
