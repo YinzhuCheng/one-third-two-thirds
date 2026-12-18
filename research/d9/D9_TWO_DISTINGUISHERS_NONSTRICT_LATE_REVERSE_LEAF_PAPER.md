@@ -54,3 +54,26 @@ No exterior rank scan or ten packet minima are used. This replaces only the full
 
 
 **Independent scope check.** The grouped large positive reserves and the genuine negative packets are within the same retained real exterior word. This closes the stated remaining reverse-leaf sign kernel for true non-strict late u and v; it does not establish a whole-original P grade. The already-checked strict-late paper replacement is a different branch and is not recounted here.
+
+## NEON-D9-1218-C: a third true leaf with the same four-term score
+
+**Returned structured-finite mechanism; project first review and independent integer reproduction, not an independently signed source transfer.** Keep a true ideal \((a,b,u,v,c,d,w,x[,z])\) with complete masks \((0,0,1,1,2,18,5,5[,5])\); \(m=2\) uses leaves \(w,x\), \(m=3\) uses \(w,x,z\). All genuine exterior labels are above \(a\). Assume D9 and actual width \(m+2\). On each fixed complete exterior word keep the score
+\[
+ Q_0=3\{N(vu)+N(cv)+N(xw)+N(wc)\}-4Z
+\]
+with the same named directions; \(z\) has **no direct score term**. No whole-law minority assumption is needed for this sign.
+
+Read \(h_j\) from the first real exterior successor of \(j\), using the end of the word if there is none. Since \(v\) already misses \(m+4\) head names, \(h_v\le5-m\). The points \(b,c,d,w,x[,z]\) each already miss \(m+3\), giving cap \(6-m\). Also \(h_a=0,\ h_b\le h_c\le h_d,\ h_u\le h_w,h_x[,h_z]\). If the first exterior point missed \(b,v,u\), it would miss every point of the real antichain \(\{d,v,w,x[,z]\}\) and would enlarge it to size \(m+3\), since the head is an ideal. Thus \(\min(h_b,h_v,h_u)=0\). These are covering inequalities on cutoff vectors, not a claim that every formal vector has a physical model.
+
+**Reproduce the finite kernel.** With \(L=6-m\), loop over all integral \(0\le h_b\le h_c\le h_d\le L,\ 0\le h_u\le L,\ 0\le h_v\le L-1\) and \(h_u\le h_w,h_x[,h_z]\le L\) subject to the minimum-zero gate. From the state \((I,k)\) (head ideal \(I\), \(k\) actual outside labels already passed), append any unused core label whose full local predecessors are in \(I\) and \(k\le h_j\). Append the next outside label only when all \(j\) with \(h_j\le k\) are present. Start with \((Z,Q_0)=(1,-4)\). On each core append add three times the incoming count per newly completed hit, and add the incoming count and score on every transition. Read the full-head state after \(L\) exterior steps. Longer true words have a unique fixed tail after all head names; for a shorter word its caps are bounded by its length, so any padding past that length is terminal and gives no extra weight. This counts both orders of genuinely distinct same-gap names when allowed.
+
+| Domain | Covering cutoff inputs | Minimum \(Q_0\) |
+|---|---:|---:|
+| Two leaves (old comparison, not an additional certificate requirement) | 5900 | 182 |
+| Three leaves | 5280 | 1104 |
+| Included case \(h_z\ge\max(h_w,h_x)\) | 2600 | 1650 |
+
+The three-leaf minimum is attained in the covering vector \((h_a,h_b,h_u,h_v,h_c,h_d,h_w,h_x,h_z)=(0,0,0,0,0,0,0,3,0)\) with \(Z=3864\); this index does not assert geometric realizability. Summing over actual outer words keeps the original completion counts. This is a structured finite proof for the stated head geometry, not a paper removal of the new kernel.
+
+**Why the old sign cannot simply be multiplied.** Fix the genuine retained word without the leaves. The leaf intervals begin at the same true \(u\)-release; if their respective numbers of legal gaps in sorted order are \(a_1\le a_2\le a_3\), successively restoring them in increasing interval size gives \(a_1(a_2+1)(a_3+2)\). For an unscored \(z\) with a longest window of \(n_z\) genuine gaps this multiplies the entire two-leaf score of **that** fixed word by \(n_z+2\). The factor need not be constant between words. For the same true bare head, the two retained orders \((a,b,u,v,c,d)\) and \((a,b,c,v,u,d)\) have respective two-leaf \((Z,Q_0)=(20,-20),(6,21)\); adding the third leaf gives \((120,-120),(24,84)\). Their sum flips from \(+1\) to \(-36\). These are two actual subgroups, not a counterexample to the three-leaf whole-word sign. No native key has been matched, and no existing TWO proof grade or D9 count changes.
+
