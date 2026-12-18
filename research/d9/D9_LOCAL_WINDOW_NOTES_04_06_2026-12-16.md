@@ -3014,6 +3014,45 @@ The **437,721** finite inputs give nonpositive prices under the original law aft
 
 **Why the maximal-successor rule is not the theorem.** In the physical order \((x,y,c_1,c_2,g_1,g_2,h_1,h_2,h_3,h_4)\), take true complete masks \((0,0,0,4,1,1,53,37,165,437)\). This is width four and D9, with **no common point**. The original counts \((Z,N(x\prec y),A_1,Y;G_1,G_2)=(3130,2700,2090,680;1318,1000)\) meet both strict premises and even have \(3N(x\prec y)>2Z\). But \(g_1\) has two real successors \(h_1,h_4\), whereas \(g_2\) has all four; the unique largest-successor choice is \(g_2\), whose probability \(1000/3130<1/3\). The fixed \(g_1\) comparison is balanced. The equal-wait premise fails (not every nonbare gate waits for \(g_1\)), so this refutes the selection rule, not the sufficient condition or the existence of a balanced pair. No native catalogue status changes.
 
+#### A paper selection when every common point waits for all bare gates
+
+This is a different support condition from the preceding nonbare-equal-wait theorem. Keep the same genuine complete skeleton, D9, \(n=2\) or 3 and exactly \(n\) bare gates with complete predecessor set \(\{x\}\). Now **every common point** truly waits for all bare gates, whereas the nonbare private gates may wait for arbitrary subsets of them (as well as \(x\) and a nonempty true \(C\)-prefix). No majority premise is imposed. There is at least one fixed balanced pair \((y,g_i)\) in the strict interval \((1/3,2/3)\). The upper endpoint holds strictly for **every** bare gate; the lower argument guarantees at least one by summing over the fixed gate names. It need not certify each gate separately.
+
+**Upper endpoint by two injections.** Fix a bare gate \(g\). In the full original words with \(y\prec g\), on the subevent \(y\prec x\prec g\) replace those three occupied positions by \(x,g,y\). On the subevent \(x\prec y\prec g\), exchange \(y,g\). In both maps \(g\) remains truly after \(x\), and moving \(y\) later is legal because all its true successors are common points and so were truly after the old \(g\). Moving \(x\) earlier or \(g\) earlier cannot invalidate an exterior successor. The maps are separately injective into the original \(x\prec g\prec y\) words. The first map misses a genuine word starting with \(x,g',g,y\) for any other bare \(g'\); its unique attempted preimage puts \(g'\) before \(x\). Thus \(G:=N(y\prec g)<2(Z-G)\) and \(3G<2Z\).
+
+**Lower endpoint of the sum, with genuine restoration weights.** Fix the actual name word after removing \(C,x,y\). Let \(m\) be its number of private gates before the first common point (all private gates if there is none); every bare gate appears among those \(m\). Fix the actual late chain holes and let \(b\) chain points remain to be inserted into holes \(0,\ldots,m\) before the common point. Write \(\ell_i\) for the one-based rank of \(g_i\) among the private names, \(u\) for the number of early chain points in hole zero, and \(t_i\) for their number before that \(g_i\). The root-hole count is
+\[
+ Z_\omega=(u+1)(m+b+2),\qquad G_{i,\omega}=(u+1)(\ell_i+t_i+1).
+\]
+Indeed all \(u+1\) genuine \(x\)-holes are before each bare gate, and each common \(x,y\) hole represents two named orders. Writing \(L=\sum_i\ell_i\), the signed sum in that chain restoration is
+\[
+ 3\sum_iG_{i,\omega}-nZ_\omega
+   =(u+1)\left[3L+n(1-m-b)+3\sum_i t_i\right].
+\]
+On the unrestricted lattice of weakly increasing early-chain holes, use weight \(u+1\). The zero-hole counts under coordinatewise min/max are the maximum and minimum of the two original counts, so this weight satisfies the finite FKG lattice condition. The true upper hats and \(\sum_i t_i\) are decreasing in the hole vector. Conditioning on the hats can only increase the weighted average of \(\sum_i t_i\). Without hats, weight \(u+1\) is exactly the count of splitting the contents of hole zero into two ordered slots. Hence the \(b\) early points have uniform weak occupancy counts on \(m+2\) slots, and
+\[
+ \mathbb E_{u+1}\sum_i t_i=\frac{b}{m+2}(L+n).
+\]
+Together with \(L\ge n(n+1)/2\) this makes the bracket at least \(6+6b/7\) for \(n=3,m\le5\) and \(1+b/7\) for \(n=2,m\le5\). These bounds cover all \(n=3\) cases by the true \(y\)-degree budget \(m\le8-n\).
+
+The remaining \(n=2,m=6\) group is already strictly positive by the same bound when \(L\ge4\): substituting \(L=4\) gives \(2+b/4\). **Only \(L=3\)** forces the two bare gates to be the first two private names. The third private gate then truly waits for \(c_1\), so \(b\ge1\) and the actual \(c_1\) cap is 2. For \(b=1\) its holes \(0,1,2\) contribute \(6,0,-3\), giving 3. For \(b=2\), let \(d_2\) be the actual \(c_2\) cap within the early part. Since neither first gate waits for any chain name, \(2\le d_2\le6\). Summing the displayed signed count over \(0\le j_1\le2,\ j_1\le j_2\le d_2\) gives \(35-5d_2\ge5\). No exchange of weight between different remaining name words is used. Thus the original weighted sum satisfies \(3\sum_i G_i>nZ\), so at least one bare name has \(3G_i>Z\) and the already proved strict upper end.
+
+**A one-common-point exception breaks the supported-name rule.** For \(n=2\) take the complete masks
+\[
+ (0,0,0,4,1,1,53,37,165,437,423,1023,3071,7167,15359,31743)
+\]
+in true physical order \((x,y,c_1,c_2,g_1,g_2,h_1,h_2,h_3,h_4,T,C_1,\ldots,C_5)\). Here \(T\) waits for \(g_2\) but not \(g_1\). The \(C_i\) are a true chain waiting for the entire ten-label core but incomparable with \(T\). The full poset is width four and D9. With \(F=N(x\prec y),\,A_1=N(x\prec c_1),\,Y=N(y\prec c_1)\) and \(G_i=N(y\prec g_i)\), its original counts are:
+
+| Actual words | \(Z\) | \(F\) | \(A_1\) | \(Y\) | \(G_1\) | \(G_2\) | \(3G_2-Z\) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| all | 24305 | 20811 | 16251 | 5536 | 10870 | 8088 | −41 |
+| \(g_1\prec T\) | 23993 | 20567 | 16057 | 5444 | 10558 | 7952 | −137 |
+| \(T\prec g_1\) | 312 | 244 | 194 | 92 | 312 | 136 | 96 |
+
+The supported name \(g_2\) fails even though the earlier strict majority conditions on \(A_1,Y\) hold. The \(T\prec g_1\) group pays positive score; the net failure is **not** confined to or caused by that order. Each extra true tail point \(C_i\) gives one extra slot for \(T\) after the core and the preceding tail, independently of the original core word; its added \((Z,G_2)=(3130,1000)\) lowers the margin by 130. Without the tail the margin is 609, and with five points it is \(-41\). The other fixed bare name \(g_1\) still balances. This is a counterexample to the proposed supported-name selection, not to balanced-pair existence.
+
+These support hypotheses run in a different direction from those in the preceding **437,721**-input certificate, which concerns equal waits of nonbare private gates and arbitrary common points under two original-law premises. That kernel is not retired by this paper mechanism. No native grade, width denominator, or other proof dependency changes.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
