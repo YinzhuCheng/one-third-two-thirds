@@ -1248,6 +1248,50 @@ For the general theorem at degree ten, take absolute complete masks
 with \(b,R,S,X,Y\) at \(5,6,7,8,9\), and \(m=159,191\). Independent full-ideal enumeration gives true width five, only \(X\) of degree ten, and respectively \((Z,N(SR),N(XY),Q)=(18528,7248,5088,-48)\) and \((17616,6600,5016,-384)\). These disprove the broad fixed-score assertion if the one degree budget is loosened to ten; neither is a D9 counterexample or a statement about existence of another balanced pair.
 
 
+### A single \(b\)-successor missing \(u\): independent upper comparison for the 37 and 39 heads
+
+Retain the complete true head \(H=(a,b,u,v,R,S,X,Y)\) with masks \((0,0,1,1,5,5,21,m)\), \(m=37\) or 39. Assume D9 and the physical entrance that every genuine exterior point waits for at least one of \(v,R,S\), hence for \(a\). Allow at most one exterior point \(T\) that truly waits for \(b\) but not \(u\); any other exterior successor of \(b\) truly waits for \(u\). On this domain the new fixed comparison satisfies **\(3N(b\prec u)<2Z\)**, without the strict \(b\)-minority premise. This is a structured-finite comparison mechanism, not a proof of its lower endpoint. The two original \(v_{\rm first}\) aliases cid172/r2 and cid173/r2 above already have their separate paper receipts for **\(SR+XY\)**; this mechanism neither redoes that price nor changes either original grade or denominator.
+
+**Exact deleted originals and two inverse failures.** Fix an actual whole exterior word. Add \(u<T\) where applicable, discarding exactly \(D\) actual words with \(T\prec u\); every one has \(b<T<u\). On surviving words with \(b\prec u\), send \(b,a,u\) to \(a,u,b\) in its three occupied positions, or send \(a,b,u\) to \(a,u,b\) in its occupied positions, according to the input order. Each is an injection on its own domain into \(u\prec b\). Moving \(a,u\) earlier preserves their predecessors, and moving \(b\) later cannot pass a true successor: each exterior \(b\)-successor now waits for \(u\), and on the 39 head \(Y\) already waits for \(S\) and thus \(u\). The fixed exterior order is unchanged. With \(L_1,L_2\) the two missing-image counts in their common receiver set, the **original**, before-edge identity is
+\[
+ 2Z-3N(b\prec u)=L_1+L_2-D.
+\]
+When \(D=0\), the legal receiver word starting \(a,v,u,b\), then the four actual marks and the given exterior order, is missing from the first inverse: it would move \(a\) after \(v\). There is already strict slack.
+
+When \(D>0\), the first exterior successor of \(b\) is \(T\); if there are \(j=h_b\) exterior points before it, then \(j<h_u\). Every earlier exterior point must omit \(u\), since otherwise it would forbid \(T\prec u\); therefore it waits for \(v\) by the entrance. If \(j=0\), \(T\) itself waits for \(v\), since its physical omissions of \(u\) also preclude waiting for \(R,S\). Thus \(h_v=0\), including the initial-\(T\) case. In the second inverse a receiver is missed exactly when \(R\) or \(S\) precedes \(b\): the inverse moves \(u\) to where \(b\) was. If \(X\) or \(Y\) precedes that slot, its required \(R\) or \(S\) is already there. The first inverse misses all words with \(v\prec u\) as well; if \(v\) is not before \(u\), there cannot be an exterior point between \(a,u\) since the first exterior point waits for \(v\).
+
+**Finite original-word kernel.** Fix one of the six actual orders of \(R<X,\ S<Y\), and their nondecreasing genuine exterior holes, retaining each legitimate named order at a shared hole. Let \(k\) be the first mark's hole, and \(r_0,r_j\) the numbers of marks at holes at most \(0,j\). Merge the four marks with the fixed exterior word into one event list. Its count \(s\) before the first \(b\)-successor is \(j+r_j\) for type 37; for 39 also take the minimum with the number before \(Y\). Put \(r=\min(k,j)\). With a sum over an empty interval taken as zero, the three true restore counts for this event sequence are
+\[
+\begin{aligned}
+D&=(j+3)\bigl(\min(k,h_u)-j\bigr)_+,\\
+L_2&=\sum_{z=k+1}^{s}\sum_{i=0}^{r}
+             \bigl(r_0+1+[i\le r_0]+[z\le r_0]\bigr),\\
+L_1&=\sum_{i=0}^{r}(\min(i,r_0)+1)(s-i+1)
+   +\sum_{z=k+1}^{s}\sum_{i=0}^{\min(r,r_0)}
+             \bigl(r_0-i+1+[z\le r_0]\bigr).
+\end{aligned}
+\tag{1}
+\]
+The deleted \(b\)-slots are the three around \(a,v\) and the \(j\) late exterior slots before \(T\). For \(L_2\), fix the \(u,b\) event holes \(i,z\); the two indicators record the extra named \(v\)-orders at a shared event hole. For \(L_1\), the two disjoint sums impose respectively \(v<u<b\), and \(u<v\) with a true root already before \(b\).
+
+Use the true bounds \(0\le j<h_u\le h_R,h_S\le5\), \(h_R\le h_X\le5\), \(h_S\le h_Y\le5+[m=39]\). In fact \(j\le2,3\) on the two heads: \(b\) has respectively zero and one head comparables, and every exterior point before its first successor consumes another actual incomparable place. The following reproducible certificate also tested the one-larger caps \(j\le3,4\); the last entry in each row is therefore a deliberately relaxed check, not an assertion of true D9 realizability. Sum (1) over all orders and legal holes before taking the minima:
+
+| Head | \(j\) in order | Relaxed cutoff input counts | Minimum \(L_1-D\) | Minimum \(L_2\) |
+|---|---|---|---|---|
+| 37 | \(0,1,2,3\) | \(371,146,46,10\) | \(372,1416,4014,9552\) | \(360,1290,3564,8358\) |
+| 39 | \(0,1,2,3,4\) | \(511,211,71,17,2\) | \(273,1037,2915,6878,14412\) | \(261,911,2465,5684,11718\) |
+
+This is **1385** relaxed four-mark cutoff inputs. The **539679** visits to actual order/hole patterns across that test include repetitions across cutoffs and are not a number of distinct posets or original obligations. For each affected exterior order the first inverse's misses already pay the deleted set and the second supplies strict slack. Recombine with the original restoration counts.
+
+**A genuine 48-word deleted set.** On head 39 append absolute masks \((53,11)\) and take \(T\) to be the second of those named exterior points. The full original \((Z,N(ba),N(bu),N(bv))=(2665,448,1008,1687)\) becomes \((2617,432,960,1655)\) upon adding \(u<T\). All 48 deletions come from \(T<u\). The three legal \(b\)-slots among \(a,v\) each give 16 actual suffixes: after \(T,u\) the only constraints are \(R<X,\ S<Y\) and the 53-point waiting for \(R,S\). Starting with \(R\), the second label \(X\) or \(S\) contributes two or six suffixes; starting with \(S\) gives eight. All deleted words hit \(bu\), 16 hit \(ba\), and 32 hit \(bv\). In the actual exterior order \((T,53)\) the two inverse deficits are \(L_1=546,L_2=480\), with \(D=48\).
+
+**A unique naked 11 does not force either fixed pair to balance.** On head 37 take the true absolute exterior masks \((119,87,375,1919,11)\). The last designated name \(T\) has complete \(D(T)=\{a,b,v\}\) and **no actual successor**. Each other exterior point truly waits for \(R,u,b\). The whole original model has width four and D9 and
+\[
+ (Z,N(ba),N(bu),N(bv))=(20426,3112,6804,13626),\qquad
+ 3N(bu)-Z=-14,\quad 2Z-3N(bv)=-26 .
+\]
+It has strict \(b\)-minority, but the two fixed candidates fail on opposite ends. Count by the number \(j\) of true exterior points before \(T\); over the three actual exterior orders after deleting \(T\), the group sizes for \(j=0,\ldots,4\) are \(5654,3180,3544,4024,4024\), with first signed margins \(1006,-228,-256,-268,-268\) and second margins \(1390,249,-235,-715,-715\). The first three ordinary points omit \(v\), whereas 1919 truly waits for \(v\). Adding just \(T<1919\) removes exactly the last layer (topologically ordered absolute masks \((119,87,375,11,3967)\)). It gives \((16402,2520,5552,10705)\) and two positive margins \(254,689\). So the obstruction lies in \(T\)'s genuinely admissible late location, not in a made-up cut on its own successors. This only refutes the two-comparison guarantee, not existence of a balanced pair or the original native price.
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
