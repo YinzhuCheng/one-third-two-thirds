@@ -130,6 +130,61 @@ This is an independently checked **structured-finite** replacement on the two di
 
 This gives a complete mathematical route for each **width-four** native obligation with the original strict inverse comparisons. The \(S,T\) steps use fixed head sums and direct slot inequalities; \(c,R\) still use the explicit local finite checks just specified. Thus neither whole key is classified as paper by this route. The old joint 1125/821 treatment is no longer used in this four-gate route, but remains recorded and is not a blanket retirement of shared or other-width work. A complete current width-specific grade receipt is still missing for each key (**?**, net zero). Do not duplicate the common-\(D\) accounting or infer a width-five grade.
 
+
+#### First \(c\): the 10+14 variable signs reduce to one deleted-\(S\) count
+
+Keep the same canonical width-four D9 input and complete exterior word \(E\), and fix a genuine positive \(v\) position. On the remaining word \(cv\) is true, so its restored price is
+\[
+ J_\lambda=3([vu]+[Rc]+[TR])-(1+\lambda)+3\lambda[ST].
+\]
+Delete \(S\). If any of those three fixed hits occurs, both orders of \(S,T\) are nonnegative. Otherwise \(u<v<T\) and \(R<T\). Fix the true outer \(T\)-hole \(k\), and write \(s=h_S\le5\). For \(s<k\) there is no losing \(S\) slot. For \(s\ge k\), there are exactly \(s-k+1\le6-k\) losing slots, including the actual slot immediately **after** \(T\) in its own hole; the other \(S\) slots score \(2\lambda-1\). With \(u\) early and \(R\) late there are \(k+2\) early \(S\)-slots, at most \(k(k+1)\) genuine placements of \(v,R\), and six early head orders. With \(u\) late in hole \(i\), the corresponding numbers are \(k-i+3,(k-i+1)(k-i+2),3\). In particular the two respective debts at hole \(k\) are bounded by
+\[
+\begin{aligned}
+ D_k&=6k(k+1)\big[(1+\lambda)(6-k)-(2\lambda-1)(k+2)\big]_+,\\
+ E_k&=3\sum_{i=1}^{k}(k-i+1)(k-i+2)
+ \big[(1+\lambda)(6-k)-(2\lambda-1)(k-i+3)\big]_+ .
+\end{aligned}
+\]
+If \(u,R\) are both early and \(S\) late, the ten fixed early orders have four \(Rc\) hits and base charge \(-18\) or \(-8\); there are \(k+1\) earlier \(S\)-slots. This part can lose only \(6\), at \(k=1,\lambda=2\). The cumulative late-\(v\) debts through \(t=h_T=1,2,\ldots\) are thus bounded by \((114,132,132,132)\) for \(\lambda=2\) and \((126,372,534,540,540)\) for \(\lambda=1\).
+
+All three of \(u,R,S\) early give 26 fixed orders and 11 \(Rc\) hits, so a true \(v,T\) placement contributes \(111\) or \(59\). For a positive \(v\) window, pin \(v\) in its first real hole and restore a \(T\) at each of the true holes \(1,\ldots,t\). For \(\lambda=1\), whenever \(R\) is allowed late, another disjoint class has \(u,S\) early and \(v,R\) both in hole 1: both real orders count, followed by a true \(T\), with supply at least \(18t\). A third, disjoint class has \(u,v\) early and \(R\) in hole 1. Its guaranteed \(S=0\) price is \(328+16t\), the two same-hole \(S,R\) orders together contribute \(136+34t\), and the optional \(S\) gaps \(k\ge2\) have prices \(68+17t-60k\) for \(k\le t\), \(51-43t\) for \(k>t\). Taking only their possible debts gives reserves \(344,237,158,123,147\) for \(t=1,\ldots,5\). Without a late \(R\) window, \(u\) also cannot be late and the \(\lambda=1\) debts are absent; with no positive \(v\) window there is no late-\(v\) class.
+
+With these disjoint groups, the fixed early-\(v\), early-\(R\) sums \(A_t\) (indexed from \(t=0\)) are \(243,339,618,1095,1707\) and \(471,414,435,579,798,1143\). They cover the remaining debts and give \(J_2\ge243,\ J_1\ge414\). The earlier \(t=0\) local reserve for the \(M=9\) early-\(v\), late-\(R\) class is **183**, not 192: on the true D9 width-four tail \((159,447,959,1983,4031)\) its \(S\)-hole scores are \(237,-18,-9,-9,-9,-9\). The whole control has \((Z,N(ba),J_2)=(1487,446,426)\). The correction does not weaken either gate bound.
+
+#### First \(R\), missing \(c\): the 20+24 variable signs reduce to a concave slot sum
+
+Again fix the original complete exterior word. Here \(a,u,R\) are early; \(C=h_c\in[1,3]\), \(B=h_b\le\min(C,s)\), \(V=h_v\le4\), \(s=h_S\le5\), and \(t=h_T\le4,5\) for \(M=9,11\). For \(M=11\), \(b<T\), hence \(B\le t\). Retain the actual layout of \(b,c,v\) and delete \(S,T\). Let \(n\) count the actual late \(T\)-slots after release (by \(v\) for \(M=9\), by the later of \(b,v\) for \(M=11\)). If \(b\) is after release, let \(k\) count the \(T\)-slots before \(b\), including the true before-\(b\) slot in that hole, and put \(m=n-k\); otherwise \(k=0\). In the post-release, post-\(b\) initial segment for \(S\), its \(\ell\)-th real slot contributes
+\[
+ F_\ell=\gamma+\alpha\big(n+[\ell\le m]\big)+\beta(m-\ell+1)_+,\qquad \beta=3\lambda Z_0 .
+\]
+Here \(Z_0\) is the fixed early-head count, \(\alpha\) is the sum for the \(T<S\) order, and \(\gamma\) is the sum of all legal early-\(T\) orders. The two placements in a shared real slot are \(S<T\) and \(T<S\), not one placement of average weight. If release is already late, a preceding \(S\) has all \(S<T\) hits and no early \(T\), so that part has no debt. In other cases do not drop the early-\(T\) term. In the potentially negative groups below, \(\alpha+\beta\ge0\); the consecutive differences of \(F_\ell\) are \(-\beta,-(\alpha+\beta),0\) on the three respective pieces. Thus the actual initial-segment sum is bounded by the smaller of 0 and
+\[
+ \gamma L+\alpha Ln+\alpha m+\beta m(m+1)/2
+\]
+at a safe endpoint \(L\ge m\) at least as large as the real \(S\)-segment. This endpoint is only an algebraic bound, not a fictitious recovered word.
+
+The small early-head moments used here, for late-label patterns \(\varnothing,c,S,cS/Sc,bcS/bSc\), are fixed in advance. The columns give \((N_{\rm early\,T},\gamma)\) and the two \((Z_0,\alpha)\) rows for a fixed slot. When a late \(c\) is truly before \(v\), add \(3Z_0\) to that late-\(v\) value of \(\alpha\). An early \(T\) must satisfy its genuine release; in particular a late \(b\) forbids it in \(M=11\).
+
+| \(M\) | Early \(T\) moments | Early \(v\) moments | Late \(v\) moments |
+| --- | --- | --- | --- |
+| \(9\) | \((476,843),(95,234),(126,-120),(36,0),(6,0)\) | \((144,-372),(33,-72),(45,-111),(15,-30),(3,-6)\) | \((26,-45),(7,-21),(10,-18),(4,-12),(1,-3)\) |
+| \(11\) | \((438,546),(81,165),(111,-15),(26,17),(0,0)\) | \((144,-228),(33,-39),(45,-66),(15,-15),(3,-3)\) | \((26,-19),(7,-14),(10,-8),(4,-8),(1,-2)\) |
+
+For **early \(b\)** and \(t>0\), if \(c,v\) are early then the \(L=5\) combined endpoint is \(243-39t+135t^2\) or \(471-249t/2+135t^2/2\). The first gives 339 at \(t=1\) and at least 705 thereafter; the second gives at least 414. For early \(c\), late \(v\) in hole \(w\), the early-\(S\) price \(111n\) or \(59n\) pays at most \(6-w\) real late-\(S\) slots with debts at most \(18n\) or \(8n\) each. For \(c\) late in hole \(j\) and \(v\) early, \(n=t+[j\le t]\); the \(L=6\) endpoints are \(234-39n+45n^2\) and \(267+45n(n-1)/2\). The other end includes the real early-\(S\) contributions \(234+126n,\ 165+60n\). A late \(v<c\) only competes with these same-\(j\) reserves. The lower endpoint terms are \(12n^2+(12w-63)n\) and \(6n^2+(8w-51)n\); for \(w=1,2,3\) the respective debts are at most \(54,30,15\) and \(76,51,30\). If \(c<v\), the late-\(v\) part is already nonnegative.
+
+For **late \(b\)** write \(i\) for its true outer hole and \(w\) for a late \(v\) hole. In \(M=11\), with \(v\) early the lower endpoint is \(3n(3n+2i-13)/2\); the debts \(15,9,6\) each have at most \(4-i\) actual \(c\) positions, totaling at most 69. With \(v<c\) late, put \(d=\max(i,w)\); use \((3n^2+(4d-29)n)/2\), giving debts \(26,18,12\). Count the two actual same-hole \(b,v\) orders separately: the three \(c\)-holes cost at most \(52,124,196\), for total cost at most \(441\) including the early-\(v\) part. Just the first two early-\(b\) classes give \(414+165-76=503\), leaving \(J_1\ge62\).
+
+For \(M=9\) with \(v\) early and \(i\le t\), the exact \(k=i\) gives endpoint
+\[
+ 9m^2+(6i-39)m-6i(7-i).
+\]
+For \(v\) late, \(b<v\) gives \(3n^2+3(w-7)n\); \(v<b,\ i\le t\) gives \(3m^2-3(7-i)m-3(7-i)(i-w+1)\). In particular \(i=w\) has a true \(v,b\) split slot, so \(k=1\), not zero. If \(i>t\), neither \(b\) nor \(c\) splits a true \(T\) slot; \(m=0\) and the direct bounds \(6(7-i)(i-1)\) and \(3(7-i)(i-1)\) suffice for the two respective debts. For \(t\ge2\) these formulas bound all late-\(b\) debt by \(138,471,1032\) when \(C=1,2,3\). The early-\(b\) reserve is at least 705 for the first two caps and \(705+3\cdot336-237=1476\) for \(C=3\). At \(t=1\) the early-\(v\) debt splits as \(186,60,24\) by \(i=1,2,3\); the late-\(v\) debt is at most \(162,30,12\) by those same holes. The first two early-\(b\) classes then give \(339+240-54=525\) against \(474\), leaving \(J_2\ge51\). At \(t=0\) in \(M=9\), late \(bcS\) can only have early \(T\) and its fixed sum is zero; all required early-\(b\) reserves remain. Late \(b\) is impossible at \(t=0\) in \(M=11\).
+
+The true width-four D9 tail \((45,319,831,1855)\) has an actual negative sublayout: \(b,v\) early, \(c\) in hole 1, \(S\) in hole 4, and only one of six real late \(T\)-positions after \(S\). Including early \(T\), its prices are \(-90,-28\), while the original full-law values are \((Z,N(ba),J_\lambda)=(3481,956,4185),(3274,956,2152)\). The lower bounds 51 and 62 are guarantees for the full fixed exterior word, not claimed sharp minima for every layout.
+
+**Dependency boundary.** The two replacements remove the need for the legacy \(10+14\) variable \(\Lambda\)-window rows in first \(c\), and \(20+24\) variable \(Z_j\)-window rows in first \(R\), on these two originals and only in width four. The older structured-finite route above remains a separate receipt and its fixed eight-head moments are still used by the new slot proof. The 68 rows are not 68 underlying historical calls, nor a net retirement for shared routes. The combined mathematical paper-grade candidate is pending final whole-proof tier review; no current W4 or W5 grade or count is asserted here.
+
+
 ## Later finer reconstruction: six real-slot boxes for the ord280 original price
 
 Keep the exact native ord280 head and its \(J=\delta(cv)+\delta(Rc)+\delta(SR)+\delta(TS)\) = \(3([cv]+[Rc]+[SR]+[TS])-4\), with the true ideal, true private chain and D9 hypotheses above. Here \(\delta(ab)=3[a\prec b]-1\) for an individual original word. **The new six-box argument treats width four.** There is no extra strict minority assumption.
