@@ -1837,6 +1837,54 @@ The same recurrence gives \(\Pr(v\prec R)\ge112/333\) and \(\Pr(y\prec R)\le403/
 \]
 Read these with the full real completion weights. If both outside comparisons were strong, the appropriate left side would be strictly positive by the internal unbalance conditions and \(\Pr(A)=2\Pr(S\prec R)\). As checks, the true absolute tails \((47,47,431,959,1983,4031)\), \((47,47,303,959,1983,4031)\), \((63,63)\) have \(Z=1322,1983,396\); the last already has balanced head pairs. Allowing a private branch above only one of \(p,q\) changes the extra mass, and two sign patterns of that wider question remain open.
 
+#### NEON-D9-1218-N: two private short chains, with a paper exit rather than the old sign table
+
+**Exact hypotheses.** Use the same real seven-head \((a,b,u,v,y,R,S)\), D9, width at most four, \(R\) genuinely below all outsiders, and all eleven head-internal incomparable pairs unbalanced. Let \(U\) be the actual exterior ideal of labels incomparable with \(S\). If \(U\) consists of two mutually unrelated real chains of length at most two, with first names \(p,q\), one of \((S,p),(S,q)\) balances. The rest of the exterior may have any compatible order. This is a paper proof of this private short-chain domain; it does not import or replace J's 150-input sign table.
+
+**First rule out a low \(y,S\) endpoint without an older sign classification.** In any fixed true exterior word, \(a,b,u,R\) precede its first point \(e_1\). Temporarily require \(y\prec e_1\), deleting only \(R\prec y\) words, and fix the true late order of the remaining names. The four early choices for \(v,S\) have \((Z,N(y<R))=(8,5),(37,23),(22,13),(124,73)\) in the order neither, \(v\) only, \(S\) only, both. Within each choice the true late multiplier is common. Restoring the deleted words cannot increase the fraction; hence \(P(y<R)\le5/8\), and internal unbalance forces it below \(1/3\). Also the \(S\)-hole-zero swap with \(R\) gives \(N(S<R)=J_0/2\), so unbalance forces \(P(S<R)<1/3\).
+
+For \(\delta(ij)=3N(i\prec j)-Z\) use two fixed scores
+\[
+ A=\delta(yS)+6\delta(vR),\qquad
+ B=10\delta(yS)+7\delta(SR)+2Z-3N(v<R).
+\]
+Both are positive on every fixed true exterior word when \(h_S\le4\). To derive their coefficients, fix the early flags for \(v,y,S\), with bits \(1,2,4\). In order \(0,\ldots,7\) the early vectors \((Z,N(v<R),N(S<R),N(y<S))\) are
+\[
+ (3,0,0,0),(11,8,0,0),(8,0,0,8),(37,26,0,37),
+ (6,0,3,0),(28,19,14,0),(22,0,11,13),(124,82,62,73).
+\]
+For a true late order take its running minimum deadlines **from the right**, giving ordered positive-gap caps \(d_1\le d_2\le d_3\). Count weakly increasing actual gap choices with one-slot weight \(d_1\), two-slot weight \(d_1d_2-\binom{d_1}{2}\), and three-slot weight \(d_1(d_2d_3-\binom{d_2}{2})-d_3\binom{d_1}{2}+\binom{d_1}{3}\). Distinct named same-gap orders are distinct terms. If both \(y,S\) are late, their actual order supplies the whole corresponding early count or zero. Thus these are fixed early permutations and late-hole identities, not cutoff sign lookups.
+
+For explicit sign algebra, sort \((h_v,h_y,h_S)\) as \(a,a+j,a+j+k\) and put \(a_i=\binom ai,\ j_2=\binom j2\). If the maximum is at most 4, the six orders of \(A\) have the common coefficient lower bound
+\[
+ 827-115k-53j-42jk-84j_2+271a-107ak-166aj-21ajk-42aj_2
+ -179a_2-42a_2k-75a_2j-99a_3.
+\]
+The coefficient of \(k\) is negative, so use \(k=4-a-j\); the resulting \(j\) slope is negative, and \(j=4-a\) gives \(3(29a^2-61a+74)/2>0\). If the maximum is 5 it must be \(y\)'s cap; the smaller of the two ordered forms is \(S,v,y\), the same polynomial with the \(k,ak\) coefficients replaced by \(146,-17\). Now \(k=5-a-j\) and \(j\le4-a\); the negative \(j\) slope yields \((87(a-1)(a-2)+2a+4)/2>0\) for integral \(a\).
+
+For \(B\), the \(v,S,y\) and \(S,v,y\) orders give, respectively,
+\[
+\begin{aligned}
+ &1386-183k+246j-189jk-48j_2+723a-306ak+45aj-45ajk+138a_2-90a_2k,\\
+ &1386-183k+54j-27jk-54j_2+723a-306ak-303aj-45ajk-90aj_2+138a_2-90a_2k-90a_2j.
+\end{aligned}
+\]
+The \(v,y,S\) and \(S,y,v\) forms dominate these respectively coefficient by coefficient in the binomial basis; with \(y\) shortest both forms have nonnegative coefficients and positive constant. For the two displayed lower forms substitute \(k=5-a-j\) by the sign of its coefficient. The first resulting quadratic in \(j\) has leading term \(45a+165\) and discriminant \(-36(20a^2+1155a+1911)\); the second has positive slope \(45a^2-150a+129\) and positive intercept \(3[(a-1)(a-2)(15a+80)+54a-3]\) for integral \(a\ge1\), or 471 at \(a=0\). This proves both positive scores. If \(P(y<S)<1/3\) and \(P(v<R)<1/3\), \(A\) would be negative in the whole law; if \(v<R\) is above \(2/3\) instead, \(B\) would be negative since \(P(S<R)<1/3\). Therefore \(P(y<S)>2/3\).
+
+**Two earliest holes pay the double-high contradiction.** The G inequality \(J_0\ge2J_1\ge2J_j\) for \(j\ge1\), with \(h_S\le|U|\le4\), gives \(P(S<p),P(S<q)\ge1/3\). If both were unbalanced they would both be high. For each true exterior word, the real hole-zero \(R/S\) swap cancels the difference \(N(y<S)-N(y<R)\); at \(j\ge1\) the difference counts \(A_j=N(R<y<S,\ S\text{ in hole }j)\). The first outside name when \(h_S>0\) is one of \(p,q\); if \(h_S\ge3\) both have appeared by the third name because each chain has length at most two. Thus \(N(p<S)+N(q<S)\ge J_1+J_2+2J_3+2J_4\), with absent holes zero.
+
+To see that the first two slots suffice, put \(d=(h_y-j+1)_+-\min(h_y,j)-1,\ m=\min(h_v,j)+1,\ m_y=\min(h_v,h_y,j)+1,\ t=(h_v-j+1)_+,\ t_y=\min(t,(h_y-j+1)_+)\). Directly restoring \(v,y\) gives
+\[
+ J_j-2A_j=18+8d+(5+3d)(m+t)-3m_y+3t_y .
+\]
+The three \(a,b,u\) orders give five \(y\)-before-\(R\) holes in sum; the eight early-\(v\) placements give eighteen. A middle \(v\) split is counted with \(-3m_y\), a late split with \(+3t_y\), as in the formula. At \(j=1\) the right side is at least 8. The sum for \(j=1,2\) is at least \(18,7,18,40\) in the four ranges \(h_y=0,1,2,\ge3\): in increasing \(h_v\) each pre-transition difference is \(5+3d-3[h_v<h_y]\), at \(h_v=j-1\) it is \(2(5+3d)\), and after that it is \(5+3d+3[h_v<h_y]\). The combined minimum is attained already at \(h_v=0\) in each range. Later holes use \(A_j\le J_j\). The result \(2(N(y<S)-N(y<R))\le N(p<S)+N(q<S)\) is weak on each word (both sides zero for \(h_S=0\)). Summing with original integer weights contradicts both outside high probabilities together with \(P(y<S)>2/3\) and \(P(y<R)<1/3\).
+
+**Separate structured-finite exclusion with up to six misses.** Drop the short-chain hypothesis, retaining exactly two true minima \(p,q\) in \(U\), and \(|U|\le6\). This only rules out simultaneous \(P(v<R)<1/3,\ P(y<R)<1/3\), hence one remaining sign pattern, not closure of the two-layer selection. Use the true ideal/outer-pointer count on the 210 box vectors \((h_v,h_y,h_S)\in[0,4]\times[0,5]\times[0,6]\). It gives \(\min\delta(vR)=122,100,78,56,-69\) by \(h_v=0,\ldots,4\); all 19 negative boxes have \(h_v=4\), and the \(h_S=0\) minimum is 30. If \(v\) precedes both minima, each word either begins with a successor of \(v\) or has \(h_S=0\). If \(v\) precedes just \(p\), delete that true minimum and restore it to all legal positions: at most nine per fixed deleted word, since \(p\parallel S\). Where a negative occurs, four early positions give at least \(356\) against at most \(5\cdot69\) debt.
+
+If neither minimum waits for \(v\), the true width-four five-antichain obstruction \(v,y,S,p,q\) forces one of them, say \(p\), to wait for \(y\). Delete \(p\); the remaining leading \(v\)-miss run \(k_v\) is at most three. Use \(\Phi=20\delta(vR)+\delta(yR)\): the 168 boxes with \(h_v\le3\) have minimum 1266. If \(k_v=3\), the first \(r\le4\) legal restorations have \(h_v=4\). With deleted-word \(y,S\) caps \(k_y,k_S\), position \(j=1,\ldots,r\) has \(h_y=\min(k_y,j-1)\) and \(h_S=k_S+[j\le k_S+1]\). The 144 groups \((r,k_y,k_S)\in[1,4]\times[0,5]^2\) have \(\sum\Phi\ge426\). Any later restorations have \(h_v\le3\). Each genuine deleted-word group is used once. Both finite sign domains carry this argument; the general double-high possibility with a longer private branch is not closed. There is no native-key transfer.
+
+**Asymmetry check.** On the actual seven-head append \((47,47,303,959,1983,4031)\), the three true exterior orders each have 661 extensions; the third order \((8,9,7,10,11,12)\) cannot exchange 7 and 8 due to \(8<9\), leaving a genuine \(162\) difference between the two \(S\)-numerators. The original totals are \((Z,N(S<p),N(S<q),N(S<p,q))=(1983,867,705,624)\). With 303 replaced by 431 only the first two orders remain, giving \((1322,497,497,416)\). Neither the proof nor the broad obstruction relies on treating the two real minima as exchangeable.
+
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
 At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
