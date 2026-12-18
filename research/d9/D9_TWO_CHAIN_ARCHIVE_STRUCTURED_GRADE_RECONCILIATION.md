@@ -272,3 +272,44 @@ The short slope is needed only if \(h_S>\max(h_a,h_b,h_u,h_v,h_c,h_R)\). The \(S
 **Reattach the old base without changing gates.** On a fixed real \(E\), temporarily treat its named order as a chain and reduce the \(T\) cutoff to 4 for \(M=9\), or 5 for \(M=11\), if it is currently longer. This is a genuine edge to the next exterior name, not a cut in the middle of a same-hole order. The real \(v,b\) cutoffs are already no larger than \(4,3\), so the added transitive predecessors do not change their cutoffs or the original first gate. The old D9 calculation therefore supplies the initial sum. Every new hole is at or after the six-head cut. On \(M=11\) all new holes are beyond \(S\). On \(M=9\) only hole 5 can give a new short debt, at most \(57\) on the \(c\) gate; its previously signed same-word initial-segment reserve of \(87\) pays it. Subsequent holes give \(P_7>0\). This proves the one-cap extension; it does not give a uniform head-moment-free sign for the cut-before-tail balance \(A_0+sA_S\), or remove the no-\(e_K\) finite recovery.
 
 **Actual checks and the two-cap boundary.** On \(M=9\), the absolute tail \((23,279,823,1855,3903)\) has true width four and only \(T\) at degree ten, \((Z,N(ba),D)=(9302,3578,1811)\), not a strict-\(b\)-minority model. The real \(e_4\) cut has \(s=2\), \((A_T,A_{ST})=(333,-113)\): holes 4 and 5 each give \(-6\), while each further hole past \(S\) gives \(107\). There is also a distinct \(-6\) at hole 3, **before** the cut, in this check. On \(M=11\), the width-five D9 absolute tail \((13,287,831,1855,3903)\) cuts at \(e_3\). Its exact prefix pairs (count, score) are \((3810,3168),(640,-137),(680,437),(135,-51)\), in class order \(0,S,T,ST\). Appending \((7999,16191,32575,65343,130879,261951,524095)\), then appending one more \(1048383\), increases \(s=t\) from 10 to 11 and changes \((Z,N(ba),D)\) from \((31860,9530,558)\) to \((36150,10808,-264)\). These are true strict-minority width-five models; in the negative model only \(S,T\) exceed degree nine, both at 17. This disproves dropping both caps for the replacement \(D\), not balance or the original price. No change to the existing 2051 replacement count or any native grade.
+
+### The real \(e_K\) front on the \(c\) gate: five direct head sums
+
+**Scope.** On the shared \(D\) route, when the real first exterior point waits for \(c\) and the actual \(e_K\) exists, the clipped front satisfies \(A_0+sA_S\ge98\); the same argument gives the seven-head \(P_7\ge85\) on this gate. This applies to the source heads \(M=9,11\) of ord277/280/281, and separately to the altered \(M=13,15\) heads with \(u<T\). No minority condition is needed. This front proof replaces the old 40 cutoff-rank head matrices **on this branch only**, not the no-\(e_K\) terminal calculation, other gates' front matrices, or the original \(J_\lambda\) scores.
+
+**Real prefix and two-root weights.** Fix the actual exterior names and the compatible six-head order through \(e_K\). In the bottom word with \(S,T\) deleted, let \(J_X\) be the real pre-cut placement set for \(X\), \(m_X=|J_X|\), and \(b_R=|\{j\in J_S:j\text{ is before }R\}|\). Put \(i=|J_S\cap J_T|\), \(i_R=|\{j\in J_S\cap J_T:j\text{ is before }R\}|\), and \(P=9[vu]+6[cv]+6[Rc]-8\). The four prefix-class prices are
+\[
+ P(m_Sm_T+i)+3(b_Rm_T+i_R),\quad Pm_T,\quad Pm_S+3b_R,\quad P.
+\]
+An unplaced root is legal in a prefix only if all actual exterior labels already passed miss it. The intersection terms count the second true same-hole order; no hypothetical future slot is a prerequisite for keeping a coefficient.
+
+Here \(a,b,c\) are early and \(u<R\), so \(K-1=\max(h_R,h_v)\). Write \(r=h_R,\ s_0=h_S,\ t=\min(h_T,K-1)\), \(q=\min(h_v,t)\). Clipping \(T\) at \(t\) means it must occur by the cut, yielding exactly \(A_0+sA_S\). For late \(u\) use the prior \(c\)-gate pairing at the two real positions around the first exterior name, each worth at least 7 against at most six losses of 2; it also respects \(u<T\) on the modified heads. When there is no negative \(u<v\) placement, each restore is positive. This leaves the early-\(u\) group.
+
+**Five head sums at \(t=q\).** Interleave \(a<u\) and \(b<c\) in their six true orders, restore the other early head names with their true predecessors, and for \(T\) early enforce its full head mask. Fix the named order of late \(R,S\); if \(k\) is the number of available late positions through the exterior gap \(q\) after their placement, the weights for early \(v\)/late \(T\) and both late are \(k\) and \(\binom{k+1}{2}\). In the latter there is only the actual same-hole order \(v<T\). Thus each row has price \(a_0+bk+d\binom{k+1}{2}\):
+\[
+\begin{array}{c|rrr}
+ R,S\text{ state}&a_0\ (\text{common lower})&b&d\\\hline
+ \text{both early}&372&144&50\\
+ R\text{ late only}&49&34&9\\
+ S\text{ late only}&-6&3&4\\
+ R<S\text{ both late}&-51&-16&-12\\
+ S<R\text{ both late}&39&44&6
+\end{array}
+\]
+The two late orders are not merged. Call the row polynomials \(U,L_R,L_S,L_-,L_+\) in table order. For late gaps \(i,j\) of \(R,S\), respectively, use \(k=q+[i\le q]+[j\le q]\), and for a single late root use its one split. In each of \(j\le q\) and \(j>q\), as more \(S\) positions are allowed, each fixed-\(R\) contribution changes from \(L_+\) to \(L_++L_-\) to \(L_-\); it is concave since \(L_+\ge0,L_-<0\). Only \(s_0=0,q,5\) need checking. At an endpoint start with the two-early and \(S\)-only rows and add, for \(1\le i\le4\), the negative part \(\min(0,\cdot)\) of
+\[
+ L_R(q+[i\le q])+
+ \sum_{1\le j\le\min(i,s_0)} L_+(q+[i\le q]+[j\le q])+
+ \sum_{i\le j\le s_0} L_-(q+[i\le q]+[j\le q]).
+\]
+For \(P_7\) use the same five rows with price \(b+dk\). At \(s_0=0\) the two bounds are \(372,144\); the other endpoints, in order \(q=0,\ldots,4\), give:
+\[
+ (D_{\rm front}(q),D_{\rm front}(5);P_7(q),P_7(5))
+ =(372,98;144,157),(578,286;205,135),(864,397;274,129),
+ (933,398;267,107),(911,350;218,85).
+\]
+For instance \(q=0,s_0=5\) has reserve 342 and four possible \(R\) marginal values \(-167,-77,13,103\), retaining at least 98. These are explicit sums in the fixed head, not sign checks on a joint volume of cutoff tuples.
+
+**Restore the actual \(T\) cap.** If \(t>q\) then \(q=h_v\) and \(t\le r\). Each added hole \(k>q\) gives the base \(P_7\). If \(k>s_0\), only \(R\) can split it and the extra total is positive. If \(k\le s_0\), count the \(R\) and \(S\) splits with both genuine same-hole orders: their extra sum is \(65+44r-16s_0+(1+6r-12s_0)q\), at least 26 for \(s_0\le5,\ 0\le q\le r-1,\ 1\le r\le4\) (minimize at the endpoints in \(s_0,q\)). Hence all re-added front holes increase the score. Combining \(98\) with the preceding short debt at most \(57\) leaves at least \(41\) when that tail bound applies.
+
+**Real checks.** On \(M=9\) with tail \((23,279,55,191,191,79)\) and that exact exterior order, prefix \((N,A)\) for classes \(0,S\) is \((4884,2415),(691,-296)\) at \(e_4\), giving \(1823\) with \(s=2,t_{\rm tail}=0\), including the separately negative \(-6\) hole. The distinct modified heads \(M=13,15\) with absolute chain \((159,415,959,1983,4031)\) are width four D9: the \(e_3\) fronts are \(462-3\cdot102=156\) and \(450-3\cdot94=168\), agreeing with the complete original score in each check. Both are mathematical controls, not entries. In particular no extra native key, no change to the historic shared 2051 tally, and no withdrawal of ord280's own \(J\).
