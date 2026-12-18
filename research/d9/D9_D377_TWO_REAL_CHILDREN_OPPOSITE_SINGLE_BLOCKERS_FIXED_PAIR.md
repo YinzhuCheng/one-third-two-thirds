@@ -1639,6 +1639,52 @@ The only negative layer is paid exactly by its preceding layers through hole 5, 
 **Even the strict gate does not recover the old two pairs for three releases.** The true 39 head with tail \((9,265,777,1803,3967,8063)\) has three chain releases; the last two ordinary points form a true chain and both wait for \(T,u,R,S,X\) but miss \(Y\). All degrees are at most nine, width is four, and every ordinary \(v\)-successor waits for \(T\). The full \((Z,N(ba),N(bu),N(bv))=(19754,2268,6540,6255)\) gives lower prices \(-134,-989\) for \(bu,bv\) respectively. In the \(Y\)-early group this tuple is \((12698,1512,4278,4239)\); between the two ordinary points and after both, the separate tuples are each \((3528,378,1131,1008)\). These are genuine integer weights: the two new groups each owe 135 in the \(bu\) price, while the \(Y\)-early group supplies 136 only once. This refutes extending the old \(bu/bv\) selection to this strict three-release domain, not four-width D9 balance; here the preceding independent \(uv\) theorem applies (\(N(uv)=9429\)). It changes neither the other release hypotheses nor an original-key grade.
 
 
+### A conditional \(YT\) selector on the strict 39 three-release gate (structured finite)
+
+Use the same true 39 ideal, three genuine \(J\) releases and complete \(J,T\) predecessors, and the strict requirement that every ordinary \(v\)-successor genuinely waits for \(T\). Retain full D9 and width at most five in this application. If the **complete** original law has \(3N(bv)\le Z\), then \(Y,T\) are strictly balanced. There is no premise on \(bu\), and the \(bv\) premise is not imposed separately on individual exterior words or release orders.
+
+**True double-hole interpretation.** For an actual \(\rho\) deleting \(Y,T\), their available holes start at \(\max(r_\rho(b),r_\rho(S))\) and \(\max(r_\rho(b),\max_{x\in J}r_\rho(x))\), respectively (one-based true ranks). Each right endpoint is before the first real successor or at the end if there is none. Holes \((i,k)\) for \(Y,T\) give \(1+[i=k]\) original restores and \([i\le k]\) hits for \(YT\); at a shared hole both real orders count. Comparisons within the retained word retain its multiplicity, even if the other points later split one of its real holes.
+
+**Finite certificate for the two necessary signs.** Instead group by a complete actual ordinary word. Saturation of \(b\)'s degree implies every ordinary point waits for \(b\); under the strict gate, an ordinary point waits for \(v\) exactly when it waits for \(T\), and any ordinary successor of \(J\) also waits for \(T\). Let \(h_i\) count the true initial ordinary letters before the first successor of \(i\) (or all if none). The following envelope holds:
+\[
+ 0\le h_a\le h_u\le\min(h_R,h_S),\quad h_R\le h_X\le1,\quad h_S\le1,\quad
+ h_S\le h_Y\le2,\quad h_a\le h_v\le3 .
+\]
+The 74 inputs are the integers in this envelope, not a count of distinct full posets. The three \(h_a=1\) rows allow the real first ordinary point to miss \(a\); if all ordinary points wait for \(a\), only the \(h_a=0\) subdomain is needed.
+
+For each input, keep the first \(M=\max h_i\) ordinary names, and restore the six retained heads \(a,u,R,S,X,Y\) to make \(\sigma\), keeping all their true relations and cutoffs; the comparison with the deleted \(b\) is restored separately. Concretely, in old ordinary hole \(k\) place a head of true ready predecessors only if \(k\le h_i\), and advance the ordinary word only once every head with \(h_i\le k\) has appeared. Any ordinary suffix omitted after \(M\) has no free head/release position; it is uniquely restored in its original order. Fix one true \(J\) order. If \(r_a,r_u,r_Y\) are true one-based ranks in \(\sigma\), \(B\) is the old hole before the earlier of \(Y\) and the first ordinary point, and \(D\) is the old last \(T\)-hole, use all
+\[
+ r_a\le i_1\le i_2\le i_3\le t\le D,\qquad r_a\le j\le i_1 .
+\]
+Restore the three releases in their named order, with \(T\) after them and \(v\) before the first release whenever they share a hole. For each tuple the actual \(b\)-cutoff is \(p=\min(t+3,B+\#\{\ell:i_\ell\le B\})\). The only sign inputs needed here are
+\[
+ z=p+1+[j\le p],\qquad n_{bv}=1+\min(j,p),\qquad n_{YT}=[t\ge r_Y]z .
+\]
+In particular the extra \(b,v\) order appears at \(j\le p\), not at a strict inequality. As a replay check for \(bu\), the true \(u\)-rank after adding \(J,T\) is \(r=r_u+\#\{\ell:i_\ell<r_u\}+[t<r_u]\); then \(n_{bu}=\min(r,p+1)+[j<r,\ j\le p]\). If \(t<r_u\), the expression already saturates without the last rank increment since all \(i_\ell\le t\), \(p\le t+3\) and \(j\le t\). No \(bu\) count enters the certificate.
+
+Summing through the true holds above gives the following independent minima per \(J\) inner order. The two recorded prices are \(L=3N_E(YT)-Z_E\) and \(U=2Z_E-3N_E(YT)+5(3N_E(bv)-Z_E)\).
+
+| \((h_a,h_u)\) | \(h_v\) | Inputs | \(\min L\) | \(\min U\) |
+|---|---:|---:|---:|---:|
+| \((0,0)\) | 0 | 15 | 1689 | 1320 |
+| \((0,0)\) | 1 | 15 | 27229 | 1020 |
+| \((0,0)\) | 2 | 15 | 60853 | 8385 |
+| \((0,0)\) | 3 | 15 | 103973 | 29325 |
+| \((0,1)\) | 0 | 2 | 1635 | 11964 |
+| \((0,1)\) | 1 | 2 | 72303 | 167415 |
+| \((0,1)\) | 2 | 2 | 229533 | 281625 |
+| \((0,1)\) | 3 | 2 | 423903 | 491865 |
+| \((1,1)\) | 1 | 2 | 73416 | 182556 |
+| \((1,1)\) | 2 | 2 | 233544 | 308106 |
+| \((1,1)\) | 3 | 2 | 431874 | 536166 |
+
+Add all true orders and all true \(J\) inner orders with their actual integer restores. Both original-law prices are strictly positive; only **after** this sum use \(3N(bv)-Z\le0\), to deduce \(3N(YT)<2Z\). Thus these two signs on the 74 inputs still carry the conditional \(YT\) argument. The separately checked \(uv\) columns are not needed after the preceding paper endpoints and do not remain independent obligations. This does not retire the 74-input \(YT\) domain or change the catalogue.
+
+**True checks and why not select \(YT\) solely from a successor rule.** On the same head the width-four D9 tail \((9,265,777,1803,3935,119)\) gives \((Z,N(ba),N(bu),N(bv),N(YT),N(uv))=(62936,7294,20318,20966,31534,32074)\). Here both old lower prices fail and \(YT\) strictly balances. Changing only the final 119 to 167 moves that true ordinary support from \(X\) to \(Y\) and leaves 3935 as the unique real \(T\)-successor. The resulting \((51952,6566,18120,18862,37392,26530)\) has \(YT\) above \(2/3\), but \(bv\) no longer meets the premise.
+
+The full width-five D9 tail \((9,9,777,1803,247,87,3967)\) also defeats the more specific rule that chooses \(YT\) if a true minimal \(T\)-successor waits for \(X\) and misses \(Y\), some true \(X\)-successor misses \(Y,T\), and there is no opposite true \(Y\)-successor missing \(X,T\). Indeed 3967 and 87 give the first two witnesses; the other ordinary point 247 waits for both \(X,Y\). This rule actually selects \(YT\), yet the original tuple is \((415986,50460,136194,150378,284694,223536)\), so \(3N(YT)-2Z=22110\). Since \(3N(bv)-Z=35148>0\), this is a counterexample to that unconditional selection rule only, not to the conditional \(YT\) theorem; the paper \(uv\) result applies.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
