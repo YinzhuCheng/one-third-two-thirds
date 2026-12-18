@@ -1563,6 +1563,56 @@ This counts every real restore once; groups are combined with their own original
 As an actual check, the complete tail \((9,265,777,1803)\) has three chain releases and no ordinary points. It is width four and D9, with \((Z,N(ba),N(bu),N(bv),N(uv))=(12698,1512,4278,4239,6237)\). This endpoint does not extend the earlier \(\Delta\) theorem or claim any other sign or retirement. No original-key grade changes.
 
 
+### The matching paper lower \(uv\) endpoint under full D9
+
+Keep the same true 39 head, the three actual releases and complete \(J,T\) predecessors, and the same requirement that every ordinary \(v\)-successor waits for \(T\). For this lower bound require **full D9**, not just bounds on \(b,v\). Then
+\[
+ \frac13+\frac{73}{60060}\ \le\ \Pr(u\prec v)\ \le\ \frac{76}{117};
+\]
+in particular the fixed pair \(u,v\) is strictly balanced. The upper endpoint is still valid separately in the weaker degree regime of the preceding section.
+
+**How many true bare words can occur.** Fix an actual ordinary word \(O_1,O_2,\ldots\), a true internal order of \(J\), and a true order of the four roofs \(R,S,X,Y\). Every ordinary word uses its original restore multiplicities. Each of \(R,S,X\) has four head incomparables and the four more in \(J\cup\{T\}\); \(Y\) has three head incomparables and those four. Thus the second ordinary name, if present, follows \(R,S,X\) (and hence \(a,u\)), and the third follows the entire retained head. The retained head order is \(a,u\), then the fixed roof order. If \(a,u\) are before \(O_1\), there is the all-head-early word, or \(O_1\) occupies one of four gaps before the head is complete; at most two positions of \(O_2\) then remain (before the final \(Y\), if \(Y\) is last, or after all six). There are at most nine such bare words, including the all-head-early word. If \(a\) is early but \(u\) is late, the start is \(a,O_1,u\) and at most two bare words result. If \(a\) is late, the start is \(O_1,a,u\) and again at most two result. Absence of an \(O_i\) just eliminates its placements, so there are at most 13 words in each group. The all-head-early word is legal since no ordinary point is below the head ideal.
+
+Write \(h_v\) for the initial number of ordinary names missing \(v\) before its first ordinary successor (or the whole ordinary word in its absence). An ordinary name waits for \(v\) exactly when it waits for \(T\), so \(0\le h_v\le3\). The last true old \(T\)-hole \(D\) is at most \(6+h_v\), and equals it in the all-head-early word. Old holes and their actual \(b\)-weights are as above. Here use the signed price \(S=3N(uv)-Z=2Z-3N(vu)\).
+
+**Both \(a,u\) early.** In a fixed bare word \(\alpha=1\), \(u\) is second, and \(v\prec u\) is exactly \(j=1\). The number \(B\) of retained names before the first retained \(b\)-successor is \(2\le B\le5\). If the old \(T\)-hole \(t\le B\), the \(b\)-weight is \(t+5\) for every tuple. Thus the true layer has price
+\[
+ (t+5)\left(2\binom{t+3}{4}-3\binom{t+2}{3}\right)
+ =\frac{(t+5)(t-3)}2\binom{t+2}{3}.
+\]
+For \(t>B\) put \(m=t-B\), and let \(q\) be the number of releases assigned holes \(\le B\). If \(q\ge1\), then \(j\le B\), the \(b\)-weight is \(B+q+2\), and the price in this true class is
+\[
+ (B+q+2)\binom{m+2-q}{3-q}\binom{B+q-1}{q}\frac{2B-q-3}{q+1}.
+\]
+Here the two weak-hole counts before the cutoff, with all \(j\) or with \(j=1\), are \(\binom{B+q}{q+1}\) and \(\binom{B+q-1}{q}\). For \(q=0\), \(p=B\). The \(B\) early \(v\)-holes have weight \(B+2\), and the late \(v\)-holes weight \(B+1\); among the \(\binom{m+2}{3}\) weak late release triples the minimum hole relative to \(B\) averages \(1+(m-1)/4\) (shift the weak triple to three distinct slots). Thus this class gives
+\[
+ \left(2B^2+3B-4+\frac{(B+1)(m-1)}2\right)\binom{m+2}{3}.
+\]
+For \(B\ge3\) all late classes are nonnegative, and the first two \(T\)-holes owe at most \(6+14\). For \(B=2\), the late \(q=2,3\) debt is \(6m+14\) and the \(q=1\) term is zero. The displayed \(q=0\) reserve leaves \(-10\) at \(m=1\) and is greater than the debt for \(m\ge2\) (already at least \(10\binom{m+2}{3}\)). Thus any bare word of this type owes at most 30.
+
+**Late \(u\) or late \(a\).** If the start is \(a,O_1,u\), then \(B=1\), and \(v\prec u\) means \(j\le2\). At \(T\)-hole \(t\) put \(n=t-1\). For \(q=1,2,3\) in the first hole the prices are \(-4\binom{n+1}{2},-5n,-6\). For \(q=0\), \(j=1\) has weight 3, \(j=2\) weight 2, and each later hole weight 2 and hits \(uv\); the combined contribution is \((n-6)\binom{n+2}{3}\). The formula also holds at \(t=1\), where only \(q=3\) occurs. Therefore the first nine layer prefix prices are
+\[
+ -6,-26,-70,-145,-251,-377,-497,-566,-516.
+\]
+The maximum debt per such bare word is \(6,497,566,566\) for \(h_v=0,1,2,3\), since \(h_v=0\) forces \(D=1\) and otherwise \(D\le6+h_v\). If the start is \(O_1,a,u\), \(B=0\) and the \(b\)-weight is 1. Set \(n=D-2\ge4\) (the second ordinary point follows \(a,u,R,S,X\)). Here \(v\prec u\) means precisely \(j=2\), so the total is
+\[
+ 2\binom{n+5}{5}-3\binom{n+4}{4}
+ =\frac{2n-5}{5}\binom{n+4}{4}>0.
+\]
+
+**All-head-early reserve and original normalization.** For the legal all-head-early word \(B=3,4,5\) according to the retained rank of \(Y\), and \(D=6+h_v\). Summing the preceding one-variable formulas gives the following reserves:
+
+| \(B\) | \(D=6\) | \(D=7\) | \(D=8\) | \(D=9\) |
+|---:|---:|---:|---:|---:|
+| 3 | 637 | 1453 | 2878 | 5188 |
+| 4 | 924 | 2040 | 3960 | 7040 |
+| 5 | 1176 | 2592 | 5007 | 8857 |
+
+Pay at most eight other early-\(a,u\) debts of 30 and at most two late-\(u\) debts in the same group; late \(a\) costs nothing. This leaves respectively \(385,219,1506,3816\) for \(h_v=0,1,2,3\). The group's count satisfies \(Z\le13\cdot10\binom{10+h_v}{5}\): use at most 13 genuine bare words, at most 10 true \(b\)-slots per restore, and the sum of \(\binom{d+4}4\) over the allowed \(T\)-holes. Dividing the respective reserves by \(3Z\) gives a uniform lower gain at least \(219/(390\binom{11}{5})=73/60060\). The groups partition the original law, so this margin survives their original-weight sum.
+
+The tail \((9,265,777,1803)\) above is the same true check. Both \(uv\) endpoints now follow analytically in this exact full-D9 entrance, without separate finite sign columns for \(uv\). The other candidate or broader release domains are not signed by this argument. No grade, catalogue, or earlier \(\Delta\) theorem changes.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
