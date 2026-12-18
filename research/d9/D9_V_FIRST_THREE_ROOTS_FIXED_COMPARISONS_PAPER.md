@@ -350,6 +350,55 @@ Vandermonde after removing the first factor gives \(4,6,4\) for residual degrees
 Only the old local \(w=0\) face call is discharged: its 20 retained groups represent 1,400 head-gap assignments. Of these, 350 assignments with \(g_v=0\) are also present in the all-zero-\(v\)-cutoff face's assignment set; the other 1,050 have \(g_v>0\). Here \(g_v\) is the actual assigned gap, not the cutoff \(V\). Indeed \(u\) can occupy gaps 0 through 4, giving \(\sum_{i=0}^4(5-i)(6-i)^2=350\) assignments for each fixed \(g_v\), and fixing only the retained coordinates gives \(\sum_{i=0}^4(6-i)=20\). These are not distinct exterior cutoff tuples and are not subtracted from the 6,412 deduplicated cross-face check. The remaining late faces and the frozen cid87 source/grade status are unchanged.
 
 
+### The true \(S\)-first face with \(V>0,w>0\): keep the early-\(v\) reserve
+
+Keep the same double-D7 head and six-comparison \(P_2\). This is the true \(h_S=0,V=h_v>0,w=h_W>0\) branch; \(a,u,S\) are early but \(b\) can genuinely be late. Fix one complete actual exterior order.
+
+**Exact same-hole start.** Hold the three roofs \(W,R,T\) at their genuine positive holes \(i,k,\ell\), including their named order at a tie. Put \(m=\min(h_b,i,k,\ell)\) and \(C=21[RW]+15[TR]\). Before restoring a late \(b\), let \(L\) count late \(v\)-slots and \(N\) count the ones after the actual \(W\). For early \(b\), the 15 early-\(v\) head prefixes give \(-168+15C\); the four prefixes for each late \(v\)-slot give \(-98+4C+108[W\prec v]\). Thus the exact early-\(b\) price and added late-\(b\) price are respectively
+\[
+ \begin{aligned}
+ &-168+15C+(-98+4C)L+108N,\\
+ &m\{-21+3C+(-20+C)L+27N\}+(-20+C)\min(m,V).
+ \end{aligned}
+\]
+Indeed each genuine late \(b\)-hole still in \(v\)'s window splits one additional \(v\)-position before \(W\), even when \(b,W\) share that hole. These are real positions, not a tie convention. If at least one of \(W,R,T\) is early, \(b\) must be early; those cases belong to the following full reserve.
+
+**Early \(b\) and fixed coefficients.** Order the true cutoffs of \(v,W,R,T\) and take adjacent differences \(d_i\) from zero. The sum of the four \(d_i\) is at most 5. Use the same \(\binom{d+n-1}{n}\) expansion as in the two preceding branches, with the 600 legal eight-head orders, their actual late suffixes drawn from \(v,W,R,T\), and the 24 rankings. The constant is 3075. In the table the linear bound and debits are for the first nonzero index \(i\); a debit is divided by its original exponent in \(d_i\) before listing by residual degree.
+
+| \(i\) | linear | residual degree 1 | degree 2 | degree 3 |
+|---:|---:|---:|---:|---:|
+| 1 | 8295 | 0 | 374 | 188 |
+| 2 | 3905 | 0 | 168 | 0 |
+| 3 | 1667 | 144 | 0 | 0 |
+| 4 | 574 | 0 | 0 | 0 |
+
+Factoring \(d_i\) leaves at most four slots, so Vandermonde gives \(4,6,4\) and the three possible debts are at most \(2996d_1,1008d_2,576d_3\). Each is paid by its own linear term. The early-\(b\) sum is therefore at least 3075.
+
+**Late \(b\).** Fix its genuine \(j\)-th positive hole and separate \(v\) before or after this actual \(b\), not before or after the bare hole. Put \(n=\min(j,V)\). Early \(v\) and late \(v\) before \(b\), grouped together, give the three-roof order coefficient \(-21-20n+(3+n)C\). For \(v\) after \(b\) the four-name order coefficient is \(-20+C+27[Wv]\). Use the same named-segment moment with a common start just after \(b\). Its total length is at most \(6-j\), and every monomial has \(d_1\) because the first cutoff in this group belongs to a name that must actually be placed after \(b\).
+
+| group | linear | residual degree 1 | degree 2 | degree 3 |
+|---|---:|---:|---:|---:|
+| before \(b\), \(n=1\) | 186 | 0 | 41 | 0 |
+| before \(b\), \(n=2\) | 174 | 36 | 61 | 0 |
+| before \(b\), \(n=3\) | 162 | 90 | 81 | 0 |
+| after \(b\) | 276 | 0 | 58 | 29 |
+
+These coefficients use only the stated named-order weights and the segment expansion. After factoring \(d_1\) use at most \(5-j\) slots. In the first three rows debt can occur only at \(j=1,2,3\), respectively, with bounds \(60\cdot5,\ 117\cdot4,\ 99\cdot3\); for later \(j\) in any of those rows its coefficient is nonnegative. In the after-\(b\) row only \(j=1\) can owe, at most \(188\cdot3\), since its shortest window includes \(v\)'s cutoff \(V\le3\). The total debt is at most 1629, so \(P_{2,E}\ge3075-1629=1446\) on the same full true exterior word. The fixed head moments remain part of this verification, not a scan of exterior cutoff signs.
+
+**True weights and what the five-price counterexamples do not say.** For the width-five D9 tail \((19,37,71)\), the actual order \((37,19,71)\) gives \(4131/29178\) in \(Z_E/P_{2,E}\). Its 1900 genuinely late-\(v\) words give 19384 points, split into \(1795/18337\) with early \(b\) and \(105/1047\) with late \(b\). In the latter, the two actual first-hole orders of \(b,v\) give \(48/366\) and \(15/-105\).
+
+For the five-price \(P_2-3\delta(ub)\), the following true width-five D9 tails are each a unique real exterior order. The negative value concerns **only those original words in which \(v\) actually comes out late**:
+
+| first true roof | complete physical tail | \((Z,N(ba))\) | late-\(v\) words / five-price | whole five-price |
+|---|---|---:|---:|---:|
+| \(S\) | \((37,301,813,1839,3967)\) | \((10232,2343)\) | \(2666/-85\) | 33377 |
+| \(R\) | \((71,463,975,1999)\) | \((3888,1170)\) | \(960/-72\) | 7443 |
+
+The \(R\) example has \(b\) forced early, so a late-\(b\) exception alone cannot restore positive late-\(v\) payment. Neither example refutes the whole five-price score; it is not legitimate to discard the early-\(v\) reserve.
+
+**Old local call only.** The old \(s=0\) face has 15 retained groups and 1,400 head-gap assignments. Among these, 350 have \(g_v=0\), and another 108 have \(g_w=0,g_v>0\), already in the earlier assignment faces. The 942 remaining assignments have \(g_v,g_w>0\) and are represented by 14 retained groups. These are actual gap labels \(g_i\), not exterior cutoffs \(h_i\), and are not deducted from the 6,412 deduplicated cross-face check. Only the true late-\(v\) \(S\)-first branch with \(w>0\) is replaced here; neither the \(R/T\) faces, the added-edge domain, nor the unknown current grade of frozen cid87 is changed.
+
+
 ## The weaker true first point: ten new W4 paper splices, including the mode-1 bare key
 
 Keep the true physical seven-point ideal \((a,b,u,v,W,S,R)\) with original masks \((0,0,1,1,3,5,7)\), let \(H_6\) omit \(R\), and fix \(X=R\). The literal \(R\) has full true mask 7, is \(H_6\)-exterior-minimal, and is actually incomparable with \(v\). The [existing six-head witness proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/061a2a5759c4d049ebab356ed5ec74346f18022c/research/d9/D9_V_FIRST_THREE_ROOTS_FIXED_COMPARISONS_PAPER.md#L143-L189) uses **only** this genuine condition on the first exterior point of \(H_6\): it waits at least one of \(v,W,S\), or it waits both \(b,u\). Under the original D9 budget and actual exterior-above-\(a\) entrance, the same fixed \(Q=8\delta(ub)+\delta(vu)+3\delta(WS)\) is at least 21 on every complete true exterior order **after also erasing** \(X\) and restoring all its legal real placements with the true weights. It need not be positive after conditioning on a single location of \(X\) in the un-erased word.
