@@ -247,7 +247,7 @@ An actual negative group occurs even inside this gate. For the complete true tai
 
 Retain the same true six-head and vary the pair of true head masks \(D(W),D(T)\) in \(\{11,13,15\}^2\), with masks interpreted on \((a,b,u,v,c,R,W,T)\). The assertion is strict positivity of \(S\) per original exterior word, still in the first-\(c\) gate (with the empty word as its boundary). The six heads with \(D(T)=13\) or 15 follow the above paper argument without finite boxes: for \(T13\) add \(b<T\), removing only words with \(T<b<c\), which hit \(Tc\). Next, when needed, add \(u<W\) to \(W11\) or \(b<W\) to \(W13\), removing only words with \(W<u<T\) or \(W<b<T\), which hit \(WT\). Each removed word contributes at least \(6-4=2\). Take the true transitive closure at every step; fixing the same original exterior order gives an actual subset, with D9 preserved. This is not an equality of roof cutoffs. For \(T11,W13\), adding \(b<W\) similarly removes only the positive \(W<b<T\) words, so that head reduces to \(T11,W15\).
 
-**Structured-finite extension for \(T11\) only.** The two remaining representative heads have \((D(W),D(T))=(11,11),(15,11)\). Use the \(\tau=j\vee\ell\) common-box bound of §7 with the one coordinate \(S\). The actual hat coordinates are \((h_u,h_v,h_R,h_W,h_T)\). All are at most five except \(h_W\le6\) for \(W15\); impose \(h_u\le h_R,\ h_v\le\min(h_W,h_T)\), and for \(W15\) also \(h_u\le h_W\). Here \(h_a=h_b=h_c=0\). Enumerate 408 and 336 genuine head words respectively, assign nondecreasing actual holes in each, and sum \(3[cR]+6[WT]+6[Tc]-4\) at the actual hole vector. This gives \(28,728\) and \(27,076\) head-word/hole assignments, not additional cutoff vectors.
+**Historical structured-finite extension for \(T11\).** [§14](#14-paper-closure-of-the-t11-cross-head-first-c-gate) now replaces the ten sign boxes below. The two remaining representative heads have \((D(W),D(T))=(11,11),(15,11)\). Use the \(\tau=j\vee\ell\) common-box bound of §7 with the one coordinate \(S\). The actual hat coordinates are \((h_u,h_v,h_R,h_W,h_T)\). All are at most five except \(h_W\le6\) for \(W15\); impose \(h_u\le h_R,\ h_v\le\min(h_W,h_T)\), and for \(W15\) also \(h_u\le h_W\). Here \(h_a=h_b=h_c=0\). Enumerate 408 and 336 genuine head words respectively, assign nondecreasing actual holes in each, and sum \(3[cR]+6[WT]+6[Tc]-4\) at the actual hole vector. This gives \(28,728\) and \(27,076\) head-word/hole assignments, not additional cutoff vectors.
 
 | Roof head | Initial lower/upper hats | Distinct cutoff vectors | Common box lower bound |
 |---|---|---:|---:|
@@ -262,7 +262,7 @@ Retain the same true six-head and vary the pair of true head masks \(D(W),D(T)\)
 | 15/11 | 00061 / 15165 | 60 | 779 |
 | 15/11 | 00261 / 55565 | 360 | 1179 |
 
-These ten boxes are all nonempty and uniquely cover **1911** and **1988** genuine constrained cutoffs on the two heads. This is a new one-price expanded domain, not the original 24-box ledger. As a real check, the same absolute tail above gives \((Z,N(cR),N(WT),N(Tc),S)=(2783,2438,330,1000,4162)\) on \(15/11\) and \((2288,1952,330,793,3442)\) on \(15/13\), both genuinely width four and D9. The enlarged type family, including the three \(T11\) cases, still has a structured-finite dependency. No native directory grade changes.
+These ten boxes are all nonempty and uniquely cover **1911** and **1988** genuine constrained cutoffs on the two heads. This is a new one-price expanded domain, not the original 24-box ledger. As a real check, the same absolute tail above gives \((Z,N(cR),N(WT),N(Tc),S)=(2783,2438,330,1000,4162)\) on \(15/11\) and \((2288,1952,330,793,3442)\) on \(15/13\), both genuinely width four and D9. At this stage the three \(T11\) cases still had a structured-finite dependency; §14 discharges it. No native directory grade changes.
 
 ## 9. The first-\(c\) second price is positive in each actual \(T\)-hole
 
@@ -454,3 +454,39 @@ On the true double-D15 tail \((39,295,807,1847,3895,7999)\) (width four, D9), th
 With the true short tail \((39,295,807,1847,3895)\), single D7 is width four with only \(v\) at degree 10, and has \(Z=8292\), four prices \((15810,11256,2913,3876)\). Making both roofs D7 on the same tail gives true width five with only \(v\) at degree 11 and \(h_v=5\). The four prices become \((27006,23568,-2532,1392)\) on \(14448\) words; thus the third-price extension does not follow for both D7 roofs.
 
 **Accounting.** The four first-\(R\) boxes (417 constrained cutoff inputs) now have the paper proof above. All **35 of 35** original four-price boxes are consequently retired as proof inputs: 24 first-\(c\), seven first-\(W\)/first-\(T\)/bare-15, four first-\(R\). They remain in §7 as historical checks. The separate original \(Q\) argument, crossed-head and other finite extensions, and all native original-key grades are unchanged. The single-D7 extension remains structured finite; it is not part of the 35-box retirement.
+
+## 14. Paper closure of the T11 cross-head first-c gate
+
+Keep the first-\(c\) original-word gate and true eight-head assumptions of §8, including D9 and the empty-word boundary. Continue to use only \(S=3N(cR)+6N(WT)+6N(Tc)-4Z\). All added relations below are genuine comparisons on the **same fixed actual exterior order**. Taking transitive closure identifies the retained original words exactly, and at least one remains (put the complete head first). The proof accounts for deleted words, not just the retained probability.
+
+**\(W15/T11\): add \(u<T\).** The retained words now have the double-D15 head, so the first-\(c\) paper proof gives a strictly positive retained total. The deleted words are exactly \(T\prec u\). Before the first exterior name, \(a,b,c\) have appeared. For \(u\) early, \(v,T\) are also early. Fix the early identities and restore the late \(R,W\) with cutoffs \(r=h_R,\ w=h_W\). With \(K(r,w)=rw+\min(r,w)\), the fixed early counts and signed sums are
+
+| Names late | Early \(Z,N(cR),N(WT),N(Tc)\) | Full signed contribution |
+|---|---|---:|
+| Neither | \(36,27,0,24\) | \(81\) |
+| Only \(W\) | \(15,12,0,9\) | \(30w\) |
+| Only \(R\) | \(15,15,0,9\) | \(39r\) |
+| Both | \(12,12,0,6\) | \(24K(r,w)\) |
+
+These fixed early orders follow from \(a,b,v<T<u\) with \(a<u\), \(b<c\), and the head relations for \(R,W\) (the notation here requires each of \(a,b,v\) to precede \(T\), not an order among those three). \(K\) includes both same-hole tail orders. If \(u\) is in the true late hole \(i\), the common late release of \(R,W\) gives tail factor \(K(r-i+1,w-i+1)\). With \(T\) early the nine early orders give three \(Tc\) hits and score \(+9\) before the tail factor. With \(T\) late and \(v\) early, each of six early orders has at most \(i\) late \(T\)-slots; when both \(v,T\) are late the three early orders have at most \(\binom{i+1}{2}\) true \(v,T\) placements. Same-hole \(v\prec T\prec u\) has just its one order. These late-\(T\) words each cost one (\(c<T<u<R,W\)). Thus the \(i\)-layer has lower bound
+\[
+ \left(9-6i-3\binom{i+1}{2}\right)K(r-i+1,w-i+1).
+\]
+The first coefficient is zero and later coefficients are negative, so it is safe to continue the lower bound up to \(\min(r,w)\).
+
+For positive cutoffs, writing \(x=\min(r,w)\), \(y=\max(r,w)\) gives the true relative weight
+\[
+ \frac{K(r-i+1,w-i+1)}{K(r,w)}
+ =\left(1-\frac{i-1}{x}\right)\left(1-\frac{i-1}{y+1}\right).
+\]
+It increases with the cutoffs (extend by zero outside the layer's range), while \((81+30w+39r)/K(r,w)\) decreases with both. Thus the maximum debt ratio and minimum reserve ratio are bounded at the same corner \((r,w)=(5,6)\). The four nonzero late-layer debts there are \(288,405,360,198\), totaling 1251, while the early reserve is 1296. This leaves normalized excess \(45/35\) (or, after suppressing their common 840, 456 against 411). If either cutoff is zero there are no late-layer debts, and the early sum alone is positive. The deleted group has positive signed sum on the true D9 domain.
+
+On \(W15/T11\) with true exterior tail \((19,275,787,1811,3859,8127)\), width four and D9, the whole \((Z,S)=(27076,37925)\). Adding \(u<T\) keeps \((23674,37880)\); the deleted \(T\)-early and \(T\)-late portions are \((1386,2061)\) and \((2016,-2016)\). Appending only \(16319\) raises just \(W\) to degree ten. Now the whole is \((30968,34486)\), retained \((26936,34576)\), and the two deleted scores \(2346,-2436\) sum to \(-90\). This is a stop line for the **deleted-group payment**, not for positivity of the complete original price.
+
+**\(W11/T11\): add \(u<W\).** The retained words use the already proved \(W15/T11\) case. Deleted words of the form \(W\prec u\prec T\) hit \(WT\) and earn at least 2 apiece. For the remaining words, delete the two roofs and fix a genuine named remainder with both roofs to be restored before \(u\). Let \(L\) be the last among \(a,b,v\). The \(W,T\) hole windows have the same start after \(L\) and are clipped before \(u\); write their respective actual counts \(p,q\). Their common-hole orders give
+\[
+ Z_0=pq+\min(p,q),\qquad N_0(WT)=\sum_{i=1}^q\min(i,p).
+\]
+An empty window has no restores. If \(c\) is after \(u\), every restore hits \(Tc\). Otherwise \(c<u<R\) and the total is \(6N_0(WT)+6N_0(Tc)-Z_0\). In this actual head, \(u\) is incomparable with \(b,v,c,W,T\), so at most four exterior names can precede \(u\) in D9. Between \(L\) and \(u\) in this fixed remainder there can only be exterior points and possibly \(c\). Hence if \(c<L\), \(p,q\le5\); if \(L<c<u\), \(p,q\le6\). For \(p\le q\), swapping any \(T\)-before-\(W\) pair into \(W\)-before-\(T\) stays in the two actual windows, and gives \(N_0(WT)\ge Z_0/2\). For \(p>q\ge2\), the \(WT\) term alone leaves \(q(3q+2-p)>0\). Finally if \(q=1\) and \(c<L\), the bound is \(6-(p+1)\ge0\). If \(q=1\) and \(L<c<u\), the first \(T\)-hole is before \(c\), so \(Tc\) supplies at least \(p\) hits and the bound is positive. No \(p=6,\ q=1,\ c<L\) debt can occur in the true D9 domain; no moving of \(c\) is needed. A genuine zero deleted group occurs on the true tail \((155,411,923,1947)\): the fixed remainder \((a,b,c,v,e_1,e_2,e_3,e_4,u,R)\) gives \((p,q)=(5,1)\), \(Z_0=6\), \(N_0(WT)=1\), and score zero. The retained side is strictly positive, so the whole word still is.
+
+**\(W13/T11\) and scope.** Adding \(b<W\) turns \(W13\) into \(W15\) and removes only words \(W\prec b\prec T\), each hitting \(WT\); this is the direct positive deletion argument in §8. Together these proofs replace the ten historical \(T11\) boxes: six for \(W15/T11\) (1988 cutoffs) and four for \(W11/T11\) (1911 cutoffs). Those distinct one-price boxes are not the 35 original double-D15 four-price boxes. The original ord630 key already had separate P receipts in both native widths; no original key or directory count changes.
