@@ -1794,6 +1794,37 @@ For \(m\le8\) the second factor is at most 1 and the result at most \(7/11\). Fo
 In the first row, 15 bypasses \(T\) and misses all three releases. \(T\) itself has six predecessors and no successor; the degree 8 there belongs to the ordinary point 15. For the second row, the genuine zero-based remainder \((0,2,4,5,6,7,12,13,14,15)\) with \(T\) in its last hole gives \((4070,2640)\), exactly \(24/37\) on that hole, not on the whole law. The third row adds \((21560,13860)\); continuing with a genuine chain in which each added point waits for every earlier name except \(T\) adds one such late \(T\)-hole per point. Its fraction is \(9/14\), and the degrees of the other old names do not increase. No original-key grade or catalogue count changes.
 
 
+### A matching lower \(uv\) endpoint when a bypass actually waits for a release
+
+Keep the preceding wider 39-head entrance: three true releases with the same complete predecessor sets, \(T\) the unique exterior true \(b\)-successor missing \(u\), and all degrees except possibly \(T\)'s at most nine. Add that **every ordinary true \(v\)-successor that does not wait for \(T\) waits for at least one true \(J\)**. No common deadline or degree bound on \(T\) is required. Then the complete original law satisfies \(3N(uv)>Z\), so together with the preceding upper endpoint the fixed \(u,v\) pair is strictly balanced **in this additional release gate only**.
+
+**Four effective real caps.** Fix an actual remainder \(\sigma\) deleting \(b,v,J,T\) and an actual \(J\) order; \(\sigma\) begins \(a,u\) as above. Write \(B\) for the old hole before \(Y\) or the first ordinary point, whichever comes first, and \(D\) for \(T\)'s true last hole. Let \(g\) be the old hole before the first ordinary \(v\)-successor (the end if absent). If that ordinary name exists, it truly waits for some release: either it waits for \(T\), or by the added condition. Within the fixed \(J\) inner order the first release therefore cannot cross that cutoff, while no ordinary release-successor can precede it. Thus the effective four caps on \((v,J_1,J_2,J_3)\) are \((g,g,c,d)\) with \(g\le c\le d\le9\); reduce earlier caps to respect later ones if necessary. This is an order-dependent cap, not an asserted new true comparison with every release. Also \(B\le g\le D\): \(B\) is no later than the first ordinary point, and every ordinary \(T\)-successor is a \(v\)-successor.
+
+Fix the actual \(T\)-hole \(n\) and \(\beta=\min(n,B)\), using the exact weight \(w=\beta+1+\#\{i:x_i\le\beta\}\) for the genuine weakly increasing restore \((x_1,x_2,x_3,x_4)\) from the upper-endpoint argument. First hold \(x_3,x_4\). At \(x_2=i\), let \(p=\beta+1+[i\le\beta]+[x_3\le\beta]+[x_4\le\beta]\). Summing the lower price \(3[uv]-1\) over all true \(x_1=1,\ldots,i\) gives
+\[
+ L(i)=(2i-3)p+2\min(i,\beta)-3.
+\]
+For \(n\ge2\), \(\beta\ge2\); when \(i=1,2\) are both possible they have the same \(p\) and exactly opposite prices. Each \(i\ge3\) is positive.
+
+**Comparison with a common cap \(g\).** If \(g\ge3\), every added \(x_4>g\) permits the actual \(x_3=1,2,3\). Their contributions are, respectively, a loss of at most \(\beta+5\), zero, and at least \(3\beta+4\) (the last includes the \(i=3\) term after the first two cancel). All other new choices are nonnegative. Increasing the last two caps cannot lower the common-cap score. With common cap, put \(m=\min(n,g)\), \(\beta'=\min(m,B)\); the exact single \(T\)-layer price from the weighted weak four-tuple counts is
+\[
+ S(m,B)=\binom{m+2}{3}\left((\beta'+1)(m-3)/2+2\beta'-3-3\beta'/m\right).
+\]
+If \(g=3\), the first ordinary \(v\)-successor is already the first ordinary name and only one roof can be before it, so \(B=3\); the first three layers give \(-6,-14,0\) and all further repeats have zero lower price. Debt is at most 20. If \(g=4\), \(B\ge3\), and the first four layers give at least 35 in total, with later layers positive. For \(g\ge5\), even \(B=2\) gives at least 88 through the first five layers; later layers are positive by the displayed formula. The full \(D\)-prefix includes these layers since \(D\ge g\).
+
+For \(g=2\), \(B=2\). The first \(T\)-hole owes 6; for \(n\ge2\) every \(x_3\ge2\) term cancels, and the \(x_3=1\) terms cost exactly \(6\min(n,d)+2\) after summing over \(x_4\). Thus a whole bare word owes at most \(F(D)=6+\sum_{n=2}^{D}(6\min(n,9)+2)\). The middle cap \(c\) may change the actual count without changing this debit.
+
+**Pay in one true order group, even with unbounded \(T\).** Fix the actual ordinary order, the legal \(R,S,X,Y\) order, and the actual \(J\) order. Each of \(R,S,X\) already has eight incomparables, so the second ordinary name must follow them; the third follows all four roofs. If \(g=2\) or 3, the first ordinary name must be the first \(v\)-successor (otherwise the next one has at least six retained names before it). Exactly zero or one roof, respectively, is before that first ordinary name. Only the usual two possible placements of the second ordinary name relative to a final \(Y\) remain, so each of the \(g=2\) and \(g=3\) debt types has at most two bare words per group.
+
+The true all-head-early order is available in the same group. If \(t\) counts the ordinary points before the first true \(T\)-successor (all ordinary points if there is none), then its last hole is \(6+t\), and other bare words' last holes are no later. In the all-head-early order \(B\ge3,g\ge6\); the common-cap lower bound gives 637 through the first six layers and at least 420 in each later genuine layer. Since \(F(6)=136\) and each added hole can cost at most 56, the true group retains at least
+\[
+ 637+420t-\bigl(2\cdot136+112t+40\bigr)=325+308t>0.
+\]
+This never uses a bound on \(t\) or \(\nu(T)\). Reordering a fixed group does not alter the actual ordinary order, roof order, \(J\)-order or weights, and the donor belongs to only that group.
+
+For actual checks append one of 1807, 271, 783 after \((9,265,777,1803)\) on the 39 head. The width-four models have \((Z,N(uv))=(46176,20990),(80522,38240),(65604,30330)\). On the same zero-based remainder \((0,2,12,4,5,6,7)\) their caps are respectively \((2,2,2,2),(2,2,7,7),(2,2,2,7)\). The first has price \(-6\) then six genuine layers each with \((Z,N(uv))=(35,7)\), total loss 90. The other remainders have \((Z,N(uv))=(1101,307),(576,132)\), both owing 180, paid only after the full true grouping. In the 271 example \(T\) has no successor; adding a chain whose new members wait for every earlier name except \(T\) keeps the extra gate (all these bypasses wait for \(J\)), leaves all other old degrees unchanged, and makes \(\nu(T)\) arbitrarily large. No cutoff sign table is required for this two-sided result, and no earlier finite certificate or original grade is changed.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
