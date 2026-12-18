@@ -614,3 +614,40 @@ Removing only \(Z_1<D\) (mask \(5887\)) adds 656 first-position words, all in th
 Now append the four actual common labels with absolute masks \((131071,393215,917503,1966079)\) after the displayed left-point and right-point labels in the coordinate list. They form a true chain above both \(C_i\) and the four left points, but none truly waits for \(D\). The full model is true width four and D9; \(D\)'s nine incomparable points are exactly \(C_1\), the four left points and those four common points. The five earlier right positions remain, and each of the four new late positions has exactly \((103520,70840)\) full/target restorations, hence slack \(-5480\). The complete original \((N,N(ba),N(Z_1\prec Z_2),U)\) is \((706000,176500,471576,\mathbf{-2728})\). The failing \(x,g,z\) window is the genuinely realized \((2,3,3)\), with fixed-\(I\) slack \(-341\) multiplied by eight. The failure is from **four additional late positions**, not from losing an earlier right-hand donor.
 
 Add only the true edge from \(D\) to the final common point, changing its mask \(1966079\to2097151\). Exactly one late position disappears, giving \((602480,150620,400736,\mathbf{2752})\) in the same order of counts, still true width four and full D9. Thus the shared tail condition cannot be replaced by the mere availability of the earliest right point. All finite rows and complete original counts were independently reconstructed; nothing in this addendum changes a native grade or source total.
+
+### The fourth common point: a true frontier and the final omitted label
+
+Keep the preceding thirteen-head ideal, true width four and D9, the independent right point \(D=6143\), and exactly four true left-chain points \(L_1<\cdots<L_4\). Only \(U=2N-3N(Z_1\prec Z_2)\), the upper slack of the fixed comparison, is in question; the preceding lower-bound proof still applies. Let \(M\) be the set of true common points that do **not** wait for \(D\). By the complete right mask and right point's lack of exterior predecessors, its incomparable points are exactly \(C_1\), the four left labels, and \(M\); in particular \(|M|\le4\). If the complete original law has \(U<0\), necessarily \(|M|=4\) and **every point of \(M\) truly waits for \(L_4\)**.
+
+For each fixed true exterior word after removing \(D\), let \(k\) count the left points before the first common point and let \(\ell\) count common points before the first one that actually waits for \(D\). An exterior word with \(k\le3\) keeps the preceding one-sided positive bound. When \(k=4\), use the actual \(X,G,Z_2\) cutoffs \(x,g,z\) after deleting \(D\). The fixed-\(I\)-order upper slack summed over legal true \(D\) positions is
+\[
+ 1254+U_1+U_2+U_3+(1+\ell)U_4,\qquad \ell\le |M|\le4 .
+\]
+Here \(U_j\) uses the preceding true window at \((\min(j,x),\min(j,g),\min(j,z))\). For \(z=3\), using \(5\min(0,U_4)\) for the final term gives the following twelve lower bounds in the original window coordinates:
+
+| \(x\backslash g\) | 0 | 1 | 2 | 3 |
+|---:|---:|---:|---:|---:|
+| 0 | 3134 | 3351 | 3432 | 3432 |
+| 1 | 3226 | 3215 | 2630 | 1653 |
+| 2 | 3242 | 2412 | 852 | \(-341\) |
+
+The only potentially negative case is \((x,g,z,\ell)=(2,3,3,4)\); its four layer values are \(980,780,70,-685\). At \(\ell\le3\) even this window pays at least 344. At \(z=2\) the third and fourth layers lose a double-late negative contribution of \(6\cdot12+26\cdot5+16\cdot2+82=316\) apiece; the fourth also loses \(6\cdot10+26\cdot4+16\cdot2+82=278\). Its overall lower bound is then \(1254+980+780+386-5\cdot91=2945\); smaller \(z\) only removes more negative restores. This still uses the preceding finite twelve-window gate; it is not its retirement.
+
+If some \(M\) point omits \(L_4\), fix a true minimal point \(F\) among such points. It has no common predecessor: any such predecessor would also omit both \(D\) and \(L_4\), contradicting minimality. Its left predecessors are already among \(L_1,L_2,L_3\). In each negatively signed exterior word move this **same actual** \(F\) to between \(L_3\) and \(L_4\), without reordering anything else. This is legal and the recipient has \(k=3\), disjoint from the donors' \(k=4\). At most four bad words map to one recipient, by restoring \(F\) to one of the four positions among the omitted common points. Returning \(D\) first or immediately after \(L_1\) in the recipient gives two distinct groups with upper slack \(1254\) and \(980\) per fixed \(I\)-order; the second reads the same genuine \(L_1\) support as the denuded bad word. The remaining recipient groups are nonnegative by the three-left bound. Spend those two positions only once per recipient: \(1254+980-4\cdot341=870>0\). Hence that frontier condition prevents a negative original total.
+
+There is also an exact boundary under the additional hypotheses that \(x=2,\ g=z=3\), the four points of \(M\) all wait for \(L_4\), and the only other common point \(H\) waits for \(D,L_4\) and three of the four \(M\), omitting \(m\in M\). In each true internal word of \(M\), \(H\) can be after all four points, giving \(-341\) per fixed \(I\)-order. There is one additional restore, \(H\) immediately before \(m\), exactly when \(m\) is last in that word; then the slack is \(344\). It has no earlier legal hole, and \(H\parallel m\) because \(m\) omits \(D\). With \(e=|\operatorname{LE}(M)|\) and \(e_m\) the number of those words with \(m\) last, the genuine whole-law identity is
+\[
+ U/8=-341e+344e_m .
+\]
+The factor eight is the number of genuine \(I\)-orders, identical for these restorations. If \(m\) waits for all three other \(M\), \(e_m=e\) and the slack is positive. Otherwise \(e_m\le e-1\) and \(3e-344<0\) since \(e\le24\). Thus this is an exact iff for the upper endpoint in the stated saturated subclass.
+
+Starting with the genuine negative tail \((2495,10687,27135,61439,6143,131071,393215,917503,1966079)\) above, the changes and independently replayed full counts are:
+
+| Actual change to the tail | \(N\) | \(N(Z_1\prec Z_2)\) | Upper slack |
+|---|---:|---:|---:|
+| None | 706000 | 471576 | \(-2728\) |
+| First common mask \(131071\to65535\): remove its wait for \(L_4\) | 1322400 | 873352 | \(24744\) |
+| Append \(2097151\) to the original tail: \(m\) always last | 1308480 | 872312 | \(24\) |
+| In the preceding appended case, also change \(1966079\to917503\): two true \(M\)-words, only one ends in \(m\) | 2014480 | 1343888 | \(-2704\) |
+
+All four are true width four and full D9. The first frontier repair adds precisely one true word after deleting \(D\), with \(F\) between \(L_3,L_4\), and adds original counts \(616400,401776\) (upper slack \(27472\)). This result only sharpens the genuine fixed-comparison mechanism and its boundary; it changes no native grade.
