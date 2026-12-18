@@ -1,6 +1,6 @@
 # D9 证明地图：按机制找证明，按宽度查覆盖
 
-**跨域参照（不属下方 D9 原目录）：** [Early Prefixes／不限度数 B.6 正本](EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md)、[分域与承重证据](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L93)；[通用机制／历史档案](../../CURRENT_RESEARCH.md#research-archive) · [返回研究总入口](../../README.md)。作者 B.6 的 D9 限定版和不限度数版独立标注，不拿 831 作 D9 原目录分母。
+**跨域参照（不属下方 D9 原目录）：** [Early Prefixes／不限度数 B.6 正本](EARLY_PREFIXES_B6_UNBOUNDED_VISIBLE_SUCCESSOR_PAPER_2026-12-16.md)、[分域与承重证据](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#early-prefixes-b6-evidence)；[通用机制／历史档案](../../CURRENT_RESEARCH.md#research-archive) · [返回研究总入口](../../README.md)。作者 B.6 的 D9 限定版和不限度数版独立标注，不拿 831 作 D9 原目录分母。
 
 数学正文与核验记录分开；见 [写作规范与两段样例](./MATHEMATICAL_STYLE.md)。
 
