@@ -33,7 +33,7 @@ $
 $
 Multiply both by the actual early (a,v,u) contribution and apply the original total-mass term. Splitting continuous charts at genuine cutoff crossings gives polynomials. Shared rank moments preserve the dependence of all cutoffs in one exterior order; independent redraws would change the coefficients. Positivity follows from reduced rational Bernstein coefficient bounds and direct marked-order arguments on short windows. This is a continuous coefficient proof, not an assertion that every conditioned timing has nonnegative score and not a sweep of the original 5,900 vectors.
 
-The disjoint cutoff census is (3700) for (h_w\ge h_x), then (560, 840, 600, 380) for (h_w=0,1,2,3) with (h_w<h_x). Within (h_w=2<h_x), the four (b/v) zero-or-positive groups have sizes (90,270,120,120). The last group forces (h_u=0) and can have a genuine third minimal distinguishing point. The original bank selects two marks without requiring exactly two; the stronger condition must not be substituted.
+The disjoint cutoff census is (3700) for (h_w\ge h_x), then (560, 660, 600, 380) for (h_w=0,1,2,3) with (h_w<h_x). Within (h_w=2<h_x), the four (b/v) zero-or-positive groups have sizes (90,270,120,120). The last group forces (h_u=0) and can have a genuine third minimal distinguishing point. The original bank selects two marks without requiring exactly two; the stronger condition must not be substituted.
 
 ## Remaining reference
 
