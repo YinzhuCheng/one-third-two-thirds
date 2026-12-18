@@ -114,3 +114,24 @@ If C* needs real roof support but misses z, hold all exterior physical gaps and 
 If C* is H-free, hold the actual H word and all normal positions. Its own true slots are exactly all n=0..m with C* first in the true literal order (C* can have a normal successor but all these slots are before every normal). For m1..5, the worst possible sum (apply G−W/3 to every slot) is positive: direct summation gives \(3\sum_{n=0}^m(G-W/3)=-4+34m+14\binom m2-24\binom m3\). Its values for m1..5 are 30,78,116,120,66; alternatively the same cubic implies positivity by the endpoint inequalities. For m6/7 the true normal qualifications are pair-independent, as t≤2 with physical gaps ≥6; upper and lower eligibility from tau are uniform (d≥3 has uniform release d+2). C* has no roof cutoff. Use the actual nonnegative full-prefix S ratio; summing the same positive G+W/6 estimates for each n suffices. At m0 the only possible debt is −4/3 in a fixed actual H word. Move the nonempty genuine gap0 normal block into gap1 before all old gap1 normals and keep the actual H word; they are truly H-free. Restore C* in the two genuine first slots n0,1 of the donor (both legal, keeping literal C*-first). Each fixed target at m1 has margin at least (27+3)/3=10 even on a fixed adverse H word. Since all moved normals miss z, and z already misses two H, v, X, C*, inverse initial-segment length is at most four. Thus each donor pays at most \(4\cdot4/3<10\). All donors are C*-first on the same genuine H-free C* gate, separate from the previous debt.
 
 Thus the sole-B C*-first sector has the same fixed whole-poset score 9:1:1/3 as Part II. Together the parts cover the genuine continuation union.
+
+## Boundary of choosing only the root or the private pair (not an original-source transition)
+
+Use the genuine saturated eleven-head list \((a,b,u,v,r,s,L,z,F_1,F_2,F_3)\). Its complete masks are \((0,0,1,1,7,7,23,39,247,503,503)\) for cid1114 and the same with final mask \(1015\) for cid1115. The frozen references remain those in the [source crosswalk](D9_W4_SATURATED_ONE_PRIVATE_EACH_Q_ONE_TWO_NATIVE_COVERAGE.md#fixed-mathematical-interface). In this addendum write \(U=3N(s\prec r)-N\), \(V=3N(z\prec L)-N\); these are comparison slacks, **not** the \(U,V\) inverse events in the preceding proof. The following clean entire-poset counts concern whether these two named comparisons alone suffice; they do not alter the fixed score banks proved above.
+
+**One-sided five, then the two-candidate obstruction.** Append the genuine chain \((31,2079,6175,14367,30751,63743,129279)\) in absolute coordinates to either head. The first five exterior labels wait for \(r\), but not \(s,L,z\); the final two wait for both roots and both private points. In cid1114 the original \((N,N(r\prec s),2N-3N(r\prec s))=(186172,125916,-5404)\); for cid1115 it is \((93086,62958,-2702)\). Both have true width three and maximum incomparable degree nine. They refute the \(2/3\) upper bound for the root orientation even with only five one-sided exterior labels of this form.
+
+A separate cid1115 example has the full true tail \((31,2079,6239,14431,30815,63743,129279,260351)\): five initial left-side points, the first two omitting \(L\), and a true three-point common tail after the five. It has true width three, full D9 and strict original \(b\)-minority. Its original \((N,N(ba),N(s\prec r),N(z\prec L))=(103041,29685,33858,32955)\), hence \(U=-1467,V=-4176\). This defeats **both** candidate pairs on one original law; switching the choice only by the number \(k=2\) of initial left points omitting \(L\) is not sufficient.
+
+**A one-edge flip with the same first \(L\)-release.** In the cid1115 head, use these absolute tails:
+\[
+ (31,2079,6239,14431,30815,63583,\ 14591\text{ or }30975,\ 162047).
+\]
+The two models differ only by adding \(Y_4<C_1\), changing the seventh exterior mask \(14591\) to \(30975\); \(C_2\) already genuinely waits for \(Y_4\), so its mask stays fixed. Both have true width three, full D9, strict \(b\)-minority, the same \(k=2\), and the same \(Y_3\) as first genuine \(L\)-requiring left point. In both, \(C_1\) already waits for \(Y_3\).
+
+| True edge \(Y_4<C_1\) | \(N\) | \(N(ba)\) | \(N(s\prec r)\) | \(N(z\prec L)\) | \(U,V\) |
+|---|---:|---:|---:|---:|---|
+| Absent | 865074 | 249610 | 295047 | 296595 | \(20067,24711\) |
+| Added | 603156 | 173860 | 200898 | 197730 | \(-462,-9966\) |
+
+The models therefore change from both comparisons balanced to both failing. Just reading the first true \(L\)-release misses whether the common point can precede the next left point. All displayed complete counts and widths were independently replayed on the complete true closed masks. These examples refute only the restricted two-comparison rules, not balanced-pair existence; no general window classification, new source acceptance, or grade change is asserted.
