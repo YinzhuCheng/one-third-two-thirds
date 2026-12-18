@@ -1534,7 +1534,7 @@ Take the actual eight-point ideal \((a,b,u,v,R,S,X,Y)\) with full masks \((0,0,1
 \[
  \Pr(u\prec v)\le \frac{76}{117}<\frac23 .
 \]
-The proof gives this same upper bound after conditioning on any one true remainder specified below. This is only the \(uv\) upper endpoint, not a two-sided selection theorem or a replacement of the separate finite selector.
+The proof gives this same upper bound after conditioning on any one true remainder specified below. This is only the \(uv\) upper endpoint, not a two-sided selection theorem.
 
 **Freeze real words, then restore with the actual \(b\)-weight.** Hold one actual order of the ordinary names and one actual combined remainder \(\sigma\) consisting of that order and the six retained head names \(a,u,R,S,X,Y\) (delete \(b,v,J,T\)). Also hold a true internal order of \(J\). Let \(\alpha\) be the one-based position of \(a\) in \(\sigma\), and \(B\) the number of names before the first retained \(b\)-successor. Indeed \(b\) already has six head incomparables and the three \(J\)-incomparables, so all ordinary names must be above \(b\); the first such retained successor is \(Y\) or the first ordinary name, and \(0\le B\le5\). The legal old \(T\)-holes \(t\) range from \(\alpha\) to its actual last hole, determined by the first true \(T\)-successor or the end of \(\sigma\). Any \(T\)-successor waits for \(a\). Write \(d=t-\alpha\). Ordinary names before \(T\) cannot be \(v\)-successors, and \(v\)'s six head incomparables leave only three ordinary names that miss it. After \(a\) and before \(T\) there are at most those three and the five other retained head names. Thus the true maximum \(n\) of \(d\) is at most 8.
 
@@ -1560,7 +1560,7 @@ If \(B<\alpha\), \(w=B+1\) is constant, including when an ordinary name is befor
 \]
 This counts every real restore once; groups are combined with their own original multiplicities. No finite sign table is used for the upper endpoint.
 
-As an actual check, the complete tail \((9,265,777,1803)\) has three chain releases and no ordinary points. It is width four and D9, with \((Z,N(ba),N(bu),N(bv),N(uv))=(12698,1512,4278,4239,6237)\). This endpoint does not extend the earlier \(\Delta\) theorem or claim a sign or retirement for the separate 74-case selector; no original-key grade changes.
+As an actual check, the complete tail \((9,265,777,1803)\) has three chain releases and no ordinary points. It is width four and D9, with \((Z,N(ba),N(bu),N(bv),N(uv))=(12698,1512,4278,4239,6237)\). This endpoint does not extend the earlier \(\Delta\) theorem or claim any other sign or retirement. No original-key grade changes.
 
 
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
