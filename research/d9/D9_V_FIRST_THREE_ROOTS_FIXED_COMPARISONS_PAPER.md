@@ -1591,3 +1591,41 @@ All scores below are for one actual restoration of \(b,s\) and all of its actual
 - In that last case the five actual placements \((b,s)=(H_1,H_1),(H_0,H_1),(H_1,H_2),(H_0,H_2),(H_2,H_2)\) exist. Both labels are before any possible successor and after their required predecessors, including the correct order in either shared gap. Their scores \(4,2,5,1,3\) sum to 15. These placements have early \(s\), disjoint from the other suppliers, so \(15-10-3=2\).
 
 This bound is sharp **for a bottom-word fiber**: complete masks \((0,0,1,1,5,7,63,3,21,277,191)\), bottom word \((0,2,8,9,5,10,6)\), give \(Z=202,\ N(v\prec F)=68\) in that fiber. Independently counted full model \(Z=4043,\ N(v\prec F)=1944\), true width four and maximum incomparability degree seven. Recover the original law by summing disjoint actual bottom-word fibers with their real numbers of extensions. The 810-input result remains necessary for its larger stated scope; this addendum does not address capacities three or four, nor change any D9 catalogue grade.
+
+## AI addendum: the third actual miss of \(v\), and a genuine fourth-miss stop
+
+Use the same genuine ideal \((a,b,u,v,F,C,G,s)\) with complete masks \((0,0,1,1,5,7,63,3)\). Assume full D9, \(U(v)\subseteq U(F)\) for the **complete** strict successor sets, and every ordinary exterior point waits for at least one of \(u,v\). Exactly three ordinary names do not wait for \(v\) (the preceding result already handles up to two). After fixing a complete true ordinary exterior word, the original sum over \(C,G,b,s,v,F\) restores has \(\delta(vF)=3N(v\prec F)-Z>0\). This is a lower endpoint for the whole ordinary-word fiber; it is not asserted on each finer \(C,G\) slice. With \(V=\delta(vu)<0\) under the **full** original law, the earlier real swap \(2\delta(Fv)+V\ge0\) gives the strict upper endpoint for the same fixed pair.
+
+**Preserve the actual other labels while weakening two comparison caps.** Each ordinary point waits for \(u\), since one waiting for \(v\) also waits for \(F\), hence for \(u\). For the fixed ordinary word let \(p,h\) be the number of ordinary names before the first actual \(F,v\)-successors, using the word length if the respective successor is absent. Thus \(p\le h\le3\). Choose a genuine restoration of \(C,G,b,s\) in that word and then restore \(v,F\). As above, with early-exclusive, common and late-exclusive gap counts \(A,M,D\), respectively,
+\[
+ \delta(vF)=M\bigl(2A-D+(M+1)/2\bigr).
+\]
+Converting one late-exclusive \(v\) gap into a common gap increases it by \(2A-D+2M+2\ge0\): \(A,M\ge1\) and \(D\le6\) (three ordinary misses, \(C\), and at most the two splits from \(b,s\)). So for a lower bound, shrink the \(F\) interval to \(p=0\), then extend the \(v\) interval to \(h=3\), which only adds late-exclusive gaps. Neither operation changes the actual \(C,G,b,s\) restores or removes the true common cutoff at \(G\). In particular \(p=0\) is a comparison cap in the estimate, not a newly imposed edge in the physical model.
+
+Write \(i,j\) for the numbers of ordinary names before \(C,G\) in the fixed restore; \(i\le j\), with \(C\prec G\) in a common gap. The actual cutoff \(\sigma=h_s\le4\) counts ordinary points before the first ordinary \(s\)-successor (or all ordinary points if none), since \(s\) already misses five head names. Before \(b,s\) are restored, the early-exclusive count is one. Their restore in a common hole has only \(b\prec s\); before \(a\) or after the comparison cutoff the corresponding insertion causes no comparison-gap split.
+
+**Early columns pay late columns.** For \(i=0,\ j=0,1,2\) the basic common count is two and the late-exclusive count is \(j\). Retain \(b\) before \(a\), in the early-exclusive hole, or in the common hole before \(C\); retain \(s\) in the early-exclusive hole or either common hole, with the true \(b,s\) order. The score of these restores is \(122-24j\). For \(j=0\) the guaranteed \(s\) hole after \(G\) and before the first ordinary point adds 30. All remaining restores in these three blocks are nonnegative, giving 152, 98, 74. For \((i,j)=(1,1)\), the analogous five early \(b,s\) restores give 24; each possible negative with \(s\) in the late-exclusive part is paid by the \(b\)-early-exclusive restore for that same true \(s\) slot. For \((1,2),(2,2)\) the five early restores give 15. There can be at most three late-exclusive \(s\) holes, each owing at most one after using its \(b\)-early-exclusive restore, plus at most three/five weakly ordered pairs where both lie there, owing two each. For \(s\) after the comparison cutoff the \(b\)-early-exclusive restore pays the at most two \(b\) debts. Hence these two blocks give at least 6 and 2. Whenever \(G\) can reach an actual column \(j\ge3\) and \(C\) has a nonzero ordinary hole, the first five displayed early blocks really exist: advance \(C,G\) within the same ordinary order, preserving their true mutual order. Their combined reserve is at least 354.
+
+For \(j\ge3\) let \(y=(\sigma-3)_++[j\le \sigma]\le2\) count the actual \(s\) holes beyond the comparison interval. Within the late-exclusive region let \(x_b,x_s\) be the respective numbers of allowed gaps. Summing the same centered formula with ordered \(b,s\) gives the following exact block prices for the weakened comparison windows:
+\[
+\begin{array}{c|l}
+ i&\text{price}\\\hline
+ 0&50+2\min(\sigma,3)+9y\\
+ 1,2,3&6-5x_s-y-3\bigl(x_bx_s-\binom{x_b}{2}\bigr)-2x_by\\
+ i\ge4&15-x_s-2\bigl(x_bx_s-\binom{x_b}{2}\bigr)+(3-x_b)y_s
+\end{array}
+\]
+Here \(b<C\) gives \(x_b\le i,\ x_b\le x_s\le4\) in the middle row; in the last row \(x_b\le x_s\le3\), and \(y_s\) is the number of actual \(s\) slots beyond the comparison interval. The quadratic count \(x_bx_s-\binom{x_b}{2}\) is the number of ordered weak pairs of the two late-exclusive gap ranges, including equality once. The last row is nonnegative. Adding the first row and the bounds for \(i=1,2,3\), inserting the corresponding nonpositive bound for an absent row only weakens the estimate, gives
+\[
+ -52+2\min(\sigma,3)-6y\ \ge\ -58 .
+\]
+If \(\sigma\le2\), \(y=0\); otherwise \(y\le2\) suffices. The true \(s\parallel G\) already uses one incomparable neighbor of \(G\), so \(h_G\le8\) and there are at most six late columns \(j=3,\ldots,8\). Thus the positive excess is at least \(354-6\cdot58=6\) in the case needing payment. If \(C\) has no nonzero hole, use the positive \(i=0\) rows directly; if the actual \(j=3\) column does not exist, only the positive early blocks occur. All payments take place in one true ordinary-word fiber with the original integer multiplicities.
+
+**Actual stop at four misses, even with a genuine D191.** On this same head, tail \((21,277,789,191)\) has full \((Z,N(vF),N(vu))=(9573,4080,1840)\), hence \(V=-4053\). For the genuine zero-based ordinary word \((8,9,10,11)\), the four possible placements of \(C\) before last \(G\), distributed by the number of the first three misses before \(C\), give \((Z,N(vF))=(391,149),(254,76),(281,82),(299,86)\) (sum price \(-46\)). The true \(C,G\)-first block gives \((268,170)\), price \(+242\). This illustrates why the proof must join \(C,G\) positions, not just move \(C\) while holding \(G\) late.
+
+In contrast, the full true width-four D9 tail \((191,21,533,1559,3607,7839,16063,32447)\) has zero-based 8 with complete predecessors 191, incomparable to the other ordinary chain \((9,\ldots,15)\). The first four of that chain miss \(v\). The full successor sets are \(U(v)=\{6,8,13,14,15\}\subseteq U(F)=\{6,8,9,10,11,12,13,14,15\}\). The actual law gives
+\[
+ (Z,N(vF),N(vu))=(76585,25426,11867),\qquad
+ \delta(vF)=-307,\quad V=-40984 .
+\]
+So even the companion minority inequality holds while this **fixed pair** fails its lower endpoint. This is not a conjecture counterexample. The new paper lower endpoint does not replace the three distinct signed prices from the 810-input section or close its other branches; no original key or grade is changed.
