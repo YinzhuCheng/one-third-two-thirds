@@ -136,3 +136,36 @@ In \(p_c=1\), a zero window misses the \(c\) split and has \(n_l=r+1\), while a 
 
 **Normalized sign is not monotone under one added edge.** On the same true width-five D9 head append \((15,767,1791)\), then change just the final mask to 2047, adding only \(z<e_3\). With \(b,u\) early, the real \(p_d=0,1\) groups have \((Z,Q_0)=(6210,4557),(6204,2772)\), changing to \((5472,3951),(5502,2400)\). The deleted groups have respectively \((738,606),(702,372)\), each with strictly higher normalized score than its retained group. This refutes normalized monotonicity, not positivity or balanced-pair existence. Separately, if each retained two-leaf word gains exactly one true insertion of \(z\) (or the longest \(z\)-window gains one genuine hole on every common leaf-deleted word), the total score increases by the two-leaf **signed baseline**. It is nondecreasing when that baseline is nonnegative; strictness is not claimed. No native key or catalogue grade is transferred.
 
+### NEON-D9-1218-L: the two late \(c\) layers, with the endpoint proof repaired
+
+Keep the exact three-leaf head and score \(Q_0\) above, true width at most five and D9, and the complete actual exterior word. Fix true gaps \(p_u=0,p_d\ge2\); assume \(h_v=0,\ h_c\ge2,\ h_z\ge\max(h_w,h_x)\), with all three leaf caps at most 3. Require the fixed gaps genuinely legal: \(p_i\le h_i\) and \(p_b\le p_c\le p_d\), so the true chain \(b<c<d\) is restored in that order even in one hole. For \(p_b=0\), the \(p_c=2\) layer and the sum of \(p_c=1,2\) are strictly positive; for fixed \(p_b>0\) every nonempty late layer is strictly positive (\((p_b,p_c)=(1,1),(1,2),(2,2)\)). No borrowing from \(p_c=0\). If \(h_c=1\), the \(p_c=2\) layer is absent and this result does not apply.
+
+**Exact same-word pairs.** For a leaf-deleted word let \(k\) count real holes after \(u\) in exterior gap 0. Write
+\[
+ \Delta(h)=h+[1\le p_b\le h]+[1\le p_c\le h]+[1\le p_d\le h],\quad
+ (A,B,D)=(\Delta(h_w),\Delta(h_x),\Delta(h_z)),\quad C=p_c+[1\le p_b\le p_c].
+\]
+Then \(n_w=k+A,n_x=k+B,n_z=k+D\), and \(w\) has \(b_w=k+\min(A,C)\) holes before \(c\). Restoring \(w,x\) gives weight \(W=\min(n_w,n_x)(1+\max(n_w,n_x))\); each such real word has \(n_z+2\) slots for the longest leaf \(z\). For \(n_w\le n_x\), \(N_2(x<w)=n_w(n_w+1)/2\), \(N_2(w<c)=b_w(n_x+1)\); otherwise the two numbers are \(n_x(2n_w-n_x+1)/2,\ n_xb_w+\min(n_x,b_w)\). Define \(f_\pm(k)=(n_z+2)\{3(\mathbf1_{+}W+N_2(x<w)+N_2(w<c))-4W\}\), with \(+\) for \(v<u\) and \(c<v\) absent in either late layer. The eight early orders at \(p_b=0\) sum exactly to
+\[
+ [f_+(1)+f_-(2)]+2[f_+(1)+f_-(3)]+[f_+(2)+f_-(2)].
+\]
+If \(b\) is late there are just the two early orders \(a,v,u\) and \(a,u,v\), giving the first bracket alone.
+
+**Reduction before evaluating signs.** At \(p_b=0,p_c=2\), monotonicity in \(C\) permits the lower \(C=3/2\) with \(A,B\le5\). If all three leaf caps are at least 2, moving \(c\) from gap 1 to gap 2 preserves the three \(n_i\) and increments the \(w<c\) count linearly; the actual two-layer average is exactly the \(C=3/2\) expression. If a leaf cap is 0 or 1, the \(p_c=1\) layer instead has \(C=1\) and \(A\in\{0,2\}\) or \(B\in\{0,2\}\); it is separately positive. For \(p_b>0\) use \(C\ge2,\ A,B\le6\) and only \(k=2\) in the first bracket. The same-\(k=2\) bracket requires the two leaf probabilities to sum to more than \(5/6\). If \(A>B\), their lower bounds are \(>1/2\) and \(3/8\); if \(A\le B\) and not saturated, the bounds **in sum** are \((A+3)/16+(7/2)/(A+2)\ge1\) for \(C\ge3/2,A\le5\), or \(3/16+3/4\) for \(C=1,A\le2\). When \(A\le C\), \(w<c\) is certain. This uses the joint bound rather than an invalid constant lower bound on \(\Pr(x<w)\) alone.
+
+**Short endpoint proof of the cross-\(k\) brackets.** At \(k=1\) the \(+\) two-leaf price is positive: when \(A\le B\), \(\Pr(x<w)\ge1/8,\ \Pr(w<c)\ge2/7\); when \(A>B\), \(\Pr(x<w)>1/2\). If the other two-leaf price is negative, normalize the bracket by \(D+3\). The negative term then carries \(1+(k-1)/(D+3)\), decreasing with \(D\), so its sign is controlled at \(D=\max(A,B)\). If both prices are nonnegative no comparison in \(D\) is needed. Let \(F=2(f_+(1)+f_-(k))\) at this lower endpoint. In the saturated case \(A\le C\), \(A>B\) is immediate from both probabilities; for \(A\le B\) put \(d=B-A\). Direct expansion has all nonnegative coefficients in \(A\), with constant \(16d+66\) for \(k=2\) and \(2(51+4d-d^2)>0\) for \(k=3,d\le5\).
+
+When \(A\le B,\ A>C\), \(F\) is concave in \(d=B-A\). The two endpoint expressions at \(d=0,\max(B)-A\) are:
+\[
+\begin{array}{c|c|l|l}
+ C&A,\ k&d=0&d=\max(B)-A\\\hline
+ 3/2&2..5,\ 2&(A+3)(76+9A-4A^2)&51A^2-481A+1298\\
+ 3/2&2..5,\ 3&-4A^3-12A^2+94A+336&2(27A^2-275A+703)\\
+ 2&3..6,\ 2&(A+3)(94+15A-4A^2)&3(19A^2-211A+702)
+\end{array}
+\]
+The concave factors have positive endpoints; the standalone quadratics in the \(k=2\) rows have negative discriminants. Both \(k=3\) expressions are decreasing on \([2,5]\) and end at 6. The omitted \(C=1,A=2\le B\) branch gives the full polynomials \(-4(2d^2+d-60),-2(5d^2+14d-129)\) for \(k=2,3\); \(0\le d\le3\) gives at least \(156,84\).
+
+When \(A>B,\ A>C\), \(F\) is concave separately below and above \(B=C\): the quadratic coefficient is \(-6A-3k-15\), and the formulas coincide at \(C\). For \(C=3/2,\ A\in[2,5]\), it suffices to use \(B=0,C,A-1\) where present. The corresponding \(k=2\) expressions are \(43A+165,(12A^2+298A+975)/4,-4A^3+7A^2+121A+165\); for \(k=3\) they are \(-2(A^2-22A-132),(2A^2+139A+660)/2,-2(2A+7)(A^2-3A-20)\). All are positive on the interval (the \(k=2\) cubic is concave). For \(C=2,k=2,A\in[3,6]\), dropping the nonnegative minimum term in \(N_2(w<c)\) gives a concave quadratic in \(B\), with endpoints \(34A+132\) at zero and \(-4A^3+13A^2+109A+48\) at \(A-1\), both positive. For \(C=1\) in this branch only \(B=0,2\) can occur. The same crude estimate yields \(16A+66,\ 4(A^2+4A+6)\) for \(k=2\), and \(-2(A^2-4A-51),\ 2(A^2+11)\) for \(k=3\). These prove the signs without a cutoff-grid check.
+
+**True checks and scope.** The four absolute tails \((15,527,1599),(15,527,1855),(13,525,1599),(13,525,1855)\) are width five D9 and give full \((Z,Q_0)=(40524,15564),(34308,12732),(45420,17256),(38556,14262)\). The fixed \(p_d=2,p_b=0\) late scores are \((-252,1440)\) on the first and \((-189,1290)\) on the second; only \(w<c\) changes within each pair, with the same word count in its two layers. For the third tail the \((p_b,p_c)=(1,1),(1,2),(2,2)\) groups each have 1224 words and scores \(180,666,666\). The second and fourth tails have \(h_z=2<3=h_w=h_x\) and are **outside** the theorem; they check the actual word accounting only. A 90-envelope count merely cross-checks the signs (allowing \(p_d=4\) is a formal relaxation, since physical \(h_d\le3\)); no envelope signs carry the proof. This does not cover the other \(c\) layers or remove the broad C/F finite kernel, and no native key is attached.
