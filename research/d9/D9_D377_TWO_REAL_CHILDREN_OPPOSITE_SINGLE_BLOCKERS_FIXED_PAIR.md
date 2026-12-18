@@ -1825,6 +1825,36 @@ This never uses a bound on \(t\) or \(\nu(T)\). Reordering a fixed group does no
 For actual checks append one of 1807, 271, 783 after \((9,265,777,1803)\) on the 39 head. The width-four models have \((Z,N(uv))=(46176,20990),(80522,38240),(65604,30330)\). On the same zero-based remainder \((0,2,12,4,5,6,7)\) their caps are respectively \((2,2,2,2),(2,2,7,7),(2,2,2,7)\). The first has price \(-6\) then six genuine layers each with \((Z,N(uv))=(35,7)\), total loss 90. The other remainders have \((Z,N(uv))=(1101,307),(576,132)\), both owing 180, paid only after the full true grouping. In the 271 example \(T\) has no successor; adding a chain whose new members wait for every earlier name except \(T\) keeps the extra gate (all these bypasses wait for \(J\)), leaves all other old degrees unchanged, and makes \(\nu(T)\) arbitrarily large. No cutoff sign table is required for this two-sided result, and no earlier finite certificate or original grade is changed.
 
 
+### The 37 head with two actual releases and one ordinary-minimal bypass (structured finite)
+
+This is a different gate from the preceding three-release 39 head. Use the true ideal head \((a,b,u,v,R,S,X,Y)\) with closure \((0,0,1,1,5,5,21,37)\), in D9. There are exactly two release names \(J\), with \(D(j)=\{a,v\}\cup D_J(j)\), and \(D(T)=\{a,b,v\}\cup J\) exactly. Among the other exterior names (the ordinary part), there is a unique true \(v\)-successor \(C\) which does not wait for \(T\). It is minimal in the ordinary induced order and truly waits for \(Y\) and both releases. Every other ordinary true \(v\)-successor waits for \(T\). Then the fixed \(u,v\) comparison satisfies \(Z<3N(uv)<2Z\) in the complete original law.
+
+**Finite reduction preserves a named exterior order.** The seven head incomparables of \(b\) and the two releases exhaust its degree, so every ordinary point waits for \(b\). Each roof \(R,S,X,Y\) already has seven incomparables (four in the head, the two releases, and \(T\)), and \(v\) can miss at most three ordinary names. Fix one true ordinary word, imposing that word as a chain only for the present fiber. Let \(k,c\) be the zero-based positions of the first actual \(T\)-successor and \(C\); if there is no \(T\)-successor, \(k\) is the word length. Before that cutoff every ordinary name other than \(C\) misses \(v\). Thus \(k\le4\), with \(c<k\) if \(k=4\). For the six names \(a,u,R,S,X,Y\), let \(h_i\) be the index of the first actual ordinary successor, or the word length if absent. They obey
+\[
+0\le h_a\le h_u\le\min(h_R,h_S),\qquad
+ h_R\le h_X\le2,\quad h_S\le h_Y\le2 .
+\]
+Set \(M=\max(k,\max_i h_i)\), retain the first \(M\) ordinary names, and clip \(c\) to \(M\). The omitted ordinary suffix is forced, not counted afresh: by the time the first omitted ordinary name is read, the retained chain prefix and all head/exterior names that must precede it have already been restored (the next ordinary name is at or beyond the first \(T\)-successor, if there is an actual suffix). If the displayed cutoffs of \(C\) and \(T\) coincide before the end, \(c=k<M\), that input is impossible, since \(C\parallel T\); equality \(c=k=M\) is safe as a common end cap. Keep \(h_Y\le c\) and the \(k=4\) restriction.
+
+**Reconstruction of all 508 sign inputs.** Enumerate the integer \(h\)'s in the display, \(0\le k\le4\), \(h_Y\le c\le M\), and the stated exclusions. For each input, interleave the ordinary prefix with \(a,u,R,S,X,Y\), respecting the true head order \(a<u<R<X,\ u<S<Y\) and requiring each head name \(i\) to be read no later than ordinary gap \(h_i\) (gap zero is before the first ordinary point). Write \(r_a,r_u\) for the resulting one-based ranks, and \(B,D,C_0\) for its holes before the first ordinary point, the first \(T\)-successor, and \(C\), respectively; an absent or clipped boundary is the end hole. Fix a genuine inner order of \(J\). Each ordinary successor of a release other than \(C\) already waits for \(T\), so the same pair of release caps applies to either permitted inner order. Read all
+\[
+ r_a\le i\le j\le\min(C_0,D),\quad j\le t\le D,\quad r_a\le s\le i .
+\]
+These are the actual holes for the two releases, \(T\), and \(v\), respectively; same-hole \(v,J,T\) names respect their real relations. Put \(p=\min(t+2,B+[i\le B]+[j\le B])\). The restored \(b\)'s raw count is \(p+1+[s\le p]\), including the second \(b,v\) order in the common hole, and this count contributes to \(N(uv)\) exactly if \(s\ge r_u\). Summing all true words gives the following minima **per actual \(J\) order**:
+
+| Cutoff inputs | Count | \(\min(3N(uv)-Z)\) | \(\min(2Z-3N(uv))\) |
+|---|---:|---:|---:|
+| \(k\le3\) | 364 | 4788 | 234 |
+| \(k=4,c=0\) | 6 | 16548 | 3696 |
+| \(k=4,c=1\) | 24 | 23796 | 2304 |
+| \(k=4,c=2\) | 57 | 31032 | 576 |
+| \(k=4,c=3\) | 57 | 37224 | −1320 |
+
+**Actual upper-price payment.** Fix the full named ordinary word with \(C\) deleted, not a cutoff histogram. A possible loss occurs only when \(C\) follows three ordinary names missing \(v\), before their first \(T\)-successor. Reinserting \(C\) first is allowed by its ordinary minimality. The three names still miss \(v\) and precede the \(T\) cutoff, so \(k=4\) persists and \(c=0\) pays at least 3696 against the unique late-\(C\) debt of at most 1320. The excess is at least 2376, for each allowed \(J\) order; other positions are positive, and no donor belongs to two deleted words. This argument does not identify two abstract cap vectors as equally weighted.
+
+For calibration append \((9,265,779,1023)\) or \((9,9,779,1023)\) to the true 37 head. These are respectively width four and five, both D9, with \((Z,N(uv),N(YT))=(10164,5964,7825),(20328,11928,15650)\); in the antichain-release example the two genuine inner orders give equal counts. The second model is not a consequence of erasing the release-order labels from the first. This is the separate 508-input finite certificate plus same-word payment; it does not replace any part of the 39-head YT certificate or change original catalogue grades.
+
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
