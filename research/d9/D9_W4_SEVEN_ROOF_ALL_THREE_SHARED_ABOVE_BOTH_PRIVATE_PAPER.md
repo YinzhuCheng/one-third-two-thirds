@@ -194,7 +194,7 @@ To reproduce the signed count, use the true eleven-head masks and \(m\) further 
 | cid1115 | 2 | 1320, 400, 80, 6 | 13080, 34456, 67650, 104175 |
 | cid1115 | 3 | 2450, 500, 50 | 27648, 87570, 204300 |
 
-The **6,675** integer groups (of which **1,029** have one right name) remain load-bearing; the independent reverse recurrence is a check, not another case count. The complete original comparison is obtained by restoring each true \(E\) and each true \(D\)-order with its exact count. Thus the result is structured finite overall, although the upper endpoint and the early-common lower endpoint are paper.
+The **6,675** integer groups (of which **1,029** have one right name) were the original finite proof inputs; the independent reverse recurrence was a check, not another case count. The matched-hole replacement below now makes this route historical. The complete original comparison is obtained by restoring each true \(E\) and each true \(D\)-order with its exact count. Thus the result is structured finite overall, although the upper endpoint and the early-common lower endpoint are paper.
 
 For literal checks, take cid1115 and the following exact absolute exterior masks. The first row is the model with the right point removed, a calibration only.
 
@@ -205,4 +205,84 @@ For literal checks, take cid1115 and the following exact absolute exterior masks
 | Three true \(D\) points | \(31,2079,6239,14431,30815,6335,6335,6335\) | \(10551600,3052800,3925800\) | \(5,9\) |
 
 In the one-right calibration the \(d\)-hole lies after the later of \(z,Y_2\) and before the first actual common point. In the deleted model the first two common names are the possible first ones. Their respective true word counts \(256506,128253\) expand to \(1178598,589299\) after restoration, with \(457782,228891\) oriented \(s\prec r\). This real reweighting explains why adding \(d\) lowers the comparison from \(154206/384759\) to \(686673/1767897\); there is no claim of arbitrary monotonicity. All three masks are closed and all displayed whole-poset counts were independently reproduced. No original-source transition is asserted.
+
+## Twenty-one matched-hole boxes replace the chain case's long-window checks
+
+Keep the same true chain-left entrance above. Write \(U=3N(s\prec r)-N\). For a fixed genuine word with \(D\) deleted, fix a true internal \(D\)-order and a true order of the roofs, and let \(q\) count the \(Y\)-prefix before the first common point (or all \(Y\) if none). The old short-window paper proof still covers \(q\le2\). In the long window \(q\ge3\), push each right release to immediately after \(Y_2\) before making a lower bound. An omitted word had a first right point before \(Y_2\), so \(s,z\) had a real cutoff of at most one left label. For its actual roof holes and complete exterior order, that omitted group has nonnegative \(U\) by the short-window result. This removes only complete groups of actual words; it does not identify nonmatching \(Y\)-orders.
+
+Let \(f_1\le f_2\le f_3,\ d_1\le\cdots\le d_m\) be the **actual** roof and right holes. Their actual upper caps \(F_i,H_i\) satisfy
+\[
+ 0\le f_i\le F_i,\quad 2\le d_i\le H_i,\quad q\le F_i\le c,\quad q\le H_i\le7,\qquad c=7-m\ \hbox{or}\ 8-m.
+\]
+The caps include all genuine common-point deadlines. For the roots and private leaves, put \(g=\min(q,f_1,d_1)\); keep the actual order of roof and right names at ties. If the first cut is a right point at \(g=2\), first retain only the \(L\)-restores up to and before that right point. Every additional feasible \(L\)-position later in the same real hole gives \(+46\): all \(s,z\) positions are still before the right point, \(r\) is in hole zero, and the fixed late \(L\) uses the old last-column \(b=2\) count. The retained group's lower bound for \(U\), by \(g=0,\ldots,6\), is
+\[
+ (60,\ 92,\ 72,\ -30,\ -168,\ -342,\ -552).
+\]
+At \(g=0\), with \(e\) roofs at zero, the actual value is \(60+9e\). At \(g=1\) the two \(L\) holes each give 46. At \(g\ge2\) the earliest \(L\)-hole gives \(60-7g(g+1)\), and its two positive early holes each give \(54+3g-11\binom{g+1}{2}\), sum \(168-12g-18g^2\); the actual tie before a first right point is kept. The head-prefix multiplier in these counts is the same \(8+3w\) for \(w\) actual zero-hole labels. Thus later common cuts can be negative, and their payment has to retain real hole multiplicities.
+
+For \(a\) roofs and \(b\) right labels sharing a hole, their true interleavings have multiplicity \(\binom{a+b}{a}=\sum_j\binom aj\binom bj\). Expand this product over the holes by selecting a partial matching \(M\) of the two fixed internal orders, preserving both orders, with each matched pair required to use the same hole. Unmatched names may still share a hole. This is a counting identity for the actual equal-hole multiplicity, not an assumption that matchings are equally probable exterior words. In a matching use the nonincreasing function
+\[
+ G_M(0),\ldots,G_M(6)=(60,60,60,-30,-168,-342,-552).
+\]
+If the first roof is matched to any right name, then \(g\ge2\) and \(G_M(2)\) can be 72 (set the two unreachable previous entries to 72 as well).
+
+A box has lower caps \(\mathbf l\) and upper caps \(\mathbf h\) surrounding the true caps. For each prescribed \(M\), let \(n_M^-,n_M^+\) be the hole counts at those two ends, and \(S_M^+\) the exact sum of \(G_M(g)\) at the upper end. The upper-end assignments form a min/max-closed finite lattice: weakly increasing sequences, cap inequalities, releases and coordinate equalities all survive. Its uniform measure is log-supermodular. Applying FKG to \(G_M\) and the decreasing event of satisfying the true caps shows that the true conditional average is at least \(S_M^+/n_M^+\). In the negative case use the upper count \(n_M^+\), and in the nonnegative case use the lower count \(n_M^-\), obtaining the signed lower bound
+\[
+ B_M=\begin{cases}
+ S_M^+,&S_M^+<0,\\
+ \lfloor n_M^-S_M^+/n_M^+\rfloor,&S_M^+\ge0 .
+ \end{cases}
+\]
+Empty assignment sets contribute zero. Each of these three integer values is an explicit sum over the two weakly increasing hole lists subject to equality at the matched positions. Equivalently compute \(S_M^+\) from the upper-end counts \(n_M(j)\) with all actual holes at least \(j\), as \(G_M(0)n_M(0)+\sum_{j=1}^q (G_M(j)-G_M(j-1))n_M(j)\).
+
+In an ordinary box use lower caps all \(q\), and upper caps all \(c\) for roofs and 7 for right points. The exact lower bounds \(\sum_M B_M\) are:
+
+| Last head mask | \(m\) | Ordinary \(q\) values | Lower bounds, respectively |
+|---:|---:|---|---|
+| 503 | 1 | 3, 4, 5, 6 | 2662, 3245, 5076, 9732 |
+| 503 | 2 | 3, 4, 5 | 7179, 17228, 39723 |
+| 1015 | 1 | 3, 4 | 2361, 345 |
+| 1015 | 2 | 3, 4, 5, 6 | 6407, 10036, 20927, 50344 |
+| 1015 | 3 | 3, 4, 5 | 14501, 43008, 115513 |
+
+The remaining boxes are all last mask 1015 with \(m=1\). For \(q=5\) split at \(F_2=7\); for \(q=6\) split first by \(H_1=6\) versus 7 and then, if \(H_1=7\), by \(F_1=6\) versus 7. The precise end caps, in order of the three roofs then the right point, are:
+
+| \(q\) | Lower caps | Upper caps | Lower bound |
+|---:|---|---|---:|
+| 5 | \((5,5,5,5)\) | \((6,6,7,7)\) | 1336 |
+| 5 | \((5,7,7,5)\) | \((7,7,7,7)\) | 713 |
+| 6 | \((6,6,6,6)\) | \((7,7,7,6)\) | 2802 |
+| 6 | \((6,6,6,7)\) | \((6,7,7,7)\) | 469 |
+| 6 | \((7,7,7,7)\) | \((7,7,7,7)\) | 492 |
+
+These are **21 fixed boxes**: 11 with 4 matchings, 7 with 10, and 3 with 20, giving 174 layers and 522 explicit moment readings. Exactly 40 layers have \(S_M^+<0\), none has \(S_M^+=0\). Repeated readings give 180 distinct count queries (128 lower, 60 upper, with overlap) and 174 signed queries, i.e. 354 queries by those definitions, not 354 separate proof obligations. The least box bound is 345. Hence the old **6,675 per-input long-window sign checks** are now a historical verification route; the 21 fixed boxes and their moments replace them, and remain finite proof inputs.
+
+For example, on the head ending in 1015 the absolute tail \((31,2079,6239,14431,30815,63583,6335,260351)\) is true width three and D9. It gives \((N,N(s\prec r),U)=(475573,164842,18953)\). Grouping by the actual number \(2,3,4,5,6\) of \(Y\)'s before the right point gives \(U=(15131,6843,2013,-1467,-3567)\); both late debts are real and the initial true layer already pays their sum. No part of this replacement changes a native key or eliminates the remaining fixed finite arithmetic.
+
+## Allowing high left points to bypass the second low left point
+
+Keep the same two heads, right/common definitions and all truth conditions except the single full left chain. There are still \(p=5\) or 6 left points, exactly two with support 31, namely \(Y_1<Y_2\). Every high left point has exact head support 95 and truly waits for \(Y_1\), but it need not wait for \(Y_2\); the high left points need not form a chain. Freeze their **actual** order in the exterior word, not a nominal order of types. The two maps for the upper endpoint still apply. The lower endpoint has the following additional structured-finite proof.
+
+Fix a genuine complete external order \(E\) with \(Y_2,D\) deleted, and fix a true \(D\)-order. Let \(q'\) count the remaining left names before the first common point. If \(q'\le1\), each restore has at most two left names before its first common/right point and the old short-window arithmetic proves strict positivity. If \(q'\ge2\), the first two names of \(E\) are \(Y_1\) and a high left point, so the genuine \(L\)-deadline is 1. The restore in which \(Y_2\) occupies actual hole 1 can be treated with the preceding chain-left theorem: add the true order of the high left points in \(E\) and put \(Y_2\) below them. In this **fixed actual order** the added edges preserve exactly its hole-1 words; they do not impose extra relations on other groups. This hole is always feasible as far as \(Y_2\)'s actual exterior constraints are concerned: its only possible left predecessor is \(Y_1\), and any existing \(Y_2\)-requirement can only remove late holes.
+
+For actual holes \(b\ge2\), keep \(Y_2\) as a genuine marker with head support 31 and actual release after \(Y_1\). Retain the right-order prefix maxima \(k_i\in[0,2]\) and suffix-minimized right caps \(H_i\). With \((f_i)\) the roof positions, their caps now satisfy
+\[
+ 2\le q'\le\min(5,c-1),\quad
+ q'\le F_1\le F_2\le F_3\le c-1,\quad
+ q'\le H_1\le\cdots\le H_m,\quad H_i\le4+k_i,\quad
+ 2\le b\le4-\#\{i:k_i<2\}.
+\]
+The cap \(c-1\) counts the removed \(Y_2\) separately in the true roof budget. A right deadline counts at most \(p-1\) left names in \(E\) and at most \(5-p+\kappa(d_i)\) genuine common points that miss it, hence the \(4+k_i\) bound. For the last inequality \(Y_2\) already has six head incomparables. Each high/common label in \(E\) before that \(Y_2\)-hole, except \(Y_1\), is incomparable to it, as is each actual right point that does not wait for it. Counting the latter by the prefix maxima gives only a weakening. For a right label the real release in \(E\) is \(\min(1,k_i)\), with the additional **true predecessor \(Y_2\)** whenever \(k_i=2\). If \(Y_2\) and that right label use the same hole, \(Y_2\) must precede it; making both eligible from hole \(b\) does not suffice to enforce this.
+
+In the finite count, use the eleven-head and extra-marker ideal with the actual exterior pointer as above, and \(Y_2\) placed at exact hole \(b\) (or subtract consecutive true upper-cut counts). Caps of \(a,b,u,v,r,s,L,z\) in this \(E\) are \(0,0,0,0,0,q',1,q'\). Actual extra \(Y_2\)-successors in \(E\) merely disallow some of the tested \(b\)'s, and never disallow the positive hole 1. The five head/size types \((503,1),(503,2),(1015,1),(1015,2),(1015,3)\) give \(868,1564,1637,3374,3905\) inputs, respectively, with \(70,176,125,360,540\) empty. Thus there are **11,348 layers**, 1,271 empty and 10,077 nonempty. Only three layers are negative, all on head 1015 with \(q'=5,b=4\):
+
+| \(m\) | Roof caps | Right release maxima | Right caps | \(N,N(s\prec r),U\) at \(b=4\) | \(U\) at holes \(1,2,3\) of the *same* group |
+|---:|---|---|---|---|---|
+| 1 | \((6,6,6)\) | \((2)\) | \((5)\) | \(157080,52150,-630\) | \(18953,8485,2230\) |
+| 1 | \((6,6,6)\) | \((2)\) | \((6)\) | \(236820,78380,-1680\) | \(15386,7435,1180\) |
+| 2 | \((5,5,5)\) | \((2,2)\) | \((5,5)\) | \(234420,78070,-210\) | \(104175,33390,8370\) |
+
+Each negative layer is paid by its own distinct genuine hole-1 group, once. The fixed real \(E\) and \(D\)-order and same actual caps are kept on both sides; no exchange of different exterior words or equal reweighting is used. After this disjoint payment all full groups are positive. The finite arithmetic for the fork is a **separate expansion** from the 21 boxes, not already covered by those boxes.
+
+These negative layers occur in real D9 posets, not only in an enlarged box. For the head ending 1015 append \((31,2079,2143,10335,26719,63583,6335)\) and then respectively \((260351)\), \((129279)\), or \((137407,524287)\). The three genuine models have width three and maximum degree nine; their full \((N,N(s\prec r))\) are \((1159283,396107),(1504994,509105),(2773710,973145)\) and the four actual hole slacks are those in the table. A smaller \(p=5\) check with absolute tail \((31,2079,2143,10335,26719,6335,129279)\) gives \((N,N(ba),N(s\prec r),U)=(551619,160113,196479,37818)\), also width three and D9. Both the chain payment and the fork theorem remain structured finite overall; no source-grade or catalogue change is recorded.
 
