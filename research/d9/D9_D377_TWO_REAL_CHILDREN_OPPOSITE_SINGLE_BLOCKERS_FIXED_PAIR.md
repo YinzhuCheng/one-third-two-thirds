@@ -1885,6 +1885,48 @@ These are the actual holes for the two releases, \(T\), and \(v\), respectively;
 For calibration append \((9,265,779,1023)\) or \((9,9,779,1023)\) to the true 37 head. These are respectively width four and five, both D9, with \((Z,N(uv),N(YT))=(10164,5964,7825),(20328,11928,15650)\); in the antichain-release example the two genuine inner orders give equal counts. The second model is not a consequence of erasing the release-order labels from the first. This is the separate 508-input finite certificate plus same-word payment; it does not replace any part of the 39-head YT certificate or change original catalogue grades.
 
 
+### Four true releases after adding one \(b\)-edge: a common paper \(uv\) rule for two new heads
+
+Use either new true ideal on \((a,b,u,v,R,S,X,Y)\): \(H'_{39}=(0,0,1,1,5,5,23,39)\) adds \(b<X\), or \(H'_{37}=(0,0,1,1,7,5,23,37)\) adds \(b<R\), hence also \(b<X\). Take four genuine releases \(J\), with complete \(D(j)=\{a,v\}\cup D_J(j)\), and complete \(D(T)=\{a,b,v\}\cup J\). As before \(T\) is the unique exterior \(b\)-successor missing \(u\). Every point **other than possibly \(T\)** has incomparability degree at most nine; no limit on width or on \(\nu(T)\) is used. Ordinary \(v\)-successors can bypass \(T\) with any release support. On both new heads the **same fixed pair** obeys
+\[
+ \boxed{\quad 1/3<\Pr(u\prec v)\le 8/13.\quad}
+\]
+
+**What the new edges really force.** In each head \(b\) already has five head incomparables and the four releases exhaust its degree, so all ordinary points wait for \(b\). In \(H'_{39}\) the roof labels \(R,S\), and in \(H'_{37}\) the roof labels \(S,Y\), each have four head incomparables plus the four releases and \(T\); they also exhaust their degree. As the head is a true ideal, every ordinary point waits for these two actual roof labels, not just for a formal cutoff. By the uniqueness of \(T\) each ordinary point also waits for \(u\). In a true remainder \(\sigma\) after deleting \(b,v,J,T\), \(a,u\) are first. Let \(q\) be the hole before the first ordinary point or the end if absent, \(B\) the hole before the first retained true \(b\)-successor, and \(D\) the true last \(T\)-hole. Then
+\[
+ B\ge2,\qquad q\ge4,\qquad B\le3\ \Rightarrow\ q\ge5 .
+\]
+Indeed \(H'_{39}\) waits for \(a,u,R,S\) before the first ordinary point, and its retained \(b\)-successors before that point can only be \(X,Y\), so \(B=3\) requires an additional one of those. For \(H'_{37}\) the compulsory four are \(a,u,S,Y\); \(B\le3\) then puts \(R\) before the first ordinary point. If there are no ordinary points, \(q=6\) directly. All five \(v,J\) true caps and \(D\) are at least \(q\).
+
+Fix the actual \(J\) inner order and a genuine \(T\)-hole \(t\). The five restored \(v,J\) holes are a weakly increasing tuple \(x_1,\ldots,x_5\) with the five individual true caps, also truncated at \(t\). The exact original \(b\) multiplicity is
+\[
+ w=\beta+1+\#\{i:x_i\le\beta\},\qquad \beta=\min(B,t),
+\]
+including each true same-hole split separately; \(uv\) hits exactly for \(x_1\ge2\).
+
+**Lower price from one short true prefix.** Put \(h=4\) if \(B\ge4\), otherwise \(h=5\). For \(t\ge h\) freeze the identities and actual positions of releases lying after hole \(h\). The early releases are an initial segment of the fixed true \(J\) order. If \(v\) too is late, every restore hits. Otherwise \(v\) and the early releases give \(m\) weakly ordered marks in the first \(h\) holes, \(1\le m\le5\), all genuinely available by the cap bound. For \(B\ge h=4\) the weight is constant within this group, and the unweighted hit ratio is \(3/(m+3)>1/3\). For \(B<h=5\), the late marks do not split any \(b\)-hole, \(\beta=B\), and the two counts are
+\[
+ \begin{aligned}
+ Z_0&=(B+1)\binom{h+m-1}{m}+B\binom{h+m-1}{m-1},\\
+ N_0&=(B+1)\binom{h+m-2}{m}+(B-1)\binom{h+m-2}{m-1}.
+ \end{aligned}
+\]
+For the second term one sums the occurrences of each of the first \(B\) holes (or of holes \(2,\ldots,B\) for a hit); singling out one occurrence gives the stated binomial. In increasing \(m\), \(3N_0-Z_0\) is \(31,72,127,182,210\) for \(B=3\), and \(22,48,78,98,84\) for \(B=2\).
+
+In the first \(h\) actual \(T\)-holes the five caps do not truncate any restore. The same weak-tuple formula with \(m=5,\ h\) replaced by the current \(t\) and \(\beta=\min(B,t)\) gives these prices:
+ 
+| True \(B\) | Prices in the successive actual \(T\)-holes through \(h\) | Total |
+|---|---|---:|
+| \(B\ge4\) | \(-7,-24,-27,70\) | 12 |
+| \(B=3\) | \(-7,-24,-27,28,210\) | 180 |
+| \(B=2\) | \(-7,-24,-34,-14,84\) | 5 |
+
+(The counting formula includes \(B=t\) with the constant true weight.) The short initial price is positive and any later layers are positive by the preceding internal freezing, all on the **same** named remainder and same actual \(J\) order.
+
+**Upper price from the true caps, without a \(T\) cap.** Each \(v,J\) is incomparable with the six head labels \(b,u,R,S,X,Y\) and has no ordinary predecessor. Its true upper cap is at most nine holes: six retained head names plus at most three ordinary points before its first true successor. This uses the degrees of \(v,J\), not \(\nu(T)\). At fixed \(t\) put \(m=\min(t,9)\). Among the full weak five-tuples from these \(m\) holes, \(\Pr(x_1=1)=\binom{m+3}{4}/\binom{m+4}{5}=5/(m+4)\ge5/13\). Such tuples are a finite sublattice of the product of the five hole chains under coordinatewise min/max. Uniform positive association (the FKG lattice condition for this counting measure) applies to the decreasing event \(x_1=1\) and the decreasing event of satisfying the five real caps. The capped tuples remain a sublattice, and \(w\) is itself decreasing, so applying the same inequality again shows that the extra original \(b\) weight cannot lower this probability. The event \(x_1=1\) is the original \(v\prec u\). Sum with the actual multiplicities over all \(T\)-holes, \(J\) orders and remainders.
+
+**True controls.** Appending \((9,265,777,1801,3851)\) or \((9,265,9,1289,3851)\) to \(H'_{39}\) gives true width four or five D9 with \((Z,N(uv))=(22548,9752),(112740,48760)\); the latter has five actual \(J\) inner orders. Appending the second tail to \(H'_{37}\) gives true width four D9 with \((86700,35425)\). For \(H'_{39}\) the actual roof orders \((a,u,R,X,S,Y)\) and \((a,u,R,S,X,Y)\) yield \(B=3,4\): their fourth holes give respectively \((Z,N(uv))=(434,154),(560,210)\). In \(H'_{37}\), the latter roof order gives \(B=2\), including fourth/fifth layers \((308,98),(630,238)\). In all three complete examples \(T\) has no successor. Appending an arbitrary chain whose members wait for all original names except \(T\) preserves the other degree bounds and the unique exceptional \(b\)-successor, while making \(\nu(T)\) arbitrarily large. Neither earlier 37/39 head statements nor original key grades are changed.
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
