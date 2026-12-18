@@ -166,3 +166,54 @@ When \(\beta=0\), \(D_k\) is nonnegative. Otherwise \(\alpha=k,\ \beta\le6-k\), 
 **True boundary at the sixth hole.** On this same head take the absolute exterior tail \((39,295,959,1983,4031,8127)\), making the first two exterior points a true chain (in contrast with §5). It has true width four and maximum incomparable degree nine, and \(W\) has six exterior omissions. The actual count vector \((N,N(c\prec R),N(W\prec T),N(T\prec c),N(b\prec a))=(3016,1096,840,1055,988)\) gives \(\mathcal R=-75\). Add just the true edge \(W<e_6\) by replacing the final mask \(8127\) with \(8191\). This preserves true width four and D9, makes \(h_W=5\), and gives \((2682,972,840,945,876)\), hence \(\mathcal R=225\). Both exterior chains obey the same true first-support condition. The obstruction is to the three-comparison price after removing the five-hole restriction, not to balanced-pair existence.
 
 **Source stop line.** This is not an enlargement of either original D11-head obligation above. The three comparison directions are simultaneously permitted for the frozen double-D15 ord706/cid179 r10 and ord707/cid179 r11 (mode 1), with \((W,T)=(7,6)\) and \((6,7)\) respectively. They are two aliases of one normalized key whose **original** bank has only \(c\prec R\); the three terms here are a different valid comparison price on the five-hole domain. The frozen mode-0 ord697–704 do not simultaneously permit these three inverse directions. No whole native key or grade is accepted by this mathematical extension.
+
+## 7. Two fixed-comparison selections for the genuine double-D15 head
+
+Keep the true eight-point ideal \((0,0,1,1,2,7,15,15)\) of §6, now in a true D9 poset, and require that **every exterior point is genuinely above \(a\)**. A genuine minimal exterior point must wait for at least one of \(c,R,W,T\) in the original four-gate domain. The enlarged domain also permits a genuine minimal exterior point with full head predecessor mask 15, waiting for \(a,b,u,v\) and none of the four gates. The gate hypothesis is on all true exterior minima, so it applies to the first name in **every** genuine exterior word. Unlike §6, up to six actual \(W\)-holes are allowed.
+
+For the full original law put \(Z=N\), let \(\delta(ij)=3N(i\prec j)-Z\), and set \(B=\delta(ba)\), \(C=\delta(cR)\), \(U=\delta(vu)\), \(V=\delta(Rv)\). Write \(Q=3(N(c\prec R)+N(W\prec T)+N(T\prec c)-Z)\) for the full sum of the same three-comparison price. Then:
+
+- In the **original four-gate domain**, \(Q\le0\) suffices to select one balanced comparison from the fixed menu \((c,R),(v,u),(R,v)\), without any \(b\)-minority premise.
+- In the domain **including bare 15**, the same menu works for arbitrary \(Q\) when \(B\le0\). The non-strict boundary is allowed: the fourth inequality below is strict, so no strict \(b\)-minority is needed.
+
+**One four-coordinate certificate.** Each complete genuine exterior word satisfies
+\[
+ Z-C+2Q>0,\qquad Z-U>0,\qquad Z-V>0,\qquad 4B+Z-C+2U>0
+\]
+when the letters now denote the counts and central sums of that actual word. In the proof \(a\) stays at hole zero. Use the seven genuine cutoff bounds in order \(b,u,v,c,R,W,T\), with \(h_b\le h_c\le3\), \(\max(h_b,h_u)\le h_R\le5\), \(h_v\le5\), and \(\max(h_b,h_u,h_v)\le\min(h_W,h_T)\), \(h_W,h_T\le6\). The inequalities between hats are from genuine head relations. The numeric caps subtract the actual head incomparabilities from nine. Within the original four gates, assign a word to the first of \(c,R,W,T\) in that list whose actual cutoff is zero; put the empty word in the \(c\) gate. The bare-15 gate has \(h_b=h_u=h_v=0\) and all four other hats positive.
+
+For each of the 300 genuine bare head words assign a nondecreasing sequence of actual exterior holes to its labels, within the global caps. A same-hole ordering is exactly the named ordering in that head word. For the actual seven-hole vector \(j\), collect into \(M(j)\) the four sums of the individual scores
+\[
+ 3[cR]+6[WT]+6[Tc]-4,\qquad 2-3[vu],\qquad 2-3[Rv],
+ \qquad 12[ba]-3[cR]+6[vu]-4 .
+\]
+For a cutoff box \([\ell,h]\), group all \(j\le h\) by \(\tau=j\vee\ell\), calling the sum in each group \(A_\tau\). The box lower bound is
+\[
+ A_\ell+\sum_{\tau\ne\ell}\min(0,A_\tau)
+\]
+coordinatewise, since each such group is admitted either whole or not at all. This keeps the negative balance of each shared actual group, rather than minimizing four unrelated word counts.
+
+| Gate | Initial lower/upper hats | Nonempty certificate boxes | Cutoff vectors | Four common lower bounds |
+|---|---|---:|---:|---|
+| \(c\) | 0000000 / 0550566 | 24 | 2233 | \((54,124,492,40)\) |
+| \(R\) | 0001000 / 0053066 | 4 | 417 | \((102,240,75,282)\) |
+| \(W\) | 0001100 / 0003506 | 2 | 105 | \((1636,292,790,124)\) |
+| \(T\) | 0001110 / 0003560 | 1 | 90 | \((1896,438,1185,14)\) |
+| bare 15 | 0001111 / 0003566 | 4 | 540 | \((948,876,2370,828)\) |
+
+Reproduce the certificate by cutting any box with a nonpositive coordinate at adjacent integer hats. Close each subbox under the true hat inclusions by pushing the lower hat forward and the upper hat backward. Discard a cut if either child is empty. Choose the cut maximizing, lexicographically, the number of strictly positive child boxes, the smaller child minimum and the larger child minimum (a box minimum is its least coordinate); break ties by the first coordinate and earliest cutpoint. The 35 nominal boxes are all nonempty, and each of the 3385 genuine constrained cutoff vectors belongs to exactly one. The deepest branch uses 13 cuts. There are **19,267 nonzero hole moments**, from **164,582** bare-head/actual-hole assignments, and 2497 signed negative-coordinate reads in the final boxes. Those are counts of integer operations or objects in the certificate, not extra cutoff-domain sizes. These four box inequalities remain structured finite.
+
+**Use the full original law only once.** Sum the four strict inequalities over the original exterior fibers. If \(0\le C\le Z\), \(c,R\) balances. Under \(Q\le0\), the first inequality already prevents \(C>Z\). When \(C>Z\) under \(B\le0\), the fourth inequality gives \(2U>C-Z-4B>0\), and the upper bound \(U<Z\) balances \(v,u\). If \(C<0\), use the [six-head selector](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7ddc1d948c80cd984f3dfd3ffbcaac2c06058d07/research/d9/D9_W4_W13_DUPLICATE_ROOTS_FIXED_SYMMETRIC_COMPARISONS_PAPER.md#L232-L244) on the actual lower ideal \((a,b,u,v,c,R)\). Each roof truly waits for \(v\); any minimal exterior point in the eight-head proof waits for \(c,R\) or \(v\), directly or through a roof, and all later points inherit the condition from an exterior-minimal ancestor. The selector therefore applies on the **same full poset with all its original weights**, including both roofs. Its witness branch would make \(C>0\), so \(C<0\) gives \(2U+V\ge0\); pick whichever of \(U,V\) is nonnegative and use its upper bound. There is no per-word choice of the final pair.
+
+**Real negative cone and stop lines.** On the same eight-head, the following absolute exterior tails are complete predecessor masks. The first three are genuine width four and D9. The two negative-price examples have six genuine \(W\)-omissions and \(B<0\).
+
+| Exterior tail | \(Z,N(ba)\) | \(N(cR),N(WT),N(Tc)\) | \(N(vu),N(Rv)\) | \(Q\) |
+|---|---|---|---|---:|
+| \(39,303,831,1983,4031,8127\) | \(3597,1182\) | \(1338,1209,1034\) | \(1230,1137\) | −48 |
+| \(39,295,807,1983,4031,8127\) | \(4740,1540\) | \(1440,1560,1695\) | \(1470,1800\) | −135 |
+| \(23,311,823,1855,3967\) | \(4038,1576\) | \(3144,2289,277\) | \(1332,1164\) | 5016 |
+| \(9,267,779,1819,3871,7999\) | \(46188,12908\) | \(34092,23094,10032\) | \(30852,1368\) | 63090 |
+
+In the first two rows the centered vectors on \(cR,WT,Tc\) are \((417,30,-495)\) and \((-420,-60,345)\); their sum is coordinatewise negative. No one nonzero nonnegative weighting of those three directions can be nonnegative on both original posets. The fixed menu works differently: the first admits \(cR\) and \(vu\), the second \(Rv\). The third tail is an original strong \(c\)-gate with \(B=690>0,Q=5016>0\), and all three menu comparisons fail; one cannot just remove both sign premises. The fourth tail begins at **true bare 9**, outside the enlarged bare-15 gate, and is true width five and D9. It has \(B<0\) but all three menu comparisons genuinely fail. This is not a balanced-pair counterexample.
+
+The directions \(cR,vu,Rv\) are genuine inverse directions on the distinct frozen references ord706 and ord707, but this mechanism does not accept a full native entrance, regrade their mode-1 key, or count a new original obligation.
