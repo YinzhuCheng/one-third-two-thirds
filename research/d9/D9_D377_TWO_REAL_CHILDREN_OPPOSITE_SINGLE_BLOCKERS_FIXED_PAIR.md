@@ -1678,11 +1678,44 @@ Summing through the true holds above gives the following independent minima per 
 | \((1,1)\) | 2 | 2 | 233544 | 308106 |
 | \((1,1)\) | 3 | 2 | 431874 | 536166 |
 
-Add all true orders and all true \(J\) inner orders with their actual integer restores. Both original-law prices are strictly positive; only **after** this sum use \(3N(bv)-Z\le0\), to deduce \(3N(YT)<2Z\). Thus these two signs on the 74 inputs still carry the conditional \(YT\) argument. The separately checked \(uv\) columns are not needed after the preceding paper endpoints and do not remain independent obligations. This does not retire the 74-input \(YT\) domain or change the catalogue.
+Add all true orders and all true \(J\) inner orders with their actual integer restores. Both original-law prices are strictly positive; only **after** this sum use \(3N(bv)-Z\le0\), to deduce \(3N(YT)<2Z\). This was the two-column finite proof on 74 inputs; the upper-sign column is replaced by the paper argument below. The separately checked \(uv\) columns are not needed after the preceding paper endpoints and do not remain independent obligations. This does not retire the 74-input \(YT\) domain or change the catalogue.
 
 **True checks and why not select \(YT\) solely from a successor rule.** On the same head the width-four D9 tail \((9,265,777,1803,3935,119)\) gives \((Z,N(ba),N(bu),N(bv),N(YT),N(uv))=(62936,7294,20318,20966,31534,32074)\). Here both old lower prices fail and \(YT\) strictly balances. Changing only the final 119 to 167 moves that true ordinary support from \(X\) to \(Y\) and leaves 3935 as the unique real \(T\)-successor. The resulting \((51952,6566,18120,18862,37392,26530)\) has \(YT\) above \(2/3\), but \(bv\) no longer meets the premise.
 
 The full width-five D9 tail \((9,9,777,1803,247,87,3967)\) also defeats the more specific rule that chooses \(YT\) if a true minimal \(T\)-successor waits for \(X\) and misses \(Y\), some true \(X\)-successor misses \(Y,T\), and there is no opposite true \(Y\)-successor missing \(X,T\). Indeed 3967 and 87 give the first two witnesses; the other ordinary point 247 waits for both \(X,Y\). This rule actually selects \(YT\), yet the original tuple is \((415986,50460,136194,150378,284694,223536)\), so \(3N(YT)-2Z=22110\). Since \(3N(bv)-Z=35148>0\), this is a counterexample to that unconditional selection rule only, not to the conditional \(YT\) theorem; the paper \(uv\) result applies.
+
+
+### Replacing just the conditional \(YT\) upper sign by true-prefix payment
+
+Keep the same strict 39 three-release entrance and the full-law hypothesis \(3N(bv)\le Z\) for the final deduction. We first prove strict positivity of the fixed price
+\[
+ \Phi=2Z-3N(YT)+5(3N(bv)-Z)=15N(bv)-3Z-3N(YT)
+\]
+without the hypothesis. Fix the actual ordinary order and one actual internal \(J\)-order. After restoring the six retained heads to \(\sigma\), let \(L\) be the number of head names before the first ordinary point (six if there is none), \(y=r_\sigma(Y)\), \(B=\min(L,y-1)\), and \(D\le9\) the actual old last \(T\)-hole. Ordinary true successors of \(v\) and \(T\) are exactly the same, hence \(D\ge B\). At \(B=0\), \(b\) must be first, so \(\Phi\ge9\) on each word. At \(B\ge1\) the first retained name is \(a\), and the three genuine weak release holes \(i\le j\le\ell\), the \(T\)-hole \(t\) and their real same-hole orders are as in the preceding restore. Here \(YT\) hits precisely for \(t\ge y\).
+
+**The layers at fixed \(T\)-hole.** If \(1\le t\le B\), \(p=t+3\) and \(YT\) misses. For the first release at hole \(i\) we have \(Z=(t+5)i,\ N(bv)=\binom i2+2i\), with \(\binom{t-i+2}{2}\) choices for the other holes. The two binomial sums give \(12\binom{t+3}{4}\); the prefix through \(B\) therefore supplies \(12\binom{B+4}{5}\).
+
+At \(t>B\) use a lower price by provisionally charging every word as an \(YT\) hit. Write \(n=t-B\) and \(m\) for the number of releases in holes at most \(B\). If \(m\ge1\), the actual \(b\)-cutoff is \(B+m\). Over the first \(m\) weak release holes, the sums of \(i\) and of \(\binom i2\) are respectively \(\binom{B+m}{m+1}\) and \(\binom{B+m}{m+2}\); both are separate Vandermonde sums. The late releases contribute \(\binom{n+2-m}{3-m}\). If \(m=0\), \(p=B\); for first hole \(i=B+s\) the provisional price over \(v,b\) is \((3B^2+21B)/2+9(B+1)s\). Summing the all-late triples and the \(m\ge1\) classes yields
+\[
+ P_B(n)=\frac{3B^2+21B}{2}\binom{n+2}{3}+9(B+1)\binom{n+3}{4}
+ +\sum_{m=1}^{3}\binom{n+2-m}{3-m}
+ \left(15\binom{B+m}{m+2}+6(3-B-m)\binom{B+m}{m+1}\right).
+\]
+In particular, \(\Phi_B(D)=12\binom{B+4}{5}+\sum_{n=1}^{D-B}P_B(n)\) is the provisional sum. The Newton coefficients about \(n=1\) give a direct prefix bound: the coefficients of positive order are all positive, so the tail layers increase on \(n\ge1\) and only their negative initial segment can lower the prefix.
+
+| \(B\) | \(P_B\) coefficients about \(1\) | lower prefix bound for \(D\ge B\) | \(3Z\) at \(t=B+1\) |
+|---:|---|---:|---:|
+| 1 | \(30,120,150,84,18\) | 12 | 60 |
+| 2 | \(15,210,258,135,27\) | 72 | 255 |
+| 3 | \(-120,282,375,189,36\) | 132 | 735 |
+| 4 | \(-519,303,498,246,45\) | −63 | 1722 |
+| 5 | \(-1401,231,624,306,54\) | −1374 | 3528 |
+
+If \(Y\) follows the first ordinary point, \(y\ge B+2\). In \(t=B+1\), when this hole exists, \(YT\) actually misses, returning the final-column amount \(3((B+1)^2+B+\sum_{m=1}^3(B+m+2)\binom{B+m}{m+1})\). This pays even the two negative lower bounds. If \(D=B\), only the positive prefix exists.
+
+**When \(Y\) is before the first ordinary point.** Group by the same actual set of head names in that prefix and the entire fixed remaining suffix. Only the order of that head prefix varies; it remains genuinely legal, since no ordinary point is below the head ideal, and \(D\) does not change. Here \(B=y-1\), so \(\Phi_B(D)\) is exact, not a provisional price. If \(L\le4\) then \(B\le3\). If \(L=5\) and includes \(Y\), the prefix set must be \(\{a,u,R,S,Y\}\); its three orders give \(B=3,4,4\), with net at least \(132-2\cdot63=6\). If \(L=6\), the six actual \(R<X,\ S<Y\) interleavings give \(B=3,4,4,5,5,5\). For \(D=6,7,8,9\) their exact common-prefix sums are \(1320,1020,8385,29325\), respectively. The groups are disjoint and use the same original suffix and weights, so no payment is reused.
+
+Thus \(\Phi>0\) after summing the complete original law, and only now \(3N(bv)\le Z\) gives \(2Z-3N(YT)>0\). This replaces the upper-price sign column on the former 74 inputs. The **lower** \(YT\) sign \(3N(YT)-Z>0\) still uses those same 74 inputs; the conditional \(YT\) proof is still structured finite. The two independently paper \(uv\) endpoints and other gates are not counted again. No catalogue or grade change.
 
 
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
