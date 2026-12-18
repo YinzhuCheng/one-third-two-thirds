@@ -2835,3 +2835,45 @@ uses \(f_i(k)/f_0(k)\le m(m-1)/((k+m)(k+m-1))\) for \(i\ge2\), and holds eventua
 
 For a check with genuinely different old depth orders, \((A,B)=(3,2)\) and complete masks \((0,1,3,0,8,9,27)\) have two mutually incomparable old labels of depths 1 and 2. At \(p_*\le2\) the true profiles are \(C=(22,51),\ R=(0,7)\); the total and first-comparison numerator after adding the tail are \((73+22k,40+11k)\). With \((A,B)=(5,3)\), masks \((0,1,3,7,15,0,32,96,33,99,231)\) and \(p_*\le3\), the profiles are \(C=(470,1362,3061),\ R=(0,106,449)\). The simpler sufficient test gives \(k\ge3\). The exact ratio \((106k+555)/(470\binom{k+2}{2}+1362(k+1)+3061)\) actually decreases from \(k=0\) in this example. Both profiles were counted on full genuine old words, marking their actual first legal tail hole. General **every-step** monotonicity with several positive depths and different real \(G\)-orders remains open here. This is a paper mechanism, not a catalogue-grade change.
 
+#### Equal true chains with opposing exterior waits: two directional budgets
+
+In the same **equal-length** two-chain setup with common true lower set \(I\), allow the complete exterior depths \(p(e),q(e)\) to favor either side. Put \(E_x=\{e:p(e)>q(e)\}\). Let \(B_x\) consist of \(E_x\) and every exterior point that has a genuine strict predecessor in \(E_x\) but does not wait for \(x_d\). Interchanging the chains defines \(B_y\). The same prescribed first pair satisfies
+\[
+ \frac{d}{2d+|B_y|}\ \le\ \Pr(x_1\prec y_1)\ \le\
+ \frac{d+|B_x|}{2d+|B_x|}.
+\]
+Hence both budgets at most \(d\) give balance. The quantities count full true labelled points; the overlap can contribute to both sides. There is no width or degree restriction.
+
+To prove the right bound assign the real order-polytope coordinates; every complete true linear extension has volume \(1/|P|!\). Freeze \(I\) and every exterior coordinate outside \(B_x\). At a positive-volume frozen choice let \(b_{x,i},b_{y,i}\) be the actual upper caps for each chain point from those fixed successors (default 1). The frozen exterior points satisfy \(p(e)\le q(e)\), so \(b_{x,i}\ge b_{y,i}\) coordinatewise. For one chain let \(F_i(s)\) be its uniform ordered-coordinate volume with these caps and its first coordinate at least \(s\) (above the frozen \(I\)). At a common lower threshold \(s\), the tighter-capped chain is stochastically no larger. One direct coupling is on a finite ordered grid: update the same coordinate by the same uniform quantile of its admissible interval between its neighbors, cut by the real cap and lower bound. Both interval endpoints preserve order. Each individual update has the uniform law on the feasible tuples as its stationary law, and successive downward moves connect all tuples to the lowest feasible one. Taking the mesh to zero proves the real coupling. Likewise a higher lower threshold stochastically raises the ordered chain with caps fixed. Consequently
+\[
+ \frac{F_y(s')}{F_y(s)}\le\frac{F_x(s')}{F_x(s)}
+ \quad(s'>s),\qquad h_y(s)\ge h_x(s),\quad h_i=-F_i'/F_i
+\]
+where the chains have positive volume. After the tighter \(y\)-chain has lost feasibility the corresponding slices give zero in both directions.
+
+Put \(k_x=|B_x|\), \(\beta=b_{x,d}\), and let \(V(s,t)\) be the joint volume with the \(x,y\) first coordinates at least \(s,t\), including all genuine \(B_x\) restores. Every \(B_x\) point waits for \(x_1\). A fixed true successor of any such point must wait for \(x_d\): otherwise it inherits an \(E_x\) predecessor and would itself belong to \(B_x\). Thus its real coordinate is at least \(\beta\). At \(s'>s\) map \([s,\beta]\) increasingly and affinely to \([s',\beta]\) and leave larger coordinates alone. Move the \(x\)-chain and the \(B_x\) coordinates, keeping \(y\) fixed. All true edges are respected except that the \(x\)-caps are temporarily enlarged: the moved \(B_x\) labels preserve their internal order, shift only later relative to unchanged predecessors, and do not cross any fixed successor. The \(B_x\) volume multiplies by at least \(\rho^{k_x}\), \(\rho=(\beta-s')/(\beta-s)\). To return the \(x\)-chain to its real caps, use the same cap coupling: its coordinates become stochastically smaller, so the conditional \(B_x\) restore volume, a nonincreasing function of those coordinates, can only increase. Accordingly, while all relevant volumes are positive,
+\[
+ V(s',s)\ge\rho^{k_x}\frac{F_x(s')}{F_x(s)}V(s,s),\qquad
+ V(s,s')\le\frac{F_y(s')}{F_y(s)}V(s,s).
+\]
+The second inequality uses the opposite, increasing-coordinate coupling when the \(y\)-lower bound rises. Also \(F_x(s')\le\rho^d F_x(s)\) because the affinely moved capped chain has exactly that volume and contains the real narrower-cap chain. It follows that \(h_x\ge d/(\beta-s)\).
+
+Let \(a_x(s),a_y(s)\) be the actual slice densities for the first of the two root coordinates to equal \(s\), according to its identity. Taking right difference quotients of \(V\) recovers these densities: the overlap where *both* root coordinates lie in the same length-\(\epsilon\) interval has volume at most \(\epsilon^2\) at a frozen choice, since all remaining coordinates have volume at most one. Thus on the positive part, almost everywhere,
+\[
+ a_x(s)\le \left(h_x+\frac{k_x}{\beta-s}\right)V(s,s)
+ \le (1+k_x/d)h_y V(s,s)
+ \le (1+k_x/d)a_y(s).
+\]
+Integration over \(s\) and over the fixed exterior coordinates uses their actual volume and gives \(dN(x_1\prec y_1)\le(d+k_x)N(y_1\prec x_1)\). The other direction follows by interchanging the chains.
+
+Two exact opposing-release checks have physical head masks \((0,1,0,4)\). Tail \((1,17,12)\) gives \((N,N(x_1\prec y_1))=(105,60)\) and budgets \((|B_x|,|B_y|,|B_x\cap B_y|)=(2,1,0)\). In particular \(y_2\) has a genuinely tighter cap from the frozen last exterior point. Tail \((1,17,4,117,245,12)\) gives \((1755,927)\) and \((4,4,2)\): physical points 7 and 8, in zero-based order, inherit both directional releases without waiting for either chain's last point. In the string order \(xxyy,xyxy,xyyx,yxxy,yxyx,yyxx\) their actual projection counts are \((15,15,30,10,20,15)\) and \((153,258,516,203,406,219)\). The actual widths and maximum incomparable degrees are \((3,5)\) and \((4,8)\).
+
+**Full weight of the overlap really is needed.** Above two true independent length-\(d\) chains, put a true length-\(k\) private chain starting just after \(x_1\), one point \(g\) waiting just for \(y_1\), and then a common length-\(h\) true chain waiting for the private chain's last point and \(g\), with no other generating edges. For \(d\ge2\), the four chains give a cover and \(\{x_2,y_2,\text{private-chain first point},g\}\) is a true four-antichain. The right-hand budget is \(k+h\), with \(h\) genuine overlap points. Let \(u,v\) be the coordinates of the first root labels and \(t\) the common chain's first coordinate. Up to constant factors the true volume density is
+\[
+ (1-u)^{d-1}(t-u)^k(1-v)^{d-1}(t-v)(1-t)^{h-1}
+ \,\mathbf1_{\{0<u,v<t<1\}}.
+\]
+In particular the roots are conditionally independent at fixed \(t\), not unconditionally. Take \(d=k=h=n\). Integrating the two root coordinates gives a density for \(t\) bounded above by \([t(1-t)]^{n-1}\); on any fixed closed interval about \(1/2\) inside \((0,1)\), integrating only \(u,v\le1/n\) gives a lower bound \(c n^{-2}[t(1-t)]^n\). Thus \(t\to1/2\) in probability. As \(t_n\to1/2\), the two conditional densities of \(nu,nv\), up to their own normalization, tend to \(e^{-3s}\) and \(e^{-s}\) on \(s\ge0\). The factor \((1-s/n)^{n-1}\) provides a uniform integrable bound \(e^{-s/2}\) on their actual supports for \(n\ge2\). By conditional independence and concentration they tend to independent exponentials of rates 3 and 1, giving \(\Pr(x_1\prec y_1)\to3/4\). Discounting the overlap by any fixed \(0\le\theta<1\) would instead give the smaller bound \((2+\theta)/(3+\theta)\). For negative fixed \(\theta\), use \(h=\lfloor\alpha n\rfloor\) with \(\alpha>0\) and \(1+\theta\alpha>0\); the same argument now maximizes \(t(1-t)^\alpha\) at \(1/(1+\alpha)\), giving \((2+\alpha)/(3+\alpha)>(2+\theta\alpha)/(3+\theta\alpha)\).
+
+A finite width-four check at \((d,k,h)=(12,13,12)\) gives \(N=1312948687084346946816,\ N(x_1\prec y_1)=946689957830434970880\). Thus \(43N(x_1\prec y_1)-31N=6258887093948396544>0\), overrunning the proposed half-price bound \(31/43\). The exact count follows by tracking true prefixes of the four chains and whether \(g\) has appeared. This family is **not** a D9 counterexample. The general directional theorem is paper, and no catalogue count changes.
+
