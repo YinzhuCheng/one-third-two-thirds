@@ -2888,6 +2888,42 @@ Genuine examples, in the physical order \((x,c_1,c_2,c_3,h_1,h_2,y,\text{common 
 
 Of the two candidates, only \((x,c_1)\) works in the first row and only \((x,c_2)\) in the second; the last row attains the two balance endpoints with three genuine common points. The proof uses signed true-hole counts and the lattice comparison, not a finite predicate over release depths. This is a paper mechanism under the stated skeleton, not a grade change.
 
+#### Bare private gates: a long-chain theorem and sharp short-chain boundaries
+
+Continue with the true full skeleton \(\{x,y\}\sqcup C\sqcup H\sqcup B\), where \(x\parallel y\), \(C=(c_1<\cdots<c_n)\) is a true chain incomparable with both roots, each private gate in \(H\) is above \(x\) and incomparable with \(y\), and all common points of \(B\) are above both roots. Here a gate can be **bare**, with no requirement from \(C\). In the long-chain theorem, the number and internal relations of the gates, their true \(C\)-predecessors, and all compatible relations of the common points are arbitrary; no width bound is imposed. Under D9 and \(n\ge4\), \(F/N=\Pr(x\prec y)>2/3\) implies a balanced pair among the two fixed comparisons \((x,c_1),(x,c_2)\). For \(n=3\) the same conclusion below is certified for **one bare gate \(g\)** and one gate \(h\) waiting for a nonempty chain prefix, with **\(g\parallel h\)**. That short-chain proof is structured finite, separate from the long-chain paper argument.
+
+**The first true-hole count still works with bare gates.** On a real word after deleting the roots, let \(u\) count the leading chain points before any private or common point and \(v\) count the points before the first common point (use the end of the word if none occurs). Put \(A_1=N(x\prec c_1)\), \(A_2=N(x\prec c_2)\). The root holes are still \(0,\ldots,u\) and \(0,\ldots,v\), with two actual orders on a shared hole. Thus \(N_\omega=(u+1)(v+2)\), \(F_\omega/N_\omega=1-(u+2)/(2(v+2))\), and \(A_{1,\omega}/N_\omega=1/(u+1),\ A_{2,\omega}/N_\omega=\min(1,2/(u+1))\). Unlike the nonempty-prefix case, \(u=0\) may have \(v>0\); its \((F_\omega-A_{2,\omega})/N_\omega=-1/(v+2)\). Otherwise \(u\le n\le8\), and \(v\le n+|H|\le8\) by the true \(y\) budget. The difference is bounded by \(1-(u+2)/20-2/(u+1)\le19/60\): the difference from \(19/60\), multiplied by \(60(u+1)\), is \((u-5)(3u-17)\ge0\) for integer \(u\). With genuine weights, \(A_2\le2A_1\) and \(60(F-A_2)\le19N\), so \(F/N>2/3\) forces \(A_2/N>7/20\). It is enough to show \(A_1/N<2/3\).
+
+**Paper upper end for \(n\ge4\): two actual cap conditionings.** Fix the truly ordered remaining private and common names, deleting \(C,x,y\). Let \(s\) be the number of private gates before the first common point (all gates if there is none); \(s\le |H|\le8-n\). Every chain point's legal end cap is at most 7: all names before its first successor in this fixed word are incomparable to it, as are \(x,y\). There is no nonchain lower constraint, since every gate or common point is above \(x\); one below a chain point would contradict \(x\parallel C\).
+
+In a true chain restoration let \(b\) be the number of chain points before the first common point, with \(b=n\) in the no-common case, and \(u\) the number in hole zero. Then \(v=s+b\) and \(2N_\omega-3A_{1,\omega}=(s+b+2)(2u-1)\). Fix the later holes as well as \(b\). The first \(b\) placements are uniform weakly increasing vectors in holes \(0,\ldots,s\) after imposing their actual individual caps. Before those caps, \(\mathbb Eu=b/(s+1)\) by symmetry of ordered occupancy counts. Imposing the caps is a decreasing event in a coordinatewise min/max-closed hole lattice; \(u\) is decreasing. Finite FKG gives the conditional lower bound
+\[
+ \phi_s(b)=(s+b+2)\left(\frac{2b}{s+1}-1\right)
+\]
+for the signed restoration average, including the original root multiplicities.
+
+For the second conditioning start with all weakly increasing \(n\)-hole vectors in \(0,\ldots,7\). The actual caps are again a decreasing event, and \(\phi_s(b)\) is decreasing as a function of the hole vector because it increases with \(b\). Here \(b\) is the number of placements in the first \(s+1\) holes. When no common point is present, the actual cap cannot exceed the number \(s\) of gates; conditioning forces \(b=n\) and the same comparison works. In the reference eight-hole lattice, \(\mathbb E b=n(s+1)/8\) and \(\mathbb E[b(b-1)]=n(n-1)(s+1)(s+2)/72\) by uniform composition counts. Consequently the lower bound for the whole fixed nonchain word is
+\[
+ \mathbb E\phi_s(b)
+   =\frac{n(n-1)(s+2)}{36}+\frac{n(s+5)}8-(s+2)
+   \ \ge\ \frac{7-s}{6}>0 .
+\]
+The middle bound is its value at \(n=4\), and the expression increases with \(n\). Summing all original signed counts gives \(A_1/N<2/3\). Choose \((x,c_1)\) if \(A_1/N\ge1/3\); if not, use \(A_2\le2A_1\) and the lower end to choose \((x,c_2)\).
+
+**One incomparable bare gate on a chain of length three.** Fix the actual order of all common names. Let \(a=1,2,3\) be the true \(C\)-depth of \(h\). A cumulative common-point requirement is \((r,\epsilon_g,\epsilon_h)\), recording chain depth and whether each gate is required; both roots are always required. The coordinates are weakly increasing and \(\epsilon_h=1\) implies \(r\ge a\). Chop at the first full requirement \((3,1,1)\), including that marker in the forced terminal suffix. The maximum numbers of initial common names still omitting \(c_3,g,h\) are respectively \(6-[a<3],4,4+a\), from their complete non-common degrees; any shallower chain omission is already bounded by the \(c_3\) budget. For each genuine proper prefix use the seven-name true ideal plus common-marker-pointer recurrence; on emitting \(c_1\), add its genuine count of words with \(x\) already out. The fixed finite result, with minima unique at the empty prefix, is:
+
+| \(a\) | Prefix counts by length from zero | Total | Minimum \(2N-3A_1\) |
+|---:|---|---:|---:|
+| 1 | \(1,13,61,185,440,630\) | 1330 | 175 |
+| 2 | \(1,11,48,140,325,455,280\) | 1260 | 154 |
+| 3 | \(1,9,35,95,210,280,420,420\) | 1470 | 91 |
+
+Thus the **4,060** fixed prefix checks and the common \(19/60\) argument certify the same two choices, but do not supply a paper proof for \(n=3\).
+
+**True short-chain limits.** For \(n=2\), give the names \((x,y,c_1,c_2,g,h,T_1,\ldots,T_5)\) complete masks \((0,0,0,4,1,5,19,83,211,471,1015)\). This is width four and D9 with one bare gate \(g\parallel h\). The complete original vector \((N,F,A_1,A_2)=(770,526,516,738)\) makes all three comparisons strictly above \(2/3\). The \(g<T_1<h\) group contributes \(-81\) to \(2N-3A_1\); the other two legal orders of these names contribute \(18,55\), leaving \(-8\).
+
+For \(n=3\), give \((x,y,c_1,c_2,c_3,g_1,g_2,h,T_1,T_2,T_3,T_4)\) masks \((0,0,0,4,12,1,1,101,35,291,803,1827)\). The two bare gates are incomparable **to each other** but both truly precede \(h\); this is **not** a counterexample when all private gates must be mutually incomparable. The actual width is four and the maximum degree nine. Here \((N,F,A_1,A_2)=(15000,10796,10140,13920)\) again makes all three probabilities strictly above \(2/3\). The true \(u=0\) layer charges \(-6360\) to \(2N-3A_1\), and the rest repays only \(5940\). Deleting \(g_2\) gives \((2374,1619,1474,2150)\), so \(2N-3A_1=326>0\) and the same first-chain comparison balances. This deletion does not turn the surviving \(g_1<h\) into the incomparable-gate premise of the positive finite result. These are failures only of the prescribed chain candidates in the stated short geometries, not of the balanced-pair conjecture or any native catalogue obligation.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
