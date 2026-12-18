@@ -97,3 +97,42 @@ In a real \(u\)-gap beyond the true \(v\) cutoff, \(v\prec u\), so the per-word 
 
 **A further frozen gap can lose the sign.** On the actual two-leaf head append the complete chain tail \((9,315,895,1919)\) (width four, degree nine). The actual \((j_u,j_d)=(2,1)\) group has \((Z,Q_0)=(40,26)\), but fixing \(j_b=1\) within it gives \((4,-1)\). On the actual three-leaf head append \((269,831,1855)\) (width five, degree nine). The actual \((j_u,j_d)=(0,1)\) group has \((4476,588)\), and its \(j_b=1\) subgroup has \((252,-6)\). A separate full-ideal recurrence with these actual physical gap pins reproduces the signs. This does not contradict the union over legal \(b,c\) restorations. No original key, ledger grade, or proof count moves.
 
+### NEON-D9-1218-I: early \(u,b\), late \(d\), and the two real \(c\)-layers
+
+**Independently checked paper subdomain of the three-leaf score \(Q_0\).** Keep the exact head, D9/width-five hypotheses and original \(Q_0\) from C. For a fixed genuine exterior word, let \(p_i\) be the actual exterior gap of name \(i\), numbered by the number of already read exterior names; \(h_i\) remains its true last allowable gap. Assume \(h_v=0,\ p_u=p_b=0,\ p_d\ge1,\ h_z\ge\max(h_w,h_x)\). Sum the real \(p_c=0,1\) layers, or only the \(p_c=0\) layer when \(h_c=0\). Their score is strictly positive by the following bounded-hole proof. This neither covers \(p_c\ge2\) nor replaces the finite kernel on the larger C/F scope.
+
+**Delete only \(w,x,z\), with real alignment.** The legal leaf-hole intervals share the release at \(u\). Put \(B_l=h_l+[p_d\le h_l]\) for each leaf \(l\), using \(d\)'s actual position. In a leaf-deleted word let \(r\) count the nonleaf head names after \(u\) in gap zero. For \(p_c=0\) there are \(r=0,\ldots,3\), and for \(p_c=1\) there are \(r=0,\ldots,2\). The early-order counts, sums of \([vu]+[cv]\), and sums of available base gaps before \(c\) (when \(w\)'s window reaches \(c\)) for the \(p_c=0\) rows are respectively \((6,9,0),(6,6,3),(5,3,8),(3,1,8)\). For \(p_c=1\) the counts and hit sums are \((3,3),(3,1),(2,0)\); a positive \(w\)-window has \(r+2\) gaps before \(c\) in each row, while a zero window lies wholly before \(c\). These are the fixed interleavings \(a<u,v\) with \(b<c\) in the early layer, or with \(b\) alone early in the next layer. In the common-start intervals, \(\Pr(w\prec c)\) is at least the proportion of its original holes before \(c\): if a shorter \(x\) is inserted first, it disproportionately splits earlier holes and cannot lower that proportion. The unscored \(z\) is longest, adding its actual factor \(n_z+2\) to that same leaf-deleted word.
+
+**Two positive leaf windows.** Set \(a'=B_w,\ b'=B_x,\ c'=B_z\); here \(1\le a',b'\le c'\le4\). Align by \(s=r\) for \(p_c=0\), but \(s=r+1\) for \(p_c=1\). The latter has the extra real \(c\) split; only after this alignment are their true weights equal:
+\[
+ W_s=(s+1+\min(a',b'))(s+2+\max(a',b'))(s+3+c'),\qquad
+ p_s=\Pr(x\prec w)=
+ \begin{cases}
+ 1-(s+2+b')/[2(s+2+a')],&a'\ge b',\\
+ (s+2+a')/[2(s+2+b')],&a'<b'.
+ \end{cases}
+\]
+For the single \(p_c=0\) layer the four lower coefficients of \(W_0,\ldots,W_3\) are
+\[
+ (3+18p_0,\ -6+18p_1+9/(2+a'),\ -11+15p_2+24/(3+a'),\ -9+9p_3+24/(4+a')).
+\]
+For the **two legal layers together** they are
+\[
+ (3+18p_0,\ -9+27p_1+27/(2+a'),\ -20+24p_2+51/(3+a'),\ -17+15p_3+48/(4+a')).
+\]
+No extra \(p_c=1\) row with \(s=0\) is introduced.
+
+For \(a'\ge b'\), the single-layer four bounds are \(12,9/2,-1/14,-3/2\); if \(a'=b'=1\), the fourth is \(3/10\), otherwise use \(W_3/W_1\le28/9,\ W_1/W_0\le5/2,\ W_2/W_0\le5\). For two layers the analogous bounds are \(12,9,-5/7,-7/2\), yielding at least \(467W_0/126\) with these same ratios; \(a'=b'=1\) instead has fourth coefficient \(1/10\). For \(a'<b'\) in the single layer, coefficients 0 and 2 are at least \(15/2,-3/5\) (the latter by AM–GM), with \(W_2/W_0\le21/5\). The bounds on (coefficient 1, coefficient 3, \(W_3/W_1,W_1/W_0\)) at \(a'=1,2,3\) are respectively
+\[
+ (15/7,-6/5,28/9,9/4),\quad
+ (75/28,-3/2,14/5,2),\quad
+ (123/35,-11/7,9/4,2).
+\]
+In each row pair \((0,2)\) and \((1,3)\) and sum to a positive result. The ratios follow directly from the three factors of \(W_s\), using \(b'\ge a'+1,\ c'\ge b'\). For two layers with \(a'<b'\): at \(a'=1\) coefficient 2 is at least \(1/4\) and pair \((1,3)\) has at least \(26W_1/105\); at \(a'=2\), pair \((0,2)\) has at least \(141W_0/25\) and pair \((1,3)\) at least \(-3W_1/4\), using \(W_3/W_1\le18/7\), so the sum is at least \(207W_0/50\). At \(a'=3\) coefficients 0 and 2 are at least \(21/2,-1\) and pair \((1,3)\) has at least \(3W_1/20\). These paired estimates leave a strict reserve for every actual shared layout.
+
+**A zero window must use its own real weights.** In \(p_c=0\), the same four single-layer coefficients can use \(a'=0\) or \(b'=0\) without shifting any hole. With \(h_w>0=h_x\), write \(n=3+B_w\) in row 2: the coefficient is \(4-30/(n+1)+24/n\ge103/28\) for the actual \(4\le n\le7\). Row 3 is at least \(-3/2\), with \(W_3/W_2\le28/15\), leaving at least \(123W_2/140\); the first two rows are positive. With \(h_w=0<h_x\), rows 1 and 3 are at least \(33/14\) and \(-1/2\), with \(W_3/W_1\le21/5\), hence their pair has at least \(9W_1/35\); rows 0 and 2 are positive. If both are zero the four coefficients are \(12,15/2,9/2,3/2\).
+
+In \(p_c=1\), a zero window misses the \(c\) split and has \(n_l=r+1\), while a positive window has \(n_l=r+2+B_l\). Do not apply the preceding shared-\(W_s\) alignment to this case. If \(h_w>0=h_x\), the three row coefficients are at least \(6,\text{strictly positive},-1/3\); if \(h_w=0<h_x\) they are at least \(6,\text{strictly positive},-2/3\). The row-2 to row-0 ratio of their **own** weights is at most \(63/10\), directly multiplying the three true interval factors. These bounds follow from the fixed early-order counts above and either \(\Pr(w<c)\ge(r+2)/n_w\) for a positive \(w\)-window or \(\Pr(w<c)=1\) for a zero window. Both bounds leave a positive sum. If both windows are zero the three coefficients are \(21/2,9/2,1\). This completes precisely the stated real layers, including \(h_c=0\) with only \(p_c=0\).
+
+**Normalized sign is not monotone under one added edge.** On the same true width-five D9 head append \((15,767,1791)\), then change just the final mask to 2047, adding only \(z<e_3\). With \(b,u\) early, the real \(p_d=0,1\) groups have \((Z,Q_0)=(6210,4557),(6204,2772)\), changing to \((5472,3951),(5502,2400)\). The deleted groups have respectively \((738,606),(702,372)\), each with strictly higher normalized score than its retained group. This refutes normalized monotonicity, not positivity or balanced-pair existence. Separately, if each retained two-leaf word gains exactly one true insertion of \(z\) (or the longest \(z\)-window gains one genuine hole on every common leaf-deleted word), the total score increases by the two-leaf **signed baseline**. It is nondecreasing when that baseline is nonnegative; strictness is not claimed. No native key or catalogue grade is transferred.
+
