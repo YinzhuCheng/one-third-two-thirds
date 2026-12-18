@@ -824,7 +824,7 @@ Use the state \((I,i)\) of a true head ideal and a pointer into one ordered list
 | 126 | \(63,31\) | 42 | 34,209 | 1,775 | \(79,223,511^3\) |
 | 127 | \(63,39\) | 42 | 24,059 | 741 | \(79,223,511^2\) |
 
-All **243,748** normalized outer words and these minima were independently reconstructed. The tail support notation denotes repetition, not powers of mask values. The positive fixed-word scores, combined with the actual original numbers of completions, contradict A.6. This is the original direct-recurrence baseline, not a count of currently selected checks or of any historical certificate's internal leaves. In the active no-10 base route the old direct whole-word base signs are gone; **39,316 selected bare affine endpoints** remain after replacing 1,150 uses on two true-support families and 122 further uses on nine genuine two-marker pairs per head. True root moments, the replacement block/threshold and Newton kernels, and all source gates remain separate finite dependencies; the ten rows remain F.
+All **243,748** normalized outer words and these minima were independently reconstructed. The tail support notation denotes repetition, not powers of mask values. The positive fixed-word scores, combined with the actual original numbers of completions, contradict A.6. This is the original direct-recurrence baseline, not a count of currently selected checks or of any historical certificate's internal leaves. In the active no-10 base route the old direct whole-word base signs are gone; **39,120 selected bare affine endpoints** remain after replacing 1,150 uses on two true-support families, 122 uses on nine two-marker pairs per head, and 196 strict uses on the other two-marker pairs. True root moments, the replacement block/threshold and Newton kernels, and all source gates remain separate finite dependencies; the ten rows remain F.
 
 **Why a bound only on 10 cannot be substituted here.** At L96, attach the complete real exterior chain with cumulative core supports \(311^4\,823^{57}\,895^{524}\) (each absolute mask is that support plus all earlier exterior labels). The four chains \(1<6<9<\text{all exterior labels},\ 2<5<8,\ 4<7,\ 3<10\) cover the order, and \(\{7,8,9,10\}\) is a true antichain, so the width is exactly four. Label 10 still has degree nine, but label 8 has degree 589. The original recurrence gives \(N=70,036,372\) and the four hit counts \((3,365,470,\ 2,832,830,\ 70,006,976,\ 17,174,572)\), giving \(G=-5,944\). The later genuine supports wait for 10 while allowing 8 to be last in the head. This is a countercontrol to a broader score/two-template assertion, not a D9 counterexample and not an example satisfying the A.6 budgets (in particular \(9\prec8\) is too frequent).
 
@@ -1335,3 +1335,38 @@ For the first six rows, take individual lower bounds of the terms of \(D_1\) wit
 For each head this computation reads exactly 31 original \(K\) arguments: seven single supports \(79,95,111,127,223,255,511\); fifteen double supports given by the nine true roots and the six non-511 singles followed by 511; and nine triples, one for each true root followed by 511. The moment of \((255,255,511)\) is structurally zero: the earliest possible distinct holes would have to be at least 8, 9, 9, incompatible with strict precedence of the two final holes. The other 30 nonzero entries per head are already uses of the preceding 1,742 true tight moment keys: intersect all legal cut ideals at each coordinate, omit 10, and rejoin on the **same frozen head and tightened sequence**. No new independent fixed coefficient count is added.
 
 **Selected-use audit.** Each of the ten heads contributes nine \(T_1\) segments. L98, L99, L126 and L127 additionally contribute nine \(T_2\) segments each at \(c=L\). Exact replay of the old keys gives **126** live matches, \(90\) of \(T_1\) and \(36\) of \(T_2\), with the original \((79,223)\) exact \(T_2\) equality on each of those four rows retained. Thus the old bare endpoint count is **39,438 \(\to\) 39,316**, a net replacement of **122** selected uses (\(90+32\)); the two-marker remainder is **322 \(\to\) 200**. The 122 are disjoint from the previous 58 and 2,068 (their roots had at least three non-511 markers), and from the previous 1,150 (their first true supports lack 7). The same 1,742 fixed tight coefficients still carry this route, the four equalities remain, and other root and kernel accounting is unchanged. External §12 remains structured finite with the same **100P+15F=115/148**.
+
+**The remaining fourteen genuine two-marker roots per head: a finite two-step certificate.** The residual true pairs \((P,Q)\) are
+\[
+ (79;79,95,111,127,383),\quad (95;95,127,383),\quad
+ (111;111,127,383),\quad (127;127,383),\quad (383;383),
+\]
+where the left entry is the first support and the entries after the semicolon are its possible second supports. Keep the same frozen heads and every true D9 budget, and \(0\le t\le L-2\) for \(c=2+t\). This is **140 roots and 420 complete true exterior words**. Use the original strict moments to show two **strict** decreases,
+\[
+ G(P,Q,511^t)>G(P,511^{t+1})>G(511^{t+2}).
+\]
+Each word on the right is a *rebuilt* nested exterior support chain of the same length. Deleting one early requirement and placing that true marker at 511 does not enlarge any missing-label budget. The rightmost word is \(T_1(c)\ge\min(T_1(c),T_2(c))\), so both original controlling regimes are covered.
+
+The differences are exactly
+\[
+\begin{aligned}
+ D_1(t)&=K(Q)+K(PQ)-K(511)-K(P511)
+          +t\{K(Q511)+K(PQ511)\},\\
+ D_2(t)&=K(P)-K(511)+(t+1)K(P511).
+\end{aligned}
+\]
+These are ordinary strict-subword expansions of the actual restorations, with at most one strict 511 hole. For the first difference take termwise intercept and slope lower bounds in the same genuine parent group \(r=55\) or \(63\) and the same length-cap bin. Use the far end \(t=L-2\) only for a negative slope lower bound, and \(t=0\) otherwise. For \(Q=79,95,111,127\) at \(L\le4\) it already suffices that the intercept is at least 3,366 and the slope at least \(-1481\), giving at least 404. The tighter verified group bounds and the separate second-step bounds are:
+
+| Support (column \(Q\) in the first step, \(P\) in the second) | \(D_1,\ L\le4\) | \(D_1,\ L=5\) | \(D_2,\ L\le4\) | \(D_2,\ L=5\) |
+|---|---:|---:|---:|---:|
+| 79 | 1863 | 2249 | 186 | 441 |
+| 95 | 971 | 2015 | 217 | 735 |
+| 111 | 1552 | 748 | 751 | 595 |
+| 127 | 1222 | 770 | 690 | 753 |
+| 383 | 782 | 782 | 782 | 822 |
+
+For \(Q=383\) the actual finite intercept and slope bounds \(782,14\) suffice uniformly. The second step uses its own true length bound and the same frozen \(K(P),K(511),K(P511)\); its least bound is 186. In particular no identity \(K(383)=2K(383,511)\) is assumed: in L98 these actual moments are \(691\) and \(14\), respectively. This is a structured-finite certificate for all fourteen pairs, not a paper-only claim for the 383 subfamilies.
+
+For reproducibility there are **39 distinct moment arguments per head**: the six singles \(79,95,111,127,383,511\), the fourteen true pairs and five doubles obtained from those non-511 singles followed by 511, and the fourteen triples obtained by appending 511 to the true pairs. There are 38 nonzero moments. The only zero is \(K(383,383,511)\), because from support 383 onward there are just two nonterminal cut positions. All 38 nonzero moments rejoin the existing \((\text{head},\text{tight original supports})\) keys of the **1,742**-coefficient kernel, leaving that kernel unchanged.
+
+**Exact selected-use replacement.** This gives 14 strict \(T_1\) endpoint uses on each of the ten heads, and 14 strict \(T_2\) uses on each of L98/99/126/127: **196** current uses \(=140+56\). Exact keys are disjoint from the nine-pair replacement, the two different leading-support families, and all three-or-more non-511 roots. The selected bare-endpoint count is **39,316 \(\to\) 39,120**, and the **200** prior two-marker uses leave just **four** original \(T_2\) template equalities (the \((79,223)\) self-comparisons on those four switch rows). This is no further catalogue coverage or separate sign kernel: retain the 1,742 moments and formal **100P+15F=115/148**.
