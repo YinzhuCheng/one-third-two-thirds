@@ -282,7 +282,77 @@ In the finite count, use the eleven-head and extra-marker ideal with the actual 
 | 1 | \((6,6,6)\) | \((2)\) | \((6)\) | \(236820,78380,-1680\) | \(15386,7435,1180\) |
 | 2 | \((5,5,5)\) | \((2,2)\) | \((5,5)\) | \(234420,78070,-210\) | \(104175,33390,8370\) |
 
-Each negative layer is paid by its own distinct genuine hole-1 group, once. The fixed real \(E\) and \(D\)-order and same actual caps are kept on both sides; no exchange of different exterior words or equal reweighting is used. After this disjoint payment all full groups are positive. The finite arithmetic for the fork is a **separate expansion** from the 21 boxes, not already covered by those boxes.
+Each negative layer is paid by its own distinct genuine hole-1 group, once. The fixed real \(E\) and \(D\)-order and same actual caps are kept on both sides; no exchange of different exterior words or equal reweighting is used. After this disjoint payment all full groups are positive. The finite arithmetic for the fork was a **separate expansion** from the 21 boxes, not already covered by those boxes. The following same-group proof now makes the 11,348 individual late-layer checks historical.
 
 These negative layers occur in real D9 posets, not only in an enlarged box. For the head ending 1015 append \((31,2079,2143,10335,26719,63583,6335)\) and then respectively \((260351)\), \((129279)\), or \((137407,524287)\). The three genuine models have width three and maximum degree nine; their full \((N,N(s\prec r))\) are \((1159283,396107),(1504994,509105),(2773710,973145)\) and the four actual hole slacks are those in the table. A smaller \(p=5\) check with absolute tail \((31,2079,2143,10335,26719,6335,129279)\) gives \((N,N(ba),N(s\prec r),U)=(551619,160113,196479,37818)\), also width three and D9. Both the chain payment and the fork theorem remain structured finite overall; no source-grade or catalogue change is recorded.
+
+## Paired holes replace the fork's late-layer checks
+
+Keep the preceding one-low-point bypass entrance: \(Y_1<Y_2\), every high left point truly waits for \(Y_1\), but may omit \(Y_2\), and its actual inner order is not assumed to be a chain in the original poset. The former **11,348** per-late-layer signs can be replaced by a same-group certificate for \(U_1+3U_b>0\), where \(U_b\) is the signed count when \(Y_2\) uses real hole \(b\) in the exterior word with \(Y_2,D\) deleted. The 21-box predecessor still proves the genuine hole-1 layer. This new proof does not find or discharge late negative layers one by one.
+
+**Two actual cutoffs.** Delete \(a,b,u,v,r,L,s,z\) and hold the true remaining word of ordinary exterior names, right points, low left names and roofs. Use \(g\) for the number of names before the first \(F_1\), right point or common name, and \(\ell\) for the number before the first \(F_1\), high left point or common name (missing cuts end at the real terminal gap). These are **actual positions in the merged bare word**, not just counts of left points. When the first name is an ordinary exterior name, \(r\) is zero-hole and \(s,z\) have cutoff \(g\), while \(L\) has cutoff \(\ell\). Restoring the two true root/leaf chains in their six possible orders gives
+\[
+ \begin{aligned}
+ G(g,\ell)={}&60-7g(g+1)
+  +\min(g,\ell)\left(54+3g-11\binom{g+1}{2}\right)\\
+  &+(\ell-g)_+\left(51+14g-11\binom{g+1}{2}\right).
+ \end{aligned}
+\]
+This is the same zero-hole prefix multiplier \(8+3w\) from the real \(a,b,u,v\) placement count. A fixed positive \(L\) hole at or before \(g\) permits the true same-hole orders around that leaf; a later \(L\) hole does not, giving the two separate coefficients. If the word starts with roofs, all four root/leaf names must be before the first roof and the exact score is \(60+9e\), where \(e\) roofs precede the first ordinary name. This covers the first-root-cut and first-left-leaf-cut distinction even when they are not equal.
+
+For a true calibration, on the head ending 1015 use the tails \((31,2079,95,2143,10335,63583,6335,129279)\) and the same tail with the third mask changed to 2143, adding just the edge from \(Y_1\) to that high left point \(W\). Both are width four and D9. Their full \((N,N(ba),N(s\prec r))\) are \((5627548,1636652,1904125)\) and \((4514982,1307646,1527315)\). Exactly the original words with \(W\prec Y_1\) disappear. Their partitions by the genuine \(L,z\) cuts are:
+
+| First cut for \(L\) | First cut for \(z\) | Removed \(N\) | Removed \(N(s\prec r)\) | Removed \(U\) |
+|---|---|---:|---:|---:|
+| \(F_1\) | \(F_1\) | 153360 | 76680 | 76680 |
+| \(W\) | \(F_1\) | 827436 | 265644 | −30504 |
+| \(W\) | \(d\) | 114490 | 30598 | −22696 |
+| \(W\) | \(C_1\) | 17280 | 3888 | −5616 |
+
+The total removed score is \(17864\). Merging the first two rows just because their \(z\)-cut agrees would conceal the left-leaf contribution.
+
+**Same exterior word and same caps for both holes.** Fix the real \(Y_2,D\)-deleted exterior word \(E\), the actual \(D\) order and the actual roof order. Let \(q\) count the left prefix before the first common point; for \(q\le1\) the unchanged short-window rule suffices. Otherwise \(2\le q\le\min(5,c)\) and \(E\) starts with \(Y_1\) and a high left name. Write \(c=6-m\) or \(7-m\) for last head mask 503 or 1015, \(m=|D|\). Use the same actual prefix-max right requirements \(0\le k_1\le\cdots\le k_m\le2\), roof caps between \(q,c\), right caps between \(q,4+k_i\), and \(2\le b\le4-\#\{i:k_i<2\}\). The \(E\)-release of \(D_i\) is \(\min(1,k_i)\), with the additionally required named \(Y_2\prec D_i\) whenever \(k_i=2\), including true same-hole order.
+
+Let \(x\) be the vector of actual nondecreasing roof and right holes in \(E\). For each such vector sum the kernel over every real same-hole interleaving with \(Y_2\) placed at \(h\), calling the sum \(M_h(x)\). Use the **joint** value \(W_b(x)=M_1(x)+3M_b(x)\) before aggregating; both sides use the same deleted word, right order, roof order and true caps. For a cap box with lower and upper vectors \(l,h\), retain \(x\le h\), and aggregate \(W_b(x)\) by the coordinate vector \(\tau=\max(x,l)\), with total \(A_\tau\). In a nonempty box the layer \(\tau=l\) is always included, and each other layer is included in full or absent in full, because \(x\le\text{true caps}\) is equivalent to \(\tau\le\text{true caps}\). Thus
+\[
+ U_1+3U_b\ge A_l+\sum_{\tau\ne l}\min(0,A_\tau).
+\]
+This is a sum over actual holes and named tie orders, not an average over different exterior words or a use of a separate positive \(U_1\) from another group.
+
+| Last head mask | \(m\) | Initial \((q,k,b)\) groups | Nominal boxes / nonempty boxes | Minimum nonempty bound |
+|---:|---:|---:|---:|---:|
+| 503 | 1 | 28 | 28 / 26 | 2462 |
+| 503 | 2 | 30 | 30 / 30 | 9864 |
+| 1015 | 1 | 28 | 34 / 32 | 818 |
+| 1015 | 2 | 40 | 42 / 38 | 5869 |
+| 1015 | 3 | 30 | 30 / 30 | 2565 |
+
+Start with all lower caps \(q\) and the upper caps just given. On head 1015 separate \(F_1=q\) from \(F_1\ge q+1\) only for \(m=1,k=(2)\) at \((q,b)=(2,2),(3,2),(3,3),(3,4),(4,3),(4,4)\), and for \(m=2,k=(2,2)\) at \((2,2),(3,3)\). Propagate the split along the nondecreasing roof caps. For an impossible box, where a right upper cap is below \(q\), do not claim that \(A_l\) is mandatory; it has no true parameter. The 164 nominal boxes comprise 156 nonempty and eight such impossible boxes. All nonempty bounds are positive. There are at most three late holes, and each certified inequality only uses a third of the common positive \(U_1\), so \(\sum_{b\text{ legal}} U_b+U_1>0\) without spending that reserve more than once. This replaces the previous 11,348 single-layer signs within this same entrance.
+
+## A separate wider-left lower bound without a low-left release prerequisite
+
+Now keep exactly two low left names of complete head support 31 and the remaining high left names of complete support 95, still \(p=5\) or 6 left names in total, with all other right/common/head conditions as above. A high name need not wait for **either** low name, and the two low names may be incomparable. Fix the true exterior order \(E\) with both low names and \(D\) deleted, and fix the true relative order of the two low names as well as the true \(D\) and roof orders. If two low orders are possible, they describe disjoint original words and are counted separately. Let \(q\) count the prefix of high left names in \(E\) before its first common point. If \(q=0\), the old short-window proof covers up to the two low names before the first right/common point. For \(q\ge1\), the first high name makes the actual \(E\)-deadline of \(L\) zero, explicitly allowing a high left name to be first.
+
+In this fixed relative low order let \(k_i\) be the genuine depth of low names required by \(D_i\), taking prefix maxima along the fixed right order. A depth-\(k_i\) right name must follow those actual first \(k_i\) low names, also at an equal \(E\)-hole. The admissible bounds are now
+\[
+ 1\le q\le\min(4,c-1),\qquad
+ q\le F_i\le c-1,\qquad q\le H_i\le3+k_i,\qquad
+ 0\le B_1\le B_2,\quad
+ B_j\le3-\#\{i:k_i<j\}.
+\]
+Here \(B_j\) is the actual cap of the \(j\)-th low name in that fixed order. It has six true head incomparables already. A right name of effective depth less than \(j\) neither requires that low name nor can be its predecessor (that would transmit \(z\)), and can use another incomparable slot; every \(E\)-name preceding the low name, within its cap, is likewise incomparable. Using prefix maxima in this bound can only enlarge it. The roof and right bounds count the two removed low names separately; a right cap can see at most \(p-2\) high names and at most \(5-p+k_i\) common names omitting it. Any additional allowed edges from low names to high/common names simply cut a real cap. A high name cannot truly precede a low name since that would transmit \(L\) in the head.
+
+Include **both actual low holes** in \(x\), along with all roof/right holes, and sum the same two-cut kernel on all genuine tie orders. Aggregate by \(\max(x,l)\) and use the same signed sum of mandatory and extra negative buckets, **now for the single full wide-left score**, not for paired \(U_1, U_b\) values from the earlier domain. The initial boxes use lower caps \(q\) for roof/right and 0 for the two low names. If a box is not paid, consider splits at consecutive integer caps, propagating the tighter lower bounds forward and tighter upper bounds backward in each nondecreasing group. Choose the split with the most positive children, then the larger smaller bound, then the larger larger bound, and break remaining ties by the first coordinate and earliest cut. Recurse only on children not yet positive. The deepest certified split chain has depth three.
+
+| Last head mask | \(m\) | Initial \((q,k)\) groups | Nominal boxes / nonempty boxes | Minimum nonempty bound |
+|---:|---:|---:|---:|---:|
+| 503 | 1 | 12 | 15 / 14 | 2992 |
+| 503 | 2 | 18 | 18 / 18 | 2376 |
+| 1015 | 1 | 12 | 20 / 19 | 294 |
+| 1015 | 2 | 24 | 27 / 24 | 3650 |
+| 1015 | 3 | 30 | 31 / 31 | 18439 |
+
+Here 96 nominal initial boxes and 15 actual certified splits give **111 nominal boxes**, 106 nonempty and five impossible. No surplus from the 164-box proof is used. The head ending 1015 with true absolute tail \((31,31,4191,95,30815,30815,6335,63743)\) is width four and D9, and has \((N,N(ba),N(s\prec r),U)=(14093166,4090262,4811105,340149)\). That check retains both true relative low orders rather than forcing either low name to come before the first high one.
+
+For accounting, 164 and 111 are counts of **box conclusions**, not integer operation counts. The nominal grouped-bucket counts are 11,364 and 36,382 (including zero-valued buckets), with respectively 1,964 and 5,547 extra negative buckets; counting only nonempty cap boxes gives 11,348 and 36,334 buckets with 1,962 and 5,541 extra negative buckets. The first nonempty bucket count happens to equal the old discrete-layer count but indexes different quantities: the previous checks were individual late layers, the new conclusions sign joint fixed boxes. Discovery trials of cuts are not proof inputs. Both current routes remain structured finite, and neither changes the native catalogue.
 
