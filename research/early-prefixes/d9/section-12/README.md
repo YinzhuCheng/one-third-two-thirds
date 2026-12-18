@@ -1221,3 +1221,34 @@ If an early prefix contains 511 its term is zero. The shared alternative for the
 | 111 | 550 | \(4375,3748,3121,2082,1818\) | 2,121 |
 
 This is a structured-finite alternative only on these **2,690** bases, already included in the all-root proof. For example L98 changing the genuine first support 79 to 95 in \((79,223,511^3)\) removes exactly 951 words of score \(-747\), changing the complete score 1775 to 2522; the exterior missing counts at 7,8,9,10 have not changed. The initial true release, not a marginal budget, distinguishes these cases. The optional 1,656 prefix moments are not added to the chosen 42,714-endpoint kernel and **no additional** 2,690 old signs are retired.
+
+**A checked 79/223 tail-move pilot.** Keep the ten frozen heads, actual gates and **all** D9 budgets. Suppose \(E=79^a223^b511^t\), \(a,b\ge1\). If \(a>1\) one copy of 79 can be moved to the 511 tail with a strict decrease of \(G\); if \(b>1\) the same holds for a copy of 223. The other early type must remain, and the total exterior length does not change. The new supports are again nested and no new missing-label budget is consumed. Iteration therefore reaches \(T_2(a+b+t)\); this proves the old envelope inequality on these roots even where \(T_1\) controls it.
+
+Write \(L=|D_H(10)|\), \(A(a,b)=A_{10}(79^a223^b)\), and \(G(E)=G(79^a223^b)+tA(a,b)\). The actual range is \(t\le L-a-b\). Both 79 and 223 omit the real label 6; on L98 and L126 its available missing budget is four (its head predecessors are \(1,2,3\) and its sole head successor is 9). The pairs \((1,4),(2,3),(3,2),(4,1)\) on each of those two rows are therefore absent. The true pilot contains **54 roots and 100 exterior words**, with root counts \(3,6,6,6,6\) and word counts \(4,10,10,16,10\) in each group of five rows. The bigger cap-10-only shape list is not a D9 count.
+
+For a check of the slope, use the true ideal recursion above. If \(A(a,b)=\sum_{i,j}K_{ij}\binom ai\binom bj\), then \(K_{00}=-117/-125\), \(K_{10}=-735/-727\) in the two groups, \(K_{01}=-327\), and \(K_{11}=-609\). The other nonzero coordinates on the actual triangle \(a+b\le4\) are
+\[
+ K_{20}=-746,\quad K_{02}=-56,\quad
+ K_{30}=-320,\quad K_{21}=-322,\quad K_{12}=-85,\quad
+ K_{40}=-52,\quad K_{31}=-60,\quad K_{22}=-20;
+\]
+omit coordinates outside that head's actual triangle. These differences can be read by terminating the original recursion at \(I=511\) and applying ordinary Newton inversion; all nonconstant \(K_{ij}\le0\). Thus the score difference before and after either permitted move is affine nonincreasing in \(t\) and is smallest at \(t=L-a-b\). The mixed \(K_{11}=-609\) is not a sum of two single-marker effects: with the original 10 last, subtracting the one-marker terms leaves 79 and 223 in **different** actual preterminal holes. The tied-hole contributions cancel against the lone 223 term; placing both at the final hole contributes only the constant term. This gives \(A(1,1)=-1788\), the tail slope of \(T_2\).
+
+At \(t=L-a-b\), take the signed difference \(G(E)-G(\text{moved }E)\). For a move of 79 use \((x,y)=(a-2,b-1)\); for a move of 223 use \((x,y)=(a-1,b-2)\). The following are the actual Newton coefficients in basis \(1,y,x\), truncated to \(1\) on L95/L123. On every other row the degree-two samples are outside the true pilot. To reproduce the entries, retain the real \(I,t\) recursion for each of the original and moved words, and take the value at \((0,0)\) and the two unit differences where feasible. This is the complete Newton inversion on each true triangular lattice; every displayed coefficient is positive.
+
+| Frozen row | Move 79 | Move 223 | Selected old endpoints replaced, \(T_1/T_2\) |
+|---|---|---|---:|
+| 95 | 8096 | 3325 | 2/0 |
+| 96 | 4768, 2268, 8191 | 1870, 2261, 2268 | 5/0 |
+| 97 | 5257, 2431, 8433 | 2140, 2306, 2431 | 5/0 |
+| 98 | 2215, 1280, 6725 | 793, 2120, 1280 | 5/5 |
+| 99 | 1932, 1272, 6569 | 63, 1626, 1272 | 2/5 |
+| 123 | 8122 | 3325 | 2/0 |
+| 124 | 4806, 2268, 8191 | 1870, 2261, 2268 | 5/0 |
+| 125 | 5313, 2431, 8433 | 2140, 2306, 2431 | 5/0 |
+| 126 | 2279, 1280, 6725 | 793, 2120, 1280 | 5/5 |
+| 127 | 1974, 1272, 6569 | 63, 1626, 1272 | 2/5 |
+
+The least permitted drop is **63**. On L127 the real width-four D9 word \((79,223,223,511)\), with absolute exterior masks \((79,1247,3295,7679)\), has 14,676 restorations and score 804. The three position-wise moves give scores \(1634,741,741\): the admissible redundant-type moves pay 63, but equal averaging over all three positions would sum to a *negative* drop \( -704 \). Conversely the real word \((79,79,223,511)\), absolute \((79,1103,3295,7679)\), has 21,948 restorations and score 2715; its three moves yield \(741,741,3834\). The real mechanism is to keep both releases, not to move a fixed early position or average across all positions.
+
+**Accounting after exact replay.** Independently rejoin to the previous 42,714 comparisons by frozen row, true root, controlling template, actual affine segment and selected endpoint. The **44 nontrivial roots** (at least one redundant early marker) account for exactly **58** previous endpoint usages, \(38\) against \(T_1\) and \(20\) against \(T_2\), all replaced by the **52 signed Newton coefficients** just displayed with the common slope moments above. The other ten pilot roots are the \(T_2\) roots themselves, with 14 endpoint usages retained. The selected bare endpoint count is now **42,656**; the **34,295**-root accounting does not automatically change. Keep the Newton coefficients separate from the bare endpoint count. This replacement is not another coverage gain on the 2,690 optional words or the previous 1,754-word route; it does not cover general first support waiting for 7. The proof remains structured finite, and §12 remains **100P+15F=115/148**.
