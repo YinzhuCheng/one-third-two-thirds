@@ -1292,6 +1292,39 @@ This is **1385** relaxed four-mark cutoff inputs. The **539679** visits to actua
 \]
 It has strict \(b\)-minority, but the two fixed candidates fail on opposite ends. Count by the number \(j\) of true exterior points before \(T\); over the three actual exterior orders after deleting \(T\), the group sizes for \(j=0,\ldots,4\) are \(5654,3180,3544,4024,4024\), with first signed margins \(1006,-228,-256,-268,-268\) and second margins \(1390,249,-235,-715,-715\). The first three ordinary points omit \(v\), whereas 1919 truly waits for \(v\). Adding just \(T<1919\) removes exactly the last layer (topologically ordered absolute masks \((119,87,375,11,3967)\)). It gives \((16402,2520,5552,10705)\) and two positive margins \(254,689\). So the obstruction lies in \(T\)'s genuinely admissible late location, not in a made-up cut on its own successors. This only refutes the two-comparison guarantee, not existence of a balanced pair or the original native price.
 
+### A naked 11 before the other true \(v\)-successors: a paper comparison of the two upper bounds
+
+Keep the true 37 or 39 head and all physical side-door assumptions just above, in D9. Require a real exterior \(T\) with **complete** \(D(T)=\{a,b,v\}\). In the strict gate, every other exterior point truly above \(v\) is truly above \(T\). In the relaxed gate there may be one exception \(E\), truly above \(v\), incomparable with \(T\), and not above \(b\). Then for the whole original law,
+\[
+  \Delta=Z+3\bigl(N(b\prec u)-N(b\prec v)\bigr)>0 .
+\]
+Only the strict gate supplies the selector here. Every true successor of \(v\) in it is above \(b\) (there is no such successor in the head). Swapping \(v,b\) when \(v\prec b\) is legal: \(b\) is minimal, and \(v\) cannot cross any successor. Thus \(N(bv)\ge Z/2\). If \(3N(bu)\ge Z\), select \((b,u)\) using the already proved strict upper bound; otherwise \(\Delta>0\) gives \(3N(bv)<2Z\), so select \((b,v)\). The comparison of the upper bounds is paper; the existing 1385-input \(bu\) upper-bound certificate still bears the combined selector. The single-exception result below is an inequality for \(\Delta\) only, not a claim of the lower bound on \(bv\).
+
+**True restore positions.** Delete \(b,v,T\) and fix a real named remainder. Number its holes by the number of remaining names before them. Let \(p\) be the one-based rank of \(u\), \(e,f,g\) the holes before the first remaining true successor of \(b,T,v\), respectively, or the last hole if absent. The word begins with \(a\); every remaining \(b\)-successor also waits for \(u\), giving \(e\ge p\). Place \(T\) at \(q=1,\ldots,f\), \(b\) in \(0,\ldots,r=\min(e,q)\), and \(v\) in \(1,\ldots,l=\min(g,q)\). Write \(d=\min(r,l)\). The two orders when \(b,v\) share a hole are both before \(T\) when it is there too. The exact counts at fixed \(q\) are
+\[
+ Z_q=(r+1)l+d,\qquad B_{v,q}=(d+1)l+\tfrac12 d(1-d),\qquad
+ B_{u,q}=
+ \begin{cases}
+ Z_q,&r<p,\\
+ pl+\min(p-1,l),&r\ge p.
+ \end{cases}
+\]
+Here \(B_{u,q},B_{v,q}\) count \(bu,bv\); the extra terms count same-hole orders, not normalized weights. For \(f<p\) every \(B_{u,q}=Z_q\), so each \(q\) is positive. If \(p>2\), any point between \(a\) and \(u\) is exterior, misses \(u\), and must truly wait for \(v\) by the entrance \(v/R/S\). In the strict gate that implies \(f<p\). In the relaxed gate with \(p>2\) and \(f\ge p\), the only such point is \(E\), so the word starts \(a,E,u\) and \(l=1\). For \(r\ge p\) this gives \(Z_q=r+2,\ B_{u,q}=p+1,\ B_{v,q}=2\), again positive.
+
+**The main interval \(p=2\).** The first hole gives 6. For \(q\ge2\), first consider \(l=q\), which is the strict gate. Then
+\[
+ \Delta_q=(4-2r)q+3+\tfrac12(3r^2-r).
+\]
+Since \(v\) already has six actual head incomparables, at most three ordinary exterior points can miss \(v\). The deleted-head remainder contains six head labels, so \(f\le9\) in the strict gate. In the sum to \(f\), increasing \(e\) to \(e+1\) changes only \(q=e+1,\ldots,f\), each by \(-2q+3e+1\). The sum changes by \((f-e)(2e-f)\) for \(2\le e<f\), and is constant for \(e\ge f\). The minima from \(f=1\) through 9 are consequently \(6,14,22,30,35,38,35,28,12\). This is an evaluation of the two affine-in-\(q\) pieces, not a cutoff sign grid.
+
+In the relaxed gate and \(p=2\), \(E\) cannot occupy either of the first two positions of the remainder \(a,u,\ldots\), so \(l\ge2\) when \(q\ge2\). The same contribution for \(l\ge r\) is affine with slope \(4-2r\le0\); for \(2\le l\le r\) it is \(3+(r+7/2)l-3l^2/2\), concave. At \(l=2\) it exceeds the value at \(r\) by \((r-1)(r-2)/2\). Thus earlier truncation of \(v\)'s true slots cannot lower any such contribution; \(f\le9\) is already covered.
+
+**The genuine tenth position and its disjoint payment.** If \(f=10\), all six remaining head names, three ordinary names missing \(v\), and \(E\) occur before the first \(T\)-successor. Thus \(g\le9\). Without the \(v\)-truncation the same piecewise sum is nonnegative except for \(e=5,6,7\), with sums \(-10,-10,-2\). For \(g=9\) only the tenth term changes, by \(2e-4\), so the only negative pairs \((e,g)\) are \((5,9),(6,9)\), of scores \(-4,-2\). For \(g\le8\), in those three \(e\) cases, the tenth term alone gains at least \(2(2e-4)\): on \(e\le l\le8\) use the affine slope, and on \(2\le l\le e\) use its two endpoint values, which give gains at least that large. All other changes are nonnegative.
+
+In each negative remainder the first five names miss \(b\) and \(E\) is at position 10. Freeze those first five names, the entire suffix from position 11, and the two actual subsequences in positions 6–10 consisting of names waiting for \(b\) and names missing \(b\). In that group, put the latter subsequence first. This is legal: a \(b\)-successor cannot be a true predecessor of a name missing \(b\). The exception remains last in the missing-\(b\) subsequence and the first actual \(T\)-successor is unchanged. If \(k=1,2,3,4\) names wait for \(b\), this single donor has \((e,g)=(9,8),(8,7),(7,6),(6,5)\) and genuine signed sum \(62,79,94,105\), respectively. The groups are disjoint by the frozen data, with at most \(\binom5k\le10\) remainders each; their total debt is at most 40. All restored words enter with their original integer multiplicities. This proves strict positivity of \(\Delta\) without asserting any separate sign for the \(bv\) lower endpoint in the relaxed gate.
+
+**Original-law calibrations.** On the 37 head the two tails immediately above give \(\Delta=-40,943\) before and after the single new true \(T\)-successor edge; the removed layer has 4024 original words and score \(-983\). A true single-exception tail is \((11,119,117,1149,1655)\) on the same head, width four and D9, with \(T\) the first and \(E\) the fourth exterior name. The original \((Z,N(ba),N(bu),N(bv))=(33585,4614,10128,20490)\), so \(\Delta=2499\). The genuine \(E\prec T\) and \(T\prec E\) groups give \((11514,1407,3003,6978)\) and \((22071,3207,7125,13512)\), of scores \(-411\) and \(2910\). These illustrate why the relative order of the exceptional name cannot be kept fixed for the signed bound. The original \(SR+XY\) paper receipts and all native key counts remain unchanged.
+
 ### NEON-D9-1217-I：真第九孔、窄区间与度十边界
 
 这是紧接上面的**度十停止线**，不是 D9 本身的反例或新原键。仅收独立复核的数学与三份完整模型，不公开原答卷或程序。
