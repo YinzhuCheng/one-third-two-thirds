@@ -321,3 +321,30 @@ Keep the same actual \(c\)-first gate and the shared replacement \(D\). For a fi
 The cut **includes** \(\omega\), whose true predecessors require that all old labels, in particular both \(S,T\), already be emitted. Thus every restored word contributes to \(A_0\), and \(A_0=D_E,\ s=t=0\). The preceding five-row front proof gives \(D_E\ge98\) with no separate terminal sign check. If \(E\) is empty the sole new first exterior name still waits for \(c\) (as well as the entire old head), as allowed in that proof. This is valid for the two source heads \(M=9,11\) and the two stated modified heads \(M=13,15\) with \(u<T\). It also respects the allowed relaxation on \(T\) alone: the proof clips \(h_T\) at \(K-1=n\), and the other six-head caps already imply \(n\le4\) in this terminal case.
 
 For a true model, append \((23,279)\) to the \(M=9\) head, then add the real greatest point of absolute mask 1023. Both exact counts \((Z,N(ba),D)=(3164,1148,2378)\) agree; in the augmented word \(e_3=\omega\) and \(A_0=2378\) without a tail. The independently reviewed bridge reuses the preceding five explicit head rows, including their genuinely negative late orders; it does not generate a second retirement tally, a proof for other first gates, a claim about the original \(J_\lambda\), or an original grade change.
+
+### The actual first \(S\) gate: five early prices and a one-variable endpoint
+
+On the same native \(M=9,11\) heads and shared replacement \(D\), keep the disjoint true gate \(h_c,h_R>0,\ h_S=0\). The real first exterior point can also wait for \(v,T\). This puts \(a,b,u,S\) early, and no strict minority premise is needed. With \(c_0=h_c\le3,\ r=h_R\le4,\ t=\min(h_T,K-1),\ q=\min(h_v,t)\), clip \(T\) at \(t\) to obtain \(A_0\); for the true deleted-\(T\) score \(P_7\) use the original \(h_v\). The bounds are \(A_0\ge937,\ P_7\ge93\).
+
+Fix the named positions of \(c,R\) and their actual order if in the same hole. After their real splits, let \(x,y\) count the legal late \(T,v\) holes and \(z\) count the \(v\) holes before a late \(c\). Set \(H(x,y)=y(x+1)-\binom{y+1}{2}\), where \(x\ge y\) from \(v<T\). This counts the two late names with the **one** legal same-hole order \(v<T\). The \(v\) holes before \(c\) are an initial subinterval. Each group's \(A_0\) and \(P_7\) are respectively
+\[
+ \alpha_M+\beta x+\gamma H(x,y)+\eta\{H(x,y)-H(x,\min(y,z))\},\qquad
+ \beta+\gamma y+\eta(y-\min(y,z)).
+\]
+Rows \((\alpha_9,\alpha_{11};\beta,\gamma,\eta)\) for both early, \(c\)-early only, \(R\)-early only, both late with \(c<R\), and both late with \(R<c\) are
+\[
+ (665,552;144,50,0),\ (147,129;34,9,0),\ (299,234;57,-5,42),\
+ (-4,-11;-19,-15,18),\ (152,121;47,3,18).
+\]
+These are fixed early-order sums with the actual \(T\) predecessors in \(\alpha_M\), not signs tested on the exterior cutoffs. For example in the fourth row there are three early orders of \(a,b,u,S\) and score \(-5\) per order with \(v\) before \(c\); crossing \(c\) adds 6 per order. The hit \(SR\) is automatic when \(R\) is late, and \(Rc\) is decided by the actual placed \(R,c\).
+
+Put \(H_0=H(t,q)\). One or two real late names split at most one or two holes and \(H(t+1,q+1)=H_0+t+1,\ H(t+2,q+2)=H_0+2t+3\). Taking the smaller \(\alpha\) in each row, these bounds give \(552+144t+50H_0,\ 129+34t+9H_0,\ 229+52t-5H_0,\ -94-49t-15H_0,\ 121+47t+3H_0\), respectively. Let \(F,G\) count \(1\le i\le c_0,\ 1\le j\le r\) with \(i\le j\) and \(j\le i\), respectively; the equal hole is counted once per **distinct** named order. Then \(A_0\ge A+Bt+CH_0,\ P_7\ge B+Ch_v\), where
+\[
+ A=552+129r+229c_0-94F+121G,\quad
+ B=144+34r+52c_0-49F+47G,\quad C=50+9r-5c_0-15F+3G .
+\]
+As \(r\) increases by adding its \(r\)-th column, \(\Delta F=\min(c_0,r)\) and \(\Delta G=(c_0-r+1)_+\). So \(A,B,B+4C\) are discretely concave in \(r\); only \(r=1,4\) matter. At 1 these are \(587+350c_0,\ 129+99c_0,\ 305+91c_0\); at 4 they are \(1068+(215c_0^2-267c_0)/2,\ 280+48c_0^2-145c_0,\ 624+84c_0^2-429c_0\). On \(1\le c_0\le3\) the first columns give \(A\ge937\), the others \(B,B+4C\ge93\) (the last value minus 93 is \((c_0-3)(84c_0-177)\)). Since \(H_0\le4t,\ h_v\le4\), the two claims follow. As \(S\) is already early, each actual \(T\) tail hole adds one \(P_7\); if the nonempty word has no \(e_K\), the true-greatest-element bridge also keeps its first \(S\) gate and gives the same front lower bound. The empty word was already handled in the preceding terminal argument, not counted as a first-\(S\) word.
+
+For the true width-four degree-eight chain tail \((71,327,895)\), the two original \((Z,N(ba),D)\) values are \((3060,948,4269),(2952,948,3876)\); the real \(T\) hole after \(e_3\) has \((Z,D)=(576,732)\) in either head. For a degree boundary take the \(M=11\) head and append the true exterior chain \(e_1,\ldots,e_{23}\) with absolute predecessor masks \(2^{i+7}-256+71+8[i\ge3]+16[i\ge4]+128[i\ge6]+32[i=23]\). This is width four with only \(R\) above degree nine (degree 27); the other seven head degrees are \(2,4,4,7,9,4,9\) in head order with \(R\) omitted, and exterior degrees are at most four. Its complete original \((Z,N(ba),N(vu),N(cv),N(Rc),N(SR))=(20649,6872,5841,6413,2666,19258)\) gives \(D=A_0=-375\). The true late \(R\) window, after \(c,v,T\), loses \(376\) per new hole. This is a boundary for this replacement price, not for balance.
+
+The independently verified proof replaces the former cutoff-rank/Vandermonde lower envelope in this \(S\) gate by the five fixed early sums and real holes. The historical 60 intervals per head (120 across the two heads) are not a new retirement tally on top of the already archived interval route, and the four/five-cutoff roles of other gates, native \(J_\lambda\), and live grades are not changed.
