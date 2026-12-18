@@ -2664,3 +2664,39 @@ Where \(F(s)>0\), put \(h(s)=-F'(s)/F(s)\). The single-chain inequality gives \(
 Integrate first in \(s\), then over the frozen exterior coordinates with their original volume, to get \(dN(x_1\prec y_1)\le(d+k)N(y_1\prec x_1)\). No randomization over truth-inequivalent support words or cutoff table is used.
 
 **Why the descendants in the budget matter.** Take \(d=2\) and a two-point common lower antichain, with the physical head \((a,b,x_1,x_2,y_1,y_2)\) of masks \((0,0,3,7,3,19)\). Append the absolute exterior masks \((7,71,215,471,471)\). The first two points form a true chain only requiring \(x_1\). The other three truly wait for the two first labels and inherit the genuinely unequal release via that chain; none waits for both tails. Thus \(k=5\), not 2. In projection order \(xxyy,xyxy,xyyx,yxxy,yxyx,yyxx\), the original counts are \(112,184,184,84,84,24\); hence \(N=672\) and \(N(x_1\prec y_1)=480\), or \(5/7>2/3\). The model is genuinely width four of maximum degree seven. If the three equal-prefix points are instead required to wait for both tails, keeping their true interior relations, their masks are \(255,511,511\); the total and first-direction counts are \(180,120\), exactly \(2/3\). These original counts were independently recomputed. This is an unrestricted fixed-comparison mechanism and not a native D9 or B.6 catalogue item.
+
+**Stronger exterior-chain selection: the second root alone suffices.** In the same full D9 setting with arbitrary compatible \(A,B\), assume the two extra points satisfy \(c_1<c_2<Y_1\) and \(c_2\parallel X_j\) for all three \(X\)-gates. In contrast to the preceding result, \(c_1\) may truly release any number of the \(X\)-gates. Then \(J_2=\Pr(x_2\prec c_2)>1/3\) without any majority hypothesis, and
+\[
+ p_{23}+\tfrac12 J_2\le1.
+\]
+Hence if the three root comparisons all fail, necessarily \(p_{23}>2/3\), and the single fixed pair \((x_2,c_2)\) balances. Requiring only that \(c_1\), not \(c_2\), truly precede \(Y_1\) is outside this extension.
+
+Use the same true groups frozen through the last \(A\) and from the first \(B\), with \(u\le3,v\le2\) active \(X,Y\)-gates in the common middle. If both exterior points are in the middle, freeze \(c_1=s\) and the first \(Y\)-gate \(t\) in that normalized window (\(t=1\) when \(v=0\)). With these actual coordinates fixed, \(x_2,c_2,x_3\) are conditionally independent uniforms on \([0,t],[s,t],[0,1]\); \(c_1\)'s extra waits enter only the true \(X\)-volume \(Z_X(s)\), which is nonincreasing in \(s\). Thus \(p_{23}=1-t/2,\ J_2=1/2+s/(2t)\) in the conditional law. For \(v=2\), integrate the surplus over 1 with its actual \(t(t-s)(1-t)\) weight to obtain
+\[
+ (1-s)^4(6s-1)/240 .
+\]
+This kernel has integral zero and its only sign change is from negative to positive at \(s=1/6\), so multiplication by the nonincreasing \(Z_X(s)\) leaves its integral nonpositive. For \(v=1\) the true weight drops \(1-t\), giving \(-(1-s)^4/24\); for \(v=0\) the conditional inequality holds directly. In the other blocks (both early, exactly \(c_1\) early with \(c_2\) middle, or \(c_2\) late), the respective \((p_{23},J_2)\) upper pairs are \((3/4,0),(7/10,1/2),(1/2,1)\) by the same genuine modules as above. Thus all original weights give the upper inequality.
+
+For the lower bound, delete both outside labels and freeze the same true prefix, tail and active-gate set. Write \(W\) for the number of genuine deleted completions and \(n=3+u+v\) for the number of middle labels. Let \(a,b\) be the numbers of early holes of \(c_1,c_2\) ignoring their mutual edge. These are nested terminal segments of the prefix holes, with \(b\le a\le6\) and \(b\le3\): \(c_1\) is already incomparable to the three roots, and \(c_2\) to them and the three \(X\)-gates. Both-early restorations number \(\{ab-b(b-1)/2\}W\), with one true same-hole order. For early \(c_1\), middle \(c_2\), \(c_2,x_2\) exchange in the window, giving \(J_2=1/2\); there are \(arW\) such completions where the mean number \(r\) of middle holes is at least 3 (if \(v>0\), the mean first-gate rank in the deleted middle is \(2(n+1)/(v+2)\); otherwise \(r=n+1\)). Thus the combined loss in \(3N(x_2\prec c_2)-N\) is at most
+\[
+ \{ab-b(b-1)/2-3a/2\}W\le6W.
+\]
+Late \(c_2\) contributes only positive slack.
+
+For the middle-middle contribution use a genuine subset of completions in which **all** \(u\) active \(X\)-gates wait past \(s=c_1\). Relative to the underlying \(X\)-chain, the retained fraction is \((1-s)^u(1+us)\), the probability that at most one of its \(u+1\) ordered coordinates lies below \(s\); this subset meets any actual \(X\)-wait requirements. Each conditional group has positive score \(3J_2-1=1/2+3s/(2t)\), so this restriction only drops positive mass. Integrating the true \(Y\)-gate density and the \(c_2\) window gives the factor \((1-s)^{v+1}[2s+(1-s)/(v+2)]\), also valid when \(v=0,t=1\). Converting the genuine simplex volume back to original counts multiplies the deleted group by \((n+1)(n+2)\). Therefore the added slack is at least \(W\) times
+\[
+ (n+1)(n+2)\!\int_0^1\!(1-s)^{u+v+1}(1+us)
+       \left(2s+\frac{1-s}{v+2}\right)ds
+ =
+ \left(1+\frac{2}{u+v+3}\right)
+ \left\{3+(u+1)\left(\frac4{u+v+2}+\frac2{v+2}\right)\right\}
+ \ \ge\ \frac{63}{10}.
+\]
+For each \(u\) the expression decreases with \(v\), so use \(v=2\); \(u=0\) gives \(63/10\), and for \(u\ge1\) the two factors are at least \(5/4\) and \(28/5\). This strictly pays the earlier \(6W\) in each actual fixed group. Full original averaging now gives \(J_2>1/3\), completing the single-pair selection argument.
+
+A genuine width-four D9 model has masks \((0,1,3,7,1039,1055,3,3139,3267,3,0,1024,3839)\) in the physical order \((a_1,a_2,x_1,X_1,X_2,X_3,x_2,Y_1,Y_2,x_3,c_1,c_2,b)\). It truly uses \(c_1\) to release \(X_2\), while \(c_2\) is incomparable to all \(X\)-gates. Exact original counts are
+\[
+ (N,N_{12},N_{23},N_{13},N(x_1\prec c_1),N(x_1\prec c_2),N(x_2\prec c_1),N(x_2\prec c_2))
+ =(9892,6598,6616,7868,2582,6642,1527,5132).
+\]
+The three roots fail, both comparisons to the earlier point fail, and only \((x_2,c_2)\) of the two comparisons to the later point balances. These counts were independently recomputed. No source grade changes.
