@@ -1822,6 +1822,21 @@ For \(x\in F_2\cap U_S\), let \(p_x\ge1\) be its zero-based position in the actu
 
 **A true limit of the layer menu.** In the same physical head order, the full masks \((0,0,1,1,3,7,7,47,175,447,431,1983,431,4095,6143)\) give width four, D9 and \(Z=15000\). With zero-based full labels \(F_1=\{7\},F_2=\{8\},F_3=\{9,10,12\}\). The only balanced comparisons between a head and an external label are \((y,7)\) and \((S,8)\), with indicated direction numerators \(8008,6819\), and none uses the third layer. There are also balanced exterior pairs (e.g. \(N(9\prec10)=6740\)); this is not a conjecture counterexample. The full counts use the true ideal recurrence and fix no synthetic outside order. None of these results assigns a native-key grade or changes a directory statistic.
 
+#### NEON-D9-1218-J: two minimal \(S\)-incomparable outsiders with no private branch
+
+On the same seven-head entrance as G, assume true width four, D9, \(R\) below every outside point, and all eleven head-internal incomparable pairs unbalanced. Let \(p,q\) be the only minimal points among outsiders incomparable with \(S\); require every other such outsider to be truly above **both** \(p,q\). Then at least one of the two fixed comparisons \((S,p),(S,q)\) balances. This is **structured finite**, not a proof for general private branches or a native-key receipt.
+
+The original events \(S\prec p,S\prec q\) share \(A=\{S\prec\text{all outsiders}\}\), with two disjoint extras requiring the other minimal outsider first and \(S\) in the first later hole. The same head swap as in G gives \(\Pr(A)=2\Pr(S\prec R)\), and \(J_0\ge2J_1\) bounds the extras together by \(\Pr(A)/2\), ruling out one weak and one strong comparison. For fixed true exterior order use caps \((h_v,h_y,h_S)\in[0,4]\times[0,5]\times[0,6]\). If \(h_S\ge2\) the first two outsiders are \(p,q\); \(\min(h_v,h_y)\le1\) or these two and \(v,y,S\) form a five-antichain. The **150** allowed cutoff triples include harmless relaxed cases. In the ideal/outer-pointer recurrence, pass the next exterior name only after \(a,b,u,R\) and every label whose cap is reached; retain true head precedences and score hits when their second label is appended. The minimum sum of the two \(S\)-probabilities is \(805/1129>2/3\), so both cannot be weak. If \(h_S=0\) that sum is 2; if \(h_S=1\) it is \(1+\Pr(S\prec e_1)\); otherwise use the two actual first positions.
+
+The same recurrence gives \(\Pr(v\prec R)\ge112/333\) and \(\Pr(y\prec R)\le403/658\) in each group. For the two directions of the unbalanced \((y,S)\), the respective pointwise upper bounds are
+\[
+\begin{aligned}
+ 4(1/3-\Pr(S\prec R))+6(1/3-\Pr(y\prec S))+\Pr(v\prec R)-2/3&\le-89/1410,\\
+ 2(1/3-\Pr(y\prec R))+\Pr(S\prec p)+\Pr(S\prec q)-4/3+2(\Pr(y\prec S)-2/3)&\le0 .
+\end{aligned}
+\]
+Read these with the full real completion weights. If both outside comparisons were strong, the appropriate left side would be strictly positive by the internal unbalance conditions and \(\Pr(A)=2\Pr(S\prec R)\). As checks, the true absolute tails \((47,47,431,959,1983,4031)\), \((47,47,303,959,1983,4031)\), \((63,63)\) have \(Z=1322,1983,396\); the last already has balanced head pairs. Allowing a private branch above only one of \(p,q\) changes the extra mass, and two sign patterns of that wider question remain open.
+
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
 At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
