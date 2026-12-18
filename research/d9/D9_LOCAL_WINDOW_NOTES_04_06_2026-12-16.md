@@ -2924,6 +2924,56 @@ Thus the **4,060** fixed prefix checks and the common \(19/60\) argument certify
 
 For \(n=3\), give \((x,y,c_1,c_2,c_3,g_1,g_2,h,T_1,T_2,T_3,T_4)\) masks \((0,0,0,4,12,1,1,101,35,291,803,1827)\). The two bare gates are incomparable **to each other** but both truly precede \(h\); this is **not** a counterexample when all private gates must be mutually incomparable. The actual width is four and the maximum degree nine. Here \((N,F,A_1,A_2)=(15000,10796,10140,13920)\) again makes all three probabilities strictly above \(2/3\). The true \(u=0\) layer charges \(-6360\) to \(2N-3A_1\), and the rest repays only \(5940\). Deleting \(g_2\) gives \((2374,1619,1474,2150)\), so \(2N-3A_1=326>0\) and the same first-chain comparison balances. This deletion does not turn the surviving \(g_1<h\) into the incomparable-gate premise of the positive finite result. These are failures only of the prescribed chain candidates in the stated short geometries, not of the balanced-pair conjecture or any native catalogue obligation.
 
+#### Short chains: the fixed third comparison \((y,c_1)\)
+
+Keep the same genuine skeleton \(\{x,y\}\sqcup C\sqcup H\sqcup B\), with the two roots incomparable with each other and the entire true chain \(C\); private gates are genuinely above \(x\) and incomparable with \(y\), and common points are above both roots. A bare gate omits the entire chain. Suppose D9 holds, \(n=|C|\in\{2,3\}\), and at most \(n-1\) private gates are bare, with no restriction on the internal order of \(H\) beyond the true skeleton. If **both** \(x\prec y\) and \(x\prec c_1\) have full original probability strictly above \(2/3\), then the single fixed incomparable pair \((y,c_1)\) has probability strictly between \(1/3\) and \(2/3\). This is a structured-finite result, not the long-chain paper theorem. The premises are imposed on the entire original law, not separately on fixed words.
+
+**True hole restoration.** On a word with \(x,y\) deleted, let \(j\) be the number of already placed labels before \(c_1\), and \(u,v\) the same leading count and first-common cap as above. Then there are \(L=\min(j+1,v+1)\) legal \(y\)-holes giving \(y\prec c_1\). Pairing with all \(u+1\) true \(x\)-holes and allowing both actual orders on a shared hole gives \(Y_\omega=(u+1)L+\min(u+1,L)\). In particular, when \(j>0\) and \(c_1\) is before the first common point, \(u=0\) and \(2Z_\omega-3Y_\omega=2v-3j-2\); even the upper endpoint can have a real deficit on a fixed group. For example, the preceding \(n=2\) countercontrol to the two chain pairs has \(Y=396\) of \(770\). Its three genuine groups (first \(c_1\); bare first with \(c_1\) before the first common point; first common point before \(c_1\)) have \((Z,Y)=(476,150),(153,105),(141,141)\). The middle group's upper-end score is \(-9\). The preceding \(n=3\) countercontrol likewise has \(Y=7212\) of \(15000\). These are checks of the original weighting, not groupwise guarantees.
+
+Now fix the true inner order \(\sigma\) after removing the roots and the entire chain. Let \(s\) count the private gates before the first common point (all gates if no such point). For each \(c_i\), the genuine last hole \(d_i\) counts the fixed points before its first true successor, or all fixed points if none. There are no other lower cutoffs since all the fixed points are above \(x\). Thus \(0\le d_1\le\cdots\le d_n\le7\), by the nested true successor sets and the D9 budget including the two roots. If \(s\ge n\), one of the first \(n\) private gates truly waits for \(c_1\), so \(d_1\le n-1\). Restore the chain using precisely \(0\le w_1\le\cdots\le w_n,\ w_i\le d_i\). On each restore,
+\[
+ u=\#\{i:w_i=0\},\quad b=\#\{i:w_i\le s\},\quad v=s+b,\quad
+ L=\min(w_1+1,v+1).
+\]
+Here \(b=n\) if there is no common point. Count original restorations with
+\[
+ Z=(u+1)(v+2),\quad F=(u+1)(v+1)-u(u+1)/2,\quad A_1=v+2,\quad
+ Y=(u+1)L+\min(u+1,L).
+\]
+Sum these four counts over the true holes of the same fixed \(\sigma\), then set \(P=3F-2Z,\ X=3A_1-2Z,\ U=3Y-2Z,\ D=Z-3Y\). The premise of the theorem is \(P,X>0\) **after** recombination.
+
+**Smaller finite certificate when \(s\le n\).** This includes the two main skeletons above with at most \(n\) private gates. Enumerate the displayed weakly increasing \(d_i\) with the applicable first-hat cutoff and calculate the four restored counts by the displayed formulas. The maxima are already strictly negative on these **532** inputs:
+
+| \(n\) | \(s\) | Hat vectors | \(\max(2U+P)\) | \(\max(X+D)\) |
+|---:|---:|---:|---:|---:|
+| 2 | 0 | 36 | −9 | −12 |
+| 2 | 1 | 36 | −6 | −12 |
+| 2 | 2 | 15 | −48 | −12 |
+| 3 | 0 | 120 | −60 | −20 |
+| 3 | 1 | 120 | −72 | −21 |
+| 3 | 2 | 120 | −84 | −22 |
+| 3 | 3 | 85 | −96 | −7 |
+
+**Expanded finite certificate, allowing more nonbare gates.** Since \(y\) truly misses \(x\), the whole chain and all private gates, there are at most \(8-n\) private gates, hence \(s\le8-n\). The same enumeration and \(2U+P\le0\) give the upper end. The regular lower-end price is \(10X+3D\) for \(n=2\) and \(4X+D\) for \(n=3\). Select it as stated here for the whole original poset:
+
+| \(n\) | \(s\) in increasing order | Hat vectors by \(s\) | Upper-end maxima | Regular lower-end maxima |
+|---:|---|---|---|---|
+| 2 | \(0,\ldots,6\) | \(36,36,15,15,15,15,15\) | \(-9,-6,-48,-57,-66,-75,-84\) | \(-120,-6,-162,-156,-105,-54,-3\) |
+| 3 | \(0,\ldots,5\) | \(120,120,120,85,85,67\) | \(-60,-72,-84,-96,-108,-120\) | \(-95,-111,-55,-143,-15,-91\) |
+
+For the regular \(n=3,s=5\) box, require \(d_2\le4\): a true gate waiting for \(c_2\) must occur among the first five gates there. With no such restriction on \(d_2\), the three spurious positive cases of \(4X+D\) are \((d_1,d_2,d_3)=(2,5,7),(2,6,7),(2,7,7)\), giving \(43,111,145\). They cannot be discarded by merely assuming all fixed words satisfy a root majority.
+
+If the **complete poset** instead has exactly five private gates, all omitting \(c_2\), use \(7X+D\) throughout, including its words with \(s<5\). The true budget at \(c_2\) already spends seven on the roots and those gates, so at most two common points miss \(c_2\). Every common point missing \(c_1\) also misses \(c_2\); at most two bare gates can miss \(c_1\). Thus every \(\sigma\) here has \(d_1\le4\). The \(s=0,\ldots,5\) hat-vector counts under this cutoff are \(110,110,110,85,85,85\), and the resulting maxima of \(7X+D\) are \(-170,-201,0,-263,-186,-29\). The upper maxima remain \(-60,-72,-84,-96,-108,-120\). The tables describe alternative domains, not additive counts of independent obligations. Summing each chosen inequality on its own full original law, \(P>0\) implies \(U<0\) and \(X>0\) implies \(D<0\), even when a local inequality attains equality.
+
+**Sharp bare-gate thresholds for this fixed third comparison.** The rows below use complete zero-based predecessor masks, with \(x,y,C\) first, then bare gates, nonbare gates, and common points.
+
+| \(n\), number of bare gates | True complete masks | Width / max degree | \((Z,F,A_1,A_2,Y)\) |
+|---|---|---|---|
+| 2, 2 | \((0,0,0,4,1,1,21,53,247)\) | 4 / 7 | \((829,683,554,789,234)\) |
+| 3, 3 | \((0,0,0,4,12,1,1,1,229,487,999)\) | 5 / 8 | \((5520,4590,3684,5100,1590)\) |
+
+Both true D9 models have \(P,X>0\) but \(3Y-Z=-127,-750\), respectively. The extra bare gate defeats the uniform assertion for \((y,c_1)\), not the existence of balanced pairs. No catalogue grade or width denominator changes.
+
 #### Unequal true chains with equal-depth exterior waits
 
 Take two wholly cross-incomparable chains of lengths \(A\ge B\ge1\) whose union is a true ideal of the module formed by the chains and the exterior set \(G\). Every \(g\in G\) has **equal complete predecessor depth** \(p_g\) on the two chains; the truth relations inside \(G\) are arbitrary. An arbitrary genuine ordinal-sum prefix or suffix outside the whole module is harmless. Then the same fixed first comparison satisfies
