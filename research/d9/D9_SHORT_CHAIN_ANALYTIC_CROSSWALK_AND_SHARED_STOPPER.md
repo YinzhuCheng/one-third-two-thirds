@@ -1783,6 +1783,23 @@ The positive \(42\) term includes the relative order inside the shared gap; the 
 
 The experiment on \(3,074\) abstract cutoff inputs also gives the floor \(27\), but none of those input signs carries the proof. The original frozen references \(\texttt{0123564}/\texttt{0123654}\) retain their separate true orientations under the actual root exchange; current ledger membership/grade remains unverified. No count or grade change is made here.
 
+#### NEON-D9-1218-D: even the entire seven-head comparison menu can fail
+
+**Returned counterexample, checked by complete-ideal counting on the original law.** In physical order \((a,b,u,v,y,R,S,o_1,\ldots,o_6)\) take the complete predecessor masks
+\[
+ (0,0,1,1,3,7,7,47,175,431,959,1983,4031).
+\]
+The seven names form the true head ideal above; the full poset has exact width four, degree nine, and every exterior name actually waits for \(R\). In particular, the example does not need a true bare D39 or D71. There are \(Z=661\) complete extensions. In the displayed directions the true head-only numerators are:
+
+| Fixed head comparisons | Original counts in that order |
+|---|---:|
+| \(Rv,Sv,yR,yS,RS\) | \(198,69,211,460,557\) |
+| \(ab,bu,bv,uv,uy,yv\) | \(462,451,518,441,585,142\) |
+
+These are all the incomparable pairs inside the head; their probabilities are all strictly outside \([1/3,2/3]\), with \(uv=441/661\) just above \(2/3\). Reversing a direction cannot repair its balance. The only balanced pairs in the **entire** poset, below in the indicated directions, are \(y\prec o_1\) (\(346\)), \(S\prec o_2\) (\(289\)), and \(S\prec o_3\) (\(370\)). These counts follow from the full predecessor-ideal recurrence, scoring a comparison when its second name is appended and its first name is already present.
+
+Both named original scores remain strictly positive: \(Q=1392\) and its \(R,S\)-exchanged counterpart \(Q'=1482\). Thus the example disproves a guarantee using only head pairs, **not** the two original weighted inequalities or balanced-pair existence. The smaller five-comparison menu also fails in a distinct true bare-D39 example, with complete masks \((0,0,1,1,3,7,7,39,167,423,951,1983,4031)\), exact width four, degree nine, \(Z=1423\), and original \((Rv,Sv,yR,yS,RS)=(960,462,403,988,1230)\). There \(N(yv)=724\), so unlike the first model it does not rule out every head pair. Neither example is a source-grade receipt.
+
 ### W5 cid67/r1,r4: true first release and global, not fiberwise, minority
 
 At the time of this calibration, one W5 F key with two original aliases (`two_chain`, phase 0/mode 0, frozen `length_two_certificates.json`, zero-based record 66); keep it separate from the already P r2 score. The true complete physical head \((a,b,u,v,c,R,S,T)\) has \((0,0,1,1,2,3,13,13)\), and the actual references are r1 `01234576`, colex `[[3,2],[9,1],[15,1],[16,2]]`, and r4 `01234567`, colex `[[3,2],[9,1],[12,1],[16,2]]`. The exact original score is \(2\delta(vu)+\delta(Rc)+\delta(XR)+2\delta(YX)\), with \((X,Y)=(T,S)\) for r1 and \((S,T)\) for r4. The [W5 grade receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c40331ac77c4fbc85c4a721eb71e41ee4e3c8b02/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L173-L176) records that previous structured-finite classification; the complete paper replacement appears below.
