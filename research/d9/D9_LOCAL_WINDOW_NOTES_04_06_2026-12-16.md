@@ -2923,3 +2923,61 @@ In particular the roots are conditionally independent at fixed \(t\), not uncond
 
 A finite width-four check at \((d,k,h)=(12,13,12)\) gives \(N=1312948687084346946816,\ N(x_1\prec y_1)=946689957830434970880\). Thus \(43N(x_1\prec y_1)-31N=6258887093948396544>0\), overrunning the proposed half-price bound \(31/43\). The exact count follows by tracking true prefixes of the four chains and whether \(g\) has appeared. This family is **not** a D9 counterexample. The general directional theorem is paper, and no catalogue count changes.
 
+#### Four against four: D9 exit pairs under a genuine common gate
+
+In the equal-length head above take \(d=4\) and impose full D9. Let \(W\) be the exterior names not waiting for \(y_4\); require that every other exterior name (call this set \(C\)) truly wait for **both** \(x_4,y_4\). Write \(N\) for the full original word count, \(F=N(x_1\prec y_1)\), and suppose \(3F>2N\). Since \(y_4\) already has the four \(X\)-names incomparable to it, \(|W|\le5\). The directional budget \(B_x\) is contained in \(W\): all \(p>q\) names omit \(y_4\), and a name in \(C\) cannot be counted by inheritance because it waits for \(x_4\). The already proved bound forces \(|B_x|>4\). Thus \(|W|=5\), \(W=B_x\), and all five names wait for \(x_1\). We give two real fixed-pair lists, with separate finite dependencies.
+
+**When \(W\) omits all four \(Y\)-names.** Put \(A_2=N(x_2\prec y_1)\), \(B_2=N(x_2\prec y_2)\). At least one of \((x_2,y_1),(x_2,y_2)\) balances. Use the following affine prices, where the two cases are decided by the whole original partial order:
+\[
+\begin{array}{ll}
+ 189A_2-150B_2+37N>0,& \text{no }W\text{ waits for }x_4,\\
+ 3024A_2-2400B_2+642N-75F>0,& \text{some }W\text{ waits for }x_4.
+\end{array}
+\]
+In either case \(A_2<N/3\) and \(F>2N/3\) force \(B_2<2N/3\).
+
+Fix one genuine internal order of \(W\) and one of \(C\). Let \(a\le b\le c\) be the last true holes for \(x_2,x_3,x_4\) in the five-name \(W\) list, obtained from the first actual \(W\)-successor or 5 if it is absent. If \(m\) of the \(W\)-names are before the first \(C\), the three weakly increasing holes are \(i\le j\le k\) with respective maxima \(\min(a,m),\min(b,m),\min(c,m)\). At fixed \(i\), the other two holes have multiplicity \(\sum_{j=i}^{\min(b,m)}(\min(c,m)-j+1)\). Same-hole order is the actual \(X\)-chain order. Write \(M=4+m,\ r=i+2\): \(x_2\) is at real left rank \(r\). Restoring the independent \(Y\)-chain before the first \(C\) gives the four actual counts \((N,F,A_2,B_2)\)
+\[
+ \left(\binom{M+4}{4},\,\binom{M+3}{4},\,
+ \binom{M+4-r}{4},\,
+ \binom{M+4-r}{4}+r\binom{M+3-r}{3}\right).
+\]
+The last count distinguishes zero or one \(Y\)-name before \(x_2\); the first has no directional restriction. For a first \(C\) that is absent use the full word and \(m=5\).
+
+To return all \(m\) to the **same** two internal orders, let \(d_i\) be the true maximum number of \(C\)-names before the \(i\)-th \(W\), set by its first true \(C\)-successor. A \(C\)-name before this \(W\) must be genuinely incomparable to it: the forward relation \(C<W\) would force it to wait for \(y_4\), and the reverse would prohibit this order. The \(i\)-th \(W\) already misses four \(Y\)-names and \(4-p_i\) \(X\)-names (where \(p_i\) is its true \(X\)-depth), so
+\[
+ d_i\le1+p_i\le u_i=2+[i>a]+[i>b]+[i>c].
+\]
+The number \(n_m\) of exterior merges at layer \(m\) is the count of weakly increasing \(W\)-hole vectors with the first \(m\) coordinates zero, the rest positive, and each at most \(d_i\). In particular \(n_5=1\), since all \(W\) may truly precede all \(C\). The upper bound \(H_m\) from caps \(u_i\) is computed by \(H(6,t)=1,\ H(i,t)=\sum_{v=t}^{u_i}H(i+1,v),\ H_m=H(m+1,1)\). If \(D_m\) is the displayed price summed over real three-hole restores at \(m\), use \(D_5+\sum_{m<5}H_m\min(0,D_m)\) as a first lower bound. The single exception is \((a,b,c)=(1,3,3)\), where \((D_3,D_4,D_5)=(-13920,19584,207120)\). In this fixed true pair of orders \(n_4=d_5\le5\) and \(n_3\le\binom{n_4+1}2\le3n_4\). Thus retaining the positive fourth layer gives at least \(207120+5(19584-3\cdot13920)=96240\). No positive word from another exterior order is used.
+
+The 56 actual cap types \((a,b,c)\), grouped by \(c=0,\ldots,5\), have counts \(1,3,6,10,15,21\), with minimum resulting signed bounds \(51825,103620,118314,92490,36399,190\). This certifies the two prices. Finally \(A_2/N\le6/13\) in the shuffle because \(r\ge2,\ M\le9\), and the independent prefix kernel below gives \(3F-3B_2-N\le0\), which implies \(B_2/N>1/3\). Hence \(A_2/N\ge1/3\) selects the first pair, and otherwise the price selects the second.
+
+**Allowing true low \(Y\)-predecessors of \(W\).** In the same gated D9 domain, the separate prescribed pairs \((x_3,y_2),(x_3,y_3)\) suffice. Write \(D_3=N(x_3\prec y_2)\), \(E_3=N(x_3\prec y_3)\). On every fixed genuine complete exterior order we have
+\[
+ 3D_3-2N\le0,\qquad 3F-3E_3-N\le0,\qquad
+ 9F+6(E_3-D_3)-8N\le0,\qquad 3F-3B_2-N\le0.
+\]
+The second gives \(E_3/N>1/3\) under the assumed majority. The first shows \(D_3/N\le2/3\); if \(D_3/N<1/3\), the third forces \(E_3/N<2/3\).
+
+For the finite prefix proof, cut the fixed actual exterior order at the first \(C\), or at its end if no \(C\) exists. All eight core labels must be done before \(C\), so nothing in the fixed suffix changes their comparisons. If \(m\) actual \(W\)-names occur in the prefix, replace their depth sequences by the coordinatewise prefix maxima of \((p_i,q_i)\). This gives exactly the same true words since the exposed core lengths are nondecreasing along any restoration of this same order. Enumerate \(p\) weakly increasing on \(1,\ldots,4\) and \(q\) weakly increasing on \(0,\ldots,3\). The state \((i,j,\ell)\) records the emitted \(X,Y,W\) prefixes; extend either true chain or advance \(W\) when \(i\ge p_{\ell+1},j\ge q_{\ell+1}\). To count a specific \(x_r\prec y_s\), add the state's count as \(y_s\) is emitted if \(i\ge r\), carrying all prior counts forward. Distinct placements at nominal ties are thereby true named orders. In the column order of the four displayed inequalities the per-prefix maxima are:
+
+| \(m\) | Required \(p\ge1\) inputs | Larger \(p\ge0\) inputs | Four maxima in either domain |
+|---:|---:|---:|---|
+| 0 | 1 | 1 | \((-89,-70,-137,-70)\) |
+| 1 | 16 | 20 | \((-117,-120,-159,-111)\) |
+| 2 | 100 | 150 | \((-135,-170,-175,-152)\) |
+| 3 | 400 | 700 | \((-135,-220,-185,-193)\) |
+| 4 | 1225 | 2450 | \((-108,-270,-189,-234)\) |
+| 5 | 3136 | 7056 | \((-44,-320,-72,-275)\) |
+
+The main saturated proof uses **4,878** inputs. The independently replayed enlarged \(p\ge0\) domain has **10,377** inputs and the same per-\(m\) maxima; these are alternative scopes of the same prefix mechanism, not additive checks. The 56-cap arithmetic above and this separate integer prefix certificate are structured finite, with no native grade effect.
+
+For literal examples use the eight head masks \((0,1,3,7,0,16,48,112)\). The two tails below are complete absolute masks, both true width four and D9. The counts are in the order \(N,F,A_2,B_2,D_3,E_3\):
+
+| True tail | Full original counts |
+|---|---|
+| \((1,259,1,1287,3847,2047,1279)\) | \(623900,416240,207964,414522,234312,411690\) |
+| \((1,1,771,1811,3859,8191)\) | \(64420,44180,21320,43440,21348,39282\) |
+
+In the first model the two common points do not have to follow all \(W\)'s. The original prefix sizes by \(m=1,2,3,4,5\) are \(2520,21000,128040,243540,228800\). The final \(m=5\) layer alone gives \(A_2=83664,B_2=161056\); restoring the other layers makes the original \(3A_2-N=-8\) while \(B_2\) enters the balanced interval. In the second model the first three tested alternatives \(A_2,B_2,D_3\) fail by signed excesses \(-460,1480,-376\), and \(E_3\) balances. Finally the true width-three D9 tail \((1,257,783,1807,3855,497)\) illustrates why the gate is needed for \(B_x\subseteq W\): the last name waits for \(y_4\), not \(x_4\), and inherits a left-biased predecessor. Thus \(|W|=5\) while \(|B_x|=6\). These are true model checks, not replacements for either finite certificate.
+
