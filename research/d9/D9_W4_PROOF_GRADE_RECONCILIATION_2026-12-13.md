@@ -4557,3 +4557,21 @@ The ideal/position recurrence counts all genuine named same-slot orders and scor
 **Real boundaries.** A genuine full-support 1023 top gives the minimum: width four within D9, \(Z=624,N_{ba}=192\), and both prices 1,338. The true W4 D9 tail `(11,1035,3103,7199,15551,32255)` gives 1,353 and 41,376 on the same actual word and uses true roof caps 5,6. Raising only physical cap 9 to 7 under the original filters gives 18,452 vectors, 123 strictly negative first-price inputs and no zero; minima \(-26610,1338\). The genuine W4 tail `(11,1035,3103,7199,15551,31935,65023)` gives \(-26610,30639\); only index 9 reaches degree ten. A mirrored true model reassigns the two full successor configurations, rather than swapping names in an arbitrary fixed word. These are boundary sign controls, not a grade outside W4 D9.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **313**, unclassified **188**, accepted union **52,046 / 52,234 (99.64008%)**. Remaining **251** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **185 / 247**. W5 unchanged.
+
+### W4 phase-0 v-first cid84/r2 (ord402): solitary frozen weighted score U→F
+
+One exact W4 U key and its complete single original alias (v_first rank 13 in the preceding 185-key / 247-alias family). Native 085 v_first packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`; phase/mode 0/0, zero-based `records[83].rows[1]`, flat 401. Physical masks `(0,0,1,1,3,3,23,55)` in names \(a,b,u,v,R,S,G,T\). Sole original `01234576` / `[[5,1],[8,2],[12,1]]` gives \(J=\delta(Rv)+2\delta(SR)+\delta(GT)\). Tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,55,23],0]]`. Compact JSON+LF SHA-256: typed `8f21685114a8a376a4e79c4e539df96422d940b9273e2a882aee1fc438ceabad`; full raw `7115f862e3d48fa4b724fb80624c1f129e8bc6eb1982d50e3215e29424768e48`; full colex `f2f6b2296129aaff7f8e3310784331385e4198e52c01d273b680b2cccee86366`. The previous v_first r1, ord401, prices its distinct frozen reference and does not count here.
+
+**True fixed exterior envelope.** Use caps `(0,6,5,3,6,5,6,7)`, monotone on actual head edges. \(G23\) waits for \(a,b,u,R\); \(T55\) waits for \(a,b,u,R,S\), not \(G\). The genuine W4 first support hits the true four-antichain of mask 60; this implies \(h_a=0\). If the actual first exterior misses \(v\), its full head support in complete \(K_v\) must be at least 55, since smaller would preempt the actual eighth head. Keep the equal code. Indeed a support missing 60 is contained in \(\{a,b\}\), so under true closure the D55 filter by itself implies that first-width test. Use the exact named ideal/exterior-gap recurrence and score \(3(N_{Rv}+2N_{SR}+N_{GT})-4Z\). An independent enumeration of the 217 head words with true nondecreasing hole assignments verifies the following.
+
+| Genuine first class | Named hats | Least original \(J\) |
+|---|---:|---:|
+| All zero | 1 | 455 |
+| First waits \(v\), nonzero | 7,545 | 500 |
+| Misses \(v\), waits \(T\) | 21 | 563 |
+| Misses both \(v,T\) | 222 | 1,025 |
+| Total | **7,789** | **455** |
+
+Retaining the seventh D23 filter but omitting the eighth D55 adds 2,256 inputs of minimum 1,704; omitting both adds a further 5,220 of minimum 1,881 with the width-first filter kept. The mathematical diagnostic retaining only \(h_a=0\), caps and actual edges has 30,184 hats and still min455; this is not a change in native applicability or a W5 receipt. The true head or one genuinely full-support 255 top gives \((Z,N_{Rv},N_{SR},N_{GT},N_{ba})=(217,132,92,125,84)\) and \(J=455\), with no strict minority hypothesis. Genuine single supports 191,247,119 give the remaining minima. A two-restoration genuine same-hole subgroup in the 255 word can score \(-2\), although the full word scores 455. The whole original score remains **F**, not paper.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **314**, unclassified **187**, accepted union **52,047 / 52,234 (99.64200%)**. Remaining **250** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **184 / 246**. W5 unchanged.
