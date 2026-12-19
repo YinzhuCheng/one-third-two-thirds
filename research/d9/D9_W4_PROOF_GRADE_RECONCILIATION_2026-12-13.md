@@ -5099,3 +5099,13 @@ Fix the actual complete exterior word; use the original same physical head relat
 The true asymmetric exterior chain `(223,479,991,2015)` gives \((Z,N_{Rv},N_{ST},N_{ba})=(810,472,316,300)\), attaining \(744\) in true W4 D9. This is not a strict-minority calibration. Accept only this one distinct original W4 key at **F**. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **358**, unclassified **139**, accepted union **52,095 / 52,234 (99.73389%)**. Remaining **180** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **139 / 180**. W5 unchanged.
+
+### W4 phase-0 v-first cid808/r2 (ord2314): original six-unit price U→F
+
+One positive W4 U key at incoming v_first rank 72 (139-key / 180-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[807].rows[1]`, flat 2313. Physical head `(0,0,1,1,7,7,23,39,87,119)`, normalized `(0,0,1,1,7,7,23,39,119,87)`. Sole `0123456798` and physical colex `[[4,1],[6,2],[16,1],[17,2]]` give \(J=\delta(4,3)+2\delta(5,4)+\delta(9,7)+2\delta(8,9)\). Complete typed/raw/colex compact JSON+LF SHA-256: `6b2513d1cd5ed97682ad1f9bba89c1e437f70be37121527984743fbff5dc4748`, `8a1fccfe19ed8ee7e8e6266b6ba3112ca788788106297c8ecb5f00f2904a9b60`, `8254248600c45df5cb3e67dabc02aa9cffc1aef45e4694f44e3e9799f4e0022d`.
+
+Fix the complete true exterior order with the native \(h_a=0,\min(h_b,h_u,h_v)=0\), true edge cutoff inequalities and D9 caps \((0,6,7,1,6,5,6,4,5,6)\). The actual ideal/exterior-cursor recursion counts original \(3W-6Z\), including legitimate same-hole named permutations. Independent replay on the **17,224** necessary labelled vectors needs no width or canonical first screen. The early/late \(v\) populations \(10,116/7,108\) have minima **1149/1545** in the original price.
+
+The true W4 D9 exterior chain `(767,1791,3839,7935,16127)` preserves the complete \(K_v\) and gives \((Z,N_{43},N_{54},N_{97},N_{89},N_{ba})=(1711,1032,720,605,364,523)\), giving \(J=1149\). A negative term on a sole late-8 gap does not reverse the full price. Accept only this W4 key at **F**; r1/r3 and W5 are not part of this receipt.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **359**, unclassified **138**, accepted union **52,096 / 52,234 (99.73580%)**. Remaining **179** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **138 / 179**. W5 unchanged.
