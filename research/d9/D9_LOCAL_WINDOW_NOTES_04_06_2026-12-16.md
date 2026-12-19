@@ -4054,3 +4054,39 @@ The probability here is in the actual full extension law restricted to this one 
  (2510;818,1687,1770,2101,509,1510).
 \]
 Each model has just one actual exterior order. All first five comparisons miss the closed balanced band, whereas \(ab\) remains inside. Adding \(ab\) is not a general repair outside \(h_T=0\): on the real W4 degree-7 tail `(9,351,895)` (cumulative masks \(9,95,127\)), the raw counts are \((3516;2530,3235,2756,2356,2540,2346)\), and **all six** displayed directions exceed \(2/3\). Here \(h_T>0\), so this is not a counterexample to the theorem. In a separate boundary control the tail `(147,415,991,2015)` gives \(N_{ST}/Z=674/2022=1/3\), not a closed failure. No claim on an unconditional sixteen-comparison menu or on the native grade follows.
+
+### R14 AB: paper replacement of the 400-window sharp bounds, and the weaker real \(R\) guard
+
+Use the same true head \(H=(0,0,1,1,3,3,7,19)\), with physical names \(a,b,u,v,R,S,G,T\). For each genuine complete exterior word with \(h_T=0\), the sharp D9 band \([85/148,17/27]\) for \(a<b\) now has a paper proof; the preceding 400 rows retain value as a check, not a sign dependency. Separately, \(h_R=0\) alone, allowing \(h_T>0\), makes \(a<b\) strictly between \(1/2\) and \(2/3\) under D9. Neither conclusion assumes width or a native catalogue gate. Each whole-law consequence requires the corresponding zero-deadline guard for all actual exterior words, equivalent to all exterior names truly waiting for the guarded head.
+
+**Restore the two real minima.** After deleting \(a,b\) from an actual bottom word, their allowable initial fine gaps are \(0,\ldots,r_a\) and \(0,\ldots,r_b\), cut at their first actual successors, or ending at the terminal gap if absent. There are \((r_a+1)(r_b+1)+1+\min(r_a,r_b)\) legal restorations, including both named orders in a shared gap. When \(r_a\le r_b\) the reverse hit count is \((r_a+1)(r_a+2)/2\); when \(r_b\le r_a\) the forward count is \((r_b+1)(r_b+2)/2\). For \(h_R=0\) the actual \(R\) and all of \(E\) wait for both \(a,b\), \(a\) also precedes every other head, and \(b\) misses only \(u,v\) among the heads. Thus \(r_a=0,\ r_b\in\{0,1,2\}\); the bottom's \((Z,N_{ab})\) is \((r_b+2,r_b+1)\), giving the degree-free lower bound \(1/2\). The actual all-heads-early contribution is strictly above \(1/2\) and makes the entire fixed-\(E\) inequality strict. Individual real bottom ratios \(1/2\) and \(3/4\) are compatible with the sharp \(h_T=0\) band, since these bottom weights are not equal.
+
+**The twelve front moments for \(h_T=0\).** Here \(R,T\) are always before the first exterior. Let \(U\) be the subset of \(u,v,S,G\) also in that initial block; \(G\in U\) requires \(u\in U\). For each actual ordering of \(R<T\) and \(U\) with \(u<G\) where both are present, count \(r_b\) as the \(u,v\) names before the first \(R,S,G\), and apply the preceding two-minimum count. The resulting \((Z_U,N_U)\), grouped only where equal, are:
+
+| \(U\) | \(Z_U,N_U\) |
+|---|---|
+| empty | 2,1 |
+| \(S\) | 6,3 |
+| \(u\) or \(v\) | 7,4 |
+| \(uG\) | 15,9 |
+| \(Su\) or \(Sv\) | 27,15 |
+| \(uv\) | 32,20 |
+| \(SuG\) | 72,42 |
+| \(uvG\) | 84,54 |
+| \(Suv\) | 150,90 |
+| \(SuvG\) | 474,294 |
+
+Multiply these fixed moments by the actual number of positive-slot placements of the complementary names, with \(u<G\) and all labelled fine orders preserved. For \(27N-17Z\) the lone positive term is \(uvG\), contributing \(30h_S\); the all-early group contributes \(-120\); other terms are strictly negative whenever present. Since \(h_S\le4\) in D9, the sharp upper sign follows, with equality only at \((h_u,h_v,h_S,h_G)=(0,0,4,0)\). Without D9 these front ratios all obey \(N/Z\le9/14\), with the genuine all-early term strict, giving that weaker degree-free upper bound for \(h_T=0\).
+
+**Sharp lower sign without the profile table.** Write \(u_0=h_u,\ v_0=h_v,\ g=h_G\), so \(u_0\le\min(4,g),v_0\le3,g\le5\). Use \(M(\cdot)\) for the named placements of a specified true positive-slot remainder, and \(w_s(\cdot)\) if \(S\) is fixed in positive slot \(s\). A notation \(u<G\) in a remainder requires that true order even in a common hole. The price \(148N-85Z\) separates as \(\Phi_0+\sum_{s=1}^{h_S} D_s\) with
+\[
+\begin{split}
+\Phi_0&=3222+570g+96v_0-75M(v,G)-75M(u<G)-66M(u<G,v),\\
+D_s&=852+240w_s(S,G)+57w_s(S,v)-3w_s(S,v,G)-3w_s(S,u<G)-22w_s(S,u<G,v).
+\end{split}
+\]
+Both have no positive \(u_0\)-dependent term, so enlarge \(u_0\) to \(\min(4,g)\) for a lower bound. For \(\Phi_0\), \(g=0\) is strictly positive. Otherwise an increment of \(v_0\) adds at least one placement to each of \(M(v,G)\) and \(M(u<G,v)\), so lowers \(\Phi_0\) by at least 45. At \(v_0=3\), incrementing \(g\) from 1 through 4 adds at least \(3,1,6\) to the three negative placement counts, respectively, so lowers it by at least 126. The endpoint \(u_0,v_0,g=4,3,5\) has the negative counts \(18,14,60\) and \(\Phi_0=0\).
+
+For \(D_s\), there is no negative term for \(g=0\). For \(g=1\), among all \(s\), the three negative placement counts in their displayed order are at most \(10,3,18\); for \(g=2\) they are at most \(15,6,36\). These are direct counts of the named same-slot orders at \(u_0=g,v_0=3\); each individual negative count is nondecreasing in the two caps, so they bound all smaller cases. The former debt at most \(435\) is covered by \(852\); the latter at most \(855\) by \(852+240\cdot 2\). For \(g\ge3\) and \(u_0=\min(4,g)\), increasing \(v_0\) gives at most two new placements of \(S,v\), but at least six new placements of \(S,u<G,v\) (each \(u,G\) pair allows one), hence \(D_s\) strictly decreases up to \(v_0=3\). The direct counts at that endpoint give \(D_1,\ldots,D_4=(630,630,630,1029)\) for \(g=3\), \((315,315,315,738)\) for \(g=4\), and \((0,0,0,558)\) for \(g=5\). These are four fixed slot counts, not a scan of exterior profiles. This proves the sharp lower sign, with equality at \(u_0,v_0,g=4,3,5\) and \(h_S\in\{0,1,2,3\}\). These hats have true W4 D9 chain realizations: the \(j\)-th new chain name truly waits for all earlier chain names and the head names with \(h_x<j\). In particular the prior independently calibrated lower and upper endpoints remain sharp.
+
+**Weaker \(h_R=0\) upper guard.** Now only \(R\) is required early, and let \(T\) join the optional front names with the actual \(R<T\) relation. The same front computation has 24 legal ideals; inspect their \(3N-2Z\) values, not the sharp \(h_T=0\) price. The unique positive front is \(u,v,G\) without \(S,T\), with \((Z,N)=(37,25)\) and price \(+1\). Its true positive-slot weight is \(h_Sh_T+\min(h_S,h_T)\) because the two names are incomparable. All others are nonpositive, and the all-early term contributes \(-66\) once. Since \(h_S\le4,h_T\le5\) in D9, \(3N-2Z\le24-66=-42\). Thus \(a<b\) is strictly in \((1/2,2/3)\). The real D9 tail `(95,351,863,1887,3967)` with \(h_T=5\) gives \((2538,1650)\) and illustrates the weaker guard, not an asserted sharp upper endpoint. The unguarded six-pair countercontrol immediately above remains valid. No native catalogue change.
