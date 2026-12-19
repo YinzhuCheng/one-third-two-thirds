@@ -3745,3 +3745,62 @@ All signs persist on summing actual fibers. If every comparison fails the open b
 Each last-column value is below \(21/50\). In model 2, \((5,10)\) even has an unweighted exterior-word fraction \(120492/209574\) strictly in the target interval, but its original-law fraction is \(4440324/7276188\), outside; raw exterior frequencies do not substitute for head weights. Only model 3 is connected exact W4; the other two are true W3 controls, and no connected W5 counterexample is claimed. The examples disprove the rule restricted to minimal cross pairs, not the possibility of finding a suitable pair elsewhere in \(A\times B\), and not a global \(21/50\) bound.
 
 Source: R22-B double-chain fifth-pair return, analytical bridge independently signed, exact finite signs and genuine models independently replayed. This is noncatalogue research; the external archive is not republished and W4/W5 grades and counts do not change.
+
+#### R23-A SIX-ZERO: two coefficient regimes and the saturated-tail repair
+
+Continue the [R21 true \((6,0)\) block argument](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c012eda2ad036a3932934ce55870df6c33cf36f9/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3518-L3567) and its [R22 \(q=3\) tail-folded certificate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d837ad61cbd8bd9c4358431a841644e2d22ebac6/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3631-L3687). The same true five-head ideal, six \(A\)-names, \(q\le6\) genuine \(M\)-names missing \(u\), and D9 apply, without a width assumption. Keep \(i,k,h_A\) as the first \(M\)-run, first \(A\)-run and first \(b\)-missing \(A\)-run of the actual exterior word, with \(B=8k+h_A(2k-h_A+1)\). For means \(t=\mathbb E i,\ \beta=\mathbb E B\) over true exterior words, this failure region has both
+\[
+ a=5\beta-42t-8\ge0,\qquad c=30t-\beta-20\ge0.
+\]
+The other failure region and \(q\le2\) already have the earlier analytic exclusions (for \(q\le2\), that result gives \(t<1\), whereas these two inequalities force \(t\ge1\)). For \(q=3\), the old 715-structure result \(\mathbb E(B+24i-34)\le-178/165\) certifies \(a+3c<0\). For \(q=4,5,6\) a single common multiplier \(\lambda=14/5\) works: \(5(a+\tfrac{14}{5}c)=\mathbb E S\), where \(S=11B+210i-320\). This is a new simplification of the prices for the same two fixed comparisons, not a stronger balance band.
+
+**Exact same-block compression.** Fix the true R21 block \((\alpha,\mu,G_{\rm pre},\tau)\), with \(\alpha,\mu\) actual internal orders of \(A,M\), and \(G_{\rm pre}\) the named exceptional \(D\)-points before the first \(D\)-name waiting for all of \(M\). There are at most two exceptional names. Put \(g=|G_{\rm pre}|\), \(K=q+g\). Let \(L_d,J_d\) be their respective last true predecessor ranks in \(\mu,\alpha\), allowing rank zero when there is no such predecessor. Place each named \(d\) after \(p_d\) \(M\)-names with \(L_d\le p_d\le q\); a chain uses its genuine order and monotone placement, and incomparable names at a tie have both genuine named orders. With \(\ell_d\) the actual insertion-order rank, the first \(J_{\max}\) cap values are
+\[
+ c_j=\min_{d:J_d\ge j}(p_d+\ell_d-1)<K\qquad(j\le J_{\max}).
+\]
+The common remaining weak tail caps are at least \(K\) and at most 8. If \(g=0\), the first run parameter is \(m=q\); otherwise \(m=\min_d p_d\). Write \(\mathbf x\) for the weak six-tuple of exact \(A\)-locations relative to the fixed \(M,D\)-word. Then \(i=\min(x_1,m)\) and \(k\) is the number of zero coordinates. Let \(r\) be the number of initial \(b\)-missing \(A\)'s in \(\alpha\); \(h_A=\min(k,r)\). For the main bound replace \(B\) by \(k^2+9k\), an upper bound on the **price**, and retain the deliberately relaxed upper cap 8.
+
+For \(u=0,\ldots,6-J_{\max}\), keep the explicit low prefix caps and give the other \(6-u-J_{\max}\) low locations cap \(K-1\). The signed \(R_u\) sums \(11(k^2+9k)+210i-320\) over these weak low tuples and every named placement. If the low tuple is empty take \(k=0,i=m\), also when \(m=0\). Let \(W(u)\) count the weak high tuples in \(K,\ldots,8\) fitting the last \(u\) true tail caps; the full signed block sum is \(\sum_u W(u)R_u\). By the same prepend-minimum and marked-deletion argument as R22,
+\[
+ 1\le W(u)/W(u-1)\le (u+8-K)/u .
+\]
+Fold downwards from \(R_{6-J_{\max}}\), taking the ratio 1 when the remaining upper bound is nonpositive and the upper ratio otherwise. This retains negative signed tails. There is no extra ratio for nonexistent high coordinates. The envelope runs over all \(L\)'s from 0 to \(q\), all \(J\)'s from 0 to 6, ordering both rank pairs for the two-name chain and ordering the incomparable labels by \(L\) (and by the entire attached label's \(J\) when \(L\) ties). The two actual same-hole orders are still retained. Independent exact replay of all **4,679** structural folds gives:
+
+| \(q\) | Counts, zero / one / chain two / incomparable two | Total | Upper maxima of the folded signed sums, same order |
+|---|---|---:|---|
+| 4 | 1 / 35 / 420 / 630 | 1,086 | -18382/3 / -9660 / -6226 / -12452 |
+| 5 | 1 / 42 / 588 / 903 | 1,534 | -5558 / -5558 / -5558 / -11116 |
+| 6 | 1 / 49 / 784 / 1225 | 2,059 | 322 / 322 / 322 / 644 |
+
+**One saturated type, not four gaps in the theorem.** The only positive relaxed entries are at \(q=6\) with \(m=6,J_{\max}=0\), and all present early exceptions have \(L_d=6,J_d=0\). They carry respective named multiplicities \(1,1,1,2\) of the same no-early-cap sum. Keep the same actual weak cap vector but split its 0–8 locations at 6 rather than at \(q+g\). There is no low-prefix cap because \(J_{\max}=0\), and the actual caps are all at least 6. The new high alphabet is \(\{6,7,8\}\). If \(r=0\), use \(B=8k\): the low sums \(R_0,\ldots,R_6\) are \((-37884,-18060,-6468,-756,1246,1318,940)\); the three-label fold gives \(-141512/3\). If \(r\ge1\), keep only the first actual bound \(c_1\le7\), true because the first \(A\) misses \(b\); using \(B\le k^2+9k\) again is safe. Set \(a_*=\#\{j:c_j\ge7\}, b_*=\#\{j:c_j=8\}\), with \(0\le b_*\le a_*\le6\) and \(b_*\le5\). Then
+\[
+ W(u)=\sum_{y=0}^{\min(a_*,u)}(1+\min(b_*,y)).
+\]
+Indeed \(y\) is the number of entries that are \(7\) or \(8\); the number of \(8\)'s can run from zero to \(\min(b_*,y)\), with every cap condition respected. The low sums are \((-20460,-10800,-3828,36,1422,1340,940)\). Increasing \(a_*\) to \(a_*+1\) changes the total by \((1+\min(b_*,a_*+1))\sum_{u\ge a_*+1}R_u\). These suffix sums pass from negative to positive, so the maximum at fixed \(b_*\) is at \(a_*=b_*\) or 6, not at an untested interior peak.
+
+| \(b_*\) | \(a_*=b_*\) | \(a_*=6\) |
+|---:|---:|---:|
+| 0 | \(-31350\) | \(-31670\) |
+| 1 | \(-53130\) | \(-31990\) |
+| 2 | \(-53400\) | \(-21420\) |
+| 3 | \(-38448\) | \(-10760\) |
+| 4 | \(-19938\) | \(-3838\) |
+| 5 | \(-6258\) | \(-618\) |
+
+Thus all 12 endpoints are strictly negative, including the genuine relaxation with first cap at most 7. The artificial all-eight cap gives \(+322\) and shows why the one true cap cannot be discarded here. This endpoint calculation is an alternative to enumerating the earlier 31 residual cap vectors, not an additional sweep. Together with the other structural folds this proves \(\mathbb E S<0\) for every true block and for their word-count-weighted union. The result remains **structured finite**, not a paper-only sign on all structures.
+
+**Genuine coefficient obstructions.** The three true whole-poset mask vectors below have width 3 and maximum incomparability degree 9. The fixed directions are \(X=(v,u)\) and \(W=(c,u)\); \((n,I,B_\Sigma)\) counts actual exterior words and their integer \(i,B\) sums, whereas \((Z,N_X,N_W)\) is the full head-plus-exterior law.
+
+1. `0,0,1,1,2,13,45,109,237,493,1005,27,2075,6171,2047,18431`
+2. `0,0,1,1,2,13,45,109,237,493,1005,27,2075,6171,14363,2047,34815`
+3. `0,0,1,1,2,13,45,111,239,495,1007,27,2075,6171,14363,30747,63515,129055,260223`
+
+| \(q\) | Exterior \((n,I,B_\Sigma)\) | Whole \((Z,N_X,N_W)\) | \((na,nc)\) | Necessary for strict \(a+\lambda c<0\) |
+|---:|---|---|---|---|
+| 3 | 165, 55, 4112 | 7742, 4036, 1815 | 16930, -5762 | \(\lambda>8465/2881\) |
+| 4 | 495, 220, 9634 | 20854, 11087, 5775 | 34970, -12934 | \(\lambda>17485/6467\) |
+| 6 | 2994, 3391, 21440 | 101666, 61006, 47292 | -59174, 20410 | \(\lambda<29587/10205\) |
+
+Since \(8465/2881>29587/10205\), one common multiplier cannot give a strictly negative price simultaneously on the true \(q=3\) and \(q=6\) models. Thus two regimes are minimal **for this positive-combination price family**, not for all possible proofs of the two-pair theorem. The \(q=4,6\) witnesses also give the two necessary endpoints for a common multiplier on \(q\ge4\); the folded certificate on this page proves the fixed \(14/5\), not sufficiency of the full interval between those endpoints.
+
+Source: R23-A long-six return, independent exact structural replay and separate independently derived 12-endpoint repair, with full mask controls recomputed. No attachment is republished, and neither native width ledger changes.
