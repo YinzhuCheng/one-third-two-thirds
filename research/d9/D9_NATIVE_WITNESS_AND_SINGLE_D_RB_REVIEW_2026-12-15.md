@@ -1081,6 +1081,97 @@ Process a stream already sorted into the true layers, retaining a state for a su
 
 此子域不覆盖 W5 ord998/1004（cid290 r1/r7）的完整原入口：真续接 \((0,0,1,1,2,7,7,47,47,47)\) 有宽五、最大不可比度八，完整原律 \(Z=2808,\ N(ba)=918\)。逐一核其六个四反链，没有一组满足真四型与至多一枚异邻域同时成立。故本节不替这对原别名升档，也不外推到两个缺陷或任意最大宽块。
 
+### CUT-DOUBLE：两枚不可比下型例外，同一真实共同窗内无普通漏点
+
+保留 \(s<t\) 和真四型反链 \(X=(x_{11},x_{10},x_{01},x_{00})\)。除锚外，允许两枚真实不可比的下型例外 \(y,z\)，各自严格在 \(X\) 的一个非空真子集之下，与余下 \(X\) 不可比。其余外点按 \(A,B,I\) 分类：\(A\) 严格低于全部 \(X\)，\(B\) 严格高于全部 \(X\)，\(I\) 与全部 \(X\) 真不可比。假设宽四或宽五、D9。下列严格结论只适用于**基础共同窗内没有普通 \(I\)** 的真外词：固定完整删 \(X,y,z\) 的底词 \(E_0\)，以最后一个实际 \(A\) 之后、首个实际 \(B\) 之前的全段为窗（无端点取真首或真尾），保留实际 \(s,t\) 的位置。对该底词，按原重数回插 \(y,z\) 之后，四枚 \(X\) 的任一固定参考都有三个相邻逆向的 \(1:1:1\) 总价严格正。特别是**全局 \(I=\varnothing\)** 时每个底词都可用，故原律六个 \(XX\) 对中有一对严格在 \((1/3,2/3)\)。不能把这句当成存在 \(I\) 时的整域定理：对任一 \(i\in I\)，加上 \(A<i<B\) 不成环（反向路会使 \(i\) 与 \(X\) 可比），所以可能取到让 \(i\) 位于实际共同窗内的合法底词。
+
+**真实孔及例外的前窗共孔。** 此域窗内只有可能出现的两锚，基础三段 \((g_1,1,g_3)\)，左右 \(g_1,g_3\in\{0,1\}\)（锚在相应外侧时该侧为零）。配置两例外在窗内的同孔位置时，真实名次序计两种；每放一枚就实际把该粗孔拆成两细孔，其支持子集的四型名字必须在该枚之后。某下型例外不能放在窗后，因它至少真低于一枚 \(X\)。窗前真实可插的两孔集分别记 \(A_y,A_z\)，大小 \(a,b\)。两者都在窗前时的系数是
+\[
+   ab+|A_y\cap A_z| ,
+\]
+不是 \(ab+\min(a,b)\)：不同真孔只给一个顺序，真正相同的孔才给两种实名顺序。对某支持 \(S\)，每枚例外已漏 \(|X\setminus S|\) 枚头与另一例外，所以其各自合法粗孔总数最多 \(9-(4-|S|)-1+1=5+|S|\)。窗前实际孔是这一集合的子集。
+
+**实际反控。** 实名 \((j,i,\ell,s,t,r,y,z,x_{11},x_{10},x_{01},x_{00})\) 取完整掩码 \((0,64,1,0,1293,4063,0,1,13,13,5,197)\)，是真宽五、最大不可比度九。取 \(E_0=(j,i,\ell,s,t,r)\)，以首前为孔 0。窗前的真集为 \(\{0,1\}\) 和 \(\{1,2\}\)，故两枚窗前的真实恢复总数为 \(4+1=5\)，非 \(4+2=6\)。窗外的普通 \(i\) 在 \(\ell\) 前；这是对“取最小等于真实交”的反例，不是对同窗严格价的反例。
+
+**逐底词整数判据。** 固定参考看它的三个相邻**顺向**命中和 \(F\)，使 \(F<2Z\) 即三个相邻逆向总价严格正。两枚都在窗前的无缺陷基础向量，对四种 \((g_1,g_3)=(0,0),(0,1),(1,0),(1,1)\)，其 \((Z,\max F)\) 为 \((24,36),(40,65),(40,65),(66,115)\)，均严格满足。故可以在有限检查中把额外的交集项安全归零；之后加回真实交集只会增加严格有利的同一基础项。
+
+两枚的窗内合法粗孔各是一个实际连续区间（也可能为空）。用零基三段号 \(0,\ldots,G-1\)，\(G=g_1+1+g_3\)。对下型支持的位码 \(C\)（顺序 \(11,10,01,00\)），逐枚使用以下**覆盖性放宽**：
+- 下端一般是 0；若 \(s<y\) 且 \(g_1=1\)，下端可为 \(g_1\)，此时因传递性 \(C\) 不含 \(01,00\)。\(z\) 同理。若窗内选了较晚下端则相应窗前孔数为零。
+- 通常上端为 \(G-1\)；若支持命中 \(11\) 或 \(01\)，则必须在真 \(t\) 前，上端至多 \(g_1\)。即使未命中这两类，\(t\) 仍可作真正上截止，故另纳入上端 \(g_1\)。如果早锚 \(s\) 作上截止，\(y<s\) 通过 \(s<x_{11},x_{10}\) 迫使 \(C\) 含两者，上端可为 \(g_1-1\)。
+- 一个真在共同窗左方的普通 \(I\) 若是例外的真实后继，可能剪掉**全部**窗内孔，必须允许空区间（用上端 \(-1\) 表示）。除此之外窗内没有能截断的位置，其他普通 \(A,B\) 只作为共同窗端，不能虚造一个窗内孔。若例外无窗内孔，其窗前孔数至少为一，否则无真恢复。
+
+对两个支持取 \(14\) 种非空真子集的无序含等对，共 \(105\)。对四种基础窗、两个放宽区间、各自实际范围内的 \(a,b\)，合计两枚均窗前、恰一窗内、两枚窗内的完整四实名恢复向量。每个姓名允许的细孔为它所满足的真实首放行与真截止的交。枚举四名相对序，保沿该序的细孔号弱增；相同孔的实名序各自存在于相对序表。下附独立整数核（仅检查这个包络）。**2,884,368** 个正分母有向检查均严格通过，已额外复跑。未采用其他 \(46/53\) 个假定类型的声称；也不迁移到三屋顶或一般有普通 \(I\) 的全域。
+
+固定六对若全在开区间外，则按原律 \(\ge2/3\) 的方向定向。四点真反链中任何三个都可出现任意实名相对序，故有向三环的原律命中和严格小于 2，定向只可能是传递全序。按同一参考将真实底词全数加回，三个邻对的顺向命中和严格小于 \(2Z\)，矛盾。只归档机制，零目录。
+
+<details>
+<summary>可复做：独立整数核（Python 标准库）</summary>
+
+```python
+# Corrected independent finite proof for two incomparable lower exceptions,
+# no ordinary incomparable point in the common window. See the paired proof
+# for the truth of the window domains and the strictly favorable base row.
+from itertools import permutations, product, combinations
+from functools import lru_cache
+P=list(combinations(range(4),2)); perms=list(permutations(range(4)))
+@lru_cache(None)
+def mat(g1,g3,sy,sz,hy=-1,hz=-1,tie=0):
+ G=g1+1+g3; V=[0]*7
+ # Event IDs are separate even when both points affect the same marked label.
+ slots=[];done=(1 if hy<0 else 0)|(2 if hz<0 else 0)
+ for i in range(G):
+  seq=([1] if i==hy else [])+([2] if i==hz else [])
+  if tie:seq=seq[::-1]
+  slots.append((i,done))
+  for x in seq:
+   done|=x;slots.append((i,done))
+ opts=[[j for j,(g,d) in enumerate(slots) if (x not in (0,1) or g>=g1) and (x not in (0,2) or g<=g1) and (not(sy>>x&1) or d&1) and (not(sz>>x&1) or d&2)] for x in range(4)]
+ for p in perms:
+  ix=[p.index(i) for i in range(4)]
+  S=[1]+[int(ix[i]<ix[j]) for i,j in P]
+  n=0
+  for vals in product(*(opts[i] for i in p)):
+   if vals[0]<=vals[1]<=vals[2]<=vals[3]:n+=1
+  for i,s in enumerate(S): V[i]+=s*n
+ return V
+def ass(V,perm):
+ z,*n=V;return sum(n[P.index((x,y))] if x<y else z-n[P.index((y,x))] for x,y in zip(perm,perm[1:]))-2*z
+def vl(g1,g3,C):
+ gg=g1+1+g3;r=(g1 if C&5 else gg-1)
+ lower=(0,g1) if not(C&12) and g1 else (0,)
+ for l in lower:
+  rs={r}
+  if l==0:rs.add(-1)  # an outside-left incomparable point can close the entire common window
+  if not(C&5):rs.add(g1)
+  if C&3==3 and l==0:rs.add(g1-1)
+  for q in rs:
+   yield l,q
+checks=0
+for sy,sz in [(u,v) for u in range(1,15) for v in range(u,15)]:
+ for g1,g3 in product([0,1],repeat=2):
+  b=mat(g1,g3,sy,sz)
+  for ly,ry in vl(g1,g3,sy):
+   for lz,rz in vl(g1,g3,sz):
+    Y=list(range(ly,ry+1));Z=list(range(lz,rz+1))
+    cy=[sum(mat(g1,g3,sy,sz,i,-1)[k] for i in Y) for k in range(7)]
+    cz=[sum(mat(g1,g3,sy,sz,-1,j)[k] for j in Z) for k in range(7)]
+    c=[sum(mat(g1,g3,sy,sz,i,j,t)[k] for i,j in product(Y,Z) for t in range(2 if i==j else 1)) for k in range(7)]
+    amin=0 if Y else 1;bmin=0 if Z else 1
+    for n in range(amin,(5+sy.bit_count() if ly==0 else 0)+1):
+     for m in range(bmin,(5+sz.bit_count() if lz==0 else 0)+1):
+      V=[b[k]*n*m+cy[k]*m+cz[k]*n+c[k] for k in range(7)]
+      for perm in perms:
+       if not V[0]: continue
+       checks+=1
+       val=ass(V,perm)
+       if val>=0:
+        print('FAIL',sy,sz,g1,g3,ly,ry,lz,rz,n,m,V,perm,val);raise SystemExit(1)
+print("Strict checks:",checks)
+print("105 pairs: all widened windows pass, zero overlap (lower) and outside allocations up to 5+|S|.")
+```
+
+</details>
+
 ## B 的恰三根定量补记（ROOT3 Q2）
 
 设 \(P\) 为 D9，真全局极小元恰三枚，且删去它们后的每个真实极小外点至少等待两根。则在这三根中有一对满足
