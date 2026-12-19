@@ -1046,6 +1046,43 @@ The empty exterior has \((Z,J)=(402,465)\). The four disjoint independently chec
 
 The exact source is V315 Q8 original-positive binding 39, held 255, net typed W4 roster rank 37 out of 114 normalized groups with 130 complete aliases. Compact JSON plus LF gives typed SHA-256 \(\texttt{a7558fb694b96bd5bcba819ec4761de6aea648f4cf37bf9b39ab74f1e1a698f1}\) and colex-complete singleton group SHA-256 \(\texttt{c7ce1b7d072fadac363211b62f8aaaa5730ab4dca8c0b49f0d38fc0735c6c539}\). The exact prior W4 F was independently checked up to live blob \(\texttt{cf68712d29fe0a4e7c1550abfc3b69e167bb44c7}\); see [the formal W4 receipt](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#w4-ord289-cid89-r1-one-exact-original-key-moves-from-f-to-p). This does not include ord291/cid89r3 or any \(\texttt{v_first}\) cid89.
 
+### Width five: exact ord289 original price, including the sixth real \(T\) hole
+
+The frozen key remains 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\), \(\mathtt{records[88].rows[0]}\), ordinal 289/cid89r1, sole original word \(\mathtt{01234576}\) and natural physical colex \(\mathtt{[[3,1],[6,1],[9,1],[14,1],[15,1]]}\). On the actual named head \(H=(0,0,1,1,2,5,7,15)\), the unchanged score is \(J=3([vu]+[cv]+[Rc]+[TR]+[ST])-5\). Keep the actual complete exterior word \(E\) and all original counts. This is not the six-price ord292 or the H11 ord281 obligation.
+
+**Empty and non-bare branches.** Empty \(E\) gives \((Z,J)=(402,465)\). The actual four-antichains of \(H\) are precisely \(\{v,c,R,S\},\{T,c,R,S\}\). If the true exterior first point waits for one of \(c,R,S,T\), it meets both; waiting for \(T\) entails waiting for \(v\). Chain the exterior in its actual order \(E\). New paths from a head name to the exterior must first use an old relation into the exterior and then move only forward in \(E\), so the genuine first successor and earliest terminal constraint of every marked name are unchanged. The chained poset has width at most four, since any later exterior name inherits the first point's head predecessors. Degrees cannot increase. All original completions with this \(E\) and their original score are retained. The [four exact W4 gate formulas](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cbc4d14a74c133f767a05550ea9ec6b75fd8d406/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L872-L963) therefore apply on the same physical word, with priority \(c,R,S,T\) and lower bounds \(168,296,465+110h_c,225\); no claim that the auxiliary chain law reselects the same canonical prefix is used.
+
+**Bare 15, actual early \(T\).** A first exterior point waiting for none of \(c,R,S,T\) is in the original complete \(K_c\), with strict predecessors only among \(a,b,u,v\). Complete support smaller than 15 would preempt the displayed \(T=15\), so the genuine support is 15 and all four leaves are early. For a fixed actual late suffix in \(c,R,S\) (same-hole names in their real order), the remaining early orders give the following fixed whole scores:
+\[
+\begin{array}{c|rrrrrrrrrr}
+Q&\varnothing&c&R&S&cR&Rc&cS&Sc&RS&SR\\
+J&465&141&168&-48&19&76&5&5&13&13\\
+Q&cRS&cSR&ScR&RcS&RSc&SRc\\
+J&-4&-4&-4&20&20&20
+\end{array}
+\]
+These are sums over the fixed eight-name lower ideal: add each currently available early name, then append the named suffix, with the five true comparisons evaluated on that order. No exterior windows are enumerated. The all-early group and the \(c\)-only first late hole are real, worth 465 and 141. The only single-name debt is at most \(5\cdot48\). The three negative triples have at most \(28,19,16\) weakly increasing physical hole triples, from \(h_c\le3,h_R\le4,h_S\le5\); for coincident holes retain the one specified named order. Hence this whole true early-\(T\) group gives
+\[
+ 465+141-5\cdot48-4(28+19+16)=114.
+\]
+
+**Bare 15, actual late \(T\).** Fix the actual \(T\) hole \(\ell\), and the real placements and order of \(c,R,T\); they may share a physical gap. Write \(n\) for the true late \(S\) slots and \(p\) for those before \(T\); let \(\alpha=[Rc],\ \beta=[TR]\). The H15 condition \(u<T\) is already satisfied on all these completions because \(u\) is early. Accordingly the four fixed-layout \(S\)-restoration sums are the same as in the [signed late-\(T\) formulas for the H11 head](https://github.com/YinzhuCheng/one-third-two-thirds/blob/de86079a950206cb5350240ec828ce43090470c3/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L306-L329), without changing the original \(E\):
+\[
+\begin{array}{c|l}
+c,R\ {\rm early}&204-66n+135p\\
+c\ {\rm late},R\ {\rm early}&60-15n+45p\\
+c\ {\rm early},R\ {\rm late}&16-43n+60p+(120+60n)\beta\\
+c,R\ {\rm late}&-10-28n+24p+(33+24n)(\alpha+\beta).
+\end{array}
+\]
+At \(\ell=1\), use the true prefix and common-hole payments in that proof: \(1102-146h_S\ge372\). For \(2\le\ell\le h_S\le5\), its same true-cutoff sums and named co-slot donors give at least 12 per actual \(\ell\). These inequalities only use the fixed actual \(\ell\) and the \(c,R,S\) caps; they do not use a bound on the total number of other \(T\) holes.
+
+Here \(h_T\le6\). In every actual hole with \(\ell>h_S\), in particular a sixth hole, \(p=n\). The first three rows give positive scores; only \(c<R<T\) with both late can owe. There are at most \(4+3+2=9\) labelled layouts of that order, each owing at most \(18+4h_S\), since the real \(S\) cap can be split by each of \(c,R\) at most once. The genuine early-\(c,R\) layout gives \(204+69h_S\), leaving \(42+33h_S\). Thus the sixth hole uses that case of the local proof, not an extra extrapolated grid point.
+
+**True sixth-hole control.** For the exterior chain \((15,287,799,1823,3903,8063)\), all exterior names from the second onward are above \(c\); the complete \(K_c\) consists of the original head and its first exterior point. At the end of this canonical prefix, the two actual mask-15 points are equally supported maximal points of \(K_c\), so the native head order choosing \(T\) before the first exterior point is valid. This is a true width-five, degree-nine model with \((Z,J,N(ba))=(13800,8292,4498)\) and total five hit counts \((5856,3857,3264,4725,8062)\). The actual sixth \(T\) hole gives \((1467,1272,486)\) with hit counts \((608,446,348,0,1467)\). These original-law integers were independently reproduced.
+
+All three source regions (empty, non-bare, bare) exhaust the native W5 obligation, and all complete real words retain positive \(J\). The proof uses fixed head moments and explicit true-hole inequalities, and the domain and score transport were independently checked. The old V315 flag count is historical metadata, not a measured number of active kernel calls eliminated.
+
 ## W4 ord292 (cid89/r4): the six original terms on all four true first gates
 
 This is the exact frozen 085 \(\texttt{two_chain}\) phase-0/mode-0 \(\texttt{records[88].rows[3]}\), one-based ordinal 292, only literal \(\texttt{01234567}\), original colex \(\texttt{[[1,1],[3,3],[6,3],[9,3],[12,2],[15,2]]}\). On the physical names \((a,b,u,v,c,R,S,T)\) the strict masks are \((0,0,1,1,2,5,7,15)\). Decode the incomparable pairs in natural physical colex before reading the literal's inverse directions. The per-word score, with \(\delta(ij)=3[i\prec j]-1\), is
