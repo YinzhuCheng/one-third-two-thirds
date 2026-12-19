@@ -3943,3 +3943,34 @@ When \(T\) is late and \(v\) is always early, every word in this group hits \(v\
 This gives **absolute** lower scores 1 (T21) and 6 (T23) per complete actual \(E\), with no exterior finite sign check and no minority hypothesis. Sharp true tail masks are \((53,117,245,501,1015)\) and \((55,119,247,503,1015)\) respectively; direct true word counts are \((Z,N_{vT},N_{ba})=(89,30,9),(39,15,9)\) and complete \(K_v\) retains the original heads. Both models have width three and maximum degree nine; add a true four-element common top antichain (full predecessor mask 2047) for exact width four, fixing its order in \(E\). This preserves each displayed per-exterior count.
 
 **Current W4:** paper **51,728 / 52,234 (99.03128%)**, structured finite **273**, unclassified **233**, accepted union **52,001 / 52,234 (99.55393%)**. Remaining **308** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **230 / 304**. W5 unchanged.
+
+## Phase-zero W4 short v_first: three cid10 groups, six frozen prices (structured finite)
+
+**Exact reception.** From the [W4 233-key / 308-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2fe88cf102bbbe04cb10641e03d989d306c3bbdf/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L134), admit **three W4 U→F keys / six complete aliases**: \(\mathtt{r1+r3},\mathtt{r2+r4},\mathtt{r5+r6}\). Native \(\mathtt{v\_first}\) phase/mode \(0/0\), frozen 085 packet as above, `records[9].rows[0:6]`, flat offsets 60–65, physical \((a,b,u,v,R,S)=(0,0,1,1,5,5)\). No other cid10 reference is included.
+
+| Ordinal / row | Original word / frozen colex | Original price | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---|---:|
+| 61 / r1 | `012435` / `[[1,1],[5,1]]` | δ(ub)+δ(vR) | `[0,1,2,4]` / `[0,0,1,5,1,5]` | 173 |
+| 62 / r2 | `012453` / `[[1,1],[7,1]]` | δ(ub)+δ(vS) | `[0,1,2,5]` / `[0,0,1,5,5,1]` | 197 |
+| 63 / r3 | `012534` / `[[1,1],[7,1]]` | δ(ub)+δ(vS) | `[0,1,2,4]` / `[0,0,1,5,1,5]` | 173 |
+| 64 / r4 | `012543` / `[[1,1],[5,1],[8,1]]` | δ(ub)+δ(vR)+δ(RS) | `[0,1,2,5]` / `[0,0,1,5,5,1]` | 197 |
+| 65 / r5 | `021345` / `[[1,1],[2,1],[5,1],[8,1]]` | δ(bu)+δ(vb)+δ(Rv)+δ(SR) | `[0,2,1,3]` / `[0,1,0,1,3,3]` | 201 |
+| 66 / r6 | `021354` / `[[1,1],[2,1],[7,1],[8,1]]` | δ(bu)+δ(vb)+δ(Sv)+δ(RS) | `[0,2,1,3]` / `[0,1,0,1,3,3]` | 201 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 61/63: `732c35715493e0af70f424ea2528e77448986edc06eef1924e9ece78290c177c` / `1030d690519873f2a250230922a649079ba5b4a07012012d89002eeb820d38cb` / `a3014e8fae097aed43ac625db199037574f62a36fa89d140f8eddf7eded6ca4b`.
+- 62/64: `8990c48a37f5c20d8db200cc4914869d61f31ce7ee6fbd40a8280565bd8ab379` / `57ae1a31c1a6c255dba78fd41a6089c239c61bee7764a6b3e82b438f8655f896` / `c0e20d84ff42f66d93cf4155262f5e00ceebd25afe73c76bb8f0c772f8489d46`.
+- 65/66: `1c151da2316b0f4d0ea551b4d34233c2d4346122fd5e8e889c4238d7c2f5540a` / `86fee05c000803cd4b8030c552e7890954b635b895ef52a0824c5e4f859c791b` / `c63d245558e09b5f2347002c5c898ed4f8f56fadb8ea275f02bf09d1a946c310`.
+
+**True gate and exact finite count.** In a fixed complete true exterior word, use \(h_i\) for the number of exterior letters before the first real successor of \(i\), or the length when none. Width four forces the first exterior support to hit the actual antichain \(\{b,v,R,S\}\); no head can lie above an exterior point. If the first exterior point misses \(a\), its full support is contained in \(\{b\}\), belongs to the complete \(K_v\), and preempts the true D5 after the real first four. Thus \(h_a=0\). When that first point misses \(v\), its full support mask is at least 5, also by the true D5 threshold (a smaller mask can actually preempt the first roof). These necessary conditions, coordinate caps \((0,4,7,5,6,6)\) obtained by subtracting the head incomparables from nine, and cutoff monotonicity along every true head edge suffice for the counted domain. The all-zero vector includes the empty exterior, not another input.
+
+Use successive gaps \(j\) and the placed true head ideal \(I\). Add \(x\) only when \(D_H(x)\subseteq I\) and \(j\le h_x\); advance the gap only once every head due by \(j\) has been placed. On the placement of a comparison's right end record a hit if its physical left end is already present. Both legal same-gap orders of incomparable named marks count as distinct extensions. Independent word/gap and ideal counters agree on the following column minima; no exchange of actual exterior relationships is required.
+
+| Gate | Distinct cutoff vectors | r1 | r2 | r3 | r4 | r5 | r6 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| \(h_v=0\) | 700 | 84 | 84 | 84 | 108 | 4 | 4 |
+| \(h_v>0\) | 505 | 74 | 74 | 74 | 111 | 43 | 43 |
+
+These are 1,205 physical cutoff vectors with six original score columns, not six separate old runs. The sign for the whole group is still structured finite. For the r6 late floor, the unaugmented chain beginning with 39 need not preserve the canonical *physical* names of the two D5 roofs. A correct true calibration is to add the masks \((39,111,239,495,1007,2031,21)\) and use that fixed actual exterior order: the final D21 point is a separate true point, and the complete \(K_v\) continues at 21 for the frozen name placement versus 23 if the two D5 names are swapped. This is actual width four, maximum degree nine, and \(h=(0,0,0,1,6,0)\); independent true extension counting gives \(Z=176\), ordered r6 hits \((78,56,86,29)\), \(N_{ba}=35\), and \(J=43\).
+
+**Current W4:** paper **51,728 / 52,234 (99.03128%)**, structured finite **276**, unclassified **230**, accepted union **52,004 / 52,234 (99.55967%)**. Remaining **302** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **227 / 298**. W5 unchanged.
