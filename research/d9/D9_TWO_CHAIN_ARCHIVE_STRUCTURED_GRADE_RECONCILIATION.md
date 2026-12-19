@@ -2516,3 +2516,23 @@ In the bare actual nine-head controls, still placing \(H,T\) in the actual exter
 **Strict-minority controls and the limit of a four-score substitution.** In each true nine-head add one actual parallel sibling of the final roof (mask \(q\), with no predecessor relation between the two roof copies). Both width-four, degree-eight models satisfy strict \(b\)-minority. The full \((N,N(ba),J_4,Q')\), where \(J_4=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(SR)\), are \((936,306,342,324)\) and \((600,198,414,408)\), respectively.
 
 Instead append the four real \(c\)-successor chain masks \((31,543,1567,3615)\). For T175 the full \((N,N(ba),J_4,Q')=(9810,3664,-45,1137)\); in the genuine seven-head exterior order of physical labels \((9,7,8,10,11,12)\) it is \((552,209,-66,9)\). This attains the \(Q'_E\) lower bound while refuting unconditional full-law four-unit positivity. For T239 the full \((7479,2796,1509,2418)\) still allows the genuine exterior \((9,7,10,11,12,8)\) to give \((492,186,-21,45)\), with original stored-weight score \(-66\) in that exterior. The T175 fixed exterior has original stored-weight score \(42\). The chain controls are not strict-minority models; they only disprove dropping \(ba\) from this unconditional comparison or automatically signing the original bank in each exterior. They do not refute the conjecture. All these original counts were independently verified with genuine lower ideals.
+
+### Short alternative for the same H47 entrances, with only the degree cap on \(S\)
+
+Keep the same actual seven-head partition, full true \(K_c\), and both genuine \(H,T\) in \(E\). Write \(J_4=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(SR)\). A different legitimate alternative, \(Q''=J_4+2\delta(ba)\), satisfies **\(Q''_E\ge63\)** for each actual complete \(E\). The sole degree requirement of this proof is \(\Delta(S)\le9\), which gives \(s=h_S\le6\) because \(S\parallel v,c,R\) in the genuine seven-head. No cap is needed for \(r=h_R\) or \(p=h_c\), nor for any other point. There is no original-law \(b\)-minority assumption for \(Q''\) itself. Only after summing over complete true \(E\) may strict original-law \(b\)-minority \(3N(ba)<N\) be used to infer \(J_4(P)=Q''(P)-2\delta_P(ba)>0\). Neither result asserts positivity of the two frozen old weighted banks.
+
+In the true first-\(c\) gate, \(a,b,c\) are early. In the following fixed early-head moments, undecided comparisons between late endpoints are recovered when restoring those names. \(J_4\) and \(\delta(ba)\) are integer sums in each indicated group, and their recurrence is the one above.
+
+| Genuine late set | \(\varnothing\) | \(v\) | \(R\) | \(vR\) | \(S\) | \(vS\) | \(RS\) | \(uRS\) | \(vRS\) | \(uvRS\) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| \(J_4\) baseline | 111 | 39 | 56 | 18 | \(-22\) | 0 | \(-23\) | 3 | \(-6\) | \(-3\) |
+| \(\delta(ba)\) | 12 | 6 | 5 | 3 | 5 | 3 | 4 | 3 | 3 | 3 |
+| \(Q''\) baseline | 135 | 51 | 66 | 24 | \(-12\) | 6 | \(-15\) | 9 | 0 | 3 |
+
+Only \(S\) and \(RS\) have negative baselines. When \(RS\) are late and \(u\) is early, both actual windows have the same release. With \(K=rs+\min(r,s)\) and \(A=\sum_{j=1}^r\min(j,s)\), both real same-hole orders are counted in \(K\), but only the winning one in \(A=N(SR)\). The disjoint all-early, single-late \(R,S\) and double-late \(RS\) pools have total
+\[
+135+66r-12s-15K+60A.
+\]
+For \(r\le s\) this is \(135-12s+(81-15s)r+30r^2\ge63\) because \(s\le6\) and \(r\) is a nonnegative integer. For \(r\ge s\), \(2A-K=s(r-s)\ge0\), so the last two terms are nonnegative. The remaining true late sets only add nonnegative terms.
+
+For the true first exterior missing \(c\) and waiting for \(v,R\), only \(c,S\) can be late. The fixed \(\varnothing,c,S,cS\) scores are \(135,30,-12,-3\), and the actual count for both late is \(ps+\min(p,s)\). The same-\(E\) score is \(135+30p-12s-3(ps+\min(p,s))\ge135-12s+(27-3s)p\ge63\), again without bounding \(p\). The earlier T175 and T239 genuine negative-\(J_4\) exterior controls have \(Q''_E=84,111\), respectively. This is a separately reviewed mechanism with the same native identities already accepted by \(Q'\); no additional entries or executed-check retirements are counted.
