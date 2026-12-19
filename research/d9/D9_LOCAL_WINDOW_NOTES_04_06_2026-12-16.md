@@ -4285,3 +4285,40 @@ Three sufficient two-pair restrictions may still be replayed on the same necessa
 | At most four leaks and every true leak waits for \(v\): \(r\le4\) and \((r=0\text{ or }h_v=0)\) | 3800 | \((4,10)\) | \((-18,-1122)\) |
 
 These avoid enumerating the actual leak ideal's isomorphism types but still use finite sign tests; no paper upgrade or count of all realizable bad blocks is certified. The previous R18 three-leak two-pair theorem retains its distinct scope, and there is no native catalogue change.
+
+### H171 WIDTH-FIVE: the fixed \(3\delta(ub)+\delta(Rv)\) reverse \(b/u\) window
+
+This is a **width-five mathematical mechanism only**, not a native obligation receipt. Let \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,5,5,21,23)\) be the actual lower ideal of a D9 poset. The true relations include \(u<_P R,S,\ R<_P G,T,\ b<_P T\); \(T\) is the only head successor of \(b\). Fix one complete genuine exterior word \(E\) with \(h_a=h_v=0\) and \(\beta=h_b<\eta=h_u\). Here \(h_x\) counts its actual first-exterior-successor cutoff; for nonempty \(E\), \(h_a=h_v=0\) requires its first real outside point to wait for \(a,v\), **not** all later exterior points to be their true successors. The sole score here is \(J=3\delta(ub)+\delta(Rv)=9N_{ub}+3N_{Rv}-4Z\). This is not [the different W4 cid171/r1 price](https://github.com/YinzhuCheng/one-third-two-thirds/blob/68cac4743c510c3c303443515f138c4f28873bf1/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5737-L5782), nor does this imply any live W5 grade.
+
+**Full conditional mechanism: F.** Head incomparability degrees are \((1,6,2,6,3,5,4,3)\). D9 and the true head edges therefore imply
+\[
+ 0\le\beta\le3,\quad \beta<\eta\le4,\quad
+ \eta\le h_R\le h_G\le5,\quad
+ \eta\le h_S\le4,\quad h_R\le h_T\le6.
+\]
+The true fixed-\(E\) moment replay uses the actual head ideal \(I\) and outside cursor \(j\); append a head \(x\) only if its predecessors are in \(I\) and \(j\le h_x\), or advance across the next outside name when all heads with cutoff at most \(j\) are present. Count \(ub,Rv\) at the actual right endpoint. Thus all legitimate shared-hole named orders are counted, and after the maximum cutoff the remaining outer names are forced for this fixed \(E\). This yields **672 necessary profiles**, no unproved first-support or canonical filter. The independent integer results, split by \(\beta\), are:
+ 
+| \(\beta\) | Necessary profiles | Minimum of the original \(J\) |
+|---:|---:|---:|
+| 0 | 448 | 2288 |
+| 1 | 168 | 6983 |
+| 2 | 48 | 17526 |
+| 3 | 8 | 38612 |
+
+These are conditional scores for each actual \(E\) in the stated domain. A real width-five minimum calibration can be obtained from \(H+11\) by adjoining five mutually incomparable common upper elements with absolute support 511. The resulting width is exactly 5 and its maximum incomparable degree is 6. For each actual exterior word (first 11 and one order of the five tops) the raw \((Z,N_{ub},N_{Rv})=(907,523,403)\) gives 2288. The whole law counts \(5!\) such orders. This auxiliary calibration does not claim the two native strict rates or an original source join.
+
+**Paper sublayer only: \(\beta\ge2\) via the actual first roof.** Hold fixed the true relative order of the four roof names \(R,S,G,T\) and the named positions of the last three roofs in this same \(E\). Restoring \(a,u,v\) and then \(b\), the latter has a true cutoff at the earlier of \(T\) and the first \(b\)-successor \(e_{\beta+1}\) of the outside word. If it can occupy \(z\) fine slots, of which \(n\) are after actual \(u\), and \(I=[R\prec v]\) in this restoration, the price is \(9n-4z+3Iz\).
+
+The first roof can range over actual exterior holes \(k=0,\ldots,M\). In this grouping \(M\le4\): if it is \(S\), use the real \(S\) cutoff, and otherwise use the fixed actual position of later \(S\). If \(M\le\beta\), each real permitted \(k\) admits the \(b\)-slot just after first roof whenever counting the corresponding named restoration (\(T\) is after the first roof in the true roof order). Dropping the remaining nonnegative later \(b\)-slots and the \(I\)-term, \(k\ge1\) gives at least \((k+5)(k+2)/2\); at \(k=0\) the two placements with \(v\) before first roof give total at least 5 and each counted order with \(v\) after it gives at least 2.
+
+If \(M>\beta\), the fixed other roofs are beyond the actual \(b\) cutoff, so the sole active \(b\) boundary is \(e_{\beta+1}\). Dropping the nonnegative \(I\)-term yields these three prices for actual first-roof hole \(k\):
+\[
+\begin{array}{c|l}
+ k=0 & 12+15\beta\\
+ 1\le k\le\beta & 5+10\beta+k(5\beta-2)-9k(k+1)/2\\
+ k>\beta & 10\beta-5+\beta(5\beta-7)-9\beta(\beta+1)/2-4(3+\beta)(\min(k,\eta)-\beta).
+\end{array}
+\]
+These count the two true early \(u\) orders and then the genuine positive \(u\)-holes. Before the \(b\) cutoff a hole \(i\le k\) contributes \(5\beta-2-9i\) in the middle row; after that cutoff each additional true \(u\)-hole contributes \(-4(3+\beta)\). Equality of an outside hole does not suppress a named order or create an extra one. For \(\beta=2\) the first three real holes pay at least \(42+24+14=80\), while the only two later holes can debit at most \(26+46=72\); for \(\beta=3\) the corresponding bounds are \(57+39+34+20=150\) and 29. The same fixed roof-restoration group is therefore positive, with these lower nets 8 and 121 respectively when its whole late side is allowed. The bound \(M\le4\) is important: artificially allowing a fifth hole can lose this local estimate, not provide a true complete-\(E\) counterexample. This proves the stated \(\beta\ge2\) sublayer without the tail profile sign replay; \(\beta=0,1\) are **not** promoted to paper here.
+
+**Real negative granular group, same-\(E\) positive.** For \(H+(11,15)\) both outside names are genuine and incomparable. It is W5, \(\Delta=7\), with true five-antichain \(\{S,G,T,e_1,e_2\}\) and \(K_v=H\). Fix the order starting 11: true caps \((0,0,1,0,2,2,2,2)\). Fixing the later \(R,G,T\) in hole 2 in either actual \(RGT\) or \(RTG\) order, the three available true \(S\)-positions have counts \(15,11,11\) and prices \(12,-17,-17\), a real sublayer \(-22\). The complete **same** \(E\) has \((Z,N_{ub},N_{Rv})=(2221,1181,776)\), price 4073. The reverse exterior word has \((2101,1181,776)\), price 4553 and \(h_u=0\); it lies outside this reverse window. Whole moments are \((4322,2362,1552)\), price 8626, \(N_{ba}=840,N_{uv}=2992\) (two strict ratios). This distinguishes a negative fixed roof sublayer from a negative whole exterior order, and does not use the other \(E\) to pay the 11-first stratum. No native key, alias, proof grade or width-ledger statistic is changed.
