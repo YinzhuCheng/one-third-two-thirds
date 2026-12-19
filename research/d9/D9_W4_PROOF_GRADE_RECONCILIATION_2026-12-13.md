@@ -4810,3 +4810,17 @@ For comparison, meeting the true head four-antichain of mask 232 leaves **6,845*
 The true absolute exterior chain `(191,447,959,1983,4031)` gives W4 D9 with complete actual \(K_v\); \((Z,N_{RS},N_{GT},N_{ba})=(939,599,251,350)\) gives 672. No strict minority hypothesis is used. A negative local score is not a counterexample to the positive full original exterior sum. Accept exactly this W4 key at **F**; W5 unchanged.
 
 **Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **334**, unclassified **166**, accepted union **52,068 / 52,234 (99.68220%)**. Remaining **218** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **163 / 214**. W5 unchanged.
+
+### W4 phase-0 v-first cid519/r1 (ord1670): original forty-one-unit score U→F
+
+One positive W4 U key at incoming v_first rank 96 (163-key / 214-alias family), one original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, zero-based `records[518].rows[0]`, flat 1669. Physical head `(0,0,1,1,7,7,23,39,87)`, normalized `(0,0,1,1,7,7,23,87,39)`. Sole word `012345687` and physical colex `[[1,14],[4,1],[6,9],[8,11],[14,6]]` give the original
+\[
+ J=14\delta(2,1)+\delta(4,3)+9\delta(5,4)+11\delta(6,5)+6\delta(7,8).
+\]
+Complete typed/raw/colex compact JSON+LF SHA-256: `519214847a58b9307f8f9af62bcbf75aac4b161d325f05dad61ec65985ee7f74`, `17035c6d0c47e87cedc768b5e1650f86faef351bf5a2c227925546e8ef0353d7`, `1d2b26dad14e0f8397aa1a7be2a29ba770dece01120a0b713711a25286002d0f`.
+
+**Exact finite sign.** Fix each actual complete exterior order and use the genuine head-ideal / exterior-cursor recurrence, accumulating each weighted hit on the entry of its right-hand name when its left-hand name is already placed. Real named same-hole orders stay distinct. The source private-ideal rules give \(h_a=0,\min(h_b,h_u,h_v)=0\); with true edge monotonicity and D9 caps \((0,6,7,2,6,5,6,5,6)\) this gives **16,092** necessary profiles without width or canonical first-support screens. Evaluate \(3W-41Z\) on the original weighted hit count. Independent counts by \(h_v=0,1,2\) are \(7,188/4,452/4,452\), with minima \(1035/1206/1377\).
+
+The true absolute exterior chain `(383,895,1919,3967,8063)` followed by four incomparable common maxima (each mask `16383`) gives W4 D9. Each actual exterior order has \(Z=630,J=1035\), since the only variation is the common-maxima permutation. A separate true W4 D9 control with exterior `(63,575)` followed by four incomparable common maxima of mask `2047` has \(J=7407\) per original exterior order; deleting the entire \(6\delta(7,8)\) term instead gives \(-387\) on each of those same exterior orders. Thus the shortened whole law is also negative (both fixed scores are multiplied by 24 for the full law). The omitted-score control does not contradict the original score. Accept one W4 key at **F**; no W5 change.
+
+**Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **335**, unclassified **165**, accepted union **52,069 / 52,234 (99.68411%)**. Remaining **217** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **162 / 213**. W5 unchanged.
