@@ -3859,3 +3859,32 @@ To replay, process gaps \(j=0,\ldots,\max h\) and real head ideals \(I\). A head
 The 1,865 and 1,269 are physical cutoff-vector counts, not historical calls or per-alias copies. For example, cid5 true outer chain \((23,87,223,479,991,2015)\) gives 270 completions and the original four scores \((9,591,255,288)\); its first-two-tail counterpart \((5,87,215,503,1015)\) gives 482 and \((309,663,6,237)\). No claim of equality for ord25/26 follows by swapping these true physical roofs. For cid7 true chains giving equality are \((55,119,247,503,1015)\) for ord44, \((39,103,231,495,1007,2031)\) for ord45, and \((39,103,247,503,1015)\) for ord46, with four common incomparable top points for width four and the fixed exterior counts unchanged. No proof requires minority \(b\) as a hypothesis.
 
 **Current W4:** paper **51,721 / 52,234 (99.01788%)**, structured finite **273**, unclassified **240**, accepted union **51,994 / 52,234 (99.54053%)**. Remaining **316** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **237 / 312**. W5 unchanged. No other alias, candidate, or historic check is changed.
+
+## Phase-zero W4 short v_first: cid5/r7+r8 and cid5/r9 retain original bu (paper)
+
+**Exact reception.** From the [W4 240-key / 316-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8e8ed4da2b3e2a01ae4904e2387269db3423629c/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L128), these are two distinct W4 **U→P keys / three complete original aliases**, without overlap with the cid5/r1+r3 and r2+r4 finite keys above. The frozen packet has the same SHA-256 as above; native phase/mode are \(0/0\), physical \((a,b,u,v,c,R)=(0,0,1,1,3,3)\), `records[4]` rows 6/7/8 (flat offsets 28/29/30). Each colex list is `[[1,1]]` and the actual counted inverse is \(b\prec u\), scored \(\delta(bu)=3\mathbf1[b\prec u]-1\). Whole-group frozen re-decode and current W4 residual match:
+
+| Ordinals | Complete raw aliases | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---:|
+| 29/30 | r7: `021345`; r8: `021354` | `[0,2,1,3]` / `[0,1,0,1,5,5]` | 213 |
+| 31 | r9: `021534` | `[0,2,1,4]` / `[0,1,0,5,1,5]` | 223 |
+
+Compact JSON+LF SHA-256 (typed key / complete raw alias group / complete colex alias group):
+- 29/30: `62edaa6db6931b798dc495c94e6e4d70e84edbc8e9f1ba3713d5cd780b7fb286` / `164ed9d1df063abf23abbfadaa3f10ff650923c8734b65f1bdabceae3423e4bc` / `e08f4dd29fe62f389fd75e22dbcd43a46fe9651ed1a0ffde694668c167595049`.
+- 31: `d161c1bb02606f9025612a9329b5e038eb2a2e5c0d3ee3d39d1b63c937695a71` / `9520b87549d0a1a63df7ad69ab37211179aeafcd8644e6082b485ca26f2900c3` / `793c70c2cc3e5466938a00d5f6a17470aca43df3343d5216218d185c12e8f62e`.
+
+**Fixed true carrier proof.** The real four-antichain \(\{u,v,c,R\}\) and width four force each actual exterior point above some member, and hence above \(a\) because the six heads form a true ideal. Fix a complete exterior \(E\) and its actual carrier order with \(a,v\), removing \(b,u,c,R\). The carrier starts at \(a\). Write \(x,y\) for the last legal carrier-hole indices of \(c,R\), numbered from the first hole after \(a\) at 0, and \(z\) for that of \(b\) (which can also go before \(a\)). The actual edges \(b<c,R\) give \(z\le m=\min(x,y)\); each roof already has three head incomparables, hence has at most six exterior names before its first exterior successor, with one more carrier letter \(v\) possible before cutoff. Thus \(0\le m\le M=\max(x,y)\le7\).
+
+For \(b\) in a hole \(i=0,\ldots,z\), the roof placements number \(W_i=(m-i+1)(M-i+2)\): the product of the two true window lengths plus the extra order in each shared same-hole pair. Placing \(b\) before \(a\) instead gives \(W_0\) roof configurations. Then
+\[
+ \sum_{i=1}^{z}W_i/W_0\le
+ \sum_{i=1}^{7}(1-i/8)(1-i/9)=7/3.
+\]
+Fix any legal \(u\)-hole \(j\) on the same carrier. The head relations require \(a<u\), and \(u\) is incomparable with both roofs and \(b\).
+
+- If \(j=0\), take the two \(b\) groups before \(a\) or in hole 0 together. For each roof configuration with \(d\) roofs in hole 0, these groups contribute exactly \(3+4d\): before \(a\) there are \(d+1\) placements of \(u\) relative to the roofs, all positive, and when \(b\) is in hole 0 there is one negative placement \(u\prec b\) and \(d+1\) positive ones. For \(i>0\) the roofs are also after hole 0, and each configuration contributes exactly \(-1\). Thus the combined score is at least \(3W_0-\sum_{i=1}^zW_i\ge 2W_0/3>0\).
+- If \(j>0\), the two early \(b\) groups give at least \(4W_0\). A \(b\)-hole less than \(j\) is pointwise positive. At \(i=j\) there is precisely one negative ordering per roof configuration and at least one positive one, so this group is positive if present. For \(i>j\), each roof configuration supplies one negative word. The total is at least \(4W_0-\sum_{i>j}W_i>0\).
+
+All subgroups use the same fixed carrier and actual \(u\)-hole; they partition each real \(E\) with its original multiplicities. This proves both frozen references' original score, not a replacement, and uses no finite sign kernel or canonical preemption in the argument. The true tail masks \((5,95)\) give width four and maximum degree five; the first \(F\) waits for \(u\), the second waits for \(b\). Independently checked: \(Z=222\), \(N_{bu}=159\), and the 63 true negative words split into 46 with \(u\prec b\prec F\) and 17 with \(u\prec F\prec b\); total score 255. This is a calibration, not a uniform numeric lower bound.
+
+**Current W4:** paper **51,723 / 52,234 (99.02171%)**, structured finite **273**, unclassified **238**, accepted union **51,996 / 52,234 (99.54436%)**. Remaining **313** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **235 / 309**. W5 unchanged.
