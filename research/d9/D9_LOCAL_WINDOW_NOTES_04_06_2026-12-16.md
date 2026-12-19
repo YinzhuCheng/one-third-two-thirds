@@ -4603,3 +4603,116 @@ The 105 coarse groups, each with 20 possible \((g,h)\), are **2,100 necessary ha
 The tie is taken by the genuine lower-endpoint \(H+(11,267,779,1803,3887)\), W4 \(\Delta9\), full \((Z,N_{ab},N_{uv})=(33855,22305,9470)\) and \((J_+,K_-)=(-795,5445)\). The upper endpoint and its remaining tests are separate. This proof still uses the four donor-sign verifications and at most 20 local capacity checks before its **two** remaining direct total-score substitutions; it is not an unconditional two-check or all-paper certificate.
 
 Source: R23-C four-bucket/Hall proof and separately reviewed dominance reduction; exact donor inequalities, survivor fractions and total scores independently replayed. No original attachment published, no W4/W5 change.
+
+### Mechanism notes: original 11/r7 and a separate two-roof difference
+
+#### 11/r7: exact original score when both \(b,u\) really precede the first exterior name
+
+Use the true head ideal \(H=(a,b,u,v,R,S)=(0,0,1,1,5,7)\), physical frozen reference \(\mathtt{023145}\) and colex \([[2,1],[3,1]]\), with the original score \(J=\delta(13)+\delta(32)=3N_{b<v}+3N_{v<u}-2Z\). This is **11/r7**, not the \(\delta(bu)+\delta(RS)\) comparison of 11/r8 used in the earlier weight diagnostic. Fix a complete true exterior word \(E\) with \(h_b=h_u=0\) (the word may be empty). Then \(a\) is also strong-early by \(a<u\). The proof uses no count of outsiders, no general degree cap and no width hypothesis. Denote by \(r=h_R,\ s=h_S\) the actual consecutive late roof windows, and by \(Z_{\rm late\,v}\) the actual word count with \(v\) late. Every such late-\(v\) word scores one because \(b,u<v\).
+
+For \(v\) actually early, fix the real late roof gaps and names, including their order when a gap is shared. Starting from the three true early core orders \(bau,abu,aub\), first put back the actually early roofs respecting \(u<R,S,\ b<S\), then restore \(v\) after \(a\) in its real early slots. The exact head sums are:
+
+| Actually early roofs | Words from \(bau,abu,aub\) | Original scores from \(bau,abu,aub\) |
+|---|---|---|
+| neither | \(2,3,3\) | \(5,6,0\) |
+| \(R\) only | \(3,4,8\) | \(6,7,-1\) |
+| \(S\) only | \(3,4,4\) | \(6,7,1\) |
+| both | \(8,10,15\) | \(14,16,3\) |
+
+The row sums and the two genuinely distinct named orders in each common late gap give, with \(M=rs+\min(r,s)\),
+\[
+ Z=Z_{\rm late\,v}+33+15s+11r+8M,\qquad
+ J=Z_{\rm late\,v}+33+12s+14r+11M .
+\]
+In particular \(J-Z=3(r+M-s)\ge0\) when \(r\ge1\); for \(r=0\),
+\[
+ J/Z\ge\frac{33+12s}{33+15s}>\frac45 .
+\]
+If just the actual incomparability degree of \(S\) is at most 9, \(s\le7\) (two incomparable names already lie in the true head; the ideal excludes an outsider below \(S\)). The lower bound improves to the **sharp \(J/Z\ge39/46\)**. This normalized original **score** is not a comparison probability or a bound on the balance constant. No degree bound on other names is needed for the displayed estimate.
+
+Actual \(H+(7)\) gives \((Z,N_{13},N_{32})=(114,90,26)\) and \(J=120\); \(H+(7,7)\) gives \((261,216,51)\) and \(J=279\) in one true exterior order, with real width five and \(\Delta6\). The sharp true W5 \(\Delta9\) control is
+\(H+(31,95,223,479,991,2015,4063,8191,8191,8191,8191,8191)\).
+The first seven outsiders form a chain all missing \(S\); the last five are incomparable common maxima above all old points, so a fixed complete true \(E\) has \((Z,N_{13},N_{32})=(138,87,44)\) and \(J=117\), and the full law multiplies by \(5!\). Thus \(r=0,s=7,Z_{\rm late\,v}=0\) actually occurs. Exact author source `01a28f58-47e4-7457-8245-c03fd27eb6b1`, independently reviewed. These are fixed-score mechanisms, not evidence of a native W5 grade.
+
+
+#### 11/r7: from the real first support 21 to a whole-score paper bound
+
+Keep the **same** physical \(H\), the same two comparison events and the same actual complete \(E\). These are nested extensions of the argument, not additional counts or separate original obligations. First suppose the actual first exterior support is \(21\), forcing \(a,u,R\) strong-early and allowing \(b,v,S\) late. Write \(B=h_b,\ t=h_v,\ s=h_S\); in this entrance \(1\le B\le5,\ t\ge1,\ B\le s\le7\). On the early-\(v\) side the exact total is
+\[
+ E_0=33+12s-3\sum_{i=1}^{B}(s-i+1)
+    =33+(12-3B)s+\tfrac32B(B-1)\ge42.
+\]
+For late \(v\) in actual bare gap \(k\), the early-\(b\) group contributes \(7+4(s+[k\le s])\). For the true late \(b\) gap \(i\), its signed group contributes \(s-i+1+[k\le s]\) if \(i<k\), \(-(s-k)\) if \(i=k\), and \(-2(s-i+1)\) if \(i>k\). In the common \(i=k\) gap, the two \(b,v\) orders with later \(S\) give \(1,-2\); when all three coincide, \(b<S\) leaves the three legal orders with scores \(1,1,-2\). Up to \(s\), the late-\(v\) gap totals are nondecreasing (as \(k\) increases, the two adjacent \(i\)'s give the nonnegative increases \(2(s-k+1),s-k+1\) when present). The first gap has total \(12+(5-2B)s+B(B-1)\), with the only possible debt \(-3\) at \((B,s)=(5,7)\); the next gap if present then gives \(21\). Beyond \(s\) every such word gives \(1\). Thus \(J\ge39\); the 125-profile finite replay was a cross-check, not a premise. The true \(H+(21,21,21)\) W5 \(\Delta7\) has \((Z,N_{13},N_{32},N_{ba},N_{uv})=(195,140,30,35,165)\to120\). The true W5 \(\Delta9\)
+\(H+(21,93,221,477,989,2015,4063,8191,8191,8191,8191,8191)\)
+has \(B,t,s=5,1,7\), the same-order raw tuple \((285,134,69,39,216)\), and attains **39**; the final five are common incomparable maxima, so the whole law here multiplies by \(5!\). Exact independent signed author return `01a28f74-2e5d-7707-a26b-ae80ff53332f`. These are raw-score minima, distinct from the normalized \(39/46\) above.
+
+**Keep \(a,u\) strong-early, but allow arbitrary \(h_R,h_v\).** Assume only \(0\le B\le5,\ B\le s\le7\). For \(B=0\) use the strong-\(b,u\) formula above. For \(B>0\), \(R\) actually early has the just-proved bank (the same count covers \(t=0\) via \(E_0\)). Restore any one extra actual late \(R\) gap \(r\ge1\). With \(R\) deleted, the number of its true fine slots in this gap is \(1+[r=k]+[r=i]+[r=\ell]\), from actual \(v,b,S\) gaps \(k,i,\ell\). As \(u\) is strong-early, no relation of \(R\) to these three labels invalidates the split. The early-\(v\) contribution to this extension is
+\[
+ E_r=14+11s-\sum_{i=1}^{B}(s-i+1)+11[r\le s]
+      -[r\le B](s-r+1)-[r\le s]\min(B,r).
+\]
+It is at least \(24+(10-B)s\) when \(r\le s\), and at least \(14+(11-B)s\) otherwise. For late \(v\) in gap \(k>B\) every word gives \(1\). For \(k\le B\), denote by
+\[
+ L_k=3(s+2)+\sum_{i=1}^B f_i(k),\qquad
+ f_i(k)=
+ \begin{cases}
+ s-i+2,& i<k,\\
+ -(s-k),& i=k,\\
+ -2(s-i+1),& i>k .
+ \end{cases}
+\]
+the no-\(R\) signed total. This is nondecreasing in \(k\); its first three entries when present are
+\[
+ (4-2B)s+B(B-1)+7,\quad
+ (7-2B)s+B(B-1)+7,\quad
+ (10-2B)s+B(B-1)+4 .
+\]
+With \(I=[r=k]\), adding \(R\) at this actual gap gives
+\[
+ \begin{split}
+ &(1+I)L_k+3(1+I)[r\le s]+[r\le B]f_r(k)\\
+ &\quad+[r\le s]\big((1+I)\min(B,r,k-1)-[k<r,\ k\le B]
+                         -2(\min(B,r)-k)_+\big).
+ \end{split}
+\]
+The last bracket is just the \(S\)-same-gap term: \(b\) before \(v\) contributes its positive true positions, \(b\) in \(v\)'s gap with \(k<r\) has two orders of net \(-1\), and \(b\) later than \(v\) contributes \(-2\) per possible gap. For \(k\ge3\) use \(L_3\ge22,\ f_r(k)\ge-8\), and a last bracket at least \(-5\). For \(k=2\) the cases \(r=1,2,3,\ldots,B,>B\) are bounded by \(L_2+s+5,\ 2L_2+10-s,\ L_2-2s+5,\ L_2-3\), giving floor \(-3\). For \(k=1\) the four cases \(r=1,\,2\le r\le B,\,B<r\le s,\,r>s\) have floors \(-30,-27,-21,-15\). Thus any negative part for \(r\le s\) needs \(s\ge2\) and costs at most 33, below the early bank of at least 34. For \(r>s\) any debt needs \(s\ge3\), costs at most 30 and is below the early bank of at least 32. Each extra genuine \(R\) gap therefore has strictly positive increment in the very same \(E\), regardless of how late \(v\) or \(R\) can go.
+
+**Remove the strong-early \(a,u\) assumption altogether.** In fixed \(E\), first truncate \(h_a\) to 0, then truncate \(h_u\) to 0, retaining deadline monotonicity; these are restrictions of the same true words, not a change of poset. The preceding result proves strict positivity at this base. Restore \(u\)'s allowable late gaps and then \(a\)'s. For each newly allowed gap, fix the actual \(a,u,R,S,E\) subword after deleting \(b,v\). Every contributing frame has \(u\) in a genuine positive bare gap \(k\ge1\) (including when it was \(a\)'s position that was just restored, because \(a<u\)). Let \(L\) count the real fine slots before \(a\) and \(M\) between \(a,u\); then \(L,M\ge1,\ L+M\ge3,\ LM\ge2\) since a true exterior name precedes \(u\). If either \(b\) or \(v\) has no valid slot after \(u\), every word in the frame contributes at least one. Otherwise the before-\(u\) slots number \(L+M\) for \(b\) and exactly \(M\) for \(v\). The after-\(u\) slots are two prefixes of lengths \(p,n\) on the same true fine axis. For \(b\) there are at most \(B-k+1\) bare gaps, \(R\) can split at most one further, and the true edge \(b<S\) truncates at \(S\); thus \(p\le6\).
+
+The before/before group has net \(4LM+\tfrac52 M(M+1)\); the two mixed groups contribute \(Mp+(L+M)n\). Their sum is at least \(13+p+3n\). The after/after count is \(pn+\min(p,n)\); the \(b<v\) hit count is \(p(n+1)-p(p+1)/2\) for \(p\le n\), and \(n(n+1)/2\) for \(p>n\). (The two named same-hole orders are why both the minimum and the triangular count are present.) The after/after net is therefore
+\[
+ p(n+1)-\tfrac32p(p+1)\quad(p\le n),\qquad
+ \tfrac32n(n+1)-2n(p+1)\quad(p>n).
+\]
+Add the earlier bank. If \(p\le n\), minimize at \(n=p\) and use \(1\le p\le6\) to get \(13+4p-p(p+1)/2\ge16\). If \(p>n\), minimize at \(p=6\) and use \(1\le n\le5\) to get \(19+(3n^2-19n)/2\ge4\). In the no-after-slot cases the legal earliest \(b\) position and the true position immediately following \(a\) for \(v\) ensure the frame has a restoration (\(a<v\) gives \(h_a\le h_v\)). All increments are strictly positive on nonempty frames. This proves **\(J_E>0\) for every fixed true complete \(E\) with \(0\le B\le5,\ B\le s\le7\)** in the true lower ideal \(H\), without any other degree or width bound.
+
+**Boundary control for the proof, not an original-key counterexample.** \(H+(0,85,221,477,989,2013,4095,4095,4095,4095,4095)\) is true W5 with only \(b\) exceeding degree 9, at \(\nu(b)=10\). In the true frame with \(b,v\) deleted and retained word
+\(\mathtt{[6,0,2,4,7,8,9,10,11,5,12,13,14,15,16]}\)
+the fine slots are \((L,M,p,n)=(2,1,7,3)\), giving \((Z,N_{13},N_{32})=(44,18,11)\), hence \(-1\). The full original law instead has \((138240,74880,34560)\), hence \(+51840\). True first support 0 also preempts the canonical head. This refutes dropping the local \(B\le5\) bound from the frame-payment argument, not the full-law sign or the original native item. The arbitrary-\(R\) extension, the two true-gap descents and this control were independently signed. No grade follows without a separate original-item source and explicit formal acceptance.
+
+
+#### A separate two-roof difference with an early-\(S\) bound
+
+Let the original head be a true ideal and let physical \(L,T\) be maximal in it with the same complete strict predecessor set. Let \(S\) be a different true head name. The auxiliary original price \(B\) is invariant under swapping the two roof positions; no equality of exterior successor sets is assumed. For the same complete actual exterior word \(E\) put
+\[
+ J_L=B+p\delta(LS)+q\delta(TL),\qquad
+ J_T=B+p\delta(TS)+q\delta(LT),\qquad p,q\ge0,\quad h_L\le h_T.
+\]
+Words with both roofs in the common window, including named orders on its last shared gap, may swap their two positions with an exact inverse. This sends one price to the other on the common part, so the signed difference there cancels. On the remaining words \(T\) is beyond \(L\)'s true allowed window, hence \(L<T\); one raw difference is \(3(q-p[L<S<T])\). If \(W\) counts all those overflow words and \(M\) counts the ones with \(L<S<T\), then
+\[
+ J_T(E)-J_L(E)=3(qW-pM).
+\]
+
+If \(h_S\le h_L\), the following stronger ratio holds when \(W>0\):
+\[
+ \frac{M}{W}\le\frac{\nu(L)-1}{\nu(L)} .
+\]
+For a fixed real word with \(L\) deleted and \(T\) beyond its window, whenever there is a legal \(L<S\) insertion, the slot just after actual \(S\) is also legal: \(D(L)\) has occurred, \(S\) is no later than the true \(L\)-cutoff, and the real same-gap order is retained. At most \(\nu(L)-1\) slots lie before \(S\): the stretch after release and through \(S\) uses real labels incomparable with \(L\), and \(T\), also incomparable with \(L\), is later and is not among those labels. Sum these disjoint insertion groups; those with no \(L<S\) hit create no debt. If \(W=0\) the difference is zero. Thus \(q\ge p(\nu(L)-1)/\nu(L)\) suffices, and \(q\ge 8p/9\) is a uniform D9 sufficient guard, not a necessary one.
+
+**True W5 controls with the same real exterior word.** Take the four-label ideal \((L,T,g,S)=(0,0,0,4)\) and \(B=0\). For the absolute-mask tail \((13,31,31,31,31,31)\), W5 \(\Delta4\), \(h_L,h_T,h_S=(0,1,0)\) and \(\nu(L)=3\). The raw tuple
+\[
+ (Z,N_{LS},N_{TL},N_{TS},N_{LT},W,M)=(15,10,6,8,9,3,2)
+\]
+attains the early-\(S\) bound \(M/W=2/3\). For \(p=q=1\), the prices increase \(18\to21\); for \(p=3,q=2\) they are equal at 51; for \(p=2,q=1\) they decrease \(33\to30\). Hence early \(S\) alone does not give monotonicity for arbitrary nonnegative weights. If early \(S\) is removed, the same head with tail \((5,29,61,127,127,127,127,127)\) is W5 \(\Delta6\), \(h_L,h_T,h_S=(0,3,1)\), \(\nu(L)=3\), and the raw tuple is \((35,28,9,16,26,17,12)\). Although \(p=10,q=7\) satisfies the \(2/3\) coefficient guard, the original prices decrease \(434\to431\). Thus the true \(S\)-cutoff qualification cannot be omitted.
+
+Source: independent audit of the same-word roof-window comparison and its separate real controls. The agreement of equal weights on particular native references does not imply the complete native W5 domain satisfies the hypotheses. Neither this comparison nor the 11/r7 notes changes any W4/W5 grade, proof-union count or residual roster.
