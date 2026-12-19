@@ -2963,3 +2963,27 @@ Returning all complete exteriors with their original counts proves
  \max\{\Pr(v\prec u),\Pr(c\prec v)\}\ \ge\ 119/330 .
 \]
 Indeed \(A/Z=3(2\Pr(v\prec u)+\Pr(c\prec v)-1)\). If both directions are **separately known** to be at most \(1/2\) in the original whole law, then some pair is in the strong interval \([119/330,211/330]\). The fact that a direction is a legal inverse of a frozen reference order does not supply this latter probability hypothesis. For a true boundary append \((23,55,119,247,503,1015,15)\), with the final D15 point incomparable to the six preceding actual chain points. This is D9; complete \(K_c\) uses an actual sixth D15. The full counts \((274,74,189;189)\) show the two nominated directions are respectively below \(1/3\) and above \(2/3\), despite positive \(A\). This limits the candidate selection from a positive combination, not the existence of a balanced pair. No grade or original reference is changed.
+
+### Sharper affine supporting line for the same five-head restoration
+
+Use the same **true** five-head ideal, with physical masks \((0,0,1,1,2)\) in names \(a,b,u,v,c\), and every exterior point above \(a\). For a genuine nonempty fixed exterior word, its actual first point that misses \(c\) must wait for both \(u,v\). This is the stated R13/R15 consequence of complete \(K_c\) and its actual sixth mask at least 13. Only \(\Delta(c),\Delta(v)\le9\) of the degree assumptions are used: each has three true incomparable head names, so each allows at most six late holes. No width assumption enters. Let \(Z\) be the exact fixed-word number of restorations and put \(X=N_{vu}/Z,\ Y=N_{cv}/Z\) for the two actual reverse directions. Then the sharp **fixed-word** affine inequality is
+\[
+ \frac{247}{110}X+Y\ \ge\ \frac{53}{44}.
+\]
+
+If the actual first exterior misses \(c\), \(u,v\) are both early and swapping them in those true words gives \(X=1/2\). As in the preceding same-word computation, \(N_{cv}=9,\ Z\le110\), so \(Y\ge9/110\), giving the first endpoint. If the first point waits for \(c\), then \(a,b,c\) are early. Write \(i=h_u,\ j=h_v\le6\). The same short early/late matrices give
+\[
+ Z=20+6i+6j+3(ij+\min(i,j))\le56+27i,\qquad
+ Z-N_{cv}=11+3i,\qquad N_{vu}\ge10+6i.
+\]
+For the middle identity, if \(v\) is late the \(c\prec v\) hit is forced, and the all-early class and \(u\)-only late class respectively contribute 11 and \(3i\) misses. For the last bound, the latter class gives six hits per actual \(u\) hole, while all other possible extra classes are nonnegative counts. Therefore
+\[
+ Z\left(\tfrac{247}{110}X+Y-\tfrac{53}{44}\right)
+ \ge \tfrac{247}{110}(10+6i)-(11+3i)-\tfrac9{44}(56+27i)
+ =\tfrac{1089}{220}i\ge0 .
+\]
+Equality in this branch requires \(i=0,j=6\); in the first branch it requires \(h_b=h_c=6\). The empty exterior is strict.
+
+**Two genuine fixed-word sharp calibrations.** Adding tail `(13,45,109,237,493,1005,2047,2047,2047,2047)` to the five-head ideal gives \((Z,N_{vu},N_{cv})=(110,55,9)\) for each actual exterior word. Adding instead `(13,23,87,215,471,983,2007,4095,4095,4095,4095)` gives \((56,10,45)\) on the true exterior order with zero-based physical labels `(6,7,8,9,10,11,5,12,13,14,15)`. Both are W4 D9 with actual full canonical sixth mask 13; equal-mask final points are distinct. The second *whole-law* count is \((6624,1800,4536)\), not the second fixed-word equality.
+
+Weighted summation with the real \(Z_E\) shows that in the original whole law at least one of the two inverse directions has probability \(\ge265/714=1/3+9/238\). **Only with both actual whole-law weak majorities \(u\prec v\) and \(v\prec c\) known independently** does this select an unordered comparison in the symmetric band \([265/714,449/714]\): both inverse probabilities then are at most \(1/2\). The frozen reference does not supply these majority guards, as the preceding high/low countercontrol already shows. The two fixed-word calibrations prove sharpness of the line, not sharpness of the whole-law maximum or existence of an optimal whole-law mixture. No replacement of the earlier native 2:1 argument or catalogue grade is asserted.
