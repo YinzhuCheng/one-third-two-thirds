@@ -97,3 +97,42 @@ Deleting the first \(\beta\) or the first \(\gamma\) is exact because no \(C\) l
 **Genuine examples and the fixed-exterior warning.** In physical zero-based labels use \(H=(0,0,1,1,3,3,7,23)\) and absolute masks 15,447 for the two labels in \(Q\). Take two incomparable points \(\beta,\gamma\) of mask 255. For the fixed coordinate \(5\prec7\), independently counted \((Z,N)\) on \(S,S+\beta,S+B\) are respectively \((1603,1126),(3344,2348),(10988,7720)\), all with true width four and maximum incomparable degree six. Their probabilities are all above \(2/3\), the smallest being \(587/836\); this warns against promising that some induced projection balances this prescribed pair. Add a single deep point of mask 1023 (above \(S\) but neither \(\beta\) nor \(\gamma\)); in the order \(\varnothing,\{\beta\},\{\gamma\},B\), one obtains \(L=(6,2,2,1)\), \(K=(2,1,1,1)\), and complete \((Z,N)=(20882,14668)\).
 
 If one conditions on a **fixed true complete exterior order** \(E\), the first \(C\) also fixes the exact earlier exterior order in \(Q\cup U\). The prefix law is then conditioned accordingly, not the unrestricted \(p_U\) above. In the example without the deep point, true exterior orders \((8,10,9,11)\) and \((10,11,8,9)\) give \((1332,932)\) and \((409,290)\). Their respective ratios lie below and above all three unrestricted prefix ratios. This theorem concerns original-law reduction to true induced prefixes; it creates no native catalogue receipt.
+
+### R12 TAIL: sharp first-\(C\) probabilities for two, three, and four symmetric border points
+
+Use the exact R11 example on \(S=(0,0,1,1,3,3,7,23,15,447)\) in physical zero-based names 0 through 9. Here \(H\) is the first eight head labels, and the two extra names \(8,9\) form a chain. Let \(B\) consist of \(k\in\{2,3,4\}\) mutually incomparable points, each truly above exactly \(H\) among \(S\) and incomparable with both 8 and 9. Let \(C\) be above all of \(S\), with no point of \(C\) below any point of \(B\). In the full original law of a D9 poset in this family, the one fixed orientation \(5\prec7\) has the sharp intervals
+\[
+\begin{array}{c|c}
+k & \text{sharp interval for }\Pr(5\prec7)\\ \hline
+2 &[5452/7763,\ 1930/2747]\\
+3 &[24898/35447,\ 5662/8053]\\
+4 &[11098/15797,\ 7754/11021].
+\end{array}
+\]
+No width bound on an arbitrary \(C\) is required. In particular these are not balance intervals: the values are above \(2/3\). The width-four and width-five realizations below show sharpness in those respective classes, not a catalogue grade.
+
+**The exact per-\(C\)-order count.** Fix only the actual relative order \(\pi\) on \(C\), not a complete exterior word of the head. For a named \(b\in B\), let \(h_b\) count the \(C\) names before its first true successor (or the whole \(C\) order if no successor occurs). The D9 budget gives \(0\le h_b\le8-k\): there are already \(k-1\) other incomparable border points and the two incomparable labels 8 and 9. Sort these \(k\) cutoff values for the formula, retaining their labelled order of insertion (ties may use any fixed order). By the first-\(C\) split, let \(U\subseteq B\) be the early border points. The prefix law on \(S\cup U\) has the same exact tuple \(V_t=(Z,N_{57})\) for all \(U\) of size \(t\); a genuine ideal count gives
+\[
+ (V_0,V_1,V_2,V_3,V_4)
+ =((1603,1126),(3344,2348),(10988,7720),(48318,33972),(264504,186096)).
+\]
+For the late complement \(L\), insert its labels in the prescribed nondecreasing cutoff order into **positive** \(C\) holes. Its \(j\)-th label has \(h_{L_j}+j-1\) fine slots: each of the \(j-1\) earlier insertions splits a permitted slot, since its own deadline was no larger. Reverse deletion gives the inverse, including all true same-hole orders. Consequently the exact multiplicities and conditional counts are
+\[
+ K_t(\pi)=\sum_{|L|=k-t}\prod_{j=1}^{k-t}(h_{L_j}+j-1),\qquad
+ (Z,N)(\pi)=\sum_{t=0}^k K_t(\pi)V_t,\qquad K_k=1.
+\]
+When \(C\) is empty the all-zero tuple gives the same formula. Full original counts add these integers over all true \(\pi\), not equal averages of their ratios. The ratios of the \(V_t\)'s in each relevant list have a unique maximum at \(V_k\), and \(K_{k-1}=\sum h_b\); this proves the upper endpoint, with equality exactly when every actual \(\pi\) has all-zero cutoffs.
+
+**Lower endpoint by multiaffine interpolation.** Let \(m=8-k\). The formulas for \(K_t\) on the sorted chamber define multiaffine polynomials on the whole artificial cube \([0,m]^k\): keep the chosen coordinate indices in every product. **Do not sort again at an off-chamber corner.** Such a corner is an evaluation of this fixed polynomial, not a cutoff model. Any cube value is a convex combination of its \(2^k\) corner values by repeated affine interpolation; then restrict to the sorted legal tuples. The three scaled integer lower-price polynomials and their lexicographically ordered corner values (coordinate levels \(0,m\)) are:
+- \(k=2\): \((7763N-5452Z)/2=791K_0-1982K_1+11892K_2\). Values: \(11892,0,4746,21330\).
+- \(k=3\): \((35447N-24898Z)/4=457K_0-7339K_1+17904K_2+295980K_3\). Values: \(295980,385500,348805,254850,316680,234150,208880,0\).
+- \(k=4\): \((15797N-11098Z)/4=-668K_0-5089K_1+2004K_2+105630K_3+1073280K_4\). Values: \(1073280,1495800,1503816,1958400,1471120,1844280,1770872,1850400,1381680,1652040,1567944,1501920,1421760,1231560,1023288,0\).
+
+All corner values are nonnegative and each list has just one zero. Therefore the lower equality tuple is respectively \((0,6)\), \((5,5,5)\), and \((4,4,4,4)\); for the full law equality requires that tuple on every actual \(C\) order. Only 4 / 8 / 16 explicit arithmetic values carry the paper step, not a scan of 28 / 56 / 70 cutoff profiles. In particular the three-coordinate proof reduces the 56 sorted profiles to eight evaluations of the fixed polynomial, including its artificial corners.
+
+**True attainable endpoints.** For any permitted named deadline tuple take a true \(C\) chain of length \(\max h_b\), above \(S\), making its \(i\)-th point wait also for \(b\) exactly when \(i>h_b\). This relation is closed along the chain and realizes those deadlines. \(S\)'s degrees are unchanged on adding \(C\); each border point respects the stated D9 budget, and each chain point misses at most \(k\) true border labels. A chain point is above \(S\), hence an antichain involving it has at most \(k+1\) labels. The base \(S\cup B\) has width \(\max(4,k+1)\), so these actual models have width four for \(k=2,3\) and width five for \(k=4\); in fact \(B\) and label 8 already forbid W4 for \(k=4\) in any \(C\). The following complete absolute tail masks, appended after \(S\), furnish the lower equality models:
+- \(k=2\): \((255,255,2047,6143,14335,30719,63487,129023)\), \((Z,N)=(31052,21808)\).
+- \(k=3\): \((255,255,255,1023,9215,25599,58367,123903)\), \((850728,597552)\).
+- \(k=4\): \((255,255,255,255,1023,17407,50175,115711)\), \((5307792,3728928)\).
+
+These all have true maximum incomparable degree nine. For the upper equality models use no \(C\), i.e. \(k\) points of mask 255 alone after \(S\); their original tuples are \(V_k\), with maximum degrees 6, 7, 8 respectively. If exact width five is wanted for \(k=2,3\), put a true common five-element antichain above the entire model. It multiplies both original counts by \(5!\) without changing the comparison or violating D9. It does not enlarge the claimed family of original catalogue keys.
