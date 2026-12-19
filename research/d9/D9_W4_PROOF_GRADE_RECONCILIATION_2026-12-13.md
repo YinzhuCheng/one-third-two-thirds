@@ -4446,3 +4446,27 @@ Use the named head-ideal/exterior-gap recurrence above, plus the independent 381
 The first minimum is attained with a true 255 top (or the bare head), \((Z,N_{vu},N_{Rv},N_{GT})=(381,141,246,223)\), W4 D9. True single-support models 191,247,119 give the other three minima, respectively. No strict minority condition is invoked. The true 191 exterior has a fixed bottom subgroup scoring \(-8\) but the full word scores 1,091. This is **F**, not a paper route; neither neighboring keys nor W5 are changed.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **307**, unclassified **194**, accepted union **52,040 / 52,234 (99.62859%)**. Remaining **259** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **191 / 255**. W5 unchanged.
+
+### W4 phase-0 v-first cid807/r1+r2 (ord2310/2311): one normalized U→F key, both frozen prices
+
+One W4 U key with its exact two-alias group (v_first rank 101 in the preceding 191-key / 255-alias U family). Native 085 v_first packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[806].rows[0/1]`, flats 2309/2310. Physical and normalized masks `(0,0,1,1,7,7,23,39,87,87)`; tag `["v_first",[0,[0,1,2,3],[0,0,1,1,7,7,23,39,87,87],0]]`. Compact JSON+LF SHA-256: typed `e95b3f44af0d3fcd25288ac23cac00557a1edc25071703297d765d1ec97ad502`; complete raw group `a423a5e40cb2bb12f1d24a58270b4fa2fd2d45e074a63f58e728bae5a27a845d`; complete colex group `56bde6100b32f2b9cd859b4156d5cb2a7e6113105358d5612780bde0d47e1b82`.
+
+Keep physical zero-based names in the two exact price columns, \(B=\delta(4,3)+2\delta(5,4)\):
+| Raw row / ord | Whole reference and colex | Original price |
+|---|---|---|
+| r1 / 2310 | `0123456789` / `[[4,1],[6,2],[14,1],[18,2]]` | \(B+\delta(8,7)+2\delta(9,8)\) |
+| r2 / 2311 | `0123456798` / `[[4,1],[6,2],[17,1],[18,2]]` | \(B+\delta(9,7)+2\delta(8,9)\) |
+
+**Fixed original-domain certificate.** Freeze a complete actual exterior word and enforce true head edges and individual deadline caps `(0,6,7,1,6,4,6,4,5,5)`; the native first exterior waits for \(a\) and at least one of \(b,u,v\). In W4 its complete support meets both true four-antichains of masks 808 and 904. A first exterior missing \(v\) is in complete \(K_v\); support strictly below 87 could preempt the real ninth point after the actual first eight. Count the all-zero class once and preserve the actual tied 87 names. The usual head-ideal/exterior-position recursion counts every legal same-hole word and separately accumulates both frozen scores. The same table of named hats is not a license to replace one score by the other on a fixed exterior word.
+
+| Actual cap/first-support test | Named hats (both scores on these inputs) | r1 / r2 minimum |
+|---|---:|---:|
+| True W4 antichain and canonical first gates | 8,414 | 1,089 / 1,089 |
+| Canonical filter omitted, W4 first gate retained | 8,414 | 1,089 / 1,089 |
+| W4 first gate omitted, canonical retained | 8,764 | 1,089 / 1,089 |
+| Both first filters omitted, native fork and D9 still kept | 13,836 | 1,089 / 1,089 |
+| Original gates, only cap of physical 9 raised from 5 to 6 | 11,220 | −4,710 / **1,089** |
+
+In the last row r1 has exactly 44 negative and one zero, r2 none; interchanging the two physical caps exchanges the columns. This proof uses the original full-domain finite sign test, not paper, no inference about removal of historical calls, and no width-five grade. True W4 degree-nine chain tail `(511,1535,3583,7679,15871)` has \((h_8,h_9)=(0,5)\), \(Z=1930\); the two actual prices give 1,089 / 6,609. Renaming the full true successor configuration of the two distinct 87 roofs gives a separate r2 sharp model. True W4 chain tail `(9,1033,3103,7679,15871,32255)` keeps the actual head and gives one roof degree ten; on that very one exterior word the scores are \(-4710,110760\). Do not apply that out-of-D9 failure to the native key.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **308**, unclassified **193**, accepted union **52,041 / 52,234 (99.63051%)**. Remaining **257** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **190 / 253**. W5 unchanged.
