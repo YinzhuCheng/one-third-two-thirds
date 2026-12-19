@@ -4101,3 +4101,34 @@ The left two columns are the load-bearing structured finite proof; the narrower 
 Both models have a true balanced \(u,v\) pair; these are genuine failures of a fixed original score outside its actual entrance. No W5 source transfer is made.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **286**, unclassified **218**, accepted union **52,016 / 52,234 (99.58265%)**. Remaining **288** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **215 / 284**. W5 unchanged.
+
+## W4 v_first cid23: three further full groups, original prices without the two width guards
+
+**Exact reception.** From the [W4 218-key / 288-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a3269ea2748eba875545b0bcc579018846893e63/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L146), these are **three W4 U→F / six complete original aliases**, phase/mode \(0/0\), native \(\mathtt{v\_first}\), and not the earlier r1+r2 group. Same frozen 085 packet SHA-256 as above; `records[22].rows[2:8]`, flat offsets 146–151; physical \((a,b,u,v,c,R,S)=(0,0,1,1,3,5,5)\). The actual six score directions and grouping were freshly checked:
+
+| Original row | Word / frozen colex | Original price | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---|---:|
+| 147/r3 | `0123546` / `[[1,1],[8,1],[11,1]]` | δ(ub)+δ(cR)+δ(Sc) | `[0,1,2,3]` / `[0,0,1,1,5,3,5]` | 31 |
+| 149/r5 | `0123645` / `[[1,1],[8,1],[11,1]]` | δ(ub)+δ(Rc)+δ(cS) | `[0,1,2,3]` / `[0,0,1,1,5,3,5]` | 31 |
+| 148/r4 | `0123564` / `[[1,1],[11,1],[12,1]]` | δ(ub)+δ(cS)+δ(SR) | `[0,1,2,3]` / `[0,0,1,1,5,5,3]` | 32 |
+| 150/r6 | `0123654` / `[[1,1],[8,1],[12,1]]` | δ(ub)+δ(cR)+δ(RS) | `[0,1,2,3]` / `[0,0,1,1,5,5,3]` | 32 |
+| 151/r7 | `0124356` / `[[4,1],[5,2],[7,1],[12,1]]` | δ(cu)+2δ(vc)+δ(Rv)+δ(SR) | `[0,1,2,4]` / `[0,0,1,3,1,5,5]` | 149 |
+| 152/r8 | `0124365` / `[[4,1],[5,2],[10,1],[12,1]]` | δ(cu)+2δ(vc)+δ(Sv)+δ(RS) | `[0,1,2,4]` / `[0,0,1,3,1,5,5]` | 149 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 147/149: `48cf34f244bda12ef15ea93a29e384b1f8508a6a56f1ca8f0833f680de337b92` / `980906ff330527f668bb6083bfee9c6c4b544c26972cc41c9c45a2994a3c652a` / `30a49f767624ff85ed1114764f5cbdf41877fdb8b573759fe7db0d88be908158`.
+- 148/150: `540e1ad6aa621fc133a7b56a520510c16a8559fd7374995073f764741cb1c92b` / `88b1093c86fb2ee7f176bcea53662aee696e554ffddf0ec8e0fc43faeb6c15ca` / `57e875bbf28d89e38a98ff46e910b9673431c7d1394f568f7979d2ce3c2bdb75`.
+- 151/152: `96e1408b97617f3aa6247402dc4e57e4fd22eb7cac7884171f1723654bcd1f77` / `2c8291e2ffd596fc3d5de785d0613849fac7f4d0cf9d3b849d1b134ce520a37b` / `56f407161d8ff0a03721a25aba4eaa93b84db718f5c7271788564e75271716e2`.
+
+**True fork with no width input in the score test.** Retain the actual native fork (all exterior waits for \(a\) and for at least one of \(b,u,v\)). Thus the mask of genuine early names has bit \(a\) and, if \(v\) is late, mask at least 3. Also keep D9 true caps \((0,4,6,4,5,5,5)\) and monotonicity along all true edges. The two width guards that can be omitted are that the first exterior support meets each of \(\{b,v,R,S\}\) (A, mask 106) and \(\{v,c,R,S\}\) (B, mask 120). Meeting B implies meeting A, because waiting for \(c\) forces waiting for \(b\); the other members are shared. The proof uses the exact original gap/ideal recurrence above; the terminal whole-head state leaves only the one prescribed true external order, and all same-gap real name orders have their original multiplicities. All-zero represents the empty exterior only once.
+
+| Mutually exclusive first-gate slice | Distinct hats | Six original minima, columns as in receipt order |
+|---|---:|---|
+| \(h_v=0\) | 1820 | 156,156 / 213,213 / 286,286 |
+| Late \(v\), B (and hence A) | 1200 | 171,171 / 249,249 / 65,65 |
+| Late \(v\), A only (D3/D7) | 1600 | 447,447 / 690,690 / 587,587 |
+| Late \(v\), neither width guard, true fork retained (D5) | 1400 | 1152,1152 / 1167,1167 / 883,883 |
+
+All minima were reproduced independently. Dropping the two width guards enlarges the late envelope from 1,200 to **4,200** without reducing any column minimum; the native fork stays in force. This enlarges the mathematical domain, not the catalogue. For a true width-five calibration append one actual D5 point to the physical head above. Its true predecessors are exactly \(a,u\), and the two real D5 roofs and the external D5 are truly symmetric in this one poset only. The five-antichain is \(\{v,c,R,S,F\}\), maximum degree six, \(Z=810\), and the six scores are \(1260,1260 / 1167,1167 / 1431,1431\). It is not positive W5 source evidence. The whole sign still rests on the finite caps, not a paper theorem.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **289**, unclassified **215**, accepted union **52,019 / 52,234 (99.58839%)**. Remaining **282** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **212 / 278**. W5 unchanged.
