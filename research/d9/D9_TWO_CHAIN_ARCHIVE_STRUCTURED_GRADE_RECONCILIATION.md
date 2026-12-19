@@ -3627,3 +3627,61 @@ These are finite necessary profiles, not enumerated real posets or disjoint nati
 For each example and \(k=4\) or \(5\), add \(k\) actual mutually incomparable maxima above **every** original point. Append \(k\) copies of the mask \(2^n-1\) for the original \(n=22\) or \(24\) labels. This is an ordinal sum with an antichain: the new points are members of \(C\), the old incomparability degrees are unchanged, each new degree is \(k-1\), and the true width is exactly \(k\). Each original extension contributes \(k!\) extensions, so all four original probabilities and their failure of \(21/50\) are unchanged in real W4 and W5. This does not refute a global \(21/50\) balance bound or a different menu. With the actual chosen \(A/B\) bottom pair the original success proportions are \(426672/790866\) and \(1318128/2425396\), repairing these two examples only; there is no proof this added comparison universally suffices.
 
 Source: the R21 five-four strong-menu return, independent named-fiber/analytic bridge review, independent exact tables and true-model replay. The original returns are not attached, and no native proof grade or width count changes.
+
+#### R22 SIX-ZERO, three M-misses: folding the true tail and two sharp moments
+
+Retain the true \((6,0)\) five-head hypotheses and definitions of R21 above, now \(q=|M|=3\) (no width guard). \(A\) has six actual names, \(M\) misses \(u\), \(D\) waits for the full head, and \(A,M\) are cross-incomparable actual exterior ideals. Use the original leading counts \(i,k,h_A\) of \(M,A,A_0\) in each complete true exterior order \(E\), and \(B(E)=8k+h_A(2k-h_A+1)\). This proves a sharp bound on the R21 \(\Psi_3=B+24i-34\) **price**, not a new numerical lower bound on the balance probability.
+
+**Two sharp block inequalities.** Fix a true R21 block \((\alpha,\mu,G_{\rm pre},\tau)\), grouping the actual placements of early exceptional names before the first \(D_{\rm all}=D\setminus G\) name. For the mean over that block's actual exterior words,
+\[
+ U_1=60i+33k-85,\qquad U_2=165k^2-693k+178,\qquad
+ \mathbb E U_1\le0,\quad \mathbb E U_2\le0.
+\]
+These are not pointwise or detached-fiber bounds. Since \(B\le k^2+9k\),
+\[
+ \mathbb E\Psi_3\le
+ \mathbb E(k^2+9k)+24(17/12-11\mathbb E k/20)-34
+ =\mathbb E k^2-(21/5)\mathbb E k\le-178/165 .
+\]
+Actual blocks are weighted by their true word counts when taking the global mean of this *integer price*, not by unweighted comparisons of normalized head laws.
+
+**Earlier finite-tail certificate.** The first independent test of the two moments uses the R21 ordered-tail split with the \(A\)-cap envelope relaxed to 8. The leading leak length is set to six *only as an upper bound for \(B\) at fixed \(k\)*; do not also impose the cap constraint of a genuinely all-leaking \(A\). The two moment prices themselves do not depend on this length. For a structure with \(g=|G_{\rm pre}|=0,1,2\) and \(J_{\max}\) the largest \(A\)-predecessor rank of its early exceptional names (zero if none), enumerate the weak tail caps of length \(6-J_{\max}\) in \(3+g,\ldots,8\) (the number of vectors is \(\binom{6-J_{\max}+8-(3+g)}{6-J_{\max}}\)). Preserve each true named placement and both real same-hole orders when applicable. With \(g=0\) the true first \(M\)-run is 3; smaller artificial runs only decrease \(i\). The four template counts for zero/one/two chain/two incomparable early exceptional names are 462/1,848/4,620/6,132, total **13,062**. They dominate the earlier 93,156 \(q=3\) cap-parameter envelope, not a census of real posets.
+
+A separate older auxiliary proof for the two-early-name chain subdomain (27,720 profiles) used 280 column/slice classifications of the one price, then 26 residual boundary vectors (52 entries) and 10 guard vectors (17 component signs). It did not have just 26 checks. That older count of 280 auxiliary classifications is not the new 280 chain *structures* below. The two certificates below are alternatives; their check counts are not added.
+
+**Improved certificate: 715 structures, no tail-cap enumeration.** Set \(H_*=3+g,\ s=9-H_*\). For each early named exceptional point \(d\), let \(L_d,J_d\) be its last true predecessor ranks in \(\mu,\alpha\), with zero if none. Place it after \(p_d\) true \(M\)-names, \(L_d\le p_d\le3\), using both legal named orders at a tied gap for incomparable points, and impose actual chain order where applicable. If \(d\) has rank \(\ell_d\) among the inserted names, the low prefix caps are
+\[
+ c_j=\min_{d:J_d\ge j}(p_d+\ell_d-1)\quad(j\le J_{\max}).
+\]
+These are below \(H_*\); the actual common weak tail caps are between \(H_*\) and 8. Split each true weak six-tuple of \(\alpha\)-locations by the number \(u\) of final coordinates \(\ge H_*\). For each \(0\le u\le6-J_{\max}\), keep the prefix caps above and use \(H_*-1\) as the other \(6-u-J_{\max}\) low caps. Compute \(R_u\) by summing the chosen integer price \(U_1\) or \(U_2\) over these weak low prefixes and all actual named placements. Here \(k\) counts the zero coordinates and \(i=\min(x_1,m)\), with \(m=\min_d p_d\), or 3 when \(g=0\); if the low prefix is empty, \(i=m\). Repeated numerical placements are kept at their distinct true named multiplicities.
+
+Let \(W(u)\) be the number of weak high tuples of length \(u\) in the last \(u\) true tail caps, \(W(0)=1\); this factor does not depend on the named insertion placement. The actual signed total is \(\sum_u W(u)R_u\), and
+\[
+ 1\le \rho_u=W(u)/W(u-1)\le (u+s-1)/u .
+\]
+The lower bound prepends the smallest high label \(H_*\) in the preceding high cap. For the upper bound mark and delete any of the \(u\) tokens: the earlier ones move to weakly looser caps and the later ones keep their caps. For a shorter multiset with multiplicities \(m_j\), inserting \(j\) gives a unique long multiset and at most \(m_j+1\) choices of marked deletion. Summing gives at most \(u-1+s\) inverse marks, which proves the bound.
+
+Starting from the top \(R_u\), fold backwards using \(R_{u-1}+\rho_u U\) for the current bound \(U\) on the normalized remaining tail. Select the ratio 1 when \(U\le0\) and \((u+s-1)/u\) otherwise, thus retaining any negative tail rather than discarding it. With \(U=n/d\), exact reproduction uses the simultaneous update
+\[
+ (n,d)\leftarrow\bigl(udR_{u-1}+(u\text{ if }n\le0\text{ else }u+s-1)n,\ ud\bigr).
+\]
+At \(u=0\) the resulting bound applies to the full original signed block. This is a ratio result inside the same true tail, not an independent choice of a weight for every profile coefficient.
+
+For \(g=0\) there is one structure; for \(g=1\) use \(L\in[0,3],J\in[0,6]\), giving28. For \(g=2\) chain the ordered ranks \(L_1\le L_2,\ J_1\le J_2\) give \(10\cdot28=280\), with \(p_2\ge\max(p_1,L_2)\). For two incomparable names, \(L_1<L_2\) gives \(6\cdot49\) with independent \(J\)'s, and \(L_1=L_2\) gives \(4\cdot28\) after sorting the entire labels by \(J\); both true orders at tied positions are still retained. Total 406 incomparable structures. The 715 structures were independently replayed with these maxima of the **folded total**, not pointwise probabilities:
+
+| Structures | Count | \(U_1\) upper maximum | \(U_2\) upper maximum |
+|---|---:|---:|---:|
+| no early exceptional name | 1 | \(-1037/3\) | \(-28546/3\) |
+| one early exceptional name | 28 | \(-603\) | \(-7812\) |
+| two in a chain | 280 | 0 | 0 |
+| two incomparable | 406 | 0 | 0 |
+
+For each moment, the only zero in either two-name class has \(L_1=L_2=0,\ J_1=J_2=6\), with no remaining high tail in this computation. The improved certificate removes explicit enumeration of the ordered tail caps, not the finite signs of the 715 structures. A uniform paper-only sign proof is not claimed.
+
+**True sharpness, including full-law equality.** With the fixed five-head masks prefixed, the two absolute-mask tails
+\((13,45,109,237,493,1005,27,2075,6171,2047,18431)\) and
+\((13,45,109,237,493,1005,27,2075,6171,2047,2047)\) are both true W3 D9. They have two early exceptional names, respectively comparable and incomparable. The first has actual exterior \((n,\sum i,\sum B,\sum\Psi_3)=(165,55,4112,-178)\) (placements \(p=0,\ldots,3\), one multiplicity \(4-p\) per \(p\)); the second doubles these counts. The exact moments \((\mathbb E i,\mathbb E k,\mathbb E k^2)=(1/3,65/33,1187/165)\) take equality in both tests. Whole raw \((Z,N_X,N_W)=(7742,4036,1815)\) and twice these, respectively; the mean \(-178/165\) is attained.
+
+On the full law equality holds exactly when both exceptional \(D\)-points miss all \(M\), wait for all \(A\), and precede every \(D_{\rm all}\) point (which may be empty), and every \(A\) misses \(b\). To see necessity, each true block must tie both moment bounds and hence have the zero structure; an all-\(A\)-first order is real within each block and would make \(B<k^2+9k\) strict if any \(A\) waited for \(b\). All actual induced orders \(\alpha,\sigma\) can be witnessed with the \(A\)-names placed first (no exterior edge enters \(A\)); having both \(J=6\) in every \(\alpha\) places every maximal \(A\) below both exceptions. Likewise appearing before all \(D_{\rm all}\) in all \(\sigma\) is a true relation. Conversely these true relations force the zero structure and full \(A\)-leak equality regardless of allowed internal orders. These two examples are not a classification as unique graphs.
+
+Source: R22 long-six \(q=3\) return and separate signed tail-folding improvement. Neither the original attachment nor a new catalogue entry is added. The two native width ledgers are unchanged.
