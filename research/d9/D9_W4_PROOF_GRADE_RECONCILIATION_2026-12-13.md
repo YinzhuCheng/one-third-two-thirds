@@ -5287,3 +5287,11 @@ Fix each complete true exterior order, with native \(h_a=0,\min(h_b,h_u,h_v)=0\)
 True width-four exterior tails `(511)`, `(503)` and `(503,1015)` attain the three respective minima, of degrees \(7,8,9\). Their \((Z,N_{21},N_{43},N_{54},N_{65},N_{ba},N_{uv})\) are \((140,80,90,39,62,28,118)\), \((158,90,108,44,70,32,136)\), and \((176,100,126,49,78,36,154)\); these give genuine strict \(b\)-minority and \(u<v\) majority without assuming those in the finite sign. Accept one distinct W4 original key at **F**, and no W5 grade.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **377**, unclassified **120**, accepted union **52,114 / 52,234 (99.77026%)**. Remaining **159** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **120 / 159**. W5 unchanged.
+
+### W4 本轮原项正式接收： v_first cid332/r1（U→F）
+
+- 正源：上置 120 键／159 原别名检查点的现役 `v_first` 正榜第31，旧冻结正榜第70；085 `packet[0].records[331].rows[0]`，phase/mode 0/0，flat1236 / ord1237。物理头 `(0,0,1,1,3,7,7,55,247)`，规范头 `(0,0,1,1,7,3,7,55,247)`；唯一原别名 `012354678` 的原 colex `[[6,1],[7,3]]`，真实原价 \(\delta(5,3)+3\delta(4,5)\)。typed/raw/full compact JSON+LF SHA-256 `e3d6fe0bc1a361c244d49a73a5cccd4625d2206cf24f7b398d2499a715af47dc`／`c5d3e30bf183e9cacbd5063df75ac7359497369e7b4c91333e5e2e8a6220f2f1`／`c101917ef951256aae4ef887bb32ea73f4f9b35dbdef57ff3d464c1b00ed6b20`；完整一键一别名、后置排重。
+- 独审 F：固定每个实际全外词，按头真下理想与外游标恢复；只释放真实前驱已置且尚未过真截止的姓名，跨真外孔须已置所有到期头名，按计分右端入词时查实际左端累计原命中。原生私支 \(h_a=0,\min(h_b,h_u,h_v)=0\)、物理真边单调和余帽 `(0,6,6,2,5,6,5,7,8)` 给 46,254 必要盒，最小680；\(h_4=h_5,\ h_4<h_5,\ h_5=0<h_4,\ 0<h_5<h_4\) 分别 10,371/22,698/1,785/11,400，最低680/1700/1430/2841。两真首筛缩域 21,184 同最低，均非宽放判号所必需；宽放不指全抽象盒均实际可达。
+- 真校准：宽4、最大度7 的两个真外点绝对掩码111、511互不比。两完整实名外序的 \((Z,N_{53},N_{45},N_{ba})\) 分别 \((580,263,329,191)/(229,121,137,77)\)，原价1430/680；全律 \(N_{ba}/Z=268/809<1/3\)，第二固定外词的 \(77/229\) 并非严格少数，判号从未逐层假定该条件。−5仅同一真删底局部，不是完整 \(E\)。保 finite 承重，不转为 P，不借同价邻键或推 W5。
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **378**, unclassified **119**, accepted union **52,115 / 52,234 (99.77218%)**. Remaining **158** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **119 / 158**. W5 unchanged.
