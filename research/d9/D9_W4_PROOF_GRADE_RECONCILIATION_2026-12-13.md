@@ -3717,3 +3717,36 @@ Compact JSONL + LF typed key / raw complete group / colex complete group SHA-256
 Both v_first signs use the original bounded integer ideal count: at real exterior pointer \(k\), insert a true-ready head \(x\) iff \(h_x\ge k\), or pass the next exterior name iff every unplaced head has cutoff \(>k\). Record each original hit upon its second label, including distinct legal same-gap name orders. True zero cap support is the first support, with empty \(E\) sharing all zero. Independent real word/gap sums and the integer ideal count agree, without requiring any historical call statistic.
 
 **Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **264**, unclassified **252**; accepted proof union **51,982 / 52,234 (99.51756%)**. Remaining **333** aliases, \(\mathtt{two\_chain}\) **4 / 5**, \(\mathtt{v\_first}\) **248 / 328**. W5 unchanged.
+
+## W4 v_first: two exact cid17 keys and cid181 r1
+
+**Three U→F keys / five complete original aliases.** Each is frozen native 085 v_first phase/mode 0/0. They occur at positive ranks **26, 35, 46** of the [248-key / 328-alias v_first slice at 252 whole W4 U keys](https://github.com/YinzhuCheng/one-third-two-thirds/blob/36f4fad9ae23d2547f7b4b61617a2ec1a58e5ce5/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L118). Matching tagged keys and full original groups to formal P/F is negative. The existing v_first cid17 r1+r3 paper key has normalized tail \(3,3,5\); the two here use \(3,5,3\) and \(5,3,3\). Native two_chain cid17 has yet another family and exact shape. Cid181 r1 retains actual D23 where cid173 r1 has D21.
+
+| Exact native key | Frozen location (flat0) | Physical masks | Complete original references / physical colex |
+|---|---|---|---|
+| cid17 r2+r4, ord120/122 | `records[16]`, `rows[1/3]`, 119/121 | `(0,0,1,1,3,3,5)` | `0123465` / `[[3,1],[5,1],[11,1],[12,1]]`; `0123564` / `[[3,1],[7,1],[11,1],[12,1]]` |
+| cid17 r5+r6, ord123/124 | `records[16]`, `rows[4/5]`, 122/123 | `(0,0,1,1,3,3,5)` | `0123645` / `[[1,1],[8,1],[11,1]]`; `0123654` / `[[1,1],[8,1],[12,1]]` |
+| cid181 r1, ord761 | `records[180]`, `rows[0]`, 760 | `(0,0,1,1,5,5,23,39)` | `01234567` / `[[1,1],[8,1]]` |
+
+Compact JSON + LF tagged/raw/full-colex SHA-256:
+
+- ord120/122: `ec263d5d2724685b0482da6e524024e8e003f7191029fb0878183c2bb1bf1be5` / `d7e69f56bbf9657327edbb265d8fcd1b6714171dc77af496a52ef62388f26f48` / `17523166727ca4070041c1358107aa042e8378453648ba5239b6bdfb55172f39`.
+- ord123/124: `035da9059e6369f7d8c4cdadc09d2eebcfe1632dae56df57e5f7c0918f54c4c8` / `5e951aa8e227ad82e606e44268bbd0ede1c285ac6689f2db2b18ccdddff768e3` / `0a831bb81f1e86c5ad8afa1daa2eb8a8b53b234a4c21281ba452732dd5409818`.
+- ord761: `d388c71d9477c26fa1d8622a08fe9e019654151241697bf45eb28efccfc74185` / `9f43e99d1c3ad64aca9ff3659395392be6f7795abee895da43c78306035cf181` / `6908b8e823ccd9990211af3c9d941a138a0145c0f0510c5c77edb5c0f9ff5216`.
+
+**Cid17, real shared head with four named columns.** Physical \((a,b,u,v,c,R,S)=(0,0,1,1,3,3,5)\), actual first support hits both true four-antichains \(\{u,v,c,R\}\) and \(\{v,c,R,S\}\), so \(a\) is early. A true first missing \(v\) and of full support below 5 would preempt the actual seventh in complete \(K_v\). Use caps \((0,5,5,4,5,5,5)\) and each actual head arrow; from \(h_v=0\) through 4, counts **1,911 / 311 / 311 / 311 / 311 = 3,155**. Current score columns are:
+
+| Exact original | Original bank | Finite minima by \(h_v=0,1,2,3,4\) |
+|---|---|---|
+| ord120 | \(\delta(vu)+\delta(cv)+\delta(Sc)+\delta(RS)\) | 120, 202, 284, 366, 448 |
+| ord122 | \(\delta(vu)+\delta(Rv)+\delta(cS)+\delta(SR)\) | 120, 202, 284, 366, 448 |
+| ord123 | \(\delta(ub)+\delta(Rc)+\delta(cS)\) | 96, 81, 75, 66, 51 |
+| ord124 | \(\delta(ub)+\delta(cR)+\delta(RS)\) | 96, 81, 75, 66, 51 |
+
+The actual exterior chains \((95,223,479,991,2015)\) and \((111,239,495,1007,2031)\) give true W4 D9 examples attaining 120 for ord120 and ord122 respectively, each with \(Z=390\). The 51 for ord124 is only a covered-domain lower bound; the unique minimizing cap does not retain its actual canonical naming. A real positive \(h_v>0\) model was checked at 66, not asserted sharp. No symmetry of external relations is required or presumed.
+
+**Cid181 (ord761).** Real \((a,b,u,v,R,S,G,T)=(0,0,1,1,5,5,23,39)\), original \(\delta(ub)+\delta(SR)\). The true first hits \(\{b,v,R,S\}\), and either waits for \(v\) and hence \(a\) or has full support at least 39 by the actual complete \(K_v\) comparison at the true eighth. In the latter gate a first missing \(a\) has support at most 2, hence is excluded. Caps \((0,4,7,3,5,5,6,6)\), actual arrow monotonicity, including \(h_b\le h_G\) from true D23. The deliberately broader sufficient envelope retains the bare support 39: the waits-\(v\) (including all-zero), misses-\(v\) with exactly 39, and other misses-\(v\) bins count **5,768 / 360 / 525 = 6,653**, minima **241 / 1,076 / 275**. Thus positivity does not depend on exclusion of the bare 39 by an additional canonical tie test; the **6,293** refined count is not a second kernel obligation. True D255 common top gives actual W4 degree six, \((Z,N_{ub},N_{SR})=(190,112,95)\), score **241**. Actual added D29 makes \(h_R,h_S=0,1\), \((543,333,232)\), score 609.
+
+**Reproduction.** Independently sum head-word/gap weights or count the true placed-head ideal and cursor along each fixed \(E\). A ready named head can be placed at \(k\le h_x\); pass an exterior letter only if every unplaced cap is \(>k\). Inserting the second comparison endpoint counts the original hit, with true same-gap name orders separate. Empty \(E\) shares the all-zero input. Both routes retain finite signs and are graded F only.
+
+**Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **267**, unclassified **249**; accepted proof union **51,985 / 52,234 (99.52330%)**. Remaining **328** aliases, \(\mathtt{two\_chain}\) **4 / 5**, \(\mathtt{v\_first}\) **245 / 323**. W5 unchanged.
