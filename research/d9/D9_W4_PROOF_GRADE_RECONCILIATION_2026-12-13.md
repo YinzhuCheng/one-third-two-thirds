@@ -4132,3 +4132,26 @@ Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
 All minima were reproduced independently. Dropping the two width guards enlarges the late envelope from 1,200 to **4,200** without reducing any column minimum; the native fork stays in force. This enlarges the mathematical domain, not the catalogue. For a true width-five calibration append one actual D5 point to the physical head above. Its true predecessors are exactly \(a,u\), and the two real D5 roofs and the external D5 are truly symmetric in this one poset only. The five-antichain is \(\{v,c,R,S,F\}\), maximum degree six, \(Z=810\), and the six scores are \(1260,1260 / 1167,1167 / 1431,1431\). It is not positive W5 source evidence. The whole sign still rests on the finite caps, not a paper theorem.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **289**, unclassified **215**, accepted union **52,019 / 52,234 (99.58839%)**. Remaining **282** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **212 / 278**. W5 unchanged.
+
+## W4 v_first cid987/r1: true exhausted v and original two-term finite sign
+
+**Exact reception.** From the [W4 215-key / 282-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5e6583f815819236055c1afb4df5ccc399ae71d4/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L148), admit one **W4 U→F singleton** at pre-admission \(\mathtt{v\_first}\) family rank 108. Native phase/mode \(0/0\), same frozen 085 packet SHA-256 as above; `records[986].rows[0]`, zero-based flat 2724, ord2725. Physical and normalized head are \((0,0,1,1,7,7,23,23,39,119,295)\), fixed positions \((0,1,2,3)\), original word the identity order of labels 0 through 10. Its complete original colex `[[11,1],[15,1]]\) decodes to \(\delta(7,6)+\delta(8,7)\) on physical names. Compact JSON+LF typed / raw group / complete colex group SHA-256: `f26c2263517af727ae102b79fbaff9456b4c1967268a3201cca1d97096c9c93d` / `1dc0d7c75363f7f3722bda47e2b8cada760bff262ccf54f0875c2faa24696322` / `9044e68a701f7c84af564d31fdcc6471fe07669eb4c431f2211a6d8d41ed7a76`. No neighboring alias was inferred.
+
+**True domain and finite proof.** Physical \(v=3\) has nine actual head incomparables already. The head is an ideal, so every exterior point in D9 is truly above \(v\) and the actual complete \(K_v\) is exactly the exposed head. Hence \(h_v=h_a=0\); all five real head four-antichains include \(v\), so each first exterior point hits them automatically. The physical caps are \((0,6,7,0,5,5,4,3,4,5,4)\), with \(h_i\le h_j\) for every actual edge. The zero coordinates encode the first support; the all-zero vector includes empty \(E\) once. In the preceding head-ideal/real-gap recurrence use the actual predecessor sets (point 9 really waits for 6 but not 7, and point 10 waits for 8), align each true exterior, and score its original two directions. Hits and original words are counted as integers; same-gap named orders are retained. Independent replay:
+
+| Among 6,7,8, the first exterior waits for | Hats | Min. original \(J\) |
+|---|---:|---:|
+| none | 7,961 | 11484 |
+| 6 | 435 | 2690 |
+| 7 | 399 | 6852 |
+| 6,7 | 145 | 2061 |
+| 8 | 535 | 6352 |
+| 6,8 | 90 | 3191 |
+| 7,8 | 70 | 4918 |
+| 6,7,8 | 30 | 2697 |
+
+There are **9,665** distinct hats, with minimum **2061**. The whole native key still uses this structured finite proof, with no local strict-minority hypothesis.
+
+**True late-chain paper subdomain only.** In an exterior chain whose first \(h\) points wait for every head except 8 and 10 and whose next point is a true common top, only 8 and 10 have positive late cutoffs, both \(h\). The all-head early score is 2697. The true 10-head word count with 10 deleted gives \((Z,N_{76},N_{87})=(1040,364,468)\), score 416, each time only 10 is put in one later hole. If 8 is late in its \(j\)-th hole, \(1\le j\le h\), then 7 is already early, so \(N_{87}\) vanishes. Delete 8,10: the actual nine-head count gives \(Z=253,N_{76}=92\); the score is \(-230\) per restoration of 10. There are \(h-j+1\) such placements of 10 (including the order 8 then 10 in that same hole). Thus \(J=2697+416h-230\sum_{j=1}^h(h-j+1)=2697+301h-115h^2\). For \(h=4\) the true complete tail \((767,2815,6911,15103,32767)\) gives width four, degree nine, original \((Z,N_{76},N_{87},N_{ba})=(9561,3362,3699,2941)\), and \(J=2061\); the late-8 block costs 2300 and the same exterior word's other block supplies 4361. At \(h=7\) the same family gives \(-831\) with degree twelve, outside D9. This chain calculation explains a genuine boundary but does not replace the 9,665-hat proof.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **290**, unclassified **214**, accepted union **52,020 / 52,234 (99.59031%)**. Remaining **281** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **211 / 277**. W5 unchanged.
