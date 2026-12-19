@@ -3015,3 +3015,47 @@ In the \(A\)-first direction the true initial run has length \(k=\min(r-1,1+\#\{
 A group with neither direction long has only positive terms. Every group has nonnegative total \(L\); \(C\)-first words have positive \(L\) directly. Summing by \(Z=\sum_E Z_E,\ N_X=\sum_E N_{X,E},\ N_Y=\sum_E N_{Y,E}\) gives the claimed whole-law line at the stated constant weight.
 
 **Two true models certify best constant weight.** Append the complete absolute masks \((13,45,109,237,493,1005,2047,4095,23)\) or \((23,55,119,247,503,1015,2047,4095,15)\) to \(H\). The former has an \(A\) six-chain followed by two \(C\) points and a single \(B\) incomparable with that chain; the latter reverses the roles of \(A,B\). The exact full-law tuples are \((646,320,87)\) and \((386,94,279)\), respectively, each giving \(L=0\). Both models have true width three and maximum incomparable degree nine; appending four or five pairwise incomparable common top points gives exact width four or five without changing either probability. At any candidate fixed convex weight \(\lambda\), the two values are \((87+233\lambda)/646\) and \((279-185\lambda)/386\). They cross precisely at \((\theta,c_*)\) and have opposite strict slopes, so no other constant convex weight can guarantee as large a lower bound on this mixed domain. The second model violates \(Y\le1/2\), precluding a guarded sharpness inference. This is a paper mechanism with no native catalogue implication.
+
+### R11 GUARDED-MARGIN: a strict whole-law two-fifths bound for mixed five-head exteriors
+
+Keep the preceding true lower ideal \(H=(a,b,u,v,c)\), with masks \((0,0,1,1,2)\), and the same actual exterior sets \(A=Q\setminus U(c)\), \(B=Q\setminus U(v)\), \(C=Q\setminus(A\cup B)\). Every exterior minimum waits for \(a\) and either \(c\) or both \(u,v\), so \(A\) and \(B\) are cross-incomparable lower ideals. Assume **both \(A,B\ne\varnothing\)** and full D9. In particular \(1\le |A|,|B|\le6\). Then, for \(X=\Pr(v\prec u)\), \(Y=\Pr(c\prec v)\) in the full original extension law,
+\[
+ \max(X,Y)>\frac25 .
+\]
+There is no width or majority guard in this maximum bound. If, separately, \(X,Y\le1/2\) under that whole law, one of the two fixed candidates has probability in \((2/5,1/2]\), hence its unordered pair is strictly inside the symmetric interval \((2/5,3/5)\). This is neither a pointwise-in-\(E\) majority hypothesis nor a claim in the empty-\(A\) or empty-\(B\) cases.
+
+**Original fiber prices.** Write \(Z,N_X,N_Y\) on each actual complete exterior word. The earlier true restoration formulas apply: for \(A\)-first with initial run \(k\), \(N_X=Z/2\), \(N_Y=9\), \(Z\le(k+4)(k+5)\); for \(B\)- or \(C\)-first with \(i=h_u,\ j=h_v\), \(Z=20+6i+6j+3(ij+\min(i,j))\), \(N_X\ge10+6i\), \(N_Y=Z-11-3i\). A \(B\)-run has \(j\) equal to its length, and \(C\)-first gives \(j=0\). Exact integer prices are added across words; the comparisons below concern their unnormalized sums.
+
+**If \(|A|\le2\).** Use \(G_1=10N_X+5N_Y-6Z\). On \(A\)-first words \(G_1=45-Z\ge3\). On the other words,
+\[
+ G_1\ge25-6j+39i-3(ij+\min(i,j))\ge25-6j+18i.
+\]
+Only \(i=0,\ j=5,6\) can be negative, with debts at most \(5,11\). Remove the first \(A\) point from such a word to get a pair \((w,a_1)\) consisting of its residual word and the actual removed name. That point is a true exterior minimum. Insert it at ranks \(2,3,4\); each is legal, its first \(A\) name is the same, and the donor values are at least \(19,13,7\). These donors are disjoint between the residual pairs by the same deletion procedure. If \(w_6\in B\), there is at most one rank with \(j=5\) (rank six), and \(j=6\) has at most three ranks seven through nine. The rank bound uses actual incomparable earlier labels plus the missed head \(c\), which already consumes one of the nine. Thus total debt is at most \(5+3\cdot11\), and \(39\) units pay it with reserve at least one. If \(w_6\notin B\), only \(j=5\) can occur at ranks six through nine; even just the first two donors give reserve \(19+13-4\cdot5=12\). All untreated words are positive; if no debt occurs there is an actual \(A\)-first word. Summing yields \((2X+Y)/3>2/5\).
+
+**If \(|B|\le2\).** Use \(G_2=115N_X+40N_Y-62Z\). A word starting outside \(A\) now has \(j\le2\) and price at least \(270-132j+438i-66(ij+\min(i,j))\ge6\). On \(A\)-first words \(G_2=360-\tfrac92Z\); for \(k=1,2,3,4\) the lower bounds are \(225,171,108,36\), and \(k=5,6\) owe at most \(45,135\). Delete the first \(B\) point from a debt word, and use ranks \(2,3,4\) for the same actual deleted minimum. The original-price donor total is at least \(225+171+108=504\). With a sixth \(A\) point in the residual prefix, at most three rank-seven-or-later debts of size 135 and one rank-six debt of size 45 survive; otherwise at most four debts of size 45 survive. The missed head label is now \(v\), giving the same rank ceiling nine. The reserves are at least \(54,324\), with no overlap of donor fibers. If no debt occurs a genuine \(B\)-first word is positive. Thus \((23X+8Y)/31>2/5\).
+
+**If \(|A|,|B|\ge3\): several labels in one shuffle, not independent single-label mixtures.** Use \(G_3=7N_X+3N_Y-4Z\). The lower price for an initial \(A\)-run of length \(k\) is \(a_k=27-(k+4)(k+5)/2\). For \(B\)-first or \(C\)-first one has
+\[
+ G_3\ge 17-6j+27i-3(ij+\min(i,j))\ \ge\ 17-6j+6i .
+\]
+In particular one may lower-bound by \(b_j=17-6j\), **not** infer positivity whenever \(i\ge1\). Cut the exterior itself just before its actual first \(C\) point (or at its end if there is none). Fix its full residual suffix and its two named prefix orders on \(A\) and \(B\), of lengths \(p,q\). By cross-incomparability all their shuffles are true, and these groups partition the actual exterior orders. For \(p,q>0\) the group lower bound is the closed sum
+\[
+ F(p,q)=
+ \sum_{k=1}^{p}\binom{p+q-k-1}{q-1}a_k+
+ \sum_{j=1}^{q}\binom{p+q-j-1}{p-1}b_j .
+\]
+Indeed after an initial run and the first opposite name, interleave only the two remaining named lists. The edges of the table are \(F(p,0)=a_p,\ F(0,q)=b_q,\ F(0,0)=17\). For reproducibility its 49 elementary evaluations are:
+
+| \(p\backslash q\) |0|1|2|3|4|5|6|
+|---:|---:|---:|---:|---:|---:|---:|---:|
+|0|17|11|5|−1|−7|−13|−19|
+|1|12|23|28|27|20|7|−12|
+|2|6|29|57|84|104|111|99|
+|3|−1|28|85|169|273|384|483|
+|4|−9|19|104|273|546|930|1413|
+|5|−18|1|105|378|924|1854|3267|
+|6|−28|−27|78|456|1380|3234|6501|
+
+For a transition \((p,q)\to(p,q+1)\), move the first \(B\) name in the actual residual suffix to the end of the \(B\) prefix. It is legal: its exterior predecessors are all in that \(B\) prefix. From an image the moved name is known, and its true old rank in the suffix is determined by how many earlier suffix names were passed. Those names are all incomparable, none in \(B\); the \(p\) prior \(A\) names and the missed head \(v\) already use \(p+1\) places of its D9 budget. Since the original nonempty suffix must start in \(C\), the allowed number passed is at least one. Therefore there are at most \(8-p\) preimages, not \(9-p\). The symmetric \(A\) move has at most \(8-q\) preimages by the missed head \(c\).
+
+Use row chains of grid positions at \(p=3,4,5,6\) with \(q=0,\ldots,1/2/3/3\), respectively, and column chains at \(q=3,4,5,6\) with \(p=0,\ldots,1/2/2/3\), respectively. They are disjoint, avoid \((3,3)\), and are defined wherever their source grid position occurs because both sides have at least three labels. Starting at the negative end of each chain, propagate the worst unpaid amount by the indicated preimage multiplier, then add the next grid value. For instance row \(p=4\) leaves \(4(4(-9)+19)+104=36\). The four final row reserves are **23, 36, 216, 280**, and the four column reserves are **22, 72, 15, 481**. Every uncovered grid value is strictly positive (at least 5). The residual grouping is disjoint in actual words and uses no assumed simultaneous realization of abstract single-label orbits. Summing gives \((7X+3Y)/10>2/5\). Each of the three cases yields the claimed strict maximum. Only this proven mixed-domain comparison is asserted here: alternative interpolated bounds based on a single-point type are not needed, and no native grade changes.
