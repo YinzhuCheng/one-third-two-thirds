@@ -2665,3 +2665,25 @@ The actual chain tail \((119,247,503,1015)\) waits for \(D_0,y\), misses \(v\), 
 For the separate **geometric** orientation warning only, \(H'=(0,0,1,1,1,23)\) and true tail \((23,87,215,471,983,2015)\) give a real W4 D9 fixed word with \(q=5,t=6\) for the price \(\delta(y,v)\), \(v=3,y=5\). Its five sums \((-14,16,-30,-8,16)\) and \((S(q,t),S(t,q))=(20,15)\) give \(Z=538,N_{y<v}=168,J=-34\); averaging the directional coefficients incorrectly gives \(+26\). The equal-mask candidates here do not have the same exterior successors, so no assertion is made that this physical head is the complete globally lexicographic canonical prefix. This warning is not a counterexample to the positive calibration or to a native original-key obligation.
 
 Source: C2A true-support/moment return `01a28ee1-c5b4-7643-a18d-a72def136d24` and exact integer-domain return `01a28ee3-d7e6-71f0-95e4-0c23f9c8164c`; independently signed; true model counts checked separately. No old kernel or historical call is charged, and no W4/W5 grade or count moves.
+
+#### 46/r1+r2: paper for the true late entrance (not a grade change)
+
+In the same physical head \(H=(0,0,1,1,5,5,55)=(a,b,u,v,R,S,y)\), keep the two [frozen original prices](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ad01e8da78ad0429643b4dd2fd1a0f7d728fbaa4/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6474-L6482), \(J_1=4\delta_{21}+\delta_{43}+5\delta_{54}\) and \(J_2=4\delta_{21}+\delta_{53}+5\delta_{45}\). Fix a **complete actual exterior word** whose first point misses \(v\), with \(H\) the stated initial ideal in complete canonical \(K_v\). The two exact first supports are \(55\) (the last roof is absent and any stricter mask preempts it) and \(119\) (the first point waits for that roof). In either case all names except \(v,y\) are forced early; \(v\parallel y\).
+
+Use raw order \((Z,N_{21},N_{43},N_{54},N_{53},N_{45})\). The four distinct fixed moments, by actual late set, are
+\[
+\begin{array}{c|rrrrrr|c}
+ & Z&N_{21}&N_{43}&N_{54}&N_{53}&N_{45}&J_1=J_2\\\hline
+ \varnothing&58&36&28&29&28&29&371\\
+ v&10&6&10&5&10&5&77\\
+ y&48&30&18&24&18&24&294\\
+ v,y&10&6&10&5&10&5&77\quad\text{per named order}.
+\end{array}
+\]
+The last row holds separately for each of \(v<y\) and \(y<v\). It is an equality of these fixed moments, not a rule identifying the original prices on arbitrary early-entrance words. With \(q=h_v\ge1,t=h_y\), each admissible ordered pair of distinct gaps contributes once; one shared gap gives its two distinct named orders. Therefore both original prices on the same genuine \(E\) are
+\[
+ 371+77q+294t+77\bigl(qt+\min(q,t)\bigr).
+\]
+For first support \(55\) one has \(t\ge1\), giving the sharp floor \(896\) at \((q,t)=(1,1)\); for \(119\) one has \(t=0\), giving the sharp floor \(448\) at \(q=1\). These are the real \(H+55\) and \(H+119\) W4 \(\Delta6\) controls in the original receipt, not hypothetical cap-only extrema.
+
+Source: exact C2B late-entrance proof return `01a28efa-80cc-75e6-86be-cd89035e82c7`, independently reviewed; raw fixed moments independently recomputed from the legal named head words. This paper alternative replaces the sign check on the 36 late profiles (32+4) in that receipt only; the 3,003 early profiles still carry the native whole-item finite proof. The canonical key and both aliases stay **F**; no W4/W5 grade, count or coverage changes.
