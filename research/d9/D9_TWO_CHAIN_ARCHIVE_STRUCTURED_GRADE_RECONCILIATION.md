@@ -3088,3 +3088,74 @@ For a fixed real \(E\) write \(X=N(v<u)\), \(Y=N(c<v)\), and \(Z\) for the genui
 For a given whole \(P\) one of these two weights is fixed by \(|B|\). Both thresholds are \(5/12\) (weight sums \(300\) and \(60\)). The sum across real \(E\) uses their raw \(X,Y,Z\), so a strictly positive score gives the announced full-law maximum, without imposing either probability guard on individual exterior words.
 
 **True fixture.** Append `(13,45,109,237,493,1005,23,2071,6167,14359,30743,63511,14591)` to the original five-head masks. There are two genuinely independent six-chains \(A,B\) and one \(C\) above exactly the first three of each chain. Exact original \((Z,N(v<u),N(c<v))=(194984,83224,79512)\), width 3 and degree 9, with both guarded probabilities at most \(1/2\). Appending four or five mutually incomparable common maxima makes the respective exact width 4 or 5 without altering the probabilities. This is a calibration, not a sharpness or catalogue receipt.
+
+### R12 SHUFFLE-OPTIMUM: a certified \(41/100\) lower margin on the whole mixed two-ideal domain
+
+Use the same true five-head ideal \(H=(a,b,u,v,c)\) and exterior truth gate: each genuine exterior minimum waits for \(a\), and waits for either \(c\) or both \(u,v\). The ideals \(A=Q\setminus U(c),\ B=Q\setminus U(v)\) are **both nonempty** and cross-incomparable. Let \(C\) denote the other outside points. Under full \(\Delta(P)\le9\), with no width restriction and no additional \(C\)-support condition, the full original law satisfies
+\[
+ \max\{\Pr(v<u),\Pr(c<v)\}>41/100.
+\]
+An independent whole-law guard that both oriented probabilities are at most \(1/2\) turns this into a fixed-candidate balance statement. The broader strict \(5/12\) goal is **not** established here; the preceding \(5/12\) subsection needs its extra true supports. This is a structured finite proof, not a new paper certificate or a native grade.
+
+**Signed original scores and the correct routing.** For each actual complete exterior word, write \(Z,X,Y\) for the original restoration count and the hits of \(v<u,\ c<v\). Fix \((a_0,b_0)=(|A|,|B|)\) and use the same score \(\alpha X+(100-\alpha)Y-41Z\) in all its words. The following 36-size routing is determined by the checked sparse certificate, not by the inconsistent narrative routing of the initial proposal:
+
+| \(\alpha\) | \((a_0,b_0)\), with ranges expanded independently inside a tuple |
+|---|---|
+| 65 | \((1,2\text{--}6),(2,5\text{--}6)\) |
+| 68 | \((2,3\text{--}4),(3,5\text{--}6)\) |
+| 70 | \((1,1),(2,2),(3,3\text{--}4),(4,4\text{--}6),(5,5\text{--}6)\) |
+| 72 | \((3,2),(4,3),(5,3\text{--}4),(6,3\text{--}6)\) |
+| 75 | \((2,1),(4,2),(5,2),(6,2)\) |
+| 80 | \((3,1),(4,1),(5,1),(6,1)\) |
+
+As in the previous section, group true outside words by their actual suffix from the first \(C\) and by their exact \(A,B\) prefix words; all prefix shuffles truly exist. Here the prefix lengths \(p,q\) may be zero. On an \(A\)-first run \(k\) the worst original score is obtained by replacing \((Z,X,Y)\) by \(((k+4)(k+5),(k+4)(k+5)/2,9)\), since \(X=Z/2,\ Y=9\) and \(\alpha<82\). On a non-\(A\)-first word set \(i=h_u,\ j=h_v\le6\). The exact norms are \(Z=20+6i+6j+3(ij+\min(i,j))\), \(X=10+6i+3\sum_{x=1}^i\min(x,j)\), \(Y=Z-11-3i\). For \(1\le i\le j\) the price excess over \(i=0\) is at least \([231+3\alpha+(177-3\alpha)j]i\ge93i\); for \(i>j\) the continuing increment is \(3\alpha+54+177j>0\). Thus the conservative tuple is \((20+6j,10,9+6j)\). In the \(C\)-first case \(j=0\), so the conservative tuple is \((20,10,9)\).
+
+**True moves supply the multiplicity bounds.** Write \(w_{p,q}\) for the number of genuine groups, not words or probabilities. An edge \((p,q)\to(p,q+k)\) moves the first \(k\) genuine \(B\) names of the suffix into the end of the \(B\) prefix, in their true order, retaining the same first \(C\). Each moved name's true outside predecessors are already in the old \(B\) prefix or among earlier moved names; moving left and then shuffling with \(A\) is legal. Given the target, extract its last \(k\) prefix \(B\) names and recover the fixed retained suffix. To invert, insert these names after \(t_1\le\cdots\le t_k\) retained suffix names, with \(t_1\ge1\) because the first \(C\) was untouched. All retained names before such an insertion are truly incomparable to that moved \(B\) name: none is \(B\), by the choice of the first \(k\), and a true successor could not be before it in the source. The separate \(p\) early \(A\) names and the missed head \(v\) use \(p+1\) more incomparabilities. Thus \(t_i\le8-p\), and the inverse has at most \(K=\binom{8-p+k-1}{k}\) possibilities. The symmetric \(A\)-move uses \(K=\binom{8-q+k-1}{k}\) (the missed head is \(c\)). For either edge \(s\to t\), \(w_s\le K w_t\). With no \(C\), only the terminal \((a_0,b_0)\) can be populated and no moves are necessary.
+
+**Exact replay and what it proves.** At a node \((p,q)\), sum the conservative tuples by initial runs over real shuffles. An \(A\)-run \(k=1,\ldots,p\) has multiplicity \(\binom{p+q-k-1}{q-1}\) if \(q>0\), otherwise occurs once only at \(k=p\); the \(B\)-run rule exchanges \(p,q\). At \((0,0)\) use \((20,10,9)\) once. Initialize each integer coefficient \(D_s\) to \(100(\alpha X_s+(100-\alpha)Y_s-41Z_s)\) using these summed tuples. For each nonzero positive edge entry \((s,t,\mu)\) below, check the endpoints and that exactly one coordinate strictly increases. Reconstruct \(K\) by the preceding binomial rule and update \(D_s\leftarrow D_s+\mu,\ D_t\leftarrow D_t-K\mu\). As \(w_s\le K w_t\), the actual full original score is at least \(\sum_s w_s D_s/100\). The cleaned mathematical data below have 36 arrays, **729** node checks and **398** nonzero edges. Independent exact integer replay gives a minimum adjusted coefficient of \(74/100=37/50>0\), at size \((6,3)\) and node \((0,2)\). This is a coefficient in original count units, **not** a \(37/50\) probability margin. It certifies strict positivity for the nonempty actual population of groups. No abstract failing relaxation point is being reported as a true model.
+
+<details>
+<summary>Compact edge data for exact replay (36 rows; source/destination IDs encode the two prefix lengths)</summary>
+
+In each row the shape is `[a0,b0,edges]`, with each edge `[source_id,target_id,mu]`; node \((p,q)\) has ID \(p(b_0+1)+q\). Recompute the binomial multiplier rather than treating a stored multiplier as authority. Compact JSON lines plus final LF SHA-256 `d9af545b9ae1aba28e8d2c3006de5b77b83b5aa62ac2474d3f767686371d296d`.
+
+```jsonl
+[1,1,[[2,3,68]]]
+[1,2,[[3,4,610],[3,5,156]]]
+[1,3,[[3,7,1880]]]
+[1,4,[[3,8,3512],[4,9,3512]]]
+[1,5,[[3,9,4626],[4,10,5392],[5,11,5392]]]
+[1,6,[[4,11,6649],[5,12,7562],[6,13,7562]]]
+[2,1,[[1,3,900],[4,5,900]]]
+[2,2,[[2,5,1709],[6,7,1540],[6,8,928]]]
+[2,3,[[2,6,2604],[3,7,2364],[3,11,1443],[8,9,1732],[8,10,1239],[8,11,289]]]
+[2,4,[[3,13,2390],[4,9,2143],[4,14,5804],[10,11,1694]]]
+[2,5,[[4,10,1027],[5,11,4781],[12,13,1698],[12,14,1530],[12,15,1014],[12,16,639],[12,17,394]]]
+[2,6,[[4,11,1142],[5,12,4911],[6,13,4806],[6,20,3874],[14,15,1656],[14,16,1507],[14,17,1000],[14,18,629],[14,19,387],[14,20,207]]]
+[3,1,[[1,3,1061],[1,5,464],[1,7,172]]]
+[3,2,[[2,5,2215],[6,7,2907],[9,10,2431],[9,11,2859]]]
+[3,3,[[3,7,2430],[3,11,3048],[12,13,1970],[12,14,2996],[12,15,2633]]]
+[3,4,[[3,8,2497],[3,13,2881],[4,9,104],[4,14,4847],[4,19,7118],[15,16,2052],[15,17,3055],[15,18,2344]]]
+[3,5,[[3,9,1626],[4,10,2997],[4,16,4065],[5,17,10948],[5,23,1550],[11,17,511],[12,13,850],[18,19,1057],[18,20,2798],[18,21,2792],[18,22,2363],[18,23,1723]]]
+[3,6,[[3,10,1825],[4,11,772],[4,18,6520],[5,19,9758],[5,26,3001],[6,20,1290],[6,27,16937],[12,19,1663],[13,20,19890],[14,15,1070],[21,22,895],[21,23,2680],[21,24,2694],[21,25,2279],[21,26,1532],[21,27,947]]]
+[4,1,[[1,3,1094],[1,5,479],[1,7,15],[8,9,3012]]]
+[4,2,[[2,5,1821],[2,8,1570],[2,11,997],[2,14,502],[12,13,4373],[12,14,1007]]]
+[4,3,[[2,6,711],[3,7,1555],[3,11,2998],[3,15,2848],[3,19,1169],[12,13,3344],[16,17,1501],[16,18,6070],[16,19,3928]]]
+[4,4,[[3,8,2623],[3,13,1312],[3,18,1253],[4,9,317],[4,14,5088],[4,19,6444],[15,16,2206],[15,17,3169],[15,18,1523],[15,19,274],[20,22,1801],[20,23,6939],[20,24,8195],[21,22,5905]]]
+[4,5,[[3,9,2382],[3,15,3109],[3,21,61],[4,16,4482],[4,22,6859],[4,28,929],[5,23,6303],[5,29,12686],[10,16,361],[11,17,8973],[11,23,10377],[18,19,1911],[18,20,2952],[18,21,2536],[18,23,308],[24,26,393],[24,27,6356],[24,28,6623],[24,29,4252],[25,26,8069]]]
+[4,6,[[3,10,2307],[3,17,3047],[3,24,309],[4,18,4140],[4,25,6692],[4,32,1568],[5,26,2815],[5,33,16321],[6,34,25872],[11,18,863],[12,19,8283],[12,26,11716],[13,34,45871],[20,27,21022],[21,22,1820],[21,23,2885],[21,24,2234],[21,26,478],[21,27,455],[28,31,6126],[28,32,5785],[28,33,3058],[28,34,2867],[29,30,8635],[29,31,100]]]
+[5,1,[[1,3,655],[8,9,430],[10,11,5038]]]
+[5,2,[[2,5,1811],[2,8,1564],[2,11,993],[2,14,492],[2,17,53],[12,13,4334],[12,14,1095],[15,16,1641],[15,17,10770]]]
+[5,3,[[2,6,714],[3,7,1552],[3,11,2996],[3,15,2846],[3,19,1161],[3,23,19],[12,13,3350],[16,17,1495],[16,18,6064],[16,19,3948],[20,22,304],[20,23,20381],[21,22,14704]]]
+[5,4,[[2,7,936],[3,8,1378],[3,13,2851],[3,18,2716],[3,23,674],[3,28,1217],[4,19,5591],[4,24,7994],[4,29,3152],[9,14,8231],[9,19,1618],[15,16,3284],[15,17,454],[20,21,1103],[20,22,5672],[20,23,5232],[25,28,1649],[25,29,19659],[26,27,13274],[26,28,3621]]]
+[5,5,[[3,9,2292],[3,15,3035],[3,21,360],[4,16,4069],[4,22,5317],[4,28,2794],[4,34,247],[5,35,19167],[10,16,966],[11,17,8141],[11,23,11992],[18,19,1801],[18,20,2871],[18,21,2171],[18,22,383],[18,23,679],[24,27,5977],[24,28,4519],[24,29,7384],[25,26,8549],[25,27,324],[30,34,10722],[30,35,18378],[31,33,17946],[31,34,20026],[32,33,3777]]]
+[5,6,[[3,10,2106],[3,17,2881],[3,24,823],[3,31,156],[4,18,3213],[4,32,4797],[4,39,4741],[5,40,19535],[6,41,26319],[11,18,2219],[12,19,6417],[12,26,15337],[13,41,48073],[20,27,28823],[21,22,1575],[21,23,2704],[21,24,1571],[21,25,1783],[21,26,413],[21,27,274],[28,31,3630],[28,32,2020],[28,33,6833],[28,34,5927],[29,30,7506],[29,31,3032],[35,40,322],[35,41,29441],[36,38,12118],[36,39,7664],[36,40,20518],[37,38,10276]]]
+[6,1,[[1,5,37],[10,11,2898],[12,13,7542]]]
+[6,2,[[2,5,1978],[2,8,1665],[2,11,129],[2,14,630],[2,17,145],[12,13,4608],[15,16,2841],[15,17,8544],[18,20,18916],[19,20,10392]]]
+[6,3,[[2,6,474],[3,7,1742],[3,11,3152],[3,15,2985],[3,19,127],[3,23,282],[12,13,2930],[16,17,1919],[16,18,1024],[16,19,8023],[20,22,8760],[20,23,11248],[21,23,12331],[24,27,30055],[25,26,5087],[25,27,37299]]]
+[6,4,[[2,7,1081],[3,8,1263],[3,13,2757],[3,18,2632],[3,23,559],[3,28,1141],[3,33,658],[4,19,4674],[4,24,6975],[4,29,2240],[4,34,3048],[9,14,7684],[9,19,2937],[15,16,3144],[15,17,848],[20,21,847],[20,22,5415],[20,23,5358],[20,24,714],[25,29,21717],[26,27,11939],[26,28,6391],[30,34,32143],[31,34,50472],[32,33,14655]]]
+[6,5,[[2,8,1437],[3,9,984],[3,15,2526],[3,21,2425],[3,27,1896],[3,33,983],[3,39,617],[4,22,2433],[4,28,1492],[4,34,7175],[4,40,6326],[5,35,1099],[5,41,24321],[10,16,6346],[10,22,6161],[11,23,10016],[11,29,19088],[11,35,8823],[17,23,12542],[18,19,2802],[18,20,1812],[24,25,220],[24,26,4786],[24,28,5451],[24,29,2676],[30,35,22716],[31,32,8676],[31,33,5824],[31,35,7337],[36,41,33364],[37,41,55201],[38,41,29174]]]
+[6,6,[[2,9,1711],[3,10,768],[3,17,2348],[3,24,2265],[3,31,1747],[3,38,1117],[3,45,1511],[4,25,702],[4,32,5446],[4,39,6493],[4,46,5160],[5,40,2733],[5,47,23115],[6,48,33894],[11,18,5314],[11,25,8650],[12,26,4387],[12,40,35426],[13,48,73706],[19,26,18557],[20,48,92263],[21,22,2538],[21,23,2556],[27,41,10273],[28,30,3878],[28,32,921],[28,33,5444],[28,34,3507],[29,30,1058],[35,41,23487],[36,37,6157],[36,40,5313],[36,41,13076],[42,48,34306],[43,48,58851],[44,48,40381],[45,46,15275],[45,47,161757],[45,48,39892]]]
+```
+
+</details>
