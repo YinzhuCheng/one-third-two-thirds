@@ -5319,3 +5319,10 @@ True width-four exterior tails `(511)`, `(503)` and `(503,1015)` attain the thre
 - 真校准：绝对尾 `(511,9)` 的两实名互不比，原偏序宽4、最大度8；实际外序先511或先9分别 \((Z,N_{45},N_{ba})=(458,297,154)/(1984,1284,616)\)，价433/1868，整体 \(770/2442<1/3\)，不假定每个固定外词都严格少数。真单尾47 完整 \(E\) 原价1023，而一固定删底的4个恢复只有1命中、局部−1。W5 不动。
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **381**, unclassified **116**, accepted union **52,118 / 52,234 (99.77792%)**. Remaining **154** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **116 / 154**. W5 unchanged.
+
+### W4 本轮原项正式接收： v_first cid328/r4（独立规范键，U→F）
+
+- 正源：上置116 键／154 别名正榜的活 `v_first` 第32，旧冻结正榜第73。085 `packet[0].records[327].rows[3]`，phase/mode 0/0，flat1225 / ord1226；物理头 `(0,0,1,1,3,7,7,55,87)`，规范头 `(0,0,1,1,7,3,7,103,55)`，唯一原字 `012354687` 与 colex `[[7,1]]`，物理单价 \(\delta(4,5)=3N_{45}-Z\)。typed/raw/full JSON+LF SHA-256 `44f34bde76bfea7e8399b1dfa29983c5bf2d5243070dad964113f0cb2a5973d1`／`c2f9117693cd201146e6bd734a6424239a9b5890aca966df351da2ccdd13c8d2`／`6635a19e650468118c7787c5c028a2161c001713c595443d365c54199b6c02cb`；后置精确去重，规范键不与 r3 合并。
+- 独审 F 转接：[上一条 r3 同输入核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1761b91ebe6a0e348623cd1726e3632b74235fff/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5315-L5321)不需宽/末规范门来判号。两义务的真实物理头、真前四和 phase/mode 完全相同；这一参考字只换了末两非计分姓名，保原生私支 \(h_a=0,\min(h_b,h_u,h_v)=0\)、每一真边及原帽，且逐实际 \(E\) 仍计同一 \(Z,N_{45}\)，不交换外点物理后继。因而沿用29,615/min433 已有原核，不新增一次独立核重放；只新增一个正面来源已核的原键承重边。真 \(511,9\) 两实际外序的同物理价格433/1868仍是核的校准，不借 r3 末规范约束断言两个入口逐字相同。无 W5 变动。
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **382**, unclassified **115**, accepted union **52,119 / 52,234 (99.77984%)**. Remaining **153** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **115 / 153**. W5 unchanged.
