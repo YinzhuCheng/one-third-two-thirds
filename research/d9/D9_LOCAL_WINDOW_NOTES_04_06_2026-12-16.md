@@ -4840,3 +4840,22 @@ The slope through \(L=5\) is \(21-9\lambda<0\), and beyond 5 it is \(19-5\lambda
 | D23 | \((55,119,247,503,1015)\) | \((39,20,10,9,34)\) | \((21,-9)\) |
 
 These exact equalities rule out every larger coefficient even with true W5/D9 and both strict original rate inequalities. The same proof at the smaller common upper coefficient for D21 gives positive slack; alternatively interpolate its nonnegative upper endpoint with its established positive unmodified score. This is a mechanism entry only; the earlier grade and source boundaries are unchanged.
+
+### 12/r3 and 13/r3: one true early-slot swap for the distinct three-term originals
+
+For frozen 085 \(\mathtt{v\_first}\), phase/mode 0/0, take \(\mathtt{records[11].rows[2]}\) (12/r3, flat87/ord88) and \(\mathtt{records[12].rows[2]}\) (13/r3, flat92/ord93). Both actual words are \(\mathtt{021345}\), physical colex \([[1,1],[2,1],[5,1]]\), so the unchanged original score is \(J=\delta(b,u)+\delta(v,b)+\delta(R,v)\). The physical heads are \(H_D=(0,0,1,1,5,D)\), \(D=21,23\), with \(a,b,u,v,R,T\) as in the preceding entrance proof. The distinguished pivot is physical \(v=3\); \(b<T\) holds exactly in D23. These are neither the r1 originals nor the modified-weight family.
+
+**Only one negative order.** On one true complete exterior word \(E\), a raw completion gives a negative score if and only if it has \(u<b<v<R\), missing all three hits and contributing \(-3\). If the actual first \(F\) waits for \(v\), both \(u,v\) in that debt word are before \(F\) because \(u<v\); this does **not** assume that \(F\) itself waits for \(u\). If \(F\) misses \(v\), it is in complete \(K_v\). Were it also to miss \(R\), it would miss \(T\) as well, hence have support at most 7 and strictly preempt the actual last D21/D23. Therefore \(R\) is early, so \(u,v<R\) in the debt word are also early. The empty exterior requires no gate.
+
+Exchange just the actual occupied positions of \(u,v\). Both names wait for the same \(a\); \(v\) has no head successor and the actual successors \(R,T\) of \(u\) are after the old \(v\) position. Both positions precede the entire exterior, so every exterior wait and the exact fixed order \(E\) survive. The word now has \(v<b<u<R\), contributes \(+3\), and has at most one debt preimage (swap the same two names back). A nondebt word contributes at least zero. The swap keeps the all-head-early layer separate, so no donor from it is charged for a later-head debt.
+
+**Sharp all-early reserve.** Along the true chain \(a<u<R<T\), group \(v\)'s four actual positions after \(a,u,R,T\). For D21 the four signed totals are \(3,-3,12,9\), totaling 21. For D23 the real \(b<T\) filter leaves \(3,-3,9,6\), totaling 15. This layer is available once in every \(E\). The injection makes the disjoint remaining layer nonnegative, proving \(J_E\ge21\) and \(J_E\ge15\), respectively.
+
+| True exterior tail | D21 \(W/\Delta\), \((Z,N_{bu},N_{vb},N_{Rv})\), score | D23 \(W/\Delta\), corresponding counts and score |
+|---|---|---|
+| \((63,63,63,63,63)\) | \(5/5,\ (24,9,10,12),\ 21\) | \(5/4,\ (19,9,6,9),\ 15\) |
+| \((9,9,9)\) | \(5/8,\ (315,105,224,45),\ 177\) | \(5/7,\ (245,105,155,30),\ 135\) |
+
+The five common maxima attain each fixed-word floor and preserve the physical head; \(N_{ba},N_{uv}\) are \(4,18\) and \(4,14\), so both models satisfy the original strict rate inequalities. With three actual support-9 names the first does wait for \(v\) but not \(u\); this checks the actual-order distinction in the proof.
+
+**Boundary of the exchange, not a sign counterexample.** In the true W5 models with exterior \((5,127,127,127,127,127)\), the legal debt word \(a,u,b,F,v,R,T\), followed by the top names in a fixed order, cannot be paid by the stated swap, since \(F\) truly waits for \(u\). It is outside the native canonical entrance: \(F\) misses \(v\) and its D5 strictly preempts the printed D21/D23 in complete \(K_v\). The same complete exterior word in these geometric controls actually scores 87 / 57 (width five, \(\Delta=6/5\)); the counterexample concerns omitting the entrance from the swap proof, not the score of the whole word. Both new proofs are paper mechanisms only; their positive live W5 original grades remain unestablished and both width ledgers are unchanged.
