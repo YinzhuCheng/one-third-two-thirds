@@ -2685,3 +2685,53 @@ Compact JSON plus LF SHA-256 (typed / raw group without colex / complete colex g
 For \(r<z\) the extra terms are nonnegative; for \(r\ge z\) this is at least 36 for \(z\le2\), and at least \(69,72,99\) at \(z=3,4,5\), respectively. Thus \(3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\ge36\) on every true complete \(E\); the genuine first-\(R\) gate is absent, and no stronger terminal cap or \(b\)-minority is needed. Both original words put \(u\prec_T v\prec_T c\prec_T R\), allowing these three true incomparable reversals as a fixed replacement, not a claim that the stored two-term score is positive.
 
 **Current W4:** paper **51,702 / 52,234 (98.98151%)**, structured finite **177**, unclassified **355**; accepted proof union **51,879 / 52,234 (99.32037%)**. Exactly **two U→P keys / two singleton original aliases**. Remaining U aliases **480**: \(\mathtt{two\_chain}\) **56 / 67**, \(\mathtt{v\_first}\) **299 / 413** (keys / aliases). W5 unchanged.
+
+## W4 native two_chain cid145 and cid154: four exact U→F keys, seven original aliases
+
+**Exact original sources.** Both families here are the frozen 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) member with SHA-256 \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). The physical names are \((a,b,u,v,c,R,S,T)\). For cid145 the actual head is \((0,0,1,1,2,7,7,9)\). In zero-based \(\mathtt{records[144]}\), the three complete alias groups are the following; \(A=\delta(vu)+\delta(cT),\ B_R=\delta(cR)+\delta(cT),\ B_S=\delta(cS)+\delta(cT)\).
+
+| Group | Raw ordinal; zero-based row and flat | Original reference | Original colex | Original score |
+|---|---|---|---|---|
+| r11/r12 | ord482; rows[10], flat 481 | \(\mathtt{01237465}\) | \(\mathtt{[[3,1],[14,1]]}\) | \(A\) |
+| r11/r12 | ord483; rows[11], flat 482 | \(\mathtt{01237456}\) | \(\mathtt{[[3,1],[14,1]]}\) | \(A\) |
+| r3/r5 | ord474; rows[2], flat 473 | \(\mathtt{01235746}\) | \(\mathtt{[[8,1],[14,1]]}\) | \(B_R\) |
+| r3/r5 | ord476; rows[4], flat 475 | \(\mathtt{01236745}\) | \(\mathtt{[[10,1],[14,1]]}\) | \(B_S\) |
+| r10/r13 | ord481; rows[9], flat 480 | \(\mathtt{01237645}\) | \(\mathtt{[[10,1],[14,1]]}\) | \(B_S\) |
+| r10/r13 | ord484; rows[12], flat 483 | \(\mathtt{01237546}\) | \(\mathtt{[[8,1],[14,1]]}\) | \(B_R\) |
+
+Different normalized masks distinguish the three groups: \((0,0,1,1,9,2,7,7)\), \((0,0,1,1,7,9,2,7)\), \((0,0,1,1,9,7,2,7)\), respectively. For cid154 r1 the complete singleton is ord566, \(\mathtt{records[153].rows[0]}\), flat 565, actual head \((0,0,1,1,2,7,9,11)\), original \(\mathtt{01234576}\), colex \(\mathtt{[[3,1],[16,1]]}\), and score \(D=\delta(vu)+\delta(ST)\). Its normalized masks are \((0,0,1,1,2,7,11,9)\).
+
+Compact JSON plus LF SHA-256, in the order typed / raw full group without colex / complete colex group:
+- cid145 r11/r12: `e9fbcbacee9c5c71e35b7821913b5b8929b9dcf2c1053ddc3e589bcf3f0ca18d` / `12d6d8535d3e819a0221f4eec4f6512a6ad36a49308d5de817cddce4a9dc548b` / `8086ab4329a1aa510ba122ab2ace6cddb7469f4bb7e402e99d8fa336e09f7851`.
+- cid145 r3/r5: `3c5bc9a2a3f8d16102bc6dad3545414a7e82bb3bbfd048103b3be41acdbc5875` / `d117c41482bd32b5a3005cb36a5790064e716023bb29b87116cce7658b37f2ab` / `c9c5fc70b160e8323c5c478304b4eeb2681e99df06b94b94e7246a0047d6d0bf`.
+- cid145 r10/r13: `56a715c6d5a2faa7b2f3edc206ea30e38dbda4b64afee8f44e074f42c8729fa1` / `d89a76e1339e2a86b0ec8966b622b3a7c5ca78fbbf64c4783d13c4afef26d2bd` / `ccbc51c604d22b781220d3b870ac0d640ca912c84ee328d78adc79b15f472483`.
+- cid154 r1: `a0ac79f17fa877ec3a4277dbf8e87cac0bb148caf572476be9d11ce297e25423` / `31e66738d5512fda86850c3804d2546e8429eccd352501152d8f3ce094a9309d` / `e1b7a4e2e0da0f90f7f212cba604b2b6d0e9ef52512f6b2e5dc73c5787a285bc`.
+
+**Independent positive W4 U.** The fully matched groups survive the [original exact residual replay and the two later W4 finite admissions](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cf24747d6c00c11e090816afae40cec78d7616c0/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L72) and the [later two singleton D111-tail U→P receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ebc62f235e0b54c05dd161833d965b8dff35c6dc/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2671-L2687); they are exact members of the resulting W4 \(\mathtt{two\_chain}\) slice (56 keys / 67 complete aliases before this receipt). No other original reference of either cid, no old receipt for other same-head originals, and no W5 item is counted.
+
+**Original-law recurrence and why the cap domain is complete.** Fix the entire true exterior word. In either case the actual head is a true lower ideal and \(\{c,R,S,T\}\) is a true four-point antichain. The first exterior point must truly be above one of these four, or width four would be violated. Thus at least one of their caps is zero; use priority \(c,R,S,T\) to assign each cap vector exactly once. The empty exterior gives the already-present all-zero vector. For every head \(x\) the cap \(h_x\) is the last true hole before its first actual exterior successor, or the end when none exists. Each positively crossed exterior point before that successor is incomparable with \(x\), so the head's existing incomparabilities give the bounds below. A head relation \(x<y\) implies \(h_x\le h_y\).
+
+For cid145 use componentwise bounds \((7,5,5,4,3,5,5,4)\) and
+\[
+ h_a\le\min(h_u,h_v),\quad h_b\le\min(h_c,h_R,h_S),\quad
+ h_u\le\min(h_R,h_S),\quad h_v\le h_T .
+\]
+In particular the last bucket (only \(T\) has zero cap among the four) must not force \(b\) early: actual \(T9\) misses \(b\). These are just necessary caps, so checking the whole envelope suffices. For cid154, the true native \(P\setminus\uparrow a=\{b,c\}\) gives \(h_a=0\). The caps \(h_c,h_R,h_S,h_T\) are at most \(3,5,4,5\), and
+\[
+ h_b\le\min(h_c,h_R,h_T),\qquad
+ h_u\le\min(4,h_R),\qquad h_v\le\min(h_S,h_T).
+\]
+
+Use the same original head-ideal/exterior-hole recurrence as in the two preceding finite receipts. In state \((k,I)\), a named \(x\notin I\) can enter when its complete true predecessors are in \(I\) and \(k\le h_x\). Cross exterior label \(k+1\) only if all unplaced head caps are \(>k\); once all heads are out the true suffix is unique. Count a comparison hit when its second name enters with the first already in \(I\), and keep both orders of distinct incomparable names in a shared legal hole. Thus for any of the four two-comparison scores, the terminal sum is \(3(N_1+N_2)-2Z\). The original full support and the actual exterior order are kept; no strict minority condition is used.
+
+| First zero in priority \(c,R,S,T\) | cid145 caps | Min \(A\) | Min \(B_R\) | Min \(B_S\) | cid154 caps | Min \(D\) |
+|---|---:|---:|---:|---:|---:|---:|
+| \(c\) | 2,142 | 488 | 713 | 713 | 1,400 | 414 |
+| \(R\) | 270 | 332 | 176 | 233 | 210 | 479 |
+| \(S\) | 225 | 442 | 412 | 176 | 805 | 1,128 |
+| \(T\) | 645 | 708 | 379 | 379 | 228 | 847 |
+| Whole envelopes | **3,282** | **332** | **176** | **176** | **2,643** | **414** |
+
+These independently reproduced whole original-price sign checks are proof-bearing, hence F, not P. Envelope minima are not asserted to be attained at actual canonical entrances.
+
+**Current W4:** paper **51,702 / 52,234 (98.98151%)**, structured finite **181**, unclassified **351**; accepted proof union **51,883 / 52,234 (99.32802%)**. Exactly **four U→F keys / seven complete original aliases**. Remaining U aliases **473**, with \(\mathtt{two\_chain}\) **52 / 60** and \(\mathtt{v\_first}\) **299 / 413** (keys / aliases). W5 unchanged.
