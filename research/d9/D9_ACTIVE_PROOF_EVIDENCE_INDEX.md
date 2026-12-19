@@ -96,6 +96,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 **后续正式验收｜W5 ord284 同原五价整体纸笔。** [固定证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1a4f24311673d7ac73c83e04eca2127eee97630/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L819-L870) · [正式 F→P 收据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/23d87d43d1c15127d31ea0089457a417faaf346d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2296-L2304)。共用早四、真裸首 11 的晚 \(u\)、真裸首 13 的晚 \(b\) 分别有独审纸笔付款，原 20／40／48 层签表不再支撑这一个规范键的现役路线；上面的只读试点保持其验收前的原始结果，不据此宣布整个共用核在别处无使用者。
 
+- **P：ord281 / cid87/r1（W5）。** 085 `two_chain` p0/m0，唯一 `01234576`，H11，原 `vu,cv,Rc,TR,ST`。[原价整域纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/de86079a950206cb5350240ec828ce43090470c3/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L251-L331) · [正式 W5 F→P](https://github.com/YinzhuCheng/one-third-two-thirds/blob/40bd4a71e720571f4fa0bce09bf8fc9ca9ffe5e1/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2306-L2314)。宽五 V315 净册第 23／117，不能借宽四 P。与同头 `01234567` 的 ord284 原价不同。
+
 **宽五已接收，接题先排除（two_chain，phase 0/mode 0）。** [十四键批次的逐原参考接收行](https://github.com/YinzhuCheng/one-third-two-thirds/blob/40a7ff44721a25a1ecadfe8c47e5e7065b36f220/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L167-L169)已将原字 `01235467` 的 **cid169/r1（ord644）** 从 F 升 P，将 **cid170/r1（ord646）**、**cid171/r1（ord648）** 从 U 升 P。ord644 的 V315 第 150 项是历史 F，不是现役 F；ord648 的旧首槽是 V314 第 8 项（held 127），V315 只继承；实体末掩码 111 和规范重排后的 95 是同一键，不改变接收等级。**ord645（cid169/r2）和 ord647（cid170/r2）原字均为 `01234567`，不在该批次**；两枚 r2 则在下列旧三逆向批次已接收为 P。
 
 ### 旧六／七点三逆向批次：37 个规范键、44 个原别名
