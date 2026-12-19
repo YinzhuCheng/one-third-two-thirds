@@ -4798,3 +4798,15 @@ Fix the actual complete exterior word \(E\). The first exterior's complete head 
 The bare head is true W4 of degree 6 and has \((Z,N_{vu},N_{Sv},N_{RS})=(409,121,180,264)\), giving 468. For one actual exterior of mask `247`, true W4 of degree 7 with valid complete \(K_v\), the same tuple is \((471,121,242,304)\), yielding 588 in the late class. Accept only this exact W4 key at **F**. W5 unchanged.
 
 **Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **333**, unclassified **167**, accepted union **52,067 / 52,234 (99.68028%)**. Remaining **219** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **164 / 215**. W5 unchanged.
+
+### W4 phase-0 v-first cid65/r5 (ord361): original two-comparison score U→F
+
+One positive W4 U key at incoming v_first rank 6 (164-key / 215-alias family), one original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, zero-based `records[64].rows[4]`, flat 360. Physical head \(a,b,u,v,R,S,G,T\) is `(0,0,1,1,3,3,7,23)`, normalized `(0,0,1,1,3,3,39,7)`. Sole original `01235476` has colex `[[8,1],[14,1]]`, \(J=\delta(R,S)+\delta(G,T)\). Complete typed/raw/colex compact JSON+LF SHA-256: `f4ad052a2b960acf9931199ae4221b3db6b59c8053c3c81f36ba77be1f653a88`, `21aaffcfb7ad589788138fd3ae8be396fba34d0c24bbad0bba256e3c192f90c9`, `b1c02913898e193dd48f8a314554ffe7fafc72083486ff30c9f3cc4146ec2ae2`.
+
+Fix the actual complete exterior order. The native \(h_a=0\), D9 caps \((0,6,5,3,5,4,5,6)\), and true head-edge deadline monotonicity give **19,880** named necessary profiles. The genuine head-ideal/exterior-cursor recurrence counts restore orders with both same-hole names distinguished; calculate \(J=3(N_{RS}+N_{GT})-2Z\). The independent minimum is **672** over this whole envelope. This proof requires neither an additional early-private-name filter nor width or canonical first-support pruning.
+
+For comparison, meeting the true head four-antichain of mask 232 leaves **6,845** profiles. On the missed-\(v\) branch a first support 35 can be relabeled using the identical predecessor sets of \(R,S\), so that its real support 19 preempts the first roof. Removing that 795-profile set of noncanonical physical inputs leaves a **6,050**-profile necessary envelope, not a claim every retained profile is canonically realized. Its zero / waits-\(v\) nonzero / misses-\(v\) waits-\(T\) / misses both populations are \(1/4,969/90/990\), minima \(727/672/770/1165\). Neither screening step is load-bearing.
+
+The true absolute exterior chain `(191,447,959,1983,4031)` gives W4 D9 with complete actual \(K_v\); \((Z,N_{RS},N_{GT},N_{ba})=(939,599,251,350)\) gives 672. No strict minority hypothesis is used. A negative local score is not a counterexample to the positive full original exterior sum. Accept exactly this W4 key at **F**; W5 unchanged.
+
+**Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **334**, unclassified **166**, accepted union **52,068 / 52,234 (99.68220%)**. Remaining **218** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **163 / 214**. W5 unchanged.
