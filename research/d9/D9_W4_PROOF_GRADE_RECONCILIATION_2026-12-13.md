@@ -2861,3 +2861,22 @@ Enumerate all caps bounded by \((0,6,7,1,6,4,5,5,4,6)\), monotone on all true he
 The empty exterior gives 1,416 for either and duplicates the all-zero vector of support 1023. Thus the distinct envelope is **12,703** cap vectors, or 12,704 tagged cases if the empty exterior is listed separately. These are structured finite original-price proofs; neither key transfer uses a strict minority premise. Other references of either cid are not covered by this receipt.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **185**, unclassified **344**; accepted proof union **51,890 / 52,234 (99.34143%)**. Exactly **three U→F keys / six complete original aliases**. Remaining U aliases **461**, with \(\mathtt{two\_chain}\) **49 / 56** and \(\mathtt{v\_first}\) **295 / 405** (keys / aliases). W5 unchanged.
+
+## W4 native v_first cid124 r5+r6 and r7+r9: two more exact U→F keys
+
+Keep the true physical head \((a,b,u,v,c,R,S,T)\) with masks \((0,0,1,1,3,7,7,19)\) and the independently reproduced **4,979** labelled cap vectors of the [preceding exact cid124 proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b6a30218da143f34aa586ff95921f92bed30aa1d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2811-L2863). These are two **disjoint** complete original groups in frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), member SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). They are ranks 49 and 91 in their independently checked [298-key / 411-alias W4 v_first slice](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2b1026f037e8e06cbad54a8e2607f632dede11eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L76) before the first two cid124 receptions and the different cid771 reception. Those exact removals do not consume either alias of these two original groups.
+
+| Original group | Zero-based source in \(\mathtt{records[123]}\) | True original word / colex | Physical original score |
+|---|---|---|---|
+| cid124 r5+r6: ord576 / r5 | rows[4], flat 575 | \(\mathtt{01234756}\) / \(\mathtt{[[3,1],[5,1],[13,1]]}\) | \(\delta(vu)+\delta(cv)+\delta(RT)\) |
+| ord577 / r6 | rows[5], flat 576 | \(\mathtt{01234765}\) / \(\mathtt{[[3,1],[5,1],[14,1]]}\) | \(\delta(vu)+\delta(cv)+\delta(ST)\) |
+| cid124 r7+r9: ord578 / r7 | rows[6], flat 577 | \(\mathtt{01235467}\) / \(\mathtt{[[7,1]]}\) | \(\delta(cR)\) |
+| ord580 / r9 | rows[8], flat 579 | \(\mathtt{01236457}\) / \(\mathtt{[[9,1]]}\) | \(\delta(cS)\) |
+
+Compact JSON plus LF typed / complete raw group without colex / complete colex group SHA-256:
+- r5+r6: `06e605f15cf8dee0532dc6e7c54d1219e7fea43029136d7587f43d8747dd1061` / `ca53e6e9cbae30853c464231814df2fe1dc5d5bf2b65f5485a8a72fa18a60c9e` / `2e18b0283155d3f9a470ea800d95ab3efd163720f272ffdcb7b064f1775483cd`.
+- r7+r9: `2610da5754df4151afb3a3f098a25fe234ee4ec0c1ff1b77625596c07dea8d02` / `2c3a13aa7d0f9d1f7b0ee3e2b931a013685722d48b173f21f250b699b45226f6` / `4114978ce3fa57a44943e3f40c0c5c49cba7584fa674d81f9fa7b6928f7fc763`.
+
+The r5/r6 prices are exactly the old r4 and r2 *physical price formulae* on this same complete true head; their proven minimum 336 carries over on the whole cap envelope, but their different frozen original keys still need their own source receipt. For r7/r9 evaluate their distinct original comparisons by the same signed ideal recurrence, with actual exterior holes and separate same-hole orders. For the first zero among \(v,R,S,T\), the two minima are respectively \((448,448),(516,516),(744,597),(1115,1115)\) on \(4046,378,315,240\) vectors. The empty exterior has \(Z=344,\ N(cR)=N(cS)=264\), giving 448; it is already in the first bucket. All comparisons keep their original cost, and no \(b\)-minority premise is used. The finite cap input is reused, not four distinct new sign-kernel sizes.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **187**, unclassified **342**; accepted proof union **51,892 / 52,234 (99.34525%)**. Exactly **two U→F keys / four complete original aliases** in this receipt. Remaining U aliases **457**, \(\mathtt{v\_first}\) **293 / 401**, \(\mathtt{two\_chain}\) **49 / 56**. W5 unchanged.
