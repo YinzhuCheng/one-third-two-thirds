@@ -3560,3 +3560,80 @@ An additional paper check, for **fixed \(d=1\) only**, locates the largest stric
 **Two sides, \(d\le1\): a common sufficient window.** For \(r\ge3\), \(\lfloor r/2\rfloor+2\le h\le2r\) gives strict original \(1/3<P_E(v<T)<2/3\). For the lower side R7 has \(\mu\ge r+1\), so \(h+1\le2r+1<2\mu\). For the upper side every true bottom is nonterminal, has \(p+k\le1,\ m\le r+2\), and has \(2Z-3N=2h+2-2p-m-3k\ge0\); even in the zero case a positive all-early bank has a strictly positive margin, so the overall upper inequality is strict. No necessity or extra \(r=4\) claim is made. The true \(H(3,1,2)=(0,0,0,3,15,31,1)\) in order \(a,b,c,x_1,x_2,T,v\), with true tail `(3,135,447,1023)`, has \(h=3,d=2,h_b=0,h_c=1\) and \((Z,N)=(752,524)\), i.e. \(131/188>2/3\), in genuine W4 degree 8. It shows why the condition on \(d\) cannot simply be removed, even while retaining unequal side cutoffs.
 
 **Actual whole-law interpretation.** An assertion that every real \(E\) obeys a cutoff condition is separate from an assertion of balance. If \(O\) is the exterior poset, \(W_x=O\setminus U(x)\) is an ideal and \(\max_E h_x=|W_x|\). For \(v\) with an exterior successor, \(\min_E h_v=\min_{y\in\min(U(v)\cap O)} |D(y)\cap O|\), since a genuine minimal successor may immediately follow its own exterior ideal; if there is no successor it is \(|O|\). These give exact whole-model cap tests only. Once all required \(E\) satisfy the inequalities, sum with their actual original \(Z_E\) weights. The single-side D9 restriction \(h\le9-(r+1)=8-r\) (even stronger with two sides) leaves no overlap with the displayed **uniform** window for \(r\ge5\). It does not rule out balance in D9: real width-three degree-nine masks `(0,0,3,7,15,31,63,1,63,383,895)` give \(r=5,s=1\) and \((Z,N)=(38,24)\). This is a mathematical mechanism, not a catalogue or whole-conjecture assertion.
+
+### R8 FIRST-3 / FIRST-1: extending the original LOW score to later low heads
+
+Keep the same actual head ideal \(H_g=(0,0,1,1,5,5,g,55)\) for \(g=21,23\), in names \(a,b,u,v,R,S,G,T\), and the same score \(J_E=3(N_{ub}+N_{GT})-2Z\). Fix **one complete actual exterior word** with first support either **3** (\(a,b\)) or **1** (\(a\) alone). The words in any other first class are not signed here. Use inherited true deadlines, in particular \(h_u\le h_R,h_S,\ h_R\le h_G,h_T,\ h_S\le h_T,\ h_b\le h_T\); only G23 also forces \(h_b\le h_G\). The sole upper cap needed is \(1\le G=h_G\le 5/6\) for G21/G23. True first support 3 makes \(h_a=h_b=0\); first support 1 makes \(h_a=0,h_b\ge1\). In both, \(V=h_v\ge1\) and \(h_u,h_R,h_S,h_T\ge1\).
+
+**What must be paid.** Delete \(v\) from a restored word. Its only head predecessor is \(a\), with no head successor. On a genuine named seven-head placement \(\pi\), legal restorations of \(v\) have exact multiplicity
+\[
+ 1+V+\#\{x\ne a,v:\ a\prec_\pi x,\ j_x\le V\}.
+\]
+In particular at first 3 with \(u\) late, \(R,S,G,T\) are all genuinely late too. The distinction \(b<G\) in G23 is then automatically satisfied. For a fixed placement of those five late labels, summing the two early \(a,b\) orders gives weight \(3+2V+2c_{\le V}\), where \(c_{\le V}\) counts those five actual names at holes at most \(V\). Here \(u<b\) never hits. A genuine \(T<G\) spread across two holes is pure debt; a tied \(G,T\) with \(S\) earlier has one hit against one miss (net \(-1\) before its common weight); a four-roof tie has three hits against two misses (also net \(-1\)). A same-hole renaming does not pay these debts. In the first-1 class G21 additionally permits \(G\prec b\) with \(b\) late; G23 does not. Keep that true constraint in the recurrence.
+
+**Closed first-3 main bank.** At the actual \(T\) holes 0 and 1 all of \(u,R,S\) have no binding late cutoff, so their combined contributions depend only on \(V,G\). Set
+\[
+ J(0)+J(1)=A_g+B_g V-(112+22V)G-22\min(V,G),\qquad
+ (A_{21},B_{21})=(1400,202),\quad (A_{23},B_{23})=(1148,166).
+\]
+For example, splitting \(J(0)\) at \(G\) early/late gives \(365+52V\) or \(253+36V\) minus \((8+2V)G+2\min(V,G)\); splitting \(J(1)\) at the first two \(G\) slots gives \(911+130V\) or \(771+110V\) minus \((104+20V)(G-1)+20\min(V-1,G-1)\). These identities use the preceding exact \(v\)-restoration weights on the seven-head named orders. The sum decreases in \(G\); after taking \(G=5/6\) it increases in \(V\). At \(V=1\) the lower bounds are **910/488**. If \(t=j_T>G\), each restoration hits \(G<T\), so each contributes \(+1\) or \(+4\).
+
+**Reproducible structured finite middle check.** For first 3 with \(2\le t\le G\), only the clipped hats \(U'=\min(h_u,t)\), \(R'=\min(h_R,t)\), \(S'=\min(h_S,t)\) matter because all three heads precede \(T\). Enumerate the structural tuples \((t,G,U',R',S')\) with \(2\le t\le G\le M\), \(1\le U'\le R',S'\le t\). In the first-1 class the portion \(j_b=0\) is the first-3 kernel. For the new slots \(j_b=k\ge1\), use structural tuples \((k,t,G,U',R',S')\) with \(1\le k\le t\le G\le M\), same clipped hats and the actual \(b<G\) condition in G23. There is no need to bound \(h_b\): retain only true present \(k\); \(t>G\) always contributes positively. In each tuple fix actual \(T=t\) and \(b=0\) or \(b=k\); sweep \(V=1,\ldots,G+1\). Evaluate signed restorations by head ideal/current exterior hole, add a real label only with processed true predecessors and within its cutoff, and force named \(T,b\) into their chosen slots. Score with true named hits at the second endpoint. When \(V\ge G\) all tested head slots (other than \(v\)'s own) are at most \(G\); the exact multiplicity above is affine in \(V\) with constant slope. Thus the last evaluation gives the forward slope, not another representative of the unbounded range. Independent exact replays give:
+
+| Kernel | Head | Structural tuples | Exact evaluations incl. last slope step | Least checked \(J\) with \(V\le G\) | Least forward slope |
+|---|---|---:|---:|---:|---:|
+| First 3, \(2\le j_T\le G\) | G21 | 177 | 960 | 926 | 90 |
+| First 3, \(2\le j_T\le G\) | G23 | 372 | 2,325 | 233 | 6 |
+| First 1, \(1\le j_b\le j_T\le G\) | G21 | 686 | 3,800 | 720 | 132 |
+| First 1, \(1\le j_b\le j_T\le G\) | G23 | 1,680 | 10,758 | 200 | 40 |
+
+**Sharp first-1 main bank (independent explicit completion).** The true additional slot \(j_b=j_T=1\) always exists as a class. In the seven-head bottom, \(G=0\) or \(1\) together have raw score 185/109, while each specific \(G\) slot numbered at least 2 has score 14. For reproducibility the actual unweighted triples \((Z,N_{ub},N_{GT})\) at \(j_G=0,1,2\) are \((5,5,5),(60,55,40),(20,18,0)\) for G21 and \((0,0,0),(46,41,26),(20,18,0)\) for G23. Inserting \(v\) weighs the first two classes by \(7+V\) and the latter by \(6+V+\mathbf1[j_G\le V]\). The new block is therefore \(1197+84G+(171+14G)V+14\min(V,G)\) or \(665+84G+(95+14G)V+14\min(V,G)\). Adding the first-3 main bank gives \(2597+373V-(28+8V)G-8\min(V,G)\) or \(1813+261V-(28+8V)G-8\min(V,G)\). Both decrease in \(G\) and then increase in \(V\) on the largest allowed \(G\). At \(G=5/6,V=1\) they give **2782/1850**, with any other present late slots already positive by the preceding two checks.
+
+**True sharp cases and scope.** At first 3 the true cap vectors (in names \(a,b,u,v,R,S,G,T\)) are \((0,0,1,1,1,1,5/6,1)\). The sharp tails are `(3,447,959,1983,4031)` and the same followed by `8127` for G23 (W4 D9). Whole counts \((Z,N_{ub},N_{GT})=(2002,1032,606),(2186,1086,534)\) give 910/488; the \(u\)-late banks alone score \(-223/-275\), paid in the complete fixed outer word. First 1 replaces the initial 3 by 1 (true width five, degree nine); whole counts \((3082,2016,966),(3254,2044,742)\) give 2782/1850. These are structured finite, not fully paper, because the middle-slope certification is load-bearing; there is no formal native grade change. Removing the \(G\)-cap altogether fails: true first-3 chains with caps \((0,0,4,8,4,4,8,4)\) on G21 and \((0,0,3,7,3,3,7,3)\) on G23 have \(J=-3434,-644\) and actual width four, degrees 14 and 13. Construct each chain by making its \(j\)-th point wait for all earlier exterior points and exactly the head names with \(h_x<j\). These are failures outside the claimed mathematical domain, not a claim that the G21 cap 5 is already the largest possible.
+
+
+### R8 ASYMMETRIC-EARLY: A/B hats, a sharp \(R<S\) lower edge, and two fixed candidate pairs
+
+Use the same true eight-head ideal \(H_g=(0,0,1,1,5,5,g,55)\) with actual \(a,b,u,v,R,S,G,T\), \(g=21,23\). Every genuine minimal exterior point here waits for \(a,b,u\). In a fixed true exterior word, call \(h_R=0\) **A** and \(h_S=0\) **B**, allowing both. In these tests the fixed pair probability is \(P_E(R<S)\), **not** the original two-event score in FIRST-3 or LOW. Put \(q=h_v,r=h_R,s=h_S,m=h_G,n=h_T\). In A, a late \(S\) forces \(T\) to wait in a hole at or after \(S\)'s, but not \(G\); that block has \(R<S\) in every restoration. In B, a late \(R\) delays both \(G,T\); that block has \(S<R\) in every restoration. A fixed positive \(v\) hole carries exact multiplicity \(1+c_k\) on a true bottom order, with \(c_k\) the count of same-hole late head names. This preserves the score and counts every legal tie order.
+
+**Sharp B lower edge for G21, with actual caps.** For a fixed B word assume \(m\le5,\ q\le3,\ n\le7\); \(r\le\min(m,n)=u_0\) makes the separate D9 \(R\)-cap redundant. On the shared both-\(R,S\)-early bank the short matrices for \((Z,N_{RS})\) are those of PAIR-SWITCH above. If \(R\) is instead late at \(i\), let \(a_i=m-i+1,b_i=n-i+1,u_i=u_0-i+1\), and \(M_i=a_i b_i+u_i\). Both later roofs can use their respective windows starting at the true \(R\) hole (same-slot \(R\) must be first). The \(v\)-early weight is \(M_i\); for actual late \(v\) hole \(k\) the exact weight is
+\[
+ M_i(1+[i=k])+[i\le k\le m](b_i+[k\le n])+[i\le k\le n](a_i+[k\le m]).
+\]
+Multiply by the early-head counts \(15\) or \(4\), respectively; every such restoration has zero \(R<S\) hit. These formulas and the shared bank are a complete B count.
+
+For \(F=3N_{RS}-Z\) increasing the allowed \(R\) cutoff adds only strictly negative rows, so take \(r=u_0\) for its lower bound. The \(v\)-early contribution is \(157+105n+29m+24(mn+u_0)-15\sum_i M_i\). For \(1\le k\le r\) the extra tie-weight sum in the displayed formula telescopes to \(mn+m+n+u_0+2\), independent of \(k\). The corresponding total \(v\)-late contribution is \(23+18(n+1)+5(m+1)+(mn+m+n+u_0+2)-4\sum_i M_i\). For \(k>r\) use the displayed weight directly with the shared-bank fine hats \(m+[k\le m],n+[k\le n]\). To check the endpoint algebra without a sign sieve over the full box: hold \(u_0\) fixed and let the larger of \(m,n\) vary, the other staying \(u_0\). Then \(\sum_i M_i=\sum_{j=1}^{u_0}(j^2+(|m-n|+1)j)\), affine in the varying coordinate. Below \(u_0=3\) its only possible indicator breaks are at the late holes \(k\le3\), so use the integer endpoints \(u_0\), the corresponding cap, and 1,2,3 when in range, for \(q=0,1,2,3\). For \(u_0\ge3\) every \(k\le q\) uses the telescoped formula, affine separately in \(q\) and the varying coordinate, so take their rectangle's corners. This gives:
+
+| \(u_0\) | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---:|---:|---:|---:|---:|---:|
+| Least \(F\) | 157 | 309 | 449 | 547 | 482 | 50 |
+| One minimizing \((q,m,n)\) | (0,0,0) | (0,1,1) | (0,2,2) | (0,3,3) | (3,5,4) | (3,5,7) |
+
+\(Z\) increases with the four caps over their feasible box, and its maximum 8800 occurs at the same point as the uniquely minimal \(F=50\), namely \((q,r,m,n)=(3,5,5,7)\). Hence every such fixed B word has \(P_E(R<S)\ge\mathbf{59/176}\), sharp on the true W4 D9 chain tail `(39,295,807,1839,3887,8063,16255)` with \((Z,N_{RS})=(8800,2950)\). The independent 532-input B cross-check is not part of the endpoint proof. In G23 the added \(b<G\) edge shrinks the \(G\)-early component: at the same old caps, \(F\) drops from \(+50\) to \(-330\); additionally \(m=6,r=6\) are allowed by D9. The true G23 B chain `(39,295,807,1839,3887,7983,16255)` then gives \(3093/10237<1/3\). Conversely the true G21 A chain `(87,343,855,1887,3935,8063,16255)` gives \(2040/2537>2/3\). Thus no two-sided claim for this *fixed* \(R,S\) pair in mixed A/B is made.
+
+**Two preselected pairs on the original whole law.** For an actual exterior word and a fixed late suffix, the actual early set \(I\) is a head ideal containing \(a,b,u\). Its \((Z,N_{ub},N_{bR})\) moments include \(N_{bR}=Z\) when \(R\) is late: all \(b\) are early. They follow by summing legal head orders of the indicated ideal, or by placing a true minimal unused head and counting each hit at its second endpoint. Independent exact table (masks on the physical head, not canonical codes):
+
+| \(I\) mask | G21 \((Z,N_{ub},N_{bR})\) | G23 \((Z,N_{ub},N_{bR})\) |
+|---:|---|---|
+| 7 | (3,1,3) | (3,1,3) |
+| 15 | (8,3,8) | (8,3,8) |
+| 23 | (4,2,3) | (4,2,3) |
+| 31 | (15,8,11) | (15,8,11) |
+| 39 | (4,2,4) | (4,2,4) |
+| 47 | (15,8,15) | (15,8,15) |
+| 55 | (10,6,7) | (10,6,7) |
+| 63 | (48,30,33) | (48,30,33) |
+| 87 | (5,3,3) | (4,2,3) |
+| 95 | (24,15,14) | (19,10,14) |
+| 119 | (18,12,10) | (14,8,10) |
+| 127 | (105,72,57) | (81,48,57) |
+| 183 | (10,6,7) | (10,6,7) |
+| 191 | (58,36,40) | (58,36,40) |
+| 247 | (28,18,17) | (24,14,17) |
+| 255 | (191,126,114) | (163,98,114) |
+
+Every row has \(3N_{ub}\ge Z,\ 35N_{bR}\ge19Z,\ 15N_{ub}+5N_{bR}\le13Z\), and on G23 also \(8N_{ub}\le5Z\). The full head row is always realized (first take a legal entire head order) and is strict in the first inequality. Sum with the actual original late-suffix multiplicities and exterior-word weights. On the broad \(a,b,u\) gate, \(p_{ub}>1/3,\ p_{bR}\ge19/35,\ 3(2/3-p_{ub})+(2/3-p_{bR})\ge1/15\); hence **at least one** of these two fixed candidates has upper clearance \(1/60\). G23 already has \(1/3<p_{ub}\le5/8\). This broad width-free, degree-free result does **not** give a uniform lower clearance: a true arbitrary long exterior chain whose head support is always exactly \(a,b,u\) has the five-late-label row 7 of degree five in the tail length, while every other row is of degree at most four. Consequently \(p_{ub}\to1/3\), \(p_{bR}\to1\). When every genuine minimal exterior point also waits for **at least one of \(R,S\)**, every exterior word is in A or B and rows 7 and 15 are absent. Then \(p_{ub}\ge1/2\); the same two-pair guarantee is genuinely **two-sided** with uniform margin \(1/60\), even without D9, and on G23 \(p_{ub}\in[1/2,5/8]\).
+
+**Independent direct D9 improvement of the broad gate.** With D9 one can pay the only negative \(8N_{ub}-3Z\) row (mask 7, debt 1 per late suffix) by the two disjoint banks at masks 23 and 39, each paying 4 per suffix. For each true \(E\) move the late \(R\) from a mask-7 suffix to the early set, producing a legal mask-23 suffix, since \(a,u\) are already early. With the suffix fixed after the move, its original position had at most \(h_R+2\le8\) options: the \(h_R\) real positive holes can be refined by the only potentially late incomparable names \(S,v\); its true successors never provide further usable positions. Likewise moving \(S\) gives a mask-39 suffix with at most \(h_S+3\le8\) inverse positions (potential late \(R,v,G\)). Thus each of the two disjoint positive banks supplies at least half of the mask-7 debt, on the same \(E\); all other banks are nonnegative. This gives \(p_{ub}\ge3/8\) without the extra A/B disjunction, a lower bound not asserted sharp. Together with the upper-clearance inequality and \(p_{bR}\ge19/35\), it yields the two-sided \(1/60\) guarantee on the broad **D9** gate (and \(p_{ub}\in[3/8,5/8]\) on G23).
+
+This section is a fixed-candidate mechanism, not a proof about all pairs or a native grade. For a real comparison with an earlier candidate list, H21 with tail `(95,383)` is W4 degree 6 and has \(Z=449\), \(N_{RS}=304,N_{GT}=381,N_{ub}=300\) (all three above \(2/3\)), but \(N_{bR}=256\) is balanced. This only refutes that specified three-pair list, not the conjecture. No uniqueness of the two-pair list or other model-ranking claim is used.
