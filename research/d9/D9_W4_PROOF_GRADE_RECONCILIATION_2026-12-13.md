@@ -3230,3 +3230,55 @@ In cid209, by contrast, actual \(T111\) also waits for \(u\), and the original i
 **cid239 r4 mode 0.** Keep the exact full true entrance, support list and cap domain from the already certified mode-0 r3 head, not the exhausted-v assumption of mode-1 r6. With actual names \((a,b,u,v,R,X,Y,Z)\) and \(X<Z\) while \(Y\) does not wait for \(Z\) or vice versa in the head, the new actual price is \(2\delta(vR)+\delta(Yv)+\delta(XY)\). The first-waits-\(v\) and first-misses-\(v\) buckets again have 4,158 and 252 vectors, but the original minima now are **78 / 87**. Within the misses-\(v\) cases 55, 87, 119, 183, 247, the respective minima are \(242,123,131,121,87\). The empty exterior shares the all-zero vector; **4,410** distinct vectors, different score, not a new geometry or the same sign check as r3. True common 255 tops (four) give degree six, in each real exterior order \((Z,NvR,NYv,NXY)=(60,24,18,40)\), price 78. For four true incomparable terminal supports \((95,255,255,255)\) in that order, the true unequal caps \((h_X,h_Y,h_Z)=(1,0,1)\) give \((108,48,30,57)\), price 117.
 
 **Current W4:** paper **51,707 / 52,234 (98.99108%)**, structured finite **211**, unclassified **316**; accepted proof union **51,918 / 52,234 (99.39503%)**. Exactly **six U→F keys / six singleton aliases**; remaining U aliases **416**, \(\mathtt{two\_chain}\) **39 / 45**, \(\mathtt{v\_first}\) **277 / 371**. W5 unchanged.
+
+## W4 original-price finite transfers: ord1135, v_first cid243, and two_chain cid217
+
+These three complete groups are positive W4 U in the independently matched 316-key / 416-alias residual after the [latest six exact original receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/65f84df36732ec6c61ba1b9ba464b4792883eab6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3192-L3232), continuing the [native residual source index](https://github.com/YinzhuCheng/one-third-two-thirds/blob/30bf6759b69af1b126475fcbf6e7a96c959d4202/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L86). Ranks in that prestate are 11 and 17 in \(\mathtt{two\_chain}\) for cid328 and cid217, and 12 in \(\mathtt{v\_first}\) for cid243. None overlaps the accepted key/alias groups. All three are 085 phase/mode \(0/0\), using frozen \(\mathtt{two\_chain}\) member SHA-256 \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\) or \(\mathtt{v\_first}\) member SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\), respectively.
+
+| Whole group | Zero-based source location | True original / colex |
+|---|---|---|
+| two_chain cid328 r1, ord1135 | \(\mathtt{records[327].rows[0]}\), flat 1134 | \(\mathtt{012345678}\) / \(\mathtt{[[3,2],[14,1]]}\) |
+| v_first cid243 r1+r2 | \(\mathtt{records[242].rows[0]/[1]}\) | \(\mathtt{012345678}/\mathtt{012345687}\), both \(\mathtt{[[3,1],[5,1],[14,1]]}\) |
+| two_chain cid217 r1+r2, ord795/796 | \(\mathtt{records[216].rows[0]/[1]}\), flats 794/795 | \(\mathtt{01234576}/\mathtt{01234567}\), both \(\mathtt{[[3,2],[13,1]]}\) |
+
+Compact JSON plus LF typed / complete raw group / complete colex group SHA-256:
+- cid328: `5ec3bcc7db2079fee3f39b7a027d5e96f303e884835ef0b1e0e71c58b165f471` / `34030e9bd9527b1c1913891e544bd4420529c008d128fe78354632ac92e90d66` / `475b2715cec78126b2773de53736a3e31b13724ff3aa9eac2ac483e9e9ae2811`.
+- cid243: `39ad00ded382ae95f15859dd1b67917a79f9c73e107de58f51a7f62a3a3f98ed` / `6e745c7695a76653fee06ae3c49e5e873e5d3c52b88ba14dd7022a017f74644b` / `1aa9d6a3df9cdba21c98eaa9e2634a5c94f0e08c4ea6f144e7784b23d38ed0b8`.
+- cid217: `15180e5fe84eaf58f39fdc6e3c0b10e02c6cb4864f15e62d30e470d022c2e713` / `05527a3951abf8082ab7011688c10f96568a187835e506b45b160cdf75285c44` / `9049b14ffa2abf98bc4a80fae1d27cbdb00c07bc38a048721e8522f95268d6bd`.
+
+**Original-law count for all three groups.** Keep each actual retained head ideal and a complete genuine exterior word. At exterior hole \(k\), a named head step is legal iff its true predecessors are already placed and \(k\le h_x\); advance the exterior only if all unplaced head caps exceed \(k\). Every legal same-hole name order gets a separate path. The score of each path is computed by recording the true named comparison hit when its second name is added. For each cap vector we sum the integer original score over all such paths. Head edges force nondecreasing caps; D9 bounds them after subtracting genuine head incomparabilities. In all three, the all-zero cap vector already represents the empty exterior. Neither assigning independence to distinct roofs nor requiring a minority hypothesis is part of the argument.
+
+### ord1135: one original price on the true S13/H15 head
+
+The physical head \((a,b,u,v,c,R,S,H,T)\) is \((0,0,1,1,2,7,13,15,207)\). The original price is \(2\delta(vu)+\delta(HS)\). True \(T207\) waits for both \(S,H\), but misses \(c,R\). The native weak-upset gives \(h_a=0\), and the genuine four-antichain \(\{c,R,S,H\}\) forces a zero cap for at least one of these four. Enumerate caps bounded by \((0,5,6,5,2,4,5,6,7)\). The first-zero buckets \(c,R,S,H\) have \(4788/840/556/200\) vectors and minima \(561/648/828/2556\), so **6,384** in the broad proof with min **561**. As a separate stricter sieve, when a true first point misses \(c\) and either of \(S,H\) it also misses \(T\). Its complete head support is then at most 175 and would preempt the actual ninth T207 in full \(K_c\). The narrowed counts are \(4788/16/64/0\), **4,868** in all; the broad sign proof suffices. A genuine common maximal point 511 gives \((Z,Nvu,NHS)=(482,220,229)\) and 561. The true distinct continuation 239 instead gives \((986,445,468)\) and 1,116, without identifying the two real roof names.
+
+### cid243: two opposite roof comparisons, one normalized key
+
+Using physical names \((a,b,u,v,R,S,X,H,T)\), the true head is \((0,0,1,1,3,3,19,119,119)\). These are the two original prices \(\delta(vu)+\delta(Rv)+\delta(TH)\) and \(\delta(vu)+\delta(Rv)+\delta(HT)\). The native lower ideal gives a first point above \(a\) and waits at least one of \(b,u,v\). If it misses \(v\) then it is in the actual complete \(K_v\); a full mask below 119 would preempt the first true D119 after the real first seven. The real remaining miss-\(v\) support masks are \(119,247,375,503\). Full caps \((0,6,4,2,6,5,6,7,7)\) and the true head relations give:
+
+| First gate | Distinct labelled caps | Minimum r1 | Minimum r2 |
+|---|---:|---:|---:|
+| Waits for \(v\), including all-zero | 22,472 | 690 | 690 |
+| 119, misses both roofs | 98 | 2,313 | 2,313 |
+| 247, waits for \(H\) only among roofs | 14 | 810 | 1,503 |
+| 375, waits for \(T\) only among roofs | 14 | 1,503 | 810 |
+| 503, waits for both roofs | 2 | 771 | 771 |
+
+There are **22,600** caps, **6,176** fixed by the swap and **14,388** cap orbits for a joint two-column check, when one exchanges the two labels, hats, and original price columns together. This does not permit arbitrary same-\(E\) renaming. A true common maximal point of full mask 511 gives original price 690 for both; the genuine asymmetric continuation \((247,375,511)\) has width four/degree nine and \(Z=693\) for each order \((247,511,375)\) and \((375,511,247)\), with prices \((810,1503)\) and \((1503,810)\) respectively.
+
+### cid217: same true D45 roof prerequisites, distinct physical directions
+
+For \((a,b,u,v,c,R,S,T)\) the head is \((0,0,1,1,2,13,45,45)\). Both roofs really wait for \(a,u,v,R\), and neither waits for \(b,c\). The actual frozen prices are \(2\delta(vu)+\delta(ST)\) for r1 and \(2\delta(vu)+\delta(TS)\) for r2. The broad native cap envelope uses \(h_a=0,\min(h_b,h_u,h_v)=0\), true monotonicity, and bounds \((0,3,6,6,3,7,6,6)\); there is no \(h_b\le h_S\) or \(h_b\le h_T\). The actual head has width three, so a first-support test from a four-antichain of retained heads would not apply. The narrower true complete \(K_c\) sieve, if the first point misses \(c\), excludes support \(<45\) which would preempt the actual first D45 after the true first six, leaving \(45,47,109,111,173,175,237,239\). The broad checked envelope deliberately retains the other low-support rows.
+
+| True first-support bucket or broadened class | Named caps | Min r1 | Min r2 |
+|---|---:|---:|---:|
+| All-zero / true \(c\)-first nonzero | 1 / 1,091 | 168 / 168 | 168 / 168 |
+| 45 / 47 | 216 / 108 | 648 / 588 | 648 / 588 |
+| 109 / 173 | 36 / 36 | 432 / 216 | 216 / 432 |
+| 111 / 175 | 18 / 18 | 408 / 210 | 210 / 408 |
+| 237 / 239 | 6 / 3 | 216 / 210 | 216 / 210 |
+| Additional low miss-\(c\) class | 6,027 | 75 | 75 |
+
+The broad **7,560** caps have minimum 75, the first-sieve **1,533** have min **168**. Only when retaining both price columns and swapping names and columns jointly do these give **4,872 / 966** cap orbits, with **2,184 / 399** fixed hats respectively. They are not those numbers of orbits of individually tagged hat×direction checks. The genuine example with actual suffix \((127,511,511,511,511)\) has four pairwise incomparable common maximal 511 points, true W4 degree six. Its true D127 waits for \(S,c\) but misses \(T\), giving unequal \((h_S,h_T)=(0,1)\); per real exterior word \((Z,Nvu,NST,NTS,Nba)=(154,77,98,56,40)\), original prices \((294,168)\). The two literal orientations cannot be merged within that real exterior word.
+
+**Current W4:** paper **51,707 / 52,234 (98.99108%)**, structured finite **214**, unclassified **313**; accepted proof union **51,921 / 52,234 (99.40077%)**. Exactly **three U→F keys / five complete aliases**. Remaining U aliases **411**, with \(\mathtt{two\_chain}\) **37 / 42** and \(\mathtt{v\_first}\) **276 / 369**. W5 unchanged.
