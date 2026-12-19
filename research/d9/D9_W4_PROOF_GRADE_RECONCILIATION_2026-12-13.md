@@ -5187,3 +5187,13 @@ For each actual complete exterior order retain the native \(h_a=0,\min(h_b,h_u,h
 True common maxima of mask `1023` give W4 D9 and \((Z,N_{53},N_{45},N_{89},N_{ba})=(390,237,208,234,120)\) in the actual exterior order, so \(J=1101\). A true missed-\(v\) first exterior `1015`, followed by four true common maxima `2047` if a width-four calibration is needed, gives per exterior \((435,282,232,261,135)\), \(J=1281\). Accept one original W4 key at **F**, without taking r2's price, and without claiming W5 grade.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **367**, unclassified **130**, accepted union **52,104 / 52,234 (99.75112%)**. Remaining **169** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **130 / 169**. W5 unchanged.
+
+### W4 phase-0 v-first cid818/r2 (ord2340): separate original three-unit price U→F
+
+One positive W4 U key at incoming v_first rank 72 (130-key / 169-alias family), one frozen original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[817].rows[1]`, flat 2339. Physical head `(0,0,1,1,7,7,23,39,119,375)`, normalized `(0,0,1,1,7,7,23,39,183,439)`. Sole `0123547689` with colex `[[5,1],[6,2]]` gives \(J=\delta(5,3)+2\delta(4,5)\). Complete typed/raw/colex compact JSON+LF SHA-256: `7059fb8174d0ab590b6b4381e304bb81bb5a5976de0ae44df42fd0c788bf2fcb`, `492787a120647e27950c02ab778382d972d61d8bb9b694402f60751534823906`, `d36bbba5f38850a5e9aa0ff3a36b958b7c4b27a4c13e99467b221587caada893`.
+
+Fix the complete actual exterior order. Native \(h_a=0\), the genuine head-edge cutoff relations and D9 caps \((0,6,7,1,6,6,6,4,7,7)\) suffice, without an extra fork, width, or canonical first-support predicate. The true head-ideal/exterior-cursor calculation with legitimate named same-hole orders gives **30,444** necessary profiles, minimum **714** for \(3W-3Z\). The separately checked tighter native envelope has 15,262 profiles with the same minimum. These are two envelopes for the same original price, not two native gains.
+
+The true bare head gives \((Z,N_{53},N_{45},N_{ba})=(312,186,182,96)\), hence 714. Four true common maxima with support `1023` give exact W4, retaining these same counts per actual exterior order. Accept one separate W4 key at **F**, not r1 and not W5.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **368**, unclassified **129**, accepted union **52,105 / 52,234 (99.75303%)**. Remaining **168** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **129 / 168**. W5 unchanged.
