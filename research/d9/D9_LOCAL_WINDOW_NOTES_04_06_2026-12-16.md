@@ -4716,3 +4716,67 @@ For a fixed real word with \(L\) deleted and \(T\) beyond its window, whenever t
 attains the early-\(S\) bound \(M/W=2/3\). For \(p=q=1\), the prices increase \(18\to21\); for \(p=3,q=2\) they are equal at 51; for \(p=2,q=1\) they decrease \(33\to30\). Hence early \(S\) alone does not give monotonicity for arbitrary nonnegative weights. If early \(S\) is removed, the same head with tail \((5,29,61,127,127,127,127,127)\) is W5 \(\Delta6\), \(h_L,h_T,h_S=(0,3,1)\), \(\nu(L)=3\), and the raw tuple is \((35,28,9,16,26,17,12)\). Although \(p=10,q=7\) satisfies the \(2/3\) coefficient guard, the original prices decrease \(434\to431\). Thus the true \(S\)-cutoff qualification cannot be omitted.
 
 Source: independent audit of the same-word roof-window comparison and its separate real controls. The agreement of equal weights on particular native references does not imply the complete native W5 domain satisfies the hypotheses. Neither this comparison nor the 11/r7 notes changes any W4/W5 grade, proof-union count or residual roster.
+
+### D21 and D23: separate original 12/r1 and 13/r1 entrance proofs
+
+In both frozen 085 phase-0/mode-0 cases the physical order of names is \((a,b,u,v,R,T)=(0,1,2,3,4,5)\) and the reference word is \(\mathtt{012435}\). The distinguished point in the actual \(K_v\) is **physical 3**, the point at position 4 in the zero-based normalized reference, not physical 4. For 12/r1 (flat85/ord86) use the true head \(H_{21}=(0,0,1,1,5,21)\), frozen colex \([[1,1],[5,2]]\) and original \(J_{12}=\delta(u,b)+2\delta(v,R)\). For 13/r1 (flat90/ord91) use \(H_{23}=(0,0,1,1,5,23)\), colex \([[1,2],[5,3]]\) and original \(J_{13}=2\delta(u,b)+3\delta(v,R)\). The edge \(b<T\) is true in \(H_{23}\) and absent from \(H_{21}\); neither proof is a merger of the two original prices. Write all moments on a **fixed true complete exterior word \(E\)**. Each head is required to be the real initial ideal of the complete canonical \(K_v\); the late-\(v\) estimates use only the genuine degree cap on \(v\), which gives \(h_v\le5\) in D9. There is no supplementary strict minority assumption.
+
+#### 12/r1: original score positive in both true entrances
+
+**First exterior name misses \(v\).** The true first name \(F\) belongs to complete \(K_v\). If \(F\) waits for \(T\), it waits for \(a,u,R\); if it misses \(T\) and also \(R\), its full support is at most 7 and strictly preempts the true \(D21\) in the original canonical sequence. Thus \(a,u,R\) are always actually strong-early in this entrance. Let \(B=h_b,\ V=h_v,\ L=h_T\). Keep the genuine \(T\) position, and restore \(b,v\). The signed group totals are:
+
+| Actual positions of \(b,v\) | \(T\) early | \(T\) at a fixed true late gap |
+|---|---:|---:|
+| both early | 45 | 39 |
+| \(b\) early, \(v\) at a fixed late gap | \(-6\) | \(-6(1+[v,T\text{ share a gap}])\) |
+| \(b\) at a fixed late gap, \(v\) early | \(12\) | \(12(1+[b,T\text{ share a gap}])\) |
+| both late | 0 | 0 |
+
+For example the both-early base chain has length \(m=4\) or 3; inserting \(v\) after \(a\) and then the free \(b\) gives \(Z=m(m+2),\ N_{ub}=m^2-1,\ N_{vR}=2(m+2)\). With both late one has \(u<b\) and not \(v<R\), so the raw score is zero per word. In shared gaps the distinct named orders count separately. It follows that
+\[
+ J_{12}(E)=45+39L-6\big(V(1+L)+\min(V,L)\big)
+               +12\big(B(1+L)+\min(B,L)\big)\ \ge 15+3L.
+\]
+When the actual first support is exactly 21, both \(B,L\ge1\); the same exact expression gives \(J_{12}\ge39+21L-6\min(5,L)\ge54\).
+
+**First exterior name waits for \(v\), or \(E\) is empty.** Fix the complete true word with \(v\) removed. Restore it in its actual early slots after \(a\) (up to the first exterior, or to the end for the empty word). If \(u<b\), each slot contributes 0 or 6. If \(b<u\), its score is \(+3\) before \(R\) and \(-3\) after \(R\). When \(R\) is late there is no debt; when \(R\) is early the chain \(a<u<R\) gives at least two genuine slots before \(R\), while at most one early head name \(T\) remains after \(R\), giving at most two slots of debt. Every retained bottom pays within the same \(E\). All fully early bottom words can also be grouped on their own and give the exact original 45, already included in this sum, hence \(J_{12}\ge45\) in this entrance. The \(15\) lower bound for the two entrances together is sharp.
+
+**True model controls for this price.** The table records \((Z,N_{ub},N_{vR},N_{ba},N_{uv})\) for an actual fixed exterior order. The \(+2047^{\times5}\) notation means five genuinely incomparable common maxima over the preceding true graph.
+
+| Absolute-mask tail | True width / max degree | Raw tuple | \(J_{12}\) |
+|---|---:|---|---:|
+| \(21,21\) | 5 / 7 | \((144,105,48,18,120)\) | 171 |
+| \(21,119,247,503,1015,+2047^{\times5}\) | 5 / 9 | \((118,80,28,18,104)\) | 54 |
+| \(9,9,9\) | 5 / 8 | \((315,210,270,35,135)\) | 1,305 |
+| \(55,119,247,503,1015,+2047^{\times5}\) | 5 / 9 | \((49,30,12,9,43)\) | 15 |
+
+The support-21 chain has \((B,V,L)=(1,5,1)\) and the true two \(D21\) candidates allow the original \(T\) first. The support-55 chain has \((B,V,L)=(0,5,0)\). **Three** mutually incomparable \(D21\) outsiders would instead give **width six** via \(\{b,v,T,F_1,F_2,F_3\}\) (degree 8); do not use that geometry as a width-five model. Exact original author receipt `01a28f94-9838-718c-8d03-4014169f18da`, independently signed.
+
+#### 13/r1: early bank \(J_E\ge Z_E+36\), late roof bound \(J_E\ge15\)
+
+**First exterior waits for \(v\), or \(E\) is empty.** Delete \(v\) on the same true bottom and restore it only in legal early gaps after \(a\). With price \(6N_{ub}+9N_{vR}-5Z\), the word scores for both hits, only \(u<b\), only \(v<R\), and neither are \(10,1,4,-5\). If \(u<b\) every restored word pays at least its unit count. If \(b<u\) and \(R\) is late, all the restored words hit \(v<R\); if \(b<u\) and \(R\) is early but \(T\) late, at least two early slots give 4 and only the final slot costs \(-5\), also leaving at least that group's word count. Only \(T\) early needs a combined account. Then \(b<T\) and \(a<u<R<T\) force all remaining head names early, with actual bottoms
+\[
+ (b,a,u,R,T),\quad(a,b,u,R,T),\quad(a,u,b,R,T),\quad(a,u,R,b,T).
+\]
+Their \((Z,J)\) are \((4,-2),(5,2),(5,32),(5,23)\). In particular the negative group is kept and paid by the real \(a,u,b,R,T\) group in this same \(E\); no reuse. This all-early bank is \(Z=19,\ J=55\). All other groups pay at least their own counts, hence \(J_E\ge Z_E+36\), sharp. Exact early author return `01a28f94-5c20-75a0-8469-50923a2effad`, independently signed.
+
+**First exterior misses \(v\).** The genuine \(K_v\) support gate is now \(23\) or \(55\): if \(F\) omits \(T\), a smaller mask preempts the actual \(D23\), and if it waits for \(T\), transitive closure forces \(55\). Thus all of \(a,b,u,R\) precede the first exterior. Fix \(T\). With \(v,T\) both early, only \(v\) late, only \(T\) late, or both late in a fixed legal named order, the raw \((Z,N_{ub},N_{vR})\) are respectively
+\[
+ (19,10,10),\quad(4,2,0),\quad(15,8,10),\quad(4,2,0).
+\]
+For example the late-\(v\) words have the true three-element chain \(a<u<R\) with \(b\) interleaved (and \(b<T\)), yielding four core orders, two \(u<b\) hits, and no \(v<R\). The same-hole options for \(v,T\) are both real. Hence for \(V=h_v,\ L=h_T\),
+\[
+ J_{13}(E)=55-8V+\sum_{\ell=1}^{L}\big(63-8(V+[\ell\le V])\big)\ \ge15+15L
+\]
+using \(V\le5\). The full two-entrance lower bound 15 is therefore sharp, with no retained cutoff/profile sign check. The late roof derivation and models were independently audited.
+
+| Absolute-mask tail | True width / max degree | Same raw tuple as above | \(J_{13}\) |
+|---|---:|---|---:|
+| \(63,63,63,63,63\) | 5 / 4 | \((19,10,10,4,14)\) | 55 |
+| \(9,9,9\) | 5 / 7 | \((245,140,215,35,100)\) | 1,550 |
+| \(23,23,23\) | 5 / 7 | \((124,64,40,28,104)\) | 124 |
+| \(55,119,247,503,1015,+2047^{\times5}\) | 5 / 9 | \((39,20,10,9,34)\) | 15 |
+
+The five-63 model attains the early \(Z_E+36\) bound for every fixed \(E\). The last chain has \(L=0,V=5\) and its fixed complete order gives 15; the five common maxima multiply that whole law by \(5!\) without changing the canonical entrance. In all these examples the physical comparison labels remain those in the frozen original bank.
+
+Only mathematical proof applications are recorded here. Neither prior W4 grade is changed in this note, and a live W5 source or grade for either key has **not** been established by this mechanism transfer. The W5 residual source work remains separate.
