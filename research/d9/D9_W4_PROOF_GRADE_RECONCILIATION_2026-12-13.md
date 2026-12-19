@@ -3282,3 +3282,44 @@ For \((a,b,u,v,c,R,S,T)\) the head is \((0,0,1,1,2,13,45,45)\). Both roofs reall
 The broad **7,560** caps have minimum 75, the first-sieve **1,533** have min **168**. Only when retaining both price columns and swapping names and columns jointly do these give **4,872 / 966** cap orbits, with **2,184 / 399** fixed hats respectively. They are not those numbers of orbits of individually tagged hat×direction checks. The genuine example with actual suffix \((127,511,511,511,511)\) has four pairwise incomparable common maximal 511 points, true W4 degree six. Its true D127 waits for \(S,c\) but misses \(T\), giving unequal \((h_S,h_T)=(0,1)\); per real exterior word \((Z,Nvu,NST,NTS,Nba)=(154,77,98,56,40)\), original prices \((294,168)\). The two literal orientations cannot be merged within that real exterior word.
 
 **Current W4:** paper **51,707 / 52,234 (98.99108%)**, structured finite **214**, unclassified **313**; accepted proof union **51,921 / 52,234 (99.40077%)**. Exactly **three U→F keys / five complete aliases**. Remaining U aliases **411**, with \(\mathtt{two\_chain}\) **37 / 42** and \(\mathtt{v\_first}\) **276 / 369**. W5 unchanged.
+
+## Live W4 original-score intake: cid249 and the two additional m9 references
+
+This W4-only intake is **three U→F keys / four complete aliases**, all frozen 085 phase 0, mode 0. The positive source is the [313-key / 411-alias replay checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/785638c9a814e1a04ef3d32fa31d0f2c6d75616c/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L88); the exact surviving family-slice ranks there are 22 for \(\mathtt{v\_first}\) cid249 and 6 / 28 for the two \(\mathtt{two\_chain}\) keys. The old cid22–24 three-leaf receipt requires physical prefix \((0,0,1,1,1,5)\), not these true \(c\)-rooted heads, and the later m9 intake at lines 3025–3064 is only ord102 in this physical domain. For \(\mathtt{v\_first}\), the earlier cid243 receipt has physical \(G19\), not \(G23\). The three exact typed keys and their full original alias groups do not intersect those receipts or another accepted W4 route.
+
+| Key | Frozen record (flat, zero-based) | Original reference / physical colex | Normalized masks |
+|---|---|---|---|
+| \(\mathtt{v\_first}\) cid249 r1+r2 | \(\mathtt{records[248].rows[0,1]}\) (1029/1030) | \(\mathtt{012345678,\ 012345687}\), both \(\mathtt{[[3,1],[5,1],[13,1]]}\) | \((0,0,1,1,3,3,23,119,119)\) |
+| \(\mathtt{two\_chain}\) ord100/cid22 r3 | \(\mathtt{records[21].rows[2]}\) (99) | \(\mathtt{0123456}\), \(\mathtt{[[1,2],[3,4],[6,5],[9,4],[13,3]]}\) | \((0,0,1,1,2,5,9)\) |
+| \(\mathtt{two\_chain}\) ord101/cid22 r4 | \(\mathtt{records[21].rows[3]}\) (100) | \(\mathtt{0123546}\), \(\mathtt{[[1,4],[3,2],[8,3],[9,6],[12,3]]}\) | \((0,0,1,1,5,2,9)\) |
+
+Compact JSONL + LF SHA-256, in **typed / complete raw alias group / complete colex alias group** order:
+
+- cid249 r1+r2: `28dfd76809ce3baf92649fbb0ab641a3983fea51e94b1267497db290a4bf9b53` / `6b01ec13211473750d5144d691500330196f026a854ca418b609f53d51dd1d6f` / `d666ecc5f49d4eabb1a1d59cd127f42909de1a1f2bbab0ebe0972721a8e58b37`.
+- ord100: `bdeb75d63b030126c7696569132e48e5f1ffb29b85f818f9619059d9bb368625` / `31d09d8ce628e8426e5b4d226f9e45914a9603329080201b20d599f303df6cd4` / `e00fc130b50496a16e5be6d11676c6c05fc7c862fbcfefce40dbf73043839589`.
+- ord101: `f17eab9e0ee20e6e53e95dd765b568e28f138fc78c7f1b1b11ccf1e23c7558f6` / `edef3e5a500e8714e0067efaf15f27dd63f28773102eeb7dc6f4f999caad8b0b` / `cc7b3f03b132fb984fd8b1e06fa27716fd42a220f4c46913e52011c3f1d0c89a`.
+
+**cid249.** Keep the true physical head \((a,b,u,v,R,S,G,H,T)=(0,0,1,1,3,3,23,119,119)\). Its frozen prices are \(J_1=\delta(vu)+\delta(Rv)+\delta(TH)\) and \(J_2=\delta(vu)+\delta(Rv)+\delta(HT)\), with \(\delta(xy)=3\,1[x\prec y]-1\). This is physical colex 13, not cid243's 14. In the native entrance \(h_a=0\); degree nine gives caps \((0,6,5,2,6,5,7,7,7)\), and every genuine head predecessor has cutoff at most its successor's cutoff. In particular \(u<G\) removes the supports 91 and 123 that were allowed with \(G19\). A real first exterior point missing \(v\) has no exterior predecessor and is in complete \(K_v\); if its full support were below 119 it would omit both roofs and could replace the actual first roof at the first lexicographic difference. Closure therefore leaves exactly 119, 247, 375 or 503 in this branch. When the real first waits for \(v\), retain every closed support and include the all-zero box for empty \(E\).
+
+| First gate | Named caps | \(J_1\) min | \(J_2\) min |
+|---|---:|---:|---:|
+| Waits for \(v\) | 20,966 | 243 | 243 |
+| 119 | 98 | 1,089 | 1,089 |
+| 247 | 14 | 300 | 915 |
+| 375 | 14 | 915 | 300 |
+| 503 | 2 | 447 | 447 |
+
+The **21,094** named caps have 6,554 fixed hats and 13,824 orbits only under simultaneous swap of the two roofs and the two price columns. This is not an identification of their actual exterior successor sets in one \(E\). The true exterior chain \((255,767,1791,3839,7935,16127,32511)\) gives W4, degree nine, and roof cutoffs \((0,7)\). Its sole actual exterior word has \((Z,N_{vu},N_{Rv},N_{TH},N_{HT})=(1163,369,731,144,1019)\), giving \(243/2868\). Swapping the entire roof geometry gives the other sharp orientation.
+
+**ord100 and ord101.** Both use real \((a,b,u,v,c,R,S)=(0,0,1,1,2,5,9)\) and the [three m9 first gates](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0668e89c75637ce0ef31f31510264d44aff54c90/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3025-L3064), with \(h_a=0\), cap \((0,4,5,5,4,5,5)\), cutoff monotonicity along every head relation, and \(c,R,v\) priority. Indeed, a true first point missing \(c,R,v\) also misses \(S>v\); with no exterior predecessor its full support is at most 7 and it can preempt the actual seventh support 9 in the complete \(K_c\). Empty \(E\) is all zero, already included.
+
+| Score | \(c\) min, 441 caps | \(R\) min, 294 caps | remaining \(v\) min, 1,680 caps |
+|---|---:|---:|---:|
+| ord100: \(2\delta(ub)+4\delta(vu)+5\delta(cv)+4\delta(Rc)+3\delta(SR)\) | 204 | 705 | 372 |
+| ord101: \(4\delta(ub)+2\delta(vu)+3\delta(Rv)+6\delta(cR)+3\delta(Sc)\) | 612 | 189 | 735 |
+
+The 2,415 physical caps are shared with ord102; the three frozen original scores are distinct and retain three sign columns. Real suffix chains \((31,191,447,959,1983)\) and \((47,175,431,959,1983)\) attain 204 and 189, respectively. In the two score column orders, the respective counts \((Z;\mathbf N)\) are \((516;154,228,192,150,128)\) and \((729;324,282,204,201,253)\). They retain the complete canonical entrance, and appending four pairwise incomparable common maximal 4095 points yields W4 degree nine without changing any of these fixed-word counts.
+
+**Reproduction and grade.** For each true exterior word use its prefix-length cutoffs (number of exterior names before the first actual successor, with equality at that gap permitted). At state \((k,I)\), independently append a named unused head \(x\) exactly when \(D(x)\subseteq I\) and \(k\le h_x\); or advance past the next exterior name exactly when every unplaced head has cutoff \(>k\). Appending per head counts all real same-gap orders separately; on the later endpoint of each fixed comparison count the hit if its chosen earlier endpoint has already appeared. The resulting integer totals give \(3\sum \alpha N-(\sum\alpha)Z\); extending the exterior past all head cutoffs gives a unique terminal continuation. Independent gap/ideal replays reproduce the tables. The positive finite ranges, not the equalities in the calibration models, certify **F**. No historical test calls are counted.
+
+**Current W4:** paper **51,707 / 52,234 (98.99108%)**, structured finite **217**, unclassified **310**; accepted proof union **51,924 / 52,234 (99.40652%)**. Exactly **three U→F keys / four complete aliases**; remaining U aliases **407**, with \(\mathtt{two\_chain}\) **35 / 40** and \(\mathtt{v\_first}\) **275 / 367**. W5 unchanged.
