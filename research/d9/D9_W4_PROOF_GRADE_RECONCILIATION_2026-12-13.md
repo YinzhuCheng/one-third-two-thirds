@@ -5733,3 +5733,50 @@ Genuine W4 reverse-window calibrations for physical \(t=5\) are the tails \((111
 Independent whole-original review needs only the true exchange, true-window identities, and fixed early-head/cut arithmetic above. The former **4,979** necessary-profile sign check for this one key's two actual columns is no longer needed; the wider 11,585 replay was a separate corroborating superset, not an additional dependency to count as removed. One W4 F→P, with both original aliases retained. No change to the number of accepted keys, U, remaining aliases, or W5.
 
 **Current W4:** paper **51,743 / 52,234 (99.06000%)**, structured finite **407**, unclassified **84**, accepted union **52,150 / 52,234 (99.83919%)**. Remaining **109** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **84 / 109**. W5 unchanged.
+
+## Exact W4 cid171/r1: same-exterior-word paper payment (F → P)
+
+One live F key, one sole original alias, from [the exact prior source receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1f18f571fd8d99c0501ce62e9f0b723538a13b57/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5519-L5525). Frozen 085 phase/mode 0/0 `packet[0].records[170].rows[0]`, flat 742 / ordinal 743, sole `01234567`, colex `[[1,2],[5,1],[14,1]]`, true \(H=(a,b,u,v,R,S,X,Y)=(0,0,1,1,5,5,21,23)\), typed `ae5f81f5115b0b58148906861f70bf99ae3ba0f95195f0ec1ad6246e43cfe823`. No change to original physical masks, alias/score, or normalization. The per-word price is \(2\delta(ub)+\delta(Rv)+\delta(YX)=6[ub]+3[Rv]+3[YX]-4\), not the r2 or r3 price.
+
+Fix a complete actual exterior order \(E\); \(h_i\) counts outside names before the first true successor (or the full length if none); \(x=h_X\le5,y=h_Y\le6,h_v\le3,h_S\le4,h_b\le3\), and \(R<_P X,Y,\ u<_P R,S,\ b<_P Y\). If \(E\) is nonempty and \(h_v=0\), its **first** actual exterior name truly waits for \(v\); this does not imply the rest do, or \(K_v=H\). All following counts concern the original \(E\), with actual named ordering within shared holes retained.
+
+### Early \(v\), including genuine late \(u\)
+
+For \(u\) early and \(b\) late, every word pays at least 2. In the remaining early-\(u\) calculation keep \(b\) early. Suppose first \(x\le y\). With \(R\) early, let \(k\ge l\) be the fine gap counts for \(X,Y\) in the prime head window (both after \(R\), \(Y\) also after \(b\)). If \(S\) is early there is no additional split, and if \(S\) occupies a fixed genuine positive outside hole \(s\), put \(x'=x+[s\le x],y'=y+[s\le y]\). With \(S\) early take \(x'=x,y'=y\). Then \(Z=(k+x')(l+y')+(l+x')\), \(N_{YX}=\binom{l+x'+1}{2}\), counting both genuine orders at each shared fine gap once. The fixed \(R\)-early bottom rows on the true labelled heads (48 with \(S\) early, 15 with \(S\) late; \(\sum(6[ub]+3[Rv]-4)=42,3\)) give banks
+\[
+ B=72x^2+42xy+180y+444x+804,\qquad
+ B_s=(45t^2+187t)/2+3tw+30w+131,\quad(t,w)=(x',y').
+\]
+For \(R\) late, the two roofs have a common true release after \(R\); \(S\)-early and fixed-\(S\)-late short head rows have respectively 15 and 8 orders and base-price sums \(-12,-14\). With \(F(z)=z(z+1)/2,\ G(z)=z(z+1)(z+2)/3\), their debts are bounded by \(12(y-x)F(x)\) and \(2G(t)+14dF(t)\), \(d=w-t\), from the original two-roof count with each common fine-hole order retained. This gives guaranteed early-\(u\) balances
+\[
+ C=B-12(y-x)F(x),\qquad
+ L_s=(51t^2+247t)/2+131+(3t+30)d-2G(t)-14dF(t).
+\]
+
+If \(u\) is actually late, the first exterior support is 9 or 11: this word's first point waits for \(v\), but cannot wait for \(u,R,S,X,Y\). Now \(S\) must be late. Words with \(u\prec b\) are again nonnegative. Fix the actual \(S\)-hole \(s\) and actual \(u\)-hole \(i\le\min(x,s)\) for remaining \(b\prec u\) words; there are at most \(3+\min(3,i)\) genuine \(b\)-placements, counting the meaningful ordering at equality. \(R\) follows \(u\), and both roof windows start after the real \(R\); \(Y\)'s extra \(b\) requirement is already fulfilled. A remaining pair of real window lengths \(m,m+d\) incurs debt at most \(5m(m+1)/2+4dm\), with original shared-slot multiplicity. Hence at each real \(S\)-hole the debt is at most
+\[
+ A_s=\sum_{i=1}^{\min(x,s)}(3+\min(3,i))
+       \left[\tfrac52G(t-i+1)+4dF(t-i+1)\right].
+\]
+It is paid only using that actual \(S\)-hole's early-\(u\) bank. The resulting lower bound is \(C+\sum_{s=1}^{4}\min(0,L_s-A_s)\); nonexisting \(S\)-holes contribute no actual debt and may be given the same conservative negative part for the bound. For fixed \(x,s\), \(t\) is fixed and \(L_s-A_s\) is affine in \(d\), whose extreme values are at \(y=x,6\). For \(x\ne4\), put \(C\) at \(y=x\) and use the worse clipped endpoint separately in each \(s\)-term. For \(x=4\), both indicators are 1 for \(s\le4\), so the full bound is concave in \(y\), with endpoints \(4496,384\). Direct evaluation of these six scalar cases \(x=0,\ldots,5\) gives **\(804,1542,2000,944,384,581\)**.
+
+For \(x>y\), first count the subset of the same original words with \(X\) truncated at \(y\); \(h_R\le h_Y\) preserves all required real \(R\)-positions. Every newly restored \(X\) follows \(Y\). For a fixed actual \(S\)-hole, the extra late-\(u\) cost is bounded by \(6\sum_{i\le t}F(i)=t(t+1)(t+2)\le42t\) per new fine slot, \(t\le5\) in the truncated count. Its corresponding early-\(u\)/\(R\) price pays \(68+48t\) at the same real slot, and the other early groups do not incur debt. Thus restoring \(X\)'s true full cap does not lower the bound. Every early-\(v\) real \(E\) has score at least 384 (not asserted sharp).
+
+### Late \(v\): actual first support and same-hole payments
+
+The real first outside point misses \(v\), so appears in complete \(K_v\). If it also misses \(Y\), a support smaller than 23 can preempt the eighth true head; support 23 itself misses the true four-antichain \(\{v,S,X,Y\}\), creating a forbidden fifth member. A point waiting for \(Y\) has support greater than 23. Requiring closed true head support, waiting for \(a\), and hitting each actual four-antichain (masks 58,106,232), gives precisely twelve necessary masks **37,39,53,55,85,87,117,119,151,183,215,247**. We need only necessity, not that each mask is canonically realizable. All force \(a,u\) early; only 37/39 allow \(R\) late, and then force \(S\) early. Again actual \(b\) late already gives at least 2 per word. If \(R,b\) are early, fix the actual early/late positions and names of \(v,S\). Write \(Z_*=tw+\min(t,w), N_*=\) true \(Y\prec X\) hits in the two common late-window initial segments of lengths \(t,w\). The same fixed short head arithmetic gives the following original layer prices:
+ 
+| Actual \((v,S)\) | Price with \(R,b\) early |
+|---|---|
+| early, early | \(804+330t+180w+42Z_*+144N_*\) |
+| late, early | \(163+76t+54w+26Z_*+30N_*\) |
+| early, late | \(131+68t+30w+3Z_*+45N_*\) |
+| late, late | \(33+20t+13w+8Z_*+12N_*\) |
+
+The late-\(R\) option has \(S\) early. With early \(v\), put \(t=x,w=y\); with \(v\) in genuine positive hole \(i\), put \(t=x+[i\le x],w=y+[i\le y]\). When \(t\le w\) and \(R\) is in actual fine slot \(j\), use \(m=t-j+1\) and \(d=w-t\): the true two-roof row has \(Z=m(m+d+1)\) and \(N_{YX}=m(m+1)/2\). Early \(v\)'s 15 short head orders (8 hitting \(ub\)) give \(21m(m+1)/2-12dm\). Late \(v\)'s four short orders (2 hitting \(ub\)), ignoring the nonnegative \(R\prec v\) part, give at least \(2m(m+1)-4dm\). Summing their debts over actual \(R\) slots gives respectively at most \(12(y-x)F(x)\le72x\) and \(4(w-t)F(t)\le32t\); the same actual \(v\)-layer with early \(R\) pays them out of \(330x\) and \(76t\). If \(t>w\), exchange an actual \(X\prec Y\) by putting \(Y\) earlier and \(X\) in its old slot: the common release after \(R\) and the looser original \(X\) cutoff make this injection legal, including true same-hole orders. It gives \(N_{YX}\ge Z/2\) and there is no debt. The early/early bank 804 and an actual early-\(S,R\) bank 163 for every actual positive \(v\)-hole remain. The same original \(E\) therefore has score at least **\(804+163h_v\)** for late \(v\).
+
+Truth calibrations, in original order \((Z,N_{ub},N_{Rv},N_{YX})\): true W4/D9 \(H+255\) gives \((279,175,168,122)\), price 804, and \(H+247\) gives \((320,200,209,140)\), price 967; both whole examples meet the two original strict ratios. The true \(H+11\) has a late-\(u\) price \(-60\), paid in its complete exterior word (score 1967). The true W4 \(\Delta=7\) two-point tail \((11,39)\) has incomparable exterior names; for actual \(E=(11,39)\), \(h_v=0,h_u=1\), but the complete \(K_v=H+39\) still has the original canonical prefix. Its fixed row \((1640,920,623,768)\) gives 3133; its full law gives \((3036,1776,1398,1416)\) and 6954. A further true chain \((39,383,895)\) pays the genuine late-\(R\) debts in its own real \(v\)-groups, giving 2976 overall for that \(E\).
+
+This independent paper proof uses only fixed short-head moments, fixed scalar endpoints, and the actual same-\(E\) position exchanges/payments. The old **10,908** necessary-cutoff sign replay for this one original obligation is no longer load-bearing. This is one W4 F→P for one alias; no transfer to r2/r3 or W5 and no change to accepted union, U or remaining aliases.
+
+**Current W4:** paper **51,744 / 52,234 (99.06191%)**, structured finite **406**, unclassified **84**, accepted union **52,150 / 52,234 (99.83919%)**. Remaining **109** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **84 / 109**. W5 unchanged.
