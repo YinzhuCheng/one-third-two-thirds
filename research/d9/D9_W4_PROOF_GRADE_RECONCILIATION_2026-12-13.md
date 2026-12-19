@@ -3750,3 +3750,21 @@ The actual exterior chains \((95,223,479,991,2015)\) and \((111,239,495,1007,203
 **Reproduction.** Independently sum head-word/gap weights or count the true placed-head ideal and cursor along each fixed \(E\). A ready named head can be placed at \(k\le h_x\); pass an exterior letter only if every unplaced cap is \(>k\). Inserting the second comparison endpoint counts the original hit, with true same-gap name orders separate. Empty \(E\) shares the all-zero input. Both routes retain finite signs and are graded F only.
 
 **Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **267**, unclassified **249**; accepted proof union **51,985 / 52,234 (99.52330%)**. Remaining **328** aliases, \(\mathtt{two\_chain}\) **4 / 5**, \(\mathtt{v\_first}\) **245 / 323**. W5 unchanged.
+
+## W4 v_first ord372/cid69 r1: exact original score at the D87 entrance
+
+**One W4 U→F key / one complete original alias.** Native frozen 085 v_first phase/mode 0/0, \(\mathtt{records[68].rows[0]}\) flat 371, ord372, sole \(\mathtt{01234567}\), colex \(\mathtt{[[3,1],[5,1],[8,1],[11,1]]}\); physical and normalized masks \((0,0,1,1,3,3,7,87)\). Rank 5 in [the 245-key/323-alias current v_first slice at 249 U](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6c974c1de74c339f69fcd4fbbe30e378ee4ee198/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L120). Exact W4 P/F anti-join is negative. Do not include cid69/r2 or borrow the earlier D71 certificate. Compact LF typed/raw/full-colex SHA-256:
+
+`490c5fe7ed52999b1a2e4336f6a9feee120fec37da87f8075b4280930f93c787` / `764e0b1948e575e417f081701826082c30f3259edfe93c28773fb9e309cfae2a` / `b4f62c5e952806c43455b6077e80fed4578e8c901e8721b198fbb51fb3518c1a`.
+
+
+In \((a,b,u,v,R,S,G,L)\), \(L87\) truly waits for \(R,G\) but not \(S,v\), and the retained original bank is \(\delta(vu)+\delta(Rv)+\delta(SR)+\delta(GS)\). The genuine first support hits both four-antichains with masks 60/120; in particular \(a\) is early (\(u<G\)), so use caps \((0,6,5,3,5,4,6,7)\). A true first missing \(v\) can enter complete \(K_v\), and full mask \(<87\) then strictly preempts the actual eighth D87. Keep an equal-mask first and do not assume further canonical tie pruning. Along each true arrow cutoffs are nondecreasing. Reproduce by appending each truly ready head at a permitted gap \(k\le h_x\), advancing a fixed exterior word only when all still-unplaced head caps are \(>k\), and counting original hits at the second endpoint of the comparison. Distinct legal same-gap orders are separate. Independent sums over 251 legal true head words give the same exact signs.
+
+| Actual first gate | All zero, including empty | Waits for \(v\), nonzero | D87 | D103 | D119 | D215 | D247 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Named cuts | 1 | 6,201 | 84 | 75 | 21 | 12 | 3 |
+| Minimum original score | 283 | 346 | 884 | 694 | 599 | 442 | 347 |
+
+**6,397** named caps, minimum **283**. In the genuine W4 degree-eight tail \((13,479,991,255)\), the first three new names form a chain and the fourth is independent of that chain. With real \(E=(11,8,9,10)\), \((Z,N_{vu},N_{Rv},N_{SR},N_{GS})=(251,71,133,99,126)\), score 283. In the same real model \(E=(8,9,10,11)\) has \(h_R,h_S=1,3\), \((1104,408,396,329,702)\), score 1089. The full strict minority of this example is not a proof requirement.
+
+**Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **268**, unclassified **248**; accepted proof union **51,986 / 52,234 (99.52521%)**. Remaining **327** aliases, \(\mathtt{two\_chain}\) **4 / 5**, \(\mathtt{v\_first}\) **244 / 322**. W5 unchanged.
