@@ -2880,3 +2880,65 @@ Compact JSON plus LF typed / complete raw group without colex / complete colex g
 The r5/r6 prices are exactly the old r4 and r2 *physical price formulae* on this same complete true head; their proven minimum 336 carries over on the whole cap envelope, but their different frozen original keys still need their own source receipt. For r7/r9 evaluate their distinct original comparisons by the same signed ideal recurrence, with actual exterior holes and separate same-hole orders. For the first zero among \(v,R,S,T\), the two minima are respectively \((448,448),(516,516),(744,597),(1115,1115)\) on \(4046,378,315,240\) vectors. The empty exterior has \(Z=344,\ N(cR)=N(cS)=264\), giving 448; it is already in the first bucket. All comparisons keep their original cost, and no \(b\)-minority premise is used. The finite cap input is reused, not four distinct new sign-kernel sizes.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **187**, unclassified **342**; accepted proof union **51,892 / 52,234 (99.34525%)**. Exactly **two U→F keys / four complete original aliases** in this receipt. Remaining U aliases **457**, \(\mathtt{v\_first}\) **293 / 401**, \(\mathtt{two\_chain}\) **49 / 56**. W5 unchanged.
+
+## W4 native cid772, cid773, v_first cid232 and two_chain cid152: four exact U→F keys, eight complete aliases
+
+**Positive W4 originals, not a family transfer.** The \(\mathtt{v\_first}\) and \(\mathtt{two\_chain}\) sources below are frozen 085 phase/mode \(0/0\), respective member SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\) and \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). In the [350-key / 471-alias replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2b1026f037e8e06cbad54a8e2607f632dede11eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L76), the exact \(\mathtt{v\_first}\) ranks were 153 (cid772), 154 (cid773) and 199 (cid232), and the \(\mathtt{two\_chain}\) rank was 42 (cid152). Each entire alias group remains unclassified after the subsequent [v_first receptions](https://github.com/YinzhuCheng/one-third-two-thirds/blob/96fe061d026279dee41b41671b9cdcc5e20c1d07/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2865-L2882) and other distinct original receipts through this prestate. Earlier direct paper treatment of \(\mathtt{v\_first}\) cid232 was of the distinct r1/r3 pair, not the new r2/r4.
+
+| Native group | Exact zero-based raw source; flat | Original word / colex |
+|---|---|---|
+| v_first cid772 r1 | \(\mathtt{records[771].rows[0]}\); 2218 | \(\mathtt{0123456789}\) / \(\mathtt{[[1,4],[4,1],[8,1],[11,3],[15,2]]}\) |
+| v_first cid772 r3 | rows[2]; 2220 | \(\mathtt{0123457689}\) / \(\mathtt{[[1,4],[4,1],[10,1],[11,3],[14,2]]}\) |
+| v_first cid773 r1 | \(\mathtt{records[772].rows[0]}\); 2222 | \(\mathtt{0123456789}\) / \(\mathtt{[[4,1],[11,1],[15,2]]}\) |
+| v_first cid773 r2 | rows[1]; 2223 | \(\mathtt{0123457689}\) / \(\mathtt{[[4,1],[11,1],[14,2]]}\) |
+| v_first cid232 r2 | \(\mathtt{records[231].rows[1]}\); 967 | \(\mathtt{01234657}\) / \(\mathtt{[[8,1]]}\) |
+| v_first cid232 r4 | rows[3]; 969 | \(\mathtt{01235746}\) / \(\mathtt{[[10,1]]}\) |
+| two_chain cid152 r1 | \(\mathtt{records[151].rows[0]}\); 553 | \(\mathtt{01235467}\) / \(\mathtt{[[8,1],[10,1]]}\) |
+| two_chain cid152 r2 | rows[1]; 554 | \(\mathtt{01236457}\) / \(\mathtt{[[8,1],[10,1]]}\) |
+
+Compact JSON plus LF typed / complete raw group / complete colex group SHA-256:
+- cid772: `34f9b982e7831b088618f3e9f85fca81a5dc39631388fda4e308ab5d8b41be5d` / `625080f307c4101710339a47058f90c3e17d21703287078a457a1b89de6a045c` / `11ccdab051bedb638f24e93e2baea3905f1a1d0b3f609b3592d3cfaca71a01b4`.
+- cid773: `c841fb32d234eeac65dacf6821c85b87b7bf693421b519091f148f90b47ec0b6` / `448871d31e2a2480bb4d4299f12f95695989c8ccae16a065ef00c06044788d83` / `68a3e8eba856594257485d8e51a1637c959de2573e367a2a043f8251d8c6826c`.
+- cid232: `945b063bff62b13afa4da71b250507037764c76f47e2e0f90dfdba4cb1c950c4` / `15351c0b7b6b43aa469932c3b975e2395cad22ebf4c7b1b22ccb01632ea009e5` / `dd7a333f8dfef0342941a162042cb35a023aeccc3c429e6af71bce7b8110da9c`.
+- cid152: `ec68d3c463eba50fe0228236d4a9a944caf13ce90371461808c2463abf168f3e` / `c87b3f520fbd28581a7fede22be7ac683965174db08c5c19b3117d5268b73586` / `8790558917b61c9bbb2c70fcbf620cb42a70f6f4e6c7f4cd82bec4fdc920261e`.
+
+**cid772/773: true full \(K_v\) and separate terminal masks.** In physical names \((a,b,u,v,R,S,X,Y,Z,T)\) the first nine true masks are \((0,0,1,1,7,7,23,23,39)\), with actual tenth \(M=247\) for cid772 and \(M=295\) for cid773. For cid772 r1 the original price is \(4\delta(ub)+\delta(Rv)+\delta(XS)+3\delta(YX)+2\delta(ZY)\); for cid773 r1 it is \(\delta(Rv)+\delta(YX)+2\delta(ZY)\). In each second alias only the physical \(X,Y\) roles in the price are exchanged. The numerical envelope is symmetric under exchanging those names and their caps; actual exterior successor sets are not assumed identical.
+
+Use the [same complete native entrance as for cid771](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b6a30218da143f34aa586ff95921f92bed30aa1d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2836-L2863): every actual exterior point is above \(a\) and at least one of \(b,u,v\). A first point's full physical predecessor mask \(d\) is closed on the ten names. It hits the actual four-antichains with masks 232 and 456 for both heads, and additionally 712 for cid773. If it misses \(v\) it belongs to complete \(K_v\); a mask \(d<M\) would not contain \(T\) and would preempt the true tenth in the original canonical entrance. Thus in this branch \(d\ge M\). Enumerate \(h_i=0\) exactly for membership in \(d\), with monotonicity along each actual head predecessor relation and upper caps \((0,6,7,1,6,5,5,5,4,7)\) for 247, \((0,6,7,1,5,5,4,4,5,5)\) for 295. Positive holes are crossed only when each not-yet-inserted head may still be placed after that exterior letter; a legal head can be inserted only after all its true predecessors and within its own cap, with every true same-hole name order counted. Adding a price hit when its second name enters evaluates each unchanged original score on this exact finite envelope.
+
+| First gate | cid772 vectors | Min each alias | cid773 vectors | Min each alias |
+|---|---:|---:|---:|---:|
+| \(>v\), misses \(u\) | 7,824 | 1,429 | 3,552 | 11,316 |
+| \(>u,v\) | 8,484 | 1,646 | 4,464 | 3,346 |
+| Misses \(v\) | 410 | 1,913 | 100 | 3,874 |
+| Distinct vectors | **16,718** | **1,429** | **8,116** | **3,346** |
+
+The empty word gives 1,646 and 3,346 respectively and is already in the all-zero support-1023 vector. Nothing here requires a strict original-law minority.
+
+**v_first cid232: tied true roots, two different roofs.** The physical names \((a,b,u,v,r,s,p,q)\) have true masks \((0,0,1,1,7,7,23,39)\); the two original prices are \(\delta(sp)\) and \(\delta(rq)\). If the actual first exterior point misses \(v\) and both roofs, it must wait for both roots \(r,s\). To see why, a candidate waiting for neither root has full support at most 7 and, lying in complete \(K_v\), could preempt the actual 23 after the true first six. If it waits for only \(r\), its support is at most 23; either it can preempt directly, or it and the genuine \(p\) supply two consecutive feasible 23 entries rather than 23 followed by 39. If it waits only for \(s\), exchange the two truly tied root names in the same canonical initial mask segment: the actual \(q\) and that exterior point then both have the smaller 23 (or an even earlier strict improvement occurs). This changes only the comparison of possible initial complete \(K_v\) masks, not an exterior word or its weighting. Each candidate has no predecessor among real exterior points, and in the tie case neither 23 point requires the other. Hence these cases contradict the complete canonical initial choice.
+
+The native weak-upset makes \(a\) early. Use \(h_v\le3,\ h_r,h_s,h_p,h_q\le6\), \(h_b,h_u\le\min(h_r,h_s)\), \(h_r\le h_p,\ h_s\le h_q\). Put a cap at zero for a true first-point predecessor, and positive for a true omission. The unchanged head-ideal/true-hole recurrence gives:
+
+| First-gate priority | Vectors | Min r2 | Min r4 |
+|---|---:|---:|---:|
+| \(>v\) | 4,368 | 180 | 180 |
+| Misses \(v\), \(>p,q\) | 3 | 207 | 207 |
+| Misses \(v\), among roofs only \(>p\) | 81 | 198 | 345 |
+| Misses \(v\), among roofs only \(>q\) | 81 | 345 | 198 |
+| Misses \(v,p,q\), \(>r,s\) | 108 | 598 | 598 |
+| Distinct vectors, including the all-zero case | **4,641** | **180** | **180** |
+
+**two_chain cid152: all true first gates in a deliberately broader envelope.** The head in physical names \((a,b,u,v,c,R,S,T)\) is \((0,0,1,1,2,7,7,111)\). The original prices are \(\delta(cR)+\delta(Sc)\) and \(\delta(cS)+\delta(Rc)\). The native weak-upset \(P\setminus\uparrow a=\{b,c\}\) makes \(h_a=0\); head-degree bounds give component caps \((7,6,6,4,3,6,6,8)\), together with monotonicity \(h_x\le h_y\) for every actual head relation \(x<y\). The actual four-antichain \(\{v,c,R,S\}\) forces the first point to wait for one of these names, hence a zero cap among them. This check does not require any further canonical preemption restriction. Let the support be the mask of zero caps, and separate the all-zero vector, followed by \(c\)-first and the other three disjoint buckets:
+
+| Bucket | Vectors | Min each original price |
+|---|---:|---:|
+| All zero | 1 | 160 |
+| \(>c\) (excluding all zero) | 3,002 | 290 |
+| Full support 111 | 24 | 376 |
+| Full support 239 | 3 | 188 |
+| Other | 5,400 | 234 |
+| Distinct vectors | **8,430** | **160** |
+
+The finite signs on all four independent native groups are proof-bearing, not paper grading. Every score counted is the corresponding frozen original one.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **191**, unclassified **338**; accepted proof union **51,896 / 52,234 (99.35291%)**. Exactly **four U→F keys / eight complete aliases**. Remaining U aliases **449**: \(\mathtt{two\_chain}\) **48 / 54**, \(\mathtt{v\_first}\) **290 / 395** (keys / aliases). W5 unchanged.
