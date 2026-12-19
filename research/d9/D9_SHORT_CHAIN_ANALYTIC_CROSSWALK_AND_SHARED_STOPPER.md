@@ -2632,3 +2632,36 @@ Retain physical 6 as \(X\). \(E\) is the true chain with one physical \(Y=7\) in
 (N,N(vu),N(cR),N(Rv),N(ba);J)=(6392,3196,646,2533,2244;-51).
 \]
 This is **not** strict \(b\)-minority, and is a counterexample to this stronger fixed-score statement only. Shorten the same true chain to fourteen points to obtain degree \(20\); an actual \(k=15,x=0\) exterior word attains \(J_E=3\), whereas the whole original law has \((5728,2864,608,2272,2016;48)\). Thus \(3\) is a sharp single-exterior certificate at the stated cap, not a claimed sharp full-law total. Neither change modifies any native D9 catalogue grade.
+
+### General final-roof mechanism: exact directional moments and at most six integer points (no catalogue)
+
+Let \(H\) be a true lower ideal and initial segment of the **complete** minimum-predecessor-mask canonical order of \(K_v=P\setminus\uparrow^{\,\mathrm{str}}v\) (delete strict successors of \(v\), not \(v\) itself). Its last physical name is \(y\); assume \(D(y)=H\setminus\{v,y\}\), denoted \(D_0\). Then \(v\parallel y\): \(v\not<y\) by \(y\in K_v\), and the post-\(v\) position of \(y\) excludes \(y<v\). This is a separate mechanism from the preceding roof-budget examples and imports none of their additional private-chain or width restrictions. Fix a complete actual exterior word \(E\) whose first name \(F\) misses \(v\).
+
+**Two true first-support cases.** Since \(H\) is an ideal and \(F\) is the first name in a real exterior extension, \(D(F)\subseteq H\). If \(F\) waits for \(y\), transitivity gives \(D(F)=D_0\cup\{y\}\). Otherwise \(D(F)\subseteq D_0\) and \(F\in K_v\). It is available before the actual choice of last head \(y\); if its support were a proper subset of \(D_0\), its mask would be strictly smaller with the same already-fixed physical labels, contradicting the complete canonical choice. Thus \(D(F)=D_0\) in the second case. Equal masks are retained, not conflated. In both cases all names of \(D_0\) are forced before the true first exterior name; only the two actual head names \(v,y\) may be late. The proof does not say all later exterior names miss \(v\).
+
+**Five fixed original score sums.** For any fixed linear price in physical head comparisons, keep the raw same-head score sums \(A,B_1,C\) with respectively neither late, only \(v\) late, only \(y\) late, and \(a,b\) with both actually late in physical orders \(v<y,\ y<v\), respectively. They are computed on the corresponding true fixed induced head words; \(a,b\) are coefficients, not head labels. Use \(q=h_v\ge1\), \(t=h_y\ge0\) for the numbers of allowable positive exterior gaps before the first actual successor of the corresponding head (with the terminal gap retained if needed). All of \(D_0\) are before those gaps, so each fixed head word restores once per admissible actual gap or gap pair. The common gap contributes each of its two legal *named* orders once. Hence
+\[
+ S(q,t)=\sum_{i=1}^{q}(t-i+1)_+
+       =\tfrac12 p(p+1)+p(t-p),\quad p=\min(q,t),\qquad
+ J_E=A+qB_1+tC+aS(q,t)+bS(t,q).
+\]
+Replacing the two directed coefficients \(a,b\) by their average would omit the exact signed term \(\tfrac12(a-b)\min(q,t)(t-q)\). In particular same-gap symmetry alone says nothing about symmetry of distinct-gap contributions. One sufficient *unbounded* sign test is \(A+B_1>0,\ B_1\ge0,\ a,b\ge0,\ C+a\ge0\) (use \(S(q,t)\ge t\) at \(q\ge1\)); that test is not necessary for bounded D9.
+
+**Bounded sign check.** In true D9, \(Q=9-\deg_{\mathrm{inc},H}(v)\), \(T=9-\deg_{\mathrm{inc},H}(y)\) give necessary cutoffs \(1\le q\le Q,\ 0\le t\le T\): every exterior name before a first wait is genuinely incomparable with the head name, because \(H\) is a true ideal. If \(Q<1\) this late entrance is empty; if \(T=0\) minimize \(A+B_1q\) on the integer interval. Otherwise write \(M=\min(Q,T)\), \(L=a+b\). For \(q\le t\) the price is affine in \(t\) at fixed \(q\) (slope \(C+aq\)), and for \(1\le t\le q\) affine in \(q\) at fixed \(t\) (slope \(B_1+bt\)). Thus one needs only the zero line and the following three **one-variable** polynomials on integer \(p=1,\ldots,M\):
+\[
+\begin{array}{c|l}
+(q,t)&J_E\\ \hline
+(p,p)&A+(B_1+C)p+Lp(p+1)/2\\
+(p,T)&A+TC+(B_1+aT+L/2)p+(b-a)p^2/2\\
+(Q,p)&A+QB_1+(C+bQ+L/2)p+(a-b)p^2/2 .
+\end{array}
+\]
+The zero line on \(q=1,\ldots,Q\) is \(A+B_1q\). The split at \(q=t\) is why the upper side cannot be extended into the other triangle when \(Q\ne T\). A convex quadratic needs one nearest integer to its vertex clamped to the allowed interval (either in a nearest tie); a concave quadratic needs its two endpoints and an affine polynomial one endpoint selected by slope. Since the two upper-side quadratic coefficients are opposites, together they need at most three points; with the diagonal's at most two and the zero line's one, this proves the bound **at most six integer points**, for arbitrary signs of the five sums. The minimum so found is exact for the necessary box, not necessarily attainable by a true poset or true canonical exterior word.
+
+**True positive and orientation controls.** For \(H=(0,0,1,1,5,5,55)=(a,b,u,v,R,S,y)\) and reference \(0124563\), take the physical inverse comparison \(\delta(v,y)=3N_{v<y}-Z\). The five fixed sums are \((86,-10,96,20,-10)\); the head gives \(Q=4,T=8\). Over the entire rectangle,
+\(J_E\ge86-10q+(96-10q)t\ge46+56t\).
+The actual chain tail \((119,247,503,1015)\) waits for \(D_0,y\), misses \(v\), and has \((q,t)=(4,0)\), so \(Z=98,N_{v<y}=48,J_E=46\). It is true W4 D9 (the antichain \(\{b,v,R,S\}\) is real), and the full \(K_v\) preserves \(H\); hence this specific lower bound is genuinely sharp. Its negative coefficients are allowed by the bounded theorem.
+
+For the separate **geometric** orientation warning only, \(H'=(0,0,1,1,1,23)\) and true tail \((23,87,215,471,983,2015)\) give a real W4 D9 fixed word with \(q=5,t=6\) for the price \(\delta(y,v)\), \(v=3,y=5\). Its five sums \((-14,16,-30,-8,16)\) and \((S(q,t),S(t,q))=(20,15)\) give \(Z=538,N_{y<v}=168,J=-34\); averaging the directional coefficients incorrectly gives \(+26\). The equal-mask candidates here do not have the same exterior successors, so no assertion is made that this physical head is the complete globally lexicographic canonical prefix. This warning is not a counterexample to the positive calibration or to a native original-key obligation.
+
+Source: C2A true-support/moment return `01a28ee1-c5b4-7643-a18d-a72def136d24` and exact integer-domain return `01a28ee3-d7e6-71f0-95e4-0c23f9c8164c`; independently signed; true model counts checked separately. No old kernel or historical call is charged, and no W4/W5 grade or count moves.
