@@ -4029,3 +4029,66 @@ An independent ideal recurrence counts \(Z=3{,}163{,}464\) complete linear exten
 None of the four head events or 20 cross-arm events lies in the open \((21/50,29/50)\) band. The best cross-arm balance \(\min(p,1-p)\) is \(165826/395433\) at \(i=7,\ j=12\) or \(13\), short of \(21/50\) by \(12793/19771650\). Yet both **within**-\(B\) pairs \(10,11\) and \(12,13\) are exactly balanced at \(1/2\) (numerator \(1{,}581{,}732\) each). Thus this refutes the fixed four-head-plus-all-cross-arm menu in this larger structural class, not existence of a pair at the 21/50 bound or any need to add a pair involving \(C\).
 
 The separate R23-B Q2 claim remains a candidate: its 54 lines across eight arm shapes and 180,802 prefix instances take the entire \(B\)-run for the \(u\)-cut; the two supplied sign patterns do not independently exclude shorter actual \(u\)-cuts. Do not treat those eight shapes as fully proved. This note uses an independently recomputed genuine-poset model, not execution or republication of an outside script. No native width catalogue is changed.
+
+### R26-C: connected width-four and width-five versions of the same finite-menu obstruction
+
+This extends the immediately preceding **R23-B Q3 finite-menu example**, not the native width ledgers or the proved R22-B double-chain family. Keep the five true head names \((a,b,u,v,c)\), \(A=\{5,6,7,8,9\}\), \(B=\{10,11,12,13\}\), and all later names in \(C\). Both models have the following common physical strict predecessor prefix (zero-based labels 0–20):
+\[
+(0,0,1,1,2,13,45,109,237,495,23,23,3095,3095,15391,31775,64543,130559,1023,263167,262143).
+\]
+Append \((819199,917503,1048575)\) for the 24-point model and \((802815,917503,1048575,1048575)\) for the 25-point model. Both vectors are transitively closed. Their widths are respectively four and five: the final labels starting at 20 are pairwise incomparable in each, and the strict-comparability bipartite matching gives the matching chain-cover bound. Both have maximum incomparability degree nine, with a single incomparability component of all 24 or 25 vertices. These are connected models, not ordinal-sum width lifts.
+
+An independent exact ideal recurrence (append any available physical name, add the preceding ideal's count when the second name of a target pair is appended after its first) gives the following complete-extension counts, with \(N(x,y)=\#\{x<y\text{ in the extension}\}\):
+\[
+\begin{array}{c|r|rrrr|r}
+ &Z&N(v,u)&N(c,v)&N(c,u)&N(a,b)&N(10,11)=N(12,13)\\\hline
+\mathrm{W4}&34592736&14524032&14516448&11744112&22220688&17296368\\
+\mathrm{W5}&158056944&66343440&66356064&53671032&101520600&79028472
+\end{array}
+\]
+The 20 physical \(A\times B\) numerators, in order \(N(i,j)\) with \(i\in A\), are constant within each of \(j=10,11\) and \(j=12,13\), with values
+\[
+\begin{array}{c|rr|rr}
+ i&\mathrm{W4}:\ j=10,11&\mathrm{W4}:\ j=12,13&
+ \mathrm{W5}:\ j=10,11&\mathrm{W5}:\ j=12,13\\\hline
+5&22158384&31384832&101175360&143334456\\
+6&14237856&26578576&64995552&121312344\\
+7&8018384&20162080&36619848&91970544\\
+8&3850752&13308624&17621736&60709296\\
+9&1489624&7307320&6854832&33417000
+\end{array}
+\]
+All four head candidates and all 20 cross-arm candidates miss the strict \((21/50,29/50)\) band in both models, checked by the integer comparisons \(21Z<50N<29Z\). The best cross-arm balance occurs at \(i=7,\ j=12\) or \(13\), and is \(450958/1081023\) for W4 and \(1376800/3292853\) for W5. Yet the displayed two *within*-\(B\) comparisons are each exactly \(1/2\). Thus these are counterexamples to the stated candidate menu, not to existence of a balanced pair, nor evidence that \(C\) must supply one.
+
+**The gap in the submitted Q3.** Its stated case split did not handle the case in which the exterior leak-union of the two bottom \(B\) labels has size one and their two upper labels separately leak distinct \(C\) names. A genuine D9, connected, width-three example showing this missing branch has full predecessor masks
+\[
+(0,0,1,1,2,13,45,109,237,495,23,23,3095,3095,2047,24575,28671).
+\]
+For example, exterior 14 misses 11 (the only bottom-label leak), and exterior 15 and 16 respectively miss 13 and 12 while waiting for the other upper label. This example actually has the head pair \((v,u)\) in the target band, \(N(v,u)/Z=33316/73220\), so it is a coverage countercontrol, not a full-family probability counterexample. The missing symmetric branch is repaired below. There is no claim about the asymmetric setting or general 8/19 beyond the explicitly stated subclass. Only the verified maths is archived; no outside code or attachment is republished, and no formal grade changes.
+
+### R26-C Q3 repair: one fixed within-B pair in the symmetric-head-2 subclass
+
+**Structural domain.** Use the real five-point head \((a,b,u,v,c)=(0,1,2,3,4)\) with complete predecessor masks \((0,0,1,1,2)\), the real five-point \(A\) chain with masks \((13,45,109,237,495)\), and \(B=\{10,11,12,13\}\) with \(10\parallel11,\ 12\parallel13\) and both bottom labels below both top labels. The two arms are incomparable to each other and are true ideals after the head is removed. All \(B\) points wait for \(a,b,c\) and miss \(v\). The additional symmetry hypothesis is that \(u\) (physical 2) is either genuinely below **all** four \(B\) points or incomparable to **all** four of them. Every \(C\) point waits for the complete support \(27=\{a,b,v,c\}\) and at least one arm point. Work in the original full D9 poset, with no width or connectivity restriction. The conclusion below chooses one pair of named points within \(B\) for that poset, fixed before any exterior word is exposed.
+
+Write \(I_j=\{x\in C:x\parallel j\}\). No point in \(C\) can precede \(B\), hence \(I_{10}\cup I_{11}\subseteq I_{12}\cap I_{13}\). Each \(B\) point already misses the five \(A\) points, \(v\), and its equal-rank sibling, so \(|I_j|\le2\) when \(u<B\), and \(|I_j|\le1\) when \(u\parallel B\). Equal \(I_{10},I_{11}\) give true bottom twins; equal \(I_{12},I_{13}\) give true top twins, hence a fixed pair at \(1/2\) by swapping identical true positions. A bottom-leak union of size zero forces the first equality; size two forces the second. In the \(u\parallel B\) case a size-one union similarly forces equal top leaks.
+
+Otherwise \(u<B\), and by choosing the bottom names once in the statement \(I_{10}=\varnothing,I_{11}=\{c_1\}\). The top sets are unequal and each contains \(c_1\); after possibly choosing the top names once, the only remaining patterns are the six-point case \(I_{12}=\{c_1\},\, I_{13}=\{c_1,c_2\}\), and the repaired seven-point case \(I_{12}=\{c_1,c_2\},\,I_{13}=\{c_1,c_3\}\) with distinct \(c_2,c_3\). These label choices depend only on the true poset, not on a fibre.
+
+**True fixed fibres.** In each case delete \(Q\), the four \(B\) names and the two or three displayed \(C\) names. In the true original order, all four \(B\) names have the same outside predecessors \(\{a,b,u,c\}\) and the same outside successors \(C'=C\setminus Q\); all exterior \(C'\) names must really wait for all \(B\). Each deleted \(c_i\) waits for some \(B\), and its outside successors are a subset of \(C'\). Therefore in any fixed true outside word its first allowed hole is no earlier than the common first \(B\) hole, and its last allowed hole is no earlier than the last common \(B\) hole. Fix that outside word and the whole nondecreasing multiset of selected raw holes for the six or seven \(Q\) names. Index the actual named positions within the fibre from zero, even for a shared raw gap; different legal orders in it are distinct. In a nonempty fibre every position is at or later than the first \(B\) hole, and the \(B\)-allowed positions form a common initial segment.
+
+Let \(S\) count words with both bottoms before \(c_1\); they split exactly in half by the genuine swap of 10 and 11 (same windows; \(c_1\) remains after both). All remaining words \(X\) have the prefix \(10,c_1,11\): \(c_1\) waits for 10 and is incomparable to 11, and no top or other deleted gate can come before the second bottom. Thus the \(10<11\) fraction in the fibre is \((S/2+X)/(S+X)\). The following assignments use only real windows in the one fibre, to bound \(X\).
+
+**Six labels.** Here \(12<c_2\) and \(13\parallel c_2\). The remaining suffix after \(10,c_1,11\) is one of \((12,13,c_2),(13,12,c_2),(12,c_2,13)\). For either of the first two, keep both the top order and \(c_2\)'s position 5; move \(c_1\) to 2,3, or 4, filling the other two places by the top names in order and taking either bottom ordering in 0/1. These are six distinct genuine \(S\) words per chosen \(X\). If \(c_1\parallel c_2\), for the last suffix keep \(c_2\) at 4 and use \(c_1\) at 2,3, or 5, with both bottom orders. These six further words are disjoint by the actual \(c_2\) position. Both maps put top names within their old permitted prefix; moved \(c_1\) is later than its original permitted position and no later than a formerly usable top position, so it still meets its real right deadline. If \(c_1<c_2\) and the last suffix is absent, just use the two first mappings. If \(c_1<c_2\) and the last suffix is present, the last top occupies position 5, so all six positions meet the \(B\) cutoff. Since \(c_1\) was at 1 and \(c_2\) at 4 in that witness, all legal placements of \(c_1,c_2\) in the naked six-name internal order remain in their real windows: \(c_1\) is at least 1 and \(c_2\) at least 4. The fixed short-order count is \(Z=19,N(10,11)=11\) (successively restore an eligible name). Thus the fibre is at most \(11/19\) in this case; the donor cases with six \(S\) per \(X\) give at most \(4/7\). The naked check is a fixed-length moment, not a variable-window search.
+
+**Seven labels, the repaired branch.** Now \(13<c_2,\ 12\parallel c_2\), \(12<c_3,\ 13\parallel c_3\), so \(c_2,c_3\) are incomparable. Each is either above \(c_1\) or incomparable to it, never below it. After the shared \(X\) prefix, group the words by the actual last gate \(h\) in position 6. Write \(g\) for the other gate, \(p<g,\ q<h\) for their respective forced top predecessors. The only viable suffixes in the group are the two BBCC forms \((p,q,g,h),(q,p,g,h)\) and the one BCBC form \((p,g,q,h)\). Both BBCC forms are legal together or absent together by the common \(B\) window. If BCBC is legal, the top at 5 makes 5 a legal \(B\) position; moving \(g\) from 4 to 5 and that top to 4 supplies a legal BBCC word, so both BBCC forms really occur.
+
+- For each BBCC \(X\), fix \(g,h\) at 5,6 and preserve the named top order. Put \(c_1\) in any of 2,3,4, fill the other two positions with the tops, and use either order of the bottom pair at 0,1. This supplies **six** distinct \(S\) restorations.
+- For BCBC \(X\), keep \(g,h\) at 4,6 and the late top at 5. Put \(c_1\) at 2 or 3, the early top at the other position, and use either order of the bottoms at 0,1. This supplies **four** distinct \(S\) restorations.
+
+All maps leave \(c_1\) before both gates and move it to a position no later than an originally available top position, so they preserve its actual upper deadline and all possible true relations to the gates. These images are disjoint and reconstruct their source from the last gate, other gate's position 4 or 5, the named top order and the chosen \(c_1\)/bottom positions. True shared gaps do not identify named layouts. The possible nonzero \(X\) multiplicities per group are therefore 2 and 3, with at least 12 and 16 distinct \(S\) words, respectively. Summing over the disjoint groups gives \(X\le3S/16\), hence
+\[
+ 1/2\ \le\ (S/2+X)/(S+X)\ \le\ 11/19 .
+\]
+Whole-law probability is the count-weighted combination of these bounds over the genuine fibres, not an unweighted average of conditional ratios.
+
+Thus under the stated **head-2 symmetry** the true twin case or the six-/seven-label injection proves a fixed within-\(B\) pair in \([8/19,11/19]\) (in the selected orientation the non-twin bottom pair lies in \([1/2,11/19]\)). For the 17-point coverage control above the three leak labels are \(14,16,15\) in the respective roles \(c_1,c_2,c_3\), and its full count gives \(N(10,11)=37552,N(12,13)=36610,Z=73220\); it confirms that this is a real D9 branch, not that the full-law bound is sharp. Only fixed short fibre counts and named injections are used. No assertion is made about the head-2 asymmetric family, full-law sharpness or any native catalogue grade.
