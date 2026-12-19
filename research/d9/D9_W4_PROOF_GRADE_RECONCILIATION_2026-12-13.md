@@ -2594,3 +2594,41 @@ Compact JSON plus LF typed / complete colex bundle / sorted source-object SHA-25
 **Full paper substitute.** Keep \((a,b,u,v,c,R)\) in the true lower ideal and \(S,H,T\) in the entire actual exterior word \(E\). The native weak-upset condition \(P\setminus\uparrow a=\{b,c\}\) and the full canonical \(K_c\) give the [three exact first gates](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dd137eb596675aed4b0f2c6543c82033cbe20781/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2856-L2860): the first exterior truly waits for \(c\), waits for \(R\) while missing \(c\), or has true full mask 15. Indeed a genuine first point missing \(c,R\) has all predecessors among \(a,b,u,v\), and a mask below 15 would preempt the actual seventh D15. Here the literal \(T207\) waits for both distinct D15 roofs and misses both \(c,R\), so it is not first. The [original true-hole counts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d2c5f307a1fc12ee802db2a406081097275b7fe8/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2700-L2726) give \(3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\ge15\) for every complete \(E\), using the general caps \(h_c\le5,\ h_R\le7\), with no stronger terminal relation or \(b\)-minority premise. Both original words put \(u\prec_T v\prec_T c\prec_T R\), and the chosen three inverted pairs are true incomparabilities. This substitutes a lawful fixed price; it does not prove either stored two-term price positive.
 
 **Current W4:** paper **51,700 / 52,234 (98.97768%)**, structured finite **173**, unclassified **361**; accepted proof union **51,873 / 52,234 (99.30888%)**. Exactly **one U→P key / two complete original aliases**. The unclassified aliases drop from 492 to **490**; remaining W4 \(\mathtt{two\_chain}\) is **60 / 73** and \(\mathtt{v\_first}\) **301 / 417** (keys / aliases). W5 and all other keys are unchanged.
+
+## W4 native two_chain cid146: two exact U→F keys, four original aliases
+
+The frozen 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) member has SHA-256 \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). Both groups have actual names \((a,b,u,v,c,R,S,T)\) and physical full masks \((0,0,1,1,2,7,7,11)\). The original-price memberships, from zero-based \(\mathtt{records[145]}\), are:
+
+| W4 group | Raw position | True original word | Original colex | Original score |
+|---|---|---|---|---|
+| cid146 r2/r16 | ord489, rows[1], flat 488 | \(\mathtt{01234576}\) | \(\mathtt{[[3,3],[15,2]]}\) | \(3\delta(vu)+2\delta(ST)\) |
+| cid146 r2/r16 | ord503, rows[15], flat 502 | \(\mathtt{01234675}\) | \(\mathtt{[[3,3],[14,2]]}\) | \(3\delta(vu)+2\delta(RT)\) |
+| cid146 r7/r8 | ord494, rows[6], flat 493 | \(\mathtt{01234756}\) | \(\mathtt{[[3,3],[14,2]]}\) | \(3\delta(vu)+2\delta(RT)\) |
+| cid146 r7/r8 | ord495, rows[7], flat 494 | \(\mathtt{01234765}\) | \(\mathtt{[[3,3],[15,2]]}\) | \(3\delta(vu)+2\delta(ST)\) |
+
+The respective normalized masks are \((0,0,1,1,2,7,11,7)\) and \((0,0,1,1,2,11,7,7)\). For each key the three compact JSON plus LF SHA-256 are typed / complete raw alias group without colex / complete colex group:
+- ord489/503: \(\mathtt{cbadc9347de56786a390679023f26fef92e27268494198564f9bcd59883e410e}\) / \(\mathtt{d8658cba4df494e296334c5b55f17a872a64a30ed4695f198b0a32849367133f}\) / \(\mathtt{e1da79b84ca46edc29c321b51050037a42c1e8edbd9f9b5e67efb92079951e4e}\).
+- ord494/495: \(\mathtt{08cb9eee1066892da9019890cd989fbe791845107a15ce9fd4c6db423047a403}\) / \(\mathtt{bf2339423ce000f0f2ccbe67ab26c3662a45f94b8d2e17389cb1c222e65d4417}\) / \(\mathtt{3ce5042aa3e52d481913f36cc06ce50efd15e416f1d6e6758c6bc8d6d40e6ef7}\).
+
+**Positive W4 U.** These complete groups occupy positions 10 and 20 in the independently replayed [60-key / 73-alias current W4 two_chain slice](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b04200d33cb3362c70c5fd35ed3dd525c30149aa/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L70). The source replay starts with the frozen 499-key checkpoint, consumes every whole published U exit and the separately received cid355 r1/r2, and leaves these exact groups. The [later frozen ledger tip](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7edaeb3eb88c161f74c3dbdc49831470802525eb/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2588-L2596) agrees. No other cid146 reference and no W5 obligation is included.
+
+**Whole original prices, structured finite.** For any complete true exterior word \(E\), the retained head is a true ideal. In width four the four genuine incomparable heads \(\{c,R,S,T\}\) force every exterior point to wait for at least one of them. They all truly wait for \(b\), so \(h_b=0\) and \(\min(h_c,h_R,h_S,h_T)=0\), where each \(h_x\) is the last possible true insertion hole before the first actual exterior successor (hole 0 before the first exterior point; use the last exterior hole if there is no successor). D9 and the true head relations give
+\[
+  h_c\le3,\qquad h_R,h_S,h_T\le5,\qquad
+  h_u\le\min(h_R,h_S),\qquad h_v\le\min(4,h_T),\qquad h_a\le\min(h_u,h_v).
+\]
+Take the all-zero vector for the empty exterior. For a cap vector, start at \((0,\varnothing)\) with count one in the exterior-hole/head-ideal recurrence. Insert a named head \(x\notin I\) only if its complete predecessor mask lies in \(I\) and \(k\le h_x\). Advance to the next exterior hole only if every unplaced head has cap \(>k\). After the full head has been inserted the fixed exterior suffix is unique. For an event \(xy\), add its hit when \(y\) is inserted with \(x\in I\); every distinct true same-hole name order contributes its own path. Thus with \(X=R,S\), the terminal counts give the exact signed sum \(9N_E(vu)+6N_E(XT)-5Z_E\). No minority premise is used.
+
+The finite envelope and its independent check are:
+
+| First zero among \(c,R,S,T\) (in this priority) | Distinct caps | Minimum \(3\delta(vu)+2\delta(RT)\) | Minimum \(3\delta(vu)+2\delta(ST)\) |
+|---|---:|---:|---:|
+| \(c\) | 2,940 | 549 | 549 |
+| \(R\) | 360 | 948 | 627 |
+| \(S\) | 300 | 627 | 1,313 |
+| \(T\) | 240 | 1,308 | 1,308 |
+| Whole envelope | **3,840** | **549** | **549** |
+
+For the \(RT\) price the minimizing cap is \((0,0,0,0,0,5,0,0)\) and is realized by the true exterior chain of full masks \((223,479,991,2015,4063)\), which waits for all heads except \(R\). Swapping the physical \(R,S\) roles in this calibration only gives the \(ST\) minimizing cap \((0,0,0,0,0,0,5,0)\) with exterior chain \((191,447,959,1983,4031)\). Both have true width four and maximum incomparability degree nine. Each fixed chain gives \((Z_E,N_E(vu),N_E(XT))=(918,423,222)\). This calibration does not identify the real successor sets of \(R,S\) in arbitrary continuations. The 3,840-cap sign check is part of the accepted proof; this is F, not P.
+
+**Current W4:** paper **51,700 / 52,234 (98.97768%)**, structured finite **175**, unclassified **359**, accepted proof union **51,875 / 52,234 (99.31271%)**. Exactly **two U→F keys / four complete original aliases**; unclassified aliases **486**, of which \(\mathtt{two\_chain}\) **58 / 69** and \(\mathtt{v\_first}\) **301 / 417** (keys / aliases). W5 unchanged.
