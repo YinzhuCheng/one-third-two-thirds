@@ -4426,3 +4426,23 @@ The head-ideal/exterior-position recurrence above permits a true head label \(x\
 For true equality one may append a single point of full support 511, or use \(H+(13,525,1549,3597,511)\) with the 511 point first in the genuine exterior word. The latter is W4 D9, with that point incomparable with the four-point outer chain, and all exterior names wait for \(v\) so the original \(K_v\) remains. On this fixed word the complete counts are \((Z,N_{vu},N_{Rv},N_{SR},N_{GS})=(182,50,123,53,76)\), hence 178. This is a whole-item **F** certificate, not a paper replacement or W5 transfer.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **306**, unclassified **195**, accepted union **52,039 / 52,234 (99.62668%)**. Remaining **260** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **192 / 256**. W5 unchanged.
+
+### W4 phase-0 v-first cid72/r2 (ord380): sole original alias U→F
+
+One exact unclassified W4 key and its complete sole alias (v_first rank 7 in the preceding 192-key / 256-alias U family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[71].rows[1]` / flat 379. Actual \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,19,23)\), with `01234576` / `[[3,1],[5,2],[14,1]]` and tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,23,19],0]]`. Compact JSON+LF SHA-256: typed `2ec3aa507ccee869ad9ef55697cd3b4fdf878c5994d8de82ededc587521e9e54`; full raw group `fc856415f2f06ced506e83c50e3a74099a8d98c6ca6f6b1db0ff78093bb014c1`; full colex group `24e9a4deb2ff514739e03ee1872202a06836eba14bd14c562d103082e172ec0e`. This is not the earlier paper receipt for r1, which has a different original word. In actual physical names the score is \(J=\delta(vu)+2\delta(Rv)+\delta(GT)\); there is no last-head transposition in the actual sign calculation.
+
+**Fixed true exterior certificate.** Preserve the real edges, deadlines monotone along those edges, and D9 head caps `(0,6,4,3,6,4,5,6)` after setting \(h_a=0\). The real four-antichains have masks 60, 108 and 232. The first exterior point hits 232, i.e. one of \(v,S,G,T\), all of which wait for \(a\). That hit by itself implies hits on 60 and 108 by true closure (in particular an exterior successor of \(G\) or \(T\) waits for \(R\)). If it misses \(v\), it lies in complete \(K_v\), but waiting for \(S,G\) or \(T\) already forces full support at least 35, so the eighth-point D23 filter does not eliminate any such input. Cross-check without **any** width/first-support filter, while preserving \(h_a=0\) and true edges/caps, gives 17,136 named hats and unchanged minimum. This is a widened sign envelope, not a change of the native entrance.
+
+Use the named head-ideal/exterior-gap recurrence above, plus the independent 381-head-word monotone-gap replay (all legal same-hole orders counted). The exact original sign is \(3(N_{vu}+2N_{Rv}+N_{GT})-4Z\). The all-zero vector is counted once.
+
+| Actual first class | Named hats | Minimum \(J\) |
+|---|---:|---:|
+| All zero | 1 | 1,044 |
+| First waits for \(v\), nonzero | 4,283 | 1,091 |
+| First misses \(v\), waits for \(T\) | 90 | 1,262 |
+| First misses \(v,T\) | 1,635 | 2,135 |
+| Total | **6,009** | **1,044** |
+
+The first minimum is attained with a true 255 top (or the bare head), \((Z,N_{vu},N_{Rv},N_{GT})=(381,141,246,223)\), W4 D9. True single-support models 191,247,119 give the other three minima, respectively. No strict minority condition is invoked. The true 191 exterior has a fixed bottom subgroup scoring \(-8\) but the full word scores 1,091. This is **F**, not a paper route; neither neighboring keys nor W5 are changed.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **307**, unclassified **194**, accepted union **52,040 / 52,234 (99.62859%)**. Remaining **259** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **191 / 255**. W5 unchanged.
