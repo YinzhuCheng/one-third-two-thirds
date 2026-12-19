@@ -4364,3 +4364,23 @@ Use the head-ideal/exterior-position recurrence from the preceding receipt. Add 
 True calibration: add one full-support 255 top. This is W4, has maximum incomparability degree 6 and keeps original complete \(K_v\). Its exterior has all-zero hats; \((Z,N_{Rv},N_{SR},N_{GT},N_{ba})=(190,101,95,95,36)\), so \(J=398\). This certificate does not depend on the earlier compensation tree, make a whole-paper claim, or retire a historical check. No strict minority assumption or change to W5.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **303**, unclassified **198**, accepted union **52,036 / 52,234 (99.62094%)**. Remaining **263** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **195 / 259**. W5 unchanged.
+
+### W4 phase-0 v-first cid69/r2 (ord373): distinct original-score U→F
+
+One exact W4 U key and one complete frozen original alias (v_first rank 5 in the 195-key / 259-alias pre-admission family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`; phase/mode 0/0, zero-based `records[68].rows[1]` / flat 372. Physical names \(a,b,u,v,R,S,G,T\) have masks `(0,0,1,1,3,3,7,87)`. The only alias is `01235467` / `[[3,1],[7,1],[8,1],[10,1]]`, normalized tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,7,103],0]]`. Physical \(T=87\), not 103. Compact JSON+LF SHA-256: typed `9db47dd284f7428a2be8752cdc3150640fb269cf2d64b8650e6235928f6017b4`; full raw group `33621f8395da20654256081fb08d3ce76b401d6fdbd4e92a1d6d08361cb50a1b`; full colex group `ef76a82fcb8250c039dbae88e29ff586e5a817b43cd7ba3a64d0e81e2505e65c`. The preceding r1 (ord372) is already F and has a different word, colex and price; no second receipt for it.
+
+**Whole-exterior score.** The original \(J=\delta(vu)+\delta(Sv)+\delta(RS)+\delta(GR)\) is tested over the true head ideal with a fixed complete exterior word \(E\). The actual first support must hit both true four-antichains of masks 60 and 120. All their members are strictly above \(a\), so \(h_a=0\). True edges give deadline monotonicity, and the D9 head caps are `(0,6,5,3,5,4,6,7)`. The true complete first support is \(m=\sum_{h_i=0}2^i\); if it misses \(v\), it belongs to complete \(K_v\) and has no exterior predecessor. Then \(m<87\) would preempt the actual eighth head, since it omits \(T\) and can be appended after the genuine first seven. Same support 87 is retained in the finite envelope. The smaller fifth-point D3 test is already implied by the retained real antichain conditions. The all-zero vector represents the empty case once.
+
+The preceding head-ideal/position recurrence evaluates \(3(N_{vu}+N_{Sv}+N_{RS}+N_{GR})-4Z\) with true named same-slot orders counted separately. An independent head-word/gap replay and the exact ideal recursion give the following integer counts. Only the D87 first-support test is dropped in the wider sign envelope; this is not a change of native entry conditions or a width-five assertion.
+
+| Case (zero vector listed separately) | D87 filter kept | D87 filter omitted | Minimum original score in both |
+|---|---:|---:|---:|
+| Zero vector | 1 | 1 | 274 |
+| First exterior waits for \(v\) | 6,201 | 6,201 | 319 |
+| First exterior misses \(v\), waits for \(T\) | 15 | 15 | 347 |
+| First exterior misses both \(v,T\) | 180 | 3,375 | 599 |
+| Total | **6,397** | **9,592** | **274** |
+
+**Real models.** True W4 D9 \(H\) with a common full-support 255 top gives exact zero-vector counts \((Z,N_{vu},N_{Sv},N_{RS},N_{GR})=(251,71,110,152,93)\), hence 274. True single exterior supports 223, 247 and 119 give the other three minima. Support 19 is a genuine W4 degree-7 geometry with score 1066 on the fixed names, but first loses the frozen entry by strictly preempting *the eighth* point (19 < 87); it is included only in the wider sign test. A genuine extra support 87, kept as a separately named point, has score 836. The new same-key rerun is evidence for this one admission, not another key, a P change, or retirement of a historical call.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **304**, unclassified **197**, accepted union **52,037 / 52,234 (99.62285%)**. Remaining **262** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **194 / 258**. W5 unchanged.
