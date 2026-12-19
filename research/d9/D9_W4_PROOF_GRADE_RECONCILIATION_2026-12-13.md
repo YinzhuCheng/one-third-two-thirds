@@ -4989,3 +4989,13 @@ Fix an actual complete exterior order. Preserve the native \(h_a=0,\min(h_b,h_u,
 Raising the single \(v\) cutoff to three is outside this D9 proof and supplies another 4,368 necessary profiles, minimum 72. A further relaxation to four allows negative values (abstract minimum \(-15\), and genuine W4 normalized boundary \(-3\)); such examples are not D9 counterexamples and no assertion about a unique degree change in the entire poset is made. Accept only this one exact W4 key at **F**, distinct from r4. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **347**, unclassified **150**, accepted union **52,084 / 52,234 (99.71283%)**. Remaining **197** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **147 / 193**. W5 unchanged.
+
+### W4 phase-0 v-first cid519/r2 (ord1671): original eight-unit price U→F
+
+One positive W4 U key at incoming v_first rank 81 (147-key / 193-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[518].rows[1]`, flat 1670. Physical head `(0,0,1,1,7,7,23,39,87)`; normalized `(0,0,1,1,7,7,23,39,167)`. Sole `012354768`, colex `[[1,4],[5,1],[6,3]]` gives \(4\delta(2,1)+\delta(5,3)+3\delta(4,5)\). Complete typed/raw/colex compact JSON+LF SHA-256: `64e09c259ada2c18eee8331fd9dd9961e9cdcfdacff5e89651c4881d74ad0a06`, `49e48df8e3b650f3b340039d3e2b467b08058c7ae5837c828ab01bb7023ff548`, `451a1ae8d0001f9e360369cb14d2ce7a0f2086ef3ad8848e0e66bf2080755710`.
+
+For each actual complete exterior word use the native \(h_a=0,\min(h_b,h_u,h_v)=0\), true head-edge cutoff order and D9 caps \((0,6,7,2,6,5,6,5,6)\). The true ideal/exterior-cursor count gives \(3W-8Z\) on **16,092** necessary profiles with no width or canonical first-support filter, keeping both named orders in shared legal holes. The \(h_v=0,1,2\) profiles are \(7,188/4,452/4,452\) with independent minima \(722/854/986\). The cutoff domain is shared with r1, not the price.
+
+The actual four common incomparable maxima of mask `511` give W4 D9 and, per complete real exterior order, \((Z,N_{21},N_{53},N_{45},N_{ba})=(230,80,120,138,70)\) hence \(722\). The actual W4 D9 exterior `(47,47,1583,3631,7727,16047)` has two distinct incomparable initial names. At its true order the unweighted root term \(\delta(4,5)\) is \(-615\) but the full original price is \(2445\). Accept this single W4 key at **F**. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **348**, unclassified **149**, accepted union **52,085 / 52,234 (99.71475%)**. Remaining **196** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **146 / 192**. W5 unchanged.
