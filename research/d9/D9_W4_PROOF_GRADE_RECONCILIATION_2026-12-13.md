@@ -3974,3 +3974,28 @@ Use successive gaps \(j\) and the placed true head ideal \(I\). Add \(x\) only w
 These are 1,205 physical cutoff vectors with six original score columns, not six separate old runs. The sign for the whole group is still structured finite. For the r6 late floor, the unaugmented chain beginning with 39 need not preserve the canonical *physical* names of the two D5 roofs. A correct true calibration is to add the masks \((39,111,239,495,1007,2031,21)\) and use that fixed actual exterior order: the final D21 point is a separate true point, and the complete \(K_v\) continues at 21 for the frozen name placement versus 23 if the two D5 names are swapped. This is actual width four, maximum degree nine, and \(h=(0,0,0,1,6,0)\); independent true extension counting gives \(Z=176\), ordered r6 hits \((78,56,86,29)\), \(N_{ba}=35\), and \(J=43\).
 
 **Current W4:** paper **51,728 / 52,234 (99.03128%)**, structured finite **276**, unclassified **230**, accepted union **52,004 / 52,234 (99.55967%)**. Remaining **302** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **227 / 298**. W5 unchanged.
+
+## Phase-zero W4 short v_first: cid3 four original-price singleton finite receipts
+
+**Exact reception.** At the [W4 230-key / 302-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c048ff4fcb1f47151d641ad7ac40c6d6c262c667/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L136), the following four exact native \(\mathtt{v\_first}\) phase/mode \(0/0\) singletons are **four W4 U→F**. From the same SHA-256 frozen packet, `records[2].rows[0:4]`, zero-based flat positions 9–12; physical \((a,b,u,v,R)=(0,0,1,1,5)\). Complete original word, old colex, and transported head agree on the current W4 group recomputation.
+
+| Ordinal / row | Original word / colex | Actual original price | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---|---:|
+| 10 / r1 | `02143` / `[[1,3],[4,2],[5,2]]` | 3δ(bu)+2δ(Rb)+2δ(vR) | `[0,2,1,4]` / `[0,1,0,3,1]` | 211 |
+| 11 / r2 | `02341` / `[[4,2],[5,1]]` | 2δ(bR)+δ(Rv) | `[0,4,1,2]` / `[0,1,1,3,0]` | 225 |
+| 12 / r3 | `02413` / `[[2,1],[4,1]]` | δ(vb)+δ(bR) | `[0,3,1,4]` / `[0,1,3,0,1]` | 223 |
+| 13 / r4 | `02431` / `[[2,1],[5,1]]` | δ(bv)+δ(vR) | `[0,4,1,3]` / `[0,1,3,1,0]` | 227 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 10: `2e639168fc548718da189f29362ae417188cf9f059c4381fd91cac567ed9347c` / `11bacc34b556531b9e27f08de4662958190cd9cf1d6d5aee822a2ea495662adf` / `ea8334c5f01fe57a8c2393ff08b3d8b6d4b2710e6bbce571514c512c93bc078b`.
+- 11: `77840f6528abdac0b5abb519348c60a868b19f23c04c34621add3b6657ff453d` / `e5736ae2508af667f4796315da5f73a85b35b85ec84ac0f39e28efa642ab1f21` / `29494d31516b23a69e85e77a2a9ec0936a26fe2b23f89b27dac108eb01a1fc20`.
+- 12: `7395c26dfad3ca224d8068f813674c91c6945de07032528d04626657b2575b50` / `f466cfc01c46dd279eeea48ffc56f112710027114f4d06f044fe19a0f9619858` / `ff39a0ff06d0ec31cf939b036319272ce36537fc73fb0d3499d2a3eefdb10182`.
+- 13: `de182e4b83eb47ee1c503ec754cf710aef35f97379b2f74779c862df5da21cd1` / `296ca2b13728ecd1e472e64db6fdc1f980175b475fb3ed4b898800b01a5b6007` / `d247c05c95893ac81c1f5097cac2894113601952517a91e43ffdffba8220c102`.
+
+**Finite proof.** With the same true complete exterior and head cutoffs as in the preceding receipt, the D9 raw caps are \((8,5,7,6,7)\). A first exterior missing \(v\) belongs to the complete \(K_v\). If its complete predecessor mask is less than 5, it lacks the head \(R\) and is already legal after the actual first four, so it strictly preempts the true fifth D5. A first exterior missing \(a\) therefore cannot occur (it would have complete support contained in \(\{b\}\)); \(h_a=0\). When \(h_v>0\), the first exterior must wait for \(u\): if not it misses \(R\) too and has mask at most 3. Thus \(h_u=0\) in that gate. With \(h_u\le h_R\), the other, early-\(v\) gate has \(6\sum_{r=0}^{7}(r+1)=216\) vectors including all-zero, and the late-\(v\) gate has \(6\cdot6\cdot8=288\). These necessary caps need not all be achieved by real normalized posets.
+
+The gap/ideal recurrence of the previous receipt, with the four actual scores and all named same-hole orders retained, was independently checked against direct head-word gap counts. The respective minima for ord10/11/12/13 are **42/6/21/27** in the early-\(v\) gate and **12/24/12/20** in the late-\(v\) gate. The 504 different physical cutoff vectors remain load-bearing.
+
+**One separate analytic subdomain of ord11.** If the first exterior waits for \(a,u,v,R\) and only \(b\) can be late, deleting \(b\) gives the three true strings, after \(a\), \(vuR,uvR,uRv\). The five original \(b\)-positions give total 36. Each further allowed \(b\)-slot gives price contributions \(-3,-3,0\), so the true original score is exactly \(36-6h_b\) and positive for \(h_b\le5\). The actual tail \((29,61,125,253,509)\) has maximum degree nine and gives \((Z,N_{bR},N_{Rv},N_{ba})=(30,11,10,3)\), score 6; append 1021 and then 2045 to obtain degrees ten/eleven and scores 0 and \(-6\). They refute only the original price at extended degree, not balance, since \(R\prec v\) still has probability \(1/3\). This identity does not upgrade the full ord11 normed key to paper.
+
+**Current W4:** paper **51,728 / 52,234 (99.03128%)**, structured finite **280**, unclassified **226**, accepted union **52,008 / 52,234 (99.56733%)**. Remaining **298** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **223 / 294**. W5 unchanged.
