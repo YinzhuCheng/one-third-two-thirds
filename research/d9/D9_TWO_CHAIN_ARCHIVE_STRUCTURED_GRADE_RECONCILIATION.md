@@ -1826,3 +1826,57 @@ The four named comparisons are genuine incomparable reversals of \(\mathtt{01234
 
 The table covers all real exterior orders, and the integer sums are recombined with their original extension multiplicities. As a true H9 W5 D9 calibration, the exterior chain \((15,287,831,1855)\) has \((Z,N(ba),D_E)=(7172,2186,4028)\), including a true negative cut subgroup; no claim of positivity on each term is needed. The independent whole-route check uses fixed named head moments, their rank-coefficient envelopes and explicit small-endpoint inequalities in the linked proofs, not the previous per-exterior interval sign grid. Neither the old shared 2051-interval tally nor any V315 flag count measures a new retirement. This is the whole W5 paper route for the legitimate alternate \(D\), not a sign claim for the frozen four-price or an extension of the separate W4 grading receipt.
 
+## W5 ord302 / cid95 r1: original four-price paper proof on the three true first gates
+
+**Frozen native entrance.** Exact 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\), \(\mathtt{records[94].rows[0]}\), flat 301, sole original reference \(\mathtt{01234567}\), physical colex \(\mathtt{[[3,1],[6,1],[9,1],[12,1]]}\). The actual lower ideal on \(a,b,u,v,c,R,S,T\) has complete masks \((0,0,1,1,2,5,7,79)\); in particular \(R\parallel T\) and \(T\) truly waits for \(a,b,u,v,S\), not for \(c\) or \(R\). Keep the original unit bank \(vu,cv,Rc,SR\), writing \(J(w)=3([vu]+[cv]+[Rc]+[SR])-4\) for each original extension \(w\). Fix a complete actual named exterior word \(E\), and let \(h\) denote genuine raw caps at the first actual successor or the physical terminal hole. \(T\) is unpriced but every real \(T\) position and true same-hole order is retained.
+
+**Complete \(K_c\) entrance.** All native exterior points truly succeed \(a\). If an exterior point succeeds none of \(c,R,S\), choose a true minimal such point. No exterior predecessor can exist: by transitivity it would also succeed none of the three. The point cannot succeed \(T\), which has \(S\) below it. Its whole strict mask thus uses only \(a,b,u,v\), at most 15, and the point lies in \(K_c=P\setminus U(c)\). It could be placed at the eighth position of the complete true canonical order, just before the displayed \(T=79\), strictly improving the full mask word. This is forbidden. Hence use the disjoint priority \(c\to R\to S\) of actual first-exterior requirements. The empty word gives \(Z=239,N(ba)=77\) and hits \((69,81,107,142)\), hence \(J_E=241\).
+
+### First exterior truly above \(c\)
+
+Here \(a,b,c\) are early; neither additional \(R\) nor \(S\) predecessors of the first point are ruled out. From the internal incomparable counts, \(h_v\le4,\ h_R\le4,\ h_S\le6,\ h_T\le7\). An early \(T\) forces \(u,v,S\) early and gives the full-early reserve 241 plus 57 for each genuine late \(R\) slot.
+
+First keep \(u\) early and put \(T\) in actual late raw hole \(k\). Set \(y=h_R+[k\le h_R]\), \(z=\min(h_S,k)\), \(q=\min(h_v,k)\). Thus \(y\) includes the real \(T\) split where legal; \(S,v\) must be before \(T\). Let \(A,B\) be the true two-late \(RS,SR\) placement counts (both names' orders retained at a common hole). In the five states \(\varnothing,S,R,RS,SR\), the fixed short head sums for early \(v\) / each real late \(v\) position are
+\[
+(114,43),\quad (-21,2),\quad(56,18),\quad(-23,-6),\quad(37,12).
+\]
+Summing over the actual hot slots, each fixed \(S,R\) in the \(v\)-window splits a real slot once. The negative \(RS\) split terms cost at most \(6q(z+y)\). Hence the incremental late-\(v\) score is at least
+\[
+q(43-4z+12y-6A+12B).
+\]
+When \(y\ge z\) use \(B\ge A\); otherwise \(A=yz-\binom y2,\ B=\binom{y+1}2\), and \(z\le6\) makes the bracket at least \(19-21y+9y^2>0\). The early-\(v\) score is \(114-21z+56y-23A+37B\); it is at least \(114+35z\) when \(y\ge z\) and otherwise equals \(114-21z+(63-23z)y+30y^2\). It is bounded below by \(114-21z\) for \(z\le4\) and by \(-13,-57\) at \(z=5,6\), respectively, by the quadratic minima. Thus if the \(T\) window extends past four holes the first four actual late groups contribute at least \(93+72+51+30=246\), over the three possible debts \(13,57,57\). With a shorter window all actual late groups are positive.
+
+For genuinely late \(u\), fix the same true positions and orders of \(u,R,T\) and restore \(S\); \(R,S,T\) must follow \(u\). Early \(v\) gives \(3+18[SR]\) per \(S\) position. Late \(v\) gives \(6+9[SR]\) before \(u\), and \(-3+9[SR]\) after \(u\). If \(u\) is in raw hole \(i\ge2\), the existence of a bad late \(v\) after \(u\) implies at least \(i\) real slots before \(u\), and at most \(7-i\) after, including the \(R,S\) splits. Even for \(R<S\) the score is then at least \(9i-18\ge0\). If \(i=1\), erase \(S\) and let \(m\le5\) be the late \(v\) positions after \(u\). An \(S\) placement after \(R\) can owe at most \((3m-6)_+\), and there are at most six such actual \(S\) placements. If any exists, placing \(S\) in the same true hole just before \(R\), still after \(u\), is legal and supplies at least \(36+6m\), paying the whole bound \(6(3m-6)_+\). Thus the late-\(u\) account is nonnegative independently of the early-\(u\) account. Together they leave \(J_E\ge241\).
+
+### First exterior truly above \(R\), but not \(c\)
+
+The first point also has to succeed \(S\): if it missed \(S\) it would miss \(T\), and being in \(K_c\) with full mask at most 47 it could be inserted before the marked \(T=79\), again a forbidden genuine preemption. Its actual possible full masks are 103, 111 and 239. Thus \(a,b,u,R,S\) are early. Restore only \(c,v,T\) late, with actual \(v<T\). In late named suffix order
+\[
+ \varnothing,\ c,\ T,\ cT,\ Tc,\ vT,\ vcT,\ vTc,\ cvT,
+\]
+the fixed count / score pairs per truly available layout are
+\[
+(239,241),(44,70),(144,114),(33,36),(33,36),(26,43),(7,2),(7,2),(7,23).
+\]
+These follow by extending the fixed head in admissible name order. Since the first exterior point misses \(c\), the true \(c\)-only late position immediately after that point exists; \(c\) does not block any head successor. The all-early and this independent late group alone give \(241+70=311\); every other group is positive.
+
+### First exterior truly above \(S\), but not \(c,R\)
+
+Now \(a,b,u,S\) are early. Fix the actual set of early labels and the genuine order and holes of the other labels. The fixed low matrices are obtained by summing over the legal early head orders, adding the unchanged \(3\) per true hit and \(-4\) per full word. Except for early mask 71, the respective minimum true layout scores for early masks
+\[
+79,87,95,103,111,119,127,207,223,239,255
+\]
+are
+\[
+1,18,56,2,36,43,114,1,57,70,241
+\]
+on this head; these are fixed name matrices, not comparisons over varying cutoff vectors.
+
+At early mask 71, all of \(c,R,v,T\) are late. Fix the actual \(v,T\) positions and early \(a,b,u,S\) order and delete \(c,R\). The two restored windows have a common first position just after the first actual exterior label and respective lengths \(m\le5,n\le6\). These are their true caps with at most two real splits from \(v,T\). As both \(c,R\) can be restored and both are unblocked by the first exterior point, their common first position exists; the first \(c\) slot is before \(v\). Its marginal count of \(R\)-restorations is maximal (there are \(n+1\), retaining both possible name orders in a shared slot), so \(\Pr(c\prec v)\ge1/m\) in this genuine restored fiber. Counting both same-slot orders gives \(\Pr(R\prec c)=(m+1)/(2(n+1))\) when \(m\le n\), and at least \(1/2\) otherwise. Throughout this group \(S\prec R\) and \(u\prec v\). Thus its average original score is
+\[
+-1+3(\Pr(c\prec v)+\Pr(R\prec c))\ \ge\ 1/35,
+\]
+since in the first case the two fractions are at least \(1/5\) and \(1/7\). This covers the entire mask-71 group, including the three negative fixed late orders, without drawing on another early mask. The legal fully early group still contributes 241, so this true first gate gives \(J_E\ge241\).
+
+**Calibrations and whole original-law conclusion.** Add five distinct mutually incomparable true maximal labels of complete mask 255. This has width five (and maximum incomparable degree six), first gate \(c\) on every \(E\), and the original head remains the true \(K_c\) prefix. Each of its \(5!\) actual exterior orders has \((Z,N(ba),J_E)=(239,77,241)\); this is equality for the first-\(c\) bound. A single true exterior of mask 239, with width four and maximum incomparable degree seven, gives the first-\(R\) equality \((283,88,311)\). A single true exterior of mask 79, interchangeable with the marked \(T\) in the actual \(K_c\), checks the true first-\(S\) case with \((712,224,806)\) and the fixed named head retained. These controls are checks, not a substitution for any true exterior domain. The empty exterior and the three disjoint gates cover the whole W5 original domain; summing original integer counts of the \(E\)-fibers yields the same fixed four-price paper result. No old cutoff-profile sign scan remains in this route; a historical numeric flag count is not a retirement count.
+
