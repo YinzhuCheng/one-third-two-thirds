@@ -3637,3 +3637,34 @@ Every row has \(3N_{ub}\ge Z,\ 35N_{bR}\ge19Z,\ 15N_{ub}+5N_{bR}\le13Z\), and on
 **Independent direct D9 improvement of the broad gate.** With D9 one can pay the only negative \(8N_{ub}-3Z\) row (mask 7, debt 1 per late suffix) by the two disjoint banks at masks 23 and 39, each paying 4 per suffix. For each true \(E\) move the late \(R\) from a mask-7 suffix to the early set, producing a legal mask-23 suffix, since \(a,u\) are already early. With the suffix fixed after the move, its original position had at most \(h_R+2\le8\) options: the \(h_R\) real positive holes can be refined by the only potentially late incomparable names \(S,v\); its true successors never provide further usable positions. Likewise moving \(S\) gives a mask-39 suffix with at most \(h_S+3\le8\) inverse positions (potential late \(R,v,G\)). Thus each of the two disjoint positive banks supplies at least half of the mask-7 debt, on the same \(E\); all other banks are nonnegative. This gives \(p_{ub}\ge3/8\) without the extra A/B disjunction, a lower bound not asserted sharp. Together with the upper-clearance inequality and \(p_{bR}\ge19/35\), it yields the two-sided \(1/60\) guarantee on the broad **D9** gate (and \(p_{ub}\in[3/8,5/8]\) on G23).
 
 This section is a fixed-candidate mechanism, not a proof about all pairs or a native grade. For a real comparison with an earlier candidate list, H21 with tail `(95,383)` is W4 degree 6 and has \(Z=449\), \(N_{RS}=304,N_{GT}=381,N_{ub}=300\) (all three above \(2/3\)), but \(N_{bR}=256\) is balanced. This only refutes that specified three-pair list, not the conjecture. No uniqueness of the two-pair list or other model-ranking claim is used.
+
+### R9 MIDDLE-PAY: upper-\(G\) reduction and first-3 G21 cap six
+
+This is a **first-support 3 only** extension of R8 FIRST-3, for the same true eight-head ideal \(H_g=(0,0,1,1,5,5,g,55)\), original \(J_E=3(N_{ub}+N_{GT})-2Z\) and fixed complete actual exterior word. In particular \(a,b\) are truly early, and \(u,v,R,S,G,T\) have actual positive late windows. The previous FIRST-1 certificate and its finite table are unchanged. Here \(M\) denotes the tested upper limit on the \(G\) hat, not an additional degree or width assumption; individual true window inheritance is kept.
+
+**Why the middle bank decreases in the formal \(G\) cap.** Freeze \(T\) in an actual middle hole \(t\ge2\), with \(m=h_G\ge t\) and \(V=h_v\). Delete \(v\) from the bottom word. Its exact restoration factor is \(1+V+[a<b]+\#\{u,R,S,G,T\text{ in holes }\le V\}\). If \(G\) is put in one additional hole beyond its old cap \(m\), then \(G>T\) and its contribution before restoring \(v\) is \(w=3[u<b]-2\). When \(u\) is late this is \(-2\). When \(u\) is early, fix the other names' real order and sum the allowable zero-hole positions of \(b\). Let \(k_0\in\{0,1,2\}\) be the number of early \(R,S\); these come after \(u\), and \(G,T\) are late. The two slots of \(b\) before \(u\) have weight \(-2\); the \(k_0+1\) slots after \(u\) have weight \(+1\). Bare sum: \(k_0-3<0\). The restoring factor is \(A+[a<b]\) with \(A\) independent of \(b\)'s position, so the restored group contributes
+\[
+ (k_0-3)A+(k_0-1)<0 .
+\]
+Both heads meet the same argument because \(b<G\) is automatic for the additional late \(G\) slot in G23. Thus the sign bank weakly decreases as the **numerical cap parameter** \(m\) is increased at fixed other clipped hats. This compares counting formulas and does not claim a changed cap is realized by the same poset or exterior word. It suffices to use \(m=M\) for each middle hole.
+
+**Two affine regions in the \(v\) cap.** For any genuine seven-head bottom skeleton with \(G\) removed and \(j_T=t\), the contributions of \(G\) strictly after \(T\) are
+\[
+ w\left((m-t)\left(1+V+[a<b]+\#\{u,R,S,T\text{ in holes }\le V\}\right)
+          +\max(0,\min(V,m)-t)\right).
+\]
+Each such slot has the same raw \(w\); the extra term counts exactly the slots at most \(V\). Keep the genuine same-hole orders at \(j_G\le t\) unchanged. For \(V\in[t,M]\) the bottom terms are affine: each step raises the common restoring weight and admits exactly one more \(G\) slot in the indicator. For \(V\ge M\) the extra indicator is saturated, leaving affine growth with the bare-score slope. It is sufficient to check \(V=1,\ldots,t\), the endpoint \(M\), and a single \(M+1\) evaluation for the final slope, without double-counting \(M=t\).
+
+**Smaller reproducible sign kernel.** Use the same true ideal/gap recurrence as FIRST-3, fixing actual \(T=t\), \(b\) early, and the real original event hits. At \(m=M\) enumerate \(t=2,\ldots,M\) and \(1\le U'\le R',S'\le t\), for \(U'=\min(h_u,t)\), \(R'=\min(h_R,t)\), \(S'=\min(h_S,t)\). The count of structural tuples is \(\sum_{t=2}^M\sum_{U'=1}^t(t-U'+1)^2\). Independent named-order and head-ideal checks give:
+
+| Head and tested cap | Reduced tuples | Exact evaluations incl. one final slope evaluation per tuple | Minimum checked middle score | Minimum final slope |
+|---|---:|---:|---:|---:|
+| G21, \(M=5\) | 104 | 600 | 926 | 90 |
+| G23, \(M=6\) | 195 | 1,292 | 233 | 6 |
+| G21, \(M=6\) | 195 | 1,292 | 545 | 30 |
+
+The \(V\in[t,M]\) interval takes its lower bound at an endpoint, and the last region has positive slope. These are smaller **structured finite** certificates, not a paper replacement of every middle sign. The first two rows retain the previous first-3 lower endpoints; FIRST-1's different \(b\)-late kernel is not changed.
+
+**Actual extension and boundary, G21.** The original FIRST-3 paper bank for \(T=0,1\) remains \(1380+202V-(112+22V)m-2\min(V,m)-20\min(V-1,m-1)\). With \(m\le6\) it is minimized at \(m=6,V=1\), giving 776. The new G21 middle row above is positive and \(T>m\) gives \(G<T\) word by word. Thus the whole fixed original score for real first support 3, G21, and \(h_G\le6\) is **at least 776**, sharp at the true chain tail `(3,447,959,1983,4031,8127)` with \((Z,N_{ub},N_{GT})=(2258,1158,606)\), genuine W4 and degree ten. This one-hat extension does not change D9 itself.
+
+For an explicit out-of-scope boundary use G21 with actual first support 3, \(h_u=h_R=h_S=h_T=3,\ h_G=7,\ h_v=V=L\) and a genuine exterior chain of length \(L\ge7\). Each chain point follows all earlier exterior points and exactly the head names whose hats are smaller than its own chain index. The full true count at \(V=7\) is \((23646,8526,7434)\); each further exterior point adds \((1729,609,543)\), by the same restored-\(v\) linearity (all other hats remain fixed). Thus the complete original score is \(602-2V\), with first negative value \(-2\) in **this particular \(V\ge7\) chain family** at \(V=302\), counts \((533701,188181,167619)\), width four and maximum degree 308. This is not a global minimal countermodel statement, nor a D9 or conjecture counterexample. All grades and earlier provenance remain unchanged.
