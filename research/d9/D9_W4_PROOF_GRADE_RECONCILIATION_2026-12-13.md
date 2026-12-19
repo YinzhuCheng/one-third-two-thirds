@@ -5277,3 +5277,13 @@ The [signed r1 envelope](https://github.com/YinzhuCheng/one-third-two-thirds/blo
 A true W4 D9 chain `(767,2815,6911,15103)` gives fixed-exterior \((Z,N_{76},N_{87},N_{ba})=(9561,3362,3699,2941)\) and \(J=2061\). The genuine early/late components \(4361-2300\) make the same full score, not a claim of separate positivity. Accept one distinct W4 source key at **F**, with W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **376**, unclassified **121**, accepted union **52,113 / 52,234 (99.76835%)**. Remaining **160** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **121 / 160**. W5 unchanged.
+
+### W4 phase-0 v-first cid426/r1 (ord1420): corrected exact 5/5-head score U→F
+
+One positive W4 U key at incoming v_first rank 16 (121-key / 160-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[425].rows[0]`, flat 1419. Physical and normalized head `(0,0,1,1,5,5,23,87,247)`. Sole `012345678` with physical colex `[[1,2],[5,1],[8,4],[10,4]]` gives \(J=2\delta(2,1)+\delta(4,3)+4\delta(5,4)+4\delta(6,5)\). Complete typed/raw/colex compact JSON+LF SHA-256: `1ea160aa67d986588c6e9c7045b89bac66ccb3c8823b14ada9b22d64b6e426c4`, `2c3cf89c163bb2142b2048cf6d6a2295be56e85c1e278d6d09337a61f8350958`, `ad0d2837824800de342dcddfa410a23d04c1ad4bbae1a326e90699612d9bae5d`. The calculation below is bound to this corrected twice-D5 head, not a similarly labelled but different solved input.
+
+Fix each complete true exterior order, with native \(h_a=0,\min(h_b,h_u,h_v)=0\), actual cutoff order along every true head edge and D9 caps \((0,4,7,2,6,4,7,7,8)\). The actual ideal/exterior-cursor count distinguishes named orders in each allowed hole and evaluates \(3W-11Z\). Independently replayed on **36,063** necessary profiles without extra width or normalized first screening, the \(h_v=0,1,2\) classes have \(16,289/9,887/9,887\) and minima \(422/494/566\).
+
+True width-four exterior tails `(511)`, `(503)` and `(503,1015)` attain the three respective minima, of degrees \(7,8,9\). Their \((Z,N_{21},N_{43},N_{54},N_{65},N_{ba},N_{uv})\) are \((140,80,90,39,62,28,118)\), \((158,90,108,44,70,32,136)\), and \((176,100,126,49,78,36,154)\); these give genuine strict \(b\)-minority and \(u<v\) majority without assuming those in the finite sign. Accept one distinct W4 original key at **F**, and no W5 grade.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **377**, unclassified **120**, accepted union **52,114 / 52,234 (99.77026%)**. Remaining **159** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **120 / 159**. W5 unchanged.
