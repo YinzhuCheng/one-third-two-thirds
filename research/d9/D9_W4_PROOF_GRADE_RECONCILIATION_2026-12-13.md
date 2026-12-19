@@ -6365,4 +6365,4 @@ typed/raw/full compact JSON+LF SHA-256 `b2bc043dcc7fa4ee956eaad9633996359f755f90
 
 以上由非作者逐枝独签；C 与 B 的回卷分别保留其准确原物理价，连同另席正册审计覆盖**每一**真宽四 D9 完整 \(E\) 的两原评分。未扫 variable-cap 判号，不诉诸全律双严格筛，真同孔名序均计。此次是一个 W4 原键直接 U→P，不添第二键或移动 W5。
 
-**Current W4:** paper **51,750 / 52,234 (99.07340%)**, structured finite **447**, unclassified **37**, accepted union **52,197 / 52,234 (99.92916%)**. Remaining **44** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **37 / 44**. W5 unchanged.
+**Current W4:** paper **51,750 / 52,234 (99.07340%)**, structured finite **447**, unclassified **37**, accepted union **52,197 / 52,234 (99.92916%)**. Remaining **43** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **37 / 43**. W5 unchanged.
