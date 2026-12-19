@@ -2942,3 +2942,50 @@ The native weak-upset makes \(a\) early. Use \(h_v\le3,\ h_r,h_s,h_p,h_q\le6\), 
 The finite signs on all four independent native groups are proof-bearing, not paper grading. Every score counted is the corresponding frozen original one.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **191**, unclassified **338**; accepted proof union **51,896 / 52,234 (99.35291%)**. Exactly **four U→F keys / eight complete aliases**. Remaining U aliases **449**: \(\mathtt{two\_chain}\) **48 / 54**, \(\mathtt{v\_first}\) **290 / 395** (keys / aliases). W5 unchanged.
+
+## W4 native v_first cid238 r7–r12 and two_chain cid202 r2: two exact U→F keys
+
+The [338-key / 449-alias live W4 replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1064a765325c1d71806c02d4e56f7bd37201fe7f/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L78) independently supplies these two exact whole-source groups as U. They are different native families, phase/mode \(0/0\), and both have genuine original-price proofs. Neither receipt uses a strict \(b\)-minority assumption or a W5 grade.
+
+### v_first cid238 r7–r12: one key, six true roof-name aliases
+
+The frozen 085 \(\mathtt{v\_first}\) source member SHA-256 is \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). The true head has physical masks \((0,0,1,1,7,23,23,23)\) in labels \((a,b,u,v,R,5,6,7)\). The six originals on zero-based \(\mathtt{records[237].rows[6]}\) through \(\mathtt{[11]}\) (packet \(\mathtt{packet[0].records[237][1][\cdot]}\)) are:
+
+| Original | Flat | True original word | Original colex |
+|---|---:|---|---|
+| ord997 / r7 | 996 | \(\mathtt{01243567}\) | \(\mathtt{[[4,2],[5,1],[7,1],[10,1]]}\) |
+| ord998 / r8 | 997 | \(\mathtt{01243576}\) | \(\mathtt{[[4,2],[5,1],[9,1],[10,1]]}\) |
+| ord999 / r9 | 998 | \(\mathtt{01243657}\) | \(\mathtt{[[4,2],[6,1],[7,1],[9,1]]}\) |
+| ord1000 / r10 | 999 | \(\mathtt{01243675}\) | \(\mathtt{[[4,2],[6,1],[9,1],[10,1]]}\) |
+| ord1001 / r11 | 1000 | \(\mathtt{01243756}\) | \(\mathtt{[[4,2],[7,1],[8,1],[9,1]]}\) |
+| ord1002 / r12 | 1001 | \(\mathtt{01243765}\) | \(\mathtt{[[4,2],[7,1],[8,1],[10,1]]}\) |
+
+The normalized head is \((0,0,1,7,1,15,15,15)\). Read \(X,Y,Z\) as that original word's three actual named roof positions. In these roles the original price is \(2\delta(vR)+\delta(Xv)+\delta(YX)+\delta(ZY)\); the meanings of the positions, not an isomorphism of the real exterior successor sets, induce the six prices. Compact JSON plus LF typed / complete raw group / complete colex group SHA-256: `2ab04990216c9e4ab72b2675072b830f739eea61d708e12477f25bc2c096e05f` / `94a9a98dcf8c7b3bade5f0557cd5a0e3b4f3c135192447c27f134f35373abb9b` / `6234bce4233566e94e222a161bd530fbaa7743e2d4978066ce2f272d9ae974e2`. In particular, ord998 and ord999 here are \(\mathtt{v\_first}\) aliases of this group, not the \(\mathtt{two\_chain}\) originals with those ordinals.
+
+**Whole finite envelope.** A true exterior first label must wait for one of the genuine four-antichain \(\{v,5,6,7\}\) by width four, and waiting for any of these forces \(a\) early. The labelled cutoff heights satisfy \(h_a=0,\ h_v\le3,\ h_b,h_u\le h_R\le\min(h_5,h_6,h_7)\le6\), with all actual head predecessor inequalities enforced. Fix the entire true exterior word. At head ideal \(I\) and current hole \(k\), only insert a named \(x\) if its true predecessors are in \(I\) and \(k\le h_x\); pass the next exterior point only if all uninserted heads have larger cap. Each allowed same-hole name order is a separate path. Add every comparison hit when its second name is inserted; when all heads are placed the actual exterior suffix is unique. The resulting signed sums retain the exact literal reference, with the following independently reproduced bounds:
+
+| True first gate, in priority | Labelled caps | Minimum of each of the six original price columns |
+|---|---:|---:|
+| Waits for \(v\) (incl. all-zero vector) | 4,368 | 156 |
+| Misses \(v\), waits for exactly one named roof | 324 | 24 |
+| Misses \(v\), waits for exactly two roofs | 54 | 171 |
+| Misses \(v\), waits for all three roofs | 3 | 174 |
+| Distinct cap vectors | **4,749** | **24** |
+
+A true width-four, degree-nine calibration appends the exterior chain of complete masks \((55,311,887,1919,3967,8063)\). Its true exterior word has 1,008 recoveries; original r7 through r12 prices are \(24,987,651,1407,789,1866\), respectively. The roof permutation does not imply equal scores on this fixed actual exterior word. The cap sign computation remains part of the proof.
+
+### two_chain cid202 r2: ord771, one unique original
+
+The frozen 085 \(\mathtt{two\_chain}\) source member SHA-256 is \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). Exact \(\mathtt{records[201].rows[1]}\), flat 770, sole original \(\mathtt{01234567}\), with colex \(\mathtt{[[1,1],[3,2]]}\). Its actual names \((a,b,u,v,c,R,S,T)\) have physical masks \((0,0,1,1,2,11,15,43)\) and original score \(\delta(ub)+2\delta(vu)\). Here \(R\) has real predecessor set \(\{a,b,v\}\), \(S\) has \(\{a,b,u,v\}\), and \(T\) has \(\{a,b,v,R\}\), in particular missing \(u,S\). Compact JSON plus LF typed / complete raw group / complete colex group SHA-256: `ecebb1ba561cbf1650de95b8ce41546c4171ce09f0f8a181fae04ee45f190e19` / `2df03b40f45b36fda5468360b4e4004bad0e50390846f85079fdecd5702afa93` / `64366a36972a1e18fb70e9ebcea263629a0496929f17859f9d09a70bcbb9d9c8`. This is not the previously received \(\mathtt{v\_first}\) **cid771** group or an ordinal reuse across native families.
+
+The original weak-upset \(P\setminus\uparrow a=\{b,c\}\) makes \(h_a=0\). Upper caps \((0,6,4,6,3,6,6,6)\), with all true predecessor inequalities imposed, suffice without choosing any particular real first support. The same named ideal recurrence on the fixed true exterior word gives:
+
+| Cap partition | Distinct labelled vectors | Minimum of the original price |
+|---|---:|---:|
+| At least one of \(b,u,v\) has zero cap (includes empty word) | 11,131 | 279 |
+| All \(b,u,v\) have positive cap | 4,719 | 2,160 |
+| Full broadened envelope | **15,850** | **279** |
+
+No special “first \(b,u\), or \(v\) early” condition is required; the second row was actually checked. With this physical head, adjoining one actual exterior point of complete mask 47 gives true width four, degree seven, and \((Z,N(ub),N(vu),N(ba))=(584,128,376,192)\), original score 888. That is a real calibration, not a smaller proof denominator. This is structured finite F.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **193**, unclassified **336**; accepted proof union **51,898 / 52,234 (99.35674%)**. Exactly **two U→F keys / seven complete aliases**. Remaining U aliases **442**: \(\mathtt{v\_first}\) **289 / 389**, \(\mathtt{two\_chain}\) **47 / 53** (keys / aliases). W5 unchanged.
