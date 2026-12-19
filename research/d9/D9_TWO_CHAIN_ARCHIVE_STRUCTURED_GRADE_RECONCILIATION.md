@@ -2805,3 +2805,48 @@ Native 085 phase/mode \(0/0\): ord858/859 form **one key and both original alias
 Here the actual nine masks are \((0,0,1,1,2,5,13,111,239)\), with true \(H<T\) (the ninth waits for the eighth). The [unchanged R5/S13 seven-head proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/eabb45b9e92c1a0b2fd06a3b3c1bf21ece98f5bd/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2776-L2793) only uses the true canonical eighth 111, not two incomparable same-mask roofs. Retain \(H,T\) in every actual complete \(E\), now respecting their true order. A real first exterior missing \(c\) must have full support 111 or would preempt the eighth; otherwise \(a,b,c\) are early by the private-chain entrance. The actual seven-head table is thus exactly the S13 table, giving \(3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\ge63\), without degree, width or minority assumptions in that calculation.
 
 This frozen native phase/mode \(0/0\) original is \(\mathtt{records[237].rows[0]}\), flat 837, complete singleton \(\mathtt{012345678}\), colex \(\mathtt{[[1,1],[3,2],[6,3],[9,2],[12,2]]}\). It puts \(u\prec v\prec c\prec R\), so the three reversals are genuinely incomparable; the old five terms are not claimed to have their frozen positivity preserved. The true bare width-three degree-seven head has \((N,N(ba),P)=(165,40,99)\) and only one labelled order of \(H,T\). This is a separate key, not an additional alias of 836/837.
+
+## Equal roots and two true 47 roofs: sharp four-direction replacement for ord999
+
+Use the actual seven-label lower ideal \((a,b,u,v,c,R,S)\) with complete masks \((0,0,1,1,2,7,7)\) in the original native D9 poset. The two physical 47 roofs, both above \(R,v\) and not above \(S,c\), stay as separate labelled members of the complete exterior word \(E\). If the first member of \(E\) misses \(c,R,S\), it has no exterior predecessor, so its full predecessor set lies in \(\{a,b,u,v\}\). It belongs to the complete \(K_c\) and can preempt the genuine canonical eighth 47 after those seven head labels: its full mask is at most 15. Thus the first member truly waits for at least one of \(c,R,S\). In the empty exterior all heads are early. For the actual reference \(\mathtt{012345867}\), the four directions used in
+\[
+ A_E=2\delta_E(vu)+3\delta_E(cv)+\delta_E(Rc)+\delta_E(Sc),
+ \qquad \delta_E(xy)=3N_E(x\prec y)-Z_E ,
+\]
+are true incomparable reversals. We prove \(A_E\ge24\) sharply, without a minority premise. This is not the archived score.
+
+**First genuinely above \(c\).** The native condition \(P\setminus\uparrow a=\{b,c\}\), with \(b<c\), puts \(a,b,c\) early. For a fixed actual late set and placement, sum the early orders, setting unresolved late/late hits to zero. The pairs (number of early orders, base score) for \(\varnothing,v,R\text{ or }S,vR\text{ or }vS,RS,uRS,vRS,uvRS\) are respectively
+\[
+ (132,138),(24,102),(40,8),(9,27),(20,1),(6,21),(6,12),(3,6).
+\]
+No other late set is possible. These are fixed seven-head moments, obtained by counting genuine early linear extensions for the specified subset. All later hits add nonnegative amounts; the all-early term alone gives at least 138.
+
+**First genuinely above a root.** If the first point misses \(c\), choose its actual supporting root as \(R\) for the calculation; interchanging the variable names preserves the symmetric score and keeps all genuine relations. Now \(a,b,u,R\) are early. Write \(p=h_c\) and \(q=h_v\), the numbers of usable positive exterior holes for \(c,v\). Each is incomparable to five actual seven-head labels, so D9 gives \(p,q\le4\); in particular the two 47 points are not removed to obtain a smaller \(c\)-cap. The other root \(S\) has at most six genuinely late holes.
+
+When both roots are early, the fixed short moments for \(\varnothing,c,v,cv\) are \((132,138),(28,20),(24,102),(6,-6)\), before late/late hits. Since the two genuine common-hole orders count separately, the lower bound is
+\[
+ 138+20p+102q-6(pq+\min(p,q))\ \ge\ 138+20p+72q .
+\]
+Otherwise fix \(S\) in its actual positive hole \(j\). It splits the two true windows to \(p'=p+[j\le p]\), \(q'=q+[j\le q]\); write \(k=(p-j+1)_+\) for the \(c\)-slots after \(S\). With \(S\) fixed and before unresolved \(cv,Sc\) hits, the late-set moments \(S,cS,vS,vcS\) are \((40,8),(11,-20),(9,27),(3,-12)\). Put \(K=p'q'+\min(p',q')\); let \(F,G\) count \(c<v,S<c\) respectively among the two-leaf restorations (with the fixed \(S\)). The exact score on this actual root placement is
+\[
+ 8-20p'+33k+27q'-12K+27F+9G .
+\]
+Both leaf windows begin at the same real position: their true head predecessors are already early, and neither needs \(S\). If \(p'\le q'\), exchange the leaf positions on every \(v<c\) restoration to get \(F\ge K/2\); the windows are nested and all common-hole labelled orders are genuine. If \(p'\ge q'\), \(F=q'(q'+1)/2\ge q'\). Also \(G\ge kq'\), counting every \(v\)-slot for each \(c\)-slot after \(S\) at least once. Against base \(8-20p'+33k\), additional debt is therefore at most \(q'(12(p'+1)-54-9k)_+\).
+
+There are at most six late \(S\)-holes, an initial segment, with these base contributions:
+
+| \(p\) | First \(p\) hole values | Each later hole | Worst actual initial-segment sum |
+|---:|---|---:|---:|
+| 0 | — | 8 | 0 |
+| 1 | 1 | −12 | −59 |
+| 2 | 14, −19 | −32 | −133 |
+| 3 | 27, −6, −39 | −52 | −174 |
+| 4 | 40, 7, −26, −59 | −72 | −182 |
+
+The additional debt vanishes for \(p\le3\); for \(p=4\) it is possible only at \(j=4,5,6\), bounded by \(9(q+[q\ge4]),6q,6q\), jointly at most \(30q\). Pay this only from the same exterior's disjoint \(72q\) early-roots reserve. Adding \(138+20p\) to the five base-sum bounds gives \(138,99,45,24,36\). The argument uses genuine complete exterior words, real same-hole orders, and fixed short head counts, not a variable cutoff scan.
+
+**Sharp true calibration.** Append full masks \((431,959,1983,4031)\) to \((0,0,1,1,2,7,7,47,47)\); the added chain follows both actual roofs and misses physical \(S\); its first point misses \(c\), and its three successors genuinely wait for \(c\). This genuine width-four, degree-nine model retains the original canonical head. The actual seven-head exterior \(E=(7,8,9,10,11,12)\) (zero-based physical labels) has \(p=3,q=0,h_S=6\), and
+\[
+ (Z_E,N_E(ba),N_E(vu),N_E(cv),N_E(Rc),N_E(Sc))=(687,225,228,168,450,201),\qquad A_E=24.
+\]
+The other true exterior swaps the two real 47 roofs and has the same counts. Thus the whole original law has \(Z=1374,N(ba)=450,A=48\); strict \(b\)-minority holds in this calibration only, not as a needed assumption. The example disproves the previously proposed 31 bound (caused by using the nine-head cap for a seven-head exterior).
