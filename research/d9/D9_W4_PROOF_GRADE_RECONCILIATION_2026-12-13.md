@@ -5089,3 +5089,13 @@ For each complete actual exterior word use native \(h_a=0\), the true predecesso
 The true bare head gives \((Z,N_{vu},N_{Rv},N_{GT})=(474,162,280,251)\), \(J=657\). A real first exterior of mask `247` preserving the native normalized head prefix gives \((546,162,352,289)\), \(J=771\). These calibrations are original-law sign examples, not strict-minority sharpness claims. Accept one distinct W4 key at **F**. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **357**, unclassified **140**, accepted union **52,094 / 52,234 (99.73198%)**. Remaining **181** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **140 / 181**. W5 unchanged.
+
+### W4 phase-0 v-first cid64/r3 (ord354): original \(Rv+ST\) price U→F
+
+One positive W4 U key at incoming v_first rank 6 (140-key / 181-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[63].rows[2]`, flat 353. Physical head `(0,0,1,1,3,3,7,19)`, normalized `(0,0,1,1,3,19,3,7)`. Sole `01234756` with physical colex `[[5,1],[14,1]]` gives \(\delta(R,v)+\delta(S,T)\). Complete typed/raw/colex compact JSON+LF SHA-256: `92b2b40130c165b6732e0cb721de6e6d5554a0fbf94e8f806148ed7cba076520`, `f8091caa1d0faab099ec54d6a4897c6999ed5cd7eac9e4cb6b5e394e953c6b9a`, `bff1b831a1cf4e100ad6028d59ad410775f6163815abafaa07f5acbd3bf70f16`.
+
+Fix the actual complete exterior word; use the original same physical head relation, \(h_a=0\) and true D9 caps \((0,6,4,3,5,4,5,5)\), with all head-edge cutoff inequalities. The head-ideal/exterior cursor computes each real \(3(N_{Rv}+N_{ST})-2Z\), distinguishing each named same-hole order. Independent replay on **15,792** necessary profiles has minimum **744**. Keeping the genuine first-support antichain restrictions leaves 5,688 profiles with the same minimum (early/late \(3,948/1,740\), minima \(744/1035\)). Native cutoff pruning is not needed for the sign; a true support 35 may require renaming to a different complete canonical prefix, so a positive relaxation is not a new catalogue key.
+
+The true asymmetric exterior chain `(223,479,991,2015)` gives \((Z,N_{Rv},N_{ST},N_{ba})=(810,472,316,300)\), attaining \(744\) in true W4 D9. This is not a strict-minority calibration. Accept only this one distinct original W4 key at **F**. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **358**, unclassified **139**, accepted union **52,095 / 52,234 (99.73389%)**. Remaining **180** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **139 / 180**. W5 unchanged.
