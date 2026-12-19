@@ -2889,3 +2889,14 @@ Read \((Z,A,B,C)\) at \((127,L)\) and output \(3(5A+3B+2C)-10Z\). Every actual c
 | 15 | 1,210 | 114 |
 
 **True D37 calibration.** To either seven-head shape append complete strict masks \((37,165,421,941)\). The four exterior points form a true chain, the genuine canonical seven-head entrance is retained, width is three, and maximum incomparable degree is nine. The fixed \(E\) is therefore the whole exterior order. For \(m=13\), \((Z,N(vu),N(cv),N(Rc),N(ba))=(1430,330,283,1216,260)\), giving old \(3:2:1\) score \(-264\) and new \(Q_E=493\). For \(m=15\), these counts are \((1249,274,283,1037,260)\), giving \(-219\) and \(389\). Both calibrations have strict \(b\)-minority, which the replacement does **not** assume. They refute extending the earlier \(3:2:1\) price to all first supports, not the narrower paper D13/111 results. This all-support finite recurrence remains proof-bearing; no key, grade, or historical retirement count is assigned here.
+
+### Complementary original reference on the same R5 envelope
+
+Keep the same true head, the complete canonical \(K_c\) and the same actual-exterior hypotheses; use exactly the same support filter, \(1{,}365/1{,}210\) deadline vectors, and ideal/exterior recurrence. If the reference has \(u\prec_T v\prec_T R\prec_T c\) **and** \(b\prec_T u\), use the two genuinely incomparable reversals \(ub,cR\). Accumulate \(N_E(ub),N_E(cR)\) in the same recurrence (give the increment when the right endpoint is inserted after its left endpoint), and read
+\[
+ Q^{\mathrm{rev}}_E=2\delta_E(ub)+\delta_E(cR)
+                  =6N_E(ub)+3N_E(cR)-3Z_E.
+\]
+The minima on the two envelopes are **105** for actual S13 and **60** for actual S15. No strict \(b\)-minority enters this finite calculation, and no alias lacking \(b\prec_T u\) is covered by this selection of inverse directions.
+
+For S15, append the true exterior chain of full masks \((111,239,495,1007)\). It waits for every head except \(c\), preserves the complete canonical entrance, and has maximum incomparable degree nine. Its only exterior order has \(h=(0,0,0,0,4,0,0)\) and \((Z_E,N_E(ub),N_E(cR))=(188,77,54)\), attaining \(Q^{\mathrm{rev}}_E=60\). This is a second response to a different original reference, on the same finite domain, not another accepted key or an assertion about the old frozen scores.
