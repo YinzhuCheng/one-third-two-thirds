@@ -55,3 +55,23 @@ T47&322&88&133&106&150
 \end{array}
 \]
 In each case adjoin four or five genuine mutually incomparable common successors of the entire nine-point ideal (each absolute mask 511). This gives actual width four or five respectively, maximum incomparability degree seven, and preserves the canonical entrance. The full counts and signed \(F\) are multiplied by \(4!\) or \(5!\), respectively, and the strict minority ratio is unchanged. Thus 222/150 are the base model scores, also the scores for any one true top order in the corresponding enlarged examples; they are not lower bounds of the theorem and not catalogue counts. No historical kernel retirement or equality of the two frozen five-score banks is asserted.
+
+## Native ord380, 381, 385, 386 and 390: five exact D5/S15 applications
+
+These are five different frozen 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) keys, each with one original alias. In physical order \((a,b,u,v,c,R,S,T)\) the masks are \((0,0,1,1,2,5,15,q)\), where \(S15\) really is the **seventh canonical name**, independent of the displayed original reference order.
+
+| Native singleton | Actual \(q\) | Zero-based frozen record / flat | Original literal and physical colex |
+|---|---:|---|---|
+| ord380 / cid119 r1 | 37 | \(\mathtt{records[118].rows[0]}\) / 379 | \(\mathtt{01235467}\), \(\mathtt{[[1,2],[9,2],[10,1],[15,1]]}\) |
+| ord381 / cid119 r2 | 37 | \(\mathtt{records[118].rows[1]}\) / 380 | \(\mathtt{01235476}\), \(\mathtt{[[1,8],[3,8],[8,7],[9,7],[15,1]]}\) |
+| ord385 / cid120 r1 | 39 | \(\mathtt{records[119].rows[0]}\) / 384 | \(\mathtt{01235467}\), \(\mathtt{[[1,8],[8,2],[9,10],[10,2],[14,1]]}\) |
+| ord386 / cid120 r2 | 39 | \(\mathtt{records[119].rows[1]}\) / 385 | \(\mathtt{01235476}\), \(\mathtt{[[1,3],[3,2],[8,3],[9,4],[13,2],[14,2]]}\) |
+| ord390 / cid121 r1 | 45 | \(\mathtt{records[120].rows[0]}\) / 389 | \(\mathtt{01235467}\), \(\mathtt{[[1,15],[8,3],[9,20],[10,4],[14,2]]}\) |
+
+**Checked common whole-law application, not an original-price identity.** The original private chain is \(P\setminus\uparrow a=\{b,c\}\) with the weak upset. Complete true predecessor sets give \(D(c)=\{b\}\), \(D(u)=D(v)=\{a\}\) and \(D(R)=\{a,u\}\). The [original three-deletion theorem with the true collision exchange](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c465aba949845c69ddb7a99d3946307e914022a4/research/d9/D9_TWO_CHAIN_TRIPLE_DELETION_COLLISION_AND_REVERSE_RANKS.md#L3-L22) requires each \(y\in K_c\setminus\{c\}\) with \(b<y,\ y\parallel u\) to retain at least three true predecessors after deleting \(b,u,c\). None of the displayed actual heads violates it: \(S15\) and the real \(T37,T39,T45\) succeed \(u\), and \(R5\) misses \(b\); the first five also fail the bad antecedent.
+
+If the condition failed, take a true minimal violating unmarked \(y\). It is above \(a,b\) and misses \(u,c\), so its complete predecessor set is \(\{a,b\}\) or \(\{a,b,z\}\). If \(b<z\), then \(z\) is itself in \(K_c\), cannot be above \(u\) by transitivity, and cannot be below \(u\) since the only strict predecessor of \(u\) is \(a\). It would be a smaller violation. Otherwise, if present, \(z\) has precisely \(a\) below it. An extra such point would already be available in the fixed first-five canonical prefix and its genuine mask 1 would preempt the displayed \(R5\). Therefore \(z=v\) if it exists, and \(y\) has actual mask 3 or 11. It really is ready after the first six names of the complete canonical \(K_c\), so it would preempt \(S15\) at the **seventh true display**, a contradiction. This argument uses the complete original canonical word, with no relabeling or fresh canonical choice after deleting labels.
+
+The two directions \(u\prec b\) and \(c\prec R\) are truly incomparable and reverse each of the five original literals (which have \(b\prec_{\rm ref}u\) and \(R\prec_{\rm ref}c\)). Thus the cited theorem gives the same legal alternate price \(2\delta(ub)+\delta(cR)>0\) on the **entire original uniform extension law** for each native key. Its only degree cap is on \(c\), supplied by D9, and there is no width-five lower bound. There is no assertion of independent positivity in each exterior word or of positivity of the five frozen weighted banks.
+
+For actual calibrations, append two incomparable points of complete mask 19 to T37, giving width four and maximum degree seven with full \((N,N(ba),N(ub),N(cR);F)=(3556,1386,952,2520;2604)\). Append three such points to T39, giving width five and maximum degree eight with \((22842,9828,4950,18102;15480)\). The new labels truly succeed \(c\) and so do not enter \(K_c\). Neither example is strict \(b\)-minority. The finite tables of historical alternative route signs are not used or counted as retired in this application.
