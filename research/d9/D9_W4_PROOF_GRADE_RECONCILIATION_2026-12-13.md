@@ -4069,3 +4069,35 @@ Same calculation and same price, but different input domains, not one merged sig
 **Failure of a blind swap.** Append true chain \((47,1023)\). It is actual width four and degree seven, and complete \(K_v\) retains the original gate. The first exterior waits for physical 5 and misses physical 4. In the same actual exterior word, all 144 completions with 4 after this first exterior are negative and their swapped words would violate the true exterior predecessor requirement. The other 1,734 words include 1,050 hits, so the full count is \(Z=1878\), \(N=1050\), and \(J=1272\). This tests the missed swap condition, not a negative original whole score.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **283**, unclassified **221**, accepted union **52,013 / 52,234 (99.57690%)**. Remaining **291** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **218 / 287**. W5 unchanged.
+
+## W4 v_first cid33/r1,r2 and cid34/r1: three finite sign receipts without the last canonical filter
+
+**Exact reception.** From the [W4 221-key / 291-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6cc13071ef5484a8091a25b862c02a3ce88571ef/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L144), take three W4 **U→F singleton keys**. The native family is \(\mathtt{v\_first}\) phase/mode \(0/0\), same frozen 085 packet; `records[32].rows[0:2]` and `records[33].rows[0]` (flat offsets 215/216/219). Actual head \((a,b,u,v,c,R,Q)=(0,0,1,1,3,7,m)\) with respective physical \(m=39\) or 55; normalize only when writing the exact key, not when testing the real support. The prices are unchanged:
+
+| Native row | Physical \(m\) | Sole word / colex | Original score | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---:|---|---|---|---:|
+| 216 / cid33r1 | 39 | `0123564` / `[[6,1],[9,2]]` | δ(Rv)+2δ(cQ) | `[0,1,2,3]` / `[0,0,1,1,7,23,3]` | 148 |
+| 217 / cid33r2 | 39 | `0124356` / `[[0,3],[5,2],[6,1]]` | 3δ(ba)+2δ(vc)+δ(Rv) | `[0,1,2,4]` / `[0,0,1,3,1,7,39]` | 160 |
+| 220 / cid34r1 | 55 | `0124356` / `[[0,11],[5,6],[6,4]]` | 11δ(ba)+6δ(vc)+4δ(Rv) | `[0,1,2,4]` / `[0,0,1,3,1,7,47]` | 162 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 216: `310538baac40f5f012e78c65b8c4dd9008f7f0d232e9a6d95fdaff7977ebb7bd` / `a2c97e9df50f59843f65e116427ee5a2f5e877468468f79fc1e9647f0acaaf4c` / `6fc3874bd0c3653a986c56ae22fa476caa60ff4222c041c3597ecc13aa0d0ab2`.
+- 217: `0be4df42ddbb4a5b9bc953609c2c1f115cd0fc7d9360dd0831ef7742c982e9d1` / `58c75b25d086662bcc69361d4be579c1491bf8136fc231e55243bfba046c3e78` / `bc8b99cbb4f943a8f7215a10b026a615456272e88a8590f25ad612ddd4471655`.
+- 220: `3670c09409b06c172146914ea6ea3c21fdf93ad81c695aa34dea5013012be047` / `6f5c8e9dcd9b5f948d2c8a313999f1009640bdaf9ef70561b0476470a2b4beaf` / `22eb19cb32c894868aa20aec8f04c9644c7e61b1a7936ea8729cf63bcce37649`.
+
+**Two different support tests.** The native fork has \(P\setminus\uparrow a=\{b\}\) and exactly the two \(u,v\) minima of the strict part of the private ideal outside \(\uparrow b\). Every true exterior is above \(a\) and above at least one of \(b,u,v\): if it is not above \(b\), it lies above a minimum of that strict private ideal. Thus \(h_a=0,\min(h_b,h_u,h_v)=0\); when the first exterior misses \(v\), its complete mask is at least 3. This is the weaker **G3** gate, already entailed by the native fork (it can also be read from complete \(K_v\) at the fifth D3). The stronger **GQ** condition for a first exterior missing \(v\) would use its actual seventh threshold \(m\) after the physical first six. Here GQ is not needed for the finite sign proof. Keep the individual true D9 caps, \((0,6,6,4,5,7,7)\) for 39 and \((0,6,6,4,6,7,8)\) for 55, and cutoff monotonicity along true head edges. The gap/ideal recurrence from the preceding receipts counts real same-gap order, retains the exact original directions, and includes the empty outside word once. Independent integer counts on the weaker domain:
+
+| Physical head | \(h_v=0\): hats / minima | \(h_v>0\), G3 only: hats / minima | \(h_v>0\), G3+GQ for comparison |
+|---|---|---|---|
+| \(m=39\); ord216 / ord217 | 2,051 / 48,108 | 4,036 / 96,81 | 192 / 96,111 |
+| \(m=55\); ord220 | 3,052 / 174 | 5,488 / 54 | 36 / 201 |
+
+The left two columns are the load-bearing structured finite proof; the narrower scope in the right column is for comparison. Not a paper proof; no actual past check calls are counted or retired.
+
+**Limits of weakening the source domain.** If one instead allows a true D1 exterior, both the native fork and the true fifth canonical choice fail: the actual exterior point is above \(a\) but waits for none of \(b,u,v\), and creates a third minimal point in the strict private ideal. It lies in complete \(K_v\) and preempts true D3 after the actual first four. This is not an example retaining the full native fork while merely removing an independent G3. Full original-law countercontrols in width four and D9 are:
+- H39 plus the complete tail masks \((1,129,403,915,1947,3995,8095)\): \(Z=14577\), \((N_{Rv},N_{cQ},N_{ba},N_{vc})=(4335,14022,3942,6202)\), \(J_{216}=53406,\ J_{217}=-1767\).
+- H55 plus \((1,129,385,915,1947,3995,8095,16319)\): \(Z=26327\), the same ordered hits \((6419,26327,6237,13370)\), \(J_{220}=-29358\).
+
+Both models have a true balanced \(u,v\) pair; these are genuine failures of a fixed original score outside its actual entrance. No W5 source transfer is made.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **286**, unclassified **218**, accepted union **52,016 / 52,234 (99.58265%)**. Remaining **288** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **215 / 284**. W5 unchanged.
