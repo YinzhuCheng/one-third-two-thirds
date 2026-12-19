@@ -5129,3 +5129,13 @@ Fix every actual complete exterior order. Use native \(h_a=0,\min(h_b,h_u,h_v)=0
 A real all-cover exterior `1023` gives \(Z=312\) and \(525/525\) in true W4 D9. The genuine W4 D9 chain `(31,1471,3519)` gives \(Z=3735\) and \(3276/4671\). Accept exactly one W4 key at **F** with both original aliases. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **361**, unclassified **136**, accepted union **52,098 / 52,234 (99.73963%)**. Remaining **176** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **136 / 176**. W5 unchanged.
+
+### W4 phase-0 v-first cid808/r3 (ord2315): distinct two-roof hit orientation U→F
+
+One positive W4 U key at incoming v_first rank 80 (136-key / 176-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[807].rows[2]`, flat 2314. Physical head `(0,0,1,1,7,7,23,39,87,119)`; normalized `(0,0,1,1,7,7,23,119,39,87)`. Sole `0123456978` and physical colex `[[4,1],[16,2]]` give the original \(J=\delta(4,3)+2\delta(7,9)\). Complete typed/raw/colex compact JSON+LF SHA-256: `e82f74b7a1998299628c4e8d4cb3340b752d48467bb51c7a1db39fa696030c84`, `bb99208ad2ee37c606bb8385b4cb1252e326477bca89eb0eebf67c4d2c9cb578`, `62c44ab68948b15d496f4172c08db6a10a19941f074bc4e6bf871e188ba05540`.
+
+For each fixed actual full exterior word keep the native \(h_a=0,\min(h_b,h_u,h_v)=0\), all genuine head edge deadline inequalities, and caps \((0,6,7,1,6,5,6,4,5,6)\). This is the same physical cutoff envelope as r2, but not the same scoring function. In the exact ideal/exterior-cursor count, keep actual same-hole named permutations and evaluate the original \(3W-3Z\). Independent replay over **17,224** necessary profiles needs no width or canonical first screen. The groups \(h_7<h_9,\ h_7=h_9,\ h_7>h_9\) have \(12612/2828/1784\) profiles and minima \(2859/1764/1020\).
+
+The genuine W4 D9 exterior chain `(895,1919,3967,8063)` gives fixed actual counts \((Z,N_{43},N_{79},N_{ba})=(1320,828,416,404)\), attaining \(1020\) despite a local fixed-bottom price \(-24\). A local slice is not the original whole score. Accept one exact W4 key at **F**, distinct from r1/r2. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **362**, unclassified **135**, accepted union **52,099 / 52,234 (99.74155%)**. Remaining **175** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **135 / 175**. W5 unchanged.
