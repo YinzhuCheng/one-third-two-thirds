@@ -3403,3 +3403,49 @@ For the three remaining strong-band strings \(LHLH,HLLH,HLHH\), the two-variable
 | (6,1) | 203,950 | (1,1):592 | (4,1):496 | (1,1):652 |
 
 **Genuine necessity of a further candidate and the two open strong cells.** On the true \((3,6)\) model with absolute tail \((15,47,111,19,275,279,1815,3863,7959,16159,32543)\), the whole original raw \((Z,N_X,N_Y,N_W,N_Q,N_{bu})=(17113,6908,11631,10653,8805,14813)\) shows that all three old names are outside the strong interval; adding \(b\prec u\) still fails, whereas \(a\prec b\) succeeds. The model is true W3/D9 and four independent common tops preserve its five comparison probabilities and give exact W4. A different pair may work in other posets; this is no failure of \(1/3\). The remaining two strong cells \((2,6),(6,0)\) have abstract single-fibre mixtures obstructing a uniform price in respectively \(LHLH\) (the original \(\kappa=1\) slice) and \(HLLH\) (original \(\kappa\ge1\) slices); they are **not** true poset counterexamples to the four-name menu. Their exterior-word groups are coupled by a common true graph, and no complete argument for those strong cells is recorded here. No native catalogue change.
+
+### R20 SIX-ZERO-REAL-COUPLING: the \(6,0\) strong-bound gap with \(\kappa\ge1\)
+
+Use the preceding true five-head ideal \(H=(a,b,u,v,c)=(0,0,1,1,2)\), \(|A|=6,\ B=\varnothing\), and \(\kappa=\#\{a_i\in A:b<_Pa_i\}\in\{1,\ldots,6\}\). As before, \(A\) genuinely misses \(c\), waits for \(a,u,v\), and every true point of \(C\) waits for \(a,b,v,c\). Let \(M=\{x\in C:x\text{ misses }u\}\), \(O=C\setminus M\), and \(k=|M|\le6\) by the actual D9 bound at \(u\). There is no width or ordinary-tail length restriction and no need to have chain \(A,M,O\) in the actual poset. The exact original law has **at least one of the two named pairs \(X=(v,u)\) and \(W=(c,u)\) strictly in \((5/12,7/12)\)**, without an upper-probability guard. The general case is structured finite. Set \(S_X=7Z-12N_X,\ S_W=12N_W-5Z,\ S_W^{\mathrm{hi}}=7Z-12N_W\).
+
+**True block, no detached worst-case mixing.** \(A,M\) are exterior ideals and cross-incomparable, because \(A\) waits for \(u\) while \(M\) misses it, and \(M\) waits for \(c\) while \(A\) misses it. Only \(A<_P O\) and \(M<_P O\) cross edges are possible, not necessarily all of them. Partition all true exterior words by the three complete actual internal extensions on \(A,M,O\), retaining their multiplicities and their original-head restoration counts. Fix the three internal words. Write \(f\in[0,5]\) for the initial run of names in the \(A\)-word missing \(b\); write \(\alpha,\mu\) for the arm cutoffs obtained by taking the suffix minima of the numbers of ordinary \(O\)-names before the first true \(O\)-successor (or the full ordinary length if none). Since the number of placed \(O\)'s weakly increases along each fixed arm, taking suffix minima is equivalent, not a relaxation of its original words. For all \(A\)-names \(\alpha_i\le8-k\), and for the first \(f\), \(\alpha_i\le7-k\) since they miss both \(b,c\) and all \(M\). Also \(\mu_j\le 2-d_M(m_j)\le2\) since \(m_j\) already misses \(u\) and all six \(A\)-names. After the last effective cutoff \(L=\max(\alpha,\mu)\), all arms have been placed and the remaining \(O\) suffix is forced in the fixed ordinary order. If there is such a suffix, those ordinary names wait for all the head; its deletion changes no original head restoration (either some retained \(O\), or all arms, have fixed the head cutoffs before the tail).
+
+A replay uses just the three emitted counts \((i,j,l)\) of \(A,M,O\) with terminal \((6,k,L)\). Append next \(A\) or \(M\) iff its actual effective cap is at least \(l\); next \(O\) iff \(l<L\). Prefixes that strand an arm after its deadline have zero completions. Let \(F(i,j,l)\) count the continuations of this state. The number of actual \(A\)-leading words with exactly \(r\) initial \(A\)-names is \(F(r,1,0)+F(r,0,1)\) (omit absent families); the count for exactly \(t\) initial \(M\)-names is \(F(1,t,0)+F(0,t,1)\); a leading \(O\) gives \(F(0,0,1)\). The sole terminal word consisting entirely of \(A\) is used if both other families are empty. These exhaust all actual first runs and their residual orders, without a shared probability weight between different exterior words.
+
+For the first kind put \(s=\min(r,f)\); its head \((Z,N_X,N_W)\) is \((20+8r+s(2r-s+1), Z/2,9)\) from the real late \(b,c\) restorations, or by the true head-ideal/outer-cursor DP at hats \((0,s,0,0,r)\). The second kind has hats \((0,0,t,0,0)\) and \((Z,N_X,N_W)=(20+6t,10+6t,9+6t)\). Use \(t=0\) for an \(O\)-leading word. Thus \(X\ge1/2\) in every actual exterior word. If \(k=0\), each such word has \(X=1/2\), so this whole branch is paper.
+
+**Exact layered price.** For \(1\le k\le6\) enumerate \(f=0,\ldots,5\), weakly increasing \(\alpha\) of length six up to \(8-k\) with the first \(f\) entries up to \(7-k\), and weakly increasing \(\mu\) of length \(k\) up to 2. These are necessary profile rows, not a count of actual graphs. Compute the integer moments with the continuation counts above. The two tests on every profile are \(a_k S_X+b_k S_W>0\) and \(S_W^{\mathrm{hi}}>0\); all values below were independently replayed.
+ 
+| True \(k\) | Necessary profiles | \((a_k,b_k)\) | \(\min(a_k S_X+b_k S_W)\) | \(\min S_W^{\mathrm{hi}}\) |
+|---:|---:|---|---:|---:|
+| 1 | 29,403 | (1,0) | 278 | 1370 |
+| 2 | 31,284 | (4,1) | 1142 | 3792 |
+| 3 | 25,620 | (3,1) | 396 | 8664 |
+| 4 | 17,010 | (3,1) | 2644 | 17232 |
+| 5 | 9,114 | (5,2) | 132 | 30756 |
+| 6 | 3,724 | (5,2) | 10372 | 50160 |
+
+Total **116,155**. Choose the coefficient pair once for the genuinely fixed \(k\) of the whole poset, not by exterior-word block; summing its raw prices keeps both tests strictly positive. As \(X>5/12\) and \(W<7/12\) on the full law, the tests exclude \(X\ge7/12\) together with \(W\le5/12\). This settles the stated two-pair result without reusing a single-fibre mixture from R19.
+
+The need to allow these coefficients to depend on \(k\) is genuine for this price Ansatz. True W3/D9 tails after the five heads
+\((13,45,111,239,495,1007,27,2075,6171,14363,30747,63515,129055,260223)\) and
+\((13,45,109,237,493,1007,27,2047,6143)\)
+have respectively \(k=6,1\). Their full \((Z,N_X,N_Y,N_W,N_Q)\) are \((101666,61006,37119,47292,63539)\), \((640,323,84,87,499)\). They give \((S_X,S_W)=(-20410,59174),(604,-2156)\), so a positive common nonnegative price requires \(a/b<29587/10205\) and \(a/b>539/151\), impossible (the zero-coefficient cases also fail one model). Moreover \(12N_Y-5Z\) and \(7Z-12N_Q\) are both negative on both true models; adding nonnegative multiples of those same columns cannot repair this common-price obstruction. This is not a failure of the two named candidate pairs when chosen at the level of the full law.
+
+
+**Independent same-method completion for \(\kappa=0\).** If all six \(A\)-names miss \(b\), set \(f=6\) and impose \(\alpha_i\le7-k\) for every \(i\), not just an initial sublist. The actual first-run formula still holds with \(s=r\) when \(A\) starts, and the terminal/cap and \(W\)-upper-end arguments are unchanged. The following is an independent proof extension, **not part of the outer return's 116,155 profile count**:
+ 
+| True \(k\) | Extra necessary profiles | \((a_k,b_k)\) | \(\min(a_k S_X+b_k S_W)\) | \(\min S_W^{\mathrm{hi}}\) |
+|---:|---:|---|---:|---:|
+| 1 | 2772 | (1,0) | 390 | 2154 |
+| 2 | 2772 | (4,1) | 1140 | 5556 |
+| 3 | 2100 | (3,1) | 356 | 12192 |
+| 4 | 1260 | (3,1) | 2640 | 23700 |
+| 5 | 588 | (8,3) | 10428 | 41844 |
+| 6 | 196 | (5,2) | 10362 | 68178 |
+
+For \(k=5\), a different price is necessary **for this envelope replay**: the old \((5,2)\) combination reaches \(-78\) on an allowed auxiliary profile, not a counterexample to the two-pair theorem. At \(k=0\) the same pointwise paper argument gives \(X=1/2\) for every exterior word. Hence no \(\kappa\)-case remains for the **full** \((6,0)\) strong band. Together with R19, the only ordered one-six-arm size cell not covered at this stronger threshold is now \((2,6)\).
+
+**Two auxiliary paper facts.** If every \(A\) genuinely precedes every \(O\), fix the actual \(j\) names of \(M\) before the first ordinary name and its actual retained suffix in a fixed three-word block (if \(O\) is empty take \(j=k\)). This \(j\) need not be the number of zero \(\mu\) caps; additional \(M\)-names with positive caps can also be early. The exterior prefix is the set of all true \(6A+jM\) shuffles with the same suffix. At the level of raw score \(S_X\), the initial A run \(r\) pays at least \(20+8r\), the initial M run \(t\) pays \(20-30t\). Under uniform raw shuffle counting (not averaging original-head probabilities), the means of the respective initial runs, taken as zero when the other starts, are \(6/(j+1)\) and \(j/7\) by uniform weak compositions. Hence the mean price is at least \(20+48/(j+1)-30j/7\ge8/7>0\). A fixed \(j\) total is not asserted at least 1056: \(j=1\) already gives 278 at \(f=0\). This proves \(X<7/12\) on this true subfamily without the profile scan.
+
+For any \(M\), the union of ordinary names incomparable with an \(M\)-name has size at most two. If \(m<_Pm'\) in \(M\) and \(m\parallel o\in O\), then \(o<_Pm'\) is impossible because \(o\) waits for \(u\), and \(m'<_Po\) would contradict \(m\parallel o\). The ordinary incomparable sets therefore grow toward the maximal \(M\)-names. There are \(p\le3\) such maxima, each with at most \(3-p\) remaining ordinary incomparabilities, giving \(p(3-p)\le2\). The true model with tail \((13,45,111,239,495,1007,27,2075,6171,14363,30747,30747,98303,65535)\) has two maximal \(M\)-names missing **different** single ordinary points. Thus union control does not identify their individual missing sets. No native catalogue change.
