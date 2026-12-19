@@ -2807,3 +2807,57 @@ Count true head ideals against true exterior-hole positions as in the preceding 
 With the same physical head, adding the actual chain of complete masks \((207,463,975)\) attains 315 for r10, and \((175,431,943)\) attains it for r13. Both are genuine width-four, degree-nine models, with the single exterior order having \(Z=1119\); the charged two comparisons have counts \(396,432\), respectively, in each price. Neither the sign proof nor these true counts replace the exterior order by an artificial one or assume a strict minority. The finite sign check remains proof-bearing.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **182**, unclassified **347**; accepted proof union **51,887 / 52,234 (99.33568%)**. Exactly **one U→F key / two complete aliases**. Remaining U aliases **467**, \(\mathtt{two\_chain}\) **49 / 56** and \(\mathtt{v\_first}\) **298 / 411**. W5 unchanged.
+
+## W4 native v_first cid124 and cid771: three exact U→F keys, six complete aliases
+
+The frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\) member has SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Neither cid is matched to a different native family. Both source groups from cid124, and the single group from cid771, are positively identified in the [298-key / 411-alias W4 v_first slice](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2b1026f037e8e06cbad54a8e2607f632dede11eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L76) at ranks 45, 46 and 152, respectively, before this receipt. The [later paper](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2eb7a0be6b132d566378ab0d97fe97d7953c24dc/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2759-L2784) and [finite receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8a40d0499b98b70206d6d5c805082f3a327736ca/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2786-L2809) remove only different \(\mathtt{two\_chain}\) keys. Whole alias groups and their original colex rows, not a number match or W5 grade, give the join.
+
+### cid124 r1+r3 and r2+r4: the four original prices
+
+The head in physical labels \((a,b,u,v,c,R,S,T)\) is \((0,0,1,1,3,7,7,19)\). Originals at raw zero-based \(\mathtt{records[123].rows[\cdot]}\) (packet form \(\mathtt{packet[0].records[123][1][\cdot]}\)) are:
+
+| Group | Row, flat | Original word | Original colex |
+|---|---|---|---|
+| r1/r3, r1 | 0, 571 | \(\mathtt{01234567}\) | \(\mathtt{[[3,2],[5,3],[7,3],[10,3],[14,2]]}\) |
+| r1/r3, r3 | 2, 573 | \(\mathtt{01234657}\) | \(\mathtt{[[3,2],[5,3],[9,3],[10,3],[13,2]]}\) |
+| r2/r4, r2 | 1, 572 | \(\mathtt{01234576}\) | \(\mathtt{[[3,1],[5,1],[14,1]]}\) |
+| r2/r4, r4 | 3, 574 | \(\mathtt{01234675}\) | \(\mathtt{[[3,1],[5,1],[13,1]]}\) |
+
+Their compact JSON plus LF typed / full raw group (no colex) / full colex group SHA-256:
+- cid124 r1/r3: `835ed018cc5b3d54aff6e30aa906448aff1271268645a95270a40e3d66f2331d` / `f77bd2df38027763990ff7c7516c21c71466835afc6d070e092be89ff00cccdf` / `f21ab014fdb3e70737848a6edae1ca1a0a602290d52ef2c0d24673131ca74630`.
+- cid124 r2/r4: `20a49bfcb0605ce91ae8f047e1f223b5412e09da77ba1943da2eb7e2653d6b95` / `622a5c8852d6565536d0d4a2430eda5deb6848e1eb88de5298300badd14ed281` / `f57c503077a9a7a233639760670f70c9ae90a3e46d7aeaa1ad2e50d6e1a24444`.
+
+In true physical labels the four original scores, ordered r1,r3,r2,r4, are
+\[
+ 2\delta(vu)+3\delta(cv)+3\delta(Rc)+3\delta(SR)+2\delta(TS),\quad
+ 2\delta(vu)+3\delta(cv)+3\delta(Sc)+3\delta(RS)+2\delta(TR),\quad
+ \delta(vu)+\delta(cv)+\delta(ST),\quad
+ \delta(vu)+\delta(cv)+\delta(RT).
+\]
+The true retained ideal contains the four-point antichain \(\{v,R,S,T\}\). For each genuine nonempty exterior word, the first exterior label must really wait for one of those four, so some cap there is zero. Use head caps \((8,6,5,3,5,5,5,5)\) (the corresponding head incomparability counts are \(1,3,4,6,4,4,4,4\)), and impose \(h_x\le h_y\) for every actual head relation \(x<y\). This also allows \(b\) to be late when the first point only waits for \(v\); it does not force a new \(b\) floor. The empty word uses the already present all-zero vector. On each cap vector the original head-ideal/exterior-hole recurrence inserts a name only after its true predecessors within its own cap and crosses a true exterior point only if every uninserted head has cap greater than the current hole. Distinct legal same-hole names give distinct paths; comparison weights accumulate when the second name is inserted. Independently reproduced lower values on the priority buckets are:
+
+| First zero among \(v,R,S,T\) | Vectors | Min r1 | Min r3 | Min r2 | Min r4 |
+|---|---:|---:|---:|---:|---:|
+| \(v\) | 4,046 | 93 | 93 | 336 | 336 |
+| \(R\) | 378 | 1,284 | 1,284 | 426 | 531 |
+| \(S\) | 315 | 2,022 | 1,569 | 693 | 426 |
+| \(T\) | 240 | 2,936 | 2,936 | 624 | 624 |
+| Total | **4,979** | **93** | **93** | **336** | **336** |
+
+### cid771 r1+r3: true first-support sieve before the cap check
+
+The complete lower ideal in physical names \((a,b,u,v,R,S,X,Y,Z,T)\) has masks \((0,0,1,1,7,7,23,23,39,215)\). In raw \(\mathtt{records[770].rows[0]}/\mathtt{[2]}\) (packet \(\mathtt{packet[0].records[770][1][0]/[2]}\)), ord2215 and ord2217, flat 2214 and 2216, have original references \(\mathtt{0123456789}/\mathtt{0123457689}\) and original colex \(\mathtt{[[1,2],[4,1],[8,1],[11,2],[15,1]]}/\mathtt{[[1,2],[4,1],[10,1],[11,2],[14,1]]}\). Their common typed / raw group / full colex group SHA-256 are `e05cbf0c3cc7d8766ed370138fc5dbfd60a2bfef78db85d219375c71d464933a` / `cbb0c1e03c9c0416b5590d493ff81cf26b7d18bb3139ff58235ab591742f5ac1` / `ed65c12e54fcb597f9c8cca1da9af115354ffa866f0c2fc027b4e9f9da96a21b`.
+
+The r1 price is \(2\delta(ub)+\delta(Rv)+\delta(XS)+2\delta(YX)+\delta(ZY)\). Read r3 by swapping \(X,Y\) only in this formula and the physical head caps. The envelope check considers both; a real exterior successor set is not exchanged. The frozen independent native scope (source SHA-256 \(\mathtt{6562a0340e9cbaaa4e423b3f35d5acf37f2adc339b2252df5afd4b6d7e2e3bc9}\)) gives \(P\setminus\uparrow a=\{b\}\), every true exterior point above at least one of \(b,u,v\), and the full canonical \(K_v=P\setminus U(v)\). The actual first point has a closed full physical predecessor mask \(d\) on the retained ten names. It contains \(a\), hits \(\{b,u,v\}\), and hits each true four-antichain with masks 232 and 456. If it misses \(v\) it belongs to the full \(K_v\). Then \(d<215\) would exclude reliance on the actual tenth \(T\) and would make this point eligible to preempt \(T215\) after the actual first nine; hence \(d\ge215\) in this branch. This uses canonical preemption only on the genuine full entrance.
+
+Enumerate all caps bounded by \((0,6,7,1,6,4,5,5,4,6)\), monotone on all true head edges, with \(h_i=0\) exactly for the entries of \(d\) just characterized. The caps follow from the head incomparability counts \(1,3,2,8,3,5,4,4,5,3\), with \(a\) early by the native scope. Evaluate as above on each original price; the actual first-support rule gives:
+
+| True gate | Supports | Distinct cap vectors | Min r1 | Min r3 |
+|---|---:|---:|---:|---:|
+| Waits for \(v\), not \(u\) | 2 | 5,820 | 168 | 168 |
+| Waits for \(u,v\) | 19 | 6,498 | 1,416 | 1,416 |
+| Misses \(v\) | 10 | 385 | 1,668 | 1,668 |
+
+The empty exterior gives 1,416 for either and duplicates the all-zero vector of support 1023. Thus the distinct envelope is **12,703** cap vectors, or 12,704 tagged cases if the empty exterior is listed separately. These are structured finite original-price proofs; neither key transfer uses a strict minority premise. Other references of either cid are not covered by this receipt.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **185**, unclassified **344**; accepted proof union **51,890 / 52,234 (99.34143%)**. Exactly **three U→F keys / six complete original aliases**. Remaining U aliases **461**, with \(\mathtt{two\_chain}\) **49 / 56** and \(\mathtt{v\_first}\) **295 / 405** (keys / aliases). W5 unchanged.
