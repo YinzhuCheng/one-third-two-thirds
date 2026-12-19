@@ -2989,3 +2989,35 @@ The original weak-upset \(P\setminus\uparrow a=\{b,c\}\) makes \(h_a=0\). Upper 
 No special “first \(b,u\), or \(v\) early” condition is required; the second row was actually checked. With this physical head, adjoining one actual exterior point of complete mask 47 gives true width four, degree seven, and \((Z,N(ub),N(vu),N(ba))=(584,128,376,192)\), original score 888. That is a real calibration, not a smaller proof denominator. This is structured finite F.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **193**, unclassified **336**; accepted proof union **51,898 / 52,234 (99.35674%)**. Exactly **two U→F keys / seven complete aliases**. Remaining U aliases **442**: \(\mathtt{v\_first}\) **289 / 389**, \(\mathtt{two\_chain}\) **47 / 53** (keys / aliases). W5 unchanged.
+
+## W4 native v_first cid771 and cid772, r2+r4: two further exact U→F keys
+
+Source is frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), member SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). In the [independent W4 v_first slice of 290 keys / 395 complete aliases](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1064a765325c1d71806c02d4e56f7bd37201fe7f/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L78), these exact original groups were positive U at ranks 149/150. The [intervening exact W4 receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/aaffb05d6d495f09af26bac019679181693bb084/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2946-L2991) did not involve their aliases. The same-head [cid771 r1/r3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b6a30218da143f34aa586ff95921f92bed30aa1d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2811-L2863) and [cid772 r1/r3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dcaef203d7908d61dad499dd7124b56d9e9e2c33/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2884-L2944) are already F but are different original groups.
+
+View the complete head as \((a,b,u,v,R,S,X,Y,Z,T)\) with actual masks \((0,0,1,1,7,7,23,23,39,M)\), \(M=215\) (cid771) or 247 (cid772). Each normalized tail has last two masks \(M,39\); no physical point is moved in the counting argument. Exact source identities:
+
+| Original group | Zero-based location, flat | True original word | Frozen colex |
+|---|---|---|---|
+| cid771 ord2216 / r2 | \(\mathtt{records[770].rows[1]}\), 2215 | \(\mathtt{0123456798}\) | \(\mathtt{[[4,1],[11,1],[18,1]]}\) |
+| cid771 ord2218 / r4 | rows[3], 2217 | \(\mathtt{0123457698}\) | \(\mathtt{[[4,1],[11,1],[18,1]]}\) |
+| cid772 ord2220 / r2 | \(\mathtt{records[771].rows[1]}\), 2219 | \(\mathtt{0123456798}\) | \(\mathtt{[[17,1]]}\) |
+| cid772 ord2222 / r4 | rows[3], 2221 | \(\mathtt{0123457698}\) | \(\mathtt{[[17,1]]}\) |
+
+Compact JSON plus LF typed / complete raw group / complete colex group SHA-256:
+- cid771 r2/r4: `354b200accdfac3cb31cdb313f7df22809d50f188ef61f3d4aa2c85d035ad54b` / `e02f939cb133929022a0bea0cab8cbf2ea55ebd7c4c16fe6efbc74f59443e824` / `02910ab1ee6199722b6e9dca9f3637e46bb92634117ee131d494d87b35f477a8`.
+- cid772 r2/r4: `8141a9c1914464a80e50a10ff837ef734a68661f46ab997bdada0f0e209a9498` / `bda76dad99a85b95fc64e63c7dfa796e14901b6c1de7e2790d30f58e18a1ca80` / `c2dec643a10c314dc87e5e6d8c80ebeb8f5d0bd1976507dd64ae299a6666a559`.
+
+**Same physical first-gate proof, new original prices.** Use the separately established complete native scope for the corresponding \(M\) above, not its old score column. Every actual exterior point waits for \(a\) and at least one of \(b,u,v\). The true first-support mask is closed and hits the two real four-antichains at masks 232 and 456. If it misses \(v\), it belongs to full \(K_v\) and would preempt the true tenth if its full predecessor mask were \(<M\); such a mask cannot include the tenth itself. Use the actual complete head and \(h_i=0\) exactly on that first mask, monotonicity along all genuine head relations, and caps \((0,6,7,1,6,4,5,5,4,6)\) for 215 and \((0,6,7,1,6,5,5,5,4,7)\) for 247. Apply the same real head-ideal/exterior-hole recurrence with complete \(E\) and genuine same-hole orders, but count on each path only the following frozen price:
+- cid771 r2 uses \(\delta(Rv)+\delta(YX)+\delta(ZT)\); r4 uses \(\delta(Rv)+\delta(XY)+\delta(ZT)\). The physical labels stay fixed in every actual \(E\).
+- cid772 r2 and r4 both use the physical \(\delta(ZT)\); this formula equality does not merge the group with a previously received key.
+
+| Genuine first-gate bucket | cid771 distinct caps | Min each alias | cid772 distinct caps | Min each alias |
+|---|---:|---:|---:|---:|
+| Waits for \(v\), not \(u\) | 5,820 | 5,904 | 7,824 | 1,600 |
+| Waits for \(u,v\) | 6,498 | 1,902 | 8,484 | 96 |
+| Misses \(v\) | 385 | 2,217 | 410 | 72 |
+| Whole envelope | **12,703** | **1,902** | **16,718** | **72** |
+
+The true empty exterior gives 1,902 and 832 respectively, already counted at the all-zero vector. These are two reused physical cap envelopes, not a new multiplicative count by aliases. Independent genuine examples confirm the row counts: for 215 append one real full mask 1015 (\(Z=870,N(ba)=270\), both original scores 2,217), or append one actual full mask 1023 (both 1,902). For 247 append the true chain \((759,1791,3839,7935)\), giving \(Z=1668,N(ZT)=580,N(ba)=516\) and original score 72. The complete examples have genuine width four, with maximum degrees \(9,8,9\), respectively. The original scores sign without any minority assumption. The finite computation remains part of both proofs.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **195**, unclassified **334**; accepted proof union **51,900 / 52,234 (99.36057%)**. Exactly **two U→F keys / four complete aliases**. Remaining U aliases **438**, \(\mathtt{v\_first}\) **287 / 385** and \(\mathtt{two\_chain}\) **47 / 53** (keys / aliases). W5 unchanged.
