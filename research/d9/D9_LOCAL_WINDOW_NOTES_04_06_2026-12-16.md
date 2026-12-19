@@ -3409,3 +3409,40 @@ The \(d'=3\) cells have only \(j=n+1,n+2\). For G21 their combined debt is at mo
 **Structural version, including two incomparable private successors.** In addition to the common five-mark gate, assume \(U(G)\subseteq U(T)\), at most two private points \(D=U(T)\setminus U(G)\), and that every exterior point outside \(U(T)\) is below every member of \(D\). For G23 only when \(|D|=2\) also require at least one exterior point outside \(U(T)\). If the first \(T\)-successor is common, the cutoffs coincide. Otherwise, any exterior point after it but before the first \(G\)-successor is private: all non-\(T\)-successors already preceded that first private point. Hence \(0\le m-n\le2\), and for G23 at gap 2 the additional nonempty early part forces \(n\ge1\). This applies to every actual \(E\), including if a successor is absent. The sharp structural probability intervals are **\([59/157,123/191]\) for G21 and \([186/529,137/235]\) for G23**. At the G21 lower end one can use the true tail \((183,439,1015)\). The G23 lower end is realized by \((55,439,439,2047)\), the two equal-mask 439 points are real incomparable private successors; true full counts \((Z,N)=(2116,744)\). The upper ends use the earlier equal-window sharp models.
 
 Each structural restriction matters for this fixed pair in the tested formulation. Dropping the inclusion allows the tails \((55,375,1015)\) with probabilities \(727/1021,607/901\); dropping the private bound allows the three-private G21 chain above. Without the common-nonsuccessor-before-private requirement, G21 tails \((183,439,55,1087,3135)\) or \((183,183,55,1087,3135)\) give \(407/1226<1/3\), with respectively two comparable or two incomparable private points. For G23 if two private points are allowed with no non-\(T\)-successor, the real incomparable tail \((183,183)\) gives \((Z,N)=(774,246)\), probability \(41/129\). These are true extended fixed-pair countercontrols, not refutations of existence of a balanced pair, and none changes a native proof grade.
+
+### R7 PAIR-SWITCH: sharp unconditional \(R\prec S\) on the common-five exterior gate
+
+Retain the actual eight-head ideal \((a,b,u,v,R,S,G,T)\) with physical masks \(H_g=(0,0,1,1,5,5,g,55)\), \(g=21\) or \(23\). Every genuine minimal exterior point is above the common head set \(C=\{a,b,u,R,S\}\) (mask 55), hence so is every exterior point. There is **no** successor-set inclusion, ordered window gap, or width assumption. We keep the same fixed pair \(R,S\) in every word. For each complete true exterior word \(E\), put \(m=h_G,\ n=h_T,\ t=h_v\) using their first true exterior successors, or \(|E|\) when absent. The only D9 bounds needed are \(m\le M=5\) (G21) or \(6\) (G23), \(n\le7\), \(t\le3\), from the respective head incomparabilities. The other five head names are always before the first exterior.
+
+**Exact fixed-word count.** Among \(\{v,G,T\}\) let \(K\) be the marked names placed after the first exterior point, and let \(a_1\le\cdots\le a_r\) be their actual late-hole counts in numerical order. They are mutually incomparable. Add them in this sorted order only for counting: all already-added labels are inside the next label's legal window, each giving one extra fine hole. Thus the named late completions of a fixed early head order have weight \(W_K=\prod_{i=1}^r(a_i+i-1)\) (including all valid orders in a shared hole; \(W_\varnothing=1\)). The early-order counts \((Z_K,N_K)\) for the hit \(R\prec S\) can be obtained by taking true linear extensions of the induced early head ideals, or by advancing their minimal unused labels and adding a hit on \(S\) if \(R\) is already present:
+
+| \(K\) | \(\varnothing\) | \(v\) | \(G\) | \(v,G\) | \(T\) | \(v,T\) | \(G,T\) | \(v,G,T\) |
+|---|---|---|---|---|---|---|---|---|
+| \(g=21\) | (191,116) | (28,17) | (58,29) | (10,5) | (105,70) | (18,12) | (48,24) | (10,5) |
+| \(g=23\) | (163,95) | (24,14) | (58,29) | (10,5) | (81,52) | (14,9) | (48,24) | (10,5) |
+
+Both final counts \(Z=\sum_K W_K Z_K\), \(N=\sum_K W_K N_K\) keep the original extension multiplicities. If \(G\) is late, swapping the two early names \(R,S\) is an exact involution: neither is distinguished in the early head (in particular \(T\) needs both) and all exterior points wait for both. Here \(N_K=Z_K/2\).
+
+**Sharp upper endpoint (reviewed paper argument).** Use \(135Z-206N\) for G21 and \(717Z-1138N\) for G23. Every coefficient with \(G\) late is positive, so discarding all such terms gives a lower bound at \(m=0\). There the two margins are
+\[
+1889+278t-245n-42\bigl(nt+\min(n,t)\bigr),\qquad
+8761+1276t-1099n-204\bigl(nt+\min(n,t)\bigr).
+\]
+Each decreases as \(n\) increases. At \(n=7\) they reduce to \(58(3-t)\) and \(356(3-t)\). Thus the bound uses only the \(T,v\) caps, not the \(G\) cap. Both upper endpoints are realized at \((m,n,t)=(0,7,3)\) with original \((Z,N)=(1442,945)\) and \((1138,717)\).
+
+**Sharp lower endpoint (independent analytic replacement for the returned finite check).** Use \(F=745N-402Z\) or \(F=61N-32Z\). Every \(G\)-late coefficient is negative and every such weight nondecreases with \(m\); the others are independent of \(m\). It is therefore sufficient to take \(m=M\). For \(n=0\) the margins at \(M\) are \(361(3-t)\) and \(19(3-t)\). To see the increments in \(n\), count the \(v\)-early part and then each actual late \(v\) hole \(j=1,\ldots,t\). In that late hole the fine windows are \(m'=M+1\), \(n'=n+[j\le n]\). The early margin's \(n\)-dependent part is \(\alpha n-\beta(Mn+\min(M,n))\), with \((\alpha,\beta)=(9940,1416)\) or \((580,72)\). For each late hole it is \(\alpha' n'-\beta'((M+1)n'+\min(M+1,n'))\), with \((\alpha',\beta')=(1704,295)\) or \((101,15)\). These constants come directly from the \(T\)-late and \(G,T\)-late columns of the same matrix. The increment \(F(n+1)-F(n)\) is consequently:
+
+| True coarse \(n\) | G21 | G23 |
+|---|---:|---:|
+| \(0\le n<t\) | \(361(3-t)\) | \(19(3-t)\) |
+| \(t\le n<M\) | \(1444-361t\) | \(76-19t\) |
+| \(n\ge M\) | \(2860-66t\) | \(148-4t\) |
+
+All are nonnegative for \(t\le3\). This proves the lower endpoints without a finite sign sieve, using the \(G,v\) caps (the \(T\) cap is not needed by this lower argument). At \((M,0,3)\) the exact counts are \((745,402)\) or \((793,416)\). If the \(G\) cap is removed the sharp lower fractions do not persist: at \(n=t=0\) a true arbitrarily long chain missing \(G\) makes \(N/Z\to1/2\) from above.
+
+**Result and true sharpness.** Each fixed real \(E\), and by its true \(Z_E\)-weighted sum also the original uniform extension law, satisfies
+\[
+P(R\prec S)\in[402/745,\ 135/206]\quad(g=21),\qquad
+P(R\prec S)\in[32/61,\ 717/1138]\quad(g=23).
+\]
+One explicit extension of any cutoff tuple is an exterior chain \(e_1<\cdots<e_{\max(m,n,t)}\): let \(e_j\) wait for all \(C\), all earlier chain points, and wait for the named \(G,T,v\) respectively when \(j>m,n,t\). These are full closed predecessor sets, so all D9-box tuples are realized (192 and 224; independent arithmetic check, **not** the lower-bound proof). Both upper endpoints use the true tail `(119,375,887,1919,3967,8063,16255)`. The lower tails are `(183,439,951,1983,4031)` and that same chain with `8127` appended. In each model the true head four-antichain remains, and every exterior point is above all but at most three head names; hence width four and D9 hold. Each sharp model has a unique exterior order, so the endpoints are sharp for the original law as well as the fixed word. This switches the candidate pair, not the R6 \(G,T\) hypothesis or an existing frozen score. Mechanism only; no native grade, catalogue count, or external-artifact publication.
