@@ -5019,3 +5019,13 @@ For every true complete exterior order retain mode 0, \(h_a=0,\min(h_b,h_u,h_v)=
 A single genuine all-cover exterior `511` gives true W4 degree 7 and \((Z,N_{53},N_{45},N_{64})=(368,183,207,161)\), giving 917. The genuine exterior chain `(47,559,1583,3631,7871)` gives a negative root term \(\delta(4,5)=-227\) while the complete original score is 3761 in that same exterior. Accept only the stated W4 key at **F**. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **350**, unclassified **147**, accepted union **52,087 / 52,234 (99.71857%)**. Remaining **193** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **144 / 189**. W5 unchanged.
+
+### W4 phase-0 v-first cid507/r4 (ord1625): distinct three-unit original roof price U→F
+
+One positive W4 U key at incoming v_first rank 65 (144-key / 189-alias family), one original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[506].rows[3]`, flat 1624. Physical head `(0,0,1,1,7,7,7,55,87)`; normalized `(0,0,1,1,7,7,7,103,55)`. Sole `012354687` and physical colex `[[6,1],[8,1],[14,1]]` give \(J=\delta(4,5)+\delta(6,4)+\delta(7,8)\). Complete typed/raw/colex compact JSON+LF SHA-256: `bbb08f64632ade5bc6a6b66b9eb1034fbef85b29b611aa8d440bd486ea4fb825`, `e327ac4c79c2a2c723d2a3af1baae82efa542833bc6901dc2044879beeff1537`, `b08c6d481363626d29e4425a8ba699a5a7aad0756c42184e0283d4693a045feb`.
+
+Fix each actual full exterior \(E\). On the real mode-0 private-fork envelope \(h_a=0,\min(h_b,h_u,h_v)=0\), all true deadline inequalities and D9 caps \((0,6,7,2,6,5,5,6,6)\), the independently checked exact ideal/exterior-cursor count evaluates \(3W-3Z\) for these three physical comparisons across all **26,114** necessary named profiles, minimum **552**. All legal same-hole orders are retained. Neither width nor canonical first-support screening is needed. This calculation is on the same domain but not the same scoring kernel as r1/r2 or r3.
+
+A single genuine all-cover exterior `511` gives W4 degree 7 and \((Z,N_{45},N_{64},N_{78})=(368,207,161,184)\), so \(J=552\). The true exterior `(47,895,1919,3967)` has 2,141 restorations, with a roof term \(\delta(7,8)=-350\) and original whole price \(1470\). This term is not an original-price counterexample. Accept only this single W4 key at **F**. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **351**, unclassified **146**, accepted union **52,088 / 52,234 (99.72049%)**. Remaining **192** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **143 / 188**. W5 unchanged.
