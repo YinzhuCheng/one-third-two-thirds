@@ -4964,3 +4964,18 @@ Fix each actual complete exterior order. The independently checked finite count 
 A single true exterior of mask `511` gives exact W4 D9 and \((Z,N_{ba},A,B)=(276,84,792,792)\). A real exterior of mask `47` gives \(1779/2199\); transporting the complete actual successor configuration of names 5 and 6 gives the distinct true exterior of mask `79` and reversed scores. This does not identify the two on a fixed \(E\). Accept exactly this one W4 key at **F**, not the separately normalized r3/r4 key and not W5.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **345**, unclassified **152**, accepted union **52,082 / 52,234 (99.70900%)**. Remaining **200** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **149 / 196**. W5 unchanged.
+
+### W4 phase-0 v-first cid505/r3+r4 (ord1614/1615): separate eleven-unit originals U→F
+
+One positive W4 U key at incoming v_first rank 53 (149-key / 196-alias family), exactly two distinct original references. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[504].rows[2/3]`, flats 1613/1614. Physical head `(0,0,1,1,7,7,7,23,247)`; normalized `(0,0,1,1,7,7,7,39,247)`. Original words `012354678/012364578` and physical colex `[[1,5],[5,1],[6,3],[8,2]]` / `[[1,5],[6,2],[7,1],[8,3]]` give
+\[
+ A=5\delta(2,1)+\delta(5,3)+3\delta(4,5)+2\delta(6,4),\qquad
+ B=5\delta(2,1)+\delta(6,3)+3\delta(4,6)+2\delta(5,4).
+\]
+Complete typed/raw/colex compact JSON+LF SHA-256: `7288c2d610df3b9d611e0a775db62179bbe972b681928cb8a2e765ac47bbfc60`, `ad4fb7ddb05faad1c38c7024540796b43c9168c7e4192f81ab3a07b983f5496b`, `383fa6e0113353eaeb33ee4fb5a375b6fb580c669f19f4eba839f1bb18347a21`. The preceding fifteen-unit price is a distinct normalized key.
+
+For each complete true exterior order use the native \(h_a=0,\min(h_b,h_u,h_v)=0\), real head-edge deadline monotonicity and caps \((0,6,7,2,6,5,5,6,8)\). The true ideal/exterior-cursor recursion counts both legitimate named orders in a common gap, and evaluates \(3W-11Z\) for each original hit list separately. The necessary domain, shared with the preceding source but not its price, contains **41,870** profiles without width or first-canonical screens. The independently checked \(h_v=0,1,2\) counts are \(18,882/11,494/11,494\), with minima \(990/1170/1350\) for each price. A genuine late-\(v\) first 247/503 can be handled separately by formula; this does not remove the early finite obligation.
+
+On the true one-exterior W4 model of mask `47`, one late-6 slice gives \(-31/839\), while the same complete actual exterior order gives \(2097/2967\). A true all-cover exterior of mask `511` gives \(Z=276\) and \(990/990\). Accept exactly this one distinct W4 key at **F**. Neither the local sign nor the shared hat domain changes the separate r1/r2 price or W5 grade.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **346**, unclassified **151**, accepted union **52,083 / 52,234 (99.71092%)**. Remaining **198** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **148 / 194**. W5 unchanged.
