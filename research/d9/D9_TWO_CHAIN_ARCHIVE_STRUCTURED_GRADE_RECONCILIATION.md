@@ -3804,3 +3804,33 @@ Thus all 12 endpoints are strictly negative, including the genuine relaxation wi
 Since \(8465/2881>29587/10205\), one common multiplier cannot give a strictly negative price simultaneously on the true \(q=3\) and \(q=6\) models. Thus two regimes are minimal **for this positive-combination price family**, not for all possible proofs of the two-pair theorem. The \(q=4,6\) witnesses also give the two necessary endpoints for a common multiplier on \(q\ge4\); the folded certificate on this page proves the fixed \(14/5\), not sufficiency of the full interval between those endpoints.
 
 Source: R23-A long-six return, independent exact structural replay and separate independently derived 12-endpoint repair, with full mask controls recomputed. No attachment is republished, and neither native width ledger changes.
+
+### W5 two_chain cid20/r4+r6: the true first mask 7 and the full two-price envelope
+
+**Frozen original binding.** This is one normalized key with **two** complete original aliases of frozen 085 \(\mathtt{two\_chain}\), phase/mode 0/0, \(\mathtt{records[19].rows[3,5]}\), physical head \(H=(a,b,u,v,c,R,S)=(0,0,1,1,2,5,5)\). In \(\delta(i,j)=3N_{ij,E}-Z_E\), write \(B=\delta(u,b)+2\delta(v,u)+3\delta(c,v)\).
+
+| Alias | Flat / ordinal | Literal and actual physical colex | Moment score on fixed true \(E\) |
+|---|---|---|---|
+| r4 | 84 / 85 | \(\mathtt{0123456}\), \([[1,1],[3,2],[6,3],[9,2],[13,2]]\) | \(B+2\delta(R,c)+2\delta(S,R)\) |
+| r6 | 86 / 87 | \(\mathtt{0123465}\), \([[1,1],[3,2],[6,3],[12,2],[13,2]]\) | \(B+2\delta(S,c)+2\delta(R,S)\) |
+
+The frozen tagged / raw group / full colex group SHA-256 are \(\mathtt{6f526baec43583bbcd295aa34d82bcfeaf55de4b1010bd5fd2544448be85f99e}\), \(\mathtt{8c75ab3c5b322de2f38badeef27e708c47f1f35e741ad4e2e7d7918e80891075}\), and \(\mathtt{6020590c4d0bdfd56b9585d44d4ef9f5d94ca4ef19bf5d4390e4778c4dbf327b}\), as in the [earlier fixed W4 original receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/310945c0b559a21d134b9236556eb2f2b0c26a4b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3555-L3585). That receipt establishes the literal and its W4 acceptance only, not a W5 grade. This is not \(\mathtt{v\_first}\) cid20 or any other same-numbered key.
+
+**Analytic cutoff bridge, finite signs retained.** On every true complete exterior word \(E\), the cutoff \(h_i\) is the number of initial exterior names before the first true successor of \(i\) (all of \(E\) if there is none). The native \(\mathtt{two\_chain}\) private ideal \(P\setminus\{x:a\le x\}=\{b,c\}\) implies \(h_a=0\) without a width-four filter. The D9 limits from the true head give \((0,4,6,4,4,5,5)\); along every true head edge \(i<j\), require \(h_i\le h_j\). Count extensions of the one fixed \(E\): each of the 168 actual head permutations gives a distinct named head order, and its placement count is the number of weakly increasing legal gap labels bounded by the corresponding physical deadlines. Equivalently use a genuine head ideal and an exterior cursor with transitions restoring one available head in a legal gap or advancing the cursor if no omitted head expires there. All genuine same-gap orders survive and all actual hits for each physical score are counted before summing. The two independent replays agree on the following **necessary hat** counts and score floors.
+
+| Disjoint hat portion | Necessary hats | r4 / r6 floor |
+|---|---:|---:|
+| \(h_c=0\) (includes empty \(E\)) | 455 | 204 / 204 |
+| \(h_c>0\) and \(\min(h_v,h_R,h_S)=0\) | 1,890 | 75 / 75 |
+| \(\min(h_c,h_v,h_R,h_S)>0\) | 4,480 | 880 / 880 |
+
+The two true head four-antichains are 106 \(=\{b,v,R,S\}\) and 120 \(=\{v,c,R,S\}\). In width four every true first exterior must meet both. If it waits for \(c\) it also waits for \(b\), meeting both; otherwise the common member it meets is \(v,R\), or \(S\), yielding the first two rows of the table. The W5 proof **does not** require those hits: it retains all 4,480 added hats, without imposing any further canonical support sieve. These are extra necessary numerical profiles, not 4,480 actual exterior words or new catalogue members.
+
+**True W5 first-7 and its physical mirror.** In \(H+(7,143,415,959,1983)\) the appended names form a true chain. The first has support \(\{a,b,u\}\) and misses the genuine four-antichain 120, giving a genuine five-antichain by adjoining that first name. No antichain is larger, since the true head has width four and the exterior is a chain. The maximum true incomparable degree is 9. The first two outer names are the only exterior labels in complete \(K_c\); their masks exceed the last D5 head masks, and neither waits for either roof. The other three wait for \(c\). Hence the displayed head with either canonical tie order of the D5 roofs is retained. The true hats are \((0,0,0,1,2,3,5)\). The exact integer values (common hit order \(ub,vu,cv\); individual tails \(Rc,SR\) and \(Sc,RS\)) are:
+
+| Actual tail | \(Z\) | Common hits | r4 remaining hits | r6 remaining hits | Scores |
+|---|---:|---|---|---|---|
+| \((7,143,415,959,1983)\) | 2564 | \(932,690,858\) | \(985,992\) | \(771,1572\) | \(880,3076\) |
+| \((7,143,415,991,2015)\) | 2564 | \(932,690,858\) | \(771,1572\) | \(985,992\) | \(3076,880\) |
+
+The second model exchanges the physical roles of the roofs in the **poset**, not in the same exterior word. Each real tail is a chain, so these fixed counts also give its whole original law; \(N_{ba}=796,N_{uv}=1874\) in either model, strictly on the indicated \(1/3\) and \(2/3\) sides. For comparison the older W4 tail \((15,159,447,959,1983)\) gives \(Z=1074\) and scores \(75/1551\). The new theorem is positive for both exact scores on every true exterior word under the stated original geometry, and remains structured finite. **The current W5 grade for this exact key is still unverified by a positive source receipt; no new credit or change to either width ledger.**
