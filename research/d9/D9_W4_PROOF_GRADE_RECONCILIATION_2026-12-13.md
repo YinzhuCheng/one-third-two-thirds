@@ -5227,3 +5227,13 @@ Use every actual complete exterior order with the native \(h_a=0,\min(h_b,h_u,h_
 Four genuine incomparable common maxima `1023` give true W4 degree 8 and per actual exterior raw \((Z,N_{21},N_{53},N_{45},N_{ba})=(234,81,141,130,72)\), earning 684. The genuine W4 D9 tail `(47,47,3119,7215,15407,31919,64767)` has two incomparable initial labels and per actual exterior \((52037,18591,18291,17306,14855)\). Its whole-\(E\) term \(\delta(4,5)=-119\) does not negate \(J=13687\). Accept only this W4 key at **F**, distinct from r2. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **371**, unclassified **126**, accepted union **52,108 / 52,234 (99.75878%)**. Remaining **165** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **126 / 165**. W5 unchanged.
+
+### W4 phase-0 v-first cid1093/r2 (ord2954): distinct thirteen-unit original price U→F
+
+One positive W4 U key at incoming v_first rank 68 (126-key / 165-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[1092].rows[1]`, flat 2953. Physical head `(0,0,1,1,7,7,23,39,87,183,343)`, normalized `(0,0,1,1,7,7,23,39,87,343,183)`. Sole original array `(0,1,2,3,4,5,6,7,8,10,9)` and colex `[[6,8],[14,4],[21,1]]` give \(J=8\delta(5,4)+4\delta(8,7)+\delta(9,10)\). Complete typed/raw/colex compact JSON+LF SHA-256: `e030fbbd8f763427739b2abfa724d0e42b0c26482b101824a6492193f7bed6b5`, `d4a60565a5fa08ca1d1763a3c8a96e551f2f235ac422d0aac1882489a7ca443f`, `27343cf7c4ba186ae88b9fbe4b05814b62726b103ce54c01fdf0b21923d1f6b8`.
+
+Fix each complete actual exterior order. The true head \(v=3\) already has nine incomparable head names, so in D9 every real exterior name is above \(v\) (the head is an ideal), giving \(h_v=0\) and the complete \(K_v\) already exhausted by the head. Keep \(h_a=0\), true edge cutoff order, and D9 caps \((0,6,7,0,6,4,5,4,5,5,5)\). The independently checked exact ideal/exterior-cursor count on **15,290** necessary labelled profiles evaluates \(3W-13Z\) on the original three comparisons; minimum **3103**. No additional width or canonical pruning is needed for sign.
+
+Four true common maximal names with mask `2047` give W4 D9 and each genuine complete exterior order has \((Z,N_{54},N_{87},N_{9,10},N_{ba})=(986,406,377,551,306)\), so \(J=3103\). Accept this one original W4 key at **F**, not r1 and not W5.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **372**, unclassified **125**, accepted union **52,109 / 52,234 (99.76069%)**. Remaining **164** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **125 / 164**. W5 unchanged.
