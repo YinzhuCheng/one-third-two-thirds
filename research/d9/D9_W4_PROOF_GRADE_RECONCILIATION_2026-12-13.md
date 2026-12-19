@@ -5197,3 +5197,13 @@ Fix the complete actual exterior order. Native \(h_a=0\), the genuine head-edge 
 The true bare head gives \((Z,N_{53},N_{45},N_{ba})=(312,186,182,96)\), hence 714. Four true common maxima with support `1023` give exact W4, retaining these same counts per actual exterior order. Accept one separate W4 key at **F**, not r1 and not W5.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **368**, unclassified **129**, accepted union **52,105 / 52,234 (99.75303%)**. Remaining **168** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **129 / 168**. W5 unchanged.
+
+### W4 phase-0 v-first cid815/r3 (ord2327): distinct two-hit price U→F
+
+One positive W4 U key at incoming v_first rank 74 (129-key / 168-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[814].rows[2]`, flat 2326. Physical head `(0,0,1,1,7,7,23,39,119,119)`; normalized `(0,0,1,1,7,7,23,119,39,119)`. Sole `0123456978` with physical colex `[[4,1],[15,1]]` gives \(J=\delta(4,3)+\delta(7,9)\). Complete typed/raw/colex compact JSON+LF SHA-256: `d08ca09e04d172052eed26d7d968a0233a856c2f72876d36c08b5c45fbfeb891`, `0cf96a94bdfba95fdcf5e81db33931cb88c2086676b8b982cd66849dc89aa666`, `2413dee24dce165abb61dd138f7913b9acf91f7d2efd4a943cc1149fc2db478b`.
+
+Fix the complete true exterior word, native \(h_a=0,\min(h_b,h_u,h_v)=0\), true cutoff inequalities along head edges and D9 caps \((0,6,7,1,6,6,6,4,6,6)\). The independent true ideal/exterior-cursor count evaluates \(3W-2Z\) for the two actual physical comparisons, preserving real same-hole labelled orders. The **23,396** necessary profiles prove the sign without width or canonical first screens. Groups \(h_7<h_9,\ h_7=h_9,\ h_7>h_9\) have \(17870/3414/2112\) profiles, minima \(1677/1110/1014\). The narrower complete native gate leaves 14,076 with minimum 1014 as well, not needed for this proof.
+
+The true W4 D9 exterior chain `(895,1919,3967,8063)` gives fixed-\(E\) \((Z,N_{43},N_{79},N_{ba})=(1176,732,390,360)\) and \(J=1014\). Its genuine early-7 group contributes 1110; each of its four actual late-7 holes contributes \(-24\). The whole original \(E\) was verified rather than asserting each of its parts is positive. Accept this distinct W4 key at **F** only. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **369**, unclassified **128**, accepted union **52,106 / 52,234 (99.75495%)**. Remaining **167** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **128 / 167**. W5 unchanged.
