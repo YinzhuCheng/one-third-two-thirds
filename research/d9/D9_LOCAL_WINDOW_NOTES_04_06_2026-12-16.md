@@ -3297,3 +3297,27 @@ At \(h=0\) the signs of the \(k\)-derivatives of \(D/Z\) are the signs of \(-12\
 | 23 | \(247,503,1015\) | \((0,3)\) | \((235,137)\) |
 
 The uniform gaps below \(2/3\) are respectively \(13/573\) and \(59/705\). The common cutoff cannot be dropped. Under the other stated hypotheses, for \(g=21\) a true appended 127 gives \((h_G,h_T,k)=(0,1,0)\), \((Z,N_{GT})=(296,228)\); for \(g=23\) the appended chain \((55,375,1015)\) gives \((1,2,3)\), \((901,607)\). Both are real width-four D9, both take this fixed directed pair above \(2/3\), and neither is a counterexample to existence of a balanced pair. No reverse one-hole direction is asserted here.
+
+## Guard-sufficiency audit for the existing cid82/r1 and cid84/r1 sign nodes
+
+This read-only audit concerns the two existing [W4 finite proof receipts](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4b052634dd3749138d30047edde857da4b7d6e1a/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L4028-L4052). It does **not** change either original proof path or grade, assert that any recorded original call is removed, or concern the distinct G21/G23 probability family above.
+
+The signed quantity is the same in both tests, \(J=3(N_{vu}+N_{Rv}+2N_{SR})-4Z\), on the physical heads \((a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,23,t)\), with \(t=39,55\). Use the deliberately larger baseline of every integer \(h_i\in[0,9]\), monotone along the actual head edges, **without** fixing \(h_a\) or automatically adding geometric filters. Counts use the head-ideal/true-hole recurrence of the linked receipt: add a head only if its full head predecessors have appeared and the current gap is not past its cutoff; advance a gap only if all indices due by then have appeared; tally the frozen pair hit on placement of its right endpoint. Distinct same-hole names are ordered and counted separately.
+
+There are ten optional guards: the eight per-label D9 remaining caps, \((8,6,5,3,5,5,6,6)\) for T39 and \((8,6,5,3,6,5,6,7)\) for T55, plus \(\mathrm{W4\!-\!AC60}\) requiring \(m\mathbin{\&}60\ne0\) and \(\mathrm{KV\!-\!FIRST}\) requiring that \(m\) contain \(v\) or \(m\ge t\), where \(m\) is exactly the mask of zero cutoffs. The all-zero hat is included once. Independent full checks produce 1,256,530 and 1,098,229 baseline hats (**2,354,759 total**), with 220 and 2,186 nonpositive original scores. For every nonpositive hat, record the set of guards it violates. A retained guard set certifies positivity on this box iff it meets every violated set. The inclusion-minimal violated set for T39 is \(\{S,T\}\) (here \(S,T\) denote their individual remaining caps). For T55 the minimal violated sets are \(\{S,T\},\{S,\mathrm{KV\!-\!FIRST}\},\{T,\mathrm{KV\!-\!FIRST}\}\). Thus the only minimal **common** sufficient subsets within these ten switches are listed below (each number is the actual corresponding relaxed box size, not a new verdict for a different native key).
+
+| Retained guards | T39 hats | T55 hats |
+|---|---:|---:|
+| \(S,T\) | 341,598 | 356,082 |
+| \(S,\mathrm{KV\!-\!FIRST}\) | 41,759 | 29,579 |
+| \(T,\mathrm{KV\!-\!FIRST}\) | 22,344 | 20,946 |
+
+Three genuine extended T55 controls realize the three missed guard pairs. From the same physical eight-head ideal, append a true chain whose \(j\)-th point has complete predecessors consisting of all preceding exterior chain points together with the head names \(i\) for which \(h_i<j\), for \(j=1,\ldots,\max_i h_i\). The true counts below are in the order \((Z,N_{vu},N_{Rv},N_{SR},N_{ba};J)\).
+
+| Actual late holes \(h\), in physical order | Failed guards | True original counts |
+|---|---|---|
+| \((0,1,0,1,1,7,4,7)\) | \(S,\mathrm{KV\!-\!FIRST}\) | \((13554,4228,6405,3714,4416;-33)\) |
+| \((0,1,0,1,1,5,3,9)\) | \(T,\mathrm{KV\!-\!FIRST}\) | \((13377,4123,6484,3596,4385;-111)\) |
+| \((0,1,0,0,1,7,2,8)\) | \(S,T\) | \((6146,2840,2200,1562,2024;-92)\) |
+
+All three are truly width four with maximum incomparable degree eleven, not counterexamples within the native D9 input. In the first two the first external D5 can really preempt the larger original \(K_v\) prefix; in the third the first exterior mask 13 involves \(v\) and the full \(K_v\) is unchanged. Their negative signs limit these guard choices on the specified relaxed domain, not the conjecture or arbitrary other routes. Minimality is only relative to this explicit switch lattice and monotone baseline. It is not a claim of global mathematical minimality or a replacement for either existing signed finite kernel.
