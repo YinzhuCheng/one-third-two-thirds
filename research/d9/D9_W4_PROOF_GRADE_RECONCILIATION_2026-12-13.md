@@ -4869,3 +4869,13 @@ Fix each actual complete exterior word and retain all genuine head relations and
 The true W4 D9 model with one all-cover exterior name of mask `255` has \((Z,N_{vu},N_{Rv},N_{GT},N_{ba})=(243,91,150,125,96)\), giving 369 without needing a minority assumption. Accept one W4 key at **F** only. W5 unchanged.
 
 **Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **339**, unclassified **161**, accepted union **52,073 / 52,234 (99.69177%)**. Remaining **212** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **158 / 208**. W5 unchanged.
+
+### W4 phase-0 v-first cid535/r4+r5 (ord1715/1716): same original two-unit price U→F
+
+One positive W4 U key at incoming v_first rank 125 (158-key / 208-alias family), exactly two original references. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, zero-based `records[534].rows[3/4]`, flats 1714/1715. Physical head `(0,0,1,1,7,23,23,55,55)`, normalized `(0,0,1,7,1,15,15,47,47)`. The original words `012435678/012435687` both have physical colex `[[4,1],[5,1]]` and the same score \(\delta(3,4)+\delta(5,3)\). Complete typed/raw/colex compact JSON+LF SHA-256: `c1a99e08eb75dfc05cfa206ddb7a38e2cb3909c3ff68cd3fe0b4351e7cae5ff2`, `0dc513f7645a3dd7a8cff91935798ecaadacdd6361c55815a2a44ad7195b0bf2`, `dd317c416a004a018a7c017cd488278082b5c5c4e3cc75fcf72cb713dda1acb0`. The separate r6 normalized key is not an alias here.
+
+Fix the complete true exterior order. Physical \(4<5\) is a true head edge, so the original sum equals \(Z-3M\) where \(M\) counts actual \(4<3<5\). Keep the source \(h_a=0,\min(h_b,h_u,h_v)=0\), all true head-edge monotonicity, and caps \((0,6,7,2,8,7,5,6,6)\). Count the named legal restorations in the true head-ideal and exterior-cursor recurrence, keeping both named orders in a common hole when legal. The independent **15,444** necessary vectors need no width or canonical first-support pruning. Their \(h_v=0,1,2\) classes have \(6,960/4,242/4,242\) profiles, with minima \(94/118/142\) for the original score.
+
+A true all-cover exterior of mask `511` gives \((Z,M,N_{34},N_{53})=(184,30,64,90)\) and \(J=94\). On the true single exterior mask `95` a fixed deleted-bottom contribution is \(-1\), but the entire same actual exterior order has \(J=148\). Accept only this one W4 key at **F**, not a sign on each bottom and not a grade transfer to W5.
+
+**Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **340**, unclassified **160**, accepted union **52,074 / 52,234 (99.69369%)**. Remaining **210** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **157 / 206**. W5 unchanged.
