@@ -5023,3 +5023,54 @@ The first expression decreases with \(B\); \(B\le5\) because only \(v\) splits a
 A genuine late-branch check uses the physical suffix \((71,135,19)\) and the true exterior order \((9,10,8)\), i.e. support order \(135,19,71\) in that very same graph, not a reindexed predecessor vector. This is true W5 degree nine, with full fixed \(E\) \((Z,J_7,J_8)=(3938,1493,3407)\), the actual early \(v\) part \((2204,1121,2036)\), and the actual late \(v\)/early \(T\) part \((1734,372,1371)\). Their underlying latter-part counts \((N_{SR},N_{RT},N_{ST})=(586,694,465)\) certify both physical scores. A finer genuine bottom \(r=3,s=7,k=1\) scores \(-6/+18\); it is not a whole-word negative. The independent true W5 degree-eight model with physical suffix \((71,135)\), \(E=(9,8)\), has whole \((Z,J_7,J_8)=(2952,1671,1671)\), and late \(v\)/early \(T\) gives \((1078,418,418)\).
 
 **Closure.** Every actual complete \(E\) has the early-\(v\), early-\(T,G\) bank; the other actual groups are disjoint and only use their own restorations. Joining the independently reviewed early and late arguments gives the common bound \(J_7(E),J_8(E)\ge695\) on the stated true D9/W5 entrance. The displayed 207 model is a sharp true native control for \(J_7\) alone; no claim of simultaneous or second-price native sharpness is made. The old mathematical proof and source audits are separate; this section is a mechanism proof, not a W5 grade, U roster, or new formal coverage receipt.
+
+**Later exact source reconciliation.** Both original ord348/349 are already W5 paper keys as one complete alias group in the [fixed four-release net 71/149 receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0cc58d8af346075973418369039e830aa22af4cb/research/d9/D9_W5_WIDTH_FREE_RELEASE_AND_FIRST_SUCCESSOR_TRANSFER_2026-12-13.md#L13-L25): each reference places physical 7 before 4,5,6 in the true four-antichain, and its complete D7 contains D3,D3,D7; the full group source-object LF SHA-256 is `e69642826cf42056063f90e51a1bc8ce2375e6793203b51b03bdbb2738e41528`, so the new sign proof adds no grade credit.
+
+### R25-B / R26-A: six actual short-roof corners of W4 v_first cid766/r1+r2
+
+**Original item and limit of replacement.** Keep both frozen phase/mode 0/0 aliases, ord2187/2188, physical head \(H=(0,0,1,1,7,7,7,55,247,503)\), literal 0123456789 / 0123546789. The exact [original W4 F receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b6f08887e0ab27f1b95ac44ee4db2edafb795d0e/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5975-L5982) binds colex [[1,4],[4,1],[6,3],[9,3]] / [[1,4],[5,1],[6,3],[8,3]], hence \(J_1=4\delta_{21}+\delta_{43}+3\delta_{54}+3\delta_{65}\) and \(J_2=4\delta_{21}+\delta_{53}+3\delta_{45}+3\delta_{64}\). The following supplements only part D of the R25-B asymmetrical early-\(v\) argument (interchange scoring roles for the reversed physical branch, not labels or windows within a fixed original model). The genuine late-\(v\) proof in the old receipt is not at issue. The residual A/B/C pieces still require separately expanded sign arguments; the whole key remains **F**, and the old 47,634 necessary-vector kernel is **not** retired for the whole item. Only the stated D-layer lower bounds are replaced. No external packet or executable is republished.
+
+**Same true exterior word, short and tail matrices.** Work after the R25-B reduction to \(h_1=0\), with \(h_v=0\) (the actual first exterior waits for \(v\), not necessarily every later exterior). The six D corners have \((h_2,h_4)=(0,0),(0,1),(1,1),(0,2),(1,2),(2,2)\), with \(h_4<h_5\le6,\ h_6\in\{4,5\},\ h_5\le h_7\le7,\ \max(h_6,h_7)\le h_8\le h_9\le8\). Hold \(4\) physically short. The genuine top chain gives
+\[
+J_1-583=490h_9+\sum_{k=1}^{h_8}(h_9-k+1)F_k .
+\]
+Here \(F_k\) is the clipped eight-head original score when point 8 occupies actual late raw gap \(k\); its predecessors must be before its own real position. At the shared gap the two top names have only their real order \(8<9\), giving the multiplier \(h_9-k+1\). The all-early top block is 583 and the block with only 9 late gives 490 per gap.
+
+For \(k\ge h_4\), split the actual clipped word into the short prefix and the tail after its true cut (if \(k=h_4\) the tail is empty; otherwise the next true exterior name gives the cut). Names \(0,\ldots,4\) remain short. The true \(5<7\) relation allows exactly the late sets \(\varnothing,7,6,67,57,567\). Write \(u_i=\min(h_i,k)-h_4\). For the first four sets the real tail multiplicities are \(1,u_7,u_6,u_6u_7+\min(u_6,u_7)\); the last term retains both true orders at the common gap of 6 and 7. Write their fixed short price coefficients as \(c_\varnothing,c_7,c_6,c_{67}\). For the remaining sets use the short price \(c_{57}\) and the short two-moment \((Z_{567},J_{567})\), where \(J_{567}\) omits the actual late-late unit \(3\delta_{65}\) to be restored on the real tail.
+
+\[
+\begin{array}{c|rrrrrrr}
+(h_2,h_4)&c_\varnothing&c_7&c_6&c_{67}&c_{57}&Z_{567}&J_{567}\\\hline
+(0,0)&397&336&-32&-35&91&11&-31\\
+(0,1)&1136&876&-137&-105&192&19&-59\\
+(1,1)&1061&840&-176&-144&180&22&-83\\
+(0,2)&2622&1830&-344&-207&333&27&-87\\
+(1,2)&2247&1686&-500&-324&297&33&-135\\
+(2,2)&2172&1650&-539&-363&285&36&-159
+\end{array}
+\]
+These are fixed short-head moments, not sign computations over the full original cutoff vectors. For a fixed actual \((p_5,p_7)\) tail placement, a \(p_5>u_6\) gives \(c_{57}+(J_{567}+6Z_{567})u_6>0\). For \(p=p_5\le u_6\), summing the actual \(p_7\) choices gives \(g_p=(u_7-p+1)(c_{57}-A(u_6+1)+Bp)-A(\min(u_6,u_7)-p+1)\), with \(A=3Z_{567}-J_{567}, B=9Z_{567}\). The last subtraction is the genuine shared-gap adjustment. Dropping positive terms and retaining all potentially negative indices even when they lie past the real \(u_5\) gives the lower envelope
+\[
+L(u_6,u_7)=c_\varnothing+c_6u_6+c_7u_7+c_{67}(u_6u_7+\min(u_6,u_7))+
+\sum_{p=1}^{\min(u_6,u_7)}\min(0,g_p)\le F_k.
+\]
+This lower bound drops dependence on \(h_5\), not actual labels in the price.
+
+**Analytic reduction of the D corners.** At fixed \(u_7\), the \(c_6,c_{67}<0\) contributions decrease with \(u_6\); existing \(g_p\) decrease and new terms can only add a nonpositive amount. It suffices to take \(u_6=\min(5,k)-h_4\). At fixed \(u_6\), for \(u_7\le u_6\) each clipped-tail term is \((u_7-p+1)_+\min(0,c_{57}-A(u_6+2)+Bp)\), a concave function after including its zero range. For \(u_7\ge u_6\), its index set is fixed and each minimum is concave. Thus every true \(u_7\) interval needs only its endpoints and, if it crosses, \(u_7=u_6\).
+
+For four of the six corners, it is enough initially to read \(L\) at the wide interval \(u_7=0,u_6,7-h_4\) after substituting \(u_6=5-h_4\):
+\[
+\begin{array}{c|rrr}
+(0,1)&588&174&560\\
+(0,2)&1590&3762&6030\\
+(1,2)&747&-369&285\\
+(2,2)&555&-1911&-1899
+\end{array}
+\]
+For the last two rows and \(2\le k\le4\), use \(u_6=2\) in the same endpoint test, giving \((1247,1946,4781)\) and \((1094,1163,3494)\), both positive throughout. At \(k=1<h_4=2\) use the genuine truncated short values 1136 for \((0,2)\), and 1061 for \((1,2),(2,2)\). In the latter two corners \(k=2\) gives 2247 and 2172 exactly. For \(h_9=m\ge5\), any possible debt in \(k\ge5\) has total weight at most \((m-4)(m-3)/2\). Keeping only the first two positive layers and \(490m\) in the worse \((2,2)\) corner gives the concave envelope \(3723m-2172-1911(m-4)(m-3)/2\). Its endpoints \(m=5,8\) are 14532 and 8502; \(m=4\) has no such debt. The \((1,2)\) corner has larger first-two-layer credit and loses at most 369 per unit, so the same bound suffices.
+
+For the remaining tight corners \((0,0)\) and \((1,1)\), first split by the genuine \(h_7\). If \(h_7\le3\), the layer lower envelopes for \(k=1,2,3,4\) and \(k\ge5\) are, respectively, \((629,498,367,-20,-537)\) and \((1061,1368,899,158,-753)\). Apply the same endpoint rule on \(u_7\le3-h_4\). The first four layers exist, because \(h_8\ge h_6\ge4\). Append any missing negative lower-bound tail layers through \(h_9\); this can only reduce the lower bound. In the resulting weighted sum plus \(490h_9\), the second difference for \(h_9\ge4\) is the next nonpositive tail entry. Thus its endpoint values on \(h_9\in[4,8]\), respectively \(6684,9170\) and \(12264,20638\), suffice.
+
+If \(h_7\ge4\), the first four true layer lower bounds are instead \((629,663,437,-148)\) and \((1061,1368,1069,-114)\). For \(k\ge5\), take \(u_6=5-h_4\). At the true left endpoint \(u_7=u_6-1\), the two short-price envelopes give \(-888,-1587\); at the meeting point \(u_7=u_6\) they give \(-1239,-2421\). On \(u_7\ge u_6\), the slopes are \(-124,-243\) so the actual right endpoint \(u_7=\min(k,7)-h_4\) is worst. Hence the tail envelopes for \(k=5,6,7,8\) are \((-1239,-1363,-1487,-1487)\) and \((-2421,-2664,-2907,-2907)\). As before append any missing nonpositive tail through \(h_9\). For the weighted sum plus \(490h_9\) the second differences are these nonpositive layer entries; the \(h_9=4,8\) endpoint bounds are \(7191,1969\) and \(12332,1431\). These positive lower envelopes are not sharpness claims. They replace the D-layers by six fixed short matrices and explicit endpoint inequalities; no variable cutoff-grid sign checker is used in this D proof.
+
+**Accounting.** The old D step tracked 48 stratified layer lower bounds, not 48 historical program executions. These arose in a 218-combination original slice with at most \(218\cdot8=1,744\) combination/layer multiplicities; these are different units, not additive retirements. The whole original key still uses its F receipt; no formal width ledger changes.
