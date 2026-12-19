@@ -4949,3 +4949,18 @@ One positive W4 U key at incoming v_first rank 123 (151-key / 199-alias family),
 No 27,096-profile arithmetic is load-bearing. The genuine W4 D9 calibration with exterior `(503,1015,2047,2047,2047,2047)` gives position-class counts \((24,12,51)\) in each real exterior order, attaining 21; multiplying by 24 for the named maxima gives whole \(J=504\). Accept this exact original W4 key at **P**. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **344**, unclassified **153**, accepted union **52,081 / 52,234 (99.70709%)**. Remaining **202** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **150 / 198**. W5 unchanged.
+
+### W4 phase-0 v-first cid505/r1+r2 (ord1612/1613): two fifteen-unit prices U→F
+
+One positive W4 U key at incoming v_first rank 50 (150-key / 198-alias family), exactly two original references. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[504].rows[0/1]`, flats 1611/1612. Physical and normalized head `(0,0,1,1,7,7,7,23,247)`. Original words `012345678/012346578`, colex `[[1,4],[4,1],[6,3],[9,4],[12,3]]` / `[[1,4],[4,1],[8,3],[9,4],[11,3]]`, give
+\[
+ A=4\delta(2,1)+\delta(4,3)+3\delta(5,4)+4\delta(6,5)+3\delta(7,6),\qquad
+ B=4\delta(2,1)+\delta(4,3)+3\delta(6,4)+4\delta(5,6)+3\delta(7,5).
+\]
+Complete typed/raw/colex compact JSON+LF SHA-256: `d7773db393ed92db31fdaac67a7b3bd15a1f669c560f0763d890ec6932448c93`, `b63472985ac4849fab8292a4817e4adfa683b72caa3e03bc1bbdb8950e2766f5`, `51efa13c88407991de3cf2cb426e6ee3561468cec7aca54f6161e191e2540532`.
+
+Fix each actual complete exterior order. The independently checked finite count uses the real head ideal and actual exterior cursor, preserving the native fork \(h_a=0,\min(h_b,h_u,h_v)=0\), true-edge deadline monotonicity, and D9 caps \((0,6,7,2,6,5,5,6,8)\). Counting true named same-hole orders and the physical oriented hits separately gives \(3W-15Z\) for each price. There are **41,870** necessary profiles; \(h_v=0,1,2\) have \(18,882/11,494/11,494\) profiles, both score columns with respective minima \(792/936/1080\). No width or canonical first-support test is needed. A separate closed late-\(v\) formula does not remove the early finite sign check.
+
+A single true exterior of mask `511` gives exact W4 D9 and \((Z,N_{ba},A,B)=(276,84,792,792)\). A real exterior of mask `47` gives \(1779/2199\); transporting the complete actual successor configuration of names 5 and 6 gives the distinct true exterior of mask `79` and reversed scores. This does not identify the two on a fixed \(E\). Accept exactly this one W4 key at **F**, not the separately normalized r3/r4 key and not W5.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **345**, unclassified **152**, accepted union **52,082 / 52,234 (99.70900%)**. Remaining **200** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **149 / 196**. W5 unchanged.
