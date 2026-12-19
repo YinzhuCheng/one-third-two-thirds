@@ -5788,3 +5788,48 @@ The historical genuine 250-key/330-alias positive residual and the later exact e
 The original score is **\(\delta(2,1)+\delta(4,3)+\delta(6,7)=3(N_{ub}+N_{Rv}+N_{GT})-3Z\)**. It includes \(G\prec T\), not \(T\prec G\); it is not the separate r1/r3 score nor the width-five H171 mathematical comparison. Fix a complete actual exterior word \(E\), with native private conditions \(h_a=0,\min(h_b,h_u,h_v)=0\), D9 physical caps \((0,3,7,3,6,4,5,6)\), and all true head-edge cutoff inequalities. A true head-ideal/exterior-cursor recurrence appends each head only after its actual predecessors and at or before its own cutoff, advances to the next actual exterior name only when all heads due at this slot have been placed, and adds the original signed hits separately on their right endpoints. This retains the multiplicities of named orders in a shared hole. Each \(E\) produces a profile inside this necessary box; no width/first-support pruning is needed for the sign proof.
 
 Independent exact integer replay checks **10,908** profiles: \(3,669\) with \(h_v=0\), minimum **663**, and \(7,239\) with \(h_v>0\), minimum **807**. Both bounds occur genuinely in the original W4 domain. True \(H+255\) is W4 \(\Delta=6\), complete \(K_v=H\), with raw \((Z,N_{ub},N_{Rv},N_{GT},N_{ba},N_{uv})=(279,175,168,157,48,230)\), price 663. True \(H+247\) is W4 \(\Delta=7\), complete \(K_v=H+247\) with the original head prefix, and raw \((320,200,209,180,56,271)\), price 807. Both actual whole models meet the two strict rates; no strict guard is borrowed to justify the replay. One normalized W4 U→F key / one original alias. No change to r1/r3 or W5.
+
+## Exact W4 cid139/r2: fixed head laws and the actual D87 concave window (F → P)
+
+Replace only the one presently F key in the [exact prior source receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1f18f571fd8d99c0501ce62e9f0b723538a13b57/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5511-L5517). Frozen 085 phase/mode 0/0 `packet[0].records[138].rows[1]`, flat 637 / ordinal 638, sole `01243567` / `[[0,3],[5,2],[6,1]]`, true head \(H=(a,b,u,v,c,R,X,Y)=(0,0,1,1,3,7,23,55)\), normalized anchor \((0,1,2,4)\), masks \((0,0,1,3,1,7,15,47)\). Typed SHA-256 `0abeb3f8449d0e88c749aa9683972525eacc501c12c5479535c5d5a42e8feb18`; exact full alias and colex unchanged. The original price is \(3\delta(ba)+2\delta(vc)+\delta(Rv)=9N_{ba}+6N_{vc}+3N_{Rv}-6Z\), not the separate cid139/r3 price. In all rows below the ordering of raw moments is \((Z,N_{ba},N_{vc},N_{Rv})\). Fix the actual complete real exterior word \(E\) throughout.
+
+**Early \(v\).** Given the actual ideal \(I\) of heads before the first exterior name and the full real named suffix, reattaching every true linear extension of \(I\) is legal and changes neither the exterior word nor its cutoff. The masks of \(I\) containing physical \(a,v\) are \(9,11,13,15,27,31,47,63,95,127,191,255\). Their fixed short moment rows, including the actual placement of any late names, are
+\[
+\begin{array}{c|rrrr|r}
+I&Z&N_{ba}&N_{vc}&N_{Rv}&J\\
+9&1&0&1&0&0\\
+11&3&1&3&0&9\\
+13&2&0&2&0&0\\
+15&8&2&8&0&18\\
+27&5&2&3&0&6\\
+31&18&6&11&0&12\\
+47&11&3&11&3&36\\
+63&37&12&22&11&51\\
+95&23&8&11&0&0\\
+127&73&25&33&24&57\\
+191&45&15&22&19&54\\
+255&139&48&55&64&120
+\end{array}
+\]
+For example with \(R\) late there is no \(R\prec v\) hit, and with \(c\) late every early \(v\) hits \(v\prec c\). The all-early group is legal for the same \(E\), since the head is a true ideal. Thus \(J_E\ge120\), including empty exterior. At true W4 \(\Delta=6\), \(E=(9,511,511,511,511)\) gives \((532,168,316,135)\), price 621; a negative original word in the \(I=95\) group pays 0 after all true reattachments, not a counterexample to that same-\(E\) conclusion.
+
+**Late \(v\), the four non-87 ingresses.** The first actual outside point omits \(v\) and is therefore in complete \(K_v\). If it omits \(Y\) and has full mask less than 55, it preempts the genuine eighth head; retain equality. True closure yields only 55/87/119 if it omits \(Y\), or 183/247 if it waits for \(Y\). Under 55,119,183,247 the names \(a,b,u,c,R\) are early. For neither roof, \(X\) only, \(Y\) only, or both late, the \(v\)-early rows are the \(255,191,127,63\) rows above; the \(v\)-late rows are \((21,8,0,21),(8,3,0,8),(13,5,0,13),(8,3,0,8)\), paying \(9,3,6,3\). Let \(q=h_v,x=h_X,y=h_Y\) and \(K(s,t)=st+\min(s,t)\). The exact three-name multiplicity is
+\[
+ L(q,x,y)=qxy+y\min(q,x)+x\min(q,y)+q\min(x,y)+2\min(q,x,y).
+\]
+Every positive-hole restoration follows the same real early release; the extra terms keep both orders in a shared pair and all six when three share a hole. The exact original total is \(120+54x+57y+51K(x,y)+9q+3K(q,x)+6K(q,y)+3L(q,x,y)\ge129\). Genuine W4 \(\Delta=7\) tail \((247,47,47)\) gives the fixed original row \((160,56,55,85)\), reaching 129 for \(E\) starting 247. Its full law has \(Z=2396,N_{ba}=796,N_{uv}=1688\) and both strict ratios.
+
+**Late \(v\), actual D87.** Here \(a,b,u,c,X\) are early. Put \(q=h_v\in[1,3]\), \(r=h_R\in[1,\min(6,y)]\), \(y=h_Y\le7\); the true edge \(R<_P Y\) is retained. Both \(R,Y\) early and only \(Y\) late have the old \(120/9\) and \(57/6\) prices for early/late \(v\). With both late and \(v\) early, use the \(I=95\) row of price 0. If \(v\) is actually late and both \(R,Y\) late, their true holes are \(k\le\ell\), only one ordered \(R,Y\) arrangement in a common hole. Restoring \(v\) before \(R\) gives the short row \((5,2,0,0)\) of price \(-12\), while after \(R\) gives \((5,2,0,5)\) of price \(3\). There are \(q+[k\le q]+[\ell\le q]\) true \(v\) positions of which \(\min(k,q)\) precede \(R\), preserving each legal same-hole position relative to both true names. Thus
+\[
+ J_E=120+57y+9q+6K(q,y)+
+ \sum_{1\le k\le r,\ k\le\ell\le y}\big(3(q+[k\le q]+[\ell\le q])-15\min(k,q)\big).
+\]
+All summands lie in \([-36,0]\), so taking \(r=\min(6,y)\) for this lower bound can only decrease it. For \(y\le3\) the term count is at most \(y(y+1)/2\), giving \(J_E\ge135+45y-18y^2\ge108\). For \(y\ge3\), after making that choice of \(r\), \(q\le r\); set \(M=r(y+1)-r(r+1)/2\). Summing the displayed terms exactly gives
+\[
+ 120+57y+q(18+9y-12M)+15y\binom q2-15\binom q3.
+\]
+At fixed \(q\) it is concave for \(3\le y\le6,\ r=y\), so evaluate endpoints only: at \(y=3\) the prices for \(q=1,2,3\) are \(264,282,330\), and at \(y=6\) they are \(282,192,177\). At \(y=7,r=6\), the three values are \(276,138,90\). Thus the sharp fixed-\(E\) lower bound in this branch is **90**. The true W4 \(\Delta=9\) tail \((87,343,855,9,2057,6153,14463,32767\times4)\) has the required canonical head prefix in complete \(K_v\) (which also contains exterior names 87/343/855). The designated real exterior word has \((q,r,y)=(3,6,7)\), raw \((2171,793,583,827)\), price 90. The genuine late-\(v\) contribution \(-429\) is paid by 519 on the same \(E\). This true whole graph has strict \(ba\) but not strict \(uv\), so the calibration does not assert the bound is sharp under both native strict rates.
+
+The independent complete proof uses fixed small-head arithmetic and the actual roof-position formula and concave endpoints, not a variable cutoff sign table. Its strict same-\(E\) sign implies the original whole-law sign by summing raw integer prices. Only this one W4 item's former 16,800 necessary-profile proof is replaced; no new U exit, no other alias, no r3 transfer, and no W5 change.
+
+**Current W4:** paper **51,745 / 52,234 (99.06383%)**, structured finite **406**, unclassified **83**, accepted union **52,151 / 52,234 (99.84110%)**. Remaining **108** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **83 / 108**. W5 unchanged.
