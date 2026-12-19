@@ -2735,3 +2735,23 @@ Use the same original head-ideal/exterior-hole recurrence as in the two precedin
 These independently reproduced whole original-price sign checks are proof-bearing, hence F, not P. Envelope minima are not asserted to be attained at actual canonical entrances.
 
 **Current W4:** paper **51,702 / 52,234 (98.98151%)**, structured finite **181**, unclassified **351**; accepted proof union **51,883 / 52,234 (99.32802%)**. Exactly **four U→F keys / seven complete original aliases**. Remaining U aliases **473**, with \(\mathtt{two\_chain}\) **52 / 60** and \(\mathtt{v\_first}\) **299 / 413** (keys / aliases). W5 unchanged.
+
+## W4 native v_first cid231 r5+r6: the third exact group U→F
+
+The frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\) member has SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). The complete two-alias group is ord963 / r5 (zero-based \(\mathtt{records[230].rows[4]}\), flat 962), original \(\mathtt{01235467}\), and ord964 / r6 (rows[5], flat 963), original \(\mathtt{01235476}\). In the frozen packet's array form the same aliases are \(\mathtt{packet[0].records[230][1][4]/[5]}\). Their physical masks in names \((a,b,u,v,r,s,p,q)\) are \((0,0,1,1,7,7,23,23)\); both original colex rows are \(\mathtt{[[6,1],[11,1]]}\), giving the distinct physical scores \(\delta(rs)+\delta(qp)\) and \(\delta(rs)+\delta(pq)\), respectively. Their one common typed key is \(\mathtt{["v\_first",[0,[0,1,2,3],[0,0,1,1,7,7,39,39],0]]}\). Compact JSON plus LF SHA-256 typed / raw whole group without colex / whole colex group: \(\mathtt{0d9cca269fb632e6a681f7ee6afaca4be2faf8dafb60e2a5c1ed0ef80a68a23f}\) / \(\mathtt{f7e7d7089e3f740b54537b6a65c0672690e4fda1bf780eab9c1c894538b15b6c}\) / \(\mathtt{369d2cadb9b1c85c8246e97f5ffbbf3a6da6c320f9371f2c44d2bda223b25ce4}\).
+
+**Exact native W4 U.** Position 187 in the internally checked \(\mathtt{v\_first}\) 299-key / 413-alias slice of the [351-key snapshot](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4bb56272a53295123ddfe27199ad5b114f16936f/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L74). The [earlier cid231 receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f2f4987c7963f0b9a0e9b8bdee0403ad85d07678/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2636-L2669) explicitly accepts only the other r1/r3 and r2/r4 groups, not this source. The same-numbered \(\mathtt{two\_chain}\) record is unrelated.
+
+**Original scores on the five true first gates.** Use the same head, caps and real head-ideal/exterior-hole recurrence as the linked cid231 receipt. The true antichain \(\{v,s,p,q\}\) still forces the first exterior gate. Count each price with its own comparisons when their second names enter. The two legal same-hole names are separate paths, and no assumption that the roof points have identical external successors is used. The independently reproduced minima are:
+
+| First exterior gate, same priority | Cap vectors | Min r5 | Min r6 |
+|---|---:|---:|---:|
+| Waits for \(s\) | 560 | 280 | 280 |
+| Misses \(s\), waits for both roofs | 20 | 365 | 365 |
+| Misses \(s\), waits only for \(p\) among the roofs | 120 | 393 | 630 |
+| Misses \(s\), waits only for \(q\) among the roofs | 120 | 630 | 393 |
+| Misses \(s,p,q\), hence waits for \(v\) | 4,037 | 879 | 879 |
+
+The **4,857** distinct vectors already include the empty hole vector (all zero, \(Z=160,\ N(rs)=120,\ N(qp)=N(pq)=80\)). Both exact original prices are positive on every true complete exterior word, without a minority premise. The cap sign check is proof-bearing, so this is F.
+
+**Current W4:** paper **51,702 / 52,234 (98.98151%)**, structured finite **182**, unclassified **350**; accepted proof union **51,884 / 52,234 (99.32994%)**. Exactly **one U→F key / two complete original aliases**. Remaining U aliases **471**, with \(\mathtt{v\_first}\) **298 / 411**, \(\mathtt{two\_chain}\) **52 / 60** (keys / aliases). W5 unchanged.
