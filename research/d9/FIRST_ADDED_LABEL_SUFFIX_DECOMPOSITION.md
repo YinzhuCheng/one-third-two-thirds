@@ -240,3 +240,44 @@ At either gamma endpoint use the same-type convex reduction: for adjacent beta h
 **One \(\beta\), three \(\gamma\), upper \(53526/76169\).** For this price the \(D\) rows are \((35884,146132,119008,-1344000)\) and \((343008,906512,2593520,6720000)\). The sole negative term has all three gamma early, so no \(g_j\) occurs in it. Every \(g_j\) derivative has positive contributions (including the singleton-late term), hence the minimum requires all \(g_j=0\). The remaining price is \(1344000(5-b_1)\) with unique zero \((5;0,0,0)\). Already the true empty-\(C\) model has \((215424,151296)\), beyond the \(2+2\) upper endpoint, so the earlier endpoint cannot transfer to this type split.
 
 **True sharp calibrations.** Append to the corresponding \(S\cup B\) the C chain with absolute masks \((13311,29695,62463,127999,259071)\), \((1023,17407,50175,115711,254975)\), or \((15359,31743,64511,130047,261119)\), for splits \(2+2,3+1,1+3\) respectively. These are true width5, maximum degree9, with full \((Z,N)\) equal to \((921904,647216)\), \((6643296,4661280)\), and \((457014,321156)\). The five-point antichain is head 9 plus the four border names; with a true chain \(C\) every antichain meeting \(C\) has at most five names, and in \(S\cup B\) an antichain containing any border name uses at most one of the two chained late S-names in addition to the border. Each fixed-C equality characterization passes to a whole-law equality only when all actual C orders attain the same specified hat pattern. This replaces the specified upper check only; no native width entry is reclassified.
+
+### R16 FIXED-PAIR: the original comparison \(3\prec4\) for four mixed border names
+
+Use exactly the same true \(S=(0,0,1,1,3,3,7,23,15,447)\), border antichain and first-real-\(C\) cut as R15. There are \(k\in\{1,2,3\}\) real \(\beta\)'s of support 511 and \(4-k\) real \(\gamma\)'s of support 255; \(C\) is truly above all \(S\) and no \(C\) is below a border point. Work under D9, with no additional width constraint; \(\beta\) caps are at most 5 and \(\gamma\) caps at most 4. Fix the genuine order of \(C\) only. The exact positive-hole restoration weight for a late complement \(W\) is \(M(W)=\prod_r(d_r+r-1)\) in its sorted actual caps, including all orders in a shared hole; \(M(\varnothing)=1\). Let \(Z,N\) count all restored words and the original named \(3\prec4\) hits. The exact original-law fixed comparison satisfies
+\[
+  5/12<\Pr_P(3\prec4)\le7997/13752<7/12 .
+\]
+The upper endpoint is truly sharp. The bounds concern this fixed pair, not the different R15 comparison \(5\prec7\), and not a native grade.
+
+**Induced head counts and a signed deletion comparison.** For \(i,j\) early border names of the two types let \((z_{ij},n_{ij})\) be the actual induced counts. The true-head ideal recursion gives the following thirteen possible rows; none assumes that \(i\) or \(j\) is chosen independently of their actual cuts.
+\[
+\begin{array}{c|rrrr}
+ &j=0&j=1&j=2&j=3\\
+i=0&(1603,940)&(3344,1897)&(10988,6062)&(48318,26052)\\
+i=1&(2935,1720)&(9352,5354)&(40138,22512)&(215424,118680)\\
+i=2&(8534,5000)&(36048,20742)&(190884,108060)&-\\
+i=3&(33594,19680)&(176160,101688)&-&-
+\end{array}
+\]
+For each fixed actual \(C\) order, \(12N-5Z\) is a sum with all thirteen coefficients at least3265 and with the fully early term at weight1, hence strictly positive. For the opposite price \(7Z-12N\), only \(j=0\) is negative: \((-59,-95,-262,-1002)\). Pair each early subset consisting of \(i\) beta names with its union with a fixed maximal-cap gamma \(\gamma_*\). If \(W\) is its original late complement, \(m=|W|=4-i\), and the removed gamma has cap \(g\) and index \(p\) in the sorted \(W\), then on positive products
+\[
+\frac{M(W)}{M(W\setminus\{\gamma_*\})}
+=(g+p-1)\prod_{r=p+1}^m\frac{d_r+r-1}{d_r+r-2}\ \le\ g+m-1\ \le\ 7-i.
+\]
+The inequality telescopes since \(d_r\ge g\). If the removed gamma has cap zero then \(M(W)=0\); if a retained name of cap zero makes the denominator zero, both sides are zero. Thus this is a product inequality, never a \(0/0\) operation. The paired coefficients on the surviving weight are at least \(231,646,2122,8856\) respectively. Pairs do not overlap. If \(k\le2\) the fully early term \(i=k,j\ge2\) remains untouched and positive; for \(k=3\) it is the positive-weight mate for \(i=k\). This proves both strict endpoints for every actual \(C\) word.
+
+**Unified sharp upper sign.** Apply the same count to \(D_{ij}=7997z_{ij}-13752n_{ij}\), with negative \(j=0\) row \((-107689,-182245,-513602,-1988142)\). If \(g_{\max}\le3\), the same deletion costs at most \(6-i\) times the positive mate; paired residuals are \(8290,248511,977464,4373718\), giving strict sign via the same positive full-prefix term. If \(g_{\max}=4,k\le2\), for \(i\ge1\) the weaker \(7-i\) bound leaves positive residuals \(66266,463862\) (the third analogous residual is \(2385576\)). For the \(i=0\) debt use two distinct gamma singletons as mates: deleting the smaller cap leaves a componentwise no-smaller sorted list than deleting the largest, so both weights dominate that of deleting \(\gamma_*\). The net residual is at least \(2\cdot654424-7\cdot107689=555025\) on that weight. The full early term remains untouched and gives strictness.
+
+For \(k=3,g=4\), let a differentiated beta cap exceed 4. In any actual merge chamber its rank \(q\) in the late set is later than the gamma rank \(p\), **without assuming it is last among the beta names**. Use the same disjoint pair, only for subsets omitting the differentiated beta. The derivative is the same product with that beta factor stripped; in the telescope the \(q\)-factor is skipped. The ratio of the two derivative products is bounded by
+\[
+  (m+3)(q+2)/(q+3)\ \le\ m+2=6-i.
+\]
+If a retained zero has zero weight, use the cleared product inequality, as above. The first residuals therefore pay the derivative debt; the pair with the other two beta names early has mate derivative1 and strictly positive residual. Adjacent merge polynomials have the same values at true ties. Thus every beta above 4 can be moved down to 4 without increasing the upper price, strictly if any move occurs. This is the required replacement for the old four merge blocks times eight artificial rectangle corners.
+
+In the remaining true sorted chamber \(b_1\le b_2\le b_3\le4\), the exact price divided by 33133 is
+\[
+ -3b_1(b_2+1)(b_3+2)+2\sum_{i<j}b_i(b_j+1)+14\sum_i b_i+72 .
+\]
+It is affine in \(b_1\); at \(b_1=0\) it is positive. At \(b_1=b_2\) it is strictly concave in \(b_2\), with leading coefficient \(-3b_3-4\), and the endpoints are \(b_2=0\) (positive) and \(b_2=b_3=z\), giving \(3(4-z)(z+2)(z+3)\). The unique zero is \((b_1,b_2,b_3;g)=(4,4,4;4)\). Equality on the full original law requires \(k=3\) and this cap pattern in **each** actual \(C\) order, by the positive raw \(Z\)-weights.
+
+**Keep the separate type extrema in their actual proof grades.** The paper proof does not compare ratios across different \(j\) mixtures. The individual maxima for \(k=1,2\) remain finite, respectively \(59519/104444\) and \(32873/57053\) on 210 and 315 sorted profiles. The \(k=3\) upper value above is paper; its 280-row replay is only a check of that upper sign. The three type-specific lower endpoints remain finite from these same profile counts: \(41490/76169,\ 32190/57619,\ 17959/31400\), at all beta hats5 and all gamma hats0. An exact replay loops over the two nondecreasing cap lists and all \(U\subseteq B\), accumulates \((Z,N)=\sum_U M(B\setminus U)(z_{ij},n_{ij})\), and compares rational ratios by integer cross-products. Every sorted profile in this family can be realized by a true \(C\)-chain whose \(r\)-th point waits for all \(S\), all earlier \(C\)'s, and each border name iff its cap is \(<r\); the antichain \(9\) together with \(B\) gives actual width5, and the caps give real D9. For the three sharp upper rows the same chain \((1023,17407,50175,115711)\) gives \((Z,N)=(5013312,2856912),(4792452,2761332),(4620672,2686992)\) as \(k=1,2,3\). The true no-gamma case with \(C=\varnothing\) has width5, degree6, raw \((166344,97440)\), ratio \(140/239>7/12\); it is outside the mixed hypothesis, not a balanced-pair conjecture counterexample. No catalogue change.
