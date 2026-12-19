@@ -4834,3 +4834,18 @@ Fix each complete true exterior order. Use its actual head deadlines, \(h_a=0,\m
 The actual exterior `(383,383,383,3967,8063)` has three distinct initial names with the same complete strict support and a common two-name chain above them. It gives true W4 D9. In each of the six real exterior orders, \((Z,N_{43},N_{54},N_{78},N_{ba})=(507,285,192,138,153)\), so \(J=462\) exactly; the whole score is 2,772. Accept this exact W4 key at **F**. Different rows of cid520 and W5 are unchanged.
 
 **Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **336**, unclassified **164**, accepted union **52,070 / 52,234 (99.68603%)**. Remaining **216** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **161 / 212**. W5 unchanged.
+
+### W4 phase-0 v-first cid518/r2+r5 (ord1665/1668): distinct original roof orientation U→F
+
+One positive W4 U key at incoming v_first rank 95 (161-key / 212-alias family) with the following two and only two frozen original references. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, zero-based `records[517].rows[1/4]`, flats 1664/1667. Physical head `(0,0,1,1,7,7,23,39,55)`, normalized `(0,0,1,1,7,7,23,55,39)`. The original words `012345687/012354786` and physical colex `[[4,1],[6,1],[14,1]]` / `[[5,1],[6,1],[13,1]]` give
+\[
+ A=\delta(4,3)+\delta(5,4)+\delta(7,8),\qquad
+ B=\delta(5,3)+\delta(4,5)+\delta(6,8).
+\]
+Complete typed/raw/colex compact JSON+LF SHA-256: `0c31e80db95b7707ef72ee713eb461512d8c5b15ff2adac3a4d1bec326fae9eb`, `c60974848e0472f4b495fe89bc30729c797c11f7cebd0747459bb52e96381bbc`, `259f009068b70933e3a0c7343fd4be2c3667dc7b983a9ba4471fe89c776fe821`. Not the already accepted r1/r4 group.
+
+Fix each complete actual exterior order. Use native \(h_a=0,\min(h_b,h_u,h_v)=0\), true head edges, and D9 caps \((0,6,7,2,6,6,5,5,6)\). The independently verified exact count over all **16,832** necessary labelled vectors uses the actual head-ideal/exterior-cursor recurrence; count both same-gap named orders where legal and evaluate each \(3W-3Z\) separately. For each score, classify by whether the private roof in that score (7 for \(A\), 6 for \(B\)) has deadline at most the shared roof 8's, or has a later deadline. Those classes have **13,122 / 3,710** vectors and minima **699 / 594**, for each score. This uses neither a width nor a canonical first-support screen.
+
+True W4 D9 chain tails `(9,543,1855,3903,7999)` and `(9,559,1855,3903,7999)` give \(Z=12,642\) in their respective complete true exterior orders and original price vectors \((594,4266)/(4266,594)\). The sign reversal of a small local **roof term** on a fixed bottom is not a reversal of either full price; retain the two other comparison terms and all true restorations. Accept one distinct W4 key at **F**, not another entry for r1/r4 and not a W5 source transfer.
+
+**Current W4:** paper **51,734 / 52,234 (99.04277%)**, structured finite **337**, unclassified **163**, accepted union **52,071 / 52,234 (99.68794%)**. Remaining **214** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **160 / 210**. W5 unchanged.
