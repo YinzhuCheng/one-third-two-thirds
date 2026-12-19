@@ -4309,3 +4309,39 @@ The retained native-fork proof needs 4,200 late-\(v\) hats and is still finite; 
 **Why 34 is only a lower bound for r9.** With the physical labels held fixed, the true chain \((19,147,471,983)\) gives \(h=(0,0,2,4,0,4,2)\), the minimum of the marked cutoff envelope, with \(Z=1540\), pair hit counts \(745,293\) and score 34. But the physical two D5 roofs can be exchanged in the *complete* \(K_v\) canonical naming; the next strict difference of the two mask sequences is at the third exterior point, \(471\) versus \(439\), favoring the exchanged orientation. In the canonical naming r9 then prices the old physical \(R\); its corresponding counts are \(930,215\) and its score 355. This confirms that the relaxed minimum 34 need not be a native sharp value (and 355 is not asserted sharp either). The positive floor used for this acceptance is valid on the enlarged envelope independently of that distinction.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **298**, unclassified **203**, accepted union **52,031 / 52,234 (99.61136%)**. Remaining **268** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **200 / 264**. W5 unchanged.
+
+### W4 phase-0 short v-first: ord135, 138, 167 and 196 (four U→F)
+
+Four distinct normalized W4 keys, each with exactly one frozen alias. In the preceding W4 U snapshot (203 keys / 268 aliases, of which v_first 200 / 264), each typed key and complete original group were positive matches, with no later P/F receipt for these keys. Decode the physical colex pairs before orienting them by the reference word. Native 085 v_first packet SHA-256: `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`. All row/record/flat indices below are zero-based. Mode 1 is used only for ord167.
+
+| Ord / cid and raw row | Physical head | Whole original alias / colex | Fixed positions / normalized masks / mode | U family rank | Original price |
+|---|---|---|---|---:|---|
+| 135 / 19r1, records[18].rows[0], flat 134 | `0,0,1,1,3,3,19` | `0123465` / `[[5,1],[11,1]]` | `0,1,2,3` / `0,0,1,1,3,19,3` / 0 | 24 | δ(cv)+δ(RQ) |
+| 138 / 20r1, records[19].rows[0], flat 137 | `0,0,1,1,3,3,23` | `0123465` / `[[3,1],[5,1],[10,1]]` | `0,1,2,3` / `0,0,1,1,3,23,3` / 0 | 26 | δ(vu)+δ(cv)+δ(RQ) |
+| 167 / 24r11, records[23].rows[10], flat 166 | `0,0,1,1,3,5,7` | `0123465` / `[[3,4],[5,2],[10,2],[11,1]]` | `0,1,2,3` / `0,0,1,1,3,7,5` / 1 | 23 | 4δ(vu)+2δ(cv)+2δ(Sc)+δ(RS) |
+| 196 / 30r5, records[29].rows[4], flat 195 | `0,0,1,1,3,7,7` | `0124635` / `[[8,2],[9,1]]` | `0,1,2,5` / `0,0,1,3,7,1,7` / 0 | 176 | 2δ(vS)+δ(Sc) |
+
+Compact JSON+LF SHA-256 (typed / full raw group / full colex group):
+- 135: `543ca55a535ac41bd9d5add229a73f976d6f896e3588eda796d9bec3b81bea38` / `910897e07dcd15e9f6885fc1f1f9e89e09c2465ac8fe372dede932db41f80367` / `e9009b96e4a4c7824ab51116fc613976d5494d20c34277709bfacfa5a3391ea7`.
+- 138: `7f767b49189369004746dd5b50c3e0f07c7a7fbf4cce0c5bf7636170204dedd9` / `7626e517e8c5d9d74a391171642cd4342f24d5f8492503b33e89e637b86c38b7` / `31daf07ab1c5424b700f129ef7ceeda2b2cd270ca00829988f8f63baa4229898`.
+- 167: `d48d236fe6bc96a18e3803e653a0a4ec81c422c6f817a8eddac2d47179ae5c86` / `94f6a184e5395018960fc406188b6569d0a15d1d4e4a8a5392717fe3169b46e4` / `06be7925fc1aacf60dd757c69ba1dc8079e758e9738e47eca6ea4e5992f16fdb`.
+- 196: `93e4d136f645c219ddb61cfc00818670e282616d5d9705f4611858179310eebf` / `2e7bb295ee260231f67ab0972df988831a0d256ab24fa27bbb046d867d1f797d` / `4858545ee1b4460fd392d582dcb688415fcfc06c39a67c4783ae728bceda0f56`.
+
+**True domains and reproducible finite score test.** Fix a complete genuine exterior \(E\) of the head ideal. Let \(h_x\) be the number of exterior labels before the first true exterior successor of \(x\), or \(|E|\) when absent. Count legal restorations with state \((I,j)\), the already-used head ideal and number of exterior points placed. Add a real head label \(x\) only if \(D(x)\subseteq I\) and \(j\le h_x\). Advance an exterior label only if every head label with \(h_x\le j\) is already present. On a pair's second endpoint, count the oriented hit if the first endpoint already lies in \(I\); take \(3\sum wN-Z\sum w\). All genuinely legal co-slot orders of named head points are distinct. Close each \(h\) along true head inequalities, \(x<y\Rightarrow h_x\le h_y\), and take the all-zero vector once (including the empty exterior). These are integer sign envelopes, not historical runtime counts.
+
+For 135/138 use physical order \(a,b,u,v,c,R,Q\). The true antichain \(\{u,v,c,R\}\) forces the first exterior point to be above \(a\), so \(h_a=0\). On 135 there is also \(\{u,v,R,Q\}\), absent on 138 since \(u<Q\). The full normalized first gate on an exterior missing \(v\) follows from complete genuine \(K_v\): full predecessor support below 19 or 23 would preempt its physical seventh head. For 196 use \(a,b,u,v,c,R,S\): \(\{v,c,R,S\}\) likewise implies \(h_a=0\); the true first gate when missing \(v\) is at least 7. One may omit the width and normalized first-support filters together from the **sign envelopes** of these three rows while keeping \(h_a=0\), the true edges and their D9 caps. This use of a wider counting envelope does not weaken the source identification.
+
+For 167 use \(a,b,u,v,c,R,S\), with actual last three supports \(3,5,7\). Frozen phase 0 has pivot \(v\). The mode-1 verifier condition `if(r.exact&&gate[tg])continue;` (frozen `verify.cpp` line 49), together with genuine \(K_v\) exhaustion, puts every exterior point strictly above \(v\), hence \(h_v=0\) for **all** real \(E\). An isolated exterior word satisfying \(h_v=0\) is not a terminal receipt. Since \(a<v\), \(h_a=0\) here requires neither a width filter nor a first-support assumption.
+
+| Ord | Effective caps | Necessary input hats \(h_v=0/>0\) | Proved wider sign envelope | Minimum original score \(h_v=0/>0\) |
+|---:|---|---:|---:|---:|
+| 135 | `(0,6,4,4,6,5,6)` | 1,890 / 780 | 1,890 / 7,560 | 214 / 337 |
+| 138 | `(0,6,5,4,6,5,7)` | 2,576 / 860 | 2,576 / 10,304 | 183 / 225 |
+| 167 | `(0,5,6,0,5,5,6)` | 1,988 / outside mode | 1,988 / outside mode | 81 / not asserted |
+| 196 | `(0,6,6,4,5,6,6)` | 2,254 / 820 | 2,254 / 9,016 | 273 / 117 |
+
+**Actual calibration, not additional admission.** For 135 and 138 the genuine fixed appended chain `(87,223,479,991,2015)` retains the native canonical prefix, is W4 with degree 9 and scores 337/225 on 379/270 extensions; its subfamilies \(Q<F_1<R\) score \(-8/-30\). The finite full-exterior computation still covers both; no strict \(b\)-minority is assumed. For 167 the true W4 D9 terminal chain `(31,223,479,991,2015)` gives \(Z=471\) and hits \((169,188,127,134)\) in the displayed price order, scoring 81. The W4 D9 chain `(23,151,407,919,2015)` retains the seven-head prefix and scores \(-849\) at \(h_v=4\), **outside mode 1**, with \(P(R<S)=954/2089\). For 196 use genuine labelled tail `(23,215,471,39)` and that complete exterior order, with its final independent D39 point preserving the correct ordering of the two D7 names in the complete canonical \(K_v\). This is W4 D9 with \((Z,N_{vS},N_{Sc})=(712,302,174)\) and \(J=198\), although the fixed bottom word \(b,a,u,S,e_1,R,e_2,e_3,e_4\) after deleting \(v,c\) gives 27 restorations scoring \(-6\). This is not a sharpness claim for the native floor 117. The true degree-10 tail `(19,215,471,983,39)` gives \(J_E=-27\) on the displayed exterior order but \(J=591\) over its whole law; it is outside D9 and only refutes a widened per-word assertion.
+
+All four whole-item receipts are structured finite **F**, not paper proofs. No changes to adjacent rows or W5.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **302**, unclassified **199**, accepted union **52,035 / 52,234 (99.61902%)**. Remaining **264** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **196 / 260**. W5 unchanged.
