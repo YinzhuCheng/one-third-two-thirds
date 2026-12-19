@@ -85,3 +85,24 @@ Indeed if there is a genuine later label missing \(u\), choose a minimal one amo
 The threshold is strict. Physical masks \((0,0,1,1,2,5,11,11)\) have two true later labels with complete predecessor set \(\{a,b,v\}\); the canonical tail after the fixed five is \(5,11,11\), and both later labels miss \(u\). The true width is four and the maximum incomparable degree is six. If \(u<R\) is dropped, true masks \((0,0,1,1,2,3,35)\) give canonical tail \(3,35\) and the last label still misses \(u\), despite \(35>11\). Here the true width is four and maximum degree five. A successor of \(c\) not above \(a\) is allowed: on \((0,0,1,1,2,5,37,18)\) the final physical label \(18\) has complete predecessors \(\{b,c\}\) and is outside \(K_c\); the true seventh \(K_c\) label has mask 37 and does succeed \(u\).
 
 This gives a separate sufficient canonical prefix test. The other hypotheses of the three-deletion theorem and the legality of each fixed original inverse still have to be checked on their own. This mechanism does not add or upgrade any catalogue key, and is not part of another count of the preceding five applications.
+
+## A general actual Kc prefix gate: requiring every or at least one true predecessor
+
+Let \(K_c=P\setminus U_{\mathrm{strict}}(c)\), a true lower ideal. Fix the actual ordered legal prefix \(H=(x_0,\ldots,x_{h-1})\) in the full \(K_c\), with true physical bits \(0,\ldots,h-1\). Assume the next actual label uses the least complete predecessor mask among all currently available \(K_c\) labels in that same fixed prefix. A complete lexicographically least suffix with no locked future labels implies this local choice. If \(K_c\setminus H\) is empty the conclusions are vacuous. For each named \(q\in H\), set
+\[
+A_q=\{\,i<h:x_i\ne c,\ x_i\ne q,\ q\nless x_i\,\},\qquad M_q=\sum_{i\in A_q}2^i.
+\]
+If the next actual mask is greater than \(M_q\), every true label of \(K_c\setminus H\) strictly succeeds \(q\).
+
+For the proof pick a genuinely minimal tail point missing \(q\), if there is one. A predecessor remains in \(K_c\), and an actual tail predecessor would also miss \(q\), contradicting minimality. Thus the whole strict predecessor set lies in \(H\). It cannot contain \(c\), \(q\), or any true successor of \(q\). In the fixed physical numbering its full mask is bounded by \(M_q\), and it is genuinely available immediately after \(H\), contradicting the stated next mask. Picking that available point would still extend to a full topological word of \(K_c\); this is not a test on only the printed subprefix.
+
+For a nonempty set \(B\) of named heads, a next mask **greater than \(\max_{q\in B}M_q\)** forces every actual tail label to succeed **every** member of \(B\). To force it to succeed **at least one**, instead choose a genuinely minimal tail point missing all of \(B\). Its predecessors in \(H\) must use only the bits in \(\bigcap_{q\in B}A_q\), because each tail predecessor would also miss all of \(B\). Thus a next mask greater than \(\sum_{i\in\cap A_q}2^i\), equivalently the bitwise intersection of the \(M_q\), suffices. The intersection is a mask condition in the fixed physical names, not the minimum of some renumbered candidate words. Both conclusions concern only the actual tail **inside** \(K_c\); any statement about outsiders of \(H\) in all of \(P\) must separately handle the true successors of \(c\).
+
+| Genuine physical \(H\) | Name required | Actual available-bit upper bound |
+|---|---|---:|
+| \((a,b,u,v,c,R)\) masks \((0,0,1,1,2,5)\), \(u<R\) | \(u\) | \(11\) (bits of \(a,b,v\)) |
+| \((a,b,u,v,c,R)\) masks \((0,0,1,1,2,7)\) | \(R\) | \(15\) (bits of \(a,b,u,v\)) |
+| \((a,b,u,v,c,R,S)\) masks \((0,0,1,1,2,13,15)\) | \(S\) | \(47\) (bits of \(a,b,u,v,R\)) |
+| \((a,b,u,v,c,R,S,H_*)\) masks \((0,0,1,1,2,7,9,47)\) | \(H_*\) | \(111\) (all frozen bits except \(c,H_*\)) |
+
+The strict comparison cannot generally be replaced by equality: take the true physical masks \((0,0,1,1,2,7,15,15)\). The two true 15 labels are available after actual \(R7\), miss \(R\) and both lie in \(K_c\). The canonical next mask equals \(M_R=15\). This is genuinely width four: the two 15 labels together with \(c,R\) form an antichain, and \(a<u<S,\ b<c,\ v<S',\ R\) give a four-chain cover. The mechanism needs no degree cap, exact width, or private-chain hypothesis. It certifies only real entrance support; comparisons, actual later-window signs and all source-grade joins still need their own proofs. No native directory or legacy count changes here.
