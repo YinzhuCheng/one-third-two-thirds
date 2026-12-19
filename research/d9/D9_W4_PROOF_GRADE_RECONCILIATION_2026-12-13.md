@@ -4214,3 +4214,32 @@ Use \((0,6,7,0,6,6,5,7,8)\) for physical caps, true-edge monotonicity, and exact
 Total **20,162 distinct hats**, including all-zero and empty on the same vector. Both original minima are 139. With a true D511 common top the all-early restoration has \(Z=184,N_{ub}=64\), and the other two hit counts for either original score are 92 and 69, so both scores are 139. For a genuinely unequal-window model append true chain \((31,1023)\) (width four, degree seven), yielding both original scores \(366,474\). The group putting only 4 (among the roof/higher names) before the first exterior has r1 price \(-24\); it does not change the positive whole-exterior result. Closure uses this finite kernel, not a paper upgrade.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **293**, unclassified **211**, accepted union **52,023 / 52,234 (99.59605%)**. Remaining **277** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **208 / 273**. W5 unchanged.
+
+## W4 v_first cid47: keep c in the true carrier and prove the two original bu keys on paper
+
+**Exact reception.** From the [W4 211-key / 277-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e5ff7f570e10ea3731e218a6d4a00877eae49d63/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L154), take **two W4 U→P / three complete original aliases**. Same frozen 085 packet, \(\mathtt{v\_first}\) phase/mode \(0/0\), `records[46].rows[4:7]`, flat offsets 273–275. The physical head \((a,b,u,v,c,R,S)\) has actual masks \((0,0,1,1,5,7,7)\). Both tags fix \((0,2,1,3)\); each frozen colex is `[[1,1]]`, physically \(b\prec u\), so the proof preserves the exact original score \(\delta(bu)=3\mathbf1[b\prec u]-1\).
+
+| Native ordinal/rows | Complete original aliases | Normalized masks | Pre-admission family rank |
+|---|---|---|---:|
+| 274/275 / r5+r6 | `0213456` / `0213465` | `[0,1,0,1,3,7,7]` | 189 |
+| 276 / r7 | `0213645` | `[0,1,0,1,7,3,7]` | 196 |
+
+Compact JSON+LF SHA-256 (typed / raw full group / complete colex group):
+- 274/275: `29720a152ccf590dbb6068feaa5e7d2d03e931d7c1ca98aeac7965acca7d45b4` / `e1b586092df79c4f5616e0da94725452c15d107cbba8d50c76c3940103822dcd` / `c8d3156952ab7ddbf6c230c157bde299b9a253c82f8df3d550e610942215101f`.
+- 276: `ae79aaac79394f8ea6d9c54865cb5d0cd220b0fb8fae06da86836753201a78d6` / `8cee59a662fbd73ff4fb236b953724d34bda19984e685907f6a951e28805bf0d` / `bd8549702643a52384538f3f06e18677fa7fcb488fc2d878a49a872cbd1471ca`.
+
+**Paper proof on the original exterior.** Fix a complete actual exterior word \(E\), and fix the actual carrier order of \((a,u,v,c,E)\) after deleting \(b,R,S\). In particular \(c\) remains at its real position. Number the gap immediately after \(u\) as 0 and the later gaps by consecutive integers. Let \(x,y\) be the last legal gaps of \(R,S\) on this carrier. The two roofs genuinely require \(a,b,u\) and are mutually incomparable. In each case three incomparable head labels are already used, so at most six exterior letters can appear before the first true successor (or before the word ends if none); all those eligible exterior letters are incomparable to that roof because the head is an ideal. After \(u\) there are at most two further carrier head labels \(v,c\) before that cutoff. Thus \(x,y\le8\).
+
+When \(b\) occupies legal gap \(k\ge0\), the roof recovery count is
+\[
+ W_k=(x-k+1)(y-k+1)+(\min(x,y)-k+1)
+\]
+for \(k\le\min(x,y)\) and zero beyond. The second term counts the other true same-hole name order; both roofs follow the inserted \(b\) even when sharing its hole. If gap 0 is not legal for \(b\), the only legal \(b\)'s precede \(u\), and every word hits. Otherwise move \(b\) from gap 0 in each of the \(W_0\) actual roof configurations to either the start of the complete carrier or the last slot immediately before \(u\). Since \(a<u\), these are two different genuine slots, and \(b\) is a true minimal point, so each move preserves all its outgoing constraints and the roof placements. Each contributes \(2W_0\), and the original gap-0 negative group costs \(W_0\). All other late placements cost at most
+\[
+ \sum_{k\ge1}W_k\le W_0\sum_{k=1}^8 (9-k)(10-k)/90=(8/3)W_0.
+\]
+(The ratio bound follows by factoring \(W_k=(\min(x,y)-k+1)(\max(x,y)-k+2)\); unavailable gaps contribute zero.) Hence the same fixed true carrier pays strictly more than every late debt, with margin at least \(W_0/3\) in the nontrivial case. The carriers are disjoint, so this proves the frozen price across the full true exterior without a finite sign scan or a common roof cutoff.
+
+**Actual unequal-window calibration.** Adjoin the true chain \((21,183,511)\), of width four and maximum incomparable degree seven. The exterior G with mask 183 waits for \(R\) and not \(S\), and the whole original fiber is \((Z,N_{bu},J)=(433,225,242)\). If \(S<G\) is inserted by using 247 instead of 183, the fiber becomes \((340,180,200)\). On the fixed carrier \(a,u,c,F,v,G,H\) the corresponding original scores are 46 and 40. The actual G predecessor change eliminates real words with \(G\prec S\); neither score is an average over synthetic exterior orders.
+
+**Current W4:** paper **51,732 / 52,234 (99.03894%)**, structured finite **293**, unclassified **209**, accepted union **52,025 / 52,234 (99.59988%)**. Remaining **274** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **206 / 270**. W5 unchanged.
