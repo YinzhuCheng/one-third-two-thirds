@@ -5079,3 +5079,13 @@ Use each complete actual exterior order, \(h_a=0,\min(h_b,h_u,h_v)=0\), all true
 A real all-cover exterior `1023` gives W4 degree 8, \(Z=468\), original ordered hits \((162,279,234,208)\) in each score's own orientation, and \(J=1281\) in both. The real exterior chain `(31,1471)` has whole roof term \(-275\), but fixed-\(E\) original prices \(4304/6059\); an actual successor transport gives the other orientation, not an identity across these prices at fixed windows. Accept the one stated W4 key at **F**. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **356**, unclassified **141**, accepted union **52,093 / 52,234 (99.73006%)**. Remaining **182** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **141 / 182**. W5 unchanged.
+
+### W4 phase-0 v-first cid64/r2 (ord353): distinct original root and roof price U→F
+
+One positive W4 U key at incoming v_first rank 3 (141-key / 182-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[63].rows[1]`, flat 352. Physical head `(0,0,1,1,3,3,7,19)`, normalized `(0,0,1,1,3,3,19,7)`. Sole `01234576` and colex `[[3,1],[5,1],[15,1]]` give \(\delta(v,u)+\delta(R,v)+\delta(G,T)\). Complete typed/raw/colex compact JSON+LF SHA-256: `c11a9a8ca14b3ae9e6c10d816870ecb6fcb8ce1d91f9148600da88f7780bd3cf`, `2f5b6736f0abd8217b5d300c864ac2bba459462695f29a994866c64aa0a097f6`, `060296f06fa9836d87be5cbf08cbc7a386c95cc8e5cd8cb55c9546a611f2687c`.
+
+For each complete actual exterior word use native \(h_a=0\), the true predecessor cutoff order and D9 caps \((0,6,4,3,5,4,5,5)\). The true ideal/exterior cursor counts every legitimate named same-hole order and evaluates the original \(3W-3Z\). The independently checked broad envelope has **15,792** profiles, with \(3,948/11,844\) early/late-\(v\) and original minima **657/771**. The genuine head four-antichain screen (masks \(60,120,172,232\)) reduces late to 1,740 and leaves both minima unchanged. The broad sign is not contingent on this screen or on a canonical first-support comparison.
+
+The true bare head gives \((Z,N_{vu},N_{Rv},N_{GT})=(474,162,280,251)\), \(J=657\). A real first exterior of mask `247` preserving the native normalized head prefix gives \((546,162,352,289)\), \(J=771\). These calibrations are original-law sign examples, not strict-minority sharpness claims. Accept one distinct W4 key at **F**. W5 unchanged.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **357**, unclassified **140**, accepted union **52,094 / 52,234 (99.73198%)**. Remaining **181** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **140 / 181**. W5 unchanged.
