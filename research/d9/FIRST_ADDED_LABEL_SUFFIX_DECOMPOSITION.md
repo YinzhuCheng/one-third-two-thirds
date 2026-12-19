@@ -136,3 +136,30 @@ All corner values are nonnegative and each list has just one zero. Therefore the
 - \(k=4\): \((255,255,255,255,1023,17407,50175,115711)\), \((5307792,3728928)\).
 
 These all have true maximum incomparable degree nine. For the upper equality models use no \(C\), i.e. \(k\) points of mask 255 alone after \(S\); their original tuples are \(V_k\), with maximum degrees 6, 7, 8 respectively. If exact width five is wanted for \(k=2,3\), put a true common five-element antichain above the entire model. It multiplies both original counts by \(5!\) without changing the comparison or violating D9. It does not enlarge the claimed family of original catalogue keys.
+
+### R13 ASYM-TAIL: exact unequal fringe and its two sharp endpoints
+
+Keep the true ordered names and the first-\(C\) cut above. Here \(S=(0,0,1,1,3,3,7,23,15,447)\), and the three pairwise incomparable fringe names \((\beta,\gamma,\delta)\) have true strict support masks \((511,255,255)\), respectively, from \(S\). Thus \(\beta\) waits for the first name outside the old eight-head set but not the second, whereas \(\gamma,\delta\) wait for neither; their true supports are not all identical. All of \(C\) truly waits for \(S\), and no \(C\) member precedes a fringe name. Work in D9 (no width bound needed for the inequality). For the same fixed comparison \(5<7\), the sharp interval is
+\[
+ [38878/55427,\;37246/53033].
+\]
+These numbers concern this orientation only, not a balanced-pair conclusion.
+
+Fix the actual order within \(C\), and **not** the complete exterior order. Let the fringe deadlines in these \(C\) holes be \(h_\beta,h_\gamma,h_\delta\), bounded by \(6,5,5\) after paying their true base misses \(3,4,4\), respectively. Under one fixed relative order of the deadlines, an early subset \(U\) contributes the head moment \((Z_U,N_U)\) times \(\prod_{j=1}^{|B\setminus U|}(h_{\ell_j}+j-1)\); the late named complement \((\ell_j)\) follows that fixed relative order. This is the genuine fine-hole insertion product of the preceding section, and includes the extra orders at a tied actual gap. Because \(\beta\) differs from the other two, use the eight full moments rather than averaging by size. In subset-bit order for \(\beta,\gamma,\delta\) the moments are
+\[
+ (1603,1126),(2935,2058),(3344,2348),(9352,6560),
+ (3344,2348),(9352,6560),(10988,7720),(40138,28172).
+\]
+They are exact true ideals of the induced head \(S\cup U\) counted by the standard linear-extension recurrence.
+
+The equal \(\gamma,\delta\) head supports and paired subset moments allow \(h_\gamma\le h_\delta\). The actual chambers have orders \(\beta\gamma\delta,\gamma\beta\delta,\gamma\delta\beta\); a true tie gives the same product on either ordering of the tied names. In each chamber extend its polynomial to the full rectangular box \([0,6]\times[0,5]\times[0,5]\), **retaining that chamber's index order** in every late subset even at points outside the chamber. Both \(55427N-38878Z\) and \(37246Z-53033N\) are multiaffine on this extension. At the eight box corners in order \(000,005,050,055,600,605,650,655\) the two prices are:
+
+| Fixed index order | Lower price | Upper price |
+|---|---|---|
+| \(\beta\gamma\delta\) | 1004280, 1074600, 883780, 0, 7921320, 14709600, 17199820, 36439200 | 934272, 3074832, 3950312, 10468272, 231840, 2952000, 3532880, 9157440 |
+| \(\gamma\beta\delta\) | 1004280, 1074600, 2450280, 3800700, 6041520, 10148760, 16886520, 35679060 | 934272, 3074832, 3997812, 10270272, 174840, 3189600, 3523380, 9197040 |
+| \(\gamma\delta\beta\) | 1004280, 1747420, 2450280, 6707720, 5234136, 10014196, 13398096, 35097656 | 934272, 3220532, 3997812, 10170472, 0, 3160460, 3643140, 9217000 |
+
+Ordinary coordinate-wise interpolation across the full box, followed by restriction to the actual chamber, proves both signs. These are 24 fixed arithmetic corners, not a survey of legal cutoff profiles; artificial corners are **not** reordered or interpreted as realized posets. No principle about checking only the vertices of a generally ordered simplex is used.
+
+The unique ordered fixed-\(C\) lower and upper deadline vectors are \((0,5,5)\) and \((6,0,0)\). After \(S\) and the three fringe names, the true absolute tails `(2047,10239,26623,59391,124927)` and `(7167,15359,31743,64511,130047,261119)` give those respective vectors, W4 D9, and original raw \((Z,N)=(221708,155512)/(106066,74492)\). These are true sharp realizations. Summing any other model's fixed-\(C\) raw counts, weighted by their \(Z\), preserves the interval in the whole original law. No native grade changes.
