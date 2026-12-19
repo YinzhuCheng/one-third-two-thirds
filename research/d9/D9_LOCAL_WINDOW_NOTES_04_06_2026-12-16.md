@@ -4256,3 +4256,32 @@ For \(r=3\) use each of five real orders of three names, encoded by full strict 
 Choose \(350/27\) whenever certified and 7 otherwise. On the \(r=3\) blocks the two selected maximum integer prices are \(-27,-1\) respectively; this amounts to a finite check of the recurrence and displayed enumeration, not an analytic reduction to just those extremal values. All 57 exceptional configurations have \(A_u=L,A_S=\varnothing,|A_v|\ge2\), so the \(r<3\) pigeonhole fits the same chosen price. Across the whole separate 7,200 single-word box, the maxima of \(J_-,7J+K_-,350J+27K_-\) are \(-408,-924,-35574\). This supplies the other endpoint for either price even before summing. On the original full law, choose \(a<b\) if the full \(J<0\) (the lower score \(J_-<0\) always holds); otherwise the summed signs force both \(K_+<0,K_-<0\), so choose \(u<v\). No per-\(E\) selection occurs. A separate optional three-pair box certificate uses the same \(J_-\) and \(7J+K_-\) along with \(J+L_-\le-540\) and \(46J+5K_++4L_+\le-15\). If every pair were unbalanced and \(J\ge0\), these enforce \(K_+,L_+\ge0\) and yield a contradiction. The optional certificate is not needed by the two-pair theorem.
 
 **True obstructions and near-endpoint blocks.** Two true chain-tail models \(H+(79,335,847,1887,3967)\) and \(H+(7,271,783,1887,3967)\) have actual width4/5 and degree9. Their full raw \((Z,N_{ab},N_{uv},N_{RS})=(3741,2502,2429,2477)/(17198,11416,11950,11386)\) force respectively \(\lambda<65/8\) and \(\lambda>727/74\) for \(\lambda J+K_+<0\): there is no single such price across these graphs. Moreover \(H+(15,7,783,1887,3967)\) is one true width-five/degree-nine graph with distinct real exterior orders whose individual upper/lower price constraints are incompatible. Its true whole \((28811,19312,18315,19077)\) has \(7J+K_+=-479\). The actual width-five/degree-nine graph \(H+(7,335,15,1887,3967)\) has full \((32162,21424,21666,21294)\), \(350J+27K_+=-2\), close to but not claimed to realize the full necessary-block maximum \(-1\). These refute a uniform per-word linear price, not the true grouped theorem or the balanced-pair conjecture. No native roster or historical computation count changes.
+
+### R19 FOUR-FIVE-R-LEAKS: the three-pair menu for all real \(R\)-leak counts
+
+Keep the true eight-head ideal \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,7,19)\), all exterior points truly above \(a,b\), and D9 on the entire original poset. In particular \(u<_P G,\ R<_P T,\ R\parallel_P G\). The exterior ideal of points missing \(R\) has at most five members, since \(R\) already has four incomparable head names. No ambient width bound is used. The following gives **one fixed pair for the original full law** in \(\{(a,b),(u,v),(R,S)\}\) with both strict \(1/3\) endpoints. It uses structured finite arithmetic and does not say these are the only possible pairs.
+
+For each actual complete exterior order \(E\), count raw moments \((Z,N_{ab},N_{uv},N_{RS})\); let \(J_+=3N_{ab}-2Z,\ J_-=Z-3N_{ab}\), and \(K_\pm,L_\pm\) the same two prices on \(uv,RS\). The necessary box is
+\[
+ h_a=h_b=0,\quad 0\le r=h_R\le5,\quad
+ 0\le h_G\le5,\quad 0\le h_u\le\min(4,h_G),\quad
+ 0\le h_v\le3,\quad 0\le h_S\le4,\quad r\le h_T\le5.
+\]
+There are **8,400** integer profiles, split by \(r\) as \(2400,2000,1600,1200,800,400\). These are necessary profiles, not counts of realizable distinct posets. To replay, set the outside length to the maximum cutoff (further outside names at fixed \(E\) are forced after all heads). At state \((I,j)\) with actual head ideal \(I\) and exterior cursor \(j\), append a head \(x\) iff its full predecessors are in \(I\) and \(j\le h_x\); append the next exterior name iff all heads with \(h_x\le j\) are already in \(I\). Count one hit when the appropriate right comparison endpoint is appended with its left endpoint in \(I\), preserving all true same-hole named orders. Independently replayed maxima are
+\[
+ \max J_-=-408,\quad \max(10J_++K_-)=-1122,\quad
+ \max(J_++L_-)=-450,\quad \max(46J_++5K_++4L_+)=-15.
+\]
+All four prices remain strictly negative on summing the true raw moments over all \(E\). If the first pair fails, \(J_+\ge0\); the second and third then cannot fail at their lower endpoints. Their simultaneous failure at both upper endpoints would make the last price nonnegative. Hence a strict pair exists for the complete law, not by a different choice inside each exterior stratum.
+
+The original two-pair menu is genuinely insufficient here. True W4, \(\Delta=9\), tail \((79,335,71,1871,3967)\) has four true leaks and exactly three exterior orders. Two have raw \((3936,2640,2554,2510)\); the third gives \((5108,3380,3726,3258)\). Thus the whole \((12980,8660,8834,8278)\) has \((J_+,K_+,L_+)=(20,542,-1126)\); the first two pairs fail on the **whole** law while \(RS\) succeeds. A second true W4 tail \((71,335,15,1871,3967)\) gives \((16916,11300,11388,10788)\). At five leaks no mixing is needed: true W5, \(\Delta=9\), exterior chain \((7,271,783,1807,3951)\) gives \((22475,14995,15420,14046)\) and \((35,1310,-2812)\); another such chain ending 3887 gives \((25955,17320,17680,16052)\). These counterexamples refute those two **named** candidates, not the conjecture or all possible two-pair menus.
+
+Three sufficient two-pair restrictions may still be replayed on the same necessary box. In each \(J_-<0\) is inherited; the two new prices have the displayed maxima.
+ 
+| Sufficient true restriction | Necessary rows | \((\lambda_+,\lambda_-)\) for \(\lambda_+J_++K_+,\lambda_-J_++K_-\) | Maxima |
+|---|---:|---|---|
+| \(h_S\le3\) on every true exterior word (e.g. \(\deg_{\mathrm{inc}}(S)\le8\)) | 6720 | \((9,9)\) | \((-30,-1056)\) |
+| Every true \(R\)-leak waits for \(S\): \(r=0\) or \(h_S=0\) | 3600 | \((10,10)\) | \((-672,-1122)\) |
+| At most four leaks and every true leak waits for \(v\): \(r\le4\) and \((r=0\text{ or }h_v=0)\) | 3800 | \((4,10)\) | \((-18,-1122)\) |
+
+These avoid enumerating the actual leak ideal's isomorphism types but still use finite sign tests; no paper upgrade or count of all realizable bad blocks is certified. The previous R18 three-leak two-pair theorem retains its distinct scope, and there is no native catalogue change.
