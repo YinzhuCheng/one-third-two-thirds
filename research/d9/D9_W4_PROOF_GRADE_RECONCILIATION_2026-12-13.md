@@ -3999,3 +3999,28 @@ The gap/ideal recurrence of the previous receipt, with the four actual scores an
 **One separate analytic subdomain of ord11.** If the first exterior waits for \(a,u,v,R\) and only \(b\) can be late, deleting \(b\) gives the three true strings, after \(a\), \(vuR,uvR,uRv\). The five original \(b\)-positions give total 36. Each further allowed \(b\)-slot gives price contributions \(-3,-3,0\), so the true original score is exactly \(36-6h_b\) and positive for \(h_b\le5\). The actual tail \((29,61,125,253,509)\) has maximum degree nine and gives \((Z,N_{bR},N_{Rv},N_{ba})=(30,11,10,3)\), score 6; append 1021 and then 2045 to obtain degrees ten/eleven and scores 0 and \(-6\). They refute only the original price at extended degree, not balance, since \(R\prec v\) still has probability \(1/3\). This identity does not upgrade the full ord11 normed key to paper.
 
 **Current W4:** paper **51,728 / 52,234 (99.03128%)**, structured finite **280**, unclassified **226**, accepted union **52,008 / 52,234 (99.56733%)**. Remaining **298** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **223 / 294**. W5 unchanged.
+
+## Phase-zero W4 short v_first: cid14/r3+r4 and cid14/r5 original bu (paper)
+
+**Exact reception.** From the [W4 226-key / 298-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a7d67e51ed93c9ad474597e15ea814a208119b72/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L138), admit **two W4 U→P / three complete aliases**, not cid14/r1+r2 (ord96/97) already received on different two-term original prices. Native phase/mode \(0/0\), same SHA-256 frozen 085 packet, `records[13].rows[2:5]`, flat offsets 97–99; physical head \((a,b,u,v,R,S)=(0,0,1,1,7,7)\). Each colex is `[[1,1]]`, and the exact physical score is \(\delta(bu)=3\mathbf1[b\prec u]-1\).
+
+| Ordinals / rows | Complete original aliases | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---:|
+| 98/99 / r3+r4 | `021345` / `021354` | `[0,2,1,3]` / `[0,1,0,1,7,7]` | 210 |
+| 100 / r5 | `021534` | `[0,2,1,4]` / `[0,1,0,7,1,7]` | 216 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 98/99: `783b8bd1e315007d95d62b8f52d516d53e5eeca342e3a02a7adb85952aafeee5` / `6177067d08661d1b6f2682c3a353001d2d3344a820daf8b5fe48522e9a50e70a` / `766cc94469bfd7154b32d78907973210736ae7380ccd9a7b942a8b120ec02a32`.
+- 100: `74e229b71c243e9ad43562167f4f85ac644682c3fe7e1d00622853c802210ca4` / `f1e724b38759cbd8ef973aebcacea55626a510689820215a8cc767d265347c01` / `acf23c7ea7a4f78ca890bf443e5d57b2d62697f2492bd4122f47a403dfaab900`.
+
+**Paper payment on the same original word.** Fix a complete true exterior \(E\) and its carrier with \(a,v\), deleting \(u,b,R,S\). If a first exterior misses \(a\), its complete support lies in \(\{b\}\); it misses \(v\) and would preempt the real first D7 after the fixed first four in the complete \(K_v\). Consequently every exterior point is after \(a\), and the carrier begins at \(a\). Use hole 0 before \(a\) and fix a genuinely legal hole \(j\ge1\) of \(u\). Since both roofs wait for \(b,u\) (as well as \(a\)), their first legal hole is the later of \(b,u\), with the corresponding same-hole label precedence included. If \(b\)'s deadline is before \(j\), every recovered word is positive. Otherwise let \(L,M\) be the two roof windows from hole \(j\), labelled for the count so \(L\le M\). The roof windows have at most nine holes each: each original carrier letter passed before the first true roof successor is incomparable to that roof, and the other roof is one additional head incomparable under D9. In any nonempty carrier class, \(L\ge1\). Put \(W_j=L(M+1)\); the extra \(L\) counts the second order when the distinct roofs use the same hole.
+
+Placing \(b\) in hole 0 gives an independent \(2W_j\) payment. Putting \(b,u\) both in hole \(j\) gives both real name orders (with the roofs following the two marks if in the same hole), a net \(W_j\). All intermediate \(b\)-holes before \(u\) contribute positively as well. Putting \(b\) in \(j+d\), \(d\ge1\), costs at most \(W_{j+d}\), with \(W_{j+d}=(L-d)(M+1-d)\) when \(d<L\) and zero otherwise. Consequently the total late debt is at most
+\[
+ W_j\sum_{d=1}^{8}(9-d)(10-d)/90=(8/3)W_j .
+\]
+The disjoint \(3W_j\) payments strictly exceed it. Actual carrier order and the actual \(u\)-hole partition the entire original exterior fiber; no finite scan establishes the sign. Both original roof relations and each true exterior cutoff were held throughout.
+
+A true width-four, degree-five model adds \((23,127,255,255,255,255)\) and fixes its displayed exterior order. With \(u\) placed between \(a,v\), direct true counting gives payments \(16+8\) and late debt 3 (three real negative words), hence net 21. This is calibration, not a universal numerical floor.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **280**, unclassified **224**, accepted union **52,010 / 52,234 (99.57116%)**. Remaining **295** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **221 / 291**. W5 unchanged.
