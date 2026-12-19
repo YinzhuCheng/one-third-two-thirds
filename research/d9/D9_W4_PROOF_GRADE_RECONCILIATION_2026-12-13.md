@@ -6851,3 +6851,65 @@ For \(R\) fixed at any positive fine position \(i\), each placement with \(S\) i
 A true W4 maximum-incomparability-degree 7 check is \(H+(31,319,959,2047^{\times4})\). All actual exterior labels wait for \(v\), so the complete original \(K_v\) is unchanged; at any fixed true maximal order \((Z,N_{SR},N_{GT};N_{ba},N_{uv})=(1395,616,621;213,1084)\), giving 921 and both strict original rates. Fix the retained word with \(a,b,u,v\) all before first exterior; at \((r,s,g,t)=(0,1,3,2)\) the actual roof orders \(\mathtt{RGST,RSGT,RSTG,SRGT,SRTG,STRG}\) give counts \(7,9,14,6,9,4\) and \((Z,N_{SR},N_{GT})=(49,19,22)\), score 25. In particular the true placement \(R_0S_1T_2G_3\) is a negative word whose direct two repairs are both blocked by the real cutoffs. It does not contradict the same-retained-word sign. The old 6,405 necessary D9 profiles are no longer required for this one original-key sign proof; the old optional narrower count or other original keys' dependences are not retired.
 
 **Current W4:** paper **51,760 / 52,234 (99.09255%)**, structured finite **474**, unclassified **0**, accepted union **52,234 / 52,234 (100%)**. Exactly **one W4 F→P singleton / one original alias**. Remaining **0** aliases. W5 unchanged.
+
+### W4 v_first cid532/r1, ord1704: original weighted price by paper, F→P
+
+**Exact frozen source and net singleton.** The [pre-write W4 ledger](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f62a5a4500b560d0f12ddc44e60f2bffcebf6e16/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6853), blob `07a0087ede75e6f5875377fcae2f23104474b287`, held 51,760 P / 474 F / 0 U. The [positive old F intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f62a5a4500b560d0f12ddc44e60f2bffcebf6e16/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L4883-L4889) has original W4 U-shelf rank 98 among 157 canonical v_first keys / 206 aliases. Read frozen 085 `singleton_two_leaf/independent/packet.json` SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `packet[0].records[531].rows[0]`, phase/mode 0/0, flat1703/ord1704. The complete true head is `(0,0,1,1,7,7,23,119,247)`, the only original alias `012354678`, and its complete colex `[[5,1],[6,3]]`. The typed head is normalized to `(0,0,1,1,7,7,39,119,247)`; the physical order and score, not the normalized roof names, are used below. Typed / grouped raw / grouped full SHA-256: `b4a662de829bf6a56b1fb71ff9d3c914484c59b81115cd94655a1cf77e182924` / `d63c97c8068f14badb50a597537f82a3f7c14f36554d07309fe6a2c7e07ceca1` / `677cd89ad5bb863b900737ad51b0fe64b459dd260501e0e2ebde89ff7ab2527d`. This key does not match cid504/r3 despite the coincident colex. Examination of all later W4 receipts by family, full typed head and whole alias found no prior P exit for this singleton; cid172/r2 is the separate latest exit. No other R29 item or width is included.
+
+The complete compact JSON+LF net row (fields `key,old,new,aliases`, all seven original alias fields) has SHA-256 `46540e41a8270707cef6a463f710413d3de0dc9f65a8782221211fd9c2d43705`.
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,7,7,39,119,247],0]],"old":"F","new":"P","aliases":[[0,532,1,[0,0,1,1,7,7,23,119,247],[0,1,2,3,5,4,6,7,8],0,[[5,1],[6,3]]]]}
+```
+
+**Original price and the two real cutoff orders.** Fix a genuine complete exterior word \(E\). With physical fine positions written as hole indices \(0,\ldots,h_i\), count every lawful same-hole named order. The original score is \(J=\delta(5\prec3)+3\delta(4\prec5)\), i.e. \(3[5<3]+9[4<5]-4\) per completion, with no new score substitution. When \(h_4\le h_5\), exchange the actual ordered positions of 4 and 5 in each \(5<4\) word. They have identical full predecessors D7; moving 4 earlier keeps its private head successor 6, with shared successors 7/8 already after both. Roof 5 remains in its allowed original prefix since the old slot of 4 is at most \(h_4\le h_5\). The injective swap includes same-hole named positions, so \(N_{45}\ge Z/2\) and even without \(N_{53}\) the original \(J\ge Z/2>0\). This includes the empty exterior word.
+
+For \(h_4>h_5\), keep \(h_0=0\) from the original true canonical entrance (a first exterior point missing physical 0 would also miss 3, have full support at most 2 and preempt the true first D7 in the complete \(K_v\)) and true bounds \(h_1,h_2\le h_5<h_4\le h_6\le h_7\le h_8,\ h_6\le7,\ h_8\le8,\ h_3\le2\). The degree bounds follow already from the actual head incomparabilities. This proof does not use \(\min(h_1,h_2,h_3)=0\) or a rate filter. Widen only \(h_4\) to \(D=h_6\), as a counting relaxation on the same actual \(E\), not a new poset. All newly admitted orders put \(5<4\) and have score \(-1\) or \(-4\); hence the original price is at least the relaxed one.
+
+Write \(s=g_5,m=g_3,q=g_7,z=g_8\) for actual holes, \(u=h_7,v=h_8\); in each fixed \(q,z\) group \(s\le q\le z\). Set \(k=\max(g_1,g_2)\), \(a=s-k\), \(d=\min(q,D)-s\), and temporarily delete 3, fixing a true parent word on \(0,1,2\). The real chain \(4<6\) precedes 7, while 5 is incomparable with those two and also precedes 7. Counts of \(4<5\) and \(5<4\) are respectively
+\[
+A(a,d)=\tfrac12(a^2+5a+4)+(a+1)d,\qquad B(d)=\tfrac12(d+1)(d+2).
+\]
+Indeed, for \(4<5\) the possible \(g_4=k,\ldots,s-1\) give \(s+d-g_4+2\) each, and \(g_4=s\) gives \(d+2\); for \(5<4\) the two chain names use nondecreasing holes \(s,\ldots,s+d\) with their true same-hole order. For fixed \((g_1,g_2)\), parent multiplicities are 3 if both zero, 2 if only \(g_1=0\), 1 if only \(g_2=0\), 2 if both positive and equal, and 1 otherwise. All charges below keep the same \(E\).
+
+**A. \(m=s=0\).** The actual zero-hole chain prefix from \(4,6,7,8\), of lengths 0 through 4, gives short signed moments \(-35,41,156,201,246\) by its named early order. Restoring its positive holes gives
+\[
+J_A=246+201v+\sum_{q=1}^u(v-q+1)Q(\min(q,D)),\qquad Q(x)=156+41x-35x(x+1)/2.
+\]
+When \(D\le3\) each term is positive and \(q=1\) alone gives \(J_A\ge246+(201+162)v\ge609\). For \(D\ge4\), \(Q(x)\) decreases for \(x\ge4\) and is negative there. For fixed \(v\), increase \(D\) to \(\min(u,7)\), then increase \(u\) to \(v\), and raise \(D\) to \(\min(v,7)\); each step only lowers the bound. At \(v=4,5,6,7,8\) the resulting values are \(2205,2576,2614,2115,1079\). This three-parameter exact expression is for slice A only, not a minimal parameterization of the original score.
+
+**B. \(m=0<s\).** Write \(R(a,d)=5A(a,d)-4B(d)\). Additional zero-hole slots of 3 caused by 4 or 6 are on good words and can be omitted for a lower bound. For \(1\le k<s\), \(a\ge2\) gives \(R\ge36\) by monotonicity in \(a\) and concavity in \(d\in[0,5]\); at \(a=1\) the row is \(21,23,21,15,5,-9\). A negative \(d=5\) requires \(s=2,D=7\), occurs at most twice as \(q\) increases, and the positive prefix pays it under the same nonincreasing weights \(v-q+1\). At the boundary \(k=0\) the zero-hole parent/3 multiplicity is eight, and when \(s=1\) the actual \(g_4=0\) part gives the additional positive \(15(d+4)\). For \(k=s\) use its bound \(2s+5\) **only on the negative part**, giving the combined boundary lower bound for fixed \(q,z\)
+\[
+C_s(d)=8R(s,d)+[s=1]15(d+4)+(2s+5)\min(0,R(0,d)).
+\]
+The rows in increasing \(d\) are \(228,259,230,120,-50,-280,-570\) at \(s=1\); \(328,384,372,265,90,-153\) at \(s=2\); \(528,624,644,555,390\) at \(s=3\); \(768,904,956,885\) at \(s=4\); \(1048,1224,1308\) at \(s=5\); and \(1368,1584\) at \(s=6\). A debt in row 1 forces full untruncated early \(q=1,\ldots,4\) and \(v\ge5\); these bank at least 3106 against later same-fiber debt at most 2750. In row 2 a debt is only possible at \(q=7,8\), at most 459 total, while \(q=2\) gives at least 1968. The other rows are positive. The two boundary accounts and the inner \(k\) accounts are disjoint.
+
+**C1. \(0\le s<m\).** At the real late 3-hole the baseline slot multiplicity is \(c=1+[q=m]+[z=m]\). All parent names are earlier; the only extra negative fine slots occur with \(g_4=m\) or \(g_6=m\) in bad words. If that real hole is available to either, those two contributions have combined count \(d+2\): writing \(i=m-s\), fixing \(g_4=m\) permits \(d-i+1\) values of \(g_6\), while fixing \(g_6=m\) permits \(i+1\) values of \(g_4\), including both distinct extra slots when both names occupy \(m\). Ignoring positive extra slots, the bound is \(c(8A-B)-(d+2)\ge c\{8(d+2)-(d+1)(d+2)/2\}-(d+2)>0\) because \(d\le7\).
+
+**C2. \(0<m\le s\).** If \(m<s\), the 3-insertion baseline is \(1+\#\{1,2\text{ in }m\}\); extra 4/6 slots in \(m\) occur in good orders. At \(k=0\) the weight is 3, at \(k=s\) its negative contribution has weight at most \(2s+5\), and the only negative interior case is \(s=2,k=1,d=5\) with multiplicity at most \(4+2+6=12\) over \((0,1),(1,0),(1,1)\). Thus for fixed \(q,z\) the lower bound is \(3R(s,d)+(2s+5)\min(0,R(0,d))+[s=2]12\min(0,R(1,d))\).
+
+For \(m=s\) let \(p\) count co-hole parents \(1,2\) and \(t=[q=s]+[z=s]\). The good/bad baseline per roof order is \(13+5p+8t\) / \(-5-4p-t\) from the actual insertion slots of 3 on either side of 5. In bad roof orders the extra 4/6 slots at \(s\) lie after 5, giving \(-1\) each, combined debt \(d+2\). Since \(8A-B>0\), drop \(t\) and the positive extra slots, and put \(X(a,d,p)=(13+5p)A(a,d)-(5+4p)B(d)-(d+2)\). The two possible \(m=s\) rows, by the parent multiplicities, have lower bounds
+\[
+3X(1,d,0)+3\min(0,X(0,d,1))+2\min(0,X(0,d,2)),
+\]
+\[
+3X(2,d,0)+5\min(0,X(1,d,0))+5\min(0,X(0,d,1))+2\min(0,X(0,d,2)).
+\]
+Only negative parts use upper multiplicity bounds; one does not assume that every potential parent window is real.
+
+For replay, take each resulting expression's prefix minimum over \(0\le d\le\min(q-s,7-s)\). At \(q=s,\ldots,8\) the rows are:
+ 
+| Actual \(m,s\) | Prefix-minimum row |
+|---|---|
+| \(m=s=1\) | \(174,174,174,174,39,-199,-505,-505\) |
+| \(m=1,\ s=2\) | \(123,123,117,15,-135,-441,-441\) |
+| \(m=s=2\) | \(330,330,330,330,285,12,12\) |
+| \(s=3,\ m=1,2\) | \(198,198,198,105,-60,-60\) |
+| \(s=4,\ m=1,2\) | \(288,288,288,210,210\) |
+| \(s=5\) or \(6,\ m=1,2\) | \(393,393,393,393\) or \(513,513,513\) |
+
+Weight by the true number \(v-q+1\) of positions of 8, up to \(q=u\). Positive prefixes give strictly positive sums by summation by parts. For the first row all prefixes through \(u=7\) are positive; at \(u=v=8\) the weighted bound is 2568. For the second these prefixes suffice through \(u=6\); the last cases \(u=7,v=7/8\) and \(u=v=8\) give \(1155,957,516\). The other rows have positive prefixes throughout. Thus the corrected fixed short endpoints complete C2 without checking either the old crossed 9480 cutoff profiles or a separate finite C2 table.
+
+Combining A/B/C1/C2 gives the same original score on every genuine complete \(E\). In the crossed domain \(J\ge609\), since A is always present, and \(H+(47,1023^{\times4})\) gives the genuine fixed-\(E\) moments \((Z,N_{53},N_{45})=(219,93,134)\), attaining 609. This is not the whole-key sharp bound: the noncrossed genuine \(H+(511^{\times4})\) gives \((69,36,46)\) and 246. The common maxima in these calibrations are not asserted to preserve incomparability connectivity. A small negative portion at fixed deleted-root positions does not falsify the full original score. The earlier 34,026-profile receipt (24,546 noncrossed and 9,480 crossed) is retained as history; none of those necessary parameter counts describes observed calls or a global shared-kernel retirement.
+
+**Current W4:** paper **51,761 / 52,234 (99.09446%)**, structured finite **473**, unclassified **0**, accepted union **52,234 / 52,234 (100%)**. Exactly **one W4 F→P singleton / one original alias**. Remaining **0** aliases. W5 unchanged.
