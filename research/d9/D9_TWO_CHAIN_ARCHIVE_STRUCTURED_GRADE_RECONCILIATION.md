@@ -2728,3 +2728,21 @@ The exact two-chain phase/mode \(0/0\) applications are **two keys with two orig
 ### Exact double-D15 T79 continuation: ord1254 / cid353 r1
 
 The same complete six-head proof applies to physical \((0,0,1,1,2,7,15,15,79)\), native frozen 085 phase/mode \(0/0\), \(\mathtt{records[352].rows[0]}\) flat 1253, sole \(\mathtt{012345678}\), colex \(\mathtt{[[3,2],[6,1],[8,1],[10,1],[13,1]]}\). This is a distinct original key, with both D15 roofs and the genuine T79 preserved in the original exterior. A true minimal exterior missing \(c,R\) and both roofs still has complete mask \(\le15\) and preempts the true ninth 79 after the first eight. Thus the same three real first gates apply. In contrast to true T39/47, T79 does not wait for \(R\); do not use the optional \(z\le4\) tightening. The general roof-first calculation already gives at least \(99\) when \(r\ge z=5\), and the established three-gate minimum is still 15, for the legal replacement \(3\delta(vu)+2\delta(cv)+\delta(Rc)\). It neither assumes strict minority nor proves the frozen bank positive. The true bare width-four degree-seven model gives \((N,N(ba),N(vu),N(cv),N(Rc))=(687,216,312,135,285)\), replacement score 351. Older ord1256 is a different original reference.
+
+## R13/S15 supplement: the actual H47 third first gate, ord1458 / cid408 r2
+
+Use the native two-chain genuine two-minimum/private-chain entrance \(P\setminus\uparrow a=\{b,c\}\), D9 and the original complete canonical \(K_c\). The true nine masks are \((0,0,1,1,2,13,15,47,111)\), with genuine \(H47,T111\) both kept in the exterior word of \((a,b,u,v,c,R,S)\). Use the [same fixed R13/S15 auxiliary score and actual first-\(c\)/first-\(S\) calculations](https://github.com/YinzhuCheng/one-third-two-thirds/blob/58ade17d933e4353839f73e44b47e5ac69d4b468/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2540-L2563):
+\[
+J=\delta(ub)+2\delta(vu)+\delta(SR),\qquad Q=J+2\delta(ba).
+\]
+The old first-\(c\) and first-\(S\)-but-not-\(c\) actual groups still give \(Q_E\ge75,96\), respectively; the computations only use their first supports and the seven-head's unchanged real slots. They do not forbid a first \(H47\).
+
+**New actual first gate.** If the first seven-head exterior truly misses \(c,S\), it has no other exterior predecessor, and its full mask is in \(\{a,b,u,v,R\}\), at most 47. A smaller genuine mask would be available in the full \(K_c\) after the prescribed seven and preempt the actual eighth \(H47\). Thus this first point has full mask 47; \(a,b,u,v,R\) are early. The true \(c,S\) late windows have the same start. For the fixed late orders \(\varnothing,c,S,cS,Sc\) the \((N,Q)\) short moments are \((76,96),(18,18),(30,-3),(10,-3),(10,-3)\). With \(p=h_c\le4\), \(s=h_S\le7\), both real same-hole orders counted, their total is
+\[
+96+18p-3s-3(ps+\min(p,s))\ \ge\ 96-3s+(15-3s)p\ \ge\ 51.
+\]
+This is a disjoint third first-support class. No fictitious \(H\)-deletion or change in true \(T\) support occurs.
+
+All true exterior words now have \(Q_E>0\). On the complete original law with weak \(b\)-minority, \(\delta_P(ba)\le0\), so \(J(P)=Q(P)-2\delta_P(ba)>0\). In the sole reference \(\mathtt{012345687}\), the directions \(ub,vu,SR\) are genuine incomparable reversals. This is a legal substitute for the frozen \(\delta(vu)+\delta(HT)\) obligation, not a sign claim for that old price or for \(J_E\) without recombination.
+
+The exact singleton is native 085 phase/mode \(0/0\), \(\mathtt{records[407].rows[1]}\), flat 1457, colex \(\mathtt{[[3,1],[14,1]]}\). An actual width-four control adds another genuine mask-111 point to the bare nine heads: the two 111 labels can tie in the complete \(K_c\) after true H47. The full \((N,N(ba),J,Q)=(920,252,1198,870)\); fixing \(E=(H,T,\text{new }111)\) gives \(Q_E=135\). A bare additional 47 would preempt the actual ninth and is not used here.
