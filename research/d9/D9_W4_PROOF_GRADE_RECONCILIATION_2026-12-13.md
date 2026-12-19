@@ -4575,3 +4575,19 @@ One exact W4 U key and its complete single original alias (v_first rank 13 in th
 Retaining the seventh D23 filter but omitting the eighth D55 adds 2,256 inputs of minimum 1,704; omitting both adds a further 5,220 of minimum 1,881 with the width-first filter kept. The mathematical diagnostic retaining only \(h_a=0\), caps and actual edges has 30,184 hats and still min455; this is not a change in native applicability or a W5 receipt. The true head or one genuinely full-support 255 top gives \((Z,N_{Rv},N_{SR},N_{GT},N_{ba})=(217,132,92,125,84)\) and \(J=455\), with no strict minority hypothesis. Genuine single supports 191,247,119 give the remaining minima. A two-restoration genuine same-hole subgroup in the 255 word can score \(-2\), although the full word scores 455. The whole original score remains **F**, not paper.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **314**, unclassified **187**, accepted union **52,047 / 52,234 (99.64200%)**. Remaining **250** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **184 / 246**. W5 unchanged.
+
+### W4 phase-0 v-first cid82/r2 (ord398): separate exact original three-unit score U→F
+
+One positive W4 U key and one frozen alias (v_first rank 10 in the preceding 184-key / 246-alias family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`; phase/mode 0/0, zero-based `records[81].rows[1]` / flat 397. Actual head in names \(a,b,u,v,R,S,G,T\): `(0,0,1,1,3,3,23,39)`. Sole original `01234576` / `[[3,1],[5,1],[8,1]]`, so \(J=\delta(vu)+\delta(Rv)+\delta(SR)\). Tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,39,23],0]]`. Compact JSON+LF SHA-256: typed `3a8600102c64a82bd2d97da5fb1ee53c1c199dc67039fb4a20a77ac40075267d`; complete raw `c068a90c81ddd6937b3f3b3b98134e99ff5cf407567787e27130af6ae0eb1569`; complete colex `b86b7de1eb08326a1ad4d556edb4d13622d91dada86046d8cecccbcf749070c8`. Unlike already admitted cid82/r1 (ord397), the original \(SR\) has only one unit and the normalized reference is distinct.
+
+**Exact original certificate.** Fix the true complete exterior word and use monotone true edges and D9 caps `(0,6,5,3,5,5,6,6)`. Actual width four forces the first exterior to meet the true four-antichain of mask 60 and hence wait for \(a\). The real roofs \(G23,T39\) wait for their separate root \(R,S\), respectively, and for the small common names \(a,b,u\). When the true first point misses \(v\), full \(K_v\) would admit it before the actual eighth D39 if the complete support were strictly below 39; equal support is kept. Use the exact named ideal/exterior-gap recurrence, allowing a head at its own deadline and advancing a real exterior label only when all names due there are placed. Tally \(3(N_{vu}+N_{Rv}+N_{SR})-3Z\), counting the all-zero exterior vector just once.
+
+| Actual first class | Named hats | Least original \(J\) |
+|---|---:|---:|
+| \(h_v=0\) (including all-zero) | **6,132** | **297** |
+| \(h_v>0\) | **897** | **354** |
+| Total | **7,029** | **297** |
+
+An independent exact early/late replay gives the same counts and original minima. A true full-support 255 top gives \((Z,N_{vu},N_{Rv},N_{SR})=(250,82,142,125)\) and early score 297; true support 247 gives \((288,82,180,144)\) and late score 354. These are genuine original word counts, not an interchange of different roof cutoffs on the same exterior. The existing r1 receipt and its separate shared ablation are unchanged; this is one additional **F** receipt only, with no W5 grade change.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **315**, unclassified **186**, accepted union **52,048 / 52,234 (99.64391%)**. Remaining **249** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **183 / 245**. W5 unchanged.
