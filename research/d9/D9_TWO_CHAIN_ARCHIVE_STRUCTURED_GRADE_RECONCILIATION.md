@@ -3936,3 +3936,25 @@ For the early ideal of the eight head names, retain exactly those masks that con
 **Release \(Y\), then the two last names, on the same true word.** For a fixed actual late \(Y\) gap \(j\), truncate the eight-head windows to the genuine slots before \(Y\) and keep \(c\) early. The bound just found still applies, with \(r\le6\), \(t\le\min(j,7)\). Its successive \(k\)-increments are nonincreasing, so the minimum is at either endpoint of the real initial range for \(t\). Using \(r\le6\), the \(j=1,\ldots,8\) lower bounds are \(93,93,84,51,3,-60,-123,-123\), with all their initial partial sums nonnegative (the full sum is 18). These use the actual late \(Y\) positions only; the disjoint actual early \(Y\) layer gives 129. The same initial-range proof holds if a later named anchor truncates the legal \(Y\) range. For the two last heads with both actually late, fix their genuine named positions and use the nine-head bound truncated before the earliest one; if one alone is early, the separate short head moment is 165. For cid529 the older of the true chain \(9<10\) is the only one that can be early alone. Thus no late account draws on the both-last-early reserve, whose exact score is 402 for cid528 and 201 for cid529.
 
 **Sharp true controls and source boundary.** In each head add five distinct incomparable common maxima of complete mask 2047. The result has exact width five and maximum incomparable degree nine, with the original canonical \(K_c\) intact. Every fixed complete exterior order has raw \((Z,N_{vu},N_{cv},N_{Rc},N_{ba},N_{uv})=(516,204,90,356,160,312)\) or \((258,102,45,178,80,156)\), respectively. This attains **402/201** on the structural domain; the whole counts are \(5!\) times the fixed counts. Both models have \(b\prec a\) proportion \(40/129<1/3\) but \(u\prec v\) proportion \(26/43<2/3\), so no sharpness is asserted in a further double-strict subclass. The old scope-wide mathematical certificate in the original two-chain proof is distinct from a current W5 acceptance receipt. The present paper mechanism changes no current grade or catalogue count.
+
+### R23-B Q3: a connected true model where even all cross-arm pairs miss the 21/50 band
+
+Keep the [R21/R22-B mixed-arm geometry and four old head comparisons](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f471ff79deae23d7fa6cbf08b80d612b7432d220/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3689-L3747), but do not require both arms to be chains. In the following true 22-point model the first five physical labels are \((a,b,u,v,c)\), \(A=\{5,6,7,8,9\}\), \(B=\{10,11,12,13\}\), and the remainder is \(C\). The full physical strict predecessor masks in zero-based label order are
+\[
+ (0,0,1,1,2,13,45,109,237,495,23,23,3095,3095,15391,31775,64543,130559,1023,263167,262143,802815).
+\]
+The incomparability graph is connected on all 22 names, its maximum degree is nine, and the true width is three. \(A\) is a chain, but \(B\) is not, so the example is outside the R22-B double-chain hypothesis.
+
+An independent ideal recurrence counts \(Z=3{,}163{,}464\) complete linear extensions. The head-event numerators in order \(v\prec u,c\prec v,c\prec u,a\prec b\) are \(1{,}327{,}344,\ 1{,}328{,}496,\ 1{,}074{,}108,\ 2{,}031{,}948\). For the 20 directed cross-arm events \(i\prec j\), the following two columns each apply to both specified, distinct \(B\) labels:
+
+| \(i\in A\) | \(j=10\) or \(11\) | \(j=12\) or \(13\) |
+|---:|---:|---:|
+| 5 | 2023368 | 2866196 |
+| 6 | 1300464 | 2423572 |
+| 7 | 734612 | 1836856 |
+| 8 | 355884 | 1215288 |
+| 9 | 140460 | 675332 |
+
+None of the four head events or 20 cross-arm events lies in the open \((21/50,29/50)\) band. The best cross-arm balance \(\min(p,1-p)\) is \(165826/395433\) at \(i=7,\ j=12\) or \(13\), short of \(21/50\) by \(12793/19771650\). Yet both **within**-\(B\) pairs \(10,11\) and \(12,13\) are exactly balanced at \(1/2\) (numerator \(1{,}581{,}732\) each). Thus this refutes the fixed four-head-plus-all-cross-arm menu in this larger structural class, not existence of a pair at the 21/50 bound or any need to add a pair involving \(C\).
+
+The separate R23-B Q2 claim remains a candidate: its 54 lines across eight arm shapes and 180,802 prefix instances take the entire \(B\)-run for the \(u\)-cut; the two supplied sign patterns do not independently exclude shorter actual \(u\)-cuts. Do not treat those eight shapes as fully proved. This note uses an independently recomputed genuine-poset model, not execution or republication of an outside script. No native width catalogue is changed.
