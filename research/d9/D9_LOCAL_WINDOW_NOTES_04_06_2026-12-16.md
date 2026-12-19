@@ -3828,3 +3828,57 @@ For a single alleged bad direction pattern on the **whole** law, all its \(D_i\)
 | `(0,0,0,1,11,31,1,3,155,511)` | 7 | (882,685,620,588,714) |
 
 The first three fail even closed balance for those four chosen pairs; the fourth isolates a genuine \(ab=2/3\) boundary. None refutes the conjecture. An abstract mixture of rows causing a failure of the five-pair menu with only \(vx_{r-1}\) added is not a true poset counterexample; no such realization is claimed here.
+
+### Actual H39: the sole \(T\) cutoff for the \(T\prec v\) layer
+
+The true head ideal is \((0,0,1,1,3,3,23,39)\) in order \(a,b,u,v,R,S,G,T\). Use the original weight \(J=3[v\prec u]+3[R\prec v]+6[S\prec R]-4\) per restoration. Fix one complete true exterior word \(E\); this result is **only** about its restorations with \(T\prec v\). In that layer the sole numerical assumption is \(M=h_T(E)\le6\); there is no width, other degree, or canonical-word condition.
+
+Since \(a,b,u,S\prec T\prec v\), clip the first four hats at \(M\). Separate words with \(R\) in a hole *strictly beyond* \(M\); their gain is at least \(2\) term by term because \(S\prec T\prec R\). If \(R\) is in hole \(M\), even after \(T\) in that same hole, it remains in the other part. Clip all hats of this remaining part at \(M\) and write \(n=(h_v-M)_+\), \(m=(h_G-M)_+\). With \(v,G\) truly incomparable and their relevant predecessors in the front, the part consists of four disjoint groups:
+
+| Names beyond \(M\) | Front counted on the first \(M\) exterior labels | Price coefficient | Multiplicity |
+|---|---|---|---:|
+| None | All heads, impose \(T\prec v\) | \(B_0=3N_{Rv}+6N_{SR}-4Z\) | \(1\) |
+| \(v\) only | Delete \(v\); its \(R\prec v\) then holds | \(A_v=6N_{SR}-Z\) | \(n\) |
+| \(G\) only | Delete \(G\); impose \(T\prec v\) | \(A_G=3N_{Rv}+6N_{SR}-4Z\) | \(m\) |
+| \(v,G\) | Delete both | \(C=6N_{SR}-Z\) | \(nm+\min(n,m)\) |
+
+The additional \(\min(n,m)\) is the second named order in each shared late hole, not a fictitious extra exterior slot. For replay, generate original-head-monotone hats \(0\le h'_x\le M,\ h'_T=M\); pin \(h'_v=M\) or \(h'_G=M\) whenever that coordinate contributes a late tail, and deduplicate the projected kept hats. Run the genuine named ideal/exterior cursor recurrence, imposing the extra \(T\prec v\) only during front counting when \(v\) is kept, not while generating hats. The independently replayed table gives counts and least prices:
+
+| \(M\) | \(B_0\) | \(A_v\) | \(A_G\) | \(C\) |
+|---:|---:|---:|---:|---:|
+| 0 | 1 / 139 | 1 / 76 | 1 / 63 | 1 / 53 |
+| 1 | 26 / 139 | 14 / 94 | 22 / 63 | 12 / 76 |
+| 2 | 230 / 139 | 86 / 107 | 165 / 63 | 63 / 94 |
+| 3 | 1201 / 139 | 345 / 115 | 743 / 63 | 219 / 107 |
+| 4 | 4558 / 139 | 1064 / 118 | 2472 / 63 | 594 / 115 |
+| 5 | 13952 / 139 | 2744 / 116 | 6727 / 63 | 1365 / 98 |
+| 6 | 36576 / 139 | 6216 / 109 | 15862 / 63 | 2786 / 60 |
+
+Thus \(B_0+nA_v+mA_G+(nm+\min(n,m))C>0\); reinserting the separate late-\(R\) words can only increase it. **True cutoff boundary:** append a chain of 232 actual exterior names whose \(j\)-th complete absolute mask is \(256(2^{j-1}-1)+19\) for \(j\le7\), and \(256(2^{j-1}-1)+183\) thereafter. This is a true width-four model, with hats \((0,0,7,232,0,7,232,7)\) and no separate late \(R\). Its front coefficients are \((5732,20,630,-3)\); \(n=m=225\) gives the true whole \(T\prec v\) slice \((Z,N_{vu},N_{Rv},N_{SR})=(37534603,0,37533438,6256255)\), of price **−568**. On the **full** same exterior word those counts are \((39091855,773343,38776470,6489445)\), of price **+1218689**. This chain exceeds D9 at other labels and refutes only allowing \(h_T=7\) for the sole-cutoff layer result. No native grade.
+
+### W5 true first support 1055: same-hole payment for the two roof scores
+
+Use the genuine eleven-head ideal \(H=(0,0,1,1,7,7,23,39,119,119,1)\), in names \(a,b,u,v,R,S,G,T,X,Y,W\), under D9. Fix a complete true exterior word \(E\) whose first exterior point has complete head support **1055**, forcing \(a,b,u,v,R,W\) early. Let \(Q_0=3\delta(ub)+\delta(Rv)+2\delta(SR)\), where \(\delta(ij)=3[i\prec j]-1\). The two scores stay \(Q_0+\delta(XT)+\delta(YX)\) and \(Q_0+\delta(YT)+\delta(XY)\). The result is strict positivity for each entire such \(E\), not a proof for any other true first support or a W5 source-grade receipt.
+
+**Roof formula and late \(S\).** For a true bottom word without \(X,Y\), the roofs have the same release and nested fine-slot windows of lengths \(a_0\le b_0\). With \(c_0\) of the short slots before \(T\), the total roof placements are \(Z_*=a_0(b_0+1)\); the smaller of the two summed roof contributions is \(F=3[(b_0+1)c_0+a_0(a_0+1)/2]-2Z_*\) (paying the shorter roof's before-\(T\) event). Shared slots count both genuine roof orders. Write \(x\le y\) for the two actual roof hats. True edges \(S<T,X,Y\) and \(G<X,Y\) give \(1\le x\le y\le5\) and \(h_T\le3\). For late \(S\), the seven-/six-head early matrices \((Z,\sum Q_0)\) are \((80,-108)\) when \(G\) is early and \((52,-90)\) when \(G\) is late. These small moments, and the early moments below, can be reproduced by enumerating the true early head orders (with the relevant fixed late labels deleted); score the actual early events and any early/late direction already forced by the class.
+
+Fix each positive, actually available \(T\) hole \(j\). The disjoint donors in which \(S,G\) are both early have early roof-slot counts \(\ell=1,2,3\) with respective \((Z,\sum Q_0)=(240,105),(84,105),(18,36)\). Put \(A=x+1+[j\le x]\), \(B=y+1+[j\le y]\), \(C=\min(A,j+1)\). Their windows are \((a_0,b_0,c_0)=(A,B,C)+(\ell-1)(1,1,1)\); summing the smaller score gives
+\[
+ P=(1026C-438A+297)(B+1)+513A^2+810A+819+360C .
+\]
+For \(j\le x\) put \(u=x-j+1,z=y-x\). For \(G\) early or \(G\prec T\), let \(p\) be the last raw release hole among the late roof prerequisites and \(r=j-p+1\); then \(a_0=u+r,\ b_0=a_0+z,\ c_0=r\). There is at most one early-\(G\) order and at most \(2p\) late-\(G\) orders per \(p\), counting the two named same-hole orders and retaining their position before \(T\). For \(T\prec G\), its hole can range from \(j\) to \(x\), with at most \(j\) actual \(S\) placements and \(c_0=0\). Substituting these moments and dropping only favorable terms bounds total debt by
+\[
+ D^*=\sum_{r=1}^{j}\!\left[(148+232p)u(u+r+1)+z(268u+28r+2p(194u+38r))\right]
+       +ju(u+1)\!\left(\frac{116(u+2)}3+97z\right),\qquad p=j-r+1.
+\]
+This includes \(x=j\); with \(T\prec G\) there is no additional pre-\(T\) roof slot. For \(L=P-D^*\), use its affine dependence on \(z\), \(0\le z\le6-j-u\). The concave \(3L(u,0)\) at \(u=1,6-j\) gives \((34062,15570),(52926,1710),(74472,15390)\) for \(j=1,2,3\). For the other boundary the convex \(f(u)=3L(u,6-j-u)\) has supporting tangents \((u_*,f(u_*),f'(u_*))=(4,12621,-181),(4,1710,-1400),(3,15390,-9624)\), respectively. These identities prove \(L\ge570\) on each interval. If \(j>x\), then \(x\le2\) and all legal roof slots lie before \(T\) up to their true release. The late debt per order is at most \(196a_0\) for early \(G\), \(266a_0\) for late \(G\), with \(a_0=x-p+1\); the same \(1,2p\) multiplicities give total debt at most 2716. The donor polynomial has \(C=A\ge2\) and gives at least 5211. Thus the late-\(S\) debt is paid with reserve at least **570** inside the same \(E\), same \(T\) hole, for each price, with no reuse across holes.
+
+**Disjoint early-\(S\) components.** For early \(S\), imposing \(S\prec e_1\) on the same \(E\) gives the true support 1087 representation of exactly those restorations and cannot increase degrees. Use **only its late-\(G\) component**. For completeness, with \(G\) in a fixed positive hole \(j\), write \(s=x-j+1,\ell=y-j+1\) (no contribution if \(s\le0\)). Its late-\(T\) and early-\(T\) bottom matrices are \((160,213)\), \((342,810)\). The early \(T\) group together with \(T\prec G\) in \(m=\min(h_T,j)\le3\) late holes has smaller score
+\[
+ (126-107m)s(\ell+1)+\tfrac32(342+160m)s(s+1)>0 .
+\]
+Indeed the \(m\) coefficient after division by \(s\) is \(240(s+1)-107(\ell+1)\ge-162\) for \(1\le s\le\ell\le5\). For \(G\prec T\) at actual \(T\) hole \(i\ge j\), define \(s'=s+[i\le x],\ell'=\ell+[i\le y],k=\min(s',i-j+1)\). The smaller score is \((-107s'+480k)(\ell'+1)+240s'(s'+1)>0\): for \(s'\le2\) its first coefficient is positive, while for \(s'\ge3\) dropping \(480k\) suffices since \(\ell'\le6\). Same-hole \(T,G\) orders lie separately in the two cases. These late-\(G\) donors all have \(G\) late and were not used above.
+
+When all \(S,G,T\) are early, classify the genuine nine-label early shapes by the number \(\ell\) of early roof slots after both \(S,G\) and its number \(d\) before \(T\). The exact rows \((\ell,d;Z,\sum Q_0)\) are \((3,1;84,105),(3,2;84,105),(2,0;102,327),(1,0;342,810),(2,1;240,105),(4,1;18,36),(4,2;18,36),(4,3;18,36),(3,0;18,72)\). Use \((a_0,b_0,c_0)=(x+\ell,y+\ell,d)\). Summation gives smaller score \(1386x^2-216xy+5922x+1152y+13536\ge21780\), by the positive coefficient of \(y\) and then \(y=x\). This third component does not draw on any late-\(S\) or late-\(G\) bank. Therefore the entire first-1055 family is strictly positive without a cutoff-box sign scan.
+
+**Independent true calibration.** Append absolute masks \((1055,4095)\) to the head. The poset has true width five and degree nine; the two scores agree on this calibration. Early \(S,G,T\) gives \(11496/21780\) (words/score); early \(S,G\), late \(T\) gives \(5100/12726\); early \(S\), late \(G\) gives \(684/1278\) and \(1280/2504\) for early/late \(T\). The four late-\(S\) parts give \(480/-168,312/-228,104/-232,312/-228\) (early \(G\) and then the three true first-late-hole orders \(SGT,STG,GST\)). The complete word gives **19,768 restorations and 37,432** for each price. No part of this claim upgrades a native grade or absorbs an unverified first-support branch.
