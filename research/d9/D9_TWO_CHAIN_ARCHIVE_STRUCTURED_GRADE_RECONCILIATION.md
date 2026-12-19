@@ -2900,3 +2900,21 @@ Keep the same true head, the complete canonical \(K_c\) and the same actual-exte
 The minima on the two envelopes are **105** for actual S13 and **60** for actual S15. No strict \(b\)-minority enters this finite calculation, and no alias lacking \(b\prec_T u\) is covered by this selection of inverse directions.
 
 For S15, append the true exterior chain of full masks \((111,239,495,1007)\). It waits for every head except \(c\), preserves the complete canonical entrance, and has maximum incomparable degree nine. Its only exterior order has \(h=(0,0,0,0,4,0,0)\) and \((Z_E,N_E(ub),N_E(cR))=(188,77,54)\), attaining \(Q^{\mathrm{rev}}_E=60\). This is a second response to a different original reference, on the same finite domain, not another accepted key or an assertion about the old frozen scores.
+
+## The Y47 first gate for W5 ord998/1004: both original prices, one local finite proof
+
+Keep the nine genuine heads \((a,b,u,v,c,R,S,H,T)\) with full masks \((0,0,1,1,2,7,7,47,47)\), including two distinct physical 47 roofs \(H,T\). This is W5 cid290 r1/r7, one original key with two full aliases, not the neighboring r2 / ord999. Fix a complete real exterior word \(E\) whose first label is \(Y\), with full predecessor mask 47. Then \(a,b,u,v,R\) must occur before \(Y\). For the remaining four heads \(c,S,H,T\), let the late cap \(h_x\) count the positive holes up to just before the first real exterior successor of \(x\), or up to the end if none exists. Hole 0 is before \(Y\). Since \(Y\) waits for none of these four heads, each cap is at least 1. The respective numbers of incomparable heads are \(7,5,3,3\); D9 gives
+\[
+  (h_c,h_S,h_H,h_T)\in [1,2]\times[1,4]\times[1,6]\times[1,6].
+\]
+In particular \(Y\) is not identified with either head roof. Each branch preserves the original score, with \(\delta_E(xy)=3N_E(x\prec y)-Z_E\) for the true completions of this \(E\):
+\[
+ \begin{aligned}
+ J_1&=\delta_E(Rv)+3\delta_E(cR)+2\delta_E(Sc)+\delta_E(HS)+\delta_E(TH),\\
+ J_7&=\delta_E(Rv)+3\delta_E(cR)+2\delta_E(Sc)+\delta_E(TS)+\delta_E(HT).
+ \end{aligned}
+\]
+
+**Reproducible 288-box envelope.** Fix the other five caps to zero. A state \((k,I)\) has crossed \(k\) exterior labels and inserted exactly the true head ideal \(I\). Add head \(x\notin I\) when its full predecessor mask is a subset of \(I\) and \(k\le h_x\). For each comparison record a hit when the second named head is added and the first already belongs to \(I\). Cross the next exterior label only if every uninserted head has cap strictly greater than \(k\). Once all heads are inserted the remaining exterior suffix has its fixed unique order. This recursion counts every feasible real completion once; two legal same-hole orders of distinct heads are two different paths. Take the total score \(3\sum_i w_i N_i-8Z_E\). Independent ideal recursions give **at least 1,733 for both prices** on all 288 boxes, with unique minimizing box \((2,4,1,6)\) for \(J_1\) and \((2,4,6,1)\) for \(J_7\). For \(J_1\)'s minimizer \(Z=11,540\) and the five hit counts in price order are \((3468,3688,3792,6859,2376)\); exchanging only the two roof labels gives the matching \(J_7\) row. The minimum is sharp for this checking envelope, not asserted realizable at a complete canonical entrance.
+
+**A true negative subfiber, not a negative exterior word.** Append \(Y,z\) with full masks \(47,191\) to the physical nine-head model. For the actual exterior order \(E=(Y,z)\), impose additionally the ordered remaining base word \((a,b,u,v,R,c,S,z)\), i.e. delete \(H,T,Y\) before reading that word. Exactly \(72\) original completions remain, with \(J_1=-342\) and \(J_7=-330\). In contrast the full \(E\) has \(Z_E=4162\), \(J_1=3364\), and \(J_7=5083\). Thus a finer partition by this base word need not preserve positivity. Only the true \(Y47\) first gate has been checked here: this is a local structured finite result, not whole-key paper coverage or any W4/W5 grade change.
