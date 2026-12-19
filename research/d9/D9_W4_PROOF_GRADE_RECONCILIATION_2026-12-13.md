@@ -4277,3 +4277,35 @@ These are **9,124** original proof vectors, and **16,578** in the latter enlarge
 **Actual local debt, not a failure of the full score.** Add the true chain \((9,521,2047)\), width four and degree eight, with exterior points genuinely waiting for \(v\) so that the original complete \(K_v\) remains. The exact whole exterior counts are \((Z,N_{vu},N_{4v},N_{ba})=(3048,1638,1150,1008)\). The 530 actual words hitting neither comparison give \(-1060\); the 2,248 hitting one give \(+2248\); the 270 hitting both give \(+1080\). All are disjoint groups of the **same** true exterior, giving total 2268. This local payment does not replace the finite sign proof of every allowed exterior.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **294**, unclassified **207**, accepted union **52,027 / 52,234 (99.60371%)**. Remaining **272** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **204 / 268**. W5 unchanged.
+
+## W4 v_first cid23/r9–r12: four further distinct singleton original scores (finite)
+
+**Exact reception.** From the [W4 207-key / 272-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c05dbdcda6daf7a66f9263016acc2ec9183127c2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L160), take **four W4 U→F singletons**, distinct from the old r1+r2 and r3–r8 groups. Same frozen 085 packet SHA-256, native \(\mathtt{v\_first}\) phase/mode \(0/0\), `records[22].rows[8:12]`, flat offsets 152–155, physical \((a,b,u,v,c,R,S)=(0,0,1,1,3,5,5)\). The four exact positive residual identities and prices are:
+
+| Native row | Original word/colex | Frozen price | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---|---:|
+| 153 / r9 | `0124635` / `[[10,1],[11,1]]` | δ(vS)+δ(Sc) | `[0,1,2,5]` / `[0,0,1,3,5,1,5]` | 177 |
+| 154 / r10 | `0126345` / `[[1,1],[5,1],[10,1]]` | δ(ub)+δ(cv)+δ(vS) | `[0,1,2,4]` / `[0,0,1,5,1,3,5]` | 160 |
+| 155 / r11 | `0126354` / `[[1,1],[10,1]]` | δ(ub)+δ(vS) | `[0,1,2,4]` / `[0,0,1,5,1,5,3]` | 161 |
+| 156 / r12 | `0126435` / `[[1,1],[5,1],[11,1]]` | δ(ub)+δ(vc)+δ(cS) | `[0,1,2,5]` / `[0,0,1,5,3,1,5]` | 183 |
+
+Compact JSON+LF SHA-256 (typed / complete raw group / complete colex group):
+- 153: `2a1ba3e6720dde413d62cc5196902adb7e38725f3c051e67cfe64ac8d23b6e17` / `2644d6e7a20b045caf24c50d15c35ae520cb005e0a16abc7d7bfee274ee235f9` / `154bed4f50be64dae675c35b916783560aa1b0a931b53465f179f86068ad1dd1`.
+- 154: `121a3c39a1001cb58c0fa6025e5c2ed7cd2c1760758336fe42fc2a997555e858` / `bc5607e5bd7ed15f2464dddad1f3f2fc8dba5d0bd69868447afad0a74e083724` / `2f4aafe4eab72b369ae9be4ef2e391d09f18ccbfb7586e74c5da34e34e5680c8`.
+- 155: `7e1b7dd3c54b343b02186a53d9de3f105fa0a126183d5c6315626f785b3a3c04` / `53e02c2504470a540e9c49ae690203146117dd1bdd0dccdeb44cbca7dd57ae7a` / `d208a1c1cfc02c46afcf7266cc57e18c1527ddd49324f47eb5d4e2d12374808a`.
+- 156: `5b54907deee7d41b5642402fd657c7d642d3e5fa33a062bd96e8d8eabc038bbb` / `cf5778efb2002e69ffb495bdcd690291570c30d939aae5897cb06408b7f7a000` / `2d23df209c119d25c832c68e98d2d580cbcfca7d0f1024d55c5421ae5f5605de`.
+
+**Same true physical domain, four new score columns.** Retain the native fork: each genuine exterior point waits for \(a\) and for at least one of \(b,u,v\). Thus \(h_a=0\) and if \(v\) is late the complete first predecessor mask is at least 3. Keep individual D9 caps \((0,4,6,4,5,5,5)\) and the actual edge monotonicity. The two width guards for antichains \(\{b,v,R,S\}\) and \(\{v,c,R,S\}\) (the second implies the first) may both be omitted in the score test. As above the true complete exterior is fixed, actual head/ideal availability and true deadlines determine permitted insertions, and all legal same-gap name orders contribute separately to the frozen price. The all-zero vector represents the empty exterior without a duplicate count. Independent integer replay gives:
+
+| Actual cutoff envelope | Named hats | Minima in the four original columns |
+|---|---:|---|
+| \(h_v=0\) | 1820 | 223,216,196,273 |
+| \(h_v>0\), both width guards | 1200 | 34,252,116,249 |
+| \(h_v>0\), width guard A only, D3 or D7 | 1600 | 712,858,332,966 |
+| \(h_v>0\), neither width guard holds, native fork retained, D5 | 1400 | 1002,1188,918,1446 |
+
+The retained native-fork proof needs 4,200 late-\(v\) hats and is still finite; no W5 entry or source is asserted.
+
+**Why 34 is only a lower bound for r9.** With the physical labels held fixed, the true chain \((19,147,471,983)\) gives \(h=(0,0,2,4,0,4,2)\), the minimum of the marked cutoff envelope, with \(Z=1540\), pair hit counts \(745,293\) and score 34. But the physical two D5 roofs can be exchanged in the *complete* \(K_v\) canonical naming; the next strict difference of the two mask sequences is at the third exterior point, \(471\) versus \(439\), favoring the exchanged orientation. In the canonical naming r9 then prices the old physical \(R\); its corresponding counts are \(930,215\) and its score 355. This confirms that the relaxed minimum 34 need not be a native sharp value (and 355 is not asserted sharp either). The positive floor used for this acceptance is valid on the enlarged envelope independently of that distinction.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **298**, unclassified **203**, accepted union **52,031 / 52,234 (99.61136%)**. Remaining **268** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **200 / 264**. W5 unchanged.
