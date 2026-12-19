@@ -3250,3 +3250,50 @@ Thus the right-first proof uses **2,123 finite prefix inputs**. The other cut or
 
 For calibration use the previous eight-head masks and absolute tail \((7,7,263,63,7,6135)\), true width five and D9. The original \((N,F,D_3,E_3,B_2)\) is \((150264,100836,90804,129684,116040)\). Adding \(x_4<T\) at the last right gate retains \((146304,98316,88704,126504,113184)\), deleting precisely the true \(T\prec x_4\) group \((3960,2520,2100,3180,2856)\). In the deleted group exactly three \(X\)'s precede \(T\). The four \(W\)'s then before \(T\) all wait for \(x_3\) and have just one mutual relation, so their 12 actual left orders contribute \((330,210,175,265,238)\) per order. This does not identify the retained law with the original one. Conversely the true tail \((1,1,769,1807,113,2033)\) has local \(T\prec x_4\) score \(3F-3E_3-N=2228>0\), whereas its full original score is \(-133104\). It has no strict root majority and shows why the sign test is applied only after merging all legal head restorations for the same exterior order. No unrestricted missing-gate or paper-only claim and no native catalogue change is made.
 
+## Equal true successor sets at the G21/G23 eight-head window: sharp fixed-pair margins
+
+Let \(H=(a,b,u,v,R,S,G,T)\) be a true lower ideal with complete predecessor masks \((0,0,1,1,5,5,g,55)\), with \(g=21\) or \(23\). Assume that every minimal point of the true exterior is above all of \(Q=\{a,b,u,R,S\}\), and that the strict successor sets of \(G\) and \(T\) are **equal in the actual poset**. In D9, for the original uniform linear-extension law, the fixed directed pair satisfies
+\[
+\begin{array}{c|c}
+g & \Pr(G\prec T)\\ \hline
+21 & [1188/2147,\;123/191]\\
+23 & [2765/5269,\;137/235].
+\end{array}
+\]
+No width hypothesis is needed. True width-four D9 examples attain all four endpoints. This is a quantitative mechanism on the stated subfamily, not a new catalogue grade.
+
+**Truth, holes and exact moments.** Every exterior point is above \(Q\) by transitivity, so \(Q\) must occur before the first exterior point on each true exterior word \(E\). For \(G,T\) the number of exterior points before their first true successor (or all exterior points if none) is the same \(h\). Let \(k\) be the analogous count for \(v\). The actual head already uses four (\(g=21\)) or three (\(g=23\)) incomparable places of \(G\), and six of \(v\). Thus \(0\le h\le5\) or \(6\), respectively, and \(0\le k\le3\). These are late-hole counts: the remaining true holes belong to the early head class. With \(m=\min(h,k)\), set
+\[
+ U=hk+m,\qquad Y=kh(h+1)+2(h+1)m .
+\]
+\(U\) counts two late names with the separate \(h,k\) windows, including both orders in each shared hole. \(Y\) counts \(v,G,T\) all late: whenever the \(v\) hole lies in the \(G,T\) window, it splits that hole into two, replacing \(h(h+1)\) by \((h+1)(h+2)\) for the labelled pair. When both \(G,T\) are late, swapping them is valid for the event count, giving half the words, because their entire legal windows agree and they are mutually incomparable.
+
+For the possible early subsets of \(\{v,G,T\}\), the true head extension counts (the five names of \(Q\) are already included) are:
+| \(g\) | \(\varnothing\) | \(v\) | \(G\) | \(vG\) | \(T\) | \(vT\) | \(GT\) | \(vGT\) |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 21 | 10 | 48 | 18 | 105 | 10 | 58 | 28 | 191 |
+| 23 | 10 | 48 | 14 | 81 | 10 | 58 | 24 | 163 |
+
+These short counts can be obtained by adjoining each real minimal unused name in the displayed induced ideal or, equivalently, by summing its true head orders. The two hit counts in columns \(GT,vGT\) are \(18,123\) for 21 and \(14,95\) for 23. If just one of \(G,T\) is early, the hit is determined by which one it is. Multiplying by the exact late counts gives the following compact full-fiber formulas, where \(Z\) is the number of original words and \(D=2N_{GT}-Z\):
+\[
+\begin{array}{c|l|l}
+g & Z & D\\ \hline
+21 &191+28k+163h+48h(h+1)+28U+10Y &55+8k+47h+8U\\
+23 &163+24k+139h+48h(h+1)+24U+10Y &27+4k+23h+4U .
+\end{array}
+\]
+In particular the conditional probability is \(1/2+D/(2Z)\), not a function of absolute score alone.
+
+**Endpoint optimization without a sign grid.** For fixed \(k\), on each of \(0\le h\le k\) and \(h\ge k\), extend the written formulas continuously as \(Z=Ah^2+Bh+C\), \(D=d_0+d_1h\). All leading coefficients and \(d_0,d_1\) are positive. The numerator of \((Z/D)'\) in \(h\) is \(A d_1h^2+2A d_0h+(Bd_0-Cd_1)\). On the first interval \(d_0=d_1\) and \(B-C=68+10k>0\). On the second interval, \(Bd_0-Cd_1=2628+1466k+320k^2\) for 21 and \(1300+738k+160k^2\) for 23. Thus \(N_{GT}/Z\) decreases in \(h\) for each \(k\), including across the continuous join.
+
+At \(h=0\) the signs of the \(k\)-derivatives of \(D/Z\) are the signs of \(-12\) (21) and \(4\) (23), so the upper endpoints have \(k=0\) and \(k=3\), respectively. At \(h=5\) or 6, \(h\ge k\) and \(N_{GT}/Z\) is linear-fractional in \(k\): respectively \((1368+336k)/(2446+616k)\) and \((1589+392k)/(3013+752k)\). Both decrease, giving each lower endpoint at \(k=3\). These bounds hold per complete true exterior, and hence for the unconditional probability by summing the original \(N_{GT},Z\) with their actual extension weights, never averaging exterior words with equal weight.
+
+**Sharp true models and the equal-window boundary.** Append the following complete masks to the physical eight-head order; each row is true width four, D9, with the displayed cutoffs in the whole law for its forced exterior order.
+| \(g\) | Exterior masks | \((h,k)\) | \((Z,N_{GT})\) |
+|---:|---|---:|---:|
+| 21 | \(55,311,823,1855,3903\) | \((5,3)\) | \((4294,2376)\) |
+| 21 | \(255\) | \((0,0)\) | \((191,123)\) |
+| 23 | \(55,311,823,1855,3903,7999\) | \((6,3)\) | \((5269,2765)\) |
+| 23 | \(247,503,1015\) | \((0,3)\) | \((235,137)\) |
+
+The uniform gaps below \(2/3\) are respectively \(13/573\) and \(59/705\). The common cutoff cannot be dropped. Under the other stated hypotheses, for \(g=21\) a true appended 127 gives \((h_G,h_T,k)=(0,1,0)\), \((Z,N_{GT})=(296,228)\); for \(g=23\) the appended chain \((55,375,1015)\) gives \((1,2,3)\), \((901,607)\). Both are real width-four D9, both take this fixed directed pair above \(2/3\), and neither is a counterexample to existence of a balanced pair. No reverse one-hole direction is asserted here.
