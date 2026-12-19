@@ -3630,3 +3630,42 @@ The reproducible ideal recurrence appends a true-ready head only while its own g
 Use caps \((0,4,7,2,6,5,7,7,7)\), actual arrow monotonicity and independent named roof capacities. The actual gap/ideal DP retains each same-gap named order; a head can be added at \(k\le h_x\) when truly ready; advancement past an exterior name requires all still-unplaced heads to have cutoff \(>k\). Independently reproduced counts and both original minima: waits for \(v\) (including all zero) **19,587**, \(637/637\); 119 **98**, \(2241/2241\); 247 **14**, \(936/1305\); 375 **14**, \(1305/936\); 503 **2**, \(747/747\). Of **19,715** named caps, 5,945 are fixed under roof swap, giving 12,830 joint cap-and-score orbits without identifying two roof successor sets in the same exterior word. A true common D511 top gives W4 and D9, \((Z,N_{ub},N_{Rv},N_{TH},N_{HT},N_{ba})=(218,128,138,109,109,42)\), so the same actual \(E\) has scores \(637/637\). Strict minority in this calibration is not a proof condition.
 
 **Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **253**, unclassified **263**; accepted proof union **51,971 / 52,234 (99.49650%)**. Remaining **346** aliases, \(\mathtt{two\_chain}\) **7 / 8**, \(\mathtt{v\_first}\) **256 / 338**. W5 unchanged.
+
+## Six exact W4 v_first finite keys: four genuine seventh-support profiles
+
+**Six U→F keys / eight complete aliases**, native frozen 085 \(\mathtt{v\_first}\) phase/mode 0/0. In the [fixed 263-key W4 U replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c8f8e0dba34bf702c38486892f5c2ea0943868e0/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L112), these exact groups have the family ranks below, and none joins the existing W4 P/F routes. Old two_chain cid21/cid22 have a different family and true head; the literal same-number records cannot be reused. Likewise the four singleton cid43/cid44 rows are not normalized together just because each pair shares a physical head.
+
+| Exact key | Positive v_first rank | Original word(s) / complete physical colex | Normalized masks |
+|---|---:|---|---|
+| cid21 r1+r2, ord141/142 | 21 | `0123456` / `[[3,1],[5,1],[8,2]]`; `0123546` / `[[3,1],[7,1],[8,2]]` | `(0,0,1,1,3,3,51)` |
+| cid22 r1+r2, ord143/144 | 24 | `0123456` / `[[1,1],[3,2],[5,2],[8,3]]`; `0123546` / `[[1,1],[3,2],[7,2],[8,3]]` | `(0,0,1,1,3,3,55)` |
+| cid43 r1, ord260 | 65 | `0123465` / `[[1,1],[11,3]]` | `(0,0,1,1,5,21,5)` |
+| cid43 r2, ord261 | 54 | `0123546` / `[[1,1],[8,1]]` | `(0,0,1,1,5,5,37)` |
+| cid44 r1, ord263 | 66 | `0123465` / `[[1,1],[10,1]]` | `(0,0,1,1,5,23,5)` |
+| cid44 r2, ord264 | 56 | `0123546` / `[[1,1],[8,1]]` | `(0,0,1,1,5,5,39)` |
+
+Frozen records are at cid−1 / r−1; flats are ord−1. Compact JSONL + LF typed / full raw / full colex group SHA-256:
+
+- ord141/142: `fef343378a1d0cefe6f2357bfb0f595727e0bf3079dcd1c3f6bb0914f8ac9dd2` / `0bb330ae985c4cc88020d7c38b0cd9e62e9edbbc4ac65aa8ab7234a134a35190` / `b5a6d2e58670f0dc11c73160a1211c406092b06e5ba8a2f3bda28a060a8a0fe1`.
+- ord143/144: `cabeb1854a40c07b0fa571d575b038292050cec326184439b164df8914d150f0` / `3fbf8e91bf2693f9eb75eaa54192a99aa225e9a6097acbcfb45d86fcd5171a3e` / `b0fbc59b2c0e730e0021ffd74afc6e3a83abc5d0d1a84d2faae71475dbe9c0d9`.
+- ord260: `b5380afc3dd4fb1174b294ead0d627fe58740e12a4763dc7c440267d4b854668` / `5b2150c1744c4f58ffc5feb9adbdb60057863e928a841ff7604898bcef15e807` / `663aced9cf350c0de51ba25f4664ad6584a6e078a2b821daeeb2e63bfff52cf6`.
+- ord261: `4353eca39c4727f83f834ac9d9da2052484b89dd5d7cadeea509abfe44b57349` / `077fd4adaa1a876ebe8c342976e78f363996b497270233124947ec50d5d7d714` / `a9b07f60b46533c0d261ef39f09645a7669a1fc3e57661fe848a1ccee855367c`.
+- ord263: `67e8d3d7cddc09ee28fabccebd53fa96b3b59ba259e2d22825e361f8a5fd256e` / `21ef37a8b6ade56fbbf70dcea91c319d7603da4ab94da9542da82dc607212c74` / `a759210df7a1202f80fd01957c4b972731b9c0b5fd2078255d3cd13ec943284d`.
+- ord264: `d5f938c9860639884498079a7c99ae2191ad527661ff87edce375f89323ce3e2` / `098c644d07d4bbc53bbcf9d2345cd579789c54405d6f8ef85a7ed3ac2b4dbeb8` / `8a174adcf2c2265b926f1ae5df06829a364f68b030c3ba0400fe79a78ad34772`.
+
+**T51/T55, two original orientations each.** Physical head \((a,b,u,v,c,R,T)=(0,0,1,1,3,3,51/55)\); T55 has one extra true predecessor relative to T51, recorded by the edge \(u<T55\). The real first exterior point must wait for a member of the genuine four-antichain \(\{u,v,c,R\}\), so \(a\) is early. Use degree caps \((0,6,4,4,6,6,7)\) or \((0,6,5,4,6,6,8)\) with true arrow monotonicity. If first misses \(v\), complete actual \(K_v\) excludes first support \(<51\) or \(<55\) respectively: such a candidate could enter before the physical seventh, with the first six unchanged. The T51 scores are \(\delta(vu)+\delta(cv)+2\delta(Rc)\) versus \(\delta(vu)+\delta(Rv)+2\delta(cR)\). At T55 they are \(\delta(ub)+2\delta(vu)+2\delta(cv)+3\delta(Rc)\) versus \(\delta(ub)+2\delta(vu)+2\delta(Rv)+3\delta(cR)\). Both heads and both directions remain named. True single added top 127 gives respective \(Z=100,78\) and minima \(215,201\); a true first 119 instead waits for \(T\) and misses \(v\), retains the real canonical head, and gives \(Z=118,92\) and scores \(251,242\) on true W4 degree-six models.
+
+**T21/T23, two distinct singleton keys at each true head.** Physical \((a,b,u,v,R,S,T)=(0,0,1,1,5,5,21/23)\). Their true four-antichain masks are 58 and 106 at 21, only 58 at 23. Since these contain \(b\), width alone does not imply \(a\) early. If the actual first misses \(a\), then (it has no exterior predecessor) its actual support is contained in \(\{b\}\) and it misses \(v\); in complete \(K_v\) that support preempts the actual fifth D5 after the true first four. Therefore \(h_a=0\). The other miss-\(v\) exclusion uses the real seventh threshold 21 or 23. Caps are \((0,3,7,4,6,5,6)\) and \((0,4,7,4,6,5,7)\); in the latter \(b<T\) is a true extra edge and supplies \(h_b\le h_T\). Ord260 and ord261 score \(\delta(ub)+3\delta(ST)\) and \(\delta(ub)+\delta(RS)\). Ord263 and ord264 score \(\delta(ub)+\delta(ST)\) and \(\delta(ub)+\delta(RS)\). The four score verdicts are kept separate.
+
+| Physical seventh support and key | \(h_v=0\), including empty: caps / min | \(h_v>0\): caps / min |
+|---|---:|---:|
+| 51: ord141/142, both scores | 2,380 / 215 | 160 / 251 |
+| 55: ord143/144, both scores | 3,514 / 201 | 36 / 242 |
+| 21: ord260 | 1,512 / 171 | 648 / 177 |
+| 21: ord261 | 1,512 / 216 | 648 / 252 |
+| 23: ord263 | 2,261 / 116 | 780 / 130 |
+| 23: ord264 | 2,261 / 138 | 780 / 161 |
+
+**Reproduction.** Each real complete exterior is kept unchanged. Enforce \(h_x\le h_y\) on real head edges, and count at state \((I,k)\): insert ready head \(x\) if \(k\le h_x\), or pass the next exterior name if every unplaced head has cutoff \(>k\). On the later comparison endpoint accumulate its original hit; all legal same-gap name orders count. Raw integer score is \(3\sum \alpha N-(\sum\alpha)Z\). Independent fixed-head-word gap sums and real-ideal counts agree. Distinct physical profiles across the four heads number **11,291** (2,540 + 3,550 + 2,160 + 3,041); the preceding exact per-head rows, not key or alias incidences, define the denominator. No historical call count, cross-width grade change, or P promotion is inferred.
+
+**Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **259**, unclassified **257**; accepted proof union **51,977 / 52,234 (99.50798%)**. Remaining **338** aliases, \(\mathtt{two\_chain}\) **7 / 8**, \(\mathtt{v\_first}\) **250 / 330**. W5 unchanged.
