@@ -5157,3 +5157,13 @@ Fix each actual complete exterior order. Use native \(h_a=0,\min(h_b,h_u,h_v)=0\
 The true W4 D9 chain `(767,1791,3839,7935,16127)` preserves the native normalized head and gives \((Z,N_{43},N_{87},N_{79},N_{ba})=(1930,1179,364,1106,590)\). The combined roof price \(2\delta(8,7)+\delta(7,9)\) on the **whole same \(E\)** is \(-288\), but \(J=1319\). It is not an isolated bottom score or an original-price failure. Accept one W4 key at **F**, distinct from r1/r2. W5 unchanged.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **364**, unclassified **133**, accepted union **52,101 / 52,234 (99.74538%)**. Remaining **173** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **133 / 173**. W5 unchanged.
+
+### W4 phase-0 v-first cid817/r2 (ord2336): original rooted four-unit price U→F
+
+One positive W4 U key at incoming v_first rank 73 (133-key / 173-alias family), one exact original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[816].rows[1]`, flat 2335. Physical head `(0,0,1,1,7,7,23,39,119,247)`; normalized `(0,0,1,1,7,7,23,39,183,247)`. Sole `0123547689` with colex `[[5,1],[6,3]]` gives \(J=\delta(5,3)+3\delta(4,5)\). Complete typed/raw/colex compact JSON+LF SHA-256: `f02d45d51f7cf0e8ba6d4d940d71bcb743255b884108dab5b8b5d705d4bab9e7`, `0cb8e5d31909ab395901b03c8d96f152756e9c28e60e4505eb637b1d94c4c344`, `08e5292591b8a67c11cf45b14b62c6ec796d4ebbef3c09c166b1b458ac6daa68`.
+
+Fix the true complete exterior word. Use the native \(h_a=0,\min(h_b,h_u,h_v)=0\), all true predecessor cutoff constraints and D9 caps \((0,6,7,1,6,6,6,5,6,7)\). Evaluate the original \(3W-4Z\) by the true head-ideal/exterior-cursor recurrence, keeping same-hole actual named orders. Independent replay on **39,054** necessary profiles needs neither width nor canonical first-support screening. The \(h_v=0,1\) classes are **23,820/15,234**, minima **1023/1194**.
+
+Four true common maxima `1023` give W4 D9 and per exterior \((Z,N_{53},N_{45})=(390,237,208)\), \(J=1023\). The true first exterior `1015`, optionally followed by four common maxima `2047`, yields the late minimum \((435,282,232)\), \(J=1194\) per actual exterior order. On a separate real model with exterior `(47,2047,2047,2047,2047)`, the local price \(-245\) does not negate the original fixed-\(E\) score \(2950\). Accept one original W4 key at **F**. The r3 score and W5 grade are not part of this receipt.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **365**, unclassified **132**, accepted union **52,102 / 52,234 (99.74729%)**. Remaining **172** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **132 / 172**. W5 unchanged.
