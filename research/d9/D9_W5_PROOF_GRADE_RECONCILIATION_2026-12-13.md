@@ -2847,3 +2847,57 @@ Compact JSON plus LF typed / complete colex bundle / sorted source-object SHA-25
 **Complete paper replacement.** The [checked application of the true six-head three-gate argument](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dd137eb596675aed4b0f2c6543c82033cbe20781/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2854-L2860) retains both actual 15 roofs and the actual T39 in each true exterior word. A first exterior missing \(c,R\) must have its full mask exactly 15: any smaller original mask could take the genuine seventh position in the complete original \(K_c\). The general \(z\le5,r\le7\) argument gives \(3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\ge15\) on every such true exterior. These are legal reversals of both original references, not preservation or positivity of the old weighted scores.
 
 **Current W5:** paper **129,077 / 129,695 (99.52350%)**, structured finite **261**, unclassified **357**; covered union unchanged **129,338 / 129,695 (99.72474%)**. Exactly **one W5 F→P key / two complete original aliases**.
+
+### W5 two_chain ord298 / cid92 r2: one exact original F→P
+
+**Fixed input and literal intake.** Use the [pre-write W5 ledger at 2e1cb233… L2849](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2e1cb233c1191ff490b3716d9f9d0c99ae51fcc9/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2849), blob `253a9d3439be14879cfb300f95b66d08464680c7`. The exact 085 `two_chain/length_two_certificates.json` member SHA-256 is `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`; phase/mode 0/0, `records[91].rows[1]`, flat297/ord298, only literal `01234567`, complete physical and normalized predecessor masks `(0,0,1,1,2,5,7,45)`, fixed positions `(0,1,2,3,4)`. Original physical colex `[[1,1],[3,5],[6,5],[9,6],[12,2]]`, exact score δ(ub)+5δ(vu)+5δ(cv)+6δ(Rc)+2δ(SR). The complete original label and alias are retained; no alternative price is substituted.
+
+**Exact net row, replay, and exclusions.** One compact JSON row plus LF, field sequence `key,old,new,aliases`, SHA-256 `a31173d0465a63b3df06677ce6ea51abbf49db40c7d304fb2f977715c25d83cb`. Original typed/grouped-raw/grouped-full hashes `703e7769a923c7775bcf4f95b0a62de267b0d0a1c1e013941a7d4b85cf215a53` / `59cf2e5ccf8ddb50c49a4a7707af8506c4fda4e73fde3bbcc509e591b7172115` / `31fb800a87c55af625b74bc6da451e7a10f25b4f8de9ba387868fb2b7949ba48`. The only affected key was at numeric net rank 17 in the [original W5 F intake](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L164-L166) and [literal 117/139 replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7439b97c026a0927fd5475f5252da0e902300369/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1062-L1068): V315 Q8 item41, `held=255`, `original-positive/q8_positive`. Exact complete alias and the later same-width paper batches were independently checked, including the different R/S gates and different S15 references listed at the [fixed historical F entry](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2e1cb233c1191ff490b3716d9f9d0c99ae51fcc9/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L656). No candidate is excluded for already having P (0 keys/0 aliases), and the already-accepted key adds nothing to P∪F. The similarly numbered `v_first` case and the neighbouring two-chain S15 keys are not this literal.
+
+```jsonl
+{"key":["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,5,7,45],0]],"old":"F","new":"P","aliases":[[0,92,2,[0,0,1,1,2,5,7,45],[0,1,2,3,4,5,6,7],0,[[1,1],[3,5],[6,5],[9,6],[12,2]]]]}
+```
+
+**True canonical entry: exactly the 17+4 admissible support types, plus empty exterior.** Put \(H=(a,b,u,v,c,R,S,T)\), \(\delta_{ij}=3N(i<j)-Z\) in one fixed complete true exterior word \(E\). In the [original full two-chain hypothesis](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e4a5b36a3c48e5a59f5f8cdcb60ce9a15d99c4f8/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L153-L157) the complement of the weak upper set of \(a\) is the true chain \(b<c\); in particular all real exterior names wait for \(a\). For nonempty \(E\) its first \(F\) has no exterior predecessor, and its complete \(D(F)\) is an ideal in the true head containing \(a\). If \(F\) misses \(c\), it is part of the complete original \(K_c\); an actual mask smaller than 45 cannot include \(T\), is already available after the first seven head names and would strictly preempt their true eighth mask D45. Keep the equality case. Listing the downward-closed masks containing \(a\) and either containing \(c\) or at least 45 gives:
+\[
+\begin{array}{c|l}
+([c<F],[S<F])&\text{complete first masks}\\\hline
+(1,0)&19,23,27,31,55,63,191\\
+(0,1)&71,79,103,111,239\\
+(1,1)&87,95,119,127,255\\
+(0,0)&45,47,173,175
+\end{array}
+\]
+No assertion that each allowable support must occur is required. The first 17 support types wait for \(b\) because \(c,S\) each wait for \(b\); they give \(h_a=h_b=0\) and \(h_c h_S=0\). The [same-original R26-B join](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e4a5b36a3c48e5a59f5f8cdcb60ce9a15d99c4f8/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3952-L3984) gives \(J_E\ge353\) when \(h_c=0\). When \(h_S=0\), use \(u<S\) to force \(h_u=0\), and reuse the [true short-matrix proof from the first-71 route](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0ad8585f7065ee27ca74df1a5726e112f15a6e57/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3894-L3912) on the actual existing positions, dropping all nonexistent late groups; its bank is 936. The two tests can overlap, but a true \(E\) is only counted on one route. Empty \(E\) has \((Z;N_{ub},N_{vu},N_{cv},N_{Rc},N_{SR})=(258;100,74,82,151,80)\), hence 936.
+
+**The four remaining true supports, fixed named matrices.** Each of 45,47,173,175 forces \(a,u,v,R\) early. Fix the actual early subset, the actual late named order, and all actual weakly increasing late gaps in the same \(E\). Every linear extension of the chosen early ideal restores exactly once. No original event is late-versus-late. If \(b\) is early, the possible additional actual early subsets of \(\{c,S,T\}\) and their fixed raw moments are:
+\[
+\begin{array}{c|rrrrrr|r}
+\text{extra early heads}&Z&N_{ub}&N_{vu}&N_{cv}&N_{Rc}&N_{SR}&J\\\hline
+\varnothing&15&8&5&0&15&0&84\\
+c&45&15&15&19&19&0&42\\
+S&33&15&9&0&33&14&231\\
+T&18&11&6&0&18&0&105\\
+cS&144&48&38&63&63&66&453\\
+cT&63&26&21&19&37&0&147\\
+ST&51&26&15&0&51&14&336\\
+cST&258&100&74&82&151&80&936
+\end{array}
+\]
+Each row is a fixed short moment (delete the last eligible physical name, add its preceding count when it closes a hit); there is no variable-hat sign scan. If \(b\) is actually late then both \(c,S\) are late. The early \(a<u<R\), \(a<v\) give three real orders; \(T\) if early follows \(v,R\) and changes no early count. The four terms except \(5\delta(v,u)\) give \(+7\) per word, and the remaining event has one true hit and two misses. The resulting score per fixed late named layout is \(21\), again positive. These are exhaustive: in every early/late class the sign is a fixed positive coefficient times the genuine number of available named layouts. Shrinking every permitted positive hat to one only removes such layouts. Keeping all genuine same-hole named orders therefore gives a lower bound on each actual support.
+
+**Genuine calibrations and exact boundary.** For each of the four supports append the physical \(F\) and five distinct incomparable common maxima with mask 511; each maximum waits for every old name including \(F\). These are true W5, degree 7. In complete \(K_c\), F45 can follow its true D45 twin \(T\) (the later \(c\)-dependent maxima leave \(K_c\)); F47 comes after D45; F173 and F175 actually wait for \(T\). Thus these four calibrations really preserve the prescribed head. Independently replaying one fixed true maximum order gives:
+\[
+\begin{array}{c|rrrrrrrr|r}
+F&Z&N_{ub}&N_{vu}&N_{cv}&N_{Rc}&N_{SR}&N_{ba}&N_{uv}&J\\\hline
+45&828&360&248&202&562&188&224&580&3342\\
+47&798&330&238&202&532&188&224&560&3132\\
+173&414&180&124&101&281&94&112&290&1671\\
+175&408&174&122&101&275&94&112&286&1629
+\end{array}
+\]
+These are the all-first-positive-hole counts, so the listed minima are exact on their respective four structural support gates and the examples are dual strict. The 17+4+empty join gives **\(J_E\ge353\)** on the full frozen original entrance, without using either extra strict rate as a proof assumption. The structural 353 calibration from the linked first-19 study is a true F31 case and does not attain the bound in the extra dual-strict subclass. No condition was imposed on subsequent outer masks beyond those of the original true model and D9/W5.
+
+The old grouped Bernstein evidence remains a historical source record: the labels 19/71 were reduced flag intersections, not this literal support partition. The original weighted score now has a complete paper proof, so the old sign computation is **no longer needed for this one key**. There is no replay or claim of replacing its individual historical coefficient rows, nor retirement for another key.
+
+**Current W5:** paper **129,078 / 129,695 (99.52427%)**, structured finite **260**, unclassified **357**; covered union unchanged **129,338 / 129,695 (99.72474%)**. Exactly **one W5 F→P key / one original alias**. W4 unchanged.
