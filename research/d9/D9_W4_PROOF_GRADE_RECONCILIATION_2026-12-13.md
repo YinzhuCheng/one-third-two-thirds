@@ -5109,3 +5109,13 @@ Fix the complete true exterior order with the native \(h_a=0,\min(h_b,h_u,h_v)=0
 The true W4 D9 exterior chain `(767,1791,3839,7935,16127)` preserves the complete \(K_v\) and gives \((Z,N_{43},N_{54},N_{97},N_{89},N_{ba})=(1711,1032,720,605,364,523)\), giving \(J=1149\). A negative term on a sole late-8 gap does not reverse the full price. Accept only this W4 key at **F**; r1/r3 and W5 are not part of this receipt.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **359**, unclassified **138**, accepted union **52,096 / 52,234 (99.73580%)**. Remaining **179** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **138 / 179**. W5 unchanged.
+
+### W4 phase-0 v-first cid809/r2 (ord2317): original two-comparison score U→F
+
+One positive W4 U key at incoming v_first rank 73 (138-key / 179-alias family), one original reference. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, `records[808].rows[1]`, flat 2316. Physical head `(0,0,1,1,7,7,23,39,87,167)`; normalized `(0,0,1,1,7,7,23,39,167,87)`. Sole `0123456798` and colex `[[11,1],[18,1]]` give \(J=\delta(7,6)+\delta(8,9)\). Complete typed/raw/colex compact JSON+LF SHA-256: `337e1163ecca89d05360105506a352d43dfad6bfc87afc27669e68edf29b799c`, `2a1a34251cd498756956d9968bb86f5d9fad451280675aef59328ea50dfd3cd8`, `81de12dc4468d418627b66de90c6662b527f867fbcf638d0fcf35b0fa95cc44f`.
+
+Fix each actual complete exterior order, and use native \(h_a=0,\min(h_b,h_u,h_v)=0\), all true cutoff inequalities along head edges and D9 caps \((0,6,7,1,5,5,5,5,5,5)\). The actual head-ideal/exterior-cursor count, retaining every legal same-hole named order, evaluates \(3(N_{76}+N_{89})-2Z\) on **16,286** independent necessary profiles without further width or canonical first-support pruning. The \(h_v=0,1\) classes are \(9,666/6,620\), with minima \(520/580\).
+
+With four common incomparable maxima `1023`, each genuine exterior order gives \((Z,N_{76},N_{89},N_{\rm both},N_{\rm neither},N_{ba})=(520,260,260,78,78,160)\), attaining 520. The true control `(703,2047,2047,2047,2047)` gives \((830,501,260,78,147,254)\) for each actual exterior order. Thus a pairing that needs as many both- as neither-hit restores would fail on a real input, although \(Z+3(N_{\rm both}-N_{\rm neither})=623>0\); the signed original score is not refuted. Accept one W4 key at **F**, not r1 or W5.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **360**, unclassified **137**, accepted union **52,097 / 52,234 (99.73772%)**. Remaining **178** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **137 / 178**. W5 unchanged.
