@@ -2772,3 +2772,20 @@ In the first-\(R\) gate fix actual late \(v,S\) holes \(i\le j\), with \(v<S\) t
 In first \(c\), the same true \(R,S\) position can owe at most \(6(v_0+1)\le54<58\), and the other debt is \(3(v_0+2)\le30<60\), with the original disjoint suppliers. In first \(S\), a true late \(b\) has \(i\le p\) by \(b<c\); the same four debts \(34,24,14,8\) are paid from the same \(E\)'s early-\(b,S\) amount of at least 149. In first \(H15\), an actually late \(S\) still splits only one slot, so the bound \(r'\le7\) stays valid regardless of the hole number. The lower bound is 69 without new finite tail tests. Do not apply this argument to a bare H13 or to the two-D15 roof family.
 
 For a true unbounded-degree calibration take \((0,0,1,1,2,7,13,15,39)\) and append a chain whose \(j\)-th new point (zero-based) has complete mask \(2^{9+j}-512+191\). Each waits for \(c\), so the canonical \(K_c\) stays fixed; each misses \(S,T\), giving genuine width four and degree sequence on \((c,R,v,S,T)\) equal to \((7,4,5,5+k,4+k)\) with \(k\) new points. For \(k=5,8\) the full \((N,N(vu),N(cv),N(Rc);P)\) are \((5916,2424,1641,2576;9144)\) and \((11064,4548,3162,4640;17460)\). These certify a genuinely wider domain, not a sharp value for the per-word bound. No catalogue count changes.
+
+## R5/S13 with two genuine 111 roofs: ord836/837, one native key
+
+In the native complete canonical \(K_c=P\setminus U(c)\), retain the actual seven-head \((a,b,u,v,c,R,S)\) of the physical nine-head \((0,0,1,1,2,5,13,111,111)\), retaining both real 111 roof labels in the complete true exterior word \(E\). They are not exchanged. The native weak-upset condition is \(P\setminus\uparrow a=\{b,c\}\). If the true first exterior misses \(c\), it has no other exterior predecessor and its complete mask in \(K_c\) is at most 111. A smaller mask would preempt the genuine eighth immediately after the first seven, so the first exterior has complete mask 111. The other six retained labels are then all early. If the first exterior succeeds \(c\), \(a,b,c\) are early.
+
+For the fixed replacement \(P_E=3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\) with \(\delta_E(xy)=3N_E(x\prec y)-N_E\), the all-early seven-head moment is \((N,P)=(105,63)\). In the first-misses-\(c\) gate, each actual late \(c\) placement contributes \((30,18)\). For the first-\(c\) gate the complete list of actual late suffixes is:
+\[
+\begin{array}{c|rrrrrrrr}
+\text{suffix}&\varnothing&R&S&vS&RS&SR&uRS&uSR\\ \hline
+(N,P)&(105,63)&(30,9)&(45,36)&(10,12)&(20,24)&(20,24)&(6,36)&(6,36)\\[2pt]
+\text{suffix}&vRS&vSR&RvS&uvRS&uvSR&uRvS&vuRS&vuSR\\ \hline
+(N,P)&(6,0)&(6,0)&(6,0)&(3,0)&(3,0)&(3,0)&(3,27)&(3,27)
+\end{array}
+\]
+These fixed moments sum the true early orders of the complement of each prescribed late suffix with per-word score \(9[vu]+6[cv]+3[Rc]-6\). When assigning its real outer holes one retains the actual restrictions and each legitimate labelled order in any shared hole. The real seven-head is a lower ideal, so no exterior point is its predecessor, and every \(E\) admits the all-early block. Thus **\(P_E\ge63\)** on every complete genuine exterior, without using a width, degree, minority or window cap in the proof.
+
+The exact frozen 085 phase/mode \(0/0\) key consists of **both** original references ord836/cid237 r1 and ord837/cid237 r2, \(\mathtt{records[236].rows[0]/rows[1]}\), flats 835/836, \(\mathtt{012345678/012345687}\), each colex \(\mathtt{[[3,1],[6,1],[9,1],[12,1]]}\). Both put \(u\prec v\prec c\prec R\), so \(vu,cv,Rc\) are genuine incomparable reversals. This does not claim the old four-unit price is nonnegative per exterior. On the real bare head the two possible labelled exterior orders each give \((N,P)=(165,99)\); the full counts are \((N,N(ba),P)=(330,80,198)\). The bare width is three and maximum incomparable degree seven; adding four or five genuine incomparable common top labels preserves the ratios and realizes the two audit widths. The physical \(S13\) misses \(R5\), so this is not an all-exteriors-wait-for-\(R\) case.
