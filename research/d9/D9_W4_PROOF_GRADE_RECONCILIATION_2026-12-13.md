@@ -3888,3 +3888,31 @@ Fix any legal \(u\)-hole \(j\) on the same carrier. The head relations require \
 All subgroups use the same fixed carrier and actual \(u\)-hole; they partition each real \(E\) with its original multiplicities. This proves both frozen references' original score, not a replacement, and uses no finite sign kernel or canonical preemption in the argument. The true tail masks \((5,95)\) give width four and maximum degree five; the first \(F\) waits for \(u\), the second waits for \(b\). Independently checked: \(Z=222\), \(N_{bu}=159\), and the 63 true negative words split into 46 with \(u\prec b\prec F\) and 17 with \(u\prec F\prec b\); total score 255. This is a calibration, not a uniform numeric lower bound.
 
 **Current W4:** paper **51,723 / 52,234 (99.02171%)**, structured finite **273**, unclassified **238**, accepted union **51,996 / 52,234 (99.54436%)**. Remaining **313** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **235 / 309**. W5 unchanged.
+
+## Phase-zero W4 short v_first: cid7/r4, r5, r6 retain original bu (paper)
+
+**Exact reception.** From the [W4 238-key / 313-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1113569a2b4290ca1889b025f020a5acc303ff07/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L130), three distinct W4 **U→P singleton keys**, with no overlap with the cid7/r1–r3 finite prices above. Same frozen 085 packet SHA-256, phase/mode \(0/0\), `records[6]` rows 3/4/5 (flat offsets 46/47/48), and physical head \((a,b,u,v,c,R)=(0,0,1,1,3,7)\). Each frozen colex is `[[1,1]]`, physically \(b\prec u\) and original score \(\delta(bu)=3\mathbf1[b\prec u]-1\). Unlike the cid5 paper case, \(R\) truly requires \(u\), so keep that constraint on both roof holes.
+
+| Ordinal / row | Sole original alias | Fixed positions / normalized masks | Pre-admission family rank |
+|---|---|---|---:|
+| 47/r4 | `021345` | `[0,2,1,3]` / `[0,1,0,1,5,7]` | 213 |
+| 48/r5 | `021354` | `[0,2,1,3]` / `[0,1,0,1,7,5]` | 216 |
+| 49/r6 | `021534` | `[0,2,1,4]` / `[0,1,0,7,1,5]` | 224 |
+
+Compact JSON+LF SHA-256 (typed key / complete raw alias group / complete colex alias group):
+- 47: `7324ce060d9f547dbf50a55a22f2c269c81305de3719e37adec41da79fd0b76e` / `06f1571024150ecd2d390ebe771b8d244c860d141a47f3169ee45e18f0b103d0` / `0e8c67792550d60718e9ee6308ba7c45d155553dac6d68fd238e0f8d19d29dca`.
+- 48: `4f616445affce2bf63efa8048fc3430ebed5ba23062d4af91833b4ffcecf6085` / `363522db14c99fe1ea7bb5069edc96b2d192caa9eaa1615f659b87d64491dd09` / `daf2e50de8b6e4d0366bc5cf9662c9181559421e74cd5b70861c96ccb67cd0ed`.
+- 49: `66e65c5e7d48b170c52d57736401268daa73d03f97c9051fdcffe54956452e0d` / `3e9b872989fb814422f86c7e341c7311af7f5fe887c167913fb0907630db7fef` / `4634470a0e4f895d2c4c3fd120cd8813c2b28dcf72d838782e258fdf71755493`.
+
+**Same genuine exterior, same \(u\)-hole.** In a nonempty actual exterior \(E\), a first point missing \(a\) can have no true predecessor among \(u,v,c,R\). Its complete support is at most \(\{b\}\), it belongs to the complete \(K_v\), and after the true first four it would preempt the actual fifth D3. Hence all exterior letters follow \(a\). Fix \(E\) and its genuine carrier order with \(a,v\); it begins with \(a\). With holes numbered after \(a\) starting at 0, let \(x,y,z\) be the respective latest holes of \(c,R,b\) on this carrier (before adding any of these three or \(u\)). True \(b<c,R\) gives \(z\le\min(x,y)\); because \(c,R\) already have three and two head incomparables, respectively, D9 gives at most six and seven pre-successor exterior letters, plus the possible carrier letter \(v\). Thus \(x\le7,y\le8\).
+
+Fix the legal hole \(j\) of \(u\). If \(j>z\), then \(b\) always precedes \(u\). Otherwise set \(m=\min(x,y), M=\max(x,y)\). For \(i\ge j\), let \(W_i=(m-i+1)(M-i+2)\) for \(i\le m\) and \(W_i=0\) afterwards. It counts both roofs with holes at least \(i\), including both legal named orders in each tied hole. If \(b\) is placed before \(a\), use the independent \(W_j\) configurations with both roofs no earlier than \(j\), placing \(u\) before any same-hole roof; this respects \(u<R\) and gives \(2W_j\) units. If \(b\) shares hole \(j\) with \(u\), every negative completion has order \(u\prec b\) there and both roofs, if in that hole, after \(b\). Switching the two adjacent marks \(u,b\) in that hole creates a distinct positive completion with both roof constraints still met. In fact there are exactly \(W_j\) such negative words, so these pairs contribute another \(W_j\); possible additional same-hole words are positive. Every other \(b\)-hole before \(j\) is positive. For \(b\) in \(i>j\), all roof positions are at or after \(i\), and the only negative contribution is \(-W_i\) for that \(i\).
+
+Since \(m-j+1\le8,\ M-j+2\le10\),
+\[
+ \sum_{i>j} W_i/W_j\le
+ \sum_{d=1}^{7}(1-d/8)(1-d/10)=49/20 <3.
+\]
+Thus the two disjoint payments give at least \((3-49/20)W_j=11W_j/20>0\) whenever there is a late debt, on the original \(b,u\) score. The partition over actual carrier and \(u\)-hole gives the whole original-law assertion for each key; no finite sign table and no minority assumption. As a true width-four calibration, adjoin four incomparable full-mask 63 common tops. Each fixed exterior order then gives \((Z,N_{bu},N_{ba},J)=(37,27,12,44)\) by independent head-extension count, with maximum degree four. This number is not asserted as a sharp bound for all exteriors.
+
+**Current W4:** paper **51,726 / 52,234 (99.02745%)**, structured finite **273**, unclassified **235**, accepted union **51,999 / 52,234 (99.55010%)**. Remaining **310** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **232 / 306**. W5 unchanged.
