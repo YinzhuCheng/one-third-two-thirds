@@ -4178,3 +4178,39 @@ Use the named head-ideal/real-gap recurrence with these caps and every true edge
 Every row gives the same early/late original minima **42/50** for ord293 and **71/97** for ord296. The broad proof has 18,264 + 28,098 = **46,362** named vectors over the two different native inputs. The calculation remains finite. With exactly one appended true D2 point the two heads each give actual width four, degree six and their original scores 315 and 455. D2 preempts the real fifth D5 in the complete \(K_v\) and makes \(P\setminus\uparrow a\) the two-point chain \(\{b,F\}\); this is a genuine expanded sign-domain example and outside the original native entrance. No historical call retirement is claimed.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **292**, unclassified **212**, accepted union **52,022 / 52,234 (99.59413%)**. Remaining **279** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **209 / 275**. W5 unchanged.
+
+## W4 v_first cid510/r1+r2: exact mode-1 terminal gate, two original scores (finite)
+
+**Exact reception.** The [W4 212-key / 279-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a59e18c433cab5db5080285d55405061616bf43/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L152) gives **one W4 U→F / two complete original aliases** at pre-admission \(\mathtt{v\_first}\) rank 94. Frozen 085 packet as above, native phase 0 **mode 1**, `records[509].rows[0:2]`, flat offsets 1631/1632 (ord1632/1633). The physical and normalized head is \((0,0,1,1,7,7,7,55,247)\), fixed positions \((0,1,2,3)\). Complete originals:
+
+| Row | Original word / colex | Frozen original price, physical indices |
+|---|---|---|
+| r1 | `012345678` / `[[1,3],[6,1],[9,1]]` | \(3\delta(2,1)+\delta(5,4)+\delta(6,5)\) |
+| r2 | `012354678` / `[[1,3],[6,1],[8,1]]` | \(3\delta(2,1)+\delta(4,5)+\delta(6,4)\) |
+
+Compact JSON+LF typed / raw full group / full colex group SHA-256: `346a8119deedba00c4329944fdaed87b61a72daba1355dc245b176232ad7fa7f` / `fd032c630642dc66141226e06cc524aa581e7f0cb53a72713f50fc8de3bbcb85` / `4b6408c0bb6ee386cd42616e91f9e29c897d91d1c6bbdfbb8d98d395ddb1a6a3`.
+
+**What licenses \(h_v=0\).** The frozen phase-zero pivot is raw index 3, \(v\). The native proof defines a type-1/terminal row on the premise that all pivot incomparables have been exposed and the exterior points therefore all strictly follow \(v\). This is also enforced at line 49 of frozen `verify.cpp` (SHA-256 `7fa3a0735c9ee0ec26b8be754b3a66b8ba084ae512e8e5bd2f215fb74c1c8d9f`), whose exact-row check skips if `r.exact && gate[tg]` is nonzero. Thus every actual first exterior point for **this** row waits for \(v\), and \(h_v=h_a=0\). The head geometry, width and D9 alone do not force that condition: appending a real D247 point gives width four, degree eight and \(h_v=1\), a nonterminal continuation which is not covered by this receipt even if its score happens to be positive.
+
+Use \((0,6,7,0,6,6,5,7,8)\) for physical caps, true-edge monotonicity, and exactly the zero-coordinate mask for first support. For each true exterior word both price columns use the same real head ideal/gap recurrence: place a name only after its head predecessors and before its real deadline, and advance the exterior only when all due names have appeared. Count named same-hole orders separately, sum all genuine restorations. Independent replay by true first support:
+
+| First support | Hats | Min \(J_{r1}\) | Min \(J_{r2}\) |
+|---:|---:|---:|---:|
+| 9 | 8,500 | 692 | 692 |
+| 11 | 3,780 | 552 | 552 |
+| 13 | 3,780 | 715 | 715 |
+| 15 | 2,173 | 609 | 609 |
+| 31 | 515 | 366 | 474 |
+| 47 | 515 | 474 | 366 |
+| 63 | 155 | 356 | 356 |
+| 79 | 450 | 554 | 554 |
+| 95 | 110 | 417 | 459 |
+| 111 | 110 | 459 | 417 |
+| 127 | 35 | 383 | 383 |
+| 191 | 30 | 252 | 252 |
+| 255 | 8 | 263 | 263 |
+| 511 | 1 | 139 | 139 |
+
+Total **20,162 distinct hats**, including all-zero and empty on the same vector. Both original minima are 139. With a true D511 common top the all-early restoration has \(Z=184,N_{ub}=64\), and the other two hit counts for either original score are 92 and 69, so both scores are 139. For a genuinely unequal-window model append true chain \((31,1023)\) (width four, degree seven), yielding both original scores \(366,474\). The group putting only 4 (among the roof/higher names) before the first exterior has r1 price \(-24\); it does not change the positive whole-exterior result. Closure uses this finite kernel, not a paper upgrade.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **293**, unclassified **211**, accepted union **52,023 / 52,234 (99.59605%)**. Remaining **277** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **208 / 273**. W5 unchanged.
