@@ -2782,3 +2782,28 @@ Compact JSON plus LF SHA-256, typed / raw full group without colex / full colex 
 Thus all three frozen original prices sign strictly on every genuine full exterior word. These fixed local estimates and same-word injections are the signed paper route; no enumeration of cap sign profiles and no global \(b\)-minority condition is used. The older ord566 finite proof remains a historical receipt, not a second acceptance.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **181**, unclassified **348**; accepted proof union **51,886 / 52,234 (99.33377%)**. Exactly **two U→P and one F→P / three singleton originals**; remaining U aliases **469**, \(\mathtt{two\_chain}\) **50 / 58** and \(\mathtt{v\_first}\) **298 / 411** (keys / aliases). W5 unchanged.
+
+## W4 native two_chain cid147 r10+r13: one exact U→F key, two aliases
+
+The frozen 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) source member SHA-256 is \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). This complete group consists of ord513 / cid147 r10, \(\mathtt{records[146].rows[9]}\), zero-based flat 512, original \(\mathtt{01237645}\), colex \(\mathtt{[[10,2],[13,1]]}\); and ord516 / r13, \(\mathtt{records[146].rows[12]}\), flat 515, original \(\mathtt{01237546}\), colex \(\mathtt{[[8,2],[13,1]]}\). The true head in physical names \((a,b,u,v,c,R,S,T)\) is \((0,0,1,1,2,7,7,13)\). The actual original prices are \(2\delta(cS)+\delta(cT)\) for r10 and \(2\delta(cR)+\delta(cT)\) for r13. Their common normalized head is \((0,0,1,1,13,7,2,7)\). Compact JSON plus LF SHA-256 typed / complete raw group without colex / complete colex group: `f2e96286ed36ad6fc4a3da6580abc91962cf2f33bbdf14e0b4c4eec50450bba0` / `e440e6a60893af1d3c5e1d6d608ed2ed0fca9c161b3f24d8c7b3f3f58c4ce5bf` / `59d806eb98f464bb6d1bc541b0971a48d03bc24432736862f0f6a5dce8147d5e`.
+
+**Positive native W4 U.** The [independent full-alias residual replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2b1026f037e8e06cbad54a8e2607f632dede11eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L76) and [the later exact original paper receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2eb7a0be6b132d566378ab0d97fe97d7953c24dc/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2759-L2784) retain this whole group in the matching W4 slice of 50 keys / 58 true aliases. The same-head other reference pairs and W5 are not included.
+
+**Finite original-price certificate.** In every genuine nonempty exterior word the first point waits for at least one of \(\{c,R,S,T\}\), a true four-point antichain in the lower ideal. Thus at least one of their caps is zero. The original weak-upset \(P\setminus\uparrow a=\{b,c\}\) gives \(h_a=0\); head incomparabilities give the component limits \((7,5,6,4,3,5,5,5)\) in physical label order, and actual edges force
+\[
+ h_u\le\min(h_R,h_S,h_T),\qquad h_v\le h_T,\qquad h_b\le\min(h_c,h_R,h_S).
+\]
+Count true head ideals against true exterior-hole positions as in the preceding cap receipts: insert a head only after all its true predecessors at a hole within its cap, cross the next exterior point only when all unplaced heads have larger caps, and count each distinct legal same-hole order as a separate path. Each comparison is added when its second name is inserted. The mutually exclusive buckets below first separate the all-zero vector, then use the priority of the first zero cap among \(c,R,S,T\). The all-zero vector includes the empty exterior and any all-early nonempty case.
+
+| Bucket | Vectors | Min r10 \(2\delta(cS)+\delta(cT)\) | Min r13 \(2\delta(cR)+\delta(cT)\) |
+|---|---:|---:|---:|
+| All zero | 1 | 972 | 972 |
+| \(c\) | 1,637 | 1,215 | 1,215 |
+| \(R\) | 360 | 342 | 315 |
+| \(S\) | 300 | 315 | 669 |
+| \(T\) | 191 | 816 | 816 |
+| Full finite envelope | **2,489** | **315** | **315** |
+
+With the same physical head, adding the actual chain of complete masks \((207,463,975)\) attains 315 for r10, and \((175,431,943)\) attains it for r13. Both are genuine width-four, degree-nine models, with the single exterior order having \(Z=1119\); the charged two comparisons have counts \(396,432\), respectively, in each price. Neither the sign proof nor these true counts replace the exterior order by an artificial one or assume a strict minority. The finite sign check remains proof-bearing.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **182**, unclassified **347**; accepted proof union **51,887 / 52,234 (99.33568%)**. Exactly **one U→F key / two complete aliases**. Remaining U aliases **467**, \(\mathtt{two\_chain}\) **49 / 56** and \(\mathtt{v\_first}\) **298 / 411**. W5 unchanged.
