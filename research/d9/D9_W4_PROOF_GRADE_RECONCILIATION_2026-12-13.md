@@ -4470,3 +4470,20 @@ Keep physical zero-based names in the two exact price columns, \(B=\delta(4,3)+2
 In the last row r1 has exactly 44 negative and one zero, r2 none; interchanging the two physical caps exchanges the columns. This proof uses the original full-domain finite sign test, not paper, no inference about removal of historical calls, and no width-five grade. True W4 degree-nine chain tail `(511,1535,3583,7679,15871)` has \((h_8,h_9)=(0,5)\), \(Z=1930\); the two actual prices give 1,089 / 6,609. Renaming the full true successor configuration of the two distinct 87 roofs gives a separate r2 sharp model. True W4 chain tail `(9,1033,3103,7679,15871,32255)` keeps the actual head and gives one roof degree ten; on that very one exterior word the scores are \(-4710,110760\). Do not apply that out-of-D9 failure to the native key.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **308**, unclassified **193**, accepted union **52,041 / 52,234 (99.63051%)**. Remaining **257** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **190 / 253**. W5 unchanged.
+
+### W4 phase-0 v-first cid75/r2 (ord387): one frozen three-unit score U→F
+
+One exact W4 U key and its complete sole alias (v_first rank 13 in the preceding 190-key / 253-alias U family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[74].rows[1]` / flat 386. In actual names \(a,b,u,v,R,S,G,T\), \(H=(0,0,1,1,3,3,19,51)\); the only original word and price are `01234576` / `[[3,1],[5,1],[14,1]]`, giving \(J=\delta(vu)+\delta(Rv)+\delta(GT)\). Tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,51,19],0]]`. Compact JSON+LF SHA-256: typed `baf5eed8a4633d74c2b933bd3fd5a0426c22ad87dfca43d2e2fd7e047abb9580`; full raw `ae6e44b7bf522fa4f5f7c9c4e2cb2653d0428b7f59c1017e9ed8e292e0b8415d`; full colex `d40207b315c2798b8c89be2e36eec44a0d0df91319a745a4f89258d5b5498749`. In particular this has one \(Rv\) unit and actual \(T=51\), not the earlier cid72/r2 score and not any r1 alias.
+
+**True exterior and reconstruction.** Fix an actual complete exterior word. Preserve real edges with monotone true deadlines, and caps `(0,6,3,3,6,5,5,6)`. The first exterior support in W4 meets the actual four-antichains of masks 60, 108 and 204, so it waits for \(a\). If it misses \(v\) it belongs to full \(K_v\), and a full support below 51 would preempt the true eighth point after the first seven. Retain the complete first support as the zero-deadline set. Count the all-zero vector once. Using the head-ideal and exterior-position recurrence, advance a head only with its true predecessors already placed and within its actual cap, then add the event at the second endpoint. All true named slot orders count. Independent integer calculation of \(3(N_{vu}+N_{Rv}+N_{GT})-3Z\) gives:
+
+| Real first partition | Named hats | Minimum original score |
+|---|---:|---:|
+| \(h_v=0\), all-zero included | 3,808 | 810 |
+| First misses \(v\), waits for \(T\) | 72 | 909 |
+| First misses \(v,T\) | 402 | 1,560 |
+| Total | **4,282** | **810** |
+
+Appending one genuinely full-support 255 top gives the all-zero fixed word with \((Z,N_{vu},N_{Rv},N_{GT})=(360,180,234,216)\) and \(J=810\). The real single support 247 gives \((415,180,289,249)\) and \(J=909\). Neither requires a minority condition. This is one **F** receipt on the whole original score, not a P replacement, and has no W5 effect.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **309**, unclassified **192**, accepted union **52,042 / 52,234 (99.63242%)**. Remaining **256** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **189 / 252**. W5 unchanged.
