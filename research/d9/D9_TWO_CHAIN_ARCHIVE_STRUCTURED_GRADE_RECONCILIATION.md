@@ -248,6 +248,88 @@ Restore \(S\) through its real initial segment: whenever its position passes \(T
 
 **Proof grade and limits.** The route covers every true W5 ord281 continuation with its original fixed price, and sums over \(E\) with original integer multiplicities. The chain argument does not allow a distinct balanced pair to be chosen in each conditional law and then averaged. The bare leaves still use the displayed fixed head moments, short endpoints and 20/30 local finite entries, so this route is **whole structured finite (F)**, not paper. It does not use the earlier 821 joint cutoff signs, but neither deletes that historical proof nor retires a shared kernel. No W5 live-grade receipt or numerical increment is asserted, and no width-five conclusion about ord277 or ord280 is imported.
 
+### Width five: the exact ord281 original five-price route is paper
+
+Only the 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) \(\mathtt{records[86].rows[0]}\) singleton, ordinal 281/cid87r1: head \(H=(0,0,1,1,2,5,7,11)\) on \((a,b,u,v,c,R,S,T)\), literal \(\mathtt{01234576}\), and natural physical colex \(\mathtt{[[3,1],[6,1],[9,1],[15,1],[16,1]]}\). The unchanged price is \(J_1=\delta(vu)+\delta(cv)+\delta(Rc)+\delta(TR)+\delta(ST)\), where \(\delta(ij)=3[i<j]-1\) per word. In particular neither \(SR\) nor \(TS\) from ord284 replaces an original event.
+
+Fix one complete actual exterior word \(E\) and retain original integer completion counts. For empty exterior \((Z,J_1)=(438,546)\). For a first exterior point genuinely above \(c,R,S\), or \(T\) (which is itself above \(v\)), the two true head four-antichains are both met. The same-word chain restriction and the four genuine first support arguments above apply without reselecting any canonical name. Choose gates \(c,R,S,T\) in that priority. On the remaining first supports the complete \(K_c\) forces the only true bare masks 11, 13, 15 as in the earlier proof. This partition does not require a new majority premise or a new width-four acceptance.
+
+For the following proofs let \(n,m\) denote true common-start refined windows for late \(S,T\) and \(j\) the number of \(T\) positions before the actual \(R\) when \(R\) is late. Use
+\[
+ Z_0=nm+\min(n,m),\quad C(n,m)=\sum_{\ell=1}^m\min(n,\ell),\quad
+ W(n,m,j)=jn+\min(j,n)+C(n,m).
+\]
+They count both legal named orders in one slot. Actual \(TR\), \(ST\) counts are the two respective terms of \(W\); when the comparisons already belong to a fixed early moment, do not add them again.
+
+#### Bare 11: early and late \(u\) each pay
+
+Actual late \(u\) uses the already established bound in this note: keep true \(u,R\) positions. The variable debt per early order is bounded below by \(3j(n+1)-2m(n+1)+3m(m+1)/2\) after truncating the nonnegative \(m>n\) extension. Only \(j=1,n=6\) can owe: the three orders together owe at most 15, against 108 from early \(c,T\) in that same \(u,R\) layout.
+
+For actual early \(u\), the five fixed head moments above are used without a varying-window sign table. If \(R,c\) are early, \(546-15n+204m-66Z_0+135C\ge414\) for \(n,m\le5\): take \(m=n\) when \(m\ge n\), and otherwise use \(n\le5\) to obtain \(471-249m/2+135m^2/2\). A late \(c\) with \(R\) early gives \(165+17n+60m-15Z_0+45C\ge182\) using \(Z_0\le7m,C\ge m\).
+
+For a fixed late \(R\), early \(c\) supplies at least
+\[
+ 372+94n+16m-43Z_0+60C\ge396\qquad(n,m\le6).
+\]
+Indeed on \(m\ge n\) take \(m=n\), giving \(372+97n-13n^2\ge456\). On \(m\le n\) the lower formula is \(372+(94-43m)n+30m^2+3m\); use \(n=m\) for \(m\le2\), \(n=6\) otherwise. If \(R<c\) and both are late, the exact formula gives at least \(88+32n+15m\). When both are in the same actual hole, take the two genuine orders together, with \(j=\min(m,2)\) and \(j=1\) as lower endpoints. At \(m=1\) or \(n=1\) their joint bound is at least 300 or 386 respectively. Otherwise use \(281+103n+13m-32Z_0+48C\): take \(m=n\) on \(m\ge n\), and on \(m\le n\) take \(n=m\) for \(m\le3\) or \(n=7\) for \(m\ge4\), giving at least 300.
+
+The only remaining debt is \(c<R\) in two different late holes. For real \(R\) hole \(g=2\) put \(d=3\), and for \(g=3,4\) put \(d=4\); \(j\ge\min(m,d)\) because \(c\) splits a true earlier slot. At \(m\le d\) the score is at least \(22-n+15m>0\). At \(m>d\), using \(n,m\le7\), the lower expressions in the three domains \(n\le d,\ d\le n\le m,\ m\le n\) are
+\[
+ 33d-48+(24d-21)n-12n^2,\quad
+ 57d-48+(24d-45)n-12n^2,\quad
+ 15+225d+12m^2-222m.
+\]
+Concave endpoints in the first two and the last endpoint of the third give debts 276 at \(g=2\), and at most 51 per earlier late \(c\) hole at \(g=3,4\). Pay from the same \(g\), not from a neighboring \(R\) layer. Early \(R\) and actual late holes 1, 2, 3, 4 leave at least \(414,396,120,294,243\) respectively. In true tail \((11,283,831,1855)\), the totals are \((8436,2824,6603)\) for \((Z,N(ba),J_1)\); within \(R_2\), actual early \(u\) and \(c_1\) give \((490,-113)\) and early \(c\) gives \((1102,1012)\).
+
+#### Bare 13: the five true \(R\) holes, not the old 20-window test
+
+Fix \(c,R\)'s actual placements and named order. Here \(a,u,v\) are early, and \(b<c,S,T\); a late \(b\) is restored along a genuine initial segment cut by its real first successor and by \(c\). After deleting \(b\) let \(n,m,j\) have the meaning above. Inserting \(b\) at actual late position \(d+1\) changes the parameters to \((n-d,m-d,(j-d)_+)\); this includes the real split by \(R\) when \(R<c\). This is not one freely selectable sign per old window.
+
+**\(R_0\).** The two early-\(b\) expressions for early and late \(c\) are the early-\(R\) expressions above, with lower bounds 414 and 182. For late \(c\), each late \(b\) scores \(-3Z_0+9C\). At \(m\le n\le6\) it is at least \(\tfrac32m(3m-11)\ge-15\); at \(m\ge n\) it is nonnegative. There are at most three actual late \(b\) places, leaving at least 137 per fixed late \(c\).
+
+**Strict \(R<c\) at late \(R\).** Early \(b\) scores \(88+32n+23m-4Z_0+33j+24W\); \(C\ge m\), \(Z_0\le8m\) give positive reserve. Each actual late \(b\) has score \(-Z_0+6W\) in its adjusted window. If \(j\ge1\), this is at least \((6-m)n+5m>0\). If \(j=0\), at least one slot has already been deleted, so \(n\le6\) and the triangular sum bounds debt by 1. There are at most four positions; this case pays for itself.
+
+**Named same-hole \(c,R\) at \(R_1,R_3\).** Take both early-\(b\) groups and the true first late \(b\) in each of the two orders. Lower \(j\) separately to \(\min(m,2)\), \(1\). At \(m=1\) the lower bound is \(269+51n\ge320\); at \(n=1,m\ge2\) it is **\(350+33m\)** for these weaker \(j\) endpoints. For \(n,m\ge2\) the sum is bounded by \(299+121n+13m-40Z_0+60C\ge507\) (take \(m=n\) for \(m\ge n\); use \(n=m\) when \(m\le3\) and \(n=7\) otherwise on \(m\le n\)). There is no extra late \(b\) in the \(c<R\) order of \(R_1\). At \(R_3\) that order owes at most \(42+48\) more, the other order at most 3, leaving at least 227. There is no \(c\) hole tied with \(R_4\) since \(h_c\le3\).
+
+**\(R_2\).** Write \(s=h_S,t=h_T\). For early \(c\), \(n=s+[s\ge2]\), \(m=t+[t\ge2]\), \(j=\min(m,2)\). The exact score \(192+34n+16m+120j-43Z_0+60W\) is at least 456: at \(m=1\) it is \(405+51n\); at \(n=1,m\ge3\) it is \(603+33m\); otherwise split at \(n=m\) and take the genuine bounding endpoints as for late \(R\) above. When \(c\) lies in the first late hole, first set \(N=n+1,M=m+1,J=j+1\). Early and the one actual late \(b\) contribute together
+\[
+ 22-N-10M+33J-35 Z_0(N,M)+30W(N,M,J).
+\]
+For \(M=2\) this is \(148-11N\); for \(N=2,M\ge4\) it is \(259-20M\); otherwise take \(M=7\) on \(M\ge N\) or \(N=7\) on \(M\le N\), giving \(141+34N-15N^2\) or \(834+15M^2-275M\), both at least \(-356\). Thus the two columns pay in the same actual \(R_2\) and leave 100.
+
+For \(c\) at hole \(k=2,3\), use \(n=s+[s\ge2]+[s\ge k]\), \(m=t+[t\ge2]+[t\ge k]\), \(A=[R<c]\), \(j=\min(m,3-A)\). The early-\(b\) expression is \(88A+22(1-A)+(-1+33A)n+(-10+33A)m+33j+(-28+24A)Z_0+24W\), and the late-\(b\) expression is \((-7+6A)Z_0+6W\) in its adjusted window. For \(A=1\), extra \(b\) restorations are nonnegative (if \(j=0\), now \(n\le5\) and \(Z_0\le6m\le6W\)). The early-\(b\) \(c_3\) branch is at least 240: at \(m=1\) it is \(188+52n\); at \(m\ge3\) use \(j=2\) and \(-4Z_0+24C\ge-8m\). In \(c_2\) sum both named orders' early and first late \(b\): \(m=1\) gives \(269+51n\); \(n=1,m\ge4\) is positive and at least 320 with the actual \(R_2\) endpoints; otherwise \(425+181n+13m-40Z_0+60C\ge1001\) by the two \(m/n\) endpoints. If the second \(b\) slot exists, subtract at most \(8Z_0(n-1,m-1)\le336\) across the two true orders, separately from the extra \(A=1\) position. Thus \(c_2,c_3\) have their own bounds 320 and 240 without borrowing the 100 above.
+
+**Strict earlier late \(c<R\) at \(R_3,R_4\).** Early and first late \(b\) give \(22-n-10m-35Z_0+33j+30W\). With \(j\ge\min(m,4)\) this is positive if \(m\le4\). Otherwise the three regions \(n\le4,\ 4\le n\le m,\ m\le n\) yield \(84+94n-15n^2,\ 204+64n-15n^2,\ 1107+15m^2-275m\), hence debt at most 83. The successive extra late-\(b\) insertions have adjusted \(n,m\le h=k+3\) and \(j\ge\min(m,k)\), for \(k=3,2\); their score is \(-7Z_0+6W\). If \(m\le k\) they owe at most 1, and if \(m>k,n\le k\) they are nonnegative. Otherwise use the concave \(n\) endpoints and then the decreasing \(m\) expression at \(n=h\), giving minimum \(6k+(2k-16)h\); these two debts are at most 42 and 48. The respective groups \(R_3,R_4\) pay at most \(2\cdot83+42=208\) or \(3\cdot83+2\cdot42+48=381\) from the early-\(c\) reserve 396 in their own actual \(R\) group, leaving 188 and 15. The self-paying same-hole and \(R<c\) groups do not draw again on that reserve.
+
+True W5 D9 controls retain the bad subgroups rather than discarding them. For tail \((13,287,799,1855,3903)\), full \((Z,N(ba),J_1)=(11548,3536,5941)\); \(R_3,c_1\) is \((736,-83)\) but the full \(R_3\) is \((2158,1483)\). For tail \((13,269,781,1823,3903)\) the full values are \((25068,6308,18663)\); \(R_4,c_3,b_3\) has \((60,-12)\) and the complete \(R_4\) has \((3858,2664)\). The latter has \(h_b=h_c=3\), so the third actual late \(b\) is used in a genuine model.
+
+#### Bare 15: early \(T\), first actual \(T\) hole, and each later \(T\) hole pay separately
+
+All \(a,b,u,v\) are early. For early \(T\), fix the \(c,S\) status and actual positions, then restore \(R\). The four cases (both early, only \(c\) late, only \(S\) late, both late) have lower bounds \(546+192L,\ 165+22L,\ -15+34L,\ 17-L\) with \(1\le L\le6\) actual late \(R\) positions. They are all positive, and the first alone supplies at least 738.
+
+For a fixed actual late \(T\) in hole \(t\), let \(h=h_S\). After holding \(c,R,T\)'s true placements/orders, \(n\) is the true number of late \(S\) slots, \(p\) the number before \(T\), and \(\alpha=[Rc],\ \beta=[TR]\). The four sums including early \(S\) are
+\[
+ \begin{array}{c|l}
+ c,R\ {\rm early}&204-66n+135p\\
+ c\ {\rm late}, R\ {\rm early}&60-15n+45p\\
+ c\ {\rm early}, R\ {\rm late}&16-43n+60p+(120+60n)\beta\\
+ c,R\ {\rm late}&-10-28n+24p+(33+24n)(\alpha+\beta).
+ \end{array}
+\]
+These fixed-head moments come from the original \(a,b,v<T,\ a,u<R\) head, and the terms \(p\) and \(\beta\) count the original \(ST\) and \(TR\) directions.
+
+At \(t=1\) retain all real first-hole orders. The four groups contribute at least \(273-66h,\ 195-30h,\ 280-26h,\ 354-24h\): in the middle two use both orders with \(T\) in that hole; in the last use the six genuine \((c,R,T)\) orders with \(\sum p=12,\ \sum(\alpha+\beta)=6\). Other later placements in the middle rows are nonnegative, and in the last row at least one of \(\alpha,\beta\) hits, so they are positive. Thus the actual first \(T\) hole supplies \(1102-146h\ge372\).
+
+For \(t\ge2,\ t>h\), \(p=n\); only \(c<R<T\) in the last row can owe. Each of its at most nine actual placements (including one legal common-hole order) owes at most \(18+4h\). The first row gives \(204+69h\), leaving at least \(42+33h\). For \(2\le t\le h\), first restrict to \(c,R\) early or strictly before \(T\). Set \(\ell=\min(h_c,t), k=\min(h_R,t), B=\ell k+\min(\ell,k), H=\sum_{i=1}^{\ell}\min(i,k)\). The true double-placement multiplicity is \(B\) and its \(Rc\) count is \(H\). Each late name before \(T\) increases both \(n,p\) by one, so at worst \(h=5\) the total over these placements is
+\[
+135t-192+45t\ell+(60t-225)k+(24t-186)B+225H .
+\]
+With fixed \(t,k\) it is increasing in \(\ell\): for \(\ell\ge k\) the increment is \(45t+(24t+39)k>0\); for \(\ell<k\) it is at least \(24t^2-117t+264>0\). At \(\ell=1\), get \(204t-153+(84t-411)k\).
+
+The complementary placements with \(c\) or \(R\) after \(T\) are nonnegative by the same four sums (\(\alpha+\beta\ge1\) when both are late). For \(t=2,k=1\) the preceding bound already gives 12; for \(t=3,k\le2\) it gives 141; for \(t=4,5\) it gives at least 363, 876. In the two outstanding cases \(t=k=2,3\) it can owe 231 or 18. Then the actual placement with \(c\) early and \(T<R\) in their own common hole exists and gives \(136+17(h+2)+60t\), respectively at least 324 and 401. Count it only once on the complementary side. Thus every later actual \(T\) hole gives at least 12 without borrowing the first hole's reserve. On the true W5 D9 tail \((15,319,831,1855,3903)\), the first late \(T\) group is \((Z,J_1)=(1500,372)\) and the second is \((882,12)\); the second contains a true \((180,-105)\) subgroup when \(c\) is early and \(R\) takes the first late hole. This illustrates why the first-hole pairing cannot simply be imposed in later holes.
+
+**Whole W5 original price.** The true empty/four non-bare/three bare partition is exhaustive. In each branch the unchanged \(J_1\) is positive on every genuine complete exterior word, then recombined with its original multiplicity. The component signs and the domain splice were independently reviewed, including the weaker same-hole \(n=1\) expression for bare 13. The prior route's 20 bare-13 windows, 30 bare-15 columns and bare-11 finite minima are unnecessary for this precise replacement; neither these different counts nor the older 821 intervals are a count of removed V315 calls. Fixed short-head sums and explicit bounds remain. No result for ord277, ord280, ord284, or another width is claimed here.
+
 ## Later finer reconstruction: six real-slot boxes for the ord280 original price
 
 Keep the exact native ord280 head and its \(J=\delta(cv)+\delta(Rc)+\delta(SR)+\delta(TS)\) = \(3([cv]+[Rc]+[SR]+[TS])-4\), with the true ideal, true private chain and D9 hypotheses above. Here \(\delta(ab)=3[a\prec b]-1\) for an individual original word. **The new six-box argument treats width four.** There is no extra strict minority assumption.
