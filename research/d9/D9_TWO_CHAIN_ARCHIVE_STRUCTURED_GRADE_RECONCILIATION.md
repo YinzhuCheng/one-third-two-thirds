@@ -3347,3 +3347,59 @@ Endpoints \(0,1\) here delimit the test interval, not a claim of failure exactly
 | (6,3), further test | \(0^6;0^6;2^3\), \((7742,3706,1815)\) | \(001111;445555;0^3\), \((99806,40660,45432)\) |
 
 These exact true originals make the five allowable intervals of \((0,6),(3,6),(4,6),(6,4),(6,0)\) disjoint for a single price **fixed by each size pair**. Thus this size-based convex-price menu genuinely needs at least five distinct prices, not merely five from a widened box. This does not constrain more general choices using a finer true invariant than sizes or a different proof form. No catalogue changes.
+
+### R19 SIX-ARM-NO-UPPER-GUARD: a fixed four-pair menu on the original mixed law
+
+Use the R18 five-head true ideal \(H=(a,b,u,v,c)=(0,0,1,1,2)\) and original exterior gate. All actual outside names wait for \(a\). Exterior \(A\) genuinely misses \(c\) and waits for \(u,v\); \(B\) misses \(v\) and waits for \(b,c\); \(C\) waits for \(b,c,v\). The possibly missing extra comparisons are \(b<A\) and \(u<B,C\). Exterior \(A,B\) are disjoint true ideals, and every \(A\)-name is incomparable to every \(B\)-name. D9 gives \(|A|,|B|\le6\) and at most six outside names missing \(u\). Here one arm has length six; there are 13 ordered size pairs, counting \((6,6)\) once. Set
+\[
+ X=P(v\prec u),\qquad Y=P(c\prec v),\qquad W=P(c\prec u),\qquad Q=P(a\prec b).
+\]
+The same four named pairs give a **strict \(1/3\)–\(2/3\)** pair in all 13 sizes, without assuming \(X,Y\le1/2\); for **11** sizes they give a strict \(5/12\)–\(7/12\) pair. The latter is open here at \((2,6),(6,0)\). Both results use finite arithmetic; only the higher-threshold result uses the full size-profile test. The R18 \(X,Y\) lower bound alone does not guarantee that either is below the matching upper endpoint.
+
+**Necessary small head kernel.** Fix a complete true exterior word. If \(A\) starts with length \(k\), then the true head cutoff vector on \(a,b,u,v,c\) is \((0,h_b,0,0,k)\), \(1\le k\le6,\ 0\le h_b\le k\): 27 necessary possibilities. If \(B\) starts with run \(k\), it is \((0,0,h_u,k,0)\) for \(1\le k\le6,\ 0\le h_u\le6\): 42 possibilities; use \(k=0\) for \(C\)-first or empty (7). This gives a conservative **76** head-cutoff box. Compute raw \((Z,N_X,N_Y,N_W,N_Q)\) in each by true head-ideal/outer-cursor DP. If all four pairs miss the open band, record an \(L\) at a low failure and \(H\) at a high failure. At \(5/12\), use price \(12N_i-5Z\) on an \(L\) and \(7Z-12N_i\) on an \(H\); at \(1/3\), use \(3N_i-Z\) or \(2Z-3N_i\). In any fixed alleged whole-law word of letters these prices are all nonpositive after summing raw counts over true exterior words. A fixed nonnegative linear combination with positive integer margin is a contradiction. In both bands, the four strings beginning \(LL\) are already ruled out by R18's strict \(\max(X,Y)>5/12\).
+
+For \(1/3\) the six remaining strings ending \(L\) have just \(3N_Q-Z\ge16\) on the 76 states. The six with last \(H\) are excluded by coefficient tuples in order \((X,Y,W,Q)\):
+ 
+| String | Tuple | Exact minimum |
+|---|---|---:|
+| LHLH | (0,1,1,0) | 2 |
+| HLHH | (0,1,1,0) | 2 |
+| HLLH | (2,0,1,0) | 27 |
+| HHLH | (1,2,1,0) | 43 |
+| LHHH | (1,0,1,1) | 24 |
+| HHHH | (1,1,0,1) | 24 |
+
+This proves all 13 size pairs at the strict original \(1/3\) target using just the 76-state finite kernel and R18, **not** a paper-only proof and not a full-fibre check. At the stronger threshold, the same independently checked 76 states give:
+ 
+| String(s) | Tuple | Exact minimum |
+|---|---|---:|
+| LHLL, HLLL, HHLL | (0,0,1,11) | 492 |
+| HLHL | (0,1,0,11) | 492 |
+| LHHL, HHHL | (1,0,0,4) | 7 |
+| LHHH | (1,0,2,4) | 68 |
+| HHHH | (1,2,0,4) | 68 |
+| HHLH | (1,1,1,0) | 60 |
+
+**Covering the genuinely remaining profiles without dropping late \(u\).** Fix the three actual internal orders on \(A,B,C\), of sizes \(m,n,\lvert C\rvert\). Let \(\alpha_i,\beta_j\) be the numbers of \(C\)-names before the first true successor of the \(i\)-th \(A\)-name and \(j\)-th \(B\)-name in the fixed \(C\)-word; if none, take its full length. Replace each list by its suffix minima, which changes no real interleaving because each arm's order is held fixed. The effective cutoffs are nondecreasing and satisfy \(\alpha_i\le8-n,\beta_j\le8-m\), since each member misses its one designated head and the entire opposite arm. If an initial \(A\)-name misses \(b\), its bound is \(7-n\); if an initial \(B\)-name misses \(u\), its bound is \(7-m\). Write \(f\) for the number of initial \(A\)-names missing \(b\) before the first truly waiting on \(b\), and \(t_B,t_C\) for the corresponding counts of initial names missing \(u\) in the fixed \(B,C\) words. In particular \(t_B+t_C\le6\). Only these initial counts matter for the actual head cutoffs: the first waiting name from a given internal word necessarily appears before every later member of that word. \(\alpha,\beta,f,t_B,t_C\) are evaluation profiles, not a claim of that many distinct true posets or true groups.
+
+Put \(L=\max(\alpha,\beta)\), using 0 for an empty maximum. All \(A,B\) precede the next ordinary name after \(L\); if \(A\) is nonempty its first actual name seals the \(u\)-cutoff before that tail. If \(A\) is empty then \(|B|=6\): if some \(B\) waits for \(u\), that seals the cutoff; if all six miss \(u\), D9 forces every \(C\)-name to wait for \(u\), or else \(C\) is empty. The \(b,c,v,a\) cutoffs are already fixed likewise (if a whole exterior word has ended, using its full length is the definition). The fixed \(C\)-suffix can therefore be suppressed. The enumeration uses \(0\le t_C\le\min(6-t_B,L)\); if no interleaving has all \(A\) after the first \(C\), \(t_C\) is already irrelevant and can be set to 0.
+
+An independent direct replay uses a forward state equal to the three counts of names already emitted, together with the initial arm run (its type, length and whether still open) and the count of actual initial \(u\)-missing names up to the first actual \(u\) successor (with a flag once sealed). Append the next named \(A\) or \(B\) only when the number of emitted \(C\)'s does not exceed its effective cap; or append the next \(C\) in its actual order until \(L\). For the \(u\)-prefix every \(A\) seals it, the first \(B\) beyond \(t_B\) seals it, and the first \(C\) beyond \(t_C\) seals it. Other prefix counts can be frozen at their first interruption by the actual next type. Multiply each terminal exterior multiplicity by its raw 76-state head row, with the \(A\)-beginning row taking \(h_b=\min(k,f)\), and sum. This includes the original late-\(u\) restorations; the R18 early-\(u\) worst-case argument for a different price is not reused. Fixed coefficient sums are finally applied across all actual three-word groups, not by changing coefficients inside one poset.
+
+For the three remaining strong-band strings \(LHLH,HLLH,HLHH\), the two-variable prices are respectively \(a(7Z-12N_Y)+b(12N_W-5Z)\), \(a(7Z-12N_X)+b(12N_W-5Z)\), and \(a(12N_Y-5Z)+b(7Z-12N_W)\). Independently forward-replayed, the table records \((a,b):\) exact minimum on each of the **1,523,759** evaluated necessary profiles:
+ 
+| \((m,n)\) | Profiles | LHLH | HLLH | HLHH |
+|---|---:|---|---|---|
+| (0,6) | 79,794 | (1,5):72 | (1,1):316 | (3,2):916 |
+| (1,6) | 155,780 | (1,3):44 | (1,1):1164 | (1,1):1304 |
+| (3,6) | 164,280 | (1,2):480 | (3,1):21588 | (3,2):24402 |
+| (4,6) | 114,920 | (2,1):9036 | (3,1):44964 | (3,2):51966 |
+| (5,6) | 63,420 | (1,1):12672 | (3,1):85140 | (1,1):43920 |
+| (6,6) | 26,439 | (1,1):30624 | (3,1):149556 | (1,1):83544 |
+| (6,5) | 73,206 | (1,1):17952 | (3,1):64416 | (1,1):39624 |
+| (6,4) | 149,191 | (2,1):26784 | (4,1):36420 | (1,1):17280 |
+| (6,3) | 229,740 | (2,1):13176 | (4,1):12144 | (1,1):6780 |
+| (6,2) | 263,039 | (1,1):1824 | (4,1):3126 | (1,1):2316 |
+| (6,1) | 203,950 | (1,1):592 | (4,1):496 | (1,1):652 |
+
+**Genuine necessity of a further candidate and the two open strong cells.** On the true \((3,6)\) model with absolute tail \((15,47,111,19,275,279,1815,3863,7959,16159,32543)\), the whole original raw \((Z,N_X,N_Y,N_W,N_Q,N_{bu})=(17113,6908,11631,10653,8805,14813)\) shows that all three old names are outside the strong interval; adding \(b\prec u\) still fails, whereas \(a\prec b\) succeeds. The model is true W3/D9 and four independent common tops preserve its five comparison probabilities and give exact W4. A different pair may work in other posets; this is no failure of \(1/3\). The remaining two strong cells \((2,6),(6,0)\) have abstract single-fibre mixtures obstructing a uniform price in respectively \(LHLH\) (the original \(\kappa=1\) slice) and \(HLLH\) (original \(\kappa\ge1\) slices); they are **not** true poset counterexamples to the four-name menu. Their exterior-word groups are coupled by a common true graph, and no complete argument for those strong cells is recorded here. No native catalogue change.
