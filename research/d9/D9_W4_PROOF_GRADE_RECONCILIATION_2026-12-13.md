@@ -4024,3 +4024,29 @@ The disjoint \(3W_j\) payments strictly exceed it. Actual carrier order and the 
 A true width-four, degree-five model adds \((23,127,255,255,255,255)\) and fixes its displayed exterior order. With \(u\) placed between \(a,v\), direct true counting gives payments \(16+8\) and late debt 3 (three real negative words), hence net 21. This is calibration, not a universal numerical floor.
 
 **Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **280**, unclassified **224**, accepted union **52,010 / 52,234 (99.57116%)**. Remaining **295** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **221 / 291**. W5 unchanged.
+
+## Phase-zero W4 v_first: cid82/r1 T39 and cid84/r1 T55 original four units (structured finite)
+
+**Exact reception.** From the [W4 224-key / 295-alias checkpoint](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2f6fbdf34fa1a206acf4d4b0e9abb1b48895240a/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L140), admit two W4 singleton **U→F** keys. Native \(\mathtt{v\_first}\) phase/mode \(0/0\), frozen 085 packet as above, `records[81].rows[0]` and `records[83].rows[0]`. Each sole original word is `01234567`; original colex `[[3,1],[5,1],[8,2]]` physically means \(\delta(vu)+\delta(Rv)+2\delta(SR)\). On the actual physical tuple \((a,b,u,v,R,S,G,T)\), their common first seven masks are \((0,0,1,1,3,3,23)\); the two actual \(T\) masks are different. The respective tagged heads use fixed positions `[0,1,2,3]` and the normalized masks below. No other cid or row supplied with similar geometry is accepted.
+
+| Native key | Zero-based raw offset | Actual \(T\) | Normalized masks | Pre-admission family rank |
+|---|---:|---:|---|---:|
+| ord397 / cid82r1 | 396 | 39 | `[0,0,1,1,3,3,23,39]` | 10 |
+| ord401 / cid84r1 | 400 | 55 | `[0,0,1,1,3,3,23,55]` | 12 |
+
+Compact JSON+LF SHA-256 (typed / raw group / complete colex group):
+- 397: `0ae84aec96b90ec5cd0bf9665361199c1d464b8a2168c8ab1a0559b77f034591` / `ab3c2021b452e98abd5d84a464173a61c03ba50c26ea9c899b688ea78d9d6fc6` / `a6b915aee04cac08749e43d00b9708bdc235e349865680fe86d05225f9d0d717`.
+- 401: `fa83c3cf9f296356332ee2fda26c535cabd1371930b3bb987d776c7cb8b452f1` / `bba15132687d6b04406e470e5fe9dab9d0285fda872b5595377bc0e99c4dc99f` / `5a009ec820a3a92081fff315a06c5335cff20c69ecf430b1a96fb2b4eb525850`.
+
+**Different true gates, shared algorithm.** Fix a complete true exterior word. The first exterior point waits for one element of the real four-antichain \(\{u,v,R,S\}\) (mask 60), by width four and the fact that the head is an ideal. That also forces it above \(a\), since each of those four names waits for \(a\). This is a true early condition; no \(b\) minority is used. For a first exterior point missing \(v\), its full predecessor mask includes no exterior name and it belongs to the complete \(K_v\). If its full mask were smaller than 39 (resp. 55), it would lack the actual last head name and be legal after the first seven, preempting the prescribed actual eighth choice. The cutoff masks for the two families therefore use the correct separate threshold. Also impose true-edge cutoff monotonicity and the D9 coordinate caps, \((0,6,5,3,5,5,6,6)\) for T39, \((0,6,5,3,6,5,6,7)\) for T55. These restrictions give a necessary domain, not a claim that all hats are realized by a true poset. Encode the first exterior support by the zero coordinates (the all-zero hat includes the empty exterior).
+
+Use the same exact named-gap recurrence above: at each gap append any still-absent head with all true predecessors present and no expired deadline, advance the gap only when all due names have already appeared, and accrue the fixed original directed comparisons on placement of their right end. This counts each real same-hole order once. Independent recomputation gives:
+
+| Head | Waits \(v\), including zero | Misses \(v\) | All hats | All-zero \(J\) | Nonzero minimum, waits \(v\) / misses \(v\) |
+|---|---:|---:|---:|---:|---:|
+| T39 | 6,132 | 897 | 7,029 | 422 | 484 / 498 |
+| T55 | 7,546 | 243 | 7,789 | 299 | 323 / 350 |
+
+Same calculation and same price, but different input domains, not one merged signed check. As true nonempty calibrations, append a single point of complete predecessor mask 9 (its predecessors are \(a,v\)). In each case the new point lies above \(v\) so does not change \(K_v\), width is four and maximum incomparable degree is six. The T39 model has \((Z,N_{vu},N_{Rv},N_{SR})=(952,478,355,476)\) and \(J=1547\); T55 has \((826,423,340,350)\) and \(J=1085\). No claim that any of the genuine guards has been removed.
+
+**Current W4:** paper **51,730 / 52,234 (99.03511%)**, structured finite **282**, unclassified **222**, accepted union **52,012 / 52,234 (99.57499%)**. Remaining **293** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **219 / 289**. W5 unchanged.
