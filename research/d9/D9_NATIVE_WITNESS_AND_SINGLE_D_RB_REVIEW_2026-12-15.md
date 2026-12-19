@@ -795,3 +795,50 @@ replace only the last mask by \(16383\) for the accepting model. A minimum physi
 **Exact layered stream with constant active cardinality.** With this same head of four two-point chains, use the true longest exterior chain heights. If \(u\parallel v\) and \(h(u)\le h(v)\), take a longest exterior chain to \(v\); its \(j\)-th point has height \(j\). All points from height \(h(u)\) onward on this chain are incomparable with \(u\): at equal height comparability is impossible, except identity which would make \(u\le v\); at larger height neither order can occur by height and transitivity. Thus \(h(v)-h(u)+1\le9\), so the difference is at most eight. Every exterior point of height \(\le t-9\) is a common predecessor of every point from layer \(t\) onward. Keep the length of this common block of all-one bits, not its internal physical order. The bound eight itself is attained within width at most five: let all exterior points wait for \(Q\) and take one nine-point exterior chain and one point incomparable with all of it.
 
 Process a stream already sorted into the true layers, retaining a state for a surviving \(Q\) numbering and the actual orderings of its last eight layers. There are at most \(24(5!)^8\) states, each involving at most \(40\) active exterior labels (\(45\) while the new layer is processed). Form each state's least sorted current mask block from its real predecessors; discard blocks strictly greater than the common minimum, but retain **every physical ordering with that same block** until it can safely merge. Then drop the obsolete layer and merge identical states. Equal masks alone cannot merge different physical orders: later predecessors can distinguish the two actual labels of an equal-code pair. Any exterior point missing a given roof has an entire longest chain missing that roof, and the roof already spends six of its nine misses in \(Q\). Hence from \(H_4\) on, every exterior point waits for all of \(Q\). From that point onward identical active orderings can also merge across head numberings, carrying the union of their possible head labels as a 24-bit set. The result returns exactly the head numberings that extend to a least full word. This is a bound on active cardinality (apart from counter/identifier bit widths and input buffering), not a bound on how far the stream must be read, a way to sort arbitrary input in the same memory, or a claim about reconstructing a full physical word.
+
+## 氖猫 B：四或五个真极小元、首外点至少等待两根时的严格平衡对
+
+**原律纸笔定理（外援回卷 B，独立重述、非作者独审）。** 设有限偏序 \(P\) 的每点至多有九个真不可比点，真极小元集为 \(C\)，且 \(|C|=k\in\{4,5\}\)。假设诱导偏序 \(P\setminus C\) 的每个真极小点都真等 \(C\) 中至少两枚实名（即至少两枚极小元是其严格前驱）。则存在 \(x,y\in C\) 使原均匀线性扩张律下
+\[
+                 \frac13<\Pr_P(x\prec y)<\frac23 .
+\]
+不假设 \(P\) 的宽度恰为 \(k\)，也不预设原律有固定多数序。只论这一结构机制，不计目录。
+
+### 同一真外词中的逐根原权
+
+固定 \(P\setminus C\) 的任一完整线性扩张 \(E\)。根 \(x\) 的粗孔数 \(c_x\) 计它的第一个真后继之前所有可用孔，含首孔；若无后继，计至真实末孔。根以实际 \(c_x\) 非降序记为 \(x_0,\ldots,x_{k-1}\)，可任意打破孔数并列，令 \(c_r=c_{x_r}\)、\(A_r=c_r+r\)（\(r\) 从零起）。有外点时首外点真等至少两根，故 \(c_0=c_1=1\)；外词为空时每根也只有一个粗孔。根内已用 \(k-1\) 个不可比点；第一个外后继之前的每个外名都与此根真不可比，故 \(1\le c_r\le11-k\)。
+
+按这个顺序插根。较早插入的 \(r\) 根都在新根的截止之前，因此每次恰有 \(A_r\) 个真实细孔，包括同一粗孔内因已插根而分开的实名位置。倒序逐根删除唯一恢复各步所选孔。因此该外词的原补全数为 \(Z_E=\prod_r A_r\)，并且各步在可用细孔中均匀选一点得到的正是该组的原均匀律。
+
+若 \(a<b\)，根 \(x_a\) 刚插入时的实际秩在 \(1,\ldots,A_a\) 中均匀，其均值为 \((A_a+1)/2\)。之后插第 \(j\) 根时，恰有当前实际秩那么多个细孔在它之前；该秩的条件期望乘 \(1+1/A_j\)。到插第 \(b\) 根时，用此前的期望秩除以 \(A_b\)，得到
+\[
+ \Pr_E(x_b\prec x_a)=\frac12\prod_{j=a}^{b-1}\frac{A_j+1}{A_{j+1}} .
+\]
+令 \(u_0=1,\ u_r=\prod_{j=0}^{r-1}(A_j+1)/A_{j+1}\)；\(A_{j+1}\ge A_j+1\) 且 \(c_0=c_1=1\)，故 \(u_0=u_1=1\)，其后非增。以 \(C_*=11-k\) 记粗孔数上帽，望远镜乘积给
+\[
+ u_{k-1}=\frac{3}{A_{k-1}}\prod_{j=2}^{k-2}\Bigl(1+\frac1{A_j}\Bigr)
+ \ \ge\ \frac3{C_*+k-1}\prod_{j=2}^{k-2}\frac{C_*+j+1}{C_*+j}
+ =\frac3{C_*+2}.
+\]
+因此所有 \(u_r\in[\eta,1]\)，其中 \(k=4\) 取 \(\eta=1/3\)，\(k=5\) 取 \(3/8\)。
+
+### 固定参考的相邻逆向和
+
+取任一与外词无关的固定实名参考序，把相应的 \(u\) 值按此顺序记为 \(v_1,\dots,v_k\)。相邻逆向的概率是 \(g(v_{i+1}/v_i)\)，其中
+\[
+ g(t)=
+ \begin{cases}t/2,&t\le1,\\1-1/(2t),&t\ge1.\end{cases}
+\]
+至少两个 \(v_i\) 为 1，所以必有一次弱升（相等也算）。若至少两次弱升，每次至少给 \(1/2\)，其他相邻项各至少 \(\eta/2\)，总和至少 \(1+(k-3)\eta/2\)，即 \(7/6\) 或 \(11/8\)，均严格大于 \((k-1)/3\)。
+
+若恰一次弱升，它隔开的两个严格下降段都从 1 开始（可单点成段）。设两段末值为 \(v,w\)，则所有下降比值的乘积为 \(vw\)，弱升比值为 \(1/v\)。算术—几何均值不等式及 \(w\ge\eta\) 给总和下界
+\[
+                  1-\frac v2+\frac{k-2}{2}(v\eta)^{1/(k-2)} .
+\]
+它在 \([\eta,1]\) 凹，故只需两端。\(k=4\) 的端值是 \(7/6,\ 1/2+1/\sqrt3\)，均大于 1；\(k=5\) 是 \(13/16+3\sqrt[3]{9}/8,\ 1/2+3\sqrt[3]{3}/4\)，均大于 \(4/3\)（分别用 \(\sqrt[3]{9}>2\)、\(\sqrt[3]{3}>4/3\)）。所以对同一个固定参考，每条真实外词的相邻逆序概率和都严格大于 \((k-1)/3\)。按 \(Z_E\) 原重数合回完整原律，仍严格大于；并未按外词重选参考。
+
+### 从原律多数反推出一个严格平衡对
+
+若所有极小元对都没有概率落在开区间，便可把每一对按概率至少 \(2/3\) 的方向定向。若有有向三环，每条扩张至多命中其两边；三个真极小元能以任意指定次序放在真实扩张最前面，故存在只中一边的扩张，其原概率为正。于是三边命中数的期望严格小于 2，与每边至少 \(2/3\) 矛盾。无三环的竞赛序传递：两条连续定向强制相应的第三边方向。取其全序为**同一个**固定参考，每个相邻逆向在全原律至多 \(1/3\)，这与已经合回的严格和界矛盾。
+
+真实粗孔递推仅作独立校准：按固定参考枚举带实名顺序的孔数向量（上帽 \(11-k\)，至少两枚为 1），分别 241、1,526 个。\(3\) 倍相邻逆序概率和减 \(k-1\) 的最小值分别为 \(3/10,7/8\)。这些是孔数包络的对照，不是证明输入，不宣称每个向量都由真偏序实现，也不从此把结论推广到 \(k=3\) 或目录原键。
