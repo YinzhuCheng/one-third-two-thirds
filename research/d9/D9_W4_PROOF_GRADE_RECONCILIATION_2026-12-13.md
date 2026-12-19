@@ -3062,3 +3062,48 @@ The \(m=11\) count applies to each of its two distinct frozen keys with the same
 **Real calibrations.** The bare true \(m=9\) head has \((Z,N_{vu},N_{RS},N_{ba})=(126,63,63,36)\). For \(m=11\), append the genuine \(c\)-successor chain of full masks \((95,223,479,991,2015)\), with complete canonical \(K_c\) still the true seven-head ideal. In its fixed exterior order the same tuple is \((311,183,60,111)\), and the original price is 107. These width-three cores can be given four genuine mutually incomparable common maximal successors to calibrate actual width four, with the same fixed exterior counts when the new tail order is specified. No minority hypothesis is needed. These are F results, not whole-key paper proofs.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **198**, unclassified **331**; accepted proof union **51,903 / 52,234 (99.36631%)**. Exactly **three U→F keys / three singleton originals**. Remaining U aliases **435**: \(\mathtt{two\_chain}\) **44 / 50**, \(\mathtt{v\_first}\) **287 / 385** (keys / aliases). W5 unchanged.
+
+## W4 v_first cid125 r5+r7: one exact original-price U→F / two aliases
+
+Frozen 085 native \(\mathtt{v\_first}\) phase/mode \(0/0\), member SHA-256 \(\mathtt{31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1}\). Physical labels \((a,b,u,v,c,R,S,T)\), masks \((0,0,1,1,3,7,7,23)\). The complete alias group is ord586 / r5, \(\mathtt{records[124].rows[4]}\) zero-based, flat 585, word \(\mathtt{01235467}\), colex \(\mathtt{[[6,1],[7,2]]}\), original \(\delta(Rv)+2\delta(cR)\); and ord588 / r7, rows[6], flat 587, word \(\mathtt{01236457}\), colex \(\mathtt{[[8,1],[9,2]]}\), original \(\delta(Sv)+2\delta(cS)\). The common normalized head is \((0,0,1,1,7,3,7,39)\). Compact JSON plus LF typed / complete raw group / complete colex group SHA-256: `d6b882b5b1d033d975a0402340c7217ffab47fd4c4fac6b70d5f7b7bf5bda488` / `d25b1fba28df595d656059850d6112fa0b628dbd22d0711be1987eb1319811d1` / `4476114570e587ce54cd6007c959d588b26553ea461b2251060924a59cb3fcb5`.
+
+**Positive native W4 U.** Rank 88 in the \(\mathtt{v\_first}\) 287-key / 385-alias slice of the [independently replayed 331-key W4 prestate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/674e442af84f7c30032b2aa057565620276c13eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L82). Both originals stay in the same complete group. The old W4 ord586/588 receipts in \(\mathtt{two\_chain}\) cid156 are different native keys, not a receipt for either alias.
+
+**Whole original-price finite certificate.** In the actual eight-head lower ideal, \(\{v,c,R,S\}\) and \(\{v,R,S,T\}\) are four-antichains; every true exterior point must wait for one of \(\{v,R,S,T\}\). The complete physical head and D9 give caps at most \((8,6,6,3,5,5,5,6)\), nondecreasing along each true head predecessor edge. Only use that at least one of \(h_v,h_R,h_S,h_T\) is zero; there is no need to force \(a\) early in the relaxed envelope. In particular \(u<T\) is a real edge, so \(h_T=0\) forces \(h_u=0\). Fixed-\(E\) head-ideal/exterior-pointer counting puts each named head only after its genuine predecessors and before its actual cap; the exterior advances when every unplaced head has a higher cap. Alternatively, fix each genuine head linear extension and count weakly increasing legal head holes by prefix sums. The two engines agree on the exact integer price rows, retaining every true same-hole name order.
+
+| First zero in order \(v,R,S,T\) | Distinct vectors | Minimum r5 | Minimum r7 |
+|---|---:|---:|---:|
+| \(v\), including all zero | 5,117 | 633 | 633 |
+| \(R\) | 486 | 1,032 | 1,032 |
+| \(S\) | 405 | 1,368 | 1,341 |
+| \(T\) | 75 | 1,950 | 1,950 |
+| Whole physical envelope | **6,083** | **633** | **633** |
+
+The true chain of complete masks \((47,303,815,1839,3887,8063)\) above the physical head keeps the actual entrance, produces genuine width four and maximum incomparability degree nine, and in its complete exterior word gives \((Z,N(Rv),N(cR),N(Sv),N(cS))=(4767,1456,1761,546,3271)\). r5 attains 633; exchange the true D7 names throughout this example for a separate r7 witness, not an identification of actual successor sets in arbitrary words. A genuine T-only first label of mask 151 gives \(Z=640\) and price 1,950 for both. This is one physical finite check shared by two aliases, not a paper proof.
+
+**Current W4 after this one key:** paper **51,705**, structured finite **199**, unclassified **330**; accepted proof union **51,904 / 52,234 (99.36823%)**. Unclassified aliases **433**. W5 unchanged.
+
+## W4 two_chain cid204 r1: ord774, one exact original-price U→F
+
+Frozen 085 native \(\mathtt{two\_chain}\) phase/mode \(0/0\), member SHA-256 \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\), sole \(\mathtt{records[203].rows[0]}\), flat zero-based 773. Physical head \((a,b,u,v,c,R,S,T)\) has masks \((0,0,1,1,2,11,15,79)\). Original word \(\mathtt{01234567}\), colex \(\mathtt{[[3,1],[10,1]]}\), true original score \(\delta(vu)+\delta(SR)\). Compact JSON plus LF typed / complete raw group / complete colex group SHA-256: `6d9dac5fe4325b48af6a2cad1ab4bb25561c3107e0193f052f628ce4d1c72000` / `d22cfba7e4ed31d929c3a2b95a3b3109d8c087541785c29fed8aa1e3af3ad827` / `0bb04a5bb0b0618e6e68af07ef87a41423140bc27605f5d185a388f4541fc671`.
+
+**Positive native W4 U.** Rank 14 in the 44-key / 50-alias \(\mathtt{two\_chain}\) slice of the [verified 331-key prestate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/674e442af84f7c30032b2aa057565620276c13eb/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L82). The cid125 receipt immediately above only removes the other native family. Here no adjacent alias or different native ordinal is counted.
+
+**Whole original-price cap check, with a broader proof envelope.** The genuine native weak-upset \(P\setminus\uparrow a=\{b,c\}\) and opposite-fork condition give \(h_a=0,\ \min(h_b,h_u,h_v)=0\) for any genuine nonempty exterior word; all zero serves the empty word. The remaining per-name caps are bounded by \((0,6,5,6,3,5,7,7)\) with every true head edge respecting cap monotonicity. Actual \(T79\) waits for \(S\), not \(c,R\); in particular \(h_S\le h_T\). Enumerate this **entire** cap envelope, without needing to use preemption as a sign input. As above, the named head ideal and exterior-hole count retains every legal same-hole order and gives \(3N_E(vu)+3N_E(SR)-2Z_E\).
+
+For clarity, the first-support mask is exactly the set of zero caps for nonempty words. In the stricter native canonical gate, a first point missing \(c\) is in full \(K_c\); if it misses actual \(T\) and has full mask \(<79\), after the true first seven it could preempt \(T79\). The remaining masks in this case are 79 and 111. If it waits for \(T\), closure instead gives 207 and 239. We checked the broader domain including the low miss-\(c\) rows that preemption would remove:
+
+| Cap class | Count | Minimum original price |
+|---|---:|---:|
+| All zero (incl. empty exterior) | 1 | 216 |
+| Includes \(c\), nonzero cap vector | 1,987 | 301 |
+| Mask 79 | 105 | 770 |
+| Mask 111 | 21 | 380 |
+| Mask 207 | 15 | 385 |
+| Mask 239 | 3 | 255 |
+| Additional low miss-\(c\) rows in broad envelope | 9,944 | 375 |
+| Broad domain | **12,076** | **216** |
+
+The first six rows total 2,132 vectors, a preemption-filtered necessity check, not a second sign-kernel credit or a claim each vector is realized. Independent counting by complete true head words and weak-hole prefix sums gives the same values. Adding four common maximal points of true mask 255, pairwise incomparable, gives a genuine W4 degree-six instance; for each actual exterior word \((Z,N(vu),N(SR),N(ba))=(150,84,88,49)\), hence price 216. The equality calibration is not used to restrict the whole domain. The finite proof is F.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **200**, unclassified **329**; accepted proof union **51,905 / 52,234 (99.37014%)**. This ord774 receipt is **one U→F key / one singleton original**; remaining U aliases **432**: \(\mathtt{two\_chain}\) **43 / 49**, \(\mathtt{v\_first}\) **286 / 383** (keys / aliases). W5 unchanged.
