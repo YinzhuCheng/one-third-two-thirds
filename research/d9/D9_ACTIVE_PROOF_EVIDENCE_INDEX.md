@@ -92,7 +92,7 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 独立按固定头下理想、真同孔次序与原词权复算 **20／20** 行。定点 \((r,s)=(2,4)\)：早四下界 2620；晚 \(u\) 第 1、2 孔下界 1731、228；晚 \(b\) 第 1、2、3 孔下界 −44、86、50，只扣负项，故旧行保守下界 2576。原真尾 \((f,287,831,1855)\) 的 \(f=11,13,15\) 三个样本都在此行；实际共同早四分 3825，首 13 的晚 \(b\) 分 105、全词分 3930。整条真实外词的分数下界不能当作晚 \(b\) 子项的同判号替代。
 
-未修改 v2.2 用上述真实来源作反查：本试点 **1 条承重边、1 个核，保留 1、替代 0、阻断 0**；不报全库使用者已穷尽，不退 \((2,4)\) 行。包内 B.6 专用核验输出未用于 W5；数学复算是独立交叉检查。该试点快照的 ord284 为 **F**；只读核验本身未修改任何目录。
+未修改 v2.2 用上述真实来源作反查：本试点 **1 条承重边、1 个核，保留 1、替代 0、阻断 0**；不报全库使用者已穷尽，不退 \((2,4)\) 行。包内 B.6 专用核验输出未用于 W5；数学复算是独立交叉检查。该试点快照的 ord284 为 **F**；只读核验本身未修改任何目录。 时间口径：**“仍为 F／保留 1”仅是[验收前的只读快照](https://github.com/YinzhuCheng/one-third-two-thirds/blob/a0db17329729bea2e7aa987072a2416ea841e05f/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L91-L95)**；同一 W5 规范键随后凭整键原五价纸笔证明[正式升 P](https://github.com/YinzhuCheng/one-third-two-thirds/blob/23d87d43d1c15127d31ea0089457a417faaf346d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2296-L2304)，不表示共用核在全库退役。
 
 **后续正式验收｜W5 ord284 同原五价整体纸笔。** [固定证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1a4f24311673d7ac73c83e04eca2127eee97630/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L819-L870) · [正式 F→P 收据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/23d87d43d1c15127d31ea0089457a417faaf346d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2296-L2304)。共用早四、真裸首 11 的晚 \(u\)、真裸首 13 的晚 \(b\) 分别有独审纸笔付款，原 20／40／48 层签表不再支撑这一个规范键的现役路线；上面的只读试点保持其验收前的原始结果，不据此宣布整个共用核在别处无使用者。
 
