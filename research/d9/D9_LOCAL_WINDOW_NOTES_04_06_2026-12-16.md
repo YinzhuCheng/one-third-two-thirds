@@ -3955,3 +3955,52 @@ At fixed \(d,y\) its unit \(z\)-difference is at least \(4-5y+3y^2+(6+3y)z>0\). 
 **Where the four bad windows fail physically.** In a \(g=7\) window the seven bottom names after common release before the \(G\)-deadline must be \(u,v\) and five exterior names truly incomparable with \(G\). Any exterior name before common release also misses \(G\), since a true \(G\)-successor must wait for both \(a,b\). It is genuinely incomparable with \(G\) because the head is an ideal. Such an early exterior uses up a D9 miss, forcing \(g\le6\). Thus there is no such earlier exterior in a bad window. By \(r=0\), the first bottom name after release is a true \(R\)-successor and hence the actual first exterior. It waits for \(a,b,R\), misses \(u,v\), misses \(S,T\) by \(s,t\ge1\), and misses \(G\) by \(g=7\). Its complete true support is **D19**, and it has no exterior predecessor. It belongs to actual \(K_v\) and, keeping the true first seven, can preempt the actual eighth D35. That violates the stated canonical entrance. This proves strict positivity on every actual fixed bottom order and hence on the complete actual exterior word.
 
 **True noncanonical check.** Append absolute masks \((19,435,959,1983,4031)\). This is genuine width five and D9; the bottom order \((a,b,e_1,e_2,u,v,e_3,e_4,e_5)\) has fine window \((0,1,7,1)\), the six counts \((4,4,22,3,15,8)\), and local price \(-1\). Its whole unique exterior word has \((Z,N_{SR},N_{GT})=(5092,2290,1408)\) and price **910**. The actual complete \(K_v\) changes the canonical D35 entrance by the D19 preemption. This is a paper mechanism for the specified genuine entrance, not a W5 native receipt or any change to the W4 cid73 ledger.
+
+### R11 WIDTH-HALL: exact width and a sharp common lower endpoint for three heads
+
+For any true lower ideal \(H\) in a finite poset \(P=H\sqcup Q\), width is
+\[
+ \operatorname{width}(P)=
+ \max_{\substack{B\subseteq Q\\ B\text{ an actual antichain}}}
+ \left(|B|+\operatorname{width}\!\left(H\setminus\bigcup_{b\in B}(D_P(b)\cap H)\right)\right).
+\]
+The empty antichain is allowed. Because \(H\) is a lower ideal, only the displayed true head predecessors can be comparable to a member of \(B\). Conversely any antichain of the residual head can be added to \(B\). In particular a single-exterior-point width test is not enough: on the \(H\) below, adding either of two incomparable points of identical full mask 9 preserves width four, but adding both gives width five, degree seven. The remaining head includes the three-antichain \(\{u,R,S\}\); two true new points can join it.
+
+The lower-end score theorem concerns actual lower ideals, in physical order \(a,b,u,v,R,S,G,T\),
+\[
+ H=(0,0,1,1,3,3,7,23),\quad
+ H_{19}=(0,0,1,1,3,3,19,23),\quad
+ H'=(0,0,1,1,3,3,19,27).
+\]
+Interchanging \(u,v\) matches the true \(H_{19}\) and \(H'\) with the same \(S,T\). With D9 and **no width or native entrance assumption**, every full actual exterior word \(E\) has \(J_E=3N_E(S\prec T)-Z_E\ge131\) for \(H\), and \(\ge120\) for \(H_{19},H'\). These are sharp integer bounds, also attained by whole original laws with one exterior order; they do not give the upper endpoint \(2/3\).
+
+**Exact genuine two-slot formula and the small-difference bypass.** Delete \(S,T\) and fix a genuine bottom order with the selected exterior \(E\). Their true legal position ranges are \([L_S,R_S]\) and \([L_T,R_T]\), with \(x=L_T-L_S\ge1\) (in particular \(R\) is a true predecessor of \(T\) beyond the two common roots). Count same-hole orders separately. Ignore empty fibers. If \(R_S<L_T\), all restorations hit. If \(L_T\le R_S\le R_T\), let \(c=R_S-L_T+1,\ d=R_T-R_S\); summing the true slots gives
+\[
+ J(w)=\tfrac{c}{2}(4x+c+1)+2d(x+c)>0.
+\]
+This is the case \(h_S\le h_T\) after the disjoint case above. If \(R_T<R_S\), put \(c=R_T-L_T+1,\ y=R_S-R_T\). Then
+\[
+ (Z(w),N(w))=\left(c(x+c+y+1),\,\tfrac12 c(2x+c+1)\right),
+ \qquad J(w)=\tfrac{c}{2}(4x+c+1-2y).
+\]
+The \(y\) intervening bottom names comprise the \(h_S-h_T\) actual exterior points and at most two head labels (the free opposite-fork label and \(G\)). Thus \(h_S-h_T=1\) implies \(y\le3\) and every nonempty fiber is nonnegative. For the globally useful quantitative bound, take just the bottom words with **all six other head labels before the first actual exterior**. In this group \(x=x_0\) is the bare-head spacing, and the common early window has \(c\ge c_0\), its bare count. When the difference is one, \(y=1\) in these words and
+\[
+ J(w)\ge \tfrac{c_0}{2}(4x_0+c_0-1)\ge\tfrac23 J_{\rm bare}(w|_{H\setminus\{S,T\}})
+\]
+because \(4x_0+c_0+1\ge6\). When \(h_S\le h_T\), the early-fiber score is at least its bare score. Every bare bottom word occurs in this early collection, with the relative exterior order preserved, and all other fibers in these two cases are nonnegative. The bare scores are 461 for \(H\) and 426 for the other heads, so both bypasses lie strictly above 131/120; proving only positivity here would not establish the claimed sharp global bounds.
+
+**Remaining finite kernel.** When \(h_S-h_T\ge2\), \(h_S\le4\), the free opposite-fork label has cap three and \(G\) cap five. The whole ideal of \(T\), including \(T\), has hats at most \(h_T\le2\). Thus every head hat is at most five. For an actual \(E\), the effective cumulative head support after exterior point \(j\) is \(\{i:h_i<j\}\); after the last head deadline all subsequent exterior names add no choices. For replay enumerate exact integer hats satisfying these head relations and the individual degree caps, with \(h_S-h_T\ge2\). The raw D9 caps in physical order are \((8,6,5,3,5,4,5,6)\) for \(H\), and \((8,6,4,3,6,4,5,6)\) for \(H_{19}\); swap the middle fork labels for \(H'\). Use the actual head-ideal/exterior cursor recurrence and count the \(S<T\) hit when emitting \(T\) after \(S\). This computes exactly the original counts on the effective prefix, retaining distinct named same-hole orders. No width filter is used. Independent exact replay of the two nonisomorphic heads gives:
+
+| \((h_T,h_S)\) | \(H\): hats / minimum | \(H_{19}\) (also \(H'\)): hats / minimum |
+|---|---:|---:|
+| (0,2) | 24 / 315 | 24 / 292 |
+| (0,3) | 24 / 242 | 24 / 225 |
+| (0,4) | 24 / **131** | 24 / **120** |
+| (1,3) | 158 / 541 | 158 / 493 |
+| (1,4) | 158 / 431 | 158 / 394 |
+| (2,4) | 496 / 804 | 492 / 726 |
+| Total | **884** | **880** |
+
+The 2,639/2,608 boxes that also retain difference one are a larger check, not the remaining numerical dependency. The paper bypasses and this exact small remainder together prove the lower-end theorem.
+
+**True sharp models and the limit of two hats.** Append the true chain of absolute masks \((151,407,919,1951)\) to either \(H\) or \(H_{19}\) (on \(H'\), respectively \((155,411,923,1951)\)). These are actual W4 D9 posets and give \((Z,N_{ST})=(2701,944)\) and \((2622,914)\), of prices 131 and 120. Adding one more chain point of absolute mask 3999 increases only \(S\) to degree ten; the counts are \((3386,1064)\) and \((3298,1034)\), for scores **−194/−196**. This shows a genuine outside-D9 boundary for the fixed comparison, not that \((h_S,h_T)\) alone decides the sign. Indeed tails \((223,479,991,2015,4063)\) have the same hats \((h_S,h_T)=(5,0)\), also with only \(S\) at degree ten, but give **+96** on \(H\), **+91** on \(H_{19}\) or \(H'\). Their other simultaneous true releases are different. Everything here is a mechanism result, not an original-key grade.
