@@ -2158,3 +2158,91 @@ The width-four, degree-nine first-\(c\) chain tail \((159,415,959,1983,4031)\) g
 The genuine width-four, degree-eight tail \((175,191,207,223)\) gives whole-law \(N=13376,\ N(ba)=4432,\ J=37824\) for each alias, with hits \(6688,6944,5408\) and a true physical interchange of roof names and the affected exterior labels. This is strict minority.
 
 The chain \((15,383,895,1919,3967,8063)\) has genuine width five, degree nine and six \(C\) holes. Only the first exterior point of support 15 lies in \(K_c\); there it is a same-mask maximal alternative to the named \(C\), so the prescribed head can be chosen. That real exterior word gives \(N=3444,\ N(ba)=1142,\ J=13086\), with three hits \(1722,2757,570\). The example verifies the sixth-hole interpretation; the proof is not a table of such examples.
+
+## Ord514/515: the C13 two-alias original \(2:1:1\) paper proof
+
+The frozen 085 \(\mathtt{two\_chain}\) entrance is phase/mode \(0/0\), \(\mathtt{records[146].rows[10:12]}\), zero-based flats 513/514. The real eight-name lower ideal \((a,b,u,v,c,5,6,7)\) has complete strict masks \((0,0,1,1,2,7,7,13)\). Ord514/cid147 r11 has original literal \(\mathtt{01237465}\), natural physical colex \(\mathtt{[[10,1],[11,2],[13,1]]}\), and \((A,B,C)=(5,6,7)\). Ord515/cid147 r12 has original literal \(\mathtt{01237456}\), colex \(\mathtt{[[8,1],[11,2],[13,1]]}\), and \((A,B,C)=(6,5,7)\). Their exact original inverse score, read with the corresponding real names, is
+\[
+J=2\delta(AB)+\delta(Bc)+\delta(cC)=6[A\prec B]+3[B\prec c]+3[c\prec C]-4,\qquad
+\delta(xy)=3[x\prec y]-1.
+\]
+This is not the earlier ord510/511 bank. The two roofs \(A,B\) truly follow \(a,b,u\); \(C\) follows \(a,u,v\); \(c\) follows \(b\). From \(P\setminus\uparrow a=\{b,c\}\) (weak upset), each exterior point is strictly above \(a\).
+
+Fix one complete genuine exterior word \(E\). For \(x\) write \(h_x\) for the number of exterior labels preceding its first genuine exterior successor, or the full length of \(E\) if it has none. Thus hole zero is before the first exterior point. D9 gives \(h_A,h_B,h_C\le5,h_v\le4,h_c\le3\), along with \(h_b\le\min(h_A,h_B,h_c)\) and \(h_u\le\min(h_A,h_B,h_C)\). A first exterior \(F\) has all predecessors in the head. Give priority to \(F\) succeeding \(c\). Otherwise \(F\) belongs to the full original \(K_c=P\setminus U(c)\); any complete mask below 13 would be eligible after the original first seven names and give a lexicographically smaller complete \(K_c\) order. The remaining true first supports separate into bare 13/15 (miss \(A,B,C\)), nonbare 39/47/71/79/103/111 (wait for at least one of \(A,B\), miss \(C\)), and 141/143/175/207/239 (wait for \(C\)). These are necessary mask gates; an arbitrary tail with such a mask is not automatically a genuine canonical entrance. For \(E\) empty the fixed all-early head gives \((N,J)=(384,840)\).
+
+### First exterior succeeds the small \(c\)
+
+Now \(a,b,c\) are early. If \(C\) is early, so are \(u,v\), and the fixed moments for late orders \(\emptyset,A,B,AB,BA\) are respectively \(840,-79,362,120,-60\). Write \(\alpha=h_A,\beta=h_B\). Let \(P_{XY}=\sum_{j=1}^{h_Y}\min(h_X,j)\); it counts a specified true order \(X\prec Y\), including that order exactly once in a shared hole. Then
+\[
+J_{C\ {\rm early}}=840-79\alpha+362\beta+120P_{AB}-60P_{BA}
+ \ \ge\ 840-79\alpha+62\beta\ \ge445.
+\]
+Here \(P_{BA}\le5\beta\). This reserve is not used by the late-\(C\) groups.
+
+For late \(C\) with \(\beta=0\), \(B,u\) are early. Fix the real \(C\) position and, when late, the actual \(v\) position and the true same-hole order. For \((v,A)\) in states (early,early), (early,late), (late,early), (late,late), the fixed \((N,N(Bc),J)\) values per specified late order are \((132,51,417),(40,14,2),(24,9,75),(9,3,0)\). These follow by counting the true early-head permutations and their \(Bc\) hits, then appending the specified late order. Every applicable \(A\) position contributes its corresponding nonnegative score once.
+
+For late \(C\) and \(\beta\ge1\), freeze \(u,v,C\) at their genuine positions. Both roofs wait for \(b,u\) and have a common initial window of \(m\) fine slots. For a longer \(A\), write \(d\) for the number of \(A\)-only tail slots. Recovering \(A,B\) over these slots gives at least \(m[2(m+1)-d]\): the \(m(m+1)\) common words include half \(AB\), and each \(A\)-only choice paired with one \(B\) slot can cost at most one under \(6[AB]+3[Bc]-1\). This bound is exact when \(u\) is late. A longer \(B\) has no debt: each private-tail word already has \(AB\). The \(A\)-only tail can grow only from the actual \(v,C\) splits, so \(d\le5-\beta+2\le6\), independent of early versus late placement of \(u\).
+
+Only \(m=1,d=5,6\) can make a late-\(u\) deficit, of 1 or 2 per fixed early order. This forces \(u\) to the final common fine position in genuine hole \(\beta\); there is at most one such \(u\) position for fixed \(v,C\). If \(v\) is early, put \(u\) last before \(F\), keeping the early order of \(a,b,c,v\): now there are at least two shared positions and \(d\le5\), giving at least 2 against at most 1. If \(v\) is late, \(a\) is early, leaving only the three real early orders of \(a,b,c\). Thus the possible debts for \(d=5,6\) are at most 3 and 6. The genuine early word \(a,b,u,c\) opens at least three shared positions with the identical late positions of \(v,C\). It gives at least 9 when \(d=5\) and 6 when \(d=6\); the alternative early order \(b,a,u,c\) is also a distinct legal reserve at \(d=6\). Other early-\(u\) choices give \(m\ge2\) and no debt. This is a same-\(E\), same actual \(C\) calculation and leaves the independent early-\(C\) bound 445.
+
+### First exterior succeeds the roof \(C\) but misses \(c\)
+
+The fixed short-head signed moments for known true late suffix orders (with \(b\) early) are
+\[
+\begin{array}{c|rrrrrrrrrr}
+&\emptyset&c&A&B&AB&BA&cA&Ac&cB&Bc\\
+J&840&140&-79&362&120&-60&-21&-21&42&105\\
+&cAB&cBA&AcB&ABc&BcA&BAc\\
+J&20&-40&20&50&-10&-10
+\end{array}
+\]
+Here \(a,u,v,C\) are early. The moments may be checked by appending a current minimal head label and keeping the three actual inverse scores, then appending the fixed suffix. If \(b\) is late, all of \(A,B,c\) must be late after it, and the signed moment for each order with prefix \(b\) is \(1/5\) times the corresponding three-name row. The actual early part consists of the two orders of \(a,u,v,C\), rather than the ten with early \(b\).
+
+Let \(z=h_c\ge1\). All words with \(B\) early have \(b\) early and total
+\[
+840+140z-79\alpha-21(\alpha z+\min(\alpha,z))\ge445+14z.
+\]
+For a fixed true \(B\) hole \(i\), set \(p=\min(i,\alpha),q=(\alpha-i+1)_+,s=\min(i,z),t=(z-i+1)_+\). The early-\(b\) amount is \(362+120p-60q+42s+105t+T(p,q,s,t)\), where
+\[
+T(p,q,s,t)=20(ps+\min(p,s))+50pt-40sq-10(qt+\min(q,t)).
+\]
+These additions count both legal orders in a shared hole separately. Each actual late \(b_\ell\) for \(\ell\le\min(h_b,i)\) adds only \(\tfrac15T(p-\ell+1,q,s-\ell+1,t)\), with \(b\prec B\) if they share a hole. At \(i=1\) the combined amount decreases with \(\alpha\); taking \(\alpha=5\) gives at least \(32+93z\), already accounting for late \(b\). For \(i\ge2,q=0\) all terms are nonnegative. For \(i\ge2,q>0\), put \(p=i\); the combined terms containing \(t\) are nonnegative, and the residual bounds are \(362-156-96=110\) at \(i=2\) and \(542-54-144=344\) at \(i\ge3\). This leaves \(477+107z\ge584\) for **\(C\) alone** (both roofs missed, so the first actual \(B\)-slot exists). If \(F\) also waits for \(B\) only the \(B\)-early bank is needed, at least 459. If \(F\) also waits for \(A\) and misses \(B\), all the applicable fixed moments are positive and give at least 980. If all roofs are early the \(B\)-early bound applies (in fact \(840+140z\)). In particular 584 is not assigned to the entire \(C\) gate.
+
+A sharp genuine \(C\)-only model for the \(A=5,B=6\) alias is obtained by appending \((141,479,991,2015,4063)\), then adding five incomparable top labels of mask 8191. It has width five and degree nine; only 141 survives in \(K_c\) beyond the head, with the genuine head canonical prefix retained. For one fixed ordering of the five top labels the fibre has \(N=1516,N(ba)=452,J=584\); the full law has \(N=181920,N(ba)=54240,J=70080\), with strict \(b\)-minority. For the other alias, exchange the physical roofs and change the chain to \((141,447,959,1983,4031)\); do not use the same numeric score for both aliases on the unchanged model. The different genuine \(C+B\) tail \((175,447,959,1983,4031)\) is width four and degree nine with \(N=1035,N(ba)=324,J=459\) for \(A=6,B=5\) (ord515); it verifies that 584 must not be attached to this entire gate.
+
+### The nonbare roof gates that miss \(c,C\)
+
+In this group \(F\) waits for at least one of \(A,B\), so \(a,b,u\) are early. If \(A\) is early and \(B\) late, every word has \(J\ge2\). If both are early, swapping their two true early slots is a bijection of the fixed-\(E\) words with the other placements fixed (the roofs have identical head predecessors and no head successors). For any non-all-early remainder, \(c\) or \(C\) is late. One of \(Bc,cC\) then hits for both members of the pair, and the pair is nonnegative. The all-early \((384,840)\) is counted separately.
+
+All possible debts now have \(B\) early and \(A\) late. If \(C\) is early, then \(v\) is early. The late order \(A\) has \((N,J)=(91,-79)\), and \(cA,Ac\) each has \((21,-21)\). At fixed actual \(A\) hole the at most three true late \(c\) holes gain at most one actual split, so this worst debt is \(79+4\cdot21=163\). There are at most five \(A\) holes, and the all-early 840 leaves **25**. This bank is independent of all late \(C\) banks.
+
+For late \(C\) at an actual original hole \(j\), first take \(v\) early. The only negative suffixes \(ACc,CcA,CAc\) each give \((11,-11)\). The two-name \(AC,CA\) each give \((40,2)\); the three \(c\prec C\) suffixes give \((11,22)\) each. At most six real \(A\) positions (one split by \(C\)) and at most four real \(c\) positions after \(C\) with fixed \(A\) give at most 264 debt. The separate \(C\)-only matrix is \((132,417)\) at this same \(j\), leaving **153**.
+
+For both \(v,C\) late, freeze their true placements with \(v\prec C\) and retain their real same-hole order. The \(vC\) matrix is \((24,75)\); if \(A\) also is late but \(c\) early, \(vAC,vCA,AvC\) each give \((9,0)\); if \(A\) is early and \(c\) late, \(vcC,cvC\) each give \((6,30)\) and \(vCc\) gives \((6,12)\). When \(A,c\) are both late, each real late suffix contributes three words and score \(6\) for \(c\prec C\) or \(-3\) for \(C\prec c\). The fixed \(v,C\) split yields at most seven true \(A\) positions; after \(C_j\) there are at most \((h_c-j+1)_++1\) allowable \(c\) positions (only \(A\) can split there). For \(j\ge2\), the worst debt is at most 63, paid by the fixed \(vC\) 75. For \(j=1\) there is only one real \(v\)-late slot before \(C\), in its same hole. The debt is at most 84; use its 75 and the remaining 9 from the distinct early-\(v\), same-\(C_1\) surplus of 153. No other \(j\) or early \(C\) surplus is involved. Count the designated early \(A,B\) reserves first, not also by exchange: in the exchange strata those reserves include their full two-name early orbits. Hence \(J_E\ge25\).
+
+True incomparable exterior masks \((39,71)\) give width four and degree eight; ord514 on the fixed \(E=(71,39)\), and ord515 on the genuinely exchanged \(E=(39,71)\), each has \(N=1650,J=3075,N(ba)=540\). The complete law has \(N=3300,J=8880,N(ba)=1080\) for either original. The full canonical entrance is retained by simultaneous interchange of the two roofs and the two actual exterior names, not by assuming an isolated literal mask can be forced into the prefix.
+
+### Bare 13 and 15: entire true word, including the late-\(b\) group
+
+Both bare supports force \(a,u,v\) early and miss \(c,A,B,C\); 15 also forces \(b\) early. In both, \(h_c\ge1\). The roofs \(A,B\) have the same real release from the last of \(a,b,u\); the genuine positions available to each are initial segments after their common release. Fix the other actual placements in the bottom word. If \(B\) has a private tail, its private words have \(AB\) and score at least 2. On the common segment, the ways of restoring \(A,B\) are the true ordered choices of actual slots, counting each same-slot order once. The following account is entirely in the given \(E\).
+
+**Early \(b\).** First take early \(C\). This forces \(u,v\) early too, so the exact early-\(b\) matrices from the \(C\)-first proof apply to these actual early-head layouts with the full \(h_A,h_B,h_c\). In particular the \(B\)-early amount is at least \(445+14z\), \(z=h_c\). For \(B\) late use only its explicit early-\(b\) formula above (the term with late \(b\) is not moved into this account). At \(i=1\), the lower endpoint \(\alpha=5\) gives \(64+95z\). For \(i\ge2,q=0\) every term is nonnegative. For \(i\ge2,q>0\) the \(t\)-terms are nonnegative because \(\min(q,t)\le t\), and the remaining score is at least \(362+120i-60q+s(42+20i-40q)\): for \(i=2\) it is at least \(362-156>0\), and for \(i\ge3\) at least \(542-54>0\). Thus keep \(445+14z\) for the whole early-\(C\) bank.
+
+For late \(C\), the only possibly negative situation has \(C\prec c\) and the actual \(c\) position in the common window. Indeed when \(c\prec C\) or the whole common \(B\)-window precedes \(c\), one of \(cC,Bc\) is always true, and a common window of length \(m\ge2\) in the early-\(b\) group has the lower bound \(m[2(m+1)-d]\ge0\) for \(d\le6\). When \(c\) is inside the common window, \(\beta\) is the short cutoff, \(s=[v\text{ follows the shared release}]\), and \(k\) is the true late \(c\) hole. Fix late \(C\prec c\). Both genuine splits contribute to the common length \(m=\beta+3+s\); the number of actual \(B\) slots before \(c\) is \(r=k+s+2\). If \(A\) is longer the real extra length satisfies \(d\le5-\beta\), and if \(B\) is longer discard its positive private part and take \(d=0\). The simultaneous-slot count is \(m(m+1)+dm\), with \(AB\) hits \(m(m+1)/2\) and \(Bc\) hits \((m+1)r+dr\). Consequently the signed total is
+\[
+(m+1)(3r-m)+d(3r-4m).
+\]
+It is nonnegative except possibly for \(s=0,k=1\), where each real group owes at most 9. In that case there is exactly one late \(C\)-position before \(c\), and at most five early \(a,b,u,v\) orders with \(v\) before release (the other three put \(v\) last). Taking the integer lower bounds thus leaves \(445+14z-45\ge414\) for early \(b\). The algebra here uses true slots after the two splits, not a choice of arbitrary placements of \(C,c\).
+
+**Late \(b\), hence bare 13.** Fix the actual \(c\) hole \(k\le3\) and the order of the three truly early \(a,u,v\) (two orders). Let \(b\) have genuine hole \(i\le k\), and only the actual order \(b\prec c\) if those holes coincide. For the case when \(c\) is in the shared window and the short original cutoff is \(\gamma\), the true common length before the split by \(C\) is \(m=\gamma-i+2\), and \(r=k-i+1\) of those slots are before \(c\). For \(C\prec b\) there are at most \(i+1\) actual positions, and the common window does not change. For \(b\prec C\prec c\) there are at most \(r\) positions, and the split changes \((m,r)\) to \((m+1,r+1)\); when \(c\prec C\), the at-least-two shared positions give no debt. The two potentially negative scores at a specified true \(C\) position are
+\[
+V=(m+1)(3r-m)+d(3r-4m),\qquad
+U=(m+2)(3r+2-m)+d(3r-4m-1)
+\]
+respectively. These are the same actual roof-count formulas, with \(cC\) false. If \(B\) has the extra tail, its extra terms are positive and the common calculation uses \(d=0\). Otherwise, at a negative coefficient of \(d\), use \(D=7-i\) and \(d\le D-m\). Substitution in \(V,U\) gives the lower-bound quadratics \(3m^2-(1+4D)m+3r(D+1)\) and \(3m^2+(1-4D)m+3r(D+2)+4-D\). The resulting individual debts (bounded from the convex integer minimum) for \((i,r)=(1,1),(1,2),(1,3),(2,1),(2,2),(3,1)\) are respectively
+\[
+(31,22),(10,0),(0,0),(18,10),(0,0),(9,0).
+\]
+Multiply the first column by at most \(i+1\) true \(C\)-positions and the second by at most \(r\). For \(k=1,2,3\), summing the relevant \(i\) gives at most \(84,84,36\) respectively per early order. If instead \(c\) is beyond the short cutoff, the common short roof lies before it. The shared score can owe at most 2 (only \(m=1,d\le6\)); with at most eight genuine \(C\)-positions and at most two actual \(b\) holes before that short cutoff, the coarse bound for that \(k\) is 32, no larger than the corresponding 84/84/36. Thus all late-\(b\) debt together is at most \(2(84+84+36)=408\). The early-\(b\) reserve already paid its own debts, and is spent once on this whole fixed-\(E\) late-\(b\) amount; the remaining score is at least **6**. The calculation does not suppose a single late-\(b\) group is itself nonnegative, nor borrow from another \(E\). In bare 15 no late \(b\) occurs.
+
+The mutually exclusive true gates, and the empty word, exhaust both original aliases. Hence \(J_E\ge0\) for every complete actual \(E\), with each true order in a shared hole counted exactly once. The integer sum over \(E\) preserves the original law. The three fixed genuine inverse probabilities cannot all be strictly below \(1/3\), since their positive weighted price would then have strictly negative total. No strict \(b\)-minority premise or exact-width restriction was added. This is the original-price proof; the two width-specific grade receipts remain separate.
