@@ -4469,3 +4469,84 @@ For \(M\), the unweighted pairs at \(b=0,\ldots,4\) are \((-36,-15),(-50,-14),(-
 For \(W_0\), the unweighted \((U(3),U(2))\) at \(b=0,\ldots,4\) are \((-374,-141),(-530,-156),(-691,-161),(-847,-156),(-988,-141)\). For \(W_+\) they are \((-125,-56),(-174,-49),(-200,-26),(-187,13),(-119,68)\) (always negative unweighted); the weighted \(k\le b\) pairs at \(b=1,\ldots,4\) are \((-200,-26),(-187,13),(-119,68),(20,139)\). In the band \(b<k\le c\) the affine endpoint values for \(W_+\), at \(c=b+1\) and 5 for \(b=0,\ldots,3\), are \((-237,-461),(-272,-419),(-252,-304),(-161,-148)\). In particular the third endpoint is **\(-304\)**. For \(b=4\) only \(c=4,5\) occur. Combining \(W_0\) and all positive \(G\)-increments gives bounds \(-374,-530,-691\) for \(b=0,1,2\), \(-847/-1108\) for \(b=3,\ c\le4/c=5\), and \(-908/-476\) for \(b=4,\ c=4/5\). The exceptional \((4,5,5)\) is obtained by deleting the all-positive \((5,5,5)\) from \(T(5,5,5)\): \(W_0=-1114\), the four \(k=1,\ldots,4\) credits are 230 each, and \(k=5\) adds 182, giving at most \(-12\).
 
 The original two geometrically valid countercontrols for a stronger uniform-moment assertion have physical suffixes \((11,267,779,1835,3903)\) and \((11,267,779,1835,3887)\), each true W4 D9 with original full moments \((Z,N_{ab},N_{uv},N_{RS})=(27158,17778,7774,15440)/(27926,18301,7978,15440)\). Their actual \(F_2=-5984/-5498\) is negative; they are not counterexamples to \(F_2\). Combine the strictly negative base with the nonpositive true additions on each \(E\), then sum raw counts over \(E\). This removes separate signs for the 55 sorted necessary triples only for this same \(F_2\); no old workload count, no \(F_4\) retirement or whole-theorem upgrade, no native W4/W5 change.
+
+#### R22: the sharp coefficient window for the two signed prices (same R21 eight-head scope)
+
+Retain the true lower ideal \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,7,19)\), all exterior points truly above \(a,b\), whole-poset D9, and at most five actual points missing \(R\). No width restriction is used. In particular \(u<G\) and \(R<T\) are true, **not** \(u<T\). For raw original counts at a complete true exterior order \(E\), put \(J_+=3N_{ab}-2Z,\ K_-=Z-3N_{uv}\). The sharp set of coefficients for which \(F_\lambda=\lambda J_++K_-\le0\) holds on every true \(E\), hence on the full law, is
+\[
+ \boxed{\ [363/53,\ 711/61]\ } .
+\]
+It is strictly negative for each real \(E\) in the interior. This is the coefficient family of the R21 price (whose \(\lambda\) was fixed at 10), not an extension of the R20 \(F_4\) sign or a native catalogue claim.
+
+**Exact named-hole reduction.** Fix a real bottom ordering of \(R,S,T,G\) with \(E\), leaving \(u,v\) to restore; \(a,b\) are truly early. Let \(U,V\ge1\) count admissible prefix fine slots for \(u,v\), respectively, including the initial one. On this bottom the R21 formulas give
+\[
+ F_\lambda(U,V)=
+ \begin{cases}
+ 3U^2-(\lambda+4)UV+(\lambda-2)V+2\lambda-1,&U\le V,\\
+ ((2V+1)-\lambda(V-1))U-3V^2-3V+2\lambda-1,&U\ge V .
+ \end{cases}
+\]
+They agree at equality. Increasing \(V\) by one gives \(-\lambda(U-1)-4U-2\) if \(V\ge U\), and \(-(\lambda-2)U-6(V+1)\) if \(V<U\). Thus both endpoint prices strictly decrease with any real extra \(v\)-slot. Restricting \(v\) to exterior gap0 leaves \(U\) and the same actual named bottom unchanged. If \(h_v>0\) there is at least the true extra slot after the first exterior point, so equality cannot occur on that word. The positive slope of the \(u\)-terms after summing the modified groups is **not** inferred from a cubic count of layouts; the relevant sign is established only by the finite endpoint certificates below. For example with \(c_0=1\) the coefficient of \(U\) in a positive \(G\) gap is \(5-\lambda\), not strictly negative at \(\lambda=5\).
+
+In the \(h_v=0\) reduction write \(r,s,g,t\) for the actual cutoffs of \(R,S,G,T\); \(0\le r\le t\le5,\ 0\le s\le4,\ 0\le g\le5,\ 0\le h_u\le\min(4,g)\), these being necessary true degree/edge bounds. For each of the **named** orders \(RTS,RST,SRT\), the weakly increasing legal bare holes \(j_1,j_2,j_3\) have respective effective caps
+\[
+ (\min(r,s),\min(t,s),s),\quad
+ (\min(r,s),\min(t,s),t),\quad
+ (\min(r,s),r,t).
+\]
+These are suffix minima for that named order. Let \(c_i\) be the number of its positions in hole \(i\). If \(G\) is in hole0, insert it after \(k=0,\ldots,c_0\) of the true ordered marks there. The exact sum of \(F_\lambda(k+1,c_0+2)\) gives, indexed by \(c_0=0,1,2,3\),
+\[
+ (2\lambda-10,\ \lambda-35,\ -6\lambda-81,\ -22\lambda-154).
+\]
+If \(G\) is in true positive bare hole \(j\le g\), then \(V=c_0+1\). For each actual position \(k=0,\ldots,c_j\) within the same hole, take
+\[
+ U=
+ \begin{cases}
+ 1+j+\sum_{i<j}c_i+k,&j\le h_u,\\
+ 1+h_u+\sum_{i\le h_u}c_i,&j>h_u .
+ \end{cases}
+\]
+Now \(U\ge V\). Use its exact formula above, retaining each same-hole actual order. Tail names after the maximal cutoff are a forced continuation of the fixed exterior word; the count does not identify different actual orders.
+
+**The structured finite load at the endpoints.** For one sorted effective triple \((a',b',c')\), sum the displayed integer-scaled formulas over its weakly increasing holes \(j_i\) and all \(G\) holes/real same-hole positions. The 55 possible triples are \(0\le a'\le b'\le c'\le5,\ a'\le4\). This specifies the exact sign kernel without using the original response script. At the upper endpoint \(711/61\), the \(770=55(1+2+3+4+4)\) adjacent increments of \(h_u\), for \(g=1,\ldots,5\), are strictly negative (largest \(-1584/61\)); it is enough there to take \(h_u=0\). Then the \(330=55\cdot6\) rows with \(g=0,\ldots,5\) have only the following positive signed **single-order** rows (values scaled by 61):
+ 
+| Upper positive \((a',b',c',g)\) | \(61F\) in that order |
+|---|---:|
+| \((4,5,5,5)\) | 40173 |
+| \((4,5,5,4)\) | 22001 |
+| \((3,5,5,5)\) | 9465 |
+| \((4,4,5,5)\) | 4496 |
+| \((4,5,5,3)\) | 295 |
+
+At the lower endpoint \(363/53\), use all \(1100=55(1+2+3+4+5+5)\) rows with \(g=0,\ldots,5,\ 0\le h_u\le\min(4,g)\); do not reuse the upper reduction. Its only positive single-order rows (scaled by 53) are:
+
+| Lower positive \((a',b',c',g,h_u)\) | \(53F\) in that order |
+|---|---:|
+| \((4,5,5,5,4)\) | 32805 |
+| \((4,5,5,5,3)\) | 18570 |
+| \((4,5,5,4,4)\) | 7333 |
+| \((3,5,5,5,4)\) | 4299 |
+| \((4,4,5,5,4)\) | 3480 |
+
+All other rows are strictly negative in the respective sign checks. To put the actual \(RTS,RST,SRT\) weights back: \(RTS\) has \(c'=s\le4\), hence never supplies a positive row. \((4,4,5)\) in the other orders requires \(s=4,t=5\) and \(r=4\) or 5, while \((3,5,5)\) and \((4,5,5)\) arise only in \(SRT\) at \(r=t=5,\ s=3,4\), respectively. Therefore exactly the listed five **necessary cap preimages** (not five asserted true posets) survive in each endpoint proof. For coordinates \((h_u,r,s,g,t)\), the exact three-order totals are:
+ 
+| Endpoint | Necessary cap preimage | Scaled three-order total |
+|---|---|---:|
+| upper | \((0,5,4,5,5)\) | 0 |
+| upper | \((0,5,4,4,5)\) | \(-18010\) |
+| upper | \((0,5,4,3,5)\) | \(-61341\) |
+| upper | \((0,5,3,5,5)\) | \(-151227\) |
+| upper | \((0,4,4,5,5)\) | \(-35677\) |
+| lower | \((4,5,4,5,5)\) | 0 |
+| lower | \((3,5,4,5,5)\) | \(-31335\) |
+| lower | \((4,5,4,4,5)\) | \(-36030\) |
+| lower | \((4,5,3,5,5)\) | \(-132911\) |
+| lower | \((4,4,4,5,5)\) | \(-29325\) |
+
+All counts and endpoint signs were independently replayed. The two equality hats are distinct and have \(h_v=0\) and \(h_a=h_b=0\), so the same \(E\) cannot have both endpoint values zero. Affine interpolation in \(\lambda\) gives strict negativity at every interior \(\lambda\) without a false monotonicity claim. These finite steps remain load-bearing, and the step rows, single-order rows, and ten three-order sums are **not** a count of historical checks retired.
+
+**True sharpness, and when the full law can attain equality.** In the head's original physical masks, the true outer chains \((11,267,779,1803,3887)\) and \((15,271,783,1807,3887)\) both have width4 and maximum incomparable degree9. Their full \((Z,N_{ab},N_{uv})\) are respectively \((33855,22305,9470)\) and \((17745,12135,9470)\), giving \((J_+,K_-)=(-795,5445)/(915,-10665)\). Thus they take the lower and upper endpoints, respectively, and exclude any extension of the interval outward. Their full hat vectors in head order are \((0,0,4,0,5,4,5,5)\) and \((0,0,0,0,5,4,5,5)\).
+
+For an actual full \(P\), endpoint equality holds exactly when *every* real \(E\) has that endpoint's hat. Equivalently the true exterior leak sets of \(R,G,T\) coincide in a set \(L\) of five points, the \(S\)-leak set is \(A_4\subset L\) of size four, all \(A_4\) lie below the sole \(z\in L\setminus A_4\), and every \(L\)-name lies below every remaining exterior name. All exterior names wait for \(v\); at the lower endpoint precisely \(A_4\) leak \(u\), at the upper all exterior names wait for \(u\). Indeed the incomparable-degree caps saturate at each nonzero equality hat, so the first four/five actual exterior names give these true leak sets on every real word. A relation valid in every actual linear extension is a true order relation. Zero hats on every word also force the stated comparisons, since an exterior name missing \(u\) or \(v\) could be placed in an initial segment of misses. Conversely this geometry forces those hats on all \(E\). For individual \(E\) equality the full-law geometry must not be inferred.
+
+Source: R22 coefficient-window return, corrected same-bottom algebra and independently checked finite endpoint reductions. This is a sharp coefficient interval for this fixed raw two-price form; it is not a sharp claimed bound for the full balance conjecture. Earlier \(F_4\), its remaining checks, and both native W4/W5 ledgers stay unchanged.
