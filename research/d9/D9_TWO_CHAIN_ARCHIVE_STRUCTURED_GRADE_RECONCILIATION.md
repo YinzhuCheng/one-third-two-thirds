@@ -3939,7 +3939,7 @@ For the early ideal of the eight head names, retain exactly those masks that con
 
 ### R23-B Q3: a connected true model where even all cross-arm pairs miss the 21/50 band
 
-Keep the [R21/R22-B mixed-arm geometry and four old head comparisons](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f471ff79deae23d7fa6cbf08b80d612b7432d220/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3689-L3747), but do not require both arms to be chains. In the following true 22-point model the first five physical labels are \((a,b,u,v,c)\), \(A=\{5,6,7,8,9\}\), \(B=\{10,11,12,13\}\), and the remainder is \(C\). The full physical strict predecessor masks in zero-based label order are
+Keep the [R21/R22-B mixed-arm geometry and four old head comparisons](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2c40f19e9b560b8efd0bd5ed3d9abf55f56663d2/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3689-L3747), but do not require both arms to be chains. In the following true 22-point model the first five physical labels are \((a,b,u,v,c)\), \(A=\{5,6,7,8,9\}\), \(B=\{10,11,12,13\}\), and the remainder is \(C\). The full physical strict predecessor masks in zero-based label order are
 \[
  (0,0,1,1,2,13,45,109,237,495,23,23,3095,3095,15391,31775,64543,130559,1023,263167,262143,802815).
 \]
