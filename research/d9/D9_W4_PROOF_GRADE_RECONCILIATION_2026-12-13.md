@@ -5049,3 +5049,13 @@ Fix the actual complete exterior order. The native private chain \(\{b<c\}\) and
 For the true bare head \((Z,N_{ub},N_{Rv},N_{cR},N_{Sc},N_{ba})=(144,48,53,81,57,48)\), giving 1506 at exact equality \(\Pr(b<a)=1/3\), **not** under a strict minority. The actual chain `(11,175,431,943,1983,4031)` gives W4 D9 and \((1704,600,331,579,573,488)\), hence 72. Accept one exact W4 key at **F**, not r5 or W5.
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **353**, unclassified **144**, accepted union **52,090 / 52,234 (99.72432%)**. Remaining **189** aliases, \(\mathtt{two\_chain}\) **1 / 1**, \(\mathtt{v\_first}\) **143 / 188**. W5 unchanged.
+
+### W4 phase-0 two-chain cid21/r5 (ord94): separate original four-unit price U→F
+
+Last positive W4 U key in the two_chain family, with one exact original reference. Native 085 `length_two_certificates.json` SHA-256 `7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83`, phase/mode **0/0**, `records[20].rows[4]`, flat 93. Physical head \(a,b,u,v,c,R,S\) `(0,0,1,1,2,5,7)`; normalized `(0,0,1,1,2,7,5)`. Sole word `0123465` and physical colex `[[3,1],[6,1],[11,1],[12,1]]` give \(\delta(v,u)+\delta(c,v)+\delta(S,c)+\delta(R,S)\). Complete typed/raw/colex compact JSON+LF SHA-256: `040219a9118be5c8491a079340dd0a8120c1f7aeaa3dae0990a95b9e371fc76b`, `9848d4c592bc0389ccad90f64903a535450bd4bfcb942a547d84dfc871d37006`, `d7ea8cc587477589489bb40f9b16027ac4ff256557e89288e27a99a91d5e4e2c`.
+
+The physical native fork, true caps and width-four antichain screen are exactly those in the preceding r4 section. For every actual complete exterior order these are **560** early-\(c\) and **1,771** late-\(c\) necessary profiles, but here the true head-ideal/exterior-cursor recurrence evaluates the four specified physical hits via \(3W-4Z\). Its independently checked minima are **1** and **25**, not r4's minima. The D7 preemption condition remains implied by width on the missed-\(c\) branch; same true input envelope is not same original sign kernel.
+
+The true chain `(31,223,479,991,2015)` gives W4 D9 and \((Z,N_{vu},N_{cv},N_{Sc},N_{RS},N_{ba})=(509,183,226,127,143,186)\), yielding the early minimum 1. It does not obey a strict \(b\)-minority guard. The true chain `(13,159,479,991,2015)` gives W4 D9 and \((1043,417,299,316,367,326)\), yielding the late minimum 25. Accept exactly this W4 key at **F**.
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **354**, unclassified **143**, accepted union **52,091 / 52,234 (99.72623%)**. Remaining **188** aliases, \(\mathtt{two\_chain}\) **0 / 0** and \(\mathtt{v\_first}\) **143 / 188**. This exhausts the W4 native U list only for two_chain, with the accepted finite proofs still finite. W5 unchanged.
