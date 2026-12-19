@@ -4663,3 +4663,17 @@ Fix each complete actual exterior word. Use native \(h_a=0\), true-edge monotoni
 This proves only the frozen lower endpoint \(P_E(S<T)>1/3\) and its whole-law counterpart. The genuine bare head (or one all-cover point of mask 255) has \((Z,N_{ST})=(409,290)\), which exceeds \(2/3\); no fixed-pair balance or opposite score is certified. Accept **F** for this one W4 key only.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **323**, unclassified **178**, accepted union **52,056 / 52,234 (99.65923%)**. Remaining **238** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **175 / 234**. W5 unchanged.
+
+### W4 phase-0 v-first cid504/r2 (ord1609): distinct exact ten-unit original U→F
+
+One positive W4 U key and a sole frozen original alias, v_first rank 54 in the incoming 175-key / 234-alias family. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[503].rows[1]`, flat 1608. True head `(0,0,1,1,7,7,7,23,183)`; normalized head `(0,0,1,1,7,7,7,23,215)`. Original `012346578`, physical colex `[[1,2],[4,1],[8,2],[9,3],[11,2]]\), hence in zero-based physical labels
+\[
+J=2\delta(2,1)+\delta(4,3)+2\delta(6,4)+3\delta(5,6)+2\delta(7,5).
+\]
+Compact JSON+LF typed/raw/colex SHA-256: `d517beca253d3ceb26d0793c6a49fbafce0506b646dc6c5044f2bc340fcb52f8`, `6ad9114c4362d3c5249c6e30e9f14293c753a1dfc3c742ed7bf81798ffad7a69`, `00a7ab7d5f74eb74ac9bf168a661dbc99bbcdb60f14270d52bc0a25ef4b612f6`. This is **not** r1's reference or four-unit price. Due to the original word permutation the normalized terminal code is 215; the actual \(K_v\) threshold remains physical **183**.
+
+**Original certificate.** For each true complete exterior word use the same physical D9 caps \((0,6,7,2,6,5,4,6,7)\), true head-edge monotonicity and native private fork of r1. The two true four-antichains have masks 120 and 232 and must be met by the first exterior's complete support. If the first point misses \(v\), a complete support below true 183 can preempt the actual canonical ninth head; equality is allowed in the necessary envelope. Count named restores by true ideal/exterior cursor, giving each actual word its original weighted hits \(W\) and score \(3W-10Z\). The independent exact native-envelope replay gives **11,584** vectors: \(11,454\) early-\(v\) including zero, minimum **969**, and \(130\) late-\(v\), minimum **1,149**. The separate broader **26,098**-vector sign domain omits the two first-support screens but retains \(h_a=0,\ \min(h_b,h_u,h_v)=0\), actual edges and caps. There the two minima are likewise 969 and 1,149; it is not the original native domain.
+
+The head with one actual common top of mask 511 gives \((Z,N_{21},N_{43},N_{64},N_{56},N_{75})=(345,120,198,92,207,115)\), so the true original score is **969**. No strict minority condition is assumed in the proof. This is one W4 **F** receipt, with no r1 duplicate and no W5 source or grade change.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **324**, unclassified **177**, accepted union **52,057 / 52,234 (99.66114%)**. Remaining **237** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **174 / 233**. W5 unchanged.
