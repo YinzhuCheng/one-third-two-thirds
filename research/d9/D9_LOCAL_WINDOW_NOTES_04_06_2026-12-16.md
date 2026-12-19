@@ -4423,3 +4423,49 @@ The only possible negative price is −2, when \(u<b<S<R\). As \(v<R\), its four
 Only the last two negative words can have the same double-hit image. When both occur, additionally use \(ubvRS\), with the \(v\) place from \(ubvSR\), \(R,S\) in the places of their common double-hit image, and \(u,b\) in their two original places. This true \(+1\) has solely \(R<S\), so it is not one of the \(b\)-only payments. Thus each single-debt triple has total \(3\), and each collided six-word group has total \(3\); no group reuses a position choice in another fixed fibre, and all other words score at least \(1\). Hence \(J_E\ge Z_E/2\).
 
 True W4 Δ5 \(H'+(7,7)\) has two distinct incomparable exterior points with \(D(F_i)=\{a,b,u\}\). Fix their order, \(a\) first, \(F_1\) fourth and \(F_2\) last. The six-word fibre then has \((Z,N_{bu},N_{RS})=(6,3,2)\), exactly \(J=3\). For the entire same \(E\) the original counts are \((156,96,66)\), \(J=174\); including the other real outer order gives \((312,192,132)\), \(J=348\). The \(1/2\) equality is **local**, not a claimed sharp constant for the full law. Author exact `01a28eae-bbbd-7436-aa13-2459471ec955`; independently signed, no native source or grade claim.
+
+#### R21: a paper sign for the original \(F_2\) (replaces only the R20 55-triple sign kernel)
+
+The head, whole-poset D9 and true fixed exterior order \(E\) are those of R19–R20 above: \(H=(0,0,1,1,3,3,7,19)=(a,b,u,v,R,S,G,T)\), all exterior names above \(a,b\), and up to five actual \(R\)-leaks. The true edges used here include \(R<T\) and \(u<G\), **not** \(u<T\). The same raw price \(F_2=10(3N_{ab}-2Z)+(Z-3N_{uv})\) is used throughout. This normalization follows the independently checked R21 F2-moments return (§2.1–2.2), with corrected unequal-cap fibers and a closed binomial endpoint argument instead of the purported uniform moment sign.
+
+For each actual \(R,S,G,T\) placement within \(E\), let \(U,V\) count the \(u,v\) true slots, including the initial slot; \(u\)'s end is the earlier of its genuine exterior deadline and \(G\). The R20 named-hole identity gives
+\[
+ F_2=\begin{cases}
+ 3U^2-14UV+8V+19,&U\le V,\\
+ -8UV-3V^2+11U-3V+19,&U\ge V.
+ \end{cases}
+\]
+The branches agree at ties, and both strictly decrease in \(V\) for fixed \(U\ge1\), so it suffices to allow \(v\) only in the initial exterior gap. This is a same-\(E\) comparison on the same genuine layouts of \(R,S,G,T\), not a change of poset or full-law normalization.
+
+For each of \(RTS,RST,SRT\), the R20 order-specific effective cutoffs give a triple \(T(a,b,c)=\{(j_1,j_2,j_3):0\le j_1\le j_2\le j_3,\ j_1\le a,j_2\le b,j_3\le c\}\) with \(0\le a\le b\le c\le5,\ a\le4\); the italic \(a,b\) in this triple are cutoffs rather than head names. Write \(c_i\) for the number of these three named points in gap \(i\). For \(h_u=0\) the component with \(G\) initially has four coefficients, in order of \(c_0=0,1,2,3\), given by \(W_0=(10,-25,-141,-374)\); adding a genuine positive \(G\) gap \(p\) contributes \(W_+=(16,-9,-56,-125)\) times \(1+c_p\). Increasing \(h_u\) adds only \(u\) gaps \(q\le h_G\). The two contributions of a new \(q\) are:
+\[
+ A_q=(3-8c_0)\binom{c_q+2}{2} \quad(G\text{ in }q),\qquad
+ B_{q,p}=(3-8c_0)(1+c_q)(1+c_p) \quad(G\text{ in }p>q).
+\]
+These count only lawful named orders, including \(u<G\) in a shared gap. In the following, a sum of these terms is always over the actual ordered triple and fixed \(E\); no sign of an individual fictitious raw term is used as a conclusion on the whole law.
+
+**When \(q\le a\).** Fix all occupied gaps except 0 and \(q\), and put \(s=c_0+c_q\). Every split \(c_0=i,\ c_q=s-i\), \(0\le i\le s\), occurs exactly once in its named order because all three cutoffs allow both gaps. This is an identity for the entire split group, not a pointwise comparison. Let \(w_i=3-8i\), and \(M_i=\sum_{\ell=0}^i w_\ell=(3,-2,-15,-36)_i\). Finite summation by parts gives
+\[
+ \sum_i w_i\binom{2+s-i}{2}=\sum_i M_i(1+s-i),\qquad
+ \sum_i w_i(1+s-i)(1+c_p)=\sum_i M_i(1+c_p).
+\]
+Thus both sums have the form \(M_{c_0}(1+c_k)\) over all legal triples, with \(k=q\) or \(p\). The binomial calculation below makes them negative.
+**When \(q>a\).** At fixed \(j_3=t\ge1\) put \(m=\min(b,t), k=\min(a,t)\). With \(j=j_2\) define \(\phi_A(j,t)=\binom{2+[j=q]+[t=q]}2\) or \(\phi_B(j,t)=(1+[j=q]+[t=q])(1+[j=p]+[t=p])\). Since \(j_1\) cannot hit \(q,p\), sum over \(j_1=0,\ldots,\min(k,j)\) at once:
+\[
+ D_\phi(t)=-13\,\phi(0,t)+\sum_{j=1}^{m}\bigl(3\min(k,j)-5\bigr)\phi(j,t).
+\]
+The \(t=0\) triple contributes \(-21\) separately. For \(a\le2\) the coefficients are bounded by the prefix of \((-2,1,1,1,1)\). For \(A\) at \(t<q\) all multipliers are 1 and the positive-side bound gives \(-12\) or lower (at most three indices since \(q\le4\)); at \(t=q\) the baseline is 3, at most one extra \(+3\) at \(j=q\), giving at most \(-39+6+3=-30\). In the auxiliary case \(q=5\), \(t<q\) still gives at most \(-13+1=-12\), since \(m\le4\); at \(t=q=5\) one may use \(-39+9+3=-27\). At \(t>q\) the baseline is 1 with one possible extra \(+2\) at \(j=q\), giving at most \(-13+2+2=-9\). For \(B\), at \(t\notin\{q,p\}\) the baseline is 1 with up to two extras \(+1\), at most \(-9\); when \(t=q\) or \(p\) the baseline is 2, extra credits at most 3, giving at most \(-26+4+3=-19\). All these estimates upper-bound the complete \(j_1\)-group.
+
+For \(a=3\) and actual \(q\le4\), only \(q=4\) remains. The prefix sums at unit weight for \(m=1,\ldots,5\) are bounded by \((-15,-14,-10,-6,-2)\). The \(A\) group at \(t=4\) is at most \(3(-6)+3\cdot4=-6\), and at \(t=5\) is at most \(-2+2\cdot4=6\). For \(B\) only \(p=5\) is possible; at \(t=4\) the bound is \(2(-6)+4=-8\), at \(t=5\) it is at most \(-4\) if \(m\le4\) and \(2(-2)+2\cdot4+4=8\) otherwise. Either possible last positive group is paid by the same sum's own \(t=1\) term \(-15\). For actual \(a=4\) there is no \(q>a\); even the auxiliary \(q=5\) bound is valid for \(A\): the first four groups are bounded by \((-15,-14,-10,-3)\), and the last is at most \(3\cdot4+3\cdot7=33\), against their \(-42\). No \(B\) with \(q=5\) exists. Thus each complete \(A\) or \(B\) sum with \(q>a\) is at most its own \(-21\), not by spending that term twice.
+
+**Closed binomial sums.** For the reduced \(M\) sums when applicable and for \(W_0,W_+\), enlarge the first cutoff to \(\min(4,b)\): newly allowed triples have \(j_1>0\), hence \(c_0=0\) and positive coefficients. The classification of the weighted gap \(k\) is made *after* enlarging. When \(a=b\le4\), put
+\[
+ U_w(n)=\sum_{d=0}^{n}w_d\binom{b+n-d-1}{n-d}\quad(n=2,3),
+\]
+using the number of multisets of size \(n-d\) from \(b\) positive labels (for \(b=0\) only the empty multiset counts). Split according to whether \(j_3>b\). The unweighted sum is \(U_w(3)+(c-b)U_w(2)\). For weight \(1+c_k\) and \(1\le k\le b\), each coefficient at \(d\) zeros is multiplied by \(1+(n-d)/b\): any permutation of the common positive labels followed by sorting stays in its block. When \(b<k\le c\) only the single \(j_3=k\) block supplies the extra \(U_w(2)\); when \(k>c\) there is no extra term. The formulas are thus affine in \(c-b\), with only fixed binomial moments and interval endpoints.
+
+For \(M\), the unweighted pairs at \(b=0,\ldots,4\) are \((-36,-15),(-50,-14),(-60,-10),(-63,-3),(-56,7)\); the weighted \(k\le b\) pairs for \(b=1,\ldots,4\) are \((-60,-10),(-63,-3),(-56,7),(-36,20)\). These stay negative on their allowed \(c\)-intervals, as does the \(b<k\le c\) case (there the single added slope \(U_M(2)\) may be included twice at \(b=4,c=5\), giving at most \(-42\)). The exception \((4,5,5)\) is \(T(5,5,5)\) minus \((5,5,5)\): its weighted \(M\) totals are \(-3\) for \(k\le4\) and \(-12\) for \(k=5\). This bounds every reduced sum by \(-3\).
+
+For \(W_0\), the unweighted \((U(3),U(2))\) at \(b=0,\ldots,4\) are \((-374,-141),(-530,-156),(-691,-161),(-847,-156),(-988,-141)\). For \(W_+\) they are \((-125,-56),(-174,-49),(-200,-26),(-187,13),(-119,68)\) (always negative unweighted); the weighted \(k\le b\) pairs at \(b=1,\ldots,4\) are \((-200,-26),(-187,13),(-119,68),(20,139)\). In the band \(b<k\le c\) the affine endpoint values for \(W_+\), at \(c=b+1\) and 5 for \(b=0,\ldots,3\), are \((-237,-461),(-272,-419),(-252,-304),(-161,-148)\). In particular the third endpoint is **\(-304\)**. For \(b=4\) only \(c=4,5\) occur. Combining \(W_0\) and all positive \(G\)-increments gives bounds \(-374,-530,-691\) for \(b=0,1,2\), \(-847/-1108\) for \(b=3,\ c\le4/c=5\), and \(-908/-476\) for \(b=4,\ c=4/5\). The exceptional \((4,5,5)\) is obtained by deleting the all-positive \((5,5,5)\) from \(T(5,5,5)\): \(W_0=-1114\), the four \(k=1,\ldots,4\) credits are 230 each, and \(k=5\) adds 182, giving at most \(-12\).
+
+The original two geometrically valid countercontrols for a stronger uniform-moment assertion have physical suffixes \((11,267,779,1835,3903)\) and \((11,267,779,1835,3887)\), each true W4 D9 with original full moments \((Z,N_{ab},N_{uv},N_{RS})=(27158,17778,7774,15440)/(27926,18301,7978,15440)\). Their actual \(F_2=-5984/-5498\) is negative; they are not counterexamples to \(F_2\). Combine the strictly negative base with the nonpositive true additions on each \(E\), then sum raw counts over \(E\). This removes separate signs for the 55 sorted necessary triples only for this same \(F_2\); no old workload count, no \(F_4\) retirement or whole-theorem upgrade, no native W4/W5 change.
