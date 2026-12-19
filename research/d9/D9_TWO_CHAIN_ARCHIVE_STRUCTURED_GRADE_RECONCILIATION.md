@@ -3565,3 +3565,65 @@ In the last formula \(k=6\) is the unique all-zero tuple. A block's \((n,\sum i,
 Each price is a positive linear combination of the two \({\cal F}_1\) inequalities, with respective coefficient pairs \((1/2,3/2),(5,14),(3,8),(2,5)\). One price is selected by the actual fixed \(q\) of the whole poset, so its strict negative sum excludes \({\cal F}_1\) after all true blocks are put back. There are **197,862** required envelope blocks for this replay, independently recomputed; they are not 197,862 actual posets. This finite sign step remains load-bearing, so the whole alternative proof stays structured finite.
 
 **Checks against stronger surrogates.** An unrestricted-chain-side W3 D9 example has actual suffix \((15,47,111,239,495,1007,27,2075,6171,14367,30751,63519,129055,260127)\). It has \((n,\sum i)=(3003,3102)\), \(t=94/91>1\) (so \(t<1\) is not the general proof); full \((Z,N_X,N_W)=(94688,56650,45639)\), and \(W\) is strict. A true W3 D9 example with \(r=1,q=6\) has suffix \((13,47,111,239,495,1007,27,2075,6171,14363,30747,63515,129055,260159)\); \((n,\sum i)=(3002,3418)\), full \((100568,60538,47526)\), again \(W\) strict. Absolute predecessor masks and original counts use actual head labels. These are not counterexamples to the two candidates or to the earlier \(I<n\) *sufficient* condition. Source is the R21 six-zero two-pair return with independent analytic-bridge review and internal integer replay. No original attachment or current roster is published, and neither W4 nor W5 changes.
+
+### R21 FIVE-FOUR-STRONG-MENU: both mixed-arm directions without a guard
+
+For the true lower ideal \(H=(a,b,u,v,c)=(0,0,1,1,2)\), use the preceding mixed classes: the exterior ideals \(A,B\) are cross-incomparable; \(A\) waits for \(a,u,v\), misses \(c\) and may miss \(b\); \(B\) waits for \(a,b,c\), misses \(v\) and may miss \(u\); \(C\) waits for \(a,b,c,v\) and may miss \(u\). Take \((|A|,|B|)=(5,4)\) or \((4,5)\), whole-poset D9 and no width assumption. For the four fixed directions \(X=(v,u),\,Y=(c,v),\,W=(c,u),\,Q=(a,b)\), **at least one whole-law probability lies strictly in \((5/12,7/12)\)**, without assuming \(P(X),P(Y)\le1/2\). Below a comparison symbol in a linear price denotes its probability; \(N_X\) etc. are the corresponding raw counts. The four directions are selected from the initial geometry, never reselected by exterior word. This extends the guarded lower statements for the two sizes, not the W4/W5 catalogue.
+
+**Same exterior word and the \(u\)-leak correction.** Fix actual complete named exterior word \(E\). If a \(C\)-point were first and missed \(u\), it would miss all nine \(A,B\) points (both arms are exterior ideals and an actual first point has no exterior predecessor) and \(u\); D9 excludes it. All \(C\)-first words therefore have the head entirely early. Similarly \(\deg_{\rm inc}(u)=3+|\{B\text{ missing }u\}|+|\{C\text{ missing }u\}|\le9\), so \(h_u\le6\). In a fixed \(E\), truncate only \(u\)'s late availability at the first \(C\)-name to define a baseline; do not change the exterior word or its named multiplicity. The true recovery beyond baseline can occur only if the zero-gap batch contains no \(A\), consists of \(r\) \(B\)-names all missing \(u\), and the first \(C\) also misses \(u\). For each extra \(u\) slot after this \(B\)-run the additions to \((Z,N_X,N_Y,N_W,N_Q)\) are
+\[
+ (3r+6,\ 3r+6,\ 3r+3,\ 3r+6,\ r+3).
+\]
+For the new slot, \(v\) early gives six true orders with \(Y,Q\) hits3,3; each of the \(r\) late \(v\) slots gives three with hits3,1; \(X,W\) both hit every order. All increments are on the same raw word. In a named fiber permitting this case, its first \(C\) must wait for at least one \(B\) since it misses \(u\) and every \(A\) and cannot miss all nine arm points. Thus the eligible cap profiles have \(\alpha_1\ge1,\beta_1=0,f_B\ge1\), with \(f_B\) the true leading number of \(B\)'s missing \(u\) in their fixed order. A later \(C\) can affect the actual number of added slots, but cannot exceed the ceiling \(h_u=6\). Nothing here replaces a true law by equally weighted normalized word probabilities.
+
+**Two same-word inequalities are paper, without 56 separate tests.** The all-early raw tuple \((Z,N_X,N_Y,N_W,N_Q)\) is \((20,10,9,9,12)\). For \(A\)-first with run \(r\) and \(h\le r\) actual late \(b\) slots, put \(L=h(2r-h+1)\); then
+\[
+ (Z,N_X,N_Y,N_W,N_Q)=(20+8r+L,\ Z/2,\ 9,\ 9,\ 12+6r+L).
+\]
+Hence \(Q\ge3/5\) and \(3W-4Y=-9/Z\le-1/10\) since \(Z\le90\). For \(B\)-first let \(r\) be its run length, \(h=h_u\), and \(T=rh+\min(r,h)\), keeping both actual orders when the two late names share a gap. The exact moments are
+\[
+ Z=20+6r+6h+3T,\quad
+ N_Y=9+6r+3h+3T,\quad N_W=9+3r+6h+3T,\quad
+ N_Q=12+3r+3h+T.
+\]
+The baseline \(N_X=10+3h(h+5)/2\) for \(h\le r\); \(h>r\) adds the same-word increment above for each further slot. The expression
+\(Q=\frac13+\frac{16/3+r+h}{20+6r+6h+3T}\) decreases in each coordinate (for \(r\le h\), denominator intercept/slope \(20+6h,9+3h\); for \(r\ge h\), \(20+9h,6+3h\); the respective affine cross-differences are negative, and symmetry handles \(h\)). Thus \(Q\ge80/191>5/12\) at the outer corner \(r=5,h=6\). For \(3W-4Y\le-1/10\) the equivalent numerator is \(70+144r-66h+27T\ge0\): for \(r\ge3\) use \(T\ge rh\); for \(r=2\) the lower bound is \(358-12h>0\); for \(r=1\) it is \(214-39h+27\min(1,h)>0\) for \(h\le6\). These prove the two quoted same-word signs and persist on summing raw moments; there is no need to keep the 56-head-vector sign sweep active.
+
+**Exact finite fiber reproduction.** Fix actual named internal orders of \(A,B,C\). The last permissible number of preceding \(C\)'s for an arm name is the number before its first true \(C\) successor (all \(C\)'s if none). Take suffix minima separately on each arm; since the number of preceding \(C\)'s is nondecreasing, the effective caps \(\alpha,\beta\) are exact and weakly increasing. D9 gives \(\alpha_j\le8-|B|,\ \beta_j\le8-|A|\); every true leaking \(A\) loses one unit, likewise every \(B\) leaking \(u\). Let \(f_A,f_B\) be the initial leaking-run lengths in the fixed arm orders. For the unstratified envelope take all \(f_A,f_B\) from 0 up to their arm lengths, all weakly increasing caps in these bounds, and impose \(\alpha_j\le7-|B|\) for the first \(f_A\), \(\beta_j\le7-|A|\) for the first \(f_B\). For a fixed whole poset put \(k_A=|\{A\text{ missing }b\}|\). Its last actual leaking \(A\) is at index at least \(k_A\), so after suffix minima one may tighten the **first \(k_A\)** \(\alpha\)'s to \(7-|B|\), with \(0\le f_A\le k_A\). This global invariant is used for a single weight throughout that \(P\), not chosen after inspecting a fiber.
+
+For all positive \(C\)-gaps \(j\) run the count backwards from the all-assigned state at \(j=\max(\alpha,\beta)+1\). A consecutive batch of \(p\) \(A\)'s and \(q\) \(B\)'s is allowed at gap \(j\) iff each nonempty batch's first unassigned cap allows \(j\); it contributes \(\binom{p+q}{p}\) times the remaining count. Because all \(A,B\) names must occur by the maximal cap, later fixed \(C\) suffix names have no effect on this scratch count, not a removal of true partial-order relations. Let \(D(p_0,q_0)\) be the resulting completion count given \(p_0,q_0\) names assigned to the zero gap. If just one is positive, that arm's whole zero batch is its initial run; if both are zero, use the all-early moment. With both positive, the multiplicity of \(A\)-first run \(r\) is \(\binom{p_0-r+q_0-1}{q_0-1}\) and of \(B\)-first run \(r\) is \(\binom{p_0-1+q_0-r}{p_0-1}\). Multiply each by \(D(p_0,q_0)\) and the corresponding baseline head tuple, using actual \(h=\min(r,f_A)\) or \(\min(r,f_B)\). In particular empty \(C\) gives all caps zero and all arms in gap zero.
+
+The sums of these integer moments give the following independently reproduced necessary-profile bounds. For the ceiling column, keep the original zero-gap weights and replace \(h_u\) by 6 only on eligible \(p_0=0,\,1\le q_0\le f_B\) terms inside the eligible profile. This bounds the **raw** functional \(2N_X-N_W-\tfrac34 Z\) from above, since its genuine increment is \(+\Delta Z/4\). One then checks the sign with the ceiling's own denominator; one does not transfer the normalized ceiling ratio as a bound on any different denominator without the raw monotonicity.
+
+| \((|A|,|B|)\) | Baseline profiles | Maximum \(Y^{(0)}+2Q^{(0)}\) | Maximum \(2X^{(0)}-W^{(0)}\) | Eligible ceiling profiles | Maximum \(2X-W\) at ceiling |
+|---|---:|---:|---:|---:|---:|
+| (5,4) | 88,200 | \(36875/21388\) | \(14119/20554\) | 17,290 | \(6462/11035\) |
+| (4,5) | 88,200 | \(14327/8233\) | \(470/743\) | 16,170 | \(775247/1420544\) |
+
+The exact \(k_A\)-stratified minima \(tX^{(0)}+(1-t)Y^{(0)}\) all exceed \(5/12\):
+
+| \((|A|,|B|)\) | \(k_A\) | Necessary profiles | \(t\) | Minimum |
+|---|---:|---:|---:|---:|
+| (5,4) | 0 | 17,640 | \(7/10\) | \(34847/82504\) |
+| (5,4) | 1 | 35,000 | \(71/100\) | \(26421/63100\) |
+| (5,4) | 2 | 50,820 | \(18/25\) | \(223113/534700\) |
+| (5,4) | 3 | 62,160 | \(29/40\) | \(694421/1665200\) |
+| (5,4) | 4 | 63,700 | \(73/100\) | \(784601/1880500\) |
+| (5,4) | 5 | 47,040 | \(37/50\) | \(555307/1330300\) |
+| (4,5) | 0 | 22,050 | \(67/100\) | \(24313/57448\) |
+| (4,5) | 1 | 42,840 | \(17/25\) | \(80749/193125\) |
+| (4,5) | 2 | 58,590 | \(25/36\) | \(123635/296388\) |
+| (4,5) | 3 | 63,000 | \(7/10\) | \(13557/32524\) |
+| (4,5) | 4 | 47,250 | \(12/17\) | \(39345/94316\) |
+
+These are finite necessary profiles, not enumerated real posets or disjoint native costs; the fixed-\(k_A\) envelope rows can overlap as numerical profiles. On true \(u\)-increments the \(Y+2Q\) price per added word is \((5r+9)/(3r+6)\le34/21<7/4\); the mixed \(tX+(1-t)Y\) price per addition is \(t+(1-t)(r+1)/(r+2)\ge2/3\). This preserves the two strict fiber signs on summing actual full-law raw moments; the ceiling handles the third.
+
+**Eliminating all failure boxes.** If all four candidates fail the open strong band then each is \(\le5/12\) or \(\ge7/12\). Paper \(Q>5/12\) forces \(Q\ge7/12\) (eight boxes removed). The finite \(Y+2Q<7/4\) forces \(Y\le5/12\) (four more). The layer weight forces \(X\ge7/12\) (two more). Paper \(3W<4Y\) rules out \(W\ge7/12\), and finite \(2X-W<3/4\) rules out \(W\le5/12\). So the strict band is unconditional, while the three remaining profile kernels are load-bearing and the result is **structured finite**. Neither a 56-call history nor a paper proof of the whole theorem is claimed.
+
+**The four named comparisons cannot guarantee \(21/50\).** Let \(b_{\rm menu}=\max_{p\in\{P(X),P(Y),P(W),P(Q)\}}\min(p,1-p)\), not the best pair over all points. The following absolute predecessor masks have true width3 and maximum degree9:
+- \((5,4)\): \(0,0,1,1,2,13,45,109,237,495,23,1047,3095,7191,15391,31775,64543,130559,1023,263167,262143,802815\), full \((Z,N_X,N_Y,N_W,N_Q)=(790866,331836,332124,268527,507987)\), \(b_{\rm menu}=55354/131811<21/50\).
+- \((4,5)\): \(0,0,1,1,2,13,45,109,239,23,535,1559,3607,7703,15903,32287,65279,511,131583,397311,921599,131071,1982463,4194303\), full \((2425396,1018304,1017510,823116,1557042)\), \(b_{\rm menu}=254576/606349<21/50\).
+
+For each example and \(k=4\) or \(5\), add \(k\) actual mutually incomparable maxima above **every** original point. Append \(k\) copies of the mask \(2^n-1\) for the original \(n=22\) or \(24\) labels. This is an ordinal sum with an antichain: the new points are members of \(C\), the old incomparability degrees are unchanged, each new degree is \(k-1\), and the true width is exactly \(k\). Each original extension contributes \(k!\) extensions, so all four original probabilities and their failure of \(21/50\) are unchanged in real W4 and W5. This does not refute a global \(21/50\) balance bound or a different menu. With the actual chosen \(A/B\) bottom pair the original success proportions are \(426672/790866\) and \(1318128/2425396\), repairing these two examples only; there is no proof this added comparison universally suffices.
+
+Source: the R21 five-four strong-menu return, independent named-fiber/analytic bridge review, independent exact tables and true-model replay. The original returns are not attached, and no native proof grade or width count changes.
