@@ -74,3 +74,26 @@ The one bad prefix, 1983, has actual first added label \(C\). Move \(z=Q\) to th
 
 Source for this replacement calculation: the external proof shared 2026-12-14, *共同后继下的固定比较 \(v\prec x\)*. The marked-prefix counts and admissible first-label argument were independently checked. This application does not promote an original key.
 
+## R11 TAIL: the first deep exterior point gives an exact mixture of induced prefixes
+
+This is a full-law application of the first-added-label decomposition above. In a finite poset \(P\), let \(H\) be a true lower ideal. Write \(Q\) for the points outside \(H\) that are **not** above all of \(H\), and \(S=H\cup Q\). Among remaining points, \(B\) consists of those not above all of \(Q\), and \(C\) of those above all of \(S\). These are true comparisons in \(P\), not comparisons guessed from a named exterior word. The set \(S\) is a lower ideal: any outside point preceding some \(q\in Q\) must also miss a comparison from \(H\) needed by \(q\). No \(c\in C\) can precede a \(b\in B\), because then \(b\) would also be above \(S\).
+
+If \(C\ne\varnothing\), cut an actual extension immediately **before the first label from \(C\)**. All of \(S\) has appeared; the additional prefix is some actual lower ideal \(U\) of the induced \(B\). For each such \(U\), write \(z_U=e(P[S\cup U])\), and let \(K_U\) count the extensions of the induced \((B\setminus U)\cup C\) whose first label is in \(C\) (\(K_U\) may be zero). The initial segment \(S\cup U\) is a true lower ideal, by the two preceding observations. Every extension of this prefix can be followed by every counted suffix. The inverse is the unique first-\(C\) cut. Crucially this is not a cut at the instant the **last** element of \(S\) is placed: that would impose an extra constraint on the last prefix label and destroy the unrestricted prefix count.
+
+For any fixed vector of events measurable on the relative order of \(H\), let \(p_U\) be the vector of probabilities under the uniform extension law of the **induced prefix** \(P[S\cup U]\). Then the unconditioned full-law vector is exactly
+\[
+ p_P=\frac{\sum_U K_U z_U\,p_U}{\sum_U K_U z_U}.
+\]
+Thus one gets at most \(2^{|B|}\) induced probability vectors and the same original weights for every displayed coordinate. If \(C=\varnothing\), use the single prefix \(U=B\). At-most width bounds and D9 pass to the induced prefixes; **exact** width need not. A linear inequality for every positive-weight vector passes to the mixture (a strict term of positive weight gives strictness). Separate witnesses chosen differently in different projections or arbitrary convex weights are not thereby realizable in the original family.
+
+For the two-point antichain \(B=\{\beta,\gamma\}\), write \(L_U=e(P[(B\setminus U)\cup C])\). When \(C\ne\varnothing\) the exact first-\(C\) coefficients are
+\[
+ K_\varnothing=L_\varnothing-L_{\{\beta\}}-L_{\{\gamma\}},\quad
+ K_{\{\beta\}}=L_{\{\beta\}}-L_B,\quad
+ K_{\{\gamma\}}=L_{\{\gamma\}}-L_B,\quad K_B=L_B .
+\]
+Deleting the first \(\beta\) or the first \(\gamma\) is exact because no \(C\) label is a predecessor of either and they are incomparable. Those two first-label classes are disjoint, so there is **no** added \(L_B\) in \(K_\varnothing\).
+
+**Genuine examples and the fixed-exterior warning.** In physical zero-based labels use \(H=(0,0,1,1,3,3,7,23)\) and absolute masks 15,447 for the two labels in \(Q\). Take two incomparable points \(\beta,\gamma\) of mask 255. For the fixed coordinate \(5\prec7\), independently counted \((Z,N)\) on \(S,S+\beta,S+B\) are respectively \((1603,1126),(3344,2348),(10988,7720)\), all with true width four and maximum incomparable degree six. Their probabilities are all above \(2/3\), the smallest being \(587/836\); this warns against promising that some induced projection balances this prescribed pair. Add a single deep point of mask 1023 (above \(S\) but neither \(\beta\) nor \(\gamma\)); in the order \(\varnothing,\{\beta\},\{\gamma\},B\), one obtains \(L=(6,2,2,1)\), \(K=(2,1,1,1)\), and complete \((Z,N)=(20882,14668)\).
+
+If one conditions on a **fixed true complete exterior order** \(E\), the first \(C\) also fixes the exact earlier exterior order in \(Q\cup U\). The prefix law is then conditioned accordingly, not the unrestricted \(p_U\) above. In the example without the deep point, true exterior orders \((8,10,9,11)\) and \((10,11,8,9)\) give \((1332,932)\) and \((409,290)\). Their respective ratios lie below and above all three unrestricted prefix ratios. This theorem concerns original-law reduction to true induced prefixes; it creates no native catalogue receipt.
