@@ -378,3 +378,37 @@ B=123+25m-4y-23(my+\min(m,y))+33\sum_{i=1}^m\min(y,i).
 For \(m\ge y\), \(B\ge123+\tfrac{29}2y-\tfrac{13}2y^2\ge77\), since \(0\le y\le4\) there. For \(m\le y\), \(B=123-4y+(\tfrac{37}2-23y)m+\tfrac{33}2m^2\); the continuous quadratic minimum is greater than \(25\) for integer \(0\le y\le4\), and greater than \(-39\) at \(y=5\) (for \(y=0\) use \(m=0\)). Thus actual \(j=1,\ldots,4\) contribute at least 25 each and actual \(j>4\) at least \(-39\) each. If \(z\le4\) there is no debt; otherwise the true first four can pay at most four later debts with the independent first-\(T\) group, giving \(148+4\cdot25-4\cdot39=92\). No payment mixes different actual outer \(E\)'s.
 
 **True controls.** Append the chain of full physical masks \((175,687,1727,3775)\); its true eight-head exterior is the physical \(H\) followed by the chain. It has actual width three and maximum degree nine. Its six genuine \(T\)-layers indexed \(0,\ldots,5\) have \((N,\text{old two-term score},Q)\) respectively \((215,230,223),(310,250,236),(405,237,216),(500,191,163),(514,64,35),(587,-4,-38)\). Its complete law is \((N,\text{old score},Q,N(ba))=(2531,968,835,762)\); it is strict \(b\)-minority despite the last genuine negative layer. For another actual strict-minority check append just mask 31 to the frozen nine-head. The complete law is \((1318,1171,1079,430)\), while the actual eight-head exterior \((H,e)\) gives \((649,469,443,201)\). The latter model has width three and maximum degree seven. Appending four (five) distinct incomparable common successors of all ten points with complete mask 1023 gives actual width four (five), keeps the local counts for each fixed terminal order and scales all complete-law counts by \(4!\) (\(5!\)). These controls and fixed head counts were independently reproduced by actual ideal counting. This paper calculation does not retest or count any old certificate flags.
+
+## The true seven-head W9/R7 price for one lone T175 reference and two parallel H47 aliases
+
+Retain the genuine seven-name lower ideal \((a,b,u,v,c,R,S)\) with complete masks \((0,0,1,1,2,7,9)\); here \(S\) is the W9 of the main paper. Work in the original phase/mode \(0/0\) \(\mathtt{two\_chain}\) domain with full actual \(K_c=P\setminus U_{\rm strict}(c)\) and the original weak-upset private chain \(P\setminus\uparrow a=\{b,c\}\). Keep both genuine remaining head names as part of the actual seven-head exterior word \(E\). The score is \(J=2\delta(vu)+\delta(cR)\), \(\delta(xy)=3[x\prec y]-1\), and the result is **\(J_E\ge93\)** for every such complete genuine \(E\).
+
+* **Original-price case:** ord1035/cid302 r1 is frozen \(\mathtt{records[301].rows[0]}\), flat 1034, sole \(\mathtt{012354678}\) with physical natural colex \(\mathtt{[[3,2],[8,1]]}\). The nine-head ends in real masks \(47,175\), the latter waiting for the former. Thus \(J\) is exactly the recorded price.
+* **Lawful alternate case:** ord1021/1023, cid296 r1/r3, are **one complete normalized key with two aliases** \(\mathtt{records[295].rows[0]}\)/\(\mathtt{[2]}\), flats 1020/1022, words \(\mathtt{012354678}\)/\(\mathtt{012354687}\), colex \(\mathtt{[[3,2],[8,1],[14,1],[17,1]]}\)/\(\mathtt{[[3,2],[8,1],[16,1],[17,1]]}\), physical final masks \(47,47\). The two 47 points are genuine different and incomparable exterior labels. Both original words rank \(u<v\) and \(R<c\), each an actual incomparable pair, so \(vu,cR\) are legitimate fixed reverse comparisons. The other terms in the two stored scores are **not** asserted positive.
+
+**True first-gate argument.** A genuine first exterior which misses both \(c,S\) has no exterior predecessor, so its complete predecessor set lies in \(\{a,b,u,v,R\}\), with mask at most 47. It lies in actual \(K_c\). If it is not the physical original eighth point itself and has true mask below 47, it is available immediately after the fixed true seven-head and preempts that actual eighth 47. Hence the priority gates are first \(c\), first \(S\) while missing \(c\), or exact full 47 while missing both. The original 47 labels themselves properly enter the third gate. No assumption that the last roof follows \(S\) is used.
+
+**Fixed short moments, pay only in the same \(E\).** An actual early-head mask is written in the physical numbering of the genuine seven-head, not as a hypothetical first-support vector. The score for any fixed late-head order (including its true same-hole order) comes from listing available names in the early ideal, appending that prescribed late sequence, and adding the \(2vu+cR\) hit weights before the \(-3\) per word. In the first-\(c\) gate, \(a,b,c\) really are early. The full possible fixed late orders and corresponding sums are:
+
+| Actual early mask | Actual late-head order(s) and respective \(J\) |
+|---:|---|
+| 19 | \(uvRS,uvSR,uRvS:0\); \(vuRS,vuSR,vSuR:18\) |
+| 23 | \(vRS,vSR,RvS:0\) |
+| 27 | \(uRS,uSR,SuR:36\) |
+| 31 | \(RS,SR:60\) |
+| 55 | \(vS:-9\), in 9 early words |
+| 63 | \(S:42\) |
+| 91 | \(uR:60\) |
+| 95 | \(R:180\) |
+| 127 | empty late order: \(228\), in 111 words |
+
+Only the actual 55 with \(v,S\) late can owe. Since \(S9\) truly waits for \(v\), the sole possible same-hole order is \(v\prec S\). Both \(v,S\) have four genuine incomparables within the physical seven-head (the other comparable members differ), so their actual positive windows each have length at most five. There are at most \(\sum_{i=1}^{5}i=15\) genuine paired layouts with \(v\prec S\), with the shared-hole order counted only once. The all-early score \(228\) pays \(15\cdot9\) within the same \(E\), leaving at least \(93\). For first \(S\) missing \(c\), the possible genuine early ideals \(73,75,77,79,91,95,111,127\) have respective minimum scores \(3,12,3,15,60,180,6,228\) over their fixed true late orders. The full-early arrangement is genuinely available, so this gate gives at least 228.
+
+In the exact-47 gate \(a,b,u,v,R\) really are early, and only \(c,S\) may be late. Put \(m=h_c\le4,\ y=h_S\le5\) from their actual incomparable degrees. The respective fixed moments for zero, \(c\) only, \(S\) only, and the two actual double-late orders are \(228,6,42,-9,-9\). Now \(c,S\) really are incomparable; both named shared-hole orders occur and the double-late total is \(my+\min(m,y)\). Thus
+\[
+J_E=228+6m+42y-9(my+\min(m,y))
+ \ge 228-3m+(42-9m)y\ge216.
+\]
+This exhausts all genuine \(E\)'s under D9 without requiring \(b\)-minority or an exact-width cap.
+
+**Actual strict-minority checks.** The fixed original full-law tuples \((N,N(vu),N(cR),N(ba);J)\) are \((309,138,123,96;270)\) for the real bare T175 and \((618,276,246,192;540)\) for the real bare parallel 47 pair. Both genuinely satisfy strict \(b\)-minority. Four or five distinct incomparable common successors of all nine true points, each of complete mask \(511\), give genuine exact width four or five and preserve the rule and fixed earlier fibre sizes, while the total full-law counts scale by \(4!\) or \(5!\). This covers each indicated complete original group, not other near-neighbor \(S9\) entrances.
