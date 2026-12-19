@@ -5326,3 +5326,10 @@ True width-four exterior tails `(511)`, `(503)` and `(503,1015)` attain the thre
 - 独审 F 转接：[上一条 r3 同输入核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1761b91ebe6a0e348623cd1726e3632b74235fff/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5315-L5321)不需宽/末规范门来判号。两义务的真实物理头、真前四和 phase/mode 完全相同；这一参考字只换了末两非计分姓名，保原生私支 \(h_a=0,\min(h_b,h_u,h_v)=0\)、每一真边及原帽，且逐实际 \(E\) 仍计同一 \(Z,N_{45}\)，不交换外点物理后继。因而沿用29,615/min433 已有原核，不新增一次独立核重放；只新增一个正面来源已核的原键承重边。真 \(511,9\) 两实际外序的同物理价格433/1868仍是核的校准，不借 r3 末规范约束断言两个入口逐字相同。无 W5 变动。
 
 **Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **382**, unclassified **115**, accepted union **52,119 / 52,234 (99.77984%)**. Remaining **153** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **115 / 153**. W5 unchanged.
+
+### W4 本轮原项正式接收： v_first cid330/r4（独立规范键，U→F）
+
+- 正源：上置115 键／153 别名正榜的活 `v_first` 第33，旧冻结正榜第75；085 `packet[0].records[329].rows[3]`，phase/mode 0/0，flat1233 / ord1234，物理头 `(0,0,1,1,3,7,7,55,119)`，规范头 `(0,0,1,1,7,3,7,119,55)`；唯一原字 `012354687`、colex `[[7,1]]`、物理原价 \(3N_{45}-Z\)。typed/raw/full JSON+LF SHA-256 `0420f1e8e7610e65967264d4ff872e8da68fa77c5051884cd5180b0e621fa65d`／`bdf050926a2350867a2ad3d1adaafc60c3b5dc355cdf6692b0a4b94068dac5ac`／`7d883325e7d81113176efa4e7c55fff3118cc763d1b6258dd8dcbecddc9f09c2`，精确后置去重。
+- 独审 F：转接 [r3 校正单单位原核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/41f33aa7b5f7f9e12aacf87ce294167a9c32413d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5251-L5259)，不用其旧倍率错误，也不用 r3 真规范筛。相同物理真头、实际前四、原生 mode0 私支、真边和真余帽；两参考字只换不在原价中的末7/8引用次序，任一实际完整 \(E\) 上原 \((Z,N_{45})\) 与真假词保持原物理输入。无宽／末入口筛的37,266行最小146仍足够，146不宣称 r4 真门内锐值。新增的是一个独立规范键到既有核的承重边，零新增重放；不合并 r3，不据此改变 W5。
+
+**Current W4:** paper **51,737 / 52,234 (99.04851%)**, structured finite **383**, unclassified **114**, accepted union **52,120 / 52,234 (99.78175%)**. Remaining **152** aliases, \(\mathtt{two\_chain}\) **0 / 0**, \(\mathtt{v\_first}\) **114 / 152**. W5 unchanged.
