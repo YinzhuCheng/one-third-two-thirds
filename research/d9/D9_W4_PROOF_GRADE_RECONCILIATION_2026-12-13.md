@@ -3669,3 +3669,25 @@ Frozen records are at cid−1 / r−1; flats are ord−1. Compact JSONL + LF typ
 **Reproduction.** Each real complete exterior is kept unchanged. Enforce \(h_x\le h_y\) on real head edges, and count at state \((I,k)\): insert ready head \(x\) if \(k\le h_x\), or pass the next exterior name if every unplaced head has cutoff \(>k\). On the later comparison endpoint accumulate its original hit; all legal same-gap name orders count. Raw integer score is \(3\sum \alpha N-(\sum\alpha)Z\). Independent fixed-head-word gap sums and real-ideal counts agree. Distinct physical profiles across the four heads number **11,291** (2,540 + 3,550 + 2,160 + 3,041); the preceding exact per-head rows, not key or alias incidences, define the denominator. No historical call count, cross-width grade change, or P promotion is inferred.
 
 **Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **259**, unclassified **257**; accepted proof union **51,977 / 52,234 (99.50798%)**. Remaining **338** aliases, \(\mathtt{two\_chain}\) **7 / 8**, \(\mathtt{v\_first}\) **250 / 330**. W5 unchanged.
+
+## W4 two_chain ord53 and ord278: two exact finite original-price singletons
+
+**Two U→F keys / two full singleton aliases**, native frozen 085 phase/mode 0/0. Their positive W4 two_chain ranks are **7 and 5** in the [257-key original W4 U replay](https://github.com/YinzhuCheng/one-third-two-thirds/blob/28b77a127bd23308db7aebf9db38e3fcc46389d1/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L114). Exact full-source anti-join with W4 P/F is negative. The old phase-two v_first cid13 is another family; old cid86r1/r3/r4 (ord277/279/280) are already resolved but are distinct full groups and distinct scores.
+
+| Exact original | Frozen position (flat0) | Actual physical masks | Unique word / physical colex |
+|---|---|---|---|
+| ord53/cid13 r2 | `records[12].rows[1]` (52) | `(0,0,1,1,2,3,11)` | `0123654` / `[[3,1],[11,2]]` |
+| ord278/cid86 r2 | `records[85].rows[1]` (277) | `(0,0,1,1,2,5,7,9)` | `01237456` / `[[3,1],[15,1]]` |
+
+Compact JSONL + LF typed tag / complete raw group / complete colex group:
+
+- ord53: `89322fd66d83cba0626ca8d32fadea99b7af26199942357a79b0cc5e8d288461` / `44d95f30b33dbd0696ac75ce4eb65c7e72acaed999ae6115cee9f7e286a1a8d4` / `7f73e5570ace4e1646cedff51f6a7a4b537693f13a7fd2096b3f4ed2fedacb0d`.
+- ord278: `2686ae459b805edd29726e387e3e815b7f3a45c999ea5ec32ff4809b3b25fde4` / `30d759dd03ad11a966f64494a013fec81e0da79bc4ebde0f772f57f2fb60c52e` / `704cb35b73b5ddcf3955c82871acac6c6c7efc983f5c45336730e7a18f01e972`.
+
+**ord53.** Real \((a,b,u,v,c,R,S)=(0,0,1,1,2,3,11)\); original \(J=\delta(vu)+2\delta(cS)\). Native weak-upset gives \(h_a=0\). The true first must hit each of \(\{u,v,c,R\}\) and \(\{u,c,R,S\}\). A first missing \(c,R,S\) must wait for \(u\) (since a hit on \(S\) implies one on \(v\), and here there is no such hit); its possible complete supports are \(5,7,13,15\). The two smaller ones preempt the actual seventh support 11 in \(K_c\); do not apply the early-\(v\) paper alternative, since this head's actual **sixth is 3**. For all caps monotone on true arrows and bounded by \((0,6,4,5,4,5,6)\), group by all-zero / \(c\) / \(R\) / \(S\) / bare 13 or 15, counting **1/809/540/100/330 = 1,780**, minima **522/636/366/420/888**. True W4 degree-nine tail \((111,239,495,1007)\) retains the actual \(K_c\) prefix and gives \((Z,N_{vu},N_{cS},N_{ba})=(328,214,118,120)\), hence score **366**, not a strict-minority model. Another true tail \((13,207,495,1007)\) gives \((918,536,358,300)\), score **1002** and strict \(b\) minority, which is not a proof premise.
+
+**ord278.** Real \((a,b,u,v,c,R,S,T)=(0,0,1,1,2,5,7,9)\); original \(J=\delta(vu)+\delta(cT)\). Actual first must hit both \(\{v,c,R,S\}\) and \(\{c,R,S,T\}\). Since \(v<T\), hitting the latter is sufficient. Native \(a\)-early and true-arrow caps \((0,4,5,4,3,4,5,4)\) suffice with that gate; no extra false full-support removal. All-zero / \(c\) / \(R\) / \(S\) / \(T\) bins count **1/1,049/660/180/505 = 2,395**, minima **491/641/290/400/622**. A true W4 degree-nine chain \((239,495,1007)\) retains the genuine \(K_c\) prefix; for that actual \(E\), \((Z,N_{vu},N_{cT},N_{ba})=(761,323,281,200)\), score **290**.
+
+Both proofs keep the actual complete exterior word, including all legal same-gap name orders. Reproduce by degree caps, actual first support of the zero cutoffs and true predecessor monotonicity. At state \((I,k)\) insert a truly ready head \(x\) only for \(k\le h_x\), or pass the next outside name only when every remaining head has cutoff \(>k\). Target comparison hits are counted when the second name enters. Independent ideal and fixed head-word gap sums confirm the full integer ranges. These are F certificates for the exact old prices, not paper or width-five transfers.
+
+**Current W4:** paper **51,718 / 52,234 (99.01214%)**, structured finite **261**, unclassified **255**; accepted proof union **51,979 / 52,234 (99.51181%)**. Remaining **336** aliases, \(\mathtt{two\_chain}\) **5 / 6**, \(\mathtt{v\_first}\) **250 / 330**. W5 unchanged.
