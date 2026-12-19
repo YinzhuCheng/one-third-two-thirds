@@ -4550,3 +4550,56 @@ All counts and endpoint signs were independently replayed. The two equality hats
 For an actual full \(P\), endpoint equality holds exactly when *every* real \(E\) has that endpoint's hat. Equivalently the true exterior leak sets of \(R,G,T\) coincide in a set \(L\) of five points, the \(S\)-leak set is \(A_4\subset L\) of size four, all \(A_4\) lie below the sole \(z\in L\setminus A_4\), and every \(L\)-name lies below every remaining exterior name. All exterior names wait for \(v\); at the lower endpoint precisely \(A_4\) leak \(u\), at the upper all exterior names wait for \(u\). Indeed the incomparable-degree caps saturate at each nonzero equality hat, so the first four/five actual exterior names give these true leak sets on every real word. A relation valid in every actual linear extension is a true order relation. Zero hats on every word also force the stated comparisons, since an exterior name missing \(u\) or \(v\) could be placed in an initial segment of misses. Conversely this geometry forces those hats on all \(E\). For individual \(E\) equality the full-law geometry must not be inferred.
 
 Source: R22 coefficient-window return, corrected same-bottom algebra and independently checked finite endpoint reductions. This is a sharp coefficient interval for this fixed raw two-price form; it is not a sharp claimed bound for the full balance conjecture. Earlier \(F_4\), its remaining checks, and both native W4/W5 ledgers stay unchanged.
+
+#### R23-C: zero-gap Hall compensation at the lower coefficient endpoint
+
+Use the exact [R22 eight-head coefficient family](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c65c6e702084038050af318efa42ce4de6869f65/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L4473-L4552): true head \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,7,19)\), true D9, all exterior points above \(a,b\), at most five actual exterior points missing \(R\). In particular \(T\) need not wait for \(u\). In the original full counts let \(J_+=3N_{ab}-2Z,\ K_-=Z-3N_{uv}\), and take **only** \(\lambda=363/53\). The earlier strict fixed-bottom comparison in \(v\)'s true window reduces the upper sign check to \(h_v=0\). Below all weights are integer **scores scaled by 53**, on one fixed true complete exterior word and its original named head placements. This replaces the former 1,100 lower-endpoint ordered sign evaluations; it does not replace the upper endpoint, change the sharp coefficient range, or retire \(F_4\).
+
+**Four buckets for one named roof order.** Keep \(g=h_G,\ h=h_u\), \(0\le g\le5,0\le h\le\min(4,g)\). Write \(0\le j_1\le j_2\le j_3\) for the actual roof gaps in the named \(R,S,T\) order; distinct same-gap named orders are retained separately. Let \(d,m_1,m_2,k\) count the roofs in gap 0, in \(1,\ldots,h\), in \(h+1,\ldots,g\), and above \(g\), respectively. They sum to 3. After summing all genuine positions of the additional \(G\) and early-head gaps, the exact original scaled score of this named triple is
+\[
+ w=Z_d+A_d(\Sigma_1+\Sigma_2)+B_d(g+m_1+m_2),
+ \quad
+ \begin{split}
+ Z_d&=(196,-1492,-6471,-16148)_d,\\
+ A_d&=(159,-98,-355,-612)_d,\\
+ B_d&=(355,-281,-1235,-2507)_d,\\
+ \Sigma_1&=(h+m_1)(1+d)+h(h+1)/2+m_1h+m_1(m_1+1)/2,\\
+ \Sigma_2&=(g-h+m_2)(1+h+d+m_1).
+ \end{split}
+\]
+The \(Z_d\) term is the \(G\)-zero contribution. In a positive gap the number of genuine \(G\) slots is one plus the number of roofs there: a bucket-1 roof at \(j\) contributes an extra \(G\) position weighted by \(1+j\) and shifts the later \(h-j\) base positions; ordered pairs of bucket-1 roofs contribute once each in the triangular term, including one true named order at a shared slot. Bucket-2 roofs affect only the number of positions once the \(u\) window has stopped, and those above \(g\) have no effect. These are same-word counts with same-gap names separately restored, not a distribution on virtual independent gaps. The displayed formula has the sign \(w>0\) for \(d=0\), and \(w<0\) for \(d\ge1\).
+
+**Four donor ratios and nested prefix capacity.** For a positive triple \((j_1,j_2,j_3)\), use a first zero donor \(D_1=(0,j_2,j_3)\) within its roof order; \(D_2=(0,0,j_3')\) with \(1\le j_3'\le j_3\) is eligible across grouped roof orders on this same exterior word; \(D_3=(0,0,0)\) is eligible at every layer. Each donor is distinguished by its true roof order as well as its gaps. Exact verification over the 20 allowed \((g,h)\) and all relevant positive triples with \(j_1\le4,\ j_3\le5\) gives
+\[
+ \max(3w+4w_{D_1},\ 5w+2w_{D_2},\ 11w+4w_{D_2},\ 5w+w_{D_3})
+ =(-289,-4792,-881,-126)
+\]
+where maxima are entrywise. Thus the usable capacities in units of any eligible positive item's weight are \(3/4,\ 5/2\) or \(11/4,\ 5\). This verification still carries the donor inequalities; it is not a sweep of the old ordered score signs.
+
+For a roof cap triple \((a',b',c')\), at each \(1\le j_3\le c'\) and \(1\le j_2\le\min(b',j_3)\), demand is \(\min(a',j_2)\) units (one per actual positive \(j_1\)). First pay up to \(\alpha_1\) from its own \(D_1\); residual is \((\min(a',j_2)-\alpha_1)_+\). Then pay by \(D_2\) from this or an earlier layer, and \(D_3\) from zero. Their eligible sets are nested: cumulative residual through any layer must be at most the cumulative capacity available through that layer. This condition is sufficient by greedy fractional assignment in increasing layer order. When a donor serves several positive weights, using it for a given number of units charges at most its own absolute weight: each eligible weight is at most the absolute donor weight divided by its capacity. Every donor is spent once in the same fixed \(E\). A final strict slack gives strict negativity from a nonempty unused part of a negative donor.
+
+For one order with \(c'\le4\), one may raise \(a'\) to \(b'\) (new triples then all have \(d=0\)). With \(\alpha_1=3/4\), the four per-layer residual maxima are \(1/4,3/2,15/4,7\). Their cumulative loads are strictly below \(5+(5/2)j\) through each \(j=1,\ldots,4\); the minimum slack is \(5/2\). This gives the uniform sign behind 700 earlier short-order profiles, without their sign grid.
+
+**Three orders on the same \(E\), and analytical removal of the coarse Hall grid.** Use the actual roof cutoffs \(0\le r=h_R\le t=h_T\le5,\ 0\le s=h_S\le4\); the named roof orders \(R<T<S,\ R<S<T,\ S<R<T\) have suffix-min caps
+\[
+ (\min(r,s),\min(t,s),s),\quad
+ (\min(r,s),\min(s,t),t),\quad
+ (\min(r,s),r,t).
+\]
+Use common capacities \(\alpha_1=3/4,\alpha_2=11/4,\alpha_3=5\) per donor as applicable. A direct evaluation is 105 necessary \((r,s,t)\) groups with at most five prefix comparisons per group. Equivalently use the following dominance argument; the two approaches are not additive.
+- For every prefix ending at 4 or earlier, in any one order the cumulative residual minus \(11/4\) times its active number of layers is at most \(3/2\) from the four listed per-layer maxima. Three orders cost at most \(9/2<15\), the common \(D_3\) capacity.
+- If \(t\le4\), no fifth layer occurs. For \(t=5,\ s\le3\), the first order's net demand after its \(D_2\) capacity is nonpositive. The other two orders are bounded by caps with \((a',b')=(3,3)\) and \((3,5)\) respectively; their cumulative fifth-layer demands are at most \(13+19.75<27.5+15\). In the old example \((r,s,t)=(5,3,5)\) the true coarse demand is \(38.25\), capacity \(50.75\), slack \(12.5\) (not \(32.25\) and \(18.5\)).
+- For \(t=5,s=4,r\le4\), the lengths are \((4,5,5)\) throughout and demand increases with \(r\); at \(r=4\) it is \(51.5<53.5\) capacity. Thus only \((5,4,5)\) remains, with coarse prefix slacks \((45/2,105/4,93/4,21/2,-5/4)\).
+
+The 105 coarse groups, each with 20 possible \((g,h)\), are **2,100 necessary hat tuples**, not real exterior-word counts. Only the above single roof triple requires an extra local capacity check in the improved proof.
+
+**Refinement for \((r,s,t)=(5,4,5)\).** For each of its 20 \((g,h)\), take the exact minimum ratio \(|w_{D_i}|/w\) over each donor type's eligible positive pairs, then recompute the five nested capacities. Eighteen are strict. The remaining two require summing the three named orders directly:
+
+| \((g,h)\) | Exact usable ratios \((\alpha_1,\alpha_2,\alpha_3)\) | Last-prefix slack | Three scaled order scores | Total |
+|---|---|---:|---|---:|
+| (5,3) | \(2427/3185,\ 8887/3185,\ 16089/3185\) | \(-202/3185\) | \(-42097,-7808,18570\) | \(-31335\) |
+| (5,4) | \(7477/9873,\ 27371/9873,\ 5499/1097\) | \(-6062/9873\) | \(-36285,3480,32805\) | \(0\) |
+
+The tie is taken by the genuine lower-endpoint \(H+(11,267,779,1803,3887)\), W4 \(\Delta9\), full \((Z,N_{ab},N_{uv})=(33855,22305,9470)\) and \((J_+,K_-)=(-795,5445)\). The upper endpoint and its remaining tests are separate. This proof still uses the four donor-sign verifications and at most 20 local capacity checks before its **two** remaining direct total-score substitutions; it is not an unconditional two-check or all-paper certificate.
+
+Source: R23-C four-bucket/Hall proof and separately reviewed dominance reduction; exact donor inequalities, survivor fractions and total scores independently replayed. No original attachment published, no W4/W5 change.
