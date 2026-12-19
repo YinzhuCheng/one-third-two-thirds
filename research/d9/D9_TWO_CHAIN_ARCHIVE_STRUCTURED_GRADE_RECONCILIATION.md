@@ -3685,3 +3685,63 @@ For each moment, the only zero in either two-name class has \(L_1=L_2=0,\ J_1=J_
 On the full law equality holds exactly when both exceptional \(D\)-points miss all \(M\), wait for all \(A\), and precede every \(D_{\rm all}\) point (which may be empty), and every \(A\) misses \(b\). To see necessity, each true block must tie both moment bounds and hence have the zero structure; an all-\(A\)-first order is real within each block and would make \(B<k^2+9k\) strict if any \(A\) waited for \(b\). All actual induced orders \(\alpha,\sigma\) can be witnessed with the \(A\)-names placed first (no exterior edge enters \(A\)); having both \(J=6\) in every \(\alpha\) places every maximal \(A\) below both exceptions. Likewise appearing before all \(D_{\rm all}\) in all \(\sigma\) is a true relation. Conversely these true relations force the zero structure and full \(A\)-leak equality regardless of allowed internal orders. These two examples are not a classification as unique graphs.
 
 Source: R22 long-six \(q=3\) return and separate signed tail-folding improvement. Neither the original attachment nor a new catalogue entry is added. The two native width ledgers are unchanged.
+
+### R22-B: the fifth fixed pair for the two chain arms
+
+Take the same true head and exterior classes as the [R21 mixed-arm proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3c86c4549a8b7abeb2e37395315fae48708965aa/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L3569-L3629). Thus \(H=(a,b,u,v,c)\) has physical masks \((0,0,1,1,2)\); the actual \(A,B\) are cross-incomparable exterior ideals with head supports \(13/15\) and \(19/23\), and \(C\) has supports \(27/31\). These numbers specify precisely which head predecessors are present; the actual relations to other exterior names remain part of the true model. Now require **both \(A\) and \(B\) to be chains**, with \((|A|,|B|)=(5,4)\) or \((4,5)\); \(C\) is arbitrary subject to the same support and ideal conditions, and the whole poset is D9. There is no width or majority-side guard. Write \(A_1,B_1\) for the actual minima of the two chains. Then at least one of the five **fixed** comparisons
+\[
+ X=P(v<u),\qquad Y=P(c<v),\qquad W=P(c<u),\qquad Q=P(a<b),\qquad F=P(A_1<B_1)
+\]
+is strictly in \((21/50,29/50)\) in the whole law. It is not asserted that \(F\) succeeds on its own, or that any fixed selection of minimal elements succeeds for arbitrary nonchain arms.
+
+**True order and the finite envelope.** Fix a complete actual internal \(C\)-word \(\gamma\). For the \(i\)-th \(A\) and \(j\)-th \(B\), let \(p_i,q_j\) be the number of \(C\)-names before its first actual successor in \(\gamma\), or \(|C|\) if there is none. These arrays are increasing weakly along the true chains. With \(m=|A|,n=|B|\), one has \(p_i\le8-n,\ q_j\le8-m\) from the crossed arm and the missed head \(c\) or \(v\). Let \(h_A\) be the initial number of \(A\)'s missing \(b\), and \(u_B\) the initial number of \(B\)'s missing \(u\). These are the entire respective missing sets within the chains; reduce the corresponding first \(h_A\) or \(u_B\) caps by one. Put \(K=\max(p_m,q_n)\le4\); the remaining fixed \(C\)-suffix past \(K\) is forced after both arms, carries no extra word multiplicity, and cannot change the initial \(u\)-miss run.
+
+Let \(L\) be the number of initial \(C\)-names that miss \(u\), truncated at \(K\). The \(k+1\)-st such name, \(0\le k<L\), cannot have an \(A\) predecessor, and all its \(B\) predecessors must be among the first \(u_B\). In fact it needs at least one \(B\) predecessor: earlier \(C\)-names all miss \(u\), and otherwise cross-ideal geometry would make this name incomparable with all nine arm points as well as \(u\). In cap notation
+\[
+ {\rm req}_A(k)=\#\{i:p_i\le k\}=0,\qquad
+ 1\le {\rm req}_B(k)=\#\{j:q_j\le k\}\le u_B \quad (0\le k<L).
+\]
+In any true fiber \(u_B+L\le6\) because \(u\) already has three head incomparables. The finite check deliberately **does not impose** this last bound: enumerate every \(0\le h_A\le m,\ 0\le u_B\le n\), both weak cap arrays with the stated initial tightenings, and all \(0\le L\le K\) satisfying the displayed cumulative restrictions. In particular these are necessary enlarged parameters, not a census of realizable fibers. Here \(L\) belongs to the fixed internal \(C\)-word, not to an arbitrary exterior shuffle's actual \(h_u\).
+
+**Exact raw moments without averaging word probabilities.** On state \((i,j,k)\) of named \(A,B,C\) prefix lengths, a next \(A\) or \(B\) must meet its true cap, and the next \(C\) may enter only if \(i\ge{\rm req}_A(k),j\ge{\rm req}_B(k)\). The suffix count is the sum over the possible outgoing transitions, with terminal count one. To attach head weights, partition by actual first exterior type and its leading run:
+- \(A\)-first run of length \(r\): write \(h=\min(h_A,r)\), \(Z=20+8r+h(2r-h+1)\). The tuple \((Z,N_X,N_Y,N_W,N_Q,N_F)\) is \((Z,Z/2,9,9,Z-8-2r,Z)\).
+- \(B\)-first run of length \(r\): write \(h\) for the full actual initial \(u\)-miss run in \(E\), and \(T=rh+\min(r,h)\). The moments are
+\[
+ (Z,N_X,N_Y,N_W,N_Q,N_F)=
+ \left(20+6r+6h+3T,\ 10+6h+3\sum_{s=1}^h\min(s,r),\
+ 9+6r+3h+3T,\ 9+3r+6h+3T,\ 12+3r+3h+T,\ 0\right).
+\]
+Here the two same-gap orders of late \(v,u\) are genuine and only one hits \(X\). If the next non-\(B\) is \(A\) or a \(C\) that waits for \(u\), or \(r>u_B\), use \(h=\min(r,u_B)\). Otherwise it is a \(C\) missing \(u\); retain that fixed \(r\) and advance on \((j,k)\) using allowed \(B\)'s missing \(u\) or the leading \(L\) \(C\)'s. The first admissible nonmiss choice (\(A\), a \(B\) waiting for \(u\), or a \(C\) waiting for \(u\)) fixes \(h=j+k\) before that choice and contributes its exact suffix count. Prefix paths and finishing transitions are summed with multiplicity.
+- \(C\)-first: the **first exterior name** must wait for \(u\) (otherwise it is incomparable with all nine arm points and also \(u\)). Hence the head tuple is \((20,10,9,9,12)\) before the \(F\) entry. Determine \(F\) by the first subsequent arm, even after multiple leading \(C\)'s: \(N_F=20\) if it is \(A\), zero if \(B\). This does not prohibit the first \(C\) of a non-\(C\)-first word from missing \(u\), as handled in the preceding case.
+
+Multiply these tuples by their true counts of named suffixes and add raw integers. The rule \(A\)-first iff \(A_1<B_1\) is safe on words starting in an arm with unique minima, but is not a proxy on words starting in \(C\), or on all nonchain words.
+
+**Six strict sign checks and the box argument.** Let \(\ell_V=50N_V-21Z\), \(u_V=29Z-50N_V\). In order test
+\[
+ I=\bigl(u_X,\ \ell_Q,\ 9\ell_X+2u_F\ {\rm or}\ 4\ell_X+u_F,\ 
+       7\ell_Y+3\ell_F,\ 7u_Y+3\ell_W,\ 2\ell_X+3u_W+5u_Q\bigr),
+\]
+using the first third price for \((5,4)\) and the second for \((4,5)\). All six are positive on every enlarged profile. By \(L=0,1,2,3,4\) the checked counts are \(88{,}200/13{,}300/3{,}185/420/10\) totaling **105,115** for \((5,4)\), and \(88{,}200/13{,}090/2{,}730/126/0\) totaling **104,146** for \((4,5)\). Independent exact reproduction gives:
+
+| Arms | Six raw minima of \(I_i\) | Six normalized maxima of \(-I_i/Z\) |
+|---|---|---|
+| (5,4) | 21024, 40224, 22288, 62580, 199080, 100380 | -247937/152153, -81162/17603, -20838/10277, -47505/10277, -204520/17603, -421895/31288 |
+| (4,5) | 23856, 34356, 11260, 86820, 74590, 82020 | -2101/2269, -113129/30851, -535/743, -7345/743, -74590/30851, -141680/12877 |
+
+All signs persist on summing actual fibers. If every comparison fails the open band, \(u_X>0\) forces \(X\) low, \(\ell_Q>0\) forces \(Q\) high, the third sign forces \(F\) low, the fourth forces \(Y\) high, and the fifth forces \(W\) high. Then \(\ell_X,u_W,u_Q\le0\) contradict the sixth sign. The geometry and counting bridge are analytic, while the listed finite profile certificate still carries the result.
+
+**Boundary: arbitrary nonchain minimal points do not suffice.** Below are complete true predecessor vectors on zero-based physical names. All three have max incomparability degree 9 and connected incomparability graph. The displayed pairs are *all* of \(\min(A)\times\min(B)\) in each example and are written in the same direction as \(F\).
+
+1. `0,0,1,1,2,13,45,109,237,495,23,23,3095,7191,15391,31775,64543,130559,1023,263167,262143,802815`
+2. `0,0,1,1,2,13,45,109,239,23,23,1047,3607,7703,15903,32287,65279,511,131583,397311,921599,131071,1982463,4194303`
+3. `0,0,1,1,2,13,45,109,239,23,23,23,3607,7703,15903,32287,65279,511,131583,397311,921599,131071,1982463,4194303`
+
+| Model | Arm sizes | Exact width | Whole-law \((Z,N_X,N_Y,N_W,N_Q)\) | All minimal cross-pair numerators | Best balance in this entire menu |
+|---|---|---:|---|---|---|
+| 1 | (5,4) | 3 | 1581732, 663672, 664248, 537054, 1015974 | (5,10): 1011684; (5,11): 1011684 | 55354/131811 |
+| 2 | (4,5) | 3 | 7276188, 3054912, 3052530, 2469348, 4671126 | (5,9): 5234584; (5,10): 4440324 | 254576/606349 |
+| 3 | (4,5) | 4 | 14552376, 6109824, 6105060, 4938696, 9342252 | (5,9): 10469168; (5,10): 10469168; (5,11): 10469168 | 254576/606349 |
+
+Each last-column value is below \(21/50\). In model 2, \((5,10)\) even has an unweighted exterior-word fraction \(120492/209574\) strictly in the target interval, but its original-law fraction is \(4440324/7276188\), outside; raw exterior frequencies do not substitute for head weights. Only model 3 is connected exact W4; the other two are true W3 controls, and no connected W5 counterexample is claimed. The examples disprove the rule restricted to minimal cross pairs, not the possibility of finding a suitable pair elsewhere in \(A\times B\), and not a global \(21/50\) bound.
+
+Source: R22-B double-chain fifth-pair return, analytical bridge independently signed, exact finite signs and genuine models independently replayed. This is noncatalogue research; the external archive is not republished and W4/W5 grades and counts do not change.
