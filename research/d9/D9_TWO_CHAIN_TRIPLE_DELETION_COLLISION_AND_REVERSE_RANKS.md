@@ -20,3 +20,38 @@ If \(j>l\), the first retained \(b\) successor occurs before \(R\) and, in the o
 A boundary to record: masks (0,0,1,1,2,5,11,13,39) give the genuine retained word \(a,v,Y,R,W,S\), with \((j,l,p,t)=(4,3,4,7)\), score \(-3\) (14 good units versus 15 debt). The full nine-point counts are \(Z=1021,N(ub)=406,N(cR)=399\), so \(F=570>0\); five common top incomparable points give true width five, preserving D9 and scale 5!. This refutes only the proposed per-word relaxation from three retained predecessors to two. A genuine covered reverse-rank example has masks (0,0,1,1,2,5,7,9,13,39,139) and full \(F=15462\) in width five.
 
 **Native source hook.** Under complete canonical \(K_c\), with fixed first five marks and displayed \(R\) of full mask 5, any minimal unmarked violator of the three-predecessor condition has mask at most 11. Its predecessors contain \(a,b\) and at most one further label \(z\). If \(z>b\) then \(z\) is an earlier violator; if not then \(D(z)=\{a\}\) and the display of mask 5 excludes another such available name apart from \(u,v\); \(z\ne u\). The violator thus preempts any displayed later mask \(>11\), provided no displayed mark is itself a violator. This is an applicability test, not an audited set of new native keys.
+
+## Native ord391 and ord395: exact T45/T47 entrances for the legal \(2{:}1\) inverse bank
+
+Both are frozen 085 \(\mathtt{two\_chain}\), phase/mode \(0/0\), in the physical head \((a,b,u,v,c,R,S,T)\) with strict masks \((0,0,1,1,2,5,15,q)\) and sole original literal \(\mathtt{01235476}\). These are **two distinct keys**:
+
+| Native original | True \(q\) | Frozen row and flat | Original physical colex |
+|---|---:|---|---|
+| ord391 / cid121 r2 | 45 | \(\mathtt{records[120].rows[1]}\), flat 390 | \(\mathtt{[[1,6],[8,3],[9,9],[13,5],[14,6]]}\) |
+| ord395 / cid122 r1 | 47 | \(\mathtt{records[121].rows[0]}\), flat 394 | \(\mathtt{[[1,7],[8,3],[9,11],[12,5],[13,5]]}\) |
+
+The frozen five inverse directions in order are \(ub,Rv,cR,Tc,ST\), with their own weights in the displayed colex. We do not assert nonnegativity of that original five-score bank. The fixed selected inverse price is instead
+\[
+F=2\delta(ub)+\delta(cR),\qquad \delta(xy)=3[x\prec y]-1.
+\]
+The actual literal puts \(b\) before \(u\) and \(R\) before \(c\), while \(D(u)=\{a\}\), \(D(c)=\{b\}\), \(D(R)=\{a,u\}\) make both pairs truly incomparable. These are therefore legitimate inverse directions of both originals, not directions chosen per exterior word.
+
+**Exact hypothesis transfer on the original poset.** Invoke the [three-deletion theorem fixed before these source admissions](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c465aba949845c69ddb7a99d3946307e914022a4/research/d9/D9_TWO_CHAIN_TRIPLE_DELETION_COLLISION_AND_REVERSE_RANKS.md#L3-L22), preserving the original native \(P\setminus\uparrow a=\{b,c\}\) with weak upset and the true complete \(K_c=P\setminus U(c)\) canonical choice. The head supplies the two minima, \(D(c)=\{b\}\), distinct \(D(u)=D(v)=\{a\}\), \(D(R)=\{a,u\}\), and \(R\parallel c\). The true D9 condition supplies \(\deg_{\parallel}(c)\le9\); the theorem uses no other degree cap and no width bound.
+
+It remains to show that every actual \(y\in K_c\setminus\{c\}\) with \(b<y\) and \(y\parallel u\) retains at least three actual predecessors after deleting \(b,u,c\). None of the eight named labels can violate this: \(R5,T45\) miss \(b\); \(S15,T47\) succeed \(u\); the other labels fail one of the required antecedents. If a violation exists, take a truly minimal one. It is an unmarked label and genuinely succeeds \(a,b\), misses \(u,c\); hence its full predecessor set is \(\{a,b\}\) or \(\{a,b,z\}\).
+- If \(b<z\), then \(z\) still lies in \(K_c\). It cannot be above \(u\), by transitivity to \(y\), or below \(u\), since the only strict predecessor of \(u\) is \(a\). Its own predecessors are contained in \(\{a,b\}\), so \(z\) is a smaller genuine violation.
+- Otherwise, if present, \(z\) lies strictly above \(a\) by the native private chain and \(D(z)\subseteq\{a,b\}\); hence \(D(z)=\{a\}\). If unmarked, after the fixed first five names in the **complete canonical** \(K_c\) prefix this actual mask 1 would preempt the original displayed \(R5\). Thus \(z=v\), since \(z=u\) is excluded.
+
+The bad \(y\) would therefore have complete mask 3 or 11. Its full predecessors are already available at the display of \(S15\) in the canonical name sequence; choosing it at that point and completing the remaining genuine \(K_c\) gives a lexicographically smaller sequence. This is impossible. Canonical naming here is separate from the original reference word used above to read the inverse direction.
+
+The theorem now gives strict \(F>0\) in the **complete original sum** for each key. Its actual joint recovery of \(b,u,c\) pays the sole equal-rank collision by an injective exchange within the original retained words; the genuine retained prefix \(a,R,v\) extends with an original strictly positive group and is not a collision recipient. There is no claim of positivity for each individually retained word or each outer word. This reasoning needs neither an exact width nor a strict \(b\)-minority premise.
+
+**True width-four and width-five original-domain checks.** For T45 append \(173=45+128\), genuinely above the physical \(T\) and missing \(b\); for T47 append \(175=47+128\), above its \(T\). These additions cannot preempt the original canonical \(T\). On the respective complete nine-point bases, the exact counts are
+\[
+\begin{array}{c|rrrr|r}
+ &N&N(ba)&N(ub)&N(cR)&F\\
+T45&346&88&157&106&222\\
+T47&322&88&133&106&150
+\end{array}
+\]
+In each case adjoin four or five genuine mutually incomparable common successors of the entire nine-point ideal (each absolute mask 511). This gives actual width four or five respectively, maximum incomparability degree seven, and preserves the canonical entrance. The full counts and signed \(F\) are multiplied by \(4!\) or \(5!\), respectively, and the strict minority ratio is unchanged. Thus 222/150 are the base model scores, also the scores for any one true top order in the corresponding enlarged examples; they are not lower bounds of the theorem and not catalogue counts. No historical kernel retirement or equality of the two frozen five-score banks is asserted.
