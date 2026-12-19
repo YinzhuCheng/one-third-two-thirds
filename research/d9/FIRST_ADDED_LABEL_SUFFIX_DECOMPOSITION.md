@@ -163,3 +163,44 @@ The equal \(\gamma,\delta\) head supports and paired subset moments allow \(h_\g
 Ordinary coordinate-wise interpolation across the full box, followed by restriction to the actual chamber, proves both signs. These are 24 fixed arithmetic corners, not a survey of legal cutoff profiles; artificial corners are **not** reordered or interpreted as realized posets. No principle about checking only the vertices of a generally ordered simplex is used.
 
 The unique ordered fixed-\(C\) lower and upper deadline vectors are \((0,5,5)\) and \((6,0,0)\). After \(S\) and the three fringe names, the true absolute tails `(2047,10239,26623,59391,124927)` and `(7167,15359,31743,64511,130047,261119)` give those respective vectors, W4 D9, and original raw \((Z,N)=(221708,155512)/(106066,74492)\). These are true sharp realizations. Summing any other model's fixed-\(C\) raw counts, weighted by their \(Z\), preserves the interval in the whole original law. No native grade changes.
+
+### R14 TWO-PLUS-TWO: a paper lower endpoint and a 96-corner upper certificate
+
+Keep \(S=(0,0,1,1,3,3,7,23,15,447)\) and the true first-\(C\) dissolution. The four fringe names are a true antichain; the two \(\beta\) names have complete \(S\) support 511 and the two \(\gamma\) names support 255. Thus the \(\beta\) names wait for the first \(S\) tail point but the \(\gamma\) names do not. Every true \(C\) name is above all \(S\), and none precedes a fringe name. Within each type sort the true fixed-\(C\)-order deadlines \(b_1,b_2\le5\) and \(g_1,g_2\le4\), from the respective D9 base misses \(4,5\). Then for the same oriented \(5<7\) the full original law has sharp band
+\[
+     [113918/162487,\;40451/57619].
+\]
+This is not a fixed-pair balance claim. True sharp realizations have exact width five; the proof does not restrict the width of arbitrary \(C\).
+
+**Exact type moments, not pooled hats.** For early subset \(U\) and late complement ordered by actual caps, use \(\prod_j(h_{\ell_j}+j-1)(Z_U,N_U)\) from the preceding first-\(C\) cut. The two equal-support names of each type make \(V_U\) depend on \(i=\#\beta\) and \(j=\#\gamma\) in \(U\). The rows below list \((Z,N;162487N-113918Z)\) for \(j=0,1,2\):
+\[
+\begin{array}{c|rrr}
+i=0&(1603,1126;349808)&(3344,2348;577684)&(10988,7720;2668656)\\
+i=1&(2935,2058;48916)&(9352,6560;553584)&(40138,28172;5143080)\\
+i=2&(8534,5980;-503952)&(36048,25272;-144600)&(190884,133896;11235840).
+\end{array}
+\]
+The moments come from the true induced-prefix ideal recursion. Do not merge across types: genuine hats \((0,4,0,0)\) versus \((0,0,0,4)\) share one unlabelled multiset but give raw whole \((351436,246584)\) versus \((335076,234984)\).
+
+**Paper lower endpoint.** Within a fixed merge chamber the omitted-name product is multiaffine; all other factors of a coordinate derivative are nonnegative. Lower-price coefficients for early subsets omitting a \(\beta\) are positive by the \(i=0,1\) rows, with a strictly positive singleton-omission term. The polynomial values on adjacent genuine chambers agree at ties because the product uses the same sorted multiset of retained deadlines. Thus we can decrease both \(\beta\) deadlines to zero through the chambers to minimize the lower price. At \(b_1=b_2=0\), any late-\(\beta\) term vanishes, and the \(i=2,j<2\) coefficients are negative; increasing both \(\gamma\) deadlines strictly decreases the price by the same singleton-omission observation. The unique ordered lower tuple is \((0,0,4,4)\) with price zero. Weak versions of these coefficient signs ensure an endpoint is attained but need not ensure uniqueness.
+
+**Structured finite upper endpoint.** Use \(40451 Z-57619N\). For each of the six merge orders \(BBGG,BGBG,BGGB,GBBG,GBGB,GGBB\), keep that index order in the late products while extending the polynomial to \([0,5]^2\times[0,4]^2\). The sixteen rectangle vertices in each chamber's extension give minimum upper prices
+\[
+ 178360,\ 389745,\ 236910,\ 1895040,\ 841180,\ 0
+\]
+in the displayed order. The unique zero is \(GGBB\) at \((5,5,0,0)\). This is a check of **96 fixed arithmetic corners**, not 315 live hats, and no artificial corner is assumed to be ordered or realizable. Coordinate interpolation proves the upper bound on the true chamber. Together the paper lower bound and the finite upper bound give the band even after mixing real \(C\) orders with their original \(Z\) weights.
+
+**Truth and a cross-type boundary.** Realize any of the \(315=\binom72\binom62\) sorted integer tuples by a \(C\)-chain of length the largest cap, each chain point above all \(S\) and all earlier chain points and above fringe \(i\) exactly when its index is larger than the cap of \(i\). This is truly D9 by the base budgets, and width exactly five: the second \(S\) tail point and all four fringe points are an antichain, and any antichain using the new chain contains no \(S\) and at most one chain name. The actual sharp absolute tails after \(S+B\) are `(4095,20479,53247,118783)` and `(13311,29695,62463,127999,259071)`, giving \((649948,455672)\) and \((921904,647216)\). A different actual target \(1<3\) attains \(3983616/4792452=47424/57053\) at tuple \((4,4,4,4)\) (absolute tail `(1023,17407,50175,115711)`), strictly below its four pure-type corners. Hence absent the sufficient sign pattern we must not replace the two-type chamber check by pure-type saturation.
+
+**Single-type endpoint lemma (separate from the proof above).** After reducing to one type with integer cap \(M\), a linear form in the late-subset moments \(m_k=\sum_{i_1<\cdots<i_k}\prod_j(g_{i_j}+j-1)\) need only use the \(s+1\) truly sorted corners. Indeed
+\[
+ \prod_{j=1}^{s}(x+g_j+j-1)
+ =\sum_{k=0}^{s}m_k x^{\overline{s-k}},
+\]
+where the bar means the rising factorial. This follows by splitting for each \(k\) the last factor into \(x+s-1-k\) and \(g_s+k\). Multiaffinity first reduces to artificial corners of a fixed index order. On any adjacent inverted \((M,0)\) there, its local polynomial is
+\[
+ (X+M)(X+1)
+ =\left(1-\frac{2}{M+1}\right)X(X+M+1)
+  +\frac{X(X+1)+(X+M)(X+M+1)}{M+1}.
+\]
+For \(M\ge1\) this is a convex mixture of the \(01,00,11\) factors without altering the other factors. Any linear form in the \(m_k\) inherits the mixture. A minimizing artificial corner with fewest saturated coordinates cannot have an inversion, since its \(00\) counterpart would also be a minimizer with fewer. The case \(M=0\) is trivial. This argument is for one type only and does not invalidate the real two-type countercontrol. No native catalogue change.
