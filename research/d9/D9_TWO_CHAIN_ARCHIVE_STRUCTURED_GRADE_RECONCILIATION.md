@@ -2858,3 +2858,34 @@ These two distinct native phase/mode \(0/0\) keys use the same [true six-head ar
 For either head, a genuine first exterior point missing \(c,R\) has no exterior predecessors and its full predecessor set is within \(\{a,b,u,v\}\). It lies in the complete original \(K_c\), so a mask strictly less than 15 would preempt the actual canonical seventh 15 after the first six real labels. Its mask must therefore be exactly 15 and forces all four small names early. This supplies the true three gates; the native weak-upset condition \(P\setminus\uparrow a=\{b,c\}\) supplies \(a\) early in the first-\(c\) gate, where \(b<c\) gives \(b\) early. The old same-law slot computations now apply unchanged. In particular when the first point has mask 15, \(z=h_c\le5,\ r=h_R\le7\) suffice; the old bound at \(z=5,\ r\ge z\) is \(99\). There is no need to read a further true successor relation of \(T\) into the caps. Thus \(3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)\ge15\) for each complete actual \(E\).
 
 Cid356 r1/r2 has precisely the originals \(\mathtt{012345768/012345678}\); cid351 r5/r13 has precisely \(\mathtt{012345687/012345786}\). All four put \(u\prec_T v\prec_T c\prec_T R\), so the three directions are genuine incomparable reversals. The true T39 application's normalized last triple \(15,39,15\) differs from that of same-physical cid351 r2/r6; normalization neither moves a physical point nor splices exterior orders. The common proof is a legitimate replacement, not a proof of any frozen weighted price.
+
+## R5 with actual seventh S13 or S15: one structured-finite replacement for all first supports
+
+This is a **structured-finite** extension of the [true R5/S13–15 approach](https://github.com/YinzhuCheng/one-third-two-thirds/blob/51d8194544b756ce55fa31529bf5545e67d68386/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2776-L2807), not another catalogue acceptance or a paper proof for all the exits. Let \(P\) be D9. Retain the genuine lower ideal \(H=(a,b,u,v,c,R,S)\) with complete predecessor masks \(D=(0,0,1,1,2,5,m)\) for \(m=13\) or \(15\), in physical order. Assume these are actually the first seven labels of the **complete** canonical \(K_c=P\setminus U(c)\), with its actual fixed first five, and every genuine exterior point is above \(a\). A selected seven-label induced shape is not sufficient. For an original reference with \(u\prec_T v\prec_T c\prec_T R\), the three incomparable reverse directions \(vu,cv,Rc\) give a single legal fixed price
+\[
+Q_E=5\delta_E(vu)+3\delta_E(cv)+2\delta_E(Rc),\qquad
+\delta_E(xy)=3N_E(x\prec y)-Z_E .
+\]
+
+**True first supports and finite input.** If the first point of a nonempty complete true exterior \(E=(e_1,\dots,e_n)\) misses \(c\), it lies in the complete \(K_c\) and has no exterior predecessor. Its complete predecessor mask is in \(H\); if that mask were less than \(m\), the point would be available after the actual first six and would preempt the actual seventh. If the point succeeds \(c\), there is no such \(K_c\) restriction. In either case its actual mask is a lower ideal of \(H\) containing \(a\).
+
+Let \(h_x\) be the number of exterior labels before the first actual exterior successor of \(x\), or \(n\) if none, so \(x\) may be inserted after \(j\) exterior labels exactly when its other predecessors have appeared and \(j\le h_x\). The number is a deadline, not a chosen insertion position. True degrees and head relations give
+\[
+ h_a=0,\quad 0\le h_b\le h_c\le4,\quad
+ 0\le h_R\le5,\quad 0\le h_u\le\min(h_R,h_S),\quad
+ 0\le h_v\le\min(5,h_S).
+\]
+For \(m=13\), take \(0\le h_S\le6\); for \(m=15\), take \(h_b\le h_S\le7\). For example \(c\) already has five incomparable head labels, and \(S\) has three or two respectively. A degree cap bounds the number of preceding exterior labels because none can be a predecessor of the head point, and no successor can precede the first one. Enumerate all integer vectors satisfying these bounds and keep only those with zero-mask \(M=\sum_{h_x=0}2^{x}\) (physical \(x=0,\dots,6\)) a lower ideal containing bit 0 and satisfying \((M\mathbin{\&}16)\ne0\) or \(M\ge m\). This is the exact first-support filter above (18 masks for \(m=13\), 15 for \(m=15\)). The all-zero vector includes the empty exterior. These conditions give a finite **envelope**; the calculation need not assume every retained vector is realized by a poset.
+
+**Reproducible short ideal/exterior recurrence.** Fix one vector, set \(L=\max_x h_x\), and initialize \((Z,A,B,C)=(1,0,0,0)\) at \((I,j)=(0,0)\); all other states are zero. Here \(I\) is the already inserted head ideal and \(j\) is the number of already emitted exterior labels. Process \(j=0,\dots,L\), with \(I\) in increasing mask order within a row:
+- For each missing head \(x\) with \(D(x)\subseteq I\) and \(j\le h_x\), add the state to \((I\cup\{x\},j)\). In its \(A,B,C\) components add an extra \(Z\) exactly when \(x\) is the right end of \(vu,cv,Rc\), respectively, and its left end is already in \(I\).
+- If \(j<L\) and every missing head \(x\) satisfies \(h_x>j\), add the unchanged state to \((I,j+1)\).
+
+Read \((Z,A,B,C)\) at \((127,L)\) and output \(3(5A+3B+2C)-10Z\). Every actual completion of a fixed \(E\) corresponds to one transition path; the fixed exterior suffix after \(L\) has no choices. Heads in one hole are still inserted as separate names in their true order. Thus the recurrence preserves the original law and all original multiplicities; it does not condition on a fictitious position or call any old certificate check.
+
+| True seventh | Retained deadline vectors, including zero | Minimum \(Q_E\) on the envelope |
+|---:|---:|---:|
+| 13 | 1,365 | 125 |
+| 15 | 1,210 | 114 |
+
+**True D37 calibration.** To either seven-head shape append complete strict masks \((37,165,421,941)\). The four exterior points form a true chain, the genuine canonical seven-head entrance is retained, width is three, and maximum incomparable degree is nine. The fixed \(E\) is therefore the whole exterior order. For \(m=13\), \((Z,N(vu),N(cv),N(Rc),N(ba))=(1430,330,283,1216,260)\), giving old \(3:2:1\) score \(-264\) and new \(Q_E=493\). For \(m=15\), these counts are \((1249,274,283,1037,260)\), giving \(-219\) and \(389\). Both calibrations have strict \(b\)-minority, which the replacement does **not** assume. They refute extending the earlier \(3:2:1\) price to all first supports, not the narrower paper D13/111 results. This all-support finite recurrence remains proof-bearing; no key, grade, or historical retirement count is assigned here.
