@@ -6732,3 +6732,23 @@ d_3&t& F_q\ \text{的下界，按 }q& \sum_q\rho(q)F_q\ \text{的下界}\\\hline
 **真控制与依赖变更。** \(H+511\) 是真 W4 \(\Delta7\)，\((Z,M,N_{34},N_{53},J)=(184,30,64,90,94)\)，此处 \(M=N(4<3<5)\)。\(H+95\) 的全 \(E\) 为 \((400,84,160,156,148)\)，其中一个真删 3 底的分数为 \(-1\)，不反驳本证的整 \(E\) 正性。放宽两私后各自外帽的真 W4 度十反控尾 \((87,607,1631,3679,7775,15967,32351)\) 有完整 \(E\) 数 \((6600,2214,2640,1746,-42)\)，不属 D9；不从此声称任何宽五推广。旧有限核的 15,444 个必要输入及其锐下界 94 保留为历史或锐界证据，本次纸笔换的是**原价严格正性**。此批恰解除两原键到**一个共享核**的两条判号依赖，不把 15,444 记作读取、调用或所有目录的核数。
 
 **Current W4:** paper **51,757 / 52,234 (99.08680%)**, structured finite **477**, unclassified **0**, accepted union **52,234 / 52,234 (100%)**. Remaining **0** aliases: `two_chain` **0 / 0**, `v_first` **0 / 0**. W5 unchanged.
+
+### W4 v_first cid48/r3：原一键一别名，F→P
+
+**固定输入与逐键净名单。** 以[写前现役 W4 275c608… L6734](https://github.com/YinzhuCheng/one-third-two-thirds/blob/275c608c10b5966d60642f2ecb0813a76bc5a4f6/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6734)为准，blob `dd0cb3ab4bf9680dd6b0dd501b35f0f7bf8f17fd`。冻结 085 `singleton_two_leaf/independent/packet.json` SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`，v_first phase/mode 0/0，`records[47].rows[2]`、flat283/ord284，唯一 `0213456`，完整物理头 `(0,0,1,1,5,7,21)`，原 colex `[[1,1],[2,1],[5,1]]`。规范入口 `(0,2,1,3)`，规范头 `(0,1,0,1,3,7,19)`。原价不改：δ(1,2)+δ(3,1)+δ(4,3)。
+
+完整净名单如下，字段按 `key,old,new,aliases`；原别名保 `[phase,cid,rid,H,word,mode,physical_colex]`。单行 compact JSON + LF SHA-256 `9aeea5b0a4ca2cc5f81f12c65c5ada40d48644174ddf6eeff0778bcdd72f9f19`。原 receipt codec 的 tagged／grouped raw／grouped full 三摘要 `f4a174269e8ef1a73e5f57301c9c9fe4466a08a4cd462e4145419ff41117de24`／`2c16b38f14f394d7f0eb87ab73bea436c3e32b7863bd69acaccf8604d5307cef`／`c61c4e2069359d54989b4f8ca9dfa6732a3d65c7fad80d77e479a09a9a1c615e`（后二者按 `[typed,aliases]`）。
+
+```jsonl
+{"key":["v_first",[0,[0,2,1,3],[0,1,0,1,3,7,19],0]],"old":"F","new":"P","aliases":[[0,48,3,[0,0,1,1,5,7,21],[0,2,1,3,4,5,6],0,[[1,1],[2,1],[5,1]]]]}
+```
+
+**排重与既有收据。** 全冻结库恰命中这一完整原别名，其[最后正式旧 F 票](https://github.com/YinzhuCheng/one-third-two-thirds/blob/742c35b2cd2bd8179c3df43cae487cd064dbb56b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5455-L5461)之后未有同一规范键 P，故入围后因已 P 剔除 **0 键／0 别名**；本键早已在 P∪F，不对覆盖重复计数。r4、同价异头 H23 与 W5 `two_chain` ord284/cid87r4 都是不同规范键，不作为交集，也不改变其等级。
+
+**独审整域拼接：按真完整 \(E\) 和字面真首，不按相似参考转价。** 置 \(H=(a,b,u,v,R,S,T)\)，保 \(J_E=\delta_{bu}+\delta_{vb}+\delta_{Rv}\)。头为真下理想；首外 \(F\) 的完整严格前驱都在头中。漏 \(a\) 就也漏 \(u,v,R,S,T\)，故其真实支持 \(\subseteq\{b\}\)、码至多 2；它会进入完整规范 \(K_v\)，在固定原四名后抢先于真实 D5，矛盾。故 \(a\) 强早。在每个真 \(E\) 中，限制 \(v\) 实际在首外之前，所得词恰是将 \(v\) 的槽截到早槽且不动其余名和 \(E\) 的全集。[R24 相同原评分的宽结构早窗](https://github.com/YinzhuCheng/one-third-two-thirds/blob/06f36cfc8ff4fe1c7f90250d7acef8f29f1cd5df/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L4926-L4947)只用 \(a,v\) 强早、\(h_R\le6\) 即给该层 \(J\ge57\)：迟 \(T\) 的同一真孔银行 \(18-3\min(h_R,k)\ge0\)，保全头早 57。\(h_R\le6\) 来自真头已有 \(b,v,S\) 三不比；不把字面首 9 的窄域锐界 144 搬成全域。空 \(E\) 或真首等 \(v\) 时，早层就是全 \(E\)。
+
+若真首漏 \(v\)，它属于完整 \(K_v\)。其码若小于 21 就不含末名 \(T\)，且会抢末真 D21；完整向下闭的真可能掩码恰为 \(21/23/39/55/85/87/119\)。字面 39 用[同原评分的首39整真外词证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e04f8617422bacacd154e0b90ab52b3c2f122f93/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L4915-L4924)，其中真实 \(T\) 晚孔下界非负、\(T\) 早且实际 \(v\) 晚逐词非负，合 \(J_E\ge57\)；该证明已含早 \(v\)，不再把早银行加一次。其余六个真实支持都等待 \(R\)，故 \(R\) 强早；在 **实际晚** \(v\) 的每个原词中 \(R<v\) 命中给 \(+2\)，另外两项各至少 \(-1\)，所以该层逐词非负，由同 \(E\) 一次性加早层 57。真首与实际早晚因此无遗漏也无重复，\(J_E\ge57\) 对完整 W4 原义务用纸笔成立，不需验原 1,849／784 个必要帽。
+
+**真宽四校准与依赖退出。** 给原 \(H\) 加四个彼此不比、各等全部七头的共同极大点（掩码 \(127^{\times4}\)），严格 D9、宽恰四，完整 \(K_v\) 的原头不变。任取一个真顶序的固定 \(E\)，\((Z,N_{bu},N_{vb},N_{Rv};N_{ba},N_{uv})=(69,33,19,36;15,54)\)，\(J=57\)；整律乘 \(4!\)。此处两旧率也严格（\(45<69,\ 162>138\)），但不是判号前提。仅此键原有限帽判号不再承重；不声称其他键依赖同时退役。W5 现役来源未经此项确认，W5账不动。
+
+**Current W4:** paper **51,758 / 52,234 (99.08872%)**, structured finite **476**, unclassified **0**, accepted union **52,234 / 52,234 (100%)**. Remaining **0** aliases: `two_chain` **0 / 0**, `v_first` **0 / 0**. W5 unchanged.
