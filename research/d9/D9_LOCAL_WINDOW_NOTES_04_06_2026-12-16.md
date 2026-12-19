@@ -3785,3 +3785,46 @@ To reproduce: accumulate the scaled rising-factorial terms by ordinary exponent 
 There are **175 polynomials, 109,945 nonzero coefficients, all positive**, and maximum total degree eight. Unscaled controls \((Z,N)\) are \((191,126)/(163,98)\) at zero hats and \((28568,13238)/(34403,15449)\) at the true sharp D9 caps, checked in every compatible order. The full head can always come first, so the denominators are positive. The positive constants show a **strict decrease** of \(N/Z\) for each listed lawful unit increase, without degree caps. This is not a statement for G23's \(G\), either \(T\), or an arbitrary poset.
 
 **D9 endpoint replay.** In G21 the certified increases allow \(h_v=3,h_G=5,h_R=h_S=\min(5,h_T)\) for each fixed \(h_T\). The preceding affine sink argument then removes \(h_T=6\) by comparing \(5,7\), leaving **7** tuples. For G23 fix \((h_G,h_T)\); take \(h_v=3,h_R=\min(h_G,h_T),h_S=\min(5,h_T)\). Of the 56 remaining tuples, for each fixed \(h_T\) remove the 12 cases with \(h_G>h_T\) that are interior between the breakpoints \(h_T,3,6\), using the affine sink \(G\); also remove \(h_T=6\) at \(h_G\le5\) by using endpoints \(5,7\) for \(T\) (six disjoint cases). The **38** remaining tuples give the same two sharp minima \(6619/14284,\ 15449/34403\) with the original recurrence and real sharp chains above. Thus 7/38 now has a standalone **structured finite** justification: 175 symbolic coefficient identities plus the endpoint evaluations. The preceding 656/830 route and its stated analytic scope remain valid; neither result proves the rejected general monotonicity claim, turns these finite certificates into a paper proof, or changes a native catalogue grade.
+
+### R10 TWO-SIDES: two fixed menus for the actual two-exterior chain head
+
+Use the two-side head in R7 CHAIN: core \(a=x_0<x_1<\cdots<x_r=T\), a head label \(v\) whose only strict head predecessor is \(a\) and which has no head successor, and genuine head-minimal incomparable sides \(b,c\) with first core successors \(x_s,x_q\), \(1\le s\le q\le r\). The head is a true lower ideal. Take \(r=3,4\), D9, and assume **every** complete actual exterior order \(E\) has \(d=h_T(E)=2\) and \(h_b(E)\ne h_c(E)\). Then each of the two fixed menus below contains a pair whose probability under the **full original law** is strictly in \((1/3,2/3)\):
+\[
+(v,T),(b,c),(a,b),(a,c),(v,x_{r-1}),\qquad
+   \text{plus either }(v,x_2)\text{ or }(c,x_1).
+\]
+The first menu has five distinct pairs when \(r=3\) because its two \(v\)-to-\(x_2\) entries coincide. The argument includes W4 and does not use a width filter for the finite sign check.
+
+**True fixed-word reduction and exact replay.** In a fixed actual \(E=(e_1,e_2,\ldots)\), add the relations \(e_1<e_2<\cdots\) for counting only. This neither changes the completions of \(E\) nor asserts that the outside points were originally comparable. The first two effective head supports then are \(D_H(e_1)\) and \(D_H(e_1)\cup D_H(e_2)\). They are nested true ideals missing \(v,T\), specified by core initial lengths \(j_1\le j_2\) and by the two side deadlines. For \(i=1,2\), point \(e_i\) waits for the first \(j_i\) labels of \(x_0,\ldots,x_{r-1}\), waits for \(b\) iff \(h_b<i\), for \(c\) iff \(h_c<i\), and for every earlier exterior point. The exterior names 3 through \(h=h_v(E)\) wait for the entire head except \(v\), because they succeed \(T\) but precede the first \(v\)-successor; name \(h+1\) waits for the whole head. If \(v\) has no successor in \(E\), append that last point formally after the whole counting model. Later exterior names, when present, are forced after the head and each earlier exterior label, so this normalization preserves all restorations.
+
+Reproduce the necessary hull by enumerating \(r=3,4\), \(1\le s\le q\le r\), \(2\le h\le7-r\), \(0\le j_1\le j_2\le r\), \(h_b,h_c\in\{0,1,2\}\) with \(h_b\ne h_c\). For \(i=1,2\) require \(j_i>s\Rightarrow h_b<i\) and \(j_i>q\Rightarrow h_c<i\). These are true head-ideal constraints. The upper \(h\) follows from the \(r+2\) head incomparabilities of \(v\). The hull has **1,903** rows (753 for \(r=3\), 1,150 for \(r=4\)); it conservatively includes rows not realizable under all prescribed physical conditions. No physical width or full-degree filter is needed. To count, start with one empty prefix at the empty ideal of the reconstructed predecessor masks. Append each name whose predecessors are all already placed, propagate counts into the resulting ideal, and add the prefix count to the appropriate comparison whenever its right name is appended after its left name; propagate those accumulated counts as well. At the full ideal these give the exact \(Z_E,N_{i,E}\), with all actual same-hole orders counted. In particular, this calculation does not need a floating-point convex-hull or LP answer.
+
+**Integer orientation certificate.** Write the six coordinates in the order displayed, with the extra pair last. A putative bad direction bit \(1\) means \(N_i/Z\ge2/3\), bit \(0\) means \(N_i/Z\le1/3\). Use signed numerators \(D_i=2Z-3N_i\) for bit \(1\), \(D_i=3N_i-Z\) for bit \(0\). On every row, the three low-branch expressions for \(vT,ab,ac\) have minima \(226,153,165\), so under original-weight mixing their bad bits must all be \(1\). For extra \(vx_2\), the high-branch expression has minimum \(111\), so that bad bit must be \(0\). The remaining patterns with a nonnegative integer weight vector and its least \(w\cdot D\) on the full 1,903-row hull are:
+
+| Extra pair | Bad bits | \(w\) | Minimum |
+|---|---|---|---:|
+| \(vx_2\) | 101100 | (0,1,0,0,1,0) | 111 |
+| \(vx_2\) | 101110 | (0,0,0,0,1,1) | 140 |
+| \(vx_2\) | 111100 | (2,2,1,0,3,1) | 57 |
+| \(vx_2\) | 111110 | (0,0,0,0,1,1) | 140 |
+| \(cx_1\) | 101100 | (0,1,0,0,0,1) | 372 |
+| \(cx_1\) | 101101 | (1,1,0,0,2,0) | 171 |
+| \(cx_1\) | 101110 | (0,1,0,0,0,1) | 372 |
+| \(cx_1\) | 101111 | (0,2,0,1,3,0) | 18 |
+| \(cx_1\) | 111100 | (0,0,0,0,1,1) | 32 |
+| \(cx_1\) | 111101 | (1,1,1,0,2,1) | 168 |
+| \(cx_1\) | 111110 | (0,0,0,0,2,1) | 285 |
+| \(cx_1\) | 111111 | (0,2,2,0,1,1) | 138 |
+
+For a single alleged bad direction pattern on the **whole** law, all its \(D_i\) would be nonpositive. But \(Z=\sum_E Z_E,\ N_i=\sum_E N_{i,E}\), and the **same** listed \(w\) gives \(w\cdot D_E>0\) on every true exterior order. Summing proves a contradiction without selecting a different comparison for different words. The independent integer replay reproduced the whole table. This is a structured finite mechanism, not a native catalogue grade.
+
+**Four-pair menu genuinely fails.** On the necessary hull, 124 rows fail the strict four-pair menu, of which 117 fail even the closed interval and seven merely touch the endpoint. These are hull counts, not counts of countermodels. The following genuine W4 models have a unique exterior word; physical labels are \((a,b,c,x_1,\ldots,T,v,e_1,\ldots)\) and all masks are complete strict predecessor masks. The tuples are \((Z,N_{vT},N_{bc},N_{ab},N_{ac})\):
+
+| Complete masks | Maximum incomparable degree | Exact original tuple |
+|---|---:|---|
+| `(0,0,0,1,11,31,1,27,155,511)` | 7 | (402,300,270,282,324) |
+| `(0,0,0,1,11,31,1,11,139,447,1023)` | 8 | (964,670,664,672,784) |
+| `(0,0,0,1,11,31,63,1,11,267,895,2047)` | 9 | (1700,1259,1140,1180,1360) |
+| `(0,0,0,1,11,31,1,3,155,511)` | 7 | (882,685,620,588,714) |
+
+The first three fail even closed balance for those four chosen pairs; the fourth isolates a genuine \(ab=2/3\) boundary. None refutes the conjecture. An abstract mixture of rows causing a failure of the five-pair menu with only \(vx_{r-1}\) added is not a true poset counterexample; no such realization is claimed here.
