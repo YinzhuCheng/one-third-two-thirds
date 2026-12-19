@@ -2097,3 +2097,64 @@ For this last case, the same bottom word with \(b\) in the last genuine early sl
 The empty word and all genuine first-point gates were exhausted. In the bare gates, early \(c\) before or after shared release and its actual first, second or third late holes partition the physical words. The strict \(A/B\) cutoff orders and equal cutoff are disjoint. The only payments between bottom words there use (i) the equal-hat first-late-\(c\) donor in the \(m=6,k=2\) corner, (ii) the longer-\(A\) first-late-\(c\) donor with \(b\) not last, within its fixed four-name early order, and (iii) the net 18 of a late-\(c\), early-\(b\) group with \(c\) remaining in hole 3. The first two apply to different hats, and the third to a different actual \(c\)-hole. They are not reused. When \(F\) follows \(c\), the separate 594 per actual \(i\) pays only that \(i\)'s 567, preserving the 153. The count is therefore \(J_E\ge0\) for every complete true exterior word and for each original alias, with no reweighting or change of physical hypotheses. If all three fixed inverse comparisons had probabilities strictly below \(1/3\) under the original linear-extension law, their positive weighted score would have strictly negative sum, a contradiction. No condition on the majority of \(b\) was added.
 
 These are the two original V311 small3 bindings (BIND L178/L179, audit L272/L273), not two canonical keys. The native proof-grade intakes and their later paper exclusions are tracked separately at each width. No historical flag or subdivision count is asserted to be an active-check retirement.
+
+## Ord526/527: the C15 two-alias key, original weighted three-score proof
+
+### Frozen entrance and genuine first exterior
+
+The frozen 085 native entrance is phase/mode \(0/0\), \(\mathtt{two\_chain}\), zero-based \(\mathtt{records[147].rows[6:8]}\) (flat 525/526). The true eight-name lower ideal \((a,b,u,v,c,5,6,7)\) has complete strict masks \((0,0,1,1,2,7,7,15)\). Ord526/cid148 r7 is \(\mathtt{01234756}\), physical colex \(\mathtt{[[11,3],[12,1],[13,2]]}\), and \((A,B,C)=(6,5,7)\). Ord527/cid148 r8 is \(\mathtt{01234765}\), \(\mathtt{[[11,3],[12,1],[14,2]]}\), and \((A,B,C)=(5,6,7)\). The three genuine inverse comparisons have original score \(J=3\delta(AB)+2\delta(BC)+\delta(Cc)=9[A\prec B]+6[B\prec C]+3[C\prec c]-6\), with \(\delta(xy)=3[x\prec y]-1\). The roof \(C\) strictly succeeds \(a,b,u,v\); the other roofs succeed \(a,b,u\) and \(c\) succeeds \(b\).
+
+The native \(P\setminus\uparrow a=\{b,c\}\), for the weak upset, makes all exterior labels strictly above \(a\). In fact every exterior label strictly succeeds \(b\). Otherwise choose a minimal exterior label \(F\) not above \(b\). Any exterior predecessor of \(F\) would also not be above \(b\), so there is none. Since \(c,A,B,C\) all wait for \(b\), its full support is contained in \(a,u,v\) and at most 13. It belongs to the full original \(K_c=P\setminus U(c)\); after the first seven named head labels it could be appended before \(C15\), then completed to a legal \(K_c\) order with a strictly smaller mask sequence. Thus \(b\) is early in every genuine exterior word, a statement about the entire exterior.
+
+Hold the complete real exterior order \(E\) fixed, and let \(h_x\) count its labels before the first actual exterior successor of \(x\) (or its full length if none). D9 gives \(h_A,h_B\le5,\ h_v\le4,\ h_c\le3,\ h_u\le\min(h_A,h_B,h_C)\); now \(h_C\le6\), since \(C\) has just three incomparable head labels. The empty word yields \((N,J)=(372,1134)\). For a first exterior point, give priority to its waiting for \(c\). Otherwise it is in \(K_c\), and if it also misses all roofs then its full support is contained in \(a,b,u,v\); any mask smaller than 15 preempts \(C15\) as above. Hence the only bare gate is 15. The nonbare gates wait for \(A\) and/or \(B\) without \(C\) (39,47,71,79,103,111), for \(C\) alone (143), or for \(C\) and at least one of the other roofs (175,207,239). These physical supports do not on their own certify a proposed tail's canonical prefix.
+
+### True first point follows \(c\)
+
+Here \(a,b,c\) are early. If \(C\) is early, so too are \(u,v\). The fixed matrices \((N,J)\) for the late order \(\emptyset,A,B,AB,BA\) are \((372,1134),(87,-135),(87,342),(28,108),(28,-144)\). As in the [C13 local slot proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9df46a758547b935234e879106be2b54795a2bcc/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L1961-L2099), \(P_{XY}=\sum_{j=1}^{h_Y}\min(h_X,j)\) counts true double-late layouts in the fixed indicated order, taking each legal same-hole sequence once. For \(\alpha=h_A,\beta=h_B\) the exact early-\(C\) sum is \(1134-135\alpha+342\beta+108P_{AB}-144P_{BA}\). For \(\alpha\ge\beta\) take \(\alpha=5\) to lower-bound it by \(459-396\beta+126\beta^2\ge171\) for integer \(\beta\in[0,5]\). For \(\beta\ge\alpha\), extending \(B\) increases the equal-window score \(1134+189\alpha-18\alpha^2\ge1134\).
+
+For actual late \(C\), \(b\) is already early. Thus \(b<C\) is satisfied throughout the genuine group, and the [C13 late-\(C\) fixed short matrices and slot bounds](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9df46a758547b935234e879106be2b54795a2bcc/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L1961-L2099) apply on the existing positions without changing the poset or canonical head. With \(u,v\) early, each true \(C_i\) has its own 594 net reserve; with early \(u\) and late \(v\) the fixed-\(v\) groups are nonnegative. Late \(u_i\) costs at most \(36(6+3i)+27\le567\) for \(i\le3\), and nothing thereafter. Use only the matching genuine \(C_i\) reserve, once, never the early-\(C\) 171. A sixth actual \(C\) hole is beyond both \(A,B\) windows, so \(BC\) holds and \(9[A\prec B]+3[C\prec c]\ge0\) word by word. This whole first-\(c\) gate gives \(J_E\ge171\).
+
+### All nonbare gates missing \(c\)
+
+**Waits for \(A\), not \(C\).** Late \(B\) gives at least 3 per word. If both roofs are early, exchange their true early slots in the same \(E\); their head predecessor sets are identical and both slots precede every exterior label. The resulting pairs have score at least 9 for late \(C\) and at least 3 for early \(C\), late \(c\). When \(c,C\) are both early this is the all-early group, worth 1134, which is retained.
+
+**Waits for \(B\) alone among the roofs.** If \(A\) is early use the same exchange. If both \(A,C\) are late, \(BC\) holds and the score is \(3[C\prec c]\ge0\). If \(A\) is late and \(C\) early, the only negative combination is late \(A\) alone, \((87,-135)\); \(cA,Ac\) each give \((19,9)\). The all-early 1134 pays at most \(5\cdot135\), leaving 459.
+
+**Waits for \(C\) alone.** Now \(a,b,u,v,C\) are early; put \(x=h_A,y=h_B,z=h_c\), where \(1\le x,y\le5,\,1\le z\le3\). Without late \(B\), the all-early 1134, one-name contributions \(-135,333\) per genuine \(A,c\) slot respectively, and \(cA,Ac\) at 9 each give at least \(459+333z\). For \(B\) at its actual slot \(j\), write
+\[
+P=\min(x,j),\ Q=(x-j+1)_+,\quad
+P'=\min(x,j,z),\ Q'=(\min(x,z)-j+1)_+,\quad L=z+[j\le z].
+\]
+The true fixed-\(j\) score is
+\[
+342+108P-144Q+L(114+48P-24Q)+48P'-24Q'.
+\]
+The fixed head has \(B:(87,342),AB:(28,108),BA:(28,-144)\), \(cB,Bc\) each \((19,114)\), and each late three-name order contributes eight words and \(48\) or \(-24\) according as \(AB\) or \(BA\). The genuine \(B\)-split of the \(c\) window is reflected in \(L\), and the extra split by \(A\) in \(P',Q'\); both same-hole roof orders have been kept. At \(j=1\), taking \(x=5\) gives \(-180+18z\). For \(j\ge2,x<j\) use \(Q=0\); for \(j=2,x\ge2\), use \(P=2,Q\le4,Q'\le2\), giving at least \(-18+114-48>0\); for \(j\ge3,x\ge j\), use \(P\ge3,Q\le3,Q'\le1\) for a positive bound. The result is \(279+351z\ge630\).
+
+**Waits for \(C\) and at least one other roof.** If \(C,A\) are the two required roofs, with \(x=h_B\ge1,z=h_c\ge1\), the score is \(1134+333z+342x+114(zx+\min(z,x))\ge2037\). If \(C,B\) are required, with \(x=h_A\ge1\), it is \(1134+333z-135x+9(zx+\min(z,x))\ge846\), by decreasing \(z\) to 1 and then using \(x\le5\). The factor \(\min(z,x)\) counts the second genuine order in a shared room for \(c\) and the unforced roof. If all roofs are required, only \(c\) can be late, so the score is at least 1467. These follow from the C15 short matrices just listed, not C13 head constants.
+
+### Bare 15: only local slot algebra is transported
+
+Here \(a,b,u,v\) are early and the first exterior misses \(c,A,B,C\). Keep the original \(E\) and true bottom word obtained by deleting the roofs. Let \(m,d\) be common and \(A\)-private window lengths before inserting \(C\). At shared position \(i\) put \(M=m+1,\ D=d,\ p=i\) in the [exact true slot formula](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9df46a758547b935234e879106be2b54795a2bcc/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L1961-L2099)
+\[
+S=M(M+1)(3\epsilon-\tfrac32)+6p(M+1)+D[M(3\epsilon-6)+6p],\qquad
+\epsilon=[C\prec c].
+\]
+Write \(F_i=S(1)\) and \(G_i=S(0)\). Extra \(B\)-private positions in the opposite window order have \(AB\) and are nonnegative wordwise. Once all \(B\) slots precede \(C\), \(BC\) holds and the score again is nonnegative wordwise.
+
+If \(b\) is not the last of \(a,b,u,v\), one of \(u,v\) follows it; \(C\) already waits for that later early label. The extra real condition \(b<C\) does not change any of the local slot options. The entire [C13 bare accounting](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9df46a758547b935234e879106be2b54795a2bcc/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L1961-L2099) therefore applies in those very bottom words, retaining the actual \(c\) position and same-hole orders. The equal-hat \(m=6,k=2\) bank at \(c\) immediately after \(F\) is worth 432 and pays only the equal-hat early-\(c\) debt. The separate strictly longer-\(A\) account uses the one \(c\)-immediately-after-\(F\) word and its \(Q_s\) payment, once per fixed \(E\) and four-name early order. They are disjoint by the window order. No old early-order exchange is reused; no late-\(b\) group is present.
+
+If \(b\) is last, remove only the C13 position with \(C\prec b\), since it is genuinely unavailable. For equal hats and longer \(B\) this position was itself nonnegative and formed no part of their actual common-window repayments. For strictly longer \(A\) the remaining accounts are:
+- If \(c\) is early, \(c\) follows \(b\). With \(m=h_B+2,\ d=h_A-h_B,\ m+d\le7\), the real first three positions give \(F_1+G_2+G_3\ge54+\tfrac{27}{2}(m-3)(m-4)\ge54\), by substitution using \(d\le7-m\). Later positions \(i\ge4\) retain their nonnegative \(G_i\).
+- When \(c\) is in the first late hole, the real positions instead give \(F_1+F_2+G_3\), with \(F_2-G_2\) equal to three per word, so the bound 54 still holds.
+- When \(c\) is in the actual second or third late hole, the first real shared position before \(c\) gives \(F_1\ge24\); the other before-\(c\) terms grow, and an after-\(c\) shared position is at least fourth and uses the same positive \(G_i\) as in C13. There is no missing pre-release debt.
+
+The sixth \(C\) hole, if present, is again beyond the \(A,B\) windows. Thus this whole bare gate is nonnegative in each real \(E\). This transfer does not delete \(b<C\) from the poset, replace the true canonical entrance, or infer that any modified head belongs to D9. The gates are exhaustive. Taking the integer sum over true \(E\) under each original alias yields nonnegative total score; three inverse probabilities strictly below \(1/3\) would instead make its fixed positive weighted total strictly negative.
+
+### True controls
+
+The width-four, degree-nine first-\(c\) chain tail \((159,415,959,1983,4031)\) gives \((N,N(ba),N(AB),N(BC),N(Cc);J)=(1317,456,444,477,405;171)\) for ord526, not strict minority. For ord527 the physically exchanged tail \((159,415,991,2015,4063)\) attains the same score. No sharpness for both aliases of the unchanged first tail is claimed.
+
+The genuine width-four, degree-eight tail \((175,191,207,223)\) gives whole-law \(N=13376,\ N(ba)=4432,\ J=37824\) for each alias, with hits \(6688,6944,5408\) and a true physical interchange of roof names and the affected exterior labels. This is strict minority.
+
+The chain \((15,383,895,1919,3967,8063)\) has genuine width five, degree nine and six \(C\) holes. Only the first exterior point of support 15 lies in \(K_c\); there it is a same-mask maximal alternative to the named \(C\), so the prescribed head can be chosen. That real exterior word gives \(N=3444,\ N(ba)=1142,\ J=13086\), with three hits \(1722,2757,570\). The example verifies the sixth-hole interpretation; the proof is not a table of such examples.
