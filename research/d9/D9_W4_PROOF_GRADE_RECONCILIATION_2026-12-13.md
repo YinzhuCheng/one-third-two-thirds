@@ -4384,3 +4384,25 @@ The preceding head-ideal/position recurrence evaluates \(3(N_{vu}+N_{Sv}+N_{RS}+
 **Real models.** True W4 D9 \(H\) with a common full-support 255 top gives exact zero-vector counts \((Z,N_{vu},N_{Sv},N_{RS},N_{GR})=(251,71,110,152,93)\), hence 274. True single exterior supports 223, 247 and 119 give the other three minima. Support 19 is a genuine W4 degree-7 geometry with score 1066 on the fixed names, but first loses the frozen entry by strictly preempting *the eighth* point (19 < 87); it is included only in the wider sign test. A genuine extra support 87, kept as a separately named point, has score 836. The new same-key rerun is evidence for this one admission, not another key, a P change, or retirement of a historical call.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **304**, unclassified **197**, accepted union **52,037 / 52,234 (99.62285%)**. Remaining **262** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **194 / 258**. W5 unchanged.
+
+### W4 phase-0 v-first cid65/r1 (ord357): frozen score U→F
+
+One exact W4 U key and its complete sole alias, v_first rank 2 in the preceding 194-key / 258-alias family. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[64].rows[0]` and flat 356. Raw word `01234567`, colex `[[3,1],[5,1],[8,2],[11,2],[14,1]]`; physical and normalized \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,3,3,7,23)\), tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,7,23],0]]`. Compact JSON+LF SHA-256: typed `8a0644de1bb6a9b7b7b48ebafd8b6bba5844608cc4680f57401272d4a5a715a5`; full raw `5504acee61228c7ef8b741614395f4a9e1273c98b7a78c776f05dc84dc483d37`; full colex `860e642d2a74844b489e709e2e0cf728c8e7fdc0315ff34f3de8ecd4ba8ec869`. The true D23 point \(T\) waits for \(R\) and misses both \(S,G\); no transfer from cid64's D19 or cid69's D87.
+
+**Exact original price.** \(J=\delta(vu)+\delta(Rv)+2\delta(SR)+2\delta(GS)+\delta(TG)\). Fix the complete actual exterior \(E\) of the head ideal. Keep true edge monotonicity of individual deadlines, with D9 head caps `(0,6,5,3,5,4,5,6)`. The first exterior point in W4 must meet the true four-antichain of mask 232, implying \(h_a=0\) and, by actual closure, meeting the antichains of masks 60 and 120. If it misses \(v\), complete \(K_v\) is relevant; its full predecessor support is in the head. If it waits for \(T\), the support is at least 128; otherwise mask 232 forces it to wait for \(S\) or \(G\), hence the support is at least 35. Thus the fifth-position D3 and eighth-position D23 first-support tests give no additional eliminations on this W4 envelope. Include the all-zero vector once.
+
+Apply the exact head-ideal/exterior-position recurrence with named same-slot orders counted separately. The score is \(3(N_{vu}+N_{Rv}+2N_{SR}+2N_{GS}+N_{TG})-7Z\). Independent head-word/weak-increasing slot counting agrees with the ideal recurrence. Necessary W4 envelope:
+
+| Genuine first class (zero listed separately) | Named hats | Minimum \(J\) |
+|---|---:|---:|
+| All zero | 1 | 494 |
+| Waits for \(v\) | 4,969 | 174 |
+| Misses \(v\), waits for \(T\) | 90 | 594 |
+| Misses \(v,T\) | 1,785 | 756 |
+| Total | **6,845** | **174** |
+
+Keeping \(h_a=0\), the physical heads, true edges and D9 caps, the sign test can omit the width and canonical support filters together: 4,970 early-\(v\) hats (including zero) and 14,910 late, minima 174 and 170, or **19,880** total. This enlarged positivity domain does not broaden the native catalogue entrance. In the genuine W4 D9 model with tail `(31,287,831,1855,3903,8063)`, the complete \(K_v\) retains the actual canonical head, and \((Z,N_{vu},N_{Rv},N_{SR},N_{GS},N_{TG})=(6855,2992,3005,1964,1696,2736)\), giving 174. The true D9 tail `(19,311,823,1919,3967,8063)` realizes 170 but has width five and strictly preempts the actual eighth D23; it is a witness for the widened **sign** envelope only, not a W5 catalogue entry. A fixed bottom-word subgroup of the true D223 exterior can score \(-17\) while the full word scores 691; partial-word positivity is not used.
+
+Grade **F**, no W5/source transfer, paper claim, or historical-call retirement.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **305**, unclassified **196**, accepted union **52,038 / 52,234 (99.62477%)**. Remaining **261** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **193 / 257**. W5 unchanged.
