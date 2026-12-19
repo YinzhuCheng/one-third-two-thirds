@@ -3321,3 +3321,91 @@ Three genuine extended T55 controls realize the three missed guard pairs. From t
 | \((0,1,0,0,1,7,2,8)\) | \(S,T\) | \((6146,2840,2200,1562,2024;-92)\) |
 
 All three are truly width four with maximum incomparable degree eleven, not counterexamples within the native D9 input. In the first two the first external D5 can really preempt the larger original \(K_v\) prefix; in the third the first exterior mask 13 involves \(v\) and the full \(K_v\) is unchanged. Their negative signs limit these guard choices on the specified relaxed domain, not the conjecture or arbitrary other routes. Minimality is only relative to this explicit switch lattice and monotone baseline. It is not a claim of global mathematical minimality or a replacement for either existing signed finite kernel.
+
+## R6 reviewed mechanisms: a single deadline, low gates and directed gap
+
+### MIN: one true deadline gives a sharp original \(v\prec T\) margin
+
+Let \(H_g=(0,0,1,1,g,23)\) be an actual lower ideal of physical names \((a,b,u,v,R,T)\), \(g=7\) or 5. Fix a complete true exterior \(E\) and write \(h=h_v\) for the number preceding the first exterior successor of \(v\), or \(|E|\) if there is none. No width, canonical-prefix, exterior-above-\(a\), or other deadline restriction is needed. The following bounds hold in each full exterior fiber under the displayed deadline condition, and therefore unconditionally when that condition holds for every exterior:
+| Head | \(h\le5\): lower \(N(v\prec T)/Z\), lower \(3N-Z\) | \(h\le6\): lower \(N(v\prec T)/Z\), lower \(3N-Z\) |
+|---|---|---|
+| H7 | \(11/29,\ 4\) | \(11/32,\ 1\) |
+| H5 | \(5/13,\ 6\) | \(15/43,\ 2\) |
+
+Delete \(v\) and fix an actual base word retaining all other head names and \(E\). The only true head prerequisite of \(v\) is \(a\); it has no head successor. If the first true exterior successor of \(v\) is before \(T\), every legal recovery hits. Otherwise \(T\) follows the other four remaining heads; let \(p\) be the number of exterior letters before \(a\), \(k\) the number between \(a,T\), and \(m=3\) for \(b\prec a\), \(4\) for \(a\prec b\). The exact recovery counts are
+\[
+ (N,Z)=(m+k,\;m+h-p+1).
+\]
+The \(p\) correction is essential when exterior letters can precede \(a\). For instance the true base \(e,b,a,u,R,T\) with an additional isolated \(e\) has \(N=3,Z=4\), not \(4/5\). No monotonicity of \(k\) when changing another cutoff is needed.
+
+The independent all-five-heads-early bank has one \(b<a\) base in each head, and two respectively three \(a<b\) bases for H7/H5. It contributes \((N,Z)=(11,14+3h)\), respectively \((15,19+4h)\), which give the displayed bounds at the appropriate end of the \(h\)-range. In every other base with \(T\) before the first \(v\)-successor, \(k\ge1\), \(a<b\), or \(p\ge2\) gives a ratio at least \(4/(h+4)\), \(4/(h+5)\), or \(3/(h+2)\), respectively. The only remaining bases have \(p=1,k=0,b<a\); their initial segments are \(e_0,b,a,u,R,T\) or \(b,e_0,a,u,R,T\), with the same actual exterior suffix. Move the true minimal \(a\) just before \(b\), obtaining distinct legal donor bases \(e_0,a,b,u,R,T\) and \(a,b,e_0,u,R,T\), neither all-head-early. Their counts paired with the corresponding debt give ratios \(7/(2h+7)\) and \(8/(2h+8)\). All these ratios beat the relevant stated floor for \(h\le5\) or \(h\le6\), as checked just at 5 or 6 because they decrease in \(h\). Thus the other groups all have nonnegative original score and preserve the floor; sum the actual extension numerators and denominators, not equally weighted base words or exteriors.
+
+For sharp realizations take \(h\) consecutive chain points, each missing only \(v\) among \(H_g\), with complete masks \(55+\sum_{j<i}2^{6+j}\), \(i=0,\ldots,h-1\), then four incomparable common tops with complete mask \(2^{6+h}-1\). In fixed top order the H7/H5 count triples \((Z,N,3N-Z)\) are \((29,11,4)/(39,15,6)\) at \(h=5\), \((32,11,1)/(43,15,2)\) at \(h=6\), and \((35,11,-2)/(47,15,-2)\) at \(h=7\). The full law multiplies by \(4!\). These are width four with \(\Delta=4+h\); the complete \(K_v\) retains the real heads. Thus 6 is the sharp largest integer single-cutoff guarantee for positivity in this enlarged setting, and the negative \(h=7\) score is outside D9. In a separate fixed switch menu that uses the D9 residual \(h_v\le5\) (other head caps, width-first-support and complete \(K_v\) each separately optional), that switch is the unique inclusion-minimal sufficient choice, since it alone suffices and the \(h=7\) model passes the other switches. This menu statement does not make 5 the optimal continuous or integer cutoff, and changes no proof grade.
+
+### LOW: two real first supports for the original two-term score
+
+Use the actual ideal \(H_g=(0,0,1,1,5,5,g,55)\) in physical names \((a,b,u,v,R,S,G,T)\), with \(g=21,23\). The score in this section is \(J_E=3(N_{ub}+N_{GT})-2Z_E\), not just the single pair probability. These statements concern **each prescribed true exterior with the named first support**. They do not give an unconditional score if other first gates occur.
+
+**True first support 47: exact three-window formula and paper minima.** The five true early names are \(a,b,u,v,S\); put \(r=h_R,L=h_G,M=h_T\), where \(1\le r\le\min(L,M)\). The possible additional early sets in the first hole are \(RGT,RG,RT,R,\varnothing\). The corresponding short counts \((Z,N_{ub},N_{GT}\text{ when both early})\) are
+\[
+ (191,126,123)/(163,98,95),\quad (105,72)/(81,48),\quad
+ (58,36),\quad(48,30),\quad(15,8)
+\]
+in the order above (slash separates \(g=21,23\)). In the group with both \(G,T\) late and \(R\) early, their earliest later gap is \(s=1\); if \(R\) is also late, fix its true gap \(s=1,\ldots,r\), with \(R\) before both on that same hole. Put \(a_s=L-s+1,b_s=M-s+1\). Let \(P_s,Q_s\) count the actual orders \(G\prec T,T\prec G\) for these late placements. Their total is \(a_sb_s+\min(a_s,b_s)\). If \(a_s\le b_s\), \(P_s=a_sb_s-\binom{a_s}{2}\) and \(Q_s=\binom{a_s+1}{2}\); if \(a_s\ge b_s\), \(P_s=\binom{b_s+1}{2}\) and \(Q_s=a_sb_s-\binom{b_s}{2}\). Each real shared-hole order is counted, and the case data involve only the stated late gaps, not a fictitious order on exterior successors. Combining the actual early classes gives
+\[
+ J_E=A_g+B_gM-8L+(138P_1-6Q_1)+\sum_{s=1}^r(39P_s-6Q_s),
+ \qquad (A_g,B_g)=(365,321)/(253,225).
+\]
+
+If \(L\le M\), then \(P_s\ge Q_s\ge1\), and the distinct banks yield at least \(A_g+B_g-8+132+33=843/635\) even without D9. If \(L>M\), the D9 bound \(L\le L_{\max}=5/6\) (with \(r\le6,M\le7\)) gives \(B_gM-8L\ge B_g-8L_{\max}\). The single \(R\)-early bank is \(6M(12M+11-L)\ge6(23-L_{\max})\). The \(R\)-late summand at \(s\) is \((3b_s/2)(15b_s+11-4a_s)>0\), and its first summand is at least \((3/2)(26-4L_{\max})\). The sum is therefore at least **763 for G21 / 535 for G23** and reaches it at \(r=M=1,L=L_{\max}\). This proof splits the two window orientations; it does not assume a single monotonicity formula across \(L=M\). A genuine local debt already occurs with the sole tail 47: the true tied order \(R,T,G\) gives \(-6\) in its 15-word short bank, while \(R,G,T\) gives \(39\). The whole exterior is still positive.
+
+**True first support 15: four-window finite receipt.** This releases \(S\) with \(1\le h_S\le \min(5,h_T)\). Use \(h_R\le\min(h_G,h_T,6)\), \(h_T\le7\), \(h_G\le5/6\), and positive late caps on the four names \(R,S,G,T\). A direct reproducible count is to enumerate each true head extension and each initial 0-hole segment containing the actual first support. For its remaining labelled sequence let \(F_0(1)=1\) and other entries be zero; for each next name \(i\) use \(F_{\rm next}(j)=\mathbf1[j\le h_i]\sum_{p\le j}F_{\rm prior}(p)\) on positive gaps, with the empty sequence contributing one. Sum \(Z,N_{ub},N_{GT}\) with the actual head order for the pair indicators. This agrees with the full ideal/gap recurrence and counts the legal named same-hole orders. The 340 and 455 vectors give minima **861 and 593**. The width assumption is not used for these conditional results, but this four-window proof is still finite.
+
+All four minima have true W4/D9 realizations: append \((47,447,959,1983,4031)\) for G21 and also 8127 for G23; use 15 instead of 47 for the four-window minima. Each tail is a true chain with the displayed first support:
+| First gate | \(g\) | \((Z,N_{ub},N_{GT})\) | \(J_E\) |
+|---:|---:|---|---:|
+| 47 | 21 | \(964,606,291\) | 763 |
+| 47 | 23 | \(1033,628,239\) | 535 |
+| 15 | 21 | \(1197,716,369\) | 861 |
+| 15 | 23 | \(1292,747,312\) | 593 |
+
+At first 15, two real chains \((15,287,799,1823,3871)\) and \((15,303,815,1839,3887)\) have identical \((h_G,h_T)=(5,5)\) but \((h_R,h_S)=(1,5)\) and \((5,1)\). Their scores are \(9055,6685\) for G21 and \(8163,5993\) for G23, with actual width four and degree at most nine. The individual release order matters. On the **specific** out-of-D9 ray \(r=M=1\) (and \(h_S=1\) for first 15), the first nonpositive values as \(L\) increases occur at \(44,33\) for first 47 and \(27,21\) for first 15 (G21, G23 respectively). These are chain-ray limits, not first failures over every extended window. They can be reproduced by appending the chain whose \(j\)-th point strictly follows all previous chain points and precisely the head names with \(h_i<j\). No catalogue entry or conjecture counterexample is claimed.
+
+### GAP: directed cutoff gap, and a structural sufficient entrance
+
+Use the same actual eight-head ideals as LOW, now requiring each true exterior minimum to wait for the five head marks \(a,b,u,R,S\) (hence all exterior points do). Here the object is the original **single probability** of \(G\prec T\). For a fixed complete true exterior write \((m,n,t)=(h_G,h_T,h_v)\); D9 gives \(m\le5/6\), \(n\le7\), \(t\le3\), all nonnegative. Define
+\[
+ W(m,n)=mn+\min(m,n),\qquad A(m,n)=\sum_{k=1}^n\min(m,k).
+\]
+These count the real labelled G/T placement pairs and the \(G\prec T\) hits when both are late. In a shared hole the pair contributes two orders and one hit. If \(v\) is early, the exact contribution is
+\[
+ (Z,N)=\bigl(Z_0+58m+Z_1n+48W,\;N_0+Z_1n+48A\bigr).
+\]
+If \(v\) occupies its actual late hole \(j=1,\ldots,t\), use the fine windows \(m'=m+\mathbf1[j\le m]\), \(n'=n+\mathbf1[j\le n]\) created by splitting that real \(v\)-hole. The contribution is
+\[
+ (Z_j,N_j)=\bigl(z_0+10m'+z_1n'+10W(m',n'),\;n_0+z_1n'+10A(m',n')\bigr).
+\]
+The short moments \((Z_0,N_0,Z_1;z_0,n_0,z_1)\) are \((191,123,105;28,18,18)\) for G21 and \((163,95,81;24,14,14)\) for G23 (the short early-head tables are the same physical ones as in the preceding equal-window mechanism). The sum is over these disjoint real \(v\) positions and its early group.
+
+All 192 G21 and 224 G23 integer triples in the D9 box are **realizable**: append an exterior chain and give its \(k\)-th point all previous exterior chain points and the five head marks as predecessors, also \(G,T,v\) exactly when \(k>m,n,t\) respectively. The indegrees and the chain/cutoffs are actual. The exterior points miss only the three exceptional marks and all true degree budgets are met. Each resulting poset has width four: the head has a four-antichain, and an antichain meeting the exterior has at most one chain point with at most three head incomparables. The independent full head-ideal count agrees with the formulas on all **416** triples. Thus minima and maxima of the exact fractions in the stated boxes are sharp, not merely relaxed.
+
+| Directed cutoff domain | G21 range | G23 range |
+|---|---|---|
+| \(m-n=0\) or \(1\) | \([177/373,\;123/191]\) | \([109/265,\;137/235]\) |
+| \(m-n=2\), and \(n\ge1\) for G23 (all \(n\) for G21) | \([59/157,\;363/830]\) | \([186/529,\;1601/3871]\) |
+
+The extrema in the second row occur at \((m,n,t)=(2,0,3),(5,3,0)\) and \((3,1,3),(6,4,3)\), respectively. In the G23 missing case \(m=2,n=0\), \(t=0\) is safe (95/279); \(t=1,2,3\) fail, with \((Z,N)=(333,109),(387,123),(431,137)\), realized by tails \((183,447),(183,439),(183,439,1015)\). The opposite direction already fails at \((0,1,0)\): one true point of mask 127 gives \(228/296\) or \(176/244\), above \(2/3\). G21 at the next positive gap 3 can fail with \((183,447,959)\), \(141/433\).
+
+**Paper check of the gap-2 sign and its correction.** For \(m=n+2\), the early lower/upper margins \(3N-Z,2Z-3N\) are \(24n^2+80n+62,\ 24n^2+227n+245\) for G21; for G23 they are \(24n^2+32n+6,\ 24n^2+251n+273\). For late \(v\), write \(r=n'\), \(d'=m'-n'\). Correct per-hole polynomials are:
+| Head | \(d'\) | \(3N_j-Z_j\) | \(2Z_j-3N_j\) |
+|---|---:|---|---|
+| G21 | 2 | \(5r^2+11r+6\) | \(5r^2+47r+42\) |
+| G21 | 3 | \(5r^2+r-4\) | \(5r^2+67r+62\) |
+| G23 | 2 | \(5r^2+3r-2\) | \(5r^2+51r+46\) |
+| G23 | 3 | \(5r^2-7r-12\) | \(5r^2+71r+66\) |
+
+The \(d'=3\) cells have only \(j=n+1,n+2\). For G21 their combined debt is at most eight against at least 62 in the early group. For G23 with \(n\ge1\), the early bank is at least 62; if a late hole exists the first gives at least 24 and the two exceptional cells together cost at most 28. For G23 at \(n=0\) the total lower margin is exactly \(6-12\min(t,2)-2(t-2)_+\), isolating the true obstruction above. Upper margins are all positive. These sign arguments do not need the D9 caps; the sharp *numerical intervals* in the table use the D9 box. Distinct exterior words always return with their original integer counts.
+
+**Structural version, including two incomparable private successors.** In addition to the common five-mark gate, assume \(U(G)\subseteq U(T)\), at most two private points \(D=U(T)\setminus U(G)\), and that every exterior point outside \(U(T)\) is below every member of \(D\). For G23 only when \(|D|=2\) also require at least one exterior point outside \(U(T)\). If the first \(T\)-successor is common, the cutoffs coincide. Otherwise, any exterior point after it but before the first \(G\)-successor is private: all non-\(T\)-successors already preceded that first private point. Hence \(0\le m-n\le2\), and for G23 at gap 2 the additional nonempty early part forces \(n\ge1\). This applies to every actual \(E\), including if a successor is absent. The sharp structural probability intervals are **\([59/157,123/191]\) for G21 and \([186/529,137/235]\) for G23**. At the G21 lower end one can use the true tail \((183,439,1015)\). The G23 lower end is realized by \((55,439,439,2047)\), the two equal-mask 439 points are real incomparable private successors; true full counts \((Z,N)=(2116,744)\). The upper ends use the earlier equal-window sharp models.
+
+Each structural restriction matters for this fixed pair in the tested formulation. Dropping the inclusion allows the tails \((55,375,1015)\) with probabilities \(727/1021,607/901\); dropping the private bound allows the three-private G21 chain above. Without the common-nonsuccessor-before-private requirement, G21 tails \((183,439,55,1087,3135)\) or \((183,183,55,1087,3135)\) give \(407/1226<1/3\), with respectively two comparable or two incomparable private points. For G23 if two private points are allowed with no non-\(T\)-successor, the real incomparable tail \((183,183)\) gives \((Z,N)=(774,246)\), probability \(41/129\). These are true extended fixed-pair countercontrols, not refutations of existence of a balanced pair, and none changes a native proof grade.
