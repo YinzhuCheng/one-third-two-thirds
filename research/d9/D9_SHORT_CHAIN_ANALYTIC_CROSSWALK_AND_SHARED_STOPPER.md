@@ -2542,3 +2542,35 @@ The actual positive finite baseline independently bound this exact alias in V314
 | \((47,575,1855,4031)\) | \((9523,3054,5240,4214,9316)\) | \((9369,3054,5240,4060,9162)\) |
 
 They have actual widths four and five, respectively, both with degree nine and strict original \(b\)-minority. The second has authentic first exterior 47. The +108 and +154 differences are precisely the original removed words, each worth one.
+
+### Native ord269/270 / cid83 r2+r3: two true 47 sisters and the same original three inverses
+
+**Exact original entrance.** Frozen 085 \(\mathtt{two\_chain}\), phase/mode \(0/0\), zero-based \(\mathtt{records[82].rows[1:3]}\), flat positions 268/269. The true physical eight-head lower ideal \((a,b,u,v,c,R,6,7)\) has complete strict masks \((0,0,1,1,2,3,47,47)\). Ord269/cid83 r2 has original literal \(\mathtt{01235476}\), and ord270/cid83 r3 has \(\mathtt{01235467}\); each has physical colex \(\mathtt{[[3,1],[8,1],[9,1]]}\). Take the first 47 name of the actual original word as \(X\) (physical 7 or 6 respectively), and the other as \(Y\). Both sisters truly wait for \(a,b,u,v,R\). This includes \(R<X\); no edge is removed. The original inverses are \(vu,cR,Rv\), with
+\[
+J=\delta(vu)+\delta(cR)+\delta(Rv),\qquad \delta(xy)=3[x\prec y]-1.
+\]
+No comparison involving the roofs is added to the price.
+
+**True partition of each outside order.** Keep \((a,b,u,v,c,R,X)\) as a true seven-name lower ideal and put the physical \(Y\) into the full exterior word \(E\), together with all other genuine exterior labels. Do not reselect the original canonical order, change any relation, or reweight any completion. Every originally exterior point is strictly above \(a\) by the native \(P\setminus\uparrow a=\{b,c\}\), and \(Y\) is also above \(a\). In particular the first exterior point \(F\) exists and \(a\) is early. If \(F=Y\) or \(F\) succeeds \(X\), then \(F\) succeeds \(u,v,R\). Otherwise, if \(F\) misses \(c\), it belongs to the full original \(K_c=P\setminus U(c)\), has no predecessor in \(E\), and misses \(X\). Its complete strict predecessors thus lie among \(a,b,u,v,R\), with mask at most 47. A smaller true mask after the six original core names would strictly preempt the first 47 in the complete \(K_c\) order. Hence in this case its actual mask is 47 and it succeeds \(u,v,R\). The two gates, \(F\) succeeding \(c\), and \(F\) missing \(c\) but succeeding \(u,v,R\), exhaust \(E\).
+
+The fixed true short-head counts, with the indicated late names reinserted after the early block, are
+\[
+\begin{array}{c|r|rrr|r}
+\text{early names}&N&vu&cR&Rv&J\\
+a,b,u,v,c,R,X&88&44&38&37&93\\
+a,b,u,v,c,R&70&35&38&30&99\\
+a,b,u,v,R&18&9&0&7&-6
+\end{array}
+\]
+In the last row \(c\) is late and \(X\) can be appended as the only possible last early name or kept late. These fixed moments can be checked by deleting a genuine maximal name and summing the underlying arrangements and their three inverse hits. To obtain the first row from the second, insert \(X\) after all of \(a,b,u,v,R\). Each of the 70 orders has a final slot; exactly the 18 with \(c\) last have one extra slot before \(c\). The latter short block has hits \(9,0,7\) for the three comparisons and adds \(-6\), giving \(99-6=93\).
+
+**First point succeeds \(c\).** Then \(c,b\) are early. If \(R\) is late, \(cR\) hits. If \(R\) is early and \(v\) late, \(Rv\) hits; if \(R,v\) are early and \(u\) late, \(vu\) hits. All three classes are individually nonnegative in the original score. In the remaining group the six core names are early. Early \(X\) gives score 93; each actual late \(X\) hole gives 99, with any true deadline checked on the same \(E\). The entire exterior fibre is therefore at least 93.
+
+**First point misses \(c\) and succeeds \(u,v,R\).** The only possible late head names are \(c,X\) (since \(R\) succeeds \(b\)). Let \(k=h_c,x=h_X\) be their actual late hole counts in the full \(E\). These are initial windows. The two names are genuinely incomparable. If both are late, the number of real placements is \(kx+\min(k,x)\), keeping both named orders in a shared hole. The exact fibre score is
+\[
+J_E=93+99x-6(k+kx+\min(k,x))
+   \ \ge (93-6k)(1+x)\ \ge69 .
+\]
+The final inequality is D9 on \(c\): already incomparable to \(a,u,v,R,X\) in the retained head, it has at most four more incomparable labels before its first actual exterior successor. This count includes \(Y\) if it is before that successor, and includes the genuine final hole when there is no successor. Thus the possible actual \(X\) holes are not cut down using the size of a shorter calibration tail.
+
+**Two genuine calibrations, not minority assertions.** With \(X=6,Y=7\), append absolute mask 19 to the true eight-head. This is width four and maximum incomparability degree six; 19 is above \(c\), so \(K_c\) is exactly the original eight head names. The fixed \(E=(8,7)\) gives \((N,J,N(ba))=(436,783,204)\), and the full original law gives \((736,1050,324)\). Instead append \((47,47)\), giving width five and maximum incomparability degree eight. The full \(K_c\) after the six core names has four interchangeable true 47 names; keeping \(X\) first in this part is legitimate. The fixed \(E=(7,8,9)\) gives \((568,300,216)\), and the full law gives \((3408,1800,1296)\). Neither example is strict \(b\)-minority. This premise is not needed: adding the integer scores over the real exterior words gives strictly positive original score for either literal, impossible if all its three fixed inverse probabilities are strictly below \(1/3\). There is no replacement score or exact-width-five hypothesis.
