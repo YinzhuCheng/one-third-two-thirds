@@ -3021,3 +3021,44 @@ Compact JSON plus LF typed / complete raw group / complete colex group SHA-256:
 The true empty exterior gives 1,902 and 832 respectively, already counted at the all-zero vector. These are two reused physical cap envelopes, not a new multiplicative count by aliases. Independent genuine examples confirm the row counts: for 215 append one real full mask 1015 (\(Z=870,N(ba)=270\), both original scores 2,217), or append one actual full mask 1023 (both 1,902). For 247 append the true chain \((759,1791,3839,7935)\), giving \(Z=1668,N(ZT)=580,N(ba)=516\) and original score 72. The complete examples have genuine width four, with maximum degrees \(9,8,9\), respectively. The original scores sign without any minority assumption. The finite computation remains part of both proofs.
 
 **Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **195**, unclassified **334**; accepted proof union **51,900 / 52,234 (99.36057%)**. Exactly **two U→F keys / four complete aliases**. Remaining U aliases **438**, \(\mathtt{v\_first}\) **287 / 385** and \(\mathtt{two\_chain}\) **47 / 53** (keys / aliases). W5 unchanged.
+
+## W4 native two_chain ord102, ord105 and ord107: three exact original-price U→F keys
+
+The frozen 085 \(\mathtt{two\_chain}\) phase/mode \(0/0\) source member has SHA-256 \(\mathtt{7ed3cd6c7d23229bc6b4e0d700af356d83cdc21c8b69a901ee2f74f1191a3b83}\). In true physical labels \((a,b,u,v,c,R,S)\), the head is \((0,0,1,1,2,5,m)\) with \(m=9\) or \(11\). There is exactly one true alias for each distinct key:
+
+| Native key | Exact zero-based source and flat | Actual \(m\) | True original word / colex | Transported head masks |
+|---|---|---:|---|---|
+| ord102 / cid22 r5 | \(\mathtt{records[21].rows[4]}\), flat 101 | 9 | \(\mathtt{0123465}\) / \(\mathtt{[[3,1],[13,1]]}\) | \((0,0,1,1,2,9,5)\) |
+| ord105 / cid23 r2 | \(\mathtt{records[22].rows[1]}\), flat 104 | 11 | \(\mathtt{0123654}\) / \(\mathtt{[[3,1],[12,1]]}\) | \((0,0,1,1,11,5,2)\) |
+| ord107 / cid23 r4 | \(\mathtt{records[22].rows[3]}\), flat 106 | 11 | \(\mathtt{0123465}\) / \(\mathtt{[[3,1],[12,1]]}\) | \((0,0,1,1,2,11,5)\) |
+
+Compact JSON plus LF typed / whole raw group without colex / complete colex group SHA-256:
+- ord102: `dfd725e10a27a38101d6dd6cef1034cc7ddaaf1b020ed1b3cc10ec4b212474dd` / `d09719bd9f6a416bcc28207f9f2a9f45e71b342940f1739a6c96de644d9dc71c` / `03d225600e23a81d68ea5fc92b04f701ba901a8bdaf27a8a62a82f02f8f66e76`.
+- ord105: `75729b1018a84171cbe446794402c3b76700d27369c675892a153926e16802c3` / `3b0e96f39da4d2dd09517a64ea5381f3e729a0c776d20d173b22228053858ec2` / `0c0b4611c592f3ed8d022ca80664e1cec0bb12e905d0fb3f4b6b2874e9df18fc`.
+- ord107: `58d6e375c4622e1e1d09f2a881c4f7fefbf86630f919340e9ba0171763a34ec8` / `37cf9e5ff1e3cbe94c73c995f6cbe3b6fc25110066e478b682bf48db48f0fe84` / `fd76af066c0ef27324b2d34b4b5e14ca476843dba512f5e8ac77e181d5d50cd0`.
+
+The frozen colex table lists true incomparable pairs in the physical head indices; the reference positions only orient the corresponding pair. Thus in all three the original score is \(\delta(vu)+\delta(RS)\), including ord105, for which rebuilding the colex list in the transported order would produce the wrong pair.
+
+**Positive W4 U.** The three complete singleton groups are ranks 12, 47 and 13, respectively, in the independently replayed [47-key / 53-alias W4 two_chain slice at 334 whole U keys](https://github.com/YinzhuCheng/one-third-two-thirds/blob/70f2de8da469d81d215134ced516b096342aa7b2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L66-L80). All 28 whole-key exits since the earlier 362-key baseline were joined by exact family, phase/mode, key, and all aliases; the three identities survive, the 334 / 438 digests match, and no intervening formal P/F receipt takes these aliases. The older cid22–24 numbered groups do not give a current grade for these exact references. No W5 inference is made.
+
+**True first-exterior structure.** Retain the complete seven-head ideal, a complete canonical \(K_c\) with the genuine seventh point \(S\), the native weak-upset \(P\setminus\uparrow a=\{b,c\}\), and each actual full exterior word \(E\). The last possible holes for the seven true heads obey
+\[
+h\le(0,4,5,5,4,5,5)\quad(m=9),\qquad
+h\le(0,5,5,5,4,5,6)\quad(m=11).
+\]
+D9 with the physical head incomparabilities gives these bounds; exact head relations require \(h_b\le h_c,\ h_u\le h_R,\ h_v\le h_S\), and for true \(m=11\), \(h_b\le h_S\). Use the first actual exterior label \(F\) to prioritize first \(>c\), then \(>R\) while missing \(c\), then missing both. In the last gate, if \(F>S\) then \(F>v\), and for \(m=11\) also \(F>b\). Otherwise \(F\) has no exterior predecessor and its full support is in the first six; it lies in \(K_c\). Missing \(c,R,S,v\) would give full mask at most 7, which preempts the actual seventh mask \(m\). For \(m=11\), missing \(c,R,S,b,u\) would likewise give at most 9 and preempt 11. Thus the last gate has \(h_v=0\), and when \(m=11\) further \(h_b=0\) or \(h_u=0\). Neither implication changes actual exterior orders or assigns some independent new minority restriction.
+
+**Reproducible finite original-price count.** Work in labelled real holes, numbered from 0. One exact count keeps the placed-head ideal and the exterior-word pointer: insert a head only when its true predecessors are already placed and its own cap permits the current hole; cross the next exterior letter only if every still-unplaced head has cap greater than the current hole. Independently, fix a true head linear extension \(w\) and put \(f_0(k)=\mathbf1_{k=0}\) and \(f_i(k)=\mathbf1_{k\le h_{w_i}}\sum_{j\le k} f_{i-1}(j)\). The sum of \(f_7\) counts its weakly increasing true hole placements. Separate true head orders have separate paths, including different legal same-hole name orders. Summing these weights and original hits gives \(Q_E=3(N_E(vu)+N_E(RS))-2Z_E\). The first bucket includes the empty exterior (all caps zero) and each vector is enumerated once per head shape:
+
+| True first gate (in order of priority) | \(m=9\) vectors | Min price | \(m=11\) vectors | Min price |
+|---|---:|---:|---:|---:|
+| \(>c\), or empty | 441 | 126 | 567 | 107 |
+| Misses \(c\), \(>R\) | 294 | 162 | 343 | 146 |
+| Misses \(c,R\) | 1,680 | 162 | 810 | 130 |
+| Distinct vectors per head | **2,415** | **126** | **1,720** | **107** |
+
+The \(m=11\) count applies to each of its two distinct frozen keys with the same physically oriented score; it is not two new sign-kernel sizes. There are **4,135 distinct physical head-and-cap boxes** across the two shapes, or **5,855 key–box incidences** if the same (m=11) envelope is listed separately against both original keys. These are not historical execution counts. The \(R\)-first row also has a simple paper proof: \(R,u\) are truly early; if \(S\) is late, \(\delta(RS)=2\) gives pointwise positive price. If \(S\) is early then \(v\) is early, with only the late sets \(\varnothing,\{c\},\{b,c\}\) (the last can occur only for \(m=9\)). The short early sums per fixed late arrangement are \(126,36,6\) for \(9\) and \(117,29\) for \(11\), by interleaving the two real two-chains and respecting \(b<S\) in the latter head. The all-early group and the early-everything-except-\(c\) group with \(c\) in the first positive hole both exist; they give 162 or 146 together. This one paper row does not replace the remaining finite signs.
+
+**Real calibrations.** The bare true \(m=9\) head has \((Z,N_{vu},N_{RS},N_{ba})=(126,63,63,36)\). For \(m=11\), append the genuine \(c\)-successor chain of full masks \((95,223,479,991,2015)\), with complete canonical \(K_c\) still the true seven-head ideal. In its fixed exterior order the same tuple is \((311,183,60,111)\), and the original price is 107. These width-three cores can be given four genuine mutually incomparable common maximal successors to calibrate actual width four, with the same fixed exterior counts when the new tail order is specified. No minority hypothesis is needed. These are F results, not whole-key paper proofs.
+
+**Current W4:** paper **51,705 / 52,234 (98.98725%)**, structured finite **198**, unclassified **331**; accepted proof union **51,903 / 52,234 (99.36631%)**. Exactly **three U→F keys / three singleton originals**. Remaining U aliases **435**: \(\mathtt{two\_chain}\) **44 / 50**, \(\mathtt{v\_first}\) **287 / 385** (keys / aliases). W5 unchanged.
