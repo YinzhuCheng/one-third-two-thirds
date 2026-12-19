@@ -2696,3 +2696,31 @@ Retain the complete actual seven-head \((a,b,u,v,c,R,S)\) with masks \((0,0,1,1,
 The exact frozen 085 phase/mode \(0/0\) singletons are ord1123/cid324 r1, \(\mathtt{records[323].rows[0]}\) flat 1122 with T79 and colex \(\mathtt{[[3,2],[6,1],[8,1],[11,1],[14,1]]}\); and ord1127/cid325 r1, \(\mathtt{records[324].rows[0]}\) flat 1126 with T111 and colex \(\mathtt{[[1,1],[3,3],[6,3],[8,2],[11,2],[14,1]]}\). Both original words are \(\mathtt{012345678}\), putting \(u\prec v\prec c\prec R\) and making the three fixed incomparable reversals legal. Older ord1124/1128 use the opposite terminal reference order and are not these keys.
 
 For true bare width-four degree-seven controls, full \((N,N(ba),P)\) is \((735,216,975)\) for T79 and \((503,152,835)\) for T111. In the true width-four degree-eight examples with one actual appended mask 143 the counts are \((2064,594,2544)\) and \((1404,414,2274)\); that point still misses \(c,R,S\) and genuinely follows \(H\). These are calibration counts, not the per-exterior bound or any finite-dependency tally.
+
+## True double D15 with T39 or T47: a fixed 3:2:1 score on the six-head exterior groups
+
+Let \(P\) be D9 with the original weak-upset condition \(P\setminus\uparrow a=\{b,c\}\) and complete canonical \(K_c=P\setminus U(c)\). Its actual canonical first nine have physical masks \((0,0,1,1,2,7,15,15,t)\), \(t=39\) or \(47\), labelled \((a,b,u,v,c,R,S,H,T)\). Retain the six-head \((a,b,u,v,c,R)\) and keep all three genuine labels \(S,H,T\) in every complete true exterior word \(E\). There is no exchange of the two roof names in a genuine word. The fixed lawful score
+\[
+P_E=3\delta_E(vu)+2\delta_E(cv)+\delta_E(Rc)
+\]
+is at least **15 on every true exterior word**, without any \(b\)-minority hypothesis. Here each \(\delta_E(xy)=3N_E(x\prec y)-N_E\) uses original completion counts.
+
+**Three real first gates.** If a six-head exterior misses \(c,R\) and neither is one of the two D15 roofs nor succeeds one, take a true minimal such point. An exterior predecessor would have the same failures, and neither roof can be its predecessor. Its complete predecessor set is in \(\{a,b,u,v\}\); in \(K_c\) this mask at most 15 can preempt the actual ninth \(T39/47\) after the first eight. Thus a first exterior waits for \(c\) or \(R\), or is a genuine D15 roof. Apply this priority if several conditions hold. In all cases \(a,b\) are early. The following short-head integer sums count actual legal early prefixes of the fixed late orders; they can be obtained by sequentially appending a minimal available six-head label and adding \(9[vu]+6[cv]+3[Rc]-6\).
+
+If the first exterior waits for \(c\), the short matrix indexed by late orders \(\varnothing,v,R,uR,vuR,vR,Rv,uvR,uRv\) is \(36,9,24,36,27,0,0,0,0\). This gate keeps 36.
+
+If the first misses \(c\) and waits for \(R\), write \(n=h_v,z=h_c\). The fixed moments for \(\varnothing,v,c,vc,cv\) are \(36,9,3,-9,9\). The two late windows have the same start and both actual same-hole orders count. The exact sum is
+\[
+36+9n+3z+9(n-z)\min(n,z).
+\]
+If \(n\ge z\) or \(n=0\), this is at least 36. Otherwise \(z\le5\) since four six-head names are genuinely incomparable with \(c\). Fixing \(1\le n<z\), the expression decreases in \(z\); using \(z=5\) gives \(15+9(n-2)^2\ge15\).
+
+If the first misses \(c,R\), the true roof forces \(a,b,u,v\) early. Write \(z=h_c,r=h_R\). Now \(\varnothing,c,R,cR,Rc\) give \(36,3,24,-12,12\), hence
+\[
+P_E=36+3z+24r+12(z-r)\min(z,r),\quad z\le5,\ r\le7.
+\]
+When \(r<z\) all terms are nonnegative. Otherwise the expression is \(36+3z+12z^2+(24-12z)r\). It is at least 36 for \(z\le2\), and for \(z=3,4,5\) lower bounds from \(r\le7\) are respectively \(69,72,99\). In these two frozen heads one can additionally exclude \(z=5\) when \(r\ge z\), because the genuine \(R\)-successor \(T\parallel c\) lies after the first \(z\) exterior labels and consumes another \(c\)-incomparability slot. That tightening is not needed.
+
+**True controls and exact aliases.** In T39 append the actual chain of masks \((295,807)\), named \(G_1,G_2\). Fix \(E=(T,G_1,S,H,G_2)\). Then \((h_v,h_c)=(2,5)\), \(N_E=149\) and \(P_E=15\) exactly. The full \((N,N(ba),P)=(3120,1000,1332)\), and the genuine width is four with maximum degree nine. The different 7:4:2 bank is \(-17\) on that same actual word and \(-26\) on \(E=(T,G_1,G_2,S,H)\); it is not interchangeable with this score. A true roof-first degree-nine calibration on either head appends masks \((79,591,1631,3679,7775)\); with the two roofs first and actual \(T\) last, \((r,z)=(7,4)\), \(N_E=480\), \(P_E=72\).
+
+The exact two-chain phase/mode \(0/0\) applications are **two keys with two original aliases each**: T39 cid351 r2/r6 (ord1227/1231, \(\mathtt{records[350].rows[1]/rows[5]}\)) and T47 cid352 r2/r6 (ord1241/1245, \(\mathtt{records[351].rows[1]/rows[5]}\)). Each group contains \(\mathtt{012345768}\) and \(\mathtt{012345678}\). All four put \(u\prec v\prec c\prec R\) and the three fixed reversals are genuinely incomparable. Alias normalization is not an assertion that the two D15 roofs have identical successor sets. This is a replacement, not a sign proof for the frozen original prices.
