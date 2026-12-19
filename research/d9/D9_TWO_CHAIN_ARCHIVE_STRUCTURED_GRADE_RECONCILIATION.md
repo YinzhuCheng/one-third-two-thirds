@@ -2583,3 +2583,32 @@ Append to either original head one of the genuine chains given by these complete
 | \((23,279,791,1815,3863,7999,16191,32575,65343,130879)\) | 12 | \((2486,-1496,1049,-174)\) | \((15578,1126,6437,8592)\) | \((13814,-2276,5723,4434)\) |
 
 Thus 3 is attained at degree 11 and degree 12 genuinely destroys the strict \(Q_E\) statement. The complete \(Q\) remains positive in the countercontrols, and neither model satisfies even weak \(b\)-minority. These are exact original score controls, not counterexamples to the conjecture, nor a degree-12 verdict for the full law. The accepted native D9 entries above are not regraded.
+
+## The H47 T175/T239 entrance with only two reverse directions in the full strict-minority law
+
+This is a separate mechanism for the already accepted ord1017 and ord1019 real profiles, with their same original physical nine-head \((0,0,1,1,2,7,7,47,175/239)\), true complete \(K_c\), and their same sole \(\mathtt{012345678}\) reference. It does not replace the existing receipt or assert a per-exterior inequality comparable to the preceding \(Q',Q''\) proofs. The original full-law counts satisfy
+\[
+14\delta(Rc)+3\delta(SR)\ \ge\ 112\bigl(N-3N(ba)\bigr),
+\qquad \delta(xy)=3N(x\prec y)-N .
+\]
+In particular the left side is strictly positive under the **complete original** strict \(b\)-minority premise. Both directions are genuine incomparable inversions in each original word. This signs a two-direction alternative, not the frozen old weights.
+
+**True gate and exact recovery.** The minimum-offender argument above shows that each actual nine-head outsider genuinely succeeds \(c\) or \(H\): a minimal one missing both would also miss \(T>H\), have no exterior predecessor, and with full mask at most 111 would preempt the actual canonical ninth \(175/239\). \(H\) itself is inside the nine named points and not an offender. Delete \(b,c\) and fix a complete true retained word \(\sigma\) (not an exterior projection). \(a\) is in position zero: every other retained point waits for \(a\), using the original private chain or the true head and exterior assumptions. Let \(\ell\) be the first position of a genuine retained \(b\)-successor, \(d\) the first position of a genuine \(c\)-successor (retained length if absent), and \(r,s\) the positions of real \(R,S\). Only \(a,u,v\) among retained names miss \(b\), so \(1\le\ell\le3\), and \(d\ge\ell\) because \(b<c\). All \(d\) retained labels before the first true \(c\)-successor are incomparable to \(c\), hence \(d\le9\). For \(d\ge5\), necessarily \(r\le4<d\): before \(R\) and that first \(c\)-successor, the only possible labels are \(a,u,v,S\) since \(H\) waits for \(R\) and other exterior \(c\)-misses wait for \(H\).
+
+Restoring \(b,c\) counts the one actual \(b\prec c\) order in a shared hole. The exact restoration measures on the same \(\sigma\) are
+\[
+Z_\sigma=(\ell+1)(d+1)-\binom{\ell+1}{2},\qquad
+N_\sigma(ba)=d+1,\qquad
+N_\sigma(Rc)=(\ell+1)(d-r)_+.
+\]
+Indeed the \(b\)-hole runs from 0 through \(\ell\), the \(c\)-hole from that \(b\)-hole through \(d\), and \(R\) lies at or after the first actual \(b\)-successor. Also \(N_\sigma(SR)=Z_\sigma[s<r]\). Write the signed excess
+\[
+B_\sigma=14\delta_\sigma(Rc)+3\delta_\sigma(SR)
+       -112(Z_\sigma-3N_\sigma(ba)).
+\]
+
+**Pairing and an independent insertion payment.** For \(\ell=1\), \(B_\sigma\ge78d+207\). For \(\ell=2\), \(B_\sigma\ge336-51d+126(d-r)_+\), positive directly for \(d\le6\) and by \(r\le4\) otherwise. For \(\ell=3\) the first three retained positions are \(a,u,v\) in a legal order. At \(d=3\) the score is at least 54; at \(d=4\) position 3 must be \(R\) or \(S\), giving 42 or 0, respectively. For \(\ell=3,d\ge5\), \(r=4\) forces \(S,R\) at consecutive positions 3,4; swap these two genuine incomparable labels to pair with \(R,S\), preserving \(\ell,d\). The pair sums to \(3Z_\sigma\). The unpaired words have \(r=3,s>4\), with \(B_\sigma=84-3Z_\sigma\); only \(d=8,9\) may owe, respectively 6 or 18.
+
+Move the real \(S\) of each owing word to position 4, just after \(R\). It is available there (its remaining predecessors \(a,u\) have been emitted), and the two adjacent true roof orders form one of the distinct paid pairs just counted. Fix that target pair. An original word with the same \(d=8\) has at most three reinsertion positions for \(S\), each costing six, against the pair reserve \(90\). A target with \(d=9\) has at most four original \(d=9\) reinsertion positions, each costing 18, and at most two original \(d=8\) positions costing 6, against reserve \(102\). The latter two can only occur after the first actual \(c\)-successor: in the original word \(S\) then had \(s-2\) incomparable retained predecessors in the word (only \(a,u\) can truly precede it in the retained poset), in addition to the deleted incomparable \(c\). Hence \(s-1\le9\) leaves only positions 9,10. A \(d=9\) owing word with \(S\) after that first successor would yield \(d=10\) upon moving \(S\) earlier, which is impossible in its true D9 word. The resulting assignments are single-valued and use only these already paired reserves. Summing over all actual deleted words proves the displayed inequality, with strict minority used only for the sign of its full-law right side, not assumed in any fibre.
+
+For two exact strict-minority width-four/degree-nine checks, append true masks \((431,943)\) to T175 or \((495,1007)\) to T239 in the physical numbering. The new points genuinely succeed \(T\), so they cannot preempt it in the original canonical entrance. The full \((N,N(ba),N(Rc),N(SR))\) are \((624,200,439,122)\) and \((339,110,232,122)\), giving fixed two-direction scores 8928 and 5079. This full-law alternative changes no grade or claimed check count.
