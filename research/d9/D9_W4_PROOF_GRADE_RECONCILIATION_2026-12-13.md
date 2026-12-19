@@ -4345,3 +4345,22 @@ For 167 use \(a,b,u,v,c,R,S\), with actual last three supports \(3,5,7\). Frozen
 All four whole-item receipts are structured finite **F**, not paper proofs. No changes to adjacent rows or W5.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **302**, unclassified **199**, accepted union **52,035 / 52,234 (99.61902%)**. Remaining **264** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **196 / 260**. W5 unchanged.
+
+### W4 phase-0 v-first cid181/r2 (ord762): original-score U→F
+
+One exact W4 U key and one original alias (v_first rank 40 in the preceding 196-key / 260-alias family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`; phase 0, mode 0, zero-based `records[180].rows[1]` and flat 761. Physical \(H=(a,b,u,v,R,S,G,T)=(0,0,1,1,5,5,23,39)\), only `01234576` / `[[5,1],[8,2],[13,1]]`, normalized tag `["v_first",[0,[0,1,2,3],[0,0,1,1,5,5,39,23],0]]`. Compact JSON+LF SHA-256: typed `3974f57a6349b738a21c859802d110c4afbb6bde47a867b20c35a57804746dc1`; full raw group `defeb499c2ec51400e084f1665e24419960a29c459bc41407bca3d3eb2d15e77`; full colex group `2356ca03e397f2a7807e88a017b69b594af36ef0f7fc41ce872d73b141c00a03`. The earlier accepted r1 (ord761) has different original reference and comparisons; it is not another alias or the same sign test.
+
+**True domain and self-contained finite certificate.** For each actual complete exterior word \(E\) the original score is \(J=\delta(Rv)+2\delta(SR)+\delta(GT)\), with \(\delta(xy)=3[\,x\prec y\,]-1\). Only the given true head ideal and its edges, native first support, genuine \(K_v\), W4, and D9 caps are needed. Keep the real first support \(d=\sum_{h_i=0}2^i\); in nonempty \(E\) it contains \(a\), at least one of \(b,u,v\), and meets the true four-antichain \(\{b,v,R,S\}\) (mask 58). Use \((0,4,7,3,5,5,6,6)\) as the actual deadline caps with \(h_x\le h_y\) on each true head edge \(x<y\). If the first exterior misses \(v\), it belongs to complete \(K_v\), has no exterior predecessor and cannot have full predecessor mask below 39: that would omit the real eighth head point and preempt it after the first seven. Support exactly 39 is retained (no canonical tie exclusion is needed for the proof). The all-zero vector counts the empty case and is included once.
+
+Use the head-ideal/exterior-position recurrence from the preceding receipt. Add each head's genuine labelled order separately, including all legitimate same-hole continuations; evaluate \(3(N_{Rv}+2N_{SR}+N_{GT})-4Z\). Independent exact integer replay gives:
+
+| Case | Distinct named hats | Minimum original score |
+|---|---:|---:|
+| \(h_v=0\), including all-zero | 5,768 | 398 |
+| \(h_v>0\), complete first support \(39\) | 360 | 1,819 |
+| \(h_v>0\), complete first support \(>39\) | 525 | 496 |
+| Total | **6,653** | **398** |
+
+True calibration: add one full-support 255 top. This is W4, has maximum incomparability degree 6 and keeps original complete \(K_v\). Its exterior has all-zero hats; \((Z,N_{Rv},N_{SR},N_{GT},N_{ba})=(190,101,95,95,36)\), so \(J=398\). This certificate does not depend on the earlier compensation tree, make a whole-paper claim, or retire a historical check. No strict minority assumption or change to W5.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **303**, unclassified **198**, accepted union **52,036 / 52,234 (99.62094%)**. Remaining **263** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **195 / 259**. W5 unchanged.
