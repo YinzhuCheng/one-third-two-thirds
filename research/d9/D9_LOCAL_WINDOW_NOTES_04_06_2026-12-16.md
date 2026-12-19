@@ -3882,3 +3882,34 @@ Indeed the \(m\) coefficient after division by \(s\) is \(240(s+1)-107(\ell+1)\g
 When all \(S,G,T\) are early, classify the genuine nine-label early shapes by the number \(\ell\) of early roof slots after both \(S,G\) and its number \(d\) before \(T\). The exact rows \((\ell,d;Z,\sum Q_0)\) are \((3,1;84,105),(3,2;84,105),(2,0;102,327),(1,0;342,810),(2,1;240,105),(4,1;18,36),(4,2;18,36),(4,3;18,36),(3,0;18,72)\). Use \((a_0,b_0,c_0)=(x+\ell,y+\ell,d)\). Summation gives smaller score \(1386x^2-216xy+5922x+1152y+13536\ge21780\), by the positive coefficient of \(y\) and then \(y=x\). This third component does not draw on any late-\(S\) or late-\(G\) bank. Therefore the entire first-1055 family is strictly positive without a cutoff-box sign scan.
 
 **Independent true calibration.** Append absolute masks \((1055,4095)\) to the head. The poset has true width five and degree nine; the two scores agree on this calibration. Early \(S,G,T\) gives \(11496/21780\) (words/score); early \(S,G\), late \(T\) gives \(5100/12726\); early \(S\), late \(G\) gives \(684/1278\) and \(1280/2504\) for early/late \(T\). The four late-\(S\) parts give \(480/-168,312/-228,104/-232,312/-228\) (early \(G\) and then the three true first-late-hole orders \(SGT,STG,GST\)). The complete word gives **19,768 restorations and 37,432** for each price. No part of this claim upgrades a native grade or absorbs an unverified first-support branch.
+
+#### R10 PRIVATE-MONOTONE: two direct parts of the EARLY-IDEAL comparison
+
+Keep the same genuine G21/G23 head ideals and early gate as R9 EARLY-IDEAL: all exterior minima wait for \(a,b,u\); fix an actual full exterior order. These are two narrower analytic arguments for \(N_{ub}/Z\) on true-edge-monotone **cutoff formulas**, using the same exterior horizon (or padding by forced common top names for a comparison). They do not replace the general 175-polynomial proof, and do not use a general FKG claim.
+
+**The first actual \(R\) increment \(0\to1\).** Require \(h_G,h_T\ge1\). New words have \(R\) in hole one and both \(G,T\) late. If \(h_S=0\), the old early ideals contain \(R,S\) with head ratios at least \(3/5\) (G21) or \(4/7\) (G23); the new early ideals can have only \(S\) or \(v,S\) beyond \(a,b,u\), with ratios at most \(8/15\). If \(h_S\ge1\), write \(M_I\) for newly admitted suffix weights at the indicated early ideal (always containing \(a,b,u\)). From a new suffix with \(S\) early, move \(S\) to hole one immediately *before* actual \(R\). Its predecessors are already early and its only head successor \(T\) follows \(R\). This is an injection of suffixes, not an assertion that \(S<R\) is a true edge. Deleting \(S\) in that chosen slot is the inverse; preserve separately whether \(v\) is early. Therefore \(M_\varnothing\ge M_S\), \(M_v\ge M_{vS}\), and the short early moments give
+\[
+ \Delta Z-2\Delta N=M_\varnothing+2M_v-M_{vS}>0.
+\]
+Strictness follows because there is a new suffix with \(v\) early and \(R,G,T\) in hole one. Old \(R\)-early head ratios are at least \(1/2\), so the full fixed-word ratio strictly decreases in either case. The true G21 chain tails \((23,319)\to(7,319)\) give \((Z,N_{ub})=(1330,825)\to(1775,1008)\) in width four and degree seven.
+
+**A late \(v\) step.** Let \(V=h_v\ge\max(h_R,h_S,h_G,h_T)\) and allow \(V+1\) within the exterior horizon. Delete \(v\). For each true early ideal \(I'\supseteq\{a,b,u\}\), let \(M_{I'}\) be its suffix weight and \(k=|I'|-3\). Each suffix has \(V+4-k\) old positive fine slots for \(v\) (one per genuine hole plus one per late head), and exactly one added slot; \(v\)'s only head predecessor \(a\) is early. If \(a_I=N_{ub}(I')\), \(d_I=Z(I')\), \(A_I=N_{ub}(I'+v)+(4-k)a_I\), \(D_I=Z(I'+v)+(4-k)d_I\), then the old counts are \(\sum M_I(A_I+Va_I),\sum M_I(D_I+Vd_I)\). The additions are \(\sum M_Ia_I,\sum M_Id_I\). The common \(V\) terms cancel from the signed ratio-change numerator:
+\[
+ (\sum a_I M_I)(\sum D_I M_I)-(\sum d_I M_I)(\sum A_I M_I).
+\]
+The true rows \((a_I,d_I,A_I,D_I)\) are:
+
+| Mask of \(I'\) | G21 | G23 |
+|---:|---|---|
+| 7 | (1,3,7,20) | (1,3,7,20) |
+| 23 | (2,4,14,27) | (2,4,14,27) |
+| 39 | (2,4,14,27) | (2,4,14,27) |
+| 55 | (6,10,42,68) | (6,10,42,68) |
+| 87 | (3,5,21,34) | (2,4,14,27) |
+| 119 | (12,18,84,123) | (8,14,56,95) |
+| 183 | (6,10,42,68) | (6,10,42,68) |
+| 247 | (18,28,126,191) | (14,24,98,163) |
+
+For each head all diagonal coefficients of the resulting quadratic are \(\le-1\) and all symmetrized off-diagonal coefficients \(\le-3\). Thus it is strictly negative on **nonzero nonnegative** suffix weights. It is not negative definite on arbitrary signed inputs: e.g. \(M_7=3,M_{23}=-2\), others zero, gives \(+1\). When \(V=0\), only the \(k=4\) nonzero weight can occur, and the formula still holds. On both heads, the genuine same-order tails \((7,511)\to(7,503)\) raise \(h_v:1\to2\) while the other four late hats stay one. The original counts go \((903,528)\to(1019,594)\) for G21 and \((831,456)\to(938,513)\) for G23, with width four.
+
+The symbolic proof's **old-tie** order convention remains required for its other directions. Arbitrarily sorting the new tied hats may not represent the old point in that chamber: for G21 the true tails \((55)\to(39)\) change \((v,R,S,G,T)\) hats \((1,0,0,1,1)\to(1,1,0,1,1)\), for which a new order \(S,v,R,G,T\) fails at the old hats. Put \(R\) last in its old tied block as in the proved builder instead. This is partial analytic progress only; no new full coefficient kernel and no native grade change.
