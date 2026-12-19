@@ -3668,3 +3668,71 @@ The \(V\in[t,M]\) interval takes its lower bound at an endpoint, and the last re
 **Actual extension and boundary, G21.** The original FIRST-3 paper bank for \(T=0,1\) remains \(1380+202V-(112+22V)m-2\min(V,m)-20\min(V-1,m-1)\). With \(m\le6\) it is minimized at \(m=6,V=1\), giving 776. The new G21 middle row above is positive and \(T>m\) gives \(G<T\) word by word. Thus the whole fixed original score for real first support 3, G21, and \(h_G\le6\) is **at least 776**, sharp at the true chain tail `(3,447,959,1983,4031,8127)` with \((Z,N_{ub},N_{GT})=(2258,1158,606)\), genuine W4 and degree ten. This one-hat extension does not change D9 itself.
 
 For an explicit out-of-scope boundary use G21 with actual first support 3, \(h_u=h_R=h_S=h_T=3,\ h_G=7,\ h_v=V=L\) and a genuine exterior chain of length \(L\ge7\). Each chain point follows all earlier exterior points and exactly the head names whose hats are smaller than its own chain index. The full true count at \(V=7\) is \((23646,8526,7434)\); each further exterior point adds \((1729,609,543)\), by the same restored-\(v\) linearity (all other hats remain fixed). Thus the complete original score is \(602-2V\), with first negative value \(-2\) in **this particular \(V\ge7\) chain family** at \(V=302\), counts \((533701,188181,167619)\), width four and maximum degree 308. This is not a global minimal countermodel statement, nor a D9 or conjecture counterexample. All grades and earlier provenance remain unchanged.
+
+### R9 TWO-EXTERIOR: repaired sharp paper endpoints at \(h_T=2\)
+
+Use the **single-sided** true R7/R8 ideal \(H(r,s)\), \(r\ge3,\ 1\le s\le r\). Its chain is \(a=x_0<x_1<\cdots<x_r=T\); \(v\) has strict head predecessors exactly \(\{a\}\) and no head successors; the head-minimal \(b\) is incomparable with \(a,v\) and has true head successors exactly \(x_s,\ldots,T\). Fix one genuine complete exterior word \(E=(e_1,e_2,\ldots)\) with \(d=h_T(E)=2,\ h=h_v(E)\ge2\). The first two exterior points really miss \(T,v\); any later ones are placed after \(T\) in this fixed word. The sharp endpoints here concern \(P_E(v<T)\) and need neither a width bound nor D9.
+
+**Exact two-exterior carrier.** Let \(D_i\) be the head portion of the actual strict predecessors of \(e_i\), and encode the nested **effective** sets \(D_1,D_1\cup D_2\) by \((\beta_1,j_1)\le(\beta_2,j_2)\): \(j_i\) is the length of the initial chain segment in \(a,\ldots,x_{r-1}\), and \(\beta_i\) flags \(b\). This union is for the fixed true word, not a new edge in the original poset. It is sufficient to compute the fraction, not generally the shortest possible invariant. Delete \(v,b\). Put \(e_1,e_2\) into core slots \(g_1\le g_2\) in \(0,\ldots,r+1\), where \(g_i\ge j_i\) and the shared slot has the required genuine exterior order. Slot 0 is before \(a\), \(r+1\) after \(T\), and \(p\) counts zeros while \(k\) counts middle slots \(1,\ldots,r\). The exact numbers \(c_0,c_1\) of reinsertion slots for \(b\) before and after \(a\) are
+\[
+ c_0=1+(1-\beta_1)[g_1=0]+(1-\beta_2)[g_2=0],\qquad
+ c_1=\begin{cases}
+ \min(g_1,s),&11;\\
+ \min(g_2,s)+[1\le g_1\le s],&01;\\
+ s+[1\le g_1\le s]+[1\le g_2\le s],&00.
+ \end{cases}
+\]
+These count real \(b\)-gaps split by the ordered exterior names; two coincident exterior slots add two distinct split gaps when permitted. The R7 restoration with \(m=r+[a<b]\) now gives per cell
+\[
+ Z=c_0(r+h-p+1)+c_1(r+h-p+2),\qquad
+ N=c_0(r+k)+c_1(r+k+1).
+\]
+In this paper check all sums are on the actual name order and original weight.
+
+**Sharp upper bound.** The maximum occurs exactly for the effective supports \(\{a\},\{a\}\), with
+\[
+ Z_\star=\frac{(r+1)(r+2)(r+h+1)+s(r+2)(r+3)(r+h+2)}2,\qquad
+ N_\star=\frac{(r+3)\bigl(r(r+2)+s(r+1)(r+4)\bigr)}2.
+\]
+Here and below actual \(P_E(v<T)=N/Z\). To verify the upper claim for \(j_1\ge1\), put \(L=r-j_1+1,\ a_0=\max(s-j_1+1,0)\), so \(p=0\). The \(k=0\) cell has the same weights as the maximum. For \(k=1\) the ratio of the after-\(a\) and before-\(a\) bucket counts is at most \(s+a_0/L\le s+s/r\), its value at \(\{a\},\{a\}\). For \(k=2\), first ignore the \(b\) flags: at fixed \(g_2=j\), the mean of the two added \(b\)-slot indicators is
+\[
+ \min(a_0,j-j_1+1)/(j-j_1+1)+[j\le s].
+\]
+It is nonincreasing in \(j\), so the lower restriction \(g_2\ge j_2\) cannot raise the triangular mean \(2a_0/L\le2s/r\). Restoring the flags can only lower \(c_1\), so the \(k=2\) mixture is bounded by its starred value too. In each fixed \(k\) bucket the after-\(a\) hit fraction is higher than the before-\(a\) one, since \(h+1>k\).
+
+The relative \(k=2\) mass is also controlled. The ratio of \(c_0\)-counts \(k2/k1\) is at most \((L+1)/2\). If \(\beta_1=0\), the \(k=1\) \(c_1\)-count is \(sL+a_0\), and the \(k=2\) count is at most \(sL(L+1)/2+(L+1)a_0\), giving ratio at most \((L+2)/2\) because \(a_0\le s\). If \(\beta_1=1\), the \(k=1\) weights \(\min(g_1,s)\) increase with \(g_1\), whereas the available \(k=2\) continuation count is at most \(r-g_1+1\); their weighted mean is at most \((L+1)/2\). These component bounds are at most \((r+1)/2,(r+2)/2\), the starred ratios. The \(c_1\) share of the \(k=1\) mass is itself at most starred, so \(Z_2/Z_1\le Z_2^\star/Z_1^\star\) and \(Z_1\le Z_1^\star\). With \(Z_0=Z_0^\star\) the normalized \(k\)-mass is stochastically bounded by the starred mass: check \(P(k\ge1)\) using \(Z_1+Z_2\), and \(P(k\ge2)\) using \(Z_2/(Z_0+Z_1)\). The starred conditional fractions strictly increase with \(k\). Any stronger effective support either reduces available \(g_1,g_2\) or loses a real \(b\)-gap in the \(k=2\) bucket (already at the shared first middle slot for a newly required \(b\)); thus only the starred effective pair attains equality.
+
+For \(j_1=0\) the \(g_1>0\) portion is bounded by the same argument. Consider the \(g_1=0\) row. For flags 11, or 00 with \(j_2\ge1\), the middle fractions are nonincreasing in \(g_2\), with still lower terminal fraction, so the largest row in that range is \(j_2=1\). **This monotonicity is not asserted for flag 01.** For 01 and \(j_2\ge1\), replace each retained middle \(c_1\) by \(s\), increasing its fraction. Then insert the missing middle slots back to 1: their modified fractions are the same among middles and above the terminal fraction. This augmented row is itself dominated by 00 at \(j_2=1\), which has the same \(c_0\), same terminal weight, and larger middle \(c_1\) as appropriate.
+
+For completeness, the six fixed row comparisons have the following short exact algebra, without enumerating \(r,s,h\). Put \(C=1+(1-\beta_1)\); for flags 11,01,00 let \((A,B)=(0,0), (s(2r-s+1)/2,s), (s(r+1),s)\). For \(j_2=1\),
+\[
+ z=C(r+1)(r+h)+(A+B)(r+h+1),\qquad
+ n=Cr(r+2)+A(r+2)+B(r+1).
+\]
+The \(j_2=0\) variant adds the cell \((0,0)\): add \(A_0(r+h-1)+B_0(r+h)\) to \(z\), \(A_0r+B_0(r+1)\) to \(n\), where \(A_0=C+1-\beta_2,\ B_0=s(1-\beta_2)\). Expanding \(4(N_\star z-Z_\star n)\) in the nonnegative variables \(D=r-s,\ S=s-1,\ V=h-2\) gives these coefficient checks (the expression is affine in \(V\)). Each nonzero coefficient is positive, including the displayed constant; thus every \(g_1=0\) row is strictly below the claimed upper endpoint.
+
+| Flags, \(j_2\) | Constant | Coefficient of \(V\) at \(D=S=0\) | Number of nonzero coefficients | Smallest nonzero coefficient |
+|---|---:|---:|---:|---:|
+| 00, 0 | 240 | 460 | 32 | 2 |
+| 00, 1 | 144 | 224 | 32 | 2 |
+| 01, 0 | 312 | 364 | 35 | 1 |
+| 01, 1 | 232 | 228 | 35 | 1 |
+| 11, 0 | 160 | 168 | 28 | 2 |
+| 11, 1 | 120 | 100 | 28 | 2 |
+
+**Sharp lower bound.** Put \(\sigma=s/(s+1)\), \(\lambda=r+1+\sigma\). The lower endpoint is \(\lambda/(\lambda+h)\), with exact equality only when both effective sets are \(H(r,s)\setminus\{v,T\}\). The three always available base cells \((r+1,r+1),(r,r+1),(r,r)\) supply \(c_0=1\) and at least \(s\) \(c_1\) placements each. Reserve \(s\) in each cell, giving \((Z_{\min},N_{\min})=(3[(r+h+1)+s(r+h+2)],\,3[(r+1)+s(r+2)])\). Any extra \(c_1\) in the base has \(k\ge1\) (at \(k=0\) there are exactly \(s\)), and contributes strictly positively. For a single restored bottom, with \(e=[a<b]\), the signed contribution for this target is
+\[
+ (\lambda+h)N-\lambda Z=\lambda(p+k-1)+h(k+e-1-\sigma).
+\]
+
+For every present \(g_1=i\in[1,r-1]\), pair \(g_2=r\) and \(g_2=r+1\), with \(k=2,1\). Use the shared count \(c_i=c_1(i,r+1)\ge1\) in both (the \(g_2=r\) cell has at least that many). The net \(\lambda\) coefficient is \(1+c_i\) and the \(h\) coefficient is \((1-2\sigma)+c_i(3-2\sigma)>0\). All other \(g_1\ge1,g_2<r\) cells have \(k=2,p=0\) and are positive. Thus when \(j_1\ge1\), only the three reserved base cells can remain at equality: otherwise \(j_1<r\) gives a positive pair, or \(j_1=j_2=r,\beta_1=0\) forces \(s=r\) and gives an extra real \(b\) placement in \((r,r)\). This proves the equality condition for that case.
+
+When \(j_1=0\), these positive paired cells still exist and pay the rows \(g_1=0,g_2=r,r+1\); all \(\lambda\) coefficients of the latter are nonnegative. Their combined \(h\)-debt is at most \(1+2\sigma\) for 11, or \(s+4-2/(s+1)\) when \(\beta_1=0\). For 11 with \(s=1\), the pairs pay \(2(r-1)\); for 11 with \(s\ge2\), \(\sum_i c_i\ge r\) and they pay at least \(4(r-1)/(s+1)+3-2\sigma>3\). When \(\beta_1=0\), \(c_i\ge s\), so they pay at least \((r-1)(s+1)\), sufficient even at the smallest \(r=3\). Each other present column \(g_2=j\in[1,r-1]\), including its \(g_1=0\) row, has nonnegative \(\lambda\) mass and strictly positive \(h\)-credit. For 11 its \(h\) credit is at least \(j(3-2\sigma)-\sigma\); for 00 it is at least \(j(s+1)-\sigma\). For 01 with \(j\le s\) the \(j\) positive \(k=2\) cells have \(c_1=j+1\) and the zero row debt is at most \(2\sigma\); with \(j>s\) the positive cells have \(c_1\ge s\) and the zero row debt is at most \(\sigma\).
+
+If \(j_2=0\), there is also \((0,0)\), with positive \(\lambda\) but \(h\)-debt \(1+\sigma,\ 2(1+\sigma),\ s+5-2/(s+1)\) for 11,01,00. In that case every earlier column is genuinely present. In 11 use columns 1,2 for \(r=3\) (then \(\sigma\le3/4\)), or 1,2,3 for \(r\ge4\) (credit at least \(18-15\sigma\)). In 01 use column 1 if \(s=1\) (credit 3), or column 2 if \(s\ge2\) (credit \(16-12\sigma>4\)). In 00 columns 1,2 give at least \(3(s+1)-2\sigma\). These are separate from the payment of the previous two zero-row cells. This closes the \(j_1=0\) lower proof strictly, by true distinct cells, without a finite sign grid.
+
+**Sharpness, true full-law scope, and use with R8.** Both effective extremes can be realized by a true exterior chain of length \(h\): the first two points wait only for \(a\) at the upper extreme, or for all head names except \(v,T\) at the lower; later exterior points wait for all head names except \(v\) and all earlier exterior points. The upper family is width three for \(s=1\) and width four for \(s\ge2\). For a *single* fixed \(E\), the raw head supports need not be equal: e.g. \(H(3,1)+(1,0,223)\) gives \((Z,N)=(190,129)\) when the first two exteriors are in that order and \((273,183)\) on their reverse; only the first word takes the upper endpoint. Likewise \(H(3,1)+(15,1,223)\) has forward lower endpoint \((45,27)\) but reverse \((121,78)\). The exterior-order weights here are the original integers, not averages of two probabilities. If **every** real exterior word shares \(d=2,h\), whole-law equality at either endpoint requires both raw supports to be the stated extremal set: the two actual exterior labels not succeeding \(T\) are exactly the first two, their comparable ordering propagates predecessors by transitivity, and if incomparable both real orders occur. Without the common \(d,h\) scope there is no such raw uniqueness assertion. Different effective pairs can also yield the same counts: for \(r=5,s=2,h=2\), true head masks `(0,0,1,7,15,31,63,1)` with tails `(1,271)` and `(2,258)` give \((540,455)\) in both despite different effective sets.
+
+The strict upper threshold for \(d=2\) is \(h_{\min}=\lfloor r/2\rfloor+3\) except \(r=4\) (all \(s\): 4), \(r=6,s=1,2\) (5), and \(r=8,s=1\) (6). To check it, at even \(r=2k\), \(h=k+2\) gives \(2(2Z_\star-3N_\star)=12(k+1)+s(12+2k-4k^2)\); \(h=k+1\) is strictly negative and \(h=k+3\) strictly positive for \(k\ge2\). At odd \(r=2k+1\), \(h=k+2\) gives \(12+2k-4k^2-s(16k+8k^2)<0\) for \(k\ge1\), while \(h=k+3\) is strictly positive. The sharp lower endpoint crosses \(1/3\) at \(h=2\lambda\); this is the fixed \(d=2\) lower statement, not the lower threshold uniform in \(d\).
+
+For the **uniform** question with \(d=0,1,2\) allowed and \(h\ge2\), the R7 all-early fraction and R8 sharp \(d=1\) fraction are respectively the \(k=0\) bank and the combined \(k=0,1\) banks of the present upper extreme. Adding its \(k=2\) bank strictly raises that upper bound. The R7 lower guarantee is available for all three \(d\) and is tight at \(d=0\). Thus the range \(h_{\min}\le h\le2r-\mathbf1_{s=1}\) guarantees strict balance on this uniform class. Translating it to all real exterior words uses the cutoff identities of R8 (\(|W_T|\le2\), maximal \(h_v\) from \(|W_v|\), minimum \(h_v\) from the true minimal exterior successors); these characterize the **cap band**, not necessity for a balanced whole model. D9 leaves overlap in this band only at \(r=3,4\), not an impossibility claim for larger \(r\). For instance the true W4 degree-seven tails `(1,1,223)` and `(15,15,223)` on \(H(3,1)\) both have \(d=2,h=3\) in every exterior order but original ratios \(258/380>2/3\) and \(54/90<2/3\). All these are mechanism results, with no native catalogue entry.
