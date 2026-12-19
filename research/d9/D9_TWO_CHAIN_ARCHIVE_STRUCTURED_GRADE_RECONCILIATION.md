@@ -3450,6 +3450,28 @@ For \(k=5\), a different price is necessary **for this envelope replay**: the ol
 
 For any \(M\), the union of ordinary names incomparable with an \(M\)-name has size at most two. If \(m<_Pm'\) in \(M\) and \(m\parallel o\in O\), then \(o<_Pm'\) is impossible because \(o\) waits for \(u\), and \(m'<_Po\) would contradict \(m\parallel o\). The ordinary incomparable sets therefore grow toward the maximal \(M\)-names. There are \(p\le3\) such maxima, each with at most \(3-p\) remaining ordinary incomparabilities, giving \(p(3-p)\le2\). The true model with tail \((13,45,111,239,495,1007,27,2075,6171,14363,30747,30747,98303,65535)\) has two maximal \(M\)-names missing **different** single ordinary points. Thus union control does not identify their individual missing sets. No native catalogue change.
 
+#### Two aggregate exterior quantities: an additional paper criterion for \((6,0)\)
+
+On this actual same head with \(|A|=6,\ B=\varnothing\), write \(M\) for all exterior names missing \(u\), \(D=C\setminus M\) for the remaining exterior names (each genuinely waits for all five heads), \(m=|M|\le6\). Let \(n\) be the number of actual complete exterior extensions (one if empty), and \(I\) the sum of their initial \(M\)-run lengths, with zero for a word not beginning in \(M\). The \(A\)-first and \(M\)-first raw rows above, and the bare row for \(D\)-first or empty exterior, give exact full-law identities
+\[
+ X=\tfrac12+3I/Z,\qquad W=(9n+6I)/Z,\qquad Z\ge20n+6I.
+\]
+Thus the uniform exterior law is used only for the auxiliary mean \(I/n\); \(X,W\) retain their original restoration-weight denominator \(Z\).
+
+If **\(I<n\)**, the same two fixed named pairs contain a strict pair in \((5/12,7/12)\) by paper alone. \(X\ge1/2\), so if \(X\) fails, its upper price \(P=12N_X-7Z\) is nonnegative. Put \(Q=12N_W-5Z,\ U=12N_W-7Z\). Exactly
+\[
+ Q-5P=108(n-I)>0,\qquad U\le-32n+30I<0.
+\]
+Consequently \(W\) is strictly between the two endpoints. This sufficient condition does not assert that \(X\) itself is always strong and does not restrict the already-proved whole finite \((6,0)\) domain.
+
+A true structural condition giving \(I<n\) is: every \(D\)-point has at least \(m-1\) actual \(A\)-predecessors (no condition if \(m=0\)). Cut at the first actual \(D\)-name, or at the end when absent. Fix the complete genuine suffix and the actual internal named orders of the preceding \(A/M\) prefix of lengths \(p,q\). All their shuffles are valid, as these two true initial ideals are cross-incomparable and the retained suffix has the same prefix set. The unconditional mean of the initial \(M\) run on those shuffles is \(q/(p+1)\), by the uniform weak composition of \(q\) over the \(p+1\) gaps in the fixed \(A\)-word. Under the hypothesis \(p\ge m-1,\ q\le m\), every mean is \(\le1\). A true group placing all \(A\) and \(M\) before any \(D\) always exists and has \(p=6,q\le6\), so contributes a strict mean \(<1\). Unit counting of the original exterior extensions therefore gives \(I<n\). This first-\(D\) shuffle criterion is distinct from the earlier \(A<O\) proof, which obtains the stronger conclusion that \(X\) itself is in the band.
+
+Both sides of this distinction have genuine D9 calibrations. After the head, let \(A\) be the true six-chain \((15,47,111,239,495,1007)\) and \(M\) the disjoint true six-chain \((27,2075,6171,14363,30747,63515)\).
+- Append one \(D\) point with absolute mask 130047. It waits for all \(M\) and exactly five \(A\), not all \(A\). The two genuine first-\(D\) groups have \((p,q)=(6,6),(5,6)\), so \(n=924+462=1386,\ I=792+462=1254<n\). Independent raw counts \((Z,N_X,N_W)=(44220,25872,19998)\) (W3, \(\Delta=9\)) show \(X>7/12\) while \(W\in(5/12,7/12)\). Thus both the structural relaxation and the second named pair matter.
+- Instead append the two genuine \(D\)-chain points with masks 129055,260127, not waiting for the \(A\)-chain. The whole W3/D9 law has \(n=3003,I=3424\ge n\) and original \((Z,N_X,N_W)=(96620,58582,47571)\). \(W\) is still strong while \(X\) is too high. This is a boundary of the sufficient statistic, **not** a counterexample to the same two candidates or authorization to replace the whole-cell finite certificate.
+
+No grade, coverage, or associated proof-check count changes. This is an independently checked explanatory paper corollary inside the existing \((6,0)\) argument.
+
 ### R20 TWO-SIX-REAL-WEIGHT: closure of the last strong-band cell \((2,6)\)
 
 Keep the authentic R19 long-arm five-head setting \(H=(a,b,u,v,c)=(0,0,1,1,2)\), \(|A|=2,|B|=6\), \(A,B\) true cross-incomparable exterior ideals, every exterior point above \(a\), \(A\) waiting for \(u,v\) and missing \(c\), \(B\) waiting for \(b,c\) and missing \(v\), \(C\) waiting for \(b,c,v\). The reactions \(b<A\) and \(u<B,C\) are not assumed throughout. D9 holds on the whole true poset. Set \(\kappa=|\{A_i:b<_PA_i\}|\) and keep the same four original directions
