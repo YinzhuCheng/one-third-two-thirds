@@ -2934,3 +2934,32 @@ The nonzero bounds use the genuine head incomparability counts for \(u,v,c,R,S,H
 Run the exact head-ideal/exterior-hole recurrence of the preceding section on each vector. For both prices use \(3\sum w_i N_i-8Z\); named comparisons and shared holes retain their real order. The independently verified minima are **895 for each original price**. For \(J_1\) the unique minimizing vector is \((0,0,0,0,2,0,4,0,6)\), mask 175, \(Z=5,770\), with \(N=(1734,1844,1896,3835,792)\) in \(J_1\)'s five-term order. Swapping \(H,T\) in the envelope gives the unique \(J_7\) minimum at mask 303, with the same ordered hit counts. This is a symmetry of the labelled envelope and the two score formulae, not an assertion that actual exterior successor sets can be exchanged in a fixed \(P\).
 
 A true calibration for \(J_1\) appends the complete-mask chain \((175,687,1727,3775,7935,16127)\) to the physical nine-head order. It has actual width four and maximum incomparability degree nine. The actual fixed six-point exterior chain gives the minimizing vector, the counts above, and \(N(ba)=1868\); swapping the two true roof roles gives the corresponding \(J_7\) calibration in the same envelope. The whole-domain finite backup keeps this W5 group **F**; the earlier 47 support discussion remains a correct local refinement. No replacement of a code path for other original keys, no extra accepted grade, and no historical-call exit count are inferred.
+
+## Quantitative corollary to the true D13/D15 first gate: the five-head score normalized
+
+Keep the actual five-name ideal \(H=(a,b,u,v,c)\) with complete masks \((0,0,1,1,2)\). Assume every exterior point is strictly above \(a\), and that whenever the first point of a real complete exterior misses \(c\), it truly waits for both \(u,v\). The actual native D13/D15 entrances above imply this gate, but the normalized result uses only the stated geometric hypotheses and D9. Put \(A_E=2\delta_E(vu)+\delta_E(cv)\), where each score is \(3\) times the original pair count minus the original word count \(Z_E\). Then
+\[
+ \frac{A_E}{Z_E}\ge\frac{27}{110}
+\]
+on every actual complete \(E\), and the constant is sharp in D9.
+
+If the first exterior misses \(c\), the labels \(a,u,v\) are early. Their real exchange gives \(N_{vu}=Z_E/2\) without changing any external position, and a \(cv\) hit forces both \(b,c\) early. Thus \(N_{cv}=9\), from the true all-early head, and \(A_E=27\). Set \(r=h_b\), \(s=h_c\); then \(0\le r\le s\le6\) by \(b<c\) and the three internal incomparables of \(c\). The exact total is
+\[
+ Z_E=20+8s+2\left(rs-\binom{r}{2}\right).
+\]
+The first term is all early; when only \(c\) is late there are eight early orders per hole; when \(b,c\) are late they are a true chain, with only the \(bc\) order in a shared hole and two early orders of \(a,u,v\). The expression increases with \(r\) for fixed \(s\) up to \(r=s\), and its maximum is 110 at \(r=s=6\).
+
+If the first exterior waits for \(c\), then \(a,b,c\) are early, and put \(r=h_u,s=h_v\), each at most 6. The all-early group has \(Z=20,A=27\). Only \(u\) late gives six early orders on \(a,b,c,v\), with three \(cv\) hits and every \(vu\) hit, hence \(A=27\) per such \(u\)-hole. Only \(v\) late gives zero score. When both are late, \(cv\) always hits, making each contribution nonnegative; there are \(rs+\min(r,s)\) named late placements and three possible early orders. Thus the first-\(c\) branch even has
+\[
+ A_E\ge27+27r,\qquad
+ Z_E=20+6(r+s)+3(rs+\min(r,s))\le56+27r.
+\]
+This also proves the ratio bound, with no conditional minority requirement.
+
+For sharpness append the true chain \((13,45,109,237,493,1005)\), each exterior point waiting for \(a,u,v\) but missing \(b,c\). The actual canonical sixth in \(K_c\) is 13; the whole-law \((Z,N_{vu},N_{cv};A)=(110,55,9;27)\) is width three and D9. Four incomparable true common tops give exact width four without changing the conditional or unconditional ratio.
+
+Returning all complete exteriors with their original counts proves
+\[
+ \max\{\Pr(v\prec u),\Pr(c\prec v)\}\ \ge\ 119/330 .
+\]
+Indeed \(A/Z=3(2\Pr(v\prec u)+\Pr(c\prec v)-1)\). If both directions are **separately known** to be at most \(1/2\) in the original whole law, then some pair is in the strong interval \([119/330,211/330]\). The fact that a direction is a legal inverse of a frozen reference order does not supply this latter probability hypothesis. For a true boundary append \((23,55,119,247,503,1015,15)\), with the final D15 point incomparable to the six preceding actual chain points. This is D9; complete \(K_c\) uses an actual sixth D15. The full counts \((274,74,189;189)\) show the two nominated directions are respectively below \(1/3\) and above \(2/3\), despite positive \(A\). This limits the candidate selection from a positive combination, not the existence of a balanced pair. No grade or original reference is changed.
