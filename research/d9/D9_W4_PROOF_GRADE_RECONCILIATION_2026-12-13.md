@@ -4406,3 +4406,23 @@ Keeping \(h_a=0\), the physical heads, true edges and D9 caps, the sign test can
 Grade **F**, no W5/source transfer, paper claim, or historical-call retirement.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **305**, unclassified **196**, accepted union **52,038 / 52,234 (99.62477%)**. Remaining **261** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **193 / 257**. W5 unchanged.
+
+### W4 phase-0 v-first cid248/r1 (ord1029): actual four-unit original score U→F
+
+One exact W4 U key, its complete sole alias (v_first rank 9 in the preceding 193-key / 257-alias family). Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, zero-based `records[247].rows[0]` and flat 1028. Raw word `012345678` / colex `[[3,1],[5,1],[8,1],[10,1]]`, actual and normalized head `(0,0,1,1,3,3,23,87,247)`, tag `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,23,87,247],0]]`. Compact JSON+LF SHA-256: typed `70d5e281240628c3486c111217e210d3a1625357248235828faae1ea54e78037`; full raw group `0997daaf4e3c5e620555aaafc7c87f8d7a917aac45fd3d3974844693cc1ef03f`; full colex group `bf8d86a98b5d91477348980de9576539177f66a06c89344d74f01976d616c77e`. In physical name order \(a,b,u,v,R,S,G,T,X\) the four comparisons are \(J=\delta(vu)+\delta(Rv)+\delta(SR)+\delta(GS)\), not the scores of neighboring rows or the score of the earlier cid247/r1.
+
+**Independent whole-original sign.** Fix the true complete exterior word of this head ideal. Its first point in W4 must meet the actual four-antichain \(\{u,v,R,S\}\) (mask 60), hence waits for \(a\). The D9 head caps with this true early \(a\) are `(0,6,5,2,6,4,7,7,8)`; preserve monotonicity along every true head edge. If the first exterior misses \(v\), it is in the full \(K_v\) and its complete predecessor set lies in the head. A support of less than 247 would omit the true ninth name and could preempt that ninth name after the actual first eight, contradicting canonicality. The full predecessor sets missing \(v\), closed in the actual head, meeting 60 and at least 247 are exactly 247 and 503. Retain the 247 tie. The all-zero vector represents the empty case once.
+
+The head-ideal/exterior-position recurrence above permits a true head label \(x\) only after all its predecessors and at or before its first exterior successor, and counts each real named same-slot order. Advancing the exterior pointer is permitted only when all head names with deadlines at that pointer are already put in place. Score the four named events by \(3(N_{vu}+N_{Rv}+N_{SR}+N_{GS})-4Z\). Independent original-price replay, with no prior score accepted by reference:
+
+| Genuine class | Named hats | Minimum \(J\) |
+|---|---:|---:|
+| All zero | 1 | 178 |
+| First waits for \(v\), nonzero | 17,513 | 329 |
+| First complete support 247 | 16 | 410 |
+| First complete support 503 | 2 | 205 |
+| Total | **17,532** | **178** |
+
+For true equality one may append a single point of full support 511, or use \(H+(13,525,1549,3597,511)\) with the 511 point first in the genuine exterior word. The latter is W4 D9, with that point incomparable with the four-point outer chain, and all exterior names wait for \(v\) so the original \(K_v\) remains. On this fixed word the complete counts are \((Z,N_{vu},N_{Rv},N_{SR},N_{GS})=(182,50,123,53,76)\), hence 178. This is a whole-item **F** certificate, not a paper replacement or W5 transfer.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **306**, unclassified **195**, accepted union **52,039 / 52,234 (99.62668%)**. Remaining **260** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **192 / 256**. W5 unchanged.
