@@ -4751,3 +4751,18 @@ One positive W4 U key and one complete alias, live v_first rank 59 in the incomi
 A genuine all-cover point of absolute mask 511 has width four and maximum incomparable degree seven and gives \((Z,N_{54},N_{65})=(368,161,184)\), original price **299**. Appending instead the actual single point of absolute mask 9, the first-cut subgroup with exactly \(\{0,1,2,3,4,5\}\) before it has 84 completions and counts \((42,0)\), score **−42**; the **same complete exterior word** has 1,600 restorations and original score **+1300**. The certificate is therefore for the complete word with its original multiplicities, not each cut independently. Accept **F** for this exact W4 key only, no W5 grade.
 
 **Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **330**, unclassified **171**, accepted union **52,063 / 52,234 (99.67263%)**. Remaining **226** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **168 / 222**. W5 unchanged.
+
+### W4 phase-0 v-first cid518/r1+r4 (ord1664/1667): two native prices U→F
+
+One positive W4 U key at incoming v_first rank 79 (168-key / 222-alias family), with exactly two original references. Native 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode **0/0**, zero-based `records[517].rows[0/3]`, flats 1663/1666. Physical and normalized head `(0,0,1,1,7,7,23,39,55)` (digits below are physical names). The original words `012345678` and `012354768` have colex `[[1,2],[4,1],[6,2],[14,1]]` and `[[1,2],[5,1],[6,2],[13,1]]`, respectively. Their scores are
+\[
+ A=2\delta(2,1)+\delta(4,3)+2\delta(5,4)+\delta(8,7),\quad
+ B=2\delta(2,1)+\delta(5,3)+2\delta(4,5)+\delta(8,6).
+\]
+The complete typed/raw/colex compact JSON+LF SHA-256 are `4cc1d27345197f9ffb389385f795faa4caea779533360f6ef143ec97f3ac0abe`, `4f6ddf7199dfdcbe9437516c7d747bd1b3f14dec527654b7172f73d1cc195ab0`, `df36a7b2b3de5b628072439c2a71e24001fd0a8738eeed4e8117490949996b76`.
+
+**Exact finite replay.** For each fixed actual complete exterior word retain each named head deadline. A head with true predecessors already placed can enter while \(j\le h_i\), where \(j\) is the exterior cursor; advance the next fixed exterior name only after all \(i\) with \(h_i\le j\) are placed. All true same-hole named orders are thereby counted. Use the native private-ideal requirements \(h_a=0,\min(h_b,h_u,h_v)=0\), true head edge monotonicity, and the D9 caps \((0,6,7,2,6,6,5,5,6)\). Neither a width screen nor any complete-\(K_v\) preemption screen is needed for this necessary envelope. Apply \(3W-6Z\) separately to the two original weighted hit columns. Independent replay via the 368 true head orders and weakly increasing named holes, also checked by the ideal/cursor recurrence, gives **16,832** profiles. For \(h_v=0,1,2\) the populations are \(7,368/4,732/4,732\) and the minima for each price are \(777/936/1095\). The first class does not assert that all true exterior names wait for \(v\) in mode 0.
+
+**True calibration.** A single exterior of full strict predecessor mask `511` gives W4, degree at most 7, and retains the complete \(K_v\). The full counts are \((Z,N_{ba},A,B)=(368,112,777,777)\), so the minimum is attained by both original prices. Accept exactly this W4 key at **F**; other cid518 keys and W5 are unchanged.
+
+**Current W4:** paper **51,733 / 52,234 (99.04085%)**, structured finite **331**, unclassified **170**, accepted union **52,064 / 52,234 (99.67454%)**. Remaining **224** aliases, \(\mathtt{two\_chain}\) **3 / 4**, \(\mathtt{v\_first}\) **167 / 220**. W5 unchanged.
