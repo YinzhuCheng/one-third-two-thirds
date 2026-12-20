@@ -9998,3 +9998,86 @@ Q_1=g-\tfrac{3(k+5)(k+6)}{25}.
 <a name="ok-w5-b-24-r3-math-audit"></a>
 
 **独立数学审。** 已核完整真实规范首门、零层既有纸笔、分 (X^pm) 的真实 FKG 计数比、修正后的两块代数端点；用 (k=1) 支配其余潜亏正孔，无需有限验表。馆员独复真同码7两层、真实原锐6和非规范宽D9负层。只复原同原价纸笔，不论局部同码3或5是否可保更长实体头。
+
+<a name="w5-59-r4-existing-paper"></a>
+
+## W5 cid59/r4：两项原价的真尾秩偿付（旧整域纸笔首次接入）
+
+冻结085 \(\mathtt{v\_first}\) p/m0/0，物理 \(H=(0,0,1,1,7,7,23)\)，物理名 \(a,b,u,v,R,S,T=0,\ldots,6\)。r4/flat326/ord327 唯一原参考 \(\mathtt{0125346}\)、colex \(\mathtt{[[4,1],[5,1]]}\)，保原 \(J_4=3N_{43}+3N_{35}-2Z\)。即逐词 \(3([R<v]+[v<S])-2\)，并非 r3 的单价。固定任何完整实际具名外序 \(E\)，令 \(h_i\) 为其首真外继之前的点数，无则取 \(|E|\)。真头是下理想，在此首截止前，每个外名都与它不比。完整 \(K_v=P\setminus U(v)\) 的冻结相位真固定物理0,1,2,3。若首外 \(F\) 漏0，头2至6都真等0，\(F\) 又无外前驱，完整真前驱仅可能 \(\{1\}\)；漏 \(v\) 留在真实 \(K_v\)，保实体前四后真码至多2会抢实际第五D7，故 \(h_0=0\)。空 \(E\) 直接。D9只需 \(h_3\le4,\ h_4,h_6\le7\)。两真屋 \(R,S\) 的头父都是0,1,2，不假设它们外窗相等；真 \(R<T\)，无须宽四门或原参考重标。
+
+**固定真实底的支付。** 固定 \(E\)、物理根 \(0,1,2\) 的实际位置和实名序、及 \(S\) 的真正外孔 \(p\)。若 \(T<S\)，因 \(R<T\) 得 \(R<S\)，任意 \(v\) 至少命中一项；若 \(p>h_3\) 或 \(p>h_4\) 则 \(v<S\) 或 \(R<S\)，同样逐词正。余下 \(S<T,\ p\le h_3,h_4\)。枚举实际 \(T\) 孔 \(q=p,\ldots,h_6\)，真 \(S,T\) 同孔只保 \(S<T\)；固定这两实名，删 \(R,v\) 计细槽。真早 \(v\)（在 \(S\) 前）的切数 \(L\ge p+2\)，因为 \(a\) 实零且 \(u\) 真在 \(a\) 后、在 \(S\) 前，另每个前 \(p\) 外名都切一位。晚 \(v\) 自原孔 \(p\) 至 \(h_3\) 每孔保一切，数 \(m=h_3-p+1\)：与 \(T\) 同孔时只取在 \(T\) 前的真实切，孔 \(>q\) 的位仍保留，额外同孔 \(T\) 后的 \(v\) 位可丢，因为 \(R<T<v\) 单词正。晚 \(R\) 的真孔 \(p,\ldots,\min(h_4,q)\) 每孔一真切，数 \(K\)，同孔时守 \(S<R<T\)。同一真共同切放 \(R,v\) 时两个实名次序都算。
+
+早 \(R\) 只保紧在 \(S\) 前的真切（其他早 \(R<S\) 逐词正），原贡献 \(L+m+4\)，额外4由紧邻 \(S\) 的共享槽中 \(R<v<S\) 的另一实际实名序给出。第 \(j\) 个晚 \(R\) 切，\(j=0,\ldots,K-1\)，若 \(j<m\)，有 \(j\) 个晚 \(v\) 槽在它前、\(m-j-1\) 后及同槽两序，原贡献 \(L+m-3j-2\)；若 \(j\ge m\)，为 \(L-2m\)。因此以保留词求的下界 \(F\) 在整数 \(K\) 为凹，\(K\ge m\) 时精确为
+\[
+F=(K+1)L+4+(3m^2+m)/2-2mK.
+\]
+所有丢掉的词只增原分，下面支付只在同 \(E\) 的真正切上进行。
+
+当 \(p\ge1\)，\(L\ge3,m\le4,K\le7\)。\(F(1)\ge10,\ F(6)\ge25-529/24>0\)（第二个对真实 \(m\) 的二次式取实下界），故由凹性 \(K=1,\ldots,6\) 都正。\(K=7\) 只可能 \(p=1,h_4=q=7\)，一个 \(q\) 至多欠2（代 \(m\le4\) 于同式）；同一真实底的 \(q=p\) 必可得且 \(K=1\)，保它的10一次付，不跨 \(p\) 或 \(E\)。
+
+当 \(p=0\)，物理根都真零，实际三序 \(\mathtt{012,021,102}\) 分别有 \(L=3,3,2\)，对同一 \(q,E\) 合成凹函数 \(G\)。在 \(K\ge m\) 时
+\[
+G=8(K+1)+12+(9m^2+3m)/2-6mK.
+\]
+\(K=1\) 至少28，\(K=2\) 至少30（\(m=1\) 用精式、否则用前两步增量），\(G(6)=(9m^2-69m+136)/2>0\)，因判别式 \(-135\)，故 \(1\le K\le6\) 都正。\(G(7)+14=9(m-4)(m-5)/2\ge0\) 对真整数 \(1\le m\le5\)；\(G(8)=(9m^2-93m+168)/2\ge-36\) 由此式在该区间下降。若 \(h_4=6\)，至多两个 \(q\) 给 \(K=7\)；若 \(h_4=7\)，至多一 \(K=7\) 与一 \(K=8\)。故全欠至多50；若真可能欠，\(q=0,1\) 必都可用，\(K=1,2\) 的供至少58，真实各取一次。没有潜债时真实零孔组本已正；有债时也严格有余，其他真实组不借款。完整 \(E\) 因而严格正，无有限验号表。此处是旧整域纸笔首次正式宽五接入，并非新发现同一数学。
+
+**真控制。** 同码 \(H+(23,255\times5)\) 真宽五度六，完整 \(K_v\) 可保实际头而得连续23/23，真实自然尾序 \((Z,N_{43},N_{35};J_4)=(160,90,100;250)\)。另 \(H+(39,167,431,943,1967,4015,87,87,32767\times5)\) 真宽五度九，\(h=(0,0,0,2,6,0,6)\)，完整 \(K_v\) 固定实体前四后的最低码为 \((7,7,23,39,87,87,167)\)（实现实名 \((4,5,6,7,13,14,8)\)），保真正实体头。真实 \(p=0,S<T\) 时 \(q=0,1,6\) 的三整组 \((Z,N_{43},N_{35};J_4)\) 依次 \((46,27,19;46),(69,36,27;51),(148,30,67;-5)\)，整同外序 \((720,240,315;225)\)。这才是原规范域的真实亏组；旧报 \(-14/-36\) 的实际几何不保原规范头，不作本键原模型。证明用的 \(-14/-36\) 是安全亏界，不宣真锐。
+
+<a name="w5-59-r3-separate-original-finite"></a>
+
+## W5 cid59/r3：同头、另原单价的2,478必要帽
+
+同真实 \(H=(0,0,1,1,7,7,23)\)，冻结 p0/m0 flat325/ord326，唯一参考 \(\mathtt{0124635}\)，colex \(\mathtt{[[7,1]]}\)，只证 \(J_3=\delta_{36}=3N_{36}-Z\)。沿上一节真实入口得 \(h_0=0\)；D9与头内真不比给帽 \((0,6,7,4,7,6,7)\)，所有真头边要求 \(h_i\le h_j\)。若 \(h_3>0\)，真首外漏3且无外前驱，其真实完整前驱码 \(M=\sum_{i:h_i=0}2^i\)。任何 \(M<23\) 的 \(F\) 不等末物理6，完整 \(K_v\) 保实体前六后真实可选并严格抢实际 D23，矛盾；**同码23保留**。所以 \(h_3=0\) 或 \(M\ge23\) 是真必要门，不拿 W4 或评分参考的变换头缩域。
+
+51条真实裸头词；对每条 \(w\) 赋各名弱非降真实外孔，\(D_0(g)=1\)，\(D_j(g)=\sum_{t=0}^{\min(g,h_{w_j})}D_{j-1}(t)\)，以 \(D_7(\max h)\) 计它在固定真实 \(E\) 下的全部恢复。按原单价累原符号。2,142早/min66，336晚/min30，皆严格；晚码23/39/55/87/119的组数168/112/28/24/4。这是本 r3 原价承重有限核，与 r4 不共证明等级。真实自然外序的 \(H+(127\times5)\) 宽五度五、原 \((Z,N_{36};J_3)=(51,39;66)\)；\(H+(119,247,503,1015,2047\times5)\) 真宽五度九、完整 \(K_v\) 保头、实矩 \((87,39;30)\)；\(H+(23,255\times5)\) 真宽五度六同码23／23、同 \(E\) 此原价为 \((160,115;185)\)。
+
+<a name="w5-59-r4-source-review"></a>
+
+**r4 独立原项审。** 冻结085 p0/m0 `records[58].rows[3]` flat326/ord327，规范键 `["v_first",[0,[0,1,2,4],[0,0,1,7,1,7,39],0]]`，唯一全别名 `[0,59,4,[0,0,1,1,7,7,23],[0,1,2,5,3,4,6],0,[[4,1],[5,1]]]`。冻源整相实重放 compact JSON+LF typed/raw6/full7/source-object 四摘要 `a3175c95093db2a25e11b2925e326c4f81d12751bbfcad10584704fa10555946`／`028e0e3b6f723d9059c019df64b217b1c7a9f1b981f7a06a0a8b73ca68606d5a`／`c8c315f9ce090d5750abbffaaafb9c183bb420e29c1c88194d78630370be655e`／`c9f2c95852dc61421b39ad8d96cc3549cb83708e8e15380938d0ad009168dad1`。[接收前活表](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5cec7da40432d04fb9906ba19934dcf942b3b98a/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)与[独立审固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)逐完整别名，W5 旧级 U；旧同双真D7 [L302–306](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L302-L306>)要求不同的原投影及严格真实后继门，不收本键。[W4独立F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6551-L6564>)不迁跨宽，历史同价数学不是旧W5验收。
+
+<a name="w5-59-r3-source-review"></a>
+
+**r3 独立原项审。** 冻结085 p0/m0 `records[58].rows[2]` flat325/ord326，规范键 `["v_first",[0,[0,1,2,5],[0,0,1,7,15,1,7],0]]`，唯一全别名 `[0,59,3,[0,0,1,1,7,7,23],[0,1,2,4,6,3,5],0,[[7,1]]]`。冻源整相实重放 compact JSON+LF typed/raw6/full7/source-object 四摘要 `e93e21b0a9cb7da7f38032f1c96b51fe3024c192607456025cdfa3dad614122e`／`5cceb7191eeac341cadf789d8b3d23cbc7454c847e8b62533e375517fcfb987e`／`4680819da2d14c9624540612b72fc110a66253b0ee08bab3daea3f3ae179b22e`／`c51d580459294569accfa6bcb7d81b5830eca536fb099c724f01b1fb01b41085`。[接收前活表](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5cec7da40432d04fb9906ba19934dcf942b3b98a/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)与[独立审固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)逐完整别名，W5 旧级 U；旧同双真D7 [L302–306](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L302-L306>)要求不同的原投影及严格真实后继门，不收本键。[W4独立F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b4f3f55f19df3c9902f48a2e029852757e72b321/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5575-L5581>)不迁跨宽，历史同价数学不是旧W5验收。
+
+<a name="w5-59-math-independent-review"></a>
+
+**独立数学审。** r4 两位审核保实体规范真门、真同孔切、凹端点及同一真实E不重复供体。馆员用真实理想重放真亏 (-5) 与同原整价225，不引用非规范旧负对照。r3 按自身真首D23门与单价复独立整域计数。只在 r4 不留有限判号，在 r3 保留2,478输入的原价核。
+
+<a name="w5-59-r3-kernel"></a>
+
+**r3 独立整数核重放。** Node.js，无输入文件；只计算本键原 (delta_{36}) 完整真必要域，不调用它来签 r4。
+
+```js
+const H=[0,0,1,1,7,7,23], cap=[0,6,7,4,7,6,7], n=H.length;
+const ck=b=>{if(!b)throw Error("W5 59/r3 original score mismatch");};
+const W=[];
+function head(s,w){
+  if(w.length===n){W.push([w,+(w.indexOf(3)<w.indexOf(6))]);return;}
+  for(let i=0;i<n;i++)if(!(s>>i&1)&&!(H[i]&~s))head(s|(1<<i),w.concat(i));
+}
+head(0,[]);ck(W.length===51);
+const b=()=>({n:0,Z:0,N:0,J:0,min:Infinity,bad:0}), early=b(), late=b(), buckets={};
+const h=cap.map(()=>0),d=new Float64Array(8);
+function add(a,Z,N,J){a.n++;a.Z+=Z;a.N+=N;a.J+=J;a.min=Math.min(a.min,J);a.bad+=+(J<=0);}
+function visit(i){
+  if(i<n){for(let j=0;j<=cap[i];j++){h[i]=j;visit(i+1);}return;}
+  for(let j=0;j<n;j++)for(let k=0;k<j;k++)if((H[j]>>k&1)&&h[k]>h[j])return;
+  const M=h.reduce((z,u,i)=>z+(u===0?1<<i:0),0);
+  if(h[3]&&M<23)return;
+  const g=Math.max(...h);let Z=0,N=0;
+  for(const [w,hit] of W){
+    d.fill(1);
+    for(const k of w){
+      let z=0;for(let i=0;i<=g;i++){if(i<=h[k])z+=d[i];d[i]=z;}
+    }
+    Z+=d[g];N+=hit*d[g];
+  }
+  const J=3*N-Z; ck([Z,N,J].every(Number.isSafeInteger));
+  if(h[3]){add(late,Z,N,J);add(buckets[M]??=b(),Z,N,J);}
+  else add(early,Z,N,J);
+}
+visit(0);
+ck(early.n===2142&&late.n===336&&early.min===66&&late.min===30&&early.bad===0&&late.bad===0);
+ck(JSON.stringify(Object.entries(buckets).map(([m,z])=>[+m,z.n]))===JSON.stringify([[23,168],[39,112],[55,28],[87,24],[119,4]]));
+console.log(JSON.stringify({early,late,buckets}));
+```
