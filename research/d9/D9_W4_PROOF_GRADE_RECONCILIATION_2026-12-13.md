@@ -7001,3 +7001,28 @@ Net SHA-256 `84c6147429a31996e1c64d6795e55e48aeb859cff35a1609f3d98b06d723030c`; 
 **Dependency scope.** Removes the old 756 + 3,780 + 5,040 = 9,576 necessary hats from the original r2 score's proof dependency. r1 and r3 separately already have paper proofs under their own scores. No historical call count or wider shared-kernel retirement is inferred; no W5 obligation is updated.
 
 **Current W4:** paper **51,766 / 52,234 (99.10403%)**, structured finite **468**, unclassified **0**; accepted union remains **52,234 / 52,234**. Exactly **one W4 F→P key / one original alias**. W5 unchanged.
+
+### W4 cid807/r3 (ord2312): original combined roof score, one exact F→P
+
+**Exact net receipt, W4 only.** Native 085 \(\mathtt{v\_first}\) phase/mode 0/0, packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[806].rows[2]`, flat 2311/ord2312. The complete literal is `0123456978`, physical colex `[[4,1],[14,2],[17,1]]`, true physical head \((0,0,1,1,7,7,23,39,87,87)\). The complete net row uses field order `key,old,new,aliases`, numeric typed key and physical original alias, compact JSON + LF:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,7,7,23,87,39,87],0]],"old":"F","new":"P","aliases":[[0,807,3,[0,0,1,1,7,7,23,39,87,87],[0,1,2,3,4,5,6,9,7,8],0,[[4,1],[14,2],[17,1]]]]}
+```
+
+Net SHA-256 `7e37f5928106a1aa803d08f3a12629862f1dcdc51f01791b07b09d30bedb0152`; typed / grouped raw / grouped complete alias / source-object `daa03d78c34611b71d3c75c6b67c062aa3c6db4a5a9f3f1d853bcfd5448deeba` / `3d712d0ee7ee73d00e8dc276874535c15ee1ae96e4e71bf7feadb0621322fd6c` / `cd9aa9cfd9867fb0c9d366aea31b954330c54b370b33d134b8f841427be8004d` / `ce24109a73fcd245fc825b9cce351e131e250fe4392fe020efcfa7a1cfa061f5`.
+
+**Positive old F; no duplicate intake.** [W4 L5151–5159](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d16a14f10a79405fcc9ff9534bcabefc1a1504fe/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5151-L5159) is the exact singleton finite receipt. The later grade receipts through L7003 do not move this key or its unique full alias. In particular this is neither the r1+r2 key nor any other score on a matching head.
+
+**Original-price exact coverage.** Thanks to 氖猫猫 for the contributed roof-window arguments. The independently checked assembly fixes each complete genuine named \(E\) and the one original \(J_E=\delta_E(4,3)+2\delta_E(8,7)+\delta_E(7,9)\). The native \(h_0=0\), true predecessor edges, and D9 give \(0\le h_3\le1\), \(h_7\le4\), \(h_8,h_9\le5\); the real W4 constraint is used for the indicated \(h_3=1\) branch, not imported from another archive or mode.
+
+1. [\(h_9=0\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L5932-L5962), including empty \(E\): original fixed-bottom recovery.
+2. [\(h_9\ge1,\ h_3=1\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L5964-L5986): genuine W4 first-outside gate and complete combined-price proof.
+3. [\(h_9\ge1,\ h_3=0,\ h_8\le h_9\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6029-L6060): ordered-window cutoffs, with the [old 508 remaining prefixes replaced by paper](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6185-L6211).
+4. [\(h_3=0,\ h_9=1<h_8\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6430-L6461): true \(h_6\le1\). The excluded \(h_6=1,h_8=5\) edge uses [the separate old 110 window](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6007-L6027).
+5. [\(h_3=0,\ h_9=2<h_8\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6463-L6499): keep the signed \(k=4\) seam and the same lower-bound monotonicity in \(h_8\) for \(k\le3\). [OA's same-slot formulas](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6529-L6566) replace all four residual \(h_8=5\) sign checks (3236/696/264/1414). The sharper right-end score bounds are not used for that monotone transfer.
+6. [\(h_3=0,\ 3\le h_9<h_8\le5\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/99a1900288b58b0ac01e7fce7268ee0456bfe736/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6382-L6428): the analytic endpoint bounds replace the old fifteen sign checks.
+
+These branches exhaust the native score domain, not the domains of other literals, and do not use finite sign enumeration. The necessary-hat count 13,836 from the original F receipt measures that old proof domain only; no historical call count or other kernel retirement is inferred. One original W4 key and one alias move from F to P, with no change to W5 or to either original proof denominator.
+
+**Current W4:** paper **51,767 / 52,234 (99.10595%)**, structured finite **467**, unclassified **0**; accepted union remains **52,234 / 52,234**.
