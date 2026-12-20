@@ -6947,3 +6947,21 @@ Net SHA-256 `e6791abbcc233c60922ea198490067bbae8231d0f79862a63d02362db8c37424`; 
 **Dependency scope.** The original W4 F receipt used 9,576 necessary cap vectors for this price. They no longer carry r3 positivity. The original r1/r2 scores and their proof dependencies stay unchanged, even though they used the same input domain; this is not a shared-kernel retirement or a count of historical invocations.
 
 **Current W4:** paper **51,763 / 52,234 (99.09829%)**, structured finite **471**, unclassified **0**; accepted union remains **52,234 / 52,234**. Exactly **one W4 F→P key / one original alias**. W5 unchanged.
+
+### W4 NT-W4-02 — cid59/r2 (ord325): original price by a true-T split, one F→P
+
+**Exact net receipt, W4 only.** Frozen 085 v_first packet member SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, `records[58].rows[1]`, flat324/ord325. Sole original literal `0124365`, complete physical head `(0,0,1,1,7,7,23)`, physical colex `[[4,1],[7,1],[8,1]]`. Entire transition list (compact JSON, fixed field order, one LF):
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,4],[0,0,1,7,1,15,7],0]],"old":"F","new":"P","aliases":[[0,59,2,[0,0,1,1,7,7,23],[0,1,2,4,3,6,5],0,[[4,1],[7,1],[8,1]]]]}
+```
+
+Net SHA-256 `449fece44e3a28b7d438c8c80a620ddb8acdfd1a5a7d934abd968f80d289ccf3`; typed / grouped raw / grouped full / full source-object SHA-256 `8640c4bc1fc278cf088688d0af7965abb03327648e8de4614b64de7ebf93012f` / `e68f3a2bb766c883d3add54237505ccd79b38f9d86c8994d517d610f249c5b2d` / `e2f48a1b59007df2da00fc84e16825300a567aacfde31fd99f3c1451a05338b9` / `529c0d9c78ccf64f65f8c625ec1e47c2ebf9e97c42ee61fd92945b68e28e0170`.
+
+**Positive old F and later anti-join.** [Independent original-score W4 U→F receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f7cea0a868c162e9a61ee99c75bfbcd1884bcc0f/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6551-L6564) includes r1, r2 and r4 as three different keys. This r2 key and sole alias are not in any later W4 receipt through L6949, including the unrelated NT-W4-01. No other grade is inferred.
+
+**Whole original price.** Thanks to 氖猫猫 for the true-T split and the same-hole bottom-order route. [The independently checked derivation](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a547ec9e9b0214990c58cd1bb897a86671cc668/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L5814-L5839) keeps the complete true exterior word and the original price \(\delta_E(3,4)+\delta_E(6,3)+\delta_E(5,6)=\delta_E(v,R)+\delta_E(T,v)+\delta_E(S,T)\). The true first D7 gate gives \(h_a=0\); D9 gives \(h_S\le6\). The true early-\(T\) account is \(66-9h_S+18h_v\), and each actual late-\(T\) named hole group is nonnegative by the same-hole formula and four algebraic bounds. The bottom-order average is over actual fibres' total scores, not equal completion counts. Hence \(J_E\ge12+18h_v\) for every complete genuine \(E\), also for an empty exterior. Genuine width-four degree-nine fixed words attain the early/late scores 12/30 without moving \(R,S\).
+
+**Dependency scope.** The earlier r2 proof used 2,142 early + 336 late necessary-cap checks (2,478). They no longer carry this r2 positivity argument. The same physical head does not identify the other original scores or retire a shared kernel; the r1/r4 dependencies remain, and 2,478 is not a historical run count.
+
+**Current W4:** paper **51,764 / 52,234 (99.10020%)**, structured finite **470**, unclassified **0**; accepted union remains **52,234 / 52,234**. Exactly **one W4 F→P key / one original alias**. W5 unchanged.
