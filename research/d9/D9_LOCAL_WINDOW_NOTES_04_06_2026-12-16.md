@@ -7733,3 +7733,64 @@ z&(g,t)&J\\
 \(z=3\) 时各真实 \(g=1,2,3\) 的下包分别 \(37+10w-3e,\ 6-3e,\ -30-12w-3e\)，即至少 \(34,3,-105\)；同 \(z\) 必有的真 \(g=0\) 至少169，故付清。\(z=4\) 的可选坏 \(t\) 总欠至多 \(58+20w\)，自身 \(t=0\) 供至少 \(87+27w\)。\(z=5\) 仅 \(t=4,5\) 可欠，合至多 \(3(5+2w)\)，自身 \(t=0\) 供至少 \(111+36w\)。\(z=6\) 不欠，\(z=7\) 恒真 \(A<C\)。每份钱只来自同一 \(E'\) 的真实前缀，所有真切层严格正；原偏序只另加已证逐词正的 \(C<1\) 真词。这一步既不调用旧的宽四分支判号，也不假定重切后的参考仍规范。
 
 **真实校准。** 取原 \(H+(55,439,951,1983,4031,8191\times5)\)，真 W5、最大不比度九，原完整 \(K_3\) 真物理前缀不变，首外55大于原末37；同一个 \(E=(8,\ldots,17)\) 的原帽 \((0,0,0,3,0,0,5,1)\)。原 \((Z,N_{21},N_{67},J)=(1873,742,619,337)\)，留池 \((1805,674,619,269)\)，剔68词各 \(+1\)。实 F 在零孔，重切得到 \((0,0,1,4,1,6,2)\)；C0/C1 的同层原价 \(+36/-14\) 说明不能冒称逐实 C 秩皆正。旧非规范宽松压力例不作真入口证据。原稿及旧独审字节摘要 `a9e91720a73877c5d4428791c80d40fbe446b1758b18f49732cba4c2a9553941`／`d1e638c22be424a1b8a68eeec5c56cbd9a40cb11637be5bb38beafb69d7cd855`，不附私人原件。
+
+<a name="w5-90-r6-proof"></a>
+
+## W5 cid90/r6（ord441）：两次保价留池与真中性极大点外移
+
+原真头 \(H=(0,0,1,1,3,5,7,37)\)，物理参考 \(\texttt{01235746}\)、零基 colex \(\texttt{[[1,1],[14,1]]}\)。记 \(A=4,G=5,F=6,C=7,v=3\)；原每词 \(J=3([2\prec1]+[A\prec C])-2\)。\(A\) 的旧头前驱是 \(0,1\)，\(G\) 等 \(0,2\)，\(C\) 等 \(0,2,G\)；\(F\) 等 \(0,1,2\)，在头内没有后继，且不计分。本条与 r5 不是同一正规键。
+
+**真实入口。** 固定任意完整实名外序 \(E\)，令 \(h_i\) 是首真外后继之前的外点数（无后继则 \(|E|\)）。空 \(E\) 全零。非空时首外 \(e\) 全部真前驱在头内。若漏 0，则真前驱至多为 \(\{1\}\)，也漏 \(v\)，故 \(e\in K_3\)。在完整真 \(K_3\) 的合法命名中保实际前四后可接 \(e\)，真码 \(\le2\) 严格抢实际第五 D3，所以 \(h_0=0\)。若 \(h_2,h_3>0\)，真首外也漏 \(2,3\) 及等 2 的 \(G,F,C\)；前驱在 \(\{0,1,4\}\)，真码 \(\le19\)，保实际前七即可抢真实末码 37。故 \(\min(h_2,h_3)=0\)。原参考字只定评分，不是实际规范扫描。
+
+**第一次留池与真重切。** 旧词若 \(C\prec1\)，真有 \(2\prec C\prec1\prec A\)，原价逐词 \(+1\)。余词恰是原偏序加 \(1<C\) 取传闭后、仍固定同一 \(E\) 的全部扩张：头是真下理想，无外点能到达 1，外—外关系不变；\(C\) 头内极大，唯一新增头边为 \(1<C\)，故只剪 \(h_1\) 至 \(\min(h_1,h_C)\)，不比度只降。将真实未计分的物理 6 按其所处的原外秩 \(r\) 分层，原位置原样记入 \(E'=(E_1,\ldots,E_r,F,E_{r+1},\ldots)\)；不删偏序点或改变任何已有关系。\(F\) 头内极大，余头仍是下理想，每层与固定 \(E'\) 的扩张逐词双射。对 \(i<F\) 改帽为 \(\min(h_i,r)\)，对 \(i\parallel F\) 为 \(h_i+[r\le h_i]\)（这里 \(h\) 已计第一次剪帽）。\(h'_0=0\)；\(r=0\) 强制 \(h'_2=0\)，\(r>0\) 保原零帽，仍有 \(\min(h'_2,h'_3)=0\)。七头物理次序 \(0,1,2,3,A,G,C\) 的真码为 \((0,0,1,1,3,5,39)\)。
+
+**第二次留池。** 仍在该 \(E'\)，若旧词 \(A\prec2\)，真有 \(1\prec A\prec2\prec C\)，原价逐词 \(+1\)。保 \(2\prec A\) 的词又恰是加 \(2<A\) 后同 \(E'\) 的全体。只有新头边 \(2<A\)：\(A\) 原无头内后继，2 的真头祖先 0 已在 \(A\) 下；真下理想防止新外—外关系。只再剪 \(h'_2\) 至 \(\min(h'_2,h'_A)\)，且保 \(h'_0=0,\min(h'_2,h'_3)=0\)。坐标次序改写为 \(0,1,2,3,G,A,C\)，不是换任何实际词；真头变 \((0,0,1,1,5,7,23)\)，原两事件仍是 \(2\prec1,A\prec C\)。真头不比点给 \(h_A\le6,h_3\le4,h_C\le7\)。由[同一物理七头的纯纸槽式](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/d1342e63da241ca0ff3cba8d2019e6310a1d3a67/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7686-L7733>)，其强入口先在同一 \(E'\) 付款剪掉实晚 1、再用 \(h_1=0\) 弱池的完整秩算式严格正。该引理不另要重切后的规范性或宽度。每个真实 \(E'\) 层各用自己的真词与付款，非跨外序；第一次和第二次剪掉的都是原价正词，故原每个 \(E\) 严格正。没有有限帽判号，也不把旧存稿当旧正式验收。
+
+**真规范校准。** 原 \(H+(165,421,943,1983,4031,8191\times5)\) 是真 W5、最大不比度9，完整 \(K_3\) 保原物理头后接165、421。\(E=(8,\ldots,17)\)、原帽 \((0,2,0,2,3,0,5,0)\) 的原 \((Z,N_{21},N_{47},J)=(2242,1250,649,1213)\)；第一次留池 \((1786,794,649,757)\)，剔456词每个 \(+1\)；对该留池逐词核第二次留池得 \((1656,794,519,627)\)，再剔130词每个 \(+1\)。两次都只在各自同一真外序内操作。
+
+<a name="w5-90-r6-source-review"></a>
+
+**独立原项审（签审转录）。** 收前 W5 U；[冻结母](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/45fb5f3e5e94da39abd81f4960b197cc4f732d13/research/d9/D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md#L5-L22>)085 v_first、phase/mode 0/0、records[89].rows[5]、flat440／ord441。全键唯一一条 alias7。[固定宽五早账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/7d5c0ec7950116ec1ffb7217a7ec8b46411e5765/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5-L115>)的早 P873、702/834、622/624、L96、L115 对精确原项零交；L247 强门需真末大于37、真末等 b、原前七参考投影0123456，本条三者均不合。L258–314 后续真入口与本条不同，L2102–2994 同族正式例仅498，L2996–3011 仅89/r4与251；现役接收前固定活索引无本原项。[宽四早已 P](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/7d5c0ec7950116ec1ffb7217a7ec8b46411e5765/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1528-L1536>)走另原替价流程，不迁。旧档的整价稿非旧正式受领。馆员按下式从整相冻结母独立选取与该正规键相同的全部原行，并逐字段对照独立审；四个摘要相同。
+
+<a name="w5-90-r6-math-review"></a>
+
+**独立数学审（签审转录）。** 独立审验了真末37的强门 \(\min(h_2,h_3)=0\)、两次真词留池、实际极大点外移的帽映射和物理价不变；证明在七头真槽母下对全部真实 \(E\) 生效，不借旧弱表或宽四等级。另独验真 W5 度九的 \(1213=757+456\) 及实中性点 \(r=0,\ldots,5\) 的留池 \(346,81,81,75,87,87\)。档案字节与私人副本不随此公开转录。
+
+<a name="w5-90-r6-replay-v1"></a>
+
+**v1 批次生成校验。** 选择器 085-v-first-key-equality-v1，从具有上列冻结摘要的原 packet 重放，文件名从自己的授权副本提供；命令运行后输出完整 key/aliases 和四条紧凑 JSON+LF SHA-256。原行按 phase、cid、row 数序；六字段 grouped 只去掉末 colex，七字段和 source-object 保全。此命令是身份与别名生成，不是数学判号程序，也不自己断定现役原级。
+
+```bash
+python3 - "$FROZEN_085_PACKET" 0 0 90 6 <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+packet, phase, mode, cid, rid = sys.argv[1:]
+phase, mode, cid, rid = map(int, (phase, mode, cid, rid))
+raw = Path(packet).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+p = json.loads(raw)[phase]
+
+def tag(h, w, m):
+    return ["v_first", [phase, [w.index(i) for i in range(len(p["start"]))],
+        [sum(1 << j for j, u in enumerate(w) if h[v] >> u & 1) for v in w], m]]
+
+h, group = p["records"][cid-1]
+w, m, q = group[rid-1]
+assert m == mode
+target = tag(h,w,m)
+rows = [[phase,c,r,h,w,m,q]
+        for c,(h,rr) in enumerate(p["records"],1)
+        for r,(w,m,q) in enumerate(rr,1) if m == mode and tag(h,w,m) == target]
+assert [cid,rid] in [row[1:3] for row in rows]
+assert len({(v[1], v[2]) for v in rows}) == len(rows)
+raw6 = [a[:6] for a in rows]
+streams = (target, [target,raw6], [target,rows],
+           {"family":target[0], "key":target[1], "sources":rows})
+def frame(x): return (json.dumps(x, separators=(",",":")) + "\n").encode()
+print(frame({"key":target,"aliases":rows}).decode(), end="")
+for x in streams:
+    print(hashlib.sha256(frame(x)).hexdigest())
+PY
+```
+
+本笔 typed／grouped6／grouped7／source-object：`ef8622b8b0ceab0d141dfaa188d70128ae6bece7ebed6d3ec390b1aa1e557c2b`／`9d73815855d13d1d0a1c9e85bd2d71c346a78bdf6a0a7d1ec7bf0b800f3b3888`／`f32c4ed7da62b1f14f4865bbd47de14a41fa93091a7decee1e2aaf9070bd713c`／`526beabe924f3e844b8b7ae275ee1fb5721061e2f22704f893c0302ad8363062`。这是一键增量的重放，不是完整宽五分区快照。
