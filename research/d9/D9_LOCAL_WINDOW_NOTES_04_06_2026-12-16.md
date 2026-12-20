@@ -6058,3 +6058,100 @@ F_k\ \ge\ \Phi(r)={}&d(A)+(d(468)+d^-(469))r
 这将本顺窗原有的 **5,385** 个必要帽压为 **518** 个前缀；其中 \(k=0,1\) 的 10 个为上述短核，余 **508** 个仍有有限核承重。不是整键纸笔，不更改等级，不报历史运行次数。
 
 **非承重的比例校准。** 另在旧顺窗盒复算联合命中比 \((N_{43}+N_{87})/Z\)，不是原分数。逐实际 \(g_7\) 层最小 \(6230/18450=623/1845\)，由绝对尾 \((9,1199,3247,7343,15535)\) 的真实升序 \(E\) 之 \(k=1\) 层取到；整 \(E\) 最小 \(23472/60588=652/1683\)，由尾 \((9,1033,3247,7343,15535)\) 的真实升序 \(E\) 取到。两模型均为真 W4、度九，且比例分别按真实固定层或整个外词计算。它们校验旧盒锐值，不是凹端公式直接给出的锐界，也不补本键的其他窗。
+
+### W5 ord984 / cid235/r3: complete paper proof of the frozen price
+
+#### Exact scope
+
+One phase-0/mode-1 key, one original alias; physical head \((a,b,u,v,R,S,X,Y)=(0,\ldots,7)\) has complete predecessor masks \((0,0,1,1,7,7,23,119)\), with reference \(\mathtt{01235467}\) and frozen colex weights \([[1,5],[3,1],[6,1]]\). In particular the physical \(X\)-mask is \(23\), not the reference-normalized \(39\). The actual roof edges are \(R<X<Y\) and \(S<Y\); each roof waits for \(a,b,u\). The exact original price is
+\[
+J_E=5\delta_E(u,b)+\delta_E(v,u)+\delta_E(R,S),\qquad
+\delta_E(i,j)=3N_E(i<j)-Z_E .
+\]
+Do not substitute the price of r2.
+
+Take any complete labelled exterior linear extension \(E\) of the true complement of \(H\). The actual mode-1 ideal \(K_v=P\setminus U(v)\), with \(U(v)\) the set of strict successors, is exactly \(H\). Thus all exterior names wait for \(v\), and \(a,v\) are in gap 0. For each head name \(i\), its last true allowed gap \(h_i\) is the gap before its first exterior successor, or the final gap if none. All weakly increasing gap assignments of a true labelled head order, within these caps, are exactly the extensions over this \(E\); equal actual gaps retain both allowed name orders. The real head edges give \(h_b,h_u\le\min(h_R,h_S)\). D9 gives \(h_S\le6\) and \(h_X\le7\) because these points have, respectively, three and two head incomparables. No width, degree cap on \(Y\), or probability guard is needed.
+
+**Claim.** Every fixed \(E\) has \(J_E\ge51\), and the bound is attained on true W5 D9. The [W5 source receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3d245f568d795d76744257271c94f80437d1c509/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L1294-L1298) identifies the native key. The mathematical and original-item audits are separate. This derivation discharges only the W5 key's original price; it does not depend on its old 7,014-necessary-profile sign check or retire a common checker, assert a historical run count, or change W4.
+
+#### 1. Remove the two lower hats from the sign problem
+
+Fix a complete true layout for the four labelled roofs over \(E\), before restoring the four low names. Write \(I=\mathbf1[R<S]\). A full restored word has score \(15\mathbf1[u<b]+3\mathbf1[v<u]+3I-7\).
+
+Open one new positive \(b\)-gap \(k\), holding the same \(E\), roof layout and \(u\)-cap. If \(k\) is later than the first actual roof gap there is no new word. Otherwise put \(M=\min(h_u,\text{first actual roof gap})\). The following are the aggregate scores on all new words with \(b\) at this fixed real gap:
+\[
+\begin{array}{c|c}
+u\text{ actual placement}&\text{score}\\ \hline
+u\text{ early (two }a,u,v\text{ orders)}&19+6I\\
+1\le g_u<k\text{ (per allowed gap)}&11+3I\\
+g_u=k\text{, if allowed (both physical orders)}&7+6I\\
+k<g_u\le M\text{ (per allowed gap)}&-4+3I
+\end{array}
+\]
+Both \(b,u\) precede the first roof, so if they share its real gap they still appear before its actual name; there is no missing tie order. When \(M\ge k\), the first and third rows alone pay all debt by \(26-4(M-k)\ge6\), since \(M\le6\) and \(k\ge1\). If \(M<k\), all permitted rows are positive. Consequently cutting \(b\) back to gap 0 can only decrease the score. This truncates the allowed restorations over the same \(E\); it does not change the poset or external word.
+
+With \(b\) early, allowing additional \(u\)-late restorations can only decrease the score: each has \(u<b\) false and \(v<u\) true, giving \(3I-4<0\) per word. We can therefore replace the \(u\)-cap for a worst-case lower bound by \(\min(h_R,h_S)\). For the fixed roof layout set \(e=\#\{\text{early roofs in gap }0\}\) and \(d=\min(g_R,g_S)\). Exactly \(d\) positive \(u\)-gaps are now available, with three orders of the early \(a,b,v\) in each. When \(u\) is early, the three possible orders of \(a,b,u\) allow \(8+3e\) total insertions of \(v\); \(u<b\) is hit \(3+e\) times, and \(v<u\) is hit \(4\) times. Thus the complete score of this fixed roof layout, at the worst lower caps, is
+\[
+1-6e+3I(8+3e)+3d(3I-4)
+=\begin{cases}
+25+3e-3d,&R<S,\\
+1-6e-12d,&S<R.
+\end{cases} \tag{1}
+\]
+Neither auxiliary hat adjustment asserts a new true geometry or changes \(E\).
+
+#### 2. Exact four-roof expression at one actual \(Y\)-gap
+
+Fix the true gap \(y\) of \(Y\). The actual \(X\)-gap \(i\) runs from \(0\) to \(L=\min(h_X,y)\le7\), with \(X<Y\) in their shared gap. Write \(Q=\min(h_S,y)\le6\) and \(r=\min(h_R,L)\). For \(i>0\) write \(P=\min(r,i)\).
+
+When \(i=0,y>0\), \(R\) is early and before \(X\). If \(S\) is early in the slot before \(X\), the two \(R,S\) orders contribute \(17\) together; the extra slot after \(X\) contributes \(34\); the \(Q\) late \(S\)-gaps contribute \(31\) each. If \(y=0\) there are three all-early roof orders, contributing \(37+37-23=51\). Thus the \(i=0\) contribution is always \(51+31Q\).
+
+When \(i>0\), \(R\) can occupy an original gap \(0,\ldots,P\) before \(X\). \(S\) has original gaps \(0,\ldots,Q\) before \(Y\) and, if \(i\le Q\), one additional fine slot just after \(X\) inside \(X\)'s true gap (still before the actual \(Y\) when the two are in the same gap). In the common unsplit gaps, retain both \(R,S\) orders at a tie. By (1) their total is
+\[
+F(P,Q)=20+28Q-5P+
+\sum_{j=1}^{\min(P,Q)}
+\big[(Q-j+1)(25-3j)+(P-j+1)(1-12j)\big].
+\]
+The first three terms are the two early orders, only \(R\) early, and only \(S\) early. In the sum \(j\) is the earlier roof's gap, with both legal tie orders counted. The extra \(S\)-slot forces \(R<S\) and contributes
+\[
+G(P)=28+25P-\tfrac32P(P+1).
+\]
+Consequently the full score at this one fixed \(y\) is
+\[
+T(L,Q,r)=51+31Q+
+\sum_{i=1}^L\big[F(\min(r,i),Q)+\mathbf1[i\le Q]\,G(\min(r,i))\big]. \tag{2}
+\]
+
+#### 3. Two endpoint reductions, no hat scan
+
+For a sequence \(A(P)\) let \(\Delta A(P)=A(P)-A(P-1)\). For \(1\le P\le7\), with \(n=\min(P,Q)\),
+\[
+\Delta F(P,Q)=-5+n-6n(n+1)+(Q-P+1)_+(25-3P)
+\]
+is nonincreasing in \(P\), and strictly negative past \(Q\). Also \(\Delta G(P)=25-3P>0\) is decreasing.
+
+In (2), increasing \(r-1\) to \(r\) and dividing its change by \(L-r+1\) gives
+\[
+\Delta F(r,Q)+
+\frac{(\min(L,Q)-r+1)_+}{L-r+1}\,\Delta G(r).
+\]
+The ratio, and hence the normalized change, is nonincreasing in \(r\). Its sign can change only from positive to negative. Therefore the minimum is at \(r=0\) or \(r=L\). At \(r=0\) all terms beyond \(51+31Q\) are positive or absent.
+
+On the diagonal \(r=L\), the increment as \(L\) rises is \(F(L,Q)+\mathbf1[L\le Q]G(L)\). Up to \(Q\) this increment sequence is concave and begins at a positive value at \(L=0\), so if it becomes negative it cannot return to positive. On crossing \(Q\) the positive \(G\) term drops out and \(F\) thereafter decreases. The minimum is thus at \(L=0\) or \(L=7\). The endpoints give \(T(0,Q,0)=51+31Q\) and
+\[
+\begin{aligned}
+T(7,Q,7)
+&=51+255Q+\tfrac12 Q(Q+1)(23-Q)\\
+&\quad+\sum_{j=1}^{Q}(8-j)\big[(Q-j+1)(25-3j)+\tfrac12(9-j)(1-12j)\big]\\
+&=51+123Q-42\binom Q2+96\binom Q3-30\binom Q4 .
+\end{aligned}
+\]
+The first two nonconstant terms combine to \(Q(123-21(Q-1))\ge0\). The last two combine to \([96-\tfrac{30}{4}(Q-3)]\binom Q3\ge0\) for \(0\le Q\le6\); use \(\binom Qk=0\) when \(k>Q\). This proves \(T\ge51\) for each genuine \(Y\)-gap \(y\), and summing the disjoint actual gaps proves \(J_E\ge51\). The synthetic endpoints only bound (2); no claim of realizing each endpoint is used.
+
+#### True sharp calibration
+
+Append five pairwise incomparable common maxima, each with full predecessor mask \(255\), to the true physical head. This is width five with maximum incomparable degree six, and all five exterior points wait for \(v\), so the true terminal ideal is still \(H\). Every fixed labelled exterior order has all-zero head caps. There are three naked roof orders and 20 restored low words per order, giving
+\[
+(Z,N_{ub},N_{vu},N_{RS})=(60,21,12,40),\qquad J_E=51 .
+\]
+All \(5!\) exterior orders agree; the full uniform-law unnormalized score is \(6120\). No strict probability test is asserted for this calibration.
