@@ -8350,3 +8350,102 @@ J=Z+3\sum_{i=1}^b\max(0,a-b+i)-3\sum_{i=1}^x\min(i,y).
 <a name="w5-89-r5-selector-v1"></a>
 
 **v1 身份重放。** [固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，将参数换为 \(\texttt{0 0 89 5}\)。 `python3 - "$FROZEN_085_PACKET" 0 0 89 5`。冻结整相唯一全别名与独立审逐字段相同；四流摘要 `fb1b7667006d3e286daad986939318893571d688c4453bc9667b56443871fdbe`／`4d73406f553f1aad52ad8f94b90bb6fa447331a0562fdfeeef94343645284978`／`ec28be1d9fc45ae9167b335e2aae8e9689bda2dffa721814096f36215a19a1f8`／`5d4ff883e9a8b897a0bce430b710745d9e00c6cc5edb2830cff9815bcad86a2b`。
+
+<a name="w5-89-r7-finite-dependency"></a>
+
+## W5 cid89/r7（ord434）：D23 含同码，6,197 真必要帽原价判号
+
+真物理头 \(H=(0,0,1,1,3,5,7,23)\)，原参考01235476、colex [[8,1],[14,1]]，原 \(J=\delta_{45}+\delta_{67}=3(N_{45}+N_{67})-2Z\)。与同真头 r5 的 \(\delta_{56}+\delta_{67}\) 不同，也不借同参考配价的真末19或55键。
+
+固定完整真实实名外序 \(E\)，头是真下理想；各 \(h_i\) 首真外后继之前的外点均与 \(i\) 不比（无后继取 \(|E|\)）。D9 真帽是 \((8,5,6,3,5,4,5,6)\)；保真头边 \(h_0\le h_i\)（\(2\le i\le7\)）、\(h_1\le h_4\le h_7\)、\(h_2\le h_5,h_7\)、\(\max(h_1,h_2)\le h_6\)。空 \(E\) 全零。非空时第一真实外点无外前驱，真前驱码 \(s=\sum_{i:h_i=0}2^i\)。若漏0则漏2..7，真码至多2且真漏3，在完整 \(K_3\) 保原相位实际前四后严格抢第五 D3，故 \(h_0=0\)。若 \(h_3>0\)，第一外点又真 \(\parallel3\) 留在完整 \(K_3\)，若 \(s<23\)，其全部真前驱可在当前最后真实 D23 前已具，保真实前七后严格抢位，故 \(s\ge23\)。**同真码23保留**；不用宽四替价、严格率或消除此同码。此选择器未另用未独复的缩盒。
+
+339条真实裸头序，在固定 \(E\) 内给各名弱增外孔 \(g_i\le h_i\)，同孔沿该真裸头词，余完整外尾唯一。裸序×孔前缀恢复与实际词逐一对应；独立程序按同一组真边用头理想×实际外游标异法：要放 \(i\) 必已出现其真头前驱且游标 \(\le h_i\)，未放全到帽头不得推进外游标，原事件首端在其后端未出现时累计。**两个原评分事件的有限整数判号是此键承重**。共6,197必要帽，无非正；早 \(h_3=0\) 4,382帽最小675，晚 \(h_3>0\) 1,815帽最小777，晚同码23子集360帽最小2847。全域一致性 \(\sum(Z,N_{45},N_{67},J)=(48300217,29614705,33262742,92031907)\)。此为 F，非 P，不将同一程序当纸笔。
+
+**三处真取界。** 实际 \(E=(8,\ldots,\text{末})\)。\(H+(255\times5)\) 真 W5 度六，全 \(K_3=H\)，全零帽整 \((Z,N_{45},N_{67},J)=(339,238,213,675)\)。\(H+(247,511\times5)\) 真 W5 度七，帽 \((0,0,0,1,0,0,0,0)\)，全 \(K_3\) 接247，矩 \((390,274,245,777)\)。\(H+(23,511\times5)\) 真 W5 度七，帽 \((0,0,0,1,0,1,1,1)\)，全 \(K_3\) 末两真23（头7与首外同祖先且共后继，不违反前缀），矩 \((1344,1050,795,2847)\)。三取界对应各自必要域，不删除真实同码。
+
+<a name="w5-89-r7-source-review"></a>
+
+**独立原项审（签审转录）。** 收前 W5 U；冻结085 v_first p0/m0、records[88].rows[6]、flat433／ord434、唯一全原 alias7。[原 W5 早账 L28–117](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5cf5c3a9d16bcd78cbb4e460c20940fdfd87e38d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>) P873/F693、毛702/834、622/624、L96、L115逐全别名零交。仅702三处同真23但异参考词；L247真尾23不大于37且原七投影0123546非0123456；余真实根入口、mode1及明列组别。正式 [W4旧 P](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5cf5c3a9d16bcd78cbb4e460c20940fdfd87e38d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1528-L1536>)不迁；旧同原价混合稿有承重有限核，不是旧 W5 接收。[现役前版](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/48b28315a1b66a5cb1adf2bcb2e44a4b7341d4b5/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)可见新 r5 另键，未并入。
+
+<a name="w5-89-r7-math-review"></a>
+
+**独立数学审（签审转录）。** 冻结原物理计价、真下理想帽、完整 \(K_3\) 真实末D23含同码纳入的必要选择器、339真裸头序的前缀计数均独复；6,197原价判号及三真模型的上述取界一致。以下馆员用真理想游标异法实复全域和、子盒与各真帽矩，不借有限数更少的未经核候选。
+
+<a name="w5-89-r7-selector-v1"></a>
+
+**v1 身份重放。** 使用[同一固定生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>) here-document 正文，参数换成 \(\texttt{0 0 89 7}\)。 `python3 - "$FROZEN_085_PACKET" 0 0 89 7`。冻结整相重放唯一完整别名、同独立原审四摘要 `c79b80f41dde68f27265b885feebc9b50fdb6b527409091e5b5626cab1197fb7`／`2e66c1efcd21954102bfd038a59e1702ae25a5f23a7bc220c471027655c1eaa1`／`d0bdacdf28c678351cde10291f4d3d6d20d0d90b2ce99cb7795c3d9cbb5e2dcb`／`919a33bcacb85fcf1b646e9f9db801a97cf2240e85e1a5ace7971570c215eb78`。
+
+<a name="w5-89-r7-score-kernel-v1"></a>
+
+**承重有限重放。** 使用获准的同一冻结085 packet。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][88]
+assert H == [0,0,1,1,3,5,7,23]
+n = len(H)
+full = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+word, mode, colex = rows[6]
+assert mode == 0 and word == [0,1,2,3,5,4,7,6] and colex == [[8,1],[14,1]]
+pos = {i:k for k,i in enumerate(word)}
+terms = [(*((j,i) if pos[i]<pos[j] else (i,j)),c) for p,c in colex for i,j in [pairs[p]]]
+assert terms == [(4,5,1),(6,7,1)]
+cap = [9-sum(i in ij for ij in pairs) for i in range(n)]
+assert cap == [8,5,6,3,5,4,5,6]
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+        return
+    lo = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+    for x in range(lo,cap[j]+1):
+        yield from hats(a+(x,))
+ready = [[(i,m|1<<i,int(i==4 and not(m>>5&1)),int(i==6 and not(m>>7&1)))
+          for i in range(n) if not(m>>i&1) and m&H[i]==H[i]] for m in range(1<<n)]
+def exact(h):
+    C, P, Q = ([0]*(1<<n) for _ in range(3))
+    C[0] = 1
+    Z = N45 = N67 = 0
+    for e in range(max(h)+1):
+        due = sum(1<<i for i in range(n) if h[i]==e)
+        nc,np,nq = ([0]*(1<<n) for _ in range(3))
+        for m in range(full):
+            if not C[m]:
+                continue
+            for i,u,a,b in ready[m]:
+                if e<=h[i]:
+                    C[u] += C[m]
+                    P[u] += P[m] + a*C[m]
+                    Q[u] += Q[m] + b*C[m]
+            if m&due==due:
+                nc[m],np[m],nq[m] = C[m],P[m],Q[m]
+        Z += C[full]
+        N45 += P[full]
+        N67 += Q[full]
+        C,P,Q = nc,np,nq
+    return Z,N45,N67,3*(N45+N67)-2*Z
+groups = {"early": [], "late": [], "tie23": []}
+sums = [0]*4
+for h in hats():
+    support = sum(1<<i for i in range(n) if h[i]==0)
+    if h[0]!=0 or (h[3]>0 and support<23):
+        continue
+    res = exact(h)
+    z,a,b,j = res
+    assert j>0
+    sums = [x+y for x,y in zip(sums,res)]
+    groups["early" if h[3]==0 else "late"].append(j)
+    if h[3]>0 and support==23:
+        groups["tie23"].append(j)
+out = {k:(len(v),min(v)) for k,v in groups.items()}
+assert out == {"early": (4382,675), "late": (1815,777), "tie23": (360,2847)}
+assert sums == [48300217,29614705,33262742,92031907]
+print(out,sums)
+for h in ((0,0,0,0,0,0,0,0),(0,0,0,1,0,0,0,0),(0,0,0,1,0,1,1,1)):
+    print(h, exact(h))
+PY
+```
