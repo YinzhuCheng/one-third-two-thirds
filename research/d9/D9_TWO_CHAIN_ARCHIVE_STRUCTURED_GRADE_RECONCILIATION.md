@@ -3975,6 +3975,28 @@ The table is in recursive numeric tag order. For compact JSON with a trailing LF
 
 The derived historical join therefore gains only these old links: **1234/1528 → 1239/1533** (keys / complete aliases), out of **1410/1731**. There are **74/82 already formally accepted but unlinked** and **97/116 current U**, so the total unlinked complement **171/198** is not a U roster. No formal grade, tally or coverage changed.
 
+#### Post-V10 historical receipt link: seven uncontested alternate-reference A/C papers
+
+The [formal W5 A/C receipt](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6db6e68516cf57b2565326b5faf09c63bf8866e0/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L663-L665) refers to [twelve C and three A exact applications](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6db6e68516cf57b2565326b5faf09c63bf8866e0/research/d9/D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md#L5-L49). This link recovers only seven independently matched W5 keys from its eight originally unclassified rows. Use the frozen 085 two-chain member above. Each tag is `["two_chain",[0,fixed,normalized_head,0]]`, with \(\mathtt{fixed}=(0,1,2,3,4)\) for C and \((0,1,2,3,5)\) for A. The sole complete alias uses \([phase,cid,r,H,word,mode,colex]\).
+
+| Route | Original ordinal | Normalized head | Sole complete original alias |
+|---|---|---|---|
+| C | 260 | `[0,0,1,1,2,3,39,15]` | `[0,78,1,[0,0,1,1,2,3,15,39],[0,1,2,3,4,5,7,6],0,[[6,1],[9,1],[14,1]]]` |
+| C | 227 | `[0,0,1,1,2,3,43,11]` | `[0,61,1,[0,0,1,1,2,3,11,43],[0,1,2,3,4,5,7,6],0,[[3,1],[15,1]]]` |
+| C | 247 | `[0,0,1,1,2,3,43,13]` | `[0,71,1,[0,0,1,1,2,3,13,43],[0,1,2,3,4,5,7,6],0,[[3,2],[15,1]]]` |
+| C | 262 | `[0,0,1,1,2,3,43,15]` | `[0,79,1,[0,0,1,1,2,3,15,43],[0,1,2,3,4,5,7,6],0,[[3,1],[9,1],[14,1]]]` |
+| C | 229 | `[0,0,1,1,2,3,47,11]` | `[0,62,1,[0,0,1,1,2,3,11,47],[0,1,2,3,4,5,7,6],0,[[3,1],[14,1]]]` |
+| A | 368 | `[0,0,1,1,5,2,13,93]` | `[0,116,1,[0,0,1,1,2,5,13,109],[0,1,2,3,5,4,6,7],0,[[1,1],[9,1]]]` |
+| A | 370 | `[0,0,1,1,5,2,13,95]` | `[0,117,1,[0,0,1,1,2,5,13,111],[0,1,2,3,5,4,6,7],0,[[1,1],[9,1]]]` |
+
+Compact JSON+LF in the numeric tag order above gives typed SHA-256 `9624cf076ec65cf7fcefb5940f875a37dc77f6f891be64820a18c258e050ccd0`, with-colex grouped `[tag,[alias7]]` SHA-256 `43f75d9b3a108280c0a0b39286316db6cf472562b46516283f4cbcc7601dcf59`, and exact source-object `{family,key,sources}` SHA-256 `83ce4b32585dd6fc19c91af9253d7c9708e0355762c9fe6f9a7b86c3b04dfe87`. These are the seven-row supplement's digests, not replacements for the formal eight-row ones. For the [two original receipt groups](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6db6e68516cf57b2565326b5faf09c63bf8866e0/research/d9/D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md#L42-L47), the typed/source-object pairs are respectively `7c959904c8637d8b8769fae2508bba72c7ed796cacefd5f75a500b892ee0f16f` / `e71d7c4a642b06f56d53091b7818fdfe92c700e8fe53a71647646b80caa3fe2f` (all 15), and `bd830bb4e2c60473940aa26f289134cd982d5c0b4cb866859e4c8c7645f321eb` / `da4178c0bd135d31025bd01e048de95fccc578b30addcb9b1612ac44b3ff57ff` (the original eight U). The seven-row link above is a strict subset of the second group.
+
+The [C proof and its true canonical gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6db6e68516cf57b2565326b5faf09c63bf8866e0/research/d9/D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md#L5-L28) use an actual fixed \(R\)-successor and the legal \(1:1:2\) inversions \(vu,cv,Rc\); the [A proof and gate](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6db6e68516cf57b2565326b5faf09c63bf8866e0/research/d9/D9_V311_EXISTING_A_C_THEOREMS_ALTERNATE_REFERENCES.md#L30-L40) use a named genuine \(q\) and \(ub,cR\). These are proof routes under their own gates, not assertions that their replacement prices equal every old colex price.
+
+The seven singleton groups have no exact intersection with V10's exposed positive labels or the D11/D7 additions. The prior-U subreceipt excludes earlier formal acceptances; the targeted historical BIND checks miss these seven, and cumulative V255 mentions of 260/262 are not admissions by the V10 *single-comparison* receipt. The seven prior F rows of the A/C intake are not part of this link. The remaining original U row, ord402, is **not** included here: its established P and its two counted historical transitions are handled by the [separate active evidence warning](https://github.com/YinzhuCheng/one-third-two-thirds/blob/de169b4f4a978dc28549169d0ef10c362cd864a1/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L638-L640).
+
+The exact set of linked positive receipts grows **1239/1533 → 1246/1540** (distinct keys / complete aliases); there is **no new formal acceptance or grade change**. The unlinked-accepted and U figures above were derived from the posted running ledger, not independently deduplicated balances. Do not turn their differences into an exact count or identity of today's unlinked accepted or U keys while the broader reconciliation remains open.
+
 ### W5 ord298/cid92 r2: the literal true first support 71 only
 
 This is a supplementary subdomain proof for the unique physical phase-0/mode-0 \(\mathtt{two\_chain}\) original, flat297/ord298, frozen 085 \(\mathtt{records[91].rows[1]}\). Actual \(H=(0,0,1,1,2,5,7,45)=(a,b,u,v,c,R,S,T)\), only literal \(\mathtt{01234567}\), physical colex \([[1,1],[3,5],[6,5],[9,6],[12,2]]\), so
