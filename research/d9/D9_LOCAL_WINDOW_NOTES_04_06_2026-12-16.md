@@ -8814,3 +8814,134 @@ for h in ((0,)*n,(0,0,0,1,0,0,0),(0,0,0,1,1,1,1),(0,0,0,1,0,0,1)):
     print(h,exact(h))
 PY
 ```
+
+<a name="w5-125-r6-r8-shared-proof"></a>
+
+## W5 cid125/r6+r8（ord587／589）：相反屋帽的两条原价有限核
+
+真物理头 \(H=(0,0,1,1,3,7,7,23)\)。写 \(A=4,X=5,Y=6,T=7,v=3\)，真 \(A<T\)，\(T\) 等三根及 \(A\) 而不等 \(X/Y\)。\(X,Y\) 真不比、同等0、1、2，无头内后继。两条完整原别名共一个规范键，不表示同一实际外序的原价相等。
+
+**共用真入口。** 固定任意完整实际实名外序 \(E\)。真头下理想，定义首真外后继前的截止 \(h_i\)，若无取 \(|E|\)；这些外名均与该真头不比，D9 得 \((8,6,6,3,5,5,5,6)\)。每条真闭包边 \(i<j\) 加 \(h_i\le h_j\)。空 \(E\) 全零。非空首真外 \(F\) 无真外前驱，物理真前驱码 \(s=\sum_{i:h_i=0}2^i\)。若漏0则漏2..7、至多等1，且漏 \(v\) 留完整 \(K_3\)，可保持真实相位前四后以真码至多2严抢第五D3，故 \(h_0=0\)。若 \(h_3>0\)，同一 \(F\parallel v\)，码 \(<23\) 将保真实前七后严格抢真末 D23；故 \(s\ge23\)，**同码保留**。晚时若 \(h_1\) 或 \(h_2\) 正，\(F\) 将漏两个屋 \(X,Y\) 和 \(T\)，同时漏 \(v\) 时真码至多19；所以晚门已推出 \(h_1=h_2=0\)，不另用别键入口。本节用上述真帽、真边、\(h_0=0\) 与迟窗物理码门，得到共同6,533个必要帽。
+
+<a name="w5-125-r6-finite-dependency"></a>
+
+**r6 原价与原义务。** 真参考01235476、colex [[7,1],[13,1]]，\(J_6=\delta_{45}+\delta_{67}=3([A\prec X]+[Y\prec T])\) 的全词和减 \(2Z\)。只在 \(h_X\ge h_Y\) 使用纸笔：唯一两原事件皆假的词是 \(X\prec A\prec T\prec Y\)，原每词 \(-2\)。交换这个真词中 \(X,Y\) 的**实际**位置，保持同一 \(E\)、共同真父和其它实名先后；\(X\) 移晚至原 \(Y\) 位仍不超 \(h_Y\le h_X\)，\(Y\) 提早，无头内后继受阻。头真理想，无外前驱障碍，同孔两名原细位置都明确，逆换唯一。现在两原事件皆中，原每词 \(+4\)，每对净2、未配原词至少 \(+1\)，故本盆 \(J_6\ge Z>0\)。**反向 \(h_X<h_Y\)** 的2,526必要帽须另按 \(J_6\) 判号。
+
+<a name="w5-125-r8-finite-dependency"></a>
+
+**r8 原价与原义务。** 真参考01236475、colex [[9,1],[12,1]]，\(J_8=\delta_{46}+\delta_{57}=3([A\prec Y]+[X\prec T])\) 的全词和减 \(2Z\)。纸笔盆恰用 \(h_Y\ge h_X\)：从负词 \(Y\prec A\prec T\prec X\) 换 \(X,Y\) 两实名位置，晚移的是 \(Y\)，工作截止为 \(h_Y\)，其余与上一证明同一 \(E\) 内保持。得唯一正像与 \(J_8\ge Z\)。**反向 \(h_Y<h_X\)** 的2,526必要帽独立按 \(J_8\) 判号。不可交换原偏序实名解释两价，更不可把 r6 的反切集合用到 r8。
+
+**共计数但原两方向的剩余有限核。** 318个真实裸头拓序，各头赋弱增、满足自己帽的原孔，同孔沿真裸头序；固定 \(E\) 的真扩张与这些赋位逐字双射，后缀真实外序唯一。审时以裸头孔和前缀计数独核；下列按头理想×外游标异法：真父齐且当前不超帽才放头，任何到帽头还未放即不得推进外游标，原事件首端放时次端未放则累计。每方向6,533＝4,007纸笔＋2,526反切有限；每个反切均早1,911／min697、晚615／min807，合 \(\sum(Z,J)=(20304826,39163000)\)，零非正。这是两条不同必要输入子域上的原价判号，合为一个结构有限 F 键；33010宽盒只是规模对照，不加到承重。 
+
+**真取界与不该交换的反控。** 所列真尾用实名 \(E=(8,\ldots,\text{末})\)。早逆 r6 的 \(H+(191,511\times5)\) 和早逆 r8 的 \(H+(223,511\times5)\) 都真W5度六，完整 \(K_3=H\)，各有 \(Z=391\)，双原价697／883与883／697。前一例可取实际词 \(0,1,2,3,5,4,7,8,6,9,\ldots\)；若在错方向直接交换屋，真外8等 \(X\)，会破真实合法性。晚逆 r6 的 \(H+(183,511\times5)\) 真W5度七，完整 \(K_3\) 接183，\(Z=465\)、原807／1059。
+
+**晚逆 r8 的真正规范锐例。** 用 \(H+(215,511,39,2047\times5)\)，真W5度八，完整 \(E=(8,9,10,11,\ldots,15)\) 真合法，\(h=(0,0,0,1,0,1,0,0)\)，\(Z=465\)、两原 \(J_6,J_8=1059,807\)。真实外10的D39等 \(X\) 而不等 \(Y\)，且不等外8或9；完整 \(K_3\) 在头后先选外10、再选外8。物理 \(X,Y\) 先后两遍比较时，外10的动态码分别为39、71，故原物理前八确实保留。固定原律计数的 \(E\) 不必等同规范扫描的这段余序。单独 \(H+(215,511\times5)\) 会使两真屋在规范早序换位，**不用它作 r8 真锐**。同码控制 \(H+(23,511\times5)\) 真W5度七、真末23/23，原 \(Z=1280\)、两价2855。
+
+<a name="w5-125-r6-r8-source-review"></a>
+
+**独立原项审（签审转录）。** 收前 W5 U；冻结085 v_first p0/m0、records[124].rows[5,7]、flat586/588、ord587/589、一键两完整 alias7。[冻结 W5 早账 L28–117](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/a3e06c802fcc95f660cd54f3c9f749e083b104e1/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>) P873、净F693、毛702/834、622/624、L96及L115全别名零。702仅四条同真头异原词；L314虽同真七头且真尾23，但旧排 \(A\) 夹两真D7的原字，此原投影0123546／0123645正属此情。余真实母门、同号 two_chain、计价相同的89/r7与具名组均异，[接收前固定现役](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/b827907b0859b6e20c4278cf8f89c47c7cf3d2ff/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)零重。[W4既 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/a3e06c802fcc95f660cd54f3c9f749e083b104e1/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3443-L3495>)不跨宽；旧同原混合有限材料不是旧W5受领。
+
+<a name="w5-125-r6-r8-math-review"></a>
+
+**独立数学审（签审转录）。** 独核完整真 \(K_3\) 物理D23门含等号、不同方向的同 \(E\) 真实位置交换、318真裸头孔前缀计数以及各2526原价有限核。实核上述晚r8补真实外名的原规范而不使用单外215误例。馆员真理想游标实际复得两方向分层计数、最小与真帽矩。
+
+<a name="w5-125-r6-r8-selector-v1"></a>
+
+**v1 身份重放。** [固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)沿用 here-document 正文，参数 \(\texttt{0 0 125 6}\)。 `python3 - "$FROZEN_085_PACKET" 0 0 125 6`；整相按正规键同一选出r6和r8两完整别名。与独立源审逐字段及四摘要同 `811ade8c230e6611cf33c684e51b129ca2e3f0f3ed47bab112162f37d63cfbce`／`f28f41da109b58e4f5154913d81d92c331a35a575fa0791be57f8369de732fb6`／`4f66fb6dde9ee9ccfc0c7f237fe806f1c6b4fce8fe91569a9107af96c2fb578e`／`bc519f82515c4f3ccc73e88b65c640e530c7ae3371761e22bd8f60f4ca6fb08c`。
+
+<a name="w5-125-r6-r8-score-kernel-v1"></a>
+
+**承重有限重放。** 同一冻结母；纸笔方向只计数量，两反切各自的原价才作为判号义务。控制额外计算只作校准。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][124]
+assert H == [0,0,1,1,3,7,7,23]
+n = len(H)
+all_used = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+def original(row):
+    w, mode, q = row
+    assert mode == 0
+    order = {v:k for k,v in enumerate(w)}
+    return [(*((j,i) if order[i] < order[j] else (i,j)),a)
+            for k,a in q for i,j in [pairs[k]]]
+scores = [original(rows[i]) for i in (5,7)]
+assert scores == [[(4,5,1),(6,7,1)],[(4,6,1),(5,7,1)]]
+cap = [9-sum(i in p for p in pairs) for i in range(n)]
+assert cap == [8,6,6,3,5,5,5,6]
+
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+    else:
+        m = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+        for x in range(m, cap[j]+1):
+            yield from hats(a+(x,))
+
+ready = []
+for mask in range(1<<n):
+    ready.append([(i, mask|1<<i,
+        *[sum(a for x,y,a in q if x==i and not(mask>>y&1)) for q in scores])
+        for i in range(n) if not(mask>>i&1) and mask&H[i]==H[i]])
+
+def exact(h):
+    count, g2, g3 = ([0]*(1<<n) for _ in range(3))
+    count[0] = 1
+    Z = N2 = N3 = 0
+    for e in range(max(h)+1):
+        last = sum(1<<i for i in range(n) if h[i]==e)
+        nc, n2, n3 = ([0]*(1<<n) for _ in range(3))
+        for mask in range(all_used):
+            if not count[mask]:
+                continue
+            for i,up,p2,p3 in ready[mask]:
+                if e <= h[i]:
+                    count[up] += count[mask]
+                    g2[up] += g2[mask] + p2*count[mask]
+                    g3[up] += g3[mask] + p3*count[mask]
+            if mask&last == last:
+                nc[mask], n2[mask], n3[mask] = count[mask], g2[mask], g3[mask]
+        Z += count[all_used]
+        N2 += g2[all_used]
+        N3 += g3[all_used]
+        count, g2, g3 = nc, n2, n3
+    return Z, 3*N2-2*Z, 3*N3-2*Z
+
+wide = native = 0
+covered = [0,0]
+groups = [{"early": [], "late": []} for _ in (0,1)]
+sums = [[0,0],[0,0]]
+for h in hats():
+    wide += 1
+    support = sum(1<<i for i in range(n) if h[i]==0)
+    if h[0]!=0 or (h[3]>0 and support<23):
+        continue
+    native += 1
+    bearing = (h[5]<h[6],h[6]<h[5])
+    for k in (0,1):
+        covered[k] += int(not bearing[k])
+    if not any(bearing):
+        continue
+    z,j6,j8 = exact(h)
+    for k,j in enumerate((j6,j8)):
+        if bearing[k]:
+            assert j>0
+            sums[k][0] += z
+            sums[k][1] += j
+            groups[k]["early" if h[3]==0 else "late"].append(j)
+out = [{k:(len(v),min(v)) for k,v in g.items()} for g in groups]
+assert (wide,native,covered)==(33010,6533,[4007,4007])
+assert out==[{"early":(1911,697),"late":(615,807)}]*2
+assert sums==[[20304826,39163000]]*2
+print(wide,native,covered,out,sums)
+for h in ((0,0,0,0,0,0,1,0),(0,0,0,0,0,1,0,0),
+          (0,0,0,1,0,0,1,0),(0,0,0,1,0,1,0,0),
+          (0,0,0,1,0,1,1,1),(0,)*n):
+    print(h,exact(h))
+PY
+```
