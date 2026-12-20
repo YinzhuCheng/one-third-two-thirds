@@ -6983,3 +6983,21 @@ Net SHA-256 `c489aac4ce50124835f048f0bc26dbd5e480171f596496a1371507496f8e1a8f`; 
 **Dependency scope.** The old 756 + 3,780 + 5,040 = 9,576 necessary hats no longer carry this one original r1 score. r2 has a different score and keeps its finite proof; r3 already has its independent paper proof. This does not retire the common kernel, a historical call count, or any W5 check.
 
 **Current W4:** paper **51,765 / 52,234 (99.10212%)**, structured finite **469**, unclassified **0**; accepted union remains **52,234 / 52,234**. Exactly **one W4 F→P key / one original alias**. W5 unchanged.
+
+### W4 NY-W4-03 — cid6/r2 (ord35): original price by same-exterior-word payment, one F→P
+
+**Exact net receipt, W4 only.** Frozen 085 v_first packet member SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, phase/mode 0/0, `records[5].rows[1]`, flat34/ord35. The sole original literal is `012534`, physical head \((0,0,1,1,3,5)\), physical colex `[[1,1],[5,1],[7,1]]`. The whole transition list (fixed field order, compact JSON + LF) is:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,4],[0,0,1,5,1,3],0]],"old":"F","new":"P","aliases":[[0,6,2,[0,0,1,1,3,5],[0,1,2,5,3,4],0,[[1,1],[5,1],[7,1]]]]}
+```
+
+Net SHA-256 `84c6147429a31996e1c64d6795e55e48aeb859cff35a1609f3d98b06d723030c`; typed / grouped raw / grouped full / source-object SHA-256 `b9cfb023e3003eb9ed3289022d8b570b8ed40f11eb116c558bbdd47f47d517dd` / `187ec57173b67b229fd9c8923b1a9363c61e6dcb089423a065dc245792ab598e` / `3a553fb35b3a2f86ed12330657fc92558ff38386fe7fa7383e2e3bb3349c3e52` / `282901bf2a12473df5b716f7f24e9189504a1ddd427fa0cd640175a0c6ae69f1`.
+
+**Positive old F and exact exclusion.** [W4 L6614–6626](https://github.com/YinzhuCheng/one-third-two-thirds/blob/61885dc2f58f00926211f443b12fd4dc50e95b31/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6614-L6626) accepts all of r1–3 as separate F singletons; r2 is the second receipt. The accepted keys and original aliases through L6985 do not repeat it. NT-W4-01 is r3, NX-W4-03 is r1, and NT-W4-02 is cid59/r2.
+
+**Whole original price.** Thanks to 氖猫猫. [Independently audited proof](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4a61c090c534cc0bb17e9c13dad9fb2c6b59f623/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6159-L6183): the exact frozen score is \(\delta_{21}+\delta_{43}+\delta_{35}\). Preserve every complete genuine named exterior word \(E\) and the actual fine slots. Restore \(1,3,4\) over \(0<2<5\); negative original scores are paid inside the same \(E\), once by the all-early bottom for diagonal floors and once by each \((0,0,g_5)\) for its actual positive \(g_5\) bucket. The exact slot sums and algebra give \(J_E\ge9+18h_5\), using genuine edge-monotone cutoffs and D9 bounds \(h_3\le5,h_4\le6\), not a width gate, canonical first-exterior gate, strict-rate filter or finite cap scan.
+
+**Dependency scope.** Removes the old 756 + 3,780 + 5,040 = 9,576 necessary hats from the original r2 score's proof dependency. r1 and r3 separately already have paper proofs under their own scores. No historical call count or wider shared-kernel retirement is inferred; no W5 obligation is updated.
+
+**Current W4:** paper **51,766 / 52,234 (99.10403%)**, structured finite **468**, unclassified **0**; accepted union remains **52,234 / 52,234**. Exactly **one W4 F→P key / one original alias**. W5 unchanged.
