@@ -7106,3 +7106,19 @@ Net SHA-256 `c4e3e31c31dc10ed3c35b6df2072594728c755b494ae22b12089404356638779`. 
 **Recovered whole-original paper proof.** [Audited reconstruction of both original branches](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ec67956010c5c435fde2fb583c215a8b16384450/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6917-L6961>) uses the literal \(\delta_{32}+\delta_{43}\) for both original references without permuting true exterior relations. In the late-\(v\) case the true \(K_v\) gate forces actual \(W\) early, and the genuine zero-hole ideal gives a positive original charge. The early-\(v\) case uses a within-exterior-word enlargement whose extra words pair negatively, then the concave lower bound at the two endpoints. Thus no finite sign check remains for these two aliases. The old 10,016 denotes their exact old proof domain, not historical executions. One exact F→P with two aliases, no change in structural coverage.
 
 **Current W4:** paper **51,772 / 52,234 (99.11552%)**, structured finite **462**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
+
+### W4 v_first cid247/r1 (ord1028): original score, one exact F→P
+
+**Exact W4 receipt.** Frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[246].rows[0]`, flat1027. One normalized key and its complete sole original alias. Compact JSON+LF in the recorded field order:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,23,87,215],0]],"old":"F","new":"P","aliases":[[0,247,1,[0,0,1,1,3,3,23,87,215],[0,1,2,3,4,5,6,7,8],0,[[3,1],[5,1]]]]}
+```
+
+Net SHA-256 `1b69354b3c4e44b21cc542b7407ee54c2bd5258e01c249e2bcab815923d5989e`. Typed / grouped six-field / grouped full / source-object SHA-256 `f7cb9e0962607f82efd6ebef5fef10dba0d7e82499bafc80a1146a2e9e96f2bc` / `47b1ac3867d95ae81b8f5198d6d34c8b3ae7c57416f3d5b78eec81497b5df444` / `dffcf4313da4c9069c227ebe3dc7a083d3eb3ea9e141b9f8576c0c0f09e60df9` / `45e12713c4b6a4622e8310e9d46571fb8a05455043b23a402b14dda434b08837`.
+
+**Positive old F and clean current cutoff.** [Exact original W4 intake L4263–4279](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/420e5f729f1cf4a46db6ca68174bb7b23d344686/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L4263-L4279>) uses 9,124 necessary profiles with the genuine native first-support restriction. The separately listed 16,578-profile check removed that support threshold only and retained its width guard; it is not a second live dependency. No later exact W4 receipt through the 51,772 P / 462 F baseline changes this key or alias.
+
+**Recovered paper proof of the literal score.** [Original-score proof on the named chain-tail head](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/cfacccc6d9193840fb062edbdfa03085d7b5b1cd/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6963-L6993>) restores \(\delta_{32}+\delta_{43}\) on each genuine complete named exterior order. The late-\(v\) gate gives a true early ideal. In the early-\(v\) case the enlarged early-low domain is a lower bound, the \(r\le6\) contribution is controlled by two concave endpoints, and the one additional late layer \(r=t=u=7\) is paid by the disjoint genuine \((1,1)\) group of the same named exterior word. No finite sign check remains load-bearing. One exact F→P, one alias, coverage net zero; the earlier 9,124 counts its old proof domain, not historical calls.
+
+**Current W4:** paper **51,773 / 52,234 (99.11743%)**, structured finite **461**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
