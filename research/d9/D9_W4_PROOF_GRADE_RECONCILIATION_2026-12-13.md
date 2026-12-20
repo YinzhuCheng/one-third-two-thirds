@@ -7138,3 +7138,19 @@ Net SHA-256 `344cb69ca4ecede0d42bf02dad1d8437843e0b7953c2b8fbf40391a52b1492eb`. 
 **Whole original-price paper proof.** [Exact true named outside-word proof](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/76f5bb94923527ecdb414e04e39c1f8c1bf138a0/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6995-L7012>) retains \(\delta_{32}+\delta_{43}\), with both physical roof orders and the true \(5<8\) constraint. In the late-\(v\) case the true native gate makes 6 early; in the early-\(v\) case same-word enlargement and the ordered-slot charge give the remaining proof, with a single \((t=4)\) payer for each genuine fixed outer word and roof-8 hole \(q\). The original finite sign obligation leaves this exact W4 key. The older archive's eight coefficient signs are not a history of calls or a row-by-row claim about its larger relaxed domain. One exact F→P, one alias, structural coverage net zero.
 
 **Current W4:** paper **51,774 / 52,234 (99.11935%)**, structured finite **460**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
+
+### W4 v_first cid246/r2 (ord1027): the other exact original key, one F→P
+
+**Exact W4 receipt.** Frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[245].rows[1]`, flat1026. Original word `012345687`; the physical head still ends in 87,119, but the normalized key ends in 119,87 and is not r1. One key and one complete alias, compact JSON+LF in the recorded field order:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,23,119,87],0]],"old":"F","new":"P","aliases":[[0,246,2,[0,0,1,1,3,3,23,87,119],[0,1,2,3,4,5,6,8,7],0,[[3,1],[5,1]]]]}
+```
+
+Net SHA-256 `54ab00cf7dc20ddee4073aedf28a99d48457f05f41731d4b845a9d1843698398`. Typed / grouped six-field / grouped full / source-object SHA-256 `af9d328aed0023bb34b7adc361e86553d79d7f5ab6145bb002cded7ad50dfaa5` / `e6f96ba96d1d7c44c01150049581a17568790a531f5ded59f3ef5cbe0bbbd042` / `1d97f25ed5b1f4452f7cd9830f09d135cd12a8dcc6dee9dcb6a64cce2be922b3` / `ca69b345448a906493b96c637b47772b9a6761d6e8e23f164e23428521b6ca4b`.
+
+**Positive old F, no prior move.** [Formal W4 intake L3327–3359](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f442811b4e527997d0943ae41571fdd6b8a3044d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3327-L3359>) identifies the true r2 original separately at intake rank 21; [the later r1 receipt](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f442811b4e527997d0943ae41571fdd6b8a3044d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L7126-L7140>) explicitly excludes r2. The earlier nested 13,276 canonical / 23,732 broad finite domains are not additive.
+
+**Whole original-price paper transfer.** [Same physical head and signed score](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/c3d80a54378abf5498f67b1beec22a07db0b1723/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7202-L7210>) preserve the actual \(E\), both real 7/8 orders and \(5<8\), with no relabelling of the roofs. In the late-\(v\) branch the actual first exterior missing 6 could preempt the physical eighth D87; the normalized reference suffix cannot change that entrance. In the early branch the original same-\(E,q\) \(t=4\) donor still pays once, so the old finite signs are no longer needed for this key. Genuine width-five degree-nine equal-mask control has original \(J=2598\); the proof, rather than that control, covers both widths. One W4 F→P, structural coverage unchanged. W5 is recorded independently.
+
+**Current W4:** paper **51,775 / 52,234 (99.12126%)**, structured finite **459**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
