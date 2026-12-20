@@ -5776,3 +5776,37 @@ F+[s\le A](B-s+1)\lambda+[s\le B]\bigl(G_w+(\min(A,s)-w)_+\lambda\bigr).
 A qualifying 8 at \(s\) leaves exactly one 10 position in each hole \(s,\ldots,B\), respecting \(8<10\) on a tie. For a qualifying 10 at \(s\), the 8 positions through \(w\) are in bijection with those counted by \(G_w\): moving just that terminal 10 to the end of \(w\) preserves the true fine positions of 8 relative to the lower names. When \(w=s\) nothing moves. For 8 after \(w\) there is one position per hole up to \(\min(A,s)\), each after all lower names. If the price reads 10, retain the exact insertion count rather than this compressed score formula. Nothing here identifies different named lower words or different exterior orders.
 
 **Two scope checks in one true W4 degree-nine model.** Append the absolute masks \((9,4095^{\times4})\) to \(H\) and use the fixed named exterior order \((11,12,13,14,15)\). The hats are \((0,1,1,0,1,1,1,1,1,1,1)\). With early lower word \(0213\), take hole-1 lower word \(5467\) or \(5476\). Here \(A=B=s=w=1\) and the two groups both have \(\lambda=8\); their exact \((Z,F,G_1,J)\) are \((6,42,25,75)\) and \((3,8,8,24)\). Thus the two \(G_1\) prices 25 and 8 differ even when the lower names' raw holes agree: fine named order is required. In the same model put \(W=(0,1,2,4,5,6,7,3)\) in hole 0 and \(8<10\) in hole 1. At \(s=0\), 9 can be before or after 3, for two actual prices \(-7\) and \(-7\), totaling \(-14\). Putting 9 only after the full lower word would give the incorrect \(-7\). Therefore the positive-hole rule is not a replacement for the separate \(s=0\) formula.
+
+### NT-W4-01：宽四 cid6/r3 的原价，两端凹性代替截止扫描
+
+**致谢。** 氖猫猫回卷提出了固定真实底词、对三个头点作一维插入的路线。这里给出独立整理并经数学独审的纸笔论证；不附回卷原档或脚本。
+
+保留 085 \(\mathtt{v\_first}\) phase/mode 0/0 的 cid6/r3（ord36），真头下理想 \(H=(0,0,1,1,3,5)\)，唯一原字 \(\mathtt{012543}\)，物理 colex \(\mathtt{[[5,1],[8,1]]}\)，原权 \(J_E=\delta_E(3,4)+\delta_E(4,5)\)。这里 \(\delta_E(i,j)=3N_E(i\prec j)-Z_E\)。以下对每个完整真实名外词 \(E\) 成立，不附规范首门或严格频率条件。
+
+**固定真实底词。** 从完整词删 \(1,3,4\)，保留 \(0<2<5\) 与整个 \(E\)，固定一条实际底词 \(w\)。恢复的上止为相应实名的首真外后继（没有则取词尾），另服从真实头内关系。\(p\) 是 \(0\) 与 \(5\) 之间的孔数；\(A\) 是 \(0\) 后可放 \(3\) 的孔数。若 \(A\le p\)，每次恢复都满足 \(3<5\)，故逐词至少命中 \(3<4,4<5\) 之一，非空纤维严格正（这里不声称每底至少 7）。若 \(p<A\)，链点 \(2,5\) 和首真后继前至多 5 个真外点给 \(2\le p<A\le8\)：物理 \(3\) 在头内已有四枚真不可比点，D9 留至多五个真外不可比名额。
+
+**实名同孔。** 令 \(c\ge1\) 为 \(1\) 可入的 \(0\) 左侧孔数，\(b,d\) 分别为 \(1,4\) 可入的 \(0\) 右侧孔数，\(0\le b\le d,\ d\ge1\)；\(1<4\) 使右窗嵌套。右孔从 1 编号。固定 \(4\) 在孔 \(x\) 且 \(1\) 在 \(0\) 左边某一真孔。逐词权为 \(1+3[3<4<5]-3[5<4<3]\)。对 \(3\) 的所有合法恢复（同孔保两种实际顺序）求和得
+\[
+ f(x)=
+ \begin{cases}
+ A+1+3x,&x\le p,\\
+ 3x-2A-2,&p<x\le A,\\
+ A,&x>A.
+ \end{cases}
+\]
+把 \(1\) 改放右孔 \(k\le x\)，仍保原有的每种 \(3\) 恢复；只有 \(k\le A\) 且 \(3\) 同孔时另外多一真名顺序，价 \(1+3[x\le p]\)。若 \(k<x\) 是 \(1,3\) 的第二顺序；若 \(k=x\)，三实名共孔且 \(1<4\)，新增的是另一种 \(3<4\) 的顺序。故同底完整账户精确为
+\[
+ J(w)=\sum_{x=1}^{d}\bigl((c+\min(x,b))\,f(x)+\min(x,b,A)(1+3[x\le p])\bigr).
+\]
+
+**两个凹式即可。** 各 \(x>A\) 的贡献为正，删去；把 \(p\) 降到 2 只会降低分数。令 \(B=\min(d,A)\)、\(b'=\min(b,B)\)，于是 \(J(w)\ge cS+T\)，其中 \(S=\sum_{x=1}^{B}f(x)\)，\(T=\sum_{x=1}^{B}\min(x,b')\bigl(f(x)+1+3[x\le2]\bigr)\)，现按 \(p=2\) 计。若 \(B=1\)，\(S=A+4\ge7\)；若 \(B\ge2\)，头两项合 \(2A+11\)，且 \(x\ge6\) 非负，故
+\[
+ S\ge 2A+11+\sum_{x=3}^{5}\min(0,3x-2A-2)\ge\min(17,9)=9.
+\]
+若 \(b'=0\)，\(T=0\)；若 \(b'=1\)，\(T\ge S\)。若 \(b'\ge2\)，先保头两项；负项把权放宽到 \(x\)，弃其余正项，得
+\[
+ T\ge 3A+30+\sum_{x=3}^{5}x\min(0,3x-2A-1)\ge\min(39,0)=0.
+\]
+两式都是 \(3\le A\le8\) 上的凹函数，端点给所列下界；不用逐帽验号。这样 \(p<A\) 的每条非空真实底严格正。
+
+**同一外词全域至少 9。** 每个 \(E\) 有合法指定底 \(w=(0,2,5,E)\)。在该底 \(p=2\)，\(A=h_3+3\)、\(d=h_4+3\)，故 \(B\ge3\)，本底给至少 9；其余真实底不交且严格正。因此任一完整真实 \(E\) 上保原分 \(J_E\ge9\)，包含空外词。几何真 W4/D9 帽 \((0,2,0,5,2,0)\) 的具名外词给 \(48-26-13=9\)，只校准必要几何域，不宣称它在指定原规范入口取锐；放宽到 \(h_3=6\) 的必要帽反控 \(-24\) 也不是 D9 反例。迁移该算式须重核同一底词上三名的合法窗口、\(c\ge1\)、两右窗嵌套，以及 \(A\le p\) 或 \(2\le p<A\le8\)，不从诱导六点便直接推广。
