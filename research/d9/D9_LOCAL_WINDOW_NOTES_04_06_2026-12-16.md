@@ -5569,3 +5569,44 @@ Set \(K=1+[q=t]\), \(M=K+[i=t]\). The row \(i\ge2\) is nonnegative: if \(i<n\), 
 Let \(a=h_4,\ b'=h_6,\ c=h_7\) be the true upper holes, so \(a\le5,\ b'\le6,\ c\le8,\ c\ge\max(a,b',1)\). Fix \(q=1,\ldots,c\), let \(A=\min(a,q), B'=\min(b',q)\), and sum the displayed rectangle just once for this genuine \(q\). When \(A=0\) its score is 210. Otherwise the constant coefficient is \(375+66A\). The coefficient of \(W\) is zero if \(B'=0\), and for \(1\le A\le B'\) it is \(f=(15A^2+9A)/2+15-9AB'\); each row after \(A=B'\) adds \(6(B'+1)\). If \(b'\le4\), all layers are positive (the four relevant lower controls are \(306,237,393,639\)); if \(a=1\), each layer is at least \(441-27\cdot15=36\).
 
 In the remaining hard case \(a\ge2,b'\ge5\), the real layers \(q=1,2,3,4\) exist and contribute at least \(585,651,507,237\), a total of 1980. The layer \(q=5\) is at least \(-33\). For \(q\ge6\) the lower controls at \(B'=6\) for \(A=2,3,4,5\) are \(-303,-417,-306,30\). There are at most three such actual layers, giving the uniform **\(1980-33-3\cdot417=696\)** bound on this hard case's aggregate. Only the signed original full-head slice is proved here. For both slices, the proof does not cover any mirror, the other cutoffs, or the whole key, and does not change its grade.
+
+### cid1100/r1: the equal-cap families \(t=1,2,3,4\), by a common short formula
+
+This local extension uses the [same frozen W4 original and price](https://github.com/YinzhuCheng/one-third-two-thirds/blob/86fb271c0da5574e8bae6a4f346a5cb685e06cec/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L5523-L5550): physical head \(H=(0,0,1,1,7,7,23,39,87,247,343)\), original \(J=9N_{21}+3N_{43}+9N_{54}+9N_{87}-10Z\). Fix a genuine complete exterior word \(E\). Here
+\[
+h_0=h_1=h_3=0,\qquad h_2=h_4=h_5=h_7=t,\qquad
+t\le C=h_6\le A=h_8\le B=h_{10}\le5,\qquad C\le h_9\le6.
+\]
+The four necessary parameter sets have \(\sum_{C=t}^5(7-C)\binom{7-C}{2}=175,85,35,11\) vectors (306 total), not 306 claimed realizable models or an enumeration used for the signs. The previously proved \(t=2\) family overlaps exactly and is not another credit. Old Family A instead has \(h_2=h_4=0\) and is not this \(t=1\) domain.
+
+**Fixed-matrix identity for a real \(s=g_9\ge t\).** In the low part \(g_6\le t\), first take \(s=t\). The upper named words have chains \(4<6<8<10\) and \(5<7<9\), with \(4,5,6,7<9\). Let \(p\) be the number of those upper names before 9 and \(i\) the position of 4, starting at 1. Their \(p\) real holes are weakly increasing from 0 to \(t\), and upper names after 9 not prescribed later share hole \(t\), with their original named orders. Let \(a\) be the number of upper names in hole 0 and \(k\) their first occupied hole, so \(ak=0\). Restoring \(0,1,2,3\) in this fixed upper word gives
+\[
+(Z,N_{21},N_{43})=(8+3(a+k),\,a+3,\,3(a-i+1)_+).
+\]
+For early 2, the three actual orders \(021,012,102\) of \(0,1,2\) allow \(a+3,a+3,a+2\) slots for 3, with \(N_{21}\) coming only from the first of these. For late 2 there are \(k\) real holes, including the first occupied one before its upper names; each gives three orders of \(0,1,3\). The \(43\) term counts early upper names from 4 onward over the three early-2 orders. Put \(D=\binom{p+t}{t}, U=\binom{p+t}{t+1}, V=\binom{p+t}{t-1}\). Summing the weak hole words gives
+\[
+Z=8D+3U+3V,\quad N_{21}=3D+U,\quad
+N_{43}=3\binom{p-i+t+1}{t+1}.
+\]
+The threshold sums for \(a\) and \(k\) give \(U\) and \(V\). The other hits \(N_{54},N_{87}\) are their fixed upper-order indicators times this \(Z\).
+
+For \(p=4,5,6\), the numbers of upper orders, of those with \(5<4\), and of those with \(8<7\), respectively, are \((6,3,0),(10,4,4),(15,5,9)\). The frequencies of \(i=1,2,3\) are \((3,2,1),(6,3,1),(10,4,1)\), from shuffling the \(p-2\) names of the first chain with the first two of the second. Use all three pools if both 8 and 10 are at most \(t\), the first two if \(g_8\le t<g_{10}\), and the first only if both go later. The three multiplicities are \(1,\ B-t,\ q=(A-t)(2(B-t)-(A-t)+1)/2\). Even in a shared late hole only the true order \(8<10\) is counted. In the resulting low base price \(P_t=K_0+K_1(B-t)+Lq\),
+\[
+(K_0,K_1,L)=(6024,762,-654),\ (16236,840,-2268),\
+(36953,-460,-5964),\ (74427,-5259,-13260)
+\]
+for \(t=1,2,3,4\). This is a short permutation sum, not a table of signs on cutoff vectors. Since \(q\le(B-t)(B-t+1)/2\), the concave endpoints give \(P_t\ge2532,5148,18141,55908\).
+
+**Moving the actual 9 and paying the \(g_6>t\) part.** Keep the lower word fixed in the low group. Its value when 8 follows all lower names is \(\lambda\); call \(G\) the price summed over 8 at or before \(t\) when 10 is at the end of the lower names in hole \(t\). The score ignores 9, so any extra 9 positions come only from 8 and 10 splitting the true 9 hole. At \(s=t\) these extra contributions are \((B-t+1)\lambda,G\); at \(t<s\le A\) they are \((B-s+1)\lambda,G+(s-t)\lambda\), leaving the same sum. At \(A<s\le B\) only \(G+(A-t)\lambda\) remains; beyond \(B\) neither remains. Summing over lower words gives \(L=\sum\lambda\) and \(H'=\sum G=K_1-L\) (the coefficient of \(B-t\) includes one extra slot of 8 as well). Thus the low account in the three ranges is \(P_t,\ P_t+(A-B-1)L,\ P_t-H'-(B-t+1)L\), respectively.
+
+For a fixed actual \(c=g_6>t\), all those lower roofs are before 6. After deleting 8,9,10 the genuine upper prefixes \(457,547,574\) give, by the same short formula with \(p=3\), the aggregate price
+\[
+-K_t=-15\binom{t+3}{3}-36\binom{t+3}{4}+9(t+3)=-60,-285,-786,-1722 .
+\]
+This is not pointwise on each lower word. Restore 8,10 with \(8<10\) and 9 after 6. Set \(a_c=A-c+1,\ b_c=B-c+1,\ T_c=a_c(2b_c-a_c+1)/2\). Each genuine pair of holes for 8,10 has \(1+[g_8=s]+[g_{10}=s]\) positions for 9, also when both names are tied there. The multiplier is \(M_c=T_c+b_c+1,\ T_c+a_c,\ T_c\) according as \(s\le A,\ A<s\le B,\ B<s\). For each actual \(s\), subtract \(K_t\sum_{c=t+1}^{\min(C,s)}M_c\) from the appropriate low account above.
+
+For \(t=1\), the main-window multipliers sum to at most \(15+10+6+3=34\), and the middle-window multipliers are no larger, leaving at least \(2532-60\cdot34=492\). Beyond \(B\) their sum is at most 20 and the low correction costs at most 762, leaving at least 570. For \(t=2\), the main-window **prefix** sums \(s=2,\ldots,m\) for \(m=2,3,4,5\) are bounded below by \(5148,7446,8034,7767\) using the previous fixed-\(t=2\) product bounds, not by assuming each layer positive; the two tails give at least 2298 and 1458 per actual layer. For \(t=3,4\) both tail corrections are nonnegative and the largest full multiplier sums are \(6+3,3\); therefore every \(s\ge t\) has price at least 11067 or 50742, respectively.
+
+When \(1\le s<t\), artificially shorten 9 and its genuine ancestors \(0,1,2,4,5,6,7\) to \(s\) on this same \(E\). This merely isolates the same original words, with equal-cap parameter \(t'=s,\ C'=s\); their price is the low account \(P_s\) with \(A,B\) unchanged. At \(s=0\) one must instead keep the genuine placements of 3 on either side of 9: the old short sum is \(2143+\sum_{j=1}^B(493-93\min(A,j))\ge2143\). Thus all original actual layers are accounted for, with the one main-window aggregation as specified.
+
+**Exact true controls and limitation.** The degree-nine width-four model appending \((11,2059,6155,14527,30911,65535^{\times4})\) to \(H\) has caps \((0,0,3,0,3,3,5,3,5,5,5)\) on its fixed genuine natural exterior order. Its original \((Z,N_{21},N_{43},N_{54},N_{87})=(226653,73125,53136,96606,70341)\); the six layers are \(3213,2532,5148,18141,13425,11067\), giving \(53526\). The separate true W4 degree-ten model appends \((11,2059,6155,14527,30911,64255,131071^{\times4})\) and has \(A=B=6\) with \(C=h_9=5\). Its corresponding moments are \((303131,97412,67746,133578,80909)\); the layers \(3148,24,-3084,-211,-8071,-12787\) give \(-20981\). The four common maxima give equal counts over each of their 24 actual orders in either model. The latter is a countercontrol outside D9, not to the bounded equal-cap result. This closes the displayed four local equal-cap families only; it makes no asymmetric or full-box claim and changes no original grade.
