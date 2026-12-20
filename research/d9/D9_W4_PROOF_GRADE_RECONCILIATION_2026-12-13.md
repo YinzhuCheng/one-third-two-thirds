@@ -7074,3 +7074,19 @@ Net SHA-256 `a196a9247654557c7c6f764b17952b541dbded9c09c55f6d1584e14ee38b185d`. 
 **Whole literal paper proof.** [Independent proof using true named bottoms](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/4b068f6d652de1b5ee03c45d1e908b1db89efa1b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6888-L6905>) retains \(\delta_{21}+2\delta_{34}+\delta_{53}+\delta_{65}\) and \(\delta_{21}+2\delta_{34}+\delta_{63}+\delta_{56}\) respectively. The true \(K_v\) first gate forces either \(v\) early or both roofs early; the real early-roof pairing on the same named exterior order preserves every other name and every true cutoff. Its all-early contribution is 43 per genuine exterior order and the remaining literal groups do not reduce it. This removes the finite sign dependency for this original group alone, not a count of historical executions. Exactly one W4 F→P and two original aliases; structural coverage net zero. No W5 grade follows from this W4 receipt.
 
 **Current W4:** paper **51,770 / 52,234 (99.11169%)**, structured finite **464**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
+
+### W4 v_first cid242/r1 (ord1019): the original price, one exact F→P
+
+**Exact W4 net receipt.** Frozen 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[241].rows[0]`, flat1018. One normalized key and its sole complete original alias. Compact JSON+LF, written field order:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,4],[0,0,1,7,1,15,47,111],0]],"old":"F","new":"P","aliases":[[0,242,1,[0,0,1,1,7,23,55,119],[0,1,2,4,3,5,6,7],0,[[4,2],[5,1]]]]}
+```
+
+Net SHA-256 `ff869160912c7468c306cda5e9f1c740aa1567eac181cb2a56e9ff3fc067cd6d`. Typed / grouped six-field / grouped full / source-object SHA-256 `e27a73fe0d10193a215952c2f19acaa44ce8212b67f5ab9e849e992287a085be` / `4ccffc67b3fe7c603be6f93a3816c11050a1deb7d3c83a847d35646ec8169e3f` / `9570adae3a4a377878fb0167ec7db2bb4dd2e80a6e32552cb64a0bcb2c82fe34` / `4fdaa465bcbc62ce8fc9b91b67097e09a683248099c5c4411ca9230b484c7526`.
+
+**Positive old F, independently checked in this width.** [Old W4 intake L3192–3222](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/4b068f6d652de1b5ee03c45d1e908b1db89efa1b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3192-L3222>) gives this exact F with 4,689 necessary profiles, original integer minimum 15. The later independently read W4 scopes through the 51,770 P / 464 F baseline do not change this original key. A shared ordinal with \(\mathtt{two\_chain}\), or the same physical head in mode 1, does not identify this original.
+
+**Whole literal paper proof.** [Short proof on the genuine native entrance](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/075a43b2e70f41cb28da1696fac836cbc40332ec/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6907-L6915>) retains \(2\delta_{34}+\delta_{53}\). The genuine D119 gate in the entire \(K_v\) forces \(v\) early or \(Y\) early, which in turn forces \(R,X\) early. Only \(v\) is deleted: its two genuine positive fine slots pay for at most one negative middle slot in each actual retained word. The fully early group gives 15 in every true exterior order. This proof uses no finite sign check. The 4,689 count denotes the earlier proof domain for this key, not historical calls or another key's dependency. One exact F→P, one alias, and coverage net zero.
+
+**Current W4:** paper **51,771 / 52,234 (99.11360%)**, structured finite **463**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
