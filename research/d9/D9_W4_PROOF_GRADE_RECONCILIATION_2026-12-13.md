@@ -7042,3 +7042,19 @@ Net SHA-256 `c2456e43f4201c1edd9f197918da71c9df10aea5c64d3c3fa771ad808c1f0b6c`. 
 **Whole literal paper proof.** [Width-independent audited two-chain insertion](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/42daa587e808115d55bc84f3c87f647012f63722/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6676-L6689>) proves the actual original \(\delta_{56}\) for r2 and \(\delta_{47}\) for r4, not a replacement. In each fixed genuine named exterior order and actual retained bottom, recover the two named points in one chain. The two true early insertion slots and at most ten available slots imply the required original comparison has probability at least \(19/55>1/3\), then sum the genuine disjoint fibres. This removes the earlier finite proof dependency for exactly these two original scores, not a historic call count. No added structural coverage.
 
 **Current W4:** paper **51,768 / 52,234 (99.10786%)**, structured finite **466**, unclassified **0**; accepted union **52,234 / 52,234** unchanged. Exactly **one W4 F→P key / two original aliases**.
+
+### W4 cid241/r1+r2 (ord1015/1016): common original price, one exact F→P
+
+**Exact W4 net receipt.** Frozen 085 \(\mathtt{v\_first}\), phase/mode \(0/0\), packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[240].rows[0,1]`, flat 1014/1015. One normalized key, both complete aliases. Compact JSON+LF uses the written field order:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,4],[0,0,1,7,1,15,47,47],0]],"old":"F","new":"P","aliases":[[0,241,1,[0,0,1,1,7,23,55,55],[0,1,2,4,3,5,6,7],0,[[4,1],[5,1]]],[0,241,2,[0,0,1,1,7,23,55,55],[0,1,2,4,3,5,7,6],0,[[4,1],[5,1]]]]}
+```
+
+Net SHA-256 `8595c3c2439e866445e9eb454d0cf2fd4b4da1fcb3f030560500d18f3a1abc51`. Typed / grouped six-field / grouped full / source-object SHA-256 `ee006d34b4af97b3e3d24201441b224d8bd60d3d99ae26c5b8bde683a610f562` / `4336933c3600609672ed55e753c0fd1ac3526f3ff8e5dcd377ac9415958f5622` / `ac596d0e6c1e4b7e8e0f1e109b0b2ac3653594e3ce6d757fec7024ffb0ca24b6` / `f6bcee7d8cbb5cc8a2f6fa60fde82e353e8cc9b5738c3e0249397e6b8d91d6ee`.
+
+**Positive old F.** [Exact W4 F intake L3143–3159](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/de8482f0e7542a0cae456a1a984a2365b93f105b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3143-L3159>) uses 4,210 distinct necessary vectors for the two original aliases (including the all-zero vector once), with minimum 22. An independent current-source replay found no later receipt for this whole key or either original alias through the W4 total of 51,768 P / 466 F. This is not the differently priced two_chain Q111 pair that reuses the ordinals 1015/1016. The separate W5 recovery does not establish the W4 old grade.
+
+**Whole original-price paper proof.** [Audited width-independent proof](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6841267bc921c72a0c6b04e140188eab0517e4d3/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6807-L6815>) retains \(\delta_{34}+\delta_{53}\) for both literal references. The complete genuine \(K_v\) forces \(h_v=0\) or \(h_X=0\). Keeping each complete named exterior word and deleting only \(v\), the two true early fine slots pay for at most one middle negative slot on the same retained word. The naked true count supplies \(J\ge22\) for every complete actual exterior word; there is no finite sign test left for this original group. The old 4,210 describes that original proof domain, not historical evaluations or another key's dependency. Exactly one F→P, two aliases, coverage net zero. No other W4 key changes.
+
+**Current W4:** paper **51,769 / 52,234 (99.10978%)**, structured finite **465**, unclassified **0**; accepted union **52,234 / 52,234** unchanged.
