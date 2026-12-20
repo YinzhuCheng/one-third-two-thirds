@@ -7961,3 +7961,111 @@ for h in ((0,0,0,0,0,0,0),(0,0,0,0,3,5,0),(0,0,0,4,5,3,0)):
     print(h, exact(h))
 PY
 ```
+
+<a name="w5-24-r4-finite-dependency"></a>
+
+## W5 cid24/r4（ord160）：真第五和第七码，单原价结构有限
+
+原物理头 \(H=(0,0,1,1,3,5,7)\)，原参考 0124356、零基 colex [[0,3],[5,2],[7,1],[11,1]]。原物理 \(J=3\delta_{10}+2\delta_{34}+\delta_{53}+\delta_{65}=9N_{10}+6N_{34}+3N_{53}+3N_{65}-7Z\)。评分参考并非原规范实际选择次序。本组别于 r2、r3，也不合 r6。
+
+**真实入口和宽无关帽。** 对任意固定完整真实名外序 \(E\)，令 \(h_i\) 是第一真外后继前的外点数，无后继取 \(|E|\)。头是真下理想，故这些外点皆与 \(i\) 不比；扣头内不比得 D9 必要帽 \((8,5,6,4,5,5,6)\)，真边 \(i<j\) 迫 \(h_i\le h_j\)。空外序全零。非空时第一真外 \(X\) 无外前驱，完整实际头前驱码正是 \(\sum_{i:h_i=0}2^i\)。若漏0，因2、3、4、5、6真等0也全漏，前驱至多 \(\{1\}\) 且 \(X\parallel3\)，在完整真实 \(K_3\) 中保原实际相位前四后可插 \(X\)，码 \(\le2\) 会抢真第五 D3，故 \(h_0=0\)。若 \(h_3>0\)，真首外亦 \(\parallel3\) 且在完整 \(K_3\)。若其码 \(<7\)，所用真实头前驱在实际第七 D7 之前已经齐备，可以保原前六，在第七严格抢位并接续真拓扑余序，矛盾。故晚 \(h_3>0\) 时真首外码至少7，**同码7保留**。不再加严格率或真宽四条件。
+
+**承重判号。** 全头136条真实裸头拓序逐条按弱增原孔计数：\(w\) 的第 \(t\) 名置于 \(g\) 在其帽内，前缀累计 \(A_t(g)=[g\le h_{w_t}]\sum_{u\le g}A_{t-1}(u)\)，首名各合法孔为1。同孔由同一真实 \(w\) 确定顺序，余真实 \(E\) 尾唯一，逐词双射。乘每个裸词的原价再相加。附程序用异法真理想和真外游标，首放原事件端点且后端仍缺则累该权；到帽头名未全出以前不能推进外游标。两法同一真实计量；每个 \(E\) 的 \(J\) 严格正。必要域早 \(h_3=0\) 1,988帽/最小230，晚 \(h_3>0\) 1,568帽/最小86，共3,556；晚支同码7有600帽/最小943（必要盒值，不称真锐）。总诊断 \(\sum Z=8{,}434{,}858,\sum J=14{,}660{,}501\)。宽盒17,580和仅 \(h_0=0\) 的9,940均各14个非正、最小−780；真必要门是承重输入边界，并非略去坏号。3,556帽原判号仍承重，为 F、非 P。
+
+**三个真实对照。** 取各尾按列出的完整实际外序。真锐 \(H+(55,183,439,951,1983,4031,8191\times5)\)，真 W5 度九，完整 \(K_3\) 保实际前七、接55、183、439、951，真实帽 \((0,0,0,4,0,0,6)\)，唯一必要帽极小：\((Z,N_{10},N_{34},N_{53},N_{65};J)=(736,228,237,482,106;86)\)。同码 \(H+(7,255\times5)\)，真 W5 度六，完整 \(K_3\) 的两枚真7同祖先及共同后继，可以保原物理6先：帽 \((0,0,0,1,1,1,1)\)，同矩 \((600,180,348,234,279;1047)\)。非规范宽盒反控 \(H+(1,147,403,915,1983,4031,8191\times5)\) 仍真 W5 度九，帽 \((0,1,4,4,1,4,6)\)，同矩 \((8850,2688,2963,3202,3198;-780)\)；真实首外1可抢第五，严格破原规范，不是原义务反例。
+
+
+<a name="w5-24-r4-source-review"></a>
+
+**独立原项审（签审转录）。** 收前本键 W5 U；085 v_first 0/0、records[23].rows[3]、flat159／ord160，唯一全 alias7。[固定早账 L28–117](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/d40a06a04e94e7bf3a7a85830615ca5d5d5557ed/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>)的 P873、F693、两毛702/834、622/624、L96、L115 逐键和全别名零交。L247 强门真尾要大于37，L266 的双根支持排本真独立 D7；L292 虽似原早字01243，却是 sole-D3 且真下一码至少19、尾全等该根，本真物理 D5/D7 都不等4。具名的同cid mode1 或 two_chain 皆非本；后置正式与[接收前活索引](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/d40a06a04e94e7bf3a7a85830615ca5d5d5557ed/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L1028-L1052>)分别只见另键（该处新收r2/r3）。[W4原 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/d40a06a04e94e7bf3a7a85830615ca5d5d5557ed/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L6525-L6538>)不改。旧同原评分档有有限承重，非 W5 正式收录。
+
+<a name="w5-24-r4-math-review"></a>
+
+**独立数学审（签审转录）。** 已以真下理想与全 (K_3) 的物理码审过两项入口，独立136裸头前缀法复出同码保留的3,556必要域 min86，并分别验真锐、可合法同码的控制、实际但非规范的−780。另一结构审亦核同码晚帽600的箱极小943和负例不属正规范。下列真理想×游标为馆员异法重放；宽松对照输出不算进必要承重数。
+
+<a name="w5-24-r4-selector-v1"></a>
+
+**v1 身份重放。** 取[固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，命令参数 `python3 - "$FROZEN_085_PACKET" 0 0 24 4`；由真实冻结整相选出唯一全原别名，与独立源审四摘要同为 `cb40ea4ed120536f873bd1992232804bc36c9b835932b0355ecbec0631590df9`／`3cfb5c26e645f200777e409cdf74a9977f2f9db6901fb9b9ab2fac1617a80b07`／`4009428b5ba7adf350fc986735b5e6c541078a1a4b7f8e31d4b1f0cac69d4487`／`0dd7635f0731fd5cfd307e5dd3946516b8b0b0f92725748a5cfb0e5c2a0b5262`。
+
+<a name="w5-24-r4-score-kernel-v1"></a>
+
+**承重有限重放。** 传至同一冻结原 packet 即可复数两真门、必要域和本键唯一原价列；前两个宽盒输出只是反控。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][23]
+assert H == [0,0,1,1,3,5,7]
+n = len(H)
+full = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+word, m, colex = rows[3]
+assert m == 0 and word == [0,1,2,4,3,5,6] and colex == [[0,3],[5,2],[7,1],[11,1]]
+pos = {i:k for k,i in enumerate(word)}
+terms = [(*((j,i) if pos[i] < pos[j] else (i,j)),c) for p,c in colex for i,j in [pairs[p]]]
+assert terms == [(1,0,3),(3,4,2),(5,3,1),(6,5,1)]
+cap = [9-sum(i in ij for ij in pairs) for i in range(n)]
+assert cap == [8,5,6,4,5,5,6]
+
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+        return
+    lo = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+    for x in range(lo,cap[j]+1):
+        yield from hats(a+(x,))
+
+ready = [[(i, m|1<<i, sum(c for x,y,c in terms if x==i and not(m>>y&1)))
+          for i in range(n) if not(m>>i&1) and m&H[i]==H[i]] for m in range(1<<n)]
+
+def score(h):
+    C, N = [0]*(1<<n), [0]*(1<<n)
+    C[0] = 1
+    Z = hits = 0
+    for k in range(max(h)+1):
+        due = sum(1<<i for i in range(n) if h[i]==k)
+        nc, nn = [0]*(1<<n), [0]*(1<<n)
+        for m in range(full):
+            if not C[m]:
+                continue
+            for i, u, gain in ready[m]:
+                if k <= h[i]:
+                    C[u] += C[m]
+                    N[u] += N[m] + gain*C[m]
+            if m&due == due:
+                nc[m], nn[m] = C[m], N[m]
+        Z += C[full]
+        hits += N[full]
+        C, N = nc, nn
+    return Z, 3*hits-7*Z
+
+groups = {name:[] for name in ("wide","h0=0","early","late","tie7")}
+for h in hats():
+    z,j = score(h)
+    groups["wide"].append((h,z,j))
+    if h[0] != 0:
+        continue
+    groups["h0=0"].append((h,z,j))
+    support = sum(1<<i for i in range(n) if h[i]==0)
+    if h[3]==0:
+        groups["early"].append((h,z,j))
+    elif support>=7:
+        groups["late"].append((h,z,j))
+        if support==7:
+            groups["tie7"].append((h,z,j))
+out = {k:(len(rows),min(j for h,z,j in rows),sum(j<=0 for h,z,j in rows))
+       for k,rows in groups.items()}
+print(out)
+core = groups["early"]+groups["late"]
+print("core",len(core),sum(z for h,z,j in core),sum(j for h,z,j in core))
+print("minimum profiles",[(h,z,j) for h,z,j in core if j==86])
+print("wide minimum profiles",[(h,z,j) for h,z,j in groups["wide"] if j==-780])
+assert out["early"]==(1988,230,0) and out["late"]==(1568,86,0) and out["tie7"]==(600,943,0)
+assert len(core)==3556 and sum(z for h,z,j in core)==8434858 and sum(j for h,z,j in core)==14660501
+assert [(h,z) for h,z,j in core if j==86] == [((0,0,0,4,0,0,6),736)]
+assert out["wide"]==(17580,-780,14) and out["h0=0"]==(9940,-780,14)
+PY
+```
