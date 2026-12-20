@@ -9711,3 +9711,94 @@ I=\begin{cases}
 **正孔端的审查边界。** 在放宽的帽下，按 \(2<1\) 或反向分开真左序 \(X^\pm\)，在各自的真实左偏序上做坐标反射，用正相关比较外帽事件和新增跨侧真实边事件，不能直接对事件 \([2<1]\) 套用同一不等式。外援整宽设计有172个左组／3,388个有理下界组合，另需27个残余组的精确检查。其唯一压缩负层是 \(k=g_6=1,\ (u_0,u_1,u_2,u_3)=(1,0,1,1),\ (h_3,h_4,h_5)=(4,5,4)\)，其中 \(u_i=\min(h_i,k)\)。真宽五度九的 \(H+(2,199,455,967,2031,4095\times5)\) 在自然实名外序上确有 \(-57\)，同 \(E\) 的零层 \(+78\) 可付；实际两层的 \((Z,N_{21},N_{45},N_{56};J)\) 分别是 \((1557,543,723,317;78)\)、\((2717,543,1358,797;-57)\)。它不在原规范头域：码2的真实首外点可抢实际第五D3。故这个负层不是原项反例，也不称作原真实检测到的债务。
 
 在实际原规范入口，若真实首外漏0，它的完整真正前驱最多为 \(\{1\}\)，也漏 \(v=3\)，是完整 \(K_v\) 的合法首候选，真码至多2抢实际第五3。因此 \(h_0=0\)。对 \(k>0\) 且 \(h_4-k,h_5-k\ge0\) 的待核正孔，如果 \(h_3>0\)，真首外漏 \(3,4,5,6\)，故闭支持在 \(\{0,1,2\}\) 内。真实码严格小于7会在真前六后抢物理第七7；保留同码7，从而 \(h_1=h_2=0\)。这才导出真必要左形 \(u_0=0\)，且 \(u_3=0\) 或 \(u_1=u_2=0\)。在 \(k=1,2,3\) 独审的正孔左组数分别5/11/19，承重有理符号比较分别200/208/180，合35组、588下界；零精确残余。\(k=4,5\) 依正的解析亏项上界。这里记录的是新证明线路的有限压缩，不把588说成历史调用数或纯纸笔，不撤当前受领的旧核；原 W5 24/r3 仍 F。只有放宽的原盒说法另须上述同外序跨层付款。
+
+<a name="w5-65-r4-r5-original-finite"></a>
+
+## W5 cid65/r4 与 cid65/r5：真同码23补窗、以及独立宽帽原价
+
+冻结085 \(\mathtt{v\_first}\) p0/m0，两物理原头同为 \(H=(0,0,1,1,3,3,7,23)\)，名 \(a,b,u,v,R,S,G,T\) 按物理 \(0,\ldots,7\)。r4/ord360 参考 \(\mathtt{01235467}\)，原 colex \(\mathtt{[[3,1],[7,1],[8,1]]}\)，原价 \(J_4=3(N_{32}+N_{53}+N_{45})-3Z\)。r5/ord361 参考 \(\mathtt{01235476}\)，原 colex \(\mathtt{[[8,1],[14,1]]}\)，原价 \(J_5=3(N_{45}+N_{67})-2Z\)。两键各一完整原别名，**原评分、承重域、判号核均各自独立**。
+
+**原域覆盖。** 对任一固定完整实际具名外序 \(E\)（可空），头是实际下理想。令 \(h_i\) 为首真外继前的点数（无则取真尾长），其前整个外段都与真实头 \(i\) 不比。D9 扣真实头内不比数，真边收紧 \(h_i\le h_j\)。冻结实际规范固定物理 \(0,1,2,3\)，于完整 \(K_v=P\setminus U(v)\) 比合法拓扑命名的真实前驱位码；真实末头码23不是计分参考的39。若首真外 \(F\) 漏 \(a\)，其全真前驱只可能为头 \(b\)，也漏 \(v\)；固定实体前四后在真 \(K_v\) 以码至多2抢实际第五3，故 \(h_a=0\)（空 \(E\) 也为0）。因此公共宽必要帽为 \((0,6,5,3,5,4,5,6)\) 及所有真头边。r5 在**这整个盒**验它自己的价，不借宽四命中门、不剪真同码。
+
+r4 有更窄的真域说明。记 \(M=\sum_{i:h_i=0}2^i\)，非空 \(E\) 时是首真外 \(F\) 的实际前驱码。原宽四罩是 \(M\mathbin{\&}232\ne0\)，即首真外等 \(\{v,S,G,T\}\) 中至少一名（空 \(E\) 的零帽取 \(M=255\) 也在内）。在真实宽五，若全漏这四名，不得沿用宽四：此时 \(M\) 只可在 \(\{a,b,u,R\}\) 上，故 \(\le23\)。真 \(F\) 漏 \(v\)，在完整 \(K_v\) 内。若 \(M<23\)，无外前驱且不等末头，保持实际前七后它就绪，严格抢实体末码23。故仅留下**真同码 \(M=23\)**，帽型 \((0,0,0,h_v,0,h_S,h_G,h_T)\)，四正帽分别 \(1\!:\!3,1\!:\!4,1\!:\!5,1\!:\!6\)。所以保证覆盖的 r4 选择器是 \((M\mathbin{\&}232\ne0)\) 或 \(M=23\)，不是把旧宽四独自搬来；也不称每个必要帽均是真模型。已有宽罩独立诊断同样可给 r4 最小468，但不把两套证明规模相加；这里承重选择较小的7,205。
+
+**独立整数复验。** 409个物理真裸头拓序；给固定 \(w\) 的弱增真外孔计数，递推 \(D_0(g)=1,\ D_j(g)=\sum_{t=0}^{\min(g,h_{w_j})}D_{j-1}(t)\)，再按 \(w\) 的原实体先后各累矩。实际同孔实名次序由 \(w\) 保留，外序不换。复验如下，全部严格正：
+
+| 原价 | 必要分组 | 帽数 | 原价最小 |
+|---|---|---:|---:|
+| \(J_4\) | 旧罩早 \(v\) | 4,970 | 468 |
+| \(J_4\) | 旧罩晚 \(v\) | 1,875 | 588 |
+| \(J_4\) | 新真同码23 | 360 | 2016 |
+| \(J_5\) | 宽罩 \(h_v=0/1/2/3\) | 各4,970 | 672／770／868／966 |
+
+r4 共7,205、r5 共19,880。r4新360按 \(h_v=1,2,3\) 各120组，最小2016／2466／2916，合 \((Z,N_{32},N_{53},N_{45},J_4)\) 为 \((2300856,568260,960416,1768768,2989764)\)。共用程序只为方便复验，两个原价的符号域不得合一。
+
+**真实定标。** 自然实名尾序下，\(H+(255\times5), H+(247,511\times5), H+(23,511\times5)\) 均真宽五，度6/7/7，原 \(J_4\) 各 \((Z,N_{32},N_{53},N_{45};J_4)=(409,121,180,264;468),(471,121,242,304;588),(1580,404,708,1140;2016)\)。第三例真实首外F23与旧232真四反链成五反链，且完整 \(K_v\) 可保实体头并接同码23。r5 真 \(H+(191,447,959,1983,4031,8191\times5)\) 宽五、度九、完整 \(K_v=H\)，固定自然外序给 \((Z,N_{45},N_{67};J_5)=(939,599,251;672)\)。
+
+<a name="w5-65-r4-source-review"></a>
+
+**r4 独立原项审。** 冻结085 p0/m0 `records[64].rows[3]` flat359/ord360，规范键 `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,7,39],0]]`，唯一全别名 `[0,65,4,[0,0,1,1,3,3,7,23],[0,1,2,3,5,4,6,7],0,[[3,1],[7,1],[8,1]]]`；整相实重放 compact JSON+LF 的 typed/raw6/full7/source-object 四摘要 `9faf88aec0d0fbd3923a636c43db180eea98f9fcbaf34e0610ba796f53ccb73b`／`9a32ccbf8449b71ae379173f0c88bd23fcc0daeeedfa5ec19a57de5fcb6f0b2c`／`b1ea2c6a6b216567f325d64985e42a2567002be05577bbaa20e2ad2cf242be6b`／`cfd33f22d218d538f9624c723f8a232c01bb8ef6ed81efbc986bc32fa00a606a`。[固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)和[当轮接收前活索引](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/70f283c2df2918abdb5c32fe930143a01cbe7327/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)经原项独审逐完整原别名排重，W5 收前为真 U。旧同物理 [G7 正接收](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2043-L2049>)只 r1、r2异价异字；真尾19的64也异。[宽四正F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L4792-L4800>)独立，纵使旧宽核不用宽四首门也不能把宽四正式等级迁入W5。
+
+<a name="w5-65-r5-source-review"></a>
+
+**r5 独立原项审。** 冻结085 p0/m0 `records[64].rows[4]` flat360/ord361，规范键 `["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,39,7],0]]`，唯一全别名 `[0,65,5,[0,0,1,1,3,3,7,23],[0,1,2,3,5,4,7,6],0,[[8,1],[14,1]]]`；整相实重放 compact JSON+LF 的 typed/raw6/full7/source-object 四摘要 `f4ad052a2b960acf9931199ae4221b3db6b59c8053c3c81f36ba77be1f653a88`／`21aaffcfb7ad589788138fd3ae8be396fba34d0c24bbad0bba256e3c192f90c9`／`b1c02913898e193dd48f8a314554ffe7fafc72083486ff30c9f3cc4146ec2ae2`／`18076100a9020491c6bf25837c70f0f2d25aadd254974ab2020e97e6e27c9ef1`。[固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)和[当轮接收前活索引](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/70f283c2df2918abdb5c32fe930143a01cbe7327/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)经原项独审逐完整原别名排重，W5 收前为真 U。旧同物理 [G7 正接收](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2043-L2049>)只 r1、r2异价异字；真尾19的64也异。[宽四正F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/232a1a57e3e17ede9225b9aea8ff180133bda033/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L4802-L4812>)独立，纵使旧宽核不用宽四首门也不能把宽四正式等级迁入W5。
+
+<a name="w5-65-r4-r5-independent-math-audit"></a>
+
+**独立数学审。** 作者与独审各核实体真左门、真23补枝、两条冻结原价及各自全域符号。馆员从真下理想按固定具名 (E) 独立复算四个真校准，另跑下列裸头/真孔递推。两个 F 都有有限承重；不把 r5 的宽盒说成 r4 的有限域，不把新360读成已证的全部真实规范模型。
+
+<a name="w5-65-r4-r5-replay-separate-kernels"></a>
+
+**两独立有限证书重放。** 用 Node.js 运行，无输入文件；输出 `r4` 只查自己的7,205帽，`r5` 查完整19,880宽罩。各自按原价合算，早晚真假案例只作校准。
+
+```js
+const H=[0,0,1,1,3,3,7,23], cap=[0,6,5,3,5,4,5,6];
+const ck=b=>{if(!b)throw Error("W5 65 original sign replay mismatch");};
+const words=[];
+function heads(s,p){
+  if(p.length===H.length){
+    const hits=[[3,2],[5,3],[4,5],[6,7]].map(([i,j])=>+(p.indexOf(i)<p.indexOf(j)));
+    words.push([p,...hits]);return;
+  }
+  for(let i=0;i<H.length;i++) if(!(s>>i&1)&&!(H[i]&~s))heads(s|(1<<i),p.concat(i));
+}
+heads(0,[]);ck(words.length===409);
+const bucket=n=>({profiles:0,sums:Array(n).fill(0),min:Infinity,bad:0});
+const r4=[0,0,0].map(()=>bucket(5)), r4tie=[0,0,0].map(()=>bucket(5)),
+      r5=[0,0,0,0].map(()=>bucket(4)), h=cap.map(()=>0), d=new Float64Array(7);
+function add(o,v){
+  const J=v.at(-1);
+  o.profiles++;o.bad+=+(J<=0);o.min=Math.min(o.min,J);
+  for(let i=0;i<v.length;i++)o.sums[i]+=v[i];
+}
+function visit(k){
+  if(k<H.length){for(let u=0;u<=cap[k];u++){h[k]=u;visit(k+1);}return;}
+  for(let j=0;j<H.length;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&h[i]>h[j])return;
+  const mask=h.reduce((s,v,i)=>s+(v===0?1<<i:0),0), select=!!(mask&232)||mask===23;
+  const g=Math.max(...h);let Z=0,N32=0,N53=0,N45=0,N67=0;
+  for(const [w,a,b,c,e] of words){
+    d.fill(1);
+    for(let k=0;k<w.length;k++){
+      let sum=0, end=h[w[k]];
+      for(let j=0;j<=g;j++){if(j<=end)sum+=d[j];d[j]=sum;}
+    }
+    const z=d[g];Z+=z;N45+=c*z;N67+=e*z;
+    if(select){N32+=a*z;N53+=b*z;}
+  }
+  const J5=3*(N45+N67)-2*Z, J4=3*(N32+N53+N45-Z);
+  ck([Z,N32,N53,N45,N67,J4,J5].every(Number.isSafeInteger));
+  add(r5[h[3]],[Z,N45,N67,J5]);
+  if(select){
+    const v=[Z,N32,N53,N45,J4];
+    add(r4[mask===23?2:+(h[3]>0)],v);
+    if(mask===23)add(r4tie[h[3]-1],v);
+  }
+}
+visit(0);
+const cols=a=>a.map(z=>[z.profiles,z.min,z.bad]), eq=(a,b)=>JSON.stringify(a)===JSON.stringify(b);
+ck(eq(cols(r4),[[4970,468,0],[1875,588,0],[360,2016,0]]));
+ck(eq(cols(r4tie),[[120,2016,0],[120,2466,0],[120,2916,0]]));
+ck(eq(r4[2].sums,[2300856,568260,960416,1768768,2989764]));
+ck(eq(cols(r5),[[4970,672,0],[4970,770,0],[4970,868,0],[4970,966,0]]));
+console.log(JSON.stringify({r4,r4tie,r5}));
+```
