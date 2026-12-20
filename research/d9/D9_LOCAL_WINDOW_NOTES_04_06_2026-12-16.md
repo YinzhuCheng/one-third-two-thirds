@@ -8545,3 +8545,109 @@ W_{A(x)}(\pi)=\sum_{j:\pi_j\in A(x)}2^{r+j},\qquad j=0,\ldots,k-1 .
 \]
 因此唯一最优档内顺序 **\(5,7,6\)**，名7必须夹在旧两名中。只扫描旧两名的连续排列会漏真实最优；扩大到**整个**真档后，上述压缩仍适用。这是反控不是一般算法至少需要多少状态的证明。真掩码、动态码表与结构均已独复；归机制，不附外援文件、不计原键。
 
+
+<a name="w5-126-r5-finite-dependency"></a>
+
+## W5 cid126/r5（ord596）：真 D39 门、同外序换屋与1,701个反切余帽
+
+真物理 \(H=(0,0,1,1,3,7,7,39)\)，原参考01236457、colex [[7,1],[9,1]]。记 \(R=4,X=5,Y=6,T=7,v=3\)；原 \(J=\delta_{54}+\delta_{46}=3(N_{54}+N_{46})-2Z\)。\(X,Y\) 真不比并同等0、1、2；\(X<T\)，\(Y\parallel T\)。此式、冻结字与原范围均只属 r5。
+
+**真实入口。** 固定任意完整实际实名外序 \(E\)。真实头为下理想，首真外后继前的外点均与对应头名不比，故其数 \(h_i\) 用 D9 扣头内得帽 \((8,6,6,3,4,6,5,6)\)，每条真头边 \(i<j\) 强制 \(h_i\le h_j\)；无外后继取 \(|E|\)。非空时第一真外点 \(F\) 无外前驱，真码 \(s=\sum_{i:h_i=0}2^i\)。若漏0则漏2..7，前驱至多 \(\{1\}\) 且 \(F\parallel v\)。保原相位实际前四后，可在完整 \(K_3\) 以真码至多2严格抢第五 D3；故 \(h_0=0\)。空外全零。若 \(h_3>0\)，\(F\parallel v\) 留完整 \(K_3\)，码小于39就能保真实前七后严格抢末实际 D39，故 \(s\ge39\)，保留同码。晚支若还同时漏 \(X,Y\)，便也漏 \(T\)，真码至多23，矛盾；不用额外抽象窄门。本文按真帽、真边、\(h_0=0\) 与晚码门取确切必要计算域。
+
+**整盆纸笔 \(h_Y\ge h_X\)。** 任一未中两原事件的词必 \(Y\prec R\prec X\)，原每词 \(-2\)。只交换这条真词里 \(X,Y\) 的实际位置，保同一真实 \(E\) 及所有其他名。共同真头父都已在两位前；\(X\) 提早仍在真 \(T\) 前；\(Y\) 能去原 \(X\) 位，因为新秩 \(\le h_X\le h_Y\)，同孔真细序照旧。头是真理想，没有外前驱障碍。两原事件现在都中，原每词 \(+4\)，交换唯一可逆，由负池注入互斥的正池。二词合价2，未被配的合法词至少 \(+1\)，故同一 \(E\) 的 \(J\ge Z>0\)。不交换实际偏序的角色，不要求两个真屋的外继集相同，不拿别的 \(E\) 支付。
+
+**反切 \(h_Y<h_X\) 的原有限核。** 279个真裸头序赋弱增合法原孔；同孔按已定的真实头序逐词恢复。馆员下文用异法真头理想×实际外游标：头名真父齐、游标不超其截止才可放；到帽头未全出不推进真实外点；在原事件首端出现且后端未入时累计原命中。D9宽盒计数26,595，过真门5,103；其中3,402走上一段纸笔，**只用反切1,701帽的整原价判号承重**。余域早1,386／最小518、晚315／最小619，零非正。全余核校验 \(\sum(Z,N_{54},N_{46},J)=(13555474,6165293,7741546,14609569)\)。这是结构有限 F，不将纸笔盆混作整键 P。
+
+**宽五真校准。** \(H+(95,511\times5)\) 真 W5 度六，实际 \(E=(8,\ldots,13)\)、全 \(K_3=H\)、帽 \((0,0,0,0,0,1,0,1)\)，反切早锐 \((Z,N_{54},N_{46},J)=(440,211,255,518)\)。\(H+(87,511\times5)\) 真 W5 度七，同实外序，完整 \(K_3\) 接87、帽 \((0,0,0,1,0,1,0,1)\)，反切晚锐 \((550,253,320,619)\)。\(H+(39,511\times5)\) 真 W5 度七，同实外序，完整 \(K_3\) 末39/39均保（两点同真前驱及外后继），帽 \((0,0,0,1,1,0,1,1)\)、原 \((1040,690,580,1730)\)，不删除真实同码。全零真 H 加五共同顶255为 \((279,160,159,399)\)，是已由纸笔盆覆盖的对照，不是1,701残核最小。
+
+<a name="w5-126-r5-source-review"></a>
+
+**独立原项审（签审转录）。** 现役收前 W5 U；冻结085 v_first 0/0、records[125].rows[4]、flat595／ord596、全键唯一原 alias7。[旧 W5 真账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6113a73857a499a471a5fae5d6e1cb75ded0246b/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>) 早 P873、净F693、毛702/834、622/624、L96与L115均逐键全别名零。702同真头仅异 r3；L314虽同真首七，但要求两真D7均在 \(R\) 后，而本原参考0123645把 \(Y\) 放在 \(R\) 前。其余真门或具名组、498及89/251分别均异，[当前前版](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6113a73857a499a471a5fae5d6e1cb75ded0246b/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)无本键。[W4旧 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6113a73857a499a471a5fae5d6e1cb75ded0246b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3192-L3229>)不动。旧同原价混合稿的有限承重不是旧 W5 接收；不与 r4 合收。
+
+<a name="w5-126-r5-math-review"></a>
+
+**独立数学审（签审转录）。** 真完整 \(K_3\) 首门与同码 D39均通过；已核按各自物理前驱约束的同 \(E\) 真交换。以279裸头前缀计数独复1,701反切帽、两分层原价及四个真具名校准；馆员真理想游标异法复出同和。只有反切有限核承重，不改变另一原价的判定。
+
+<a name="w5-126-r5-selector-v1"></a>
+
+**v1 身份重放。** [固定冻结母生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，参数换为 \(\texttt{0 0 126 5}\)。 `python3 - "$FROZEN_085_PACKET" 0 0 126 5`；整相唯一全别名与独立原审逐字段和四摘要同 `ada9b0a4249ed93fd8deb0084f13e8103d2e62d30a7c184c9c3c603da9804eaa`／`12f3bbd0e1bfc33d25c8c55e578dd181a7a5943314e90c061744f389620167fc`／`9da8d867e7b2f470d47aaa971ed2951382f06b54b44df1f304887009b9c626d3`／`8cf0b88f3ca774852ebc664e696b7e532d8c9746bdf6055292912c50756b6e7a`。
+
+<a name="w5-126-r5-score-kernel-v1"></a>
+
+**承重有限重放。** 同一获准冻结085 packet，前两域及纸笔盆在程序中仅计数，单独按原价判号的只有上述1,701余帽。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][125]
+assert H == [0,0,1,1,3,7,7,39]
+n = len(H)
+full = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+word, mode, colex = rows[4]
+assert mode == 0 and word == [0,1,2,3,6,4,5,7] and colex == [[7,1],[9,1]]
+pos = {i:k for k,i in enumerate(word)}
+terms = [(*((j,i) if pos[i]<pos[j] else (i,j)),c) for p,c in colex for i,j in [pairs[p]]]
+assert terms == [(5,4,1),(4,6,1)]
+cap = [9-sum(i in ij for ij in pairs) for i in range(n)]
+assert cap == [8,6,6,3,4,6,5,6]
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+        return
+    lo = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+    for x in range(lo,cap[j]+1):
+        yield from hats(a+(x,))
+ready = [[(i,m|1<<i,int(i==5 and not(m>>4&1)),int(i==4 and not(m>>6&1)))
+          for i in range(n) if not(m>>i&1) and m&H[i]==H[i]] for m in range(1<<n)]
+def exact(h):
+    C, P, Q = ([0]*(1<<n) for _ in range(3))
+    C[0] = 1
+    Z = N54 = N46 = 0
+    for e in range(max(h)+1):
+        due = sum(1<<i for i in range(n) if h[i]==e)
+        nc,np,nq = ([0]*(1<<n) for _ in range(3))
+        for m in range(full):
+            if not C[m]:
+                continue
+            for i,u,a,b in ready[m]:
+                if e<=h[i]:
+                    C[u] += C[m]
+                    P[u] += P[m] + a*C[m]
+                    Q[u] += Q[m] + b*C[m]
+            if m&due==due:
+                nc[m],np[m],nq[m] = C[m],P[m],Q[m]
+        Z += C[full]
+        N54 += P[full]
+        N46 += Q[full]
+        C,P,Q = nc,np,nq
+    return Z,N54,N46,3*(N54+N46)-2*Z
+wide = native = analytic = 0
+sums = [0]*4
+groups = {"early": [], "late": []}
+for h in hats():
+    wide += 1
+    support = sum(1<<i for i in range(n) if h[i]==0)
+    if h[0]!=0 or (h[3]>0 and support<39):
+        continue
+    native += 1
+    if h[6]>=h[5]:
+        analytic += 1
+        continue
+    res = exact(h)
+    z,a,b,j = res
+    assert j>0
+    sums = [x+y for x,y in zip(sums,res)]
+    groups["early" if h[3]==0 else "late"].append(j)
+out = {k:(len(v),min(v)) for k,v in groups.items()}
+assert (wide,native,analytic)==(26595,5103,3402)
+assert out == {"early": (1386,518), "late": (315,619)}
+assert sums == [13555474,6165293,7741546,14609569]
+print((wide,native,analytic),out,sums)
+for h in ((0,0,0,0,0,1,0,1),(0,0,0,1,0,1,0,1),(0,0,0,1,1,0,1,1),(0,)*n):
+    print(h, exact(h))
+PY
+```
