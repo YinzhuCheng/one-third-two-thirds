@@ -9371,3 +9371,79 @@ J/3=6-r+k(4-r)+3M-m\ge0.
 <a name="w5-49-r3-math-review-v1"></a>
 
 **独立数学审。** 作者与独审都以物理新增边 b<T 重新核零孔矩与真实首23等码；真首39且实际 T 晚时 b 已实早，故完全保留三个真实细缝的支付母。馆员另复算四份真实原矩及冻085完整别名；整原价 J≥51 不含承重有限核。r4 的另一原评分不在本页证毕范围。
+
+<a name="w5-49-r4-finite-v1"></a>
+
+## W5 cid49/r4：原两项、真顺窗纸笔与逆窗有限核
+
+冻结085 \(\mathtt{v\_first}\) p0/m0 flat289/ord290，物理 \(H=(0,0,1,1,5,7,23)\)，名 \(a,b,u,v,R,S,T=0,\ldots,6\)；唯一参考 \(\mathtt{0213465}\)、colex \(\mathtt{[[1,1],[9,1]]}\)。原价 \(J=\delta_{12}+\delta_{56}=3N_{bu}+3N_{ST}-2Z\)，并非 r3 三项原价。固定任何完整实际具名外序 \(E\)（可空），原真下理想使该外序与头真实线性序之间的交织恰由头名真实外孔给出，以其首真实外后继前的点数 \(h_i\) 截止；无则取真尾长。头度和 D9 给帽 \((8,5,7,4,6,6,7)\)，所有真头边 \(i<j\) 给 \(h_i\le h_j\)。
+
+**必要真首门。** 原规范固定物理前四，完整 \(K_v\) 实际拓扑命名的前驱位码字典最小；评分字 \(\mathtt{0213}\) 不更改此扫描。真首外若漏 \(a\)，则只可能等 \(b\)、亦漏 \(v\)，留完整 \(K_v\) 以码至多2抢第五真D5，故 \(h_0=0\)。若 \(h_3>0\)，首外留完整 \(K_v\)，其真实前驱是 \(h_i=0\) 的整个支持；位码小于23便不等 \(T\)，保实际前六后可放并严格抢真实末码23。故取 \(h_0=0\) 且 \(h_3=0\) 或 \(\sum_{h_i=0}2^i\ge23\)，**保留同码23**。这是必要包络，不声称所有帽真可达。裸度盒22,818，真首必要域2,782；后者拆为以下互斥两支。
+
+**顺窗 \(h_5\le h_6\) 纸笔（2,194个必要帽）。** 同一个真正完整 \(E\) 下删 \(b\)，固定余下所有实际实名次序。\(b\) 极小，无入边；可用切是到其自身外截止或真实 \(S,T\) 中先者前的一个初段。若止于 \(u\) 前，则全中 \(b<u\)。否则，底中实际 \(a<u\)；\(S,T\) 皆等 \(u\)，故底的首切、及 \(a\) 后 \(u\) 前各给一个不同、真正合法的早 \(b\) 切。\(u\) 后坏切最多 \(1+2+h_b\le8\)：在 \(u\) 后的首切，再有至多 \(v,R\) 两个可在 \(S,T\) 前裂切的头名及最多 \(h_b\le5\) 个实际外名。因此每个底及其真实权上 \(N_{bu}\ge Z/5\)，无需强加 \(h_b\le1\)。
+
+任取同 \(E\) 中 \(T<S\) 的真词，交换真实实名 \(S,T\) 的两个原位，其他名不动。\(D(S)=\{a,b,u\}\subset D(T)=\{a,b,u,R\}\)，两屋皆真头内极大，所以提前 \(S\) 不破父约束，推迟 \(T\) 仍在 \(R\) 后；其新外孔是 \(S\) 的旧孔，不越 \(h_S\le h_T\)。同孔也按真正实名次序交换，逆像唯一。这是向 \(S<T\) 注入而非重设偏序，故 \(N_{ST}\ge Z/2\)；合原价 \(J\ge Z/10>0\)。
+
+**逆窗 \(h_5>h_6\) 承重有限（588个必要帽）。** 真头63线性序。对每个裸真头序 \(w\)，给其实际外孔非递减赋值；令 \(D_0(g)=1\)，\(D_j(g)=\sum_{t=0}^{\min(g,h_{w_j})}D_{j-1}(t)\)。固定 \(w\) 的原扩张数为 \(D_7(\max h)\)，同孔固实名只算一次。以下逐 \(w\) 按自己的原先后乘 \(3([b<u]+[S<T])-2\) 并合计，不调用 r3 的证明或原分。独立两种裸头递推一致：504早、84晚，原价最低各27/30，合 \((\sum Z,\sum J)=(907048,853858)\)，没有非正。所有顺窗无此有限负担；只接 F。
+
+**真坐标。** 真 \(H+(95,223,479,991,2015,4063,8191\times5)\) 固定实名外序 \(7,\ldots,17\)，真宽五度九，完整 \(K_v=H\)，真帽 \((0,0,0,0,0,6,0)\)，原 \((Z,N_{bu},N_{ST};J)=(177,87,40;27)\)。把首外95换真87，同真宽五度九、\(K_v=H+87\)、真帽 \((0,0,0,1,0,6,0)\)，原 \((216,107,47;30)\)。早锐例已有合法词 \((0,1,2,3,4,6,7,8,9,10,11,12,5,13,\ldots,17)\)，若在逆窗硬换，把 \(T=6\) 移至 \(S=5\) 的旧位会违反实际首外7等待 \(T\)。真同码外序 \(H+(23,255\times5)\) 则宽五度六，完整 \(K_v=H+23\) 保末23同码，原 \((202,104,121;271)\)。
+
+<a name="w5-49-r4-source-review-v1"></a>
+
+**独立原项审。** 冻结规范键 `["v_first",[0,[0,2,1,3],[0,1,0,1,3,23,7],0]]`，唯一原别名 `[0,49,4,[0,0,1,1,5,7,23],[0,2,1,3,4,6,5],0,[[1,1],[9,1]]]`。整相 compact JSON+LF typed/raw6/full7/source-object 四摘要 `7c63650c4b414b5668e8bcd8fd2a82797d15072052b40f3367c653350299a533`、`cae353084380feef9be95b90e63b9cc5730d546134e3834e1cdcd475cbf7a425`、`41cb629f13231747205a1b3c752096ce49cf941cb04086b5260b4d75306fa0ca`、`ebb0ee6c745618cb2bf1d23fa1170c38d1f7f93225008a8bdcd1a6447d767737`。[原项独审固定切点](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/92c6a81503fd3f5c0ff4e052105cefacfe8a4f2d/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)为独立 W5 U，[最新前版](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/365b8b514674c4c4098556acea27b2ee3c23c3e1/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)只新增另一评分的 r3，逐完整钥仍无本 W5 原接收。[宽四原 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/92c6a81503fd3f5c0ff4e052105cefacfe8a4f2d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5479-L5485>)不动。相同实际头的旧宽五双根门要求原 b 在 u 前（本字0213不合）；历史同价数学不算旧收据。
+
+<a name="w5-49-r4-math-review-v1"></a>
+
+**独立数学审。** 相同完整真底的删 b 切位及原 S/T 注入已独核，2,194 顺窗不靠判号；独立裸头/真实理想与馆员精确前缀实复 588 逆窗，早晚批分、原价最小、真坐标都吻合。模型和计分固定为本原键而非 r3；有限核仍承重。
+ 
+<a name="w5-49-r4-identity-v1"></a>
+
+**身份重放。** 运行 `python3 - "$FROZEN_085_PACKET" 0 0 49 4` 配[固定选择器的同一公开 heredoc](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)，从冻源全相以规范键精确比对上述唯一全别名。
+
+<a name="w5-49-r4-kernel-v1"></a>
+
+**有限核独立重放。** 以 Node.js 运行此完整代码，无需外包或另一评分。纸笔侧只计选入，不验其号；只对 588 组逆窗核原价。
+
+```js
+const H=[0,0,1,1,5,7,23], cap=[8,5,7,4,6,6,7], n=H.length;
+const ck=b=>{if(!b)throw Error("W5 49/r4 finite-check failure");};
+const w=[];
+function heads(s,p){
+  if(p.length===n){
+    const k=p.indexOf(1)<p.indexOf(2), l=p.indexOf(5)<p.indexOf(6);
+    w.push([p,3*(Number(k)+Number(l))-2]); return;
+  }
+  for(let i=0;i<n;i++)if(!(s>>i&1)&&!(H[i]&~s))heads(s|(1<<i),p.concat(i));
+}
+heads(0,[]); ck(w.length===63);
+const h=cap.map(()=>0), by=[0,1].map(()=>({profiles:0,Z:0,J:0,min:Infinity,nonpositive:0,at:[]}));
+let wide=0, gate=0, paper=0;
+function visit(k){
+  if(k<n){for(let j=0;j<=cap[k];j++){h[k]=j;visit(k+1);}return;}
+  for(let j=0;j<n;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&h[i]>h[j])return;
+  wide++;
+  if(h[0] || (h[3]&&h.reduce((s,v,i)=>s+(v===0?1<<i:0),0)<23))return;
+  gate++;
+  if(h[5]<=h[6]){paper++;return;}
+  const R=by[Number(h[3]>0)], g=Math.max(...h);
+  let Z=0,J=0;
+  for(const [p,price] of w){
+    let d=Array(g+1).fill(1);
+    for(const i of p){
+      const a=[]; let s=0;
+      for(let j=0;j<=g;j++){if(j<=h[i])s+=d[j];a.push(s);}
+      d=a;
+    }
+    Z+=d[g]; J+=price*d[g];
+  }
+  ck(Number.isSafeInteger(Z)&&Number.isSafeInteger(J));
+  R.profiles++; R.Z+=Z; R.J+=J; R.nonpositive+=Number(J<=0);
+  if(J<R.min){R.min=J;R.at=[];}
+  if(J===R.min)R.at.push(h.slice());
+}
+visit(0);
+ck(wide===22818 && gate===2782 && paper===2194);
+ck(JSON.stringify(by.map(x=>[x.profiles,x.min,x.Z,x.J,x.nonpositive])) ===
+   JSON.stringify([[504,27,855045,816051,0],[84,30,52003,37807,0]]));
+console.log(JSON.stringify({wide,gate,paper,finite:by}));
+```
