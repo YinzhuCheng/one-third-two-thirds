@@ -1,6 +1,6 @@
 # D9: width 2–10 proof grades and chronological audit log
 
-**现役入口 / Live ledgers：** [宽四正式验收活账](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md) · [宽五正式验收活账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)。总数取各活账最后一条验收；查整项、别名与仍承重的证据，用[现役逐键索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)；查定理和真结构，用 [D9 机制证明地图](README.md)。此页下方表格按日期留档，不是现役汇总。
+**读法 / Where to read：** 当前宽四等级取[正式验收活账](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md)账尾；[宽五旧正式总账](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)只作历史证据，现役已对齐范围见[D9 证明地图](README.md)。逐原键、完整别名和仍承重的证据查[现役索引](D9_ACTIVE_PROOF_EVIDENCE_INDEX.md)；整类数学结论读相应独立证明。下方表格及逐段数字按日期留档，不是现役汇总。
 
 D9 means maximum incomparability degree at most nine, and widths below refer to **exact** width. These are proof-route counts, not a probability measure on posets. There is no valid weighted average of the different normalized key spaces.
 
@@ -14,13 +14,13 @@ D9 means maximum incomparability degree at most nine, and widths below refer to 
 | 3 | Audited end-to-end paper proof within D9 | 100% / 0% / 0% for the exact-width class; 52 singleton roots are a local routing count |
 | 4 | Original D9 coverage; frozen 085 v-first formal finite-key ledger | [51,331/52,234 verified paper (98.27124%)](D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md); exact remaining key set 903, of which 301 have verified complete structured substitutes and 602 are not fully classified. Not an ambient coverage percentage. |
 | 5 | Original D9 coverage; [frozen 085 v-first formal catalog](D9_W5_085_FORMAL_DENOMINATOR_2026-12-13.md) | [128,740/129,695 verified paper (99.26366%)](D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md); 467 verified structured finite, 488 not fully classified. The complete original three-minima and three-leaf banks are now paper-closed. Not an ambient coverage percentage. |
-| 6 | 48,120/48,120 normalized retained keys via shared guards and outer bridge | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys |
-| 7 | Complete paper route for exact width seven via genuine outer bridge and full cut guards | 24,313 / 0 / 0; 100% paper on the normalized directory |
+| 6 | [48,120/48,120 normalized retained keys via shared guards and outer bridge](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L709-L727) | 48,120/48,120 verified paper (100%) on the disjoint paper basis; zero structure-only and zero original-only keys. The frozen mother and the last disjoint batches are coverage receipts, not a finite sign premise. |
+| 7 | [Complete paper route for exact width seven via the actual outer bridge and full cut guards](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W7_LAST_CROSSED_CUTS_AND_FULL_PAPER_ROUTE_2026-12-10.md#L47-L58) | 24,313 / 0 / 0; 100% paper on the normalized directory. The directory tally is separate and is not needed for the theorem. |
 | 8 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 9 | Analytic D9 route | 100% / 0% / 0%, entire class |
 | 10 | Analytic D9 route | 100% / 0% / 0%, entire class |
 
-The former cross-width snapshot counted width 6 as structured finite. It is now paper-closed on its audited basis. The active unfinished formal paper-grade audits here are widths 4 and 5. Averaging width levels would not measure either audit or the prevalence of balanced pairs.
+The former cross-width snapshot counted width 6 as structured finite. Its audited basis is now paper-closed. The width 4 and 5 rows above are historical snapshots, not current grade ledgers; use the links at the top for the current evidence scope. Averaging width levels would not measure either audit or the prevalence of balanced pairs.
 
 ### Width-four formal denominator, version 1
 
@@ -62,7 +62,7 @@ The [reproducible 085 v-first denominator](./D9_W4_085_FORMAL_OBLIGATION_LEDGER_
 
 ### Historical reconciliation and prior snapshots
 
-Numbers below are contemporaneous snapshots. Use the current table above for present coverage.
+Numbers below are contemporaneous snapshots. For current evidence scope, follow the live-ledger and proof links at the top of this page.
 
 **W6 one real center with four or five mixed windows, +188.** The closest-three-gap paper guard extends to one genuine \(00\) and either five mixed windows or a single pure wing and four mixed windows. At fixed real weights and fixed named path, \(H/Z\le1308/161\) or \(108594/11753\), respectively. With only one pure wing, the remaining mixed windows share the true near gap across the center, preserving the signed one-neighbor charge. This extension is disjoint from the two-pure-wing, three-mixed-window theorem. Source join on the retained book: 306 normalized q4444 hits, 91 already reported plus 21 previously proved but uncredited and six legacy-tagged records withheld for reconciliation. Conservative new credit is 188 (10 and 178). IDs:
 
