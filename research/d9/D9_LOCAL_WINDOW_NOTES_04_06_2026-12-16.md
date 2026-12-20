@@ -5837,3 +5837,94 @@ B=\min(h_v,t)-r+1,\quad C=\max(0,h_v-t+1),\quad K=r-m+1\ge1 .
 每个实际晚 \(T\) 孔组非负，且各固定真实底只收一次；与零孔账户合并，对同一完整 \(E\) 得 \(J_E\ge12+18h_v\)，早窗含空外词下界 12、晚窗下界 30。不再用 r2 原来 2,142＋336 个必要帽判号。
 
 **真宽四控制。** 补绝对掩码 \((95,223,479,991,2015,4063,8191^{\times4})\) 或首点改 87，均真 W4 度九；同各自升实名外词，\((Z,N_{vR},N_{Tv},N_{ST})=(135,75,30,34)/(165,75,60,40)\) 给原价 \(12/30\)。两者各有固定删 \(v\) 底 \((a,b,u,R,T,S,E)\) 的一个负组，净 \(-3\)，不反整词正性。若首改 23、余真尾照旧，三个同孔骨架词数为 58、58、49，三个完整纤维的净 \(f\) 分别 \(+1,+1,-2\)；不能把完整词数当等权。\(R,S\) 虽有同码，\(T\) 只等 \(R\)，不能调换实名。四个共同末点的 \(4!\) 也不乘进单个 \(E\)。逐真 \(E\) 的严格正是本次纸笔证明的充分条件，不称为原目录逻辑必要条件。
+
+### W5 ord167 / v_first cid24/r11: the exact original price by same-word payment
+
+**Scope.** Physical head \((a,b,u,v,W,S,R)=(0,\ldots,6)\) with complete strict-predecessor masks \((0,0,1,1,3,5,7)\), reference \(\mathtt{0123465}\), phase/mode 0/1. Thus \(W\) waits for \(a,b\), \(S\) for \(a,u\), \(R\) for \(a,b,u\); the three roofs are mutually incomparable. Use the full true terminal condition \(K_v=P\setminus U(v)=H\), where \(U(v)\) is the strict successor set. All outer names really wait for \(v\). The head is a true ideal.
+
+**Claim.** For each fixed complete labelled exterior word \(E\) (including the empty one), the frozen original score
+\[
+J_E=4\delta_E(vu)+2\delta_E(Wv)+2\delta_E(RW)+\delta_E(SR),
+\qquad\delta_E(XY)=3N_E(X<Y)-Z_E
+\]
+is at least \(81\). This proof reads D9 but not width or any strict probability guard. This is the independently audited mathematical proof; the grade receipt is kept separately in the evidence index.
+
+#### 1. True holes and the \(u\) cut
+
+Number the actual gaps of \(E\) from \(0\) at the beginning. For each head \(x\), \(h_x\) is the actual gap just before the first exterior successor of \(x\), or the final gap if none. The head ideal ensures that restoring a bare labelled extension by weakly increasing gap labels \(\le h_x\) counts exactly the original words over \(E\), with all legal same-gap name orders. Here \(h_a=h_v=0\), and D9 gives \(w=h_W\le5,\ s=h_S\le5,\ r=h_R\le6\) from the three actual internal incomparable degrees \(4,4,3\). True head relations give \(h_b\le\min(w,r)\).
+
+If \(u\) is physically late, \(v<u\) really holds and its word contribution is at least \(8-2-2-1=3\). Hence we can restrict the same \(E\) to \(u\) in gap 0; this only drops those positive words and does not alter \(E\) or the other hats. Below \(u\) is always early.
+
+For positive-hole terminal windows of lengths \(x,y,z\), define
+\[
+ F(x,y)=\sum_{j=1}^y\min(x,j),\quad
+ A(x,y,z)=\sum_{j=1}^{\min(y,z)}\min(x,j)(z-j+1),
+\]
+the counts for a fixed real name order of two or three names. Define
+\[
+ K(w,s,r)=-A(w,r,s)+2A(s,r,w)+A(r,w,s)+A(r,s,w).
+\]
+Same-gap weak inequalities count distinct allowed name orders separately.
+
+#### 2. Early \(b\) bank
+
+When \(b\) is early, \(a,b,u,v\) are all in gap 0. Fix the actual late roof names, their weak gap labels, and their order even within a shared gap. The table gives their fixed-group count/moments and score. It is a tiny head-only count: for each row enumerate all permutations of the other heads that respect their predecessor masks, append the displayed late names in order, and count events in that full head word. Equivalently, recursively append any unused early head whose predecessor bits are all already placed, then append the fixed suffix.
+
+| Late names | \(Z\) | \(N_{vu}\) | \(N_{Wv}\) | \(N_{RW}\) | \(N_{SR}\) | \(J\) |
+|---|---:|---:|---:|---:|---:|---:|
+| none |136|36|55|57|74|102|
+| W |33|9|0|33|19|66|
+| S |37|13|15|14|0|-3|
+| R |42|14|16|0|42|12|
+| WS, SW (each) |11|4|0|11|0|15|
+| WR |15|5|0|0|15|-30|
+| RW |15|5|0|15|15|60|
+| SR |18|9|7|0|18|42|
+| RS |18|9|7|0|0|-12|
+| WSR, SWR (each) |8|4|0|0|8|0|
+| WRS |8|4|0|0|0|-24|
+| SRW |8|4|0|8|8|48|
+| RWS, RSW (each) |8|4|0|8|0|24|
+
+So, with \(C_{WR}=66w+12r-30F(w,r)+60F(r,w)\), \(C_{SR}=42F(s,r)-12F(r,s)\),
+\[
+ J_{\rm early}=102-3s+C_{WR}+C_{SR}
+      +15(ws+\min(w,s))+24K(w,s,r).
+\]
+For \(r\le s\), \(C_{SR}=r[27(r+1)-12(s+1)]\), so it is at least \(-18\) and nonnegative for \(r\ge2\); for \(r>s\), \(F(s,r)\ge F(r,s)\). If \(w\ge1\) and \(w\le r\), \(C_{WR}=w(81-30r+45w)+12r\ge w(45w-99)+72\ge18\), using \(r\le6\); if \(w>r\) it is at least \(66w\).
+
+The only negative triple order is \(WRS\). If \(w\ge r\), swap the real \(W,R\) slots to obtain \(RWS\); if \(w\ge s\), swap \(W,S\) to obtain \(SRW\). Each chosen map has a unique inverse and stays in its two real windows. If \(w=0\) there is no triple. Otherwise for \(0<w<\min(r,s)\), separating the sum at \(j=w\) gives
+\[
+ K=3\binom{w+2}{3}-w\sum_{j=w+1}^{\min(r,s)}(s-j+1).
+\]
+For \(s\le5\) this is nonnegative if \(w\ge2\) or \(s\le3\). If negative, \(w=1,\ s=4\) or \(5,\ r\ge2\). When \(r\le3\), \(24K\ge-96,\ C_{WR}\ge72,\ C_{SR}\ge0,\ 15(ws+\min(w,s))\ge75\), so the early bank is \(\ge138\). When \(r\ge4\), \(24K\ge-168,\ C_{SR}\ge252\) (use the displayed formula if \(r\le s\), otherwise \(30F(r,s)\ge300\)); the bank is \(\ge264\). In other cases \(w\ge1\) gives \(J_{\rm early}\ge87\). For \(w=0\), \(J_{\rm early}=102-3s+12r+C_{SR}\): it is \(\ge87\) for \(r=0\), \(\ge111\) for \(r\ge2\), and for \(r=1\) it is exactly \(156-15s\) when \(s\ge1\); if \(s=0\), then \(C_{SR}=0\) and the actual score is \(114\). Thus in every case the early bank alone is at least \(81\).
+
+#### 3. Late \(b\): exact same-word financing
+
+Fix a positive true gap \(k\) for \(b\), \(1\le k\le h_b\). Both \(W,R\) are after the actual name \(b\), including in its own gap. Put
+\[
+ x=w-k+1,\quad y=r-k+1,\quad z=(s-k+1)_+,\quad p=\min(k,s).
+\]
+The three disjoint locations of \(S\) give:
+- **Early \(S\):** there are three early \(a,u,v,S\) words (insert \(v\) after \(a\) on the chain \(a<u<S\)); \(N_{vu}=1\). For \(R<W\) or \(W<R\) the scores are \(12,-6\).
+- **Late \(S\) before the actual \(b\):** there are \(p\) choices (the true order \(S<b\) is legal in gap \(k\) if available). Each has two early \(a,u,v\) words with \(N_{vu}=1\); the \(R<W\) and \(W<R\) scores are \(12,0\).
+- **\(S\) after the actual \(b\):** all three roofs start just after this same name. There are the same two early \(a,u,v\) words. In late roof orders \(WSR,WRS,SWR,SRW,RWS,RSW\), the scores are \(0,-6,0,12,6,6\).
+
+Hence exactly, on this one fixed \(E\),
+\[
+ J_k=12(1+p)F(y,x)-6F(x,y)+6K(x,z,y).
+\]
+Different \(k\)'s have disjoint names/words. If \(x\ge y\) there is no debt by the \(W/R\) swap and \(F(y,x)\ge F(x,y)\). If \(x<y\), the two \(F\) terms equal \(3x[(3+2p)(x+1)-2(y+1)]\).
+
+**If \(s\ge1\):** \(p\ge1\) and \(y\le6\), so the \(F\) contribution is nonnegative for \(x\ge2\). Also \(z\le5\) makes \(K(x,z,y)\ge0\) for \(x\ge2\), by the preceding triple proof. Only the unique gap \(k=w\), where \(x=1\), can owe anything. Its \(F\) debt is at most \(12\) and its \(K\) debt is at most \(42\) (the largest tail sum is \(4+3+2+1=10\), hence \(K\ge3-10=-7\)). If \(r\le1\), no debt since \(y\le1\). Otherwise when early \(K\ge0\) and \(w\ge1\), the independent early bank is \(\ge102-15+18+30=135\) (here \(C_{SR}\ge0\), and \(15(ws+\min(w,s))\ge30\)). It pays up to \(54\), leaving at least \(81\). When early \(K<0\) the stronger \(138,264\) bounds above also suffice.
+
+**If \(s=0\):** \(K=0\) and \(p=0\). For \(x<y\), writing \(d=r-w\le6-w\) gives \(J_k=3x(x+1-2d)\). The possible \(x\)'s are distinct integers in \(1,\ldots,w\). At \(d=6-w\) bound the sum of negative parts: the debt for \(w=1,2,3,4,5\) is at most \(24,48,48,12,0\), respectively. For \(w\le3\) the sum at the maximum \(d\) is \(4w(w+1)(w-4)\); for \(w=4\) only \(x=1,2\) are negative; for \(w=5\) none. The early bank is \(102+C_{WR}\), at least \(120\) for \(w=1\) and \(156\) for \(w\ge2\), and \(w=0\) has no late \(b\). This also leaves at least \(81\).
+
+The banks and debts partition the original words over the same labelled \(E\); no donor is reused or exchanged across exterior orders. This proves the claim without a finite hat-sign kernel.
+
+#### 4. True controls
+
+Both rows specify the exterior chain by absolute predecessor masks and then five common maximal points. All exterior names wait for the actual \(v\), so \(K_v=H\). The given closure has degree 9 and width 5 after the five maxima. For fixed true exterior order the top names have no effect on the raw moments; the whole-law counts are multiplied by \(5!\).
+
+- **Sharp 81:** append \((31,223,479,991,2015,4095,8191^{\times5})\). Hats \((0,0,0,0,0,5,1)\); raw \((Z;N_{vu},N_{Wv},N_{RW},N_{SR})=(471;169,188,127,134)\).
+- **Genuine late-\(b\) debt:** append \((13,159,415,927,1951,4031,8191,16383^{\times5})\). Hats \((0,1,0,0,1,5,6)\); the early-\(b\) raw row \((1791;760,471,297,1026)\) has \(+687\), and the true first-late-\(b\) row \((131;62,0,19,89)\) has \(-54\); the full same-\(E\) price is \(633\). This is a real local debt, not a counterexample to the original price.
