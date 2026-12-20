@@ -2411,7 +2411,7 @@ Net SHA-256 `329142489d0c06dd061d4fd3e08124060a7b8324c0c653c79cce1310d6b94cbd`�
 
 - **OI-W5-B：真双点档与后续档比较（充分性，不计原键）。** [真实集合支配与两档预码比较](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5b3fe7a8b6f80c5bf1fa567219752e7d222e5441/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L9206-L9230>)：完整最小档和真实余依赖都保留，需验证同前缀；逐余名预码支配可剪，互不支配仍需真余扫描。三组 2A/B/C 原为宽4，五共同顶改造才是宽5；无最小状态或线性时间结论。
 
-- **OJ-W5-A：五极小元、至多两个尾极小元（纸笔，不计原键）。** [真尾词权、FKG 体积比较与符号端点](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/a9b0f8217b4efa0182b43dd68b0539d8aa06fae7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L9630-L9670>)给同一固定对 [9/20,11/20]；保每尾点等至少三头、每头极小点不比度≤9，不限尾宽或尾点度。真尾宽3例说明超出原宽2，非全 D9。无穷链短前缀论只属较广的头度限制，不外推全局 D9。
+- **OJ-W5-A：五极小元、至多两个尾极小元（纸笔，不计原键）。** [真尾词权、FKG 体积比较与符号端点](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/a9b0f8217b4efa0182b43dd68b0539d8aa06fae7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L9630-L9670>)给同一固定对 [9/20,11/20]；保每尾点等至少三头、每头极小点不比度≤9，不限尾宽或尾点度。真尾宽3例说明超出原宽2，非全 D9。无穷链短前缀论只属较广的头度限制，不外推全局 D9。 另见[同假设纸笔加强 L9673–9685](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/98dbb7bb5a48aee1dd2058f11ba118bdfbdc7be8/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L9673-L9685>)：同一固定对可收紧到 [113/250,137/250]，不宣称锐性。
 
 - **OJ-W5-B：同真余序首差与整批就绪码（机制，不计原键）。** [诱导差集极小元、同名首差与真反控](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/a9b0f8217b4efa0182b43dd68b0539d8aa06fae7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L9672-L9681>)：同余词和各自最优分开；可先比完整当前就绪码排序，保重数；等签名不合实名，不声称性能界。
 
