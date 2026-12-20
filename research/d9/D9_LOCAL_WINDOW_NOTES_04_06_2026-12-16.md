@@ -6209,3 +6209,108 @@ B_*=(g_5+2)(3-D)+5t+s+5+2Q.
 表述勘正：s=max(g1,g2)≤max(h1',h2')≤min(h4',h5')，不能写 s≤min(h1',h2')；3是否在后按实名次序。特征“每个 k 的正分”只指真实非空孔组。一般语句须写所有真外E，不把校准帽当全局严格规范概率入口。反向 h8>h9、h3=1及其它边界未由本条验收。
 
 这仅使顺窗原 518（10＋508） 前缀的旧承重全部由纸笔覆盖；新替代量是 508，不是历史运行次数。**807/r3 整键仍 F**，本条不改任何宽度统计或覆盖。
+
+### NY-W4-02：宽四 cid807/r3 的反向晚窗（15 个有限短式）
+
+感谢氖猫猫提出反向晚窗的分层方案；下文是独审重新推导和独立短表复算，保留 [同一宽四原 F 收据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d16a14f10a79405fcc9ff9534bcabefc1a1504fe/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5151-L5159)。
+
+#### Scope and proof status
+
+Use the true physical ideal \(H=(0,0,1,1,7,7,23,39,87,87)\), with names \(0,\ldots,9\). In particular \(0<2,3\), the low names \(0,1,2\) precede \(4,5\), and the upper arms are \(4<6<\{8,9\}\) and \(5<7\). The two roofs have the same true predecessors and no head successors; they retain their own names and true exterior cutoffs. Fix one complete labelled real exterior order \(E\). Write \(g_i\) for actual exterior gap and \(h_i\) for the last allowed gap (just before the first real exterior successor, or the final gap if none). Real names in the same gap have separate orders.
+
+This result concerns only \(h_0=h_3=0,\ 3\le m=h_9<n=h_8\le5\), and the original price
+\[
+J=\delta_{43}+Q,\qquad Q=2\delta_{87}+\delta_{79},\qquad \delta_{ij}=3N_{ij}-Z.
+\]
+True head edges give monotone caps. D9 gives \(h_7\le4\). No comparison with the ordered or smaller reverse windows is used.
+
+This is an analytic reduction to **15 load-bearing short integer checks**: three pairs \((m,n)\), each with five actual \(7\)-gap layers. It is not a wholly table-free proof, nor a count of historical verifier calls. The necessary input box has 1,659 cap vectors and 6,660 pairs (cap vector, allowed actual \(7\)-gap). Indeed, for a fixed \((m,n)\), sum
+\[
+\sum_{k=0}^4\sum_{f=0}^k\sum_{d=0}^m\sum_{r=0}^d(1+\min(f,r))^2
+\]
+with \((k,f,d,r)=(h_7,h_5,h_6,h_4)\); for the second count weight by \(k+1\). This yields 441/1,758 for each \(m=3\) and 777/3,144 for \(m=4\). Hats need not all be realizable as a named canonical geometry.
+
+#### Short-window counts on the same labelled exterior order
+
+Fix the actual gap \(k=g_7\). Let \(M=\max(g_1,g_2)\) and \(f=g_5\). The upper left arm begins after the last low name and the right arm's actual names satisfy \(M\le f\le k\). List fine slots from that point forward: for each real raw gap \(j=M,\ldots,n\), list its entering slot, the slot after \(5\) if \(f=j\), and the slot after \(7\) if \(k=j\), in this order. Moving to the next raw gap crosses the corresponding name of \(E\). Each slot retains whether it is before or after the actual right-arm names. No actual choice of the exterior word is changed.
+
+For each prospective fine slot \(s\) of \(6\), restore \(8,9\) in slots \(i,j\ge s\) with \(\operatorname{gap}(i)\le n\), \(\operatorname{gap}(j)\le m\). In a shared fine slot, count both \(89\) and \(98\). Write \(R\) for the resulting number of roof restorations and \(Q_s\) for their raw roof sum. The roof contribution per restoration is \(+3,+6,-3,0\) for both roofs before \(7\), only \(8\) before, only \(9\) before, or neither before, respectively. Equivalently, with \(x_i,y_i\) the true slots for roof \(i\) before/after \(7\) after fixing \(6\),
+\[
+R=(x_9+y_9)(x_8+y_8+1),\qquad
+Q_s=3x_9(x_8+1+2y_9-y_8).
+\]
+For the \(+6\) order, \(x_8y_9=x_9y_9\): if \(y_9>0\), both roofs can use exactly the same slots before the fixed \(7\); if \(y_9=0\), both products vanish. If \(7<6\), this correctly gives \(Q_s=0\). These counts factor from the allowed positions of \(4\), since \(4<6<8,9\) and the two sides of the actual \(6\) position are disjoint.
+
+##### Low names late: bound only the deficit
+
+If \(M\ge1\), all six upper names are actually late, hence the \(43\) contribution is \(-1\) per full word. The number of lower restorations for fixed \(M\) is at most \(2M+5\): the cases \((g_1,g_2)=(0,M),(M,0),(i,M),(M,i),(M,M)\), with \(1\le i<M\), contribute at most \(3,2,M-1,M-1,2\). In the final case both actual orders \(12,21\) occur. The upper arm's available slots begin immediately after the last low name in that same actual gap, so this count factors regardless of which lower name is last.
+
+In any genuine such layer \(M\le h_4\le h_6\le m\). Slot \(s=0\) for \(6\) is mandatory in the sum and has exactly one possible preceding \(4\) slot; its term \(R-Q_s\) keeps its sign. For other \(s\), the possible number of preceding \(4\) slots is at most \(s+1\), and \(6\) may or may not be allowed there. Therefore the **unweighted** deficit for fixed \(M,f,k\) is bounded by
+\[
+D(M,f,k)=\left[(R-Q_s)\big|_{s=0}
+ +\sum_{s\ge1,\ \operatorname{gap}(s)\le m}(s+1)(R-Q_s)_+\right]_+ .
+\]
+This bounds only the negative part. When an artificial \(M\) or \(f\) is absent in the true word class, charging its nonnegative bound only lowers the final claimed bound.
+
+##### Low names early: reserve the fixed first contribution
+
+If \(M=0\), the three genuine orders of \(0,1,2\) are \(012,021,102\). For a fixed layout of all six upper names, let \(k_0\) be the number in actual gap 0, and let \(a\) count upper names both early and after \(4\). Restore \(3\) strictly after \(0\) and before the first exterior name, keeping all real fine positions. Total multiplicity is \(3k_0+8\), and the original raw score on these restorations is exactly
+\[
+(3k_0+8)(q-1)+9\mathbf1[g_4=0](a+1),
+\]
+where \(q\) is the per-word roof price. This accounts for \(4\) and \(3\) in either real order when their gap is shared.
+
+For a fixed \(s\) for \(6\), put \(b_0=\mathbf1[f=0]+\mathbf1[k=0]\), let \(c_0\) be the number of true early \(4\)-slots preceding \(6\), and let \(A_4\) sum, over those slots, the number of early \(5,7\) after that slot. Let \(R_a,Q_a\) be the same short roof sums as \(R,Q_s\), but each restoration is weighted by its number of early roof names. This gives a direct hand-computable definition (the two actual orders at a shared roof slot remain separate).
+
+- If \(6\) is early, all these \(s\)-slots necessarily participate. Summing the original per-layout identity above gives
+\[
+T_0=(3b_0+14)c_0(Q_s-R)+3c_0(Q_a-R_a)
+ +9(A_4+2c_0)R+9c_0R_a .
+\]
+- If \(6\) is late, neither roof is early. The \(s\)-slot may be absent; if included, its score is
+\[
+B+c_+ V,\quad
+ B=(3b_0+11)c_0(Q_s-R)+9(A_4+c_0)R,\quad V=(3b_0+8)(Q_s-R),
+\]
+where \(c_+\) is the allowable count of positive \(4\)-slots up to the true \(6\) position. With \(C_+\) counting all positive slots up to that position, \(0\le c_+\le C_+\). The true score including possible absence is thus \(\ge\min(0,B+C_+\min(0,V))\).
+
+Write \(L_0(k,f)\) for the sum of these early exact and late lower terms over all \(s\) in raw gaps \(\le m\). The \(M=0,f=0\) block is always available. Other \(f\)'s may be missing, so retain only their negative lower parts. Combining with the independently disjoint \(M>0\) layers gives the complete same-\(E\), same-\(k\) bound
+\[
+J\mid g_7=k\ \ge\ L_0(k,0)+\sum_{f=1}^{k}\min(0,L_0(k,f))
+ -\sum_{M=1}^k(2M+5)\sum_{f=M}^kD(M,f,k). \tag{*}
+\]
+All summations in this inequality concern the same true exterior order. When an interior \(5\)-slot moves within the common roof window, its actual label remains before \(7\); the ordered fine-slot sequence relative to the retained breakpoints is unchanged for these lower expressions. The check below does not require relying on this shortcut: each short slot line can be evaluated directly.
+
+#### The 15 remaining checks
+
+In the table, the \(D\) column is grouped by increasing \(M\), with entries in increasing \(f\) inside each group. The arithmetic follows directly from the numbered fine slots and raw two-roof sum; no original cap-box traversal is used.
+
+| \((m,n)\) | \(k\) | \(L_0(k,0)\) | other \(L_0(k,f)\) | \(D(M,f,k)\) | Lower bound (*) |
+|---|---:|---:|---|---|---:|
+| 4,5 |0|4557|—|—|4557|
+| 4,5 |1|2607|−510|242|403|
+| 4,5 |2|4164|438,438|158,158; 121|863|
+| 4,5 |3|5679|1332,1332,1332|58,58,58; 55,55; 48|2943|
+| 4,5 |4|7044|2064,2064,2064,2064|0,0,0,0; 0,0,0; 6,6; 10|6782|
+| 3,4 |0|4019|—|—|4019|
+| 3,4 |1|2711|232|121|1864|
+| 3,4 |2|3908|916,916|55,55; 48|2706|
+| 3,4 |3|5032|1510,1510,1510|0,0,0; 6,6; 10|4814|
+| 3,4 |4|4986|1612,1612,1612,1313|0,0,0,0; 0,0,0; 0,0; 0|4986|
+| 3,5 |0|3976|—|—|3976|
+| 3,5 |1|2275|−214|168|885|
+| 3,5 |2|3274|458,458|120,120; 80|874|
+| 3,5 |3|4270|1034,1034,1034|60,60,60; 50,50; 32|1758|
+| 3,5 |4|4405|1378,1378,1378,1158|0,0,0,0; 0,0,0; 4,0; 0|4361|
+
+For example, the tight \((4,5),k=1\) row has \(L_0(1,0)\) by slots \(2103,2094,0,-552,-510,-360,-168\); \(L_0(1,1)\) by slots \(1335,0,-225,-624,-510,-336,-150\); and \(D(1,1,1)=12+2(20)+3(24)+4(15)+5(8)+6(3)=242\). Its bound is \(2607-510-7(242)=403\). Each of the 15 expressions is strictly positive; the table is the remaining short sign certificate.
+
+#### True countercontrol to separating \(\delta_{43}\)
+
+Append exterior masks \((9,1071,3247,7343,16127,1015)\) to \(H\). The first five exterior names form a true chain; the last waits for all head names except \(v=3\) and is incomparable to that chain. This model is true W4, maximum incomparable degree 9, with complete \(K_v=H\cup\{15\}\) and unchanged named canonical head (the last exterior name does not distinguish the two roofs). Fix the actual exterior order \((10,11,12,13,14,15)\). Its true profile is \((0,1,1,0,4,1,4,2,5,4)\), and its exact original moments are
+\[
+(Z,N_{43},N_{87},N_{79})=(37972,10203,6889,30098).
+\]
+Thus \(\delta_{43}=-7363\), \(Q=17712\), and \(J=10349>0\). The full model has \(Z=105354,\ \delta_{43}=-11205,\ J=66153\); not every exterior order in that full law lies in the displayed subwindow. This is a countercontrol to treating the two prices as independently positive, not to the original combined price or a strict-majority counterexample.
+
+**证书边界。** 15 项短式检查仍然承重；1,659／6,660 是必要输入规模，不是历史调用次数。此处不接顺窗、较小反向窗、h₃=1 或其他条件，也不另报纸笔升级。**W4 807/r3 整键留 F**，两宽数量不变。
