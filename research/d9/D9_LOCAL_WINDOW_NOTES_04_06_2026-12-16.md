@@ -9534,3 +9534,95 @@ ck(JSON.stringify(out.map(x=>[x.profiles,x.min,x.Z,x.J,x.bad]))===
 ck(same19.profiles===840&&same19.min===3450&&miss23.profiles===300&&miss23.min===2466);
 console.log(JSON.stringify({wide,first,out,same19,miss23}));
 ```
+
+<a name="w5-43-r2-44-r2-original-finite"></a>
+
+## W5 cid43/r2 与 cid44/r2：真末21／23的两项原价整数核
+
+两项均为冻结085 \(\mathtt{v\_first}\) p0/m0，唯一原参考 \(\mathtt{0123546}\)／colex \(\mathtt{[[1,1],[8,1]]}\)，原物理价 \(J=\delta_{21}+\delta_{45}=3N_{21}+3N_{45}-2Z\)。实际头是 \(H_{21}=(0,0,1,1,5,5,21)\)（43/r2, ord261）和 \(H_{23}=(0,0,1,1,5,5,23)\)（44/r2, ord264）。令物理名 \(a,b,u,v,R,S,T\) 按 \(0,\ldots,6\)；\(H_{23}\) 多一条真实 \(b<T\)。参考序重标下的37／39只用于冻结键，不是实际规范阈值。两键同一原评分方向但真偏序与整数输入域不同，不合两个承重核。
+
+**覆盖每一真实整外序。** 固定任一完整实际具名线性外序 \(E\)；头为真下理想，\(h_i\) 是 \(E\) 中头 \(i\) 的首真外继前的点数（无则取 \(|E|\)），这些实际外点皆与 \(i\) 不比。D9扣头内不比数给实体帽，\(h_a=0\) 后分别为 \((0,3,7,4,6,5,6)\)、\((0,4,7,4,6,5,7)\)，真头边且给 \(h_i\le h_j\)。如下不以宽四命中为假设。
+
+原阶段固定真实物理 \(a,b,u,v\)，后续是完整 \(K_v=P\setminus U(v)\) 内真实可用点的拓扑命名、前驱位码字典最小。若首真外点 \(F\) 漏 \(a\)，它至多只等 \(b\)，并漏 \(v\)；没有真外前驱，故在完整 \(K_v\) 固定前四后以位码至多2抢实际第五D5，矛盾，得 \(h_a=0\)（空 \(E\) 直接零帽）。若 \(h_v>0\)，真 \(F\) 漏 \(v\) 在完整 \(K_v\)，其真前驱支持恰是 \(h_i=0\) 的实体名，码 \(M=\sum_{h_i=0}2^i\)。若 \(M\) 小于实际末码21／23，\(F\) 不等末头6（否则位64已超过这两阈值）；所以保留实体前六后它真正就绪，严格抢末位，矛盾。保留 \(M=21\)／23 的真正同码。必要盒只加 \(h_a=0\) 及 \((h_v=0\text{ 或 }M\ge T_{\rm code})\)。
+
+对照旧宽四的两个命中条件只用于解释差分。若实际首外局部漏掩码58的四名 \(\{b,v,R,S\}\)，则最多能等 \(\{a,u,T\}\)；而 \(T\) 真等 \(R\)，故不能等 \(T\)，于是 \(M\le5\)，已被上述晚门排除。漏掩码106的 \(\{b,v,S,T\}\) 至多只等 \(\{a,u,R\}\)，即 \(M\le21\)。故在 \(H_{21}\) 真留下的旧门外子域恰是实体 \(M=21\) 的晚 \(v\) 同码域；不能剪，且确有真实宽五。\(H_{23}\) 的23阈值排除此盆，且这四名因 \(b<T\) 已不再是反链。早 \(h_v=0\) 时，非空 \(E\) 的首外等 \(v\)，不存在这两个漏全条件。
+
+**实际符号复验。** 两头分别有105／81个裸真拓序 \(w\)。固定 \(w\)，选择非降实际外孔，真同孔实名序由 \(w\) 保留；和完整 \(E\) 各扩张一一对应。按 \(D_0(g)=1,\ D_j(g)=\sum_{t=0}^{\min(g,h_{w_j})}D_{j-1}(t)\) 得到 \(D_7(\max h)\)，按 \(w\) 的真事件精确累原评分。一份代码可分别复验两个不同的有限核，不能把两个域或判号认作同一实例。
+
+| 真头 | 必要帽分组 | 帽数 | 原 \(J\) 最小 |
+|---|---|---:|---:|
+| \(H_{21}\) | 早 \(v\) | 1,512 | 216 |
+| \(H_{21}\) | 晚 \(v\)，码严格大于21 | 648 | 252 |
+| \(H_{21}\) | 晚 \(v\)，码等21 | 360 | 936 |
+| \(H_{23}\) | 早 \(v\) | 2,261 | 138 |
+| \(H_{23}\) | 晚 \(v\)，码至少23 | 780 | 161 |
+
+两域各无非正。总 \((Z,N_{21},N_{45},J)\) 分别是 \((3930581,2565236,2487265,7296341)\) 与 \((5884975,3619453,3304746,9002647)\)；\(H_{21}\) 新同码盆的合计 \((539100,399480,440120,1440600)\)，\(H_{23}\) 同码23盆140、最小460。不把宽四旧壳或另一原价当宽五符号证。
+
+**独立真实定标。** 实际固定 \(E\) 均为所列的自然尾实名线性序。\(H_{21}+(127\times5)\)、\(H_{21}+(119,255\times5)\)、\(H_{21}+(21,255\times5)\) 均真宽五、度6/6/7，实际原 \((Z,N_{21},N_{45};J)\) 为 \((105,72,70;216),(123,84,82;252),(384,280,288;936)\)。末例的首外F21与掩码106的真实四头反链组成五反链，在完整 \(K_v\) 可保实际头和连续21/21。\(H_{23}\) 采用同前两种尾和第三种改尾 \((23,255\times5)\)，均真宽五、度5/6/6；实原 \((81,48,52;138),(95,56,61;161),(244,140,176;460)\)。连续23/23可保真实体头；不得拿参考39提前筛掉它。
+
+<a name="w5-43-r2-source-review"></a>
+
+**43/r2 独立原项审。** 冻结085 p0/m0 `records[42].rows[1]` flat260/ord261，贴签 `["v_first",[0,[0,1,2,3],[0,0,1,1,5,5,37],0]]`，唯一全别名 `[0,43,2,[0,0,1,1,5,5,21],[0,1,2,3,5,4,6],0,[[1,1],[8,1]]]`。冻源整相实重放 UTF-8 compact JSON+LF typed/raw6/full7/source-object 四摘要 `4353eca39c4727f83f834ac9d9da2052484b89dd5d7cadeea509abfe44b57349`／`077fd4adaa1a876ebe8c342976e78f363996b497270233124947ec50d5d7d714`／`a9b07f60b46533c0d261ef39f09645a7669a1fc3e57661fe848a1ccee855367c`／`6b42b63eda9cf83348c6e2a405405083b61e6568d530c9f2ecd80d582ecbb2de`。[接收前活索引](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)和[固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)经原项岗独立查真旧P/F与完整别名排重，此 W5 真 U；[晚近相似双根条](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2017-L2023>)只收另组具名旧F，不含此钥。两宽独立，[原宽四 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3634-L3669>)不迁；旧同价数学不是原 W5 收据。
+
+<a name="w5-44-r2-source-review"></a>
+
+**44/r2 独立原项审。** 冻结085 p0/m0 `records[43].rows[1]` flat263/ord264，贴签 `["v_first",[0,[0,1,2,3],[0,0,1,1,5,5,39],0]]`，唯一全别名 `[0,44,2,[0,0,1,1,5,5,23],[0,1,2,3,5,4,6],0,[[1,1],[8,1]]]`。冻源整相实重放 UTF-8 compact JSON+LF typed/raw6/full7/source-object 四摘要 `d5f938c9860639884498079a7c99ae2191ad527661ff87edce375f89323ce3e2`／`098c644d07d4bbc53bbcf9d2345cd579789c54405d6f8ef85a7ed3ac2b4dbeb8`／`8a174adcf2c2265b926f1ae5df06829a364f68b030c3ba0400fe79a78ad34772`／`913494cb877509a259a7dde5a6465f0b73faa3ed8642311d0acc0a5171577163`。[接收前活索引](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)和[固定 W5 旧账](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md>)经原项岗独立查真旧P/F与完整别名排重，此 W5 真 U；[晚近相似双根条](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2017-L2023>)只收另组具名旧F，不含此钥。两宽独立，[原宽四 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/ef9f28975b5d24ffcd9355a229d5e1faa6e2eec2/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3634-L3669>)不迁；旧同价数学不是原 W5 收据。
+
+<a name="w5-43-44-independent-math-review"></a>
+
+**独立数学审。** 真实阶段入域、首漏帽、两实际末码、真同码及旧漏58/106的意义均独审；这里各自按真实裸头/真实下理想复算原事件，不用宽四命中。两套有限核和六个真实对照均独立实复，本次各为 F，且仍各自承重。
+
+<a name="w5-43-44-replay-two-kernels"></a>
+
+**两独立有限核复验。** Node.js，无输入文件。入口按实际真头分别生成各自帽域，不能把一个表的符号或总数平移给另一个。
+
+```js
+const ck=b=>{if(!b)throw Error("W5 43/44 original score certificate");};
+function verify(T,cap){
+  const H=[0,0,1,1,5,5,T], n=H.length, words=[];
+  function heads(s,p){
+    if(p.length===n){words.push([p,+(p.indexOf(2)<p.indexOf(1)),+(p.indexOf(4)<p.indexOf(5))]);return;}
+    for(let i=0;i<n;i++)if(!(s>>i&1)&&!(H[i]&~s))heads(s|(1<<i),p.concat(i));
+  }
+  heads(0,[]); ck(words.length===(T===21?105:81));
+  const b=()=>({profiles:0,Z:0,N21:0,N45:0,J:0,min:Infinity,bad:0});
+  const out=[b(),b(),b()], ties=b(), total=b(), h=cap.map(()=>0);
+  function add(o,Z,N21,N45,J){
+    o.profiles++;o.Z+=Z;o.N21+=N21;o.N45+=N45;o.J+=J;o.min=Math.min(J,o.min);o.bad+=Number(J<=0);
+  }
+  function visit(k){
+    if(k<n){for(let i=0;i<=cap[k];i++){h[k]=i;visit(k+1);}return;}
+    for(let j=0;j<n;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&h[i]>h[j])return;
+    const mask=h.reduce((s,v,i)=>s+(v===0?1<<i:0),0);
+    if(h[0]||(h[3]&&mask<T))return;
+    const g=Math.max(...h);let Z=0,N21=0,N45=0;
+    for(const [w,d21,d45] of words){
+      let d=Array(g+1).fill(1);
+      for(const i of w){
+        const next=[];let s=0;
+        for(let j=0;j<=g;j++){if(j<=h[i])s+=d[j];next.push(s);}
+        d=next;
+      }
+      Z+=d[g];N21+=d21*d[g];N45+=d45*d[g];
+    }
+    const J=3*(N21+N45)-2*Z;
+    ck([Z,N21,N45,J].every(Number.isSafeInteger));
+    const q=+(h[3]>0)+(T===21&&h[3]>0&&mask===21?1:0);
+    add(out[q],Z,N21,N45,J);add(total,Z,N21,N45,J);
+    if(h[3]&&mask===T)add(ties,Z,N21,N45,J);
+  }
+  visit(0);
+  return {out:out.filter(x=>x.profiles),ties,total};
+}
+const A=verify(21,[0,3,7,4,6,5,6]), B=verify(23,[0,4,7,4,6,5,7]);
+const key=x=>[x.profiles,x.min,x.bad], sums=x=>[x.Z,x.N21,x.N45,x.J];
+const eq=(x,y)=>JSON.stringify(x)===JSON.stringify(y);
+ck(eq(A.out.map(key),[[1512,216,0],[648,252,0],[360,936,0]]));
+ck(eq(B.out.map(key),[[2261,138,0],[780,161,0]]));
+ck(eq(sums(A.total),[3930581,2565236,2487265,7296341]));
+ck(eq(sums(A.out[2]),[539100,399480,440120,1440600]));
+ck(eq(sums(B.total),[5884975,3619453,3304746,9002647]));
+ck(eq(key(A.ties),[360,936,0])&&eq(key(B.ties),[140,460,0]));
+console.log(JSON.stringify({T21:A,T23:B}));
+```
