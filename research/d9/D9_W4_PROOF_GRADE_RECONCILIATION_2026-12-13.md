@@ -7026,3 +7026,19 @@ Net SHA-256 `7e37f5928106a1aa803d08f3a12629862f1dcdc51f01791b07b09d30bedb0152`; 
 These branches exhaust the native score domain, not the domains of other literals, and do not use finite sign enumeration. The necessary-hat count 13,836 from the original F receipt measures that old proof domain only; no historical call count or other kernel retirement is inferred. One original W4 key and one alias move from F to P, with no change to W5 or to either original proof denominator.
 
 **Current W4:** paper **51,767 / 52,234 (99.10595%)**, structured finite **467**, unclassified **0**; accepted union remains **52,234 / 52,234**.
+
+### W4 cid232/r2+r4 (ord968/970): both original two-chain comparisons, one exact F→P
+
+**Exact W4 net receipt.** Native 085 \(\mathtt{v\_first}\) phase/mode \(0/0\), packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`, `records[231].rows[1,3]`, flat 967 and 969. One normalized key and two complete original aliases, true physical head \((0,0,1,1,7,7,23,39)\), original words `01234657` and `01235746`, physical colex `[[8,1]]` and `[[10,1]]`. Compact JSON+LF with the net fields in the written order:
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,7,23,7,71],0]],"old":"F","new":"P","aliases":[[0,232,2,[0,0,1,1,7,7,23,39],[0,1,2,3,4,6,5,7],0,[[8,1]]],[0,232,4,[0,0,1,1,7,7,23,39],[0,1,2,3,5,7,4,6],0,[[10,1]]]]}
+```
+
+Net SHA-256 `c2456e43f4201c1edd9f197918da71c9df10aea5c64d3c3fa771ad808c1f0b6c`. Typed / grouped six-field / grouped full / source-object SHA-256 `945b063bff62b13afa4da71b250507037764c76f47e2e0f90dfdba4cb1c950c4` / `15351c0b7b6b43aa469932c3b975e2395cad22ebf4c7b1b22ccb01632ea009e5` / `dd7a333f8dfef0342941a162042cb35a023aeccc3c429e6af71bce7b8110da9c` / `1aba3675473e1a57901001efeafbfffd44cccdb9ddafc0e11ff57f5b955a4a6f`.
+
+**Positive old F, and scope.** [W4 L2884–2944](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1c435a70970e8994fd77cdeb00b77e7e0e31aa67/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2884-L2944) gives the exact W4 finite intake; its distinct necessary domain has 4,641 vectors for these two original prices. No later W4 receipt through L7028 changes this normalized key or either of the original aliases. Earlier cid232/r1+r3 is a different key, and r5+r6 has different mode. The separate W5 source decision does not establish the W4 old grade.
+
+**Whole literal paper proof.** [Width-independent audited two-chain insertion](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/42daa587e808115d55bc84f3c87f647012f63722/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6676-L6689>) proves the actual original \(\delta_{56}\) for r2 and \(\delta_{47}\) for r4, not a replacement. In each fixed genuine named exterior order and actual retained bottom, recover the two named points in one chain. The two true early insertion slots and at most ten available slots imply the required original comparison has probability at least \(19/55>1/3\), then sum the genuine disjoint fibres. This removes the earlier finite proof dependency for exactly these two original scores, not a historic call count. No added structural coverage.
+
+**Current W4:** paper **51,768 / 52,234 (99.10786%)**, structured finite **466**, unclassified **0**; accepted union **52,234 / 52,234** unchanged. Exactly **one W4 F→P key / two original aliases**.
