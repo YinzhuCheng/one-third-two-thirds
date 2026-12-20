@@ -8202,3 +8202,111 @@ print(count,best,winners,sums)
 print("all zero",exact(zero))
 PY
 ```
+
+<a name="w5-92-r4-finite-dependency"></a>
+
+## W5 cid92/r4（ord451）：两个同外序纸笔盆，余6,013帽按原价判号
+
+真物理头 \(H=(0,0,1,1,3,5,7,55)\)，参考原字 01235476、colex [[8,1],[13,1]]，原价 \(J=\delta_{45}+\delta_{67}=3(N_{45}+N_{67})-2Z\)。写 \(S=6,T=7,v=3\)。点4等0、1，点5等0、2，\(S\) 等0、1、2，\(T\) 等两屋4、5及真祖先，\(S,T\) 互不比、均为头内极大；同时 \(0<2\) 而 \(0\parallel1\)。
+
+**原真入口。** 固定任意完整实名实际外序 \(E\)，头是真下理想。至实际首真外后继前的外点必与该头名不比，故帽按 D9 真度为 \((8,5,6,3,5,5,5,7)\)；真边给截止单调（\(h_0\le h_i\) 对 \(i=2,\ldots,7\)，\(h_1\le h_4\)，\(h_2\le h_5\)，\(\max(h_1,h_2)\le h_6\)，\(\max(h_4,h_5)\le h_7\)）。空 \(E\) 全帽0。非空首外 \(X\) 无外前驱，其真实码是 \(\sum_{i:h_i=0}2^i\)。若漏0随即漏2…7，码至多2且真 \(\parallel v\)，在完整 \(K_3\) 保原前四后严格抢第五 D3；故 \(h_0=0\)。若 \(h_3>0\)，\(X\) 又留完整 \(K_3\)，真实码 \(<55\) 在原最后 D55 前就合法并严格抢位。故码 \(\ge55\)（包括等55）。此时若还漏 \(S\)，则若等 \(T\) 必等4、5；若不等 \(T\)，在漏3、6、7的情况下真实前驱码最高55，亦必含4、5。因此晚 \(h_3>0\) 都落 \(h_6=0\) 或 \(h_4=h_5=0\)。不借宽四替价或严格率。
+
+**只用原评分的同外序屋比较。** 当两个真实屋4、5都在首外前，它们的父1、2也实早。在这一池 \(N_{45}\ge Z/2\)，**不要写等号**。保同 \(E\) 及其余名：\(0\prec1\) 的子池内，0在1、2前，同换1↔2、4↔5真实可逆，保真 \(0<2\)，余根、两屋、\(S,T\) 的真边和过帽不变，且两向各半。\(1\prec0\) 的子池内，从任 \(5\prec4\) 的原词只交换4、5的位置。两屋在2之后且实早，换后真祖先与外部截止仍满足；\(T\) 等两屋且位置不动。逆换唯一，仍原 \(1\prec0\) 子池，从 \(5\prec4\) 真注入 \(4\prec5\)。两子池互斥，不得在 \(1\prec0\) 时交换1与2。
+
+**纸笔盆 A：\(h_6=0\)。** \(T\) 实晚的词必 \(S\prec T\)，原价逐词至少1。余 \(T\) 实早，低根和两屋也实早；上段注入给 \(N_{45}\ge Z/2\)。若 \(T\prec S\)，同一真词交换二者位置，原 \(T\) 的真父包含 \(S\) 全父，\(T\) 移晚仍守真关系；两者都实早且头内极大，所有外截止及其余实际名不变。逆像唯一，给 \(N_{67}\ge Z/2\)。从而此池 \(J\ge Z>0\)。晚词与实早词互斥，无跨池借款。
+
+**纸笔盆 B：\(h_4=h_5=0\)。** 两屋及真低根实早，仍得 \(N_{45}\ge Z/2\)。固定同一 \(E\)、去 \(S,T\) 后所有实名的真位置，再固定 \(T\) 的一个真实细槽。考察恢复 \(S\)：它等低根且 \(h_6\le5\)，原孔至多6个，只有保留的 \(v,4,5\) 能多裂三槽，加入 \(T\) 再裂至多一槽，故共至多10个真位置。同一固定底在最后低根之后、最后屋之后紧接各能放 \(S\) 于 \(T\) 前。这是两个不同的实际零孔细位置：最后屋严格后于最后低根，理由是最后低根必为1或2、对应屋等它；两屋都先 \(T\)。若与 \(T\) 共细槽，只取真实 \(S\prec T\) 那一序，不重计。故每个底 \(N_{67}\ge Z/5\)，按同 \(E\) 合并得 \(J\ge Z/10>0\)。先用 A 再用 B，已由 A 支付的外序不另作捐。
+
+**余域的独立承重判号。** 两盆也包其对应的早 \(h_3=0\) 输入。余下正是用上述真边、D9帽并满足 \(h_0=h_3=0,\ h_6>0,\ \max(h_4,h_5)>0\) 的 **6,013** 必要帽，不另假定任何近似入口。220条真实裸头序对弱增合法外孔逐词唯一恢复，按前缀和对每原词累两真实事件。馆员异法以下用 \((I,e)\) 头理想×外游标复算，同孔真实顺序各计、到帽的头名未全放不能推进外游标、所有头放完后真外尾唯一。余域零非正，唯一最低587于 \((0,1,0,0,1,0,5,1)\)；校验和 \(\sum(Z,N_{45},N_{67},J)=(60766283,32272080,49148334,122728676)\)。宽松的全部40,002帽亦复作旁证、最小307，但不是新余域承重或余域锐值。原范围仍含承重判号，故为结构有限 F。
+
+**真控制。** \(H+(45,447,959,1983,4031,8191\times5)\)，真 W5 度九、全 \(K_3=H\)，\(E=(8,\ldots,17)\)，余域真锐 \((Z,N_{45},N_{67},J)=(1022,470,407,587)\)；同真实 \(E\) 内实 \(T\) 零子池是 \((475,259,160,307)\)，只用于解释局部值。晚真同码55控制 \(H+(55,511\times5)\) 属 B，\(E=(8,\ldots,13)\)、真 W5 度七、\(h=(0,0,0,1,0,0,1,1)\)，矩 \((644,350,437,1073)\)。晚真71控制 \(H+(71,511\times5)\) 属 A，同一说明下 \(h=(0,0,0,1,1,1,0,1)\)，矩 \((598,320,529,1351)\)。后两类保持真物理规范头，不把真实同码截去。
+
+
+<a name="w5-92-r4-source-review"></a>
+
+**独立原项审（签审转录）。** 收前 W5 U；冻结085 v_first p0/m0、records[91].rows[3]、flat450／ord451、唯一完整原别名。[固定原早 W5 L28–117](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>) 早 P873/F693、702/834、622/624、L96及L115逐全别名均零。L247实际末55虽过37但原七投影0123546非旧净收的0123456；L266/272/278真第七码7是第三根而非≥19的非根；其余 root55、C57、后置具名与旧 mode1 均不同。[旧现役 r3 的确是另价](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L905-L917>)，本键不借其收据；[本次前版](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/5cf5c3a9d16bcd78cbb4e460c20940fdfd87e38d/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md>)零重。[W4原 P](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1512-L1518>)走有实际 D7 的合法8:1:3替价，不迁 W5。旧同价数学有有限承重，不作 W5 正式旧票。
+
+<a name="w5-92-r4-math-review"></a>
+
+**独立数学审（签审转录）。** 审核完整真实末D55门和两同外序纸笔盆；已复核修正的屋比较（仅0在1前时双换，1在0前时只换两屋作注入，故用≥一半，不用相等）。独立220裸头序的孔前缀法复算余6,013帽及原价587真锐；同码55须保。下列馆员异法重放同一原价与四计数和。全盒40,002可独立作宽松诊断，但未作为这条窄路线另增承重。
+
+<a name="w5-92-r4-selector-v1"></a>
+
+**v1 身份重放。** [固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，命令参数 `python3 - "$FROZEN_085_PACKET" 0 0 92 4`。冻结整相重放唯一全别名，与独立原审逐字段、四流同：`2e3ab54db586131421b12de1f584734a021b17aed56c216c192c57f4a0bf81fb`／`5a7bfb88b4eccd10297bddfbc5e9ee1455dab73f2d6bf26b0ed7ee02789ca76a`／`bccc81917bdb91ce660b96c8f3fd72db1ef8cc0de61bbe2042d6a410b9a6af60`／`3ec203c7c194a6a2348089381c1e752c93803b79badd1526eba6cb20a32f5436`。
+
+<a name="w5-92-r4-score-kernel-v1"></a>
+
+**承重有限重放：只判上述6,013余帽。** 使用同一获准的冻结085 packet。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][91]
+assert H == [0,0,1,1,3,5,7,55]
+n = len(H)
+full = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+word, mode, colex = rows[3]
+assert mode == 0 and word == [0,1,2,3,5,4,7,6] and colex == [[8,1],[13,1]]
+pos = {i:k for k,i in enumerate(word)}
+terms = [(*((j,i) if pos[i]<pos[j] else (i,j)),c) for p,c in colex for i,j in [pairs[p]]]
+assert terms == [(4,5,1),(6,7,1)]
+cap = [9-sum(i in ij for ij in pairs) for i in range(n)]
+assert cap == [8,5,6,3,5,5,5,7]
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+        return
+    lo = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+    for x in range(lo,cap[j]+1):
+        yield from hats(a+(x,))
+ready = [[(i,m|1<<i,int(i==4 and not(m>>5&1)),int(i==6 and not(m>>7&1)))
+          for i in range(n) if not(m>>i&1) and m&H[i]==H[i]] for m in range(1<<n)]
+def exact(h):
+    C, P, Q = ([0]*(1<<n) for _ in range(3))
+    C[0] = 1
+    Z = N45 = N67 = 0
+    for e in range(max(h)+1):
+        due = sum(1<<i for i in range(n) if h[i]==e)
+        nc,np,nq = ([0]*(1<<n) for _ in range(3))
+        for m in range(full):
+            if not C[m]:
+                continue
+            for i,u,a,b in ready[m]:
+                if e<=h[i]:
+                    C[u] += C[m]
+                    P[u] += P[m] + a*C[m]
+                    Q[u] += Q[m] + b*C[m]
+            if m&due==due:
+                nc[m],np[m],nq[m] = C[m],P[m],Q[m]
+        Z += C[full]
+        N45 += P[full]
+        N67 += Q[full]
+        C,P,Q = nc,np,nq
+    return Z,N45,N67,3*(N45+N67)-2*Z
+count = 0
+sums = [0]*4
+winners = []
+best = None
+for h in hats():
+    if h[0] != 0 or h[3] != 0 or h[6] == 0 or max(h[4],h[5]) == 0:
+        continue
+    result = exact(h)
+    assert result[-1]>0
+    count += 1
+    sums = [a+b for a,b in zip(sums,result)]
+    if best is None or result[-1]<best:
+        best = result[-1]
+        winners = [h]
+    elif result[-1]==best:
+        winners.append(h)
+assert (count,best,winners,sums)==(6013,587,[(0,1,0,0,1,0,5,1)],
+    [60766283,32272080,49148334,122728676])
+assert exact((0,1,0,0,1,0,5,1))==(1022,470,407,587)
+print(count,best,winners,sums)
+print("same-E control",exact((0,1,0,0,1,0,5,1)))
+PY
+```
