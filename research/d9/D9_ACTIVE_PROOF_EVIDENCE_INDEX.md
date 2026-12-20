@@ -665,6 +665,14 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 </details>
 
+**W5 两链逐键受领：cid9/r6+r7（ord25+26），一规范键 U→P。** 以 [同族 L3011 已审计 101/120 切点](https://github.com/YinzhuCheng/one-third-two-thirds/blob/97fab3fdfd2cb7ee42381b172828b71f3466e8a3/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L642-L646) 为初始名册，只迁这一个键、两完整别名。不是用旧账面的 97/116 作输入；本族切点后逐键 U **101/120 → 100/118**。不改全 W5 正式累计，不由此发布全宽五总 P 或覆盖率。
+
+- **冻结键及全别名。** 085 W5 `two_chain/length_two_certificates.json`（同上 SHA），phase/mode 0/0，`records[8].rows[5:7]`，物理 \(H=(0,0,1,1,2,3,3)\)，typed `["two_chain",[0,[0,1,2,3,4],[0,0,1,1,2,3,3],0]]`。全原别名按 `[phase,cid,r,H,word,mode,colex]` 为：
+  - flat24/ord25：`[0,9,6,[0,0,1,1,2,3,3],[0,1,2,3,4,6,5],0,[[3,1],[6,1],[12,1],[13,2]]]`。
+  - flat25/ord26：`[0,9,7,[0,0,1,1,2,3,3],[0,1,2,3,4,5,6],0,[[3,1],[6,1],[9,1],[13,2]]]`。
+  - compact JSON+LF typed / `[tag,[alias7,…]]` 全别名 SHA-256 `fad5abe41982dd33e7c2042e6848a85d9b3e6bb02bfa5e914d7c18f4002ffc14` / `f4ca397113463018898b232f9cf6a396ca6f65e33653d31e681b1c59ec53348e`；source-object `9d4bbe08470dd98aaa89d3bd6b48a714ab3e83bdf5fe48700e95abd96fa703a9`。
+- **旧级、排重、验收范围。** 同一冻结切点的来源回放与独立原项核对都命中这唯一完整 U 组；早、后正式正票与已连历史正证均无同键同别名既受领项，本次候选扣重为零。不纳同号的异族或同 cid 的其他别名组。数学核在同一原域：\(H\) 是真实下理想，真正的私链 \(P\setminus\uparrow a=\{b<c\}\) 使每个普通外点确在 \(a\) 上方，保持真实 D9 与原入口守卫。两原词都把 \(c\) 放在两屋之前。对 ord25 预先固定物理 5 为 \(R\)、6 为 \(X\)；ord26 分别取 6、5。于是 \(Rc,RX,ba\) 都是真实原逆向，不能在同一别名内随外词换屋。用 [已独审的 G 纸笔证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e6fbe46bebb2d821dc495c4e23548521f0ec4436/research/d9/D9_SHORT_CHAIN_ANALYTIC_CROSSWALK_AND_SHARED_STOPPER.md#L1373-L1440)：\(G_E=\delta_E(Rc)+\delta_E(RX)+2\delta_E(ba)\ge4\) 对每条完整实际外词成立，\(\delta_E(ij)=3N_E(i\prec j)-Z_E\)；按真实延拓数合回原律。保留原全律 \(ba\) 少数守卫，不假设每个纤维都少数。原物理价分别是 \(\delta(32)+\delta(43)+\delta(64)+2\delta(56)\)、\(\delta(32)+\delta(43)+\delta(54)+2\delta(65)\)，与固定替价不逐项同价；两原评分各用 5014 必要帽、最低 506 的复核只属独立备查，不承重，不登记旧核退出。
+
 **只读查询举例（不是新账）。** 前两条可在同一[冻结 W5 账](https://github.com/YinzhuCheng/one-third-two-thirds/blob/471b4bb14bbb4d8697ab6b1262fc7adc3a355fcb/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md)（blob `7325b62bd6b109cfb6525b35989538c44aa80b56`）查到；第三条另有后续正式接收。按「宽度｜完整 typed key｜全别名组摘要｜正面收据及其后适用的完整批次｜现役查询」读，不单凭简称或旧证明归级：
 
 - **P：cid351/r4+r7。** W5，`["two_chain",[0,[0,1,2,3,5],[0,0,1,1,7,2,15,23,15],0]]`；[全别名组与摘要](https://github.com/YinzhuCheng/one-third-two-thirds/blob/471b4bb14bbb4d8697ab6b1262fc7adc3a355fcb/research/d9/D9_W5_CID351_R4_R7_TWO_W15_FIXED_COMPARISONS.md#L135-L143)是原序号 1229、1232，组摘要 `5ed11bf2b9fcfc1d1507aebddf3fcdd138231d58f3935c8a71c523272ad8f903`。[明确 F→P 的整键收据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/471b4bb14bbb4d8697ab6b1262fc7adc3a355fcb/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L783-L785)是正面依据；证明稿中“current F”是迁移前，不能当作现役 F。
