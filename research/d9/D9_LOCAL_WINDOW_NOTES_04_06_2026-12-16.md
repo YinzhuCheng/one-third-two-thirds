@@ -8102,3 +8102,103 @@ J/3=b(a+1-x)+2ay.
 <a name="w5-24-r6-selector-v1"></a>
 
 **v1 身份重放。** 取[固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，命令参数 `python3 - "$FROZEN_085_PACKET" 0 0 24 6`。重放冻结整相母，唯一原别名逐字段相符。typed／grouped6／grouped7／source-object 四摘要 `6063143cf0a2f427292d9a4b57155640df1d338b5b615e619842e3295e53f25d`／`abffce0dea3b02775d3e9cd26ef86de475edc26b520576d3b3f6daa69dabcbc7`／`ce8db9711e88606c8432f17540dd19dfa4aef742e2987a6fbfc34f5b40c90280`／`e4243ada5d74e2607471c2dd77cbf911394cf6447ad9134eda7be3ee05fccd6a`。只生成逐键增量，不作全宽快照。
+
+<a name="w5-88-r8-finite-dependency"></a>
+
+## W5 cid88/r8（ord427）：无首外窄门的整原价有限证明
+
+真物理头 \(H=(0,0,1,1,3,5,7,19)\)，原参考 01235476，colex [[8,1],[15,1]]，原物理 \(J=\delta_{45}+\delta_{67}=3(N_{45}+N_{67})-2Z\)。不是同头 r7 的原评分或已收级。
+
+**完整必要域。** 固定任意实际完整具名外序 \(E\)。真 \(H\) 下理想，故每个头 \(i\) 的首真外后继之前的外点都与其不比；无外后继时帽 \(h_i=|E|\)。由 D9 扣头内不比得 \((8,5,5,3,5,4,5,5)\)，再用真边 \(h_0\le h_i\)（\(2\le i\le7\)）、\(h_1\le h_4\le h_7\)、\(h_2\le h_5\)、\(\max(h_1,h_2)\le h_6\)，合成 **20,609** 个必要帽。不用 \(h_0=0\)、首真外码、严格率或额外宽度守卫。空 \(E\) 全零；扩大帽域不声称各帽真实可达。
+
+**整原价承重。** 365个真裸头序，给每名非降原孔 \(g_i\le h_i\)，同孔的真实先后由裸序决定；与固定 \(E\) 的真扩张逐词双射。独算一法按裸头序的前缀和逐孔恢复，每词累两个原事件；下列馆员异法按头理想与外游标：只有全部真头前驱已出现且游标不超过该名真帽才放头名，到帽的头名均已放才允许推进外游标。每个事件在首端放时、次端还未放则加一次原命中，头全放后唯一外尾继续，无重复。**全20,609个必要帽都按该一原评分判号**，零非正，唯一最低701是全零。宽盒校验 \(\sum(Z,N_{45},N_{67},J)=(544760315,373904450,330682291,1024239593)\)。
+
+**真锐与旧路边界。** 真 \(H+(255\times5)\) 是 W5、最大不比度6、\(K_3=H\)，保原物理规范头，任一真实具名外序（如 \(E=(8,\ldots,12)\)）全零帽。原 \((Z,N_{45},N_{67},J)=(365,264,213,701)\) 取界。旧稿只在两个实际前缀0231／0321做过纸笔转移，其余原价仍有有限判号；旧核的680不是本完整句的701，也不使本键升P。此处整域以新有限重放为准，为**结构有限 F**。
+
+<a name="w5-88-r8-source-review"></a>
+
+**独立原项审（签审转录）。** 收前 W5 U；冻结085 v_first、p0/m0、records[87].rows[7]、flat426／ord427，全键唯一原 alias7。[早 W5 L28–117](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L28-L117>) P873、F693、毛702/834、622/624、L96和L115逐键、全别名零交；702三条同真19亦别原字。L247物理尾要大于37，此真19；L266/272/278真第七码7是第三独立根而非真晚非根，其余母门或具名正式票异项。[活册已有 r7 P](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L863-L875>)明不含 r8。[W4 r8 原 P](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/440bd03abb7555ad85bd64a6c3c8e75cee116ae2/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L1528-L1536>)用合法8:1:3替价，不迁 W5。旧同原价混合稿只是数学证据、非旧W5受领。
+
+<a name="w5-88-r8-math-review"></a>
+
+**独立数学审（签审转录）。** 审核覆盖真实原外序与 D9 的必要盒，无 \(h_0=0\) 窄门；独立365裸头序的弱增孔前缀法复出20,609、 min701唯一全零，以及真锐矩。馆员另用真理想游标独立重跑同边际、同总和；两法都是有限的原价证明，不用宽四替价。
+
+<a name="w5-88-r8-selector-v1"></a>
+
+**v1 身份重放。** [固定原键生成器](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/6a43435ea6978b8611819fff0a2b5d8ccee2783e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7763-L7794>)同一 here-document 正文，把参数换为 \(\texttt{0 0 88 8}\)： `python3 - "$FROZEN_085_PACKET" 0 0 88 8`。typed／grouped6／grouped7／source-object 四摘要 `56d659f038a473cf67d206ca6caffca310e516597ed80fa245aa64989d6cc65a`／`501e3604dba9a7635abaada76161ca0dbfa2a02cfac4a4550119cb7e0809917f`／`3146f10e287da1a2ee925e897302f1d371ab4da7657933d88da29455cf5a66df`／`770f2b36a932a58816cce9fb04cfded5329172172e0ebfad1c29e10d8eb73d28`；冻结整相重放唯一全别名，与独立原审逐字段、四摘要吻合。
+
+<a name="w5-88-r8-score-kernel-v1"></a>
+
+**承重有限重放。** 使用同一获准的冻结085 packet。
+```bash
+python3 - "$FROZEN_085_PACKET" <<'PY'
+import hashlib, json, sys
+from pathlib import Path
+raw = Path(sys.argv[1]).read_bytes()
+assert hashlib.sha256(raw).hexdigest() == "31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1"
+H, rows = json.loads(raw)[0]["records"][87]
+assert H == [0,0,1,1,3,5,7,19]
+n = len(H)
+full = (1 << n) - 1
+pairs = [(i,j) for j in range(n) for i in range(j) if not(H[j] >> i & 1)]
+word, mode, colex = rows[7]
+assert mode == 0 and word == [0,1,2,3,5,4,7,6] and colex == [[8,1],[15,1]]
+pos = {i:k for k,i in enumerate(word)}
+terms = [(*((j,i) if pos[i]<pos[j] else (i,j)),c) for p,c in colex for i,j in [pairs[p]]]
+assert terms == [(4,5,1),(6,7,1)]
+cap = [9-sum(i in ij for ij in pairs) for i in range(n)]
+assert cap == [8,5,5,3,5,4,5,5]
+def hats(a=()):
+    j = len(a)
+    if j == n:
+        yield a
+        return
+    lo = max((a[i] for i in range(j) if H[j] >> i & 1), default=0)
+    for x in range(lo,cap[j]+1):
+        yield from hats(a+(x,))
+ready = [[(i,m|1<<i,int(i==4 and not(m>>5&1)),int(i==6 and not(m>>7&1)))
+          for i in range(n) if not(m>>i&1) and m&H[i]==H[i]] for m in range(1<<n)]
+def exact(h):
+    C, P, Q = ([0]*(1<<n) for _ in range(3))
+    C[0] = 1
+    Z = N45 = N67 = 0
+    for e in range(max(h)+1):
+        due = sum(1<<i for i in range(n) if h[i]==e)
+        nc,np,nq = ([0]*(1<<n) for _ in range(3))
+        for m in range(full):
+            if not C[m]:
+                continue
+            for i,u,a,b in ready[m]:
+                if e<=h[i]:
+                    C[u] += C[m]
+                    P[u] += P[m] + a*C[m]
+                    Q[u] += Q[m] + b*C[m]
+            if m&due==due:
+                nc[m],np[m],nq[m] = C[m],P[m],Q[m]
+        Z += C[full]
+        N45 += P[full]
+        N67 += Q[full]
+        C,P,Q = nc,np,nq
+    return Z,N45,N67,3*(N45+N67)-2*Z
+count = 0
+sums = [0]*4
+winners = []
+best = None
+zero = (0,)*n
+for h in hats():
+    result = exact(h)
+    assert result[-1]>0
+    count += 1
+    sums = [a+b for a,b in zip(sums,result)]
+    if best is None or result[-1]<best:
+        best = result[-1]
+        winners = [h]
+    elif result[-1]==best:
+        winners.append(h)
+assert (count,best,winners,sums)==(20609,701,[zero],
+    [544760315,373904450,330682291,1024239593])
+assert exact(zero)==(365,264,213,701)
+print(count,best,winners,sums)
+print("all zero",exact(zero))
+PY
+```
