@@ -579,6 +579,8 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 
 **现役 W4：v_first cid246/r1（ord1026）单键单别名 F→P。** [原 F 与正式净行](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/3d866acc06e4aebe11ca1f88362f5f232dcf089c/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L7126-L7140>)；[原价 \(\delta_{32}+\delta_{43}\) 的不对称末屋纸笔](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/76f5bb94923527ecdb414e04e39c1f8c1bf138a0/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6995-L7012>)保两实名序和 \(5<8\)，仅在同一真实 \(E,q\) 偿付。r2 另键，不纳。**W4 51,774 P／460 F／0 U，覆盖 52,234／52,234 不变。**
 
+**现役 W4：v_first cid246/r2（ord1027）单键单别名 F→P。** [原 F 与正式净行](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/1b79b27691caf803fa96df38729c0c2e5a5cbb6b/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L7142-L7156>)；[同物理头、同原价的复用](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/c3d80a54378abf5498f67b1beec22a07db0b1723/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7202-L7210>)对晚 \(v\) 的入口用实际第八 D87，不用参考末序，仍取同一真 \(E,q\) 的 \(t=4\) 供体。r2 是另一规范键，原 r1 收据不动。**W4 51,775 P／459 F／0 U，覆盖 52,234／52,234 不变。**
+
 **如何验收（按 W4、W5 分别留一条最小收据）。** 在既有宽度账的对应批次记：**分母**＝冻结目录链接、规范化键及全别名 JSONL 摘要；**旧状态**＝写前现役 ledger 的固定提交／blob、该键最后一条正面接收，以及此后所有可能覆盖该键的完整批次（逐键来源或可复现集合与摘要）；**本项**＝完整 `typed key`（家族、phase/mode、规范参数）、全部原别名和各自的真入口、完整续接、原价或合法固定替价、独审证据；**结果**＝旧级 P/F/U 或 `?`、候选新级、按规范键对现役及本批做精确排重的结果与净变化。新 P 以前先扣除已 P；F→P 不增加已结构化并集。只有现役成员关系和整项数学两道都核实，才在宽度账写正式收据。缺某份完整批次或无法重建时写“来源待核，净 0”；分母 normalizer 只列原义务，历史 F、总数、搜不到同名以及跨宽同键都不能补现役等级。 [V314 Q9 的净入册精确分桶](https://github.com/YinzhuCheng/one-third-two-thirds/blob/14d9345f1124e00b75a95e039b3fe4f3640bce29/research/d9/D9_TWO_CHAIN_ARCHIVE_STRUCTURED_GRADE_RECONCILIATION.md#L2472-L2481)分宽回放 (164/202-8/8)、(168/208-10/11) 并附完整扣除与两类 JSONL 摘要；只证历史净入，不能跳过现役排重。
 
 **两个判例。** 宽五 cid85/r2+r5 起初只有历史 F 和[两别名 D9 整段纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9e4f6f603e64660b4dfb1f937ecaa4f8d1a8b850/research/d9/D9_V315_R5_FIRST_C_TWO_ROOFS_PAPER_2026-12-18.md#L3-L13)，不足以确认现役。后来按原别名与真实范围排除后续 P 收据，[正式 F→P](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9e357f627e89c0c6853571170ecde242579b0243/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L2189-L2204) 才记一键。[cid499/r2+r6 和 r11](https://github.com/YinzhuCheng/one-third-two-thirds/blob/bc2c424570686bd97919868f39679cc7650c34b3/research/d9/D9_W5_C77_SEVEN_HEAD_FIXED_SCORE_BOUNDARY.md#L960-L979)则已有两宽的原别名组和既有 P 凭据；再证十点子域只加数学说明，不再计 P。
@@ -794,6 +796,20 @@ cid291/r3 的[早期零例外（有 103）](https://github.com/YinzhuCheng/one-t
 - **正旧 U 和历史有限库存分开。** [旧 W5 L5–115](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f243f738293c7b0bb129e45db6788437f8a23c4b/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5-L115>) 的 P873、净 F693、两全毛702/834、622、L96 和 L115 均逐规范键／全原别名零交。后续双 D3 真头不进所列旧门，C57／roof55／其它相与形体也排原键；后置明确的本族 cid498、89/251 和[收前索引另键 247](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f243f738293c7b0bb129e45db6788437f8a23c4b/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L768-L780>)皆异。本组真实末119而不是247末215。原存档有限证明和独审的成员 SHA-256 分别 `59aff6e68dd1536c5dfb5fa1271fd5e5cdd6560fa52bc985fc60788fa3afc040`、`a7e2bc79e6a87e4d90706a24057235ec9f05cb577646e07a57f0d6bea7935320`；旧八个系数属两种真实末屋序，说明历史数学依赖，非正式先前 F 或其它新键。
 
 - **新整原价纸笔及净量。** [两真实末屋序的同 \(E,q\) 付款](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/76f5bb94923527ecdb414e04e39c1f8c1bf138a0/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L6995-L7012>)保原价 \(\delta_{32}+\delta_{43}\)，真首等6或走早3低孔扩大；真 \(5<8\) 修正末屋同孔细槽，晚 \(t=6\) 的真实同 \(q\) 债由 \(t=4\) 区支付一次。真 W5 度九原模型整分 9456，真实局部 \(-138\) 并非整负。旧八系数不再承重**本原键**，不称逐行替代旧松域或全库退休。**W5 正式覆盖 +1 键／+1 原别名，为 P。** 不并入旧历史 1,722／2,360 或已对齐 127,558 区，不估全宽总量；W5 原账和 README 不动。
+
+**另行正式接收：W5 \(\mathtt{v\_first}\) cid246/r2（ord1027），单键单完整原别名 U→P。**
+
+- **冻结与原级。** 085 packet SHA-256 `31d4fd6c3c8b9f02ade216df030037978b8a71af3021be423246aa02c7a52fa1`，phase/mode 0/0，`records[245].rows[1]` flat1026。有自己的规范尾119,87，不是[此前接受的 r1](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f442811b4e527997d0943ae41571fdd6b8a3044d/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L784-L796>)。以下是固定字段序净行：
+
+```jsonl
+{"key":["v_first",[0,[0,1,2,3],[0,0,1,1,3,3,23,119,87],0]],"old":"U","new":"P","aliases":[[0,246,2,[0,0,1,1,3,3,23,87,119],[0,1,2,3,4,5,6,8,7],0,[[3,1],[5,1]]]]}
+```
+
+  净行 SHA-256 `26bfe1fba26a2e857cfba95e44d2f26ed6fb20347a7800b856964edd214f3ddf`；compact JSON + LF 的 typed／六字段 grouped／七字段 grouped／source-object SHA-256 依次 `af9d328aed0023bb34b7adc361e86553d79d7f5ab6145bb002cded7ad50dfaa5`／`e6f96ba96d1d7c44c01150049581a17568790a531f5ded59f3ef5cbe0bbbd042`／`1d97f25ed5b1f4452f7cd9830f09d135cd12a8dcc6dee9dcb6a64cce2be922b3`／`ca69b345448a906493b96c637b47772b9a6761d6e8e23f164e23428521b6ca4b`。
+
+- **正旧 U 排重。** [固定 W5 早账 L5–115](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f442811b4e527997d0943ae41571fdd6b8a3044d/research/d9/D9_W5_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L5-L115>)的 P873、净 F693、全毛702/834、622、L96 正收与 L115 按该完整原别名均零交；L177–722 的真门、相和族不收此物理头及原词，L725–2101 明列原组无交，L2102–2994 同族只收另键498，尾段89/251 与后置活索引均异。旧 2632/3466 的 raw `36942da29863c79cf19506ddfe611dde2731c22b99e525f62fb029188230e9f5` 是已验有限材料，非旧正式 W5 等级。[W4 的正 F](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/f442811b4e527997d0943ae41571fdd6b8a3044d/research/d9/D9_W4_PROOF_GRADE_RECONCILIATION_2026-12-13.md#L3327-L3359>)及其此次迁移分开记。
+
+- **同原价证明迁移。** [纸笔正文及真等119校准](<https://github.com/YinzhuCheng/one-third-two-thirds/blob/c3d80a54378abf5498f67b1beec22a07db0b1723/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L7202-L7210>)独立确认晚 \(v\) 首漏6会抢实际第八 D87；早支保物理 \(5<8\)、两真屋序与同 \(E,q\) 的 \(t=4\) 偿付。原价 \(\delta_{32}+\delta_{43}\) 逐物理事件恒等，无需新核，也不把它列为新证明机制。**W5 正式覆盖 +1 键／+1 原别名，为 P**；不并旧历史 1,731／2,378 或已对齐 127,558 区，不估全宽总量。W5 旧总账和 README 不动。
 
 **W5 历史 F 验收：cid89/r4、cid251/r1+r2 当时同批收 F（2 键／3 原别名）。** 下方是它们在 L2994 冻结点属于 U 的正面来源，当时只对账、净变动 0；不要把这份旧状态当成现役 U。
 
