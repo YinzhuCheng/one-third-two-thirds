@@ -10717,3 +10717,25 @@ r(m)=(A_1-m)+(Q_1-Q_2)\frac{A_1-m}{Q_2-m}.
 3. 右纯为 01、左深至多2：两混属于 `11/12/21/22` 或两种长型 `31/13`，满窗不可重复。若两混都在前四型，用[有界纯翼的原路径守卫](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_REAL_CENTER_BOUNDED_WING_DIRECTED_TOPOLOGY_PAPER_2026-12-10.md#L3-L8)；恰一长且另一为12/21/22，用[一长一平衡混窗](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_REAL_CENTER_LONG_AND_BALANCED_MIXED_PAPER_2026-12-11.md#L3-L7)及真对偶（本分支不可能同时真有20和02）。恰一长且另一为11，31或没有20的13用[一长混窗的原守卫](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_REAL_CENTER_ONE_MIXED_DEPTH_PAPER_2026-12-10.md#L42-L59)，真13兼20（无02）用[同一证明的相反真外翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_REAL_CENTER_ONE_MIXED_DEPTH_PAPER_2026-12-10.md#L62-L76)。若两长，必分别为真31、13；双10用[两反向长窗＋真实浅余窗](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_OPPOSITE_LONG_MIXED_SHALLOW_REAL_CENTER_PAPER.md#L1-L3)，“浅”只修饰三枚纯余窗；若有20，则左另一真纯为10或20，用[两长窗＋20与分翼低纯](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_REAL_CENTER_OPPOSITE_LONG_SPLIT_LOW_PURE_PAPER_2026-12-11.md#L1-L3)。
 
 各目标都保持真实同槽阶乘、六个实名窗和任意预先固定的原路径的原价。护栏和目标均有固定文本，并已独立逐分支核对；这是一条读路说明，不依赖旧 70 键名单，不计净增，不称新的宽六总证明或清除其他切面。
+
+#### OM-W5-C 续：中间真晚 3 的 589 帽（当前 9,136 纸笔、余 975 晚有限）
+
+接[上一切点的纸笔与真门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/05b2ad0dee3f2b7242b0a3e8b253ab89a26e0cd7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L10635-L10669)，严格在其余 1,564 帽内取
+\[
+h_2<h_3<h_7,\qquad h_6\le h_7\le5,\qquad(h_2,h_3)\ne(0,1),
+\]
+仍保真实 \(h_0=h_1=0\) 和完整 \(K_v\) 首码门。同一原价 \(J=3(N_{32}+N_{43}+N_{67}-Z)\)，不移动真实外序 \(E\)。
+
+固定任一真实 \(E\)。实际 \(s_3\le h_2\) 的精确子和，等于在原集合中仅截 3 的外窗到 \(h_2\)（它没有头内后继），词与评分原封不动。这满足旧 2A，故该子和的原 \(J\ge657\)。其余每个真实 \(j=s_3>h_2\ge s_2\) 固定 0,1,2,3,5、具名 \(E\) 的底词。净价/3 是 \([4<3]-[7<6]\)。以 \(A=4,R=6,T=7\)，\(A,T\) 同在 0、1 后起，保真 \(A<T\)。若 \(A\) 截止于实际3前，逐词非负；否则仅把 \(A\) 的外帽夹至 \(T\) 的上界，增加的全是 \(A>3\) 的非正词，故可用放宽作为下界。设有 \(Q\) 个真细槽，\(R\) 的前驱2排去前 \(d\) 切，实际 3 前有 \(c\) 切。较晚的真 0/1/2 与 3 之间隔有至少一个真外点，故 \(c\ge d+2\)；余细槽数 \(u=Q-d\le h_7-s_2+3\le8\)，因为只有真实3、5能再裂同侧实孔。固定 \(R\) 在第 \(r\in[d+1,B]\) 个真细槽，恢复 \(A<T\) 时在 \(R\) 前后裂出两道，原局部净
+\[
+L_r=F(c+[r\le c],Q+1)-r(r+1)/2,\quad F(j,n)=j(2n+1-j)/2 .
+\]
+它非增：首个前缀端 \(B=d+1\) 的净非负（\(T<R\Rightarrow A<3\)）；另一端 \(B=Q\) 随 \(c\) 升，以 \(c=d+2\) 对全和下界为
+\[
+\frac u2\left[d(u+1)+\frac{-u^2+9u+4}{3}\right]+2(u-1)>0\qquad(2\le u\le8).
+\]
+所以每个固定真实晚底非负，不向前一分层借供。全原价 \(J\ge657\)，只在这里的 589 帽陈述。
+
+**排重校准（不承重）。** 在上述域，真实首码门等价于 \(h_4,h_5,h_6\) 至少一枚为0。取 \(p=h_2,q=h_3,R=h_7\in[q+1,5]\)，可枚 \(h_6\in[p,R],h_4\in[0,R],h_5\in[0,4]\)。\(p=0\) 时精确计数 \(5(R+1)+R(R+5)\)，\(p>0\) 时 \((R-p+1)(R+5)\)。按 \((p,q)=(0,2),(0,3),(1,2),(1,3),(2,3)\) 得 185/141/110/86/67；按 \((q,R)\) 则 68/97/130/124/170。真 W5 \(\Delta=9\) 校准 \(H+(39,295,815,1839,3887,8191\times5)\)，固定物理外序给 \(h=(0,0,0,2,5,0,5,5)\)，真实 \(K_v\) 满足原前八（双 D3 对换后的第八码23大于原19）；原矩 \((10449,2927,4710,6346)\) 得 \(10602\)，实际 \(s_3=0,1,2\) 各 \(6762,1560,2280\)。
+
+**当前分流** \(8,547+589=9,136\) 个纸笔帽，另 5,681 个由规范入口排除；余 975 个宽必要帽仍需有限判号（共 15,792）。这是已有 OM-C 机制的追加，不作为第二份覆盖或历史调用量。**64/r2 整项和正式承重证仍 F**；原宽四、历史账和机器净行均不改。
