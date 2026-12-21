@@ -12342,3 +12342,25 @@ Q_j=87+19B+j(36+10B)+10\min(j,r)
 当真 \(40,04\) 都在时，使用二中心母的真对翼加强势；允许实际重复极端。若缺任何一侧的真满纯，按真实镜像只需 \(d\in[-1/2,4/7]\)（或其反号），余弦 \(|E|\le4/15\)，故界至多 \(75/14+8/5=487/70<94/13\)。本位置余量 \(28Z-3H\ge(82/13)Z\)，其余位置不变，[既有二中心分支](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2ec69cec50a63254820a5f1e313bebe2366d10ad/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11264-L11283) 的整上界不变。所有十五个位置对因此有实际分段路由，不能把 \(1+2+1\) 误记为 \(3+1\) 或 \(2+2\)。
 
 独复真人名校准 \(D=(0,1,3,7,15,15,0,15,1,7,127,1407,3967,8063)\)，W6 D9、真 \(q4444\)，固定路径 \((6,4,9,8,5,7)\) 真在位置 \(2,5\) 放中心。\(Z=7118\)、五比较原 \(N=(5351,4056,2342,4416,5333)\)，真实 \(H=37304\)，中弦的余价分子 \(ZE_{9,8}=274\)（确不为零）。资料与补段独立复证，只补同一原价的路径位置，不报新键或评级。
+
+### 原 D9 宽六：按真实中心数的全域无原键证明路由
+
+**外桥与矛盾量。** [固定外桥](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L9-L29) 从原 D9 宽恰六的偏序取六点真最大反链。若没有平衡对，原扩张律在六点上定向成强多数锦标赛，三环不可能（每个原词至多满足一个三环的两条边），故有固定传递顺序及其有向实名路径。五边各在**同一原律**满足 \(N_{ij}>2Z/3\)。令 \(M_{ij}=2N_{ij}-Z,\ H=\sum_{i=1}^5 w_iM_{i_i i_{i+1}}\)，\(w=(5,6,6,6,5)\)；原强多数强制 \(H>28Z/3\)。
+
+原低、高侧的各自全序投影把真实扩张划为不重纤维；固定侧序后只裁原每词被迫相同的首尾，推进到各四个外点（不足的端点只作强制首末，不增自由槽）。此双射保留全部六个真名和所有有向数。**同一原实名路径**进入每个纤维；不要求纤维还无平衡或还沿该路径多数。分离／交错真正外序继续按原完成量相加，真实同隙实名阶乘不丢。故内层只须覆盖每个所得真窗和切口，证明各纤维 \(H\le28Z/3\)，再加回原 \(Z\) 即矛盾（不逐单条外序要求这个界）。
+
+**入口不靠旧键。** 窗深 \(a+b\le4\)，两端零，真 \(q_1\le\cdots\le q_4\) 且每窗 \(b<4\) 时 \(q_{b+1}\ge4-a\)。原低侧被补比较数 \(d_i\) 是同一真实分账，令 \(t_i=a_i+d_i\)。原真阻挡数最多为
+\[
+ B_{ij}=4-\min(a_i,a_j)-\min(b_i,b_j)+t_i-t_j.
+\]
+原强多数 \(i\to j\) 迫 \(B_{ij}\ge2\)，所以每对至少一向通过。满型 \(f_a=\#(a,4-a)\) 的 \(t\) 固定为 \(a\)，同型不重复。三类真楔 \((a,3-a),(a,4-a),(a+1,3-a)\) 皆有 \(t\in\{a,a+1\}\)；相同 \(t\) 的两枚在此楔双向至多1，故 \(n_a+f_a+f_{a+1}\le2\)。这些都是原反证门，而不是对任意裸真 W6 D9 窗加断言。任何一枚真 \(00\) 把 \(L_4<00<U_1\) 变成真分离，\(q4444\) 唯一；多枚真中心仍各有独立原实名席和真 \(c\) 因子。
+
+|实际真中心数|真窗—切口几何数|同原价承重的全路由|
+|---:|---:|---|
+|0|41138|[无00路线图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2ec69cec50a63254820a5f1e313bebe2366d10ad/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12317-L12333)，真混数0至4，各取属实的纯翼分法与真满数。|
+|1|4720|[唯一真00路线图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2ec69cec50a63254820a5f1e313bebe2366d10ad/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11191-L11206)，另五真正深，按真混数0至5；需要双深容量或满型不重的部位才使用相应门。三混两纯真分翼的[二次 Gamma/Bernstein 壳系数](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_TRUE_CENTER_THREE_MIXED_SPLIT_PURE_WINGS_PAPER_2026-12-12.md#L29-L82) 是固定13种有向角色对、非整窗签号；真 Gamma 形 \((2,1,1,3,3)\) 与两个被比较实名的同一系数卷积已[独立复核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_TRUE_CENTER_THREE_MIXED_SPLIT_PURE_WINGS_PAPER_2026-12-12.md#L126-L130)。|
+|2|1673|[二中心Beta矩母](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_REAL_CENTERS_FULL_PAPER_TOPOLOGY_2026-12-10.md#L3-L47)、[缺一极端与两极均在、含重复的真两支](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2ec69cec50a63254820a5f1e313bebe2366d10ad/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11264-L11275)、[真实中座 \(1+2+1\) 补段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d9abec5f517a1e62270138b0d8e5caee73447445/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12335-L12344)；真两中心15种位置对全入，统一原界 \(1817/195<28/3\)。|
+|3|474|[同真三中心强化 \(227/34\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2ec69cec50a63254820a5f1e313bebe2366d10ad/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11307-L11319)，亦可直接用下一行的多中心母。|
+|4、5、6|100／14／1|[多真实中心的共同势／余弦拓扑](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_TRUE_CENTRAL_ANCHOR_TOPOLOGY_THEOREM_W6_W10_2026-12-10.md#L3-L45)，对 \(k\ge3\) 原价 \(H/Z\le6(6-k)4/(k+5)\le9\)。|
+
+上表的 \(6982=4720+1673+474+100+14+1\) 与无00 \(41138\) 合为 \(48120\) 个规范真窗—\(q\) 几何（\(15626\) 个窗型多重集、不是 \(48120\) 条实名路径）。可不读旧账独立复出：从十五种真窗型取六的重数组，双端零和两个楔门筛选；对每实型 \(ab\) 先更新 \(Q_{b+1}\gets\max(Q_{b+1},4-a)\)（\(b<4\)），再计 \(Q_j\le q_j\le4\) 的非降四元组。几何数与[固定旧口径](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PROOF_GRADE_COVERAGE_2026-12-10.md#L1-L5)一致，但全部号由上表结构性母证明给出，而不以旧窗口键、筛结果逐行或 \(720\) 路逐次验号为前提。仍明用若干固定局部矩和 Bernstein 系数不等式，**不是无计算**、不抄成所有窗裸成立，也不外推宽度七及以上。这一无原键路线关闭的是**原 D9 宽六反证域**；Notes 不改变正式等级、覆盖计数或历史核。
