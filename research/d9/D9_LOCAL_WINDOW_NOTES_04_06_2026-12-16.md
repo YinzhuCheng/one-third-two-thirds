@@ -12168,3 +12168,28 @@ P=675+102r+22l+4\bigl(rl+\min(r,l)\bigr).
 **真实裁剪对照。** 真 W6 \(\Delta=9\) 的 \(D=(0,1,3,7,1,0,15,15,3,7,49,1073,3895,8063)\) 是 \(30/40\) 对 \(03/04\)、满22／浅12，\(q=1134\)。固定原实名路 \(5,4,8,9,6,7\)，同真 \(q\) 原全 \((Z,N,H)=(69087,(40143,54654,41118,50007,39818),614522)\)。其中真实 \(E=(0,10,11,1,2,3,12,13)\) 的原矩是 \((351,(234,351,210,267,210),4548)\)；仅把 \(A22\) 在此一图的真实左下限 \(L_2\) 伪换为 \(U_2\)，会多收真实 \(L_2\) 前的位置而错得 \(Z=420\)。单图的原率不等于该真实切内按原质量的整率，也不是母界反例。
 
 总 \(288+1032+463+334+412+42=2571\) 是这一形状经独立复核的定向路由，不是新增等级或净键，亦非整纯 \(2+2\) 或整宽六。
+
+### 宽六真无 \(00\)、纯 \(2+2\)、恰两真混窗：双浅2197与完整5426
+
+仅取原反证守卫下真无 \(00\)、左右各两枚实际正深纯窗、另两枚均是实际混窗。先处理两混都浅（11、12、21）；允许重型，但两个真实名字、各自长度因子和路径位置保持。沿用**同一固定原实名路径**、原权 \(5,6,6,6,5\)、真实同 \(q\) 外序权以及同缝阶乘；物理反射同步反转原路径，不以单个外词的率代替加权原律。
+
+记两翼各自浅纯的最小深为 \(d,e\)（每翼按实际最小深1、2、3有4、3、2个纯对；原满不重排44）。真 \(q\) 非降，\(q_1\ge4-d,\ q_{e+1}=4\)；混窗11、12、21分别施加 \(q_2\ge3,\ q_3\ge3,\ q_2\ge2\)。六个浅型多重集（包括重复）取各自真实交门。对固定**定向**纯对，\(d,e\) 对应的切数矩阵
+\[
+\begin{pmatrix}12&18&24\\18&33&49\\24&49&76\end{pmatrix}
+\quad\Longrightarrow\quad
+\begin{pmatrix}192&216&192\\216&297&294\\192&294&304\end{pmatrix},
+\]
+箭头表示乘两翼相应的真实纯对重数。例如双3时按 \(11^2,11+12,11+21,12^2,12+21,21^2\) 的六真门计 \(10,10,10,16,14,16\)：真实12与21并存时要同时保 \(q_3\ge3,q_2\ge2\)，不能把其16错借进14。其他项用同一非降切与短纯硬截止数，不读旧原键。
+
+| 双真浅混的真纯支 | 固定推导（同一原路径） | 定向数 |
+|:---|:---|---:|
+| 两翼均有深1且无4；两翼均有深1且实际有4 | [真双浅锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_DOUBLE_ANCHOR_PAPER_2026-12-12.md#L3-L26)、[实际极翼补充](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_DOUBLE_ANCHOR_EXTREME_PAPER_2026-12-12.md#L3-L37) | 108＋84 |
+| 恰一翼有深1，另一翼真双同深 | [实际对翼双02／03](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_RIGHT_TWINS_02_03_PAPER_2026-12-12.md#L3-L38) | 336 |
+| 恰一翼有深1，另一翼两深不等 | [真不等对翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_RIGHT_DISTINCT_PAPER_2026-12-12.md#L3-L43) | 480 |
+| 无深1，两翼都真同深双纯 | [真实两翼均双纯](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_OPPOSITE_TWINS_NO_ANCHOR_PAPER_2026-12-12.md#L3-L36) | 207 |
+| 无深1，恰一翼真同深双纯 | [真实双纯与不等翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_TWIN_DISTINCT_NO_SHALLOW_ANCHOR_PAPER_2026-12-12.md#L3-L52) | 578 |
+| 无深1，两翼均不等 | [真实双不等翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_BOTH_PURE_WINGS_DISTINCT_PAPER_2026-12-12.md#L3-L66) | 404 |
+
+**真最末可用外序。** 真 W6 \(\Delta=9\) 的 \(D=(0,1,3,7,1,0,15,15,7,3,49,1587,3895,8063)\)：真窗 \(30/40/03/04/12/21\)，\(q=1234\)，原示例实名路径 \(5,4,8,9,6,7\) 的同 \(q\) 总 \((Z,N,H)=(52050,(29968,44438,15527,44438,29968),394796)\)。真实 \(E=(0,10,1,11,2,12,3,13)\) 给 \((9,(6,9,0,9,6),84)\)；让 \(L_4\) 直到 \(U_4\) 后的外词质量为0，因为实际右03真迫 \(L_4<U_4\)，不能借另一枚实际04取消较短的真截止。单图与同 \(q\) 原矩不混用。
+
+[固定分割 L555–575](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L555-L575) 的三组真实路由至此分别核对：双浅2197、[一满一浅2571](https://github.com/YinzhuCheng/one-third-two-thirds/blob/756f516dff07f5d0e6bdb6efdb9ee833bab10991/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12150-L12170)、[双满658](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e98543effa895e38fafedec51b6e5f9b2fabfacc/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12079-L12103)，合 **5426**。只在真无00、恰两真混、纯 \(2+2\) 的原反证域穷尽；与旧纯 \(3+1\) 论证分开，不宣布整个无中心或整个宽六，历史账与等级不变。
