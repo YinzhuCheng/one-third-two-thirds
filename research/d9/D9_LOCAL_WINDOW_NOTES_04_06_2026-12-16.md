@@ -14257,3 +14257,18 @@ C_b=2b(k+2)-b(b-1)+k-b+3-(k-b)(k-b+1)/2,\quad C_{b+1}-C_b=3(k+1-b).
 **下界只用已签的保守8。** \(i\le j\) 时，在晚片将逆序两首真位置互换，保 \(v\) 秩、真 \(E\) 和左尾，得原配对率 \(\ge1/2\)。其余情况在晚槽人为把 \(i\) 放至 \(k+1\) 只加逆词，早款不变，故只下压。此时增加一个 \(y\) 的真槽编号 \(b_0\ge1\)：赢/逆数 \(P=(b_0+1)(k+2-b_0/2), Q=(k-b_0+1)(k-b_0+2)/2\)。因真秩在 \([\ell,\ell+3]\)，\(\Delta J_{\rm rank}\ge \ell(2P-Q)-3Q\)，\(\Delta J_0=2P-Q\)。连早款，数值最松 \(b_0=\ell=1\) 已有 \(\Delta\Phi\ge-17k^2/2+75k/2+98\ge17\)，所以剩下只需 \(j=1\)。原槽式给 \(J_0=k+3-k(k+1)/2\)，\(J_{\rm rank}=(\ell+1)J_0+2k+6-k\ell\)。于是 \(\Phi=(3\ell+8)J_0+20k+68+(k+16)\ell\)；\(1\le k\le5\) 至少112，\(k=6\) 只用 \(\ell\le6\) 得至少8，不声称更强真实上界或全 ord205。
 
 **旧固定紧晚真票恰22。** 真 \(H+(39,167,423,935,1967,4015)\) 的 \(k=6,i=7,j=1,\ell=5\)，晚区 \(Z=36,N=8,\sum r=270,\sum_{\rm hit}r=62\)，故 \(\Phi=-60-252+94+240=22\)，原全固定 \(E\) 矩 \((1157,393)\)，与[旧真紧晚校准](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0d25e90ecace819b358cf07173605b9ba84020da/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L14082-L14091)一致。裸形宽3；添四真共同顶后为W4，每固定真共顶序原矩仍同，全律才乘 \(4!\)。仅上述共同真域的原价纸笔，不取代原 F 或改任何目录。
+
+### W6 L90 覆盖图续记：两深闭合，三深首个待签门
+
+这是[原覆盖归并](https://github.com/YinzhuCheng/one-third-two-thirds/blob/737ebf1357424206ac0c2e25e0c1ccf9b9a0db69/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L14174-L14193)的续记，不另设总表。先由[原六反链外桥](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L9-L37)取同一原强多数实名路径，再按真实两侧序分纤；保六名、原 \(5,6,6,6,5\) 权及各纤维 \(Z\)，不在纤维重选路径。同型、同隙仍保各原名；只裁每原词都可唯一接回的前后缀，必要的15对阻挡仍按未裁原名。
+
+**域的五个互斥入口。** [既有全域导航](https://github.com/YinzhuCheng/one-third-two-thirds/blob/737ebf1357424206ac0c2e25e0c1ccf9b9a0db69/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12346-L12368)以真00数 \(0,1,2,3,\ge4\) 划为 \(41138,4720,1673,474,115\) 个规范窗—切口几何。有中心则 \(q4444\)；无真00入口内另有[按混窗数0至4的五个互斥子入口](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L549-L567)，各 \(2654,8940,14352,11104,4088\)，只合成41138，不能与全域五入口相加。
+
+**本批落在唯一真00。** [原40/02真双翼母 L88–92](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SINGLE_REAL_CENTER_BOTH_PURE_EXTREMES_PAPER_2026-12-10.md#L72-L94)的五行互斥：无真13时按额外深窗零、一、至少二分 L88／89／90；有真13时先保该实名，其余二窗全浅或仍有深分别为 L91／92。本续记只更新 L90；L89 的42格另有[同径归并](https://github.com/YinzhuCheng/one-third-two-thirds/blob/737ebf1357424206ac0c2e25e0c1ccf9b9a0db69/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L14001-L14019)。
+
+- **恰两额外深＋一浅：72/72 已独审。** 24个合法无序深对各乘浅10／01／11；旧三混母覆8格，新证明覆66格（交2格：31＋12／11、31＋21／11），并72。双20只从每条真实侧序裁低 \(n_L-4\) 个共同前缀后真正落在两20窗的纤维路由，不假定恒裁四位或固定 \(d_1=d_2=2\)。
+- **恰三额外深：13/52 已独审。** [旧13角色真分翼母](https://github.com/YinzhuCheng/one-third-two-thirds/blob/737ebf1357424206ac0c2e25e0c1ccf9b9a0db69/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12426-L12483)覆6格：12/12/21、12/12/31、12/21/21、12/21/22、12/21/31、12/22/31；本轮另外7格：30/20/12、30/20/02、30/20/21、30/20/22、30/20/20、30/02/02、30/02/12。这个快照只固定数学独审范围，不称逐格真矩均已归档。L90 此版并集 **85/124**，余39均是三深，不另计镜像或原键。
+
+**哪些仍读旧表。** 正式原项的 ID、来源与评级仍读[旧覆盖账](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L1-L28)及原横表；旧 ID 仅可核对原账，不能为新图补数学入口。已有全域母证明及原 L90 的固定余子式表保留承重；尚未在**本轮逐形替换**的39格继续引用旧 L90 统一矩/账界，不属新图独立消表，不是39个原键或39个未证正性问题。推导、数学独审、原项来源核验分别记；固定图回执不变更原结论、目录分级或原键数。
+
+**首个未闭替换门：30/02/21。** 含原40/02共六个真实窗为00、40、02、30、02、21，两个02保各自实名。固定各合法原真侧序和未裁15对必要阻挡，所用侧序实际 \(q4444\)；40在30与21之前，但不强加相邻或二者互序。须在同一原固定路径证明 \(28Z-3H>0\) 并以真 \(Z\) 汇合；额外真混只有21，不得借三真混母；作者推导待独审，本版不计。
