@@ -12313,3 +12313,21 @@ Q_j=87+19B+j(36+10B)+10\min(j,r)
 后两界来自实际 \(X\) 在 \(R\) 左、\(A\) 的真实左/共/右段；同 \(q\) 真 \(Z\) 加权保持。四个 \(X\) 仍占四个实名路径位置，各 \(X\!-\!X\) 弦的反对称矩为零。\(A,R\) 不邻时双端至多 \(5(1+2/7)\)，不双端至多 \(5+1\)；内邻两朝向 \(XARX/XRAX\) 分别至多 \(3+1+6\lambda,\ 6+1/2\)。实际起端 \(ARX/RAX\) 至多 \(5\lambda,\ -u\)，实际末端 \(XAR/XRA\) 至多 \(8,\ 6+5/2\)。故 \(28Z-3H\ge(5/2)Z\)，不调用旧四 \(10\) 的窗口价表。
 
 独复真 \(D=(0,1,3,7,15,7,7,7,7,7,743,1767,3815,8167)\)，实名 \(04/10/10/10/13/10\)，\(q3333\)，W6 D9，固定原路径 \((5,6,7,9,8,4)\)：同 \(q\) 全 \((10560,(5280,5280,5280,7260,7680),47760)\)，真实末带 \(j=4\) 的 \(E=(0,1,2,10,11,12,13,3)\) 为 \((192,(96,96,96,132,192),1392)\)。[固定总来源表](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L555-L562) 可核 \(4946+3994=8940\)；几何毛数不是评级净数。这只闭原真无中心的一混窗域，不替代其他混数、有中心或全 W6 的证明；不动原账。
+
+### 宽六原无真00：41,138 个定向几何的完整纸笔路由图
+
+入口只用 [原真外桥与同一分账](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L9-L29)。六个真窗均有 \(a,b\ge0,\ a+b\le4\)，无 \(00\) 时 \(\min a=\min b=0\) 必由不同真名见证，因此至少两枚分翼真纯窗，不可能有五或六混窗（并非从中楔数推出）。满深型 \(f_a=\#(a,4-a)\le1\)，相邻尖楔 \(n_a+f_a+f_{a+1}\le2\)，其中 \(n_a=\#(a,3-a),\,0\le a\le3\)，为原共同反证分账的必要门。真外切为 \(0\le q_1\le\cdots\le q_4\le4\)，每真窗 \(ab\) 且 \(b<4\) 时 \(q_{b+1}\ge4-a\)。
+
+以下几何数可以不读旧键直接复现：对 \(00\) 外的类型分别取非负重数之和六，按两端零和上述容量删项；令 \(Q_j=\max(\{4-a:\text{实际有 }(a,j-1)\}\cup\{0\})\)，为每项计四个非降整数 \(q_j\ge Q_j\) 的选择数，按混数和纯翼较大/较小人数归入唯一行。左右物理型直接枚举，故不重复乘镜像；可替换为按一朝向计数后同步反射整个原几何和原路径（相同两翼不能重算）。计数只是导航对照，不是窗口判号步骤。
+
+|真混数|两真纯翼占位|定向几何|实际承重的固定段|
+|---:|---|---:|---|
+|0|\(3+3/4+2/5+1\)|\(582+1200+872=2654\)|[零混共因子／发生权](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ZERO_MIXED_PURE_WINGS_PAPER_2026-12-12.md#L1-L104)，真双翼原界 \(9.08/9.27/7.78\)；旧986已在总数内。|
+|1|\(3+2/4+1\)|\(4946+3994=8940\)|[一混全母与四真 \(10\) 的直接补证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b3c951959085d3b1eac19cdedc3a403ae7494199/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12300-L12315)。|
+|2|\(3+1/2+2\)|\(8926+5426=14352\)|[真 \(3+1\) 三满数](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b76212045e40a348284665e4b9e34a6d55d1e010/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12024-L12043)、[真 \(2+2\) 三满数](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9fc4d7886299609c4db058bf0afb695a74827c28/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12172-L12195)。|
+|3|\(2+1\)|\(11104\)|[全浅与真满分流、同一原路径](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e37ca5fa74681342ca91e165ac85b28755ccaf12/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12288-L12298)。|
+|4|\(1+1\)|\(4088\)|满混 \(3008\)：[按真纯深、原路径及真端截断的母证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md#L958-L1004)；全浅 \(1080=964+116\)：[非全11四个局部母](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH_PROOF_GRADE_CROSSWALK_2026-12-10.md#L1006-L1020) 与 [真四11的直接加权界 \(90/11\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ce03866835125255a8be33ee207b35caa573fd6e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11396-L11404)。|
+
+四混的 \(3008\) 由真满数一/二/三各 \(1928/964/116\)；四混全浅的 \(116\) 与恰三满的 \(116\) **是不同房**。在真四 \(11\) 控制 \(D=(0,1,3,7,0,15,7,7,7,7,16,2007,4055,8151)\)，\(q0333\)、W6 D9，同原路径 \((4,6,7,8,9,5)\) 的全量 \((Z,H)=(41184,279840)\)；真实单带 \(E=(10,0,1,2,11,12,13,3)\) 有比 \(240/24=10\)，不反驳同 \(q\) 界。这一差别在各行均保留：使用真实完成量加权并保原实名固定路径的 \(5,6,6,6,5\)；任何旧键、净增数、目录最小值不用于判号。
+
+合计 \(2654+8940+14352+11104+4088=41138\)，与 [固定摘要](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L549-L563) 旧来源读回一致；此处是原无真中心域的针对此真窗几何的纸笔路由，不涵有中心或整个宽六，不写评级、不作历史累计加法。
