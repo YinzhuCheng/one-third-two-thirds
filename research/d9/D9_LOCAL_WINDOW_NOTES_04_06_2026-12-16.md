@@ -11904,3 +11904,23 @@ Q\ \ge\ (S+1)(11-2S)(6-S)/6\ \ge\ 0 .
 **真正等号。** \(D=(0,1,1,0,8,24,56,120,120,507,1019)\)，\(A=0..2,B=3..8\)，真 W4 \(\Delta=9\)。共同链 \(9<10\) 等齐 \(B\) 与 \(0,1\)，不等2。两个真实 \(B+C\) 投影都给 \(R=S=6,T=8\)，每个原 \((Z,N_{a<_{L}b},N_{1<_{L}2})=(224,70,140)\)，合 \((448,140,280)\)，恰最大尾向 \(5/8=2\cdot(5/16)\)。
 
 **原根或另一对的适用面。** 若 \(B\) 的真私极大名也各具局部度至多9，且 \(|B|\ge5\)，[末私名界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8680885faec8ec91e65f67e975fbf4a4db5c0831/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11730-L11744)单向给 \(\Pr(b<_{L}a)\ge |B|/(|B|+9)>1/3\)；若 \(|B|=4\) 且至少两真最大，则亦至少 \(1/3\)。这两类要么原根平衡，要么 \(a\) 的原先率至多 \(1/3\) 时其两叉尾平衡。若两个私侧都是三点真叉且四尾具该局部度，根不平衡时对先率低的一侧用分离即可。此为已独立复核的宽度无关局部引理，不覆盖其余私侧结构、不改等级。
+
+### 宽六无 \(00\)、真纯 \(3+1\)、恰一满一浅：4378 定向几何的完整原路由
+
+只取原反证守卫下的这一形状：无 \(00\)，四枚正深纯窗实际作 \(3+1\)，另外两枚分别是实际满混与实际浅混。物理反射把三纯翼移到左时，同时反转**同一已固定的实名路径**；原权 \(5,6,6,6,5\)、真切和真同缝阶乘保持。左纯深记成非降三位数，右真纯为 \(0b\)，\(b=1,\ldots,4\)。
+
+20个形式左三元组中，\(144,244,344,444\) 的两枚真40违反满窗不重，\(333,334\) 的三枚真窗占满后仍超 \((3,0)\) 楔 \(n_3+f_3+f_4\le2\)；排这六个后恰余下表14个。左 \(133,134,233,234\) 的两枚30或实际30＋40已吃足此楔，故排满31，只许满22／13；其余十个允许满31／22／13。浅窗始终是11／12／21。各组都保本来的完整反证容量，不以裸 \(\Delta\le9\) 代替这些守卫。
+
+| 左三深 | 固定证明母群 | 物理两向合计 |
+|:---|:---|---:|
+| \(111\) | [三枚实际10的独立短化附录](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_REAL_10_ONE_FULL_MIXED_PAPER_2026-12-12.md#L117-L165)（三名不合并，原路径界7.20） | 252 |
+| \(112,113,114\) | [双真10、第三纯不同](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_REAL_10_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L112)（界8.79） | 各252，合756 |
+| \(122,123,124\) | [真实10／20与第三纯](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TRUE_10_20_THIRD_PURE_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L53)（界8.91） | 各252，合756 |
+| \(222,223,224\) | [双真20：右01](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWIN_20_THIRD_PURE_RIGHT01_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L54)、[右02／03](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWIN_20_THIRD_PURE_RIGHT02_OR_03_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L57)、[右04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWIN_20_THIRD_PURE_RIGHT04_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L66)（分别6.15、8.54、9.32） | 各526，合1578 |
+| \(133,134,233,234\) | [深左30／30或30／40](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DEEP_LEFT_10_OR_20_30_30_OR_40_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L104)（短10为9.16，短20按右深用8.17／9.20） | 168／168／350／350，合1036 |
+
+若有真10，则 \(L_3<U_1\)，真实 \(q\) 只有前 \(j\) 个3、后 \(4-j\) 个4，\(0\le j\le b\)。实际外词 \(LLLU^rLU^{4-r}\) 仍取真实前缀 \(r\le j\)；右04可真有 \(r=4\)。固定 \(b\) 每个合法满／浅对给 \(b+1\) 切；成双方向得每左三型252或168。只有真20短翼时用真实双带：\(q_\ell\le2+[i<\ell]+[j<\ell]\)，\(0\le i\le j\le b\)，各实名窗须真非空；满13、浅11／12分别另约束 \(i\le3,1,2\)，浅21不加截，04仍保 \(j=4\)。固定物理方向随 \(b=1,2,3,4\) 的数是双20诸型的27／51／78／107，深左短20诸型的18／34／52／71。正是同一 \(Z\) 与原路径上的几何路由；三真10的短化只减真实第三名的一个区间因子，不减一个路径位置，不把分别归一的价格相减。
+
+**真实最末切。** 真三10、右04、满22／浅21的前驱闭包 \(D=(0,1,3,7,15,7,7,7,3,3,231,1767,4071,8167)\)，W6 \(\Delta=9\)，真实 \(q=(3,3,3,3)\)，\(E=(0,1,2,10,11,12,13,3)\) 是 \(r=4\)；按同一原示例路径 \(4,5,6,7,8,9\)，\((Z,N,H)=(288,(0,144,144,162,126),-1404)\)。深左真234、右04的[同一独立校准](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3684d41d72cc8cf2c05dd20207cabdae8e2aebc2/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11818-L11832)在 \(q=(2,2,2,2)\) 真有 \((i,j)=(4,4)\)；\(D=(0,1,3,7,15,3,0,1,3,3,227,1763,4067,8163)\)，\(E=(0,1,10,11,12,13,2,3)\)，同路径 \((399,(0,129,231,297,168),-1608)\)。这些只校准末切，没有宣称选的路径本身是真实反证多数路径。
+
+合 \(4378=252+756+(720+36)+1578+1036\)。[旧纸笔分割](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L573-L575)的720是锚母的新旧去重口径：36枚真实 \(01,10,20,30,A,B\) [已在旧两壳相位入账](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TRUE_10_20_THIRD_PURE_ONE_FULL_MIXED_PAPER_2026-12-12.md#L49-L55)，并非漏证或本次净增。此节完整的是**这个**真无中心、一满一浅、纯 \(3+1\) 的原守卫路由；不含零满、双满或全无中心／全宽六，不改目录与等级。
