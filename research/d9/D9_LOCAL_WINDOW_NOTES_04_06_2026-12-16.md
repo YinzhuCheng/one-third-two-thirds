@@ -13505,3 +13505,23 @@ p& q=p:\quad s=1,\ldots,5&q=6:\quad s=1,\ldots,5\\\hline
 **实 21/11/11。** 各保真实名 \(C00,X40,F02,M21,N11,N'11\)。真近隙形1、每翼三个真远隙合形3，吸一次真中心得到 \(\Gamma(2,1,1,3,3)\)。沿[真三混分翼母](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_ONE_TRUE_CENTER_THREE_MIXED_SPLIT_PURE_WINGS_PAPER_2026-12-12.md#L3-L13)与[13个已固定的解析角色系](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cae9881b2241a2e761d73c2b267ccfe69e74fa5f/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12426-L12483)，\(X\) 左 \(\alpha_X=1\)，\(M\) 左 \(\alpha_M=(L_3-L_2)/L_3\)、右 \(\beta_M=0\)，\(F\) 的真右远比例 \(\beta_F=(U_3-U_2)/(1-U_2)\)，两真11的 \(\alpha,\beta\) 都0。比例固定于真实父隙后再按原 Dirichlet 权和原 \(Z\) 混合，不能用固定比例或另抽独立样本代替。两真11名字、席位及同孔两名序留。故 \(H/Z\le232/25\) 在同一原固定路径与原权成立。真 W6 \(\Delta9\) \(D=(0,1,3,7,15,0,15,3,7,7,63,1983,4095,8191)\)，固定 \((8,9,7,5,4,6)\)，实际 \((Z,N,H)=(7568,(3784,3288,2370,5816,5306),16684)\)，五原有向路径余分子 \((0,18,328,0,0)\)。
 
 于是确切真40/02+一个额外真实深21+两个真浅窗有六多重集：[10/10](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6b31bb82e42bc634334c45bfdf5554958cb779ae/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13386-L13405)、[10/01、01/01和11/10](https://github.com/YinzhuCheng/one-third-two-thirds/blob/154254f9a5a350c62d40a5d02b5fdefb8ffefd90/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13465-L13483)及本节两叶。共同同径界 \(232/25\)，原留 \(28Z-3H\ge4Z/25\)。与[真实深12六叶](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d25883b16ec028569a7e6efc68b70c8db3157726/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13260-L13285)并列，**不**盖22、整个 L89、其它有中心族或等级。
+
+### W5 251/r1+r2：等正双屋、0/1/2强早的完整原母
+
+保[原两完整别名 ord1033/1034](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a0e250ca2a5935eba78f3d4b96f1f0ca732f6a7/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L826-L830)，\(p=h_7=h_8>0,\ h_0=h_1=h_2=0\)，固定每个真正完整 \(E\)，两原价各严格正。证明不允许物理根1或物理2晚；这不是等正的全部入口，尤其不是251整键。分支使用真实原[五反链首外门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f40978e31935dd9e3222572df8fecc3f7a28ddcb/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13072-L13081)而非扫描原键：\(h_3=0\) 直接接[真4/5/6全枝](https://github.com/YinzhuCheng/one-third-two-thirds/blob/31e646d1cead40b69f59570a7133bbfe91a27df5/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13437-L13464)。\(h_3>0\) 且两屋正帽，首真实外名漏3/7/8，五真反链迫它等5或6，即 \(\min(h_5,h_6)=0\)。若 \(h_6=0\) 用[真3/4/5全枝](https://github.com/YinzhuCheng/one-third-two-thirds/blob/eca89361fb65ee3d27faa960efa9e24bd52f744c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13484-L13493)，否则 \(h_5=0\) 用下述末枝。这些分支只是按原真实帽分域，未抹去首同码或重选 \(E\)。
+
+**末枝：5强早，真实3/4/6晚。** 令 \(v=3,A=4,S=6\)；实际 \(S\) 早，按原 \(E\) 裁此实选，接[3/4等正](https://github.com/YinzhuCheng/one-third-two-thirds/blob/738ecb6e4ea7de5acfe780fedd431e59c1e5d119/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13286-L13306)（4强早按该段已有互补支）；实际 \(S\) 晚而 \(v\) 早，只用[4/6相应真实 \(S\) 孔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/85e9910d9fa9bcf59eb5e7e1dd3b8792ba9903d/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L13406-L13436)，不重复旧含实际6早的整枝下界。现在只新增 \(v,S\) 双真晚：固定它们原实际正孔 \(j,s\) 和同raw实名顺序。若真实 \(A\) 也晚于外序首，设其实际正孔 \(i\)、\(M=p-i+1\)；屋都是4的真后继，只能恢复在它的原后侧。两屋真细窗与短屋在 \(S\) 前的真切分别是
+\[
+ m=M+[A<v,\ j\le p]+[A<S,\ s\le p],\qquad
+ x=\begin{cases}0,&S<A,\\ \min(p,s)-i+1+[A<v<S,\ j\le p],&A<S.\end{cases}
+\]
+同raw各实际名真裂一次且保每种实际前后；屋同细孔的两实名序仍保。裸早0/1/2/5有4词（\(0<2<5\) 插1），原两屋真窗等长，互换占位保实际母盆给两重项各 \(3Z/2\)。原两价在真4晚布局中各为
+\[
+ 6(m+1)\big((2[A<v]-1)m+2x\big).
+\]
+
+负值必 \(v<A\) 且 \(j\le i\le p\)。若 \(S<A\)，\(s\le p\)，负量 \(6M(M+1)\)；若 \(A<S,s>p\) 则 \(x=m\) 不负；若 \(A<S,s\le p\)，\(m=M+1,x\ge1\)，负量至多 \(6(M+2)(M-1)\le6M(M+1)\)。固定该**同一真实 \(E,v/S\) 布局**，每个 \(i\) 至多一负盆，只有 \(i=s\) 可再有另一个同raw真负序，补额至多 \(6(p+2)(p-1)\)。故真总债至多 \(2p(p+1)(p+2)+6(p+2)(p-1)\le588\)，且有债必 \(j,s\le p\)。
+
+只用同一真实 \(E,v/S\) 布局中 \(A\) 真早、两屋真晚的小盆：\(v,S\) 与屋均真不比，各裂一次实窗，同raw也不合一名，共 \(p+2\) 切；每屋切对另一有 \(p+3\) 个真实名恢复。真九裸早词且 \(A<v\)，三轻价扣完不负，重项银行至少 \((27/2)(p+2)(p+3)\)，扣真债仍至少 \((p+2)(-2p^2+11p/2+93/2)>0\)。这笔只用于该原母，不跨其它外序或同孔反序；若无债，其余真盆非负而原早4窗有正款。由此终枝正，合上述真实宽门得到0/1/2强早的完整等正母。
+
+**真支付控。** \(D_{\rm abs}=H+(39,623,1647,3695,7791,16383,32767,65535,131071,262143)\)，\(E=(9,\ldots,18)\)，W5 \(\Delta9\)，\(h=(0,0,0,1,5,0,1,5,5)\)，完整 \(K_v=H+F_{39}\)，两真屋序同最小尾 \(23,23,39\)。实际 \(v<S\) 同raw1，早4双晚屋小盆真矩 \((504,504,0,144,252,144,252)\to1188/1188\)；两真实坏组分别 \(-420,-168\)，合真矩 \((448,0,0,28,224,28,224)\to-588/-588\)。同一真 \(v/S\) 序整1971/1971，反序另2037/2037，原全 \(21168/9902/6240/3223/10584/3223/10584\to26343/26343\)。只0/1/2强早、等正两屋母结；真实根/物理2可晚仍未在本节覆盖，三目录与整键F不动。
