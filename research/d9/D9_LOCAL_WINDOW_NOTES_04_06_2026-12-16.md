@@ -11963,3 +11963,23 @@ J=399+60r+\sum_{j=1}^{s}
 因为两倍分子减分母为 \(16-c^2\ge0\)，两倍分母减三倍分子为 \(3c^2+12c+4>0\)。按真实原恢复数合回，固定真 \(b_2\) 不随投影而换名。
 
 另一个真 W5 \(\Delta=9\) 模型 \(D=(0,1,3,0,8,24,24,24,249,249,249,249)\) 中 \(b_2=4\)、共同四名真两两不比：\(6\cdot24\) 个真投影各给 \((Z,N)=(200,100)\)，原整 \((28800,14400)\)。与真 W2 的链形控制都达下界 \(1/2\)。本节仅此真共同结构、同一个真实第二名的已独立复核引理，不声称全部 A3 私链、全部两根或全宽，不改等级。
+
+### 宽六无 \(00\)、真纯 \(3+1\)、双真满混：1376 定向几何的完整原路由
+
+只取原反证守卫下的这一形状：真无 \(00\)，四枚正深纯窗实际作 \(3+1\)，另两枚均是真满混且型不重复。与[一满一浅的4378路](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4c14ce5079e29155f6563a1eafc8edcc8b517048/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11908-L11926)分开。三纯置左后，仍以同一真实六实名路径和 \(5,6,6,6,5\) 权取 \(H\)，保真实同缝重数；物理反射同步反转原路径，不选更好的一条。
+
+用非降左纯深的三位数记型。原满窗不重排 \(144,244,344,444\)，原 \((3,0)\) 楔 \(n_3+f_3+f_4\le2\) 排 \(333,334\)，故下表恰为余14型。\(133,134,233,234\) 已有两枚真30或一枚真30和一枚真40，排满31，只余 \(22+13\)；其他十型三种不同满对 \(\{31,22\},\{31,13\},\{22,13\}\) 均合法。这里用的是原共同反证护栏，不说裸 W6 D9 禁止这些窗。
+
+| 左三深 | 固定母证 | 右深 \(b=1,2,3,4\) 的两向数 | 小计 |
+|:---|:---|:---|---:|
+| \(111,112,113,114\) | 双真10：[右01／02](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md#L3-L13)、[右03／04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_DOUBLE_10_PLUS_PURE_RIGHT_03_OR_04_PAPER_2026-12-12.md#L3-L17) | 48／72／96／120 | 336 |
+| \(122\) | [真10／20／20，所有右纯](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_10_20_20_ALL_RIGHT_PAPER_2026-12-12.md#L3-L58) | 12／18／24／30 | 84 |
+| \(222,223,224\) | 双真20：[右01／02](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_01_OR_02_PAPER_2026-12-12.md#L3-L19)、[右03](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_03_PAPER_2026-12-12.md#L3-L19)、[右04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_DOUBLE_20_PLUS_PURE_RIGHT_04_PAPER_2026-12-12.md#L3-L17) | 54／108／180／258 | 600 |
+| \(123,124\) | [真10／20／30或40，所有右纯](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_10_20_30_OR_40_ALL_RIGHT_PAPER_2026-12-12.md#L3-L80) | 24／36／48／60 | 168 |
+| \(133,134,233,234\) | [真深30／30或30／40，短10或20](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_DEEP_LEFT_10_OR_20_30_30_OR_40_PAPER_2026-12-12.md#L3-L82) | 20／36／56／76 | 188 |
+
+有真10时，真 \(q\) 为先3后4，首段长度 \(\le b\)。短20且无10时，\(q\) 非降、取2至4，若 \(b<4\) 则 \(q_{b+1}=4\)，出现真13才须 \(q_4\ge3\)。实际双带 \(LLU^iLU^{j-i}LU^{4-j}\) 则须 \(0\le i\le j\le b\)、\(q_\ell\le2+[i<\ell]+[j<\ell]\) 且各真窗非空；真13的 \(i\le3\)，绝不把所有04的真 \(j=4\) 裁掉。计数上，短10每个定向满对有 \(b+1\) 个真切；短20有 \(\binom{b+2}{2}\) 个，含13在 \(b=4\) 时少一个。等深的不同纯名仍各保自己的真实路径行列。
+
+**真末图与同 \(q\) 原权。** 真 W6 \(\Delta=9\) 模型 \(D=(0,1,3,7,15,3,0,1,3,7,227,1251,3555,8167)\)，窗 \(04/20/40/30/22/13\)，\(q=2223\)，固定原实名路径 \(6,7,5,8,9,4\)。实末带 \((i,j)=(3,4)\)，\(E=(0,1,10,11,12,2,13,3)\) 的原 \((Z,N,H)=(78,(46,50,54,78,78),1240)\)，单 \(E\) 的 \(H/Z\) 超过母证界。全体同一真 \(q\) 可用外序以各自原质量合回是 \((76488,(43396,45440,52329,52368,56796),661900)\)，不构成有效母证的反例。若无真13，\(i=j=4\) 也可实出：\(D=(0,1,3,7,15,3,0,3,1,3,227,1507,4067,8163)\)，窗 \(04/20/40/20/31/22\)，\(q=2222\)，原示例路径 \(4,5,6,7,8,9\) 在 \(E=(0,1,10,11,12,13,2,3)\) 给 \((372,(0,123,249,186,242),-1300)\)，不与前一条路径混算。
+
+合1376是这个原范围的真定向几何，不是新增净数。[旧分割](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L573-L575) 中邻组阶段156是毛168扣旧 \(01/123\) 的12，已收的不重记；[同一旧源集合核对](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_10_20_20_ALL_RIGHT_PAPER_2026-12-12.md#L56-L58)仅用于来源、不作切或路径判号。本节不含零满、一满、二加二或整无中心／整宽六，不改等级。
