@@ -11888,3 +11888,19 @@ G_z=2+15c+(-4+6c)(B+[z\le r])+6\beta\quad(z>0).
 **真校准。** 真 W5 \(\Delta=9\)：\(H+(9,137,393,905,1929,4031,8191\times5)\)，自然实名 \(E=(7,\ldots,17)\)，帽 \((0,5,5,0,5,5,6)\)，完整真 \(K_3=H\)。对 r3，固定真实孔5内 \(2<X<4\)，\(Y\) 在 \(X\) 后有三实际细位（孔5内两位、孔6一位），各 \(-6\)；固定同孔 \(Y\) 紧前 \(X\) 的实位给21，此底 \(m=6\)，真净3。原全矩 \((9450,1932,8818,258,4074,232,5376)\)（\(Z,N_{10},N_{34},N_{53},N_{65},N_{63},N_{56}\)），原整13488／17316。该负桶说明需要同底付款而非逐真位全正。
 
 **互斥完备分割。** 对[冻结原项](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d60b0ac4fdf7fba543c226c6a64adbc9bcc1624c/research/d9/D9_ACTIVE_PROOF_EVIDENCE_INDEX.md#L1158-L1169)，完整物理 \(K_3\)、真帽与真边保持。按 \((h_5,h_6)\) 先分[均零](https://github.com/YinzhuCheng/one-third-two-thirds/blob/38e332144d0c089bc4f0da847c096bf13ca98fb9/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11700-L11728)、[仅6正](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9f76afd753231c1c7d969dbd6e64b4a859c1fa20/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11746-L11777)、[仅5正](https://github.com/YinzhuCheng/one-third-two-thirds/blob/88a79c1ea84f5198462ec89d918f52596586a751/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11781-L11795)、双正。双正按 \(h_3=0\)（本节）、\(h_3>0,h_4=0\)（[实际2早晚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/bb5fb3d8e18b6a7a9748029a96305e71428e6696/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11855-L11874)）、\(h_3>0,h_4>0\)（[四帽俱正](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d60b0ac4fdf7fba543c226c6a64adbc9bcc1624c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11834-L11853)）分尽；晚段的真实首码同7按原规范保留，不能把4零段的物理2误锁早。所有分段都证各自**原**价，不选替价。合得每个同 \(E\) 的 \(J_3,J_4\ge232\)，同一真实 \(H+(127\times5)\) 同时达232；两完整原别名仍属一键。六段数学及原项来源已分别独立核准，正式等级以活索引为准。
+
+### 三点真私叉的尾向分离：任意非空对侧
+
+在[A3 真叉／B5 的严格分离](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4d1b9950a527b3675e3792959b170c635d342252/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11797-L11816)中，现保恰两真根 \(a,b\)、私侧 \(A=\{a,x,y\}\) 为真叉，\(B\) 可为任意非空真私理想，内部与共同部不限。只在两叉尾 \(x,y\) 各要求真实不可比度至多9，即有
+\[
+\max\{\Pr(x<_{L}y),\Pr(y<_{L}x)\}\ \le\ 2\Pr(a<_{L}b).
+\]
+仍固定完整真 \(V=B+C\) 和 \(R\le S\le T\le8\) 三实际截止，沿原式同 \(V\) 数真实命名尾向与实际 \(a\) 首并按原恢复数回积；不再用 \(R\le5\)。将 \(R\) 提到 \(S\) 只减 \(Q\)，因两个和式的新增项皆非负且 \(Z_0\) 严增。此端 \(Z_0=\binom{S+3}{3}, L_0=N_0=\binom{S+2}{2}\)。\(S=0,1\) 下界分别为3、8；\(2\le S\le8\) 时取 \(w=T-S\le8-S\) 的最坏端点得
+\[
+Q\ \ge\ (S+1)(11-2S)(6-S)/6\ \ge\ 0 .
+\]
+局部零只在 \(R=S=6,T=8\)，故此普适版不能把弱界一律改成严格。原 \(B5\) 的 \(R\le5\) 仍保上篇严格界。
+
+**真正等号。** \(D=(0,1,1,0,8,24,56,120,120,507,1019)\)，\(A=0..2,B=3..8\)，真 W4 \(\Delta=9\)。共同链 \(9<10\) 等齐 \(B\) 与 \(0,1\)，不等2。两个真实 \(B+C\) 投影都给 \(R=S=6,T=8\)，每个原 \((Z,N_{a<_{L}b},N_{1<_{L}2})=(224,70,140)\)，合 \((448,140,280)\)，恰最大尾向 \(5/8=2\cdot(5/16)\)。
+
+**原根或另一对的适用面。** 若 \(B\) 的真私极大名也各具局部度至多9，且 \(|B|\ge5\)，[末私名界](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8680885faec8ec91e65f67e975fbf4a4db5c0831/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11730-L11744)单向给 \(\Pr(b<_{L}a)\ge |B|/(|B|+9)>1/3\)；若 \(|B|=4\) 且至少两真最大，则亦至少 \(1/3\)。这两类要么原根平衡，要么 \(a\) 的原先率至多 \(1/3\) 时其两叉尾平衡。若两个私侧都是三点真叉且四尾具该局部度，根不平衡时对先率低的一侧用分离即可。此为已独立复核的宽度无关局部引理，不覆盖其余私侧结构、不改等级。
