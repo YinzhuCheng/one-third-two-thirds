@@ -12020,3 +12020,24 @@ J=399+60r+\sum_{j=1}^{s}
 其中早 \(X\)、晚 \(T\) 的原初孔 \(Z,N_{54}=37,14\)，\(Y,T\) 同孔有两个实名序；双晚 \(X,T\) 的裸初孔有18词，同孔 \(X<T\) 保真，只让 \(Y\) 在允许的三处，\((1,2)\) 时 \(Y,X\) 同孔两序，而 \((2,2)\) 只许真 \(X<T\)。合 \((281,76,281)\) 给509；舍去其余晚 \(Y\) 词只减少正量。两组无交，整同 \(E\) 至少1141。
 
 **真锐。** \(H+(31,351,1023\times5)\) 真 W5 \(\Delta=6\)，自然实名 \(E=(8,\ldots,14)\)，真帽 \((0,0,0,0,0,2,1,2)\)，全部外点真等3故完整 \(K_3=H\)。实际 \(Y\) 早原 \((Z,N_{54},N_{46})=(638,262,374)\)，给632；晚 \(Y\) 就是上列六项，给509；整1141。仅此经独立复核的逆切片，不延至 \(h_4>0\) 且 \(h_6>0\)，不替1,701整有限核，也不改等级。
+
+### 宽六无 \(00\)、真纯 \(3+1\)、两个真混窗：零满3172与全片8926
+
+只取原反证守卫下真无 \(00\)、四枚实际正深纯窗为 \(3+1\)、另两枚为实际混窗的情况。把三纯翼放左时，物理反射同时反转**原同一实名路径**，保有向权 \(5,6,6,6,5\)、真实同缝阶乘与同 \(q\) 的实际加权 \(Z\)。两个混窗即使同型也保两真实名、两因子和路径中的两处；不把正的单带率当成整原路径率。
+
+零满时两混的真实型在 \(\{11,12,21\}\) 内，六个允许的无序型多重集（含重复）都保。原满窗不重复与 \((3,0)\) 楔仍排 \(144,244,344,444,333,334\) 六个左纯深型，余14个如下（123意为真实 \(10,20,30\)）：
+
+| 左纯深 | 真局部纸笔母与固定范围 | 定向几何 |
+|:---|:---|---:|
+| 重复10：\(111,112,113,114\) | [实际重复深1](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SAME_WING_REPEATED_PURE_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L7-L81) | 各168，共672 |
+| 重复30：\(133,233\) | [真实双30及原端价](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SAME_WING_REPEATED_PURE_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L81-L144) | 168＋332＝500 |
+| 重复20：\(122,222,223,224\) | [真三20与实际深轴补全](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SAME_WING_REPEATED_PURE_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L153-L259) | 168＋332＋332＋332＝1164 |
+| 三纯互异：\(123,124\) | [真10／20／30或40](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_THREE_PURE_SAME_WING_PAPER_2026-12-12.md#L3-L35) | 168＋168 |
+| 三纯互异：\(134\) | [真10／30／40的完整各边符号证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_THREE_PURE_103040_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L3-L314) | 168 |
+| 三纯互异：\(234\) | [真20／30／40及实际双带](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_SAME_WING_203040_PAPER_2026-12-12.md#L3-L51) | 332 |
+
+重复合2336，互异合836。短10时真实 \(q\) 是先3后4（3的个数 \(j\le b\) 对于右纯 \(0b\)），实际 \(LLLU^rLU^{4-r}\) 只取 \(r\le j\) 的真实前缀，04可真有 \(r=4\)。每混对固定方向有 \(\sum_{b=1}^4(b+1)=14\) 个切，六对两向得168。短20且无10时，双带真实条件 \(q_\ell\le2+[i<\ell]+[j<\ell]\)、\(0\le i\le j\le b\)；若有真11，则 \(q_2\ge3\)，否则有真12才加 \(q_3\ge3\)，双21不另截。真窗空时权为0，不伪造早 \(L_3<U_2\)。每 \(b\) 单向18／33／49／66，两向共332。在这些真带上用各母的实际行列与端价，不重选原路径或做旧原键符号扫描。
+
+**真 04 末带。** 真 W6 \(\Delta=9\) 的 \(D=(0,1,3,7,15,3,0,1,3,3,227,2019,4067,8163)\) 具实际窗 \(04/20/40/30/21/21\)，\(q=2222\)，固定实名路径 \(6,7,5,8,9,4\)。真 \((i,j)=(4,4)\) 的 \(E=(0,1,10,11,12,13,2,3)\) 得 \((Z,N,H)=(336,(194,206,207,168,336),2864)\)；按真实原质量合全体同 \(q\) 外序得 \((63720,(35880,37320,39015,31860,57945),452430)\)。仅校准实末图，不另假定该路径是真反证多数路。
+
+**计数与范围。** 重复形旧阶段的516＋500＋988＝2004来自[首两重复组](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SAME_WING_REPEATED_PURE_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L140-L144)和[重复20及汇总](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_SAME_WING_REPEATED_PURE_TWO_SHALLOW_MIXED_PAPER_2026-12-12.md#L253-L259)，非2336的同口径，也不另加；[旧固定依据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L573-L575)与互异836相合。于是零满3172、[一满一浅4378](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4c14ce5079e29155f6563a1eafc8edcc8b517048/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11908-L11926)、[双满1376](https://github.com/YinzhuCheng/one-third-two-thirds/blob/38a36418fcf8d8b77c025b1c182cc434e552d9f6/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11967-L11985)，合 **8926** 个定向几何。互斥三段在这个**恰两真混／纯3+1／真无00的原反证范围**路由完备，不含纯2+2、整个无中心区或整个宽六；不是原键净增或等级变化。
