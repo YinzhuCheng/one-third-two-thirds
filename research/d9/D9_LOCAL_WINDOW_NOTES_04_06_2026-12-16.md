@@ -12075,3 +12075,29 @@ j\backslash M & 1 & 2 & 3 & 4 & \text{统一下界}\\\hline
 **真负子桶。** \(H+(9,351,863,1887,3935,8031,16383\times5)\) 真 W5 \(\Delta=9\)，完整 \(K_3=H\)，自然实名 \(E=(8,\ldots,18)\)，帽 \((0,1,1,0,1,6,1,6)\)。原全 \((Z,N_{54},N_{46})=(4716,1471,2799)\) 给3378；真 \(R,Y\) 都晚的合矩 \((1396,549,754)\) 给1117。其内 \(R,Y,1,2\) 皆实在孔1、\(T\) 在孔6、\(X\) 在孔2至6的一组真实 \((25,0,15)\) 给 \(-5\)。它反逐桶非负，非全原价反例。
 
 **完整规范真域合并。** 保物理真实末码39（规范键的71是另一标号层），真实 \(K_3\) 原 \(h_0=0\)，若 \(h_3>0\) 则首外真码 \(\ge39\) 并含同码，D9 帽 \((8,6,6,3,4,6,5,6)\) 与真边单调；外序 \(E\) 全部真实、包括空。先取原[顺切 \(h_6\ge h_5\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1a61611e991b46f14495b99ceb3458cce1bfd277/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L8549-L8561)：原负词 \(Y<R<X\) 交换其实际 \(X,Y\) 位置，保同一 \(E\) 和真 \(X<T\)（\(X\) 提早）、\(Y\) 的实际后移不超原 \(X\) 帽；可逆地配到原 \(+4\)，二词合2，未配词至少1。真同码39仍保留，例如原 \(H+(39,511\times5)\) 的实同码、帽 \(h_5=0\) 属这顺切（包括帽相等）。真逆切 \(h_6<h_5\) 的四互斥片为：[\(h_6=0,h_4=0\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7a5689e665b9b3cd0790c84dbcadeb9a0e476b18/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11928-L11951)、[\(h_6=0,h_4>0\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e762cd5ce1864ab652a6fcedc5e4e42caff85468/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11987-L12008)、[\(h_6>0,h_4=0\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e479b8fa40044945fa1b03b298814c09dcc47cd7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12010-L12022)、以及本节 \(h_6,h_4>0\)。五片各在同一个真实 \(E\) 内证明原 \(J>0\)，不更换评分，不借有限表证明。本键原数学与原项身份已分别独立复核；正式等级以活索引为准。
+
+### 宽六真无 \(00\)、纯 \(2+2\)、两真满混：658 定向几何的原路由
+
+只取原反证守卫下无真00、左右各两枚真正深纯窗、余两枚为两个不同真实满混的情况。不并入[纯 \(3+1\) 的8926](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b76212045e40a348284665e4b9e34a6d55d1e010/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12024-L12043)。全程保原六实名（同型亦不合名字）、固定原路径及 \(5,6,6,6,5\)，真正同 \(q\) 外序按原 \(Z\) 与实际同缝阶乘合回；物理反射同时反转原路径。
+
+设左右纯翼的真实最小深分别为 \(d,e\)（每翼纯对 \(11,12,13,14,22,23,24,33,34\)，原满窗不重去掉44）。真桥给 \(q_1\ge4-d,\ q_{e+1}=4\)，且 \(q\) 非降：前 \(e\) 项取 \(4-d,\ldots,4\)。因 \(d,e\le3\)，满31的真桥 \(L_1<U_2\) 与满13的 \(L_3<U_4\) 已满足，满22的 \(L_2<U_3\) 也由 \(d\le2\) 或 \(e\le2\) 保（双3本就不容两满）。故几何切数为 \(\binom{d+e}{d}\)。原反证楔在左最小3时禁31、右最小3时禁13，双3只剩22，不能取两枚不同真满。这是原保护域，不当作裸 W6 D9 几何禁形。实际定向 \(d,e=1,2,3\) 的矩阵为
+\[
+\begin{pmatrix}96&108&32\\108&162&60\\32&60&0\end{pmatrix},
+\]
+其中最小深为1、2、3的每翼分别有4、3、2个纯对；两翼最小都不为3时三个不同满对皆可，恰一翼3只一对。按本矩阵或下表合均为658。
+
+| 同一真实几何家族 | 固定纸笔母 | 定向数 |
+|:---|:---|---:|
+| 两翼都真有深1 | [双真浅锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DOUBLE_SHALLOW_TWO_FULL_MIXED_PAPER_2026-12-12.md#L5-L89) | 96 |
+| 恰一翼真有深1 | [单真浅纯翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DOUBLE_FULL_ONE_SHALLOW_PURE_WING_PAPER_2026-12-12.md#L5-L55) | 280 |
+| \(22\mid22\) | [真双20／双02](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_MIXED_TWINS_20_02_PAPER_2026-12-12.md#L3-L65) | 18 |
+| \(22\mid23,24\) | [双20与02／03或04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_20_TWINS_02_03_OR_04_PAPER_2026-12-12.md#L3-L69) | 72 |
+| \(22\mid33,34\) | [双20与03／03或04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_20_TWINS_03_03_OR_04_PAPER_2026-12-12.md#L3-L54) | 40 |
+| \(23,24\mid33\) | [双30与02／03或04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_30_TWINS_02_03_OR_04_PAPER_2026-12-12.md#L3-L67) | 40 |
+| \(23\mid23,24\) | [20／30与02／03或04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_20_30_RIGHT_02_03_OR_04_PAPER_2026-12-12.md#L3-L72) | 54 |
+| \(23,24\mid34\) | [20／30或40与03／04](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_20_30_OR_40_RIGHT_03_04_PAPER_2026-12-12.md#L3-L64) | 40 |
+| \(24\mid24\)（余组） | [20／40与02翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DUAL_FULL_LEFT_20_40_RIGHT_02_WING_PAPER_2026-12-12.md#L3-L64) | 18 |
+
+表中左右纯对用无向写法，定向数已收两个物理方向而不重复同型。深组282；[旧固定分割](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L557-L572)的末母毛90含先收的72，故不交余组只18，不把旧重交当新接收。
+
+**真原加权校准。** 真 W6 \(\Delta=9\) 的 \(D=(0,1,3,7,1,0,15,15,3,7,49,1073,3455,8063)\) 为 \(30/40\) 对 \(02/04\)、满22／13，\(q=1144\)。固定实名路径 \(5,4,8,9,6,7\) 的同真 \(q\) 全原 \((Z,N,H)=(61296,(35544,48374,39648,33480,40056),497736)\)；实际一条 \(E=(0,10,11,1,2,3,12,13)\) 原 \((300,(200,300,204,150,213),3578)\)，逐 \(E\) 比值可高于母证界，但母证用同一原路径的同真 \(q\) 加权，故不能据逐 \(E\) 否定它。只收真纯 \(2+2\) 的双满路由，不连零满、一满、整个无中心或全宽六，不改目录和等级。
