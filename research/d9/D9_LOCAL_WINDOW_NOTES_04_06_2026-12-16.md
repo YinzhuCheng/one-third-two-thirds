@@ -12146,3 +12146,25 @@ P=675+102r+22l+4\bigl(rl+\min(r,l)\bigr).
 **真锐与完整规范。** [旧原项的不同物理真控制](https://github.com/YinzhuCheng/one-third-two-thirds/blob/06427e0e6715c2ae3e08c04ff7ea05afb81f4279/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L8834-L8838)：早 r6 真 \(H+(191,511\times5)\)、早 r8 真 \(H+(223,511\times5)\)，皆 W5 度6，实际 \(E=(8,\ldots,13)\)，两原分别为697／883和883／697，不是同偏序两价相等。晚 r6 真 \(H+(183,511\times5)\)（度7）给807／1059。另取独核的新晚 r8 真 \(H+(215,255,55,2047\times5)\)，W5 度8，真实 \(E=(8,9,10,11,\ldots,15)\)；规范完整 \(K_3\) 的最小实名序是 \(01234567,10,8\)，动态尾码 \(23,55,215\)（物理5再6，不把实际 \(E\) 等同规范扫描余序）。同 \(E\) 原矩 \((Z,N_{45},N_{67},N_{46},N_{57})=(465,373,290,350,229)\)，两原为1059／807。不能删去真55或将单裸215误作 r8 的规范锐例。迟3时此局部零门真首等 \(A,S\) 故大于23；既有完整原域的真实同码23仍保留。
 
 这里只记上述各自零屋逆切、真实 \(h_4=0\) 的纸笔段，未合并两原价或覆盖其余逆切，不退各旧2,526帽承重原义务，不改 F。
+
+### 宽六真无 \(00\)、纯 \(2+2\)、一真满一真浅：2571 定向几何
+
+只取原反证守卫中左右各两枚真实正深纯窗、另两枚恰为一真满混和一真浅混，且没有 \(00\)。与[纯 \(2+2\) 双满658](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e98543effa895e38fafedec51b6e5f9b2fabfacc/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12079-L12103)分开。六个真实名字、原固定路径与 \(5,6,6,6,5\) 权保持；反射实体时同时反转原路径。同一真实 \(q\) 的外序按各自原 \(Z\) 和真实同缝阶乘合权，不先对单外序判号。
+
+令 \(d,e\) 为两翼各自较浅的真实纯深；每翼按 \(d=1,2,3\) 有4、3、2种纯对（44由原满窗不重排）。真实切 \(q\) 非降，\(q_1\ge4-d,\ q_{e+1}=4\)；真实混窗 \(ab\) 加 \(q_{b+1}\ge4-a\)。原反证楔令左最小3时不能取满31、右最小3时不能取满13。因而对**每个固定左右纯对**，原定向几何数依 \(d,e=1,2,3\) 为
+\[
+\begin{pmatrix}18&27&24\\27&51&52\\24&52&42\end{pmatrix};
+\]
+乘两翼实际纯对重数得 \(\begin{pmatrix}288&324&192\\324&459&312\\192&312&168\end{pmatrix}\)。重要差别是双3角**仍可真出**：只余满22，而浅11／12／21各加 \(q_2\ge3,\ q_3\ge3,\ q_2\ge2\)，分别有10／16／16种切；满22的 \(q_3\ge2\) 已由这些浅窗条件给出。不能从双满的角落空性借排。
+
+按[固定旧分割 L558–572](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_PAPER_COVERAGE_DISJOINT_BASIS_2026-12-12.md#L558-L572)核查的六组互斥路由及母证如下；这里按实际纯对分，而非重算旧 ID：
+1. 两翼真有深1，288：[双浅锚母的单满扩展](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DOUBLE_SHALLOW_TWO_FULL_MIXED_PAPER_2026-12-12.md#L96-L105)、[原两端与旧来源](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_DOUBLE_SHALLOW_TWO_FULL_MIXED_PAPER_2026-12-12.md#L187-L200)。
+2. 恰一翼真有深1，\(4\times258=1032\)：[实际10翼四种成对纯窗与最后合并](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWIN_10_NONSHALLOW_RIGHT_ONE_FULL_MIXED_PAPER_2026-12-12.md#L7-L409)，不省略真实不等纯窗的有向矩。
+3. 双翼非浅，先取实际双20，463：[原双20与真实2维切](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md#L9-L93)、[来源分档](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md#L140-L142)。
+4. 余实际双30，334：[真双30的三索引图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md#L149-L172)、[去已由反射收下的双20](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_NONSHALLOW_PURE_TWINS_ONE_FULL_MIXED_PAPER_2026-12-12.md#L244-L246)。
+5. 余不等纯对且有实际20，412：[双真纯弦与原端价](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_NONSHALLOW_DISTINCT_WINGS_ONE_FULL_MIXED_PAPER_2026-12-12.md#L7-L174)。
+6. 最后真 \(34\mid34\)，42：[唯一真满22与实际裁槽](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_BOTH_34_ONE_FULL_MIXED_PAPER_2026-12-12.md#L3-L16)、[保实际两端和中段的母证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_BOTH_34_ONE_FULL_MIXED_PAPER_2026-12-12.md#L73-L107)。
+
+**真实裁剪对照。** 真 W6 \(\Delta=9\) 的 \(D=(0,1,3,7,1,0,15,15,3,7,49,1073,3895,8063)\) 是 \(30/40\) 对 \(03/04\)、满22／浅12，\(q=1134\)。固定原实名路 \(5,4,8,9,6,7\)，同真 \(q\) 原全 \((Z,N,H)=(69087,(40143,54654,41118,50007,39818),614522)\)。其中真实 \(E=(0,10,11,1,2,3,12,13)\) 的原矩是 \((351,(234,351,210,267,210),4548)\)；仅把 \(A22\) 在此一图的真实左下限 \(L_2\) 伪换为 \(U_2\)，会多收真实 \(L_2\) 前的位置而错得 \(Z=420\)。单图的原率不等于该真实切内按原质量的整率，也不是母界反例。
+
+总 \(288+1032+463+334+412+42=2571\) 是这一形状经独立复核的定向路由，不是新增等级或净键，亦非整纯 \(2+2\) 或整宽六。
