@@ -14512,7 +14512,7 @@ K_{ij}=\min(l_i,l_j)(l_i-l_j)+\min(r_i,r_j)(r_j-r_i)+r_i l_j-l_i r_j
 | 02/30 | 9000 | 50400 | \(2178,0,942,0,1962,0\) | 80892 |
 | 02/31 | 10950 | 60516 | \(2844,0,1188,0,1600,0\) | 94308 |
 
-前三型 \(H/Z\le93/10\)，\(93Z-10U\) 最小1000；净五型 \(\le9\)，\(9Z-U\) 最小108（02/30，\(Z=9000,U=80892\)）。02/20在前三型，不在净五重复记。
+前三型 \(H/Z\le93/10\)，\(93Z-10U\) 最小1000；净五型 \(\le9\)，\(9Z-U\) 最小108（02/30，\(Z=9000,U=80892\)）。02/20在前三型，不在净五重复记。 **后发真同原Q入口：** 只在本L92实际X40/F02、三余全深且恰一真混（固定J13）时，余真实深纯对为[额02/02](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4681cc81f709bb0cbd0f6ef65d1ae080603ec966/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L20902-L20910)、[额02/20](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6bf5dec0af7a9e82365137f7b5d9074285809ddb/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L20912-L20926)、[额02/30](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dd68a8688703d699bdfaf5225a6a9bc68516897a/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L21004-L21012)、[额20/20](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3a185dba0da149cfa8485780b08fe8e5dbf6b119/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L20928-L20944)、[额20/30](https://github.com/YinzhuCheng/one-third-two-thirds/blob/568fa8bc21555f4b8d6ac09bdf8c9afa80732956/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L21014-L21034)五型，已各由同未裁实名 \(Q\)、同真侧序 \(q4444,Z\) 和原权证明，无须查这里的旧逐型价格。真额30由满X迫t3，双额30同档原排；右最深02排额03/04，不跨词加型。与\(d=2\)另有浅、三余全深另有混、其它守卫及旧净五部分均不并，原价、旧数与原评级照留。
 
 **其余含纯八型。** 只按现有真 \(t\) 范围排方向：若 \(C_{ij}+\max t_i-\min t_j<2\)，该方向不可能是原前向，故其正余不花费；未排除的方向只是上包，**不声称可同时实现**。改用 \(p_i=\max(0,\max_{j:\ i\to j\ {\rm 未排}} E_{ij})\) 以每个原实名一个实出位，\(U=P_*+6\sum_i p_i\)。例如12/30，\(J\to30\) 真 \(E=1844>0\)，但上界 \(3+1-3=1\)，故实原门禁止该方向；不能靠交换原路径处理。
 
