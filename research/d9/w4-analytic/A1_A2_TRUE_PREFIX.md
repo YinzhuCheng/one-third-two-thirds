@@ -867,3 +867,43 @@ int main(int argc,char**argv){for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){pi[i][j
 
 
 ```
+
+<a id="a1-b4-two-common-three-tail-minima-replay"></a>
+### A1/B4 true two C minima final fork-up residual; exactly three true C-tail minima
+Active full strict masks base [0,0,2,2,14,3,7], labels [a,b,B supported head,B other head,B top,W unsupported,W supported], residual fixed strong [1,0,2,3,6,5,4]. Each of 3 genuine tail minima full strict predecessor set in these seven is an ideal containing both roots and at least one W, no edges among tail mins. Sort literal parent masks, normalize equal masks in global candidate order only, width≤4 on full active. Freeze actual remaining C tail: no predecessor to active, cap counts early actual non-successors ≤9−active incomparable count, monotone on actual edges, roots0, min tailmin cap0 by first real suffix label (or empty all0). Uniform original frozen-order extension exact integer forward/back over ideal and tail rank, count later-label insertion, fixed global order nonnegative coefficient search only heuristic proposal, verify all integer dots. Independent 262 groups, 419815 distinct-per-group exact raw moment rows, 3809 normalized fixed orders, global max−21, no failure. Tail4 separately verified.
+```js
+const audit=()=>{const base=[0,0,2,2,14,3,7],pc=x=>x.toString(2).replaceAll("0","").length, Mx=1023, N=10, O0=[1,0,2,3,6,5,4],stats=[];
+const occ=Array.from({length:128},(_,i)=>i).filter(i=>(i&3)===3&&(i&96)&&base.every((d,j)=>!(i>>j&1)||(d&i)===d));
+const p5=Array.from({length:1024},(_,i)=>i).filter(i=>pc(i)===5);
+const dot=(a,b)=>a.reduce((x,v,j)=>x+v*b[j],0);
+function solve(A,Z){let n=A[0].length,B=A.map((x,i)=>x.map(v=>v/Z[i])),w=Array(n).fill(1/n);for(let t=0;t<3000;t++){let m=-Infinity,k=0;for(let j=0;j<B.length;j++){let q=dot(w,B[j]);if(q>m){m=q;k=j;}}if(m<-.00001){for(let c of [1e3,1e4,1e5]){let z=w.map(v=>Math.round(c*v)),M=Math.max(...A.map(x=>dot(z,x)));if(M<=0&&z.some(x=>x))return [M,z];}}let u=w.map((v,i)=>v*Math.exp(-.3*B[k][i]/Math.sqrt(t+5))),s=u.reduce((a,b)=>a+b,0);w=u.map(v=>v/s);}for(let i=0;i<n;i++)for(let j=i;j<n;j++)for(let a=1;a<=8;a++)for(let b=0;b<=8;b++){let m=Math.max(...A.map(r=>a*r[i]+b*r[j]));if(m<=0){let w=Array(n).fill(0);w[i]+=a;w[j]+=b;return [m,w];}}return null;}
+for(let mask of occ)for(let mask2 of occ)for(let mask3 of occ){if(mask>mask2||mask2>mask3)continue;let D=[...base,mask,mask2,mask3];if(p5.some(s=>D.every((d,i)=>!(s>>i&1)||!(d&s))))continue;
+ let U=D.map((_,i)=>D.reduce((m,d,j)=>m|((d>>i&1)<<j),0)), cap=D.map((d,i)=>9-(N-1-pc(d|U[i]))),P=[], rows=new Map(), orders=[];
+ for(let a=0;a<N;a++)for(let b=a+1;b<N;b++)if(!(D[b]>>a&1)&&!(D[a]>>b&1))P.push([a,b]);
+ function hs(O,active,f){if(active===Mx){orders.push(O);return;}
+ for(let i of [O0[f],7,8,9])if(i!==undefined&&!(active>>i&1)&&(active&D[i])===D[i]&&(i!==8||mask!==mask2||(active>>7&1))&&(i!==9||mask2!==mask3||(active>>8&1)))hs([...O,i],active|1<<i,f+(i===O0[f]));}
+ hs([],0,0);if(!orders.length)continue;
+ const ideals=Array.from({length:1024},(_,i)=>i).filter(m=>m<Mx&&D.every((d,k)=>!(m>>k&1)||(m&d)===d)), IR=[...ideals].reverse(); function moments(c){const H=Math.max(...c),len=H+1,L=new Float64Array(1024*len),F=new Float64Array(1024*len),z=(m,h)=>m*len+h;
+ for(let h=0;h<=H;h++)L[z(Mx,h)]=1;
+ for(let m of IR)for(let h=H;h>=0;h--){let q=h<H?L[z(m,h+1)]:0;for(let i=0;i<N;i++)if(!(m>>i&1)&&h<=c[i]&&(D[i]&m)===D[i])q+=L[z(m|1<<i,h)];L[z(m,h)]=q;}
+ let Z=L[0],X=Array(P.length).fill(0);F[0]=1;
+ for(let m of ideals)for(let h=0;h<=H;h++){let f=F[z(m,h)];if(!f)continue;if(h<H)F[z(m,h+1)]+=f;for(let i=0;i<N;i++)if(!(m>>i&1)&&h<=c[i]&&(D[i]&m)===D[i]){let q=z(m|1<<i,h);F[q]+=f;let W=f*L[q];for(let j=0;j<P.length;j++){let [a,b]=P[j];if(i===b&&(m>>a&1))X[j]+=W;}}}
+ if(Z!==F.slice(Mx*len).reduce((a,b)=>a+b,0))throw Error("den");rows.set([Z,...X].join(),[Z,X]);}
+ function cs(A){if(A.length===N){if(A[7]&&A[8]&&A[9])return;moments(A);return;}let i=A.length;for(let j=0;j<=cap[i];j++)if(A.every((v,k)=>!(D[i]>>k&1)||v<=j))cs([...A,j]);}cs([0,0]);
+ let V=[...rows.values()], Z=V.map(r=>r[0]),bad=[],max=-Infinity;
+ for(const O of orders){let X=V.map(([z,x])=>x.map((v,i)=>{let [a,b]=P[i];return 3*(O.indexOf(a)<O.indexOf(b)?v:z-v)-2*z;})),p=solve(X,Z);if(p)max=Math.max(max,p[0]);else bad.push(O);}
+ stats.push({mask,mask2,mask3,n:orders.length,rows:V.length,max,bad});
+}
+return {groups:stats.length,orders:stats.reduce((a,b)=>a+b.n,0),rows:stats.reduce((a,b)=>a+b.rows,0),bad:stats.filter(x=>x.bad.length),max:Math.max(...stats.map(x=>x.max))};};
+let a=audit(); console.log(a);
+if(a.groups!==262||a.orders!==3809||a.rows!==419815||a.bad.length||a.max!==-21)throw Error('independent mismatch');
+```
+
+<a id="a2-b4-true-three-leaf-star"></a>
+## Actual A2/B4 with B a true three-leaf star
+Private A actual chain a<α; B root b and three true incomparable heads. Freeze exact true C word, use only cap d=#original C names before first actual successor of each private head α,x,y,z (or true length sentinel). d≤5 from degree and each core name's four genuine disjoint private misses. With actual C nonempty first C must wait at least one head or length-five antichain with α,x,y,z; empty yields all caps0. This gives 671 necessary actual templates. Pad universal forced terminal C ranks if actual C ends within six; if longer, all heads already before rank sixth and true tail contributes unique continuation. Fixed global strong order on four heads, normalize actual star leaf physical names x<y<z and α at h=0,1,2,3. Same three adjacent original strong directions throughout each chamber. Their combined raw upper 6Z−3ΣN positive for all caps, no root score/upper required. Independent explicit 12-label ideal arithmetic below; exact margins [156,126,117,75]. Other actual B4 types not included.
+```js
+const audit=()=>{let P=[[0,1],[2,3],[2,4],[2,5],[3,4],[3,5],[4,5]],L=[[0,1,0,0,1,0,1],[0,1,1,0,0,0,1],[0,0,1,1,1,0,0],[0,0,0,1,1,0,1]],R=L.map(()=>Infinity),n=0;
+for(let q=0;q<6**4;q++){let d=[0,1,2,3].map(i=>Math.floor(q/6**i)%6);if(!d.includes(0))continue;n++;let masks=[0,0,1,2,2,2,...Array.from({length:6},(_,j)=>3|(j?(1<<(6+j))-64:0)|d.reduce((s,v,i)=>s|(v<=j?1<<(i+2):0),0))],M=4095,V=new Int32Array(4096),F=new Int32Array(4096);V[M]=1;F[0]=1;for(let S=M-1;S>=0;S--)for(let i=0;i<12;i++)if(!(S>>i&1)&&(S&masks[i])===masks[i])V[S]+=V[S|1<<i];let A=P.map(()=>0),Z=V[0];for(let S=0;S<M;S++)if(F[S])for(let i=0;i<12;i++)if(!(S>>i&1)&&(S&masks[i])===masks[i]){let T=S|1<<i;F[T]+=F[S];for(let j=0;j<P.length;j++){let [x,y]=P[j];if(i===y&&(S>>x&1))A[j]+=F[S]*V[T];}}for(let h=0;h<4;h++){let score=(3*A[0]-Z)*L[h][0];for(let j=1;j<P.length;j++)score+=(2*Z-3*(j<=h?Z-A[j]:A[j]))*L[h][j];R[h]=Math.min(R[h],score);}}
+return {n,R}}; console.log(audit());
+```
