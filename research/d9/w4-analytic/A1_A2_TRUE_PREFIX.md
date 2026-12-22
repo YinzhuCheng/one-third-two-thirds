@@ -2413,3 +2413,27 @@ return {...total,expected,rawOrders,testCount,certs:C.size, Bshapes:seenShape.si
 console.log(f(6,3,0,100000,-1,true));
 for(let [a,b] of [[0,23359],[23359,23381],[23381,23387],[23387,26207]])console.log(f(6,4,a,b,-1,true));
 ```
+
+
+<a id="native-fixed-rank-chain-vs-singleton-prefix-clips"></a>
+## Fixed-rank true chain versus singleton with actual prefix clips
+
+**Width- and degree-free paper lemma.** Let \(K=(k_1<\cdots<k_m)\) be an actual chain in a finite poset, \(m\ge2\). Let the literal \(v\) be incomparable with every \(k_i\). In addition to \(K,v\), leave a finite set \(J\) of \(n\) actual distinct labels unfrozen. Every \(j\in J\) is incomparable with \(v\) and is above an actual nonempty prefix of \(K\), incomparable with the rest of \(K\). Different \(j\)'s may have different actual prefixes; \(J\) need not be an antichain. After removing precisely those active labels from the exterior, \(K\) and \(v\) have the same complete true exterior lower and upper sets, hence the same actual conditional window \([L,U]\). Require that every actual exterior upper cutoff \(W_j\) of \(j\) is at least \(U\) on the true exterior law (in particular, this is forced if every exterior true successor of \(j\) is a shared true successor of \(K,v\)). Actual exterior lower locks of \(J\) are arbitrary. Nothing requires \(W_j=U\) or a shared lower bound for the actual \(j\)'s.
+
+For each **single literal rank** \(i\), the original linear-extension probabilities obey
+\[
+1-\frac{i}{m+1}\ \le\ \Pr(k_i<v)\ \le\ 1-\frac{i}{m+n+1}.
+\]
+Consequently a fixed pair is balanced whenever the integer interval
+\[
+\left[\left\lceil\frac{m+n+1}{3}\right\rceil,\ \min\!\left\{m,\left\lfloor\frac{2(m+1)}3\right\rfloor\right\}\right]
+\]
+is nonempty. Select \(i\) in this interval once for the whole original poset, never inside an exterior chart. For one true clip above a chain prefix, \(\lceil(m+2)/3\rceil\) works for every \(m\ge2\). For \(m=2,3,4,5\) the displayed multi-clip condition allows \(n\le3,2,4,6\), respectively. The physical dual follows by reversing the whole true order.
+
+**Same true exterior law.** The uniform order polytope gives every original linear extension the same volume; condition on the actual exterior coordinates and use their original marginal weights. On a positive-volume fiber, \(v\) is genuinely free and uniformly distributed on \([L,U]\), independent of the active \(K,J\) region. Without \(J\)'s restrictions the genuine \(K\) coordinates are uniform order statistics. For fixed \(k_i=t\), keep the relative positions of all earlier K labels within \([L,t]\) and all later K labels within \([t,U]\). Their unweighted conditional normalized distributions do not depend on \(t\).
+
+For such fixed normalized K positions let the actual \(J\)-volume be \(S(t)\). Every actual required K-threshold for \(J\) is nondecreasing in the physical \(t\), so \(S(t)\) is nonincreasing. In the coordinates relative to \([t,U]\), each normalized K-threshold \((k_r-t)/(U-t)\) is nonincreasing: it is constant for \(r>i\), zero for \(r=i\), and equals \(-(1-\theta_r)(t-L)/(U-t)\) for \(r<i\) at its fixed earlier normalized rank \(\theta_r\). Partition the actual \(J\) values by which fall below \(U\), and keep the others' actual values fixed. For \(h\) low labels set \(j=t+(U-t)z_j\), allowing negative \(z_j\). True cross edges from low to high are automatic, from high to low impossible (the latter blocks simply have no mass), and low-to-low strict ordering is unchanged. True frozen lower floors scale to nonincreasing lower bounds, the scaled upper bound is 1 because each \(W_j\ge U\), and the true K locks scale as above. Thus each transformed feasible region grows with \(t\), with Jacobian \((U-t)^h\). After division by \((U-t)^n\), the factor \((U-t)^{h-n}\) is also nondecreasing. This proves that \(S(t)/(U-t)^n\) is nondecreasing. Integrating over the fixed normalized K positions and genuine high coordinates gives the same two monotonicities for the conditional averaged volume \(S_i(t)\).
+
+The normalized \(k_i\) therefore lies stochastically between its true uniform-order-statistic Beta\((i,m-i+1)\) tilted by \((U-t)^n\), and the unweighted law: the two likelihood ratios have opposite monotonicities as proved. The tilted law is Beta\((i,m-i+1+n)\). Given \(k_i\), the actual \(v\)-comparison has probability \((U-k_i)/(U-L)\); applying the mean bounds and then aggregating by the same genuine exterior weights gives the displayed inequalities. This is a paper argument, with no width bound, degree bound, real-poset enumeration or numerical sign table.
+
+This entry does **not** mix clips above \(v\) in \(J\), infer that arbitrary upper hats below \(U\) satisfy the theorem, assert automatic rank-interval nonemptiness, or put an entire original A1/B7 size bucket into coverage. Its one-clip instance is a specialization, not an additional proof-count row.
