@@ -340,6 +340,14 @@ The [complete source and continuation routing](D9_W4_NONTERMINAL_Z_ONE_COMPLETE_
 
   **无长帽的真共标记替代。** 对任一独组，若一枚固定实名z确在其**每枚**真实诱导极小之下（允许z等于一枚；沿真实有限下降即在组全体之下），且已从全原给 \(P(z<\text{对头})<1/3\)，则其实际V<1/3，不限长度或极小数。两翼都以固定真标记满足或空，则原u/v已平衡；一翼用实际唯一最小及≤4门、另一翼用固定真标记，同一恒等式给固定e/对头或固定u/v。真A2/B3无腰中性应用中，固定假设无任何原平衡对：真实同翼漏α极小v若LOW（\(P(\alpha<v)<1/3\)），而独组的唯一实际最小e是漏α非极小的HIGH（\(P(\alpha<e)>2/3\)）或真等α，则全原强序的传递性给 \(P(e<v)<1/3\)。若独组所有真极小都等α，α本身就是所需真共标记。混向时u是真LOW，以真u自己的独组唯一最小及≤4给其上界，以对翼固定HIGH标记真压另一向；不得把「较强头任意LOW」推出缺失的对翼守卫。
 
+
+  <a id="w4-native-nested-exclusive-chain-ladder"></a>
+  **真实嵌套独占祖链：全原秩梯（已独审；宽、Δ及链长皆不限制）。** 真不可比c,d有完全相同严格后集、\(D(d)\subseteq D(c)\)，独占真实祖块\(B=D(c)\setminus D(d)\)全与d不比。冻c,d,B外的真实坐标，真实d均匀窗\([L,U]\)由实共祖及实共后给出；B实际外前驱都在实共祖，真实外后继只给各自上锁。若B有真实最大z，给定真实B坐标，c均匀在\([\max(L,z),U]\)。两均匀比较按同一真实体积回合给 \(P(d<z)+2P(c<d)=1,\ P(c<d)\le1/2\)；B空两头直接真半。
+  
+  若B是真链 \(z_1<\dots<z_h\)，逐真实链帽把相邻差 \(P(d<z_{i+1})-P(d<z_i)\) 写为正片量 \(E[(z_{i+1}-T)_+/(U-L)]\)，\(T=\max(L,z_i)\)；首步用T=L。固定实际前缀并条件真下一名>T后，真下一名与c至少是两枚有序活名，真实余下锁≤T；真上锁门的接受概率随实际第一坐标不升（剩余有序均匀分位点随该坐标同向右移）。自由首秩距离均值至多\((U-T)/3\)，实际只更早。故每步整原増幅≤1/3；当c/d未平衡，从首步到真终点一次选跨1/3的真实固定d/\(z_i\)。真实相反序直接得同D嵌套独占后继链，不把外部展开形状当链。
+  
+  **可有不连续的真实实名秩标。** 不必独块全链；有真实最大z及固定链标到z，且每一真B内词第一标实际秩r满足\(3r\le h+2\)，相邻标实际秩i<j满足\(3(j-i)\le h+2-i\)。冻同一真内词和已越过的实际≤T前段，余下第\(j-i\)秩的自由比较增量至多\((j-i)/(h+2-i)\)（去除早于T的实际项只缩比）。给定真目标秩值，上下余秩按共同分位点耦合，真上锁仍只使目标更早。故复用同一原跨阈值。真起始两不可比极小再真链，h≥5时可固定其中一名作首标。另有h≤7且z之前真剩至多两极大、h≤5或每个候选真最小内秩≥h−4的真小叉：若\(\pi=P(c<d)\in[1/6,1/3)\)，固定d/z即可；\(\pi<1/6\)时真\(E F_d(z)>2/3\)，条件余顶和尾两名真秩给 \(E F_d(\max(B\setminus z))>1/2\)。若两个真候选未平衡取全原较晚者q；仅对侧在其后事件（概率<1/3）有缺口，真实秩增至多1/2，且q的真最高秩≤h−1给上包\((h-1)/(h+2)\le2/3\)，故固定d/q。此不称任意分叉。
+  
   **同D双halo的真实基底与不同地板（已独审，宽/Δ无关）。** 保上述真实共同头窗[R,T]，实际两独晕A,B各有m枚，真外上帽均≥T，实际冻结低帽含R。对任一真晕，选k枚实际诱导下理想，均有真正上帽T。记f(t)为头在原t时的独晕真实体积。若所有实际低帽≥h，且这k个真正紧截名的有效实际外低帽**恰为同一h**，则在\(w(t)=T-\max(t,h)\)上，\(f/w^m\)非降、\(f/w^k\)非升。前者用把真实[t,T]孔逐段向上压（≥T坐标不移）保原下锁及上帽，真实非压坐标的Jacobian只改善；后者归一真实紧截理想，随真实头及理想坐标上升，留下其余晕可行体积只减。t≤h时全真晕密度恒定。**非紧的实际低帽可高过h**，不要求全晕同低帽。
   
   两实际晕若共享上述真实h，给两头的随机序早/晚包络分别是\(w^m,w^k\)。对平台后二幂指数a,b，令\(A=a+1,B=b+1,s=(h-R)/(T-h)\)，真早于另一方向的归一式
@@ -917,6 +925,9 @@ for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
 
 
   **A1变真实支持理想与两/三头真帽。** [变D纸笔门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-variable-actual-first-common-ideal)允许按实际首共名c换真实B前驱理想 \(D_c\)，固定被比较的实名v却不变。真全B秩下帽给1/3，\(D_c\)含v且真实大小r、内真v后继s满足r≤3s+2给2/3；不同共名不必同有一个v后继。附件有真W4Δ9、两种真实共首支持及同固定a/v的原字数。另[双头变支持帽](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-two-heads-variable-support-caps)和[三头真首后名等待≥两头或小实帽](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-three-heads-first-support)都在实际完整投影中用同一原价；不同真实首共窗可混，不宣任意支持入口。
+
+
+  **A1/B9真自由根分量S的纸笔整守卫。** 真B在固定首两名b,p之后分成完全真无跨边的S/T，S非空真唯一极小s₀、T非空，所有实际C的B祖都在\(\{b,p\}\cup S\)。[真实S∪C原内词与T自由洗牌](https://github.com/YinzhuCheng/one-third-two-thirds/blob/22dc92397b34813cebc2445a1f245a7b7288c120/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-free-s-supported-component)的每真孔平均占用 \(g=|T|/(|S|+|C|+1)\)，原a/s₀有恒定真均值3+g（p晚于首C少数词恰2）。主价与真实短C边端及s6真宽度簇均独审，允许C任变支持而全漏T。不是整体A1/B9。
 
   **A1/B3真无零h0，X恰五名对照Y真短二链。** [统一真五实名强序与有限原卷积](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h0-x5-short-chain-exact)允许真实X任内部关系及任真实D；原12870真彩字、4620个真实截帽池、21个固定强序，精确最大−65217，不枚举旧X内形键。与上述真唯一min纯母可重叠，非整个A1/B3。
 
