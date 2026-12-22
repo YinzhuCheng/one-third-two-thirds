@@ -27234,3 +27234,17 @@ R_{\rm sep}-d_Q\Bigl(Z_{\rm opt}-\sum_{j\in B}Z_j\Bigr)-\sum_{j\in B}\max(0,3H_{
 | 44 | 0333／17 | 35008／38822 | 0001:16976，0002:4958，0011:5964 | 966 | 10／32819.5 |
 
 例如 44 的总真质量是 73830。最薄修正字 \(XUUWVC\) 分离 \(H=217424\)，三张指定图自身 \(H=150360,52104,63096\)。0002/0011 不是本混配内的物镜，两者真质量和标量都各算；物镜会交换双 U 和双 V。按上述原同权重放，所有合法删留的清余均正（全表共同至少 966），所以原固定路径 \(H<28Z/3\)。完整物镜加整条原 \(Q\) 逆序才转到双 12、各一真 11/21。此证明只在该混配和镜族，用有限抽象角、真分离矩与指定可选有号标量，不称全浅混已消尽有限计算或扩大原 15 门／评级。
+
+### 原无00、一左一右真纯窗、四真浅混：按实名混配的完整接线
+
+只接原 D9 宽六反证中的这一支：无真 00，恰一左纯 \(X=a0\) 与一右纯 \(C=0b\)，\(1\le a,b\le4\)，另四枚实名全属真 \(\{11,12,21\}\)。沿[原单向阻挡及真容量](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L18-L38)，每个原强多数方向必须 \(B_{ij}\ge2\)。同型 12 或 21 的共同项 \(C_{ij}=1\)，故同型两枚的原必要方向强制 \(t_i>t_j\)；这种深和三的型仅两档 \(t=a,a+1\)。因此原域 \(\#12,\#21\le2\)，与[固定母本真类型图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_C04_X10_X40_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md#L3-L8)的分派一致。这是原反证门，不是说裸真外图或一般 D9 不能出现三枚 12/21；也不限制真 11 的重数。所有子证保实际六名、同原五权、同一真切；下列镜族均由真实物镜并反转**完整原 \(Q\)**得到。
+
+| \(\#11\) | 原守卫穷尽的其余实名 | 专门证明（各覆盖 16 个有序纯深对） |
+|:---|:---|:---|
+| 0 | 各二 21、12 | [深纯翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/001debfed3f1f38c6b7b2270087a1046a3010852/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26988-L27024)及[其余深对](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01c3440d98988e5795480ebc34544a8faf813f90/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27026-L27059) |
+| 1 | 二 21、一 12 或二 12、一 21 | [第五专章及整路镜](https://github.com/YinzhuCheng/one-third-two-thirds/blob/26f3421e36f44e7e3bac0f3d57f3d78e42968c15/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27198-L27236) |
+| 2 | 各一 21/12，或两 21，或两 12 | [各一：深翼](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9e7ce70b32e3a8639851671422659c89b764e8c9/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27061-L27090)与[深对补完](https://github.com/YinzhuCheng/one-third-two-thirds/blob/55ed54612e64d1263e4e13f8cab1b0dc2c164ab7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27092-L27123)；[两同型及整路镜](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f3f5645aabc52c540e473d24faab4e4e1c9c2ff5/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27125-L27162) |
+| 3 | 一 21 或一 12 | [第四专章及整路镜](https://github.com/YinzhuCheng/one-third-two-thirds/blob/dcdce8799c8c46246e594c4636c18085de2b36be/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27164-L27196) |
+| 4 | 无其余混型 | [原删除恢复纸笔证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b7ecf6579e5dd891266e5028272be8f3584e4b6c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11396-L11404)，同一完整真切 \(H/Z\le90/11\)，不是逐外词帽 |
+
+这套解析减负路线在原守卫内给 \(H<28Z/3\)：有的子证只计真分离矩与可选质量，有的仍需明列少数同权有号 Γ 标量；抽象角／型词的小有限验证也仍在。它是独立读法，不改以前的[更宽四浅一般同切有限路](https://github.com/YinzhuCheng/one-third-two-thirds/blob/86f503e798d65b1dfece380285b034df8f476422/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26785-L26836)，不把其范围较大的重复混型算已在本旁证覆盖，也不把这支称整个 W6 纸笔化。仅此导航，不改原入口、统计、评级、三账或主分支。
