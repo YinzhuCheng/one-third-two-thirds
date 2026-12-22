@@ -911,6 +911,8 @@ for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
 
   **A2/B9真实头强序的部分槽，及A2/B8–9少漏比较。** 物理A2链末真漏B9全体故K空。在[真实原首共截、完整头槽原卷积](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-b9-head-cofactors-partial)，令h为真B次头数，j为全原强序中位于α之前的这些头数。现役有限核仅为h2的j0/2、h3的j0/2/3（h3/j0含459价及三真单支持链），两枝j1并未经此前的单独槽证明；现所有α过早强向已由[统一真晚头阻断](#w4-a2-b9-complete)吸收完整，前段只留备证，不重复计。在B8可有实际一个K；[真q留在首α共名之前时的半界，及真O单点/两点链](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-late-head-few-omissions)用原初段切孔，强α→q时固定q与实际漏集最小名，无需旧键。
 
+  **A1/B3无零、Y真短二链，且X唯一实际极小的无表母。** [真固定c/y的真实孔计数](https://github.com/YinzhuCheng/one-third-two-thirds/blob/0a1a383d3641282ab488d3ab5352b2b8360c3e8b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h0-short-chain-unique-x-min)允许X至多七及任实际D，无真陪点排名假设，替代以前的有限长度／陪点门，非A1/B3整桶。
+
   **A1/B3的真短翼两条互补门。** 真X双名互不比、Y恰一实名η、真唯一零z；[z∥η实际任意早D](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h1-eta-incomparable)的原4158帽／1218矩／12强序联合价均独审精确。[真z<η且所有D都实际等两X](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h1-eta-comparable-t2)另有纯原票合价，允许p/k在真实原词间变化，未包其它可比较门。两条不是整(1,3)。
 
 **真(2,3)的剩余分流，不是整桶已证。** 规范A=a<α；B真链使用已有真唯一第二名证。若B为真叉b<x,y，用C每个实名对\(\alpha,x,y\)的原祖支持记真实掩码1/2/4，0..7八类；实际C边只能使支持增。任一漏集合R是这三真实互不比名的子集，C中同时漏R的诱导宽≤4−|R|（真反链可加上R）；每一名对C另漏至多6（真实核已耗三度）。对侧根仍有原\(\Pr(b<a)\ge55/136\)。此前真实祖集包含等门已经覆盖其相应子域；若这些包含均不适用，则须面对真掩码6出现（双腰真等待而漏α），或无6而掩码2、4同时出现（各一单侧真等待而漏α）。真共同窗、原单挡与内部真分量的已证回接可以交叠；其余几何未报整桶，不能把八类当八个独立等难测试。
@@ -1001,6 +1003,15 @@ Z=\Gamma[2uv^2+2uv\delta+6uv+3u\delta+8u+3v^2+3v\delta+12v+6\delta+20].
   无失败，原生成/真DAG原计数均已独立复算。只证明恰一实际C等α且真实无腰中性的母，不证明余多个等α的(2,3)整桶，独立有限核并未消去。前述唯一p的真实局部守卫保作纯解析备证、不重计。
 
   <a id="w4-a2-b3-alpha-ordinal-bottom"></a>
+
+  <a id="w4-a2-b3-actual-alpha-waiting-cmin"></a>
+  **真无腰中性且有实际等α的C极小：纯w任意、双腰w唯一的已审真门。** 此处w是真全C的极小而实际等α，不是仅在等α组中极小。若固定一个这样的纯腰w，允许其它实际α等者（甚至其它全C极小）。真删w后冻全真实余字，初始漏α长度t，原恢复孔j0..B，\(i=\min(j,t)\)，B≤8因w另真漏对腰。原根与定向腰价 \(F=\lambda D+Z-3S_X\)，w与实际失败的强腰向同侧取12、反侧取16；原起纯串k由删后真实首支持与j得，纯同侧放进前串时增一，否则在穿入位截断真实首串。对真实双腰首项，最坏i取截顶j，整B8的原价余108/36；同侧纯开头整B8余\(108-12q\)（原首串q≤5）；插异侧时q1..6整B8清78/96/96/84/66/48。前缀各沿原一转号/单调尾仍正。按同一全原合价择原根或原腰，不把恢复孔作为见证。
+  
+  若唯一一个**真实全C极小**属于等α组W且它是双腰w，则仍允许任其它真非极小W。删w后真实R长度m≤5或每组真实帽B≤7由同一原16价成组；极端m6经真对翼前移或真实纯翼计数再减，余只真实六R、同翼纯数2..4、无对翼纯、且某双腰R实际R祖≤1。[唯一真w的完整硬六回放](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db84634b6d30cad11d80f9e296b636a1fa9097c8/research/d9/w4-analytic/A2_B3_REAL_R_W.md#guard-unique-alpha-waiting-cmin-dual-hard-six)留下真首剩余W前缀理想、全同后缀，重放所有真实w孔，6366真实拓扑图、1369893原矩控、22142全局LOW假设全部精确，整数余1700/8619/8619。与纸笔门联合清其整个**唯一真等α C-min**母；非「只有一个W名」的旧母，亦不宣两个以上真双腰等α C-min通吃。
+
+  <a id="w4-a2-b3-each-w-min-two-real-r-ancestors"></a>
+  **另一完整条件母：无腰中性，W非空且各真实W-min有至少两个R祖。** 这里R真漏α，W真等α，W-min只在真实W诱导内取；保真C全内序。这与上一有真实W∩min(C)的门不等同。若原两根与原双腰均失败，定唯一实际强腰x，取真实R中只等x的纯组大小p。p0/1时真x-only W皆不可能、原腰价阻断。p2/3实际纯R宽≤2；唯一真纯极小时走真前两逐次极小或真三名叉（按实际R极小个数与真双腰盖分流，仍含原结构化有限）；若两真极小，走[原17384真全局LOW假设](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db84634b6d30cad11d80f9e296b636a1fa9097c8/research/d9/w4-analytic/A2_B3_REAL_R_W.md#guard-favored-two-min)，含无LOW、恰一LOW、双LOW真单挡名，双LOW且无单挡名则由真实K链提供两翼固定HIGH标志、用上述纯恒等式。p≥4且真实|R|≤6时，纯占尽由原根；一个非强纯或真双腰的实际孤/非孤门；两个非强侧只能p4，真YY及真相连Y<H用原纯孔，真[Y与H不比](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db84634b6d30cad11d80f9e296b636a1fa9097c8/research/d9/w4-analytic/A2_B3_REAL_R_W.md#guard-four-x-y-h-incomparable)用360原假设，真[HH和真实W截止补价](https://github.com/YinzhuCheng/one-third-two-thirds/blob/db84634b6d30cad11d80f9e296b636a1fa9097c8/research/d9/w4-analytic/A2_B3_REAL_R_W.md#guard-four-x-two-h)用17558原假设。各路保同一原见证或整P一次选票。只收此W-min真实祖入口，不覆无W、实际一R祖入口或整个(2,3)，不计尺寸桶。
+
   **真漏α的序和底块B（全部真尺寸2..6，独审；2/3解析，4..6结构化有限）。** 保真实无腰中性。令R为真实C漏α的组、W为真实等α的组；实际B⊂R有b枚，R\B每个真人都在B每名之后，且每个真W-min有≥b个真实R祖。每真W-min若漏某B名，就不能有任何B外R祖（它们都等全B），真R祖数不足b；真传递遂使整个C\B都等完整真实B。真实B内序任意，且α与B全体真不比，所以实际B宽≤3。记实际均匀C内词中的\(e=E_C i\)，\(b\le e\le6\)。B可有混合纯/双腰支持；冻B后的完整真C后词时B的各真实内序都有同样的真实后词选择，**只在原计数的索引层**等乘，并不说恢复后的P以归一条件概率平分这些内序。
 
   **b2／3的直接原通路。** B2两名若不是同一纯类，真首串\(k\le1\)给腰；若同侧纯且真不比，两名真同祖/同后孪生；若真链，则根原下清失败意味着\(e>5\)，取实际链第二名z，真α/z下清≥16、上清在原相同尺度平均≥\(16e-74>0\)。B3若不重复纯类，同样\(k\le1\)腰；全同纯则\(k\ge3\)按原真D≥1取根；某两个同侧纯真不比且第三不同，这两真实同祖每侧仅能有B内第三名作差，真双向单挡取该对。不然有真同侧纯链\(X_1<X_2\)及第三Q。Q为真双腰且等X₂时回真B2；若真双腰只等X₁，根失败需\(e>17/4\)，取实际X₂，原α/X₂分子与原总为\((100,67+25e)\)。若真双腰Q与该链两枚皆不比，根失败需\(e>7/2\)，取实际Q、\((126,87+33e)\)；若Q为对侧纯它必真全不比，根失败需\(e>4\)，取实际Q、\((132,96+36e)\)。各按全原真实同尺度和解\(Z\le3N\le2Z\)，不需所谓真唯一上覆盖路径。
