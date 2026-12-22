@@ -3633,3 +3633,172 @@ Actual two private roots, small A1, B9 large tail split as two mutually incompar
 The literal opposite head misses a, all six actual large-arm labels and all actual large-exclusive clips. D9 gives c_A≤2. Thus in every true clip-support allocation except both actual clips waiting exactly the same single head and missing all four uppers, the two heads' full downsets match and each directional strict successor-set difference ≤1; true one-blocker. This includes any actual shared-min or partial-spread upper ideal. In residual 2+0 both actual clip names are exhausted and no extra selective cap exists. Freeze genuine exterior and opposite block; common upper four actual coordinates, kept live, yield volume proportional to (T−max(p,q))^4 where T is real shared cap, independent of actual internal order except constant. True exclusive survival S(p)/(T−p)^2 increases; conditional p-opening race ratio decreases, so exact d4,k2 beta baseline gives P(p<q)≤(4+2+1)/(8+2+2)=7/12. Lower≥1/2 by real common-upper block freeze and p descending tilt. Fixed p/q. No finite arithmetic table, no old keys. General budget Δ: if m actual large size≥Δ−3 and other side has real head, c_large≤Δ−1−m≤2; same proof for m−2≥1 true homogeneous common upper labels in the pure residual, for any opposite rooted size, actual exterior conditions unchanged. Includes B8 6+1 and B9 7+1.
 
 General saturation fact: when c_A reaches Δ−1−m, every actual opposing arm name, not just its head, misses a + m whole other names + all c_A literal clips. Consequently every actual clip limited to opposing arm must wait for that ENTIRE real opposite arm (otherwise extra miss); no literal neutral C can exist. This is a genuine degree conclusion, does not impose a within-arm order on the other side.
+
+<a id="a1-b8-first5000-selected-exact-scope"></a>
+
+### A1/B8: first 5,000 selected-marker profiles, all safe scopes independently signed
+
+This is still the local census of [necessary physical C-min parent profiles](#a1-b8-original-parent-profiles-four-paper-guards), not a probability over actual finite posets or an additional ordered size bucket. The original entire unique C-minimum H1 is accounted for on its own, [including its separately compressed exact proof](#a1-b8-unique-cmin-residual-clause-compression). For h≥2 select one **actual C-minimum**, fixed in the original poset, not assumed to be its only C-minimum. Its proof tests a relaxed single-marker tail. All 5,000 tested marker types are true literal base profiles; 4,986 pass the full physical role/signature gate after transporting all 14 failed proposal signatures. Failures are not counterexamples and are not counted as proved by these sources. A fixed safe literal marker profile suffices for any genuine input that contains it, regardless of its other actual minimal common points. Membership is counted once after the paper guards, even if multiple markers are safe.
+
+**True relaxed tail.** With real base `I={a}∪B∪{c}` and selected actual C-minimum c, freeze the entire genuine order of `C\{c}`. Because c is a real C-minimum and no remaining C is an ancestor of a B-private name or a, this base is a true ideal. Both roots must be placed before every real exterior point. For each remaining base label v, its last admissible slot index is the number of initial true exterior names before its first genuine successor (or the actual exterior length, if none). The cap is at most `9−deg_I(v)`, with predecessor caps nondecreasing along true relations. In particular **do not force the selected c to cap zero**: other original C-minima may precede it. One may cut the ordered exterior after the maximum cap without altering these physical insertions. For each such bounded cap chart, count exact `Z` and literal `N_{i<j}` by an ideal DP on (placed base ideal, current exterior slot). A base transition places a true available name by its cutoff; tail advance is allowed only when all labels with elapsed cap are placed. Forward × reverse completion masses at placing the later literal name recover the directed comparisons. Every actual exterior law is a nonnegative weighted sum of these unnormalized charts; retain a single original fixed strong-order contradiction on each original profile.
+
+**Independent numerical terminal sign.** All eight selected shards pass. In seven, every recorded compact integer extremum was matched by the independent exact replay. For the first shard use its independently regenerated equivalent raw certificate route, not a claim of byte-for-byte agreement of every compact author extremum. This route checks 741 physical marker profiles, 24,955,438 cap charts, independently derives 13,433 directed nonpositive maxima, and rules out the strict order entirely in 247 profiles. The remaining 4,187 literal fixed original strong orders are checked against the independently transported raw exact witnesses, including repeated literal orders that are role-isomorphic. The route has 165,119,906 explicit exact certificate row evaluations and worst maximum zero. Any retained finite weight is checked on genuine relaxed caps; there are no historical keys.
+
+**Independent logical compression.** The compact author witness supports themselves were independently checked for true-order coverage and role transport. A verified exact axis can forbid its strict comparison, while a nonzero vector with nonnegative coefficients and maximum ≤0 forbids all its positively weighted literal directions simultaneously. In 1,746 safe markers, two opposing exact bounds suffice (3,492 axis incidences). In the other 3,240, the exact subset cover of 926,122 original strong orders retains 5,358 single axes and 5,297 multi-clauses. Thus **8,850 single-axis incidences and 5,297 multi-clauses** suffice in the compact author's logical proof; the independent numerical route described above is allowed to use the alternate raw witnesses in the first shard. This is neither a claim of globally minimal proof dependence nor a count of integer elementary operations. Witness gzip SHA256: `67d6408fe7e6606f72e31a648429fa09c679739c463b733315d8cc834eb84d2f`.
+
+**Active disjoint local denominator.** Priority is all four independently signed paper tests, then presence of any one actual safe marker in h≥2, with the separately signed H1 exact remainder put in its own column.
+
+| Number of true original C minima | Physical parent profiles | Paper | Selected marker, exact | Unique C-min exact remainder | Open |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 24,066 | 12,070 | 0 | 11,996 | 0 |
+| 2 | 222,423 | 60,200 | 58,745 | 0 | 103,478 |
+| 3 | 1,123,585 | 205,412 | 582,422 | 0 | 335,751 |
+| 4 | 2,257,851 | 392,075 | 1,824,631 | 0 | 41,145 |
+| Total | 3,627,925 | 669,757 | 2,465,798 | 11,996 | 480,374 |
+
+Thus **3,147,551 / 3,627,925 (86.76%)** of this local necessary-profile universe independently proved, including structured finite routes. The original empty-C entrance is separate. The true B8 ordered size bucket is not fully closed. Later proposed selections are not included by this terminal receipt.
+
+<details><summary>Exact numeric-witness role transport and logical subset extractor</summary>
+
+```python
+import gzip,collections,itertools,json
+profile={}
+for l in open("w4_A1B8_profiles1.txt"):
+ if l.startswith('PROFILE '):
+  _,g,*d=l.split();profile[int(g)]=tuple(map(int,d))
+def sig(D,O):
+ inv={v:i for i,v in enumerate(O)}
+ rem={v:i+2 for i,v in enumerate(x for x in O if 2<=x<=8)}
+ rem[0]=0;rem[1]=1;rem[9]=9
+ return tuple(rem[x] for x in O),tuple(sum(1<<inv[u] for u in range(10) if D[v]>>u&1) for v in O)
+def orders(D,F=None):
+ if F and F[1]:return
+ def rec(O,m):
+  if len(O)==10:yield O;return
+  for i in range(10):
+   if m>>i&1 or D[i]&~m or (F and F[i]&~m):continue
+   if 2<=i<=8 and D[i].bit_count()>=2 and not m&1:continue
+   yield from rec(O+(i,),m|1<<i)
+ yield from rec((1,),2)
+def sbit(u,v):
+ return 1<<(10*u+v)
+pairs=list(itertools.combinations(range(10),2))
+total_raw=0;total_legal=0;total_old_a=0;total_old_vec=0;total_new_a=0;total_new_vec=0;cyc_hist=collections.Counter();cyc_axes=0;cyc_groups=0;dyn_groups=0;total_safe=0
+safe={tuple(map(int,l.split())) for l in open("w4_A1B8_safe_first5000.txt")}
+hist=collections.Counter();out=open("w4_A1B8_selected5000_clause_reduce.jsonl","w")
+for fn in [f"w4_A1B8_compact_first{i}.txt.gz" for i in range(4)]+[f"w4_A1B8_compact_next{i}.txt.gz" for i in range(4)]:
+ forced={};groups={};certs={}
+ for l in gzip.open(fn,'rt'):
+  if l.startswith('FORCED '):
+   _,gid,*arc=l.split();forced[int(gid)]=[tuple(map(int,s.split(',')))for s in arc]
+  elif l.startswith('CERT '):
+   s=l.split();gid=int(s[1]);O=tuple(map(int,s[3:13]));mx=int(s[14]);W=tuple(map(int,s[16:]));assert len(W)==45 and mx<=0 and sum(W)>0
+   key=sig(profile[gid],O);assert key not in certs
+   certs[key]=(W,mx,gid,O)
+  elif l.startswith('GROUP '):
+   s=l.split();groups[int(s[1])]=int(s[7])
+ for gid,count in groups.items():
+  D=profile[gid]
+  if D not in safe:continue
+  total_safe+=1
+  if count==0:
+   n=10;e={}
+   def add(a,b,c,mx=None):
+    if a==b:return
+    if (a,b) not in e or e[a,b][0]>c:e[a,b]=(c,mx)
+   for v,m in enumerate(D):
+    for u in range(n):
+     if m>>u&1:add(u,v,0)
+   for v in range(n):
+    if v!=1:add(1,v,0)
+    if 2<=v<=8 and D[v].bit_count()>=2:add(0,v,0)
+   for a,b,mx in forced[gid]:
+    assert mx<=0;add(b,a,1,mx)
+   inf=(999,999);dist=[[inf]*n for _ in range(n)];path=[[None]*n for _ in range(n)]
+   for i in range(n):dist[i][i]=(0,0);path[i][i]=[i]
+   for (a,b),(c,mx) in e.items():dist[a][b]=(c,1);path[a][b]=[a,b]
+   for k in range(n):
+    for i in range(n):
+     for j in range(n):
+      alt=(dist[i][k][0]+dist[k][j][0],dist[i][k][1]+dist[k][j][1])
+      if alt<dist[i][j]:dist[i][j]=alt;path[i][j]=path[i][k]+path[k][j][1:]
+   best=inf;cycle=None
+   for (a,b),(c,mx) in e.items():
+    if path[b][a] is None:continue
+    key=(c+dist[b][a][0],1+dist[b][a][1])
+    if key<best:best=key;cycle=[a]+path[b][a]
+   if cycle is None:raise ValueError(("no cycle",gid))
+   arc=[]
+   for a,b in zip(cycle,cycle[1:]):
+    c,mx=e[a,b];arc.append([a,b,c,mx])
+   cyc_hist[best[0]]+=1;cyc_axes+=best[0];cyc_groups+=1
+   out.write(json.dumps({'gid':gid,'D':D,'source':fn,'cycle':arc,'forced_cost':best[0]},separators=(',',':'))+'\n')
+   continue
+  dyn_groups+=1
+  F=[0]*10
+  cand={}
+  for u,v,mx in forced[gid]:
+   assert mx<=0;F[u]|=1<<v
+   cand[sbit(u,v)]=('A',[(u,v,1)],mx,gid,None)
+  legal=list(orders(D,F));assert len(legal)==count
+  total_legal+=count;total_old_a+=len(cand)
+  for O in legal:
+   W,mx,src,srcO=certs[sig(D,O)]
+   terms=[(O[i],O[j],w) for (i,j),w in zip(pairs,W) if w]
+   for u,v,w in terms:assert w>0 and not(D[u]>>v&1) and not(D[v]>>u&1)
+   mask=sum(sbit(u,v) for u,v,w in terms)
+   if mask not in cand:cand[mask]=('M',terms,mx,src,srcO)
+  total_old_vec+=sum(v[0]=='M' for v in cand.values())
+  raw=list(orders(D));total_raw+=len(raw)
+  # Each exact inequality forbids all its literal comparisons being true together.
+  # select a greedy sufficient cover of actual strong orders, then one reverse-removal pass.
+  om=[]
+  for O in raw:om.append(sum(sbit(O[i],O[j]) for i,j in pairs))
+  cover=[]
+  for m,c in cand.items():
+   # build bitset via byte array to avoid growing quadratic int additions
+   b=bytearray((len(om)+7)//8)
+   for i,x in enumerate(om):
+    if x&m==m:b[i>>3]|=1<<(i&7)
+   cover.append((m,c,int.from_bytes(b,'little')))
+  rem=(1<<len(raw))-1;chosen=[]
+  while rem:
+   best=max(range(len(cover)),key=lambda i:((cover[i][2]&rem).bit_count(),cover[i][1][0]=='A'))
+   mask,c,cv=cover[best]
+   if not cv&rem:raise RuntimeError(('uncovered',gid,len(raw),len(legal),len(cand),rem.bit_count()))
+   chosen.append(best);rem&=~cv
+  for i in chosen[::-1]:
+   s=0
+   for j in chosen:
+    if i!=j:s|=cover[j][2]
+   if s==(1<<len(raw))-1:chosen.remove(i)
+  selected=[cover[j][1] for j in chosen]
+  a=sum(v[0]=='A' for v in selected);b=len(selected)-a
+  total_new_a+=a;total_new_vec+=b;hist[(a,b)]+=1
+  out.write(json.dumps({'gid':gid,'D':D,'source':fn,'raw':len(raw),'forcedO':count,'bounds':selected},separators=(',',':'))+'\n')
+out.close()
+assert (total_safe,cyc_groups,cyc_axes,dyn_groups)==(4986,1746,3492,3240)
+assert (total_raw,total_legal,total_old_a,total_old_vec)==(926122,33616,51141,5986)
+assert (cyc_axes+total_new_a,total_new_vec)==(8850,5297)
+print("original O",total_raw,"post-forced",total_legal,"unique old A/M",total_old_a,total_old_vec,"new A/M",total_new_a,total_new_vec,"group hist",hist.most_common(25))
+
+print('SAFE',total_safe,'CYCLE',cyc_groups,dict(cyc_hist),'cycle_axes',cyc_axes,'DYNAMIC',dyn_groups,'new total A/M',cyc_axes+total_new_a,total_new_vec)
+```
+
+</details>
+
+<a id="literal-arbitrary-uniform-live-block-whole-halo"></a>
+
+### Arbitrary uniform genuine block against one bare rival with a whole-block halo
+
+An independent pure extension of the chain-plus-isolated true-window case. No extra ordered size bucket.
+
+Let A be a nonempty actual m-name live block with arbitrary internal order, and e a fixed real rival incomparable with all A names and all of its halo. After freezing the actual exterior, every A name and e has the same true common stationary frame [h,T], with the only additional live constraints being the real order on A, the arbitrary real order on the own halo of k names, and the fact that every actual own halo name truly waits for the whole A. Each halo external fixed upper is at least T; its external lower locks may vary. For nonempty halo use one true unique minimum s. There is no width or degree assumption. All genuine capped-frame volumes are kept.
+
+Normalize the common interval. Freeze the literal own halo and write w=min(1,s). Then the actual A coordinates are in [0,w], with all their true internal inequalities, and e is bare uniform [0,1]. Conditional on the true A word, its simplex volumes and hence relative word probabilities are exactly equal. Thus the internal A word is original-uniform and independent of w (in every original frame); if it has an already balanced pair, the same literal pair is balanced in the full poset. If not, orient every A pair in its actual strong direction, with probability >2/3; this gives a strict total order a_1,...,a_m. Indeed a probability union bound makes the composition of two strict edges exceed 1/3, so no-balance forces the composed strict direction. Let μ_i be the original uniform induced average rank of literal a_i. The i−1 earlier strong names precede it with probability >2/3, the m−i later with probability <1/3, giving (2i+1)/3≤μ_i≤(m+2i)/3.
+
+Under the actual marginal of the halo and all frozen exterior, let J=P(e<s)=Ew. For each literal a_i the whole-law probability H_i=P(a_i<e)=1−μ_i J/(m+1), by uniform order statistics at the genuine cap and averaging original exterior weights. For nonempty halo, the minimum-density affine squeeze gives ν(s)/(1−s)^(k−1) nondecreasing on s≤1 before integrating A. Multiplying both actual and reference distributions by the same true factor w^m e(A)/m! (and normalizing) shows that Ew≥(m+1)/(m+k+1), the free beta mean; s>1 only adds to w=1. Thus J≥1/3 when k≤2(m+1).
+
+We have H_1≥1/3 since J≤1 and μ_1≤(m+2)/3. For adjacent fixed labels the forward drop H_i−H_(i+1)≤1/3 follows from μ_(i+1)−μ_i≤(m+1)/3. No monotonicity of the H_i is asserted or needed. If any H_i≤2/3, the first such literal label gives a balanced pair: the previous H_i was strictly above 2/3 and the drop is at most 1/3, or use the H_1 lower directly. If all H_i>2/3, then in particular H_m and μ_m≥(2m+1)/3 give J<(m+1)/(2m+1)≤2/3. With the preceding lower, e/s is the fixed original balanced pair. For an empty halo set w=1 purely algebraically; H_m≤2/3 and a fictitious s is never compared. The global decision uses the true original probabilities, not conditioned identities separately chosen by frame.
+
+The actual A1/B3 case c<d plus the isolated live e, with all own halo names waiting for d, is the m=2 true chain specialization (d above c implies halo waits whole A). Its exact illustrative D9 model has predecessor masks [0,0,2,2,3,3,55,119,55,59,571,255,2303,6399,14591] in roles [a,b,x,y,z0,z1,c,d,e,Y1,Y2,s1,s2,s3,s4], width4, degree9, Z=22442, N(d<e)=15790, N(e<s1)=9978. This is only the stated true whole-halo module, not the whole (1,3) bucket.
