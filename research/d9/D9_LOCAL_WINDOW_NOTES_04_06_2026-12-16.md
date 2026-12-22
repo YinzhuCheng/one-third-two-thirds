@@ -26943,3 +26943,16 @@ M=\begin{pmatrix}0&-17363&105219&88273&50761&61661\\17363&0&106053&91193&59021&6
 - **实际路径另证回归**：跨这批真几何实际最高为 \(74144/10170\)，窗口 \((00,02,03,04,30,40)\)，原四端同为 \(40\to30,03\to04\)，实际中序 \(00,02\)；此统计只是与矩形区别的复算旁证，不用它替核心矩形证明。
 
 故原真唯一中心这一守卫 \(H/Z\le7.558<28/3\)。这不是两个或更多中心，也不统称全宽六；真数值核仍承重，先前纸笔局部证明原样。只 Notes，旧评级、历史三账、主分支不动。
+
+### 阅读路线：原 D9、宽恰六的同真切证明，不靠原键或旧有号系数表
+
+**同一原路的入口与结论。** 用[固定真实外桥 L9–31](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L9-L31)及[原按中心路由的完整入口记账](https://github.com/YinzhuCheng/one-third-two-thirds/blob/21e206b325403ffb6103a342b9dcd0028dc578ab6e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12346-L12366)。若实际宽六 D9 偏序无平衡对，六点真最大反链上的原强多数锦标赛无三环（每个原词在一环三箭中至多支持两箭），所以取固定实际多数全序及其五条邻边。原 \(M=2N-Z\)，五真边共权 \(5,6,6,6,5\)，在原全律强迫 \(H>28Z/3\)。分纤维时固定两侧真全序并按原双射裁强制端，**同一条原 \(Q\)** 进所有纤维，不要求子纤维仍无平衡或保原单边多数。沿外桥仅取真实必要窗深、两端零、真 \(q\)、原挡点推出的 \(f_a\le1,n_a+f_a+f_{a+1}\le2\)；不把原门施给所有裸几何或删去任一有质量的真实外词。物镜若用，同时彻底反原路径，保原回文权。
+
+**如何按中心数读证明。**
+
+- **没有真00。** 两端零由两不同真纯见证，混数只能 0–4。依次读[零／一混共同核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3f4ffc7001591ee3de3a563027bda7109410f01e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26918-L26934)、[两混3+1及2+2](https://github.com/YinzhuCheng/one-third-two-thirds/blob/7cb358d55f2062ac48b7b24cd76ad6fdb85c4313/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26898-L26916)、[三混2+1](https://github.com/YinzhuCheng/one-third-two-thirds/blob/5923c64c728c99fc378199bcce9c01f4ef2ccc9a/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26874-L26896)、[四混1+1的n0–3接线](https://github.com/YinzhuCheng/one-third-two-thirds/blob/043cdcafd0f60fca9ba0cec9020b3663f82c11b4/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26860-L26872)（四满只由原必要挡点门排）。共覆盖原无中心 41138 真几何×切范围；有号矩统一一条原三势矩形程序，**只在两混2+2 的三个实际首尾例外**各验余两真名的两种字面中序。此分支上帽取 9.315。
+- **恰一真00。** 真 \(q4444\)，其它五正深纯/混不要求有任何纯翼。读[统一同切三势核](https://github.com/YinzhuCheng/one-third-two-thirds/blob/ccff5b8641ebe54dd886450ed774a7226e976f32/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26936-L26945)，原 4720 真几何全部同程序通过，帽 7.558。与无中心的范围合为 45858，仅是所核原几何范围，不是新增键。
+- **恰二真00。** 用[两中心实际 Gamma/Beta 势及两端极型分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/13ee12a0f6863758445004ff079759d25980e60b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11264-L11275)和[内座不邻的三个实际位置补段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/21e206b325403ffb6103a342b9dcd0028dc578ab6e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12335-L12344)。真 \(q4444\)，两中心分别带真实名与真中心因；十五实际位置全覆盖，缺一侧极端取 \(1951/210\)，两极俱真取 \(1817/195\)，重复极端允许。两较大取 \(1817/195<9.318\)，用既有解析证，不取新的有限矩枚举。
+- **至少三真00。** [真多中心解析拓扑](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_TRUE_CENTRAL_ANCHOR_TOPOLOGY_THEOREM_W6_W10_2026-12-10.md#L3-L45) 对真实中心数 \(k\ge3\) 的宽六帽 \(6(6-k)\,4/(k+5)\le9\)，每实中心仍独立保名，覆盖余下三到六的座位。
+
+可统一用 \(H/Z\le9.318\)，真 \(28Z-3H\ge.046Z\)。以原固定真实路径按每纤维的真实完成量加回，即与原强多数矛盾。这里更新的是**原 D9 宽六反证域的阅读与核验路线**：无需旧窗口键，也无需旧有号价/ Bernstein 系数；无中心和单中心仍由明确的**同真切有限矩核**承重，不能说整个证明无计算或纯纸笔。既有局部纸笔与更强界留原位。此 Notes 连接不是更改主分支、原目录、评级、统计或历史三账，也不外推其它宽度。
