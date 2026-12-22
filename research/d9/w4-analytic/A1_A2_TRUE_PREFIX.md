@@ -4628,3 +4628,52 @@ for(let j=h;j>=0;j--){let b=j*T,Q=need[j+1]||0;L[b+T-1]=1;for(let i=T-2;i>=0;i--
 ```
 
 </details>
+
+<a id="a1-b-full-true-stem-anchor"></a>
+
+### Fully genuine common stem: a width- and degree-free fixed-rank transfer
+
+The actual private side A is the single name a. The true B-private side has size m and begins with d literal names in a true chain, every one of which is really below all remaining B names. All actual common names C wait for the last literal stem name; equivalently every actual C-minimum does, by genuine finite descent. This equivalence does not require knowing nonminimal common supports. Empty C is allowed. The theorem below never substitutes a common support intersection of size d for a true initial ordered stem.
+
+Deleting a and taking uniformly weighted genuine exterior words W on B∪C, let t(W) be 1 plus the number of actual B names before the true first C (or m+1 in empty C). These are all and only the actual admissible a slots. Let E be the unweighted actual word mean of t. The original exterior word measure weights each W by t/E. Since all d real initial stem ranks are before any C, their whole original comparison probabilities with a are exactly j/E for stem position j. If E≤3d, choose a fixed such j with j/E∈[1/3,2/3]; the intervals [3j/2,3j] cover all E from d+1 through 3d.
+
+If E>3d and the original order has no balanced pair, its strong directions form a true total order: transitivity follows from the gap at 1/3 and union bound on two >2/3 directions. Pick the fixed original v first in that order among the m−d B names properly after the full stem. Each other such real w has original probability w<v below 1/3. For the event G consisting of actual exterior words with w<v we therefore have E_unweighted(t 1_G)<E/3. Since t≤m+1, this implies P_unweighted(G)<1−2E/[3(m+1)]. Consequently the actual full B-rank of v has exterior average strictly less than m−2(m−d−1)E/[3(m+1)], with the non-strict form sufficient if there is only one true nonstem label. Its true favorable a slots are min(rank_B(v),t), since v after the real first C favors every admissible a slot. Thus P(a<v)≤m/E−2(m−d−1)/[3(m+1)], and the direct rank floor gives P(a<v)≥(d+1)/(m+1).
+
+It follows that either m+1≤3d, or the two conditions m(m+1)≤2d(2m−d) and m≤3d+2, suffice for a fixed balanced original pair. In the second situation E>3d gives strictly below the upper endpoint by the displayed estimate and the rank floor gives the lower endpoint. The all-stem case m=d is already covered by m+1≤3d. These are genuine original-time conditions and extrema without a width or degree premise. Examples include d≥3,m=3d; d≥6,m=3d+1; and d≥8,m=3d+2. In the original B9 m=9,d=3 specialization, the tail rank bound takes the simple form P(a<v)≤9/E−1/3 and 4/10≤P(a<v), with E>9. This independently checked generalization is one mechanism, not a new geometry-specific finite table.
+
+<a id="a1-b9-selected-top10000-and-true-stem"></a>
+
+### A1/B9: next 5,000 actual markers, full true-stem upgrade, and union after literal aliases
+
+**Scope.** The same original nonempty-C geometry denominator stays fixed: 7,790 actual rooted B shapes and 31,535,961 necessary true C-minimum parent profiles. The profiles classify first-real-common support geometry, not individual posets or a frequency distribution. C-empty is separate. All exact computations below are structured finite; only the designated theorem classes are paper. The original (1,9) bucket remains open.
+
+**Independently completed selected tranche.** Beyond the previous 4,925 marks, a disjoint tranche of 5,000 actual selected C-minimum roles passed independent structural and numerical checks in eight disjoint ranges. A role is the full directed physical predecessor profile of the genuine B side with one selected actual C-minimum c, not a legacy key, and a true parent is paid if any of its actual marks is in the certified role set after the full directed alias transport. A marked proof keeps the selected c and its true lower ideal and freezes the whole actual exterior word; omitted dependence only enlarges the allowed true cap panel. The original strict comparison order is fixed once for the original full law, never chosen inside a cap chart. Arithmetic bounds are combined before the original aggregation. Prior selected proofs and first-C transfers keep their original gates.
+
+| Range in the real marked-role compiler | Roles | True cap rows | Retained single axes | Retained multis | Exact products | Largest retained max |
+|---|---:|---:|---:|---:|---:|---:|
+| [0,23274) | 748 | 25,127,460 | 1,480 | 151 | 57,628,818 | −8 |
+| [23274,38067) | 570 | 25,119,811 | 1,095 | 470 | 77,089,854 | 0 |
+| [38067,56309) | 531 | 25,086,175 | 1,010 | 208 | 64,309,495 | 0 |
+| [56309,84359) | 678 | 25,133,424 | 1,353 | 390 | 68,996,425 | −9 |
+| [84359,98309) | 540 | 25,138,842 | 1,041 | 573 | 81,650,229 | 0 |
+| [98309,116551) | 601 | 25,069,148 | 1,241 | 416 | 74,442,764 | 0 |
+| [116551,134197) | 601 | 25,178,319 | 1,192 | 304 | 63,908,493 | 0 |
+| [134197,183381) | 731 | 25,028,869 | 1,462 | 568 | 71,254,162 | 0 |
+| Total | 5,000 | 200,882,048 | 9,874 | 3,080 | 559,280,240 | 0 |
+
+Logical replay independently verified 2,642 same-real-pair opposing groups and 2,358 dynamic groups, all 1,950,806 original strict orders in the latter before restricting to the 20,514 post-forcing orders. The exact independent ideal/gap recurrence uses the physical strict predecessor masks, all genuine deadline slots for each cap, and the same original pair numerators. Taking a node is allowed only when its full predecessor mask is in the ideal; crossing a gap is allowed only after all labels due then have been taken. Forward and reverse products at the edge adding a given label count every extension with the other named label already present exactly once. Sum those literal numerators in each fixed signed score, retaining a maximum over every admissible cap. All printed retained maxima match independently, with no missing role or sign. This is a numerical as well as a logical pass. With the earlier independent 4,925 there are 9,925 distinct accepted roles, not 9,925 parent profiles.
+
+**True-stem profile test.** The new paper theorem above recognizes the true singleton ranks b<p<s in B with all remaining real B names above s, and requires s in *each* actual C-minimum support, hence below every real C by descent. This concerns genuine first-three ranks, not merely a common three-element set. There are 245 eligible actual B types. The counts of ideals of their six genuine remaining B roles, summed over these types by sizes 0 through 6, are 245, 508, 668, 716, 668, 508, 245. For H1 just sizes 0 and 1 are new to the pure layer; the 753 were already exact and do not enlarge the independent H1 total. For H2/3/4, the full true stem gate has 27,045 / 121,116 / 252,390 true parent profiles, of which 17,975 / 74,040 / 153,990 were already paper. New paper counts are 9,070 / 47,076 / 98,400; net new coverage beyond the already independently closed selected and first-C layers is only 7,366 / 43,558 / 85,462, respectively. This is a pure mechanism; the combined bucket is not consequently pure.
+
+**One exact original geometry allocation.** Stream the same real B isomorphism classes and their actual downward-closed C-minimum support multisets with the original degree and width tests. Restore every accepted directed role alias before testing membership; use one boolean union per parent, allowing different proof routes to overlap but not adding their counts. Assign in order: active paper; original H1 direct (excluding its already-pure profiles); signed paid-only first-C base-axis intersection; any safety-verified selected C-minimum; new same-literal mixed paper/paid first-C intersection. First-C axis transfer uses a union of valid axes *within* each actual first-c part, and intersects the same base comparisons across *all* actual first-c parts before summing the original law. No C marker can substitute for a common base comparison. Compatible real B-rank/poset arcs are structural, not paid bounds. The mixed column excludes anything already counted by the other columns. This gives:
+
+| True H | Denominator | Paper | H1 direct | Paid-only first-C base axes | Selected marks | Mixed same-axis net | Independent union | Still open |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 183,381 | 100,799 | 82,582 | 0 | 0 | 0 | 183,381 | 0 |
+| 2 | 1,983,062 | 639,453 | 0 | 164,746 | 164,485 | 1,815 | 970,499 | 1,012,563 |
+| 3 | 10,152,462 | 2,523,422 | 0 | 72,019 | 2,447,444 | 8,212 | 5,051,097 | 5,101,365 |
+| 4 | 19,217,056 | 5,095,203 | 0 | 71 | 10,452,204 | 13,428 | 15,560,906 | 3,656,150 |
+| Total | 31,535,961 | 8,358,877 | 82,582 | 236,836 | 13,064,133 | 23,455 | 21,765,883 | 9,770,078 |
+
+Thus independently closed locally: **21,765,883 / 31,535,961 (69.02%)**, of which the separately tracked paper union is **8,358,877 / 31,535,961 (26.51%)**. These are true necessary original parent counts; not whole-B9, not global width-four percentages. Later author-only selected runs do not enter the active number. The complete ordered-width-four inventory remains 43/45.
+
