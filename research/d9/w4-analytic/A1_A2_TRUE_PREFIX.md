@@ -410,3 +410,129 @@ for(let mask of occ)for(let mask2 of occ){if(mask>mask2)continue;let D=[...base,
 return {groups:stats.length,orders:stats.reduce((a,b)=>a+b.n,0),rows:stats.reduce((a,b)=>a+b.rows,0),bad:stats.filter(x=>x.bad.length),max:Math.max(...stats.map(x=>x.max))};};
 console.log(verify());
 ```
+
+
+<a id="a2-b8-full-actual-k"></a>
+**验收范围。** A2/B8是同一原双根尺寸。真A只有二链；B的裸七名宽至多三、每名内真漏最多六，故加A2仍≤9。真允许形1285=245唯一B次头+609双次头+431三次头；形都可由真私侧并及四共顶实现。证据以下按真实K及C前缀的分流，不是逐形证书，旧A2/B9不能外推替代。全35个输出槽由独立实际递推及本附件整代码都核到：迟头13行的最大晚供体在(3,0)/(2,1)为−95，(4,0)/(3,1)为−63，(4,1)为−91；余晚头不需异常供体。原全局α在所有B头之后时，后部按真实K条件分流；第一轮四实例4558/50/226/211（精确极值−2/−3/−6/−3），剩双头的另两个真实K支持分别按唯一可能R*真实关系合价。
+
+## A2/B8 true two-root entrance: full proof and exact cofactor
+
+Scope A=a<α actual two private points, B8 actual other private ideal rooted at b, common C. True K=C∖↑α has ≤1 actual name because α already misses B8; K, if present, waits a,b but not α. At most three true B second heads (any A joins antichain in B). Use existing unique-head theorem for h=1. Root orientation b<a is strong under no-balanced: if a<b actual extension starts either a,b or a,α,b; move b first and shift A accordingly, ≤2 preimages into b<a. Every fixed true B head p has P(a<p)≥19/55>1/3: cut first α-common/end; both A before, ext word Q≤9 (only B and at most one true K); q rank if present≥2 since b precedes; a insertion cutoff due K can only move a earlier. Thus no-balanced gives a before all heads strongly. Strong orientation on all actual names is a total order (a directed triangle cannot satisfy three strict >2/3 marginals).
+
+### 1. Late-head obstruction B8 with literal K
+
+For physical true second q, let k count actual α-common O omitting q, ε=1 iff actual K exists and omits q. Set m=k+ε. q has only predecessor b, d true B successors, degree=8−d+m, so d≥m−1; with h≥2, m≤6. Cut at first actual α-common waiting q/end. Both A and q are active; fix entire genuine suffix, actual active B-without-q tape and active omission tape. n≤7, b first of B tape, q can insert after b until t≤min(n,8−m) (at least m−1 B successors). Every O prerequisite outside A and active B must be earlier O or active K; ordinary q-awaiting C cannot be ancestor of an O. If ε=1 retain active K in actual O+K tape, requires a not α, q omitted; actual lower cut of a tape name is a nondecreasing prefix maximum of its required B ancestor ranks. Internal O/K dependencies satisfied by actual fixed tape. If ε=0 and actual K active, K waits q and a but not α, and K is incomparable to every O (K waits q while O omits it; O awaits α while K omits it). Thus fixing K rank within O is unnecessary and in thin case wrong for price: pool its independent actual insertions with only genuine B deadline, a and q. If K inactive no artificial label. Exact DP leads raw B=N(b<a), Q=N(α<q), Z. Weights root/α equal except m=3 use21/20, m≥5 use2/1 except (k,ε)=(4,1) equal.
+
+When m=3,4, or (k,ε)=(4,1), designate s as first true B-successor of q in literal B word, hence s truly minimal among q-successors; remove before defining same cutoff and frozen owner as in B9 companion. Its late slots have uniform prefix multiplicity L: all actual predecessor/upper constraints are determined by the fixed active sets and true suffix. Every allowed restored before-cut B-tape slot is separate, with n>t since active s waits q; therefore score is nonexceptional negative. Exceptional reduced owners have n=t=8−m and all genuine q-omitted C active (including K if ε=1). Hence all actual B nonsuccessors of q are active, so every strict predecessor of s is active; choose the last active B tape slot donor, ordering s before all omitted B q-successors. O cannot await s because they omit q. If q-waiting K is active and waits s, no late s possible; if late slot exists actual K deadline unchanged in last donor, so exact donor row n+1,t=n with same active C constraints. If L=0 only negative early rows remain. If late s possible, s misses A2, all m true omitted C (common cannot precede a private B; s waits q), and each passed true suffix label before any true successor upper bound; disjoint bona fide incomparable names since all m omitted C active and all s ancestors active. Thus L≤7−m. On 0≤L≤7−m linear combo donor+L·base strict negative at both ends. End cutoff L=0. No changing pair/margin per owner. Therefore under same original b<a strong, α cannot strongly precede any actual second head. Hence under original no-balanced, α strongly follows all heads.
+
+### 2. α after all true heads: cases by true K support
+
+Nominate p,q (or x,y,z) in original strong order, never per owner. Original known strict comparisons are b<a, a<each actual head, each head<α, and every forward head pair in this order. Project true prefix at first α-common/end, freeze full actual suffix and active B follower word, pool head and literal K slots. An active head must precede its first active follower requiring it; actual K has recorded real head-support mask S and last genuine required follower rank d (0 if none). Insertion after B root, all S and d, always before actual cutoff if active; A weak slots first cap at K, α free up to cutoff. If all physical followers active but an actual head absent with K active, actual head misses A2 + other heads + all followers + K + actual first α-common =10, impossible (end sentinel also impossible). This projected exact cofactor completes h3 universally, and h2 if no physical K or K truly waits later head q. When K inactive, permit all relevant owners irrespective of its true support; this is safe.
+
+If h2 and true K waits p only, use cut first α-common awaiting q/end (q mandatory) and the actual omission tape as above ε=1. All active followers requiring q constrained by real q successor cap d≥k, so number of actual q-omitting B followers≤5−k. Actual common omission tape O or K can only have true B follower predecessors in p-only positions; if any such predecessor then it waits p. Freeze real follower and common tapes; count via direct A,a,b,p,q and tape-position insertion DP, pooling head placements. Active K requires only a (not α), true p support and literal B ancestor cap. p optional. Fixed six-margin vectors below.
+
+If h2 and K truly omits both heads, then D(K)={a,b} (all B followers have true head predecessor) and K misses α and all seven nonroot B names, consuming real degree8. Thus there is at most one actual α-common R* omitting K. D(α)⊆D(K) and U(K)⊆U(α), so genuine swap gives P(K<α)≤1/2; if not balanced, α<K globally strong. Cut first α-common awaiting both q,K/end, both q,K mandatory. Freeze actual follower tape (q still has ≥k genuine successors, so ≤5−k real q-omitting followers among it) and true O tape with K. All O await K except possibly R*. Two modes:
+- R* doesn't exist, or awaits q: every O awaits K; if actual R* active, pool it independently of O and K, because both directions to any O impossible (O waits K while R* omits K; R* waits q while O omits q). It requires α,q, its true optional p bit and B deadline; no other C predecessor. If R* inactive/absent this gives empty extra. No use of K/R* margin in this mode's vectors.
+- R* actually omits q: it is one true O marker. Only this R* could appear before K, so one taped preceding O allowed iff marker is that real point; otherwise K position first. No fixed per-owner choice of R*. K<R* is globally strong if no balance: D(K)⊆D(R*) and U(R*)⊆U(K) since every other α-common awaits K, giving P(R*<K)≤1/2. Marker absent from active tape gives K<R* certain, else count literal order. This comparison is used only in k=5 of this mode.
+
+All scores fixed per actual parent guard (h, physical K support, k if used, and actual R* mode), not per cutoff owner. Exact finite tape/cofactor parameters have no follower topology enumeration or old certificate. Author full two-/three-head A2/B8; historical one-head integrated separately. Independent actual-domain and integer replays accepted; this archive also replayed all 35 output rows. This completes A2/B8 only.
+
+### Exact standalone checks (no LP solver)
+
+Late-head code: coordinate table [generic rows/max, exceptional rows/donor-only max/max-L max].
+```js
+function row8(n,t,R,iK,e){
+ let m=R.length,M=new Map();function f(i,j,l,q){if(i===n&&j===m&&l===2&&q)return [1,0,0];let key=[i,j,l,q].join();if(M.has(key))return M.get(key);let z=[0,0,0];function x(X,b=0,c=0){z[0]+=X[0];z[1]+=X[1]+b*X[0];z[2]+=X[2]+c*X[0];}
+ if(i<n&&(q||i<t))x(f(i+1,j,l,q));if(j<m&&i>=R[j]&&(j===iK?l>=1&&(e||q):l===2))x(f(i,j+1,l,q));if(l<2)x(f(i,j,l+1,q),l===0&&i>=1);if(!q&&i>=1)x(f(i,j,l,1),0,l===2);
+ M.set(key,z);return z;}let [Z,B,Q]=f(0,0,0,0);return {n,t,R,iK,e,Z,B,Q,J:3*(B+Q)-4*Z};}
+function* seq(n,k,r=[],d=1){yield r;if(!k)return;for(let j=d;j<=n;j++)yield* seq(n,k-1,[...r,j],j);}
+function* grade(k,e){for(let n=1;n<=7;n++)for(let t=1;t<=Math.min(n,8-k-e);t++)for(let R of seq(n,k+1))for(let iK=-1;iK<R.length;iK++){if(R.length-(iK>=0)>k)continue;yield row8(n,t,R,iK,e);}}
+function rowPool(n,t,R,K){let m=R.length,M=new Map();function f(i,j,l,q,c){if(i===n&&j===m&&l===2&&q&&c)return [1,0,0];let key=[i,j,l,q,c].join();if(M.has(key))return M.get(key);let z=[0,0,0];function x(X,b=0,d=0){z[0]+=X[0];z[1]+=X[1]+b*X[0];z[2]+=X[2]+d*X[0];}
+if(i<n&&(q||i<t))x(f(i+1,j,l,q,c));if(j<m&&i>=R[j]&&l===2)x(f(i,j+1,l,q,c));if(l<2)x(f(i,j,l+1,q,c),l===0&&i>=1);if(!q&&i>=1)x(f(i,j,l,1,c),0,l===2);if(!c&&i>=K&&l>=1&&q)x(f(i,j,l,q,1));
+M.set(key,z);return z;}let [Z,B,Q]=f(0,0,0,0,K===0?1:0);return {n,t,R,K,Z,B,Q,J:3*(B+Q)-4*Z};}
+
+function exact(k,e){
+ const m=k+e,p=e===0,w=m===3?[21,20]:m>=5&&!(k===4&&e===1)?[2,1]:[1,1],don=m===3||m===4||k===4&&e===1;
+ const score=v=>w[0]*(3*v.B-2*v.Z)+w[1]*(3*v.Q-2*v.Z);
+ function* rr(){if(!p){yield* grade(k,e);return;}for(let n=1;n<=7;n++)for(let t=1;t<=Math.min(n,8-k);t++)for(let R of seq(n,k))for(let K=0;K<=n;K++)yield rowPool(n,t,R,K);}
+ let A=[0,-Infinity,0,-Infinity,-Infinity],fail=[];
+ for(let v of rr()){let J=score(v),act=p?v.R.length:v.R.length-(v.iK>=0)+(e&&v.iK>=0);
+  if(don&&v.n===v.t&&v.n===8-m&&act===m){let u=p?rowPool(v.n+1,v.n,v.R,v.K):row8(v.n+1,v.n,v.R,v.iK,e),j=score(u),mix=(7-m)*J+j;A[2]++;A[3]=Math.max(A[3],j);A[4]=Math.max(A[4],mix);if(j>=0||mix>=0)fail.push([v,u,J,j,mix]);}
+  else{A[0]++;A[1]=Math.max(A[1],J);if(J>=0)fail.push([v,J]);}}
+ return [k,e,w,A,fail.slice(0,4)];
+}
+for(let e=0;e<=1;e++) for(let k=0;k<=6-e;k++){let a=exact(k,e);if(a[4].length)throw Error("late");console.log(a);}
+```
+
+α-last first three cases, fixed margins in stated order; root, A/head, head/α, then head/head.
+```js
+function* par(h,n,F,v=[]){if(v.length===h){if(!n||v.some((r,i)=>(F>>i&1)&&r===0))yield v;return;}for(let j=0;j<=(F>>v.length&1?n:0);j++)yield* par(h,n,F,[...v,j]);}
+
+function* alphaLast8(h){
+ const H=(1<<h)-1, heads=Array.from({length:h},(_,i)=>3+i);
+ let C=[[2,0],...heads.map(i=>[0,i]),...heads.map(i=>[i,1])];for(let i=0;i<h;i++)for(let j=i+1;j<h;j++)C.push([i+3,j+3]);
+ function raw(W,Kidx){let Q=W.length,A=Kidx<0?Q:Kidx,Z=(A+1)*(Q+1)-A*(A+1)/2,idx=[];W.forEach((a,i)=>idx[a]=i);return C.map(([a,b])=>{let N;if(b===0)N=idx[a]===undefined?0:Z-Q-1;else if(a===0){let c=idx[b]===undefined?A:Math.min(A,idx[b]);N=(c+1)*(Q+1)-c*(c+1)/2;}else if(b===1){if(idx[a]===undefined)N=0;else{let c=Math.min(A,idx[a]);N=Z-(c+1)*(idx[a]+1)+c*(c+1)/2;}}else N=idx[b]===undefined||idx[a]!==undefined&&idx[a]<idx[b]?Z:0;return 3*N-2*Z;});}
+ yield {x:raw([],-1),n:0,F:0,v:[],empty:1};
+ for(let n=0;n<=7-h;n++)for(let F=0;F<=H;F++)for(let v of par(h,n,F))for(let k=0;k<=1;k++){if(k&&n===7-h&&F!==H)continue;for(let S=0;S<=(k?H:0);S++)if((S&F)===S)for(let d=0;d<=(k?n:0);d++){if(d&&!S)continue;
+ let A=C.map(()=>0);
+ function feed(w,f,j,kj){if(f===F&&j===n&&(k===0||kj>=0)){const b=raw(w,kj);for(let i=0;i<A.length;i++)A[i]+=b[i];return;}
+  for(let i=0;i<h;i++)if((F>>i&1)&&!(f>>i&1)&&j<=v[i])feed([...w,3+i],f|1<<i,j,kj);
+  if(j<n&&v.every((r,i)=>!(F>>i&1)||(f>>i&1)||r>j))feed([...w,3+h+j],f,j+1,kj);
+  if(k&&kj<0&&j>=d&&(S&f)===S)feed([...w,10],f,j,w.length);
+ }
+ feed([2],0,0,-1);yield {x:A,n,F,v,k,S,d};
+ }}
+}
+
+function score(a,w){return Math.max(...a.map(r=>r.x.reduce((s,v,i)=>s+v*w[i],0)));}
+for(let [h,S,w,expected] of [[3,-1,[2,7,0,0,0,3,8,7,0,7],-2],[2,-1,[3,5,0,1,2,3],-3],[2,2,[6,21,0,2,14,15],-6],[2,3,[2,10,0,1,7,7],-3]]){let a=[...alphaLast8(h)].filter(r=>h===3||!r.k||r.S===S);if(score(a,w)!==expected)throw Error("α last");console.log(h,S,a.length,expected);}
+```
+
+K waits p only, projected omission tape; code also defines common follower/tape iterators needed in next block. First six margins b<a,a<p,a<q,p<α,q<α,p<q.
+```js
+function rowLate2(T, F, U){let n=T.length,m=U.length,M=new Map(),pmax=T.findIndex(x=>x&1),qmax=T.findIndex(x=>x&2);if(pmax<0)pmax=n;if(qmax<0)qmax=n;
+ function f(i,j,l,b,p,q){if(i===n&&j===m&&l===2&&p&&q)return [1,0,0,0,0,0,0];let key=[i,j,l,b,p,q].join();if(M.has(key))return M.get(key);let z=Array(7).fill(0);
+ const e=(X,add=[])=>{z[0]+=X[0];for(let r=1;r<7;r++)z[r]+=X[r];for(let r of add)z[r]+=X[0];};
+ if(!b)e(f(i,j,l,1,p,q));if(l<2){let add=[];if(l===0&&b)add.push(1);if(l===1){if(F&&p)add.push(4);if(q)add.push(5);}e(f(i,j,l+1,b,p,q),add);}
+ if(b){if(!p&&i<=pmax)e(f(i,j,l,b,1,q),[...(l>=1?[2]:[]),...(!q?[6]:[])]);if(!q&&i<=qmax)e(f(i,j,l,b,p,1),l>=1?[3]:[]);
+ if(i<n&&(!(T[i]&1)||p)&&(!(T[i]&2)||q))e(f(i+1,j,l,b,p,q));
+ if(j<m){let [r,w,K]=U[j];if(i>=r&&(!w||p)&&l>=(K?1:2))e(f(i,j+1,l,b,p,q));}}
+ M.set(key,z);return z;}
+ let [Z,br,ap,aq,pa,qa,pq]=f(0,0,0,0,F?0:1,0); if(!F)ap=Z;let x=[br,ap,aq,pa,qa,pq].map(y=>3*y-2*Z);return {T,F,U,Z,x};
+}
+function* follow(k,F,T=[],o=0){yield T;if(T.length===5)return;for(let s=1;s<=3;s++)if((F||s===2)&&(s&2||o<5-k))yield* follow(k,F,[...T,s],o+(!(s&2)));}
+function* strips(T,F,n,K,S,r=0,p=0,U=[],i=0){if(U.length===n+(K>=0)){yield U;return;};let is=K===i;if(is){
+ let x=S?F:1;if(!x)return;let rd=S?[0,...T.flatMap((v,j)=>v===1?[j+1]:[])]:[0];for(let d of rd)yield* strips(T,F,n,K,S,Math.max(r,d),p|S,[...U,[Math.max(r,d),p|S,1]],i+1);
+ }else for(let d of [0,...T.flatMap((v,j)=>v===1?[j+1]:[])])for(let w=0;w<=F;w++)if(!d||w)yield* strips(T,F,n,K,S,Math.max(r,d),p|w,[...U,[Math.max(r,d),p|w,0]],i+1);
+}
+function allLate2(k,S){let out=[],seen=new Set();for(let F=0;F<=1;F++)for(let T of follow(k,F)){let first=T.findIndex(x=>x&1),last=T.findIndex(x=>x&2);for(let n=0;n<=k;n++)for(let K=-1;K<=n;K++)for(let U of strips(T,F,n,K,S)){let key=[T.length,F,first,last,...U.map(y=>y.join(""))].join();if(seen.has(key))continue;seen.add(key);out.push(rowLate2(T,F,U));}}return out;}
+
+for(let k=0;k<=5;k++){let w=k===5?[0,0,0,0,6,10]:[0,38,0,0,30,31],a=allLate2(k,1),m=Math.max(...a.map(r=>r.x.reduce((s,v,i)=>s+v*w[i],0)));if(m!==(k===5?-72:-54))throw Error("K waits p");console.log(k,a.length,m);}
+```
+
+K omits both, additional margins α<K,K<R* (latter only used overlap k5). Evaluate this code together with prior follower/tape iterator block.
+```js
+function rowBoth(T,F,U,V,mark){
+ let n=T.length,m=U.length,M=new Map(),pmax=T.findIndex(x=>x&1),qmax=T.findIndex(x=>x&2),ki=U.findIndex(x=>x[2]);if(pmax<0)pmax=n;if(qmax<0)qmax=n;
+ function f(i,j,l,b,p,q,v){if(i===n&&j===m&&l===2&&p&&q&&v)return [1,0,0,0,0,0,0,0,0];let key=[i,j,l,b,p,q,v].join();if(M.has(key))return M.get(key);let z=Array(9).fill(0);
+ const e=(X,add=[])=>{z[0]+=X[0];for(let r=1;r<9;r++)z[r]+=X[r];for(let r of add)z[r]+=X[0];};
+ if(!b)e(f(i,j,l,1,p,q,v));if(l<2){let add=[];if(l===0&&b)add.push(1);if(l===1){if(F&&p)add.push(4);if(q)add.push(5);}e(f(i,j,l+1,b,p,q,v),add);}
+ if(b){if(!p&&i<=pmax)e(f(i,j,l,b,1,q,v),[...(l>=1?[2]:[]),...(!q?[6]:[])]);if(!q&&i<=qmax)e(f(i,j,l,b,p,1,v),l>=1?[3]:[]);
+ if(i<n&&(!(T[i]&1)||p)&&(!(T[i]&2)||q))e(f(i+1,j,l,b,p,q,v));
+ if(j<m){let [r,w,K]=U[j];if(i>=r&&(!w||p)&&l>=(K?1:2))e(f(i,j+1,l,b,p,q,v),[...(K&&l===2?[7]:[]),...(!V&&j===mark&&j>ki?[8]:[])]);}
+ if(!v&&l===2&&q&&i>=V[0]&&(!V[1]||p))e(f(i,j,l,b,p,q,1),j>ki?[8]:[]);}
+ M.set(key,z);return z;}
+ let [Z,br,ap,aq,pa,qa,pq,ak,kv]=f(0,0,0,0,F?0:1,0,V?0:1);if(!F)ap=Z;if(!V&&mark<0)kv=Z;
+ return {T,F,U,V,mark,Z,x:[br,ap,aq,pa,qa,pq,ak,kv].map(y=>3*y-2*Z)};
+}
+function allBoth(k,mode){
+ let out=[],seen=new Set();for(let F=0;F<=1;F++)for(let T of follow(k,F)){let first=T.findIndex(x=>x&1),last=T.findIndex(x=>x&2);for(let n=0;n<=k;n++)for(let K=0;K<=(mode===0?0:Math.min(1,n));K++)for(let U of strips(T,F,n,K,0)){
+ let key0=[T.length,F,first,last,...U.map(y=>y.join(""))].join();
+ if(mode===0){for(let V of [null,...Array.from({length:T.length+1},(_,d)=>d).flatMap(d=>Array.from({length:F+1},(_,p)=>p).filter(p=>d===0||!(T[d-1]&1)||p).map(p=>[d,p]))]){let key=[key0,V?.join()??"-"].join(";");if(!seen.has(key)){seen.add(key);out.push(rowBoth(T,F,U,V,-1));}}}
+ else {for(let j=-1;j<U.length;j++){if(j===K||K===1&&j!==0)continue;let key=[key0,j].join(";");if(!seen.has(key)){seen.add(key);out.push(rowBoth(T,F,U,null,j));}}}
+ }}return out;}
+
+const W=[[[0,31,0,0,20,38,26,0],[0,31,0,0,20,38,26,0],[0,31,0,0,20,38,26,0],[0,30,0,0,19,37,29,0],[0,0,0,0,2,26,31,0],[0,0,0,7,8,22,0,0]],[[0,0,0,0,0,26,33,0],[0,23,0,0,17,17,3,0],[0,23,0,0,17,17,3,0],[0,23,0,0,17,17,3,0],[0,17,0,0,15,17,3,0],[0,0,0,0,21,43,0,7]]];
+const E=[[-83,-83,-83,-970,-973,-950],[-908,-75,-75,-75,-84,-754]];
+for(let mode=0;mode<=1;mode++)for(let k=0;k<=5;k++){let a=allBoth(k,mode),m=Math.max(...a.map(r=>r.x.reduce((s,v,i)=>s+v*W[mode][k][i],0)));if(m!==E[mode][k])throw Error("K omits both");console.log(mode,k,a.length,m);}
+```
