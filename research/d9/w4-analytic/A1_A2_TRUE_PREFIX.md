@@ -3401,3 +3401,34 @@ print("groups",total_cyclic,"min finite costs",sorted(hist.items()),"needed",nee
 ```
 
 </details>
+
+<a id="a1-b3-twin-h2-live-v-halos"></a>
+
+### Twin: keep a genuine live V-top when comparing the two exclusive halos
+
+This is a direct integral argument, independent of the finite sign tables used for other live shapes. The fixed-pair conclusion below applies abstractly under the stated shared-window and true halo constraints when each halo has size at most eight; width and degree are only used for the displayed D9 application. Each physical halo has one fixed actual minimum. Neither an arbitrary 3+2 live shape nor the complete (1,3) bucket is asserted.
+
+Actual A1/B3 h2, three X lives p,q,r form V: p,q incomparable and each below r. Both literal heads have exactly the same strict predecessor set, and r has no other predecessors beyond common head Downs and p,q. The two actual Y lives may have any internal order. Genuine D partition by live X ancestry: neutral (no X ancestor), common (all of p,q,r), p-only (p but neither q nor r), q-only analog. No mixed partial D. Every nonempty own-only halo has a genuine unique minimum (not a per-fiber point). Both zero relation shapes allowed.
+
+Freeze actual a,b,x,y, zero labels, other Y lives, neutral D and common D. This freezes the original common lower for p,q and common upper U (minimum actual common D timestamp, or 1). The real top r remains LIVE with same common upper and no lower cap except max(p,q). Normalize shared positive interval to [0,1]; integrate original uniform r to give F(max(p,q))=1−max(p,q), retaining its full real factor. There are no actual D→X, no cross arcs between halos, no halo vs r arcs. Any frozen successor of an own-only halo label must be common D (transitivity; neutral cannot wait p/q), hence true upper is ≥1; fixed lower floors arbitrary. Clip labels never altered or removed. Fibers with no positive volume carry zero mass.
+
+Let G=P(p<q), J_p=P(q<s_p), J_q=P(p<s_q), where s_p,s_q are the actual own-halo minima. Condition on both halo coordinate-realizations: heads vary in rectangle with caps min(1,s_p),min(1,s_q) and weight F(max(p,q)). On the square common part both head directions equal; excess rectangular part carries exactly one direction and exactly one of J_p/J_q. Hence J_q−J_p=2G−1 in original full law. With only p halo, set q cap=1; J_q=1 and exact 2G+J_p=2 (even if s_p>1). With neither, G=1/2. For unilateral halo, G≥1/2 by monotone one-sided p-volume tilt on symmetric head/top law.
+
+## Local lower J_p with both halos (or unilateral)
+
+Freeze actual q-halo coordinates, leaving r live. This only imposes genuine q cap w=min(1,s_q) (unilateral w=1). Write k≥1 for p-halo size and s for timestamp of its genuine fixed minimum. Prior to head/top volume, its true conditional density ν(s) is volume of the other k−1 actual halo labels with genuine frozen floors/uppers and s as common extra lower. For s≤1, ν(s)/(1−s)^(k−1) is nondecreasing on viable values: affine squeeze from [s1,1] to [s2,1] on coordinates ≤1, identity on coordinates ≥1, preserves each true edge and fixed floor/upper (uppers ≥1), with Jacobian at least ((1−s2)/(1−s1))^(k−1). Frozen lower bound on the minimum only truncates initial s values. When s>1, q<s always, so this mass only helps.
+
+At fixed s≤1, the heads use head rectangle [0,s]×[0,w]. For s<w the conditional probability q<s is
+J(s,w)=A(s)/(A(s)+s T(s)),
+A(s)=2∫₀ˢ v(1−v)dv, T(s)=∫ₛʷ (1−v)dv;
+for s≥w it is 1. It increases s: T(s)/(s−2s²/3) decreases. For s≤3/4 both factors have correct monotonicity. Above 3/4, the derivative sign follows from (1−s)(s−2s²/3) ≥ (1−s)/3 and T(s)≤(1−s)²/2, while the magnitude of denominator derivative is ≤1/3. Thus positive likelihood-ratio tilt of the TRUE minimum density, on the same rectangle volume scale, gives at least the FREE density ν₀(s)=(1−s)^(k−1) for 0..1. No independence of real original unconditioned halo coords is assumed.
+
+In that free reference, fix q=t. Let H_s(t)=∫₀ˢ (1−max(p,t))dp, B(t)=∫₀¹ ν₀(s)H_s(t)ds. Numerator for q<s is
+A₀(t)=∫ₜ¹ ν₀(s)H_s(t)ds=(1−t)^(k+1)[1+(k+1)t]/[k(k+2)].
+H_s(t)≥(1−t)s, −∂ₜH_s(t)=min(s,t), ∫ν₀=1/k and ∫sν₀=1/[k(k+1)]. Hence
+−B'/B ≤ t(k+1)/(1−t) ≤ (k+1)(k+2)t/[(1−t)(1+(k+1)t)] = −A₀'/A₀.
+So the free conditional ratio A₀/B decreases in t. Truncating q to any [0,w] raises its average relative to w=1. At w=1 the p-side volume from FREE minimum is proportional to (1−p)^k. Its head G is exactly (k+2)/(k+4) by integrating (1−p)^(k+2) numerator vs (1−p)^k(1−p²) denominator. From the exact unilateral rectangle identity free J_p=4/(k+4). Therefore in every genuine frozen frame J_p≥4/(k+4). Mirror gives J_q≥4/(ℓ+4) when second halo present.
+
+If G>2/3, bilateral identity and J_q≤1 give J_p<2/3; J_p≥1/3 for k≤8. Mirror for G<1/3; otherwise p/q balances. Unilateral G≥1/2, same conclusion. Original conditional proof only selects among fixed actual pairs once by original G, not by frame. In actual W4 D9 3+2, opposite head q misses p, y, both genuine Y lives, and all p-only D, so k≤5 (mirror). This is stronger than earlier general cap k≤4 because the active top is kept live with exact linear common profile.
+
+**Literal D9 control (illustration, not proof).** In the name order `[a,b,x,y,z0,z1,p,q,r,Y1,Y2,s1,s2,s3,s4,s5]`, take the strict complete predecessor masks `[0,0,2,2,3,3,55,55,247,11,523,1663,3711,7807,15999,32383]`. The actual width is 4, maximum incomparability degree is 9, and raw exact counts are `Z=20874, N(p<q)=14862, N(q<s1)=12024`. In particular the original head pair fails the upper endpoint, but the actual fixed halo pair succeeds and the unilateral identity is exact. This model and the theorem were independently checked.
