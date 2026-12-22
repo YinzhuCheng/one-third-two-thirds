@@ -26955,7 +26955,7 @@ M=\begin{pmatrix}0&-17363&105219&88273&50761&61661\\17363&0&106053&91193&59021&6
 - **恰二真00。** 用[两中心实际 Gamma/Beta 势及两端极型分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/13ee12a0f6863758445004ff079759d25980e60b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11264-L11275)和[内座不邻的三个实际位置补段](https://github.com/YinzhuCheng/one-third-two-thirds/blob/21e206b325403ffb6103a342b9dcd0028dc578ab/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12335-L12344)。真 \(q4444\)，两中心分别带真实名与真中心因；十五实际位置全覆盖，缺一侧极端取 \(1951/210\)，两极俱真取 \(1817/195\)，重复极端允许。两较大取 \(1817/195<9.318\)，用既有解析证，不取新的有限矩枚举。
 - **至少三真00。** [真多中心解析拓扑](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_TRUE_CENTRAL_ANCHOR_TOPOLOGY_THEOREM_W6_W10_2026-12-10.md#L3-L45) 对真实中心数 \(k\ge3\) 的宽六帽 \(6(6-k)\,4/(k+5)\le9\)，每实中心仍独立保名，覆盖余下三到六的座位。
 
-**想看哪些有限核已能替换。** 纯翼：[5+1纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1b37d0f647a58aa27982488adee3f7f730c95358/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27676-L27701)、[4+2纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/287910ec47425dde654919bc5b709933c40439c7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27826-L27861)（均含真物镜）、[3+3纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3954f2a03c8c72e2c351d2fe40832af453c4805a/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28220-L28262)（[较锋利小角备证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/768f9428637b62a0b720b6b5c35146b57349fedc/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27994-L28022)保留）；三种分翼合为原零中心零混全部纯翼纸笔。单中心纯支：[真00加五纯全分翼纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/66776def352dde9467f99faa94243734ab282530/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28321-L28351)。正质量备证：[恰一真00的全部4720正占箱](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c0dc43c39dc56d29912ea671c873ee315b05b9cd/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27863-L27897)、[零00四浅混的全部1080正占箱](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d49bc769e6fb1f7a5184809e01f010f527ff8875/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27968-L27992)，同切先聚合，仍有有限抽象拓扑检查。**原单中心的结构盘点（不代替全证或评级）。** 在原联合容量、真q4444、保两个物理方向的4720几何上，按当前去重，至少3002有全原固定路径纸笔机制；另12仍只列[右01等低翼短分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2fbd2cc1267951479ff37f0d8fb46ba7f4185930/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L10711-L10719)、480解析角、4小Γ行、1222未细分。后四项仍有上述结构化有限全保底，不是缺证；这里不是目录分母、新评级或论文比例，局部固定路径不计整几何。主要两混2+1的1216真几何按“两纯同深／异深”与“两混窗可比／不可比”分四格272／120／560／264（共832可比、384不可比），以此分工，不和按低翼深的另一划分相加。其余只作局部深化：[一混真反桥与投影匹配](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cc5f2f2332c686a114307a6f57625f32860f118b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28024-L28074)、[深四混固定真锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/80b82a3fe8a142d4d3fbf061bd9ea989dffb4a91/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28113-L28152)，不替换上面的完整入口或其余域。
+**想看哪些有限核已能替换。** 纯翼：[5+1纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1b37d0f647a58aa27982488adee3f7f730c95358/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27676-L27701)、[4+2纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/287910ec47425dde654919bc5b709933c40439c7/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27826-L27861)（均含真物镜）、[3+3纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/3954f2a03c8c72e2c351d2fe40832af453c4805a/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28220-L28262)（[较锋利小角备证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/768f9428637b62a0b720b6b5c35146b57349fedc/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27994-L28022)保留）；三种分翼合为原零中心零混全部纯翼纸笔。单中心纯支：[真00加五纯全分翼纸笔](https://github.com/YinzhuCheng/one-third-two-thirds/blob/66776def352dde9467f99faa94243734ab282530/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28321-L28351)。正质量备证：[恰一真00的全部4720正占箱](https://github.com/YinzhuCheng/one-third-two-thirds/blob/c0dc43c39dc56d29912ea671c873ee315b05b9cd/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27863-L27897)、[零00四浅混的全部1080正占箱](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d49bc769e6fb1f7a5184809e01f010f527ff8875/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L27968-L27992)，同切先聚合，仍有有限抽象拓扑检查。**原单中心的结构盘点（不代替全证或评级）。** 在原联合容量、真q4444、保两个物理方向的4720几何上，按当前去重，至少3104有全原固定路径纸笔机制；另12仍只列[右01等低翼短分流](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2fbd2cc1267951479ff37f0d8fb46ba7f4185930/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L10711-L10719)、480解析角、4小Γ行、1120未细分。后四项仍有上述结构化有限全保底，不是缺证；这里不是目录分母、新评级或论文比例，局部固定路径不计整几何。主要两混2+1的1216真几何按“两纯同深／异深”与“两混窗可比／不可比”分四格272／120／560／264（共832可比、384不可比），以此分工，不和按低翼深的另一划分相加。其余只作局部深化：[一混真反桥与投影匹配](https://github.com/YinzhuCheng/one-third-two-thirds/blob/cc5f2f2332c686a114307a6f57625f32860f118b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28024-L28074)、[深四混固定真锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/80b82a3fe8a142d4d3fbf061bd9ea989dffb4a91/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L28113-L28152)，不替换上面的完整入口或其余域。
 
 可统一用 \(H/Z\le9.318\)，真 \(28Z-3H\ge.046Z\)。以原固定真实路径按每纤维的真实完成量加回，即与原强多数矛盾。这里更新的是**原 D9 宽六反证域的阅读与核验路线**：无需旧窗口键，也无需旧有号价/ Bernstein 系数；无中心和单中心仍由明确的**同真切有限矩核**承重，不能说整个证明无计算或纯纸笔。既有局部纸笔与更强界留原位。此 Notes 连接不是更改主分支、原目录、评级、统计或历史三账，也不外推其它宽度。
 
@@ -29073,3 +29073,81 @@ E[XC\{\beta cLB+(\beta/2-\delta/6)L^2B+\nu LB^2-cL^2/6-L^3/12\}].
 3-.6+5\eta+5(f+d),\quad3+5\eta+6u+5d,\quad5f+.5+6\eta+6u+5d,\quad4f+5d+6u+6\eta .
 \]
 消费真右臂的重叠联合 \(\ell\ge1/10\)：消真混后共同臂真均≥1且 \(E_0m\le10\)，供首错差；第三型最薄仍<9.30。混对恰在真末边才另收右票时，用 \(6f+6v-D_i-5D_j+5\eta\le 3.45+2+3+75/91<9.275\)；纯反跨前缀末左则 \(5f+6T+3+75/91<9.08\)，前缀末中心更低。真出入排除其余三正票，不据路径扫描。与同右1的18形并为互斥局部，仍不是双30所有嵌套混。
+
+### 单真00、异左两纯、三组真不可比 A13：102形的同路端口纸笔证
+
+真 \(O=00\)，左纯 \(X=a0,Y=d0\), \(1\le a<d\le4\)，右纯 \(R=0b\), \(b=2,3,4\)。真混 \(A=13\)，\(B=21,22,31\)。以左两纯为规范向，反射全部真实窗并倒整条原Q，三组各36／36／30，共102。第三组的 X30/Y40 被原 \(n_3+f_3+f_4=3\) 排掉（30、31、40），非对裸几何的排除。两混确为不可比，和真12/21、12/31及全部真嵌套不重；均从原未细转入纯结构。真中心使命真q4444唯一SEP，从始至终原实名、原路径、原权 \(5,6,6,6,5\)。
+
+**同一真实Γ。** 真中心因子并入 \(c\sim\Gamma_2\)，第一左私隙 \(x\sim\Gamma_1\)，\(S=c+x\sim\Gamma_3\)，给定 S 的 \(c/S\sim{\rm Beta}(2,1)\)。真纯 \(X=S+U,Y=S+V, U\subseteq V\)；A长 \(S+H_3\)，B长 \(S+P+H_r\)，\(P\) 为B的额外真左臂、\(r=1\) 或2，\(H_r\subset H_3\) 为实际右前缀。真右 \(R=c+y_b\)。记 \(m=\min(b,3),\,n=\min(b,r),\,K=5n+rm\)。条件于左额后真 \(F=XY=S^2+(U+V)S+UV\)，须分别保 \(S\) 的三移形 \(k=3,4,5\)，权 \(UV,3(U+V),12\)；真 \(EU\le2,EV\le3,EUV\le8,EP\le2,EUP\le6,EUVP\le32\)。右双混积核
+\[
+A_2=S(S+P),\quad A_1=rS+3(S+P),\quad A_0=4r,\quad C_R=(2S/3)(A_2+A_1+A_0),
+\]
+\[
+ V_R=bA_2+(br+n)S+(3b+m)(S+P)+4br+K,\qquad Z=E[F(C_R+V_R)] .
+\]
+用实际 \(H_r,H_3,y_b\) 的共享隙；例如三乘积的协项恰 \(K\)，不能把右臂假独立。
+
+**中心势及原向号。** 写 \(d_i=m_{iO}\) 及真残 \(e_{ij}=m_{ij}-d_i+d_j\)。有 \(g_R=-d_R\le3/5,\ d_X,d_Y\le3/5,\ -1/3\le d_A\le0,\ -1/3\le d_B\le2/5\)，左纯势非负。\(g_R\) 以 \(V_R\le4A_2+5A_1+6A_0\) 支付 \(2V_R\le3C_R\)，三移形中 \(S(A_2+A_1+A_0)-(4A_2+5A_1+6A_0)\) 的矩为 \(3-15r-6P,\ 40+P-8r,\ 105+10P+r\)，实际最多坏408、好至少1260。\(d_X\) 由 \(a/(a+2)\le3/5\)；\(d_Y\) 消真Y检 \(5c-2Y\)，展开 \(XAB\) 的左额项 \(1,U,P,UP\)，按联合真 \(\Gamma\) 单项把V形均值最多抬到 \(3+\)左额次数，四组在 \(1,b,r,br,m,n,rm\) 的下界系数
+\[
+ (2040,144,268,0,8,-2,-2),\ (118,-40,-2,-24,-8,-28,-4),\
+ (118,-40,0,0,-8,0,0),\ (-28,-32,0,0,-6,0,0).
+\]
+同权净至少 \(2580-342\cdot2-66\cdot2-174\cdot6>0\)。\(d_A\le0\) 消真A后，真实左私 \(x\) 均≤2，右臂形至少3；\(-d_A\le1/3\) 的同原Γ清式为
+\[
+(S+P)[7S^2/6+(2b-4)S-6b-2m]+r[7S^2/6+(2b-16/3)S-8b]+2nS-2K .
+\]
+三移形不小于 \(-18-4P,48,125\)。\(d_B\ge-1/3\) 由消真B后各正单项 \(4G+c\ge10>2H\)（\(G,H\) 为B左/右真私形）；其上清消真B后检 \(3G-7H-2c\le0\)。以 \(W=(2S/3+b)(S+3)+m\)，固定S,P的保守上式
+\[
+(3P-7)W-[(S^2/2+bS/3)(S+3)+mS/3].
+\]
+三移形上界 \(41,-118/3,-105\)，按原 \(UV,3(U+V),12\) 付款，不能逐正项要求同号。
+
+正残的真实方向只可能 \(Y\to X,\ R\to\)左或混，\(A/B\to\)左，以及 \(A\to B\)。正过肩形以消被比两个真因后验 \(h(g+e)-ge\)；包含方向直接。A13过肩 \(G\le3,H\ge3\)；B31仅真纯40额形1；B22 \(e\le3,G\le4,H\ge2\)。B21较窄：保真另一纯长度、A及R，先积共享实际右Γ1。\(W_0=(c+x+3)(c+b)+m\)，真实 size-bias 增 \(2c+x+b+5\)；\(\overline W_0\) 须保 c 的方差 \(+c\)，额外真协项 \((1-e)x(c+b)+x\)。展开余真纯的 c/x/g/e 或外私项，坏支界仍 \(\ge33-3b-m\)，x/g倾支 \(\ge31-4b-m\)；不把最坏式单项丢掉。对混→R，被右覆盖时消真混,R后的分子是 \(E[(H(y-H)-Gy)(\hbox{另一真混长})]\)，有 \(G\ge x,\ i(b-i)\le b\)。用 \(E_F S\ge4\)（\(E[(S-4)F]=12-EUV\)）及 \(E_{F(S+P')}S\ge4\)（清核至少 \(120-EUVP'\)），得相应 \(x\) 均≥4/3，最后上界 \(-b(E(S+P')+j)/3+(b-7/3)m_j\le0\)；超肩则原式样本非正。混对 \(e_{BA}\) 消两真混后为 \((P-Q)(x-H)-PQ\)，右额 \(Q\) 为A在B外真私壳；真正单项形中 \(x\in[1,5/3]\)，r1可能正第一项≤2≤PQ，r2仅 \(P=1,Q=2\) 可正且≤1<PQ，所以反向 \(B\to A\) 不收费。
+
+**四张粗票的Γ清核。** 对实际 \(R\to A\)，被纯覆盖支用 \(\tau_A\le g_R/3\)；超肩仅 \(b=2\)，三项实际右展开得 \(g_R\le1/2\)，多余票原分子 \(E[2(S+P)+3r]\)，与真分母做 \(D-12\,\mathrm{extra}\) 得
+\[
+(2/3)S^3+(2P/3+2r/3+4)S^2+(4P+17r/3-16)S-16P-21r;
+\]
+真 \(k\ge3\) 的Γ均值 \(\ge40+4P+4r\)，因此合 \(\tau_A\le1/4\)。对于 \(R\to B\)，真消R,B插入 \(Gy-H(y-H)\)，其中 \(G=x+P,H=H_r,y=y_b\)。D−4倍实残在三个 S 形上统一按 \(EP\le(3-r)+5-k\)；r1最薄 \(b=4,m=3\) 的低帽 \((-88,91/3,550/3)\)，r2三形皆正。按真实权，末正 \(12\cdot550/3\) 支付开头至多 \(8\cdot88\)，不对偏项下结论。
+
+A→真实纯 \(S+V_0\) 的票，消两实名后查 D−4倍真残，保真实 \((S+U_0)(S+P+H_r)\)，内核
+\[
+y[S^2+(7/3)SV_0-SH/3-3V_0H]+(2/3)S^3+(4/3)S^2V_0-2SV_0H,\qquad H=H_3.
+\]
+展开左额 \(1,U_0,P,U_0P\)，其 \(C+D V_0\) 系数下界 \((2564,-108),(381,-107),(324,-17),(55,-19)\)；按真实倾斜 \(EV_0\le3,4,4,5\)，加权净至少 \(2240-47\cdot3-40\cdot8>0\)。B→左用 D−5倍真残，分左纯盖住或超过共同臂；余两左因可分别选原S或真额，形 \(k=3+j,j=\#S\)，右真长度可选 c 或 y。唯一可能负的是 \(j=0,y\)：Γ项≥−12且其真实系数质量≤45；\(j=2,c\) 每项≥125且质量12，已经支付，不可说逐项同号。真互边 \(J\) 查 D+8倍的原 \(e_{BA}\)，按有效 \(EP\) 后三形下界 \((-88,0,254)\)，以 \(UV,3(U+V),12\) 同核支付。以上使用阶乘矩及固定少数型不等式，而非三组原窗/原评分的签核再利用。
+
+为便于复核，令 \(D_k\) 为该移形的清核归一、\(E_kP\) 是真非负单项的 P 均值（不是原始形），\(\tau_B\) 的清核 \(D_k-4R_{B,k}=C_k+A_kE_kP\)，其中
+\[
+ A_k=\tfrac23k(k+1)+(2-3b)k-3(3b+m)<0,\quad
+ C_k=\tfrac23 k(k+1)(k+2)+[2(r+3)-b]k(k+1)/3+
+ [11r/3+5br-b-m/3-4r^2]k+20br-20r^2+K+4rm .
+\]
+混对的 \(D_k+8N_k=C_k'+A_k'E_kP\)，\(N_k\) 为该同Γ真负 \(e_{BA}\) 分子：
+\[
+ A_k'=2k(k+1)+(11b/3-14)k-7(3b+m)<0,
+\quad
+ C_k'=\tfrac23 k(k+1)(k+2)+(b-2+2r)k(k+1)+[(19r-5m+16r(3-r))/3+b(-5+11r/3)]k+K+4br+8br(3-r)+8r(m+3-2r).
+\]
+B→左也可直接从消两真实名的清核读出：真目标纯长 \(T_0=S+V_0\)、B左真长 \(B_L=S+P\)、右私 \(H_r\)。在 \(T_0\le B_L\) 支的清核是 \(T_0(B_L+H_r)-5(T_0-c)(B_L-T_0+H_r)\)，在 \(T_0>B_L\) 支则是 \(T_0(B_L+H_r)-5[(T_0-c)H_r-(B_L-c)(T_0-B_L)]\)；两支仍乘余三真实长度后作上述整数形估计。
+
+细化 B→左四清式：消比较真 \(T_0,B\) 保余窗；\(j\) 是余两个相关左因中选择S的次数，\(k=3+j\)。覆盖时，用 \((v,w,\kappa)\) 为目标左额、混新增左额、混右额的有效形；R选y时 \(w+\kappa\le6-j-v\)，选c时 \(\le5-j-v\)，清核分别
+\[
+k(k+1)+2kv+v(v+1)-(2k/3+4v)(w+\kappa),
+\]
+\[
+\tfrac23[k(k+1)(k+2)+2k(k+1)v+kv(v+1)]-[k(k+1)/6+8kv/3](w+\kappa).
+\]
+超肩用有效 \((p,e,\kappa)\)，\(p,e\ge1,\ p+e\le4-[\hbox{另真纯选S}]\)，真R取y/c时 \(\kappa\) 分别至多4或3再减 \([\hbox{A选S}]\)。清核分别
+\[
+ k(k+1)+2kp+\tfrac83ke+p(p+1)+6pe-(2k/3+4(p+e))\kappa,
+\]
+\[
+ \tfrac23k(k+1)(k+2)+\tfrac43pk(k+1)+\tfrac32ek(k+1)+\tfrac23p(p+1)k+4kpe-[k(k+1)/6+8k(p+e)/3]\kappa.
+\]
+统一整数形界只有 \(j=0,y\) 可能负，\(\ge-12\)；\(j=2,c\) 至少125。坏项真系数总≤\(3\cdot15\)，真S二次矩12救 \(1500>540\)。
+
+**原端位与最大薄账。** 真正票帽 \(\epsilon=Y\to X\le1/7,\ \rho=R\to{\rm left}\le2/5,\ \tau=R\to{\rm mix}\le1/4,\ a_M=A\to{\rm left}\le1/4,\ b_M=B\to{\rm left}\le1/5,\ J=A\to B\le1/8\)。\(\epsilon\) 用真实同翼两 Beta 因子 \(a/(a+2)\)、\((d-a)/(d+3)\)，\(\rho\le(2/3)g_R\)。四票的同Γ清见上式。实际端势 \(T=5(d_{\rm first}-d_{\rm last})+d_{\rm second}-d_{\rm penult}\)：通常≤104/15，R有正出时原末不能R，≤88/15；两个真左入均占时原首不可能左，≤89/15；两旗同时≤73/15。
+- 无左输入正票时，至多 \(\tau+J\le3/8\)。
+- 一个左输入，R有正出：\(\max(\rho+J,\tau+a_M,\tau+b_M+J,\tau+\epsilon+J)=23/40\)；无R出时 \(\max(a_M,b_M+J,\epsilon+J)=13/40\)。
+- 两个左输入，R有正出：\(\max(\rho+a_M,\rho+b_M+J,\rho+\epsilon+J,\tau+a_M+b_M,\tau+a_M+\epsilon,\tau+b_M+\epsilon+J)=29/40\)；无R出时 \(\max(a_M+b_M,a_M+\epsilon,b_M+\epsilon+J)\)。因为只两个实名左入、每一真混及R只有一个实际输出，\(J\) 不可和 A 的左出票重用。
+原 \(H/Z\le T+6\) 倍正票和。最大是一个左入且R有出之帐 \(88/15+6(23/40)=559/60\)，严格余 \(1/60\)。这不声称该帽由实际Q达到，不扫描路径或角点判号。
