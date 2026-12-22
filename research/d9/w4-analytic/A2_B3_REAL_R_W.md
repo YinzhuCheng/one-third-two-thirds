@@ -1,6 +1,6 @@
 # Guard A2/B3 actual R/W proof checks
 
-This appendix contains reproducible proof kernels for the established no-waist-neutral A2-chain/B3-fork branch, under the **actual** requirement that every true α-waiting C-minimum (in the α-waiting induced set W) has at least two true α-missing C ancestors in R. It is not a second inventory and certifies no extra size bucket. The universal shared-cap identity and the paper transfer sit in the main proof. Each computation here uses true original supports, prefix ideals, one fixed global comparison hypothesis, and raw original moments. Labeled chart populations are not counts of distinct P. Floating proposals are never relied on for final signs.
+This appendix contains reproducible proof kernels for the original no-waist-neutral A2-chain/B3-fork branch. The first kernels use the **actual** requirement that every true minimum of the α-waiting induced set W has at least two literal α-missing C ancestors in R. The later actual C-minimum kernel has a different explicit entrance: exactly one actual minimum of the full C waits α. It is not a second inventory and certifies no extra size bucket. The universal shared-cap identity and the paper transfer sit in the main proof. Each computation here uses true original supports, prefix ideals, one fixed global comparison hypothesis, and raw original moments. Labeled chart populations are not counts of distinct P. Floating proposals are never relied on for final signs.
 
 <a id="guard-favored-two-min"></a>
 ## Guard A2/B3 no-neutral: exactly two favored X-R minima, pure X-R count p=2 or3
@@ -146,3 +146,41 @@ return {g:G.length,tot,hyp,hit,least,bad};};
 console.log(run(true));
 ```
 
+
+<a id="guard-unique-alpha-waiting-cmin-dual-hard-six"></a>
+## Guard unique genuine αwait C-min w, dual hard-six residual — independent exact source
+
+Original no-neutral A2/B3. R are actual common C names missing α; W actually await α. Exactly one genuine C-min in W, literal w. Pure w is already independent root/waist paper; here w dual. Other independent paper gates handle m_R≤5 or every true B≤7 after deletion, actual opposite pure R by same genuine suffix front donor, favored count p_X=0,1,5,6, or true first-two-X (sufficient every non-X R has at least two literal R predecessors). Thus remaining actual R has six labels X^p H^(6−p), p=2/3/4; no opposite pure, and some true H has at most one real R predecessor. Reject actual R four-antichain (literal α external) and three true X minima (add literal α and opposing waist). Enumerate only true topological R strict masks.
+
+Delete literal w. The actual leading R ideal I before the first remaining W is fixed together with complete true suffix. Every true internal order of I is compatible with the same suffix. Literal w is incomparable each R (w true C-min and αwait), so its genuine last legal insertion cap B is fixed across these orders and B≥t=|I|; B≤9 by actual degree. If I empty, the actual projected first W must await w, else a second true original W C-min; hence first true support H and q=0. If I all X, overallow q=t..6 actual pure projected leading run; genuine w cannot precede any projected pure X (dual support), ensuring B≥max(t,q). For mixed I use literal actual run from I, only B≥t. Each actual slot j0..B has i=min(j,t), k=min(j,q or exact I-run). Each literal R rank in I shifts by I[j≤rank] after w, and outside I already at/after original first W; hence exact original α<R raw Z at earlier deadline. Sum all internal I orders and actual w slots first, not a per-word chosen comparison.
+
+Original fixed root D and waist Z−3S, plus actual α/R LOW/HIGH clear by old signed full-law LOW exclusion: only genuine X-R minima may be LOW. All coordinates would be strictly negative under original no balance and favored waist X. Exact nonnegative integer vector for each support/LOW hypothesis contradicts this. Float choices only propose. Independent observed p2 3261/627343/10906 (graphs/charts/hyp) min1700; p3 2101/480021/7544 min8619; p4 1004/262529/3692 min8619. Total6366 graphs,1369893 fixed charts,22142 hypotheses all certified. Scope one actual αwaiting C-min no-neutral with earlier real pure gates, not two or more dual W minima.
+
+```js
+const verify=(p)=>{const m=6, pc=x=>x.toString(2).replaceAll('0','').length,dot=(a,b)=>a.reduce((z,x,i)=>z+x*b[i],0);let graphs=0,charts=0,hyp=0,least=Infinity,fail=0,example=null;
+function check(D){
+ if(!D.slice(p).some(x=>pc(x)<=1)||D.slice(0,p).filter(x=>!x).length>2)return;
+ for(let X=0;X<64;X++)if(pc(X)===4&&D.every((d,i)=>!(X>>i&1)||!(X&d)))return;graphs++;
+ let R=[];
+ for(let I=0;I<64;I++){let t=pc(I);if(!D.every((d,i)=>!(I>>i&1)||(d&I)===d))continue;let words=[];
+ function enumW(M,W){if(M===I){let k=0;while(W[k]<p)k++;words.push([W,k]);return;}for(let j=0;j<6;j++)if((I>>j&1)&&!(M>>j&1)&&(M&D[j])===D[j])enumW(M|1<<j,[...W,j]);}enumW(0,[]);
+ let allX=(I>>p)===0;
+ for(let q of t===0?[0]:allX?Array.from({length:7-t},(_,i)=>i+t):[-1])for(let B=Math.max(t,q);B<=9;B++){
+ let A=Array(9).fill(0);
+ for(const [W,d] of words)for(let j=0;j<=B;j++){let i=Math.min(j,t),k=Math.min(j,q<0?d:q),Z=(i0=>20+8*i0+6*k+3*(i0*k+Math.min(i0,k))),zz=Z(i);A[0]+=4+3*k-2*i;A[1]+=zz-3*(zz-20-8*i);A[8]+=zz;
+  for(let r=0;r<6;r++){let h=W.indexOf(r),l=h<0?i:Math.min(i,h+(j<=h));A[2+r]+=2*zz-3*Z(l);}}
+ R.push(A);
+ }}
+ charts+=R.length;let M=D.slice(0,p).reduce((a,d,j)=>a | (!d?1<<j:0),0);
+ for(let L=0;L<1<<p;L++)if(!(L&~M)){hyp++;let A=R.map(row=>row.slice(0,8).map((v,j)=>j>=2&&(L>>(j-2)&1)?row[8]-v:v)),S=A.map((x,i)=>x.map(y=>y/R[i][8])),w=Array(8).fill(1/8),z=null;
+  for(let t=0;t<900;t++){let k=0,b=Infinity;for(let j=0;j<S.length;j++){let q=dot(w,S[j]);if(q<b){b=q;k=j;}}
+   if(b>.00003){let u=w.map(x=>Math.round(1e5*x)),c=Math.min(...A.map(x=>dot(u,x)));if(c>=0&&u.some(x=>x)){z=c;break;}}
+   let a=w.map((x,i)=>x*Math.exp(.3*S[k][i])),q=a.reduce((x,y)=>x+y);w=a.map(x=>x/q);
+  }
+  if(z===null){fail++;example??=[D,L];}else least=Math.min(least,z);
+ }
+}
+function gen(A){if(A.length===6){check(A);return;}for(let m=0;m<1<<A.length;m++)if(A.every((x,i)=>!(m>>i&1)||(m&x)===x))gen([...A,m]);}
+gen([]);return {p,graphs,charts,hyp,least,fail,example};};
+for(const p of [2,3,4])console.log(verify(p));
+```
