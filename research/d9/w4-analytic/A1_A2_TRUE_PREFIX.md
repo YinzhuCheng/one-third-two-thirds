@@ -2499,3 +2499,109 @@ All fixed suffix owners and payer maps retain the actual first c and true suppor
 Assume a unique true B second p, and B after b,p splits into a true free two-antichain S={x,y} and an independent true core T of n=3 (also the n=4 version for A1/B8). Exactly two actual C names have all B support in {b,p,x,y}. Commonly supported x or y uses the fixed actual rank3 common anchor; other symmetric support patterns (both omit S, one supports both S names and the other supports neither, or one supports each distinct S name) admit a literal x/y swap, with the two actual C names exchanged in the split pattern, necessarily incomparable there. It remains that d supports just x in S and u omits both; d<u is impossible.
 
 Freeze the genuine T word and actual S+C atom order in p-first cohorts. With \(g=n/5\), an atom order with j S labels before first C has mean actual a-slot count \(t_j=3+j+(j+1)g\). If u<d physically, the j=2,1,0 legitimate atom counts are (2,3,3), so the true mean is \((31+15g)/8\le46/8<6\). Possible p-late orders have exactly two slots and can only help the genuine root/second comparison. If u,d are incomparable, the u<d atom counts remain (2,3,3), and d<u counts are (2,2,0). Their raw deficit for exceeding 2/3 is \(2(2t_2+2t_1)-(2t_2+3t_1+3t_0)=5+5g\) per genuine independent shuffle multiplier \(\binom{n+4}{4}\). The optional real p-late prefix b,u,p leaves three x,y,d orders with x<d and only two a slots; its normalized weight is at most \(6\binom{n+3}{3}/\binom{n+4}{4}=24/(n+4)<5\), paid by that deficit. Therefore fixed u,d lies in [1/2,2/3]. The proof is actual free independent core only and adds no original size bucket.
+
+
+<a id="a1-b8-original-parent-profiles-four-paper-guards"></a>
+## A1/B8 actual parent-profile classification: four independently checked paper guards
+
+A={a}, B has a true root b and seven actual private tail names. Relative to fixed actual B and the original full C minima, this section classifies **necessary active parent-mask profiles**, not full original posets. True width four requires the naked B tail to have width at most three (actual a is incomparable with every B name); dynamic maximal-element addition with full genuine lower ideals and exact directed canonicalization gives 1,285 true tail shapes (245 with a unique second, 609 with two heads, 431 with three). All can be realized by adding four common top labels in a true antichain. The C empty route is separate (the common-ideal uniform rank argument); the profile denominator here has original C-minimum count 1,2,3,4.
+
+The physical active profile is a representative full strict B order and a sorted multiset of literal masks of true C-min B parent ideals (also including a). Named distinct C-min labels are truly incomparable even for equal masks. At each new actual minimum, enforce genuine active degree≤9 on both the complete private side and each true C minimum. For every actual subset of j true minima, their allowed joint B antichain lies in the complement of their combined parent masks. Reject if a genuine antichain there has size ≥5−j. This hereditary check is exact for width≤4 of the physical active profile: every mixed antichain has precisely this form. Roots cannot join a mixed antichain; any one true C min with B-tail alone already has width≤4. This independent classifier does not run deadline or coefficient tests and does not require a historical catalogue.
+
+**Bounds on fixed anchors.** For each actual c that may be first C, a literal B name is upper-certified if either its true maximum B rank is at most \(2(|\mathrm{pred}_B(c)|+1)/3\) (actual suffix leaves at least \(|\mathrm{pred}_B(c)|+1\) possible a slots), or an actual B predecessor ideal of c contains that same literal \(v\), with size \(r\le3s+2\) where \(s\) counts its true successors of v. The latter is the already proved real ideal transfer on the actual first-c cohort. Intersect the certified literal names over all actual C minima, and combine the true raw counts, not normalized cohorts. If their real ancestor union has size at least four, the [fixed total-strong-order argument](#a1-unsupported-head-cohort-and-collective-anchor) supplies the lower bound. Or use the new direct gate: a **single** fixed upper-certified \(v\) with at least two distinct strict B ancestors has actual rank \(r_B(v)\ge3\) in every B word. In each original exterior with \(t\le9\) real a slots, the favorable ratio is \(\min(r_B(v),t)/t\ge r_B(v)/9\ge1/3\); if v follows first C this conditional comparison equals 1. Hence the same literal v balances. This is genuine whole-law lower and upper, not separate existential witnesses.
+
+The other two gates are **actual common B support ideal size≥6**, using the [common-ideal rank transfer](#a1-common-ancestor-ideal-transfer), and the [genuine unique second with all true C-min supports≥5](#a1-b8-unique-second-actual-high-support-five) paper argument. The table records disjoint contributions in the order old common-ideal/upper-anchor union, unique-second high support, direct literal rank-floor. Other accounting orders give the same union.
+
+| True original C-min count | Actual necessary parent profiles | Old paper union | High-support extra | Literal rank-floor extra | Paper union | Unproved by these four guards |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 24,066 | 10,702 | 456 | 912 | 12,070 | 11,996 |
+| 2 | 222,423 | 46,143 | 5,014 | 9,043 | 60,200 | 162,223 |
+| 3 | 1,123,585 | 138,803 | 25,023 | 41,586 | 205,412 | 918,173 |
+| 4 | 2,257,851 | 244,409 | 61,589 | 86,077 | 392,075 | 1,865,776 |
+| total | 3,627,925 | 440,057 | 92,082 | 137,618 | 669,757 | 2,958,168 |
+
+The four guards are paper proofs; counting their genuine profile union is a separate exact structural classification. The remaining column is not a counterexample list. In particular this adds **zero** original size buckets and says nothing about the fraction of actual posets.
+
+### Independent reproducible classifier (no cap DP)
+
+```js
+function auditA1B8() {
+  const W=511, BB=510, pc=Array.from({length:512},(_,x)=>{
+    let n=0;for(;x;x&=x-1)n++;return n;
+  });
+  // Canonical directed adjacency, among all permutations inside invariant pred/succ classes.
+  function canon(D) {
+    const n=D.length,cls=D.map((d,i)=>pc[d]*(n+1)+D.reduce((a,q)=>a+((q>>i)&1),0));
+    const sorted=cls.slice().sort((a,b)=>a-b),p=[];let best;
+    function go(U) {
+      if(p.length===n){let s=0n;for(const i of p)for(const j of p)s=(s<<1n)|BigInt((D[i]>>j)&1);if(best===undefined||s<best)best=s;return;}
+      const group=sorted[p.length];
+      for(let i=0;i<n;i++)if(!(U>>i&1)&&cls[i]===group){p.push(i);go(U|1<<i);p.pop();}
+    }
+    go(0);return best;
+  }
+  let shapes=[[]];
+  for(let n=1;n<=7;n++){
+    const seen=new Map(),anti=Array.from({length:1<<n},(_,s)=>s).filter(s=>pc[s]===4);
+    for(const old of shapes)for(let m=0;m<1<<old.length;m++){
+      if(old.some((d,i)=>(m>>i&1)&&(d&m)!==d))continue; // actual lower ideal
+      const D=old.concat(m);
+      if(anti.some(s=>D.every((d,i)=>!(s>>i&1)||!(s&d))))continue;
+      seen.set(canon(D),D);
+    }
+    shapes=[...seen.values()];
+  }
+  const rows=Array.from({length:5},()=>Array(6).fill(0)); // total, old, high extra, direct extra, union, rest
+  for(const shape of shapes) {
+    const D=[0,0,...shape.map(x=>2|(x<<2))], up=D.map((_,i)=>D.reduce((a,d,j)=>a|(((d>>i)&1)<<j),0));
+    const miss=D.map((d,i)=>8-pc[d|up[i]]), unique=shape.filter(x=>!x).length===1;
+    const rankFloor=D.reduce((a,d,i)=>a|((i>=2&&pc[d]>=2?1:0)<<i),0);
+    const width=new Uint8Array(512), ideal=new Uint8Array(512), closure=new Uint16Array(512);
+    for(let s=1;s<=W;s++){
+      let all=0,edge=0,w=0;
+      for(let i=0;i<9;i++)if(s>>i&1){all|=D[i]|1<<i;edge|=D[i]&s;w=Math.max(w,width[s^1<<i]);}
+      width[s]=edge?w:pc[s];ideal[s]=+(all===s);closure[s]=all&BB;
+    }
+    const masks=[];
+    for(let s=3;s<=W;s+=4)if(ideal[s]){
+      let g=0;const base=s&BB,r=pc[base];
+      for(let i=2;i<9;i++){
+        if(3*(8-pc[up[i]])<=2*(r+1)){g|=1<<i;continue;}
+        for(let I=base;I;I=(I-1)&base)if((I>>i&1)&&ideal[I]&&pc[I]<=3*pc[I&up[i]]+2){g|=1<<i;break;}
+      }
+      masks.push({base,r,off:W^s,g});
+    }
+    function add(k,h,common,g,mn,sv,sz){
+      if(h){
+        const base=pc[common]>=6||pc[closure[g]]>=4, high=unique&&mn>=5, direct=(g&rankFloor)!==0;
+        const r=rows[h];r[0]++;r[1]+=+base;r[2]+=+(!base&&high);r[3]+=+(!base&&!high&&direct);
+        r[4]+=+(base||high||direct);r[5]+=+!(base||high||direct);
+      }
+      if(h===4)return;
+      for(let j=k;j<masks.length;j++){
+        const {base,r,off,g:upper}=masks[j];
+        if(h>Math.min(r+1,mn+1))continue; // each true C-min's degree, including the other h new minima
+        let ok=true;
+        for(let s=off;s;s&=s-1)if(miss[31-Math.clz32(s&-s)]>=9){ok=false;break;}
+        if(!ok)continue;
+        const nv=[],nz=[];
+        for(let u=0;u<sv.length;u++){
+          const s=sv[u]|base,z=sz[u]+1;
+          if(width[BB&~s]>=5-z){ok=false;break;} // genuine mixed 5-antichain, newly including this minimum
+          nv.push(s);nz.push(z);
+        }
+        if(!ok)continue;
+        for(let s=off;s;s&=s-1)miss[31-Math.clz32(s&-s)]++;
+        add(j,h+1,common&base,g&upper,Math.min(mn,r),sv.concat(base,nv),sz.concat(1,nz));
+        for(let s=off;s;s&=s-1)miss[31-Math.clz32(s&-s)]--;
+      }
+    }
+    add(0,0,BB,508,9,[],[]);
+  }
+  return [shapes.length,shapes.filter(D=>D.filter(d=>!d).length===1).length,...rows.slice(1)];
+}
+const expected=[1285,245,[24066,10702,456,912,12070,11996],[222423,46143,5014,9043,60200,162223],[1123585,138803,25023,41586,205412,918173],[2257851,244409,61589,86077,392075,1865776]];
+const actual=auditA1B8();
+if(JSON.stringify(actual)!==JSON.stringify(expected))throw Error(JSON.stringify(actual));
+console.log(JSON.stringify(actual));
+```
