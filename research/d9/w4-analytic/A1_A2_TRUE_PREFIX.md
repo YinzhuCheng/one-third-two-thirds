@@ -3452,3 +3452,124 @@ With free ν and fixed q=t, set u=1−t, m=k+r. Integrate the p-head coordinate 
 For this completely free p halo and w=1, its integrated volume weighs p by (1−p)^k. The two directional integrals are proportional to 1/[(r+1)(k+r+2)] and 1/[(k+r+1)(k+r+2)] for p<q and q<p respectively. Therefore G=(k+r+1)/(k+2r+2) and J_p=2−2G=2(r+1)/(k+2r+2). The previous monotonicity gives this as a lower bound for every genuine original frame. Mirror for J_q. If G>2/3, identity and J_q≤1 imply J_p<2/3 and E_p nonempty; choose (q,s_p) if k≤4(r+1), which gives J_p≥1/3. If G<1/3 mirror. Otherwise choose p,q. Selection is global only. This subsumes the no-live-block bound k≤4 and the V-live-top bound k≤8. The window and no-cross hypotheses are essential to this proof. The result and exact algebra were independently checked.
 
 **Fixed-menu sharpness.** Let R be one chain of length r above p and q, and let a disjoint halo chain of length k be above p only, with no other edges. This has genuine width at most two. The raw counts for p<q and q<p are respectively C(r+k+1,k) and C(r+k,k). The event q<s_p has twice the latter count: q,p first or p,q before the halo. Thus k=4(r+1) attains J_p=1/3, and k=4(r+1)+1 makes both the head-pair and the one halo pair fail in this menu. For r=2 the (Z,N(p<q),N(q<s_p)) values are (546,455,182) at k=12 and (665,560,210) at k=13. This is not a counterexample to the balanced-pair conjecture, only sharpness for the explicitly offered comparisons.
+
+<a id="a1-b8-unique-cmin-residual-clause-compression"></a>
+
+### A1/B8, true unique C-minimum: simplify the 538 physical residual groups
+
+This improves the residual retention bound of the [previous fixed-pair compression](#a1-b8-unique-cmin-minimal-axis-fixed-pairs). Its 11,458 fixed original pairs and 20,844 single-axis incidences are unchanged. For each of the other 538 original physical groups, an independently verified single-direction upper bound forbids one direction of the original strict strong order. An independently verified nonzero, nonnegative vector with exact maximum at most zero forbids all of its stated strict directions from being realized simultaneously. The actual capped-domain witness transports only under the same full role and true predecessor signature, preserving the genuine labels and every original order constraint. A clause can then be used in that group for any original order containing all of its stated comparisons. No approximation of the counts or re-selection by exterior word is involved.
+
+The 2,350 original verified multi-vectors cover 3,415 post-axis original orders after exact role transport. Their distinct supports give 750 multi-clause candidates across the residual groups. In each physical group, enumerate **all** original strict strong orders with the actual predecessor relations, original first root, and paper rank floors. All **324,755** such orders in these 538 groups are independently covered by a sufficient subset of **942** single-axis bounds and **630** multi-clauses. Combining with the unchanged 20,844 fixed-pair incidences, the entire original unique-C-minimum proof now needs to retain at most **21,786 single-axis incidences + 630 multi-clauses**. This supersedes, but does not invalidate, the earlier sufficient retention bound of 31,166 + 2,350. The compressor uses greedy set cover with an exact final redundancy pass; no claim of global minimality, less underlying exact arithmetic, pure proof grade, closure outside H1, or a new whole size bucket. The witness gzip SHA256 is `0553e007e5146124b92a9bac9aa019561f9bbda354a8461897f217e70fc86b4e`.
+
+<details><summary>Exact residual clause extractor and original order coverage check</summary>
+
+```python
+import gzip,collections,itertools,json
+profile={}
+for l in open("w4_A1B8_profiles1.txt"):
+ if l.startswith('PROFILE '):
+  _,g,*d=l.split();profile[int(g)]=tuple(map(int,d))
+def sig(D,O):
+ inv={v:i for i,v in enumerate(O)}
+ rem={v:i+2 for i,v in enumerate(x for x in O if 2<=x<=8)}
+ rem[0]=0;rem[1]=1;rem[9]=9
+ return tuple(rem[x] for x in O),tuple(sum(1<<inv[u] for u in range(10) if D[v]>>u&1) for v in O)
+def orders(D,F=None):
+ if F and F[1]:return
+ def rec(O,m):
+  if len(O)==10:yield O;return
+  for i in range(10):
+   if m>>i&1 or D[i]&~m or (F and F[i]&~m):continue
+   if 2<=i<=8 and D[i].bit_count()>=2 and not m&1:continue
+   yield from rec(O+(i,),m|1<<i)
+ yield from rec((1,),2)
+def sbit(u,v):
+ return 1<<(10*u+v)
+pairs=list(itertools.combinations(range(10),2))
+total_raw=0;total_legal=0;total_old_a=0;total_old_vec=0;total_new_a=0;total_new_vec=0
+hist=collections.Counter();out=open("w4_A1B8_h1_clause_reduce.jsonl","w")
+for fn in ["w4_A1B8_compact1_pilot.txt.gz","w4_A1B8_compact1_part0.txt.gz","w4_A1B8_compact1_part1.txt.gz"]:
+ forced={};groups={};certs={}
+ for l in gzip.open(fn,'rt'):
+  if l.startswith('FORCED '):
+   _,gid,*arc=l.split();forced[int(gid)]=[tuple(map(int,s.split(',')))for s in arc]
+  elif l.startswith('CERT '):
+   s=l.split();gid=int(s[1]);O=tuple(map(int,s[3:13]));mx=int(s[14]);W=tuple(map(int,s[16:]));assert len(W)==45 and mx<=0 and sum(W)>0
+   key=sig(profile[gid],O);assert key not in certs
+   certs[key]=(W,mx,gid,O)
+  elif l.startswith('GROUP '):
+   s=l.split();groups[int(s[1])]=int(s[7])
+ for gid,count in groups.items():
+  if count==0:continue
+  D=profile[gid];F=[0]*10
+  cand={}
+  for u,v,mx in forced[gid]:
+   assert mx<=0;F[u]|=1<<v
+   cand[sbit(u,v)]=('A',[(u,v,1)],mx,gid,None)
+  legal=list(orders(D,F));assert len(legal)==count
+  total_legal+=count;total_old_a+=len(cand)
+  for O in legal:
+   W,mx,src,srcO=certs[sig(D,O)]
+   terms=[(O[i],O[j],w) for (i,j),w in zip(pairs,W) if w]
+   for u,v,w in terms:assert w>0 and not(D[u]>>v&1) and not(D[v]>>u&1)
+   mask=sum(sbit(u,v) for u,v,w in terms)
+   if mask not in cand:cand[mask]=('M',terms,mx,src,srcO)
+  total_old_vec+=sum(v[0]=='M' for v in cand.values())
+  raw=list(orders(D));total_raw+=len(raw)
+  # Each exact inequality forbids all its literal comparisons being true together.
+  # select a greedy sufficient cover of actual strong orders, then one reverse-removal pass.
+  om=[]
+  for O in raw:om.append(sum(sbit(O[i],O[j]) for i,j in pairs))
+  cover=[]
+  for m,c in cand.items():
+   # build bitset via byte array to avoid growing quadratic int additions
+   b=bytearray((len(om)+7)//8)
+   for i,x in enumerate(om):
+    if x&m==m:b[i>>3]|=1<<(i&7)
+   cover.append((m,c,int.from_bytes(b,'little')))
+  rem=(1<<len(raw))-1;chosen=[]
+  while rem:
+   best=max(range(len(cover)),key=lambda i:((cover[i][2]&rem).bit_count(),cover[i][1][0]=='A'))
+   mask,c,cv=cover[best]
+   if not cv&rem:raise RuntimeError(('uncovered',gid,len(raw),len(legal),len(cand),rem.bit_count()))
+   chosen.append(best);rem&=~cv
+  for i in chosen[::-1]:
+   s=0
+   for j in chosen:
+    if i!=j:s|=cover[j][2]
+   if s==(1<<len(raw))-1:chosen.remove(i)
+  selected=[cover[j][1] for j in chosen]
+  a=sum(v[0]=='A' for v in selected);b=len(selected)-a
+  total_new_a+=a;total_new_vec+=b;hist[(a,b)]+=1
+  out.write(json.dumps({'gid':gid,'D':D,'raw':len(raw),'forcedO':count,'bounds':selected},separators=(',',':'))+'\n')
+out.close()
+assert (total_raw,total_legal,total_old_a,total_old_vec,total_new_a,total_new_vec)==(324755,3415,10322,750,942,630)
+assert sum(hist.values())==538
+print("original O",total_raw,"post-forced",total_legal,"unique old A/M",total_old_a,total_old_vec,"new A/M",total_new_a,total_new_vec,"group hist",hist.most_common(25))
+```
+
+</details>
+
+<a id="literal-logconcave-common-volume-halo-transfer"></a>
+
+### Monotone log-concave common live volume, including a genuine lower ideal
+
+This strengthens the [true shared-window pure-power theorem](#literal-common-live-upper-block-halo-transfer) without changing the threshold or the fixed-menu sharpness example. The common factor hypotheses and the actual lower-ideal construction below were independently checked. The pure-power theorem remains a simple special case with a shorter integral computation. This is an unrestricted-width theorem under the actual structural hypotheses, not a closure claim for a whole width or ordered private-side size.
+
+Use the genuine original order-polytope measure, shared frozen head window [h,T], and two true exclusive halos as in the common live upper-block theorem. The halos have no cross relations; each nonempty halo has a fixed actual unique minimum; their actual fixed upper hats are at least T, lower hats arbitrary. Any common live block used for the shared factor must have no true cross relation with either halo; after fixing the heads its true fiber depends only on v=max(p,q). Normalize [h,T] to [0,1]. In any positive-weight frozen frame assume this shared factor F(v) is nonincreasing, log-concave on its positive support, and F(v)/(1-v)^r is nonincreasing for one fixed integer r≥0 across the original scope. Allow the positive support to end before 1. All head integrals use this original factor; remaining ambient weights are the genuine frozen volumes. Under these assumptions each k-point own halo has J≥2(r+1)/(k+2r+2) for its fixed minimum versus the rival head. Hence k≤4(r+1) on both sides is sufficient for a fixed original balanced pair. No width or degree hypothesis is used.
+
+The cap-rectangle identity J_q−J_p=2P(p<q)−1 is exact for any symmetric factor F(max). As before, an empty halo has formal J=1 and does not supply a pair. Fix the rival halo; its only remaining effect is a true rival head upper bound w≤1. For the chosen own halo, the min density ν(s) before head volume has ν(s)/(1−s)^(k−1) nondecreasing for s≤1 by the same affine squeeze (preserving every actual halo relation and fixed external lock). An s>1 is always helpful. To tilt to a free minimum one needs monotonicity of J(s,w)=A/(A+sT_s), where A=2∫_0^s vF(v)dv and T_s=∫_s^w F(v)dv at s<w. On the positive interior put η=−F′/F, nonnegative and nondecreasing a.e. If sη(s)≤1 then vF(v) is nondecreasing up to s, so A−sA′≤0 and derivative of sT_s/A is nonpositive. Otherwise the log-concave tangent at s gives T_s≤F(s)/η(s)≤sF(s), which again gives the nonpositive derivative. The value at/after a finished right support is 1, so this proves full monotonicity. With the SAME head-and-common volume carrier, tilt the true minimum against free ν_0=(1−s)^(k−1) to lower J.
+
+For free ν_0, fix q=t in the normalized positive support and write
+I(t)=∫_0^t (1−p)^k dp,
+D(t)=I(t)−t(1−t)^k,
+H(t)=∫_t^1 F(p)(1−p)^k dp / F(t).
+Total conditional head mass at q=t is F(t)(I+H)/k. The event q<s has this mass minus F(t)D/k, because when p<t the halo minimum must be after t rather than just after p. Thus P(q<s | q=t)=1−D/(I+H). The ratio D/I is nondecreasing: I/[t(1−t)^k] is the average of ((1−tz)/(1−t))^k over z∈[0,1], nondecreasing pointwise. The same tangent bound yields (I+H)′=ηH≤(1−t)^k=I′ (for η=0 it is immediate). Since I+H≥I, D/(I+H) is nondecreasing (where D>0, compare relative derivatives; the endpoints follow by limits). Hence the true upper cap on q improves J; it suffices to use w=1.
+
+At free w=1, given v=max(p,q), head order p<q has probability I(v)/(I(v)+v(1−v)^k), nondecreasing in v. Multiplying the reference (1−v)^r by the nonincreasing likelihood factor F/(1−v)^r therefore only reduces P(p<q) in this free unilateral comparison. By the exact symmetric rectangle identity it only raises J_p. The pure power reference was explicitly evaluated as J_p=2(r+1)/(k+2r+2). This gives the bound for every original frozen frame, followed by genuine weighted aggregation and selection of one globally fixed pair. All derivative arguments are a.e. on the positive interval with one-sided endpoint limits.
+
+**True realizations of F.** A shared free live upper block R with all genuine windows exactly [max(p,q),T] contributes (T−v)^r up to its true constant e(R)/r!. Add an arbitrary genuine common live block W, all of whose points await both heads, with true frozen floors/caps and real internal relations; if it has no cross edges with R or the halos, the extra factor G(v)=vol{legal W with all coordinates≥v} is nonincreasing and log-concave. For log-concavity, the full domain over W and v is convex with all constraints linear; Brunn–Minkowski (or Prékopa) applied to slices gives concavity after the dimensional root, hence log-concavity. This supplies the three F hypotheses. No assertion that its true external floors/caps must be equal.
+
+**Genuine lower-ideal realization (independently checked).** Instead allow genuine R→W relations: choose R as an actual lower ideal of the whole common live block. Each R coordinate has no fixed additional lower floor above h and has some genuine exterior upper bound at most T (these upper hats may differ). Freeze W. True R then obeys its real order, lower v, and real upper hats U_i (which can also be tightened by true fixed W successors). Rescale each R coordinate by v+(T−v)z_i. Every resulting cap (U_i−v)/(T−v) is nonincreasing in v, so the normalized R slice volume F_R(v;W)/(T−v)^r is nonincreasing. The real W-word admissibility at v also shrinks as v increases, proving the ratio property for the true pooled common volume. Log-concavity follows from the same convex-slice argument for the entire actual common block. Additional unequal external lower locks on R, W→R edges, or cross edges from/to the halos are not covered by this argument.
+
+The chains from the earlier pure-power theorem still give fixed-menu sharpness at k=4(r+1), and one beyond; this is not conjecture sharpness.
