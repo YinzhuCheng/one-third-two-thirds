@@ -4699,3 +4699,21 @@ Assume no original balanced pair; strict dominant orientations (>2/3) form a tot
 | Total | 31,535,961 | 8,379,627 | 82,092 | 236,750 | 13,063,768 | 23,455 | 21,785,692 | 9,750,269 |
 
 Independent **21,785,692 / 31,535,961 (69.08%)**, separately paper **8,379,627 / 31,535,961 (26.57%)**. The same 9,925 audited selected roles underlie the selected layer; lower selected/paid counts here are transfers to paper, not withdrawals. C-empty stays separate; no whole B9 grade change.
+
+<a id="a1-full-true-stem-arbitrary-support-general"></a>
+
+### Arbitrary initial stem length with only the first stem name below C
+
+Independently reviewed pure extension of the preceding true B9 stem; no new B9 geometry count.
+
+Let the original poset have literal private singleton a, B of m names incomparable with a, and C all above a. In the genuine B poset, d initial names form a chain below the entire true B remainder. Assume b, the first in that stem, precedes every actual C point. No other stem member is assumed below C. Empty C allowed. If m(m+1)≤2d(2m−d) and m≤3d+2, a fixed original pair is balanced.
+
+Delete a and put the uniform law on actual exterior words W. Let t(W) be the number of ways to insert a: one plus the number of B names before the first real C, with sentinel m+1 if C is empty. Then 2≤t≤m+1, E=mean t, and original projected mass is proportional to t. For literal B rank j in a word the favorable slot count is min(t,j), so the jth genuine stem comparison has original probability E[min(t,j)]/E. Use b if E≤3. If d≥2, its second literal works for 3≤E≤6. For larger E, stem adjacent increments are ≤1/E≤1/3; if the last reaches 1/3, take a fixed first crossing. The m=d case is immediate, as the last then has comparison at least m/(m+1)≥1/2 (exactly 1/2 if m=1 and t=2).
+
+Suppose the last fails that lower bound and the original poset lacks a balanced pair. Strict >2/3 comparisons are a total order, by the directed triangle union bound. Fix v earliest therein among real B labels beyond the stem. For each other one w in this tail put G={w<v}; E[t1_G]<E/3. Write K=m−d−1. Put p_j=Pr(t=j). Outside t≤d, the G complement contribution to the unweighted probability is at least [2E/3−Σ_{j≤d}jp_j]/(m+1). Therefore Pr(G,t≥d+1)≤1−Σ_{j≤d}p_j−[2E/3−Σ_{j≤d}jp_j]/(m+1). The bound is valid even when the lower expression is negative. The cap for favorable slots at v is exactly min(t,rank_B v), and at most min(t,d+1)+1_{t≥d+1}Σ_w 1_{G_w}. Thus its expected numerator is bounded above by
+E[N] ≤ m − 2KE/[3(m+1)] − Σ_{j=2}^d A_j p_j,  A_j=m−(2m−d)j/(m+1).
+All A_j≥0, from m(m+1)−d(2m−d)=(m−d)^2+m>0. For E>3d drop the last sum and divide by E; the required ≤2/3 follows from m(m+1)≤2d(2m−d). For d=1,2 only this remaining E range is needed.
+
+For d≥3 and E∈[6,3d], failed stem lower is Σ_{j<d}(d−j)p_j>d−E/3. The positive ratio A_j/(d−j) increases with j by the same inequality (m−d)^2+m>0. Let L=A_2/(d−2); subtract 2E/3 from the numerator and majorize by the linear function
+m−Ld+E[L/3−2K/(3(m+1))−2/3].
+At E=6 its value is (2d+4)/(m+1)−4<0; at E=3d it is m−2d(2m−d)/(m+1)≤0. Both endpoints prove the whole interval. In all tails, min(t,rank_B v)≥t(d+1)/(m+1), hence original probability at least 1/3 by m≤3d+2. The same v was fixed using the original strong law; no conditional choice. B9 specialization (m,d)=(9,3) has its own directly auditable previous statement.
