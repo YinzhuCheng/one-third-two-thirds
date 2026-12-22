@@ -184,3 +184,51 @@ function gen(A){if(A.length===6){check(A);return;}for(let m=0;m<1<<A.length;m++)
 gen([]);return {p,graphs,charts,hyp,least,fail,example};};
 for(const p of [2,3,4])console.log(verify(p));
 ```
+
+<a id="guard-chosen-q-actual-sole-r-parent-partial"></a>
+## Fixed true W-min q with sole R parent r: independent m4/m5 audit
+
+No neutral C, no αwaiting C-min, at least two W, choose actual W-min q with exactly one actual strict R ancestor r. Let Q=1/2/3 denote favored pure/opposite pure/dual q. Successor containment requires support(r) subset Q. Freeze literal projected suffix starting first other W, and vary only true R prefix ideal I and q insertion. q has no R successor and no R predecessor except r, so its upper B is determined by suffix and B≥t, t=|I|. If r in I can be first in some I-word, hence B≤1+d_Q by full incomparabilities (d_Q=8 for pure,9 dual); each actual slot starts after r. If r outside I fixed suffix determines L≥t+2; late equal moment rows collapse by positive multiplicity. Mixed I never extends its pure leading run; homogeneous pure I allows k0=t..6, at most5 if pure q matches. Fixed chamber LOW subset of original favored X minima; physical root/waist and literal α/R raw coefficients, all exact integer checks below. No W geometry enumeration.
+
+```js
+const audit=(m,Q)=>{let graphs=0,hyp=0,charts=0,min=Infinity,fail=[];const pc=x=>x.toString(2).replaceAll("0","").length,dt=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+for(let p=1;p<=m;p++)for(let y=0;y<=m-p;y++){const S=Array.from({length:m},(_,i)=>i<p?1:i<p+y?2:3);if(Q<3&&S.filter(s=>s===Q).length>5)continue;for(let R=1;R<=3;R++){if((R&Q)!==R||!S.includes(R))continue;let r=S.indexOf(R),cap=Q===3?9:8;
+function gen(D){let n=D.length;if(n<m){for(let d=0;d<(n===r?1:1<<n);d++)if(D.every((v,i)=>!(d>>i&1)||((v&d)===v&&(S[i]&S[n])===S[i])))gen([...D,d]);return}
+let low=D.flatMap((d,i)=>!d&&S[i]===1?[i]:[]);if(low.length>2)return;for(let a=0;a<1<<m;a++)if(pc(a)===4&&D.every((d,i)=>!(a>>i&1)||!(a&d)))return;
+graphs++;let rows=[];
+for(let I=1;I<1<<m;I++){if(!D.every((d,i)=>!(I>>i&1)||(d&I)===d))continue;let t=pc(I),W=[],words=[],inr=I>>r&1,mono=S.some((s,i)=>s<3&&(I>>i&1)&&S.every((v,j)=>!(I>>j&1)||v===s)),s0=S.find((s,i)=>I>>i&1);
+function word(M){if(M===I){words.push([...W]);return}for(let i=0;i<m;i++)if((I>>i&1)&&!(M>>i&1)&&(D[i]&M)===D[i]){W.push(i);word(M|1<<i);W.pop();}}word(0);
+let end=mono?(s0===Q?5:6):-1;
+for(let q0=mono?t:-1;q0<=end;q0++){let pairs=[];if(inr){for(let b=t;b<=1+cap;b++)pairs.push([0,b]);}else if(!mono)pairs.push([t+2,t+2]);else for(let l=t+2;l<=Math.max(t+2,Math.min(7,q0+1));l++)for(let b=l;b<=(l>q0?l:l+cap);b++)pairs.push([l,b]);
+for(let [l,b] of pairs){let A=Array(m+3).fill(0);for(let w of words){let s=S[w[0]],k0=q0;if(!mono){k0=0;if(s!==3)while(S[w[k0]]===s)k0++;}let loc=inr?w.indexOf(r)+1:l;for(let j=loc;j<=b;j++){let i=Math.min(j,t),k=s===Q&&s!==3?k0+ +(j<=k0):Math.min(j,k0),z=x=>20+8*x+6*k+3*(x*k+Math.min(x,k)),Z=z(i);A[0]+=4+3*k-2*i;A[1]+=Z-3*(s===2?-1:1)*(Z-20-8*i);A[m+2]+=Z;for(let a=0;a<m;a++){let raw=w.indexOf(a),rank=raw>=0?raw+ +(j<=raw):i;A[a+2]+=2*Z-3*z(Math.min(i,rank));}}}rows.push(A);}
+}}
+charts+=rows.length;
+for(let k=0;k<1<<low.length;k++){hyp++;let A=rows.map(v=>{let b=v.slice(0,m+2);low.forEach((r,j)=>{if(k>>j&1)b[r+2]=v[m+2]-b[r+2]});return b}),V=A.map((v,i)=>v.map(x=>x/rows[i][m+2])),w=Array(m+2).fill(1/(m+2)),ok=false;
+for(let it=0;it<500;it++){let best=Infinity,p=0;for(let j=0;j<V.length;j++){let s=dt(w,V[j]);if(s<best){best=s;p=j}}
+if(best>.00003){let f=w.map(x=>Math.round(1e5*x)),c=Infinity;for(let a of A)c=Math.min(c,dt(a,f));if(c>=0){min=Math.min(c,min);ok=true;break}}
+w=w.map((x,j)=>x*Math.exp(.3*V[p][j]));let z=w.reduce((a,b)=>a+b,0);w=w.map(x=>x/z)}
+if(!ok&&fail.length<10)fail.push({D,S,r,k});}
+}gen([]);
+}}
+return {m,Q,graphs,hyp,charts,min,fail}};
+for(let m of [4,5])for(let Q of [1,2,3])console.log(audit(m,Q));
+```
+
+The two genuine m6 pure-q orientations were independently replayed separately: Q1 has 20703 support roles/59842 fixed strong hypotheses/4967875 raw prefix charts, integer min771; Q2 7491/18492/2290869, integer min1150. This fixed version does **not** certify m6 dual q. For actual |R|≤3 the signed \(E_C i\le23/7\) mean gate already suffices, without any computation. The previously independent actual singleton W proof remains an alternate, not an extra copy of any count.
+
+<a id="guard-sole-r-parent-universal-paper"></a>
+## One true R ancestor and a universal pure parent r: paper alternatives
+
+Require no actual α-waiting C-min; fix actual q minimum of W with sole actual strict R ancestor r. For this alternative, r is a **true pure R-min lying below every actual W**. Delete q and freeze the projected actual first R ideal I, the true whole remainder and the I minus r word. With t=|I|, true r slots a=0..M≤t−1 because r is actually minimal; true q slots j=a+1..B with B fixed by same external suffix; B≤10 by literal capacity (≤9 if pure q). With fixed actual j, \(i=\min(j,t)\), \(A=\min(M,j-1)\le i-1\), r's α numerator is the actual \(Z(a,k)\) from earlier deadline, where k is the genuine leading pure run.
+
+Raw upper of \(\alpha<r\),
+\[
+G=2Z(i,k)-3Z(a,k)=-20+16i-24a+(-6+6i-9a)k+6\min(i,k)-9\min(a,k).
+\]
+If the base first pure support matches r, true k is nonincreasing in a, so every k-layer scatters over an initial interval of a. Its layer contributions decrease in a; full layer-prefix lower is at least \((A+1)(6i-9A/2)-9A\ge 3(A^2-A)/2+6\) up to layer i, and \((A+1)(6i-6-9A/2)\ge0\) later (empty endpoint ignored). Baseline sum for k0 is \((A+1)(-20+16i-12A)\ge0\) for i≥2; actual i1 has k≥1, giving at least2. If base first support differs, real a0 has k≥1, giving \(G\ge-20+22i\); nonzero a has actual k≤a, so \(G\ge-20+16i-24a+\min(0,a(6i-9a-9))\). As a increases the latter lower rows decrease; summing true prefixes need only compare endpoints A0,i−1, and A=i−1 gives successively 2,6,12,14,12,6 for i1..6. Thus \(\Pr(\alpha<r)\le2/3\). If r is the other pure wing than the genuine global favored waist, earlier independent LOW exclusion gives lower ≥1/3 on the only remaining no-balance assumption, hence fixed α/r.
+
+If r lies in the favored pure wing, also assume **no bare R-child of r**: every actual strict R successor of r has at least one other actual strict R ancestor. Then i≥2 gives A≥1 in the same frozen true j chart. The actual lower score is
+\[
+J=3Z(a,k)-Z(i,k)=40+24a-8i+(12+9a-3i)k+9\min(a,k)-3\min(i,k).
+\]
+For a≥1 this is ≥40+24a−8i by monotonicity in k. At a0 the true all-k minima for i1..6 are 32/24/16/−4/−33/−62; genuine j1 gives ≥38 and j2..4 raw sums give ≥72/56/28. Only i5 debt≥−9 for t≤5, at most six copies, paid by j1+j2. If t6 and B≤9, j1..4 initial ≥194, j5≥−9, at most four i6 rows≥−46, net ≥1. B10 forces q dual; if some R not matching the pure r support then these late i6 charts have k≤5 and late row≥−37, so at most five copies paid by 194−9. If all R same support, true early k=j for dual q, early bounds become 38/111/92/61/18 and late≥−37. Thus the original lower combines with the same upper, choosing fixed α/r. No assumed arbitrary r, no implied full selected-q lemma without its remaining exact support analysis, no switched pairs.
