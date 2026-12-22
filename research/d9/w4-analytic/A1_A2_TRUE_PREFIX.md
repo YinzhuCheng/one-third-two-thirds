@@ -3314,3 +3314,90 @@ return {...total,expected:expected.length,rawOrders,testCount,certs:C.size, Bsha
 
 for (let [lo,hi,seg] of [[0,1000,-1],[1000,6500,0],[6500,12000,0],[12000,18000,1],[18000,24066,1]])console.log(f(8,1,lo,hi,seg));
 ```
+
+<a id="a1-b8-unique-cmin-minimal-axis-fixed-pairs"></a>
+
+### A1/B8, true unique C-minimum: fixed-pair compression of the directed bounds
+
+In the independently signed [unique-minimum replay](#a1-b8-actual-unique-cmin-forced-strong-graph), all **11,458** original physical parent profiles whose strict strong-order graph has no allowable order actually have a fixed balanced pair. For **2,072**, retain the verified axis upper bound `P(a<v)≤2/3` for one literal `v` and use its true B-rank floor (3 in 2,070 profiles, 4 in two). After deleting actual `a`, each genuine exterior word has at most nine legal slots. At least the first three favor `a<v`, or all legal slots are favorable if the first actual C cutoff precedes `v`. For the other **9,386**, retain both verified upper bounds for the **same** original named pair (8,354 a–B, 1,006 B–B, 26 B–C-minimum). These give both endpoints with no longer cycle. The pair is fixed per physical profile before exterior averaging.
+
+The witness extractor reverses each independently signed forbidden strong direction, assigns it cost one and assigns actual comparabilities, the original necessary first-root arcs, and the true rank-floor lower directions cost zero. Shortest cycles are lexicographic by finite-axis count then length; every selected cycle has exactly two edges. The remaining 538 physical profiles retain their 10,322 original axis bounds and 2,350 exact mixed certificates. Thus **31,166 finite single-axis incidences + 2,350 mixed inequalities suffice** for the original unique-minimum scope, rather than retaining all 276,608 axis inequalities. This is a proof-dependency count on physical parent profiles, not a count of arithmetic operations or a pure-paper upgrade; no additional original ordered size bucket closes. Independent extraction and verification agree. Witness gzip SHA256: `dccaf341f249d5859b89fa7556526dc8a64b58c062c7c660cb3588c1135b2e23`.
+
+<details><summary>Exact fixed-pair extractor (consumes the compact unique-minimum replay output)</summary>
+
+```python
+import gzip, collections, json
+PROFILE={}
+for l in open("w4_A1B8_profiles1.txt"):
+ if l.startswith("PROFILE "):
+  _,g,*d=l.split();PROFILE[int(g)]=tuple(map(int,d))
+types=collections.Counter();hist=collections.Counter();total_force=0;total_cyclic=0;needed=0;residual=0
+out=open("w4_A1B8_min_cycles.jsonl","w")
+for fn in ["w4_A1B8_compact1_pilot.txt.gz","w4_A1B8_compact1_part0.txt.gz","w4_A1B8_compact1_part1.txt.gz"]:
+ F={};groups={}
+ for l in gzip.open(fn,"rt"):
+  if l.startswith("FORCED "):
+   _,gid,*arcs=l.split();F[int(gid)]=[tuple(map(int,s.split(",")))for s in arcs]
+  if l.startswith("GROUP "):
+   a=l.split();groups[int(a[1])]=int(a[7])
+ for gid,O in groups.items():
+  d=PROFILE[gid];n=len(d);f=F[gid];total_force+=len(f)
+  if O:residual+=1;continue
+  # Directed actual strong order, true free constraints, forced reversed.
+  e={}
+  def add(a,b,c,mx=None):
+   if a==b:return
+   x=e.get((a,b))
+   if x is None or c<x[0]:e[a,b]=(c,mx)
+  for v,m in enumerate(d):
+   for u in range(n):
+    if m>>u&1:add(u,v,0)
+  for v in range(n):
+   if v!=1:add(1,v,0)
+   if 2<=v<=8 and d[v].bit_count()>=2:add(0,v,0)
+  for a,b,mx in f:
+   assert mx<=0
+   add(b,a,1,mx)
+  # shortest path cost number of signed finite arcs, tie by total path length.
+  # Choose cycle by each edge and opposite shortest simple path.
+  inf=(999,999)
+  dist=[[inf]*n for _ in range(n)];path=[[None]*n for _ in range(n)]
+  for i in range(n):dist[i][i]=(0,0);path[i][i]=[i]
+  for (a,b),(c,mx) in e.items():dist[a][b]=(c,1);path[a][b]=[a,b]
+  for k in range(n):
+   for i in range(n):
+    for j in range(n):
+     alt=(dist[i][k][0]+dist[k][j][0],dist[i][k][1]+dist[k][j][1])
+     if alt<dist[i][j]:dist[i][j]=alt;path[i][j]=path[i][k]+path[k][j][1:]
+  best=inf;cycle=None
+  for (a,b),(c,mx) in e.items():
+   if path[b][a] is None:continue
+   key=(c+dist[b][a][0],1+dist[b][a][1])
+   if key<best:best=key;cycle=[a]+path[b][a]
+  if cycle is None:raise ValueError(("no cycle",gid,d,f))
+  assert cycle[0]==cycle[-1]
+  arc=[]
+  for a,b in zip(cycle,cycle[1:]):
+   c,mx=e[a,b];arc.append([a,b,c,mx])
+  assert len(arc)==2
+  a,b=arc[0][:2]
+  if best[0]==1:
+   v=b if a==0 else a
+   assert 0 in (a,b) and 2<=v<=8 and d[v].bit_count()>=2
+   assert (e[0,v][0],e[v,0][0])==(0,1)
+   types['floor'+str(d[v].bit_count()+1)]+=1
+  else:
+   assert best[0]==2 and all(item[2]==1 for item in arc)
+   x,y=sorted((a,b))
+   assert x!=1 and y!=1
+   types['a-B' if x==0 else 'B-Cmin' if y==9 else 'B-B']+=1
+  hist[best[0]]+=1;total_cyclic+=1;needed+=best[0]
+  out.write(json.dumps({"group":gid,"BplusC":d,"cycle":arc,"forced_cost":best[0]},separators=(',',':'))+'\n')
+out.close()
+assert dict(types)=={"floor3":2070,"floor4":2,"a-B":8354,"B-B":1006,"B-Cmin":26}
+assert (total_cyclic,needed,total_force,residual)==(11458,20844,276608,538)
+print("fixed pair types",sorted(types.items()))
+print("groups",total_cyclic,"min finite costs",sorted(hist.items()),"needed",needed,"all forced axes",total_force,"residual groups",residual)
+```
+
+</details>
