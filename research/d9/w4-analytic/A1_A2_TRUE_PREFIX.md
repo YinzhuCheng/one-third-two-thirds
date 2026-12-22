@@ -4216,6 +4216,127 @@ The five H2 groups that contain no finally safe actual marker remain genuinely o
 
 Together with the separate original empty C entrance, this closes **one** original ordered size bucket A1/B8 over all 1,285 actual possible B private types. The entry is no-old-key structured finite in part; the 3,627,925 count is the necessary original parent-profile count, not an estimate of actual poset frequency or proof-purity rate. All finite acceptance is via exact integer maxima and independently checked true labels and scope. No new coverage is drawn from pending A1/B9 selected numerics or other A1/B3 modules.
 
+<a id="a1-b9-first-common-minimum-mixed-axis-extension"></a>
+
+#### Same true first-minimum transfer, allowing a paper upper bound to supply a missing axis
+
+Use the exact same actual first-common-name partition and retained paid axes above. Within an actual first-c class, the induced measure is the original uniform extension law conditioned on that genuine event. Equivalently for this one class only, put c before the other actual common names; the real event is nonempty because c is an actual C-minimum, and no new edge reaches backward into the private B poset. All actual B ranks and genuine strict B-parent ideals remain what they are. The conditioning is not a replacement of the full uniform original law.
+
+For a fixed real base name v we may supply a missing guarantee `P(a<v)≤2/3` in this conditional class using either explicit paper gate:
+- after deleting the true a, the actual legal insertion slots before the first C number at least `r_c+1`, where `r_c` counts its full true B ancestors; the favorable slot count for the same literal v is at most its full true B rank ceiling `9−|U_B(v)|`;
+- use a true B ideal `I⊆D_B(c)` containing v and with `|I|≤3|I∩U_B(v)|+2`. In this actual first-c class every I label really precedes all common names. The previously signed same-name common-ideal upper bound therefore applies under the genuine conditional measure.
+
+Only the actual upper direction from that bound is supplied, not an assertion that a conditionally balanced pair remains balanced globally. In each actual c class, unite these explicitly derived same-base-name paper axes with the independently verified finite axis set after restoring true role aliases. Then intersect across **all actual c** and sum identical raw oriented comparisons under the true original class weights. The original base strict-order contradiction is unchanged. No axis involving c itself crosses the intersection and there is no conditional comparison re-selection. The conditional paper-to-finite mixing step was independently checked.
+
+**Disjoint, independently reproduced increment on the same B9 census.** The literal old-four-guard values 171,849 / 89,648 / 36,774 agree exactly with the independent native implementation. Paper-only intersections outside the current signed paper guards are zero. With true physical alias transport, against the previous paid-axis and current paper scope the mixed increment is as follows; also remove all actual matches of the [independently paid first 2,000 selected input roles](#a1-b9-selected-top2000-independent) before admitting the net:
+
+| Original actual C minima | New after current pure and previous paid axes | Already in the signed top-2,000 selection | Disjoint new exact-structured scope |
+|---:|---:|---:|---:|
+| 2 | 2,032 | 13 | 2,019 |
+| 3 | 10,433 | 151 | 10,282 |
+| 4 | 22,065 | 766 | 21,299 |
+| Total | 34,530 | 930 | 33,600 |
+
+The existing disjoint 12,935,700 scope becomes **12,969,300 / 31,535,961 (41.13%)** on the same original B9 necessary-profile denominator. Strict paper remains exactly 8,203,572. This new certification uses the same already independently paid H1 axes, not fresh unverified author axes and not an additional raw numerical replay; the original subfamily remains structured finite. The author-only top-10,000 numerical cohort has overlap 11,075 with the 34,530 mixed increment (all actual aliases), which does not enter the independent total. No original size bucket or overall analytic rate is implied.
+
+<details><summary>Independent true-alias exact geometric replay and active dedup</summary>
+
+```js
+function axisCensus(){
+  const W=1023,BB=1022,pc=Array.from({length:1024},(_,x)=>{let n=0;for(;x;x&=x-1)n++;return n}),ln=Array.from({length:1024},(_,x)=>31-Math.clz32(x&-x)); 
+  function cons(D){const n=D.length,cl=D.map((d,i)=>pc[d]*(n+1)+D.reduce((a,q)=>a+((q>>i)&1),0)),q=cl.slice().sort((a,b)=>a-b),p=[];let min;
+    function go(s){if(p.length===n){let x=0n;for(const i of p)for(const j of p)x=(x<<1n)|BigInt((D[i]>>j)&1);if(min===undefined||x<min)min=x;return;}for(let i=0;i<n;i++)if(!(s>>i&1)&&cl[i]===q[p.length]){p.push(i);go(s|1<<i);p.pop();}}go(0);return min;
+  }
+  let shapes=[[]];for(let n=1;n<=8;n++){const G=new Map(),anti=Array.from({length:1<<n},(_,x)=>x).filter(x=>pc[x]===4);
+    for(const D of shapes)for(let I=0;I<1<<D.length;I++){if(D.some((d,i)=>(I>>i&1)&&(d&I)!==d))continue;const Z=D.concat(I);if(anti.some(s=>Z.every((d,i)=>!(s>>i&1)||!(s&d))))continue;G.set(cons(Z),Z);}shapes=[...G.values()];}
+  const fs=require("fs"),rows=fs.readFileSync("w4_A1B9_h1_common_axes.txt","utf8").trim().split("\n"),scope=new Map(),obs=new Set();
+  const prev=new Map(),axisObs=[0,0,0],seedMatched=[0,0,0];for(const [name,k] of [["w4_A1B9_wanted_external2000.txt",1],["w4_A1B9_wanted_external5000.txt",2],["w4_A1B9_wanted_external10000.txt",3]])for(const raw of fs.readFileSync(name,"utf8").trim().split("\n")){
+    const Z=raw.trim().split(/\s+/).map(Number),Q=Z.slice(2,10).map(x=>x>>2),dkey=Z.slice(0,10).join(),key=cons(Q);if(Z.length!==11)throw Error("wanted raw");if(!prev.has(key))prev.set(key,[]);prev.get(key).push([Q,Z[10],k,dkey]);
+  }
+  let lnN=0;for(const row of rows){const w=row.trim().split(/\s+/),D=w.slice(0,11).map(Number),base=D.slice(0,10),k=base.join(),c=D[10],bits=(BigInt(w[11])<<64n)|BigInt(w[12]);if(w.length!==13||bits>>100n)throw Error("axis input");
+    if(!scope.has(k))scope.set(k,[base.slice(2).map(d=>d>>2),new Map()]);let inp=scope.get(k)[1];if(inp.has(c))throw Error("duplicate actual native support");inp.set(c,bits);axisObs[0]++;if(bits)axisObs[1]++;if(bits&(bits-1n))axisObs[2]++;lnN++;
+  }
+  const axesByIso=new Map();for(const [k,t] of scope){const z=cons(t[0]);if(axesByIso.has(z))throw Error("multiple normalized raw B shapes");axesByIso.set(z,[k,...t]);}
+  function iso(Q,C){const n=Q.length,f=(Z,i)=>pc[Z[i]]*(n+1)+Z.reduce((c,x)=>c+((x>>i)&1),0),U=Q.map((x,i)=>f(Q,i)),V=C.map((x,i)=>f(C,i)),P=[],Pout=[];
+    function dfs(S){const i=P.length;if(i===n){Pout.push(P.slice());return;}for(let j=0;j<n;j++)if(!(S>>j&1)&&U[j]===V[i]){
+      let ok=true;for(let l=0;l<i;l++){const z=P[l];if(((C[i]>>l)&1)!==((Q[j]>>z)&1)||((C[l]>>i)&1)!==((Q[z]>>j)&1)){ok=false;break;}}
+      if(ok){P.push(j);dfs(S|1<<j);P.pop();}
+    }}dfs(0);return Pout;
+  }
+  function mapCap(m,p){let z=m&3;for(let x=0;x<8;x++)if(m>>(x+2)&1)z|=1<<(p[x]+2);return z;}
+  function mapAxes(b,p){let z=0n;const q=[0,1,...p.map(v=>v+2)];for(let i=0;i<100;i++)if(b>>BigInt(i)&1n){const u=Math.trunc(i/10),v=i%10;z|=1n<<BigInt(10*q[u]+q[v]);}return z;}
+  const limbs=b=>Array.from({length:4},(_,i)=>Number((b>>BigInt(32*i))&4294967295n)|0),ZERO=[0,0,0,0],ONES=[-1,-1,-1,-1];
+  const pureAxes=Array.from({length:1024},(_,g)=>{let m=0n;for(let i=2;i<10;i++)if(g>>i&1)m|=1n<<BigInt(10*i);return limbs(m);});
+  const Stat=Array.from({length:5},()=>({total:0,paperOld:0,paperNow:0,literalClosed:0,literalOldNet:0,literalNowNet:0,aliasClosed:0,aliasOldNet:0,aliasNowNet:0,overAuthor2000:0,overSeed5000:0,afterAuthor2000:0,afterSeed5000:0,paperAxesClosed:0,paperAxesOutsideCurrentPure:0,mixedLiteralClosed:0,mixedAliasClosed:0,mixedLiteralOldNet:0,mixedLiteralNowNet:0,mixedAliasNowNet:0,mixedNew:0,newOverAuthor2000:0,newOverAuthor5000:0,newAfterAuthor2000:0,newAfterAuthor5000:0,newOverAuthor10000:0,newAfterAuthor10000:0,allMixedOverAuthor10000:0,allMixedAfterAuthor10000:0}));
+  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,medExtra:0,extended:0,all:0,rem:0}));
+  let done=0;
+  for(const Q of shapes){
+    const sg=cons(Q),record=axesByIso.get(sg),literal=new Map(),infl=new Map(),small=new Set(),large=new Set(),huge=new Set();
+    if(record){const [tag,C,ary]=record,perms=iso(Q,C);if(!perms.length)throw Error("no true iso");obs.add(tag);
+      const id=Q.join()===C.join(),primary=id?[0,1,2,3,4,5,6,7]:perms[0];for(const [r,b] of ary){literal.set(mapCap(r,primary),limbs(mapAxes(b,primary)));if(b)for(const p of perms){const z=mapCap(r,p);infl.set(z,(infl.get(z)||0n)|mapAxes(b,p));}}
+    }
+    const alias=new Map([...infl].map(([m,b])=>[m,limbs(b)])),old=prev.get(sg);
+    if(old){const pmap=new Map();for(const [C,z,x,dkey] of old){let k=C.join(),P=pmap.get(k);if(!P){P=iso(Q,C);pmap.set(k,P);}if(!P.length)throw Error("selected role mapping");seedMatched[x-1]++;for(const p of P)(x===1?small:x===2?large:huge).add(mapCap(z,p));}}
+
+    const D=[0,0,...Q.map(x=>2|(x<<2))],U=D.map((_,i)=>D.reduce((a,k,j)=>a|(((k>>i)&1)<<j),0)),miss=D.map((d,i)=>9-pc[d|U[i]]);
+    const rankFloor=D.reduce((a,d,i)=>a|((i>=2&&pc[d]>=3?1:0)<<i),0),unique=Q.filter(x=>!x).length===1,p=unique?Q.indexOf(0)+2:-1,Qbits=1020^(unique?1<<p:0),qs=unique?D.reduce((s,d,i)=>s|(((Qbits>>i&1)&&!(d&Qbits)?1:0)<<i),0):0;
+    let weakX=0;
+    if(pc[qs]===2)for(let s=qs;s;s&=s-1){
+      const x=ln[s];if(pc[U[x]]>1)continue;
+      const y=ln[qs^(1<<x)],F=Qbits&~(U[x]|(1<<x)|(1<<y));let mins=0;for(let f=F;f;f&=f-1)if(!(D[ln[f]]&F))mins++;
+      if(mins===1)weakX|=1<<x;
+    }
+    const vpair=[];for(let s=rankFloor;s;s&=s-1){const i=ln[s];for(let t=s&(s-1);t;t&=t-1){const j=ln[t];let g=-1;if(!(D[i]>>j&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<j]-pc[U[j]]);if(!(D[j]>>i&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<i]-pc[U[i]]);if(g<=11)vpair.push((1<<i)|(1<<j));}}
+    const width=new Uint8Array(1024),ideal=new Uint8Array(1024),closure=new Uint16Array(1024),pairIn=new Uint8Array(1024);
+    for(let s=1;s<=W;s++){let all=0,edge=0,w=0;for(let t=s;t;t&=t-1){const i=ln[t];all|=D[i]|1<<i;edge|=D[i]&s;w=Math.max(w,width[s^(1<<i)]);}width[s]=edge?w:pc[s];ideal[s]=+(all===s);closure[s]=all&BB;if(vpair.some(z=>(z&s)===z))pairIn[s]=1;}
+    const arcs0=D.slice();arcs0[0]|=2;for(let i=2;i<10;i++)if(pc[D[i]]>=3)arcs0[i]|=1;const cache=new Map();
+    function cycle(a,b,c,d){if(!(a|b|c|d))return false;const k=a+","+b+","+c+","+d,old=cache.get(k);if(old!==undefined)return old;
+      const A=arcs0.slice(),K=[a,b,c,d];for(let j=0;j<4;j++)for(let x=K[j];x;x&=x-1){const n=32*j+31-Math.clz32(x&-x),u=Math.trunc(n/10),v=n%10;A[v]|=1<<u;}
+      let s=1023;while(s){let did=false;for(let t=s;t;t&=t-1){let i=ln[t];if(!(A[i]&s)){s^=1<<i;did=true;break;}}if(!did)break;}const yes=s!==0;cache.set(k,yes);return yes;
+    }
+    const masks=[];for(let s=3;s<=W;s+=4)if(ideal[s]){
+      const base=s&BB,r=pc[base];let g=0;
+      for(let i=2;i<10;i++){
+        if(3*(9-pc[U[i]])<=2*(r+1)){g|=1<<i;continue;}
+        for(let I=base;I;I=(I-1)&base)if((I>>i&1)&&ideal[I]&&pc[I]<=3*pc[I&U[i]]+2){g|=1<<i;break;}
+      }
+      const L=literal.get(s)||ZERO,A=alias.get(s)||ZERO,P=pureAxes[g];masks.push([base,r,W^s,g,L,A,small.has(s),large.has(s),huge.has(s),L.map((z,i)=>z|P[i]),A.map((z,i)=>z|P[i])]);
+    }
+    const sv=new Int16Array(16),sz=new Int8Array(16);
+    function go(k,h,cm,g,mr,sub,l0,l1,l2,l3,a0,a1,a2,a3,h20,h50,h10k,m0,m1,m2,m3,n0,n1,n2,n3){
+      if(h){
+        const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7,oneB=false,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
+        o.tot++;o.c6+=+c6;o.old+=+old;o.directExtra+=+(!old&&dir);
+        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);const med=unique&&mr>=5&&pc[cm]>=4;o.medExtra+=+(!all&&med);o.extended+=+(all||med);if(h>=2){const q=Stat[h],P0=old||dir||oneA,P=all||med;q.total++;q.paperOld+=+P0;q.paperNow+=+P;
+          const l=cycle(l0,l1,l2,l3),a=cycle(a0,a1,a2,a3);if(l&&!a)throw Error("alias inclusion");q.literalClosed+=+l;q.literalOldNet+=+(l&&!P0);q.literalNowNet+=+(l&&!P);
+          q.aliasClosed+=+a;q.aliasOldNet+=+(a&&!P0);q.aliasNowNet+=+(a&&!P);q.overAuthor2000+=+(a&&!P&&h20);q.overSeed5000+=+(a&&!P&&h50);q.afterAuthor2000+=+(a&&!P&&!h20);q.afterSeed5000+=+(a&&!P&&!h50);
+          const pb=cycle(...pureAxes[g]),lm=cycle(m0,m1,m2,m3),am=cycle(n0,n1,n2,n3);
+          if((l&&!lm)||(a&&!am)||(lm&&!am)||(pb&&!am))throw Error("graph inclusion");
+          q.paperAxesClosed+=+pb;q.paperAxesOutsideCurrentPure+=+(pb&&!P);q.mixedLiteralClosed+=+lm;q.mixedAliasClosed+=+am;
+          q.mixedLiteralOldNet+=+(lm&&!P0);q.mixedLiteralNowNet+=+(lm&&!P);q.mixedAliasNowNet+=+(am&&!P);q.mixedNew+=+(am&&!a&&!P);q.newOverAuthor2000+=+(am&&!a&&!P&&h20);q.newOverAuthor5000+=+(am&&!a&&!P&&h50);q.newAfterAuthor2000+=+(am&&!a&&!P&&!h20);q.newAfterAuthor5000+=+(am&&!a&&!P&&!h50);
+          q.newOverAuthor10000+=+(am&&!a&&!P&&h10k);q.newAfterAuthor10000+=+(am&&!a&&!P&&!h10k);
+          q.allMixedOverAuthor10000+=+(am&&!P&&h10k);q.allMixedAfterAuthor10000+=+(am&&!P&&!h10k);
+        }o.all+=+all;o.rem+=+!all;
+      }
+      if(h===4)return;
+      for(let j=k;j<masks.length;j++){
+        const [base,r,off,upper,L,A,y,z,h10,ML,MA]=masks[j];if(h>Math.min(r,mr))continue; // 10 active private labels: 10-(r+1)+h ≤ 9
+        let ok=true;for(let s=off;s;s&=s-1)if(miss[ln[s]]>=9){ok=false;break;}if(!ok)continue;
+        sv[sub]=base;sz[sub]=1;
+        for(let t=0;t<sub;t++){const x=sv[t]|base,z=sz[t]+1;if(width[BB&~x]>=5-z){ok=false;break;}sv[sub+1+t]=x;sz[sub+1+t]=z;}if(!ok)continue;
+        for(let s=off;s;s&=s-1)miss[ln[s]]++;go(j,h+1,cm&base,g&upper,Math.min(mr,r),2*sub+1,l0&L[0],l1&L[1],l2&L[2],l3&L[3],a0&A[0],a1&A[1],a2&A[2],a3&A[3],h20||y,h50||z,h10k||h10,m0&ML[0],m1&ML[1],m2&ML[2],m3&ML[3],n0&MA[0],n1&MA[1],n2&MA[2],n3&MA[3]);for(let s=off;s;s&=s-1)miss[ln[s]]--;
+      }
+    }
+    go(0,0,BB,1020,10,0,...ONES,...ONES,false,false,false,...ONES,...ONES);done++;
+  }
+  return {shapes:shapes.length,axisObs,axisShapes:scope.size,matchedShapes:obs.size,seedMatched,Stat:Stat.slice(2)};
+}
+
+console.log(JSON.stringify(axisCensus()));
+```
+
+</details>
+
 <a id="a1-b9-rooted-five-two-branches-versus-rooted-three"></a>
 
 ### A1/B9 named rooted five-by-three module: two real length-two branches in the five-side
