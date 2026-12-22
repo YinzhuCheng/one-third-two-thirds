@@ -4036,6 +4036,8 @@ In the second example append first one name `d` of actual mask 1543 (after `c₁
 
 Consequently the exclusive-prefix theorem is a real original-poset gate, but these C-minimum masks alone cannot be used to increase the existing pure parent-profile subtotal. This is a countercontrol for the **inference**, not for the balanced-pair conclusion.
 
+The same distinction applies to deriving a **whole support union from the minimum supports**, even when B has a unique true second and every actual C-minimum has at least six B ancestors. In roles `[a,b,p,h1,y1,h2,y2,h3,y3,z,c1,c2,c3]`, take masks `[0,0,2,6,14,6,38,6,134,30,487,415,127]`. The true three C minima have support union size 8 and intersection size 2 on B, and this model has whole-C B-support union size 8. Appending one real nonminimal C with mask 2975 (truly above c2 and z) preserves the same original three C-min supports but the whole-C union increases to 9. Both complete lists give true width 4, degree 9, and (r_{\min}=6). No extra top is appended. This verifies why the existing medium all-C-union proof must not be counted from C-min masks alone; any separately proved minimum-union adaptation would require its own theorem.
+
 <a id="literal-whole-block-without-unique-halo-minimum"></a>
 
 ### A real whole-block halo without a unique minimum
