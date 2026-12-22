@@ -1077,3 +1077,34 @@ let W={22:[[0,11,0,0,8,13],...Array.from({length:4},()=>[0,11,0,0,9,12]),[0,10,0
 for(let P of [[2,2],[2,3],[3,3]])for(let k=0;k<=6;k++){let w=W[P.join("")][k],R=allAL(P,k),m=Math.max(...R.map(r=>r.x.reduce((s,v,i)=>s+v*w[i],0)));if(m>=0)throw Error("q support");console.log(P,k,R.length,m);}
 
 ```
+
+<a id="a1-b3-twin-h0-two-true-chains"></a>
+## A1/B3 h0、真两翼各二名且两侧都是链：原全部提前D（结构化有限）
+
+B真实叉，真核心没有漏两腰的零点；两真纯翼各为固定二链，任意真实D内序和实际早D均允许。冻完整D真实内词。两翼真无跨边，D不能在真纯翼点下；各活名在该真实D内词的首真正D后继前可用任意弱孔，同翼须保持真实链序。每真实外帽≤6，因为名单已真漏另一腰及对侧纯翼两名；沿真链帽不减，故有784真实带入模板。可以补无影响的真带尾数达到最大帽；纯点全出现后，原剩D后缀只保一种真实次序。逐原内词回真实根腰数 \(Z=8+3(u+v)\)，\(N(x<a),N(y<a)=3+v,3+u\)，\(N(X_i<y)=3(v-i+1)_+\)及镜向。若原两腰都不平衡，按实际强向一次定名x→y；其它六条候选的真实上票先由u,v≤2成立，若仍都不平衡，它们的下票皆失，故取对应正联合价。实际两链共有六种全局强序交织，各用唯一固定的非负整数价格，下面基于真实弱孔原直接递归用BigInt第三次核到六最大−135、−58923、−152244、−110868、−23731、−183354。只属结构化有限。结合此前一翼反链的原真2母，活两翼各二、h0的真守卫已全；不并作A1/B3整个尺寸。
+
+```js
+const cert=[["0123",[3239,2338,472,1900,77,16,7,132,10,1791,19],-135],["0213",[4039,1724,984,556,69,103,53,616,70,1072,713],-58923],["0231",[3260,1274,1009,474,126,236,124,1315,199,347,1637],-152244],["2013",[3191,1002,1090,398,233,514,223,1666,382,382,918],-110868],["2031",[3048,1054,1200,385,274,570,299,1195,821,337,818],-23731],["2301",[2985,895,1145,392,323,821,447,725,1460,360,447],-183354]];
+function replay(){
+ const max=cert.map(()=>null);let owner=0;
+ for(let a=0;a<=6;a++)for(let b=a;b<=6;b++)for(let c=0;c<=6;c++)for(let d=c;d<=6;d++){
+  const cap=[a,b,c,d], W=[],P=[0,1,0,4], pairs=[[0,2],[0,3],[1,2],[1,3]], raw=cert.map(()=>Array(11).fill(0));
+  function visit(placed,g){
+   if(placed===15){
+    let u=0,v=0;if(W[0]===0){while(W[v]===0||W[v]===1)v++;}else if(W[0]===2){while(W[u]===2||W[u]===3)u++;}
+    const Z=8+3*(u+v), common=[(9*(v-u)-Z)/2,Z-3*(3+v),Z-3*(3+u),Z-9*v,Z-9*Math.max(0,v-1),Z-9*u,Z-9*Math.max(0,u-1)];
+    cert.forEach(([order],s)=>{const r=raw[s], z=pairs.map(([i,j])=>3*Z*((order.indexOf(i)<order.indexOf(j))===(W.indexOf(i)<W.indexOf(j)))-2*Z);
+     [...common,...z].forEach((n,k)=>r[k]+=n);});
+    return;
+   }
+   for(let i=0;i<4;i++)if(!(placed>>i&1)&&(P[i]&placed)===P[i]&&cap[i]>=g){W.push(i);visit(placed|1<<i,g);W.pop();}
+   if(cap.every((t,i)=>(placed>>i&1)||t>g)){W.push(4);visit(placed,g+1);W.pop();}
+  }
+  visit(0,0);owner++;
+  for(let j=0;j<cert.length;j++){const d=raw[j].reduce((n,x,i)=>n+BigInt(x)*BigInt(cert[j][1][i]),0n);if(max[j]===null||d>max[j])max[j]=d;}
+ }
+ if(owner!==784||max.some((x,i)=>x!==BigInt(cert[i][2])||x>=0n))throw Error([owner,max.join()]);
+ return {owner,max:max.map(String)};
+}
+console.log(JSON.stringify(replay()));
+```
