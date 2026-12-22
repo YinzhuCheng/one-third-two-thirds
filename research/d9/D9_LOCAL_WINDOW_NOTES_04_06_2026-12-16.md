@@ -26730,3 +26730,17 @@ M_{ij}=\Gamma\!\left[\big((r_j-l_i)_+^2-(l_j-l_i)_+^2-(r_j-r_i)_+^2+(l_j-r_i)_+^
 | XDASBC | 0333: 61758880 | 4444: 125185888 |
 
 全两型最薄均 \(41538880\)（真切 0333、\(Z73830,H603440\)，例如 B12 的 XDSBAC 与 B21 的 XBDSAC），原 \(H/Z\le9.284\)，\(28Z-3H\ge.148Z\)。 这里只结 n1；真结构化有限 Gamma，不修改原评级、目录、三账，不声称整个 X40/C04 或 n4，亦不重复登记早 \(U_1\) 母的全深源覆盖。
+
+### 固定 C04/X40 的四真浅混原域：n0 至 n4 的接线
+
+只接[四浅混母 L3–12](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_C04_X10_X40_FOUR_SHALLOW_MIXED_PAPER_2026-12-12.md#L3-L12)的真 X40/C04、无00，四枚实际浅混取 \(\{11,12,21\}\)，保原反证未裁 15 有向挡点、真侧序、同一真 \(q\)、一条固定原 \(Q\) 和原权 \(5,6,6,6,5\)。令 \(n=\#11\)。母本本身只含至少一名非11，\(n=4\) 要接另一个真实纸笔证，不是由该母的排除条件推出不存在。沿[原相邻容量有向门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_WIDTH6_OUTER_BRIDGE_AND_MIXED_SHELLS_2026-12-10.md#L18-L38)，同型 12 或同型 21 的 \(C_{ij}=1\)，要取得一条原必要向 \(B_{ij}\ge2\) 就要 \(t_i>t_j\)，而该同型 \(t\) 只有 \(a,a+1\) 两档，故原域各至多两枚；不是把真 11 也限两枚。由此五个互斥真搭配穷尽本原守卫。
+
+| \(n\) | 真实名类型约束 | 固定同路上帽 |
+|:---|:---|:---|
+| 0 | 12、21 各两实名 | [26切及真实端序](https://github.com/YinzhuCheng/one-third-two-thirds/blob/548863d9d15002e2e776c9a8eccea0291ccefec2/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26660-L26690)，9.166 |
+| 1 | 一枚 11，其余至少一 12、一 21，第三枚浅混择一 | [每 B 型 17切及真实端序](https://github.com/YinzhuCheng/one-third-two-thirds/blob/08c328cf4a7c01452da83d99a6cf37fab77d64b1/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26692-L26732)，9.284 |
+| 2 | 两枚 11，另外两个实名各可 12/21 | [原真四有序×17切](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b7ecf6579e5dd891266e5028272be8f3584e4b6c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26633-L26658)，9.277 |
+| 3 | 三枚 11，余一实名 12 或 21 | [真两型×17切](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6683c935910b6746974685824b2566c180737b11/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L26584-L26631)，9.054 |
+| 4 | 四枚真 11，仍各实名 | [删除再恢复 \(X,U_1\) 的同真切纸笔证](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b7ecf6579e5dd891266e5028272be8f3584e4b6c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L11396-L11404)，\(90/11\) |
+
+n4 的单一真外词可有同路 \(H/Z=10\)，纸笔证是在**同一完整真切**恢复全部实际权后取 \(90/11\)，不能讲成逐外词帽。四个固定真有限 Gamma 叶加既有纸笔叶，保这一固定 C04/X40 原守卫的统一 \(H/Z\le9.284<28/3\)（\(28Z-3H\ge .148Z\)）。不覆盖 X10／其他纯深、全深混窗、或整个宽六；不加历史键、不升原评级、不动主分支或三账。
