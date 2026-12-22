@@ -795,3 +795,75 @@ for(let r of H){let g=make(r[0]);for(let [extra,n,[w,m]] of r.length===2?r[1]:[[
 This is structured finite criterion-free shape transfer, no claim on actual two K. 
 
 Independent scope note: the late-head premise covers actual K0/1/2, and genuine three-head α-last is complete. The separate two-head α-last evidence only certifies actual total K0/1, not an owner where one of two actual K labels happens absent. These parts do not close A2/B7. The two literal source programs here replay as separate scopes (combine the JS blocks within each section), with 19 and 10 output records respectively.
+
+<a id="a1-b4-two-common-minima-complete"></a>
+## A1/B4 exactly TWO genuine original C-minima — last physical tail3/tail4 and complete conditional OR
+
+In the earlier two-C-min proof fixed above: four true B3-bare shapes clear; the only remaining real strong chamber for the other (upper-fork) shape, up to one fixed mirror of the two literal heads, is \([b,a,p,q,W_1,W_0,B_{\rm top}]\), where \(W_1\) actually awaits p alone among those heads and \(W_0\) omits both. These two W labels are *actual original minima of C*, not a cut minimization. Their removal leaves an actual induced C-tail whose literal minima have cardinality 0,1,2,3,4 only by true width4. True tail empty and exactly1/2 masks were already cleared in the earlier section without any special tail omission assumption; exact three-tail-min replay covers262 true parent mask groups, 419815 exact pooled cap charts and 3809 genuinely oriented global orders, largest scored dot −21. Four-tail-min is the final physical residue, not a fourth original C minimum.
+
+Restore all four real C-tail minima as distinct actual additional labels 7..10. Each has true downward-closed strict original predecessor ideal in the seven base names, containing a,b and at least one of \(W_0,W_1\), since it is not an original C-min. No edges among the four literal tail minima. All active width≤4; actual final tail has no incoming prerequisite for any active name. Freeze entire remaining true tail. Real cap d_i counts how many named frozen tail entries are before the first actual successor of active i; upper bound is 9 minus its original active-name incomparables, and true cap order respects native ancestry. Roots have cap0; among restored four tail-min caps at least one is0, since if original outer tail nonempty then its first true entry descends from at least one true tail-min (empty gives all0). Everything beyond the maximal cap follows all live entries; DP over actual active ideal and frozen tail prefix positions is exact for denominator and pair votes. We normalize equal-parent labels only by true *whole* strong order, not by owner. Use a single vector in each of the nine canonical true global interleavings, in lex global position order, on raw \(3N-2Z\); true comparables may be included. Entire independent replay: 578 genuine parent groups, 2217815 physical pre-dedup cap rows, 22909 normalized fixed orders, 87901879 raw cap×chamber scores, no failure. Largest exact dot −417267570. Nine extrema in canonical lex order: −417267570,−762375276,−1860892066,−2282920890,−4314000000,−5032000000,−6468000000,−5376000000,−6531622400. Counts here are physical charts and votes, not distinct original posets.
+
+Standalone exact C++17 below embeds **final** integer rows (superseding the draft initializer; no external coefficient file required). Compile and run with default range or arguments \`0 578\`; expect groups and no FAIL. The same final rows and actual masks were independently replayed by a different sparse Node recurrence. The proof of the original exactly-two-C-min guard retains the earlier true no-tail, one-/two-tail-min and exact three-tail-min routes. **No transfer to 3 or 4 original C minima and no full A1/B4.**
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+using ll=long long;
+constexpr int n=11, M=(1<<n)-1, P=55;
+using Row=array<ll,P+1>;
+vector<pair<int,int>> pairs; int pi[n][n]; 
+vector<int> base={0,0,2,2,14,3,7}, O0={1,0,2,3,6,5,4};
+vector<vector<int>> groups; map<string,vector<ll>> coeff={
+{"1,0,2,3,6,5,4,7,8,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,91068,0,0,0,0,0,0,301452,0,0,0,0,0,253549,0,0,0,0,121378,0,0,0,116820,0,0,76861,0,38873}},
+{"1,0,2,3,6,5,7,4,8,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,97303,0,0,0,0,0,0,348789,0,0,0,0,0,198597,0,0,0,0,229811,0,0,0,62789,0,0,49583,0,13127}},
+{"1,0,2,3,6,5,7,8,4,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,263243,0,0,0,0,0,0,166476,0,0,0,0,0,0,0,0,0,0,206517,0,0,0,363765,0,0,0,0,0}},
+{"1,0,2,3,6,5,7,8,9,4,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,188731,0,0,0,0,0,0,113281,0,0,0,0,0,0,0,0,0,0,153501,0,0,0,192518,0,0,351969,0,0}},
+{"1,0,2,3,6,7,5,4,8,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1000000,0,0,0,0,0,0,0,0,0,0,0,0,0,0}},
+{"1,0,2,3,6,7,5,8,4,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1000000,0,0,0,0,0,0,0,0,0,0,0,0,0,0}},
+{"1,0,2,3,6,7,5,8,9,4,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1000000,0,0,0,0,0,0,0,0,0,0,0,0,0,0}},
+{"1,0,2,3,6,7,8,5,4,9,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,1000000,0,0,0,0,0,0,0,0,0}},
+{"1,0,2,3,6,7,8,5,9,4,10",{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,599100,0,0,0,0,0,0,0,0,0,0,400900,0,0}}
+};
+string key_of(const vector<int>&O){int map[n];for(int i=0;i<7;i++)map[i]=i;int k=7;for(int i:O)if(i>=7)map[i]=k++;string s;for(int x:O){if(!s.empty())s+=",";s+=to_string(map[x]);}return s;}
+void select_groups(vector<int> ms,const vector<int>& masks,int k){
+ if(ms.size()==4){vector<int>D=base;D.insert(D.end(),ms.begin(),ms.end());for(int m=0;m<=M;m++)if(__builtin_popcount((unsigned)m)==5){bool aa=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&m)){aa=false;break;}if(aa)return;}groups.push_back(ms);return;}
+ for(int i=k;i<(int)masks.size();i++){auto next=ms;next.push_back(masks[i]);select_groups(next,masks,i);}
+}
+struct Edge {int dest,k;vector<int> p;};
+struct Test {vector<int> order;string key;array<ll,P> a{};ll c=0,mx=LLONG_MIN;array<int,n> arg{};Row witness{};};
+struct Work {
+ vector<int>D,ideals;int ix[M+1],caps[n]{},bounds[n],lim[n],qz;
+ vector<vector<Edge>> edges;vector<Test> tests;
+ ll raw_rows=0, groupMax=LLONG_MIN;
+ vector<ll> F,G; 
+ void ins(vector<int> o,int i){
+  if(i==n){Test t;t.order=o;t.key=key_of(o);auto co=coeff.at(t.key);int h=0;for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=o[p],b=o[q],idx=pi[min(a,b)][max(a,b)];ll w=co[h++];t.a[idx]+=(a<b?3:-3)*w;t.c+=(a<b?-2:1)*w;}tests.push_back(move(t));return;}
+  for(int p=0;p<=(int)o.size();p++){if(i>7&&D[i]==D[i-1]&&p<=find(o.begin(),o.end(),i-1)-o.begin())continue;bool bad=false;for(int j=p;j<(int)o.size();j++)if(D[i]>>o[j]&1){bad=true;break;}if(!bad){auto next=o;next.insert(next.begin()+p,i);ins(next,i+1);}}
+ }
+ void count(){
+  int L=*max_element(caps,caps+n), S=ideals.size(), SZ=(L+1)*S;F.assign(SZ,0);G.assign(SZ,0);F[0]=1;Row r{};
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;if(j<L)F[p+S]+=v;for(const auto&e:edges[m])if(j<=caps[e.k])F[j*S+e.dest]+=v;}
+  G[L*S+S-1]=1;for(int j=L;j>=0;j--)for(int m=S-1;m>=0;m--){int p=j*S+m;if(j==L&&m==S-1)continue;ll v=j<L?G[p+S]:0;for(const auto&e:edges[m])if(j<=caps[e.k])v+=G[j*S+e.dest];G[p]=v;}
+  r[P]=F[L*S+S-1];if(!r[P])throw runtime_error("no real slots"); 
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;for(const auto&e:edges[m])if(j<=caps[e.k]){ll w=v*G[j*S+e.dest];if(w)for(int l:e.p)r[l]+=w;}}
+  raw_rows++;
+  if(r[P]>1000000000000LL)throw runtime_error("count bound");
+  for(auto&t:tests){ll v=t.c*r[P];for(int p=0;p<P;p++)v+=t.a[p]*r[p];if(v>t.mx){t.mx=v;t.witness=r;copy(caps,caps+n,t.arg.begin());}groupMax=max(groupMax,v);}
+ }
+ void rec(int i){if(i==n){count();return;}int lo=(i>=7&&i<qz)?1:0;for(int j=0;j<i;j++)if(D[i]>>j&1)lo=max(lo,caps[j]);for(int x=lo;x<=lim[i];x++){caps[i]=x;rec(i+1);}}
+ void run(vector<int>ms,int group){
+  D=base;D.insert(D.end(),ms.begin(),ms.end());
+  for(int i=0;i<n;i++){int z=0;for(int k=0;k<n;k++)if(i!=k&&!(D[i]>>k&1)&&!(D[k]>>i&1))z++;bounds[i]=9-z;}bounds[0]=bounds[1]=0;
+  fill(ix,ix+M+1,-1);for(int m=0;m<=M;m++){bool ok=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&~m)){ok=false;break;}if(ok){ix[m]=ideals.size();ideals.push_back(m);}}
+  edges.resize(ideals.size());for(int m:ideals)for(int i=0;i<n;i++)if(!(m>>i&1)&&!(D[i]&~m)){Edge e{ix[m|1<<i],i,{}};for(int j=0;j<i;j++)if(m>>j&1)e.p.push_back(pi[j][i]);edges[ix[m]].push_back(move(e));}
+  ins(O0,7);
+  for(qz=7;qz<n;qz++){for(int i=0;i<n;i++)lim[i]=(i==qz||(D[qz]>>i&1))?0:bounds[i];rec(2);}
+  ll bad=0; for(auto&t:tests){cout<<"ROW "<<t.key<<" "<<t.witness[P]; for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=t.order[p],b=t.order[q];ll N=a<b?t.witness[pi[a][b]]:t.witness[P]-t.witness[pi[b][a]];cout<<" "<<3*N-2*t.witness[P];}cout<<"\n";} for(auto&t:tests)if(t.mx>0){bad++;cout<<"FAIL "<<group<<" masks";for(int m:ms)cout<<" "<<m;cout<<" order";for(int x:t.order)cout<<" "<<x;cout<<" key "<<t.key<<" max "<<t.mx<<" caps";for(int x:t.arg)cout<<" "<<x;cout<<"\n";}
+  cout<<"GROUP "<<group<<" rows "<<raw_rows<<" orders "<<tests.size()<<" bad "<<bad<<" max "<<groupMax<<"\n"<<flush;
+ }
+};
+int main(int argc,char**argv){for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){pi[i][j]=pairs.size();pairs.emplace_back(i,j);}vector<int> masks;for(int d=0;d<128;d++){if((d&3)!=3||!(d&96))continue;bool ok=true;for(int i=0;i<7;i++)if((d>>i&1)&&(base[i]&~d)){ok=false;break;}if(ok)masks.push_back(d);}select_groups({},masks,0);if(argc>3){ifstream f(argv[3]);string k;while(f>>k){vector<ll>a(P);for(auto &x:a)f>>x;coeff[k]=a;}}cout<<"TOTAL "<<groups.size()<<"\n"<<flush;int st=argc>1?atoi(argv[1]):0,en=argc>2?atoi(argv[2]):groups.size();for(int i=st;i<min(en,(int)groups.size());i++){Work w;w.run(groups[i],i);} }
+
+
+
+```
