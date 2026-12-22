@@ -4215,3 +4215,89 @@ The five H2 groups that contain no finally safe actual marker remain genuinely o
 | Total | 3,627,925 | 669,757 | 2,944,238 | 13,930 | 0 |
 
 Together with the separate original empty C entrance, this closes **one** original ordered size bucket A1/B8 over all 1,285 actual possible B private types. The entry is no-old-key structured finite in part; the 3,627,925 count is the necessary original parent-profile count, not an estimate of actual poset frequency or proof-purity rate. All finite acceptance is via exact integer maxima and independently checked true labels and scope. No new coverage is drawn from pending A1/B9 selected numerics or other A1/B3 modules.
+
+<a id="a1-b9-rooted-five-two-branches-versus-rooted-three"></a>
+
+### A1/B9 named rooted five-by-three module: two real length-two branches in the five-side
+
+Actual two private roots, A1 small and B9 large; B-tail splits into two mutually incomparable actual arms, large arm literal root r below disjoint incomparable length-2 actual chains of true names; other arm uniquely rooted3. Genuine common exterior and original true exclusive ideal clip support across major arms. Within large arm each C clip waits either r only, BOTH full two-name branches, or a nonempty actual prefix of exactly one branch (plus r). No arbitrary partial cross-branch shared support. Condition actual r, true exterior and opposing arm, r-only clips and fully shared branch caps. The surviving two real length-2 chains share same true floor r and upper benchmark U, and true surviving branch-only clip exterior uppers remain ≥U: a genuine fully shared clip can only be an upper neighbor of a branch-only clip, and has actual coordinate ≥U; r-only label can only add true lower floors (it cannot follow a branch waiter without inheriting its branch). Opposite live branch-only clip groups genuinely incomparable. No same true cap imposed where not implied by this geometry.
+
+Literal opposing major-arm root misses a + five actual large-arm names + their exclusive large-arm clips; hence ≤3 actual large-arm clip names. If each true inner branch has at most two exclusive clips, literal branch heads balance by true 2+2 hypergeometric bounds [1/3,2/3]. This includes every c_B≥1, since each literal branch head misses a, opposite3, other inner branch2, actual opposite-major clips, and all other-inner-branch-exclusive clips; thus other branch count≤3−c_B. Only residual sole three exclusive clips in one inner branch, no actual opposing-major clips. That other inner branch is free and all own extra clip slots exhausted.
+
+If all three true clips are head-only, write normalized clipped branch A1<A2 and free B1<B2 on [0,1]. Given A1, true A2 uniform [A1,1] (own clips do not wait A2), and A1's true decreasing survival tilt shifts it earlier than free, consequently A2 too. Hence 1/3≤E A2²≤1/2, and fixed P(A2<B2)=1−E A2² in [1/2,2/3]. If all three truly wait whole clipped branch, freeze their actual coords; effective cap s≤1, actual A order-stats free on [0,s]. Then G=P(A1<B1)=1−2s/3+s²/6≥1/2, J=P(A2<B1)=1−4s/3+s²/2, and G−J≤1/3 pointwise from 2s/3−s²/3. In the true full law J≤p(5,2;2,1)=10/21 by actual signed prior rank bracket. Therefore fixed p/q if whole G≤2/3, else fixed J≥G−1/3>1/3 and ≤2/3 (actual names A1,B1 or A2,B1, not arbitrary relabel).
+
+These are the homogeneous sole-three cases. The mixed head/whole cases use the independent exact check below. Genuine partial cross-branch selective support is outside both proofs.
+
+#### Sole three mixed real head/full branch clips: exact occupancy proof
+Write clipped branch a<b and free branch c<d (these are LOCAL names; denote actual global isolated private root by a0). The five-arm root r is frozen. Sole3 exhausts all large-side clip capacity because opposite-major-head misses a0+five+three=9; therefore no actual neutral exterior can exist. Other inner-branch head also misses a0+opposite-major three+clipped branch two+the three literal clips=9, so c_B=0. All remaining fully common exterior constraints are genuine; no r-only/own fully shared selective clips remain. Every actual clip among these three has common real lower H=max(r,a0) before its own internal ordering and branch locks, since a whole-shared exterior cannot precede a clip that misses the other branch (would transmit its other-branch names). Their true external upper endpoints are all ≥T, the real common branch upper. Condition the genuine exterior and scale its actual [r,T] to [0,1]. Write h for normalized H.
+
+Structural clip OR: if two head-only clips u,v missed b and were mutually incomparable, then u,v,b,c and the literal opposite-major head would be anti5, so orient u<v. The whole clip w cannot precede head-only by transitivity. Label 2H0/1/2 as w above neither/only u/both. If one head-only u and whole clips v,w comparable (say v<w), then u can lie below neither, only w, or both, called 1HC0/1/2; whole cannot be before u. If v,w incomparable then u must be below at least one: all three incomparable together with c and opposite-major head gives true width5. Orient choice of one as u<v; call that 1HA1 or both 1HA2. This exhausts actual internal clip orders, not guessed strong orders.
+
+True coefficient law: partition the three actual clips at the real cap 1 into low and high. The actual low set I is an ideal of the genuine clip poset, because precedence cannot go from high to low. Fix actual high coordinates (their true exterior/internal integration contributes a common nonnegative weight, retaining correlations only in that common weight). All comparisons used below involve a branch name ≤1, so a high clip has deterministic relative position, independent of the order between high clips. Each low clip has actual cap 1 and common genuine floor h; real lower branch lock a or b and all real low-low edges stay. For each ℓ=0..4 exact early count of labels below h, all early labels are branch names. Every true word of the 4+|I| remaining real labels has the same simplex volume for given ℓ, h^ℓ(1−h)^(4+|I|−ℓ)/(ℓ!(4+|I|−ℓ)!), provided its first ℓ letters are actual branch letters. Thus arithmetic on each genuine low ideal and early count proves desired whole linear inequalities. Legitimate true cells with zero volume are harmless. No fake gain from disjointly choosing a pair; a declared pair is fixed at original probability.
+
+Let Z true row count, Nxy true favorable count, Dxy=3Nxy−2Z. Initially G=P(a<c)≥1/2 by true one-arm monotone rank (a no later than free Beta(1,2), c exactly free Beta(1,2)). If G≤2/3 use it. Exact certificate table valid coefficientwise (L is minimum lower numerator, C is maximum defect combination):
+
+shape | low/early cells | C | L
+-- | -- | -- | --
+2H1 (25),2H2 (20) | as indicated | max(2Dac+Dbu)=0 | min(3Nbu−Z)=0
+1HC0 (30),1HC1 (25) | as indicated | max(5Dac+Ddv)=0 | min(3Ndv−Z)=3,8 respectively
+1HC2 (20),1HA2 (25) | as indicated | max(2Dac+Dbu)=0 | min(3Nbu−Z)=10 both
+2H0 (30) | | max(5Dac+Ddu)=max(Dbu+Dud)=0 | min(3Nbu−Z)=0
+1HA1 (30) | | max(7Dac+4Dcb+Dbu)=0 | max(5Nbc−2Z)=0, min(2Nbu−Z)=0.
+
+For six first-row types, fixed b/u or d/v as indicated if G>2/3. 2H0: b/u balanced unless strong b<u. Then either d/u balanced, or strong d<u contradicts 5Dac+Ddu≤0, or strong u<d contradicts Dbu+Dud≤0. 1HA1: no balance forces strong c<b since P(b<c)≤2/5, and b<u since P(b<u)≥1/2; together with G>2/3 contradicts the triple defect. No reference-order or strong-order sweep is needed. Exact small occupancy arithmetic, not a zero-finite-kernel result; 205 low/early cells, or 106 distinct raw rows if projecting to the necessary columns per type.
+
+Portable row recurrence (actual literal order, no historical geometry): relations base a<b,c<d,a<u, b<w, and a<v in 2H or b<v in 1H; append the structural clip relations above, take transitive closure. For each actual low ideal I of induced clip triple and ℓ=0..4, recursively append an eligible label from {a,b,c,d}∪I only if all its genuine retained strict predecessors already appear, and for first ℓ choose branch labels only. At full word, add 1 to Z and each indicated N if both compared labels occur in word in given orientation, or deterministically if branch label precedes a high omitted clip. No certificate comparison uses two high clips. This recurrence gives the table directly and can be replayed by hand, small exact integer code, or a 7-bit ideal DP.
+
+For exact independent execution the following JS has no libraries or floating operations:
+```js
+const types={
+  '2H0':['uv'],'2H1':['uv','uw'],'2H2':['uv','vw'],
+  '1HC0':['vw'],'1HC1':['vw','uw'],'1HC2':['vw','uv'],
+  '1HA1':['uv'],'1HA2':['uv','uw']
+};
+for (const [type,E] of Object.entries(types)) {
+  const C='uvw', R=['ab','cd','au','bw',type[0]==='2'?'av':'bv',...E];
+  const precedes=(a,b)=>R.some(([s,t])=>s===a&&(t===b||precedes(t,b)));
+  const cols=type==='2H0'?['ac','bu','du']:type==='1HA1'?['ac','bc','bu']:
+    ['ac',type==='1HC0'||type==='1HC1'?'dv':'bu'];
+  let rows=[];
+  for(let mask=0;mask<8;mask++){
+    let I=[...C].filter((_,i)=>mask>>i&1), H=[...C].filter(x=>!I.includes(x));
+    if(H.some(x=>I.some(y=>precedes(x,y))))continue;
+    let labels=[...'abcd',...I];
+    for(let l=0;l<=4;l++){
+      let Z=0,N={}; for(let x of cols)N[x]=0;
+      function f(w,r){
+        if(!r.length){Z++; for(let [a,b] of cols)N[a+b]+=+(H.includes(b)||(!H.includes(a)&&w.indexOf(a)<w.indexOf(b)));return;}
+        for(let a of r)if((w.length>=l||a<'u')&&!r.some(b=>precedes(b,a)))f(w+a,r.filter(b=>b!==a));
+      }
+      f('',labels);if(Z)rows.push({Z,N});
+    }
+  }
+  let N=(r,e)=>r.N[e]??r.Z-r.N[e[1]+e[0]], D=(r,e)=>3*N(r,e)-2*r.Z;
+  let min=f=>Math.min(...rows.map(f)), max=f=>Math.max(...rows.map(f));
+  if(type==='2H0')console.log([type,rows.length,min(r=>3*N(r,'bu')-r.Z),max(r=>5*D(r,'ac')+D(r,'du')),max(r=>D(r,'bu')+D(r,'ud'))]);
+  else if(type==='1HA1')console.log([type,rows.length,min(r=>2*N(r,'bu')-r.Z),max(r=>5*N(r,'bc')-2*r.Z),max(r=>7*D(r,'ac')+4*D(r,'cb')+D(r,'bu'))]);
+  else {let j=cols[1];console.log([type,rows.length,min(r=>3*N(r,j)-r.Z),max(r=>(j==='dv'?5:2)*D(r,'ac')+D(r,j))]);}
+}
+```
+With this sole3 mixed cap proof, no remaining mixed prefix role inside the declared two-inner-branch rooted5+rooted3 module; outside it remain true cross-arm partial sharing, unequal original branch exterior, and all other B9 topologies. All 205 rows were reproduced independently. This is structured finite for the mixed residue and makes no whole-size claim.
+
+<a id="a1-b9-rooted-five-chain-three-plus-singleton-versus-rooted-three"></a>
+
+### A1/B9 named rooted five-by-three module: a true chain-three and singleton inside the five-side
+
+Actual A1/B9 roots, genuine B-tail disjoint arms: big literal root r below two incomparable branches, chain a<b<c and singleton d; opposite actual uniquely rooted3. Original genuine common exterior benchmark and disjoint exclusive-ideal clips. For large-side clips, require each waits r only, BOTH ENTIRE inner branches, or a nonempty actual prefix of one inner branch and misses all opposite inner names. No genuine cross-partial shared waits. Freeze true r, exterior and opposite; actual r-only clips and fully shared inner clips may also be frozen, with their genuine floors/upper cap contribution, exactly as in ROOTED_TWO_BRANCH module. Remaining branch head/long rank names have actual common floor r and cap T; all bona fide own clip exterior uppers ≥T.
+
+Opposite major head misses a0+all five large names+large-only clip labels, hence actual total of these ≤3. Singleton d misses a0+opposite3+true chain3+all chain-only clips, hence true chain-side clip count ≤2. If no chain clip: free chain3 against singly named d, freeze actual d clips for scaled uniform rank stepping. Exact endpoints G1≥3/(4+c_d)≥3/7 and G3≤1/4, actual fixed rank. If no d clips: arbitrary actual prefix cuts of count≤2 on chain3, use direct fixed A2/d Beta bracket (lower 1/2 and upper 1−2/(4+2)=2/3).
+
+If both directions and chain clips all wait A2 or later, real A2 is literal unique earliest of actual halo {A2,A3, all chain-side clips}; d-halo sole/uniquely rooted uses mixed width-free fixed OR with k_a≤4,k_d≤2, no common-upper block needed. If d-halo lacks literal earliest and there is actual chain clip, necessarily #chain=1,#d=2. Total three saturates true opposing major head, so no real neutral. Both d-clips have identical full downsets (actual global roots, r,d; no own predecessor as both real minima). Each misses three chain labels, three opposing-major labels, true adverse chain clip, and other d clip =8; so actual directional upper differences each≤1, one-blocker. If all true chain clips wait first A1 only and exactly one d clip, use independently signed m=3,r=1,one d-clip pure gate (actual A2/d or A3/literal d-clip, no exact table).
+
+Thus remaining actual true supports only Q2 and four mixed-cut R types below. No further r-only/shared-extra slots, true total3 and opposing head saturation gives no neutral. Genuine clip floors H=max(a0,r) before retained branch dependencies/internal clip order; outer clip uppers all ≥T. Use exact low-high actual partition and early Bernstein coefficient law from the preceding [real low and high clip split](#a1-b9-rooted-five-two-branches-versus-rooted-three): high real clips freeze, low actual subset is induced ideal, no comparison between two high clips; low caps fixed T and common floor H, for early count l coefficients count literal low words with first l of actual four branch points. Actual highs can be integrated under their own nonnegative original common weight. No original P/q/strong order scan.
+
+Clip u waits A1 alone in every type. Q2: true v<w are two d clips (v waits d), opposite clip groups incomparable. R20/R21: v true prefix ends A2, w is sole d clip, and u∥v or u<v (v<u would transmit A2 so impossible). R30/R31 analogous with v true prefix ends A3. For chain a<b<c and singleton d put G=P(a<d), G≥3/(4+c_d)≥1/2 in these residuals by signed actual rank bracket. If G≤2/3 use it. Using exact raw Nxy and Dxy=3Nxy−2Z:
+* R20/R21/R30/R31: max(Nad−2Nbd)=0; max Dbd=−2,−2,−1,−2 respectively. Thus G>2/3 implies fixed b/d in (1/3,2/3].
+* Q2: max Dbd=−2, max(2Ddb+Dcv)=0, max(2Dad+Dvc)=0. If G>2/3 and fixed b/d not balanced, d<b is strong. If c/v also not balanced, each actual strong direction contradicts one of the last inequalities. No strong order list.
+
+Exact compact recurrence for hand or JS replay: same earlier note's low ideal and early word recursion, replace actual types/names/columns as follows. Closure of base [ab,bc,au] plus type edges; count true early l=0..4, no high order comparisons. For Q2 add [dv,vw], columns [ad,bd,cv]. For R20 add [bv,dw], R21 [bv,dw,uv], R30 [cv,dw], R31 [cv,dw,uv], columns [ad,bd]. Here edge cv in R30 is true actual A3<v, while Q2 column cv is sampled actual incomparable different role. For each true low ideal of uvw and early count, append only eligible actual letters in {a,b,c,d}∪I, with first l restricted to branches. Count Z and indicated N, with omitted high clip always after actual branch names. Number of genuine nonzero low/early cells Q2/R20/R21/R30/R31=30/40/30/40/30 (170 total); distinct projected count rows 16/19/15/20/16 (86 total). The maxima above are exact integer calculations from this recurrence. This closes stated genuine branch geometry incl all actual prefix role supports (small structured finite residual); arbitrary external/cross-arm/selective sharing outside declared role still open. All 170 exact cells (and the earlier pure one-prefix step) were independently reproduced. No whole-size claim.
