@@ -191,3 +191,59 @@ console.log({count,minimum}); // 680, 0
 ```
 
 </details>
+
+<a id="a3-b89-two-head-uniform-support-word"></a>
+## B8/B9统一的真实支持词价（现役小有限核）
+
+两实际头p,q之后的每个固定活动真B后名，其严格实际头支持用1（仅p）、2（仅q）、3（双等）表示。只有两真实次极小时这三值已穷尽。冻原首实际等A末的共同名以前截、原完整后缀及诸实际活动后名间的全真次序，不冻实际K位置。给每个实际活动头只枚举其在该真实后序最早等待它者以前的合法实际隙，两头同隙保真实两序。若活K存在（B8实际至多1，B9真实无K），保它每个真实头祖、其后名祖的最后真实秩r、真是否等c；其物理插入必须在所有这些实际祖之后，且该真实K不能成为任何B私名的真祖。给定头／后名原词，只在这些实际支持容许的原隙放真K。首个实际K等待a、是否等c给A真弱三插位的真实截止，按原槽恢复含b的全词。不因对侧任意后缀假造实际相对权。
+
+每个真实组的价[\(\alpha,\beta,\gamma\)]代表\(\alpha(3R-Z)+\beta(3L-Z)+\gamma(2Z-3N)\)。R=a<b，L为全原实际提名头败（都未活取0下包），N=a<同一提名头。真实反根 \(P(b<a)\ge8/23\) 或\(9/24\)（原首等全B真极大的外截≤15），真先向a/head≥5/11。若根与头对都不平衡，全原r,l都严格<1/3，下面非负共同价给原同一固定a/head上界<2/3。真实空截的值\(2\alpha-\beta-\gamma\)，都非负。实际不同真后形可以共用支持字判价，不需要为每个具体偏序形求价；仍有小的整数弱缝核。
+
+- **B8**：五实际后名。任一实头p覆盖全部真后名（任p-only数量s=0..5、其余真双等），两实际提名分别[8,1,5]与[3,1,1]。真所有支持词参数池的两向非空最低0/4，参考去重矩466/467；独立另一真实度紧筛可把第一方向的最低升至16（不必用于证明）。实际支持(1,1,3)两头各一个专后名时，两提名用[5,1,3]，每向1275真实词/帽、280个去重矩，原最低0。此支不包括任意其它mixed。
+- **B9**：六实际后名、K=0。单一真头覆盖全部真后名同价[8,1,5]/[3,1,1]，原最低16/7；两头实际各漏至少一后名但各自专属数≤2的四种有序支持，用[5,1,3]两向原最低0（真(1,1,4)两向最低6）。实际(3,1,2)的两提名[6,1,4]/[8,2,5]，196真参数，原最低2/0；(4,1,1)用[6,1,4]/[11,3,6]，113真参数，原最低0/0。其余四真mixed不由此声称整域。
+
+下方另一个真正独立的整数复算先枚举真实头隙及同隙次序，再插真实K；不同于按所有活动Actor作递归线序。比较输入按三支持值总数为上界，枚举全部可能真实活动前缀；允许不可能的附加参数并没有删实际原帽。各种真形的计数与签入分母仍以正文的实际无标号归并为准。
+
+
+<details>
+<summary>按真实头隙、再插K的独立重放（展开）</summary>
+
+```js
+
+function check(spec,maxK,prices){
+ const sets=[new Set(),new Set()],mins=[Infinity,Infinity];let tested=0;
+ function use(A){
+ const n=A.length;
+ for(let mask=0;mask<4;mask++){
+ if(A.some(u=>u&~mask))continue;
+ const earliest=Array.from({length:2},(_,h)=>{let v=A.findIndex(u=>u>>h&1);return v<0?n:v;});
+ const actors=[];
+ for(let p=0;p<=(mask&1?earliest[0]:0);p++)for(let q=0;q<=(mask&2?earliest[1]:0);q++)for(const flip of(mask===3&&p===q?[[0,1],[1,0]]:[[0,1]])){
+ let w=["b"];for(let j=0;j<=n;j++){for(const h of flip)if((mask>>h&1)&&[p,q][h]===j)w.push("pq"[h]);if(j<n)w.push(j);}
+ actors.push(w);}
+ for(let K=0;K<=maxK;K++)for(let S=0;S<4;S++)for(let cw=0;cw<=1;cw++)for(let r=0;r<=n;r++){
+ if(!K&&(S||cw||r)||K&&(S&~mask)||r&&(A[r-1]&~S))continue;
+ let Z=0,R=0,L=[0,0],N=[0,0];
+ for(const W of actors){
+ let start=1;if(r)start=Math.max(start,W.indexOf(r-1)+1);for(let i=0;i<2;i++)if(S>>i&1)start=Math.max(start,W.indexOf("pq"[i])+1);
+ const run=(W,pos)=>{const Q=W.length,H=K?pos:Q,J=cw?pos:Q;for(let i=0;i<=H;i++)for(let j=i;j<=J;j++){const w=Q-j+1;Z+=w;if(i===0)R+=w;for(let h=0;h<2;h++){const a=W.indexOf("pq"[h]),b=W.indexOf("qp"[h]);if(a<0||i<=a)N[h]+=w;if(b>=0&&(a<0||b<a))L[h]+=w;}}};
+ if(K)for(let j=start;j<=W.length;j++)run([...W.slice(0,j),"K",...W.slice(j)],j);else run(W,-1);
+ }
+ if(Z){tested++;for(let h=0;h<2;h++){if(!prices[h])continue;const moments=[3*R-Z,3*L[h]-Z,2*Z-3*N[h]];sets[h].add(moments.join(","));mins[h]=Math.min(mins[h],moments.reduce((a,x,i)=>a+prices[h][i]*x,0));}}
+ }
+ }
+ }
+ function gen(A,remain){use(A);for(let i=0;i<3;i++)if(remain[i]){const R=[...remain];R[i]--;gen([...A,i+1],R);}}
+ gen([],spec);
+ return {spec,tested,mins,dedup:sets.map(x=>x.size)};
+}
+
+for(let s=0;s<=5;s++)console.log(check([s,0,5-s],1,[[8,1,5],[3,1,1]]));
+console.log(check([1,1,3],1,[[5,1,3],[5,1,3]]));
+for(let s=0;s<=6;s++)console.log(check([s,0,6-s],0,[[8,1,5],[3,1,1]]));
+for(let p=1;p<=2;p++)for(let q=1;q<=2;q++)console.log(check([p,q,6-p-q],0,[[5,1,3],[5,1,3]]));
+console.log(check([3,1,2],0,[[6,1,4],[8,2,5]]));
+console.log(check([4,1,1],0,[[6,1,4],[11,3,6]]));
+```
+
+</details>
