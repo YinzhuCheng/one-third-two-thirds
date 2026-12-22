@@ -666,6 +666,93 @@ R/F/G分别是a在b前、a在x前、A第二名α在x前的原数。同纤维 \(\
 
 由此h3的k4实际十二种native及k≤3几何都闭，和h2／h≥4合并恰为真A4/B6的**两次头入口**。三次头另见真纸笔母，不能从两头直接推出整桶。
 
+<a id="w4-a4-b7-h3-exact"></a>
+**A4真四链/B7恰两真次头：h3/k4所有真实native形（已独审，结构化有限）。** 原B根b及实际次头x,y，若头对已平衡即止，否则x是全原固定强头。真实h3只留唯一右翼后继s，\(D_B(s)=\{b,y\}\)且\(x\parallel s\)；此前A运输/菱形后仅余真四链、真末度9，故K=C中真漏A末的真实下理想且恰两名。k4的四个真x后继都漏s，加A4和x恰占s九度；所以任何实际C漏x都真等s（共同名不可能在私s前）。若\(\ell\in\{0,1,2,3\}\)为三枚实际x侧B私后继中真等s者数，则物理漏s共同组O恰\(1+\ell\)枚，每枚真等x，不得等任何真实等s的native。真等s的native必等y；其它真实y位及native内序全留。
+
+底真实名字按(四真实A，b,x,y,s，三native，O，K的其余名单)生成。A位原前缀深d；实际K用d∈{1,2,3}，O若在K外则d=4。每个真实祖集合按本底名取完整祖掩码，实际边所需的祖向下闭，含它的前序完整真祖。O漏s、等b,x，可实选y及不等s的native；普通K真实等s（连带y,b）、x可真漏或等，保实际native与在K内的实际O祖，继续生成真祖理想。取实际native、O及普通K内的真拓扑前向关系，必含支持与深度真祖；可按同角色的基础支持非降选真实标号，再枚举所有允许前向闭关系，因为每条真边保证祖支持包含。实际度>9才筛（原核不需用宽剪枝），不按历史旧键。共同尾在本底之外的每真名都等真实A末和s；固定实际外尾，留真实前缀I必是真底理想且含A4,b,y,s。所以从全底反刨任何真实末名、只移各真头或B后继／共同名里不被上述固定前缀要求留住者，覆盖每个原是真前缀池I；维持同一实际I所有后处理的非负真重。原I若x已被移出而y真留下，则原\(N_{x<y}=0\)。其他计数用原真的理想最大递推，指定固定比较时禁止目标比较的前名在后名仍留时被反刨。原线扩的真实前缀分桶不重计。
+
+每个实际生成底型，对所有真I需同一选择：固定α/y，固定原根，或固定实际原\(P(x<y)\le2/3\)排已设真实强向；还有少数双原量口：每真I有原α/y上清、原α/s下清及\(\Phi=3N_{\alpha<y}-Z\ge\Psi=3N_{\alpha<s}-2Z\)。按真实尾权整加后，若整Φ≥0取固定α/y，否则\( \Psi\le\Phi<0\)取固定α/s。不能逐真I选择。α是真A第二名。下表为[底实名表示数,真非零前缀池；固定α/y，根，原x/y上界，联合]，无失败。ℓ0表按唯一O的实际A深d1..4；其余按实际O在K外的数量：
+
+```text
+ℓ0 d1: 6177,89535; 4201,505,1471,0
+ℓ0 d2: 5527,81215; 4421,547,559,0
+ℓ0 d3: 4877,72895; 4220,572,85,0
+ℓ0 d4: 47847,1008930; 30372,4990,12485,0
+ℓ1 外0: 4992,79629; 4202,514,276,0
+ℓ1 外1: 59466,1364571; 42923,9193,7350,0
+ℓ1 外2: 99696,3251739; 51644,15007,32749,296
+ℓ2 外1: 10190,282763; 7406,2451,333,0
+ℓ2 外2: 72013,2686351; 33042,28214,10643,114
+ℓ2 外3: 85134,4396594; 11305,28942,44887,0
+ℓ3 外2: 3489,143993; 702,2787,0,0
+ℓ3 外3: 16303,863060; 996,14236,1071,0
+ℓ3 外4: 12410,816025; 0,4088,8322,0
+合计: 428121,15137300; 195434,112046,120231,410
+```
+
+<details>
+<summary>独立重放的生成与逐真前缀整数检查（展开）</summary>
+
+底最多17个真名，计数及三倍比较都在精确可表示整数范围内。本核只读真祖闭包、实际不可比度及真实前缀，不引用历史号。最后四调用族顺次打印上述13格及失败栏（均0；ℓ0没有联合分支）。
+
+```js
+const ell0=(d)=>{let n=13+(d===4),F=(1<<n)-1,M=[0,1,3,7,0,16,16,80],U=[],serial=0;
+let z=new Float64Array(F+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),done=new Int32Array(F+1),seen=done.slice();let totals=Array(6).fill(0),A=r=>(1<<r)-1;
+function check(){U=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=M[j];b;b&=b-1)U[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let k=0;for(let b=U[j]|M[j];b;b&=b-1)k++;if(n-1-k>9)return;}++serial;totals[0]++;let va=true,vr=true,vx=true;
+function count(I){if(done[I]===serial)return;done[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=1;return;}let Z=0,Y=0,R=0,X=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;count(K);Z+=z[K];if(j!==1||!(I&64))Y+=ay[K];if(j!==0||!(I&16))R+=ab[K];if(j!==5||!(I&64))X+=xy[K];}z[I]=Z;ay[I]=Y;ab[I]=R;xy[I]=X;}
+function pool(I){if(seen[I]===serial)return;seen[I]=serial;totals[1]++;count(I);let Z=z[I],Y=ay[I],R=ab[I],X=I&32?xy[I]:0;va&&=3*Y>=Z&&3*Y<=2*Z;vr&&=3*R>=Z&&3*R<=2*Z;vx&&=3*X<=2*Z;for(let b=I&~223;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(F);totals[va?2:vr?3:vx?4:5]++;}
+function proper(m,a,b){for(let j=a;j<b;j++)if((m>>j&1)&&(M[j]&~m))return false;return true;}
+for(let Y=0;Y<=3;Y++){let yy=Array.from({length:3},(_,i)=> i>=3-Y ?64:0);for(let s0=0;s0<2;s0++)for(let s1=0;s1<4;s1++){M[8]=48|yy[0];M[9]=48|yy[1]|s0<<8;if(!proper(M[9],8,9))continue;M[10]=48|yy[2]|s1<<8;if(!proper(M[10],8,10))continue;for(let y=0;y<2;y++)for(let B=0;B<8;B++){M[11]=48|(y<<6)|(B<<8)|A(d);if(!proper(M[11],8,11))continue;let T=[];for(let e=1;e<=3;e++)for(let x=0;x<2;x++)for(let C=0;C<(d===4?8:16);C++){let m=208|x<<5|C<<8|A(e);if(proper(m,8,12))T.push(m);}T.sort((a,b)=>a-b);
+for(let i=0;i<T.length;i++){M[12]=T[i];if(d!==4){check();continue;}for(let j=i;j<T.length;j++){M[13]=T[j];check();if(!(T[i]&~T[j])){M[13]=T[j]|4096;check();}}}
+}}}return totals;};
+const ell1=(out)=>{let n=13+out, full=(1<<n)-1, mask=[0,1,3,7,0,16,16,80,240,240,240];let z=new Float64Array(full+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),as=z.slice(),vis=new Int32Array(full+1),sv=vis.slice(),serial=0,ups=[],suffix=full^223; suffix=full & ~(1|2|4|8|16|64|128);let stats=[0,0,0,0,0,0,0],which=[];
+function run(){ups=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=mask[j];b;b&=b-1)ups[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let b=mask[j]|ups[j],c=0;for(;b;b&=b-1)c++;if(n-1-c>9)return;}++serial;stats[0]++;let a=1,r=1,x=1,g=1;
+function dp(I){if(vis[I]===serial)return;vis[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=as[I]=1;return;}let Z=0,A=0,R=0,X=0,T=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q);if(ups[j]&I)continue;let J=I^q;dp(J);Z+=z[J];if(j!==1||!(I&128))T+=as[J];if(j!==1||!(I&64))A+=ay[J];if(j!==0||!(I&16))R+=ab[J];if(j!==5||!(I&64))X+=xy[J];}z[I]=Z;ay[I]=A;ab[I]=R;xy[I]=X;as[I]=T;}
+function pool(I){if(sv[I]===serial)return;sv[I]=serial;dp(I);stats[1]++;let Z=z[I],A=ay[I],R=ab[I],X=I&32?xy[I]:0;a&=3*A>=Z&&3*A<=2*Z;r&=3*R>=Z&&3*R<=2*Z;x&=3*X<=2*Z;let T=as[I];g&=3*A<=2*Z&&3*T>=Z&&3*A-Z>=3*T-2*Z;for(let b=I&suffix;b;b&=b-1){let q=b&-b;if(!(ups[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);stats[a?2:r?3:x?4:g?5:6]++;}
+let ts=[], bmask=[0,32,288,544,800], extras=out;
+for(let d=1;d<=4;d++)for(let y=0;y<2;y++)for(let u=0;u<4;u++)ts.push([d,48|64*y|256*u|((1<<d)-1)]);
+function patterns(n){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let out=[];for(let s=0;s<(1<<pairs.length);s++){let p=Array(n).fill(0);for(let k=0;k<pairs.length;k++)if(s>>k&1){let [i,j]=pairs[k];p[j]|=1<<i;}let ok=true;for(let j=0;j<n;j++)for(let i=0;i<j;i++)if(p[j]>>i&1)if(p[i]&~p[j])ok=false;if(ok)out.push(p);}return out;}
+let shapes=patterns(2), nativeShapes=patterns(3),extraShapes=patterns(extras);
+function ord(c,ls){if(ls.length<2){for(let t=c;t<ts.length;t++)ord(t,[...ls,ts[t]]);return;}if(ls.filter(([d])=>d===4).length!==out)return;let base=ls.map(x=>x[1]);for(let H of shapes){let ok=true;for(let j=0;j<2;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&(base[i]&~base[j]))ok=false;if(!ok||base.some(m=>((m&256)&&(mask[8]&~m))||((m&512)&&(mask[9]&~m))))continue;for(let j=0;j<2;j++)mask[11+j]=base[j]|(H[j]<<11);
+let types=[];for(let g=1;g<=3;g++)for(let x=0;x<2;x++)for(let B=0;B<8;B++)for(let q=0;q<(1<<(2-out));q++){let M=208|(x<<5)|(B<<8)|(q<<11)|((1<<g)-1),ok=true;for(let j=8;j<=12;j++)if((M>>j&1)&&(mask[j]&~M)){ok=false;break;}if(ok)types.push(M);}types.sort((a,b)=>a-b);
+function step(pr,ms){if(ms.length<extras){for(let i=pr;i<types.length;i++)step(i,[...ms,types[i]]);return;}for(let E of extraShapes){let ok=true;for(let j=0;j<extras;j++)for(let i=0;i<j;i++)if((E[j]>>i&1)&&(ms[i]&~ms[j]))ok=false;if(!ok)continue;for(let j=0;j<extras;j++)mask[13+j]=ms[j]|(E[j]<<13);run();}}step(0,[]);}}
+for(let y=0;y<2;y++)for(let v=y;v<2;v++)for(let E of nativeShapes){mask[8]=48|(y<<6);mask[9]=48|(v<<6)|(E[1]<<8);mask[10]=240|(E[2]<<8);ord(0,[]);}return stats;};
+const ell2=(out)=>{let n=13+out, full=(1<<n)-1, mask=[0,1,3,7,0,16,16,80,240,240,240];let z=new Float64Array(full+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),as=z.slice(),vis=new Int32Array(full+1),sv=vis.slice(),serial=0,ups=[],suffix=full^223; suffix=full & ~(1|2|4|8|16|64|128);let stats=[0,0,0,0,0,0,0],which=[];
+function run(){ups=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=mask[j];b;b&=b-1)ups[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let b=mask[j]|ups[j],c=0;for(;b;b&=b-1)c++;if(n-1-c>9)return;}++serial;stats[0]++;let a=1,r=1,x=1,g=1;
+function dp(I){if(vis[I]===serial)return;vis[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=as[I]=1;return;}let Z=0,A=0,R=0,X=0,T=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q);if(ups[j]&I)continue;let J=I^q;dp(J);Z+=z[J];if(j!==1||!(I&128))T+=as[J];if(j!==1||!(I&64))A+=ay[J];if(j!==0||!(I&16))R+=ab[J];if(j!==5||!(I&64))X+=xy[J];}z[I]=Z;ay[I]=A;ab[I]=R;xy[I]=X;as[I]=T;}
+function pool(I){if(sv[I]===serial)return;sv[I]=serial;dp(I);stats[1]++;let Z=z[I],A=ay[I],R=ab[I],X=I&32?xy[I]:0;a&=3*A>=Z&&3*A<=2*Z;r&=3*R>=Z&&3*R<=2*Z;x&=3*X<=2*Z;let T=as[I];g&=3*A<=2*Z&&3*T>=Z&&3*A-Z>=3*T-2*Z;for(let b=I&suffix;b;b&=b-1){let q=b&-b;if(!(ups[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);stats[a?2:r?3:x?4:g?5:6]++;}
+let ts=[], bmask=[0,32,288,544,800], extras=out-1;
+for(let d=1;d<=4;d++)for(let y=0;y<2;y++)for(let u=0;u<2;u++)ts.push([d,48|64*y|256*u|((1<<d)-1)]);
+function patterns(n){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let out=[];for(let s=0;s<(1<<pairs.length);s++){let p=Array(n).fill(0);for(let k=0;k<pairs.length;k++)if(s>>k&1){let [i,j]=pairs[k];p[j]|=1<<i;}let ok=true;for(let j=0;j<n;j++)for(let i=0;i<j;i++)if(p[j]>>i&1)if(p[i]&~p[j])ok=false;if(ok)out.push(p);}return out;}
+let shapes=patterns(3), nativeShapes=patterns(3),extraShapes=patterns(extras);
+function ord(c,ls){if(ls.length<3){for(let t=c;t<ts.length;t++)ord(t,[...ls,ts[t]]);return;}if(ls.filter(([d])=>d===4).length!==out)return;let base=ls.map(x=>x[1]);for(let H of shapes){let ok=true;for(let j=0;j<3;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&(base[i]&~base[j]))ok=false;if(!ok||base.some(m=>(m&256)&&(mask[8]&~m)))continue;for(let j=0;j<3;j++)mask[11+j]=base[j]|(H[j]<<11);
+let types=[];for(let g=1;g<=3;g++)for(let x=0;x<2;x++)for(let B=0;B<8;B++)for(let q=0;q<(1<<(3-out));q++){let M=208|(x<<5)|(B<<8)|(q<<11)|((1<<g)-1),ok=true;for(let j=8;j<=13;j++)if((M>>j&1)&&(mask[j]&~M)){ok=false;break;}if(ok)types.push(M);}types.sort((a,b)=>a-b);
+function step(pr,ms){if(ms.length<extras){for(let i=pr;i<types.length;i++)step(i,[...ms,types[i]]);return;}for(let E of extraShapes){let ok=true;for(let j=0;j<extras;j++)for(let i=0;i<j;i++)if((E[j]>>i&1)&&(ms[i]&~ms[j]))ok=false;if(!ok)continue;for(let j=0;j<extras;j++)mask[14+j]=ms[j]|(E[j]<<14);run();}}step(0,[]);}}
+for(let y=0;y<2;y++)for(let E of nativeShapes){mask[8]=48|(y<<6);for(let j=1;j<3;j++)mask[8+j]=240|(E[j]<<8);ord(0,[]);}return stats;};
+const ell3=(out)=>{let n=13+out, full=(1<<n)-1, mask=[0,1,3,7,0,16,16,80,240,240,240];let z=new Float64Array(full+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),as=z.slice(),vis=new Int32Array(full+1),sv=vis.slice(),serial=0,ups=[],suffix=full^223; suffix=full & ~(1|2|4|8|16|64|128);let stats=[0,0,0,0,0,0,0],which=[];
+function run(){ups=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=mask[j];b;b&=b-1)ups[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let b=mask[j]|ups[j],c=0;for(;b;b&=b-1)c++;if(n-1-c>9)return;}++serial;stats[0]++;let a=1,r=1,x=1,g=1;
+function dp(I){if(vis[I]===serial)return;vis[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=as[I]=1;return;}let Z=0,A=0,R=0,X=0,T=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q);if(ups[j]&I)continue;let J=I^q;dp(J);Z+=z[J];if(j!==1||!(I&128))T+=as[J];if(j!==1||!(I&64))A+=ay[J];if(j!==0||!(I&16))R+=ab[J];if(j!==5||!(I&64))X+=xy[J];}z[I]=Z;ay[I]=A;ab[I]=R;xy[I]=X;as[I]=T;}
+function pool(I){if(sv[I]===serial)return;sv[I]=serial;dp(I);stats[1]++;let Z=z[I],A=ay[I],R=ab[I],X=I&32?xy[I]:0;a&=3*A>=Z&&3*A<=2*Z;r&=3*R>=Z&&3*R<=2*Z;x&=3*X<=2*Z;let T=as[I];g&=3*A<=2*Z&&3*T>=Z&&3*A-Z>=3*T-2*Z;for(let b=I&suffix;b;b&=b-1){let q=b&-b;if(!(ups[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);stats[a?2:r?3:x?4:g?5:6]++;}
+let ts=[], bmask=[0,32,288,544,800], extras=out-2;
+for(let d=1;d<=4;d++)for(let y=0;y<2;y++)ts.push([d,48|64*y|((1<<d)-1)]);
+function patterns(n){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let out=[];for(let s=0;s<(1<<pairs.length);s++){let p=Array(n).fill(0);for(let k=0;k<pairs.length;k++)if(s>>k&1){let [i,j]=pairs[k];p[j]|=1<<i;}let ok=true;for(let j=0;j<n;j++)for(let i=0;i<j;i++)if(p[j]>>i&1)if(p[i]&~p[j])ok=false;if(ok)out.push(p);}return out;}
+let shapes=patterns(4), nativeShapes=patterns(3),extraShapes=patterns(extras);
+function ord(c,ls){if(ls.length<4){for(let t=c;t<ts.length;t++)ord(t,[...ls,ts[t]]);return;}if(ls.filter(([d])=>d===4).length!==out)return;let base=ls.map(x=>x[1]);for(let H of shapes){let ok=true;for(let j=0;j<4;j++)for(let i=0;i<j;i++)if((H[j]>>i&1)&&(base[i]&~base[j]))ok=false;if(!ok)continue;for(let j=0;j<4;j++)mask[11+j]=base[j]|(H[j]<<11);
+let types=[];for(let g=1;g<=3;g++)for(let x=0;x<2;x++)for(let B=0;B<8;B++)for(let q=0;q<(1<<(4-out));q++){let M=208|(x<<5)|(B<<8)|(q<<11)|((1<<g)-1),ok=true;for(let j=8;j<=14;j++)if((M>>j&1)&&(mask[j]&~M)){ok=false;break;}if(ok)types.push(M);}types.sort((a,b)=>a-b);
+function step(pr,ms){if(ms.length<extras){for(let i=pr;i<types.length;i++)step(i,[...ms,types[i]]);return;}for(let E of extraShapes){let ok=true;for(let j=0;j<extras;j++)for(let i=0;i<j;i++)if((E[j]>>i&1)&&(ms[i]&~ms[j]))ok=false;if(!ok)continue;for(let j=0;j<extras;j++)mask[15+j]=ms[j]|(E[j]<<15);run();}}step(0,[]);}}
+for(let E of nativeShapes){for(let j=0;j<3;j++)mask[8+j]=240|(E[j]<<8);ord(0,[]);}return stats;};
+for(let d=1;d<=4;d++)console.log(0,d,ell0(d));
+for(let o=0;o<=2;o++)console.log(1,o,ell1(o));
+for(let o=1;o<=3;o++)console.log(2,o,ell2(o));
+for(let o=2;o<=4;o++)console.log(3,o,ell3(o));
+```
+
+</details>
+
 **h3的有源窄迁移（已独审，仍有原透明有限核）。** 只限真A4链，A末真度9、唯一真共名K漏A末；K真等固定原头x，且K在B中只漏0或1名。允许其余真实C*漏x。只需接真k=4（k≤3已经原模块闭）；唯一实际y翼后继s在k4耗满度，故每枚真实C*必等s。若实际有x前的共同名，第一个必非K、真实等A末；在它之前只有真b,y,s（其余实际B等x），四A可真自由交错。原\(F=G=Z,\ I=1,\ R/Z=4/7\)；原\(\Phi=4Z+20R>0,\ \Psi=3R-Z>0\)。K1同一100000尺度的两真Φ价分别成\(11513Z+45000R\)（d=1/2）和\(9730Z+45000R\)（d=3），亦正。否则真x前无共名且x真外秩t≤4，\(I=1_{t>2}=1_{y<x}\)。在K1至多一真漏B时，真漏名z既不是x也不是y（后者一漏则真y后继亦漏）；原K1真搬z一直在真实x之后，不改原头向和真切分。同一原K0/K1积分、供体与明示算术可用：t≤4只缩其真实t≤7范围，不新增原系数。故可固定原α/x或先前原比较；h3其余真实K门与k=4不因此全闭。
 
 
@@ -5077,7 +5164,7 @@ f5v7.a77q.7293.0.a2gx.0.0.1wh0.1d89.3p1r.0.8md9.73bc.drsl.0.9cau.hn50.3dpr.0;
   这14是按上述粒度的真合同数，既非历史4,672个键，也不是14个独立定理或14个有限核。每项保原载荷和同一实名真参考，部分叶仍用明确Γ系数、固定物理端位与先后拆分承重；没有历史键覆盖表、旧号签或逐原型签色承重。[四真极小源的真假对照](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8811defe1f7aa5a51313c460cfe088086234e46d/research/d9/D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md#L3-L47)同样应分开真定理和末尾历史入账。
 - **共同根势（新独审接口，既有WEIGHT的实例）。** 在统一原order polytope下固定真实全部尾坐标。根独立均匀于各自真实上限 \([0,T_i]\)，尾的原边际权是 \(\prod_i T_i\)。若每枚真第二层名至少等k−1枚根，真实首尾T至多漏一根h，令 \(d_i=E[1_{h=i}(1-T/T_i)]\)（未漏为零），则 \(2\Pr(i<j)-1=d_j-d_i\)，\(d_i\ge0,\sum d_i<1\)。以这些原期望一次选固定最近根对，k=3得严格 \((1/3,2/3)\)，k=4得严格 \((5/12,7/12)\)：k个已排序非负势的最小相邻差小于 \(2/[k(k-1)]\)。该局部逻辑无宽/Δ限制；无尾各半。在k=4时还可有原坏首尾事件（实际首尾漏≥2根），若原质量 \(\vartheta\le1/5\)，只在好项计算不归一势且总和 <\(1-\vartheta\)，给同一固定对总有号价绝对值 <\((1-\vartheta)/6+\vartheta\le1/3\)。坏项不能冒作同一势差，也不能按尾词换选择的固定对。四根这些是更一般/锐界的简化，不是新增整域覆盖。 **三根D9坏重充分门：** 好真实外词两根窗等首尾\(x_1\)，第三窗\(x_q\)，q≤8（两根已花度，含真末哨）；原三窗乘权把 \(x_1/x_q\) 倾成 Beta(3,q−1)，q=1作常数1。故好项势和≤\((7/10)(1-\vartheta)\)，最近固定对加实际坏项后有号价≤\(7/30+23\vartheta/30\)，所以\(\vartheta\le3/23\)也是局部原平衡。但\(\vartheta\)必须是全原均匀扩张的真实事件概率，不是真坏第二层实名占比。而且有更准的同一原门：分真实尾词w，用原恢复量 \(Z_w\) 及同一固定根对。记 \(Z=\sum_w Z_w\)、\(Z_{\rm bad}=\sum_{w\ \rm bad}Z_w\)、\(D_{\rm good}=\sum_{w\ \rm good}Z_w(1-3/(q_w+2))\)（全等窗项为0）。好项固定最近对的原有号量≤\(D_{\rm good}/3\)，坏项至多\(Z_{\rm bad}\)，故 \(3Z_{\rm bad}+D_{\rm good}\le Z\) 即足。真宽4九点例：三根a,b,c，尾有四个互不比的真链，长1,1,2,2，首的根祖分别\(\{a\},\{a,b\},\{a,c\},\{b,c\}\)，链内后续继承相同根祖。原不可比度≤8；冻结180个真实尾交织，原三截止秩p≤q≤r给恢复量 \(p(q+1)(r+2)\)（原三窗矩的Γ归一和\(9!/6!\)抵消）。坏秩(1,2,2)/(1,2,3)/(1,2,4)的原质量144/225/54；好秩(1,1,2)/(1,1,3)/(1,1,4)原质量864/360/72，故 \((Z,Z_{\rm bad},D_{\rm good})=(1719,423,396)\)，1665<1719，虽然坏率47/191已超粗门3/23。只示范原权充分门，不替代三根原分流穷尽。
 
-**固定指标（不作全宽解析率）。** 首层的三项真极小数入口中，3根、4根已接齐，2根仍分解。对于恰两根，只以重命名将真实私侧大小排成 \(1\le a\le b\le9\)（不假定自同构）。固定45个互斥尺寸桶全真非空：两不交长度a,b链上再序和四枚真顶反链，原宽4、\(\Delta=\max(a,b,3)\le9\)，私侧大小不变。无旧键有整桶证明的保守下限 **24/45=53.33%（仅双根尺寸桶）**：a,b≥5十五桶是末私名界，1..4四个同尺寸桶是真首共同名界，(1,2)真单私名删回的\(T\in[2,3]\)给根率[1/3,1/2]；另有[真(4,5)全部OR](#w4-a4-b5-complete)、[真(3,4)全部OR](#w4-a3-b4-complete)、[真(3,5)全部OR](#w4-a3-b5-complete)与[真(4,6)全部OR](#w4-a4-b6-complete)四整桶独立复核。另21桶只是尚未核到覆盖整桶的原证明，不等于21个「未证明」或21等难题；所有局部已签子域不计入24，不与三/四根数、历史键账或真结构规模相加。
+**固定指标（不作全宽解析率）。** 首层的三项真极小数入口中，3根、4根已接齐，2根仍分解。对于恰两根，只以重命名将真实私侧大小排成 \(1\le a\le b\le9\)（不假定自同构）。固定45个互斥尺寸桶全真非空：两不交长度a,b链上再序和四枚真顶反链，原宽4、\(\Delta=\max(a,b,3)\le9\)，私侧大小不变。无旧键有整桶证明的保守下限 **25/45=55.56%（仅双根尺寸桶）**：a,b≥5十五桶是末私名界，1..4四个同尺寸桶是真首共同名界，(1,2)真单私名删回的\(T\in[2,3]\)给根率[1/3,1/2]；另有[真(4,5)全部OR](#w4-a4-b5-complete)、[真(3,4)全部OR](#w4-a3-b4-complete)、[真(3,5)全部OR](#w4-a3-b5-complete)、[真(4,6)全部OR](#w4-a4-b6-complete)与[真(4,7)全部OR](#w4-a4-b7-complete)五整桶独立复核。另20桶只是尚未核到覆盖整桶的原证明，不等于20个「未证明」或20等难题；所有局部已签子域不计入25，不与三/四根数、历史键账或真结构规模相加。
 
 **几个固定尺寸桶的真入口（不另计分母）。** 下列是原构形必须走的粗分流；同一真模型可被几种已签终止覆盖，余域只指尚未接上完整原证，不等于不平衡。
 
@@ -5107,6 +5194,9 @@ f5v7.a77q.7293.0.a2gx.0.0.1wh0.1d89.3p1r.0.8md9.73bc.drsl.0.9cau.hn50.3dpr.0;
 **(4,6)两个实际私侧尺寸的整桶（已独立复核）。** 真实A的多末或末度未饱和先按原A运输；否则A恰真四链或真菱形，菱形已有任真B≥5整母。对余真四链，B删真根后至多三真极小（与A任一真实私名全跨不比，四次头会生五反链），至少一个。唯一真实次极小沿原前移；恰两次头用[原B6 h完整分流](#w4-a4-b6-two-heads-complete)；恰三次头直接用[容量及二逆原词置换的真三头整母](#w4-a4-three-head-saturated-xy)，不依赖T/P/Q放置。故整个真(4,6)只加一次；整体仍含两头h3/k4的原结构化有限证明，不称整桶零表。该三头纸笔母可迁移同守卫的其它真B尺寸，但不自动清它们的其它入口。
 
   历史独立复核口径：在恰一跟T且Q是真等T者时，真B下理想及除根和三头只余两个私位置，故T/P/Q在B内只能为\(\emptyset,\{T\},\{P\},\{T,P\},\{T,Q\}\)（Q若真等P，再剔无P的相应放置）。这些真实大核原先独审，原底/前缀：无私54065/2557990、仅T 49512/1818349、含P的两支合38096/1209765、TQ四真P深合[753/16248,631/14063,507/11788,5183/172403]。这些是旧原证的备份复算规模，并非互异P或本次所需算术。
+
+<a id="w4-a4-b7-complete"></a>
+**(4,7)两个实际私侧尺寸的整桶（已独立复核）。** 与真(4,6)同一实际A运输先导，未被运输的A真菱形沿整门，余真A四链且末度9。B删真根后实际宽≤3（否则任一实际A私名补四个真B反链成五反链），有1、2或3枚真次极小。1用原唯一第二真门，3用[宽无关二逆置换的真三头容量应用](#w4-a4-three-head-saturated-xy)，完全不分T/P/Q。2如头对本已平衡就止，否则固定原强x：实际\(h=|B\setminus\uparrow x|\)由真下集与D9给2..6，h2或h≥4用原B5–7整门，h3的真实k≤3用同一真左压缩/右帽及实际跨边放回，k4用[全部13真格及独立前缀核](#w4-a4-b7-h3-exact)。因此不需假真K全等B、不需另加外共关系；这一真尺寸计入双根整桶一次，结构化有限仍在两头的最后门承重。不是(4,8)或B≥8其余尺寸的结论。
 
 - **(4,8)**：A有至少两真实末名或真末度≤8用原运输；其余A唯一真末饱和、A真四链或真菱形，后者已完整。对余真A链，B删根有1、2、3个真实极小（跨侧使B宽≤3）；1由真唯一第二闭；2固定头对若无平衡，在真强赢家x下必要h=2..6，2/4/5/6全闭，3先用真k≤3模块；k4已接K真等x且只漏0/1B的旧有限窄迁移，以及K真漏x但等s下d2/3的真实53标量／d1且余C全等B的无表门，仍未全闭。3头若无平衡沿真强首无独后继主门或唯一T与确切S/R真守卫；真(2xy,0y)/(1xy,1y)是必要残域而非终止。消去此真(4,8)的局部余域前，不随其它已闭尺寸桶一起升整桶。
 
