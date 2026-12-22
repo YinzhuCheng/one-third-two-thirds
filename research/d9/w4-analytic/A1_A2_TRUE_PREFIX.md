@@ -244,3 +244,61 @@ N_1=28p+18,\quad N_2=45p+15,\quad M=N(z<y)=26p-2,\quad Z=60+\sum_{j=2}^p[14\min(
 16U_c+43L_y=129M-48N_c-11Z\ge743p-1110-77p^2,
 \]
 p2..7端点最小≥68，p8的真上帽修正加154给60。故全原若没有根或X对，\(G>0\) 给固定z/c下界；若L_y≥0则固定z/y，若否由上联合价取固定z/c。真实p,k可混合，绝不按真词换固定对；无t0/1的外推，不计A1/B3整尺寸。
+
+
+<a id="a2-b9-full-late-head-restore"></a>
+## A2/B9 two true roots, exact full author certificate (late-head restoration)
+
+A=a<α is the actual two-private chain, B has nine genuine private names rooted at b, and C the common points. Both A labels already miss all nine B, so every actual common point awaits α. Every true second head q in B has D(q)={b}; h actual second heads have h≤3 because they are an actual antichain in B and any A label joins it. If h=1 use the earlier fixed a/b OR a/q theorem (pinned 01cdf38477… Notes L12891–12913). Below h=2/3. No assumption about the amount of C, no artificial exterior point. Under no balanced pair, b<a is a strict original direction: source a<b must start a,b or a,α,b, and early-b exchange/rotation gives at most two inverses into b<a. Each true a<head has original lower ≥19/55: cut at first C or end, freeze B prefix word, both A before cutoff; all 2-insertions uniform, missing head gives a before it, else rank≥2 and prefix length ≤9. Thus under no balance a strongly before every head. Strict majority orientations overall form a total order because a cyclic triple cannot each have original mass >2/3.
+
+### Late-head obstruction, all true common omissions
+
+Fix any actual second head q. Natural k=#actual C incomparable q. q has unique strict predecessor b and d true strict B successors; its degree is 2+(7−d)+k=9−d+k, so d≥k. For h≥2, d≤6 (≤5 for h=3), so k≤6. Define O all k actual common omissions, genuine q-incomparable names. Other C await q, so no other C can precede any O name. All O await both A; O's B predecessors are genuine, never q or any q-successor.
+
+Cut original words before first ordinary C outside O, or end if none. q is genuinely active. Freeze actual complete suffix, actual B-without-q prefix tape (n≤8, starts b), and actual active O relative tape (length ℓ≤k). Active A both; actual O lower dependencies in B yield nondecreasing prefix maxima r_1..r_ℓ of ranks of required B predecessors, 1≤r_j≤n (b is true predecessor); omitted-C relations already satisfied by frozen tape and genuine ideal. q can insert after b until before first active true B-successor in tape, with t allowed B names before q, t≤n; since at least k genuine B successors, at most 8−k positions can precede q in B-without-q tape, so t≤8−k. Define Z, B=N(b<a), Q=N(α<q). All prefix orders compatible with fixed suffix have identical counting weights. Four-counter exact insertion state (B taken,O taken,A taken,q placed) with transitions below. k=0,1,2 uses equal positive weights on the two assumed original strict margins; k=5,6 uses root:α 2:1. Exact natural tape scores strictly negative as below.
+
+#### k=3,4 and physical last-slot donor
+
+For k=3 or4 first designate s, the first actual strict B-successor of q in the full actual B word, and remove s before defining the same cutoff/owner. This choice is fixed per reduced owner and restored placements MUST put s earlier than every other q-successor (true partition by actual choice). In particular s is a minimal true B-successor of q; its strict predecessors lie among q and genuine B non-successors of q, since B is a true private ideal. Freeze the remaining true suffix, B-without-q-and-s prefix tape and O prefix tape, exactly as above. Removing s does not move cutoff or change whether q is before it. Late positions for s within fixed suffix all have same active-prefix contribution times literal multiplicity L, independent of the prefix permutations: precedence requires only set membership in the prefix plus the frozen suffix relative order. Earlier placements for s before cutoff can be grouped by its insertion rank in the actual B tape. Each such fixed restored tape has at least one actual q-successor active (s), hence n>t and is nonexceptional; all genuine O predecessor thresholds are unchanged except rank shift because s cannot precede any O in the poset. The additional requirement that s is first q-successor simply permits/rejects whole fixed tape positions, independently of q insertion within them. Each allowed fixed early tape has strictly negative score by same recurrence.
+
+The only reduced parameter region not paid with the generic negative score is n=t=8−k and ℓ=k. There are no active q-successors in its B tape; all actual B non-successors of q are retained, all k actual omissions active, and since true d≥k, all remaining k B names are q-successors. Thus s’s true predecessors are all active. The literal early restore of s after every existing active B tape name is always legal, including first-q-successor requirement; exact donor row (n+1,t=n,same r). This is one full physical weighted cofactor, not a verbal insertion per source. Any late placement has all true predecessors active, and every passed fixed suffix name before upper cut is genuinely incomparable to s (a real successor would end the legal interval). Besides these names s already misses A2 and all k O (O cannot be above s because they omit q; B ideal precludes O below s). Therefore L≤7−k. End sentinel L=0. For k3 selected weights 21:20 root/α; k4 weights1:1. Exceptional donor+L times base cofactor negative at L=0 and L=7−k, hence every actual L. Any other allowed early tape adds a strict negative amount. Nonexceptional reduced tape already has negative per-unit score, and its restored early tapes are nonexceptional. This is one same-original-law fixed combined comparison, no per-prefix changing pairs.
+
+#### Exact cofactor replay
+
+Arrays [generic rows, generic max, exceptional rows, donor-alone max, donor+max-L max]; none failed. k0 [36,−6,0], k1 [231,−6,0], k2 [864,−6,0], k3 [2314,−123,35,−4335,−95], k4 [5029,−1,35,−160,−63], k5 [8973,−3,0], k6 [12861,−9,0]. Counts are natural tape integer parameters, not geometric profiles or old keys. Induced O relations are fully respected via its actual tape; in particular do not require O antichain.
+
+```js
+function row(n,t,R){
+ let m=R.length,M=new Map();function f(i,j,l,q){if(i===n&&j===m&&l===2&&q)return [1,0,0];let key=[i,j,l,q].join();if(M.has(key))return M.get(key);let z=[0,0,0];function e(X,b=0,c=0){z[0]+=X[0];z[1]+=X[1]+b*X[0];z[2]+=X[2]+c*X[0];}
+ if(i<n&&(q||i<t))e(f(i+1,j,l,q));if(j<m&&l===2&&i>=R[j])e(f(i,j+1,l,q));if(l<2)e(f(i,j,l+1,q),l===0&&i>=1);if(!q&&i>=1)e(f(i,j,l,1),0,l===2);
+ M.set(key,z);return z;}let [Z,B,Q]=f(0,0,0,0);return {n,t,R,Z,B,Q,J:3*(B+Q)-4*Z};}
+function* seq(n,k,r=[],d=1){yield r;if(!k)return;for(let j=d;j<=n;j++)yield* seq(n,k-1,[...r,j],j);}
+function test(k) {let count=0,bad=0,x=null,y=null;for(let n=1;n<=8;n++)for(let t=1;t<=Math.min(n,8-k);t++)for(let r of seq(n,k)){let a=row(n,t,r);count++;if(a.J>=0)bad++;if(!x||a.J>x.J)x=a;if(!y||a.J*y.Z>y.J*a.Z)y=a;}return {k,count,bad,x,y};}
+function grades(){let out=[];for(let k=0;k<=6;k++){let w=k===3?[21,20]:k>=5?[2,1]:[1,1],score=v=>w[0]*(3*v.B-2*v.Z)+w[1]*(3*v.Q-2*v.Z);let a=[0,-Infinity,0,-Infinity,-Infinity],wn=[];
+ for(let n=1;n<=8;n++)for(let t=1;t<=Math.min(n,8-k);t++)for(let R of seq(n,k)){let v=row(n,t,R),J=score(v);if((k===3||k===4)&&n===t&&n===8-k&&R.length===k){let donor=score(row(n+1,n,R));a[2]++;a[3]=Math.max(a[3],donor);a[4]=Math.max(a[4],(7-k)*J+donor);if(donor>=0||(7-k)*J+donor>=0)wn.push({v,J,donor});}else{a[0]++;a[1]=Math.max(a[1],J);if(J>=0)wn.push({v,J});}}
+ out.push({k,w,a,wn});}return out;}
+console.log(grades());
+```
+
+### α after all true heads
+
+By late-head result α cannot strongly precede any actual head if b<a strong. Under no-balanced then every true head strongly precedes α. In their fixed original strong order, use actual cutoff at first C, both A before it. Pool real head positions within frozen active B follower tape; active head deadline is simply before its first genuinely requiring follower (or end). Both heads or all three must be retained if all physical followers active: absence exhausts that head's degree9 and forces it to precede first C/end. Raw comparison coordinates b<a, a<each head in order, each head<α, then each head/head forward comparison. Treat both absent upper Z; sufficient. For h2 nonnegative vector [3,5,0,1,2,3] gives exact max−3 over63 natural owner parameters (including one harmless extra synthetic empty B prefix). For h3 vector [1,3,0,0,1,1,1,2,0,1] gives max−2 over308. Standalone replay of literal head placement and A weak slots:
+
+```js
+function* par(h,n,F,v=[]){if(v.length===h){if(!n||v.some((r,i)=>(F>>i&1)&&r===0))yield v;return;}for(let j=0;j<=(F>>v.length&1?n:0);j++)yield* par(h,n,F,[...v,j]);}
+function* all(h,B,slot){let hp=Array.from({length:h},(_,i)=>3+i),C=[[2,0],...hp.map(p=>[0,p]),...hp.map((p,i)=>i<slot?[p,1]:[1,p])];for(let i=0;i<h;i++)for(let j=i+1;j<h;j++)C.push([3+i,3+j]);
+ function raw(W){let Q=W.length,out=C.map(()=>0),Z=0;for(let i=0;i<=Q;i++)for(let j=i;j<=Q;j++){let full=[...W];full.splice(j,0,1);full.splice(i,0,0);let idx=[];full.forEach((x,k)=>idx[x]=k);for(let r=0;r<C.length;r++){let [a,b]=C[r];if(idx[b]===undefined||idx[a]!==undefined&&idx[a]<idx[b])out[r]++;}Z++;}return out.map(x=>3*x-2*Z);}
+ yield {x:raw([]),n:0,F:0,v:[],empty:1};
+ for(let n=0;n<=B-1-h;n++)for(let F=0;F<1<<h;F++)if(n<B-1-h||F===(1<<h)-1)for(let v of par(h,n,F)){
+ let A=C.map(()=>0);
+ function feed(w,f,j){if(f===F&&j===n){const b=raw(w);for(let i=0;i<A.length;i++)A[i]+=b[i];return;}
+ for(let k=0;k<h;k++)if((F>>k&1)&&!(f>>k&1)&&j<=v[k])feed([...w,3+k],f|1<<k,j);
+ if(j<n&&v.every((r,i)=>!(F>>i&1)||(f>>i&1)||r>j))feed([...w,3+h+j],f,j+1);}
+ feed([2],0,0);yield {x:A,n,F,v};
+ }
+}
+
+for(let [h,w,m] of [[2,[3,5,0,1,2,3],-3],[3,[1,3,0,0,1,1,1,2,0,1],-2]]){let a=[...all(h,9,h)],mx=Math.max(...a.map(t=>t.x.reduce((s,v,i)=>s+v*w[i],0)));if(mx!==m)throw Error("score");console.log(h,a.length,mx);}
+```
+
+Therefore all actual two-/three-head A2/B9 with these true two roots and actual chain A2 yield a balanced pair; combine old unique-head route separately. The original cap, physical donor, and final literal prefix scores were independently verified; the displayed exact code is also replayed in this archive. The earlier partial j-slot evidence above is preserved for history and is not separately counted. No widening to B8 here.
