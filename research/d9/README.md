@@ -905,7 +905,7 @@ for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
 
 
 
-  **A1/B4恰两枚真实共极小的已审真OR。** [原两极小字面截帽、同一真尾合并和有限回放](https://github.com/YinzhuCheng/one-third-two-thirds/blob/432027fc3eb2fa8b77f5a5c5e04ddc1bed6634c6/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b4-two-common-minima-partial)已清裸三点反链、单边加孤、下叉、全链的整个恰两共极小母。裸上叉只余原真实强序互镜两类（两真共极小恰一等待相应B真头）。对这两类，删两真共极小后真正C余部若为空、恰一或恰二真实极小，亦均全清；最后双帽66真掩分格、30236个原矩、348真定向（此前等父对角色去重为315，并非计数差）、最大−52。此固定版本没有真实余部三/四极小结论，不算A1/B4整桶。
+  **A1/B4恰两枚真实共极小的整个条件母（已独审）。** [原两极小实际截帽、同一真尾、尾3/4证据](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b4-two-common-minima-complete)先清裸三点反链、单边加孤、下叉、全链整个恰两共极小母。裸上叉只余原全局强序互镜两类；除去原两真共极小后，实际C余部的真实极小数由宽4只能0..4，已各全清。末尾4是真578组、2217815实帽、22909固定全局方向、9个共享原整数价全重验，精确最大−417267570；尾3用独立真实262组，最大−21。结构化有限，不扩到原C有三／四真极小，也不计A1/B4整桶。
 
   **真A1共同祖理想。** [原秩的无宽/Δ转移](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-common-ancestor-ideal-transfer)只要求同一真实B下理想D被全部实际C等待。设m=|B|、r=|D|；固定D中原实名u，原\(K_D\)取u的D秩，则 \(E K_D/(m+1)\le P(a<u)\le E K_D/(r+1)\)。实际I弱孔下锁与真实FKG给上包。比较D强序的实际祖/后数，可用偶m而r≥m−2、奇m而r≥m−3的通用门。另有[A1/B9真D3/D4加实际秩窗的三个小余门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9c3f48698eb0268a253d9e1b9592e5f216216d27/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-small-common-ideal-rank-gates)，均非任意共同部。
 
@@ -919,6 +919,13 @@ for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
   **A1变真实支持理想与两/三头真帽。** [变D纸笔门](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-variable-actual-first-common-ideal)允许按实际首共名c换真实B前驱理想 \(D_c\)，固定被比较的实名v却不变。真全B秩下帽给1/3，\(D_c\)含v且真实大小r、内真v后继s满足r≤3s+2给2/3；不同共名不必同有一个v后继。附件有真W4Δ9、两种真实共首支持及同固定a/v的原字数。另[双头变支持帽](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-two-heads-variable-support-caps)和[三头真首后名等待≥两头或小实帽](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-three-heads-first-support)都在实际完整投影中用同一原价；不同真实首共窗可混，不宣任意支持入口。
 
   **A1/B3真无零h0，X恰五名对照Y真短二链。** [统一真五实名强序与有限原卷积](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h0-x5-short-chain-exact)允许真实X任内部关系及任真实D；原12870真彩字、4620个真实截帽池、21个固定强序，精确最大−65217，不枚举旧X内形键。与上述真唯一min纯母可重叠，非整个A1/B3。
+
+
+  **A1真实漏支持与联合固定锚。** [完整原首C cohort 的实际B-头漏支持价及并祖集](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-unsupported-head-cohort-and-collective-anchor)可把实际支持/不支持c的上包混回同一个实名。唯一实际共同漏时，支持门可到5（真实删c后整段孔合付，不是逐孔全正）。对已全原得上包的一组U，只需真实并祖理想规模≥ceil((m−1)/2)，沿全原强序定同一固定锚，得到下包；不用每窗换名。有真宽4Δ9旧首支持门不够的对照，不计新的完整尺寸。
+  
+  **A2/B4真三叶星、A2/B7部分真实K域。** [真星原671帽、α四个实强序位置](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-b4-true-three-leaf-star)三个固定相邻比较联合原清156/126/117/75，不用原根项；与真唯一B次极小的原门不同，不声称全B4。[A2/B7全真实迟头及三头](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-b7-late-all-three-head-partial)加旧唯一第二应用到真245形中的128形（55+73）。真双头只先接[原实际K总数0/1全域](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a2-b7-two-head-k01-partial)；不能用截内活K少偷代原实际有两K，不提前计A2/B7整桶。
+  
+  **A1/B3真唯一实内部极小名对的零释放法。** [真h≥3，或h2双实际活翼且各有唯一真极小](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d01682412d360df7c70511d12472eabe8280eb9b/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h2-h3-unique-live-minima)，用真实r倾斜与真η孔求和；h2空对翼只额外许存在实际D极小无X祖，其它空对翼不从本条推出。可与真h≥4旧全域路交叠而不重计。
 
 **真(2,3)早期互补分流（局部证明按[完整真OR](#w4-a2-b3-complete)回接）。** 规范A=a<α；B真链使用已有真唯一第二名证。若B为真叉b<x,y，用C每个实名对\(\alpha,x,y\)的原祖支持记真实掩码1/2/4，0..7八类；实际C边只能使支持增。任一漏集合R是这三真实互不比名的子集，C中同时漏R的诱导宽≤4−|R|（真反链可加上R）；每一名对C另漏至多6（真实核已耗三度）。对侧根仍有原\(\Pr(b<a)\ge55/136\)。此前真实祖集包含等门已经覆盖其相应子域；若这些包含均不适用，则须面对真掩码6出现（双腰真等待而漏α），或无6而掩码2、4同时出现（各一单侧真等待而漏α）。真共同窗、原单挡与内部真分量的已证回接可以交叠；其余几何未报整桶，不能把八类当八个独立等难测试。
 
