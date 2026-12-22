@@ -529,7 +529,7 @@ R/F/G分别是a在b前、a在x前、A第二名α在x前的原数。同纤维 \(\
  7/13\le\Pr(a<x)\le\Pr(J\le2)+\Pr(J=3,y<x)
  \le(7/4)r+(24/101)p<803/1212<2/3.
 \]
-这里原J2/J1≤3/4，条件同真实V的J3概率≤24/101均为此前已签四槽前移闭界；按真实原V重量付，不偷把B诱导序设均匀。故h2整真母闭。h3只有一个y专翼真后继s；若沿h4的实际冻结及同窗帽有\(k=a+q+p\le3\)，保真右y,s即可排同一强x。但k=4**真可发生**，没有第二真实y专翼名可用来加帽，故此h3残域未闭。这条B8残域不因B5另已闭整桶而终止，不用一枚a/x平衡的真反控冒充承重。
+这里原J2/J1≤3/4，条件同真实V的J3概率≤24/101均为此前已签四槽前移闭界；按真实原V重量付，不偷把B诱导序设均匀。故h2整真母闭。h3只有一个y专翼真后继s；若沿h4的实际冻结及同窗帽有\(k=a+q+p\le3\)，保真右y,s即可排同一强x。但k=4**真可发生**，没有第二真实y专翼名可用来加帽，所以不能只引用这个三名右帽；此真实B8的k4域现由下方完整原核接齐，不靠B5迁移。
 
 **A4/B8、h5的原分形备证：x的两个真私后继都漏y。** 保恰两真实次极小x,y及固定原强赢家x；x在B的两个严格真后继u,v均与y不比，u/v内先后任意。右y翼的真实后继都已耗A4+x,u,v七度。x至多一枚真实共名C*漏x，若有先冻结；C*不可能等左活名而截左（否则C*等x），其真实右帽仅让右侧更早。其余C都真等x，令L漏y、N非L而真漏所取真实最早右后继s，得q+p≤2。q+p≤1保真左x,u,v,L,N、右y,s，给≤2/3；q+p=2使后三真实右私名饱和为链，非特殊共同名真实等齐，取右真首两名，左五对右三≤5/8。用同一真实分段压缩、冻结中介与必要的活盖删除/联合恢复；按原冻结重数排真正强x。**恰一实际后继v真等y而另一u漏y也已独审。** u/v的实际内先后任意。若v还等某实际真右后继，选择v下真正极小s，冻v为真实共同右上帽的一项；右翼真度预算使q+p≤3，当≤2保左x,u及相应真实C名对右y,s，≤2/3；等3迫真实右三名为链且v等齐，选实际真首两名，帽≤5/8。若v不等任何实际y后继，v留在左，右度预算恢复q+p≤2；仅在原无冻结中介时删活的真盖\(y<v\)及可能\(y<N\)，其余真实关系（包含实际可能\(v<N\)）照旧，再联合恢复真实\(y<\min(v,N)\)，右截早、左真格递增重权；同原冻结量加回不升。可能唯一真实C*漏x时同前冻它，只让右真上窗提前，不造左帽。**此段只保0/1枚真等y的独立分形备证；现役上面的统一h5证明另已收2枚真等y。仍不算整尺寸桶。**
 
@@ -749,6 +749,95 @@ for(let d=1;d<=4;d++)console.log(0,d,ell0(d));
 for(let o=0;o<=2;o++)console.log(1,o,ell1(o));
 for(let o=1;o<=3;o++)console.log(2,o,ell2(o));
 for(let o=2;o<=4;o++)console.log(3,o,ell3(o));
+```
+
+</details>
+
+<a id="w4-a4-b8-b9-h3-exact"></a>
+**B8/B9两次头h3/k4的全部真实native门（已独审，结构化有限）。** 原A4真链、真末饱和；真实B根b、次两头x,y、唯一真右翼s及B8的四枚／B9的五枚真实x-native，\(D_B(s)=\{b,y\}\)。D9真k4时s与A4+x及四枚真实x后继漏s名恰九个真不比，任何实际C漏x都必须等s；O为所有实际漏s共同，都真等x。设\(\ell\)为真正等s的native数。B8有K1，O恰\(\ell\)枚，外O数从\(\max(0,\ell-1)\)至\(\ell\)，ℓ0..4共9格。B9有K0（每个真实A名已漏B9，实际共名全等A末），O恰\(\ell-1\)枚，只可ℓ1..5，五种真格。
+
+同一真底把四A和真实\(b,x,y,s\)顺次置前，后接全部真实native、O、及B8未由O占据的真实K。每真native的物理支持为“只等x”、“同时等y、漏s”、“等s从而等y”三档；依真支持递增给真拓扑标号，可在同档选择任何真实内序。O真等x漏s，可等y及真不等s的native，其真实C祖只在前O；按实际A祖前缀深1..3（K内）或4（K外）。若有其他K，它真等s且可漏x、保实际native祖；K仅一名，不能等实际O外祖。加入真正祖边只允许完全祖理想，真实底宽≤4、Δ≤9。B9没有普通K档，所有O真的等全A，层位按五枚native用\(5-\ell-n_y\)（不是B8的4阈）。
+
+容量先付：在真底I₀中取真实不比i,j，它们的全部严格祖都已在真底。原\(i\to j\)的真挡位个数至多
+\[
+ |D_{I_0}(j)\setminus D_{I_0}(i)|+
+ |\operatorname{Up}_{I_0}(i)\setminus\operatorname{Up}_{I_0}(j)|+
+ 9-\deg_{I_0}(j).
+\]
+最后一项扣除实际底内不可比度，支付任何真实底外i后继而不等j：它必与j不比（若先于j则在真实底理想内）。两真方向皆≤1时直接固定原i/j，不入有限前缀码。其余全沿[同一真实O尾与原前缀核](#w4-a4-b7-h3-exact)：底外第一真共名必等A末及s；保留原A4,b,y,s，反刨其它真正底极大，给实际前缀I。每个原尾真实权不负，用同一固定α/y，或原根，或全原x/y上清排真实强头；余少数按原\(\Phi_{\alpha/y}\ge\Psi_{\alpha/s}\)的双量，合全原再固定一对。每个实际底只选一次证门，不按原前缀动态改实名。以下[真底表示数,原容量解决数,真非空前缀池；α/y,原根,x/y上清,联合]；各签收格均零失败。B8先前无容量筛的ℓ0核35100真前缀、ℓ4的链专容量只作备查，不加计。
+
+```text
+B8 ℓ0 外0: 2760,447,28461; 1396,86,831,0
+B8 ℓ1 外0: 2019,246,22665; 1193,101,479,0
+B8 ℓ1 外1: 19299,4535,288497; 7230,583,6951,0
+B8 ℓ2 外1: 9284,1981,159943; 4278,950,2075,0
+B8 ℓ2 外2: 40275,11995,830643; 9230,1305,17591,154
+B8 ℓ3 外2: 9385,4701,156234; 988,2202,1472,22
+B8 ℓ3 外3: 25275,13164,522047; 338,1753,10020,0
+B8 ℓ4 外3: 1503,1148,14415; 0,302,53,0
+B8 ℓ4 外4: 3585,2924,36630; 0,173,488,0
+B8 合: 113385,41141,2059535; 24653,7455,39960,176
+B9 ℓ1: 815,105,8479; 367,0,343,0
+B9 ℓ2: 5938,1517,83670; 1647,0,2774,0
+B9 ℓ3: 12270,4391,225202; 1722,0,6085,72
+B9 ℓ4: 7266,5108,90298; 0,0,2158,0
+B9 ℓ5: 880,819,2719; 0,0,61,0
+B9 合: 27169,11940,410368; 3736,0,11421,72
+```
+
+<details>
+<summary>B8独立真生成／原前缀精确整数重放（展开）</summary>
+
+```js
+const solve=(ell,out)=>{let n=13+out, full=(1<<n)-1, mask=[0,1,3,7,0,16,16,80,0,0,0,0];let z=new Float64Array(full+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),as=z.slice(),vis=new Int32Array(full+1),sv=vis.slice(),serial=0,ups=[],suffix=full^223; suffix=full & ~(1|2|4|8|16|64|128);let stats=[0,0,0,0,0,0,0,0],which=[];
+function run(){ups=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=mask[j];b;b&=b-1)ups[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let b=mask[j]|ups[j],c=0;for(;b;b&=b-1)c++;if(n-1-c>9)return;}let deg=mask.map((v,j)=>{let k=0;for(let b=v|ups[j];b;b&=b-1)k++;return n-1-k;});let inc=mask.map((v,j)=>full^(v|ups[j]|1<<j));function w(R,k){if(!k)return true;for(let b=R;b;){let q=b&-b;b^=q;if(w(b&inc[31-Math.clz32(q)],k-1))return true;}return false;}if(w(full,5))return;stats[0]++;const pc=x=>{let k=0;for(;x;x&=x-1)k++;return k;};function block(i,j){return pc(mask[j]&~mask[i])+pc(ups[i]&~ups[j])+9-deg[j];}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((inc[i]>>j&1)&&block(i,j)<=1&&block(j,i)<=1){stats[1]++;return;}++serial;let a=1,r=1,x=1,g=1;
+function dp(I){if(vis[I]===serial)return;vis[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=as[I]=1;return;}let Z=0,A=0,R=0,X=0,T=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q);if(ups[j]&I)continue;let J=I^q;dp(J);Z+=z[J];if(j!==1||!(I&128))T+=as[J];if(j!==1||!(I&64))A+=ay[J];if(j!==0||!(I&16))R+=ab[J];if(j!==5||!(I&64))X+=xy[J];}z[I]=Z;ay[I]=A;ab[I]=R;xy[I]=X;as[I]=T;}
+function pool(I){if(sv[I]===serial)return;sv[I]=serial;dp(I);stats[2]++;let Z=z[I],A=ay[I],R=ab[I],X=I&32?xy[I]:0;a&=3*A>=Z&&3*A<=2*Z;r&=3*R>=Z&&3*R<=2*Z;x&=3*X<=2*Z;let T=as[I];g&=3*A<=2*Z&&3*T>=Z&&3*A-Z>=3*T-2*Z;for(let b=I&suffix;b;b&=b-1){let q=b&-b;if(!(ups[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);stats[a?3:r?4:x?5:g?6:7]++;}
+
+const A=d=>(1<<d)-1;
+function patterns(n){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let out=[];for(let s=0;s<(1<<pairs.length);s++){let p=Array(n).fill(0);for(let k=0;k<pairs.length;k++)if(s>>k&1){let [i,j]=pairs[k];p[j]|=1<<i;}let ok=true;for(let j=0;j<n;j++)for(let i=0;i<j;i++)if(p[j]>>i&1)if(p[i]&~p[j])ok=false;if(ok)out.push(p);}return out;}
+const BP=patterns(4),OP=patterns(ell);function proper(m,f,t){for(let i=f;i<t;i++)if((m>>i&1)&&(mask[i]&~m))return false;return true;}
+for(let ny=0;ny<=4-ell;ny++)for(let B of BP){let ok=true;for(let j=0;j<4;j++){let l=j>=4-ell?2:(j>=4-ell-ny?1:0);mask[8+j]=48|(l?64:0)|(l===2?128:0)|(B[j]<<8);if(!proper(mask[8+j],8,8+j)){ok=false;break;}}if(!ok)continue;let ts=[];for(let d=1;d<=4;d++)for(let y=0;y<2;y++)for(let u=0;u<1<<(4-ell);u++){let m=48|(y<<6)|(u<<8)|A(d);if(proper(m,8,12))ts.push([d,m]);}
+function go(start,U){if(U.length<ell){for(let i=start;i<ts.length;i++)go(i,[...U,ts[i]]);return;}
+if(U.filter(([d])=>d===4).length!==out)return;
+for(let O of OP){let legal=true;for(let i=0;i<ell;i++){mask[12+i]=U[i][1]|(O[i]<<12);if(!proper(mask[12+i],12,12+i)){legal=false;break;}}if(!legal)continue;
+if(out!==ell){run();continue;}
+for(let d=1;d<=3;d++)for(let x=0;x<2;x++)for(let w=0;w<16;w++){mask[12+ell]=208|(x<<5)|(w<<8)|A(d);if(proper(mask[12+ell],8,12))run();}
+}
+}
+go(0,[]);
+}
+return stats;};
+for(let ell=0;ell<=4;ell++)for(let out=Math.max(0,ell-1);out<=ell;out++)console.log([ell,out,solve(ell,out)]);
+```
+
+</details>
+
+<details>
+<summary>B9独立真生成／原前缀精确整数重放（展开）</summary>
+
+```js
+const solve=(ell)=>{let out=ell-1,n=13+out, full=(1<<n)-1, mask=[0,1,3,7,0,16,16,80,0,0,0,0,0];let z=new Float64Array(full+1),ay=z.slice(),ab=z.slice(),xy=z.slice(),as=z.slice(),vis=new Int32Array(full+1),sv=vis.slice(),serial=0,ups=[],suffix=full^223; suffix=full & ~(1|2|4|8|16|64|128);let stats=[0,0,0,0,0,0,0,0],which=[];
+function run(){ups=Array(n).fill(0);for(let j=0;j<n;j++)for(let b=mask[j];b;b&=b-1)ups[31-Math.clz32(b&-b)]|=1<<j;for(let j=0;j<n;j++){let b=mask[j]|ups[j],c=0;for(;b;b&=b-1)c++;if(n-1-c>9)return;}let deg=mask.map((v,j)=>{let k=0;for(let b=v|ups[j];b;b&=b-1)k++;return n-1-k;});let inc=mask.map((v,j)=>full^(v|ups[j]|1<<j));function w(R,k){if(!k)return true;for(let b=R;b;){let q=b&-b;b^=q;if(w(b&inc[31-Math.clz32(q)],k-1))return true;}return false;}if(w(full,5))return;stats[0]++;const pc=x=>{let k=0;for(;x;x&=x-1)k++;return k;};function block(i,j){return pc(mask[j]&~mask[i])+pc(ups[i]&~ups[j])+9-deg[j];}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((inc[i]>>j&1)&&block(i,j)<=1&&block(j,i)<=1){stats[1]++;return;}++serial;let a=1,r=1,x=1,g=1;
+function dp(I){if(vis[I]===serial)return;vis[I]=serial;if(!I){z[I]=ay[I]=ab[I]=xy[I]=as[I]=1;return;}let Z=0,A=0,R=0,X=0,T=0;for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q);if(ups[j]&I)continue;let J=I^q;dp(J);Z+=z[J];if(j!==1||!(I&128))T+=as[J];if(j!==1||!(I&64))A+=ay[J];if(j!==0||!(I&16))R+=ab[J];if(j!==5||!(I&64))X+=xy[J];}z[I]=Z;ay[I]=A;ab[I]=R;xy[I]=X;as[I]=T;}
+function pool(I){if(sv[I]===serial)return;sv[I]=serial;dp(I);stats[2]++;let Z=z[I],A=ay[I],R=ab[I],X=I&32?xy[I]:0;a&=3*A>=Z&&3*A<=2*Z;r&=3*R>=Z&&3*R<=2*Z;x&=3*X<=2*Z;let T=as[I];g&=3*A<=2*Z&&3*T>=Z&&3*A-Z>=3*T-2*Z;for(let b=I&suffix;b;b&=b-1){let q=b&-b;if(!(ups[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);stats[a?3:r?4:x?5:g?6:7]++;}
+
+const A=d=>(1<<d)-1;
+function patterns(n){let pairs=[];for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)pairs.push([i,j]);let out=[];for(let s=0;s<(1<<pairs.length);s++){let p=Array(n).fill(0);for(let k=0;k<pairs.length;k++)if(s>>k&1){let [i,j]=pairs[k];p[j]|=1<<i;}let ok=true;for(let j=0;j<n;j++)for(let i=0;i<j;i++)if(p[j]>>i&1)if(p[i]&~p[j])ok=false;if(ok)out.push(p);}return out;}
+const BP=patterns(5),OP=patterns(out);function proper(m,f,t){for(let i=f;i<t;i++)if((m>>i&1)&&(mask[i]&~m))return false;return true;}
+for(let ny=0;ny<=5-ell;ny++)for(let B of BP){let ok=true;for(let j=0;j<5;j++){let l=j>=5-ell?2:(j>=5-ell-ny?1:0);mask[8+j]=48|(l?64:0)|(l===2?128:0)|(B[j]<<8);if(!proper(mask[8+j],8,8+j)){ok=false;break;}}if(!ok)continue;let ts=[];for(let d=4;d<=4;d++)for(let y=0;y<2;y++)for(let u=0;u<1<<(5-ell);u++){let m=48|(y<<6)|(u<<8)|A(d);if(proper(m,8,13))ts.push([d,m]);}
+function go(start,U){if(U.length<out){for(let i=start;i<ts.length;i++)go(i,[...U,ts[i]]);return;}
+if(U.filter(([d])=>d===4).length!==out)return;
+for(let O of OP){let legal=true;for(let i=0;i<out;i++){mask[13+i]=U[i][1]|(O[i]<<13);if(!proper(mask[13+i],13,13+i)){legal=false;break;}}if(!legal)continue;
+run();
+}
+}
+go(0,[]);
+}
+return stats;};
+for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
 ```
 
 </details>
@@ -5164,7 +5253,7 @@ f5v7.a77q.7293.0.a2gx.0.0.1wh0.1d89.3p1r.0.8md9.73bc.drsl.0.9cau.hn50.3dpr.0;
   这14是按上述粒度的真合同数，既非历史4,672个键，也不是14个独立定理或14个有限核。每项保原载荷和同一实名真参考，部分叶仍用明确Γ系数、固定物理端位与先后拆分承重；没有历史键覆盖表、旧号签或逐原型签色承重。[四真极小源的真假对照](https://github.com/YinzhuCheng/one-third-two-thirds/blob/8811defe1f7aa5a51313c460cfe088086234e46d/research/d9/D9_W4_FOUR_MINIMA_FIXED_REFERENCE_PAPER_2026-12-12.md#L3-L47)同样应分开真定理和末尾历史入账。
 - **共同根势（新独审接口，既有WEIGHT的实例）。** 在统一原order polytope下固定真实全部尾坐标。根独立均匀于各自真实上限 \([0,T_i]\)，尾的原边际权是 \(\prod_i T_i\)。若每枚真第二层名至少等k−1枚根，真实首尾T至多漏一根h，令 \(d_i=E[1_{h=i}(1-T/T_i)]\)（未漏为零），则 \(2\Pr(i<j)-1=d_j-d_i\)，\(d_i\ge0,\sum d_i<1\)。以这些原期望一次选固定最近根对，k=3得严格 \((1/3,2/3)\)，k=4得严格 \((5/12,7/12)\)：k个已排序非负势的最小相邻差小于 \(2/[k(k-1)]\)。该局部逻辑无宽/Δ限制；无尾各半。在k=4时还可有原坏首尾事件（实际首尾漏≥2根），若原质量 \(\vartheta\le1/5\)，只在好项计算不归一势且总和 <\(1-\vartheta\)，给同一固定对总有号价绝对值 <\((1-\vartheta)/6+\vartheta\le1/3\)。坏项不能冒作同一势差，也不能按尾词换选择的固定对。四根这些是更一般/锐界的简化，不是新增整域覆盖。 **三根D9坏重充分门：** 好真实外词两根窗等首尾\(x_1\)，第三窗\(x_q\)，q≤8（两根已花度，含真末哨）；原三窗乘权把 \(x_1/x_q\) 倾成 Beta(3,q−1)，q=1作常数1。故好项势和≤\((7/10)(1-\vartheta)\)，最近固定对加实际坏项后有号价≤\(7/30+23\vartheta/30\)，所以\(\vartheta\le3/23\)也是局部原平衡。但\(\vartheta\)必须是全原均匀扩张的真实事件概率，不是真坏第二层实名占比。而且有更准的同一原门：分真实尾词w，用原恢复量 \(Z_w\) 及同一固定根对。记 \(Z=\sum_w Z_w\)、\(Z_{\rm bad}=\sum_{w\ \rm bad}Z_w\)、\(D_{\rm good}=\sum_{w\ \rm good}Z_w(1-3/(q_w+2))\)（全等窗项为0）。好项固定最近对的原有号量≤\(D_{\rm good}/3\)，坏项至多\(Z_{\rm bad}\)，故 \(3Z_{\rm bad}+D_{\rm good}\le Z\) 即足。真宽4九点例：三根a,b,c，尾有四个互不比的真链，长1,1,2,2，首的根祖分别\(\{a\},\{a,b\},\{a,c\},\{b,c\}\)，链内后续继承相同根祖。原不可比度≤8；冻结180个真实尾交织，原三截止秩p≤q≤r给恢复量 \(p(q+1)(r+2)\)（原三窗矩的Γ归一和\(9!/6!\)抵消）。坏秩(1,2,2)/(1,2,3)/(1,2,4)的原质量144/225/54；好秩(1,1,2)/(1,1,3)/(1,1,4)原质量864/360/72，故 \((Z,Z_{\rm bad},D_{\rm good})=(1719,423,396)\)，1665<1719，虽然坏率47/191已超粗门3/23。只示范原权充分门，不替代三根原分流穷尽。
 
-**固定指标（不作全宽解析率）。** 首层的三项真极小数入口中，3根、4根已接齐，2根仍分解。对于恰两根，只以重命名将真实私侧大小排成 \(1\le a\le b\le9\)（不假定自同构）。固定45个互斥尺寸桶全真非空：两不交长度a,b链上再序和四枚真顶反链，原宽4、\(\Delta=\max(a,b,3)\le9\)，私侧大小不变。无旧键有整桶证明的保守下限 **25/45=55.56%（仅双根尺寸桶）**：a,b≥5十五桶是末私名界，1..4四个同尺寸桶是真首共同名界，(1,2)真单私名删回的\(T\in[2,3]\)给根率[1/3,1/2]；另有[真(4,5)全部OR](#w4-a4-b5-complete)、[真(3,4)全部OR](#w4-a3-b4-complete)、[真(3,5)全部OR](#w4-a3-b5-complete)、[真(4,6)全部OR](#w4-a4-b6-complete)与[真(4,7)全部OR](#w4-a4-b7-complete)五整桶独立复核。另20桶只是尚未核到覆盖整桶的原证明，不等于20个「未证明」或20等难题；所有局部已签子域不计入25，不与三/四根数、历史键账或真结构规模相加。
+**固定指标（不作全宽解析率）。** 首层的三项真极小数入口中，3根、4根已接齐，2根仍分解。对于恰两根，只以重命名将真实私侧大小排成 \(1\le a\le b\le9\)（不假定自同构）。固定45个互斥尺寸桶全真非空：两不交长度a,b链上再序和四枚真顶反链，原宽4、\(\Delta=\max(a,b,3)\le9\)，私侧大小不变。无旧键有整桶证明的保守下限 **27/45=60%（仅双根尺寸桶）**：a,b≥5十五桶是末私名界，1..4四个同尺寸桶是真首共同名界，(1,2)真单私名删回的\(T\in[2,3]\)给根率[1/3,1/2]；另有[真(4,5)全部OR](#w4-a4-b5-complete)、[真(3,4)全部OR](#w4-a3-b4-complete)、[真(3,5)全部OR](#w4-a3-b5-complete)、[真(4,6)全部OR](#w4-a4-b6-complete)、[真(4,7)全部OR](#w4-a4-b7-complete)、[真(4,8)全部OR](#w4-a4-b8-complete)与[真(4,9)全部OR](#w4-a4-b9-complete)七整桶独立复核。另18桶只是尚未核到覆盖整桶的原证明，不等于18个「未证明」或18等难题；所有局部已签子域不计入27，不与三/四根数、历史键账或真结构规模相加。
 
 **几个固定尺寸桶的真入口（不另计分母）。** 下列是原构形必须走的粗分流；同一真模型可被几种已签终止覆盖，余域只指尚未接上完整原证，不等于不平衡。
 
@@ -5198,6 +5287,12 @@ f5v7.a77q.7293.0.a2gx.0.0.1wh0.1d89.3p1r.0.8md9.73bc.drsl.0.9cau.hn50.3dpr.0;
 <a id="w4-a4-b7-complete"></a>
 **(4,7)两个实际私侧尺寸的整桶（已独立复核）。** 与真(4,6)同一实际A运输先导，未被运输的A真菱形沿整门，余真A四链且末度9。B删真根后实际宽≤3（否则任一实际A私名补四个真B反链成五反链），有1、2或3枚真次极小。1用原唯一第二真门，3用[宽无关二逆置换的真三头容量应用](#w4-a4-three-head-saturated-xy)，完全不分T/P/Q。2如头对本已平衡就止，否则固定原强x：实际\(h=|B\setminus\uparrow x|\)由真下集与D9给2..6，h2或h≥4用原B5–7整门，h3的真实k≤3用同一真左压缩/右帽及实际跨边放回，k4用[全部13真格及独立前缀核](#w4-a4-b7-h3-exact)。因此不需假真K全等B、不需另加外共关系；这一真尺寸计入双根整桶一次，结构化有限仍在两头的最后门承重。不是(4,8)或B≥8其余尺寸的结论。
 
-- **(4,8)**：A有至少两真实末名或真末度≤8用原运输；其余A唯一真末饱和、A真四链或真菱形，后者已完整。对余真A链，B删根有1、2、3个真实极小（跨侧使B宽≤3）；1由真唯一第二闭；2固定头对若无平衡，在真强赢家x下必要h=2..6，2/4/5/6全闭，3先用真k≤3模块；k4已接K真等x且只漏0/1B的旧有限窄迁移，以及K真漏x但等s下d2/3的真实53标量／d1且余C全等B的无表门，仍未全闭。3头若无平衡沿真强首无独后继主门或唯一T与确切S/R真守卫；真(2xy,0y)/(1xy,1y)是必要残域而非终止。消去此真(4,8)的局部余域前，不随其它已闭尺寸桶一起升整桶。
+<a id="w4-a4-b8-complete"></a>
+**(4,8)真私侧整桶（已独立复核）。** A运输、真A菱形、真B唯一第二和真三头分别走前述完整门；真B四次头因与实际A一真名全跨不比而不可能。余只有真四链A／真两头B；h2的原前二/三槽，h4/5/6的同窗实际三帽放回，h3且k≤3的真实左四/右二压缩，以及[真h3且k4的全部9个实际O分格](#w4-a4-b8-b9-h3-exact)覆盖，按实际前缀不重复选票。原末度与B实际K形不需要其它限制。
+
+<a id="w4-a4-b9-complete"></a>
+**(4,9)真私侧整桶（已独立复核）。** 同一真实A运输、菱形、真一头、真三头门和宽4真实漏四头证明；每个真实A名均已漏完整B9，真K空。真两头h2由原前二/三槽（真先C者亦必等全A）；h3且k≤3同真实左压缩，k4为[ℓ1..5全部真格](#w4-a4-b8-b9-h3-exact)。真h≥4的原三帽可转：若真右s仅留k≤3左名即照旧；k4时s真实饱和，其他真y专名皆等s，取其中真最早t。四个真实左后名都和t不比（若t在其中任一前则该名等s，反则t等x），t也因A4+x+这四名而饱和；所有实际冻结的x后继都真等s,t，故与真右y,s,t共享原上帽，真右额外截早、真左保原外下锁，得5/8的固定原上包。B9真C*漏x仍冻，不得假作共帽。至此各真正h都闭。
+
+**A4作为较小真私侧的6/6。** 真(4,4)原首共同名同尺寸门，真(4,5)、真(4,6)、真(4,7)、真(4,8)、真(4,9)各完整。新加的只有最后两真尺寸，旧四桶不重复计；这是固定A4整行，不是整个宽4。B8/B9仍有真两头h3/k4结构化有限核。
 
 **未接范围和工作口径。** 先找上述A4门和已接小侧原源的互补几何及可固定的非根比较；三/四根已接齐原证明，本阶段全域待接集中在恰两真根。这一轮六席都在宽4：Guard核总分流并做(2,3)；Twin已接三/四真极小的原分流，现做(1,3)；One做(3,4)等三私小侧；Adj做(4,8)等四私小侧；Route独审；馆员统一固化，统筹统一合账。宽5暂不另开工作，未独审的晚支候选不入现役。进度分别报告已审原分流、无旧键闭合的真子域，以及选定旧路线仍实际承重的自然有限核；未确证者单标待核。暂用这三个可核指标，不报全宽比例；待无键且统一口径的规范两根OR、空域证明和整桶闭合/去重都核定，再单列粗桶解析覆盖（不把每桶同难、更不当成真实偏序比例或历史原键退役率）。允许证明交叠、不允许遗漏；历史P/F/U与此处原域进度各自保留，原稿、原账和主分支不变。
