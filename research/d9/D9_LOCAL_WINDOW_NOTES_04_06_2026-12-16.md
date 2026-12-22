@@ -25887,3 +25887,21 @@ H/Z\le 6\sum(a_i+c_i)+F_{s,v_0}+G_{u_0,t}
 =3.552+4.950-1.030=7.472.
 \]
 全式守原 \(Q\)、原角色阈及真实 15 门，没有用新路径重配两端，也没替旧纸本扩大可行域。原 20/03 的旧局部 Bernstein 张量在此真守卫具有一条独立**结构化有限**替代路线，仍有显式精确 Γ 证据；不是全纸笔、全 207 或形式评级变更。本章未加入新的原未裁 \(D,Q,15\) 见证。
+
+### 双同深原守卫的同路预算与反链（历史定向几何量 207，不是新键）
+
+**33/33 末笔。** 原真双左30、双右03、两实名浅混 \(A,B\in\{11,12,21\}\)，仍在[双同深母本 L3–32](https://github.com/YinzhuCheng/one-third-two-thirds/blob/4ae503a556cd7112b12376c0425c4e9deca8abb8/research/d9/D9_W6_TWO_SHALLOW_MIXED_OPPOSITE_TWINS_NO_ANCHOR_PAPER_2026-12-12.md#L3-L32)的原反证域：真实宽6、\(\Delta\le9\)、无 \(00\)，未裁原 15 门和固定实名 \(Q\)，原 \(q\)、权 \(5,6,6,6,5\) 不变。原 \(r=.001,l=.203,v=.001\)。[正内九型 \(e_{CA}<0\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/368909c27dc4d3f561fef0068a7c25059bb0862e/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L24997-L25096) 与[反内九型 \(e_{AC}\le.204\)](https://github.com/YinzhuCheng/one-third-two-thirds/blob/2c168ba4d80855ac0ee93c83377678c25933056c/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25163-L25253)（单型依该章原反链）给原纯混内 .002/.204；真物镜保持同一 33/33 域并逆**整条原 \(Q\)**，且另混原名按九个有序型实际代入，才给对应左内价。纯纯和混混在原同权原势下恒零，真同窗名仍不合。
+
+首 \(A\to B,A\to X\) 见[同原起点价格 L25102–42](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d9834be3f6f1d18a1a5dadbc6e0c7d7c2a7e8586/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25102-L25142)，首 \(X\to A\) 见[八型及一硬支 L25255–25325](https://github.com/YinzhuCheng/one-third-two-thirds/blob/d26b0d27508179d066071cb34e9f2213a6405c01/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25255-L25325)，硬支可另用[全域枢轴及逐真图几何旁证 L25327–97](https://github.com/YinzhuCheng/one-third-two-thirds/blob/f4a371bf7cc7db4d00ab5826788352b46a681581/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25327-L25397)，不混两账。其余真实首口，设 \(p=M_{XC}/Z\in[0,1]\)、\(d_X=(1+p)/2,d_C=(1-p)/2\)。纯 CC、XX、XC、CX 的原 \(F\) 分别为 \(.558-3p,\ 1.770+3p,\ .558+2p,\ 1.770-2p\)，过 .558/4.770/2.558/1.770（CC、XX 各为两真同型实名）。首 CA 用同权 \(F=-m_{CA}+6d_C+6e_{CA}-1.230\le2.770\)；首 AC 用实际 X 两端均不晚于 A 的同分位耦合 \(m_{AC}\le p\)，故 \(F=5m_{AC}+3-3p-1.230\le3.770\)。这些是同一原首价，不改变相邻门。
+
+所有原 \(F\le5.130\)。真物镜与逆整原 \(Q\) 给 \(a'_{\bar i}=c_i,c'_{\bar i}=a_i,d'_{\bar i}=1-d_i\) 及 \(G_{ij}=F'_{\bar j,\bar i}-6\le-.870\)，不重选首末；原中央三边行列与真实位复原给 \(H/Z\le24(r+l+v)+F+G=4.920+5.130-.870=9.180\)。此首尾补项由 route 独核；既有若干同权精确 Γ 矩仍承重。
+
+**历史同一入口的反链。** [原分割 L12174–89](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9fc4d788/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12174-L12189) 的“无深1、两翼都真同深双纯”只在原反证守卫。若一翼重复真40或真04，纯满同窗使两个实名都无外漏额且 \(t\) 相同，原双向阻挡上包 \(4-\min(a_i,a_j)-\min(b_i,b_j)+t_i-t_j=0\)，不能通过该对原门：不是说 W6 真 D9 中没有这种 poset。故左右深度只各取2、3，以下是历史定向几何量 \(33+49+49+76=207\) 的原分割反链：
+
+|两翼真同深|同原路径的结构化替代|原 \(H/Z\) 帽|
+|---|---|---:|
+|22/22（双20/双02）|[反内与同路合账 L25529–99](https://github.com/YinzhuCheng/one-third-two-thirds/blob/9285ca043c8ec5b984ec80a4e71d807663dd8bb0/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25529-L25599)|5.952|
+|双20/双03；及物理镜双30/双02|[左内另证与同路合账 L25821–89](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6d90ad8cc1b48d4c4a8c7ec6006314c717f11b71/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L25821-L25889)，物镜必须逆整原 \(Q\)|7.472|
+|33/33（双30/双03）|本节补齐原首末与原内计价，同上方三项真反链|9.180|
+
+只补原 Notes 的同一守卫反链，不新增目录、原键或等级。三配的相应真域有独立结构化替代，不称每项都无确矩，也不扩至其它双混分支或整个 W6。
