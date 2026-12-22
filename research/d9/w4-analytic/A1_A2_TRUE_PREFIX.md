@@ -4717,3 +4717,16 @@ All A_j≥0, from m(m+1)−d(2m−d)=(m−d)^2+m>0. For E>3d drop the last sum a
 For d≥3 and E∈[6,3d], failed stem lower is Σ_{j<d}(d−j)p_j>d−E/3. The positive ratio A_j/(d−j) increases with j by the same inequality (m−d)^2+m>0. Let L=A_2/(d−2); subtract 2E/3 from the numerator and majorize by the linear function
 m−Ld+E[L/3−2K/(3(m+1))−2/3].
 At E=6 its value is (2d+4)/(m+1)−4<0; at E=3d it is m−2d(2m−d)/(m+1)≤0. Both endpoints prove the whole interval. In all tails, min(t,rank_B v)≥t(d+1)/(m+1), hence original probability at least 1/3 by m≤3d+2. The same v was fixed using the original strong law; no conditional choice. B9 specialization (m,d)=(9,3) has its own directly auditable previous statement.
+
+
+<a id="w4-a1b9-common-qhead-no-rmin"></a>
+## B9 genuine common Q-head with no minimum support size (independently signed; Dec 23 JST)
+
+Let the actual A side consist of a alone, and the actual B side consist of nine labels with unique root b and unique second p. Thus p precedes all seven remaining B labels Q. Let the intersection D of actual B-supports of all C-minima contain at least three names. By transitivity this is a true common ideal containing b,p and some actual Q-minimum s. Each actual full exterior word after deleting a admits t actual a-insertion gaps, where t is one plus the number of B labels before the first actual C (10 when C is empty). In every exterior t>=4, since b,p,s precede C. Let E be the mean of t under the uniform exterior law; original law on exteriors has Radon–Nikodym weight t/E. For each actual B name v the favorable count for a<v is exactly min(rank_B(v),t), hence its original probability is the uniform exterior mean of this count divided by E.
+
+Suppose no actual pair is balanced. For E<=6, b,p common give P(a<p)=2/E in [1/3,2/3]. If 6<E<=9, genuine s is common; restore s into its actual consecutive legal gaps after b,p while t remains constant (all placements before actual first C). The s-rank expectation is at most (3+t-1)/2. Consequently P(a<s)<=1/2+1/E<2/3 while rank floor3 gives P(a<s)>=3/E>=1/3.
+
+For E>9, the original >2/3 orientation of each pair is a strict total order under no balance: if x beats y and y beats z, a union bound gives P(x<z)>1/3, forcing >2/3. Take v the second Q label in that actual strong order, and w0 its unique preceding Q label. For every one of the other five Q names w, P_orig(w<v)<1/3. Since t<=10,
+E_uniform[t 1_(w not before v)] > 2E/3, whence P_uniform(w<v)<1-E/15. Therefore E_uniform rank_B(v)<=3+1+5(1-E/15)=9-E/3<2E/3, proving original a<v upper. Pointwise min(rank_B(v),t)>=3+1_(w0<v), since t>=4; its original probability is at least (3+P_orig(w0<v))/10>11/30. The fixed actual a,v is balanced, contradiction.
+
+This pure proof requires neither width nor incomparability degree nor r_min, and no historical key, numerical sign check, or choice of pair per exterior. The independent audit checked genuine C-min intersection, the actual t floor, strict order transitivity, both measure conversions, upper and lower bounds. It absorbs the narrower common ideal D>=4 and the one-/two-outside near-stem gates when s is genuinely common. No count is inferred from this theorem alone.
