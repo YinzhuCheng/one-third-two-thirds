@@ -1585,3 +1585,195 @@ Whenever the fixed v is before first C there are at least 3+x favorable a slots,
 All actual singleton-C cases are consequently closed in this one-head A1/B9 scope. More generally so are all actual nonempty C with identical literal B-support ideals, without restrictions on C's internal order or size. If the common support size r≤3 use the already-pinned [true union ≤3 proof](#a1-b9-actual-support-union-at-most-three). If r=4 or 5 use the aggregate gate with U=D. If r≥6 take the fixed fourth name of the actual strict strong D order; the same common-ideal rank bounds with its two true ancestors b,p give E(rank_D)≥11/3 and ≤(r+8)/3. Original P(a<v) is then ≥(11/3)/10 and ≤(r+8)/(3(r+1))≤2/3. These are genuine support guards, not a complete A1/B9 bucket.
 
 **Variable-support control.** Real order of names `[a,b,p,x,z,y,w,t1,t2,t3,c,d]` with complete strict masks `[0,0,2,6,14,6,38,6,134,390,63,111]`. Here p branches to x<z, y<w and t1<t2<t3; c awaits a,z,y, and d awaits a,x,w (and their actual ancestors). The two actual C minima have distinct support ideals, R=6, |D|=4, k=2. Exact original width 4, maximum incomparability degree 9, original Z=13104 and N(a<x)=N(a<y)=6624. Thus the variable-support proof is not merely the identical-support special case.
+
+
+<a id="a1-b6-actual-common-minima-at-most-two"></a>
+## A1/B6: empty C, and exactly one or two actual C-minima
+
+Here A={a}; B consists of an actual root b and five private names. All true B names are incomparable with a. The stripped five-point width≤3 B shapes give 55 true types (15 unique second, 26 two heads, 14 three heads), each realizable at width four and D9 by an added common top antichain. The 55 shape types are input to the two support guards; this is **not** the original full size bucket.
+
+For empty C, a has seven uniform true insertion gaps in every B word. Under no balance let v be the fixed third B name in the strict global B strong order, so b is before v and the other earlier name is before v with probability at least 2/3. Every one of the three later names precedes it with probability at most 1/3. Hence E(rank_B(v))∈[8/3,4], giving the fixed balanced pair `P(a<v)∈[8/21,4/7]`.
+
+For actual C-min count h=1 or 2, use all 55 shapes including the 15 with unique true B second. Use the same full-actual-C deletion/ideal-cap principle as [A1/B5](#a1-b5-full-original-common-minima-or), except the strong order **is not** required to put a immediately after b. The true root swap gives b before a strongly under no balance. Each B name with true B rank floor at least three has P(a<u)≥3/7: a has at most seven slots before first C; either u precedes first C and there are at least three favorable slots, or all a slots precede u. These are the only extra strong-order prerequisites used here, and are not inserted into the physical linear-extension recurrence. The original B heads can appear on either side of a in the global strong order. C-min support masks are real ideals, and true edges are retained. Root and genuine earliest C-min caps are 0, all other caps use the actual upper deadline, no added inversions. For every fixed original order, all accepted integer weights are nonnegative and nonzero. The maximal exact oriented pressure is ≤0 before summing original fibers. This independently proves both count guards, in the structured-finite grade.
+
+| Actual C-minima h | Parent-mask groups | Physical cap rows | Raw global strong orders | Role duplicates | Exact fixed proofs | Independent cap×order scores | Max |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 600 | 132,099 | 51,575 | 21,563 | 30,012 | 9,377,438 | 0 |
+| 2 | 3,611 | 3,785,444 | 1,008,000 | 415,292 | 592,708 | 752,952,831 | 0 |
+
+Original C-min count 3/4 is not asserted. The compiler below is deliberately published with those compiler parameters out of scope for the conclusion.
+
+### Original executable and portable independent verifier
+
+Save the C++ as `w4_A1B6_Cmin.cpp`. Compile with `g++ -O3 -std=c++17 -DHC=1 w4_A1B6_Cmin.cpp -o replay`, run `./replay 0 99999 > w4_A1B6_Cmin1.txt`; then rebuild with `-DHC=2` and run ranges [0,1806) and [1806,3611) into `w4_A1B6_Cmin2_part0.txt` and `w4_A1B6_Cmin2_part1.txt`. Verified HC1 source SHA-256 `b456ca0ba959b44d200aed2a872db3e17667160678031ea021a147ccbee833bf`, output SHA-256 `78554827ff72145ca3c6405130d1ff6fc0819fccf98269a40433678a08d8fe69`. The exact replayer below operates on the same original proof sources via a separate later-label ideal recurrence.
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+using ll=long long;
+#ifndef HC
+#define HC 3
+#endif
+constexpr int n=7+HC, M=(1<<n)-1, P=n*(n-1)/2;
+using Row=array<ll,P+1>;
+vector<pair<int,int>> pairs; int pi[n][n];
+vector<int> base, O0={1};
+vector<pair<vector<int>,vector<int>>> groups; map<string,vector<ll>> coeff;
+string key_of(const vector<int>&O){int map[n];map[0]=0;map[1]=1;int k=2;for(int i:O)if(i>=2&&i<=6)map[i]=k++;k=7;for(int i:O)if(i>=7)map[i]=k++;string s;for(int x:O){if(!s.empty())s+=",";s+=to_string(map[x]);}return s;}
+void select_groups(vector<int> ms,const vector<int>& masks,int k){
+ if(ms.size()==HC){vector<int>D=base;D.insert(D.end(),ms.begin(),ms.end());for(int i=0;i<n;i++){int misses=0;for(int j=0;j<n;j++)if(i!=j&&!(D[i]>>j&1)&&!(D[j]>>i&1))misses++;if(misses>9)return;}for(int m=0;m<=M;m++)if(__builtin_popcount((unsigned)m)==5){bool aa=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&m)){aa=false;break;}if(aa)return;}groups.push_back({base,ms});return;}
+ for(int i=k;i<(int)masks.size();i++){auto next=ms;next.push_back(masks[i]);select_groups(next,masks,i);}
+}
+struct Edge {int dest,k;vector<int> p;};
+struct Test {vector<int> order;string key;array<ll,P> a{};ll c=0,mx=LLONG_MIN;array<int,n> arg{};Row witness{};};
+set<string> seen_orders;
+struct Work {
+ vector<Row> rows; struct RH {size_t operator()(const Row&r)const{size_t h=0;for(ll x:r)h=(h*1000003)^hash<ll>{}(x);return h;}}; unordered_set<Row,RH> seen_rows;
+ vector<int>D,ideals;int ix[M+1],caps[n]{},bounds[n],lim[n],qz;
+ vector<vector<Edge>> edges;vector<Test> tests;
+ ll raw_rows=0, groupMax=LLONG_MIN;
+ vector<ll> F,G; 
+ void ins(vector<int> o,int mask){
+  if((int)o.size()==n){Test t;t.order=o;t.key=key_of(o);auto co=coeff.count(t.key)?coeff.at(t.key):vector<ll>(P,1000000/P);int h=0;for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=o[p],b=o[q],idx=pi[min(a,b)][max(a,b)];ll w=co[h++];t.a[idx]+=(a<b?3:-3)*w;t.c+=(a<b?-2:1)*w;}tests.push_back(move(t));return;}
+  for(int i=0;i<n;i++){if((mask>>i&1)||(D[i]&~mask))continue;if(i>=2&&i<=6&&__builtin_popcount((unsigned)D[i])>=2&&!(mask&1))continue;if(i>7&&D[i]==D[i-1]&&(mask>>(i-1)&1)==0)continue;auto next=o;next.push_back(i);ins(next,mask|1<<i);}
+ }
+ void count(){
+  int L=*max_element(caps,caps+n), S=ideals.size(), SZ=(L+1)*S;F.assign(SZ,0);G.assign(SZ,0);F[0]=1;Row r{};
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;if(j<L)F[p+S]+=v;for(const auto&e:edges[m])if(j<=caps[e.k])F[j*S+e.dest]+=v;}
+  G[L*S+S-1]=1;for(int j=L;j>=0;j--)for(int m=S-1;m>=0;m--){int p=j*S+m;if(j==L&&m==S-1)continue;ll v=j<L?G[p+S]:0;for(const auto&e:edges[m])if(j<=caps[e.k])v+=G[j*S+e.dest];G[p]=v;}
+  r[P]=F[L*S+S-1];if(!r[P])throw runtime_error("no real slots"); 
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;for(const auto&e:edges[m])if(j<=caps[e.k]){ll w=v*G[j*S+e.dest];if(w)for(int l:e.p)r[l]+=w;}}
+  raw_rows++;
+  if(r[P]>1000000000000LL)throw runtime_error("count bound");
+  if(seen_rows.insert(r).second)rows.push_back(r);
+ }
+ void rec(int i){if(i==n){count();return;}int lo=(i>=7&&i<qz)?1:0;for(int j=0;j<i;j++)if(D[i]>>j&1)lo=max(lo,caps[j]);for(int x=lo;x<=lim[i];x++){caps[i]=x;rec(i+1);}}
+ void run(vector<int>ms,int group){
+  D=base;D.insert(D.end(),ms.begin(),ms.end());
+  for(int i=0;i<n;i++){int z=0;for(int k=0;k<n;k++)if(i!=k&&!(D[i]>>k&1)&&!(D[k]>>i&1))z++;bounds[i]=9-z;}bounds[0]=bounds[1]=0;
+  fill(ix,ix+M+1,-1);for(int m=0;m<=M;m++){bool ok=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&~m)){ok=false;break;}if(ok){ix[m]=ideals.size();ideals.push_back(m);}}
+  edges.resize(ideals.size());for(int m:ideals)for(int i=0;i<n;i++)if(!(m>>i&1)&&!(D[i]&~m)){Edge e{ix[m|1<<i],i,{}};for(int j=0;j<i;j++)if(m>>j&1)e.p.push_back(pi[j][i]);edges[ix[m]].push_back(move(e));}
+  ins(O0,2);
+  for(qz=7;qz<n;qz++){for(int i=0;i<n;i++)lim[i]=(i==qz||(D[qz]>>i&1))?0:bounds[i];rec(2);}
+  ll bad=0, skip=0, solved=0;
+  for(auto&t:tests){
+   // quotient only actual relabelings preserving roles and true order; include full predecessor masks in strong-order coordinates
+   int inv[n];for(int i=0;i<n;i++)inv[t.order[i]]=i;
+   string sig=t.key;for(int i=0;i<n;i++){int d=0;for(int k=0;k<n;k++)if(D[t.order[i]]>>k&1)d|=1<<inv[k];sig+=":"+to_string(d);}
+   if(!seen_orders.insert(sig).second){skip++;continue;}
+   struct Axis{int pos,idx,sgn;};vector<Axis> axes;int h=0;for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=t.order[p],b=t.order[q];if(!(D[a]>>b&1)&&!(D[b]>>a&1))axes.push_back({h,pi[min(a,b)][max(a,b)],a<b?1:-1});h++;}
+   int A=axes.size(),R=rows.size();vector<ll> X((size_t)A*R);vector<double>Y((size_t)A*R);
+   for(int j=0;j<R;j++){const auto&r=rows[j];for(int k=0;k<A;k++){auto ax=axes[k];ll x=ax.sgn==1?3*r[ax.idx]-2*r[P]:r[P]-3*r[ax.idx];X[(size_t)j*A+k]=x;Y[(size_t)j*A+k]=(double)x/r[P];}}
+   vector<ll> cert;ll mx=0;
+   auto check=[&](const vector<ll>&c){ll z=LLONG_MIN;for(int j=0;j<R;j++){ll x=0;for(int k=0;k<A;k++)x+=c[k]*X[(size_t)j*A+k];z=max(z,x);if(z>0)return z;}return z;};
+   for(int k=0;k<A&&cert.empty();k++){vector<ll>c(A);c[k]=1;if((mx=check(c))<=0)cert=c;}
+   for(int k=0;k<A&&cert.empty();k++)for(int l=k+1;l<A&&cert.empty();l++)for(int p=1;p<=3&&cert.empty();p++)for(int q=1;q<=3&&cert.empty();q++){vector<ll>c(A);c[k]=p;c[l]=q;if((mx=check(c))<=0)cert=c;}
+   vector<double>a(A,1./A);vector<int> ids;vector<char> have(R);for(int j=0;j<min(24,R);j++){int l=j*R/min(24,R);ids.push_back(l);have[l]=1;}
+   double best=1e100;for(int it=0;it<1600&&cert.empty();it++){
+    double maxsub=-1e100;int iw=0;for(int j:ids){double x=0;for(int k=0;k<A;k++)x+=a[k]*Y[(size_t)j*A+k];if(x>maxsub){maxsub=x;iw=j;}}
+    if(it%35==0||maxsub<-.000001){double maxall=-1e100;int allw=0;for(int j=0;j<R;j++){double x=0;for(int k=0;k<A;k++)x+=a[k]*Y[(size_t)j*A+k];if(x>maxall){maxall=x;allw=j;}}best=min(best,maxall);
+     if(maxall<-.000001||it%175==0){for(ll K:{10000LL,1000000LL}){vector<ll>c(A);for(int k=0;k<A;k++)c[k]=llround(a[k]*K);if(accumulate(c.begin(),c.end(),0LL)>0&&(mx=check(c))<=0){cert=c;break;}}}
+     if(!have[allw]){have[allw]=1;ids.push_back(allw);iw=allw;}
+    }
+    if(!cert.empty())break;double z=0;for(int k=0;k<A;k++){a[k]*=exp(-.8*Y[(size_t)iw*A+k]/sqrt(it+5.));z+=a[k];}for(int k=0;k<A;k++)a[k]/=z;
+   }
+   if(cert.empty()){bad++;cout<<"FAIL "<<group<<" base";for(int m:base)cout<<" "<<m;cout<<" masks";for(int m:ms)cout<<" "<<m;cout<<" order";for(int x:t.order)cout<<" "<<x;cout<<" best "<<best<<"\n"<<flush;}
+   else {solved++;mx=check(cert);groupMax=max(groupMax,mx);vector<ll>C(P);for(int k=0;k<A;k++)C[axes[k].pos]=cert[k];cout<<"CERT "<<group<<" order";for(int v:t.order)cout<<" "<<v;cout<<" max "<<mx<<" weights";for(ll c:C)cout<<" "<<c;cout<<"\n";}
+  }
+  cout<<"GROUP "<<group<<" raw "<<raw_rows<<" unique "<<rows.size()<<" raworders "<<tests.size()<<" skipped "<<skip<<" solved "<<solved<<" bad "<<bad<<" max "<<groupMax<<"\n"<<flush;
+ }
+};
+int main(int argc,char**argv){for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){pi[i][j]=pairs.size();pairs.emplace_back(i,j);}set<int> shapes;int all=0,skip=0;vector<pair<int,int>> bpair;for(int i=0;i<5;i++)for(int j=i+1;j<5;j++)bpair.emplace_back(i,j);for(int edge=0;edge<1024;edge++){vector<int>D(5);for(int i=0;i<10;i++)if(edge>>i&1)D[bpair[i].second]|=1<<bpair[i].first;bool ok=true;for(int i=0;i<5;i++)for(int j=0;j<i;j++)if((D[i]>>j&1)&&(D[j]&~D[i]))ok=false;if(!ok)continue;for(int m=0;m<32;m++)if(__builtin_popcount((unsigned)m)==4){bool anti=true;for(int i=0;i<5;i++)if((m>>i&1)&&(D[i]&m))anti=false;if(anti)ok=false;}if(!ok)continue;vector<int>p={0,1,2,3,4};int canonical=INT_MAX;do{int sig=0;for(int i=0;i<5;i++)for(int j=0;j<5;j++)if(D[p[i]]>>p[j]&1)sig|=1<<(5*i+j);canonical=min(canonical,sig);}while(next_permutation(p.begin(),p.end()));if(!shapes.insert(canonical).second)continue;all++;if(count(D.begin(),D.end(),0)==1)skip++;
+base={0,0};for(int x:D)base.push_back(2|(x<<2));vector<int> masks;for(int d=0;d<128;d++){if((d&3)!=3)continue;bool ok=true;for(int i=0;i<7;i++)if((d>>i&1)&&(base[i]&~d)){ok=false;break;}if(ok)masks.push_back(d);}select_groups({},masks,0);}
+cout<<"B_SHAPES "<<all<<" UNIQUE_SECOND "<<skip<<" REMAIN "<<all<<"\n";
+cout<<"TOTAL "<<groups.size()<<"\n"<<flush;int st=argc>1?atoi(argv[1]):0,en=argc>2?atoi(argv[2]):groups.size();for(int i=st;i<min(en,(int)groups.size());i++){Work w;base=groups[i].first;w.run(groups[i].second,i);} }
+```
+
+```js
+const verify=(Bsz,HC,first=0,last=100000,seg=-1)=>{const fs=require("fs"),nb=Bsz-1,n=Bsz+1+HC,N=n,bb=Bsz+1,M=(1<<n)-1,pc=x=>x.toString(2).replaceAll("0","").length,H=Array.from({length:M+1},(_,i)=>i).filter(x=>pc(x)===5),S=[],O=Bsz===5?[1,0]:[1],C=new Map,seen=new Set,expected=[];let testCount=0,rawOrders=0;
+for(let line of fs.readFileSync("w4_A1B"+Bsz+"_Cmin"+HC+(seg<0?"":"_part"+seg)+".txt","utf8").split("\n")){let a=line.split(" "); if(a[0]==="CERT"){let ix=+a[1],O=a.slice(3,3+n).map(Number),m=+a[4+n],z=a.slice(6+n).map(Number);if(ix>=first&&ix<last)C.set(ix+":"+O.join(),[z,m]);}if(a[0]==="FAIL")expected.push(a);}
+let perm=[];function add(P){if(P.length===nb){perm.push(P);return}for(let i=0;i<nb;i++)if(!P.includes(i))add([...P,i]);}add([]);
+let seenShape=new Set,edges=[];for(let i=0;i<nb;i++)for(let j=i+1;j<nb;j++)edges.push([i,j]);
+for(let F=0;F<1<<edges.length;F++){let X=Array(nb).fill(0);edges.forEach(([i,j],k)=>{if(F>>k&1)X[j]|=1<<i;});if(!X.every((x,i)=>X.every((y,j)=>!(x>>j&1)||(x&y)===y)))continue;
+let bad=false;for(let z=0;z<1<<nb;z++)if(pc(z)===4&&X.every((x,i)=>!(z>>i&1)||!(z&x)))bad=true;if(bad)continue;
+let sign=Math.min(...perm.map(P=>P.reduce((u,i,k)=>u|P.reduce((t,j,l)=>t|((X[i]>>j&1)<<(nb*k+l)),0),0)));if(seenShape.has(sign))continue;seenShape.add(sign);if(Bsz===5&&X.filter(x=>!x).length===1)continue;
+let D=[0,0,...X.map(x=>2|(x<<2))],masks=Array.from({length:1<<bb},(_,i)=>i).filter(m=>(m&3)===3&&D.every((d,i)=>!(m>>i&1)||(m&d)===d));function get(Q){if(Q.length<HC){for(let b of masks)if(b>=(Q.at(-1)??0))get([...Q,b]);return}let A=[...D,...Q];if(A.some((d,i)=>n-1-pc(d)-A.filter(x=>x>>i&1).length>9)||H.some(h=>A.every((d,i)=>!(h>>i&1)||!(h&d))))return;S.push(A)}get([]);}
+let total={groups:0,charts:0,comparisons:0,worst:{value:-Infinity},failed:[],missing:[],skipped:0};
+for(let ix=first;ix<Math.min(last,S.length);ix++){let D=S[ix],U=D.map((_,i)=>D.reduce((v,d,j)=>v|((d>>i&1)<<j),0)),cap=D.map((d,i)=>9-(N-1-pc(d|U[i]))),orders=[],I=[],J=new Int16Array(M+1).fill(-1),pairs=[],pairI=Array(N*N).fill(-1);
+for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)if(!(D[j]>>i&1)){pairI[i*N+j]=pairs.length;pairs.push([i,j]);}
+function walk(m,o){if(m===M){rawOrders++;let bc=2,nc=bb,c=o.map(x=>x<2?x:x<bb?bc++:nc++).join(),rev=Object.fromEntries(o.map((v,i)=>[v,i])),sig=c+":"+o.map(i=>D.reduce((r,d,k)=>r|((D[i]>>k&1)<<rev[k]),0)).join();
+if(seen.has(sig)){total.skipped++;return;}seen.add(sig);let exact=C.get(ix+":"+o.join());if(!exact){total.missing.push([ix,D,o]);return;}let [w,m0]=exact;testCount++;let v=new Int32Array(pairs.length),zz=0,j=0;if(w.some(x=>!Number.isSafeInteger(x)||x<0)||!w.some(x=>x)||w.length!==N*(N-1)/2)throw Error('weights');for(let a=0;a<N;a++)for(let b=a+1;b<N;b++){let x=o[a],y=o[b],g=pairI[Math.min(x,y)*N+Math.max(x,y)],v0=w[j++];if(g<0)zz+=v0;else if(x<y){v[g]+=3*v0;zz-=2*v0;}else{v[g]-=3*v0;zz+=v0;}}orders.push([zz,[...v.entries()].filter(x=>x[1]),c,o,m0,-Infinity]);return}
+for(let i=0;i<N;i++)if(!(m>>i&1)&&(m&D[i])===D[i]&&(!(Bsz===6&&i>=2&&i<bb&&pc(D[i])>=2)||m&1)&&(i<=bb||D[i]!==D[i-1]||m>>(i-1)&1))walk(m|1<<i,[...o,i]);}walk(Bsz===5?3:2,O);
+for(let s=0;s<=M;s++)if(D.every((d,i)=>!(s>>i&1)||(s&d)===d)){J[s]=I.length;I.push(s);}
+const needed=new Set(orders.flatMap(x=>x[1].map(y=>y[0]))); const E=I.map(s=>{let a=[];for(let j=0;j<N;j++)if(!(s>>j&1)&&(s&D[j])===D[j])a.push([j,J[s|1<<j],pairs.flatMap(([x,y],g)=>needed.has(g)&&j===y&&(s>>x&1)?[g]:[])]);return a;});
+const l=10,L=new Float64Array(I.length*l),A=new Float64Array(I.length*l),R=new Float64Array(pairs.length),C0=[0,0];
+function check(){if(C0.slice(bb).every(Boolean))return;let h=Math.max(...C0),t=I.length-1;L.fill(0);A.fill(0);R.fill(0);for(let j=0;j<=h;j++)L[t*l+j]=1;
+for(let s=t-1;s>=0;s--)for(let j=h;j>=0;j--){let a=j<h?L[s*l+j+1]:0;for(let [label,k] of E[s])if(j<=C0[label])a+=L[k*l+j];L[s*l+j]=a}
+A[0]=1;for(let s=0;s<t;s++)for(let j=0;j<=h;j++){let a=A[s*l+j];if(!a)continue;if(j<h)A[s*l+j+1]+=a;for(let [label,k,g] of E[s])if(j<=C0[label]){A[k*l+j]+=a;let b=a*L[k*l+j];for(let x of g)R[x]+=b;}}
+for(let o0 of orders){let [z,v,c,o]=o0;let g=z*L[0];if(!Number.isSafeInteger(g))throw Error('unsafe constant');for(let [j,w] of v){const u=w*R[j];if(!Number.isSafeInteger(u))throw Error('unsafe product');g+=u;if(!Number.isSafeInteger(g))throw Error('unsafe sum');}if(g>total.worst.value)total.worst={value:g,ix,D,cap:[...C0],c,o};o0[5]=Math.max(o0[5],g);if(g>0&&total.failed.length<5)total.failed.push({g,D,cap:[...C0],c,o});}
+total.charts++;total.comparisons+=orders.length;
+}
+function caps(i){if(i===N){check();return}let lo=0;for(let j=0;j<i;j++)if(D[i]>>j&1)lo=Math.max(lo,C0[j]);for(let x=lo;x<=cap[i];x++){C0[i]=x;caps(i+1)}C0.length=i;}
+caps(2);total.groups++; for(let o of orders)if(o[4]!==o[5])throw Error(JSON.stringify({ix,order:o[3],old:o[4],nw:o[5]}));if(ix%300===0)console.error(ix,total.charts,total.failed.length);}
+return {...total,expected,rawOrders,testCount,certs:C.size, Bshapes:seenShape.size}};
+console.log(verify(6,1)); for(let [a,b,j] of [[0,1806,0],[1806,3611,1]])console.log(verify(6,2,a,b,j));
+```
+
+<a id="a2-b5-three-maxima-missed-by-common-minima"></a>
+## A2/B5: three true B maxima omitted by every actual C-minimum
+
+A is the actual chain a<α. B has actual root b, three incomparable tail maxima, and one other tail name t strictly below exactly k of those maxima (k=1,2,3). Suppose every true C-minimum omits all three maxima. Each actual C-min must await α: otherwise it, α and the three true incomparable B maxima give a forbidden five-antichain. By true descent, all actual C awaits α. If C is empty, two maxima have the same strict lower set (pigeonhole on their actual t-support) and identical empty upper set; the fixed twin pair suffices.
+
+For nonempty C, freeze the actual C word and its coordinates, write c for first actual C and g for its next coordinate gap (or the true end). Integrate in b, with s=c−b. Split actual early B-tail names before c by their true chosen ideal; the tail volume is a nonnegative-coefficient polynomial in s. The coefficient of s⁴ is 1/(k+1) from t's k true upper maxima. The coefficient of s² is at least (3−k/2)g²: put the other two maxima in the gap g and put t and the remaining maximum early, with volume marker 1/2 when ordered and 1 otherwise. The coefficient of s is at least g³, putting t early and all three maxima in g. Those placements respect actual upper bounds: the first C omits each of the maxima. Conditional a given a<α<c has the scaled Beta(1,2) law. In the raw lower root score, b integration multiplies the coefficient of sʲ by c^(j+3)[1/(j+1)−3/(2(j+3))]. Only j=4 is negative and j=3 is zero. The relevant monomials all have homogeneous degree seven; integration over the actual C gap simplex uses the common positive radial Gamma factor. For independent exponential representatives of the two first actual gaps, the moments for c⁷,c⁵g²,c⁴g³ are 5040,240,144. Therefore the lower root score has positive scaled margin at least −72/(k+1)+8(3−k/2)+18 = 2,10,12 respectively. The upper root bound is ≤2/3 since moving b to the right only tightens genuine B-tail lower locks, so b is stochastically earlier than Uniform[0,c]; the comparison of Beta(1,2) a to that Uniform has probability 2/3. Thus one fixed original root pair works. **Paper proof of this support gate only**, not of all A2/B5.
+
+<a id="a1-b3-twin-h2-anti-live-anti-zero"></a>
+## Twin: genuine 2+1 live shape and incomparable two-zero block
+
+In the original two-waist mother let X comprise two true incomparable live names c,d and Y comprise the singleton η, with two mutually incomparable true zeros z0,z1. All ordinary double-supported D can have arbitrary real order and arbitrary genuine successors of the active names. Since a D point is already above both waists, no D point precedes an active point. Only zero-to-live edges are possible among the five active names. The 64 release modes are the three real live-names' support masks on z0,z1 (independent physical relabeling is applied only once on the whole poset).
+
+Freeze a real D word and use the exact cut at the first actual D successor of each active element (or the actual end). The degree bounds are the genuine 3+#released-lives per zero and 4+#zero-ancestors per live; any true comparable pair has monotone caps. Genuine legal words can be padded after their actual end to six tail gaps without changing any insertion. The separate prefix-sum implementation uses actual deadlines and clips old ancestor caps when lowering a successor cap, so retains the original moment counts and true releases.
+
+For an actual core extension let u and v count names prior to the first waist support of x and y, ℓ=min(u,v), w=uv+ℓ. Original raw moments are Z=8+3(u+v)+2w, 2N(x<y)−Z=(v−u)(3+2ℓ), 3N(a<b)−Z=w−2, N(x<a)=3+v and N(y<a)=3+u. The reverse waist guard holds globally: the only potentially unfavorable bare words start η, with pure run one. Fix the actual bare word and true zero order, the number J of zero names in true early gaps 0/1 and all their later gaps. True upper cutoffs allow a terminal interval of r=zeros in gap 0, and the reverse waist upper 2Z−3N(y<x) is 2−6J+(10−4J)r+6r². For J=0,1,2 it increases in r and has uniform full-interval mean 2; restricting to the terminal interval cannot decrease its mean. Therefore failure can only be in the x<y direction. Comparator lower hypotheses are global on the five original literal comparisons x/a,y/a,c/y,d/y,η/x; their exact remaining upper clears have minima [776,800,824,824,908]. Root upper is unconditional. At a fixed original globally strong order with true c<d and z0<z1 naming, sum the raw pressure over the actual colored words and exact cap rows. A single nonnegative integer pressure vector for that full order contradicts no balance. Never choose a direction per cap, never identify a necessary panel with a realizable full poset.
+
+The independently verified portable replay below gives **134,620 cap panels, 376,836 genuine colored words, 30 fixed global orders, maximum −743,523**; a further independent invocation reproduced every score. This is structured finite. It does not cover comparable zeros, a live X chain, or the entire (1,3) size bucket.
+
+```js
+function gen(){
+const P=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)P.push([i,j]);const mode=[],modes=[],raw=[],upper=Array(5).fill(Infinity),mp=[2,3,4,0,1];let nc=0;
+for(let x=0;x<4;x++)for(let y=0;y<4;y++)for(let z=0;z<4;z++){
+let st=[x,y,z],dep=[0,0,...st],cap=[3+st.filter(x=>x&1).length,3+st.filter(x=>x&2).length,...st.map(x=>4+(x&1)+(x>>1))],R=[1],T=new Map(),W=[],G=Array(5),J=Array(5),ids=[];
+for(let d of cap)R.push(R.at(-1)*(d+1));
+function grow(M,d){if(M===31){nc++;let u=0,v=0;while([0,1,4].includes(W[u]))u++;while([0,1,2,3].includes(W[v]))v++;let l=Math.min(u,v),w=u*v+l,Z=8+3*(u+v)+2*w,p=x=>Math.max(x,0),A=[Z,(v-u)*(3+2*l),w-2,3+v,3+u,(3+2*u)*p(v-J[2]),(3+2*u)*p(v-J[3]),(3+2*v)*p(u-J[4]),...P.map(([i,j])=>J[mp[i]]<J[mp[j]]?Z:0)];
+for(let i=0;i<2;i++){A.push((3+2*v)*p(u-J[i])+2*p(l-J[i]),(3+2*u)*p(v-J[i])+2*p(l-J[i]));}let c=G.reduce((s,x,i)=>s+x*R[i],0),a=T.get(c);if(a)for(let i=0;i<22;i++)a[i]+=A[i];else T.set(c,A);return;}
+for(let i=0;i<5;i++)if(!(M>>i&1)&&(M&dep[i])===dep[i]&&d<=cap[i]){G[i]=d;J[i]=W.length;W.push(i);grow(M|1<<i,d);W.pop();}
+if(d<6&&cap.every((c,i)=>(M>>i&1)||d<c)){W.push(5);grow(M,d+1);W.pop();}}
+grow(0,0);
+for(let h=0;h<R[5];h++){let g=cap.map((x,i)=>Math.floor(h/R[i])%(x+1));if(dep.some((d,i)=>g.some((x,j)=>(d>>j&1)&&x>g[i])))continue;ids.push([h,g]);if(!T.has(h))T.set(h,Array(22).fill(0));}
+for(let i=0;i<5;i++)for(let [h,g] of ids)if(g[i]){let k=h-R[i];for(let j=0;j<i;j++)if((dep[i]>>j&1)&&g[j]>=g[i])k-=R[j]*(g[j]-g[i]+1);let a=T.get(h),b=T.get(k);if(!b)throw Error('prefix');for(let l=0;l<22;l++)a[l]+=b[l];}
+for(let [h] of ids){let a=T.get(h);raw.push(...a);mode.push(modes.length);for(let i=0;i<5;i++)upper[i]=Math.min(upper[i],2*a[0]-3*a[i+3]);}
+modes.push({st});}
+return {P,mode,modes,total:mode.length,Raw:raw,nc,upper};}
+const certificates = [{"order":"01234","rows":2000,"coefficients":[5954,5789,5652,5342,5557,5290,4793,5935,5331,5827,5827,5705,6200,6200,7013,7013,6571],"max":-32145612},{"order":"01324","rows":4000,"coefficients":[5766,5884,5477,4739,5708,5114,3795,6138,4091,6743,5940,4387,7672,6698,3747,11399,6701],"max":-31942935},{"order":"01342","rows":8625,"coefficients":[5932,6550,5429,3433,6358,4544,1720,7536,1880,7728,7728,2093,11087,11087,1702,1702,13490],"max":-36601179},{"order":"02134","rows":2000,"coefficients":[5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882],"max":-12387492},{"order":"02314","rows":4000,"coefficients":[6843,5820,5266,5045,4923,3881,4231,4166,5858,6944,5992,4585,3729,11091,8100,6939,6588],"max":-39828618},{"order":"02341","rows":8625,"coefficients":[9776,6284,5006,4544,4121,2154,2901,2317,6543,7781,7781,2611,2087,2087,11148,11148,11711],"max":-49101242},{"order":"03124","rows":7820,"coefficients":[6295,6194,5389,4872,5714,4374,3956,4872,4392,9119,6168,5728,3868,8720,3868,10890,5586],"max":-4499490},{"order":"03142","rows":16720,"coefficients":[6532,6907,5014,3406,6141,3408,1761,5063,2032,13557,8405,2811,4917,17365,1724,1980,8979],"max":-9702225},{"order":"03214","rows":7820,"coefficients":[6486,6173,5373,4915,5537,4137,4019,4481,4738,9051,6165,6058,3863,10613,3863,8928,5599],"max":-6729036},{"order":"03241","rows":16720,"coefficients":[8701,6702,4997,4217,4861,2247,2589,2432,4359,11708,8347,3473,2140,2140,4426,18145,8517],"max":-16647149},{"order":"03412","rows":34585,"coefficients":[8659,7930,4706,2487,6042,1177,675,1724,874,16966,12862,6832,2043,2814,644,895,22670],"max":-7089457},{"order":"03421","rows":34585,"coefficients":[11032,8052,4674,2995,5184,915,981,1042,1712,19130,13194,6111,818,818,1756,3019,18568],"max":-33191360},{"order":"20134","rows":2000,"coefficients":[5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882,5882],"max":-22680992},{"order":"20314","rows":4000,"coefficients":[6824,5886,5505,5588,5056,4779,5354,5178,5958,6917,6408,4992,4714,8152,6428,5988,6275],"max":-6673695},{"order":"20341","rows":8625,"coefficients":[11562,6204,4812,5164,3377,2613,4362,3032,6486,9756,9756,2804,2570,2570,7358,7358,10215],"max":-16578312},{"order":"23014","rows":7820,"coefficients":[8315,6100,4869,5151,4103,3968,5086,5322,5271,3796,7884,4532,3796,10409,9809,6274,5317],"max":-20319726},{"order":"23041","rows":16720,"coefficients":[12645,6467,4384,4936,3050,2627,4745,3727,4935,3856,13959,2887,2568,2568,11413,7899,7336],"max":-18375660},{"order":"23401","rows":34585,"coefficients":[19634,7222,4366,5502,2451,2348,5770,6044,3048,2298,4829,2569,2298,2298,12139,8292,8894],"max":-17517150},{"order":"30124","rows":15224,"coefficients":[7355,7170,4378,3863,4717,4018,2795,6840,3986,2604,8252,4931,2604,10243,2604,19383,4255],"max":-5197933},{"order":"30142","rows":32312,"coefficients":[8056,8994,3569,2124,4863,2952,853,9028,1510,3012,14621,2491,2046,28488,781,2233,4377],"max":-4586676},{"order":"30214","rows":15224,"coefficients":[8685,7101,4299,4033,4052,3102,3086,4310,6309,2600,8339,5691,2600,18085,2600,10836,4271],"max":-7136487},{"order":"30241","rows":32312,"coefficients":[11961,8480,3606,3170,3465,1720,1949,2376,5846,1956,14830,3721,1470,2176,1470,27323,4480],"max":-12184851},{"order":"30412","rows":66394,"coefficients":[16569,12665,1486,430,2449,127,26,888,118,6769,36640,8247,54,7141,20,449,5920],"max":-743523},{"order":"30421","rows":66394,"coefficients":[20370,11073,2121,1094,2512,214,190,481,1165,4983,30313,11301,125,1385,248,7048,5377],"max":-3987676},{"order":"32014","rows":15224,"coefficients":[10348,7007,4125,4143,3233,2975,3617,5830,6708,2571,10488,4614,2571,16576,2571,8404,4217],"max":-10371168},{"order":"32041","rows":32312,"coefficients":[15504,8138,3737,3843,2690,2041,3261,3651,8419,2110,18324,2974,1829,2842,2247,13616,4773],"max":-7684809},{"order":"32401","rows":66394,"coefficients":[25740,9938,3585,4013,2039,1800,3945,6544,3839,1691,5778,2339,1691,1691,1691,18422,5251],"max":-13132420},{"order":"34012","rows":134620,"coefficients":[31017,30136,1129,547,1940,474,75,6076,375,76,9083,2242,76,2184,61,70,14439],"max":-1913057},{"order":"34021","rows":134620,"coefficients":[36660,17116,1829,1260,1571,290,304,999,3145,841,7898,8075,184,252,208,1708,17660],"max":-5794757},{"order":"34201","rows":134620,"coefficients":[34977,12440,2825,2799,1256,935,1481,7133,10498,958,2601,2949,833,773,773,3455,13312],"max":-7656338}];
+const I = gen();
+const verified = certificates.map(({order,rows,coefficients:w,max})=>{
+ const labels=[...order].map(Number), pos=i=>labels.indexOf(i);
+ let n=0, actual=-Infinity;
+ for(let j=0;j<I.total;j++){
+  const {st}=I.modes[I.mode[j]];
+  if(![0,1,2].every(i=>[0,1].every(k=>!(st[i]>>k&1)||pos(3+k)<pos(i))))continue;
+  n++;
+  const at=22*j, Z=I.Raw[at];
+  let q=w[0]*(3*I.Raw[at+1]-Z)/2-w[1]*I.Raw[at+2];
+  for(let k=0;k<5;k++)q+=w[2+k]*(Z-3*I.Raw[at+3+k]);
+  for(let k=0;k<I.P.length;k++){
+    const [a,b]=I.P[k],N=I.Raw[at+8+k];
+    q+=w[7+k]*(pos(a)<pos(b)?3*N-2*Z:Z-3*N);
+  }
+  if(q>actual)actual=q;
+ }
+ if(n!==rows||actual!==max||actual>=0)throw new Error(JSON.stringify({order,n,rows,actual,max}));
+ return {order,n,actual};
+});
+if(I.total!==134620||I.nc!==376836||I.upper.join()!=="776,800,824,824,908")throw new Error("source checksum");
+console.log(verified);
+```
