@@ -2991,3 +2991,95 @@ Freeze complete original B and C words. For such a potential packet the first ge
 In a positive source choose the actual last z before u that is incomparable with u. Every intervening true label lies below u, and is actually incomparable with z (a true edge to z would violate the earlier word, and from z would imply z<u). Move z to just after u and before the true greatest w, preserving the full original C word. First c truly awaits z, so the image has eight t9 and one t10 restores of w against its eight genuine omissions, upper ≤−31, never a positive source. The image identifies z as its penultimate B name and identifies u,w from the C omission set; its only possible source modifications put z into at most seven earlier genuine slots. Thus one image pays at most \(7\cdot4=28<31\). The images are distinct from sources, all real packets retained; aggregate gives a fixed upper balance anchor. In particular individual ranks in [4,6] (and true common support forced by their ≥3 strict successors) imply the joint condition, but that individual rank ceiling is not needed in the statement.
 
 None of these high support subroutes completes the whole A1/B9 original bucket.
+
+
+<a id="a1-b9-original-parent-profiles-and-paper-guard-census"></a>
+## A1/B9 original actual parent-profile census for the listed paper gates
+
+This is a local geometry inventory, not full A1/B9 coverage. B is a genuine nine-point private side: one root b plus a naked eight-point tail of width at most three (literal a is incomparable with it). The exact maximal-element/lower-ideal recursion and true directed-isomorphism quotient yield **7,790** B-tail types (1,285 unique second, 3,636 two heads, 2,869 three heads). Unlike the A3/B9 lane, a truly isolated naked B name is possible for A1 because its seven actual within-tail incomparabilities plus the actual a still fit degree nine. All admitted shapes can be realized at original width four by placing a true common top antichain of four; actual degrees stay ≤9 here. The true empty-C case is separate and paper by the common-ideal comparison.
+
+For h=1,2,3,4 actual original C minima, enumerate each full true B representative and a multiset of the genuine B-support ideals of those minima. Keep actual a in all masks; actual distinct C minima remain incomparable even when a mask repeats. The active private base has **ten** actual names (not the nine of A1/B8). When adding an actual C minimum with r actual B predecessors, its new active degree is \(10-(r+1)+h_{\rm before}\). Test it and all former minima against the true degree cap; thus \(h_{\rm before}\le r_{\rm min,B}\) on the enlarged group. An actual B name gains one incomparable for each actual added C-min that omits it. For any subset of k actual C minima, an accompanying genuine B antichain lies in the complement of their combined actual parent ideals. The hereditary width test rejects exactly when a true antichain of size ≥5−k lies there. True roots cannot join a mixed antichain. This preserves every genuine original active profile without a cap DP or a historical key.
+
+The following pure gate columns are made disjoint **only for counting**:
+1. Common B predecessor ideal of size at least six, or closure-union of at least four actual fixed upper-certified anchors. The upper-certifier is the real minimum a-slot count from the actual first c and full B rank ceiling, or the genuine support ideal \(I\subseteq\mathrm{pred}_B(c)\) containing the same fixed anchor \(v\) with \(|I|\le3|\operatorname{Up}_B(v)\cap I|+2\). Intersect over every true first-C candidate. The literal rank-floor gate (≥three true B predecessors, hence rank≥4) adds no profiles to this first column: its upper-certified anchor alone already gives a true ancestor closure of size≥4.
+2. At least seven actual B predecessors of every true C-min and a true unique B second: either all actual Q-heads of \(Q=B\setminus\{b,p\}\) are commonly supported, or there are exactly two and a true omitted weak head has the genuinely rooted survivor with a true unique next minimum after removing that omitted head and its at most one successor. The \(r_{\min}\ge8\) subgate is already covered by the first column from the genuine nonmaximal B support.
+3. At least seven true B predecessors for every C-min, and two fixed literal commonly supported anchors of rank floors≥4 and actual joint rank sum ≤11. This need not have a unique B second. The joint rank test is exact after comparing the two possible real orders. If v before w is permitted in the true B order, its maximum rank sum is
+\[
+18-\big|\operatorname{Up}_B(v)\cup\operatorname{Up}_B(w)\cup\{w\}\big|-\big|\operatorname{Up}_B(w)\big|.
+\]
+The first upper ideal forces its entire size after v; the second forces its size after w. The bound is attained by extending the complement of the first ideal with v last, then extending the remaining names outside the second ideal with w last, then appending its actual successors. Omit the forbidden direction and maximize over the feasible directions. This is a static physical rank calculation, not an upper bound obtained by adding incompatible individually maximal ranks.
+4. Within true \(r_{\min}\ge7\) and true unique B second, an actual Q nonhead with at least two strict B successors, or a genuine commonly supported Q middle (nonhead with exactly one true B successor). The separate *simple rank4-6 single anchor* of the paper is contained in the former gate in this shape-only count. All these true high supports are covered by the [real original high-support proofs](#a1-b9-actual-high-support-fixed-rank-paper-gates).
+
+| Original true C-min count | Necessary parent profiles | Common/upper union | Unique-second support extra | Joint-rank pair extra | Nonhead-height extra | Common-middle extra | Listed paper union | Other profiles |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 183,381 | 97,310 | 0 | 0 | 0 | 0 | 97,310 | 86,071 |
+| 2 | 1,983,062 | 587,339 | 231 | 22 | 82 | 38 | 587,712 | 1,395,350 |
+| 3 | 10,152,462 | 2,220,706 | 2,299 | 225 | 876 | 413 | 2,224,519 | 7,927,943 |
+| 4 | 19,217,056 | 4,376,632 | 9,880 | 883 | 3,798 | 1,830 | 4,393,023 | 14,824,033 |
+| total | 31,535,961 | 7,281,987 | 12,410 | 1,130 | 4,756 | 2,281 | 7,302,564 | 24,233,397 |
+
+These exact figures distinguish necessary active profiles from realizable full posets, do not turn the other profiles into failed cases, and do not label the whole \(r_{\min}\ge7\) unique-second guard as complete. This adds **zero** original size buckets.
+
+### Reproducible static actual classifier
+
+The following independent classifier retains only a few records per support-recursion level, not the full 31-million profile list. It uses no cap or strong-order solver. Script outputs include the before-height coverage and the final covered union as separate stage fields.
+
+```js
+function auditB9(){
+  const W=1023,BB=1022,pc=Array.from({length:1024},(_,x)=>{let n=0;for(;x;x&=x-1)n++;return n}),ln=Array.from({length:1024},(_,x)=>31-Math.clz32(x&-x)); 
+  function cons(D){const n=D.length,cl=D.map((d,i)=>pc[d]*(n+1)+D.reduce((a,q)=>a+((q>>i)&1),0)),q=cl.slice().sort((a,b)=>a-b),p=[];let min;
+    function go(s){if(p.length===n){let x=0n;for(const i of p)for(const j of p)x=(x<<1n)|BigInt((D[i]>>j)&1);if(min===undefined||x<min)min=x;return;}for(let i=0;i<n;i++)if(!(s>>i&1)&&cl[i]===q[p.length]){p.push(i);go(s|1<<i);p.pop();}}go(0);return min;
+  }
+  let shapes=[[]];for(let n=1;n<=8;n++){const G=new Map(),anti=Array.from({length:1<<n},(_,x)=>x).filter(x=>pc[x]===4);
+    for(const D of shapes)for(let I=0;I<1<<D.length;I++){if(D.some((d,i)=>(I>>i&1)&&(d&I)!==d))continue;const Z=D.concat(I);if(anti.some(s=>Z.every((d,i)=>!(s>>i&1)||!(s&d))))continue;G.set(cons(Z),Z);}shapes=[...G.values()];}
+  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,heightExtra:0,middleExtra:0,extraTotal:0,all:0,rem:0}));
+  let done=0;
+  for(const Q of shapes){
+    const D=[0,0,...Q.map(x=>2|(x<<2))],U=D.map((_,i)=>D.reduce((a,k,j)=>a|(((k>>i)&1)<<j),0)),miss=D.map((d,i)=>9-pc[d|U[i]]);
+    const rankFloor=D.reduce((a,d,i)=>a|((i>=2&&pc[d]>=3?1:0)<<i),0),unique=Q.filter(x=>!x).length===1,p=unique?Q.indexOf(0)+2:-1,Qbits=1020^(unique?1<<p:0),qs=unique?D.reduce((s,d,i)=>s|(((Qbits>>i&1)&&!(d&Qbits)?1:0)<<i),0):0;
+    let weakX=0, middle=0, tall=false; for(let t=Qbits;t&&unique;t&=t-1){const i=ln[t];if(D[i]&Qbits){if(pc[U[i]]>=2)tall=true;else if(pc[U[i]]===1)middle|=1<<i;}}
+    if(pc[qs]===2)for(let s=qs;s;s&=s-1){
+      const x=ln[s];if(pc[U[x]]>1)continue;
+      const y=ln[qs^(1<<x)],F=Qbits&~(U[x]|(1<<x)|(1<<y));let mins=0;for(let f=F;f;f&=f-1)if(!(D[ln[f]]&F))mins++;
+      if(mins===1)weakX|=1<<x;
+    }
+    const vpair=[];for(let s=rankFloor;s;s&=s-1){const i=ln[s];for(let t=s&(s-1);t;t&=t-1){const j=ln[t];let g=-1;if(!(D[i]>>j&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<j]-pc[U[j]]);if(!(D[j]>>i&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<i]-pc[U[i]]);if(g<=11)vpair.push((1<<i)|(1<<j));}}
+    const width=new Uint8Array(1024),ideal=new Uint8Array(1024),closure=new Uint16Array(1024),pairIn=new Uint8Array(1024);
+    for(let s=1;s<=W;s++){let all=0,edge=0,w=0;for(let t=s;t;t&=t-1){const i=ln[t];all|=D[i]|1<<i;edge|=D[i]&s;w=Math.max(w,width[s^(1<<i)]);}width[s]=edge?w:pc[s];ideal[s]=+(all===s);closure[s]=all&BB;if(vpair.some(z=>(z&s)===z))pairIn[s]=1;}
+    const masks=[];for(let s=3;s<=W;s+=4)if(ideal[s]){
+      const base=s&BB,r=pc[base];let g=0;
+      for(let i=2;i<10;i++){
+        if(3*(9-pc[U[i]])<=2*(r+1)){g|=1<<i;continue;}
+        for(let I=base;I;I=(I-1)&base)if((I>>i&1)&&ideal[I]&&pc[I]<=3*pc[I&U[i]]+2){g|=1<<i;break;}
+      }
+      masks.push([base,r,W^s,g]);
+    }
+    const sv=new Int16Array(16),sz=new Int8Array(16);
+    function go(k,h,cm,g,mr,sub){
+      if(h){
+        const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7&&(cm&qs)===qs,oneB=unique&&mr>=7&&(weakX&~cm)!==0,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
+        o.tot++;o.c6+=+c6;o.old+=+old;o.directExtra+=+(!old&&dir);
+        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);const hgate=mr>=7&&tall,mgate=mr>=7&&(cm&middle)!==0;o.heightExtra+=+(!all&&hgate);o.middleExtra+=+(!all&&!hgate&&mgate);o.extraTotal+=+(all||hgate||mgate);o.all+=+all;o.rem+=+!all;
+      }
+      if(h===4)return;
+      for(let j=k;j<masks.length;j++){
+        const [base,r,off,upper]=masks[j];if(h>Math.min(r,mr))continue; // 10 active private labels: 10-(r+1)+h ≤ 9
+        let ok=true;for(let s=off;s;s&=s-1)if(miss[ln[s]]>=9){ok=false;break;}if(!ok)continue;
+        sv[sub]=base;sz[sub]=1;
+        for(let t=0;t<sub;t++){const x=sv[t]|base,z=sz[t]+1;if(width[BB&~x]>=5-z){ok=false;break;}sv[sub+1+t]=x;sz[sub+1+t]=z;}if(!ok)continue;
+        for(let s=off;s;s&=s-1)miss[ln[s]]++;go(j,h+1,cm&base,g&upper,Math.min(mr,r),2*sub+1);for(let s=off;s;s&=s-1)miss[ln[s]]--;
+      }
+    }
+    go(0,0,BB,1020,10,0);done++;
+  }
+  return {shapes:shapes.length,unique:shapes.filter(x=>x.filter(z=>!z).length===1).length,A};
+}
+const q=auditB9();
+const expected=[[183381,97310,0,0,0,0,97310],
+[1983062,587339,231,22,82,38,587712],
+[10152462,2220706,2299,225,876,413,2224519],
+[19217056,4376632,9880,883,3798,1830,4393023]];
+const actual=q.A.slice(1).map(x=>[x.tot,x.old,x.oneAll,x.pairExtra,x.heightExtra,x.middleExtra,x.extraTotal]);
+if(q.shapes!==7790||q.unique!==1285||JSON.stringify(expected)!==JSON.stringify(actual))throw Error(JSON.stringify(q));
+console.log(JSON.stringify(actual));
+```
