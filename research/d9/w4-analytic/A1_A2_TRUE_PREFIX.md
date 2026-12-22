@@ -2993,6 +2993,27 @@ In a positive source choose the actual last z before u that is incomparable with
 None of these high support subroutes completes the whole A1/B9 original bucket.
 
 
+
+
+<a id="a1-b9-unique-second-all-actual-cmin-support-seven"></a>
+## A1/B9: complete genuine unique-second gate when all original C minima support ≥7
+
+This paper result supersedes the earlier *individual* unique-second high subfamilies as an active sufficient gate, while preserving their proofs and immutable links. In width four and D9, take true private singleton a, B9 rooted at b with true unique second p, and each **actual C-minimum** having at least seven literal B predecessors. Empty actual C is already covered by the common-ideal rank argument. The separate two-anchor arbitrary-overlap theorem with no unique-second hypothesis is unchanged. This is not the entire A1/B9 size bucket.
+
+**Common head, middle and maximal reductions.** In the actual B+C exterior of a, t counts the actual a slots, \(8\le t\le10\), and \(R=P(a<b)=E_{\rm orig}(1/t)\in[1/10,1/8]\). A B point with at least two true B successors is commonly supported: omitting it forces omission of its full real principal filter, at least three B names. Q=B minus b,p has seven names and at most three actual heads. Some real Q-head therefore has ≥2 strict successors, else at most three heads can generate at most three other names. Every commonly supported Q-head h has the same two proper B ancestors b,p and \(P(a<h)\le5/8\): delete it along with a, restore it across its true consecutive ranks \(3,\ldots,u\le t-1\) before first C, with the same t slots in each restore. The mean rank is at most \((t+2)/2\). Also \(P(a<h)\ge3R\). Two such common heads have summed probabilities at least \((3+4)/10=7/10\) (they have distinct real ranks at least 3 and 4 in every exterior word), so at least one balances. In a hypothetical no-balance poset there is thus exactly one common Q-head s, with \(P(a<s)<1/3\) and \(R<1/9\).
+
+The [actual high-support height reduction](#a1-b9-actual-high-support-fixed-rank-paper-gates) excludes any Q-nonhead with ≥2 true strict successors. Then a middle label (nonhead with exactly one successor) has only genuine head ancestors; any such head itself has ≥2 successors, so its only Q ancestor is the common s. A commonly supported middle would also be the fixed upper comparison from the [same real restore argument](#a1-b9-actual-high-support-fixed-rank-paper-gates), since its expected rank excess above s is at most 3, its true rank floor is 4, and \(P(a<s)+3R<2/3\). A common true maximal w cannot have a middle ancestor (the common support is an ideal, and every middle was excluded from it); its only Q ancestor is thus s. Delete a,w,s from the full true exterior. Conditional on s's actual legal gap i, w has exactly its actual legal consecutive gaps after s through no later than the projected pre-c gap \(t-3\), both choices before true first C and all preserving t. Its conditional mean rank is at most \((r_B(s)+t)/2\). Thus \(P(a<w)\le(1+P(a<s))/2<2/3\), with lower ≥4/10. It follows that under no balance the full genuine common B ancestor ideal is exactly \(\{b,p,s\}\); each other true Q-head is weak (at most one true successor) and actually omitted somewhere, and each true middle is omitted somewhere.
+
+**Exhaustive true remainder.** There are one or two weak Q-heads, and any true successor of a weak head is a maximal B name. Every genuine Q-middle is above s only among Q-heads and has one true maximal successor. With one weak head x, it cannot be isolated: removing an isolated x leaves width≤2 and five nonheads, whereas the middle and maximal layers are each antichains of size at most two. Thus x<y with true sole successor y. Removing x,y leaves actual width≤2 and yields two middles and two maxima in addition to s. No middle can have y as successor, since it would then be incomparable with both remaining maxima; both middles cannot point to the same maximum, since they and the other maximum would be an antichain of three in that core. Thus **Type I** is two chains \(s<m_1<z_1,\ s<m_2<z_2\), plus \(x<y\), with only optional true extra \(s<y\). With two weak heads, both have successors and those successors are distinct: removing the weak heads and at most one successor would otherwise leave an actual width-one core of length at least four, contradicting the height reduction. Removing both weak pairs forces true chain \(s<m<z\) in the rest. Thus **Type II** is that chain plus \(x_1<y_1,\ x_2<y_2\), with possible s<y_i only.
+
+**Type II.** For t≤9, s has at least three favorable slots, hence conditional ≥1/3. For t=10 all B precedes any C and after freezing complete actual C suffix the genuine B word is uniform: no true C has a B successor and every actual B predecessor of C is satisfied. Delete each weak \(x_i\) from that B word. Its true allowable ranks start at 3 and end by 8 because of its actual sole successor. The legal initial gap immediately after p lies before s. Therefore \(P_B(x_i<s)\ge1/6\) for each i, even with optional s<y_i. Thus \(E_B r(s)\ge3+2/6=10/3\), conditional a before s ≥1/3 also for t=10. Its original upper is already ≤5/8.
+
+**Type I.** Use raw \(K=N(a<m_1)+N(a<m_2)-N(a<s)-Z\) per exterior (here \(Z=t\)). Since a<s is strictly early under no balance and both actual middles have rank floor4, it suffices to show the full sum of K is ≤0. If both real middles precede first C, delete the two middle labels, keep the entire exact remainder and fix their true relative order. The weak pair of allowable gaps after s has only actual upper restrictions and t remains fixed. In the free weak gap lattice the expected pair gap sum is \(i+(t-3)\) for actual s rank \(i\); conditioning on the true upper restrictions can only lower this by positive association. Restoring their rank offsets gives mean rank sum ≤\(i+t\), exactly K≤0. This also handles genuine cohorts where a missed middle's sole follower already precedes c and forces its middle early.
+
+Otherwise first c omits one actual middle h and its true sole follower z, with z staying after c. It cannot omit both middles, since their true distinct followers would also be omitted. Delete a,h,z and freeze the true later suffix and C word. The seven supported earlier B names consist of b,p then the real supported chain \(S<K<Z'\) (s, other middle, its actual follower), shuffled with the genuine weak pair \(X<Y\), optional \(S<Y\). Keep the entire genuine prefix-order pool; it has the same true z restoration gaps and h comparative caps across its actual orders. For s's and the other middle's projected ranks \(s_0,k_0\), put \(n=8-s_0,d=k_0-s_0\). Restoring h before c in gap \(j=s_0,\ldots,7\) contributes \(K=j+d-8+{\bf1}_{k_0>j}\), giving pre sum \(n(n-1)/2+n(s_0+d-8)+d\). Each later true h gap adds d and there are at most **four** such gaps (h already misses actual a and four B; its real successor z cuts off any further h insertion, so each late crossed name is a genuine C omission). Move z to just before c, after all currently supported B. This genuine restore preserves c and the true suffix, adds one a slot, and leaves precisely the same pre-h choices, for payer \(pre-n\).
+
+In that supported 3-chain/2-chain shuffle there are genuine prefix-order counts 6,3,1 at \(s_0=3,4,5\), with maximum late totals 10,6,2 and payer totals −60,−22,−5 respectively; these follow by the pre formula and at most \(4d\) late contribution. The optional \(S<Y\) just deletes the final \(s_0=5\) order. Thus one payer gives −87 (−82 with the extra edge) against at most four true z-after placements, of summed cost ≤72 (≤64 with the extra edge). Indeed z too already misses a and four actual B and crosses only real C in the z-deleted suffix. It has no unplaced actual predecessor other than h, which is exactly the h cap before z. Each payer belongs to one genuine omitted-mid, first-c, fixed supported-prefix-set and exact suffix cohort; no other early midpoint row is used twice. Consequently all true Type I words are paid, establishing the required original sum. This proves the whole stipulated high-support gate as paper; no finite parent-profile solver, no old key, and no global size-bucket increment is used.
+
 <a id="a1-b9-original-parent-profiles-and-paper-guard-census"></a>
 ## A1/B9 original actual parent-profile census for the listed paper gates
 
@@ -3000,29 +3021,27 @@ This is a local geometry inventory, not full A1/B9 coverage. B is a genuine nine
 
 For h=1,2,3,4 actual original C minima, enumerate each full true B representative and a multiset of the genuine B-support ideals of those minima. Keep actual a in all masks; actual distinct C minima remain incomparable even when a mask repeats. The active private base has **ten** actual names (not the nine of A1/B8). When adding an actual C minimum with r actual B predecessors, its new active degree is \(10-(r+1)+h_{\rm before}\). Test it and all former minima against the true degree cap; thus \(h_{\rm before}\le r_{\rm min,B}\) on the enlarged group. An actual B name gains one incomparable for each actual added C-min that omits it. For any subset of k actual C minima, an accompanying genuine B antichain lies in the complement of their combined actual parent ideals. The hereditary width test rejects exactly when a true antichain of size ≥5−k lies there. True roots cannot join a mixed antichain. This preserves every genuine original active profile without a cap DP or a historical key.
 
-The following pure gate columns are made disjoint **only for counting**:
-1. Common B predecessor ideal of size at least six, or closure-union of at least four actual fixed upper-certified anchors. The upper-certifier is the real minimum a-slot count from the actual first c and full B rank ceiling, or the genuine support ideal \(I\subseteq\mathrm{pred}_B(c)\) containing the same fixed anchor \(v\) with \(|I|\le3|\operatorname{Up}_B(v)\cap I|+2\). Intersect over every true first-C candidate. The literal rank-floor gate (≥three true B predecessors, hence rank≥4) adds no profiles to this first column: its upper-certified anchor alone already gives a true ancestor closure of size≥4.
-2. At least seven actual B predecessors of every true C-min and a true unique B second: either all actual Q-heads of \(Q=B\setminus\{b,p\}\) are commonly supported, or there are exactly two and a true omitted weak head has the genuinely rooted survivor with a true unique next minimum after removing that omitted head and its at most one successor. The \(r_{\min}\ge8\) subgate is already covered by the first column from the genuine nonmaximal B support.
-3. At least seven true B predecessors for every C-min, and two fixed literal commonly supported anchors of rank floors≥4 and actual joint rank sum ≤11. This need not have a unique B second. The joint rank test is exact after comparing the two possible real orders. If v before w is permitted in the true B order, its maximum rank sum is
-\[
-18-\big|\operatorname{Up}_B(v)\cup\operatorname{Up}_B(w)\cup\{w\}\big|-\big|\operatorname{Up}_B(w)\big|.
-\]
-The first upper ideal forces its entire size after v; the second forces its size after w. The bound is attained by extending the complement of the first ideal with v last, then extending the remaining names outside the second ideal with w last, then appending its actual successors. Omit the forbidden direction and maximize over the feasible directions. This is a static physical rank calculation, not an upper bound obtained by adding incompatible individually maximal ranks.
-4. Within true \(r_{\min}\ge7\) and true unique B second, an actual Q nonhead with at least two strict B successors, or a genuine commonly supported Q middle (nonhead with exactly one true B successor). The separate *simple rank4-6 single anchor* of the paper is contained in the former gate in this shape-only count. All these true high supports are covered by the [real original high-support proofs](#a1-b9-actual-high-support-fixed-rank-paper-gates).
 
-| Original true C-min count | Necessary parent profiles | Common/upper union | Unique-second support extra | Joint-rank pair extra | Nonhead-height extra | Common-middle extra | Listed paper union | Other profiles |
-|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 183,381 | 97,310 | 0 | 0 | 0 | 0 | 97,310 | 86,071 |
-| 2 | 1,983,062 | 587,339 | 231 | 22 | 82 | 38 | 587,712 | 1,395,350 |
-| 3 | 10,152,462 | 2,220,706 | 2,299 | 225 | 876 | 413 | 2,224,519 | 7,927,943 |
-| 4 | 19,217,056 | 4,376,632 | 9,880 | 883 | 3,798 | 1,830 | 4,393,023 | 14,824,033 |
-| total | 31,535,961 | 7,281,987 | 12,410 | 1,130 | 4,756 | 2,281 | 7,302,564 | 24,233,397 |
 
-These exact figures distinguish necessary active profiles from realizable full posets, do not turn the other profiles into failed cases, and do not label the whole \(r_{\min}\ge7\) unique-second guard as complete. This adds **zero** original size buckets.
+The following columns are disjoint accounting for three already mathematics-checked paper routes:
 
-### Reproducible static actual classifier
+1. **Original paper baseline.** Actual common B support ideal size≥6, or true ancestor closure of fixed upper-certified B anchors size≥4. For each actual first-C candidate use either the real full B-rank ceiling over its actual slot lower bound, or a genuine B ideal \(I\) of that literal C name containing the same fixed anchor with \(|I|\le3s+2\) for its true successor count s inside that ideal. Intersect all real first-C candidates. The fixed true rank-floor≥4 alternative is contained in this baseline for purposes of counting: its three true strict ancestors and itself already give ancestor closure size≥4.
+2. **The full high-support gate**, unique actual B second and every actual C-min support≥7, by the [complete real Type I/II paper proof](#a1-b9-unique-second-all-actual-cmin-support-seven). The earlier separate high/head/height guards remain valid as historical proofs and special routes, but are not additional active counting terms once this is applied.
+3. **True jointly bounded two anchors outside the first two columns.** Every real C-min support≥7 and two fixed literal common-supported B labels have actual rank floors≥4 and genuine maximum joint rank≤11. No true unique B second is required here. The actual v-before-w orientation is permitted only if w is not a strict B ancestor of v. Its maximum sum is exactly \(18-|U_B(v)\cup U_B(w)\cup\{w\}|-|U_B(w)|\): the corresponding true upper filters force those B names later, both bounds attained by ordering the literal complements first with v and w as their corresponding last names. Take the larger across genuinely allowed orientations. The [fixed true omission packet inverse](#a1-b9-actual-high-support-fixed-rank-paper-gates) supplies balance even with arbitrary overlapping omissions.
 
-The following independent classifier retains only a few records per support-recursion level, not the full 31-million profile list. It uses no cap or strong-order solver. Script outputs include the before-height coverage and the final covered union as separate stage fields.
+| Original true C-min count | Necessary actual parent profiles | Baseline paper | Full unique-second high extra | Joint literal rank extra | Listed paper union | Other profiles |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 183,381 | 97,310 | 0 | 0 | 97,310 | 86,071 |
+| 2 | 1,983,062 | 587,339 | 364 | 19 | 587,722 | 1,395,340 |
+| 3 | 10,152,462 | 2,220,706 | 3,774 | 191 | 2,224,671 | 7,927,791 |
+| 4 | 19,217,056 | 4,376,632 | 16,589 | 747 | 4,393,968 | 14,823,088 |
+| total | 31,535,961 | 7,281,987 | 20,727 | 957 | 7,303,671 | 24,232,290 |
+
+This is a static necessary true parent-profile count, not distinct full posets, not a full B9 result, and not an extra original size bucket. For provenance the immutable narrower count at 9221fdc8e369d41131f69042119ee24da89568e7 was 7,302,564; the full signed high gate adds net 1,107 in the same parent-profile denominator, not a second independent ledger.
+
+### Independent reproducible classifier (no cap DP)
+
+The static recursion keeps only support state and actual degree/width tests per current level, not the entire 31-million record domain. This is the original width≤4/D9 count with real h minima, full directed shape representatives and the exact active pure-guard priority above.
 
 ```js
 function auditB9(){
@@ -3032,12 +3051,12 @@ function auditB9(){
   }
   let shapes=[[]];for(let n=1;n<=8;n++){const G=new Map(),anti=Array.from({length:1<<n},(_,x)=>x).filter(x=>pc[x]===4);
     for(const D of shapes)for(let I=0;I<1<<D.length;I++){if(D.some((d,i)=>(I>>i&1)&&(d&I)!==d))continue;const Z=D.concat(I);if(anti.some(s=>Z.every((d,i)=>!(s>>i&1)||!(s&d))))continue;G.set(cons(Z),Z);}shapes=[...G.values()];}
-  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,heightExtra:0,middleExtra:0,extraTotal:0,all:0,rem:0}));
+  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,all:0,rem:0}));
   let done=0;
   for(const Q of shapes){
     const D=[0,0,...Q.map(x=>2|(x<<2))],U=D.map((_,i)=>D.reduce((a,k,j)=>a|(((k>>i)&1)<<j),0)),miss=D.map((d,i)=>9-pc[d|U[i]]);
     const rankFloor=D.reduce((a,d,i)=>a|((i>=2&&pc[d]>=3?1:0)<<i),0),unique=Q.filter(x=>!x).length===1,p=unique?Q.indexOf(0)+2:-1,Qbits=1020^(unique?1<<p:0),qs=unique?D.reduce((s,d,i)=>s|(((Qbits>>i&1)&&!(d&Qbits)?1:0)<<i),0):0;
-    let weakX=0, middle=0, tall=false; for(let t=Qbits;t&&unique;t&=t-1){const i=ln[t];if(D[i]&Qbits){if(pc[U[i]]>=2)tall=true;else if(pc[U[i]]===1)middle|=1<<i;}}
+    let weakX=0;
     if(pc[qs]===2)for(let s=qs;s;s&=s-1){
       const x=ln[s];if(pc[U[x]]>1)continue;
       const y=ln[qs^(1<<x)],F=Qbits&~(U[x]|(1<<x)|(1<<y));let mins=0;for(let f=F;f;f&=f-1)if(!(D[ln[f]]&F))mins++;
@@ -3057,9 +3076,9 @@ function auditB9(){
     const sv=new Int16Array(16),sz=new Int8Array(16);
     function go(k,h,cm,g,mr,sub){
       if(h){
-        const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7&&(cm&qs)===qs,oneB=unique&&mr>=7&&(weakX&~cm)!==0,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
+        const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7,oneB=false,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
         o.tot++;o.c6+=+c6;o.old+=+old;o.directExtra+=+(!old&&dir);
-        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);const hgate=mr>=7&&tall,mgate=mr>=7&&(cm&middle)!==0;o.heightExtra+=+(!all&&hgate);o.middleExtra+=+(!all&&!hgate&&mgate);o.extraTotal+=+(all||hgate||mgate);o.all+=+all;o.rem+=+!all;
+        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);o.all+=+all;o.rem+=+!all;
       }
       if(h===4)return;
       for(let j=k;j<masks.length;j++){
@@ -3074,12 +3093,9 @@ function auditB9(){
   }
   return {shapes:shapes.length,unique:shapes.filter(x=>x.filter(z=>!z).length===1).length,A};
 }
-const q=auditB9();
-const expected=[[183381,97310,0,0,0,0,97310],
-[1983062,587339,231,22,82,38,587712],
-[10152462,2220706,2299,225,876,413,2224519],
-[19217056,4376632,9880,883,3798,1830,4393023]];
-const actual=q.A.slice(1).map(x=>[x.tot,x.old,x.oneAll,x.pairExtra,x.heightExtra,x.middleExtra,x.extraTotal]);
-if(q.shapes!==7790||q.unique!==1285||JSON.stringify(expected)!==JSON.stringify(actual))throw Error(JSON.stringify(q));
+
+const q=auditB9(),actual=q.A.slice(1).map(x=>[x.tot,x.old,x.oneAll,x.pairExtra,x.all,x.rem]);
+const expect=[[183381,97310,0,0,97310,86071],[1983062,587339,364,19,587722,1395340],[10152462,2220706,3774,191,2224671,7927791],[19217056,4376632,16589,747,4393968,14823088]];
+if(q.shapes!==7790||q.unique!==1285||JSON.stringify(actual)!==JSON.stringify(expect))throw Error(JSON.stringify(q));
 console.log(JSON.stringify(actual));
 ```
