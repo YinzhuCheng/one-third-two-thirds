@@ -3014,6 +3014,25 @@ Otherwise first c omits one actual middle h and its true sole follower z, with z
 
 In that supported 3-chain/2-chain shuffle there are genuine prefix-order counts 6,3,1 at \(s_0=3,4,5\), with maximum late totals 10,6,2 and payer totals −60,−22,−5 respectively; these follow by the pre formula and at most \(4d\) late contribution. The optional \(S<Y\) just deletes the final \(s_0=5\) order. Thus one payer gives −87 (−82 with the extra edge) against at most four true z-after placements, of summed cost ≤72 (≤64 with the extra edge). Indeed z too already misses a and four actual B and crosses only real C in the z-deleted suffix. It has no unplaced actual predecessor other than h, which is exactly the h cap before z. Each payer belongs to one genuine omitted-mid, first-c, fixed supported-prefix-set and exact suffix cohort; no other early midpoint row is used twice. Consequently all true Type I words are paid, establishing the required original sum. This proves the whole stipulated high-support gate as paper; no finite parent-profile solver, no old key, and no global size-bucket increment is used.
 
+
+
+<a id="a1-b9-medium-common-d-and-two-complementary-supports"></a>
+## A1/B9 medium support: a true common-ideal gate and a complementary two-signature gate
+
+Assume A={a}, actual B9 has true unique second p after its root b, and C is the original nonempty common filter. Let \(D\) be the full true common B predecessor intersection, \(r_{\min}\) the minimum genuine B support size of actual C minima, and \(t=1+\#B\) before the first real C in a subsequent frozen exterior word of a. All stated slot ratios use the original weights of those words.
+
+**True common D≥4 at medium support.** If \(r_{\min}\ge5,\ |D|\ge4\), there is a fixed balanced pair, without degree or width assumptions in this argument. Each genuine common Q head h (Q=B minus b,p) has exact B ancestors b,p. Delete a,h, restore actual h in its legal ranks 3 through at most \(t-1\), every slot with identical actual t. Thus \(P(a<h)\le1/2+E_{\rm orig}(1/t)\le2/3\), since \(t\ge6\). If at least two such common heads exist, their two real distinct ranks at least 3 and 4 give summed lower \(\ge7/10\), so one fixed head balances. Otherwise the common ideal \(D\) contains its unique common Q head s, and a true minimal w of \(D\setminus\{b,p,s\}\) has exact ancestors \(\{b,p,s\}\). Under no balance s is early. Delete a,s,w, freeze the true exterior and genuine s insertion gap \(i\). Restore w after s through its actual first true successor or first C; all these genuine w positions have the same t. Its actual available gap \(j\) is uniform from \(i\) through at most \(t-3\), so \(\mathbb E(r_w\mid i)\le(r_s+t)/2\). Averaging proves \(P(a<w)\le(1+P(a<s))/2<2/3\); the literal floor four gives lower \(4/10\).
+
+**Exactly two actual C names, r_min≥6.** The two actual B supports have intersection at least three. Use the preceding theorem if at least four. When it is exactly three, each of the two supports has size six and their union is all actual B, so \(D=\{b,p,s\}\) and the disjoint three-name true omission filters \(X,Y\) partition B minus D. They are genuinely incomparable across sides: a cross edge would violate the upward closure of one filter. The two C names are incomparable since their full physical B supports are incomparable. Fix actual X,Y words, and freely interleave two length-four actual blocks, each a true component word followed by the unique C name that supports it. Then restore s in its actual allowed gaps after b,p and before its first true successor (in particular both C names). The first C has atom rank \(J=4,5,6,7\) in 2,8,20,40 actual merges, mean \(32/5\). Actual t is \(3+J\).
+
+If s does not precede every actual X,Y point, one fixed component has some genuine non-successor of s. At least one third of its actual internal words start with a non-successor: move the first such name to the real front (it cannot have an earlier predecessor, by transitivity) with at most three inverses. For each pair of actual component words, the first s gap before both blocks is always valid, producing total lower score \(\sum(3N_s-Z)=-28\) across 70 actual atom mergers. Every additional gap gives at least \(9-J\). In the favorable at least one-third component orders, the 35 actual side-first interleavings enable the second s-gap; their conditional mean J is the same by actual block-size symmetry, so that extra score pays at least 91 per such pair, with positive net. Upper for s is already \(\le1/2+1/7<2/3\). If s precedes all true X,Y, it has fixed rank3 and all merges remain genuine. If either actual component is an antichain, its fixed genuine twins balance; otherwise one actual minimal B name in a component has uniform mean internal rank ≤3/2 (true unique minimum or one of the two literal minima of a three-name non-antichain). For uniform merging of the two four-atom blocks the expected position multiplier is \(9/5\); hence mean favorable slots ≤\(3+(9/5)(3/2)=57/10\) (first-C clipping only helps), mean t=47/5, with true rank floor4. This exact-two-whole-C proof uses no degree or width. It is **not** a statement about h=2 true C minima if additional C-tail signatures are unspecified.
+
+**Arbitrary numbers of actual C names restricted to exactly two complementary physical size-six signatures.** Suppose both of these two actual supports occur, and the full original C has no third support. Their omission filters X,Y and common D are as above. True different-signature C names are pairwise incomparable by transitive support inclusion. Freeze genuine X,Y words and the true within-signature C words. The two actual independent blocks now have lengths \(L,M\) equal to three actual B names followed by each real C signature class. Each belongs to [4,8] by D9 at a true opposite B name (it misses a, three actual names of the other block, and every C name of that support). Interleave those blocks freely after b,p and restore s across its genuine gaps. With \(J\) the first fourth-atom rank, \(t=3+J\) with \(4\le J\le7\). If s is not a stem below all X,Y, the same true one-third internal-word argument applies. At least one third of true merges start with the designated favorable side because \(\min(L,M)/(L+M)\ge1/3\). An additional valid s gap in them earns lower score \(9-J\ge2\); this pays the original base deficit \(6-EJ\) whenever \(L+M\ge9\), since \(EJ\le56/9\). The length (4,4) boundary has just been proved above.
+
+For the exact bound, \(EJ=4+\sum_{j=4}^6P(J>j)\). At fixed total \(N=L+M\) each hypergeometric survival term is maximized at balanced lengths. For j=4 this subtracts the convex sum \(\binom L4+\binom M4\), for j=5 the numerator is \((L)_2(M)_2(N-4)/12\), and for j=6 it is \(\binom L3\binom M3\), largest by symmetric products. At equal lengths \(n,n\), with \(n\ge5\), all three terms decrease with n: for j=4 use the increasing complement factors \((n-i)/(2n-i)\), and for j=5,6 use ratios \((5/2)\prod_{i=0}^{d-1}(n-i)/(2n-1-2i)\) for d=2,3. At n=5 or balanced lengths (4,5), the values are \(20/21,50/63,10/21\), sum \(20/9\). For odd balanced \(n,n+1\), condition on whether the extra M atom is sampled in j draws. If not, it is the equal-length case; if sampled, j=4 survival is no larger because \(P_{\rm even,3}(M=3)\ge2P_{\rm even,4}(M=4)\). For j=5 the sampled-extra case needs M=1 or 2 in four equal-side draws, while no-extra five-draw survival is \(p_2+2p_1(n-1)/(2n-4)\ge p_2+p_1\) by symmetry of four draws. For j=6 the sampled-extra case needs M=2 in five equal-side draws, while equal-six survival is \(2p_2(n-2)/(2n-5)\ge p_2\). This proves the actual merge bound.
+
+If s is a stem below all X,Y, its rank3 comparison balances when mean \(t\le9\). Otherwise choose a true minimal B label of internal mean rank≤3/2 in the longer block (or a literal genuine twin pair if its three B points form an antichain). The actual free position multiplier \((L+M+1)/(L+1)<2\), so expected favorable slots ≤6, whereas mean t>9; lower is again the true floor4. This concludes the complementary-support paper family with **arbitrary actual C multiplicity but exactly those two physical support signatures**. It is not counted in any C-min-only profile numerator.
+
 <a id="a1-b9-original-parent-profiles-and-paper-guard-census"></a>
 ## A1/B9 original actual parent-profile census for the listed paper gates
 
@@ -3023,25 +3042,26 @@ For h=1,2,3,4 actual original C minima, enumerate each full true B representativ
 
 
 
-The following columns are disjoint accounting for three already mathematics-checked paper routes:
+The listed pure columns are disjoint **only for this profile accounting**, in the following order:
 
-1. **Original paper baseline.** Actual common B support ideal size≥6, or true ancestor closure of fixed upper-certified B anchors size≥4. For each actual first-C candidate use either the real full B-rank ceiling over its actual slot lower bound, or a genuine B ideal \(I\) of that literal C name containing the same fixed anchor with \(|I|\le3s+2\) for its true successor count s inside that ideal. Intersect all real first-C candidates. The fixed true rank-floor≥4 alternative is contained in this baseline for purposes of counting: its three true strict ancestors and itself already give ancestor closure size≥4.
-2. **The full high-support gate**, unique actual B second and every actual C-min support≥7, by the [complete real Type I/II paper proof](#a1-b9-unique-second-all-actual-cmin-support-seven). The earlier separate high/head/height guards remain valid as historical proofs and special routes, but are not additional active counting terms once this is applied.
-3. **True jointly bounded two anchors outside the first two columns.** Every real C-min support≥7 and two fixed literal common-supported B labels have actual rank floors≥4 and genuine maximum joint rank≤11. No true unique B second is required here. The actual v-before-w orientation is permitted only if w is not a strict B ancestor of v. Its maximum sum is exactly \(18-|U_B(v)\cup U_B(w)\cup\{w\}|-|U_B(w)|\): the corresponding true upper filters force those B names later, both bounds attained by ordering the literal complements first with v and w as their corresponding last names. Take the larger across genuinely allowed orientations. The [fixed true omission packet inverse](#a1-b9-actual-high-support-fixed-rank-paper-gates) supplies balance even with arbitrary overlapping omissions.
+1. **True common/upper baseline.** Common B ideal size≥6, or true ancestor closure size≥4 of fixed upper-certified B anchors. For every actual potential first c, certify the same literal anchor by its full B ceiling over the actual lower a-slot count, or a true ideal in its B support containing that anchor with size at most three times its true internal successor count plus two. Intersect over all genuine C minima. The literal true floor≥4 condition adds nothing here because that fixed upper-certified point already yields a true lower ideal of size≥4.
+2. **Complete high unique-second gate.** Actual true unique B second and every original C-min support≥7, by the [true whole Type I/II high guard](#a1-b9-unique-second-all-actual-cmin-support-seven). Earlier specialized high gates are retained as proof provenance, not separate additive columns.
+3. **Joint true rank outside the previous gates.** Each actual C-min support≥7, and two fixed literal commonly supported B names of true rank floor≥4 whose full true maximum joint rank is≤11. For a permissible orientation v before w this maximum is exactly \(18-|U_B(v)\cup U_B(w)\cup\{w\}|-|U_B(w)|\); the required upper filters must lie after their respective names and the two bounds are achieved by extending the successive actual ideal complements with those literal names last. Maximize over the true permissible orientations. Use the [genuine omission packet inverse](#a1-b9-actual-high-support-fixed-rank-paper-gates).
+4. **Medium common D.** Actual true unique B second, all actual C minima support at least 5 and actual common B ideal size≥4, as [proved above](#a1-b9-medium-common-d-and-two-complementary-supports). The other medium two-signature proof requires a condition on every whole actual C name, not merely on original C minima, and is deliberately not counted in this profile table.
 
-| Original true C-min count | Necessary actual parent profiles | Baseline paper | Full unique-second high extra | Joint literal rank extra | Listed paper union | Other profiles |
-|---:|---:|---:|---:|---:|---:|---:|
-| 1 | 183,381 | 97,310 | 0 | 0 | 97,310 | 86,071 |
-| 2 | 1,983,062 | 587,339 | 364 | 19 | 587,722 | 1,395,340 |
-| 3 | 10,152,462 | 2,220,706 | 3,774 | 191 | 2,224,671 | 7,927,791 |
-| 4 | 19,217,056 | 4,376,632 | 16,589 | 747 | 4,393,968 | 14,823,088 |
-| total | 31,535,961 | 7,281,987 | 20,727 | 957 | 7,303,671 | 24,232,290 |
+| Actual full C-min count | Necessary parent profiles | Baseline paper | Full high extra | Joint rank extra | Medium common-D extra | Listed paper union | Other profiles |
+|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 183,381 | 97,310 | 0 | 0 | 2,736 | 100,046 | 83,335 |
+| 2 | 1,983,062 | 587,339 | 364 | 19 | 42,661 | 630,383 | 1,352,679 |
+| 3 | 10,152,462 | 2,220,706 | 3,774 | 191 | 251,669 | 2,476,340 | 7,676,122 |
+| 4 | 19,217,056 | 4,376,632 | 16,589 | 747 | 602,835 | 4,996,803 | 14,220,253 |
+| total | 31,535,961 | 7,281,987 | 20,727 | 957 | 899,901 | 8,203,572 | 23,332,389 |
 
-This is a static necessary true parent-profile count, not distinct full posets, not a full B9 result, and not an extra original size bucket. For provenance the immutable narrower count at 9221fdc8e369d41131f69042119ee24da89568e7 was 7,302,564; the full signed high gate adds net 1,107 in the same parent-profile denominator, not a second independent ledger.
+Earlier immutable [same-denominator narrower figure](https://github.com/YinzhuCheng/one-third-two-thirds/blob/6e32412b6f1a85c358f478329cd4595349a52867/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-original-parent-profiles-and-paper-guard-census) was 7,303,671 before adding medium common-D; do not add both. The paper scope numbers describe necessary true active profile geometry, not distinct realizable full posets, not a proof of whole A1/B9, and not a new size bucket.
 
-### Independent reproducible classifier (no cap DP)
+### Independent exact static census (no cap DP)
 
-The static recursion keeps only support state and actual degree/width tests per current level, not the entire 31-million record domain. This is the original width≤4/D9 count with real h minima, full directed shape representatives and the exact active pure-guard priority above.
+The classifier streams the actual support recursion per B shape, checks mixed antichains and real degrees only, and independently gives the stated profile counts. The before-medium and after-medium values use the same true input axes.
 
 ```js
 function auditB9(){
@@ -3051,7 +3071,7 @@ function auditB9(){
   }
   let shapes=[[]];for(let n=1;n<=8;n++){const G=new Map(),anti=Array.from({length:1<<n},(_,x)=>x).filter(x=>pc[x]===4);
     for(const D of shapes)for(let I=0;I<1<<D.length;I++){if(D.some((d,i)=>(I>>i&1)&&(d&I)!==d))continue;const Z=D.concat(I);if(anti.some(s=>Z.every((d,i)=>!(s>>i&1)||!(s&d))))continue;G.set(cons(Z),Z);}shapes=[...G.values()];}
-  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,all:0,rem:0}));
+  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,medExtra:0,extended:0,all:0,rem:0}));
   let done=0;
   for(const Q of shapes){
     const D=[0,0,...Q.map(x=>2|(x<<2))],U=D.map((_,i)=>D.reduce((a,k,j)=>a|(((k>>i)&1)<<j),0)),miss=D.map((d,i)=>9-pc[d|U[i]]);
@@ -3078,7 +3098,7 @@ function auditB9(){
       if(h){
         const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7,oneB=false,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
         o.tot++;o.c6+=+c6;o.old+=+old;o.directExtra+=+(!old&&dir);
-        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);o.all+=+all;o.rem+=+!all;
+        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);const med=unique&&mr>=5&&pc[cm]>=4;o.medExtra+=+(!all&&med);o.extended+=+(all||med);o.all+=+all;o.rem+=+!all;
       }
       if(h===4)return;
       for(let j=k;j<masks.length;j++){
@@ -3094,12 +3114,11 @@ function auditB9(){
   return {shapes:shapes.length,unique:shapes.filter(x=>x.filter(z=>!z).length===1).length,A};
 }
 
-const q=auditB9(),actual=q.A.slice(1).map(x=>[x.tot,x.old,x.oneAll,x.pairExtra,x.all,x.rem]);
-const expect=[[183381,97310,0,0,97310,86071],[1983062,587339,364,19,587722,1395340],[10152462,2220706,3774,191,2224671,7927791],[19217056,4376632,16589,747,4393968,14823088]];
+const q=auditB9(),actual=q.A.slice(1).map(x=>[x.tot,x.old,x.oneAll,x.pairExtra,x.medExtra,x.extended,x.tot-x.extended]);
+const expect=[[183381,97310,0,0,2736,100046,83335],[1983062,587339,364,19,42661,630383,1352679],[10152462,2220706,3774,191,251669,2476340,7676122],[19217056,4376632,16589,747,602835,4996803,14220253]];
 if(q.shapes!==7790||q.unique!==1285||JSON.stringify(actual)!==JSON.stringify(expect))throw Error(JSON.stringify(q));
 console.log(JSON.stringify(actual));
 ```
-
 
 <a id="a1-b8-actual-unique-cmin-forced-strong-graph"></a>
 ## A1/B8 actual unique C-min: complete exact forced-strong-graph compression
