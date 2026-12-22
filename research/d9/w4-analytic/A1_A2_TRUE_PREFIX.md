@@ -4051,3 +4051,143 @@ With w=min(1,s), conditional on actual halo coordinates, A occupies its true com
 The real induced A extension law is uniform even in the full original poset. Any literal internally balanced pair in A is therefore enough. Otherwise globally orient its true strong order a1,…,am (a two-edge union bound gives probability >1/3 along composition, hence >2/3 without balance). Its fixed literal means satisfy (2i+1)/3≤μ_i≤(m+2i)/3 by charging each of the i−1 earlier and m−i later names. For each i the whole-law probability H_i=P(a_i<e)=1−μ_i Ew/(m+1). Thus H1≥1/3, and the forward difference H_i−H_(i+1)≤1/3; monotonicity of H_i is unnecessary. If 3μ_m≥m+k+1, the original mean bound ensures H_m≤2/3. The first fixed i with whole-law H_i≤2/3 is balanced (the prior fixed H is >2/3 unless i=1). Never compare the variable first halo identity. A sufficient structure-free condition is k≤m, since μ_m≥(2m+1)/3; if A has a true greatest point, μ_m=m and k≤2m−1 suffices. The [other previously signed branch](#literal-arbitrary-uniform-live-block-whole-halo) with an actual unique halo minimum can allow k≤2(m+1) by adding its fixed literal minimum to the candidate menu. Do not read that larger threshold into this no-minimum menu.
 
 Sharpness for the head/rank menu with a true A chain: let A be an m-chain and its halo a k-antichain above all A; let e be isolated. True width of this illustration may grow with k, which is allowed in the theorem. Here the free first-halo minimum density is proportional to (1−s)^(k−1), so exact H_i=1−i/(m+k+1). At k=2m−1 the true comparison H_m=2/3; for k=2m all fixed offered A_i/e fail the upper endpoint. This is only a sharpness example for the offered menu, not a balanced-pair conjecture counterexample (the halo itself contains genuine twins when k≥2).
+
+<a id="a1-b9-first-common-minimum-axis-intersection"></a>
+
+### A1/B9: fixed base-axis intersection across the true first common minimum
+
+This exact transfer uses [independently retained H1 axes](#a1-b9-true-unique-cmin-full-exact), not any unpaid proposal axis, and applies to actual H2–H4 parent profiles. It is not a fresh independent step over the much larger author-only axis catalogue and is not a paper-grade promotion.
+
+**True input and mixture.** Partition original full extension words by the first actual common name c; c must be an actual C-minimum. Within each class fix the genuine ordered word of all other actual C labels. This forces the deadline of c and its true B ancestors to be zero in that actual class. The other genuine base deadlines are determined by the real first exterior successors. This is exactly a physical cap row of the independently verified H1 kernel for the original induced parent graph with that selected c. In particular, the only extra use of “first” is the true time condition, not an assumed global comparability of the original C minima. Every original word is counted once. A signed bound on one base pair yields the same `3N−2Z≤0` in each allowed row of that block; these unnormalized bounds may be added over the original full measure **only when they concern the same original named pair and direction**. No per-first-minimum balanced pair is reselected.
+
+**Pull back through genuine aliases.** Take the independent retained base-to-base directions proved by the numerical H1 proof; omit each axis involving the selected c. If a parent H1 case is pure without a retained finite direction, do not synthesize one. For each physical C-min support, recover all isomorphisms of its full true directed parent graph with the verified representative, respecting the two literal root roles. Each restored ordered base pair inequality holds on the same physical owner; the union of those directions for this one c is sound. Then intersect these sets across **every** actual C-min name of the original parent profile. Multiple distinct actual C minima with the same mask still represent different genuine first-name classes; equality of their verified axis sets makes the finite intersection unaffected. Add the actual base comparabilities, the original required first-root direction and the true a-before-B rank floor ≥4 (under no-balance). An actual cycle in this ten-name directed relation contradicts the original strict majority order, after full original aggregation. No edge with a varying c label is carried out of its own first-name block.
+
+**Independent exact structural receipt.** The raw retained-axis input has 86,071 exact H1 profiles; 86,010 have a nonempty valid base-axis set and 85,423 have at least two. Each row contains eleven actual complete predecessor masks, then two decimal unsigned 64-bit limbs (high, low); set bit `10u+v` means the direction `u→v` is forced in the original strict order by the verified opposite upper bound. Its SHA256 is `a0e9649754553dbdbdc487a1741db71a9f87807c6e186da880de0ad3a914fc04`. The original true 7,790 B shapes and every H2/H3/H4 denominator reproduce. Without additional role transport, the old basic paper-screen net counts are 168,468 / 72,258 / 71, in exact agreement with the independent native traversal. After the current four paper guards, the literal net is 164,694 / 71,408 / 71. Restoring all true role aliases adds 2,507 distinct physical profiles, giving:
+
+| True original C minima | True parent profiles | Current signed paper | New H1-axis intersection, exact-structured |
+|---:|---:|---:|---:|
+| 2 | 1,983,062 | 630,383 | 166,175 |
+| 3 | 10,152,462 | 2,476,340 | 72,434 |
+| 4 | 19,217,056 | 4,996,803 | 71 |
+| Total H≥2 | 31,352,580 | 8,103,526 | 238,680 |
+
+The new net 238,680 profiles, the current 8,203,572 paper profiles over H1–H4, and the 83,335 exact H1 profiles not already paper are disjoint. The independent local total is **8,525,587 / 31,535,961 (27.03%)**. The geometry refresh also independently verifies zero overlap of this new net with the actual alias-expanded top-2,000 or top-5,000 higher-C-min candidate marker cohorts. Those cohorts' separate author numerical results are **not** counted in this independent total. Empty C keeps its separate proof. The B9 size bucket is not yet closed.
+
+<details><summary>Extract only the independently retained base directions from the existing H1 numeric receipts</summary>
+
+```python
+import gzip
+def bits(p):return 1<<(10*p[0]+p[1])
+seen={}
+for s in gzip.open('w4_A1B9_min_cycles_fast.jsonl.gz','rt'):
+ import json
+ a=json.loads(s);D=tuple(a['BplusC']);m=0
+ for u,v,c,mx in a['cycle']:
+  if c==1 and u<10 and v<10:assert mx<=0;m|=bits((u,v)) # cycle forced direction
+ seen[D]=m
+for s in gzip.open('w4_A1B9_h1_clause_reduce.jsonl.gz','rt'):
+ a=json.loads(s);D=tuple(a['D']);m=0
+ for kind,terms,mx,*_ in a['bounds']:
+  if kind=='A':
+   assert mx<=0 and len(terms)==1
+   u,v,_=terms[0]
+   if u<10 and v<10:m|=bits((v,u))
+ assert D not in seen
+ seen[D]=m
+with open('w4_A1B9_h1_common_axes.txt','w') as f:
+ for D,m in sorted(seen.items()):print(*D,m>>64,m&((1<<64)-1),file=f)
+print('groups',len(seen),'nonempty base',sum(bool(x) for x in seen.values()),'two or more',sum(x.bit_count()>=2 for x in seen.values()))
+```
+
+</details>
+
+<details><summary>Independent physical profile, same-name axis intersection, and alias audit</summary>
+
+```js
+function axisCensus(){
+  const W=1023,BB=1022,pc=Array.from({length:1024},(_,x)=>{let n=0;for(;x;x&=x-1)n++;return n}),ln=Array.from({length:1024},(_,x)=>31-Math.clz32(x&-x)); 
+  function cons(D){const n=D.length,cl=D.map((d,i)=>pc[d]*(n+1)+D.reduce((a,q)=>a+((q>>i)&1),0)),q=cl.slice().sort((a,b)=>a-b),p=[];let min;
+    function go(s){if(p.length===n){let x=0n;for(const i of p)for(const j of p)x=(x<<1n)|BigInt((D[i]>>j)&1);if(min===undefined||x<min)min=x;return;}for(let i=0;i<n;i++)if(!(s>>i&1)&&cl[i]===q[p.length]){p.push(i);go(s|1<<i);p.pop();}}go(0);return min;
+  }
+  let shapes=[[]];for(let n=1;n<=8;n++){const G=new Map(),anti=Array.from({length:1<<n},(_,x)=>x).filter(x=>pc[x]===4);
+    for(const D of shapes)for(let I=0;I<1<<D.length;I++){if(D.some((d,i)=>(I>>i&1)&&(d&I)!==d))continue;const Z=D.concat(I);if(anti.some(s=>Z.every((d,i)=>!(s>>i&1)||!(s&d))))continue;G.set(cons(Z),Z);}shapes=[...G.values()];}
+  const fs=require("fs"),rows=fs.readFileSync("w4_A1B9_h1_common_axes.txt","utf8").trim().split("\n"),scope=new Map(),obs=new Set();
+  const prev=new Map(),axisObs=[0,0,0],seedMatched=[0,0];for(const [name,k] of [["w4_A1B9_wanted_external2000.txt",1],["w4_A1B9_wanted_external5000.txt",2]])for(const raw of fs.readFileSync(name,"utf8").trim().split("\n")){
+    const Z=raw.trim().split(/\s+/).map(Number),Q=Z.slice(2,10).map(x=>x>>2),dkey=Z.slice(0,10).join(),key=cons(Q);if(Z.length!==11)throw Error("wanted raw");if(!prev.has(key))prev.set(key,[]);prev.get(key).push([Q,Z[10],k,dkey]);
+  }
+  let lnN=0;for(const row of rows){const w=row.trim().split(/\s+/),D=w.slice(0,11).map(Number),base=D.slice(0,10),k=base.join(),c=D[10],bits=(BigInt(w[11])<<64n)|BigInt(w[12]);if(w.length!==13||bits>>100n)throw Error("axis input");
+    if(!scope.has(k))scope.set(k,[base.slice(2).map(d=>d>>2),new Map()]);let inp=scope.get(k)[1];if(inp.has(c))throw Error("duplicate actual native support");inp.set(c,bits);axisObs[0]++;if(bits)axisObs[1]++;if(bits&(bits-1n))axisObs[2]++;lnN++;
+  }
+  const axesByIso=new Map();for(const [k,t] of scope){const z=cons(t[0]);if(axesByIso.has(z))throw Error("multiple normalized raw B shapes");axesByIso.set(z,[k,...t]);}
+  function iso(Q,C){const n=Q.length,f=(Z,i)=>pc[Z[i]]*(n+1)+Z.reduce((c,x)=>c+((x>>i)&1),0),U=Q.map((x,i)=>f(Q,i)),V=C.map((x,i)=>f(C,i)),P=[],Pout=[];
+    function dfs(S){const i=P.length;if(i===n){Pout.push(P.slice());return;}for(let j=0;j<n;j++)if(!(S>>j&1)&&U[j]===V[i]){
+      let ok=true;for(let l=0;l<i;l++){const z=P[l];if(((C[i]>>l)&1)!==((Q[j]>>z)&1)||((C[l]>>i)&1)!==((Q[z]>>j)&1)){ok=false;break;}}
+      if(ok){P.push(j);dfs(S|1<<j);P.pop();}
+    }}dfs(0);return Pout;
+  }
+  function mapCap(m,p){let z=m&3;for(let x=0;x<8;x++)if(m>>(x+2)&1)z|=1<<(p[x]+2);return z;}
+  function mapAxes(b,p){let z=0n;const q=[0,1,...p.map(v=>v+2)];for(let i=0;i<100;i++)if(b>>BigInt(i)&1n){const u=Math.trunc(i/10),v=i%10;z|=1n<<BigInt(10*q[u]+q[v]);}return z;}
+  const limbs=b=>Array.from({length:4},(_,i)=>Number((b>>BigInt(32*i))&4294967295n)|0),ZERO=[0,0,0,0],ONES=[-1,-1,-1,-1];
+  const Stat=Array.from({length:5},()=>({total:0,paperOld:0,paperNow:0,literalClosed:0,literalOldNet:0,literalNowNet:0,aliasClosed:0,aliasOldNet:0,aliasNowNet:0,overAuthor2000:0,overSeed5000:0,afterAuthor2000:0,afterSeed5000:0}));
+  const A=Array.from({length:5},()=>({tot:0,c6:0,old:0,directExtra:0,oneAll:0,oneA:0,oneB:0,pairExtra:0,medExtra:0,extended:0,all:0,rem:0}));
+  let done=0;
+  for(const Q of shapes){
+    const sg=cons(Q),record=axesByIso.get(sg),literal=new Map(),infl=new Map(),small=new Set(),large=new Set();
+    if(record){const [tag,C,ary]=record,perms=iso(Q,C);if(!perms.length)throw Error("no true iso");obs.add(tag);
+      const id=Q.join()===C.join(),primary=id?[0,1,2,3,4,5,6,7]:perms[0];for(const [r,b] of ary){literal.set(mapCap(r,primary),limbs(mapAxes(b,primary)));if(b)for(const p of perms){const z=mapCap(r,p);infl.set(z,(infl.get(z)||0n)|mapAxes(b,p));}}
+    }
+    const alias=new Map([...infl].map(([m,b])=>[m,limbs(b)])),old=prev.get(sg);
+    if(old){const pmap=new Map();for(const [C,z,x,dkey] of old){let k=C.join(),P=pmap.get(k);if(!P){P=iso(Q,C);pmap.set(k,P);}if(!P.length)throw Error("selected role mapping");seedMatched[x-1]++;for(const p of P)(x===1?small:large).add(mapCap(z,p));}}
+
+    const D=[0,0,...Q.map(x=>2|(x<<2))],U=D.map((_,i)=>D.reduce((a,k,j)=>a|(((k>>i)&1)<<j),0)),miss=D.map((d,i)=>9-pc[d|U[i]]);
+    const rankFloor=D.reduce((a,d,i)=>a|((i>=2&&pc[d]>=3?1:0)<<i),0),unique=Q.filter(x=>!x).length===1,p=unique?Q.indexOf(0)+2:-1,Qbits=1020^(unique?1<<p:0),qs=unique?D.reduce((s,d,i)=>s|(((Qbits>>i&1)&&!(d&Qbits)?1:0)<<i),0):0;
+    let weakX=0;
+    if(pc[qs]===2)for(let s=qs;s;s&=s-1){
+      const x=ln[s];if(pc[U[x]]>1)continue;
+      const y=ln[qs^(1<<x)],F=Qbits&~(U[x]|(1<<x)|(1<<y));let mins=0;for(let f=F;f;f&=f-1)if(!(D[ln[f]]&F))mins++;
+      if(mins===1)weakX|=1<<x;
+    }
+    const vpair=[];for(let s=rankFloor;s;s&=s-1){const i=ln[s];for(let t=s&(s-1);t;t&=t-1){const j=ln[t];let g=-1;if(!(D[i]>>j&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<j]-pc[U[j]]);if(!(D[j]>>i&1))g=Math.max(g,18-pc[U[i]|U[j]|1<<i]-pc[U[i]]);if(g<=11)vpair.push((1<<i)|(1<<j));}}
+    const width=new Uint8Array(1024),ideal=new Uint8Array(1024),closure=new Uint16Array(1024),pairIn=new Uint8Array(1024);
+    for(let s=1;s<=W;s++){let all=0,edge=0,w=0;for(let t=s;t;t&=t-1){const i=ln[t];all|=D[i]|1<<i;edge|=D[i]&s;w=Math.max(w,width[s^(1<<i)]);}width[s]=edge?w:pc[s];ideal[s]=+(all===s);closure[s]=all&BB;if(vpair.some(z=>(z&s)===z))pairIn[s]=1;}
+    const arcs0=D.slice();arcs0[0]|=2;for(let i=2;i<10;i++)if(pc[D[i]]>=3)arcs0[i]|=1;const cache=new Map();
+    function cycle(a,b,c,d){if(!(a|b|c|d))return false;const k=a+","+b+","+c+","+d,old=cache.get(k);if(old!==undefined)return old;
+      const A=arcs0.slice(),K=[a,b,c,d];for(let j=0;j<4;j++)for(let x=K[j];x;x&=x-1){const n=32*j+31-Math.clz32(x&-x),u=Math.trunc(n/10),v=n%10;A[v]|=1<<u;}
+      let s=1023;while(s){let did=false;for(let t=s;t;t&=t-1){let i=ln[t];if(!(A[i]&s)){s^=1<<i;did=true;break;}}if(!did)break;}const yes=s!==0;cache.set(k,yes);return yes;
+    }
+    const masks=[];for(let s=3;s<=W;s+=4)if(ideal[s]){
+      const base=s&BB,r=pc[base];let g=0;
+      for(let i=2;i<10;i++){
+        if(3*(9-pc[U[i]])<=2*(r+1)){g|=1<<i;continue;}
+        for(let I=base;I;I=(I-1)&base)if((I>>i&1)&&ideal[I]&&pc[I]<=3*pc[I&U[i]]+2){g|=1<<i;break;}
+      }
+      masks.push([base,r,W^s,g,literal.get(s)||ZERO,alias.get(s)||ZERO,small.has(s),large.has(s)]);
+    }
+    const sv=new Int16Array(16),sz=new Int8Array(16);
+    function go(k,h,cm,g,mr,sub,l0,l1,l2,l3,a0,a1,a2,a3,h20,h50){
+      if(h){
+        const o=A[h], c6=pc[cm]>=6, old=c6||pc[closure[g]]>=4, dir=(g&rankFloor)!==0, oneA=unique&&mr>=7,oneB=false,pair=mr>=7&&pairIn[cm], all=old||dir||oneA||oneB||pair;
+        o.tot++;o.c6+=+c6;o.old+=+old;o.directExtra+=+(!old&&dir);
+        o.oneAll+=+(!old&&!dir&&(oneA||oneB));o.oneA+=+(!old&&!dir&&oneA);o.oneB+=+(!old&&!dir&&oneB);o.pairExtra+=+(!old&&!dir&&!oneA&&!oneB&&pair);const med=unique&&mr>=5&&pc[cm]>=4;o.medExtra+=+(!all&&med);o.extended+=+(all||med);if(h>=2){const q=Stat[h],P0=old||dir||oneA,P=all||med;q.total++;q.paperOld+=+P0;q.paperNow+=+P;
+          const l=cycle(l0,l1,l2,l3),a=cycle(a0,a1,a2,a3);if(l&&!a)throw Error("alias inclusion");q.literalClosed+=+l;q.literalOldNet+=+(l&&!P0);q.literalNowNet+=+(l&&!P);
+          q.aliasClosed+=+a;q.aliasOldNet+=+(a&&!P0);q.aliasNowNet+=+(a&&!P);q.overAuthor2000+=+(a&&!P&&h20);q.overSeed5000+=+(a&&!P&&h50);q.afterAuthor2000+=+(a&&!P&&!h20);q.afterSeed5000+=+(a&&!P&&!h50);
+        }o.all+=+all;o.rem+=+!all;
+      }
+      if(h===4)return;
+      for(let j=k;j<masks.length;j++){
+        const [base,r,off,upper,L,A,y,z]=masks[j];if(h>Math.min(r,mr))continue; // 10 active private labels: 10-(r+1)+h ≤ 9
+        let ok=true;for(let s=off;s;s&=s-1)if(miss[ln[s]]>=9){ok=false;break;}if(!ok)continue;
+        sv[sub]=base;sz[sub]=1;
+        for(let t=0;t<sub;t++){const x=sv[t]|base,z=sz[t]+1;if(width[BB&~x]>=5-z){ok=false;break;}sv[sub+1+t]=x;sz[sub+1+t]=z;}if(!ok)continue;
+        for(let s=off;s;s&=s-1)miss[ln[s]]++;go(j,h+1,cm&base,g&upper,Math.min(mr,r),2*sub+1,l0&L[0],l1&L[1],l2&L[2],l3&L[3],a0&A[0],a1&A[1],a2&A[2],a3&A[3],h20||y,h50||z);for(let s=off;s;s&=s-1)miss[ln[s]]--;
+      }
+    }
+    go(0,0,BB,1020,10,0,...ONES,...ONES,false,false);done++;
+  }
+  return {shapes:shapes.length,axisObs,axisShapes:scope.size,matchedShapes:obs.size,seedMatched,Stat:Stat.slice(2)};
+}
+
+console.log(JSON.stringify(axisCensus()));
+```
+
+</details>
