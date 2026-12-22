@@ -536,3 +536,15 @@ const W=[[[0,31,0,0,20,38,26,0],[0,31,0,0,20,38,26,0],[0,31,0,0,20,38,26,0],[0,3
 const E=[[-83,-83,-83,-970,-973,-950],[-908,-75,-75,-75,-84,-754]];
 for(let mode=0;mode<=1;mode++)for(let k=0;k<=5;k++){let a=allBoth(k,mode),m=Math.max(...a.map(r=>r.x.reduce((s,v,i)=>s+v*W[mode][k][i],0)));if(m!==E[mode][k])throw Error("K omits both");console.log(mode,k,a.length,m);}
 ```
+
+
+<a id="a1-b3-twin-h0-short-chain-unique-x-min"></a>
+## A1/B3真h0、对侧真短二链、X有唯一真实极小：任真D的无表比较
+
+此为原A1/B3（B叉）无零，实际Y就是 \(Y_1<Y_2\)，X有固定真唯一极小c，D为任真实双翼等候，沿真镜也可。保所有真D前插。固定真核心字，u、v是首X等待/首Y等待前面的真实名字数；\(uv=0,\ u\le2\)。同一原恢复数与票
+\[
+ Z=8+3(u+v),\quad 2N(x<y)-Z=3(v-u),\quad N(x<a)=3+v,\quad N(y<a)=3+u.
+\]
+由\(3N(x<a)-Z=1-3u,\ 3N(y<a)-Z=1-3v\)及两真上票无条件非负，若这两固定对均不平衡，则在统一的**未恢复真核心字**索引上 \(E u,E v>1/3\)。因此真双腰反向清价 \(E(8-6u+12v)>0\)。若固定双腰亦不行，必 \(E(6v-12u-8)>0\)。真c在任何先出X的真字上都是最先X，故 \(N(c<y)=3v\)（普遍任真X字面票最多3v）；原下价 \(E(6v-3u-8)>0\)。
+
+原上票直接把Y的实际真孔成组，不需X实名另有任何秩帽。冻实际 \(K=X\cup D\) 的真内词，\(\mathsf a,\mathsf b\) 是其首真F1/F2截帽，\(\mathsf a\le\mathsf b\)；恢复真实Y1于孔 \(0\le j\le\mathsf a\)，Y2有 \(\mathsf b+1-j\) 个真实孔。Y1真漏x以及真首等待前 \(\mathsf a\) 个K点，故\(\mathsf a\le8\)。真实孔乘数递减，按同一未恢复核心索引给 \(E(j\mid K)\le\mathsf a/2\le4\) 且 \(v\le j\)。故原 \(E(2Z-3N(c<y))=E(16+6u-3v)\ge4\)，全原一次取固定c/y。这个分支允许至多七个X以及任真实D，替代旧X≤5或另选真实rank受帽陪点，不重复计，不推X多真实极小。
