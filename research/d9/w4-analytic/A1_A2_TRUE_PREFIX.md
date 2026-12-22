@@ -3640,6 +3640,8 @@ General saturation fact: when c_A reaches Δ−1−m, every actual opposing arm 
 
 This is still the local census of [necessary physical C-min parent profiles](#a1-b8-original-parent-profiles-four-paper-guards), not a probability over actual finite posets or an additional ordered size bucket. The original entire unique C-minimum H1 is accounted for on its own, [including its separately compressed exact proof](#a1-b8-unique-cmin-residual-clause-compression). For h≥2 select one **actual C-minimum**, fixed in the original poset, not assumed to be its only C-minimum. Its proof tests a relaxed single-marker tail. All 5,000 tested marker types are true literal base profiles; 4,986 pass the full physical role/signature gate after transporting all 14 failed proposal signatures. Failures are not counterexamples and are not counted as proved by these sources. A fixed safe literal marker profile suffices for any genuine input that contains it, regardless of its other actual minimal common points. Membership is counted once after the paper guards, even if multiple markers are safe.
 
+The [thin immutable marker inputs and standalone verifiers](https://github.com/YinzhuCheng/one-third-two-thirds/blob/1d5ddef3caa80a1b4939033c226fd869747002e2/research/d9/w4-analytic/verify/a1-b8-selected/README.md) preserve the exact 5,000 attempted and 4,986 safe physical masks. The independent geometry script reconstructs this table from those two lists alone, with no cap score run, no historical keys, and no large receipt download. The separate filter reconstructs the true-role admission from the original complete numeric logs if available. The numeric owner/cut compiler and explicit finite proof are different layers.
+
 **True relaxed tail.** With real base `I={a}∪B∪{c}` and selected actual C-minimum c, freeze the entire genuine order of `C\{c}`. Because c is a real C-minimum and no remaining C is an ancestor of a B-private name or a, this base is a true ideal. Both roots must be placed before every real exterior point. For each remaining base label v, its last admissible slot index is the number of initial true exterior names before its first genuine successor (or the actual exterior length, if none). The cap is at most `9−deg_I(v)`, with predecessor caps nondecreasing along true relations. In particular **do not force the selected c to cap zero**: other original C-minima may precede it. One may cut the ordered exterior after the maximum cap without altering these physical insertions. For each such bounded cap chart, count exact `Z` and literal `N_{i<j}` by an ideal DP on (placed base ideal, current exterior slot). A base transition places a true available name by its cutoff; tail advance is allowed only when all labels with elapsed cap are placed. Forward × reverse completion masses at placing the later literal name recover the directed comparisons. Every actual exterior law is a nonnegative weighted sum of these unnormalized charts; retain a single original fixed strong-order contradiction on each original profile.
 
 **Independent numerical terminal sign.** All eight selected shards pass. In seven, every recorded compact integer extremum was matched by the independent exact replay. For the first shard use its independently regenerated equivalent raw certificate route, not a claim of byte-for-byte agreement of every compact author extremum. This route checks 741 physical marker profiles, 24,955,438 cap charts, independently derives 13,433 directed nonpositive maxima, and rules out the strict order entirely in 247 profiles. The remaining 4,187 literal fixed original strong orders are checked against the independently transported raw exact witnesses, including repeated literal orders that are role-isomorphic. The route has 165,119,906 explicit exact certificate row evaluations and worst maximum zero. Any retained finite weight is checked on genuine relaxed caps; there are no historical keys.
@@ -3802,3 +3804,118 @@ Under the actual marginal of the halo and all frozen exterior, let J=P(e<s)=Ew. 
 We have H_1≥1/3 since J≤1 and μ_1≤(m+2)/3. For adjacent fixed labels the forward drop H_i−H_(i+1)≤1/3 follows from μ_(i+1)−μ_i≤(m+1)/3. No monotonicity of the H_i is asserted or needed. If any H_i≤2/3, the first such literal label gives a balanced pair: the previous H_i was strictly above 2/3 and the drop is at most 1/3, or use the H_1 lower directly. If all H_i>2/3, then in particular H_m and μ_m≥(2m+1)/3 give J<(m+1)/(2m+1)≤2/3. With the preceding lower, e/s is the fixed original balanced pair. For an empty halo set w=1 purely algebraically; H_m≤2/3 and a fictitious s is never compared. The global decision uses the true original probabilities, not conditioned identities separately chosen by frame.
 
 The actual A1/B3 case c<d plus the isolated live e, with all own halo names waiting for d, is the m=2 true chain specialization (d above c implies halo waits whole A). Its exact illustrative D9 model has predecessor masks [0,0,2,2,3,3,55,119,55,59,571,255,2303,6399,14591] in roles [a,b,x,y,z0,z1,c,d,e,Y1,Y2,s1,s2,s3,s4], width4, degree9, Z=22442, N(d<e)=15790, N(e<s1)=9978. This is only the stated true whole-halo module, not the whole (1,3) bucket.
+
+<a id="a1-b9-true-unique-cmin-full-exact"></a>
+
+### A1/B9: all actual original unique C-minimum profiles independently exact
+
+The frozen B-private side is the same 7,790 true naked-tail shapes, of which 1,285 have a genuine unique second point, in the [original B9 census](#a1-b9-original-parent-profiles-and-paper-guard-census). This section is the **whole true H1 entrance only**, not a claim about higher-number C minima, full A1/B9, or a new ordered size bucket. Empty C stays in its previous paper entrance. The full H1 mathematics was independently accepted; it uses exact finite signs and is not a paper-rate promotion.
+
+**Original physical input and caps.** Freeze an actual linear extension of the common suffix after removing the unique genuine common minimum c. Finite descent forces every other actual common name to await c. Thus c and all its actual ancestors are placed before all of this actual exterior. The private base has ten real labels (a,b plus eight private tail names), and adding c gives eleven. For each real base label, its deadline is the true externally first successor (or end), bounded by `9−deg_I(v)` in the true retained base `I=A∪B∪{c}`; along actual comparabilities the time caps are nondecreasing. The root caps and the caps of c and its real ancestors are zero. Count true (Z,N) in each exact owner using forward ideal placements and the true exterior-slot count. Tail advance is legal only after every actual elapsed-deadline label is present. Directed pair counts use the same original denominator; a fixed comparison or nonnegative multi-score with nonpositive bound on all charts passes to the true weighted original word law.
+
+**Independent exact terminal replay (original replay split):**
+- Of the 183,381 necessary actual H1 parent profiles, the original first paper-screen accounts for **97,310** in this replay. All other **86,071** have an independently verified exact terminal proof. The exact replay sees **153,276,458** genuine cap charts altogether.
+- **84,590** of the exact cases use a fixed literal pair, over 142,733,168 actual cap charts and 168,838 retained independent bounds. Of these, 342 use one exact upper bound on an actual `P(a<v)` and the genuine B-rank floor at least four; 84,248 use opposite verified upper bounds on the **same original literal pair** (78,061 a–B, 6,126 B–B, 61 B–C). No longer-cycle argument or global choose-per-fiber shortcut is used.
+- In the remaining **1,481**, the fixed clauses cover all 1,977,170 original possible strict orders (before finite exclusions), with 10,594 after the exact forced directions. Exactly 2,958 single directions and 1,521 nonnegative multipliers were independently checked over 10,543,290 physical caps; all 32,290,463 executed products agree with the exact source, maximum zero. Source role transport uses only the same full actual role and ordered predecessor relation signature.
+- Total retained finite proof incidence: 171,796 single axes + 1,521 multi-scores. Counts are at the physical profile/cap and proof-dependence levels as stated, not a claim about a globally minimal certificate, cost of all searches, or number of actual posets.
+
+**Active disjoint local coverage.** The previous replay's 97,310 initial paper screen is not the latest paper definition. The signed medium common-ideal gate gives another 2,736 H1 profiles already present in the 86,071 exact replay. After prioritizing all paper gates, the H1 row is therefore **100,046 paper + 83,335 newly counted exact = 183,381**, not 100,046 + 86,071. Combining the existing 8,203,572 paper profiles over all h=1..4 with this disjoint net exact part yields **8,286,907 / 31,535,961** independently closed local necessary profiles (26.28%). This does not include the author-only selected higher-minimum experiments, does not change the H1 paper grade, and does not add a whole ordered size bucket.
+
+<details><summary>Independent fixed literal-pair replay (the raw logs are separate numeric artifacts)</summary>
+
+```js
+const fs=require('fs'),ZL=require('zlib'),geo=(()=>{const pc=x=>x.toString(2).replaceAll("0","").length,seen=new Set,S=[],B=1022;let psize=0,unique=0;function rec(X){let k=X.length;if(k<8){for(let d=0;d<1<<k;d++)if(X.every((x,i)=>!(d>>i&1)||(x&d)===x)){let u=((1<<k)-1)&~d,bad=false;for(let z=u;z;z=(z-1)&u)if(pc(z)===3&&X.every((x,i)=>!(z>>i&1)||!(x&z))){bad=true;break;}if(!bad)rec([...X,d]);}return;}
+let deg=X.map((d,i)=>9*pc(d)+X.filter(v=>v>>i&1).length),bu=new Map;for(let i=0;i<8;i++){if(!bu.has(deg[i]))bu.set(deg[i],[]);bu.get(deg[i]).push(i);}let L=[...bu.keys()].sort((a,b)=>a-b).flatMap(i=>Array.from({length:bu.get(i).length},()=>bu.get(i))),P=new Int8Array(8),lo=Infinity,hi=Infinity;
+function choose(i,m){if(i===8){let a=0,b=0;for(let i=0;i<8;i++)for(let j=0;j<8;j++)if(X[P[i]]>>P[j]&1){if(i<4)a|=1<<(8*i+j);else b|=1<<(8*(i-4)+j);}a=a>>>0;b=b>>>0;if(b<hi||(b===hi&&a<lo)){hi=b;lo=a;}return;}
+for(let u of L[i])if(!(m>>u&1)){P[i]=u;choose(i+1,m|1<<u);}}choose(0,0);let sig=hi+':'+lo;if(seen.has(sig))return;seen.add(sig);if(X.filter(v=>v===0).length===1)unique++;let D=[0,0,...X.map(x=>2|(x<<2))],U=D.map((d,i)=>D.reduce((v,y,j)=>v|((y>>i&1)<<j),0)),bc=D.map((d,i)=>9-pc(d|U[i]));
+for(let c=3;c<1024;c+=4){if(D.some((d,i)=>c>>i&1?(c&d)!==d:bc[i]===9))continue;
+let m=c&B,k0=pc(m),paper="";if(k0>=6)paper="commonD6";else{let V=0;for(let i=2;i<10;i++){let q=3*(9-pc(U[i]))<=2*(k0+1);for(let j=m;j&&!q;j=(j-1)&m)if((j>>i&1)&&D.every((d,h)=>!(j>>h&1)||(d&j)===d)&&pc(j)<=3*pc(U[i]&j)+2)q=true;if(q){if(pc(D[i])>=3){paper="literalRankFloor";break;}V|=D[i]|1<<i;}}if(!paper&&pc(V)>=4)paper="upperAnchorIdeal";}
+if(!paper&&X.filter(v=>v===0).length===1&&k0>=7)paper='candidateOneHigh';if(paper)psize++;S.push([[...D,c],paper]);}}
+rec([]);return {S,psize,unique,shapes:seen.size};})(),G=geo.S,N=11,M=(1<<N)-1,pc=Array.from({length:M+1},(_,m)=>m.toString(2).replaceAll('0','').length);
+function run(lo,hi){
+const C=new Map, raw=ZL.gunzipSync(fs.readFileSync('w4_A1B9_min_cycles_fast.jsonl.gz')).toString().trim().split('\n');
+for(let l of raw){let r=JSON.parse(l),i=r.group;if(i>=lo&&i<hi){if(C.has(i))throw Error('double group');C.set(i,r);}}
+const ok=new Set,sz=new Map;
+for(let f of ["w4_A1B9_compact1_pilot.txt.gz","w4_A1B9_compact1_prefix62800.txt.gz","w4_A1B9_compact_fast_tail.txt.gz","w4_A1B9_compact1_part1.txt.gz"]){for(let l of ZL.gunzipSync(fs.readFileSync(f)).toString().split('\n')){if(!l.startsWith("FORCED ")&&!l.startsWith("GROUP "))continue;let s=l.split(" "),gid=+s[1];if(gid<lo||gid>=hi)continue;
+ if(s[0]==="FORCED"&&C.has(gid)){let r=C.get(gid),map=new Map(s.slice(2).map(x=>{let [a,b,m]=x.split(",").map(Number);return [a*N+b,m];}));for(let [a,b,k,v] of r.cycle)if(k===1&&!(v<=0&&map.get(b*N+a)===v))throw Error("source axis "+gid);if(ok.has(gid))throw Error('duplicate receipt');ok.add(gid);}
+ if(s[0]==="GROUP"){if((+s[7]===0)!==C.has(gid))throw Error("missing cycle physical "+gid);if(C.has(gid))sz.set(gid,+s[3]);}
+}}
+let out={c1:0,c2:0,charts:0,groups:0,axes:0,max:-Infinity,types:{},ordinary:{}};
+for(let [gid,r] of C){let [D,paper]=G[gid],{BplusC,cycle,forced_cost}=r;if(!ok.has(gid)||!sz.has(gid)||paper||D.join()!==BplusC.join()||cycle.length!==2||cycle[0][0]!==cycle[1][1]||cycle[0][1]!==cycle[1][0]||cycle[0][0]===cycle[0][1]||cycle.reduce((a,v)=>a+v[2],0)!==forced_cost)throw Error("cycle type "+gid);
+if(forced_cost===1){let [u,v]=cycle.find(x=>x[2]===1);if(v!==0||u<2||u>9||pc[D[u]]<3)throw Error('wrong pure lower');out.c1++;}else if(forced_cost===2){let [u,v]=cycle[0];if(u===1||v===1)throw Error('bad role');let key=u===0||v===0?"aB":u===10||v===10?"BC":"BB";out.types[key]=(out.types[key]||0)+1;out.c2++;}else throw Error('cost');
+let [u,v]=cycle[0].slice(0,2).sort((a,b)=>a-b);if(D[u]>>v&1||D[v]>>u&1)throw Error('physically comparable');let U=D.map((_,i)=>D.reduce((m,d,j)=>m|((d>>i&1)<<j),0)),cap=D.map((d,i)=>i<2||i===10||D[10]>>i&1?0:9-(N-1-pc[d|U[i]])),I=[],J=new Int16Array(M+1).fill(-1);
+for(let m=0;m<=M;m++)if(D.every((d,i)=>!(m>>i&1)||(m&d)===d)){J[m]=I.length;I.push(m);}
+let T=I.length,ea=[0],ed=[],edn=[];for(let [i,m] of I.entries()){for(let j=0;j<N;j++)if(!(m>>j&1)&&!(D[j]&~m)){ed.push(J[m|1<<j]);edn.push(j===v&&(m>>u&1)?1:0);}ea.push(ed.length);}
+const A=new Float64Array(T*10),B=new Float64Array(T*10),need=new Int16Array(10),X=[0,0];let c0=0,c1=-Infinity,c2=-Infinity;
+function count(){let h=0;need.fill(0);for(let i=0;i<N;i++){h=Math.max(h,X[i]);if(X[i]<9)need[X[i]+1]|=1<<i;}for(let j=1;j<=h;j++)need[j]|=need[j-1];A.fill(0);B.fill(0);A[0]=1;
+ for(let j=0;j<=h;j++){let off=j*T,R=need[j+1]||0;for(let i=0;i<T;i++){let f=A[off+i];if(!f)continue;let b=B[off+i];if(j<h&&!(R&~I[i])){A[off+T+i]+=f;B[off+T+i]+=b;}for(let e=ea[i];e<ea[i+1];e++){let z=off+ed[e];A[z]+=f;B[z]+=b+(edn[e]?f:0);}}}
+ let z=A[(h+1)*T-1],n=B[(h+1)*T-1];if(!Number.isSafeInteger(z)||!Number.isSafeInteger(n)||z<=0)throw Error("mass");c0++;c1=Math.max(c1,3*n-2*z);c2=Math.max(c2,z-3*n);}
+function caps(i){if(i===N){count();return;}let l=0;for(let j=0;j<i;j++)if(D[i]>>j&1)l=Math.max(l,X[j]);for(let a=l;a<=cap[i];a++){X[i]=a;caps(i+1)}}caps(2);
+if(c0!==sz.get(gid))throw Error("row count "+gid+" "+c0+" "+sz.get(gid));for(let [a,b,k,x] of cycle)if(k===1){let m=a===u?c2:c1;if(m!==x||m>0)throw Error(JSON.stringify([gid,a,b,m,x]));out.max=Math.max(out.max,m);out.axes++;}
+out.groups++;out.charts+=c0;if(out.groups%1250===0)console.error(gid,out.groups,out.charts);
+}
+return out;
+}
+console.log(run(Number(process.argv[2] ?? 0), Number(process.argv[3] ?? 183381)));
+```
+
+</details>
+
+<details><summary>Independent numeric check of the retained dynamic scores</summary>
+
+```js
+const fs=require('fs'),z=require('zlib'),G=(()=>{const pc=x=>x.toString(2).replaceAll("0","").length,seen=new Set,S=[],B=1022;let psize=0,unique=0;function rec(X){let k=X.length;if(k<8){for(let d=0;d<1<<k;d++)if(X.every((x,i)=>!(d>>i&1)||(x&d)===x)){let u=((1<<k)-1)&~d,bad=false;for(let z=u;z;z=(z-1)&u)if(pc(z)===3&&X.every((x,i)=>!(z>>i&1)||!(x&z))){bad=true;break;}if(!bad)rec([...X,d]);}return;}
+let deg=X.map((d,i)=>9*pc(d)+X.filter(v=>v>>i&1).length),bu=new Map;for(let i=0;i<8;i++){if(!bu.has(deg[i]))bu.set(deg[i],[]);bu.get(deg[i]).push(i);}let L=[...bu.keys()].sort((a,b)=>a-b).flatMap(i=>Array.from({length:bu.get(i).length},()=>bu.get(i))),P=new Int8Array(8),lo=Infinity,hi=Infinity;
+function choose(i,m){if(i===8){let a=0,b=0;for(let i=0;i<8;i++)for(let j=0;j<8;j++)if(X[P[i]]>>P[j]&1){if(i<4)a|=1<<(8*i+j);else b|=1<<(8*(i-4)+j);}a=a>>>0;b=b>>>0;if(b<hi||(b===hi&&a<lo)){hi=b;lo=a;}return;}
+for(let u of L[i])if(!(m>>u&1)){P[i]=u;choose(i+1,m|1<<u);}}choose(0,0);let sig=hi+':'+lo;if(seen.has(sig))return;seen.add(sig);if(X.filter(v=>v===0).length===1)unique++;let D=[0,0,...X.map(x=>2|(x<<2))],U=D.map((d,i)=>D.reduce((v,y,j)=>v|((y>>i&1)<<j),0)),bc=D.map((d,i)=>9-pc(d|U[i]));
+for(let c=3;c<1024;c+=4){if(D.some((d,i)=>c>>i&1?(c&d)!==d:bc[i]===9))continue;
+let m=c&B,k0=pc(m),paper="";if(k0>=6)paper="commonD6";else{let V=0;for(let i=2;i<10;i++){let q=3*(9-pc(U[i]))<=2*(k0+1);for(let j=m;j&&!q;j=(j-1)&m)if((j>>i&1)&&D.every((d,h)=>!(j>>h&1)||(d&j)===d)&&pc(j)<=3*pc(U[i]&j)+2)q=true;if(q){if(pc(D[i])>=3){paper="literalRankFloor";break;}V|=D[i]|1<<i;}}if(!paper&&pc(V)>=4)paper="upperAnchorIdeal";}
+if(!paper&&X.filter(v=>v===0).length===1&&k0>=7)paper='candidateOneHigh';if(paper)psize++;S.push([[...D,c],paper]);}}
+rec([]);return {S,psize,unique,shapes:seen.size};})().S,N=11,M=(1<<N)-1,pc=Array.from({length:M+1},(_,i)=>i.toString(2).replaceAll("0","").length);
+const C=new Map;for(let l of z.gunzipSync(fs.readFileSync('w4_A1B9_h1_clause_reduce.jsonl.gz')).toString().trim().split('\n')){let q=JSON.parse(l);if(C.has(q.gid))throw Error('duplicate');C.set(q.gid,q);}
+const Ref=new Map;for(let f of ["w4_A1B9_compact1_pilot.txt.gz","w4_A1B9_compact1_prefix62800.txt.gz","w4_A1B9_compact_fast_tail.txt.gz","w4_A1B9_compact1_part1.txt.gz"])for(let l of z.gunzipSync(fs.readFileSync(f)).toString().split('\n'))if(l.startsWith("GROUP ")){let a=l.split(' '),g=+a[1];if(C.has(g)){if(Ref.has(g)||+a[7]!==C.get(g).forcedO)throw Error("profile cohort");Ref.set(g,+a[3]);}}
+if(C.size!==1481||C.size!==Ref.size)throw Error("scope");
+function run(low=0,high=183381){let out={groups:0,caps:0,axes:0,multi:0,products:0,max:-Infinity,integerBound:0};for(let [gid,r] of C){if(gid<low||gid>=high)continue;let [D,paper]=G[gid];if(paper||D.join()!==r.D.join())throw Error("physical "+gid);
+let U=D.map((_,i)=>D.reduce((v,d,j)=>v|((d>>i&1)<<j),0)),cap=D.map((d,i)=>i<2||i===10||D[10]>>i&1?0:9-(N-1-pc[d|U[i]])),I=[],J=new Int16Array(M+1).fill(-1);
+for(let m=0;m<=M;m++)if(D.every((d,i)=>!(m>>i&1)||(m&d)===d)){J[m]=I.length;I.push(m);}
+let pair=[],ie=new Int16Array(N*N).fill(-1),cla=[],w0=0;for(let [kind,L,mx] of r.bounds){if(mx>0||!L.length)throw Error('bad expected');let v=[],Z=0,aw=0;for(let [a,b,w] of L){if(!Number.isSafeInteger(w)||w<=0||D[a]>>b&1||D[b]>>a&1)throw Error('bad axis');let p=Math.min(a,b),q=Math.max(a,b),k=p*N+q;if(ie[k]<0){ie[k]=pair.length;pair.push([p,q]);}v.push([ie[k],a<b?3*w:-3*w]);Z+=a<b?-2*w:w;aw+=w;}w0=Math.max(w0,aw);cla.push([v,Z,mx,-Infinity]);out[kind==='A'?'axes':'multi']++;}
+let ea=[0],ed=[],go=[0],gi=[];for(let m of I){for(let j=0;j<N;j++)if(!(m>>j&1)&&!(D[j]&~m)){ed.push(J[m|1<<j]);for(let [i,[a,b]] of pair.entries())if(j===b&&(m>>a&1))gi.push(i);go.push(gi.length);}ea.push(ed.length);}
+let T=I.length,A=new Float64Array(T*10),L=new Float64Array(T*10),R=new Float64Array(pair.length),need=new Int16Array(10),X=[0,0],n0=0;
+function count(){let h=0;need.fill(0);for(let i=0;i<N;i++){h=Math.max(h,X[i]);if(X[i]<9)need[X[i]+1]|=1<<i;}for(let j=1;j<=h;j++)need[j]|=need[j-1];A.fill(0);R.fill(0);
+ for(let j=h;j>=0;j--){let b=j*T,Q=need[j+1]||0;L[b+T-1]=1;for(let i=T-2;i>=0;i--){let q=j<h&&!(Q&~I[i])?L[b+T+i]:0;for(let e=ea[i];e<ea[i+1];e++)q+=L[b+ed[e]];L[b+i]=q;}}
+ A[0]=1;for(let j=0;j<=h;j++){let off=j*T,Q=need[j+1]||0;for(let i=0;i<T-1;i++){let a=A[off+i];if(!a||!L[off+i])continue;if(j<h&&!(Q&~I[i]))A[off+T+i]+=a;for(let e=ea[i];e<ea[i+1];e++){let x=off+ed[e],f=a*L[x];if(!f)continue;A[x]+=a;for(let t=go[e];t<go[e+1];t++)R[gi[t]]+=f;}}}
+ const Z=L[0],ub=5*Z*w0;if(!Number.isSafeInteger(ub)||Z<=0)throw Error('unsafe exact');out.integerBound=Math.max(out.integerBound,ub);
+ for(let c of cla){let [v,d]=c,s=d*Z;for(let [i,w] of v)s+=w*R[i];c[3]=Math.max(c[3],s);}n0++;}
+ function walk(i){if(i===N){count();return;}let l=0;for(let j=0;j<i;j++)if(D[i]>>j&1)l=Math.max(l,X[j]);for(let a=l;a<=cap[i];a++){X[i]=a;walk(i+1)}}walk(2);
+ if(n0!==Ref.get(gid))throw Error(["cap count",gid,n0,Ref.get(gid)]);for(let c of cla){if(c[2]!==c[3]||c[3]>0)throw Error(["certificate max",gid,c]);out.max=Math.max(out.max,c[3]);}
+ out.groups++;out.caps+=n0;out.products+=n0*cla.length;if(out.groups%100===0)console.error(gid,out.groups,out.caps);
+}return out;}
+
+console.log(run());
+```
+
+</details>
+
+<details><summary>Independent original orientation coverage and exact role transport</summary>
+
+```js
+const fs=require('fs'),z=require('zlib'),G=(()=>{const pc=x=>x.toString(2).replaceAll("0","").length,seen=new Set,S=[],B=1022;let psize=0,unique=0;function rec(X){let k=X.length;if(k<8){for(let d=0;d<1<<k;d++)if(X.every((x,i)=>!(d>>i&1)||(x&d)===x)){let u=((1<<k)-1)&~d,bad=false;for(let z=u;z;z=(z-1)&u)if(pc(z)===3&&X.every((x,i)=>!(z>>i&1)||!(x&z))){bad=true;break;}if(!bad)rec([...X,d]);}return;}
+let deg=X.map((d,i)=>9*pc(d)+X.filter(v=>v>>i&1).length),bu=new Map;for(let i=0;i<8;i++){if(!bu.has(deg[i]))bu.set(deg[i],[]);bu.get(deg[i]).push(i);}let L=[...bu.keys()].sort((a,b)=>a-b).flatMap(i=>Array.from({length:bu.get(i).length},()=>bu.get(i))),P=new Int8Array(8),lo=Infinity,hi=Infinity;
+function choose(i,m){if(i===8){let a=0,b=0;for(let i=0;i<8;i++)for(let j=0;j<8;j++)if(X[P[i]]>>P[j]&1){if(i<4)a|=1<<(8*i+j);else b|=1<<(8*(i-4)+j);}a=a>>>0;b=b>>>0;if(b<hi||(b===hi&&a<lo)){hi=b;lo=a;}return;}
+for(let u of L[i])if(!(m>>u&1)){P[i]=u;choose(i+1,m|1<<u);}}choose(0,0);let sig=hi+':'+lo;if(seen.has(sig))return;seen.add(sig);if(X.filter(v=>v===0).length===1)unique++;let D=[0,0,...X.map(x=>2|(x<<2))],U=D.map((d,i)=>D.reduce((v,y,j)=>v|((y>>i&1)<<j),0)),bc=D.map((d,i)=>9-pc(d|U[i]));
+for(let c=3;c<1024;c+=4){if(D.some((d,i)=>c>>i&1?(c&d)!==d:bc[i]===9))continue;
+let m=c&B,k0=pc(m),paper="";if(k0>=6)paper="commonD6";else{let V=0;for(let i=2;i<10;i++){let q=3*(9-pc(U[i]))<=2*(k0+1);for(let j=m;j&&!q;j=(j-1)&m)if((j>>i&1)&&D.every((d,h)=>!(j>>h&1)||(d&j)===d)&&pc(j)<=3*pc(U[i]&j)+2)q=true;if(q){if(pc(D[i])>=3){paper="literalRankFloor";break;}V|=D[i]|1<<i;}}if(!paper&&pc(V)>=4)paper="upperAnchorIdeal";}
+if(!paper&&X.filter(v=>v===0).length===1&&k0>=7)paper='candidateOneHigh';if(paper)psize++;S.push([[...D,c],paper]);}}
+rec([]);return {S,psize,unique,shapes:seen.size};})().S,A=new Map,B=new Map,nonnull=new Map,sg=(D,O)=>{let inv=[];O.forEach((x,i)=>inv[x]=i);return O.map(x=>x===0?'a':x===1?'b':x===10?'c':'B').join()+':'+O.map(x=>D.reduce((v,d,j)=>v|((D[x]>>j&1)<<inv[j]),0)).join();};
+for(let f of ["w4_A1B9_compact1_pilot.txt.gz","w4_A1B9_compact1_prefix62800.txt.gz","w4_A1B9_compact_fast_tail.txt.gz","w4_A1B9_compact1_part1.txt.gz"])for(let l of z.gunzipSync(fs.readFileSync(f)).toString().split('\n')){let a=l.split(' '),i=+a[1];if(a[0]==='FORCED')A.set(i,new Map(a.slice(2).map(x=>{let [u,v,m]=x.split(',').map(Number);return [u*11+v,m];})));if(a[0]==='CERT')B.set(i+':'+a.slice(3,14).map(Number).join(),[a.slice(17).map(Number),+a[15]]);if(a[0]==='GROUP'&&+a[7])nonnull.set(i,+a[7]);}
+let counts=[0,0,0,0],pairs=[];for(let i=0;i<11;i++)for(let j=i+1;j<11;j++)pairs.push([i,j]);
+for(let l of z.gunzipSync(fs.readFileSync('w4_A1B9_h1_clause_reduce.jsonl.gz')).toString().trim().split('\n')){let {gid,D,raw,forcedO,bounds}=JSON.parse(l);if(!nonnull.has(gid)||nonnull.get(gid)!==forcedO||D.join()!==G[gid][0].join())throw Error('physical '+gid);nonnull.delete(gid);
+let O=[],legal=[],F=new Int16Array(11),C=A.get(gid);for(let [p,x] of C)F[Math.floor(p/11)]|=1<<(p%11);
+function dfs(m,o){if(o.length===11){O.push(o);if(o.every((v,i)=>{let M=0;for(let j=0;j<i;j++)M|=1<<o[j];return !(F[v]&~M)}))legal.push(o);return;}for(let v=0;v<11;v++)if(!(m>>v&1)&&!(D[v]&~m)&&(!(v>=2&&v<=9&&D[v].toString(2).replaceAll('0','').length>=3)||m&1))dfs(m|1<<v,[...o,v]);}
+dfs(2,[1]);if(O.length!==raw||legal.length!==forcedO)throw Error('directions '+gid);counts[0]+=O.length;counts[1]+=legal.length;
+for(let [k,T,m,i,o] of bounds){if(m>0||!T.length||T.some(([a,b,w])=>!Number.isInteger(w)||w<=0||(D[a]>>b&1)||(D[b]>>a&1)))throw Error('weight direction');if(k==='A'){if(T.length!==1||i!==gid||o!==null||T[0][2]!==1||C.get(T[0][0]*11+T[0][1])!==m)throw Error('axis clause');counts[2]++;}else if(k==='M'){let r=B.get(i+':'+o.join()),s=sg(G[i][0],o);if(!r||r[1]!==m||!legal.some(v=>sg(D,v)===s&&JSON.stringify(pairs.flatMap(([a,b],j)=>r[0][j]?[[v[a],v[b],r[0][j]]]:[]))===JSON.stringify(T)))throw Error('transport '+gid);counts[3]++;}else throw Error('kind');}
+for(let o of O){let pos=[];o.forEach((v,i)=>pos[v]=i);if(!bounds.some(([,T])=>T.every(([a,b])=>pos[a]<pos[b])))throw Error('uncovered '+gid+' '+o);}
+}if(nonnull.size)throw Error('missing physical groups');console.log(counts);
+```
+
+</details>
