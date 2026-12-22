@@ -1777,3 +1777,118 @@ const verified = certificates.map(({order,rows,coefficients:w,max})=>{
 if(I.total!==134620||I.nc!==376836||I.upper.join()!=="776,800,824,824,908")throw new Error("source checksum");
 console.log(verified);
 ```
+
+
+<a id="a2-b4-full-true-b-shape-or"></a>
+## A2/B4: complete original five-shape OR
+
+A is the true two-point chain a<α, B is the rooted four-point private side and C is the actual common filter. Every private cross-side pair is truly incomparable. The five original B types are obtained by adding root b below a genuine three-point poset; all five can be realized in width four and Δ≤9 by adding four actual common top points in an antichain. The exhaustive OR is:
+
+* B has a **unique genuine second** (two types, the true chain or the true down-fork): [the existing two-candidate theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01cdf38477b4c74000526eefdac579d39a5dd68b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12891-L12913) gives one fixed original pair (roots or a with that true second) with both comparison probabilities at least 10/29. Use the actual first common successor of the real final private name, not an arbitrary first C.
+* True B star (one type, three real heads): [671 actual caps and four original directions](#a2-b4-true-three-leaf-star) with integer margins 156/126/117/75, using the three fixed adjacent true-head comparisons and no root debit.
+* True B chain plus singleton (one type, two heads x,y and x<z but y incomparable with z): [complete direct/one-marker/two-marker replay](#a2-b4-chain-singleton-replay).
+* True B diamond (one type, two heads x,y and both x,y<z): [corrected independent original-domain replay](#a2-b4-diamond-corrected-replay). Any earlier exploratory version reusing the numeric label of z for the first true marker is withdrawn and is **not** used.
+
+This is true shape coverage 5/5 and a single original size bucket. It does not presume nonempty C or one common-tail topology. Exact computations are structured finite, no old keys, not a pure paper proof.
+
+<a id="a2-b4-chain-singleton-replay"></a>
+### Actual chain plus singleton: direct and one/two genuine marker owners
+
+The complete strict masks on [a,b,α,x,y,z] are [0,0,1,2,2,10]. Freeze the complete true C word and measure each α,x,y,z cap by its first actual successor (or the real end), bounded by [5,6,5,6] with d_x≤d_z. Extra padding is only beyond the true end; it cannot introduce an earlier feasible placement. Pure root upper ≤2/3 gives strong b<a under no balance and hence b<α. All checked comparison directions are fixed across the original poset. The finite score combines original root lower and comparison upper features; each would be strictly negative under no balance. Only an exact nonzero nonnegative integer combination checked on every row of its actual guarded owner domain is accepted.
+
+Of 30 real fixed global core orders, 27 clear directly. The three remaining strong orders after omitting b are [a,x,y,α,z], [a,x,y,z,α], [a,y,x,α,z]. In the first/third choose a fixed actual C-min ν with singleton true support x/y respectively if available; otherwise that corresponding literal first-C support is excluded. In the α-last route choose an actual C-min. A single marker is reinserted into its whole genuine interval of consecutive slots j in the true fixed projected word. The old projected cap p_i becomes min(j,p_i) if ν awaits i and p_i+1_{j≤p_i} otherwise. The only retained α-last exceptions force every actual C-min to have support 6/10/14 (bits α,x,y,z). Thus all C awaits x, with the first actual common cap also capping y or z. On these genuine common cutoffs the true edge x<z gives 2P(x<y)+P(y<z)=2 by actual integration, contradicting both fixed strong directions.
+
+Two selected true C minima are genuinely incomparable. Restore both into their actual legal slots, preserving both literal tie orders. The new deadline of i is the minimum of the old p_i plus the two true insertion shifts and the rank of any restored marker that truly awaits i. Aggregate all literal restorations for each projected word before testing a chosen original direction. In the two sharp support cases, every other actual C-min has support 7 or 15, forcing all C to await x and the sharper projected first support constraints. Empty actual projected C is covered by the small direct real charts.
+
+The independent exact stage counts are 27 direct core (27,216 rows), 2 no-marker (1,761), 6 one-marker (20,370), 22 α-last (85,899 plus the pure identity), 79 unique-first (11,793), 68 broader two-marker (514,296 owner sets or 1,181,764 exposures when repeating directions; minimum 37,602), and two sharp fixed supports (1,010/1,298 rows; mins 1,433,625/847,584). A third direct invocation reproduced all 206 exact finite receipts. Floating arithmetic proposes only candidate weights.
+
+```js
+const J=[[3,0],[3,1],[3,2],[0,1],[0,2],[1,2],[4,0],[4,1],[4,2]], USE=[0,1,2,3,5,6,7,8], MP=[3,0,1,2], CI=[2,3,4,5], LIM=[5,6,5,6], KC=[[0,1],[2,3],[2,4],[2,5],[3,4],[3,5],[4,5],[0,3],[0,4],[0,5],[1,2]];
+const pop=m=>m.toString(2).replace(/0/g,'').length;
+function count(d){
+  const F=Array(576).fill(0),G=Array(576).fill(0),P=[0,0,1,2,2,10],Q=Array(11).fill(0);
+  function nxt(s,t){
+    const a=[];for(let i=0;i<6;i++)if(!(s>>i&1)&&!(P[i]&~s))a.push([i,s|1<<i,t]);
+    if(t<8&&(s&3)===3&&d.every((x,i)=>x>t||(s>>(i+2)&1)))a.push([6,s,t+1]);return a;
+  }
+  F[0]=G[575]=1;
+  for(let t=0;t<=8;t++)for(let s=0;s<64;s++)for(const [i,u,v] of nxt(s,t))F[v*64+u]+=F[t*64+s];
+  for(let t=8;t>=0;t--)for(let s=63;s>=0;s--)for(const [i,u,v] of nxt(s,t))G[t*64+s]+=G[v*64+u];
+  for(let t=0;t<=8;t++)for(let s=0;s<64;s++)for(const [i,u,v] of nxt(s,t))for(let h=0;h<11;h++)if(KC[h][0]===i&&!(s>>KC[h][1]&1))Q[h]+=F[t*64+s]*G[v*64+u];
+  const CT=Array.from({length:8},(_,t)=>Array.from({length:6},(_,i)=>{let N=0;for(let s=0;s<64;s++)if(s>>i&1)for(const [r,u,v] of nxt(s,t))if(r===6)N+=F[t*64+s]*G[v*64+u];return N}));
+  return {d,Z:F[575],Q,CT};
+}
+const A=[],M=new Map;
+for(let a=0;a<=5;a++)for(let x=0;x<=6;x++)for(let y=0;y<=5;y++)for(let z=x;z<=6;z++){const o=count([a,x,y,z]);A.push(o);M.set(o.d.join(','),o)}
+const zero=d=>d.reduce((s,a,i)=>s|((a===0)<<i),0);
+const late=(o,j)=>j<8?CI.map(i=>o.CT[j][i]):CI.map(()=>o.Z);
+function base(O,Z,Q){return [3*Q[0]-Z,2*Z-3*Q[10],...USE.map(i=>{const [a,b]=J[i],w=Q[i+1];return 2*Z-3*(O.indexOf(a)<O.indexOf(b)?w:Z-w)})]}
+function mark(O,j,m,Z,C){return MP.map((u,i)=>m>>i&1?0:2*Z-3*(O.indexOf(u)<j?C[i]:Z-C[i]))}
+function solve(A,T=10000){let w=A[0].g.map(()=>1/A[0].g.length);for(let n=0;n<T;n++){let m=Infinity,b;for(const {g,z} of A){const v=g.reduce((s,x,i)=>s+x*w[i],0)/z;if(v<m){m=v;b=g.map(x=>x/z)}}if(m>.00003){const c=w.map(x=>Math.round(1e5*x)),mf=Math.min(...A.map(({g})=>g.reduce((s,x,i)=>s+x*c[i],0)));if(mf>=0)return {c,mf};}w=w.map((x,i)=>x*Math.exp(.3*b[i]));const z=w.reduce((x,y)=>x+y);w=w.map(x=>x/z)}return null}
+function enumv(bounds,fn){const a=[];function rec(i){if(i===4){fn(a);return}for(let j=0;j<=bounds[i];j++){a[i]=j;rec(i+1)}}rec(0)}
+function ord(T,h,j=0){const o=T.slice();o.splice(h,0,3);o.splice(j,0,4);return o}
+const RES=[[0,1,2,2],[0,1,2,3],[1,0,2,2]],LATE=ord([0,1,2],3);
+const CASES=[{O:ord([0,1,2],2),m:2,k:5},{O:ord([1,0,2],2),m:4,k:3}];
+function validMask(m){return !(m&8)||(m&2)}
+function allowed(O,m,j){return !MP.some((u,i)=>(m>>i&1)&&O.indexOf(u)>=j)}
+function rows1(O,m,k){const ret=[];for(let B=0;B<=5+pop(m);B++)enumv(LIM.map((x,i)=>m>>i&1?Math.min(B+1,x+1):x-1),d=>{let g=null,Z=0;for(let j=0;j<=B;j++){const p=d.map((x,i)=>m>>i&1?Math.min(j,x):x+Number(j<=x)),w=M.get(p.join(','));if(!w)return;const v=[...base(O,w.Z,w.Q),...mark(O,k,m,w.Z,late(w,j))];g=g?g.map((x,i)=>x+v[i]):v;Z+=w.Z;}ret.push({g,z:Z});});return ret;}
+function owners2(m,n,sharp){const ret=[];for(let U=0;U<=4+pop(m);U++)for(let V=0;V<=4+pop(n);V++){const bounds=LIM.map((x,i)=>((m|n)>>i&1)?Math.min(x+1,Math.max(U,V)+1):x-2);if(sharp){bounds[1]=0;if(V===0||U>0)bounds[0]=bounds[2]=0;if(n===15&&V===0)bounds[3]=0;}enumv(bounds,p=>{let Z=0,N=0;const Q=Array(11).fill(0),C1=Array(4).fill(0),C2=Array(4).fill(0);for(let j=0;j<=U;j++)for(let k=0;k<=V;k++)for(let f=0;f<(j===k?2:1);f++){const one=j<k||(j===k&&!f),l=j+Number(!one),r=k+Number(one),d=p.map((x,i)=>Math.min(x+Number(j<=x)+Number(k<=x),m>>i&1?l:99,n>>i&1?r:99)),w=M.get(d.join(','));if(!w)return;Z+=w.Z;if(one)N+=w.Z;for(let i=0;i<11;i++)Q[i]+=w.Q[i];const c=late(w,l),e=late(w,r);for(let i=0;i<4;i++){C1[i]+=c[i];C2[i]+=e[i];}}ret.push({Z,Q,C1,C2,N});});}return ret;}
+function rows2(A,O,j,k,m,n){return A.map(({Z,Q,C1,C2,N})=>({z:Z,g:[...base(O,Z,Q),...mark(O,j,m,Z,C1),...mark(O,k,n,Z,C2),2*Z-3*(j<k?N:Z-N)]}));}
+const results=[];
+function check(name,rows,steps){const c=solve(rows,steps);if(!c)throw Error(name);results.push({name,n:rows.length,...c});}
+for(const T of [[0,1,2],[0,2,1],[1,0,2]])for(let h=0;h<=3;h++)for(let j=0;j<=h;j++){if(j===0&&RES.some(x=>x[3]===h&&x.slice(0,3).every((v,i)=>v===T[i])))continue;const O=ord(T,h,j);check('core '+T+':'+h+':'+j,A.map(o=>({g:base(O,o.Z,o.Q),z:o.Z})),20000);}
+for(const {O,m,k} of CASES){check('no-mark '+m,A.filter(o=>zero(o.d)!==m).map(o=>({g:base(O,o.Z,o.Q),z:o.Z})));for(let j=1;j<=5;j++)if(j!==k&&allowed(O,m,j))check('single '+m+':'+j,rows1(O,m,j));}
+for(let m=0;m<16;m++)if(validMask(m))for(let j=1;j<=5;j++)if(allowed(LATE,m,j)&&!(j===5&&[6,10,14].includes(m)))check('alpha-last '+m+':'+j,rows1(LATE,m,j));
+for(const x of RES){const O=ord(x.slice(0,3),x[3]);for(let m=0;m<16;m++)if(validMask(m)){const B=A.filter(o=>zero(o.d)===m);if(B.length)for(let j=1;j<=5;j++)if(allowed(O,m,j))check('unique '+x+':'+m+':'+j,B.map(o=>({g:[...base(O,o.Z,o.Q),...mark(O,j,m,o.Z,late(o,0))],z:o.Z})));}}
+for(const {O:O0,m,k:j} of CASES){const O=O0.slice();O.splice(j,0,5);for(let n=0;n<16;n++)if(validMask(n)){const B=owners2(m,n,false);for(let k=1;k<=6;k++)if(allowed(O,n,k)){const sharp=m===2&&k===6&&[7,15].includes(n);check('pair '+m+':'+n+':'+j+':'+k+(sharp?' sharp':''),rows2(sharp?owners2(m,n,true):B,O,j,k,m,n),sharp?10000:1500);}}}
+console.log(JSON.stringify(results));
+```
+
+<a id="a2-b4-diamond-corrected-replay"></a>
+### Actual diamond: corrected fresh-marker independent proof
+
+Use complete strict masks [0,0,1,2,2,26] and true caps [5,6,6,7] monotone along both actual edges x,y<z. The corrected selected actual C-min ν is numerical marker 5; core z is label 2. All actual comparisons and support flags are preserved. The independent compiler keeps the no-marker, one-marker, actual unique-first, multiple actual first minima, and unique global minimum followed by actual one or two next-minima branches. Next minima used after ν have exactly one real C predecessor, namely ν. These are not arbitrary minima of a truncated cap domain. Each checked owner sums the true deletion/reinsertion gap words, including both literal tie orders, with one comparison held fixed across the whole original poset.
+
+In the hard multiple-first-minima branch, when a broader true choice is unavailable use actual η support priority 15,14,6 among those available. Support 6 forces exactly two actual C minima because α,z,ν,η really are incomparable. With support 14/15 use the true first projected support from its actual zero flags. Each remaining true C awaits x, so its projected x offset is zero. This yields 628/1,264/2,218 actual rows and exact 2g(x<y)+g(y<ν)≥0. The other true support-7 order yields 892 actual rows. The actual final next-min residual is low support 2/6 earlier than actual full support 15, with the literal required first projected support and genuine positions. This has its own exact two-marker check. Exact score zero is sufficient because the global no-balance hypotheses give strict signs. No earlier erroneous marker-label code is used.
+
+Independent exact checks (fixed orders / actual row exposures): bare 9/10,206; no-marker 1/999; one-marker 2/7,630; unique first 1/135; short C 1/42; broader pair 58/1,060,126; sharp pair 4/5,002; unique next 12/369; one next 8/5,372; broad next 14/82,854; sharp next 2/848. Broader pair minimum 1,141,450, sharp pair minimum 0. Standalone JavaScript below uses the independent later-label count and numerical proposal followed by exact nonnegative integer acceptance.
+
+```js
+const LPQ=Function("\nfunction LP(A,b,c){const m=b.length,n=c.length,N=Array.from({length:n+1},(_,i)=>i===n?-1:i),B=Array.from({length:m},(_,i)=>n+i),D=Array.from({length:m+2},()=>new Float64Array(n+2)),eps=1e-10;\nfor(let i=0;i<m;i++){for(let j=0;j<n;j++)D[i][j]=A[i][j];D[i][n]=-1;D[i][n+1]=b[i]}for(let j=0;j<n;j++)D[m][j]=-c[j];D[m+1][n]=1;\nfunction pivot(r,s){let inv=1/D[r][s];for(let i=0;i<m+2;i++)if(i!==r&&Math.abs(D[i][s])>eps){let d=D[i][s]*inv;for(let j=0;j<n+2;j++)if(j!==s)D[i][j]-=D[r][j]*d;D[i][s]=-d;}for(let j=0;j<n+2;j++)if(j!==s)D[r][j]*=inv;D[r][s]=inv;[B[r],N[s]]=[N[s],B[r]]}\nfunction simplex(p){let x=p===1?m+1:m;for(let iter=0;iter<20000;iter++){let s=-1;for(let j=0;j<=n;j++)if(!(p===2&&N[j]===-1)&&(s===-1||D[x][j]<D[x][s]-eps||Math.abs(D[x][j]-D[x][s])<=eps&&N[j]<N[s]))s=j;if(D[x][s]>=-eps)return true;let r=-1;for(let i=0;i<m;i++)if(D[i][s]>eps&&(r===-1||D[i][n+1]/D[i][s]<D[r][n+1]/D[r][s]-eps||Math.abs(D[i][n+1]/D[i][s]-D[r][n+1]/D[r][s])<=eps&&B[i]<B[r]))r=i;if(r<0)return false;pivot(r,s)}return false}\nlet r=0;for(let i=1;i<m;i++)if(D[i][n+1]<D[r][n+1])r=i;if(D[r][n+1]<-eps){pivot(r,n);if(!simplex(1)||D[m+1][n+1]<-eps)return null;for(let i=0;i<m;i++)if(B[i]===-1){let s=-1;for(let j=0;j<=n;j++)if(s===-1||D[i][j]<D[i][s]-eps||Math.abs(D[i][j]-D[i][s])<=eps&&N[j]<N[s])s=j;pivot(i,s)}}if(!simplex(2))return null;\nlet x=Array(n).fill(0);for(let i=0;i<m;i++)if(B[i]<n&&B[i]>=0)x[B[i]]=D[i][n+1];return {v:D[m][n+1],x};\n}\nfunction LPQ(A){let n=A[0].g.length,F=A.map(o=>[...o.g.map(x=>-x/o.Z),1]);F.push([...Array(n).fill(1),0],[...Array(n).fill(-1),0]);let s=LP(F,[...A.map(()=>2),1,-1],[...Array(n).fill(0),1]);let w=s?.x.slice(0,n);if(!w)return null;let C=[1e5,1e6,1e7,1e8].map(q=>{let c=w.map(x=>Math.round(q*x)),min=Math.min(...A.map(o=>o.g.reduce((a,x,i)=>a+x*c[i],0)));return {c,min}});return {opt:s.v-2,w,C:C.find(x=>x.min>=0)??C.at(-1)};}\nreturn LPQ;\n")();
+const O0=[4,0,1,3,2],ON=[4,0,1,5,3,2],lim=[5,6,6,7],G=[],H=new Map(),P=[0,0,1,2,2,26],
+pairs=[[0,1],[2,3],[2,4],[2,5],[3,4],[3,5],[4,5],[0,3],[0,4],[0,5],[1,2]],
+axes=[[3,0,1],[3,1,2],[3,2,3],[0,1,4],[4,0,7],[4,1,8],[4,2,9]],names=[3,0,1,2];
+const pc=x=>x.toString(2).replaceAll('0','').length,ok=(o,m,j)=>!names.some((a,i)=>(m>>i&1)&&o.indexOf(a)>=j),good=m=>!(m&8)||(m&6)===6;
+function enumq(b,fn){let a=[];function g(i){if(i===b.length){fn(a);return}for(let j=0;j<=b[i];j++){a[i]=j;g(i+1)}}g(0);}
+enumq(lim,d=>{if(d[3]<Math.max(d[1],d[2]))return;d=d.slice();let E=Array.from({length:576},(_,v)=>{let t=v>>6,S=v&63,e=[];for(let i=0;i<6;i++)if(!(S>>i&1)&&(P[i]&S)===P[i])e.push([i,v|1<<i]);if(t<8&&(S&3)===3&&d.every((c,k)=>c>t||S>>(2+k)&1))e.push([6,v+64]);return e;}),L=new Int32Array(576),F=new Int32Array(576),Q=Array(11).fill(0),K=Array.from({length:8},()=>Array(4).fill(0));
+L[575]=F[0]=1;for(let i=574;i>=0;i--)for(let [,v] of E[i])L[i]+=L[v];for(let i=0;i<575;i++)if(F[i])for(let [j,v] of E[i]){F[v]+=F[i];let z=F[i]*L[v];pairs.forEach(([x,y],k)=>{if(j===y&&(i>>x&1))Q[k]+=z;});if(j===6)for(let k=0;k<4;k++)if(i>>(2+k)&1)K[i>>6][k]+=z;}let w={d,Z:L[0],Q,K};G.push(w);H.set(d.join(),w);});
+const rk=(v,j)=>j<8?v.K[j]:Array(4).fill(v.Z),zm=d=>d.reduce((a,x,i)=>a|((x===0)<<i),0);
+function base(o,Z,Q){return [3*Q[0]-Z,2*Z-3*Q[10],...axes.map(([a,b,k])=>2*Z-3*(o.indexOf(a)<o.indexOf(b)?Q[k]:Z-Q[k]))]}
+function mark(o,j,m,Z,C){return names.map((x,i)=>m>>i&1?0:2*Z-3*(o.indexOf(x)<j?C[i]:Z-C[i]));}
+const plus=(A,B)=>B.forEach((x,i)=>A[i]+=x);
+function gen(m,n,e,test){let A=[];for(let U=e;U<=4+e+pc(m);U++)for(let V=e;V<=4+e+pc(n);V++)enumq(lim.map((x,i)=>(m|n)>>i&1?Math.min(x+1,Math.max(U,V)+1):x-2),p=>{if(!test(p,U,V))return;let Z=0,Q=Array(11).fill(0),C0=Array(4).fill(0),C1=Array(4).fill(0),C2=Array(4).fill(0),N=0;for(let j=e;j<=U;j++)for(let k=e;k<=V;k++)for(let f=0;f<(j===k?2:1);f++){let b=j<k||j===k&&!f,l=j+ +!b,r=k+ +b,d=p.map((x,i)=>Math.min(x+ +(j<=x)+ +(k<=x),m>>i&1?l:99,n>>i&1?r:99)),w=H.get(d.join());if(!w)return;Z+=w.Z;if(b)N+=w.Z;plus(Q,w.Q);plus(C0,rk(w,0));plus(C1,rk(w,l));plus(C2,rk(w,r));}A.push({Z,Q,C0,C1,C2,N});});return A;}
+function row1(o,m,j,e=0,unique=false){let A=[];for(let B=e;B<=5+e+pc(m);B++)enumq(lim.map((x,i)=>unique&&i===1?0:m>>i&1?Math.min(B+1,x+1):x-1),p=>{if(unique&&p.some((x,i)=>i!==1&&!x))return;let V=null,Z=0;for(let k=e;k<=B;k++){let d=p.map((x,i)=>m>>i&1?Math.min(x,k):x+ +(k<=x)),w=H.get(d.join());if(!w)return;let g=[...(unique?bn(w.Z,w.Q,rk(w,0)):base(o,w.Z,w.Q)),...mark(o,j,m,w.Z,rk(w,k))];if(V)plus(V,g);else V=g;Z+=w.Z;}A.push({Z,g:V});});return A;}
+function bn(Z,Q,C0){return [...base(ON,Z,Q),2*Z-3*(Z-C0[0]),2*Z-3*C0[2],2*Z-3*(Z-C0[3])];}
+let stats={};
+function chk(label,A,fixed){let w=fixed,lo;
+function test(w){let lo=Infinity;for(let {g} of A){let s=0;for(let i=0;i<g.length;i++)s+=g[i]*w[i];if(!Number.isSafeInteger(s))throw Error('integer');lo=Math.min(lo,s);}return lo;}
+if(!A.length)throw Error('empty '+label);if(!w){let ids=A[0].g.map((_,i)=>i).filter(i=>A.some(v=>v.g[i]!==0)),v=LPQ(A.map(({g,Z})=>({Z,g:ids.map(i=>g[i])})));if(v?.C?.min>=0){w=A[0].g.map(()=>0);ids.forEach((j,i)=>w[j]=v.C.c[i]);if(w.some(x=>x<0)||!w.some(x=>x))throw Error('bad weights');}}
+if(!w||(lo=test(w))<0)throw Error('failed '+label+' '+A.length+' '+lo);let t=stats[label.split(':')[0]]??[0,0,Infinity];t[0]++;t[1]+=A.length;t[2]=Math.min(t[2],lo);stats[label.split(':')[0]]=t;}
+const pure=(o,A)=>A.map(w=>({Z:w.Z,g:base(o,w.Z,w.Q)}));
+for(let h=0;h<=3;h++)for(let j=0;j<=h;j++){if(h===2&&j===0)continue;let o=[0,1,2];o.splice(h,0,3);o.splice(j,0,4);chk('bare',pure(o,G));}
+chk('no marker',pure(O0,G.filter(w=>zm(w.d)!==2)));for(let j of [2,5])chk('one marker',row1(O0,2,j));
+const AD=G.filter(v=>zm(v.d)===2);
+chk('unique first',AD.map(v=>({Z:v.Z,g:[...base(O0,v.Z,v.Q),...mark(O0,4,2,v.Z,rk(v,0))]})));
+chk('short C',pure(O0,G.filter(v=>v.d.every(x=>x<=2))));
+for(let n=0;n<16;n++)if(good(n)){let B=gen(2,n,0,()=>true);for(let j of [3,4]){let o=O0.slice();o.splice(j,0,5);for(let k=1;k<=6;k++)if(ok(o,n,k)){
+let sharp=(j===3&&k===6&&[6,14,15].includes(n))||(j===4&&k===6&&n===7);let A=sharp?gen(2,n,0,(p,U,V)=>p[1]===0&&(n===6?((U===0||V===0)&&(V!==0||p[2]===0)):n===14?((V!==0||p[2]===0&&p[3]===0)&&(!(U>0&&V>0)||p[2]===0&&p[0]>=1)):n===15?((V!==0||p[0]===0&&p[2]===0&&p[3]===0)&&(!(U>0&&V>0)||p[2]===0)):((!(V===0||U>0)||p[0]===0&&p[2]===0)&&(!(U>0&&V>0)||p[3]>=1)))):B;
+let w=sharp?(n===7?[0,0,0,28705,0,46580,0,0,0,21809,0,0,2905,0,0,0,0,0]:[0,0,0,0,0,2,0,0,0,0,0,1,0,0,0,0,0,0]):null;chk((sharp?'sharp:':'broad:')+[n,j,k],A.map(({Z,Q,C1,C2,N})=>({Z,g:[...base(o,Z,Q),...mark(o,j,2,Z,C1),...mark(o,k,n,Z,C2),2*Z-3*(j<k?N:Z-N)]})),w);
+}}}
+for(let m=0;m<16;m++)if(good(m)&&(m&2)){let A=AD.filter(v=>v.d.reduce((a,x,i)=>a|((x<=1)<<i),0)===m);for(let j=4;j<=6;j++)if(ok(ON,m,j)){
+if(A.length)chk('unique second',A.map(v=>({Z:v.Z,g:[...bn(v.Z,v.Q,rk(v,0)),...mark(ON,j,m,v.Z,rk(v,1))]})));
+if(!(j===6&&[2,6,14,15].includes(m)))chk('one next',row1(ON,m,j,1,true));}}
+for(let m of [2,6,14,15])for(let n of [2,6,14,15]){let s=n===15&&[2,6].includes(m);
+let A=gen(m,n,1,(p,U,V)=>p[1]===0&&p[0]>=1&&p[2]>=1&&p[3]>=1&&(!s||[0,2,3].every(i=>!(V===1||U>1||(i===2&&m===6))||p[i]===1)));
+chk(s?'sharp next':'broad next',A.map(({Z,Q,C0,C1,C2,N})=>({Z,g:[...bn(Z,Q,C0),...mark(ON,6,m,Z,C1),...mark(ON,6,n,Z,C2),2*Z-3*N]})));}
+console.log(JSON.stringify(stats));
+```
