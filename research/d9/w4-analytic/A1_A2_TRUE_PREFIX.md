@@ -1385,3 +1385,30 @@ cout<<"TOTAL "<<groups.size()<<"\n"<<flush;int st=argc>1?atoi(argv[1]):0,en=argc
 
 
 ```
+
+
+<a id="a1-b4-actual-c3-tail4-exact-shard-manifest"></a>
+### Terminal C3 tail4 exact build and shard receipt
+
+Use the **same** second C++ generator above, with no iteration, coefficient, or domain changes. Cut disjoint half-open group ranges as follows (redirect each to the corresponding file). The independent checker merges all literal CERT rows and checks each exact maximal raw dot; output files are regenerable scratch artifacts, not archived history keys.
+
+```sh
+g++ -O3 -std=c++17 -DHC=4 w4_C3res_tail.cpp -o w4_C3tail4
+./w4_C3tail4 0 532 > w4_C3tail4.txt
+./w4_C3tail4 532 1759 > w4_C3tail4_part0.txt
+./w4_C3tail4 1759 2986 > w4_C3tail4_part1.txt
+./w4_C3tail4 2986 4213 > w4_C3tail4_part2.txt
+./w4_C3tail4 4213 5438 > w4_C3tail4_part3.txt
+```
+
+Original producer SHA-256 digest `cac4d176368fe4b2ae4e7b738a2a0fc8a3f2f98eaa8b7922e2da5769ea0e5919`; final output digests in those five actual shard orders:
+
+```text
+3fc434788938641d46fa1a9945b7ee7407dc17e6febb3c5746f380890cce0350
+f48db86af075a9da156aab41a3a1d848dd813bc9ba2245b70b2be3f26ef289e0
+50972950c3453b0af3ce19b95fc0d11136e23cc6f465c38460b3b206e44e372f
+910fbc71de56c9143f6e31f89ba2962946821c75db0a9ea9cb9679ce7ea16979
+6bf6c385e658cc501cec3f2b3ce823b84e5239d21cf79a9cb3de6a1b2eb8d84b
+```
+
+Physical shard normalization counts no duplicate global role signature in this residual and each group index appears once. Terminal HC0 (tail empty) fixed W1/W0 is 126/298 or 66/155 in the two actual masks, not treated as a synthetic extra cutoff chart.
