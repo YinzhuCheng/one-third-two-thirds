@@ -2123,3 +2123,77 @@ for(let k of [1,3,4])console.log(filter(6,k));
 8e1ff33f40da3064dbb30a6769b969ec24c91ff14ed7fdf1e5d915fa34708c3b  w4_A1B6_selectedC1_part1.txt.gz
 71b08fd120c6d48dd492e63715367b06068df8557a4b7acddccaed024ea7f3c6  w4_A1B6_selectedC1_part2.txt.gz
 ```
+
+
+<a id="a2-b5-full-original-two-three-head-or"></a>
+## A2/B5: complete original two-root size bucket, 15/15 genuine B types
+
+A is literally the two-point private chain a<α. B is the true root b plus four actual private tail names, and C is the actual common filter. All true B tail names are incomparable with α. Enumerating strict forward transitive orders on the four named B roles and quotienting by all 24 physical relabelings gives 15 true width≤3 tail types: 5 with a unique minimum, 7 with two true minima and 3 with three true minima. The rootless four-antichain is excluded since α and those four actual B names would form a five-antichain. All 15 admitted shapes can be realized in actual width four and D9 by an added four-point common top antichain.
+
+**Full OR.**
+1. The five true unique-second types use [the original fixed root / unique-second paper theorem](https://github.com/YinzhuCheng/one-third-two-thirds/blob/01cdf38477b4c74000526eefdac579d39a5dd68b/research/d9/D9_LOCAL_WINDOW_NOTES_04_06_2026-12-16.md#L12891-L12913), with original constant 10/29, independently of C.
+2. With two real minima x,y, the two true upper names are either incomparable, giving true head support pairs (x,x), (x,y), (x,xy), (xy,xy), or form a real chain, giving (x,x), (x,xy), (xy,xy) from earlier to later. Supports are literal transitive predecessor sets on actual heads and the only symmetry is once-per-original whole-poset relabeling. The seven code masks for the two upper names (with b bit 2) are [10,18], [10,10], [10,26], [26,26], [10,42], [10,58], [26,58] in the replay's fixed appropriate order and compared/uncompared branch. Cold enumeration gives seven distinct normalized actual diagrams, and all seven are checked.
+3. With three real minima the remaining real tail name causally waits exactly one, two or three of them; true symmetry covers every naming. All three structures are checked. Four true minima are impossible as above. Empty C is included: every original cap is zero and forcing the core before the padded C tape is count-neutral.
+
+**Original cap mechanics.** Freeze an entire real C word, not an induced cap fragment. On α and the four literal B-tail names use real offsets to each first actual common successor, or the real end. α cap ≤4 by its five B misses; each tail name has cap ≤7 minus its actual tail-peer misses, since it already misses a and α. True comparable caps are monotone. First actual C cannot be incomparable with α and any true triple antichain of B names; the exact compiler retains that width gate only where there is a literal real antichain. For short actual C, padding after the real end is harmless because original core deadlines remain at or before that end; for long C all active labels are forced before the unused final suffix. Genuine old (a<α) and all exact actual B relations remain in the integer counting recurrence.
+
+The upper root inequality holds by original conditional order-polytope geometry: given actual full exterior C coordinates with first value c, (b)'s density on [0,c] is nonincreasing since increasing b only tightens lower locks on actual B-tail names; (a) is stochastically later than the scaled Beta(1,2) on the same interval, since α's actual cap is at least c. Hence P(a<b)≤2/3; failure forces b<a strongly. Strong original orientations are fixed once for each whole poset, not inserted into the counted LE constraints. Under no balanced pair, all incomparable directed comparisons in that fixed order have probability >2/3. The exact tester uses the root lower margin or fixed directed upper margins, depending on the checked lane; all these would be strictly negative, contradicting the nonzero nonnegative integer certificate verified on every owner.
+
+**True chosen marker, not an order statistic selected per chart.** Six literal two-head shape/order orientations require the marker route. Either choose a fixed genuine C-min with x-only actual support when that direction calls for one, or choose a genuine core-neutral actual C-min when that direction calls for one; if no such literal exists, exclude its support as a true first-C support and use the verified absence lane. Delete this same marker, fix the full original C remainder, and restore it into each genuine legal original slot j before its own first true successor. Its last slot ≤4 plus the count of its actual α/B-tail ancestors, by real degree bounds and since every earlier remaining C name is incomparable with this C-min. A supported cap is min(j,p_i), and an unsupported cap is p_i+1_{j≤p_i}; the same true marker is compared at its literal restored rank. Sum the original full words across all valid j in the owner before checking a fixed global comparison. No arbitrary choice changes the actual witness.
+
+| True replay lane | Fixed original cases | Integer owner-row exposures | Exact minimum verified margin |
+|---|---:|---:|---:|
+| Two heads, direct | 309 | 670,310 | 600,264 |
+| Two heads, actual marker absent | 6 | 11,167 | 775,680 |
+| Two heads, literal marker fixed | 33 | 204,420 | 3,183,641 |
+| Three heads, adjacent order | 27 | 47,395 | 69 |
+| Three heads, fixed exceptional order | 19 | 25,555 | 5,586,102 |
+
+Independent 1152-state actual later-label DP plus exact verified integer acceptance; numerical optimization only proposes a possible nonnegative integer score. These are case-row exposures, not distinct full original posets. This is structured finite with no old keys; the 15/15 shape total contributes one size bucket only.
+
+<a id="a2-b5-independent-native-deadline-replay"></a>
+### Portable independent replay
+
+```js
+function runB5(factorySource,lpSource) {
+const build=Function(factorySource)(), lp=Function(lpSource)(), receipt=[];
+function check(name,A){const z=lp(A);if(!z||z.C.min<0||!z.C.c.some(x=>x>0))throw Error(name);let min=Infinity;for(let {g} of A){let v=g.reduce((a,x,i)=>a+x*z.C.c[i],0);if(!Number.isSafeInteger(v))throw Error('unsafe '+name);min=Math.min(min,v);}if(min!==z.C.min||z.C.c.some(x=>x<0))throw Error('exact '+name);receipt.push({name,n:A.length,...z.C});}
+const mirror3=[[3,4,5],[3,5,4],[5,3,4]],mirror1=[[3,4,5],[4,3,5],[4,5,3]];
+const neutralMark=d=>d.reduce((s,x,i)=>s|((x===0)<<i),0);
+const BTAIL=[[10,18],[10,10],[10,26],[26,26],[10,42],[10,58],[26,58]];
+const SYM=[[[3,4]],[[5,6]],[],[[3,4],[5,6]],[],[],[[3,4]]];
+const REM=[[2,[1,0,3,4,2,5,6],2],[2,[1,0,3,4,5,2,6],0],[4,[1,0,3,4,5,2,6],0],[5,[1,0,3,4,2,5,6],2],[5,[1,0,3,4,5,2,6],0],[6,[1,0,3,4,2,5,6],2]];
+function same(A,B){return A.length===B.length&&A.every((x,i)=>x===B[i]);}
+function core(e,O,o){return o.Q.map((N,i)=>i===0?3*N-o.Z:2*o.Z-3*(O.indexOf(e.J[i][0])<O.indexOf(e.J[i][1])?N:o.Z-N));}
+function enumv(L,fn){const a=[];function q(i){if(i===L.length){fn(a);return}for(let j=0;j<=L[i];j++){a[i]=j;q(i+1)}}q(0);}
+for(let id=0;id<7;id++){
+ const e=build(BTAIL[id],SYM[id]),mp=new Map(e.A.map(o=>[o.d.join(','),o]));
+ for(const O of e.O){if(!REM.some(([i,t])=>i===id&&same(t,O)))check('two head raw '+id+':'+O,e.A.map(o=>({Z:o.Z,g:core(e,O,o)})));}
+ for(const [i,O,m] of REM)if(i===id){
+  check('two head absent actual marker '+id+':'+O,e.A.filter(o=>neutralMark(o.d)!==m).map(o=>({Z:o.Z,g:core(e,O,o)})));
+  for(let at=2;at<=7;at++){if([2,3,4,5,6].some((v,i)=>(m>>i&1)&&O.indexOf(v)>=at))continue;const A=[];
+   for(let B=0;B<=4+m.toString(2).replace(/0/g,'').length;B++)enumv(e.cap.map((x,i)=>m>>i&1?Math.min(B+1,x+1):x-1),p=>{
+    let Z=0,g=null;for(let j=0;j<=B;j++){
+     const d=p.map((a,i)=>m>>i&1?Math.min(j,a):a+Number(j<=a)),o=mp.get(d.join(','));if(!o)return;
+     const v=[...core(e,O,o),...[2,3,4,5,6].flatMap((a,i)=>m>>i&1?[]:[2*o.Z-3*(O.indexOf(a)<at?(j<8?o.CT[j][a]:o.Z):o.Z-(j<8?o.CT[j][a]:o.Z))])];Z+=o.Z;g=g?g.map((x,i)=>x+v[i]):v;
+    }A.push({Z,g});});
+   check('same-owner Cmin '+id+':'+O+':'+at,A);
+  }
+ }
+}
+for(let k=1;k<=3;k++){
+ let M=2|(((1<<k)-1)<<3), e=build([2,M]), E=e.A.filter(o=>Math.min(...o.d.slice(0,4))===0), perms=k===1?mirror1:k===2?mirror3:[[3,4,5]];
+ // Note: build includes ALL valid width antichains of the true tail. The earlier 1665/1895/2465 author counts use only the head triple; this checker uses a stronger, justified width filter.
+ for(const P of perms)for(let h=0;h<4;h++){
+   if(k===1&&P[0]===3&&h===3)continue;
+   const O=P.slice();O.splice(h,0,2);
+   const values=E.map(({Z,Q})=>{let N=0;for(let j=0;j<3;j++){const u=O[j],v=O[j+1],i=e.J.findIndex(([a,b])=>a===Math.min(u,v)&&b===Math.max(u,v));N+=u<v?Q[i]:Z-Q[i];}return 6*Z-3*N;});
+   const mf=Math.min(...values);if(mf<0)throw Error('three heads');receipt.push({name:'three head adjacent '+k+':'+O,n:E.length,mf});
+ }
+ if(k===1)for(const O of e.O)if(O.indexOf(3)<O.indexOf(4)&&O.indexOf(4)<O.indexOf(5)&&O.indexOf(5)<O.indexOf(2))check('three head exceptional '+O,E.map(o=>({Z:o.Z,g:core(e,O,o)})));
+}
+return receipt;
+}
+
+const rows=runB5("\nfunction build(T,syms=[]){let M=[0,0,1,2,2,...T],J=[];for(let i=0;i<7;i++)for(let j=i+1;j<7;j++)if(!(M[j]>>i&1))J.push([i,j]);let mn=Array.from({length:128},(_,s)=>M.flatMap((m,i)=>!(s>>i&1)&&!(m&~s)?[i]:[]));\nfunction count(d){\nconst E=[], F=new Int32Array(1152),L=new Int32Array(1152),Q=J.map(()=>0),CT=Array.from({length:8},()=>Array(7).fill(0));\nfor(let t=0;t<=8;t++)for(let m=0;m<128;m++){let v=mn[m].map(j=>[j,(m|1<<j)+128*t]);if(t<8&&(m&3)===3&&d.every((x,i)=>x>t||(m>>(i+2)&1)))v.push([7,m+128*(t+1)]);E.push(v);}\nF[0]=L[1151]=1;for(let i=0;i<1151;i++)if(F[i])for(let [j,v] of E[i])F[v]+=F[i];\nfor(let i=1150;i>=0;i--)for(let [j,v] of E[i])L[i]+=L[v];for(let i=0;i<1151;i++)if(F[i])for(let [j,v] of E[i]){let x=F[i]*L[v],m=i&127,t=i>>7;if(!x)continue;if(j===7){for(let p=0;p<7;p++)if(m>>p&1)CT[t][p]+=x;}else J.forEach(([a,b],k)=>{if(j===b&&(m>>a&1))Q[k]+=x;});}\nreturn {d:d.slice(),Z:F[1151],Q,CT};}\nlet cap=[4];for(let i=3;i<7;i++)cap.push(7-M.slice(3).filter((v,t)=>t!==i-3&&!(v>>i&1)&&!(M[i]>>(t+3)&1)).length);let three=[];for(let i=3;i<7;i++)for(let j=i+1;j<7;j++)for(let k=j+1;k<7;k++)if(!(M[j]>>i&1)&&!(M[k]>>i&1)&&!(M[k]>>j&1))three.push([i-2,j-2,k-2]);let A=[],d=[];function en(i){if(i===5){if(d[0]>0&&three.some(a=>a.every(j=>d[j]>0)))return;A.push(count(d));return}for(let j=0;j<=cap[i];j++){if(i>0&&d.some((v,s)=>s>0&&(M[i+2]>>(s+2)&1)&&v>j))continue;d.push(j);en(i+1);d.pop()}}en(0);let O=[];function ord(s,L){if(s===127){if(syms.every(([a,b])=>L.indexOf(a)<L.indexOf(b)))O.push(L);return}for(let j of mn[s])ord(s|1<<j,[...L,j]);}ord(2,[1]);return {A,O,J,cap,three,M}}\nreturn build;\n","\nfunction LP(A,b,c){const m=b.length,n=c.length,N=Array.from({length:n+1},(_,i)=>i===n?-1:i),B=Array.from({length:m},(_,i)=>n+i),D=Array.from({length:m+2},()=>new Float64Array(n+2)),eps=1e-10;\nfor(let i=0;i<m;i++){for(let j=0;j<n;j++)D[i][j]=A[i][j];D[i][n]=-1;D[i][n+1]=b[i]}for(let j=0;j<n;j++)D[m][j]=-c[j];D[m+1][n]=1;\nfunction pivot(r,s){let inv=1/D[r][s];for(let i=0;i<m+2;i++)if(i!==r&&Math.abs(D[i][s])>eps){let d=D[i][s]*inv;for(let j=0;j<n+2;j++)if(j!==s)D[i][j]-=D[r][j]*d;D[i][s]=-d;}for(let j=0;j<n+2;j++)if(j!==s)D[r][j]*=inv;D[r][s]=inv;[B[r],N[s]]=[N[s],B[r]]}\nfunction simplex(p){let x=p===1?m+1:m;for(let iter=0;iter<20000;iter++){let s=-1;for(let j=0;j<=n;j++)if(!(p===2&&N[j]===-1)&&(s===-1||D[x][j]<D[x][s]-eps||Math.abs(D[x][j]-D[x][s])<=eps&&N[j]<N[s]))s=j;if(D[x][s]>=-eps)return true;let r=-1;for(let i=0;i<m;i++)if(D[i][s]>eps&&(r===-1||D[i][n+1]/D[i][s]<D[r][n+1]/D[r][s]-eps||Math.abs(D[i][n+1]/D[i][s]-D[r][n+1]/D[r][s])<=eps&&B[i]<B[r]))r=i;if(r<0)return false;pivot(r,s)}return false}\nlet r=0;for(let i=1;i<m;i++)if(D[i][n+1]<D[r][n+1])r=i;if(D[r][n+1]<-eps){pivot(r,n);if(!simplex(1)||D[m+1][n+1]<-eps)return null;for(let i=0;i<m;i++)if(B[i]===-1){let s=-1;for(let j=0;j<=n;j++)if(s===-1||D[i][j]<D[i][s]-eps||Math.abs(D[i][j]-D[i][s])<=eps&&N[j]<N[s])s=j;pivot(i,s)}}if(!simplex(2))return null;\nlet x=Array(n).fill(0);for(let i=0;i<m;i++)if(B[i]<n&&B[i]>=0)x[B[i]]=D[i][n+1];return {v:D[m][n+1],x};\n}\nfunction LPQ(A){let n=A[0].g.length,F=A.map(o=>[...o.g.map(x=>-x/o.Z),1]);F.push([...Array(n).fill(1),0],[...Array(n).fill(-1),0]);let s=LP(F,[...A.map(()=>2),1,-1],[...Array(n).fill(0),1]);let w=s?.x.slice(0,n);if(!w)return null;let C=[1e5,1e6,1e7,1e8].map(q=>{let c=w.map(x=>Math.round(q*x)),min=Math.min(...A.map(o=>o.g.reduce((a,x,i)=>a+x*c[i],0)));return {c,min}});return {opt:s.v-2,w,C:C.find(x=>x.min>=0)??C.at(-1)};}\nreturn LPQ;\n");let D={};for(let a of rows){let k=a.name.split(/[0-9]/)[0].trim(),p=D[k]??[0,0,Infinity];p[0]++;p[1]+=a.n;p[2]=Math.min(p[2],a.min??a.mf);D[k]=p;}console.log(JSON.stringify(D));
+```
