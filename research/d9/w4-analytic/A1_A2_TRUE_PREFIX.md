@@ -623,3 +623,175 @@ Freeze true bare+zero inner words and late zero gaps, J=zeros in weak gaps throu
 h2 with both actual live wings nonempty, no m gate: restore true opposite unique internal min η (any Y followers) and its k=0/1/2 true zero ancestors, freeze whole remaining actual core and true zero inner order. They have no frozen actual predecessor (support monotonicity and transitivity); all cross true locks are upper. η at genuine gap j≤8 (misses x and each preceding frozen label); restored zero gaps weak ≤j, η after tie. Set T=min(7,j+k), r=#restored zero in gap0. X-led u≥r,v≤T, so U≥16−3T+(19−2T)r+6r². Otherwise Nc=0, 2Z≥16+16r+4r² dominates same trial as T≥r. Its expectation under true upper locks ≥free weak-gap mean (FKG). Free f_j=binom(j+k,k); genuine n_j/f_j nonincreasing: k1 count min(j,a)+1; k2 count sum over second gap ℓ≤min(j,b) of min(a,ℓ)+1, free sums ℓ+1, ratios decrease and remain zero beyond actual b; k0 constant. Free unnormalized numerator j=0..9 arrays k0 [16,13,10,7,4,1,−2,−5,−5,−5], k1 [36,41,40,33,20,1,−24,−29,−34,−39], k2 [64,90,104,97,60,−16,−40,−69,−103,−142]. Every prefix positive, then summation by parts with decreasing n_j/f_j gives positive original upper. Array entries independently replayed by weak gap arithmetic. Empty opposite wing also works if actual chosen minimal D η has no X ancestor; no frozen lower then holds, y-support from D, cap j≤9, same positive prefixes. No claim arbitrary h2 empty-opposite.
 
 No histories, keys, or frozen original shape scan; true conditional windows and a short fixed arithmetic prefix identity.
+<a id="a2-b7-late-all-three-head-partial"></a>
+## A2/B7 late second-head obstruction and 3-head α-last (partial)
+
+Actual A=a<α private chain, B7 other private with original roots a,b; K actual common names omitting α, |K|≤2. q is any true B second head, D(q)={b}. Let k count true α-common omissions of q, ε count true actual K omitting q, m=k+ε. q's true degree base 7−d+m with d true B successor count, hence d≥m−2, m≤6. Partition at first α-common awaiting q/end; q and both A truly retained. Freeze entire actual suffix, B-without-q tape, true O+K_o tape (q-omitting α-common O requires α, q-omitting K_o requires only a), plus actual relative order among active q-waiting K_w. K_w is incomparable with every O (opposite q/α supports), so pool its positions against O; if actual K_o is its predecessor, retain lower marker of the actual position in frozen O+K_o tape. A q-waiting K_w can never be below a K_o. The active common tapes retain actual B ancestor rank deadlines, with prefix maxima within each fixed tape. q inserts after b before any actual B successor, t≤min(n,8−m), where n≤6 actual B tape length without q. No fictitious K. Holds even when some real K inactive.
+
+Use fixed raw score wR(3N(b<a)−2Z)+wQ(3N(α<q)−2Z). For m≤2 equal, m6 and m5 ε0 2:1, others described below. When m3/4 or m5 ε>0, use same B9 canonical first true B-successor s of q, remove before cutoff and pooling. Every restored early B tape including s has n>t, hence negative generic score. A reduced exceptional owner n=t=8−m with ALL m actual q-omitted common active has every B non-successor of q active and all actual q-successors inactive; s is genuine minimal selected q-successor, so all its true predecessors active. Last B tape slot is always legal early donor. The q-omitted active tape cannot require s, and any active K_w truly requiring s prevents late s altogether. Otherwise donor cofactor uses identical lower ranks in old tape, t=n; after removing s, late placements count L independent of prefix order and each passed suffix name is a real incomparable to s, disjoint from A2 plus all m genuine omitted common already active. Thus L≤7−m. Exact donor+0/max-L scores negative, additional nonexceptional early slots negative. End sentinel L0. Same original weight, not per-owner pair selection.
+
+Only exceptional (k,ε)=(2,1) needs stronger pooling to preserve price: actual possible active K_o has no O ancestor (O>α, K_o misses α), but may have genuine active O descendants. Fix actual O tape, pool K_o slot against it, cap by its first genuine O successor rank c, and retain its real B deadline U. Active K_w still needs q,a, its true B deadline and actual K_o-ancestor flag. There is at most one each. 21:20 exact generic 52,126 max−123 and 2,475 exceptional donor −9042 / max-L −11938. The adverse false fixed K_o tape had positive max-L; do not present it as a proof. Other m3 use21:20, m4 equal, m5 ε>0 equal, all exact strict. Therefore original b<a strong forbids original α<q strong for EACH true B second head. Root direction forced via same literal a,b or a,α,b prefix exchange as B9. No full h2 α-last result here. h3 α-last direct projected weights already exact.
+
+```js
+function row7(n,t,R,mark,W,P){
+ let m=R.length,h=W.length,M=new Map();function f(i,j,z,l,q){if(i===n&&j===m&&z===h&&l===2&&q)return [1,0,0];let key=[i,j,z,l,q].join();if(M.has(key))return M.get(key);let a=[0,0,0];function e(X,b=0,c=0){a[0]+=X[0];a[1]+=X[1]+b*X[0];a[2]+=X[2]+c*X[0];}
+ if(i<n&&(q||i<t))e(f(i+1,j,z,l,q));if(j<m&&i>=R[j]&&l>=(mark>>j&1?1:2))e(f(i,j+1,z,l,q));if(z<h&&i>=W[z]&&j>=P[z]&&l>=1&&q)e(f(i,j,z+1,l,q));if(l<2)e(f(i,j,z,l+1,q),l===0&&i>=1);if(!q&&i>=1)e(f(i,j,z,l,1),0,l===2);M.set(key,a);return a;}
+ let [Z,B,Q]=f(0,0,0,0,0);return {n,t,R,mark,W,P,Z,B,Q,J:3*(B+Q)-4*Z};
+}
+function* seq(n,k,r=[],d=1){yield r;if(!k)return;for(let j=d;j<=n;j++)yield* seq(n,k-1,[...r,j],j);}
+function pc(m){let j=0;while(m){j++;m&=m-1;}return j;}
+function* all7(k,e){
+ for(let n=1;n<=6;n++)for(let t=1;t<=Math.min(n,8-k-e);t++)for(let R of seq(n,k+e))for(let mark=0;mark<1<<R.length;mark++){let z=pc(mark);if(z>e||R.length-z>k)continue;for(let W of seq(n,2-e)){let opts=[Array(W.length).fill(0)];if(e===1&&z===1&&W.length===1)opts.push([Math.clz32(mark)^31]);if(opts.length===2)opts[1][0]++;
+ for(let P of opts)yield row7(n,t,R,mark,W,P);}}
+}
+function get(k,e,weights=[1,1]){let N=0,bad=0,mm=null,shape=new Map(),b1=[0],b2=[Infinity],zero=[];
+ for(let v of all7(k,e)){N++;let b=3*v.B-2*v.Z,q=3*v.Q-2*v.Z,J=weights[0]*b+weights[1]*q;if(!mm||J>mm.J)mm={J,v};
+ if(b<0&&-q/b>b1[0])b1=[-q/b,v];if(b>0&&-q/b<b2[0])b2=[-q/b,v];if(b===0&&q>=0&&zero.length<2)zero.push(v);
+ if(J>=0){bad++;let key=[v.n,v.t,v.R.length,v.mark,v.W.length].join();shape.set(key,(shape.get(key)??0)+1);}}
+ return {k,e,N,bad,mm,shape:[...shape].slice(0,30),b1,b2,zero};
+}function donor7(k,ep,w){
+ const m=k+ep;let out=[0,-Infinity,0,-Infinity,-Infinity],lo=[0],hi=[Infinity],fail=[];
+ function f(B,Q,v,u){if(B>0&&-Q/B<hi[0])hi=[-Q/B,v,u];if(B<0&&-Q/B>lo[0])lo=[-Q/B,v,u];}
+ for(let v of all7(k,ep)){let B=3*v.B-2*v.Z,Q=3*v.Q-2*v.Z,J=w[0]*B+w[1]*Q;
+ if(v.n===v.t&&v.n===8-m&&v.R.length===m){let u=row7(v.n+1,v.n,v.R,v.mark,v.W,v.P),b=3*u.B-2*u.Z,q=3*u.Q-2*u.Z,C=w[0]*b+w[1]*q,D=(7-m)*J+C;
+ out[2]++;out[3]=Math.max(out[3],C);out[4]=Math.max(out[4],D);f(b,q,v,u);f((7-m)*B+b,(7-m)*Q+q,v,u);if(Math.max(C,D)>=0&&fail.length<4)fail.push([v,u,C,D]);}
+ else{out[0]++;out[1]=Math.max(out[1],J);f(B,Q,v);if(J>=0&&fail.length<4)fail.push([v,J]);}}
+ return {k,ep,w,out,lo,hi,fail};}
+
+for(let e=0;e<=2;e++)for(let k=0;k<=6-e;k++){let m=k+e;if(m<3||m===6||m===5&&e===0){let r=get(k,e,m<3?[1,1]:[2,1]);if(r.bad)throw Error("generic");console.log(k,e,r.N,r.mm.J);}else if(!(k===2&&e===1)){let r=donor7(k,e,m===3?[21,20]:[1,1]);if(r.fail.length)throw Error("donor");console.log(k,e,r.out);}}
+```
+
+Special K_o/K_w pooling (combine prior seq helper when executing):
+```js
+function special(n,t,R,U,c,W,h){
+ let m=R.length,M=new Map();function f(i,j,l,q,u,w){if(i===n&&j===m&&l===2&&q&&u&&w)return [1,0,0];let key=[i,j,l,q,u,w].join();if(M.has(key))return M.get(key);let a=[0,0,0];function e(X,b=0,d=0){a[0]+=X[0];a[1]+=X[1]+b*X[0];a[2]+=X[2]+d*X[0];}
+ if(i<n&&(q||i<t))e(f(i+1,j,l,q,u,w));if(j<m&&i>=R[j]&&l===2&&(u||j<c))e(f(i,j+1,l,q,u,w)); if(!u&&l>=1&&i>=U)e(f(i,j,l,q,1,w));if(!w&&l>=1&&q&&i>=W&&(!h||u))e(f(i,j,l,q,u,1));if(l<2)e(f(i,j,l+1,q,u,w),l===0&&i>=1);if(!q&&i>=1)e(f(i,j,l,1,u,w),0,l===2);M.set(key,a);return a;}
+ let [Z,B,Q]=f(0,0,0,0,U===0?1:0,W===0?1:0);return {n,t,R,U,c,W,h,Z,B,Q};}
+function check(){let z=[0,-Infinity,0,-Infinity,-Infinity],lo=[0],hi=[Infinity],fail=[];function f(b,q,v,u){if(b>0&&-q/b<hi[0])hi=[-q/b,v,u];if(b<0&&-q/b>lo[0])lo=[-q/b,v,u];}let sc=v=>21*(3*v.B-2*v.Z)+20*(3*v.Q-2*v.Z);
+for(let n=1;n<=6;n++)for(let t=1;t<=Math.min(n,5);t++)for(let R of seq(n,2))for(let U=0;U<=n;U++)for(let c=0;c<=(U?R.length:0);c++)for(let W=0;W<=n;W++)for(let h=0;h<=+(U>0&&W>0);h++){let v=special(n,t,R,U,c,W,h),b=3*v.B-2*v.Z,q=3*v.Q-2*v.Z,J=sc(v);
+if(n===t&&n===5&&R.length===2&&U){let u=special(n+1,n,R,U,c,W,h),bb=3*u.B-2*u.Z,qq=3*u.Q-2*u.Z,a=sc(u),b=a+4*J;z[2]++;z[3]=Math.max(z[3],a);z[4]=Math.max(z[4],b);f(bb,qq,v,u);f(bb+4*(3*v.B-2*v.Z),qq+4*q,v,u);if(Math.max(a,b)>=0&&fail.length<4)fail.push([v,u,J,a,b]);}
+else{z[0]++;z[1]=Math.max(z[1],J);f(b,q,v);if(J>=0&&fail.length<4)fail.push([v,J]);}}
+return {z,lo,hi,fail};}
+
+let q=check();if(q.fail.length)throw Error("special K");console.log(q.z);
+```
+
+## A2/B7 α-after-all, three actual second heads
+Cut first α-common/end (original A retained). Freeze literal active follower word and actual fixed relative order of the at-most-two active K labels, but pool their head/follower slots together with true active head positions. Head deadline before first requiring actual follower. Each K requires its true head mask and genuine latest B follower rank; prefix OR/max of previous K constraints is equivalent in fixed true K order. Both active K and all physical followers with absent head impossible: that actual head would miss A2+other heads+all followers (7), plus both active K and first α-common (3 more), exceeding9. Empty cutoff literal. The score columns b<a, a<each head, each head<α, then forward head pairs in fixed original strong order. Exact vector [4,9,0,0,0,2,15,10,0,13] and 14372 parameter templates max−3. This plus late-head obstruction establishes entire genuine three-head A2/B7, not two-head or whole bucket. Standalone exact prefix code:
+```js
+function* par(h,n,F,v=[]){if(v.length===h){if(!n||v.some((r,i)=>(F>>i&1)&&r===0))yield v;return;}for(let j=0;j<=(F>>v.length&1?n:0);j++)yield* par(h,n,F,[...v,j]);}
+
+function* alphaLast7(h){
+ const H=(1<<h)-1, heads=Array.from({length:h},(_,i)=>3+i);
+ let C=[[2,0],...heads.map(i=>[0,i]),...heads.map(i=>[i,1])];for(let i=0;i<h;i++)for(let j=i+1;j<h;j++)C.push([i+3,j+3]);
+ function raw(W,Kidx){let Q=W.length,A=Kidx<0?Q:Kidx,Z=(A+1)*(Q+1)-A*(A+1)/2,idx=[];W.forEach((a,i)=>idx[a]=i);return C.map(([a,b])=>{let N;if(b===0)N=idx[a]===undefined?0:Z-Q-1;else if(a===0){let c=idx[b]===undefined?A:Math.min(A,idx[b]);N=(c+1)*(Q+1)-c*(c+1)/2;}else if(b===1){if(idx[a]===undefined)N=0;else{let c=Math.min(A,idx[a]);N=Z-(c+1)*(idx[a]+1)+c*(c+1)/2;}}else N=idx[b]===undefined||idx[a]!==undefined&&idx[a]<idx[b]?Z:0;return 3*N-2*Z;});}
+ function* kt(F,n,k,L=[],a=0,b=0){if(!k){yield L;return;}for(let S=0;S<=H;S++)if((S&F)===S&&(S&a)===a)for(let d=b;d<=n;d++)if(!d||S)yield* kt(F,n,k-1,[...L,[S,d]],S,d);}
+ yield {x:raw([],-1),n:0,F:0,v:[],empty:1};
+ for(let n=0;n<=6-h;n++)for(let F=0;F<=H;F++)for(let v of par(h,n,F))for(let k=0;k<=2;k++){if(k===2&&n===6-h&&F!==H)continue;
+ for(let L of kt(F,n,k)){let A=C.map(()=>0);
+ function feed(w,f,j,z,kj){if(f===F&&j===n&&z===k){const b=raw(w,kj);for(let i=0;i<A.length;i++)A[i]+=b[i];return;}
+  for(let i=0;i<h;i++)if((F>>i&1)&&!(f>>i&1)&&j<=v[i])feed([...w,3+i],f|1<<i,j,z,kj);
+  if(j<n&&v.every((r,i)=>!(F>>i&1)||(f>>i&1)||r>j))feed([...w,3+h+j],f,j+1,z,kj);
+  if(z<k&&j>=L[z][1]&&(L[z][0]&f)===L[z][0])feed([...w,10+z],f,j,z+1,z===0?w.length:kj);
+ }
+ feed([2],0,0,0,-1);yield {x:A,n,F,v,k,L};
+ }}
+}
+
+let A=[...alphaLast7(3)],w=[4,9,0,0,0,2,15,10,0,13],m=Math.max(...A.map(r=>r.x.reduce((s,v,i)=>s+v*w[i],0)));if(A.length!==14372||m!==-3)throw Error("α-last three");console.log(A.length,m);
+```
+
+<a id="a2-b7-two-head-k01-partial"></a>
+## A2/B7 two actual heads, α-last, zero or one actual K
+
+This is the whole zero/one true K slice after independently verified generic B7 late-head obstruction. Under no-balanced, strong original orientations b<a, a<p,a<q,p<α,q<α,p<q where p nominal earlier head. Also for EVERY actual K: D(α)={a}⊆D(K), U(K)∖U(α) contains at most the other true K, so reverse K<α upper≤2/3 by one blocker. Under no balance α<K strongly, then p,q<K by original strong-order transitivity. Below K≤1 genuinely, not filtering actual K omitted from just this owner. For any real nonroot B label, a-before has pointwise lower19/55 (positive cutoff tape Q≤9, true rank≥2, weak insertion of A2, a-deadline at K only moves it earlier); hence a<U strong in one explicit residual. Nonnegative exact coefficient vectors use signs within this fixed original strong order (strictly positive whole if no-balanced), not frozen winner selection.
+
+No true K or sole true K supported by nominal later q: projected original first α-common/end owner. Fix actual suffix, active follower tape, actual K presence/support/B cap; all head/K positions pooled. Coordinates b<a,a<p,a<q,p<α,q<α,p<q and if K actual add α<K,p<K,q<K. Vectors in check array. 
+```js
+function* par(h,n,F,v=[]){if(v.length===h){if(!n||v.some((r,i)=>(F>>i&1)&&r===0))yield v;return;}for(let j=0;j<=(F>>v.length&1?n:0);j++)yield* par(h,n,F,[...v,j]);}
+
+
+function* named(P){
+ let C=[[2,0],[0,3],[0,4],[3,1],[4,1],[3,4]];
+ for(let i=0;i<P.length;i++)C.push([1,10+i],[3,10+i],[4,10+i]);if(P.length===2)C.push([10,11]);
+ function raw(W,Kidx){let Q=W.length,A=Kidx<0?Q:Kidx,Z=(A+1)*(Q+1)-A*(A+1)/2,idx=[];W.forEach((a,i)=>idx[a]=i);return C.map(([a,b])=>{let N;if(b===0)N=idx[a]===undefined?0:Z-Q-1;else if(a===0){let c=idx[b]===undefined?A:Math.min(A,idx[b]);N=(c+1)*(Q+1)-c*(c+1)/2;}else if(a===1){if(idx[b]===undefined)N=Z;else{let c=Math.min(A,idx[b]);N=(c+1)*(idx[b]+1)-c*(c+1)/2;}}
+ else if(b===1){if(idx[a]===undefined)N=0;else{let c=Math.min(A,idx[a]);N=Z-(c+1)*(idx[a]+1)+c*(c+1)/2;}}else N=idx[b]===undefined||idx[a]!==undefined&&idx[a]<idx[b]?Z:0;return 3*N-2*Z;});}
+ function* kt(F,n,L=[],a=0,b=0,M=0){yield L;for(let i=0;i<P.length;i++)if(!(M>>i&1)&&((P[i]&F)===P[i])){let S=a|P[i];for(let d=b;d<=n;d++)if(!d||S)yield* kt(F,n,[...L,[S,d,i]],S,d,M|1<<i);}}
+ yield {x:raw([],-1),n:0,F:0,v:[],empty:1};
+ for(let n=0;n<=4;n++)for(let F=0;F<=3;F++)for(let v of par(2,n,F))for(let L of kt(F,n)){let k=L.length;if(k===2&&n===4&&F!==3)continue;let A=C.map(()=>0);
+ function feed(w,f,j,z,kj){if(f===F&&j===n&&z===k){const b=raw(w,kj);for(let i=0;i<A.length;i++)A[i]+=b[i];return;}
+  for(let i=0;i<2;i++)if((F>>i&1)&&!(f>>i&1)&&j<=v[i])feed([...w,3+i],f|1<<i,j,z,kj);
+  if(j<n&&v.every((r,i)=>!(F>>i&1)||(f>>i&1)||r>j))feed([...w,5+j],f,j+1,z,kj);
+  if(z<k&&j>=L[z][1]&&(L[z][0]&f)===L[z][0])feed([...w,10+L[z][2]],f,j,z+1,z===0?w.length:kj);}
+ feed([2],0,0,0,-1);yield {x:A,n,F,v,k,L};
+ }
+}
+
+const common=[[[],[[3,5,0,1,2,3],-3,37]],[[2],[[5,20,0,2,13,14],-3,147]],[[3],[[3,13,0,1,9,9],-3,132]]];
+for(let [P,[w,m,z]] of common){let A=[...named(P)];if(A.length!==z||Math.max(...A.map(r=>r.x.reduce((x,v,i)=>x+v*(w[i]||0),0)))!==m)throw Error("supported K");console.log(P,z,m);}
+```
+
+Sole true K supported only by nominal earlier p: use true first α-common awaiting q/end cutoff, so q and A retained. Let k actual α-common omitting q, k≤5 (q also misses actual K); degree q gives at least k−1 B successors hence ≤5−k true q-omitting B followers. Freeze actual follower tape and combined active q-omitted-common+K relative order. Any α-common q-omission predecessor among B followers is p-only, so its last native requirement and optional p support are honored literally; K waits a,b,p only plus actual p-only follower ancestor set. O labels wait α; no actual nonomitted α-common can precede O. Pool q,p relative to both tapes, q mandatory p possibly absent, permit inactive K. Same six scores, [0,35,0,0,28,29] k0..4, [0,0,0,0,6,10] k5. Exact code:
+```js
+function rowAL(T,F,U){
+ let n=T.length,m=U.length,M=new Map(),pmax=T.findIndex(x=>x&1),qmax=T.findIndex(x=>x&2);if(pmax<0)pmax=n;if(qmax<0)qmax=n;
+ function f(i,j,l,b,p,q){if(i===n&&j===m&&l===2&&p&&q)return [1,0,0,0,0,0,0];let key=[i,j,l,b,p,q].join();if(M.has(key))return M.get(key);let z=Array(7).fill(0);
+ const e=(X,add=[])=>{z[0]+=X[0];for(let r=1;r<7;r++)z[r]+=X[r];for(let r of add)z[r]+=X[0];};
+ if(!b)e(f(i,j,l,1,p,q));if(l<2){let add=[];if(l===0&&b)add.push(1);if(l===1){if(F&&p)add.push(4);if(q)add.push(5);}e(f(i,j,l+1,b,p,q),add);}
+ if(b){if(!p&&i<=pmax)e(f(i,j,l,b,1,q),[...(l>=1?[2]:[]),...(!q?[6]:[])]);if(!q&&i<=qmax)e(f(i,j,l,b,p,1),l>=1?[3]:[]);
+ if(i<n&&(!(T[i]&1)||p)&&(!(T[i]&2)||q))e(f(i+1,j,l,b,p,q));
+ if(j<m){let [r,w,K]=U[j];if(i>=r&&(!(w&1)||p)&&(!(w&2)||q)&&l>=(K?1:2))e(f(i,j+1,l,b,p,q));}}
+ M.set(key,z);return z;}
+ let [Z,br,ap,aq,pa,qa,pq]=f(0,0,0,0,F?0:1,0); if(!F)ap=Z;return {T,F,U,Z,x:[br,ap,aq,pa,qa,pq].map(y=>3*y-2*Z)};
+}
+function* follow(m,F,T=[],o=0){yield T;if(T.length===4)return;for(let s=1;s<=3;s++)if((F||s===2)&&((s&2)||o<Math.min(4,6-m)))yield* follow(m,F,[...T,s],o+(!(s&2)));}
+function allAL(P,k){
+ let e=P.filter(s=>!(s&2)).length,out=[],seen=new Set;
+ for(let F=0;F<=1;F++)for(let T of follow(k+e,F)){
+ let p=T.findIndex(v=>v&1),q=T.findIndex(v=>v&2);
+ function rec(U,R,S,k0,M){let key=[T.length,F,p,q,...U.map(x=>x.join(""))].join();if(!seen.has(key)){seen.add(key);out.push(rowAL(T,F,U));}
+ for(let i=0;i<P.length;i++)if(!(M>>i&1)&&(F||!(P[i]&1))){let v=P[i];for(let d of [0,...T.flatMap((x,j)=>(x&v)===x?[j+1]:[])])rec([...U,[Math.max(R,d),S|v,1]],Math.max(R,d),S|v,k0,M|1<<i);}
+ if(k0<k)for(let v=0;v<=F;v++)for(let d of [0,...T.flatMap((x,j)=>v&&x===1?[j+1]:[])])rec([...U,[Math.max(R,d),S|v,0]],Math.max(R,d),S|v,k0+1,M);}
+ rec([],0,0,0,0);}
+ return out;
+}
+for(let k=0;k<=5;k++){let A=allAL([1],k),w=k===5?[0,0,0,0,6,10]:[0,35,0,0,28,29],m=Math.max(...A.map(r=>r.x.reduce((s,v,i)=>s+v*w[i],0)));if(m!==(k===5?-90:-84))throw Error("p-only K");console.log(k,A.length,m);}
+```
+
+Sole true headless K: D(K)={a,b}, actual normal support geometry. The real augmented bottom A2 ∪ B7 ∪ K is an ideal; all actual degree9 bottom names mandatory before first α-common cutoff, along with A,b. Freeze entire true suffix and pool all actual prefixes retained on its ideal. Generate B supports 1/2/3 on 4 true followers, sorted with actual internal topological tie order; full transitive native edges nested in support sets. Keep actual width≤4, degree≤9; no original key list. Exactly 124 labelled natural core shapes; 123 have main fixed vectors; one actual core uses same fixed true U p-only (index5), relative global U<q, q<U<α, or α<U, with original U<K where U<α. All exact coeffs validated by independent DP scripts available. 
+```js
+function* natives(h,P){const s=P.flatMap((n,j)=>Array(n).fill(j+1)),g=s.length,pairs=[];
+for(let j=0;j<g;j++)for(let i=0;i<j;i++)if((s[i]&s[j])===s[i])pairs.push([i,j]);
+for(let n=0;n<2**pairs.length;n++){let E=Array(g).fill(0);pairs.forEach(([i,j],r)=>{if(n>>r&1)E[j]|=1<<i});if(!E.every((d,j)=>E.every((p,i)=>!(d>>i&1)||(p&d)===p)))continue;
+let B=[0,...Array(h).fill(1),...s.map((v,i)=>1|(v<<1)|(E[i]<<(h+1)))],N=B.length,M=(1<<N)-1;
+let U=B.map((_,i)=>B.reduce((m,d,j)=>m|((d>>i&1)<<j),0)),C=B.map((d,i)=>M^(d|U[i]|(1<<i)));
+function wide(m,k){if(!k)return true;while(m){let a=m&-m;m^=a;if(wide(m&C[31-Math.clz32(a)],k-1))return true;}return false;}
+if(C.some(m=>pop(m)>7)||wide(M,4))continue;
+yield {B,U,C,M,sat:C.reduce((i,m,j)=>i|(pop(m)===7?1<<j:0),0)};}
+}
+function pop(m){let n=0;for(;m;m&=m-1)n++;return n;}
+
+function* core(P,KP){for(let b of natives(2,P)){
+ let B=b.B,N=B.length,M=B.map(()=>0),ok=[];for(let u=1;u<1<<N;u++)if(u&1&&B.every((d,i)=>!(u>>i&1)||(d&u)===d))ok.push(u);
+ let d0=[0,1,...B.map(x=>x<<2)],L=KP.length, ks=KP.map(s=>ok.filter(x=>((x>>1)&3)===s));for(let x of ks[0]??[0])for(let y of ks[1]??[0])for(let e=0;e<=(L===2?1:0);e++){
+  if(e&&(x&y)!==x)continue;let D=[...d0,...(L?[1|(x<<2)]:[]),...(L===2?[1|(y<<2)|(e?1<<(N+2):0)]:[])],m=D.length,M=(1<<m)-1,U=D.map((_,i)=>D.reduce((s,d,j)=>s|((d>>i&1)<<j),0)),C=D.map((d,i)=>M^(d|U[i]|1<<i)),deg=C.map(x=>pop(x));
+  function wide(m,k){if(!k)return true;while(m){let a=m&-m;m^=a;if(wide(m&C[31-Math.clz32(a)],k-1))return true;}return false;}
+  if(deg.some(x=>x>9)||wide(M,5))continue;let sat=7;deg.forEach((x,i)=>{if(x===9)sat|=1<<i});yield {D,U,C,deg,M,sat,L};}}
+}
+function coreRows(g,extra=[]){let {D,U,M,sat,L}=g,n=D.length,out=[],ps=[[2,0],[0,3],[0,4],[3,1],[4,1],[3,4]];for(let i=0;i<L;i++)ps.push([1,9+i],[3,9+i],[4,9+i]);if(L===2)ps.push([9,10]);ps.push(...extra);
+ let ids=new Set;function ideals(m){if(ids.has(m))return;ids.add(m);for(let i=0;i<n;i++)if((m>>i&1)&&!(sat>>i&1)&&!(U[i]&m))ideals(m^1<<i);}ideals(M);
+ for(let S of ids){let f=Array(S+1).fill(0),b=Array(S+1).fill(0);f[0]=1;b[S]=1;for(let i=S-1;i>=0;i--)if((i&S)===i)for(let j=0;j<n;j++)if((S>>j&1)&&!(i>>j&1)&&(D[j]&i)===D[j])b[i]+=b[i|1<<j];
+ let Z=b[0],N=ps.map(([a,b])=>!(S>>b&1)?Z:0);
+ for(let i=0;i<=S;i++)if(f[i])for(let j=0;j<n;j++)if((S>>j&1)&&!(i>>j&1)&&(D[j]&i)===D[j]){let p=i|1<<j;f[p]+=f[i];let w=f[i]*b[p];for(let k=0;k<ps.length;k++){let [a,b]=ps[k];if(j===a&&(S>>b&1)&&!(i>>b&1))N[k]+=w;}}
+ out.push({Z,N,x:N.map(v=>3*v-2*Z),S});}
+ return out;
+}
+const H=[[[0,1,0,4,4,28,60,124,28,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,92,60,5],24,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,124,60,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,124,60,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,28,60,92,5],24,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,124,92,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,28,124,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,60,124,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,60,124,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,28,92,124,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,124,124,5],20,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,124,124,5],18,[[0,12,0,15,31,47,0,0,0],-99]],[[0,1,0,4,4,28,60,28,156,5],24,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,28,188,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,28,60,188,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,60,188,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,28,92,220,5],22,[[0,1,0,1,3,5,0,0,0],-6]],[[0,1,0,4,4,28,60,28,252,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,28,60,252,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,60,60,252,5],18,[[0,12,0,15,31,47,0,0,0],-99]],[[0,1,0,4,4,28,28,92,252,5],20,[[0,117,0,150,307,463,0,0,0],-738]],[[0,1,0,4,4,28,28,124,252,5],18,[[0,12,0,15,31,47,0,0,0],-99]],[[0,1,0,4,4,28,60,124,252,5],16,[[0,15,0,16,32,48,0,0,0],-99]],[[0,1,0,4,4,20,60,124,28,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,28,92,60,5],26,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,28,124,60,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,60,124,60,5],22,[[0,0,0,11,13,14,0,0,0],-45]],[[0,1,0,4,4,20,28,60,92,5],26,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,28,124,92,5],24,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,60,28,124,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,28,60,124,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,60,60,124,5],22,[[0,0,0,11,12,14,0,0,0],-93]],[[0,1,0,4,4,20,28,92,124,5],24,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,28,124,124,5],22,[[0,0,0,11,16,21,0,0,0],-99]],[[0,1,0,4,4,20,60,124,124,5],20,[[0,0,0,11,13,14,0,0,0],-30]],[[0,1,0,4,4,20,60,28,156,5],26,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,60,28,188,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,28,60,188,5],24,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,60,60,188,5],22,[[0,0,0,11,12,14,0,0,0],-93]],[[0,1,0,4,4,20,28,92,220,5],24,[[0,0,0,0,38,43,0,0,0],-99]],[[0,1,0,4,4,20,60,28,252,5],22,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,28,60,252,5],22,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,60,60,252,5],20,[[0,0,0,11,13,14,0,0,0],-30]],[[0,1,0,4,4,20,28,92,252,5],22,[[0,0,0,1,2,3,0,0,0],-9]],[[0,1,0,4,4,20,28,124,252,5],20,[[0,0,0,11,16,21,0,0,0],-96]],[[0,1,0,4,4,20,60,124,252,5],18,[[0,0,0,11,13,15,0,0,0],-99]],[[0,1,0,4,4,20,52,124,28,5],26,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,124,60,5],24,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,28,124,5],26,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,60,124,5],24,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,124,124,5],22,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,28,156,5],28,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,20,52,28,188,5],26,[[0,0,0,1,1,2,0,0,0],-3]],[[0,1,0,4,4,20,52,60,188,5],24,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,28,252,5],24,[[0,0,0,11,12,13,0,0,0],-99]],[[0,1,0,4,4,20,52,60,252,5],22,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,124,252,5],20,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,116,28,5],28,[[0,0,0,7,15,11,0,0,0],-99]],[[0,1,0,4,4,20,52,116,60,5],26,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,116,124,5],24,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,116,252,5],22,[[0,0,0,1,1,1,0,0,0],-9]],[[0,1,0,4,4,20,52,116,244,5],24,[[0,0,0,111,67,24,0,0,0],-993]],[[0,1,0,4,4,12,60,124,28,5],24,[[51267,82589,0,0,40856,41622,8433,0,0],-873]],[[0,1,0,4,4,12,28,92,60,5],26,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,28,124,60,5],24,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,60,124,60,5],22,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,28,60,92,5],26,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,28,124,92,5],24,[[102,102,0,0,70,101,6,0,0],-99]],[[0,1,0,4,4,12,60,28,124,5],24,[[51267,82589,0,0,40856,41622,8433,0,0],-873]],[[0,1,0,4,4,12,28,60,124,5],24,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,60,60,124,5],22,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,28,92,124,5],24,[[102,102,0,0,70,101,6,0,0],-99]],[[0,1,0,4,4,12,28,124,124,5],22,[[13,14,0,0,7,9,1,0,0],-8]],[[0,1,0,4,4,12,60,124,124,5],20,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,60,28,156,5],26,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,60,28,188,5],24,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,28,60,188,5],24,[[51267,82589,0,0,40856,41622,8433,0,0],-873]],[[0,1,0,4,4,12,60,60,188,5],22,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,28,92,220,5],24,[[0,21,0,0,79,104,0,0,0],-99]],[[0,1,0,4,4,12,60,28,252,5],22,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,28,60,252,5],22,[[2598,4616,0,0,2626,2439,462,0,0],-996]],[[0,1,0,4,4,12,60,60,252,5],20,[[61,405,0,0,316,200,56,0,0],-96]],[[0,1,0,4,4,12,28,92,252,5],22,[[7,5,0,0,6,11,0,0,0],-8]],[[0,1,0,4,4,12,28,124,252,5],20,[[13,14,0,0,7,9,1,0,0],-8]],[[0,1,0,4,4,12,60,124,252,5],18,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,20,92,60,5],28,[[0,72,0,0,93,74,7,0,0],-81]],[[0,1,0,4,4,12,20,124,60,5],26,[[0,72,0,0,93,75,7,0,0],-81]],[[0,1,0,4,4,12,20,60,92,5],28,[[0,72,0,0,93,74,7,0,0],-81]],[[0,1,0,4,4,12,20,124,92,5],26,[[0,0,0,1,2,3,0,0,0],-9]],[[0,1,0,4,4,12,20,60,124,5],26,[[0,72,0,0,93,75,7,0,0],-81]],[[0,1,0,4,4,12,20,92,124,5],26,[[0,0,0,1,2,3,0,0,0],-9]],[[0,1,0,4,4,12,20,124,124,5],24,[[0,0,0,1,3,5,0,0,0],-9]],[[0,1,0,4,4,12,20,60,188,5],[[[[0,5],[5,4],[5,1],[5,9]],26,[[0,0,0,0,0,0,0,0,0,0,25,179,0],-999]],[[[0,5],[4,5],[5,1],[5,9]],26,[[0,1,0,0,0,0,0,0,0,0,0,2,0],-9]],[[[0,5],[4,5],[1,5]],26,[[0,0,0,0,3,2,0,0,0,0,0,1],-9]]]],[[0,1,0,4,4,12,20,92,220,5],26,[[0,0,0,109,165,215,0,0,0],-999]],[[0,1,0,4,4,12,20,60,252,5],24,[[0,82,0,0,110,98,7,0,0],-21]],[[0,1,0,4,4,12,20,92,252,5],24,[[0,0,0,1,2,3,0,0,0],-9]],[[0,1,0,4,4,12,20,124,252,5],22,[[0,0,0,1,3,5,0,0,0],-9]],[[0,1,0,4,4,12,20,84,60,5],30,[[0,72,0,0,93,74,7,0,0],-81]],[[0,1,0,4,4,12,20,84,124,5],28,[[0,0,0,0,3,3,0,0,0],-9]],[[0,1,0,4,4,12,20,84,220,5],28,[[0,0,0,89,150,144,0,0,0],-819]],[[0,1,0,4,4,12,20,84,252,5],26,[[0,0,0,100,158,183,0,0,0],-996]],[[0,1,0,4,4,12,20,84,212,5],30,[[0,0,0,6,18,14,0,0,0],-70]],[[0,1,0,4,4,12,44,124,28,5],26,[[0,145,0,0,149,101,18,0,0],-30]],[[0,1,0,4,4,12,44,124,60,5],24,[[0,50,0,0,55,22,5,0,0],-90]],[[0,1,0,4,4,12,44,28,124,5],26,[[0,145,0,0,149,101,18,0,0],-30]],[[0,1,0,4,4,12,44,60,124,5],24,[[0,50,0,0,55,22,5,0,0],-90]],[[0,1,0,4,4,12,44,124,124,5],22,[[0,304,0,0,408,149,30,0,0],-474]],[[0,1,0,4,4,12,44,28,156,5],28,[[985,1460,0,0,900,859,133,0,0],-618]],[[0,1,0,4,4,12,44,28,188,5],26,[[1531,1742,0,0,808,927,144,0,0],-888]],[[0,1,0,4,4,12,44,60,188,5],24,[[80,421,0,0,318,206,57,0,0],-96]],[[0,1,0,4,4,12,44,28,252,5],24,[[89,161,0,0,105,91,15,0,0],-15]],[[0,1,0,4,4,12,44,60,252,5],22,[[0,55,0,0,59,24,6,0,0],-93]],[[0,1,0,4,4,12,44,124,252,5],20,[[0,31,0,0,41,15,3,0,0],-96]],[[0,1,0,4,4,12,44,20,124,5],28,[[0,947,0,0,1035,667,122,0,0],-387]],[[0,1,0,4,4,12,44,20,156,5],30,[[0,16,0,0,47,45,0,0,0],-93]],[[0,1,0,4,4,12,44,20,188,5],28,[[0,2,0,0,6,7,0,0,0],-9]],[[0,1,0,4,4,12,44,20,252,5],26,[[0,93,0,0,104,69,13,0,0],-99]],[[0,1,0,4,4,12,44,20,148,5],32,[[0,16,0,0,47,45,0,0,0],-93]],[[0,1,0,4,4,12,44,108,28,5],28,[[0,94,0,0,105,71,11,0,0],-9]],[[0,1,0,4,4,12,44,108,60,5],26,[[0,50,0,0,55,22,5,0,0],-90]],[[0,1,0,4,4,12,44,108,124,5],24,[[0,124,0,0,269,79,2,0,0],-795]],[[0,1,0,4,4,12,44,108,252,5],22,[[0,1,0,0,2,1,0,0,0],-6]],[[0,1,0,4,4,12,44,108,20,5],30,[[0,514,0,0,666,426,59,0,0],-882]],[[0,1,0,4,4,12,44,108,236,5],24,[[0,0,0,0,2,0,0,0,0],-6]]];
+let keys=new Set();for(let i=0;i<=4;i++)for(let j=0;j<=4-i;j++)for(let g of core([i,j,4-i-j],[0]))keys.add(g.D.join());
+if(keys.size>124||new Set(H.map(r=>r[0].join())).size!==keys.size||H.some(r=>!keys.has(r[0].join())))throw Error("headless geometry");
+function make(D){let M=(1<<D.length)-1,U=D.map((_,i)=>D.reduce((m,d,j)=>m|((d>>i&1)<<j),0)),C=D.map((d,i)=>M^(d|U[i]|1<<i)),deg=C.map(x=>pop(x)),sat=7;deg.forEach((x,i)=>{if(x===9)sat|=1<<i});return {D,U,C,deg,M,sat,L:1};}
+for(let r of H){let g=make(r[0]);for(let [extra,n,[w,m]] of r.length===2?r[1]:[[[],r[1],r[2]]]){let a=coreRows(g,extra),v=Math.max(...a.map(x=>x.x.reduce((s,z,i)=>s+z*w[i],0)));if(a.length!==n||v!==m)throw Error("headless score");}}console.log(H.length);
+```
+This is structured finite criterion-free shape transfer, no claim on actual two K. 
+
+Independent scope note: the late-head premise covers actual K0/1/2, and genuine three-head α-last is complete. The separate two-head α-last evidence only certifies actual total K0/1, not an owner where one of two actual K labels happens absent. These parts do not close A2/B7. The two literal source programs here replay as separate scopes (combine the JS blocks within each section), with 19 and 10 output records respectively.
