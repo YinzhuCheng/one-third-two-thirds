@@ -1412,3 +1412,158 @@ f48db86af075a9da156aab41a3a1d848dd813bc9ba2245b70b2be3f26ef289e0
 ```
 
 Physical shard normalization counts no duplicate global role signature in this residual and each group index appears once. Terminal HC0 (tail empty) fixed W1/W0 is 126/298 or 66/155 in the two actual masks, not treated as a synthetic extra cutoff chart.
+
+
+<a id="a1-b5-full-original-common-minima-or"></a>
+## A1/B5: all fifteen genuine B types and all actual common-minima entrances
+
+The original ordered two-root bucket has A={a}, a genuine rooted private side B of size five (root b), and the actual common filter C. Each private B name is incomparable with a. An independent four-label canonicalizer (all forward transitive four-point orders, then full 24-permutation isomorphism quotient) gives 15 allowed rootless B shapes, by genuine minimum count 5+7+3. The four-antichain is excluded as it would form a five-antichain together with a. All 15 can be realized at width exactly four: put a common top antichain of four above the disjoint private A and rooted B. The resulting posets also satisfy D9. Thus 15/15 is a shape count, not a cap or certificate count.
+
+**Original OR.** If B has a true unique second p, freeze a complete actual B∪C order and insert a into the gaps before the first C name (or all gaps if C is empty). There are at most six real slots; one gives a<b, and exactly two give a<p (the two sides of b, even if C precedes p). Hence 1/6≤R=P(a<b)≤1/2 and P(a<p)=2R; the fixed pair is chosen after averaging. For empty actual C, under the no-balance hypothesis select the fixed second B name v in the strict strong order. Its expected B rank is at least 2 and at most 3: b is forced before v and each of the three later names precedes v with probability <1/3. Inserting a uniformly among six gaps gives P(a<v)∈[1/3,1/2]. Otherwise C has exactly 1, 2, 3 or 4 true C-minima, not minima of an arbitrary truncated prefix; these four exact lanes cover the ten remaining true B shapes.
+
+**Exact original kernel.** Freeze a complete real word of C with its true minima removed. No point of that tail precedes an active point in the original partial order. The actual upper deadline of each active name is its first real successor in the frozen tail (or the end); the inert end after the greatest deadline may be discarded. Each legal merge preserves the actual active order and all original upper deadlines. Complete strict parent masks of actual C-minima are genuine A∪B ideals containing both roots. Replay all deadline vectors monotone along the actual active edges, bounded at each active name by nine minus its actual active incomparabilities. Both roots have deadline zero, as does at least one actual C-min (the first true tail point descends from one; if the tail is empty all deadlines are zero). The allowed replay domain may be a relaxation, with each actual frozen word included. Aggregate raw counts with their genuine multiplicities, not with a uniform weight on moment types.
+
+If no balanced pair exists, then the strict strong order places b before a (since P(a<b)≤1/2), and each other private B name satisfies P(a<u)≥2P(a<b)≥1/3, forcing a before u in that order. Strict strong orientations are transitive under the no-balance hypothesis and extend true order. Enumerate all candidate global words starting b,a, allowing only genuine relabelings preserving the full typed strict-parent array. In each frozen word, compute exact forward/backward counts on the active ideals and ordered tail gaps. For each fixed strong word use a nonzero vector of nonnegative integer weights on its oriented incomparable charges 3N(i<j)−2Z. The score is ≤0 on every exact owner row for that fixed word/certificate; summing the genuine fibers contradicts that all its full-law charges are strictly positive. Floating point proposes possible weights only: no proof step uses a floating-point score.
+
+| Actual C-minima | Genuine parent-mask groups | Raw deadline rows | Raw fixed strong orders | Role-normalized exact checks | Failures | Greatest exact score |
+|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 86 | 9,460 | 1,309 | 708 | 0 | 0 |
+| 2 | 419 | 273,045 | 18,303 | 9,758 | 0 | 0 |
+| 3 | 1,379 | 2,897,900 | 180,717 | 93,670 | 0 | 0 |
+| 4 | 2,386 | 10,795,502 | 887,198 | 464,549 | 0 | 0 |
+
+Independent replay reproduced all lanes, including 2,274,919,760 exact cap×strong-order scores in the terminal lane with maximum 0. Shard-local true relabeling accounts for 422,649 removals from the last row's raw orders. This is **structured finite**, with no historical keys or frozen certificate catalogue; the table axes are not counts of full posets.
+
+<a id="a1-b5-actual-common-minima-exact-replay"></a>
+### Reproducible compiler and manifest
+
+Save the following as `w4_A1B5_Cmin.cpp`. Compile with `g++ -O3 -std=c++17 -DHC=h w4_A1B5_Cmin.cpp -o replay` for h=1,2,3,4. Run `./replay 0 99999` for h=1,2,3. Use half-open ranges [0,796), [796,1592), [1592,2386) for h=4. A different proposal can generate other valid weights; acceptance tests only exact integer dot products.
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+using ll=long long;
+#ifndef HC
+#define HC 3
+#endif
+constexpr int n=6+HC, M=(1<<n)-1, P=n*(n-1)/2;
+using Row=array<ll,P+1>;
+vector<pair<int,int>> pairs; int pi[n][n];
+vector<int> base, O0={1,0};
+vector<pair<vector<int>,vector<int>>> groups; map<string,vector<ll>> coeff;
+string key_of(const vector<int>&O){int map[n];map[0]=0;map[1]=1;int k=2;for(int i:O)if(i>=2&&i<=5)map[i]=k++;k=6;for(int i:O)if(i>=6)map[i]=k++;string s;for(int x:O){if(!s.empty())s+=",";s+=to_string(map[x]);}return s;}
+void select_groups(vector<int> ms,const vector<int>& masks,int k){
+ if(ms.size()==HC){vector<int>D=base;D.insert(D.end(),ms.begin(),ms.end());for(int i=0;i<n;i++){int misses=0;for(int j=0;j<n;j++)if(i!=j&&!(D[i]>>j&1)&&!(D[j]>>i&1))misses++;if(misses>9)return;}for(int m=0;m<=M;m++)if(__builtin_popcount((unsigned)m)==5){bool aa=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&m)){aa=false;break;}if(aa)return;}groups.push_back({base,ms});return;}
+ for(int i=k;i<(int)masks.size();i++){auto next=ms;next.push_back(masks[i]);select_groups(next,masks,i);}
+}
+struct Edge {int dest,k;vector<int> p;};
+struct Test {vector<int> order;string key;array<ll,P> a{};ll c=0,mx=LLONG_MIN;array<int,n> arg{};Row witness{};};
+set<string> seen_orders;
+struct Work {
+ vector<Row> rows; struct RH {size_t operator()(const Row&r)const{size_t h=0;for(ll x:r)h=(h*1000003)^hash<ll>{}(x);return h;}}; unordered_set<Row,RH> seen_rows;
+ vector<int>D,ideals;int ix[M+1],caps[n]{},bounds[n],lim[n],qz;
+ vector<vector<Edge>> edges;vector<Test> tests;
+ ll raw_rows=0, groupMax=LLONG_MIN;
+ vector<ll> F,G; 
+ void ins(vector<int> o,int mask){
+  if((int)o.size()==n){Test t;t.order=o;t.key=key_of(o);auto co=coeff.count(t.key)?coeff.at(t.key):vector<ll>(P,1000000/P);int h=0;for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=o[p],b=o[q],idx=pi[min(a,b)][max(a,b)];ll w=co[h++];t.a[idx]+=(a<b?3:-3)*w;t.c+=(a<b?-2:1)*w;}tests.push_back(move(t));return;}
+  for(int i=2;i<n;i++){if((mask>>i&1)||(D[i]&~mask))continue;if(i>6&&D[i]==D[i-1]&&(mask>>(i-1)&1)==0)continue;auto next=o;next.push_back(i);ins(next,mask|1<<i);}
+ }
+ void count(){
+  int L=*max_element(caps,caps+n), S=ideals.size(), SZ=(L+1)*S;F.assign(SZ,0);G.assign(SZ,0);F[0]=1;Row r{};
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;if(j<L)F[p+S]+=v;for(const auto&e:edges[m])if(j<=caps[e.k])F[j*S+e.dest]+=v;}
+  G[L*S+S-1]=1;for(int j=L;j>=0;j--)for(int m=S-1;m>=0;m--){int p=j*S+m;if(j==L&&m==S-1)continue;ll v=j<L?G[p+S]:0;for(const auto&e:edges[m])if(j<=caps[e.k])v+=G[j*S+e.dest];G[p]=v;}
+  r[P]=F[L*S+S-1];if(!r[P])throw runtime_error("no real slots"); 
+  for(int j=0;j<=L;j++)for(int m=0;m<S;m++){int p=j*S+m;ll v=F[p];if(!v)continue;for(const auto&e:edges[m])if(j<=caps[e.k]){ll w=v*G[j*S+e.dest];if(w)for(int l:e.p)r[l]+=w;}}
+  raw_rows++;
+  if(r[P]>1000000000000LL)throw runtime_error("count bound");
+  if(seen_rows.insert(r).second)rows.push_back(r);
+ }
+ void rec(int i){if(i==n){count();return;}int lo=(i>=6&&i<qz)?1:0;for(int j=0;j<i;j++)if(D[i]>>j&1)lo=max(lo,caps[j]);for(int x=lo;x<=lim[i];x++){caps[i]=x;rec(i+1);}}
+ void run(vector<int>ms,int group){
+  D=base;D.insert(D.end(),ms.begin(),ms.end());
+  for(int i=0;i<n;i++){int z=0;for(int k=0;k<n;k++)if(i!=k&&!(D[i]>>k&1)&&!(D[k]>>i&1))z++;bounds[i]=9-z;}bounds[0]=bounds[1]=0;
+  fill(ix,ix+M+1,-1);for(int m=0;m<=M;m++){bool ok=true;for(int i=0;i<n;i++)if((m>>i&1)&&(D[i]&~m)){ok=false;break;}if(ok){ix[m]=ideals.size();ideals.push_back(m);}}
+  edges.resize(ideals.size());for(int m:ideals)for(int i=0;i<n;i++)if(!(m>>i&1)&&!(D[i]&~m)){Edge e{ix[m|1<<i],i,{}};for(int j=0;j<i;j++)if(m>>j&1)e.p.push_back(pi[j][i]);edges[ix[m]].push_back(move(e));}
+  ins(O0,3);
+  for(qz=6;qz<n;qz++){for(int i=0;i<n;i++)lim[i]=(i==qz||(D[qz]>>i&1))?0:bounds[i];rec(2);}
+  ll bad=0, skip=0, solved=0;
+  for(auto&t:tests){
+   // quotient only actual relabelings preserving roles and true order; include full predecessor masks in strong-order coordinates
+   int inv[n];for(int i=0;i<n;i++)inv[t.order[i]]=i;
+   string sig=t.key;for(int i=0;i<n;i++){int d=0;for(int k=0;k<n;k++)if(D[t.order[i]]>>k&1)d|=1<<inv[k];sig+=":"+to_string(d);}
+   if(!seen_orders.insert(sig).second){skip++;continue;}
+   struct Axis{int pos,idx,sgn;};vector<Axis> axes;int h=0;for(int p=0;p<n;p++)for(int q=p+1;q<n;q++){int a=t.order[p],b=t.order[q];if(!(D[a]>>b&1)&&!(D[b]>>a&1))axes.push_back({h,pi[min(a,b)][max(a,b)],a<b?1:-1});h++;}
+   int A=axes.size(),R=rows.size();vector<ll> X((size_t)A*R);vector<double>Y((size_t)A*R);
+   for(int j=0;j<R;j++){const auto&r=rows[j];for(int k=0;k<A;k++){auto ax=axes[k];ll x=ax.sgn==1?3*r[ax.idx]-2*r[P]:r[P]-3*r[ax.idx];X[(size_t)j*A+k]=x;Y[(size_t)j*A+k]=(double)x/r[P];}}
+   vector<ll> cert;ll mx=0;
+   auto check=[&](const vector<ll>&c){ll z=LLONG_MIN;for(int j=0;j<R;j++){ll x=0;for(int k=0;k<A;k++)x+=c[k]*X[(size_t)j*A+k];z=max(z,x);if(z>0)return z;}return z;};
+   for(int k=0;k<A&&cert.empty();k++){vector<ll>c(A);c[k]=1;if((mx=check(c))<=0)cert=c;}
+   for(int k=0;k<A&&cert.empty();k++)for(int l=k+1;l<A&&cert.empty();l++)for(int p=1;p<=3&&cert.empty();p++)for(int q=1;q<=3&&cert.empty();q++){vector<ll>c(A);c[k]=p;c[l]=q;if((mx=check(c))<=0)cert=c;}
+   vector<double>a(A,1./A);vector<int> ids;vector<char> have(R);for(int j=0;j<min(24,R);j++){int l=j*R/min(24,R);ids.push_back(l);have[l]=1;}
+   double best=1e100;for(int it=0;it<1600&&cert.empty();it++){
+    double maxsub=-1e100;int iw=0;for(int j:ids){double x=0;for(int k=0;k<A;k++)x+=a[k]*Y[(size_t)j*A+k];if(x>maxsub){maxsub=x;iw=j;}}
+    if(it%35==0||maxsub<-.000001){double maxall=-1e100;int allw=0;for(int j=0;j<R;j++){double x=0;for(int k=0;k<A;k++)x+=a[k]*Y[(size_t)j*A+k];if(x>maxall){maxall=x;allw=j;}}best=min(best,maxall);
+     if(maxall<-.000001||it%175==0){for(ll K:{10000LL,1000000LL}){vector<ll>c(A);for(int k=0;k<A;k++)c[k]=llround(a[k]*K);if(accumulate(c.begin(),c.end(),0LL)>0&&(mx=check(c))<=0){cert=c;break;}}}
+     if(!have[allw]){have[allw]=1;ids.push_back(allw);iw=allw;}
+    }
+    if(!cert.empty())break;double z=0;for(int k=0;k<A;k++){a[k]*=exp(-.8*Y[(size_t)iw*A+k]/sqrt(it+5.));z+=a[k];}for(int k=0;k<A;k++)a[k]/=z;
+   }
+   if(cert.empty()){bad++;cout<<"FAIL "<<group<<" base";for(int m:base)cout<<" "<<m;cout<<" masks";for(int m:ms)cout<<" "<<m;cout<<" order";for(int x:t.order)cout<<" "<<x;cout<<" best "<<best<<"\n"<<flush;}
+   else {solved++;mx=check(cert);groupMax=max(groupMax,mx);vector<ll>C(P);for(int k=0;k<A;k++)C[axes[k].pos]=cert[k];cout<<"CERT "<<group<<" order";for(int v:t.order)cout<<" "<<v;cout<<" max "<<mx<<" weights";for(ll c:C)cout<<" "<<c;cout<<"\n";}
+  }
+  cout<<"GROUP "<<group<<" raw "<<raw_rows<<" unique "<<rows.size()<<" raworders "<<tests.size()<<" skipped "<<skip<<" solved "<<solved<<" bad "<<bad<<" max "<<groupMax<<"\n"<<flush;
+ }
+};
+int main(int argc,char**argv){for(int i=0;i<n;i++)for(int j=i+1;j<n;j++){pi[i][j]=pairs.size();pairs.emplace_back(i,j);}set<int> shapes;int all=0,skip=0;vector<pair<int,int>> bpair;for(int i=0;i<4;i++)for(int j=i+1;j<4;j++)bpair.emplace_back(i,j);for(int edge=0;edge<64;edge++){vector<int>D(4);for(int i=0;i<6;i++)if(edge>>i&1)D[bpair[i].second]|=1<<bpair[i].first;bool ok=true;for(int i=0;i<4;i++)for(int j=0;j<i;j++)if((D[i]>>j&1)&&(D[j]&~D[i]))ok=false;if(!ok||edge==0)continue;vector<int>p={0,1,2,3};int canonical=INT_MAX;do{int sig=0;for(int i=0;i<4;i++)for(int j=0;j<4;j++)if(D[p[i]]>>p[j]&1)sig|=1<<(4*i+j);canonical=min(canonical,sig);}while(next_permutation(p.begin(),p.end()));if(!shapes.insert(canonical).second)continue;all++;if(count(D.begin(),D.end(),0)==1){skip++;continue;}
+base={0,0};for(int x:D)base.push_back(2|(x<<2));vector<int> masks;for(int d=0;d<64;d++){if((d&3)!=3)continue;bool ok=true;for(int i=0;i<6;i++)if((d>>i&1)&&(base[i]&~d)){ok=false;break;}if(ok)masks.push_back(d);}select_groups({},masks,0);}
+cout<<"B_SHAPES "<<all<<" UNIQUE_SECOND "<<skip<<" REMAIN "<<all-skip<<"\n";
+cout<<"TOTAL "<<groups.size()<<"\n"<<flush;int st=argc>1?atoi(argv[1]):0,en=argc>2?atoi(argv[2]):groups.size();for(int i=st;i<min(en,(int)groups.size());i++){Work w;base=groups[i].first;w.run(groups[i].second,i);} }
+```
+
+Original source SHA-256: `2fb7cbf08c365e6316b51f2b4198e523dc53ee197fb705a5c463968c2456339e`. Source output digests (HC1, HC2, HC3, HC4/0, HC4/1, HC4/2) for the recorded runs:
+
+```text
+da3a72c76342083e6ef533cbab20018b1034dd5b986e74b85a17d9c6f7d5c5fb
+57b5ee45274f128fc287380914e731b551dbdce7e8e3c101435cee215deabb54
+0d55bc83ba1d29e302f33387764bf460d9cfa217597686718afaf0b7f3e814e8
+ae8ea4fd55291f2a161fd42538898a5e43ac566ed3cd5e6a150ee8b87d5a59d5
+f911741745d0aff070d4b4507a59d719cbbc747eda57bf61e91993df3ef5494b
+133c8a0fd69ed05d469b3c8f725687470f6eb0d51028a1a2fb0de1ee84b88f2d
+```
+
+<a id="a1-b5-independent-exact-replay"></a>
+### Independent verification of the emitted certificates
+
+Save the following as a Node.js script beside the emitted output files (`w4_A1B5_Cmin1.txt` through `w4_A1B5_Cmin3.txt`, and `w4_A1B5_Cmin4_part0.txt` through `w4_A1B5_Cmin4_part2.txt`). It generates the actual active orders, deadlines and role quotient independently, tests the supplied integer weights against a separate suffix recurrence, and compares every individual verified maximum. Number arithmetic on the exact finite integer counts is used in this second implementation; the portable form below additionally rejects unsafe intermediate score products or sums (the C++ checker independently uses signed 64-bit arithmetic).
+
+```js
+const verify=(Bsz,HC,first=0,last=100000,seg=-1)=>{const fs=require("fs"),nb=Bsz-1,n=Bsz+1+HC,N=n,bb=Bsz+1,M=(1<<n)-1,pc=x=>x.toString(2).replaceAll("0","").length,H=Array.from({length:M+1},(_,i)=>i).filter(x=>pc(x)===5),S=[],O=Bsz===5?[1,0]:[1],C=new Map,seen=new Set,expected=[];let testCount=0,rawOrders=0;
+for(let line of fs.readFileSync("w4_A1B"+Bsz+"_Cmin"+HC+(seg<0?"":"_part"+seg)+".txt","utf8").split("\n")){let a=line.split(" "); if(a[0]==="CERT"){let ix=+a[1],O=a.slice(3,3+n).map(Number),m=+a[4+n],z=a.slice(6+n).map(Number);if(ix>=first&&ix<last)C.set(ix+":"+O.join(),[z,m]);}if(a[0]==="FAIL")expected.push(a);}
+let perm=[];function add(P){if(P.length===nb){perm.push(P);return}for(let i=0;i<nb;i++)if(!P.includes(i))add([...P,i]);}add([]);
+let seenShape=new Set,edges=[];for(let i=0;i<nb;i++)for(let j=i+1;j<nb;j++)edges.push([i,j]);
+for(let F=0;F<1<<edges.length;F++){let X=Array(nb).fill(0);edges.forEach(([i,j],k)=>{if(F>>k&1)X[j]|=1<<i;});if(!X.every((x,i)=>X.every((y,j)=>!(x>>j&1)||(x&y)===y)))continue;
+let bad=false;for(let z=0;z<1<<nb;z++)if(pc(z)===4&&X.every((x,i)=>!(z>>i&1)||!(z&x)))bad=true;if(bad)continue;
+let sign=Math.min(...perm.map(P=>P.reduce((u,i,k)=>u|P.reduce((t,j,l)=>t|((X[i]>>j&1)<<(nb*k+l)),0),0)));if(seenShape.has(sign))continue;seenShape.add(sign);if(Bsz===5&&X.filter(x=>!x).length===1)continue;
+let D=[0,0,...X.map(x=>2|(x<<2))],masks=Array.from({length:1<<bb},(_,i)=>i).filter(m=>(m&3)===3&&D.every((d,i)=>!(m>>i&1)||(m&d)===d));function get(Q){if(Q.length<HC){for(let b of masks)if(b>=(Q.at(-1)??0))get([...Q,b]);return}let A=[...D,...Q];if(A.some((d,i)=>n-1-pc(d)-A.filter(x=>x>>i&1).length>9)||H.some(h=>A.every((d,i)=>!(h>>i&1)||!(h&d))))return;S.push(A)}get([]);}
+let total={groups:0,charts:0,comparisons:0,worst:{value:-Infinity},failed:[],missing:[],skipped:0};
+for(let ix=first;ix<Math.min(last,S.length);ix++){let D=S[ix],U=D.map((_,i)=>D.reduce((v,d,j)=>v|((d>>i&1)<<j),0)),cap=D.map((d,i)=>9-(N-1-pc(d|U[i]))),orders=[],I=[],J=new Int16Array(M+1).fill(-1),pairs=[],pairI=Array(N*N).fill(-1);
+for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)if(!(D[j]>>i&1)){pairI[i*N+j]=pairs.length;pairs.push([i,j]);}
+function walk(m,o){if(m===M){rawOrders++;let bc=2,nc=bb,c=o.map(x=>x<2?x:x<bb?bc++:nc++).join(),rev=Object.fromEntries(o.map((v,i)=>[v,i])),sig=c+":"+o.map(i=>D.reduce((r,d,k)=>r|((D[i]>>k&1)<<rev[k]),0)).join();
+if(seen.has(sig)){total.skipped++;return;}seen.add(sig);let exact=C.get(ix+":"+o.join());if(!exact){total.missing.push([ix,D,o]);return;}let [w,m0]=exact;testCount++;let v=new Int32Array(pairs.length),zz=0,j=0;if(w.some(x=>!Number.isSafeInteger(x)||x<0)||!w.some(x=>x)||w.length!==N*(N-1)/2)throw Error('weights');for(let a=0;a<N;a++)for(let b=a+1;b<N;b++){let x=o[a],y=o[b],g=pairI[Math.min(x,y)*N+Math.max(x,y)],v0=w[j++];if(g<0)zz+=v0;else if(x<y){v[g]+=3*v0;zz-=2*v0;}else{v[g]-=3*v0;zz+=v0;}}orders.push([zz,[...v.entries()].filter(x=>x[1]),c,o,m0,-Infinity]);return}
+for(let i=0;i<N;i++)if(!(m>>i&1)&&(m&D[i])===D[i]&&(!(Bsz===6&&i>=2&&i<bb&&pc(D[i])>=2)||m&1)&&(i<=bb||D[i]!==D[i-1]||m>>(i-1)&1))walk(m|1<<i,[...o,i]);}walk(Bsz===5?3:2,O);
+for(let s=0;s<=M;s++)if(D.every((d,i)=>!(s>>i&1)||(s&d)===d)){J[s]=I.length;I.push(s);}
+const needed=new Set(orders.flatMap(x=>x[1].map(y=>y[0]))); const E=I.map(s=>{let a=[];for(let j=0;j<N;j++)if(!(s>>j&1)&&(s&D[j])===D[j])a.push([j,J[s|1<<j],pairs.flatMap(([x,y],g)=>needed.has(g)&&j===y&&(s>>x&1)?[g]:[])]);return a;});
+const l=10,L=new Float64Array(I.length*l),A=new Float64Array(I.length*l),R=new Float64Array(pairs.length),C0=[0,0];
+function check(){if(C0.slice(bb).every(Boolean))return;let h=Math.max(...C0),t=I.length-1;L.fill(0);A.fill(0);R.fill(0);for(let j=0;j<=h;j++)L[t*l+j]=1;
+for(let s=t-1;s>=0;s--)for(let j=h;j>=0;j--){let a=j<h?L[s*l+j+1]:0;for(let [label,k] of E[s])if(j<=C0[label])a+=L[k*l+j];L[s*l+j]=a}
+A[0]=1;for(let s=0;s<t;s++)for(let j=0;j<=h;j++){let a=A[s*l+j];if(!a)continue;if(j<h)A[s*l+j+1]+=a;for(let [label,k,g] of E[s])if(j<=C0[label]){A[k*l+j]+=a;let b=a*L[k*l+j];for(let x of g)R[x]+=b;}}
+for(let o0 of orders){let [z,v,c,o]=o0;let g=z*L[0];if(!Number.isSafeInteger(g))throw Error('unsafe constant');for(let [j,w] of v){const u=w*R[j];if(!Number.isSafeInteger(u))throw Error('unsafe product');g+=u;if(!Number.isSafeInteger(g))throw Error('unsafe sum');}if(g>total.worst.value)total.worst={value:g,ix,D,cap:[...C0],c,o};o0[5]=Math.max(o0[5],g);if(g>0&&total.failed.length<5)total.failed.push({g,D,cap:[...C0],c,o});}
+total.charts++;total.comparisons+=orders.length;
+}
+function caps(i){if(i===N){check();return}let lo=0;for(let j=0;j<i;j++)if(D[i]>>j&1)lo=Math.max(lo,C0[j]);for(let x=lo;x<=cap[i];x++){C0[i]=x;caps(i+1)}C0.length=i;}
+caps(2);total.groups++; for(let o of orders)if(o[4]!==o[5])throw Error(JSON.stringify({ix,order:o[3],old:o[4],nw:o[5]}));if(ix%300===0)console.error(ix,total.charts,total.failed.length);}
+return {...total,expected,rawOrders,testCount,certs:C.size, Bshapes:seenShape.size}};
+for(let h of [1,2,3])console.log(verify(5,h));
+for(let [a,b,seg] of [[0,796,0],[796,1592,1],[1592,2386,2]])console.log(verify(5,4,a,b,seg));
+```
