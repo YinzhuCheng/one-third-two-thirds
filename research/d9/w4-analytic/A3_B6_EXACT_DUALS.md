@@ -1462,3 +1462,300 @@ return maxima;
 ```
 
 </details>
+
+<a id="a3-b6-three-head-actual-completion"></a>
+## A3真链/B6真三头完整原入口的技术附录
+
+主入口的可读原OR见[README真三头](../README.md#w4-a3-b6-three-head-complete)。这里只记录余真实E2且Y反链、有真E→Y边时的有限原证。E为原x-only（真漏y,z），Y为实际y-not-z后继；该余域|E|=|Y|=2，原z的九枚实际不可比被真实A3、x,y、E,Y占齐，故其他真实晚／私名均等z。真正K是漏A末的共名，\(|K|=0,1,2,3\)，**不填虚名**。
+
+### 真E链的狭窄剩余核（108个原强序）
+
+其余情形由上面的真实一极小比较或二逆置换处理。下列两个真实形：E₁<E₂，真实Yt,Yu彼此不比、二者都真等x,y，只有Yt等E₁；再按Yt是否真等E₂二分。顺序b,a,c,t_A,x,y,z,E₁,E₂,Yt,Yu的后四名写真实完整非A祖掩码[17,145,177,49]或[17,145,433,49]。它们的真实A深度0..3，0为属于真实私B，至多两真0；真E₁≤E₂的深，真Yt≥E₁的深，实际等E₂时深亦≥E₂。若Yt真不比E₂，E₂,Yt,Yu至少一真深3，否则与真实t_A,z构成五反链。固定首个实际其余真外名（它等z，缺取末哨）、真实余词；完整原早位的候选恰为上述11名的真实理想，至少含b,z。遍历全部这类可能的真实祖深与前缀理想，不把上下文宽度筛网伪作完整P；每个该理想的前缀线扩等权。早位不足时两被比较名若都在后缀，原N用安全上包Z；一枚在后缀则实际顺序确定。真首共同名逆根、原a对B非根的\(5/11\)下界以及a在共名之前，使无平衡假设的真实全强序以b,a开始。
+
+每原候选的29列为b<a；字面角色(x,y,z,E₁,E₂,Yt,Yu)按固定角色位置的21个字典序对，其方向由该行真实全强序w确定；最后a与这七个真实名按上述**字面角色序**的比较（a在前）。所有量为\(3N-2Z\)。固定每份真A深，严格祖位闭合，真前缀Z反向删极大递推；比较分子拒绝把所比前名在后名还在实际理想时删掉。每个候选在全部早位和真祖深的精确点积最大如下，非负非零向量与假设的全原强方向严格正矛盾。两真掩码原早位行2749/2662（分别75/73份真实祖深），70/38个全强序，最大−997/−998；独立原计数逐一复验。注意下列w是7个字面角色的零基排列，整数36进制，如前。
+
+**真掩码[17,145,177,49]；真早位2749。**
+
+```text
+0123456 | 366zd hp3si 2espe phlo 0 0 0 hddoc 24jcn 0 0 0 7aclx 1fjxn 2k8ne 0 0 0 1eub8 a5sx 9d3p he9j 17ecp 81va 2a1g 8thn 0 0 ldyi | -999
+0123465 | 0 iogtc 2bz7p 0 1jnn9 0 0 iogtc 1hwgt 7dwu 0 0 90bjq tur1 slg0 28lu5 0 0 22ejl 1h0k 0 lpqq 0 0 0 0 0 10iqs 0 | -1999
+0123546 | 2nryi ie4h9 94us 0 u2ew 0 0 i5t0y 3aocf mewu 0 0 7hhek 0 206q9 tep2 0 0 26glg 34iq 0 0 u39d 14q4 1mrnv 0 0 0 8owr | -3003
+0123564 | 0 cgujo er7r1 0 0 0 0 cgujo 0 0 0 0 dp816 dca 29kg4 e639 0 0 3889b 0 0 2qi8 0 0 0 0 64z3 0 0 | -1999
+0123645 | 146y jtr03 fgm 183gt 0 0 0 jtzl1 0 1ju7d 0 0 9x3cz 1ppp 2motl 0 0 0 4bdr5 3o8k 0 17ao 7qb 4ah 1dj 0 0 0 0 | -999
+0123654 | 3rs0 fdjbh d8p5e 3ik7 0 0 0 d6nb7 vgha 0 0 0 aasd5 x6jz cfcm 2ffma 0 0 1lkon 3d6p 5fmb pt4k 0 0 1ib7 0 ytc 0 1b6k | -8240
+0126345 | 11inm j3wyc b6gbb 0 0 0 0 e989j 330ax 0 0 0 6jyww s66f 0 24vin 0 0 apyw ep0n gw23 0 0 0 0 0 0 0 7wck | -1997
+0126354 | 0 icmky btqjw ri63 0 0 0 dxl59 0 0 0 0 8gmev 0 0 41kz5 0 0 0 8bxo vffa 11xao 0 0 0 0 0 0 0 | -2002
+0132456 | 0 e1gei 0 18lwy 0 0 0 39q1u 7fv1l 0 0 0 gkqdd arqcp tfks 1708k 0 0 1tcc5 2dg7f 0 0 0 0 0 0 0 0 0 | -1000
+0132465 | 0 0 r3jg1 0 0 0 0 0 0 0 0 0 qmgce 0 0 0 0 0 0 0 2s56o 3pug9 0 0 0 0 0 0 0 | -252327
+0132546 | 0 d8ay4 0 254mg 0 0 0 0 6m5h2 0 0 0 jugf7 0 d8ay4 0 0 0 124fv 3b2qj 0 3swh 0 0 0 0 0 0 0 | -1001
+0132564 | 0 d8ay4 0 2s035 0 0 0 0 6m5h2 0 0 0 jugf7 0 d8ay4 0 0 0 0 2x8hc du97 j1vm 0 0 0 0 0 0 0 | -1002
+0132645 | 0 9x87l 0 3pxt2 0 0 0 4ym3t cej9i 0 0 0 evube 0 0 9x87l 0 0 0 0 18niy 2hb1w 0 0 0 0 0 0 0 | -1002
+0132654 | 0 jb7b6 0 1b9lk 0 0 0 7aofo 46lbu 0 0 0 cjrzj 0 91su4 28jvc 0 0 0 2ie1s hqo3 lceo 0 0 0 0 0 0 0 | -1003
+0134256 | t6185 0 0 b05c 0 0 0 30918 0 0 0 0 0 gu7dz 3gade 0 0 0 11vym 0 0 0 0 1i4im 0 0 47jui 0 0 | -1001
+0134265 | t6185 0 0 3226t 0 0 0 30918 0 0 0 0 0 gu7dz 0 0 0 0 11vym 0 0 p8bx 0 1i4im 0 0 47jui 0 0 | -1001
+0134526 | 52c2r 0 7e2b7 ekh6h 0 0 0 0 aw0vz 0 0 0 2arm8 1wown ahvai tq1a 0 0 pts3 3xgyh 0 0 0 0 1g3g8 0 0 0 0 | -1997
+0134562 | 0 0 0 tkahv 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 cnwu 0 3gwak 6b1dd 0 0 0 0 0 0 0 | -1000
+0134625 | 374ap avk4m 0 7zxme 0 0 0 8dpe8 8ppfb 0 0 0 0 bgr0y 2jvwk 0 0 0 34fdf 0 9wun 0 0 0 0 0 2ych0 0 0 | -998
+0134652 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0135246 | fi496 0 0 0 0 0 0 0 d10i1 0 0 0 d10i1 0 6tfx6 0 0 0 0 tecj 1cqt6 0 0 0 0 0 0 561f2 3tkqn | -1001
+0135264 | fhmnj d2haz 0 0 0 0 0 8pnjb 0 0 0 0 0 0 b4svv 1qxcu 0 0 0 1zq8a 0 0 0 0 0 0 12srg 55vju 15g7q | -998
+0135426 | 5za4h ecf7 0 amsbq 0 0 0 bh4z 3ih5m eejy8 0 0 1tsv6 hp6f1 0 0 0 0 0 26fhv 0 0 0 0 0 0 0 2l0li 0 | -999
+0135462 | 0 0 0 tkahv 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 cnwu 0 3gwak 6b1dd 0 0 0 0 0 0 0 | -1000
+0135624 | 51i2n psp9z a6848 0 0 0 0 alv6c 23f42 4pke 0 0 175a2 0 0 2ybwp 0 0 0 0 v80d d4vj 0 0 0 0 1rz9 0 9b49 | -2004
+0135642 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0136245 | 44frb jcvxq 0 0 0 0 0 fehtv ep86n 0 0 0 48fak 0 0 7jas 0 0 0 r2ue 0 0 0 0 0 r9ck 0 0 0 | -1000
+0136254 | 2724 gx1lt 0 18vtw 0 0 0 57ec9 4jz1q 0 0 0 dnx55 0 bpn9k z4xt 0 0 244p8 330kb 0 0 0 0 0 0 0 0 0 | -1000
+0136425 | 5hddn kzbd7 bo0fh 0 0 0 0 2w4jw 4xgqp dp8q 0 0 8ye0c 0 0 25xn9 0 0 0 0 xh9c 0 0 0 0 0 15jvb 0 0 | -2001
+0136452 | 3iami 26zu2 26zu2 ngttc 0 0 0 qby1 d5z0 0 0 0 0 0 gx4n4 0 0 0 0 8vix6 6kzi 0 13hx1 0 0 0 0 0 0 | -1001
+0136524 | 1uti2 tx8bs 5w9kf 0 0 0 0 ds1sw zdlf 0 0 0 0 3zbv5 0 349u3 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1999
+0136542 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0162345 | 11snd nh3le 0 2hmlr 0 0 0 j099z rf5j 0 0 0 6ztxf 1yqj9 231sn u757 0 0 0 sjx 0 0 0 0 0 0 0 0 uj9e | -997
+0162354 | mbbh j78t4 ey78z 8fzm 0 0 0 cdcsp 0 0 0 0 a0rrz 1d6eh ru5g 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -2001
+0163245 | 2vkwk gnpkx 2av4g 5cfxe 0 0 0 4b1yk 24339 17o9q 0 0 d8jc7 6d2i9 3n4v 0 0 0 2okjk 16ojw 0 0 15fk8 0 0 0 0 0 0 | -1000
+0163254 | 1srks gja3b 0 39obd 0 0 0 2qn3c 5l65g 0 0 0 h0wwe 0 8wrcs 2wfg 0 0 34tc 2gimi 0 0 0 nya6 0 0 dmuw 0 0 | -1000
+0163425 | jufnf d8ay4 0 0 0 0 0 0 6m5h2 0 0 0 d8ay4 0 0 6m5h2 0 0 0 0 0 0 0 0 0 0 0 0 0 | -999
+0163452 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0163524 | bwnhc mvq4t 0 0 0 0 0 9t0wx 1mu5h 0 0 0 4wigg 39oaz 0 54x1t 0 0 0 0 0 0 0 0 0 0 0 0 0 | -999
+0163542 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0312456 | llns gm2fl e8c4 0 0 0 0 jhi34 6bvir 3i60t 0 0 0 6m8np 31fue ac1o 0 0 0 1crot 0 nws4 99a7 0 0 0 0 0 f7yc | -120468
+0312465 | 0 0 0 0 0 0 0 ne438 3o81c 1q1ob 0 0 8jvj1 6fcpa 1w9ld arexn 0 0 0 uclv 0 299ab 0 0 0 0 g1f 0 0 | -12012
+0312546 | 4xi4j hl6k 0 2h866 0 0 0 0 0 n6x 0 0 pwx51 0 gsxwf x7wd 0 0 tg7v 46ylg 0 0 2yw2h 0 0 0 0 0 0 | -15000
+0312564 | 3mhje 0 0 0 0 0 0 0 0 0 0 0 r47to 29idl hwtp1 2hgcx 0 0 0 3egzq h6gm 0 1vny7 82bt 0 5gyv 0 0 0 | -15006
+0312645 | 7v9bi 0 0 0 0 0 0 320q8 2kktv 0 0 0 k3acy cdsta 26ph0 24uf5 0 0 0 1exrg hgq0 239xr 3ezhb 0 0 0 ebur 1fusm 0 | -14979
+0312654 | 0 0 0 7fi1p 0 0 0 eecwx asrop 2kdnh 0 0 8659f 3rnl 8laii 2tb5d 0 0 0 2hs5x 0 sch5 0 0 0 0 0 18n8z 51q5 | -3000
+0314256 | gr1q3 0 51sx9 0 0 0 0 jzpgr 2zupm 0 0 0 10wed b47c 3cw87 0 0 0 0 0 0 z4kr 72k3o 2020a 0 a5i 0 0 0 | -168042
+0314265 | 7masm 26d6g 0 0 0 0 0 iinfi 9f1ss 9uj8d 0 0 1cste 0 2po3u 0 0 0 0 15nm 1gs49 en9p 41vua 0 0 0 0 1dox1 jtc2 | -140286
+0314526 | zpzzk 0 0 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 3yw31 0 0 0 0 0 0 0 0 0 | -1001
+0314562 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0314625 | efkzn p9b2z 0 0 0 0 0 cmnjh 0 0 0 0 0 0 0 77svp 0 0 0 0 0 0 0 0 0 0 0 0 0 | -998
+0314652 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0315246 | 1dovq r18st 0 0 0 0 0 kg1nl 3z2xy 20j7m 0 0 0 4oije 0 0 0 0 0 0 0 0 8gq 0 0 0 0 0 0 | -15003
+0315264 | 37rdx axul2 0 0 0 0 0 jugf7 b5xi3 aq6lr 0 0 0 0 0 0 0 0 0 0 e8to k2sl 0 0 0 0 0 2oudj 0 | -1001
+0315426 | yq9yt 0 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 4ym3t 0 0 0 0 0 0 0 0 0 | -1000
+0315462 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0315624 | 0 0 0 4q3gw 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 u5a7q 0 0 4tidz 0 0 0 0 0 0 0 | -1001
+0315642 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0316245 | gf45z 0 62nbg 0 0 0 0 4o6ek 54cqs 0 0 0 5d7i5 3myy0 15m3n xyhr 0 0 47ne6 droz j4ms akzd 7x4pr 0 2sgpa kp8 0 0 0 | -997
+0316254 | nxn2 5kfg8 0 2p7se 0 0 0 2rdhq 0 0 0 0 paei5 0 evlkk 0 0 0 21x8g 46n44 0 5hgk 0 0 0 clhu 0 xgbn af3 | -15009
+0316425 | efkzn p9b2z 0 0 0 0 0 cmnjh 0 0 0 0 0 0 0 77svp 0 0 0 0 0 0 0 0 0 0 0 0 0 | -998
+0316452 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0316524 | 0 a0mid 113ex 0 0 0 0 1scjr d2wh 2zffh 0 0 qgiag 7be3y 0 0 0 0 13l9x 0 0 2z3xl 0 0 0 0 3qnpa 0 74hb | -6745854
+0316542 | iupmn ku6fy 0 0 0 0 0 af37z 0 0 0 0 0 0 3h12o 5yc4k 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0341256 | qzn03 0 0 0 0 0 0 jugf7 0 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 1l5mt 0 0 0 0 0 | -1001
+0341265 | qzn03 0 0 0 0 0 0 jugf7 0 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 1l5mt 0 0 0 0 0 | -1001
+0341526 | zpzzk 0 0 0 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 3yw31 0 0 0 0 0 0 0 0 0 | -1001
+0341562 | ufh7i 0 0 0 0 0 0 dw4an 0 99ev3 0 0 0 0 4mpfk 1bmp0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0341625 | rm05v 0 0 0 0 0 0 i4bv3 0 c2vwq 0 0 0 0 0 1q4k4 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0341652 | ufh7i 0 0 0 0 0 0 dw4an 0 99ev3 0 0 0 0 4mpfk 1bmp0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+```
+
+**真掩码[17,145,433,49]；真早位2662。**
+
+```text
+0123456 | 0 jugf7 0 0 0 0 0 jugf7 1n9j5 0 0 0 89yog 0 5s8vd 27jcq 0 0 10p17 0 v2rz 1nek 0 0 0 0 0 0 0 | -1001
+0123465 | 0 jugf7 0 0 0 0 0 jugf7 7g3f0 4cau 0 0 2h4sl 86g5 0 7pzy7 0 0 jt2d 0 0 1avoa 0 0 0 0 0 0 0 | -1001
+0123645 | 0 jvsmy all14 ette 0 0 0 ejnwn 0 0 0 0 9e93j 29993 1ghhp n5n8 0 0 bau9 0 0 10rx 0 0 0 0 0 0 0 | -2002
+0126345 | d4pq kibwi 0 0 0 0 0 jugf7 0 0 0 0 99cqa 0 0 8af6a 0 0 0 0 0 uyai 0 0 0 bxqn 0 0 2rio | -1001
+0132456 | 2aa36 eaepc 0 4uwhq 0 0 0 0 757co 0 0 0 jugf7 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0132465 | 2aa36 eaepc 0 4uwhq 0 0 0 0 757co 0 0 0 jugf7 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0132645 | 2aa36 eaepc 0 4uwhq 0 0 0 0 757co 0 0 0 jugf7 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0134256 | ojim 0 1u3d 23wqq 0 0 0 0 9o5wk a5dgx 0 0 9n8uw a5dgx cftro 0 0 0 1ptbu 0 0 2ongw x1p 0 0 0 0 0 7otp | -999
+0134265 | 1qima ce2on 1itgt 4jn1 0 0 0 bzq75 8lwy8 0 0 0 0 73bhn 6ubzk 41mwg 0 0 0 0 1v610 rf4f 0 rgjl 0 0 1sev2 0 0 | -1997
+0134526 | 7dyzy cyfck 0 63kc8 0 0 0 cyfck 887w6 0 0 0 0 0 6w12n 4j7fi 0 0 hi27 0 0 0 0 0 0 0 0 0 0 | -1001
+0134562 | 0 8lp9k 0 ajyj9 0 0 0 8lp9k 4aums brxym 0 0 0 0 b8r5n 0 0 0 d8s0 0 pb9k 26mch 0 0 0 0 0 0 179ad | -1001
+0134625 | d09fy kmufb 0 61s7c 0 0 0 7hp17 0 0 0 0 0 0 0 ccrdz 0 0 0 0 0 0 0 0 0 0 0 0 0 | -999
+0134652 | adbn c9i6 0 li97j 0 0 0 cja1 o95v 6uyqs 0 0 613z 26vjh gz37t 0 0 0 8ma 0 1hp5 9r3su 0 2tz4 8vzp 25eh 0 0 0 | -8767
+0136245 | a0iv eod9v 80f3 cq8ey 0 0 0 5uev5 8sfye 15nvl 0 0 0 0 1wqgm ds14y 0 0 0 0 0 0 407k 1fcs 0 0 0 0 0 | -999
+0136425 | 0 jjyiy 8v9tx 0 0 0 0 2v1om 1h7n0 48wsa 0 0 0 cjrtm 0 0 0 0 0 0 0 73byp 0 0 0 0 2vu8q 0 0 | -1999
+0136452 | pl70 0 0 qa49a 0 0 0 0 0 15igw 0 0 0 15igw ioxya 0 0 0 5xhu 0 0 bdqnl 0 0 0 0 0 0 0 | -999
+0162345 | 99t35 ey6a1 2e3y2 0 0 0 0 cx1ul 0 3bmtu 0 0 3wos7 oz3h ebfv 32t9l 0 0 uupx 0 0 wpca 3rgpw 0 1ghcy 0 0 0 1m9s0 | -998
+0163245 | 2aa36 eaepc 0 4uwhq 0 0 0 0 757co 0 0 0 jugf7 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0163425 | d09fy kmufb 0 61s7c 0 0 0 7hp17 0 0 0 0 0 0 0 ccrdz 0 0 0 0 0 0 0 0 0 0 0 0 0 | -999
+0163452 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0312456 | 0 0 0 0 0 0 0 py1x3 ab56z 1jsgn 0 0 0 5bn00 8zapj 76j1o 0 0 0 0 6u1n 2248 0 0 0 0 0 0 0 | -12018
+0312465 | 0 51jr4 0 4vpvy 0 0 0 3d163 0 1oil1 0 0 oq4vo ghf94 1oil1 189uc 0 0 0 0 g6jh 0 0 0 0 0 0 0 0 | -3003
+0312645 | 0 ckexl 19wmj 0 0 0 0 ebop9 0 2y3qj 0 0 c3rbt 9qic2 0 5kdbr 0 0 0 0 0 10lib 0 0 0 0 0 0 0 | -12006
+0314256 | 0 13rx4 0 0 0 0 0 jugf7 ebycu 9x87l 0 0 0 0 9x87l 2j0hj 0 0 0 0 1sa0o 3ev9 0 0 0 0 0 0 0 | -1002
+0314265 | 0 0 2u3zm 0 0 0 0 edc6y as058 enbyk 0 0 0 4j2wd 5nxun 53xqk 0 0 h8dp 0 o5bx g80b 0 0 0 0 0 0 0 | -2994
+0314526 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0314562 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0314625 | gt94n khysz 0 0 0 0 0 cmnjh 2do50 0 0 0 0 0 0 77svp 0 0 0 0 0 0 0 0 0 0 0 0 0 | -998
+0314652 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0316245 | gt94n khysz 0 0 0 0 0 cmnjh 2do50 0 0 0 0 0 0 77svp 0 0 0 0 0 0 0 0 0 0 0 0 0 | -998
+0316425 | gt94n khysz 0 0 0 0 0 cmnjh 2do50 0 0 0 0 0 0 77svp 0 0 0 0 0 0 0 0 0 0 0 0 0 | -998
+0316452 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0341256 | j18zs 0 0 7ye0b 0 0 0 jugf7 0 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 1l5mt 0 0 0 0 0 | -1001
+0341265 | j18zs 0 0 7ye0b 0 0 0 jugf7 0 b43fp 0 0 0 0 0 0 0 0 0 0 0 0 0 1l5mt 0 0 0 0 0 | -1001
+0341526 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0341562 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+0341625 | e3xpi 0 0 di2gd 0 0 0 i4bv3 0 c2vwq 0 0 0 0 0 1q4k4 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1001
+0341652 | kpuzn 0 0 iz12z 0 0 0 0 0 0 0 0 0 0 jugf7 0 0 0 0 0 0 0 0 0 0 0 0 0 0 | -1000
+```
+
+
+### 真E反链、真Y反链：真实私槽K3与真短K的核
+
+若E₁,E₂在真E反链，至少一个是全实际A深3的共同名，否则与真实t_A,y,z是五反链；用其为E₂（可按实际可交换身份规范标号）。真实B只有两额外私槽，不能同时放E₁,E₂（两者与y,z及任一真A名成五反链），也不能在有真实E→Y时同时放Y₁,Y₂（B真实理想会要额外真实E私槽）。其余五种实际支为零私、仅E、仅Y、E+Y且Y真等私E、E+Y且Y真漏私E。原底由真实A/B、四实际特殊名及真实K构成；其它原共名一定等z和A末。保所有真实祖理想、实际底度及宽。前缀I至少保真实A3,b,z；普通真实私名等待z，在所保实际私祖中选真理想，普通真实K保实际A深1/2及真实B/C祖。直接固定真容量/原根/α或实名相对位置，或采用同一真实\(\Phi_I=3N_I(a<b)-Z_I\)对原\(\Psi_I=3N_I(j<k)-2Z_I\)的非负有理系数\(\lambda\)使逐\(I\)有\(\Psi_I\le\lambda\Phi_I\)；精确区间为对正Φ取下界，对负Φ取上界，零Φ须Ψ≤0。原α票另有全I下界；真实头方向以上界排全原已设强序。需要时用同一原已强的两方向或非负乘数的联合上界。把每个真实前缀乘其实际外序完成权后才选择同一固定原票，不逐前缀替换。每个精确主体的真假前缀都按显示的原实际祖生成。
+
+**K3独立重放。** 零私为26566底/12173容量直接/869801真实前缀；仅E为31814/617/1691213；仅Y为14439/7338/336262；E+Y且实际等私E为10259/136/443590（额外可比Y用解析门）；E+Y且实际漏私E按真实y-only或xy的实际私Y和另一Y真实深度分支，最多两个真正高深联合薄模，用固定\(\Psi_{xy}+\Psi_{yz}\le-10\)的原净。各可真复算分支下方给完整独立脚本，原真祖或实际角点不按历史键。
+
+<details>
+<summary>K3各实际私槽：独立完整生成与原前缀校验（展开）</summary>
+
+```js
+const EPawaits=(d)=>{let extras=3-(d<=2),n=11+extras,full=(1<<n)-1,M=[0,1,3,0,8,8,8,24,184,31],U=[],pc=x=>{let a=0;for(;x;x&=x-1)a++;return a;}, A=d=>(1<<d)-1;
+let z=new Float64Array(full+1),vs=Array.from({length:4},()=>z.slice()),seen=new Int32Array(full+1),memo=seen.slice(),seq=0,stats=Array(9).fill(0),fail=[];
+let pairs=[[1,5],[1,6],[0,3],[5,6]];
+function proper(m,j){for(let i=0;i<j;i++)if((m>>i&1)&&(M[i]&~m))return false;return true;}
+function run(){U=M.slice(0,n).map((_,i)=>M.slice(0,n).reduce((s,m,j)=>s|((m>>i&1)<<j),0));let E=U.map((u,j)=>full^(u|M[j]|1<<j));if(E.some(e=>pc(e)>9))return;
+function wide(I,k){if(!k)return true;for(let b=I;b;){let q=b&-b;b^=q;if(wide(b&E[31-Math.clz32(q)],k-1))return true;}return false;}if(wide(full,5))return;stats[0]++;function blocker(i,j){return pc(M[j]&~M[i])+pc(U[i]&~U[j])+9-pc(E[j]);}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((E[i]>>j&1)&&blocker(i,j)<=1&&blocker(j,i)<=1){stats[1]++;return;}
+seq++;let pass=Array(4).fill(true),bridges=Array.from({length:2},()=>[[0,1],null,true]);
+function dp(I){if(memo[I]===seq)return;memo[I]=seq;if(!I){z[I]=1;for(let a of vs)a[I]=1;return;}let Z=0,p=Array(4).fill(0);for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;dp(K);Z+=z[K];for(let x=0;x<4;x++)if(j!==pairs[x][0]||!(I>>pairs[x][1]&1))p[x]+=vs[x][K];}z[I]=Z;for(let x=0;x<4;x++)vs[x][I]=p[x];}
+function pool(I){if(seen[I]===seq)return;seen[I]=seq;dp(I);stats[2]++;let Z=z[I],N=pairs.map(([a,b],j)=>I>>a&1?vs[j][I]:I>>b&1?0:Z),Phi=3*N[2]-Z;for(let j=0;j<4;j++)pass[j]&&=3*N[j]<=2*Z&&(j===3||3*N[j]>=Z);
+for(let j=0;j<2;j++){let Psi=3*N[j]-2*Z,[l,r,v]=bridges[j];if(3*N[j]<Z||(!Phi&&Psi>0))v=false;if(Phi>0&&BigInt(Psi)*BigInt(l[1])>BigInt(l[0])*BigInt(Phi))l=[Psi,Phi];if(Phi<0&&(!r||BigInt(-Psi)*BigInt(r[1])<BigInt(r[0])*BigInt(-Phi)))r=[-Psi,-Phi];bridges[j]=[l,r,v];}
+for(let b=I&~79;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);if(pass[0]||pass[1])stats[3]++;else if(pass[2])stats[4]++;else if(pass[3])stats[5]++;else {let j=bridges.findIndex(([l,r,v])=>v&&(!r||BigInt(l[0])*BigInt(r[1])<=BigInt(r[0])*BigInt(l[1])));if(j>=0)stats[6+j]++;else if(M[10]&256)stats[8]++;else if(fail.length<5)fail.push(M.slice(0,n));}}
+for(let t=0;t<16;t++){let B=(t&1?16:0)|(t&2?128:0)|(t&4?256:0)|(t&8?512:0);M[10]=40|A(d)|B;if(!proper(M[10],10))continue;let T=[];for(let a=1;a<=2;a++)for(let s=0;s<4;s++)for(let P=0;P<16;P++){let q=72|A(a)|s<<4|P<<7;if(proper(q,11))T.push(q);}
+T.sort((a,b)=>a-b);function step(i,j){if(i===extras){run();return;}for(let t=j;t<T.length;t++)for(let r=0;r<(1<<i);r++){M[11+i]=T[t]|r<<11;if(proper(M[11+i],11+i))step(i+1,t);}}step(0,0);}
+return [stats,fail]};;
+const EPomits=(d,xY1)=>{let extras=3-(d<=2),n=11+extras,full=(1<<n)-1,M=[0,1,3,0,8,8,8,24,40|(xY1<<4),31],U=[],pc=x=>{let a=0;for(;x;x&=x-1)a++;return a;}, A=d=>(1<<d)-1;
+let z=new Float64Array(full+1),vs=Array.from({length:7},()=>z.slice()),seen=new Int32Array(full+1),memo=seen.slice(),seq=0,stats=Array(20).fill(0),fail=[];
+let pairs=[[1,5],[1,6],[1,4],[0,3],[5,6],[4,6],[4,5]];
+function proper(m,j){for(let i=0;i<j;i++)if((m>>i&1)&&(M[i]&~m))return false;return true;}
+function run(){U=M.slice(0,n).map((_,i)=>M.slice(0,n).reduce((s,m,j)=>s|((m>>i&1)<<j),0));let E=U.map((u,j)=>full^(u|M[j]|1<<j));if(E.some(e=>pc(e)>9))return;
+function wide(I,k){if(!k)return true;for(let b=I;b;){let q=b&-b;b^=q;if(wide(b&E[31-Math.clz32(q)],k-1))return true;}return false;}if(wide(full,5))return;stats[0]++;function blocker(i,j){return pc(M[j]&~M[i])+pc(U[i]&~U[j])+9-pc(E[j]);}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((E[i]>>j&1)&&blocker(i,j)<=1&&blocker(j,i)<=1){stats[1]++;return;}
+seq++;let joint=true,pass=Array(7).fill(true),bridges=Array.from({length:7},()=>[[0,1],null,true]);
+function dp(I){if(memo[I]===seq)return;memo[I]=seq;if(!I){z[I]=1;for(let a of vs)a[I]=1;return;}let Z=0,p=Array(7).fill(0);for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;dp(K);Z+=z[K];for(let x=0;x<7;x++)if(j!==pairs[x][0]||!(I>>pairs[x][1]&1))p[x]+=vs[x][K];}z[I]=Z;for(let x=0;x<7;x++)vs[x][I]=p[x];}
+function pool(I){if(seen[I]===seq)return;seen[I]=seq;dp(I);stats[2]++;let Z=z[I],N=pairs.map(([a,b],j)=>I>>a&1?vs[j][I]:I>>b&1?0:Z),Phi=3*N[3]-Z; joint&&=(3*N[4]+3*N[6]-4*Z<=0);for(let j=0;j<7;j++)pass[j]&&=3*N[j]<=2*Z&&(j>=4||3*N[j]>=Z);
+for(let j=0;j<7;j++){let Psi=3*N[j]-2*Z,[l,r,v]=bridges[j];if((j<3&&3*N[j]<Z)||(!Phi&&Psi>0))v=false;if(Phi>0&&BigInt(Psi)*BigInt(l[1])>BigInt(l[0])*BigInt(Phi))l=[Psi,Phi];if(Phi<0&&(!r||BigInt(-Psi)*BigInt(r[1])<BigInt(r[0])*BigInt(-Phi)))r=[-Psi,-Phi];bridges[j]=[l,r,v];}
+for(let b=I&~79;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);let direct=pass.findIndex(Boolean);if(direct>=0)stats[3+direct]++;else{let j=[0,1,2,4,5,6].find(j=>{let [l,r,v]=bridges[j];return v&&(!r||BigInt(l[0])*BigInt(r[1])<=BigInt(r[0])*BigInt(l[1]));});if(j!==undefined)stats[10+j]++;else if(joint)stats[17]++;else if(fail.length<5)fail.push(M.slice(0,n));}}
+for(let t=1;t<=3;t++){let B=(t&1?128:0)|(t&2?512:0);M[10]=56|A(d)|B;if(!proper(M[10],10))continue;let T=[];for(let a=1;a<=2;a++)for(let s=0;s<4;s++)for(let P=0;P<16;P++){let q=72|A(a)|s<<4|P<<7;if(proper(q,11))T.push(q);}
+T.sort((a,b)=>a-b);function step(i,j){if(i===extras){run();return;}for(let t=j;t<T.length;t++)for(let r=0;r<(1<<i);r++){M[11+i]=T[t]|r<<11;if(proper(M[11+i],11+i))step(i+1,t);}}step(0,0);}
+return [stats,fail]};;
+const Eplus=(d,e)=>{let extras=3-(d<=2)-(e<=2),n=12+extras,full=(1<<n)-1,M=[0,1,3,0,8,8,8,24,0,31],U=[],pc=x=>{let a=0;for(;x;x&=x-1)a++;return a;}, A=d=>(1<<d)-1;
+let z=new Float64Array(full+1),vs=Array.from({length:7},()=>z.slice()),seen=new Int32Array(full+1),memo=seen.slice(),seq=0,stats=Array(20).fill(0),fail=[];
+let pairs=[[1,5],[1,6],[1,4],[0,3],[5,6],[4,6],[4,5]];
+function proper(m,j){for(let i=0;i<j;i++)if((m>>i&1)&&(M[i]&~m))return false;return true;}
+function run(){U=M.slice(0,n).map((_,i)=>M.slice(0,n).reduce((s,m,j)=>s|((m>>i&1)<<j),0));let E=U.map((u,j)=>full^(u|M[j]|1<<j));if(E.some(e=>pc(e)>9))return;
+function wide(I,k){if(!k)return true;for(let b=I;b;){let q=b&-b;b^=q;if(wide(b&E[31-Math.clz32(q)],k-1))return true;}return false;}if(wide(full,5))return;stats[0]++;function blocker(i,j){return pc(M[j]&~M[i])+pc(U[i]&~U[j])+9-pc(E[j]);}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((E[i]>>j&1)&&blocker(i,j)<=1&&blocker(j,i)<=1){stats[1]++;return;}
+seq++;let joint=true,pass=Array(7).fill(true),bridges=Array.from({length:7},()=>[[0,1],null,true]);
+function dp(I){if(memo[I]===seq)return;memo[I]=seq;if(!I){z[I]=1;for(let a of vs)a[I]=1;return;}let Z=0,p=Array(7).fill(0);for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;dp(K);Z+=z[K];for(let x=0;x<7;x++)if(j!==pairs[x][0]||!(I>>pairs[x][1]&1))p[x]+=vs[x][K];}z[I]=Z;for(let x=0;x<7;x++)vs[x][I]=p[x];}
+function pool(I){if(seen[I]===seq)return;seen[I]=seq;dp(I);stats[2]++;let Z=z[I],N=pairs.map(([a,b],j)=>I>>a&1?vs[j][I]:I>>b&1?0:Z),Phi=3*N[3]-Z; joint&&=(3*N[4]+3*N[6]-4*Z<=0);for(let j=0;j<7;j++)pass[j]&&=3*N[j]<=2*Z&&(j>=4||3*N[j]>=Z);
+for(let j=0;j<7;j++){let Psi=3*N[j]-2*Z,[l,r,v]=bridges[j];if((j<3&&3*N[j]<Z)||(!Phi&&Psi>0))v=false;if(Phi>0&&BigInt(Psi)*BigInt(l[1])>BigInt(l[0])*BigInt(Phi))l=[Psi,Phi];if(Phi<0&&(!r||BigInt(-Psi)*BigInt(r[1])<BigInt(r[0])*BigInt(-Phi)))r=[-Psi,-Phi];bridges[j]=[l,r,v];}
+for(let b=I&~79;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);let direct=pass.findIndex(Boolean);if(direct>=0)stats[3+direct]++;else{let j=[0,1,2,4,5,6].find(j=>{let [l,r,v]=bridges[j];return v&&(!r||BigInt(l[0])*BigInt(r[1])<=BigInt(r[0])*BigInt(l[1]));});if(j!==undefined)stats[10+j]++;else if(joint)stats[17]++;else if(fail.length<5)fail.push(M.slice(0,n));}}
+
+for(let xy=0;xy<4;xy++)for(let anc=0;anc<2;anc++){if(anc&&!(xy&1))continue;M[8]=72|(xy<<4)|(anc<<7);
+for(let t=0;t<5;t++)for(let u=0;u<5;u++){ // support 0 only-y; 1 x/y; 2/3/4 x/y with E1/E2/both
+function make(g,h){let z=40|A(h);if(g)z|=16;if(g>=2){if((g-1)&1)z|=128;if((g-1)&2)z|=512;}return z;}
+M[10]=make(t,d);M[11]=make(u,e);
+if(M[10]>M[11]||!proper(M[10],10)||!proper(M[11],11)||(t<2&&u<2))continue;
+let T=[];for(let a=1;a<=2;a++)for(let s=0;s<4;s++)for(let P=0;P<32;P++){let q=72|A(a)|s<<4|P<<7;if(proper(q,12))T.push(q);}
+T.sort((a,b)=>a-b);function step(i,j){if(i===extras){run();return;}for(let t=j;t<T.length;t++)for(let r=0;r<(1<<i);r++){M[12+i]=T[t]|r<<12;if(proper(M[12+i],12+i))step(i+1,t);}}step(0,0);
+}}
+return [stats,fail]};;
+const Yplus=(a,d,yxy)=>{let extras=3-(a<=2)-(d<=2),n=12+extras,full=(1<<n)-1,M=[0,1,3,0,8,8,8,40|yxy*16,0,24|((1<<a)-1),31],U=[],pc=x=>{let z=0;for(;x;x&=x-1)z++;return z;},A=d=>(1<<d)-1;
+let z=new Float64Array(full+1),vs=Array.from({length:7},()=>z.slice()),seen=new Int32Array(full+1),memo=seen.slice(),seq=0,stats=Array(20).fill(0),fail=[];
+let pairs=[[1,5],[1,6],[1,4],[0,3],[5,6],[4,6],[4,5]];
+function proper(m,j){for(let i=0;i<j;i++)if((m>>i&1)&&(M[i]&~m))return false;return true;}
+function run(){U=M.slice(0,n).map((_,i)=>M.slice(0,n).reduce((s,m,j)=>s|((m>>i&1)<<j),0));let E=U.map((u,j)=>full^(u|M[j]|1<<j));if(E.some(e=>pc(e)>9))return;
+function wide(I,k){if(!k)return true;for(let b=I;b;){let q=b&-b;b^=q;if(wide(b&E[31-Math.clz32(q)],k-1))return true;}return false;}if(wide(full,5))return;stats[0]++;function blocker(i,j){return pc(M[j]&~M[i])+pc(U[i]&~U[j])+9-pc(E[j]);}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((E[i]>>j&1)&&blocker(i,j)<=1&&blocker(j,i)<=1){stats[1]++;return;}
+seq++;let joint=true,pass=Array(7).fill(true),bridges=Array.from({length:7},()=>[[0,1],null,true]);
+function dp(I){if(memo[I]===seq)return;memo[I]=seq;if(!I){z[I]=1;for(let a of vs)a[I]=1;return;}let Z=0,p=Array(7).fill(0);for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;dp(K);Z+=z[K];for(let x=0;x<7;x++)if(j!==pairs[x][0]||!(I>>pairs[x][1]&1))p[x]+=vs[x][K];}z[I]=Z;for(let x=0;x<7;x++)vs[x][I]=p[x];}
+function pool(I){if(seen[I]===seq)return;seen[I]=seq;dp(I);stats[2]++;let Z=z[I],N=pairs.map(([a,b],j)=>I>>a&1?vs[j][I]:I>>b&1?0:Z),Phi=3*N[3]-Z; joint&&=(3*N[4]+3*N[6]-4*Z<=0);for(let j=0;j<7;j++)pass[j]&&=3*N[j]<=2*Z&&(j>=4||3*N[j]>=Z);
+for(let j=0;j<7;j++){let Psi=3*N[j]-2*Z,[l,r,v]=bridges[j];if((j<3&&3*N[j]<Z)||(!Phi&&Psi>0))v=false;if(Phi>0&&BigInt(Psi)*BigInt(l[1])>BigInt(l[0])*BigInt(Phi))l=[Psi,Phi];if(Phi<0&&(!r||BigInt(-Psi)*BigInt(r[1])<BigInt(r[0])*BigInt(-Phi)))r=[-Psi,-Phi];bridges[j]=[l,r,v];}
+for(let b=I&~79;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);let direct=pass.findIndex(Boolean);if(direct>=0)stats[3+direct]++;else{let j=[0,1,2,4,5,6].find(j=>{let [l,r,v]=bridges[j];return v&&(!r||BigInt(l[0])*BigInt(r[1])<=BigInt(r[0])*BigInt(l[1]));});if(j!==undefined)stats[10+j]++;else if(joint)stats[17]++;else if(fail.length<5)fail.push(M.slice(0,n));}}
+
+
+for(let xy=0;xy<4;xy++)for(let anc=0;anc<2;anc++){M[8]=72|(xy<<4)|(anc<<7);if(!proper(M[8],8))continue;
+for(let t=1;t<=3;t++){M[11]=56|A(d)|(t&1?512:0)|(t&2?1024:0);if(!proper(M[11],11))continue;
+let T=[];for(let a=1;a<=2;a++)for(let s=0;s<4;s++)for(let P=0;P<32;P++){let q=72|A(a)|s<<4|P<<7;if(proper(q,12))T.push(q);}
+T.sort((a,b)=>a-b);function step(i,j){if(i===extras){run();return;}for(let t=j;t<T.length;t++)for(let r=0;r<(1<<i);r++){M[12+i]=T[t]|r<<12;if(proper(M[12+i],12+i))step(i+1,t);}}step(0,0);
+}}
+return [stats,fail]};;
+const zero=(a,d,e)=>{let extras=3-(a<=2)-(d<=2)-(e<=2),n=13+extras,full=(1<<n)-1,M=[0,1,3,0,8,8,8,0,0,24|((1<<a)-1),31],U=[],pc=x=>{let z=0;for(;x;x&=x-1)z++;return z;},A=d=>(1<<d)-1;
+let z=new Float64Array(full+1),vs=Array.from({length:7},()=>z.slice()),seen=new Int32Array(full+1),memo=seen.slice(),seq=0,stats=Array(20).fill(0),fail=[];
+let pairs=[[1,5],[1,6],[1,4],[0,3],[5,6],[4,6],[4,5]];
+function proper(m,j){for(let i=0;i<j;i++)if((m>>i&1)&&(M[i]&~m))return false;return true;}
+function run(){U=M.slice(0,n).map((_,i)=>M.slice(0,n).reduce((s,m,j)=>s|((m>>i&1)<<j),0));let E=U.map((u,j)=>full^(u|M[j]|1<<j));if(E.some(e=>pc(e)>9))return;
+function wide(I,k){if(!k)return true;for(let b=I;b;){let q=b&-b;b^=q;if(wide(b&E[31-Math.clz32(q)],k-1))return true;}return false;}if(wide(full,5))return;stats[0]++;function blocker(i,j){return pc(M[j]&~M[i])+pc(U[i]&~U[j])+9-pc(E[j]);}for(let i=0;i<n;i++)for(let j=i+1;j<n;j++)if((E[i]>>j&1)&&blocker(i,j)<=1&&blocker(j,i)<=1){stats[1]++;return;}
+seq++;let joint=true,pass=Array(7).fill(true),bridges=Array.from({length:7},()=>[[0,1],null,true]);
+function dp(I){if(memo[I]===seq)return;memo[I]=seq;if(!I){z[I]=1;for(let a of vs)a[I]=1;return;}let Z=0,p=Array(7).fill(0);for(let b=I;b;b&=b-1){let q=b&-b,j=31-Math.clz32(q),K=I^q;if(U[j]&I)continue;dp(K);Z+=z[K];for(let x=0;x<7;x++)if(j!==pairs[x][0]||!(I>>pairs[x][1]&1))p[x]+=vs[x][K];}z[I]=Z;for(let x=0;x<7;x++)vs[x][I]=p[x];}
+function pool(I){if(seen[I]===seq)return;seen[I]=seq;dp(I);stats[2]++;let Z=z[I],N=pairs.map(([a,b],j)=>I>>a&1?vs[j][I]:I>>b&1?0:Z),Phi=3*N[3]-Z; joint&&=(3*N[4]+3*N[6]-4*Z<=0);for(let j=0;j<7;j++)pass[j]&&=3*N[j]<=2*Z&&(j>=4||3*N[j]>=Z);
+for(let j=0;j<7;j++){let Psi=3*N[j]-2*Z,[l,r,v]=bridges[j];if((j<3&&3*N[j]<Z)||(!Phi&&Psi>0))v=false;if(Phi>0&&BigInt(Psi)*BigInt(l[1])>BigInt(l[0])*BigInt(Phi))l=[Psi,Phi];if(Phi<0&&(!r||BigInt(-Psi)*BigInt(r[1])<BigInt(r[0])*BigInt(-Phi)))r=[-Psi,-Phi];bridges[j]=[l,r,v];}
+for(let b=I&~79;b;b&=b-1){let q=b&-b;if(!(U[31-Math.clz32(q)]&I))pool(I^q);}}
+pool(full);let direct=pass.findIndex(Boolean);if(direct>=0)stats[3+direct]++;else{let j=[0,1,2,4,5,6].find(j=>{let [l,r,v]=bridges[j];return v&&(!r||BigInt(l[0])*BigInt(r[1])<=BigInt(r[0])*BigInt(l[1]));});if(j!==undefined)stats[10+j]++;else if(joint)stats[17]++;else if(fail.length<5)fail.push(M.slice(0,n));}}
+
+for(let s=0;s<4;s++)for(let t=s;t<4;t++)for(let c=0;c<2;c++){if(c&&(s&~t))continue;M[7]=72|s<<4;M[8]=72|t<<4|c<<7;for(let i=0;i<5;i++)for(let j=0;j<5;j++){
+function mask(t,d){return 40|A(d)|(t?16:0)|(t>=2?(t-1)<<9:0);}
+M[11]=mask(i,d);M[12]=mask(j,e);if((d===e&&M[11]>M[12])||!proper(M[11],11)||!proper(M[12],12)||(i<2&&j<2))continue;
+let T=[];for(let a=1;a<=2;a++)for(let v=0;v<4;v++)for(let P=0;P<64;P++){let q=72|A(a)|v<<4|P<<7;if(proper(q,13))T.push(q);}
+T.sort((a,b)=>a-b);function step(i,j){if(i===extras){run();return;}for(let t=j;t<T.length;t++)for(let r=0;r<(1<<i);r++){M[13+i]=T[t]|r<<13;if(proper(M[13+i],13+i))step(i+1,t);}}step(0,0);
+}}
+return [stats,fail]};;
+for(let d=1;d<=3;d++){console.log('EPawaits',d,EPawaits(d));for(let y=0;y<2;y++)console.log('EPomits',d,y,EPomits(d,y));}
+for(let d=1;d<=3;d++)for(let e=1;e<=3;e++)console.log('Eplus',d,e,Eplus(d,e));
+for(let a=1;a<=3;a++)for(let d=1;d<=3;d++)for(let y=0;y<=1;y++)console.log('Yplus',a,d,y,Yplus(a,d,y));
+for(let a=1;a<=3;a++)for(let d=1;d<=3;d++)for(let e=d;e<=3;e++)console.log('zero',a,d,e,zero(a,d,e));
+```
+
+</details>
+
+**实际K0、1、2独立修补。** 同一真实容量/前缀条件按**真正K数**参数化，真空位不借增强。以下按真实特殊私数2、1、0排列三元组[底,直接容量,真前缀]，真Y反链、真E依列；所有失败数0。不同生成器复核时，若保留可比Y（已有独立解析票），真E反链三档底数会较本表分别多2/30/371，恰全在E+Y两私格；剔该真可比支后逐格一致。不是将K3的精确正性冒作短K证据。
+
+```text
+E∥ K0: (11,0,189),(105,6,2734),(128,12,4866)
+E∥ K1: (182,8,4618),(1274,38,46490),(1008,80,46528)
+E∥ K2: (1685,30,59256),(8465,241,379854),(5683,682,289850)
+E链 K0: (3,0,43),(22,0,529),(24,4,736)
+E链 K1: (50,0,1136),(296,17,9150),(236,30,9345)
+E链 K2: (521,0,16225),(2141,84,84782),(1537,178,72846)
+```
+
+<details>
+<summary>真实短K的18格可重放源码（展开）</summary>
+
+```js
+function run(ip,limit=3,ks=2,chain=0) {
+ const pc=m=>{let n=0;for(;m;m&=m-1)n++;return n};
+ const ED=[[0,0,0],[0,1,0],[0,0,1],[0,1,1],[0,0,2],[0,0,3],[0,1,3]],am=d=>(1<<d)-1;
+ function bridge(P,Q){let l=[0,1],h=null;for(let i=0;i<P.length;i++){let a=P[i],b=Q[i];if(a>0){if(BigInt(b)*BigInt(l[1])>BigInt(l[0])*BigInt(a))l=[b,a]}else if(a<0){a=-a;b=-b;if(!h||BigInt(b)*BigInt(h[1])<BigInt(h[0])*BigInt(a))h=[b,a]}else if(b>0)return false;}return !h||BigInt(l[0])*BigInt(h[1])<=BigInt(h[0])*BigInt(l[1]);}
+ function* tuples(A,n,i=0,p=[]){if(n===0){yield p;return;}for(let j=i;j<A.length;j++)yield* tuples(A,n-1,j,[...p,A[j]]);}
+ const R={n:0,p:0,cap:0,S:{},fail:0,w:[]}; let Gtot={};
+ for(let a=0;a<=limit;a++){let b=3;
+ for(let c=0;c<=3;c++)for(let d=c;d<=3;d++){
+ let dep=[a,b,c,d],pr=dep.reduce((m,x,i)=>m|(x===0?1<<i:0),0);
+ if(pc(pr)!==ip || (!chain&&(pr&2)))continue;
+ let g=2-pc(pr),nk=ks-dep.filter(x=>x>0&&x<3).length;if(nk<0)continue;let N=11+g+nk,M=(1<<N)-1;
+ for(let x=0;x<2;x++)for(let y=0;y<2;y++)for(let h=0;h<4;h++)for(let k=0;k<4;k++){if(!(h|k)||h&&!x||k&&!y||c===d&&(4*x+h>4*y+k))continue;
+ if(chain&&(((h&2)&&!(h&1))||((k&2)&&!(k&1))))continue;if(chain&&(!x||(h&1))&&(!y||(k&1)))continue;if((h&1)&&a>c||(h&2)&&b>c||(k&1)&&a>d||(k&2)&&b>d)continue;
+ let D0=[0,1,3,0,8,8,8,24|am(a),24|am(b)|(chain?128:0),40|(x?16:0)|(h<<7)|am(c),40|(y?16:0)|(k<<7)|am(d)];
+ let BT=[];for(let m=0;m<4;m++)for(let f=0;f<16;f++){if(f&~pr)continue;let u=72|(m<<4)|(f<<7);if(D0.every((q,i)=>!(u>>i&1)||(q&u)===q))BT.push(u)}BT.sort((a,b)=>a-b);
+ for(const B of tuples(BT,g))for(const E0 of g===3?ED:g===2?ED.slice(0,2):ED.slice(0,1)){if(E0.slice(0,g).some((m,j)=>B.some((q,k)=>(m>>k&1)&&(B[j]&q)!==q)))continue;
+ let D1=[...D0,...B.map((q,i)=>q|(E0[i]<<11))],T=[];
+ for(let f=1;f<=2;f++)for(let m=0;m<4;m++)for(let t=0;t<1<<(4+g);t++){let q=72|am(f)|(m<<4)|(t<<7);if(D1.every((d,i)=>!(q>>i&1)||(d&q)===d))T.push(q)}T.sort((a,b)=>a-b);
+ for(let u=0;u<(nk?T.length:1);u++)for(let v=nk>=2?u:0;v<(nk>=2?T.length:1);v++)for(let w=nk>=3?v:0;w<(nk>=3?T.length:1);w++)for(let E of nk===3?ED:nk===2?ED.slice(0,2):ED.slice(0,1)){
+ let Q=[T[u],T[v],T[w]].slice(0,nk);if(E.slice(0,nk).some((m,j)=>Q.some((q,k)=>(m>>k&1)&&(Q[j]&q)!==q)))continue;
+ let D=[...D1,...Q.map((q,i)=>q|(E[i]<<(11+g)))],U=D.map((_,i)=>D.reduce((a,d,j)=>a|(d>>i&1)<<j,0)),deg=D.map((z,i)=>N-1-pc(z|U[i]));if(deg.some(x=>x>9))continue;let C=D.map((z,i)=>M^(z|U[i]|1<<i));
+ function wide(m,k){if(!k)return true;while(m){let j=m&-m;m^=j;if(wide(m&C[31-Math.clz32(j)],k-1))return true}return false}if(wide(M,5))continue;
+ R.n++;let key=dep.join("");let row=Gtot[key]??={n:0,f:0};row.n++;
+ let f=(a,b)=>pc(D[b]&~D[a])+pc(U[a]&~U[b])+9-deg[b];if(D.some((_,a)=>D.some((__,b)=>b>a&&(C[a]>>b&1)&&f(a,b)<=1&&f(b,a)<=1))){R.cap++;continue;}
+ let I=new Set(),mv=[4,5,...Array.from({length:N-7},(_,i)=>7+i)];function gen(m){if(I.has(m))return;I.add(m);for(const i of mv)if((m>>i&1)&&!(U[i]&m))gen(m^(1<<i))}gen(M);let Ms=[...I];R.p+=Ms.length;
+ function V(a,b,hi){let C=new Map();function f(m){if(!m)return 1;if(C.has(m))return C.get(m);let z=0;for(let i=0;i<N;i++)if((m>>i&1)&&!(U[i]&m)&&(i!==a||!(m>>b&1)))z+=f(m^(1<<i));C.set(m,z);return z}return Ms.map(m=>a>=0&&!(m>>a&1)?((m>>b&1)||!hi?0:f(m)):f(m));}
+ let Z=V(-1,-1,1), yz=V(5,6,1);if(Z.every((z,j)=>3*yz[j]<=2*z)){R.S.fastYZ=(R.S.fastYZ??0)+1;continue;}let ps=[[0,3],[1,4],[1,5],[1,6],[2,6],[7,8],[9,10],[4,5],[4,6],[5,6]],vv=ps.map(([a,b])=>[V(a,b,0),V(a,b,1)]);
+ let s=ps.findIndex((x,i)=>Z.every((z,j)=>(i>=7||3*vv[i][0][j]>=z)&&3*vv[i][1][j]<=2*z));if(s>=0){R.S[s]=(R.S[s]??0)+1;continue;}
+ let P=vv[0][0].map((x,k)=>3*x-Z[k]);s=ps.findIndex((x,i)=>i!==0&&(i>=7||Z.every((z,j)=>3*vv[i][0][j]>=z))&&bridge(P,vv[i][1].map((x,k)=>3*x-2*Z[k])));if(s>=0){let a="b"+s;R.S[a]=(R.S[a]??0)+1;continue;}
+ let s2=[[7,9],[7,8],[8,9]].find(([a,b])=>bridge(P,Z.map((z,k)=>3*(vv[a][1][k]+vv[b][1][k])-4*z)));if(s2){let s="j"+s2.join("");R.S[s]=(R.S[s]??0)+1;continue;}
+ let found=false;for(let a=0;a<N&&!found;a++)for(let b=0;b<N&&!found;b++){if(!(C[a]>>b&1)||a===0&&b===3)continue;let lo=V(a,b,0),hi=V(a,b,1);if(Z.every((z,j)=>3*lo[j]>=z)&&bridge(P,hi.map((v,j)=>3*v-2*Z[j]))){R.S["extra"+a+","+b]=(R.S["extra"+a+","+b]??0)+1;found=true;}}if(found)continue;
+ let witness=null;for(let a=0;a<=8&&!witness;a++)for(let b=0;b<=8&&!witness;b++)for(let c=0;c<=8&&!witness;c++)if(a+b+c&&bridge(P,Z.map((z,j)=>3*(a*vv[7][1][j]+b*vv[8][1][j]+c*vv[9][1][j])-2*(a+b+c)*z)))witness=[a,b,c];if(witness){let m="head"+witness;R.S[m]=(R.S[m]??0)+1;continue;}
+ R.fail++;row.f++;if(R.w.length<20)R.w.push(D);
+ }}}}}
+ return {R,Gtot};
+}
+
+for(let c=0;c<=1;c++)for(let k=0;k<3;k++)for(let p=2;p>=0;p--){let r=run(p,3,k,c).R;console.log([c,k,p,r.n,r.cap,r.p,r.fail,r.S]);}
+```
+
+</details>
