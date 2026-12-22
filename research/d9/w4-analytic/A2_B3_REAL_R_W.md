@@ -232,3 +232,30 @@ If r lies in the favored pure wing, also assume **no bare R-child of r**: every 
 J=3Z(a,k)-Z(i,k)=40+24a-8i+(12+9a-3i)k+9\min(a,k)-3\min(i,k).
 \]
 For a≥1 this is ≥40+24a−8i by monotonicity in k. At a0 the true all-k minima for i1..6 are 32/24/16/−4/−33/−62; genuine j1 gives ≥38 and j2..4 raw sums give ≥72/56/28. Only i5 debt≥−9 for t≤5, at most six copies, paid by j1+j2. If t6 and B≤9, j1..4 initial ≥194, j5≥−9, at most four i6 rows≥−46, net ≥1. B10 forces q dual; if some R not matching the pure r support then these late i6 charts have k≤5 and late row≥−37, so at most five copies paid by 194−9. If all R same support, true early k=j for dual q, early bounds become 38/111/92/61/18 and late≥−37. Thus the original lower combines with the same upper, choosing fixed α/r. No assumed arbitrary r, no implied full selected-q lemma without its remaining exact support analysis, no switched pairs.
+
+<a id="guard-chosen-q-actual-sole-r-parent-complete"></a>
+## Full independent chosen-q live actual A2/B3 route
+The scope and original insertion rules are in the immediately preceding selected-q section; the whole size OR indexes this final independent replay separately. Same original q literal and same true projected W suffix; no synthetic W ordering. m4..6 exact 69978 actual normalized role graphs /194458 fixed LOW hypotheses /20764734 genuine ideal/slot overdomain charts / global integer min771; small m1..3 pass too and old scalar mean faster. m6 X20703/59842/4967875/min771; Y7491/18492/2290869/min1150; H35624/99244/11902397/min785. The lone 500-step numeric proposal miss (then accepted fixed integer certificate) is independently exactly 224 charts min12556. Proposal method not a proof until last exact integer verification. Run each (m,Q) separately for memory/time.
+```js
+const audit=(m,Q)=>{let graphs=0,hyp=0,charts=0,min=Infinity,fail=[];const pc=x=>x.toString(2).replaceAll("0","").length,dt=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);
+for(let p=1;p<=m;p++)for(let y=0;y<=m-p;y++){const S=Array.from({length:m},(_,i)=>i<p?1:i<p+y?2:3);if(Q<3&&S.filter(s=>s===Q).length>5)continue;for(let R=1;R<=3;R++){if((R&Q)!==R||!S.includes(R))continue;let r=S.indexOf(R),cap=Q===3?9:8;
+function gen(D){let n=D.length;if(n<m){for(let d=0;d<(n===r?1:1<<n);d++)if(D.every((v,i)=>!(d>>i&1)||((v&d)===v&&(S[i]&S[n])===S[i])))gen([...D,d]);return}
+let low=D.flatMap((d,i)=>!d&&S[i]===1?[i]:[]);if(low.length>2)return;for(let a=0;a<1<<m;a++)if(pc(a)===4&&D.every((d,i)=>!(a>>i&1)||!(a&d)))return;
+graphs++;let rows=[];
+for(let I=1;I<1<<m;I++){if(!D.every((d,i)=>!(I>>i&1)||(d&I)===d))continue;let t=pc(I),W=[],words=[],inr=I>>r&1,mono=S.some((s,i)=>s<3&&(I>>i&1)&&S.every((v,j)=>!(I>>j&1)||v===s)),s0=S.find((s,i)=>I>>i&1);
+function word(M){if(M===I){words.push([...W]);return}for(let i=0;i<m;i++)if((I>>i&1)&&!(M>>i&1)&&(D[i]&M)===D[i]){W.push(i);word(M|1<<i);W.pop();}}word(0);
+let end=mono?(s0===Q?5:6):-1;
+for(let q0=mono?t:-1;q0<=end;q0++){let pairs=[];if(inr){for(let b=t;b<=1+cap;b++)pairs.push([0,b]);}else if(!mono)pairs.push([t+2,t+2]);else for(let l=t+2;l<=Math.max(t+2,Math.min(7,q0+1));l++)for(let b=l;b<=(l>q0?l:l+cap);b++)pairs.push([l,b]);
+for(let [l,b] of pairs){let A=Array(m+3).fill(0);for(let w of words){let s=S[w[0]],k0=q0;if(!mono){k0=0;if(s!==3)while(S[w[k0]]===s)k0++;}let loc=inr?w.indexOf(r)+1:l;for(let j=loc;j<=b;j++){let i=Math.min(j,t),k=s===Q&&s!==3?k0+ +(j<=k0):Math.min(j,k0),z=x=>20+8*x+6*k+3*(x*k+Math.min(x,k)),Z=z(i);A[0]+=4+3*k-2*i;A[1]+=Z-3*(s===2?-1:1)*(Z-20-8*i);A[m+2]+=Z;for(let a=0;a<m;a++){let raw=w.indexOf(a),rank=raw>=0?raw+ +(j<=raw):i;A[a+2]+=2*Z-3*z(Math.min(i,rank));}}}rows.push(A);}
+}}
+charts+=rows.length;
+for(let k=0;k<1<<low.length;k++){hyp++;let A=rows.map(v=>{let b=v.slice(0,m+2);low.forEach((r,j)=>{if(k>>j&1)b[r+2]=v[m+2]-b[r+2]});return b}),V=A.map((v,i)=>v.map(x=>x/rows[i][m+2])),w=Array(m+2).fill(1/(m+2)),ok=false;
+for(let it=0;it<500;it++){if(m===6&&Q===3&&k===1&&D.join()==='0,1,3,1,1,25'&&S.join()==='1,1,1,3,3,3'&&r===0){let proof=[6878,0,77861,13561,0,850,850,0],v=Math.min(...A.map(f=>dt(f,proof)));if(A.length!==224||v!==12556)throw Error('slow chart');min=Math.min(min,v);ok=true;break;}let best=Infinity,p=0;for(let j=0;j<V.length;j++){let s=dt(w,V[j]);if(s<best){best=s;p=j}}
+if(best>.00003){let f=w.map(x=>Math.round(1e5*x)),c=Infinity;for(let a of A)c=Math.min(c,dt(a,f));if(c>=0){min=Math.min(c,min);ok=true;break}}
+w=w.map((x,j)=>x*Math.exp(.3*V[p][j]));let z=w.reduce((a,b)=>a+b,0);w=w.map(x=>x/z)}
+if(!ok&&fail.length<10)fail.push({D,S,r,k});}
+}gen([]);
+}}
+return {m,Q,graphs,hyp,charts,min,fail}};
+for(const m of [4,5,6])for(const Q of [1,2,3])console.log(audit(m,Q));
+```
