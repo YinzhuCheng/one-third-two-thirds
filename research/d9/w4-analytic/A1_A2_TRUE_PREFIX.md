@@ -4191,3 +4191,27 @@ console.log(JSON.stringify(axisCensus()));
 ```
 
 </details>
+
+<a id="a1-b8-complete-original-parent-or"></a>
+
+### Complete original A1/B8 true private-side bucket
+
+The entrance is the original width-four D9 two-root, with a singleton A={a} and a true eight-name rooted private B. Strict private incomparability follows from the ancestry partition of the original two real roots. The true naked B-tail is a seven-point order of width at most three (otherwise literal a and a real four-antichain already violate width four). The real maximal-element/down-ideal recursion, followed by exact directed relabeling, gives **1,285** true tail types: 245 with one actual tail minimum, 609 with two, 431 with three. All these shapes are realizable by the true disjoint private sides followed by four genuine common incomparable maxima, with degree at most 9; no certificate IDs are part of this census.
+
+**Original common side empty.** In this branch the actual a is truly incomparable with all eight B names, so its nine insertion slots have equal original mass for each actual B word. The induced B-word law is uniform. If some genuine B pair balances, that same pair balances in the original order. Otherwise the actual strict strong order of B is transitive by the pair-union bound and the no-balance gap. For the fourth literal in it, its mean B-rank lies in [3,16/3] by summing the true comparison probabilities with its three earlier and four later literal names. Thus its original comparison with a lies in [1/3,16/27], a fixed balanced pair. No old key is needed for the empty entrance.
+
+**Original common side nonempty.** Its entire genuine C-minimum set is a true antichain of size 1..4; use actual B ancestor ideals plus the real a ancestor for each distinct minimum, and maintain both physical degree and true mixed antichain constraints. This is an exhaustive necessary parent-profile generator, not a scan of labeled instances of the whole poset. Its previously [independently checked four paper guards and profile construction](#a1-b8-original-parent-profiles-four-paper-guards) account disjointly for 669,757. The [complete actual H1 proof](#a1-b8-actual-unique-cmin-forced-strong-graph) and [earlier independent selected markers with direct original H3/H4 complement](#a1-b8-first10000-plus-original-h34-independent) are unchanged. A selected literal original C-minimum is always tested on its true relaxed cutoff (it need not be first or only); place its geometry once by safe-marker membership and retain fixed genuine original scores. All comparisons and strict order contradictions use the original envelopes, not a newly selected favorite per real exterior word.
+
+The incumbent independent checkpoint left exactly 50,614 real H2 parent profiles. The final genuine selected-marker tranche tests 6,408 physically proposed profiles; exactly 6,407 are safe after exact role filter and numerical independent recomputation. These prove 50,609 genuine previously unresolved H2 parent profiles after excluding every prior actual paper/selected assignment. The independent terminal replay covers **117,196,734** true relaxed cap panels: 11,626 retained single axes and 5,600 weighted clauses across 2,344 genuine pairs of opposing bounds and 4,063 dynamic profiles, with **322,688,921** exact signed products, all maxima reproduced (worst zero). The sole excluded author failed literal profile is ID 19489, not a counterexample. Last shard [6016,12033) contributes 1,764 safe physical profiles / 35,235,941 actual caps / 3,375 retained axes + 1,441 clauses / 98,236,927 exact products, also maximum zero. These finite directions and weights were checked on actual relaxed cap domains; the independent exact route licenses each fixed original conclusion.
+
+The five H2 groups that contain no finally safe actual marker remain genuinely original, not relaxed single-marker proofs. They are independently exactly verified on literal original profile IDs 187038 and 187043–187046, with 28,871 genuine cap charts, 86 directed retained bounds, four profiles with no possible strict direction order, and three surviving checked fixed weighted clauses, 23,049 exact score products, global maximum −102. The true first exterior common name follows at least one original C-minimum, so this complete original residual cap domain keeps the true deadline-zero requirement and not a fictitious uniform choice of special label.
+
+| Actual original C-minima | Necessary physical parent profiles | Paper guards | Selected marker exact | Direct original exact | Open |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 24,066 | 12,070 | 0 | 11,996 | 0 |
+| 2 | 222,423 | 60,200 | 162,218 | 5 | 0 |
+| 3 | 1,123,585 | 205,412 | 916,744 | 1,429 | 0 |
+| 4 | 2,257,851 | 392,075 | 1,865,276 | 500 | 0 |
+| Total | 3,627,925 | 669,757 | 2,944,238 | 13,930 | 0 |
+
+Together with the separate original empty C entrance, this closes **one** original ordered size bucket A1/B8 over all 1,285 actual possible B private types. The entry is no-old-key structured finite in part; the 3,627,925 count is the necessary original parent-profile count, not an estimate of actual poset frequency or proof-purity rate. All finite acceptance is via exact integer maxima and independently checked true labels and scope. No new coverage is drawn from pending A1/B9 selected numerics or other A1/B3 modules.
