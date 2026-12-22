@@ -329,6 +329,9 @@ The [complete source and continuation routing](D9_W4_NONTERMINAL_Z_ONE_COMPLETE_
   **相同真实下集的兄弟头：剥共同后部后复用原真窗（已独审）。** 两个真正不可比头q₁,q₂有相同完整原严格祖。保各自实际独有后继halo \(J_i=\operatorname{Up}(q_i)\setminus\operatorname{Up}(q_{3-i})\)，冻结其余名字（尤指真实共同后继）。共同真实[R,T]分别由完整共同真祖与共同真后给出；两J间绝无真边（传递会使相应另一头也等该名），任一冻结真后继若在某J名后必为实际共同后继，所以各真上帽≥T。真外低锁不丢。把现接口施到实际q₁/q₂和J；若每侧合旧唯一min门，或其中一侧真实J有连续两逐次唯一极小而d≤7，可用上面真实U₂帽\((d-1)/(d+2)\le2/3\)（d7是此真实兄弟入口的独审加强）。全原某严格赢家不会有空真halo（同窗下空尾真头制服，另一头原密度非增，空尾头原先率≤1/2）。有新的真同祖兄弟且其独后又满足真实条件才递归：每步剥去实际两个兄弟头及所有冻共有名，活动真实后部缩小，比较仍取固定原实名，不是把诱导poset当等权替换。
   
 
+  <a id="native-chain-singleton-prefix-clips"></a>
+  **真链对单名的固定秩门，可有任意多真前缀剪帽（独审纸笔，不限宽/度）。** [完整真窗及似然序证明](https://github.com/YinzhuCheng/one-third-two-thirds/blob/e90f015b3092320ce0a92f41a9d45dd0fc82d76a/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#native-fixed-rank-chain-vs-singleton-prefix-clips)：真实链K长m，真v全与K不比，冻外后两者完全同真窗[L,U]。每个活剪帽j真等K的一个实际非空前缀、与余K及v无边，内部可有真序、不同j的前缀不必相同；各个真实外上帽≥U，真实外下锁任意。令活名数n；固定实际第i秩t，归一其余K真坐标，剪帽真实体积S_i(t)不增，S_i(t)/(U−t)^n不减（真分割j在U上下、真实下帽伸缩、原Jacobian）。故固定i的原比较在\([1-i/(m+1),1-i/(m+n+1)]\)；若\(\lceil(m+n+1)/3\rceil\le i\le\min(m,\lfloor2(m+1)/3\rfloor)\)，全原一次取定i即得平衡，不按真实外词选秩。单clip为特例，不另计；不推混合v剪帽、低外上帽或A1/B7整桶。
+
   <a id="w4-native-shared-cap-lobe-switch"></a>
   **同真实严格下集、独后部两向剪帽恒等式（已独审，任意宽与度）。** 真不可比u、v具同完整严格祖，\(E_u=U(u)\setminus U(v), E_v=U(v)\setminus U(u)\) 为真实独后组。两组真全跨不比；任一真实冻外后继若在独组之上必为真实共同后继。冻原余点（含共同后继），两头原物理共底h、共上帽T；再冻两独组的所有真实坐标，则两头独立均匀，各在\([h,\min(T,\text{本翼独组实最早坐标})]\)。空组上帽为T。定义 \(V_u=P(\min E_u<v)\)、\(V_v=P(\min E_v<u)\)（空取0），实最早按真实坐标，不认作固定实名，除非有真唯一最小。直接比较两真实均匀窗，按原真实完成体积合回，
   \[
