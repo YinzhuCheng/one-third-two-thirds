@@ -210,3 +210,37 @@ return {rawCount,rows:rows.length,minE,minY,out};};
 console.log(verify());
 
 ```
+
+
+<a id="a1-b9-small-common-ideal-rank-gates"></a>
+## A1/B9共同真理想D仅3/4名：真实外秩的纸笔补门
+
+保真共同前驱理想和原秩转移。令 \(R=P(a<b)\)、 \(p_u=P(a<u)\)、\(k_u=1+\#\operatorname{Pred}_D(u)\)。逐真词 \(\operatorname{rank}_B(u)/(j+1)\ge K_D/10+k_u(1/(j+1)-1/10)\)；此处实际首C前有j枚B，u在D故必在前缀。回原权得 \(p_u\ge \mathbb EK_D/10+k_u(R-1/10)\)。若实际全B中u秩不超q，则 \(p_u\le qR\)；若不低于l，则 \(p_u\ge l/10\)（后者在u真位于首C后时率1亦成立）。这里没有假定同原rank固定数值，只用真物理秩窗。
+
+若D原有平衡对即止，余在D真强序按真实序号i选固定实名：
+1. \(|D|=4\)，且实际强序最后一个D名的真B秩≤5。高 \(R\ge2/15\) 取i3，真实下包 \(2R+1/15\)、秩母上包2/3；低R取i4，\(\mathbb EK_D\ge10/3\)、真上包5R。每个D真极大名有至少4枚真实B后继是后一秩帽的充分条件。
+2. \(|D|=4\)，D有唯一实际第二名，且实际强末的真B秩≤6。高 \(R\ge1/9\) 取i3，至少两真实D祖使下包3R；低R取i4，用6R。每个D真极大名有至少3枚真实B后继足够。这里不使用任何作者待验的共名末隙额外下界。
+3. \(|D|=3\)，实际D强末的真B秩≤4，另有一个固定实际B实名v的全真实秩窗在[4,5]。低 \(R<2/15\) 取v，用4/10与5R；中 \(2/15\le R\le1/6\) 取D强末，用 \(2R+1/15\) 与4R；高 \(R\ge1/6\) 取D强次，用2R与7/12。真D极大各有至少5枚真实B后继足给强末帽。每个门仍需同一个D被全部实际C等待，不计整桶。
+
+<a id="a2-late-head-few-omissions"></a>
+## A2/B8–9: true second head q, at most a chain of two α-common omissions (paper)
+
+True A=a<α is a private two-chain, B has 8 or 9 genuine private names, b its true root, q any true second head, D(q)={b}. Cut original words at first common point above α (or end). Active common names before cut are in K=C∖↑α, cardinal at most 9−|B|. Freeze actual suffix, point identities and active exterior prefix except for placement of q. Condition on q retained in prefix; delete q from that fixed exterior order, retain A insertion afterward. b is first exterior. q inserts at zero-based rank j from 1 through some J≤Q−1, an initial interval because it has only predecessor b, while its actual successors impose only a true upper insertion cut. No original prefix/suffix ancestor relation is changed.
+
+For K absent, A2 is freely shuffled into Q exterior prefix places; rank j yields N(α<q)=choose(j+2,2), denominator choose(Q+2,2). The ratio is increasing in j, hence maximal if all j are allowed. Its resulting average is [choose(Q+2,3)−1]/[(Q−1)choose(Q+2,2)]≤1/2. For K present let k be its rank in fixed exterior word without q, k≥1. Since K strictly follows a but omits α, first A insertion has cap A=k+1 when j≤k, A=k when j>k, while middle/free second α cap=Q. Exact per-slot Z=(A+1)(Q+1−A/2). Numerator for α<q is choose(j+2,2) when j≤k, otherwise (k+1)(j+1−k/2). Within each region ratios increase in j; across boundary compare (k+1)/(2Q+1−k) ≤ (k+4)/(2Q+2−k). Consequently full j=1..Q−1 gives an upper bound even if true q successors truncate it. Exact full sum Z−2N = (k−1)[3(k+2)Q−2k²−5k−6]/6 ≥0 (Q≥k+2); this is by triangular summation and the bracket ≥k²+7k+6. Hence P(α<q | q retained)≤1/2 even after original genuine frozen weights summed.
+
+Assume α<q is a strong original direction (>2/3). Then ρ=P(q lies after first α-common cutoff)>1/3, since on that event α<q always and otherwise conditional probability ≤1/2. Let O be actual common points above α incomparable to q. If O empty then event impossible. If O is singleton or a two-element true chain with minimum R, the event is exactly R<q. We have D(q)⊆D(R), U(R)∖U(q)⊆O∖{R} (a later common successor of R strictly follows α; K never lies above R). There is at most one blocking name for R<q, so P(R<q)≤2/3 by the genuine one-blocker lemma. Thus the fixed original pair (R,q) is balanced. Hypothesis only about ACTUAL α-common omissions; no assumption about omitted K. In particular q's true base incomparability degree ≥8 leaves at most one such omission, so any q with (in A2/B9) at least five p-only followers for h2 or four actual omissions among native followers for h3 is handled whenever α strongly precedes q. This does not cover two incomparable actual α-common omissions.
+
+
+<a id="a1-b3-twin-h1-eta-comparable-t2"></a>
+## A1/B3同一真短翼：z真在η前、两真X名先于所有D（纸笔）
+
+保两枚真实互不比X名c,d、对侧真Y恰唯一η、真唯一零z且 \(z<\eta\)。所有真实D都等两枚X，故每个η,z皆删后的裸真词都以两X开。冻结其真实后缀；η的初始真恢复隙0..p，\(2\le p\le8\)；在删η后的裸词里z的实际截止k≤7。若z真释放任一X，则每词k≤1，原根下票在η槽j直接合 \(\sum[m-2\min(k,j)]\ge0\)（k1时j0给+1、j1给−1，余0）；另向沿原根上界. 若z与两枚X真不可比，则k≥2。整组实际η恢复的原字数及票为
+\[
+N_1=28p+18,\quad N_2=45p+15,\quad M=N(z<y)=26p-2,\quad Z=60+\sum_{j=2}^p[14\min(k,j)+34].
+\]
+\(N_i\) 是z在裸词第i真X之前；\(Z\le7p^2+41p+12\)，p8因k≤7再减14。若真实X对不平衡，选全原少数先行的真实名c，令 \(G=3N(c\text{ 在另一X后})-2Z\)。置 \(L_v=3N(z<v)-Z,\ U_v=2Z-3N(z<v)\)。各实际组有 \(4L_c-G\ge0\)，由秩1的 \(6N_1\ge Z\) 和秩2的 \(12N_2\ge5Z\)（代真实Z帽，凹二次在区间端点非负）。\(U_y\) 由真原票直接非负，另外
+\[
+16U_c+43L_y=129M-48N_c-11Z\ge743p-1110-77p^2,
+\]
+p2..7端点最小≥68，p8的真上帽修正加154给60。故全原若没有根或X对，\(G>0\) 给固定z/c下界；若L_y≥0则固定z/y，若否由上联合价取固定z/c。真实p,k可混合，绝不按真词换固定对；无t0/1的外推，不计A1/B3整尺寸。
