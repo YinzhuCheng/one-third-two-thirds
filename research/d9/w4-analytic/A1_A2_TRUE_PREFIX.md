@@ -4677,3 +4677,25 @@ Logical replay independently verified 2,642 same-real-pair opposing groups and 2
 
 Thus independently closed locally: **21,765,883 / 31,535,961 (69.02%)**, of which the separately tracked paper union is **8,358,877 / 31,535,961 (26.51%)**. These are true necessary original parent counts; not whole-B9, not global width-four percentages. Later author-only selected runs do not enter the active number. The complete ordered-width-four inventory remains 43/45.
 
+<a id="a1-b9-full-true-stem-arbitrary-support"></a>
+
+### Same genuine three-name B stem, with arbitrary actual C support in B9
+
+This independently checked paper argument removes the shared-support condition from the preceding B9 specialization. Consider original A={a}, private B of size 9 with actual initial stem b<p<s, all three below the other six B names. The original common C is arbitrary, including empty and arbitrary supports: neither p nor s must be a predecessor of any C point. Width and incomparability degree are not used. Here b is the true initial B point and is always below C, by the original A1/B9 entrance. The original isolated-side a is incomparable with all B and below every C, so when a is deleted its legal slots start at the first slot and end immediately before the first actual C, or at the end when C is empty.
+
+For a uniform original exterior word W of B∪C with a deleted, set t=1+# B before first actual C (10 for empty C), E=mean t, and P_j=Pr_unif(t=j). Then 2≤t≤10. Original full probability weights W by t/E, since the true a insertions are all equally counted. Favorable insertion count for specified B name v in an exterior is min(t, rank_B(v)); thus original P(a<v)=E_unif[min(t,rank_B(v))]/E. Literal b rank 1 gives 1/E; literal p rank 2 gives 2/E since t≥2; literal s rank 3 gives (3−P_2)/E. If E≤3 use a/b; if 3≤E≤6 use a/p. If 6≤E≤9 and a/s has lower probability at least 1/3, use it (upper ≤1/2).
+
+Assume no original balanced pair; strict dominant orientations (>2/3) form a total order by the directed three-cycle union bound. Choose one **fixed actual** v, the first among the six true B names above s in that global order. For each other actual tail name w write G={w<v}; then E_unif[t 1_G]<E/3. Restrict the complement to t≥4: since t≤10, 10 Pr_unif(G^c,t≥4)≥E_unif[t1_{G^c,t≥4}]>2E/3−2P_2−3P_3. Hence Pr_unif(G,t≥4)<1−P_2−P_3−(2E/3−2P_2−3P_3)/10. The **capped** favorable slots for this v satisfy pointwise min(t,rank_B(v))≤min(4,t)+1_{t≥4} Σ_w 1_{G_w}; its unweighted numerator is thus strictly below 9−E/3−6P_2−(9/2)P_3. If E>9 this is less than 2E/3. If 6≤E≤9 and the literal s failed its lower, P_2>(9−E)/3; the same upper is less than 5E/3−9≤2E/3. Conversely min(t,rank_B(v))≥(2/5)t pointwise because rank≥4 and t≤10. Therefore one fixed original pair a/v is balanced, completing all true exterior supports. No re-selection of v by word, no fabricated same-law mean and no finite source/certificate. Arbitrary C external dependence is retained under original t weights.
+
+
+**Reallocation on the same true parent denominator.** Keep the previous real geometry and true directed-role aliases. Only the 245 genuine B stem types are relevant. Take precisely the parents of these types failing the *previous* gate, i.e. at least one of their actual C-minima omits s; across H=1,2,3,4 this supplies 490 / 5,975 / 14,285 / 0 true parent profiles, none already in the prior paper union. The 490 in H1 only change grade because H1 was already independently complete. The H2 overlap with the prior paid-only union is 86 and with the remaining selected union is 54; the H3 selected overlap is 311 and its paid overlap is zero. There is no overlap with the residual mixed-only layer. Thus the paper classification increases by 20,750, while the total independently covered union increases by 19,809 (5,835 in H2 and 13,974 in H3). These are local counts of actual necessary parent profiles and not counts of posets or proofs.
+
+| True H | Denominator | Paper | H1 direct | Paid-only first-C base axes | Selected marks | Mixed same-axis net | Independent union | Still open |
+|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1 | 183,381 | 101,289 | 82,092 | 0 | 0 | 0 | 183,381 | 0 |
+| 2 | 1,983,062 | 645,428 | 0 | 164,660 | 164,431 | 1,815 | 976,334 | 1,006,728 |
+| 3 | 10,152,462 | 2,537,707 | 0 | 72,019 | 2,447,133 | 8,212 | 5,065,071 | 5,087,391 |
+| 4 | 19,217,056 | 5,095,203 | 0 | 71 | 10,452,204 | 13,428 | 15,560,906 | 3,656,150 |
+| Total | 31,535,961 | 8,379,627 | 82,092 | 236,750 | 13,063,768 | 23,455 | 21,785,692 | 9,750,269 |
+
+Independent **21,785,692 / 31,535,961 (69.08%)**, separately paper **8,379,627 / 31,535,961 (26.57%)**. The same 9,925 audited selected roles underlie the selected layer; lower selected/paid counts here are transfers to paper, not withdrawals. C-empty stays separate; no whole B9 grade change.
