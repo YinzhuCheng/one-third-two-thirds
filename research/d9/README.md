@@ -932,6 +932,9 @@ for(let ell=1;ell<=5;ell++)console.log([ell,solve(ell)]);
 
   **A1/B9真自由根分量S的纸笔整守卫。** 真B在固定首两名b,p之后分成完全真无跨边的S/T，S非空真唯一极小s₀、T非空，所有实际C的B祖都在\(\{b,p\}\cup S\)。[真实S∪C原内词与T自由洗牌](https://github.com/YinzhuCheng/one-third-two-thirds/blob/22dc92397b34813cebc2445a1f245a7b7288c120/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-free-s-supported-component)的每真孔平均占用 \(g=|T|/(|S|+|C|+1)\)，原a/s₀有恒定真均值3+g（p晚于首C少数词恰2）。主价与真实短C边端及s6真宽度簇均独审，允许C任变支持而全漏T。不是整体A1/B9。
 
+
+  **A1/B9同一真锚的末例外与小支持并集（两条纸笔门）。** 在B真正唯一第二p时，[严格祖恰b,p的两固定锚](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b5c7e34e22d3ef767cfd85b0db9ce63ae53dc686/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-rank3-terminal-exceptions)可用真实终缀的槽钱：若至多一枚真C非全支持，锚各至少三真实B后继；若至多两枚，锚各至少四后继而两例外的实际支持完全任意（两锚都可漏同一／两例外），或各至少三且两例外按每锚删回后各有至少四真实B前驱；若真三例外，则每个固定锚真至少四后继且至少一个真例外在删这枚锚后仍真等≥七枚B。实际末槽8的附加真缀权保留，非任意三例外。由联合上票及两锚的实际并祖集，选同一全原固定比较。另一条[实际非空C所等B祖的真实并集大小至多3](https://github.com/YinzhuCheng/one-third-two-thirds/blob/b5c7e34e22d3ef767cfd85b0db9ce63ae53dc686/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b9-actual-support-union-at-most-three)则任真实B内形、任C内序，不假存在真实无跨边S/T；用真实单向共支持、单C仅等b,p时的固定强序首名及加权唯一后继删回。只收原真实守卫，不计整A1/B9。
+
   **A1/B3真无零h0，X恰五名对照Y真短二链。** [统一真五实名强序与有限原卷积](https://github.com/YinzhuCheng/one-third-two-thirds/blob/232dfe3208dae9862a387f8e36dd963a90893f02/research/d9/w4-analytic/A1_A2_TRUE_PREFIX.md#a1-b3-twin-h0-x5-short-chain-exact)允许真实X任内部关系及任真实D；原12870真彩字、4620个真实截帽池、21个固定强序，精确最大−65217，不枚举旧X内形键。与上述真唯一min纯母可重叠，非整个A1/B3。
 
 
