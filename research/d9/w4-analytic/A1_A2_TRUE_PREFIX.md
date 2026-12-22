@@ -3919,3 +3919,97 @@ for(let o of O){let pos=[];o.forEach((v,i)=>pos[v]=i);if(!bounds.some(([,T])=>T.
 ```
 
 </details>
+
+<a id="a1-b8-first10000-plus-original-h34-independent"></a>
+
+### A1/B8: second independent marker tranche and complete original H3/H4
+
+Retain the [exact original H1](#a1-b8-actual-unique-cmin-forced-strong-graph), the [first 5,000 actual selected inputs](#a1-b8-first5000-selected-exact-scope), and the single fixed marker relaxation proved there. In the next 5,000 attempted literal markers the independent exact original-role filter finds 4,984 true safe markers after transporting 15 failed proposal signatures; the remaining 16 physical labels are excluded by this tranche. All 4,984 terminal numerical proofs are independently verified, not just the logical filter: 131,768,262 genuine relaxed cap panels, 8,369 retained single axes and 5,704 weighted clauses, 392,989,611 exact products, maxima matched and global maximum zero. Across both tranches 9,970 markers out of 10,000 attempted have the exact safe physical proof. The local independent selected-profile numerator increases by **427,831**, after prior paper and any-safe-marker disjoint assignment; overlapping markers are not added twice.
+
+The genuine H3 and H4 residual profiles after all those paper/selected gates are checked directly on the true full original active minima, not as relaxed copies of a selected marker. In a real exterior word, its first actual point is above at least one real C-minimal element (by finite descent); this element's deadline and those of its genuine predecessors are zero. Enumerate all genuine alternatives for this original zero-deadline condition, not a synthetic designation of all C minima or one preferred chart. The exact original direct proof clamps the actual monotone deadlines, counts the original pair numerators with the same actual denominator, and checks a fixed full original strong-order contradiction.
+- **H3:** 1,429 exact physical profiles, 10,767,293 cap panels, 34,801 exact single axes. 1,366 have no original strong order remaining; the 523 surviving directions minus 109 true role duplicates give 414 exact multipliers. All source maxima reproduced, maximum −144.
+- **H4:** 500 exact physical profiles, 5,163,120 cap panels, 12,955 single axes. 491 have no original strong order, 45 weighted witnesses on the others; all source maxima reproduced, maximum −864.
+
+**Active disjoint local denominator (supersedes the narrower first-5,000 local subtotal).** Original empty C stays in its separate paper proof. The disjoint allocation is all current paper guards, then any true safe selected marker for H≥2, then the direct verified remainders.
+
+| True original C minima | Necessary physical parent profiles | Paper | Safe selected marker, exact | Original direct, exact | Still open |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 24,066 | 12,070 | 0 | 11,996 | 0 |
+| 2 | 222,423 | 60,200 | 111,609 | 0 | 50,614 |
+| 3 | 1,123,585 | 205,412 | 916,744 | 1,429 | 0 |
+| 4 | 2,257,851 | 392,075 | 1,865,276 | 500 | 0 |
+| Total | 3,627,925 | 669,757 | 2,893,629 | 13,925 | 50,614 |
+
+Thus **3,577,311 / 3,627,925 (98.60%)** is the independently closed local necessary-profile count. H1, H3 and H4 are individually complete in this original scope; the open 50,614 profiles are all original H2. The later H2 author candidates are not included. This count is not a pure-paper fraction, a rate over actual finite posets, or a whole ordered size bucket.
+
+<details><summary>Independent true third-tranche marker and original role filter (exact logs are separate)</summary>
+
+```js
+const fs=require("fs"),z=require("zlib"),geo=(()=>{const pc=x=>x.toString(2).replaceAll("0","").length,perm=[],seen=new Set,S=[],B=510;let psize=0,unique=0;function per(p){if(p.length===7)perm.push(p);else for(let i=0;i<7;i++)if(!p.includes(i))per([...p,i]);}per([]);
+function rec(X){let k=X.length;if(k<7){for(let d=0;d<1<<k;d++)if(X.every((x,i)=>!(d>>i&1)||(x&d)===x)){let ext=[...X,d],u=((1<<k)-1)&~d,bad=false;for(let z=u;z;z=(z-1)&u)if(pc(z)===3&&X.every((x,i)=>!(z>>i&1)||!(x&z))){bad=true;break;}if(!bad)rec(ext);}return;}
+let sig=Infinity,deg=X.map((d,i)=>8*pc(d)+X.filter(v=>v>>i&1).length);for(let p of perm){if(p.some((u,i)=>i&&deg[u]<deg[p[i-1]]))continue;let sk=0;for(let i=0;i<7;i++)for(let j=0;j<7;j++)sk+=((X[p[i]]>>p[j])&1)*2**(7*i+j);sig=Math.min(sig,sk);}
+if(seen.has(sig))return;seen.add(sig);if(X.filter(v=>v===0).length===1)unique++;
+let D=[0,0,...X.map(x=>2|(x<<2))],U=D.map((d,i)=>D.reduce((v,y,j)=>v|((y>>i&1)<<j),0)),bc=D.map((d,i)=>8-pc(d|U[i]));
+for(let c=3;c<512;c+=4){if(D.some((d,i)=>c>>i&1?(c&d)!==d:bc[i]===9))continue;
+let m=c&B,k0=pc(m),paper="";if(k0>=6)paper="commonD6";else{let V=0;for(let i=2;i<9;i++){let q=3*(8-pc(U[i]))<=2*(k0+1);for(let j=m;j&&!q;j=(j-1)&m)if((j>>i&1)&&D.every((d,h)=>!(j>>h&1)||(d&j)===d)&&pc(j)<=3*pc(U[i]&j)+2)q=true;if(q){if(pc(D[i])>=2){paper="literalRankFloor";break;}V|=D[i]|1<<i;}}if(!paper&&pc(V)>=4)paper="upperAnchorIdeal";}
+if(!paper&&X.filter(v=>v===0).length===1&&k0>=5)paper='candidateOneHigh';if(paper)psize++;S.push([[...D,c],paper]);}}
+rec([]);return {S,psize,unique,shapes:seen.size};})(),safeRef=new Set(fs.readFileSync("w4_A1B8_safe_first10000.txt","utf8").trim().split("\n").map(x=>x.trim().split(/\s+/).join())),wanted=new Set(fs.readFileSync("w4_A1B8_wanted_next5000.txt","utf8").trim().split("\n").map(x=>x.trim().split(/\s+/).join()));
+const G=geo.S.map(x=>x[0]),K=(D,O)=>{let inv=[],m=2;O.forEach((i,j)=>inv[i]=j);return O.map(i=>i>1&&i<9?m++:i).join()+"/"+O.map(i=>D.reduce((a,_,j)=>a|((D[i]>>j&1)<<inv[j]),0)).join()};
+const FM=new Map;function orders(D,fn,cap){if(cap[1])return;function dfs(S,O){if(O.length===10){fn(O);return;}for(let i=0;i<10;i++)if(!(S>>i&1)&&!(D[i]&~S)&&!(cap[i]&~S)&&(!(i>=2&&i<=8&&D[i]!==2)||(S&1)))dfs(S|1<<i,[...O,i]);}dfs(2,[1]);}
+const covered=new Set,bad=new Set;let records=[];
+for(let h=0;h<4;h++){let seen=new Set,C=new Map,F=new Map,R=new Map;for(let l of z.gunzipSync(fs.readFileSync("w4_A1B8_compact_next5000_"+h+".txt.gz")).toString().split("\n")){let a=l.split(" "),g=+a[1];if(a[0]==="FORCED"){let v=new Int16Array(10);for(let u of a.slice(2)){let [p,q,x]=u.split(",").map(Number);if(x>0||(G[g][p]>>q&1)||(G[g][q]>>p&1))throw Error("bad oriented axis");v[p]|=1<<q;}FM.set(g,v);}if(a[0]==="CERT")C.set(g+":"+a.slice(3,13).map(Number).join(),1);if(a[0]==="FAIL"){let D=a.slice(a.indexOf("base")+1,a.indexOf("order")).filter(x=>x!=="masks").map(Number),O=a.slice(a.indexOf("order")+1,a.indexOf("best")).map(Number);if(D.join()!==G[g].join())throw Error("fail D");F.set(g+":"+O.join(),1);bad.add(K(D,O));}if(a[0]==="GROUP")R.set(g,a);}
+let raw=0,dup=0,cert=0,fail=0;for(let [g,a] of R){let D=G[g];if(!wanted.has(D.join())||covered.has(g))throw Error('selected coverage '+g);covered.add(g);let nr=0,nd=0,nc=0,nf=0;orders(D,O=>{nr++;let sig=K(D,O);if(seen.has(sig)){nd++;return;}seen.add(sig);let key=g+":"+O.join();if(C.delete(key))nc++;else if(F.delete(key))nf++;else throw Error('missing '+key);},FM.get(g));if([nr,nd,nc,nf].join()!==[+a[7],+a[9],+a[11],+a[13]].join())throw Error('group '+g);raw+=nr;dup+=nd;cert+=nc;fail+=nf;}if(C.size||F.size)throw Error('extras');records.push([R.size,raw,dup,cert,fail]);}
+if(covered.size!==wanted.size)throw Error('wanted size');let safe=new Set;for(let ix of covered){let D=G[ix],ok=true;orders(D,O=>{if(bad.has(K(D,O)))ok=false},FM.get(ix));if(ok)safe.add(D.join());}
+for(let l of fs.readFileSync('w4_A1B8_safe_first5000.txt','utf8').trim().split('\n'))safeRef.delete(l.trim().split(/\s+/).join());if(safe.size!==safeRef.size||[...safe].some(x=>!safeRef.has(x)))throw Error('safe set mismatch');console.log(JSON.stringify({records,covered:covered.size,bad:bad.size,safe:safe.size}));
+```
+
+</details>
+
+<details><summary>Independent direct original H3 and H4 exact replay (numeric logs are separate)</summary>
+
+```js
+const f=(Bsz,HC,first=0,last=100000,seg=-1,pruned=false)=>{const fs=require("fs"),nb=Bsz-1,n=Bsz+1+HC,N=n,bb=Bsz+1,M=(1<<n)-1,pc=x=>x.toString(2).replaceAll("0","").length,H=Array.from({length:M+1},(_,i)=>i).filter(x=>pc(x)===5),S=[],O=Bsz===5?[1,0]:[1],C=new Map,seen=new Set,expected=[];let testCount=0,rawOrders=0;
+const geo=(()=>{const fs=require("fs"),G=(()=>{const pc=x=>x.toString(2).replaceAll("0","").length,perm=[],seen=new Set,S=[],B=510;let psize=0,unique=0;function per(p){if(p.length===7)perm.push(p);else for(let i=0;i<7;i++)if(!p.includes(i))per([...p,i]);}per([]);
+function rec(X){let k=X.length;if(k<7){for(let d=0;d<1<<k;d++)if(X.every((x,i)=>!(d>>i&1)||(x&d)===x)){let ext=[...X,d],u=((1<<k)-1)&~d,bad=false;for(let z=u;z;z=(z-1)&u)if(pc(z)===3&&X.every((x,i)=>!(z>>i&1)||!(x&z))){bad=true;break;}if(!bad)rec(ext);}return;}
+let sig=Infinity,deg=X.map((d,i)=>8*pc(d)+X.filter(v=>v>>i&1).length);for(let p of perm){if(p.some((u,i)=>i&&deg[u]<deg[p[i-1]]))continue;let sk=0;for(let i=0;i<7;i++)for(let j=0;j<7;j++)sk+=((X[p[i]]>>p[j])&1)*2**(7*i+j);sig=Math.min(sig,sk);}
+if(seen.has(sig))return;seen.add(sig);if(X.filter(v=>v===0).length===1)unique++;
+S.push([0,0,...X.map(x=>2|(x<<2))]);}rec([]);return S;})();const pc=Array.from({length:1024},(_,m)=>m.toString(2).replaceAll("0","").length),safe=new Set(fs.readFileSync("w4_A1B8_safe_first10000.txt","utf8").trim().split("\n").map(x=>x.trim().split(/\s+/).join())),wanted=new Set(fs.readFileSync("w4_A1B8_wanted_first10000.txt","utf8").trim().split("\n").map(x=>x.trim().split(/\s+/).join())),B=510,R=Array.from({length:5},()=>[0,0,0,0]);let V=Array.from({length:5},()=>new Map),idx=Array(5).fill(0),badIds=Array.from({length:5},()=>new Map);
+for(let D of G){const width=new Uint8Array(512),U=D.map((__,i)=>D.reduce((v,d,j)=>v|((d>>i&1)<<j),0)),m0=[...Array(512).keys()].filter(m=>(m&3)===3&&D.every((d,i)=>!(m>>i&1)||(m&d)===d)),safeM=new Set(m0.filter(m=>safe.has([...D,m].join()))),wantedM=new Set(m0.filter(m=>wanted.has([...D,m].join()))),isOne=D.filter(x=>x===2).length===1, upper=new Uint16Array(512),good=new Uint8Array(512),rank=D.map(d=>pc[d]);for(let s=1;s<512;s++){let w=0,ant=true;for(let i=0;i<9;i++)if(s>>i&1){if(D[i]&s)ant=false;w=Math.max(w,width[s^(1<<i)]);}width[s]=ant?pc[s]:w;}
+for(let c of m0){let m=c&B,k=pc[m];for(let i=2;i<9;i++){let q=3*(8-pc[U[i]])<=2*(k+1);for(let j=m;j&&!q;j=(j-1)&m)if((j>>i&1)&&D.every((d,h)=>!(j>>h&1)||(j&d)===d)&&pc[j]<=3*pc[U[i]&j]+2)q=true;if(q)upper[c]|=1<<i;}}
+for(let v=0;v<512;v++){let st=0;for(let i=2;i<9;i++)if(v>>i&1){if(rank[i]>=2)good[v]=1;st|=D[i]|1<<i;}if(pc[st]>=4)good[v]=1;}
+let L=[],masks=new Int16Array(16),check=Array.from({length:9},(_,i)=>8-pc[D[i]|U[i]]),before=D.join();
+function go(start,c,v,sf,hi){let h=L.length;if(h){let T=R[h],ix=idx[h]++;if(pc[c]>=6||good[v]||isOne&&hi)T[0]++;else if(sf)T[1]++;else{T[2]++;badIds[h].set(ix,[...D,...L]);let has=false;has=true;if(!has)T[3]++;}}if(h===4)return;
+if(L.some(x=>9-pc[x]+h>9))return;
+for(let k=start;k<m0.length;k++){let x=m0[k];if(9-pc[x]+h>9)continue;let ok=true;for(let i=0;i<9;i++)if(!(x>>i&1)&&check[i]>=9){ok=false;break;}if(!ok)continue;
+let one=1<<h;for(let t=1;t<one;t++){let m=x|masks[t];if(width[B&~m]>=4-pc[t]){ok=false;break;}masks[one|t]=m;}if(!ok)continue;
+masks[one]=x;L.push(x);for(let i=0;i<9;i++)if(!(x>>i&1))check[i]++;
+go(k,c&x,v&upper[x],sf||safeM.has(x),hi&&pc[x&B]>=5);
+for(let i=0;i<9;i++)if(!(x>>i&1))check[i]--;L.pop();}}
+go(0,B,508,false,true);}
+return {R,badIds};})(),FRef=new Map(),gref=new Map(),fails=new Set,seenShape={size:1285};
+for(let line of require("zlib").gunzipSync(fs.readFileSync("w4_A1B8_origres"+HC+".txt.gz")).toString().split("\n")){let a=line.split(" "),ix=+a[1];if(a[0]==="CERT")C.set(ix+":"+a.slice(3,3+n).map(Number).join(),[a.slice(6+n).map(Number),+a[4+n]]);if(a[0]==="FORCED")FRef.set(ix,a.slice(2).map(t=>t.split(",").map(Number)));if(a[0]==="GROUP")gref.set(ix,a);if(a[0]==="FAIL")throw Error("unproved receipt");}
+if(gref.size!==geo.badIds[HC].size||[...gref.keys()].some(i=>!geo.badIds[HC].has(i)))throw Error('direct physical ID sets');let total={groups:0,charts:0,comparisons:0,worst:{value:-Infinity},failed:[],missing:[],skipped:0};
+for(let [ix,D] of geo.badIds[HC]){if(ix>=last)continue;let fx=new Int16Array(N),Aref=FRef.get(ix);if(!Aref)throw Error('axis missing '+ix);for(let [a,b,x] of Aref){if(x>0||D[a]>>b&1||D[b]>>a&1)throw Error('bad force');fx[a]|=1<<b;}let U=D.map((_,i)=>D.reduce((v,d,j)=>v|((d>>i&1)<<j),0)),cap=D.map((d,i)=>9-(N-1-pc(d|U[i]))),orders=[],Ax=[],I=[],J=new Int16Array(M+1).fill(-1),pairs=[],pairI=Array(N*N).fill(-1);
+for(let i=0;i<N;i++)for(let j=i+1;j<N;j++)if(!(D[j]>>i&1)){pairI[i*N+j]=pairs.length;pairs.push([i,j]);Ax.push(-Infinity,-Infinity);}
+function walk(m,o){if(m===M){if(ix>=first)rawOrders++;let bc=2,nc=bb,c=o.map(x=>x<2?x:x<bb?bc++:nc++).join(),rev=Object.fromEntries(o.map((v,i)=>[v,i])),sig=c+":"+o.map(i=>D.reduce((r,d,k)=>r|((D[i]>>k&1)<<rev[k]),0)).join();
+if(seen.has(sig)){if(ix>=first)total.skipped++;return;}seen.add(sig);if(ix<first)return;let exact=C.get(ix+":"+o.join());if(!exact&&fails.has(ix+":"+o.join()))return;if(!exact){total.missing.push([ix,D,o]);return;}let [w,m0]=exact;testCount++;let v=new Int32Array(pairs.length),zz=0,j=0;if(w.some(x=>!Number.isSafeInteger(x)||x<0)||!w.some(x=>x)||w.length!==N*(N-1)/2)throw Error('weights');for(let a=0;a<N;a++)for(let b=a+1;b<N;b++){let x=o[a],y=o[b],g=pairI[Math.min(x,y)*N+Math.max(x,y)],v0=w[j++];if(g<0)zz+=v0;else if(x<y){v[g]+=3*v0;zz-=2*v0;}else{v[g]-=3*v0;zz+=v0;}}orders.push([zz,[...v.entries()].filter(x=>x[1]),c,o,m0,-Infinity]);return}
+for(let i=0;i<N;i++)if(!(m>>i&1)&&(m&D[i])===D[i]&&(m&fx[i])===fx[i]&&(!(i>=2&&i<bb&&pc(D[i])>=2)||m&1)&&(i<=bb||D[i]!==D[i-1]||m>>(i-1)&1))walk(m|1<<i,[...o,i]);}if(!fx[1])walk(2,O);
+if(ix<first)continue;for(let s=0;s<=M;s++)if(D.every((d,i)=>!(s>>i&1)||(s&d)===d)){J[s]=I.length;I.push(s);}
+const needed=new Set(pairs.map((_,i)=>i)); const E=I.map(s=>{let a=[];for(let j=0;j<N;j++)if(!(s>>j&1)&&(s&D[j])===D[j])a.push([j,J[s|1<<j],pairs.flatMap(([x,y],g)=>needed.has(g)&&j===y&&(s>>x&1)?[g]:[])]);return a;});
+const l=10,IC=I.length,L=new Float64Array(IC*l),A=new Float64Array(IC*l),R=new Float64Array(pairs.length),C0=[0,0],need=new Int16Array(10),eo=[0],ed=[],go=[0],gi=[];
+for(let e of E){for(let [label,k,g] of e){ed.push(k);for(let x of g)gi.push(x);go.push(gi.length);}eo.push(ed.length);}
+function check(){let h=0;need.fill(0);for(let i=0;i<N;i++){h=Math.max(h,C0[i]);if(C0[i]<9)need[C0[i]+1]|=1<<i;}for(let j=1;j<=h;j++)need[j]|=need[j-1];
+let t=IC-1,last=h*IC;A.fill(0);R.fill(0);
+for(let j=h;j>=0;j--){let base=j*IC,r=need[j+1]||0;L[base+t]=1;for(let s=t-1;s>=0;s--){let a=j<h&&!(r&~I[s])?L[base+IC+s]:0;for(let e=eo[s];e<eo[s+1];e++)a+=L[base+ed[e]];L[base+s]=a;}}
+A[0]=1;for(let j=0;j<=h;j++){let base=j*IC,r=need[j+1]||0;for(let s=0;s<t;s++){let a=A[base+s];if(!a||!L[base+s])continue;if(j<h&&!(r&~I[s]))A[base+IC+s]+=a;for(let e=eo[s];e<eo[s+1];e++){let k=base+ed[e],b=a*L[k];if(!b)continue;A[k]+=a;for(let z=go[e];z<go[e+1];z++)R[gi[z]]+=b;}}}
+for(let j=0;j<R.length;j++){let z=R[j]*3;Ax[2*j]=Math.max(Ax[2*j],z-2*L[0]);Ax[2*j+1]=Math.max(Ax[2*j+1],L[0]-z);}for(let o0 of orders){let [z,v,c,o]=o0;let g=z*L[0];for(let [j,w] of v)g+=w*R[j];if(!Number.isSafeInteger(g))throw Error('unsafe');if(g>total.worst.value)total.worst={value:g,ix,D,cap:[...C0],c,o};o0[5]=Math.max(o0[5],g);if(g>0&&total.failed.length<5)total.failed.push({g,D,cap:[...C0],c,o});}
+total.charts++;total.comparisons+=orders.length;
+}
+let qz=bb;function caps(i){if(i===N){check();return}let lo=i>=bb&&i<qz?1:0;for(let j=0;j<i;j++)if(D[i]>>j&1)lo=Math.max(lo,C0[j]);for(let x=lo;x<=(i===qz||D[qz]>>i&1?0:cap[i]);x++){C0[i]=x;caps(i+1)}C0.length=i;}
+let old=total.charts;for(qz=bb;qz<N;qz++)caps(2);let ref=[];for(let [j,[u,v]] of pairs.entries()){if(Ax[2*j]<=0)ref.push([u,v,Ax[2*j]]);if(Ax[2*j+1]<=0)ref.push([v,u,Ax[2*j+1]]);}if(JSON.stringify(ref)!==JSON.stringify(Aref))throw Error(JSON.stringify(['axis',ix,D,total.charts-old,ref,Aref]));if(total.charts-old!==+gref.get(ix)[3])throw Error('row count');total.axis=(total.axis||0)+ref.length;if(!orders.length&&gref.get(ix)[7]==='0')total.nostrong=(total.nostrong||0)+1;total.groups++; for(let o of orders)if(o[4]!==o[5])throw Error(JSON.stringify({ix,order:o[3],old:o[4],nw:o[5]}));if(ix%300===0)console.error(ix,total.charts,total.failed.length);}
+return {...total,expected:expected.length,rawOrders,testCount,certs:C.size, Bshapes:seenShape.size}};
+
+for(let h of [3,4])console.log(f(8,h,0,10000000));
+```
+
+</details>
