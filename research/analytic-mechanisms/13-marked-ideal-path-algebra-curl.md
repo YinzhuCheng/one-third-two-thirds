@@ -4173,3 +4173,24 @@ Consequently either some actual p_l and j is a balanced pair chosen from these f
 
 For a=3, H=0,1,2,3 gives the familiar exact global mixtures for p2: 1/2,2/3,1,1; and p3:1/4,1/3,1/2,1. If p2 strong before j while p3 strong after, those would force P(H≥2)>P(H=0)/2 and simultaneously 2P(H=2)+8P(H=3)<P(H=0), contradiction; the general adjacent-ratio proof is simpler and width-free. No selection of the sign or pair within a conditional chart. No new source count.
 
+---
+
+## 1885 — exact effective nested interval geometry for genuine free-window insertion
+
+Generalizes1865 (common-left prefix) and1881 (slot activation) to *two-sided expanding nested genuine windows*. Fix a complete retained named word. Restore mutually incomparable named labels whose legal insertion windows in that original retained word are contiguous original slots I_i=[ℓ_i,u_i], totally ordered by actual inclusion. Sort in increasing inclusion, I_1⊆...⊆I_n, keeping exact names and original comparison directions. True previous labels lie in new actual window, so exactly b_i=a_i+i−1 possible slots, a_i=u_i−ℓ_i+1; uniform independent choices give original uniform genuine restoration. No width/degree assumption. This requires actual nested legal windows, not just nesting guessed from upper caps when lower releases differ.
+
+Let Φ_i=∏_{k<i}(1+1/b_k), h_i=b_i/Φ_i. At each actual window expansion i−1→i let d_i^−=ℓ_{i−1}−ℓ_i (new original slots on left), d_i^+=u_i−u_{i−1} (new on right). Both nonnegative. Define effective left endpoint g_1=0, g_i=g_{i−1}−d_i^−/Φ_i. Then
+h_i−h_{i−1}=(d_i^−+d_i^+)/Φ_i,
+so effective real intervals J_i=[g_i,g_i+h_i] are nested exactly in the same orientation: actual left expansion moves effective left boundary d_i^−/Φ_i, actual right expansion moves effective right boundary d_i^+/Φ_i. This is a length-preserving-at-initial-step transformation with new slot scale depending only on real activation time.
+
+For i<j, let R be actual rank of marked i within current legal window, meaning number of legal slots strictly before it. Immediately after restore i this rank uniform1..b_i, mean(b_i+1)/2. Each subsequent real left expansion before step k adds d_k^− to R deterministically (new original slots empty; all previous restored labels in old nested window). Inserting k then increments R with probability R/b_k, multiplying conditional expected rank by(1+1/b_k). Therefore after normalizing by Φ the initial expected marked rank is
+((b_i+1)/2)/Φ_{i+1}=h_i/2,
+and each actual left expansion adds exactly d_k^−/Φ_k; insertion update itself preserves normalized expectation. Just before restore j,
+E[R_i relative J_j]/Φ_j = h_i/2+Σ_{i<k≤j}d_k^−/Φ_k = h_i/2+g_i−g_j.
+Probability j precedes i equals expected number of legal slots before i divided by b_j. Consequently exact
+P(j before i)= (g_i−g_j+h_i/2)/h_j.
+This is precisely the comparison probability for independent uniforms Y_i∼Unif(J_i), Y_j∼Unif(J_j), because J_i⊆J_j and hence Pr(Y_j<Y_i |Y_i)=(Y_i−g_j)/h_j. **All genuine pair margins of a nested free-window restoration simultaneously equal those of uniform real effective nested windows.** It is a pairwise representation only; the actual joint marked-word law retains rank correlations and must use genuine operators for higher events.
+
+Equivalent original-cell picture: each literal original slot cell j activates at first true nested window containing it, step t0(j). Give that cell effective length 1/Φ_{t0(j)}; concatenate cells in genuine retained order, choosing coordinate0 at initial left edge. Effective interval J_i is the union of effective cells active by step i, with total h_i by the exact same activation lengths; the originally active cells have length1. Any fixed retained point whose boundary lies within true I_i then has exact comparison probability against mark i equal to the corresponding effective position's relative length in J_i, since each active elementary cell hit marginal is its effective length divided by h_i (proof as1881, now active set nested on both sides). If retained point outside current actual window, comparison deterministic.
+
+Hence any fixed signed score inequality depending only on pair margins of genuinely nested independent uniform real windows can be transferred to this original discrete poset fiber with the exact effective endpoints and actual completion weight. This offers a concrete bridge from lower-width true slot/rank mechanisms to upper-width Gamma/window comparisons: it does not assume actual discrete joint independence, nor that arbitrary two interval windows are nested, nor that transformed endpoints obey a chosen extra parameter bound without proof. Real width, incomparability degree, and full original no-omission are separately required for a D9 application. Common left expansions zero recovers1865 effective prefix scale; common identical windows all h equal and g equal recover exchangeability. No new historical family/grade count.
