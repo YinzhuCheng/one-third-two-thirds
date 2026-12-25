@@ -10445,3 +10445,342 @@ T4 means r=1 and value−1. T5 r≥1 gives≤−1/2. T6 s=3: if t absent, v isol
 
 Thus weighted conditional raw fixed score ≤0 for every actual deleted-prefix/suffix sector under its original v choice. Summing with their actual positive deleted-word multiplicities yields full original contradiction. The original 1270 listed twelve representative scores and 36 maxima are no longer needed, even as structural finite signs. This is a true complete substitute for unique actual second A1/B6 under width guard, not a new historic group denominator. It applies whenever all original hypotheses above hold; no claim for two/three true heads or W5. Independent mathematical root audit: FULL PASS.
 
+
+
+## Actual complement C8474 full q0 m=0,1 strict original OR
+
+Actual B edges 0<1,0<3,0<4,1<3,2<3; true B width3, so at most one actual zero c by width4. Actual a incomparable B, b below all B, all genuine common exterior retained. Actual m0 fixed Sa0 previously signed in 1437pt, pin22047a70f11901cfb6499b438e9d71ce8d812298. Independent enumeration of the 11 actual B orders gives 01234,01243,01423,02134,02143,02413,04123,04213,20134,20143,20413. Inserting solezero c in each of the six globally fixed strong-order slots yields 66 distinct original orders. No physical cap table involved. The actual q0 original OR: c or2 first (26), five residual B words 01234/01243/01423/04123/04213 starting0 with c not first (25), B02134 five, B02413 five, and B02143 five remaining slots separately 0214c3/02143c,021c43,0c2143,02c143 (2+1+1+1). Exact total26+25+5+5+2+1+1+1=66; independent canonical strong-word scope reconstruction checks no overlap or omission. All original fixed comparisons are retained within each of these real global guard classes, with actual physical exterior restoration and all names. The prior structured finite 1437pv backup and superseded normalized proofs are not bearing. Final 1437py actual two-anchor direct donor has root + independent 1755 FULL PASS. No historical source denominator or whole W4 grade change.
+
+# C8474 m1 actual strict short-suffix single-tail insertion donor proof, J0 and J2 (0257)
+Actual graph and true restoration as 0238. Original q0 a→all B, fixed J_u=2Sa0+3S_{u,2}, u=1 or4, only used when u→2 original strong. This is a new direct rank-capacity donor proof, no cap-order polynomial, rank-support maxima, or cap-profile checks. Covers 5 B strong orders starting0 (1→2 four, 4→2 includes one further), each five c-after0 placements =25 strong-direction words, not source count.
+
+## Actual one-label tail insertion
+Use true 11 B literal words and six c placements (66 actual literal words), genuine C′ retained, same true initial n0>=1. For each actual full literal word w and prefix n0, raw restoration A=2+r, r=min(n0,rank-before c), r0=min(n0,rank-before0), Sa0=A−3(r−r0)_+, S_{u,2}=A*(1 forward,-2 reverse). Sum fixed J_u over all compatible literal prefixes for each tail suffix. Call coefficient C(s). Actual suffix count N(s) uses nondecreasing positive true slots and cap bounds, every actual literal tie order separately. Exact short suffix identities below follow directly from this 66-word rank formula (no cap values evaluated).
+Every positive C(s) has label2 in suffix. Actual 2<3 forces label3 also in suffix. For each base suffix t without2, group its own coefficient C(t) and all possible distinct suffixes obtained by inserting actual 2 before3. Because 2 has no other B predecessor or successor, all those are actual valid literal order placements; deletion of2 from a tail word gives legal base suffix (2 may move to the initial prefix before3). For each fixed allowed positive-slot assignment of base t, each 2-insertion slot must be in inclusive weak interval between the adjacent literal positions, truncated by K2<=4, and must be before actual label3 (ties literal distinct). This exact grouping partitions all tail suffix count contributions. If all insertion coeffs nonpositive and C(t)<=0, group nonpositive automatically.
+
+## Small literal coefficient classes and common slot bound
+List all classes with at least one positive insertion coefficient. Each C(t) and insertion coefficient pattern is exact short literal prefix identity. Let u=1 (J0) or u=4 (J2); a positive coeff always after u when u present. k is number insertion positions before u, ℓ after u and before3, with coeffs −b in all first k, +a in all last ℓ. If u absent, all positions before3 have +a. For u present with slot T=t_u: if K2<T positive positions impossible; if K2≥T, total negative insertion count is exactly T+k−1 (sum of inclusive weak intervals from slot1 to T), and positive ≤K2−T+ℓ (possibly cut by actual slot3). So group coefficient for each fixed base slot assignment is at most C(t)+a(4−1+ℓ)−bk, since T≥1; sharper T-bound used for length4 with 0. For u absent with ℓ total positions, total ≤K2+ℓ−1 ≤3+ℓ; group≤C(t)+a(3+ℓ).
+
+Exact class identities for positive insertion groups:
+* u absent, t=3: C=-532,a=68,ℓ1; reserve≥260.
+* u absent, t=3c or c3: C=-210,a=14,ℓ≤2, strict.
+* u absent, t is two marks 3 and other of {1,4} (not u): C=-132,a=27,ℓ1 or2. ℓ1 gives reserve24; ℓ2 gives at most+3.
+* u absent, t is three marks c,3 and other of {1,4}: C=-63,a=8,ℓ≤3, reserve≥15.
+* u present, t=u3: C=-258,b54,a27,k1,ℓ1, strict.
+* u present, three marks including c (u,3,c): C=-108,b28,a8,k>=1,ℓ≤2, strict.
+* u present, three marks without c (1,3,4): C=-96,b26,a19,k>=1,ℓ≤2, reserve≥27.
+* u present, four marks without0 (1,3,4,c): C=-50,b18,a9,k>=1,ℓ≤3, reserve≥14.
+* u present, four marks withoutc (0,1,3,4): C=-20,b8,a10,k>=2,ℓ≤2. k>=3 forces ℓ≤1 so strict (−20+40−24<0). k2 cases handled next.
+All other base suffix groups and their insertion coefficients have no positive coeff, and C(t)<=0. These identities can be checked from the actual 66-word prefix formula; no other cap order or sign table. For exact positive base word membership:
+u1: 3;13;34,3c,43,c3;134,13c,143,1c3,34c,3c4,413,43c,4c3,c13,c34,c43;0134,0143,0413,134c,13c4,143c,14c3,1c34,1c43,413c,41c3,4c13,c134,c143,c413.
+u4: 3;13,3c,43,c3;13c,143,1c3,413,43c,4c3,c13,c43;0143,0413,143c,14c3,1c43,413c,41c3,4c13,c143,c413.
+
+## Residual donors, all same actual slot law
+u1: base43 residual ≤3 per base slot assignment. N(43)≤K3 N(4)≤6N(4) by forgetting3. Actual base4 has C(4)=-216, no 2-tail insertion because3 not tail. Pays residual ≤18N(4) with room. u4 mirror base13 residual ≤3 per assignment, N(13)≤K1 N(3)≤5N(3); use untouched base3 reserve≥260N(3), pays15N(3).
+Length4 with0 and k2 (exactly base0134 and0143 for u1, base0413 for u4): u slot T is first after0. For ℓ1, sharper group coefficient ≤−20+10(K2−T+1)−8(T+1)=10K2−18T−18; for ℓ2 equals 10K2−18T−8. Hence positive only at integer T=1, and maxima4 (ℓ1),14 (ℓ2). Necessarily 0 slot=1 (because 0 before u and slots start1), or none if K0=0. Forget0 from base word, mapping to respective t'=134,143,413; same remaining slots, unique 0-slot extension if positive. For donor t' (three B marks 1,3,4), coefficient C=-96, k1, b26,a19, ℓ1 or2; retained slot T=1 gives reserve≥46 (ℓ1) or27 (ℓ2), so pays +4 or+14 respectively. Donors distinct within each fixed J_u; no double use. This works even when other actual slots same or c initial/late, since c already accounted in literal-prefix coefficient.
+The constant base empty has no possible 2-tail insertion since 3 must then be tail, C_empty=-1116 for u1 or -1359 for u4; never used as donor. Every genuine fixed exterior word thus strictly negative J_u. Independent audit: PASS. No finite cap/profile arithmetic or source counts.
+
+
+# C8474 m1 fixed J=2Sa0+3S34 strict actual tail-4 donor proof (0258)
+Actual graph/caps/unique c/true exterior C′ restoration exactly 0238. Original q0 a→0 and 3→4 strong. Proves strict same J in every actual exterior word. Covers B strong02134 and also01234 (already J0), all c placements. No cap order/grammar coefficient extrema or cap-profile scan.
+
+## Single4-tail grouping
+Use exact same literal-prefix formula 0257 with J=2Sa0+3S34. All positive literal suffix coefficients contain4. For every base suffix t without4, actual 0<4 implies 0 also absent. Group t and all true tail literal words inserting4 anywhere in t (0 already initial). For each fixed allowed base slot vector, K4≤4. Exact coefficient identities with positive insertion coefficient listed below. When 3 is present, k negative insertion positions before3 all with coeff−b; ℓ positive after3 all +a. Let T=slot3≥1. If K4<T no positive insertion; otherwise exactly T+k−1 negative insertion slots and positive≤K4−T+ℓ. Hence per fixed base slot score ≤C(t)+a(3+ℓ)−bk, strictly negative for all listed groups. If3 absent, all insertion coefficients positive in listed groups, total slot count≤K4+ℓ−1≤3+ℓ.
+Exact literal-prefix coefficient classes (all unlisted base groups and insertions have nonpositive coefficients):
+t empty: C=-1359, a144, ℓ1 ⇒ reserve783.
+t c: C=-431,a24,ℓ2 ⇒ reserve311.
+t 3: C=-1072,b258,a120,k1,ℓ1.
+t 13: C=-258,b96,a66,k2,ℓ1.
+t 23: C=-184,b54,a27,k2,ℓ1.
+t 3c,c3: C=-372,b108,a27, respectively (k1,ℓ2),(k2,ℓ1).
+t 123,213: C=-54,b26,a19,k3,ℓ1.
+t 13c,1c3,c13: C=-108,b50,a22, respectively (k2,ℓ2),(k3,ℓ1),(k3,ℓ1).
+t 23c,2c3,c23: C=-76,b28,a8, respectively (k2,ℓ2),(k3,ℓ1),(k3,ℓ1).
+t 123c,12c3,1c23,213c,21c3,2c13,c123,c213: C=-28,b18,a9; k3,ℓ2 for123c/213c, else k4,ℓ1.
+Each C and insertion coefficient follows from true 66 literal words and initial prefix r,V exactly as 0257; no cap states used. This handles every positive tail coefficient except those with 0 also in tail; deleting4 there would leave invalid base tail since 0<4, so use double deletion.
+
+## Actual 0+4 positive tail capacity and donor groups
+Exact remaining positive suffix identities: 0134 +25; 0134c,013c4,01c34,0c134,c0134 +15 each; 01234,02134,20134 +10 each. All other 0-tail terms nonpositive, drop. For each positive suffix delete0 AND4 to actual base t; for fixed t slots, 0 must before1,4,3 and4 after3 under listed positive literal suffixes. Let T=slot3, then positive only T≤K4≤4. Count legal 0 and4 reinsertion choices as product (0 before1,4 after3 ensure consistent order, independent upper bound valid). Donor reserves below use already grouped t+4 score from §1 with sharp T bounds, reserved only once.
+* t13 from 0134: number≤T(5−T)≤6 (0 at/before slot1≤T,4 at/after3). Positive≤150. Existing group t13 upper=-258−96(T+1)+66(5−T)=−24−162T, reserve≥186, pays all.
+* t13c from 0134c/013c4: 0 choices≤T; insert4 relative c after3 in two literal positions, total≤6−T. Positive≤15T(6−T). Existing group upper −26−72T. Payment valid since 15T(6−T)−72T=18T−15T²≤5.4<26.
+* t1c3 from 01c34: 0 before1,4 after3 gives choices≤T(5−T). tc13 from 0c134/c0134: 0 before1 in two positions relative c, choices≤T+1, 4 after3≤5−T, product≤(T+1)(5−T)≤9. Positive≤135 either. Each donor reserve≥98+72T≥170 (k3 negative positions,b50,a22,ℓ1).
+* t123 from 01234: positive≤10T(5−T). Existing group upper −54−26(T+2)+19(5−T)=−11−45T. Payment since 5T−10T²≤11.
+* t213 from 02134/20134: 0 before1 in two literal positions relative2, total≤T+1; 4 after3≤5−T. Positive≤10(T+1)(5−T)≤90. Same donor reserve11+45T. For T>=2 reserve≥101 pays. For T=1, positive≤80, donor reserve56, residual≤24. But T=1 forces t213 all three slots=1, so dropping actual1 gives unique t23 fixed slots(1,1). Its otherwise untouched group reserve≥103+81T≥184 by §1 (C=-184,b54,k2,a27,ℓ1). Pays24, no double use.
+All actual positive suffix extensions paid by true count forgetting 0/4/(exceptional1), unique or bounded multiplicity demonstrated. The t-empty reserve783 untouched, so strictly negative. No original comparison or exterior weight altered. Independent audit: PASS; no source counts.
+
+
+# C8474 m1 original B strong02413 — true tail1 scalar donor reserve, fixed J3 (0301)
+Actual graph and full C′ true restoration 0238. Fixed J=2Sa0+3S41+S24, each component positive under original global q0/B strong02413 (independent c placement). Prove every actual fixed exterior word strict negative using actual one/two-label tail insertion and raw cap scalar sums, no rank grammar maxima, no cap profile sign checks. Actual caps [6,5,4,6,4,4] for 0,1,2,3,4,c; actual K0≤K4 so K0≤4; min(K0,K2,Kc)=0. Write D=K3≤6. All notation p,q,k below actual named slots, not arbitrary cap profile indices.
+
+## Literal identities and common insertion count
+Same exact prefix rank formula 0257: for every one of 66 true B+c literal words and nonempty actual initial prefix n0, A=2+r, r=min(n0,rank-before c), r0=min(n0,rank-before0); Sa0=A−3(r−r0)_+, fixed marked scores A*(1 forward,-2 reverse). Sum J per suffix. Positive suffix coefficients all contain1; actual 1<3 means any such tail must contain3. Group base suffix t without1 (and thus without0, since0<1), and all possible literal insertions of1 before3. For fixed base slots, K1≤5. If 4 absent, all positive insertion positions before3 have same coefficient, count ≤min(K1,slot3)+ℓ−1. If 4 present, negative before4 and positive after4 in listed groups; with p=slot4≤K1 and q=slot3, exact negative count p+k−1, positive≤T−p+ℓ, T=min(K1,q)≤min(5,q). k,ℓ are respective number literal positions. If p>K1 no positive insertion or orphan after4, so group nonpositive and may ignore. All actual trailing slot ties counted by inclusive literal intervals.
+Exact base literal coefficients with positive insertion:
+t3: C=-372,a120,ℓ1.
+t23: C=-114,a9,ℓ2.
+t3c,c3: C=-162,a27,ℓ1 or2.
+t43: C=-216,b78,a84,k1,ℓ1.
+t243: C=-45,b21,a24,k2,ℓ1.
+t423: C=-72,b36,a9,k1,ℓ2.
+t43c,4c3,c43: C=-93,b42,a30; (k1,ℓ1),(k1,ℓ2),(k2,ℓ1).
+t243c,24c3,2c43,c243: C=-24,b15,a12; (k2,ℓ1),(k2,ℓ2),(k3,ℓ1),(k3,ℓ1).
+t423c,42c3,4c23,c423: C=-36,b24,a3; (k1,ℓ2),(k1,ℓ3),(k1,ℓ3),(k2,ℓ2).
+All other base groups and insertion coefficients nonpositive (including sums where 4 absent and no positive marked position). Untouched base donors C_empty=-1062,C_4=-336,C_c=-354,C_4c=C_c4=-120; no 1-tail insertions into these (3 absent).
+Positive orphan suffixes containing0 (cannot delete1 alone): 0413 +30; 0413c,041c3,04c13,0c413,c0413 +18 each; 02413,20413 +12 each; 04123,04213 +6 each. All other 0-tail terms nonpositive. Group orphan positive by deleting0 AND1 to actual base t, count bounded actual insertions as product since 0 before4 and1 after4 in every listed positive suffix. For t with actual4 slot p, one 0 insertion position before4 has at most p choices, two positions relative an earlier independent head/c have at most p+1. For 1 between4 and3, one position ≤T−p+1, two positions relative independent c/2 ≤T−p+2. Valid because K0≤p not required; upper bound p regardless actual K0.
+
+## Case K0=0
+No positive orphan. Group3 upper -372+120T, positive only q>=4; total positive over actual q≤D≤6 at T≤min(5,q) at most108+228+228=564, paid empty reserve.
+Group43 upper −132+84T−162p, positive only p1,T>=4; sum q≤6 at most42+126+126=294. Group243 upper −42+24T−45p, positive only p1,T>=4, forces slot2=1; sum max9+33+33=75. Forget3 and 2 where present to actual base4 slot1. Combined max369, donor336 leaves33 paid from empty. Group43c positive impossible because q≤slotc≤4; group243c also nonpositive under q≤4. Group4c3 upper −33+30T−72p positive only p1,T≥4, sum ≤15+45+45=105 for each fixed c slot k. Group24c3 upper −15+12T−27p only positive p1,T≥4, forces slot2=1, sum6+18+18=42. Forget3 (and2) to base4c slots p1,k, combined147; donor120 leaves27 per c slot, paid by base c reserve354 (one per actual k). All other groups nonpositive directly from common insertion count (for c3, max -162+27*6=0). Empty reserve used at most564+33=597<1062. Strict.
+
+## Case Kc=0 (K0>0 allowed)
+All c-tail terms vanish. Group3 aggregate signed sum over q=1..D bounded by -372+120min(5,q) each, increasing in q, so partial sum max at D=0 or6. Full sum168. Group23 nonpositive. Remaining positive groups are 43,243,423 and orphans0413/02413/20413/04123/04213.
+For fixed actual slots p of4 and q of3 with p≤q and p≤K1, bound combined 43 including orphan0413 (30 p(T−p+1)) by
+ A(p,T)=−132+84T+(30T−132)p−30p².
+Combine 243 (2 slot before4, count≤p) with orphans02413/20413, positive≤12(p+1)(T−p+1), giving
+ B(p,T)=−30+36T+(12T−45)p−12p².
+Combine 423 (2 after4 before3) with orphans04123/04213 positive≤6p(T−p+2), giving
+ C(p,T)=−54+9T+(6T−33)p−6p².
+C always negative as T≤5. If p>K1 no positive, ignore. Otherwise for fixed Q=K2≤4 (actual true cap), total at slots p,q equals ≤A+min(Q,p) B+(min(Q,q)-p+1)_+ C (inclusive literal positions allow tie p for both orders). If Q<p then total A+QB; after summation this is affine Q so maximum at Q=0 or p−1. If Q≥p, min(Q,p)=p and C count≥1 for all q≥p, so upper A+pB+C. In each of these three alternatives coefficients of T positive (including C), replace T by min(5,q), summands increasing q; prefix sum q=p..D maximized at empty or D6. Exact arithmetic progression sum T=(p+5)(6−p)/2+5, number7−p. Thus the three upper polynomials in actual p≤4:
+U0=15p³−105p²−150p+756;
+U1=6p⁴−42p³−81p²+387p+246;
+U2=6p⁴−33p³−285p²/2+615p/2+558.
+U0 decreasing on [1,4] via derivative≤−30p−150. U1 decreasing on [2,4] via derivative≤−30p²−162p+387<0; U2 decreasing on [2,4] via derivative≤−3p²−285p+307.5<0. At p1 max696, at p2 max456, at p>=3 max30. For each actual p forget q and 2 to donor base4 slot p with reserve336. Only p1 deficit≤360,p2 deficit≤120, p>=3 paid. Empty reserve compensates at most168+360+120=648<1062. No cap state evaluation (affine Q and monotone arithmetic progression in actual slot q, univariate monotonicity in actual slot p). Strict.
+
+## Case K2=0 (K0>0 and Kc>0 allowed)
+All 2-tail terms vanish; groups3,43 as above with Q=0, using same orphan0413 and U0 decreasing. Base4 donor336 leaves at most180 (p1,U0=516; p>=2 paid). Group3 ≤168. Remaining positive groups with c: 43c,4c3,c43; orphans 0413c,041c3,04c13,0c413,c0413. Let k=slotc≤4, p=slot4≤4, q=slot3. If p>K1 positive absent. Otherwise use T=min(K1,q)≤min(5,q).
+43c (p≤q≤k): add orphan0413c +18p(T−p+1), combined upper (30+18p)q−63−54p−18p² (q≤4). Monotone q; prefix sum q=p..min(D,k) upper at empty or q=p..4, latter exact 3(p−5)(3p²+p+1)≤0. So no extra reserve needed.
+4c3 (p≤k≤q): add orphans041c3 and04c13 +18p(T−p+2), combined upper (30+18p)T−33−36p−18p². At q=p score negative (−33−6p), at q=p+1 positive (12p−3), subsequent increasing up to T5. Dropping negative contributions, over any k and D total upper per fixed p,k is sum q=p+1..6 with T=min(5,q) = G(p)=9p³−96p²+162p+402. Forget3 to donor base4c at same p,k reserve120. G(4)=90 paid; sum_{p=1}^3 (G(p)−120)=798, upper combined deficits per c-slot k (ignoring p≤k constraint, only increases bound). No cap scan; arithmetic progression of actual slots.
+c43 (k≤p≤q): add orphans0c413,c0413 +18(p+1)(T−p+1), combined upper (48+18p)T−87−72p−18p². Monotone q, max prefix sum empty or q=p..6; latter H(p)=9p³−69p²−33p+351 decreasing on [1,4] since H'≤−30p−33. H(1)=258,H(2)=81. Forget3 to donor basec4 slot(k,p) reserve120; only p1 deficit≤138, requires k1. Thus after4c/c4 reserves total extra≤798 per c-slot k plus138 only k1.
+Now use base c reserve354 per k and otherwise untouched 3c,c3 groups. For fixed c-slot k, group3c q≤k bound −162+27min(5,q) ≤−162+27q. Group c3 q≥k bound −162+27(min(5,q)+1) ≤−135+27q for q≤4 and nonpositive for q>=5. If D≥4, sum of reserves over q1..k and qk..4 (same slot k but two genuine literal tie orders) is exactly
+ Σ_{q=1}^k(162−27q)+Σ_{q=k}^4(135−27q)=405,
+independent k. Thus combined reserve354+405=759 pays798 except39 per k, and extra138 only k1. Since Kc≤4, residual≤4·39+138=294. Empty reserve pays prior group3+4 deficits168+180 plus294=642<1062.
+If D≤3, no need these extra donors: 4c3 combined positive actual q terms at most66 for p1 (q2=9,q3=57), p2 at most21, p3 none, less120. c43 prefix sum at most21 (p1,q3), others nonpositive. Therefore every c-related group is paid by direct base4c/c4 reserves, and only prior 168+180 upper remains. All cap order possibilities preserved because only true min(K0,K2,Kc)=0 split, same fixed J throughout.
+
+Strict all three real cap guards, independent of actual C′ weights. This is a direct scalar slot donor proof (sum over actual insertion slots, no cap/profile signs or grammar coefficient table). Independent audit: PASS; no source counts.
+
+
+# C8474 m1 universal S20 and Sc0 direct double-drop donor strict proof (0306)
+Replaces prior 0238 rank-polynomial envelope by actual short suffix count donor, no coefficient maxima over cap orders/supports. Actual graph/caps/unique true c/exterior C′ as 0238, K0≤K4≤4 and min(K0,K2,Kc)=0. Fixed signed single marked pair S20 or Sc0 (used only when original global strong direction matches). 
+If K0=0, all tails containing0 vanish. Direct true first-slot head swap proves S20<0: 2 before0 both initial, swap names, no B successor can be between2 and0 (3 waits0), actual c may remain in place. Legal actual word, same V, positive orientation mapped injectively to negative twice weighted. Sc0<0 similarly c before0 both initial; swapping c/0 legal, c moved later gives at least same V. Strict total including empty/all extensions. Otherwise actual K2=0 or Kc=0.
+
+## Fixed short suffix identities and first child insertion
+Same exact 66 literal words, nonempty actual prefix n0, r=min(n0,rank-before c), V=2+r. For each suffix t sum raw V*(1 forward,-2 reverse) over all compatible literal prefixes. Tail count N(t) weak actual slots. All positive suffixes contain0 and all three children1,3,4 (actual 0 predecessors). Delete0, group insertions into base t before all three children (if c or2 in tail before first child, 0 can be placed on either side subject to original actual relation). Every base t coefficient nonpositive. Exact positive group list:
+S20: t134,143,413 C=-9, +5 insert0 before first child; t with all three children+c C=-4, +3 each insertion0 before earliest child (one literal position if c after first child, two if c before first child). t2134,2143,2413 C=-10, −4 insert0 before2,+2 after2 before first child. No other base t positive insertion.
+Sc0: t134,143,413 C=-15,+5 before first child; t with three children+2 C=-4,+2 each insertion0 before earliest child (one position if2 after first child, two if2 before first). tc134,c143,c413 C=-16,−6 beforec,+3 afterc before first child. No other base t positive insertion.
+When K0>0, true min head/zero0 forbids tail containing both2 andc. For S20 with2 tail (thus Kc0), positive only after2 and count≤K0≤4, 2*4≤8 paid by C=-10, ignore negatives. For Sc0 with c tail (K2=0), positive afterc count≤4*3=12 paid by C=-16. Thus only no-extra and opposite-extra tails to control.
+
+Early child p is slot of first among actual children1,3,4. It is either1 or4 (1<3), and p≤4: either4 itself, or4 is later so p≤its cap4. Delete earliest child, leaving base two-child order34,43,13 uniquely matching children word134,143,413, respectively. This is a true count donor: moving a child to initial prefix is legal when 0 already initial and child first among children; for each fixed remaining slot assignment, earliest child insertion slot p from1 up to at most4 (tightened by true caps/deadlines), and 0 reinsertions bounded as below. Donor can also be regarded directly as legal literal suffix count with 0/removed child in initial prefix, no actual exterior alteration.
+
+## S20 elementary two-level reserve
+No-extra three-child base residual per slots ≤5p−9 after counting ≤p choices of 0 slot before earliest child. Positive part sums for p1..4 =0+1+6+11=18, paid by each two-child donor t34,t43,t13 exact coefficient −42. No 0 insertion possible into two-child suffix since missing actual predecessor-child would have been initial.
+With c tail (2 initial), base containing all three children+c has residual f(p)=(3p−4)_+ if c after earliest child, or g(p)=3p−1 if c before earliest child (two inclusive literal 0 insertion intervals, total ≤p+1). Delete earliest child. For each fixed remaining two children+c slots:
+- if c not before first remaining child, only earliest-child insertion position before c. Sum f(p) over p≤4 =0+2+5+8=15, exactly paid by each two-child+c donor coeff−15.
+- if c before first remaining child, earliest child may before c or after c; let k=actual c slot≤4. Combined positive residual ≤Σ_{p≤k}f(p)+Σ_{p≥k}g(p), with p≤4 and other true cap restrictions only decreasing. Tie p=k appears both literal positions. Exact f(k)=Σ_{p<k}(g(p)−f(p)) for k1..4 (values f0,2,5,8); therefore combined≤Σ_{p=1}^4g(p)=2+5+8+11=26. Donor coeff−15 leaves ≤11. These exceptional donors are exactly c34,c43,c13 (one per underlying earliest child).
+For fixed base c3 slots k≤q (q actual3), drop remaining4 from c34/c43 (two insertion positions after c, before/after3; total ≤K4−k+2≤6−k). Drop remaining1 from c13 (one insertion between c and3; count≤K1−k+1≤6−k). Thus combined residual ≤22(6−k), paid by base c3 exact coefficient−60. Remaining positive deficit at k1,2,3,4 respectively≤50,28,6,0. Forget c to base3 unique q slot, sum actual allowable k deficits≤84, paid by untouched base3 coefficient−200. All donors distinct; empty−351 untouched. Strict universal S20.
+
+## Sc0 direct capacity
+No-extra three-child base residual ≤5p−15, positive only p4 gives5; drop earliest child to two-child donor coeff−57, paid. With 2 tail (c initial), base three children+2 residual f(p)=(2p−4)_+ if2 after earliest child, g(p)=2p−2 if2 before earliest child (two inclusive 0 insertion intervals, count≤p+1). Drop earliest child as above. If2 not before first remaining child only earliest-child position before2, sum f≤6 paid. If2 before first remaining child, at actual2 slot k≤4, both earliest-child literal positions permitted, sum f(p≤k)+g(p≥k)≤Σg=0+2+4+6=12 since f(k)=Σ_{p<k}(g−f) (values0,0,2,4). All true two-child+2 donor coefficients exactly−12 (actual words234,243,423,123,213). Thus every residual paid by this exact count, no further donor needed. Empty−501 untouched. Strict universal Sc0.
+All fixed original directions beginning2 or c (26 actual strong orders, not source count) excluded. This plus 0257 (25 words),0258 (5 words),0301 (5 words) gives direct strict proof candidates for 61 of66 actual C m1 global strong words; 1053's remaining 5 are structured-symbolic pending similar analytic compression. Independent audit: PASS. 
+
+
+# C8474 m1 B strong02143, two final c slots: direct c-tail donor strict proof (0310)
+Same source, true caps and full exterior restoration as 1437pv/0257. Q=0214c3 use fixed J=3Sa0+S14+2S4c; Q=02143c use J=3Sa0+2S3c. Fixed original global strong directions only. Every positive literal suffix coefficient contains actual free c. Group base suffix t without c and all six possible actual c literal insertions; for fixed true positive slot vector (s1,...), c cap≤4. Exact coefficients from original 66 literal words and n0≥1 rank weight formula. In each listed positive group around marked u=4 or3, k negative insertion positions before u coeff−b (possibly b0), ℓ positive after u coeff+a. If slot p_u>Kc positives absent; otherwise negative count exactly p_u+k−1, positive≤Kc−p_u+ℓ. Hence fixed base slot score≤C(t)+a(4−p_u+ℓ)−b(p_u+k−1). All unlisted base groups have no positive coeff and C(t)<=0. No cap rank polynomial or grammar extrema.
+
+## Q=02143c (J=3Sa0+2S3c)
+Exact base groups with positive c insertions, u=3:
+t13,43: C=-177,b87,a3,k2,ℓ1; t34 C=-177,b87,a3,k1,ℓ2.
+t123,213,243,423: C=-36,b22,a2,k3,ℓ1; t234 C=-36,b22,a2,k2,ℓ2.
+t134 C=-54,b35,a13,k2,ℓ2; t143,413 C=-54,b35,a13,k3,ℓ1.
+t1234,2134 C=-14,b12,a6,k3,ℓ2; remaining t1243,1423,2143,2413,4123,4213 C=-14,b12,a6,k4,ℓ1.
+All these groups strictly negative by inclusive slot bound.
+Only residual bases with0 tail t0134,0143,0413 C=-5,b3,a15 (k3ℓ2 or k4ℓ1). Actual 0 before1,4,3; positive group can occur only T=slot3≤Kc≤4. Bound for t0134 ≤79−18T, other two ≤61−18T. Delete0 to donor t134 or143/413, 0 choices≤first actual child slot≤T. For t134 group reserve≥11+48T, while orphan residual≤T(79−18T)_+; inequality holds T>=2 (since 31T−18T²≤11), T1 leaves≤2 deficit. T1 implies slot1=1 and 0 unique, so drop actual1 to base34, unique for each given slot3=1,slot4; its reserve≥249 (above insertion formula), pay2. For t143/413 reserve≥59+48T, orphan residual≤T(61−18T)_+, paid since 13T−18T²<0. No reused donor. Base empty C=-1077 untouched; strict.
+
+## Q=0214c3 (J=3Sa0+S14+2S4c)
+Exact base positive groups, u=4:
+t4 C=-234,b99,a9,k1,ℓ1.
+t34 C=-135,b72,a18,k2,ℓ1; t43 same but k1,ℓ2.
+t134 C=-36,b27,a21,k3,ℓ1; t143 same but k2,ℓ2.
+t234 C=-27,b18,a6,k3,ℓ1; t243 k2,ℓ2; t423 k1,ℓ3.
+orphan t0134 C=0,b0,a18,k4,ℓ1; t0143 same k3,ℓ2; t0413 C=-15,b9,a9,k2,ℓ3.
+t1234,2134 C=-9,b9,a9,k4,ℓ1; t1243,2143 k3,ℓ2; t1423 k2,ℓ3.
+All ordinary groups nonpositive except t143 and the listed orphans/three 2-tail bases t1243,2143,1423. Let p=actual slot4≤4; if p>Kc all positive vanish, so below p≤Kc.
+For t0134, bound 18(5−p). Delete0 to t134 slots, 0 choices≤slot1=i≤p. Donor t134 group upper15−48p. Combined per slot i ≤15−48p+18(5−p)i. Forget1 to donor t34 (1 before3, i range1..min(K1,slot3)≤p). This combined bound increasing in i, prefix sum convex as length increases, maximum empty or full i1..p. Full sum minus t34 reserve (117+90p) equals −9p³−12p²−30p−117<0. Thus both t0134+134 paid by actual t34 donor.
+For t0143 bound 18(6−p). Delete0 to t143 slots, 0 choices≤slot1=i≤p. Donor t143 upper63−48p. Combined per i ≤63−48p+18(6−p)i. Forget1 to donor t43 (i1..min(K1,p)≤p); increasing linear i, maximum prefix sum empty or full p. Full sum minus t43 reserve27+90p equals −9p³−3p²+27p−27<0 for integer p≥1 (p³−3p+3 increasing for p≥1, positive at1). Thus strict. When K0=0 orphan disappears, t143 alone upper63−48p; at p1 max15 with only i1, t43 reserve117 leaves102 unused, used later.
+For t0413 orphan, upper39−18p. Delete0 to t413, ≤p insertion slots so positive residual ≤max_{p1..4} p(39−18p)_+ =21 (for p>=3 no positive, p2=6). Donor t413 has no positive c insertion coefficients and C=-90. Pays without other reuse.
+Remaining 2-tail groups t1243/2143 upper27−18p; positive only p1, then slot1 and2 both1 because before4. Drop1 to t243 fixed slots, at most two literal tie orders (these two), positive≤18, donor t243 reserve≥33 (indeed group −27+6(4−p+2)−18(p+1)=−9−24p). 
+t1423 upper45−18p; positive p1 or2. Drop1 to t423 fixed slots, slot1 choices≤p. p2 yields18 paid by t423 reserve24p−15=33. p1 yields27 vs reserve9, residual18. Actual positive group requires Kc>0, K2>0 (both actual tails), so true min(K0,K2,Kc)=0 forces K0=0. Forget2 from t423 to t43 p1, q3; actual 2 slot choices at most4, residual≤72. t43 unused reserve102 after t143 alone (no0-tail allowed because K0=0), as above. Other p no residual. These are exact capacity sums with same original fixed J; no double use. Empty C=-726 untouched, strict.
+
+Thus two globally fixed strong direction words complete by direct actual slot insertion payments. Together with 61 already direct candidates, 63/66 C m1 direction words now direct. Remaining Q=0c2143,02c143,021c43 structured normalized backup 1437pv pending direct proof.
+
+
+# C8474 m1 original strong021c43 — revised unit fixed price direct actual donor strict proof (0315)
+Same actual graph/caps and true restoration 1437pv. Use revised simpler globally fixed same original strong score J=Sa0+S1c+Sc4 (all weights1). This supersedes 1437pv structured score for this original strong word only; no per-cap choice. Every positive literal suffix coeff contains4; exact fixed original literal-prefix formula as 0257. Group base suffix t without4 (so also no0, actual0<4) with all legal tail insertions of4 (0 initial). For each fixed actual base slot vector, K4≤4, marked c slot k. If c tail, all positive coefficients after c, negative before c; kneg negative literal positions coeff−b, ℓpositive after c coeff+a. When k<=K4 exact negative insertion count k+kneg−1, positive<=K4−k+ℓ. When k>K4 no positive. Thus use per-slot upper C(t)+a(4−k+ℓ)−b(k+kneg−1). If no c, positive insertions all have same coefficient, count≤K4+ℓ−1. No cap rank polynomial or cap profile signs.
+Exact positive insertion base groups:
+empty C=-339,a33,ℓ1 => reserve207.
+t3 C=-216,a12,ℓ2 => reserve156.
+tc C=-156,b33,a21,kneg1,ℓ1 (strict).
+t23 C=-36,a3,ℓ3 => reserve18.
+t3c C=-90,b24,a21,kneg2,ℓ1 => per-slot reserve9+45k.
+tc3 C=-90,b24,a21,kneg1,ℓ2 => per-slot reserve45k−36.
+t13c C=-24,b9,a15,kneg3,ℓ1 => upper33−24k.
+t1c3 C=-24,b9,a15,kneg2,ℓ2 => upper57−24k.
+t23c C=-18,b6,a6,kneg3,ℓ1 => reserve12k.
+t2c3 C=-18,b6,a6,kneg2,ℓ2 => reserve12k−12.
+tc23 C=-18,b6,a6,kneg1,ℓ3 => upper24−12k.
+t123c,t213c C=-6,b3,a6,kneg4,ℓ1 => upper15−9k.
+t12c3,t21c3 C=-6,b3,a6,kneg3,ℓ2 => upper24−9k.
+t1c23 C=-6,b3,a6,kneg2,ℓ3 => upper33−9k.
+All other base groups and insertion coeffs nonpositive, via actual 66 prefix identities. Positive orphan suffixes with0 (cannot delete4 alone) ONLY 013c4,01c34,01c43 +9 each. Thus all orphans contain c.
+
+## Case K0=0 (no orphan)
+For base13c positive only k=1 (upper9), then 1,3,c slots all1. Forget1 unique to base3c same slots, reserve≥54; pays9.
+For bases123c,213c positive only k1 upper6 each. Delete1 to base23c: actual insertion before c on either side2 count≤k+1=2 (both tie placements), total12; donor base23c reserve12k≥12.
+Base1c3 positive k1 33,k2 9; delete1 before c count≤k, contribution to c3 fixed slot pair at most33 or18.
+Bases12c3,21c3 positive k1 15,k2 6; delete1 before c across2, count≤k+1, total30 or18. Donor2c3 reserve12k−12, leaves30 at k1,6 at k2. Forget2 before c count≤k, residual per base c3 slots at most30 or12.
+Base1c23 positive k1 24,k2 15,k3 6; delete1 before c count≤k, total24,30,18. Base c23 upper24−12k, hence combined residual36,30,6 at k1,2,3 (k4≤0). At k1 uniquely forget c (slot1) to base23 with its reserve18; leaves18 at k1. Then forget2, which must after c before3, choices≤(min(4,q)−k+1)_+ for q=actual slot3. Thus per base c3 slots, residual from these groups bounded 18·min(4,q) at k1,30(min(4,q)−1)_+ at k2,6(min(4,q)−2)_+ at k3.
+Now use base c3 reserve45k−36. At k1 combined residual ≤54+18 min(4,q); at k2 ≤(30 min(4,q)−54)_+ (sum18+12+30(min(4,q)−1) minus54); at k3 donor reserve99 pays all; k4 no residual. Forget c to base3 actual slot q: sum per q≤72,96,144,192 for q=1,2,3,>=4. Base3 reserve156, hence at most36 per actual q4,5,6, total108 paid by empty reserve207. All donors distinct within fixed J. Strict.
+
+## Case K0>0,Kc=0
+All c-tail groups vanish, hence all positive orphans vanish. Ordinary no-c groups nonpositive/strict as above. 
+
+## Case K0>0,K2=0 (c tail allowed)
+No2-tail so only base13c and1c3 groups may need donor. Positive orphans all three listed, delete actual0+4 to respective base13c or1c3. For given slots i=slot1,q=slot3,k=slotc, 0 choices before1 at most i; 4 after c one slot position (013c4→13c) count≤5-k, or across3 two positions (01c34/01c43→1c3) count≤6-k. Positive iff k≤K4≤4.
+Base13c combined per i ≤33−24k+9i(5−k), increasing i≤q≤k. Drop1 to donor3c, max prefix sum empty or full i1..k. Exact full sum A(k)=−9k³/2−6k²+111k/2. Difference A(k)−(9+45k)=−9k³/2−6k²+21k/2−9<0 for k≥1 (monotone derivative negative for k≥1, value−9 at k1). Paid by base3c reserve.
+Base1c3 combined per i≤57−24k+9i(6−k), i≤k. Drop1 to donor c3, max prefix sum empty or full. B(k)=−9k³/2−3k²/2+84k. Subtract donor reserve45k−36. Actual k1..4 residual positive maxima69,72,18,0 (direct evaluation of this scalar literal slot sum, not cap-profile sign check). Sum at most159 per fixed q when forgetting c. Base3 reserve156, for q>=5 insertion4 only before3 or cap trunc yields even ≥168; even using156 all q gives residual≤3 per q≤6, total≤18 paid by empty reserve207. Strict. No other actual positive terms.
+Thus all three genuine min cap guards strict, no cap-grammar maxima, same globally fixed J=Sa0+S1c+Sc4. Independent audit: PASS; no source count.
+
+
+# C8474 m1 original strong 0c2143 — true antichain gate, revised unit price and direct slot donors (0324)
+Actual source guard and restoration exactly 0238, with stronger genuine width gate from root: {1,2,4,c} is an actual width4 antichain in B+c. If first retained actual C′ element were incomparable to all four, it would create width5, so it must have an actual predecessor among them (cannot precede any tracked mark). Thus min(K1,K2,K4,Kc)=0; empty C′ all0. This gate is actual, not a cap heuristic. Fixed revised original global strong score J=S0c+S21+S14+Sc2, all four originally positive in 0→c→2→1→4→3. Same J across all true cap guards. Direct actual short suffix count donor proof, no cap/order grammar maxima.
+
+## True literal prefix insertion model
+Exact same 66 actual B+c literal words and n0≥1 prefix restoration V=2+min(n0,rank-before c). Marked J score V times sum(1 forward,-2 reverse). Summing over actual literal prefixes with same suffix t defines integer C(t). Count N(t) by actual weak positive slots. Exact positive group identities below derived from short words formula; no actual cap-profile sign evaluation. Raw K0≤K4≤4,K1≤5,K2≤4,K3≤6,Kc≤4.
+
+## K4=0
+Then K0=0 as actual0<4. Only positive suffixes 213 (+3),c213 (+4). Delete2, actual 2 free of other B except2<3; base13 has C=-63, insert2 coefficients [3,-24], positive count<=4 => paid. Base c13 C=-30, insert2 [-8,4,-8], positive count<=4 => paid. All other terms nonpositive. Empty untouched -216.
+
+## K1=0
+Actual K0=0. All positive suffixes contain4, group by deleting4 (0 initial so all possible literal4 placements allowed). Base empty C=-216,+21 once, cap4 yields reserve132. Base3 C=-146,+21 twice; inclusive insertion count<=K4+1<=5, reserve41. Base23 C=-26,+3 each three positions; count<=K4+2<=6 reserve8. Base c23 C=-5,+4 each four positions; count<=K4+3<=7, deficit≤23. Delete2 from actual c23 base to c3 slots k=slotc≤4,q=slot3, 2 slot between c and3 choices≤(4−k+1)_+. Donor base c3 C=-78 and each4 insertion coefficient0, reserve78. Residual only k1: 23*4−78=14; for k≥2 max69 paid. Delete c slot1 to base3 q, unique, reserve41 pays14. Other base groups nonpositive. Strict via empty132.
+
+## K2=0
+All positive suffixes contain4. Drop4 as above, then base t without0 (0<4). Base empty reserve132, base3 reserve41. Base13 C=-63, insertion4 coefficients [-36,18,18] around actual1 slot i; if i≤K4, negative count i, positive total≤K4−i+2, upper≤−63−36i+18(6−i)=45−54i<0. Otherwise positives absent. Base13c and1c3 C=-30, insertion4 [-16,8,8,8] around1; for i<=K4 upper26−24i. Base c13 C=-30, [-16,-16,8,8] around1; upper2−24i. Base3c,c3 C=-78, all 4 insertion coefficients0, true reserve78 each fixed slot pair. Remaining base groups nonpositive.
+Positive orphan suffixes with0 (cannot delete4 alone): 0134c,013c4,0143c,014c3,01c34,01c43,0c134,0c143 each +3. Delete0/4 to base13c,1c3,c13 respectively. For t13c or1c3, 0 before1 count<=i, 4 after1 over three literal positions count<=K4−i+3<=7−i, so positive orphan <=3i(7−i). Combine existing base bound26−24i, gives26−3i−3i²; positive only i1→20,i2→8. Drop1 to respective base3c or c3 fixed slots, at most total28, paid reserve78. For tc13, 0 before c count≤k<=i, 4 after1 over two positions count<=6−i; positive≤3i(6−i) paid by existing bound2−24i, combined2−6i−3i²<0. All actual orphan ties counted. Strict via empty132.
+
+## Kc=0 (hard branch)
+No c-tail terms. All positive suffixes contain4 except base213 C=+3. Actual relevant base suffixes after deleting4 (therefore 0 absent):
+empty C=-216, 4 insertion+21, reserve132;
+3 C=-146,[21,21] reserve41;
+23 C=-26,[3,3,3] reserve8 per actual slot2,3;
+13 C=-63,[-36,18,18];
+123 C=-24,[-16,-1,-1,-1];
+213 C=+3,[-1,-1,14,14].
+All other valid bases absent or nonpositive. Positive orphan 0-tail suffixes 02134,02143,20134,20143 +2 each; after deleting0/4 they give base213. These are the only positive orphans and actual 4 occurs after1; 0 before1 (two positions around2).
+Fix actual q=slot3, i=slot1, E=K4≤4, P=min(K2,q)≤4. For i≤E, base13 group bound g_i=18E−54i−27 by same inclusive interval count (negative before1 exactly i, positive after1 at most E−i+2).
+For each actual 213 base with 2 slot p≤i, 4 insertion negative before1 in two positions: total i+1; positive after1 in two positions count≤E−i+2. Thus group score ≤14E−15i+30. Its 0 orphan contribution at most 2(i+1)(E−i+2): actual 0 before1 with two literal positions relative2, sum slots≤i+1, and4 after1 two positions, upper as displayed. Combined A_i=14E−15i+30+2(i+1)(E−i+2).
+For each actual123 base with 2 slot p≥i, group ≤−24−16i−(E−i+1)=B_i=−25−15i−E, since after1 at least E−i+1 insertion slots (all remaining positions before/between/after2 and3; actual4 terminal). 
+For each fixed i,q, there are min(P,i) literal 213 choices and max(P−i+1,0) literal123 choices of actual 2 slot p; ties p=i counted in both literal orders. Forget2 to base13; combined score upper
+ G_i(E,P)=g_i+min(P,i)A_i+max(P−i+1,0)B_i.
+If i>E all positive after1 and orphan groups impossible, 213 ≤+3 per actual2 slot while base13 ≤−63, hence paid (≤12 vs63; 123 nonpositive). For i≤E≤4 the upper G increases in E (derivative 18+(16+2i)min(P,i)−max(P−i+1,0)>0 because P≤4), so upper by E4:
+i1: −9+91min(P,1)−44P. Positive part38 only P1.
+i2: −63+80min(P,2)−59(P−1)_+. Positive17 for P1,38 for P2, none P>=3.
+i3: −117+65min(P,3)−74(P−2)_+. Positive13 P2,4 P3, none otherwise.
+i4: −171+46min(P,4)−89(P−3)_+≤0.
+These are scalar actual slot sums with P≤4, no cap-profile sign checks. Drop1 to base3 fixed q, sum positive G_i ≤0,55,51,4,0 for P=0,1,2,3,4 respectively (sum of explicit positive parts). Base3 reserve41, and base23 reserve8 per actual 2 slot p≤P (group of 4 insertions already handled above); drop2 from these actual23 base donors to same q. Combined reserve41+8P covers all except P1 potential residual6 per q. q=1..K3≤6, so residual total≤36 paid by empty132, untouched elsewhere. Strict.
+Thus all four genuine min-antichain-cap guards solved by direct literal slot donor, same fixed unit score. No rank polynomial/cap grammar maxima or cap-profile signs. Independent audit: PASS. This completes 65/66 C8474 m1 strong direction words in direct style (prior 64 audited), remaining Q02c143 assigned1053. No source count.
+
+
+# C8474 m1 independent direct strict donor audit
+Mathematical FULL PASS for four author proofs:
+w4_A1B6_residual_C8474_m1_head_pair_double_drop_donor_strict_0306.md
+w4_A1B6_residual_C8474_m1_12_42_single_tail_insertion_donor_strict_0257.md
+w4_A1B6_residual_C8474_m1_34_tail4_double_drop_donor_strict_0258.md
+w4_A1B6_residual_C8474_m1_02413_tail1_scalar_donor_reserve_strict_0301.md
+No source retirement/grade here.
+
+True graph 0<1,3,4;1<3;2<3; actual a,b minima, b below all B, a incomparable B, selected c actual above a,b free relative B, true C′ retained. Raw caps [6,5,4,6,4,4], K0≤K4≤4, min(K0,K2,Kc)=0. Every actual exterior word has at least one initial mark. Reconstructed all 66 literal B+c words independently by actual predecessor constraints; for each nonempty initial prefix n0, r=min(n0,rank-before c), V=2+r, r0=min(n0,rank-before0), Sa0 raw V−3(r−r0)_+, signed pair raw V*(1 forward,−2 backward). Group by literal tail suffix and insert/delete actual labels. Independent exact replay of every coefficient and positive-group membership in four manuscripts gives zero discrepancies (literal identities only; no cap-profile sign checks). These are true structural prefix rank identities, not numeric outer-cap assertions. All donor inequalities reviewed algebraically below.
+
+0306: K0=0 actual 2 or c preceding0 can be swapped with0 (actual children all after0; c swapped later increases V), injective forward to twice-negative actual restoration. K0>0 gives K2 or Kc0. All positive suffixes contain0 and three children. No-extra base residual values exact 5p−9 (S20),5p−15 (Sc0), first child p≤4 by actual4 cap. In S20 opposite c-extra case, f(p)=(3p−4)_+,g(p)=3p−1, both weak insertion positions at tie counted. f(k)=Σ_{p<k}(g−f) for k1..4, so if c can lie before either child literal position residual≤26, else≤15. Two-child+c donor −15 leaves max11 only c34,c43,c13. Combined drop next4/1 to c3 actual slots k,q count at most2(6−k), residual≤22(6−k); prior −60 reserve leaves50,28,6,0, sum84<base3 reserve200. No-extra deficits18<42. Same-target extra 2-tail S20 max2*4 paid by−10. Sc0 opposite2-extra f=(2p−4)_+,g=2p−2, same identity yields max12 paid exact two-child+2 reserve12; no-extra5<57 and c-tail own target3*4<16. Empty reserves351/501 untouched. All drop targets actual distinct suffixes and true slot multiplicities.
+
+0257: each positive tail contains2 and3, deleting only2 allows legal true initial position. All class memberships, base and insertion coefficients exactly matched. For fixed slot T of u with actual K2≥T, k negative positions inclusive interval sum T+k−1, ℓ positive positions sum≤K2−T+ℓ; if K2<T positives impossible. If u absent, total≤K2+ℓ−1. Scalar reserve bounds agree for every coefficient class. Only two-mark base43 (u1) or13 (u4) leaves +3; actual forgetting3 or1 gives ≤18 or15 paid by base4 reserve216 or base3 grouped reserve260. Four-mark base0 cases k2,ℓ1/2 yield 10K2−18T−18 or −8, positive only actual T1, then0 slot uniquely1. Forget0 to distinct base134,143,413; true grouped reserve at T1≥46/27 pays4/14. Other k≥3 cases strictly negative. Empty exact1116 or1359 untouched.
+
+0258: positive tails with4 and no0 group all legal4 insertions; all listed coefficient classes literal exact, common same inclusive count. Orphan suffix0 must delete both0,4 (0<4). For t13 donor −24−162T pays25T(5−T)≤150. t13c donor −26−72T pays15T(6−T), since18T−15T²≤5.4. t1c3,c13 donors−98−72T pay ≤15(T+1)(5−T)≤135. t123 donor−11−45T pays10T(5−T). t213 two-position orphan≤10(T+1)(5−T)≤90, only T1 residual24; actual all three slots1, unique deletion1 to otherwise unused t23 reserve103+81T≥184. Empty grouped783 untouched. No repeated donor.
+
+0301: exact coefficients of all fixed tail1 insertions and orphan0+1, including empty1062, base4 336, c354,4c/c4 120, confirmed. Case K0=0: aggregate group3 positive564; group43+243 positive294+75=369 paid base4 336 leaving33; q before c cap≤4 eliminates43c/243c; group4c3+24c3 positive105+42=147 per actual c slot paid base4c120+c354, all distinct. Empty564+33<1062. Case Kc0: exact A,B,C joint orphan coefficients derived by adding indicated product slot capacities, C<0 for T≤5. For actual Q=K2<p, min(Q,p)=Q and no after4 insertions, affine in Q endpoints0,p−1; Q≥p count after4 at least1 and before4 exactly p, so upper A+pB+C. Each alternative increasing in T; arithmetic-progression q=p..D≤6 upper at empty/full. Independently expanded exact U0,U1,U2 as printed, monotonic p derivatives valid. At p1 max696,p2 max456,p≥3 max30; actual base4 reserves336 leave360+120, group3 signed max168, total648<1062. Case K2=0: U0 only at p1 debt180; group3 max168. 43c combined affine q sum 3(p−5)(3p²+p+1)≤0; 4c3 G(p) exact progression, positive deficits after base4c ≤798 summed across actual p per fixed c slot; c43 H(p) exact decreasing, only p1 deficit138 requiring k1. If D≥4 actual 3c,c3 reserve405 each c-slot k, by q1..k and qk..4 inclusive tie orders (distinct true words); plus c donor354 leaves39 per k and extra138 only k1. Kc≤4 gives294, plus168+180 =642<1062. If D≤3, true positive progression maxima66,21,0 for4c3 and21 only p1 for c43, each paid120. All logical cap OR exact and no cap profile sign scan. No group reused beyond explicit residual debts.
+
+Independent original-strong-word scope: first priority begins2 or c (26); then original1→2 or4→2 (25); then3→4 (5); then B word02413 (5). Exact disjoint remaining five strong words 02143c,0214c3,021c43,02c143,0c2143. This is 61 of66 actual original strong words, not historical source controls or poset counts. Every accepted proof has strictly negative same original score on every actual exterior law. Remaining five not covered by these four.
+
+# C8474 m1 0310 two remaining c positions independent audit — FULL PASS
+Source w4_A1B6_residual_C8474_m1_0214c3_02143c_direct_c_tail_donors_0310.md. Same true graph/actual caps/original fixed strong order as preceding C audit. Independent literal reconstruction of all 66 B+c words, nonempty prefix, exact V=2+r and Sa0=V−3(r−r0)_+, all positive c-tail groups and base/insertion coefficients gives zero mismatches. Positive tail c deletion preserves actual exterior slots; inclusive count k negative before marker p exact p+k−1 when p≤Kc, ℓ positive after ≤Kc−p+ℓ. If p>Kc all positive unavailable. All unused groups nonpositive.
+
+02143c J=3Sa0+2S3c: ordinary reserves exact. Three 0-tail bounds79−18T (0134),61−18T other two. Actual0 insertion before children count≤T. Donor134 reserve11+48T from C−54,b35,k2,a13,ℓ2; T≥2 pays by 31T−18T²≤11, T1 residual2 only, requires slot1=1 then unique deletion to34 with reserve249. Donor143/413 reserve59+48T pays T(61−18T)_+. Empty −1077 untouched. All same fixed score.
+
+0214c3 J=3Sa0+S14+2S4c: exact t0134 orphan18(5−p), ordinary134 upper15−48p, per actual slot1 i donor adding at most i insertions0; forgetting1 to34 gives increasing linear prefix sum over i≤p, endpoint p minus reserve117+90p exactly −9p³−12p²−30p−117<0. For 0143 orphan18(6−p), ordinary143 upper63−48p, same deletion to43 gives −9p³−3p²+27p−27<0 by p³−3p+3 increasing for integer p≥1. If K0=0 t143 alone max15 at p1,i1 against reserve117, leaves102. 0413 orphan39−18p with ≤p actual0 slots, positive≤21 paid by untouched413 −90. For 1243/2143 bounds27−18p positive p1 only, both actual order1/2 tied1. Deleting1 to243 yields total18<reserve33. 1423 bound45−18p, p2 total18<33; p1 debt27−9=18 after423 donor. Its actual positivity requires both c and2 tail, so K0=0 by true minimum cap; deleting2 from423 to43 at p1 with at most4 slots leaves≤72 paid by exact leftover reserve102, no reuse. Empty −726 untouched. All actual ties and cap conditions valid. No outer-cap scan or numeric profile maximum.
+
+Thus two additional global original strong orders, total63/66 mathematical direct paper. Last three 0c2143,02c143,021c43 remain outside these notes. No grade/count change.
+
+# C8474 m1 021c43 revised fixed unit price 0315 independent FULL PASS
+Source w4_A1B6_residual_C8474_m1_021c43_revised_unit_price_tail4_donor_strict_0315.md. Actual original J=Sa0+S1c+Sc4 (all original fixed directions). Independent reconstruction of all 66 genuine literal words and actual nonempty prefix a weight V=2+r, Sa0 multiplicity confirms every positive suffix contains4, every listed insertion coefficient and base class exact, orphan0 list exactly013c4,01c34,01c43 each+9. All other base groups nonpositive. True graph and cap OR min(K0,K2,Kc)=0 as earlier.
+
+K0=0: 13c k1 donor3c54 pays9; 123c/213c k1 literal tie orders aggregate12 paid23c reserve12; 1c3 debt33,18 for k1/2 after deleting1. 12c3/21c3 debt30,18 paid by2c3 reserve0,12; deletion2 leaves30,12 for c3. 1c23 debt24,30,18 after deleting1, combined c23 base group residual36,30,6; k1 forget c unique slot1 to23 reserve18 leaves18. Delete2 after c before3 actual count≤(min(4,q)−k+1)_+, c3 reserve45k−36 gives deficits54+18min(4,q), (30min(4,q)−54)_+, zero beyond k2. Forget c aggregate q1,2,3,>=4 gives72,96,144,192; base3 reserve156 then max108 over q4..6 paid empty207. Every donor distinct. K0>0,Kc=0 eliminates all c-tail/orphan positives, ordinary groups negative.
+K0>0,K2=0: only relevant13c and1c3, orphan0+4 delete to the named actual base. 0 before1 choices≤i; 4 after c one/two actual literal intervals total≤5−k or6−k. For13c, combined bound33−24k+9i(5−k), drop1 to3c with actual i≤q≤k, increasing arithmetic prefix maximum empty/full. Full sum −9k³/2−6k²+111k/2; subtract reserve9+45k gives decreasing negative for k≥1. For1c3 similarly full −9k³/2−3k²/2+84k, subtract c3 reserve45k−36 gives positive maxima69,72,18,0 at actual k1..4 (same univariate scalar slot formula, no cap profile scan). Forget c to3 aggregate≤159 vs156, residual≤3 per q≤6 paid empty207. Strict and no reuse.
+All exact literal/kernel and scalar donor claims pass; original strong word021c43 now direct strict. Combined earlier63 gives64/66 direct proofs, remaining0c2143,02c143. No historic grade/count changed.
+
+# C8474 m1 Q0c2143 0324 independent FULL PASS
+Source w4_A1B6_residual_C8474_m1_0c2143_unit_price_true_antichain_gate_donors_strict_0324.md. Actual stronger width gate min(K1,K2,K4,Kc)=0 valid: {1,2,4,c} true antichain four; first retained C′ above a cannot precede B or actual minimal common c, must support at least one. Same original J=S0c+S21+S14+Sc2, all named original strong. Independently rebuilt all66 true literal B+c words and all nonempty prefix V=2+r weights, exact coefficient groups for all four cap-zero branches and orphan identities; zero mismatches.
+
+K4=0 forces K0=0, only positive213 +3 and c213 +4; deleting2 maps to base13 reserve63 and c13 reserve30, maximum4 positive positions paid. K1=0 also K0=0, c23 positive insertion deficit≤23; forgetting2 actual slot between c and3 gives at most(5−k)_+ preimages to c3 reserve78, only k1 debt14, unique forget c to3 reserve41. Empty132 untouched. K2=0 ordinary13 group45−54i strict; 13c/1c3 upper26−24i, orphan after deleting0+4 ≤3i(7−i), combined26−3i−3i² positive20,8 for actual i1,2 only, paid respective3c/c3 reserve78. c13 upper2−24i plus orphan≤3i(6−i) strictly negative. All weak tie counts correct.
+
+Kc=0 hard: exact base13 group g_i=18E−54i−27 from −63, negative36 before1, positive18 after in two intervals. 213 group upper14E−15i+30, orphan count≤2(i+1)(E−i+2), true two literal 0 positions around2 and two 4 positions after1; combined A_i exact. 123 group upper B_i=−25−15i−E via exact i negative-before1 count and at least E−i+1 remaining after1 placements (actual4 free except0 already initial). For actual fixed q=slot3,i=slot1, distinct literal213 choices min(P,i),123 choices(P−i+1)_+, P=min(K2,q), inclusive tie both correct. G_i derivative in E 18+(16+2i)min(P,i)−(P−i+1)_+>0, hence E4 upper. If i>E no positive after1/orphan, 213 ≤3 per actual2 slot paid base13−63. Independently expanded G_i(4,P) and each scalar positive rank bound exactly as author: summed positive per P0..4 =0,55,51,4,0. True base3 reserve41, base23 reserve8 per actual2 slot (all four insertion placements accounted) thus combined41+8P, only P1 residual6 per actual q≤6, ≤36 paid empty132. No donor reused; no cap profile signs.
+All four actual antichain-cap-zero branches same fixed J strictly negative. Mathematical FULL PASS, combines prior64 direct to65/66 words, remaining02c143 separate. No historic source grade/count by this audit.
+
+# C8474 m1 original strong Q02c143: full literal two-anchor conditional rank donor (1437py)
+
+Author candidate, Independent audit: PASS. This supersedes the structured-only Q02c143 portion of 1437pv. Actual true residual graph source C8474 from librarian_A1B6_26_twohead_exact20_known6_complement_actual_graph_guards_20261226.json. B relations 0<1,0<3,0<4,1<3,2<3; a,b actual minima, b below B, a incomparable B; sole actual zero c D(c)={a,b}, incomparable B, every retained C′ actual common upper. Degree≤9, raw cap bounds [6,5,4,6,4,4] for 0,1,2,3,4,c. True cap monotonicity 0≤1,3,4;1≤3;2≤3. Crucial true width4 antichain {1,2,4,c}: first retained C′ must be above one of them (cannot precede any because a below C′ but incomparable B and c truly minimal over {a,b}); otherwise width≥5. Thus min(K1,K2,K4,Kc)=0; empty retained C′ gives all caps0. No numerical cap profiles or finite rank extrema used.
+Original strong Q=0→2→c→1→4→3 and q0 a→0. SAME fixed score for every true exterior word:
+ J=S_a0+2S_02+2S_14+2S_c1+2S_2c, S=1 favorable,−2 reverse.
+All five terms genuine original strong comparisons. No pair/path chosen by cap word.
+
+## 1. True literal recovery and fixed base groups
+Actual B literal words 01234,01243,01423,02134,02143,02413,04123,04213,20134,20143,20413. Insert c into any position of each, then choose actual initial prefix n0 and weakly increasing positive slots for remaining suffix respecting real caps. r=min(n0,rank before c); actual a restoration V=2+r, raw Sa0=V−3(r−rank_before0)_+. Other fixed terms V times literal sign. For each tail suffix t sum these exact signed weights over all compatible prefixes; fixed short coefficient C(t). All real a positions included, every original restored extension once. Explicit full fixed suffix coefficient receipt appended; can replay from 66 literal words and displayed formula, no cap-state sign checks.
+Delete labels0,1,2,4 from actual tail suffix to obtain base t in {empty,c,3,3c,c3}. Fix actual positive slots of each base label, including literal tie order. For each group sum all possible legal 0,1,2,4 initial/late placements with exact coefficients. We prove each such actual base group strictly negative. This fixes original actual base positions, not an abstract uniform chart weight. For a given reduced suffix, adding a late mark into raw slots 1..K has K holes plus one extra for every already placed actual mark in a slot≤K; ties preserve distinct literal orders. Removing a mark from tail to initial preserves actual cap upper bounds, and we pay aggregate exact suffix groups rather than claim termwise extension swap.
+
+## 2. Base empty and c
+If 3 initial, actual 0,1,2 all initial. Base empty (also c initial) only 4 possibly late: score −537+24 K4≤−441. Base c (c late fixed), all possible suffix coefficients c, c4,4c respectively −219,−15,−15. Strict in each.
+
+## 3. Base 3c (3,c late in this literal order)
+Use true width gate: every suffix containing all1,2,4,c impossible. Remaining positive coefficients only 23c4,234c,243c,423c, all +6. They belong to reduced suffix23c after deleting4, with base coefficient −18 (4 initial). If actual2 fixed positive slot before3, each late4 legal hole count≤K4+3≤7 (three already placed marks2,3,c, and no other positive coefficient for that reduced word). So combined source upper −18+6·7=24. There are at most min(K2,q3)≤4 distinct positive slots of 2 satisfying actual literal 2<3 (each fixed 3 slot; literal ties fixed). Total debt≤96, paid by actual reduced suffix3c with 0,1,2,4 initial, coefficient−162, all4-late variants negative and untouched. If any source impossible debt zero, same donor legal since base slots fixed. Every other coefficient nonpositive after width gate. Strict.
+ 
+## 4. Base c3 (c,3 late, in this literal order)
+Fix actual positive p=slot(c)≤q=slot(3), p≤4,q≤6. Since c late, Kc>0, width gate gives actual K1=0 or K2=0 or K4=0.
+If K4=0, positive remaining sole suffix2c13 coefficient6. Number actual positive2 slots before c ≤4, actual positive1 slots c<1<3 ≤5, both fixed literal ties, so total≤120; untouched actual base c3 coefficient−162 pays.
+If K1=0 (also K0=0), remaining positive suffixes 2c34,2c43,24c3,42c3 all +6, grouped with reduced2c3 coefficient−18. Exactly as §3 each fixed2 before c yields ≤24 (≤7 late4 holes), at most4 such slots, paid by base c3−162. 
+Remaining K2=0, K4>0. Set A=K0,E=K4≤4, B′=min(K1,q). Then A≤E, A≤K1. Only positive suffixes c134,c143,+39, c0134,0c134,c0143,0c143,+9, all with 1 after c, 4 after1. We now exactly account 1 slots and 4 insertions when 0 initial or late.
+Base c3 (1,0,2 initial) coefficient−162; 4 late variants c34,c43,4c3 all−9, so aggregate reserve ≥162+9(E+I_p+I_q), I_p=1_{p≤E},I_q=1_{q≤E}. Distinct donor from other 1-late groups.
+For 1 literal before c at slot r≤min(p,B′), 0 initial: base1c3 coefficient−99; 4 before1−57, after1−9. If r≤E, before1 has r holes (c and3 later), after1 has E−r+1+I_p+I_q holes. Thus exact negative group
+ −108−9E−9I_p−9I_q−48r.
+When r>E, no positive group can need it. For 1 before c and 0 late, all signed coefficients nonpositive; at the actual r=1 donor, if A≥1 and E≥1, exactly one 0 hole before1, one 4 hole between0 and1 (coefficient−27), at least E+I_p+I_q 4 slots after1 (coefficient−9), giving extra reserve ≥27+9(E+I_p+I_q).
+For 1 literal AFTER c at slot r≥p,r≤B′, no positive contribution if r>E. Otherwise late4 before1 has m=r+1 holes (includes c), after1 has a=E−r+1+I_q. 0 initial: coefficient c13 −9 for 4 initial, −9 for each before1, +39 after1, exact combined
+ F_r=39E+21+39I_q−48r.
+0 late: actual allowed 0 holes before1 form prefix of length N=min(A,r)+1_{p≤A}≤m (0 must before1, relative order to c counted). For each such 0 hole j, 4 after1 contributes +9 for each of a holes; 4 between0 and1 contributes −9 for each of m−j+1 holes (includes same-hole ordered 0<4), caps A≤E and r≤E guarantee these genuine holes. Thus exact combined
+ G_r=9N[a−(m+1)+(N+1)/2] ≤9m max(0,E−3r/2+I_q)
+by convexity in N∈[0,m]. No artificial equality of actual cap variables. All potential positive groups covered.
+Now scalar rank payments. If after-c positive r exists, p≤E and p≤B′, so all r1..p before-c donors legal. For p≥2, E≤4,I_q≤1 gives F_r positives over r≥2 sum at most120+72+24=216, G_r positives at most54+18=72, debt≤288. Base reserve≥162 and before-c r1,r2 at least156+213=369 even dropping after1 negative terms, strict.
+For p1 and either E≤3 or I_q=0, F positives≤129+81+33=243; G positives≤45+27=72, total≤315. Base≥162 and before-c r1≥156, strict.
+Critical p1,E4,I_q1: base reserve216, before-c r1 reserve210, total426. If A=0 no G debt, F sum≤168+120+72+24=384. If A≥1 add genuine 0-late before-c r1 reserve81, total507. Let M=min(B′,E). If M≤3, F sum≤360,G positive≤135, total495. If M=4, actual 0 hole count at r4 N=A+1∈[2,5], exact G4=9N(−3.5+N/2)≤−45 (convex endpoints); so total F≤384 + G≤135−45 gives474<507. All other actual terms nonpositive. This closes every c3 group.
+
+## 5. Base 3 (c physically early, 3 late)
+Fix actual q=positive slot3. All late0,1,2 constrained before3. Set E=K4≤4, A=K0≤E. Delete4 from tail suffix; possible reduced words are 3,13,23,123,213,013,0123,0213,2013. Fixed coefficients for each group are in receipt. We pay exact groups:
+* Reduced3: 4 initial coefficient−342; each late4 hole +39, at most E+1≤5 (extra hole for 3). Thus reserve≥147.
+* Reduced13, for fixed actual slot r of 1 before3, 0,2 initial. 4 initial−99, 4 late before1−54, after1+54. If r>E nonpositive; otherwise exact group −99+54(E−r+1+1_{q≤E})−54r ≤225−108r. Only r1,r2 may positive (≤117,9); total126, strictly paid by reduced3 reserve147.
+* Reduced013 (2 initial,0 and1 late). 4 after1 coefficient+3 and before1 but after0−27; no 4 initial branch. If r=slot1>E, no positive. Else each fixed0 hole before1 has at least one genuine 4 hole between0 and1 (same-slot literal0<4), and at most E−r+1+1_{q≤E}≤5 after1 holes. Thus all such groups ≤15−27<0.
+* Reduced123/213 with 0 initial, and reduced0123/0213/2013 with 0 late: jointly group by actual slots of 1 and2 and their literal relative order, both before3. Let r=slot1. If r>E all relevant after1 positive terms impossible, remaining nonpositive. Else m=r+1_{2 before1} is actual number of positive 4 holes before1 (includes 2 if earlier); a=E−r+1+1_{q≤E}+1_{2 after1 and slot2≤E} is number after1. Thus m+a≤E+3≤7. For 0 initial, 4 initial−36, before1−18, after1+12, group exactly −36−18m+12a.
+For 0 late, actual allowed 0 holes before1 form prefix length N≤m since A≤E. If 0 before2 then 4 after1 coefficient+6, 4 between0 and1 coefficient−6. If 2 before0, exact coefficients after1−6, between0 and1−18, which may be enlarged to the same upper +6/−6. So total 0-late bound 6N[a−(m+1)+(N+1)/2]≤6m max(0,a−(m+1)/2) by convexity in N. Combined with 0-initial group. Since a≤7−m, resulting upper increasing in a is positive only m=1 (≤48) or m=2 (≤30). For m≥3 verify: if 7−m≤(m+1)/2 (m≥5) second term0 and linear part≤−36+12(7−m)−18m<0; for 3≤m≤4 substitute gives 48−30m+6m(6.5−1.5m)=48+9m−9m²≤−6. Actual m integer.
+For fixed genuine positive slot of 2, if 1 before2, m=r; positive possible r1 and r2. If 2 before1, m=r+1; only r1 may positive, requiring actual slot2≤1. When slot2=1, previous 1-before2 r2 impossible, so at most one m2 debt in either case. Thus total≤48+30=78 per actual slot2. Pay by SAME actual slot2 donor reduced23 (0,1 initial): base−120, all late4 coefficients−6; negative capacity≥120. Distinct actual 2-slot donors, no overlap with earlier reduced3/13 or013 groups.
+All remaining terms accounted. Hence every genuine base t=3 group strict, including cap orders with 4 zero, and empty/earliest 3 ties.
+
+## Conclusion
+All five genuine base types strict for same J in original Q02c143. Sum all actual positive base-slot choices, then all actual exterior words with original multiplicities. This is an analytic literal rank donor proof, not a cap vector scan or per-order polynomial sign certificate. No external geometry branching needed beyond true width4 antichain gate. It closes whole Q02c143 independent of other original words. Root/curator must independently audit and reconcile before grade.
+ 
+## Exact fixed suffix coefficient receipt
+Input only literal actual graph and fixed J. All nonzero raw coefficients below are sums over initial prefix possibilities. For audit reproduce formula §1. No native cap values.
+
+{"3":-342,"4":24,"13":-99,"23":-120,"34":39,"43":39,"123":-36,"134":54,"143":54,"213":-36,"234":-6,"243":-6,"413":-54,"423":-6,"1234":12,"1243":12,"1423":12,"2134":12,"2143":12,"2413":-18,"4123":-18,"4213":-18,"20134":-6,"20143":-6,"20413":-18,"c01234":6,"01234":6,"":-537,"0c1234":6,"c1234":6,"01c234":-6,"1c234":-12,"c234":-18,"012c34":6,"12c34":6,"2c34":6,"c34":-9,"0123c4":6,"123c4":6,"23c4":6,"3c4":-9,"c4":-15,"01234c":6,"1234c":6,"234c":6,"34c":-9,"4c":-15,"c":-219,"c01243":6,"01243":6,"0c1243":6,"c1243":6,"01c243":-6,"1c243":-12,"c243":-18,"012c43":6,"12c43":6,"2c43":6,"c43":-9,"0124c3":6,"124c3":6,"24c3":6,"4c3":-9,"c3":-162,"01243c":6,"1243c":6,"243c":6,"43c":-9,"3c":-162,"c01423":6,"01423":6,"0c1423":6,"c1423":6,"01c423":-6,"1c423":-12,"c423":-18,"014c23":-6,"14c23":-12,"4c23":-18,"c23":-78,"0142c3":6,"142c3":6,"42c3":6,"2c3":-18,"01423c":6,"1423c":6,"423c":6,"23c":-18,"c02134":6,"02134":6,"0c2134":6,"c2134":6,"02c134":18,"2c134":24,"c134":39,"021c34":6,"21c34":6,"1c34":-9,"0213c4":6,"213c4":6,"13c4":-9,"02134c":6,"2134c":6,"134c":-9,"c02143":6,"02143":6,"0c2143":6,"c2143":6,"02c143":18,"2c143":24,"c143":39,"021c43":6,"21c43":6,"1c43":-9,"0214c3":6,"214c3":6,"14c3":-9,"02143c":6,"2143c":6,"143c":-9,"c02413":-6,"02413":-6,"0c2413":-6,"c2413":-12,"02c413":6,"2c413":6,"c413":-9,"024c13":6,"24c13":6,"4c13":-9,"c13":-9,"0241c3":-6,"241c3":-12,"41c3":-57,"1c3":-99,"02413c":-6,"2413c":-12,"413c":-57,"13c":-99,"c04123":-6,"04123":-6,"0c4123":-6,"c4123":-12,"04c123":-6,"4c123":-12,"c123":-18,"041c23":-18,"41c23":-30,"1c23":-42,"0412c3":-6,"412c3":-12,"12c3":-18,"04123c":-6,"4123c":-12,"123c":-18,"c04213":-6,"04213":-6,"0c4213":-6,"c4213":-12,"04c213":-6,"4c213":-12,"c213":-18,"042c13":6,"42c13":6,"2c13":6,"0421c3":-6,"421c3":-12,"21c3":-18,"04213c":-6,"4213c":-12,"213c":-18,"c20134":-6,"0134":3,"2c0134":6,"c0134":9,"20c134":6,"0c134":9,"201c34":-6,"01c34":-9,"2013c4":-6,"013c4":-9,"20134c":-6,"0134c":-9,"c20143":-6,"0143":3,"2c0143":6,"c0143":9,"20c143":6,"0c143":9,"201c43":-6,"01c43":-9,"2014c3":-6,"014c3":-9,"20143c":-6,"0143c":-9,"c20413":-18,"0413":-27,"2c0413":-6,"c0413":-9,"20c413":-6,"0c413":-9,"204c13":-6,"04c13":-9,"2041c3":-18,"041c3":-27,"20413c":-18,"0413c":-27}
