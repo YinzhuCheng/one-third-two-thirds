@@ -467,3 +467,23 @@ $$E[\prod(1-R_i)\mid data]\ge[b/(a+b+1+M/q)]^q.$$
 实际固定左 p<s，右 s<p 的符号 $S_i$，donor D 为所有 probes 落各自 outer。真 exterior 下两两 disjoint 原标记恢复独立，$E[S_i|ext]=w_i(1-R_i)$，$w_i=V_i/(H_i+V_i)$。所以 $E_{orig}\prod S_i=P_{orig}(D)$（不是所有成功事件概率），有效 shift $\eta=\sum w_i+\sum_j\sum_i c_{ji}/(A_j+\sum_i c_{ji})$，真实后验 $EN\le\eta$，凸减 Jensen 得 $P(D)\ge E_{true}[\prod w_i(b/(a+b+\eta/q))^q]$。再用全实际窗正齐次展开，总 shape $N_0=c+q(a+b)+2q+M$，各组≥a+b，Dirichlet $q$ 阶交叉矩给 explicit
 $$P(D)=E\prod S_i\ge [b(a+b)/(a+b+1+M/q)]^q/(N_0)_q.$$
 这是有实际共核、每部分组支持、固定原 pair 的真 donor；非锐，不能自动构成平衡排除或等级增量。
+
+## 1205fc：真嵌套模块同 floor 的独立 Gamma stick、乘积环余量与联合路径
+
+真实互不比 autonomous modules $M_i$ 大小 $n_i\ge1$，每外标签与每模块关系一致；实际外部下集相同、上集 $U_1\supseteq\cdots\supseteq U_t$，故窗口公共 floor，宽度 Y_i 非降。预先固定每模块均匀选一个名字作比较平均，不按图选对。若非 singleton，此平均比较平衡不必存在实际平衡对，后文只对 singleton 推原结论。
+
+冻结真实外 LE，槽长形状 $g_i\ge1$ 非降；真实独立单位 Gamma gap 基础下相邻 ratios $R_i=Y_i/Y_{i+1}$ 与 $Y_t$ 中性，独立 Beta$(g_i,g_{i+1}-g_i)$ 和 Gamma$(g_t)$。真模块恢复完整权 $\prod_iY_i^{n_i}=Y_t^{N_t}\prod_{i<t}R_i^{N_i}$，$N_i=\sum_{j\le i}n_j$；此正倾斜**仍保留该条件独立**，形状改成 Beta$(g_i+N_i,g_{i+1}-g_i)$ 和 Gamma$(g_t+N_t)$；等帽 ratio=1。真实词质量（常数 $\prod e(M_i)/n_i!$ 跨词相同）
+$$W=(g_t)_{N_t}\prod_{i<t}(g_i)_{N_i}/(g_{i+1})_{N_i},\quad r_i=ER_i=(g_i+N_i)/(g_{i+1}+N_i).$$
+外部全保留，不能遗漏其他窗因子。每模块内均匀随机真实名字的秩均匀，故其坐标给真条件 uniform，跨模块条件独立。$i<j$ 的平均斜比较 $m_{ij}=1-r_{ij}$，$r_{ij}=\prod_{i\le a<j}r_a$；原方向反之取负。三元环余量精确
+$$m_{ij}+m_{jk}-m_{ik}=(1-r_{ij})(1-r_{jk}).$$
+设 $d_a=1-r_a,h_i=\sum_{a<i}d_a$，$D_{ij}=h_j-h_i-m_{ij}=\sum_{i\le a<j}d_a-1+\prod_{i\le a<j}(1-d_a)$。辅助独立 Bernoulli 的击中数给
+$$0\le D_{ij}\le\min(\sum_{i\le a<b<j}d_ad_b,\sum_{i\le a<j}d_a-\max_{i\le a<j}d_a),$$
+按反向取斜。对于任意固定原 directed module path/cycle 非负边权 w，$|\sum w m-\sum w(h_{head}-h_{tail})|\le\sum w\sum_{a<b\in span(e)}d_ad_b$，闭合无散 flow 势差消去。跨度至多一个正 d 时无损；跨度 d 和≤ε时每单位边权余≤ε²/2。全词 $\sum d\le\log\prod1/r_i\le\log[(g_t+n_1)/(g_1+n_1)]$。原外词 W 加权，固定路径不按词挑。
+
+固定三模块 i<j<k 的采样坐标 A,B,C，实际长度 a≤b≤c，R=a/b,S=b/c。积分 B 的位置得 $P(A<B<C\mid len)=1-R/2-S/2+R^2S/6$。R,S 为不交 stick block 的积，真词内独立，故
+$$\mathrm{Cov}(1_{A<B},1_{B<C}\mid word)=E[R^2]E[S]/6-E[R]E[S]/4\le-E[R]E[S]/12,$$
+其中二次矩由对应 rising factorial ratio 的积给出。任意固定递增索引链 $i_1<\cdots<i_s$，对独立连续采样坐标，给倒数第二坐标条件化，前链成功率递增、最后比较成功率递减，反向 Chebyshev covariance 归纳给联合概率≤相邻边成功率乘积；反向同理。对真实长度混合，在每词相邻 spans 分离，stick blocks 独立，故 $P(A_{i_1}<\cdots<A_{i_s}|word)\le\prod(1-r_{i_j,i_{j+1}}/2)$，反向≤$\prod r_{i_j,i_{j+1}}/2$。不交真实采样对和不交 spans 内词独立。但全真实 W-average 必对产品平均，外词均值的 covariance 可抵消内词负项；不声称全局独立或负相关。非单调索引、分叉或重复端点路径不能沿用该乘积。
+
+singleton 全 t 个真实名字时，最宽窗口内部外名均真不比它，故 $g_t-1\le\Delta-(t-1)$，$g_1\ge1$，$\prod r_i\ge2/(\Delta-t+3)$。AMGM 给每词平均 r_i 至少该积的 1/(t−1) 次方；无任一原平衡固定相邻对则各真实全词 $E_Wr_i<2/3$，必要
+$$\Delta-t+3>2(3/2)^{t-1}.$$
+等号也保证存在实际平衡对。该结论为真实同 floor 双支持嵌套单点（非任意模块平均）机制，无新等级。
