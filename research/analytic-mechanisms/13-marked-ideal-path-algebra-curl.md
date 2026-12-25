@@ -1088,3 +1088,53 @@ For every possible original terminal hazardous root p in the fixed pure-left tri
 
 But 1755's narrower rank exception succeeds. For every possible original strong order of the pure-left triple, let η be fully aligned rank-exception mass as computed above. η≤31417344/1359575040<1/40. The two-tier bound (B−2/3)η≤(2/3−G)(1−λ_p) is satisfied: B−2/3<1/8 (equivalently √14>179/48); 2/3−G>1/64 (√(3/2)>235/192); 1−λ_p>4/5. Hence lhs<1/320 while rhs>1/80. This rigorously closes the original fixed three-root strong path for any of its possible six orders using this actual example's exact full-law computation. The example therefore illustrates complementary mechanisms: the structural no-bad guard and the coarser .119 sole-center threshold fail, but actual rank refinement plus neutral middle mass pays. No broad D9 coverage or grade count inferred. If only seeking an example countercontrol, Section1 and sole masses already suffice; this additional computation identifies precisely which stronger mechanism can handle it.
 
+
+
+## 1205gt/gu — ordinal W6, >=5 permanent pure roots: exact sole-center exception payment
+Sources general_W6_separated_pure_wings_one_center_stick_paths_1205go.md (gp/gq/gr), general_W6_three_pure_side_fixed_endpoint_sole_center_mass_1755.md (rank exception), sharp rotation1205ai. No source count.
+
+## 1. Actual support guard and gt rank narrowing
+Take actual maximum antichain A of six in P of max incomparability degree<=9; exterior all lower<all upper (actual ordinal; no neutral by maximality). Every true exterior word concatenates any genuine lower and upper LE. Common core W is one positive gap between actual last lower and first upper, sentinel if empty. Root actual external omission count<=4. A permanent pure-left root supports **all actual upper exterior names** (support of all true upper minima suffices by transitivity), permanent pure-right supports all lower. True mixed-capable root is neither, so has at least one actual omitted name on each side. No word-local side classification.
+
+Fix three permanent pure-left roots, original whole-law strict strong order i→j→p under no balance. Actual strict upper sets identical, so sharp rotation1205ai requires |L_i\L_j|>=2 (L=actual omitted lower set). Since |L_i|<=4, common omitted lower intersection<=2. Previous gq/gr and 1755 rank refinement cover all true exterior words except possible sole actual center p, favorable pure-left strict length order Y_i>Y_j>Y_p=W, i tail rank4, j tail rank a in {1,2,3}. Briefly: no center/other center positions paid by their true fixed-path estimates; if i,j reverse/tie, path score<=single loss ratio<=4/6=2/3; if i tail<=3, favorable score bound a/(a+2)+(3-a)/6<=2/3 for integer a (equivalent (a-1)(a-2)>=0). In rank4 bad event all four omitted lower names of i are the actual final four lower positions, j's suffix lies inside them, hence a<=|L_i∩L_j|<=2 by true strong edge rotation. Actual last lower must be in L_i∩L_j\L_p (<=2 names). If |L_i|<=3 or L_i∩L_j⊆L_p no bad rank event. This is gt, true same-upper guard; not general geometrical pure without support equality.
+
+## 2. gu actual 3+2+1 support and exact signed integrand
+Assume two other roots R1,R2 are permanent pure-right and one M genuinely mixed-capable. In a remaining true bad word from §1, let b in {1,2} be j left tail rank, d=4-b. Let W,B,D be disjoint base independent unit-Gamma gap sums: common core rank1, j pure-left tail rank b, further i protrusion rank d; thus Y_p=W,Y_j=W+B,Y_i=W+B+D. Sole actual center p implies both R1,R2 noncenter with positive right tail ranks r1,r2 in [1,4]. M left/right tail ranks ℓ,r satisfy ℓ<=3 and ℓ+r<=4 because M has at least one true opposite upper omission even if its right tail in this word zero. Its actual left prefix L is contained in B+D (i tail fills the entire four-rank left span available to any root) and right prefix length is R. Let actual right lengths R_1,R_2 for pure-right roots. These three right prefixes share endpoint W and involve gaps disjoint from W,B,D.
+
+At actual coordinates fixed group path H=(1-Y_j/Y_i)+(1-W/Y_j)=B/(W+B)+D/(W+B+D). Multiply 3H-2 by actual full volume W(W+B)(W+B+D)(W+R_1)(W+R_2)(W+L+R). Group denominators cancel, giving exactly
+W P (W+R_1)(W+R_2)(W+L+R), P=-2W²-WB+WD+B²+4BD.
+All other actual factors retained. The original score-weighted numerator and normalization homogeneous degree six, so common Gamma/simplex total-scale factor cancels. Absorb W (unit core shape becomes2) and use base independent segments with this shape shift. Suffices E[P (W+R_1)(W+R_2)(W+L+R)]<=0, since true actual denominator positive; no different posterior weighted means.
+
+## 3. Right-tail exact moments and left marked moments
+Let S=r1+r2, Q12=E[R1 R2], Q1M=E[R1 R], Q2M likewise, Q12M=E[R1 R2 R]. True nested right Gamma prefixes give
+Q12=r1 r2+min(r1,r2);
+Q1M=r1 r+min(r1,r), Q2M=r2 r+min(r2,r);
+Q12M=r Q12+r1 min(r2,r)+r2 min(r1,r)+2 min(r1,r2,r).
+From independent shared-gap Gamma cumulants (joint kth cumulant (k-1)! times common rank), or direct expansion. Zero r deterministic0. Hence Q12<=S(S+2)/4, Q1M+Q2M>=rS, Q12M<=(r+2)Q12 (extra terms <=2 r1r2+2 min(r1,r2)). If r<=min(r1,r2), exact Q1M+Q2M=r(S+2), Q12M=r(Q12+S+2).
+
+Define F_k=E[P W^k], k=0..3, G_k=E[P W^k L], k=0..2 over W(shape2),B(shape b),D(shape d). Exact right integration then
+Pstar=F3+(S+r)F2+(Q12+Q1M+Q2M)F1+Q12M F0+G2+S G1+Q12 G0.
+For general W shape w, E P=-2w(w+1)+(d-b)w+b(b+1)+4bd. F_k=(2)_k times at w=2+k. Put ℓ_B=min(ℓ,b), ℓ_D=ℓ-ℓ_B. Base Gamma internal segment proportions neutral, E[L|B,D]=(ℓ_B/b)B+(ℓ_D/d)D; multiplying B or D marks +1 shape. B increment changes P mean by -w+2(b+1)+4d; D increment +w+4b. Thus exact values:
+b1,d3: F=(6,-8,-108,-864); G0=20ℓ_B+12ℓ_D<=20ℓ; G1=18ℓ_B+6ℓ_D<=18ℓ; G2=-36ℓ_B-60ℓ_D<=-36ℓ.
+b2,d2: F=(10,-4,-108,-912); G0=22ℓ_B+20ℓ_D<=22ℓ; G1=18ℓ; G2=-48ℓ_B-36ℓ_D<=-36ℓ. At ℓ3, exact G=(64,54,-132).
+All integrations are expansions of original actual volume factors on same true gaps. Positive normalization retained.
+
+## 4. Analytic complete bad-word bound
+S=r1+r2∈[2,8] because both pure-right roots noncenter. ℓ<=3, r<=4-ℓ.
+b1: signs and moment bounds give
+Pstar<=-864-108r-36ℓ + S(18ℓ-108-8r) + [S(S+2)/4](20ℓ+6r+4).
+Convex in S, endpoints 2 and8 suffice. S2: -1072-112r+40ℓ<=-952. S8: -1648-52r+508ℓ<=-124.
+b2, ℓ<=2:
+Pstar<=-912-108r-36ℓ+S(18ℓ-108-4r)+[S(S+2)/4](22ℓ+10r+16).
+S2: -1096-96r+44ℓ<=-1008. S8: -1456+60r+548ℓ<=-1216+488ℓ<=-240.
+b2, ℓ=3: r<=1<=min(r1,r2), use exact stronger right identities and exact G=(64,54,-132):
+Pstar=-1044-96r+S(-54+6r)+Q12(60+10r)
+<=-1044-96r+S(-54+6r)+[S(S+2)/4](60+10r).
+Convex endpoint S2: -1032-64r<0. S8:-276+152r<=-124.
+Thus all true rank possibilities in §1 paid strictly; no integer profile sign table, only three actual rank classes with ordinary convex endpoint algebra.
+
+## 5. Whole actual OR and coverage bridge
+All other true words for fixed i→j→p already H<=2/3 by gq/gr/1755. Every remaining bad word under actual 3 permanent pure-left + 2 permanent pure-right + 1 genuinely mixed guard has true H<2/3 by §§2-4. Same fixed original path across all exterior words; actual full positive volume weights preserve H<=2/3, contradicting two true globally strong comparisons. Pure-right triple is order-dual.
+
+Hence in actual ordinal-separated D9 W6, at least five permanently pure roots force a balanced pair: if all six pure gp; if a fixed same-side group >=4 gq; otherwise exactly 3+2+1 after assigning permanent centers once, this gu. No center-existence assumption; bad words of all kinds retained. Not all p1-mixed or all W6. In particular does not automatically handle 3+1+2 mixed (would have two mixed factors in signed polynomial) or 2+2+2. ℓ4,r0 is excluded for M by its genuine opposite omission; if it is in fact permanent pure-left, four-root subgroup gq applies instead. No old grade/count change by this note.
+
