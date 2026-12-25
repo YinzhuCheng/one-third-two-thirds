@@ -659,3 +659,20 @@ s1 的真实零列 restricted design 为前述D10八点 mate 配置，每行恰�
 若无三角，L 只有 C9 或 C4⊔C5。后者内部允许边分别两对角和另一 C5，均无允许三角，故每跨组 triple 必耗一个内部边，只有7而9个 triple impossible。C9 按 leave 顺序 mod9，允许 triples 三 cyclic gaps≥2、和9，类型(2,2,5)/(2,3,4)/(3,3,3)。dist2,4边各9；若类型数 x,y,z，则2x+y=9,x+y=9⇒x0,y9,z0。每 dist2 边 {i,i+2} 唯一 triple {i,i+2,i+5} 或 {i,i+2,i+6}，记 ε_i=0/1。dist3 边 {j,j+3} 唯一，迫 $(1-\epsilon_{j-2})+\epsilon_{j-6}=1$，gcd(4,9)=1故全 ε同。实际 triples 随循环 i→i+1 保持，给非平凡原自同构，矛盾。
 
 这是 D11 **真实9-marker 每列3 lower blockers** 的条件平衡证明，未调用配置 catalogue，不覆盖一般 D11，不加原等级。
+
+## D6–D11 条件族统一归约：真实三 lower blockers 的正行超额不可能
+
+真反链 m≥4、Δ≤m+2、每名恰3真实 lower blockers，原无 selected balance⇒列交≤1。令 M 非空真实行数，$2a_z\le M-1$、总3m。若无 singleton，真实 rows 全互不比，$a_z\le m+3-M$，M>m 则2≥a_z≥2且M≤m+1，总≤2m+2<3m。若 singleton，真实其度≥M−2，故 M≤m+4。假设 M>m，记 k=M−m=1..4，s_i singleton 次数、s总、n=M−s、k_i=3−s_i。实际 n≥2（否则至少2m单行，M≥2m+1>m+4；n0则3m）。同真实 degree inequality 对所有非 singleton row 加和得
+$$\sum_i[(k+1)s_i-s_i²]\ge k(m+k-3),\qquad\sum\binom{k_i}{2}\le\binom n2,\ k_i\le n.$$
+四种 k 使用同一标量事实，不依 m 枚举：k4 左每项≤2s_i+2 ⇒s=m+2,n2、两2其余1，pair sum m−2>1；k3 左每项≤3s_i⇒s≥m,n≤3；s=m全1 pair m>3，s=m+1时n2、一2其余1 pair m−1>1；k2 每项 3s_i−s_i²仅0/2⇒至少m−1个1或2，s=m−1时 pair m+2>3，s=m时n2全1 pair m>1；k1 左至少m−2个1，s=m−2时 pair m+4>3，s≥m−1则n≤2全列≥1⇒n≤1。故 M≤m。M=m 有 singleton 时原预算 $\sum(s_i-s_i²)\ge0$ 迫s_i∈{0,1}、真实非单行每行含3个零列；真实 restricted m−s=n cubic incidence，pair uniqueness 给 m−s≥7。此即前面 D9–D11 singleton 临界的通一结构。
+
+m4/5/6，$3m=\sum a_z\le M\lfloor(M-1)/2\rfloor\le m\lfloor(m-1)/2\rfloor<3m$。m7/8/9 同式迫 M=m，若无 singleton 度预算迫每行3；若有 singleton 则 m−s≥7，前面 Fano restriction/mate flip/leave-cycle 各闭合。因而 **D6–D11 在这个真的三 lower blockers 条件族** 统一排除，非任意 D6–11 全覆盖。
+
+## D12 m10 的真实不对称反控制及互补原律质量供体
+
+真实9行 A_a,U_u,V_v（a,u,v∈Z/3）与10 marker x_uv,x_*，两类各自不比。miss triples $B(x_{uv})=\{A_{u+v},U_u,V_v\}$，$B(x_*)=\{A_0,A_1,A_2\}$，行到 marker 真关系恰 complement incidence；每列3、列交≤1，A行漏4、U/V漏3。此 M9<m10 正是行容量未饱和。令六 U/V 行编号 r_i, i=1..6。添加真实反链 t_i，全低于所有 markers/所有 R行**除 r_i 一一不比**；再加 p_1<…<p_6 低于所有核心，且 p_j<t_i 当且仅当 j≤6−i。无额外非传递关系。真度：marker 9+3=12；A 8+4=12；r_i 8+3+1=12；t_i 5+1+i≤12；p_j 恰 j。真实宽10（S本身；混 S/R 若至少两 S 则列交≤1而一 row 最多漏4，单 S至多3 rows；无S时 R9或T/P≤7，R/T混至多一一不比对）。S恰所有极大名，R恰非极大且不在所有 S 下的名；T恰余名中与一 R 不比者，其不同真度7..12固定每 t_i，继而固定 r_i，x_uv 由其 U/V 缺对唯一、x_* 无 U/V 缺，A由实际 miss set、p由真链全固定。真实全自同构群平凡。这反驳『这些必要条件在m10仍强制非平凡原自同构』，**不是无平衡对反例**。
+
+**独特 early breaker 的另一真原律供体。** E 为下外部，R 行反链，S upper markers；E全部在每marker前、E-R皆 e<r 除一一不同的真不比 (t_i,r_i)，无反向。G={所有 E 先于所有 R}。bad 原词只能唯一 r_i<t_i（其 r_i 唯一首行），其余 E 均在 r_i 前且所有 marker 在 t_i 后。因此形状 $w\,r_i\,t_i\,u$，w恰 E\t_i 的真实词。若 t_i 非 E 极大则 bad 不可能。若真实极大 t_i 有 d_i≥1 个 E 真不可比链，且全在 t_i 所有 E 前驱之后，那么将 t_i 移到链首前或任一链名后，有 d_i+1 个彼此不同真实 good 插位；t_i 极大保证无后继阻碍。r_i 仍首行，删除 E-prefix 的 t_i 即反向找唯一 bad，故跨源互斥。若无 active bad，G=1；否则 d=min active d_i，$P(G)\ge(d+1)/(d+2)$。G 下真实 E 与 core 词独立均匀拼接；任意在真正 induced core 交换一固定 marker 对的 automorphism 使 G 条件1/2，从而原 P 在 $[(d+1)/(2(d+2)),(d+3)/(2(d+2))]$ 内，d≥1即平衡。要求实际 core constraints，与 E→marker 条件完整，不把 induced law 当原全律。D12反控 d_i=i（链 p_{7−i}..p6），实际 U↔V、x_uv↔x_vu 的 core swap，固定 pair x01/x10 被该机制证明平衡，即使真实全 poset 不对称。
+
+**平均兼容质量：删链 guard 的特定核族增强。** 同 E/R/S 一一真缺关系，仅将 t_i 移至 r_i 之前，真 bad→good injective（独特首行恢复唯一源），β=P(bad)≤1/2。给 core 自同构 involutions 家族，每个 g 交换其自己的实际固定 marker pair，选择 g 的分布与原词独立；每行被移动概率≤ρ。定义 H_g=G∪{bad 且独特首行 r_i 被 g 固定}。在 G 用 g on core；bad兼容时 w,r_i,t_i 不动，对 u 用 g，保留所有 E-R缺关系、marker约束及真词，是 H_g 的真实 involution 反转它**自己固定pair**。所以 H_g 条件该对1/2。$E_gP(H_g^c)=\sum_iP(r_i<t_i)P_g(g(r_i)\ne r_i)\le\rho\beta$，选择一个固定 g 使兼容质量≥1−ρβ，则其原固定pair balance≥(1−ρβ)/2。不是平均不同标签概率。Latin 核三反射 c∈Z3：
+$U_u\mapsto U_{-u+c},V_v\mapsto V_{-v+c},A_a\mapsto A_{-a+2c},x_{uv}\mapsto x_{-u+c,-v+c}$，x_*固定，保持真实 incidence 且均有真 marker pair exchange。每行正好一反射固定，均匀家族ρ=2/3；任意此核一一缺行附着满足β≤1/2即平衡，无链 guard、即使全 poset非对称。非一般D12；展示真实度余量阻断 exact symmetry 后，原兼容质量机制可接管。无源等级变动。
