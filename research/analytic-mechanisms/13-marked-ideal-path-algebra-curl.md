@@ -5471,3 +5471,41 @@ If u C_L/W + v C_U/W ≤ u a_*+v b_*, then the tangent lower bound guarantees G(
 At symmetric boundary a_*=b_*=1−sqrt(2/3) this reduces to a+b≤2(1−sqrt(2/3))=τ. At (.5,0), gradient ratio v/u=3 (u=2/9,v=2/3), giving a+3b≤1/2, and dual 3a+b≤1/2. Intermediate boundary points provide a family of true asymmetric fixed-price support inequalities.
 
 All theorems retain the original actual full order-polytope weights and fixed names. Thresholds sufficient, not claimed sharp or globally resolving remaining width cases.
+
+---
+
+### 1903 — multitype genuine support-cell matching gives bounded-degree coefficient donor
+
+Extends1902 beyond one exceptional support type. Same exact true weighted rational operators1901 for pairwise disjoint genuine residual common-window modules in a fixed retained word, mutually incomparable actual exceptions. Exceptions partitioned only by identical true legal slot support K_t (actual named counts k_t, total k). For module g with original a_g slots and m_g≥1 residual labels, local support factor
+P_g(z)=∏_{j∈I_g}(1−s_j)^{-1}, s_j=Σ_{t:j∈K_t} z_t.
+Let 𝒟=Σ z_t∂_{z_t} act locally. Denote K_g=f_g(𝒟)P_g with f_g(n)=(a_g+1+n)^{↑(m_g−1)}, L_g=𝒟 K_g, F_g=a_g K_g+L_g. Here K_g is generating factor (not historical window identifier). All coefficients nonnegative. Actual base module score µ_g and supported per-cell influence δ_{g,j}=G_{g,j}−µ_g from1901.
+
+#### Actual support matching gives positive quotient
+Suppose every genuinely nonempty support cell of module g can be injected into a distinct cell of module h with SUPerset of its allowed exception type set. This is a genuine support-mask inclusion matching of original cells, not assignment of actual paired labels. For matched cells j,j', s_j'−s_j coefficientwise≥0 and
+(1−s_j)/(1−s_j')=1+(s_j'−s_j)/(1−s_j')
+has nonnegative coefficients. Unmatched h cells contribute positive inverse factors; unsupported g cells factor1. Therefore exact algebraic quotient P_h=P_g Q with Q≥0 coefficientwise. This guard can be established by Hall matching of actual support cell masks; e.g. actual identical support-mask multiplicities suffice or inclusion of each matched real cell. It retains actual overlaps of MULTIPLE distinct exceptional types, not just total counts.
+
+#### Degree-bounded coefficient dominance
+Assume a_g≥a_h, m_h≥m_g, and for the actual total exceptional count k,
+(m_h−1)(a_g+1) ≥ (m_g−1)(a_h+k+1).
+In particular it holds if a_g≥a_h+k and m_h≥m_g; or if m_g=1 (no restriction on k from this inequality). It expresses genuine larger positive-window slack or multiplicity credit paying additional supported factors. We show L_h K_g−K_h L_g has nonnegative coefficients through total degree k.
+
+For a fixed multi-index n, coefficient by P_h=P_g Q expansion is sum over u+i+v=n of
+(|u|+|v|−|i|) · f_h(|u|+|v|) f_g(|i|) · P_g[u] P_g[i] Q[v].
+Fix v and pair terms u,i interchanged. Write s=|u|≥t=|i|, r=|v|≤k; the paired scalar is
+(s+r−t) f_h(s+r) f_g(t) + (t+r−s) f_h(t+r) f_g(s).
+If s−t≤r, both terms nonnegative. Otherwise second negative but first coefficient≥ its magnitude. Our structural condition ensures n↦f_h(n+r)/f_g(n) nondecreasing for every 0≤r≤k: compare consecutive growth factors
+1+(m_h−1)/(a_h+r+1+n) ≥ 1+(m_g−1)/(a_g+1+n),
+using stipulated inequality for n0 and m_h≥m_g thereafter. Thus first product≥second, paired scalar nonnegative. Equal indices/degrees also nonnegative. Multiplication by P_g[u]P_g[i]Q[v] preserves sign. This is a direct coefficient-wise proof for all multitype supports through total degree k, not a scan of assignments or multi-indices.
+Hence
+L_h F_g−L_g F_h = a_g L_h K_g−a_h L_g K_h ≥0
+through that degree since a_g≥a_h. All remaining module factors/outside factor nonnegative, so same dominance holds for whole true score coefficient of actual exceptional counts.
+
+#### Fixed signed module donor guard (multiple type overlaps)
+Exact1901 residual score series numerator decomposes
+J_0∏F +Σ_g E_g∏_{l≠g}F_l,
+where E_g=H_g−µ_g F_g=f_g(D) Σ_{j∈I_g}δ_{g,j} O_j, O_j=[s_j/(1−s_j)]P_g, and ∑O_j=D P_g. Thus if every genuinely supported cell of positive module g has δ_{g,j}≤d_g with d_g≥0, then E_g≤d_g L_g coefficientwise. If every genuinely supported cell of credit module h has δ_{h,j}≤−d_h with d_h≥0, then E_h≤−d_h L_h. Unsupported cells O=0 so impose no artificial bound there. If d_h≥d_g and above actual cell-support injection + parameter dominance hold, paired contributions nonpositive through degree k, since d_g L_g F_h−d_h L_h F_g≤0. More generally assign fractional amounts of the fixed scalar d_g debt to available h dominance edges (as1902) with total credit ≤d_h; a module whose supported influences all≤0 can be otherwise retained as pure credit. With J_0≤0 and all positive debts paid, original true score coefficient at actual k_t nonpositive; multiply by actual ∏k_t! and sum outer actual weights. No conditioning on favorable exception assignment and no invented support cells.
+
+This is a genuine algebraic support-cost criterion, allowing heterogeneous actual exception windows and explicit private-slot omission matching rather than comparing only overlap totals. The extra parameter condition shows how a larger positive-window size or larger credit residual multiplicity pays the number of exceptional support factors. It is sufficient, not necessary; arbitrary crossing module supports without injection or score bound remain open. One exceptional type can use stronger1902 coefficient MLR without this added k condition when overlap counts ordered. Width/incomparability independent within true disjoint common-window residual/free-name guard, no historical source count.
+#### Actual heterogeneous-support example
+Retained actual chains L_A<u_A<v_A<U_A and L_B<u_B<v_B<U_B, true concatenated A then B word as1902. Residual x_A,x_B constrained between respective L,U only (genuine free pair), windows each a3,m1. Exception type1 names satisfy v_A<w<v_B; exception type2 names satisfy L_B<w<v_B; no further relations among probes, all genuinely mutually incomparable. In this true E, A's last original cell is allowed only for type1; B's first two cells allow both types; all other cells in respective modules unsupported. Both modules have fixed original scores S_{u_A,x_A}, S_{v_B,x_B}; base µ_A=0,µ_B=−1, supported cell biases δ_A=+1,δ_B=−1 as1902. Genuine support injection maps A's {type1} cell into either B cell {type1,type2}. P_A=(1−z1)^{-1}, P_B=(1−z1−z2)^{-2}; exact quotient Q=(1−z1)/(1−z1−z2)^2=(1−z1−z2)^{-1}+z2(1−z1−z2)^{-2}≥0. Here f_A=f_B=1 (m1), so direct L_B F_A−L_A F_B=3P_A² DQ≥0 coefficient-wise for arbitrary actual multiplicities of both types. Base score−1 strictly negative; same fixed score uniformly negative after true weighted summation over all exceptional placements in this retained word. This is heterogeneous true private/overlap support matching, not simply total overlap count comparison (the two types have different allowed windows). Conditional example only, other retained orders analyzed separately; no historical source count.
