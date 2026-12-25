@@ -8099,3 +8099,141 @@ For any nonempty actual C′ word, first retained label e must wait some tracked
 For X>0 and W0, section2/3 proves strict J′ at every actual cap. Remaining X,W>0 implies K0 by min raw0 and X≤Y,Z, handled by signed 1925 K0 theorem (strict ≤−194, actual x-tail debt≤169 and first-slot reserve≤−363). These three true disjoint main guards exhaust original 1192 actual support family. All retain exact original a weights and same globally fixed J′; averaging over true retained exterior words preserves signed strict inequality. Under original no-balance strong assumptions, each fixed J′ edge expectation >0, contradiction. Hence complete actual mathematical OR, no per-profile sign scan. Original literal source denominator 9 remains curator independently reconciled; no accounting action taken.
 
 Independent curator verification independently enumerated only actual finite first-slot rank identities (not cap signs): full X0 16 flags, W0 10 flags, K0 8 x-first flags with all actual a,b orders. All counts, reverse counts, baseline prices, and area coefficients in the branch proofs agree exactly. Root+independent full OR accepted; all strict source-unit evidence replaces nine original bearing group extrema. All currently exact mapped source rows are now individually complete, but unresolved old source-dependency families still require audit; neither coefficient-free full width4 nor W5 progress is claimed.
+
+
+## Q0107 onezero, B-order2013, true z0: fixed original comparisons for all c-after-x positions
+
+Root and independent signed actual z-initial and z-tail analytic domain; the complete strong-position OR is recorded separately from original source accounting. True marked graph and caps as prior c-before-x lemma. Same fixed price for each whole named path:
+ - z→x→c→y→w: J_cy=12S_zx+S_cy;
+ - z→x→y→c→w: J_yc=12S_zx+S_yc;
+ - z→x→y→w→c: J_wc=12S_zx+S_wc.
+The last is pointwise ≤J_yc on the SAME real extension since y<w forces 1_{w<c}≤1_{y<c}. This is a deterministic inequality between fixed prices, not replacing a path-dependent score. In all cases exact true a,b restoration.
+
+## 1. Real 8 initial flags, and harmless x-cap enlargement
+Since a,b,z all initial, the initial subset of x<y<w is a literal prefix of length i=0,1,2,3; c initial or late independently. Initial literal permutations of these actual labels satisfy b<x,y,z,w,c, z<w and a<c, x<y<w. For each flag sum baseline signs of Szx, Scy, Syc, Swc, with both-late comparison baseline +1. Table (i,cLate; count, four unnormalized baseline sums):
+0,0;5; 5,5,−10,−10
+0,1;3; 3,3,3,3
+1,0;18; −9,18,−36,−36
+1,1;8; −4,8,8,8
+2,0;42; −42,−15,−27,−84
+2,1;15; −15,−30,15,15
+3,0;60; −60,−51,−9,−66
+3,1;18; −18,−36,18,18.
+These are exact finite literal-prefix counts, not score sign verdicts on native cap profiles.
+
+Actual X≤Y. Increasing x's raw deadline to Y adds only extensions with x late (z initial), hence Szx=+1 and each other single comparison term ≥−2 in them. Consequently each of the above signed J's can only increase by this algebraic enlargement; we upper bound without asserting these added words belong to original source. Thereafter late x,y chain has equal deadline Y. Let Y,W,C denote actual late Γ prefix lengths for y,w,c, with raw shapes y≤6,w≤7,c≤5, y≤w. H=Y²W/2−Y³/3 true volume for late x<y<w; T=YW−Y²/2 true late y<w. For both c,y late, let Q2=∫_0^Y(W−t)(C−t)_+ dt, Q3=∫_0^Y t(W−t)(C−t)_+ dt (failure c≥y with y<w and x<y<w respectively).
+Then exact raw price formulas via the flag table and true area corrections are
+ J_cy=65H−90T−519W−771+C(39H−40T−210W−252)−9Q3−24Q2,
+ J_yc=50H−144T−531W−729+C(30H−64T−165W−198)+9Q3+24Q2.
+The latter uses opposite failure area C times true chain volume minus Q. No omitted normalization: each initial order counted literally, and each true late gap with q labels gives g^q/q!, whose expectation under unit shape independent Γ gaps is one per literal allocation.
+
+If C≤Y (raw c≤y) then Q2=WC²/2−C³/6 and Q3=WC³/6−C⁴/12. If Y≤C then Q2=CT−H and Q3=CH−WY³/3+Y⁴/4. The exact moment formula for actual nested prefixes R_i is ∏(r_i+Σ_{j<i}e_j)_{e_i} for E∏R_i^{e_i}, with raw prefix order. These are all required Γ moments; resulting two price polynomials are affine in raw w on each true order c≤y≤w, y≤c≤w, y≤w≤c. Thus it suffices to bound their literal algebraic endpoint substitutions w=y and w=7, even if this enlarges order interval. We explicitly prove the endpoint polynomial signs, not take a finite sign table.
+
+## 2. c≤y≤w: hardest endpoint signs (0≤c≤min(y,5), 0≤y≤6)
+Write price E J=A(y)+c B(y)+E(y,c).
+
+### J_cy at w=y
+A=(65/6)y³−12.5y²−(1627/3)y−771,
+B=6.5y³+19y²−213.5y−483.5,
+E=−1.5yc³+4c³−16.5yc²−17.25c²+0.75c⁴.
+Since c≤y, 4c³+0.75c⁴−1.5yc³≤4c³−0.75c⁴; for c≥1 actual y≥1 and 4c³≤20c², so E≤0 (also c=0). A≤−(457/3)y−771 from y≤6; B≤134.5y−483.5. If B≤0 done. Else c≤5 gives J≤(134.5·5−457/3)y−(483.5·5+771)≤−67.5 at y≤6.
+
+### J_cy at w=7
+A=−4404−(2555/6)y+272.5y²−(65/3)y³,
+B=−2065.5+142y+137y²−13y³,
+E=−132.75c²−6.5c³+0.75c⁴≤−132.75c².
+B increasing on [0,6] (derivative concave, positive endpoints), B≤910.5. A increasing on [1,6] (derivative concave, positive endpoints), with separate y=0 also smaller; actual integer y yields A≤−1829. Therefore J≤−1829+910.5c−132.75c²≤−1829+910.5²/(4·132.75)<−267. No cap profile sign check.
+
+### J_yc at w=y
+A=(25/3)y³−47y²−(1759/3)y−729≤−(859/3)y−729,
+B=5y³−2y²−191y−376.5,
+E=1.5yc³−4c³+16.5yc²+17.25c²−0.75c⁴.
+Positive E≤c(120y+86.25) by c≤5. Then Bc+E≤c(109y−290.25) using y²≤36 and dropping negative quadratic. If this coefficient nonpositive done; else c≤5 yields J≤(545−859/3)y−(729+5·290.25)<0 at y≤6.
+
+### J_yc at w=7
+A=−4446−(2665/3)y+247y²−(50/3)y³≤−4446, as the factor −2665/3+247y−50y²/3 increases on [0,6] and is negative at6.
+B=−1664.5−140y+122y²−10y³≤0: derivative positive on [1,6] by concavity and endpoints, B(6)<0 and B(0)<0.
+E=132.75c²+6.5c³−0.75c⁴≤165.25c²≤4131.25, overpaid by A.
+
+## 3. y≤c: actual y≤5 (since c≤5)
+Both prices now linear in c, E J=A(y)+c B(y). The following exact endpoint coefficients follow by substitution of the Q2,Q3 identities and the displayed Γ moment formula; all decimals are terminating rationals.
+
+### Order y≤c≤w
+J_cy, w=y:
+A= (58/3)y³+37.75y²−(3383/6)y−771+0.75y⁴,
+B=5y³−2y²−281y−462.
+Using y≤5 gives A≤202y−771, B≤−462; c≥y pays.
+
+J_cy, w=7:
+A=−4404−(1678/3)y+695.75y²−(259/6)y³−2.25y⁴,
+B=152y²−414y−1932−10y³.
+B≤346y−1932≤−202, so substitute c=y for an upper. Combined A+yB=−4404−(7474/3)y+281.75y²+(653/6)y³−12.25y⁴. The term y²(653/6−12.25y) is not the required scaling: after factoring one y from the last two terms, the factor is (653/6)y²−12.25y³, increasing on [0,5], value 1189 7/12 at5. Hence A+yB≤−4404+107y<0.
+
+J_yc, w=y:
+A=−y³/6−28.25y²−(3599/6)y−729−0.75y⁴<0,
+B=6.5y³+19y²−192.5y−363≤65y−363<0.
+
+J_yc, w=7:
+A=−4446−(6209/6)y+410.75y²−(385/6)y³+2.25y⁴,
+B=176y²−171y−1518−13y³.
+Combine last A terms ≤−(635/12)y³ by y≤5; then factor y and complete square: 410.75y−(635/12)y²≤410.75²/(4·635/12)<6209/6, so A≤−4446. B≤402 by derivative positive on [1,5] (concave with positive endpoints), B(0)<0. Thus Bc≤2010, paid.
+
+### Order y≤w≤c
+J_cy, w=y:
+A=(103/3)y³−11.25y²−(4643/6)y−771+0.75y⁴≤178.25y−771,
+B=5y³−17y²−232y−252≤−252. Since c≥y done.
+
+J_cy, w=7:
+A=−5874−(2707/3)y+800.75y²−(259/6)y³−2.25y⁴,
+B=137y²−365y−1722−10y³≤320y−1722≤−122.
+Substitute c=y, combined −5874−(7873/3)y+435.75y²+(563/6)y³−12.25y⁴. After factoring one y from the last two terms, (563/6)y²−12.25y³ increases on [0,5] to 814 7/12. Together with 435.75y²≤2178.75y this gives ≤−5874+369y<0.
+
+J_yc, w=y:
+A=(58/3)y³−48.75y²−(4589/6)y−729−0.75y⁴<0 by y≤5,
+B=6.5y³−0.5y²−172y−198≤−9.5y−198<0.
+
+J_yc, w=7:
+A=−5601−(3535/3)y+547.25y²−(385/6)y³+2.25y⁴,
+B=156.5y²−150.5y−1353−13y³.
+A≤−5601+y[−3535/3+547.25²/(4·635/12)]≤−5601+238y≤−4411 by the same square bound. B≤182 by derivative positive on [1,5] and B(0)<0. Thus Bc≤910, paid.
+
+All inequalities are analytic scalar bounds on actual raw caps; no finite cap-profile signs or source maxima. This proves whole z0 for each of the three fixed prices. The last price J_wc bounded by J_yc under same true order. For true z>0 these same fixed prices must still be proved before completing any named original path.
+
+## 4. Complete same-price extension to z tail; all original 2013 paths
+
+Allow actual z raw cap arbitrary ≤5. Its true initial-slot part is exactly the z0 proof above: with z initial the actual positions beyond first C′ are unused by z, so all actual z-initial extension counts and a/b weight coincide with those computed by the z0 flag sum.
+
+For the remaining true extensions with z after first C′, condition on actual base word retaining a,b,c,z,w,C′, delete only x<y. Let M be number of actual holes for y after b and before earliest actual y successor (w/C′), first P≤M legal for x. Degree9 gives M≤10, as all base labels strictly between b and the y deadline must be y-incomparable (x removed; b is true predecessor). If z after y deadline, probability z<x is zero. Else j≥2 holes precede z, since first C′ before z. Conditioning on fixed base, x,y ordered hole pairs are uniform, so normalized P(z<x) increases with x cap P once P>j (new rows all after z), and for P≤j is zero. At P=M its value is (M−j)(M−j+1)/(M(M+1)).
+If M≤9, this is ≤56/90=28/45. If M=10, all nine actual y-incomparable labels lie inside this interval. In particular actual a∥y must lie after b. Since a before first C′ and z after first C′, at least three holes precede z, hence ratio≤56/110<28/45. This reasoning uses the actual full degree9 budget, not a virtual cap. Thus every real z-tail base has normalized S_zx≤3·28/45−2=−2/15. Any one c comparison has normalized signed score ≤1, so each of the three fixed J prices is ≤12(−2/15)+1=−3/5 strictly under that same conditional original law. No alteration to the c comparator or base selection.
+
+Summing the true z-initial and z-tail parts yields the corresponding single fixed J negative for each actual original path with 2013 and c after x. Paths c before x (including c→z→x and z→c→x) excluded by universal fixed Scx theorem, using no-balanced-pair transitivity if necessary. Together complete original 2013 all five c positions for one actual zero; exact historical source-grade mapping remains separate.
+
+
+## Q0107 solezero 0213 c after w: genuine w-rank shared proof, no cap-order scan
+
+Actual graph x<y<w,z<w, z incomparable x,y, b below B, a incomparable B, true unique c above a,b incomparable B, a,b below all actual retained C′. Raw caps X≤Y≤W, Z≤W, c cap K≤5; X,Y≤6,Z≤5,W≤7. Fix the true retained C′ exterior word; physical slots indexed 0 (before its first point, after b) through each actual deadline. Fix J=6Sax+Sxz+4Swc, forward +1 reverse −2 along original strong 0213 x→z→y→w→c (a→x). No choice of price by exterior word.
+
+For any actual placed B word (x<y<w,z<w physical), let t=physical slot of w, n0=#B in slot0, A=n0+1, and C=expanded c prefix holes (K+1 plus #B at or before K). Actual a before b has one placement giving C c holes; a after b has actual initial expanded positions r=1..A, with C−r+1 choices of c after a. Hence Z=(A+1)C−A(A−1)/2, actual full multiplicity (C≥A). If x initial with 1-based literal B rank j, N(a<x)=(j+1)C−j(j−1)/2; if x late, N(a<x)=Z. Sxz equals Z or −2Z according to true literal B order. If t>K then c<w always, J≤6Z+Z−8Z=−Z<0. Therefore only t≤K≤5 needs analysis; then C=K+5≤10 constant across all B placements at that t.
+
+If t=0 all four B points initial, A=5 and expanded holes before w R=4. N(w<c)=6(C−4), since exactly one a slot is after w and all six a placements have the same C−4 count of available c slots after w. Thus Swc=6C−52. In the 3 actual B orders xyzw,xzyw,zxyw, x rank1 twice and rank2 once. Sax respectively 20−6C,20−6C,17−3C, and Sxz sums to zero. Summed J=−282−18C<0. These three true literal extensions are always feasible in slot0.
+
+For t≥1, w late, A≤4, R=t+4 expanded slots before w. All a positions precede w, so N(w<c)=(A+1)(C−R), hence Swc=(A+1)(C−3R)+A(A−1). This equality remains valid when C=R, but here K≥t gives C≥R+1. Clip actual physical caps to t: a0=min(X,t), b0=min(Y,t), d0=min(Z,t); a0≤b0≤t,d0≤t. (Use a0,b0 to distinguish cap numbers from actual labels.) The following fixed rank grouping is exact and disjoint, with all true ties accounted by separate literal B orders:
+- x,y,z initial: A4, three true B orders, total base J=342+6C−180R.
+- x,y initial and z late: A3, x rank1, x<z, J=57+8C−48R; d0 choices.
+- x initial y late and z initial: A3, x rank1 or2, Sxz signs alternate, sum J=105+22C−96R for each actual y slot (b0 choices).
+- x initial and y,z late: A2, x rank1, x<z, J=15C+19−36R; b0 d0+min(b0,d0) literal choices (two y/z orders at equal hole).
+- x,y late and z initial: A2, a<x always, z<x, J=24C+4−36R; N(a0,b0) weak positive slots for x≤y.
+- x,y,z late: A1, a<x always, J=22C−24R for each of literal xyzw,xzyw, and 16C−24R for zxyw. For each of the three orders number of actual placements is the weak triple count with that order's caps. In particular each ≤binom(t+2,3), and N(a0,b0)≤t(t+1)/2.
+
+All displayed signed affine functions increase in C, so replacing C≤10 by10 gives a common upper without optimizing any cap profile. Set R=t+4. Base ≤−318−180t (always present). Other first-position terms ≤−55−48t for d0 choices, ≤−59−96t for b0 choices, ≤25−36t for the x-initial,y,z-late copies; all strictly negative. Last two classes have upper per literal count (100−36t), (124−24t), (64−24t), respectively. Hence only the following scalar rank-bound checks, independent of any actual cap profile:
+* t=1 total possible positive ≤64·1+(100+100+40)·1=304, paid by base498.
+* t=2 possible positive ≤28·3+(76+76+16)·4=756. If d0≥1, base678 plus one xy-initial/z-late reserve151 gives829. If d0=0 then all three-late terms absent, only84 possible.
+* t=3 possible positive ≤2·52·10=1040. If d0=0 none; if d0≥1 base858 plus reserve199=1057.
+* t=4 possible positive ≤2·28·20=1120. If d0=0 none; if d0≥1 base1038 plus reserve247=1285.
+* t=5 possible positive ≤2·4·35=280, paid by base1218.
+These are direct binomial bounds in the single genuine w rank (five small values forced by the actual c cap), not a finite table of cap profiles, and each reserve is an actual disjoint existing rank grouping counted once. All actual scores strictly negative at each t. No virtual c cap replacement used: where such moment bound applied C is only a monotone bound on the exact affine signed functions of that same original fixed price.
+
+Thus over every actual true exterior, J<0, contradicting no-balance along original strong a→x,x→z,w→c. This closes 0213 onezero c-after-w as a true whole-position proof. Root and independent audit signed; c-after-y remains separate. No source count until complete Q0107 whole real OR.
+
+
+Strict scope: these are true fixed-original-price whole-position mechanisms in the actual solezero Q0107 geometry; no promotion of any unreconciled historical source denominator, no claim of complete original Q0107 or width4. The root and separate mathematical reviewers signed the displayed analytic branches; source membership remains under the complete true guard audit.
