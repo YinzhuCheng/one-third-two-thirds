@@ -5332,3 +5332,42 @@ and total unnormalized score/k!=−4 binom(k+2,2)+2 binom(k+2,3)+2 binom(k+2,4)
 by ordinary weak-composition sums (Σh_A=binom(k+2,3), Σh_A h_B=binom(k+2,4)). Score numerator per binom(k+2,2) is (k²+3k−24)/6, negative for k≤3, positive for k≥4. At k3 true W_total=6·85=510, J_total=6·(−10)=−60, despite actual conditional positive placements. This is a genuine exact crossing-support weighted compensation with repeated exception type, not equal weighting of quotient states or invented donor. Scope only this actual retained word; other legal retained orders would require same-score guard separately. Degree≤10 for k≤3 because ≤11 true points; not a historical D10 source claim.
 
 General theorem width/incomparability independent under actual disjoint common-window residual and free-name support guards. No W4/W5 work or source counts.
+
+---
+
+### 1902 — actual overlap monotone-likelihood coefficient donor between common-window modules
+
+Uses true weighted operator identity1901, one exceptional type: k mutually incomparable named exceptions share exactly one actual legal original window K (fixed retained word E); residual labels form genuine pairwise disjoint common-window modules g, with a_g slots, m_g≥1 residual names, c_g=|K∩I_g| actual overlap slot count. Fixed score reads residual/retained comparisons only. For c_g>0, let µ_g=B_g/a_g base module score and barG_g average actual cell score G_{g,j} over K∩I_g. Define signed overlap influence δ_g=barG_g−µ_g; if c_g0 take δ_g=0. All these derive from true support, no arbitrary private mask proxy. Overall base expected score J_0=C+Σ_gµ_g.
+
+#### Exact occupancy derivative algebra
+Put P_g(z)=(1−z)^{-c_g}, D=z d/dz, K_g(z)=(a_g+1+D)^{↑(m_g−1)} P_g, L_g=D K_g. Then positive true residual-count generating factor F_g=a_g K_g+L_g (same as1901). Signed g factor obeys EXACT
+H_g−µ_g F_g=δ_g L_g.
+Indeed H=(B+barG D)K, F=(a+D)K, µ a=B; all Euler operators commute. Therefore original weighted fixed score generating series up to outside positive P0 factor is
+J_0∏F_g +Σ_g δ_g L_g ∏_{l≠g}F_l.
+All coefficients of K,L,F nonnegative, with c_g=0 giving constant K and L=0 (no actual overlap). So each δ_g≤0 contributes pure credit for all k; positive δ require a true transfer.
+
+#### Structural module dominance without cap profiles
+Let g have positive δ_g, h negative δ_h. Suppose
+a_h≤a_g,  m_h≥m_g,  c_h≥c_g.
+Thus credit module h has no larger genuine window, no fewer genuine residual probes and no smaller actual exceptional overlap. Assume c_g,c_h>0 (c_g0 irrelevant). Coefficient sequences
+K_g[h_index]=(a_g+1+h_index)^{↑(m_g−1)}·binom(h_index+c_g−1,h_index)
+have consecutive ratio
+K_g[n+1]/K_g[n]=[(a_g+m_g+n)/(a_g+1+n)]·[(c_g+n)/(n+1)].
+The first factor equals1+(m_g−1)/(a_g+1+n); under structural order it and second factor are no smaller for h than g. Hence K_h[n]/K_g[n] is nondecreasing in integer n, exactly a monotone likelihood ratio of true occupancy coefficients. No evaluation over cap vectors. It follows
+L_h K_g−L_g K_h coefficient-wise≥0:
+coefficient at z^N is sum over i+j=N of (i−j)K_h[i]K_g[j]; symmetrize i>j to (i−j)(K_h[i]K_g[j]−K_h[j]K_g[i])≥0.
+Finally
+L_h F_g−L_g F_h = a_g L_h K_g−a_h L_g K_h ≥0 coefficient-wise,
+by a_g≥a_h. Thus if |δ_h|≥δ_g, the coupled positive/negative contribution
+δ_g L_g F_h +δ_h L_h F_g
+is coefficient-wise nonpositive, all remaining positive F factors and actual outside-support factor preserve sign. This is a genuine same-law transfer of numerator debt, not a virtual physical donor assignment; no comparison directions or exceptional labels changed. In particular if J_0≤0 and all positive δ can be paid by such negative modules, original score nonpositive for EVERY actual exception multiplicity k (same true support K), after extracting coefficient and multiplying exact k! true named-order multiplicity.
+
+More generally define directed dominance edges g→h from positive to negative modules satisfying those actual a,m,c inequalities. A fractional nonnegative flow f_{gh} with Σ_h f_{gh}=δ_g, Σ_g f_{gh}≤−δ_h certifies coefficient-wise total cancellation by linear combination of the paired inequalities after multiplying all other F factors. This is a module-operator dominance condition on fixed signed score coefficients, not an LP over pair labels or virtual placements. Existence equivalent to ordinary bipartite weighted Hall cut (flow), and sufficient, not necessary. It can transfer many groups simultaneously and preserves actual support overlap c; no count of cap profiles or assignments required.
+
+#### Genuine two-module crossing example (conditional retained word)
+Take actual chains L_A<u_A<v_A<U_A and L_B<u_B<v_B<U_B; residual x_A satisfies L_A<x_A<U_A, x_B satisfies L_B<x_B<U_B, incomparable with respective two internal anchors; no residual cross relation. k actual independent exception labels w satisfy v_A<w<v_B, with no additional cross relation to residual probes; all x_A,x_B,w mutually incomparable. Retained actual word concatenates A then B (consistent transitive v_A<v_B). Both residual windows have a=3 original slots, m=1, disjoint in this word. Actual w legal window starts in last cell of A module, crosses gap, ends before v_B (first two cells of B). So c_A=1,c_B=2. Fixed scores S_{u_A,x_A}+S_{v_B,x_B}, genuine both incomparable. A base score µ_A=0 (2/3 of its cells after u_A), allowed overlap last cell raw+1, hence δ_A=+1. B base µ_B=−1 (1/3 after v_B), allowed overlap first two cells raw−2, hence δ_B=−1. J0=−1. Structural dominance h=B (larger true overlap, same a,m) pays g=A for every k.
+Indeed K_A=(1−z)^−1, K_B=(1−z)^−2, and exact
+L_B F_A−L_A F_B=3z/(1−z)^4 ≥0 coefficient-wise.
+The actual original weighted total conditional score for this retained word is always negative (base term already strict), no exception placement enumeration. All declared relations acyclic and restored labels pairwise incomparable; degree grows with k but family real for arbitrary k. This conditional example illustrates exact occupancy-overlap donor mechanism, not a proof across other legal retained exterior words of that poset or a new historical D9 count.
+
+One exceptional type shared support is essential for this univariate MLR proof. Multiple true support types can use1901 multivariate rational series but this coefficient dominance does not automatically factor. General width/incomparability independent within stated actual window/module guard.
