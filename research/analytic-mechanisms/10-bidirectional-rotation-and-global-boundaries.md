@@ -84,3 +84,16 @@ Pr(∀d:g<d)≥∏_d Pr(g<d)。
 ∏_{b∈L}Pr(b<h) + ∏_{d∈U}Pr(g<d) ≤ 1+2ε，
 
 空积取1。这个图结构约束对任意实际偏序成立，可与早期两侧旋转的二项式边界预算、Gamma 窗重叠、强方向反证配合；单独不宣称覆盖所有剩余结构。
+
+
+### 归属与真实 Hellinger 核
+
+枢纽同方向正关联是经典 Shepp 的 XYZ 不等式（[The XYZ Conjecture and the FKG Inequality, 1982](https://doi.org/10.1214/aop/1176993791)），严格形式见 Fishburn, *A correlational inequality for linear extensions of a poset*, Order 1 (1984), 127–137（[DOI](https://doi.org/10.1007/BF00565648)）。相对平移区间密度是连续证明接口，不将经典 XYZ 作为本项目首创。这里研究真实前沿交换和更强几何估计的组合价值，原创性仍需文献核验。
+
+对于任意真实反链 A，固定其他全体真实坐标。各名条件独立均匀于其真窗 W_i，长度 L_i。定义归一指示函数 u_i=1_{W_i}/√L_i，Hellinger affinity a_ij=<u_i,u_j>=O_ij/√(L_i L_j)，O_ij 为重叠长度。真实两窗都落在重叠时，交换顺序对称，故 δ(i,j)≥(1/2)E a_ij²；中心比较量绝对值≤1−E a_ij²。更进一步 K_ij=E a_ij² 是正半定且对角为1的 Gram 核（u_i⊗u_i 的内积再按同一真实外部质量平均）。这是几何核与真实比较下界的接口，不是修改原线扩张法则。
+
+上述双前沿 guarded swap 事件精确满足 Pr(guards)=ε+E a_ij²/2（ε=Pr(g<h)）：g<h 自动满足，h<g 且守卫满足恰意味着两名坐标都位于真实共同窗。故前沿乘积和≤1+ε+E a²/2≤1+2ε。
+
+真实同左端窗的 a²=min(L_i,L_j)/max(L_i,L_j)=exp(−|log L_i−log L_j|)。若同一真实外词的相对长度范围≤R，反链 m 名的两两 log 距离之和≤floor(m²/4)log R（逐切点计左右组乘积）；Jensen 得某个固定原比较的 δ≥(1/2)exp(−(floor(m²/4)/binom(m,2)) E log R)，真实外权不变。还可利用 Chapter11 的真实 Beta stick-breaking：条件真外词内各窗真实整数 cap r_i，累计 T_j 比 R_j=T_j/T_{j+1} 在完整长度积倾斜后独立 Beta(j+n_{≤j},1)。对真实 cap a≤c 的对，E(a_ij²|word)=∏_{j=a}^{c−1}(j+n_{≤j})/(j+n_{≤j}+1)。若 m 名真实同前驱，实际 cap≤K=Δ−m+2；以实际帽值升序的第 i 名和任一更晚名的比至少 (i+1)/(K+i)。按同一原总对分数平均，最终某个固定实际比较满足
+δ≥[∑_{i=1}^{m−1}(m−i)(i+1)/(K+i)]/[2 binom(m,2)]。
+这是实际真窗重叠的统一概率界，不在不同外词挑不同的终局见证。
