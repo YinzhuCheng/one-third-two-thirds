@@ -4415,3 +4415,42 @@ This theorem is insensitive to width, chain/antichain geometry of the retained r
 General variable form: for q fixed actual probes with common lower set and Δ degree, A=Δ−q+2 true cap level bound, at least Z=max(0,q−A) equal-length unordered pairs (stronger balanced occupancy count possible). Let N=q(q−1)/2−Z. Then same proof gives M≤N[1−exp(−Lcap/N)] with
 Lcap≤Σ_{r=2}^A (1+1/[3((2r+1)^2−1)])·[q+2r−1−2√((r−1/2)(r−1/2+q))],
 using continuous AMGM per unit cap change and sharp r-specific atanh bound. Whenever this < q(q−1)/6, a genuine balanced pair exists among the fixed q. This is a width-free degree/probe-count structural sufficient inequality; no arbitrary cap profiles or source counts. If N=0, all pairs equal effective lengths, trivial. It is not asserted sharp.
+
+---
+
+## Coupled true rank-gap identity: improves slack≤2 to w≥6
+
+Use the exact full outside-law support gap capacities of1873; restate the essential guards. For actual B antichain of size w, let real lower/upper supports L,K, outside density Π true widths w_x. Suppose maximum actual omitted B count per lower/upper support is q_L,q_U, with q_L+q_U<w. Then every actual outside chart has a true positive common window [ℓ,t], ℓ=max L (0 sentinel), t=min K (1 sentinel), since a B label supports both extremal witnesses. Put W0=t−ℓ>0, e_x=(ℓ−ℓ_x)+(t_x−t)≥0, w_x=W0+e_x. All actual comparisons and exterior coordinates retained. For every lower support gap g_j of1873, n_j=number B names missing all top j actual lower labels. Define
+S_j = g_j Σ_{x: supports at least one of top j} 1/w_x,
+R_j = g_j Σ_{x: misses all top j} 1/w_x.
+Use exactly the dual upper gap interpretation for upper j; now let j range over BOTH actual side gap lists. The true piecewise top-group shift of1873 (preserving actual lower/upper ordering, injective outside domain, one gap scaled θ with determinantθ) gives E_actual S_j≤1 for each fixed real gap index. No statement S_j≤1 pointwise. All n_j,R_j are true chart variables; there is no assumption they are independent.
+
+For deterministic actual incidence bounds n_j≤M_j (lower/upper respective lists), set M_sum=Σ_j M_j, q_max=max(q_L,q_U). If every antichain member omits at most r outside supports the n_j vanish for j>r on either side, so only those finitely many fixed gap indexes enter. Define total chart extension odds
+C_chart=Σ_x e_x/w_x, so C_chart=Σ_j R_j.
+And exact
+Σ_j n_j g_j = Σ_x e_x,
+Σ_x 1/w_x = (w−C_chart)/W0,
+S_j+R_j = g_j Σ_x 1/w_x.
+Combining,
+Σ_j n_j(S_j+R_j) = (w−C_chart) Σ_x e_x/W0.
+Now f(s)=s/(1+s) concave increasing, and C_chart=Σ f(e_x/W0). Jensen gives C_chart ≤w f[(Σ e_x/W0)/w], equivalently (w−C_chart) Σ e_x/W0 ≥w C_chart (since C_chart<w as W0>0). Meanwhile Σ n_j R_j≤q_max Σ R_j=q_max C_chart. Subtraction gives a single pointwise identity-derived inequality
+Σ_j n_j S_j ≥ (w−q_max) C_chart.
+Averaging under genuine original outside law, n_j≤M_j and S_j≥0, E S_j≤1, hence
+E C_chart ≤ M_sum/(w−q_max).
+This improves the earlier per-gap support/missing-ratio bound and requires no conditioning independence between gap rank and omission counts.
+
+For completeness, the previous comparison argument1873 decomposes each actual conditional uniform B coordinate into left extension, common window, right extension. Left/right masses α_x=(ℓ−ℓ_x)/w_x, β_x=(t_x−t)/w_x. To upper-bound P(x<y |outside), move x-left to −1 and x-right to common uniform, move y-right to 2 and y-left to common uniform (stochastic monotonicity with conditionally independent draws). Margin ≤(α_x+β_y)/2. Choose a fixed actual majority Hamilton path in B (forward probabilities≥1/2). Summing forward margins ≤E C_chart/2 because sources/targets distinct. Therefore some fixed B pair has reverse probability at least
+max(0,1/2−M_sum/[2(w−q_max)(w−1)]).
+So M_sum/(w−q_max)≤(w−1)/3 suffices for an actual balanced pair.
+
+## Slack≤2, w≥6 (full conditional theorem)
+Suppose no balanced pair inside actual B, w≥6 and Δ≤w+1. Then r=Δ−w+1≤2, as before. The independent true sparse-row packing proof in1873 gives q_L,q_U≤2: each real lower label omitted by at most one pure-lower row and at most one mixed row (otherwise full same-side support and at most one exclusive each direction gives balanced actual rotation); dual. Any two distinct lower labels simultaneously omitted by at most1 B name (would otherwise be two identical full pure-lower supports, genuine twins); dual. Thus real deterministic gap bounds M_1≤2,M_2≤1 lower and upper, all others zero; M_sum≤6, q_max≤2. As w≥6>4≥q_L+q_U the real common intersection is positive. The coupled bound gives E C_chart≤6/(w−2)≤1.5 when w=6, decreasing thereafter, while (w−1)/3≥5/3. Contradiction. Hence EVERY such actual antichain w≥6, Δ≤w+1 contains a balanced pair, strictly from full original structure. No w5 claim; no classification scan. In addition to D9 high-width examples, this applies e.g. w6 Δ≤7.
+
+## Optional sharpenings of the same real capacities
+Individual-gap Jensen refinement: with O=w−M_j−q_U≥1 and ordinary upper-supported among lower-top supporters, each missing x has width≥each such y width +g_j. Thus g_j/w_x≤f(g_j/w_y); average y and use concavity of f to bound R_j≤M_j f(S_j/O), then actual E S_j≤1 gives E R_j≤M_j/(w−M_j−q_U+1). Dual. This is a useful alternative with asymmetric q sides; take min of total such bound and coupled identity. It is not by itself enough for w6 with both q=2 (bound11/6>5/3).
+
+Stronger coupled nonlinear bound: at most Q=q_L+q_U<w names have positive e_x in any actual chart, since active extreme witnesses are omitted by at most those counts (overlap may reduce). If Q=0 then all e_x=0. Else Jensen over at most Q positive ratios (pad zeros to Q) gives Σ e_x/W0≥Q C_chart/(Q−C_chart), C_chart<Q. Then
+Σ n_j S_j ≥ (w−q_max) C_chart + (w−Q) C_chart²/(Q−C_chart).
+The right function is increasing convex for 0≤C<Q (derivative positive, second derivative of C²/(Q−C) positive). Averaging and Jensen under true full law yields
+M_sum ≥ (w−q_max) Cbar + (w−Q) Cbar²/(Q−Cbar), Cbar=E C_chart.
+If Cbar=Q would contradict finite M_sum (and actually C_chart<Q a.e. gives Cbar<Q). This is a scalar analytic tighter certificate in actual support regimes. For example it can replace the simpler M_sum/(w−q_max) condition, but no new small-width universal theorem asserted here.
