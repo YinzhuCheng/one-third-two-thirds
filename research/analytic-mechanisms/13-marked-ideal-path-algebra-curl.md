@@ -595,3 +595,41 @@ Suppose selected A admits an actual support chain i_1,...,i_t with D_{i_r}⊆D_{
 or any sharper actual endpoint potential gap. If t≥7, its no-balance required score >(t−1)/3≥2 contradicts the bound. For smaller t use the actual endpoint range or combine with the fixed-path criteria 1205gc. Do not infer existence of positive common core from the support chain alone; the actual common intersection must be verified. No new coverage count.
 
 Concrete non-twin parameter example: E a chain, t=7 selected actual roots with successive lower cap ranks 0,m,2m,...,6m and successive upper ranks 6m+2,7m+2,...,12m+2 (sentinels at 0 and12m+2). Each actual D/U is its corresponding chain prefix/suffix, roots are mutually incomparable because their true full common intersection has rank2. Support chain is genuine. All window lengths have equal *rank* 6m+2, but actual continuous Gamma widths are not all equal. For adjacent edge r→r+1, true shift rank d_L=d_R=m, and |r_L−r_R|≤5m. Here h=5, so if m≥20, m+m²/h≥5m and every consecutive signed residual is nonpositive by the exact scalar criterion. The fixed strong-path contradiction applies. Actual width exactly8 (selected roots and an interior common-core exterior chain name), max incomparability degree (6m+2−1)+6=6m+7, unbounded; all selected profiles distinct. A real signed-path illustration, not a claim that no other elementary individual pair proof works on this example.
+
+
+## Multiple genuine neutral prefixes and partial-gateway exact original tilt
+
+Continuation of true fork prefix law. All labels actual. x,y minima of full P or actual common exterior module; L_x={y,u,z}, y<u,z and y<B, x<B, u∥z. B=U⊔V⊔W, u below all U and incomparable V,W; z below all V and incomparable U,W. U has no cross with V∪W. Internal U,V,W arbitrary. Exact fork law notation: a=initial B names before first z-successor (first V), b=initial before first u-successor (first U), C=ab+min(a,b), t=min(a,b), T=E[t(a−b)], A=E a, R'=E b, C'=E C. Full Z=8+3(A+R')+2C'. P(x<y)=(2+A+R'+C')/Z≤1/2; its lower threshold is C'≥2. See prior signed general fork source for exact slot restoration. This note does not claim arbitrary neutral cross relations.
+
+### Arbitrary genuine neutral prefix W below all V
+
+Assume every W label actually below every V, and all W incomparable u,z,U. This is a true ordinal prefix in right component W⊕V, not necessarily W a chain; fix its real internal word and V word. Let sizes m=|U|, n=|V|, c=|W|≥1, R=n+c, N=m+R. Uniform B words are free shuffles of true fixed U sequence and right sequence with first c W then n V. Internal actual word choices all carry same number of shuffles and counts depend only sizes. For m,n positive, use gaps g_0,...,g_R consisting of U names before first right name, between, after last. They range uniformly over weak compositions of m (for fixed true internal sequence). Then a=c+G with G=Σ_{j=0}^c g_j, b first gap index having g_b>0, and t=min(c,b). In fact when b≤c then a≥c≥b; when b>c all first c+1 gaps zero, a=c. If m=0 use b=R sentinel; a=c, and these formulas still hold with G=0.
+
+Let P_r=P(b≥r)=(R)fall_r/(N)fall_r, P_0=1, 1≤r≤R. Indeed first r gaps empty; uniform remaining gaps. E b=R/(m+1) by uniform gaps dual (also true if m=0). E[bG]=Σ_{r=1}^R E[G 1_{b≥r}]; for r≤c conditional remaining R−r+1 gaps have mean m/(R−r+1), and conditional G mean m(c−r+1)/(R−r+1); for r>c, G=0. E t=Σ_{r=1}^c P_r. Therefore
+C'=E[ab+t]= cR/(m+1)+Σ_{r=1}^c P_r[1+m(c−r+1)/(R−r+1)].
+Now mP_r/(R−r+1)=P_{r−1}−P_r, including m=0. Each bracket summand becomes (c−r+1)P_{r−1}−(c−r)P_r. Genuine telescoping leaves c. Hence EXACT
+C'=c(1+R/(m+1))=c(1+R').
+If c≥2 then C'≥2, so x,y themselves balanced in original P, ALL Δ and arbitrary true U,V,W internal shapes. For c=1 recovers earlier signed C'=1+R' and fixed gateway donor theorem. This is a complementary true prefix mechanism: large actual neutral prefix forces direct head balance rather than arm transfer.
+
+V empty n=0: a=|B|=m+c sentinel, formula c+G=c+m holds since c=R all gaps. b same, t=b≤c. Then C'=(m+c+1)E b=(m+c+1)c/(m+1)=c(1+c/(m+1)), identical. U empty m=0: b=R,a=c,t=c, gives C'=c(R+1), same. Thus direct c≥2 conclusion includes either empty arm. (For c=1 one can use direct head threshold when C'≥2; otherwise prior one-gateway donor theorem assumed both arms nonempty and is not silently extended.) No genuine cross from neutral W to U or from V back to W allowed.
+
+### Partial one-name gateway and true two-state tilt
+
+Now W={w}, but allow any actual relations w→V (some or none), no V→w; all other above support unchanged. m,n≥1 for main statement. Right component Q=V⊔{w} arbitrary actual internal law; set q=P_Q(w first). Deleting w leaves actual V word. Restore w in slots before first actual successor, or all if none; exactly one slot is first. Thus q=1/E_{uniform actual Vword}(#legal w slots). This is a genuine volume ratio within Q, not a guessed uniform probability of its minima. If d=#actual V labels incomparable w, legal slot count≤d+1, hence q≥1/(d+1).
+
+Conditional on any actual Q and U words, B is unrestricted true shuffle with common count, so Q marginal in B is its uniform actual LE law. If w first Q, earlier one-gateway prefix counts apply; if not first, first right name belongs V, a=initial U-run, b=initial Q-run, min(a,b)=0, C=T=0. Write M=m/(n+2), R'=(n+1)/(m+1), p=(n+1)/(m+n+1). Exact
+A=M+q(1+M), E b=R',
+C'=q(1+R'), T=q p[m/(n+1)−n/(m+1)].
+The w-before-z event possible only when w first Q, since otherwise an actual V name occurs before w and z must precede it. For w-first, fixed numerator as prior theorem. Hence
+H0=8+3(M+R'), K=5+3M+2R', Z=H0+qK,
+δ=P_P(w<z)=qK/Z.
+Its upper threshold always strict: 3qK−2Z=qK−2H0<0. Lower iff 3qK≥Z, equivalently q≥H0/(2K)=(8+3M+3R')/(10+6M+4R'). In particular q≥4/5 is universally sufficient because multiplying by 5 gives positive slack in M,R'. This is an explicit true partial support criterion.
+
+The ORIGINAL FULL P restriction on Q is now a two-state tilt: every actual Q word with w first gets same restoration factor H1=H0+K, every other word H0. This follows from fixed U word shuffle counts above and arbitrary internal V/U words retained. Thus for any fixed v∈V, w-first ⇒w<v, and
+P_P(w<v)=[H0 P_Q(w<v)+qK]/Z = δ+(1−δ)P_Q(w<v).
+This exact affine tilt extends to any event certain when w first. It does NOT treat Q as a uniformly induced subposet of P.
+
+If δ≥1/3, fixed w,z balanced, done. If δ<1/3 and the actual incomparable set C_w within Q is a nonempty true chain, its first actual name v0 is the only other Q minimum (w actual minimal, any other V outside C_w above w). Thus P_Q(w<v0)=q, since the two genuine minima are w,v0. If q≤1/2, then tilted initial value δ+(1−δ)q<2/3; more precisely require just δ+(1−δ)q≤2/3. Apply signed true global minimal slot lower to w in actual Q: terminal chain comparison ≥1/2, and intermediate rank comparisons satisfy f_next≤2f_prev. Under affine tilt g_next=δ+(1−δ)f_next≤2g_prev−δ≤2g_prev; g_terminal≥1/2. Thus original full P has SOME fixed actual w,v_j balanced. The entire propagation uses the original tilt, never assumes the induced restriction uniform. Same argument extends to any genuine fixed rank-doubling path in C_w with start tilted upper and terminal tilted lower. No universal assertion for partial w with other support or q in remaining gap.
+
+If q=1 this is exactly full gateway; q≥4/5 direct comparison already covers it. If n=0 then w is sole right name and z has no V successors, but original fork context still valid; explicit formulas with q=1 and M=m/2 may be used, direct w,z upper/lower criterion holds. If m=0,n≥1 formulas still hold with M=0 and R'=n+1 because U empty and b sentinel; selected x,y or w,z may be checked directly, but the scoped main partial theorem above only asserts nonempty U,V. No arbitrary new edge allowed.
+
