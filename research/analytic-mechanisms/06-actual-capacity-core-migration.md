@@ -627,3 +627,17 @@ $$4s-\sum_i s_i^2-21\ge(M-s)(M-10).$$
 - M10：$\sum(4s_i-s_i²)\ge21$，每项≤3s_i ⇒s≥7；s7 等号全1，pair sum7>3；s8 时 n2、六1一2，pair sum6>1；更大 n<2。
 - M11：$\sum(5s_i-s_i²)\ge32$，每项≤2s_i+2 ⇒s≥9；n≥2迫 s9,n2。全列≥1且标量等号只1/2，五1两2，pair sum5>1。
 故无 singleton，原1820 的 Fano complement-incidence 和度饱和 ordinal-sum、GL(3,2) 真原对交换证明直接适用。移除旧的行≥2额外守卫；**不是任意 D9 的 Fano 分类**，仍是真7-marker 每列3 lower blockers 的条件域，无新源等级或 D10 迁移。
+
+## D10 真八点三 lower blockers 的 mate flip（无需 singleton guard）
+
+设真实反链 S 八名，最大不可比度≤10，每 marker 恰3真实外部 blocker 且全 lower type（每 blocker 低于至少一个其他真实 S 名）。无 selected 平衡假设下原1817双块交换给任二列交≤1，故行间交≤1，可比行须嵌套。若有 singleton 行漏 i，它只可能与其他≤2漏 i 行可比，真度≥M−2 ⇒行数 M≤12；总行大小24、列对预算28 ⇒ $\sum a_z²\le80$，Cauchy M≥8。
+
+同 D9 记各列 singleton 数 s_i∈{0,1,2,3}，s总数，n=M−s，非 singleton 列度 k_i=3−s_i；每非 singleton 行真度≥M−1+a_z−sum_{i∈B_z}s_i。因此
+$$4s-\sum s_i²-24\ge(M-s)(M-11),\quad\sum_i\binom{k_i}{2}\le\binom n2,\quad k_i\le n.$$
+n≤1会迫 s≥16，故n≥2。M12 给 $\sum(5s_i-s_i²)\ge36$，每项≤2s_i+2，s≥10，n2且s10，等号下两2六1，pair sum6>1。M11 给 $\sum(4s_i-s_i²)\ge24$，每项≤3s_i，s≥8；s8全1 pair sum8>3，s9七1一2 pair sum7>1，较大不行。M10 给 $\sum(3s_i-s_i²)\ge14$，至少7列1/2；s7七1一0 pair sum10>3，s8且n2全1 pair sum8>1；较大不行。M9 给 $\sum(2s_i-s_i²)\ge6$，至少6列1；s6 六1两0 pair sum12>3；s≥7则n≤2、各列≥1致s≥8，n≤1。
+
+M8 新临界：$\sum(s_i-s_i²)\ge0$，所有 s_i∈{0,1} 且每非singleton 行的原度不等式取等，于是各行恰有3个 s_i=0 的列。限制在 n=8−s 个零列，每零列3行、每行3列，列对唯一使任列遇到6个不同零列 ⇒n≥7。因 s>0，只可能 s1,n7，此限制是7×7 Fano 三元组系统（21对饱和）。任一行与其余6行都相交恰1（3列各有另外2行且互异）。唯一 singleton 列余度 k_i=2，若它加入这两个真实非singleton 行，原行交必≥2矛盾。故无需预设无 singleton。
+
+全部真实行非 singleton 则不嵌套、真实互不比；每行 a_z≤11−M，M≥9 将全行大小≤2（M9总≤18）矛盾，故 M8 全行恰3。每 S名三行遇6个不同其他名，唯一一个未 co-hit 名定义 mate；对称性使未覆盖四对形成 perfect matching。每 row triple 从三个 mate groups 各取一，漏一组；每组恰6行击中、2行漏。任二不同 mate groups 的四交叉对都恰出现一次。固定漏 J 的两行若共享 group I 的名 p，必在其他 K,L 两组取相反 mate。按 I/K 的四对必须全覆盖，另两行（漏 L）必取 p'；按 I/L 同理另两行（漏 K）也取 p'；所以 p 只在漏 J 两行出现，违列度3。于是每漏组的两行在全部三个参与组均互补。
+
+全 S 与全真实 row 各恰7个同类不比及3个异类 misses，度10饱和。任何外名与 core 全可比，因 S 反链只能全在 S 下或上，并由每 row 有漏又有支持而在 R 同侧；故整个原 poset 为公共下 ⊕ 真实 complement-incidence core ⊕ 公共上。全局同时 flip 每个 mate pair 两名，再交换每漏组的两互补 row 即真实 automorphism，外部固定，任何指定 mate pair 交换概率1/2。矛盾。**仅该 D10 八 selected names、每列三真 lower blockers 的条件域**，不声称一般 D10，未调用设计分类表，未加源等级。
