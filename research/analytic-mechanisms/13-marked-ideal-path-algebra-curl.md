@@ -7387,3 +7387,7 @@ For a true separated exterior word on a genuine size-m antichain in a poset of m
 
 
 Independent audit: true D=c+m−t−1≥A+1=s+t+1 gives R,R2≤1. Then (m+3)/6≤(m−1)/3 for m≥5. True separated pure windows have deepest left/right union gaps corresponding to genuine omitted lower/upper exterior names, each at most r=Δ−(m−1), hence s≤2r, sufficient simpler m≥2r+2t+1 if c≥1. Not automatic purity or separation. True conditional structural arrow, no new whole-size count.
+
+### 真非孤立单零的 missed-ideal rank/cutoff 函数（0649）
+任意真实 A1/B3 fork 的唯一零 z，可非孤立。R 为真不可比 bare ideal，s=|R|≥2；F 为 z 真后继 filter，真实完整 bare 字中第一 F 前 K≤s，若结构保证所有字 K≥c≥1（例如每个真实 F-min 至少 c 个 R 前驱）。m 是实际初纯 run，可任意大。原真实恢复权 Z_K=18+5m+K(8+3m)+3min(K,m)。固定真 d∈R 的 R-rank k+1，k<K 时 z 在 d 前的概率为 Z_k/Z_K；k≥K 时为1。保留原 Z_K 后验，不能用删 z 后均匀权。
+对所有 m≥0，f_s 的 concave k 弦和 m 两段端点导数给共同下界 [18+5s+(3s+11)k]/(3s²+16s+18)。上界 g_c(k)=(18+16k+3k²)/(8c+18+(3c+8)k)，k≤c，之后取1 为 G_c；真实 k<K 的 ratio 关于 m 在 m=k 局部最大，m≥K 虽增但极限不超过该值；g_K 随 K 降。G_c 单增凹（有理除法负余式−30c²−160c−180，且接点值1）。原无平衡强序 R 中一次固定第 j 名 d，真实前驱/后继 a_d,s_d 给 E k≥[2(j−1)+a_d]/3，≤(2j+s−3−s_d)/3。用上述下弦、Jensen上函数检验同一实际 pair。特别 j=floor(s/2) 的下界严格过1/3；若 c≥2、真实 median 的 R 后继数在 s 偶至少2(s−c)、奇至少max(0,2(s−c)−1)，其 G_c 上界严格小于2/3（3num−2den=−2c/3−5）。任意度/宽/裸尺寸，无全非孤立声明，c1只用一般函数。与0642孤立任意度互补，真实-cutoff不足时 guard 失败不是反例。独立复核原分段导数、端点、凹性、固定强序 Jensen；无宽度或历史键新增。
