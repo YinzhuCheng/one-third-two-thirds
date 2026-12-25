@@ -584,3 +584,23 @@ $n=j$ 为确定1；长度 $l$ 真自治链终点用 $f(T)=T^l$，矩为 $(k+j)_l
 $$G_n(r)=E(1-rT)_+=\begin{cases}1-r/(n+1)&r\le1\\1-r[1-(1-1/r)^{n+1}]/(n+1)&r\ge1\end{cases},\quad T\sim\mathrm{Beta}(1,n),$$
 $$H_n(r)=E\min(T'/r,1)=\begin{cases}1-r^n/(n+1)&r\le1\\n/[(n+1)r]&r\ge1\end{cases},\quad T'\sim\mathrm{Beta}(n,1).$$
 G 的 n 为第一根模块大小，H 的 n 为第二终模块大小；均递减连续，在1为 $n/(n+1)$。取 $n\le2,r\ge1$ 可排固定强边，不限制另一模块大小。即使帽序随图变化也可在相同原权下积分这些函数，不能替换成独立比值或改变固定比较。全部为已签条件机制，不增加任何具体源组等级。
+
+## 真实嵌套模块的固定秩 sweep 与度乘积（1205el/ep/eq/er）
+两个实际互不比链模块 A 长 $l$、B 长 $k\ge6$，各自对外关系一致。固定真实外词，二窗内分别为独立 uniform order statistics。令固定 A 秩 $s$ 的 $t_s=E_{true}\operatorname{clamp}((x_s-L_B)/\ell_B,0,1)$，并令 $a,b$ 为真实加权 A 两端的同一归一 clamp 值。$t_s$ 单增，每步及两端缺口至多 $e=E(\ell_A/\ell_B)/(l+1)$，还可用 $e^*=E\min(\ell_A/[(l+1)\ell_B],|A\cap B|/\ell_B)$，不交窗贡献0。若 $a+e\le B_k,b-e\ge A_k,e\le w_k$，其中 $[A_k,B_k]=[(k+2)/(3k),2(k-1)/(3k)]$、$w_k=(k-4)/(3k)$，第一越过 $A_k$ 的全局固定秩或端点落在带内，原 binomial atom 定理给真实固定对平衡。不是逐图选择秩。
+
+交错左移时 A-only/overlap/B-only 真实 gap sums $J,I,H$ 的形状 $j,i,h$；恢复量 $(J+I)^l(I+H)^k$。固定 A 总量及 H，$J/(J+I)$ 的基础 Beta 被 B 递减倾斜，故真期望 $\le j/(i+j)$，同理 $E[H/(I+H)]\le h/(i+h)$。固定 A 秩均值 $\theta=s/(l+1)$，点态 clamp deficit 相对 $YI/(I+H)$ 至多 $J/(I+J)$（令 Y 为实际 A 归一秩，$\max_Y\min(YI,(1-Y)J)=IJ/(I+J)$）。于是 $\theta(1-h/(i+h))-j/(i+j)\le E t\le\theta$，右移反射。实际 lower endpoint rank 侵入长度可由相应真实 D 差集大小加最晚不同下界的外部不比度控制：区间内名或落在差集，或真不比该端点；upper 对偶。小差集本身不保证大 overlap。
+
+真 $B\subseteq A$ 每词成立当且仅当真实 $D_A\subseteq D_B,U_A\subseteq U_B$：充分由坐标端点，必要可选真实外部 ideal $D_B$ 先列使不同 lower 端点翻转（upper 对偶）。A 窗真实内 rank gap $g_A-1\le N_O(A)\le\Delta-k$，因其中每名真不比所有 A，A 又不比所有 B。嵌套 overlap gap $i\ge1$，恢复真词质量 $(i)_k(g_A+k)_l$，条件期望 $E[\ell_A/\ell_B]=(g_A+k-1)/(i+k-1)\le(N_O(A)+k)/k$。sweep 充分条件
+$$3(N_O(A)+k)\le(l+1)(k-4),\qquad\text{特别 }3\Delta\le(l+1)(k-4).$$
+真实双端包含必守。
+
+更强 same-lower nested：A 为任意真实 rooted module（唯一最小 a）大小 $l\le2k$，B 真链 $k\ge4$，真实 $D_A=D_B,U_A\subseteq U_B$，互不比。条件除 B 与 a 外所有真实名，a 在共同 floor 后均匀，其真实截止可由 A 内后继决定。因此极端 marker 定理使每相邻 B atom $P(b_r<a<b_{r+1})<1/3$。固定全局 $f_1=P(b_1<a)\ge k/(k+l)\ge1/3$。真实词 B gap I shape i、A extra suffix H shape h，恢复量 $I^k(I+H)^l$，$R=I/(I+H)\sim\mathrm{Beta}(i+k,h)$；$i\ge1$ 给随机下界 Beta$(k+1,h)$，h=0 时 R=1。实际 B 秩归一 $Z_r\sim\mathrm{Beta}(r,k+1-r)$ 独立；Gamma neutrality 使参考乘积为 Beta$(r,k+1-r+h)$。于是 $f_r\le(h+k+1-r)_l/(h+k+1)_l$ 每词，尤其
+$$ f_k\le\frac{(h+1)_l}{(h+k+1)_l}\le[1+kl/(h+l)]^{-1}.$$
+若每真实词 $h\le(2k-1)l$，则 $f_k\le2/3$。原同律固定秩跨越由 atom 界给某固定 a,b_r 平衡；因此 $\Delta\le(2k-1)l+k$ 足够（等大小 $N\ge4$ 为 $\Delta\le2N^2$），或直接用真实 neutral count。A 不必链，但必须实际唯一根、窗下界相同、真嵌套；双侧不同外端用上一 sweep，不能混用。反序对偶。无源等级计数。
+
+## 1803/1804：两自治 2-chain 的精确 cross-port 凹函数及共享全臂 TV
+同1801真实公共 release、完整外部与共同上层条件，$x<z,y<u$ 两真自治臂条件独立，帽 $(A,Z),(B,U)$，$D_A=AZ-A^2/2,D_B=BU-B^2/2$。实际外名 c 在真实坐标 t，原 $P(y<c)+P(c<z)=1+F_y(t)-F_z(t)$。在 $[0,B]$，$F_y=(Ut-t^2/2)/D_B$，之后1；$F_z=t^2/(2D_A)$ 至 A，$F_z=(At-A^2/2)/D_A$ 至 Z，之后1。差在 $[0,M],M=\min(B,Z)$ 凹且全域极大在此。令 $c_0=UD_A/(D_A+D_B)$，若 $c_0\le A$，$t^*=\min(M,c_0)$；否则 $t^*=\min(M,U-AD_B/D_A)$。$K=F_y(t^*)-F_z(t^*)$ 是齐次0的精确 cross-port cap。首段内点 $K=U^2D_A/[2D_B(D_A+D_B)]$，其余代入该 CDF。固定全原四边和 $P(x<y)+P(y<c)+P(c<z)+P(z<u)\le1+K+G_2(A/B)+H_2(Z/U)$。在原同一权下若后3项期望 $\le5/3$，四强向不能齐存；仅 $EK\le1/3$ 排中二强边。
+
+互补：两真实完整坐标三角律的交集亦是真三角，公共 subdistribution 质量 $\rho=D(\min(A,B),\min(Z,U))/\max(D_A,D_B)$, $\delta=1-\rho$ 即 TV。两独立恢复都取同公共分量概率 $\rho^2$，每个对应比较条件交换对称，故两 homologous 比较和 $\le2-\rho^2$。单真臂最大 occupancy $\tau(A,Z)=\max_t(F_x-F_z)$，令 $r=A/Z$，$\tau=(1-r)/(1-r/2)$ 当 $r\le1/2$，否则 $1/[4r(1-r/2)]$（首段凹二次式的最大，次段递减）。真实 cross-port 替换任一完整臂的边际 CDF 误差 $\le\delta$，合计四边和
+$$\le3-\rho^2+\min(\tau_A,\tau_B)+\delta.$$
+所以真实加权 $E[\min\tau+3\delta-\delta^2]\le2/3$ 为另一充分条件。相同完整帽时 $\delta=0$；若同一臂根/终帽也相等，则 $\tau=1/2$、四边和 $\le5/2$。不把单臂任意帽的 $\tau$ 误当1/2。所有条件需原真实权平均，同固定四边，不自动覆盖 tag47。
