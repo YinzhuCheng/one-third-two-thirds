@@ -471,3 +471,53 @@ Scalar exact: H(r)=(1−sqrt(1−r))²≤r²/(4−3r)≤r²/4+3r³/4; stronger i
 Independent moments via Z_{s,r}(C)=Σ binom(r,j)(s)_j C^{r−j}; f^k numerator Σ binom(r−k,j)(s)_{j+k} C^{r−k−j}. Γ(3,2), roles2,2,C^1: D852, A420,B348,AB192,A²240; dual A348,B420,A²180. W0 960/852=80/71; adjacent bounds 1008/852,780/852 and dual948/852,792/852. Γ(2,2), roles3,2,C^0: D1260,A648,B600,AB360,A²408,A³288,H318; wrong endpoint1608/1260, β5 absent1326/1260. Γ(3,1), roles3,1,C^1: D882,A462,B210,AB126,A²276,A³180,H204, total876/882. Γ(2,1), roles3,2,C^0: D780,A368,B240,AB140,A²216,A³144,H162,total910/780. Unequal B1/B independent Exp gaps: ZB=C²+3C+3, NB1=C+3, NB=2C+3; D960,base1008,H crude282,total1290/960. Jensen size-biased reciprocal correction E[A³ C ZB/(C+A)]≥360/(41/5)=1800/41 (A mean5 and C mean16/5); subtract normalized 9*1800/(16*41*960)>1/96, strict below4/3. All exact inequalities verified.
 
 Conclusion: every real exterior word obeys strict bound on same original fixed path, hence actual total preserves strict inequality. M9 full PASS independent structure and probability. Together with M8 proof closes low incidence M≤9; M10 not implied.
+
+## A4/B8 one true missed-tail K waits original winner x: independently strict conditional guard
+
+Root + independent1967 mathematical PASS. Actual h3 chain A4, K unique true C name missing A-tail, K waits the fixed original strong x; actual d-depth1–3. No full A4/B8 claim (K omits x remains). Current whole sizes21/45 unchanged.
+
+# A4/B8 saturated chain, one missed-tail K waits x: exact h3 root shuffle (1205ng)
+
+Actual full-P D9. A=P minus up(b) is chain a<a2<a3<tail of size4; B=P minus up(a) size8 with b root and genuine B second minima x,y. h=|B minus up(x)|=3 (including b,y,s), D_B(s)={b,y}; hence possible B before x are precisely b,y,s. All complement C points above a,b. A tail saturated: unique true common K not above tail, all other C above tail. Assume K truly waits x; its full A predecessor prefix has depth d∈{1,2,3}. No other constraint on its B support or upper geometry. Assume original both strong b→a and x→y. We prove a,x balanced (contradiction to NB). This does not require k4 saturation of s or width, and covers all h3 under stated K support. Uses parent K0 root shuffle mechanism.
+
+## Exact chain first-gap law
+
+Freeze full original V=B∪C word. Let R be first C\{K}, sentinel if none; ℓ actual V elements before R, ℓ≤|B|+1=9. All four actual A must precede R. True A ordered gaps 0≤u1≤u2≤u3≤u4≤ℓ. If K is after R (or no active K), all placements legal. If K appears in prefix at V rank k∈[1,ℓ], actual extra constraint is u_d≤k−1. This follows from complete A predecessors, no other A-vs-V constraints, and K waiting a2/a3 exactly according to d. Uniform interleavings over legal placements with actual completion weight Z=Σ w_j where w_j counts u1=j. The actual original V law weights by Z, not uniformly. b is first V since every other point waits b, so p=Pr(a<b|V)=w0/Z. For a true V mark of rank t≤ℓ, F_t=Pr(a before it|V)=Σ_{j<t}w_j/Z; beyond prefix F=1. In unconstrained model w_j^0=C(ℓ−j+3,3), j=0..ℓ and Z0=C(ℓ+4,4).
+
+The normalized ratio w_j/w_j^0 is nonincreasing in j: conditional on first A gap j, remaining A positions are a uniform three-element subset of absolute positions {j+2,…,ℓ+4}, sorted. Their actual deadline (u_d≤k−1) is a decreasing event of those positions for d≥2; for d1 only first gap threshold. Uniform three-subsets of nested suffixes can be coupled increasing as minimum is raised (delete newly forbidden smallest element if present and replace uniformly among unused allowed positions; symmetry gives uniform marginal, coordinatewise increase). Thus likelihood nonincreasing, also true for inactive K. In particular F_t≥unconstrained F_t^0 and F_t≤[Σ_{j<t}w_j^0/w0^0]p (ratio bound per true w_j).
+
+Because x at least second V rank if within prefix, fixed f=Pr(a<x|V)≥F2^0≥7/13 (from formula 1−C(ℓ+2,4)/C(ℓ+4,4), monotone in ℓ≤9); if beyond prefix f=1. Thus unconditional f>1/3.
+
+## Fixed original upper payment
+
+If x before y, x before K also (actual K waits x). Only b can precede x within true prefix (any B except b,y,s above x; actual R not yet present, and K waits x). If x lies after R, then ℓ=1; more generally if x beyond R then ℓ≤3 (b,y,s only; K waits x). Such beyond-prefix cases pay f=1≤(7/4)p since p≥4/(ℓ+4)≥4/7. Hence consider x before R. When x before y, V rank t=2; ratio bound yields f≤(7/4)p since w1^0/w0^0=ℓ/(ℓ+3)≤9/12. When y before x and x at rank3, ratio bound gives f≤(101/44)p: maximum ratio at ℓ9, weights (220,165,120), sum505. Together f≤1 this gives f−(7/4)p≤1−(7/4)/(101/44)=24/101<1/4. This covers every unpaired true rank3 losing word, including active K immediately after x. For rank4 losing word its first four V marks necessarily b,y,s,x; swap actual adjacent incomparable s,x, giving b,y,x,s rank3 donor. Legal actual V word, same ℓ and K position, same A weight; injective into rank3, donor distinct. Both words lose (y<x). On paired words need average (F3+F4)/2≤(7/4)p+1/4.
+
+Inactive K: parent root free-shuffle polynomial applies for n=ℓ+4≤13 (n≤7 trivial), as independently audited. If active K, paired k≥5 and ℓ≤9. Set r=ℓ−k+1≥1. Exact w_j for j<k:
+w_j=Σ_{i=d−1}^3 C(k−j+i−1,i) C(r+2−i,3−i),
+and w_j=0 for j≥k. Here i remaining A labels before K, preserving their ordered slots. Paired four-times signed excess (per average word, raw weight) equals
+D=−4w0+3(w1+w2)+w3−Σ_{j≥4}w_j.
+Apply linear functional D to basis T_i(j)=C(k−j+i−1,i) for 0≤j<k, zero outside. Hockey-stick gives Σ T_i=C(k+i,i+1). Hence basis D_i=−3T_i(0)+4T_i(1)+4T_i(2)+2T_i(3)−C(k+i,i+1).
+For i1, D1=(−k²+13k−36)/2≤3 for integer k (vertex 6.5 gives 3.125, nearest k6/7 gives3). For i2 D2=−2−(k−1)(k−8)(k−9)/6≤−2 for integer 5≤k≤9. For i3 with t=k−5∈[0,4],
+24D3=−1128−206t+37t²+2t³−t⁴≤−1128 (since −206+37·4+2·16<0).
+Thus d≥2 pays strictly: only possible positive degree1 coefficient ≤3C(r+1,2)≤45, as r≤5, outweighed by D3≤−47 and additional nonpositive D2.
+
+For d1, only first A gap before K is required, so w_j=w_j^0 for j<k, zero else; D decreases as k≥5 increases (each extra late gap debits Σ). At k5,
+D=−4C(ℓ+3,3)+3C(ℓ+2,3)+3C(ℓ+1,3)+C(ℓ,3)−C(ℓ−1,3)
+=−53+8C(ℓ−5,2)+2C(ℓ−5,3).
+This identity follows by expanding falling products, and gives ≤−27 for ℓ≤8; at ℓ9 equals3. When ℓ9,k≥6 the added true w5=C(7,3)=35 gives D≤−32. Thus sole potential positive paired raw debt ℓ9,k5,d1 exactly3.
+
+## Actual donor for this one surplus
+
+Since ℓ9 and k5, next V label at position6 lies in B (K only C before R); it is incomparable with K. It cannot wait K since it is private B, and cannot precede K in P since it appears after K in actual true V. Swap K with that next B, obtaining true V word with k6, same ℓ,d and first four V labels. Apply same swap to two members of rank3/4 pair, yielding exactly one paired group (swap s,x commutes with K swap), different from source; inverse move K left one slot unique. Target pair D≤−32 pays debt3 from same source pair, no donor reuse. Actual weights explicitly included in D; no assumption equal weights across k5/k6.
+
+Consequently full original summed inequality
+Pr(a<x)≤(7/4)Pr(a<b)+(1/4)Pr(y<x).
+Under the two fixed strong directions RHS < (7/4+1/4)/3=2/3. Lower bound ≥7/13>1/3, so actual a,x balanced. All comparisons fixed, no finite cap profile sign scan, no width-specific census. Only K truly waits x; remaining K omits x is not covered.
+
+
+# 1967 — independent mathematical audit of 1205ng
+PASS actual A4/B8 true h3, one missed-tail K waits original strong x. Exact original source W5_A4_B8_one_K_waits_x_exact_root_shuffle_donor_1205ng.md.
+
+Freeze true V=B∪C word, first R∈C\\{K}; actual A chain must all precede R. If K active at rank k, actual d-th A deadline before K gives ordered gap bound u_d≤k−1. Conditional first A gap j, remaining actual three A positions are uniform 3-subset before true feasibility filter. Uniform nested suffix coupling (remove newly forbidden smallest, replace if present uniformly among unused allowed) makes acceptance nonincreasing, exact monotone density ratio w_j/w_j^0. Thus lower F2≥7/13, and ratio upper F_t≤(sum first t free w_j/w0^0)p. H after R implies ℓ≤3 because K waits x and only b,y,s can physically precede x; f=1 paid by (7/4)p. H wins physical rank2, ratio≤7/4. Losing unmatched rank3 ratio≤101/44, f≤1 implies excess f−7p/4≤24/101<1/4.
+
+Actual rank4 source b,y,s,x swaps adjacent incomparable s,x to unique true rank3 donor; K waits x and lies later than all these original positions, so same k,ℓ and exact A cutoff law. Their paired functional D=−4w0+3(w1+w2)+w3−sum_{j≥4}w_j exactly four times signed average raw excess. For active K only j<k, exact conditional basis from i remaining As before K is C(k−j+i−1,i) C(r+2−i,3−i), r=ℓ−k+1. Derived D_i=−3T_i(0)+4T_i(1)+4T_i(2)+2T_i(3)−C(k+i,i+1); hockey-stick and direct polynomial expansions confirm author D1,D2,D3. k≥5,≤9. D1≤3 integer, D2≤−2 integer, D3≤−47 from shifted quartic. Actual r≤5 => largest degree1 payment≤45, so d≥2 strict. d1 exact k5 sum −53+8C(ℓ−5,2)+2C(ℓ−5,3), ℓ≤8 negative; ℓ9 debt3; later k≥6 adds at least w5=35 =>−32. For sole positive actual ℓ9,k5 debt, next literal B name in position6 incomparable K (C cannot be below B, actual order excludes predecessor of K), so swap K right one gap, preserving s/x paired orbit; real inverse unique, source k5 and donor k6 disjoint and donor negative. Exact weights retained separately. The earlier inactive-K proof is the independently signed parent free-shuffle result. Therefore same original f≤(7/4)P(a<b)+(1/4)P(y<x)<2/3 and f≥7/13>1/3; no variable pair or sign profile. This is only the actual K-waits-x branch.
