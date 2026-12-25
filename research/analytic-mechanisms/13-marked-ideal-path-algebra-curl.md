@@ -6557,3 +6557,56 @@ Thus the entire true out-fork graph with both leaf omission counts≤4 and actua
 
 
 Independent audit: the factor 9/4 is globally fixed before the exterior sum. Substituting μ=1/2 in the first-cap expression gives 3+185(h+k)−117n0; for h=4,k≤3 the minimum is exactly 11. The third physical gap in the noncoincident S≥2 branch gives the five exact factorial moments 24,12,40,12,6 (sum94), so the separate original i→j debt is at least1. Coincident caps require the true full-volume leaf debt and give a positive combined bound. This supersedes the previous threshold 1 under the very same actual graph and omission guard. No general empty-side or width coverage is inferred.
+
+
+---
+
+# 1205lp — same fixed early-u price closes all D9 out-fork leaf support at μ≥2/3
+
+Retain the actual empty-side unique-cross model Q exactly q0<r,q0<s,r∥s and arbitrary real L partial support; μ is the genuine uniform BASE mean length of the omitted lower suffix after e's last true L predecessor, as proved in ln/lo. This note removes the explicit leaf omission count≤4 restriction of lo at the slightly larger actual threshold μ≥2/3. Indeed under D9 each leaf is incomparable to e,i,j and the other leaf (four distinct real names), so its genuine T omissions≤5. No assumption of omission intersection or chain/ordinal L is made. The same fixed weighted price throughout is fixed signed leaf debt plus (9/4) fixed i→j debt; no balance forces i→j strong by actual independent uniform interval endpoint dominance, and one of the fixed leaf directions strong. Exact i→j original full-word debt is μ(A−24)−96 by lo, where A=E W V_R retains the true right volume.
+
+## 1. Remaining true physical ranks
+
+For every genuine T word, S gaps through earlier leaf T cap, h through later, satisfy S+h−1≤5. Therefore the cases already covered by lo §3 at μ≥1/2 remain, and the only newly needed ranks are S1,h5; S2,h4; S3,h3. (Cases S≥4,h≤2 satisfy le; S2,h3 was exact li. The S1,h≤4 formula already covers all actual tails.)
+
+For S1,h5, u's actual first T successor cannot be earlier than long cap rank6; let K be extra k gaps. Since every T before real u successor is omitted, h+k≤7 by actual e,j incomparabilities of u. Hence k≤2. Use the exact S1 combined-price formula from lo §3 with N_*=h(h+1)/4+hk/2:
+ μ[102+130(h+k)+6N_*]−48+120(h+k)−120N_* .
+Its μ coefficient is positive. At μ=2/3 this is
+ 20+(620/3)(h+k)−116N_*,
+ which for h=5 decreases k and at k=2 equals 50/3>0, so covers every actual first-cap word. No local adaptive price.
+
+## 2. Exact integrated moments for the two remaining second/third-cap ranks
+
+For S2,h4 or S3,h3, the long leaf cap has physical rank6, hence again k≤2 actual further u gaps. Left factor is the original W(D0+W/2) with base mean E D0=μ after summing actual L words. Use the genuine root cap R at one of physical positions 1,...,S, short cap A0, long cap P=A0+J, and variables W=first actual gap, G0=R−W,G1=A0−R,J=P−A0,K=cap(u)−P. Write L_*=J+K,I_b=A0 J+J²/2+PK. These are exactly the shared true actual variables of lj §2. The absolute leaf debt there is
+ B_R=W⁵/15 + W(R⁴−W⁴)/12
+      + W[R(A0³−R³)/3−R²(A0²−R²)/2+R³(A0−R)/3]
+      + W[(A0 R−R²/2)(3A0 L_*−2I_b)+(−A0 R²/2+R³/3)L_*].
+The corresponding exact absolute skew numerator is
+ Num=W(A0R−R²/2)(J²/2+JK),
+ because only u≥A0 can produce differing leaf caps; the true q0 integral of A0−q is A0R−R²/2. Hence right volume Den=B_R+3Num. These formulas restore all true q0 roots and early/late u gaps, including actual u clipped region, exactly prior to the raw moment calculation.
+
+If actual root cap rank is j, the genuine disjoint raw Gamma shapes of W,G0,G1,J,K are 1,j−1,S−j,h,k. Expand R=W+G0,A0=R+G1 and use true independent moments E W^a=a!, E G0^b=(j−1)_b, E G1^c=(S−j)_c, E J^d=(h)_d, E K=k (all expressions affine K). This yields the following small affine identities for actual root-cap possibilities, not finite cap-profile tests.
+
+S2,h4:
+ j=1: E W Den=608+148k, E W B_R=68−68k, E W² B_R=696−264k;
+ j=2: E W Den=648+160k, E W B_R=48−80k, E W² B_R=636−300k.
+Thus uniformly A=E W Den≥608, first debt moment≥−112, second≥36 on 0≤k≤2. The same fixed combined debt lower is
+ μ[E W B_R+(9/4)(A−24)]+(1/2)E W² B_R−216
+ ≥1202μ−198>0 already for μ≥1/2.
+
+S3,h3:
+ j=1: E W B_R=332−20k, E W² B_R=1944−24k;
+ j=2: 336−32k, 1956−60k;
+ j=3: 328−40k, 1932−84k.
+All strictly positive on 0≤k≤2. The true i→j debt is also positive for μ≥1/2 because h≥1,S≥2 gives the independently proved actual right-volume lower A≥218 from lo §3 (genuine coordinate subset, not discarded spectator weight). Thus same fixed combined price closes these words.
+
+The affine identities here are integrations of the displayed shared polynomial for the tiny genuinely distinct root cap positions (j=1,2 or 1,2,3), with uniform continuous k inequalities. No sign decision per native cap profile, and no comparison changed depending on j or S/h.
+
+## 3. Full real support OR and limitation
+
+Every D9 out-fork leaf has ≤5 omissions, hence all actual physical ranks belong either to lo common-price guards or §1–2 above. Each true T word, after retaining the same exact underlying μ L-word mass and positive angular normalization, has strictly positive lower bound on the original globally fixed leaf directional debt plus 9/4 of fixed i→j debt. Thus no balance is impossible, and an actual balanced pair exists in the full real poset.
+
+This includes κ1 nested common-only countercontrol shapes with arbitrary T degree/support if their true μ≥2/3. Lower μ remains an open guard; no claim D9 forces μ≥2/3. For actual F chain, ln supplies μ≥d/(a+1) from real lower support, which can certify this threshold directly. If both leaf omission counts≤4, the sharper μ≥1/2 from lo remains valid. No full empty-side theorem beyond this specific Q shape; no source-count increment.
+
+
+Independent audit: expanding the shared B_R and Num polynomials with integer denominator 60 and applying the true independent rising moments reproduces every displayed affine coefficient, including S2,h4 at k=2 the two values (A, E W B_R, E W² B_R)=(904,−68,168),(968,−112,36). The actual shared 9/4 fixed price remains unchanged for all words. This is the entire genuine D9 outfork omission range provided the actual uniform base lower suffix mean is at least 2/3; it is not a conclusion for arbitrary μ. No width or source count.
