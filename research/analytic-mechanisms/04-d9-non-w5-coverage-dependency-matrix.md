@@ -4485,3 +4485,91 @@ unpaired c later: −3V.
 As independently given in the preceding double-leaf proof, these use original Beta initial coefficients V,C1=N(x<c), Ncw; Ncw both early is integration over residue rectangle ceilings u,t (or1,t), area u min(u,t)−min(u,t)²/2, and other flags literal or swapped. The inequalities require no assumption on d/z ordering. Thus same J≤0 in xearly branch on full original law. No new Gamma or cap sign kernel.
 
 This is a direct mechanism extraction from a sub-proof of the prior mixed double-leaf theorem; the y-earliest transfer applies to 11 previously uncovered chart orders 103452,103524,103542,130452,130524,130542,134052,134502,135024,135042,135402. It eliminates all remaining y-first charts except four aligned c≤w≤d≤z orders 104352,140352,143052,143502. Exact independent whole-original join: eight new original groups part0:i4,7,8,13,15,19 and part1:i0,1. The 11 new chart members complete earlier mixed groups; the combined 104 chart scope now belongs entirely to 53 strict source controls (52 ordinary and the earlier independent unmerged104325), with no partly covered group. Only 140352,143052 (ordinary) and 104352,143502 (unmerged) remain in case2_4. Source strict200/274 (72.99%), remaining74, no new mother-family count.
+
+
+### Source1252 case2_4: final four aligned y-first charts, complete strict original 57
+
+Actual mask2 graph and original same-law restoration are retained. The final two complementary x-late/early sections share the same named original strong-direction sum J=Syx+2(Sxc+Scw+Swd+Sdz). Every initial flag coefficient and each ordinary raw product was independently reconstructed from actual literal restored ranks; Gamma moments in the displayed shared polynomials were independently verified by expansion of actual gap sums. The sign proof uses actual scalar inequalities and true integer raw shape budgets, not a bearing sheet of per-profile signs.
+
+#### Actual x-late slot marginal (complete)
+Same true mask2 fixed J=Syx+2(Sxc+Scw+Swd+Sdz). y earliest, c≤w≤d≤z actual cutoff order, raw c,w,x≤4,d,z≤5. This note proves x-late contribution for every actual x slot j>c; j≤c remains pending; x-initial phase separately pending. No source count.
+
+For genuine late lengths C,W,D,Z and x rank coordinate t, the derivative of the true xlate price with respect to x cutoff is
+(Z−t) B +(Z−t)(C−t)_+ K −(D−t)_+² L/2
+where
+B=−60−39C−24W+3D−9CW−12CD+15WD+9CWD−9CW²−9C²−9C²D−15W²,
+K=42+24D+18W+18WD,
+L=54+24C+30W+18CW.
+This follows by integrating true late chain x<z: T=XZ−X²/2, E=∫_0^X (C−t)_+(Z−t)dt, I=∫_0^X (D−t)_+²/2 dt; aggregate true initial heads for C,W,D early flags give T·B+E·K−I·L. All are exact true A-restored initial weight sums. For explicit construction: if c,w,d all late then V=3; if exactly c early V=5, exactly w early V=4, exactly d early V=3; if c,w early V=9, c,d early8, w,d early7, all early24. Under y initial, x,z late, pair x<c contributes 3E when c late, otherwise literal −2; d<z failure integral I when d late, otherwise literal +1; c/w and w/d both late use actual ordered-window area, early comparisons via literal initial law. This generates displayed B,K,L directly.
+
+Fix x's actual physical late slot j≥1. Splitting its true unit-shape Gamma gap by x's integration point gives independent Gamma(1) before/after: ∫e^-g ∫_0^g f(a,g−a)da dg =∫e^-(a+b)f(a,b)da db. Thus t has raw shape j; any exterior cutoff including this slot has effective raw shape increased by1; all before the slot unchanged. Let u=d−j+1 and s=z−j+1 for j≤d, so suffix U=D−t shape u and R=Z−t shape s. Size-bias by R adds one true suffix mark, in D (and W where applicable) with probabilities proportional to their actual suffix raw shapes. These are true original integration multiplicities, no approximate conditioning.
+
+Nested unshifted Gamma expectation of B equals
+b(c,w,d)=−60+3d+w(15d−24−15w)+c(−87−12d−18w+9wd−9w²)−c²(27+9d).
+For d≤5 first part ≤−45+51²/60<0 by completing square in w. c coefficient ≤−87+27w−9w²<0; so b<0. If j>d, both positive-part E/I terms zero, R independent of CWD, and marginal R·b strictly negative.
+
+If w<j≤d, C,W before t, let b_d=3+15w−12c+9cw−9c². Divide weighted marginal by s>0. It equals
+b(c,w,d)+b_d + (u/s)b_d−u(u+1)/(2s) Lbar,
+where Lbar=54+42c+30w+18cw is true E L, independent U; this uses B affine in D and posterior D effective shape d+1+u/s. Since Lbar/2−b_d=24+33c+9c²>0, last two terms ≤−u² Lbar/(2s). For d≤4, b+b_d=b(c,w,d+1)<0. For d=5, z=5 forces s=u; marginal ≤b+b_d−Lbar/2<b<0.
+
+If c<j≤w≤d, C prior to x, W,D include split slot. Divide by s; B is convex combination of b(c,w+1,d+1), b(c,w+2,d+2), b(c,w+1,d+2), according to actual suffix R mark region. I term ≤−u(u+1)/(2s)·(84+30w): L has nonnegative coefficients, U² size-bias cannot decrease W/C (or directly E W U²≥(w+1)E U²); discard positive C contribution. If d≤3, all effective d≤5 and b<0. If d=4 or5, effective d≤7; the c coefficient ≤−87+45w_eff−9w_eff²<0, and b≤−39+81²/60=70.35 by completing square. Since z≤5, s≤u+1 when d≥4, negative payment ≥u(84+30w)/2. For w≥2 this is ≥72>70.35, since u≥1. For w=1, j=1 and u=d≥4, stronger. E positive-part zero for this entire j>c region. Hence every actual x slot j>c strictly nonpositive under full original joint Gamma law. Remaining j≤c sees genuine shared suffix A=C−t; still open here.
+##### Completion j≤c: one shared prefix budget inequality
+Use actual independent Gamma spacings after x split: t prefix shape j=p+1, A=C−t shape a=c−j+1≥1, V=W−C shape v≥0, U=D−W shape u≥0, R=Z−D shape r≥0. Then p,a,v,u,r nonnegative integers and p+a+v+u+r=z≤5. To avoid notation conflict with previous suffix R, set S_late=A+V+U+R, U_late=A+V+U. The exact marginal is
+S_late B(t+A,t+A+V,t+A+V+U)+S_late A K(t+A+V,t+A+V+U)−U_late² L(t+A,t+A+V)/2.
+Take genuine independent Gamma moments using E G^n=(shape)_n. The resulting polynomial in actual p is P0+pP1+p²P2+p³P3. The following grouped identities are from this single displayed expression by ordinary binomial expansion; no chart-specific sign or profile table occurs.
+
+P3=−9(a+v+u+r).
+P2=−102a−18a²−36av−102v−18v²−93u−27au−27vu−84r−9ar−9vr−9u².
+P1 has r coefficient
+−249−36a−48v+3u+9vu+9a²+18av+18au,
+and the r-free part
+−366a−126a²−237av−159au−9avu−9a³−18a²v−369v−129v²−162vu−9v²u−18av²−300u−51u²−9a²u−9v³.
+The r coefficient is negative because with S=a+v+u≤5,
+9(a²+2a(v+u)+vu)≤9S²≤225, and 3u≤15<249−225. Thus P1,P2,P3≤0; the full marginal is at most P0.
+
+P0 is affine in r on 0≤r≤5−S (dropping p from the upper limit is conservative). Its r=0 polynomial has linear/quadratic part
+−408a−414v−300u−198a²−312av−189au−204v²−222vu−66u²,
+cubic part
+−24a³−9a²v−9av²−24v³−24v²u+12a²u+51avu+9au²,
+and quartic part **exactly** 9a S[(a+v)(v+u)+vu]. Since (a+v)(v+u)+vu = a(v+u)+(v+u)²−u² ≤ S(v+u), quartic ≤225a(v+u). Combine with negative av,au terms, leaving at most −87av+36au. Other positive cubic terms satisfy 12a²u+9au²≤60au; hence residual 96au≤384a because a≥1 and u≤4. Also 51avu−222vu≤33vu≤132v. These are paid by −408a−414v. All remaining terms negative. No individual endpoint evaluation.
+
+At r=5−S, direct collection gives
+P0≤−1170−249a+135au+183av+15avu+57a²−27a³,
+all omitted terms nonpositive, explicitly:
+−54au²−9avu²−3av²−18av²u−9av³−9a²u−9a²u²−6a²v−36a²vu−27a²v²−18a³u−27a³v−9a⁴−480v−144v²−48vu−48v²u−36u−72u²−24vu²−24v³.
+The positive 135au+183av ≤183a(v+u) ≤183·25/4=1143.75<1170. Also 57a²−27a³≤(57²/108)a<31a by square completion; 15avu≤15a(v+u)²/4≤93.75a, both paid by −249a. Therefore P0<0 at both endpoints and throughout its true interval. Full p polynomial strictly negative for every actual slot j≤c. Together with previous j>c proof, **all actual x-late slots strictly negative under the full original weighted Gamma law**, with no xlate exception or finite sign table. Still x-initial branch of this fixed price is independently required for whole four-chart closure.
+
+
+#### Actual x-initial branch with two shared squares
+Same original case2_4 fixed price J=Syx+2(Sxc+Scw+Swd+Sdz) as completed xlate actual-slot proof. y and x both initial. True cutoff lengths C≤W≤D≤Z measured after initial gap, raw integer shapes c≤w≤d≤z≤5, c,w≤4. Every late leaf independent conditional on true exterior coordinates. Use exact initial Beta law (same prior V,B1,C1,Ncw,Nwd,D1 with true e!, (e+1)! weights); for pairs c/w, w/d, d/z both late, comparable-direction mass for true earlier cutoff i is XY−X²/2. Expanding initial flags and then genuine Gamma expectation with ordered prefix moments
+E[C^a W^b D^k Z^l]=(c)_a (w+a)_b (d+a+b)_k (z+a+b+k)_l
+gives twice the full expected price
+P=P0+cP1+c²P2,
+P0=186wdz+48wd+42wz−684w+252dz−504d+72z−1428−108w²z−384w²−108wd²−252d²,
+P1=−1458+60z−456d+132dz−138d²−84w+138wz+150wd+120wdz−48wd²−204w²−48w²z,
+P2=−666−162z−204d−48dz.
+For independent algebra replay before Gamma transform, the ordinary physical-length polynomial is
+−714+36Z−252D+126DZ−126D²−210W−18WZ−84W²−54W²Z−54WD²+93WDZ
+−288C−12CZ−126CD+30CDZ−45CD²−24CW+21CWZ+15CWD+60CWDZ−24CWD²−30CW²−24CW²Z−63C²−33C²Z−30C²D−24C²DZ.
+This is one common exact rank integral; in particular all-six-initial price Syx+2(Sxc+Scw+Swd+Sdz)=−20+2(106−182−143−128)=−714; every square term arises from the corresponding late-pair triangular area. The above rising-factorial product follows by iterated true Gamma prefix ratios (or sequential positive monomial size-bias), not assumed independent window lengths.
+
+P is affine in z, so bound endpoints z=d and z=5. At either endpoint write P=P0+c(K+Mw−Bw²)−A c², A,B>0. If 4B(A−K)−M²≥0, then K+Mw−Bw²≤A by completing square in w (valid even for signed M). Since actual raw c is a nonnegative integer, c(A−A c)≤0. Thus it suffices to show P0<0.
+
+Endpoint z=d:
+A=666+366d+48d², B=204+48d, K=−1458−396d−6d², M=−84+288d+72d².
+4B(A−K)−M²=1726128+1077984d+119520d²−31104d³−5184d⁴>0: use d≤5 to bound negative high terms by −285120d²; remaining quadratic −165600d²≥−828000d, leaving positive coefficients.
+P0=−1428−432d +w(78d²+90d−684)−(384+108d)w². If d≤2 the linear w coefficient ≤0. If d≥2 it is at most 1716 (increasing up to d=5), and max quadratic gain ≤1716²/(4·384)<1918, strictly less than 1428+432d≥2292. Therefore P0<0.
+
+Endpoint z=5:
+A=1476+444d, B=444, K=−1158+204d−138d², M=606+750d−48d².
+4B(A−K)−M²=4310748−482760d−259236d²+72000d³−2304d⁴. With d≤5, cubic/fourth ≥60480d³. The largest loss 259236d²−60480d³ over d≥0 is 4·259236³/(27·60480²)<1,000,000 (differentiate single cubic). Linear loss≤2,413,800. Sum less than constant4,310,748, so joint square inequality holds.
+P0=−1068+756d−252d² +w(−474+978d−108d²)−924w². Completing square gives P0<0 iff upper square discriminant
+Q=3696(1068−756d+252d²)−(−474+978d−108d²)²
+=3722652−1867032d−127476d²+211248d³−11664d⁴
+is positive (this suffices regardless sign of the linear term).
+Write t=d−2, then Q=982044−215208t+860076t²+117936t³−11664t⁴.
+For −2≤t≤0 put s=−t≤2: cubic/fourth losses ≤(235872+46656)s², leaving positive coefficients. For 0≤t≤3, cubic/fourth sum≥0, and quadratic+linear loss ≤215208²/(4·860076)<14000<982044. Thus Q>0, P0<0.
+
+This proves entire x-initial branch with two common scalar square inequalities, no per-cap or finite coefficient sign tables. Combine with completed actual xlate slot marginal proof (same fixed original J) to close all four remaining real chart orders 104352,140352,143052,143502. Full actual true outer Γ/A weights retained. Independent checks of the original head counts and all shared raw/Gamma polynomial identities pass, including both endpoint signs. The original source membership is closed below.
+
+Exact final whole source join: part1 i5={140352}, i9={143052}, and separately denominated unmerged104352,143502. Those four original controls are distinct from previous strict53 and individually each one true chart; no separate chart count. Full case2_4 57/57 strict (54 ordinary and three unmerged), all 108 distinct true chart orders. Source1252 strict204/274 (74.45%); only case10_5 38 and case2_3 32 remain. No mother-family geometry count changes.
