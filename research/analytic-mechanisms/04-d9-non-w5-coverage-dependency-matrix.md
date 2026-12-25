@@ -1272,3 +1272,143 @@ Verdict: independent math PASS original slot3 complete true OR, all tied retaine
 
 
 Original exact source membership: three chunks 20+20+4, 26 direct, 11 Hsplit, 7 Hbern, 44 distinct original control signatures. Their 72 chart memberships cover exactly 66 unique actual physical words, six overlaps across distinct merge-boundary controls. Slot3 original fixed d position between c and y differs from slots1/2/5; no repeated source obligation. Total strict **176/220=80%**; only slot4 remaining 44 (26 ordinary +18 literal tie). No parent count.
+
+
+## 1205gl — NEON A5 1250 x-first Section4B: analytic replacement of finite interval kernel
+Companion to the preceding A5 true-rank audit (1205gk). Original A5 full user return and fixed actual J=3Say+2Swc; all source1250 true masks1/2/3/10/11. This replaces the last x-first d-out B finite bound by explicit formula/monotonicity and small physical same-slot multiplicity cases, not by a native chart or integer composition sign enumeration. Original fixed source membership independently confirmed.
+
+### 1. Exact structural B setup
+x mandatory head; d outside. Ideal blocks x+xy+xyz, xyw+xyzw, disjoint. Actual baseline z,d exterior slots/word fixed; distribute xyz→xy and xyzw→xyw exactly as proved in gk (true z has x,y head in donor pair mapping). Let S=S_c≤4, P=S1 preceding shape sum at a positive w slot, s=s_w≥1, Q=S−P−s. Baseline z,d counts preceding/current/following within c cap are p,m,a with p+m+a≤2, actual legal w insertion r∈[0,m] among the m baseline labels sharing its slot. Let d_b=1 if d earlier, d_m=1 if d same slot, d_a=1 if d later within c cap. After deleting z from a true w,z,d word the rank of w in its current slot is r_d=1 if d is same slot and before w, else0. All real w<d restrictions retained; absent w options simply contribute nothing. Exact r1=(s+m)/(m+1), r2=(s+m)(s+m+1)/[(m+1)(m+2)], and r2/r1=1+(s−1)/(m+2).
+
+Use exact c marginal D(F,A+,A−;P,s,Q,p,n,a,r) from gk:
+F+A−(P+p)+(s+n)/(n+1)[(r+1)A−+(n−r)A+]+A+(Q+a).
+Dxy uses (−54,13,−35), n=m+1,r fixed.
+Dxyz uses (−109,5,−55), counts d_b,1+d_m,d_a,r_d, distributed by dividing with conservative true M_z≤7 (D negative).
+Ddiff uses x-head (−5,15,−3), preceding p+1,n=m+1,r unchanged (y inserted a previous interval). True total y-before-w earlier-slot multiplier ≤P+ε, ε=1 only if d earlier and y∥d, otherwise0. Thus ε≤1_{p≥1}. Because y<z, any z-sharing earlier slot has at most one available before-z multiplicity (or if d co-shares then at most two when d∥y, covered by sole d extra); true bound follows from s≥1, (s+a)/(a+1)≤s for any count a≥0 and 2(s+a)/(a+1)≤s+1 when a≥1. This uses actual integer shapes; no physical length cap substituted.
+Dsame uses (−5,15,−3), n=m+2,r_after=r+1, preceding p unchanged, y before w and all actual necessary z/d successors. At most r+1 possible y positions before w; actual counts restricted by y<z and possible y<d. If the actual cap of y excludes the w interval, all same-slot insertions excluded; max(0,sum) safely covers this. For upper bounds below we may drop each negative Dsame contribution separately. Thus with actual total same-slot order count and genuine baseline factor,
+T_B ≤ Σ_{legal r} r1 [ Dxy + Dxyz/7 + (P+ε)(Ddiff)_+ ]
+      + Σ_{legal same orders} r2 (Dsame)_+.
+This is a safe relaxation of author's max of combined same group. In first/second-slot structural cases below actual same D positive whenever used, or positive parts explicitly bounded. Using T for upper bound of that exact associated contribution is legitimate even if w cap removes whole slot. Each baseline z,d fiber receives actual xyw+xyzw base credit
+B_B=−63+3(S+a_≤c)−(184+12(S+d_≤c))/6=−281/3+S+3a_≤c−2d_≤c.
+Here a_≤c=#z,d within c cap, d_≤c=d indicator. Since if a_≤c=2 then d_≤c=1, the last two terms ≤4. Hence B_B≤−260/3 for S≤3, ≤−257/3 for S=4. If S=0 no positive w slot within c cap, base strict and other rows negative. All w beyond c cap negative and dropped with their own matched xyz donor, no repeated credit.
+
+### 2. Uniform late-slot negative bounds (no finite verification)
+Put λ=4−S≥0, v=s−1≥0. In every legal r, use a≤2−p−m, d_a≤1−d_b−d_m to upper bound positive following terms. Direct expansion of D yields
+Dxy≤−11−13λ−48(P+p)−12v−48r,
+Dxyz≤−139−5λ−60(P+d_b)−20v−60r_d,
+Ddiff≤79−15λ−18(P+p)−18r−(9/2)v,
+Dsame≤79−15λ−18(P+p)−18r−(36/5)v.
+For verification: at s=1 the current insertion ratios equal one, and maximal following counts make the four base constants −11,−139,79,79 independent of m. The slope in s−1 of Dxy for m=0,1,2 is −24,−16,−12 at r0 (extra r reduces); Dxyz for d_m=0,1 is −30,−20 at r_d0; Ddiff slopes −9,−6,−9/2; Dsame slopes −12,−9,−36/5. Each extra preceding baseline label trades A+ for A− giving −48/−60/−18; each r before w gives −48/−60/−18 times insertion ratio≥1. Thus these four uniform formulas come directly from true slot multiplicity.
+
+Let C0=−216/7−(96/7)λ−(396/7)P−(104/7)v,
+A=79−15λ−18P−(9/2)v,
+B=79−15λ−18P−(36/5)v.
+Divide per-r contribution by r1 and upper bound actual same slot count by r+1:
+U_r ≤ C0−48p−(60/7)d_b−48r−(60/7)r_d
+       +(P+ε)(A−18p−18r)_+
+       +(1+v/2)(r+1)(B−18p−18r)_+.
+This uses actual positive parts, so enlarging legal same orders never improperly adds a negative credit.
+
+Consider region (i) P≥2, S≤4; or (ii) P≥1,S≤3. In both v≤1 and A,B≤46 (in i ≤43). If p≥1, its extra possible ε≤1 changes the diff term relative to p=0,ε=0 by at most A_+≤46; donor loses at least48, same term nonincreases. Therefore the displayed upper is bounded by p=0,ε=0 and dropping d_b,r_d penalties. For r=1 the same positive term relative to r0 can increase at most (1+v/2)·max(0,B−36)≤15; for r=2 its increase at most (1+v/2)·max(0,2B−108)=0. The primary donor loses48r, diff term decreases, so r0 is a uniform upper. Thus per-r bound by
+U0=C0+P[A]_++(1+v/2)[B]_+.
+At fixed λ,v, U0 decreases with P in these regions: when positive diff part the derivative of P[A]_+ is 79−15λ−(9/2)v−36P≤7 in i, ≤28 in ii; when zero derivative0; continuous across breakpoint. This is less than 396/7 donor slope, same term nonincreasing. Also U0 nonincreases with λ. Hence in i substitute P=2,λ=0, with A,B positive for v∈[0,1]; exact upper −15−(669/70)v−(18/5)v²≤−15. In ii substitute P=1,λ=1; exact upper −64/7−(249/70)v−(18/5)v²≤−64/7. Every legal w slot in either region is strictly negative (no legal slot contributes zero), proving author late-slot claims without a table.
+
+Additional region S4,P1 with at least one z/d earlier (p≥1), v≤2. If z earlier, actual same y slots impossible by y<z. Then C0≤−612/7, donor loses≥48p, diff A−18p≤43 with P+ε≤2. Upper ≤−612/7−48+86<0. If z not earlier and d earlier, p=d_b=1. If y<d same impossible and even smaller. Otherwise ε=1, same may occur. C0−48−60/7=−144−104v/7, diff ≤43−(9/2)v−18r, same ≤43−(36/5)v−18r. Here ratio≤1+v/2≤2 and r1 same positive increase relative r0 at most2·7=14<48, r2 none. Thus again r0 gives exact upper −15−(669/70)v−(18/5)v²<0 (A,B positive through v=2). This proves second positive interval is negative whenever either actual baseline z or d already appeared at first positive interval. No local case enumeration.
+
+### 3. First positive interval P=0: four actual same-slot types analytic bounds
+Now no z or d earlier in a nonzero baseline fiber, so p=ε=0, no diff contribution. For fixed s and current m, all displayed D increase with S through following shape sum, hence use S=4 as uniform upper for any S≤4. Enlarge positive following counts to a=2−m and d_a=1 when d not current (safe even if actual following cap exhausted). Let A_m(s) denote a safe upper of T_B/r1, with r1=(s+m)/(m+1). Use only actual structural possibilities m=0,1,2; if an original/legal w or y slot is absent, upper via positive part for the same actual structural case. No exhaustive integer gap-profile verification.
+
+m=0 (neither z/d in w slot): one w slot and at most one same y-before-w word. Dxy=13−24s, Dxyz=−109−30s, Dsame=91−12s>0. Thus
+A_0=601/14+(157/14)s−6s².
+If the sole w slot is legal, its whole accounted block has this upper; otherwise absent.
+
+m=1, z same slot (d later): w before z (r0) has at most one y-before-w slot; w after z (r1) also at most one y-before-z slot. True Dxy for r0/r1 are 5−16s,−27−32s; Dxyz=−109−30s both; Dsame=88−9s,149/2−(27/2)s respectively, positive on s≤4. Divide by r1=(s+1)/2, use r2/r1=(s+2)/3. r0 bound
+A_z=1010/21+(64/21)s−3s²;
+r1 bound 149/21−(859/42)s−(9/2)s²<0 for s≥1 (so drop it if desired). Hence T≤r1(A_z)_+.
+
+m=1, d same slot (z later): r0 w before d, at most one same y-before-w; r1 w after d legal only if w∥d, and at most two y-before-w slots if y∥d (one otherwise). Same Dxy/Dsame as preceding case; true Dxyz r0/r1 now −119−20s,−159−40s. Their respective safe upper polynomials per r1 are
+A_d=134/3+(94/21)s−3s²,
+C_d=1042/21−(127/21)s−9s².
+Hence T≤r1[(A_d)_++(C_d)_+]. Using two same slots in r1 only increases its upper because corresponding Dsame positive.
+
+m=2, z,d both same slot: actual baseline word zd or dz. Dxy r0,1,2=1−12s,−35−24s,−71−36s. Dxyz depends whether w after d as above. Dsame r0,1,2=431/5−(36/5)s,359/5−(54/5)s,287/5−(72/5)s; first two positive for s≤4, third may negative (use positive part). r0 at most one y-before-w slot. r1 has at most one same y if baseline zd, and at most two if dz; if true y<d and dz, only one, so two safe. r2 at most two because y<z, possibly fewer. r2/r1=(s+3)/4. r0 bound
+A_2=973/20+(181/140)s−(9/5)s².
+r1 with zd bound 37/20−(2381/140)s−(27/10)s²<0. With dz upper
+C_2=3499/70−(701/70)s−(27/5)s².
+For r2 donor Dxy drops another 36+12s, Dxyz no better than dz r1, actual same positions≤2 and positive-part Dsame no larger than r1; so r2≤C_2−36−12s<0 (C_2 decreasing for s≥1, C_2(1)=242/7). Thus T≤r1[(A_2)_++(C_2)_+]. This upper retains actual w/d/y support constraints (where absent, a positive part upper is safe); it does not add a negative y slot as credit to a case where not legal.
+
+Since s is a positive integer≤4, the preceding explicit scalar polynomials give the following exact evaluation *by the four possible first-slot sizes* (not a chart table). For m0 T(s)=s A0(s), at s=1,2,3,4 respectively 337/7,579/7,474/7,negative (drop). For m1,z T≤r1(A_z)_+, values 337/7,443/7,1270/21,215/7. For m1,d T≤r1[(A_d)_++(C_d)_+], values565/7,453/7,1306/21,255/7. For m2, values579/7,489/7,2543/42,3503/70. These are substitutions into four low-degree scalar polynomials with explicit coefficients, not testing residual shape profiles or any multivariate integer region. Their maxima by integer s are 579/7,579/7,474/7,3503/70. In particular every first interval contribution≤579/7.
+
+### 4. Second positive interval P=1,S=4 with both baseline names later than first
+The only remaining later slot not covered by Section2 has P=1,S=4 and p=0 (if either z,d in first, p≥1 and Section2 applies). Its true s can be1,2,3. Then Ybef=1, so use one diff contribution per legal w slot. In all formulas of Section3 for a given m,r, compared to S4,P0, Dxy decreases by48, Dxyz decreases by60, each Ddiff/Dsame decreases by18. The resulting Ddiff positive parts and same-order multiplicities are given below. As before take following counts at their upper a=2−m etc, drop negative terms safely. Actual y/w constraints retained; r1=(s+m)/(m+1).
+
+m0: sole legal w slot; Ddiff=70−9s>0, Dsame=73−12s>0. Upper per r1 is
+B_0=663/14−(95/14)s−6s².
+
+m1 z same (d later): Ddiff r0/r1=67−6s,55−12s (positive); Dsame=70−9s,113/2−(27/2)s (positive); one same y slot for either r. Upper r0
+B_z=977/21−(188/21)s−3s²;
+r1 upper −136/21−(1615/42)s−(9/2)s²<0.
+Thus T≤r1(B_z)_+.
+
+m1 d same (z later): same Ddiff/Dsame; r0 upper
+B_d=947/21−(158/21)s−3s²;
+r1 at most two same y slots, upper 505/21−(631/21)s−9s²<0 for s≥1. Hence T≤r1(B_d)_+.
+
+m2: Ddiff r0/r1/r2=131/2−(9/2)s,52−9s,77/2−(27/2)s (last use positive part); Dsame r0/r1/r2=341/5−(36/5)s,269/5−(54/5)s,197/5−(72/5)s (last use positive part). r0 one same y slot; upper
+B_2=6171/140−(1079/140)s−(9/5)s².
+For r1 use even the favourable d-after donor and at most two same y slots; its upper is 1689/70−(1761/70)s−(27/5)s²<0. r2 donor Dxy drops another 36+12s, Dxyz no better, Ddiff positive part no larger, Dsame positive part no larger than r1, at most two same y slots. Therefore r2 negative by the same upper. T≤r1(B_2)_+.
+
+All four upper scalar polynomials at s=1, when multiplied by respective r1=1, equal 242/7. For s≥2, each product r1 B_m(s) is decreasing while positive: differentiate (s+m) times the quadratic with negative linear and quadratic coefficients; at s=2 the derivative is negative for each (substituting shows even the largest coefficient product decreases), and second derivative negative for s≥2. Explicit s=2 values 137/7,349/14,379/14,601/21, all <242/7. Thus for every actual integer s=1,2,3, second total≤242/7. In particular s=3,m2 can be positive (111/14), the concrete omitted author case; it is fully paid here, not silently discarded.
+
+### 5. Whole actual fixed x-first B fiber conclusion
+For S≤3, any noninitial positive interval has P≥1, Section2(ii) makes its contribution nonpositive. First interval≤579/7 by Section3 even using stronger allowed S4 upper. Actual base≤−260/3, so total≤579/7−260/3=−83/21<0 (S0 handled by negative head constants).
+For S4, first positive interval size s1≥2 implies every later positive interval P≥2 and hence negative; first≤579/7, base≤−257/3 yields −62/21<0. If s1=1, only second positive interval can additionally matter (P=1; later P≥2). If z or d appears in first interval, Section2's additional case makes second negative and first≤579/7. If neither appears in first, first interval m0, s1=1, so ≤337/7 by Section3; second≤242/7 by Section4, again sum≤579/7. If second interval absent or forbidden by w cap, no contribution; if s2=3 actual possible positive explicitly paid. In every case the same fixed actual z,d baseline's true base/recipient score is strictly negative, without mixing distinct worst fibers. All discarded terms negative or absent, all true z-head donors distributed once, every original ideal included.
+
+Thus the previously finite Section4B kernel has a paper proof by three physical same-slot multiplicities/actual orders and direct scalar algebra, including true correction of the author's missed second-slot positive contribution. Together with 1205gk (all head/d-head and y-first analytic), the original fixed J is strictly negative on all true x/y-first physical words and masks after original Gamma integration. This completes the full mathematical strict-paper replacement; independent root audit and exact original source membership passed.
+
+
+A5 original source receipt: 57 whole x-first +70 mixed =127 final original groups, mask1/2/3/10/11 40/30/31/13/13. Earlier 35 c-first and104 whole y-first were distinct. All original fixed J and true masks are now strictly covered: **1250 266/266=100%**. No parent count.
+
+## C5 Thm5 fixed two comparisons, independent weighted repair
+Source C5 return. Actual tag10 relations 0<2,0<4,1<2,1<3. The fixed prices in Thm5 are literally S01+S24 (01324/01243) and S01+S23 (01423), no exchange of the fixed original S01. Keep the exact true slot law/weight, cap guards and two-premise H1 translation in Thm3/4 repair. In particular if K0=1, m0=0 physical caps (1,6,7,6,6), or m0=1 caps (1,5,6,5,5); the remaining caps may be smaller and need not equal. K0=1 means actual slot0=1. S01+another pair is pointwise negative if s0>s1. For H1 root shifts, the s0=t>=2,s1>=t fibers have constant Z1=2 and translate to the UNWEIGHTED K0=1 proof.
+
+### 1. S01+S24 (01324/01243)
+Freeze spectator v=s3, t=s2, r=s1, q=s4. The literal order has 0,1<2,1<3,0<4. When v>=2, the extra 0<3 is automatic since 0 occupies slot1, so this is EXACTLY tag11 Thm4 with spectator 3 instead of 2, and original S24 instead of S34. The previous weighted and unweighted proof extends for v<=6 and t<=7, C=K4<=6 (m0=1 minus1). Note the v1 special proof below is stronger than needed for the unweighted translation: every v>=2 weighted fiber is nonpositive, and only at most one raw residual unit for each v>=3 can occur in the unweighted m0=1 fiber. This is the same fixed comparison, not a root swap.
+For v1, true 1<3 forces r1. At t1,q1, all 16 actual B orders yield J sum -19 (S01 sum -8, S24 sum -11; equivalently five orders at t1,q>1 have J sum+1 and insertion of4 has the stated negative total). At t1,q>1, head0,1,2,3 has 5 orders with S01 sum -4, S24+1 each, so +1. The q1 donor dominates all q>1, strictly: -19+5<0, all weights monotone. At t>=2, head0,1,3 has three orders, S01 sum -3. If q>t then μ=0; if 2<=q<t then μ=-9; if q=t, two tied 2,4 give μ=-9. For q1 the two genuine chains 0<4 and1<3 have six head orders; S01 sum -3, S24=-2 per order so μ=-15. Thus each t>=2 nonpositive, strict at q1. In the m0=1 unweighted case v1 has at least -19+4=-15 surplus, enough to pay at most 4 residual units from v>=3 (even using the larger v ceiling6). All H1 translations legitimate. First part strict PASS.
+
+### 2. S01+S23 (01423)
+Freeze spectator v=s4, t=s2, r=s1, q=s3. Actual constraints r<=min(K1,t), r<=q<=C=K3, v<=K4. Necessarily t<=K2. Every q in [r,C] allowed within this real literal fiber (all other omitted original constraints enter through caps); exact same actual B word and restoration weight. Let μ be the sum of J over genuine B slot orders. For t>=2 set
+A0=C-6t-3, B_r=2C-3t+r+1 (r>=2).
+These are the raw row sums for r1 and r>=2 without spectator ties (v distinct from t,q,r,1). Indeed r1 has q1:-9, 2<=q<t:-5, q=t:-4, q>t:+1; r>=2 has r<=q<t:-1, q=t:+1, q>t:+2. The former follows from head 0,1,3 with 1<3 (three orders), pure 01 tie (two), and pure 23 tie at q=t; the latter from S01=+1 and S23 determined by q/t. If r=t=q, actual 1<2,3 with two orders gives sum+1, so the same base entry applies. All negatives occur q<=t, all positives q>=t; the r1 q=t entry is negative. If C<t all entries negative, no extension of C needed. If C>=t, enlarging C beyond t only adds nonnegative counts; can bound C by its true maximal value 5 or6.
+
+### Exact spectator corrections from actual ties
+For t>=2 and C>=t, write A=sum_q μ(r1), B'_r=sum_q μ(r>=2). Retain only actual r<=min(K1,t,C).
+- v1: head0,1,4 has three orders, S01 sum0; q1 two chains 0<4 and1<3 have six orders, combined μ=-15; q2..t-1 μ=-6; q=t=-3; q>t=+3. Consequently A=3C-9t-6 and B'_r=B_r (4 is already fixed in slot1, no other tie). 
+- 1<v<t: r1 doubles the q=v entry (-5), so A=A0-5. For r>=2, r=v gives B'_r=2B_r-1 (the q=r first tied triple 1<3 with 4 free has 3 orders instead of 2; corresponding μ=-3 instead of -2); r<v has q=v<t one extra -1 so B'_r=B_r-1; r>v no changes. Note all early signs remain negative.
+- v=t: r1 doubles all entries, except q=t three free 2,3,4 give -12 instead of -8. Thus A=2A0-4. If r<t, B'_r=2B_r+1 (three independent 2,3,4 at q=t give +3 instead of +2). If r=t, B'_t=3B_t+1 (q=t=r=v has actual 1<2,3 with free4, eight orders giving μ=4; q>t has three orders from 1<2 and free4, μ=6). 
+- v>t: A=A0+[v<=C] and B'_r=B_r+2[v<=C], because q=v only doubles the positive q>t entry.
+These tie formulas require no profile-specific sign table. For t1, r1, v1 actual all-head q1 μ=-19; q>1 head0,1,2,4 (0,1<2,0<4) has five orders, S01 sum -1, S23=+1 each, hence μ=4. (Five head orders explicitly 0124,0142,0412,1024,1042.) For v>1 the q1 head0,1,2,3 has five orders, S01 sum−4 and S23 sum−4 giving −8; q>1 head0,1,2 has two orders, S01 sum−1 and S23+1 each =>+1, doubled at q=v. The all-head μ=-19 is directly the sum over 16 true extensions: S01 sum−8, S23 sum−11 (by the actual automorphism interchanging 0/1 and4/3, the count of 2<3 is same as 2<4; it is 7/16, giving 7−2·9=−11). 
+
+### True negative donor matching (m0=1 and unweighted)
+For each r>=2 use all its early negative coefficients on its own later positives, then at most (B'_r)_+ raw positive units remain. All payments are monotone in q. Use r1 early coefficients for its own later positives, and then for all residual r>=2 positives; r1 early q<=t dominates every such source in both r and q. Since t,v fixed, Z1 monotonic gives valid weighted matching with no reuse if R=A+sum_{r=2}^t (B'_r)_+<=0. The same proves unweighted. A negative throughout r1 is not needed, just A<0 after own payments.
+At C<=5 we may upper-bound by C5 for t<=C. For t>=4 the bounds proved below even apply at C6 (strict); hence only t2,3 require low-rank endpoint algebra. Using the exact expressions above at C=5:
+* t2: v1 gives A=-9, B'_2=7; v=t gives A=-24, B'_2=22; v>t gives A<=-9, B'_2<=9. Hence R<=0.
+* t3: v1 A=-18, B'_2=4,B'_3=5; 1<v<t implies v=2, A=-21,B'_2=7,B'_3=5; v=t A=-36,B'_2=9,B'_3=16; v>t A<=-15,B'_2<=6,B'_3<=7. R<=-2.
+* t1: fixed v1 yields μ sum <=-19+4(5-1)=-3, v>1 gives <=-8+5=-3. Unique q1 donor dominates q>1. Strict for each spectator's t1 fiber, so total strict all H and separate unweighted. No rare lower root-shift case omitted.
+
+### Higher t uniformly for C<=6 (raw therefore all monotone weights)
+For t>=4 put C6 (maximizes A/B'). If v1, A<=12-9t, and sum residual <=(t-1)(13-2t)_+, which is <=15 at t4, <=12 at t5, <=5 at t6. A<=-24. If 1<v<t, A<=-6t-2, sum residual <=t(13-2t)_+ (one extra possible duplicated B_v, all other r<=t bounded by 13-2t), <=20 at t4, <=15 at t5,<=6 at t6. A<=-26.
+If v=t, A<=2(3-6t)-4=2-12t; sum residual <= (t-2)(2(13-2t)_++1)+3(13-2t)_++1, <=38 at t4, <=31 at t5, <=16 at t6, all less than 12t-2.
+If v>t, A<=4-6t, sum residual <=sum_{r=2}^t (15-3t+r)_+. This is the ordinary finite arithmetic sum of increasing consecutive integers; at t4 it is (5+7)3/2=18, at t5 (2+5)4/2=14, at t6 1+2+3=6, each less than 6t-4. For t>C there are no positives, so those are the only boundary ranks. This completes genuine per-row weighted matching for t>=4. 
+
+### m0=0 exact early weights (C<=6)
+At t1, v1 all-head q1 has Z0=7, late q>1 Z0=6; payment −19·7+4·5·6=−13. At v>1, weight q1=6, late=5; payment −8·6+6·5=−18. Thus strictly negative.
+For t>=2 define d=[v=1]. Each r1 q1 has Z0=5+d and all r1 q>=2 have Z0=4+d; r>=2 all have Z0=3+d. Thus weighted upper bound is exactly (4+d)A+μ(r1,q1)+(3+d)sum_{r=2}^t (B'_r)_+, or (3+d)R+A+μ(r1,q1). All weights from actual e, not from approximate raw charges. For t>=4 already strict from matching. For t2,3 use C6 monotone and the same exact tie expressions:
+t2 v1: A=-6,R<=3, μq1=-15 => bound4·3−6−15=−9.
+t2 v=t: A=-22,R<=6, μq1=-18 => 3·6−22−18=−22.
+t2 v>t: A<=−8,R<=3, μq1=−9 => 3·3−8−9=−8.
+t3 v1: A=-15,R<=−2, μq1=−15; 1<v<t (v2): A=-20,R<=−2, μq1=−9; v=t: A=-34,R<=1, μq1=−18; v>t: A<=−14,R<=3, μq1=−9; all strictly negative. Missing r only decreases positive-residual bound, smaller C only removes late nonnegative terms. These inequalities use rank categories and exact closed sums, not per-profile sign checking. 
+Hence weighted K0=1 and m0=1 unweighted K0=1 are strictly negative under true caps. General H1 translation from the common lemma completes Thm5(2), with literal S01 unchanged. Both parts strict PASS, exact original groups 8+4 independently matched.
+
+
+C5 original source receipt: theorem5 tag10 01243 part0:4–7 and01324 part0:8–11, eight groups fixed S01+S24; 01423 part0:16–19, four groups fixed S01+S23. Every score uses positive original directions, no repeated earlier source group. C5 all102/102 source controls now strictly retired; original1280 combined with older123 becomes **225/315=71.43%**. Remaining original90: tag4 69, tag7 04123 ten, tag21 04123 eleven. No parent count.
