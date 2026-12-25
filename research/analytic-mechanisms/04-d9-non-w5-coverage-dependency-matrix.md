@@ -6336,3 +6336,54 @@ A=1,C=5 forces s=1 since K_z≤5 and C=K_z−s+1; thus K_d=1, K_z=5 and K_w=B. B
 The y-first block already has strictly negative signed mass (nonempty: all six can be first with valid true order, all K≥0). Thus entire fixed outside word F<0 for actual K_x=0, arbitrary allowed K_y,K_c,K_d,K_w,K_z. The fixed J and exact original weights never change, no finite sign-profile table. This completes the whole K_x=0 mathematical guard; whole original 50-source retirement still requires the independent full source OR with other disjoint K-zero guards.
 
 Independent check: the six literal tail prices, exact weak-slot counts at A=1 and each additional slot t, the remaining quadratic bounds, and the disjoint unused same-slot y,d,c,w,z donor all agree. The full Kx=0 guard is proved with the original fixed score, not by a choice of conditional price. No whole-source retirement.
+
+
+---
+
+# Actual case2_3 Ky=0, c tail/d initial class: shared all-x prefix reserve (1437pd)
+
+Independently reviewed conditional analytic theorem. Same actual source and fixed original J as 1437pc/1889/1890. Assigned Ky=0,Kx>0,Kc>0; here prove full c-tail/d-initial class (x may initial or tail). Complement c-initial/d-tail included in pc; c,d both tail still not closed. Do not claim whole Ky0 or 50 groups. No per-cap sign maxima.
+
+Notation caps X=Kx≤4,Z=Kz≤5,W=Kw≤4,C=Kc≤4, C>0, y initial, d initial (actual Kd arbitrary, only this literal slab). x<z,y<z,w,d; c,d C-min above both actual minima; actual full a restoration 2+min(r_c,r_d)=2+r_d when c tail and d initial. Fixed J=10Syx+11Sxc+8Scd+8Sdw+6Swz; all strong original direction. All genuine C″ retained and actual slot caps. Empty slab if no eligible words. We prove unnormalized total negative.
+
+## A. x initial signed reserve for entire C cap
+Use exact c-only increment from signed 1891 (its x,y initial subcase; larger x cap irrelevant in this slab). Fixed new c slot t≥1, I_w=1[t≤W],I_z=1[t≤Z], W_ge=(W−t+1)_+,W_le=min(W,t), Z analog. Exact signed
+ B0 + I_w(−249+89Z_ge−109Z_le)+I_z(−99+89W_le−109W_ge),
+ B0=−1074−249W−99Z+89N(W,Z)−109N(Z,W).
+This follows first actual prefix y followed leaves d,w,z present, x inserted before z if present, each weight2+rank-before d, then c-tail positions. Fixed coefficients (1891): c-only−1074, cw/wc−249, cz/zc−99, triple +89 when w before z otherwise−109, c anywhere. N weak slot count. Sum over t=1..C. While both indicators active extras combine exactly 89Z−109W−368≤77−109W<0 when W≥1. If W>Z, after t>Z only Iw until W, term−249−109Z<0. If W≤Z, after t>W only Iz until Z, term89W−99. If W0 or1 this is negative. For W≥2, when C>W and this term positive, cumulative extra ≤W(77−109W)+(4−W)(89W−99)=−198W²+532W−396<0 by discriminant; using C≤4 and only enlarging positive tail length. If C≤W both-active negative. Hence entire x-initial reserve divided by actual C≤B0, including W=0 or Z=0.
+
+## B. x tail, exact first shells and c insertion counts
+Then z tail, fix genuine x slot i=1..X,z slot j=i..Z and literal x<z (ties one order). w may initial or tail. For w initial, first base y,d,w or y,w,d, their actual weights2+r_d respectively3,4, mean weighted Sdw=−5, total7. Other comparisons Syx=1,Scd=−2,Swz=1, yielding base J=8Sdw+11Sxc; coefficient +37 if x<c,−194 if c<x. For w tail first y,d weight3; then J=2+6Swz+11Sxc. Coefficients if w<z: +57 for x<c,−42 for c<x; if z<w: +3,−96. These are tiny actual initial sums with no cap scan.
+
+For fixed i,j let N=min(C,i) (base c before x positions in tail), P=(C−i+1)_+ (base c after x positions), e_j=1[j≤C]. With w initial, exact before N, after P+e_j (extra z tie), total37(P+e_j)−194N. For w tail, number w-before-z placements at slots ≤W equals A=T+1[i≤W], T=min(W,j), extra order only at x tie. Among them extra c-before-x tie due w occurs min(T,i,C) times (w before x, wslot≤C), extra c-after-x due w occurs (min(T,C)−i+1)_+ times (w after x but before z). Each also gets z tie extra e_j. This follows listing w slots before i, equal i (both possible orders if w<z), and after i to j. At i=j, x<z and w slot j before z still has w,x,z or x,w,z, exact. For w-after-z placements count V=(W−j+1)_+, each w after x, extra c-after-x tie count (min(W,C)−j+1)_+. Thus exact sum of x-tail c-only over fixed i,j (all w status) is
+37(P+e_j)−194N
++A[57(P+e_j)−42N]+57(min(T,C)−i+1)_+−42min(T,i,C)
++V[3(P+e_j)−96N]+3(min(W,C)−j+1)_+.
+Every literal insertion unique, no use of diagnostic search. Counts remain valid if C<i (no after-x positions, relevant extras vanish). No rescaling of original law; divide whole c-tail slab algebraically by positive integer C to compare reserve.
+
+## C. Uniform normalized upper, eliminating all remaining cap signs
+Set p=(5−i)/4,n=i/4,e=1/j if j≤4 else0. Since C≤4,i≤4, P/C≤p, N/C≥n, e_j/C≤e. For T>0, (min(T,C)−i+1)_+/C ≤ (T−i+1)_+/T (max at C=T, T≤4); zero if T0. min(T,i,C)/C≥min(T,i)/4. For W>0, analogous (min(W,C)−j+1)_+/C≤(W−j+1)_+/W (zero W0). Thus normalized x-tail per i,j upper
+ f=37(p+e)−194n
+ + A[57(p+e)−42n]+57(T−i+1)_+/T−42min(T,i)/4
+ + V[3(p+e)−96n]+3(W−j+1)_+/W,
+ zero fraction if denominator0. Counts A,V exact, so no negative coefficient multiplied by an overcount.
+
+If i≥3, p≤1/2,e≤1/3,n≥3/4. First term ≤−114 2/3, A≤5 bracket≤16, positive extra≤57/2. Remaining V bracket plus last extra nonpositive (if V≥1, last extra≤3V, coefficient strongly negative), negative term omit. Total<0. Thus only i=1,2 can require reserve.
+
+For W≥1,i=1: T≥1,A=T+1, p=1,n=1/4, extra57 minus10.5; V bracket≤−18V and extra≤3V. Gives u1 per j≤81.5+46.5T+(94+57T)e−15V.
+For W≥2,i=2: T≥2,A=T+1,p=.75,n=.5; extra≤42.75−21; V bracket≤−44.25V, extra≤3V. Gives u2 per j≤−25.75+21.75T+(94+57T)e−41.25V. If W1,i2, A=T=1, no positive extra, V0, upper−58+94e≤−11; W0 also negative. If W0,i1 only f, sum≤37·25/12, easily paid B0≤−1074. Thus W≥1 focus.
+
+Sum i1 over j=1..Z, i2 over j=2..Z if present. Harmonic sum e≤25/12, and T e≤1 for j≤4, zero later. For i2 e sum≤13/12, Te sum≤3. Write u1,u2 for upper sums; if i2 absent or negative, use only u1, so show BOTH B0+u1<0 and B0+u1+u2<0. If Z=1 or W=1, i2 omitted; formula upper still fine.
+When W≤Z, ΣT=WZ−W(W−1)/2, ΣV=W(W+1)/2, removing j1 subtract T1=1,V1=W. Substitution yields
+ u1≤81.5Z+46.5WZ−30.75W²+15.75W+2543/6,
+ u2≤−25.75Z+21.75WZ−31.5W²+31.5W+1661/6.
+Here exact B0=−1074−259W−99Z+89WZ−99W². B0+u1+u2 ≤−1120/3−211.75W−43.25Z+157.25WZ−161.25W². Since Z coefficient positive W≥1, replace Z by5, get −7075/12+574.5W−161.25W²<0 (negative discriminant). B0+u1≤−3901/6−243.25W−17.5Z+135.5WZ−129.75W²; replace Z5 ⇒−2213/3+434.25W−129.75W²<0 (negative discriminant).
+
+When W≥Z≥1, ΣT=Z(Z+1)/2, ΣV=Z(W+1)−Z(Z+1)/2. Thus
+ u1≤97.25Z+30.75Z²−15ZW+2543/6,
+ u2≤31.5Z²−35.5Z−41.25ZW+41.25W+1661/6.
+B0=−1074−249W−109Z+99Z²−109ZW. B0+u1+u2≤−1120/3+161.25Z²−47.25Z−165.25ZW−207.75W<0 using W≥Z. B0+u1≤−3901/6+129.75Z²−11.75Z−124ZW−249W≤−3901/6+5.75Z²−260.75Z<0 since Z≤4. Thus all actual caps, no per-cap table. The original c-tail/d-initial class strict negative (C multiplies normalized proof). In particular also w-first local slab alone is negative per x,z since 37(P+1)−194N≤185−194<0.
+
+Remaining work: c,d both tail with x variable can be positive and must pay from genuine c-initial/d-tail and other same-law reserve; cannot claim monotonic x or c extension. No whole Ky0 claim yet.
+
+Independent audit: exact c insertion ties at x,z,w, including w=x=z, reproduce the distinct before/after counts. The harmonic sums, signed normalization and all four quadratic upper bounds check. The shared x-initial reserve is used only for this c-tail/d-initial slab. No complete Ky=0 guard or source retirement.
