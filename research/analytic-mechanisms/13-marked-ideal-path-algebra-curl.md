@@ -2993,3 +2993,57 @@ d≥4N(l+k+r)
 suffices, since D_d<4/3 and both endpoint factors ≤1/4; d≥4r≥2j. The real ordinal sum of bounded antichain blocks example from 1854 applies without assuming x≥all L.
 
 These are full poset theorems for true private support modules; the added size has become a protecting mechanism for any original incomparable x, not merely an imbalance pressure on another pair. No claim of such module, chain, or rank spine in every finite poset. Thresholds sufficient rather than sharp. All actual weights and exterior relations are preserved.
+
+
+### 1205ki — genuine joint core expansion with asymmetric ideal/filter exponents
+
+Use exactly the actual support graph and retained exterior law of 1205kh: fixed incomparable i,j, E=D(i)∪D(j), U=U(i)∪U(j), real E<U, S all other labels incomparable with both; actual forced core set F0, actual S order ideal K_L⊆F0 of size k_L and order filter K_R⊆F0 of size k_R. Their choices fixed from the true graph, and they may overlap or have any allowed internal comparisons. All actual S relations remain. The theorem below sharpens crossed-word bounds without multiplying marginal probabilities.
+
+Fix any actual retained E∪U word with crossed root windows (each tail belongs to a different root). Let J be lower exclusive tail, B upper exclusive tail, W common core gap, P=J+B+W, T=J+B. Let d_L,d_R be actual unit gap counts of J and B, h=d_L+d_R. In a positive crossed word both d_L,d_R≥1, and h≤H=b_L+b_R as in kh. Condition on P, all exterior gap coordinates outside these three blocks, θ=J/(J+B) and each tail's own internal proportions. Raw angular R=T/P then has exact Beta(h,1) law, independent of θ and those internal proportions by Dirichlet neutrality. Both tails scale in the fixed ratio θ:1−θ as W varies with P fixed. Define
+  k_θ=θ k_L+(1−θ)k_R, u_θ=1+k_θ.
+These may be real exponents; k_L,k_R themselves count actual labels. The joint TRUE S volume satisfies
+  V_S(W)/W^{k_θ} nondecreasing in W
+on this actual angular line. In particular no assumption that tails are independent after spectator restoration.
+
+#### Exact deterministic two-step transport
+
+At fixed B (right tail), increase W by shrinking J, keeping J+W, outside coordinates and angles fixed. The real E coordinates in J move left, all U stay put. Normalize K_L coordinates in the common W interval and move each to the same normalized position of the expanded W; they all move weakly LEFT. The map from old to new coordinates for K_L is affine with Jacobian (W_new/W_old)^{k_L}. Keep all S\K_L coordinates unchanged. All real external lower constraints from E can only loosen (S has no actual successor in E); upper U unchanged; K_L forced inside W and internally respects its order; all crossing K_L edges go K_L→S\K_L by the ideal property, and thus loosen. Every actual old S point maps to a genuinely feasible new one, injectively; the other's coordinates are unchanged. Hence
+ V_S(new)≥(W_new/W_old)^{k_L} V_S(old).
+This is exactly the deterministic counterpart of kd/kh's conditional monotone volume. Mirror at fixed J, shrinking B expands W, moves affected U right, and normalized K_R coordinates right, with Jacobian (W_new/W_old)^{k_R}; actual cross edges only S\K_R→K_R loosen. Again legal mapping on the entire actual S domain, no factoring of spectator subsets.
+
+Now let W0<W1 along the fixed θ line, δ=W1−W0. Need shrink lower tail by θδ and upper by (1−θ)δ. First perform the side with LARGER k (either order if equal), then the smaller side. Let k_big=max(k_L,k_R), k_small=min(k_L,k_R), λ=θ if k_L≥k_R, λ=1−θ otherwise. The intermediate real Wm=W0+λδ=(1−λ)W0+λW1. Both actual transformations preserve the same retained order and all true external/internal constraints as just proved. In particular they remain legal even if K_L and K_R share labels: the second acts on the actual feasible image of the first, not on independent copies; Jacobian multiplication is precisely the composition of two injective affine-coordinate changes, so no duplicated probability mass or donor. We obtain
+ V_S(W1)≥(Wm/W0)^{k_big}(W1/Wm)^{k_small} V_S(W0)
+       =(W1/W0)^{k_small}(Wm/W0)^{k_big−k_small} V_S(W0)
+       ≥(W1/W0)^{k_small+λ(k_big−k_small)} V_S(W0)
+       =(W1/W0)^{k_θ} V_S(W0).
+The last inequality is concavity of log on the positive interval: log(Wm/W0)≥λ log(W1/W0). No differentiability or limit is required. Equivalently one could partition W0→W1 into mesh substeps, transport the two sides in either order, sum logarithms and take the rigorous Riemann limit θ k_L+(1−θ)k_R times log(W1/W0), but the displayed two-step order proves the same more directly. If old feasible volume zero the inequality is immediate; endpoints of zero W are null for the angular integral and addressed only by positive limits. This proves the claimed ratio monotonicity for the exact common normalized S volume.
+
+#### Joint Gamma and actual crossed skew
+
+At this conditioned θ, write a_θ=θ(1−θ), u=u_θ, and R=T/P. Actual root interval product is
+ (W+J)(W+B)=W²+WT+JB=P²[(1−R)+a_θ R²].
+The fixed signed skew for a left-extending versus right-extending root has magnitude
+ m(R)=(WT+JB)/(W²+WT+JB)=1−(1−R)²/[1−R+a_θ R²].
+This is increasing R since the derivative of the last subtracted core fraction has negative sign: after factoring −(1−R), its numerator is (1−R)+2a_θR>0 for interior R. Its sign as fixed pair skew is determined by this actual word, not by R. Before complete S remainder, the reference angular law is Beta(h,u) (factor W^{k_θ} from raw Beta(h,1)) tilted by the TRUE root product P²[(1−R)+a_θR²]. This root product is a positive sum of W²,WT,JB terms, so the reference already includes its exact full mixture; do not replace by an independently selected Beta. The actual remaining likelihood factor V_S/W^{k_θ} is nonincreasing R by transport, so by opposite covariance actual E[m(R)]≤its reference expectation under this same root-product tilt.
+
+Reference ratio evaluates exactly by angular Gamma moments: multiply numerator and denominator by common (u+h)(u+h+1)/P². Moments of W²,WT and JB under the pre-root-product Beta(h,u) are respectively u(u+1), u h, a_θ h(h+1). Thus
+  |E_actual[m_signed | actual word, θ, other actual angles]|
+  ≤ [u h+a_θ h(h+1)]/[u(u+1)+u h+a_θ h(h+1)].
+This bound holds under the true exterior conditional law; θ and other actual angles may have arbitrary posterior distribution and are averaged with original weights. No product of separate marginal estimates has been used. In particular crossed words satisfy 1/3 upper whenever
+  u(u+1) ≥ 2u h + 2θ(1−θ)h(h+1).
+A graph-only sufficient test valid across all crossed words uses h≤H=b_L+b_R on RHS (monotone in h). Set u0=1+k_R and Δk=k_L−k_R. The resulting condition is the nonnegativity on θ∈[0,1] of the single convex quadratic
+  A θ²+B θ+C,
+  A=(Δk)^2+2H(H+1),
+  B=Δk(2u0+1−2H)−2H(H+1),
+  C=u0(u0+1−2H).
+For H>0, A>0, so check the clipped real minimum θ*=max(0,min(1,−B/(2A))) by an explicit quadratic inequality, not a finite shape table. If H=0 the root windows coincide, trivial. Nested words still use the θ_N bound in kh; hence if θ_N≤1/3 and this quadratic passes, the same fixed pair balanced regardless of actual mixed chart mass. If it fails, it only fails this sufficient bound, not actual balance.
+
+For k_L=k_R=k, u=k+1 constant, worst θ=1/2, so the crossed test simplifies to
+  u(u+1) ≥ 2uH+H(H+1)/2,
+  equivalently u ≥ [2H−1+sqrt(6H²−2H+1)]/2.
+This improves the previous symmetric marginal sum guard for many parameters. If b_L=b_R=H/2, the kh marginal crossed condition was u≥(5/2)H; the joint asymptotic threshold here is (1+sqrt(3/2))H. These are sufficient surfaces under stated actual support guards, not asserted universally sharp.
+
+#### Genuine nonchain example where this bound improves kh without independent core
+
+Choose E four mutually incomparable lowers, partition F={f1,f2},X={x1,x2}; U four mutually incomparable uppers partition A={a1,a2},B={b1,b2}. Impose E<U all pairs. Fixed i above F and below A only, j above X and below B only; i,j incomparable, so b_L=b_R=2. Add S labels L_1,…,L_8 and R_1,…,R_8 all incomparable within and between those groups, each after all E and before all U. Add spectator v with all L below v and v below a1 only (not all U), and spectator w below all R, incomparable E (hence w below all U). No other relations except transitive closure. All S incomparable i,j. Then F0 consists precisely of 16 L/R labels; largest S ideal contained in F0 is the eight L labels (R have w predecessor outside), largest filter the eight R labels (L have v successor outside). Neither is independent of remaining S, and no chains are involved in E/U. There are true crossed and nested retained E/U words since exclusive lower and upper supports may each appear in either order. Here k_L=k_R=8,u=9,H=4. The old kh graph-only marginal crossed bound is 4/11>1/3, insufficient without an extra crossed-mass estimate, while the true joint bound gives worst crossed reference 41/131<1/3 (since 90≥72+10), and nested θ_N=1/6. Therefore ki proves this fixed pair balanced for the actual mixed family without estimating its true crossed mass. This only demonstrates complementarity to the previous marginal sufficient test, not failure of all other mechanisms. No new count.
+
