@@ -65,3 +65,23 @@ The checksums total 48,120, not the number of posets, not a measure on posets, a
 - Primary-locator gap (not known mathematical gap): exact frozen W3 full proof filename; several old centered W6 proof basenames; W4 B6 shared unmarked q0/merged-block entries 1292/1294 and supported slot entry1330. Those W4 shared finite obligations remain part of the modern grade audit, not removed by finding the source filename. W4 original rank-word entry1234 and selected-mark factor1282 are recovered. Do not represent private internal file paths as public citations; publish sanitized mathematical proof sources first when needed.
 
 No blanket pure-paper percentage for W4 is inferred from the 45 size-family coverage. Current final local-kernel replacements B7 X1, B8 XII, B9 LemmaA are verified 100% of their listed source obligations; individual residual group-level metrics continue separately. This directory is a dependency map, not a new proof or an aggregate completion counter.
+
+## 外援回卷的独立审查：宽4 A1/B6 共同双头后继族的真实局部障碍
+
+2026-12-25 C 包数学回卷的主要结果。实际两头 h,g、三个 B 非根后继均等待二头，且其中有两互不可比真名。任何未等双头的 C-min 与这两个后继均不可比，因而由宽4强制 m_0+m_h+m_g≤2。所有同一头独占 C-min 且无零、单零、二零、二异头非零等多数守卫有已有独立解析证明；回卷定理1–3、4a/b 的实际支持范围与内部旧结论重叠，证明中有更短写法，不计新增源组。晚头支持支可直接用首槽交换；较早头支持的一零一独占支，后双头的原强序 h→g→c→d 的固定 J=23S_hg+13S_gc+8S_cd 在放宽帽域380行上精确整数复核最大−44，尚非完整无表证明；I=J=1 的 true owner 子支已有符号化候选，另两 owner 子支需完整论证。
+
+**精确障碍。** 较早头 h 支持 d 而 c 是真零，原强方向 h→g→d→c。考虑冻结所有三个真实 B followers 的五变量局部帽模型（I,J,H,K,E 对应 h,g,c,d,a），固定七个真实分数 b→a,a→h,a→g,h→g,g→c,g→d,d→c。回卷提出三图 Farkas 见证；独审发现第三帽原写 J=6,H=7 不可实现，因为 c 漏五 B 和 d，H=7 的六个前置外名至少包含三个 B followers，至多三 C' 在其之前，故 J≤4。修正为：
+
+| 真帽行 | Z | 七原分数（未归一，按上面顺序） |
+|---|---:|---|
+| (1,1,7,1,1) | 103 | 13,1,28,−8,58,16,34 |
+| (1,5,1,8,1) | 355 | −35,121,250,127,−413,76,−632 |
+| (1,4,7,1,1) | 190 | 10,7,115,79,19,−158,76 |
+
+分别按 (3/4,1/8,1/8) 加权归一分数，得到精确七个严格正值
+24709/277894, 121145/2223152, 817163/2223152, 85457/2223152, 33863/117008, 43705/1111576, 2195/29252。
+所以不存在非零非负七项权重使所有这些真实局部帽行的固定票≤0。
+
+每一行均可由真实宽4且 Δ≤9 的不同偏序实现：保留实际双根 a,b、h,g 及三真 B followers（tag30/36/52 之一）；c,d 是共同极小，c 不等待 B，d 只等待 h，其余 C' 为一条 u 链。不加其他比较（取传递闭包）。第一行 u 链长度3，全部等待 d 和 g，不等待 c；第三行长度3，全部等待 d 而不等待 c,g；第二行长度4，全部等待 c 和 h，不等待 d,g。真外词先整 u 链、再按任一真 B follower 次序。逐名度受约束：首/末名至多漏 a,g,c,d 与至多4枚 u；c 或 d 漏5或4 B 私名及相反 C-min 与其余 u，总不超过9；B followers 漏 a,c,d、至多4 u、至多2 同尾名，总不超过9。C、B 各宽≤2；a 可与 B 组同列反链但不与 C 同列，b 仅漏 a。
+
+这只反驳「在所有真实局部帽行上统一逐点非正的这七项裸线性票」这一过强策略。三行来自不同原偏序及真外词，所选 λ **不是某一真实原偏序的完整实际外部概率分布**。未增加对 followers 的列，故不宣称带其他固定比较的全部分数不可能；也不声称获得精确极小极大值。后续应联合恢复实际后继和 C' 或建立同一原外词的真假质量供体不等式。原 1280 账本仍13/315。
