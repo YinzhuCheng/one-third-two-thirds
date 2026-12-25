@@ -1667,3 +1667,49 @@ increasing M decreasing R, upper at M9/8,R7/10 is already −3/16 minus positive
 (1+e) S_-<−9+9e+6e²−6M(2+e)<−304350/1590480.
 Thus actual u,z balanced. No finite small-m scan. This completes the stated actual SINGLETON-C_w partial neutral fork geometry under Δ≤13, for every r/h. Still no assertion for non-singleton C_w or arbitrary non-module exterior, nor a full D13 conjecture proof.
 
+
+
+## XII. 1205hh — full aligned branch via fixed three-edge path and unweighted homogeneous payment (no donor orbit)
+Retain the actual VII guard. We now close the final aligned case in which original earlier pure-left root L1 omits l and later L2 supports l, with no condition on which maxima lie above l. Together with the already signed he/hf this closes all VII, i.e. genuinely mixed M0 blocks both true extreme layers, two true extrema each side, all-word no-center, 2+2+2 ordinal W6 D9. The new score uses three fixed original comparisons
+J=m(L1,L2)+m(L2,M1)+2m(M1,M0).
+Each original strong direction has skew>1/3 in hypothetical no balance, hence J>4/3. We prove J≤4/3 in every true exterior word using its full original volume weight, including simultaneous x=z=2. No upper or lower donor swap is needed.
+
+The geometry and true variables W,X,Y,a,b,A,C,B0,B,p,q are as VIII–XI with actual x,z≤2, ℓ∈{1,2}, y∈{0,1}, y+z∈{1,2}. For x>0, the true L1 window has length H=A+a+P since L1 omits E_L∪{l} and may have excess beyond that suffix. L2 supports l and stops at X, so its window length is A. The two mixed lengths are U=C+a and V=C+b. The original signed first pure skew is (a+P)/H. The actual L2 window is contained in M1, so their fixed signed skew is (Y−a)/U. This **negative a credit** is the essential new compensation. The fixed mixed signed skew is K/(UV), K=C(a+b)+ab, UV=C²+K. The remaining two pure-right length factors are B and B+Q, B=B0+b with B0=W+Y. The longer L1 excess P and longer pure-right excess Q lie in disjoint real gaps from all shared and exclusive tails; integrate the actual independent sums linearly as means p,q after each relevant denominator has canceled, preserving the original weighted sum. Put H=A+a+p in these integrated expressions. Note 0≤p≤4−ℓ−x by actual left length rank, so k=x+p≤4−ℓ≤3.
+
+For x=0, at least one of L1,L2 lengths equals A by their actual disjoint extra omissions, and the other is A+P, with p≤4−ℓ. If L1 is longer, the same above formulas apply with a=0. If L2 is longer, actual path sum for the first two fixed comparisons is
+−P/(A+P)+[A(P+Y)+PY]/[(A+P)(A+Y)] = AY/[(A+P)(A+Y)],
+which is at most P/(A+P)+Y/(A+Y), precisely the formula used if L1 were longer. Since their actual common volume product is A(A+P) regardless of orientation, this is a pointwise upper bound on the same fixed original signed path, not changing directions or claiming alternative actual comparisons. Thus one common raw upper formula works in all x=0 cases too, before true independent excess integration.
+
+The full raw weight is Z=E[A H B(B+q)UV]. The upper formula for 4Z−3NJ (NJ is unnormalized weighted skew of J) is a LOWER signed expression, namely
+E[A B(B+q){H(4C²−2K−3(Y−a)V)−3(a+p)UV}].
+To see equality in aligned x>0, start with 4Z−6Nmix−3Npure−3N21; Nmix uses K, Npure has factor (a+p)UV, and N21 has H(Y−a)V. Their common factor A B(B+q) is retained. For x0 L2-longer, true signed deficit is at least this expression by the preceding pointwise bound.
+
+Expand H=A+a+p and use UV=C²+K. The inner signed bracket is
+A[4C²+(a−2b−3Y)C+(a−3Y)b]+(a+p)[C²−(2a+5b+3Y)C−(2a+3Y)b].
+Since a is independent true Gamma(x), E a=x and E[a(a+p)]=x(k+1), including x=0 constant-zero convention. Integrating it gives, on expanding C=A+Y, exactly
+F0(A,b)+Y G0(A,b)+Y²(A−2k),
+F0(A,b)=4A³+(k+x−2b)A²+[b(x−5k)−2x(k+1)]A−2x(k+1)b,
+G0(A,b)=5A²+(x−k−5b)A−8kb−2x(k+1).
+Thus the common real signed lower expression after a and p integration is E[A (W+Y+b)(W+Y+b+q)(F0+YG0+Y²(A−2k))]. The dependence on A,W,Y,b is genuine; no normalized word probabilities were equated.
+
+Expand the one remaining product into (W+Y+b)²+q(W+Y+b), nonnegative monomials W^h Y^j b^f, h+j+f=2 for q-free terms and =1 for q terms. Under the initial A mark, then monomial marks, A is Gamma(n), Y is Gamma(m), b is Gamma(t) with independent shapes
+n=ℓ+2+h≥3, m=y+j, t=z+f.
+Indeed W is an angular part of A=W+X, independent of A's scale; a W^h mark changes that scale by h. Y,b are independent of A and each other. Zero shape with a positive exponent vanishes; shape0 itself is constant0. The signed bracket normalized by its actual positive mark moment is
+T(n,m,t)=F(n,t)+mG(n,t)+m(m+1)(n−2k),
+F(n,t)=4n(n+1)(n+2)+(k+x−2t)n(n+1)+[t(x−5k)−2x(k+1)]n−2x(k+1)t,
+G(n,t)=5n(n+1)+(x−k−5t)n−8kt−2x(k+1).
+Here 0≤x≤2,0≤k≤3, 0≤m≤3,0≤t≤4; the real degree relation h+j+f≤2 will force the sharper paired constraints below. No finite native profile sign table enters.
+
+For fixed actual m,t,k,x, increasing n by one increases F by at least
+12(n+1)(n+2)−16(n+1)−76≥100 (n≥3),
+and increases G by at least 10(n+1)−3−20≥17. These follow from t≤4,k≤3,x≤2 in the displayed polynomials. The remaining term m(m+1)(n−2k) is nondecreasing too. Thus T(n,m,t)≥T(3,m,t)+100(n−3).
+At t=0 use F(3,0)≥192, G(3,0)≥35, and 3−2k≥−3, giving strictly positive T since m≤3. At t≥1, T(3,m,t) decreases in k on [0,3]: F's derivative is 12−15t−2x(3+t)<0, G's derivative is −3−8t−2x<0, and the last term also decreases. Set k=3 as a conservative bound. Then T decreases in x on [0,2], because F derivative is −12−5t, G derivative −5, and last term independent. Set x=2. The resulting simple lower bound is
+T(3,m,t)≥252−79t+m(41−39t)−3m(m+1).
+All these bounds are pointwise numerical relaxation of the signed scalar, not altering any original weight.
+
+If y=0, only j=0 real marks survive and m=0. For t≤3 the bound is ≥15. The only potentially negative monomial is b² with z=2,f=2,t=4 and h=0, and its bracket≥−64. It has true weight E b²=6 relative to the initial A mark, so loss≤384. In the same q-free product, middle term 2Wb then has n≥4,t=3,m=0, bracket≥15+100=115, and actual weight 2 E_*W E b. Under the initial A mark E_*W=(ℓ+2)/(ℓ+1)≥4/3 (since ℓ≤2), and E b=2. Thus middle payment≥115·16/3>384. All other terms including q group nonnegative, strict in real fibers. No donor from a different word is used.
+
+If y=1, then z≤1. For t≥1 and f=0, t=1,m≤3, the lower bracket is 173+2m−3m(m+1)≥143. For f=1, t≤2,m≤2, the bound at t=2 is 94−37m−3m(m+1)≥2. For f=2, h=j=0 and m=1, the only possible negative case has z=1,t=3; bracket≥−67, actual b² weight2 gives loss≤134. Its same q-free product middle term 2Wb has n≥4,t=2,m=1, bracket≥(94−37−6)+100=151, and actual weight at least 2·4/3·1=8/3. This pays strictly. All q terms have f≤1, already positive. This covers all actual marks, with no reuse: there is only one potentially negative b² term in each of the disjoint y cases, paid against its own middle 2Wb.
+
+Hence every true exterior word has the common signed lower expression positive. Original unnormalized full product volume is positive; integrate/average recovering J≤4/3 for the SAME original named three comparisons. This contradicts hypothetical no balance. With he (l supported by both) and hf (l omitted by later L2), all legitimate placements of l in VII's genuine omission rows are exhausted, and duality handles other mixed root blocking the upper layer. Therefore the entire **both-blocked M0, exactly-two-extrema each side, all-word-no-center ordinal 2+2+2 W6 D9 guard** is closed. It does not cover the residual without a both-blocked mixed root, any words with centers, or variants with one actual extremum per side. No D9 count.
+
