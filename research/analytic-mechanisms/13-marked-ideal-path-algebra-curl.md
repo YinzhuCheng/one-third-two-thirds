@@ -5371,3 +5371,57 @@ L_B F_A−L_A F_B=3z/(1−z)^4 ≥0 coefficient-wise.
 The actual original weighted total conditional score for this retained word is always negative (base term already strict), no exception placement enumeration. All declared relations acyclic and restored labels pairwise incomparable; degree grows with k but family real for arbitrary k. This conditional example illustrates exact occupancy-overlap donor mechanism, not a proof across other legal retained exterior words of that poset or a new historical D9 count.
 
 One exceptional type shared support is essential for this univariate MLR proof. Multiple true support types can use1901 multivariate rational series but this coefficient dominance does not automatically factor. General width/incomparability independent within stated actual window/module guard.
+
+---
+
+### Simultaneous actual relative-support affine gain: arbitrary weighted comparisons, no closure guard
+
+Let B any fixed actual antichain in finite P. L=∪D_P(B) true ideal, K=∪U_P(B) true filter, disjoint; L*,K* partial supports after removing the common intersections D0,U0. All genuine outside coordinates retained. Conditional on outside order-polytope coordinates the actual B names independent uniform on their genuine windows [ℓ_x,t_x], w_x=t_x−ℓ_x; full outside density W(z)=Π_{x∈B}w_x. Empty support endpoints0/1 sentinels. Expectations below use this TRUE full outside density. Fix arbitrary nonnegative weights λ_xy on any set E of actual ordered distinct B pairs, independent of outside coordinates (no assumption on majority needed yet). Let t_y^in=Σ_x λ_xy. The labels and weights are fixed.
+
+#### 1. Simultaneous lower contraction with moving reference floors
+
+For an actual lower support label z (coordinate denoted z as well), and each actual B target y supported by z, define the old-coordinate function
+G_{y,z}(z) = Σ_{x:(x,y)∈E} λ_xy (z−ℓ_x)_+.
+Set g_z= max_{y:z∈D(y)} G_{y,z}, empty/zero max0. All ℓ_x are evaluated at the OLD outside coordinates; they may themselves change under the map. If z∈D(x) then z≤ℓ_x, so its term is identically0. Define graph coefficient
+c_z = max_{y:z∈D(y)} Σ_{x:z∈D(y)\D(x)} λ_xy.
+Thus g_z=0 when z∈D0, and c_z=0 for such z; no common core cost.
+
+For ε>0 sufficiently small (ε<1/[2T] where T=max_y t_y^in, nonzero; if T=0 trivial), transform all actual lower coordinates simultaneously
+z′=z−ε g_z,
+keep every other actual outside coordinate unchanged. This is a genuine injective piecewise-affine map of the legal outside domain into itself:
+
+* Actual true order edges: for actual lower p<z, choose a maximizing target y in g_z. Since z<y, p<y, so p is a true lower support in same target set and g_p≥Σ_x λ_xy(p−ℓ_x)_+. Define scalar f_y(u)=u−εΣ_xλ_xy(u−ℓ_x)_+ with OLD floors fixed. It is nondecreasing in u, since slope 1−ε·subset of t_y^in≥0. Thus p′≤f_y(p)≤f_y(z)=z′. This also covers p with g_p=0 or all-zero g_z. Any actual predecessor of a moved lower label belongs to L (true ideal), and moving a predecessor earlier cannot harm edge to an unchanged outside successor. Internal other edges unchanged. Coordinates remain in [0,1] because g_z≤T z (all ℓ_x≥0) and εT<1. No true edge lost.
+* Global injection: for fixed unchanged coordinates, each ℓ_x is 1-Lipschitz in vector of lower coordinates for sup norm (max actual support coordinates, or0). Thus each term (z−ℓ_x)_+ 2-Lipschitz; g_z, as max of weighted sums, Lipschitz ≤2T. If two lower vectors have same image, their distance ≤2εT times itself, hence equal. This does not require maintaining relative order between incomparable lower labels. All unchanged coordinates trivially same in any prospective inverse.
+* Actual Jacobian: piecewise affine finite operations of maxima and positive parts, hence differentiable away from null cell boundaries (ties on identical affine cells can choose a maximizing expression). Sort OLD distinct lower coordinates increasingly at such a point. For each z, choose the active max target y; every strictly active term z>ℓ_x has anchor an OLD coordinate strictly smaller than z (or sentinel0), so its derivative in lower-coordinate variables only involves z and earlier coordinates. All inactive terms derivative0; terms identically equality yield zero. If z is an actual predecessor of x its term is identically0 as noted. Thus the actual derivative lower-coordinate block is lower triangular in this local OLD order, with diagonal 1−ε Σ_active λ_xy≥1−ε c_z>0. All other outside coordinates unchanged, so full determinant ≥Π_{z∈L*}(1−ε c_z). This is valid even if a reference floor moves, because the derivative uses OLD inputs and injection proved globally. Piecewise-affine change of variables on injective legal image is legitimate. No reference-disjointness or closure of an exclusive set assumed.
+
+#### 2. Exact old-floor gain and true capacity limit
+
+For every target y and every actual z∈D(y), g_z≥Σ_x λ_xy(z−ℓ_x)_+, even if some terms zero. Therefore z′≤f_y(z)≤f_y(ℓ_y). Taking genuine maximum over z∈D(y) (or empty sentinel), its NEW floor obeys
+ℓ_y′≤ℓ_y−εΣ_{x:(x,y)}λ_xy(ℓ_y−ℓ_x)_+.
+This is stated relative to OLD ℓ_x, not to the new reference floors; their movement creates no loss. All original upper caps unchanged, so the true width gain is at least the indicated weighted sum. Every B window only expands (actual lower coordinates shrink).
+
+Let D_low=Σ_{(x,y)} λ_xy E_actual[(ℓ_y−ℓ_x)_+/w_y]. Using actual product density, nonnegative product expansion and legal image Jacobian bound:
+Z=∫legal W ≥ ∫ W(z′)|Jac| ≥ Π(1−ε c_z)· Z [1+ε D_low].
+Hence D_low≤[Π(1−ε c_z)^{−1}−1]/ε, finite for small ε. Let ε↓0 to obtain exact relative capacity
+Σ_{(x,y)} λ_xy E[(ℓ_y−ℓ_x)_+/w_y] ≤ Σ_{z∈L*} max_{y:z∈D(y)} Σ_{x:z∉D(x)} λ_xy.
+No derivative under an integral, and no repeated-target loss: the sum inside g_z was explicitly chosen per target and f_y monotone for its full incoming weight. All actual edges included and nonnegative weights arbitrary.
+
+Exact dual on actual upper filter K: reflect coordinate 1−z and reverse pair roles, keeping all other coordinates. The true width gain for source x is at least ε Σ_y λ_xy (t_y−t_x)_+ and graph coefficient
+d_z = max_{x:z∈U(x)} Σ_{y:z∉U(y)} λ_xy.
+Thus Σ λ_xy E[(t_y−t_x)_+/w_x]≤Σ_{z∈K*} d_z. No actual lower/upper closure expansion. For unweighted distinct-role paths this immediately gives |union actual exclusive labels| upper capacity (c,d≤1), fully removing1864 reference-disjoint guard and strengthening1866 closure cost. The previous guarded/closure theorems remain valid as special/alternative proofs.
+
+#### 3. Fixed majority comparison graph, quantitative probability lower bound
+For each actual edge x→y define d_xy=E[(ℓ_y−ℓ_x)_+/w_y+(t_y−t_x)_+/w_x]. The relative pair-envelope exact trimmed-uniform/Jensen argument1864 gives P(y<x)≥F(d_xy), F(s)=½(1−s/2)_+² convex decreasing. If every designated edge has true original forward probability≥1/2, and W0=Σλ>0, weighted Jensen gives some fixed actual edge with both directions ≥
+F(C_rel/W0), C_rel=Σ_{z∈L*}c_z+Σ_{z∈K*}d_z.
+The actual no-closure LP is now simply minimize C_rel for λ≥0,W0=1 by one variable per actual support label bounding every listed incoming/outgoing weighted incidence sum. All comparison directions fixed and genuine. Any analytic weight construction with cost≤τ=2(1−sqrt(2/3)) proves balance. It uses no cap charts or outside support-order matching. A finite support graph LP is an explicit mathematical criterion, not a sign-profile proof table; no claim every arbitrary graph passes.
+
+#### 4. Universal sharpest here actual omission incidence consequence
+
+Orient every pair of B as an actual original majority tournament (ties arbitrary) and choose λ=1 on every edge, W0=w(w−1)/2, w=|B|≥2. For each genuine partial support z, c_z or d_z≤m(z), its actual missing B count, since all relevant source/target names are distinct missing z. Thus C_rel≤E=Σ_{z∈L*∪K*} m(z), the actual total private support omission incidences (common/neutral not counted). Therefore in ANY finite P and any actual B antichain,
+δ(P) ≥ F(2E/[w(w−1)]) = ½(1−E/[w(w−1)])_+²,
+with an actual balanced-value pair in B. No closure-signature guard needed. Combining with common-core 1863, hybrid/light-heavy 1869, rank-gap and recursive bounds is allowed by taking larger applicable δ lower bounds.
+If actual private row slack≤r then E≤wr, giving
+δ(P)≥½(1−r/(w−1))_+².
+In particular w−1≥r/(1−sqrt(2/3))=(3+sqrt6)r suffices for a balanced pair within B, independent of all common/neutral labels. For bounded incomparability degree use r≤Δ−w+1. This is a stronger universal linear private-row-slack bound than the previous staircase 36r-scale; for small r the independently proved exact-base recurrence may still be sharper. Not claimed optimal or novel.
+
+For actual no-balanced original B, strong tournament total; choose any true early group X and late group Y, all edges X→Y, λ=1 on complete XY. Now costs exact sums over actual lower labels z supporting some Y of |M(z)∩X| plus actual upper labels z supporting some X of |M(z)∩Y| (no closure inflation). Thus necessary true cross incidence >τ|X||Y|. If each row has lower omissions≤r_L and upper≤r_U, cost/edges≤r_L/|Y|+r_U/|X|, giving asymmetric threshold from any positive integer split |X|+|Y|=w. In particular one side common allows single-source/single-target complementary choice, threshold w−1≥r/τ=(3+sqrt6)r/2 for that side's row slack. These are purely actual incidence criteria. No proof of arbitrary remaining D9 width/grade.
