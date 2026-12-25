@@ -3484,3 +3484,247 @@ Each positivity identity includes its endpoints by continuity and strictly posit
 
 
 Exact original source join: part1 indices18,19 and part2 indices0,1,2 contain exactly the 11 listed distinct real charts. These five groups are disjoint from the 35 earlier x/y-first case2_5 controls and from 86 earlier case2_1/2_2 controls. Original source1252 now strict126/274 (45.99%); case2_5 has 40/43 strict. The other seven c-first charts (part1 indices15–17) have not yet qualified as strict in this join. Their finite backup is not counted as strict. No mother-family count changes.
+
+
+### 1252 case2_5: final seven c-earliest physical charts and three original whole-group controls
+
+The two following sectors, each with the same named score J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d), finish the real case2_5. The original actual N graph, c sole zero, d above y alone and c-first coordinate guard remain unchanged. The second sector closes charts 401235,401253,401325; the final sector closes 410235,410253,410325,413025. The independent short proofs replace the earlier bivariate and three-variable coefficient positivity schemes entirely; no finite sign replay is bearing.
+
+#### Second c-earliest sector: x cutoff≤y, d cutoff≥z
+Same original fixed J, c actual first cutoff, x≤y cutoff, d≥z cutoff. D9 raw late shapes x,w≤4,d,z≤5. This covers true charts 401235,401253,401325. The short continuous proof below replaces all earlier coefficient expansions.
+
+##### Real y-late excess d tail
+The prior c-first x≤y,d≤z proof gave the exact y-late volume formula. Split actual d-late window into common z prefix and exclusive d tail. In common prefix, set D=Z in prior y-late upper. In exclusive d tail, z<d always. For x initial price per literal initial restore sum is −6. For x,y late price is 2[12I(y<x)−3] by original c first. Thus the exclusive price is Q[-6 T02+6(4N2−T2)], where Q=D−Z and T02=∫_0^Y(W−y)(Z−y)dy, and T2,N2 are x,y,z,w volumes and y<x subvolume with no d factor. In y>X the latter score is nonpositive; retain y≤X. For y≤X, 4N2−T2 has inner bracket (W−y)[3XZ−(3/2)X²−4Zy+(5/2)y²]. As in prior proof X≤Y≤W,Z, put W=X+a,Z=X+ζ and y=Xu. Integrals against 1 and 1−u give respectively 1,−2/3 and5/6,−13/24 for coefficients of XZ,X². Thus extra x,y late term ≤Q[a(2X³+6X²ζ)+(7/4)X⁴+5X³ζ]. Meanwhile T02≥Xaζ+X²(a+ζ)/2+X³/3. Combine to bound exclusive y-late contribution by
+Q[a(2X³−3X²)+aζ(6X²−6X)+(7/4)X⁴−2X³+(5X³−3X²)ζ].
+All actual gap integrals use original common external weight.
+
+Let h be shape of X, b shape of ζ, s=h+b z late cutoff. q shape of Q≤5−s. X independent of all suffix increments. Q and ζ disjoint true intervals; a may overlap either. Thus E[Qa]≤q(A+1), E[Qζ]=qb, E[Qaζ]≤qb(A+2), where A=shape a≤4−h. The last follows by actual gamma moment tilt of Q then ζ, or exact common prefix covariance: E[Qaζ]=q(A b+min(A,b))+b overlap(a,Q)≤qb(A+2). Consequently exclusive upper ≤q{(h)_2(2h+1)(5−h)+6h² b(6−h)+(h)_3(7h+13)/4+(h)_2(5h+7)b}. Common part earlier y-late proof with D=Z gives ≤(2h−1)_+(h)_3 b+(2h−13/2)_+(h)_2(4−h+b)(b+1)−(57/20−3h/5)(h)_4. Replace first positive-part by 2h, and q by upper 5−s since exclusive upper nonnegative.
+
+Define F(h,s) on 0≤h≤min(4,s), s≤5, b=s−h:
+[
+F=2h(h)_3 b-(57/20-3h/5)(h)_4
++(5-s)[(h)_2(2h+1)(5-h)+6h² b(6-h)+(h)_3(7h+13)/4+(h)_2(5h+7)b]
++(2h-13/2)_+(h)_2(4-h+b)(b+1).
+]
+This one common continuous polynomial (last real positive-part break at 13/4) bounds the entire original y-late score.
+
+##### y-initial reserve
+c initial fixed. The earlier y-first later-d common-c w shift theorem applies to the actual y-initial part, with c always initial (so only the first bracket). With raw z shape s, d-exclusive q≤5−s, it gives negative reserve 
+R(s)=−U11(s,5−s)−4a(s),
+U11(s,5−s)=9s³−99s²−231s−795+(48−27s)_+ s(s+1).
+a(s)≤f10(s+1) for s≤9/4 (f10(t)=−10t³+33t²+103t−102 increasing up to13/4 and positive for t≥1), and a(s)≤239 else, by the previous true shift proof. Thus use a(s)=f10(s+1) on s≤9/4 and 239 otherwise. No chart-specific estimate.
+
+
+
+#### I. Original graph, common score and head weights (audit PASS)
+
+Source 1252 has actual mask2: x,y<z, y<w,d, A<c,d in the positive-A branch, d incomparable x,w,z,c, c true zero, and both c,d above actual opposite roots. Its original strong orientation includes A→y→x→c→w→z→d. The fixed shorter score used throughout these new proofs, J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d), uses only original named strong comparisons with fixed positive weights, with S=3N−2Z. This replaces the earlier longer score as an entire original strong-order contradiction, not as a chart-selected comparison. No sign direction changes with any actual restoration. Original 1252/1234 initial factor cancellation and late Gamma factorial normalization preserved.
+
+For c-first, c always initial. In the y-late part all y,z,w,d are late by actual support. If x initial, x,c are initial with 2 neg-A and 3 pos-A literal orders (pos A<c), so S(A,y)=5, S(y,x)=−10, S(x,c)=−1; base price 25−40−1=−16. If x late too, c is the sole initial tracked name: one neg-A and one pos-A literal word (A<c); each literal late order has price 12 I(y<x)+6 I(z<d)−9, giving actual combined factor 2. If d cutoff≤z, true z interval lower bound max(x,y) and upper Z at least D dominate actual d interval [y,D], so Pr(z<d)≤1/2 within their same independent conditional intervals. This gives x-initial price ≤−21 T0, x-late ≤12L, with the exact T0,L integrals in 1755. If d cutoff≥z, split d common [y,Z] and exclusive (Z,D]; for exclusive d, z<d is forced, and the actual prices become −6 T02 and 6(4N2−T2) before multiplying actual exclusive tail Q. No change in common original restore law.
+
+Independent literal-order reconstruction verifies all four initial beta block identities in earlier 1755 y-first proof (the C,W Boolean coefficients, not values) by the same literal counts and integral ordering. The y-initial sector is exactly that prior proof at C=1 (not requiring actual y cutoff first, only actual y slot initial), hence W=1 raw bound U11(p)=9p³−36p²−525p−900 and W=0 bound U10(p)=5p³−12p²−134p−174 when d≤z. The late w sector has true insertion mass equal to its raw cutoff shape, and p shift by at most 1, preserving overlap. If d≥z, its true y-initial reserve is −U11(s,5−s)−4a(s) of later-d first bracket, because c initial and w-late shifts z/exclusive at most 1. All y-initial reserve disjoint from y-late contributions.
+
+For first proof: exact common integration with x late ≤y cutoff gives 12L≤(a+b)(X⁴/2+2X³ζ)+(3/5)X⁵+2X⁴ζ; T0≥ Xabζ+ X²[ab+(a+b)ζ]/2+X³(a+b+ζ)/3+X⁴/4. Multiplying by original Γ moments with X independent of its later suffixes, but retaining genuine overlap between suffixes, gives the displayed expectation bound. Main positive ≤846 (h≤3 elementary product; h≥3 expanded in t=4−h, then ≤840+82t−287t²), cross positive≤206.25 at h≥13/4; simultaneous negative magnitude≥(9/20)(13/4)_4>203. Thus y-late<850, y-initial reserve ≥900. Mathematical analytic PASS with no finite sign table.
+
+For second proof: I independently checked exclusive integral (Q times price −6T02+6(4N2−T2)); expansion against (1−u)^0,(1−u)^1 yields precisely the stated polynomial. Actual prefix suffix shapes A≤4−h, b=s−h, q≤5−s: Q,ζ disjoint, common A overlaps either; E[Qaζ]≤qb(A+2), E[Qa]≤q(A+1), E[Qζ]=qb, via actual gamma covariance. Thus displayed F(h,s) upper and R(s) genuine reserve valid. Independently generated all seven common continuous coefficient identities using exact integer polynomial multiplication, matching author coefficients/positive minima, but the following shorter proof removes those arrays entirely.
+
+#### II. Short continuous proof for second sector, x cutoff≤y and d cutoff≥z
+
+Use exactly author's F(h,s) and R(s), with 0≤h≤min(4,s), 0≤s≤5, b=s−h. Write X=(2h−13/2)_+ h(h+1). Expanding only the three b coefficients gives
+  20 F = B0(h)+B1(h)b−20B(h)b² +20X(4−h+b)(1+b),
+where
+  B0=808h+1940h²+795h³−320h⁴+17h⁵,
+  B1=470h+4195h²−1250h³+65h⁴,
+  B=7h+48h²−h³.
+The exact reserve (using author's same nonnegative envelope a(s)) is
+ R(s)=58s³+66s²−373s+699, for 0≤s≤16/9;
+ R(s)=31s³+87s²−325s+699, for 16/9≤s≤9/4;
+ R(s)=−9s³+99s²+231s−161, for 9/4≤s≤5 (the latter may give the slightly smaller bound at the shared endpoint, and suffices there).
+
+##### s≤3/2
+Here X=0. At fixed s, the derivative of 20F in h, with b=s−h, is
+  [808+3410h−1810h²−30h³+20h⁴]
+ +b[470+8670h−1830h²+220h³]
+ +b²[−140−1920h+60h²].
+Since h,b≤3/2, the first bracket ≥808+(1255/2)h; the latter two together ≥b[260+3045h], by bounding b²≤(3/2)b in the negative part. Thus F increases h and F(h,s)≤B0(s)/20. The difference 20R(s)−B0(s)=13980−8268s−620s²+365s³+320s⁴−17s⁵ is positive, since even dropping positive cubic and quartic it is at least 13980−8268·(3/2)−620·(3/2)²−17·(3/2)^5>53.
+
+##### s≥3/2: one affine majorant F<480s−350
+For h≤3/2, X=0 and ∂F/∂s≤B1(h)/20<480 (B1 increases here since B1'=470+8390h−3750h²+260h³>0, and B1(3/2)/20<313). Then F(h,s)≤F(h,3/2)+480(s−3/2)≤B0(3/2)/20+480(s−3/2)<480s−350, since B0(3/2)/20<339<370.
+
+For 3/2≤h≤4 write
+  F−480s+350 = C(h)+L(h)b−Q(h)b²,
+  C=B0/20−480h+350+X(4−h),
+  L=B1/20−480+X(5−h),
+  Q=B−X.
+We claim C≤−30, L≤100, Q≥115. First B strictly increases on this interval (B'=7+96h−3h²>0), B(3/2)=921/8>115. For h≤13/4, X=0. For h≥13/4, B≥495 and X≤30, hence Q≥465. Thus Q≥115 throughout.
+
+For C examine the derivative of its non-cross portion, times20, writing u=h−2:
+  −372+780u−3255u²−600u³+85u⁴.
+On −1/2≤u≤5/4 this is ≤−372+780u−2822u²<0 (if u<0, −600u³≤300u², and 85u⁴≤(2125/16)u²; if u≥0 drop the negative cubic). On 5/4≤u≤2 it is ≤−372+1560−3255·(5/4)²+85·16<−2500. The derivative of the added cross portion times20 is bounded above by 20[2h(h+1)+(2h−13/2)(2h+1)](4−h)≤20(40+27/2)(3/4)=1605/2<803 (drop the extra negative derivative −20X). Hence C decreases throughout, and C(3/2)=−4037/128<−30.
+
+For L, B1''=8390−7500h+780h² is strictly negative on [3/2,4], because it decreases and its left value is −1105. Concavity gives a tangent upper at h=11/4: B1/20≤B1(11/4)/20+(4−11/4)B1'(11/4)/20<574 (the two exact values are 536.9267578125 and 29.515625). Thus L<94 in non-cross range. In the cross range, B1'(13/4)<0 by substitution and concavity, so B1/20≤B1(13/4)/20<509, and X(5−h)≤30·(7/4)=105/2. Hence L<82 there. In particular L≤100. Combining the three bounds,
+ F−480s+350 ≤−30+100b−115b² ≤−30+10000/460<0.
+No bivariate coefficient certificate.
+
+##### R(s)>480s−350 for s≥3/2
+For the middle piece let H=R−480s+350=31s³+87s²−805s+1049. H(2)=35, H'(2)=−85, H''=186s+174≥504 on [16/9,9/4]. Taylor lower by integration (both sides of 2) gives H≥35−85(s−2)+252(s−2)²≥35−7225/1008>27. For the first piece on [3/2,16/9], H'=174s²+132s−853<0, and H continuous at 16/9, so H>27 there too. For the last piece H=−9s³+99s²−249s+189, H' is a concave quadratic, positive at both endpoints 9/4 and5, hence positive throughout. H(9/4)=1755/64>27. Therefore R>480s−350>F on all s≥3/2, completing the genuine original score contradiction without any bivariate sign arrays. All boundaries included, no per-cap checks.
+
+#### III. Third sector, y cutoff≤x and d cutoff≤z: exact Gamma overlap and shorter scalar sign
+
+Author's actual overlap Kρ=ρζ−ρ²/2≥0 with true ρ≤ζ comes from exact y-late bracket difference when replacing X=Y by Y+ρ. Its expectation Kρ mean t(2s−t+1)/2≤(4−r)(7−r)/2, and the base coefficient (a+b)(r/2−11/2)R3 is EXACT: (R4/2−7R3) with R4=(r+3)R3. E[ABζ]≥abs and E[AB]≥ab by positive true shared-unit gamma moments, and E[(A+B)ζ]=(a+b)s+overlap(A,ζ)+overlap(B,ζ)≤(a+b)(s+1); handle coefficient negative using lower product, positive overlap by chord (2r−13/2)_+≤3r/8. Kρ is sum of nonnegative degree-two true gamma monomials, so tilt increases each actual A,B shape by ≤2, covariance ≤a+2; therefore E[Kρ AB]≤K(a+2)(b+3), E[Kρ(A+B)]≤K(a+b+4). No independent suffix approximation. The actual y-initial reserve U11+(r+a)max U10 is disjoint and exact source as §I; author's quadratic envelope follows from concave F(P)=134+12P−5P² at endpoints of [p,p+1], with F(p)≥134−13p and F(p+1)≥141−23p≥134−(108/5)p, p≤5.
+
+Hence actual common upper B(r,a,b,s) in the third note valid, including harmless +4b². Verified affine in a,s; convex in b after choosing their endpoints, using the author's explicit quadratic coefficient and centered u=r−2 lower 2/5−u/2+(49/2)u²>0. Thus author six continuous endpoint polynomials P=−40B are correct (independent exact reconstruction). Their sign requires no Möbius coefficient arrays: a direct quadratic/discriminant argument proves all six.
+
+For a=0 the three polynomials P in original note simplify to the following lower quadratics for 0≤r≤4:
+- b=s=0: P≥36000−29596r+8830r², because 3156r³+130r⁴−104r⁵≥(3156−1664)r³≥0.
+- b=0,s=5−r: P≥36000−29196r+8550r², because 2196r³−70r⁴−24r⁵≥(2196−280−384)r³≥0.
+- b=s=5−r: P≥128000−118696r+30395r², from −655r⁴≥−10480r² and remaining positive fifth term.
+In each upward quadratic the constant times four times leading coefficient exceeds the linear coefficient squared: exact margins respectively 395596784, 378793584, 1473499584. Thus each is positive for all real r.
+
+For a=4−r use on [0,3/2] the three lower quadratics:
+- b=s=0: 63840−107436r+46660r², from −1055r⁴≥−(9495/4)r² and drop positive cubic/fifth.
+- b=0,s=5−r: 63840−101836r+43387r², from −3885r³−355r⁴≥−(26505/4)r² and drop positive fifth.
+- b=s=5−r: 176640−259976r+103231r², from −33825r³−144r⁵≥−(102447/2)r² and drop positive quartic.
+Their positive discriminant margins (four constant times leading minus linear squared) are respectively 372603504, 708733424, 5351374784. Thus positivity holds on [0,3/2]. For r∈[3/2,4], in all three cases P'>0 because P' is concave and its two endpoint values positive. In order, P''' is
+  210−25320r+2160r²,
+  −23310−8520r+2160r²,
+  −202950+82560r−8640r².
+The first ≤210−(3/2)(25320−8640)<0; second ≤−23310+4·120<0; third increases up to r=4 on the interval and there equals −10950<0. The endpoint derivative pairs at r=3/2,4 are (26571,62516), (18101,66996), (71461/4,48384), all strictly positive. Thus P increasing there and its prior left-end positivity suffices. This is six ordinary scalar endpoint inequalities arising from actual affine/convex reduction, each closed by one quadratic argument, without any finite sign certificate or chart tests.
+
+
+
+#### Final c-earliest sector: y cutoff≤x, d cutoff≥z
+
+##### 1. One original-weight aggregate upper
+Keep previous true y-late integral decomposition. Let r,t,s,a,q be raw gamma shapes of actual Y, X−Y, Z−Y, W−Y, D−Z. Then t≤s, r+t≤4, r+a≤4, r+s+q≤5. Write real gamma lengths R,ρ,ζ,A,Q for those prefixes/suffixes. R independent of later gap increments; ρ is prefix of ζ, Q disjoint ζ, A may have true overlap with all three. Let R_j=(r)_j, K=t(2s−t+1)/2=E[ρζ−ρ²/2].
+In the d-common prefix set D=Z; earlier true y-late root integral gives upper sum of:
+base = −21r E[Aζ²]−(21/2)R2 E[Aζ]+(2R3−(21/2)R2) E[(A+ζ)ζ]+(R4/2−7R3)(a+s)+(2R4−7R3)s+(3/5)R5−(21/4)R4,
+extra = 12r K(a+2)(s+3)+6R2 K(a+s+4)+4R3 K.
+This is exactly the y≤x earlier-d formula with b=s. The extra bound is the same true degree-two Gamma tilt: E[Kρ Aζ]≤K(a+2)(s+3), E[Kρ(A+ζ)]≤K(a+s+4). Actual overlap m=min(a,s) gives E[Aζ]=as+m, E[Aζ²]=a(s)_2+2m(s+1), E[(A+ζ)ζ]=as+m+(s)_2. These follow by splitting independent actual common prefix and suffix, not by assuming independent windows.
+
+In d's actual exclusive tail Q, z<d always. The previously derived real y-late extra price with y≤x equals the y=x-window expression plus 18Q(ρζ−ρ²/2)[RA+R²/2] because the x-late integration bracket changes by 3(ρζ−ρ²/2) when replacing X=R by X=R+ρ. The former y=x-window expression is
+Q[(2R³−3R²)A+(6R²−6R)Aζ+(7/4)R⁴−2R³+(5R³−3R²)ζ].
+Let ω=min(q,(a−s)_+) be actual overlap of A and Q. Then E[QA]=qa+ω, E[QAζ]=q(as+m)+ωs, E[Q(ρζ−ρ²/2)A]≤q K(a+2)+ωK, and E[Q(ρζ−ρ²/2)]=qK, by true suffix overlap and degree-two Gamma tilt. Thus tail upper exactly
+R2(2r+1)(qa+ω)+6r²[q(as+m)+ωs]+R3(7r+13)q/4+R2(5r+7)qs
++18{r[qK(a+2)+ωK]+R2 qK/2}.
+No independent equalization of A, ζ, Q.
+
+The y-initial part retains the full earlier beta price, not just a global negative reserve. Put p=r+s,h=r+t. Define price U(C,W;p,q,h) with initial flags C,W (here C=1 always):
+B=−57−117C−189W−537CW, M=−57−60C−132W−231CW, L=−21−6C−24W−12CW,
+P1=−15+27C−39W+48CW, P0=3+24C−3W+39CW,
+V=3+2C+W+3CW, G0=3−3C−9W−9CW, G1=3−9C−6W−36CW (coefficients in Boolean variables).
+τ=h(2p−h+1)/2. Then exact
+U=B+Mp+L(p)_2+V[(p)_3−(p−h)_3]+q(P1+P0p+6Vτ)+(G1+(p+q+2)G0)τ.
+It follows directly from the prior true first-y Beta and x,z chain moment, since d late cap contains x,z: E[D T]=(p+q+2)τ exact, and event x<z<d=[(p)_3−(p−h)_3]/6+qτ. c always initial and hence Sxc exact negative for x late, no late c upper.
+
+For w initial use U(1,1;p,q,h). For w late the actual gamma posterior shift due to w mark is one unit in x/z/common/d-exclusive/none according to where w is restored. Its raw late shape is r+a, split into four masses
+g0=r+min(a,t),
+g1=min(a,s)−min(a,t),
+g2=ω,
+g3=(a−s−q)_+.
+Hence exact y-initial price
+YI=U(1,1;p,q,h)+g0 U(1,0;p+1,q,h+1)+g1 U(1,0;p+1,q,h)+g2 U(1,0;p,q+1,h)+g3 U(1,0;p,q,h).
+Full true J upper is base+extra+tail+YI. This is one common formula, valid for every actual ordering of caps; no raw gap chart enumerated.
+
+##### 2. Analytic two-boundary reduction in w and d
+For fixed r,t,s,q, the upper is continuous piecewise affine in a∈[0,4−r], with breakpoints t,s,s+q. Thus retain a=0,t,s,s+q,4−r when within range. For fixed a independent of q, it is continuous piecewise affine in q∈[0,5−r−s] with possible breakpoint a−s: tail ω is piecewise linear; YI uses g2=ω and g3=(a−s−q)_+, and U10(p,q+1,h)−U10(p,q,h) is a constant in q, making products linear on both pieces. For a=s+q, q variable, the upper is convex quadratic: base/extra affine in a; tail q a, q E[Aζ], q K(a+2) have nonnegative quadratic coefficients; YI's g2=q multiplying U10(p,q+1,h) gives positive quadratic coefficient 12+27p+30τ>0 (G0=0 for C=1,W=0), other masses constant. Thus maximize at that line's actual endpoints too.
+Endpoint q=0 already covered by the earlier-d c-first theorem (or its own common bound); if considering positivity of this **upper** instead of actual price, its endpoint q=0 is directly the earlier-d common bound with exact y-initial score, which is no larger than the relaxed y-before-x/d-before-z bound. Thus only these six endpoint families remain:
+1. a=0,d raw cap5: q=5−p,m=ω=0, masses (r,0,0,0).
+2. a=t,d5: m=t,ω=0, masses (h,0,0,0).
+3. a=s,d5: p≤4, m=s,ω=0, masses (h,s−t,0,0).
+4. a=4−r,d5 when p≥4: m=a,ω=0, masses (h,4−h,0,0).
+5. a=4−r,d5 when p≤4: m=s,ω=4−p, masses (h,s−t,4−p,0).
+6. a=4−r,d4: p≤4,q=4−p,m=s,ω=4−p, masses (h,s−t,4−p,0).
+These are endpoints of one continuous upper bound, not six arbitrary physical chart certificates. In all cases 0≤r≤h≤p≤5 and h≤4.
+
+
+
+##### Continuous and intrinsic integer raw-shape inequalities for all six endpoints
+Keep the same actual fixed J and exact original-weight common upper of the final four manuscript. Let P=−40 times that upper, r=raw y, h=raw x, p=raw z; all three actual raw shapes are nonnegative integers, 0≤r≤h≤p≤5, h≤4. We only need the physical integer domain. This removes the three-variable positivity replay for as d5, a4 s≥a d5, a4 s≤a d5, a4 d4. The remaining a0 d5 and at d5 forms are closed in the continuation below.
+
+For each low endpoint p≤4, write D=−∂P/∂h=A+B h+C h². The actual prior common formula yields
+as d5: B=−21120−8160p+r(−13160−4680p+240p²)+r²(3240+120p)−160r³, C=2880+600p.
+a4 d5: B=−53760+r(−37160+2280p)+r²(4200−120p)−160r³, C=5280.
+a4 d4: B=−45120+r(−32480+2280p)+r²(3840−120p)−160r³, C=5280.
+Using r≤4 and h≤p, B+2Ch≤−11520,−11520,−2880 respectively. For instance in as case the r coefficient after r²≤4r is −200−4200p+240p²≤0; constant part is −21120−2400p+1200p²≤−11520.
+At h=p the three D values are respectively
+9600+1000p−600p²+r(6580+2340p−120p²)+r²(−1620−60p)+80r³,
+25120−5280p+r(18580−1140p)+r²(−2100+60p)+80r³,
+20800−5280p+r(16240−1140p)+r²(−1920+60p)+80r³.
+The first is positive using r²≤pr, since r coefficient ≥6580+720p−180p²>0; second positive by r≤p≤4; third ≥−320 by same bound. Therefore P≥P(h=p) for first two and ≥P(h=p)−1280 for third. High a4 d5 endpoint p≥4 has p=4 or5 because actual gamma shapes integers. p=4 is low endpoint and p=5 gives q=0 already proved. No separate sign computation.
+
+At h=p put s=p−r; r,s nonnegative integers, r+s≤4. The first low endpoint P equals
+f(s)+r L(s)+r² B(s)+r³(−150+1440s+460s²)+r⁴(360+230s)+46r⁵,
+f=31800+6360s−2440s²+600s³+400s⁴≥31800 by positive quadratic 6360−2440s+600s².
+L=5744−9220s−3340s²+220s³+120s⁴,
+B=−3720−290s+2400s²+540s³.
+s=0: negative r²,r³ paid by r⁴ and 31800 (r≤2: loss≤16080; r≥2: 360r⁴−150r³≥1140r², remaining loss≤41280 but including 46r⁵≥368r² and 5744r makes total positive: r≥2 then −2212r²+5744r≥−12416).
+s=1: discard high positive terms, loss≤6476·3+1070·9=29058<31800.
+s≥2 with r>0 implies s≤3; L≥−16480s by s³≥2s²,s⁴≥4s² and s≤3. B≥2405s² using s≥2. Remaining terms nonnegative. Completing square gives loss at most 16480²/(4·2405)<28233<31800. r=0 trivial.
+
+For low a4 d5, P equals
+f(s)+rL(s)+r²B(s)+r³(2030+1480s−260s²)+r⁴(400−70s)−14r⁵,
+f=48120−14200s−3600s²+3520s³,
+L=−14016−17500s−1300s²+1140s³,
+B=−5320+8050s+4440s²−60s³.
+High terms nonnegative on r+s≤4: cubic coefficient positive; quartic minus fifth≥400−70s−14r≥120. s=0: for r≤2, r²(5320−2030r)≤6000 (derivative maximum 2·5320/(3·2030)), hence P≥48120−28032−6000>0. For r≥3, r²(2030r−5320)≥770r²≥2310r, hence P≥48120−11706r≥1296. Integer r exhausts. s=1: f=33840,L=−31676,B=7110, cubic 3250. r≤1 bound 33840−31676>0; r≥1 combine cubic with B obtaining 10360r², square loss 31676²/(4·10360)<24213. s≥2 and r>0 gives s≤3: f≥33480 (increasing from s=2), L≥−57700 from s³≥2s² and monotone −17500s+980s², B≥26920 by s∈[2,3]; square loss 57700²/(4·26920)<30920<33480. r=0 trivial for integer s=0,1,≥2.
+
+For a4 d4 the low boundary is
+f(s)+rL(s)+r²B(s)+r³(2570+1440s−260s²)+r⁴(390−70s)−14r⁵,
+f=50880−1960s+720s²+3520s³,
+L=−1356−6240s+1040s²+1140s³,
+B=−30+9550s+4260s²−60s³.
+Cubic and quartic/fifth positive, B≥−30, f≥43040. As r≤4 and rs≤4, loss≤1356·4+6240·4+30·16=30864. Thus P(h=p)≥12176, comfortably pays 1280.
+
+These are direct common scalar/quadratic inequalities; no per-cap or multivariate coefficient sign replay is bearing for these four endpoint branches. All formula identities follow by elementary expansion of the previously frozen same-law U and true Gamma upper, with no change in comparison direction or physical source scope. The a0/at endpoints are handled next.
+
+##### Remaining two endpoints a0 d5 and at d5 (complete)
+For these two use p-monotonicity, complementary to the h-monotonicity above. P is quadratic in p, with p² coefficient respectively
+5040+1080h+3300r+1200rh+60r²+120r²h,
+5040+3840h+600h²+540r+1440rh+240rh²−780r²−120r²h.
+Both positive: in second, r²≤rh and r≤4 leave ≥180rh from the three signed terms. Thus derivative in p increases. At p=h write s=h−r. Direct expansion of the same common formula gives ∂p P at p=h:
+a0: 9960+5160s+2160s² +2520r+490r²+900r³+170r⁴ −8300rs+2340r²s+2100rs²+440r³s+180r²s².
+at: 9960+2880s+1320s²+1200s³ +2520r+490r²+900r³+170r⁴ −5900rs+3300r²s+1020rs²+680r³s+1140r²s²+360rs³.
+Only one monomial is negative in each expression. Set u=√(rs). By AM-GM, combined mixed cubic terms ≥4200u³ and ≥3600u³ respectively. For any A,B>0, max_{u≥0}(A u²−B u³)=4A³/(27B²). At A=8300,B=4200 and A=5900,B=3600 these losses are <4803 and <2349, each less than constant 9960. Hence both ∂p P>0 over entire real domain. It suffices to use p=h.
+
+The at d5 boundary p=h is *identical* to earlier as d5 boundary h=p, as required physically since a=t=s. Thus prior scalar proof applies with s=h−r.
+
+The a0 boundary p=h is
+f(s)+rL(s)+r²B(s)+r³(−150+1000s+220s²)+r⁴(360+170s)+46r⁵,
+f=31800+7320s+3120s²+720s³,
+L=5744−6260s−3700s²+700s³,
+B=−3720+370s+1200s²+60s³.
+Again actual r,s integers, r+s≤4. For s=0 this is identical to as boundary at s=0. For s=1, L=−3516,B=−2090,r≤3; discard positive remaining terms and lose at most 10548+18810<31800. For s≥2,r>0 implies s≤3: L≥−13160s using s³≥2s² and s≤3, B≥390s² using s²≥4. Since rs≤4, price loss <52641 while f(s)≥64680. r=0 trivial. Thus both endpoints proved by common inequalities, not coefficient replay.
+
+**Completion:** all six endpoints of one actual fixed-price upper now analytic; q=0 uses prior whole d≤z theorem as before. Physical integer r,h,p is intrinsic raw gamma shape (number of actual outside gaps), not a discretization or per-chart sign list. Uniform scalar s=0,1,≥2 branches are shared actual support amount regimes; no finite arbitrary sign-table remains. The old common BigInt replay can be retained only as independent diagnostic. Original final four chart source scope unchanged; the exact whole-group join is stated below.
+
+
+##### Independent verification: 1. Actual fixed score and Gamma windows
+
+Original 1252 true graph and named strong directions as in the preceding short-sector proof: retain throughout J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d), including true positive/negative A restores. Here c first cutoff, Y≤X≤Z≤D, W≥Y actual pointwise windows. Set raw prefix shapes r,t,s,a,q of Y, X−Y, Z−Y, W−Y, D−Z, actual nonnegative integers, with t≤s, r+t≤4, r+a≤4, r+s+q≤5. Real lengths R,ρ,ζ,A,Q use original common independent unit gap coordinates; actual ρ prefix ζ, Q disjoint ζ, A may overlap both. The original initial factorial identity is unchanged; no post-word selection.
+
+For y late, split d common D=Z plus exclusive Q. In the former the true expression is exactly the the preceding short-sector proof third guard with b=s. The base identity after integration is as manuscript; specifically E[Aζ]=as+m, E[Aζ²]=a(s)_2+2m(s+1), E[(A+ζ)ζ]=as+m+(s)_2, m=min(a,s). These identities follow directly by positive gamma tilt of the actual common prefix, and do not require A independent of ζ. The extra correction is Kρ=ρζ−ρ²/2≥0 with mean K=t(2s−t+1)/2. Degree-two nonnegative expansion in actual suffix gap coordinates yields E[Kρ Aζ]≤K(a+2)(s+3), E[Kρ(A+ζ)]≤K(a+s+4), by tilt adding at most two actual marks and retaining overlap covariance (≤a+2).
+
+For d-exclusive Q the true z<d direction is forced. With y fixed, 4N2−T2 has x,z bracket (3X−4y)(Z−y)−3(X−y)^2/2. Replacing X=R by R+ρ changes this exactly by 3ρ(Z−R)−3ρ²/2=3Kρ. The fixed factor 6 from the original price gives the manuscript's 18Q Kρ(R A+R²/2). Actual overlap ω=min(q,(a−s)_+) follows from contiguous prefix lengths, so E[QA]=qa+ω, E[QAζ]=q(as+m)+ωs. Q independent of the earlier ρ,ζ therefore E[QKρ]=qK and E[Q Kρ A]≤qK(a+2)+ωK (split actual A component overlapping Q, then true degree-two tilt on the remaining A, or direct moment covariance). This independently reproduces the entire common and exclusive upper exactly.
+
+For y initial use true fixed head counts from the preceding short-sector proof and earlier the preceding actual head restoration proof, C=1. For w initial (C,W)=(1,1), initial price coefficients (B,M,L,P1,P0,V,G0,G1)=(-900,-480,-63,21,63,9,-18,-48); for w late (1,0) they are (-174,-117,-27,12,27,5,0,-6). These are the same actual Boolean-head values already independently checked by literal rank reconstruction, not equalized slots. Define p=r+s,h=r+t, τ=h(2p−h+1)/2. The x,z true chain moment τ and exact d-late product E[D·T]=(p+q+2)τ (both chain factors supported inside d), and event x<z<d volume [(p)_3−(p−h)_3]/6+qτ derive the manuscript U with no dropped term. The c first cutoff means c always initial, so Sxc for x late is exactly negative. w late posterior weighting partitions the actual W prefix into the four intervals up to X, X to Z, Z to D, after D; masses (r+min(a,t),min(a,s)−min(a,t),ω,(a−s−q)_+) sum r+a. Each actual insertion raises by one exactly those x,z,d-exclusive raw shapes whose real windows contain that gap, giving the manuscript's four shifted U terms; hence YI correct. The y late and initial sectors are disjoint, no reused credit.
+
+##### Independent verification: 2. True boundary reduction and integer shape scope
+
+Fix r,t,s. As a varies at fixed q, only comparisons with t,s,s+q change actual minimum/overlap formulas. All products involving a and a true minimum are affine on each interval (q fixed), and w-mass weights multiply U independent of a. Hence retain a=0,t,s,s+q,4−r if admissible. For fixed a independent of q, every term is affine in q below and above a−s: the only apparent quadratic is the w mass g2/g3 times shifted U; on the first piece g2=q, g3=a−s−q and the difference U(1,0;p,q+1,h)−U(1,0;p,q,h) is constant in q, leaving affine. On a=s+q the common base and extra are affine in q, the exclusive tail q·a and q·E[Aζ] and q·K(a+2) have nonnegative quadratic coefficients; w masses g0,g1 constant, g2=q, g3=0, and the additional q² coefficient from U(1,0) is 12+27p+30τ>0. Thus this actual moving boundary is convex, maximize at admissible endpoints.
+
+At q=0 all a reduce to the earlier common formula (d=z), not merely the same abstract poset: its common upper is the b=s instance of the preceding short-sector proof third-sector bound before harmless +4b² and the additional relaxations; exact YI≤the previous Y0, so this upper itself is strictly negative. For all other boundaries the exact six endpoints in the author note follow: a=0,t,s at q=5−p; a=4−r at q=5−p with p≥4 or p≤4; a=4−r at q=4−p for p≤4. The line a=s+q contributes only q=0 and one of the latter cases. No missing active endpoint. The continuous reduction leaves actual p,h,r unchanged and thus integers. At high a4 endpoint p≥4, p=4 or5 is not an artificial discretization: p is the actual raw number of unit gaps, with cap≤5. p=5 implies q=0 so previous guard; p=4 belongs low. This is the only physical boundary arithmetic used, other endpoints have continuous monotonicity in h/p followed by shared integer s amount regimes.
+
+##### Independent verification: 3. Independent polynomial reconstruction
+
+I independently expanded P=−40(base+extra+tail+YI) using the stated true moments and the two U coefficient tuples above. The scaled base is
+ −840r E[Aζ²]−420R2 E[Aζ]+(80R3−420R2)E[(A+ζ)ζ]+(20R4−280R3)(a+s)+(80R4−280R3)s+24R5−210R4.
+Writing K2=2K, scaled extra
+ 240r K2(a+2)(s+3)+120R2 K2(a+s+4)+80R3 K2.
+Scaled exclusive tail
+ 40R2(2r+1)(qa+ω)+240r²[q(as+m)+ωs]+10R3(7r+13)q+40R2(5r+7)qs+360r K2[q(a+2)+ω]+180R2qK2.
+And scaled U at a given C=1,W equals 40B+40Mp+40L(p)_2+40V[(p)_3−(p−h)_3]+40q(P1+P0p)+120qVτ2+20[G1+(p+q+2)G0]τ2, τ2=2τ. These integer formulas independently give precisely the author's D=−∂hP coefficients for as d5, a4 low d5 and a4 d4; the three D(h=p) expressions; both p² coefficient and ∂pP(p=h) for a0/at d5; all four final boundary polynomials at h=p or p=h. The at d5 terminal substitution is identical to as d5 as it should be. Exact polynomial arithmetic used only as independent algebra check, not proof of sign.
+
+
+
+Exact source closure: part1:i15={401235,410235}, i16={401253,410253}, i17={401325,410325,413025}. All seven distinct true physical chart members belong to the three previously unretired original source groups, disjoint from x/y-first35 and c-first5 group controls. This completes true case2_5 43/43, corresponding to 108 original distinct physical charts. Source1252 strict129/274 (47.08%); only case10_5 38, case2_3 50 and case2_4 57 remain. No source beyond 1252 or mother-family geometry count is changed.
