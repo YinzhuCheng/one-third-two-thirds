@@ -6091,3 +6091,52 @@ These preserve all true external support via the actual caps. Their weighted int
 
 #### 3. Source and numerical diagnostics
 Original task only case2_3: 50 source controls (48 merged, 2 exceptions 104532 and 105432), 108 real cap-order charts, not arbitrary independently chosen K. The equal-cap theorem cannot justify a positive denominator of whole-group retirements absent exact literal OR. The raw email's full-C positive fiber, re-fiber positive examples, LP feasibility extrema, uncoupled maxima, alternative J4, and relaxed-large-cap numerical values were explicitly diagnostics, without exact complete original profile guards/proofs. They are not accepted as new strict fixed-price results. In particular a positive single fiber does not preclude cross-fiber cancellation nor prove impossibility of a different analytic proof. Only the equal-cap factorization and the five actual-weighted local swap inequalities are signed here. General unequal actual caps and full source aggregation remain open in this return. The source remains globally unretired; the complete original fixed-price proof is not supplied.
+
+---
+
+### Fixed-price analytic branch of actual case2_3: K_x=K_y=K_c=0 (partial source scope)
+
+Use exact original case2_3 model of 1252 and audited 1889. True tracked x,y,z,w,c,d satisfy x,y<z; y<w,d; c actual zero D(c)={a,b}, d actual single-y support D(d)={a,b,y}; C″ all other C with no actual predecessors of those six. For each fixed true C″ word, caps K_v (# allowed tail slots after the initial slot 0) obey K_x,K_y≤K_z, K_y≤K_w,K_d. Here assume K_x=K_y=K_c=0. Actual degree gives K_w≤4 and K_z≤5. No further bound on K_d is necessary for this branch. Let w=K_w,z=K_z,d=K_d (lowercase integers in formulas below, not actual coordinate values). Restore a,b with literal weight 2+min(r_c,r_d), r_v number of preceding marks in initial slot or its total count when v is absent there. Use single fixed original J=10S_yx+11S_xc+8S_cd+8S_dw+6S_wz, S=1 forward,−2 reverse. Prove strict negative total on each such true outside word, hence original-law negative for the branch. This is not whole source OR yet.
+
+#### 1. Exact first-slot rank coefficients independent of all tail caps
+x,y,c are necessarily in initial slot. Any ordered tail among a subset of {d,w,z} is allowed solely by weakly increasing slots in their actual caps: all their tracked predecessors x,y are already initial; they are mutually incomparable. If tail set T specified, S is complement first-slot set. Factor the signed literal count into first-slot constant and independent tail weak-slot count. The first-slot constant can be computed without any cap-profile check as follows.
+Delete c from first slot temporarily. Form the base word by placing y followed by an arbitrary permutation of the present leaves among {d,w,z}, and insert x in any position before z if present, or anywhere otherwise. This produces each true base order once (these are exactly y<all leaves, x<z). Let n=|S|−1, p=rank-before x and q=rank-before d in base (set q=n+1 if d tail). Insert c after j base marks, j=0,...,n. Restored a weight is 2+min(j,q): if d first and c inserted before d, r_c=j; otherwise r_d=q; if d absent, q=n+1 and r_c=j. For R_n(q,l)=Σ_{j=0}^{l}(2+min(j,q)), 0≤l≤n,
+R_n(q,l)=2(l+1)+l(l+1)/2 if l≤q, and 2(l+1)+q(q+1)/2+q(l−q) otherwise.
+Total weight over c insertions R_n(q,n); reversed x<c count R_n(q,p); reversed c<d count R_n(q,n)−R_n(q,q) when d first; reversed y<x, d<w, w<z within first are simply corresponding fixed base indicators times R_n(q,n). Summing those explicit quadratic expressions over the at most six leaf permutations and indicated x insertions gives the following ordinary short-word identities: list tail set, total first weight, and the five weighted reverse counts with both compared labels first (zero otherwise):
+∅: 406; (142,100,176,223,159).
+d: 100; (40,23,0,0,40).
+w: 86; (36,22,35,0,0).
+d,w: 28; (14,7,0,0,0).
+z: 136; (36,55,57,74,0).
+d,z: 42; (14,16,0,0,0).
+w,z: 37; (13,15,14,0,0).
+d,w,z: 18; (9,7,0,0,0).
+These are fixed short-word sums, not a sign table varying native caps. In cross first/tail comparisons the true first label always precedes tail; for pairs both tail the literal tail order determines reverse sign. Thus F(T ordered)=43 times listed W−3Σ edge prices times its total reverse weight; supplement table reverse inside first with exactly W for each forced reverse cross/tail pair. The resulting common coefficients are:
+∅ −2540;
+d −779, w −496, z −191;
+dw 49, wd −623, dz=zd −150, wz 370, zw −296;
+dwz 273, wdz=wzd −159, dzw=zdw −51, zwd −483.
+No word or a-position is counted twice, since first set/first literal order/tail literal order and weak slot assignment reconstruct the actual full restored word. C″ remains fixed but all actual internal relations to it are encoded in caps, and the restored score follows the original edge names.
+
+#### 2. True tail slot identities
+For two ordered tail labels with caps A,B (# slots numbered 1,...), N(A,B)=#{1≤i≤A, i≤j≤B}; hence N(A,B)=AB−A(A−1)/2 when A≤B, and B(B+1)/2 when A≥B, with zero if either cap is zero. This counts both tie orders in their own literal words, not duplicated within one order. For three labels, the same weak slot conditions give exact count; below use fixed d slot so only two- and one-variable expressions remain.
+Let F(d,w,z) be the total signed count using the coefficients just derived times their true tail weak-slot counts. First remove all d tail slots. Then
+F(0,w,z)=−2540−496w−191z+370N(w,z)−296N(z,w).
+If w=0 obviously negative. If 1≤w≤z≤5, substitute N exact: F=−2540−459w−191z+370wz−333w²≤−3495+1391w−333w² because the z coefficient is positive. The latter is negative for all real w, discriminant 1391²−4*333*3495<0. If z≤w≤4, N(w,z)≤N(z,w), hence F≤−2540−496w−191z+37z(z+1)≤−2540 since z≤4 implies 37(z+1)≤185<191. Both boundaries overlap consistently.
+
+#### 3. Every additional true d slot decreases the very same signed count
+At new last d slot t≥1, put W_ge=(w−t+1)_+, W_le=min(w,t), Z_ge=(z−t+1)_+, Z_le=min(z,t). For any old tail word containing d, exactly the assignments with d in slot t are new; d fixed, w,z can be before, after, or tied in the dictated actual order. Each triple contribution follows the ordered locations:
+ dwz: N(W_ge,Z_ge); dzw: N(Z_ge,W_ge);
+ wdz: W_le Z_ge; zdw: Z_le W_ge;
+ wzd: N(W_le,Z_le); zwd: N(Z_le,W_le).
+The two-label counts are W_ge,W_le,Z_ge,Z_le respectively, so the exact increment is
+Δ_t=−779+49W_ge−623W_le−150(Z_ge+Z_le)+273N(W_ge,Z_ge)−51N(Z_ge,W_ge)−159W_le Z_ge−51Z_le W_ge−159N(W_le,Z_le)−483N(Z_le,W_le).
+Tie handling is exact: at equal slots, each literal order counted once in its own term. No d-free word changes when adding its cap.
+If t>min(w,z), at least one of W_ge,Z_ge is zero, so positive triple term zero. Thus Δ_t≤−779+49*4=−583<0.
+Otherwise W=W_ge≥1, Z=Z_ge≥1, W_le=Z_le=t≥1. In negative terms replace t by 1, N(t,t) by 1, to bound
+Δ_t≤−2194−2W−309Z+273N(W,Z)−51N(Z,W).
+If W≤Z, exact N gives −2194+(273W−309)Z−162W²+109W. For W=1, z coefficient −36 and constant strictly negative. For W≥2, substitute Z≤5, giving −3739+1474W−162W². This polynomial increases on [2,4] (derivative≥178), its value at W=4 is −435. If W>Z, then N(W,Z)≤N(Z,W), so Δ_t≤−2194−2W−309Z+111Z(Z+1), i.e. −2194−2W+111Z²−198Z. Here Z≤3, and 111Z²−198Z≤405 by convexity at endpoints 0,3. Strictly negative. Hence all increments are negative for every integer t≥1, regardless of d cap.
+
+Combining original F(0,w,z)<0 and cumulative exact Δ_t<0 yields strict negative F(d,w,z) for the full true branch K_x=K_y=K_c=0, K_w≤4,K_z≤5, any K_d≥0. Denominator of restored literal counts positive. No per-cap scan, no varying fixed price, no replacement of original weights by induced ones. This is a conditional analytic branch and not yet a full 50-group source retirement.
+
+Independent reconstruction of all eight short-word insertion sums matched every listed total and reverse coefficient exactly; this checks fixed rank identities only and is not a sign test on native cap profiles. The continuous quadratic bounds and decreasing genuine last-d-slot increment establish the stated entire conditional branch. The original 50 case2_3 controls remain unretired until all actual exterior words are covered under the same fixed price. Current source1252 remains 167/274 strict.
