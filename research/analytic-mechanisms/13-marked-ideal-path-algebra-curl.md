@@ -3047,3 +3047,124 @@ This improves the previous symmetric marginal sum guard for many parameters. If 
 
 Choose E four mutually incomparable lowers, partition F={f1,f2},X={x1,x2}; U four mutually incomparable uppers partition A={a1,a2},B={b1,b2}. Impose E<U all pairs. Fixed i above F and below A only, j above X and below B only; i,j incomparable, so b_L=b_R=2. Add S labels L_1,…,L_8 and R_1,…,R_8 all incomparable within and between those groups, each after all E and before all U. Add spectator v with all L below v and v below a1 only (not all U), and spectator w below all R, incomparable E (hence w below all U). No other relations except transitive closure. All S incomparable i,j. Then F0 consists precisely of 16 L/R labels; largest S ideal contained in F0 is the eight L labels (R have w predecessor outside), largest filter the eight R labels (L have v successor outside). Neither is independent of remaining S, and no chains are involved in E/U. There are true crossed and nested retained E/U words since exclusive lower and upper supports may each appear in either order. Here k_L=k_R=8,u=9,H=4. The old kh graph-only marginal crossed bound is 4/11>1/3, insufficient without an extra crossed-mass estimate, while the true joint bound gives worst crossed reference 41/131<1/3 (since 90≥72+10), and nested θ_N=1/6. Therefore ki proves this fixed pair balanced for the actual mixed family without estimating its true crossed mass. This only demonstrates complementarity to the previous marginal sufficient test, not failure of all other mechanisms. No new count.
 
+
+
+### Exact reference conditioning and large private interval quantile limit
+
+Use true L/R/K private-module support of 1855, with l=|L|,k=|K|,N=|R|, d=|A|, T=l+k+d+1. Construct a mathematically explicit reference law: independently sample the uniform internal order polytope of R and the uniform order polytope of the actual ordinal sum L⊕A⊕K. The latter retains all internal orders and actual complete L<A<K. It has extreme gaps (ℓ,u,v)=(max L,min K−max L,1−min K), with exact Dirichlet(l,d+1,k), empty-side sentinels as in 1855; this follows from uniform order-statistic spacings. Conditional A internal word and coordinates are as in 1855.
+
+The full actual order-polytope law of P_d is exactly this reference law conditioned on the genuine cross comparisons L→R and R→K. There are no other cross constraints, and the product of uniform densities is constant over the accepted domain. Given ℓ,t=ℓ+u and all actual L,K points, every R point in the internal polytope scaled into [ℓ,t] is accepted, probability exactly u^N; thus acceptance probability ≥E_ref[u^N]=(d+1)_N/(T)_N=1/D_d. Total variation between reference and actual joint law is exactly one minus actual acceptance probability, hence at most1−1/D_d. This also bounds total variation of any projection, including actual R coordinates relative to their own internal uniform law. It does not assert the unconditioned reference is the original law.
+
+Let A be a true chain and i(d) any actual index with i(d)/(d+1)→p∈[0,1]. Let F_{R,x} be the internal R order-polytope coordinate distribution of fixed actual x∈R. Its density bounded by N: conditional any R LE, x has an order-statistic distribution with density N·Bin(N−1,s) point mass at its rank−1, hence ≤N; averaging retains this bound. So F is N-Lipschitz.
+
+Under reference, a_i=ℓ+u U_{(i)}, where U_(i) is the i-th ordered uniform among d, independent of the gaps and R. Then
+E|a_i−p|≤E(ℓ+v)+E|U_(i)−p|≤(l+k)/T+|i/(d+1)−p|+1/(2√(d+2)),
+since ℓ+v=1−u, Beta variance≤1/[4(d+2)]. Consequently
+|P_actual(x<a_i)−F_{R,x}(p)|≤1−1/D_d+N[(l+k)/T+|i/(d+1)−p|+1/(2√(d+2))].
+This uses independence ONLY in the reference law: its comparison probability is E F_{R,x}(a_i), then total variation returns the actual law. As d→∞ with original P and supports fixed, D_d→1 and the error→0. Thus the large true private chain provides an actual rank-coordinate quantile realization for every original incomparable x. In particular any p with F strictly between1/3 and2/3 gives balanced pairs for all sufficiently large d and indices approaching p; intervals of such quantiles give many distinct actual pairs, not just existence.
+
+This is an asymptotic and finite error-bound companion to 1855, not a new unguarded full-poset theorem; the exact true private support partition is necessary.
+
+### True contact-spectrum denominator and fixed-name rank refinement of 1855
+
+Use the actual private partition L,R,K,A of 1855, with l=|L|, k=|K|, N=|R|≥1, d=|A|, T=d+1+l+k. Keep all original R names and internal relations. Let actual contact subsets
+R_+={r∈R: some actual L name below r},
+R_-={r∈R: r below some actual K name}.
+The first is an internal order filter of R by transitivity; the latter an internal ideal. Set A0=|R_-\R_+| (upper-only), B0=|R_+\R_-| (lower-only), C0=|R_+∩R_-|, M=A0+B0+C0. These are actual support incidences, not arbitrary cap profiles and not a claim R splits as independent modules.
+
+#### True selective compression and exact positive Dirichlet denominator
+
+Fix actual L,K coordinates, ℓ=max L (0 sentinel), t=min K (1 sentinel), u=t−ℓ, v=1−t. For r∈R define binary flags L_r=[r∈R_+], K_r=[r∈R_-]. Map its full internal order-polytope coordinate z to
+f_r(z)=z+L_r ℓ(1−z)−K_r v z.
+Four cases: no contacts identity; lower-only ℓ+(1−ℓ)z; upper-only t z; both ℓ+u z. Each map is nondecreasing in z on the legal ℓ≤t interval, and enforces every actual cross cap because lower caps≤ℓ, upper caps≥t. For actual r<s in R, flags satisfy L_r≤L_s and K_r≥K_s. Thus for each z, f_r(z)≤f_s(z), and for ordered inputs z_r≤z_s, f_r(z_r)≤f_s(z_s). All actual R internal edges stay valid, including edges between contact classes. The map is injective away from null boundary u=0 and has literal diagonal Jacobian
+t^{A0}(1−ℓ)^{B0}u^{C0}=(u+ℓ)^{A0}(u+v)^{B0}u^{C0}≥u^M.
+Therefore the full reference acceptance probability of 1856 is at least
+Z_contact = E_Dir(l,d+1,k)[(u+ℓ)^{A0}(u+v)^{B0}u^{C0}]
+= (1/(T)_M) Σ_{i=0}^{A0}Σ_{j=0}^{B0} binom(A0,i)binom(B0,j)(l)_i(k)_j(d+1)_{M−i−j}.
+This is an explicit sum of nonnegative Dirichlet moments, not any sign table. In empty-side cases the corresponding gap is identically0 and (0)_0=1,(0)_i=0 for i>0; if both empty Z_contact=1. In particular
+Z_contact≥(d+1)_M/(T)_M =1/D_M,
+D_M=Π_{j=1}^M (d+l+k+j)/(d+j).
+This improves the all-R compression exponent N in 1855/1856 to the genuine contact union M; when no contacts M=0, the reference is the full actual law exactly. If R internal antichain and all its lower/upper caps attain ℓ,t respectively, the product Jacobian bound itself is exact (not asserted otherwise).
+
+#### Actual fixed-name rank tails via factorial Markov
+
+For fixed actual x∈R let a=1+|D_R(x)| and b=1+|U_R(x)|. In every true internal R LE, its rank lies between a and N−b+1. Under its full internal order-polytope reference, for s∈[0,1] we get
+P_R(x<s)≤P(Bin(N,s)≥a)≤[binom(N,p)/binom(a,p)]s^p, 1≤p≤a,
+P_R(x>s)≤[binom(N,q)/binom(b,q)](1−s)^q, 1≤q≤b.
+Indeed the binomial count exceeding a forces its p-subset count at least binom(a,p), whose exact expectation is binom(N,p)s^p. The reverse count works similarly. This uses actual fixed-name rank extremal bounds, not independent R labels.
+
+Use the true reference law of 1856 (actual P_d is the conditioning on all genuine L→R and R→K edges, accepted with probability≥Z_contact). Its R coordinates are independent of L/A/K ordinal sum *in the reference only*. For actual A spine endpoint s_1 having internal rank ≤r in every true A LE, its coordinate in the reference is stochastically at most the (l+r)-th uniform order statistic among l+d+k total points, because L⊕A⊕K is an actual ordinal sum in this reference. Consequently E_ref[X_{s_1}^p]≤(l+r)_p/(T)_p. Similarly for s_m rank≥d−r+1, E_ref[(1−X_{s_m})^q]≤(k+r)_q/(T)_q. Equivalently, split the Dirichlet middle gap by the actual Beta order-statistic fraction; the (d+1)_p factors cancel to the same rising-factorial moments. Thus, retaining original law denominator via genuine acceptance,
+P_actual(x<s_1) ≤ (1/Z_contact) [binom(N,p)/binom(a,p)] (l+r)_p/(T)_p,
+P_actual(s_m<x) ≤ (1/Z_contact) [binom(N,q)/binom(b,q)] (k+r)_q/(T)_q.
+Either replace 1/Z_contact by simpler D_M or retain the sharper positive sum. For p=q=1 the original endpoint factors N(l+r),N(k+r) improve to N(l+r)/a,N(k+r)/b, and denominator loss N→M. Choice p=a and q=b yields the higher-order rank guard when true internal support is strong. These bounds compare true endpoint events and do not sum unweighted over actual external fibers.
+
+If A is a true chain use r=2 and d≥6, or more general actual bounded-rank-gap spine of 1854 with d≥2j, j≥3h². Whenever the two displayed bounds ≤1/3 the unchanged conditional binomial jump proof of 1855 produces a fixed balanced pair x and a spine element. The contact and rank refinements are independent structural axes and may be combined. No assertion that arbitrary A has a spine or that M is an independent induced module. The reference total variation/quantile estimate of 1856 also improves by replacing 1−1/D_d with 1−Z_contact≤1−1/D_M.
+
+### Reference R-density bound on true spine jumps (complements internal binomial bound)
+
+Actual private module setup, reference conditional law and exact contact acceptance Z_contact as 1857; l,k,N,d,T as there. Fix x∈R, a=1+|D_R(x)|, b=1+|U_R(x)|, and j0=min(a−1,b−1). In the internal R order-polytope reference, x has density at most
+L_x=N·M_{N−1,j0}≤N/sqrt(3j0+1),
+where M_{n,j}=max_{0≤s≤1}binom(n,j)s^j(1−s)^{n−j} (M_{n,0}=1, including n=0). Indeed conditional on each actual R LE, its density is N times binomial point mass at rank−1. Allowed ranks lie in [a,N−b+1], so their rank−1 in [a−1,N−b] has nearest possible boundary at j0. The monotonicity toward center/symmetry of M_{n,j}, and its bound M_{n,j0}≤M_{2j0,j0}≤1/sqrt(3j0+1), were proved in 1854 (j0=0 trivial). Averaging internal words preserves the density bound.
+
+Suppose actual fixed chain spine s_1<...<s_m in A with m≥2, adjacent rank gaps ≤h in every true internal A LE. No requirement of central ranks. In reference, R independent of L⊕A⊕K, so
+P_ref(s_i<x<s_{i+1})≤L_x E_ref[X_{s_{i+1}}−X_{s_i}]≤L_x h/T.
+For the last step, condition actual A internal LE: within ordinal sum L⊕A⊕K, the two names have deterministic total order-stat ranks differing by at most h, of l+d+k i.i.d. uniform points. Mean spacing is rank gap divided by T. Averaging their genuine internal words gives the same bound. The actual law is reference conditioned on true cross relations and its acceptance≥Z_contact. Hence for the original full-law sequence f_i=P_actual(x<s_i) the adjacent jump is bounded by
+f_{i+1}−f_i≤ h L_x/(T Z_contact).
+This is valid for all ranks, including first/last neighbors, and all d≥2 for an actual spine. It does not assume the actual R distribution remains independent of A; the genuine conditioning denominator is retained.
+
+Together with 1857 endpoint bounds (taking p=q=1) and fixed endpoint ranks ≤r and ≥d−r+1, sufficient conditions for some actual balanced pair {x,s_i} are the three true inequalities
+N(l+r)/(a T Z_contact)≤1/3,
+N(k+r)/(b T Z_contact)≤1/3,
+h L_x/(T Z_contact)≤1/3.
+The endpoint inequalities imply f_1≤1/3 and f_m≥2/3; the jump inequality prevents crossing directly from <1/3 to >2/3. Any higher-order factorial endpoint bound from 1857 can replace the first two. This route is complementary to 1854/1855's A-internal binomial jump bound, which may be smaller when the spine lies in deep central ranks; take the smaller applicable bound on each actual gap. In particular for a true chain A we can use its entire spine, r=1,h=1, even for d<6.
+
+A simple explicit sufficient parameter condition follows by replacing 1/Z_contact≤D_M≤exp(M(l+k)/(d+1)): require
+d+1≥4M(l+k),   T≥4 max{N(l+r)/a,N(k+r)/b,h L_x}.
+Then D_M≤exp(1/4)<4/3 and all three inequalities hold (if M(l+k)=0 then D_M=1 exactly). If M=0, the exact reference law holds and the factor4 in the second threshold may be replaced by3. Actual rank depth (a,b), contact union M and spacing h thus provide three complementary independent structural parameters. No rank-profile scan or sign kernel is needed; there is no claim that arbitrary private modules possess such a spine.
+
+### 1205kj — actual antichain row witnesses for core ideals, and the nonordinal escape obstruction
+
+This supplies a direct graph test for 1205kd/kh/ki, complementary to classifying omission-star/matching shapes. It does not classify all omission matrices or prove D9 generally.
+
+#### 1. Direct true support-index witnesses
+
+Let A be an actual maximal antichain of P (maximum suffices). Every outside label is comparable with at least one A label, hence belongs either to the true lower side L={v:v<a for some a∈A} or true upper side T={v:a<v for some a∈A}; cannot belong to both by antichain/transitivity. The sides need NOT be ordinal to each other. For a∈A let M_a={outside names incomparable with a}, its actual omission row including full true comparisons, and M_a^L=M_a∩L,M_a^T=M_a∩T. If A has width w and max incomparability degree Δ, |M_a|≤Δ−(w−1). For maximal but not maximum A the analogous bound uses |A|.
+
+For a fixed pair i,j∈A, set I=M_i∩M_j, I_L=I∩L, I_T=I∩T. In definitions of kh, the union strict lower E=L\I_L, union strict upper U=T\I_T. Define fixed actual witness row sets
+ W_L={r∈A\{i,j}: I_L⊆M_r⊆I},
+ W_R={r∈A\{i,j}: I_T⊆M_r⊆I}.
+Each W_L root has D(r)=E (no omitted common lower outside E becomes its predecessor), U(r)⊇U, and is incomparable i,j; hence lies in actual forced core F0 and has NO predecessor in S. Indeed any actual predecessor already lies in E by D(r)=E, other A labels incomparable; the actual exterior lower names omitted by both are precisely I_L and are all omitted by r. Thus W_L consists of genuine minima of induced S, a true order ideal contained in F0, giving k_L≥|W_L| in kh/ki. Mirror W_R has U(r)=U,D(r)⊇E and is actual maximal in S, giving k_R≥|W_R|. A nonempty witness set immediately implies actual E<U via the witness itself; no assumed global ordinal exterior needed. If both witness sets empty, no such shortcut to E<U is claimed.
+
+True b_L=max(|M_i^L\M_j^L|,|M_j^L\M_i^L|), b_R analogously, simply because exclusive support is reversed exclusive omission on each true side. Thus all parameters of ki's joint crossed quadratic and kh's nested guard can be certified from the original actual antichain support rows, replacing k_L,k_R by these lower bounds. In the two-sided condition increasing either core exponent helps (the crossed ratio decreases in u, the nested one-sided ratios decrease in k). No claim one needs all S internal comparabilities to apply this sufficient guard; when row witnesses are insufficient, the actual bigger forced S ideal/filter may still be useful.
+
+A small combinatorial limitation in a no-balanced-pair setting follows directly: identical omission rows are actual twins (same full lower and upper sets), themselves balanced. Thus all rows distinct. Within W_L only the upper part of I can vary, so |W_L|≤2^{|I_T|}; within W_R only lower can vary, |W_R|≤2^{|I_L|}. Also I and each exclusive omission consume the true per-root capacity Δ−(|A|−1). These facts connect the core witnesses to the actual private-missing budget, not an assertion that large witnesses are automatically forced. No duplication of higher-dimensional omission-code analysis.
+
+#### 2. Actual maximal/maximum antichain example with distinct rows, graph joint improvement
+
+Construct a three-layer poset. Lower exterior L consists of four disjoint exclusive labels f1,f2,x1,x2 plus three common omitted labels l1,l2,l3. Upper exterior T consists of four exclusive labels a1,a2,b1,b2 plus three common omitted labels t1,t2,t3. Within each exterior layer all incomparable; impose L<T. Let A consist of two focal roots i,j and 15 other distinct witness roots. All A mutually incomparable. Root i supports lower f1,f2 and upper a1,a2, misses the other two lower, other two upper, and all common six. Root j mirror supports x1,x2 and b1,b2, same common omissions. Put I_L={l1,l2,l3}, I_T={t1,t2,t3}, I=their union.
+
+The other A omission rows are exactly I_L∪J for all J⊆I_T and I_T∪J' for all J'⊆I_L, identifying the shared full I row once, so 8+8−1=15. Each row supports every other outside name, via lower<root<upper actual edges, compatible with L<T. All actual row omissions distinct (no focal or witness twins). Every exterior label comparable with some root. A is maximum width17: an antichain cannot mix exterior lower and upper; if it includes an exclusive lower/outside label, that label comparable to all15 witness roots and one focal root, hence excludes at least16 roots while at most7 lower labels can be added; if it includes only common lower omissions, at most3 labels, each such label comparable to four W_R roots, excluding at least4. Mirror for upper. Thus maximum17 attained by A. Actual Δ=26 from i,j: 16 other A roots plus 10 exterior omissions; witness roots have at most22 incomparables, common outside label at most 6 same-side plus13 omitted-root names, exclusive outside smaller. This is not a D9 example, just a true support-matrix verification.
+
+Here b_L=b_R=2 and |W_L|=|W_R|=8. Real ordinal exterior admits both nested and crossed words. The marginal graph-only θ_X of kh is 4/11>1/3, insufficient without estimating mixed mass; ki's joint quadratic gives crossed bound41/131<1/3, and nested bound1/6. Thus the same fixed i,j certified balanced using the actual antichain rows alone. The example may have other balanced pairs; no claim this is the only method.
+
+#### 3. Nonordinal escape: actual cross graph and whole-weight stable sort
+
+Drop E<U. For a fixed pair i,j as above (in fact any incomparable pair works), E∩U empty and no actual U<E relation, since u<e would imply one focal root comparable/cyclic through u,e. Actual incomparability graph between E and U records the obstruction. Every lower/upper cross-incomparable edge (e,u) must be covered by each actual A omission row: if any root supports both, then e<root<u, contradicting true incomparability. Thus every A row is an actual vertex cover of this bipartite cross graph; in particular its matching number≤Δ−(|A|−1). For a pair-union edge e∈E,u∈U incomparable, i,j must support opposite endpoints and omit the other; neither endpoint is in I=M_i∩M_j. Hence no W_L/W_R witness can exist (it would support both). This identifies why the row-core theorem cannot automatically handle a nonordinal escape; no cube enumeration needed.
+
+Fix any genuine retained linear-extension word on E∪U. Preserve all actual internal E order and U order, and stable-sort E before U. This target is a genuine retained word: no U<E, all true E<U edges respected, internal words unchanged. At the SAME actual ordered retained coordinates (same raw elementary gaps), every E label moves weakly earlier and every U label weakly later. S has no actual successor in E or predecessor in U as before. Therefore its complete actual feasible region expands by inclusion, retaining all internal S comparabilities; V_S(target)≥V_S(source). Each root's lower cap moves no later, upper cap no earlier, so root volume expands too. This is a true same-gap mass-transport domination, not an equality assumption.
+
+Call a retained word bad if some U appears before some E; then latest lower endpoint occurs after earliest upper endpoint. Because each focal label's own lower predecessors precede its own upper successors, the two actual root windows in a bad word are disjoint, and fixed pair skew is ±1. Both inverted directions cannot occur in one word: D_i<U_i and D_j<U_j would force a cycle in its literal order. In the stable-sorted target, the last E and first U labels are unchanged as identities relative to their own retained internal words. In the source this first U preceded the last E, so these two names are truly incomparable and necessarily support opposite focal roots. Consequently the target root windows CROSS with the SAME sign as every bad preimage. No good nested target can have a bad preimage, and a crossed target cannot have bad preimages of opposite fixed signs.
+
+On the target good word let J,W,B be lower tail, core unit gap and upper tail as kh. In any bad preimage the earliest U lies at rank ≤|E| (some E follows it), and latest E rank ≥|E|+1 (some U before it). Thus the earlier root's source upper cap is at or before the target last-E coordinate, while its source lower cap is at or after its target earlier lower cap. Its source interval length≤J. The later root's source lower cap is at or after the target first-U coordinate, while its source upper cap is at or before its target later upper cap. Its source interval length≤B. Therefore source actual i,j,S weight ≤JB V_S(target) pointwise in the same raw coordinate law. Target actual weight is (J+W)(W+B)V_S(target). This sharper ratio follows from actual disjoint windows, not merely count preimages.
+
+For a particular target E word e_1,…,e_m and U word u_1,…,u_n, all its stable-sort source preimages correspond exactly to integer weakly increasing q_1,…,q_m, where q_j counts U names before e_j and 0≤q_j≤qmax_j. Here qmax_j is index of the first actual U successor of e_j minus1, or n if none. No U<E edge exists; these cut constraints express all real cross relations. All zero is the unique good source. Let N_bad be number of nonzero legal sequences. This is a genuine Ferrers/shuffle inverse count; one can bound it graphically but no need to compute each native shape. The group of target plus bad preimages has fixed skew sign; pointwise combined total mass is at most [W²+W(J+B)+(N_bad+1)JB]V_S(target), while its reverse-event signed gap deficit from 1 is exactly W² V_S(target) (bad roots disjoint). Thus a sufficient same-target angular expectation inequality for balance in this group is
+ E[ W² V_S(target)] ≥ 2 E[ W(J+B) V_S(target)] + 2(N_bad+1) E[JB V_S(target)].
+All expectations over actual common-rank gap coordinates, not independent source weights. If this holds for every target receiving bad preimages and the other good words separately satisfy fixed-pair bounds, the global fixed pair balanced. This is a valid reduction, not a proof that the inequality always holds.
+
+Crucial obstruction: such a target's last E label and first U label are actually incomparable, so no S label can truly lie above that last E and below that first U. Thus the positive hard-core ideal/filter mechanism in ki cannot be applied at these particular common-core endpoints (even a conditional forced core set defined by those actual labels is empty). One must exploit softer actual volume bias, a different actual fixed-pair support guard, or bound remaining debt with other target groups. Simply importing the ordinal core theorem is invalid.
+
+#### 4. Actual small noncoverage / fixed-pair countercontrol
+
+Poset of two disjoint two-chains i<u and e<j, no other relations. A={i,j} actual maximum antichain width2, L={e},T={u}, M_i={e},M_j={u}. I empty, no W_L/W_R. E={e},U={u} not ordinal. Exactly one retained bad word u,e sorts to good e,u; true pairwise root windows in bad disjoint. The actual uniform linear-extension probability Pr(i<j)=5/6 (only the chain-shuffle e,j,i,u gives j<i), fixed skew2/3. Thus this fixed pair really unbalanced even though both side differences only1; no assertion of absence of another balanced pair (e.g. the two lower roots are balanced). This illustrates the nonordinal escape and why the actual ordinal/core premise cannot simply be discarded. No new count.
+
+
