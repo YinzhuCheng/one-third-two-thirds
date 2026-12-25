@@ -87,3 +87,10 @@ W_ij 是条件外尾在右尾先、左尾后的环切顺序中的真实比较量
 原证明与旧证据不删除；本机制地图不篡改历史账、不把 source 名称或计算结果当作定理。现有 [D9 证明地图](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/research/d9/README.md) 是历史与已发布证明入口；[研究工作台](https://github.com/YinzhuCheng/one-third-two-thirds/blob/research/d9-analytic-sync/CURRENT_RESEARCH.md) 保留跨域路线。宽7–10已发布原方向与容量证明从上述入口查。有关离散Hodge排序的已知文献：Jiang, Lim, Yao, Ye, Statistical ranking and combinatorial Hodge theory, Mathematical Programming 127 (2011), 203–244, DOI 10.1007/s10107-010-0419-x。新定理的原创性需要后续针对原文检索；不把已知Hodge分解本身称作本项目的新发现。
 
 第一版只冻结体系骨架和已证明的关键机制，具体定理以后按数学依赖细分，不另外开一套平行键账。
+
+## 7. 分模块定理笔记
+
+- [01：真实窗口、Gamma 矩与重复结构](01-true-window-gamma.md)：真实支撑、单调窗扩展、Beta 支撑屏蔽及重复角色补偿。
+- [02：概率比较、势函数、环流和结构下界](02-cycles-potential-entropy.md)：共同核心、尾端环流、λ 界、熵与 Hodge 连接。
+
+2026-12-25 13:23 JST：宽6五个原结构族的理论守卫 OR 已全部接合；仍须保守区分来源不完整与数学缺口，共同标量算术仍可精炼。宽4原全覆盖不变，承重核专项审查继续：A1/B9 六个标量核皆有解析替代；A1/B7 原56个截帽相对序锥中31个已解析（原44个承重撤19个）；A1/B8 十个 Abel 角色行中两行已解析。各分母互不混加；宽5暂留。
