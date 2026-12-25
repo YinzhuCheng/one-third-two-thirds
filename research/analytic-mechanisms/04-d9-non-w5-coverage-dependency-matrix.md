@@ -754,3 +754,39 @@ Every actual original c/d restore lies either e1 (proved), e>C (pointwise nonpos
 Conclusion: complete independent strict mathematical PASS for Slot1. Exact original 25 source units now retire, no unsupported claim of other groups. The proof uses elementary rank sums, an actual monotone lattice FKG transfer, and true scalar upper bounds, not a finite cap-profile scan. No reliance on subsequent wider Δ extensions.
 
 Source completion: original 1238 genuine three selected d-slot directions are distinct. Slot1 25, slot2 28, slot3 26; each source's complete 42 physical cap orders are covered, with no repeated source group within a slot. Total **79/79 strict**. No new parent geometry count.
+
+
+## Independent strict audit 1823, Q0107 1266 Slot5
+Mathematical PASS for actual original slot5, literal 44 source groups independently confirmed. True source trace 1822 and proof 1823. No other slot claimed. All actual rank rows independently derived below, and final affine bounds elementary sums.
+
+### Fixed original support and actual w fiber
+Source1266 true B core x<y<w,z<w, actual sole zero c and actual x-only supported common minimum d above a,b,x and incomparable y,z,w,c. Actual original path slot5 x→z→c→y→w→d. J=Scy+Swd is a fixed positive-price subpath of actual strong directions c→y,w→d (no assumption on original a/B orientation). Freeze entire true C′ word containing c, excluding d, after real b; restore B,d at genuine upper physical slots, same-slot literal orders. d physical cap D≤7 from its three fixed B misses y,z,w and degree≤9 leaving at most6 earlier incomparable C′ positions. All B precede or are tied in slot with actual last B w, since x,y,z<w. For fixed w slot t, if t>D, d necessarily before w, J≤N−2N=−N for each placement. If t=1, all B initial, y necessarily before c, J≤−2N+N=−N. Thus 2≤t≤D≤7. Actual x,y,z slots i,j,k satisfy i≤j≤t, k≤t, cap truncations A=min(X,t), B=min(Y,t), E=min(Z,t), A≤B, E≥1. (x≤D automatically here since i≤t≤D.)
+
+For each genuine B word, x physical B rank p∈{1,2}, initial B count k0. d positions after x through D: D−i+1 base gaps plus 4−p later B labels, all within D, hence T=D−i+5−p. Restoring a has 2+number B before d and first true C′. Unless d initial it has weight 2+k0. If x initial, each initial d placement after initial B rank l=p..k0 has deficit k0−l, sum δ=(k0−p)(k0−p+1)/2. If x later, δ=0. Thus total true a,d restore weight N=(2+k0)T−δ. Since w actual last B, d-after-w count L=D−t+1 and all these have weight2+k0. Swd=3L(2+k0)−2N. Scy is −2N if y initial j1 (c retained actual exterior, necessarily after y); else ≤N. Hence J≤−F where F=(1+3[j=1])N−3L(2+k0), an upper bound on the exact originally fixed comparison, not a replacement by locally chosen c. All later ranks count F on original words.
+
+### Mandatory y-initial donor
+j1 forces x1. For z initial, true B orders xyz,xzy,zxy before w have p1,1,2,k0=3. N=5D+12,5D+12,5D+9, sum15D+33. F=4sum−45(D−t+1)=15D+45t+87. For each actual z slot k≥2 (including z/w shared slot, w after z), x,y initial,k0=2,p1 yields N=4D+11, F=4D+12t+32. All are genuine mandatory donors. Thus F0 exact as1823 and lower F0≥60t+87+(E−1)(16t+32) by D≥t.
+
+### Exact later-y rank rows
+Put a0=3t−2D. For i=1,j≥2,z initial, two true orders x,z and z,x have p1/2,k0=2. F=4a0−1 and4a0−4 (N=4D+11,4D+8), sum8a0−5. For z later all actual orders have k0=1,p1 and N=3D+9,F=3a0. Number of such orders E−1+[j≤E] (one extra z/y order on same slot, even if both share slot with w, which remains last). Thus F_1j=(3E+5+3[j≤E])a0−5.
+
+For i≥2,z initial gives k0=1,p2,N=3(D−i+3), hence F=3(a0−i). For z later, k0=0, N=2(D−i+5−p), F=2(a0−i)+2[p=1]. Count distinct actual orders by z slot:
+- number all E−1+[i≤E]+[j≤E] (if z ties both x,y, three legal orders respecting x<y, not six);
+- number with x before z (p1) is (E−i+1)_++[j≤E]: base each z slot≥i chooses x before z; at j slot extra z/y order when x before z (when i=j, two of the three legal head orders have x before z).
+Thus total exact F_ij=(2E+1+2[i≤E]+2[j≤E])(a0−i)+2(E−i+1)_++2[j≤E]. This includes x/y/z coincidences and exact d positions after literal rank p, not extra impossible tie rows. True later head domains j2..B and i1..min(A,j).
+
+### Elementary common lower bounds
+For t2,3,4 replace a0 downward by3t−14=−8,−5,−2 since F row coefficients positive. All enlarged rows strictly negative: i1 immediate; i≥2 coefficient≥2E+1, a0−i≤−4, positive witness ≤2(E+1), so strict. Thus enlarge j2..t,i≤j only while obtaining a LOWER bound on later contribution. Mandatory F0 retains genuine E and actual slots. Sum using
+S1=(t−1)[(3E+5)a0−5]+3(E−1)a0;
+S2=(2E+1)Σ_{i=2}^t(t−i+1)(a0−i)
++2Σ_{i=2}^E(t−i+1)(a0−i)+2Σ_{j=2}^EΣ_{i=2}^j(a0−i)
++2Σ_{i=2}^E(t−i+1)(E−i+1)+2Σ_{j=2}^E(j−1).
+These exactly come from swapping the finite ordinary arithmetic sums of the literal rows; evaluate powers, not native profiles. Add F0 lower to get respectively 148−40E,156−45E,188−8E. I independently expanded these three shared affine expressions; since E≤t, all positive (min68,21,156).
+For t5,6,7 a0≥1,4,7. Every i1 row positive. A row i≥2 can be negative only if i>a0, and its magnitude then ≤(2E+5)(i−a0), dropping positive witness. Enlarge actual j≤t, count at most t−i+1 choices per i. Replacing a0 by its lower bound while retaining positive cost part gives ordinary sums:
+t5 Σ_{i2..5}(6−i)(i−1)=20;
+t6 i5,6 sum2·1+1·2=4;
+t7 zero.
+At t5 F0≥387+112(E−1); subtract20(2E+5) leaves175+72E>0. At t6 F0≥447+128(E−1)>4(2E+5); at t7 F0 strict and all later rows≥0. (When actual D smaller the costs only improve.)
+Hence every genuine w slot gives a strictly negative total J; no omitted w fibers, and same actual C′ weights retained after summing. Actual fixed c→y and w→d compared solely in original probability law. This is a strict continuous-free rank proof independent of historical keys, native shape signs or candidate selection. Whole slot5 grade mathematical PASS; curator literal 44 original source groups, no other slot claim.
+
+Original source membership: three chunks of 20+20+4 controls, 28 direct and 16 Hsplit, 44 distinct original control signatures. Their 69 chart memberships cover exactly 66 unique actual topological orders; the three duplicate memberships correspond to different merge boundaries, not duplicate source groups. The source denominator counts grouped controls, not unique physical charts. Strict retirement **44/220=20%**; remaining four slots 176 groups. No parent count.
