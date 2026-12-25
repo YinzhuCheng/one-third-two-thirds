@@ -1769,3 +1769,354 @@ These values are obtained directly by substituting the single polynomial Φ_n=1+
 
 
 Independent audit: with both Y active and only actual Y2 common, all real A3 before Y2; integrating actual b jointly gives prior radial weight Φ_n(d) exactly, no arbitrary common floor. y integral s(1−3s/2), s=min(c,d); x/E actual volumes sandwiched between s^q/q and c²/2 with q actual2/3 regardless of X support and E2→Y1. Sign split s≤2/3 retains one original fixed y/z pair. Independent rational power integrations exactly −96917/472392 and −38764/6200145 for the two actual active E2 states. Other true fibres at most one Y use signed earlier floor Beta. No statement about other common colourings or K active. 26/45 unchanged.
+
+
+## M11 actual disjoint-support branch, external NEON4-006 corrected mathematical COMPLETE (structured finite)
+
+Real width5 D9, actual maximal antichain Q, fixed original strong order under no balance, M=11 and at least one actual lower x and upper y with disjoint true supports, whether x∥y or x<y. Root + independent structural repair and exact rational active-word certificate prove all such actual posets have a balanced pair; NEVER label this entire branch strict zero-finite-inequality grade, because S-type finite extrema remain bearing. M11 separated all-support-intersecting case is separate, no full M11 yet. Prior M≤10 pure closure unchanged. No extra root-size count or historical key net.
+
+Structural PASS after below repairs; exact mode counts finite structural grade via root diagnostic, not pure by-hand enumeration. Probability certified separately by exact independent reconstruction below.
+
+1.1 PASS: t=|M_x∩M_y|, A=S(x), B=S(y), C intersection. x lower blocker incidence on adj edge iff first outside A and second in A, contributes ≤|A|−[1∈A]. y analog ≤|B|−[5∈B]. Hence own waste ≥2t+[1∈A]+[5∈B]; W≤3 gives t≤1. For t0 each other token can serve at most one within-A/B consecutive edge, 3 edges requiring6 tokens exactly; all remaining lower omissions at a nonlast member in its class and support next sameclass member, all upper omissions at nonfirst member and support preceding sameclass member. For t1 two within-class edges need4 of5 tokens; no E' lower q5 omission or upper q1 omission: deleting such token cannot lower any F_ij (no forward edge receives it as blocker; it may instead enable more other blockers), gives M≤10 with same disjoint x,y,t1 contradicting prior incidence lemma. This deletion is an auxiliary profile contradiction only, not changing any poset used in a probability argument. Exact 20 modes / 270 profiles is finite structural grade, source did not provide a paper derivation by mode; root reports separate exact enumeration agrees.
+
+2(1),(2) PASS: if lower u≠x disjoint from y then B⊂M_u. t0 all tokens effective within classes forbids omission of max(B). t1 any token of u at B cannot serve any internal A/B edge, since u also omits all later B names. |B|≥2 wastes ≥2 while only1 spare; |B|1 consumes sole spare, thus no other token at b or c. Source's order contradictions are valid: c<b impossible F_cb<2; b<c<a1<a2<a3 gives x,y waste4; a_i<c forces two lower tokens at a_i and zero upper tokens at next A member, then c before next member gives F<2; after a3 would use token at max(A), impossible. Dual upper case.
+
+2(3) repaired: if another pair u,v uses neither x nor y, writing t' overlap, their total omitted incidences are 5+t and 5+t', hence t+t'≤1. Swap pairs as needed to take t=0. Some original A or B class has ≥3 members i<j<k; both consecutive edges need2 from E'. Second pair supplies 2 on an edge only when its earlier member is in S(v) and later member in S(u). Since those sets are disjoint, cannot supply2 on both i→j,j→k. If t'=0, contribution on any edge is 0 or2, so one needs ≥2 other tokens, but ≤1 remains. If t'=1, no others remain, so any edge lacking2 is impossible. This treats source's missing t=1,total5 and t=0,total6 cases. Unique pair proven using F gates only, no counting dependence.
+
+3 active block PASS: every common lower L0 is below all U through at least one q and every common upper U0 above all L; last L0 and first U0 (sentinels if absent) delimit all marked intervals. All prefix names are lower, suffix upper, none can be active hidden opposite-side blocker; Q maximal excludes neither/both-support neutral exterior names. Within cut, every coordinate's predecessor/successor endpoints are genuine, all five true interval widths retained. Exact gap Gamma ratio or insertion factorial sum uses the same conditional legal chain word and true labels. Unique disjoint pair forces all L' before y and all U' after x and all L' before U', so y before x is necessarily adjacent with exact X block; otherwise S block. Common-support names never alter conditional score except through their actual inactive-word multiplicities. Correction: source claim “A and B independent conditional σ” is justified only conditional on gap coordinates, or when t0 under separated Gamma product (when W_C absent); t1 spanning C factor may couple the integrated A/B laws. Must retain W_C. Cross A<B or B<A deterministic sign in X unaffected, exact insertion/Gamma DP remains valid. No whole-source or all-M11 credit implied by this structural audit.
+
+# NEON-4-006 independent exact reconstruction (root): structured finite, not strict paper
+Original actual true maximum antichain q1..q5, fixed no-balance strong order, M=11, d_i≤5, true F_ij≥2. Known W≤3 excludes t=|Mx∩My|≥2 by pair waste≥2t. Enumerate only the remaining structural incidence rows, not full native posets or old lookup keys. For each dual-canonical actual distinguished disjoint pair support A,B (both nonempty), residual omissions budget6−t. Every actual P gives a multiset of nonempty proper residual lower/upper omission masks (common masks zero retained in actual conditioning), hence exact listed superset. Counts 270 across exactly the 20 named patterns. In this exact envelope all profiles have exactly one disjoint lower/upper pair (verified independently here; analytical proof of uniqueness now repaired by the independent token argument above; exact check also retained). Thus actual residual L before every U, L' before y, x before U'; actual active inversion if any consists of L' then y,x then U'. Common support truncation legitimate: every true L0 before every U, every true U0 after every L. Last L0 and first U0 bound every actual q window; exterior chain segments outside do not alter the relative active allowed gaps. Actual q extension conditional on entire exterior order is exactly the uniform chain+5 fixed labels extension model in this interval. No normalization of different exterior words: use one global weight vector depending only true A/B/C and actual dual, never local shape.
+Independent broader envelope: 19,680 cap tuples across pattern/outer-order type (128 more than returned 19,552; all maxima identical). Fixed path weights w=(1,2,2,1), ABBAA=(1,1,1,1), BBAAA and BBACA=(0,1,3,2). Every maximum matches returned exact fractions, absolute worst 3/10. The following standalone JS uses only exact safe integers (counts bounded by number of interleavings of 5 marks into chain ≤8, and raw weighted score ≤6 counts). It regenerates all profiles and actual cap configurations; no precomputed table. Reproducible shared finite control, not proof of grade with no finite extrema.
+```js
+const opts=[],pairs=[];for(let i=0;i<5;i++)for(let j=i+1;j<5;j++)pairs.push([i,j]);
+for(let side=0;side<2;side++)for(let m=1;m<31;m++){
+ let n=0;for(let k=0;k<5;k++)n+=m>>k&1;
+ let F=pairs.map(([i,j])=>side===0?+(!!(m>>i&1)&&!(m>>j&1)):+(!!(m>>j&1)&&!(m>>i&1)));
+ opts.push({side,m,n,F});
+}
+let residual={};for(let t of [0,1]){
+ let prof=[];function rec(start,left,rs,ds,fs){
+  if(!left){prof.push({rs,ds,fs});return;}
+  for(let i=start;i<opts.length;i++){let o=opts[i];if(o.n>left)continue;
+   let E=ds.map((x,j)=>x+(o.m>>j&1));if(E.some(x=>x>5))continue;
+   rec(i,left-o.n,[...rs,i],E,fs.map((x,j)=>x+o.F[j]));}
+ }rec(0,6-t,[],Array(5).fill(0),Array(10).fill(0));residual[t]=prof;
+}
+let patterns={},total=0;
+for(let c=0;c<243;c++){
+ let p=Array.from({length:5},(_,i)=>"ABC"[Math.floor(c/3**i)%3]).join("");
+ let a=0,b=0,t=0;for(let i=0;i<5;i++){if(p[i]==="A")a|=1<<i;else if(p[i]==="B")b|=1<<i;else t++}
+ if(!a||!b||t>1)continue;
+ let dual=[...p].reverse().map(x=>x==="A"?"B":x==="B"?"A":"C").join("");if(p>dual)continue;
+ let x=opts.findIndex(o=>o.side===0&&o.m===(31^a)),y=opts.findIndex(o=>o.side===1&&o.m===(31^b));
+ let fs=opts[x].F.map((v,j)=>v+opts[y].F[j]),ds=Array.from({length:5},(_,j)=>(opts[x].m>>j&1)+(opts[y].m>>j&1));let arr=[];
+ for(let f of residual[t]){
+  if(f.ds.some((v,j)=>v+ds[j]>5)||f.fs.some((v,j)=>v+fs[j]<2))continue;
+  let ids=[x,y,...f.rs],dp=0;
+  for(let i of ids)if(opts[i].side===0)for(let j of ids)if(opts[j].side===1&&(opts[i].m|opts[j].m)===31)dp++;
+  if(dp!==1)throw Error("disjoint pair uniqueness");
+  arr.push(ids);
+ }if(arr.length){patterns[p]=arr;total+=arr.length}
+}
+function partial(ids){let out=[];function go(w,left){out.push(w);let seen=new Set;for(let i=0;i<left.length;i++){if(seen.has(left[i]))continue;seen.add(left[i]);go([...w,left[i]],[...left.slice(0,i),...left.slice(i+1)])}}go([],ids);return out}
+function toCaps(word){let l=Array(5).fill(0),r=Array(5).fill(word.length+1);for(let k=0;k<word.length;k++){let o=opts[word[k]];for(let j=0;j<5;j++)if(!(o.m>>j&1)){if(o.side===0)l[j]=k+1;else r[j]=Math.min(r[j],k+1)}}if(l.some((x,j)=>x>=r[j]))return null;return [word.length,...l,...r].join(",")}
+function evalcaps(key,w){
+ let [n,...lr]=key.split(",").map(Number),l=lr.slice(0,5),r=lr.slice(5);
+ let dp=Array.from({length:n+1},()=>Array(32).fill(0)),score=Array.from({length:n+1},()=>Array(32).fill(0));dp[0][0]=1;
+ for(let k=0;k<=n;k++)for(let s=0;s<32;s++){let C=dp[k][s];if(!C)continue;
+  if(k<n&&r.every((x,i)=>x>k+1||(s>>i&1))){dp[k+1][s]+=C;score[k+1][s]+=score[k][s]}
+  for(let i=0;i<5;i++)if(!(s>>i&1)&&l[i]<=k&&k<r[i]){
+   let nS=s|1<<i,add=0;if(i>0&&s>>(i-1)&1)add+=w[i-1];if(i<4&&s>>(i+1)&1)add-=w[i];
+   dp[k][nS]+=C;score[k][nS]+=score[k][s]+C*add;
+  }
+ }return [score[n][31],dp[n][31]*w.reduce((s,x)=>s+x,0)]
+}
+let capsTotal=0,summary={};
+for(let [p,profiles] of Object.entries(patterns)){
+ let S=new Set(),X=new Set();
+ for(let ids of profiles){let [x,y,...rest]=ids,L=rest.filter(i=>opts[i].side===0),U=rest.filter(i=>opts[i].side===1);
+  for(let l of partial([x,...L]))for(let u of partial([y,...U])){let val=toCaps([...l,...u]);if(val)S.add(val)}
+  for(let l of partial(L))for(let u of partial(U)){let val=toCaps([...l,y,x,...u]);if(val)X.add(val)}
+ }
+ capsTotal+=S.size+X.size;let w=p==="ABBAA"?[1,1,1,1]:["BBAAA","BBACA"].includes(p)?[0,1,3,2]:[1,2,2,1];
+ let out=[];for(let st of [S,X]){let best=[-Infinity,1];for(let key of st){let [a,b]=evalcaps(key,w);if(b&&10*a>3*b)throw Error("global bound");if(b&&a*best[1]>best[0]*b)best=[a,b]}out.push(best)}
+ summary[p]=[profiles.length,S.size,X.size,...out];
+}
+if(total!==270||Object.keys(patterns).length!==20||capsTotal!==19680)throw Error("scope");
+console.log({total,capsTotal,summary});
+```
+Actual DP: state (k,S) = k exterior symbols and actual mark subset S placed. Mark i legal iff its true lower cap reached and upper cap not passed. Next exterior legal iff all actual marks whose upper deadline is that step are placed. Each path exactly one original active extension. Add +w_i when the latter of a neighboring pair is placed in forward orientation, −w_i in reverse; no edge counted twice. DP score=sum of exact signed path scores, DP count=sum of path counts. Compare 10 score≤3 normalized mass by integer multiplication. 
+This validates only conditional M11 actual disjoint-pair branch at structured finite grade (root and two independent audits now PASS). It is not an entire M11 or strict zero-finite-arithmetic result. NEON4 structural proof text has a gap at Theorem2(3) total6 or t1, repaired by 0556 above; the exact finite reconstruction also verifies uniqueness without assuming its conclusion.
+
+### Independent exact replay result
+Independent curator ran the standalone certificate from scratch without a precomputed maxima list. Exact 270 profile multisets, 20 dual-canonical patterns, 19,680 broadened cap tuples. Every exact S/X maximum matched the external returned fraction (broader envelope than 19,552 original). The following is reproducibility output, not a replacement for the actual legal-support and fixed-score proof:
+```json
+{
+  "total": 270,
+  "capsTotal": 19680,
+  "summary": {
+    "BAAAA": [
+      12,
+      1437,
+      113,
+      [
+        624,
+        4716
+      ],
+      [
+        66,
+        288
+      ]
+    ],
+    "ABAAA": [
+      7,
+      888,
+      63,
+      [
+        608,
+        3888
+      ],
+      [
+        48,
+        216
+      ]
+    ],
+    "BBAAA": [
+      73,
+      3031,
+      186,
+      [
+        780,
+        2988
+      ],
+      [
+        36,
+        120
+      ]
+    ],
+    "AABAA": [
+      3,
+      247,
+      18,
+      [
+        192,
+        1656
+      ],
+      [
+        12,
+        216
+      ]
+    ],
+    "BABAA": [
+      63,
+      2705,
+      153,
+      [
+        1152,
+        4968
+      ],
+      [
+        28,
+        120
+      ]
+    ],
+    "ABBAA": [
+      20,
+      1355,
+      104,
+      [
+        328,
+        1712
+      ],
+      [
+        36,
+        160
+      ]
+    ],
+    "BACAA": [
+      3,
+      490,
+      52,
+      [
+        772,
+        5652
+      ],
+      [
+        108,
+        468
+      ]
+    ],
+    "AAABA": [
+      1,
+      94,
+      7,
+      [
+        48,
+        1008
+      ],
+      [
+        -24,
+        144
+      ]
+    ],
+    "BAABA": [
+      37,
+      2183,
+      126,
+      [
+        498,
+        2394
+      ],
+      [
+        16,
+        120
+      ]
+    ],
+    "ABABA": [
+      15,
+      1156,
+      79,
+      [
+        500,
+        2568
+      ],
+      [
+        0,
+        72
+      ]
+    ],
+    "AABBA": [
+      3,
+      357,
+      34,
+      [
+        144,
+        1440
+      ],
+      [
+        0,
+        144
+      ]
+    ],
+    "ABBBA": [
+      7,
+      877,
+      75,
+      [
+        192,
+        1656
+      ],
+      [
+        16,
+        120
+      ]
+    ],
+    "BACBA": [
+      4,
+      485,
+      48,
+      [
+        194,
+        1548
+      ],
+      [
+        0,
+        192
+      ]
+    ],
+    "ABCBA": [
+      1,
+      205,
+      26,
+      [
+        96,
+        1224
+      ],
+      [
+        8,
+        240
+      ]
+    ],
+    "BAACA": [
+      2,
+      416,
+      35,
+      [
+        368,
+        3384
+      ],
+      [
+        42,
+        324
+      ]
+    ],
+    "ABACA": [
+      1,
+      256,
+      20,
+      [
+        464,
+        3384
+      ],
+      [
+        36,
+        288
+      ]
+    ],
+    "BBACA": [
+      8,
+      789,
+      76,
+      [
+        376,
+        2112
+      ],
+      [
+        40,
+        360
+      ]
+    ],
+    "BABCA": [
+      6,
+      629,
+      56,
+      [
+        502,
+        3102
+      ],
+      [
+        48,
+        342
+      ]
+    ],
+    "ABAAB": [
+      3,
+      532,
+      46,
+      [
+        192,
+        1656
+      ],
+      [
+        16,
+        120
+      ]
+    ],
+    "AABAB": [
+      1,
+      216,
+      15,
+      [
+        144,
+        1440
+      ],
+      [
+        -12,
+        72
+      ]
+    ]
+  }
+}
+```
+The actual normalized fixed weighted path score is at most3/10 for all profiles and actual words, with weights chosen once globally from actual disjoint pair roles; original strong path each margin>1/3 impossible. Poset-specific actual additional support-order constraints restrict the above safe envelope. No assertion A/B integrated independence when actual spanning C exists; all five actual widths/DP retained. X pure analytic proof available separately, S extrema bearing; this whole conditional proof remains structured finite.
