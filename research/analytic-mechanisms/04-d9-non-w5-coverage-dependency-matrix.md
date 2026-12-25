@@ -9795,3 +9795,126 @@ For root1 late and c late, use J≤3 pointwise. Kernel g²x, root0 early x; inte
 Combining c initial and late proves the original fixed J=S0c+2Sc1 nonpositive on all actual words. Together with original order 0→1→c fixed J proof and prior star-hole donors for 1→0 or c→0, this closes B solezero all strong orientations. No original source count claimed.
 
 Independent curator checks: actual m0 common six p_en(X) values recomputed from integral coefficient vectors (all match); all true maximum moments follow nested Gamma size shifts. True star-hole q3 predecessor argument gives t≤7 for c, ≤8 for1, fixed b/a and a→1 payments as stated. The four early two-variable kernel moment arrays (order e=0,1, n=0,1,2) independently integrated over both true triangles are respectively [0,−1/60,−23/1260,−1/144,−41/5040,−5/672]; [1/12,−1/40,−1/30,−1/24,−1/30,−1/40]; [−11/40,−19/240,−31/840,−7/80,−1/24,−41/1680]; and [−1,−3/8,−1/5,−1/4,−1/8,−3/40], all agree. Common donor scalar endpoints independently expanded for positive C and all actual degree-tilt roles, with final bounds −51,−132,−906,−81,−642 as stated. In the A=B=6 correction both actual four-gap U,V coincide and true Y≤U, so actual W-tail decreasing weight pays tighter U³/4. Thus all branches use genuine globally fixed original comparisons and full C′ law. This is full actual q0 complement graph B, m≤1 by true width3; no historical source count or whole W4 claim.
+
+
+## Actual complementary D8590 complete q0 graph: final doublezero guard closure
+
+Root and separate reviewer signed whole actual graph D, chain4 plus isolated w, genuine width2 and m≤2 true zero minima. Earlier m0/m1 and all-m singleton-before-root fixed hole proofs are retained above. For m2 root-first: if original x2→w then stronger no-minimum same-price transfer freezing ALL actual zeros proves J≤0; otherwise w lies strictly between x1,x2. If any actual zero also between these two, globally choose that zero and retain the other as actual exterior; no-minimum fixed three-edge path extension pays all actual capped words. Otherwise both zero labels follow x2, choose the original fixed strong order c→d; final J=Sa,x1+Sx2,c+Scd by actual true width-antichain and rank-flag proof. This exhausts all original strong words, no changing price by physical exterior. Root read exact full proof and independent 1947 last-branch flag audit PASS. No historical tag match or source numerator.
+
+### Graph D all zero counts: actual x2→w via freeze-zero no-minimum rank donor
+
+This is a stronger theorem than the previous m1 x2→w lemma. Actual B four-chain x1<x2<x3<x4 and isolate w; a,b actual minima, b below B, a incomparable every B, all C above a,b and none of C below B. There may be any selected true zero minima (m=0,1,2 allowed by width4). **Retain all C including every actual zero** as full genuine exterior, not as deleted independent marks. Then a must precede the first retained C, and no B mark has any lower bound other than b. Every fixed original a→x1 and x2→w is excluded by SAME J=S_ax1+S_x2w, no min-cap or zero count assumption. This theorem uses actual caps X1≤...≤X4≤7 and W≤4 relative to that full retained C word: x_j has actual incomparables a,w, so at most7 C omissions; w has actual a and four chain omissions, so at most4 C omissions. These true upper bounds remain valid if C contains actual zero minima. Empty exterior sentinel handled. No source count.
+
+Freeze full actual C extension. For true weak chain slot profile (s1≤...≤s4), let k=#s_i=0 and A=W+#{0<s_i≤W} count late w holes. Restore w (above b, genuine prefix cap W) then a (one before b and all actual positions after b in first slot before first C). For w early, a weight k+3; w late, a weight k+2. First-slot x1 actual rank before it j, adverse a choices exactly n0−j, giving Sax1 raw V−3(n0−j); if x1 late raw V. All restored weights original.
+
+For k≥2 both chain x1,x2 first. There are exactly k+1 initial w placements. Sum Sax1=−2k(k+1)+3, sum S_x2w=(k−5)(k+3), so total early J=−k²−4k−12. Every late w hole contributes (2−2k)+(k+2)=4−k. Thus
+ J_k=−k²−4k−12+(4−k)A,
+A≤4+4−k=8−k. Hence k2≤−12,k3≤−28,k4≤−44.
+
+For k1 the two genuine early w placements contribute −17 (Sax1 aggregate−1, S_x2w aggregate−16). Late a weight3 and Sax1=0; exactly U=min(W,s2) late holes precede x2. Thus
+ J_1=−17+3A−9U.
+If W=0, A=U=0, negative. Otherwise U≥1,A≤7, giving J1≤−5.
+
+For k0 w early gives J=−3. Late weight2, Sax1=2, so each late position after x2 J=4, before x2 J=−2. Exact
+ J_0=−3+4A−6U_w,
+A=W+#{s_i≤W}, U_w=min(W,s2)+1_{s1≤W}. If s2>W then U_w=A, strict negative. Otherwise s=s2≤W, s≥1; let M=W+#{s2,s3,s4≤W}≤7. Then A=M+1,U_w=s+1 and J0=4M−6s−5, independent of s1∈[1,min(X1,s)]. Genuine donor s1=0, same suffix, has J1=−17+3M−9s. If J0≤0 no payment needed; otherwise aggregating at most s positive choices gives upper
+ Q(M,s)=−17+3M+(4M−14)s−6s².
+When M≤5, Q≤−2+6s−6s²<0. When M=6, Q=1+10s−6s², positive only s1, ≤5. M7 gives Q=4+14s−6s², positive only s=1 or2, ≤12 and8. Thus for each fixed true suffix s3,s4, the genuine k2 donor (s1,s2)=(0,0) of capacity at least12 pays all positive groups except possibly M7 with both s=1,2 present, leaving ≤8. Here M7 forces W=4, all three tail ranks≤4, and s3≥2. No donor reuse: before this step only k1 profile with distinct suffix had been used for k0 source.
+
+For each fixed s4=t≤4, at most three residual suffixes s3∈{2,...,t} share the genuine k3 donor (0,0,0,t), capacity at least28. Their total debt≤3·8=24<28. This k3 configuration is distinct from all previous k1/k2 donors; different t gives distinct true configurations. If s3=0 all already k≥3; if t=0 no residual. Donors always legal by moving actual earlier chain slots left, never altering any C label or comparator. All omitted contributions nonpositive. Each actual full C exterior has unnormalized J<0 (all chain initial available even if other tails absent), hence the fixed original full-law J≤0.
+
+Thus actual graph D any m=0/1/2 q0 cannot have original x2→w. In particular m2 root-first residual reduces to w between x1,x2 and two genuine zero labels before/after x2. This proof uses no minimum-cap guard at all, so freezing all actual zeros is legitimate and sufficient. Diagnostic all-cap replay was only used to find the proof; all inequalities above exact true rank sums and shared reserve, no native cap profile signs.
+
+### Graph D two-marker fixed path with no minimum-cap guard (actual freeze-extra-zero transfer)
+
+Strengthens prior signed D m1 fixed 3-edge paths to all raw cap vectors of the same marked geometry, including min>0. Thus in actual m2, retain the other genuine zero in the full C′ exterior along with every actual C′ name; since that zero lies above a,b and incomparable remaining B/selected c, no new lower constraint on marked names, a before retained, caps chain≤6,w≤3,c≤4 remain (full retained C′ actual labels count degree). The same fixed price excludes either original x1→w→c→x2 or x1→c→w→x2 when at least one genuine zero c and w lie between first two chain names in original strong order; select that c once globally. This is not a different path per physical word. No source count.
+
+Use prior signed proof w4_A1B6_complement_D_solezero_two_markers_between_first_chain_ranks_fixed_path.md for the exact J1,J2 sums when k=#chain first-slot names≥1, fixed W,C, weak profile with x1=0. It proved each function nondecreasing in actual tail slots (s2,s3,s4), including k transitions, and exact reference totals at all chain tail caps6:
+ J1ref≤−633−570W (each stated late marker summand nonpositive),
+ J2ref≤−951−735C+120.
+Only new case k0, all four chain names physically late. If p=s1 exceeds W or C then at least one marker must precede root; all 3 forward events impossible and J≤0 pointwise. If either W or C zero, same argument applies; only W,C>0 and p≤min(W,C) matter.
+
+Fix tail suffix s=s2≤s3≤s4. Let A=W+#tail labels s2,s3,s4≤W, B=C+#tail labels≤C, U=min(C,s), V=min(W,s) be the exact later-hole counts when x1 is initial as in prior proof. At s1=p>0 with p≤W,C, both late marker legal hole prefix lengths become A+1,B+1; number of their holes before x1 is p for each, before x2 is V+1,U+1 respectively. Let R(A,B)=Σ_{i=1}^A min(B,i), H1=AU+min(A,U)−R(A,B), H2=BV+min(B,V)−R(B,A). Actual a count for k0 is: both markers late V_a=2; w early/c late V_a=3; c early/w late V_a=2; both early orders w<c and c<w weights3 and2. For J1=x1→w→c→x2, both early term −6 (wrong middle c<w), early w/late c term −9(B−U) (c after x2), early c/late w term −6p (w before x1). Both late weight2, exact signed sum
+6[(A+1)(U+1)+min(A+1,U+1)−R(A+1,B+1)−p(B+1)−min(p,B+1)].
+Since both increments1, R(A+1,B+1)−R(A,B)=A+1 and min(p,B+1)=p. Thus total
+ J1_k0(p)=6H1+15U−9B−6p(B+3).
+For J2=x1→c→w→x2, both early term−9, early c/late w term−6(A−V), early w/late c term−9p; swapped both-late expression. Thus
+ J2_k0(p)=−3+6H2+12V−6A−p(6A+21).
+These are exact signed raw counts preserving every actual a slot, not a transformed comparison.
+
+For fixed tail suffix, include the actual x1=0 group, and upper-bound all other actual x1 slots by adding positive parts of the displayed J_k0(p) for every p=1..min(W,C,s). This enlarges only the nonnegative debt terms, keeps all true prefix donors. Call this upper function G_J(s2,s3,s4). It is nondecreasing in componentwise weak tail slots. Indeed for s2≥1, H1 is the same f(A,B,U) in the prior signed monotonicity proof: when A decreases by crossing W, hold old U fixed (A_new≥W≥old U), then increase U; H1 increases. When B decreases, H1 increases; all explicit U coefficient positive and B penalties in k0 also increase as B decreases. Analogously H2 and A penalties in J2. Thus each fixed-p positive part is nondecreasing, and its index set expands as s2 increases. When s2 crosses 0→1, the prior signed J k-transition is nondecreasing and we additionally add nonnegative terms. For s2=0 the extra sum empty. Actual cap box on true tail weak slots is decreasing, uniform lattice FKG bounds mean of G_J by all tail caps6. This is an unweighted chain-configuration reference only; actual a,w,c weights already included.
+
+## Common extra-debt bound in reference, no cap-state signs
+
+Since U≤B and R(A,B)≥Σ_{i=1}^A min(U,i),
+ H1≤U(U+1)/2; if A<U the sharper bound H1≤AU−A(A−1)/2. Similarly H2≤V(V+1)/2. (For A≥U exact lower R=AU−U(U−1)/2; for A<U R≥A(A+1)/2.) Hence
+ J1_k0(p)≤3U²+(9−6p)U−18p≤0 whenever p≥2, U≤4 (p2 at U4 gives0).
+ J2_k0(p)≤3V²+(9−6p)V−21p−3≤0 whenever p≥2,V≤3.
+Only actual p1 debt can contribute; J2≤12 even at V3. For J1 p1, if U≤3 then ≤18. If U=4, s2≥4>W (W≤3), so A=W≤3<U; sharper bound gives ≤36. More generally if W≤2 and s2≤W then U≤2 and bound≤0. If W≤2 and s2>W, A=W, either U≥W and use sharper bound or U<W already nonpositive, giving J1_k0(1)≤6WU−3W(W−1)−18. Thus maximum positive bound per suffix is 6 for W1,24 for W2,36 for W3. These are common analytic scalar inequalities in genuine physical cap counts, not a cap-profile verdict.
+
+The reference weak positive tail triples s2≥1,s3≥s2,s4≥s3 in six slots have count binom(8,3)=56. Extra J1 positive debt≤56·6=336 for W1, ≤56·24=1344 for W2, ≤56·36=2016 for W3; respective already proved J1 reference negative reserve at least633+570W=1203,1773,2343, strictly larger. Extra J2 ≤56·12=672 <951−120=831 even dropping the −735C reserve. If no extra p1 debt the old strict bound holds directly. Thus G_J reference sums strictly negative, hence true J1/J2 whole-word sum negative, without any min-cap guard.
+
+For actual D m2 choose fixed true c from original order if it and w both between x1,x2. Freeze other zero (still true original label) as part of retained C′, apply same marked-window argument with genuine degree caps included, and sum every true exterior with full weight. This excludes all such original strong positions including both zeros before x2 or exactly one there. Combined with previous all-m marker-before-root and all-m x2→w, the only D m2 original residual is x1→w→x2→c→d→x3 or later positions among x3,x4 (choose c→d globally; both zeros after x2), not claimed closed.
+
+### Graph D doublezero final original x2→c→d: one fixed three-price proof
+
+Actual D four-chain x1<x2<x3<x4 plus isolated w, two true zero minima c,d above a,b incomparable B and each other, all actual retained C′ above a,b and no C′ below B or c,d. q0 original a→x1, and original strong x2→c→d (choose c,d order once globally). Fixed J=S_ax1+S_x2c+S_cd throughout every actual exterior and literal placement. True caps X_i≤5 and nested, W≤2,C,D≤3. Actual {x4,w,c,d} is an antichain of size4, so every retained C′ must be above at least one (cannot be below them); thus first true C′ yields min(X4,W,C,D)=0, or all caps0 for empty terminal. This is the real width4 guard, stronger than min root zero. No source count.
+
+Freeze genuine full C′ word, actual weak chain slot profile with k first-slot names, then actual literal w insertion position. Let n be number of first-slot B names (k+1 when w early, k when w late), j0 rank-before x1 in initial B order (0 or1) if k≥1, h rank-before x2 if k≥2 (1 or2). Let A,B denote actual expanded late holes of c,d respectively in B word, including w if late; for k1 let U be number of those c holes before x2 (if C>0 then U≥1). Exact true c/d late restoration multiplicity Z=AB+min(A,B); L=Σ_{j=1}^B min(A,j) counts c<d, R=Z−L=Σ_{i=1}^A min(B,i) counts d<c. For both zeros late a weight n+2, and actual adverse a-after-x1 count n−j0 if x1 early. If one zero early at B gap t=0..n and other late, a count t+2 and adverse max(t−j0,0). Both zeros early: insert in any two **literal** positions among ordered initial B; a count2+rank-before-earliest-zero, with actual adverse rank difference. All scores are unnormalized sums of actual full completions.
+
+## k≥1 exact grouped signed flags
+
+For each fixed actual w placement, if both zeros late, signed J is
+ 3(n+2)L−3(n−j0)Z−3(n+2)(BU+min(B,U))·1_{k=1}.
+Indeed Sax contributes V−3adverse, x2<c counts all if k≥2 or complement of U late holes if k1, and c<d uses L. If c early/d late, coefficient times B is −3(n−j0)(n−j0+1)/2 for k1, or 3[(n−h)(j0+2)−(h−j0)(h−j0+1)/2] for k≥2. This follows because when c after x2 its score is 3(t+2)−3(t−j0)=3(j0+2), otherwise −3(t−j0)_+. If d early/c late, coefficient of A is −3(n−j0)(n−j0+1)/2, with additional −3(n+1)(n+4)U/2 for k1 (c before x2 while d<c). Both early sums follow the literal insertion rule, not native cap profiles: for n fixed initial B sequence enumerate c insertion position i=0..n, then d position j=0..n+1; count a with true earliest-zero rank; use actual x1,x2,c,d order each time. Summing all k+1 genuine w-early positions (j0/h values: w before x1 (1,2), between x1,x2 (0,2), after x2 (0,1); k1 has h absent), or per single late w (j0=0,h=1 for k≥2), yields exact coefficients below. The headers e,Bcoef,Acoef,Vcoef,Rcoef,Ucoef mean score e+Bcoef B+Acoef A+Vcoef L−Rcoef Z−Vcoef(BU+min(B,U))·1_{k=1}−Ucoef U·1_{k=1}.
+
+k | all early-w aggregate | per late-w position
+1 | −126,−12,−12,24,9,54 | −27,−3,−3,9,3,15
+2 | −192,12,−45,45,24,0 | −33,3,−9,12,6,0
+3 | −294,48,−108,72,45,0 | −42,9,−18,15,9,0
+4 | −465,96,−210,105,72,0 | −57,15,−30,18,12,0
+
+These tiny actual integer rank-flag counts are reproducible from the displayed literal rule; no parameter sign table. For early w, A,B are independent of its early literal position and ≤7−k (three raw cap plus four−k actual late chain names). For late w, A,B≤8−k because w adds at most one actual hole. The actual number of later w positions ≤W+4−k≤6−k.
+
+## Common scalar signs: all k≥1 groups
+
+When A≤B, Z=A(B+1), R=A(A+1)/2. When A≥B, Z=AB+B, R=AB−B(B−1)/2. All following upper bounds use these exact prefix-hole identities.
+
+k1: if C=0 then A=U=0, early total≤−126, late≤−27. Otherwise U≥1. For A≤B, early aggregate (substitute L=Z−R) at most
+ −126−36B−54+A(15B−9)−12A²
+ ≤−180−36B+(15B−9)²/48<−126
+on B∈[1,6] (convex quadratic maximal at endpoints; both negative additional because −36B+(15B−9)²/48<0). If A≥B, upper ≤−126+3B²−45B≤−126 (B≤6). For late w, A≤B gives bound −42−12B+(6B−1.5)²/18<0 on B∈[1,7] by convex endpoints; opposite A≥B gives −42+1.5B²−13.5B<0. Thus k1 whole aggregate≤−126.
+
+k2: early w with A≤B, B≤5 gives
+ −192+12B+A(21B−46.5)−22.5 A² ≤−132+58.5²/90<−93.
+If A≥B, −192+33B−45A−24AB+22.5B(B−1)≤−192. Late w A≤B, B≤6, upper −33+3B+A(6B−9)−6A²≤−15+27²/24=15.375<16; if A≥B upper≤−33−6B. At most 4 late w positions, total <−93+64<0.
+
+k3: early w A≤B, B≤4, expression −294+48B+A(27B−117)−36A²≤−102; A≥B gives ≤−294 by −45AB+36B²≤−9B² and remaining linear negative. Late w A≤B, B≤5, upper −42+9B+A(6B−19.5)−7.5A²≤3+10.5²/30<7; opposite A≥B upper≤−42. At most3 late w, total ≤−102+21<0.
+
+k4: early w A≤B, B≤3, expression −465+96B+A(33B−229.5)−52.5A²≤−177; opposite A≥B similarly ≤−465 by −72AB+52.5B²≤−19.5B². Late w A≤B, B≤4 gives −57+15B+A(6B−33)−9A²≤3; opposite ≤−57. At most2 late w, total ≤−177+6<0. Thus every k≥1 true chain-profile aggregate strictly negative, and k1 reserve at least126.
+
+## k0 true width4 gate, one disjoint k1 donor
+
+All chain names late. Sax1=V always positive, and J=V(S_x2c+S_cd+1) can be positive only if x2<c<d in literal word. If C0 or D0 this is impossible, and every actual term is nonpositive. Otherwise actual min(X4,W,C,D)=0 and s4>0 give W=0. Thus w forced into actual first slot, no late w. Both zeros early give total −21: d<c early orders among single w have a weights2,2,3, other orders zero. c early/d late contributes zero (x2 later c, c<d true). d early/c late contributes −15U (d's two possible initial ranks give a weights2,3; negative only c before x2). Both late a weight3, exact J=9[L(A,B)−BU−min(B,U)]. Therefore total
+ J0=−21−15U+9[L(A,B)−BU−min(B,U)],
+where A=C+#{s_i≤C}, B=D+#{s_i≤D}≤7, U=min(C,s2)+1_{s1≤C} is actual late c holes before x2. If s2>C then U=A, and L≤AB gives J0<0. Otherwise U=s2+1. Use L≤B(B+1)/2 for every A; if B<U, bracket≤B(B+1)/2−B U−B≤0. If B≥U and s2≥2, U≥3, then bracket≤B(B+1)/2−BU−U≤4: convex in B, at B=U nonpositive and B7,U≥3 gives≤28−21−3=4. Hence J0≤−21−45+36=−30. If s2=1, necessarily s1=1. U=2 gives bracket≤12 by same convexity, so J0≤−21−30+108=57. Pay this by distinct genuine k1 chain profile (0,1,s3,s4) with same actual tail suffix; it is always legal and actual k1 capacity at least126 (W0, so early-w only). Each target used at most once and none used in other inequalities. All unpaired rows nonpositive and strictly negative all-initial profile remains.
+
+Therefore this single fixed J negative under the full actual law, for any original x2→c→d and a→x1. No phase chooses price by physical chart. Width4 guard used only real actual last-chain+three singleton antichain, not a hypothetical cap restriction. Combined with preceding all-m marker-before-root, all-m x2→w and no-min two-markers-between fixed path transfer, every actual m2 strong order is exhausted: if root precedes every singleton and w lies between x1,x2, either a zero also lies between, or both are after x2 in fixed c→d order. Thus D full q0 m0/m1/m2 mathematical proof complete, root and independent PASS, no historical source count.
+
+### Independent D8590 m2 final fixed three-score route PASS
+Reviewed w4_A1B6_complement_D_doublezero_x2_before_both_zeros_fixed_three_score_complete.md. Actual graph is chain4 and isolate w, two true common zero minima c,d and full retained C′. Actual B raw caps≤5, W≤2,C,D≤3 by degree. Real antichain {x4,w,c,d} and no possible C′ below these force min(X4,W,C,D)=0. Empty C′ all0. This is genuine width guard.
+
+Independently reconstructed all eight initial/late-w actual flag coefficient vectors by enumerating the tiny literal within-first-gap restore of c,d and exact a rank (earliest zero), and direct one-early sums. Obtained precisely author vectors:
+k1 early (−126,−12,−12,24,9,54), late (−27,−3,−3,9,3,15);
+k2 early (−192,12,−45,45,24,0), late (−33,3,−9,12,6,0);
+k3 early (−294,48,−108,72,45,0), late (−42,9,−18,15,9,0);
+k4 early (−465,96,−210,105,72,0), late (−57,15,−30,18,12,0).
+These are role-rank identities, not cap signs. Same-hole count Z=AB+min and prefix count L,R exactly genuine; for k1 U c holes before x2 occurs in BU+min(B,U) joint restorations, with no lost adverse both-wrong cases. For C>0 k1 necessarily U≥1, else A=U=0. When B=0,C>0 opposite A≥B branch includes it. Both-early actual a restoration and one-early linear terms correct.
+
+Checked algebra of every common scalar upper: k1 early A≤B bound by −180−36B+(15B−9)^2/48 (dropping additional negative min term) strict≤−126 on B1..6, opposite ≤−126+3B²−45B. Late k1 bound −42−12B+(6B−1.5)^2/18 for A≤B, opposite −42+1.5B²−13.5B; both negative by convex endpoints. k2 early quadratic upper −132+58.5²/90<−93 and opposite≤−192; late≤15.375 or≤−33−6B, at most4 actual late w. k3 early≤−102/opposite≤−294, late≤3+10.5²/30<7/opposite≤−42, at most3. k4 early≤−177/opposite≤−465, late≤3/opposite≤−57, at most2. All true A,B hole caps ≤7−k early /≤8−k late from actual singleton degree bounds; no fabricated common deadline. Thus k≥1 full signed strictly negative and k1 reserve≥126.
+
+k0 width: if either zero cap0 then all-forward path x2<c<d impossible (root comparison always positive but at most two forward total), so nonpositive. Otherwise s4>0,C,D>0 force W0 and w initial. Exact early-early negative −21 from three d<c orders weights2,2,3; other orders zero. d early gives −15U, c early gives0. Both late score9[L−BU−min(B,U)] because every c-before-x2 joint position incurs −3V, including when d<c. U=all A if s2>C, hence negative. Else U=s2+1. B≤7; if B<U bracket≤0 by triangular bound; if B≥U convex B gives at B7 ≤4 for U≥3, or≤12 for U2. Thus k0 negative≤−30 for s2≥2; sole possible s1=s2=1 gives debt≤57. Move first chain label to actual slot0, exact legal distinct k1 donor (0,1,s3,s4), same frozen exterior, W0, reserve≥126. No reused donor, all-initial strictly negative remains.
+
+Therefore fixed original J=S_ax1+S_x2c+S_cd strictly negative full law for actual final orientation x2→c→d; complete independent math PASS. This receipt audits the last m2 leaf specifically; whole D OR additionally requires earlier m0/m1 and transfer signed paths already root-certified. No historical tag or new profile count.
+
+Actual D exact logical source scope: canonical8590 relation set x1<x2<x3<x4, w isolated, width2, max m=2. All actual q0 m=0,1,2 domains (including true terminal empty exterior) now root and independent signed. This is a mathematical closure of the actual graph guard, not a claim of actual historical grouped envelope count, nor full W4. No W5 work initiated.
