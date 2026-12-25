@@ -6531,3 +6531,29 @@ Every true T word thus has positive lower bound on the SAME fixed leaf signed de
 
 
 Independent audit: the early-u power law has moments E v=n/(n+1), E v²=n/(n+2); substituting both gives the recorded debt identities. The S=1 ordinary Gamma factorial moments agree with the exact debt combination; the coefficient of μ is strictly positive. For S≥2 the restricted genuine right domain has A≥48+40+24+12=124, and the prior le/li actual rank inequalities retain both true left powers. Thus the SAME two fixed-direction debts are combined over all real words. This is a conditional balanced-pair existence theorem, not an assertion that the leaf pair alone balances. No source count.
+
+
+### 1205lo sharpening: original lower-tail mean one half
+
+## 3. Definitive sharper μ≥1/2 guard (same true price, changed global coefficient)
+
+For the ENTIRE actual out-fork guard with both true leaf omission counts≤4, the preceding μ≥1 threshold can be reduced to μ≥1/2. Use once and for all coefficient 9/4 on the fixed i→j debt instead of2, retaining the same single actual leaf direction under the no-balance hypothesis. No word-dependent coefficients.
+
+For a real S1 word, put n0=h(h+1)/4+hk/2. Exact A−A_N=48+40(h+k), A_N=24 n0; B−3B_N=120[14/5+2(h+k)−2n0]. Adding the fixed weighted i→j debt (1), the lower on the combined true debt is
+ μ[102+130(h+k)+6n0]−48+120(h+k)−120n0.
+The coefficient of μ is positive. At μ=1/2, this is exactly
+ 3+185(h+k)−117n0.
+For h≤3 the k coefficient 185−(117/2)h>0, and at k=0 the value is 3+h[185−(117/4)(h+1)]>0. For h=4 actual u omission budget gives k≤3, so worst k=3, value 11>0. Thus all real first-cap words close, including h4, under μ≥1/2.
+
+For S≥2,h≥1, every actual word has nonnegative leaf magnitude debt by le/li (as before). The right raw A lower improves to218 using one additional genuine physical unit gap J0 after the second physical gap G. Indeed actual short leaf cap≥A0=W+G, actual long leaf and u caps≥A0+J0, and q0 cap≥W. Restrict to short cap A0, long and u caps A0+J0, root cap W, actual i cap W. This is a genuine subset of the true feasible region regardless of which leaf cap is earlier; all actual internal constraints retained. Its initial two u regions give V_min from §2, and the u region A0..A0+J0 adds exactly
+ W³GJ0+W²G²J0+W⁴J0/3+W³J0²/4+W²GJ0²/2,
+ by integrating W∫_0^W(A0-q)(u-q)dq in u. Real W,G,J0 are independent unit gaps, so after multiplying W the additional expectation is respectively 24+12+40+12+6=94. Thus A≥124+94=218. The true i→j debt μ(A−24)−96≥(218−24)/2−96=1>0. No actual T caps have been moved or relaxed in this lower-bound argument, and the third physical gap exists when S≥2,h≥1 (terminal sentinel permitted as its far endpoint).
+
+If S≥2,h=0, the two physical leaf caps coincide so their signed numerator vanishes and leaf debt equals the full volume D=μ A+B/2≥A(μ+3/2), since the true i cap in the first gap gives R=B/A≥3 as in ln. We still have A≥124. Hence combined debt with 9/4 times (1) is at least
+ A[(13/4)μ+3/2]−54μ−216 ≥ 124[(13/4)μ+3/2]−54μ−216>0
+ for μ≥1/2. This covers coincident-cap words without assuming the separate i→j debt positive.
+
+Thus the entire true out-fork graph with both leaf omission counts≤4 and actual base lower suffix mean μ≥1/2 is closed by one nonnegative globally fixed combination of true strongly directed comparisons, regardless of omission intersection/nesting. This supersedes μ≥1 in §2. In the actual F-chain case, ln provides the independent graph lower bound μ≥d/(a+1) from true lower support slots; for example d4 and a≤7 suffice even in nonordinal lower configurations (assuming the leaf omission cap guard). No blanket claim for arbitrary μ<1/2 or omissions larger than4.
+
+
+Independent audit: the factor 9/4 is globally fixed before the exterior sum. Substituting μ=1/2 in the first-cap expression gives 3+185(h+k)−117n0; for h=4,k≤3 the minimum is exactly 11. The third physical gap in the noncoincident S≥2 branch gives the five exact factorial moments 24,12,40,12,6 (sum94), so the separate original i→j debt is at least1. Coincident caps require the true full-volume leaf debt and give a positive combined bound. This supersedes the previous threshold 1 under the very same actual graph and omission guard. No general empty-side or width coverage is inferred.
