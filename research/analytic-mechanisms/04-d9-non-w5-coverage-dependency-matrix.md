@@ -4971,3 +4971,476 @@ On s_2 in {2, ..., K_2}, drop the negative w_3 terms with s_1 <= p (a valid uppe
 
 Lemmas 1 through 5 cover every valid tuple (p, K_0, K_1, K_2, K_3, K_4) satisfying (G1)-(G4), proving J(w_C) < 0 pointwise for every legal full C-word w_C. Summing over all legal C-words gives E[J] < 0, contradicting the assumed strong directions 0 -> 2, 1 -> 3, c -> 1, 2 -> c. Q.E.D.
 
+---
+
+## Tag49 original joint2, complete fixed-price true rank OR (62 controls)
+
+Original primary source w6_W4_A1B6_two_root_true_shape49_all_q0_candidate_1322.md, joint summary w6_B6_shape49_joint_summary_1322.json, original true 62 source groups (no nested exceptions), both actual zeros c,d with strong order x→y→c→d→v→z→u once fixed, actual graph x<v<u, x,y<z<u, x,y two true heads, all full actual C' spectator relations retained. q0 actual a→every B. No new old key, no chosen comparison in each fiber. Fixed score throughout:
+J=Sxy+Syc+Scd+Sdv.
+Each term positive under the same original no-balanced direction, so enough to show total negative. Source 1322 uses another fixed positive price but original true directions authorize this common replacement; not a proof of that old scalar score.
+
+Physical coordinates after b and fixed actual exterior C′ word, after removing true a, freeze x,v,z,u with graph order. True x is first of these four, retained x rank equals its physical gap index. y legal prefix before z, true zero c,d incomparable B, own prefix caps given by actual upper supports. Physical caps are bounded by y6,v6,z7,u8,c5,d5 after restoring the two selected zeros from original joint [5,4,4,5,6,3,3]. There are no C′ lower releases for B (verify original source guard). True a-weight equals 2 plus number of initial physical-gap B labels before first c/d. No per-fiber strong orientation assumed. All actual same-slot factorial orders count exactly.
+
+## Exhaustive actual OR
+* Physical x≥3: 1862 covers all true relative cap orders by exact triple-prefix rank ratios, AMGM and tail compensation.
+* Physical x=2: 1863 handles d prefix L≤6 or v retained rank≤6, by true d-slot formula and strict tail row sign. 1864 handles the only other potential debt, v physical5/6 after z, via two distinct true early v donor words tied to same x,z,u/C′. Genuine triple counts monotone and source/donor signed margin W. No donor overlap.
+* Physical x=1: freeze actual x,z,u/C′, count true v restored separately. Let n0 count x,z,u physically initial. True y,c,d,v prefix cap coordinates prior to restoring v satisfy B0≥2,K0,L0≥2 because x initial; B0≤7 (y upper deadline z, x only earlier retained B), K0,L0≤8 (physical zero cap≤5 plus three retained B), v T≤8 (physical cap≤6 plus x,z preceding). v legal ranks precisely 2..T due x<v and v before u, with actual shifted caps B0+[s≤B0],K0+[s≤K0],L0+[s≤L0], n=n0+[s≤n0+1].
+  * n0=1 (z,u late): exact same-law weighted score formula 1866. Endpoint T8 (v-largest) signed negative using common symbolic rank sums 1867/1868, with exact role-indicator nonnegative remainder decomposition appended1868. First v rank2 strictly negative via one common role-indicator polynomial1871. True raw row sign cannot turn from positive to negative: before d cap via six equal-cap-drop structural switch identities1870; after d cap via direct rank sign stability1869. Therefore any prefix T≤8 has negative aggregate (sequence decreases then increases; prefix maximum at first or last). Virtual enlarged T8 a numerical prefix envelope only, not an illegal actual donor or new source. Actual T may smaller than every true cutoff; still literal initial segment.
+  * n0=2 (z initial,u late) or n0=3 (z,u initial): original true y<z gives B0=2. 1872 covers n0=2 T≥3 two early ranks with strictly negative aggregate; virtual T8 negative common quadratics, and later four actual cutoff switches all strict positive before d, then sign stable. n0=3 actual v before u in same initial physical gap gives only true ranks2/3, exact shared quadratic negative. These n0 exhaust all x1.
+
+All x divisions preserve original J and aggregate over actual exterior law; in donor branch the matching freezes all other actual B placements and C′. The rank identities were discovered by finite-difference diagnostics but the proposed proof is the exact literal rank-count formulas and algebraic role-indicator expressions with analytical signs, not verifying each cap profile. The independent audit reconstructed the symbolic formulas directly from literal rank sums; the ordinary positive algebra, not discovery diagnostics, certifies the signs. The complete independent mathematics and literal source reconciliation have now passed.
+
+Exact supporting source filenames:
+1862 w4_A1B6_tag49_joint2_three_prefix_rank_ratio_theorem_xhigh_partial_1862.md
+1863 w4_A1B6_tag49_joint2_x2_low_d_prefix_rank_ratio_partial_1863.md
+1864 w4_A1B6_tag49_joint2_x2_high_v_true_two_donor_1864.md
+1865 general_free_prefix_order_statistics_multi_marker_exact_1865.md (general exact theorem ROOT PASS)
+1866 w4_A1B6_tag49_joint2_x1_exact_cut_weight_rank_formula_1866.md
+1867 w4_A1B6_tag49_joint2_x1_ordered_four_prefix_analytic_partial_1867.md
+1868 w4_A1B6_tag49_joint2_x1_vmax_all_cap_orders_common_envelope_1868.md (read appended role-indicator remainder identities, supersede separate coefficient-domination phrasing)
+1869 w4_A1B6_tag49_joint2_x1_after_d_cut_true_row_sign_stability_1869.md
+1870 w4_A1B6_tag49_joint2_x1_before_d_cut_switch_role_indicator_1870.md
+1871 w4_A1B6_tag49_joint2_x1_first_v_rank_role_indicator_1871.md
+1872 w4_A1B6_tag49_joint2_x1_initial_z_true_small_y_prefix_complete_1872.md.
+Source reconciliation: old112 selected plus62 new joint2 =174/174 strict. Original joint chunks 33+29 controls, 123+87=210 unique actual seven-name physical words, 59 Hsplit and3 direct, no missing, extra, duplicates or nested exceptions. Replaced solezero9 and separate1330 excluded.
+## Exact endpoint polynomial derivation shortcut (for independent audit)
+For n0=1, sort only the numerical pre-v caps A0≤B0≤C0 (retain actual label roles). The s≥3 rank segments are [3,A0], [A0+1,B0], [B0+1,C0], [C0+1,T]. On each true segment the three shifted caps are constant: original caps whose cutoffs are not exhausted shift by+1, exhausted ones unchanged. Equal-cutoff segments have length0. For each segment with fixed caps B,K,L, let T_{ij}=T(B+i,K+j)=3N(B+i,K+j)−(B+i)+2(K+j)−2, from1870. If B≤K, exact d-after-v tail sum in F_s is
+T00(L−s)_+ +(T01−T00)(min(K,L)−s)_+ +(T11−T01)(min(B,L)−s)_+.
+If K≤B interchange intermediate T01→T10 and the associated min caps. This follows by summing the constant weighted pair count T_l over the three real d cut segments, not a rank approximation. For s∈[α,β] in a fixed v segment each positive-part (M−s)_+ is either zero (its cap exhausted) or linear M−s throughout (its cap not exhausted; min chooses the earlier numerical cap). Thus sum is identically 0 or (β−α+1)(M−(α+β)/2). Accordingly Σ F_s over that segment equals (β−α+1)F∞ minus three times the three displayed linear sums. This is a direct multiplication of ordinary polynomials in cap gaps. Last segment after all caps: tail0. Add the exact s2 row from1871, which itself comes from1866 with j1,2 and i1,2,3, all shifted caps≥3 and its S=0/1/2 rank moments reduce immediately to effective-prefix products (rank r below all caps ⇒ r times first-rank count). This provides an explicit closed symbolic summation method for the endpoint common role polynomials1867/68; no interpolation is needed to prove the identities or sign. Author has directly expanded the polynomial algebra for1870 switch identities (all role/block substitutions identically equal); other endpoint identities follow by this same rank-segment summation.
+
+
+### Mandatory independent corrections and verification
+
+# Independent audit tag49 joint62 high x: PASS actual x≥2 with same fixed J
+
+Sources author1862/63/64 (filenames in1873); original1322; x1 independently audited separately. Actual true graph x<v<u,x,y<z<u, two actual C-min zeros c,d incomparable B, all true C′ retained; a incomparable B, all C above a,b. Original fixed strong path x→y→c→d→v→z→u, one fixed positive price J=Sxy+Syc+Scd+Sdv on every exterior word. No local score choice. Freeze true C′ and retained x,v,z,u actual word; physical x≥2 implies all retained physically late, so only y can enter initial slot. Real a multiplicity exactly baseline2 plus one when y initial and literally before both zeros. Free triple y,c,d actual prefix caps B,K,L with B≤8,K,L≤9 and v retained rank s≤8 (from physical caps plus at most true earlier retained B). y upper also actual y<z. No lower release from C′, since private B incomparable a whereas C′ above a. All true cap ties count every legitimate within-slot order.
+
+## Independent rank facts and high x≥3
+For ordinary pair cap A≤B0 reverse probability (A+1)/(2(B0+1)), count N=A(B0+1); with third prefix free cap C0, order-statistic insertion in nondecreasing caps gives exact reverse:
+C0≥B0: same ordinary ratio; C0≤A: (A+2)/(2(B0+2)); A≤C0≤B0: (A+1)(C0+2)/(2(C0+1)(B0+2)). These follow from uniform available slots at each genuine rank insertion (1865 also independently signed), preserving ties. In particular comparison toward later cap≥1/2. The claimed lower A/(2B0) follows independently by conditioning third gap i: shifted pair A'=A+[i≤A], B'=B0+[i≤B0]; deficit 2B0 reverse_count−A N equals respectively 2(A+1)(B0−A), A(B0−2A), A(B0−A) in three slot blocks. If middle negative then all A first slots present, and at most B0−A middle slots, combined reserve≥A(B0−A)(B0+2). Upper reverse ≤(A+2)/(2(B0+2)) immediate from the three shifted ratios.
+
+For fixed y literal gap i, other pair count N(K+[i≤K],L+[i≤L]) nonincreasing in i; hence P(y<x)≥min(r/B,1), r actual retained x rank, equality if B≤K,L. If K≤L,K≤B, factoring count into (K+[i≤K])(L+1+[i≤L]) and dropping latter decreasing factor gives P(y<x)≥(r+min(1,r/K))/(B+1) for r<B, equality if L≥B. The true d-after-v tail≥(L−s)_+/(L+2) follows restoring y,c first: shifts before retained v also shift d cap when s≤L, so actual count after v cannot decrease, denominator at most L+2. These are actual weighted triple free insertion probabilities, not independent chart approximations.
+
+Let D=sum actual reverse probabilities. Total raw score 2W(4−3D)+E_score, W actual triple count≥B·N(K,L). Extra y-first subfamily has y<x,y<c true and d<v at best, so E_score≤N(K,L)[1−3(K+1)/(2(L+1))] if K≤L, and ≤−N(K,L)/2 if K≥L. Thus suffices D≥4/3+max(E_score,0)/(6W) with strict margin or signed reserve. In high x r≥3 lower r to3.
+
+I independently checked every scalar branch of author1862:
+* B≤K≤L: exact middle sum ≥sqrt((B+1)/(L+2))+1/[2(L+2)] by AMGM. L≤8 secant sqrt((B+1)/10)≥.0636B+.4392 valid endpoints B3,8; added prefix ≥2sqrt(.1908)+.4892>1.36, extra≤1/54. B1/2 true prefix1 and the displayed larger inequalities correct (B1 E/W≤8/9). L9 true s≤8 gives tail≥1/11; secant .06B+.42 valid B3..8, combined >1.40, extra≤1/18; small B >1.56 correct.
+* B≥K≥L: both middle≥1/2 and prefix≥3/8, extra negative. Peak K with B,L≤K: use lower B/(2K), other ≥1/2. K≤8 AMGM≥.5+2sqrt(3/16)>4/3. K9,L≤8 improved second≥6/11; K=L9 true tail≥1/11; both strict. B≤3 trivial exact prefix1.
+* Valley K≤L≤B: middle≥1−(B−K)/[2(B+1)(B+2)]. K≤3,B≥4 prefix4/(B+1) recovers loss by B²−B−12≥0. K≥3 prefix improvement≥3(B−K)/[B²(B+1)] recovers loss for B≤7 via6(B+2)≥B²; B8 shortfall exactly at most(B−K)/2880≤5/2880. Final 1+3/B−5/2880>4/3+1/(6B) across B4..8. Small B prefix1.
+* Valley K≤B<L: exact middle loss (K+1)(L−B)/[2(B+1)(L+2)], exact prefix decreases in K, so minimize at K=B. L≤8,B4..7 lower1+3/B−(8−B)/20 decreases to 1+3/7−1/20>4/3+1/24. L9 adds real tail and lower1+3/B+(B−7)/22 decreases to B8 >1.42. Small B middle>.5 and prefix1. All six relative cap orders covered, fixed score J strictly negative. No reliance on cap-profile signs.
+
+## x2 low d cap or low v rank
+Independently restore d first at actual retained gap l. Remaining y,c free pair caps A=B+[l≤B], C=K+[l≤K], rr=2+[l≤2]. N=AC+min(A,C), H=m(C+1)−m(m+1)/2 counts y<c, m=min(A,C). Q=C(A−rr)_++(min(A,C)−rr)_+ counts x<y. Let M=min(C,l), Qd=AM+min(A,M) counts c<d, I=[l≤s]. Baseline2 J exact 6(Q+H+Qd)+(6I−16)N. Extra y-first count C (c after y); c<d count M, y<c true,x<y false,d<v=I, so exact extra3M+(3I−5)C. This rederives R(l) in1863 without approximation.
+
+For l>s I=0, Qd≤N, Q/N≤1−min(2/A,1), H/N≤1−(A+1)/(2(C+1)) if A≤C≤10, else H/N≤1/2. For A≥2 AMGM gives Q+H ratio≤2−2sqrt(2/22)−1/22<5/3 (A1 trivial). Thus whole row strictly negative, extra≤−2C. Consequently if s≤6 truncate actual d prefix to L′=min(L,s)≤6, prove that genuine prefix sum, then restore strictly negative omitted rows. This is legal same-price subset, not dropping actual positive weight.
+
+For L≤6 use s≥L for upper score (tail zero). Independently checked every scalar branch in1863:
+B≤2 exact prefix1, extra B1 ratio ≤1/2 by K≤2 gives(2/3)(7/11), K≥3 gives(L−5)/(L+2)≤4/11; all relative caps covered even L9, middle AMGM/≥1/2 strictly pays. B≥3:
+- B≤K≤L: B3/4 direct AMGM sqrt((B+1)/8)+1/16 with appropriate signed extra; B5 sole deficient K=L6 exact D=93/70, E_score=−21,W=280 fully pays; B6 K=L6 D=4/3 extra<0.
+- B≤L≤K: exact middle loss (L−B)(L+2)/[2(K+2)(L+1)]≤(6−B)/14; B3/4/6 enough; B5,L6,K≥7 loss≤4/63; K6 same prior exception. extra negative.
+- K≤B≤L: actual prefix exact, aggregate decreases in K, at K=B lower1+2/B−(6−B)/16. For true integers B3..6, difference from4/3 is (B−6)(3B−16)/(48B)≥0. (This is an integer scalar guard; not valid over every real B between 5 and6, so use this factor instead of an unqualified monotonic phrase.) K≥4 extra strictly negative; K≤3 improved lower1.25+(11/12)/(B+1)≥1.38095, correction <.032.
+- K≤L≤B: exact combined prefix+middle excess for K≥2 is (K+1)/[(L+1)(B+2)]·[2(L+2)/K+(B−L)/2]. Derivative in B sign K−4, hence K≥4 min B=L≥2/L. K2/3 min B8 then decreasing L to6 gives27/70,38/105 with signed thresholds clear. K1,L≥2 gives (B+2L+6)/[(L+1)(B+2)]≥26/70; K=L1 prefix4/(B+2)≥.4 and extra nonpositive.
+- L≤K≤B: middle≥1,B≤6 enough; B7/8 K≤6 exact lower1.5−4/(B+2)+2/B>4/3; K=B≥7 lower1.5−7/[2(B+1)]+2/B>4/3; K7,B8 remaining lower2−9/20−7/16+1/4>4/3. Extra negative. All real branches verified. These are scalar rank inequalities, not independent cap shape checks.
+
+## x2 high v actual two-donor match
+Author1864 signed margin D0−E_score/(6W)>7/6 for B≤7,K,L≤9, D0 omits last reverse. Each stated cap-order proof checked: B≤2 already stronger above; B≤K≤L B3/4 direct, B5..7 secant .057B+.453≤sqrt((B+1)/11), bound2sqrt(.114)+.453+1/22>1.173, extra≤1/300; B≤L≤K lower1−9/20+2sqrt(2/20)>7/6 and extra≤0; L≤B≤K middle≥1; valley K≤B≤L K≥5 lower1−9/22+2sqrt(2/22)>1.193 and extra≤1/180; K≤4 improved1+(5B+10)/[22(B+1)] plus extra≤1/18 yields>7/6; K≤L≤B and L≤K≤B middle≥1 with prefix≥2/7 pays. Thus raw score <W−6W P(v<d), and <−W when L≥7,s≤4 by exact tail.
+
+Now in true fixed exterior C′ and frozen x,z,u slots (x physical2), only potential source debts have s≥7,L≥7 by previous low theorem. If v before z, rank s=physical+1, so v physical6 and z,u at≥6; d physical≤5 then sees only x retained and L≤6, contradiction. Hence v after z, s=physical+2, only true v physical5 or6, at most one each (u later and x,z earlier). If z physical6, same contradiction L≤6; z≤5 and y before z implies B≤6. True donor1 v immediately after x in physical2 before z if tied; donor2 after z there if same gap2, else physical3 before z if tied. Both genuine x<v<u and satisfy all true exterior caps (source v≥5, no lower release). Both have s≤4, preserve or increase true y before-z cap and c,d caps (moving v earlier increases prefix counts at their actual deadlines), so B≤7,K,L≤9, L_d≥L_s≥7, W_d≥W_s. Each charged source <W_s and each donor <−W_d; at most two sources matched injectively to these two distinct early donors. Different frozen x,z,u/C′ groups disjoint, donor never itself charged. Any unused rows negative by low theorem. Exact original a multiplicity still same formula (x remains late). Therefore all true x2 rows and debt groups have nonpositive total with strict reserve.
+
+Verdict: PASS actual high-x OR, strict analytic. Together independent x1 audit and root endpoint checks, full actual tag49 joint62 has common fixed J and true exhaustive x-slot OR. Source-group mapping/grade remains separate for root and curator.
+
+# Independent audit: actual tag49 joint62 x=physical1 subdomain — mathematical PASS
+
+Author full receipt 1873, actual primary1322; component sources 1866,1869,1870,1871,1872; root separately independently recomputed 1867/1868 endpoint identities. The fixed common price throughout is J=Sxy+Syc+Scd+Sdv, all true originally assumed strong comparisons x→y→c→d→v→z→u. No local change of score or directions. This audit checks x physical1, not yet high x. Ordinary symbolic polynomial identities are proved from literal rank products; no finite cap-profile sign verdict.
+
+## 1. Actual guard and exact restored weight
+B graph x<v<u, x,y<z<u, x first among retained x,v,z,u (v incomparable z). Two actual zero C-mins c,d, every actual C above a,b, every B private above b and incomparable a; no C below B; c,d incomparable every private B and each other. Freeze true C′ with both selected zeros removed and all other actual exterior names retained. Physical slots before each C′ and terminal. Actual degree bounds from source joint [5,4,4,5,6,3,3] give conservative physical caps y6,v6,z7,u8,c5,d5. Direct full degree count even gives one smaller (B internal plus a,c,d; true C′ missed count plus terminal), so loose author domain is valid. Fix x=1,z,u slots and real order x<z<u. Restore v after x before u, allowed literal ranks s=2..T, T≤8 (v physical≤6 and only x,z earlier retained labels before its deadline/u). Before v, y requires y<z, so B0≤7 (physical≤6 plus only x before z), ≥2; c,d zero caps K0,L0≤8 (physical≤5 plus 3 retained B), ≥n0+1 where n0 counts retained x,z,u initial. Restoring v shifts exactly B=B0+[s≤B0], K=K0+[s≤K0], L=L0+[s≤L0], n=n0+[s≤n0+1]. This is literal rank insertion. If z initial B0=2 exactly; n0=2 then T≥3 because both v ranks2,3 before late u legal, n0=3 then u initial and ranks2,3 ONLY. All true outside C′ words with positive weight kept.
+
+The a-restoration count is exactly 2+min(n,min(c,d)−1)+[y initial and literally before both zeros]. Baseline 2 = before/after b; other a positions after actual initial B and before first actual C (c,d or first C′). The retained-B extra count is split by cuts j=1..n. A cut requires both c,d after retained j, so their caps shift j. y in first j slots before that cut yields min(B,j) choices, first before x and others after; y after cut gives free triple shifted. For y itself as extra initial name, i=1..min(B,n+1), c,d must literally after it, giving shifts i−1. This independently gives exactly 1866 cut formula, including the shifts of d-before-v threshold and all same-slot orders. No factor is an induced-poset probability substitution.
+
+## 2. Independent short rank algebra
+For free pair caps A,D, N=AD+min(A,D), H=∑_{i=1}^{min(A,D)}(D−i+1), Q=N−H. For free triple with sorted numerical caps a≤b≤c, retaining actual names, W=a(b+1)(c+2). Reverse pair counts for sorted ranks (1,2),(1,3),(2,3) are a(a+1)(c+2)/2, a(a+1)(b+2)/2, a(b+1)(b+2)/2 respectively (restore in increasing caps, true rank after each insertion). First-retained-before counts for rank1,2,3 role are (b+1)(c+2),(a+1)(c+2),(a+1)(b+2). Let R be sum of actual c<y and d<c counts, Y first-x-before-y reverse count (=y before first retained point), D first-d count. For fixed retained v rank s, d-before-v triple count also independently follows by restoring d first: with n=min(L,max(0,s)), pair base N(B,K), m=min(B,K), M=max(B,K), exact
+D_s=nN+min(n,m)(B+K+2)+[min(n,M)−min(n,m)]m.
+This is just summing N(B+[j≤B],K+[j≤K]) over genuine d slots j≤n. Thus U=W−3R+3D_s, V=U−3Y, pair E=−2N−3Q+3N(K,min(L,max(0,s))). These are independent elementary products sufficient to reproduce every polynomial below; no interpolation or sign scan. In particular D_s=sD if s≤all caps.
+
+## 3. n0=1, after-d and before-d row switches
+For s≥3 n=1. Combining exact cuts when d<v forced yields
+F∞=8W+4W′−6Y−6R−3R′+N+5N′−3Q−6Q′,
+where primes subtract1 from all caps and pair counts use c,d. This follows from baseline2V, retained cut j1 E′+U′, initial-y cuts E and E′+3N′. I independently substituted sorted cap products into this expression for all actual role order symbols of 1869; the four relevant after-d common base/slope expressions agree coefficient for coefficient. For d middle, F∞ affine in high gap c; common base P(a)=−17+47a+57C2(a)+18C3(a), with actual positive b terms as in source. If a=b=0 slope −9 or−7; otherwise base positive, so a positive row cannot go negative upon high cap decrement. For d smallest the common base and two slopes in 1869 exactly recovered. Their stated scalar checks are correct: a0 discriminant quadratic −80+(51/2)b−(15/2)b²<0; a1 b≥3 bound18+29b−12b²≤−3, exceptional b2,c3→c2 reaches zero only when largest cap drops, thus no later drop; descending positive ranges b0,c≤1 or b1,c0; a2 ascending b4,c1 sole extra positive at old max9 which cannot switch at s≤8; descending ranges b0 all,b1≤2,b2≤1,b3c0, true middle shift maps last to b2c1 score1. Tied drops c0 remain positive by same base. a3 bound292<313 and a≥4 bound573<585 valid. These are elementary parameter ranges, not cap sign tables.
+
+For d after v, restore d first at actual gap j>s. Remaining y,c caps A=B+[j≤B], C=K+[j≤K]; attached weight total T(A,C)=3N(A,C)−A+2C−2: baseline2N; retained-x cut N−(A+1); initial-y cuts C and C−1. Hence F_s=F∞−3∑_{j>s}T(...). At rank switch s−1→s, dropping caps old exactly s and new s−1, all others ≤s−2 or≥s+1. Dropped equal block consecutive in sorted caps; d never below block before its boundary. Exact gain is ΔF∞+3T(B+[s≤B],K+[s≤K])+3D_tail. If d drops, D_tail=0. Else only y drop: each later j changes N by K+[j≤K] and additional1 iff K>s, so D_tail=(L−s)(3K+3[s≤K]−1)+3(min(K,L)−s)_+. Only c drop analogous (L−s)(3B+3[s≤B]+2)+3(min(B,L)−s)_+; both drop N change2s and T change6s+1. These are exact real sums.
+
+I independently substituted the ordinary products from §2 into this Δ formula, using each of six actual equal-block positional types [0,0],[0,1],[0,2],[1,1],[1,2],[2,2] and retaining role indicators. Every polynomial coefficient in the six compact common identities of 1870 agrees with direct expansion (symbolic polynomial comparison, not numerical cap-profile evaluation). The inequalities are uniform: old max≤9 and s≤8 imply gap-sum bounds ≤4; six lower signs respectively ≥254−3c(a+b), ≥211−3C2(a), ≥175+36a, ≥70−3a(b+c), ≥62−3C2(a)−6ab≥20, ≥30−3ab≥18. All positive. If no cap drops, actual d-before-v threshold increases, so row weakly increases. After d, above analysis precludes positive→negative, with possible terminal zero as described. Consequently from s3 onward sign cannot turn + to −. Prefix extrema occur at first or last; n0=1 initial F2 separately negative, final T8 endpoint independently checked by root (1867/1868), so every numerical/actual T-prefix negative. Virtual T8 only envelope, never treated as real donor.
+
+## 4. n0=1 first-row F2 exact
+For s2, n2, all shifted caps≥3. Let subscripts j shift all caps down j. With W_j,R_j,Y_j,D_j,N_j,Q_j defined above, exact cut formula gives
+F2=2W0+W1+W2−6R0−3R1−3R2−6Y0+12D0+3D1−2N0−N1−3Q0−6Q1−9Q2+12K+6.
+Derivation: baseline2V0; cuts j1 E1+U1, j2 2E2+3N2+U2; initial-y cuts E0,E1+3N1,E2+3N2, with d thresholds2,1,0. Use D_s=sD and pair prefix count N(K−j,s−j)=(s−j)(K−j+1). Cancellation gives exactly displayed expression. Substitution of §2 products with sorted caps 3+a,3+a+b,3+a+b+c independently reproduces every role-indicator coefficient in1871 (all six role assignments as symbolic identities). All terms nonpositive except ≤4abc; true sum≤6 -> abc≤8, margin≤−145. No per-profile sign check.
+
+## 5. n0≥2, all exact row sums and switches
+For n0=2, B0=2 exactly, s2 has B3 and s3 B2, zeros shifted K0+1,L0+1 and n3. For n0=3, same two literal s2/3 with n4; NO other true slots because u initial. With a=min(K0,L0)−3 (or−4 for n0=3), b=|K0−L0|, substituting §2 and cut formula gives both G3 and both n0=3 combined expressions in1872 exactly. A direct expression for independent reproduction when B≤K,L, s≤K,L is D_s=s[N(B,K)+B+K+2] if s≤B, else sN+B(K+s+2). Pair E uses N(K,s)=s(K+1) for positive s≤K. Thus all early cuts are polynomial, with U=0 if shifted y cap≤0. I independently expanded both numerical cap-role orders using these products and checked all differences identically zero. No evaluation at individual cap profiles. G3 and n0=3 formulas coefficient-wise negative.
+
+For s≥4 n2,B2. Exact F∞ from cuts becomes
+8W0−6R0−6Y0+4W1−3R1+N0−3Q0+5N1−6Q1+5N2−6Q2;
+ordinary products independently yield F∞=18+55q+20C2(q) ±r-times (49+25q or14+5q) as stated in1872. For d gap j>s, both initial x,z cuts count N−3 and N−6, initial y cuts C and C−1; baseline2N. Summing gives4N−10+2C=10C−2, so tail exact
+F_s=F∞−3[(10K−2)(L−s)_+ +10(min(K,L)−s)_+].
+This also gives G8 directly without profile scans: if K0≤L0, split s=4..K0 (both shifted K0+1,L0+1), K0+1..L0 (K0,L0+1), L0+1..8 (both unshifted); if reversed swap boundaries. Each tail segment either identically0 or interval length times (cap−average endpoints). Add G3. Independent symbolic multiplication produces precisely both G8 polynomials in1872; ascending bound 121b−84C2(b)≤158, descending coefficient-negative. No enumeration. Four actual switches: K drop,L high gives ΔF∞=−11+5q−25r, tail+30s+24+30r; L drop,K low gives −49−25(K−3) +30K−6; L drop,K high gives −44−25q+5r +30K+24; both drop gives −35−20(s−3)+30s+24. These simplify to same positive expressions in1872. After d only K can drop if larger, which improves descending F∞. Thus no positive→negative; prefix T∈[3,8] max at G3/G8 both negative. n0=3 only two early rows already proved. This completes actual x1 OR.
+
+**Verdict: PASS mathematical strict analytic x1 subdomain of original tag49 joint62**, conditional source family true guards and common J. Root independently checked large endpoint identities. No old count by this audit. High x subdomain separate independent review requested.
+
+Independent endpoint reconstruction. Source 1866 literal a-cut formula and 1865 effective rank pair ratios used directly to construct all polynomials with exact rational algebra; not using discovery data or fitting. Sorted true base caps 2+a,2+a+b,2+a+b+c; actual roles y,c,d retained. For each of six actual role assignments, compute F_s with B,K,L shifted by 1 for each base cap≥s; use sorted triple W=∏(a_j+j−1), exact pair reverse rank formula, real retained v rank update (add1 if cap earlier, otherwise factor1+1/b_j). Real early v s=2 has n=2 and shared early cut sum; s≥3 n=1 and piecewise true rank segments [3,low],[low+1,mid],[mid+1,high], then virtual late segment where d<v always. Exact closed symbolic summation yields G0 at high and G8=G0+(8−high)F_late. Independently compared resulting polynomial to 1868 appended shared role remainder identities for G0/G8; all 12 polynomial differences identically zero (6 roles × endpoints). No per-cap sign scan or numerical interpolation. Analytic signs in 1867/68 all verified: lower b coefficient can be positive only c5,b≤1 and paid by constant; a/P0 bounds by real b+c≤5, higher a coefficients as presented; Q8d margin≤−93, Q8o sign via b≥2 bc≤9, b1 c≤5 and a>0 b+c≤5 quadratic maximum. Full root PASS for endpoints on stated actual n0=1 OR; does not by itself sign row switch or n0≥2, assigned to 1411 independent. All twelve differences vanish identically; the other rank switch and initial-z proofs are supplied separately.
+
+### Supporting exact rank derivations
+
+#### 1862 — tag49 joint2 three true prefix rank ratios, high x conditional theorem
+
+Original source1322 both actual zero C-minima c=5,d=6 in same residual slot2, fixed actual path x→y→c→d→v→z→u, graph x<v<u,x,y<z<u. Full actual C′ retained (both zero markers real, incomparable all B, selected strong c→d fixed once). Use fixed J=Sxy+Syc+Scd+Sdv (four actual original strong directions). Original source joint62, no group credit here yet. Prove physical x≥3.
+
+Freeze actual retained x,v,z,u word, x rank r≥3,v rank s≤8. Restore actual y,c,d independently in true prefix gaps B,K,L, respectively, B≤8,K,L≤9 (y physical cap≤6 and at most x,v precede true fixed z; c,d cap≤5 and four retained B). Include all literal ties among three restored labels (same-gap all six orders). All actual y before z constraint is exactly its prefix cap B. As x late, a before x always and a multiplicity is baseline2 plus one iff y gap1 and literal before c,d. In this extra subfamily, c,d have exactly usual free pair counts N(K,L)=KL+min(K,L), y first; raw J extra≤N(K,L) and more sharply, if K≤L, extra normalized score
+E_score/N(K,L) ≤1−3(K+1)/(2(L+1)),
+since Sxy=−2,Syc=1,Sdv≤1, and true pair P(d<c)=(K+1)/(2(L+1)). If K≥L, extra≤−1/2 per extra order. Let W be total baseline number of triple restorations, so W≥B·N(K,L).
+
+## General true prefix rank facts
+For two actual prefix free labels caps A≤B0, ordinary pair reverse probability = (A+1)/(2(B0+1)); with one extra independent prefix label cap C0, conditional on its real gap i the other caps shift A'=A+[i≤A],B'=B0+[i≤B0]. Ordinary reverse count =A'(A'+1)/2, total N(A',B'). Hence reverse probability≥A/(2B0): the weighted deficit 2B0·reverse_count−A·N, over i≤A, A<i≤B0, i>B0, respectively 2(A+1)(B0−A), A(B0−2A), A(B0−A). If middle negative, it occurs at most B0−A slots and all A preceding slots present; combined reserve ≥A(B0−A)(B0+2). This is true actual prefix transfer, no independence approximation. Upper reverse probability ≤(A+2)/(2(B0+2)) by each conditional shifted cap ratio. If C0≥B0, exact reverse probability equals (A+1)/(2(B0+1)): weighted correction against this ordinary ratio in first/middle blocks is (A+1)(B0−A),−A(A+1), and cancels over A and B0−A slots; beyond B0 zero. If C0≤A, exact reverse=(A+2)/(2(B0+2)). If A≤C0≤B0, exact reverse=(A+1)(C0+2)/(2(C0+1)(B0+2)) by the same conditional count. Reversal symmetry handles cap order opposite. In particular comparison towards later cap has probability≥1/2 (or lower reverse≤1/2); equality when caps equal.
+
+For actual y prefix position weighted by other two free labels, fixing its true gap i leaves count N(K+[i≤K],L+[i≤L]) nonincreasing i. Hence P(y<x)≥min(r/B,1), and if B≤K,L exact r/B clipped. If K≤L and K≤B, write weight (K+[i≤K])(L+1+[i≤L]); discarding the latter decreasing factor makes y no earlier, so if r<B,
+P(y<x)≥(r+min(1,r/K))/(B+1).
+When L≥B that is exact. Actual d-after-v probability≥(L−s)_+/(L+2): restore y,c first, then actual d uniform prefix; other two restored names shift v rank and d cap, but cannot decrease original number of gaps after v. All statements hold for arbitrary rank caps, no fixed width.
+
+## High x deficit proof, all cap relative orders
+Let D=P(y<x)+P(c<y)+P(d<c)+P(v<d) under baseline triple law. Baseline mean raw J=4−3D. Since baseline factor2, suffice D≥4/3+max(E_score,0)/(6W). In particular extra correction≤1/(6B). We prove it for r≥3 (we may lower r to3 throughout).
+
+### B≤K≤L
+Exact middle deficits (B+1)/(2(K+1))+(K+2)/(2(L+2)), at least sqrt((B+1)/(L+2))+1/(2(L+2)) by AMGM. If L≤8 and B≥3, secant lower sqrt((B+1)/10)≥0.0636B+0.4392 for B3..8 (endpoints0.630 and0.948 both below true square roots). Thus D≥2sqrt(3·0.0636)+0.4892>1.36. Actual extra correction here ≤max(1−3(B+1)/(2(L+1)),0)/(6B)≤1/54 for B≥3,L≤8, hence threshold<1.352. For B2, y prefix1 and bound≥1+sqrt(3/10)+1/20>1.59, pays extra≤1/12. For B1, prefix1 and bound≥1+sqrt(2/10)+1/20>1.497; E/W=K(L+1)/[(K+1)(L+2)]≤8/9 (B smallest), extra≤4/27, threshold<1.482. If L9, additional tail deficit≥1/11 since s≤8. For B≥3 use sqrt((B+1)/11)≥0.06B+0.42 (secant lower endpoints0.60/0.90), giving D≥2sqrt(0.18)+0.42+1/22+1/11>1.40; extra≤1/18. B1/2 exact prefix1 with same AMGM +tail gives >1.56 and correction≤1/6. Done.
+
+### B≥K≥L and B≤K,L≤K
+First case both middle deficits≥1/2, extra≤0, D≥1+3/8>4/3. In second (peak K), reverse lower B/(2K) for c<y and at least1/2 for d<c; extra≤0. If B≤3 prefix1 suffices. For B≥3,K≤8, D≥1/2+3/B+B/16≥1/2+2sqrt(3/16)>4/3. If K9 and L≤8 then d<c≥1−10/22, giving D≥6/11+2sqrt(3/18)>4/3. If K=L9 add tail≥1/11 instead, again strict.
+
+### Valley K≤B,K≤L; first L≤B
+Here d<c exact (K+1)/(2(L+1))≥(K+1)/(2(B+1)) since third y cap≥L. c<y≥1−(K+2)/(2(B+2)), so their sum≥1−(B−K)/(2(B+1)(B+2)). If B≤3, prefix1 suffices even extra≤1/6. For B≥4 use r=3. If K≤3, prefix≥4/(B+1); its improvement beyond3/B is (B−3)/(B(B+1)), which dominates the deficit loss since 2(B−3)(B+2)≥B(B−1) equivalent B²−B−12≥0. Thus D≥1+3/B. If K≥3, prefix improvement r(B−K)/(K B(B+1))≥3(B−K)/(B²(B+1)). For B≤7 this dominates loss because6(B+2)≥B². For B8 it falls short by at most (B−K)/2880≤5/2880. Thus uniformly D≥1+3/B−5/2880 (the tiny correction only for B8), which exceeds4/3+1/(6B) on B4..8; compare B8 worst1.373 vs1.354. Good.
+
+### Valley K≤B<L
+Exact c<y deficit =1−(K+1)/(2(B+1)) (third d larger cap); exact d<c=(K+1)(B+2)/(2(B+1)(L+2)) (middle third-cap formula). Sum=1−(K+1)(L−B)/(2(B+1)(L+2)). Also prefix exact (r+min(1,r/K))/(B+1) if r<B. With r3, combined expression decreases in K≤B, so lower at K=B gives D≥1+3/B−(L−B)/(2(L+2))+tail. For B≤3 true prefix1 and middle sum strictly greater than1/2 (loss≤(L−B)/(2(L+2))<1/2), so total D>3/2≥4/3+1/(6B), enough. For B4..7,L≤8, lower≥1+3/B−(8−B)/20, decreasing in B through7; min1+3/7−1/20=1.37857, greater than4/3+1/(6·4)=1.375. For L9 add tail1/11, giving lower1+3/B+(B−7)/22, decreasing through B8, min1+3/8+1/22>1.42. This covers all genuine cap orders.
+
+Thus every true retained word physical x≥3 has negative fixed score, from triple-prefix order-statistic inequalities and simple scalar complement. High rank theorem uses only B≤8,K,L≤9,s≤8; all formulas are width/degree-independent once the numerical cap inequality holds. Physical x2 and x1 remain; no joint62 source credit.
+
+---
+
+#### 1863 — joint2, x physical rank2, d prefix ≤6 (partial)
+
+Keep exactly the actual source and fixed score of 1862, J=Sxy+Syc+Scd+Sdv. Freeze the true x,v,z,u retained word. In this note r=2, B≤8, K,L≤9. Denote by W the ordinary triple-restoration count; E=N(K,L)=KL+min(K,L). The raw weighted score is 2W(4−3D)+E_score, where D is the sum of the four reverse probabilities as in 1862. We may retain the signed extra score bound, not merely its positive part: E_score/E≤1−3(K+1)/(2(L+1)) when K≤L; E_score/E≤−1/2 when K≥L. W≥B E.
+
+## Fixed d slot reduction
+If actual d is restored at retained prefix slot l, set A=B+[l≤B], D'=K+[l≤K], rr=2+[l≤2], N=A D'+min(A,D'), m=min(A,D'), H=m(D'+1)−m(m+1)/2, Q=D'(A−rr)_++(min(A,D')−rr)_+, M=min(D',l), Qd=A M+min(A,M), I=[l≤s]. The exact raw contribution is
+R(l)=6(Q+H+Qd)+(6I−16)N+3M+(3I−5)D'.
+This is obtained by restoring d first, counting y,c free pair; Q is x<y, H is y<c, Qd is c<d, I is d<v. In the extra y-first histories the c<d count is M, y<c always, x<y false, d<v=I. This accounts for every true same-slot order exactly.
+
+For l>s, I=0 and Qd≤N; Q/N≤1−min(2/A,1). If A≤D'≤10, H/N=1−(A+1)/(2(D'+1)); hence for A≥2, (Q+H)/N≤2−2/A−(A+1)/22≤2−2√(2/22)−1/22<5/3. For A1, Q=0. If A≥D', H/N≤1/2 and Q/N≤1, again strictly <5/3. Extra term 3M−5D'≤−2D'. Thus each l>s contributes strictly negatively. It suffices to handle L≤6 with I=1 in every slot, which also covers all actual s≤6 by truncating the d-prefix then restoring the purely negative remainder.
+
+## Low d-prefix L≤6 (all cap orders)
+We upper bound by s≥L, so the final reverse deficit vanishes. For B≤2, first reverse deficit is 1. If B≤K≤L≤9, middle deficits ≥√((B+1)/(L+2))+1/(2(L+2)). For B1, extra E_score/W ≤ [K/(K+1)]·[L+1−3(K+1)/2]/(L+2)≤1/2: if K≤2 the expression ≤(2/3)(7/11), if K≥3 it is ≤(L−5)/(L+2)≤4/11. Thus threshold ≤17/12, exceeded by 1+√(2/11)+1/22. For B2 extra ≤1/12 in D and middle deficits >1/2 when B≤K≤L. If K≥L or K<B, a middle deficit is at least1/2 and first is1; threshold ≤1.5 (B1) or17/12 (B2), strict from the other middle term or negative extra. This argument works even L≤9.
+
+Now B≥3. For B≤K≤L≤6, exact middle deficits (B+1)/(2(K+1))+(K+2)/(2(L+2)) ≥√((B+1)/8)+1/16. For B3, add 2/3; extra correction ≤(1−6/7)/18 <.008. For B4, add1/2 and extra is negative. Both exceed4/3 plus appropriate correction. For B5 and K=5 or6, L=5 or6, the only potentially deficient combination is K=L6 (from the exact expression), D=2/5+3/7+1/2=93/70; its signed extra E_score=−21, W=280, gives strict negativity. B6 forces K=L6 and D=4/3, extra negative.
+
+For B≤L≤K, exact middle sum =1−(L−B)(L+2)/(2(K+2)(L+1))≥1−(6−B)/14. Add2/B. B3/4/6 yield ≥4/3. B5 only L6 critical: if K6 identical previous exception; if K≥7, middle loss≤4/63 and D>4/3. Extra always negative. These boundary substitutions use direct formulas, no independent coefficient sign checks.
+
+For K≤B≤L≤6, exact middle sum =1−(K+1)(L−B)/(2(B+1)(L+2)). Prefix deficit exact (2+min(1,2/K))/(B+1), so aggregate decreases in K and minimum at K=B gives lower 1+2/B−(6−B)/16≥4/3 on B3..6 (differentiate or compare B6 endpoint). If K≥4 extra negative. If K≤3 use min≥2/3 and loss≤(6−B)/(4(B+1)); lower 1.25+(11/12)/(B+1)≥1.38095, while threshold≤4/3+(1−3/7)/18<1.366.
+
+For K≤L≤B, exact middle sum =1+(K+1)(B−L)/(2(L+1)(B+2)). If K≥2, exact prefix deficit 2(K+1)(L+2)/(K(L+1)(B+2)). Thus prefix plus the positive middle excess equals
+(K+1)/( (L+1)(B+2) ) · [2(L+2)/K+(B−L)/2].
+It increases in B for K≥4, so minimum at B=L gives ≥2/L≥1/3; extra negative then. For K2 or3 it decreases in B and can lower-bound at B8; both respective expressions decrease in L, so at L6 yield27/70 and38/105. Extra correction ≤(1−9/14)/18 for K2 and (1−6/7)/18 for K3; both safely below the excess over1/3. For K1 and L≥2, exact expression is (B+2L+6)/((L+1)(B+2)), decreasing in B and L, so ≥26/70; extra correction ≤(1−3/7)/18<.032. For K=L1, prefix deficit=4/(B+2)≥.4, middle excess nonnegative, extra nonpositive.
+
+Finally L≤K≤B gives middle sum ≥1, enough for B≤6 when combined with 2/B. For B7/8 and K≤6 exact middle sum =2−(K+2)/(2(B+2))−(L+1)/(2(K+1))≥1.5−4/(B+2); adding 2/B gives >4/3. For K=B≥7 it is ≥1.5−7/(2(B+1)); add2/B. If K7,B8, L≤6 yields D≥2−9/20−7/16+1/4>4/3. Extra negative in every descending case.
+
+Therefore r=2 and L≤6, or actual s≤6, strictly excluded with this original fixed J. No grade/net count until complete x2 and x1 OR. All remaining potential debt resides in actual high v rank, to be paid by genuine early v donor, not a finite sign scan.
+
+---
+
+#### 1864 — joint2 x2 high v, universal signed rank margin and true two donors
+
+Same original fixed J and actual source guards as 1862/1863. This completes physical x2. No source net before x1.
+
+## Uniform signed margin lemma
+For three genuine free prefix restores with y cap B≤7, c cap K≤9, d cap L≤9, x retained rank2, define D0=P(y<x)+P(c<y)+P(d<c) in baseline triple law. Let W be total triple count and E_score the exact signed extra y-first contribution from 1862. Then
+D0−E_score/(6W)>7/6.
+Consequently raw fixed score at arbitrary retained v rank s is < W−6W·P(v<d), in particular below W always, and below −W whenever L≥7 and s≤4 (true reverse deficit≥(L−s)/(L+2)≥1/3).
+
+Proof. For B1/2 the stronger B≤2 argument of 1863 works for all L≤9; it includes the last reverse probability only as a nonnegative benefit, and therefore proves D0−E_score/(6W)>4/3. Take 3≤B≤7. Extra correction is always ≤1/(6B), is nonpositive if K≥L, and for K≤L is bounded by max(1−3(K+1)/(2(L+1)),0)/(6B).
+
+If B≤K≤L, exact middle sums give D0≥2/B+√((B+1)/11)+1/22. For B3 or4 this directly exceeds 7/6+1/(6B) (B4: .5+√(5/11)+1/22>1.219>29/24). For B5..7, use the concave square-root secant √((B+1)/11)≥.057B+.453 (at B5 .738≤√(6/11), at B7 .852≤√(8/11)). Then D0≥2√(.114)+.453+1/22>1.173; extra≤1/300 since K≥5 and L≤9, proving claimed strict threshold.
+
+If B≤L≤K, exact middle sum ≥1−(9−B)/20 as in 1863, hence D0≥1−9/20+2√(2/20)>7/6; extra nonpositive. If L≤B≤K, exact middle sum is 1+(B+2)(B−L)/(2(K+2)(B+1))≥1, and D0≥1+2/7, extra nonpositive.
+
+If K≤B≤L, the exact prefix and middle formulas from 1863 give D0≥1+2/B−(9−B)/22 by minimizing at K=B. This lower bound ≥1−9/22+2√(2/22)>1.193. For K≥5 the extra correction≤.1/(6B)≤1/180, so enough. If K≤4, use exact prefix ≥(2+1/2)/(B+1), middle loss≤5(9−B)/(22(B+1)); thus D0≥1+(5B+10)/(22(B+1))>1+5/22. Extra≤1/18, giving >7/6. For K≤L≤B exact middle sum≥1, prefix≥2/7, and extra≤1/18. For L≤K≤B both middle deficits≥1/2; again prefix≥2/7 and extra nonpositive. Every cap order proved by one algebraic inequality; no finite family sign checks.
+
+## Actual source matching
+In x physical gap2, retain the true exterior C′ word and physical placements/order of x,z,u; move only true v, whose sole lower B is x and whose only upper B is u. All actual C′ impose upper prefix caps, not a lower release (the original B-side is above a,b). Thus any v earlier than a legal placement, still after x, is legal.
+
+By 1863 only source debts need consider s≥7 and L≥7. If v precedes z, s≥7 implies v physical6 (s=6+one preceding x); z and u then physical≥6, and d physical cap≤5 gives L≤6 (only x can increase its cap), contradiction. Therefore v follows z. Its retained rank is physical gap plus two, so the only potentially charged true words are v in physical gap5 or6 after z, at most one of each in the frozen x,z,u word (u follows v). Also B≤6: y cap physical≤6 (its actual before-z deadline truncates at z physical≤6), and the only earlier retained B influencing y's prefix is x; if z physical6, v after z in gap6 then L≤6 because d cap5 sees only x. Hence in the charged cases z physical≤5 and B≤6. K,L≤9.
+
+Construct two distinct genuine donor words:
+1. Insert v immediately after x in physical gap2, before z if z shares that gap.
+2. If z is in physical gap2, insert v immediately after z there. Otherwise insert v in physical gap3 before z if z shares gap3.
+These retain exact x,z,u positions and satisfy x<v<u (original charged v physical≥5, so u physical≥5). Donor retained v ranks are ≤4, all caps increase by at most one or stay unchanged; specifically, moving v earlier cannot shrink y's before-z prefix, and cannot shrink either zero's true prefix. Thus B_d≤7, K_d,L_d≤9, L_d≥L_s≥7. True triple counts W_d≥W_s since W is monotone in the three caps. The signed extra factor in both words is the same formula, because x remains physical2. The universal margin lemma gives each charged source F_s<W_s and each donor F_d<−W_d. Match the at most two source placements injectively to the two donors. Hence all positive source debt is more than paid. No double payment because frozen C′, x,z,u determine the source/donor group uniquely; the two early donors are not themselves charged. All other words have strict negative score by 1863. This covers all true x2 words. No local direction choice; J never changes.
+
+---
+
+#### 1866 — x1 true initial-a weighting exact cut decomposition (not yet sign theorem)
+
+Original fixed J=Sxy+Syc+Scd+Sdv, source1322, unchanged from1862–64. Freeze physical x1,z,u and actual C′, include v at its actual retained rank s. Let n be the number of x,v,z,u in physical gap1 (x first retained). Let B,K,L be actual prefix caps for y,c,d relative to retained x,v,z,u. Real y before z is included in B. The exact weight per restored word is
+2 + min(n,min(c,d)-1) + [y gap≤n+1, y literally before both c,d].
+Indeed a can lie in either baseline before-first position, or after any physically initial B label before the first C zero; no other actual a slots are allowed. Here c,d are true retained-slot coordinates, so the middle term counts initial retained B, and the final term counts initial y. All actual tie orders retained.
+
+Write N(A,D)=AD+min(A,D), zero if either cap≤0; H(A,D)=m(D+1)−m(m+1)/2, m=min(A,D), the ordinary count c<d with c cap A,d cap D. Set
+E(A,D,S)=3H(A,D)+3N(A,min(D,max(0,S)))−5N(A,D).
+This pair score is exactly the raw fixed J sum when y<x and y before both c,d (x<y false, y<c true). When y>x and before both zeros add3N(A,D). Define W_3(A,B,C) by the sorted cap product of1865, zero if some cap≤0. Define U(B,K,L;S) as ordinary triple raw score when x<y is forced and v retained rank S: U=W_3·[4−3(P(c<y)+P(d<c)+P(v<d))]. All these probabilities are exact effective-length and true retained-rank formulas in1865; for S≤0 take P(v<d)=1. The ordinary raw triple score V(B,K,L;S)=U−3 W_3 P(y<x) with x retained rank1.
+
+Then exact signed whole restored word score for fixed v rank s is
+2V(B,K,L;s)
++ Σ_{j=1}^n { m_j E(K−j,L−j,s−j) + 3(m_j−1)_+ N(K−j,L−j) + U(B−j,K−j,L−j;s−j)}
++ Σ_{i=1}^{min(B,n+1)} { E(K−i+1,L−i+1,s−i+1) + 3[i>1] N(K−i+1,L−i+1) },
+where m_j=min(B,j). For the first sum cut after the j-th initial retained B, c,d must both occur in later slots (>j): y early (m_j actual slots, first y before x and remaining after x) gives a free c,d pair; y late means all three caps shift by j and x<y forced. For last sum y itself is initial before both zeros, so c,d can be in its slot after literal y or later; all c,d caps shift i−1 and d-before-v threshold shifts identically. This counts the exact additional multiplicity via genuine cut terms, not modified comparison probabilities.
+
+Finally prior to restoring v let B0,K0,L0 be prefix caps with x,z,u retained and let T be actual v upper rank cap (actual before u), all in the retained word. The allowed v slots are exactly s=2..T (after x rank1). For each s the exact shifted caps are B=B0+[s≤B0], K=K0+[s≤K0], L=L0+[s≤L0]; n=n0+[s≤n0+1], where n0 counts x,z,u initial. The complete true group score is the sum of the displayed expression over s=2..T. This removes conditional comparison selection and retains same original fixed J. For n0=1 the relaxed domain B0=2..7,K0,L0=2..8,T=2..8 is diagnostically strictly negative everywhere, without any additional true cap conditions, but this is NOT a strict proof; a uniform analytic sign argument remains. For n0≥2 the literal z initial forces much smaller true y cap, and actual n0=3 forces u initial, to be handled separately.
+
+---
+
+#### 1867 — x1, one initial retained x, ascending four caps (partial sign theorem)
+
+Same actual source/J as1866. Here n0=1 and 2≤B0≤K0≤L0≤T≤8, with B0≤7, all true caps. Put a=B0−2,b=K0−B0,c=L0−K0, t=T−L0. All nonnegative integers with a+b+c+t≤6. Write C_j(x)=binom(x,j). In 1866 sum s over blocks s2, 3≤s≤B0, B0<s≤K0, K0<s≤L0, L0<s≤T. On final block all caps unshifted and d<v automatically; therefore raw G affine in T on [L0,8]. We prove both endpoint expressions negative.
+
+## Exact common polynomial endpoints
+Expanding the 1866 formula using ordinary sums of powers on the four earlier rank segments gives the following binomial-basis identities. These expressions are shared rank sums, not indexed actual profile verdicts. At T=L0:
+G0 =
+−177−71c−6C2(c)
++ b[−215+9c+16C2(c)] + C2(b)[−117+8c]−24C3(b)
++ a[−467−19c+23C2(c) + b(−133+72c+15C2(c)) + C2(b)(31+21c)+18C3(b)]
++ C2(a)[−464+19c+12C2(c)+b(−31+24c)+18C2(b)]
++ C3(a)[−210+9c]−36C4(a).
+At T=8:
+G8 =
+−279+66c−54C2(c)
++ b[−43+34c−24C2(c)] + C2(b)[−115−48c]−72C3(b)
++ a[−215+70c−57C2(c) + b(37−14c−9C2(c)) + C2(b)(−64−18c)−27C3(b)]
++ C2(a)[−330−73c−18C2(c)−149b−36bc−54C2(b)]
++ C3(a)[−327−54c−81b]−108C4(a).
+The identities can be checked by symbolic substitution of 1866 ordinary pair N,H and effective-rank triple moments (equivalently integer polynomial summation on these named rank blocks), not by testing cap profiles. For independent audit: t above L0 has coefficient given by the n1, d<v true row at shifted caps B0,K0,L0, and G8=G0+(6−a−b−c) times that row. No finite sign table is used below.
+
+## Uniform analytic signs
+For G8, first bracket ≤−201 since 66c−54C2(c) is a concave quadratic with integer maximum78 at c2. Next b coefficient −43+34c−24C2(c)≤1 (integer maximum at c2), so b contribution≤6. In the a bracket, 70c−57C2(c)≤83 (integer maximum at c2), and b(37−14c−9C2(c))−64C2(b)≤37 (integer maximum at b1), all other terms negative. Thus a bracket≤−95. All higher-a brackets evidently negative; G8≤−195.
+
+For G0, if b>0 then c≤5; first b coefficient≤−10, by increasing quadratic max at c5. Its higher b brackets negative. The constant first line negative. If a>0 then b+c≤5. In the a bracket:
+* b=0: first term ≤−332 (convex quadratic maximum c0 or5).
+* b=1: c≤4, the whole bracket including the b term is −600+53c+38C2(c), increasing in c and ≤−160.
+* b=2: c≤3, the whole bracket is −702+146c+53C2(c), increasing and ≤−105.
+* b≥3: c≤2. If c2, necessarily b3, and exact bracket −482+26b+73C2(b)+18C3(b)≤−167. If c≤1, coefficient of b≤−61, first negative≤−467, C2(b) coefficient≤52, C3(b)≤10; b≤4 if c1, yielding upper −467−183+312+72<0 (for c0 b may5, but coefficient of b≤−133 and C2(b) coefficient31, so −467−399+310+180<0). This uses only three actual line-count regimes and convex/monotone scalar sums.
+If a≥2, b+c≤4; higher bracket C2(a): first ≤−316, b(−31+24c) ≤96 (since bc≤4 and subtract nonnegative), 18C2(b)≤108, so strictly negative. C3(a),C4(a) clearly negative. Hence G0<0. Affine T interpolation proves the entire ascending-four-caps guard.
+
+This is partial only. It handles no original source group until all permutations of actual y,c,d,v cap order and n0≥2 are proved. The identities are new rank sums from 1866, not already reviewed; independently reconstruct algebra before signing, especially ties and low B0=2.
+
+---
+
+#### 1868 — x1, n0=1, v actual largest prefix cap: six role orders under common analytic envelope
+
+Same actual fixed J/source/true cuts as1866. Sort only the numerical three caps of y,c,d as A=a+2, A+b, A+b+c, retaining actual labels in all comparisons; v true cap T≥A+b+c and T≤8. There are six true role assignments, not six changes to the original directions. As in1867, G affine in T beyond largest other cap because d<v always in each late restore row. Write G0,G8 for T=A+b+c or8. The ascending role assignment base polynomials P0,P8 are precisely 1867.
+
+The following common envelopes follow by expanding the 1866 cut formula on the sorted numerical rank blocks. For audit clarity the differences are grouped by actual role order: p means the actual titles y,c,d when listing the three sorted caps (012 ascending, 021 y,d,c, 102 c,y,d, 120 c,d,y, 201 d,y,c, 210 d,c,y). No score directions are swapped.
+At lower T endpoint all six satisfy
+G0 ≤ P0 +24 b+31 C2(b)+9 C3(b).
+This is an exact polynomial-coefficient domination: the only positive difference monomials of G0−P0 in any role assignment are b,C2(b),C3(b). For 021 all differences are nonpositive; for 102 and120 the three positive coefficients are 24,31,9; for201 and210 they are 6,22,9. All other difference terms are nonpositive binomial products. These follow by the same rank-block expansion as1867; use actual p in the pair-expectation formulas, not a chosen new path. For upper T8 endpoint, if d bears largest of three caps (012 or102), take the common polynomial
+Q8d = −279+66c−54C2(c)
+ + b[−39+34c−15C2(c)] + C2(b)[−100−30c]−45C3(b)
+ + a[−215+70c−57C2(c)+b(37−14c−9C2(c))+C2(b)(−64−18c)−27C3(b)]
+ + C2(a)[−330−73c−18C2(c)−149b−36bc−54C2(b)]
+ + C3(a)[−327−54c−81b]−108C4(a).
+Here 102 differs from P8 positively only by 4b+9bC2(c)+15C2(b)+18cC2(b)+27C3(b), with other changes nonpositive. If d does not bear largest numerical cap (021,120,201,210), a common upper envelope is
+Q8o= −279−104c + b(−39+37c)−73C2(b)
+ + a[−215−53c+b(37+10c)−64C2(b)]
+ + C2(a)[−330−40c−149b−9bc−18C2(b)]
+ + C3(a)[−327−27c−54b]−108C4(a).
+These are deliberately loose common coefficient dominations, not per-profile score sign tables. The only potentially positive coefficients among these four role-polynomials are bc, ab, abc; their common upper coefficients are 37,37,10. The remaining negative coefficients are bounded by the displayed unified envelope; pure c² and other omitted terms are ≤0. This last algebraic domination needs independent symbolic verification from1866 before use. It is separate from the analytic sign below and can be written directly as a common polynomial inequality for each of four actual rank orders.
+
+## Single analytic envelope signs
+Lower T envelope differs from P0 only in pure b terms. b coefficient now −191+9c+16C2(c). If b>0 then c≤5. For c≤4 it is ≤−59; if c5 then b≤1 and it is14, safely paid by first constant −177 (the additional c terms negative). Higher b coefficient −86+8c≤−46 and C3(b) coefficient−15; all a terms precisely P0 and negative by1867. Hence lower endpoint negative.
+If d largest, Q8d first line≤−201 (1867); next b coefficient max≤18 by concave quadratic over integer c, hence b contribution≤108. Higher b terms negative. a and higher terms negative by1867. Thus Q8d≤−93.
+If d not largest, Q8o first + b lines ≤−279+37bc−39b. For b≥2, bc≤(b+c)^2/4≤9, yielding ≤−24. If b1 then c≤5, direct bound −279+185−39<0. If b0 obvious. a bracket, whenever a>0, b+c≤5, so b(37+10c)≤b(87−10b)≤87²/40<215; all other terms nonpositive. Higher a brackets negative. Thus Q8o<0.
+All six actual cap orders with v among largest are excluded by the same original fixed J, contingent on independently verifying the coefficient domination identities. These are common low-degree symbolic rank envelopes with analytic signs, not old sign controls or an enumerated geometry proof. No joint62 count yet. The remaining true v nonlargest cases and n0≥2 are separate.
+## Exact role-indicator remainders (replacing coefficient-matrix attribution)
+The common endpoint dominations can be expressed as direct nonnegative remainders, not separate coefficient comparisons for six cases. Let Y,C,D denote actual smallest-cap role; Y',C',D' largest-cap role; I_{ij} actual smallest=i,middle=j, as in1871. Let C_j(x)=binom(x,j).
+For T at lower endpoint, exact
+G0=P0+(24C+6D)b+(31C+22D)C2(b)+9(C+D)C3(b)−R0,
+where
+R0=C'[24ac+9aC2(c)+6C2(a)c+21c+12C2(c)]
+ +Y'[94ac+39aC2(c)+93C2(a)c+18C2(a)C2(c)+27C3(a)c+15c+8C2(c)]
+ +C[115ab+102aC2(b)+27aC3(b)+105C2(a)b+36C2(a)C2(b)+27C3(a)b]
+ +D[136ab+108aC2(b)+27aC3(b)+111C2(a)b+36C2(a)C2(b)+27C3(a)b]
+ +abc(96I_cy+69I_cd+63I_dy+159I_dc+48I_yd)
+ +abC2(c)(18I_cy+9I_cd+9I_dy+27I_dc+9I_yd)
+ +aC2(b)c(27I_cy+18I_cd+18I_dy+36I_dc+9I_yd)
+ +C2(a)bc(27I_cy+27I_cd+18I_dy+45I_dc+9I_yd)
+ +bc(55I_cy+2I_cd+22I_dy+107I_dc+72I_yd)
+ +bC2(c)(21I_cy+6I_cd+6I_dy+36I_dc+24I_yd)
+ +C2(b)c(18I_cy+3I_cd+3I_dy+33I_dc+24I_yd).
+Every term nonnegative by actual role indicators and nonnegative gaps; exact identity goes directly through the rank-block substitution of1866. Thus G0≤P0+24b+31C2(b)+9C3(b) without inspecting per-permutation coefficient signs.
+If d largest, exact upper endpoint difference is
+G8=P8+C[4b+9bC2(c)+15C2(b)+18C2(b)c+27C3(b)−207ab−84abc−75aC2(b)−84C2(a)b−111bc].
+If d not largest, Q8o from above satisfies exact G8=Q8o−R8 where
+R8=Y'[132ac+84C2(a)c]+16C'c
+ +C[207ab+75aC2(b)+84C2(a)b]
+ +D[348ab+9aC2(b)+33C2(a)b+258b]
+ +(I_yd+I_cd)[9aC2(b)c+27aC3(b)+9C2(a)bc+36C2(a)C2(b)+27C3(a)b]
+ +abc(33I_cd+93I_dc+42I_yd)
+ +4I_yd b
+ +bc(30I_cd+147I_dc+138I_yd)
+ +C2(b)(27I_cd+42I_yd)
+ +C2(b)c(15I_cd+24I_yd)
+ +C3(b)(45I_cd+72I_yd).
+All remainder terms nonnegative. These common role-indicator identities are the expanded exact forms of the shared rank sums, not a lookup table of signs. In particular the analytic envelope signs earlier use only the common remainder positivity, independent of the six permutations. Independent algebra audit should verify these identities through the literal rank sums, not rely on the discovery diagnostic.
+
+
+---
+
+#### 1869 — after true d cap, positive v row cannot turn negative (n0=1)
+
+Same fixed source/J as1866. For n0=1 and actual v ranks s≥3, n1. Once v passes d's true cutoff (s>L0+1), d<v always and d cap L=L0 fixed; the raw row no longer depends on s except that y/c cap each may shrink by one at its own true cutoff. A cap that shrinks has old value s≤8 and new s−1, and s≥L+2. Thus d is among or below smaller caps; each cap shrinks at most once.
+
+Here is direct formula for raw row F∞, obtained from1866 with v beyond d. Let W(B,K,L) be sorted triple product, Y its y-before-first-retained count; R_yc,R_cd true reverse comparison counts from1865. Shift primes mean all three caps decreased by1 (shift at x); N,N' are ordinary c,d pair counts before/after shift; Q,Q' are ordinary d-before-c counts. Then
+F∞ = 8W+4W'−6Y−6(R_yc+R_cd)−3(R'_yc+R'_cd)+N+5N'−3Q−6Q'.
+Indeed base 2V, x cut E+U, and y initial cuts E_full+E_shift+3N_shift combine exactly to this expression. For sorted numerical caps A=a+2,A+b,A+b+c (a+b+c≤7), the ordinary pair reverse count for positions i<j equals respectively A(A+1)(C+2)/2 (1,2), A(A+1)(B+2)/2 (1,3), A(B+1)(B+2)/2 (2,3), where B=A+b,C=A+b+c. Reverse orientation gives W minus these; first y count is respectively (B+1)(C+2), (A+1)(C+2), (A+1)(B+2). These are exact rank ratios, no new score choices.
+
+If d is largest, after-d there is no shrinking larger y/c cap. If d is middle, only the largest cap may shrink (decrease c). The two actual possibilities y,d,c or c,d,y give F∞ affine in c, with common base
+P(a)=−17+47a+57 C2(a)+18 C3(a),
+and additional nonnegative terms in a,b:
+y,d,c base=P(a)+b(31+62a+21 C2(a))+C2(b)(16+15a);
+c,d,y base=P(a)+b(27+38a+12 C2(a))+C2(b)(10+6a).
+If slope nonpositive, decreasing c improves score. If slope positive, base is already positive unless a=b=0; in that exception actual slopes are −9 or−7, respectively, nonpositive. Thus a positive row remains positive.
+
+If d is smallest, two actual role orders d,y,c or d,c,y. The same exact rank-count formula gives common base
+P(a)+b(−21−4a+3 C2(a))+C2(b)(−5−3a).
+For d,y,c add c[−9+7a+6 C2(a)+(5+3a)b].
+For d,c,y add c[−7−8a−3 C2(a)−(10+6a)b].
+These are single explicit polynomial expressions, directly from displayed pair formulas.
+
+A shrinking largest cap decreases c; shrinking middle cap maps (b,c)→(b−1,c+1). A tied B=K cap may shrink both at once; when b>0,c0 this maps to (b−1,0), which is at least as favorable for sign as the middle/largest rules below (check the common base directly). If b0 then cap L is smallest/equal, and no actual after-d shrinking at that equal cap.
+
+* a=0 (L2): d,c,y always negative. For d,y,c if slope positive use c≤7−b to upper-bound by −80+(51/2)b−(15/2)b²<0; nonpositive slope also negative. Thus no positive row.
+* a=1 (L3): d,y,c base30−25b−8C2(b), slope−2+8b. b0 and1 are positive at all allowed c; b2 positive only c≥3, and shrinking largest from c3 to2 gives exactly0, not negative. b≥3 has upper bound18+29b−12b²≤−3. A middle shrink from b1/2 reaches a positive smaller b. Once a largest cap has shrunk to zero score, no further cap shrink can follow, because the lower cap's true switch was earlier. d,c,y slope−15−16b, same base; positive only b0,c≤1 or b1,c0, and middle shrink latter→b0,c1 remains positive. Largest shrink improves this order.
+* a=2 (L4): d,y,c base134−26b−11C2(b), slope11+11b. Base positive for b≤3. b4 can be positive only at c1, with largest old cap9; this largest cap cannot actually shrink at s≤8, while middle shrink goes to positive b3. b5,c0 negative. d,c,y slope−26−22b; positive ranges b0 all c≤5, b1 c≤2, b2 c≤1, b3 c0. These are consecutive inequalities obtained by the common base and linear slope; middle shrink sends each range into the preceding one (b3,c0→b2,c1 gives1), largest shrink improves score. Tied drop with c0 clearly remains positive.
+* a=3 (L5): b+c≤4, P=313. For d,c,y total possible subtraction ≤24b+14C2(b)+40c+28bc ≤180+112=292, using C2(b)≤(3/2)b and bc≤4. Thus always positive; d,y,c has same base and nonnegative slope, likewise. For a≥4, P≥585, b+c≤3, a≤6 (or safely≤7). Crude subtraction bound for either formula ≤49b+126c+26C2(b)+52bc ≤378+78+117=573, so all positive.
+
+Hence in every actual after-d rank row, an existing positive raw score cannot become negative at later v slots; zero reached by a largest shrink is terminal. No actual score selection, no integer cap-profile sign checks. This is one part of desired single-crossing proof; before-d switch and initial rank2 negativity still need rigorous derivation. No new count.
+
+---
+
+#### 1870 — before-d true v-rank switch, role indicator quadratic identity
+
+Source1322/1866 original J unchanged. n0=1, s≥4, compare actual restored v rank s−1 vs s before/past d cap boundary s≤L0+1. Actual caps only shrink at old value exactly s: if actual pre-v cap s−1, its old shifted cap=s and new=s−1; all other unchanged caps are ≤s−2 or ≥s+1. In sorted numerical caps the shrunk caps therefore form a consecutive equal block [k,l] (indices0,1,2). If no cap changes, row increases because d<v event increases. Assume some shrinks. d either is in block (d boundary) or above block (before d boundary). Never reassign actual named score directions.
+
+## Exact switch formula from true tail
+F∞ is explicit pair-count polynomial 1869. For fixed d gap j>s−1, restore d first. Remaining y,c caps A=B+[j≤B], C=K+[j≤K], and exact total a-weight
+T(A,C)=3N(A,C)−A+2C−2:
+baseline2N, x-after-cut N−(A+1), initial y gaps1,2 before c have respectively C,C−1 (j≥4 so d later). Thus true raw row F_s(B,K,L)=F∞(B,K,L)−3Σ_{j>s}^L T(B+[j≤B],K+[j≤K]).
+Write old caps B,K,L, new caps b,k,l. Exact switch Δ=F_s(new)−F_{s−1}(old) is
+F∞(new)−F∞(old)+3T(B+[s≤B],K+[s≤K])+3D_tail.
+When d cap shrinks, old L=s and D_tail=0. Otherwise L≥s+1. If only y cap shrinks, tail difference
+D_tail=(L−s)(3K+3[s≤K]−1)+3(min(K,L)−s)_+.
+If only c cap shrinks, it is (L−s)(3B+3[s≤B]+2)+3(min(B,L)−s)_+.
+If both y,c shrink, it is (L−s)(6s+1). These follow directly from N(A,C)=AC+min(A,C) after decrementing the shrunk cap(s), not a coefficient scan. Thus the whole switch is a quadratic in actual cut depths; the two directional role terms in 1869 are kept explicitly.
+
+## Structural block formulas and uniform analytic signs
+The following identities are the exact algebraic simplification of the above switch formula using the three pair products in1869. They use the true label occupying the low/middle/high numerical cap, not a hypothetical rearranged path. Write C2(a)=a(a−1)/2. All variables nonnegative and old max cap≤9, switch s≤8.
+
+### Only smallest shrinks [0,0]
+Set sorted old caps s=4+a,s+1+b,s+1+b+c. Put Y,C,D indicator of actual smallest label y,c,d. Let I_{yc} mean y smallest,c middle, etc. Then exact common role-indicator polynomial is
+Δ=254+73Y+63C +(47+84Y+51C)a +(62+27C+63D)b
+ +(3+18Y+9C)C2(a)+(3+9C+18D)C2(b)+12ab
+ +(16Y+10C+52D+27 I_{yd}+57 I_{cd})c
+ +(6−9I_{cy}+9I_{cd})ac +(6−9I_{yc}+9I_{dc})bc.
+For example the five positive terms independent of high label arise from ΔW,ΔY,ΔQ in1869; the last two products represent the two actual reverse pair assignments under the cutoff. This formula can be independently verified by distributing the displayed W,Y,R,Q products in1869 and the three T terms, treating 1_{role at rank} as literal indicator. Regardless of roles, the only potentially negative terms are ac,bc with coefficients≥−3. As a+b+c≤4 (even ≤5 sufficient), Δ≥254−3c(a+b)>0.
+
+### Two smallest shrink [0,1]
+Caps s=4+a,s,s+1+b. Let Y,C,D indicate actual singleton high label. Exact
+Δ=(213Y+211C+259D)+(37Y+52C+94D)a
+ +(53Y+38C+20D)b+(-3Y+6C+15D)C2(a)+(12Y+3C+3D)ab.
+Thus Δ≥211−3C2(a)>0 since a≤4.
+
+### All three shrink [0,2]
+Caps all s=4+a. Exact Δ=175+36a>0 (all actual equal cap roles exchangeable in counts).
+
+### Only middle shrinks [1,1]
+Caps 2+a, s=4+a+b, s+1+c. Low actual role is necessarily y or c (d not below block). Let Y indicate lowest y, D indicate middle d, and C=1−Y. Exact
+Δ=Y[(127−33D)+(56−33D)a+(28−24D)b+(4+24D)c+(12−9D)C2(a)+(6−9D)ab+(-3+9D)ac]
+ + C[(101−31D)+(89−48D)a+10b+10c+(21−18D)C2(a)+6ab+6ac].
+The two brackets each have constant≥70; only possible negative coefficients ab/ac≥−3. Hence Δ≥70−3a(b+c)>0 on a+b+c≤4.
+
+### Two largest shrink [1,2]
+Caps 2+a,s=4+a+b,s. Low label cannot be d. If low label y indicator Y and C=1−Y:
+Δ=Y[79+7a+8b−3C2(a)−6ab]+C[62+40a+5b+6C2(a)+3ab].
+Hence Δ≥62−3C2(a)−6ab≥62−18−24>0, a+b≤4.
+
+### Only largest shrinks [2,2]
+Here largest actual label must d. Caps 2+a,2+a+b,s=4+a+b+c. Let Y=1 iff lowest label y (otherwise c). Exact
+Δ=30+17a+(10−6Y)b+3C2(a)+(6−9Y)ab.
+Thus Δ≥30−3ab≥18>0, a+b+c≤4.
+
+These six identities are structural block algebra of actual cutoff ranks; the sign proofs use universal indicator bounds and gap products, not 28 role sign tests or a shared numerical sign table. I initially found them by exact diagnostic finite differences; the proof-bearing part must be the displayed direct F∞−tail algebra, and independent symbolic expansion of each common identity is requested. No source credit. Together with1869, once these identities pass and initial v2 row strict sign plus v-largest endpoint are accepted, positive rows cannot become negative along actual v-prefix and hence every earlier prefix total is negative (max at first or final prefix). This would eliminate all nonlargest T without rank-order tables.
+
+---
+
+#### 1871 — x1 initial v rank2 strict, n0=1
+
+Actual v rank2 means v follows x in physical gap1, n=2, with c,d,y actual shifted prefix caps all at least3 and at most9. Same fixed original J, exact a-cut formula1866. Sort the true cap values numerically as A=3+a, A+b, A+b+c; a+b+c≤6. Denote indicators Y,C,D for which actual label y,c,d has smallest cap, and Y',C',D' for largest label; I_{ij} indicates smallest=i,middle=j (the other is largest). This does not rename comparisons. Let C_j(r)=binom(r,j).
+
+Substitution of n=2,s=2 in1866 and exact pair rank-products1865 yields the common role-indicator polynomial
+F_2 =
+−177−322a−210C2(a)−48C3(a)
+−(150Y+139C+145D)b −(48D'+57C'+55Y')c
+−(45Y+36C+33D)C2(b)
+−(90Y+114C+168D)ab −(22D'+64C'+76Y')ac
+−(45I_{yd}+18C+3I_{dy}+30I_{dc})bc
++(-8+12I_{yc}−12I_{dc})abc
+−(4Y+16C+28D)a C2(b)
+−(20Y+32C+44D)C2(a)b
+−(4D'+16C'+28Y')C2(a)c.
+For independent symbolic reproduction the two cut terms j=1,2 and initial-y terms i=1,2,3 in1866 are precisely the pieces; all actual shifted caps≥3, so all min and rank probabilities reduce to the sorted order products and the same cap differences after each early shift. This role-indicator form records the actual role coefficients rather than separate shape sign verdicts. It was found by diagnostic symbolic reconstruction, and the proof-bearing identity is the displayed substitution/expansion.
+
+All terms nonpositive except at most +4abc, since indicators are 0/1. AMGM with a+b+c≤6 gives abc≤8; hence F_2≤−177+32=−145<0. One common first-row analytic margin for every true cap order. Together1869 and1870 conditional prefix sign stability and1868 final v-largest endpoint, this would prove n0=1 for arbitrary T, after exact algebra identities independently verified. n0≥2 remains. No original source credit yet.
+
+---
+
+#### 1872 — x1 with actual z initial (n0≥2), true small y cap and exact switch inequalities
+
+Source1322 exact original J and true a weight from1866. If retained initial names x,z and possibly u are all physical gap1, true y<z means y's pre-v prefix cap is B0=2 exactly (before z, after x or before x). If u late, n0=2, actual v rank s ranges 2..T with T≥3 (both initial before/after z legal; v after x and before u) and T≤8. Restore caps B=2+[s≤2], K=K0+[s≤K0], L=L0+[s≤L0], n=2+[s≤3], K0,L0≥3≤8. If u initial n0=3, true v must lie before u, hence ranks2 and3 only, both n4; K0,L0≥4≤8.
+
+## n0=2: prefix first/final endpoints, and actual v row crossing
+Write a=min(K0,L0)−3, b=|K0−L0|, C_j(a)=binom(a,j), a+b≤5. Exact prefix raw sums from1866 for the two real early v ranks s2,3 are
+G3=−415−358a−102C2(a)−b(89+6a) if K0≤L0;
+G3=−415−358a−102C2(a)−b(167+96a) if L0≤K0.
+Each is strictly negative. These are same-law sums, not individual favorable fiber scores.
+For virtual endpoint T8, use the same prefix cut formula1866, splitting s at each of the true K0,L0. The exact common sums are
+G8 (K0≤L0)=−325−182a−226C2(a)−90C3(a)+121b−84C2(b)−5ab−30aC2(b)−60C2(a)b;
+G8 (L0≤K0)=−325−182a−226C2(a)−90C3(a)−251b−161ab−30C2(a)b.
+The sole positive pair of terms in ascending case satisfy 121b−84C2(b)≤158 (integer concave quadratic maximum b2), so G8≤−167. Descending clear. These endpoint polynomial identities are exact rank sums by1866; symbolic reconstruction of common identities requested, no cap-profile verdicts.
+
+For s≥4 the actual B cap=2 and n2. With d always before v the exact F∞ formula simplifies to
+if K≤L, with q=K−3,r=L−K: F∞=18+55q+20C2(q)+r(49+25q);
+if L≤K, with q=L−3,r=K−L: F∞=18+55q+20C2(q)−r(14+5q).
+These follow from the two initial retained cuts and two possible initial-y cuts in1866. They are ordinary exact pair/triple rank counts, valid for shifted K,L≥3.
+
+If d gap j>s≥4, restore d first: y cap stays2, c cap C=K+[j≤K], and weighted pair count T=4N(2,C)−10+2C=10C−2, since x/z cuts require c>1/2, initial y1/2 before c contribute C,C−1, and d is late. Thus F_s=F∞−3Σ_{j>s}^L(10(K+[j≤K])−2).
+
+For actual switch s≥5 and s≤L0+1, no cap change increases row. Otherwise actual dropping caps are old value s, new s−1, all others ≤s−2 or≥s+1. Four direct cases:
+* K drops, L high. q=s−3,r=L−s. F∞ change=−11+5q−25r. Tail gain=30s+24+30r. Hence Δ=30s+13+5q+5r>0.
+* L drops, K low. F∞ change=−49−25(K−3); tail gain30K−6, Δ=5K+20>0.
+* L drops, K high. q=s−3,r=K−s. F∞ change=−44−25q+5r; tail gain30K+24, Δ=55+35K−30s>0.
+* Both K,L drop. F∞ change=−35−20(s−3); tail gain30s+24, Δ=10s+49>0.
+These are direct same-rank compensation inequalities, independent of cap values except their true order.
+After d cap, d<v always; only K may shrink if K is larger, and the descending F∞ formula shows that decreasing r increases score. No positive row can become negative along s4..8. Thus the prefix sum on T∈[3,8] has maximum at an endpoint G3/G8, both negative, proving every actual prefix. If virtual T8 exceeds actual v upper cutoff it is used only to bound numerical prefix sequence, not to insert illegal actual donors; no nonactual mass transferred.
+
+## n0=3: actual u also initial
+Let a=min(K0,L0)−4, b=|K0−L0| (a+b≤4). The only two actual v ranks2 and3 both n4, giving respective y caps3,2 and both zero caps K0+1,L0+1. The exact combined true sum from1866 is
+−790−494a−119C2(a)−b(96+7a) for K0≤L0,
+−790−494a−119C2(a)−b(279+112a) for L0≤K0.
+Both negative coefficient-wise. All actual initial B orders and zero tie orders are counted by the same two literal rank groups; no other v slots before u.
+
+This covers every true initial-z x1 branch by rank-cut arithmetic and elementary scalar inequalities, contingent on independently verifying displayed shared polynomial identities (common symbolic rank sums, not finite sign tables). Combined with1862–64, 1868–71, this completes author candidate for full original joint62 true OR. No source count until independent full audit and curator.
