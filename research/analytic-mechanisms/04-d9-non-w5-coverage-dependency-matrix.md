@@ -6259,3 +6259,80 @@ P≤(4−c)[49+100c+4(-51+80c)+80c]−(623+140c)(c+1)−140c
 At d=c prior 1891, F00≤−2042 from 1890 (the quadratic −3495+1391w−333w² has continuous maximum <−2042; other branch≤−2540). F_d≤0, matched F_cd≤0, and F_c≤−800c: by 1891 each c-only increment either ≤−1074 or bounded by −1074+275w−99w² whose max <−800. These are all disjoint true tail statuses and a-restoration counts, so reserve is paid once, before any extra d slots. Number of extra slots ≤5−c. For c=1,2,3,4, the total addition at most 192,609,2284,2081 respectively. These are all strictly less than 2042+800c (ordinary four scalar endpoints of same budget, no shape scan). Hence full original F(d,c,w,z)<0. This completes all actual K_x=K_y=0, independently of K_c,K_d ordering, within genuine degree tail caps w≤4,z≤5,d≤5,c≤4. Original score fixed across actual C″ words and true a weights retained. The proof is conditional on x,y both first, not full 50-source OR; no whole group retirement is inferred.
 
 Independent audit: the four true prefix formulas and both weak-order tie multiplicities reproduce the stated extra-slot expression. The scalar upper bounds and disjoint reserve algebra check; this is the complete fixed-price x=y=0 condition only, not the whole 50-control OR. No strict source count.
+
+
+---
+
+# 1918 — Full x-minimum, c-not-minimum joint late-c/w guard by common true shift
+
+Same original fixed unit J and true Gamma/a restoration. This complements1917, not new coverage numerator. Actual guard 0<x<c, x<w, x<d, x≤z. Ties x=w or x=d can be assigned to other true minimum proofs. x=0 separately signed. Subtract common raw x from all five caps, H~Gamma(raw x) independent of base. Then base X=0, base c,w≥1≤3,d≥1≤4,z≥0≤4 and base C positive. Base T=E=I=0. Use exact 1917 w-shift identity Δ(base+H)=Δ(base)+H R1+H²R2+H³R3+H⁴R4, H^5 cancellation. The base Δ is strictly negative by1915 (x,y-initial only). R3,R4 means strictly negative by1917. Below prove R2 mean negative and the combined L=R1+2R2+6R3+24R4 mean negative, without requiring R1 by itself. Since raw x=r≥1, divided by E H=r the actual shift correction has coefficients 1,r+1,(r+1)(r+2),(r+1)(r+2)(r+3), so ≤E L once R2,R3,R4 are nonpositive. This preserves a single true shared H moment law.
+
+Facts: true products of free Gamma positive prefixes have size-biased added raw cap b mean ≤b+k under k factors (1915). Under any same monomial weight of all path members, effective spread≤(4+1)/(1+1)=5/2. Two-edge failure sum ≥sqrt(2/5)>0.63, or ≥1 for decreasing endpoints. Three-edge path failure sum ≥min(1+1/5,(3/2)(2/5)^(1/3))>1.1 by1914. If a relevant factor is zero its corresponding homogeneous term vanishes; using the displayed nonnegative upper budgets remains valid. For W→D→Z two-edge path, its weighted failure sum ≥sqrt((w+1)/5) or ≥1 for decreasing endpoints, hence ≥0.5+0.13w for 1≤w≤3 (square root lies above its chord, check only endpoints √.4>.63,√.8>.89). Under separate WD weight f_WD≥(w+1)/10. Under CW weight or CWZ weight f_CW≥1/4 since c,w≤3. All pair failures refer to their stated true same monomial law, not independently selected physical values.
+
+## R2 expectation negative
+With X=0, exact R2 from1917. Decompose its cubic terms:
+ 6CWZ−9ZU; 10.5WDZ−9WG−9ZV; 3CWD−4.5DU−4.5CV; 6CDZ−9CG.
+First and third terms bounded above by 3.75E CWZ+.165E CWD, hence ≤(22.5+.99)E CW by added cap≤4, degree2. Combining −5CW−28.5U gives ≤18.5 CW−28.5F(C,W) in expectation, pointwise square upper <6.1W². Its expectation≤24.4w; add .5WZ≤2.5w and −58W, net≤−31w.
+
+Second cubic plus 1.5WD−31.5V has upper coefficient in expected WD
+ ≤6[10.5−9(.5+.13w)]+1.5−31.5(w+1)/10
+ =34.35−10.17w.
+It is positive on [1,3]; E WD≤(w+1)d, so the coefficient times moment ≤49d: the concave quadratic (w+1)(34.35−10.17w) has global maximum 34.35+24.18²/40.68<49. Fourth cubic ≤2 C Z² by square on 6DZ−9G, mean≤12CZ; combined −11CZ leaves≤5c.
+
+The remaining quadratic DZ term 26DZ−39G and D terms −22D−20CD, together with +49d (above), contribute ≤E(26DZ−39G)+7d because E CD≥d. If d≤z, exact pair moments give ≤d[26(z+1)−19.5(d+1)+7]≤d(117.5−19.5d)≤117.5²/78<178. If d≥z, exact F complement gives 26DZ−39G=−13DZ+19.5Z²≤6.5 z(z+1) in mean, and +7d≤28 gives≤158. Thus all cases ≤178. Remaining −63C, +.5Z≤2, −105.5 give
+ E R2≤178+2−58c−105.5−31w ≤−14.5<0.
+No profile sign table used.
+
+## Combined L sign, with actual common H weights
+Literal combination of physical coefficients in1917 at X=0 yields
+ L=15CWDZ−9DZU−9CZV−9CWG
+ +10CWD−33DU−33CV +22CWZ−51ZU
+ +59WDZ−57WG−57ZV +16CDZ−42CG
+ −16CW+5WD−74CD−36CZ+130DZ−186G−147U−174V
+ −301W−351C−132D+48Z−852.
+This is a common polynomial identity, not a sign kernel.
+
+Allocate the degree4 term with CWD cubic. Under same CDWZ weight the three-edge path failure sum>1.1, so coefficient≤5.1; E CDWZ≤7E CWD. CWD failure sum>.63, coefficient≤10−33·.63. Together ≤(35.7+10−20.79)E CWD<25E CWD. Since E CWD≤(w+2)E CD, subtract −74CD to obtain ≤(25w−24)E CD≤(25w−24)(c+1)d (coefficient positive since w≥1).
+
+Allocate CWZ group with −16CW−147U: 22−51/4=9.25, E CWZ≤6E CW, giving ≤39.5CW−147F(C,W) in expectation. Pointwise square <5.4W², mean≤21.6w; subtract−301W gives ≤−279w.
+
+Allocate WDZ group with +5WD−174V, exactly as R2:
+ coefficient upper ≤6[59−57(.5+.13w)]+5−174(w+1)/10 =170.6−61.86w≤171−61w.
+If this is negative, group≤0; otherwise E WD≤(w+1)d, giving upper max(0,171−61w)(w+1)d.
+
+CDZ group 16CDZ−42CG≤(16²/84)CZ²<3.1CZ², expected ≤18.6CZ, paid by −36CZ (nonpositive leftover). Last DZ group 130DZ−186G≤(130²/372)Z²<45.5Z², mean≤227.5z; +48Z≤275.5z≤1102. All allocations disjoint. Consequently
+ E L≤ 250−351c−279w + d[(25w−24)(c+1)+max(0,171−61w)(w+1)−132].
+If bracket nonpositive this is strictly negative. Otherwise use d≤4. The resulting upper is decreasing in c (slope −351+4(25w−24)≤−147), so bound at c=1. For 1≤w≤171/61, bracket then equals −61w²+160w−9; if nonnegative the upper becomes −137+361w−244w², decreasing on w≥1, at1 equals −20. If this bracket is negative, zero debt already gives negative. For w≥171/61 the bracket at c1 is 50w−180≤−30. More formally with max-debt: replacing d by 4 max(0,bracket) is still decreasing in c because positive-part Lipschitz1 and c-slope ≤51; hence c1 suffices regardless sign switch. Thus E L<0 uniformly.
+
+Combining exact common-shift coefficients and true positive H moments, EΔ_w(base+H)<0 on entire above x-minimum guard, preserving original fixed J and exact other flag completion weights. Previously signed original w=0 branch then closes this actual conditional guard. No changed price, no cap enumeration; ties assigned separately. Together with1917 d-minimum, other agent's W-minimum and c-minimum/c1 routes pending global exact OR; no new source grade asserted here.
+
+
+Independent check: expanding the exact common-shift difference from the underlying polynomial with base X=0 recovers R1,R2,R3,R4 and zero R5 verbatim. The combined L expansion agrees coefficient for coefficient. The two-edge and three-edge estimates use a single common monomial tilt; the R2 and L scalar bounds, including their positive-part cases, follow on the stated actual cap ranges. No source control grade.
+
+# Actual K_x=0 full fixed-price branch (same J), via y-tail rank donor
+All hypotheses of original 1252 case2_3 / 1889: true x,y<z,y<w,d; c genuine zero C-minimum, d genuine y-only C-minimum; C″ genuine remainder with no predecessor restrictions on six marks; tail caps K_x≤4,K_y≤6,K_z≤5,K_w≤4,K_c≤4,K_d≤5, actual cap order K_x,K_y≤K_z,K_y≤K_w,K_d. Initial slot0 followed by numbered allowed tail slots; true a weight 2+min(r_c,r_d) with r_v first-slot preceding mark count or first-slot total if v tail. Original fixed J=10S_yx+11S_xc+8S_cd+8S_dw+6S_wz, S forward1 reverse−2. Work on any fixed actual C″ word. Assume K_x=0 (no other restriction on Ky,Kc beyond actual family). Split actual restored words by whether y initial or tail. y-initial contribution is exactly the earlier x,y-initial mathematical model with the same other caps, whose strict signed negativity is proved in 1890–1892 (all c,d ordering). This is disjoint from y-tail words.
+
+If y tail, all d,w,z tail by true poset relations. If c first then the first-slot marks are x,c; only two literal orders, x,c with exact a weight3 and c,x with weight2. Their common a-weighted mean S_xc=(3−4)/5=−1/5. Other comparisons fixed across these two first orders: S_yx=−2, S_cd=1, and S_dw,S_wz≤1. Thus per fixed genuine tail assignment/order the exact average J≤−20−11/5+8+8+6=−1/5. This yields negative signed total whenever this class nonempty. It does not require a swap to any other tail.
+
+If c tail, first slot is x alone, a weight3. Then S_yx=−2 and S_xc=1. Hence J=−9+8S_cd+8S_dw+6S_wz. Its maximum13 (raw weight times J=39) occurs ONLY when c<d<w<z in the literal tail. Every other order has at least one reverse of cost≥18 and hence raw score≤−15. Actual y<d,w,z forces every positive order to start either y,c or c,y followed by d,w,z. Group real orders by either such literal prefix and the actual two assigned prefix slots; the prefix slot order is weak increasing, both remain fixed, with actual caps still obeyed. All six d,w,z permutations are then allowed subject only to their own caps and being weakly no earlier than last prefix slot s (actual y before them is already literal). They are mutually incomparable. If any cap <s, group is empty. Otherwise let A=K_d−s+1, B=K_w−s+1, C=K_z−s+1, with 1≤A≤5,1≤B≤4,1≤C≤5. Define N3(a,b,c)=number of weakly increasing assignments of three ordered marks to respective caps a,b,c; subtract s−1 from all their slots. N(a,b) the analogous two-label count of 1890.
+The six raw prices in orders dwz,dzw,zdw,wdz,wzd,zwd are respectively 39,−15,−15,−33,−33,−87: S_cd=1 is fixed in these prefix groups, S_yx=−2 and S_xc=1 as above. Thus exact signed prefix-group sum is
+F(A,B,C)=39N3(A,B,C)−15[N3(A,C,B)+N3(C,A,B)]−33[N3(B,A,C)+N3(B,C,A)]−87N3(C,B,A).
+No prefix class shares a literal word with another class; other y-tail,c-tail orders all negative and so far unused.
+
+## 1. Increasing genuine d-tail allowance beyond its first slot cannot hurt
+For additional d slot t≥2, put W_ge=(B−t+1)_+,W_le=min(B,t),Z_ge=(C−t+1)_+,Z_le=min(C,t). Exactly as 1890, hold d in its new slot t and split six literal orders. Increment is
+39N(W_ge,Z_ge)−15N(Z_ge,W_ge)−15Z_le W_ge−33W_le Z_ge−33N(W_le,Z_le)−87N(Z_le,W_le).
+If t>min(B,C), positive term vanishes and negative earlier terms nonzero (B,C≥1), hence strictly negative. Otherwise W_le=Z_le=t≥2, W_ge≤3,Z_ge≤4. Dropping other negatives, bound ≤39W_ge Z_ge−33 t Z_ge−120 t(t+1)/2≤(117−66)Z_ge−360≤−156. Thus every increase t≥2 is negative, and when both B,C≥2 the first increase t=2 costs at least156.
+
+## 2. Exact A=1 base
+N3(1,B,C)=N(B,C), N3(1,C,B)=N(C,B), N3(C,1,B)=B, N3(B,1,C)=C, remaining two=1. Hence F(1,B,C)=39N(B,C)−15N(C,B)−15B−33C−120.
+If B≥C, then C≤4 and N(B,C)≤N(C,B), so this is ≤24N(B,C)−48C−120=12C²−36C−120≤−72 for integer 1≤C≤4 (convex endpoint bound).
+If B≤C≤4, exact N gives 39BC−27B²−3B−33C−120, increasing in C; bound at C=4 gives −252+153B−27B², strictly negative by discriminant.
+If B≤C=5, same expression equals −285+192B−27B²; B integer 1..4, values nonpositive for B=1,2 (−120,−9), and positive only B=3,4 (48,51). This last one-dimensional quadratic evaluation is the exact exceptional boundary of the common formula, no native chart sign scan. Positive maximum≤51. If A≥2, this exceptional case B,C≥2 pays at least156 from first additional d slot t=2, and all later increments negative. Thus only A=1,C=5,B=3 or4 still need donor.
+
+## 3. Exceptional prefix groups paid by a genuine unused same-slot donor
+A=1,C=5 forces s=1 since K_z≤5 and C=K_z−s+1; thus K_d=1, K_z=5 and K_w=B. Both c,y prefix slots are necessarily1 (positive tail slots), and d likewise slot1. There are exactly the two prefix orders yc and cy at these slots; both legal when actual y,c tails exist, and same A,B,C. Their joint signed contribution is at most102. Use an additional actual negative literal tail order y,d,c,w,z with y,d,c all in slot1 and the original weak assignments of w,z in their caps 1..B,1..C. The move of c from the first two tail positions to after d does not change any numeric slots; y remains before d,w,z, c incomparable to all tracked marks, x already first; actual C″ caps and a weight3 preserved. Tail y,d,c,w,z has S_cd reverse, S_dw,S_wz forward, so raw score=3*(−9−16+8+6)=−33. Exactly N(B,C)≥N(3,5)=12 such legal words (tie order w,z fixed, each assignment once), giving ≤−396. This donor family is outside both prefix groups because its first two tail marks are y,d, not y,c/c,y. It cannot correspond to another exceptional chart within this fixed C″ word: exceptional prefix slot1 and K_d=1 etc are fixed, and each donor slot tuple unique. Thus pay once, no shared donor across other prefix groups. All remaining outside-prefix words are already negative and not needed. All y-tail,c-tail signed mass is nonpositive, and strictly negative when the exceptional groups occur.
+
+The y-first block already has strictly negative signed mass (nonempty: all six can be first with valid true order, all K≥0). Thus entire fixed outside word F<0 for actual K_x=0, arbitrary allowed K_y,K_c,K_d,K_w,K_z. The fixed J and exact original weights never change, no finite sign-profile table. This completes the whole K_x=0 mathematical guard; whole original 50-source retirement still requires the independent full source OR with other disjoint K-zero guards.
+
+Independent check: the six literal tail prices, exact weak-slot counts at A=1 and each additional slot t, the remaining quadratic bounds, and the disjoint unused same-slot y,d,c,w,z donor all agree. The full Kx=0 guard is proved with the original fixed score, not by a choice of conditional price. No whole-source retirement.
