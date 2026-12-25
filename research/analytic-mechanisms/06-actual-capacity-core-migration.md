@@ -614,3 +614,16 @@ $$F=\frac{7-l_2}{10}+\frac{l_2-l_3}{l_2+2}+\frac{l_3-1}{l_3+1}
 其中 $u=l_2+2,v=l_3+1\in[2,4]$。AMGM $u/10+(v+1)/u\ge2\sqrt{(v+1)/10}$；凹平方根在该段由端点线性验算下界 $4v/25+77/100$，且 $4v/25+2/v\ge4\sqrt2/5>113/100$，因此 F<1。原同真词权平均后无法三固定相邻均绝对斜差>1/3。任何更长真实双包含链取真四元子集也足，不代表任意宽4。一般可在实际 $1\le b_i\le\Delta+4-3i$ 放松，由 $x_i=\log b_i$ 的凸目标 $\sum(e^{x_{i+1}-x_i}+e^{-x_i})$ 给理论下界，显式解析≥2(m−1)/3 即平衡；纯数值 solver 不是严格替代。
 
 指数阶下界实际可实现：设 $b_m=1,b_i=\lfloor3(b_{i+1}+1)/2\rfloor+1,l_i=b_i-(m-i)$，外部真链 l1−1 名，m 个不比 marker 均无严格前驱，marker i 只在秩≥l_i 的链尾之前。所有实际 marker 窗同左端嵌套；真相邻斜差 $1-(b_{i+1}+1)/b_i>1/3$，非相邻由同左端 Γ 比的乘法性质也>1/3。原实际最大 Δ=b1−1（最外围 marker 达到），递推给 $4(3/2)^{m-1}-3<b_1\le6(3/2)^{m-1}-5$。例如 m4, b=(14,8,4,1), l=(11,6,3,1), Δ13。说明 selected nested antichain 的 sufficient 指数底3/2 正确阶，不是全 poset 1/3–2/3 反例，其他原对仍可平衡。
+
+## 1820 增补：D9 真 Fano 子类不需每阻挡行至少漏两点
+
+仍保留 S 为真实7元反链、每 marker 恰3个真实外部不比名且全为 lower blockers（每名在至少另一 marker 前）、最大 Δ≤9。若无 selected 平衡，原双块旋转迫任二 marker blocker columns 交至多1。真实行可比迫其 missed-set 嵌套，故任一 singleton 行漏 i 仅能与其他至多两个漏 i 的行可比（该列总3）；若有 singleton，则其真实度≥M−2，M 行数≤11。全行大小和21、列对唯一使 $\sum a_z^2\le63$，Cauchy M≥7 且 M7 时全行 size3，无 singleton。因此有 singleton 只可能 M8..11。
+
+令 $s_i\in\{0,1,2,3\}$ 为漏 i 的 singleton 数，$s=\sum s_i,n=M-s$ 为非 singleton 数，$k_i=3-s_i$。每非singleton z 的真实不比度≥$M-1+a_z-\sum_{i\in B_z}s_i$，故 $\sum_{i\in B_z}(s_i-1)\ge M-10$。对真实非singleton 行加和得
+$$4s-\sum_i s_i^2-21\ge(M-s)(M-10).$$
+且 pair uniqueness 给 $\sum_i\binom{k_i}{2}\le\binom n2$，各 k_i≤n。n≤1 会使 s_i≥2 全7列 ⇒s≥14 矛盾，故 n≥2。四个 M：
+- M8：$\sum(2s_i-s_i²)\ge5$，至少5列 s_i=1；s5 时 pair sum=11>3，s≥6 则 n≤2迫全列 s_i≥1⇒s≥7,n≤1。
+- M9：$\sum(3s_i-s_i²)\ge12$，至少6列1或2；s6 时六个1一0，pair sum9>3；s≥7 且 n≥2迫 s=7 全1，pair sum7>1。
+- M10：$\sum(4s_i-s_i²)\ge21$，每项≤3s_i ⇒s≥7；s7 等号全1，pair sum7>3；s8 时 n2、六1一2，pair sum6>1；更大 n<2。
+- M11：$\sum(5s_i-s_i²)\ge32$，每项≤2s_i+2 ⇒s≥9；n≥2迫 s9,n2。全列≥1且标量等号只1/2，五1两2，pair sum5>1。
+故无 singleton，原1820 的 Fano complement-incidence 和度饱和 ordinal-sum、GL(3,2) 真原对交换证明直接适用。移除旧的行≥2额外守卫；**不是任意 D9 的 Fano 分类**，仍是真7-marker 每列3 lower blockers 的条件域，无新源等级或 D10 迁移。
