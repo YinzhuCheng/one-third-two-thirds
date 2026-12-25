@@ -2021,3 +2021,92 @@ If h=T, factor with c_T is (1+c_T)(2+c_T). When T−1≤P, positive sum 9(2C+4N+
 If K1<r all negative. Else retain genuine s1=1,s2=1 or2 rows, all v∈[r,K4] legal, each at least one true order. J≤−3Z pointwise; e2 or e1, Z1=9 or5, gives reserve ≥42L where L=K4−r+1≤4. These rows are disjoint from q≥r. For q=r tied roots, literal coefficients nonpositive except T=r and r<t<v, where μ3, Z1e0=2, raw6; at most binom(L−1,2) such rows. Verified directly: T=r head0,1,3 has S01 sum0; t=v tie gives nonpositive, t=r requires1 before2 and v root0 precedence, head count gives nonpositive, v=r likewise. If T>r head01 tie average negative and S24 possible+1 cancels at most, all nonpositive. For q>r, shifted P=L−1, all t≤v positive coefficient3, spectator tie multiplicity count C(P,P)+N(P,P)=binom(P+3,3)=binom(L+2,3) for L≥2 (L1 none). This upper even if T outside shifted active. Thus total positive debt≤6[binom(L+2,3)+binom(L−1,2)]≤6(5L+L)<42L on 2≤L≤4; L1 zero. No repeated donors, same original r,T,C word. Strict.
 
 Consequently the two original fixed-order tickets are impossible under all-strong comparisons. The source controls retired are precisely the two original groups of (01234) (part 0, entries 8–9) and 21 of (01324) (part 0, entries 10–19; part 1, entries 0–10). Each original word has 40 unique physical chart/base members. The group counts are original control obligations, not distinct posets or additional geometric coverage. They are disjoint from the six previously closed tag4 controls and the earlier 225. The cumulative strict source grade is therefore 254/315 (80.63%); the remaining original controls are 61, without claiming the other tag4 or tag7/tag21 directions complete.
+
+
+## Width four: true two-chain cut and same-law initial-rank donor (tag27, selected slot 2)
+
+The actual five-name B order is x=0<v=1<u=4 and x,y=2<z=3, with precisely these comparabilities and their transitive consequences. The selected actual zero C-min c=5 has original fixed strong position x→y→c→v→z→u. All three terms of the simpler fixed score J=S_xy+S_yc+S_cv are original positive directions; S_ab is +1 for a before b and −2 otherwise. This replaces the original fixed 8Sa0+14S02+11Sc1+12S2c only for this guard. Keep the full genuine exterior C′, including spectator and all descendants. True physical caps are bounded by [7,6,5,6,6,5] for x,v,y,z,u,c; the genuine actual base adjustment only restricts them further. Every name in C waits for a, the original head b is before B, and when j B names precede the first actual C letter the true number of a insertions is 2+j. The proof retains those weights on every stratum.
+
+### 1. Physical x late: three-marker rank capacity
+
+Freeze actual x physical h=r≥2, z,u physical slots, and their literal order; x must precede z,u. Delete y,c,v,a. In the retained word of x,z,u, restore y,c,v in true gap sets [1,B],[1,K],[r+1,V] respectively, with true upper B constrained by z, V constrained by u, and actual c cap K. These three restored names have no cross comparisons. The physical cap gives B,K,V≤8 (three retained marks; B,K original ≤5, V≤6 but actual before u at most rank u≤8). Precisely all v gaps r+1..V are legal; if empty contribution zero. For each fixed v gap j, restore v first, so shifted actual y/c caps B'=B+[j≤B], K'=K+[j≤K], v retained rank j. x rank r unchanged. Then restore y,c; same-gap orders both actual. In these formulas S=1 forward,−2 backward. Let m=min(B',K'), M=min(K',j), N=B'K'+m, L=K'(B'−r)_++(m−r)_+, H=m(K'+1)−m(m+1)/2, Q=B'M+min(B',M). These are the exact total pairs and three forward counts, respectively. a insertion weight is 2 plus one iff y initial and literal before c (x,v,z,u all late). The extra weight contributes M−K' to J/3 (y<c, x not before y). Thus exact F_j=2(L+H+Q−2N)+M−K'.
+
+#### General width/degree-free scalar capacity
+For arbitrary true gap caps B,K,V and r≥2 as above, the following sufficient condition uses no sign-profile scan: B≤r or K<2r, or the inequalities on n,d below. Main application V≤8. If B≤r then B'=B, L=0, so F_j≤0. If K<2r, K'≤2r; direct formulas give L+H−N≤0: if B'≤r or K'≤r this follows from disjoint/zero events; otherwise if B'≥K', 2(L+H−N)=(K'+1)(K'−2r), and if r<B'≤K' the same expression minus (K'−B')(K'−B'+1). Therefore no positive unless B≥r+1,K≥2r.
+
+Let n=K−r≥r≥2, d=(K−B)_+∈[0,n−1]. If j≤K, K'=K+1 and B'≤B+1, hence 2(L+H−N)≤(K+2)(K+1−2r)−d(d+1). Also B'≥min(B,K)=K−d. The exact remaining loss is
+2(N−Q)+(K'−M)=(2B'+1)(K+1−j)+2(min(B',K+1)−min(B',j)).
+Dropping the final nonnegative term and replacing B' by K−d gives an affine increasing upper row in j≤K. Sum through j=K gives
+E=n[(3/2)(n+1)−r(K+2)+d(n−d)].
+For j>K, K'=K, M=K and exact row ≤ A=(K+1)(K−2r)−d(d+1); indeed B'=B if B<K, and when B≥K the expression independent of B'. These bounds are valid for any true gap parameters and actual weighted restoration. If E≤0 and E+(V−K)_+ max(A,0)≤0, all prefixes ≤0 by convexity of the early affine row prefix. Additional actual tie loss can be retained when needed.
+
+#### Application V≤8 (analytic, not a finite sign table)
+Here n≤6. Since d(n−d)≤n²/4 and r(K+2)≥2(n+4),
+E/n≤n²/4−n/2−13/2<0 on 2≤n≤6 (convex quadratic, endpoints negative).
+Only A>0 and V>K need more. Then V−K≤8−r−n. For fixed n,d, E decreases with r, A=(r+n+1)(n−r)−d(d+1) decreases with r, and 8−r−n decreases. Thus upper bound at r=2 (if r>2 the same comparison permits the argument). Expand the resulting E+(6−n)A:
+P(n,d)=−n³+(9/2)n²+(11/2)n−36+(n²+n−6)d−6d².
+For 2≤n≤3, write n=3−t,0≤t≤1. Constant is −6−(11/2)t−(9/2)t²+t³≤−6, and linear coefficient ≤6. So P≤−6+36/24<0. At n=6, P=−57+36d−6d²≤−3. Remaining n=4 or5 are true adjacent integer rank thresholds. At n4, P=−6+14d−6d²≤13/6<3; at n5, P=−21+24d−6d²≤3. At d=n−1 their values are already negative (−18,−21); hence any positive bound requires d≤n−2. Then for actual r=2, first early v gap j=r+1=3 has B≥K−d≥4, actual B'=B+1≥5, K'=K+1≥7. The omitted true tie loss 2(min(B',K')−min(B',j))≥4 pays all residual P≤3. For actual r>2, the same first-row guard gives B≥r+2 and B'≥r+3=j+2, K'≥j+2, so same loss ≥4. (B≥K−d=r+n−d≥r+2; K'−j=n≥4.) This is an actual tie at the mandatory early v hole; it remains in every V≥K+1 prefix. For V≤K early convex bound already strict. Therefore F_Σ≤0 for every actual retained x,z,u word and all actual caps with r≥2,V≤8. The proof uses a common quadratic capacity and one mandatory tie reserve, no per-geometry sign verdict.
+
+### 2. Physical x and c both initial: an exact same-exterior donor
+
+Physical x=c=1. Let Y,L,Z,T be actual y,v,z,u physical cap minus1, respectively; Y≤Z≤5,L≤T≤5. Late physical gaps numbered1..cap. Sum J/3 over all true initial B ideal orders containing x and all c insertion positions j, actual weight2+j. Ideals x, xv, xy, xyv, xvu, xyz, xyvz, xyvu, all have scores respectively 0,−4,+2,−7,−9,+7,−12,−22,−55 per literal remaining word. These are direct rank coefficients: for each literal initial B order, insert c after j names and sum (2+j)([x<y]+[y<c]+[c<v]−2). For x alone score0 regardless true suffix order; all other listed coefficients independent of suffix order. These are exhaustive actual initial ideals for x<v<u, x,y<z; no source profile scan.
+
+Let C(L,T)=∑_{i=1}^L(T−i+1)=LT−L(L−1)/2, true ordered v,u late restoration count. Let A(L,T;Z)=∑_{i≤L,j∈[i,T]}(Z+[i≤Z]+[j≤Z]), true independent z inserted into v<u word (including same-gap interleavings). Let N(Z,T)=ZT+min(Z,T). Then exact
+G=2A(L,T;Z)−4A(Y,Z;T)+7C(L,T)−9C(Y,Z)−7N(Z,T)−12T−22Z−55.
+Dropping the Y-dependent negative terms increases G. Increasing L to T increases positive terms only. Put C=T(T+1)/2 and m=min(Z,T). Then A(T,T;Z)=ZC+m(T+1): the two chain members together have exactly m(T+1) incidences of a true slot ≤Z. Thus
+G≤7C−12T−55 + Z(T²−6T−22)+m(2T−5).
+On T∈[0,5], first expression convex with max at T5=−10 (T0=−55); Z slope ≤−22; m≤Z and 2T−5≤5. In particular G≤−10−17Z, and more exactly ≤(7T²−17T)/2−55−(22+6T−T²−max(2T−5,0))Z. Retaining L<T and the two Y-dependent negative terms strengthens actual reserve; no false independent donor or changed exterior. This proves conditional x1,c1 and quantifies negative donor available for actual late c debt.
+
+### 3. Physical x initial and c late: exact two-chain cut
+
+#### Exact cut count, no per-shape signs
+
+Set r=k−1∈[1,4]. In the true late exterior (physical slots after initial, retaining fixed c) shift original late cap H to H+[H≥r] for B names. Write B,Z,L,T for y,z,v,u shifted caps. Thus B≤Z≤6,L≤T≤6, B≤5, all avoid r. (If original physical cap H+1≥k include c, so exactly the indicated shift.) Early gaps are 1..r, before c. For any cap X write X_e=min(X,r), X_l=(X−r)_+. Define C(a,b)=ab−a(a−1)/2 (a≤b), N(a,b)=ab+min(a,b), A(a,b;s)=Σ_{i≤a,j∈[i,b]}(s+[i≤s]+[j≤s]). These count actual chain, independent pair, chain plus independent name, including all legal ties.
+
+Initial B ideals containing x are x,xv,xy,xyv,xvu,xyz,xyvz,xyvu,all. Since c late, each initial order weight2+|I|. Let y_e and v_e denote true y,v before c when late. Exact J/3 weights by I respectively:
+x:3(y_e−v_e);
+xv:4(y_e−1);
+xy:4(1−2v_e);
+xyv:−5;
+xvu:5(y_e−1);
+xyz:5(1−2v_e);
+xyvz:−12;
+xyvu:−6;
+all:−21.
+For instance xy has two actual orders, only one with x<y, giving4(1−2v_e); xyv has three actual orders, two with x<y; x,y,v,z has five with two y-first; all nine with three y-first. The weights in other cases follow by literal c after whole initial ideal. These are initial ideal ranks, not source sign tests.
+
+Put E=C(B_e,Z_e), F=C(L_e,T_e), P=C(L_l,T_l), Q=C(B_l,Z_l), A_p=A(L_l,T_l;Z_l), A_q=A(B_l,Z_l;T_l). Summing exactly over late restorations gives
+G=(3B_e+4)A_p−(3L_e+4)A_q+(3E+4Z_e+5)P−(3F+4T_e+5)Q
+−4[A(L_e,T_e;Z_e)+Z_l F+N(L_e,Z_e)T_l+L_e N(T_l,Z_l)]−5(F+L_e T_l)−5N(Z,T)−12T−6Z−21.
+Derivation: for I=x, positive y early/v late splits z early (E·P) or late (B_e·A_p); negative v early/y late dual (F·Q+L_e·A_q). For I=xy, positive v late gives A_p+Z_eP; negative v early splits u early [A(L_e,T_e;Z_e)+Z_lF] or u late [N(L_e,Z_e)T_l+L_eN(T_l,Z_l)]. I=xv negative y late gives A_q+T_eQ; I=xyz gives P−F−L_eT_l; I=xvu negative Q. Remaining initial ideals yield last baseline terms. Every product splits at real fixed c; no altered source weighting.
+
+#### Monotone relaxation via genuine cutoff complement
+
+If L≤r then P=A_p=0 and G<0 immediately. Otherwise L,T>r, so L_e=T_e=r, and write t=T−r≥1,t≤6−r. Increasing L_l to t increases only positive terms. Write F=r(r+1)/2, p=t(t+1)/2. Then A(t,t;q)=qp+min(t,q)(t+1), exact two-chain incidence. Use true cutoff hole B≠r. If B<r, replace B_e by max legal upper min(r−1,Z_e), B_l=0. If B>r, then B_e=r, B_l≥1: reduce B_l to1 only in nonpositive terms. This is a complementary rank cutoff, not taking incompatible positive and negative extrema.
+
+### Z<r (no late z)
+Set z=Z∈[0,r−1], B_e≤z; increase to z. Then G≤
+[3z(z+1)/2+4z+5]p−4z(F+r+1)−4z(r+1)t−5(F+rt)−5z(r+t+1)−12(r+t)−6z−21.
+For fixed t convex in z, hence endpoints0,r−1. At z0, G≤5p−5F−5rt−12(r+t)−21, decrease in r, max at r1 with t≤5; convex t gives endpoints1,5 both negative (−50,−48). If r≥2,z=r−1 then t≤4; the quadratic in t convex, upper via t1,4. Already its terms involving p and t combine to
+[(3r²+5r+2)/2]p−t(4r²+10r+3).
+At t1 this is −(5r²+15r+4)/2<0; at t4 it is −r²−15r−2<0. All other terms negative. This handles all Z<r; Z=r forbidden by true cutoff.
+
+### Z>r
+Put q=Z−r∈[1,6−r], m=min(q,t), and h=0 for B<r, h=1 for B>r. Let b=r−1+h, E=F−1+h. After the monotone relaxation above, G≤D0+q Dq+m Dm, where
+D0=(3F+4r+2+3h)p−(4r²+14r+12)t−(4r+5)F−9r²−27r−21,
+Dq=(3b+4)p−4F−4rt−5(r+t)−6−h[(3r+4)(t+1)+3F+4r+5],
+Dm=(3b+4)(t+1)−4r−5−h(3r+4).
+In h1 use Q=q and A_q=A(1,q;t)=q(t+1)+m; in h0 these vanish. The expression follows directly from exact G and A(t,t;q), A(r,r;r)=rF+r(r+1). No per-chart tests.
+
+If r≥2, t≤4. For D0 use h1 upper; convex t gives endpoints1,4. At t1 D0≤−(4r+2)F−13r²−37r−28≤−184. At t4 D0≤(25−4r)F−25r²−43r−19≤17F−25r²−43r−19≤−154. For Dq, h0 upper since additional h term 3p−[(3r+4)(t+1)+3F+4r+5]≤30−42<0. Convex t endpoints: Dq(t1)=−4F−6r−10<0, Dq(t4)=−2r²+7r−16<0 (negative quadratic everywhere). Similarly Dq+Dm h0 upper (h increment 3p−(3r+1)(t+1)−3F−7r−9<0). At t1 negative, t4 equals −2r²+18r−16≤49/2<25 by completing square. Thus Dq≤0 and Dq+Dm≤25 uniformly. As m≤q≤4,
+q Dq+m Dm=(q−m)Dq+m(Dq+Dm)≤100.
+Hence G≤−54, strict throughout.
+
+If r=1,h0: D0=9p−30t−66; Dq=4p−9t−15; Dq+Dm=4p−5t−20. All convex t on1..5, endpoints prove D0≤−81,Dq≤0,Dq+Dm≤15. Then G≤−81+5·15=−6. If r=1,h1: D0=12p−30t−66, Dq=7p−16t−34, Dq+Dm=7p−9t−43. For 1≤t≤4 all three negative by convex endpoint bounds. Only true t=5 remains (T=6), and m=q since q≤5=t. Then exact relaxed G≤−36+17q. This is the only possible positive late c debt; occurs at r=1 (physical c2) and true original u late cap T0=5 since shifted T=6; original z late cap Z0=q because shifted Z=q+1 and Z>r. Actual c1 donor fromthe initial donor in §2 on identical exterior and original cap tuple satisfies G1≤−10−17Z0=−10−17q. Thus G1+G_late ≤−46. All other late c physical slots nonpositive independently. If actual c cap1, donor itself suffices. No cross-exterior mapping or double use.
+
+
+### 4. Whole original selected-slot proof and grade
+
+Physical x≥2 is covered by §1 with every possible c position, physical x=c=1 by §2, and x=1 with c late by §3. The unique possible positive late debt occurs at actual c2 and is charged once to the legal true c1 restoration in that same exterior, with the actual original z,u cap data preserved. Every other late c position is nonpositive separately. Thus the same fixed J is nonpositive in every original exterior after actual restoration, and so in the full actual law. This contradicts all three fixed strong comparisons. No source group coefficient sign table is used.
+
+The exact original source join covers all 43 ordinary controls (37 Hsplit and 6 Hbern, 97 unique true chart/base members) and the 11 literal nested exceptions. Their union has 108 unique members, precisely the 54 true B-plus-c linear words with both allowed bases. These 54 original proof controls are disjoint from the previously retired 119 on selected slots 0,1,4,5; the new cumulative original tag27 source grade is 173/225 (76.89%). Only the distinct selected slot3 remains, with 51 ordinary +1 literal nested control. No new mother-family geometric coverage is inferred.
