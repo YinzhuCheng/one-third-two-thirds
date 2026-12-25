@@ -2868,3 +2868,333 @@ If first true tail physical slot1, A=1 because x precedes it. If B=1, both heads
 If B=1 no other placements, strict. If B≥2, each extra y placement has x first and k≥2 (x and first true tail mandatory initial), p≥B+2 as actual retained z rank≥B. Each score ≤2T−C2(p)≤20−4p+3≤15−4B. B2 has at most one +7 debt, B3 at most two +3 debts, B≥4 none. Paired reserve≥23 pays all, same actual C′ and p,T. This proves all genuine first-slot cases, including y crossing initial v.
 
 Consequently every fixed actual exterior has nonpositive J, contradicting all fixed original comparisons strong. Entire original selected slot4 20 groups, all true m1/2, 60 chart/base covered without old coefficient arithmetic. This independently reproduces the signed 1791/1796 shared mechanism with actual tag49 common top and no assumed nonrelation with v/u. Independent mathematical review and exact source membership confirmed all 20 ordinary groups and 60 unique actual chart/base members, disjoint from previous 40. Thus original source1322 is 60/174 strict (34.48%); no other source or mother-family count added.
+## Width-four A1/B5 source 1252: case2_5 x-first and y-first fixed Gamma price (35 controls)
+
+The exact original N-shaped private order is x,y<z, y<w. The selected actual C-minimum c has no B predecessor; the actual supported C-minimum d has B support y alone. Both c,d lie above the original two roots A,b. The original fixed strong path is y→x→c→w→z→d with A→y. Use the fixed positive subscore J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d) throughout every exterior word, comparison direction never adapted to local chart. Freeze the full genuine C″=C\{c,d} exterior. Actual cap vector on x,y,z,w,c,d is [4,6,5,4,4,5] for the five noninitial gap shapes. The true neg-A and pos-A restoration words retain all actual c,d support, the factorial cancellation at g, and positive remaining Gamma weight. We give proofs for all actual x-first and y-first cutoff words; this is a strict replacement of exactly 35 original controls, not an induced-poset probability approximation.
+
+
+### Initial Beta counts for the exact common price
+
+#### Structural reduction: a real leaf swap
+x is initial. If y is late, A<y (including the neg-A branch) and x<y, giving J per literal word ≤5−8+1+2=0. Thus consider x,y initial. Fix the actual slots of c and w. In this subdomain z,d are independent leaves except that z follows x,y and d follows y,A; their actual early/late flags determine the initial word graph.
+Let d's cutoff be Kd and z's Kz≥Kd. For distinct z/d slots both ≤Kd, pair the assigned slots (r,s) and (s,r). Both are actual legal slot vectors with the same full gap occupancy (including all true labels); their late word multiplicities coincide, and their original initial restoration scores must be *summed*, not blindly paired by label swap when one leaf initial. If z>Kd, its actual slot exceeds d's, and is an unpaired donor. A same-slot assignment is treated by exact tie order. The entire actual z,d grid is a disjoint union of these paired, unpaired, and diagonal configurations (both x,y initial and c,w fixed). Every actual late slot contains only incomparable leaves because all predecessors x,y,A are initial; thus its literal word multiplicity is the factorial of its occupancy. Such common multiplicity can be factored from the following initial score calculation, but there is no equalization across different actual gap occupancies.
+
+#### Uniform initial-rank beta calculation
+Use four Boolean flags C,W,Z,D ∈{0,1} for c,w,z,d respectively in initial gap; here Z flag is not the extension normalizer. Put e=2+C+W+Z+D. The neg branch counts e! times initial order-polytope volume of x,y and flagged leaves; the pos branch counts (e+1)! times volume including A. This is simply decomposition of a unit box into true order simplices, each with volume reciprocal factorial, exactly matching outer Gamma factorial cancellation. Conditional on y's residue t=1−y and x's residue v=1−x, let alpha=min(v,t). In pos branch let u=1−A and beta=min(u,t). Neg branch A before all names and d residue ceiling t; pos branch d residue ceiling beta; c residue ceiling u. For initial c,w,z,d, actual allowed residue intervals are respectively [0,1] or [0,u] for c, [0,t] for w, [0,alpha] for z, [0,t] or [0,beta] for d. This retains **actual** A<c,d and x,y<z, y<w,d conditions, including all dependencies involving the initial markers.
+
+All counts can be evaluated via one raw variable t. Define the elementary polynomials, for nonnegative integer r,k,
+F(r,k;t)= t^(r+k+1)/(r+k+1) + t^k(1−t^(r+1))/(r+1),
+F_k=F(0,k;t), G_k=t^(k+1)/(k+1),
+H_k=t^(k+2)/(k+2)+t^k(1−t²)/2,
+K(r,k;t)=t^k(1−t^(r+1))/(r+1).
+Indeed F(r,k)=∫_0^1 u^r min(u,t)^k du; G_k restricts v<t; H_k=∫ v min(v,t)^k dv; K restricts u>t. Write integral operator L(p)=∫_0^1 p(t)dt, given by L(t^i)=1/(i+1).
+
+Let V,A1,B1,C1,D1 be unnormalized initial counts of all words, A<y, y<x, x<c, z<d. The exact neg integrands (to multiply by e! and L) are:
+V−=t^(W+D)F_Z; A−=V−;
+B−=t^(W+D)G_Z;
+C−=t^(W+D)[(1−C)F_Z+C H_Z].
+The exact pos integrands (multiply by (e+1)! and L) are:
+V+=t^W F_Z F(C,D); A+=t^W F_Z K(C,D);
+B+=t^W G_Z F(C,D);
+C+=t^W[(1−C)F_Z F_D + C M_{Z,D}(t)].
+Here the extra true c comparison inserts a further min(u,v), and
+M_{Z,D}(t)=t F_Z F_D − F_Z t^(D+2)/[(D+1)(D+2)] − F_D t^(Z+2)/[(Z+1)(Z+2)]
++ t^(Z+D+3)/[(Z+1)(D+1)(Z+D+3)] + t^(Z+D)(1−t)^3/3.
+For a direct derivation, write min(u,v)=∫_0^1 1_{r≤u,r≤v}dr and split at r=t. For r≤t the tails are F_Z−r^(Z+1)/(Z+1) and F_D−r^(D+1)/(D+1); for r≥t they are t^Z(1−r), t^D(1−r). Multiplying and integrating gives exactly M, including all actual initial occupancy.
+
+If z initial and d late, D1=V; if z late and d initial, D1=0. If both late the leading slots decide direction, and any actual same-slot pair has exactly D1=V/2 by leaf-swap within the literal late words. If both initial:
+D− integrand=t^W F_2/2,
+D+ integrand=t^W[(1−C)(t²/2−t³/2+t⁴/8)+C(t²/4−t³/6−t⁴/24+t⁵/30)].
+Indeed z<d means z residue larger than d residue. The allowed (z,d) residue area is ∫_0^alpha min(beta,r)dr. For neg alpha≤t=beta yields alpha²/2. For pos, integrate v with v≥r for 0≤r≤t, giving 1−r; integrate u with u^C min(u,r), giving r−r²/2 when C=0 and r/2−r³/6 when C=1. Their product integrated 0..t is the displayed formula. This is a true marked beta integral, not an abstract random race detached from original slot weights.
+
+Thus V=e!L(V−)+(e+1)!L(V+), etc. For D1 both initial use the two D integrations above; for at least one late use fixed comparisons or tie average. The raw initial price is exactly
+15 A1 +12 B1 +3 C1 +6 D1 −24 V.
+This one identity handles all real caps and all early labels.
+
+#### Explicit algebraic sign
+Here is a reproducible algebra compression of the preceding single-variable beta formula. Treat C,W as Boolean indeterminates (C²=C, W²=W). Let [a,b,c,d] mean a+bC+cW+dCW. The following polynomial coefficient vectors follow by substituting F,G,H,K,M and integrating each monomial using L(t^i)=1/(i+1). The factorial dependence can itself be handled inside this ring: for n=2+Z+D, e! = n![1+nC+nW+(n²+n+1)CW], and (e+1)! uses n+1 analogously. Thus the computation is a single fixed degree-two Boolean algebra expression, not a sign check on physical chart cap profiles.
+
+For (Z,D)=(0,0):
+V=[8,10,7,17], A1=[5,9,2,11], B1=[4,5,6,13], C1=[8,3,7,8].
+For (Z,D)=(0,1):
+V=[11,26,22,77], A1=[7,20,11,50], B1=[7,17,17,59], C1=[11,11,22,37], D1=0.
+For (Z,D)=(1,0):
+V=[10,18,20,52], A1=[5,14,7,32], B1=[5,9,13,33], C1=[10,11,20,36], D1=V.
+For (Z,D)=(1,1):
+V=[21,65,63,257], A1=[12,46,30,158], B1=[12,38,42,172], C1=[21,43,63,179], D1=[10,28,30,110].
+
+For an explicit check on the overlap beta calculation in the last line, C=W=0 gives e=4: neg V=24 L(tF_1)=24·5/24=5; pos V=120 L(F_1²)=120·2/15=16, hence V=21. A1=5+120 L(F_1·t(1−t))=5+7=12. B1=24 L(t²·t/2)+120 L(G_1F_1)=3+9=12. C1=21. D1=24 L(F_2/2)+120 L(F_1²/2)=2+8=10. All the other vector coefficients are the same polynomial integrals with formal C,W (one or both extra factors), no unknown multipliers.
+
+Substitution in the raw price now gives the universal sign formulas:
+1. Both z,d late, distinct slot pair (one z<d, one z>d): pair price = −42−12C−48W−24CW.
+2. Both late same-slot tie: exactly half of price 1 per common late multiplicity.
+3. One initial, one late, paired true slots: pair price = −57−60C−132W−231CW.
+4. Both initial: price = −57−117C−189W−537CW.
+5. Unpaired z>d, both late: price = −45−36C−45W−63CW; if d initial (z late): −42−87C−93W−279CW.
+Every displayed expression is strictly negative for every Boolean flag because all coefficients are nonpositive and constant negative. Distinct-slot pair formulas already sum both complete original initial rank laws. Multiplication by common positive late tie multiplicities and original common external weights preserves sign. Every actual gap coefficient is therefore nonpositive in its true rising-factorial basis. The constant coefficient (all six initial, C=W=Z=D=1) is strictly negative: price −900, scaled by 720 gives −648000. This conclusion holds for every nonnegative genuine gap parameter, with no cap-size bound after the two true structural guards. Thus fixed J<0 and the original hypothetical simultaneous strong comparisons are impossible. 
+
+
+### Actual x-first cutoff, arbitrary later d
+
+#### Actual posterior and exact polynomial
+As in the strict first-x proof, if y is not initial, every literal J≤5−8+1+2=0. For x,y both initial, fix only the actual slots of c,w. Let C,W be their Boolean initial flags. Every actual late marked name is a leaf with all its predecessors initial. Hence the product of the actual late slot permutation multiplicities cancels exactly with the factorials in the original gamma restoration coefficient 720/∏n_j!. This is true for all actual same-slot ties, including when z,d share a slot. For fixed c,w, put n_j=their actual occupancy in each late gap j. The baseline product is ∏(s_j)_{n_j}. An additional actual mark in gap j changes the factor by s_j+n_j; two give (s_j+n_j)_2. This identity holds even if some s_j=0, as a polynomial identity without division. Thus local fixed c,w weighting uses the true gamma posterior shape s_j+n_j, not an artificially equalized choice of gaps.
+
+Let p be the sum of these shapes over common late slots (within both actual z,d cutoff limits), q the sum over d's actual extra late tail beyond z (zero if d≤z cutoff). If z has extra late tail beyond d, write r for its shape. Only one of q,r can be positive. Actual two labelled late markers on the common prefix contribute total (p)_2: expanding ∑_j(s_j+n_j)_2+∑_{j≠k}(s_j+n_j)(s_k+n_k) gives p(p+1). In this common square the two literal comparison orientations have equal **aggregate true weight**, by swapping only late z,d labels, including equal-slot orders. The averaged initial price is the half-pair polynomial from the earlier proof. Mixed one early/one common late uses a true two-orientation sum times p. A marker in the exclusive d tail must be later than any common z slot, so its comparison direction is fixed z<d. The other z can be initial or common late. If there is an exclusive z tail, it gives only the negative unpaired z>d prices of the earlier proof and can be omitted in an upper bound. 
+
+Denote the **actual raw initial** price polynomials from the earlier Beta formulas:
+B = both initial = −57−117C−189W−537CW;
+M = sum of one-initial/one-late two directions = −57−60C−132W−231CW;
+L = averaged both late common orientations = −21−6C−24W−12CW;
+P1 = z initial, d late = −15+27C−39W+48CW;
+P0 = both late z<d = 3+24C−3W+39CW.
+The last two are the original one-sided prices, not bounds chosen after observing the gap. They follow by the same exact initial counts V,A1,B1,C1,D1 with D1=V; no new initial calculation. Since all actual choices have just been integrated with the same gap occupancy baseline, the entire x,y initial block at each fixed c,w actual slots has price, omitting only genuinely negative extra-z terms, at most
+F(p,q)=B+Mp+L p(p+1)+q(P1+P0 p),
+times the common nonnegative external and baseline factors.
+This is an exact common gamma quadratic when d cutoff≥z; if z cutoff is later, q=0 and the dropped extra-z terms are strictly negative or zero.
+
+#### Uniform sign
+p≥0, 0≤q≤8. Substitute the Boolean flags. This is not a per-chart sign test: the four possibilities simply distinguish which of the two actual other leaves lie in initial common gap, with single shared quadratic.
+- C=W=0: F=−57−78p−21p²+q(−15+3p) ≤−57−54p−21p²<0.
+- C=0,W=1: F=−246−234p−45p²−54q<0.
+- C=1,W=0: F=−174−144p−27p²+q(12+27p) ≤−78+72p−27p²=−30−27(p−4/3)²<0.
+- C=W=1: F=−900−543p−63p²+q(21+63p) ≤−732−39p−63p²<0.
+All sign controls are exact ordinary quadratics, independent of any actual chart size profile. Fixed c,w both initial is always legal and its baseline is 1, so there is always a strictly negative contribution. Since all y-late contributions are nonpositive, the full true original J<0.
+
+
+
+### Actual y-first: chain-event formula and elementary preliminary guard
+
+Same original graph and fixed J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d). Actual y cutoff is first, so y initial. Actual d cutoff no later than z, and x cutoff no later than z by true x<z. Fix real C'' exterior; fix actual c,w slots. Define C,W∈{0,1} flags for their being initial. Conditional late gamma shape in each gap is the true s_j+n_j where n_j is actual c,w occupancy (factorial/late ordering same-weight cancellation as earlier first-x Gamma theorem). Let h,p,H be sums of these shapes across late slots up to actual x,d,z cutoffs, respectively; h,p≤H. 
+
+If p≤6 and either (C+W≥1) or (h≤3), then this full actual c,w slot block is strictly negative under the original fixed J. This is an original-clock shape condition, not a new source-chart count. If the condition holds for every actual c,w slot block, the true poset/fiber is closed by this theorem. In particular raw x late shape≤1 and raw d≤4 guarantee h≤3,p≤6 irrespective of other leaf slots. No bound on total H, width, or incomparable degree is required.
+
+#### 1. x-initial contribution
+Even though x may be allowed late, its actual initial restoration subdomain is always legal. It is exactly the earlier first-x beta polynomial for fixed c,w, now with p=d common late shape and r=H−p extra z shape. The common negative price and exclusive-z contribution sum exactly
+F_0(p,H)=B+Mp+L(p)_2+(H−p)(N1+N0 p),
+where
+B=−57−117C−189W−537CW,
+M=−57−60C−132W−231CW,
+L=−21−6C−24W−12CW,
+N1=−42−87C−93W−279CW,
+N0=−45−36C−45W−63CW.
+This follows from the exact common true gamma occupancy of the earlier proof; in extra z tail z>d and d may be initial or common late, giving N1 or N0 respectively. No donor reused in x-late part; these are disjoint real x regimes.
+
+#### 2. Actual x-late chain and three-marker event
+If x late then z late and x<z, y<x always. For c initial S(x,c)=−2Z; for c late S(x,c)≤+Z. Assume the same c,w fixed actual slots; d may be initial or late. Only initial names A,y and flagged c,w,d are left, with actual y<w,d and A<c,d. Let D be d-initial Boolean flag. The neg volume integrand (residue t=1−y) is t^(W+D); pos volume t^W F(C,D;t); pos A<y integrand t^W K(C,D;t), using the explicit polynomials of the earlier beta calculation. Multiply neg by e!, pos by (e+1)! for e=1+C+W+D and integrate t. Direct use of L(t^j)=1/(j+1) gives initial V_D and S_Ay as common Boolean polynomials:
+V_0=3+2C+W+3CW, V_1=3+5C+4W+12CW,
+S_Ay=2C−2W in both cases.
+Thus the upper raw price when z>d is G_D=5S_Ay+(1−3C)V_D. In the Boolean algebra C²=C,W²=W, these simplify to
+G_0=3−3C−9W−9CW, G_1=3−9C−6W−36CW.
+If d initial, z>d always and its contribution is G_1. If d late, z<d changes the original price by +6 V_0 compared to z>d. This price upper uses S(x,c)≤+Z only when c late, no reselecting original comparison.
+
+Write positive random variables X,Z,Dlate for lengths of actual late prefix windows, with shared gamma increments and X≤Z, Dlate≤Z. The actual x<z late-chain integral is T=X(Z−X/2). Its expectation is τ=h(2H−h+1)/2. This follows from splitting Z=X+R, independent gamma variables, E[X²]=(h)_2. For d late the total integrated volume is E[Dlate·T]≤(p+2)τ: expand T=X²/2+XR into nonnegative degree-two monomials of actual independent gamma gap coordinates. Multiplying by the d-prefix sum increases the conditional mean of that sum by at most 2 via the gamma rising-factorial moment identity, and then average over nonnegative monomial terms (including zero shapes by continuity). The event x<z<d integrates exact three-marker volume
+[
+E_{m chain}=\frac{(p)_3-(p-min(h,p))_3}{6}.
+]
+Indeed z,d must both precede the true d cutoff, while x must additionally precede its x cutoff. Of all triples ordered x<z<d in the d-window, subtract those wholly beyond x's cap; orders within each common interval give cubic volume /6. Same original latent window increments, posterior already tilted by actual c,w occupancy. This is a true **three-marker event**, not a stochastic comparison based on independent windows detached from the original full law.
+
+Consequently the x-late contribution is at most
+max(0,G_1)τ+max(0,G_0)(p+2)τ+ V_0[(p)_3-(p-min(h,p))_3].
+All terms have the same fixed c,w baseline, which remains nonnegative even at zero gaps. This bound omits only negative contributions and preserves the actual original y,x and z,d orientations.
+
+#### 3. Parametric sign, not a finite chart test
+If C+W≥1, both G_0 and G_1 are nonpositive. Bounding the last term by V_0(p)_3 suffices, and drop the already-negative extra-z tail. For C=1,W=0 the sum is at most 5p³−12p²−134p−174, which for p≤6 is ≤(108−134)p−174<0. For C=0,W=1 it is 4p³−33p²−226p−246, immediately negative as 4p³≤24p². For C=W=1 it is 9p³−36p²−525p−900, ≤18p²−525p−900<0. No condition on h,H beyond h≤H.
+
+For C=W=0, total upper
+F ≤−57−78p−21p²−(H−p)(42+45p)+3(p+3)τ+3[(p)_3−(p−min(h,p))_3].
+Assume h≤3, p≤6.
+- If p≥3 then H≥p≥3, τ≤3(H−1). Cubic difference≤(p)_3−(p−3)_3=9p²−9p+6. Coefficient of H−p in this upper is −42−45p+9(p+3)=−15−36p<0; thus H=p maximizes upper. Result 15p²−87p−66, convex with endpoints p3→−192 and p6→−48, strictly negative throughout.
+- If p≤3 and H≥3, τ≤3(H−1) and cubic difference≤(p)_3. Same H-coefficient negative, so H=3 maximizes upper. Result −129−147p+33p²+3p³, convex with endpoints −129 and−192, both negative.
+- If p≤H≤3, τ≤H(H+1)/2. The upper is convex in H; check H=3 by previous bound, and H=p yields (9/2)p³−6p²−(135/2)p−57 ≤(15/2)p²−(135/2)p−57≤−45p−57<0 because p≤3. 
+
+This proves the stated sufficient condition using a single structural polynomial F, an exact true three-event gamma count, and elementary convexity. It demonstrates how larger H (late z opportunity) can **help** the negative budget rather than requiring a fixed cap bound. This is a conditional mechanism only: the complete D9 y-first chart family does not automatically satisfy the stated shape guard for every real c,w slot. Do not add any source count solely from this theorem.
+
+Notation clarification after independent literal check: a bracket [a,b,c,d] for Boolean C,W denotes polynomial a+bC+cW+dCW, not its four values. Thus actual initial total counts V0=(3,5,4,9), V1=(3,8,7,24) on (C,W)=(00,10,01,11), actual S_Ay=(0,2,−2,0). G0 raw values (3,0,−6,−18), G1 (3,−6,−3,−48). All displayed price polynomials and bounds used these correct totals. The initial beta count formula in the y-earliest conditional theorem §2 gives exactly these coefficients; librarian independently matched literal counts.
+
+### Actual y-first and d cutoff no later than z: common-c and exclusive-c payment
+
+#### Statement
+Keep original fixed J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d) and actual source graph x,y<z, y<w,d, c,d>A,b. Assume y has first actual cutoff and d cutoff ≤ z cutoff. In D9 mask2, the true late cap-shape bounds of x,c,w,z,d are 4,4,4,5,5. We prove J<0 for the whole original fiber with these guards. This covers all 40 true chart orders with y first and d≤z, without any further chart/shape sign condition. Together with separate x-first theorem (30), 70 distinct actual chart orders now have a strict structural proof. Actual source-group net remains for librarian.
+
+Use the same actual original restoration and prior y-first conditional Gamma proof. For fixed actual c,w slots, their true late gap occupancy shifts gamma shape by those actual marks and does not equalize external weights. For y initial, split x-initial and x-late; the latter forces true late x<z. Denote actual late gamma sums to x,d,z by h,p,H (h,p≤H). Let C,W be initial flags of c,w. The earlier proof gives
+F0=B+Mp+L p(p+1)+(H−p)(N1+N0p)
+for x initial, and upper x-late cost
+max(0,G1)τ + max(0,G0)(p+2)τ + V0[(p)_3−(p−min(h,p))_3],
+where τ=h(2H−h+1)/2, and actual initial polynomials G0,G1,V0, B,M,L,N1,N0 are exactly those previously derived from one-variable beta integrals. In particular if C+W≥1 then G0,G1≤0. With at most one of c,w late, p≤5+1=6. Prior polynomial bounds close **every** such actual fixed slot block irrespective of h,H. We will retain c-initial negative reserve rather than count it twice.
+
+Thus only C=W=0 (c,w both late) requires further argument. In this case x-initial expression is exactly
+−57−78p−21p²−(H−p)(42+45p).
+For x late, actual initial raw V0=V1=3, S_Ay=0, and Syx=+1 per restore. With c late, when z>d the coefficient from 4Syx and 2Szd cancels exactly, so the remaining baseline is simply Sxc (times actual initial word multiplicity). When z<d, extra +6 per restore is added, giving event contribution 18 E[x<z<d] (with actual full common late weights). This is the earlier true three-chain event, bounded by 3[(p)_3−(p−min(h,p))_3]. We now pay the baseline more tightly than its crude positive maximum.
+
+#### 1. Real common c window: exact elimination of baseline
+Fix an actual w late slot, not c's slot yet. The true late gamma posterior shapes before inserting c are s_j+[w occurs in gap j]. Let h0,p0,H0,k0 be the corresponding actual x,d,z,c prefix shape sums. Thus h0,k0≤5 and p0,H0≤6. These variables are already tilted by the fixed w occupancy, all same original full restoration measure; no artificial independent windows.
+
+Split c's true late cutoff into its common prefix with x and its exclusive suffix beyond x, if any. Condition on actual latent gamma gap lengths, and on c being in the common prefix [0,min(X,Ccut)] (same true late origin), where X and Ccut denote the corresponding real lengths. Conditional x,z late and x<z, the density of x on [0,X] is proportional to Zlen−x because its true z successor may occupy any coordinate in (x,Zlen], with X≤Zlen. The mean is
+E[x]=[Zlen X²/2−X³/3]/[Zlen X−X²/2]≥X/3
+(the difference numerator minus (X/3) denominator is X²(Zlen−X)/6≥0).
+c is independent uniform in the common prefix under this conditioning, since its true predecessors A,b already initial; y,w,d constraints do not involve c in the late part. Therefore
+P(x<c)=E[(1−x/min(X,Ccut))_+]≤E[1−x/X]≤2/3.
+Hence its original comparison S(x,c) aggregated over *that actual common prefix* is nonpositive. It may not be negative in each individual c slot, and we use only the aggregate; all other original scores and weights remain unchanged. This argument applies both when d is initial and late, since the d-mark contributes an independent total late window factor before its comparison is counted. Thus the common c block needs only the true 18 E[x<z<d] event as positive x-late debt, without the baseline Sxc at all.
+
+After splitting common c into actual gaps again for other terms, the original gamma tilt by c in that gap adds exactly one unit if its actual gap belongs to a specified prefix, and its weight is that gap's shape before restoring c. For each posterior p≤p0+1≤7, the x-initial budget plus event upper (discarding negative extra-z and subtractive event term) is
+U(p)=−57−78p−21p²+3(p)_3=3p³−12p²−72p−57.
+For 0≤p≤7, 3p³≤21p² so U(p)≤9p²−72p−57≤−9p−57<0. This is a uniform bound on the aggregate common c score after removal of common Sxc, not a claim that that removal holds pointwise by c-gap. If c cutoff≤x, all c late is common and done. If c cutoff>x, the total common c insertion weight is h0 (sum of true posterior shapes within x cutoff). The extra c-tail insertion weight is r=k0−h0≤5−h0, with r>0.
+
+#### 2. Exclusive c tail cost: exact shape envelope
+If c is exclusively beyond actual x cutoff, then x<c always (for x late too), and its posterior shift does not increase h=h0. Its actual insertion gap can increase p or H by at most1, so p≤7,H≤7, h≤5, h,p≤H. The earlier true chain identity gives for this individual actual exclusive c slot the price bound
+F(h,p,H)=−57−78p−21p²−(H−p)(42+45p)
++ (3/2)(p+3)h(2H−h+1)+3[(p)_3−(p−min(h,p))_3].
+This follows by adding the positive Sxc baseline for d-initial (=3τ) and d-late (≤3(p+2)τ), and the exact three-marker event. The raw coefficient of H−p in the expression is 3(p+3)h−42−45p ≤3−30p. The extra slot contribution is multiplied by the original posterior c-gap shape; sum of all those shapes is r. No new comparison chosen.
+
+We prove two simple global bounds without finite sign tests:
+(A) If p≤5 then F≤18 for any h≤5,H≤7 satisfying h,p≤H.
+(B) If p≥5 and h≤5, positive F is bounded by max(0,F7(h)), where F7(h)=−1632+798h−87h²+3h³.
+
+Proof (A). For h≤3 the earlier y-first conditional theorem applies because p≤5≤6: F<0. Consider h>3.
+If p≥h, the H coefficient is negative, so maximum at H=p. Expanding for h≤p gives
+F_p(h)=−57−78p−21p²+(12p²+(57/2)p+21/2)h−((21/2)p+27/2)h²+3h³.
+Its p derivative −78−42p+(24p+57/2)h−(21/2)h² is increasing in h on this domain (derivative in h is 24p+57/2−21h>0); at h=3 it is 30p−87>0 since p≥h>3. Thus F_p(h)≤F_5(h), which is increasing on h≤5 (derivative 453−132h+9h²≥18 there) and F_5(5)=18.
+If p<h and p≥1/10, maximum H=h by the H coefficient. At H=h the bound is a convex cubic in p:
+−57−42h+(9/2)h(h+1)+[−30−45h+(3/2)h(h+1)]p+33p²+3p³.
+Its maximum on [0,h] is at an endpoint. At p=0 the constant ≤−129 for 3≤h≤5 (convex h, endpoints −129,−132). At p=h we already have F≤18. If p<1/10 the same H=h expression has negative linear coefficient and gains ≤33/100+3/1000; possible positive H increase costs at most3·7=21, still strictly negative. This proves (A).
+
+Proof (B). Since p≥5≥h the H coefficient is negative and F≤F_p(h). For h≥5/2,p≥5, the above p derivative is positive (it increases with h on h≤5,p≥5; evaluate at h=5/2,p=5 gives 141/8>0 and increases with p). So F≤F_7(h). For h≤5/2, the original F at H=p is increasing in h (chain moment and event both increasing), hence ≤F_p(5/2)≤F_7(5/2)<0. Substitution p7 yields the polynomial in (B). 
+
+Consequently, if all exclusive slots have p≤5, total positive debt ≤18r≤90. In general, when h≤3, F7 is increasing on [0,5] (derivative 798−174h+9h²>0), so F7(h)≤F7(3)=60. With (A), r≤5 gives total positive exclusive debt≤300. If h>3, for h=3+t, 0≤t≤1, concavity of F7 on [3,5] gives F7(h)≤60+357t. Thus (5−h) max(0,F7(h))≤(2−t)(60+357t)≤120+654²/(4·357)<558. On [4,5], 5−h≤1 and F7(h)≤F7(5)=558. Combining also (A), total positive exclusive debt≤558 throughout h>3. These bounds are explicit quadratic/cubic calculus, no table or exact profile maximization.
+
+#### 3. True c-initial reserve, once only
+Return to the fixed actual w late slot and original w-tilted prefix shape p0≤6. A c-initial original block (C=1,W=0) is always legal; from earlier beta polynomials and three-chain bound it contributes at most
+R(p0)=−174−144p0−27p0²+5(p0)_3=5p0³−12p0²−134p0−174.
+For p0≤6 this is ≤−174 (since 5p0³≤30p0² gives ≤18p0²−134p0−174<−174 unless p0=0). If p0>4, R(p0)≤−330: it is increasing on [4,6] (derivative 15p0²−24p0−134≥10), and R(6)=−330.
+
+Now combine the **disjoint actual** c initial, common late, exclusive late regions with same fixed actual w slot.
+- If p0≤4, all exclusive posterior p≤p0+1≤5, debt≤90 <174 reserve R; common is negative.
+- If p0>4 and h0≤3, all exclusive debt≤300 <330 reserve R; common is negative.
+- If p0>4 and h0>3, exclusive debt≤558. In each common c gap, posterior p∈[p0,p0+1]⊂[4,7]. U(p)≤−120 there because U is convex on [4,7] and endpoint values −345,−120. Total original common c weight h0 yields ≤−120h0<−360. Add once the c-initial reserve −330, total <−690, safely pays 558.
+These comparisons never pay the same negative initial or common term in a second block; they close the entire fixed actual w-late fiber. If no exclusive tail exists, c late block already negative and c-initial independently negative. For w initial, both possibilities c initial/late are covered by C+W≥1 argument, without borrowing the w-late reserve.
+
+
+
+### Actual y-first and later d: common-c posterior shift envelope
+
+#### 1. One common late-chain upper and two posterior shift inequalities
+Condition on actual c,w slots, with C,W their initial flags, and shifted true gamma prefix shapes h≤p (x,z) and q≥0 (d-exclusive beyond z); shape p+q ≤5+#actual late c,w. For x initial, exact true gamma price as before
+B+Mp+L(p)_2+q(P1+P0 p),
+B=−57−117C−189W−537CW, M=−57−60C−132W−231CW, L=−21−6C−24W−12CW,
+P1=−15+27C−39W+48CW, P0=3+24C−3W+39CW.
+For x late, true x<z chain moment τ=h(2p−h+1)/2≤p(p+1)/2. If d late, its whole window contains z, so E[Dlate·T]=(p+q+2)τ exactly (gamma tilt by each degree-two actual nonnegative chain monomial). Actual x<z<d event contribution
+E = [(p)_3−(p−h)_3]/6 + qτ,
+where the first term integrates all three within z cutoff (subtract those beyond x), and d's extra tail beyond z is an independent true gamma increment of shape q. Apply the previous initial beta count with only y core initial: V0=3+2C+W+3CW, V1=3+5C+4W+12CW (Boolean coefficient vectors, actual values 3,5,4,9 and 3,8,7,24), S_Ay=2C−2W. Raw x-late baseline when z>d is G0=3−3C−9W−9CW, G1=3−9C−6W−36CW (Boolean coefficient vectors; actual values 3,0,−6,−18 and 3,−6,−3,−48) for d late/initial, respectively.
+
+Because c cutoff≤x, the entire actual c-late window is common prefix with x. For fixed real lengths and any d regime, E[x | x<z]≥X/3, so the aggregate original Sxc over this actual c-late pool is ≤0 (prior common-c proof). Thus when C=0 remove its earlier baseline upper +V_D, replacing G_D by G_D−V_D. This is an **aggregate** removal over c's full real common window; it is not claimed separately per c slot. All other terms can still be summed over c-gap choices using their true weights, so after this removal the common upper for each remaining priced term is
+U(C,W;p,q)=B+Mp+L p(p+1)+ V0(p)_3+q(P1+P0p)
++ [6V0 q+G1' +(p+q+2)G0']_+ · p(p+1)/2,
+where G_D'=G_D if C=1 and G_D−V_D if C=0. Indeed drop only negative terms −V0(p−h)_3 and any negative linear coefficient multiplying τ, and otherwise bound τ by p(p+1)/2. Every coefficient is true same-law, and we no longer need h. 
+
+Explicitly, writing P,Q for its shape arguments:
+U10=5P³−12P²−134P−174+Q(12+27P)+(15Q−3)_+P(P+1),
+U00=3P³−12P²−72P−57+Q(9P²+12P−15),
+U11=9P³−36P²−525P−900+Q(21+63P)+(18Q−9P−42)_+P(P+1),
+U01=4P³−33P²−226P−246−54Q+(7Q−5P−15)_+P(P+1).
+
+Now remove conditioning on late c,w slot assignments, preserving actual weights. Write p,q for raw original z and d-exclusive gamma shapes before either c/w, p+q≤5, and κ for actual raw c-late cap shape (≤4 and within z). If w late, posterior either shifts (p,q) by (1,0),(0,1), or (0,0), depending its actual gap relative to z,d. Each has true original gamma insertion mass, sum ≤4. If c late it shifts p by1 because c cutoff≤x≤z. Its insertion mass is κ, increased by1 only if actual w falls in c cap. For two such marks the joint mass is κ times w's mass + their actual overlap shape ≤4κ+κ=5κ, exactly from E[C_length W_length]=κ w_shape + common-prefix shape. In a weighted upper one may therefore use nonnegative upper envelopes a= max(0,U10(p+δ,q+ε)), b=max(0,U00(p+1+δ,q+ε)) with actual w shifts δ,ε∈{0,1}, δ+ε≤1. Total original price at most
+[ U11(p,q)+4a ] + κ[ U01(p+1,q)+5b ].
+This is valid even if some late assignment values negative: those have been replaced by a nonnegative upper. c/w initial contributions have their exact weights (no multiplication by a late cap). No negative common Sxc claim is reused: it was removed once for each full actual c-late pool at fixed w assignment.
+
+#### 2. First bracket negative by one universal cubic
+U11 increasing in Q, so ≤U11(p,5−p). Its polynomial is
+9p³−99p²−231p−795+(48−27p)_+p(p+1).
+For p≤16/9 simplifies −18p³−78p²−183p−795, strictly decreasing; for p≥16/9 derivative 27p²−198p−231<0 up to p=5. Thus U11≤−795 and if p≥1 then ≤−1074.
+
+U10 increasing in Q, so bound it for P=p+δ∈[p,p+1] by Q=6−P. For P≤29/5 (Q≥1/5) the resulting cubic is f(P)=−10P³+33P²+103P−102. For P≥29/5, it is 5P³−39P²+16P−102<0 (P≤6). f increasing on [0,2], f(2)=156. On [2,29/5], f''=−60P+66≤−54; tangent quadratic around P=13/4 gives f(P)≤238+1/32+(5/8)(P−13/4)−27(P−13/4)²<240. (The maximum of this upper is 238+1/32+(5/8)²/108.) Hence a≤240 always, and if p≤1 then P≤2 gives a≤156. Therefore first bracket ≤−795+4·156<0 if p≤1, or ≤−1074+4·240<0 if p≥1.
+
+#### 3. Second bracket negative by another universal cubic
+Put P=p+1∈[1,6]. Actual q≤6−P. U01(P,Q)≤4P³−33P²−226P−246 on Q∈[0,6−P]: as a convex function in Q, check endpoints; at Q=6−P its positive-part term is (27−12P)_+P(P+1). For P≥9/4 this vanishes; if 1≤P≤9/4 then it's ≤15·(9/4)(13/4) <54(6−9/4), so the −54Q term dominates. The displayed cubic decreases throughout [1,6].
+
+U00(P',Q) is increasing in Q for P'≥1, so for P'=p+1+δ∈[P,P+1] bound it with Q=7−P'. Result g(P')=−6P'³+39P'²+27P'−162. This is increasing on [1,4], with g(3)=108. Global maximum on [1,7] is <205: on [1,4] ≤g(4)=186; on [4,7], g''=−36P'+78≤−66; tangent quadratic at P'=14/3 gives g(14/3)=1832/9≈203.556, g'(14/3)=−1, hence g≤1832/9+1/132<205. (The derivative at 14/3 is −18·(196/9)+78·(14/3)+27=−1.) Thus b≤205. For P≥3, U01≤U01(3,0)=−1113 and second bracket ≤−1113+5·205<0. For P∈[1,3], P'≤P+1≤4 and g increasing, so b≤max(0,g(P+1)). If g(P+1)≤0 second bracket negative immediately. Else its sum with cubic U01 bound is
+−26P³+72P²+209P−756.
+The cubic part P²(72−26P) has upper ≤24(24/13)²<82 on [1,3] (differentiate; max at 24/13), and 209P≤627. Therefore this sum <82+627−756=−47<0.
+
+
+
+### Actual y-first and later d: exclusive-c tail payment
+
+From the prior common-c shift-envelope theorem, retain its two original disjoint negative reserves:
+R1 = negative upper of c-initial (all w choices);
+R2 = negative upper per unit common c-late mass (all w choices).
+These reserves used the actual shift of w posterior, with late w mass≤4 and extra overlap mass≤1, and apply to the common c prefix even when c has an additional exclusive tail. Let p,q be raw true z and d-extra shape sums, p+q≤5; let h≤min(4,p) be raw x prefix shape. Since c cutoff>x, common c prefix mass exactly h, exclusive c tail raw mass r≤4−h. The previously proved two cubic bounds imply:
+- R1≥118 uniformly (U10 max<239, U11≤−1074 if p≥1; if p≤1, use 156 and −795). For h≥1, p≥h, hence lower R1(h)=−U11(h,5−h)−956:
+  18h³+78h²+183h−161 for h≤16/9;
+  −9h³+99h²+231h−161 for h≥16/9.
+- R2≥47 uniformly. If h≥3/2, then P=p+1≥5/2 and R2≥170. Indeed for P≤18/5 the prior second-bracket bound f(P)=−26P³+72P²+209P−756 has f''≤−246 for P≥5/2; tangent quadratic at P=14/5 with f=−22134/125 and f'=17/25 gives f<−170. For P≥18/5 the other prior bound U01(P,0)+1025≤U01(18/5,0)+1025<−275. If 2≤h≤5/2, P≥h+1≥3 and f decreases there; the bound for P>18/5 is more negative than f(7/2)=−257.25, so R2≥−f(h+1)=26h³+6h²−275h+501. If h≥5/2, likewise R2≥257.
+All these are lower bounds on the *same* disjoint reserves, not extra additive donors. Their joint available reserve is R1+hR2.
+
+It remains to upper bound the entire c-exclusive tail contribution by an amount less than this reserve.
+
+#### 1. True exclusive c slot, w-initial and w-late contributions
+Fix an actual c-exclusive gap beyond x cutoff. Its true insertion mass is its original gamma shape; after restoring this actual c mark the posterior x prefix h is unchanged (since c lies outside x). Let P,Q be shifted z and d-extra shape sums; P≥h,P+Q≤6 before w restoration. x initial contribution in all w cases is the previous actual beta polynomial B+MP+L(P)_2+Q(P1+P0P). For x late, true x<z chain moment τ=h(2P−h+1)/2 and x<z<d event volume
+E=[(P)_3−(P−h)_3]/6 + Qτ.
+The d-late complete volume E[D T]=(P+Q+2)τ exactly, by true full gamma tilt (d window contains x,z). c is in actual extra tail, so Sxc=+Z in x-late region. The previous exact initial beta law gives raw V_D, S_Ay, and price baseline G_D; in this true c-late guard:
+ w initial: V0=4, G0=−6, G1=−3;
+ w late: V0=3, G0=3, G1=3.
+We retain **all** initial negative terms in these formulas, not just a positive-part bound.
+
+For w initial (C=0,W=1) the entire c-extra slot price is exactly
+U_winit = −246−234P−45P²+4[(P)_3−(P−h)_3]−54Q+(18Q−6P−15)τ.
+This is affine in Q, 0≤Q≤6−P. Endpoints Q=0 and Q=6−P yield respectively the following concave quadratic polynomials in P:
+(-45+6h)P²+(-234+6h−9h²)P−246+(1/2)h−(9/2)h²+4h³,
+(-45−12h)P²+(-180+105h)P−570+(109/2)h−(117/2)h²+4h³.
+Both are decreasing for P≥h and 0≤h≤4: first coefficients negative, second vertex ≤h because 105h−180≤2h(45+12h). Thus evaluating at P=h gives the uniform exact upper
+R_w(h)=max(r0,r6),
+r0=h³−(87/2)h²−(467/2)h−246,
+r6=−8h³+(3/2)h²−(251/2)h−570.
+Their difference is 9(h−2)(h−6)(h+3), so r0 is maximum for h≤2, r6 for h≥2.
+
+For w late (C=W=0), after adding w's actual gap mark let new x shape be H (H=h+1 if w inside x prefix, H=h otherwise), and P,Q now P+Q≤7, H≤P; τ=H(2P−H+1)/2. The price is exactly
+U_wlate=−57−78P−21P²+3[(P)_3−(P−H)_3]+Q(−15+3P+18τ)+3(P+Q+3)τ.
+As a function in Q it is affine with coefficient −15+3P+21τ. If that coefficient is negative, maximize Q=0; also τ<5/7. Using E≤(P+2)τ (event volume ≤total d-chain volume) gives
+U_wlate ≤−57−78P−21P²+(21P+45)τ<0
+because τ<5/7. Otherwise take Q=7−P. Expands to the single concave quadratic
+−(24+9H)P²+(165H−42)P+3H³−87H²+84H−162.
+Its unrestricted real maximum (safe enlargement of actual P domain) is
+V(H)=3H³−87H²+84H−162+(165H−42)²/[4(24+9H)].
+Thus w-late price ≤V(H)_+ without checking any actual cap profile.
+
+In the posterior after actual exclusive c slot, w's total insertion mass before x is ≤h, and w's total mass after x ≤4−h+1=5−h if the w cutoff extends beyond x (if not, there is no such mass). The +1 can occur only after x from actual c occupancy. Therefore, including all w-initial and w-late choices, the upper on the fixed exclusive c slot equals at most
+R_w(h)+h V(h+1)_+ +(5−h)V(h)_+.
+Even if this upper is negative, we conservatively bound the total positive *exclusive c debt* by
+D_tail(h)=(4−h)[R_w(h)+h V(h+1)_+ +(5−h)V(h)_+]_+.
+This is valid because the original sum of c-exclusive gap shapes is r≤4−h; no other c/w placement mass is used here. It remains only a single real scalar comparison D_tail(h)<R1+hR2 for 0≤h≤4.
+
+#### 2. Scalar rational function bounds (full continuous domains)
+Write D=96+36h, N=108h⁴−2844h³+21897h²−11628h−13788, so V=N/D. Its derivative numerator P=N'D−ND' is
+−619920+4204224h−30780h²−163296h³+11664h⁴.
+For h≤1, N≤(22005−11628)h−13788<0 (replace h⁴,h² by h and omit negative h³). V increasing on [1,5], and V'≤250 on [1,5/2]. For fully reproducible elementary scalar sign identities: write h=(a+bt)/(d(1+t)), t≥0. For degree n polynomial Q, its numerator after multiplying d^n(1+t)^n is Σ_i Q_i(a+bt)^i[d(1+t)]^(n−i). Applying this expansion to P with (a,b,d)=(1,5,1) gives positive coefficients
+108·[31499,263012,533274,334388,60275].
+Applying to 250D²−P on (a,b,d)=(2,5,2) gives
+144·[106012,203476,168027,193414,116290].
+These are two explicit ordinary polynomial identities on continuous intervals, not a finite point/profile test. Therefore V' bounds hold, and V(1)<−47, V(2)<176, V(3/2)>0.
+
+If h≤1, V(h)_+=0, V(h+1)_+≤176 and R_w≤−246, so D_tail=0.
+For 1≤h≤3/2 put t=h−1∈[0,1/2]. Then R_w=r0≤−522−(635/2)t from its derivative; V(h)_+≤max(0,−47+250t), V(h+1)_+≤176+250t. The expression inside positive part of D_tail is ≤
+−522−(635/2)t+(1+t)(176+250t)+(4−t)max(0,−47+250t).
+If last term zero, result negative (bound −346+(217/2)t+250t²<0). Otherwise simplify −534+(2311/2)t≤175/4. Hence D_tail≤3·175/4=525/4<118+47 ≤R1+hR2. 
+
+For h≥3/2 both V(h),V(h+1)>0 by monotonicity. Use D1=132+36h=N denominator at h+1 and N1=N(h+1). Let R1,R2 be the explicit lower polynomials of §statement according to h's interval, and let r_w be r0 or r6 according to h≤2 or≥2. The exact scalar reserve difference before taking positive part has numerator
+[
+G=2 D D1(R1+hR2) - (4−h)[(2r_w) DD1 +2h N1 D +2(5−h)N D1].
+]
+Denominator 2DD1 is strictly positive. We give its ordinary expansion/sign on the natural intervals where R1,R2,r_w formulas change. Each follows by substituting those explicit polynomials into G; coefficients are all stated to make the algebra independently hand-replayable. There are no shape/profile-specific sign values or hidden multipliers.
+
+- h in [3/2,16/9] (R1 first, R2=170,r_w=r0): G has ascending h coefficients [93658752,93187584,−129985632,20771136,7842384,−1470096,64800]. Substitution h=(27+32t)/(18(1+t)) and clearing denominator gives 12960·[105898948992,573464185317,1283830680690,1520860477680,1005739399440,352289006592,51144718592] as ascending t coefficients; all positive.
+- h in [16/9,2] (R1 second,R2=170,r_w=r0): G coefficients [93658752,94404096,−128665440,20556000,7453584,−1540080,64800]. Substitute h=(16+18t)/(9(1+t)); gives 10368·[998920285,5188567350,11074168512,12407500134,7678963053,2482761132,326777166] after clearing denominator.
+- h in [2,5/2] (R1 second,R2=26h³+6h²−275h+501,r_w=r6): G coefficients [126504576,104908032,−141077376,15962976,8413200,−1035504,108864]. The centered substitution h=(9+t)/4, |t|≤1, gives 4^6 G=576·[1458818,1414523,64944117,7117774,139740,3015,189] as t coefficients. Constant minus absolute linear =44295>0, and quadratic minus absolute cubic and fifth ≥57823328>0, since |t|³,|t|^5≤t². Fourth and sixth terms nonnegative. Thus G>0 on the whole interval; no grid or extremum needed.
+- h in [5/2,4] (R1 second,R2=257,r_w=r6): G coefficients [126504576,98724096,−138113280,19692864,8368560,−1477872,41472]. Substitute h=(5+8t)/(2(1+t)); gives 864·[778241,8679115,51186410,139512176,184204288,115410176,27467520] after clearing denominator.
+
+Each substitution t≥0 covers closed interval by endpoint continuity (positive leading coefficient also gives strict at right endpoint). These fixed scalar sign polynomial identities replace any hidden domain extremum; they concern one true continuous marginal parameter h and four explicit analytic formula transitions, not any enumeration of the original gamma charts or cap profiles. If inner bracket of D_tail negative, debt zero and common reserve positive anyway. Hence all h∈[0,4] give D_tail<R1+hR2.
+
+#### Conclusion
+The **actual** c-extra slots beyond x, with their true w-shift weights, are paid once by the independently disjoint c-initial and c-common actual windows. All c late mass is thus covered. This closes every y-first and d-after-z physical chart under original D9 cap bounds and fixed J, including previous c≤x guard.  
+
+
+**Exact original source scope.** The above fixed original price excludes the actual x-first 30 chart orders, y-first earlier-d 40 and y-first later-d 20 chart orders, including all true physical ties. The original case2_5 part0 entries0–19 and part1 entries0–14 (35 whole groups) consist wholly of these 90 actual chart members; no partial group is counted. The eight remaining original groups (part1 entries15–19 and part2 entries0–2) contain exactly the 18 c-first actual chart words, and are not claimed by this theorem. The earlier 86 strict source controls were in case2_1 and case2_2, disjoint from this join. Thus the strict grade of source1252 is 121/274 (44.16%). Remaining strict obligations: 38 case10_5,50 case2_3,57 case2_4,8 case2_5. The independently replayed finite backup remains available, but is not counted again or confused with strict local proofs. No mother-family geometry count changes.
