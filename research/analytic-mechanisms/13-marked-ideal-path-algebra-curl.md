@@ -229,3 +229,51 @@ An additional cross-degree sufficient condition: if the maximum actual internal 
 
 All assumptions on actual relations, true common exterior support, and fixed endpoints are essential. If the common exterior block fails, internal word weights need not be uniform and the shuffle FKG proof with arbitrary extra weights does not apply. The exact slot path counting remains true for the isolated module only. This theorem is not a general D9 or W5 proof; it supplies a complementary true parameter guard for a specific support geometry.
 
+
+
+## Global true minimal-element slot rank crossing with bounded active upper support
+
+### Setup and exact original probabilities
+
+Let P be a finite poset, x an actual minimal element, L={u:u∥x} actual incomparable set, B=U_P(x) actual strict successors. Let ℓ=|L| and b=|B|. These partition P\{x}; no strict relation B→L is possible, since x<B<L would contradict x∥L. All actual cross constraints are L→B. The theorem therefore applies directly to the original P, without finding an exterior module or assuming common upper/lower caps. More generally the same proof works in an actual module having common strict exterior lower and upper sets, because conditioning exterior coordinates leaves the same uniform internal LE law; arbitrary other outside caps do not qualify.
+
+Delete x temporarily and let ω range over actual LEs of P\{x}; retain all actual cross constraints. If i(ω) is its initial consecutive L run (i=ℓ if B empty), x can be restored in exactly i+1 genuine slots before the first B, or all slots if B empty. Each original extension occurs once. For actual u∈L let k_u(ω) be its rank in the L restriction (1 through ℓ). The number of x restorations with x<u is min(k_u,i+1); if u is later than initial L run every x-slot works, otherwise precisely the slots before u. Consequently, with Z=Σ_ω(i+1),
+f(u)=P_P(x<u)=Σ_ω min(k_u(ω),i+1)/Z.
+In particular f(u)≥(min true rank of u)/(ℓ+1), because min(k,i+1)/(i+1)≥k/(ℓ+1) for every ω. This is the true weighted mixture, never average uniformly after deletion. If fixed comparable u<v have k_v≤2k_u in every actual L word, then min(k_v,i+1)≤2 min(k_u,i+1), thus f(v)≤2f(u). Monotonicity f(u)≤f(v) also actual. More generally any constant ratio bound transfers exactly.
+
+### Upper envelope from true shuffle order and active support
+
+Fix the actual L and B restrictions of a full extension (any pair with positive completion count). The conditional law is uniform over legal shuffles of these two lists, the second list preceded by x. The poset has all L→B cross constraints, no B→L. In the unrestricted shuffle lattice use the strictly increasing vector of positions of the L list, ordered so moving L earlier is increasing. Coordinatewise minima/maxima remain legitimate position lists, thus this finite distributive lattice has uniform log-supermodular measure. Each true extra L→B inequality is increasing. For actual u of fixed L rank k, event u<x is increasing (equivalently first right-list letter occurs after kth left). FKG positive association with the intersection of all true cross inequalities proves
+P(x<u | true L,B words)≤1−(ℓ)^{fall}_k/(ℓ+b+1)^{fall}_k.
+This counts unrestricted prefix containing k left letters before the first right letter. Both word restrictions and actual cross constraints are retained in the original averaging.
+
+We can improve b to genuine active support. Let B_common={v∈B: u<v for every u∈L} and b_act=|B\B_common|. In the fixed actual B word, let j be first rank of a B_common label (j=b+1 sentinel if absent). Then j≤b_act+1. When j≤b, the true requirement all L before B_j is equivalent to last L before right-list label B_j. This cuts the unrestricted shuffle lattice by an upper bound on the last L position; it is a distributive sublattice, with all other true L→B events still increasing. Moreover it is exactly uniform shuffles of the ℓ left names and right prefix x,B_1,...,B_{j−1} (j names), followed by the fixed right suffix B_j,...,B_b. No full original weight has been dropped: use the conditional uniform distribution on that sublattice, then impose all remaining true cross inequalities by FKG again. In the sentinel case this is simply original unrestricted lattice. Thus
+P(x<u | true L,B words) ≤ 1−(ℓ)fall_k/(ℓ+j)fall_k ≤ 1−(ℓ)fall_k/(ℓ+b_act+1)fall_k.
+Integer falling factorial means product ℓ(ℓ−1)...(ℓ−k+1). This is monotone increasing in k and b_act. It is legitimate even with arbitrary actual ordering of active and common B labels: j may vary, but its uniform upper bound is an actual support count.
+
+B empty: i=ℓ every ω and f(u)=E_L rank(u)/(ℓ+1); b_act=0, prefix envelope still valid (exact unconstrained conditional). L empty: no candidate comparison for x and no balance conclusion; require ℓ≥1 below. No assumption that L/B words are independent and uniform after conditioning the full poset.
+
+### Abstract fixed-chain criterion
+
+Assume L contains an actual chain u_s<...<u_t (names fixed, not chosen per extension). Suppose:
+- max rank in all true L extensions of u_s is at most K, and (ℓ)fall_K/(ℓ+b_act+1)fall_K ≥1/3;
+- min rank of u_t is at least (ℓ+1)/3;
+- each adjacent chain pair satisfies actual rank-doubling k_{u_{r+1}}≤2 k_{u_r} in every true L restriction.
+Then some original actual pair x,u_r is balanced. Indeed f(u_s)≤2/3 under the upper envelope; f(u_t)≥1/3 under the exact slot lower; monotonicity and rank doubling prevent a first crossing of 1/3 from jumping strictly above 2/3. Every endpoint is original and fixed. This is a sufficient structural criterion, not a blanket theorem that all P satisfy it.
+
+### Controlled spectator guard
+
+If L contains an actual chain u_1<...<u_a and c remaining actual labels, so ℓ=a+c, then in every true L word j≤k_{u_j}≤j+c. No comparability restriction on c spectators inside L; they need not be a chain. For j≥c+1, k_{u_{j+1}}≤j+1+c≤2j≤2k_{u_j}. Therefore if a≥c+1 and
+(ℓ)fall_{2c+1}/(ℓ+b_act+1)fall_{2c+1}≥1/3,
+choose start u_{c+1} whose rank≤2c+1 and end u_a with minimum rank≥a≥(ℓ+1)/3. The fixed-chain theorem yields balance. One may use the simpler conservative sufficient ratio [(ℓ−2c)/(ℓ+b_act+1−2c)]^{2c+1}≥1/3. This explicitly requires an actual chain of length a in the true incomparable set; it cannot be inferred merely from small width without proving such a chain exists. The c bound is actual leftover-label count, not missing support incidences.
+
+An actual graph-derived refinement: for u<v in L, let d=|D_L(u)|+1 and I(u),I(v) denote their true incomparable sets. In any L word, every label strictly between u and v is incomparable to one of them or actually strictly between in the poset. Thus if u<v is a true cover in L, k_v−k_u≤1+|I(u)∪I(v)|. The rank doubling holds on that cover if 1+|I(u)∪I(v)|≤d. This is an independent support-to-rank guard; use any actual chain whose start/end ranks satisfy the theorem. It is not necessary to enumerate words.
+
+### Chain and incomparability degree consequence
+
+If L itself is a true chain (c=0), start at its first name, K=1. The guard reduces exactly to b_act≤2ℓ−1. Let t be actual greatest member of L. A B successor is above all L iff above t; by transitivity none is below t. Thus b_act counts precisely the B labels incomparable to t, and x is also incomparable to t. If maximum incomparability degree is Δ, b_act≤Δ−1. Consequently for every actual minimal x with incomparable set a chain of length ℓ≥ceil(Δ/2), ℓ≥1, balance follows (Δ−1≤2ℓ−1). In D9 this covers ℓ≥5. This removes arbitrary numbers of common successors from the relevant bound without deleting their genuine extension weights.
+
+Boundary example: disjoint singleton x-rooted chain of length b+1 and an L singleton (ℓ=1), b≥2; b_act=b and P(x<u)= (b+1)/(b+2)>2/3 for b≥2. Thus the sufficient chain guard b_act≤1 is sharp for target pair at ℓ=1, and failure means only that x-vs-L is not proved balanced (in this example other actual pairs are balanced, e.g. u compared to a middle chain member). It is not a balanced-pairs conjecture counterexample.
+
+This extends the genuine seam/adjacent support rank proof to a global minimal-element entrance without a separate common exterior module. All count inequalities arise from true slot restoration, with positive association only under the exact legal shuffle poset. No finite profile enumeration or fixed path choice depending on chart.
+
