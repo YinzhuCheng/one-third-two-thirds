@@ -303,3 +303,16 @@ This is the ordinary hockey-stick identity after writing each ratio as binom(J+�
 
 In D9 suppose an actual minimal x has L nonempty and a chain of length ℓ. There are exactly two actual minima, namely x and u_1=min L, since every B is above x and every other L above u_1. If no balanced pair then ℓ≤4 by prior theorem. We show h(u_1)≥ℓ. If ℓ≤2 and h≤ℓ−1, the two-cut sum has at most ℓ≤2 terms each ≤1. If ℓ=3 and h≤2, use J≤9 to get H≤9/11+72/110+504/990=109/55<2. If ℓ=4 and h≤3, previous H≤85/44<2 applies. Thus in every nonbalanced residual h≥ℓ, so deg_P(u_1)=1+h>ℓ=deg_P(x). The other minimum's incomparable set cannot itself be a chain: apply the identical proven D9 implication to u_1 to force deg(x)>deg(u_1), contradiction. Hence every D9 poset with two actual minima whose respective actual incomparable sets are both chains has balance, independent of total size. More generally a single such chain-incomparable minimum forces a strictly larger-degree, nonchain-incomparable opposite minimum in any hypothetical D9 counterexample. This is a structural complementary route, not a proof for the other nonchain residual.
 
+
+
+## Global minimal rank propagation: all-degree two-minimum closure, genuine spectator boundary and exact escalation function
+
+Companion to signed global minimal mechanism. In any finite poset P and actual minimal x, its incomparable set L and strict successor set B partition P\{x}; no B→L. Delete x. For every genuine extension ω of P\{x}, i initial L-run gives i+1 x restorations and #x<u=min(k_u,i+1) with k_u actual L-restriction rank. Average these counts using the SAME true denominator Σ(i+1). Thus f(u)=P(x<u)≥minrank_L(u)/(ℓ+1), and true rank-doubling k_v≤2k_u for comparable fixed u<v implies f(v)≤2f(u). This does not need any FKG or upper-support argument when the initial orientation is already ≤2/3.
+
+### Degree-free two actual minima theorem
+
+If exactly two actual minima x,y, then L_x has y as its unique minimum, and L_y has x as unique minimum. Indeed any member of L_x descends from some full minimum, not x since ∥x, hence descends from y. In particular these opposite minima have rank1 in their actual respective L restrictions.
+
+Suppose for EACH minimum x the actual L_x has a fixed chain u_1=y<...<u_t with terminal minrank≥(ℓ+1)/3 and true adjacent rank-doubling in every actual L_x word. Then P has a balanced pair. Choose the original orientation x,y with f(y)=P(x<y)≤1/2; no chart-dependent selection. Exact lower at u_t and propagation ensure a fixed actual comparison reaches [1/3,2/3] without jumping across it. This proves all Δ, not just D9. In particular if both actual incomparable sets are true chains, the hypotheses hold: ranks are their exact positions and terminal rank ℓ. The earlier D9 degree escalation remains useful for the one-chain case, where opposite incomparable set may be nonchain. The all-Δ theorem is stronger for both-chain.
+
+
