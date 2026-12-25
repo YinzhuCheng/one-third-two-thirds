@@ -591,3 +591,27 @@ $$E_PH\le\sum_{a<t}(1-E_PY_a/Y_t)+2\sum E_P\eta_i.$$
 真实原 tilt 现为 $\prod(U_i^*-L_i)$。对 sorted cap R=Y_a/Y_b (g_a<g_b)，固定真实基础 Y_b、两段归一 gaps 及外 gaps 时，每窗长是真正 1,R,1−R 的非负组合；前 a 窗全在首段，各强制一 R。正 Bernstein 度≤t、forced exponent k≥a ⇒原 conditional R mixture Beta$(g_a+k,g_b-g_a+l)$，故 $E_PR\ge(g_a+a)/(g_b+t)$，等 cap 真实1。对 η_i 同样分段，其**自身原窗** $Y_i(1-\eta_i)$ 强制 l≥1，故 $E_P\eta_i\le(e_i+t-1)/(g_i+t)$，e_i0仍0。真实各条件零权 omit。若实际真词 cap span≤D_cap, g_t≥R，原固定 Q 满足
 $$E_PH\le\frac{(t-1)D_{cap}+t(t-1)/2}{R+t}+2\sum_{i:D_i\ne D}\min(1,(E_i+t-1)/(R_i+t)).$$
 ≤(t−1)/3 即平衡。span 可从 fm 构造 P' 的**真实结构**见证差集求，非参考概率替换。此 complementary guard 需要真实侵入、储备、帽差，不能从 deleted 数或大 Δ 单独推出；无等级。
+
+## 1437lu/lv/lw：真实 joint donor 切入固定 pair、纯翼 path 与混翼单向突出补偿
+
+真实 exterior chain 及共同物理核 C 的实际 antichain，固定 opposite probes $W_p=L\sqcup C,W_q=C\sqcup R$，实际剩余窗口全含核。可将 h 个实际 C-only spectator 权 $C^h$ 精确 size-bias 进有效 c=c0+h，留 n cofactors F_j，总因子 N=n+2。l,r为左右实际尾基础 shape>0，d_L,d_R为真实 F_j 接触各尾数。条件于真实外坐标，$u=L/(C+L),v=R/(C+R)$；任探针落其专尾则指定 p<q，皆在 C 时交换对称，故固定原 margin $m=E[u+v-uv]\ge0$，uv 为同时实际两尾 donor event，不是无条件乘积。消去 W_p 的分子，正展开其他实际因子，left shape≤l+d_L、core≥c，逐真实分量首矩比，原分母权平均得
+$$E u\le U_L=(l+d_L)/(c+l+d_L),\quad E v\le U_R=(r+d_R)/(c+r+d_R).$$
+joint donor 的 all-core L0 为 $lr/[(c+n+l)(c+n+r)+c+n]$。设 $o_{Lj}=shape(L\cap F_j),o_{Rj}$ 类似，lt active-singleton correction 得
+$$D=L_0[1+\sum_j(o_{Lj}/l+o_{Rj}/r)/(f_j+N-1)],\quad Euv\ge D.$$
+亦可保留 lr/ls 联合更强项而不重复。若 U_L+U_R−D≤1/3 固定原 p,q平衡。粗 $c\ge5\max(l+d_L,r+d_R)$ 即可；强界保留真实接触。实际链边界 anchor 和 private degree 可界 counts（触 L 的窗口与左核边界名真不比）；core实际长度 c0 计入真实私度，而 C-only h size-bias 不增加物理 gap。不能从 Δ 单独推出共同核存在。
+两个真实 chain 例，唯一 full bridge L+C+R：(l,r,c)=(1,2,12)，两边 U 和12/35、需 donor≥1/105；旧 L0=2/223<1/105，新 matching D=38/3791>1/105。等尾(10,10,50) 时 U和22/61，需≥5/183；matching-only 925/33948<5/183，新真实 probe-omission 信用从 active factor 真实同标记分母 $N-1+A_{F_j}$ 给 $L_0\cdot20/72²$，合33425/1222128>5/183。均是这组可迁移证书首次跨线（非所有旧法失败），固定原对认证而非新计数。
+
+**lv 真两纯翼 fixed path。** 选两个非空纯嵌套翼，固定 named Q 左最长→inner p→inner q→右最长，w名；其它真实 mixed/纯 spectators 留全部因子。每同翼原边非负 margin $(long-short)/long\le\log(long/short)$，整体 telescope。左右被选最大尾减最小尾的真实 extra gap sets 互不交，基础 x_L,x_R, y_L=c+l,y_R=c+r。全部 N 个实际 factors 中触两 extra 的数 h_L,h_R、触其 union 的数 H。每真实全正分量的额外 marks $k_L+k_R\le H,k_i\le h_i$（每因子只一 mark）。由 independent Gamma nested log 矩，$E\log[(Y+X)/Y]=\psi(y+x)-\psi(y)=\sum_{t=0}^{x-1}1/(y+t)$ 对正整数 shape（非整数用 psi）。降低分母 shape 至 y_i，上界和允许满 H，记
+$$B(k)=\sum_{t=0}^{x_L+k-1}\frac1{y_L+t}+\sum_{t=0}^{x_R+H-k-1}\frac1{y_R+t},\quad k\in[\max(0,H-h_R),\min(h_L,H)]\cap\mathbb Z.$$
+差 $B(k+1)-B(k)=1/(y_L+x_L+k)-1/(y_R+x_R+H-k-1)$ 递减，故整数水位 $k^*=(y_R+x_R+H-y_L-x_L)/2$ 最近整数再裁合法域即最大 B_*（half整数两解）。真实正分量权平均保留共同 allocation 容量，不独立给 h_L,h_R 满值。固定 Q score≤$B_*+U_L+U_R-D$，若≤(w−1)/3 同 Q 至少一实际 balanced edge（各边≥0）。真四名例 c8，左 inner1/max2，右 inner4/max6，H2各一，$B_*=1/9+1/10+1/12+1/13+1/14$，交叉U=1/5+5/13，需 donor≥449/16380；旧1/41不足，新 joint matching $(1/41)(1+1/13+1/17)=251/9061$ 超阈值。此三边整体成功，单 cross 的同证书仍>1/3。实际 ambient antichain size m_A 的 private degree d=Δ−(m_A−1)，真实 extreme anchor 数给 $y_i+x_i-1\le d+h$，又 $1/t\le\log[t/(t-1)]$ 与两分子AMGM 得 $B_*\le2\log[(d+h+H/2)/c]$。粗 w≥4+6log 已足（H≤N−2），精细可加 min(1,U−D)。实际 pure wings/common C 必须真守卫。
+
+**lw 允许真选中 mixed 窗，内锚仍须纯。** 每真选名预先指派左/右翼，主尾至少其真实 pure inner anchor，参考窗只删 opposite protrusion（虚比较仍在原真 exterior 权、**所有实际原窗 factors**）。设实际突出比例 t_i、主尾 base a_i、反侧突出 b_i；其他实际 factor 接触突出个数 e_i（自身不计）。同实际坐标下混窗 coupling，左 mixed protrusion 整个位于左参考窗右侧，右反向。左原边 i→j 的 reference margin m0≥0，真实条件
+$$(1-t_i)m_0-t_i\le m\le(1-t_j)m_0+t_j,$$
+右边 i→j mirrored 交换 i,j；真单向误差≤t，而非2t。取消混名自身原窗口因子，以正分量形状界得 $E_{orig}t_i\le T_i=(b_i+e_i)/(c+a_i+b_i+e_i)$。pure T_i=0。左边每 head、右边每 tail 上界只付一次相应 T，K=左除第一和右除最后的 mixed T之和，B_*仍用真 full factors 的 support H。真实 p,q cross unchanged。若每 T_i≤1/3（等价 $2(b_i+e_i)\le c+a_i$），各固定实际边反强被排除（m≥−1/3）；无 balanced 则原 Q 全部 >1/3。故
+$$B_*+U_L+U_R-D+K\le(w-1)/3$$
+足够实际平衡，没有按图采用 reference majority。五名真例 c9，左pure3→mixed(main2,opp1)→pure1→右pure1→pure3；T=3/14，$B_*=2/10+2/11+2/12+1/13$，U和1/2，需 D≥191/30030；旧1/181不足，新三真实 cofactors 含 donor overlap weights1,2,1，各 f12,N5，D=5/724>阈，四边整体认证。无纯内锚或 protrusion 位置不守卫时不能直接应用；无新等级。
+
+## 1205fo：任意固定真实不比 pair 的双端 loss 与局部见证预算
+只删两个真实不比名 x,y，所有其他名字（包括其它 roots）全保留 exterior；固定真 exterior 后两实际 windows 独立 uniform，外部原权**恰两窗体积 AB**。设真 overlap W、窗长 A,B，lost lengths a=A−W,b=B−W。cross skew 绝对值 $a/A+b/B-(a/A)(b/B)$，nested skew 的绝对值≤外侧两尾总/外窗长，disjoint 1。统一 $|m|\le a/A+b/B$。固定真词内窗 i rank length g_i≥1，lost rank count k_i（可为双段 union）。基础 lost ratio R~Beta(k,g−k)，固定真实总 A、lost/overlap各归一比例和外 gaps 后，另一实际窗为 $C+A(1-R)$，A窗因子常数；倾斜递减给真实 $ER\le k/g$，精确条件 mean $(k/g)[1-\alpha/(g+1)]$，$\alpha= A(g-k)/[g C+A(g-k)]$（0/1端确定）。故原真实 word weights 的 $E(k_x/g_x+k_y/g_y)\le1/3$ 足够**固定** pair 平衡，即使帽序变，非局部换 pair。
+
+真实 D_i,U_i,O_i 为两名以外的严格前/后/不比集。$K_i^-=|D_j\setminus D_i|+\max_{z\in D_j\setminus D_i}|I_P(z)\cap O_i\cap O_j|$，$K_i^+$ 同式替 U，空差表示相应端点 strict order 不出现、K=0。见证 z 是 j 的实际最晚 lower 或最早 upper；若位于 i 窗内，失去的每 elementary rank 对应一个真实差集名或两个 O 交内且与 z 不比名（实际前/后序迫该二分）。若正 overlap，$k_i\le K_i=K_i^-+K_i^+$；严格分离时至少一 loss 分支给 g_i−1≤K_i且 K_i≥1（实际不同端点；L_j=U_i 对原不比名不可能）。真实内 reservoir R_i−1 个外名都在全 D_i 后且全 U_i 前 ⇒g_i≥R_i。故 $K_x/R_x+K_y/R_y\le1/3$ 自排 disjoint（分离则某项≥1/2或≥1）并给该原 pair 平衡；也可用两项都(K_i+1)/R_i的粗界。无共同 lower/upper 或 Δ 限制；只删两名不可忽略其它真实因子。无等级。
