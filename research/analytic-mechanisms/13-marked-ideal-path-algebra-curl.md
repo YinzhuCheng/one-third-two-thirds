@@ -3603,3 +3603,74 @@ If ℓ_y>ℓ_x its actual active witness u_y necessarily belongs to D(y)\D(x), h
 Closures are in the actual private support induced orders (common D0/U0 are excluded); this is valid without the reference-disjointness guard in 1864, but may count extra active-token suppliers. When T_L itself ideal in L* and T_U filter in K*, it gives the same |T_L|+|T_U| bound automatically. The 1864 guarded map can give that sharper count even when the sets are not closed.
 
 A matching/transport formulation is exact: for every actual ideal I of L*, total nonnegative demand μ(I)≤|I|. Thus actual lower demand at z can be distributed fractionally to unit capacity tokens at z or its actual predecessors lying in L*, by Hall/finite flow (for any demand subset take its true downward closure). Dual upper demand to successor tokens. Each selected strong edge consumes a submass of these true active demands, so no token is paid twice. This is a real support-budget obstruction; it does not assert sufficiency of any graph expansion, and it does not conflate actual exclusive labels with their closures. No cap charts or shape enumeration.
+
+---
+
+## 1205kq — exact-angle soft debt at D9 saturation, true coordinatewise Dirichlet dominance, and a whole fixed-pair graph guard
+
+This supplies a full analytic exact-angle derivation. It is a genuine positive result beyond 1205kn's limitation of the coarse p_imp sufficient test. No claim all D9 nonordinal cases solved.
+
+## I. Exact target debt and coordinatewise monotone moment transport
+
+Use one actual bad-receiving stable-sort target under kj/kk/km: fixed original pair and target same crossed sign; true left/right soft ideal/filter sizes k_L=3,k_R=4 (or mirror), both valid in the actual target. Actual tail counts h_L=h_R=1 and N_bad=1 (these hypotheses will be structural in §III). Condition on actual union total P and all unaffected exterior variables/angles, scale P=1. The raw angular (J,B,W), W=1−J−B, has ordinary Dirichlet(1,1,1) density. By real soft-domain transport kk/kl, the actual spectator volume is
+  V_S=(W+B)^3(W+J)^4 f(J,B)
+(up to the common fixed P factor, if normalizing), where f≥0 is nonincreasing separately in J at fixed B and B at fixed J. This is a property at same true coordinates, preserving ALL actual S comparisons and exterior constraints; no independent S assumption. By the stronger actual bad-source compression km, paying the target plus its unique actual bad preimage at the 1/3 boundary suffices if
+ ∫_simplex P0(J,B,W) f(J,B) ≥0,
+ P0=(W²−2W(J+B)−2JB)(W+B)^3(W+J)^4 −2J^5 B^4.
+Indeed bad S/root weight bound is JB·[B/(W+B)]³[J/(W+J)]⁴ V_good, so multiplication cancels the two soft factors in its negative term exactly. We preserve exact θ dependence throughout; no p_imp worst angle replacement. All signed volume normalization factors common and positive.
+
+Key true monomial coupling. For any exponents i,j,c≥0 with i+j+c=9, homogeneous monomial J^i B^j W^c tilts the raw unit Dirichlet law into Dirichlet(i+1,j+1,c+1). Its raw integral relative to the same simplex Lebesgue measure is i!j!c!/11! (raw Dirichlet probability instead multiplies by common2). If i'≥i and j'≥j with same total degree9, the latter Dirichlet distribution can be coupled pointwise with J'≥J and B'≥B: start with the SAME twelve independent unit gamma variables, allocate i+1 to J,j+1 to B,c+1 to W; transfer exactly i'−i of the individual W gamma units into J and j'−j into B, disjoint actual auxiliary units, leaving c'+1≥1. In both partitions their three sums are independent Gamma with the stated shapes; normalize by their unchanged total. Thus E_{i'j'} f≤E_{ij} f by coordinatewise nonincreasing f. These are genuine auxiliary Dirichlet moment laws of the same original exterior angular domain after monomial marking, not assumptions of independent actual roots/spectators. The positive and negative terms use THE SAME f, and this comparison is valid even if it vanishes on some sets. All these densities are equivalent on the open simplex; since the real target has positive feasible volume, E_{00} f>0. Integrability is guaranteed by the original finite order-polytope volume: the positive soft polynomial factors are nonzero interior; only possible quotient boundary singularities can be avoided when applying moment comparisons by using nonincreasing truncated f_M=min(f,M), then monotone convergence term by term to the finite weighted integrals (each relevant monomial term is bounded by a constant times soft factors, except the bad term which is also bounded by root product times soft factors). Explicitly each good expansion monomial times W²/WT/JB is nonnegative and bounded by corresponding full positive soft product, and bad J^5 B^4≤JB (W+B)^3(W+J)^4, so every actual term integrable. No divergent subtraction.
+
+## II. Three positive monomials pay all exact joint negative moment mass
+
+Write C_i=binom(4,i),D_j=binom(3,j), with index outside natural range yielding0. Expansion coefficient of J^i B^j W^{9−i−j} in P0 is
+ p_{ij}=C_iD_j−2C_{i−1}D_j−2C_iD_{j−1}−2C_{i−1}D_{j−1}−2·1_{i=5,j=4}.
+This follows directly multiplying W²,−2WJ,−2WB,−2JB and the exact bad term. For i≥2 the inequality C_i≤2C_{i−1} (also at boundary i5) ensures p≤0; for j≥2 similarly D_j≤2D_{j−1}; and p11=12−6−8−2=−4. Thus the ONLY positive terms are p00=1, p10=2, p01=1. Their exact factorial-normalized raw positive masses P00,P10,P01 (omit common positive simplex normalizer) are respectively 9!=362880, 2·8!=80640, 8!=40320. Total483840.
+
+On the J-axis j=0, all negative terms i≥2 have total magnitude
+ Σ_{i=2}^5 (2 C_{i−1}−C_i) i!(9−i)!
+ =2·2!·7!+8·3!·6!+7·4!·5!+2·5!·4!
+ =80640.
+On the B-axis i=0, all negative terms j≥2 total magnitude
+ 3·2!·7!+5·3!·6!+2·4!·5!=57600.
+These are simple one-axis binomial factorial identities, not per-cap signs.
+
+The full signed unweighted raw Gamma moment sum is18144. Here is a closed derivation (rather than list mixed sign coefficients). Expand (W+B)^3(W+J)^4 with a W marks from first factor (0≤a≤3), b from second (0≤b≤4), m=a+b. Its base normalized moment weight is 3!4! binom(m,a)=144 binom(m,a). Root moments of the first polynomial bracket give (m+1)(m+2)−2(m+1)(9−m)−2(5−b)(4−a). Thus the full weight divided into this good part and the bad term is
+ 144 Σ_{a=0}^3 Σ_{b=0}^4 binom(a+b,a)[3m²−13m−56+10a+8b−2ab] −2·5!·4!.
+The binomial rectangle sums follow from the hockey-stick identity. Denote A=3,B=4,N=A+B+2=9, Z=binom(N,A+1)−1=125. Then
+ Σ a = (B+1)binom(N,A)−Z=295,
+ Σ b = (A+1)binom(N,B)−Z=379,
+ Σ a(a−1)=(B+1)(B+2)binom(N,A−1)−2(B+1)binom(N,A)+2Z=490,
+ Σ b(b−1)=(A+1)(A+2)binom(N,B−1)−2(A+1)binom(N,B)+2Z=922,
+ Σ ab =B(B+1)binom(N,A)−2B Z+2[binom(N,A+2)−1−B]=922.
+All sums include weight binom(a+b,a). For example sum over b first yields binom(a+B+1,a+1); multiply by t=a+1 or t(t−1) and use elementary binomial identities, subtract the t=0 term as needed. For cross ab use Σ_b b binom(a+b,a)=(a+1)binom(a+B+1,a+2), then multiply by a=(a+2)−2 and repeat. Hence Σm=674, Σm²=3930, the bracketed sum is 3·3930−13·674−56·125+10·295+8·379−2·922=166. Thus full signed moment=144·166−5760=18144>0, and total magnitude of all negative moments 483840−18144=465696. No complete coefficient sign table needed.
+
+Now use one and the same coordinatewise actual moment dominance of §I:
+- Positive node (1,0) pays every J-axis negative exactly by its80640 mass, since their J exponents≥2 and B exponent0.
+- Positive node (0,1) pays40320 of the B-axis negative57600 (it dominates all of them), and node (0,0) pays the remaining17280. Splitting a coefficient budget in this inequality is ordinary nonnegative linear weighting of true moment bounds, not a selection of physical donor based on outcome.
+- Every mixed negative has i,j≥1, hence is dominated by (0,0) (also by the more specialized nodes if needed). Their total negative mass is465696−80640−57600=327456. The remaining (0,0) mass=362880−17280=345600 pays all of them, leaving18144.
+Thus ∫ P0 f ≥ common positive normalization ×18144 E_{00} f>0. This is a true whole exact-angle repayment of the original target plus unique bad preimage for any actual coordinatewise antitone spectator remainder, with ksum7. It avoids both the worst-angle p_imp failure kn and any false product-marginal bound. The mirror k_L4,k_R3 follows by J↔B. No other parameter ranges claimed automatically.
+
+## III. Actual D9 graph guard yielding whole fixed-pair balance
+
+Let P be any actual D9 poset and i,j a fixed incomparable pair, with genuine nonordinal bad possibility. Assume the full set S of labels incomparable with both (excluding i,j) has |S|=7. Suppose there exists an actual cross incomparable e∈D(j)\D(i), u∈U(i)\U(j), e∥u (otherwise mirror). Since i is truly incomparable with j, all seven S labels, and e, its incomparability degree is already9. Thus no other labels in D(j)\D(i) or U(j)\U(i) can exist. Similarly j incomparable with i, S, u exhausts its degree; hence D(i)\D(j) empty and U(i)\U(j)={u}. Therefore actual supports necessarily have the form
+ D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}.
+All retained E/U cross pairs comparable except the SINGLE actual e∥u: L below all T and u via i, e below all T via j. This is a true degree-saturation graph guard, not an imposed two-chain model. L,T may have arbitrary internal order.
+
+Assume S admits an actual partition into 3 left-soft and 4 right-soft labels (or reverse sizes), left group an S ideal, right group an S filter. Every left label follows e and precedes ALL real T labels (or no upper condition if T empty). Every right label precedes u and follows ALL L labels (or vacuous if L empty). This directly recognizable true support guard ensures these are exactly the required soft groups in EVERY bad-receiving good target. The groups are actually mutually incomparable: left<right implies e<u, right<left contradicts ideal/filter and disjointness. Arbitrary internal comparisons within each group allowed. It is enough to check this partition on the actual S support graph; if A is maximal antichain, some of these labels may be found by the row witnesses of kn, but the whole S law remains.
+
+Consider all genuine full retained E∪U words. The only possible bad inversion is u before e. Any such word must have all L before u and all T after e, so after stable sort target has e as last E and u as first U. The target has exactly ONE bad inverse, obtained by the adjacent e,u swap; it is legal because truly incomparable. Here earlier lower i cap is max L (or0), later lower j cap e, earliest upper i cap u, later upper j cap min T (or1); J and B each exactly ONE actual unit gap. Thus h_L=h_R=1,N_bad=1 automatically by actual graph, not assumed. Each such target plus its unique bad inverse is balanced in fixed sign by §II and the full original mass law of kj/km, with no reused donor across internal L/T words.
+
+Every other good retained word has e not last E or u not first U (else it would have the adjacent bad inverse). Consequently at least one of the two true root caps coincides, and any nonzero remaining exclusive tail consists of one unit gap. Its actual same-exterior-word root skew is one-sided nested. Even though real E<U fails globally, this particular GOOD word has literal E before U. Under the single-tail Gamma angular conditioning, use k=0 actual spectator monotonicity from kd/kh (move only E right when lower tail fraction increases, or only U left mirror; true S cannot precede E/follow U). The complete S volume is then nonincreasing tail fraction, and root volume includes one actual W factor. Thus actual conditional absolute expected skew ≤Beta(1,2) mean1/3 (or0 for identical windows). This covers every other genuine good word without assuming structural ordinal E<U or extra hard core. Averaging all disjoint original target/preimage groups and remaining good words yields the SAME fixed pair i,j balanced. No direction chosen after seeing a word.
+
+## IV. Concrete actual D9 nonordinal family
+
+Take two disjoint actual components: e below j and below a three-label chain L1<L2<L3; a four-label chain R1<R2<R3<R4 below u, and i<u. No other comparisons; i,j incomparable. Total 11 labels; i,j each comparable to only one label and hence incomparability degree9, all other degrees≤9. Each component has width2, combined width4. True S for i,j consists of the three L and four R, D(i)=empty,D(j)={e},U(i)={u},U(j)=empty, e∥u. True left/right ideals satisfy graph guard (L/R outside conditions vacuous). This is genuine nonordinal D9, with no hard core and nontrivial internal spectator chain order; §III proves this fixed pair balanced. No claim that other mechanisms do not solve it, or that this covers an original unretired W4 source. It is a structural example of a new complementary route. No net count.
+
+
+### Sharpness of the 3/4 split for a uniform fixed-pair claim of this actual saturated family
+
+Replace the chain lengths in §IV by a and b=7−a (allow empty chain), with all other relations unchanged. These are equally genuine D9 examples (maximum degree9, width≤4), and the fixed soft partition sizes are a,b. As in kk, the two components' order-polytope variables are independent; internal chain volume only contributes a constant factorial. Conditional i is uniform before actual u, whose density is Beta(b+2,1); j uniform after actual e, whose density is Beta(1,a+2). Thus true independent marginal densities are (b+2)/(b+1)(1−t^{b+1}) and (a+2)/(a+1)(1−(1−t)^{a+1}), respectively. Direct Beta integration gives
+ Pr(i<j) = (a+2)(b+2)/[(a+1)(b+1)] · [ 1/2−1/((a+2)(a+3))−1/((b+2)(b+3))+(a+1)!(b+1)!/(a+b+4)! ].
+At the four splits a=0,1,2,3 (mirror symmetric), b=7−a, these simplify respectively to 8/11, 38/55, 1997/2970, 877/1320. In particular the nearby 2/5 split is genuinely unbalanced for this fixed pair (1997>1980, denominator2970), while 3/4 is genuinely balanced (877<880, denominator1320). The actual 3/4 theorem is thus sharp as a UNIVERSAL guarantee for the particular fixed pair across all actual saturated graphs with the specified soft-partition support and only those group-size parameters: no alternative split can uniformly guarantee this fixed pair because of these actual component examples. This does not say every 2/5 real graph has the same bias, nor that any of these examples lacks another balanced pair. The exact probability values are examples, not load-bearing in the general 3/4 proof.
+
