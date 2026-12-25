@@ -11592,3 +11592,279 @@ qa (x1→w,m0): true min(w,x1 caps)=0 from first actual C support. k1/2/3 signed
 qb (w→x1 all m): early Sa_w sum −k(k+1)/2, early S_w,x1=(1−2k)(k+3), late actual charge(u−2)(k+2) exact. k0=3+6U−3.2A. Genuine k1 earlier root donor with true M. If t≤W or s2≤W, positive prefix upper14.8 or21.2 paid by ≥18.8 or≥23.6 (small W≤2 tighter). For s2>W, Q=B_W+(3+2.8W)n, exact positive prefix T_W. W0/1 sums at endpoint Z7 D=138.6/191 vs pooled genuine R=145.8/205. W≥2 true at most3 positive terms of T_W, exact h last-term arithmetic T_W≤4.8W−.6 ⇒ B_W≤−5. Discrete convex total D−affine R maximized at N0 or7−W; common envelope Φ(N) increasing integer2..5, Φ5=226<264.2 minimum actual reserve for W≥2. Full true same fixed q0 score, no min cap needed. Strict01234 all m.
 
 All three proofs independent mathematics PASS, exact canonical original scopes complete when joined modern1304 marked10234. No per-cap signs or historical net. The prior curator m0 alternate is nonessential; do not double count.
+
+
+## 2026-12-26 — Strict actual q0 closure of known tags 20 and 47
+
+The exact original selected marked-source ledgers remain unchanged (tag20/1316 253/253, tag47/1312 83/83). This new proof closes their old1292-delegated actual q0 complements, not new numeric historical groups. Tag20 uses the nine actual canonical B words and tag47 the three canonical words. For tag47 the earlier real radial argument gives both lower roots strongly before every true C label (19/54 > 1/3), hence marked middle word 02134 has only original slots 2–5, all covered by prior 83 strict groups. No conditional exterior cap can change the original fixed comparison price.
+
+### w4_A1B6_tag47_common_top_two_chain_block_and_sandwich_all_m_1437qc.md
+
+# Tag47 true common top two chains: all-m block and sandwich orders
+
+Actual B 0<1<4 and 2<3<4, each cross-chain pair incomparable. Actual lower a incomparable with B, b below B, all C above a,b. Original q0 supplies a→B,b→a and true strong order, canonical up to actual whole chain relabeling 01234,02134,02314. This proves 01234 and 02314 for any m, keeping both selected and unselected actual C in the full retained exterior. No local majority assumption.
+
+Freeze actual full C word and top4 at its actual position in that word (including its actual before/after first C status). If top4 before first C, all B before first C and the six chain interleavings followed by 4 have 7 possible a slots each; J1=Sa0+S12 sums −36−63<0; J2=S02+S31 has equal 3/3 pair counts and sums −42<0. If top4 after at least one C, all lower labels' genuine raw caps truncated by its slot; same gap as top is allowed before 4. Each such cap ≤6 by true degree9 (a plus two cross-chain incomparables consume three). Conditional actual a weight n0+2, where n0 is count of B before first true C (top late). The actual rank slots of four lower names have nested caps per chain. No min cap assumed, so all m absorbed without artificial mark restoration.
+
+The exact rank score formula uses the six interleavings w in {0123,0213,0231,2013,2031,2301} and the six cap orders same list. Cap order i1...i4 gives nonnegative integer increments a,b,c,d of total≤6 (a here rank increment, not poset name). For each w and nondecreasing block indices t_1...t_4∈{0,..,4}, t_k≤index(w_k) in cap order, let n_j be block occupancy. Signed weight V=n0+2, Sa_i=V−3(n0−position(i)) if in block0 (zero-indexed position), else V; any B comparison Sij=V if i precedes j else −2V. Multiply by product binom(g_j+n_j−1,n_j), g=(a,b,c,d), j≥1. This exhausts actual weak slots and their real tie orders once. Zero block gaps allow only empty occupancy. Sum over w and block indices. Exact expanded coefficient data below (key ijkl denotes a^i b^j c^k d^l). Formula directly verifies these small rank identities independently of any cap value. Strict sign from explicit support payments, not a cap scan.
+
+J1 cap order0123: entire positive polynomial is (a²+2.5a+1+2ab+1.5b)c(c+2d)+ab²(c+d). Pay the six grouped terms respectively from −29.75a²,−82.5a,−23c,−55.5ab,−76b,−8.5ab². Indeed whenever a>0, c(c+2d)≤(c+d)^2≤25; whenever a,b>0 bound16; when b>0 bound25; c+2d≤12; c+d≤4 if a,b>0. Costs ≤25a²,62.5a,12c,32ab,37.5b,4ab². Cap order0213 only positive ab²d≤6ab² paid −8.5ab². Other four exact polynomials all nonconstant coefficients nonpositive. Constant−78 remains strict.
+
+J2 cap order0213: positives abc²+1.5bc² paid −19abc,−18.5bc using c≤6. Cap order0231 positive polynomial groups:
+- a²cd paid −26.5a² since cd≤9.
+- 4acd paid −45ac since d≤6.
+- 6abd paid −47ab.
+- 4abcd+abc² paid −19abc: when abc>0, d+c≤4 (a,b each≥1); actually d≤3 and 4d+c≤13, sufficient.
+- 2ab²d paid −10ab² (d≤4), a²bd paid −17.5a²b.
+- 7bd+3b²d paid −40b−10b²: b=0 trivial, otherwise d≤6−b, (7+3b)(6−b)−40−10b=2+b−3b²≤0.
+- 6bcd+1.5bc² paid −18.5bc and at most 7c: for b,c≥1, b(6d+1.5c−18.5)≤b(13−6b)≤7 (otherwise zero).
+- 4cd plus preceding ≤7c paid −38c using d≤6. All reserves distinct.
+Cap order2031 only positives 4acd+a²cd+4cd paid −45ac,−26.5a²,−38c (d≤6,cd≤9). Other three orders all nonconstant coefficients nonpositive. Constant−36 remains strict.
+Hence true fixed J1=Sa0+S12 excludes original01234, and true fixed J2=S02+S31 excludes 02314, independently of marked zero interlacing (same global named pairs per original order). Chain exchange merely canonicalizes the global order and fixed naming. 02134 not included. No source count.
+
+Appendix exact coefficients (decimal entries here terminating rational numbers):
+J indices 0,4
+0123: 1000:-82.5 1001:-18 1010:-15.5 1011:5 1020:2.5 1100:-55.5 1101:-5 1110:-3 1111:4 1120:2 1200:-8.5 1201:1 1210:1 2000:-29.75 2001:-3 2010:-2 2011:2 2020:1 2100:-13 2200:-1 3000:-4.5 3100:-1 4000:-0.25 0000:-78 0100:-76 0010:-23 0001:-24 0200:-20.5 0110:-15 0101:-16.5 0020:1 0011:2 0300:-1.5 0210:-1.5 0201:-1.5 0120:1.5 0111:3
+0213: 1000:-82.5 1001:-18 1010:-58 1011:-11 1020:-11 1100:-55.5 1101:-5 1110:-19 1111:-2 1120:-2 1200:-8.5 1201:1 2000:-29.75 2001:-3 2010:-14 2011:-2 2020:-2 2100:-13 2110:-2 2200:-1 3000:-4.5 3010:-1 3100:-1 4000:-0.25 0000:-78 0100:-76 0010:-74 0001:-24 0200:-20.5 0110:-42.5 0101:-16.5 0300:-1.5 0210:-4.5 0201:-1.5 0020:-17 0011:-17 0120:-6 0111:-6
+0231: 1000:-82.5 1001:-29 1010:-58 1011:-11 1020:-11 1100:-55.5 1101:-12 1110:-19 1111:-2 1120:-2 1200:-8.5 1201:-1 2000:-29.75 2001:-9 2010:-14 2011:-2 2020:-2 2100:-13 2101:-2 2110:-2 2200:-1 3000:-4.5 3001:-1 3010:-1 3100:-1 4000:-0.25 0000:-78 0100:-76 0010:-74 0200:-20.5 0110:-42.5 0300:-1.5 0210:-4.5 0020:-17 0120:-6 0001:-33 0101:-20 0011:-17 0201:-3 0111:-6
+2013: 1000:-82.5 1001:-18 1010:-58 1011:-11 1020:-11 1100:-62 1101:-12 1110:-31 1111:-2 1120:-2 1200:-16 1201:-1 1210:-3 1300:-1 2000:-29.75 2001:-3 2010:-14 2011:-2 2020:-2 2100:-14.5 2101:-2 2110:-5 2200:-2.5 3000:-4.5 3010:-1 3100:-1 4000:-0.25 0000:-78 0100:-79 0010:-74 0001:-24 0200:-23.5 0110:-45.5 0101:-18.5 0020:-17 0011:-17 0300:-1.5 0210:-4.5 0201:-1.5 0120:-3 0111:-3
+2031: 1000:-82.5 1001:-29 1010:-58 1011:-11 1020:-11 1100:-62 1101:-17 1110:-31 1111:-2 1120:-2 1200:-16 1201:-2 1210:-3 1300:-1 2000:-29.75 2001:-9 2010:-14 2011:-2 2020:-2 2100:-14.5 2101:-3 2110:-5 2200:-2.5 3000:-4.5 3001:-1 3010:-1 3100:-1 4000:-0.25 0000:-78 0100:-79 0010:-74 0200:-23.5 0110:-45.5 0020:-17 0001:-33 0101:-24 0011:-17 0300:-1.5 0210:-4.5 0120:-3 0201:-3 0111:-3
+2301: 1000:-82.5 1001:-29 1010:-31 1011:-4 1020:-2 1100:-62 1101:-17 1110:-18 1111:-2 1120:-1 1200:-16 1201:-2 1210:-2 1300:-1 2000:-29.75 2001:-9 2010:-9.5 2011:-1 2020:-0.5 2100:-14.5 2101:-3 2110:-3 2200:-2.5 3000:-4.5 3001:-1 3010:-1 3100:-1 4000:-0.25 0000:-78 0100:-79 0200:-23.5 0010:-35 0001:-33 0110:-25.5 0101:-24 0300:-1.5 0210:-3 0201:-3 0020:-2 0011:-4 0120:-1.5 0111:-3
+J indices 2,7
+0123: 1000:-51 1001:-37 1010:-39 1011:-4 1020:-2 1100:-47 1101:-26 1110:-27 1111:-2 1120:-1 1200:-10 1201:-2 1210:-2 2000:-26.5 2001:-15 2010:-15.5 2011:-1 2020:-0.5 2100:-17.5 2101:-6 2110:-6 2200:-2.5 3000:-6 3001:-2 3010:-2 3100:-2 4000:-0.5 0000:-36 0100:-40 0010:-32 0001:-30 0200:-10 0110:-28.5 0101:-27 0020:-2 0011:-4 0210:-3 0201:-3 0120:-1.5 0111:-3
+0213: 1000:-51 1001:-37 1010:-45 1011:-20 1020:-8 1100:-47 1101:-26 1110:-19 1111:-2 1120:1 1200:-10 1201:-2 2000:-26.5 2001:-15 2010:-17 2011:-5 2020:-2 2100:-17.5 2101:-6 2110:-5 2200:-2.5 3000:-6 3001:-2 3010:-2 3100:-2 4000:-0.5 0000:-36 0100:-40 0010:-38 0001:-30 0200:-10 0110:-18.5 0101:-27 0201:-3 0020:-8 0011:-20 0120:1.5 0111:-3
+0231: 1000:-51 1010:-45 1011:4 1020:-8 1100:-47 1101:6 1110:-19 1111:4 1120:1 1200:-10 1201:2 2000:-26.5 2010:-17 2011:1 2020:-2 2100:-17.5 2101:1 2110:-5 2200:-2.5 3000:-6 3010:-2 3100:-2 4000:-0.5 0000:-36 0100:-40 0010:-38 0200:-10 0110:-18.5 0020:-8 0120:1.5 0101:7 0011:4 0201:3 0111:6
+2013: 1000:-51 1001:-37 1010:-45 1011:-20 1020:-8 1100:-51 1101:-24 1110:-31 1111:-8 1120:-5 1200:-16 1201:-4 1210:-6 1300:-2 2000:-26.5 2001:-15 2010:-17 2011:-5 2020:-2 2100:-17.5 2101:-5 2110:-5 2200:-2.5 3000:-6 3001:-2 3010:-2 3100:-2 4000:-0.5 0000:-36 0100:-46 0010:-38 0001:-30 0200:-19 0110:-36.5 0101:-26 0020:-8 0011:-20 0300:-3 0210:-9 0201:-6 0120:-7.5 0111:-12
+2031: 1000:-51 1010:-45 1011:4 1020:-8 1100:-51 1101:-2 1110:-31 1111:-2 1120:-5 1200:-16 1201:-2 1210:-6 1300:-2 2000:-26.5 2010:-17 2011:1 2020:-2 2100:-17.5 2110:-5 2200:-2.5 3000:-6 3010:-2 3100:-2 4000:-0.5 0000:-36 0100:-46 0010:-38 0200:-19 0110:-36.5 0020:-8 0101:-3 0011:4 0300:-3 0210:-9 0120:-7.5 0201:-3 0111:-3
+2301: 1000:-51 1010:-2 1011:-4 1020:-2 1100:-51 1101:-2 1110:-3 1111:-2 1120:-1 1200:-16 1201:-2 1210:-2 1300:-2 2000:-26.5 2010:-0.5 2011:-1 2020:-0.5 2100:-17.5 2200:-2.5 3000:-6 3100:-2 4000:-0.5 0000:-36 0100:-46 0200:-19 0010:-2 0110:-4.5 0101:-3 0300:-3 0210:-3 0201:-3 0020:-2 0011:-4 0120:-1.5 0111:-3
+## Supplement: middle interleaving 02134 with actual min lower cap zero (includes m0)
+Use fixed J3=2Sa0+S02. Top early: Sa0 sum−36, S02 sum−21, strict. Top late same exact block formula. If actual first C is above some tracked B, then a lower root cap0. This holds automatically m0 since no actual C-min zero exists; may also hold for marked sources where first full actual C supports B. Thus first increment a=0. The last three cap orders2013,2031,2301 have no positive coefficient and constant−66. In order0123 positive part equals 1.5b³+3b²(c+d)+1.5bc(c+2d)≤1.5b(b+c+d)^2≤54b. Keep −42b,−1.5b² and constant−66: resulting −66+12b−1.5b²≤−42 by completing square. In orders0213,0231 positive part at most this plus 1.5bc(b+c)≤9bc. Their common −4.5bc reserve pays half of this last amount and remaining ≤4.5bc≤27c paid by −45c. Same quadratic strict. Exact restricted coefficients from common formula:
+0123: 0000:-66 0100:-42 0010:-18 0001:-18 0200:-1.5 0110:-1.5 0101:-3 0300:1.5 0210:3 0201:3 0120:1.5 0111:3
+0213: 0000:-66 0100:-42 0010:-45 0001:-18 0200:-1.5 0110:-4.5 0101:-3 0300:1.5 0210:4.5 0201:3 0020:-6 0011:-6 0120:3 0111:3
+0231: 0000:-66 0100:-42 0010:-45 0200:-1.5 0110:-4.5 0300:1.5 0210:4.5 0020:-6 0120:3 0001:-21 0101:-4.5 0011:-6 0201:1.5 0111:3
+2013: 0000:-66 0100:-45 0010:-45 0001:-18 0200:-6 0110:-12 0101:-6 0020:-6 0011:-6
+2031: 0000:-66 0100:-45 0010:-45 0200:-6 0110:-12 0020:-6 0001:-21 0101:-6 0011:-6
+2301: 0000:-66 0100:-45 0200:-6 0010:-21 0001:-21 0110:-6 0101:-6
+This supplement proves full m0 middle interleaving and every true exterior with lower cap0 by one same fixed J3. It does not prove a marked whole-source score where first full C is an unsupported actual zero and all lower caps>0.
+## Original whole-source OR per curator's exact source recovery
+For marked canonical02134, curator confirms prior true lower radial dominance w6_general_ordinal_sum_lower_radial_dominance_1310.md (actual two lower chains2+2, common top, m4,l2,n≤6 gives19/54>1/3) forces both actual roots strongly before every actual C. Thus every actual zero occurs only in global strong slots2..5. Modern old1312 exact selected summary w6_B6_shape47_selected_summary_1312.json covers m1/m2 in these slots and is already 83/83 strict. Consequently the new unmarked middle and all-m outer orders plus this existing marked middle proof cover the full actual original q0, conditional on independent source/proof sign. No old historical key count inferred.
+
+### librarian_tag47_1437qc_common_rank_support_payments_independent_full_audit_20261226.md
+
+# Tag47 1437qc independent actual common-top rank support and scope audit
+
+Actual 0<1<4 and2<3<4, cross lower arms incomparable, a incomparable every B, b below B, all actual C above a,b. Full C retained including actual zeros. Lower caps≤6, common top cap≤8; no cap-min hypothesis for all-m guards. True two-arm whole exchange symmetry gives canonical B strong words01234,02134,02314. Same original q0. Top physically initial actual six lower literal interleavings each a weight7, Sa0 sum−36,S12−63,S02−21,S31−21; hence each fixed J1/J2/J3 strictly negative there.
+
+Independently constructed the exact shared polynomial from six literal lower words and all actual weak block assignments with true nested cap indices. Each physical gap block's occupancy n has binom(g+n−1,n), exact rising coefficients at n≤4 given [1], [0,1], [0,1,1]/2, [0,2,3,1]/6, [0,6,11,6,1]/24. Multiply by actual raw V=n0+2, Sa0=V−3(n0−rank_before_0)_+, fixed B pair signed V or−2V. All 12 displayed full polynomials and six a=0 restricted expansions reconstructed coefficient-by-coefficient with zero differences; no integer cap state sign scan.
+
+J1 original01234: order0123 positive expression exactly (a²+2.5a+1+2ab+1.5b)c(c+2d)+ab²(c+d), paid by distinct printed negatives via integer active variables a/b≥1 and total gap≤6. Other 0213 positive ab²d paid by−8.5ab², four remaining cap orders all nonconstant coefficients nonpositive; constant−78 strict. J2 original02314: order0213 two positive groups paid by respective abc/bc reserves, order0231 10 literal support payments exact. In particular (7b+3b²)d paid by−40b−10b² since b>0,d≤6−b and 2+b−3b²≤0; (6d+1.5c−18.5)bc leftover≤7c by active b,c≥1 and b(13−6b)≤7; this plus4cd paid by−38c. Other groups each use disjoint negative coefficient support and actual integer total budget. Order2031 three positives paid directly, rest nonpositive. Constant−36 strict. These are explicit actual small structural polynomials and monomial support payment, not per-cap/profile extremal signs, matching accepted E0250 proof genre.
+
+J3 original02134 m0: first actual C supports at least one B head, so min true lower cap0, first increment a=0, empty C sentinel all initial. Last three cap-order polynomials no positive coefficients, constant−66. First 0123 positive part ≤1.5b(b+c+d)^2≤54b, paid against −42b,−1.5b²,−66 gives ≤−42 by completing square. Other two orders extra ≤1.5bc(b+c)≤9bc; actual −4.5bc and −45c sufficient since b≤6. Same strict square. No use for marked all-positive lower caps.
+
+Marked original02134 m1/m2 separately authoritative source: signed 1310 lower ordinal-sum radial theorem applied to actual two chains2+2 with cap≤6 and common top gives each actual root P(root<Cmark)≥19/54>1/3, so original no-balance both roots before ALL common C. Every actual zero in original strong slots2–5. Original1312 selected summary literal slot2,3,4,5 exactly 32+27+12+12=83 modern independently strict original source groups, both true selected/spectator bases retained. Thus original all m marked02134 exact complete, q0 all three canonical raw original B words covered by these actual global guards. This is no new historical source denominator and no whole W4 grade. Independent FULL PASS.
+
+
+### w4_A1B6_tag20_m0_fixed_twohead_singleton_rank_donor_1205mr.md
+
+# 1205mr — true tag20 m0, all original B orders, one fixed twohead price per original root direction
+Source 1316 actual B graph x=0<3,4; d=1<2,3; t=2<3 (write u=3,y=4). All B above b, a incomparable B, a before all B and b before a hypothesized strong q0; every actual C above a,b, no C below B. m0 means no actual zero C minima. Actual raw tail caps (6,6,6,7,5), nested along real B edges. By true first C support, min actual root caps0; C empty means all early. Fix original stronger root h→k (h=x or d), and J=2 S_a,h+S_h,k throughout original full law, S_ab=3P(a<b)−2. We prove J<0. No selection by physical cap order.
+
+Follow root general true twohead singleton reduction 20261226: for true early B ideal I of size n, literal early valid word has unnormalized total n+2, a-before-h count 2+rank-before-h if h early (else n+2), and root comparison determined by actual early word/late status. True raw Gamma factors already integrated initial gap and b; remaining volume actual common tail. The exact signed coefficients after summing intrinsic literal early B orders are:
+I | h=0 | h=1
+0 | 3 | 0
+1 | 0 | 3
+01 | −6 | −6
+12 | 0 | 0
+012 | −21 | −18
+0123 | −36 | −30
+04 | 0 | 0
+014 | −18 | −21
+0124 | −66 | −66
+01234 | −144 | −135.
+All entries follow direct count 2[3 A_h−2(n+2)]+(3 I_{h<k}−2)(n+2). This is a small literal order-ideal rank payment identity, not a native cap scan. Physical I empty impossible. For h0 or h1 forced late (other root cap0), positive singleton impossible and all terms nonpositive, all-early strict. Otherwise singleton is only debt, same fixed J.
+
+Let H_I true remaining raw Gamma volume after early ideal I. Restoring an actual deleted free label with cap rank s under a nonnegative degree q remaining tail slot polynomial costs at most s+q, by genuine positive monomial expansion and Gamma shape tilt. Before applying this, if the restoration length is bounded pointwise by an expectation ≤M/r (M physical prefix cap), we have ratio≤(shape(M)+q)/r. This is on original genuine raw gaps, not independently normalized hypothetical windows.
+
+## Original h=x strong before d
+Singleton x tail is chain d<t<u plus free y; delete true d from this chain. After deleting d, at fixed raw gaps the remaining t<u ordered pair has true upper caps; conditional on actual order, the decreasing upper-deadline constraint on uniform sorted pair in [0,M] lowers its minimum (association of order statistics, elementary monotone covariance); E t≤M/3 for M actual u cap. y independent given raw gaps; hence restoration length≤M/3 in conditional mean. Shape M≤7, remaining degree3. Thus H_0≤10/3 H_01.
+The debt3H_0≤10H_01, reserve6 leaves4H_01. After deleting t, tail consists of u and y free; t must precede u, so conditional restoration length≤E u≤M/2 same raw u cap rank≤7, degree2. Hence H_01≤9/2 H_012. Remaining debt≤18H_012, strictly paid by21H_012. Other negative reserves unused.
+
+## Original h=d strong before x
+Singleton d tail has x<y,u and t<u. Delete x; in the remaining actual tail y free independent of t,u given same raw gaps. Restoration x interval length≤y, so average≤Ycap/2 (true shape≤5). Remaining degree3; H_1≤(5+3)/2 H_01=4H_01. Debt3H_1≤12H_01, reserve6 leaves6H_01. Same t deletion bound as above gives ≤27H_012; reserve18 leaves9H_012. Tail of 012 is u and y free. Delete y, shape≤5 and remaining degree1 gives H_012≤6H_0124. Thus debt≤54H_0124, paid by real reserve66. Other negative reserves unused.
+
+All donor payments apply equally if some actual ideal absent: exact tail volume of an incompatible cap0 label is zero, and a later ideal containing a forced early root continues to be a valid ideal. All-initial volume has genuinely positive weight on each actual exterior word; its strictly negative coefficient not used. Therefore true full J<0 for either fixed original root orientation, independently of which of the nine actual original B words occurs. Root and independent curator review pending; m1/m2 not claimed, no source count.
+
+### w4_A1B6_tag20_full_C_both_roots_before_every_actual_zero_radial_1205ms.md
+
+# 1205ms — tag20 both roots precede every actual C zero under no balance
+True graph and q0 as mr/1316: x=0<y=4,u=3, d=1<t=2<u. No other B relations. Entire actual C word retained, including any of m≤2 true zeros. Both actual roots have all genuine C marks either incomparable or above them. Full cap ranks after first actual C (not after deleting zero) for x,d,t,y are ≤6,6,6,5; u≤7. In every true full C word, if C nonempty, first C coordinate after b is g. If C empty statement vacuous. Then for v=x or d and every actual zero c we prove P(v<c)≥19/54>1/3 on original entire law. Therefore under no balance v→c strongly. This narrows actual original placements, no grade or full tag20 m1/m2 claim.
+
+Freeze full true C word. Condition actual primitive gaps, b coordinate integrated, translate b to0 and let g gap to first C. a actual full interval b+g gives factor1+g exactly. Lower four B marks x,y,d,t form two disjoint actual chains x<y,d<t. Let M largest of their physical upper caps; M=g+S with S sum of n≤6 independent raw Gamma unit gaps. Take bare reference lower domain with all caps M and exactly these two chains. Normalized two pairs are independent uniform ordered pairs in [0,1]; each root is min of two iid uniforms. Reference volume M^4/4. At fixed primitive gaps the true restrictions are the individual actual upper caps, a decreasing event in these ordered-pair coordinates. The remaining top u exact volume is (U−max(x,t))_+, a nonincreasing function of lower coords, where U is actual u cap; y is not a predecessor of u. Thus via product association of the two pairs' order statistics (each is coordinatewise increasing in two independent uniforms), true conditional root distribution stochastically no later than the reference min2. This remains valid if U<M or any of the cap orderings; no closure assumption y<u.
+
+Condition normalized angles in S and all actual gaps after M. At fixed M the true actual caps divided by M in lower domain increase coordinatewise in s=g/M: each has form s+(1−s)θ_i for its fixed cumulative tail angle, θ_i∈[0,1]. So does U/M if U≤M; if U≥M, U=M+fixed outer stretch. Thus actual ratio L=true lower-and-u volume divided by reference M^4/4 is nondecreasing in s and M with those angles and gaps fixed. To see monotonicity in M, the factor for u at a fixed feasible normalized lower tuple is either M(φ−max)_+ (if U≤M) or M(1−max)+outer stretch. Both nondecreasing; lower cap constraints do not depend on M. In all cases zero-volume parameter slices carry no true mass. No conditioning changes actual external support directions.
+
+Original bare reference mass (1+g)M^4 (irrelevant common factor1/4) gives two positive components: g~Gamma(k), S~Gamma(n), k=1,2 weighted by (n+k)_4 with actual n tail rank; after rescale s~Beta(k,n), M~Gamma(n+k+4), independent conditional k. Thus under each component association in (s,M) applies to L and any increasing function of s, and k2 makes both s and M stochastically larger, so association also holds through the true reference mixture. Consequently true tilt L can only increase E[1−(1−s)^2]. Angle and later-gap conditioning is genuinely same-law; n per true word, no independent replacement of original word masses.
+
+Every actual c is at or later than first actual C, hence conditional root comparison ≥P(v≤g). Exact lower reference expectation is 1−R(n), where
+R(n)=[(n+1)_4 (n)_2/(n+1)_2 + (n+2)_4 (n)_2/(n+2)_2]/[(n+1)_4+(n+2)_4]
+=n(n+1)(n+4)/[(n+2)(n+3)^2].
+For n=0 use s=1. For n≥0 this increases: (n+1)/(n+2) increases; n(n+4)/(n+3)^2=1−(2n+9)/(n+3)^2 increases. Thus R(n)≤R(6)=35/54. This bound is uniform over true actual C words and their original weights. In particular no true zero can precede either original root in fixed global strong order, not merely in a chosen physical chart. The proof in fact applies to any actual external C mark. Root/curator review pending.
+
+### w4_A1B6_tag20_actual_leaf_vs_opposing_root_two_chain_rank_gate_1205mt.md
+
+# 1205mt — tag20 whole true graph gates, leaf before opposite root impossible
+Actual q0 tag20 B x=0<y=4,u=3; d=1<t=2<u; b below all B, all B incomparable a; C actual points above a,b and no C below B. This gate works with any m=0,1,2 true zeros and all true C words. Prove P(y<d)≤36/55 and P(t<x)≤36/55, both strictly below2/3 (hence the original global directions y→d or t→x impossible under no balance). Original canonical words04123,12034,12043 thereby excluded with every actual zero placement. No source count until root/curator approval.
+
+For first bound delete actual pair d<t, retaining all other actual labels x,y,u,a,b,C in their complete genuine exterior linear extension word. Both deleted names have common predecessor b, no other retained predecessor, and their actual successor upper caps nested by d<t. In reduced exterior the pair may be restored in weak holes (i,j), 1≤i≤j≤S, beginning after b and ending before first actual retained successor of t (or terminal sentinel); cap of d may be less than S, which imposes the actual downset condition i≤R≤S. Every hole tuple gives exactly one true full extension (canonical internal d<t in shared hole), so conditional distribution uniform on that actual cap-box set. Uniform weak ordered pairs on [1,S] is an associated lattice law (uniform on the sublattice i≤j; elementary FKG). Event both after fixed comparator y is increasing. Therefore imposing actual decreasing cap condition i≤R cannot increase its probability from bare uniform ordered pairs. This is only a comparison on the original conditional law, not deletion of actual support in final weight.
+
+If y is at or beyond first actual successor of t, event y<d impossible. Otherwise let k be number of holes from b to before y, T=S−k after y before t deadline. Because x<y actually, and x,y both after b, k≥2. The genuine t is incomparable to both x and y; those consume two distinct incomparability incidences. Every exterior name strictly after y and strictly before t's first true retained successor is incomparable to t: no actual retained predecessor of t except b, already earlier; first successor not yet reached. The degree≤9 thus allows at most7 such intervening names, hence T≤8 holes including the immediate after-y slot. Endpoint sentinel uses the same count. Uniform weak pair bound is
+P(y<d | true exterior)≤binom(T+1,2)/binom(T+k+1,2)=T(T+1)/[(T+k)(T+k+1)]≤72/110=36/55<2/3.
+If no such holes the bound is zero. The estimate holds in each original exterior and therefore over all true original weights.
+
+For second bound delete actual x<y instead, comparator t. Actual retained predecessor of either deleted name only b; x has additional retained successor u, so first cap may be smaller, nested by x<y. y is incomparable to both d and t, and t has actual predecessor d after b, so again k≥2 and degree upper T≤8 from latest member y. Exact same argument bounds P(t<x)≤36/55. Both comparisons fixed named pairs in whole real poset; no adaptive change after the exterior word.
+
+### w4_A1B6_tag20_all_true_C_xfirst_fixed_root_price_literal_slot_1205mu.md
+
+# 1205mu — tag20 all true C, x-first original root direction, fixed literal rank reserve
+Actual graph 1316 as mr: x=0<y=4,u=3, d=1<t=2<u, all B above b and incomparable a; all actual C above a,b, no C below B. Original q0 a→all B, b→a. This theorem uses FULL actual C including any m=0,1,2 zero labels, no omitted spectator. Freeze fixed original x→d. One fixed J=S_ax+2S_xd, each signed score +1 if forward, −2 if reverse. No balance forces E J>0. We prove whole-law strict negative using genuine unweighted extension count, without changing direction or prices by chart. This covers every original x-first canonical word and every actual zero placement. Root and independent approval pending, no source count.
+
+Condition true full C word. In exterior b,C (a and all B removed), actual upper cap of x,d,t,u,y is a prefix of C; if C empty terminal sentinel. Physical cap rank p is number of C points strictly before first actual successor (or all C for terminal). True D9 yields bounds (x,d,t,u,y)≤(6,6,6,7,5). Actual x cap≤y,u; d≤t≤u. Reduced holes from after b to before first actual successor of a restored label number rank+1 plus other retained B labels within prefix. Distinguish x restored in initial gap before first C (x-early) or after first C (x-late). All full C words legal, no min-cap0 guard needed here. If C empty all B necessarily early; formula with terminal sentinel applies and x-late absent. Every literal set of restored hole positions represents exactly one actual extension; when elements share a hole their internal true literal order distinguishes the extension. We restore y and u after x (actual relations); d<t and both before u; a before first C and incomparable all B,b, also every C above a. Hence number a restoration choices is one before b and the actual consecutive positions after b before first C, with all real zero C caps intact.
+
+## x-late: each fixed x,y restoration has strictly negative u-orbit
+Fix actual full C word and actual literal x,y insertions (y>x). a before x necessarily; there is no retained B point in first gap before first C. Fix subsequent actual u insertion position ℓ among consecutive holes after x up to its true deadline; write k=#holes from after b to before x in reduced exterior b,C,x,y (k≥2) and ℓ≥k+1. Let S0 actual t hole cap in b,C,x,y (≤9 since true t rank≤6 and at most two retained x,y). Actual u hole cap U0≤10, and ℓ= k+1,...,U0. True t cap after conditioning u is S=min(ℓ,S0), true d cap R≤S, both at least 1. If u or true t deadline precedes x, S≤k and event x<d impossible; all signs then negative.
+
+Restore chain d<t into weak holes 1≤i≤R, i≤j≤S. For fixed i,j there are 2+r a positions, r=#of d,t in first hole of exterior (since x,y,u late). The exact total Z and x<d mass N are
+Z=R(2S−R+1)+S+1,
+N=(R−k)_+(2S−R−k+1).
+Indeed bare 2 per weak pair; r contributes S−1+2=S+1 because i=1 and j arbitrary, with j1 extra. Both after x means i>k and hence exactly two a choices. Since a<x always, J/3=+1 if x<d and −1 if d<x. Signed raw count is 2N−Z.
+
+If R≤k, N=0 and Z≥3S+1. If R>k the count is R(2S−R+1)−2k(2S−k+1)−(S+1), increasing in R≤S; hence ≤2(S−k)(S−k+1)−(S+1)^2. For k≥3 this is negative for k+1≤S≤9: replacing k by3 gives convex quadratic in S, endpoints 4 and9 both negative. For k=2 the positive possibilities are S=8 with debt≤3, or S=9 with debt≤12; S≤7 is strictly negative. If S0≤7 no positive debt. If S0=8 then at most three u positions ℓ8,9,10 yielding S8, total debt≤9; genuine ℓ3 earlier gives S3 and score≤max(−10,−12)=−10. If S0=9 at most two u positions ℓ9,10 yielding S9 and one ℓ8 yielding S8, total debt≤27; earlier genuine ℓ3,4,5 (all exist whenever such debt exists) yield S3,4,5 and score≤−10,−13,−12 respectively, total−35. When U0 shorter only fewer debt positions; payment same. All other positions nonpositive. If any of these u insertions impossible due to cap, all later ones impossible as well because actual u feasible positions are consecutive from after x. Neither d/t feasible set nor a choices vanish at the earlier donors: first hole always allowed; no other retained predecessors. Thus every nonempty true fixed x,y orbit strictly negative. Real original full-law x-late contribution is negative, irrespective of x cap or relative later cap order.
+
+## x-early: entire initial x component strictly negative, same J
+Fix x in initial gap (unique literal position in b,C). Restore y after x at its actual physical gap index j=0,...,ycap≤5, j0 means before first C. Each such literal y position unique prior to restoring u,d,t,a. Conditional fixed x,y, restore u after x into consecutive holes ℓ=2,...,U0≤10 (U0 true u cap in b,C,x,y). Let S0=tcap+2+I(y before first actual successor of t), so S0≤9; actual t cap S=min(ℓ,S0), actual d cap R≤S. Always S≥2, unless t cap could be before x, which cannot occur since x initial and all physical caps at least initial gap; with u immediately after x, both d,t may be before x, so S=2. If y early, S0≥3; thus S≥3 for ℓ≥3. Let K=#literal holes before first C in reduced exterior b,C,x,y,u, counting every actual retained early B name; K=2+I(y early)+I(u early). Terminal C empty interpreted as all early. Restore d<t into weak holes as above; a choices = K+1 plus number of d,t early (actual x,y,u early count K−1, plus two basic choices). For each pair (i,j), the exact unnormalized J/3 count is:
+* i≥2 (x<d): a<x gives J/3=1, x<a gives J/3=0; exactly two a<x choices, so count +2;
+* i=j=1: d,t before x, a<x choices4; remaining a>x choices K−1; J/3 values −1,−2 respectively, count −2K−2;
+* i=1,j≥2: d before x, a<x choices3; a>x choices K−1+I(j≤K), count −2K−1−2I(j≤K).
+These are direct true rank multiplicities. Summing all permitted pairs gives
+F=(R−1)(2S−R)−(2K+1)S+1−2min(S,K).
+First term increasing in R≤S, rest independent of actual d upper restriction (every i=1,j≤S allowed). Thus genuine F≤G(S,K)=S²−(2K+2)S+1−2min(S,K), with no enlargement of a negative contribution. This scalar counts the original whole fixed price per exterior; S=min(ℓ,S0) retains t cap.
+
+If y late, K=3 at ℓ2 (only x,u early), and K=2 thereafter. At ℓ2 S2, G=−15. For ℓ≥3 use S∈[2,min(ℓ,9)], G(S,2)=S²−6S−3 convex, upper by either endpoint. Thus the successive explicit scalar bounds for ℓ=2,...,10 are
+−15, −11, −11, −8, −3, 4, 13, 24, 24.
+All prefixes through ℓ9 negative; full prefix through10 is17. These are simple values of one convex quadratic at its two continuous endpoint bounds, not actual cap profile signs. There are at most five late y gap choices.
+
+If y early, there are precisely two early u holes ℓ2,3 (before/after y), K=4; later u holes K=3. If u cap only initial, these two still exist since u and y incomparable and both can precede first C; no late holes. In ℓ2 S2 gives−19; ℓ3 S3 gives−26 because S0≥3. For ℓ≥4 S∈[3,min(ℓ,9)], G(S,3)=S²−8S−5 convex at these endpoints. Successive bounds:
+−19, −26, −20, −20, −17, −12, −5, 4, 4.
+Every prefix negative; total−111. True u cap≤6 gives U0≤9, so every late y orbit and early y orbit is already negative. If actual u cap=7 then early y orbit has exactly U0=10 because x,y early; use its reserve−111 against all late-y upper debts ≤5×17=85. This one early-y orbit disjoint from every late-y orbit, not reused. The full initial x contribution is strictly negative, all true y/u caps and literal tie order weights included. When C empty, use terminal sentinel and ucap=ycap=tcap=0; only early y and the two genuine early u positions, already strict.
+
+Combining x-late and x-early, original total E J<0. It is crucial that this proof considers all full actual C without selecting one zero or ignoring any other C relations. No dependence on original strong order beyond x→d and a→x. Thus tag20 original words01234,01243,01423,04123 (all actual zero placements) fully excluded at all m. Complementary tag20 d-first remains separate; no count until independent and root approvals.
+
+### w4_A1B6_tag20_all_true_C_10234_fixed_three_price_chain_rank_1205mv.md
+
+# 1205mv — tag20 original 10234, all true zeros, fixed three-score chain rank proof
+
+True tag20 graph and q0 from mr/mu: x=0<y=4,u=3; d=1<t=2<u; all B above b, incomparable a; all actual C above a,b, no C below B. Full actual C including every zero retained, no min-cap0 assumption. Actual cap ranks x,d,t≤6, u≤7,y≤5 (number actual C before first retained successor, terminal sentinel if none). Original global order d,x,t,u,y forces d→x, u→y, and q0 a→d. Fix J=S_ad+2S_dx+S_uy where S=3P(forward)−2, exact original comparisons. We prove whole-law J<0 regardless true zero positions. No source grade until root and independent review.
+
+Freeze full actual C word and actual literal restored chain d<t<u (its actual caps all kept). Reduced exterior b,C,d,t,u. Restore genuine x<y with hole indices i≤j, i≤R≤min(m,S), j≤S≤9. Here m=#holes before u (additional actual x<u ceiling), S actual y cap with d,t,u retained (≤5+1+3=9), and k=#holes before d, m≥k+2 since d<t<u. Both x and y have genuine common lower b; no other retained predecessor; x ceiling nested in y because x<y. Every weak pair (i,j) one exact literal full word before a restoration. The a restoration positions always include one before b plus all after b before actual first C (or terminal). No user of cap orientation chooses any original edge.
+
+## d physically late (after first C)
+Since d,t,u late, k≥2, a necessarily before d; J=6I(i>k)+3I(j>m)−5 on each literal x,y placement. Number a choices=2+I(i=1)+I(j=1). Actual uniform weak pair reference from 1≤i≤min(m,S), i≤j≤S is associated lattice law (uniform on coordinatewise sublattice). Actual further i≤R restriction and above a multiplicity are nonnegative coordinatewise decreasing factors. Score's positive indicator sum is coordinatewise increasing in i,j, so the true conditional mean cannot be larger than that of the bare reference by association. This compares an upper mean on the original conditional law, not a replacement of exterior weights.
+
+If m≥S, event j>m empty; reference P(i>k)≤(S−2)_+(S−1)_+/(S(S+1))≤56/90 (when S≤1 zero). Thus 6P(i>k)<5.
+If m≤S, m≥k+2≥4. Bare counts Z=m(2S−m+1)/2, A=#(i>k)=(m−k)(2S−m−k+1)/2, B=#(j>m)=m(S−m). Exact signed total
+6A+3B−5Z=4mS−(7/2)m²+(1/2)m−3k(2S−k+1).
+Because k≥2,k≤m−2≤S−2, the final subtracted product is increasing in k on range; use k=2. Because m≥4, resulting S coefficient 4m−12 positive; use virtual S=9. Thus ≤−(7/2)m²+(73/2)m−102, strictly negative for all real m (discriminant (73/2)^2−14·102=−383/4<0). Full actual exterior conditional score strictly negative.
+
+## d physically early
+Then k=1, and K=#holes before first C in reduced exterior b,C,d,t,u equals 1+number early chain names, K=2,3 or4. True total a choice count Z=K+1+I(i≤K)+I(j≤K). If i>1 (d<x), a-before-d choices A=2; if i=1, A=3+I(j=1). Therefore exact raw signed J for a fixed i,j:
+* i>1: 6+Z when j>m (u<y); 6−2Z when j≤m. Last term nonpositive since Z≥3.
+* i=1: 3A−5Z when j>m; 3A−8Z when j≤m. Always negative.
+If S≤m every raw contribution nonpositive; i1 negative unused. Assume S>m hence i1 exists for all j≤S, because actual x cap always at least first hole. Any forbidden higher i only removes potential positive terms below.
+
+When u late, K=2 or3 and m≥K+1. For j>m necessarily j late; in the positive i>1 group, Z=K+1+I(i≤K), giving total positive at most [(K+7)(m−1)+(K−1)](S−m), using R≤m. Exact i1 negative sum over j≤m:
+3A sum is 9m+3; Z sum is (K+2)m+K, yielding −(8K+7)m+3−8K. Over j>m exact i1 reserve −(5K+1)(S−m) (A3,Z=K+2). Dropping all other nonpositive rows, combine to
+F≤[(K+7)m−5K−9](S−m)−(8K+7)m+3−8K.
+For K2, m≥3 and coefficient 9m−19 positive, use S≤9. This gives −9m²+77m−184<0 for all real m, discriminant 5929−6624=−695. K3 bound no larger: increment from K2 equals (m−5)(S−m)−8m−8<0 for 3≤m<S≤9 (if m≤5 immediate; if m>5 positive product at most4). Thus true u-late case strict.
+
+When u early, d,t,u all early, K=4 and m=3 (only actual d,t within the reduced exterior before u, no C before it). For i>1 with j>3 there are at most two i rows; each score is 12+I(j=4), so combined positive≤24(S−3)+2. Exact i1 first three scores −44,−47,−47 (A4 or3, Z7) sum−138. For j>3 i1 score −21−5I(j=4), extra reserve−21(S−3)−5. Total≤3(S−3)−141<0 because S≤9. The i>1,j≤3 reserve was not used. If S≤3 preceding entirely negative branch already applies. Empty C interpreted terminal all-early; same argument with S≤4 actual cap.
+
+All original full C and literal chain d<t<u conditional scores are strictly negative, and averaging under their actual weights retains sign. Thus original 10234 impossible with any actual placement of m≤2 zeros, without finite cap/profile signs. Remaining 10423 distinct original y→t not claimed.
+
+### w4_A1B6_tag20_all_true_C_10423_fixed_three_price_t_orbit_rank_1205mw.md
+
+# 1205mw — tag20 original10423, all true C, fixed three-price t-orbit rank proof
+
+Actual true 1316 graph x=0<y=4,u=3; d=1<t=2<u; all B above b, incomparable a; all actual C above a,b, and no C below B. Actual full C includes all m=0,1,2 true zeros; a true before every actual C, cap ranks x,d,t≤6,u≤7,y≤5. Actual original d,x,y,t,u strong gives d→x,y→t, q0 a→d. Fix J=S_ad+2S_dx+S_yt, S=3P(forward)−2, throughout entire actual law. We prove strict negative, irrespective zero placements. No source count pending root/independent curator.
+
+Freeze actual full C word and actual d,u literal positions with d<u (true), then restore t into actual consecutive holes q from after d to before u and its actual true deadline. In b,C,d,u let k=#holes before d, m0=#holes before u. Thus q=k+1,...,T≤m0. The actual physical t cap rank≤6, with only d retained before t deadline (u itself actual successor), gives T≤8; if q orbit empty contributes nothing. Let R0 base true x hole cap (including additional successor u bound), S0 true y hole cap; R0≤min(S0,m0), S0≤8 with two retained names d,u. After t inserted, restore x<y with weak indices i≤R≤S,j≤S,i≤j, where
+R=R0+I(q≤R0), S=S0+I(q≤S0).
+These increments are exactly one extra literal hole when t before the corresponding true deadline, including shared physical gap tie positions. k unchanged and q=#holes before t in b,C,d,t,u. x cap remains nested in y. Finally restore a into all actual positions before first C including one before b; actual C empty means terminal sentinel. Every literal pair and a position gives one true extension.
+
+## 1. d late
+Then k≥2 (at least one true C before d), t,u late too, a before d necessarily. Exact number a choices for x,y pair W=2+I(i=1)+I(j=1). Signed score J=6I(i>k)+3I(j≤q)−5 per placement. Let Z=R(2S−R+1)/2 number weak pairs, A=(R−k)_+(2S−R−k+1)/2 number i>k (zero if no such row), B=p(2 min(q,S)−p+1)/2 number j≤q, p=min(R,q,S). Exact weighted counts are 2Z+S+1, 2A, and 2B+min(q,S)+1 respectively, since for the extra first-hole weight i=1 there are S options j and j1 adds one. Thus exact raw
+F(q)=12A+6B−10Z+3min(q,S)−5S−2.
+
+Write R0=r,S0=s. Three actual role intervals for consecutive q: (A) q≤r, (B) r<q≤s, (C) q>s. The first two formulas are increasing in q within each role, hence any prefix mean at most the full role mean (where full role truncated only by its numerical transition, not actual T). C is constant. We use upper bounds on scalar weights, not cap-comparison choices.
+
+### Role A (exists only r>k)
+R=r+1, S=s+1; let n=r−k≥1, R=k+n+1≤9, q=k+1,...,r. Then
+F=R(2S−R+1)−6k(2S−k+1)+3q²+6q−5S−2.
+Average over full q interval; S coefficient 2R−12k−5=2n−10k−3<0 (k≥2,n≤6). Use virtual S=R. By arithmetic progression sum, full mean ≤
+−2k²−4k−7k(n+1)+2n²+(5/2)n−3/2.
+For k≥2,n≤6 this is ≤2n²−(23/2)n−63/2<0 (convex endpoints n1,6 negative). All A prefixes negative. If k=2, retaining actual S=s+1 instead yields exact full mean
+M_A=(2r−27)(s+1)+(11r+53)/2
+≤2r²−(39/2)r−1/2 since S≥r+1. This last upper will be used as a genuine full-role reserve when subsequent roles occur.
+
+### Role B
+R=r,S=s+1, q from max(k+1,r+1) to s. If r≤k, A=0 and F=−(10r+5)S+(6r+3)q+2r²−2r−2. Use q≤S−1,S≥r+1 to give ≤−(4r+2)S+2r²−8r−5<0 individually.
+If r>k, then
+F=(2r−12k−5)S+(6r+3)q−4r²+4r+6k²−6k−2.
+For k≥3, nonempty role B implies r≤S−2; maximizing q=S−1 and r=S−2 (the expression at q=S−1 is increasing in r≤S−2), and taking k=3 (product k(2S−k+1) increasing in k≤r), gives ≤4S²−40S+19<0 on 1≤S≤9 (convex endpoints both−17). Thus all B individual negative for k≥3.
+For k=2 and r>2, full mean over q=r+1,...,s is
+M_B=(5r−55/2)(s+1)−r²+(11/2)r+10.
+It bounds every B prefix mean. If r≤5, coefficient of S is negative; nonempty B gives S≥r+2, so substituting r3,4,5 gives respectively negative values (−45,−29,−5). In each case strict. For r6, S≤9, M_B≤59/2 and at most2 q values, total possible debt≤59. For r7, M_B≤67 and at most1 q value. For r8 role B empty. These are scalar linear endpoints in 2cap-bound quantities, not actual cap-profile enumeration.
+
+### Role C
+Here R=r,S=s, q>S, B=Z, F=12A−4Z−2S−2. If r≤k it is strictly negative. If r>k, F=4r(2S−r+1)−6k(2S−k+1)−2S−2. Because T≤8, presence of C means S≤7. For k≥3,r≤S and r>k, maximize at r=S,k=3, giving ≤4S²−34S+34<0 for 4≤S≤7 (convex endpoints−38,−8). For k2 this is maximized at r=S and ≤4S²−22S+10, nonpositive if 1≤S≤5; at S6 it is22 with at most2 C positions, at S7 it is52 with at most one. Thus entire C positive debt≤52. For r≤3 its exact k2,r>k formula is (8r−26)S−4r²+4r+10, already negative (r3 gives −2S−14). If r≤k also negative as above.
+
+### Aggregate all actual d-late t prefixes
+For k≥3 every A prefix and B/C individual negative. For k2,r≤2 no A and B/C negative. For k2,r=3 A negative, B negative mean, C negative; done. For k2,r=4,5 whenever a later-role positive debt occurs, complete A role exists; its full reserve from M_A bound is at least93 (r4) or144 (r5), paying maximum C debt52, B nonpositive. For r6 complete A reserve≥182 pays B≤59 and C≤52. For r7 A reserve≥195 pays B≤67 and C≤52. For r8 no B/C since T≤8, only A prefix. Actual truncated q orbits only shorten a prefix; every A incomplete prefix negative, B incomplete prefix bounded by positive part of its full mean times length; no reused debt. Therefore every nonempty actual d,u fixed orbit with d late strict.
+
+## 2. d early, u early
+Then t is early too; actual reduced exterior d,t,u all in first gap, k=1, q=2, K=4 holes before first C, m=3 before u. Restore x,y. General a-choice total Z_ij=K+1+I(i≤K)+I(j≤K). Number a-before-d choices A_ij=2 if i>1, else3+I(j=1). Raw J:
+i>1 gives 6+Z_ij if j≤q (y<t), and 6−2Z_ij≤0 otherwise.
+i1 gives 3A_ij−5Z_ij if j≤q, and 3A_ij−8Z_ij otherwise, always negative.
+Only positive tuple i=j=2 has score13, paid by actual i1,j1 (−23) even if no other reserve. This tuple exists (common initial gap), so always strict. Empty actual C uses same terminal all-early argument.
+
+## 3. d early, u late
+k=1, actual t q=2,...,T≤8. Base r≥2,s≥2 because d early and both x,y have at least true initial gap after d as available ceiling (x<u with u late). q2 is actual t early, K=3; t late q≥3 has K=2. Use exact raw J formulas from Section2.
+
+For q2, S=s+1≥3,r+1≥3. Only positive tuple i=j=2 has score12. Actual i1,j1/2/3 score −18,−21,−39; each further i1 j≥4 score−31. Dropping other nonpositive terms gives whole q2 upper −31S+27=−31s−4, strict. This genuine early t donor exists whenever any later t placement exists, and is counted once.
+
+For q≥3, set p=min(q,S), R≥2,p≥2. For i>1,j≤p the positive total exactly 9B−8p where B=#weak pairs i≤R,j≤p: baseline9 times each i>1 row; i2 adds one to each j≥2 and j2 adds one more, total +p. Exact i1 negative sum =−23S+12p−7, using j1−13,j2−16, j3..p −11, j>p −23. Also i2,j>p each −2, genuine i2 row exists; all remaining negative nonpositive. Hence exact total upper
+9B+6p−25S−7 ≤ (9/2)p²+(21/2)p−25S−7
+by B≤p(p+1)/2. Here S=s+I(q≤s), p=min(q,s). The numeric upper increases with q up to s, jumps up25 from q=s to q=s+1, and is constant thereafter. Consequently aggregate upper prefix (including fixed q2 donor) convex in endpoint length: maximum over T=2,...,8 at endpoint2 or8. The virtual endpoint8 is just scalar bound, does not invent real t slots. For any integer s=2,...,8, total through8 by ordinary sum of q and q² is
+−31s−4 + Σ_{q=3}^{s}[(9/2)q²+(21/2)q−25s−32]+(8−s)[(9/2)s²−(29/2)s−7]
+=−3s³+33s²−116s−50
+=−s(3s²−33s+116)−50<0,
+since discriminant 1089−1392=−303. Endpoint2 negative. Thus actual full t orbit strict for every d-early,u-late exterior.
+
+All d/u placements and true full C words preserve actual counts. Averaging fixed price J leaves strict negative. This excludes original 10423 all actual zero placements. Together mu (all x-first), mt (12034/12043), mv (10234), original 10243 marked modern 1316 residual already strict and m0 mr, gives full actual tag20 old1292 complement under named original strong order OR. Root and independent review pending, do not retire sources based on this author note alone.
+
+### librarian_tag20_mr_ms_mt_mu_mv_mw_actual_full_OR_independent_audit_20261226.md
+
+# Actual tag20 old1292 mr/ms/mt/mu/mv/mw independent mathematical and source OR
+
+Actual source1316 graph x=0<y=4,u=3; d=1<t=2<u, true x and d roots; raw caps[6,6,6,7,5] to full C. Width2 m≤2. All literal full C retained incl true zero minima as specified, not artificial cap chart law. Canonical true original words01234,01243,01423,04123,10234,10243,10423,12034,12043. Original modern1316 all marked10243 source253/253 separately signed; old1292 other words all m and10243 m0. 
+
+mr m0: true min actual root caps0 from first actual C support. Independently rederived all ten literal early ideals and raw 2Sa_h+S_h,k coefficients for both true original root orientations, exactly manuscript. Unique positive singleton debt. Actual chain FKG deletion and Gamma homogeneous degree size-bias ratios 10/3,9/2 for x-first; 4,9/2,6 for d-first. Real reserves21/66 and all-initial strict, no cap maxima. 
+
+ms actual full C radial root-before-all-C bound: normalized lower independent true chains, actual upper u volume (U−max(x,t))_+ decreasing on lower coordinates, increasing in actual radial scale and s under primitive higher-gap conditioning even though y∥u. Exact reference mixture of Gamma1/2 first gap, conditional independent Beta and radial Γ, true ratio nondecreasing tilt, yields R(n)=n(n+1)(n+4)/[(n+2)(n+3)^2] increasing≤35/54, so 19/54>1/3 both true roots strongly before actual C. mt delete actual true opposing pair, nested weak hole law and increasing event/decreasing actual cap FKG, k≥2 from genuine predecessor, latest deleted mark consumes two unrelated incidences with comparator and its true predecessor, remaining T≤8 true holes. Exact ≤36/55. Thus t→x or y→d original directions excluded, all m.
+
+mu genuine x-first all original words: d/t weak pair after true frozen x,y,u positions gives actual Z=R(2S−R+1)+S+1 and favorable N=(R−k)_+(2S−R−k+1). In x-late k≥2, strict except actual positive scalar S8/9 debt3/12, same u earlier hole reserves −10/−13/−12 pay at most27. x-early true exact a insertion weights K and literal first-hole pair J/3 sums, common F=(R−1)(2S−R)−(2K+1)S+1−2min(S,K), true monotone R. Scalar convex S endpoints give late-y prefix maximum17 with ucap7, actual y-early full orbit reserve111 pays≤85; ucap≤6 all negative. Every physical u/d/t tie counted, no duplicate donor.
+
+mv 10234 all m, fixed J=Sad+2Sdx+Suy. With d late true increasing two-pair indicator sum after actual downward x cap and actual a first-hole weight FKG, unweighted 6A+3B−5Z exact, m≥4 k≥2 bound −3.5m²+36.5m−102 negative discriminant; m≥S case direct probability56/90. d early exact a-before-d A and total Z gives i1 negative and i>1 positive only y after u. Actual u-late K2/3 common F with coefficient (K+7)m−5K−9, S≤9 yields negative discriminant K2 and K3 smaller. u early K4,m3 literal i1 rows −44,−47,−47 sum−138, later i1 reserve−21(S−3)−5, positive≤24(S−3)+2, net≤3(S−3)−141. All actual words weighted before global sum.
+
+mw 10423 all m fixed J=Sad+2Sdx+Syt. True d,u reduced exterior, t actual q orbit consecutive, x/y caps increase +1 exactly if q within true base prefix. d late weighted count F=12A+6B−10Z+3min(q,S)−5S−2 exact with real a first-hole weight. Role A mean via q arithmetic and S coefficient negative, k≥2 bound negative; k2 full reserves93/144/182/195 at r4/5/6/7. Role B exact linear means at k2,r≤5 negative, r6 debt≤59,r7≤67, k≥3 uniform scalar convex endpoints; Role C≤52 total, actual r≤3 direct negative and k≥3 uniform negative. Same complete earlier A role reserves pay all possible B/C debts once, incomplete A prefix negative. d/u early unique positive i=j2 13 paid i=j1−23. d early u late true q2 early t donor≤−31s−4; q≥3 exact positive 9B−8p, i1 reserve−23S+12p−7, i2 tail−2(S−p), giving scalar upper increasing in q until jump and constant thereafter. Convex aggregate prefix endpoint2/8, full sum formula independently checked symbolically and scalar endpoints −3s³+33s²−116s−50=−s(3s²−33s+116)−50<0. All conditional rank domains genuine, not price switches or native cap checks.
+
+All mathematical proofs independently PASS. Exact whole-source join: mu x-first four words01234/01243/01423/04123 all m; mt 12034/12043 all m; mv10234 and mw10423 all m; modern marked10243 m1/m2 plus mr m0. Nine original canonical words covered exhaustively, real full weighting and fixed original globally strong comparisons. No old historical numerical net. Root final decision pending.
