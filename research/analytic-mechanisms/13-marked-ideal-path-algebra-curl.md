@@ -2829,3 +2829,31 @@ The bound holds on every actual outside word regardless of its true weight; aver
 Even without the preceding x<all U(c) guard, P_d(c<x)→0 as d→∞. Write N as above, q=|U(c)|. Given c=t, fix all U(c) coordinates in [t,1]. The remaining N labels form an actual ideal after removing c and U(c); every conditional upper cap on them (from c or U(c)) is ≥t. Their legal order-polytope volume is at least t^N times the full remaining internal order-polytope volume V, by scaling [0,1]→[0,t]. The volume with x>t is at most V(1−t^N), since that event implies some remaining coordinate exceeds t, and the entire [0,t] scaled polytope has volume t^N V. Thus uniformly in the fixed U(c) coordinates, the conditional probability ≤(1−t^N)/t^N (truncate at1). This tends to0 as t→1. The true t^d tilt concentrates at1, since the original density has positive mass on every interior interval adjacent to1. Consequently the asserted unconditional decay follows. More explicitly, integrating the U(c) internal polytope volume (1−t)^q e(U(c))/q! and cancelling common constants yields
 P_d(c<x)≤B(d+1,q+1)/B(d+N+1,q+1)−1,
 again truncated at1. The beta ratio is Π_{j=1}^N (d+q+1+j)/(d+j), tending to1. All probabilities and inequalities involve actual original coordinates and actual caps; no poset enumeration.
+
+
+### A large true private predecessor chain forces a balanced pair with any fixed original incomparable
+
+Same actual full-poset private attachment as 1851. Start from arbitrary finite P, choose actual c and x∥c. Adjoin a true chain A=(a_1<...<a_d), all a_i<c (and hence below U_P(c)), every a_i incomparable with all original names outside {c}∪U_P(c), no other cross constraints. Let N=|P\({c}∪U_P(c))|≥1, q=|U_P(c)|. These are real counts. For d≥6 let
+R_d=B(d+1,q+1)/B(d+N+1,q+1)=Π_{j=1}^N (d+q+1+j)/(d+j).
+A sufficient condition for an actual balanced pair {x,a_i}, with 2≤i≤d−1, is
+[2N/(d+1)]·B(d+2,q+1)/B(d+N+1,q+1)≤1/3,
+and [N(q+3)/(d+q+2)]·R_d≤1/3.
+Both left sides tend to zero as d→∞. In particular for every original finite P and fixed x∥c a sufficiently large real private predecessor chain forces a balanced pair involving x and one of the new chain names. This is a conditional cross-width/degree result, not a statement that adjoining an arbitrary non-chain module must create such a pair.
+
+Proof. Use the original order-polytope law of P_d. Given c=t and all U(c) coordinates, let R be the actual remaining N original labels, an ideal in P\{c}. All external upper caps on R from c and U(c) are at least t, and there are no other cross constraints. The full internal R order-polytope has volume V=e(R)/N!; the conditioned volume is between t^N V and V (scale the full polytope into [0,t]). The actual chain A, conditionally independent of R given t,U(c), has coordinates equal to the ordered statistics of d independent U[0,t] variables. Its conditional volume is t^d/d!.
+
+In the full internal R order polytope, for any fixed x and s∈[0,1], the volume of x<s is ≤V[1−(1−s)^N]≤VN s, by conditioning its LE and bounding by the minimum of N uniforms. Likewise the volume of x>s is ≤V[1−s^N]≤VN(1−s), using maximum. The capped numerator is no larger than these full-polytope bounds. Thus after first averaging A order statistics, using E[a_2|t]=2t/(d+1) and E[a_{d−1}|t]=(d−1)t/(d+1), the unnormalized conditional R-volume numerators are bounded by VN·2t/(d+1) and VN·(1−(d−1)t/(d+1)), respectively. The actual U(c) volume factor is (1−t)^q e(U(c))/q!, all true caps of R already handled by the uniform volume bounds; the t^d/d! is retained exactly. The total denominator is at least V times ∫t^{d+N}(1−t)^q dt times these common constants. Integrating yields exactly the two stated bounds for P(x<a_2) and P(a_{d−1}<x), using B(d+2,q+1)/B(d+1,q+1)=(d+1)/(d+q+2). No approximation or induced-law substitution.
+
+Now f_i=P(x<a_i) is nondecreasing in i. For every 2≤i≤d−2, its increment is P(a_i<x<a_{i+1}). Conditional on all original coordinates (including x=s,c=t), it equals 0 when s≥t; otherwise it is the binomial point probability binom(d,i)p^i(1−p)^{d−i}, p=s/t, by actual A order-statistic law. Its maximum over p∈[0,1] is M_{d,i}=binom(d,i)(i/d)^i(1−i/d)^{d−i}. The ratio M_{d,i+1}/M_{d,i}=f(i)/f(d−i−1), where f(k)=(1+1/k)^k is increasing (derivative of k log(1+1/k) positive by log(1+z)>z/(1+z)). Thus M_{d,i} decreases toward the center and is symmetric, so for 2≤i≤d−2 its maximum is M_{d,2}=2(d−1)/d(1−2/d)^{d−2}. For real d≥6 this decreases: logarithmic derivative equals log(1−2/d)+2/d+1/[d(d−1)] < −2/d²+1/[d(d−1)]<0. Hence M_{d,i}≤M_{6,2}=80/243<1/3. This conditional bound survives the full original mixture.
+
+Under the stated sufficient bounds f_2≤1/3 and f_{d−1}≥2/3. Each intervening jump is strictly less than1/3, so either an endpoint equals threshold or some actual fixed index i with 2≤i≤d−1 satisfies 1/3≤f_i≤2/3. Since x∥a_i is an actual relation, this is a balanced pair.
+
+All quantities are dimension/degree-free structural conditions; no rank scans and no numerical parameter search is part of proof. The threshold is sufficient, not claimed sharp.
+
+#### Simple explicit integer threshold
+
+Both beta conditions follow from the single conservative, hand-readable threshold
+d ≥ 4N(q+3).
+Indeed d≥12≥6 and
+R_d ≤ (1+(q+1)/(d+1))^N ≤ exp(N(q+1)/(d+1)) < exp(1/4) < 4/3
+(the last bound follows from e^s<1/(1−s) at 0<s<1). The second beta bound is at most N(q+3)R_d/(d+q+2) < (1/4)(4/3)=1/3. The first beta ratio is R_d times (d+1)/(d+q+2)<R_d, while 2N/(d+1)≤1/[2(q+3)]≤1/6, giving <2/9. Thus no implicit numerical beta check is required for this corollary. This is not claimed optimal.
