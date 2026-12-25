@@ -3376,3 +3376,111 @@ r>Q no ties: diag B0 −180−129.5t−13.75t²+2t³+.25t⁴<0; full/extra commo
 Combined with two earlier E1 partial notes, T2 all actual E fibers/zero modes/true H increments strict negative under source cap guard, corrected reverse-axis coefficients and exact tied occupant compensation. Mathematical PASS after repair, strict analytic continuous inequalities throughout (local real short-word identities, no cap-profile sign table). The eleven original grouped controls tag21/04123, p2:i0..10, have five base-m0 and six base-m1 groups, exactly 20 distinct actual chart/base members, all covered once. They are disjoint from the prior 304 source controls. Independent and root final verification therefore establishes source 1280 strict 315/315, not an additional mother-family geometry count.
 
 
+
+
+### 1252 case2_5: eleven actual c-earliest cap charts, five original whole controls
+
+The fixed legal price is J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d), with actual N-shaped B and true y-supported d, unique zero c. This proof uses the original true restoration and earlier x/y-first integration identities. It adds only five whole source controls, not the eleven chart count.
+
+#### A6 case2_5: c-first, x cutoff≤y and d cutoff≤z (strict analytic)
+Same original fixed J=5S(A,y)+4S(y,x)+S(x,c)+2S(z,d), true graph x,y<z, y<w,d, A<c,d. c actual first cutoff (thus c initial). Assume actual x cutoff≤y cutoff and d cutoff≤z cutoff; D9 raw late cap shapes x,w≤4,d,z≤5, y≤w via true support. This closes the true physical chart orders 401352,401523,401532. Scope list only; same analytic proof handles every real gap length and cap shape under these conditions.
+
+##### 1. y-initial reserve
+Restrict to actual y initial (regardless whether x initial or late). Since c initial, the prior y-first true chain polynomial holds on this actual fiber: it did not require anything beyond the real y-initial subdomain. If w also initial, shape p=d late prefix≤5, and y-initial raw price ≤−900−543p−63p²+9(p)_3 ≤−900 because p≤5. This is the C=W=1 branch of the preceding exact beta plus chain upper; actual h=x late cap can be arbitrary. If w late, C=1,W=0, p≤6 after actual w mark, and earlier conditional proof gives strictly negative whole x-initial/x-late block, not borrowing w-initial reserve. In particular **reserve at least 900** is available in the real y-initial part, with no reuse.
+
+##### 2. y-late exact volume and price bound
+c initial ensures A initial or before all marks; if y late then z,w,d must all late by actual support. Split actual x initial vs late. For x initial, actual initial graph x,c plus A<c in pos branch has two neg and three pos literal words. Original S_Ay aggregate +5, S_yx−10, S_xc−1 (neg half, pos c upper of A<c gives 2/3). The fixed score excluding z,d is 25−40−1=−16. For d≤z cutoff, conditional on real y coordinate, z and d uniform on their actual late intervals [y,Z] and [y,D] with Z≥D; thus P(z<d)≤1/2 and 2S(z,d)≤−5 per common late volume. Initial x price therefore ≤−21 times total y,z,w,d late volume
+T0 = ∫_0^Y (W−y)(D−y)(Z−y)dy.
+Here and below X,Y,Z,W,D denote actual latent gamma late lengths, not raw integer shape parameters, and all true common cap-prefix inequalities hold pointwise.
+
+If x also late, initial only c: neg and pos one word each (A before c). Then fixed price is 2[12 I(y<x)+6 I(z<d)−9] per literal late order. Conditional on actual x,y coordinates, z uniform [max(x,y),Z], d uniform [y,D]. Since lower z≥lower d and Z≥D, z stochastically no earlier than d, hence P(z<d)≤1/2. Integrating all actual late coordinates, this gives J≤12(2N_yx−T), where T is actual x,y,z,w,d volume and N_yx its part y<x. Exact y integral:
+L:=2N_yx−T
+= ∫_0^Y (W−y)(D−y)[(Z−y)(2(X−y)_+−X)−(X−y)_+²/2]dy.
+For each y, total conditional x,z volume is X(Z−y)−(X−y)_+²/2; y<x part is (Z−y)(X−y)_+−(X−y)_+²/2, so formula exact. Consequently the whole actual y-late part J≤−21T0+12L. This retains all original common restore weights; the gamma factorial cancellation is already in these volumes.
+
+##### 3. One gamma polynomial bound, no cap table
+Actual X≤Y implies W,D,Z≥X. Put real nonnegative suffix lengths a=W−X,b=D−X,ζ=Z−X. They are all independent of X under original gap gamma law (they may overlap each other, which is retained). For y>X, L integrand nonpositive; keep only y≤X. Within y≤X put y=Xu. The bracket simplifies XZ(1−2u)+X²(−1/2+3u²/2), while (W−y)(D−y)=(a+X(1−u))(b+X(1−u)). Use the exact integrals
+∫_0^1 (1−u)^k(1−2u)du=k/[(k+1)(k+2)],
+∫_0^1 (1−u)^k(−1/2+3u²/2)du=−1/[2(k+1)]+3/[(k+1)(k+2)(k+3)].
+For k=0 both vanish; k=1 gives 1/6,−1/8; k=2 gives 1/6,−7/60. Thus the true late term simplifies to
+12L≤(a+b)(X⁴/2+2X³ζ)+(3/5)X⁵+2X⁴ζ.
+Also T0≥ its positive y≤X part; expand (a+X(1−u))(b+X(1−u))(ζ+X(1−u)) and integrate dy=Xdu:
+T0≥Xabζ+X²[ab+(a+b)ζ]/2+X³(a+b+ζ)/3+X⁴/4.
+Combine:
+J_yl≤−21Xabζ−(21/2)X²ab
++(2X³−(21/2)X²)(a+b)ζ
++(X⁴/2−7X³)(a+b)
++(2X⁴−7X³)ζ +(3/5)X⁵−(21/4)X⁴.
+All remain original positive/negative true gap monomials; no probability pair switch.
+
+Let h be raw x-prefix late gamma shape (h≤4). Then E X^k=(h)_k, and X independent of a,b,ζ. The (a+b) coefficient expectation ≤[(h+3)/2−7](h)_3≤0. The first two terms negative. Retain only possible positive terms plus final negative term:
+E J_yl≤(2h−1)_+ (h)_3 Eζ + (2h−13/2)_+ (h)_2 E[(a+b)ζ] −(57/20−3h/5)(h)_4.
+Actual suffix shapes satisfy Eζ≤5−h, Ea≤4−h,Eb≤5−h; their gamma covariance is overlap shape≤Ea+Eb. Consequently E[(a+b)ζ]≤(9−2h)(6−h). This is exact upper from true common gap overlap; no assumption of independent suffixes.
+For all 0≤h≤4, main positive ((2h−1)_+ h(h+1)(h+2)(5−h)≤846): h≤3 gives≤625 via h(5−h)≤25/4 and other factor≤100; h∈[3,4], set t=4−h∈[0,1], full polynomial is
+840+82t−505t²+216t³−35t⁴+2t⁵≤840+82t−287t²<846.
+For h≤13/4, cross positive coefficient zero and last term nonpositive. For h≥13/4 the cross positive ≤(3/2)·20·(5/2)·(11/4)=206.25, while negative last term magnitude at least (9/20)(13/4)_4>203. Therefore E J_yl<850 over all true actual shapes.
+The disjoint y-initial reserve ≥900 in §1 strictly pays this entire y-late upper, which includes x initial and late and all their true d,w placements. Hence full fixed original J<0 and original simultaneous strong directions impossible. 
+
+
+#### A6 case2_5: c-first, y cutoff≤x, d cutoff≤z — common suffix-overlap polynomial
+Same original fixed J, actual graph and c first cutoff, A<c,d. Assume y cutoff≤x cutoff and d cutoff≤z cutoff. D9 raw true late caps x,w≤4, d,z≤5. This covers eight chart orders 410352,410523,410532,413052,413502,415023,415032,415302. All statements use actual Gamma gap lengths and original weights. The final sign proof uses six common scalar polynomials, with explicit algebraic identities over continuous domains; reviewer may distinguish this from coefficient-free mechanism but no per-chart profile is checked.
+
+##### 1. Common y-late integral exact algebra
+Use previous c-first actual y-late price upper J_yl≤−21T0+12L (valid d≤z), with
+T0=∫_0^Y(W−y)(D−y)(Z−y)dy,
+L=∫_0^Y (W−y)(D−y)[(Z−y)(2(X−y)_+−X)−(X−y)_+²/2]dy.
+Now Y≤X. Write Y=R, X=R+ρ, Z=R+ζ, W=R+A, D=R+B. All suffix variables independent of R; actual suffix intervals may overlap, retained. Since y≤R≤X, the bracket equals the previous equal-X=Y expression with X replaced R, PLUS ρζ−ρ²/2. Thus exact same common polynomial as previous y-late proof with R,ζ,A,B, plus
+12 Kρ [RAB +R²(A+B)/2+R³/3],
+Kρ=ρζ−ρ²/2=ρ²/2+ρ(ζ−ρ) nonnegative; true ρ≤ζ. No cap order among W,D,X needed here.
+
+Use raw gamma shapes r,a,b,s,t for R,A,B,ζ,ρ. Actual r≤4, a≤4−r,b≤s≤5−r,t≤min(s,4−r). Let R_k=(r)_k and K=E Kρ=t(2s−t+1)/2 ≤ (4−r)(7−r)/2 = Kmax. From previous common y-late expression, after gamma expectation:
+base = −21r E[ABζ]−(21/2)R2 E[AB]+(2r−13/2)R2 E[(A+B)ζ]+(r/2−11/2)R3(a+b)+(2r−1)R3 s+(3r/5−57/20)R4.
+True common-gap gamma products: E[ABζ]≥abs, E[AB]≥ab; E[(A+B)ζ]=(a+b)s + min(a,s)+min(b,s), with extra≤a+b. For the extra positive-part coefficient use (2r−13/2)_+≤3r/8 on [0,4] (convex function below its endpoint chord). Hence
+base ≤ −(21/2)R2 ab +(r/2−11/2)R3(a+b)+(3r/5−57/20)R4 +(3r/8)R2(a+b) + sc·s,
+where sc=−21rab+(2r−13/2)R2(a+b)+(2r−1)R3.
+For extra positive term, Kρ is a degree-two nonnegative polynomial of true independent suffix gaps. Tilting by any degree-two monomial adds at most2 to shape of either actual A or B window; their covariance then ≤a+2. Thus E[Kρ AB]≤K(a+2)(b+3), E[Kρ(A+B)]≤K(a+b+4). So entire extra upper is
+Kmax[12r(a+2)(b+3)+6R2(a+b+4)+4R3].
+These inequalities account for true prefix overlaps; no independent A/B assumption.
+
+##### 2. y-initial reserve stronger than constant
+In actual y-initial subdomain c initial. With p=r+b true late d raw shape≤5 and w raw shape r+a, the same previous true first-y earlier-d proof gives exact upper
+U11(p)+(r+a)max(U10(p),U10(p+1)),
+where U11=9p³−36p²−525p−900, U10(P)=5P³−12P²−134P−174. Indeed w late insertion mass exactly r+a, and it can tilt p by 0 or1; no h-dependent residue needed because c initial and d≤z. W initial is the U11 block, disjoint from W late. 
+For P∈[p,p+1], 0≤p≤5, 134+12P−5P²≥134−(108/5)p≥26, because the concave expression has interval endpoint minimum; F(p)≥134−13p, F(p+1)≥141−23p≥134−(108/5)p by their endpoint chords on p∈[0,5]. Hence U10(P)≤−174−134p+(108/5)p². U11≤−900−525p+9p². The true y-initial contribution is therefore bounded by Y0=−900−525p+9p²+(r+a)[−174−134p+(108/5)p²].
+
+Combine y-late and y-initial:
+B(r,a,b,s)=−(21/2) R2 ab +(r/2−11/2)R3(a+b)+(3r/5−57/20)R4+(3r/8)R2(a+b)+sc·s+Kmax[12r(a+2)(b+3)+6R2(a+b+4)+4R3]+Y0+4b².
+We added a harmless nonnegative 4b² solely to simplify convexity. This is one common ordinary polynomial upper bound for the original actual price (not a cube count). 
+
+##### 3. Analytic endpoint reduction and direct scalar positivity
+B affine in s for fixed r,a,b; optimize s∈[b,5−r] at either endpoint. It is affine in a with a∈[0,4−r] for fixed s,b, so only a=0 or4−r need be retained. For s=5−r, B is convex in b since quadratic coefficient is 13+(108/5)(r+a)>0. For s=b it has extra coefficient −21ra+(2r−13/2)R2; total quadratic coefficient
+13+(108/5)(r+a)−21ra+(2r−13/2)r(r+1).
+At a=0 this is 13+r[2r²−(9/2)r+151/10]>0 (quadratic discriminant negative). At a=4−r it is 2r³+(33/2)r²−(181/2)r+497/5. With u=r−2, |u|≤2, equals 2/5−u/2+(57/2)u²+2u³ ≥2/5−u/2+(49/2)u² >0 by completing the square. Therefore B convex in b on [0,5−r]. Its maximum is at b=0 or5−r. When b=5−r the s choices coincide. This gives only six true scalar endpoint polynomial formulas; no p bands or actual chart sign checks.
+
+For exact hand-replayable sign, let P=−40B at those endpoints. Coefficient arrays below in ascending r powers come directly from multiplying displayed formula for B. To display explicit continuous positivity, use r=(a+bt)/(1+t), t≥0; after clearing (1+t)^5, expansion is Σ_i P_i(a+bt)^i(1+t)^(5−i). The resulting coefficients are all positive on the intervals below. This is a true ordinary algebraic factorization of six common endpoint expressions, not a finite list of geometric profiles.
+
+- a=0, b=0, s=0: P=[36000, -29596, 8830, 3156, 130, -104]. On r∈[0,4], transformed coefficients: [36000, 61616, 27744, 275520, 567552, 187664].
+
+- a=0, b=0, s=5−r: P=[36000, -29196, 8550, 2196, -70, -24]. On r∈[0,4], transformed coefficients: [36000, 63216, 29664, 210240, 386432, 154064].
+
+- a=0, b=5−r, s=5−r: P=[128000, -118696, 40875, 0, -655, 36]. On r∈[0,4], transformed coefficients: [128000, 165216, 34864, 393296, 535184, 176400].
+
+- a=4−r, b=0, s=0: P=[63840, -107436, 49034, 35, -1055, 36].
+  r∈[0,1]: [63840, 211764, 257690, 140921, 35573, 4454].
+  r∈[1,2]: [4454, 8967, 34497, 90404, 90040, 29656].
+  r∈[2,4]: [29656, 264760, 869696, 1261368, 813288, 187664].
+
+- a=4−r, b=0, s=5−r: P=[63840, -101836, 50014, -3885, -355, 36].
+  r∈[0,1]: [63840, 217364, 281070, 173541, 53773, 7814].
+  r∈[1,2]: [7814, 24367, 55917, 94744, 79960, 24616].
+  r∈[2,4]: [24616, 209320, 675376, 974088, 636328, 154064].
+
+- a=4−r, b=5−r, s=5−r: P=[176640, -259976, 154455, -33825, 3440, -144].
+  r∈[0,1]: [176640, 623224, 880951, 636084, 242451, 40590].
+  r∈[1,2]: [40590, 163449, 320076, 363929, 221196, 54340].
+  r∈[2,4]: [54340, 372708, 1037612, 1323468, 785232, 176400].
+
+Each positivity identity includes its endpoints by continuity and strictly positive leading coefficient. Since −40B>0 for all six endpoint expressions, convex/affine reduction proves B<0 on the entire real parameter domain, and hence original J<0. The proof covers all c-first y-before-x earlier-d structures under the stated genuine caps. The explicit ordinary scalar identities prove the common continuous inequality; no native cap-profile sign table is bearing. All eight chart orders in this branch are independently verified for this true continuous price bound.
+
+
+Exact original source join: part1 indices18,19 and part2 indices0,1,2 contain exactly the 11 listed distinct real charts. These five groups are disjoint from the 35 earlier x/y-first case2_5 controls and from 86 earlier case2_1/2_2 controls. Original source1252 now strict126/274 (45.99%); case2_5 has 40/43 strict. The other seven c-first charts (part1 indices15–17) have not yet qualified as strict in this join. Their finite backup is not counted as strict. No mother-family count changes.
