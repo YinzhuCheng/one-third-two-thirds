@@ -4617,3 +4617,42 @@ f(1,1)=4 (q_L=q_U=1,M=2,w4,c1; RHS=5; w3 RHS5/3 only);
 f(2,1)=7 (q_L=3,q_U=2,M=6; w6 c5/3 gives RHS35/6<6, w7 c2 RHS32/3≥6);
 f(2,2)=13 (q_L=q_U=6,M=16,w13,c4 RHS30≥16).
 These are evaluations of the theorem's scalar formula, not claims of optimal actual thresholds. In symmetric total-slack regimes use 1875 or 1871 if stronger. In asymmetric true supports (one side common or sparse) the two-sided recurrence can be substantially stronger. No whole D9 or new scope count is asserted.
+
+---
+
+## 1891 — arbitrary Δ,q: explicit linear degree/probe threshold from effective log capacity
+
+General consequence of true same-lower antichain reduction1888 and effective prefix geometry1865, not finite cap-sign checking. Let q≥3 fixed actual incomparable labels share one identical actual strict lower set in a finite poset of max degree Δ. If no balanced pair among these q, stop after common lower set and freeze genuine retained residual word. All chosen labels minimal, q−1 actual marked incomparables; hence true integer caps satisfy 1≤a_i≤A=Δ−q+2. Absence balance fixes one global strong total order. Sum ALL q(q−1)/2 original directed score comparisons in that order. In each frozen word sorted effective numerical lengths h_i give upper bound to fixed sum of pair margins:
+M=Σ_{i<j}(1−h_i/h_j).
+Let P=q(q−1)/2, L=Σ_{i<j}log(h_j/h_i). Concavity Jensen gives M≤P(1−e^{−L/P}). Sufficient L<P log(3/2) to contradict fixed all-strong score. No equality-cap count is needed here (1888 repeated-cap improvement remains available).
+
+## Continuous integral envelope with exact discrete correction
+From adjacent h ratios, split each true integer cap increase into unit changes r−1→r at cut k, each r∈{2,...,A} used at most once:
+L=Σ k(q−k)log[(r+k)/(r+k−1)].
+With x=r−1/2 and z=1/[2(r+k−1/2)], ordinary log series gives
+log[(r+k)/(r+k−1)]≤ (1/(k+x))·[1+1/(12r(r+1))].
+Indeed 2atanh z≤2z[1+z²/(3(1−z²))], k≥1 makes error≤1/[3((2r+1)^2−1)]=1/[12r(r+1)]. Continuous AMGM:
+k(q−k)/(k+x)≤g_q(x):=q+2x−2√(x(x+q)).
+This function decreases, is convex on x>0 (g_q''(x)=q²/[2(x(x+q))^{3/2}]>0), and 0<g_q(x)≤q. Thus by midpoint convexity and exact telescoping ∑_{r≥2}1/[12r(r+1)]=1/24,
+L≤Σ_{r=2}^A g_q(r−1/2)+q/24
+ ≤∫_1^A g_q(x)dx+q/24.
+A=1 all equal effective lengths already balanced. For A≥2 write α=A/q and
+I(α)=∫_0^α [(√(t+1)−√t)^2]dt
+=α+α²−(α+1/2)√(α(α+1)) +(1/4) ln[2α+1+2√(α(α+1))].
+Scaling and decreasing g_q imply
+L≤q² I(α)−g_q(1)+q/24.
+For q≥3, √(q+1)≤1+q/3 (square), so g_q(1)=q+2−2√(q+1)≥q/3. Therefore universal clean bound
+L≤q² I(A/q)−7q/24.
+
+## Universal linear threshold
+Let α_* be the unique positive solution I(α_*)=(1/2)ln(3/2). Existence/uniqueness from positive integrand, divergence since (√(t+1)−√t)^2≥1/[4(t+1)], continuous integral. Numerically α_*≈0.461754793 (illustration only).
+If A≤α_* q, then
+L≤(q²/2)ln(3/2)−7q/24 < [q(q−1)/2] ln(3/2),
+because (1/2)ln(3/2)<1/4<7/24. Thus same 15/21/etc fixed original pair-score general argument gives balanced pair. Equivalently a sufficient width-free degree condition is
+Δ≤(1+α_*)q−2.
+This is a proved sufficient asymptotic linear threshold with exact integral constant, not claimed optimal. Stronger small q results1888/89 exploit repeated caps or cut adjustments.
+
+For an entirely rational simpler bound, α_* >23/50=0.46. At α=23/50, sqrt(α(α+1))=√1679/50 and log argument corresponds to 2atanh z with z²=23/73. Exact lower sqrt1679>40.9756 (square), z<0.56131 (square). The upper log series
+2atanh z ≤ 2·0.56131[Σ_{n=0}^5 (23/73)^n/(2n+1)+(23/73)^6/(13(1−23/73))]
+gives I(23/50)=1679/2500−24√1679/1250+(1/4)log < 2023/10000 by ordinary rational substitution. Meanwhile ln(3/2)>2(1/5+(1/5)^3/3), hence half log >0.202666...>2023/10000. Therefore simpler integer-checkable gate
+**50(Δ+2)≤73q** suffices for every q≥3 true same-lower antichain. This check is a structural cap/rank condition, not enumerating any cap profiles. Choose a smaller fixed subset if convenient; degree bound measured on that chosen subset. Dual equal upper sets by reversal. No arbitrary-poset or historical family/count claims, no novelty assertion vs known stability literature.
