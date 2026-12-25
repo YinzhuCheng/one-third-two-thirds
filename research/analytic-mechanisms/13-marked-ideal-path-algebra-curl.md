@@ -4297,3 +4297,86 @@ An alternative simpler gate if all windows distinct: a_i≥i, so final adjacent 
 For an actual laminar-window restoration as1886, any two named probes with nested distinct actual windows I⊂J have effective interval length ratio
 |J_eff(I)|/|J_eff(J)|=(a_I+N_I)·∏_{I⊂K⊆J}F_K/(a_J+N_J) ≥ (a_I+N_I)/(a_J+N_J−m_J),
 since F_J cancels the top denominator and intermediate positive factors ≥1. Thus 3(a_I+N_I)≥2(a_J+N_J−m_J) guarantees balanced pair in that true restoration fiber. To infer a whole original poset balanced pair when retained word varies, must choose the same actual pair names before fibers and prove this or another compatible directional interval bound in every genuine fiber (then weight by true completion counts). Cannot use laminarity in only some fibers to choose their own balanced pairs. If retained word unique (actual chain), the full-poset conclusion immediate; but disjoint genuine free probe windows along a true anchor chain would force comparability through an anchor, so mutually incomparable probes there are necessarily overlapping (laminar means nested). No false disjoint-coordinate poset family claimed. No existing historical scope/count changed.
+
+---
+
+## 1205kt — unique-cross true two-chain soft partition: rank sweep OR actual central-window balance
+
+This theorem resolves the chain/chain residual of 1205ks under its actual single-cross full soft partition guard. It is width- and degree-independent once that guard holds.
+
+Fix actual incomparable i,j with full true support sets
+ D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, e||u,
+and all other labels S incomparable to both. Assume the actual S is a full partition P⊔Q, P and Q true mutually incomparable induced chains (of lengths a,b≥1). Every P label follows e and precedes all T; every Q label precedes u and follows all L. Other true cross supports are arbitrary consistent with these actual sets: P may have any true predecessors in L, Q any true successors in T; e may have any true predecessor subset of L, u any true successor subset of T. There are no additional labels. These guards follow the earlier soft graph family when both soft groups are chains. They are not asserted for arbitrary posets.
+
+**Theorem.** If a,b≥1 and at least one is ≥2, there is a balanced pair. More precisely, either some fixed actual chain member p_l and j are balanced, or i and some actual q_l balanced, or the original fixed i,j are balanced. No width/degree cap needed. The proof determines pair options using full actual probabilities, not by conditional word. In particular, the actual S6 D9 chain/chain cases 2/4,3/3,4/2 under the earlier graph guard all close. The case a=b=1 is not asserted by this inequality; size-zero groups likewise outside scope.
+
+## 1. Conditional genuine component factorization
+
+Condition on the actual continuous coordinates of EVERY L,T label in the uniform order-polytope model of the full poset, respecting their entire induced relations, with their true original marginal distribution. Let l=max coordinate of L, t=min coordinate of T, sentinels l=0 if L empty, t=1 if T empty. All L<T by actual transitivity through either focal root, so l<t a.e. (nondegenerate positive feasible states). No assumption of uniformly weighted exterior words; we use the original conditional density and later average.
+
+Given these actual fixed coordinates, the remaining labels separate into two independent feasible-domain factors
+ C_left={e,j}∪P, C_right={u,i}∪Q.
+Every cross pair is actually incomparable: i,j incomparable; e||i,u; e||Q since e<q<u or q<e<j impossible; u||P by mirror; P||Q and both spectator groups incomparable i,j. Also j||u by the true cross support, i||e. All actual external constraints on these remaining labels have endpoints among the fixed L,T, so no other joint constraint links the two factors. Thus the order-polytope conditional density is product of their two actual uniform feasible-region laws. This independence is a genuine actual graph conditional factorization, not an induced-subposet probability substitution. All actual partial L/T supports remain through their component factors.
+
+## 2. Rank-sweep alternative (same original H distribution)
+
+Use the independently accepted ks chain sweep. For P vs j, conditional additionally on the number H of true P names below j's lower floor max(l,e) (and actual lower/upper relevant coordinates), the remaining a−H P ordered coordinates and j are uniform in the same interval (all lower floors of P already passed, shared upper t). Thus the exact conditional probability for each fixed chain label p_r is min{1,(a−r+1)/(a−H+1)}. Under the SAME original H/exterior law, neighboring global probabilities satisfy P(p_{r+1}<j)≥(a−r)/(a−r+1) P(p_r<j)≥(1/2)P(p_r<j). The initial probability P(p_1<j)≥a/(a+1)≥1/2. If no chain member balanced with j, p1 must strongly precede j (its probability cannot be <1/3); then the adjacent inequality prevents a jump to below1/3. Hence in that case EVERY P member, especially its actual last p_a, strongly precedes j. Mirror for Q and i: if no such balanced pair, i strongly precedes every Q member, especially actual first q_1. This argument works also a=1 or b=1; there the single probability is already ≥1/2 in the corresponding direction.
+
+Assume neither chain supplies any balanced pair, so true unconditional P(p_a<j)>2/3 and P(i<q_1)>2/3. We now prove i,j themselves balanced.
+
+## 3. True component tail distributions and strong-order budget
+
+For the conditioned L,T coordinates let
+ q_L(exterior)=Pr(e>l | exterior), q_R(exterior)=Pr(u<t | exterior).
+These are genuine component probabilities. Define normalized random tails
+ A=(e−l)_+/(t−l), B=(t−u)_+/(t−l).
+Actual e<t always via e<j<T (sentinel harmless), actual u>l via L<i<u. Thus A,B∈[0,1] a.e.
+
+On event e>l all L predecessors of e and P are already satisfied, because all L coordinates≤l<e. Every P upper cutoff is t, and j shares same interval [e,t]. Conditional on such actual e coordinate, a P-chain plus independent j yields Pr(p_a<j | e,exterior)=1/(a+1), by the uniform insertion ranks of j among a+1 coordinates. The full left-component density of e within e>l is proportional to the EXACT feasible volume of P,j, namely (t−e)^{a+1}/a! (no other constraints survive after e above l). Therefore conditional on exterior and e>l, A~Beta(1,a+2), and E[A | exterior,e>l]=1/(a+3). If q_L=0 the unconditional factor is zero, no undefined conditioning required.
+
+Similarly on event u<t all T successor bounds of u and Q satisfied; both i and Q share true interval [l,u]. Hence Pr(i<q_1 | u,exterior)=1/(b+1), and the true right-component u density there proportional to (u−l)^{b+1}/b!, giving B~Beta(1,b+2) and E[B | exterior,u<t]=1/(b+3).
+
+Let Q_L=Pr(e>l), Q_R=Pr(u<t) under full original law. Since probabilities in the other event are at most1,
+ Pr(p_a<j) ≤1−Q_L+Q_L/(a+1)=1−a Q_L/(a+1),
+ Pr(i<q_1) ≤1−Q_R+Q_R/(b+1)=1−b Q_R/(b+1).
+Their hypothesized strict strength forces
+ Q_L<(a+1)/(3a), Q_R<(b+1)/(3b).
+Exact actual tail means therefore satisfy
+ E[A]=Q_L/(a+3)<α:=(a+1)/(3a(a+3)),
+ E[B]=Q_R/(b+3)<β:=(b+1)/(3b(b+3)).
+Moreover the same genuine conditional component independence in §1 applies to A,B, not their unconditional distributions. Thus E[AB | exterior]=q_L(exterior)q_R(exterior)/[(a+3)(b+3)], and averaging yields
+ E[AB]≤min(E[A]/(b+3), E[B]/(a+3)).
+This retains arbitrary dependence through true exterior weights, never assumes global independence or multiplies unconditional tail means.
+
+## 4. The original fixed focal pair is balanced
+
+Given actual e,u,L,T coordinates, the focal i is uniform on [l,min(t,u)], j uniform on [max(l,e),t], independent of each other given these and all spectator coordinates, since i,j incomparable each other and with S. Their actual density is legitimate from the full order polytope; their own volume factors were retained in the component derivation. Normalize common [l,t] to [0,1]. The intervals become [0,1−B] and [A,1]. Hence fixed signed skew m=2Pr(i<j | coordinates)−1 is always nonnegative. If A+B≥1, windows disjoint or contact, m=1. If A+B<1, the reverse-order triangle gives exact
+ m=1−(1−A−B)^2/[(1−A)(1−B)]
+   =A+B+AB(1−A−B)/(1−A−B+AB)
+   ≤A+B+AB.
+The same upper holds if disjoint because A+B≥1. All endpoint zero-length exceptions are original measure-zero and can be ignored.
+
+Therefore whole original fixed-pair skew satisfies
+ 0≤2Pr(i<j)−1 = E_original[m]
+ < α+β+min(α/(b+3),β/(a+3)).
+For a,b≥2, each α,β≤1/10 (function decreases with integer a≥1; simple clearing denominator), and min term≤1/50, so bound≤11/50<1/3. If a=1,b≥2, α=1/6,β≤1/10, min term≤β/(a+3)≤1/40; total≤7/24<1/3, mirror likewise. Thus i,j balanced (indeed strict middle on upper side; lower side already ≥1/2). This completes the fixed-pair OR. The degree budget and actual S counts did not enter the proof once the real unique-cross+full chain/chain soft graph supports were given.
+
+At a=b=1 the corresponding coarse bound is 3/8>1/3, and this proof does not claim that case. Even exact conditional both-tail integration need not make THIS bound enough (independent Beta(1,3) active tails can have skew mean21/40), so another degree/support guard or improved true exterior correlation is needed. The current D9 s≤6 chain/chain cases with both groups at least2 are all covered by the theorem, conditional on the actual full soft/unique-cross graph; no full-width D9 assertion or new source count.
+
+
+---
+
+## 1205ku — exact conditional fork obstruction to extending the chain-rank sweep
+
+This is a limitation of a tempting CONDITIONAL extension of 1205ks/kt, not a full-poset counterexample. The chain/chain theorem 1205kt is unaffected.
+
+Consider actual P in-fork p,q<r (p,q incomparable), all before common top cutoff t. The actual fixed independent root j has lower floor l and upper t; every P member's external floor is ≤l, as in the dominant-floor setting. Normalize l=0,t=1. Fix true partial floors for p,q as −3/5,−1/10 respectively. r has no further floor beyond following p,q. These can occur in a genuine actual conditional model: e coordinate−3/5, one common lower f1 coordinate−1/10, another common lower f2 coordinate0; e incomparable f1,f2; p follows e only, q follows e and f1, r follows both, j follows e,f1,f2; all below common first upper. For example attach the other unique-cross component on the other side from 1205ks/kt without altering these true conditional P,j constraints. Normalized coordinates merely describe an interior positive-volume set of actual exterior coordinates, not arbitrary fake support. Near these values strict continuity persists.
+
+Given r-coordinate R∈[−1/10,1], actual p and q independent uniform on [−3/5,R],[−1/10,R], and j independent uniform [0,1]. Conditional r density proportional to (R+3/5)(R+1/10), the exact P subtree volume. Its normalization integral is D=4477/6000.
+
+Exact induced conditional probabilities:
+- Pr(p<q)=1−[∫_{−1/10}^1 (R+1/10)^2 dR]/(2D) =3146/4477.
+- Pr(q<j) numerator =∫_{−1/10}^0 (R+3/5)(R+1/10)dR +∫_0^1 (R+3/5)(1/10+R−R²/2)dR =17/6000+311/600=3127/6000, so ratio3127/4477.
+- Pr(j<r) numerator=∫_0^1 R(R+3/5)(R+1/10)dR=3080/6000, so ratio3080/4477.
+All three exceed2/3 (3 numerators >8954). Consequently the conditional order p→q→j→r can have all three cited strong comparison probabilities simultaneously, with true actual lower supports and common upper. The fact that all P floors are dominated by j floor, plus P an in-fork, does NOT by itself give a no-jump rank sweep as in the chain case. One must use true exterior averaging, support difference/degree constraints or another comparison. Indeed the fixed p,q,j,r conditional law differs from the original full extension law; nothing here says those global comparisons are strong or that other balanced pairs do not exist. No new count.
+
