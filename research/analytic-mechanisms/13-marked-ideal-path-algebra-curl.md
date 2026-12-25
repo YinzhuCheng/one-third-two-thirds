@@ -2956,3 +2956,40 @@ The last elementary inequality follows by induction from k=0: the successive cen
 For explicit d≥4N(q+r+1), we have d≥2k and the beta ratio R_d≤exp(N(q+1)/(d+1))<4/3 as in 1852. First bound ≤r/[4(q+r+1)]·4/3<1/3; second similarly <1/3. Thus no numerical check required.
 
 Concrete non-chain actual family: take A to be an ordinal sum of antichain blocks of sizes ≤w with at least one block of size≥2. Set h=2w−1, k=3h², r=k+2w−2. Choose one fixed representative from each consecutive block, starting at the first block whose earliest internal rank is ≥k, and ending at the last block whose latest internal rank is ≤d−k+1. Earliest/latest ranks of each block are deterministic. The first representative lies in [k,r], last in [d−r+1,d−k+1], and adjacent representatives have actual rank gap at most2w−1. For d≥4N(q+r+1) there are distinct starting/ending blocks. Thus this is an explicit family with true non-chain A, potentially arbitrarily many blocks, satisfying the abstract guard. The theorem does not assert such a spine in arbitrary A; actual support/degree topology is essential.
+
+
+### Full true three-gap Dirichlet transfer removes the x-above-L guard
+
+Let original P have actual partition L,R,K, L ideal, K filter, disjoint, all L<K. Either L or K may be empty (sentinels below). Adjoin an actual private module A of d names such that every A name has full external strict predecessor set exactly L and successor set exactly K; every R name incomparable to A. Internal A arbitrary. Fix **any** actual x∈R; no assumption x above all L or below all K. Write l=|L|, k=|K|, N=|R|≥1, T=d+1+l+k, and
+D_d=(T)_N/(d+1)_N=Π_{j=1}^N (d+l+k+j)/(d+j).
+All counts are real labels.
+
+#### True full volume coupling
+
+In original P_d, set ℓ=max coordinate of L (ℓ=0 if empty), t=min coordinate of K (t=1 if empty), u=t−ℓ, v=1−t. Actual L<K requires ℓ≤t; ℓ+u+v=1. Conditional on every actual L,K coordinate, A is its uniform internal order polytope in [ℓ,t], independent of R, volume e(A)u^d/d!. There are no exterior relations missing: L ideal forbids R→L, K filter forbids K→R, so R's actual lower caps are from L and ≤ℓ; its actual upper caps from K and ≥t.
+
+Let V=e(R)/N! be the full internal R order-polytope volume in [0,1], independent of fixed exterior coordinates. The actual conditional R volume is ≤V and ≥u^N V by the affine map of its whole internal polytope into [ℓ,t]. The map respects all internal relations and every true L lower cap and K upper cap; no assumption on x's exterior relation needed. For any s∈[0,1], the full R volume with x<s is ≤VN s and with x>s ≤VN(1−s), by bounding a fixed-name order statistic between minimum and maximum uniform statistics, mixing all true internal R words. The actual capped *numerators* are at most these bounds (never replace actual capped probability by uncapped probability).
+
+Before coupling to R, the internal L/K volume factors at extremes ℓ,t are constants times ℓ^{l−1} v^{k−1} dℓ dt for l,k>0: in their own internal LE simplices the maximum/minimum have the standard uniform order-statistic densities. Cross L<K imposes exactly ℓ≤t. All actual R coupling retained by preceding numerator/denominator estimates. A contributes u^d. Thus the full original denominator is bounded below by common positive constants times V times the Dirichlet integral of ℓ^{l−1}u^{d+N}v^{k−1}. An uncapped endpoint numerator is bounded above by integrating against ℓ^{l−1}u^d v^{k−1} times its stated linear endpoint factor. The ratio of the two basic Dirichlet integrals is exactly D_d. If l=0 use ℓ=0 and the Beta integral in u,v; if k=0 use v=0 and Beta in ℓ,u; if both zero u=1 and D_d=1. This is exact treatment of empty modules, not a zero-shape density assertion.
+
+#### Fixed module spine endpoints
+
+Suppose s_1,s_m are actual A names with internal ranks at most r and at least d−r+1 respectively in every true internal A LE. The uniform internal extension law and sorted coordinates in [ℓ,t] are independent given actual L,K; conditional means satisfy
+E[X_{s_1}|L,K]≤ℓ+r u/(d+1),
+E[1−X_{s_m}|L,K]≤v+r u/(d+1).
+As A and R conditionally independent, the true R-volume numerator of x<s_1 is at most VN times the first expectation, and that of s_m<x at most VN times the second. Integrate the true three gaps as above. Their normalized Dirichlet expectations are Eℓ=l/T, Eu=(d+1)/T, Ev=k/T. Hence in the full original uniform-extension law:
+P_d(x<s_1)≤N(l+r)D_d/T,
+P_d(s_m<x)≤N(k+r)D_d/T.
+This works for arbitrary x∈R even if x lies before some L or after some K in some extensions. The three-gap integration replaces the conditional x-above-L guard in 1853/1854.
+
+#### Consequences: arbitrary private interval chain and non-chain spine
+
+If A is a true chain a_1<...<a_d, take s_1=a_2,s_m=a_{d−1}, r=2. For d≥6 all their internal successive jumps have conditional binomial point mass ≤80/243<1/3 (1852), also when x outside interval [ℓ,t] (then jump zero). Thus if both displayed endpoint bounds ≤1/3, some actual {x,a_i}, 2≤i≤d−1, is balanced. In particular
+d≥4N(l+k+2)
+suffices: D_d≤exp(N(l+k)/(d+1))<4/3 and N(l+2)/T,N(k+2)/T≤1/4, with d≥8.
+
+For arbitrary internally ordered A, suppose actual fixed chain spine s_1<...<s_m satisfies 1854's true rank guards: first rank between j,r, last between d−r+1,d−j+1, adjacent rank gaps≤h in every actual internal extension, j≥3h². These can be obtained by true D_A/U_A cardinality conditions in 1854. Then for d≥2j every conditional jump ≤h/sqrt(3j+1)<1/3 by the same actual internal order-statistic argument. Consequently both endpoint bounds≤1/3 suffice for a fixed spine/x balanced pair. In particular
+d≥4N(l+k+r)
+suffices, since D_d<4/3 and both endpoint factors ≤1/4; d≥4r≥2j. The real ordinal sum of bounded antichain blocks example from 1854 applies without assuming x≥all L.
+
+These are full poset theorems for true private support modules; the added size has become a protecting mechanism for any original incomparable x, not merely an imbalance pressure on another pair. No claim of such module, chain, or rank spine in every finite poset. Thresholds sufficient rather than sharp. All actual weights and exterior relations are preserved.
