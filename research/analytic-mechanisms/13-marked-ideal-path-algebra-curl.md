@@ -5572,3 +5572,34 @@ because a particular omitted token contributes at most its total allocated mass1
 More generally each true edge-subset demand τ|E′| must be paid by actual row lower budgets of its sources and upper budgets of its targets (support incidence realization sharper than this coarse row condition). On full strong order uniform edges this rederives w−1<2r/τ under max private row slack r. If actual X all have q_x=0, each edge receives A=0 and true G(0,B)<1/3 forces B>1/2; any target y dominated by all X therefore p_y>|X|/2. Dual for p=0. This exact side-complete row obstruction strengthens symmetric τ when one direction has clearest actual support.
 
 No grade, no claim of arbitrary graph feasibility sufficiency, and no induced-poset balance inference.
+
+---
+
+### 1905 — pooled credit modules, actual pair-intersection support criterion (m=1)
+
+A genuine extension of1902–04 when one positive common-window module cannot be covered by any single credit module. Same fixed true retained word, exceptional names mutually incomparable, mixed actual support types K_t; residual modules pairwise disjoint genuine windows, here each relevant module has exactly ONE residual free marked name (m_g=1). Other modules can be multiplied as ordinary positive factors. Fixed score reads residual-retained comparisons (cross-module deterministic constants), base J0. True local supported word factor P_g=∏_{j∈I_g}(1−s_j)^{-1}, s_j=Σ_{t:j∈K_t}z_t. For m1, K_g=P_g and
+ell_g=(D P_g)/P_g=Σ_{j∈I_g} s_j/(1−s_j)
+is coefficientwise nonnegative; F_g=P_g(a_g+ell_g), L_g=P_g ell_g.
+As1903, if all actual nonempty support cells of positive module g have signed influence δ_{g,j}≤d_g, its numerator increment E_g≤d_g L_g coefficientwise. Credit module h with all supported influences≤−d_h gives E_h≤−d_h L_h. Empty-support cells irrelevant.
+
+#### Exact pooled positive algebra
+Let H be a set of credit modules h with a_h≤a_g and m_h=m_g=1. Suppose
+Σ_{h∈H} ell_h ≥ ell_g coefficient-wise.
+Put x_g=ell_g/a_g, x_h=ell_h/a_h; then Σ_h x_h≥x_g, all series nonnegative. After multiplying the desired weighted score inequality by actual common POSITIVE factors, the core difference is
+R = Σ_{h∈H} x_h(1+x_g)∏_{l∈H,l≠h}(1+x_l) − x_g∏_{h∈H}(1+x_h).
+Expanding by subsets S⊆H yields exact
+R=(Σ_h x_h−x_g)
+ + Σ_{S⊆H, |S|≥2}|S|∏_{h∈S}x_h
+ + x_g Σ_{S⊆H, |S|≥2}(|S|−1)∏_{h∈S}x_h ≥0
+coefficient-wise. This is a positive algebraic version of subadditivity of x/(1+x), without manipulating alternating rational coefficient series. Hence
+Σ_{h∈H} L_h F_g∏_{l∈H,l≠h}F_l ≥ L_g∏_{h∈H}F_h
+after multiplying each module's actual a and P factors. If d_h≥d_g for each h (or allocate d_g units from its available negative fixed coefficient), these genuine pooled credits pay g's positive increment for all actual exceptional multiplicities. No one-to-one donor placement: algebraic comparison of true weighted factors. For several positive g, assign disjoint or fractional credit pools such that each credit module h total allocated negative price≤d_h, then sum the paired inequalities with all other positive module/outside factors. Base J0≤0 and remaining credit nonpositive imply original fixed weighted coefficient sign. Scope each compared module m1; do not assume ell≥0 for general m differential factors without proof.
+
+#### Actual support-intersection criterion uses only singletons and pairs
+For any nonzero monomial multi-index α, T={types t: α_t>0}, its coefficient in ell_g is exactly
+binom(|α|; α) · c_g(T),
+where c_g(T)=|I_g∩∩_{t∈T}K_t| actual common overlap count. This follows word expansion s/(1−s)=Σ_{n≥1}s^n and actual cell support; all type sets genuine. Hence pooled algebra hypothesis Σ_h ell_h≥ell_g iff for every nonempty type subset T,
+Σ_h |I_h∩∩_{t∈T}K_t| ≥ |I_g∩∩_{t∈T}K_t|.
+But true legal windows K_t are contiguous original-slot intervals! Their intersection for any nonempty T equals intersection of at most TWO member intervals: one with maximal left endpoint and one with minimal right endpoint (may same; empty interval handled). Thus it suffices and is necessary to check the stated actual pooled length dominance for each single type and each pair of true exception types. This is a structural overlap test by genuine interval extremes, not enumerating subsets/assignments or cap profiles. It permits credit pooled across both sides of g, or other disjoint modules, even when no single h satisfies componentwise overlap dominance. Mere pooled singleton totals do not suffice for heterogeneous supports in general: a common g cell allowing types1 AND2 creates mixed coefficient absent if credit cells allow only one each. Pair intersection guard exactly records this true overlap debt.
+
+All comparisons and module scores refer to same fixed actual exterior E and same original fixed pair directions; any use across original retained words requires the guard in each true fiber or compatible actual weighted proof. Coefficients extract actual named type counts and ∏k_t! original orders as1901. No fake independent slots, no source count or arbitrary crossing theorem.
