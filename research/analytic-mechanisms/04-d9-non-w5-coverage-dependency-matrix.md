@@ -2843,3 +2843,28 @@ Shift t=2+x, |x|≤2 gives exact −26+(101/6)x−(241/6)x²−(34/3)x³−x⁴/
 
 ## Verdict
 All original T1 real E fibers and m0/H1/H increment branches strict negative on their true guards. Author omitted positive multiplier h=E,s1=E strip, now explicitly repaired; all other author finite K/H/endpoint lists replaced by common analytic polynomials/convex scalar inequalities. Local rank coefficients reproducible by actual short labelled tie orders and exact restoration formulas; no finite cap-profile scan or coefficient sign table bearing. Exact scope tag7 04123 p2:i0..9 ten original groups; independent complete source mapping and mathematical review passed. These 10 are disjoint from the previous 294 original controls, hence source1280 now 304/315 strict, remaining only tag21 04123 11 original controls. No mother-family geometry count added.
+
+
+# 1853 — tag49 selected slot4 true common-top rank transfer (whole strict analytic proof)
+
+Original source 1322, true x=0,y=2,v=1,z=3,u=4. Actual graph x<v<u, x,y<z<u, y<u. Original fixed selected path x→y→v→z→c→u, q0 a→x, actual c real zero C-minimum, arbitrary actual optional spectator retained in full C′. Original fixed score J=Sa_x+Sxy+Szc. Exact scope original selected4 all m1/2, 20 ordinary groups, 60 true chart/base; no nested. This is the already-signed common-upper rank transfer 1791/1796, with a simpler actual common-top tail, and we reproduce all rank mathematics explicitly.
+
+Fix the actual retained C′ word and physical word on v,z,u, remove x,y,c,a. Only true tail orders v,z,u and z,v,u, since v,z<u. Actual head x precedes every true tail; y precedes z,u but not v. Thus both heads precede the fixed target z. Restore x,y in true physical gap prefixes A,B, respectively: x cap ends no later than first tail, y cap no later than z. These are literal prefix gap indices after retaining true tails, not compressed old cap hats. Denote target post-b rank after both restored heads by p. It is invariant across all legal head placements because both heads precede z. In particular p≥max(A,B)+2; the original p is retained z rank plus2. Restore c in actual prefix cap T. The true c physical cap≤5 plus 5 restored B marks gives T≤10. Its cap T may change with head placements! To use common polynomial, note the physical c deadline is fixed in C′; if c cap ends before z the contribution for that head placement is immediately nonpositive because Szc always−2. If c cap includes z, it necessarily includes both heads; hence T = original retained c cap +2, invariant across all head placements, and p≤T. If original c physical cap ends before z physical slot, all contributions nonpositive. No mixture of cutoff guards.
+
+## Exact rank identity and true head-pair polynomial
+
+For a fixed restored B word, let k be its number of B names in true first physical slot. For c gap j=1..T the actual a multiple is W=2+min(k,j−1); number of a placements after x is max(0,min(k,j−1)−rank(x)+1) when x initial, otherwise 0 (same expression with rank x>k). Since x precedes all true tails, x is first or second B. Let
+C_k(p)=2p+Σ_{j=1}^p min(k,j−1), A2=Σ_{j=1}^T (min(k,j−1)−1)_+.
+Exact J/3 per c,a summed word is 2T−C_k(p) if x before y, and −C_k(p)−A2 if y before x. Indeed x-first J/3 = W·[z<c]−A_after_x, and y-first =−W·[c<z]−A_after_x. All ties literal.
+
+If first true tail physical slot ≥2, only heads can be initial, so k0,1,2. Set α=min(A,B)−1, β=max(A,B)−1. Both initial head orders contribute T−8p+8, using C2(p)=4p−3,A2=T−2. Exactly one initial: x-first count B−1, score2T−3p+1; y-first count A−1, score−3p+1. For actual both-late prefixes, if A≤B, x-first count α(2β−α+1)/2, y-first α(α+1)/2 (counts true tie orders); if A>B the counts swap, so x-first at most former, y-first at least latter. Maximizing with x-first β in the one-initial case is also safe since score difference 2T>0. Thus upper
+F=(T−8p+8)+β(2T−3p+1)+α(−3p+1)+α(2β−α+1)(T−p)−α(α+1)p.
+This expression increases with T and decreases with p. Use T≤10,p≥β+3:
+F≤−3β²+4β−6+α(−10α−2β²+9β−4).
+The base quadratic strictly negative (discriminant 16−72<0). The coefficient −2β²+9β−4≤49/8<10 by square completion. For integer α≥1 the α term negative, and α0 term zero. Hence every such genuine head-pair restoration strict negative under the fixed score.
+
+If first true tail physical slot1, A=1 because x precedes it. If B=1, both heads are initial and included true tail, so k≥3,p≥3. If B≥2, first tail necessarily v (z initial would force y before z and hence B=1), with z after it; two literal first-slot x/y orders still both heads initial and k≥3,p≥3. In either case C_k(p)≥5p−6 and A2≥2T−5 (T≥p≥3), hence paired debt bound
+2T−2C_k(p)−A2≤17−10p.
+If B=1 no other placements, strict. If B≥2, each extra y placement has x first and k≥2 (x and first true tail mandatory initial), p≥B+2 as actual retained z rank≥B. Each score ≤2T−C2(p)≤20−4p+3≤15−4B. B2 has at most one +7 debt, B3 at most two +3 debts, B≥4 none. Paired reserve≥23 pays all, same actual C′ and p,T. This proves all genuine first-slot cases, including y crossing initial v.
+
+Consequently every fixed actual exterior has nonpositive J, contradicting all fixed original comparisons strong. Entire original selected slot4 20 groups, all true m1/2, 60 chart/base covered without old coefficient arithmetic. This independently reproduces the signed 1791/1796 shared mechanism with actual tag49 common top and no assumed nonrelation with v/u. Independent mathematical review and exact source membership confirmed all 20 ordinary groups and 60 unique actual chart/base members, disjoint from previous 40. Thus original source1322 is 60/174 strict (34.48%); no other source or mother-family count added.
