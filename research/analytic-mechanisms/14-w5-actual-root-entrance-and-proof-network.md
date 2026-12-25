@@ -1307,3 +1307,71 @@ Under the same real zero setup, if both actual pure wings have size at most one,
 
 
 Independent audit: extra slot i=K (only with K0≥2) restores true z cap K−1, so negative exactly true full z restore total; q≤K−1 reserve 4K²−8K−9+q(3K²−K−8)/2, q≥K reserve 7K²−16K−9+q(3K²−7K−4)/2, both positive at K≥3 and increasing thereafter. Graph guard forces e first exceptional and every other candidate before it by actual common-miss order; e's two actual bare predecessors ensure K0≥2. Empty opposite wing is essential. For tiny pure wings, m≤1 and h≤4, at fixed J true Fweak r-increment 20−4(m+J)+12r≥0; reference Er=J/2, Er²=J(2J+1)/6 cancels Fweak average exactly2 when m=1 and K≥1. m=0 and K=0 positive pointwise; no outer monotonicity assumption and no local direction selection. Both actual global waist clearances positive. No whole h1/h2/h3 or any new size bucket, current25/45.
+
+
+## A3 saturated true E-chain residual, K=0, arbitrary actual common/private colours
+
+The actual reduction 1968 (genuine nested-lower two-inverse and unique actual difference-root switch, previously signed) forces the remaining E-chain case to E2,Y2, Y antichain, nonempty E→Y, at least one actual x-supported Y not waiting E_low; otherwise all x-supported Y above E_low gives a unique true minimum difference-successor gate, or E→Y empty gives original two-inverse. Thus for E1<E2, exactly one Y1 waits E1 (possibly E2), and Y2 waits x,y but not E1. Saturation z has precisely A3,x,y,E2,Y2 omitted, every remaining real element above z. New 1975/76/77/78/80 cover this exact remaining K0 E-chain support, all colours (true common words share actual A-tail coordinate floor, by actual K empty; true private labels floor0). This avoids equating unequal A restoration counts under common/private colours: condition real A coordinates and true first z-successor R, complete suffix. Other head or active K and E-antichain mixed-colour cases not implied. No whole-size credit.
+
+# 1975 — E chain, x-supported Y orphan, all actual B-private/K0
+
+Same saturated A3 true x→y→z secondary setting 1968, now E1<E2 actual chain; Y antichain. Remaining case (1968) one Y1 waits E1 (and perhaps E2), while Y2 waits x,y but not E1. Use the actual early ideal and full suffix freeze at first z-successor, constant true A-shuffle weight, independent uniform z.
+
+## A genuine fixed z→E1 orientation, with no appeal to one-blocker
+If E1 absent then z<E1 in this fibre. If active, x and E1 have coordinates a<c. Write a=cu with u uniform in [0,1] pretilt, Jacobian c. y if active has neutral coordinate b. Each active other label E2,Y1,Y2 contributes one true conditional interval length: E2 after c, Y1 after max(b,c) if not waiting E2, Y2 after max(b,cu). If Y1 also waits E2, write E2=c+(1−c)v, Jacobian 1−c, then Y1 lower bound max(b,c+(1−c)v). For each such lower bound L(c), (1−L(c))/(1−c) is nondecreasing: for constant b this is immediate; for affine cu or c+(1−c)v the ratio is nondecreasing or constant; maximum takes minimum of these increasing ratios. Thus true density c divided by c(1−c)^3 is nondecreasing after integrating u,b,v (remaining dummy intervals, if absent, contribute compensating (1−c)^−1 increasing). Consequently c stochastically dominates Beta(2,4), mean≥1/3. Hence S_E1,z=1−3Ec≤0 in every true early fibre. Globally Pr(E1<z)≤2/3, forcing z→E1 under no balance. This E-chain direction uses genuine early ideal law, not only degree.
+ 
+## Fixed price
+J=2Sxy+2Syz+SzE1. If y absent J≤2−4+1<0, if x absent J≤−4+2+1<0. If E1 absent then E2,Y1 absent, optional Y2 waits x,y; x/y symmetric Sxy=−1/2, Syz≤0 (at most one common follower), so J≤0. Otherwise a=x,b=y,c=E1 active, a<c. Let e,m,w indicate E2,Y1,Y2. Initially omit possible E2→Y1 edge. Weight (1−c)^e(1−max(b,c))^m(1−max(a,b))^w. J integrand −4+6[a<b]−6b+3c. For b<c its integral over b at fixed a,c is 2c−6a when w0; when w1 it is 2c−c²+c³/2−6a+(5−3c/2)a²+a³. Integrate a<c and multiply (1−c)^e. For b>c integrate a<c<b with (1−c)^e, then multiply (1−b)^w. Summed both regions at t=max(b,c), the numerator is ∫(1−t)^m P_ew(t)dt:
+P00=−2t³,
+P10=−5t³/3+5t⁴/4,
+P01=−7t³/3+9t⁴/4,
+P11=−2t³+7t⁴/2−3t⁵/2=−t³(1−t)(4−3t)/2.
+All pointwise nonpositive. If Y1 also waits E2 and active, e=m=1; integrate E2 from c to Y1. True joint length product equals (1−t)[(1−c)−(1−t)/2], so correction −1/2 times P0w at m2. Normalize B(4,2); correction multiplier −1/6. For w0 resulting value −5/3+(5/4)(4/6)+1/3=−1/2. For w1, value −2+(7/2)(4/6)−(3/2)(20/42)+(1/6)(7/3−(9/4)(4/7))=−13/63. All true early ideals J≤0, impossible with original three directions strict. No change of price across fibres. Conditional all-B-private K0 only.
+
+
+# 1976 — genuine single common Y1 transfer of 1975 (K0)
+
+Same saturated E-chain actual graph of1975, but E1,E2,Y2 all B-private while Y1 is common (or private). K0 still means every genuine C awaits the entire A chain. Condition on actual outside coordinates, including b, the separator R (first z-successor), full suffix, and the three A coordinates. The active critical labels before R retain uniform order-polytope density on the interval (b,R), with one additional lower floor u=max(0,(A_tail−b)/(R−b)) for Y1 if it is active and truly common. If u≥1 it cannot be active. z stays independent uniform because every critical Y/E omits z and A has no order relation with z. If Y1 is private use u=0. Unlike1975, this uses fixed actual A coordinates rather than equal A-shuffle weight; actual conditional completion multipliers remain positive and need not be equal between external fibres.
+
+The Beta(2,4) lower bound for active c=E1 in1975 still holds: each follower's actual lower bound may now include constant u, and max with a constant preserves monotonicity of (1−L(c))/(1−c). If E2→Y1, use E2=c+(1−c)v as before. Thus fixed z→E1 follows globally under no balance.
+
+Same fixed J=2Sxy+2Syz+SzE1, same absent cases and true integrands as1975. If Y1 active and only waits E1 (not E2), its factor changes from 1−t to L=1−max(t,u), t=max(b',c) (b' denotes y coordinate in rescaled interval). This is a nonnegative multiplier of the same four pointwise nonpositive P_ew(t). If Y1 absent no extra floor factor. If Y1 waits E2 and active, e=m=1. Exact joint factor integrated over actual E2 and Y1 is L[(1−c)−L/2], rather than (1−c)L. Thus numerator equals L[P1w(t)−(L/2)P0w(t)]. Since P0w≤0 and L≤1−t, this bracket has upper bound P1w−(1−t)P0w/2. For w0 this is t³(−2/3+t/4)≤0. For w1 this is t³(1−t)(−5/3+3t/4)/2≤0. These are uniform pointwise signs, no Beta denominator comparison needed. Integrate true conditional floor law, then restore actual exterior and A distribution with true positive weights. Fixed global J≤0, contradiction. Entire true single-common Y1 guard, irrespective actual further common suffix. No claim if E1,E2 or orphan Y2 also common, nor K>0.
+
+
+# 1977 — E2 and Y1 may both be common, E1 and Y2 private
+
+Same actual E-chain setting and fixed price/orientation as1975,1976. K0, true E1 and Y2 B-private; E2,Y1 individually either B-private or common, respecting actual support upward closure. Condition actual A coordinates, b,R,suffix; any common early label gets same real floor u∈[0,1). z independent. The Beta(2,4) lower bound yielding fixed z→E1 still holds: E2 lower bound max(c,u), with E2=max(c,u)+(1−max(c,u))v if Y1 waits E2. Dividing each actual factor by 1−c is increasing: when c≤u the E2 affine expression is constant, when c≥u it is c+(1−c)v; continuity at c=u. Other follower floor bounds as1976.
+
+If E2 private use1976. If E2 common but inactive no new term; when active put L(c)=1−max(c,u). At t=max(b',c) aggregate e=0 signed polynomial P0w as1975. With E2 factor L(c), b'<c part has c=t, while b'>c part c<t, a∈(0,c), and integrand after a integration is c(2−6t+3c)(1−t)^w. Hence numerator polynomial is
+F_w(t)=L(t)P0w(t)+R_w(t),
+R_w=(1−t)^w ∫_0^t c(2−6t+3c)[L(c)−L(t)]dc.
+If u≥t, R=0. Otherwise L(t)=1−t and 0≤L(c)−L(t)≤t−c. For t≥2/3 integrand nonpositive (2−6t+3c≤2−3t≤0). For t≤2/3 use 2−6t+3c≤2, obtaining R_w≤(1−t)^w t³/3 (integral 2c(t−c)). 
+
+If Y1 does not wait E2, extra Y1 factor is 1 or 1−max(t,u) or 1−t, nonnegative. F_w≤0: u≥t trivial; otherwise for t≤2/3, P00=−2t³, P01≤−5t³/6, hence L(t)P00≤−2t³/3 or L(t)P01≤−5(1−t)t³/6, pays R. For t≥2/3 use R≤0 and P0w≤0. 
+
+If Y1 waits E2 and active, E2 common implies Y1 common, same floor. True joint restoration factor L(t)[L(c)−L(t)/2], so normalized numerator L(t)[L(t)P0w/2+R_w]. For u≥t or t≥2/3 negative immediately. Otherwise w0 baseline −(1−t)t³≤−t³/3, w1 baseline at most −5(1−t)t³/12, pays respective R≤(1−t)^w t³/3. If Y1 inactive preceding case. All absent x,y,E1 cases unchanged (Y2 private). Thus same true global J≤0, no comparison choice across fibres. E1 or Y2 common remains open, K>0 separate.
+
+
+# 1978 — E1 private, arbitrary actual common colours among E2,Y1,Y2
+
+Same1977 genuine E-chain graph, K0; now orphan Y2 may also be common. Conditional actual A floor u for common marks; private floor0. All true weights preserved. Beta(2,4) orientation proof for E1 still holds including Y2 floor.
+
+When Y2 active define its factor L_o(s)=1−max(s,u_o), where u_o=u if common,0 if private. In b'>c sector max(a,b')=t, giving L_o(t). In b'<c sector c=t and both a,b'<t. Every other factor (E2 and Y1 integrated, whether independent or Y1 waits E2) depends only on c=t and t=max(b',c), hence constant nonnegative over this square. The integrand there is −4+6[a<b']−6b'+3t. Decompose L_o(max(a,b'))=L_o(t)+∫_{u_o}^t [max(a,b')≤v]dv (zero integral if u_o≥t). The excess signed square integral at v is
+∫_{[0,v]^2}(−4+6[a<b']−6b'+3t) da db'=v²(−1+3t−3v).
+The integral over v∈[0,t] equals t³(t/4−1/3)≤0. Its integrand is either all nonpositive, or positive then negative, so every tail integral from u_o to t is ≤max(0,full integral)=0. Thus optional Y2 multiplies the no-orphan numerator at each t by L_o(t), plus a nonpositive term. 
+
+Use 1976/1977 w=0 pointwise bounds (valid whether E2,Y1 private/common, Y1 waits lower or upper E) and this lemma. If E1 absent, E2/Y1 absent, x/y symmetry retains Sxy=−1/2 even with symmetric common Y2 floor and single follower; for y versus independent z, mean y≥1/3 since y density factor 1−max(a,b',u_o) divided by 1−b' increasing after integrating a; hence Syz≤0. Other absent cases unchanged. Fixed global J=2Sxy+2Syz+SzE1≤0 contradicts strict arrows. This closes all actual common colourings EXCEPT E1 common, in K0 E-chain orphan graph. E1 common requires E2,Y1 also common, distinct next guard.
+
+
+# 1980 — E1 common, full E-chain colouring closure (K0)
+
+Same actual E-chain orphan graph1975, now E1 common so E2,Y1 common automatically by actual transitivity. Y2 either private/common. Fix actual exterior and A coords as1976. Active E1 coordinate c must satisfy c≥u, and E2,Y1 floors redundant since they wait E1. E1 Beta(2,4) orientation proof now adds increasing cutoff [c≥u], preserving dominance. If E1 absent, unchanged absent cases of1978. If active, use same fixed J and first consider no active Y2. At t=max(b',c)≥u the b'<c region (c=t) remains whole and signed integral −t² times its positive follower factor. The b'>c sector now integrates c∈[u,t] and a<c, signed integrand c(2−6t+3c). Follower factor:
+* If E2 absent or independent of Y1: (1−c)^e times common multiplier (1−t)^m.
+* If Y1 waits E2 and active: (1−c)−(1−t)/2 times common multiplier 1−t.
+
+For t≤1/3, 2−6t+3c≥0, so truncation of b'>c integral can only decrease full numerator, already nonpositive pointwise by1975–1977 (including upper-parent bracket). For t≥2/3, integrand 2−6t+3c≤0, both sectors nonpositive separately. For 1/3<t<2/3, use 2−6t+3c≤2−3t. Without upper-parent coupling, positive last sector ≤(2−3t)t²/2 since (1−c)^e≤1. This is at most t²(1−t), since (2−3t)/2≤1−t. First sector −t²(1−t)^e pays it for e=0,1. With upper-parent coupling, factor (1−c)−(1−t)/2≤(1+t)/2, hence last sector≤(2−3t)(1+t)t²/4≤(1−t)t²/2; last comparison is t−3t²≤0, true t≥1/3. This is exactly first sector reserve t²(1−t)/2. Thus truncated no-orphan numerator nonpositive for every actual t≥u.
+
+If Y2 active use same square release lemma1978: on b'>c factor L_o(t); b'<c complete square a,b'∈[0,t] unchanged by c cutoff (c=t), every other follower factor constant, signed excess with threshold u_o nonpositive. Multiply preceding truncated numerator by L_o(t) and add nonpositive correction. This establishes J≤0 every true conditional floor fibre. Same actual exterior weights integrated, no fibre direction selection. Combined1978 (E1 private) and1980 (E1 common) closes full actual E-chain x-supported orphan graph for K0, arbitrary private/common colouring and every actual outside suffix. K>0 remains separate.
+
+
+Independent math audit: E1 active c density relative c(1−c)^3 increases (coordinates x=cu, E2=max(c,u_floor)+(1−max(c,u_floor))v, follower lower bounds max of actual threshold and affine monotone coordinates); actual Beta(2,4) mean≥1/3 fixes global z→E1. For all-private 1975, direct three-region monomial integration gives P00..11 as displayed, actual E2→Y1 coupled factor replaces by 1−c−(1−t)/2 with true Beta subtraction. Common Y1 floor gives L=1−max(t,u), positive multiplier; upper-parent subtraction no more than free (1−t)/2. 1977 E2 floor deviation R integrates true c(2−6t+3c), bound R≤(1−t)^w t³/3 for t≤2/3, otherwise≤0, paid by baseline negative. 1978 common orphan floor release square exactly v²(−1+3t−3v), changes sign at most once +→− and full v integral≤0; hence every tail integral≤0. 1980 E1 floor truncates positive integrand at t≤1/3, all separate nonpositive at t≥2/3, middle last-sector bound (2−3t)t²/2≤(1−t)t², coupled bound (2−3t)(1+t)t²/4≤(1−t)t²/2 (t−3t²≤0). True common colouring forces all E2,Y1 common when E1 common. Same fixed J under every actual fibre, genuine positive weights. Root and independent full PASS for K=0 E-chain residual; no further size closure. Current 25/45.
