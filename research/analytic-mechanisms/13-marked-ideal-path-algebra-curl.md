@@ -4656,3 +4656,118 @@ For an entirely rational simpler bound, α_* >23/50=0.46. At α=23/50, sqrt(α(�
 2atanh z ≤ 2·0.56131[Σ_{n=0}^5 (23/73)^n/(2n+1)+(23/73)^6/(13(1−23/73))]
 gives I(23/50)=1679/2500−24√1679/1250+(1/4)log < 2023/10000 by ordinary rational substitution. Meanwhile ln(3/2)>2(1/5+(1/5)^3/3), hence half log >0.202666...>2023/10000. Therefore simpler integer-checkable gate
 **50(Δ+2)≤73q** suffices for every q≥3 true same-lower antichain. This check is a structural cap/rank condition, not enumerating any cap profiles. Choose a smaller fixed subset if convenient; degree bound measured on that chosen subset. Dual equal upper sets by reversal. No arbitrary-poset or historical family/count claims, no novelty assertion vs known stability literature.
+
+---
+
+### 1205kw — empty-side soft chain: true radial upper on first chain label
+
+This covers a further actual single-cross full soft partition subcase (not all empty shapes). Maintain the actual support graph of 1205kr/ks:
+ D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, e||u,
+and S all other labels incomparable with both i,j. Now P empty, Q=S all follow every L and precede u, may support arbitrary actual subset of T. e,j and i,u,Q are genuinely mutually incomparable across their components except within e<j and i<u,Q<u. We assume D9, and first prove a bound when Q has a unique actual minimum q1 and size b≥2 (internal order otherwise arbitrary). If Q is an actual CHAIN, this bound suffices for existence of a balanced pair. Symmetric empty Q case by reversing poset. No claim for arbitrary nonchain empty S existence yet.
+
+#### 1. True exterior and reference truncation
+
+Condition on a genuine full L∪T exterior word. Real L<T by transitivity through i,j. In absolute coordinates l=max L (sentinel0) and t=min T (sentinel1). Let g_u be u's cap at its first actual T successor (terminal if none), g_u≥t. Since u truly incomparable e,j and every T name before its first actual successor, Δ9 gives h≤7 such missed T labels. Thus W=t−l is one actual unit gap and J=g_u−t actual sum of h unit gaps, raw independent Gamma(1,1),Gamma(h,1) before all remaining factors, with J=0 if h=0. Fix all other exterior coordinates, union P0=W+J, and normalized internal J angles. Translate l to0; normalized s=W/P0. True raw s~Beta(1,h) for h≥1, and s=1 if h=0. No marked label outside L,T erased: all remaining e,j,i,u,Q are integrated below. Any true outer common scale factor cancels in the same original restore law, or use directly conditional Dirichlet angles. Other L coordinates (and lower e cap) fixed during this conditioning.
+
+Left component {e,j} conditionally independent of right {i,u,Q}. Let d be the actual latest lower L predecessor coordinate of e (sentinel0 absolute if none), D0=l−d≥0 fixed. e<T, e<j, j after all L and before all T. Their full actual component volume is
+ ∫_{l}^{t} (j−d) dj = D0 W+W²/2.
+This is the exact original weight, positive terms m=1,2 in W, not an independently normalized artificial reference.
+
+For fixed actual u coordinate l+r P0, 0≤r≤1 (all L before u via i), i uniform in [l,min(u,t)], Q above all L and below u, with each true Q upper cutoff clipped by u and its actual T successors. Since unique minimum q1 truly precedes every other Q label, q1 is first in EVERY actual internal linear-extension word of Q. Compare to reference where all Q upper cutoffs are u, retaining true internal Q order. For each actual internal Q word, normalized coordinates in [l,u] are ordered b independent uniform order statistics conditioned on coordinatewise upper caps. Full unconditioned ordered statistics are associated: each order statistic is coordinatewise increasing in the independent uniform inputs; for any increasing functions of these sorted coordinates their pullbacks are increasing functions on a product measure (elementary product association/repeated covariance). Event of all actual upper cutoffs is coordinatewise decreasing in those sorted coordinates. Thus its conditional distribution of the minimum is stochastically no larger than full unconditioned minimum. Averaging over the actual internal Q words preserves this bound, since q1 minimum for every word. i uniform independent of Q at fixed u, so conditional Pr(i<q1) ≤ corresponding reference minimum probability. Actual Q volume relative to reference e(Q)(u−l)^b/b! is a number f∈[0,1], the average over actual internal words of normalized cap-feasibility fractions. This fact both gives the per-coordinate bound and supplies the EXACT likelihood ratio of right-component volume to reference, used next, not a discarded weight.
+
+If u≤t (r≤s), all actual Q T caps ≥t already satisfied, so f=1 and reference Pr(i<q1)=1/(b+1), the exact insertion rank. If r>s, set x=s/r=W/(u−l)∈(0,1). The normalized actual Q cap of a label is min(1,[s+θ(1−s)]/r), where θ∈[0,1] is the fixed proportion of J at its first actual T successor cap. It exists by q<u ⇒ first successor cutoff≤u cap (terminal allowed). Equivalently this cap is min(1,(1−θ)x+θ/r). Thus f(x,r) nondecreasing x for fixed r and nonincreasing r for fixed x, by actual ordered-simplex domain inclusion. Conditional minimum formula under the full reference is
+ q(x) = [1−(1−x)^{b+1}]/[(b+1)x] = (1/x) ∫_0^x (1−v)^b dv,
+decreasing x, with q(1)=1/(b+1). Our actual conditional probability is at most this q(x), but we must still average against its actual full weight.
+
+#### 2. Restore full radial weights: actual likelihood improves the short-cap ratio
+
+For h≥1 and either genuine positive left factor W^m (m=1,2) with its fixed coefficient, the full reference joint density at u>t, before normalization and fixed common P0 scale, is proportional to
+ s^{m+1} r^b (1−s)^{h−1} ds dr,
+because i has length W=sP0, Q all-u reference volume ∝r^b, and u integrated coordinate contributes dr. Change variable s=xr. The density becomes
+ x^{m+1} r^{b+m+2} (1−xr)^{h−1} dx dr, 0<x,r<1.
+For x2>x1, ratio of the two conditional r densities is proportional to [(1−x2 r)/(1−x1 r)]^{h−1}, nonincreasing r (h≥1). Thus reference r|x stochastically decreases as x increases. The actual ratio f(x,r) of normalized allowed Q volumes is increasing x at fixed r and decreasing r at fixed x, as above; consequently its conditional average under reference r|x is nondecreasing x (first compare pointwise x, then apply stochastic shift of r to the decreasing function). At x=1 the true reference also includes all r≤s; every one of these has actual ratio1. So the augmented distribution of x (with this atom at1) is tilted by a nondecreasing likelihood under the actual Q support. This is an exact same-weight comparison: left W^m retained, i volume retained, u integrated, and no reference components or actual caps discarded without their ratio. Since q(x) decreases, the actual conditional E[Pr(i<q1)]≤the full reference E[q(x)] in each m term. Averaging with the ORIGINAL actual weights of m terms and exterior variables preserves a common upper. Endpoint h=0 is simpler: all u≤t and all Q caps already satisfied, so the true exact comparison is 1/(b+1). All null-volume conditionings omitted.
+
+#### 3. Exact radial reference integral and uniform bound
+
+At fixed W,J let P0=W+J and n=b+2. Restoring u in the all-u Q reference with its true i cap min(u,W) gives total and signed event numerator (here ordinary event probability, not skew), after canceling e(Q)/b! common:
+ Den(W,J) = [(b+2)W P0^{b+1}−W^{b+2}]/[(b+1)(b+2)],
+ Num(W,J) = [P0^{b+2}−J^{b+2}]/[(b+1)(b+2)].
+Indeed for u≤W total u^{b+1}, event probability 1/(b+1); for u>W total W u^b, event numerator [u^{b+1}−(u−W)^{b+1}]/(b+1). Integrate both in u∈[0,P0]. Thus reference probability at given s=W/P0 is
+ [1−(1−s)^n]/[n s−s^n].
+It decreases s for n≥3. To see this, numerator and denominator vanish at0; ratio of their derivatives is (1−s)^{n−1}/(1−s^{n−1}), nonincreasing s since s^{n−2}(1−s)≤1−s^{n−1}. The function ratio is the running average of this decreasing derivative ratio with positive denominator derivative weights, hence nonincreasing (s=1 by continuity).
+
+Under true reference radial law for m, total mass carries W^m Den, so its s distribution is raw Beta(1,h) tilted by s^m times positive Den(s)/P0^n. Increasing m shifts s up by a monotone likelihood ratio, decreasing the reference probability; increasing h shifts s down by (1−s) factor, increasing it. All other fixed geometry factors common and nonnegative. Thus worst m=1,h=7. Explicit Beta angular moments give for m1
+ reference probability = [E s−E s(1−s)^n]/[n E s²−E s^{n+1}]
+ = [(2h+n+1)/((h+n)(h+n+1))] / [2/(h+2)−(h+1)E s^{n+1}/n],
+ where s~Beta(1,h). With fixed h=7,n≥4 (b≥2), numerator factor decreases n (direct elementary derivative, or compare rational values), denominator increases because E s^{n+1}/n nonincreasing; denominators positive. Therefore worst n=4. At h7,n4,
+ E s=1/8, E s(1−s)^4=7/(11·12)=7/132, E s²=2/(8·9), E s^5=5!/(8·9·10·11·12)=1/792.
+The numerator is19/264 and denominator29/264. Hence globally for the actual original fixed pair
+ Pr(i<q1)≤19/29<2/3.
+All actual partial T supports of Q are retained via the original likelihood f and the true exterior weights. For b1 this particular bound is insufficient (not claimed). No native cap-profile sign checks.
+
+#### 4. Empty chain OR
+
+If Q is an actual chain of length b≥2, apply the mirrored dominant-floor chain sweep 1205ks/kt: i and Q share actual common lower L, and i's upper cap min(u,t) is at or before each actual Q upper cap. If no fixed chain member gives a balanced pair with i, the chain sweep from its last end forces i strongly before EVERY Q label, including q1. This contradicts the true bound19/29 just proved. Thus actual empty P and actual Q chain (b≥2) is closed for existence of a balanced pair under D9 unique-cross support graph. Mirror empty Q too.  The comparison q1 upper bound also holds for arbitrary unique-min Q as explained, but the full chain-sweep implication does not automatically extend to arbitrary Q; consequently no blanket empty nonchain claim. No source-count change.
+
+
+### Separate actual antichain empty-side support guard (no radial argument needed)
+
+If Q=S is an actual antichain of size b=5 or6, every q has D(q)=L=D(i), U(q)={u}∪T_q with T_q⊆T. Each q is truly incomparable e,i,j and the b−1 other Q labels, so its omitted T set M_q has size≤7−b. Since q<u, actual U(u)⊆U(q), hence all these omitted T sets lie inside the single actual omitted T set of u, size≤7 (u incomparable e,j). For b=6, every q has |M_q|≤1, so i,q equal lower sets and exclusive upper difference at most1, balanced by mirrored kd. For b=5, each |M_q|≤2. If any ≤1, same argument; otherwise every missing set has size2. If two intersect their exclusive upper differences at most1 and equal lower L give a fixed balanced pair q,q'. If no such pair, all five two-element missing sets are pairwise disjoint within seven labels, impossible. Thus this pure antichain empty-side guard also closes in D9 by actual support graph. This does not cover arbitrary Q or width4-specific families (such large pure antichain Q already forces width≥b+2); it is simply a separate width-transferable graph mechanism.
+
+
+---
+
+### 1892 — exact calibrated tangent for ordered effective log margins, arbitrary probe subset size
+
+Improves1891's Jensen bound while preserving original fixed comparison law. Pure scalar theorem: for r≥2 ordered real log lengths z_1≤...≤z_r, let d_k=z_{k+1}−z_k≥0. P_r=r(r−1)/2, total log distance L_r=Σ k(r−k)d_k, and absolute prefix-uniform pair margin sum F_r=Σ_{i<j}(1−e^{−(z_j−z_i)}). We construct a single exact calibration d* whose concave supporting tangent has coefficient only L_r, not individual cap profiles.
+
+#### One-parameter calibration
+For λ∈(0,1], define for k=1..r:
+D_k=1+λ(r−2k+1), P_k=λ(k−1)(r−k+1),
+u_k=(√(D_k²+4P_k)−D_k)/2 (u_1=0).
+Then u_k(u_k+D_k)=P_k, and u_k>0 for k≥2. Since evaluating this quadratic at k−1 gives k(k−1)(1−λ)≥0, u_k≤k−1. Implicit differentiation gives u'_k>0: numerator (k−1)(r−k+1)−u_k(r−2k+1)>0, using u_k≤k−1 when the second coefficient positive, trivial when negative; denominator 2u_k+D_k>0. At λ→0, all u→0; λ1 gives u_k=k−1. Hence unique λ*=λ_r∈(0,1) satisfying
+Σ_{k=1}^r u_k(λ*) = 2P_r/3.
+Define calibrated gaps d_k*=log[(u_k+1)/u_{k+1}]. They are strictly positive: plug u_k+1 into next quadratic u(u+D_{k+1})−P_{k+1}, exact difference from old zero equals 2(1−λ)(u_k+1)>0; hence u_{k+1}<u_k+1. Define L_r*=Σ k(r−k)d_k* and T_r=L_r*/P_r.
+
+#### Exact tangent proof
+Construct positive x_k=e^{z_k*} with x1=1, U_k=Σ_{i≤k}x_i, x_k=U_{k−1}/u_k for k≥2. Then x_{k+1}/x_k=(u_k+1)/u_{k+1}, as desired. Let V0=1+λ(r−1), V_k=V_{k−1}−1/x_k. Induct U_k V_k=λ k(r−k): initially k1 U1V1=λ(r−1). Given U_{k−1}V_{k−1}=P_k, x_k V_{k−1}=P_k/u_k=u_k+D_k. Thus
+(U_{k−1}+x_k)(V_{k−1}−1/x_k)=P_k+(u_k+D_k)−u_k−1=λk(r−k).
+Last V_r=0 so V_k=Σ_{j>k}1/x_j exactly; no fictitious rank law. Consequently gradient ∂F_r/∂d_k at calibrated gaps equals Σ_{i≤k<j}x_i/x_j=U_kV_k=λ k(r−k). Also F_r(d*)=P_r−Σ_j U_{j−1}/x_j=P_r−Σ u_j=P_r/3. Since F_r is concave in the real gaps (sum of 1−exp of negative linear forms), its global supporting tangent is
+F_r(d) ≤ P_r/3+λ_r(L_r(d)−L_r*).
+It bounds any ordered effective log length list; no actual free labels are reordered in original comparison proof, only numerical all-pair absolute margins as before. In particular T_r is the exact least mean log distance at which the maximum real ordered-margin sum can reach average 1/3, attained by calibrated d*; this is optimal for this scalar constraint, not necessarily a realizable prefix-cap poset extremizer.
+
+#### Lift scalar tangent to q≥r probes and arbitrary degree
+For q sorted effective numerical lengths, apply the preceding tangent to every r-subset of them, then sum. Each unordered pair occurs in C(q−2,r−2) subsets, and number subsets divided by that factor is P_q/P_r. Therefore
+M_q ≤ P_q/3+λ_r(L_q−P_q T_r).
+This is an analytic grouped identity over comparison pairs, not per-cap sign checks. One sufficient log budget is L_q<P_q T_r; combine with1891 L_q≤q² I(A/q)−7q/24 for q≥3, A=Δ−q+2. Whenever I(A/q)≤T_r/2, fixed all-pair score strictly negative if T_r/2<7/24. The latter always holds: choose r real logs in two balanced groups at endpoints separated by d=log(c/(c−1/3)), c=floor(r²/4)/P_r≥1/2 cross-pair fraction. That geometry reaches F_r/P_r=1/3 with mean log distance c log(c/(c−1/3))≤(1/2)ln3 (function decreasing in c). Tangent then implies T_r≤(1/2)ln3, so T_r/2≤(1/4)ln3<7/24 (e.g. ln3=2atanh(1/2)<7/6 via first term and positive geometric tail bound). This transfer is a genuine common-lower antichain balanced-pair theorem under exact degree cap, by the fixed all-strong-pair argument1888/89/91, not a per-fiber pair selection.
+
+Special r2 λ=2/3, T2=ln(3/2) recovers1891. r3 gives T3=−(4/3)ln(√3−1) from equal calibrated two gaps; r4 T4≈0.422559858, r5≈0.427222275, r10≈0.438500099; these approximate numbers only illustrate the exact root formula, not proof-bearing checks. For chosen r≥3, corresponding α_r=I^{-1}(T_r/2) improves the sufficient linear Δ≤(1+α_r)q−2 threshold when verified stronger; e.g r3 α≈0.480528, r4≈0.492812, r5≈0.501483, r10≈0.522822. A fixed r can be chosen as a theorem parameter before evaluating actual cap fibers; no new count or historical source assertion. All actual outer completion multiplicities retained, no claim of joint independent uniforms.
+
+---
+
+### True common-intersection certificate and failure complement (no induced-law transfer)
+
+Let B be actual antichain of w≥2 in full finite P. Let L=∪D(B) true ideal, K=∪U(B) true filter, disjoint; L_max its actual maximal elements, K_min actual minimal elements, p=|L_max|,q=|K_min|. They are genuine outside antichains. Empty sides use sentinels ℓ=0,t=1. At a true outside order-polytope point define ℓ=max L coordinate, t=min K coordinate. All genuine B intervals [ℓ_x,t_x] contain [ℓ,t] iff ℓ≤t. The true outside marginal density is Π w_x, as previous.
+
+#### Exact structural guarantee and degree complement
+The common intersection ℓ<t holds a.e. in the full outside law iff every actual pair l∈L_max,u∈K_min satisfies l<u (vacuous for empty side). Sufficiency: actual extrema are in these sets, and all cross inequalities respected. Conversely if some such pair incomparable (u<l as actual relation impossible, since L and K disjoint ideal/filter), the true outside poset has a legal extension with u-coordinate<l-coordinate. Each true outside extension simplex admits strictly positive B window widths: every actual D(x) lies below every U(x) by transitivity, so outside legal coordinates satisfy true intervals. Thus positive actual measure of that reverse ordering, and on it ℓ≥coord(l)>coord(u)≥t. No arbitrary exterior order chosen or unweighted used. All lower supports below all upper supports follows already from all extremal pairs comparable; every lower below a maximal lower, every upper above a minimal upper.
+
+For a true incomparable extremal pair l,u, their actual supported B sets Y={b:l<b}, X={b:b<u} are nonempty and disjoint (common B would imply l<u). Hence m(l)+m(u)≥w. If Δ is max incomparability degree, l has at least p−1 actual fellow lower-extremal incomparable names, m(l) real omitted B names, and actual u∥l; disjoint sets. Likewise u has q−1 plus m(u) plus l. Adding gives
+2Δ ≥ p+q+m(l)+m(u) ≥ p+q+w.
+Consequently p+q>2Δ−w (=w+2r−2 for r=Δ−w+1) suffices for full true common intersection, even if crude maximum-omission q_L+q_U≥w. In this regime rank-gap theorem/recurrences may use the actual overlap without needing that crude union bound. If common intersection fails with positive probability, the displayed degree/extremal-count inequality is NECESSARY, not sufficient. More sharply for each candidate pair use actual m(l)+m(u) in the first inequality.
+
+#### Actual subgroup and directed cross-role complement
+For any genuine extremal incomparable l,u as above, partition B into X supported by upper u, Y supported by lower l, Z omitting both. These are disjoint and cover B. On X every name omits l; on Y every name omits u; on Z both. Thus relative to its own true subgroup support union, X row private lower slack drops by≥1, Y upper slack drops≥1, Z both (original omitted labels become neutral, no new columns appear). Use 1875/1876's actual subgroup thresholds; any such subgroup attaining its real reduced parameter threshold gives an ORIGINAL full-P balanced pair. Under no-balance their sizes obey corresponding strict max bounds. No comparison in an induced outside subposet is passed off as an original comparison.
+
+If the actual pair l,u balanced, the full poset already has a balanced pair (not necessarily in B). If no balance and u→l is its original strong direction, then every actual X name precedes every actual Y name strongly: x<u and l<y are true relations, so P(x<y)≥P(u<l)>2/3. Hence any equal-size actual subgroups X′⊆X,Y′⊆Y and matching give the 1870/1872 genuine cross-role spectral obstruction. In particular no-balance requires ρ_L(X′,Y′)+ρ_U(X′,Y′)>|X′|/3. This detects an actual directional support split. The reverse orientation l→u alone does NOT imply corresponding group directions, and no such inference is made.
+
+#### Quantitative good-chart fallback (allows some true common-intersection failure)
+Let p_bad=P_actual(ℓ≥t) in the original full outside law (ties measure zero except sentinels impossible interior). Let q_max=maximum actual omission count of any partial support label (0 if none), always <w; take deterministic same-side prefix-missing bounds M_j,N_j as in1873 and Msum their sum. The true unit gap capacities hold on all outside charts without common overlap. On the good charts ℓ<t, the exact coupled identity proof1874 gives (w−q_max)C_chart≤Σ n_j S_j, with C_chart sum actual left/right extension odds relative to true common window. Thus E[C_chart·1_good]≤Msum/(w−q_max), because S_j≥0 and each true E S_j≤1 globally.
+
+Take any fixed original majority Hamilton path on B. On each good chart its sum of reverse probabilities is ≥(w−1)/2−C_chart/2 by the true directional window-mixture argument1873. On each bad chart it is at least0. Sum true probabilities, some actual path pair hence both probabilities at least
+max(0, (1−p_bad)/2− Msum/[2(w−q_max)(w−1)]).
+In particular balance if p_bad+Msum/[(w−q_max)(w−1)]≤1/3. This is a CONDITIONAL quantitative bound explicitly retaining bad mass, not a uniform overlap-free extension.
+
+The true event ℓ≥t is union over actual incomparable extremal pairs of the events u-coordinate before l-coordinate (any comparable pair cannot contribute). Therefore p_bad≤Σ_{l∥u, l∈L_max,u∈K_min} P_P(u<l), where each comparison is in full original law (their outside marginal order equals actual order). If exactly one possible incomparable extremal pair and its original l→u strong, then p_bad<1/3, but this alone need not leave enough gap budget for B balance; if instead u→l, use the preceding actual group-directed spectral mechanism. No claim that this complementary split exhausts all remaining cases with enough numerical slack.
+
+All results are actual support/degree and full-law conditional criteria. No width classification or invalid induced-poset transfer.
