@@ -1224,3 +1224,35 @@ For R∈(0,1), log derivative for containing factor f_R(λ)=(1−λ)/(R+(1−R)�
 Since old A0,B0 disjoint used outside G, A0+B0≤T−G. Concavity of a/(a+G) yields s+t≤2(A0+B0)/(A0+B0+2G)≤2(1−R)/(1+R)=2X/(1−X). Monotone expectation under full comparator Beta equals2b/(2m0)=b/m0 (finite). Thus E_g(s+t)≤b/m0 and actual original matched absolute margin≤b/m0/(1+E_g st)≤b/m0. Sufficient m0≥3b includes equality. All original full weights, no selected pair changed.
 
 Concrete 6 left labels below u and 6 right above l with only u∥l exterior: A true antichain, exactly two E words matched, good all 12 windows expand, used three elementary gaps, b0=2,k=0,m0=6, guard equality. Example twins elsewhere do not weaken targeted p,q test but no optimality claim. Global statement must retain and bound every unmatched word for same p,q; matched groups disjoint as above, genuine positive weighted averaging. The source observes precisely these necessary scope limitations. Independent PASS.
+
+
+## Actual nonadjacent extreme swap and partial-core Gamma donor (1437mk)
+Generalizes 1437mj adjacent exchange for a fixed actual pair, preserving all true original antichain weights. No source count. Requires a real legal block swap, not arbitrary moving upper/lower through exterior relations.
+
+### Injective block swap under explicit guards
+Fix actual antichain A, incomparable named p,q, true exterior E-word. Suppose bad windows disjoint, p before q, actual first successor u of p before actual last predecessor l of q. As mj, u∥l in P. Assume:
+1. Every actual E label strictly between u,l in this word is incomparable to both u and l.
+2. No such intervening name is an actual successor of p or actual predecessor of q.
+Swap positions of u,l while preserving all intermediate names and their relative order. Guard 1 ensures legality: each actual crossed name incomparable, so no required external order reversed; u,l themselves incomparable. Guard 2 ensures actual p earliest successor stays u after moving right, q latest predecessor stays l after moving left. The other fixed p/q endpoints are unchanged: p lower before old u and q upper after old l, actual lower and upper polarities preclude receiving wrong-role moving anchor. Thus good word strictly crossing p-left/q-right with overlap equal ENTIRE actual interval G between new l,u. Let g≥1 count its elementary gaps (adjacent mj gives g=1). Its raw length is Gamma(g) in the actual good base word.
+
+Use common indexed raw gaps for before/after words. Old p length A0 and old q B0 disjoint outside G, good lengths A0+G,B0+G. Every other original A-window length nondecreasing: only one actual upper-polarity anchor u moves later and one lower-polarity anchor l moves earlier; all other absolute support bounds fixed. Some may expand by only PART of G if another competing cap encountered. Count n_L of genuine windows whose upper endpoint u moves from old leftmost position to new rightmost position without competing cap (thus grows by entire G, old interval lies entirely left). Count n_R similarly full lower expansion. p and q guarantee n_L,n_R≥1. Other windows possibly unchanged or partially expanded. No claim every changing factor contains all G. True raw full product Z_g≥Z_b and matched bad/good ratio still
+ Z_b/Z_g ≤ E_g[st], s=A0/(A0+G),t=B0/(B0+G),
+because these two full-expanding original factors alone give old/new ratio st and every other ratio≤1. Combined actual fixed signed margin is nonnegative, ≤(E_g s+E_g t)/(1+E_g st), exactly as mj. Map injective for fixed named pair/direction because actual good extremes remain u,l; swap their current positions back recovers the unique bad word and intervening block. Images positive overlap, reverse direction disjoint crossing image. All other words require independent valid control.
+
+### Partial-core true Gamma tilt
+Let T be total raw length of all elementary gaps used by any good original A-window. It includes all G because p,q do. Outside union gap shape b0>0; G shape g≥1. Condition on total T, normalized internal G-gap proportions and normalized outside-gap proportions, independent of R=G/T under base Gamma. R~Beta(g,b0). Every actual good window divided by T is of form a_j R+b_j(1−R) where a_j,b_j are true fixed covered fractions under conditioned proportions in [0,1]. If it contains entire G, a_j=1, so factor R+b_j(1−R), log derivative nonnegative. If not containing whole G, factor can be partial, but dividing by (1−R) leaves b_j+a_j R/(1−R), nonnegative and nondecreasing. Thus charge each of k actual good factors lacking entire G with one (1−R) power, retaining their residual monotone tilt rather than dropping weight. This includes true factors wholly outside G and partial windows; no inference they all cover G. Set b=b0+k.
+
+For n_L full expansions, b_j≤λ=outside raw left fraction; for n_R full expansions, b_j≤1−λ. These factors contain G fully. Let m0=min(n_L,n_R). Pair them as mj: f_R(λ) decreasing convex, so total log derivative of product of these full-containing factors ≥2m0/(1+R). Other contains-G factors and residual charged factors nondecreasing. Equivalently the true conditional density relative to
+ R^(g−1)(1−R)^(b−1)(1+R)^(2m0)
+is nondecreasing (MLR). This remains valid if a residual vanishes only at endpoint; true supports positive almost surely on interior. No actual outside material added; all conditional weights original.
+
+Set X=(1−R)/2. Comparator density on (0,1/2) proportional to x^(b−1)(1−2x)^(g−1)(1−x)^(2m0). Relative to Beta(b,2m0+g) truncated to X≤1/2, its density ratio is [(1−2x)/(1−x)]^(g−1), nonincreasing since g≥1. Therefore the comparator X is stochastically no larger than that truncated Beta, and true conditional X no larger still by previous MLR. Full Beta upper applies as truncation reduces increasing expectations. Average under actual true conditioning weights.
+
+Pointwise s+t≤2(1−R)/(1+R)=2X/(1−X) because A0+B0≤T−G and disjoint. Beta moment of increasing test X/(1−X) is b/(2m0+g−1). Therefore
+ E_g(s+t) ≤ 2b/(2m0+g−1),
+ and the matched original group absolute signed margin ≤ [2b/(2m0+g−1)]/(1+E_g st) ≤ 2b/(2m0+g−1).
+Sufficient explicit guard
+ 2m0+g−1 ≥6b =6(b0+k)
+ensures the same fixed actual pair balanced within this true matched group (equality allowed). The span g gives genuine extra overlap shape; count k charges only actual partial/missing supports, not the number of all labels. Adjacent g=1 reduces exactly mj's m0≥3b.
+
+This is a true partial-core analogue for disjoint-word donor mass, not a theorem every bad word can be legally swapped. A bad word with an intermediate comparable to u/l may forbid endpoint exchange; if an intervening successor of p or predecessor of q steals the extreme, the asserted entire-G p/q overlap and exact block inverse fail. In absence of guards need separate appropriate donor or actual bad mass estimate. If every disjoint word paired injectively with guard and all unpaired remaining true words for the SAME pair have absolute margin≤1/3, the global original average closes. Otherwise no automatic balance; do not discard unpaired bad words or select local pairs.
