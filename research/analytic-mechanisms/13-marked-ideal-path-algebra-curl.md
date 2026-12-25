@@ -6131,3 +6131,56 @@ This shows the dilution cost of actual outside slots only when paying a positive
 
 #### Genuine fixed-fiber example where parent-only positive increments are paid
 Retained names r1,…,r6 are not a chain in the poset; fix the true retained word r1,…,r6. Take parent x with no relations to retained names, child y with only y<r2, child z with only r5<z, and exceptional w with r3<w<r6 (and transitive r3<r6). All four restored marks x,y,z,w are mutually incomparable. This true E gives I_0=[1,7], I_1=[1,2], I_2=[6,7], K=[4,6]. The disjoint windows coexist because their retained boundary anchors need not be comparable in the actual poset. Here m_j=1, a_0=7,a_1=a_2=2,T=9, θ=10/9,q=3/2. Use the single FIXED comparison x→r5 (incomparable). Before w, true parent slots before r5 are 5+1=6, so J0=3(6/9)−2=0. If w enters parent-only cell4 or5, parent score is 3(7/10)−2=+1/10; if w enters child2 cell6, it is 3(6/10)−2=−1/5. Baseline completion count W0=9·2·2=36. Two parent-only placements have 40 completions each; the child-overlap placement has 60. Genuine signed numerator is 4+4−12=−4, total140, fixed score −1/35. The positive conditional branches are paid without changing comparison, using q=3/2 actual occupancy reinforcement. This is a fixed retained-word example, NOT a claim that this same named pair closes every other retained fiber of the poset. No new source coverage or W4/W5.
+
+---
+
+### 1205lh — disjoint actual three-omission ideals, opposite-sign word donor
+
+Independently audited conditional theorem. Same genuine D9 unique-cross empty-side Q={q0,r,s} out-fork q0<r,q0<s,r∥s as le/lf/lg. Let M_r,M_s be the two true T omission ideals, each of size at most three. Suppose both nonempty and disjoint. Both lie in actual H=T\U(u). Then the FIXED leaf pair r,s is balanced. Together with lg (nonempty intersection), and ky's true full-support twig if either omission set empty in a no-balanced-pair hypothesis, this gives existence of a balanced pair for the whole actual out-fork graph with both leaf omission counts≤3. No assertion for larger omission count or other Q shape.
+
+#### 1. Bound a single fixed signed comparison
+
+Prove Pr(r<s)≤2/3; the proof with r,s interchanged proves the other bound separately. Define D as true raw right volume, N_rs as signed raw numerator for 2Pr(r<s)−1. Desired debt D−3N_rs nonnegative when summed with real left weight and common normalization. For a true exterior word where r has the later physical cap, this signed numerator is already nonpositive because both leaves have the same actual lower q0. Such words have nonnegative debt regardless of physical gap size. All words with earlier cap r and except S=1,h=3 are covered by le/lf since S+h≤4. Thus map only the genuine bad-rank words where r physical short, s physical long, S=1,h=3. These have first three T letters exactly M_s (size3), all supported by r because M_r and M_s are disjoint. Denote the first true T letter f; choose g to be the first actual T-word letter in M_r. It occurs at position p_g≥4.
+
+Move g stably to first position in the true T word, preserving every other actual relative order, and keep true L word. This is a legal order: M_r is a true downset of T; any actual predecessor of g would be in M_r and appear earlier, contrary to g-choice. Every T letter before g is therefore incomparable to g (a successor cannot precede g in a true word). Besides these p_g−1 distinct T names, g is actually incomparable to r and u because g∈M_r⊆H; no T below r (i<T and i∥r) or below u (e<j<T and e∥u). D9 implies p_g−1+2≤9, i.e. p_g≤8. This true degree bound is important: an omitted u name need not appear before u's first T successor, so one must not bound p_g simply by the length of u's omitted initial prefix.
+
+In target word, g first supports s (disjoint omissions) but not r; f second supports r but not s. Thus the physical short leaf is now s, long leaf r, their true T caps at positions1 and2, and the root q0 cap at position1 (q0<s<g). The actual i cap first T and left e,j physical cap ranks remain unchanged. The actual u cutoff rank either remains the same if g was originally before it, or increases by one if g was after it, since g omitted u and was moved to front. No other shift to that first true support rank is possible; sentinel terminal is preserved if u has no T successor. In source the u cap at rank4+k for some 0≤k≤4 (first three T genuinely omitted u, total real omitted≤7). In target the extra-gap count after the second cap is k'=k+2 or k+3, and k'≤6 by the actual D9 u omitted-initial-prefix bound. Thus for a given target, p=k'−2∈[0,4], every preimage has k≤p. The target's actual physical order is opposite to the fixed r→s comparison we are bounding, so its negative signed numerator is a genuine donor credit to that SAME global comparison, not a permission to choose another comparison.
+
+Inverse multiplicity: for a fixed target word, its first label g identifies the moved name, and reinserting it at any given position p_g∈{4,5,6,7,8} uniquely recovers a candidate full source word. Some candidates illegal or not satisfying the g-choice are excluded, never increase the count. Thus at most FIVE actual bad preimages per target, even when u cap shifts. Target words have good rank S=1,h=1 opposite physical sign and cannot themselves be one of the bad sources being mapped. This is disjoint grouping; the target is restored once with all its own genuine preimages.
+
+#### 2. Exact genuine volume/debt comparisons
+
+For a source, use lg/lf's h=3,S=1 true u integration. Write W first physical gap, J0 sum of next three, K extra through real u cap, k its shape. Raw W~Gamma(1),J0~Gamma(3),K~Gamma(k), independent actual gap blocks. Root cap W, both leaf caps clipped by u; true right debt:
+ D−3N_rs = W⁵/15+W⁴(J0+K)/3−W³(J0²/2+J0K).
+Left actual component volume exactly W(D0+W/2), D0 actual latest e predecessor to l, disjoint prior gap block. Its two positive terms, W^a for a=1,2, give exact source moments
+ E[W(D−3N_rs)] = 24−32k,
+ E[W²(D−3N_rs)] = 336−120k,
+ as checked in lg (or directly from J0 Gamma3 moments E J0=3,E J0²=12).
+These expressions decrease in k.
+
+For target, physical shorter leaf is s. W first gap, J'=one gap to second support cap, K' further k' gaps to real u cap, all genuine disjoint physical gaps. Thus J'~Gamma(1), K'~Gamma(k'). Exact u restoration as in lf (same q0 cap W, actual i cap W) gives
+ D = W⁵/15+W⁴(J'+K')/3+W³(J'²/4+J'K'/2),
+ N_rs = −W³(J'²/4+J'K'/2).
+There is no independent reference: this is integration of u from l through its actual real cap and both true leaf volumes (including u≤W region with zero skew). Accordingly the donated debt for the fixed r before s score is
+ D−3N_rs = W⁵/15+W⁴(J'+K')/3+W³(J'²+2J'K').
+Raw moments of the same left exponents, using k'=p+2 and actual unit-Gamma moments, are
+ E[W(D−3N_rs)] = 312+88p,
+ E[W²(D−3N_rs)] = 1776+480p.
+For verification, dividing by E W^(a+3)=(a+3)! gives the common expression
+ (a+5)(a+4)/15+(a+4)(p+3)/3+2+2(p+2),
+ since E J'=1,E J'²=2,E K'=p+2.
+No weight from a different actual word has been omitted: the actual L word remains fixed, all homogeneous raw integrations have identical total degree and the same positive angular normalization determined by the same total label count. D0 retains the same prior disjoint gap block law in the target and every preimage, even if u cap rank changes; no need to use a numerical bound on D0 for this proof.
+
+For a target with n≤5 preimages, each source k≤p, so the combined first radial term moment is at least
+ 312+88p+n(24−32p).
+At n=0 positive; at n=5 it is 432−72p≥144 since p≤4; affine n covers intermediates. Similarly second radial term ≥1776+480p+n(336−120p), positive at n0 and at n5 equals3456−120p≥2976. Multiplying the first by the same nonnegative actual E D0 (or conditioning it) and the second by 1/2, as required by the actual left volume W(D0+W/2), preserves strict positivity. These are unified affine bounds on the one real u-tail rank, not finite checks on support profiles.
+
+All unassigned source and target words either already have nonnegative signed debt as explained or are good-rank words by le/lf. Thus total fixed signed debt nonnegative, and Pr(r<s)≤2/3. Repeat with the two fixed names interchanged (separate proof of the opposite signed inequality, not combining two independently chosen conditional directions) to obtain balanced pair r,s.
+
+#### 3. Combined actual support OR
+
+For the true three-name out-fork empty-side model, if both leaf omission counts are ≤3:
+ * an empty leaf omission is a full-support terminal twig; under the no-balance hypothesis kw provides q0→i and ky gives fixed i/leaf balance;
+ * if both nonempty and intersect, use lg (absolute signed debt donor for same physical leaf ordering);
+ * if both nonempty and disjoint, use the present lh opposite-sign donor.
+This is a genuine complete OR for this fixed support-count guard, no restriction on H beyond D9. Independently, lg §4 already handles all |H|≤3 directly by u cap equality when the critical h=3 case occurs. No claim for leaf omission larger than three, arbitrary Q or all empty sides, and no new source count.
