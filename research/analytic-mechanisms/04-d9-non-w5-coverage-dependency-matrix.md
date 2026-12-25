@@ -6218,3 +6218,44 @@ If W′≤Z′, exact yields−2194+(273W′−309)Z′−162W′²+109W′. W�
 The four slabs disjoint and exhaust all actual literal words/assignments for any fixed true legal C″ word with Kc=0. Both-initial always nonempty and strictly negative; other slabs empty or strictly negative by B–D. All weighted sums use same fixed J and genuine a restoration, outside cap constraints and C″ word retained. Hence strict negative true original unnormalized J on EVERY Kc=0 exterior word, including Kx>0,Ky>0. No borrowing across different original price directions or sign scans. Combined with other proven branches only after exact original OR. No standalone whole original 50-group/73-group retirement claimed from conditional Kc=0.
 
 Independent exact verification of the common three-leaf weak-slot identity and all four first-slot shells agrees with the stated algebra. The actual tail swap and residual unmatched count are a uniform bound, not a finite cap-profile scan. No new strict source count.
+
+
+---
+
+# Full K_x=K_y=0 actual conditional branch, completing asymmetric c<d (same fixed J)
+Use 1890/1891 exact same-law literal model, caps c,d,w,z, w≤4,z≤5,d≤5,c≤4, and J=10S_yx+11S_xc+8S_cd+8S_dw+6S_wz. x,y necessarily first; a-restoration exact 2+min(r_c,r_d). 1891 proves c≥d, and F00,F_d,F_c decomposition, shared mixed cd slots. Here c<d; c=0 already 1890, so 1≤c≤4. Start at d=c with exact previous strict proof and pay all newly available d slots t=c+1,...,d. No changed score or chart direction.
+
+## 1. Exact extra d-slot expression
+The d-only increment is precisely 1890. For both c,d tail, fixing new d slot t>c forces c<d, all c slots 1..c. Small first-slot coefficients with both c,d tail follow from the four actual prefix statuses in 1891: c,d only −6; with w tail 100 if d<w else −140; with z tail 135 irrespective d/z order; with all four tail 224 if d<w<z, 80 if d<w and z<w, 32 if w<d and w<z, −112 if z<w<d. These are exact because first x,y etc retain the true a weight 2+n0; c/d order fixed forward. For any fixed base d,w,z slots and literal order, c insertion in all its c slots gives c+I(w-slot≤c)+I(z-slot≤c) placements (omit indicators of first labels), since d slot t>c and cannot tie c. Every placement preserves all original constraints. Define W=W_ge=(w−t+1)_+, L=W_le=min(w,t), Z=Z_ge=(z−t+1)_+, M=Z_le=min(z,t), U=min(w,c), V=min(z,c). N(a,b) true weak ordered slot count from 1890. Adding the genuine d-only increment to the c,d mixed increment yields exactly
+D_t=−779−6c
+ +(49+100c)W−(623+140c)L−140U
+ +(-150+135c)(M+Z)+135V
+ +(273+224c)N(W,Z)
+ +(-51+80c)[N(Z,W)+MW]+80VW
+ +(-159+32c)LZ+32UZ
+ +(-159+32c)N(L,M)+32E_{wz}
+ +(-483−112c)N(M,L)−112E_{zw}.
+Here E_{wz} is the sum of I(w-slot≤c)+I(z-slot≤c) over weakly ordered w,z slots with both before/equal new d slot (ranges 1..L,1..M in w<z literal order); E_{zw} same for z<w. This follows by the six base triple orders dwz,dzw,zdw,wdz,wzd,zwd; e.g. in zdw only z can be ≤c, giving 80VW, in wdz only w can be ≤c giving 32UZ. Both E terms preserve literal ties with all positions counted separately and 0≤E_{wz}≤2N(L,M), 0≤E_{zw}. No d-free word changes as cap increases.
+
+## 2. Branch t≤min(w,z)
+Here L=M=t and U=V=c. By symmetric exchanging actual w,z numeric slots in the early range, E_{wz}=E_{zw}, so their joint coefficient 32−112 is nonpositive. N(L,M)=t(t+1)/2. Regroup exact D_t to get upper bound
+−779−11c−(773+5c)t−(642+80c)t(t+1)/2
++[49+180c+(−51+80c)t]W+[−150+167c+(−159+32c)t]Z
++(273+224c)N(W,Z)+(−51+80c)N(Z,W).
+Use t≥c+1,t≤5, W≤4−c,Z≤5−c. Necessarily c≤3 in this branch. All the following are ordinary bounds on this SAME low-degree expression, not native cap-profile sign checks:
+- c=1,t=2: constant −4512, W/Z coefficients 287,−237, N coefficients497,29. If W≤Z, substitute N exact (1890); Z coefficient 497W−237>0, so replace Z≤4 to get −5460+2538W−234W², increasing on [1,3] and value48 at W=3. If W>Z, WZ≤6; both N≤WZ, drop negative Z term to obtain ≤−4512+287*3+526*6=−495.
+- c=1,t≥3: W≤2,Z≤3, constant≤−7456, W coeff≤374, Z coeff<0, so upper ≤−7456+374*2+526*6<0.
+- c=2,t≥3: W≤2,Z≤3, constant≤−7962, W coeff≤954,Z coeff≤−101<0. Upper ≤−7962+954*2+830*6<0.
+- c=3,t≥4: W≤1,Z≤2, constant≤−12784, W coeff≤1534,Z coeff≤99. Upper ≤−12784+1534+99*2+1134*2<0.
+Thus for t≤min(w,z) only c=1 may have positive increment, and even then ≤48.
+
+## 3. Branch t>min(w,z)
+At least one of W,Z is zero, so N(W,Z),N(Z,W) vanish. The wzd/zwd pair terms (last two lines of exact D_t) have total ≤33N(L,M)−483N(M,L), since c≤4,E_{wz}≤2N, all other extra negative. If M=0 both zero; if M≥1 then N(L,M)≤5L and N(M,L)≥L, so total ≤(165−483)L≤0. The wdz term (-159+32c)LZ+32UZ≤(-159+32(c+1))LZ≤0 for c≤3; for c=4, t=5,L≤4,Z≤1 gives upper4.
+Remaining w-related contribution (the second line and MW,VW terms) is P=(49+100c)W−(623+140c)L−140U+(-51+80c)MW+80VW. If W=0 it is nonpositive. If W>0 then Z=0, L=t≥c+1,U=c,W≤4−c,M=z≤t−1≤4,V≤c. It follows
+P≤(4−c)[49+100c+4(-51+80c)+80c]−(623+140c)(c+1)−140c
+=−1243+1252c−640c²<0 by discriminant. Thus overall D_t≤−775−6c+(-150+135c)(M+Z)+135V. For c=1 coefficient of M+Z negative, V≤1, gives strictly negative. For c≥2 use M+Z≤z+1≤6,V≤c, obtain D_t≤−1675+939c. These yield 203,1142,2081 for c=2,3,4 respectively. Together §2, every asymmetric extra d slot contributes at most48 (c1),203(c2),1142(c3),2081(c4).
+
+## 4. True shared reserve
+At d=c prior 1891, F00≤−2042 from 1890 (the quadratic −3495+1391w−333w² has continuous maximum <−2042; other branch≤−2540). F_d≤0, matched F_cd≤0, and F_c≤−800c: by 1891 each c-only increment either ≤−1074 or bounded by −1074+275w−99w² whose max <−800. These are all disjoint true tail statuses and a-restoration counts, so reserve is paid once, before any extra d slots. Number of extra slots ≤5−c. For c=1,2,3,4, the total addition at most 192,609,2284,2081 respectively. These are all strictly less than 2042+800c (ordinary four scalar endpoints of same budget, no shape scan). Hence full original F(d,c,w,z)<0. This completes all actual K_x=K_y=0, independently of K_c,K_d ordering, within genuine degree tail caps w≤4,z≤5,d≤5,c≤4. Original score fixed across actual C″ words and true a weights retained. The proof is conditional on x,y both first, not full 50-source OR; no whole group retirement is inferred.
+
+Independent audit: the four true prefix formulas and both weak-order tie multiplicities reproduce the stated extra-slot expression. The scalar upper bounds and disjoint reserve algebra check; this is the complete fixed-price x=y=0 condition only, not the whole 50-control OR. No strict source count.
