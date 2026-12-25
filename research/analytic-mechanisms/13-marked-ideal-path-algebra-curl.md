@@ -1713,3 +1713,57 @@ If y=1, then z≤1. For t≥1 and f=0, t=1,m≤3, the lower bracket is 173+2m−
 
 Hence every true exterior word has the common signed lower expression positive. Original unnormalized full product volume is positive; integrate/average recovering J≤4/3 for the SAME original named three comparisons. This contradicts hypothetical no balance. With he (l supported by both) and hf (l omitted by later L2), all legitimate placements of l in VII's genuine omission rows are exhausted, and duality handles other mixed root blocking the upper layer. Therefore the entire **both-blocked M0, exactly-two-extrema each side, all-word-no-center ordinal 2+2+2 W6 D9 guard** is closed. It does not cover the residual without a both-blocked mixed root, any words with centers, or variants with one actual extremum per side. No D9 count.
 
+
+
+## True two-extra-floor comparison and dual terminal chain for partial-neutral actual omission chains
+
+
+Companion to signed true partial-neutral fork tilt. Main theorem below holds ALL incomparability degrees for particular real chain/terminal-upper support geometry; no general D13 claim. All comparisons fixed original full P; actual common module exterior required if region is not P.
+
+## General two-extra-floor donor, including one-sided interval inclusion
+
+Let p,q be actual incomparable elements. Let D0=D(p)∩D(q) actual common strict lower set. Suppose D(p)\D0 has unique actual maximal w (so every other extra pred≤w, and w∥q: w not predecessor q, q<w<p would contradict p∥q). For the lower inequality below no condition on shape of D(q)\D0; it may be empty or arbitrary. Condition on all coordinates except p,q in the actual order polytope. Because p,q incomparable, their remaining intervals independent uniforms. Common floor ℓ=max coordinates in D0 or sentinel0. Floor p is max(ℓ,T_w); floor q is max(ℓ, all its extra predecessors), call L_q. Strict upper caps from actual successor sets, sentinel1 if empty; if U(p)⊇U(q), cap p≤cap q. On positive original volume charts enlarge p cap to q cap (only reference inequality, p becomes stochastically later, so P(p<q) can only decrease; q law unchanged). In equal-cap reference U, if floor p≤L_q then comparison ≥1/2≥P(w<q)/2. If floor p>L_q, actual w coordinate equals floor p (w>ℓ), and probability of p<q is (U−T_w)/(2(U−L_q))=P(w<q)/2. (Both enlarged p and q share cap U, q earlier floor.) Thus actual conditional lower
+P(p<q | exterior)≥ P(w<q | exterior)/2.
+Original true outer weighting preserves this exact inequality. No averaging under enlarged reference law. If D(p)⊆D(q) instead, floor p≤floor q and cap p≤cap q give ordinary stochastic dominance P(p<q)≥1/2 directly.
+
+Dually suppose D(q)\D0 unique actual maximal a∥p, and U(q)⊇U(p). Now enlarge q cap to p cap (comparison can only increase, p actual unchanged). In equal-cap reference if floor q≥floor p then P(p<q)=1−P(a<p)/2 (if a coordinate≤common lower or floor p gives appropriate endpoint); if floor q<floor p, comparison≤1/2 and a<p automatically true. Hence actual conditional upper
+P(p<q | exterior)≤1−P(a<p | exterior)/2.
+No shape restriction on D(p)\D0 for this upper. More explicitly when floor q≥floor p, floor q is max(ℓ,a), and if a below common floor both equal (or equality boundary), identity holds; when a above floor p, P(a<p)=(U−T_a)/(U−floor p). Average original full weights.
+
+When actual U(p)=U(q), and both respective extra lower sets have unique maxima w and a, the simultaneous sandwich is
+P(w<q)/2 ≤ P(p<q) ≤ 1−P(a<p)/2.
+Thus if original actual w→q and a→p are both strong (>2/3), pair p,q balanced, no assumed relation between w,a. This generalizes earlier extra-one affine identity (if one extra set empty, one side equality possible). If both floor sets are nonempty but no unique actual maximum, do not replace by guessed label; only conditional max-coordinate statement then and event may not represent fixed pair.
+
+## Exact original V tilt for arbitrary C_w size
+
+Partial neutral fork geometry as signed prior notes: actual x,y minima, y<u,z, x∥y,u,z, all B above x,y, B=U⊔V⊔{w}; u below all U, z below all V; w neutral to u,z,U, w may precede subset V, no V→w, no U vs V/w cross. U,V nonempty actual internal posets, all common module exterior if not whole P. Q=V∪{w}; C=V\U_Q(w) actual incomparable set of w, S=U_Q(w). There is NO S→C by transitivity. Define d=|C|≥1, n=|V|,m=|U|, M=m/(n+2),R=(n+1)/(m+1), H0=8+3(M+R), K=5+3M+2R, κ=K/H0≥5/8 and <1. For each true Q word, original full P restoration weight H0+K if w first, otherwise H0 (signed partial-gateway fork count unchanged for arbitrary C, only presence of first w matters). Delete w; in each actual V word let i=initial C run before first S (sentinel d if S empty). Exactly i+1 legal w slots, one first. Therefore ORIGINAL P restriction to V weighted by H0(i+1)+K, or h(i)=1+κ+i after common positive factor. No assumption that V remains uniformly distributed in full P. Also q=P_Q(w first)=1/(1+E_V i), and δ=P_P(w<z)=qK/(H0+qK). Signed prior affine Q comparison w<v tilt and rank-doubling low-q theorem already proved: if true C nonempty chain and q≤1/2, balance follows (if δ≥1/3 direct; else chain start ≤2/3 and terminal≥1/2 in original tilt).
+
+## Main dual terminal theorem: actual C chain, actual incomparable S ideal chain and common upper tail
+
+Assume C is an actual chain a_1<...<a_d. Let I=S\U_P(a_d) (real S names not strict successors of a_d; all incomparable a_d because S→C impossible). Suppose either I empty, or I is an actual nonempty chain s_1<...<s_p and EVERY name in S\I actually above s_p. This is a real chain prefix ideal with shared terminal upper tail, not a numerical width assumption. It includes S itself a chain (any d), and arbitrary internal poset on S\I. Then original P has a balanced pair, with no degree bound.
+
+If S empty or I empty, all S above all C (or none); i=d in every actual V word, q=1/(d+1)≤1/2, signed low-q tilt closes. Else I is a true ideal in S: if t<s_j with t∈S and a_d<t then a_d<s_j contradiction. Since all remaining S above s_p, s_1 is unique actual S minimum and below all other S. If a_1<s_1, every S above a_1 so i≥1 in every actual V word, q≤1/2 closes. Otherwise a_1∥s_1, and s_1 incomparable all C (if a_j<s_1 would imply a_1<s_1; no S→C). Then s_1 actual minimal in V, its only constraints within V are before all other S, and incomparable whole C.
+
+Delete s_1 from actual V. Fix any genuine remaining word (retaining all actual C→S constraints), let I0 be its initial consecutive C run before first remaining S (sentinel d if none). Exactly I0+1 s_1 insertion slots before first remaining S, or all if none: it is minimal, precedes every remaining S, incomparable C, so every slot valid and no other restriction. Inserting s_1 after i of those C names gives actual original V word with initial C run i and weight h(i)=1+κ+i, 0≤i≤I0. Every original V word obtained once with proper weight.
+If I0<d, every such s_1 insertion before a_d, since a_d occurs after first remaining S. If I0=d, all slots except last (i=d) give s_1<a_d, weighted fraction
+F_d = d(2(1+κ)+d−1)/[(d+1)(2(1+κ)+d)].
+For d≥2, 2 numerator−denominator=(d−2)(d+1)+2κ(d−1)≥0, so fraction≥1/2. For d=1, F_1=(1+κ)/(3+2κ)>1/3 since κ>0. Thus true full comparison P(s_1<a_d)>1/3 (≥1/2 if d≥2), after restored-word denominator weighting. No-balanced implies fixed s_1→a_d strong.
+
+For each subsequent s_j in actual ideal I chain (j≥2), D(s_j)\D(a_d) has unique maximal s_{j−1}: actual S predecessors precisely earlier ideal-chain names, w below all S, common D0={x,y,z} plus external lower, actual C predecessors of s_j among a_1..a_{d−1} all in D(a_d). Thus every noncommon lower predecessor dominated by s_{j−1}, which is incomparable a_d. Actual U(s_j)⊇U(a_d): every S successor of a_d lies outside I, hence above s_p≥s_j; no C or w or opposite arm name is a successor of a_d, and exterior upper common. One-sided lower lemma p=s_j,q=a_d yields
+P(s_j<a_d)≥P(s_{j−1}<a_d)/2>1/3.
+Induct under no-balance to original fixed s_p→a_d strong.
+
+Now exact U(s_p)=U(a_d): any S successor of s_p cannot be in I (s_p true maximal there), so above a_d by definition of I; reverse inclusion already proved. No actual C successor of s_p (S→C forbidden), w predecessor all S, U opposite arm incomparable, x/y/z predecessors, exterior upper identical. In particular for every a_i, U(a_i)⊇U(a_d)=U(s_p) by chain order.
+
+Consider true C names incomparable s_p. They form nonempty suffix of C (contains a_d). Earlier C prefix if any below s_p actual. First incomparable a_i has FULL D(a_i)⊆D(s_p) because all earlier C predecessors below s_p and common external/x/y/z lower included; w not in D(a_i). Together with U(a_i)⊇U(s_p), stochastic interval dominance yields P(a_i<s_p)≥1/2 in original law, hence strong no-balance. For subsequent incomparable a_j, D(a_j)\D(s_p) unique max a_{j−1} (previous incomparable C, earlier C below it; shared actual lower otherwise). Same upper containment. One-sided lower gives
+P(a_j<s_p)≥P(a_{j−1}<s_p)/2>1/3.
+Hence no-balanced forces a_d→s_p strong, contradicting s_p→a_d strong. This proves the theorem with fixed actual comparisons; chosen crossing is by original probabilities, never per-chart. It handles all d≥1 and arbitrary Δ whenever stated actual chain/terminal-support guards hold.
+
+## Additional chain2 structural complement (S need not chain)
+
+If C={a<b}, S unique actual min s, residual q>1/2 implies s incomparable a,b (a<s would make i≥1 all V). Full D(s)=D0+{w}, D(b)=D0+{a}, D(a)=D0 with D0 common x,y,z/exterior. U(b)⊆U(s) automatically: every b successor lies S and is above its min s. If prior tilted w vs C path not balanced, w→a strong gives w→b strong. Two-floor lower forces P(s<b)>1/3, so no-balance s→b strong. If also a→s strong and U(b)=U(s), equal-upper two-floor donor balances s,b. Actual b known incomparable w,u, all m U names, s (m+3), so Δ=m+3 forces equal upper; but a→s direction still necessary absent main terminal theorem, do not claim this handles all unique S-min saturation.
+
+For m=Δ−4 there is at most one actual s successor q incomparable b. If a<q, after deleting a in frontier bookkeeping, current s,b true frontier; unique omission and shared actual outside lower give D(q)=D(b)∪{w,s} with max s, and U(q)⊆U(b). Previous s→b strong enters signed affine/block staircase if later true support guards continue. If a∥q, or subsequent omission chain lacks required terminal/penultimate support, not automatic. This is a separate conditional complement, not a claimed complete non-chain S theorem.
+
+The new two-floor lemma applies more generally than this fork. All inequalities are derived in true conditioned coordinates and averaged with original weights; no approximate equal-cap substitution or arbitrary cap chart decision.
+
