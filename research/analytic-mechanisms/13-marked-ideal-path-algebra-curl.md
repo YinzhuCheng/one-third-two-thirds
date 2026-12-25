@@ -6610,3 +6610,66 @@ This includes κ1 nested common-only countercontrol shapes with arbitrary T degr
 
 
 Independent audit: expanding the shared B_R and Num polynomials with integer denominator 60 and applying the true independent rising moments reproduces every displayed affine coefficient, including S2,h4 at k=2 the two values (A, E W B_R, E W² B_R)=(904,−68,168),(968,−112,36). The actual shared 9/4 fixed price remains unchanged for all words. This is the entire genuine D9 outfork omission range provided the actual uniform base lower suffix mean is at least 2/3; it is not a conclusion for arbitrary μ. No width or source count.
+
+
+---
+
+# 1205lq — exact lower marginal terminal bonus and robust fixed symmetry
+
+Same actual empty-side unique-cross soft model as ln/lo, arbitrary L and Q (no chain/ordinal assumption). Let L_e=D(e) actual ideal, t(λ) the number of L labels after the latest actual L_e predecessor in a genuine L linear-extension word λ, μ its uniform base mean. Define A=mean across true T words E[W V_R], B similarly W², R=B/A, so 3≤R≤b+4. (These may equivalently be sums rather than means; their ratio unchanged.) ln showed full actual L-word raw weight proportional to t(λ)+R/2. This note describes the resulting exact lower marginal and a complementary small-μ criterion.
+
+## 1. Exact marginal on L and L∪{e}
+
+For each true L word λ, actual e must be after its last L_e name. There is one possible terminal position after all L and t(λ) legal gaps before the last L name. On the early e-before-l rectangular branch, the e length within any one such actual unit physical gap has raw mean1 independent of W V_R, because actual right volume depends only on coordinates after l (true all L below it), and e,j left j length W. Thus each of these t(λ) nonterminal extension positions of e has the same common raw factor A. Earlier gaps before the latest e predecessor are impossible. If e goes after all L (its true active triangular branch with e<j in [l,t]), the raw contribution B/2 is independent of the actual L word. All actual outside comparisons were integrated with the same true T word weights, and the common raw-to-simplex positive factor identical because original total degree and exterior counts fixed.
+
+Therefore the exact marginal distribution of the true order induced on L∪{e} is the following weighted uniform extension law: every genuine linear extension of L∪{e} has weight1 if e not last, and weight R/2 if e last. In particular the actual order on L has marginal density proportional to t(λ)+R/2 relative to uniform L. This is exact, including actual predecessor gaps and t=0 words. The terminal bonus is a property of the original full-poset integration, not a changed poset or a conditional cap choice.
+
+If μ>0, write q=μ/(μ+R/2). The actual L marginal is precisely
+ (1−q) * Uniform L(L) + q * t-weighted Uniform L(L),
+where the latter law has density t(λ)/μ. If μ=0 only uniform component remains (consistent formula q=0). The full comparison probabilities of any two fixed L labels use exactly this same mixture. The factor q also equals the actual P(e<max L coordinate), but no fixed max L label is needed here.
+
+## 2. Robust fixed comparisons
+
+For any fixed incomparable x,y in L, let s0=|2Pr_{uniform L}(x<y)−1|. Signed skew under the t-weighted component lies in [−1,1]. Hence in the original full P,
+ |2Pr_P(x<y)−1| ≤ (1−q)s0+q.
+Consequently if s0<1/3 and q≤(1/3−s0)/(1−s0), the same FIXED actual pair is balanced in P. This does not presume that the t-weighted component is symmetric or that an actual automorphism of L extends to e or the full poset.
+
+A particularly useful exact structural case is uniform L possessing a fixed probability-1/2 pair (e.g. two real labels swapped by an internal order automorphism, including actual internal twins). Then s0=0 and q≤1/3 suffices, equivalently μ≤R/4. Since R≥3 from the true i-first-gap mark, the whole range μ<2/3 left open by lp is inside this robust-symmetry guard whenever such a pair exists in L (indeed μ≤3/4 suffices). This is a complementary theorem, not a claim that any L necessarily has a symmetric pair.
+
+If an actual internal automorphism also preserves L_e, then it preserves t(λ), and its relevant pair remains exactly 1/2 under both components and hence in full P without a numerical μ restriction. More generally true order-symmetry of the last-L_e suffix statistic suffices.
+
+## 3. Limits and use
+
+For no-balance one may now infer that, in the small μ regime, L cannot contain any internal exact-half comparison orbit unless some other stated assumption fails. This is a restriction on the actual support geometry, not a complete small-μ closure. An internal L pair with probability near a 1/3 endpoint is not necessarily robust under the marginal tilt; the preceding quantitative condition is essential. Nor can one treat every true L word as equal in the original full law: its exact weight t+R/2 is what derived the mixture bound. No new source count.
+
+
+# 1205lr — singleton e omission, recursive true lower chain spectrum
+
+Same actual empty-side unique-cross graph and genuine lower marginal of ln/lq. Arbitrary Q b, true upper supports. Let F=L\D(e) consist of exactly one actual label f. Thus L_e=D(e)=L\{f}, f incomparable e, maximal in L because L_e is an ideal. Put B0=D(f) (contained in L_e), A=L_e\B0 actual lower labels missed by f. They are genuinely incomparable f and form an upset of L_e. Let a=|A|. We retain all actual B0/A partial support and suppose A is a true chain a1<...<aa for the rank theorem. No claim A necessarily chain.
+
+## 1. Nested exact BASE spectrum and link to μ
+
+Fix a genuine linear-extension word of the induced poset L_e. Let m be the number of A labels after the last actual B0 label (m=a if B0 empty, m=0 if latest B0 is last). Because f has no successors within L_e, its placements are exactly the m+1 weak slots after its last actual predecessor. Thus the actual number of L words per L_e word is m+1, and exactly one has f last. The statistic t from ln (number of F labels after last L_e) equals1 only in that last placement, else0. With η=E_{uniform L_e} m, the exact true but BASE mean μ=E_{uniform L}t therefore satisfies
+ μ=1/(η+1).
+This uses the two nested true base distributions correctly; the actual fuller L order marginal is instead weighted by t+R/2, as in lq.
+
+By lq, in the ORIGINAL full P the relative L∪{e} orders have weight1 for every legal e placement before last L, and weight R/2 for e after all L, with R=B/A∈[3,b+4] from the full upper volume law. For one fixed L_e word and each legal f placement except f-last (m placements), e must be last since e follows all L_e. Its weight is R/2. For f-last, there are exactly two possible e placements relative to L: immediately between the last L_e and f (weight1), or after f (weight R/2). Thus the full lower marginal total weight for this L_e word is (m+1)R/2+1. This is exact from original coordinate/Gamma integration; no uniform full L or L_e assumption is imposed in the original marginal.
+
+## 2. Actual fixed rank pair with f
+
+Assume A actual chain in L_e and denote its fixed kth rank by a_k. Within a particular true L_e word, a_k in the suffix after final B0 precisely if k−a+m>0, with that positive relative rank. Exactly that many f placements precede a_k, all nonterminal (each with weight R/2, the only possible e order last). In other L_e words f cannot precede a_k. Consequently in the FULL original poset,
+ Pr(f<a_k)=E_{uniform L_e}[(k−a+m)_+]/(η+1+2/R).        (1)
+All actual original weights enter this derived ratio, even if B0 and A nonordinal. Successive changes of the numerator as k increases by one, including from k0, are at most1. The last probability is η/(η+1+2/R).
+
+If η≥5/6 (equivalently μ≤6/11), a fixed balanced pair exists. For η∈[5/6,2], the last probability is at least η/(η+5/3)≥1/3 using R≥3, and no more than η/(η+1)≤2/3, hence f,a_a balanced directly. For η≥2, last probability ≥1/3 and denominator≥3, so the consecutive jump bound ≤1/3 gives a fixed first crossing balanced pair. In particular the simpler η≥2 (μ≤1/3) guard works by rank sweep, and the interval argument permits a substantial overlap with the upper-price threshold.
+
+For the actual D9 three-name out-fork Q, if both leaf omissions≤4, lo with μ≥1/2 and the present μ≤6/11 chain-A theorem cover every μ whenever F={f} and A is an actual chain. There is no assertion that d=1 automatically makes A a chain. If a=0, η=0, μ=1, so lp covers the entire actual out-fork (even leaf size5). More generally if D(f)<A is a true ordinal split (all B0 below all A), η=a integer; nonempty true chain A then has η≥1 and the present theorem applies regardless the actual upper-leaf omission sizes. These are genuine lower-shape complements.
+
+## 3. Actual module alternative
+
+If A is not a chain but the true ordinal split B0<A holds, A is a genuine common-outside-support module IN THE FULL P: every B0 label below every A, f incomparable with every A (by definition), e above every A (A⊆L_e=D(e)), and every remaining name outside L∪{e} above every L label, thus above every A. Consequently substitution of internal linear extensions of A in their original positions preserves all actual external orders and gives exactly uniform internal LE marginal. Any known balanced internal pair of A transfers (e.g. a≤6 by the small genuine module theorem la; D9 gives a≤8 because f also incomparable e). This alternative requires the actual true ordinal split, not an apparent slot order in one word.
+
+Without actual chain A or this genuine module property, the rank formula may not yield a fixed rank sweep, and no blanket d1 theorem is asserted. For size-five leaf omission range, lp covers μ≥2/3 and (1) covers e.g. μ≤6/11; the possible interval between still requires additional actual support information unless the stated ordinal or other mechanisms apply. No source count.
+
+
+Independent audit: each actual preterminal legal gap for e contributes the same raw factor A because it is independent of the genuine right law, and terminal contributes B/2. In the singleton omission case the m+1 true f insertion slots yield exactly one f-terminal order, so μ=1/(η+1), while the actual original lower word law still carries the terminal bonus. The exact rank comparison denominator η+1+2/R and its threshold η≥5/6 check. The ordinal module alternative holds only for actual common outside supports. Neither theorem asserts the lower-gap case for all outforks. No source count.
