@@ -4497,3 +4497,153 @@ because difference denominator−24(k+1)=4k²−6k−4=2(2k+1)(k−2)≥0. Thus 
 
 ## Scope
 Uniform circular order does arise from an antichain's uniform linear extensions, so do not state it cannot arise from a poset. The counterexamples are to a variance-sharp MGF inequality for arbitrary abstract circulation vectors under uniform circular law; they do not contradict 1/3–2/3 or an extra poset-specific structural MGF theorem that imposes other hypotheses. Do not claim exhaustive violation classification beyond stated examples (several length/weight families remain undecided by local cumulant). Three positive statements are genuine global all-t subclasses; no actual poset/conjecture result or coverage. All corrections are nonfatal to substantive results.
+
+
+## Near-lower actual full-R subset clamp, guarded detours and abstract cut divergence
+
+一、严格适用域、原始权重与核心结论
+
+在下列全部真实设定下（有限偏序集 P，n >= 4 元真实反链 B = B_0 U B_1，|B_0| = n_0 >= 1，|B_1| = n_1 >= 1，B_0 共有严格下集 D，B_1 共有严格下集 D U {p}，pred(p) subseteq D，p || B_0，B 内各元最大不可比度 <= Delta，A = Delta - n + 2；若无平衡对则 > 2/3 多数定向为固定传递竞赛图 q_1 -> ... -> q_n，边权在条件化前仅由固定强序与 (B_0, B_1) 划分决定，总权 W > 0 时需满足加权和 > W/3），本回复在完全保留原偏序集真实恢复权重与真实外序混合测度的前提下，建立以下三个解析定理：
+
+1. 定理 1（保留全体 B 未冻结的 B_1 子链定理，无交错模式限制）：
+   仅对 B_1 内部固定强序子链 P_1: y_1 -> y_2 -> ... -> y_{n_1} 的 n_1 - 1 条边赋权 1（其余边赋权 0），但在条件化时保持全体 B = B_0 U B_1 未冻结（而非像朴素最大组界那样把 B_0 放入外词）。因 B_1 subseteq R 恒成立（P_1 零跨割）且 R 中全体元素帽均 <= A = Delta - n + 2（减去全部 n 而非仅 n_1），对任意 n_1 >= 2、整数 m_1 in {1, ..., n_1} 及满足 alpha(1 + L_1 - log alpha) <= 2 - exp(-L_1) 的 alpha in (0, 1]（beta = 1 - alpha + alpha log alpha，L_1 = log((A + m_1)/(m_1 + 1))），在真实原混合测度下恒有
+     (1/(n_1 - 1)) sum_{j=1}^{n_1 - 1} m(y_j, y_{j+1}) <= beta + (alpha L_1 + (m_1 - 1)(1 - beta)) / (n_1 - 1).
+   由此导出：
+   - 显式大 n_1 线性界（对全部 n_1 >= 20 严格成立，取 alpha = 0.366, L_0 = 3.364）：
+       Delta <= n + 2.555 n_1 - 23  ==>  B 必含平衡对。
+     特别地，对平衡划分 n_0 = n_1 = n/2（n >= 40），直接给出 Delta <= 2.277 n - 23（远超 NEON1-003 的 1.103 n 及朴素最大组界 3 max(n_0, n_1) - 5 = 1.5 n - 5）。
+   - 显式有限 n_1 阈值（m_1 = 1）：
+     n_1 = 3 (平衡 n=6): A <= 3, Delta <= 7；
+     n_1 = 4 (平衡 n=8): A <= 5, Delta <= 11 (1.375 n)；
+     n_1 = 5 (平衡 n=10): A <= 8, Delta <= 16 (1.600 n)；
+     n_1 = 6 (平衡 n=12): A <= 12, Delta <= 22 (1.833 n)；
+     n_1 = 8 (平衡 n=16): A <= 19, Delta <= 33 (2.062 n)；
+     n_1 = 10 (平衡 n=20): A <= 27, Delta <= 45 (2.250 n)。
+   - 推论（全划分一致阈值）：因 B_0 本身在原 P 中已具相同下集 D，若在条件化前按组大小择一选取 P_1 或 P_0（后者冻结 P \ B_0，给出 Delta <= 3.555 n_0 - 23，n_0 >= 20），则对全部 n >= 50 及任意非空划分 (n_0, n_1)，在交点 n_0 / n = 3.555 / 6.110 ≈ 0.5818 处统一保证：
+       Delta <= 2.068 n - 24  ==>  B 必含平衡对。
+
+2. 定理 2（零跨割交错绕行路径 P_det，小 n_1 严格超越 P_1）：
+   利用固定强序中 B_0 与 B_1 的交错模式：设沿 B_1 链 y_1 -> ... -> y_{n_1} 的 n_1 - 1 个间隙中，有 q 个间隙 (y_i, y_{i+1}) 内至少落入一个 B_0 元素。将每个交错间隙的直连边 y_i -> y_{i+1} 替换为二边绕行 y_i -> x_i -> y_{i+1}（或该间隙内多个 B_0 元并联绕行的任意固定凸组合），得到总权 W = n_1 - 1 + q 的固定边权图 P_det。
+   我们证明：对任意 S subseteq B_0 及任意 h_x in R（无需截断 B_0、完全不依赖 S 侧跨度 L_S），二边绕行恒满足精确无跨度上界
+     m(y_i, x | S) + m(x, y_{i+1} | S) <= max(0, 2(1 - exp(-(h_{y_{i+1}} - h_{y_i})/2))).
+   从而在 m_1 = 1, L_1 = log((A+1)/2) 下，只要 alpha L_1 <= 2 beta（且 q < n_1 - 1 时 alpha(1 + L_1 - log alpha) <= 2 - exp(-L_1)），即得
+     (1/W) sum_{e in P_det} w_e m(e) <= beta + alpha L_1 / (n_1 - 1 + q).
+   当 n_1 in {2, 3, 4} 且 q = n_1 - 1 时，P_det 严格超越 P_1：
+     n_1 = 2, q = 1 (平衡 n=4): A <= 2, Delta <= 4（P_1 仅得 Delta <= 3）；
+     n_1 = 3, q = 2 (平衡 n=6): A <= 4, Delta <= 8 = 1.333 n（P_1 仅得 Delta <= 7）；
+     n_1 = 4, q = 3 (平衡 n=8): A <= 6, Delta <= 12 = 1.500 n（P_1 仅得 Delta <= 11）。
+
+3. 定理 3（任意固定加权图的散度跨割精确刻画）：
+   对固定强竞赛图 q_1 -> ... -> q_n 上任意非负边权 w_{uv} >= 0，记顶点净出度（散度）delta_w(u) = sum_{v: u->v} w_{uv} - sum_{v: v->u} w_{vu}。则对任意真实划分 (S, R)（S subseteq B_0, R = B \ S supseteq B_1），有向跨割贡献恒等于散度和：
+     Cut_w(S, R) := sum_{u in S, v in R, u->v} w_{uv} - sum_{v in R, u in S, v->u} w_{vu} = sum_{u in S} delta_w(u).
+   因此，Cut_w(S, R) <= 0 对一切 S subseteq B_0 成立，当且仅当 delta_w(u) <= 0 对一切 u in B_0 成立。特别地，记 B_0^- = {x in B_0 : x -> y_1} 为位于 B_1 首元之前的前缀，因 sum_{u in B_0^-} delta_w(u) = sum_{u in B_0^-, v notin B_0^-} w_{uv} >= 0，任何要求全 S 非正跨割的固定权图必须对 B_0^- 的全部关联边赋权 0；而在 B_1 U B_0^+ 上，P_det 恰满足对全部 u in B_0^+ 有 delta_w(u) = 0，实现全 S 恒零跨割。
+
+二、完整自含解析证明
+
+（一）定理 1 的证明
+1. 固定边权：仅由全局固定强序 q_1 -> ... -> q_n 抽出 B_1 上的诱导全序 y_1 -> y_2 -> ... -> y_{n_1}，令 P_1 的 n_1 - 1 条边权均为 1，其余边权为 0。若 B 无平衡对，则每条边 m(y_j, y_{j+1}) > 1/3，故总和 > (n_1 - 1)/3。
+2. 真实外词条件化：按上述真实守卫冻结最后一个 D 元之后的外词（保留 p）并按真实插在 p 之前的子集 S subseteq B_0 条件化，记 R = B \ S。
+   - 若 p 已出现在最后一个 D 元之前，则全体 B 同批释放（等价 S = emptyset, R = B），每个 v in R 的可用帽 c_v <= A = Delta - n + 2。
+   - 若 p 为第 t >= 1 个保留外标，则因 p < B_1 恒有 B_1 subseteq R；每个 y in B_1 的 p 后帽 b_y <= A - t + 1 <= A，每个 x in R \ B_1 = B_0 \ S 的 p 后帽 a_x - t <= A - t < A，且因所有 v in R 均确实插入在 p 之后，每个 v in R 至少有 1 个可用槽位，故 1 <= c_v <= A 对全体 v in R 成立。
+3. 有效对数长度与子集向上截断引理：
+   将 R 中元素按帽值升序排为 1 <= c_{(1)} <= c_{(2)} <= ... <= c_{(|R|)} <= A。在 R 的均匀恢复下，有效对数长度为
+     h_{(i)} = sum_{r=1}^{i-1} log((c_{(r+1)} + r) / (c_{(r)} + r)),
+   满足对任意 u, v in R 有 m(u, v | ext, S) = f(h_v - h_u)，其中 f(d) = sgn(d)(1 - exp(-|d|))。
+   设 B_1 的 n_1 个元素在 R 排序中的下标为 1 <= i_1 < i_2 < ... < i_{n_1} <= |R|。任取整数 m_1 in {1, ..., n_1}，将 B_1 中最小的 m_1 - 1 个元素向上截断至 h^* := h_{(i_{m_1})}，即令 h~_y = max(h_y, h^*)。
+   因 i_{m_1} >= m_1，且对任意 r >= m_1 与 c_{(r+1)} >= c_{(r)} 函数 r |-> (c_{(r+1)} + r)/(c_{(r)} + r) 单调递减，故截断后 B_1 上的剩余跨度满足
+     h_{(i_{n_1})} - h_{(i_{m_1})}
+       = sum_{r = i_{m_1}}^{i_{n_1} - 1} log((c_{(r+1)} + r) / (c_{(r)} + r))
+       <= sum_{r = i_{m_1}}^{i_{n_1} - 1} log((c_{(r+1)} + m_1) / (c_{(r)} + m_1))
+       = log((c_{(i_{n_1})} + m_1) / (c_{(i_{m_1})} + m_1))
+       <= log((A + m_1) / (m_1 + 1)) =: L_1.
+   （可见 R \ B_1 中的额外元素只会增大 i_{m_1}，从而只能进一步收紧跨度。）
+4. 沿 P_1 的逐边估计与伸缩求和：
+   取 alpha in (0, 1]，beta = 1 - alpha + alpha log alpha，满足 alpha(1 + L_1 - log alpha) <= 2 - exp(-L_1)，从而对所有 |d| <= L_1 有 f(d) <= alpha d + beta。
+   考察 P_1 的每一条边 y_j -> y_{j+1}：
+   - 若 y_j 未被截断（h~_{y_j} = h_{y_j} >= h^*）：
+     * 若 y_{j+1} 未被截断，则 h_{y_{j+1}} - h_{y_j} = h~_{y_{j+1}} - h~_{y_j} in [-L_1, L_1]，故 m(y_j, y_{j+1}) <= alpha(h~_{y_{j+1}} - h~_{y_j}) + beta；
+     * 若 y_{j+1} 被截断（h_{y_{j+1}} < h^* = h~_{y_{j+1}}），由 f 严格递增得 f(h_{y_{j+1}} - h_{y_j}) < f(h~_{y_{j+1}} - h~_{y_j}) <= alpha(h~_{y_{j+1}} - h~_{y_j}) + beta。
+   - 若 y_j 被截断（h_{y_j} < h^* = h~_{y_j}）：因 h~_{y_{j+1}} >= h^* = h~_{y_j}，故
+       m(y_j, y_{j+1}) <= 1 = beta + (1 - beta) <= alpha(h~_{y_{j+1}} - h~_{y_j}) + beta + (1 - beta).
+   因 P_1 为简单路径，m_1 - 1 个被截断的 B_1 元素各自至多有 1 条出边。逐边相加得
+     sum_{j=1}^{n_1 - 1} m(y_j, y_{j+1} | ext, S)
+       <= alpha(h~_{y_{n_1}} - h~_{y_1}) + beta(n_1 - 1) + (m_1 - 1)(1 - beta)
+       <= alpha L_1 + beta(n_1 - 1) + (m_1 - 1)(1 - beta).
+   该上界与具体外词、t 及 S 无关，对真实原混合测度取期望即得相同的无条件上界。
+5. 显式参数核验（n_1 >= 20）：
+   取 alpha = 0.366，L_0 = 3.364，则
+     beta = 1 - 0.366 + 0.366 log(0.366) = 0.26612537...,
+     alpha(1 + L_0 - log alpha) = 1.96509863... <= 1.96540340... = 2 - exp(-L_0),
+     c = (1/3 - beta)/(1 - beta) = 0.09157963...,   D_0 = alpha L_0 / (1 - beta) = 1.677703...,
+     exp(L_0) - 1 = 27.90457826...,   c * (exp(L_0) - 1) = 2.55549088...
+   对任意 n_1 >= 20，取 m_1 = floor(c(n_1 - 1) - D_0) + 1 >= 1（因 c*19 - D_0 = 0.0623 > 0）。
+   则 (m_1 - 1)(1 - beta) + alpha L_0 <= (1/3 - beta)(n_1 - 1) 自动成立；且由 m_1 > c(n_1 - 1) - D_0，只要
+     A <= 2.555 n_1 - 21 <= (c(n_1 - 1) - D_0)(exp(L_0) - 1) + exp(L_0) < m_1(exp(L_0) - 1) + exp(L_0),
+   即有 (A + m_1)/(m_1 + 1) < exp(L_0)，从而 L_1 < L_0 且总分 <= (n_1 - 1)/3，矛盾。代入 Delta = n + A - 2 即得对全部 n_1 >= 20 成立 Delta <= n + 2.555 n_1 - 23。
+
+（二）定理 2 的证明（二边交错绕行引理）
+考察任意前向三元组 y_i -> x -> y_{i+1}（y_i, y_{i+1} in B_1, x in B_0），记 a = h_{y_i}, b = h_{y_{i+1}}, d = b - a。
+- 情形 1（x in S）：因 y_i, y_{i+1} in B_1 subseteq R，必有 m(y_i, x | S) = -1 与 m(x, y_{i+1} | S) = +1，故和为 (-1) + (+1) = 0。
+- 情形 2（x in R_0 = B_0 \ S）：三者同在 R 中，记 z = h_x in R，和为 F(z) := f(z - a) + f(b - z)。
+  * 若 b >= a：
+    - 当 z in [a, b]，F(z) = 2 - exp(-(z-a)) - exp(-(b-z))，由 AM-GM 得 exp(-(z-a)) + exp(-(b-z)) >= 2 exp(-(b-a)/2)，故 F(z) <= 2(1 - exp(-d/2))；
+    - 当 z < a，F(z) = -(1 - exp(-(a-z))) + (1 - exp(-(b-z))) = exp(z)(exp(-a) - exp(-b)) <= exp(a)(exp(-a) - exp(-b)) = 1 - exp(-d) <= 2(1 - exp(-d/2))；
+    - 当 z > b，F(z) = (1 - exp(-(z-a))) - (1 - exp(-(z-b))) = exp(-z)(exp(b) - exp(a)) <= 1 - exp(-d) <= 2(1 - exp(-d/2))。
+  * 若 b < a：
+    - 当 z in [b, a]，两项皆负，F(z) < 0；
+    - 当 z < b < a，F(z) = exp(z)(exp(-a) - exp(-b)) < 0；
+    - 当 z > a > b，F(z) = exp(-z)(exp(b) - exp(a)) < 0。
+综合两种情形，对一切 S subseteq B_0 与一切 z in R 恒有
+  m(y_i, x | S) + m(x, y_{i+1} | S) <= g(d) := max(0, 2(1 - exp(-d/2))).
+现在验证线性上界 g(d) <= alpha d + 2 beta（|d| <= L_1）：
+- 对 d >= 0，函数 d |-> 2(1 - exp(-d/2)) 严格凹，在 d_0 = -2 log alpha 处的切线恰为 alpha d + 2(1 - alpha + alpha log alpha) = alpha d + 2 beta，故对一切 d >= 0 恒有 g(d) <= alpha d + 2 beta；
+- 对 d in [-L_1, 0]，g(d) = 0，故 g(d) <= alpha d + 2 beta 成立当且仅当 -alpha L_1 + 2 beta >= 0，即 alpha L_1 <= 2 beta。
+沿 P_det（m_1 = 1，不截断）将全部 n_1 - 1 - q 条直连边与 q 条二边绕行相加，h_{y_i} 完全伸缩，得
+  sum_{e in P_det} w_e m(e | ext, S) <= alpha(h_{y_{n_1}} - h_{y_1}) + beta(n_1 - 1 + q) <= alpha L_1 + beta W.
+对小 n_1 显式验证（W = n_1 - 1 + q, L_1 = log((A+1)/2)）：
+- n_1 = 2, q = 1 (W = 2), A = 2：L_1 = log(3/2) = 0.405465...，取 alpha = 0.50，beta = 0.153426...，alpha L_1 = 0.202733 <= 2 beta = 0.306853，总分 = 0.509585 <= 2/3。
+- n_1 = 3, q = 2 (W = 4), A = 4：L_1 = log(5/2) = 0.916291...，取 alpha = 0.43，beta = 0.207093...，alpha L_1 = 0.394005 <= 2 beta = 0.414186，总分 = 1.222376 <= 4/3。
+- n_1 = 4, q = 3 (W = 6), A = 6：L_1 = log(7/2) = 1.252763...，取 alpha = 0.388，beta = 0.244661...，alpha L_1 = 0.486072 <= 2 beta = 0.489322，总分 = 1.954038 <= 2。
+若对同一交错间隙内的多个 B_0 元素并联取凸组合，按凸性上界完全相同。证毕。
+
+（三）定理 3 的证明
+对任意 S subseteq B_0 与 R = B \ S，展开 sum_{u in S} delta_w(u)：
+  sum_{u in S} delta_w(u)
+    = sum_{u in S, v in S} (w_{uv} - w_{vu}) + sum_{u in S, v in R} (w_{uv} - w_{vu})
+    = 0 + sum_{u in S, v in R, u->v} w_{uv} - sum_{v in R, u in S, v->u} w_{vu}
+    = Cut_w(S, R).
+若要求对每个抽象子集 S ⊆ B_0 都成立（并非说每个单点集在某个真实外序中可行），则以单点集 {u} 检验，Cut_w(S, R) <= 0 对全部 S subseteq B_0 成立当且仅当 delta_w(u) <= 0 对全部 u in B_0 成立。又对前缀 B_0^- = {x in B_0 : x -> y_1}，因固定强序为全序，不存在从 B \ B_0^- 指向 B_0^- 的前向边，故 sum_{u in B_0^-} delta_w(u) = sum_{u in B_0^-, v notin B_0^-} w_{uv} >= 0，由此立得当 delta_w(u) <= 0 (all u in B_0) 时 B_0^- 关联的所有边权必为 0：前缀无从补集流入，逐点非正散度迫总散度及对补集出流均为零；删去前缀中最早顶点再递推，内部边权也皆为零。此必要性只针对所有抽象子集的要求，不针对某一真实可行子集族或其混合权。证毕。
+
+
+
+# NEON-4-005 independent audit — true full-R subset clamp, guarded detours, abstract cut characterization
+Independent mathematical audit. Core theorems1–3 mathematical PASS, with physical-feasibility clarification for Theorem3 and elementary prefix DAG induction. No originality/novelty claim and no historical source-grade implications.
+
+1. Actual conditional law. Same near-lower scope as NEON1-003. Freeze true prefix after last D and true residual exterior word retaining p, then actual S⊂B0 restored before p. B1⊆R=B\S always. R restorations have exact true equal-lower uniform law with caps 1..A=Δ−n+2 (not Δ−n1+2). True multiplicity is product of pre/post sorted cap counts as previously independently checked. If p already in prefix,R=B,S empty. The actual positions of all B0 outside S remain un-frozen, hence effective rank order for R includes all those marks: pair margin f(h_v−h_u), f(d)=sgn(d)(1−exp(−|d|)). h consecutive differences exact previous NEON2-003 true nested Gamma proof. No joint independence of effective surrogates. All weighted edges chosen once from original strong total order, not conditional S.
+
+Theorem1 subset clamp exact: pick original strong B1 chain. In physical effective sorted R, ith B1 index i_j≥j. Clamp only bottom m1−1 B1 h values to h_(i_m). Each ratio (c_(r+1)+r)/(c_(r)+r) nonincreasing in r, so remaining B1 spread ≤log((A+m)/(m+1)). Extra R marks do not invalidate shift or count. Unclamped-source edges obey tangent bound even when target clamped up. Clamped-source edge has new potential increasing/nonnegative difference and incurs penalty≤1−β. Each at most one outgoing on fixed simple path. Sum telescopes true B1 endpoints, gives exactly printed bound. This works without conditioning B0 into an exterior word.
+
+Finite thresholds independently checked (n1,A,alpha,phi endpoint upper, path upper):
+(3,3,.7,−.06512451,.58585811<2/3);
+(4,5,.66,−.00734236,.92236354<1);
+(5,8,.584,−.00128966,1.28595357<4/3);
+(6,12,.525,−.00017026,1.66625898<5/3);
+(8,19,.467,−.00210680,2.31720558<7/3);
+(10,27,.43,−.00086964,2.99863049<3).
+All rational alpha values valid, strict. Scope Δ≥n because B0 marks incomparable with p too; T1 n1=2 A1 baseline vacuous, but new listed thresholds genuine nonempty.
+
+Asymptotic literal params alpha=.366,L0=3.364: beta≈.266125367917, phi≈−.000304772496, c=(1/3−beta)/(1−beta)≈.091579627470, D0=alpha L0/(1−beta)≈1.677703447122, K=exp(L0)−1≈27.904578263679, gain cK≈2.555490882099>2.555. Exact c*19−D0≈.062309474811>0. Intercept −cK−D0K+exp(L0)≈−20.466519761868>−21. m=floor(c(n1−1)−D0)+1 satisfies1≤m≤n1 for n1≥20 and strict m>c(n1−1)−D0. Thus literal A≤2.555n1−21 implies A<mK+exp(L0), L1<L0, while alpha L0+(m−1)(1−beta)≤(1/3−beta)(n1−1). Hence Δ≤n+2.555n1−23 valid all n1≥20. Balanced n1=n/2 gives2.2775n−23, author conservative2.277 rounded downward valid. Can retain 2.2775 literal.
+
+All partitions n≥50: if both group sizes≥20 use max(3.555n0,n+2.555n1)−23, whose minimum over real split occurs n0/n=3.555/6.110, slope3.555²/6.110≈2.068416530278>2.068. P0 uses prior actual equal-lower B0 fixed path, same alpha,L0 proof with n0. If n0<20 then n1≥n−19 and P1 bound≥3.555n−71.545>2.068n−24 for n≥50; if n1<20 then n0≥n−19 and P0≥3.555n−90.545>2.068n−24. Thus literal uniform all split2.068n−24 validated, stronger than Δ~2n asymptotic. No claim optimal or entire near-lower Δ~3n closure.
+
+2. Theorem2 actual detour. In each original B1-adjacent interval, may replace one direct comparison by fixed two-edge path y_i→x→y_{i+1}, or a fixed convex combination of B0 intermediates. All original strong edges and W>0. If actual x∈S deterministic cross terms −1,+1 cancel; if x∈R, both comparisons actual effective f. Given d=b−a≥0, maximum over z between endpoints is2(1−e^(−d/2)) by AM-GM; outside endpoints ≤1−e^(−d)≤same. If d<0 every finite z gives negative, so upper0; S gives0 exactly. Thus g(d)=max(0,2(1−exp(−d/2))) true pointwise, no assumptions on physical B0 spread. For d≥0 tangent at −2log alpha yields alpha*d+2beta; for d≤0 need alpha L≤2beta. Direct edges use usual tangent when q<n1−1. Telescoping B1 endpoints gives score≤alpha L+beta W with W=n1−1+q. All finite fully-detoured choices independently verified:
+n1=2,A2,alpha=.5: alpha L≈.20273255<2beta≈.30685282, total.50958538<2/3;
+n1=3,A4,alpha=.43: .39400502<.41418573, total1.22237650<4/3;
+n1=4,A6,alpha=.388: .48607204<.48932204, total1.95403818<2.
+Guard q=n1−1 genuine original alternation required. Cannot generalize these finite improvements to arbitrary split order. P_det convex combination preserves W and zero cross-cut exactly.
+
+3. Theorem3 cut-divergence identity exact for any fixed nonnegative oriented edge weights, sum over S cancels internal edges. **Universal abstract requirement** Cut_w(S,R)≤0 for every combinatorial S⊆B0 iff every B0 vertex divergence≤0, by singleton test. Author sentence 'each singleton is physically legal' is generally false for a given actual P/exterior: e.g. B contains incomparable x1,x2 with common lower D empty, B1 y1,y2 above p, external u above x1 only; legal exterior word u,p forces x1 before p, so S={x2} impossible. Also p already in prefix forces S empty. Thus stated universal condition valid as robust sufficient guard, necessary only if one demands ALL abstract subsets, not if checking actual feasible S of a fixed exterior or averaging true weights. Prefix B0^- sum divergence≥0 as no incoming from complement (all edges forward), together all divergence≤0 entails zero individual and zero outgoing complement weights. Then internal prefix edges zero by induction deleting earliest vertex: no incoming and divergence0 imply no outgoing; repeat. So all incident prefix weights vanish as claimed under abstract universal guard. Each detour intermediary has divergence0 (same in/out mass), so all abstract cuts vanish for P_det. This is exact structural characterization, not actual impossibility of mixed weighted path methods exploiting feasible S or real mixture.
+
+Numerical intervals rigor: for all rational log arguments t≥1 (reciprocal if needed), log t=2Σ_{j=0}^{511}v^{2j+1}/(2j+1)+R, v=(t−1)/(t+1), 0≤R≤2v^1025/[1025(1−v²)]. Here v≤13/15 for largest log14, remainder<10^−60. For exp(3.364) use positive sum j0..60, tail≤(3.364^61/61!)/(1−3.364/62)<10^−36, reciprocal for exp negative. Exact rational outward interval rounding to10^−12 suffices for all displayed conservative brackets: e.g. phi L0 in[−.000304772497,−.000304772496], gain[2.555490882098,2.555490882099], intercept[−20.466519761869,−20.466519761867]. Finite thresholds phi/path upper rounded outward as above. No finite native poset profile enumeration.
+
+Conclusion: three core results independently valid, with precise scope and Theorem3 wording correction. New substantial cross-width structural mechanism: keeping full near-lower antichain unfrozen gives B1 subchain degree budget from all n, and universal Δ≤2.068n−24 for n≥50. Scope COMPLETE for these requested method results; unguarded stronger Δ~3n remains unresolved by this approach.
