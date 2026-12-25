@@ -4454,3 +4454,55 @@ Stronger coupled nonlinear bound: at most Q=q_L+q_U<w names have positive e_x in
 The right function is increasing convex for 0≤C<Q (derivative positive, second derivative of C²/(Q−C) positive). Averaging and Jensen under true full law yields
 M_sum ≥ (w−q_max) Cbar + (w−Q) Cbar²/(Q−Cbar), Cbar=E C_chart.
 If Cbar=Q would contradict finite M_sum (and actually C_chart<Q a.e. gives Cbar<Q). This is a scalar analytic tighter certificate in actual support regimes. For example it can replace the simpler M_sum/(w−q_max) condition, but no new small-width universal theorem asserted here.
+
+---
+
+## 1205kv — general nonempty full soft partition via actual active-tail symmetry
+
+This extends 1205kt from chains to arbitrary internal spectator groups. No degree or width bound is required once the actual graph guard holds.
+
+Fix genuine incomparable i,j with full support sets
+ D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, e||u.
+Let S be the other names incomparable with both. Assume real full partition S=P⊔Q with P,Q truly mutually incomparable, every P label following e and preceding all T, every Q label preceding u and following all L. P,Q arbitrary induced partial orders. All actual other supports retained, i.e. P may have arbitrary true predecessors in L, Q arbitrary successors in T, e any actual predecessors in L, u any successors in T. Let a=|P|,b=|Q|.
+
+**Theorem:** if both groups nonempty and a+b≥3, the whole actual poset has a balanced pair, regardless of internal P/Q orders and without Δ or width restriction. More concretely, assuming no other fixed balanced pair, i,j themselves have skew <1/3. Empty groups and a=b=1 are excluded. Therefore all real S6 nonempty/full soft splits of the single-cross graph are covered, not merely chains. Does not assert every nonordinal graph is of this form.
+
+## Actual conditional laws and active tail means, arbitrary internal order
+
+Condition on true coordinates of every L,T label in original order-polytope model (full actual weight). Let l=max L,t=min T (sentinels0,1); true L<T, l<t a.e. Components {e,j}∪P and {u,i}∪Q entirely mutually incomparable, as rigorously checked in kt, so their actual feasible region factors given all L,T coordinates. This is an exact conditional independence, not a substituted induced-subposet distribution. All true partial L/T supports remain.
+
+With A=(e−l)_+/(t−l), B=(t−u)_+/(t−l), Q_L=Pr_original(e>l), Q_R=Pr_original(u<t), the exact active angle identities remain valid for arbitrary P/Q orders:
+ E[A]=Q_L/(a+3), E[B]=Q_R/(b+3),
+ E[AB]≤min(E[A]/(b+3), E[B]/(a+3)).
+Proof: when e>l, every actual L lower support of P already satisfied, and all P share window [e,t]. Its actual uniform order-polytope volume is e(P)(t−e)^a/a!, with e(P) the true internal extension count. j independent uniform on this same interval, factor t−e. e's own fixed earlier L floors satisfied and upper t, so conditional active e density ∝(t−e)^{a+1}, giving Beta(1,a+2) for A. The internal extension count is a true constant, not an independence assumption among P labels. Mirror u<t. Left and right active variables independent conditional fixed exterior as genuine component factorization, so E[AB] exact product of conditional active frequencies divided by(a+3)(b+3); since each frequency≤1, derive stated upper without global independence. All zero event states ignored or contribute zero. Also actual i,j conditional windows normalize to [0,1−B] and[A,1], with skew nonnegative ≤A+B+AB, exactly kt; disjoint case gives 1≤A+B. Hence global fixed-pair skew is bounded by the sum of these three true expectations.
+
+## Active-tail bound from a fixed small group comparison
+
+Assume no balanced pair in the original full poset. For any one fixed incomparable pair with conditional probability ≤2/3 in BOTH directions on an active event, its unconditional true strong direction may be either, but is fixed globally; a sharper conditional probability ≤1/2 in the actual chosen strong direction forces P(active)<2/3 by
+ Pr(strong event)≤(1/2) P(active)+1−P(active),
+ and strict >2/3. We obtain the following uniform actual tail bound
+ τ(a)=2/[3(a+3)] for a=1,2,3,
+ τ(a)=1/(a+3) for a≥4,
+ such that E[A]<τ(a) when a≤3, and ≤τ(a) otherwise. Right mirror for E[B].
+
+For a=1, the sole label p has actual lower floor≤j floor, same upper t. Given e and exterior, both p,j independent uniforms with this nesting, so Pr(p<j)≥1/2 globally; under no balance its fixed strong direction must p→j. When e>l the floors coincide, conditional probability exactly1/2. Thus Q_L<2/3.
+
+For a=2 or3, if P is a chain, the kt fixed-rank sweep under no balance forces last p_a→j strongly. On active e>l its exact probability1/(a+1), so Q_L<(a+1)/(3a)≤2/3. If P is not a chain, the following complete small internal structural OR is elementary:
+- Two labels incomparable, or three-label antichain, or three-label fork/in-fork: choose a fixed actual incomparable pair exchanged by a true automorphism of the INDUCED P (for fork its two symmetric leaves; for in-fork its two symmetric branches). During active event the genuine conditional P law is uniform over its internal extensions, all its external supports already satisfied, so this fixed pair has probability1/2 in either direction there. NOT a claim of global symmetry of their actual exterior supports. Under no balance its actual global strong direction, whichever it is, implies Q_L<2/3 by the same inequality.
+- Three labels with exactly one comparable pair and an isolated label p: p is incomparable with both other P labels, so condition on e/exterior and those labels, p and j are independent uniforms with p lower floor≤j lower floor and shared upper t. Thus fixed p→j under no balance, and when e>l the conditional probability exactly1/2, again Q_L<2/3.
+These exhaust nonchain posets of size2 or3: 0 edges antichain, one edge+isolate, two comparable edges share one source/sink (fork/in-fork), or total chain with transitive third edge. No native exterior/shape sign computation. For a≥4 use Q_L≤1 directly; no internal balanced-pair theorem invoked. The right-side argument mirrors all actual conditional statements.
+
+## Final arithmetic OR
+
+Let a≤b by symmetry for bounding. With no balanced pair, the global focal skew is nonnegative and ≤τ(a)+τ(b)+min(τ(a)/(b+3),τ(b)/(a+3)), strict in contributions from either small group a≤3 or b≤3.
+- a=1,b=2: 1/6+2/15+1/30=1/3, actual STRICT smaller.
+- a=1,b=3: 1/6+1/9+1/36=11/36<1/3.
+- a=1,b≥4: 1/6+1/7+1/42=1/3, actual STRICT smaller.
+- a=2,b=2: 4/15+2/75=22/75<1/3.
+- a=2,b=3: 2/15+1/9+1/45=4/15<1/3.
+- a=2,b≥4: 2/15+1/7+2/105=31/105<1/3.
+- a=3,b=3: 2/9+1/54=13/54<1/3.
+- a=3,b≥4: 1/9+1/7+1/63=17/63<1/3.
+- a≥4,b≥4: 2/7+1/49=15/49<1/3.
+Bounds decrease with larger b within b≥4; no need native caps. Thus original i,j strictly balanced, contradicting no balance. This proof gives a whole actual full nonempty partition support theorem for arbitrary sizes ≥3 combined, whereas kq gives the stronger guarantee of the PARTICULAR original focal i,j for the saturated 3/4 split without assuming absence of other balanced pairs. The two theorems are complementary, no reuse of a conditional strong comparison. S6 every nonempty split is now covered, including 1/5 (also previously ks), 2/4,3/3. No statement about a=b=1 or empty groups, and no claim that all D9 nonordinal graphs admit this actual full partition. No new count.
+
