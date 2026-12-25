@@ -6042,3 +6042,92 @@ Indeed divide both raw expectations by E W^(r+3)=(r+3)! and use E J²=6,EJ=2,EK=
 If in the true full D9 three-label out-fork model EACH leaf has at most two actual T omissions (not merely pairwise directional omission differences), then S+h−1≤2 on every genuine T word. If h≤1, 1205le closes for any S≥1. If h=2, necessarily S=1, the exact critical calculation above closes. If h=0 the leaf conditional windows coincide. Consequently the fixed actual pair r,s is balanced, without any assumption that H=T\U(u) has size≤2, or that T has a unique minimum. This extends the earlier ky packing guard and le rank guard by a genuine integrated terminal-volume effect, not a different local price.
 
 For |H|≤3 and nonempty leaf omissions, the remaining uncovered rank case can only be S=1,h=3 (long leaf omitted all three earliest T names); cases with S+h≤4 and h≤2 now close by le and lf. If some actual words are of this critical h3 type, no separate local sign bound on good words is a global exclusion by itself. This note does NOT claim the full H≤3 out-fork family or arbitrary larger Q. No new source count.
+
+---
+
+### 1205lg — true three-omission shared-ideal donor for empty out-fork
+
+Independently audited conditional theorem. Same actual D9 unique-cross empty-P graph with Q exactly three-name out-fork q0<r,q0<s,r∥s, all Q above L and below u, all incomparable i,j,e, actual arbitrary T support. Suppose the two actual leaf omission ideals M_r,M_s within T each have size at most three and their intersection is nonempty. They are genuine downsets, both inside H=T\U(u), since both leaves precede u. Then the FIXED actual pair r,s is balanced. H itself can be larger than three, and the two omission ideals need not be nested. This complements lf (both omission counts≤2 even if intersection empty) and ky (a leaf with full T support yields an actual balanced pair under the stem hypothesis). No claim when both nonempty omission ideals of size≤3 are disjoint and one has size3, unless another mechanism applies.
+
+#### 1. Genuine bad-rank words and exact stable partition
+
+Fix a full true L∪T exterior word. As in le, S is physical gap count through earlier leaf T cap t1, h is gap count from t1 to later leaf T cap t2. The later leaf genuinely omits all S+h−1 earlier T names, so S+h≤4. If h≤1, or S≥2,h≤2, use le to bound absolute skew ≤1/3; if S=1,h=2, use lf exact u integration. The only remaining bad-rank case is S=1,h=3. In every such word, first three T labels are exactly the three omitted labels of the physically long leaf, while the short leaf supports the first T label f. By assumption there is a common omitted label among those three. Choose g to be the first T-word label missed by the short leaf; this is among those three, hence g also missed by the long leaf and by u. Move g stably to the first position of the T word, leaving all other actual names in their old relative order. This is legal: the short leaf's omitted set is a true downset in T, so every actual predecessor of g would lie in this downset and would have had to precede g in the original word, contradicting the choice of g as its first member. In particular no crossed label is an actual predecessor of g. If it were a successor of g it could not have preceded it originally. Leave the true L word unchanged and keep the same actual physical gap locations.
+
+The target first label g is missed by both leaves, target second f supports the short leaf and is missed by the long. The first three names are the same long-leaf omitted names, so target true shorter T cap is at position2, longer at position4, preserving the physical orientation of the same named pair. u's first actual T successor rank also remains unchanged (all three moved-block names omitted by u). The actual q0 cap was first T before movement (since q0<short leaf and f supports short leaf); on the target it is first if g supports q0, otherwise second because f supports it. In particular the genuine target q0 cap is exactly one of two locations, no extra support assumption. The actual i cap is first T in both words; actual left e,j caps remain the same physical ranks; the L coordinates and e lower cap are unchanged.
+
+Each realized target has at most two bad preimages: its physical short/long identity is determined by its second/fourth caps, hence any preimage has the same orientation; its first label g must have been at position2 or3, and moving it back to either position uniquely recovers the entire candidate source word. Some candidates may be illegal or fail g-selection; that only lowers the count. This is a deterministic mapping of those actual source words to actual target words, not a free choice of conditional comparison. Each target volume is used once with ALL its own real preimages, attracting n=1 or2 (or treating n=0 as a spare good word).
+
+#### 2. Exact raw debt identity for source and target
+
+Write W for the first physical gap after l=max L (translate l=0), G for the next single gap, J for the sum of the following two, so A=W+G and P=A+J. Let K=cap(u)−P, sum of k≥0 further actual unit gaps; k≤4 since u genuinely omits the first three T names and is incomparable with e,j. All these ranks hold in both source and target. Raw W,G,J,K before the common normalization are independent with shapes 1,1,2,k (zero K if k=0), because these are disjoint actual intervals of unit gaps.
+
+Define right-hand debt D−3N where D is exact integrated volume for i,u,q0,r,s, N is exact raw signed absolute skew numerator for the physically shorter leaf before the longer. Because their physical earlier/later caps preserve order under this donor and each word's conditional skew sign is fixed by it, proving summed debts nonnegative within these disjoint groups proves absolute global skew≤1/3 even if different groups have opposite physical orientations. At fixed u coordinate, given q0 position q and physical leaf upper caps a≤b (both clipped by u), their independent uniform lengths are a−q,b−q. Their volume contribution is (a−q)(b−q), signed skew numerator (a−q)(b−a). The i factor is the true length min(u,W). Root integration goes over its true actual cap clipped by u.
+
+In the source short cap and q0 cap both equal W, long cap P. By lf with total late interval J0=G+J, the exact u-integrated debt is
+ B_s=W⁵/15+W⁴(J0+K)/3−W³(J0²/2+J0 K).                 (1)
+
+In the target short cap is A, long P, q0 cap R equal to W or A. Both leaf caps coincide when u≤A; for u≤W, right integrated debt contribution is W⁵/15 (identical to source). For W<u≤A, skew zero, i factor W; if R=A, integrate q0 to u, giving middle debt W(A⁴−W⁴)/12; if R=W, integrate q0 to W, giving W²(A³−W³)/3−W³(A²−W²)/2+W⁴G/3. For u≥A, short cap a=A, long b=min(u,P), true q0 cap R. Set L_*=J+K, I_b=AJ+J²/2+PK = ∫_A^(P+K)b du. Put H_*=J²/4+JK/2. Direct q0 and u integration:
+ * If R=A, Q volume for fixed u is A²(b/2−A/6), signed skew numerator A²(b−A)/2, each times true i volume W. Sum late debt WA²[A L_*/3−2H_*]. Thus
+ B_A=W⁵/15 + W(A⁴−W⁴)/12 + WA²[A L_*/3−2H_*].   (2)
+ * If R=W, Q volume for fixed u is A b W−(A+b)W²/2+W³/3. Signed numerator (AW−W²/2)(b−A), each times true i volume W. Therefore
+ B_W=W⁵/15 + W²(A³−W³)/3−W³(A²−W²)/2+W⁴G/3
+       +(AW²−W³/2)(I_b−6H_*)+ (−AW³/2+W⁴/3)L_*.     (3)
+All u intervals and actual q0 cap regimes included. These are signed raw debts from genuine integration, not ratios under a changed cap reference. The formula extends through K=0 and all actual terminal sentinels.
+
+#### 3. Shared original Gamma mass and exact affine capacity
+
+For each actual L word, left e,j integrated volume is exactly W(D0+W/2), D0 actual length from last L predecessor coordinate of e (or left sentinel) to l. D0 is a disjoint physical gap sum of d unit gaps. Each of the d actual L labels after that last predecessor is incomparable to e (not predecessor by actual word, never successor because L<i and e∥i). Also i,u and all three Q labels are incomparable to e. D9 therefore gives d≤4. Raw D0 independent of W,G,J,K under the fixed true exterior word, E D0=d. All other external gap angles have no bearing after these true labels' coordinate integration. Every source and target full volume has identical homogeneous degree and identical number of raw exterior gaps; hence their common raw-to-simplex positive factor is identical across the actual words, and summed raw debts can be compared directly.
+
+The following exact affine expressions follow by multiplying (1)-(3) by W^r for r=1,2 and taking raw independent Gamma moments E W^m=m!, E G^m=m!, E J^m=(2)_m and E K=k (all debt polynomials affine K). They can also be verified immediately by substituting A=W+G,J0=G+J and ordinary binomial powers:
+ E[W B_s]=24−32k;       E[W² B_s]=336−120k;
+ E[W B_A]=168;          E[W² B_A]=1056+60k;
+ E[W B_W]=168+4k;       E[W² B_W]=1056+72k.
+This is a shared scalar affine calculation for the two actual root-cap branches, not a scan of native posets or a finite sign kernel. For repeated-source check, source has J0 Gamma(3), so E J0=3,E J0²=12. For target A and W formulas the powers of G are integrated as genuine unit moments, not folded into an independent W estimate.
+
+Group one target with all n≤2 actual bad preimages. The first radial contribution E[W(B_target+n B_s)]≥−40 uniformly on k∈[0,4], n∈[0,2]: target at least168, source coefficient 24−32k≥−104. The second E[W²(B_target+n B_s)]≥1008: target at least1056+60k and total lower affine in n, so n=0 gives ≥1056 and n=2 gives1728−180k≥1008. Combining the exact true left weight D0 W+W²/2, using its actual E D0=d≤4 (no independent target normalization), group debt is at least −40d+1008/2 ≥344>0. For n=0 the target is spare and likewise has positive debt. There is no reused donor volume: target assigned once with all its preimages and groups disjoint since targets good rank S=2,h=2, not original bad rank.
+
+Every other actual unassigned good-rank word has nonnegative debt by le or lf. Summing these actual groups and spare words gives the full pair's absolute skew numerator bound; equivalently |E skew of fixed named r,s|≤1/3. Thus a true balanced pair exists throughout the claimed graph guard.
+
+#### 4. Simpler special case |H|≤3; no donor needed
+
+If H=T\U(u) itself has size≤3, and a bad S1,h3 word occurs, the physical long leaf omits exactly three T names, hence its omitted set equals H. Therefore long leaf T cap is identical to u's T cap, k=0. The exact same u-integrated formula of lf applies for J0 shape3 directly; with r=1, numerator coefficient h(h+1)/4=3 and complementary coefficient (r+5)(r+4)/15+(r+4)h/3=2+5=7, giving skew 3/10<1/3 (r=2 only decreases). This handles that word without donors, other words by le/lf. Hence the entire H≤3 actual out-fork family is directly balanced, even disjoint leaf omissions, no unique minimum T condition. This correction is stronger and simpler than the earlier provisional H≤3 unique-min application and requires no ky nonempty assumption when stated as a leaf-pair theorem. The donor above is for the genuinely broader H possibly larger, each leaf omission size≤3 with nonempty intersection.
+
+No new source count or blanket empty-Q claim. The next uncovered support pattern in this range is disjoint omission ideals with a leaf omitted size3 and H larger than three, or larger omitted sets beyond this theorem.
+
+---
+
+### 1913 — One true crossing-exception signed donor for nested parent/children
+
+Uses 1912 exact fixed-score operator. Fix one true retained word E and the genuine parent module I_0, two disjoint children I_1<I_2, actual mutually incomparable restored names. There is exactly one exceptional name w with actual legal window K. It touches child i and parent-only slots, but does NOT touch the other child; K may also have genuine outside-parent slots. All comparisons/weights fixed and no exceptional-read term. Neither conditional pair choice nor unconditional balance is implied.
+
+Write a_j=|I_j|, m_j≥1, T=a_0+m_1+m_2. Let μ_j=(Σ_{x∈I_j}G_jx)/a_j for child-anchor score, μ_0i=(Σ_{x∈I_i}G_0x)/a_i. Let ν be the entire baseline parent numerator divided by T (the parent-anchor and parent-child linear part of the 1912 conditional J, excluding constants C). Let J0 be the entire baseline signed score. As 1912, b_l=3(total parent→child l weights − total child l→parent weights).
+
+Define actual cell sets P=K∩(I_0\(I_1∪I_2)), C_i=K∩I_i, O=K\I_0. Write p=|P|,c=|C_i|>0,o=|O|. The following are exact TRUE count ratios relative to the no-exception completion count W0:
+- w in O: 1;
+- w in P: θ=(T+m_0)/T;
+- w in C_i: θ q, q=(a_i+m_i)/a_i.
+Indeed parent denominator/count grows by one exactly when w enters parent; child count grows by one exactly when w enters that child. Parent shift already includes fixed child multiplicities, not a separately weighted artificial insertion.
+
+For any actual cell x define
+ γ(x)=G_0x+Σ_{l:x strictly before I_l} b_l
+when x∈I_0. In the child overlap x∈C_i, the baseline M_i increases by 1/2 (since t_i increases by one); later child prefix numbers increase by one, already counted in γ. Thus exact difference of fixed scores:
+- outside: 0;
+- parent-only: J(x)−J0=[γ(x)−ν]/(T+1);
+- child overlap:
+ J(x)−J0= [G_ix−μ_i]/(a_i+1)
+ + [γ(x)−ν+b_i/2 + m_i(G_0x−μ_0i)/(a_i+1)]/(T+1).
+The last term comes from the exact change of child-expanded parent cell mass, m_i[(A_0i+G_0x)/(a_i+1)−A_0i/a_i]; it must not be omitted. All quantities refer to the original actual retained E.
+
+Consequently define d_P the actual average of γ−ν over P (if empty take 0), d_C the actual average of γ−ν+b_i/2+m_i(G_0x−μ_0i)/(a_i+1) over C_i, and e_C the actual average of μ_i−G_ix over C_i. Then the exact true signed score over the whole w placement fiber is
+ J_full=J0 + θ[p d_P + q c(d_C−(T+1)e_C/(a_i+1))]/[(T+1)(o+θ p+θ q c)].
+This is a signed weighted transfer, not a maximum over w's positions. The parent/child average prices are ordinary interval sums in the actual retained E and can be bounded from genuine fixed comparison directions. The same actual w is counted exactly once.
+
+### Structural donor threshold
+If d_P≤D, d_C≤H and e_C≥E, then the child overlap compensates ALL parent-only positive increment provided
+ q c[(T+1)E/(a_i+1)−H] ≥ p D.
+If J0≤0 this closes the fixed score fiber (with any remaining exceptional-read terms separately tracked). When the bracket R=(T+1)E/(a_i+1)−H>0 and D≥0, sufficient p/c≤(1+m_i/a_i)R/D for D>0; D=0 allows all p. Thus a genuine larger child residual multiplicity multiplies the donor's count weight, rather than merely increasing a worst conditional denominator. For positive J0 the exact sufficient condition is
+ q c R−pD ≥ ((T+1)/θ)(o+θp+θ q c)J0.
+This shows the dilution cost of actual outside slots only when paying a positive base; they do not destroy a zero-base donor. The bound remains valid even when the exact signed γ terms have both signs on the overlap; use their true means. It is not an automatic inequality for arbitrary scores, and does not permit choosing favorable comparisons per slot or outer word.
+
+#### Genuine fixed-fiber example where parent-only positive increments are paid
+Retained names r1,…,r6 are not a chain in the poset; fix the true retained word r1,…,r6. Take parent x with no relations to retained names, child y with only y<r2, child z with only r5<z, and exceptional w with r3<w<r6 (and transitive r3<r6). All four restored marks x,y,z,w are mutually incomparable. This true E gives I_0=[1,7], I_1=[1,2], I_2=[6,7], K=[4,6]. The disjoint windows coexist because their retained boundary anchors need not be comparable in the actual poset. Here m_j=1, a_0=7,a_1=a_2=2,T=9, θ=10/9,q=3/2. Use the single FIXED comparison x→r5 (incomparable). Before w, true parent slots before r5 are 5+1=6, so J0=3(6/9)−2=0. If w enters parent-only cell4 or5, parent score is 3(7/10)−2=+1/10; if w enters child2 cell6, it is 3(6/10)−2=−1/5. Baseline completion count W0=9·2·2=36. Two parent-only placements have 40 completions each; the child-overlap placement has 60. Genuine signed numerator is 4+4−12=−4, total140, fixed score −1/35. The positive conditional branches are paid without changing comparison, using q=3/2 actual occupancy reinforcement. This is a fixed retained-word example, NOT a claim that this same named pair closes every other retained fiber of the poset. No new source coverage or W4/W5.
