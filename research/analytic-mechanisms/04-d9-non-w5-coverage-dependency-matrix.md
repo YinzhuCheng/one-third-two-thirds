@@ -4109,3 +4109,296 @@ All actual physical x ranks, all actual v,z,u square pairs and both unmatched st
 
 
 Exact literal source join: selected slot3, part0 indices0–28 plus three separately enumerated nested source obligations 1_012534, 2_012534, 2_015234. The 60 chart/base memberships are all distinct, 30 for each base, with no omissions, overlaps, or extra member. The prior strict80 source controls concern slots0/1/4/5, hence disjoint. This source now strict112/174 (64.37%), remaining joint62; the separate 1330 route and mother-family geometry count are unchanged.
+
+
+### Source1316 tag20 selected slot2: true cumulative H rank donor, strict complete 36 controls
+
+Actual graph x=1<z=2<u=3 and y=0<v=4,u; named strong path x→y→c→z→v→u with original q0 A→B and fixed legal J2=3S(x,y)+S(z,v)+2S(y,c)+2S(c,z). The proof is an OR on genuine physical x and actual c cap H, retaining all C′ including true optional spectator. Crucially H2 is cumulative, never an independent increment; x1 H3..5 uses independent actual nonpositive late increments with whole H2, and x≥2 uses the whole cumulative H directly. The following short actual rank identities and prefix capacity inequalities, together with independent reconstruction, replace the former bearing finite controls.
+
+#### Tag20 original1316 Slot2, H=1 actual zero-cap full analytic certificate (partial)
+
+Original true source the cited original proof, C6 literal restore audit the cited original proof. Scope selected actual zero c after y=0 before z=2, original 1→0→c→2→4→3, a→all B. Use fixed new score J=3S(x,y)+S(z,v)+2S(y,c)+2S(c,z) where x=1,y=0,z=2,u=3,v=4. All actual strong directions original; does not claim old weighted J sign. True B order x<z<u,y<v,u; no other relations. H=1 selected c actual upper cap first C″ only. This note proves entire H1 slice, not all36 original groups (H2..5 remain).
+
+##### Original literal cap law
+
+Retain all C′=C\{c} in actual exterior word, including arbitrary real optional zero spectators. c actual zero C-min, incomparable all B nonroots, above a,b; no C′ before B or c in poset. True B cap bound from Δ9, known inc a,c and internal B: [K_y,K_x,K_z,K_u,K_v]≤[6,6,6,7,5], K_y≤K_v reduces y to≤5, K_y≤K_u, K_x≤K_z≤K_u. All C′ constraints true upper cap, terminal allowed. a before C′ first but incomparable B,b; c after a,b and before cap. Fixed physical B slots and true order pi, e initial B names, H1 total Z=(e+1)(e+4)/2 via c initial insertion (j+2 options a when j B before c). For initial B name t rank r, N_{t<c}= (e+1−r)(e+r+4)/2, else0. Exact sandwich
+S(y,c)+S(c,z)=3(N_{y<c}−N_{z<c})−Z,
+so J=(3s_xy+s_zv−2)Z+6(N_{y<c}−N_{z<c}), true full a,c restoration. Every full extension counted once. No restriction on optional spectators or a/b direction.
+
+Fix true physical X chain slots x=i,z=j,u=k with i≤j≤k. Actual x/z/u order fixed, restore y,v chain with y<v and y<u. We prove each such X triple (or same u column donor among x1) negative, retaining true caps.
+
+##### x physical i≥2: direct row donor
+
+All X late. For y late, v late too, e=0,Z=2,c before y,z, so sandwich−2Z. Positive price possible ONLY literal x<y and z<v, giving 2Z=4; other words nonpositive. Freeze actual slot/relative order of v among retained X names. True y placements after x, before v/u at most h−i+1+1≤5 for physical v=h≤5; only extra internal z hole possible, x lower excluded, v/u cutoff. Restore y initial (unique y placement, valid true y<v,u). With v late, e1,Z5,N_{y<c}=3, z late Nc0. x/y reverse so J=−17 if z<v,−32 otherwise. This negative donor pays ≤4 positive y slots (≤16). If 5 possible, only i=2,h=5, max two literal v placements after z (v ties u, x earlier, z before v); each excess≤3, overall≤6. Distinct mandatory y=v physical1 word (both actual y<v initial, X late), e2 Z9,N_y<c=7 and fixed x/y,z/v both reverse, price −48. Pays both excess and leaves negative. No donor used twice (each v literal placement has its own y1, v1 separate). Thus all i≥2 rows negative without cap enumeration.
+
+##### x physical1,z physical j≥2
+
+Case v1: y must initial, actual three initial orders x y v, y x v, y v x. e3,Z14, weighted N_y<c ranks2,1,1 give9,12,12; Sxy sum−3Z, S_zv−2Z each. J sum−96, fixed mandatory donor independent other caps.
+
+For each late v literal placement (slot h≥2), y initial contributes exact +21 if z<v, −33 if v<z: two initial x/y orders e2 Z9, 3Sxy sum−27, s_zv times18, sandwich sum6(7+4)−4Z=30. If y late, e1,Z5, c before y and z, x<y actual, each y placement +10 if z<v, −5 otherwise. Let A=K_y≤5,B=K_v≤5; exact y late placements count d:
+- v before z: d=min(A,h)−1 (v is earlier y-successor than u; z not before cutoff).
+- z before v: d=min(A,h,k)−1+1_{j≤A} (first y successor v or u after z; independent z contributes extra hole exactly when inside y cap). Includes actual same-gap z/v order, y/u cutoff.
+Thus each late v literal position contributes −33−5d if v<z, or +21+10d if z<v. Number of true v placements by physical h: h<j one negative, h=j one negative and one positive (extra positive if k=j), j<h positive one plus one extra when h=k (v before/after u tie); h>k positive one and y cap still limited by u. This is exact real rank multiplicity.
+
+For fixed A, sum over actual B prefix maximized at B=1 or B=5: before j all terms negative; at j mixed but afterwards positive. If no positive allowed, v1 already negative. B=1 just−96. For B=5 with j≤5, optimize A over1..5 (allow independent expansion beyond true A≤B, safe upper). As A increases below j−1, negative count of eligible v with h≥A+1 decreases, positive count constant; hence incremental differences nondecreasing, convex there. At step A=j−1 to j when j≤5, positive contributes ordinary increase and extra z-marker jump, negative ≤5 cost from h=j only, at least one positive => nonnegative. Beyond j all negatives fixed, positives nondecreasing. Therefore maximum at A=1 or5. (If j>5 no positive branch at all.)
+
+A1 d=0 and total ≤−96−33(j−1)+21(6−j)+21I(k≤5)=63−54j+21I<0 for j≥2.
+A5 gives exact upper
+F(j,k)=−96−33(j−1)−(5/2)j(j−1)+21(6−j)+10Σ_{h=j}^5 min(h,k)+(21+10k)1_{k≤5}.
+For j≥4≤5, maximum occurs k5 (min and extra increasing k≤5, for k≥6 loses extra). Then F≤284−46.5j−7.5j², decreasing j≥4, at4 −22. j>5 all negative. For j2,3 possibly positive, at fixed u=k: expression nondecreasing for k≤5, maxima at k5 respectively161,77 by literal arithmetic F above; both sum238. For k≥6, extra absent and sum of physical h gives90,6 respectively, total96. If k2 only j2 possible, ≤161; if k3/4 less than k5 sum. Thus all positive z-late rows in each fixed actual u column have aggregate upper238, no per-j sign table. Actual K_z truncates subset; dropping all negative rows safe.
+
+##### Mandatory x,z physical1 column donor
+
+For same actual u=k≥2, z physical1 is always allowed since true K_z≥1. x,z initial with x<z. If y late,v late, actual e2 Z9, N_z<c=4 since z rank2, N_y<c=0, z<v, price J=4Z−2Z−6*4? using exact J=(3+1−2)Z+6(0−4)=18−24=−6 per true order. If y initial,v late, three actual initial orders yxz,xyz,xzy. For each literal v position relative u, rank contributions −56,+52,+4 sum0 (actual c insertion, e3). If y=v1, six genuine shuffles of x<z and y<v with actual u later, exact scores by literal digit word:
+01243 −98;01423 −128;04123 −128;10243 +64;10423 +34;12043 +16; sum−240. Thus full z1 row≤−240, mandatory, pays all late z positive≤238 in SAME true u column. No cap-specific maximum, no donor repeated. If u physical1, z/x/y all initial mandatory; v1 nine actual words scores −147,−147,−198,−198,+78,+78,+27,+30,+30 (true actual 9-word source order) sum−447. v late three rank scores−98,+64,+16 sum−18; no positive, strict. All possible actual physical X triples now covered.
+
+##### Verdict
+H1 strict original fixed J2<0 for every real outer C′ word and all actual caps, arbitrary optional spectators, complete x>=2 and x1 branches with exact true a,c weight and actual same-gap multiplicity. This is partial theorem for H1 only; H2..5 still open in this note and no original source group retired. No finite cap-profile table or old coefficient sign scan used.
+
+
+#### Tag20 original1316 Slot2, H=2 actual cumulative head-tail rank donor (partial)
+
+Companion signed/for review H1 note the cited original proof. Same true source, fixed original C6 score J=3S(x,y)+S(z,v)+2S(y,c)+2S(c,z), x=1,y=0,z=2,u=3,v=4, actual x<z<u,y<v,u, selected c actual zero Cmin. True cap K_y≤K_v≤5,K_x≤K_z≤6,K_y,K_z≤K_u≤7. Freeze actual C′ word, H=2 selected zero cap (not fixed physical placement), all optional other labels retained, exact a/c restoration. This proves cumulative H1+second-slot c increment, NOT independent h2 increment (latter can be positive). No original group grade/count, H3..5 pending.
+
+##### True rank weights
+
+For fixed actual B word and physical slots, e initial B, n2=#B at slot2, M=1+n2. Exact H2 weight Z=(e+1)(e+4)/2+(e+2)M. For initial v rank r, N_{v<c}=(e+1−r)(e+r+4)/2+(e+2)M. For actual slot2 v with rank r within that slot, N_{v<c}=(e+2)(n2−r+1) (slots after v, including terminal hole); for v later,0. These are literal a/c placement counts. Exact score J=(3s_xy+s_zv−2)Z+6(N_y<c−N_z<c). All same-slot literal orders included.
+
+Fix actual X chain physical x=i,z=j,u=k. Restore y,v chain before actual u, y cap≤v cap, both≤5. All reasoning below fixed outer C′, no local majority assumptions.
+
+##### x≥2: true early-y donor
+
+If i≥3, positive y after x necessarily y,v≥3; all X/c2 before comparands (c before y,z), e0,M1,Z4, only z<v score +8, at most four y holes (physical3..5 plus z marker) per fixed v literal position. Restore y1 and y2 (both before x and before v/u); true y1 e1 Z8,N_y<c=6 gives−20 when z<v, y2 e0 Z6,N_y<c=2 gives−30. Two disjoint donor holes pay ≤32. v before z no positive. Mandatory v1,y1 negative. If actual caps smaller no missing donor whenever positive because y cap≥i≥3 and v/u later.
+
+i=2,j≥3, v late after z (v≥3): y1 e1 Z11, N_y<c=9, score−23. y2 literal immediately before x (x in same gap), e0 Z8,N_y<c=4, score−32. Same frozen v order, reserve55. Positive y2 after x score28 (N_y<c=2), positive y≥3 score12 (Z6); number latter before v/u ≤h−1 for v physical h≤5 (physical3..h plus possible independent z marker). Debt excess per v literal placement≤(12h−39)_+, only h4→9,h5→21 and one extra v/u tie ≤21, sum≤51. Mandatory distinct v=y1 actual e2 Z17, N_y<c=15, z/v reverse, J−80, pays. For v before z: y1 donor −56 if v≥3, −68 if v2 (true Z11/14,N_y<c9/12). Only positive y after x can be y2, score4 if v≥3,14 if same2 and x<y<v literal; later c before y gives negative. Paid. If v before x all sxy negative pointwise. No repeated donor.
+
+i=j=2,k≥3,v≥3: y1 donor−44 (Z14,N_y<c12,N_z<c3); y2 before x,z donor−46 (Z10,N_y<c6,N_z<c2); positive y2 between x,z +32, after z +8; y≥3 +4 each at most3 physical slots. Reserve90 covers≤52 per fixed actual v placement. v1,v2 and k2 local sums all negative; explicit genuine B word sums below (digit y=0,x=1,z=2,u=3,v=4, scores already H2 weighted):
+i=j=2,k2:
+y1,v1 −160 (04123);
+y1,v2 four words 01234−86,01243−86,01423−128,04123−128, total−428;
+y2,v2 nine words 01234−74,01243−74,01423−104,04123−104,10234+40,10243+40,10423+10,12034+16,12043+16, total−234;
+y1,v≥3 single01234−65;
+y2,v≥3 words01234−60,10234+36,12034+12,total−12.
+For k≥3 v1,y1 single04123−120; v2,y1 three 01243−65,01423−98,04123−98,total−261; v2,y2 six 01243−60,01423−84,04123−84,10243+36,10423+12,12043+12,total−168. With v≤2 y cannot later than2; k2 y≤2. These are exact actual short-word arithmetic from Z,N formula, no cap-profile table. Thus x≥2 all actual X rows negative.
+
+##### x physical1: exact z1 donor
+
+If u=k≥3, y=v1 six initial orders previously H1−240; H2 extra c slot2 always after all initial B, combined −144 (3Sxy sum−9, S_zv sum−3, sandwich−2×6=−12, factor a6) =>−384 (if u2 two c slots around u, increment−288 =>−528). If y initial,v late, three initial orders H1 sum0, extra c holes each−15 (3Sxy sum0, S_zv +3,sandwich−6, a weight5). If y late, H1 sum−6 per word. y2 extra c score +8 per slot after y, −16 per slot before y; exactly one before y, after holes 1+[v2]+[u2]. Thus combined −14+8([v2]+[u2])≤−6 except v=u=2 gives+2 per true v/u order (two), paid by actual y1 donor same v2 (already negative). y≥3 all extra−16 per c hole, negative. Hence z1 row ≤−384 for u≥3, ≤−528 for u2. If u1 mandatory all B initial v1, H1−447 +extra−189 (3Sxy−9,S_zv sum0,sandwich−18, a weight7) =−636. v late H1−18 and extra negative; y necessarily initial. True donor rows retained whenever other z rows present.
+
+##### x1,z2: exact short local rank and analytic u polynomial
+
+First u=k≥3. v1,y1 three initial x/y/v orders: H1−96 plus c slot2 before/after sole z (−15−105)=−120 =>−216. v2:
+y1, z/v two literal orders, H1+21−33=−12; extra z<v order c before z one hole+28 and after2 holes−20 each =>−12; v<z before2 holes+4,after1−44=>−36; total−60. 
+y2, z/v/y same slot2, y<v actual three orders y,z,v / y,v,z / z,y,v. H1 +10−5+10=15. Extra c four holes a weight3: first base6 + one between y,z adds18 ⇒42; second base−3 + two between adds18 each⇒24; third base6 −18 for hole between z,y⇒6. Sum72, H2 total+87.
+v≥3, freeze actual v position relative u (two if same physical k). y1 H1+21, extra c around z +28−20=8 ⇒29. y2 two literal orders y<z,z<y, H1+10 each; extra 3 holes first base6 +18 one=36, second base6−18 one=0; total H2 +56. y≥3 H1+10, extra c before z+6, after z before y−12, total4 per real y slot. Thus v≥3 all positive; expand y cap to5 since extra y positions positive (v2 y2+87). Expand v up to5 if using late positive part, v2 total27 if y2 included. So upper
+F(2,k)=−216+27+77(3+1_{k≤5})+4[Σ_{h=3}^5 min(h,k)+k1_{k≤5}]
+=107−2k²+26k for 3≤k≤5, or90 for k≥6. Smaller v cap maybe only v1 (negative) or later prefix, no larger. This is exact true worst upper, no per-cap table.
+
+If u2 all y≤2, local weighted sums:
+v1 y1 (01423−188,04123−188,10423+55) total−321;
+v2 y1 (01234−109,01243−109,01423−160,10234+98,10243+98,10423+47) total−135;
+v2 y2 (10234+58,10243+58,10423+16,12034+22,12043+22) total176;
+v≥3 y1 (01234−81,10234+90) total9;
+v≥3 y2 (10234+52,12034+16) total68.
+All direct actual Z,N rank arithmetic. Thus worst total≤−321+41+3*77=−49, regardless cap truncation.
+
+##### x1,z=j≥3: exact H2 row polynomial
+
+Fix u=k≥j and v literal slot/relative X. z,u after both c slots; N_z<c=0. Mandatory v1,y1 H1−96, extra c slot2−15 =>−111.
+For v<z (v late), y1 H1−33 plus c-late holes each +4 (two initial x/y orders, true xz/zv scores) gives −29+4 I(v physical2). y2 if legal: e1,Z=11+3I(v2), N_y<c=3(1+I(v2)), x<y and z/v reverse, so J=7+15 I(v2). y≥3 all c before y, price−8. Thus if A=K_y≥2 total for fixed v before z =−22+19 I(v2)−8(d_v−1), d_v=min(A,v slot)−1. If A1 only y1, smaller.
+For z<v, y1 H1+21 plus true c slot2 +28 ⇒49. y2 J40 (v≥3). Later y≥3 J16 per slot. If A≥2 group =73+16 d_v where d_v=min(A,v slot,k)−1+[j≤A] (actual independent z marker), else49.
+
+As H1 proof, actual v cap B prefix negative before j, mixed at j, positive thereafter, so maximum B1 or5. For B5 and A≥2, as A increases below j−1 the negative −8 eligible counts decrease and positive +16 counts constant, so convex; at j−1→j positive z-extra jump dominates lone potential negative at j; after j nondecreasing. Thus max A2 or5. A1 smaller than A2 (adding y2 positive). For j≤5 A5 dominates A2: negative added cost ≤4(j−2)(j−1), positive added reserve≥16(j−1)(6−j), and latter≥former for j≤5. If j>5 all v<z row groups negative.
+
+Hence at B5,A5, negative v slots h2..j sum −22(j−1)+19−4(j−2)(j−1), positive count 6−j+I(k≤5) with d=min(h,k), exact. Combined upper
+F(j,k)=433−75j−12j²−8k²+104k for j≤k≤5;
+F(j,k)=600−75j−12j² for k≥6,j≤5.
+For j≤k≤5 these decrease j and increase k, all positive except none missing; for j5,k≥6 formula−75, j3,4 positive. j≥6 all negative. All coefficients derived from common actual rank sum, not per-profile scan.
+
+##### Complete cumulative H2 donation across true u columns
+
+Each actual u column contains z1 donor because cap prefixes; for k≥3 donor−384. For k3..5 full potential net debt upper at all z≤k:
+D(k)=(107−2k²+26k)+Σ_{j=3}^k(433−75j−12j²−8k²+104k)−384
+=−12k³+74.5k²+211.5k−858.
+Sum k3..5 via ordinary Faulhaber =1097 (individual123,412,562; not a cap sign table). For k≥6 possible positive rows z2=90,z3=267,z4=108, net after z1−384 equals81. The actual z5 row is ≤−75 and z≥6 nonpositive.
+If no positive-containing higher u column, mandatory u1 negative all. Otherwise some actual u≥3 and z≥2 present (z1 negative), forcing under actual prefixes bottom u1,z1 and u2,z1,z2 all present, distinct from higher columns. Their reserve −636−528−49=−1213. Higher columns may safely overestimate all possible debts D(k) (positive on3..5 by displayed polynomial) plus 81 each k6/7. If K_z≤4 then never z5,u5 row +78 (from formula at5,5), remove its overestimated contribution: net possible ≤1097+162−78=1181<1213. If K_z≥5 but K_u≤5, ≤1097<1213. If K_z≥5,K_u≥6, use for each actual higher u6/7 its genuinely present z5 negative row −75 (not counted in positive net81), leaving6 each; total≤1109<1213. All donor groups disjoint (bottom u1/u2, within each k z1 and optional z5, no duplicate), and actual K0/K4 cap truncations never remove required slot1/2 donors. This is original full H2 score and exact actual prefix OR; no use of H1 donor separately in same H2 payment.
+
+Verdict independent analytic partial PASS H2 cumulative for entire real cap domain as H1. H2 increment alone can be positive (diagnostic); proof above deliberately uses actual H1+slot2 joint score, not false independent sign. H3..5 remain open, no 36 group retirement yet.
+
+
+#### Partial late-c donor (not full H3–5 closure)
+Actual tag20, same symbols/score as 1840/1841. Fix exterior word, actual x=first physical slot, c in a physical slot h≥3. Fix z physical j, u physical k≥j; q_c counts literal gaps. Each original a restoration multiplies score by e+2, e actual first-slot B labels. In every statement aggregate the genuine y/v insertions at fixed x,z,u slots; do not independently maximize actual caps across j,k.
+
+Case j=1, k≥2. Both y,v first-slot: six initial words, summed price −144 per c gap, with 1+[k=h] gaps. For v late, y first: three initial words price −15 per gap. For both y,v late, x,z are initial; c follows z, price +8 if y<c and −16 otherwise. For fixed literal v placement at physical r≥2, the number of positive y insertions per c gap is at most min(A,r,k,h)−1, where A=actual y-cap≤5. Indeed positive y must precede v,u,c, and the initial x,z cannot furnish a later insertion. Counting each c gap separately, the y-first donor and added y insertions cost at most [8(min(A,r,k,h)−1)−15]_+ per gap. There are 1+[r=k] literal v placements at r and 1+[r=h]+[k=h] c gaps before y insertion. Here a positive y insertion may split a c gap but contributes only the one order y<c; this is exactly counted by the allowed y holes for that fixed c gap. The positive coefficients for r=2,3,4,5 are at most 0,1,9,17. If k≠h then the total positive cost ≤27+17+17=61<144 (distinct ties); if k=h, ≤54+4·17=122<288. For k=1 the both-y/v-first local sum is −189, and y first/v late gives −18 per gap; no late y is legal because y<u. Thus for fixed z=1 every such late-c increment is nonpositive, with explicit strict reserve.
+
+Case 2≤j<h (c strictly after z), fixed u=k. Both y,v first: local aggregate −105 per c gap, multiplicity 1+[k=h]. For v late/y first the price is −20 for z<v and −44 for v<z. For both y,v late, a positive price can occur only when z<v and y<c; then price +6. For a fixed c gap and literal v position r, there are at most min(A,r,k,h)−1+[j≤A] legal late y insertions preceding all v,u,c (the additional hole is caused by z before v and c). Pair the positive insertions with y-first donor. For z<v the upper charge per gap is [6(min(A,r,k,h)−1+[j≤A])−20]_+. For h=3 this is zero; h=4 it is at most 4 and only r≥4; h=5 it is at most 4 at r=4 and 10 at r=5. Including actual tie at r=k (two v placements) and c gap count 1+[r=h]+[k=h], total ≤34 when k≠h or ≤68 when k=h. Both-y/v-first donor pays these bounds. The estimate deliberately drops all negative late-v classes and hence is conservative. It does not cover c-before-z or z=c-slot order; neither may be treated as nonpositive merely because this component is.
+
+Status: partial local analytic proof; no actual source group closed by this note alone. Full H1/H2 cumulative proofs separate. Next: keep actual shared caps when aggregating c-before-z debt and use same-u or same-cap reservoir.
+
+#### x=physical 1, late c in physical 3: uniform nonpositive increment with actual shared caps.
+
+Same true tag20 and price J2 as 1840–1842. A=K_y, B=K_v, Z=K_z, U=K_u, A≤B≤5, Z≤U≤7, Z≤6. Fix x=1, z=j≤k=u, v=r≤B, actual y≤min(A,k,r). Here H3 increment means restoring c in physical 3 alone, not a new score. This lemma covers every A,B,Z,U simultaneously, for x=1 only.
+
+Local coefficient identity: delete y, retain literal order x,z,u,v,c (x<z<u, y must precede both u,v, c physical 3). For late y, each allowed gap in this word contributes 3 times J2 if x alone is initial; when z or v is initial use e+2 instead, where e is actual number of initial B labels. For y first sum its allowed literal positions with x and any other initial B labels. If z,v late, y first follows or precedes x once each. If z<v, the resulting prices per c gap are +28 (c<z) or −20 (z<c). If v<z, they are +4 or −44 respectively. For late y and z,v late, the raw restored prices, in order y<c/c<y, are: c<z and z<v: (24,6); c<z and v<z: (15,−3); z<c and z<v: (6,−12); z<c and v<z: (−3,−21). These are obtained by substituting the four fixed comparison signs in J2, with e+2=3. To count the late y holes of physical t, retain the other labels in physical t in their literal order; choose the gaps before the first of u,v, and classify each as before or after c. There are no other restrictions. This gives the local coefficient vectors below as ordinary short-word expansion, independent of any cap assignment. Each vector lists contributions for y physical 1,2,...,min(5,k,r); a true cap merely truncates its prefix. In particular maxima below follow from sign of these short coefficient sequences, not from any cap-profile sign scan.
+
+Early k≤3, j≤k. For r=1 the six coefficients in order (k,j)=(1,1),(2,1),(2,2),(3,1),(3,2),(3,3) are −189,−144,−105,−288,−210,−225. For r=2 the corresponding vectors are (−18), (−30,16), (−84,21), (−30,16), (−128,18), (−84,9). For r=3 they are (−36), (−30,16), (−40,24), (−90,48,16), (−120,72,12), (−144,108,141). For r=4 or 5 they are (−18), (−15,8), (−20,12), (−30,16,0), (−40,24,0), (−12,36,48). The identity follows by choosing v before/after z and u only at tied physical slots and each c gap there, then each y gap as above; when u,z are first, actual y must be earlier than u; when z=1, the two orders x<z are fixed and y occupies the first-block gaps consistent with y<u,v. All displayed vectors are simple literal rank sums, not indexed by true caps. Their maxima over prefix lengths are the sum of the first coefficient and all positive later coefficients (all positives occur before any negatives). Thus jointly for the six rows the upper increments at successive r=1,2,3,4,5 are −1161,−294,−23,9,9. If B≥3 this early reservoir is at most −1478+9(B−3)≤−1460. If Z<3, omit j=3 and use the individual negative rows; if U<3, no later k exists. For B≤2 all these early prefix sums are negative.
+
+Late k≥4:
+* j=1: r1 is −144. r≥2 prefix maximum = −7(1+[r=3]+[r=k]), as y1 contributes −15 times the same multiplicity, y2 contributes +8 times it, y3 contributes 0 (where legal), and later y contributions are negative. Thus B≥3 row ≤−144−7(B+[k≤B]). For B≤2 row≤−144.
+* j=2: r1−105; r2 prefix (−64,9) gives −55; r3 (−40,24,0) gives −16; r≥4 maximum −8(1+[r=k]) from y1−20 and y2+12, later negative. Thus B≥3 row≤−160−8(B−1+[k≤B]); B≤2 row≤−105.
+* j=3: r1−120, r2 (−40,12), r3 (−48,63,72), r≥4 prefix vector (8,30,36,−6,−6), truncated at min(k,r), with multiplicity 1+[r=k] (at r=k=4 the last component absent). Therefore B≥3 row≤−61+74(B−3+[k≤B]); B≤2 row≤−120.
+* j≥4: first three r maxima −15,19,65, from vectors (−15),(4,15),(8,30,27). Each r≥4 before j contributes ≤31 (vector (4,15,12,−3,−3), truncated). At r=j<k, the c gap is before z, both orders v<z and z<v allowed; the y coefficients are (32,39,42,9) for r=4 or (32,39,42,3,9) for r=5. Hence ≤125. If r=j=k, the extra position v after u gives vectors (60,63,72,21) or (60,63,72,9,21); hence ≤216 or225. For r>j the only order z<v holds, and each coefficient is nonnegative; upper vector (28,24,30,12,6), doubled at r=k. This gives ≤100(1+[r=k]); if r=4 cannot be >j. These common short vector identities follow directly from the preceding gap-price rule. They are not per-cap cases: only whether the actual literal markers tie or lie before/after one another enters the expressions.
+
+Now if B≤2, the positive j≥4 row bound is 4, at most 3 such rows; j1,j2 negative pay them. If Z≤3, the j3 bound≤161 is paid by j1,j2 (if j3 exists), all late k nonpositive. Otherwise Z≥4, U≥4; the complete early k≤3 reservoir exists. For B≥3, allow all j≥4 up to min(k,6), replacing j3 by its positive part. The resulting late k upper envelope E_k(B) equals
+−304−7B−8(B−1)−15[k≤B] + (−61+74(B−3+[k≤B]))_+
++ sum over j=4..min(k,6) of (69 + sum of the above r≥4 bounds for r≤B).
+This is nondecreasing for B=3,4,5: each additional r contributes at least31 in j=4 alone, while the negative donor grows by at most30 (includes possible new u tie); j3 positive part is nondecreasing. Hence E_k(B)≤E_k(5). At B=5 the elementary sums over r≤5 yield for k=4:
+−387+161+69+216+100=159 (using exact donor expression gives −386, hence 160).
+For k=5: −386+161+(69+125+200)+(69+31+225)=494.
+For k=6 or7: −371+87+(69+125+100)+(69+31+125)+(69+31+31)=366.
+(The correct common donor values are −386 at k=4,5 and −371 at k≥6.) All four are positive. Their sum 1386<1460, so truncating U cannot increase this upper bound. The early reservoir pays every late row.
+
+This proves x=1 physical, h=3 original c increment ≤0 throughout the entire true cap domain. It is stronger than needing H2 reserve in this component. No claim yet for arbitrary x≥2 or h=4,5. No group retired.
+
+#### x=physical1, c physical h=4 or5: genuine full late increment donor
+
+Same setting as 1840–1843, actual A≤B≤5, z=j≤u=k≤7, j≤6, v=r≤B. This proves independently nonpositive increments for these two late h, only x=1.
+
+For j≥2 and c before z (h≤j), separate literal v<z and z<v. At r=1, contribution −15 for c before z. For v<z (possible r≤j), upper contribution per r is
+(4+15(min(A,r,h)−1))(1+[r=h]).
+For z<v (possible r≥j), upper per r is
+(1+[r=k])(28+6d+18p+6[A≥h]),
+where d=min(A,r,k)−1+[A≥j], p=min(A,h)−1. These follow from 1843 local prices: y1 fixed donor, all y gaps before c gain the larger positive price, and c itself contributes at most one extra y hole with baseline 6; if v<z, dropping all negative y gaps gives the first upper. At r=h=j the v<z side has two possible pre-z c gaps; z<v side one. Thus the formulas include all literal tie orders.
+
+For h≥j≥2 and c after z instead, at r=1 price −105(1+[k=h]); v<z has upper −44(1+[k=h]+[r=h, h>j]); z<v has
+(1+[r=k])(6d_h−20)(1+[r=h]+[k=h]),
+d_h=min(A,r,k,h)−1+[A≥j].
+The negative y1 donor −20 is retained; positive late y gains only +6, with at most d_h preceding all v,u,c. When h=j, the v<z order has just one c gap after z (plus u tied there if present), and the z<v order has all gaps as displayed. These formulas allow summation over every actual r prefix; all expressions increasing in A, so A≤min(k,5) suffices. Negative classes not explicitly retained are dropped, never reweighted.
+
+For j<h we can use 1842 but keep the following sharper universal reserves. If h=4,k<h, j=1 row≤−144 for k2, ≤−139 for k3 (y2.. per gap price 8d−15, only r≥3 can be positive, ≤1 each; at most five tie-weighted gaps); j≥2 rows≤−105 since d_h≤k≤3. For h=4,k=h, j1 row≤−214 (base −288, r3 debt≤2,r4≤54,r5≤18); each j2,j3≤−178 (base −210, r4 debt≤24,r5≤8). For h=4,k>h, j1≤−107 (base −144, r3≤1,r4≤18,r5≤18), j2/j3≤−71 from 1842. In all cases k1 row≤−189. For h=5, j<h and k≤4 the general 1842 negative reserve suffices; k=h, j1≤−166 (base −288, positive debt≤122), j2..4≤−142. For k>h, j1≤−83, j2..4≤−71. These are actual same-u donor bounds, not cross-cap maxima.
+
+For h=4 and j≥4, combine the displayed before/after formulas (only both when j=h), set A=min(k,5). We give common short r-prefix coefficients by actual marker position, sufficient for every true B prefix:
+j=h=k=4: the first three r terms are −225,−69,−54; r4 term≤258 and r5≤120. Hence entire prefix≤30 (first term negative; positive terms follow).
+j=h=4<k: first three −120,−25,−10, r4≤174, r5≤122(1+[k=5]); hence prefix≤141+122[k=5].
+j>h, k≥j: first four are −15,19,34,98; r5 contribution≤49 if j=6 (v<z), ≤167 if j=5<k (two v orders), ≤285 if j=k=5 (three tied orders). Thus upper totals 185,303,421 respectively. These are not actual cap profiles: each bound is a coefficient of the universal physical-r expression, obtained by direct substitution of the actual relative indices into the min/indicator formulas. Every prefix is bounded by its final sum or first term, since all positive terms follow initial negatives.
+
+If Z<4 all rows are strictly negative. Else the complete early k≤4 reservoir exists whenever there is any later u. It is at most
+−189−(144+105)−(139+105+105)−(214+178+178−30)=−1327.
+Each k=5 adds ≤−107−71−71+263+421=435, each k6/7 adds ≤−107−71−71+141+303+185=380. Dropping any positive j allowed only decreases this bound, and all three late upper totals are positive, so truncating U is safe. Total late charge≤1195<1327. If U≤4, the corresponding early rows are nonpositive in their own right, respecting actual Z prefix (omitting j4 removes nonnegative upper debt).
+
+For h=5 and j≥5 the same general expressions give:
+j=h=k=5: first four −225,−69,−54,−39, r5≤372, total prefix≤−15.
+j=h=5<k: first four −120,−25,−10,5, r5≤240, total prefix≤90.
+j=6≤k: r1..5 upper −15,19,34,49,128, total≤215.
+Again all positives follow negatives and we take a final-sum upper. If Z<5 no such j exists. Otherwise for each k>5 the actual negative j1..4 reserve ≤−83−3·71=−296 pays all except at most9 (90+215−296). Earlier k1 alone supplies −189, and at most two k>5 exist. All other j<h rows negative; j5=k=5 negative as well. Thus total strictly negative, including all real Z,U prefixes.
+
+Conclusion: for x=1, H3–H5 increments independently nonpositive (H3 separate 1843). No claim for x≥2, no source closure yet.
+
+#### x physical≥3, all H=3..5: true cumulative per-v rank envelope
+
+Same actual support and original fixed J2 as 1840–44. Fix x=i≥3,z=j≥i,u=k≥j and one literal v placement (v actual physical r≤5). Restore y with true cap A≤r and y<u. If v precedes x, all y<x, and J2 pointwise ≤−1; same if every legal y precedes x. Otherwise v after x, so the first cutoff gap at x has index p=i (there are no earlier retained markers); define s the gap index immediately before z. R=H+number of retained x,z,u,v physical≤H; B the last y legal gap in the word of these four retained names. Legal y gaps are the initial segment 1..B, since y only needs to precede u,v and its own cap. Gap1 is y physical1, and other gaps are late y. Thus R≥3,R≤9. With y removed there are R true c gaps through H, counting initial gap. With a removed too, restoration gives y1 price (e−8)(3R+2)+18m, where e=+1 if z<v and −2 otherwise, m=min(R,s). For late y gap l≥2, restoration exact price
+2(R+[l≤R])(3Sxy+e−2)+12[(m−l+1)_+−(min(R,l)−s)_+].
+Here Sxy=−2 for l≤p, +1 otherwise. This follows directly by counting the two possible initial a/c orders plus c later gaps; if y is before z, the favorable sandwich holes are exactly from y to z, cut at R; if z before y their reverse holes are counted. Define F(b)=R(b−1)+min(b,R)−1. Summing the literal initial/late y prices gives, when B>p,
+J_v=(e−8)(3R+2)+18m+2(e+1)F(B)−18F(p)+12Σ_{l=2}^B[(m−l+1)_+−(min(R,l)−s)_+].
+This is an exact original restored score, not a bound under a new probability law.
+
+If v<z then B≤6 (only x can insert an extra y hole before v; physical y cap≤5). Using m≤R, F(B)≥R(B−1), F(p)≥2R, and each summand≤R−1, we get J_v≤−48R−20+(B−1)(10R−12)≤2R−80≤−62. If B≤p instead, every y<x and J2 pointwise negative (price normalization counts actual extensions). If a tied alternative v before z has B≤p, we can still use its y1 term alone: v after x and z later, y1 exact ≤−12R−20≤−56, and remaining all negative.
+
+If z<v then B≤7 (only x,z can create extra y holes), s≤6 because z physical≤v≤5, s=j+1. The exact expression increases in s, decreases in p. At p=3,s=6 its increments in B for l≥4 are nonnegative (negative correction at most1, 4R≥12). Thus B7 upper applies, giving
+G(R)=6R²−17R−54 for R≤6, and −33R+250 for R≥7.
+For R=3,4 this is negative; for R5,6,7 it is 11,60,19; for R≥8 negative. If p≥4, subtract at least18R (F(p)−F(3)≥R): G(R)−18R<0 throughout. So only p=i=3 requires more.
+
+If s≤5, use s5; B increments nonnegative for R≤4 or R≥6 (correction at most2). For R≥6 its B7 upper is −42 at R6, then −33R+148 at R≥7. For R5,s≤4, B increments nonnegative at s4 and upper at B7 is −91. The sole remaining possibility R5,s5 cannot occur: i=3,z physical4; H3 gives R4 (only x retained at≤3), H4 gives R≥6 (x,z), H5≥7. Hence s≤5 all negative. For s6 we have z=v physical5, a genuine tie. For H3 R4, H4 R5, H5 R≥8; only H4 R5 can yield positive price, at most11 for each literal v-after-z placement. There are at most two such placements (if u also slot5), and the same true physical v slot has one v-before-z placement. That is an actual valid literal order, with y-cap restoration unchanged, and its negative reserve at least56 (by preceding v<z formulas). It pays both +11 debts. No donor is used twice.
+
+Therefore for each fixed true x=i≥3,z=j,u=k, summing all actual v placements and y restorations, cumulative H≥3..5 score is nonpositive. This is a single rank inequality, no profile scan. H1/H2 already separate. Remaining only physical x=2 for H3..5; no source group count yet.
+
+#### x physical2, all cumulative H≥3: complete actual rank envelope
+
+Same actual tag20 source, J2, notation and exact rank formula as 1845. Here x=i=2 fixed; z=j,u=k with 2≤j≤k, j≤6,k≤7. H=3..5; v=r≤B_cap≤5. This proves every fixed original X-slot row nonpositive, independently of A and B_cap.
+
+Mandatory v physical1 forces y physical1 (actual y<v). Both initial, actual unique y,v order. The H1 price is −48: initial c/a weight Z=9 and N_y<c=7, z late, hence −10·9+6·7. Every additional c gap has a weight4 and raw J2≤−4 (y,z/v relative fixed, sandwich at best +4). There are H−1+[x≤H]+[j≤H]+[k≤H]≥H≥3 such gaps. Thus this mandatory original donor ≤−96. No other v placement uses it.
+
+If v before x, every y<x and price pointwise negative. Otherwise v after x, p=2, R=H+1+[j≤H]+[k≤H]+[r≤H]∈[4,9]. Let B denote actual last y gap (not B_cap), as in 1845. If B≤p every y<x, all terms negative. If v<z and after x, even in B≤p case, exact y1 price ≤−12R−20≤−68, others negative.
+
+For v<z after x and B>p, use exact J_v from 1845 and increase s fictitiously to R or larger, yielding m=R and no negative part. B≤r+1≤6; only x creates an extra hole before v. The envelope
+Q(R,B)=−12R−20−2F(B)−18(R+1)+12Σ_{l=2}^B(R−l+1)_+
+is convex in R (negative min in F, positive parts). On [3,9], at R3 its upper is ≤−92 (sum≤3, drop −2F); at R9 it equals −308+(B−1)(88−6B), increasing for B≤6, hence ≤−48. If B≤4 it is ≤−116 at R9 and thus ≤−92 throughout. Consequently every such literal donor is ≤−48, and if r≤3 it is ≤−68 (also covers B≤p). When r=2 we can select the actual v-after-x order in its own physical slot; if j≥3 it is genuinely before z. This original donor is always present whenever any later v is legal. For r=3<j, v after x is automatic.
+
+For z<v and after x, s=j+1≤6, B≤min(r,k)+2≤r+2 (only x,z can create extra y holes before v/u). If B≤p negative. Otherwise bound with m=min(R,s):
+J_v≤L(R,B,m):=(4B−43)R+4B−36+12m+6m².
+Indeed exact formula has F(p)=R+1, F(B)≤(B−1)(R+1); drop negative part and upper count Σ(m−l+1)_+≤m(m−1)/2. L increases in B, decreases in R at fixed m. If B≥s+1 and R≥s+1, subtract at least12 from L (the term at l=s+1); if B≥s+2, subtract at least24 (two terms). These sharpenings are valid for each real B, not fictitious addition of negative terms.
+
+Now the only actual relative z slots permitting z<v are j=2,3,4,5. The following are uniform envelope evaluations, NOT individual cap-profile checks:
+
+j=2: s3, R≥5, B≤7, L≤−15R+82≤7. There are at most five literal v-after-z positions (r2..5, one extra at r=k; v<z and before x classes not charged), hence ≤35. Mandatory v1 pays.
+
+j=3: s4, R≥5, r3 requires R≥6. At r3 B≤5 gives L≤−23R+128≤−10, so discard. At r4 B≤6 gives L≤−19R+132≤37; at r5 B≤7 gives L≤−15R+136≤61. At most one of r4,r5 doubles (r=k), so total ≤37+2·61=159. If any positive positions exist then r2 exists: choose original v-after-x, before-z in slot2, donor≤−68. Along with v1 reserve96 it pays159. If actual B_cap<4, all positive positions absent.
+
+j=4: s5. At r4 either H3 gives R4,m4, L(B6)≤56, or H≥4 gives R≥7,m5. For B≤5 L≤−23R+194≤33; B6 sharpen −12 gives ≤−19R+198−12≤53. Thus r4 literal price≤56. At r5: H3 gives R4,m4,L(B7)≤76; H≥4 gives R≥6,m5. B≤6 gives L≤−19R+198≤84, B7 sharpen −24 gives ≤−15R+202−24≤88. Thus r5 literal price≤88. If B_cap=4, at most two r4 positives give≤112, paid by v1 and r2. If B_cap=5, at most one of r4,r5 doubles, total≤56+2·88=232. Actual r2 and r3 donor≤−68 each (before z); mandatory v1 ≤−96 gives exactly232, with the actual r4-before-z additional donor if needed. No reuse.
+
+j=5: s6, only r5 possible. For H3 or4 we have R=4 or5, m=R; L(B7)≤127 (substitute R=m=4,5; convex quadratic). H5 gives R≥8,m6; B≤6 L≤−19R+276≤124, B7 sharpen −12 gives ≤−15R+280−12≤148. Thus at most two literal v-after-z placements charge≤296. If any exist, B_cap=5; actual v r2,r3 negative ≤−68 each; r4 and r5-before-z negative ≤−48 each (the latter is valid same-slot alternative even if u tied). Mandatory v1 adds96, total328>296. If B_cap<5 no positive such placement.
+
+Finally j=6 makes z<v impossible (v physical≤5), so all literal classes negative. All donor slots here are actual forced legal prefix slots of v; their y restorations use the same original A-cap, and no donor is assigned twice. This proves x physical2 cumulative H3–5 for every true cap and actual fixed x,z,u row. Together 1840/1841,1843/1844,1845,1846 cover all true x slots and H1..5 for slot2, subject to root independent verification and exact original-source OR, not a count claim yet.
+
+#### Independent reconstruction: 1205kf — independent original tag20 selected slot2 full cumulative H rank audit
+
+Read 1840,1841,1842,1843,1844,1845,1846, and original source original source. Independent mathematics PASS. The full original source join is given at the end. 
+
+##### 1. Actual source and literal weights
+
+Source actual graph x=1<z=2<u=3 and y=0<v=4,u; selected actual zero c in original strong slot after y before z; true original strong path x→y→c→z→v→u, plus q0 A→all B. The new fixed score J2=3S(x,y)+S(z,v)+2S(y,c)+2S(c,z) uses only original true strong directions. It is fixed before any actual exterior word, no per-word favorable comparison. True raw upper physical cap bounds [K_y,K_x,K_z,K_u,K_v,H]≤[6,6,6,7,5,5] from1316 (safe unshifted when actual m), true K_y≤K_v≤5, K_y≤K_u, K_x≤K_z≤K_u, K_z≤6. Retain all actual C′=C\{c} incl any optional spectator, as 1856/1205ke same actual outer-gamma methodology; A positive before real first C′ and before c, A negative before all tracked. Full spectator exterior never erased, no equalized native caps. Original initial-gap factorial cancellation1234/actual selected-factor1282 preserves true literal count.
+
+For fixed actual B literal word with e initial B labels, initial c rank hole with j B labels before c contributes j+2 A restorations (one negative, j+1 legal positive A before c). Thus H1 Z=(e+1)(e+4)/2 and if t initial rank r, N_{t<c}=(e+1−r)(e+r+4)/2; if t late N=0. Every late c literal gap contributes e+2 possible A restores, independent of its later slot. For H2 add actual M=1+n2 where n2 is #B labels physically2; this gives exact cumulative Z and N formula in1841, including inside-slot2 t rank. Identity S(y,c)+S(c,z)=3(N_{y<c}−N_{z<c})−Z holds per restored word, so exact J2=(3s_xy+s_zv−2)Z+6(N_y<c−N_z<c). This validates true H1/H2 and late increments under one same law. Never treat H2 increment as independently negative.
+
+Independent replay of literal y,c gap insertions (same physical slot all legal literal orders, A count above) matches all author displayed short-head coefficients and rank price vectors at critical tied configurations. Such replay checks algebraic literal multiplicities only; analytic signs below are not inferred from a cap-profile enumeration.
+
+##### 2. H1 full actual prefix (1840)
+
+Fix true physical x=i,z=j,u=k and literal v slot/order. For i≥2, late y positive only for x<y,z<v; price4, actual positive y holes ≤h−i+2 for v physical h≤5 (only extra independent z hole, both v/u cutoffs). Restore y1 on same actual v placement gives reserve17 if z<v,32 otherwise. Only if i2,h5 there may be five holes, excess≤3, at most two actual v literal placements after z tied with u; separate true v=y1 donor price−48 pays. This donor is mandatory because all caps prefixes, and not reused; earlier negative local placements retained or dropped safely.
+
+For x1,z≥2, mandatory v1,y1 three actual initial words give−96. Each late v with y1 has price +21 if z<v, −33 if v<z; late y price +10 or−5 respectively. True y counts d=min(A,h)−1 (v before z), or min(A,h,k)−1+[j≤A] (z before v), because only independent z can supply an extra hole. v literal count includes genuine z/v order at tied j, and extra if v tied u k. Hence prefix B bound endpoints1 or5 (negative before j, single mixed j then positive). For B5, prefix A increments convex until j−1 (negative eligible count decreases, positive count constant); step from j−1 to j has actual z-marker addition on all positive branches outweighing the lone last negative addition, after j negative counts fixed. Thus max A1 or5. A1 bound 63−54j+21[k≤5]<0. A5 exact F(j,k) as author from sums of h2..j negative y slots and h=j..5 positive plus real u tie. For j≥4≤5, bound≤284−46.5j−7.5j²≤−22, as max k5; j>5 all negative. At most j2 and3 positive, common-k joint upper238 (k≤5 monotone k to5:161+77; k≥6 sums90+6=96). If j2 only, upper≤161. These are fixed actual k row sums, not native profile sign tests.
+
+For same actual u≥2, x=z1 mandatory donor: late y price−6; y1 three initial x,y,z orders with late v sum0; both y,v1 six literal orders sum−240. If u1 all x,z,y initial, nine actual B words for v1 sum−447 and late v y1 sum−18. Independent literal reconstruction confirms author head sums. Hence same-k z1 donor pays all positive z-late≤238, compulsory under actual prefix. H1 full PASS.
+
+##### 3. H2 actual cumulative H1+slot2 (1841)
+
+H2 exact weight verified §1. For x≥3 any positive late y after x,z<v has price8, at most four true holes; actual same v y1 and y2 donors−20,−30. They exist whenever positive y cap≥x≥3 and actual v/u later, and cover≤32. For x2,z≥3,v after z, actual y1 and y2-before-x donors−23,−32 reserve55. y2-after-x max28, physical y≥3 positive12 per hole, number≤h−1. Excess≤(12h−39)_+, at most h4=9,h5=21 and one extra tie21, total51; true independent v=y1 donor−80. If v before z but after x, y1 reserve≥56 (or68 when v2), positive y2 after x≤4 (or14 at tie v2), others nonpositive. If v before x all scores pointwise negative. If x=z2,k≥3 late v real y1 and y2-before-x,z donors−44,−46, pay y2 between x,z32 + after z8 + at most 3 physical late y·4=12, total52. For v≤2 or u2 short actual rank vectors from author are exact: u2, v1−160; v2 y1−428,y2−234; v≥3 y1−65,y2−12. u≥3 v1−120, v2 y1−261,y2−168. Independent literal expansion matches every aggregate; no hidden cap profiles.
+
+x=z1 mandatory H2 donor u≥3 =−384: H1 initial six sums−240, extra late c holes after initial B−144 per gap; u2 extra two gives−528. y1 late v initial-three sum0 in H1, extra−15 per gap. If y2 late, combined price−14+8([v2]+[u2])≤−6 except v=u2, +2 per two real literal v positions, paid by actual y1 donor in those same positions (otherwise negative). Later y≥3 extra price−16 plus negative H1. u1 true H2 donor−636 from−447−189, v late negative.
+
+For x1,z2,u≥3, independently reproduced real rank groups v1−216, v2 y1−60,y2+87; v≥3 adjacent actual y1+29, y2+56, later y+4 per hole. Their true prefix A/B maximum as stated gives upper107−2k²+26k for k3..5, or90 later. For u2, actual v1−321; v2 y1−135,y2+176; v≥3 y1+9,y2+68, at most3 v slots: total≤−49. For x1,z=j≥3, v1−111; prior-v-before-z each y1−29+4I(v2), y2 +7+15I(v2), later −8; positive z-before-v y1+49,y2+40,later+16 with true d_v extra z hole. B endpoints1/5 by same ordering; for B5 A1 dominated by A2, A increases below j−1 convex, z-marker jump and monotonic after j. A5 dominates A2 since negative extra ≤4(j−2)(j−1), positive added ≥16(j−1)(6−j), j≤5; j>5 entirely negative. Summing exact rank group bounds gives author's F(j,k)=433−75j−12j²−8k²+104k (j≤k≤5), or600−75j−12j² (k≥6). All short local counts matched independent literal restoration.
+
+For higher u≥3, actual z1 donor−384 for each same-k column, total possible positive net D(k)=−12k³+74.5k²+211.5k−858 at k3..5 sums1097, k≥6 at most81 after z1; actual negative z5 row−75 excluded from these positive estimates. If any nonzero higher positive-looking debt exists, true cap K_z≥2 and K_u≥3 mandate disjoint u1,z1 and u2,z1,z2, reserve−636−528−49=−1213. If K_z≤4, missing z5,u5 positive78 reduces overestimate to1181. If K_z≥5,K_u≤5 overestimate1097. If K_z≥5,K_u≥6 each actual k6/7 has genuine z5 row−75 not counted in 81, leaving6 each, total≤1109. No donor reused, no absent u/z required. Thus H2 full cumulative PASS independent of H1 sign (which is not spent again). H2 increment alone not asserted.
+
+##### 4. x1 late c increments H3,4,5 (1842–1844)
+
+For c in late physical h, original A count is e+2 with e actual initial B labels. 1843 local formula for y late and z,v late: when c<z,z<v (24,6) for y<c/c<y; c<z,v<z (15,−3); z<c,z<v (6,−12); z<c,v<z (−3,−21). y1 summed prices +28,−20,+4,−44 for corresponding z/v,c/z cases as author. Exact by fixed score and two legal initial x/y orders; at equal-slot markers use actual ordered holes before y successors u,v. This proves the underlying coefficient rule, not profile enumeration. All six early h3 vectors for each r=1..5 were independently reconstructed and agree; summed prefix maxima by r −1161,−294,−23,9,9 give ≥1460 negative reservoir for B≥3 if Z,U≥3. Individual incomplete early rows are nonpositive (including j3,k3 once actual r prefix donors included). Late k≥4 vectors in 1843 are the same rule partitioned by j relative to h3, r relative to j/k. Independent literal reconstruction confirms the stated tied cases; their sign changes warrant taking positive-prefix sum as upper. For B≤2 any j≥4 debt≤4 paid by actual j1,j2, and Z≤3 also nonpositive per late column (j3≤161 on donor≤−304). Otherwise actual full early reservoir available. Common late bound E_k(B) monotone B on3..5, since newly allowed r contributes at least31 in chosen j4 upper and donor loss≤30; j3 positive part does not decrease. At B5 true common donor values −386 for k4/5, −371 for k6/7, and late aggregate upper160+494+366+366=1386<1460. These positive upper sums can extend source count to u7,z6 but no reserve beyond actual available early columns. Thus h3 increment independently nonpositive at x1, with correct 1386 not earlier typographical159.
+
+For h4/5, 1842 late-c-after-z rule valid: z1 y/v initial donor−144 (double at u=h) with later per-c cost [8(min(A,r,k,h)−1)−15]_+ times actual v/c tie multiplicities; j≥2,z<c donor−105 (double at u=h), z<v positive cost per c gap [6(min(A,r,k,h)−1+[j≤A])−20]_+, other v<z price≤−44. Thus genuine negative reserves even if dropping negative later y. Sharper h4 k=h z1 reserve−214 from r3 debt2,r4 54,r5 18; j2/3 reserve−178 from24+8. At k>h z1 reserve−107 from1+18+18; j2/3≥71. h5 k=h z1 reserve−166 from2+18+102; j2..4 ≥142 from8+60. These counts are actual same-u capacities, no reuse. For c-before-z (j≥h), v<z y1+4 per c gap and positive y<c +15 at most min(A,r,h)−1 true holes; z<v y1+28, late base6 per y gap d=min(A,r,k)−1+[A≥j], extra18 per y before c ≤min(A,h)−1, and one extra c hole if A≥h. Both multiply exactly author v/u and c relative-marker tie count upper. The after-z additional formulas for h=j are honest signed upper keeping y1 donor and counting y-before-c holes, not discarding it. Hence all relative-r coefficients of1844 follow these fixed min/indicator formulas; reconstructed tied short orders also align.
+
+h4,j≥4 upper rows as manuscript: k4,j4 ≤30 (requires all actual negative j<4 if j4 exists), k5,j4≤263,j5≤421, k6/7 j4≤141,j5≤303,j6≤185. Early k1..4 when later debt exists true reserve≥1327; late columns upper435,380,380 sum1195. All incomplete early/prefix cases nonpositive as the actual prefix includes every earlier j. h5,j≥5 at k5 row≤−15, later j5/j6 upper90+215; actual j1..4 negative reserve≥296 in each later column leaves≤9, early k1 donor−189 pays at most two such columns. Thus h4/5 independently nonpositive for x1, and cumulative H≥3 is H2 plus those disjoint increments, not using H2's donors twice.
+
+##### 5. All cumulative H≥3 when x≥2 (1845/1846)
+
+Fix actual i=x physical≥2,j=z,k=u and literal v placement after x. Let p=i actual rank before x (no retained earlier B), s rank before z, B true last y gap before its actual cap and u,v, R true last c gap through H after retaining x,z,u,v. If v before x, or B≤p, every y<x, fixed J2 per restored word≤−1. For v after x, y1 gives Z=3R+2 (c initial weight5 plus R−1 later gaps·3) and N_y<c−N_z<c=3min(R,s). Let e=+1 if z<v else −2. Price exactly (e−8)(3R+2)+18m. For late y gap l≥2, both head labels late (e0 actual first B count), initial c contributes2, later c gaps count R−1 plus extra if y lies within c cap: Z=2(R+[l≤R]); sandwich favorable/reverse difference is 2[(m−l+1)_+−(min(R,l)−s)_+]. Summing l2..B with sxy=−2 for l≤p, +1 otherwise gives original exact
+ J_v=(e−8)(3R+2)+18m+2(e+1)F(B)−18F(p)+12 Σ_{l=2}^B[(m−l+1)_+−(min(R,l)−s)_+],
+ F(b)=R(b−1)+min(b,R)−1.
+This confirms all posteriors on the combined H1+later gaps, not an independent h increment. R physical integer, no extra scaling.
+
+For i≥3 v<z, B≤6 (only x can add a y hole), F(p)≥2R, each bracket≤R−1; the author's bound −48R−20+(B−1)(10R−12)≤2R−80≤−62 exact. If B≤p, y1 alone reserve −12R−20≤−56 plus all other negatives. For z<v, actual s≤6,B≤7; expression monotone s and decreasing p. At p3,s6 increment in B for l≥4 nonnegative, since negative correction≤1 (4R≥12). Hence upper G(R) at B7 equals6R²−17R−54 through R6 and −33R+250 thereafter. At actual integer R3,4 negative; R5,6,7 give11,60,19; R≥8 negative. If p≥4 subtract≥18R, all negative. For p3,s≤5, use s5 (B increments nonnegative for R≤4 or R≥6, since correction≤2 and 4R≥24 for R≥6); R≥6 maximum−42 at6 then −33R+148≤−83. R5,s≤4 at s4/B7≤−91. Sole R5,s5 impossible: x3,z4, H3 gives R4; H4 includes x,z giving≥6; H5≥7. Finally s6 implies z=v physical5, true tie; H3 R4,H4 R5,H5≥8. Only H4 potentially positive≤11 each of at most two literal v-after-z positions; actual same physical v-before-z alternative is valid with same true y cap and reserve≥56. This is same fixed x,z,u, no repeated mandatory slot. Thus all i≥3 cumulative H≥3.
+
+For i2 (1846), distinct v=y1 mandatory reserve: H1−48, at least H extra true c gaps (x within cap), each A multiplicity4 and raw J2≤−4; cumulative≤−96. For any v after x but before z, B>p=2, increase s to R in exact J_v: Q(R,B)=−12R−20−2F(B)−18(R+1)+12Σ_{l=2}^B(R−l+1)_+. Convex R on[3,9], at R3 ≤−92 (sum≤3), at R9 −308+(B−1)(88−6B)≤−48 since B≤6, ≤−116 if B≤4. Hence v-before-z donors universally≤−48, or≤−68 if v physical≤3 (B≤4 or B≤p with y1 alone−12R−20 and true R≥4). True actual slot2 v-after-x order before z always available when j≥3 and later v allowed.
+
+For z<v, m=min(R,s), F(B)≤(B−1)(R+1), positive sum≤m(m−1)/2, drop negative except when specific actual B≥s+1 (then term−12) and B≥s+2 (−24 when also R≥s+1). Gives exact upper L=(4B−43)R+4B−36+12m+6m². All following are bounds on genuine physical relative z/v slots, not cap sign lists:
+- j2 s3, R≥5,B≤7 gives L≤−15R+82≤7, at most5 actual literal positions, ≤35 paid v1.
+- j3 s4,R≥5; r3 actual R≥6,B≤5 negative. r4 B≤6 ≤37; r5 B≤7 ≤61. At most one tied u doubles, total≤159. Whenever any debt actual r2 legal, its v-after-x,before-z reserve68 plus distinct v1 reserve96 pay.
+- j4 s5, r4 H3 R4,m4≤56, H≥4 R≥7,m5 B≤5≤33, B6 sharpen−12 gives≤53. r5 H3 R4≤76, else R≥6 B≤6 gives≤84 and B7 sharpen−24 gives≤88. If only r4 present, ≤112 paid v1+r2. If r5 present, at most one doubles total≤232 paid v1 plus r2,r3 (96+68+68); r4-before-z additional if needed. These are disjoint actual literal choices.
+- j5 s6 only r5 possible, H3/4 R4/5,m=R gives L≤127; H5 R≥8,m6 B≤6 ≤124, B7 sharpen−12 gives≤148; two positions≤296 paid mandatory v1 plus actual r2,r3 (68 each), r4 and r5-before-z (48 each), total328. If debt absent no need. j6 z<v impossible.
+Actual physical integer R restrictions are from true gap counts and cap5; no artificial grid sign interpolation. All deductions keep exact same original A/B cap and donor placement identity. This completes physical x2 cumulative H≥3.
+
+##### Conclusion
+
+All physical x/H branches jointly cover true selected c cap H1..5. At x1 use separate late h3..5 nonpositive increments added to whole H2 cumulative; at x≥2 use the whole cumulative H≥3 directly, not add a separate H1/H2 donor. Every original actual exterior C′ word and cap prefix, fixed original J2, genuine same-gap orders and original weight. The short coefficient/rank vectors arise only from actual tiny ordered-head insertions and are followed by shared scalar/prefix inequalities, no per-native complete cap-profile sign table bearing. Independent and final source/grade review accepts the complete strict original slot2 proof.
+
+
+Exact source join: original source1316 selected slot2 part0 indices0–33 (34 controls), part1 indices0–1 (2 controls), no nested exceptions. Exactly 108 distinct actual chart/base members (54 in each base), no overlap prior144 strict controls of slots0/1/4/5. New exact net36 makes source1316 strict180/253 (71.15%), remaining slot3 71 ordinary plus two separate literal nested=73. The previously checked structured finite evidence is not counted again and mother-family geometry count unchanged.
