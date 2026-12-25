@@ -575,3 +575,19 @@ $$t-1\ge3D_*\sum_{a=1}^{t-1}1/(a+1+D_*).$$
 **双固定簇。** Partition selected actual roots 为两个固定非空组 s_j，总 t，组内用上述 D_j，组间 cap separation 任意、真词中可交织。每词各组最后 cap anchor，局部秩 a 的 global rank≥a，故组员共享本组块的概率≥(a+1)/(a+1+D_j)（最后成员1）。两组名字不同，union reservoir 至少这些命中数，anchor 即使同一块也不双计。足够
 $$\sum_{j=1}^2D_j\sum_{a=1}^{s_j-1}\frac1{a+1+D_j}\le(t-4)/3.$$
 若组中固定代表 c、各实际 U 与 U_c 双向差≤h、真实区分 witness 与两者剩余外不比交≤b，则 D_j≤2h+b，损失函数递增可替换。例十真极小根 X_1..5,Y_1..5，外部真实 A 五反链 ⊕ C 长 m链 ⊕ B 五反链；$U(X_i)=(A\setminus\{a_i\})\cup C\cup B$，$U(Y_i)=B\setminus\{b_i\}$，其余无新关系。十根同空下集且上集各异；X 组差1，O交空；Y 组差1、O交 A∪C 皆在 B 见证前，witness term0。两组 D=1，损失 $2\sum_{a=1}^4 1/(a+2)=19/10\le2$。实际宽恰10（两A名至多合5 Y；单 A 可合自身X及5Y；C任一仅合5Y；两B无根、单B仅自身Y），最大 Δ=15+m（Y名达，X/A各10、C/B各5）。故可在 Δ 任意大、实际宽固定及所有根上集不同的族使用，非声称其它对不平衡。全部新机制无具体源等级。
+
+### 1205fm/fn：近共同真实下帽的两种迁移（不假定原同下集）
+
+实际 t≥2 个互不比 singleton，真实外部 D_i,U_i，D=∩D_i，原固定 Q 长 L=t−1，signed sum H∈[−L,L]。fm 建真参考 P'：保留全部实际外部序、所有 U_i，仅删 D_i\D 的真实下关系。D 下理想、U_i 上理想，传递一致且原 selected 不比，故是真 poset；原 P 是 P' 条件所有删除关系恢复的事件 A。若同原固定 Q 在 P' 的 B 上界，p=P'(A)>0，则 $E_PH\le[B+L(1-p)]/p$，p≥3(B+L)/(4L) 即原≤L/3。原无平衡才给原强全路，参考不选方向。
+
+每真参考外词、真实坐标共同 floor L0、原下帽 L_i、真上帽 U_i*，$Y_i=U_i^*-L_0,\eta_i=(L_i-L_0)/Y_i$。条件参考独立 uniform 给 $p=E_{P'}\prod(1-\eta_i)\ge1-\sum E_{P'}\eta_i$，**参考真权不是原真权**。排序真正 cap ranks g_i，intrusion e_i 从 L0 到 L_i。若 e_i 落在正段 [g_(a−1),g_a]，θ其内部 rank 比，$E'\eta_i=r_{a-1,i}+\theta(r_{a,i}-r_{a-1,i})$（r0i=0,rii=1），由归一段内部比例在段总 tilt 后不变。也可直接给 Beta bound：条件基础 Y_i、侵入段和其余段各自归一 gap 比例及外部 gaps 后，η_i~Beta(e_i,g_i−e_i) 与这些独立，其他每参考窗为非负组合 $1,\eta_i,1-\eta_i$（早、跨界、晚 cap），其全乘积真实正 Bernstein 展开，度≤t−1，故真 mixture Beta$(e_i+k,g_i-e_i+l)$，k+l≤t−1，$E'\eta_i\le(e_i+t-1)/(g_i+t-1)$；e_i=0 精确0。
+
+真实侵入见证最后原前驱 d∈D_i\D，在共同 floor 与 d 之间的名字或属差集、或真正不比 i 和 d。因此 $e_i\le E_i=|D_i\setminus D|+\max_d|I_P(d)\cap O_i|$，O_i 为原真 exterior 不比集。若实际选 R_i−1 exterior 名全在 D 之后且 U_i 之前（空侧 vacuous，不含 selected），则 g_i≥R_i。设 $\epsilon_i=\min(1,(E_i+t-1)/(R_i+t-1))$，空差集取0。$B+4L\sum\epsilon_i/3\le L/3$ 足够原律平衡。参考 selected 度增 |D_i\D|，不宣称全体外点 max Δ 不变。
+
+**fn 不改原律。** 固定真实原 exterior 坐标下，实际 $X_i\sim Unif[L_i,U_i^*]$；以同均匀 marks 构造虚 $V_i\sim Unif[L_0,U_i^*]$，X_i≥V_i。固定原有向边 i→j 的实际成功率≤虚成功率+η_j（先用单调 X_i，再实际 X_j 与虚 V_j 的 TV=η_j），故条件原 H≤虚 H+2Ση_i，头只付一次。虚核仅评价同原 Q，不称原概率。固定坐标下虚 common-floor cap 排序及辅助 independent cuts 各概率1−Y_a/Y_(a+1)，无须原 exterior tilt 下 ratios 独立。两最大块公式取最后 cap anchor+1 给虚 H≤ t−E_aux blocksize，因此原真权
+$$E_PH\le\sum_{a<t}(1-E_PY_a/Y_t)+2\sum E_P\eta_i.$$
+两 anchor/双簇更强公式也可同原权求实际 ratios。
+
+真实原 tilt 现为 $\prod(U_i^*-L_i)$。对 sorted cap R=Y_a/Y_b (g_a<g_b)，固定真实基础 Y_b、两段归一 gaps 及外 gaps 时，每窗长是真正 1,R,1−R 的非负组合；前 a 窗全在首段，各强制一 R。正 Bernstein 度≤t、forced exponent k≥a ⇒原 conditional R mixture Beta$(g_a+k,g_b-g_a+l)$，故 $E_PR\ge(g_a+a)/(g_b+t)$，等 cap 真实1。对 η_i 同样分段，其**自身原窗** $Y_i(1-\eta_i)$ 强制 l≥1，故 $E_P\eta_i\le(e_i+t-1)/(g_i+t)$，e_i0仍0。真实各条件零权 omit。若实际真词 cap span≤D_cap, g_t≥R，原固定 Q 满足
+$$E_PH\le\frac{(t-1)D_{cap}+t(t-1)/2}{R+t}+2\sum_{i:D_i\ne D}\min(1,(E_i+t-1)/(R_i+t)).$$
+≤(t−1)/3 即平衡。span 可从 fm 构造 P' 的**真实结构**见证差集求，非参考概率替换。此 complementary guard 需要真实侵入、储备、帽差，不能从 deleted 数或大 Δ 单独推出；无等级。
