@@ -3167,4 +3167,172 @@ Crucial obstruction: such a target's last E label and first U label are actually
 
 Poset of two disjoint two-chains i<u and e<j, no other relations. A={i,j} actual maximum antichain width2, L={e},T={u}, M_i={e},M_j={u}. I empty, no W_L/W_R. E={e},U={u} not ordinal. Exactly one retained bad word u,e sorts to good e,u; true pairwise root windows in bad disjoint. The actual uniform linear-extension probability Pr(i<j)=5/6 (only the chain-shuffle e,j,i,u gives j<i), fixed skew2/3. Thus this fixed pair really unbalanced even though both side differences only1; no assertion of absence of another balanced pair (e.g. the two lower roots are balanced). This illustrates the nonordinal escape and why the actual ordinal/core premise cannot simply be discarded. No new count.
 
+---
 
+## 1205kk — nonordinal stable-sort debt paid by true soft contact bulk
+
+This complements 1205kj. It gives a genuine sufficient condition when a retained good target receives bad interleaving preimages, even though its hard forced-core support ideal is necessarily empty. It does not claim all nonordinal escapes close.
+
+Fix the actual incomparable pair i,j, E,D union and U upper union, S remaining incomparable with both, as kj. Keep the actual stable-sort map from every retained E/U word to the actual E-before-U word preserving both internal sequences. Fix one good target retained word receiving N_bad≥1 bad preimages. It is crossed, with all its preimages carrying the same fixed pair sign. Let e=last actual E, u=first actual U; these labels genuinely incomparable. The earlier/later lower cap coordinates are l0,l1=coord(e), earlier/later upper cap coordinates u0=coord(u),u1; use sentinels 0,1 for empty corresponding root support. Define J=l1−l0, W=u0−l1, B=u1−u0, P=J+W+B. In such a crossed bad-target group J,B>0 apart from null coordinate configurations. The number N_bad is the true count of legal monotone cross-shuffles of this exact target internal pair of words, as kj. It is fixed BEFORE angular coordinates and does not change with θ. All raw coordinate laws of the source/target are the same genuine rank gap law; earlier stable-sort lemma proved actual bad source mass≤JB V_S(target) pointwise, with V_S the exact full spectator feasible-domain volume.
+
+## 1. Actual soft contact support sets
+
+For this fixed target word define a LEFT-SOFT label s∈S if it has actual lower relation e<s and is forced by an actual U successor at or before the target later upper cap u1 (if u1=terminal sentinel 1, this latter condition is automatic). Thus its entire feasible interval lies between l1 and u1, length W+B, not necessarily in W. Define a RIGHT-SOFT label s∈S if s<u in the real poset and is forced by some actual E predecessor at or after the target earlier lower cap l0 (if l0=sentinel 0 this condition automatic), so its interval lies in [l0,u0], length J+W. These are actual support tests using the named cap endpoints in this retained word, not a guessed interval based on induced local geometry.
+
+Choose any true order ideal K_L of S consisting entirely of LEFT-SOFT labels, and true order filter K_R of S entirely RIGHT-SOFT labels; denote sizes k_L,k_R. One may take each maximal such ideal/filter (the labels whose actual S predecessors/successors all satisfy the respective soft support test). Neither is assumed independent of S\K. A label belonging to both would imply e<s<u and hence e<u, impossible for this bad target, so they are disjoint; moreover this fact is not needed as a substitute for the actual ideal/filter constraints. Neither is a hard core label: e∥u forbids any real S label forced by both these contact endpoints. The pair of soft sets can be determined separately for each actual target word; the fixed pair comparison is never changed.
+
+## 2. True whole-S volume transport under inward tail contraction
+
+First shrink J, keeping J+W, B, all other exterior coordinates and the J internal proportions fixed. Every affected actual E coordinate moves weakly LEFT; U remains fixed. The target e coordinate l1 moves left, u1 fixed. Normalize each K_L coordinate to [l1,u1], x_s=l1+(W+B)z_s with 0≤z_s≤1, and preserve z_s while expanding this real interval to the left. This gives an injective affine-coordinate map on the full old S domain, with Jacobian ((W+B)_new/(W+B)_old)^{k_L}; all its selected coordinates move weakly left. Its actual E constraints remain satisfied because all E coordinates are at or before the new e, and selected names follow e. Its true U upper constraints are fixed and its coordinate moves left (each selected label's actual upper at/before u1 is already built into true region; any upper after u1 automatic). Internal K_L order preserved by common increasing affine map. Cross K_L→S\K_L constraints loosen; opposite comparisons forbidden by true ideal property. All other S coordinates unchanged, and their actual E predecessors move earlier or stay fixed; no S<E actual relations. Consequently every old actual feasible S point maps to a new actual feasible S point. Hence
+ V_S(new) ≥ [(W+B)_new/(W+B)_old]^{k_L} V_S(old).
+This needs the full normalized interval and true structural ideal, not merely a count of labels touching e.
+
+Mirror shrink B, keeping B+W,J fixed and U internal proportions unchanged. Actual U coordinates move weakly RIGHT, E fixed. Each K_R coordinate normalized in [l0,u0] expands affinely right with factor ((W+J)_new/(W+J)_old)^{k_R}; real upper constraints satisfied since all U at/after new u, lower E constraints loosen, crossing edges only S\K_R→K_R by filter. Full true domain map again injective. Other S constraints remain or loosen. Thus corresponding volume lower ratio holds.
+
+Now along fixed P, θ=J/(J+B), both tail angles fixed, increase W by shrinking both tails in those proportions. Apply the two legal deterministic expansions successively; each acts on the entire actual feasible output of preceding step and preserves every actual relation. During left step W+B grows but W+J fixed; during right step W+J grows but W+B fixed. Therefore
+  V_S(W)/[(W+B)^{k_L}(W+J)^{k_R}]
+is nondecreasing W along this genuine angular line. No assumption of independent spectators or disjoint weights between target and source. Null W endpoint limits interpreted by original positive-volume law.
+
+## 3. True angular probability estimate for the stable-sort debt
+
+Set R=(J+B)/P, a_θ=θ(1−θ), h=d_L+d_R (actual unit gap counts of tails in this target). Condition on P, exterior coordinates outside this 3-block, θ, and internal proportions of both tails. Raw R~Beta(h,1) by Dirichlet neutrality (W one actual core gap); θ and N_bad are fixed within this conditioning. Let κ=θ k_L+(1−θ)k_R and assume κ>0. The spectator-only angular law has density proportional to
+ R^{h−1} (1−θ R)^{k_L}(1−(1−θ)R)^{k_R} × f(R)
+on 0<R<1, where f≥0 is nonincreasing by §2. Constant powers of P cancel. IMPORTANT: this is spectator-only weighting, NOT the root interval-product-weighted angular law. It is the correct one because kj's combined price-deficit inequality sums target root volume and bad root volume bound against V_S directly.
+
+Relative to a Gamma(h, rate κ) variable truncated to [0,1], the ratio of the first three factors is proportional to
+ e^{κR}(1−θR)^{k_L}(1−(1−θ)R)^{k_R}.
+Its log derivative equals κ−θ k_L/(1−θR)−(1−θ)k_R/(1−(1−θ)R)≤0. Multiplication by f retains nonincreasing likelihood. Thus the actual spectator-only R is stochastically dominated by that truncated Gamma, and in turn by the ordinary full Gamma(h,κ), giving actual conditional
+ μ=E[R]≤h/κ, E[R²]≤h(h+1)/κ².
+All covariance/likelihood comparisons apply only on positive-volume conditional states and use normalization of the TRUE actual angular weights. No claim of independence of genuine tails under posterior. Unconditioned θ distribution may be arbitrary; apply sufficient inequalities at all actual θ or retain actual weights for averaging.
+
+From kj, same-target stable-sort group balance follows if
+ E[V_S (W²−2W(J+B)−2(N_bad+1)JB)]≥0.
+After conditioning as above, divide by positive P². The polynomial under spectator-only law is exactly
+  p(R)=1−4R+c_θ R², c_θ=3−2(N_bad+1)θ(1−θ).
+Thus sufficient bounds (any one applicable):
+- If c_θ≥0 and κ≥2h, then Jensen gives E p(R)≥1−4μ+c_θ μ²≥1−4h/κ+c_θ(h/κ)², because c_θ≤3 and the latter function is decreasing on μ∈[0,1/2]. Require this last scalar ≥0.
+- If c_θ<0, the actual first and second moment upper bounds give E p(R)≥1−4h/κ+c_θ h(h+1)/κ². Require ≥0.
+- A simpler conservative test valid for either sign is κ²≥4hκ+2(N_bad+1)θ(1−θ)h(h+1), by dropping the +3R² term and using both upper moments. In particular if N_bad≤5 then c_θ≥0 for all θ and κ≥4h suffices.
+
+Conditions can be checked on all real θ or by corresponding valid envelope over θ (κ≥min(k_L,k_R) may help). No finite cap-profile sign table. When they hold for all actual conditioned angle states of this target word, averaging with original weights gives the genuine same-target good+bad balance budget. If all targets with bad inverses meet this or another valid bound and all others separately satisfy the same fixed-pair signed bounds, combine their disjoint original groups to conclude fixed pair balanced. Not a selection of pair per target. The method is sufficient and may be far from sharp; if κ=0 or too small no conclusion.
+
+## 4. Genuine nonordinal soft example without hard core
+
+Start with two disjoint two-chains i<u and e<j (no other relation). Add q spectator labels L_1,…,L_q with real e<L_t only, and q spectators R_1,…,R_q with R_t<u only. All S labels mutually incomparable and incomparable i,j, no other relations. Then e∥u remains, E={e},U={u}, only retained good word e,u with one bad source u,e. Earlier lower root i has sentinel l0=0, later upper root j sentinel u1=1. Both soft groups are true relevant ideals/filters because S antichain; no hard forced-core S label exists. Real V_S(good)=(W+B)^q(W+J)^q, V_S(bad)=(source right-tail length)^q(source left-tail length)^q, with domination as kj. Actual d_L=d_R=1,h=2,N_bad=1, κ=q for every θ. Then c_θ=3−4θ(1−θ)≥2. Choose q=7: κ≥2h and scalar lower 1−8/7+2(2/7)²=1/49>0. Therefore the same fixed i,j is truly balanced in this nonordinal family despite the q=0 example's actual Pr(i<j)=5/6. No claim q7 sharp, and other balanced pairs may exist. This concrete example demonstrates a real soft-reserve mechanism where hard F0 is empty, not merely a formal relaxed inequality. 
+
+
+### Exact sharp fixed-pair threshold in the illustrative disjoint-star family
+
+The q-example itself admits a sharper elementary computation, illustrating that the general q≥7 soft sufficient estimate is conservative. There are two disjoint star components: u has q+1 incomparable actual predecessors (i and all R labels), and e has q+1 incomparable successors (j and all L labels). Under the uniform order-polytope law the two components are independent, u has density (q+2)u^{q+1}, and i conditional u is uniform [0,u]. Hence independent marginal densities of the fixed pair are
+ f_i(t)=(q+2)/(q+1)·(1−t^{q+1}),
+ f_j(t)=(q+2)/(q+1)·(1−(1−t)^{q+1}).
+Integrating F_i(t) f_j(t) gives exactly
+ Pr(i<j)=((q+2)/(q+1))² [ 1/2−2/((q+2)(q+3)) + ((q+1)!)²/(2q+4)! ].
+At q=0 this gives 5/6 as before; at q=3 it equals 2731/4032>2/3; at q=4 it equals 15049/23100<2/3. Using independent uniform variables, couple u=U^{1/(q+2)} increasing in q and e=1−V^{1/(q+2)} decreasing, then i=u W1 increasing and j=e+(1−e)W2 decreasing, with independent W1,W2. Thus Pr(i<j) decreases with q (strict by positive-volume crossing), and tends to 1/2 by dominated convergence to two independent uniforms. Consequently in this particular actual family the fixed pair is balanced exactly for integer q≥4. This is a sharp actual fixed-pair boundary; it is not the general soft-core theorem threshold nor a conjecture counterexample. The q7 example remains a valid application of the common soft transport theorem with no special component calculation.
+
+
+---
+
+## Multiple actual private modules with different overlapping supports: concentration and a fixed balanced pair
+
+Let O be an arbitrary finite outside poset. Add m≥2 actual modules A_i, internally arbitrary finite posets of sizes d_i≥1, **pairwise cross-incomparable** (every name in one incomparable to every name in another). Every name in A_i has exactly the same actual outside strict predecessor set L_i⊂O and successor set K_i⊂O. In particular each L_i is an ideal in O, each K_i a filter, and all L_i<K_i whenever both nonempty. No other cross relations are present. The sets L_i may intersect each other in arbitrary fashion, likewise K_i, and supports need not coincide.
+
+Put L=∪L_i, K=∪K_i. They are ideal/filter in O and disjoint: a name in K_i∩L_j would force A_i<A_j (or a cycle for i=j), contrary to hypotheses. Thus no K→L/R or R→L, where R=O\(L∪K); actual L→K need not be complete. Write l=|L|,k=|K|,N=|R|, S=l+k, D=Σd_i.
+
+Take true mathematical reference law as uniform internal order polytope of O, independently of uniform internal order polytopes of all A_i in [0,1]. The full original law is exactly reference conditioned on all actual outside cross relations. For fixed original outside coordinates define ℓ_i=max L_i (0 sentinel), t_i=min K_i (1 sentinel), w_i=t_i−ℓ_i. Each module's acceptance probability of lying inside its real interval is w_i^{d_i}; hence total acceptance is E_O[∏w_i^{d_i}]. Internal e(A_i) constants cancel. Given actual outside coords after acceptance, modules are independent uniform order polytopes in their own real intervals.
+
+For any 0<ε<1/2, map genuine O coordinates of L to [0,ε] by z↦εz; R to [ε,1−ε] by z↦ε+(1−2ε)z; K to [1−ε,1] by z↦1−ε+εz. It preserves all actual internal O edges (possible cross directions only L→R/K and R→K), though it imposes extra order across these sets merely to obtain a subset of legal coordinates. The map injective, exact Jacobian ε^{S}(1−2ε)^N. On this subset every module window contains [ε,1−ε], so total acceptance is at least
+Q(ε)=ε^S(1−2ε)^{N+D}.
+If S>0 choose ε=S/[2(S+N+D)], giving positive explicit optimized Q; if S=0 all supports empty, acceptance=1 and every window length1 exactly. No assumption of original complete L<K is used.
+
+For any designated module i, under the ORIGINAL actual law
+P(w_i<1−δ)≤(1−δ)^{d_i}/Q,
+since the reference weighted numerator integrates ∏w_j^{d_j}, bounded by (1−δ)^{d_i} on this event, while the true denominator≥Q. Thus two designated modules i,j have bad-window union ≤2(1−δ)^{min(d_i,d_j)}/Q. This establishes a simultaneous actual support concentration criterion even for genuinely misaligned upper/lower support families. It is not an assertion of independence of windows under the actual law.
+
+## Explicit two-chain balanced-pair consequence
+
+Suppose two modules A_i,A_j are true chains of lengths d≥127 and e≥96 respectively. If S>0 assume the explicit condition
+2(7/8)^{min(d,e)}/Q≤1/12,
+with Q above; if S=0 no extra condition is needed. Let b be the actual midpoint name of the second chain, rank floor((e+1)/2). We prove an actual pair between b and an interior name of the first chain balanced.
+
+On good outside coordinates both real windows have lengths≥7/8; thus their lower endpoints≤1/8, upper≥7/8. Conditional outside coords, normalized chain order-statistics in their own actual windows are independent sorted uniforms. For a_2 of first chain, its absolute coordinate ≤1/8+U_(2); therefore probability a_2>1/4 is ≤P(U_(2)>1/8)≤16/(d+1)≤1/8 by Markov. Symmetrically probability a_{d−1}<3/4 is ≤1/8. For b, its normalized order-statistic Y has mean in [1/2−1/(2(e+1)),1/2], variance≤1/[4(e+2)]. The absolute event b<1/4 implies Y<2/7 because lower≥0 and width≥7/8; b>3/4 implies Y>5/7 by upper≤1 and width≥7/8 (equivalently reflect). The distance of either threshold from its mean is >1/7 for e≥7, so each tail ≤49/[4(e+2)]≤1/8 by Chebyshev. Thus on each actual good outside conditioning, P(b<a_2)≤1/4 and P(a_{d−1}<b)≤1/4, by the indicated union bounds. The total bad outside probability≤1/12 gives the two original full-law endpoints≤1/3.
+
+Finally, given all actual outside coords and b coordinate, the first chain is its independent ordered uniform sample in its real window; if b outside window, no adjacent jump, otherwise the probability a_r<b<a_{r+1} is a binomial point mass for count r. For 2≤r≤d−2 it is bounded by 80/243<1/3 by 1852. Thus the true named sequence P(b<a_r) cannot jump from below1/3 to above2/3 between the two endpoints, so some fixed pair {b,a_r} is balanced. All cross incomparabilities are actual. The thresholds are intentionally conservative, not sharp; this one theorem works regardless of how the L_i and K_i supports overlap among modules, provided the true cross-module incomparability guard holds. For fixed original outside size and modules whose sizes grow comparably, Q decays at most polynomially in total D while the designated bad-window numerator decays exponentially in their minimum size, so the displayed parameter condition eventually holds.
+
+## Explicit proportional-growth corollary
+
+Let M0=N+D. With S=l+k>0 and ε=S/[2(S+M0)], the lower acceptance bound satisfies
+Q=(S/[2(S+M0)])^S (M0/(S+M0))^{M0}≥(S/[2e(S+M0)])^S,
+since (1+S/M0)^{M0}≤e^S. Thus the bad-window threshold is guaranteed by
+min(d,e) ≥ [log 24 + S log(2e(S+N+D)/S)] / log(8/7)
+as well as d≥127,e≥96. This is explicit log-total-size control, not a blanket claim if other modules grow disproportionately.
+
+For a genuine growth family with same outside support sets, suppose a positive integer n parametrizes module sizes and D≤C n, min(d,e)≥c n with constants C,c>0. Put C′=C+N+S and H0=log24+S log(2e C′/S), L0=log(8/7). Since S+N+D≤C′ n and log n≤sqrt(n) for n≥1, it suffices that
+n≥max{127/c, 2H0/(c L0), (2S/(c L0))²,1}.
+Indeed then c n L0≥H0+S sqrt(n)≥H0+S log n, and chain integer size thresholds follow. If S=0 only n≥127/c is needed. This is a concrete sufficient proportional-growth threshold; no conclusion for arbitrary unbounded D with fixed designated sizes or sizes not meeting the displayed growth control.
+
+---
+
+## True weighted support exposure stabilizes a fixed short-chain pair
+
+Use exact actual multi-module supports and reference acceptance Q from 1859. Each pair of distinct modules cross-incomparable, actual L_i/K_i in O, no other cross relations. Sizes d_i real. Define true support exposure for each actual outside label z by
+E^-(z)=Σ_{i:z∈L_i} d_i,
+E^+(z)=Σ_{i:z∈K_i} d_i.
+These are actual support graph incidence weights; empty sums zero. For two designated modules A_i,A_j, take E_* the minimum of E^-(z) over z∈L_i∪L_j and E^+(z) over z∈K_i∪K_j (ignore empty sets; if both empty their windows identically full). Then for any δ∈(0,1),
+P_actual(w_i<1−δ or w_j<1−δ)≤ (1−δ/2)^{E_*}/Q.
+Proof: if a designated interval length is <1−δ, its actual lower maximum ℓ or upper deficit 1−t exceeds δ/2. Choose a witnessing actual support label z attaining the maximum/minimum. In the lower case every module with z∈L has window length≤1−δ/2; in the upper case likewise for z∈K. The product of all true module acceptance weights ∏w_i^{d_i} on that original outside coordinate assignment is therefore at most (1−δ/2)^{E_*}. Integrating over the actual outside reference domain gives numerator ≤that value (no union-count factor, since a witness supplies the same pointwise bound on every bad assignment). Divide by genuine total acceptance≥Q. This permits other arbitrary internally ordered modules sharing true supports to create exposure; designated target chains need not be large themselves.
+
+## Fixed short-chain pair perturbation
+
+Suppose designated modules are actual chains of lengths d,e. Look at a fixed pair of rank names a_r,b_s under independent ordered uniform samples in the same [0,1] interval, with comparison probability p0. Suppose 1/3<p0<2/3 and let m0=min(p0−1/3,2/3−p0)>0. (The names are fixed once chosen, not chosen per outside coordinates.) On a genuine good outside conditioning with both lengths≥1−δ, couple their conditional actual coordinates as X′=ℓ_i+w_i X and Y′=ℓ_j+w_j Y, where X,Y independent order statistics of sizes d,e at the fixed ranks. The bounds |X′−X|,|Y′−Y|≤δ follow from ℓ_i+1−t_i≤δ and similarly for j. Hence a comparison changes only if |X−Y|≤2δ. Each order-statistic density bounded by its sample size, so conditional on the other variable this event has probability≤4δ min(d,e). Therefore in the full original law,
+|P_actual(a_r<b_s)−p0|≤4δ min(d,e)+(1−δ/2)^{E_*}/Q.
+If the right side ≤m0, the actual fixed pair is balanced. The independent windows are used only conditional on the actual outside coordinates, with bad probability bounded in the original law. This is a true support-exposure complement to 1859's requirement that target chain sizes themselves are large.
+
+For clarity, the required strict p0 exists for any two positive chain lengths except the exceptional (1,2)/(2,1). If 1/2<d/e<2, choose their first names: p0=d/(d+e) by uniform shuffle of the two chains, strictly balanced. Otherwise swap chain roles if necessary to assume d≥2e. For fixed b_1 and sequence a_i, f_i=P(b_1<a_i) has f_1=e/(d+e)≤1/3 and f_d=1−1/binom(d+e,e)>2/3 except d=2,e=1. Its adjacent jump at i≥1 is the probability first B occurs just after i A's in the uniform shuffle, namely binom(d+e−i−1,e−1)/binom(d+e,e). This is nonincreasing in i, at i=0 equals e/(d+e)≤1/3, strictly smaller for i≥1 if e≥2; if e=1,d≥3 it is identically1/(d+1)<1/3. Thus every adjacent jump strictly <1/3 and some fixed f_i lies strictly between thresholds. The exceptional chain lengths have only boundary probabilities and this stability argument does not cover them. A different proof may still find balance.
+
+Concrete actual nonempty distinct-support example: O has two incomparable minima ℓ1,ℓ2 and two incomparable maxima k1,k2, all minima below all maxima. Add two singleton target modules A1 with supports {ℓ1},{k1} and A2 with supports {ℓ2},{k2}; add an arbitrary large private internally ordered A3 with supports {ℓ1,ℓ2},{k1,k2}. There are no other relations, in particular all three modules cross-incomparable. Thus actual target windows differ, but each relevant support exposure equals d_3+1. Uniform common-window target p0=1/2 with margin1/6; choose fixed δ small (e.g. δ=1/96, then first error≤1/24). Q from 1859 is polynomially small in total D for fixed O, while (1−δ/2)^{d_3+1} decays exponentially. For all sufficiently large d_3 the actual two singleton targets are balanced. This demonstrates shared true exposure can stabilize short targets even with nonidentical actual supports. No assertion of universal balance for arbitrary non-large exposure or crossing support structures.
+
+---
+
+## True outward affine volume gain and active-support capacity for many private modules
+
+Use exactly 1859's actual outside poset O and pairwise cross-incomparable private modules A_i: each A_i of size d_i has common actual outside strict predecessor ideal L_i and successor filter K_i, no other cross relation. Let L=∪L_i, K=∪K_i, R=O\(L∪K), l=|L|,k=|K|,S=l+k. Actual cross-incomparability implies L∩K=∅; L ideal, K filter; no actual K→R/L or R→L. Supports need not coincide; L<K need not be complete. Empty sets are true 0/1 sentinels.
+
+For actual outside coordinate point z in its own order polytope, set ℓ_i=max_{L_i} z (0), t_i=min_{K_i} z (1), v_i=1−t_i, w_i=1−ℓ_i−v_i. Integrating all modules gives exactly outside density W(z)=Π_i w_i^{d_i} times a constant Π_i e(A_i)/d_i!, which cancels. All subsequent expectations are under this **actual full-law outside density**, not the independent outside reference law.
+
+## Outward affine gain, eliminating total-module-size loss
+
+For 0<θ<1 transform actual outside coordinates by z↦θz on L, z↦1−θ(1−z) on K, keep R unchanged. This is injective, genuine order-preserving: internal L/K orders preserved by their monotone affine maps, and all allowed cross edges L→R/K, R→K become easier. Its determinant θ^S. Each module window becomes exactly w_i′=1−θ(1−w_i), so every factor W weakly increases. On any chosen measurable actual outside event E on which W(z′)/W(z)≥G>0, the image lies inside the legal full outside domain, giving
+P_actual(E)≤θ^{-S}/G
+by change of variables in the original denominator. Null zero-window points can be ignored.
+
+For a specific actual module with w_i<1−δ, the gain at least [(1−θδ)/(1−δ)]^{d_i}, since w′/w=θ+(1−θ)/w is decreasing in w. Therefore
+P_actual(w_i<1−δ)≤θ^{-S}[(1−δ)/(1−θδ)]^{d_i}.
+For two designated modules, sum their bounds (or use twice the minimum-size bound). This is independent of all other module sizes, unlike Q-based 1859. For S>0 and exponent m, the best interior θ for this displayed bound is S/[δ(m+S)] if that lies in (0,1), by differentiating its log; otherwise θ→1 gives the trivial bound1. If S=0 all windows full.
+
+For actual support exposures E^−(z)=Σ_{i:z∈L_i}d_i, E^+(z)=Σ_{i:z∈K_i}d_i, let E_* be their minimum over actual lower/upper support labels of the two designated modules (ignore empty sides). If either designated window length<1−δ, a real support witness has lower coordinate>δ/2 or upper deficit>δ/2. Every module using that witness then has w≤1−δ/2, giving pointwise gain at least [(1−θδ/2)/(1−δ/2)]^{E_*}. Thus the bad union itself obeys
+P_actual(bad union)≤θ^{-S}[(1−δ/2)/(1−θδ/2)]^{E_*},
+no union count and no total D. The same optimization applies with δ/2, E_*. One may also shrink only L or raise only K: the corresponding bad lower/upper witness bounds use θ^{-l} or θ^{-k} and their own minimum actual exposures; sum if useful.
+
+For θ=1/2 and δ=1/8 two designated module windows have bad union≤2^{S+1}(14/15)^{min(d_i,d_j)}. Hence the two-chain fixed balanced-pair conclusion of 1859 holds for d≥127,e≥96 and min(d,e)≥[log24+S log2]/log(15/14), regardless of other sizes. The exposure version gives ≤2^S(30/31)^{E_*} for the same δ, or combine with any strict common-window pair margin as 1860. These are explicit conservative sufficient conditions.
+
+## Actual affine support capacity
+
+Shrink only L by θ (keep K,R), legitimate as L ideal. Determinant θ^l, windows increase by (1−θ)ℓ_i. The denominator gain inequality and nonnegative binomial expansion give
+1 ≥ θ^l E_actual Π_i (1+(1−θ)ℓ_i/w_i)^{d_i}
+  ≥ θ^l[1+(1−θ)E_actual Σ_i d_i ℓ_i/w_i].
+Thus the expectation is finite and bounded by (θ^{−l}−1)/(1−θ). Let θ↑1; no differentiation under the integral is needed. This proves the exact support capacity
+E_actual Σ_i d_i ℓ_i/w_i ≤ l.
+Likewise raise only K, an actual filter, to obtain
+E_actual Σ_i d_i v_i/w_i ≤ k.
+In particular E Σ_i d_i(1−w_i)/w_i≤S, and E[1−w_i]≤S/d_i. The two bounds retain actual full outside-law weights.
+
+More local version: shrink any actual order ideal I⊆L (ideal in L is ideal in O). Only those L_i whose actual unique maximal-coordinate witness is in I have first-order lower-floor reduction; uniqueness holds Lebesgue almost surely for nonempty finite supports. Determinant θ^{|I|}. For finite θ apply the same nonnegative expansion with actual width increase Δ_i(θ)≥0. Pointwise Δ_i(θ)/(1−θ)→ℓ_i·1_{argmax L_i∈I} as θ↑1 (for each point with unique witness its order remains in a sufficiently small neighborhood). Fatou on nonnegative terms gives
+Σ_{z∈I} μ(z)≤|I|, μ(z)=E_actual Σ_{i:argmax L_i=z} d_i ℓ_i/w_i.
+Empty lower support contributes zero. Similarly for actual filters J⊆K the upper active demands ν(z)=E Σ_{i:argmin K_i=z}d_i v_i/w_i satisfy Σ_Jν≤|J|. These are weighted active-support ideal/filter capacity inequalities. They also admit an exact Hall-type transport interpretation: each lower demand at z may be allocated to unit tokens at actual L predecessors or z itself, since for any demand subset its downward closure is an ideal with total demand≥that of subset; the ideal inequality gives the token capacity. Reverse for upper demands. This is a real graph capacity, not an induced-poset probability conjecture.
+
+## Expected-window stability of a fixed short pair via true shared exposure
+
+For two designated modules, E_* as above, pointwise E_* max(ℓ_i,ℓ_j)≤Σ_h d_h ℓ_h/w_h: choose an actual witnessing label achieving the maximum and use all modules containing that support (their ℓ_h no smaller, w_h≤1). Likewise upper deficits. Thus E_actual[(1−w_i)+(1−w_j)]≤2S/E_*. Given actual outside coordinates and designated chain sizes d,e, couple a fixed rank pair to independent same-[0,1] order statistics X,Y. Their coordinate shifts are at most their two deficits, so the comparison changes only if |X−Y|≤sum of deficits. Densities ≤d,e imply conditional error≤2min(d,e) times that sum. Therefore for a fixed common-window comparison probability p0,
+|P_actual(a_r<b_s)−p0|≤4S min(d,e)/E_*.
+If p0 strictly balanced with margin m0=min(p0−1/3,2/3−p0), the true fixed pair remains balanced whenever E_*≥4S min(d,e)/m0. The shared exposure is an actual incidence sum: it suffices that each support label of the two targets lies in the matching support of additional modules of total size at least this threshold (even non-chain modules); no requirement that target chains themselves grow. For two singleton targets p0=1/2, E_*≥24S suffices, including the distinct-support example of 1860. If both targets have empty supports they already have identical full windows, no exposure needed. This sharper expected-deficit argument likewise has no loss depending on irrelevant huge modules. It is still a conditional support criterion, not a claim for arbitrary modules with low exposure.
