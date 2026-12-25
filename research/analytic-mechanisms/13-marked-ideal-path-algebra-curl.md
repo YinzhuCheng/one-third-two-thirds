@@ -3386,3 +3386,90 @@ For any actual antichain subset B′ of size≥2 the theorem also applies afresh
 ## Simpler symmetric margin companion (weaker but useful)
 
 For two independent uniforms I,J with lengths w_I≥w_J, deficits D_I=1−w_I,D_J=1−w_J, comparison with full uniform first gives error ≤D_I/2 from 1/2. Replacing the full uniform by J changes the expectation by at most (1/w_I)∫_0^1|F_J(s)−s|ds. Coupling J to U∼Uniform[0,1] via ℓ_J+w_J U bounds the last integral by E|ℓ_J−D_J U|≤D_J/2 (convex in ℓ_J∈[0,D_J], maximum at endpoints). Thus absolute margin ≤½(D_I/w_I+D_J/w_J). Averaging true law and selecting two least expected odds yields a balanced pair when w≥6S. The sharper one-sided fixed-path theorem above replaces this weaker symmetric criterion; both are valid on actual fixed names.
+
+---
+
+## 1205kl — integrate the genuine joint soft-tail angular distribution
+
+Use 1205kk's fixed actual bad-receiving good target, soft ideal/filter sizes k_L,k_R, h_L=d_L≥1,h_R=d_R≥1, h=h_L+h_R. Keep the same original fixed pair and exact target/preimage debt, including its constant actual N_bad≥1. The previous truncated Gamma sufficient estimate conditioned on the split θ. Here we integrate that split without treating the actual two tails as independent and without assuming positive association on a simplex.
+
+Fix P=J+B+W, all outside gaps and the internal proportions of each tail, and normalize P=1. Raw J,B,W have Dirichlet(h_L,h_R,1) density before restoring any spectator or root. True soft transport kk proves the nonnegative remainder
+ f(J,B)=V_S/[(1−J)^{k_L}(1−B)^{k_R}]
+nonincreasing separately in J (holding B fixed) and in B (holding J fixed). All other actual coordinates and proportions have just been fixed as in kk; each one-sided inward expansion is a legitimate volume map with exactly its chosen soft factor and keeps the other factor fixed. This is not an assumption of independence of S labels. In particular the actual spectator-only angular density is the reference
+  ρ0(J,B) ∝ J^{h_L−1} B^{h_R−1}(1−J)^{k_L}(1−B)^{k_R},  J,B>0,J+B<1,
+tilted by f. This reference density is positive in its open domain even if some true spectator feasible volume were zero; f≥0, and all conditional comparisons use positive-volume states. The true external word extension gives nonzero total mass, endpoints of the angular domain null. No artificial root volume factors are introduced into this spectator-only law.
+
+## 1. Monotone split coupling (joint, not marginal independence)
+
+Write R=J+B. For fixed R∈(0,1) under the reference law, J=x∈(0,R) has density proportional to
+ x^{h_L−1}(R−x)^{h_R−1}(1−x)^{k_L}(1−R+x)^{k_R}.
+For R2>R1, on common support x∈(0,R1) the density ratio, up to a positive normalization constant, is
+ [(R2−x)/(R1−x)]^{h_R−1} [(1−R2+x)/(1−R1+x)]^{k_R}.
+Each bracket is nondecreasing x: the first is 1+(R2−R1)/(R1−x); the second is 1−(R2−R1)/(1−R1+x). Exponents nonnegative because actual h_R≥1 and k_R≥0. The new support extends only to the right. Thus likelihood ratio order, including the added right-only interval, gives J|R2 stochastically no smaller than J|R1. Mirror gives B|R2 no smaller than B|R1. The conditional densities are positive continuous on the interior (integrable boundary behavior), so their CDFs have unique continuous quantiles on (0,1). Couple J_R by the SAME uniform quantile U0. Since B_R=R−J_R equals the conditional B quantile at 1−U0, both J_R and B_R are nondecreasing under this single coupling as R grows. This is stronger than two separate marginal comparisons and relies on their fixed sum.
+
+For any coordinatewise nonincreasing f on the simplex, the coupling therefore gives E_ref[f(J,B)|R] nonincreasing R. In particular the original spectator-only law's R distribution has a nonincreasing likelihood relative to the reference R distribution (conditional expectation above); no claim of general MTP2 on the triangle. It follows that true E[g(R)]≥reference E[g(R)] for any decreasing score function g. More generally if g has a single sign change from nonnegative to nonpositive and E_ref g≥0, then E_actual g≥0: compare the nonincreasing likelihood factor to its value at that sign cutoff (if discontinuous use any between side limits); on both sides g times factor is bounded below by g times that fixed scalar. Zero feasible volume or zero factor values cause no issue, since this assertion uses integrals and normalization on positive total mass only. This latter version will be useful for a sharper bad-weight bound.
+
+## 2. Exact reference Gamma mixture and scalar debt test
+
+Original kj target debt polynomial after dividing P²:
+ p(J,B)=(1−R)²−2R(1−R)−2(N_bad+1)JB.
+Using JB≤R²/4 gives
+ p≥p_*(R)=1−4R+[3−(N_bad+1)/2]R².
+Because N_bad≥1, the quadratic coefficient is ≤2, so p_* is decreasing on [0,1]. Thus sufficient to check E_ref p_*≥0, a genuine joint angular reference calculation, not prior θ-wise worst Gamma estimate. This implies actual combined same-target stable-sort group balance by kj/kk. Whole fixed-pair conclusion still requires all other target groups.
+
+The reference can be integrated by exact structural binomial expansion:
+ (1−J)^{k_L}=(W+B)^{k_L},
+ (1−B)^{k_R}=(W+J)^{k_R}.
+Expand a=0..k_L W marks of first factor, b=0..k_R W marks of second. Each component has Dirichlet shapes
+ J:h_L+k_R−b, B:h_R+k_L−a, W:1+a+b,
+ with positive mass proportional to
+ w_ab=binom(k_L,a)binom(k_R,b)(1)_{a+b}(h_R)_{k_L−a}(h_L)_{k_R−b}.
+Total shape D=h+1+k_L+k_R common. Tail R in each component has Beta(t_ab,D−t_ab), t_ab=h+k_L+k_R−a−b. Thus if Z0=Σw_ab, M_l=Σw_ab (t_ab)_l, exact reference E[R^l]=M_l/[Z0 (D)_l]. This is a two-binomial moment identity for the single actual target parameters, not a native sign-table enumeration. Any closed scalar bounds for these moment sums yield sufficient proofs.
+
+## 3. Concrete improvement on the general soft threshold example
+
+In the same actual disjoint two-star family from kk, h_L=h_R=1,N_bad=1,k_L=k_R=q, and weights simplify:
+ w_ab=(q!)² binom(a+b,a), after exact factorial cancellation.
+For q=5 let m=a+b. Common multiplicities H_m=Σ_{max(0,m−5)≤a≤min(5,m)} binom(m,a) for m=0,…,10 are (1,2,4,8,16,32,62,112,182,252,252). They are structural moment multiplicities of this single actual two-star geometry, no cap signs. Their sum Z0=923 (also binom(12,6)−1 by hockey-stick), t=12−m, D=13, first moment unnormalized sum3418, second rising sum18664. Thus exact E_ref p_* for N_bad1 is
+ [923·13·14 − 4·3418·14 +2·18664]/[923·13·14]
+ =13906/167986>0.
+This gives balance for the real q5 stars via this general joint soft method (previous θ-wise Gamma uniform criterion q7). The actual example-specific sharp probability threshold remains q4 as in kk; this joint estimate is still conservative. It is not a proof of all nonordinal pairs, or of D9 soft coverage. 
+
+
+---
+
+## 1205km — actual soft contact Jacobian from bad source to stable-sorted good target
+
+Use exactly 1205kj/kk/kl: fixed incomparable i,j; fixed ACTUAL stable-sort good target word receiving N_bad≥1 bad E/U interleavings; actual last E=e, first U=u genuinely incomparable, same fixed crossed-pair sign for every source. Target earlier lower cap l0, late lower l1=coord(e), earlier upper u0=coord(u), later upper u1, J=l1−l0,W=u0−l1,B=u1−u0. A genuine left-soft S ideal K_L size k_L is after e and forced at/before actual U cap u1 (or terminal), right-soft S filter K_R size k_R before u and forced at/after actual E cap l0 (or initial sentinel), as kk. Their actual support sets are fixed for this target word; source preserves internal E and U order, so same actual labels give corresponding cap restrictions there too.
+
+Improved pointwise mass bound for each actual bad preimage, at SAME true retained rank coordinates:
+ V_S(bad) ≤ [B/(W+B)]^{k_L} [J/(W+J)]^{k_R} V_S(good).
+Here V_S is the full actual spectator feasible-domain volume; no artificial independent factors. Consequently bad root+spectator weight ≤JB times this RHS. This strengthens earlier kj's crude Vbad≤Vgood.
+
+## Exact simultaneous source-to-target map
+
+Use subscript s for source, t for target. From the actual stable-sort geometry, l1_s≥u0_t=l1_t+W, u0_s≤l1_t=u0_t−W, l0_s≥l0_t, u1_s≤u1_t. Source disjoint root lengths are u0_s−l0_s≤J and u1_s−l1_s≤B, strictly positive a.e. Every actual K_L coordinate in source lies in [l1_s,u1_s], because it follows actual e and has a real upper successor at or before u1 in target order (same U relative order in source; if sentinel endpoint automatic). Expand this interval LEFT, anchor its actual source upper endpoint u1_s, replace lower endpoint l1_s by l1_t. Map its coordinates preserving normalized position in this real source interval. Each K_L coordinate moves weakly LEFT, remains≥l1_t, and the Jacobian factor per coordinate is
+ (u1_s−l1_t)/(u1_s−l1_s) ≥1+W/B=(W+B)/B.
+Crucial no expansion toward the target right upper endpoint is needed, which would risk moving coordinates right. All actual E predecessors in target lie at or before l1_t; U upper constraints can only loosen because every actual U moves weakly later under stable sort. K_L internal order preserved by affine common map. Constraints to S\K_L go only outward by ideal property and loosen when moving K_L left, if the other coordinates retained fixed.
+
+For K_R mirror: source interval [l0_s,u0_s] true via actual lower predecessor at/after l0 in E order and s<u. Anchor source l0_s; expand upper endpoint to u0_t, preserving normalized positions. Coordinates move weakly RIGHT and ≤u0_t, per-coordinate Jacobian ≥1+W/J. Actual E constraints loosen (all E move earlier), all U upper constraints met because coordinate≤u0_t first target U, internal order preserved. Cross constraints S\K_R→K_R loosen by filter.
+
+These two coordinate maps can be applied simultaneously to the complete source S domain: K_L,K_R disjoint because a member of both implies e<s<u. There is no relation K_L<K_R (would imply e<u), nor K_R<K_L (K_L ideal and disjoint). Therefore these moved sets have no actual cross constraints threatening opposite movements. Keep all other S coordinates fixed; exterior support constraints only loosen under stable sort as kj. All actual S comparabilities preserved. Result injective affine rescaling with constant Jacobian at least ((W+B)/B)^{k_L}((W+J)/J)^{k_R}. Thus actual V_S(good) at least this multiple of actual V_S(bad). If bad volume zero trivial; all endpoint-zero gap configurations dealt with a.e. positive law/limits. Source root interval product≤JB, as already proved. Every bad preimage has the same fixed target sign, the same actual E/U endpoint identities, and this bound applies separately then sum N_bad terms, no preimage assumed equal weight.
+
+## Joint improved debt and scalar sufficient condition
+
+Write P=J+B+W,R=(J+B)/P,θ=J/(J+B),a=θ(1−θ),K=k_L+k_R. Bad-to-target S ratio controlled above. Pointwise B/(W+B)≤R and J/(W+J)≤R, hence their product powers≤R^K. Combined target+all its bad preimages balance debt sufficient if actual spectator-only V_good expectation of
+ W²−2W(J+B)−2JB−2N_bad JB (B/(W+B))^{k_L}(J/(W+J))^{k_R}
+is nonnegative. This follows actual kj score numerator, bad skew full ±1 costs 2/3 each in the fixed sign, target W² reverse-event credit. Divide P², and use a≤1/4 to obtain the true pointwise lower function
+ p_imp(R)=1−4R+(5/2)R²−(N_bad/2)R^{K+2}.
+It has exactly one sign change from positive to negative on [0,1]: for R≤4/5, derivative −4+5R−(N_bad/2)(K+2)R^{K+1}<0 except possible harmless endpoint equality; for R≥4/5 the base quadratic 1−4R+(5/2)R² is already negative (convex and both endpoint values negative), subtracting only more. At R=0 positive. Thus use the genuine joint R likelihood comparison of kl, including its single-crossing integral argument (p_imp need not be globally monotone). It suffices that E_ref p_imp≥0 under the exact two-soft Dirichlet mixture kl. In terms of original structural weights Z0,M_l,D therein, the scalar sufficient inequality is
+ 1−4 M1/[Z0 D]+(5/2) M2/[Z0(D)_2]−(N_bad/2) M_{K+2}/[Z0(D)_{K+2}]≥0.
+This is a true refinement of the previous worst-angle average debt and ignores neither actual soft mark weight nor original bad mass. All marked moments are explicit ordinary Gamma binomial sums. It is enough to prove this same target condition or another valid one for every bad-receiving target, and separate fixed-pair guards for other good words. No pair chosen by target, no donor reused across groups.
+
+## Sharp illustrative disjoint-star example now met by the common enhanced bound
+
+In the actual two-star family kk with q soft labels on each side, h_L=h_R=1,N_bad=1,k_L=k_R=q, the kl structural mixture simplifies after factorial cancellation to H_m=Σ_{a+b=m,0≤a,b≤q} binom(m,a), t=2+2q−m,D=2q+3. For q=4, H_m for m0..8 is 1,2,4,8,16,30,50,70,70, total Z0=251. Exact first/second rising sums M1=912,M2=4858. K+2=10 gives M10=1522346918400 and (D)_10=(11)_10=670442572800 (all directly from Σ H_m(t)_10, structural moment arithmetic). The reference inequality evaluates to
+ 1−4·912/(251·11)+(5/2)·4858/(251·11·12)−(1/2)·1522346918400/(251·670442572800)
+ =2836711/69560634 >0.
+Thus the enhanced GENERAL nonordinal soft method already guarantees q4 for this true example, matching its actual fixed-pair sharp threshold (q3 actual probability>2/3, q4 balanced as independently computed in kk). This does not establish sharpness for other families. With D9, the raw total soft count for a genuinely bad focal pair is at most7 (as further row-limit note), so even this improved sufficient moment bound may not suffice and a different fixed pair or sharper actual support geometry can be necessary. No broader D9 claim or new count.
+
