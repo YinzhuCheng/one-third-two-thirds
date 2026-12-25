@@ -2210,3 +2210,126 @@ Thus fixed original Pr(y<z)≤2/3 for all true active ideals and every genuine o
 
 
 Independent exact symbolic integration: rectangle E1≤c,E2≤B, true x cap min(E-coordinates,c or s). In positive sector enlarge x cap to true rectangle edge; in negative sector lower to s. One common E no-cross selects larger rectangle orientation and r0=d only for upper positive, smaller with r0=s for lower negative; square-symmetric cancellation gives correct bounding without swapping original fixed pair. Both common min rectangle density c+B−2z exact. Piecewise order 0,s,t,1 and direct rational monomial integration independently produced all seven stated signed integrals exactly, not any native profile check; fixed original y/z with full A3 restoration and b integrated as1986. Y2 common all actual other colours now closed, Y2 private and other common colours separate. True K0 guard, no new overall size. 26/45 remains.
+
+
+## NEON3-005 PARTIAL — true nozero short-chain rank log-concavity, two conditional cutoff theorems
+
+True A1/B3 nozero fork, a,b roots,b<x,y, Y actual losing pure chain of two, opposite X size M≤7, U true both-supported, retaining every actual C relation. U0 omits y1, U1 waits y1 only, U2 waits y2. Delete actual Y and freeze entire true V=X∪U word; m,n are real counts before first actual y1,y2 successor (sentinel), m≤n≤8 by actual degree. The direct guard m_min=min across true V words is used, not approximate shape equivalence. Under global original strong a→x,x→y, necessary uniform actual C-word raw identities E_Cu>1/3,E_Cv>2. The two signed results: if m_min≥2, all M∈{5,6,7}; if m_min≥1, M=5. Under either guard E_Cu>1/3 ⇒ E_Cv<2, original full P no-balance impossible (not necessarily a pair wholly in B). Genuine original rank of y1 uses classical Stanley LC and exact suffix support bound. No native profile tests: shared continuous r1-envelope is partitioned into rational subintervals with monotone endpoint estimates; last zero endpoint strict via original E_Cu>1/3.
+
+## 核心引理：y1 秩分布的四条精确性质与切比雪夫尾比引理
+
+从 C 中删去 Y = {y1 < y2} 得 V = X U U。对每个完整 V-线性扩张 w in L(V)，记 m(w) 为 w 中首个 U1 U U2 元素之前的元素个数，n(w) 为首个 U2 元素之前的元素个数。由 y2 与 x、全部 M 个 X 及全部 U0 U U1 不可比，且 Δ <= 9，必有
+  0 <= m(w) <= n(w) <= M + |U0| + |U1| <= 8。
+在固定 w 上恢复 y1 < y2 时，使 rank_C(y1) = j + 1（0 <= j <= 8）的 C-线性扩张个数为精确值
+  N_w(j) = (n(w) + 1 - j) * 1_{j <= m(w)}。
+令 q_j = Pr_C(rank_C(y1) = j + 1) = (sum_w N_w(j)) / |L(C)|（0 <= j <= 8，sum_{j=0}^8 q_j = 1），并记相邻比 r_j = q_j / q_{j-1}（当 q_{j-1} = 0 时取 r_j = 0，j = 1, ..., 8）。则 (q_0, ..., q_8) 严格满足以下四条性质：
+
+(P1) Stanley 秩对数凹性：
+对有限偏序集 C 中的真实元素 y1 直接应用 Stanley (JCTA 1981, Thm 3.1, k=1)，秩计数序列 q_0, q_1, ..., q_8 对数凹（q_j^2 >= q_{j-1} q_{j+1}），等价于
+  r_1 >= r_2 >= r_3 >= r_4 >= r_5 >= r_6 >= r_7 >= r_8 >= 0。
+
+(P2) 来自 n(w) <= 8 的精确线性比上界：
+对任意 w in L(V) 及 0 <= j <= 7，因 8 - n(w) >= 0，有
+  (n(w) - j) / (8 - j) <= (n(w) + 1 - j) / (9 - j)，
+且 1_{j+1 <= m(w)} <= 1_{j <= m(w)}，故逐词成立
+  N_w(j+1) / (8 - j) <= N_w(j) / (9 - j)。
+对全部 w in L(V) 求和即得 q_0/9 >= q_1/8 >= ... >= q_8/1 >= 0，等价于
+  r_j <= (9 - j) / (10 - j)  (j = 1, ..., 8)，即 r_1 <= 8/9, r_2 <= 7/8, ..., r_8 <= 1/2。
+
+(P3) 精确 u-恒等式与一阶差分不等式：
+对每个 w in L(V)，满足 u = 2（即 y1, y2 同在槽 0）的扩张数恒为 1，而 N_w(0) = n(w) + 1，N_w(1) = n(w) * 1_{m(w) >= 1}。
+- 若 m_min >= 1：逐词有 N_w(0) - N_w(1) = 1，且 N_w(1) - N_w(2) = 1 + (n(w) - 1) * 1_{m(w) = 1} >= 1。对全部 w 求和得精确恒等式
+    p_2 = Pr_C(u = 2) = q_0 - q_1，
+    E_C[u] = q_0 + p_2 = 2 q_0 - q_1，
+    q_0 - q_1 <= q_1 - q_2。
+  用比值写出即：r_1 >= 1/2 且 r_2 <= 2 - 1 / r_1。
+- 若 m_min >= 2：逐词还有 N_w(1) - N_w(2) = 1 且 N_w(2) - N_w(3) = 1 + (n(w) - 2) * 1_{m(w) = 2} >= 1。求和得
+    q_0 - q_1 = q_1 - q_2 <= q_2 - q_3。
+  用比值写出即：r_2 = 2 - 1 / r_1（由 r_2 >= 1/2 得 r_1 >= 2/3）且
+    r_3 <= 2 - 1 / r_2 = (3 r_1 - 2) / (2 r_1 - 1) := r_3^*(r_1)。
+
+(P4) 精确 v-上界：
+在每个 C-线性扩张上，初始纯 X-段长 v 不超过 y1 之前的元素数 rank_C(y1) - 1，且不超过 M = |X|，故
+  E_C[v] <= sum_{j=0}^8 min(j, M) q_j。
+
+下面给出一个 2 行切比雪夫求和引理用于控制尾部比值：
+引理（尾部加权比单调上界）：设 a_0 <= a_1 <= ... <= a_k 为非降实数列，w_0 > 0, w_1, ..., w_k >= 0 满足 w_t / w_{t-1} <= c_t（c_t > 0，t = 1, ..., k）。令 W_0 = 1, W_t = prod_{s=1}^t c_s，则 w_t / W_t 关于 t 非增。由正权测度 W_t 上的 Chebyshev 求和不等式，
+  sum_{t=0}^k a_t w_t = sum_{t=0}^k a_t (w_t / W_t) W_t <= ( (sum_{t=0}^k a_t W_t) / (sum_{t=0}^k W_t) ) * (sum_{t=0}^k w_t)。
+
+------------------------------------------------------------
+
+三、定理 1 的完整代数证明（m_min >= 2，全部 M in {5, 6, 7}）
+
+因 min(j, M) <= min(j, 7)，只需对 M = 7 证明 E_C[v] < 2。
+令归一化序列 Q_j = q_j / q_0（Q_0 = 1, Q_j = prod_{t=1}^j r_t）。由 (P3) 得 Q_1 = r_1，Q_2 = r_1 r_2 = 2 r_1 - 1，故 Q_0 + Q_1 + Q_2 = 3 r_1，且 r_1 in [2/3, 8/9]。
+假设 E_C[u] = 2 q_0 - q_1 > 1/3，则 (2 - r_1) / sum_{j=0}^8 Q_j > 1/3，即
+  sum_{j=0}^8 Q_j < 3(2 - r_1)  ==>  sum_{j=3}^8 Q_j < 6 - 6 r_1。
+要证 E_C[v] < 2，只需证明
+  D := sum_{j=0}^8 (min(j, 7) - 2) Q_j = -2 - r_1 + sum_{j=3}^8 (min(j, 7) - 2) Q_j < 0。
+注意 j >= 3 的系数 (1, 2, 3, 4, 5, 5) 严格为正且非降。我们按 r_1 in [2/3, 8/9] 分 5 个有理子区间给出完全初等的上界验证：
+
+情形 1（直接上界法）：对任意 r_1，由 (P1)(P2)(P3) 有 Q_2 = 2 r_1 - 1 且对 j = 3, ..., 8 有 r_j <= min(r_3^*(r_1), (9-j)/(10-j))。记 T_1(r_1) = sum_{j=3}^8 (min(j, 7) - 2) Q_j^*(r_1)，其中 Q_j^*(r_1) = (2 r_1 - 1) prod_{t=3}^j min(r_3^*(r_1), (9-t)/(10-t))。因 2 r_1 - 1 与 r_3^*(r_1) = (3 r_1 - 2)/(2 r_1 - 1) 均关于 r_1 严格递增，T_1(r_1) 严格递增，故在任意区间 [a, b] 上有 D <= -2 - a + T_1(b)：
+1) r_1 in [2/3, 4/5]：r_3^*(4/5) = 2/3，直接计算得 T_1(4/5) = 38/15，故
+   D <= -2 - 2/3 + 38/15 = -2/15 < 0。
+2) r_1 in [4/5, 25/31]：r_3^*(25/31) = 13/19，精确有理计算得
+   D <= -2 - 4/5 + T_1(25/31) = -9491 / 1063145 (约 -0.008927) < 0。
+
+情形 2（尾比引理法）：对 r_1 in [a, b]，由 (P1)(P2)(P3) 对 j = 4, ..., 8 有 r_j <= min(r_3^*(b), (9-j)/(10-j)) := c_j。记 lambda_1(c) = (sum_{j=3}^8 (min(j, 7) - 2) W_j) / (sum_{j=3}^8 W_j)（W_3 = 1, W_j = prod_{t=4}^j min(c, (9-t)/(10-t))）。由切比雪夫尾比引理及 sum_{j=3}^8 Q_j < 6 - 6 r_1，得
+  D < -2 - r_1 + lambda_1(r_3^*(b)) * (6 - 6 r_1) <= -2 - a + lambda_1(r_3^*(b)) * (6 - 6 a)：
+3) r_1 in [25/31, 81/100]：r_3^*(81/100) = 43/62，lambda_1(43/62) = 1628389 / 677272，故
+   D < -2 - 25/31 + (1628389 / 677272) * (6 - 150/31) = -75165 / 5248858 (约 -0.014320) < 0。
+4) r_1 in [81/100, 32/39]：r_3^*(32/39) = 18/25，lambda_1(18/25) = 114913 / 46639，故
+   D < -2 - 81/100 + (114913 / 46639) * (6 - 486/100) = -5477 / 4663900 (约 -0.001174) < 0。
+5) r_1 in [32/39, 8/9]：r_3^*(8/9) = 6/7，此时 W = (1, 5/6, 4/6, 3/6, 2/6, 1/6)，lambda_1(6/7) = (6+10+12+12+10+5)/(6+5+4+3+2+1) = 55/21，故
+   D < -2 - 32/39 + (55/21) * (6 - 192/39) = 0。
+
+综上，对全部 r_1 in [2/3, 8/9] 恒有 D < 0，即 E_C[v] < 2。定理 1 证毕。
+
+------------------------------------------------------------
+
+四、定理 2 的完整代数证明（m_min >= 1，M = 5）
+
+当 m_min >= 1 且 M = 5 时，由 (P3) 有 r_1 in [1/2, 8/9]，r_2 <= r_2^*(r_1) := 2 - 1/r_1，Q_2 = r_1 r_2 <= 2 r_1 - 1。
+假设 E_C[u] = 2 q_0 - q_1 > 1/3，则 sum_{j=0}^8 Q_j < 6 - 3 r_1，从而
+  sum_{j=2}^8 Q_j < 5 - 4 r_1。
+要证 E_C[v] < 2，只需证明
+  D_5 := sum_{j=0}^8 (min(j, 5) - 2) Q_j = -2 - r_1 + 0*Q_2 + Q_3 + 2 Q_4 + 3 Q_5 + 3 Q_6 + 3 Q_7 + 3 Q_8 < 0。
+注意 j = 2, ..., 8 的系数 (0, 1, 2, 3, 3, 3, 3) 非负且非降。记：
+- T_2(r_1) = sum_{j=3}^8 (min(j, 5) - 2) Q_j^{**}(r_1)，其中 Q_2^{**} = 2 r_1 - 1，Q_j^{**} = Q_{j-1}^{**} * min(r_2^*(r_1), (9-j)/(10-j))（T_2 关于 r_1 严格递增）；
+- lambda_2(c) = (sum_{j=2}^8 (min(j, 5) - 2) W_j) / (sum_{j=2}^8 W_j)，其中 W_2 = 1，W_j = W_{j-1} * min(c, (9-j)/(10-j))。
+
+在 [1/2, 8/9] 上分 7 个有理子区间验证：
+情形 1（D_5 <= -2 - a + T_2(b)）：
+1) [1/2, 3/4]：r_2^*(3/4) = 2/3，D_5 <= -37 / 54 (约 -0.685185) < 0。
+2) [3/4, 39/50]：r_2^*(39/50) = 28/39，D_5 <= -3951613 / 15422940 (约 -0.256217) < 0。
+3) [39/50, 79/100]：r_2^*(79/100) = 58/79，D_5 <= -57000589 / 1947504050 (约 -0.029269) < 0。
+
+情形 2（由切比雪夫尾比引理，D_5 < -2 - a + lambda_2(r_2^*(b)) * (5 - 4 a)）：
+4) [79/100, 4/5]：r_2^*(4/5) = 3/4，lambda_2(3/4) = 645 / 431，D_5 < -1569 / 43100 (约 -0.036404) < 0。
+5) [4/5, 81/100]：r_2^*(81/100) = 62/81，lambda_2(62/81) = 2816970 / 1845407，D_5 < -482968 / 9227035 (约 -0.052343) < 0。
+6) [81/100, 87/106]：r_2^*(87/106) = 68/87，lambda_2(68/87) = 3677508 / 2361563，D_5 < -3271559 / 47231260 (约 -0.069267) < 0。
+7) [87/106, 8/9]：r_2^*(8/9) = 7/8，W = (1, 6/7, 5/7, 4/7, 3/7, 2/7, 1/7)，lambda_2(7/8) = (0+6+10+12+9+6+3)/28 = 46/28 = 23/14，故
+   D_5 < -2 - 87/106 + (23/14) * (5 - 348/106) = 0。
+
+综上，对全部 r_1 in [1/2, 8/9] 恒有 D_5 < 0，即 E_C[v] < 2。定理 2 证毕。
+
+------------------------------------------------------------
+
+
+
+### Independent exact math audit and corrections
+Both main analytic conditional theorems PASS, under direct actual cutoff guards m_min≥2 (M≤7) and m_min≥1 (M=5), genuine original nozero A1/B3 true short chain Y. No claimed numerical residual optima adopted, no source count. This is independent of qo/qp all-U-waits-y1 proofs; original external assigned U0 nonempty, though theorem math applies direct cutoff regardless.
+
+Actual deletion: y1,y2 are true C ideal chain, no X/U predecessor; their true successors among V=C\Y are U1/U2, U2 nested, so uniform original C complete-word restoration counts exactly n+1−j for j≤m in each literal V word with y1 rank j+1. True n≤8 because y2 misses x and every actual V name before first successor; y2 incomparable all X and U0/U1. q_j≥0 normalized actual C rank law, q0>0; contiguous positive support followed by zeros. Stanley primary rank LC (previously verified exact theorem/guard) therefore nonincreasing ratios. Exact per-word inequality N_w(j+1)/(8−j)≤N_w(j)/(9−j) for j0..7 follows n≤8 and nested j≤m indicators, including zero rows, so r_j≤(9−j)/(10−j). No synthetic normalized local probability.
+
+If m_min≥1, n≥1, true p2=1/e(C) times e(V), since exactly one restore both Y gap0 per V word. N_w(0)−N_w(1)=1 and N_w(1)−N_w(2)≥1 (including m=1: value n≥1). Thus E_C u=2q0−q1 and q0−q1≤q1−q2. In particular r1≥1/2 and r2≤2−1/r1 from q2≥0. If m_min≥2, n≥2, additionally N_w(1)−N_w(2)=1 and N_w(2)−N_w(3)≥1. Since n−1≥n/2, r2≥1/2; hence r1≥2/3. Equal first two differences yield Q2=2r1−1, and next difference gives r3≤(3r1−2)/(2r1−1). Actual P4 v≤min(j,M) always even if early U0 truncates. Same true original raw no-balance constraints E_Cu>1/3 and E_Cv>2 from qh; no per-word choice of pair. Normalized Q_j=q_j/q0 tail budgets exactly <6−6r1 (after index2, m_min≥2), <5−4r1 (after index1, m_min≥1). If tail absent, target D strictly negative immediately. Otherwise true ratio monotonic and linear bounds control each tail ratio; Chebyshev inequality uses reference positive W_j, actual Q_j/W_j nonincreasing, even with trailing zeros, increasing positive coefficient sequence. Hence weighted tail average ≤reference and total strict tail budget preserved. Reference product, λ values depend on fixed interval upper endpoint, not choosing actual comparison. Direct T bound monotone by strictly increasing endpoint ratios and positive weights. All denominators positive on used domains.
+
+Independent exact rational replay (BigInt reduced numerator/denominator arithmetic; each direct branch starts Q2=2r1−1 at interval upper b, and multiplies min(c,(9−j)/(10−j)), each tail branch normalizes reference products from index3 or2), produced exactly:
+T1 interval final D upper: −2/15, −9491/1063145, −75165/5248858, −5477/4663900, 0.
+T2: −37/54, −3951613/15422940, −57000589/1947504050, −1569/43100, −482968/9227035, −3271559/47231260, 0.
+Both final zeros come from strict original E_Cu>1/3 used in tail budget, so final D<0. These are finite rational interval endpoints proving shared continuous LC envelope, not native profiles/keys.
+
+Scope corrections: use direct m_min≥k, equivalently every true U1∪U2 element has at least k actual strict ancestors within V (including actual X,U0, and potentially earlier U1/U2; minimal ancestor argument achieves min inside X∪U0). The assertion every full U-min has an X ancestor is sufficient for m_min≥1 under original premise on U0-min (and if all U-min indeed have X ancestor, every U has one by transitivity); do not substitute approximate shape equivalence without stated actual pure-predecessor guard. Conclusion is original P admits fixed balance of at least one original involved pair (in the chosen strong no-balance OR); proof does not assert the pair lies wholly inside B, since a/x includes a. External approximate claimed residual optima in Section5 not rigorously derived, not certified; retain as diagnostic only. R1/R2 true cutoff remaining guards separate. Exact degree observations there follow y2 bound but not sufficient to close. No new full W5 or A1/B3 whole claim.
+
+
+Only the two stated real m_min guards signed. Original residual numerical optimization claims not proved, not adopted; actual m_min=1 at M6/7 and m_min=0 other M remain distinct gaps in this method. Additional pure-predecessor premise retained where converting m_min to source support shape; actual direct cutoff sufficient by itself. No new W5 root-size count, 26/45 unchanged.
