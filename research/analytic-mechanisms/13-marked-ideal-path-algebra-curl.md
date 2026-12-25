@@ -5243,3 +5243,20 @@ bounds truedemandΣ λ_xy d_xy. Weighted Jensen gives an actual fixed E pair wit
 Normalize W=1. Relative C_rel minimization is an actual finite linear program: nonnegative edge weights sum1; introduce u_p,v_p≥0, impose u_p≥each displayed c_{y,z} for p≤z, v_p≥each d_{x,z} for p≥z, minimize sum tokens. Similarly absolute cost LP. Any EXPLICIT choice of fixed weights with cost≤τ proves balance on E using the theorem. More generally optimum C implies δ(P)≥F(C). This optimization has only actual support graph and fixed majority-edge incidences; it is not a finite sign table on cap profiles or an assertion of local comparison orientations. In a strict analytic use one may exhibit analytic weights/cost bounds; the LP theorem itself is exact.
 
 Equivalent resource obstruction under no balance: each fixed strong edge x→y has d_xy>τ. Thus the actual active-token transport described above gives a feasible fractional assignment of each lower token p (unit capacity) to pairs (actual witness z≥p, actual target y supported by z), and each upper token to (actual witness z≤p, actual source x supported by z). A lower assignment mass contributes simultaneously to precisely those actual edges entering y whose source omits z; an upper assignment contributes to actual edges leaving x whose target omits z. Each strong edge receives total mass >τ. If the actual graph admits no such allocation, original no-balance is impossible. This is a genuine edge resource certificate, not a sufficient condition for a poset to lack balance. It is exactly the linear dual feasibility companion to weighted costs (one token chooses its maximum-cost allowed witness/source or target). Both formulations preserve all actual labels and support comparabilities. They sharpen the support-union and closure capacity functions without asserting a universal D9 classification.
+
+---
+
+### 1205lb sharpening: definitive uniform threshold
+
+#### 4. Sharpened, definitive threshold retaining the truncated i factor
+
+The coarse E j≤h0 bound above can be improved by exactly a factor two without changing any geometry or using independent moments. In the same conditioning of §2, put a=min(1,(u−l)/(W+J0))∈(0,1] and s=W/(W+J0). Then the actual j is exactly (a−s)_+/s, and the ACTUAL i interval volume is (W+J0) min(a,s). After extracting W from the actual e,j volume, preserve this truncated i factor in the reference law: density proportional to s(1−s)^(h_T−1) min(a,s). The remaining true likelihood is (D0+W/2) times the genuine Q volume and any actual fixed-u feasible indicator, nondecreasing in s exactly as in §2. Since j decreases in s, the original expectation is at most the reference expectation. At h_T=0 it is zero as before.
+
+For h_T≥1, write h'=h_T for clarity. Under this reference the unnormalized denominator and numerator are
+ D(a)=∫_0^a s²(1−s)^(h'−1) ds + a ∫_a^1 s(1−s)^(h'−1) ds,
+ N(a)=∫_0^a (a−s)s(1−s)^(h'−1) ds.
+For 0<a<1 their derivatives have N'(a)=∫_0^a s(1−s)^(h'−1) ds, D'(a)=∫_a^1 s(1−s)^(h'−1) ds>0. The ratio N'/D' is nondecreasing, because the numerator increases and denominator decreases. Both N,D vanish at zero, so N(a)/D(a) is a running weighted average of N'/D' over (0,a), hence nondecreasing. By continuity the worst allowed a is1. At a=1 the reference tilt includes an extra s and is Beta(3,h'), giving E[(1−s)/s]=h'/2 exactly (Beta integral). Thus the true same-law uniform bound improves to
+
+ E j ≤ h0/2.                                             (2*)
+
+The conclusion §3 consequently holds under the strictly larger genuine parameter region h0 ≤ 2(m−1)/3. In particular a terminal chain of three actual names, all omitting the same single T label, already closes in the real empty-soft forced-stem model. If the true left e,j volume specializes to W²/2 (D0=0), the same argument uses Beta(3,h') before the truncated i factor and Beta(4,h') at a=1, improving to h0/3; this specialization is not needed and often already closed by other fixed support comparisons. The h0/2 result is the definitive uniform claim, preserving all original weights and the actual u cap.
