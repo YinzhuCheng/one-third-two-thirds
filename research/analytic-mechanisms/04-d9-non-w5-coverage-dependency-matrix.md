@@ -1074,3 +1074,125 @@ For the separate required UNWEIGHTED K0=1 proof at m0=1 C≤5, t1 v≥2 raw≤�
 These repairs use explicit true slot rank counts, one-time earlier donor matching and one exact H-weight surplus, no diagnostic cap enumeration or assumed equality of weights between unrelated slices.
 
 Source receipt: theorem3 tag10 01234 and 01342 four original groups each (part 0:0–3 and 12–15); theorem4 tag11 01234 and 01243 eight each (part 1:4–11 and 12–19); 24 distinct source control signatures. Each true original strong direction remains fixed, prior theorem1/2 source groups disjoint. Strict original1280 +24→**187/315=59.37%**. Remaining C5 theorem5 12 and theorem6/7 18+8 pending. No parent count.
+
+
+## C5 theorem6/7 repair: s0=1 exact occupancy polynomials, all original H (1437mq)
+Independent reviewer 1053. Scope only s0=1 slice for tag10 J=S(a,0)+2S(0,1)+S(3,2), tag11 J=S(a,0)+2S(0,1)+S(2,3), actual 1280 C5 source. Other slices separate. No count. This replaces author's abbreviated rectangular/shadow argument (notably narrow strip need not one column, and s4=1 not pointwise more negative). Exact symbolic formulas, no per-cap or coefficient sign table.
+
+Use true repaired +1 caps and full restoration weights as mo/mp and C5 Section1. For each compatible actual within-slot order, J0 is m0=0 score; J1(H)=J1(1)+M(s,H) J0 exact, M=H−1+#names slots2..H. Write A=J0 sum and B=J1(1) sum. Fixed s0=1 and fix E=s4. Let i be slot of winning label u (tag10 u=3, tag11 u=2) and j slot of v (other of2,3), t=s1. True relations imply i,j≥t and s0=1. Tag10 cap i≤6 (m0), ≤5(m1), j≤7/6; tag11 both≤7/6. K1≤min(K_u,K_v). Denote caps P=K_u,Q=K_v.
+
+### I. E≥2: exact auxiliary deletion/occupancy (not original factor deletion)
+Temporarily count only 0,1,u,v **as an order-counting auxiliary**. Within t=1, i,j≥2 roots both first, two orders; true full restoration e=2 (4 outside head). Each fixed actual successor tail order with favorable i<j has (A,B)=(-1,6); unfav i>j=(-25,-48); equal-slot average over its two successor orders (-13,-21). For t≥2, 0 alone first e=1, each fixed actual tail order favorable (9,17), unfav (0,2), equal average (9/2,19/2). When successor ties root1 at t, true 1 must precede tied successors, giving unique insertion before them in auxiliary word. These coefficients follow directly from actual a restoration:
+ t1 root ranks1/2: J0 a+2S01 sums−9, J1(1) sum−12; add ±2Z.
+ t≥2 e1,r0=1: a score J0=0,J1(1)=2 and 2S01=2Z.
+Tag10 and tag11 identical on i,j≥2 because actual 0 precedes both these slots (whether graph also has arc to u), and 1 supports both.
+
+For axes t=1, local head count gives following exact (A,B) WITHOUT the later spectator insertion multiplicity:
+                 i=j=1       i=1<j       j=1<i
+ tag10          (−72,−185)  (−18,−30)  (−35,−83)
+ tag11          (−54,−136)  (−5,1)     (−35,−83).
+These are true induced small head permutations (tag10 corner5 orders, tag11 corner4; tag10 favorable axis head {0,1,u}, 1<u with3 orders; tag11 both roots before u with2, unfav both graphs2). Applying original rank formula to these orders yields displayed pairs. Tag11 coefficients both ≥ corresponding tag10, so using tag11 gives valid upper for both, for every M≥0. No per-cap table used.
+
+Now insert actual spectator4 at E≥2. It has only actual predecessor0 already in slot1 and no successor, so every auxiliary compatible order admits exactly 1+n_E insertions into actual slot E, where n_E=number of t,i,j equal E. This is exact actual rank multiplicity; e, original A and B unchanged by outside-slot insertion, while full M includes 1_{2≤E≤H}. Thus full score for each auxiliary order is (1+n_E)(B+M A). Every factor restored. In particular at t=E and i/j tie, extra multiplicity reflects actual spectator before tied successors, not doubling every constrained order indiscriminately.
+
+For i>Q if P>Q, entire excess unfavorable strip can be dropped in upper bound: t1 axis j1 negative; for j≥2 t1 coefficient (-25,-48) per base tail order, actual factor m=1+n_E times any tail tie count. Source t≥2 has A=0,B=2 per order; its total tail multiplicity ≤ m(1+1_{t=E}) (root1 extra possible only at that tie), so at most (K1−1+1)m≤7m, giving B≤14m and donor−48m. Thus every such complete cell negative for all H; no A harm. Reduce to P≤Q. Also increase K1 to P in upper since each t≥2 source original score nonnegative (A,B≥0). This is a valid overdomain respecting K1 cap because P≤maximum of corresponding root cap in these graphs (tag10 winning K3 equal/smaller than root1 bound, tag11 equal).
+
+For P=1 no positive t≥2; all A coefficients negative, B at most corner plus favorable axis (actual multiplier at most2 when tied), strictly negative given Q≤7. H increments negative automatically. Below P≥2.
+
+### Exact base rectangular formulas and E cancellation
+With 4 absent for counting, define A0(P,Q), B0(P,Q) as full auxiliary sums with tag11 upper axis numbers, and K1=P. Group interior square i,j∈[2,P] by unordered pairs i≤j, including diagonal. For each i, each orbit (P−i+1 options j) gives exact A=9i−35, B=19i−61, including diagonal (two actual tail orders). Favorable strip j>P, i≤P gives A=9i−10, B=17i−11 per ordered point. Consequently
+ A0=−54−5(Q−1)−35(P−1)+Σ_{i=2}^P(P−i+1)(9i−35)+(Q−P)Σ_{i=2}^P(9i−10),
+ B0=−136+(Q−1)−83(P−1)+Σ(P−i+1)(19i−61)+(Q−P)Σ(17i−11).
+The symbols here are exact upper-auxiliary coefficients; for tag10 replace its weaker axes by tag11 as above.
+
+Let S_h^A=Σ auxiliary A·n_h, h≥2. If h≤P, axis contribution−40; square spectator occurrences Σ_{i=2}^P(9min(i,h)−35)+(9h−35) (extra diagonal occurrence), plus source t=h contribution9 binom(P−h+2,2); strip i=h plus t=h contributes (Q−P)[9h−10+9(P−h+1)]. Using exact identity
+ Σ_{i=2}^P min(i,h)+h+binom(P−h+2,2)=P(P+3)/2,
+we obtain S_in^A=−40+(9P²−43P)/2+(Q−P)(9P−1), independent of h. For P<h≤Q only strip column contributes, S_out^A=−5+Σ(9i−10). For h>Q zero. Analogous true B occurrence counts (axis−82, square19,−61, strip17,−11, t=h positive strip17) give S_in^B=−82+(19P²−65P)/2+(Q−P)(17P+6), S_out^B=1+Σ(17i−11). Thus actual m0 A=A0+S_E^A, H1 B=B0+S_E^B, with in/out/zero branches. This exact collapse of E is from true slot occupancy counts, not finite profile signs.
+
+### Uniform first two signs
+At P≥2, all these expressions increase with Q (base slope−5+Σ(9i−10)>0 for A and 1+Σ(17i−11)>0 for B; in extra slopes positive, out extra independent). Thus bound at Q=7 for m0 A, Q=6 for m1 H1 B, keeping branch expression even when enlarging cap (this is algebraic monotonic of that expression, need not change E branch).
+For A at Q7:
+ in expression A0+S_in^A with x=P−4 is −51−17x/2−33x²/2−3x³. |x|≤3; cubic≤9x², so ≤−51−17x/2−15x²/2<0 by completing square.
+ no tie A0 with x=P−3 is −96−3x²−3x³≤−84 on x∈[−2,4] (for x≥−1 nonpositive added term; on [−2,−1] at most12).
+ out A0+S_out^A equals in polynomial with P replaced by P−1, still negative (P≥2).
+For B at Q6:
+ in expression with x=P−3 is −81−14x/3−23x²−16x³/3. x∈[−2,3], cubic≤32x²/3, so quadratic upper strictly negative by completing square.
+ no tie B0 with x=P−2 is −145−49x/6+x²/2−16x³/3. On x∈[0,4] ≤−137 by dropping nonpositive and bounding x²/2≤8; on [−1,0] ≤−131 by absolute bound.
+ out B0+S_out^B equals in polynomial with P replaced P−1, still negative. All identities from displayed sums (sum integers and squares), no native coefficient maxima.
+
+### Every H increment via exact second occupancy moment
+H advance h−1→h for h=2..5 increases same actual M by 1+n_h+1_{h=E} (since spectator actual slot E counts once). Using full insertion factor 1+n_E, exact upper auxiliary increment
+ Δ=Σ A (1+n_E)(1+n_h+1_{E=h}).
+Define mixed base C_{E,h}=Σ A n_E n_h. For E≠h both ≤P, spectator pair term is F(min(E,h))=9 min−35; t=min contribution from all partner choices gives9(P−min+2), strip adds9(Q−P). Hence C_{E,h}=9Q−17. If one ≤P, other in strip P<..≤Q, spectator pair contributes9 min−10, source t=min partners through P contributes9(P−min+1), total9P−1. Two distinct strip indices cannot both occur in t,i,j, so 0. Outside indices similarly0. For E=h, combinatorial identity n_h²=n_h+2 binom(n_h,2), and exact two-occurrence count sum A·binom(n_h,2) is9Q−17 if h≤P (same spectator pair plus t=h matches count just derived), zero otherwise.
+Therefore signs of Δ for both within square reduce to A0+2S_in+9Q−17 (diagonal case E=h is exactly TWICE this). Mixed square/strip reduces A0+S_in+S_out+9P−1. Both strip reduces A0+2S_out (diag twice). One index outside Q gives A0+S appropriate; both outside no new terms (E=h gives2A0). For P≥2 these three key expressions increase with Q up to6; at Q6 they equal respectively the A-in Q7 polynomial evaluated at P+1, P, P−1. This follows directly from above sums and uses P≤6, P±1∈[1,7]. All strictly negative by earlier cubic bound. Hence all H increases decrease upper, and H1 negative gives every H. This proves exact all-H s0=1 E≥2 result.
+
+### II. E=1: real head coefficient upper (not claimed pointwise stronger)
+With spectator4 actually in head after root0, true exact local (A,B) coefficients for t1:
+ i,j≥2 favourable (6,39), unfav(-39,-87), diag pair(-33,-48). t≥2 favourable (10,27), unfav(-2,0), diag pair(8,27). Reason t1 head {0,1,4} orders 014,041,104, e3 and r0 counts1,1,2; t≥2 head {0,4} fixed order, e2,r0=1. Apply exact original a formula, then actual tail S_uv.
+Axes t1:
+                   i=j=1        i=1<j       j=1<i
+ tag10           (-245,-711)  (-24,-15)  (-96,-266)
+ tag11           (-199,-567)  (-6,34)    (-96,-266).
+These follow from true head induced orders with 4 included; exact same-rank restoration for each. Tag11 dominates for every nonnegative M. No 4 tail multiplicity. These formulas show author's pointwise claim s4=1 always stronger was false; need genuine sum.
+
+If P>Q, unfav strip including axis and all t sources negative or zero (unfav t≥2 A=-2,B=0), so drop. In remaining P≤Q domain drop unfavorable t≥2 sources only as nonpositive for every M. Increase positive t cap to P (valid upper after discarding negatives); replace diag source A=8 by10 (M≥0). Thus define a uniform upper auxiliary sum with square orbit A=10i−43,B=27i−75; favorable strip A=10i−4,B=27i+12. Corner and axes use tag11. Exact algebra for this upper:
+ A*=−199−6(Q−1)−96(P−1)+Σ_{i=2}^P(P−i+1)(10i−43)+(Q−P)Σ(10i−4),
+ B*=−567+34(Q−1)−266(P−1)+Σ(P−i+1)(27i−75)+(Q−P)Σ(27i+12).
+For P≥2 these increase Q, bound at Q7 for A,Q6 B. At fixed Q≤7 forward difference A*(P+1)−A*(P) ≤−54+25P−10P²<0, by direct summing new orbit terms. For B Q≤6, forward difference ≤−32+36P−27P²<0. Starting P=1 has A*≤−199,B*≤−397, so strict.
+H increment of this same pointwise-upper modified score equals A*+slot-h occupancy coefficient. Since E=1 contributes no H increment, only t,i,j. Same first-occupancy computation: for h≤P,
+ S_h=−102+5P²−28P+(Q−P)(10P+6)≤−66−5P²+26P<0 at Q≤6; h in strip P<h≤Q gives S_h=−6+Σ(10i−4)≤174 for P≤6, while A*≤−199. Outside Q zero. Thus all H increments negative for this single uniform upper, and B*<0. No changing upper coefficients with H. This completes s0=1 E=1 and hence all s0=1 original slices.
+
+### Status
+The true restored s0=1 slice of both Thm6/7 now has explicit analytic proof under full repaired original caps, all H. It replaces author narrow-strip/count claims; no finite cap scan. Remaining s0≥2 slice for m0=1 H=1 (and easy s0>s1 when K1=1) needs separate proof before whole original source retirement. No count here.
+
+## C5 theorem6/7: later root s0≥2 true H1 rectangular repair (1437mr)
+Independent reviewer 1053. Completes remaining slice of 1437mq, not a new source family. tag10 01432 J=S(a,0)+2S(0,1)+S(3,2), tag11 01423 J=S(a,0)+2S(0,1)+S(2,3), original fixed same directions. Actual recovered scorer and +1 caps as C5. No a-score shift or native-cap sign table. With mq, mathematical PASS candidate for all original branches, exact 18+8 groups curator to verify.
+
+If s0>s1, true a→0 contributes +Z because s0≥2, and 2S01 contributes −4Z, Suv≤+Z; every actual order gives ≤−2Z. Thus when K1=1 all later s0 slices negative for every m0,H, covering those branches directly. Only Branch II m0=1,H=1,K0,K1≥2 needs later-root proof.
+
+### Fixed original later root t=s0≥2 and spectator cap E=s4≥t
+Write i slot of u (tag10 u=3, tag11 u=2) and j slot of v opposite. If K1<t, all orders have s1<t and negative as above. For any spectator i<t or j<t, true graph forces s1≤min(i,j)<t, also negative; tag10 can have u=3 earlier than t, this is explicitly discarded as nonpositive, not assumed impossible. Thus consider i,j≥t and K1≥t.
+
+We can uniformly upper by tag11 actual same-slot orders on this remaining domain. The only graph difference is tag10 lacking arc0<3. For s1≥t and i,j≥t, this matters only if u=3 shares slot t, and an extra tag10 order violating tag11 has 1<u<0 by true 1<3. Its actual S(a,0)=+Z,2S01=−4Z,Suv≤Z so extra order negative. For s1<t entire score of any order negative, any extra tag10 same-slot order similarly decreases sum. For s1>t all slots of u,v later than0, graphs identical there. Thus tag11 order count is conservative for same actual caps and restoration weights. No assertion graph automorphism.
+
+Let m234 denote number of actual tail orders of u,v,4 after auxiliarily removing roots (all three incomparable), i.e.1+ties+2 triple tie. Original full weights depend e exactly:
+- s1=1 (<t), all other slots≥t≥2, e=1 and Z1=5;
+- 2≤s1<t, e=0,Z1=2;
+- s1≥t, e=0,Z1=2.
+No original score shifted to first slot: a→0 retained +Z throughout because actual s0≥2.
+
+For s1<t, root1 earlier, root0 before its tied successors/4 uniquely, so per tail order favourable i<j original score −2Z, unfav −5Z, equal average −7Z/2 across the two successor orders. Their total over all s1=1..t−1 is favourable (−4t−2) m234, unfav (−10t−5)m234, equal average combining these. For s1>t, per tail order favourable +8, unfav +2, equal average5; root1 insertion unique before its tied successors except when s1=E spectator4 shares, true extra number is 1+indicator{i=j} (same argument as mq), or use free spectator4 insertion factor 1+n_E when E>t.
+
+At s1=t:
+- if E>t, roots share slot t, both before any tied successors, two root orders. Sum a contribution2Z and doubled S01 sum−2Z cancel. Hence per tail order favourable +4, unfav −8, equal average−2.
+- if E=t, true head includes roots and 4 with 0<4, plus k of the two successors tied to t. For k=0 head {0,1,4} gives3 orders (0 first relative1 twice,1 first once), combined favourable +12, unfav −6, equal average3 per tail order. For k=1 head with one common successor has5 orders (0 before1 three, reverse two), favourable total16, unfav−14, whereas tail m234=2 (same slot4 and that successor); these are ≤12·2,−6·2 respectively. For k=2 all five names same slot, tag11 exact14 orders, true doubled score−2, ≤3·6. Thus the uniform E=t upper per tail order (12,−6,3) holds for all actual cases. These are local induced rank counts, no caps scan.
+
+Every contribution for s1>t nonnegative. If winning spectator cap P_raw > losing cap Q_raw, the excess unfav cells can be discarded: earlier s1<t alone ≤(−10t−5)m, same-slot term at most−6m, later sources at most 2m(K1−t+1) including possible one spectator tie, which is ≤10m as t≥2,K1≤6. Hence strictly negative excess. Reduce to P_raw≤Q_raw, increase K1 to P_raw for upper on positive later sources (negative earlier unchanged). Shift NOT the actual weights but only spectator indexing to i'=i−t+1,j'=j−t+1, caps P=P_raw−t+1,Q=Q_raw−t+1 with 1≤P≤Q≤7−t≤5; keep true t and E throughout. Later s1 source count min(i',j')−1.
+
+### E>t: exact symmetric base rectangular score
+E'=E−t+1≥2. With spectator4 omitted only for counting insertion and later restored, aggregate over actual s1 at fixed unordered square orbit i'≤j'≤P:
+ earlier opposite-direction pair total−14t−7, same-slot pair−4, later s1 pair10 per allowed value, giving
+ F(i')=10i'−14t−21.
+Favorable strip j'>P gives G(i')=8i'−4t−6.
+Thus base (no spectator insertion yet) upper rectangular score
+ W_t(P,Q)=D_t(P)+(Q−P) Σ_{i=1}^P G(i),
+ D_t(P)=Σ_{i=1}^P(P−i+1)F(i).
+All actual weights as above included. There are no first-slot axis corrections because i,j≥t.
+
+Restore spectator4 at E'>1. It is independent of roots/other names inside this later slot except 0 earlier, so usual true free insertion count. If E'>Q, no tie correction. If P<E'≤Q, only strip column repeats, extra ΣG, so full bound W_t(P,Q+1). If 2≤E'≤P, square extra Σ_{k=1}^P F(min(k,E')) + F(E') + 10 binom(P−E'+2,2) (diagonal tie and true extra root insertion when s1=E), strip extra (Q−P)[G(E')+8(P−E'+1)]. Using Σ min+E'+triangle=P(P+3)/2+1, these extra are
+ 10[P(P+3)/2+1]−(14t+21)(P+1) = Σ_{i=1}^{P+1} F(i),
+ and (Q−P)G(P+1).
+Consequently full restored score exactly bounded by W_t(P+1,Q+1) in this tie branch. These are actual insertion count identities, not assuming spectator missing or moving its cap.
+
+All these W_t ≤ corresponding W_2 because F,G decrease in t, and enlarged indices satisfy 1≤P≤Q≤6 even after tie shift. For fixed P, W_2 affine in Q so bound at Q=P or Q=6. Here F(i)=10i−49,G(i)=8i−14. At diagonal W_2(P,P)=D_2(P), forward difference D_2(P+1)−D_2(P)=(P+1)(5P−39)<0 for P≤5, starting D_2(1)=−39. At Q=6 forward difference −7P²+22P−69<0, starting W_2(1,6)=−69. Thus strict negative across all actual index ranges, including in/out tie branches.
+
+### E=t: use true same-slot upper
+Use per-tail upper (12,−6,3) for s1=t proven above. Square orbit now upper F1(i)=10i−14t−11, favorable strip G1(i)=8i−4t+2. Spectator E'=1 is already in roots' slot, so no s1>t extra insertion. Tail multiplicity m234 adds extra square row/column ties at i'=1, including double diagonal increment: (P+1)F1(1). Strip extra only i'=1 repeated: (Q−P)G1(1). Thus full true bound
+ W1_t(P,Q)=Σ_{i=1}^P(P−i+1)F1(i)+(P+1)F1(1)
+ +(Q−P)[Σ_{i=1}^P G1(i)+G1(1)].
+All coefficients increase toward t=2, so uniform upper W1_2 on 1≤P≤Q≤5. Again affine Q, endpoints Q=P or5. F1=10i−39,G1=8i−6. At diagonal forward difference (P+1)(5P−29)−29<0 for P≤4, starting −87. At Q5 forward difference −7P²+8P−52<0, starting −71. Strict negative.
+
+### Result
+All positive possible s0=t≥2,H1 true fixed-s4 slices covered and analytically negative (any discarded cells nonpositive). Together with complete s0=1 proof 1437mq and easy s0>s1 other branches, all actual repaired +1 caps and restoration H are strictly negative for the same original fixed scores of Thm6/7. No claim the author's stated numeric maxima necessary or reproduced by these conservative bounds; proof replaces the omitted row/reserve arguments entirely. Curator reconciles exact 26 original groups after independent root acceptance.
+
+Original source receipt: tag10 01432 part1:0–17, 18 distinct groups (m0=0 two, m0=1 sixteen), fixed original strong directions a→0, 0→1, 3→2 with a positive shared extra weight on S01. Tag11 01423 part2:0–7, eight groups (m0=0/1 four each), fixed original a→0, 0→1, 2→3. Both s0=1 and s0≥2 true H1 (plus other negative slices) independently and root reviewed, no source overlap with preceding theorems. Strict original1280 +26→**213/315=67.62%**; C5 remaining theorem5 twelve. No parent count.
