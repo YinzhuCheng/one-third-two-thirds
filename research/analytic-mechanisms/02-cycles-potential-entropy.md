@@ -869,3 +869,62 @@ Take actual exterior chain with common K shape8, exclusive left U shape2 and rig
 The exact worst supported component of mb has u'=5,v'=1, so threshold left side 2[8·6+5]=106>72=8·9. It fails. Scalar md mean bound has S=3+337/336>4, and 16S+S²/2 is increasing and already equals72 at S=4, hence it also fails. The joint vector water fill retains v'=1 at the mean, x*=337/336,y*=0. Its threshold left side
  2[8(3+337/336)+(2+337/336)] = 52+18·337/336 =3923/56<72.
 Thus actual fixed pair is balanced by the new same-posterior vector criterion, even though both previous specific sufficient tests fail. No claim all other earlier pair theorems fail, or apparent worst component absent. This is a genuine instance where asymmetry of support incidence and limited posterior mean must be used jointly.
+
+
+## 1205fu/fv/fw — actual mixed lower/upper support graph, closed omission neighborhoods, all-pair spectrum and two-sided cancellation
+Width/degree-independent structural consequences of the fixed true pair-window theorems 1205fo/fp, as developed above. No D9 source count.
+
+### I. One actual support graph encodes the fixed pair tests (1205fu)
+Fix a genuine antichain A of t≥2 actual labels of a finite poset P and put E=P\A, retaining its actual strict order and its induced incomparability graph I_E. For each z∈E, its relations to A may be of lower polarity (below some roots and incomparable with all others), upper polarity (above some roots and incomparable with all others), or neutral (incomparable with every root). It cannot be below one selected root and above another, by transitivity and their true antichain relation. The lower/upper polarity is therefore a single genuine column property; neutral columns have no polarity.
+
+For each i∈A put M_i={z∈E:z∥i}, the actual external missing set. Write D_i,U_i the actual external lower and upper support sets, so E\M_i=D_i∪U_i with the stated column polarities. For each z∈E let o_z=|{i∈A:z∈M_i}|. For z,w∈E let o_zw=|{i∈A:z,w∈M_i}|. All sets/counts are actual, not generated-edge supports or guessed window sizes.
+
+Define c_i=|{r∈A:M_r⊆M_i}| (including i). This inclusion exactly implies D_i⊆D_r and U_i⊆U_r due to fixed polarities. Define the closed omission neighborhood subset C_i={z∈M_i:I_E(z)⊆M_i} and Z_i=|C_i|. Equivalently C_i consists precisely of actual omitted exterior labels strictly above every d∈D_i and strictly below every u∈U_i. Proof: if z∈M_i is comparable to d∈D_i, the direction z<d would imply z<i, contradiction, so d<z. For u∈U_i similarly comparable implies z<u. Thus no incomparability edge to E\M_i is exactly the claimed real reservoir condition. Empty support side vacuous.
+
+Now fix an actual pair i,j∈A, i≠j, and apply 1205fo with only these two names deleted, retaining all other selected roots as true exterior labels. Its true window i contains in every exterior word all c_i−1−1_{M_j⊆M_i} other roots with missing set subset of M_i and all Z_i labels in C_i. These label sets are disjoint and forced strictly inside by real comparisons to all actual lower and upper endpoints. Thus the uniform actual integer gap reservoir
+R_i^{ij}=c_i+Z_i−1_{M_j⊆M_i}≥1
+is valid. If M_j⊆M_i the count c_i≥2, otherwise c_i≥1, so no artificial nonpositive reservoir. Larger actual reservoirs may be substituted (e.g. actual additional true forced interiors).
+
+The true pair-exterior omission sets of 1205fo are O_i=M_i∪(A\{i,j}) and O_j=M_j∪(A\{i,j}). For any distinguishing exterior witness z in one actual directed difference (e.g. z∈D_j\D_i or U_j\U_i), exactly one of i,j omits z. Therefore its exact relevant witness budget decomposes as
+|I_P(z)∩O_i∩O_j| = o_z−1+|I_E(z)∩M_i∩M_j|.
+Indeed the roots in A\{i,j} that are incomparable to z are exactly the remaining o_z−1 omitting roots, and the other part lies in E; the partition is disjoint. Do not accidentally delete all selected roots in a fixed-pair application and miss this o_z−1 term.
+
+For polarity p∈{lower,upper}, let L^p_{ij}={z∈M_i\M_j:z has polarity p}, the true directed support difference in favor of j. Define
+K_i=Σ_p (|L^p_{ij}|+max_{z∈L^p_{ij}}[o_z−1+|I_E(z)∩M_i∩M_j|]),
+where an empty class contributes zero (and K_j uses L^p_{ji}). These are exactly the actual two-sided K_i of 1205fo. Thus if any actual fixed pair satisfies
+K_i/R_i^{ij}+K_j/R_j^{ij}≤1/3,
+it is balanced. This is a structural sufficient test computed entirely from the actual support column polarity, omission incidence sets, and exterior incomparability graph (no exterior word selection). It does not claim that absence of this test implies a counterexample exists.
+
+For strict profile inclusion M_j⊂M_i, supports of i are actual subsets of j on both polarities, hence i's actual window contains j's in every true exterior word. The 1205fp large two-sided cancellation test also lives on this graph. Its forced lower protrusion count J_min is the number of z in L^lower_{ij} with I_E(z)∩D_i=∅; indeed for such z the forced direction of comparability with every d∈D_i is d<z (the reverse would put z below i, contradicting omission); exact same argument for upper K_min using U_i. Its J_max/K_max are the respective K_i directional components. Inner actual reservoir R_j^{ij}=c_j+Z_j (strict inclusion means M_i not subset of M_j). Thus both small-loss test and large symmetric protrusion cancellation are true graph criteria with arbitrary mixed lower/upper supports.
+
+### II. Global all-pair omission spectrum (1205fv, includes earlier fq coarse form)
+For each unordered pair {i,j}, actual K_i+K_j equals Hamming distance |M_i△M_j| plus four possible nonempty directional/polarity witness maxima from I. Replace each nonempty maximum by the sum of its nonnegative witness terms, over disjoint distinguishing classes. Summing all unordered pairs gives
+Σ_{i<j}(K_i+K_j)
+ ≤ Σ_{z∈E} o_z²(t−o_z)
+   + Σ_{z∈E} Σ_{w∈I_E(z)} o_zw(o_w−o_zw).
+Proof: z distinguishes precisely o_z(t−o_z) unordered root pairs. For each such pair it contributes one Hamming unit and o_z−1 selected-root witness units, giving o_z²(t−o_z). Its remaining exterior witness contribution for w∈I_E(z) occurs exactly when the pair is distinguished by z and both omit w. The two disjoint root subsets {omit z and w} and {omit w, support z} have sizes o_zw and o_w−o_zw, so count of these unordered distinguished pairs is their product. The exterior incomparability edge sum is ordered in z,w as written; no dividing by two. Columns all supported or all omitted contribute zero to both distinctions. The inequality is a safe upper bound because we used sums instead of maxima; no unjustified equality.
+
+Put R=min_{i≠j} R_i^{ij}, an actual uniform integer reservoir≥1. If the right-hand side of the displayed spectrum bound is at most binom(t,2)R/3, some actual pair is balanced: otherwise each pair fails 1205fo, and in particular K_i+K_j>R/3 (if ≤ then K_i/R_i+K_j/R_j≤1/3). Summing would force a strict contradiction. Equality suffices. This is a width/Δ-independent actual graph sufficient condition.
+
+Coarser earlier fq form: if every true distinguishing witness in any pair has relevant incomparability count ≤b, then K_i+K_j≤|M_i△M_j|+4b (only nonempty directional classes need their b allowance). For m number of genuinely distinguishing columns, sum Hamming is exactly Σ_z o_z(t−o_z)≤m t²/4. Hence sufficient
+binom(t,2)(R/3−4b) ≥ Σ_z o_z(t−o_z)
+(and in particular if the left is ≥m t²/4). This is a Hamming packing screen, not a converse, and b is the actual witness restricted count including other selected roots.
+
+D9 specialization as a parameter input only: max degree Δ and actual antichain t imply each |M_i|≤r=Δ−t+1, since t−1 actual selected incomparable names consume degree. In particular every closed-omission point z∈C_i has exterior incomparable degree ≤|M_i|−1≤r−1. The graph spectrum uses actual o_z,o_zw, not a synthetic unconstrained code. None of these facts alone is asserted to close all residual D9 graphs.
+
+### III. Reservoir and witness budgets improve simultaneously (1205fw)
+There is a genuine complementary interaction stronger than merely adding the reservoir. If z distinguishes i,j in M_i\M_j, and w∈C_j∩M_i, then w∈M_j and I_E(w)⊆M_j, while z∉M_j. By symmetry of actual incomparability, w cannot lie in I_E(z). Hence
+|I_E(z)∩M_i∩M_j|≤|M_i∩M_j|−|C_j∩M_i|.
+Thus every closed omitted point on the supported root's side that is also omitted by the other root is both a forced interior reservoir point and a deleted possible witness cost. This is a direct relation between actual graph parameters, not an independent assumption.
+
+For strict inclusion M_j⊂M_i (i outer, j inner), put h=|M_j|−Z_j. Let ℓ,u respectively be the number of lower/upper distinction labels in M_i\M_j. Suppose ℓ,u>0 for the displayed mixed formula (if a side empty, use original fp with its zero bound). Define s_- and s_+ as maximum o_z among those two distinction classes. Let λ_- be the number of lower distinguishing z with I_E(z)∩D_i nonempty, and λ_+ the number of upper distinguishing z with I_E(z)∩U_i nonempty. Then
+J_max≤ℓ+s_-−1+h, K_max≤u+s_+−1+h;
+J_min=ℓ−λ_-, K_min=u−λ_+;
+R_inner≥c_j+Z_j.
+The first line uses the improved genuine witness bound above, the second the actual forced direction argument in I, the third true reservoir. Substituting into fp gives sufficient inequalities
+2ℓ−4u+2(s_-−1)+2|M_j|+4λ_+ ≤ c_j+3Z_j+1,
+2u−4ℓ+2(s_+−1)+2|M_j|+4λ_- ≤ c_j+3Z_j+1.
+Every extra closed omission point contributes coefficient three on the right while true two-sided protrusions compensate across the left. These are sufficient for a fixed actual balanced pair, with no requirement that either actual support side be identical. Equality suffices.
+
+At Δ≤9,t≥6, the true degree budget gives |M_j|+ℓ+u=|M_i|≤r=10−t. Example exact mixed subguard: ℓ=u=1, λ_-=λ_+=0, Z_j=|M_j| (all inner omitted exterior names have closed incomparable neighborhoods in M_j). If s_-,s_+≤3 then each sufficient inequality reduces to 2s_±−|M_j|≤c_j+5, true since c_j≥1. For t=6, r=4, if |M_j|=2 then even s_±≤4 suffices (8−2=6≤c_j+5). This is a genuine mixed lower/upper distinct-support subfamily at D9, not a statement about all D9 residuals. If some profiles are equal, their actual D/U sets agree and the transposition is an actual poset automorphism, giving a separate immediate balanced pair. No source retirement claimed.
+
