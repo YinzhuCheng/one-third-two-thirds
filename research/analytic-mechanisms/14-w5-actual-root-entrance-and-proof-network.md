@@ -2377,3 +2377,61 @@ Therefore summing all actual bare literal words produces full original fixed Q�
 
 
 Independent audit: all fixed H'_y(z) real cap truncation, actual x-short/long colour used only to evaluate same global F. h1 K≤2 true single zero slots exact. For h2 chain fixed genuine first z1, actual rows i≤a and common later cap≤5; one positive→negative row mean, full rectangle endpoint and continuous concave-in-d bound positive as shown. For h2 antichain, choose true globally strong z→w once; restore both physical zero orders with cap0..p and respective later actual a/b. Exact signed Q uses actual z rank i or j+1, common square/strip matching. x-long paired reserve≥307+99p covers extra A; x-short extra A negative, extra B positive, compare actual domain to larger same signed rectangle (not poset realization) and exact incremental polynomials Δ_p at p≤m and p>m. All true m=0..5 cases by scalar monotone ranges (min0 at m1, p2; enough since original strong price strictly negative). Original global fixed waist directions and actual zero comparisons retained. Real cap≤5 sufficient but not general D9 implies it. No entire h1/h2 or root-size completion, 26/45.
+
+
+## A3 remaining anti-orphan common conditions, radial triangles and actual outside-critical K transfer
+
+# 1991 — Y2 private, at least one E truly common, all anti-orphan supports K0
+
+Same actual anti-orphan graph1988 (Y1 waits E1, perhaps E2; Y2 waits y or x,y). Here Y2 private and at least one E common in true P. Y1 may be private/common as transitivity allows. Fixed J=Sxy+Syz throughout. Use actual early ideal and b/A restoration radial law1986 whenever a common label active: Φ_n(r)=Σ_{j=0}^3 binom(n+j,j)r^j, r earliest active common relative coordinate, n active marks incl z excluding b. If no common active, early A weights are constant as1969, use Φ=1. z independent in rescaled actual coordinate law in all cases. If a head x or y absent then J≤1−2<0.
+
+## Y1 active: one uniform triangular kernel
+
+Let a,b' be x,y, c=E1,d=E2 (if active), t=Y1. Put A=c if E2 inactive, otherwise A=min(c,d). Always A≤t. Before optional private Y2, x,y independent over [0,A] and [0,t], signed integrand 3[a<b']−1−3b'. With Y2 absent (w=0), integrate this rectangle giving F0(A,t)=A(2t−3t²/2)−3A²/2. If Y2 active y-only factor1−b'; if x-supported factor1−max(a,b'). In y-only case rectangle integral A(2t−5t²/2+t³)−3A²/2+A³/2. In x-supported case add ∫_0^A∫_0^a (a−b')(1+3b') db'da=A³/6+A⁴/8, so common upper for either orphan type is
+ F1=A(2t−5t²/2+t³)−3A²/2+2A³/3+A⁴/8.
+All common radial factors depend only on actual c,d,t, not x,y nor the private Y2. Hence this signed kernel bound is legitimate for every true exterior law.
+
+If E2 absent, genuine triangle 0<A<t<1. When common active, r=A (E1 common) or t (only Y1 common). n=5+w. Signed integrals ∫F_wΦ_n(A),∫F_wΦ_n(t) respectively equal (−3/2,−77/40) for w0, or (−49/72,−49/72) for w1. If no common active, Φ=1, exact integrals −1/40 and −1/240 respectively. In particular if a globally common E2 is absent, no fixed-score change needed.
+
+If E2 active, the at-least-one actual common E is now active (E1 active since Y1). n=6+w. Chambers c≤d≤t and d≤c≤t both have A=smaller E, B=larger E, and 0<A<B<t. In each, earliest common r=A or B (some E common, no earlier Y1). Chamber c≤t≤d exists only without E2→Y1; A=c, and 0<A<t<d<1. If E1 common, r=A there. If E1 private and E2 common, r=t if Y1 common, r=d otherwise. Thus the only radial coordinate with a potentially positive chamber integral is this last d, and its same true graph also has r=B in first chamber and r=A in second.
+
+Define common signed integrals over 0<A<t<1 by using F_w times one of these radial multipliers:
+ C_A: (t−A)Φ_n(A); C_B: ∫_A^t Φ_n(B)dB;
+ U_A: (1−t)Φ_n(A); U_T: (1−t)Φ_n(t); U_D: ∫_t^1 Φ_n(d)dd.
+Use the elementary monomial integral I(p,q)=∫A^p t^q dA dt=1/[(p+1)(p+q+2)]. In particular for each F monomial f A^p t^q and radial term w_j r^j, the contributions divided by f w_j are
+ C_A=I(p+j,q+1)−I(p+j+1,q),
+ C_B=[I(p,q+j+1)−I(p+j+1,q)]/(j+1),
+ U_A=I(p+j,q)−I(p+j,q+1),
+ U_T=I(p,q+j)−I(p,q+j+1),
+ U_D=[I(p,q)−I(p,q+j+1)]/(j+1).
+These are common continuous simplex moment identities. Substituting the two uniform F polynomials and respective n=6,7 gives:
+- w0: C_A=−2/9,C_B=−19/80,U_A=−7/36,U_T=−7/40, C_A+C_B+U_D=−83/144.
+- w1: C_A=−95/1008,C_B=−4/105,U_A=−95/1008,U_T=−13/360, C_A+C_B+U_D=−71/1008.
+All required strict chamber inequalities follow: if E1 common all used chambers individually nonpositive; if E2 common and E1 private then C_A,C_B individually negative, and when third chamber uses r=d their combined sum with U_D is negative. This sum is on identical genuine exterior/A normalization and all three disjoint actual coordinate regions of the same active ideal, not mixing profile maxima. These two common scalar coefficient vectors are evaluations of fixed low-degree moment integrals for the uniform envelope (both orphan supports simultaneously), not native sign replay.
+
+## Y1 absent: a common single-crossing proof
+
+Y2 private, E1/E2 optional independent followers of x (no Y1). Let s be min of active E coords, or1 if none. Condition those real E coords and integrate x∈[0,s],y∈[0,1], same J, optional private orphan factor. The resulting signed upper is G0(s)=s/2−3s²/2 if Y2 absent, G1(s)=s/2−3s²/2+2s³/3+s⁴/8 if active, by the rectangle formula at t=1. Both G/s have exactly one positive→negative crossing (G1 convex with opposite signs at endpoints). If no E active s1 negative. If one E active unweighted s uniform; if two s=min of two independent uniforms, density2(1−s). Baseline signed integrals G1 are −7/120 and −1/120 respectively; G0 also negative directly. True active common radial acceptance multiplies by increasing function of s: one E active r=s; both active, if both common r=s, if one common then conditional r equals s or uniform[s,1] equally (same symmetric E coordinates; no Y1 active), so conditional E Φ_n(r) increases in s. Single sign crossing yields true signed integrals≤0. No common active same baseline.
+
+All actual early ideals hence J≤0, contradictory to actual fixed x→y,y→z. This completes all true Y2-private colourings with any actual E common, K0. Earlier Y1-only common x-supported route1987 and private cases1970/71/73 are separate; y-only Y1-only common remains to integrate. No active K claim.
+
+
+# 1992 — y-only orphan Y2 private, Y1 sole common label
+
+Same actual anti-orphan graph, E1,E2,Y2 B-private, Y1 common, Y2 waits y alone. K0. Fixed J=Sxy+Syz. Use exactly1991 true A radial law and signed kernel. If x or y absent J<0; if Y1 absent no common active, same baseline G proof1991. If E2 absent and Y1 active, radial t, use1991 uniform upper F_w and n5/6 triangle integral −77/40 or −49/72, respectively. (Actual y-only w1 is even smaller.)
+
+If both E active and Y1 active, n=6+w, radial always t=Y1. Use F0 from1991 for w0; for actual y-only orphan active exact F_y=A(2t−5t²/2+t³)−3A²/2+A³/2 instead of F1. Both genuine chambers c≤d≤t,d≤c≤t give multiplier (t−A)Φ_n(t), and additional no-cross chamber c≤t≤d multiplier (1−t)Φ_n(t). For monomial A^p t^q with radial t^j, moments respectively I(p,q+j+1)−I(p+1,q+j) and I(p,q+j)−I(p,q+j+1), with I(p,q)=1/[(p+1)(p+q+2)]. Summing same true weights w_j=binom(n+j,j), first and second multiplier common values (−7/36,−7/40) for w0, (−157/1260,−23/120) for y-only w1. All negative. Each actual early ideal paid by same fixed J, no separate orientation. Integrate true exterior and A restoration weights. This closes remaining y-only Y1 sole common, and1987 covers x-supported counterpart. Combined actual support OR1970/71/73,1987,1988/89,1991,1992 closes all actual anti-orphan common/private colourings with K0, root + independent PASS for the newly proved guards. No active K claim.
+
+
+# 1993 — active K allowed outside critical E/Y: exact proof-transfer lemma
+
+Same saturated A3 true three-secondary setting1968: x→y→z, E/Y size2 each, z misses exactly A3,x,y,E,Y, all other B/common labels above z. A chain length3. Allow arbitrary K=C\up(A_tail), but assume every actual critical E/Y label which is common waits entire A, i.e. K∩(E∪Y)=∅. No restriction on K outside critical set; such labels must wait z by saturation. Then every previously proved K0 saturated critical-core theorem transfers literally, as follows.
+
+Freeze actual early ideal before first z-successor R (or terminal), whole suffix and coordinates. The only possible early exterior labels b,z and active x,y,E/Y; every private label incomparable all A, every active common (by guard) waits entire A. For proofs using conditioning actual A coordinates (1976–1985,1987, floor FKG etc), conditional early order polytope is exact same as K0, with common floor determined by A_tail relative b,R; if A_tail≥R, no active common allowed. All outside K have fixed actual A constraints in frozen suffix, hence affect only positive weights of these true conditional fibres. No false equality of exterior weights.
+
+For proofs using integrating A3 and b before R (1986,1988/89,1991/92), if any active common then actual A3 entirely before earliest such label, so every outside common after R imposes no additional A deadline (all A already before it, irrespective its true predecessor depth). Thus exact same radial cube (earliest active common absolute coordinate)^3/3!, and b integration yields same Φ_n. If no active common, all early labels B-private; constraints involving A only in fixed suffix, so true early law uniform conditional A,b,R/suffix, even when actual A tail after R. Therefore all absence/constant radial cases remain valid.
+
+The named comparisons and actual strong directions from1968 depend only full true z saturation and exact E/Y supports, not K0; hence unchanged. This proves a general transfer from all K0 saturated h3 conditional results to arbitrary active K confined outside E/Y. Only K intersecting critical set requires new partial A-depth treatment.
+
+
+Independent audit: 1991 fixed x/y,z signed rectangle integrates actual x below min(E coordinates), y below Y1; y-only extra1−y and x-supported1−max(x,y) yield exact common upper F1 by integral of left half-square correction. True radial factors depend only c,d,t (Y2 private), hence same fixed J survives upper envelope. Direct I(p,q) rational monomial replay gives E2 absent common triangle pairs (−3/2,−77/40),(−49/72,−49/72); active E2 C_A,C_B,U_A,U_T and C_A+C_B+U_D exactly listed both w0/w1. If Y1 absent, G1 baseline uniform/min2 negative and one positive→negative crossing, actual radial acceptance increasing via genuine min coordinates, so signed weight remains nonpositive. 1992 actual y-only F_y exact (smaller than common F1), true Y1 common floor radial t; C_T/U_T integral pairs −7/36,−7/40 and−157/1260,−23/120 independently reproduced. 1993 true K outside critical cannot appear before first z-successor R due actual saturation; if any active common then entire A before that name, so all suffix common constraints already automatic; if none active, condition actual A coordinates (may after R) and early real private region unaffected. No false identical original weights across suffixes. This transfers each signed K0 core guard, but K intersecting actual E/Y remains distinct. Prior 1987 sole-Y1-common x-supported proof is referenced by 1992; not silently substituted for these exact new guards. No whole A3 or size change, 26/45.
