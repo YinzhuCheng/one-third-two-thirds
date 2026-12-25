@@ -2294,3 +2294,111 @@ This closes all increment blocks.
 
 # Conclusion
 Every original fiber has strictly negative price, because all disjoint blocks are negative except the single H1 Block(2), whose possible positive contribution ≤708 is covered exactly once by Block(1)≤−720. The increments restore the full actual m1,H score without changing the original comparison directions. Summing the true external fibers preserves negativity and contradicts simultaneous >2/3 original strong probabilities. The argument uses only actual slot/rank restoration, exact tie multiplicities, explicit polynomial sums, and the original structural guard; it is independent of historical keys and has no finite cap-profile sign maximum. 
+
+
+# A6 source1252 residual 188: independent exact finite (B-grade) receipt
+## Scope and grade
+The four true source cases and all original fixed directions confirmed by the librarian:
+- case10_5 mask10, 38 source obligations (34 groups and 4 unmerged 102435,104235,140235,410235), J=3Say+5Syx+4Sxc+4Scw.
+- case2_3 mask2, 50 (48+2 unmerged104532,105432), J=5Syx+4Sxc+2Swz+4Scd+3Sdw.
+- case2_4 mask2, 57 (54+3 unmerged104325,104352,143502), J=5Syx+4Sxc+5Scw+3Swd+2Sdz.
+- case2_5 mask2, 43 groups, J=5Say+4Syx+Sxc+2Szd.
+These are the exact residual 188; old two43 groups excluded. Source 1252, C'' true frozen external word, actual mark graph x,y<z, y<w, y<d, plus w<d for mask10; c,d above original a,b, true zero c. Six cap marks x,y,z,w,c,d have caps respectively [4,6,5,5,4,6] mask10 and [4,6,5,4,4,5] mask2. All comparisons use same full original restore weight and fixed J within each case, never select local pair.
+
+Author raw return gives scalar negative bounds but lacks actual linear slack multipliers. Its assertion all coefficients in quarter-grid is not demonstrated and some reported slacks have denominator3, incompatible with an exact identity on an integer P,L and quarter-grid Q unless reported constant is only a weaker rational bound. Also the case2_3 one envelope bound −87995/3 is weaker than the asserted overall −29848 margin. Neither objection is a positivity counterexample, but the submitted proof cannot independently be called rigorous from the numbers alone. I independently rebuilt a different exact finite proof. It is B-grade, not strict no-finite-kernel paper proof. No claims of the author's exact numerical margins are needed.
+
+## Full original polynomial derivation
+Order actual six cutoff marks according to one true physical order pi, a linear extension of the six-mark graph. Let gap index for a physical mark v be ≤ pi^{-1}(v), with rank starting0. In any six physical word w of the same graph, assign nondecreasing gap indices subject to these actual caps. Let n_j count mark occupants in gap j. First actual cutoff rank0 implies n0≥1, so total later gap degree≤5. For each assignment, integrate negative-a branch (a before all six) using E[(T−g)g^{n0}]=n0!, and positive-a branch (a in gap0) by inserting a in each actual position k=0..min(n0,index_w(c),index_w(d)). Each positive-a branch contributes exactly one unit after E[g^{n0+1}]=(n0+1)! and order-factor cancellation. Sum the original fixed raw score κ_J in all these literal words. Remaining gaps contribute 720/∏_{j≥1} n_j! times ∏(s_j)_{n_j}; q-factor is an integer and all terms are counted exactly once. This independently reproduces 54 neg/169 pos words for mask10 and 108 neg/298 pos for mask2; all-zero s constant scores −593280,−788400,−915120,−648000 in the four cases respectively. Continuous true gap domain is s≥0, Σ_{j≤k}s_j≤C_k=min suffix of actual cap vector at pi. This is an allowed enlargement; no original point removed. 
+
+## Independent complete finite proof
+The independently reconstructed code is the standalone JS listing below. It needs only JS with BigInt, no historical keys, original external files, supplied multipliers, solver, network or browser. It reconstructs all true gap polynomials from graph and fixed prices. Rising factorial expansion is exact integer arithmetic: each primitive coefficient and every accumulated magnitude fits safe integer range since there are at most 406 literal words, ≤462 nondecreasing assignments per word, |κ_J|≤36, multiplier≤720, expansion norm≤120, yielding conservative total <6×10^11. The code additionally asserts safe integers and total degree≤5.
+
+For each physical chart the verifier builds a complete binary cover of the continuous prefix simplex by closed dyadic boxes with exact empty-region removal (sum lower endpoints exceeding a true C_k, or negative residual width). At each leaf put s=l+u, u≥0. Preserve actual prefix slack C_k−Σ_{i≤k}l_i−Σ_{i≤k}u_i≥0 and valid box upper slack U_j−u_j≥0, where U_j is tightened by each applicable prefix. The proposal uses nonnegative products of these slacks with monomials to eliminate positive coefficients, or uses a positive-coefficient box upper bound. That proposal may use floating arithmetic; it has no authority to accept the result.
+
+Independently verify each accepted leaf using exact binary-rational BigInt arithmetic. Each stored endpoint is exact dyadic, with denominator at most 2^30; all actual endpoint sums fit safe integer numerator. Convert each proposed numeric multiplier into its exact binary rational (never infer an approximate decimal rational). With D common endpoint denominator, expand the shifted original polynomial using integer binomial formula, then multiply by a common power of 2 to clear every endpoint and multiplier denominator. Every proposed multiplier must be nonnegative. Add each literal slack product exactly; require constant coefficient strictly negative and every remaining monomial coefficient nonpositive. The alternative box leaf uses exact upper-bound evaluation of all positive coefficients at tightened upper widths and drops negative nonconstant terms, also requiring strict negativity. Thus every accepted leaf constitutes a rigorous explicit rational identity or valid rational upper bound, without requiring a solver's numerical claim. The verifier independently walks the deterministic binary tree with both half-boxes and checks that all nonempty leaves occur once, with no uncovered point. Endpoints are exact dyadic; overlapping split faces do not affect implication.
+
+## Observed complete replay
+A fresh run from the frozen standalone source, not from cached coefficient or multiplier records, returned:
+| case | physical chart count | exact verified continuous leaves | true neg/pos words |
+|---|---:|---:|---:|
+|10_5|54/54|795|54/169|
+|2_3|108/108|745|108/298|
+|2_4|108/108|1631|108/298|
+|2_5|108/108|743|108/298|
+|total|378/378|3914|—|
+
+Every chart's fixed J strictly negative on enlarged true continuous simplex, hence its actual gamma-gap fiber and its source obligations under the verified source OR. This is a replacement finite replay more transparent than the author's missing certificates but retains finite geometric partition and exact coefficient-bound dependence. It proves all 188 at B-grade; **strict no-finite-kernel count is still 0 from this receipt**. The librarian may record original coverage and B-grade movement separately, but not retire strict obligations until independent common analytic inequalities replace the finite control. 
+
+
+### Standalone exact finite replay (JavaScript)
+
+```js
+// A6 1252 four fixed-price continuous chart replay (finite B-grade).
+// Run in JS supporting BigInt. Search is only a proposal; every accepted leaf
+// is verified coefficient-by-coefficient using exact integer arithmetic.
+// No old keys, finite supplied certificate files, or author claimed extrema read.
+const edges=[[0,2],[1,2],[1,3],[1,5]];
+function words(mask){
+ const E=[...edges,...(mask===10?[[3,5]]:[])],out=[];
+ function rec(w,used){if(w.length===6){out.push(w);return}
+ for(let i=0;i<6;i++)if(!(used>>i&1)&&E.every(([u,v])=>v!==i||(used>>u&1)))rec([...w,i],used|1<<i)}
+ rec([],0);return out
+}
+const weights={10:[[6,1,3],[1,0,5],[0,4,4],[4,3,4]],23:[[1,0,5],[0,4,4],[3,2,2],[4,5,4],[5,3,3]],24:[[1,0,5],[0,4,4],[4,3,5],[3,5,3],[5,2,2]],25:[[6,1,5],[1,0,4],[0,4,1],[2,5,2]]};
+const caps={10:[4,6,5,5,4,6],23:[4,6,5,4,4,5],24:[4,6,5,4,4,5],25:[4,6,5,4,4,5]};
+const fa=[1,1,2,6,24,120,720];
+function poly(pi,W,Ws){
+ let pos=Object.fromEntries(pi.map((v,i)=>[v,i])),out={};
+ function add(w,ns){
+ let n0=ns[0],score=(w7)=>W.reduce((s,[u,v,c])=>s+c*(w7.indexOf(u)<w7.indexOf(v)?1:-2),0),J=score([6,...w]);
+ let max=Math.min(n0,w.indexOf(4),w.indexOf(5));for(let k=0;k<=max;k++)J+=score([...w.slice(0,k),6,...w.slice(k)]);
+ let fac=720;for(let n of ns.slice(1))fac/=fa[n];let key=ns.slice(1).join("");
+ if(!Number.isSafeInteger(fac)||!Number.isSafeInteger(J))throw Error("noninteger word contribution");
+ out[key]=(out[key]||0)+fac*J;
+ if(!Number.isSafeInteger(out[key]))throw Error("unsafe exact coefficient");
+ }
+ for(let w of Ws){let ns=Array(6).fill(0);function rec(i,g){if(i===6){add(w,ns);return}
+ for(let j=g;j<=pos[w[i]];j++){ns[j]++;rec(i+1,j);ns[j]--}}
+ rec(0,0)}return out;
+}
+const rise=[[1],[0,1],[0,1,1],[0,2,3,1],[0,6,11,6,1],[0,24,50,35,10,1],[0,120,274,225,85,15,1]];
+function expand(p){let o={};for(const [k,c] of Object.entries(p)){let d=k.split("").map(Number);function f(j,a,z){if(j===5){let k=a.join("");o[k]=(o[k]||0)+z*c;return}for(let i=0;i<rise[d[j]].length;i++)if(rise[d[j]][i])f(j+1,[...a,i],z*rise[d[j]][i])}f(0,[],1)}return o}
+const combos=(n,k)=>{let v=1;for(let i=1;i<=k;i++)v=v*(n+1-i)/i;return v};
+function shift(p,l){let o={};for(let [k,c] of Object.entries(p)){if(!c)continue;let d=k.split("").map(Number);function f(j,a,z){if(j===5){let k=a.join("");o[k]=(o[k]||0)+z*c;return}for(let i=0;i<=d[j];i++){let b=combos(d[j],i)*Math.pow(l[j],d[j]-i);if(b)f(j+1,[...a,i],z*b)}}f(0,[],1)}return o}
+const grNew=function gr(p,slack,mode){let o={...p},q=[];let degree=k=>k.split("").reduce((s,x)=>s+ +x,0),keys=Object.keys(o).sort((a,b)=>degree(b)-degree(a)||(mode%2?a.localeCompare(b):b.localeCompare(a)));for(let deg=5;deg>0;deg--){let kl=keys.filter(k=>degree(k)===deg);for(let k of kl){let val=o[k]||0;if(val<=1e-7)continue;let aa=k.split("").map(Number);let opts=[];for(let i=0;i<5;i++)if(aa[i]){let a=aa.slice();a[i]--;let l=a.join("");for(let j=0;j<slack.length;j++)if(slack[j][1].includes(i)){let C=slack[j][0],idx=slack[j][1];let score=(o[l]||0)+val*C;let benefit=0;for(let z of idx){let b=a.slice();b[z]++;benefit+=Math.min(val,Math.max(0,o[b.join("")]||0))}opts.push({i,j,l,a,score,benefit,C,idx})}}if(!opts.length)return {ok:false,c:Infinity};opts.sort((a,b)=>mode<2?a.score-b.score:mode<4?b.benefit/(Math.abs(b.score)+1)-a.benefit/(Math.abs(a.score)+1): mode<6?(a.score-a.benefit*a.C)-(b.score-b.benefit*b.C):a.C-b.C);let z=opts[0];o[z.l]=(o[z.l]||0)+val*z.C;if(!keys.includes(z.l))keys.push(z.l);for(let j of z.idx){let a=z.a.slice();a[j]++;let l=a.join("");o[l]=(o[l]||0)-val;if(!keys.includes(l))keys.push(l)}q.push([z.j,z.l,val]);}}return {ok:Object.entries(o).every(([k,v])=>k==="00000"?v< -1e-6:v<=1e-6),c:o["00000"],q,o}};
+const grOld=function gr(p,slack,mode){let o={...p},q=[];let degree=k=>k.split("").reduce((s,x)=>s+ +x,0),keys=Object.keys(o).sort((a,b)=>degree(b)-degree(a)||(mode%2?a.localeCompare(b):b.localeCompare(a)));for(let deg=5;deg>0;deg--){let kl=keys.filter(k=>degree(k)===deg);for(let k of kl){let val=o[k]||0;if(val<=1e-7)continue;let aa=k.split("").map(Number);let opts=[];for(let i=0;i<5;i++)if(aa[i]){let a=aa.slice();a[i]--;let l=a.join("");for(let j=0;j<slack.length;j++)if(slack[j][1].includes(i)){let C=slack[j][0],idx=slack[j][1];let score=(o[l]||0)+val*C;let benefit=0;for(let z of idx){let b=a.slice();b[z]++;benefit+=Math.min(val,Math.max(0,o[b.join("")]||0))}opts.push({i,j,l,a,score,benefit,C,idx})}}if(!opts.length)return {ok:false,c:Infinity};opts.sort((a,b)=>mode<2?a.score-b.score:mode<4?b.benefit/(Math.abs(b.score)+1)-a.benefit/(Math.abs(a.score)+1): mode<6?(a.score-a.benefit*a.C)-(b.score-b.benefit*b.C):a.C-b.C);let z=opts[0];o[z.l]=(o[z.l]||0)+val*z.C;for(let j of z.idx){let a=z.a.slice();a[j]++;let l=a.join("");o[l]=(o[l]||0)-val;if(!keys.includes(l))keys.push(l)}q.push([z.j,z.l,val]);}}return {ok:Object.entries(o).every(([k,v])=>k==="00000"?v< -1e-6:v<=1e-6),c:o["00000"],q,o}};
+let gr=grOld;
+const branchNew=function branch(p,C,maxDepth=12,maxNodes=20000){let nodes=0,leaves=[],failed=null;function go(l,u,depth){if(++nodes>maxNodes)return false;let pref=0,slack=[];for(let j=0;j<5;j++){pref+=l[j];if(pref>C[j])return true;slack.push([C[j]-pref,Array.from({length:j+1},(_,i)=>i)]);}for(let i=0;i<5;i++){let cap=Math.min(u[i]-l[i],...slack.slice(i,5).map(a=>a[0]));if(cap<0)return true;slack.push([cap,[i]])}let pp=shift(p,l),r;let ub=pp['00000'];for(let [k,v] of Object.entries(pp))if(k!=='00000'&&v>0)ub+=v*k.split('').reduce((z,x,j)=>z*Math.pow(slack[j+5][0],+x),1);if(ub< -1e-6){leaves.push({l,u,mode:-1,c:ub,q:[]});return true}for(let mode of [0,1,4,5,6,7,2,3]){r=gr(pp,slack,mode);if(r.ok){leaves.push({l,u,mode,c:r.c,q:r.q});return true}}if(depth>=maxDepth){failed={l,u,r};return false}let widths=slack.slice(5).map(a=>a[0]),j=widths.indexOf(Math.max(...widths));if(widths[j]<=0){failed={l,u,r};return false}let mid=l[j]+widths[j]/2;if(widths[j]>1)mid=Math.floor(mid);if(mid===l[j])mid=l[j]+widths[j]/2;let v=[...u],w=[...l];v[j]=mid;w[j]=mid;return go(l,v,depth+1)&&go(w,u,depth+1)}let ok=go([0,0,0,0,0],C,0);return {ok,nodes,leaves,failed}};
+const branchOld=function branch(p,C,maxDepth=12,maxNodes=20000){let nodes=0,leaves=[],failed=null;function go(l,u,depth){if(++nodes>maxNodes)return false;let pref=0,slack=[];for(let j=0;j<5;j++){pref+=l[j];if(pref>C[j])return true;slack.push([C[j]-pref,Array.from({length:j+1},(_,i)=>i)]);}for(let i=0;i<5;i++){let cap=Math.min(u[i]-l[i],...slack.slice(i,5).map(a=>a[0]));if(cap<0)return true;slack.push([cap,[i]])}let pp=shift(p,l),r;for(let mode of [0,1,4,5,6,7,2,3]){r=gr(pp,slack,mode);if(r.ok){leaves.push({l,u,mode,c:r.c,q:r.q});return true}}if(depth>=maxDepth){failed={l,u,r};return false}let widths=slack.slice(5).map(a=>a[0]),j=widths.indexOf(Math.max(...widths));if(widths[j]<=0){failed={l,u,r};return false}let mid=l[j]+widths[j]/2;if(widths[j]>1)mid=Math.floor(mid);if(mid===l[j])mid=l[j]+widths[j]/2;let v=[...u],w=[...l];v[j]=mid;w[j]=mid;return go(l,v,depth+1)&&go(w,u,depth+1)}let ok=go([0,0,0,0,0],C,0);return {ok,nodes,leaves,failed}};
+function rat(v){if(!Number.isFinite(v))throw Error("invalid");let e=0;while(!Number.isInteger(v)){v*=2;e++;if(e>1074)throw Error("bad dyad")}return [BigInt(v),e]}
+function exactLeaf(p,C,leaf){let {l,u,q,mode}=leaf;
+let r=Math.max(...l.concat(u).map(v=>rat(v)[1])),D=2**r, L=l.map(v=>BigInt(v*D));
+let pref=0,slack=[];for(let j=0;j<5;j++){pref+=l[j];if(pref>C[j])throw Error("empty leaf");slack.push([C[j]-pref,Array.from({length:j+1},(_,i)=>i)])}for(let i=0;i<5;i++)slack.push([Math.min(u[i]-l[i],...slack.slice(i,5).map(a=>a[0])),[i]]);
+let qRat=q.map(z=>rat(z[2]));let E=Math.max(5*r,...qRat.map(z=>z[1]+r));let poly={};const add=(k,v)=>poly[k]=(poly[k]??0n)+v;for(let [k,c0] of Object.entries(p)){if(!Number.isSafeInteger(c0))throw Error("bad initial coeff");let c=BigInt(c0),d=k.split("").map(Number),deg=d.reduce((s,v)=>s+v,0);function f(j,a,z,ae){if(j===5){add(a.join(""),z*c*(1n<<BigInt(E-r*(deg-ae))));return}for(let i=0;i<=d[j];i++){let b=BigInt(combos(d[j],i))*L[j]**BigInt(d[j]-i);if(b)f(j+1,[...a,i],z*b,ae+i)}}f(0,[],1n,0)}
+if(mode===-1){let width=slack.slice(5).map(z=>BigInt(z[0]*D));let val=poly["00000"]*(1n<<BigInt(5*r));for(let [k,c] of Object.entries(poly))if(k!=="00000"&&c>0n){let deg=k.split("").reduce((s,x)=>s+ +x,0),w=k.split("").reduce((z,x,j)=>z*width[j]**BigInt(+x),1n);val+=c*w*(1n<<BigInt(r*(5-deg)))}return val<0n}
+for(let n=0;n<q.length;n++){let [j,k,v]=q[n], [num,e]=qRat[n];if(num<0n)throw Error("negative multiplier");let [c,idx]=slack[j];add(k,num*BigInt(c*D)*(1n<<BigInt(E-e-r)));for(let i of idx){let a=k.split("").map(Number);a[i]++;add(a.join(""),-num*(1n<<BigInt(E-e)))}}
+return Object.entries(poly).every(([k,v])=>k==="00000"?v<0n:v<=0n)}
+function cover(C,leaves){let dict=new Map(leaves.map(z=>[z.l.join(",")+"|"+z.u.join(","),z]));let used=0,nodes=0;function go(l,u,dep){if(dep>40)throw Error("tree uncovered");nodes++;let p=0,sl=[];for(let j=0;j<5;j++){p+=l[j];if(p>C[j])return;sl.push(C[j]-p)}let width=u.map((v,i)=>Math.min(v-l[i],...sl.slice(i)));if(width.some(v=>v<0))return;let key=l.join(",")+"|"+u.join(",");if(dict.has(key)){used++;dict.delete(key);return}let j=width.indexOf(Math.max(...width));if(width[j]<=0)throw Error("point uncovered");let mid=l[j]+width[j]/2;if(width[j]>1)mid=Math.floor(mid);if(mid===l[j])mid=l[j]+width[j]/2;let v=[...u],w=[...l];v[j]=mid;w[j]=mid;go(l,v,dep+1);go(w,u,dep+1)}go([0,0,0,0,0],C,0);return used===leaves.length&&dict.size===0}
+function validate(){
+ let results=[];
+ for(let cs of [10,23,24,25]){
+   let mask=cs===10?10:2,ws=words(mask),nPos=ws.reduce((s,w)=>s+1+Math.min(w.indexOf(4),w.indexOf(5)),0);
+   if(ws.length!==(mask===10?54:108)||nPos!==(mask===10?169:298))throw Error("wrong actual word model");
+   let count=0,leaves=0;for(let pi of ws){
+     let C=pi.slice(1).map((_,i)=>Math.min(...pi.slice(i+1).map(v=>caps[cs][v]))),p=expand(poly(pi,weights[cs],ws));
+     for(let [k,v] of Object.entries(p))if(!Number.isSafeInteger(v)||k.split("").reduce((s,x)=>s+ +x,0)>5)throw Error("bad exact expanded polynomial");
+     gr=grOld;let b=branchOld(p,C,15,5000);
+     if(!b.ok){gr=grNew;b=branchNew(p,C,30,50000);}
+     if(!b.ok)throw Error("search did not prove chart "+cs+":"+pi.join(""));
+     if(!cover(C,b.leaves))throw Error("cover failed "+cs+":"+pi.join(""));
+     for(let leaf of b.leaves)if(!exactLeaf(p,C,leaf))throw Error("EXACT identity failed "+cs+":"+pi.join(""));
+     count++;leaves+=b.leaves.length;
+   }
+   results.push({case:cs,physicalCharts:count,exactLeaves:leaves,negWords:ws.length,posWords:nPos});
+ }
+ return results;
+}
+
+console.log(JSON.stringify(validate()));
+
+```
