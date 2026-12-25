@@ -1521,3 +1521,77 @@ Pair first d−1 numerator and denominator factors; each ratio≤N/(N−b−1)�
 Together actual matched group margin≤1/3 with m/b≥2.75 rather than3. The possible route towards asymptotic threshold (3+√6)/2 arises from 1/c−1/(4c²)=1/3 when multiplicity cost vanishes, but no exact stronger universal threshold claimed. Global fixed-pair conclusion still requires all other actual words to be bounded. The improvement is a genuine interaction of both real probe fractions, their shared reference measure and concave probability bound, not a per-shape search.
 ## Asymptotic constant is a rigorously accessible sufficient limit
 Let c*=(3+√6)/2, and choose any constant c>c*. Then there exists an explicit b0(c) such that for every b≥b0(c), actual m≥cb suffices (still fixed-image donor and remaining-word guards). For c≥3 already proved. For c*<c<3, set ε_c=(3/2)(1−4c+(4/3)c²)>0. It suffices Γ≤ε_c by the same Jensen bound. Uniform exponential estimate follows by monotonicity in m, taking m0=ceil(c*b) with c* here the stated critical constant. For b≥4, N0=b+2m0 satisfies 6.4b<N0≤7b, and B=b+2≤N0/2. Thus Γ≤2^{b+1−N0}binom(N0−1,b+1)≤2(7e)·[(7e)/2^{5.4}]^b. The base is <1 (e<3 gives 7e<21<2^5<2^{5.4}). Choose b≥4 large enough that this explicit exponential is ≤ε_c. For actual m≥cb≥c*b, monotonicity supplies the inequality. This proves a sufficient asymptotic threshold approaching c* from above, not its necessity, sharpness, or applicability independent of support guards. Note typo-avoidance: m0 is ceil(c*·b), not ceil(c·b).
+
+
+## One-sided full-expansion donor: shared neutral Beta credit and explicit local/global countercheck
+
+This complements mv and the large balanced expansion count m=min(n_L,n_R) Beta guards. Original fixed pair, complete original raw cofactor, no W5/native count. The examples demonstrate a matched group, not an entire original poset comparison unless remaining words also controlled.
+
+## I. Actual structural guard and factor cancellation
+Fix named incomparable p,q in actual antichain. A genuine good exterior word has weak-crossing positive-overlap probe windows I_p=L+G,I_q=G+R, where L,G,R are disjoint actual intervals of elementary Gamma gaps. Take k≥1 chosen genuine right full-expanding windows G+R_j (include q, R_q=R), with actual supports R_j⊆R; only ONE chosen left window, p. Any other actual windows, including those on left, remain in the full good cofactor H. The assigned bad preimages have same fixed p-before-q direction, map uniquely into this one good word, with:
+- old p length ≤L;
+- old chosen right-window lengths ≤R_j respectively;
+- all other old window factors ≤ their own good counterparts on the same indexed raw gaps.
+These guards hold in mk's true injective nonadjacent endpoint exchange whenever selected right contributors really expand by whole G and are contained in q's right exclusive support. In that case M=1. More generally M is a valid true preimage number upper bound with disjoint groups. Stable-sort images are also allowed if the same pointwise shrink guards are independently established. For opposite disjoint p/q direction use physical mirror and separately actual assigned good images; never count the same good donor for two bad direction groups, and any unpaired good or bad words must receive actual same-named-pair bounds before concluding a global balance statement.
+
+Keep every other actual good factor in H and expand it by the genuine positive Gamma mark decomposition. For any resulting component, let u,g,v be the true updated total shapes of L,G,R. Assume u,v,g>0 for useful positive old windows; zero exclusive shape can be handled by actual zero bad mass, not by dividing a degenerate Beta shape. Other gaps may be present outside L+G+R. The next inequality is on each genuine component separately; if verified uniformly, average under the original common cofactor mixture, not a separate law selected for each event.
+
+## II. Exact shared normalization and one-sided neutral Beta
+On each such Gamma component write S=G+R, K=g+v, h=G/S. Independent Gamma sums give S~Gamma(K), h~Beta(g,v), independent of S and of the internal R proportions. Condition on the actual internal R proportions, keeping b_j=R_j/R∈[0,1] fixed; this is the actual angular split, not new marks. The chosen right windows' product equals S^k f(h),
+ f(h)=∏_{j=1}^k[b_j+(1−b_j)h].
+The factor for q equals1 inside f. All coefficients of this ordinary polynomial are nonnegative; if b_j=0 it just contributes h, if b_j=1 it is constant. Every true support positive a.s. and f positive on 0<h<1. Let E_f denote Beta(g,v) angular law tilted by this f. The common normalization is (K)_k E[f(h)], where (x)_k rising factorial; all other conditioned variables use the same original positive mixture. Relative to that common normalization, exact good mass is
+ u+(K+k) E_f h
+because p length L+hS and E L=u, E[S^{k+1}]/E[S^k]=K+k. Good overlap-cancellation raw moment E[G² ∏_{windows other than p,q}W_j] relative to same normalization is
+ (K+k) E_f h².
+Indeed q actual length S cancels one of the right factors, so G²/S=S h². For the fixed crossing order, good margin equals good mass minus that overlap-cancellation moment. It is nonnegative.
+
+Each bad word's true original mass ≤ E[L∏R_j] after replacing other old factors with their own actual good cofactors, not deleting any other labels. Relative to the same normalization,
+ E[L∏R_j]/[(K)_k E f] = u E[(1−h)^k ∏b_j]/E f ≤ u E_f(1−h)^k,
+since f(h)≥∏b_j pointwise. Thus the matched group's margin ≤1/3 follows if
+ (K+k)E_f[3h²−2h] ≥ 2u[1+M E_f(1−h)^k].
+This is the jointly normalized actual comparison; do not divide bad and good mass by different arbitrary normalizations.
+
+## III. Uniform analytic condition for arbitrary actual subset right tails
+For each positive monomial h^j in f, its Beta tilt is exactly Beta(g+j,v). Real f is a positive mixture of those normalized angular laws, with actual weights proportional to its coefficient times E[h^j]. In that component,
+ E[3h²−2h] = (g+j)(g+j−2v+1)/[(K+j)(K+j+1)],
+ E[(1−h)^k] = (v)_k/(K+j)_k.
+If g−2v+1≥0, the first expectation is nondecreasing in j: it is the product of nonnegative increasing factors (g+j)/(K+j)=1−v/(K+j), and (g+j−2v+1)/(K+j+1)=1−3v/(K+j+1). The second is nonincreasing, since each denominator rising-factor term increases. Therefore both can be compared on the same angular mixture to j=0 without needing stochastic monotonicity of the pointwise function 3h²−2h (which would be false near h=0). This proves the explicit sufficient condition
+ g(g−2v+1)(K+k) ≥ 2u K(K+1)[1+M(v)_k/(K)_k],   with K=g+v and g−2v+1≥0.
+The condition can be applied on every genuine H component; average the actual positive common weights and angular normalizations afterwards. A component-specific test or actual weighted inequality may be stronger. No claim g,v,u simultaneously receive independently optimized updates. At g−2v+1=0 and u>0 this condition cannot hold, clearly showing a structural boundary. For fixed g>2v−1 and u,v>0, increasing k grows left side linearly and decreases the variable part of right side, even though min(n_L,n_R)=1 never changes. This is a genuinely asymmetric complement to the earlier two-sided high-power thresholds.
+
+The proof is sharp as a uniform *angular* bound for this guard when all R_j=R: f=1, j=0 exactly. If the old chosen windows and the other factors also attain the stated pointwise bounds and exactly M genuine assigned words, the group score inequality is then exact. Actual nonidentical right supports can be better. This is not a universally attainable M statement for arbitrary actual posets.
+
+## IV. Exact identity for identical right tails including genuine cofactor mixtures
+If every chosen right full-expanding factor has the same actual raw R, the angular factor f=1. With old four/other factors held as above and M=1, define
+ Ψ(g,u,v;k)=(K)_k[(K+k)g(g−2v+1)/(K(K+1))−2u(1+(v)_k/(K)_k)].
+In this identical-tail situation the formula holds for any positive g,u,v, even g−2v+1<0; it is exactly 3N_good−2(Z_good+old upper mass) on each component. Therefore we may average Ψ itself over genuine H mark weights, rather than require each component separately positive. This refinement cannot simply be asserted for nonidentical R_j, where f and its actual angular normalization vary across components.
+Exact moments underlying this identity are Z_good=u(K)_k+g/(K)(K)_{k+1}, N_good=g(g+1)/(K(K+1))(K)_{k+1}, Z_old upper=u(v)_k. If all old and other factor guards equalities, all three are actual equality. The two-word group's absolute signed margin is 1−N_good/(Z_good+Z_bad).
+
+## V. Two real small-private examples, actual no-neutral antichains
+
+### (a) r=4, degree9 width6, asymmetric one-sided guard
+Use A={p,q1,q2,q3,q4,F}, E={u,l,z1,z2,e,d}. Define actual relations p<u<e; l<q_i<e for every i; z1<z2<d<F, and exactly transitive closure. A width6 (covered by six actual chains p,u,e; l,q1; q2 singleton; q3 singleton; q4 singleton; z1,z2,d,F). All exterior labels have actual polarity. p and each q_i have four exterior misses (p misses l,z1,z2,d, q misses u,z1,z2,d); total degree9 including five other A names. u misses the four q_i,F,l,z1,z2,d (nine), l misses p,F,u,z1,z2,d (six); z1,z2,d incomparable p and four q_i, u,l,e (eight); e misses z1,z2,d,F (four); F misses other five A,u,l,e (eight). Thus Δ=9,r=Δ−(6−1)=4, shared misses of p,q1 are exactly z1,z2,d of size3=r−1.
+
+Actual bad word u,z1,z2,l,e,d maps by mk legal swap to good l,z1,z2,u,e,d (u,l incomparable to each other and both intervening labels; z1,z2 not stealing inner extrema). Left probe p, right chosen q1..q4. The actual good window union ends at e, G is the three elementary gaps between l,u, L sentinel-to-l one gap, R u-to-e one gap. F window after d entirely outside selected T, independent Gamma shape1, moment1, so exactly g=3,u=v=1,k=4,M=1. Good and bad guards equalities. Formula yields Z_good=5880,N_good=4032,Z_bad=24, and matched fixed p,q1 margin 13/41<1/3. At k=3 the same group reaches equality (Z_good750,N504,Z_bad6). For u=v1,g3 the sufficient condition is 6(4+k)≥40[1+(1)_k/(4)_k], exact first true integer k≥3; subsequent k increasing improves. The old symmetric mk bound 2m+g−1≥6b cannot close (m=1,b=2, gives4≥12 false).
+
+### (b) r=3, degree9 width7, real partial-core cofactor payment
+Use A={p,q1,...,q_k,F}, E={u,l,z1,z2,e}. Actual poset relations p<u<e; l<q_i<e; z1<z2<F, with transitive closure only. For k=5, width7 by seven real chains p,u,e; l,q1; q2,q3,q4,q5 singleton; z1,z2,F. A is maximum, all E have actual polarity. The chosen p and q_i miss three exterior names (p misses l,z1,z2, q misses u,z1,z2), hence degree k+1+3=k+4=9 at k5. u misses k q_i,F,l,z1,z2 (k+4), l misses p,F,u,z1,z2 (five), z1,z2 each miss p and k q_i, plus u,l,e (k+4), e misses z1,z2,F (three), F misses other k+1 A plus u,l,e (k+4). Thus Δ=9, private r=9−(7−1)=3. Shared actual p,q1 misses z1,z2 size2=r−1. More generally this family has width k+2, degree k+4 for k≥1 (degree5 for k1), hence private r3.
+
+Actual bad word u,z1,z2,l,e maps to good l,z1,z2,u,e by true same-endpoint swap. Again g3,u=v1, one left and k right identical full expansions. But the actual F window starts after z2 in BOTH words and runs to terminal; it includes exactly one G elementary gap (z2..u in good), the R gap u..e, and the outside terminal gap after e. It is unchanged under common indexed raw gaps, so full actual cofactor is F=G_part+R+O. Mark expansion has three actual components weight1 each: increment g, increment v, or increment neither selected total. This is not a fictitious common-core shape shift nor an unfavorable mark discarded.
+Consequently exact net group credit is
+ Ψ(3,1,1;k)+Ψ(4,1,1;k)+Ψ(3,1,2;k)
+ = (4)_k(3k−8)/10−2k! + (5)_k(2k/5)−2k! −2(5)_k−2(k+1)!
+ = (4)_k(k²+2k−28)/10−2(k+3)k!.
+The sign is the same as
+ [(k+1)(k+2)(k²+2k−28)]/60−2.
+For integer k≤4, k²+2k−28≤−4, so sign negative. For k≥5 all three displayed factors in the numerator are positive increasing, at k5 numerator6·7·7=294>120, so sign strictly positive for every k≥5. This is an exact threshold of this true paired group, not a per-k finite sign table. At k5 (actual D9), exact Z_good=294000,N_good=197568,Z_bad=960, net credit2784>0, matched margin is 1−197568/294960<1/3. In particular the adverse actual component with g3,v2 has g−2v+1=0 and cannot itself pass the single-component uniform guard, while the preserved original mixture pays it. This is a true shared-weight complement that neither ignoring the adverse mark nor separately maximizing the three law pieces would discover.
+
+Both examples intentionally have twins among q_i; they demonstrate quantitative validity for the fixed p,q1 paired-group probability, not a poset that needs this route to prove existence of some balanced pair. A claim about the unconditional same pair still requires all remaining actual exterior words; no assertion of whole r3/4 or D9 width coverage. The original absolute sign convention is fixed throughout each example and proof.
+
+## VI. Full original-law countercheck for the two chain-plus-star examples
+In both V(a,b), the chain containing z1,z2,F (and d where present) is a disjoint actual component from the rest. Uniform LE restricted to one disjoint component is uniform over its own LE, because its interleaving multiplicity with the other component is independent of the internal orders. Ignore the common top e of the first component, which always follows all its others. Remaining actual component is the disjoint union of the 2-chain p<u and the star l<q1,...,q_k. Fix q_i. The rank of q_i within the star is j+1 where j uniform on 1,...,k. Interleaving the 2-chain with the star has uniformly chosen two slots among k+3 positions. Event q_i<p means both chain names after the first j+1 star names, giving binom(k+2−j,2) legal shuffles. Therefore the ACTUAL GLOBAL ORIGINAL probability is
+ P(q_i<p) = Σ_{j=1}^k binom(k+2−j,2) / [k binom(k+3,2)]
+ = binom(k+2,3) / [k binom(k+3,2)] = (k+1)/(3(k+3)) < 1/3.
+In particular V(b) k=5 has P(p<q_i)=3/4 in the entire poset even though its specific two-word donor group passed the 1/3 threshold. V(a) k4 likewise global P(q_i<p)=5/21. Thus other true exterior words cannot all be covered by the same local bound: they necessarily carry enough residual margin. This is an explicit genuine obstruction to inferring unconditional fixed-pair balance just from one successful same-weight group. It is not a counterexample to the poset balanced-pair conjecture; the examples have twin q names.
+
+
