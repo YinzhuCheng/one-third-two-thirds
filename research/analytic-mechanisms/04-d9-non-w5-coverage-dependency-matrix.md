@@ -7466,3 +7466,203 @@ The true signed d-tail aggregate, including c0 once and all c-tail once, is exac
 
 
 Independent audit: 1894 complete genuine tie φ and common column expression match, tight t4,Z5,W4 endpoint −12. The pf exact five base-word rank sum and early-binomial expansion reproduce every pg/ph coefficient and all five pg short-word rows. The two-block rank polynomials for low W and low X/highWZ were independently reconstructed coefficient for coefficient (low W 28/10/2 terms, low X 37/11/8/3/3). For low XZ high W, exact three-block P0 and Pw reconstruct (45 and 8 terms); after the stated shift the only positive monomial is +51AB³, constant −16423, paid by −1247AB². For double-low, independent multiblock reconstruction gives the same three empty-suffix term counts (48/45/38) and two z-suffix counts (11/10); separate mathematical audit verifies all coefficient polynomials and the stated homogeneous multinomial bound, reserve ≥6867. No native-profile sign scans used or whole-source credit inferred.
+
+
+---
+
+# Case2_3 complete same-price common-cap reserve and extra-d analytic payment
+
+All actual comparison prices remain the original fixed J. Common-cap signed reserve follows from the exact independently reconstructed proof collection above. Extra d slots are actual additional words under the same true outer constraints; no c0/d-tail or pe donor twice. The high-C formula uses X≥1 for its tight row rank bound, with X=0 already independently closed by 1893. At W=0 use the earlier full guard. The following frozen proofs and audits retain their branch-specific statements; the definitive full source OR and exact membership follow separately.
+
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_full_OR_reserve_independent_audit_1437pk
+
+# Independent low-cap audit and full common C=D reserve OR (1437pk)
+
+Independent mathematical audit of 1755 low-W and double-low common-cap proofs, plus synthesis of all actual common cap guards. Author audit complete, root/curator final receipt pending; no historical retirement count. Actual original 1252 case2_3, Ky=0, same fixed J=10Syx+11Sxc+8Scd+8Sdw+6Swz, true C″ word, full actual a restored 2+min(r_c,r_d). Let m=C=Kd=Kc∈{1,2,3,4}, X=Kx≤4,W=Kw≤4,Z=Kz≤5,X≤Z. All reserves below are NEGATIVE signed unnormalized integer total on SAME actual d-tail class (c initial included exactly once and all c-tail included once), not normalized mean, not a count of original geometries, not exact minimum. d-initial class strict separately pc+pd; do not reuse reserve from it unless explicitly independently justified. Unequal cap extra-c or extra-d donor separate.
+
+## A. Independent exact rank polynomial audit of 1755
+Sources:
+ w4_A2B5_1252_case2_3_y_zero_common_cd_low_W_two_block_rank_strict_1755.md
+ w4_A2B5_1252_case2_3_y_zero_common_cd_double_low_multiblock_rank_strict_1755.md
+Reference actual base rank formula pf (already signed). Independently rebuilt each coefficient with exact rational arithmetic, NOT evaluation/interpolation of actual cap signs. Reproduction algorithm:
+For each v in 0123,0132,1023,1032,1302, each initial prefix n0 containing y, and each nondecreasing block assignment of its remaining tail marks, reject unless each actual cap reaches assigned block endpoint; select prescribed late suffix. With q_j early marks in block length L_j, B=m+Σq_j, M=∏_j∏_{r=0}^{q_j−1}(L_j+r)/(r+1). For a first mark use P=0, late P=B; within early block j rank r use P=Σ_{i<j}(L_i+q_i)+r(L_j+q_j)/(q_j+1). Compute α=10Syx+6Swz from fixed v, W0=(n0+1)(n0+4)/2,U=−2W0 if x tail else W0−3(p+1)(p+4)/2. Add M times
+ f=B[(2+n0)(B+1)(α−9)+W0(α−8)+11U]−33(2+n0)(B+1)P_x+24[(2+n0)(B+1)+W0]P_w
+to the polynomial for this suffix. This is exact rational polynomial arithmetic, no rounding. Actual mean rank identity is uniform weak→strict sequence, exchangeable unchosen gaps (ph); hence independent formula correct. Zero-length block has combinatorial M=0 if q>0, so algebra includes ties without illegal actual assignments. Prefix always contains y (Ky0), actual x<z,y<w/z enforced by five v, no external constraints lost because tracked true caps encode C″ supports.
+
+Low W, X≥m: blocks lengths W=1+a, m−W=1+b, a,b≥0,a+b≤2; w must in first block or initial, x/z may late. Exact generator term counts empty28,z10,xz2. Independently expanded all author polynomials, coefficient-by-coefficient ZERO mismatches. Author signs valid: F0 positives 9a³b²+12a⁴b+3a⁵≤96a³, paid by−876a³; Fz positives91a³+15a⁴≤242a² paid by−707a²; Fxz all terms negative. Hence F0≤−16729, other suffix contributions nonpositive. Actual d-tail reserve≥16729 for all m in this guard.
+
+Double-low X,W<m, both positive: empty suffix true sorted caps X,W,Z*=min(Z,m), followed m; orders XWZ,XZW,WXZ (X≤Z always), blocks (1+a,u,v,h), a,u,v,h≥0,s=m−1≤3. Late z only if Z>m, order XW or WX, blocks(1+a,u,1+h), k0=m−2≤2. Independent exact generator counts 48/45/38/11/10 respectively; compared ALL written homogeneous polynomials (90 monomials each empty order, 28 each late order), ZERO mismatches. Normalized coefficient dominations via exact multinomial numbers independently replayed:
+ empty XWZ: H0−5775,max normalized H1−6150,H2−906,H3−13,H4=50,H5=69/10;
+ empty XZW: −5775,−6150,−906,−167,50,69/10;
+ empty WXZ: −5775,−6150,−906,−29/6,49/4,3.
+ Thus all H2,H3 nonpositive, H4≤50s^4,H5≤7s^5. Since s≤3, F0≤−5775−6150s+50s^4+7s^5≤−5775−4233s.
+ late XW: H0−950, maximal normalized H1=705,H2=921,H3=1455/6=242.5,H4=243/12=20.25;
+ late WX: −950,−636.5,153.5,87.5,7.5.
+ Hence Fz≤−950+705k0+921k0²+243k0³+21k0⁴≤3687k0 for 0≤k0≤2. Actual late count Z−m≤3−k0, integer k0. Thus N_z Fz≤3687 k0(3−k0)≤7374 (k0=0 gives≤0). Combined F0+N_zFz strict, reserve per m2≥10008,m3≥6867,m4≥11100 (author uniform6867). This is one continuous homogeneous-polynomial inequality with integer rank cap, not actual cap sign checking. All written coefficient identities and scalar bounds PASS.
+
+## B. Common cap full actual OR and certified reserves
+All Ky=0 actual d-tail cases:
+1. X=0 (x,y initial): signed 1890,1891. c0 d-only increments≤−435 each uniformly (1890). Matched c,d-tail unordered slot pairs count m(m+1)/2; per-pair signed sum/2≤−345 (1891, K=0≤−366, K1≤−701, K2≤−345). Thus total reserve≥435m+345m(m+1), i.e. 1125,2940,5445,8640. Earlier x0 whole proof already covers unequal caps, this reserve optional but correct for common.
+2. X>0,W=0: pf/pe/1890/1891. x-initial d-tail c0 increments at W0≤−779 per dslot; paired c,d-tail /2=−366−45Z_capture≤−366, count m(m+1)/2, signed≤−366m(m+1). x-tail,w-initial all c+d paired pe strict additional nonpositive (even quantitative 914/21 B_D reserve per x,z slot). Thus reserve≥779m+366m(m+1)=1511,3754,6729,10436. No reuse pe donor.
+3. X,W>0,m=1: pg entire actual common guard, reserve≥1008 (late W′≤Z′ proof; reverse gives≥1791). Includes any Z≥X.
+4. X,W>0,m≥2 and m≤min(X,W,Z): ph high guard, reserve≥1325m (2650,3975,5300). Note Z≥X, so if X,W≥m then Z high automatically.
+5. X≥m,W<m and positive W: audited 1755 low-W, reserve≥16729; Z≥X.
+6. X<m≤W,Z: pi exact two-block; m2=a=b1 reserve≥3424, m≥3 shifted A+B≥1 yields≥10074.5 (safe integer≥10074, at m4 stronger).
+7. X≤Z<m≤W: pj exact three-block; reserve≥16423 all.
+8. X<m,W<m both positive, any Z≥X: audited 1755 double-low, reserve≥10008,6867,11100 for m2,3,4 respectively.
+These guards exhaustive and disjoint by X zero, W zero, m1, then compare X,W to m, and when X low/W high compare Z to m. All on same original literal count normalization 2+min; no lost x/c/other original marks. All first-slot and tail slabs exact, no donor reused across branches. m=0 has empty d-tail joint class; actual Kc=0 handled pc.
+
+Thus certified uniform COMMON d-tail reserve lower bound (NOT true optimum):
+ m=1:1008;
+ m=2:2650;
+ m=3:3975;
+ m=4:5300.
+This includes X0/W0 if desired; all are above these minima. Within positive X,W,m≥2 high guard determines conservative minimum; low cases stronger. These margins can pay separately proved extra d-slot unnormalized positive debt on same actual exterior caps, provided no common/reserve double-use and c-tail extra beyond d separately handled. In particular author-reported extra-d m3 debt≤3368 and m4≤3401 fit 3975/5300 (root/independent audit of extra required; m≤2 pending). Exact common reserve index only; full unequal OR and original literal source retirement still pending. No claim common c/d cap exhausts source or that externally selected d forbids additional y-only C mins.
+
+### w4_A2B5_1252_case2_3_y_zero_extra_d_high_c_w_tail_rank_capacity_1895
+
+# Extra d slots t>C, high C≥3: all w-tail signed increment nonpositive (same fixed price)
+Use true 1252 case2_3 Ky=0, all original guards/weights of 1889, Kx=X≤4,Kw=W≤4,Kz=Z≤5,Kc=C≤4,Kd≤5. Assume 3≤C≤4 and new true d slot t>C, fixed. All x/c statuses included, w tail; z either first or tail. This is a signed increment in full literal d-tail count; no use of prior w-first/c0 donors. J fixed as before. W=0 empty class. Prove w-tail mass ≤0, to leave only w-initial extra-d debt. Common C=D and total source OR separate.
+
+## 1. Universal exact base d,w,z tail formula
+For fixed w tail slot k≤W,z tail slot j≤Z, d fixed t>C, fix literal order p of d,w,z with weak slots respecting p (they are mutually incomparable and y first). Let u=−4+8S_dw+6S_wz, h=min(X,j), a=min(h,C), I_k=1[k≤C], I_j=1[j≤C], B=C+I_k+I_j. All c-tail slots are strictly before d. Define I_w=1[w before z in p and k≤h], I_a=1[w before z and k≤a], I_d=1[d before z in p and t≤h], L=h+I_w+I_d, and
+R=a(2C+1−a)/2+I_k min(h,k)+I_j min(h,j)+I_a(C−k+1+I_j).
+Exact raw signed sum of all x/c statuses over this fixed base is
+F_p=u[18+8B+(5+3B)L+3(a+I_a)]+93+144B+99R.
+Derivation: x,c both first gives fixed weighted literal coefficients from 1890 dwz273,dzw/zdw−51,wdz/wzd−159,zwd−483, i.e.18u+93. x first,c tail: two first x,y words weight4 each; Syx mean−1/2, Sxc=Scd=1, raw 8(u+18) per c placement, B placements (d slot>C). x tail,c first: first y,c or c,y actual weights3/2, Syx=1,Sxc=−2,Scd=1, raw5u per x insertion. x,c tail: first y weight3, raw3u if c<x, raw3(u+33) if x<c. Each x slot i≤h has one position before all base labels, plus one after each earlier d/w mark in eligible slots preceding z literally. Thus L exact, and eligible x-position count in c cap=a+I_a (d slot>C). For each x position, c placement count B+1[x slot≤C]. Number c positions after x = (C−i)_+ +1[i≤C]+ number of w,z eligible marks at or after x. Summing baseline x-before-all positions gives the first three terms of R; extra x placement after w (if earlier than z, k≤a) adds C−k+1+I_j, while extra x-after-d gives zero since d slot>C. This proves exact R and formula. All literal ties and first-slot a restoration preserved; no profile sign scan.
+
+When z first, x necessarily first. For fixed k<t actual w<d, c0 raw −623 from 1890 (wd), and c-tail raw−140 per placement, C+I_k placements. Total −623−140(C+I_k). When k=t, both d/w orders legal, c0 total49−623=−574, mixed c,d,w total (100−140)C=−40C (w,d slots beyond C), hence −574−40C. These are direct fixed short-word identities with true first-slot weights.
+
+## 2. All slots k<t: genuine d>w, uniform cell bounds
+If j<k<t, literal z<w<d, u=−32, and I_w=I_a=I_d=0. More generally any literal z<w with d>w has u−32, so even if j=k one order of this type. For such term B≥C, R≤aC+2h (since I_a=0), and L≥h. Thus
+F_p≤−483−112B+(38−96C)h+(99C−96)a ≤−483−112B+(3C−58)h<0
+because 99C−96>0 and a≤h. If z,w tie j=k≤C, then B=C+2; this negative term alone ≤−707−112C+(3C−58)h, in particular C4 ≤−1201.
+
+For literal w<z with k<t, u=−14; ignore negative I_d effect (when j≥t,t≤h). If k,j≤C, then a=h≤C and B=C+2. Two cases h<k or h≥k, from exact formula with I_w=I_a whether h≥k, give respectively
+F_p≤−95+32C+(57C+51.5)h−49.5h²,
+F_p≤−93+89C+(57C−47.5)h−49.5h².
+Ordinary real quadratic vertex bound gives ≤252 for C3 and ≤430 for C4. These apply also when j=k and w<z tie; h≤j. If k≤C<j, B=C+1 and for h≤C analogous two bounds
+−127+32C+(57C−5.5)h−49.5h²,
+−182+89C+(57C−104.5)h−49.5h².
+Both are ≤108 for C3,≤252 for C4 by quadratic vertices. For h>C, all eligible c terms constant and each further x slot adds negative u(5+3B); max already attained h≤C. Finally k>C is only possible C3,k4 (among k<t), and j≥k then I_k=I_j=0; for h≤C the bound is −159+32C+(57C−62.5)h−49.5h², strictly negative at C3 by discriminant, and for h>C again decreases (additional w insertion negative). All these bounds are single common low-degree formulas over legitimate actual integer/real rank ranges, not sign checks at cap profiles.
+
+When j>k and j=t, there are two literal d/z orders with the same u−14; bounds above apply to both. Other j>k have a single literal order. When j=k<t there are two w/z orders; if k≤C the u−32 bound and u−14 bound sum negative; if k>C both negative. If j<k, all literal orders actually unique since d later, and already negative.
+
+For C3,k≤3, z-first total −1183; all j≤k cells nonpositive, positive j>k contribution at most 2·252+3·108=828 (at most two j≤C, at most two j>C, one extra at j=t). Hence each such w-tail slot row ≤−355. For C3,k4<t=5, all cells negative and z-first negative. For C4 (t=5), every k≤4 is ≤C and <t. z-first −1323; j=k cell has one u−32 bound≤−1201 and one u−14≤430, hence ≤−771. Other positive j>k cells at most 3·430+2·252=1794 (j≤4 and possible j5 tie with d). Thus every such row ≤−300. If Z<k the j=k term absent but no j>k positive; z-first and remaining negative suffice. If Z≥k, use full reserve as above.
+
+## 3. Only k=t=4,C=3 can require extra payment
+Actual w cannot exceed slot4, so k≥t only possible C3,t4,k4. Include z-first raw −694. For j<4, h≤j≤3, B=4 and d,w tie later; the two literal orders have u−8 and−32, no I_w/I_d/I_a. By the exact base formula total over both orders is −662+91h−99h²≤−670 (h≥1, decreasing). For j=4 (all d,w,z tie), six literal orders sum u=−66. If h≤3, no extra d/w x positions, a=h, B=3. Total 378+957h−297h²≤1104 for integer h1..3 (ordinary concave quadratic max nearest vertex). If h=4, a3 and both earlier-mark terms sum weighted u·14, where Σ u·# earlier d/w before z=−30 from the six literal orders. Exact total −768. Hence j4 total ≤1104. For j=5 (d,w tie earlier than z), two orders u10,−14. If h≤3 total882+625h−99h²≤1866 (increasing [1,3]); if h=4 both earlier-mark positions eligible, exact total1698. Thus j5≤1866.
+For Z≤3 the row all negative; for Z4, −694−3·670+1104<0; for Z5 row ≤−694−3·670+1104+1866=266. This last possible positive row k4 can occur only W=4; then the genuine earlier row k1 exists and its signed total ≤−355 from §2. Rows differ by actual w slot, no duplicate payment. Hence all w-tail rows sum ≤0, in fact strictly negative when W≥1. This completes the C≥3 extra-d w-tail increment mechanism. Remaining w-initial actual debt must be bounded and paid by common d-tail reserve; no grade or whole-source retirement follows yet.
+
+### w4_A2B5_1252_case2_3_y_zero_extra_d_high_c_full_debt_bound_1896
+
+# C≥3 extra d slots: complete bounded debt under original fixed J
+Actual 1252 case2_3 Ky=0, all actual guards and true a weight 2+min(r_c,r_d) as in 1889. Caps X≤4,W≤4,Z≤5,C≤4,D≤5, original K_x≤K_z, K_y=0. Suppose 3≤C<D≤5. For each new actual d slot t with C<t≤D, its w-tail aggregate (all x,c,z statuses) is nonpositive by exact true slot polynomial theorem 1895, with no w-initial/c0 donor used. Here bound the disjoint w-initial aggregate for that same d slot t, including every actual x,c,z status. No pe donor is re-spent: these are the complete true signed contributions of new words, not an additional donor charge. J fixed throughout.
+
+If z first, x necessarily first. c first gives the first-slot signed coefficient −779 when d tail (1890), c tail gives per actual c slot coefficient −6 for c<d (the remaining first x,y,w,z order has five true weighted words and fixed comparison contributions, 1891). Since t>C, exactly C choices for c slot, no ties with d. Total base −779−6C.
+
+If z tail, fix its actual slot j∈[1,Z] and literal order of d,z respecting t,j. There is one order for unequal slots, two distinct actual orders at j=t. Let I_j=1[j≤C], h=min(X,j), a=min(h,C). For x first, c first, literal coefficient −150 for either d,z ordering (1890). For x first,c tail true c<d, coefficient135 per c insertion (1891), C+I_j positions as d later than c and only potential z tie. Thus x-initial block per base d,z order contributes −150+135(C+I_j).
+If x tail, c first, true first y,c,w word with y<w has precisely orders y,c,w / y,w,c / c,y,w, a weights3,4,2. Syx=1,Sxc=−2,Scd=1,Sdw=−2,Swz=1, price−14 in each and raw total−126 per x insertion. If x,c tail, true first y,w unique with a weight4; the raw price when c<x is −56, and when x<c is +76 (same J, only Sxc changes). Fix the base d,z order. x insertion before z gives L=h+1[d before z and t≤h] legal positions (one per initial slot choice up to h, and extra if after d within same allowed slot). Among them exactly a are in c allowed tail slots (d slot t>C), so total c placements over these x positions is (C+I_j)L+a. Number of x<c actual insertion pairs is
+R=Σ_{i=1}^a(C−i+1)+I_j h=a(2C+1−a)/2+I_j h.
+The baseline x positions before all marks of its slot allow c after x in C−i+1 slots when eligible, with one extra after z if z within C cap (x before z true), and any extra x-after-d positioning at t>C gives no x<c. All same-slot literal orders kept exactly once. Thus exact x-tail aggregate is
+−[126+56(C+I_j)]L−56a+132R.
+Combine x-first block and use L≥h (negative coefficient). For h≤C, a=h, the resulting upper per base d,z literal order is exactly
+135C−150+135I_j + (76C−116+76I_j)h −66h².
+For h>C necessarily I_j=0 and a=C; original upper decreases with h, so maximum already achieved at h=C. All bounds uniform in original X,Z; no cap-specific sign search. If X=0, h=0 valid also, though prior Kx0 full result already signed.
+
+For C3, per-order upper is ≤524 when j≤3 and ≤303 when j>3: respective quadratics constants390/255 and linear coefficients188/112, continuous vertex bounds. There are at most three j≤3 orders, and at most two j>3 plus one extra order when j=t (actual tie, t>C); hence full w-initial increment ≤−797+3*524+3*303=1684. For C4, t=5, j≤4 bound789 (constant525, linear264), and j5≤524 per of two orders (constant390, linear188). Total ≤−803+4*789+2*524=3401. These are true counts under original identical price and restoration.
+
+Since the w-tail contribution proved in 1895 is nonpositive, full extra-d slot signed debt is at most1684 for C3,3401 for C4. Number of new slots is D−C≤2 for C3, ≤1 for C4; total added d-tail score at most3368 or3401 respectively. If one has a strict true common C=D d-tail reserve more negative than these constants within same cap model, then original C<D full d-tail score is strictly negative. Example signed high common guard reserve −1325C from 1053 suffices in both cases, if that guard applies. Low common guard proofs must supply their own reserve; no appeal to merely local negative sign. This bound excludes no other actual tail status, and does not use c-tail/d-initial reserve, which remains separately handled by 1437pd. No claim of full original 50-source coverage or grade in this note, only conditional debt payment.
+
+### w4_A2B5_1252_case2_3_extra_d_C_le2_true_X_monotone_rank_donor_1922
+
+# 1922 — case2_3 extra d, C≤2: true reduction to X=1 (partial)
+
+Actual fixed J=10Syx+11Sxc+8Scd+8Sdw+6Swz, original a restoration weights. y initial, X,C>0, C<D, W≥1, X≤Z, X,C,W≤4,D,Z≤5. Fix a true extra late d slot t>C. Thus c<d always and J=u−30+30I(y<x)+33I(x<c) with u=−4+8Sdw+6Swz. All w,z statuses are retained. Goal here: for C=1 or2, increasing actual X late cap cannot increase this entire fixed-t signed contribution. New x slots are genuine late insertions with y<x; previously permitted placements unchanged, including all original a weights. x<z means for new slot s, z late j≥s with actual same-slot order if tied. Freeze the actual base d,x,z order (x before z), and then all true w,c placements / initial ranks. Every added completion counted once.
+
+## New x slot s>C
+Then c<x always; J=u. For w initial, total a-weight over c initial is9 (three true y<w,c orders, weights2,3,4), and c late gives 4C (y,w initial, c physical slots 1..C, no tie with d,x,z because all later). So mandatory w-initial contribution −14(9+4C) for each base d,x,z word. For w late k≤C, w before d,x,z, u=−14; total a-weight c initial5 (two y,c orders), c late 3(C+1) including true w/c tie, total8+3C. Thus mandatory actual k≤min(W,C) contribution −14(8+3C) per slot. For w late k>C total a-weight5+3C (c has no d/x/z/w tie at its earlier allowed slots). Only u>0 case d<w<z gives u=10. Number of actual w insertion positions between d,z across k>C is at most (W−t+1)_++1 if W≥t, and 0 if W<t. Indeed eligible physical original slots t..W contribute at most one each to the interval between fixed d,z; a possible interior x in this interval adds at most one actual slot. This also covers d/z same-slot physical ordering; d,z themselves bound the interval rather than creating an additional inside slot. Therefore positive debt ≤10(5+3C)(W−C+1)_+ if W≥t. For C1 W≤4, at most320, paid by mandatory −14·13−14·11=−336. For C2, at most330, paid by −14·17−14·14=−434 even counting only first guaranteed k1. If W<t no positive debt. This proves every added x slot s>C has nonpositive contribution with true base word multiplicities. No condition on Z beyond actual j≥s.
+
+## C=2, new x slot s=2
+Only remaining increment from X=1 to2. Here t≥3 and c/x possible same slot2. Fix actual base d,x,z word with x slot2 and z slot j≥2, x<z. J=u+33I(x<c). Count w/c restorations directly, with initial a ranks unchanged.
+
+If w initial, c initial weight9, c late weight4 per actual insertion. If j>2, c has slot1 plus two positions slot2, only one after x, so total −14·9+4(−14·3+33)=−162. If j=2, c has slot1 plus three positions slot2, two after x, total−126+4(−56+66)=−86.
+If w late k1, u=−14, c initial weight5, c late weight3 per actual insertion; j>2 gives c four slots (w tie slot1, x tie slot2), one after x, total−70+3(−56+33)=−139; j2 gives five slots, two after x, total−70+3(−70+66)=−82.
+
+If w late k2 (only if W≥2), w inserted into actual x-containing slot:
+- j>2: two literal w/x orders, both w<z,d, u=−14. c slot count4, x<c counts 1,2 depending order, respective scores −139 and −40, sum−179.
+- j2: actual x<z and three literal w insertions. w before x, w between x,z, w after z. c slot count5, x<c counts2,3,3 and u values −14,−14,−32, scores −82,17,−343. Sum negative. These are genuine same-slot orders, not three independent raw-cap tests.
+If w late k≥3, c insertion slots independent w. For j>2: c has three slots, one after x, so score14u+99. Positive only d<w<z (239), all other u≤−8 give nonpositive. At most W−t+1≤2 positive insertion positions because x before d; if any positive then w can also insert immediately before d in its same actual slot, with w<d,z and score−97. Consequently total k≥3 debt ≤2·239−97=381. If W≥3 mandatory w initial+k1+k2 provide −162−139−179=−480, enough; if W≤2 no positive k≥3.
+For j2, d after z. No positive u; u=−8 when w after d gives score17u+198=62, otherwise u=−32 gives −346. At most two +62 positions since t≥3,W≤4; if any, actual insertion immediately before d has u=−32 and pays. k≥3 nonpositive overall; initial/k1/k2 already strictly negative.
+
+Therefore X1→2 also nonpositive. Entire genuine fixed extra d slot score on C≤2 is bounded above by its value at X=1, retaining actual initial flags and physical same-slot orders. This is an exact added-placement donor proof, not inferred from monotone numerical diagnostics. Z≥X≥1 throughout. Remaining task: analytically bound the X=1 fixed-t aggregate for actual C=1 or2 using true w,z status sums. C≥3 not pursued by this seat. No grade/count.
+
+
+### w4_A2B5_1252_case2_3_extra_d_C_le2_complete_analytic_capacity_1923
+
+# 1923 — Complete C≤2 extra-d true signed bound, actual fixed J
+
+Uses 1922 true X-added-slot monotonicity. Actual y initial, X,C>0,C<D, W≥1,X≤Z, X,C,W≤4,D,Z≤5, original case2_3 fixed J=10Syx+11Sxc+8Scd+8Sdw+6Swz and original true a restoration. Fix any actual extra d late slot t>C, so c<d always. For C=1 or2 show entire fixed-t signed contribution ≤5 if C=1, ≤−1539 if C=2, without testing raw cap profiles. By1922 suffice X=1. All w/z statuses included below. Consequently all extra d slots independently sum ≤20 for C1 (D−C≤4), and strictly negative for C2. The genuine common-cap C=D1 reserve (separate d slots ≤C) pays ≤20 extra debt; no reserve reused. Source exact common guard to be supplied by common-cap author. No source count by this note.
+
+## Exact actual row scores at X=1
+For fixed d,w,z late physical base order and wslot k,zslot j, let I_k=1[k≤C],I_j=1[j≤C], B=C+I_k+I_j, I_a=1[k=1 and w<z], u=−4+8Sdw+6Swz. True original a/rank restoration yields
+ P(u,B)+I_a[ u(8+3B)+99(C+I_j) ],
+ P(u,B)=u(26+11B)+93+243B.
+This follows the exact true base formula: X=1 gives h=a=1, L=1+I_a, R=B+I_a(C+I_j). For completeness same formula derives by x/c flags: both initial weight18 with y<x weight9, x<c weight11, signed18u+93; x initial,c late 8(u+18) per true c insertion B; x late,c initial 5u per legal x insertion L; both late initial y weight3, all pairs B L+(1+I_a) and successful x<c pairs R. Thus every original restored actual word counted with its true a weight. When I_a=1, d later than w automatically, u=−14. Define four exact base values
+ P_B=353(1+B) for u=10 (d<w<z),
+ N_B=−271+89B for u=−14 (w before d and z),
+ Q_B=−115+155B for u=−8 (z before w, d before w),
+ R_B=−739−109B for u=−32 (z<w<d).
+The special k1,w<z adds −112−42B+99(C+I_j).
+
+Other true status totals:
+- both w,z initial: −779−6C. For c initial the 25 true initial orders y<w,z and x<z give a-weight100, y<x weight60, x<c weight77, w<z weight60, hence −779. When c late, five true initial (x,y,w,z) orders with a-weight6 each, y<x and w<z each three, yield −6 per c's C late slots.
+- w initial,z late, with j fixed: −332+211(C+I_j) for each actual d/z order (if j=t, two). Derivation: x,c initial actual rank total42, y<x28, x<c26 gives42u+438=−150 (u=−14); x initial c late weight15 per c insertion, y<x10, x<c all15 gives15u+345=135; x late c initial a-weight9 per x placement; x,c late weight4 and x<c counts. For X1, c insertion B=C+I_j and xslot1 unique, joint pair count B+1 and x<c B. Sum −150+135B−126−56(B+1)+132B=−332+211B.
+- w late,z initial at k fixed: x necessarily initial. Score −623−140B if k<t (w<d), 49+100B if k>t, both if k=t, B=C+I_k. Derivation: x,y,z with x,y<z and c initial weight28,y<x14,x<c21 gives28u+273; if c late, x,y,z two orders weight5 each gives10u+180 per c insertion B; u=−32 or−8 respectively. All same-slot physical multiplicities retained.
+
+## Reduce W to endpoints W=1 or W=4
+For each k<t, entire signed row (w at k, all z statuses) is strictly negative. If C1, all terms nonpositive: k1,j1 two literal orders sum−1110; k1,j>1 gives −190 each d/z order; other k<t base N/R negative. If C2, k1,j1 two orders sum−1073; k1,j2 possible +102; j≥3 −44; z initial negative. k2<t: j1 R_B=−1175, j2 tie N_B=85 and R_B=−1175, j≥3 N_B=−4; z initial negative. k≥3 before d all terms N/R negative. These are structural true order categories, not raw cap sign tests. For k>t>C, all signed row terms positive since only P_B/Q_B (d before w, z order either), B≥C≥1, and z-initial term49+100C>0. The k=t row may have either sign. Thus cumulative W decreases before t and increases after t; maximum on [1,4] lies at W1 or W4 (even if t>4).
+
+## W=1 complete analytic bound
+Since t>C≥1, k1 before d. Both initial and z-initial sum −1542−146C. The j1 row (w initial plus w late k1 with both physical w/z orders) equals −1268+248C. Thus at Z1 total −2810+102C. For j≤C other than1 (only C2,j2) row=403. For every j>C row =−668+357C, duplicated if j=t (d,z tie). C1 all later rows negative, upper −2708. C2 all later rows positive, upper at Z5 is −2606+403+4·46=−2019. Exact true row additions; no sign scan.
+
+## W=4 reduce Z to endpoints Z=1 or Z=5
+For j<t all rows strictly negative:
+- j1: mandatory w-initial term and w=k1 tie sum 90−1110 (C1) or301−1073 (C2). Positive k≥t after d at most (5−t)Q_{C+1} (one per k including one same-slot order at t); C1 at most3·195, C2 at most2·350, both paid. Other k<t contributions nonpositive at j1.
+- C2 j2<t: w-initial +301, k1 +102, k2 tie −1090. Positive k≥t at most (5−t)350≤700. If t≤4 a genuine k=t,w<d order additionally contributes R_{C+1}=−1066, paying any tiny remainder 13. If t5 no positive rows. 
+- C1 1<j<t: w-initial−121,k1−190, positive k≥t at most(5−t)Q_C≤80, all remaining k<t nonpositive.
+- C2 C<j<t: w-initial90,k1−44,k2−4, sum42. Positive k≥t at most(5−t)Q_C≤195 (t≥4); mandatory k=j (j≤4) gives N_C+R_C=−1050, so negative.
+
+For j>t with t≤4, write
+ A=−332+211C (w-initial), B=−336+146C (k1), N_e=N_{C+1}, P=P_C,N=N_C,Q=Q_C.
+Fixed early contributions through k=t sum
+ B_t=A+B+(C−1)N_e+(t−C−1)N+P+N.
+Remaining k>t all positive, exactly (j−t)P+(5−j)Q for t<j≤4, or (4−t)P for j5. Hence for C1 and t≤3, B_t=213−182(t−2)≥31, every post-t row positive. For C2 and t≤4, B_t=1008−93(t−3)≥915, similarly positive. The only exception t4,C1 has B_t=−151 and no remaining k>t; its sole post-t row j5 negative. Its row j=t also negative: all w-initial,k<t order weights duplicated, k=t all six d,w,z orders sum P+2N+2Q+R_C=−426, so row=2(−121−190+2·(−182))−426<0. For t5 there is no post-t row. Thus cumulative Z decreases before t, might jump either way at t, then increases in the positive-tail cases; t4,C1 decreases through all. Maximum always Z1 or Z5. At Z1 the j1 row already negative, and both initial plus z-initial positive w after d contributions alone are bounded by −779−6C+(3−C)(49+100C)<0 (all other z-initial terms negative). So only Z5 needs a quantitative bound.
+
+## W=4,Z=5: exact t monotonic by order counts
+For fixed C, put K=4−C (number of true later w slots), J=5−C=K+1 (number of true later z slots), r=t−C≥1. Both-initial and w-initial/z-late totals independent of t (d/z tie adds exactly one later order). z-initial/w-late sum decreases as t increases: consecutive t≤4 difference (−623−140C)−(49+100C)<0; boundary t4→5 difference −(49+100C).
+For w,z late both ≤C, and k≤C,j>C, sums independent t (d/z tie contribution occurs once, same weight). For k>C,j≤C, any fixed early j has late-w score R_{C+1} if k<t, Q_{C+1} if k>t, both at k=t. Thus its sum decreases with t (R_{C+1}<Q_{C+1}, final boundary loses positive Q_{C+1}).
+For k,j>C, all scores P,N,Q,R=P_C,N_C,Q_C,R_C; only true weak physical slot order varies. For 1≤r≤K let s=K−r+1. Counts of six literal orders d<w<z, w<d<z, w<z<d, d<z<w, z<d<w, z<w<d are respectively
+ s(s+3)/2, r(s+1), r(r+1)/2, s(s+1)/2, rs, r(r+1)/2.
+Each count follows summing allowed slots in its weak order, with equal-slot literal permutations counted separately. Their signed sum is P·first+N·(second+third)+Q·(fourth+fifth)+R·sixth. Replacing r by r+1≤K changes total by
+ (s+1)(N−P)+(r+1)(R−Q)<0.
+At r=K→K+1, first,fourth,fifth disappear, second loses K exactly gained by third, sixth unchanged; change −2P−(K+1)Q<0. Therefore all actual t monotone for W4,Z5, and worst is t=C+1. No tests at separate t profiles.
+
+For this remaining single structural extremal endpoint, write E_m=−623−140C,E_me=−623−140(C+1),E_p=49+100C,A_e=−121+211C,N_ee=N_{C+2},R_ee=R_{C+2},E_e=−154+57C,E_ee=−97+57C, and Q_e=Q_{C+1},R_e=R_{C+1}. The exact full score from its seven disjoint status blocks is
+−779−6C
++[C A_e+(6−C)A]
++[C E_me+E_m+(4−C)E_p]
++[C(C+1)(N_ee+R_ee)/2+C E_ee]
++[(6−C)(C N_e+E_e)]
++[C(R_e+K Q_e)]
++[P K(K+3)/2+N(K+2)+Q(K(K+1)/2+K)+R_C].
+Derivation: early/early w,z each weak order count C(C+1)/2; special k1,w<z adds C times E_ee. Early w/late z has 6−C actual z placements incl d tie, special k1 E_e. Late w/early z has r1 one d tie, K Q_e+R_e. Both late use previous exact counts. Substitution gives +5 for C1, −1539 for C2. This is evaluation at the single proved extremal capacity endpoint of each of two actual guards, not an enumeration of raw cap signs. All preceding bounds structural true rank comparisons.
+
+Hence per extra d slot≤5 or≤−1539 as stated. For C1 at most four actual extra d slots, total≤20, paid by genuine common-cap reserve≥1008 (independent common guard 1437pg). C2 every extra slot nonpositive. Same original fixed J; original common-cap proof handles d≤C, so these disjoint extra d donations close this actual C≤2 asymmetric guard (subject root/curator audit). C≥3 assigned other seat. No whole-source count until full actual case2_3 OR.
+
+## Quantitative endpoint Z1 (needed for the precise C2 bound, not merely its sign)
+The earlier Z1 sign argument suffices to close C2, but to justify its stated quantitative upper −1539 compare this endpoint exactly. W4,Z1: both-initial and w-initial/z-late are constant in t. z-initial/w-late decreases in t by the same earlier row argument. In w,z-late j1, k≤C (including mandatory k1 tie) terms constant, while k>C contribute (t−C)R_{C+1}+(5−t)Q_{C+1} for t≤4, strictly decreasing with t, final t4→5 loses positive Q_{C+1}. Thus W4,Z1 max also t=C+1. Its exact five blocks for C1: −785+90−1219−1110−372=−3396; for C2: −791+301−2491−(1073+1175)−366=−5595. These are evaluations at the same proved monotone structural endpoint, not raw profile signs. Therefore quantitative max across W1/W4 and Z1/Z5 is indeed +5 C1 and −1539 C2, as previously stated.
+
+
+Independent extra-d high-C verification: the exact L,R formula follows from the four genuine first/tail x,c statuses; independently reconstructing all short fixed base d,w,z insertion-count identities and the analogous w-initial d,z identities found zero discrepancies. Signs bear the analytic quadratic and disjoint row inequalities, not a profile replay. The common reserve (1008,2650,3975,5300) strictly exceeds the extra-d aggregate upper debt (20,0,3368,3401). No donor paid twice, and no source count from a partial guard alone.
