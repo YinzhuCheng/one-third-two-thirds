@@ -641,3 +641,21 @@ M8 新临界：$\sum(s_i-s_i²)\ge0$，所有 s_i∈{0,1} 且每非singleton 行
 全部真实行非 singleton 则不嵌套、真实互不比；每行 a_z≤11−M，M≥9 将全行大小≤2（M9总≤18）矛盾，故 M8 全行恰3。每 S名三行遇6个不同其他名，唯一一个未 co-hit 名定义 mate；对称性使未覆盖四对形成 perfect matching。每 row triple 从三个 mate groups 各取一，漏一组；每组恰6行击中、2行漏。任二不同 mate groups 的四交叉对都恰出现一次。固定漏 J 的两行若共享 group I 的名 p，必在其他 K,L 两组取相反 mate。按 I/K 的四对必须全覆盖，另两行（漏 L）必取 p'；按 I/L 同理另两行（漏 K）也取 p'；所以 p 只在漏 J 两行出现，违列度3。于是每漏组的两行在全部三个参与组均互补。
 
 全 S 与全真实 row 各恰7个同类不比及3个异类 misses，度10饱和。任何外名与 core 全可比，因 S 反链只能全在 S 下或上，并由每 row 有漏又有支持而在 R 同侧；故整个原 poset 为公共下 ⊕ 真实 complement-incidence core ⊕ 公共上。全局同时 flip 每个 mate pair 两名，再交换每漏组的两互补 row 即真实 automorphism，外部固定，任何指定 mate pair 交换概率1/2。矛盾。**仅该 D10 八 selected names、每列三真 lower blockers 的条件域**，不声称一般 D10，未调用设计分类表，未加源等级。
+
+## D11 九真实 marker 的三 lower blockers：leave cycles 强制原对称
+
+同一系列的条件域：真实反链 S 9 名、最大 Δ≤11、每名恰3个真实外不比 blockers 且全 lower type。无 selected 平衡假设由1817同型双块交换给任二列交≤1。M 个真非空 missed-set rows、大小 a_z；每行通过 a 个列遇 2a 个不同其他行，故 2a≤M−1。总大小27⇒M≥9。实际可比行的 missed sets 嵌套，singleton 真度≥M−2，若其存在则M≤13。
+
+同 D9/10 记 s_i singleton 列计数、s总数、n=M−s、k_i=3−s_i。真实非单行度推出
+$$4s-\sum s_i²-27\ge(M-s)(M-12),\quad \sum_i\binom{k_i}{2}\le\binom n2,\quad k_i\le n.$$
+n≥2（否则s≥18），M13/12/11/10 化为相应 $\sum_i(5s_i-s_i²)\ge40$, $\sum(4s_i-s_i²)\ge27$, $\sum(3s_i-s_i²)\ge16$, $\sum(2s_i-s_i²)\ge7$。M13 项≤2s_i+2 ⇒s11,n2全1/2、七1→pair sum7>1；M12 项≤3s_i ⇒s≥9，s9全1 pair9>3，s10八1一2 pair8>1，其余n<2；M11 至少8列1/2，s8八1一0 pair11>3，s9全1 pair9>1；M10 至少7列1，s7七1两0 pair13>3，s≥8则n≤2迫全列≥1、s≥9、n≤1。M9 得 $\sum(s_i-s_i²)\ge0$，全 s_i=0/1 且每非单行恰3个零列。零列 restricted design 大小 m0=n=9−s，每列3、每行3、pair unique ⇒每列遇6个不同列故n≥7。s2 是Fano，任二非单 restricted rows 相交恰1，额外 singleton 列再有两次出现不可能。
+
+s1 的真实零列 restricted design 为前述D10八点 mate 配置，每行恰一个不交 partner。在唯一额外 singleton 列 p 的两非单 occurrence 行 z,w 必为该互补对。实际 singleton row r0 只漏 p；八非单 rows 真实互不比，z,w 各7个同类 miss+4 marker miss 度11饱和，必与 r0 可比，真 missed-set 嵌套迫 r0<z,w；其余六row与 r0 不比，度也7+3+1=11饱和。所有9 markers 度8+3=11饱和。外点与 selected/non-singleton core 全可比、统一在下或上（各 row 既漏又支持），r0 与外点关系不必统一但固定。D10 global mate flip 交换八零列与其 paired rows，z,w 互换而 p,r0 固定，保留 r0 所有关系及外部固定，是真全 poset automorphism，原 mate pair half。singleton 关闭。
+
+**无 singleton**：R 全真不比，a≤12−M，与总27及 M≥9 迫 M=9、a全3。两类各8+3度饱和，外点公共 ordinal sum。leave graph L 的边为从未 co-hit 的 marker pair，每 marker 遇6/8个其它点，故 L 为2-regular simple cycles；9个真实 row triples 精确 partition complement(L) 的 edges。寻找非平凡 marker permutation 自同构即足，不必恰交换一对：无 balanced 的原强 tournament 必为 strict transitive total order（全 LE 三强环至多两边成立），原自同构保持概率，不可能非平凡地保持该总序。
+
+若 L 含一个三角 A，剩6点 B；每 triple 至多一个 A，而 A 总9 incidence=9 rows，故每 row 恰一个。B 上的边按其 A 点染色，得到 simple cubic proper 3-edge-coloring，各色三不交边。其 complement on B 为2-regular，即两三角或 C6，故 G 为 K3,3 或三棱柱。K3,3 的真 3×3 Latin square 可规范首行首列0,1,2，(1,1) 不能1也不能0（后者强(1,2)=2重复列色），剩格迫加法 mod3；两部索引 +1/−1 给非平凡保色 permutation。棱柱两真三角各三边异色，spoke 色为各端缺色且三 spoke 不同；面边色恰与两端 spoke 不同，沿 spoke 两面交换保色。均固定 A、置换 B、按 triples 置换 rows，真 complement-incidence 自同构。
+
+若无三角，L 只有 C9 或 C4⊔C5。后者内部允许边分别两对角和另一 C5，均无允许三角，故每跨组 triple 必耗一个内部边，只有7而9个 triple impossible。C9 按 leave 顺序 mod9，允许 triples 三 cyclic gaps≥2、和9，类型(2,2,5)/(2,3,4)/(3,3,3)。dist2,4边各9；若类型数 x,y,z，则2x+y=9,x+y=9⇒x0,y9,z0。每 dist2 边 {i,i+2} 唯一 triple {i,i+2,i+5} 或 {i,i+2,i+6}，记 ε_i=0/1。dist3 边 {j,j+3} 唯一，迫 $(1-\epsilon_{j-2})+\epsilon_{j-6}=1$，gcd(4,9)=1故全 ε同。实际 triples 随循环 i→i+1 保持，给非平凡原自同构，矛盾。
+
+这是 D11 **真实9-marker 每列3 lower blockers** 的条件平衡证明，未调用配置 catalogue，不覆盖一般 D11，不加原等级。
