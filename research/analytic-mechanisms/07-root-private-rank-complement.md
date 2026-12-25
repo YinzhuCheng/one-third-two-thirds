@@ -535,3 +535,27 @@ h≥0 加两头共同 slack 仍不增绝对值：\(E\mathrm{diff}/E\mathrm{sum}=
 2. B⊆A：同样 j,i,h（i为B窗），真比例 Dir(j,i+k,h)，权 \((i)_k(g+k)_l\)。真 Y~Beta(s,l+1−s) 独立坐标比例，t=clamp((YG−J)/I,0,1)。若j=h,l奇取固定中秩，真实反射 Y→1−Y,J↔H 给 E t=1/2。一般点态 \(Y-(1-Y)J/I\le t\le Y+YH/I\)，故 \(\theta-(1-\theta)j/(i+k-1)\le E t\le\theta+\theta h/(i+k-1)\)。还可用真实 asymmetry 方差界 \(|Et-1/2|\le\sqrt{(j-h)^2+j+h}/[2(i+k-1)]+(g+k-1)/(i+k-1)(|\theta-1/2|+1/[2\sqrt{l+2}])\)，由独立Gamma比的矩与 clamp Lipschitz。
 3. 真交错 A左移：L_A<L_B<U_A<U_B，J=A-only,I=交,H=B-only，形状 j,i,h；真体积 \((J+I)^l(I+H)^k\) 正展开，\(w_{ab}=\binom la\binom kb(j)_a(i)_{l-a+k-b}(h)_b\)，a0..l,b0..k。每正项真实独立Γ形状(j+a,i+l−a+k−b,h+b)，按 w 正权重组，Σw为真实 outside词权因子。Y Beta同上，\(t=\max(0,[Y(J+I)-J]/(I+H))\)，无顶部超帽。条件真实正项 \(\theta-E[\theta H/(I+H)+(1-\theta)J/(I+H)]\le Et\le\theta-\theta E[H/(I+H)]\)，两矩精确 \((h+b)/(i+h+l-a+k)\)、\((j+a)/(i+h+l-a+k-1)\)，后分母正由 k≥6。反向真交错反射交换两侧且 θ→1−θ,t→1−t，仍固定实际 s。
 4. 真分离窗 t=0或1（按固定 A,B 的真序），原词权为两独立真实窗矩。相等由真嵌套 j=h=0涵盖。若不同真实词有不同相对关系，按上面真实正质量加权其真均值或合法区间；不能选择每词有利目标或把词均匀。整体区间若落中央半平衡门即可得原固定实际对。长 A 或 B、实际不对称/交窗量可互补，不声称全部近模块在此门内，不增加源计数。
+
+## 共同帽与实际 profile 的新互补界
+
+### 平行独占翼共享真帽的 clipping；有交叉支撑的精确反控制
+
+在共同真区间、相同下界、独占翼互无交叉及共同后继组与独占翼互无交叉的守卫下，固定两翼大小 $a,b$ 的真实最小值 $U,V$ 独立 Beta$(1,a),(1,b)$，共同帽 $w$ 与二者独立。实际头窗为 $X=H+\min(U,w),Y=H+\min(V,w)$；恢复二头的带权斜差 $N=E[\min(X,Y)(Y-X)]$, $D=E[XY]=L_aL_b$, $L_t=H+\int_0^w(1-z)^t dz$。若 $a\ge b$，$N'=S_bL_a-S_aL_b$, $D'=S_bL_a+S_aL_b$，$S_t=(1-w)^t$。令 $R=S_bL_a/(S_aL_b)$、$r_t=S_t/L_t$，则 $(\log R)'=(a-b)/(1-w)+r_a-r_b\ge0$：由 $\partial_t r_t\ge\log(1-w)r_t$、$r_t\le1/w$。故 $N/D$ 是递增导数比的带权前缀均值（初值余量零），真实 clipping 不增偏差，绝对斜差仍 $\le |a-b|/(a+b+2)$。推广共同生存 $S_t=e^{-t\Lambda}$，$\Lambda$ 递增凸、$\Lambda(0)=0$，用 $\Lambda(w)/w\le\Lambda'(w)$ 即同证明。独立条件与真实外层恢复量不可省。$k$ 个非空独占翼及 $l$ 个真中性前缀，其他头真实窗权条件独立；无平衡迫相邻排序大小 $(n_{j+1}+1)>2(n_j+1)$，故 $\Delta\ge 3\cdot2^k-k-5+l$。不继承任意共同帽下较强的积分中性公式。
+
+实际反控制可精确计数：两链 $x<S_1<\cdots<S_a<K_1<\cdots<K_m$ 与 $y<T_1<\cdots<T_b$，再加 $y<K_1$，只有传递后果。$r=a+2$，$y$ 在早期链的真实秩 $j=1,\dots,r$；恢复 T 链重量 $W_j=(m+r+1-j)_b$。因此
+$$P(y<x)=\frac{(b+1)(m+r)_b}{(m+r)_{b+1}-(m)_{b+1}}.$$
+权比 $W_j/W_1$ 随 $m$ 增，$P(x<y)\to(a+1)/(a+2)$。真 $\Delta=\max(a+m+1,b+1)$。等臂 $a=b$ 时 D9 迫 $a+m\le8$；连续比 $W_{j+1}/W_j\le9/(9+a)$，$a\ge5$ 几何和 $<3$，$a=4$ 六项同界、$a=3$ 用首比 $3/4$ 后比 $8/11$，$a=2$ 最大 $m=6$ 真和 $164/55<3$，$a=1$ 三项，均给此固定头对平衡。D10 $a=b=2,m=7$ 则 $P(x<y)=68/101$，D9 同族 $m=6$ 为 $109/164$。这是该等臂交叉族的固定头对锐边，不是宽2全猜想的反例，也不是任意同头支持结论。
+
+### 真全 profile 中央转换位置的资源（ec–ee, em–en）
+
+在真实 private wing $W_i$ 大小 $p$、其他真私翼总 $Q$、混合名不低于该翼的分解中，取任意实际链 $A$ 长 $l$。$d_i(x)$ 记翼内不比度，$m_i(x)$ 记不在 $x$ 之上的混合名数。每翼外链私名沿链关系为可比前缀/不比中段/可比后缀，每混合名为支持前缀/遗漏后缀。每一实际完整 profile 变化边界 $r$ 向其一个见证收费，使用真实可比前/后缀或混合遗漏后缀，故
+$$\sum_{r\text{ changes}}\min(r,l-r)\le T=\sum_{x\in A}(p-l-d_i(x)+m_i(x)),\quad\lfloor(b+1)^2/4\rfloor\le T.$$
+中央距端至少 $k$ 的边界至多 $T/k$。$d_i\ge h$ 且真容量 $d_i+m_i\le H=\Delta-Q$ 则 $T\le l(p-l+H-2h)$。无变化 run 是真正链模块，内部实际 cover；有变化处不自动是 cover。长 run 内部禁强切需另有固定全局比较与真实极小/大对端。已知中央秩带 $[a,b]$ 时，真强前 ideal $I$, $J=W_i\setminus I$ 有 height$(I)\le a-1$, height$(J)\le p-b$；$p\le w_i(p-B)$，$B=b-a+1$。两侧高不比度块若全交叉不比，则宽相加；对侧大小 $v$ 直接耗每名 $d_i\ge v$，给任一链的 profile 变化数 $\le2(p-l-v)+H-m_{root}-v$，并仍受 $T$ 约束。若有交叉可比，不能沿用全不比假设。
+
+特别对真链划分，每一被中央秩 barrier 迫强切 $r_j\in[a_j,b_j]\subset[2,l_j-2]$ 的链，在扩张带 $[a_j-1,b_j+1]$ 必有一个真实完整 profile 变化，否则四相邻实际链名为模块，中心切被禁。令 $d_j$ 为带内离端最短距。见证收费给 $\sum d_j\le 2E_{comp,cross}+\sum m_i(x)$，各跨链可比对最多双计，各混合遗漏对最多一次。进一步只记在真实带内变化的列：$\sum d_j\le\sum_j(C_{var,j}+M_{var,j})\le2E_{comp,cross}+\sum_x(m_i(x)-m_{root})$。根已遗漏和常 profile 列不能支付转换。因此单独的度、平均帽或模块存在不足以闭合，不充未有实际秩 barrier 的链。
+
+### 真平均延迟的方向性旋转下界（eo）
+$D_v=U_C(root)\setminus U_C(v)$ 真不比 $v$ 的混合名。第一帽秩差 $\delta_v=\tau_v-\tau_{root}\ge0$，逐原 LE 有 $\delta_v\ge\sum_{z\in D_v}1_{z<v}$。令 $\ell_z=|D_P(z)\setminus D_P(v)|$, $k_z=|U_P(v)\setminus U_P(z)|$，按此明确方向用两块旋转界得
+$$E\delta_v\ge\sum_{z\in D_v}\binom{\ell_z+k_z+2}{\ell_z+1}^{-1}.$$
+故若真子集 $F$ 此方向差集总数 $\le s$，至少贡献 $|F|/\binom{s+2}{\lfloor(s+2)/2\rfloor}$。无须无平衡假设；内根共享真实 stem 的最新帽差若支配该延迟亦适用，反向不推出。此补充上界/延迟守卫，不单独给跨宽闭合。
+
