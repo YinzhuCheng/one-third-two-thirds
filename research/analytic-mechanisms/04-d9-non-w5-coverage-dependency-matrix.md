@@ -3240,3 +3240,139 @@ If actual V5, total possible b8/9 debt≤120. Any such positive row forces actua
 
 Hence fixed actual Scy nonpositive over every actual full C word, contradiction of original c→y strong. Entire original selected slot1 20 source groups, all m1/2 covered by genuine common-top rank donor, no old finite sign or coefficient maxima. Independent and final mathematics/source audits pass. The 20 whole original controls (part 0, indices 0–19, 60 distinct chart/base members) are separate from slots 0, 4 and 5, so the source is now 80/174 (45.98%). The 32 selected-slot-3 and 62 joint controls remain; the distinct replaced slot-2 route is not included.
 **Independent guard correction integrated:** c second does not force all B caps≥3. The only potentially positive B8 row has actual A≥4, which forces X≥4 in the same exterior. Thus donor j2/j3 exact A2/A3 still holds, all other rank/cap bounds unchanged.
+
+
+### Source 1280 tag21/04123: final eleven original controls, full strict true-slot proof
+
+#### E=1: true unweighted initial modes
+
+The source is 1280, tag21 canonical 04123, part 2 indices 0–10, eleven original grouped controls. Actual score and cap constraints are retained.
+
+Actual internal B diamond 0<{1,2}<3 (both middle 1,2 above0 and below3), isolated root4; all above b, a incomparable B, q0 a strongly before B. Fixed original score J=2S(a,0)+3S(1,2)+S(4,1), all actual strong in 04123. True cap K0≤K1,K2≤K3; middle caps U12=7−m, top U3=8−m, K4≤5−m from actual incomparable budget. m0/I_h min(K0,K4)=1 from true exterior first support, H1 no gate. Physical E=s4 fixed. Actual restoration Z0=e+2,Z1(e,0)=(e+1)(e+4)/2, Sa0 corrected by true rank in initial prefix with formula in signed T1; H increments (1+n_h)j0 exact. All c/a restored true weights.
+
+For every actual state s1>K2≥s2, 2 precedes1 and 3S12=−6Z, other terms ≤3Z, hence pointwise negative (multipliers positive). Discard these, truncate K1 to min(K1,K2), so K0≤K1≤K2≤K3. Actual 1,2 symmetric within square after0, spectator3 actual after both; preserve same-gap actual order and a-head rank as needed.
+
+E=1 actual local coefficients independently reproduced:
+m0:
+(1,1,1,1)−288;
+(1,1,1,s3≥2)−162;
+s0=s1=1<s2 +27;
+s0=s2=1<s1 −93;
+s0=1< both mids, unordered square pair/diag−12 (literal 1,2 unequal +30, reverse−42);
+same with s2>K1 strip +30;
+s0≥2, unordered square pair/diag+9 (unequal +18, reverse−9);
+strip+18.
+H1 same order: −840,−372,+120,−216,+6,+84,+15,+30 (literal unequal square pairs +84−78=6 and +30−15=15).
+All coefficients per actual s3 slot≥max(s1,s2); sole all-1 s3 separate. These are local rank sums over fixed short words, not cap-profile scan. Positive all s0≥2 permits increase K0 to K1; positive all strips s2>K1 permits K2=min(K3,U12), both conservative upper with original guard even if artificial expanded cap sequence no longer needed.
+
+Use t=K1−1,p=K2−1,Q=K3−1, U3−1=U12=U. Define S1=t(t+1)/2,S2=t(t+1)(2t+1)/6,S3=S1²; A_t=t(Q+1)−S1, A_p=p(Q+1)−p(p+1)/2; B_t=(Q+1)S1−S2, C_t=[Q S2+(Q+1)S1−S3]/2. If c0,...,c7 are eight coefficients in listed order, exact aggregate
+F=c0+Qc1+c2 A_p+c3 A_t+c4 B_t+c5 t(A_p−A_t)+c6 C_t+c7 S1(A_p−A_t).
+Derivation: A counts s3 choices for each fixed axis; square pair max r=b−1 has r combinations, giving B; triple initial s0≤s1 max middle rank r gives binom(r+1,2) combinations, giving C. Strip multiplies tail A_p−A_t by t or S1. All true spectator and tie counts included.
+
+For fixed t, K2=min(K3,U12) means p=min(Q,U−1). On Q∈[t,U−1], A_p−A_t triangular convex, positive strip coefficient; other terms affine Q (including c2 A_p, c2>0), hence F convex Q. On [U−1,U] affine. Therefore only Q=t,U−1,U are required; author's text explicitly listed two outer endpoints but middle also checked here. At Q=t, p=t:
+m0 polynomial −288−196.75t−34.875t²+.25t³+.375t⁴<0 on0≤t≤6, since positive quadratic-bound coefficients .25*6+.375*36=15<34.875.
+H1 −840−414.25t−38.125t²+4.75t³+.625t⁴<0 on0≤t≤5; positive higher terms ≤39.375t², residual1.25t²≤6.25t dominated by linear.
+
+At full p=U−1 and Q=p,p+1 the exact ordinary coefficient polynomials (in 1,t,t²,t³,t⁴):
+m0 Q6: (−693,194.75,−25.875,−28.25,3.375), Q7: (−693,332.75,−12.375,−35.75,3.375). Both bounded by common coeff upper polynomial −693+332.75t−12.375t²−28.25t³+3.375t⁴. At t=2+x, −2≤x≤4, exact expansion −249+52.25x−100.875x²−1.25x³+3.375x⁴≤−249+52.25x−44.375x²<0 (complete square).
+H1 Q5: (−900,342.75,−157.125,−26.25,5.625), Q6: (−672,629.75,−170.625,−38.75,5.625). Common coefficient upper −672+629.75t−157.125t²−26.25t³+5.625t⁴. Shift t=2+x, −2≤x≤3, exact expansion −161−133.75x−179.625x²+18.75x³+5.625x⁴≤−161−133.75x−72.75x²<0.
+All coefficients are ordinary exact expansions from F, decimal entries exact terminating rationals. No finite K1 endpoint list bearing.
+
+Verdict partial mathematical PASS for E1 m0/H1 actual fixed score with strict continuous polynomial proof. I_h/E≥2 remain separate.
+
+
+#### E=1: true late-mark increments
+
+Use the preceding E=1 proof, with the same original score and original source groups. Exact original score j0 and weight factor1+n_h for true h≥2. Source cap gate and truncation same as companion. Since s4=1, weight factor depends only other four slots; paired 1/2 square retains same n_h. All positive K0/strip expansions remain conservative even with weights.
+
+Use t=K1−1,p=K2−1,Q=K3−1, S1=t(t+1)/2, T=A_p−A_t actual strip spectator count. Positive strips allow K2=min(K3,6), so p=min(Q,5). Let F exact unweighted m0 E1 polynomial from companion:
+F( t,p,Q ) with coefficients (-288,-162,27,-93,-12,30,9,18).
+Set r=h−1≥1. If r>Q, no hit (E=1), so signed previous F<0. Else fixed corner s0=s1=s2=1,s3=h contributes exact extra−162. Axis positive s0=s1=1<s2 occupancy ≤Q+1 (if r≤p exact Q−r+1 choices of s3 when s2=h plus r choices of s2 when s3=h; if r>p only p); negative axis s0=s2=1<s1 occupancy Q+1 if r≤t and t if r>t. Square s0=1 coeff−12, drop its negative increments only. Remaining positives true strips and s0≥2 squares.
+
+If r≤t:
+- positive strip s0=1 gives occupancy h among s1≤t exactly T, extra30T; s2/s3 beyond t cannot hit.
+- weak triple s0≥2 square, three weakly ordered slots 2..K1, fixed-slot occupancy summed over all such triples exactly (t+1)(t+2)/2 by symmetry of weak multisets (total count binom(t+2,3), 3 times count/t). For each triple s3 has ≤Q positions; spectator occupancy itself at h at most binom(t+2,3). Thus true positive extra ≤9[Q(t+1)(t+2)/2+binom(t+2,3)].
+- strip s0≥2 weak pair initial two ≤t has fixed-slot occupancy t+1, extra18(t+1)T.
+Combining actual negative axis and corner,
+I_h≤F−162−66(Q+1)+(48+18t)T+9[Q(t+1)(t+2)/2+t(t+1)(t+2)/6].
+
+If r>t (and r≤Q):
+- square s0≥2 only spectator hit, ≤binom(t+2,3), factor9.
+- strip s0=1: h=s2 has t(Q−r+1) placements if r≤p, h=s3 has t(r−t), sum t(Q−t+1); if r>p fewer t(p−t). Similarly s0≥2 strip occupancy≤S1(Q−t+1).
+- retain negative axis −93t and corner−162.
+Thus I_h≤F−162−93t+27(Q+1)+9 t(t+1)(t+2)/6+(30t+18S1)(Q−t+1).
+These are rigorous uniform true prefix occupancy bounds, not inferred h maximum lists.
+
+Both common upper expressions convex in Q up to Q=5 (p=Q) and affine on [5,6] (p fixed5): tail T quadratic convex multiplied nonnegative when present, other Q terms affine for fixed t; F as prior. Thus reference Q=t,5,6 suffice over actual cap range, no scan. Even if r>t and first endpoint Q=t would not be actual hit, extending the UPPER polynomial to that point for convex argument is safe, because its entire range is proved negative.
+Exact ordinary polynomial coefficients in t, t∈[0,5]:
+r≤t (actual t≥1), diag Q=t: (−516,−250.75,−16.875,6.25,.375). Negative because higher terms ≤40.625t², residual23.75t²≤118.75t dominated linear.
+Full Q5 (−486,133.25,−87.375,−10.25,3.375), Q6 (−330,287.75,−96.375,−17.75,3.375); common upper
+P=−330+287.75t−87.375t²−10.25t³+3.375t⁴.
+For t≤3 last two sum≤0, concave quadratic discriminant negative. For t3..4 last two≤13t²; resulting quadratic −330+287.75t−74.375t² decreases on that interval and negative at3. For t4..5 last two≤33.125t²; resulting quadratic −330+287.75t−54.25t² decreases and at4=−47. Hence all negative.
+r>t diag: (−423,−220.75,−21.375,1.75,.375), negative since higher terms≤18.125t². Full Q5 (−693,200.75,−19.875,−28.25,3.375), Q6 (−693,338.75,−6.375,−35.75,3.375), common upper −693+338.75t−6.375t²−28.25t³+3.375t⁴. Shift t=2+x, −2≤x≤3, exact −213+82.25x−94.875x²−1.25x³+3.375x⁴ ≤−213+82.25x−62x²<0.
+All coefficients exact terminating rationals from prior Faulhaber F plus displayed true occupancy bounds, no cap or h endpoint scan. Thus all E1 modes now independent strict PASS. E≥2 remains separate; no count.
+
+
+#### E≥2: actual tie increments, full OR
+
+Use the preceding E=1 proofs and the actual fixed score 2S(a,0)+3S(1,2)+S(4,1). Here we finish E≥2, including all real mark and increment modes.
+
+Notation E=s4≥2 fixed. Actual cap K0≤K1≤K2≤K3 after prior pointwise discard s1>K2. In m0/I_h real min(K0,K4)=1 forces K0=1 since K4≥E≥2. In H1 no such gate, K0 expansion below only after nonnegative upper bound. Let t=K1−1,p=K2−1,Q=K3−1. True local grid on a fixed s0 and unordered pair of middle slots within K1, or strip s1≤K1<s2. Actual spectator3 after mids, if tied E it may contribute extra insertion position for 4; all such ties included. Common Faulhaber function F from E1 note:
+S1=t(t+1)/2,S2=t(t+1)(2t+1)/6,S3=S1², A_t=t(Q+1)−S1,A_p=p(Q+1)−p(p+1)/2, B_t=(Q+1)S1−S2,C_t=[Q S2+(Q+1)S1−S3]/2,T=A_p−A_t.
+For eight local coefficient bounds c=(corner,axis spectator,positive axis,reverse axis,square s0=1,strip s0=1,square s0≥2,strip s0≥2), aggregate bound
+F=c0+Qc1+c2 A_p+c3 A_t+c4 B_t+c5 tT+c6 C_t+c7 S1T.
+All true actual cap domain p=min(Q,U12−1) upper when additions positive; convex Q to U12−1, affine to U3−1, so Q=t,U12−1,U3−1 endpoints. This common polynomial framework handles all subsequent bounds, no per-profile scan. Decimal coefficients exact terminating rationals.
+
+## E≥2 m0: corrected real local reverse coefficient
+
+Actual s0=1. Uniform local bounds across E ties are c=(-66,-51,0,−24,−3,15,0,0). In particular reverse axis s2=1<s1, price for s1>E equals−24 (example [1,3,1,3,2]); no valid bound −36 there. Direct real short-rank verification:
+- all0,1,2,3 initial gives−66 regardless late4; if spectator late axis max−51, tying4 can only multiply negative local price.
+- first middle1 initial and second2 late, local bound≤0; reverse (2 initial,1 late) price 2Sa0=−4, 3S12=−24, S41=+4 if4 before1 else−8, thus max−24. When tie with1 or spectator adds negative contributions, remains.
+- both middles late, e=1,Z0=3, Sa0=0 (2Sa0=0), positive orientation 3S12=9, S41=+3 or−6; when4 strictly before both, pair with reverse gives −3; when4 between/after, more negative. Tie with first middle adds +3/+12 depending direction, reverse negative; actual max square−3. Strip positive orientation upper15 when4 ties s1 (+12+3) or other tie(s) total up to9, no higher. If spectator ties 4 after both, already low. These follow from actual relative 4 insertion slots in a fixed middle order; no profile acceptance. All strip coefficients may be upper bounded by15 regardless ties. Expand p=min(Q,6), positive strips only.
+
+With c above, diagonal Q=t polynomial −66−64t−13.5t²−.5t³<0. Full Q6 and extra Q7 common coefficient upper −372+213.5t−94.5t²+8.5t³≤−372+213.5t−43.5t²<0 (t≤6, negative discriminant). Thus correct m0 strict.
+
+## E≥2 I_h: preserve actual strip occupancy
+
+If h>Q+1 no hit outside E (E cap≤K4 may exceed actual K3 if isolated4 later), distinguish h=E first as below; if h≠E, no hit and unweighted m0 bound with m1 caps.
+
+If h=E, every state factor≥2 due fixed fourth root. Negative local terms at least doubled. Positive strips s1<s2≤s3 have at most two other labels at E (s0=1 not E), factor≤4, so upper twice F with coefficient30 instead15. Diagonal negative. Q5 polynomial −321+309.5t−160.5t²+16t³<0: t≤2 bound cubic≤32t² and concave quadratic negative; t≥2≤5 bound cubic≤80t², resulting quadratic decreasing and negative at2. Q6 −372+434t−192t²+16t³<0: t≤2 cubic≤32t², max<0; 2..3 use48t², 3..5 use80t², resulting quadratics decreasing on those intervals, negative at2/3. Thus strict. No false cap movement.
+
+If h≠E and h≤K3, retain mandatory extra −51 from s0=s1=s2=1,s3=h. Negative reverse axis has extra≤−24(Q+1) when r=h−1≤t and ≤−24t when r>t, since exact occupancy of s1 or s3 as in E1 note (true corrected−24). All other negative increments may drop. Only positive strip upper15 can add: if r≤t, s1=h count T; if r>t, occupancy of s2/s3≤t(Q−t+1), incl beyond p (smaller). Therefore I_h upper F−51−24(Q+1)+15 T for r≤t, or F−51−24t+15t(Q−t+1) for r>t. These retain actual fixed h, not blanket triple multiplier. Convex Q up to5, affine to6. Exact ordinary coefficient upper polynomials:
+r≤t diag −141−88t−13.5t²−.5t³<0; Q5/Q6 common −291+36.5t−70.5t²+8.5t³≤−291+36.5t−28t²<0.
+r>t diag −117−73t−13.5t²−.5t³<0; full/extra common −372+215t−93t²+8.5t³≤−372+215t−50.5t²<0.
+Here t≤5, quadratic negative discriminants. All m0/I corrected strict.
+
+## E≥2 H1: exact tie increments and common polynomial
+
+No head min assumption, s0 may late. Safe no-E-tie base coefficients c=(-180,-114,+9,−45,+3,+24,+6,+12). Reverse axis true −45 when E<s1 (author's −72 only other ordering). Local prices:
+mandatory all initial corner−180; axis spectator≥2 coefficient−114 unless E=s3, then−228. s0=s1=1<s2 positive axis9, multiplying by 1+n_E among s2,s3 (4 can insert in chain gap in all positions). Reverse axis s0=s2=1<s1: price−45 when E<s1, −72 when E>s1. Tie E=s1 gives−117 (both orders), if only spectator E with s1<E gives−144; if s1=s3=E gives−189 (one 4-before1, two 4-after1). Thus relative to safe−45 each actual E occurrence in s1/s3 adds at most−72 (negative), even both tie.
+
+For s0=1 and both middles late, e1,Z=5,2Sa0=4. Positive literal 1<2 score24 if4<1,9 otherwise; reverse score−21 if4<1,−36 otherwise. Square pair/diag ≤3, even with ties: if4 ties earlier middle or both, positive double/triple still opposed by reverse sums (earlier-mid tie 33−42=−9, both tie42−78=−36 before possible spectator extra); if ties later mid or spectator, negative. Strip positive max24 without tie; if s1=E extra+9; if s2=s3=E>s1 score27 extra+3; if only one later label ties E score18≤24. Hence strip additional bound as below.
+
+For s0≥2, all marked B late, e0,Z=2,2Sa0=4. Positive middle literal price12 if4 before1,6 if after1; reverse−6 or−12. Square no tie≤6. When E=s0 before mids, pair doubles≤12; E=s0=s1<s2 yields positive30 (two positions before1, one after), reverse−18 ⇒12. E=s0=s1=s2 gives pair6 if spectator later,0 if also E (insert 4 among actual 0<1/2<3); E first middle but not s0 gives pair≤6; both mids E≤0; later mid/spectator ties cannot exceed6. Thus square tied upper12 if E≤K1, and no positive increase if E>K1 (only spectator can tie there). Strip when E≤K1 positive tie increment over12 ≤12 per occurrence among s0,s1: E=s0 separate gives+12; E=s0=s1 gives+18≤24; E=s1 separate gives+6; later labels cannot tie since strip strictly beyond K1. If E>K1, only s2=s3=E yields extra+6, single later tie no extra. These are exact finite short-word insertion identities involving actual named labels and true equality patterns, NOT a finite cap-input table.
+
+We use these signs/upper bounds to expand K0→K1 only AFTER bounding all its extra (s0≥2) slices by nonnegative base+positive tie upper; similarly K2→min(K3,6) expands positive strip and axis only. Retained negative mandatory/reverse axis terms s0=1 independent K0 and reverse axis independent K2. Thus no unlawful cap enlargement.
+
+Let B0=F with no-tie safe coefficients above, and r=E−1. If r>Q no E ties among core labels; base common upper handled below. Else mandatory spectator tie contributes−114. Positive one-axis extra≤9(Q+1). Reverse-axis extra≤−72(Q+1) if r≤t, else−72t (exact occupancy count as prior I note).
+If r≤t:
+- square s0=1 no positive extra;
+- strip s0=1 extra≤9T (s1=E);
+- square s0≥2 extra≤6[Q(t+1)(t+2)/2+t(t+1)(t+2)/6], using true weak triple occupancy plus spectator, overcounts harmless;
+- strip s0≥2 extra≤12(t+1)T by weak-pair occupancy.
+Thus
+J_H1≤B0−114−63(Q+1)+(21+12t)T+6[Q(t+1)(t+2)/2+t(t+1)(t+2)/6].
+If r>t and ≤Q:
+- s0=1 strip extra≤3t (both later tie);
+- s0≥2 square no positive extra;
+- s0≥2 strip extra≤6S1 (both later tie).
+Thus upper B0−114+9(Q+1)−69t+3t(t+1). These expressions affine Q above p fixed and convex Q below cap, as prior. Every polynomial coefficient below from exact common F formula, no cap-profile list.
+
+r≤t diag Q=t: −357−184.5t−1.75t²+6t³+.25t⁴ <0 on t≤5, positive higher ≤36.25t², net34.5t²≤172.5t dominated linear. Full Q5: −762+334t−66.75t²−8.5t³+2.25t⁴. For t≤3 last two nonpositive, quadratic max<0; for t≥3 last two≤13.75t², resulting quadratic max<0. Q6: −783+490.5t−71.25t²−13.5t³+2.25t⁴. For t≤2 last two negative, quadratic increasing to2 where−87. For 2..4 or4..5 last two≤−9t² (respectively coefficient≤−4.5 times t≥2, or ≤−2.25 times t≥4), quadratic max490.5²/(4*80.25)<783. Strict.
+r>t diag −285−186.5t−10.75t²+2t³+.25t⁴<0; full/extra common coefficient upper −675+265t−21.75t²−15.5t³+2.25t⁴. t≤2 positive linear≤530<675 and higher sum nonpositive; t≥2 last two≤−8.5t², resulting concave quadratic max 265²/(4*30.25)<675. Strict.
+r>Q no ties: diag B0 −180−129.5t−13.75t²+2t³+.25t⁴<0; full/extra common −615+331t−24.75t²−15.5t³+2.25t⁴. Shift t=2+x, −2≤x≤3: exact −140+118x−63.75x²+2.5x³+2.25x⁴≤−140+118x−36x²<0. Thus all H1 E≥2.
+
+## Verdict
+Combined with two earlier E1 partial notes, T2 all actual E fibers/zero modes/true H increments strict negative under source cap guard, corrected reverse-axis coefficients and exact tied occupant compensation. Mathematical PASS after repair, strict analytic continuous inequalities throughout (local real short-word identities, no cap-profile sign table). The eleven original grouped controls tag21/04123, p2:i0..10, have five base-m0 and six base-m1 groups, exactly 20 distinct actual chart/base members, all covered once. They are disjoint from the prior 304 source controls. Independent and root final verification therefore establishes source 1280 strict 315/315, not an additional mother-family geometry count.
+
+
