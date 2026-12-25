@@ -341,3 +341,65 @@ Consequently for any actual minimal x with incomparable set a chain, if actual a
 
 No assertion that all finite posets have such a chain or trunk. No width case table, no finite input sign scan, and no other exterior assumptions needed when looking at entire P.
 
+
+
+## 1205gb — common true interval intersection, fixed-path Hodge residuals, mixed tail cancellation
+Width/degree-independent extension of all-antichain original-law mechanisms 1205fx/fy/ga and common-floor stick paths 1205fc–fn. No new coverage claim.
+
+### I. Actual fixed comparisons and exact pointwise decomposition
+Fix an antichain A of t≥2 actual names. Remove all A, keep the actual exterior poset E with its true relations. In a genuine exterior word and at fixed exterior coordinates, selected roots have independent uniform coordinates on actual true intervals I_i=[L_i,U_i], using last actual predecessor and first actual successor (sentinels allowed). The original P exterior law is true base Gamma gaps weighted by ∏|I_i|. Nothing is replaced by reference windows.
+
+Assume in every genuine exterior word considered the full common intersection [L,U]=[max_i L_i,min_i U_i] has positive rank (hence positive length except null boundaries). A sufficient true structural guard is that actual union of all lower supports is strictly below actual union of all upper supports in the exterior, with empty sides vacuous; then last lower precedes first upper in every word. Another sufficient guard: one actual selected root's omitted set equals ∩_i M_i, i.e. its supports contain both respective unions and its real window is exactly the full core. These are sufficient, not necessary. If disjoint-common-core words are allowed, the theorem below cannot silently discard them; one must separately bound them and retain their true weights.
+
+Let W=U−L, and for each root actual left/right protrusion lengths A_i=L−L_i≥0,B_i=U_i−U≥0. Total actual length V_i=W+A_i+B_i. Write l_i=A_i/V_i, r_i=B_i/V_i, q_i=W/V_i, δ_i=l_i+r_i, g_i=l_i−r_i. These depend on actual exterior coordinates. For any fixed oriented pair i→j let m_ij=2P(i before j|actual ext coordinates)−1.
+
+Split each independently sampled actual root coordinate into three categories left of common core, inside core, right of core. Conditional same-category core comparison has mean0. Distinct-category comparisons are deterministically ordered; their net skew is
+(l_i−r_i)q_j−(l_j−r_j)q_i+l_i r_j−r_i l_j = g_i−g_j+r_i l_j−l_i r_j.
+Within same left and right tails let their conditional uniform comparison skews be m^-_{ij},m^+_{ij}; zero-length tails give zero contribution. Therefore exact original comparison decomposition
+m_ij = g_i−g_j + R_ij,
+R_ij= r_i l_j−l_i r_j+l_i l_j m^-_{ij}+r_i r_j m^+_{ij}.
+In particular |R_ij|≤δ_iδ_j, since each same-tail skew has absolute value≤1 and cross determinant is bounded by sum of its two product magnitudes.
+
+Consequently for an arbitrary fixed directed nonnegative weighted comparison path/graph with coefficients w_ij,
+Σ w_ij m_ij = Σ_i (outweight_i−inweight_i)g_i + Σ w_ij R_ij.
+This is an exact gradient plus second-order residual identity at actual exterior coordinates, simultaneously for every fixed graph. A closed weighted flow cancels its gradient. An unweighted Hamilton path Q on the t labels has expected conditional score
+H_Q≤g_start−g_end+Σ_{e in Q} δ_tailδ_head≤δ_start+δ_end+Σ_{e in Q} δ_tailδ_head.
+No local cap order or pair determines Q; any original fixed direction path is uniformly bounded. These linear inequalities may then be averaged under the same actual true exterior measure. In a no-balanced poset the strict global strong directions on A form a transitive tournament (a directed triangle with every probability>2/3 impossible since at most two of its edges can occur in each extension). Thus a fixed original global Hamilton path with full score>(t−1)/3 exists and is contradicted by any true uniform upper≤(t−1)/3.
+
+### II. Original all-root Gamma common-core moment bound
+Fix a true exterior word with positive full core. The union span is [min_i L_i,max_i U_i], containing every true root interval. Let u≥1 be the elementary-gap rank of its common core and s≥0 total rank of union-span portions to its left/right. Define T=W/(union span length). If s=0 all windows coincide, true skew0 for every pair. Otherwise under base Gamma gaps T~Beta(u,s), independent of union total S, normalized gaps in core and tail union separately, and all exterior gaps outside union. Condition on those independent base variables. Each actual root interval covers all W and lies in the union, so its volume factor is S[T+c_i(1−T)] with c_i∈[0,1] fraction of union tail length included in that window. Thus it is nonnegative and nondecreasing in T. Each actual root whose original interval is exactly the common core in this true exterior word has c_i=0 and contributes a forced T factor. Let p be any lower bound on their number in the true word (or exact count; a word-dependent count is valid for uniform numeric bounds). The remaining all-root volume factors are nondecreasing, so after factoring T^p, the true conditional T stochastically dominates Beta(u+p,s) by monotone likelihood ratio/positive Chebyshev. This is the actual full ∏V_i tilt, not merely pair-only factors and not a virtual common-floor law. All p factors are counted once.
+
+Since δ_i=1−W/V_i≤1−T for every i, the same true word law yields
+E δ_i ≤ μ:=s/(u+p+s),
+E δ_iδ_j ≤ τ²:=s(s+1)/[(u+p+s)(u+p+s+1)].
+Therefore every original fixed Hamilton path has true word score upper
+B(u,s,p;t)=2μ+(t−1)τ².
+If the true exterior-word weighted average of this upper is ≤(t−1)/3, a balanced actual pair exists as in I. In particular a uniform word cap on B suffices. Parameters can change by word but always numerically evaluate the same original path uniformly; never select pair/path after sorting. This is a joint path criterion: it need not require every original edge to satisfy a standalone small-loss bound.
+
+Concrete actual non-twin parameter instance: take E a chain of 31 labels with rank sentinels 0 and32. Six actual mutually incomparable roots have predecessor/successor caps [0,26],[6,32],[1,27],[5,31],[2,28],[4,30], each lower support the true prefix up to lower cap and upper support true suffix from upper cap (sentinels empty). The common intersection [6,26] ensures no exterior path can force two roots comparable. All six profiles are distinct. u=20,s=12,p=0 in the sole actual exterior word (chain), every root window length rank26. The path upper is 2·12/32+5·12·13/(32·33)=131/88<5/3; it applies to every fixed path on all six names. The extreme pair [0,26],[6,32] has actual E-only raw loss rank ratios 6/26+6/26=6/13>1/3, so the simple direct pair criterion need not certify each edge; even the 1205fy crude crossing sufficient inequality fails for that extreme pair (i0=20,s=12 gives 420<558). This example illustrates scope of the joint bound, not a claim that no other fixed pair can be certified more directly. Degree exactly30 (each root has 25 omitted chain labels + five other roots, every exterior degree≤6), width7 (the six roots plus a common-core chain label, exterior itself chain). Scale all cap indices by any integer n≥1 to get E chain of length32n−1, width7, degree26n+4 unbounded; same common-core cap ratios and the second moment bound only improves. This is a real Δ≫width family, with no equal chosen-root profiles.
+
+### III. Sharper residual when true left/right tails compensate
+The common-tail skews are exact because left tails share upper endpoint and right tails share lower endpoint:
+m^-_{ij}=(A_i−A_j)/max(A_i,A_j),
+m^+_{ij}=(B_j−B_i)/max(B_i,B_j),
+with products zero when one relevant tail is absent. Thus the exact residual numerator after multiplication by V_iV_j is
+B_i A_j−A_i B_j + min(A_i,A_j)(A_i−A_j)−min(B_i,B_j)(B_i−B_j).
+The cross determinant in normalized terms is (δ_i g_j−g_iδ_j)/2, bounded in absolute value by half of δ_i|g_j|+δ_j|g_i|.
+
+For F(a,b)=min(a,b)(a−b) on nonnegative arguments, F is continuous, piecewise polynomial and differentiable almost everywhere. On a≤b, ∂_a F=2a−b (absolute≤b), ∂_b F=−a; on a≥b, ∂_a F=b, ∂_b F=a−2b (absolute≤a). Along the line segment from (A_i,A_j) to (B_i,B_j), the function is absolutely continuous (piecewise polynomial, crossing the diagonal at most once, with the diagonal case immediate). Integrating the derivative bounds gives
+|F(A_i,A_j)−F(B_i,B_j)|≤(1/2)[(A_j+B_j)|A_i−B_i|+(A_i+B_i)|A_j−B_j|].
+Divide by V_iV_j and combine with cross determinant. Hence the refined simultaneous residual bound is
+|R_ij|≤min(δ_iδ_j, δ_i|g_j|+δ_j|g_i|).
+This is a genuine tail-balance complement: even if total protrusion volumes large, nearly canceling actual left-right asymmetries reduce the higher-order path error. Fixed directed weighted comparisons still telescope the same signed g potential; do not replace each edge by a favored orientation. If all actual exterior ranks possess a reflection pairing within each word that reverses left/right tail positions for every selected root, with actual base Gamma shapes and full ∏V_i invariant, then each actual fixed comparison is reversed by the coordinate reflection while preserving the law, giving global skew0. This exact symmetry is an additional actual guard, not implied by equal individual tail rank counts in unrelated windows.
+
+### IV. True Gamma near-symmetry second moments (no independence assumption between ratios)
+In a fixed true word, let j_i,k_i be elementary ranks of root i's left/right protrusions, n_i=j_i+k_i. If n_i=0 then g_i=0. If one side zero and other nonzero, use |g_i|=δ_i. Otherwise base Gamma tail split P_i=A_i/(A_i+B_i)~Beta(j_i,k_i), independent of tail total, normalized gaps separately in the two tail portions, and all gaps outside those two portions (including common core). Condition on these variables. Own actual window length V_i is constant; each of the other t−1 actual root volume factors is a nonnegative linear combination of 1,P_i,1−P_i because its intersection with the two fixed normalized tail pieces contributes respective nonnegative coefficients and all remaining lengths are constant. Thus the actual full tail split law conditionally is a positive mixture Beta(j_i+a,k_i+b), a+b≤t−1. No assumption that different roots' tail splits are independent after true volume weighting.
+
+For any component with j_i,k_i>0, the mean of 2P_i−1 has magnitude at most (|j_i−k_i|+a+b)/(n_i+a+b)≤(|j_i−k_i|+t−1)/(n_i+t−1). Its variance ≤1/(n_i+a+b+1)≤1/(n_i+1). Since |g_i|≤|2P_i−1|, true conditional mixture and then actual averaging yield
+E g_i²≤min(1,[(|j_i−k_i|+t−1)/(n_i+t−1)]² +1/(n_i+1)).
+Combine with II's E g_i²≤E δ_i²≤τ² to define a per-word γ_i² bound (take zero n_i→0 exact, one side zero→τ²; otherwise min of τ² and displayed bound). Cauchy-Schwarz under the true same word law and III then give
+|E R_ij| ≤ min(τ², τ(γ_i+γ_j)),    |E g_i|≤γ_i.
+For any fixed Hamilton path its actual word score is bounded by
+γ_start+γ_end+Σ_edges min(τ²,τ(γ_i+γ_j)),
+or the more precise signed expected endpoint potential if available. Weighted fixed graphs use their actual incidence coefficients. The true whole exterior weighted average gives a joint criterion without multiplying marginal probabilities from different words. This rigorously combines common-core concentration and left/right tail rank balance; each mechanism can compensate the other, and there is no claim of automatic global large-Δ coverage.
+
