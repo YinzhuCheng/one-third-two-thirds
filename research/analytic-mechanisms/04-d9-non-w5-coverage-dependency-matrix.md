@@ -6387,3 +6387,27 @@ B0=−1074−249W−109Z+99Z²−109ZW. B0+u1+u2≤−1120/3+161.25Z²−47.25Z�
 Remaining work: c,d both tail with x variable can be positive and must pay from genuine c-initial/d-tail and other same-law reserve; cannot claim monotonic x or c extension. No whole Ky0 claim yet.
 
 Independent audit: exact c insertion ties at x,z,w, including w=x=z, reproduce the distinct before/after counts. The harmonic sums, signed normalization and all four quadratic upper bounds check. The shared x-initial reserve is used only for this c-tail/d-initial slab. No complete Ky=0 guard or source retirement.
+
+
+---
+
+# Exact d-average donor: case2_3 y,w initial, x,d tail, all c slots (1437pe)
+
+Independently reviewed conditional theorem. Same actual original J, C″ word, caps and a-restored weight from 1437pc/1889. Ky=0, literal y,w initial (Kw may positive), x,z tail with x<z, d tail, c initial OR tail. Kx≤4,Kz≤5,Kc≤4,Kd≤5. Prove this disjoint full slab strictly negative for every fixed actual x,z occupied slots i≤j; uses c-initial,d-tail donor in that SAME slab once, must not spend again elsewhere. No whole Ky0 or source count.
+
+Fix i≤j with literal x<z including tie, denote C=Kc≥1 (C=0 trivial donor alone), D=Kd≥1. c initial: first y,c,w, y<w, true 2+r_c weights2,3,4 summed=9. Actual Syx=1,Sxc=−2,Scd=1,Sdw=−2,Swz=1; J=−14, coefficient−126 per tail d insertion into fixed x,z. Let A_t=1+1[i=t]+1[j=t] count insertion positions at true slot t. Thus total c0 donor −126 B_D, B_D=Σ_{t=1}^D A_t. Tied x,z remain fixed order; each insertion position real.
+
+c tail: y,w first unique literal order, a weight 2+n0=4 (both c,d absent initial). Syx=1,Sdw=−2,Swz=1, their weighted scalar sum10−16+6=0, so J=11Sxc+8Scd. For c slot t and d slot k, their literal insertion multiplicity =A_t A_k when t≠k, A_t(A_t+1) when same t=k (two named labels interleaved in fixed x,z order, including all permutations; if no existing x/z,2 orders). Mean a_t=Sxc under these insertions: −2 if t<i, +1 if t>i, −1/2 if t=i<j (c,x symmetric), 0 if t=i=j (relative order x<z fixed, among c positions before x, between x,z, after z, signed x<c contributes 1,1,−2; extra freely inserted d leaves marginal uniform). Mean b_tk=Scd: +1 if t<k,−2 if t>k,−1/2 if tie (freely swap c,d). Means under actual same-slot permutations, score sum linear, no independence needed.
+
+For a fixed real d slot k, c-tail signed total divided by 4A_k is exactly
+ G_k=Σ_{t=1}^C A_t(11a_t+8b_tk)+1[k≤C](11a_k−4).
+G_k nondecreasing k. In base sum moving k→k+1 increases b by 3/2 at t=k,k+1 if included, weighted contribution +12A_t each. Additional tie term is nondecreasing while k,k+1≤C since a_t nondecreasing. At exit k=C→C+1 loss at most7 (11a_C−4≤7), paid by +12 A_C. Thereafter constant. Hence weighted average Σ_{k≤D}A_k G_k/B_D nondecreasing D (positive weights), bounded by algebraic extension to d cap5. This extension is used only to upper bound normalized same-law exact ratio, not to claim additional actual slots. For D=5, B_5=7 because i,j≤5, C≤4.
+
+Let B_C=Σ_{t≤C}A_t. At D5,
+ Σ_{k≤5}A_k b_tk=7−3 B_{t−1}−(3/2)A_t.
+Therefore exact total c-tail/4 at D5 equals
+ Σ_{t≤C}A_t[88 a_t+52−24B_{t−1}−12 A_t]
+ =88Σ A_t a_t+52 B_C−12 B_C²
+by square telescoping. If i≤C, Σ A_t a_t=B_C−3i (if i<j use −2(i−1)−1+(C−i)+1[j≤C], if i=j use −2(i−1)+(C−i); both formula). If i>C then both x,z beyond and sum−2B_C. Thus Σ A_t a_t≤B_C−3 in all cases (if i>C B_C=C≥1). Upper polynomial −12 B_C²+140 B_C−264 has max 433/3 over real B_C at35/6, <(126/4)*7=220.5. Hence actual c-tail signed sum ≤4B_D*(433/21)<126B_D. Combine donor−126B_D strict negative. All actual a weight is full original restored multiplicity; same caps and fixed original price. No sign scan. Summing i,j preserves strictness. This covers w-initial x-tail d-tail all c (regardless C≤D or C>D), so subsequent split should treat w-tail residual and not reuse this donor; can retain its explicit reserve (126−1732/21)B_D=(914/21)B_D if needed, only once.
+
+Independent audit: the three true initial c orders have weights 2,3,4. With both c,d inserted in one actual slot, the x<c marginal is uniform across c positions in the fixed x,z word; the c,d comparison is symmetric. Therefore the explicit G_k is exact; its exit loss is at most 7, smaller than 12 A_C. The common telescoping quadratic maximum 433/3 is exact, and the remaining credit is 914 B_D/21. This proves one disjoint literal slab only; do not reuse its paid c0 donor in the complementary slabs. No source retirement.
