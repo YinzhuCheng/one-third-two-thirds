@@ -3512,5 +3512,47 @@ It remains ONE structural reference moment evaluation k_L=3,k_R=4,h_L=h_R=1,N=1,
   =−121141/6077500<0.
 This is one actual moment arithmetic countercontrol to a sufficient test, after analytic monotonic reductions of all parameters. No native cap-profile sign table.
 
-Consequently neither the original uniform θ Gamma test nor the current enhanced joint exact-reference worst-angle sufficient test p_imp can alone certify a genuine D9 bad-receiving target by soft counts alone, even with the best actual-soft total7. The issue is not absence of a proof of that scalar test; the scalar inequality actually fails throughout this parameter range. It can still be profitable to use the EXACT angle-dependent debt rather than p_imp, tighter source maps, the real leftover spectator likelihood rather than its worst flat reference, compensation among target words under actual weights, or another fixed pair selected at the actual graph level. There is no claim these refinements fail, no claim the fixed pair is inevitably unbalanced, and no conjecture counterexample. This makes the complementary proof-network bottleneck precise. 
+Consequently neither the original uniform θ Gamma test nor the current enhanced joint exact-reference worst-angle sufficient test p_imp can alone certify a genuine D9 bad-receiving target by soft counts alone, even with the best actual-soft total7. The issue is not absence of a proof of that scalar test; the scalar inequality actually fails throughout this parameter range. It can still be profitable to use the EXACT angle-dependent debt rather than p_imp, tighter source maps, the real leftover spectator likelihood rather than its worst flat reference, compensation among target words under actual weights, or another fixed pair selected at the actual graph level. There is no claim these refinements fail, no claim the fixed pair is inevitably unbalanced, and no conjecture counterexample. This makes the complementary proof-network bottleneck precise.
 
+---
+
+## Common core is free: sharper actual private-support path theorem for any antichain
+
+Let B be any fixed actual antichain in any finite poset P, w=|B|≥2. Use full strict D/U sets. Define common actual supports
+D0=∩_{x∈B}D_P(x), U0=∩_{x∈B}U_P(x),
+private support unions L*= (∪D_P(x))\D0, K*=(∪U_P(x))\U0,
+S*=|L*|+|K*|.
+These are genuine distinct outside labels; common predecessors/successors and R neutral names do not count. D0 and ∪D true ideals, U0 and ∪U true filters; all lower/upper supports disjoint. Condition all actual outside order-polytope coordinates. Genuine independent B intervals [ℓ_x,t_x], width w_x, actual outside density Πw_x. Let ℓ0=max D0 coordinate (0 sentinel), t0=min U0 coordinate (1 sentinel), so ℓ0≤ℓ_x<t_x≤t0 a.e.
+
+## True common-core anchored compression
+
+For θ∈(0,1), change ONLY coordinates z of actual labels in L* by
+z′=z−(1−θ)(z−ℓ0)_+.
+The reference ℓ0 is unchanged (D0 not moved). This is injective on the actual outside domain: conditional on unchanged coordinates, each map is strictly increasing piecewise linear with derivative 1 or θ. Determinant ≥θ^{|L*|}. It preserves every actual outside order inequality: among changed names the same increasing scalar function applies; a predecessor of a changed name belongs to true ∪D (ideal), so if unchanged it lies in D0 and its coordinate≤ℓ0, preserved; changed predecessor versus unchanged successor only becomes easier by shrinking; all others unchanged. No exterior relation omitted. Every actual lower floor transforms exactly to ℓ0+θ(ℓ_x−ℓ0), since D0 included (if empty ℓ0=0 sentinel). Upper floors unchanged. Each width gains (1−θ)(ℓ_x−ℓ0).
+Thus from original denominator≥image integral and product nonnegative expansion as 1861,
+1≥θ^{|L*|} E Π_x[1+(1−θ)(ℓ_x−ℓ0)/w_x]
+≥θ^{|L*|}[1+(1−θ)Σ_x E[(ℓ_x−ℓ0)/w_x]].
+Let θ↑1 after bounding finite expectation:
+Σ_x A_x^*≤|L*|, A_x^*=E[(ℓ_x−ℓ0)/w_x].
+The exact dual transform only K*, z′=z+(1−θ)(t0−z)_+, preserves all edges because ∪U filter and unchanged successors of changed names lie in U0 with coordinate≥t0. It gives Σ_x C_x^*≤|K*| with C_x^*=E[(t0−t_x)/w_x]. These are full original weighted expectations, common support value need not be independent or fixed across outside words.
+
+## Quantitative structure theorem
+
+Normalize every conditional interval to its common actual envelope [ℓ0,t0] (positive length a.e.). To lower P(x<y), extend x upper cap to t0 and y lower floor to ℓ0. Apply the two trimmed uniform calculation of 1862 in that normalized envelope: the resulting lower odds are (ℓ_x−ℓ0)/(t0−ℓ_x)≤(ℓ_x−ℓ0)/w_x and upper odds (t0−t_y)/(t_y−ℓ0)≤(t0−t_y)/w_y. The same convex decreasing F(s)=½(1−s/2)_+² and true Jensen therefore give
+P_P(x<y)≥F(A_x^*+C_y^*).
+Order fixed names by A^*−C^* as 1862. A fixed adjacent pair has both directed probabilities at least F(T*/(w−1))≥F(S*/(w−1)), T*=Σ(A^*+C^*). Therefore
+δ(P) ≥ ½(1− S*/[2(w−1)])_+²,
+with the pair actually inside this chosen antichain. In particular w−1≥(3+sqrt6)S*/2 suffices for a balanced pair, and S*=0 gives true twin symmetry. This removes arbitrarily large common actual cores from the support budget; outside neutral counts still irrelevant. This is an analytic sufficient bound, not claimed optimal.
+
+For any selected subset of adjacent edges in this fixed A^*−C^* path, repeat the lower compression only on the union of D(source) minus D0 (an ideal after adjoining D0), upper analog only selected U(target) minus U0. Their selected floors transform exactly while all other windows only increase. Thus the same local F bound with S*_E=|∪_{i∈E}D(x_i)\D0|+|∪_{i∈E}U(x_{i+1})\U0| and denominator |E| holds. For any B subset recompute its own common core and fixed path; no assumption its path order stays the same.
+
+Under no-balance, every true pair strong (one direction >2/3), and the strong orientation is transitive: x→y→z implies P(x<z)>1/3 by union bound, hence >2/3 if z∥x and no balanced pair (all B antichain). Along any fixed actual strong path, reverse comparison demands A_later^*+C_earlier^*>τ. For selected edges one may use the common support intersection of ALL their endpoints, compress selected reverse-source lower/upper unions minus that actual core, obtaining local strict support expansion >τ|E|. This does not require sorting recomputed expectations, because the original strong directions remain fixed.
+
+## Degree / omission spectrum bridge
+
+If every b∈B has incomparability degree≤Δ, let r=Δ−(w−1)≥0. Every actual support z∈L*∪K* is incomparable with at least one B name (indeed if a lower support is not predecessor of another B name, it cannot be its successor, by antichain; dual upper). Let m(z) be the number of actual B labels incomparable with z, 1≤m(z)≤w−1. Then
+Σ_{z∈L*∪K*}m(z)≤wr,
+S*=Σ_{x∈B} Σ_{z∈(L*∪K*)∩I_P(x)}1/m(z).
+This is the exact fractional omission-spectrum support count, with other actual outside neutral incomparables only tightening the inequality. If every private support is omitted by at least m0 actual B names then S*≤wr/m0, hence δ(P)≥F(wr/[m0(w−1)]). The bound is useful for high-width/large-omission regimes; it is not a blanket D9 classification. More generally any actual incidence-spectrum upper estimate on the displayed fractional sum can be inserted directly.
+
+All actual labels, supports and strong directions are preserved; no shape enumeration, arbitrary cap charts or fake shared core.
