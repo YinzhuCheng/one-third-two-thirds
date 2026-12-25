@@ -6341,3 +6341,69 @@ If both leaves have a private omitted true T-minimum, repeat the preceding proof
 If only r has a private omitted actual T-minimum, but |M_r|≤3 and the two omissions have a nonempty intersection, the preceding proof still gives Pr(r<s)≤2/3 along all true words. For Pr(s<r)≤2/3, the only possibly bad words are those where s physically short and r physically long. Since |M_r|≤3, no h4 word exists in this orientation. If h3, its first three T names exhaust M_r, so contain a shared omission with M_s. The same-sign actual lg donor for first common omitted name applies, with true target long rank4 and identical fixed physical orientation; the other words are good by le/lf or opposite sign. No lg alternate mechanism is added to the FIRST fixed signed inequality, which uses only the private-min source partition. The two separate directional inequalities legitimately yield the fixed balanced pair. Hence (b) is valid.
 
 This includes new intersecting κ=1 cases, but not the entire κ=1 support family. In particular if a short leaf has only the common omitted minimum and no private omission, and the other long leaf omits four, these private-min donors do not resolve that direction. More generally if a leaf's private omissions are all above a common omitted predecessor, none may be an actual T-minimum; no automatic private-min witness is claimed. No new source count.
+
+---
+
+### 1205ll — exact true D9 width-four leaf-pair obstruction, another balanced pair
+
+This is a concrete full poset countercontrol to any proposed blanket fixed LEAF-pair balance theorem in the empty-side out-fork with leaf omissions up to four. It is not a counterexample to the balanced-pair conjecture. It lies in the remaining κ=1 nested, common-only support guard of lk, and exposes a different actual balanced pair.
+
+#### 1. Actual poset with 19 names
+
+Labels: L={l1,l2,l3,l4}; four cross names e,i,j,u; Q={q0,r,s}; T={C,f1,f2,f3,g1,g2,g3,t8}. Define the actual strict order as the transitive closure of the following generating relations (these are an explicit relation list, no other generator):
+
+ l1<l2<l3<l4;
+ l4<i, l4<j, l4<q0;
+ e<j;
+ i<u, i<C, i<f1;
+ j<C, j<f1;
+ q0<r, q0<s;
+ r<u, r<f1;
+ s<u, s<g1;
+ f1<f2<f3<g1<g2<g3<t8;
+ C<g1;
+ u<t8.
+
+In particular L is a chain, all L below every non-L name except e, and e incomparable to all L. Actual e<j<T and i<u, i<T, j<T, e∥u, e⊥i, i⊥j. Q is the actual out-fork independent of i,j,e, with all Q above L and below u. T has two actual incomparable initial branches: a singleton C and a length-three chain f1<f2<f3, both preceding g1<g2<g3<t8. All Q below g1,g2,g3,t8. The actual omissions:
+ M_r={C}, M_s={C,f1,f2,f3}, M_q0={C}, H=T\U(u)={C,f1,f2,f3,g1,g2,g3}.
+Thus true intersection κ=1, nested ideals, short leaf r has no private omitted T-minimum, k can reach3 in the long first-four-cap word; H has size7.
+
+Check the full actual incomparable degrees by the generating transitive closure:
+ each l label: e only (degree1);
+ e: L four, i,u,q0,r,s (9);
+ i: e,j,q0,r,s (5);
+ j: i,u,q0,r,s (5);
+ u: e,j and all seven H labels (9);
+ q0: e,i,j,C (4);
+ r: e,i,j,s,C (5);
+ s: e,i,j,r,C,f1,f2,f3 (8);
+ C: f1,f2,f3,u,q0,r,s (7);
+ each f: C,u,s (3);
+ each g: u (1);
+ t8: none.
+Hence actual Δ=9. Width is exactly4 with lower witness {i,j,r,s}. For upper bound: an antichain with L can only additionally use e; without L but with e, the possible remaining noncomparable names are i,u,Q, with u above i,Q and Q width2, hence max4 including e. Without L,e, among i,j,u,Q alone max4. If a T-tail label g or t8 occurs, it is comparable to all i,j,Q and all other T labels (except only possible u), so at most2. If a T label among C or f1..f3 occurs, i,j are below it, and T antichains here have size≤2 (C plus one f). If u also occurs it excludes all Q (above them), so at most3. Without u, C alone may accompany at most two Q leaves, and any f excludes q0,r, leaving only s as possible Q label and perhaps C. Thus at most3 in these T-containing cases. This verifies actual width4 without poset-size enumeration.
+
+#### 2. Exact leaf probability in the complete full law
+
+The genuine L exterior word is unique. The genuine T word has the fixed final g1,g2,g3,t8, and exactly four possible initial words from inserting singleton C into chain f1<f2<f3. Since M_s contains all initial four, the s cap is first g1 (rank5); the real u cap is t8 (rank8). For C not first, r cap and q0 cap both first f1, so physical S=1,h=4,k=3. There are exactly three such exterior words. For C first, r and q0 caps both second f1, so S=2,h=3,k=3, target root R=A in lg/li notation. All four words therefore favor physical r earlier than s; their signed numerator is nonnegative. The actual left volume is W(D0+W/2) with D0=l=max L and W the first T gap. D0 is sum of four disjoint true unit gaps with E D0=4 under the common raw angular representation. Its conditional angle law independent of right-volume gaps as before. The common normalization converting raw homogeneous moments back to order-polytope probabilities is identical for all four true exterior words (same total labels and physical gaps).
+
+For a source S1,h4,k3, exact u-integrated denominator and signed numerator from lf are
+ Den=W⁵/15+W⁴(J+K)/3+W³(J²/4+JK/2), Num=W³(J²/4+JK/2),
+ W~Gamma1,J~Gamma4,K~Gamma3. Here E[J²/4+JK/2]=5+6=11.
+ Then E[W Den]=592, E[W² Den]=3336, E[W Num]=264,E[W² Num]=1320. After left D0 and W²/2 weighting, EACH source word raw total D=4*592+3336/2=4036 and raw signed N=4*264+1320/2=1716.
+
+For the C-first target, A=W+G with W,G independent Gamma1, J~Gamma3,K~Gamma3, q0 cap A. Exact leaf signed numerator is W A²(J²/4+JK/2), with E bracket=3+9/2=15/2. E[W² A²]=40, E[W³ A²]=180, hence E[W Num]=300, E[W² Num]=1350. From exact li target debt B_A, E[W(Den−3Num)]=8, E[W²(Den−3Num)]=576, so E[W Den]=908 and E[W² Den]=4626. With left weights D=4*908+4626/2=5945, N=4*300+1350/2=1875.
+
+Summing the actual full set of exterior words, D_total=3*4036+5945=18053, N_total=3*1716+1875=7023. Therefore exactly
+ Pr_P(r<s)=(D_total+N_total)/(2D_total)=12538/18053 >2/3,
+ equivalently D_total−3N_total=−3016. This is an actual unbalanced fixed leaf pair within the stated D9 width4 graph, not just a failure of a loose inequality or an impossible axis choice.
+
+#### 3. An explicit OTHER actual balanced pair
+
+The same exact full law gives a balanced pair (e,l3). The left early branch e<l=max L has volume D0 W, and the actual l prefix is the L chain4 with E D0=4. Its total raw mass across the genuine exterior words is three times 4*592 plus 4*908, i.e.10736. Thus Pr(e<l)=10736/18053.
+
+At fixed l and all other real external variables, on the e<l branch the left e coordinate is uniform in [0,l] and independent of the normalized first three L coordinates. Those three, in true chain order, are the uniform order statistics on [0,l]; all other full weights depend only on max l, not their normalized positions, since e has no predecessor in L and all other actual names outside L follow all L (except e). Therefore conditional Pr(e<l3 | e<l, rest)=3/4. The active branch e>l never precedes l3. Hence exactly
+ Pr_P(e<l3)=8052/18053 ∈ [1/3,2/3].
+Thus the actual poset is balanced, but requires a different comparison from the failed leaf pair. This is a concrete explanation of why the conjecture-complementary mechanism network needs actual lower-support rank comparisons in the remaining common-only guard rather than trying to force all leaf pairs to balance.
+
+Independent exact recount using the generating relation list and downset extension recurrence gives e(P)=18053, e(P+r<s)=12538, e(P+e<l3)=8052, and the transitive closure reproduces every displayed incomparable degree. These diagnostic counts confirm the analytic integrals and the stated actual width-four graph; they do not enter the general proofs.
