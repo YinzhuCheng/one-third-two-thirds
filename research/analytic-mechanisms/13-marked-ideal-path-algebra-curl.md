@@ -7238,3 +7238,36 @@ Consequently true Pr(x<y)≤2/3 on every actual fiber satisfying stated guards, 
 
 
 Independent PASS: original fixed roots, actual cross restoration and reverse-slot thresholds preserve all real left constraints. Baseline h/(h+T) accepted iff final high shuffled label is a wing label; actual c_h/c_h0 increases (correct largest-endpoint subset coupling). Original actual low count stoch shifts smaller. For q=l+k, exact hypergeometric w_lA_l=w_{l+1}B_{l+1} and A_l−B_l=r(2q−3l) yield true summation by parts. q=r first ratio (r−1)T/(2r−2+T)≥1 except r3,T3, already exact positive nr polynomial; q≥r+1 raw ratio ≥r/2, g ratio≥r/(2r−L)>1/2, r3 both L possible exact raw2 and g≥3/4. Therefore all coefficients nonnegative without native parameter scanning. Fixed genuine comparison x/y only, no general poset conjecture or size count.
+
+
+## Genuine actual prefix ancestor ideal: neutral Vandermonde role-price reserve (1437qq)
+
+# Genuine prefix ancestor-ideal pressure: neutral Vandermonde and exact fixed-price donor reserve (root + independent PASS)
+Useful general mechanism for actual nozero A1/B3 short-chain2 low-support U-minimum, but stated as conditional combinatorial identity. No new coverage count. Consider actual prefix ending before a fixed actual outside anchor; freeze full actual suffix and actual set of prefix labels. Prefix consists of i actual X labels with arbitrary true induced order and a fixed literal side word of length r and order, with e as side label number t (t≥2). All earlier side labels are pure Y for the initial-run objective, and e is a non-pure stop. Assume X has no cross constraints with side except each name of actual ideal I⊆X must precede e (and implied relations to later side labels; automatic once before e). No X predecessor of other earlier side labels; no side predecessor of X. This is an exact actual guard, e.g. real U-minimum whose complete true X ancestor set lies in this prefix. Let h=|I|. Freeze actual literal internal words of I and X\I. Because I is a genuine ideal, every cross constraint from I into complement is preserved by moving I positions earlier. All true prefix exact restorations therefore proceed as follows.
+
+Write j=#X labels before actual e. Fix j≥h. Among all neutral interleavings of the two true X inner words, exactly binom(j,h) have all I labels within first j X positions; actual legal ones count L(j), where q(j)=L(j)/binom(j,h) is nonincreasing in j. Proof: uniform h-subset of [j+1] can be coupled coordinatewise above uniform h-subset of [j]: if larger subset contains j+1, replace that element with uniformly chosen unoccupied position in [j], otherwise keep it. The resulting old subset is uniform by permutation symmetry and sorted coordinates only decrease. Legal I positions form a decreasing set, so actual acceptance q decreases. h=0 is immediate, and if q(i)=0 then this true word pair contributes nothing.
+
+For each legal X word whose I max rank≤j, exact side restores with j X before e consist of independent free interleaving of first j X and t−1 earlier side names, then the literal e, then suffix of i−j X and r−t side names. Thus actual number of prefix restorations at j is
+  q(j) W_j, W_j=binom(j,h) binom(j+t−1,t−1) binom(i−j+r−t,r−t).
+All actual outside constraints retained by fixing true literal suffix and prefix set. Actual within this j group initial pure runs are v=mean initial X run=j/t; u=mean initial Y run=(t−1)/(j+1). (If j=0, all t−1 side names before e and no X, same formula.) e stops both pure runs, so no later side or X counted. These are exact prefix count averages, not normalized global P probabilities.
+
+Neutral weights have Vandermonde identity
+  W_j=binom(h+t−1,t−1) binom(j+t−1,h+t−1) binom(i−j+r−t,r−t),
+  Z0=∑W_j=binom(h+t−1,t−1) binom(i+r,h+r).
+Indeed put k=j−h, n=i−h and use convolution of two weak-composition counts on k and n−k. Consequently neutral E0 j=h+(i−h)(h+t)/(h+r+1), by exchangeability of h+r+1 neutral weak parts, of which h+t determine k. This reference is a true combinatorial weight before screening legal I/Rest interleavings, not an asserted independent distribution in original P.
+
+Exact fixed price reserve: for real α≥0 and threshold A with A≥h/t+α(t−1)/(h+1), function g(j)=j/t+α(t−1)/(j+1) is convex in j, so A−g(j) has at most one sign transition from nonnegative to negative along h..i (possibly initial zero and subsequent decrease/increase). If neutral total Q0=∑ W_j[A−g(j)]≥0, then
+  ∑ q(j)W_j[A−g(j)] ≥ q(i) Q0.
+Proof pick last nonnegative index ℓ, if no negative use q(j)≥q(i) directly; otherwise nonnegative early terms q≥q(ℓ), negative late terms q≤q(ℓ), giving q(ℓ)Q0≥q(i)Q0. Thus actual raw reserve per genuine legal X inner word (L(i)=q(i)binom(i,h)) at least
+  Z0/binom(i,h) · [A−E0 g].
+This is stronger than just bounding normalized g by a monotone envelope, and preserves true target restore multiplicity relative to original source X words. One may also combine multiple actual side-word orders with same q(j) if their total signed weight at j has the same one-crossing pattern and total neutral reserve≥0; those hypotheses must be proved, not assumed.
+
+For r=3,t=2, exact E0u=(h+3)/[(h+1)(i+3)], since u=1/(j+1) cancels binom(j+1,1), and convolution numerator binom(i+2,h+2).
+For r=3,t=3, exact
+  E0u=2(h+3)[(h+1)i+3h+4]/[(h+2)(h+1)(i+3)(i+2)].
+Indeed u=2/(j+1) times binom(j+2,2) becomes j+2; (j+2)binom(j,h)=(h+2)binom(j,h)+(h+1)binom(j,h+1), sum by hockey-stick and divide Z0. Together with above exact E0v=E0j/t these give explicit scalar parameters.
+
+Application limits: in the actual short-chain2 with α1,A7/3,i7,h1, target t2 reserve −10 (insufficient) while t3 reserve8; h2 at i7 t3 reserve−2/3. These are exact neutral failure boundaries, not counterexamples to actual poset; other target donors or higher-level original comparisons needed. If bad source prefix does not contain every actual ancestor of e, cannot transplant this target without separately restoring those missing actual labels and paying real inverse multiplicity. No whole low-support proof inferred. All weights and comparisons remain in original true prefix restitution.
+
+
+Independent audit: true lower ideal I and complement fixed inner words, legal I position subset downward under real cross I→complement; uniform h-subset coupling by adding one endpoint shifts positions later, so acceptance q(j) nonincreasing. Actual restoring side word before/after designated e multiplies true prefix counts by W_j, exact Vandermonde factor and normalized weak composition expectation of j. Convex g(j) with g(h)≤A yields at most one nonnegative→negative payoff sign change; true weighted signed reserve≥q(i)Q0 rather than neutral normalization, giving relative actual X-order multiplicity. Exact r3,t2 and t3 reciprocal moments by cancellation/hockey-stick. Actual target guard requires all I ancestors in prefix, not merely support count. No claim new root-size or native proof count.
