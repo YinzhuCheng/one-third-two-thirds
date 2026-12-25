@@ -4942,3 +4942,84 @@ where e_{J\I} counts exceptional named labels whose true original legal window i
 All support, tree, and ratio statements refer to actual legal slot windows in each frozen outer word and genuine conditional placements. This is general width/degree-free transfer; no original D9 source count, no arbitrary crossing representation, no assumption of equal exceptional-placement weights.
 #### Genuine full-poset example where actual omission support matters
 Retained actual chain t1<t2<t3<t4<t5 gives six elementary slots. Two fixed residual labels x,y have true legal windows I=[3,5] (actual t2<x<t5) and J=[1,5] (actual y<t5, no lower anchor). Let k exceptional mutually incomparable labels w_1,...,w_k each have true window [4,6] (actual t3<w, no upper anchor), with no other cross relations. All these restored labels mutually incomparable (their original windows overlap in cells4,5). Every w crosses both I and J, so deleting all k gives the two-node laminar residual tree. Yet J\I consists solely of cells1,2, not touched by any true exceptional legal window. Thus e_{J\I}=0 for arbitrary k. Here a_I+N_I=3+1=4, a_J+N_J−m_J=5+2−1=6; exact robust gate 3·4=2·6 holds, whereas replacing e by k would fail for every k>0. For any true exceptional reduced placement let h=#w in cells4,5 (inside I and J), remaining w in cell6 outside J. Effective length ratio is exactly(4+h)/(6+h); I is the right-end subinterval of J, so original conditional P(y<x)=1−(4+h)/(2(6+h)) in [1/2,2/3]. Same fixed pair x,y balanced after summing genuine exceptional placements, even though many crossing windows exist. Degree of y is 4+(k+1)=k+5, x degree2+k+1=k+3, exceptions degree2+k+1=k+3, anchors at mostk+2; so for k≤5 this is a genuine D10 family, and theorem remains valid for all k without degree restriction. This exhibits actual omission-support complementarity, not simply bounded number of deleted names, and does not require enumerating exceptional assignments. No historical source count.
+
+---
+
+### Genuine support-rank charts and adaptive depth-weighted gap capacity
+
+Use actual antichain B, original full outside order-polytope density Π w_x, true lower/upper supports L,K. As1873 sort the actual L coordinate labels descending and K ascending (a.e. unique, empty-side sentinels). A **support-order chart** consists only of these two actual label permutations; does not fix neutral exterior order, and does NOT choose any original comparison. Top-j gap scaling within L or bottom-j within K preserves these two support orders, hence each such actual chart. All original legal outside edges preserved by the same ideal/filter argument, determinant θ. Thus the unit capacity E S_j≤1 of1873 holds even conditional on any positive-mass actual support-order chart. It also holds conditional on that chart AND the genuine event good: ℓ=max L < t=min K, whenever positive mass, since outward scaling decreases ℓ or raises t and keeps good legal. No probability statement on bad domain inferred from this.
+
+More generally take any collection of nonnegative, finite weights a_j determined solely by the true support label orders (and fixed incidence), across both sides. On each support-order chart scale each actual lower/upper gap g_j by θ^{a_j}, in the outward direction holding the outer sentinel0/1 fixed (equivalently perform the respective gap maps, all other same-side gaps independently scaled). This moves every lower earlier and upper later, preserves support permutations and all actual edges, neutral coords unchanged. The map is injective globally across charts because the preserved support label orders identify the chosen exponents and the inverse; determinant θ^{Σ a_j} from diagonal gap coordinates. Width of each actual B window weakly increases by the sum of removed gaps whose rank is at or above its genuine active support rank. Thus original denominator/image inequality and nonnegative product expansion imply
+1≥E[θ^{Σa_j}]+E[θ^{Σa_j} Σ_j (1−θ^{a_j}) S_j],
+where S_j is exact supported reciprocal capacity variable from1873. These are true outside-law expectations. Dividing by1−θ and Fatou as θ↑1 gives
+E Σ_j a_j S_j ≤ E Σ_j a_j,
+provided weights bounded (automatic finite chart space for fixed actual support-dependent weights). Same holds after conditioning on an invariant good chart/event, as its whole domain maps into itself. This is a weighted true capacity, not a new conditional probability law after weighting by arbitrary gap values. It requires weights depend only on preserved support order, not arbitrary coordinates.
+
+Important actual application: n_j=#B names omitting all first j genuine support labels on respective side is FIXED by each true support-order chart, bounded and nonnegative. Choose a_j=n_j. The complete joint gap identity of1874 thus sharpens from sum of separate worst-case n_j upper bounds to
+E Σ_j n_j S_j ≤ E Σ_j n_j.
+Here Σ n_j is the exact total consecutive omitted depth count of all original B names in these true support orders, not total residual omissions if some later missed labels are nonconsecutive. It is ≤actual total missing incidence, but can be strictly smaller. This keeps correlations between actual rank order and omission multiplicities.
+
+On an individual good chart, set q=max(n_1^L,n_1^U) (0 empty), Q=cardinality of UNION of omitted sets of its two actual extremal support labels (not their sum), M_depth=Σ_j n_j. These are fixed actual graph numbers on that chart, exact #positive-extension labels=Q. Same identity and nonlinear Jensen of1874 therefore give the conditional mean total extension odds Cbar satisfying
+M_depth ≥ (w−q)Cbar+(w−Q)Cbar²/(Q−Cbar)
+if Q>0 and Q<w; if Q=w use just (w−q)Cbar≤M_depth (no nonlinear bonus), Q=0 gives Cbar=0. Each support label supports at least one B so q<w. The bound on good charts does NOT require global common intersection or uniform q_L+q_U. Summing these bounds under the genuine conditional probabilities of actual charts/good events restores full original law. Together with1877's bad mass estimate this can improve fixed-path balance:
+average reverse≥(1−p_bad)/2 − E[C_chart 1_good]/[2(w−1)].
+Here the new true per-chart capacities can bound the last term by the original good-chart weighted depth spectrum, or uniform analytic support estimates. This is a structural function of actual graph/rank support orders; strict-proof use should establish a uniform analytic bound or a genuine weighted estimate, not merely scan finite support-order charts for sign.
+
+No assertion of local majority, no change of original fixed path, and no claim of new blanket D9/W5 closure.
+
+---
+
+### Lowest maximum antichain forces strict actual lower-support Hall expansion
+
+In a finite poset P width w, choose one actual maximum antichain B minimizing Σ h(b), where h is longest-chain-ending height. (This is an existence/structural choice, not a probability order.) Let L=∪_{b∈B}D_P(b). For actual lower label l∈L, Supp_B(l)={b∈B:l<b} nonempty, and M(l)=B\Supp_B(l) exact omitted set; l cannot be above any B since B antichain.
+
+**Claim.** For every nonempty actual antichain Q⊆L,
+|Q| < |∪_{l∈Q} Supp_B(l)|.
+Equivalently |Q|+|∩_{l∈Q} M(l)|≤w−1.
+Proof: put X=union support sets. Every name in B\X is truly incomparable with every Q name by definition/polarity, so Q∪(B\X) is a genuine antichain of size w−|X|+|Q|. If |Q|>|X| this exceeds width. If |Q|=|X| it is another maximum antichain. Fix any true Dilworth partition of ORIGINAL P into w chains. Both maximum antichains hit each chain exactly once. The chains meeting common B\X have same element in both; on every remaining chain the paired q∈Q and x∈X comparable. q cannot be above x since q below at least one actual B name, which would yield two comparable B names. Thus q<x on each such chain, h(q)<h(x), and new height sum strictly smaller, contradiction. All used labels remain actual; no probability law is transferred.
+
+Consequences:
+* No actual lower support label has singleton support for a lowest max B (Q singleton).
+* For any fixed nonempty X⊆B, the genuine set of all lower labels whose supports are contained in X has width≤|X|−1: any actual antichain Q therein has support union⊆X. In particular labels supported by the same two actual B names must form a chain, and there are no labels supported by a lone named B. This is stronger than only width(L)≤w−1.
+* Actual mutually non-containing distinct omission signatures give true antichain representatives (1867). Hence their number plus the cardinality of their common omitted intersection at most w−1. With Δ bound, each representative's m(l) additionally ≤Δ−|Q|+1 due true incomparable Q peers and omitted B names.
+* Exact dual holds for highest max B chosen by reversed height: strict expansion of actual upper-support antichains into B. No claim of both extrema choices simultaneously.
+
+This is a true support graph necessary geometry independent of no-balance. It complements the full original support probability mechanisms; it does not assert an induced lower-side balanced pair remains balanced in full P or that all missing spectra are characterized by it.
+
+---
+
+### 1205ky — empty soft forced stem and full-support terminal twig; sharper packing OR
+
+Independently audited conditional theorem. Same true actual empty-P unique-cross model as 1205kw and kx. Let Q≥2 have a unique actual minimum q1. By 1205kw, the global fixed comparison Pr(i<q1)≤19/29<2/3 under D9, retaining the entire true Q support and original weights. Thus if no balanced pair, q1 strongly precedes i, writing p1=Pr(i<q1)<1/3.
+
+#### 1. Forced initial stem in an arbitrary nonchain Q
+
+Suppose q1<q2<...<q_r are actual initial forced ranks of Q: they form a chain below every remaining Q label, with no other predecessors. The suffix can have arbitrary branching and actual T supports. Conditional on the real full L,T,e,j,u coordinates, i is uniform on [l,K] where K=min(u, first T coordinate). Every Q coordinate has lower l and actual upper bound at least K (each follows all L, precedes u, and its possible T successors are at or after first T). Now additionally condition on the actual Q ideal I consisting of all labels with coordinates below K, and all coordinates of Q outside I. The earlier I is indeed a downset; the true Q coordinates inside I have uniform order-polytope law in [l,K]: each external actual upper cap is at least K, and comparisons to Q outside I are automatic by actual ideal and coordinate separation. This conditioning does not involve i, which retains its independent uniform law. Given I of size n, each q_k∈I has deterministic internal rank k in every true LE of I, and therefore
+
+ Pr(i<q_k | I, remaining coordinates) = k/(n+1) if q_k∈I, and 1 otherwise.
+
+These are exact insertion/order-statistic probabilities, not changing the original Q or the true weights. For k<r, pointwise p_{k+1}(I)≤((k+1)/k)p_k(I): if both inside exact; if q_k inside but q_{k+1} outside then I ends exactly at rank k (forced prefix!), n=k, and equality holds; if both outside both are1. After the true averaging, p_{k+1}≤((k+1)/k)p_k≤2p_k. Thus in no-balance, p_k<1/3 inductively for the entire fixed initial stem. The same comparison is retained across all actual words.
+
+#### 2. Full-support terminal twig
+
+Suppose there exists a Q label q with U_Q(q)=∅ and D_Q(q) exactly {q1,...,q_k} for some nonempty forced initial stem prefix, and with true M_q=∅ (q supports every T label). Then conditional on the genuine coordinates of all remaining labels except i,q, these two incomparable names have independent uniforms
+
+ i ∈ [l,K],     q ∈ [q_k,K],
+
+with the SAME actual K=min(u,first T). Actual q_k<K because q_k<q. There are no hidden constraints: i has lower L and upper T+u; q has lower L+prefix and upper T+u (internal terminal), incomparable to all other Q labels except its specified predecessors. At fixed other coordinates, put z=(q_k−l)/(K−l) ∈[0,1]. Exact comparison probability Pr(i<q | coordinates)=(1+z)/2. Also conditioning only omits i,q, and Pr(i<q_k | coordinates)=z. Therefore under the ORIGINAL common law (with both actual volume factors retained),
+
+ Pr(i<q) = (1+Pr(i<q_k))/2.
+
+Under no-balance, the forced stem propagation gives Pr(i<q_k)<1/3, hence the right side lies in [1/2,2/3), contradiction. This closes the genuine arbitrary nonchain Q guard of a forced initial stem and an actual full-support terminal twig attached to it. A leaf of an out-star attached directly to its unique root is the simplest instance. No assumption about the remaining Q shape or its deadlines is needed for this twig lemma.
+
+#### 3. Consequences for actual out-stars, complementing 1205kx
+
+Let Q be an actual out-star, b≥3, root q1 and b−1 leaves. In a no-balance poset, every leaf has NONEMPTY M_q, by the terminal twig lemma (r=k=1). These sets are real downsets contained in H=T\U(u), each contains M_{q1}, and degree bound |M_q|≤8−b from 1205kx. Their full D is the same L+q1; full U differ only by actual T omissions. Thus any two leaf omissions with both directed differences≤1 give a fixed balanced pair (global rotation). The new positive lower bound on all leaf omission sizes yields the following exact genuine graph OR:
+
+* If H is a chain, all actual leaf omission sizes in [1,8−b] must be separated by at least two; this requires 2(b−2)≤7−b. For b≥4 impossible. Unlike the previous kx bound requiring b≥5, this closes b4 as well.
+* If H width≤2 and b=5, four leaves are impossible. If common baseline M_{q1} nonempty, extra budget B=8−b−|M_{q1}|≤2, so kx's capacity three applies. If M_{q1}=∅, every actual extra vector in the two-chain grid has size in [1,3]. The only coarsened cells (floor(a/2),floor(b/2)) are (0,0),(1,0),(0,1). In cell (0,0), nonempty vectors are (1,0),(0,1),(1,1), all mutually close. In the other cells same-cell vectors have total sizes differing by at most one. Thus at most three rows in a no-balance twin family. For b6, kx already gives the stronger unconditional two-chain capacity. Consequently b≥5 in the present s≤6 guard closes for H width≤2.
+* If |H|≤2 and b≥3, any two distinct nonempty subsets of the actual H have both directed differences≤1. There are at least two leaves, so this directly closes even the smallest genuine nonchain b3 out-fork, independent of the shape of H.
+
+These are fixed full-poset comparison guards, with only the genuine actual graph deciding which theorem to invoke; no local exterior-word pair choice. The b4 out-star with width-two H and many omitted labels, and b3 out-fork with |H|≥3, are not claimed by the OR. The same statements reverse to the opposite empty side.
+
+The B=3 four-vector countercontrol from kx necessarily includes the zero vector, which is now genuinely retired by the independent radial/terminal-twig mechanism. Thus these two sufficient proofs are complementary on the actual graph, not just two alternative upper estimates.
