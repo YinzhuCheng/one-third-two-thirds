@@ -4306,3 +4306,157 @@ Chart maps left/right chosen deterministically per A word; target profiles respe
  
 ## Explicit counterexample to raw unconditional E[C] claim (not balanced-pairs counterexample)
 Without no-balanced/no twin-depth guard, take L and U each antichain3 with all L<U. B labels a,b miss all three L, c,d miss all three U, disjoint; all other L/B and B/U relations imposed, e,f common. N empty. Each actual support misses exactly2, each B label misses≤3, both sides repeated pairs, and A=(2,2,1|2,2,1) empty, so H vacuous. There are real twins a,b,c,d (within respective pair), hence balance trivial. All actual charts have profile(2,2,2|2,2,2). Conditional on any support word, aggregate raw gaps are independent reference Gamma shapes W=1,Ltail=3,Rtail=3; original B tilt W²(W+Ltail)²(W+Rtail)², homogeneous degree6. Expansion/rising factorial gives normalization Z=4752 and numerator for W/(W+Ltail) N=2736 (same total degree6; the ratio removes one window factor and adds W), similarly right. Thus actual E[C]=4−4·2736/4752=56/33>5/3. Neutral-free real poset, not arbitrary probability law. This refutes only the raw standalone E[C] claim with H and no no-balance guard. Repaired theorem above is rigorous, and retains the author's true donor insight. No W4 source count.
+
+## NEON1-003 PARTIAL after independent repair: actual near-common-lower two-piece path and exact cover relaxation
+
+Four core theorems accepted within the exact actual lower-set guard D versus D∪{p}. The corrected rational asymptotic sufficient thresholds are unguarded Δ≤1.103n−2, n≥9000 and guarded p below every upper blocker Δ≤1.301n−2, n≥14000. These use new parameter choices (older cautious 1.099/1.299 valid too), not a rounded-up unsupported assertion. n=5,Δ≤4 and n=6,Δ≤5 examples vacuous since each B0 has n original incomparabilities including p. The exact relaxation condition and true 148-LE counter-control below are not full unguarded Δ≤2n or a conjecture counterexample. The global fixed path is maintained under every actual fibre/mixture. No source grade or novelty assertion.
+
+Let P be an arbitrary finite poset and B = B_0 union B_1 (disjoint, nonempty, |B_0| = n_0 >= 1, |B_1| = n_1 >= 1, n = n_0 + n_1 >= 4) be a fixed n-element antichain in P with actual maximum incomparability |Inc_P(q)| <= Delta for every q in B. Assume every x in B_0 has exact strict lower set D (an ideal in P, possibly empty) and every y in B_1 has exact strict lower set D union {p}, where p is a single external element with pred_P(p) subset D, p incomparable with all of B_0, and p < y for all y in B_1. All probabilities are under the full uniform linear-extension law on P, with fixed global strong Hamilton path q_1 -> q_2 -> ... -> q_n (under assumed no balanced pair in B, sum_{i=1}^{n-1} m_P(q_i, q_{i+1}) > (n - 1)/3).
+
+
+2. Exact Fibre Decomposition, Conservation Law, and Breakdown of Effective Lengths
+
+Condition on the actual stopping prefix pi_pre of the linear extension up to and including the last element of D, and freeze the actual residual word w = (w_1, ..., w_M) of P \ B after pi_pre (retaining p in w if p does not appear in pi_pre). Set A = Delta - n + 2.
+
+Case 1 (p in pi_pre): Every q in B is released immediately after pi_pre, so the accepted equal-lower effective-length representation applies identically in this fibre with caps 1 <= a_q <= A (in fact a_x <= A - 1 for x in B_0 since p in Inc_P(x) \ B already appeared in pi_pre).
+
+Case 2 (p not in pi_pre, so w_t = p for some 1 <= t <= M):
+- Exact Conservation Law: Take any w_j with 1 <= j <= t - 1 and any y in B_1. Since w_j is not in D union {p}, we cannot have w_j < y. Since w_j precedes p = w_t in w and p < y, we cannot have y < w_j (else p < w_j). Hence every w_1, ..., w_{t-1} is incomparable with every y in B_1. Let b_y >= 1 be the number of legal insertion slots for y after p (so b_y - 1 elements of w after p precede y's first upper blocker). Then (t - 1) + (b_y - 1) <= |Inc_P(y) \ B| <= Delta - n + 1, yielding the exact conservation law:
+    t - 1 + b_y <= A   for every y in B_1.
+  Similarly, for every x in B_0, let a_x >= 1 be the number of legal slots for x in w. Since p = w_t is incomparable with x, w_t cannot be x's first upper blocker, so a_x != t; we have a_x <= A, pre-p cap c_x = min(a_x, t) <= t, and post-p cap r_x = max(0, a_x - t) <= A - t.
+- Exact S-Mixture and Failure of Global Effective Lengths: Let S subset B_0 be the random subset of B_0 inserted before p, and R = (B_0 \ S) union B_1 the elements inserted after p (legal iff every x in B_0 \ S has a_x > t). Conditioned on (pi_pre, w, S):
+  (a) S is inserted into (w_1, ..., w_{t-1}) with exact equal-lower restoration multiplicity N_pre(S) = prod_{i=1}^{|S|} (c_{(i)} + i - 1) and exact pairwise effective lengths h_i^{(S)} (caps <= t).
+  (b) R is inserted into (w_{t+1}, ..., w_M) independently of S, with exact equal-lower restoration multiplicity N_post(R) = prod_{j=1}^{|R|} (d_{(j)} + j - 1) (where d_x = a_x - t for x in B_0 \ S and d_y = b_y for y in B_1, all <= A - t + 1) and exact pairwise effective lengths h_j^{(R)}.
+  (c) Every u in S precedes every v in R with probability 1, so m(u, v | pi_pre, w, S) = +1 and m(v, u | pi_pre, w, S) = -1.
+  Thus the unconditioned fibre margin m(u, v | pi_pre, w) is the weighted mixture of these S-fibre margins with weights proportional to N_pre(S) * N_post((B_0 \ S) union B_1). Because different S-fibres have different effective-length ratios and deterministic +1/-1 crossing terms, the nonlinear log-odds function f^{-1}(m) = sgn(m)*(-log(1 - |m|)) is no longer additive across triples (as directly verified on Theorem 4 below), so the single-interval effective-length representation breaks down globally across B_0 union B_1 and must be replaced either by the two-piece shifted potential (Theorems 1-2) or by the covering-relation relaxation P^- (Theorem 3).
+
+3. Theorem 1: Universal Two-Piece Clamped Potential-Shift Telescoping
+
+Theorem 1. Let B = B_0 union B_1 satisfy the scope of Section 1 with n >= 4 and A = Delta - n + 2 >= 1. Suppose there exist alpha in (0, 1] (with beta = 1 - alpha + alpha*log(alpha)) and integers m_S(t), m_R(t) >= 1 (for each 1 <= t <= A) such that, setting L_1 = log((A + 1)/2), L_S(t) = log((t + m_S(t))/(m_S(t) + 1)), L_R(t) = log((A - t + 1 + m_R(t))/(m_R(t) + 1)), and L_max(t) = max(L_S(t), L_R(t)):
+  (i) alpha*(1 + L_1 - log(alpha)) <= 2 - exp(-L_1) and alpha*L_1 + (n - 1)*beta <= (n - 1)/3;
+  (ii) For every 1 <= t <= A:
+       alpha*(1 + L_max(t) - log(alpha)) <= 2 - exp(-L_max(t)),
+       alpha*(L_S(t) + L_R(t) + 2 - 2*log(alpha)) <= 2,
+       and (m_S(t) + m_R(t) - 1) + alpha*(L_S(t) + L_R(t)) + (n - m_S(t) - m_R(t))*beta <= (n - 1)/3.
+Then B contains a balanced pair.
+
+Proof: Fix the global strong Hamilton path q_1 -> q_2 -> ... -> q_n. In Case 1 (p in pi_pre), condition (i) and the accepted equal-lower theorem give sum_{i=1}^{n-1} m(q_i, q_{i+1} | pi_pre, w) <= alpha*L_1 + (n - 1)*beta <= (n - 1)/3.
+In Case 2 (w_t = p), condition further on S subset B_0. Inside S, clamp the bottom min(|S|, m_S - 1) effective log-lengths to the m_S-th smallest effective log-length in S (if |S| < m_S, clamp all of S to 0), shifting so the clamped log-lengths tilde_x^{(S)}(q) lie in [0, L_S(t)]. Inside R, clamp the bottom min(|R|, m_R - 1) effective log-lengths similarly so tilde_x^{(R)}(q) lie in [0, L_R(t)]. Define a single shifted potential Phi on all of B = S union R by:
+  Phi(q) = tilde_x^{(S)}(q) in [0, L_S(t)]   for q in S,
+  Phi(q) = L_S(t) + Delta_0 + tilde_x^{(R)}(q) in [L_S(t) + Delta_0, L_S(t) + Delta_0 + L_R(t)]   for q in R,
+where Delta_0 = (1 - beta)/alpha = 1 - log(alpha) > 0.
+Let C_clamp be the set of clamped elements in S and R (|C_clamp| <= (m_S - 1) + (m_R - 1)). Consider any edge e = (q_i, q_{i+1}) of the fixed path:
+- If q_i is not in C_clamp (and q_{i+1} is not in C_clamp, or note that clamping q_{i+1} UP only increases Phi(q_{i+1}) - Phi(q_i), so the inequality below remains valid even when q_{i+1} in C_clamp as long as q_i not in C_clamp!):
+  (a) S -> S or R -> R: |Phi(q_{i+1}) - Phi(q_i)| <= L_max(t), and by (ii) f(d) <= alpha*d + beta holds on [-L_max(t), L_max(t)]. Since clamping q_{i+1} up increases tilde_x(q_{i+1}) while q_i is unclamped, m(q_i, q_{i+1} | S) = f(x(q_{i+1}) - x(q_i)) <= f(tilde_x(q_{i+1}) - tilde_x(q_i)) <= alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta.
+  (b) S -> R: m(q_i, q_{i+1} | S) = +1, while Phi(q_{i+1}) - Phi(q_i) >= Delta_0, so alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta >= alpha*Delta_0 + beta = 1 = m(q_i, q_{i+1} | S).
+  (c) R -> S: m(q_i, q_{i+1} | S) = -1, while Phi(q_{i+1}) - Phi(q_i) >= -(L_S(t) + L_R(t) + Delta_0). By alpha*(L_S(t) + L_R(t) + 2 - 2*log(alpha)) <= 2, we have
+      -alpha*(L_S(t) + L_R(t) + Delta_0) + beta = 1 - alpha*(L_S(t) + L_R(t) + 2 - 2*log(alpha)) >= -1 = m(q_i, q_{i+1} | S).
+- If q_i in C_clamp: each such vertex has at most one outgoing edge on the fixed path. For that edge, m(q_i, q_{i+1} | S) <= 1, while Phi(q_{i+1}) - Phi(q_i) >= -(L_S(t) + L_R(t) + Delta_0) if q_i in R and >= 0 if q_i in S; more sharply, replacing the clamped vertex's outgoing edge bound by 1 (and noting that if q_i in C_clamp intersect S then tilde_x^{(S)}(q_i) = 0 <= Phi(q_{i+1}), while if q_i in C_clamp intersect R then tilde_x^{(R)}(q_i) = 0 so Phi(q_{i+1}) - Phi(q_i) >= 0 for R -> R, and for R -> S we already have m = -1 <= alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta without paying any clamping penalty!). Wait: check that carefully! For q_i in C_clamp intersect R and q_{i+1} in R, tilde_x^{(R)}(q_i) = 0 <= tilde_x^{(R)}(q_{i+1}), so Phi(q_{i+1}) - Phi(q_i) >= 0, hence 1 <= 1 + alpha*(Phi(q_{i+1}) - Phi(q_i)) = (1 - beta) + alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta! And for q_i in C_clamp intersect S, Phi(q_i) = 0 <= Phi(q_{i+1}), so 1 <= (1 - beta) + alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta!
+Therefore, EVERY edge e = (q_i, q_{i+1}) satisfies
+  m(q_i, q_{i+1} | S) <= alpha*(Phi(q_{i+1}) - Phi(q_i)) + beta + (1 - beta)*1[q_i in C_clamp].
+Summing over i = 1, ..., n - 1 telescopes Phi(q_n) - Phi(q_1) <= L_S(t) + L_R(t) + Delta_0, giving:
+  sum_{i=1}^{n-1} m(q_i, q_{i+1} | pi_pre, w, S)
+  <= alpha*(L_S(t) + L_R(t) + Delta_0) + (n - 1)*beta + (m_S + m_R - 2)*(1 - beta)
+  = (m_S + m_R - 1) + alpha*(L_S(t) + L_R(t)) + (n - m_S - m_R)*beta <= (n - 1)/3.
+Averaging over S and over all fibres (pi_pre, w) contradicts sum_{i=1}^{n-1} m_P(q_i, q_{i+1}) > (n - 1)/3. QED.
+
+Verified Corollaries of Theorem 1 (with m_S = m_R = 1, strictly improving the trivial largest-group bound on balanced splits):
+- n=5, Δ≤4: inequality diagnostic only; no actual instance under the near-lower scope since Δ≥n.
+- n=6, Δ≤5: likewise vacuous under actual Δ≥n.
+- n = 8, Delta <= 8 (A = 2, alpha = 9/20): max bound 2.3265 < 7/3 (beats trivial 3*4 - 5 = 7 for (4, 4)).
+- n = 10, Delta <= 11 (A = 3, alpha = 11/25): max bound 2.9470 < 3 (beats trivial 3*5 - 5 = 10 for (5, 5)).
+- Asymptotic two-piece clamp: use the repaired rational parameters and exact intervals in the independent audit below (α=.395,λ=1.21, Δ≤1.103n−2 for n≥9000). The original printed parameter pair did not justify that literal coefficient. For p already within the stopping prefix use the genuine one-piece clamp, not an unclamped endpoint argument.
+
+4. Theorem 2: Strengthening When p Is Comparable to Every Upper Blocker of B_0
+
+Theorem 2. Assume the scope of Section 1, and suppose in addition that p is comparable to every upper blocker u of every x in B_0 (i.e., for all x in B_0 and u > x, either u < p or p < u). Then B contains a balanced pair whenever there exist alpha in (0, 1] and integer m >= 1 such that, with L = log((A + m)/(m + 1)) and beta = 1 - alpha + alpha*log(alpha):
+  alpha*(1 + L - log(alpha)) <= 2 - exp(-L),
+  alpha*(L + 2 - 2*log(alpha)) <= 2,
+  and m + alpha*L + (n - m - 1)*beta <= (n - 1)/3.
+
+Proof: First, no upper blocker u > x in B_0 can satisfy u < p, because transitivity would give x < u < p, contradicting p incomparable with x. Thus p < u for every upper blocker u of every x in B_0. Consequently, in every Case 2 fibre (w_t = p), every x in B_0 has its first upper blocker strictly after w_t = p, so a_x > t and c_x = min(a_x, t) = t identically for all x in B_0.
+Conditioned on (pi_pre, w, S), all elements of S have identical cap t, so their effective lengths are all equal and L_S(t) = 0 identically (every S -> S edge has m = 0 <= beta). Applying Theorem 1 with m_S = 1, L_S = 0, and m_R = m (using L_R(t) = log((A - t + 1 + m)/(m + 1)) <= log((A + m)/(m + 1)) = L for all t >= 1) gives the bound m + alpha*L + (n - m - 1)*beta <= (n - 1)/3 in Case 2; in Case 1 (p in pi_pre), the accepted clamped equal-lower bound is (m - 1) + alpha*L + (n - m)*beta, which is strictly smaller by 1 - beta >= 0. QED.
+
+Verified Corollaries of Theorem 2:
+- n = 12, Delta <= 14 (A = 4, m = 1, alpha = 41/100): lhs of backward condition is 1.9268 <= 2, and B_2 = 3.6202 < 11/3 = 3.6667 (beats trivial 3*6 - 5 = 13 for (6, 6)).
+- Guarded asymptotic: repaired α=.3727,λ=.331, Δ≤1.301n−2 for n≥14000; exact audited intervals below replace the invalid original rounded coefficient.
+
+5. Theorem 3: Exact Covering-Relation Relaxation P^- and Structural Stability (Reaching Delta <= 3n - 6 and n = 6, Delta <= 14)
+
+Define the binary relation P^- on the same ground set as P by removing exactly the n_1 pairs {(p, y) : y in B_1}.
+
+Lemma 3 (Validity and Exact Recovery of P^-).
+(a) Every relation (p, y) with y in B_1 is a covering relation in P, so P^- is a valid finite poset.
+(b) In P^-, all n elements of B = B_0 union B_1 have exact strict lower set D, and max_{q in B} |Inc_{P^-}(q)| <= Delta + 1.
+(c) The uniform linear-extension law P_P on P is exact conditioning of P_{P^-} on E_1 := {forall y in B_1, p < y}: P_P(.) = P_{P^-}(. | E_1).
+
+Proof: (a) Suppose p < b < y in P for some b and some y in B_1. Since pred_P(y) = D union {p}, we must have b in D. Since D is an ideal and pred_P(p) subset D, p < b in D would imply p in D, contradicting p not in D. Hence no such b exists, so every (p, y) is a covering relation; deleting covering relations preserves irreflexivity, antisymmetry, and transitivity.
+(b) Removing {(p, y) : y in B_1} removes p from pred(y) without affecting any other relation involving B (no u > y can have u = p, and any p < y < u already has p < u retained in P^-). Thus pred_{P^-}(q) = D for all q in B, and only p is newly incomparable with B_1, so |Inc_{P^-}(q)| <= Delta + 1.
+(c) A linear extension of P^- is a linear extension of P iff it respects every deleted relation (p, y) (y in B_1), i.e., iff E_1 holds. Since both laws are uniform on their sets of linear extensions, P_P(.) = P_{P^-}(. | E_1). QED.
+
+Define the two actual structural parameters of p in P:
+  k_p := |{d in D : d is incomparable with p, and d > z for every z in pred_P(p)}|
+         (if pred_P(p) = empty, then k_p = |D|),
+  tau_p := |Inc_P(p) \ (D union B)|.
+
+Lemma 4 (Exact Structural Lower Bound on r = P_{P^-}(E_1)).
+In P^-, r = P_{P^-}(p < B_1) >= (k_p + 1) / (k_p + 1 + n + tau_p).
+
+Proof: Condition on any linear extension sigma of P^- \ {p}. Because P^- is uniform, conditioned on sigma, p is inserted uniformly at random among its legal slots in sigma. Let L_p(sigma) be the number of legal slots for p before the first element of B_1 in sigma, and R_p(sigma) the number of legal slots for p after the first element of B_1 in sigma. If R_p=0, the recovery event has conditional probability 1 and the bound follows. Otherwise the first actual upper blocker of p lies after the first B1 (or is absent), and the following legal-slot lower bound applies.
+- Every element d in the k_p-element set above lies in D (hence precedes all of B in sigma) and lies above all of pred_P(p) (hence appears after all of pred_P(p) in sigma), and is incomparable with p (hence cannot be an upper blocker of p). Thus the slot immediately before each such d and the slot immediately after the last such d are all legal slots for p before all of B_1, giving L_p(sigma) >= k_p + 1.
+- Every element of sigma lying between the first element of B_1 and the last legal slot for p must be incomparable with p in P^-, and cannot lie in D (since D < B_1). The only elements of P^- \ (D union {p}) incomparable with p are elements of B (at most n) and elements of Inc_P(p) \ (D union B) (size tau_p). Hence R_p(sigma) <= n + tau_p.
+Therefore P_{P^-}(p < B_1 | sigma) = L_p(sigma) / (L_p(sigma) + R_p(sigma)) >= (k_p + 1) / (k_p + 1 + n + tau_p) for every sigma. Taking expectation over sigma completes the proof. QED.
+
+Theorem 3 (Structural Stability Theorem for Near-Equal Lower Sets).
+Let B = B_0 union B_1 satisfy the scope of Section 1 with n >= 4. Let B_eq(n, Delta + 1) be any valid accepted equal-lower fixed-path upper bound for an n-element equal-lower antichain with max incomparability Delta + 1 (so B_eq(n, Delta + 1) < (n - 1)/3 whenever Delta <= 3n - 6, and for n = 6 whenever Delta <= 15). Let delta := 1/3 - B_eq(n, Delta + 1)/(n - 1) > 0. Then B contains a balanced pair whenever
+  k_p + 1 >= (4/(3*delta) - 1) * (n + tau_p).
+
+Proof: Let q_1 -> ... -> q_n be the fixed global strong Hamilton path of P, and let X := sum_{i=1}^{n-1} (2*1[q_i < q_{i+1}] - 1) in [-(n - 1), n - 1]. By Lemma 3(b) and the accepted equal-lower theorem applied to P^- along the same fixed path, E_{P^-}[X] <= B_eq(n, Delta + 1). By Lemma 3(c) and the law of total expectation on P^-,
+  E_{P^-}[X] = r * E_P[X] + (1 - r) * E_{P^-}[X | E_1^c] >= r * E_P[X] - (1 - r)*(n - 1),
+so E_P[X] <= (B_eq(n, Delta + 1) + (1 - r)*(n - 1)) / r. This is <= (n - 1)/3 iff r >= (3/4)*(1 + B_eq(n, Delta + 1)/(n - 1)) = 1 - (3/4)*delta. By Lemma 4, r >= (k_p + 1)/(k_p + 1 + n + tau_p) >= 1 - (3/4)*delta holds iff (n + tau_p)/(k_p + 1 + n + tau_p) <= (3/4)*delta, i.e., k_p + 1 >= (4/(3*delta) - 1)*(n + tau_p). This contradicts E_P[X] > (n - 1)/3. QED.
+
+Concrete verified instances of Theorem 3 (using the accepted equal-lower bound B_eq(n, Delta + 1) = alpha*log((A^- + 1)/2) + (n - 1)*beta with A^- = Delta - n + 3):
+- n = 6, Delta <= 10 (A^- = 7, alpha = 1/2): B_eq = 1.4603 < 5/3, delta = 0.04128; balanced pair guaranteed whenever k_p + 1 >= 32*(6 + tau_p).
+- n = 6, Delta <= 14 (A^- = 11, alpha = 21/40): B_eq = 1.6243 < 5/3, delta = 0.00849; balanced pair guaranteed whenever k_p + 1 >= 157*(6 + tau_p).
+- n = 10, Delta <= 20 (A^- = 13, alpha = 1/2): B_eq = 2.3538 < 3, delta = 0.07180; balanced pair guaranteed whenever k_p + 1 >= 18*(10 + tau_p).
+- General Delta <= 3n - 6: delta > 0 for every n >= 4 (via the accepted equal-lower theorem on P^-), strictly surpassing the trivial largest-group bound 3*max(n_0, n_1) - 5 (which is only 1.5*n - 5 on balanced splits) by nearly a factor of 2 under the explicit prefix-slack guard.
+
+6. Theorem 4: Exact 10-Element Real Finite-Poset Counter-Control and Remaining Unresolved Part
+
+Theorem 4 (Real Finite-Poset Counter-Control to Unweighted Fixed-Path Summing).
+Let P be the 10-element poset on {x_1, x_2, y_1, y_2, p, c_1, c_2, c_3, c_4, c_5} defined by the transitive closure of:
+  p < c_1 < c_2 < c_3 < c_4 < c_5,   x_1 < c_1,   x_2 < c_1,   p < y_1 < c_2,   p < y_2.
+Then:
+(1) B = {x_1, x_2, y_1, y_2} is a 4-element antichain with B_0 = {x_1, x_2}, B_1 = {y_1, y_2}, D = empty, pred_P(x_i) = empty, pred_P(y_j) = {p}, and p < u for every upper blocker u of B_0.
+(2) Actual incomparability counts are |Inc_P(x_1)| = |Inc_P(x_2)| = |Inc_P(y_1)| = 4 and |Inc_P(y_2)| = 8, so Delta = 8 (A = 6).
+(3) P \ B is a single chain w = (p, c_1, c_2, c_3, c_4, c_5) (so t = 1 deterministically, with a_{x_1} = a_{x_2} = 2, b_{y_1} = 2, b_{y_2} = 6). The exact total linear-extension count is
+  |L(P)| = 1*(1*2*4*9) + 2*(1*(1*3*8)) + (1*2)*(2*7) = 72 + 48 + 28 = 148.
+(4) The exact unconditional pairwise margins along x_1 -> x_2 -> y_1 -> y_2 are:
+  m_P(x_1, x_2) = 0,   m_P(x_2, y_1) = 39/74,   m_P(y_1, y_2) = 18/37 = 36/74,
+whose unweighted fixed-path sum is 0 + 39/74 + 36/74 = 75/74 > 1 = (n - 1)/3.
+(Note: P itself has the balanced pair (x_1, x_2) with m = 0, so this is a counter-control to the unweighted Hamilton-path sum method, not a counterexample to the 1/3-2/3 conjecture.)
+
+
+
+### NEON-1-003 independent mathematical audit — near common lower sets
+Root and independent reviewed the submitted result. All four core claims mathematically valid after the minor Lemma4 proof clarification below; both asymptotic printed coefficients require correction, and two finite examples are vacuous in actual scope. No novelty assertion, no historical proof-grade/source count. Keep PARTIAL as unguarded Δ≤2n not established by these mechanisms.
+
+1. Exact fibres. In true π_pre stopping after last D, p either already appears or is a retained marker at position t of actual residual exterior word. Before p, every retained name not in D is incomparable all B1 (cannot be a predecessor by exact D∪{p}; cannot be a successor since p precedes its successor). Their count plus each post-p incomparable count gives t−1+b_y≤A. For B0, p incomparable implies a_x≠t; true pre cap min(a_x,t), post cap max(0,a_x−t). Condition on actual S ⊂ B0 restored before p. Uniform conditional restoration splits exactly into two independent word restorations with positive weights product sorted cap counts ∏(a_i+i−1). Each side effective-length theorem is under its own true volume tilt, deterministic crossed pair ±1, full law their actual mixture. No global effective fake lengths.
+
+2. T1 fixed path. The chosen original order is fixed once (strong tournament transitive by no directed triangle, union bound), not chosen by S/w. Upward clamp bottom m_S−1 and m_R−1 vertices, penalty at most 1−β on each outgoing edge within side because clamped source has bottom potential. Entering clamped vertex only increases RHS. For S→R, true +1 paid by height gap D0=(1−β)/α=1−log α. For R→S, true −1 automatically paid iff α(L_S+L_R+2−2log α)≤2, including clamped-source crossed edges. Telescoping and actual number penalties give exactly printed bound. If side size<m, clamp all (or empty), count ≤m−1. Equal-lower case p already in prefix obeys independent (i), or can use genuine one-piece clamp as repair below. T2 comparability guard forces p<u for every actual upper blocker u of x (u<p impossible by transitivity x<p); all pre caps equal t, their effective spread zero. Same telescoping and one-piece clamp in p-in-prefix case prove T2.
+
+Finite numerical thresholds: independently evaluate T1 all t. Conservative upper bound on Case2 path score and crossed condition (respectively) are n5,A1,α=.6: 1.281 and1.813; n6,A1,α=.5:1.614 and1.694; n8,A2,α=.45:2.327 and1.802; n10,A3,α=.44:2.947 and1.960. The latter true maximum at t2 is 2.94695775185, endpoint 2.89513321616. Tangent endpoint conditions and Case1 budgets all strict. However actual Δ≥n, because each x∈B0 has n−1 incomparable B peers PLUS p. Thus n5 Δ≤4 and n6 Δ≤5 corollaries are vacuous; they cannot be touted as substantive new nonempty improvements. n8 Δ≤8 and n10 Δ≤11 genuine nonempty regimes. T2 n12 Δ≤14, m1 α=.41 gives crossed bound 1.92678965788 and path 3.62012691100<11/3, correct.
+
+3. Correct asymptotic thresholds. Printed λ=1.2 α=.39 gives leading slope at most 1+(1/3−β)/(λ(1−β))≈1.09966256744, not1.103; indeed using 1.103 gives leading budget .33636596751>1/3. Printed λ=.31 α=.367 gives limit 1.29942071738, not1.300 literal; using1.300 gives .33346530104>1/3. Corrected safe literal values:
+Ungarded T1: α=.39,λ=1.2, κ=.099; choose Δ≤1.099 n−2, n≥4000. Then A≤κn, L_* = log(1+1/λ), m_S,m_R ceilings as supplied, total≤λ(A+1)+2, both spreads≤L_*. Fixed crossed condition α(2L_*+2−2log α)∈[1.98724058,1.98724060]<2, tangent φ_alpha(L_*)<−.46092. Path budget ≤n[β+λκ(1−β)]+(1−β)(λ+2)−1+2αL_*. Leading slope∈[.33273127,.33273129], constant∈[1.89591337,1.89591340]; n≥4000 gives strict <(n−1)/3. Printed T1 fixed α using unclamped condition(i) would fail for unbounded A; repair p-in-prefix case by same actual one-piece clamp m=ceil(λ A), L≤L_* and score ≤(m−1)+αL_*+(n−m)β, smaller than displayed budget. This changes no finite or core theorem claim.
+Guarded T2: α=.367,λ=.31,κ=.299, Δ≤1.299n−2, n≥15000. m=ceil(λ A), L≤L_* as before. Crossed condition α(L_*+2−2log α)∈[1.99868088,1.99868090]<2, tangent φ<−.49955. Path budget ≤n[β+λκ(1−β)]+(1−β)−β+αL_*. Leading slope∈[.33323748,.33323750], constant∈[.99868088,.99868090]. n≥15000 pays strict margin. No claim of sharp constants. Guarded ratio may be described approximately1.30, but not literal1.300n−O(1).
+All interval checks can be reproduced by rational log series log t=2 Σ_{j=0}^{127} v^{2j+1}/(2j+1)+R, v=(t−1)/(t+1), reciprocal if t<1, 0≤R≤2v^257/[257(1−v²)]. All log arguments here (or reciprocals)≤7, hence v≤3/4 and remainder <10^−30. exp(−L_*)=1/(1+1/λ) rational, and all finite L endpoints are logs of rationals. Simple rational interval arithmetic to decimal 10^−12 suffices, including rounding outward; displayed intervals are deliberately wider.
+
+4. T3 exact relaxation and recovery. Each deleted p<y is a cover because any intermediate must be in true D, which cannot contain a successor of p by ideal property. Simultaneous deletion retains transitivity (no removed cover can be implied by original intermediate). New pred B all D, new degree ≤Δ+1. Uniform restriction exact event E1. Lemma4 lower slots proof needs minor case distinction: conditioned on true sigma in P^- minus p, if there is no legal p slot after first B1, R_p=0 and E1 conditional probability 1, done. Otherwise first true upper blocker of p must be after first B1 (or absent), so the k_p named D elements really do supply k_p+1 distinct legal p slots before B1 and after all true p predecessors. Without that case distinction they might be after an unrelated upper blocker in sigma, making the printed individual-slot sentence false. Count R_p≤n+tau_p unchanged. If pred empty, all D incomparable p by ideal/exact predecessor. This proves printed r bound.
+Apply accepted equal-lower fixed-path upper B_eq on P^- without changing original path. X∈[−(n−1),n−1], conditional mixture gives ≤(B_eq+(1−r)(n−1))/r. Threshold r≥1−3δ/4 exact, hence k_p+1≥(4/(3δ)−1)(n+tau_p). All three concrete instances correct: n6 Δ10 A^-=7 α=.5 B_eq≈1.46027923, multiplier31.30170764<32; n6 Δ14 A^-=11 α=.525 B≈1.62423655, multiplier156.12111378<157; n10 Δ20 A^-=13 α=.5 B≈2.35379276, multiplier17.56989414<18. Tangent endpoint conditions strict. General Δ≤3n−6 uses previously independently verified equal-lower Δ'≤3n−5 strict fixed-path bound. n6 Δ15 permitted by previous D16 equal-lower strict. Guard only on stated structural slack, not universal unguarded theorem.
+
+5. Actual ten-point example T4 PASS. B actual four-antichain, degrees x_i,y1=4,y2=8, exact lower sets as stated; p before all upper blockers of B0. True exterior chain p,c1..c5 and t1. For S of size0,1,2 exact counts72,24 each,28 (pre product1,1,2, post caps as printed). Total148. Pair x1,x2 symmetric m0. y1,y2 contributions32+24+16=72, margin18/37. x2,y1 contributions18 from S empty,24 from x2 early singleton,8 from other singleton,28 from both early, total78, margin39/74. Therefore path sum75/74>1. Additional x2,y2 contributions42+24+16+28=110, margin55/74, giving genuine failure of global nonlinear f inverse additivity: (1−39/74)(1−18/37)=1330/5476 differs from 1−55/74=1406/5476. This example has balanced twins x1,x2 and path is not globally strong; it refutes only unconditional path-summing criterion on every actual fibre, not the conjecture nor impossibility of a refinement using no-balance structure. Keep PARTIAL scope.
+## Stronger repaired asymptotic parameters (same core theorem)
+The printed pairs fail, but the intended literal T1 coefficient 1.103 can be recovered by choosing better actual rational parameters, and T2 can be improved to1.301. Use same corrected T1 case1 clamp and same scalar formulas above.
+T1 α=79/200=.395, λ=121/100=1.21; κ=.103. L*=log(1+1/λ). Crossed condition ∈[1.999680918,1.999680921]<2; tangent φ∈[−.452648230,−.452648227]. Leading budget β+λκ(1−β)∈[.333052568,.333052572], constant (1−β)(λ+2)−1+2αL*∈[1.921584102,1.921584105]. Hence n≥9000 and Δ≤1.103 n−2 strict (n gap>2.526 vs constant+1/3<2.255). This rigorously recovers intended coefficient, with altered valid choices, no optimality claim.
+T2 α=3727/10000=.3727, λ=331/1000=.331, κ=.301. Crossed condition∈[1.999733174,1.999733178]<2; tangent φ∈[−.492129622,−.492129618]. Leading β+λκ(1−β)∈[.333233540,.333233545], constant (1−β)−β+αL*∈[.999733174,.999733178]. Hence n≥14000 and Δ≤1.301 n−2 strict (n gap>1.397 vs constant+1/3<1.334). All brackets use same rational series as above; these supersede deliberately cautious lower repaired slopes if desired. No novelty or optimality claim.
