@@ -556,3 +556,18 @@ G_{info}=\frac\pi{\sqrt3}\sqrt{\min(1,E\chi)}+\frac12 E\chi.
 \delta_B\ge\tfrac12\left(1-\frac{2\sqrt{a/3}}{m'-1}-\frac a\pi\right).
 \]
 这完全不需 Majority 传递或共同核；Eχ=0全行均值相同几乎必然，原全部比较半。固定 B′ 的三环梯度恰消去，余≤3a/π，故其原最小绝对边际 β′>a/π 即传递（不同于真实激活率门槛）。排序仅用于真实全局固定一对，不随条件层选对。辅助均匀标签的信息诊断未替换原真再现律，无新增原计数。
+
+
+### 真窗口密度包络、packing与对数窗长范围（1437lb）
+
+固定真正外部，m个实际窗口 W_i 的均匀条件密度 \(f_i(t)=\mathbf1_{t\in W_i}/|W_i|\)，\(\bar f=m^{-1}\sum_i f_i\)，各密度在实际切段上恒定。前文真实段通道 Pearson 与连续坐标形式**完全等同**（并窗外忽略）：
+\[
+\chi_i+1=\int f_i^2/\bar f=E_{t\sim\mathrm{Unif}(W_i)}\frac m{\sum_{j:t\in W_j}|W_i|/|W_j|},\quad\chi+1=\int\frac{\sum_i f_i^2}{\sum_i f_i}\le\int\max_i f_i.
+\]
+等窗长ℓ时取等，\(\chi+1=|\cup W_i|/\ell\)。若 i窗几乎处处至少 h 个窗覆盖且这些窗长≤R|W_i|，则 \(\chi_i+1\le mR/h\)。这是真局部逆加权覆盖率的精确表达，不是抽象信息诊断替代原律。
+
+设实际互不正交窗最大 packing p（接触端点按零测度），真最短/最长长度 ℓmin,ℓmax>0。任一长度≤L子族的 packing≤p、由前文真区间穿刺至多p个内部点，分配到各点的区间均落在以点为心半径L的区间，故并长≤2pL。对 \(h(t)=\max_i f_i(t)\) 层饼积分：阈值0..1/ℓmax 的层并长≤2pℓmax，贡献≤2p；1/ℓmax..1/ℓmin 的层是长度<1/s的真窗并，长≤2p/s；更上为空。因此
+\[
+\chi+1\le\int h\le2p[1+\log(\ell_{max}/\ell_{min})].
+\]
+真 per-label private miss 预算 d 给 p≤d+1（前文实际 endpoint 证），故可直接得到真 Eχ 的结构上界，代前文不需段数的谱极核/固定低χ标签剪枝。在每真实外部使用实际真长度比；d本身不保证该比统一有界。全部等窗且同位置时χ=0，原比较全半。真实无全共核时亦可用；常数2非锐，未增原计数。
