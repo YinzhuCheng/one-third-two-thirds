@@ -2333,3 +2333,47 @@ Scope corrections: use direct m_min≥k, equivalently every true U1∪U2 element
 
 
 Only the two stated real m_min guards signed. Original residual numerical optimization claims not proved, not adopted; actual m_min=1 at M6/7 and m_min=0 other M remain distinct gaps in this method. Additional pure-predecessor premise retained where converting m_min to source support shape; actual direct cutoff sufficient by itself. No new W5 root-size count, 26/45 unchanged.
+
+
+## True h1 short deadline or h2 actual chain/antichain short deadlines, original waist price (1437qs)
+
+# Short-deadline actual zeros: global waist price for h1 K≤2 and h2 true chain K≤5
+Root + independent PASS. Uses independent root-PASS 1437qr: under no-balanced-pair D9 actual A1/B3 fork, both original waists strongly precede every fixed actual zero. Let actual x→y (physical mirror if opposite, fixed globally) and fixed F=2Z−3N(x<y)<0. For a fixed actual zero z, fixed H'_y(z)=2Z−3N(y<z)<0. Same real zero gap model ql/qr: u,v first x/y successor caps in original C word, r=min,M=max, Z=8+3(u+v)+2uv+2r. If x has short cap, 3N(x<y)−2Z=Z−3(r+2)^2, hence F=3(r+2)^2−Z; if x long F=2Z−3(r+2)^2. This orientation is solely scalar lower bound calculus on the two actual physical bare colors; fixed original F always same x/y. If r=M formulas coincide. For true z rank k=#C before z, actual N(y<z)=Z(u,min(v,k)) from qr's genuine cap truncation. All original literal word counts and restoration homogeneous Gamma scale retained.
+
+## A. Unique actual zero, true deadline K≤2 in every actual bare literal word
+This is guaranteed if z misses at most two actual bare names (actual true count of incomparable in bare; z has no bare predecessors). Arbitrary true releases/early U; m bare initial pure run as ql. Real z restores in gaps i=0..K. Use fixed price Q=4F+3H'_y(z). At i0, r1,M=m+1,k0, exact Q=45+10m if x-short, 45+43m if x-long. For i≥1, r0,M=m+1_{i≤m},k=i. Then x-short exact Q=−8+6M−27min(M,i), i.e. 6m−2−27i for i≤m, and −8−21m otherwise. x-long Q=−8+15M. These use true caps in each actual restore, not equalized probabilities. x-long total≥45−16>0 since K≤2. x-short K0 positive; K1 and m≥1 total16+16m, m0 total37. K2 and m≥2 total22m−40≥4, m1 total3, m0 total29. All cases are scalar arithmetic of at most two actual slots. Therefore full original Q>0, contradicting both fixed original negative clearances from qr and actual x→y. No assumption root direction per fibre or zero release topology. No all h1 claim.
+
+## B. Two actual zeros form a true chain z1<z2, maximum true deadline b≤5
+Use fixed first actual zero z1 (not whichever zero appears first in an arbitrary order). Since z1<z2, any actual frozen bare word gives true cutoffs a≤b, and real zero gaps 0≤i≤a,i≤j≤b. Let m bare initial run, m≤5 by actual D9 (opposing waist misses roots/other waist as ql plus both zeros and m pure names). Use fixed Q=F+H'_y(z1), measured with k=i (no earlier zero). For x-long color: Q00=19M≥38, Q0j=1+11M≥12 for j>0, Qij=−4+3M≥−4 for i≥1. There are b+1 actual gap0-row slots and ≤b(b+1)/2 later slots, so total≥38+12b−2b(b+1)>0 for b≤5.
+
+For x-short color: Q00=38+7m; Q0j=17+5m if 1≤j≤m, else12+5m. For i≥1, i≤m, Qij=3m−1−9i+3·1_{j≤m}; i>m gives −4−6m. Thus row sums for i≥1 have at most one sign change +→−: normalized by positive row length b−i+1, the correction 3(min(b,m)−i+1)/(b−i+1) for i≤m decreases with i, and base 3m−1−9i decreases. Rows i>m negative. Row0 positive. Consequently actual total over rows i=0..a is at least min(row0, full a=b sum).
+
+Full a=b sum if m≥b: using ∑ (b+1−i)=b(b+1)/2 and ∑i(b+1−i)=b(b+1)(b+2)/6 over i1..b,
+ Qfull=38+7m+b(17+5m)+(3m+2)b(b+1)/2−3b(b+1)(b+2)/2.
+Increasing m, lower at m=b equals38+22b+3b²>0. If m≤b set d=b−m, 0≤d≤5−m. The same full sum from base b=m plus d extra columns and late rows yields
+ Qfull=38+22m+3m²+d(10−7m/2−3m²/2)−(2+3m)d².
+This is concave in d, so min at d0 or d=5−m. Endpoint d0 positive; endpoint b5 is 38−121m/2+27m²−3m³/2. Setting s=m−1∈[−1,4] gives 3−11s+(45/2−3s/2)s². For s≤0 all terms nonnegative with constant3. For s≥0 coefficient ≥33/2; quadratic lower 3−11s+(33/2)s²>0 by discriminant 121−198<0. Therefore all actual a≤b≤5 positive, no per-cap sign table.
+
+Summing real bare words gives full original Q>0, contrary to both fixed original negative clearances. This proves entire genuine h2 chain guard with true later-zero cutoff≤5 (e.g. later zero misses at most5 actual bare names). It permits arbitrary actual early U and heterogeneous caps. It does not infer this cap from h2 chain/D9 alone, nor transfer to h2 antichain by selecting first physical zero; latter needs fixed original labels. No source count or whole zero case claim. 
+
+## C. Two actual incomparable zeros, both true cutoffs≤5 (root + independent PASS)
+Fix actual global strong directions x→y and z→w under NB; qr gives y→z. Use fixed Q=4F+3H'_y(z)+4H'(z<w), H'(z<w)=2Z−3N(z<w). All three fixed original clearances negative under NB. Freeze true bare word, actual z/w cutoffs a,b≤5 with p=min(a,b). Both physical zero orders legal in true weak grids: A z-first 0≤i≤p,i≤j≤b, and B w-first 0≤i≤p,i≤j≤a. In A z rank k=i, H'(z<w)=−Z; in B z rank k=j+1, H'=2Z. All actual Gamma restore weights preserved and summed both literal orders, never selecting which z to compare. As above r=#zero gaps0,M=m+J,m≤5. For each corresponding pair of equal gaps i,j in common square p, write M same in both.
+
+If x-long (y short), F=2Z−3(r+2)^2. In A Q_A=10Z−12(r+2)^2−9N(y<z); B Q_B=22Z−12(r+2)^2−9N(y<z). Exact three pivot kinds:
+ i=j=0: QA=−84+43M≥2, QB=87+109M≥305, summed≥307 (M=m+2).
+ i=0,j>0: QA=−50+23M≥−27, QB=61+65M≥126, summed≥99 (M≥1).
+ i≥1: QA=−40+3M≥−40, QB=56+39M>0, sum≥16.
+Hence paired square reserve≥307+99p. Any extra B columns strictly positive. Extra A columns (if b>p) cost≤(5−p)(27+40p). At p0 this is135<307; for p≥1 quadratic −40p²+173p+135 has universal max 135+173²/160<323<307+99p. Thus total positive for all true caps.
+
+If x-short (y long), F=3(r+2)^2−Z. A QA=12(r+2)^2−2Z−9N(y<z); B QB=12(r+2)^2+10Z−9N(y<z)>0. In A pivot kinds: QA00=30−14M, QA0j=−17−10M for j>0, QAij=−40−6M−27min(M,i) for i≥1. Thus every extra A column j>p is strictly negative; adding up to b=5 can only lower. Extra B helpful. It suffices to show worst true rectangle A p×5 and B p×p nonnegative (in the actual domain a,b≤5; this is scalar comparison on same real integrand bounds, not claiming larger caps are realized). Let total Q(p) for this rectangle. A i0 row gives −133−74m, B00 gives305+70m, so Q(0)=172−4m>0. Exact A incremental row at i=p≥1 and B incremental column at j=p:
+ if p≤m, Arow=−(6−p)(46+6m+27p)−6(m−p+1), Bcol=176+50m+(44+30m)p−27p².
+ if p>m, Arow=−(6−p)(40+33m), Bcol=126+8m+(56+3m)p.
+These follow by the literal J=1_{i≤m}+1_{j≤m}, and B z rank j+1, so truncation min(M,j+1) (e.g. B i0,j≤m gives176+50m−45j; B i≥1,j≤m gives89+30m−27j; if j>m give126+5m at i0,59+3m at i≤m,56+3m at i>m). Hence exact increments
+ Δ_p=−106+8m+(36m−66)p when p≤m;
+ Δ_p=−114−190m+(96+36m)p when p>m.
+No enumeration needed: for actual integer m≥4, first segment Δ increasing, at p1=44m−172≥4; second segment increasing with first index p=m+1 giving36m²−58m−18>0 for m≥2. For m3 first segment Δ=−82+42p negative only p1, so min120 at p1, second positive. For m2 first segment Δ=−90+6p negative through p2, yielding min Q(2)=164−84−78=2, second increasing positive. m1 first step −128 gives40, second segment starts −40 at p2 then all positive, min0. m0 second segment starts−18 at p1 then positive, min154. These are scalar monotonicity ranges at actual small integer m, no cap sign table. Thus every real p∈0..5 has Q(p)≥0. Extra A up to5 only decreases, extra B only increases, so actual both-order sum≥0 in entire guard.
+
+Therefore summing all actual bare literal words produces full original fixed Q≥0, contradicting strict negativity of all three chosen original upper clearances under no-balance. Both actual antichain zeros may have arbitrary genuine heterogeneous upper deadlines; both ≤5 is a true guard, not automatic D9 (each also misses the other zero and two waists, so only ≤6 follows). All no-balance orientations handled by physically naming global strong z→w and x→y once. No native counts. Together with B, entire h2 true cap≤5 actual inner shape covered.
+
+
+Independent audit: all fixed H'_y(z) real cap truncation, actual x-short/long colour used only to evaluate same global F. h1 K≤2 true single zero slots exact. For h2 chain fixed genuine first z1, actual rows i≤a and common later cap≤5; one positive→negative row mean, full rectangle endpoint and continuous concave-in-d bound positive as shown. For h2 antichain, choose true globally strong z→w once; restore both physical zero orders with cap0..p and respective later actual a/b. Exact signed Q uses actual z rank i or j+1, common square/strip matching. x-long paired reserve≥307+99p covers extra A; x-short extra A negative, extra B positive, compare actual domain to larger same signed rectangle (not poset realization) and exact incremental polynomials Δ_p at p≤m and p>m. All true m=0..5 cases by scalar monotone ranges (min0 at m1, p2; enough since original strong price strictly negative). Original global fixed waist directions and actual zero comparisons retained. Real cap≤5 sufficient but not general D9 implies it. No entire h1/h2 or root-size completion, 26/45.
