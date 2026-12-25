@@ -493,3 +493,57 @@ The product tilt need not preserve exact mirror zero, but this controls signed m
 If t fixed and u,n_i,n_j are of order N (common core rank at least cN, total tails at most C N), while rank differences |n_i−n_j|, |a_i|,|a_j| remain bounded, the fixed pair residual E|R_ij|=O(N^{-1}) and |E g_i|=O(N^{-1}). This gives genuinely second-order expected near-mirror/near-equal-width cancellation under actual Gamma fluctuations (each normalized raw fluctuation of order N^{-1/2}); it is stronger than blindly applying E|g|=O(N^{-1/2}) in gb for that pair. The full common intersection necessarily has at least one root with zero left protrusion and one with zero right protrusion, so one must not assert all roots have balanced large protrusions relative to the FULL intersection. Choose any genuinely shared inner interval if seeking this bound for all, or apply only to fixed pairs satisfying the stated ranks. Equal raw lengths across distinct windows are generally not guaranteed by equal ranks. No universal large-Δ or new D9 count claim; this is a precise cross-parameter moment/geometry identity.
 Concrete shared INNER-core family (nonidentical profiles): take E a true chain of 6N−1 labels (sentinels0,6N), fix inner interval ranks [2N,4N]. For t fixed roots and distinct bounded integers s_i, assign actual caps [N−s_i,5N−s_i] (N>max|s_i|). Every interval contains inner core rank2N, has equal total tail rank2N and signed imbalance2s_i, all actual profiles distinct and mutually incomparable; selected misses 4N−1 actual chain labels plus t−1 roots, max degree4N+t−2, width t+1. Thus this true family has O(N^-1) expected residual and signed potential bounds on every fixed pair, without claiming equal raw widths. This explicit family is a demonstration of the near-mirror second-order scale, not a claim no simpler support-overlap theorem applies.
 
+
+
+## Actual fork rank failure and complementary arm/neutral prefix theorems
+
+Companion to global minimal x slot rank mechanism. Assume actual subset M consists of x,y,u,z and B, with true L_x={y,u,z}, y<u,z, u∥z, x below every B, y below every B, x∥y,u,z, no B→L (automatic). If whole P, x,y actual minima. More generally M may be an actual module with identical exterior predecessor/successor sets for every M name: conditional common interval yields uniform internal law and all conclusions transfer; arbitrary outside deadlines do not qualify.
+
+### Exact true fork prefix law (general B)
+
+Fix each actual internal extension σ of B, retaining all true support and internal constraints. Let a(σ) be number of initial B names before first actual successor of z (sentinel |B| if none) and b(σ) similarly before first successor of u. Since y below all M except x, after deleting x it is first. Restore u,z:
+- Both initial before B (i=3 in original L-run including y): exactly one u<z and one z<u, each gives 4 x-slots.
+- u initially, z later (i=2): a positive slots for z; reverse has b positive slots. Each gives 3 x-slots.
+- Both later (i=1): u in positive slots s=1..b, z in 1..a. Each common slot admits two internal orders. Exact C=ab+min(a,b), each placement gives 2 x-slots. No i=0 under y<B.
+
+All formulas use true original total per σ H=8+3(a+b)+2C. Uniform average over σ is legitimate ONLY for unnormalized counts; each probability is ratio of averages. Let A=E a, B'=E b (B' is scalar, not label set), C'=E C. Define t=min(a,b), D=Σ_{s=1}^b (a−s+1)_+, and T=E[t(a−b)]. D counts true u<z paths when both in positive slots (one of two same-slot orders); 2D−C=t(a−b). Then exact Z=8+3(A+B')+2C' after dividing common #σ, and numerators:
+x<y: 2+A+B'+C'
+x<u: 5+2A+3B'+2C'
+x<z: 5+3A+2B'+2C'
+u<z: 4+3A+2 E D.
+All formula counts are original full x-restorations, not conditional unweighted comparison. In particular P(x<y)≤1/2, and the absence of balance there forces C'<2; each x<u,x<z≥1/2 by true L-rank≥2. Their upper-threshold prices 3num−2Z respectively −1+3B'+2C' and −1+3A+2C'. For u<z price is −4+3A−6B'+3T−C'; also 2num−Z=3(A−B')+2T. These are exact candidate criteria for arbitrary true B; not yet a full arbitrary-support theorem. The crucial C'<2 is an actual neutral-prefix budget.
+
+### Pure independent arm theorem, sharp selected-pair Δ14
+
+Let B=U⊔V, sizes m,n≥0. u below all U and incomparable all V; z below all V and incomparable all U. No cross U/V; their internal posets arbitrary. Thus in B word the two actual arms independently shuffle given their internal extensions, and a=initial U-run,b=initial V-run, one zero so C'=T=0. Fixed true arm extensions all have same shuffle counts; multiply by e(U)e(V), preserving exact original law. E a=m/(n+1), E b=n/(m+1) by standard weak compositions or symmetric gaps (the n+1 gaps between V names receive total m U's, each has same average under free shuffle). Thus x<y<1/3, x<u>2/3 iff 3n/(m+1)>1, x<z>2/3 iff 3m/(n+1)>1. If m≥n, P(u<z)≥1/2; to exceed2/3 requires
+D(m,n)=3m/(n+1)−6n/(m+1)>4.
+If n=0, x<u≤2/3 and ≥1/2, done. Otherwise selected-pair failure implies m≤3n−2. D increasing m, decreasing n. At max m=3n−2:
+D≤7−15/(n+1)−2/(3n−1), ≤4 for n≤4 (strict). Thus failure requires n≥5. For m≤12, D≤D(12,5)=6−30/13<4. Hence if maximum actual incomparability degree Δ≤14, some actual x/u, x/z, u/z is balanced: z incomparable to x,u and all U implies m≤Δ−2, dual n≤Δ−2. No finite shape enumeration. This holds arbitrary actual arm internal posets. More generally m,n≤12 directly suffice.
+
+Sharp selected-pair boundary at Δ15: m=13,n=5, both arms actual chains. Then m=3n−2, D=13/2−15/7>4; x<y<1/3, both x<u,x<z>2/3 and u<z>2/3. Actual Δ=15 (z has 15 incomparables, all others no larger). These four candidates are unbalanced; NOT a conjecture counterexample. It demonstrates sharpness of this fixed candidate family, not full balanced pair impossibility.
+
+The earlier Δ3 six-name fork countercontrol m=n=1 gives P(x<y)=3/11, P(x<u)=P(x<z)=15/22, and u,z balanced by exact symmetry. Thus the pure arm transfer also explains why generic one-spectator rank propagation fails but another actual pair can rescue.
+
+### One actual neutral gateway: all-degree complementary theorem
+
+Now let B=U⊔V⊔{w}, m=|U|, n=|V|, both nonempty; same actual internal arm guards as above. The neutral w is incomparable to u,z and every U, is actually above x,y and strictly below every V. No other cross relations. Hence actual B word is free shuffle of an arbitrary true U internal word and the word w followed by true V internal word. All counts depend only m,n and original internal weights cancel.
+
+Set p=(n+1)/(m+n+1), M=m/(n+2). In B word, a=number before first V = 1 plus #U before the second right name (w first in that right sequence), so A=1+2M by uniform weak gaps. b=initial (w,V)-run before first U, B'=(n+1)/(m+1) by same count. C positive exactly when w is first in B, probability p. Then t=1 and a=1+I,b=1+J, where I,J are initial U and V runs after w, one zero. Thus C=2+I+J, t(a−b)=I−J. Taking uniform remaining free shuffle gives
+C'=p[2+m/(n+1)+n/(m+1)]=1+B',
+T=p[m/(n+1)−n/(m+1)].
+These follow by direct algebra and true prefix laws; in particular C'>1 and |T|≤C'.
+
+If x,y balanced, done. Else P(x<y)≤1/2 implies C'<2, hence B'<1 or m>n. Consequently A>B', T>0, so P(u<z)>1/2 by exact fork formula. If u,z balanced, done. Else u<z strong and
+−4+3A−6B'+3T−C' = −1+6M−6B'+3T−C' >0.
+
+Then the fixed actual neutral comparison w<z is balanced. To count its numerator: let r=#U before w in σ; w is B slot position r+1, and a≥r+1 since w before all V. When u initially and z positive, z after w iff its slot is at least r+1; this gives a−r choices (each 3 x-slots). When z initially no success. When both positive, C placements only if w first, so every z positive position is after w (each 2 x-slots). Thus exact numerator N_wz=3E(a−r)+2C'=3(1+M)+2C', since E r=M. Lower threshold:
+3N_wz−Z=−2+3M−3B'+4C'
+> (3/2)(3C'−T−1)>0, by the strong u<z price, |T|≤C', C'>1.
+Upper threshold:
+3N_wz−2Z=−13−3M−6B'+2C'<0 since C'<2.
+Therefore some actual pair x,y, u,z, or w,z is balanced, with NO DEGREE BOUND and arbitrary real internal arms. This is a complete complementary theorem for a single genuine neutral gateway below the entire V arm, no other cross constraints. It is not a theorem for arbitrary neutral support in B.
+
+Concrete D9 obstruction to naively extending pure-arm selected pairs: m=6,n=1, take chains. Actual Δ=9 (z incomparable to x,u,w,U1..U6). A=5,B'=2/7,C'=9/7,T=5/7, exact Z=185/7. Hence P(x<y)=60/185<1/3, P(x<u)=129/185>2/3, P(x<z)=162/185>2/3, P(u<z)=147/185>2/3. Yet P(w<z)=81/185 balanced. This demonstrates why the pure-arm support guard is indispensable and the neutral comparison pays the true deficit. No conjecture counterexample.
+
+All these results preserve genuine original labels, true B words and full x restoration denominators. No isolated chart decides which fixed comparison is chosen; final selection uses the original full probabilities and universal inequalities. No wider-class claim.
+
