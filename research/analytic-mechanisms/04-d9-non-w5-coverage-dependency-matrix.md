@@ -582,3 +582,37 @@ $$(2t-12i-3)(K-i+1)+(6t+9)L+2(\min(D,t)-i+1).$$
 i≥3,t>D时负；t≤D时以 L≤9−t 和关于 i 凸性端点（i3上界−6t²+61t−196，i=t负）得负，所以最大 A2。最后 t≤D 得 $F=(17t-28)K-15t²-24t+25$，t>D 得 $(2t-50)D-2t+25<0$。D≤5 判别式负；D6 晚正总≤57，被真实 t1,u1..3 的储备支付（W<3无债）。**D7 真前缀**：u≤7 时 K9，正 t3..6 价25,49,43,7；u8 时 K8 正总至多11。保留每个实际 t1 donor，丢其他非正，逐 u1..8 总上界 −93,−65,−40,9,52,59,59,−49，前缀全严格（u7 −19，u8 −68）。W 真 cap 选 prefix，Z 较小删正不删 t1。故禁止在原同全 C′ 权下所有指定原强边，不用 Γ 系数表。
 
 原1238 第三槽 20 regular+6 merged，真物理42 chart union 无重复、无 unmerged；**26/79=32.91%**。其他槽仍53组（第一25、第二28）未撤。
+
+## 1244 A4 Slot22 真纯 c/d 首18组；x首40图仅局部严格（未净混合32）
+
+原真实 x,y<z,y<w，c,d 为真零 C-min、与 B 及彼此不比，原固定强 y→x→c→d→w→z，另 a→y。A4 使用同原强方向的替代固定票 $J=S(y,x)+S(x,c)+S(c,d)+S(d,w)$（每个成功+1/失败−2），不需要和旧 weighted J 完全相等，但必须完整原律中统一负。真 post-g prefix Gamma shape limits (4,5,5,4,4,4)，不能当随机连续长度逐点约束。
+
+### 1755 独审的真 head 秩与共有 lemma
+实际 B head ideal I 的内部词由真序给出：xyzw 五词xyzw,xywz,yxzw,yxwz,ywxz；xyw三词；xyz及xy各两；yw,x,y,empty各一。size n、s个真实零在头中，对每真实 B 词，a恢复权在 p 个 B 先于首零时为 p+2，因而 $T_0=n+2,T_1=(n+1)(n+4)/2,T_2=(n+1)(n+2)(n+6)/3$。指定 head B rank r 的零-before-B 数，$B_1=r(r+3)/2$，$B_2=\sum_{p<r}(p+2)(n+r+1-2p)$；因此固定 $S(B_r,zero)=T_s-3B_s$，反向 $3B_s-2T_s$，双零相互交换得 −T2/2。其他端点由实际头尾关系/真外序确定。所得头 rank 配方是整族同一真物理结构，不是 finite shape sign table。令 C,D,W 此时 c,d,w 真连续帽长度；两个自由实际名字的原积分 Q(A,B)（A名先于B名）在 A≤B 时 AB−A²/2，否则 B²/2。无内部固定约束的连续 gap 块用 Gamma Vandermonde 合并，不能越过真实中间 boundary。两个 shared head donor 组的 raw polynomials：
+$$F_1=-415-89D-167C+18W-96CD+90Q(C,D)-35DW+84Q(D,W)-14CW-35CDW+30WQ(C,D)+30CQ(D,W)$$
+为 xyzw+xyz。对 λ xyw+xy，固定实际 z 槽并提相同正因子 $m_z$，因为同槽 n+1 个 z 插位有 $(n+1)(m)_{n+1}/(n+1)!=m(m+1)_n/n!$；真实该 gap shape+1 后帽≤5，raw
+$$F_2=\lambda[-177-48D-57C-45CD+45Q(C,D)]-17W-30DW+54Q(D,W)-9CW-28CDW+24WQ(C,D)+24CQ(D,W).$$
+λ-donor 括号≤−177，故 λ≥1/3 只证1/3。以 cdw 帽序三段独立 Gamma shapes u,v,t，其 F1 矩为
+$$P=t(10u²+25uv+45u+49v+18)-5u³+5u²v-73u²+10uv²+9uv-306u+7v²-64v-415.$$
+其余 cwd=P(u,v,0)−非负项，dcw=P−[99uv+30uvt+15uv²+15u²v+99v+63vt+21v²]，dwc=dcw(u,v,0)−非负项；wcd/wdc 共 t0 项全负、t项负，直接由 raw Q 计算。P关于 t affine；t0 用 $5uv+10v²+9v\le196$ 付 u，t=4−u−v 用 u²系数≤−33 及 $25tv+10v²+45t+9v\le3724/15<306$，余 −42v²+114v−343≤−3719/14。λ1/3 的 cdw 矩
+$$P'=t(8u²+20uv+23u+24v-17)-4u³+4u²v+8uv²-63u²/2-3uv-3v²-159u/2-36v-59.$$
+同六序结构：dcw=P'−[18uv+24uvt+12uv²+12u²v+9v+33vt+6v²]，cwd取t0再扣非负项，dwc从dcw t0扣非负项，wcd/wdc t0共负；s=u+v≤5。t0 的 $-3s²-36s-59+u(8s²+3s-87/2)-u²(12s+63/2)$ 分 s≤2 和≥2 配方≤−9335/888；满 t=5−s 时配 u 后 x=s−5/2 得 $366P'\le144x^4-1056x³-11222x²-432x-13677/4\le-7682x²-432x-13677/4<0$。共享 lemma 皆 strict exact interval identities。
+
+### 1205fr d首25真图与 x首40真图：连续 donor 修复
+真实粗 baseline 固定 z,w 或 y,z,w 的实际槽、实际词，正体积 $\prod T_j^{n_j}/n_j!$；Gamma 真倾斜 shape 为 m_j+n_j。Fubini 保留 baseline 真实权。若 x 实际 allowed [L,S]（含真实 x<z、y<x 限制），c [0,C]，+p 当 x<c 否则−2p，在 c≤S 的正源由真实坐标 swap 合法注入负；剩只能 c>S，正余≤$p(S-L)_+(C-S)_+\le p C²/4$。该论证涵盖真实 z cap 更早与同槽 ties，非按粗 k_x 近似。c,d有 [0,C],[0,D] 时，同样正 c<d 且附加 d<w 或 x<c，可交换 d≤C 的区域（额外条件保持），余≤C(D−C)_+。固定真正 baseline 后，真实不交 gap 和独立（仅 shape 预算）。
+
+standalone x 固定 y,z,w baseline，头−25，c only head 至多−D，d only −10C，双外剩正≤3C(D−C)_+。D>C 时用真不交组均值 a,b,a+b≤7 ⇒总≤−25−10a−b+3ab≤−20。standalone yw 固定 x,z，头−55，其他单头负，双外剩≤4C(D−C)_+，a+b≤6⇒≤−19。x首真实5个 ideal partition (xyzw+xyz)+(xyw+xy)+x 即严格；此40图在混合组中，不净组。
+
+d首真实 partition (xyzw+xyz)+(xy+y)+(x+empty)+xyw+yw。第1块真实 raw −415−167C+18W−14CW，EW≤4 ⇒≤−343。xyw、yw 单块全负。xy+y 固定 z,w 真 baseline，xy: −17−9C；y 的 c-outside +5/-10 由实际交换余≤5C²/4，c-head负可舍。真 C shape s≤6，−17−9s+5s(s+1)/4≤−17。x+empty 固定 y,z,w 真 baseline，x:−25−10C；empty 中 x<y 全负，y<x 真 x 窗 [y,min(xcap,z)]，c-outside +2/−4 用交换余≤C²/2，真 s≤7 ⇒−25−10s+s(s+1)/2≤−25。故 d 首全部原固定 J 严格，供体块真实不交。
+
+### 1437lx c首25真图：三处作者量修复后的完整真实 donor
+c首 partition (xyzw+xyz)+(xyw+xy)+(yw+y)+(x+empty)。前二共享 lemma。yw+y 固定 x,z，yw donor −55−18D，d,w 真实共同区交换（含同槽秩），余只 d早共同帽与 w额外实段，互不交均值 A+B≤6，故 −55−18A+5AB≤−55+12A−5A²≤**−239/5**（纠正上传常数）。最后 x+empty 固定真实 y,z及合法同槽秩，舍 x<y 全负，保留 y<x 的真 interval。若 j_y>k_d，d都在 y 前，d raw total A≤4，合法 x 插入真实总权≤6−A（相异端点 y,z 各额外≤1/2、w自由≤1；共享端点实际 rank 比也不超2）。因此 A≤1 直接负，A≥1 总≤−2A²+13A−37≤−127/8。
+
+否则 R=min(k_d,k_w)≥j_y；P 为 y 前 shape，M 由 y 至 R，B 为 R 后至 w cap，P+M+B≤4。舍 d>R 纯负。W_M 为 M 内合法 w 插入量≥(M+1)/2，W_B 为 B。w,d 都在 M 且 y 后的实际交换，对 x-head 平均−17/2、empty平均−1，后者舍，前者的真实 joint 秩权≥W_M²（同 y-gap 的两个公式 $(m+1)(m+2)/3\ge((m+1)/2)^2$ 与 $(m+2)(m+3)/2\ge[2(m+2)/3]^2$）。d在同 y-gap 但 y 之前，实际已有 r′≤4 名，合法单秩 $(m+r')/(r'+1)\le m/2+\mathbf{4/5}$（纠正3/4）。因此 d-head/earlier d 的 empty x 系数≤2P+M（含−2抵扣），并保留 x-head负−25−P，绝不重复上述交换。w在M 括号
+$$-25-P+(2P+M)Xcap-(17/4)(M+1).$$
+z在M时 Xcap≤M+2，得 $Q_1=M²+2MP-9M/4+3P-117/4\le -983/64$。w beyond R: W_B=B，实际 d insertion weight P+M+2、x≤M+1，括号≤12M−19。正时用 B≤4−P−M，整体≤$(M+1)Q_1/2+(4-P-M)(12M-19)$ affine P，P=4−M负，P0 由 M³≤4M² 配方≤**−490/17**（纠正原常数）。
+z beyond R 时 Xcap≤6−P，$Q_2=-MP+7M/4-2P²+11P-117/4\le-1479/128$。w beyond R 时 W_B≤B+1；d cap P+M+1，x在M/在外的真实插入权上界 M+1/2 和11/2−P−M，分别 d加1或不加。同一 bracket≤$-2P²-2PM+11P+13M-25$。若正，设 S=P+M≤4，合并得
+$$P³/2-41P²/8+P(3S²/2-19S/4+37/4)-97S²/8+305S/4-1117/8.$$
+用 P≤4，S 二次系数 max57/4，双配方≤3249/200−3831/194=−67947/19400。若 bracket非正直接舍，M donor strict。全部真实 y,z 条件纤维严格，真实外层权保持，三个修正确保非有限 sign table。
+
+原 literal Slot22 50组150图独立全部物理唯一。纯c 9组 p1:g12–19,p2:g0；纯d 9组 p2:g1–9，各25图，固定 Slot23/33 原组无 overlap。其余 p0:g0–19、p1:g0–11 的32组**每组实际既含x又含y首图**（合100图、x40 y60）；x部分虽严格，尚未完整 group；y仍待独审。故 **原1244 严格134/166（80.72%）**，Slot22新增18/50，不计局部x。原完整覆盖不变。
