@@ -6411,3 +6411,721 @@ Therefore exact total c-tail/4 at D5 equals
 by square telescoping. If i≤C, Σ A_t a_t=B_C−3i (if i<j use −2(i−1)−1+(C−i)+1[j≤C], if i=j use −2(i−1)+(C−i); both formula). If i>C then both x,z beyond and sum−2B_C. Thus Σ A_t a_t≤B_C−3 in all cases (if i>C B_C=C≥1). Upper polynomial −12 B_C²+140 B_C−264 has max 433/3 over real B_C at35/6, <(126/4)*7=220.5. Hence actual c-tail signed sum ≤4B_D*(433/21)<126B_D. Combine donor−126B_D strict negative. All actual a weight is full original restored multiplicity; same caps and fixed original price. No sign scan. Summing i,j preserves strictness. This covers w-initial x-tail d-tail all c (regardless C≤D or C>D), so subsequent split should treat w-tail residual and not reuse this donor; can retain its explicit reserve (126−1732/21)B_D=(914/21)B_D if needed, only once.
 
 Independent audit: the three true initial c orders have weights 2,3,4. With both c,d inserted in one actual slot, the x<c marginal is uniform across c positions in the fixed x,z word; the c,d comparison is symmetric. Therefore the explicit G_k is exact; its exit loss is at most 7, smaller than 12 A_C. The common telescoping quadratic maximum 433/3 is exact, and the remaining credit is 914 B_D/21. This proves one disjoint literal slab only; do not reuse its paid c0 donor in the complementary slabs. No source retirement.
+
+
+---
+
+# Entire 1252 case2_4: 57/57 original controls retired by one globally fixed unit price
+
+Root and independent full mathematical/whole-source audit accepted. Earlier partial conditional proofs with different prices are retained as lemmas only; they are not aggregated or counted. The new proof uses the single global score J=Syx+Sxc+Scw+Swd+Sdz on five genuine original assumed strong directions (the original weighted score was 2Say+11Syx+10Sxc+9Scw+7Swd+6Sdz). This is a fixed alternate unit score, not an assertion of equality with the old weighted formula. Every actual exterior word and physical flag is included, with the same a restoration multiplicity 2+min(n1,rank_initial(c),rank_initial(d)) and genuine physical Gamma increments. Thus under no-balance the original global J>0 contradicts the proof J≤0 below.
+
+Exact original membership: physical labels x,y,z,w,c,d = 0,1,2,3,4,5; their literal graph is x,y<z, y<w, y<d. Actual c is selected zero-B common minimum, d is selected true y-only B-support common minimum above a,b. All other actual C'' names retained, and a<c,d. All 108 genuine six-name literal orders generated independently from these inequalities exactly match the source member union: 54 ordinary source controls in parts 0,1,2 (20+20+14), 105 distinct physical members, plus three separately denominated unmerged 104325,104352,143502. Exact groups (original part:index, complete member keys):
+
+- 0:0: 102345, 103245, 130245, 012345, 013245
+- 0:1: 102354, 103254, 130254, 012354, 013254
+- 0:2: 102435, 012435
+- 0:3: 102453, 012453
+- 0:4: 102534, 103524, 130524, 012534, 013524
+- 0:5: 102543, 012543
+- 0:6: 103425, 130425, 013425
+- 0:7: 103452, 130452, 013452
+- 0:8: 103542, 130542, 013542
+- 0:9: 104235, 014235
+- 0:10: 104253, 014253
+- 0:11: 104523, 014523
+- 0:12: 104532
+- 0:13: 105234, 105324, 135024, 015234, 015324
+- 0:14: 105243, 015243
+- 0:15: 105342, 135042, 015342
+- 0:16: 105423, 015423
+- 0:17: 105432
+- 0:18: 134025
+- 0:19: 134052
+- 1:0: 134502
+- 1:1: 135402
+- 1:2: 140235, 041235
+- 1:3: 140253, 041253
+- 1:4: 140325
+- 1:5: 140352
+- 1:6: 140523, 041523
+- 1:7: 140532
+- 1:8: 143025
+- 1:9: 143052
+- 1:10: 145023
+- 1:11: 145032, 145302
+- 1:12: 150234, 150324, 153024
+- 1:13: 150243
+- 1:14: 150342, 153042
+- 1:15: 150423
+- 1:16: 150432, 153402
+- 1:17: 154023
+- 1:18: 154032, 154302
+- 1:19: 401235, 410235
+- 2:0: 401253, 410253
+- 2:1: 401325, 410325, 413025
+- 2:2: 401352, 410352, 413052
+- 2:3: 401523, 410523
+- 2:4: 401532, 410532, 413502
+- 2:5: 415023
+- 2:6: 415032, 415302
+- 2:7: 014325
+- 2:8: 014532
+- 2:9: 015432
+- 2:10: 041325
+- 2:11: 041532
+- 2:12: 014352
+- 2:13: 041352
+
+All 57 new controls disjoint from previously accepted case2_1,2_2,2_5,10_5. Source1252 strict now **224/274 (81.75%)**, remaining case2_3 exact50. No new pose-count or width-five claim.
+
+## Definitive whole actual exterior/rank OR
+- y noninitial: c before y or c after y, each fixed-order same-price proof below covers every actual y slot and all feasible cap orders.
+- y initial: use exact corrected flag factorization below. 'c=0' or 'w=0' means sum of the actual initial placements of that label with unchanged outer word and other true flag weights, not a replacement of a physical cap. Combine disjoint flag contributions.
+- Raw c=0 all; c>0,w=0 all. For c,w>0, take c-minimum including ties; otherwise x=0, or c=1 and x>0 forcing d=0. Remaining c≥2 with x,w>0, c not minimum: give d-min ties priority, then W-min ties, then X-min; x≤z makes this exhaustive. D-min uses exact Δw with w0 baseline; W-min uses true double difference Δcw with c0 and c-late/w0 once; X-min is the earlier 1918 exact common shift proof, already included in this chapter (do not repeat/count). All same fixed J, never a conditional choice of pair or price.
+
+## Independent exact initial-flag coefficient derivation
+For each subset L of late labels, enumerate actual first-slot linear orders of its complement, obeying x,y<z,y<w,d, with a-weight 2+min(n1,rank(c),rank(d)). Each allowed first order contributes its weight and the weight times J with each both-late edge initially forward except x<c default reverse for x-late, then add or subtract the appropriate 3 times true failure/success area. Since first orders have at most six marked names this is an exact symbolic prefix sum, not a cutoff-profile sign test. Listed tuples (late free labels, total prefix weight, base signed sum) independently obtained by this rule:
+- x,y initial: (empty,406,-367); (c,84,-147); (w,86,-116); (cw,21,-15); (d,100,-136); (cd,30,-66); (wd,28,-7); (cwd,10,5); (z,136,32); (cz,33,-3); (wz,37,-10); (cwz,11,10); (dz,42,63); (cdz,15,15); (wdz,18,42); (cwdz,8,28).
+- y initial, x,z late fixed actual chain: (empty,24,-18); (c,7,-16); (w,8,-8); (cw,3,-3); (d,9,6); (cd,4,-4); (wd,5,10); (cwd,3,6). This includes all eight c,w,d flags, the x<c correction +3E and d<z correction −3I, with C/W and W/D pair area corrections. Importantly the true I includes subtraction of (D−Z)_+² inside the integrand; all earlier uncorrected D>Z statements are superseded.
+
+## Complete branch derivations
+The following frozen branch developments are included in full; earlier statements 'partial', 'not yet proof', etc. refer to their individual conditional guards while the complete OR above is now signed. The shared inequality sign proofs, not diagnostics or old per-cap coefficient envelopes, bear the result.
+
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_late_c_before_true_prefix_tail_1755
+
+# Case2_4 unit price: y in a genuine noninitial slot, c before y
+
+Use one original fixed price J=Syx+Sxc+Scw+Swd+Sdz, not a chartwise price. This note proves a genuine subfibre of the full actual C″ law, namely y noninitial and c<y. Retain the same original a restoration weights. Do not count whole groups from this partial proof.
+
+Write score J/3 = I(y<x)+[I(x<c)+I(c<w)−1]+[I(w<d)+I(d<z)−1]−4/3. Since y<w,d,z physically, if c<y then middle bracket is I(x<c)−I(c>w)=I(x<c); it vanishes if x>y. Freeze a noninitial y slot r≥1, counting slots from 0. Actual y splits its true Γ spacer into prefix and suffix independent Γ factors; each physical weak-slot ordering is counted once, no artificial equalizing. Prefix has n=r+1 slots 0,...,r (last before y); suffix actual cap shape at most 6−r≤5 for z,d and 5−r≤4 for w,x,c. Since y not initial, d is late, and c before y, original a recovery weight is two plus one extra exactly when x lies in initial slot before c (if x<y); if x>y then c alone on prefix always has weight2. This follows directly from 2+min(n1,rank(c),rank(d)).
+
+## Prefix conditional and mass split
+Let h≤n be actual c prefix cap length (integer slots). If actual x cap reaches beyond y, in the x<y part x can use all n prefix slots. For each c slot s=0,...,h−1, total actual x placement weight is 2(n+1)+1=2n+3, including both physical same-slot orders and the single extra initial x-before-c restoration. Favourable x<c weight is 2(s+1)+1, so conditional P(x<c | x<y,c<y,r)=(h+2)/(2n+3)≤(n+2)/(2n+3)≤4/7 (n≥2). Total prefix factor relative to the x>y part's c-only factor is n+3/2=r+5/2.
+
+If true x cap does not reach beyond y, x>y impossible. The largest P(x<c) is no larger than the one-slot-x bound 3h/(3h+2)≤15/17: for x initial there are 3h favourable restoration weights, plus two for c<x within that slot; adding any x slot k≥1 contributes at most 2 max(h−k,0) favourable and at least 2h total weights, so its ratio ≤1−1/h≤3h/(3h+2). This is a physical rank computation independent of suffix.
+
+In x>y, actual suffix x,z chain volume T=X Z−X²/2, with X≤Z actual clipped length; w,d suffix lengths W,D. In x<y, z free suffix, volume Z. Thus ratio of x>y to x<y true masses is E[W D T]/[(r+5/2)E[W D Z]], under actual suffix Γ law. T≤Z²/2. Multiplying by W D Z is a nonnegative mixture of degree-three monomials in independent Γ gaps, so E[W D Z²]/E[W D Z]≤z+3≤8, where z is raw shape of Z. Hence mass ratio≤8/7, probability p=P(x>y | c<y,r)≤8/15.
+
+## Same-law tail bounds
+For x<y, w,d,z are independent uniform marks on genuine suffix windows after conditioning on the suffix spacings, with common origin. For ordered cap shapes w≤d≤z, actual cap-length ratios W/D and D/Z under the total window-volume tilt W D Z have E(W/D)≥(w+1)/(d+1), E(D/Z)≥(d+1)/(z+1). Indeed condition on total larger length and ratios inside/outside; each remaining genuine prefix length is nondecreasing in the interior Beta ratio, and the smaller compared mark supplies its own size-bias. The directed ascending adjacent probability equals 1−half its expected ratio. Consequently d-band B=P(w<d)+P(d<z)−1≤1−sqrt((w+1)/(z+1))≤1−1/√3<3/7. If either cap pair descends its probability≤1/2, and the other probability≤1−1/6=5/6, so B≤1/3. Equalities handled in either branch.
+
+For x>y, retain actual T=XZ−X²/2, and total tilt W D T. The conditional z density is proportional min(X,t) on [0,Z]; it is stochastically bounded above by the triangular density proportional t, as their density ratio min(X,t)/t is nonincreasing. Thus if D≤Z, failure d≥z is at least D²/(3 Z²), and if D≥Z it is at least 1/3 (uniform d on longer window; E z≤2Z/3). For W≤D≤Z the actual ratio W/D under W D T has mean at least (w+1)/(d+1): given D and all relative internal/external coordinates, X varies nondecreasingly with W/D (regardless whether X≤W, between W,D, or outside D); T increases with X at fixed Z. Likewise the ratio D/Z under W D T has second moment at least (d+2)(d+3)/[(z+2)(z+3)], since W and D contribute ratio² and X is nondecreasing in D/Z at fixed Z. Both statements follow from elementary one-variable monotone covariance under the corresponding Beta law, not an independent-pair assumption.
+
+Therefore two failure probabilities add to at least
+ (w+1)/(2(d+1)) + (d+2)(d+3)/[3(z+2)(z+3)]
+≥ 1/q + (q+1)(q+2)/168, q=d+1∈[2,6].
+The last convex function has f(4)=3/7, derivative f′(4)=1/336, so f(q)≥3/7−2/336=71/168. Thus B≤97/168. If W>D, P(w<d)≤1/2, giving B≤1/2 trivially. If D>Z and W≤D, first failure≥(w+1)/(2(d+1))≥1/6 by same monotone ratio argument with Z either inside or outside D. Caution: for this latter guard T varies also with Z as D-fixed internal ratio; both X≤Z and Z are nondecreasing in W/D under fixed ratios, so T monotone in both. Second failure≥1/3, hence B≤1/2. All bounds are for exact same-law weights within this actual r,c<y split.
+
+## Final unit payment
+If x can extend beyond y, before x contribution to J/3+4/3 is ≤4/7+3/7=1; after x contribution is ≤1+97/168. With p≤8/15, total ≤1+(8/15)(97/168)<4/3. If x cannot extend, total ≤15/17+3/7<4/3. Thus strict J<0 on all actual noninitial y / c<y subfibres, arbitrary compatible actual remaining caps. The same J must cover c>y and y initial before any original source control can retire.
+## Additional donor: y noninitial, x<y<c
+Here I(y<x)=0, I(x<c)=1. a is entirely in original initial hole and its exact restoration factor depends only on prefix x; suffix c,w,d,z are genuine independent common-origin windows conditional on actual suffix spacings, with full volume tilt C W D Z. Original J≤0 follows if the sum of ascending comparisons c<w, w<d, d<z is ≤7/3. In fact uniform stronger bound ≤13/6: if any adjacent cutoff pair is nonincreasing its probability≤1/2 and each other ascending probability≤5/6 (same size-biased Beta ratio, raw larger shape≤5). If all ascending, sum≤3−(3/2)((c+1)/(z+1))^(1/3)≤3−(3/2)(1/3)^(1/3)<13/6, by product telescope and AM-GM. Thus J≤−1/2 times actual total mass throughout x<y<c. This is an actual same-law donor for later x>y,c>y work, not a whole-source group claim.
+## Sharpened all-order donor via three-step log-window path
+For four independent suffix marks with common origin and arbitrary positive lengths, write m(i,j)=2P(i<j|lengths)−1=sgn(log(j/i))(1−exp(−|log(j/i)|)). Put L=log(max/min). For a path of three steps, m sum≤3(1−e^(−L/3)). If all increase, concavity of 1−e^(−t) and total displacement≤L. If two rises/one fall of size s≤L, positive total≤L+s, hence m sum≤1+e^(−s)−2e^(−(L+s)/2), decreasing on [0,L], bounded by 2(1−e^(−L/2))≤3(1−e^(−L/3)). If at most one rise, trivial. This is deterministic, independent of chart ordering. Under true full C W D Z tilt, ratio U=min/max has E U^(1/3)≥ Beta(a+1,b−a) fractional moment, since the minimum length supplies size-bias and other actual prefix lengths are nondecreasing in U after conditioning on relative interior/exterior proportions. Worst actual raw a≥1,b≤5 yields Beta(2,4), E U^(1/3)=9720/14560>2/3 (if a=b ratio1). Thus expected three ascents<2, and x<y<c donor actually has J<−1 times its true total mass. This theorem holds uniformly for arbitrary cap-order paths of three independent common-origin windows with the stated shape bound.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_late_c_after_all_order_log_Beta_donor_1755
+
+# Case2_4 same fixed unit J: all y noninitial c>y, including last r=1 nonmonotone
+
+One fixed original J=Syx+Sxc+Scw+Swd+Sdz. Freeze actual noninitial y slot r_y≥1 and c>y. If x cannot reach after y, previous donor closes. Otherwise actual before x mass B=n′ E[C W D Z], n′=r_y+3/2≥5/2, and actual after x mass A=E[C W D T], T=XZ−X²/2, X≤Z. True raw suffix shapes≤5. Need one common bound paying any after cost by before donor.
+
+## Exact before donor ≥21/16 per actual mass
+The before x<y<c score is −5/2+(3/2) times three-step m-path over c,w,d,z, under actual free product tilt CW DZ. Deterministic short path sorting lemma (≤4 edges) applies. At adjacent sorted raw caps a<b, true Beta stick mean ratio under this product is (a+K)/(b+K), K cumulative free marks. Total raw gap budget≤4, at most3 distinct positive gaps. Sorted m-sum≤19/24: single gap≤4/6; two gaps total4 give g/(g+2)+(4−g)/7 ≤13/7−2√(2/7)<19/24 (smaller total improves). Three gaps total≤4, all unit or one extra unit; unit sum71/105, extra unit in first or second gives 19/24, extra third gives 47/60<19/24. This is abstract integer gap budget, not profile signs. Thus before score ≤−21/16 B.
+
+## Free-product effective lengths, exact chain tilt perturbation
+Let A1=E[CW D XZ], A2=E[CW D X²] and t=A2/A1. (Use t for ratio, distinct from y slot.) A=A1(1−t/2). Under A1 pure product tilt all actual nested cap ratios are independent Beta sticks, with mean stick (a+K)/(b+K), actual cumulative number of marks K. Thus every *free* common-origin comparison m=2p−1 averaged under this tilt is exactly m on a deterministic effective length vector h, since expected ratios across several sticks multiply. Effective smallest/largest ratio u≥1/3, and endpoint t=h_X/h_Z≥u, because each K≥1 and max raw shape≤5.
+
+Replacing XZ by X² shifts one true mark from Z to X, increasing K by 1 only for actual adjacent cap gaps between X,Z. Hence corresponding stick means increase by Δ=g/[(b+K)(b+K+1)], g=b−a≥1, and elsewhere unchanged. On any actual four-edge path, positive directed edges cross any given sorted gap upward at most twice (each re-cross requires an intervening downward edge); for one upward edge the increase in product of sticks is no more than sum of their individual increases, since all factors in [0,1]. Downward edge differences of m have nonpositive sign. Therefore the path m-sum R2 under A2 satisfies R1−R2≤D*:=2∑Δ. For each gap t_i=b+K≥3, Δ≤(1−ρ_i)/4, ρ_i=(a+K)/(b+K). Thus D*≤−(1/2)log t≤(1−t)/(2t) (log elementary and t=product of affected sticks). Actual weighted free m-path under chain T is
+R_T=(R1−t R2/2)/(1−t/2)≤R1+t D*/(2−t).
+This is exact signed-product identity, not an assumption that pair law remains independent under T.
+
+## Endpoint-dependent deterministic four-step path bound
+For any deterministic lengths in a range ratio u=min/max, endpoints X≤Z ratio t=X/Z, write L=−log u, V=−log t and f(s)=1−e^(−s) for increasing log steps. A path with four edges has
+R1≤max{4(1−t^(1/4)), 2+u−3(tu)^(1/3)}.
+Proof: all increasing by concavity and net V. Three rises one fall s∈[0,L], positive total V+s, so bound 2+e^(−s)−3(t e^(−s))^(1/3). Its derivative switches at most once from negative to positive, thus max at endpoints; s=0 first term dominated by four-step concavity. Two rises and at most two falls, total descent n≤2L. For n≤L, sum costs of descents≥1−e^(−n); for n≥L, at least (1−u)+(1−e^(−(n−L))) (concavity minimum achieved by concentrating descent into one step up to L). Positive total V+n gives bound for n≤L of 1+e^(−n)−2 sqrt(t e^(−n)), max at endpoints; n≥L gives u+s−2 sqrt(tus) with s=e^(−(n−L))∈[u,1], convex in sqrt(s), max at s=1 because compare s=u giving 2u−2u sqrt(t) ≤ u+1−2 sqrt(tu). The n=L endpoint bound 1+u−2 sqrt(tu) is dominated by 2+u−3(tu)^(1/3), since 1−3q²+2q³=(1−q)²(1+2q)≥0 for q=(tu)^(1/6). If ≤1 rise, negative total n≤L (net nonnegative and rise≤L), gives score ≤1−t, already dominated. Zero steps can be counted as zero rises/falls. Finally u≤t≤1, function 2+u−3(tu)^(1/3) decreases in u on [0,t], so use u≥1/3 to get
+R1≤max{4(1−t^(1/4)), 7/3−3(t/3)^(1/3)}.
+
+## Actual x<z endpoint corrections
+Conditional on actual spacings, imposing x<z increases only x<c and d<z along original path. Write v=X/Z, k=1−v/2. First increase ≤3v/(32k) as in previous aligned note (all C positions). Last increase ≤ v(1/2−sqrt(v/6))/k for v≤2/3, and ≤3vk/8 for v≥2/3 if D≤Z. If D≥Z, actual increase E(z)/D−Z/(2D) bounded by the D=Z case, so same global bounds. For v≤2/3, D≥X formula maximized by AM-GM and D≤X formula max at boundary as previous; for v≥2/3 use triangular quadratic maximizer. Thus combined δ satisfies
+kδ≤P(v)+1/100, P(v)=15v/32−3v²/8+3v³/32.
+For high v exactly P(v), from 3v/32+3v k²/8. For low v difference upper =v(1/8−sqrt(v/6)+3v/8−3v²/32). Put s=sqrt(v); 1/sqrt6>2/5. If s≤1/2, use 3s²/8≤3s/16: upper s²(1/8−17s/80) has global maximum 4(1/8)^3/[27(17/80)^2]<1/100. If 1/2≤s≤sqrt(2/3), g(s)=1/8−2s/5+3s²/8−3s⁴/32 convex (g″≥0), endpoints both <.013. At high endpoint g≤1/8+.25−1/24−(2/5)√(2/3)=1/3−(2/5)√(2/3)<.013 by squaring; low endpoint direct. Thus s²g≤(2/3).013<.01. Polynomial P concave on [0,1], so actual A1-weighted endpoint correction E[kδ]≤P(E v)+.01=P(t)+.01 by Jensen; no equalization of individual spacings.
+
+## One universal scalar payment
+A1/B=E_{free CW DZ} X/n′ ≤ t E_{free CW DZ} Z/n′ ≤9t/(5/2). First inequality is Cauchy E(X²/Z) E Z≥(E X)², because t=E(X²/Z)/E X under free CW DZ law; second Z shape≤5 and product tilt degree4. Actual after unnormalized score/A1 is at most
+(1−t/2)(−1+1.5 R1)+.75t D*+3[P(t)+.01].
+With D*≤(1−t)/(2t), and either R1 branch above, total after debt/B is at most
+Q(t)= (18/5)t[(1−t/2)(−1+1.5R1)+3(1−t)/8+3(P(t)+.01)].
+If bracket negative there is no debt, otherwise multiply A1/B upper safely. We prove Q(t)<21/16 uniformly t∈[1/3,1] by one scalar chord argument.
+
+For first branch −1+1.5R1=5−6 t^(1/4), replace concave fourth root by rational lower chords between t=1/3,1/2,3/4,1 with values .759,.840,.930,1 (all below actual roots by fourth powers). For second branch 5/2−(9/2)(t/3)^(1/3), lower cube-root chords at same breakpoints with values .480,.550,.629,.693 (all below actual roots by cubes). Each yields an upper quartic q(t)=b1 t+b2 t²+b3 t³+1.0125t⁴. Coefficients b1,b2,b3:
+first branch three intervals: (6.5628,−9.3375,1.1988), (5.202,−5.9355,−.162), (3.906,−3.5595,−1.026);
+second branch: (4.95,−4.8375,−.648), (4.1076,−2.7315,−1.4904), (3.3786,−1.395,−1.9764).
+All exact rationals. General second derivative is convex quadratic in t (leading positive); on each stated interval both endpoint second derivatives strictly negative (first branch maxima −12,−5,−1; second −8,−5,−2 as conservative bounds), hence q concave. First branch later two intervals derivative already negative at left (−.34875,−1.45603125), q≤left values1.16015625,.814798828125. First branch first interval tangent at midpoint5/12 gives q<1.231 and |q′|<.302, so q≤1.231+.302/12<1.257. Second branch first interval derivative at right positive .13275, q≤right1.24790625. Second branch last interval derivative at left negative −.34048125, q≤left1.235830078125. Second branch middle tangent at5/8 gives q<1.291 and |q′|<.065, so q≤1.291+.065/8<1.30. Every bound <21/16. This is one common one-variable inequality from rational chords and concavity; no cutoff-shape sign check.
+
+Thus after total debt strictly smaller than 21/16 times actual before mass. Same original J negative across full genuine x-before and x-after inside any true y noninitial c>y fibre, arbitrary cap orders including previous r1 remainder. Combine noninitial c<y proof to cover all y noninitial. Only y-initial simultaneous c,w>0 remains in original source. No count until full OR.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_late_aligned_suffix_payment_1755
+
+# Case2_4 same unit price: noninitial y, c>y, monotone suffix caps
+
+Same actual original J=Syx+Sxc+Scw+Swd+Sdz. This is a further conditional subfibre proof, no whole group count. Freeze actual y noninitial gap r≥1 and take true c>y (and w,d,z>y). If x never reaches y then the x<y<c donor already closes. Otherwise prefix x<y actual weight relative to x>y is n′=r+3/2≥5/2 (each of r+1 genuine prefix slots contributes weight2, with one additional a restoration in original initial slot). The actual suffix Γ gaps are independent from this prefix and all five suffix cap lengths X,C,W,D,Z start at y; this note assumes actual ordered cap lengths X≤C≤W≤D≤Z. Shape z≤6−r≤5. Prefix x<y<c actual volume n′ E[C W D Z], its J is strictly smaller than minus this volume, by the already proved arbitrary-order 3-step common-origin log-window donor (same true Γ law).
+
+For x>y, conditional on real suffix spacings the free independent comparison probabilities (before imposing actual x<z) have m=2p−1; since window lengths along path x,c,w,d,z are nondecreasing, their m-sum≤4(1−v^(1/4)), v=X/Z, by AM-GM on four ratios whose product is v. Imposing x<z leaves the two interior comparisons unchanged conditional on spacings; increases the first and last probabilities by at most δ(v). Exact x,z chain volume T=XZ−X²/2=Z²v(1−v/2). Write k=1−v/2.
+
+For first comparison x<c, conditional x density proportional Z−t on [0,X]. Actual C≥X, so its probability increase over independent free x is exactly v X/(12 C k)≤v/(12k); the more generous all-C bound 3v/(32k) follows from maximizing s/4−s²/6 over s∈[0,1] if C≤X (where s=C/X). For last comparison d<z, z density proportional min(X,t). If D≤X, with s=D/X its increase is v(s/2−s²/(6k))≤3vk/8. If X≤D≤Z, with u=D/Z its increase is v(1/2−u/4−v/(6u))/k. For v≤2/3 this is ≤v(1/2−sqrt(v/6))/k by AM-GM; it also dominates the maximum for D≤X in that range, as the latter is attained at D=X (s≤1, vertex≥1). For v≥2/3 the maximum in u≥v is at u=v, which is bounded by 3vk/8 as above. Hence
+δ(v)≤ v(19/32−sqrt(v/6))/k for 0<v≤2/3,
+δ(v)≤ 3v/(32k)+3vk/8 for 2/3≤v≤1.
+For v≥1/10, δ(v)≤v/2: in the first range the squared inequality v/6−(3/32+v/4)²≥0 is concave in v and positive at 1/10,2/3; second range 3/(32k)+3k/8≤1/2 by convexity on k∈[1/2,2/3]. For v≤1/10, δ(v)≤5v/8 using 19/(32 k)≤5/8.
+
+Consequently after-x unnormalized score conditional on actual spacings is at most C W D Z² q(v), where q(v)=v k[5−6v^(1/4)+3δ(v)]. This follows J=3(1+four comparison probabilities)−10, i.e. 3/2 m-sum−1 on the four edge path after y. Uniformly q(v)≤5/18:
+* v≤1/10: v(5−6v^(1/4)) increasing there (derivative 5−(15/2)v^(1/4)>0), base positive. Since (1/10)^(1/4)>1/2, q≤1/5+15/800=7/32<5/18.
+* v≥1/10: put t=v^(1/4)∈(0,1]. Upper q=t⁴(1−t⁴/2)(5−6t+3t⁴/2)=5t⁴−6t⁵−t⁸+3t⁹−3t¹²/4. Set s=1/t−1≥0. Exactly 36(5/18−q)(1+s)^12 =
+1+12s+48s²−284s³−54s⁴+2376s⁵+5712s⁶+6696s⁷+4770s⁸+2200s⁹+660s¹⁰+120s¹¹+10s¹².
+The only negative block is s²[48−284s−54s²+2376s³]. Split bracket as (44−284s+2100s³)+(4−54s²+276s³). First cubic minimum occurs at s=sqrt(284/6300), with loss (2/3)284 sqrt(284/6300)<44 by squaring. Second loss maximum 4·54³/(27·276²)<4 by differentiating one cubic. Thus entire identity strictly positive; this is one common univariate inequality, no finite shape or endpoint sign table.
+
+Finally, under C W D Z volume tilt, E[C W D Z²]/E[C W D Z]≤z+4≤9 by nonnegative mixture of degree-four monomials in true suffix Γ gaps. Total after-x J ≤(5/18)9 E[C W D Z] = (5/2)E[C W D Z] ≤n′ E[C W D Z]. The genuine before-x donor is strictly less than minus n′ times this volume. Thus same J strictly negative across both true x sides for the monotone actual suffix cap guard. All original weights retained; remaining nonmonotone suffix and y-initial cases still required.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_late_r_ge2_all_suffix_order_1755
+
+# Case2_4 same unit price: all c>y suffix orders when y slot r≥2
+
+Retain original J=Syx+Sxc+Scw+Swd+Sdz. Freeze actual y noninitial gap r≥2, actual c>y. Prefix x<y<c donor if x cap reaches beyond y has true multiplicity n′=r+3/2. Suffix windows X,C,W,D,Z are true common-origin after y, raw shapes≤6−r. If x cannot reach after y, previous donor closes outright. Otherwise true before mass B=n′ E[C W D Z] and after mass A=E[C W D T], T=XZ−X²/2, X≤Z. Thus A/B ≤(z+4)/(2n′)≤8/7 if r≥2, ≤7/9 if r≥3. Actual Γ weights are nonnegative monomial volume mixtures as before.
+
+## Short-path sorted maximum (deterministic)
+For positive ordinary window lengths m(a,b)=sgn(log(b/a))(1−exp(−|log(b/a)|)). Any path with ≤4 edges has m-sum bounded by sorted ascending path on same vertices. Refining an ascending edge by intermediate lengths increases m by the product of the two fractional slips. With three rises and one fall, one increasing run has ≤1 edge. If short first run a<b then next starts d<b, m(a,b)−m(d,b)≤0 if a≥d, else ≤m(a,d) because (d−a)/b≤(d−a)/d. Thus discard that short run's high endpoint, retain a if needed and insert all discarded vertices into sorted path. Symmetric short final run: m(d,e)−m(d,b)≤0 if e≤b, else ≤m(b,e). For two separated rises, intervening monotone fall costs at least the direct fall by ascending refinement; apply same two-run argument, discard any leading/trailing negative edges. Two adjacent rises or ≤1 rise trivial. No finite path table. Bound is not asserted for longer paths (two repeated 1,2,4 increasing runs show failure at 5 edges).
+
+## Actual Γ tilt and adjacent sorted m
+For an adjacent distinct raw cap pair a<b, condition on larger Γ length and all relative inner/outer proportions; ratio R=L_a/L_b starts Beta(a,b−a). In before free four-mark tilt C W D Z, exponent K≥1 is true number marks at/below smaller cap. Thus E R=(a+K)/(b+K), and ascending m expectation g/(b+K), g=b−a. In after law C W D T, if both chain marks X,Z are on same side of this adjacent gap, T scales as R² or not at all, giving corresponding total exponent K equal to actual number of five labels at/below smaller cap. If X≤L_a<L_b≤Z (one chain mark on each side), T has R factor times (1−κ R) with 0≤κ≤1/2: X proportional R and Z fixed. Actual tilted ratio is then Beta(q,g) with q=a+K, t=q+g=b+K, further tilted by (1−κR). Exact E R= q/t − κ Var(R)/(1−κ q/t)≥ q/t−Var(R)/(2−q/t). Hence every adjacent ascending m expectation in after law is bounded by
+g/t [1+ q/((t+1)(2t−q))] ≤ g/t [1+(t−1)/(t+1)²] ≤ (9/8)g/t
+since integer g≥1, t≥3. The same bound covers pure Beta cases (without correction). For j-th actual adjacent gap K≥j and smallest raw cap≥1, so t≥1+(g_1+...+g_j)+j. This only uses actual capacity, not a cap-order-dependent score.
+
+For raw max≤4, total gap budget≤3. For before free law sorted sum≤17/25: with one gap≤3/5; two positive gaps g1+g2≤3 give ≤2/3 (if sum3, g1 either1 or2, bounds 1/3+2/6 or 2/4+1/6; smaller total decreases), three gaps all1 give 1/3+1/5+1/7=71/105<17/25. These are the possible abstract *gap counts* by total capacity, not finite profile signs. In after law, one/two-gap cases multiply upper by9/8, so ≤3/4. Three-gap case all1, t≥3,5,7 and factor (t−1)/(t+1)² decreases for t≥3, giving bound 3/8+2/9+5/32<19/25. Thus sorted m-sum≤19/25 under exact after law. For raw max≤3 total gaps≤2, after bound ≤2/3: one gap ≤(9/8)(2/4)=9/16; two unit gaps ≤3/8+2/9<2/3.
+
+## Same-law chain endpoint corrections and payment
+At fixed actual suffix lengths, imposing X<Z only shifts endpoint x,c and d,z probabilities, leaving other two independent. For any actual C,D (now no alignment!), first probability increase at most 3/16: when C≤X exact correction (v/k)(s/4−s²/6) with v=X/Z≤1, k=1−v/2, s=C/X; if C≥X correction vX/(12Ck). Last correction for D≤Z is as in aligned suffix note (≤3/16, either s or u expression, or directly triangular domination: conditional z density min(X,t) is dominated by triangular, so increase over free z bounded by max_{D/Z≤1} u/2−u²/3=3/16). If D≥Z, correction ≤(2Z/3−Z/2)/D≤1/6 by same domination. Thus total increase≤3/8 under full actual T law. Combined after J/mass≤−1+(3/2)E[m_free path]+3(3/8), using same actual law and sorted upper.
+
+For r≥2, before x<y<c J/B=−5/2+(3/2)E[m(c,w)+m(w,d)+m(d,z)]≤−5/2+(3/2)(17/25)=−37/25. After J/A≤−1+(3/2)(19/25)+9/8=253/200. Weighted after debt≤(8/7)(253/200)B=253/175 B<37/25 B. For r≥3 additionally after≤9/8 and A/B≤7/9, debt≤7/8 B, paid by already proved strict >1B prefix donor. Hence same original unit J strictly negative for every actual noninitial y slot r≥2 and c>y, arbitrary actual suffix cap orders. Together with prior c<y proof, all such r≥2 actual y slots closed; r=1 nonmonotone and y initial remain. No source count until full same-law OR.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_initial_exact_flag_factorization_1755
+
+# Case2_4 unit score exact y-initial prefix factorization (not yet proof)
+
+Fix y in genuine first C″ slot and split x actual initial vs late; unlike splitting c before/after y, the latter may have positive individual unit scores and cannot be certified separately by local prices. True c,w,d,z initial flag sums include one negative-a position and actual legal positive-a restoration ranks. Use V_word=2+min(rank_initial(c),rank_initial(d),n1), and actual original fixed J=Syx+Sxc+Scw+Swd+Sdz only.
+
+For actual physical late lengths C,W,D,Z (after first spacer), set F(A,B)=∫_[0,A]×[0,B] 1_{a≥b}, i.e. A²/2 if A≤B and AB−B²/2 otherwise. This is actual failure area, no normalized/independent outer assumption.
+
+For both x,y initial, true flag table from original replay receipt gives exact full polynomial
+J0=28CWDZ+42WDZ+15CDZ+63DZ+10CWZ−10WZ−3CZ+32Z+5CWD−7WD−66CD−136D−15CW−116W−147C−367
+−(24DZ+33Z+30D+63)F(C,W)
+−(24CZ+54Z+30C+84)F(W,D)
+−(24CW+54W+45C+126)F(D,Z).
+This comes from treating each both-late adjacent comparison as success1 in its mask's baseline and subtracting 3 times the actual failure area with exact V and other late products. The flags' fixed early counts are the prior exact actual rank table (16 rows), not sign conditions.
+
+If x late, actual x,z chain length X≤Z; y stays initial. Put T=XZ−X²/2, E=∫_0^X (C−t)_+(Z−t)dt, I=∫_0^X (D−t)_+²/2 dt. Eight c,w,d initial flags yield exact
+J1=T B+3 E K−3 I L,
+B=6CWD+10WD−4CD+6D−3CW−8W−16C−18 −9(D+1)F(C,W)−(9C+15)F(W,D),
+K=3WD+4D+3W+7,
+L=3CW+5W+4C+9.
+Base Syx+Sxc+Sdz cancels for xlate (1−2+1=0) before corrections E,I. The true total y-initial coefficient is E_Γ[J0+J1] with actual Γ gaps and actual raw shape limits x,w,c≤4,z,d≤5. All flag weights already include original a restoration; E_Γ uses true late simplex factorials. This exact common formula is a reduction interface; no mathematical grade until uniform sign shown. Diagnostics show J0 always negative but J1 can positive, so true same-law payment is necessary.
+## Important corrected I (literal independent replay)
+For D>Z the upper z integration cap matters. Exact I=1/2∫_0^X[(D−t)_+²−(D−Z)_+²]dt, not just the first term. Thus when D>Z (and X≤Z), add +3 X(D−Z)² L/2 to the stated J1 polynomial. All D≤Z expressions unchanged. Literal raw slot replay at [x,c,w,d,z]=[1,0,0,2,1] gives J1=−48 rather than the uncorrected −75; correction +27. Independent full y-initial diagnostic replay discrepancy was exclusively D>Z. Use corrected I everywhere.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_initial_Czero_monotone_WDZ_joint_1755
+
+# Case2_4 same unit J, y-initial c=0, actual w≤d≤z
+
+Same genuine initial J0+J1 factorization and exact a weights. c=0 (true zero marker necessarily initial), raw w,d,z≤4,5,5 and x≤min(4,z). Assume actual w≤d≤z, no restriction on actual relative x except x≤z. Physical total polynomial is obtained from
+J0=42WDZ+63DZ−10WZ+32Z−7WD−136D−116W−367−(54Z+84)W²/2−(54W+126)D²/2;
+J1=(XZ−X²/2)(10WD+6D−8W−18−7.5W²)−3(5W+9)I,
+I=(D²X−DX²)/2+X³/6 if X≤D, D³/6 if X≥D.
+True nested Gamma transform: for sorted raw shapes t_i, E∏L_i^{e_i}=∏(t_i+sum_{j<i}e_j)_{e_i}. Hence total expectation affine in raw z as largest shape. Bound endpoints z=5 or z=max(x,d). Three actual cap ranges X≤W≤D, W≤X≤D, W≤D≤X. Use p,a,b≥0 as smallest raw cap, then successive differences, so p+a+b≤5 (≤4 if X largest). The following are common polynomial group bounds after substitution, all omitted terms explicitly nonpositive. The assertions are for polynomials, not per-profile signs.
+
+## I. X≤W≤D, p=x,a=w−x,b=d−w
+z=5: positive terms 179b+5a+80ab+139.5pb; retained negative terms −207−63b²−88a²−27ab²−97.5p−48pb²−84.75p². Remaining terms nonpositive. b-only square ≤−207+179²/252<0. a linear bracket 5+80b−27b²≤5+80²/108<88, hence a term nonpositive for integer a≥0. p bracket −97.5+139.5b−48b²<4, paid by −84.75p² for integer p≥0.
+z=d: only positive terms ab+15ab²+3a²b+10pb²+2.5pab²+2.5p²b². Retain −367−303a−95a²−330.5p−268.75pa−134.25p². If a≥1 then b≤4 so ab+15ab²≤244a and 3a²b≤15a²; if p≥1 then b≤4 so 10pb²≤160p, 2.5pab²≤40pa and 2.5p²b²≤40p². All paid.
+
+## II. W≤X≤D, p=w,a=x−w,b=d−x
+z=5: positives 179b+107a+139.5pb+209.25pa. Retain b-only −207−63b²; a-only −34.5a²−7.5a³−114ab; p-only −97.5p−48pb²−84.75p²−35.5p²b−33p³; cross −32.25p²a−6.75pa²−18.75p²a²−15p³a−7.5pa³−52pab. All other terms nonpositive.
+If p≥1, pa block excluding −52pab is bounded by p f(a), f(a)=162a−25.5a²−7.5a³. Uniform f(a)≤178: a≤1 immediate; [1,2] by concave tangent at 3/2, f(3/2)=160.3125, f′=34.875; a≥2 by tangent at 2, f=162,f′=−30. For b=0, p bracket ≤−97.5+178−84.75−33<0; a-only positive part ≤107²/138<83, paid by −207.
+For b≥1, use −52pab so f≤110a−25.5a²≤110²/102<119; p-only first bracket ≤4 as in I, and −84.75p²−35.5p²b−33p³ pay. Also a-only term ≤0 (−114ab cancels 107a), b-only square negative. If p=0 just omit p block.
+z=d: only positives 10pb²+30.5pab+2.5pab²+17.75pa²+7.5pa²b+2.5pa³+2.5p²b²+7.5p²ab+3.75p²a². For p≥1, s=a+b≤4. Linear p positive part ≤p(17.75s²+2.5s³), with actual negative −29.25pa−34.5pb giving upper p(17.75s²+2.5s³−29.25s)≤327p<330.5p (convex function endpoint). Quadratic p positives ≤3.75p²s²≤60p²<134.25p². Retain −367−330.5p−134.25p². All paid.
+
+## III. W≤D≤X, p=w,a=d−w,b=x−d, p+a+b≤4
+z=5: positives 9b²+107a+51ab+20.75pb+209.25pa+48.5pab+13.25p²b. Retain −207−99b−34.5a²−7.5a³; p-only −97.5p−84.75p²−33p³; mixed −32.25p²a−6.75pa²−18.75p²a²−15p³a−7.5pa³−5pab²−10pa²b−12.5p²ab. Other coefficients nonpositive.
+For b=0, II z=5 b=0 bound identical. For b≥1, if a=0 all p terms nonpositive by b≤4. If p=0, b-only plus 51ab bounded by b(105−42b)≤66 via a+b≤4; a-only ≤83, paid by −207. If p,a,b all positive integers, a+b≤3. pa block divided by p ≤ a[162−25.5a−7.5a²+b(36−5b−10a)] by p≥1. If a=1 then b≤2 gives ≤161; if a≥2 then actual a=2,b=1 gives ≤184. Thus block ≤184p. p-only remaining per p ≤−97.5+20.75b−84.75p+13.25pb−33p²≤−56−58.25−33 (b≤2), net≤36.75p≤73.5 (p≤2). Remaining b+ab ≤b(54−42b)≤12 for integer b≥1, a-only≤83, paid together by −207.
+z=x: positives b23+54ab+3ab²+6a²b+53.25pb+.25pb²+73.5pab+5pab²+17.75pa²+10pa²b+2.5pa³+21.75p²b+1.25p²b²+12.5p²ab+3.75p²a²+2.5p³b. Retain −367−9b²−116a−13.5a²−1.5a³−330.5p−29.25pa−134.25p²−25p³. If p≥1 then a+b≤3; after −29.25pa the linear p positive bracket increases in b, set b=3−a, giving exactly 162+181.5a−55.5a²−2.5a³≤162+181.5²/222<330.5. Quadratic p positive bracket ≤21.75s+6.25s²≤121.5<134.25, s=a+b. Cubic p positive ≤7.5p³<25p³. Remaining b23−9b²≤23²/36<15; if a≥1, b≤3 and remaining a bracket ≤−116+162+27+18a−13.5a−1.5a²=73+4.5a−1.5a²≤77, times a≤4 gives≤308. Thus negative constant pays. If p=0 or a=0 just omit corresponding block.
+
+All estimates use actual raw ordering, single shared Γ moment identity, true initial flag weights and same unit score. No whole-source count; still need c=0 nonmonotone W,D,Z and all c>0 branches.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_initial_Czero_nonmonotone_complete_1755
+
+# Case2_4 y-initial c=0: remaining actual W,D,Z orders, complete joint J
+
+Same fixed unit J and true a restoration. Combine aligned W≤D≤Z note. For nonmonotone orders use exact common physical polynomial J0+J1 as in flag factorization, with c=0,
+J0 baseline 42WDZ+63DZ−10WZ+32Z−7WD−136D−116W−367 −(54Z+84)F(W,D)−(54W+126)F(D,Z),
+J1=(XZ−X²/2)(10WD+6D−8W−18−15F(W,D))−3(5W+9)I.
+Here F and I exact actual piecewise integrals. Sort actual cutoff lengths among X,W,D,Z; X≤Z always. Substitute raw smallest p then successive differences a,b,h≥0 (p+a+b+h≤5). Use exact nested Gamma moment ∏(t_i+previous exponent)_{e_i} in each order. This gives degree≤4 polynomial. Below group its entire positive coefficient part and enough displayed negative terms; undisplayed terms are nonpositive. Thus no per-profile sign table: actual cutoff position OR and shared algebraic sign bounds only.
+
+1. Order X W Z D: entire positive part ab+15ab²+3a²b+10pb²+2.5pab²+2.5p²b². Retain −367−303a−95a²−330.5p−268.75pa−134.25p². Identical payment as first aligned endpoint (a or p positive implies b≤4), extra h only nonpositive.
+2. Order W X Z D: entire positive part 10pb²+30.5pab+2.5pab²+17.75pa²+7.5pa²b+2.5pa³+2.5p²b²+7.5p²ab+3.75p²a². Retain −367−29.25pa−34.5pb−330.5p−134.25p². Exactly second aligned endpoint proof using s=a+b≤4 if p≥1; extra h nonpositive.
+3. Order X D W Z: entire positive part h(32+68a+15a²+53p+35.5pa+2.5pa²+20.5p²+5p²a+2.5p³). Retain −367−303a−95a²−12a³−330.5p−134.25p²−25p³−1.25p⁴−268.75pa−75.25pa²−76.25p²a. Constant h≤5 gives160. a-only use h≤5−a: 68ah+15a²h minus retained a debts ≤a(37−88a−27a²)≤0 for integer a≥0. p-only use h≤5−p, positive ≤p(265+49.5p−8p²−2.5p³), paid. Cross use h≤5, positive ≤177.5pa+12.5pa²+25p²a, paid.
+4. Order D X W Z: positive part only h(32+53p+20.5p²+2.5p³). Same p-only retention as 3, constant paid.
+5. Order D W X Z: positives 
+32h+23b+53ph+53.25pb+.5pbh+.25pb²+20.5p²h+21.75p²b+2.5p²bh+1.25p²b²+2.5p³h+2.5p³b.
+Retain −367−330.5p−134.25p²−25p³−1.25p⁴. Set s=b+h≤5−p. p-free ≤32s≤160. Positive p-block ≤p(53.25s+.25s²)+p²(21.75s+1.25s²)+2.5p³s. Substitute s=5−p and simplify 272.5p+84.25p²−21.5p³−1.25p⁴, paid.
+6. Orders X D Z W and D X Z W: h=0 polynomials agree respectively with orders X D W Z and D X W Z at h=0. Increasing h (largest W only) adds only nonpositive coefficients (from exact F(W,D)=WD−D²/2 and F(D,Z)=D²/2), so covered.
+7. Orders X Z W D and X Z D W: after same nested shift every coefficient nonpositive; to exhibit the common grouping, their h=0 polynomials are identical. At h=0 use 
+−367−301b−49b²−303a−261ab−39ab²−95a²−51a²b−12a³
+−330.5p−332.75pb−88.75pb²−7.5pb³−268.75pa−191pab−20pab²−75.25pa²−17.5pa²b−5pa³
+−134.25p²−101.75p²b−13.75p²b²−76.25p²a−22.5p²ab−8.75p²a²−25p³−7.5p³b−5p³a−1.25p⁴.
+For X Z W D the h-bearing polynomial is
+−136h−7bh−82ah−12abh−12a²h−118.5ph−21ph²−79pbh−7.5pbh²−15pb²h−65pah−7.5pah²−20pabh−5pa²h−37.5p²h−7.5p²h²−17.5p²bh−7.5p²ah−2.5p³h.
+For X Z D W the h-bearing polynomial is
+−116h−91bh−140ah−66abh−39a²h−154ph−83.5pbh−7.5pb²h−113.5pah−20pabh−12.5pa²h−58p²h−10p²bh−15p²ah−5p³h.
+All strictly negative constant. These formulas follow literal expansion of exact Γ expression, no further finite sign case.
+
+The 12 total actual cutoff orders with X≤Z are the 3 aligned and above 9; equality can be placed on either adjacent order because same physical integrals coincide. All c=0 y-initial actual fibres thus proven under common fixed unit J. No whole-source count; c>0 and r1 nonmonotone remaining.
+## Corrected D>Z exact Gamma payments (supersedes affected coefficients above)
+I exactly subtracts X(D−Z)²/2; hence add (3/2)X(D−Z)²(5W+9) before genuine Gamma transform. Only four orders affected. In all four, the correction hits solely previously nonpositive terms, still leaves them nonpositive, and none of the retained negative payments in cases 1,2 was modified.
+
+Write G=7.5p²+7.5pa+21p. In X W Z D correction is G h(h+1), since D−Z independent Gamma shape h, E XW=p(p+a+1). This changes ph, pah,p²h coefficients to −97.5,−57.5,−30, respectively, and ph²,pah²,p²h² to zero. In W X Z D correction is (G+13.5a) h(h+1) because E X=p+a; changed ah,ph,pah,p²h coefficients become −73.5,−97.5,−40.5,−30 and corresponding h² terms zero. Thus all earlier positive parts and payments untouched.
+
+In X Z W D put s=b+h. D−Z is sum of independent Gamma increments of shapes b,h and W includes b. Moment E[V(V+H)²]=b(s+1)(s+2). Correction = G s(s+1)+7.5 p b(s+1)(s+2). Corrected coefficients changed from earlier list: ph −97.5, pb −296.75, pbh −14.5, pb² −45.25, pah −57.5, pab −183.5, pabh −5, pab² −12.5, p²h −30, p²b −94.25, p²bh −2.5, p²b² −6.25. Terms ph²,pbh²,pb²h,pb³,pah²,p²h² become zero; all other terms unchanged. Thus entire polynomial still all-nonpositive.
+In X Z D W correction =(G+7.5ph)b(b+1)+7.5 p b(b+1)(b+2), because W includes full D−Z plus independent h. Corrected pb −296.75,pbh −76,pb² −45.25,pab −183.5,pab² −12.5,p²b −94.25,p²b² −6.25; pb²h,pb³ become zero, others unchanged. Entire polynomial still all-nonpositive.
+
+The correction formulas are elementary independent Γ increment identities; no new profile signs. All D≤Z cases unchanged. Hence complete c=0 y-initial fixed unit proof is mathematically preserved with corrected I.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_initial_CWzero_joint_payment_1755
+
+# Case2_4 unit J: y-initial, true C=W=0 full joint payment
+
+Use original fixed J=Syx+Sxc+Scw+Swd+Sdz and exact y-initial J0+J1 factorization. Here true raw late cap shapes c=w=0 (both markers necessarily within original initial slot; their actual rank orders retained). Other true raw shapes 0≤x≤4, 0≤d,z≤5, x≤z. No conditional c-side selection. Sum actual initial x and late x weights.
+
+If d≤z and x≤d, exact Γ rank expectation is
+P=−367+32z−136d+63dz−63d²
++x[−12−12z−18d+6dz−13.5d²+16.5x+10.5xd−4.5x²].
+This follows J0=−367+32Z−136D+63DZ−63D² and J1=(XZ−X²/2)(6D−18)−27(D²X/2−DX²/2+X³/6), using raw order X≤D≤Z. The bracket is at most −12+z(6d−12)−1.5d−3d²−4.5x² by x≤d. If d≤2 negative; if d≥2, z≤5 gives upper −72+28.5d−3d², whose maximum is −72+28.5²/12<0. Constant part ≤−207+179d−63d²≤−207+179²/252<0.
+
+If d≤x≤z, exact true expectation
+P=−367+32z−139d+69dz−76.5d²−4.5d³ +3x(d−3)(1+2z−x).
+Now I=D³/6, same J0 and T. For d≤3 x term nonpositive, since 1+2z−x>0. Constant ≤−207+206d−76.5d²≤−207+206²/306<0. If d>3, actual integer d≤x≤4 forces d=x=4; constant ≤−895, positive term≤84 suffices. This is a single actual endpoint from the degree guard, not a shape table.
+
+If z≤d, J0 pointwise −367+32Z−136D−63DZ+63Z²≤−367−104Z<0 since Z≤D. For J1 true expectation with X≤Z≤D, divide by x if positive:
+6(z+1)(d−1)+10.5(x+1)(d+2)+9(x+1)−13.5(d+1)(d+2)−4.5(x+1)(x+2)
+≤ (x+1)(10.5d+21−4.5x)−7.5d²−40.5d−33
+≤ (d+1)(6d+21)−7.5d²−40.5d−33
+=−1.5d²−13.5d−12<0.
+Here d≥1 (otherwise x=0) and z≤d in first comparison; monotone derivative of second bracket in x≤d is ≥1.5d+16.5>0. If x=0 J1 zero. Equality of raw caps handled by either adjacent guard. This proves the true joint unit score negative for all remaining shapes under c=w=0, independent of charts. No whole-source count.
+## Corrected D>Z branch (supersedes its J1 inequality above)
+Exact I subtracts X(D−Z)²/2. Thus J1 physical polynomial in this branch is −21 DXZ+10.5 DX²−18XZ+9X²+13.5 XZ²−4.5X³. Under actual X≤Z<D Gamma order, divide by positive raw x:
+−21(z+1)(d+2)+10.5(x+1)(d+2)−18(z+1)+9(x+1)+13.5(z+1)(z+2)−4.5(x+1)(x+2).
+Since x≤z, coefficient d+2 at most −10.5(z+1), and d≥z. Therefore upper ≤3(z+1)(z+2)−18(z+1)−4.5x(x+1)=3(z+1)(z−4)−4.5x(x+1)≤0 because actual strict z<d≤5 gives z≤4. If x=0 J1=0. J0 unchanged strictly negative. Equality d=z already covered other branch. Thus corrected true CWzero full proof retained.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_y_initial_Wzero_Clate_complete_1755
+
+# Case2_4 unit J: y-initial w=0, arbitrary c>0 late-c payment
+
+Combine full c=0 route. Under true w=0, c>0, the portion with c initial is exactly c=0 score, same actual weights. Remaining c late contribution ΔJ from exact corrected flag formula is
+C[15DZ−3Z−66D−147−45F(D,Z)] − C(4D+16)T +3(4D+7)E−12 C I.
+Physical X≤Z, T=XZ−X²/2, E=∫(C−t)_+(Z−t)dt, I corrected true ∫[(D−t)_+²−(D−Z)_+²]/2 dt. All true raw cap shapes x,c≤4,d,z≤5. We prove ΔJ<0 in original full Γ expectation.
+
+## Size-biased Γ reduction
+Dividing expected C-weighted polynomial by E C corresponds to mixture of actual Γ gaps with one shape increment in a gap belonging to C, by expanding C as a sum of gaps. Thus effective raw x′,d′,z′ are integers with x′≤5,d′,z′≤6 and x′≤z′. No selective choosing of mixture.
+
+If C≤X, conditioned on actual lengths and chain x<z, x density proportional Z−t on [0,X] is stochastically no earlier than triangular density proportional X−t. Thus P(x<c)≤2/3 whenever C≤X. Consequently CT−E≥CT/3≥C X Z/6. This yields after C-bias upper expected value of raw polynomial
+H_t = 15DZ−3Z−66D−147−45F(D,Z)+(8−4t)DXZ+(5−7t)XZ−4DX²−(5/2)X²−12I,
+with t=1/2.
+If X≤C, exact CT−E=ZX²/2−X³/3. Under actual X² Z D tilt, E(X/Z)≤(x+3)/(z+3): conditional on Z and relative proportions, D factor is constant, proportional to X/Z, or affine nondecreasing in that ratio, so at most one extra Beta size-bias beyond X². Same bound without D. Under C X Z D or C X Z tilt, E(X/C)≥(x+1)/(c+1), since X factor size-biases the Beta ratio and all remaining prefix length factors nondecreasing. Thus for both D-weight and no-D term, 3E(CT−E)/E(CXZ) is bounded below by ρλ with ρ=(x+1)/(c+1), λ=3/2−(x+3)/(z+3). Under each C-bias mixture component ρ≥x′/5, λ≥1/2 and ≥3/2−(x′+3)/(z′+2)≥(z′−x′+3)/8 (if z′−x′−1<0 use λ≥1/2; otherwise z′+2≤8). Hence ρλ≥ x′(z′−x′+3)/40. The same H_t upper works with t=x′(z′−x′+3)/40, evaluated as a raw-parameter coefficient in each mixture component, not as a random length factor.
+
+## Uniform raw sign for both t choices
+Write x,d,z for effective raw shapes. H_{1/2} exact Gamma expectation by common nested moment formula is
+A: x≤d≤z:
+−147−3z−73.5d+15dz−22.5d²−x+7.5xz−4xd+6xdz−6xd²−4.5x²+2x²d−2x³.
+B: d≤x≤z:
+−147−3z−73.5d+21dz−28.5d²−2d³−x+1.5xz+6xdz−2.5x²−4x²d.
+C: x≤z≤d (corrected I):
+−147−10.5z+22.5z²−66d−30dz−x+7.5xz+6xz²−4xd−6xdz−4.5x²+2x²d−2x³.
+For H_t add (1/2−t)[4 E(DXZ)+7 E(XZ)] to these raw formulas.
+
+For t=1/2 in A, z≤6, drop −3z and set d=x+a. Upper −147+60.5x+5x²−6x³+16.5a−22.5a² (other mixed terms nonpositive). a term≤0 for integer a≥0. For x≥3 cubic decreases; x≤3 cubic≤75.5x−6x³ whose global max (2/3)75.5 sqrt(75.5/18)<147. For B, z≤6 drop −3z, maximize x quadratic: enough
+Q=−1406−1251d+1851d²−476d³−32d⁴<0,
+obtained by multiplying bound by 10+16d>0. For d≥2 put d=2+u, coefficients −824−583u−1773u²−732u³−32u⁴. For d≤1, −1406−1251d+1851d²≤−806. For d∈[1,2] shift d=1+s, positive part 895s+231s²<1314 negative constant. For C, even t=0 suffices (see below).
+
+Now t=x(z−x+3)/40. In A, H_t nondecreasing z if d≥1: derivative bounded below by −3+15d+7.5x+6xd−x²(32d+81)/40 ≥−3+15d+2xd−2.625x>0 since d≥x and x≤5. Here 1/2−t≥0 (x(9−x)≤20 for integer x≤5), otherwise t≥1/2 already safe. If d=0 then x=0 and immediate. Set z=6, so 1/2−t=(4−x)(5−x)/40. With d=x+a, coefficient of a at most 16.5−13x−10x²+0.8x(4−x)(5−x)≤3.1 for integer x≥1, paid −22.5a² for a≥1; x=0 direct. Remaining upper −165+f(x), 
+f(x)=60.5x+5x²−6x³ +x(4−x)(5−x)(32x+81)/40
+=101x+2.775x²−11.175x³+.8x⁴.
+For x≤4, f≤112.1x−7.975x³ whose global max (2/3)112.1 sqrt(112.1/23.925)<165. For x≥4 t≥1/2 at z6, previous sign.
+
+In B, if d≥1, derivative in z bounded below by −3+21d+1.5x+6xd−x[32d(x+1)+49x]/40 ≥−3+21d+1.2dx−4.625x>0 for d≥1,x≤5 (minimum d1,x5 gives 0.875). If d=0, dropping t entirely and z≤6 gives H≤−147+32.5x−2.5x²≤−47. Set z6, again x≥4 reduces t=1/2. For x∈[1,3] put g=(4−x)(5−x)/40; dropping negative −2d³ leaves A(x)+B(x)d−28.5d², 
+A=−165+8x−2.5x²+49xg, B=52.5+36x−4x²+32(x+1)g. Complete square: −114 A−B² in u=x−2 is
+1345.79−2359.64u+1916.59u²−192.93u³−51.84u⁴+8.96u⁵−.64u⁶.
+For −1≤u≤0, negative high terms total smaller than positive quadratic; for 0≤u≤1 lower bound 1345.79−2359.64u+1671.18u²>0 by square (2359.64²/(4·1671.18)<1345.79). All decimals exact rationals.
+
+In C use t=0 worst. Coefficient of d after adding (1/2)[4x(z+1)(d+2)+7x(z+1)] is ≤−66−30z−2x−2xz<0 (x≤z). Set d=z, then upper
+−147−76.5z−7.5z²+6.5x+13xz+2xz²−4.5x²+2x²z−2x³.
+This increases in x∈[0,z]: derivative concave quadratic, positive at endpoints (at z equals 6.5+4z). Set x=z≤6, get −147−70z+z²+2z³, convex and negative both z0 and6. Thus all effective shapes negative for both t options.
+
+Consequently every actual C-bias mixture component has strictly negative late-c ΔJ/E C, proving joint true y-initial w=0 all c>0. No chart or finite sign table; real Gamma mixture and common raw inequalities. Combined with c=0 route, entire w=0 guard closed; remaining simultaneous c,w>0 and r1 nonmonotone. No original source count.
+
+### Branch proof: A6_1252_case2_4_uniform_unit_Cmin_common_shift_base3_analytic_1755
+
+# Direct common Gamma shift proof: c-minimum, base difference cap ≤3
+
+This is structural replacement for corresponding coefficient envelope cases, with no order coefficient maxima. Use exact same unit original J late-c Δ. Actual C minimum, raw c≥1. Put base raw shapes x0=x−c,w0=w−c,d0=d−c,z0=z−c, with actual X≤Z. Assume all base raw shapes≤3 (covers all c≥2 by original caps≤5, and c=1 max original cap≤4). Actual common-minimum Gamma length can be integrated through the exact common shift identity already frozen.
+
+Write true base lengths X,W,D,Z, F=F(W,D), G=F(D,Z), T=XZ−X²/2, I corrected true integral. Setting H common independent Gamma with shape h=c+1, exact normalized Δ/c = E[P_c(L+H)] with P_c=U+(c+1)V1/2−(c+1)(c+2)K2/2 from common shift note. Expanding using H moments (h)_j and universal shift F(A+H,B+H)=F+HA+H²/2, I(L+H)=I+HG+H²D/2+H³/6 yields exactly
+Δ/c = E[U+h R1+h² R2+h³ R3],
+where U as previous note, 
+R1=10.5WDZ+5.5WD+7WZ+24DZ−53.5D+9Z−21.5W−173−28.5F−45G−9ZF−9WG +(1.5D−3W−14.5)T−9I,
+R2=1.5WD+1.5WZ+6DZ−6.5W−14.25D+7.5Z−66.25−3T−4.5F−9G,
+R3=−8.75−.75D+1.5Z.
+The h⁴ terms cancel identically. This common physical polynomial identity uses only actual shared Γ shift and is insensitive to cap ordering.
+
+Write x,w,d,z for base raw shapes ≤3. Basic true moment bounds E[AB]≤(b+1)a, E[A²]≤(a+1)a; weighted by homogeneous nonnegative gap polynomial of degree k, mean of a prefix ≤a+k and ≥a. T is such a degree2 polynomial, T=X²/2+X(Z−X). E T=x(z+1)−x(x+1)/2≤6.
+
+## Bounds R1,R2,R3
+For positive free W,D,Z lengths under product tilt WDZ, average m-sum on path W→D→Z ≤ sorted path sum ≤8/15: actual raw span≤2, two unit gaps give1/3+1/5, one gap gives≤1/2. True Beta stick exact means as previous path theorem. Hence expected triple 10.5WDZ−9ZF−9WG≤(10.5−9·11/15)E WDZ=3.9 E WDZ. If any zero cap all triple products vanish, same bound. Also E WDZ≤(z+2)E WD≤5E WD. Combining 5.5 WD−28.5F gives at most 25WD−28.5F≤11D² pointwise, either W≤D (complete square) or W≥D (negative leading WD). Similarly 24DZ−45G≤6.4 Z² by square if D≤Z, and if D≥Z by direct formula. T part nonpositive in expected value since E_T D≤d+2≤5, so 1.5 E_T D−3 E_T W−14.5<0; I nonnegative. Therefore
+E R1≤44d−53.5d +28w−21.5w +25.6z+9z−173 =−173−9.5d+6.5w+34.6z<0.
+Here E WZ≤4w, E D²≤4d, E Z²≤4z.
+
+For R2 pointwise 6DZ−9G≤2Z² by square (D≤Z) or direct descending formula. 1.5WD−4.5F≤D²/4 similarly. Drop nonpositive T. Thus
+E R2≤8z+d+6w−6.5w−14.25d+7.5z−66.25=−66.25−13.25d−.5w+15.5z<0.
+E R3=−8.75−.75d+1.5z<0.
+
+## Bound U and final common payment
+Same sorted path bound gives E[28WDZ−24ZF−24WG]≤(28−24·11/15)E WDZ=10.4 E WDZ≤52 E WD. Adding 5WD−30F yields≤49.5 E WD, since E F≥ E WD/4 under positive free WD product tilt: if W≤D, half ratio mean≥(w+1)/(2(d+1))≥1/4, else failure≥1/2. If zero shape both WD,F vanish. E WD≤4d. Also 15DZ−45G≤2.5Z² by square or descending. Thus non-T,non-I part U≤132d+7z+25w−147.
+T bracket 6WD−9F−4D−3W−16 pointwise ≤2D²−4D−3W−16, since W≤D complete square and W≥D gives even≤1.5D². Under T tilt E_T D²≤(d+3)E_T D, E_T D≤d+2, E_T W≥w, yielding expected T-bracket at most [2d²+6d−12−3w] E T. If bracket negative omit as favourable; otherwise E T≤6. I term nonpositive. Thus E U≤132d+7z+25w−147+6 max(0,2d²+6d−12−3w).
+
+Since h=c+1≥2 and each R_j mean negative, Δ/c≤E[U+2R1+4R2+8R3]≤
+−828+54d+150.2z+36w+6 max(0,2d²+6d−12−3w).
+If d=3, z≤3 gives ≤−215.4+36w+6(24−3w)=−71.4+18w≤−17.4. If d≤2, debt max48 and expression ≤−828+108+450.6+108+48=−113.4. Genuine integer raw shapes used only in d≤2/d=3 capacity threshold. Thus strict negative under this whole structural guard.
+
+No cutoff-order coefficient sign list; true common Gamma shift cancels h⁴ and uses only path sorting, two-variable squares, size-biased moment bounds and one degree threshold. Only c-minimum with base raw max4 (necessarily c=1 and d or z actual raw5) and c nonminimum remain in this c-late proof direction. No source net until full OR.
+
+### Branch proof: A6_1252_case2_4_unit_Cmin_common_shift_high_cap_complete_1755
+
+# Complete c-minimum by direct common shift, high base cap case
+
+Remaining actual c-minimum raw c≥1 with base differences max4 forces c=1, base x,w≤3,d,z≤4, x≤z, and d=4 or z=4. Use same original fixed unit J, actual late-c Δ/c and previously proved common shift identity H=c+1=2. Its exact physical expression in **base** X,W,D,Z (raw differences, not effective +1 shapes) is
+P=49WDZ+87DZ+30WZ+57Z+22WD−236D−84W−828−(42Z+105)F(W,D)−(42W+171)F(D,Z)+T(6WD−D−9W−57−9F(W,D))−(9W+30)I.
+This follows adding U+2R1+4R2+8R3, all common shift terms already derived algebraically. Corrected I true nonnegative. No cutoff-order envelope.
+
+## z=4 (largest true prefix)
+F(D,Z)=D²/2. For every homogeneous polynomial or homogeneous actual area f of X,W,D, E[Z f]=(4+deg f)E f, by actual nested Gamma moment or independence of normalized Dirichlet proportions and total Z. Thus non-T/non-I contribution equals expectation of 
+P0=−600+316WD+199D+66W−357F(W,D)−21WD²−85.5D².
+T-bracket bound under true T tilt. If W≤D, 6WD−9F≤2D² by square. E_T D²≤(d+3)E_T D≤7E_T D and E_T D≤d+2≤6. E_T W≥w. Hence expected bracket ≤13·6−9w−57=21−9w; if w≥3 nonpositive, w=2 ≤3, w=1 ≤12. If w=0, literal W0 gives negative bracket. E T=x(z+1)−x(x+1)/2≤9 (x≤3,z=4), so possible T debt ≤108. If W≥D, F≥WD/2 and exact stronger 6WD−9F=−3WD+4.5D²≤1.5D². Expected bracket ≤(1.5·7−1)6−9w−57≤0. I omitted safely as nonpositive in P.
+
+For W≤D, raw nested moments give
+E P0 = −600+113.5d−85.5d² + w(161.5+253d−21d²)−178.5w².
+Complete square in w. Enough P0+108<0, i.e.
+Q(d)=−325205.75+162758d−3821d²−10626d³+441d⁴<0
+after multiplying by714. On 0≤d≤2 derivative decreases (second derivative −7642−63756d+5292d²<0) and derivative at2 is34074>0, so max at2 =−92925.75. At d=2+u,0≤u≤2, Q=−92925.75+34074u−56993u²−7098u³+441u⁴; use 441u⁴≤1764u² and complete square, gain at most 34074²/[4(56993−1764)]<92925.75. Strict.
+
+For W≥D, nested moments give E P0=−600+209d+51d²+w(66−62d−21d²). If d≥1 actual integer, coefficient of w negative, so w≥d bounds by −600+275d−11d²−21d³. Cubic gain max_{d≥0}(275d−21d³)=(2/3)275 sqrt(275/63)<600. If d=0, E P0≤−600+66·3<0. T term already nonpositive. Thus z4 all.
+
+## d=4, z≤3 (D largest true prefix)
+Now W≤D, D≥Z. F(W,D)=W²/2, F(D,Z)=DZ−Z²/2. Integrate actual D by same common Gamma moment recurrence E[D f]=(4+deg f)E f. Non-T/non-I expression becomes
+R0=21WZ²+85.5Z²+72WZ−363Z+26W−1772−21W²Z−52.5W².
+T is independent of D as physical expression; integrating D in T-bracket gives T(33W−63−4.5W²)≤−2.5T by square. Omit negative I.
+
+For R0, quadratic in W has gain ≤ K(Z)^2/[84(Z+2.5)], K=21Z²+72Z+26=(21Z+19.5)(Z+2.5)−22.75. Dropping negative cross after square and bounding remaining reciprocal term by 22.75²/210 yields gain ≤5.25Z³+22.875Z²+29Z+14. Then E R0≤−1758+5.25 E Z³+(22.875+85.5)E Z²+(29−363)E Z. Since base z≤3, E Z³≤20z, E Z²≤4z, total ≤−1758+(105+433.5−334)z≤−1144.5<0.
+
+Thus full c-minimum actual guard now strict by common shift and direct analytic moments, combining earlier base≤3 note. No ordinary coefficient envelope or per-order sign table. Actual c nonminimum remains separate. No original source count until complete OR.
+
+### Branch proof: A6_1252_case2_4_unit_cmin_common_Gamma_shift_identity_1755
+
+# C-minimum late-c signed perturbation: common Gamma shift identity (no sign claim)
+
+True y-initial late c part ΔJ, same original unit J. If actual C≤X,W,D,Z, raw c≥1, use exact F(C,W)=C²/2, E=C²Z/2−C³/6. Then
+ΔJ=C U + C² V/2−C³ K/2, with
+U=28WDZ+15DZ+10WZ−3Z+5WD−66D−15W−147−(24Z+30)F(W,D)−(24W+45)F(D,Z)+T(6WD−4D−3W−16−9F(W,D))−3I(3W+4),
+V=(D+1)[(9W−12)Z−9T]−30D−63,
+K=3WD+4D+3W+7.
+Physical integrals exact, corrected I. Because actual C is smallest true Γ prefix, multiplying by C^j inserts j common shape units across all other prefix lengths, and E C^j=(c)_j. Therefore normalized ΔJ/c is expectation in actual common-shift +1 law (raw x+1,w+1,d+1,z+1) of
+P_c = U+(c+1)V1/2−(c+1)(c+2)K2/2.
+Here V1=E_H[V(L+H)] for H exponential, K2=E_{H2}[K(L+H2)] for H2 independent Gamma shape2. Explicitly Q=(9W−12)Z−9T, V1=(D+2)Q+9W(D+3)−33D−93 and K2=3WD+10D+9W+39. This follows T(L+H)=T+HZ+H²/2, Q(L+H)=Q+(9W−12)H+4.5H². No cap-order trimming or coefficient envelope needed.
+
+For c=1, P1 exactly:
+37 WDZ+3DZ+28WZ−27Z+5WD−129D−15W−357−(24Z+30)F(W,D)−(24W+45)F(D,Z)
++T(6WD−13D−3W−34−9F(W,D))−3I(3W+4).
+One analytic observation: T-weighted middle bracket is always negative under true effective w≤5,d≤6,w,d≥2. If W≤D, F=W²/2 and 6WD−4.5W²≤2D². T=XZ−X²/2=X²/2+X(Z−X), nonnegative degree-two product of actual independent gamma gaps, hence under T tilt E D²≤(d+3) E D≤9 E D, E D≤d+2≤8, E W≥w≥2. Bracket expected ≤(18−13)8−3·2−34=0. If W≥D, F≥WD/2; E_T WD≤(w+3) E_T D≤8 E_T D, so bracket ≤− E_T D−3E_T W−34<0. This alone does not cover other terms, not a full proof. Stronger actual negative donors retained.
+
+Common shift general identities: F(A+H,B+H)=F(A,B)+H A+H²/2 for either actual cap order. Corrected I(X+H,D+H,Z+H)=I+H F(D,Z)+H²D/2+H³/6, derived by changing integral variable to t−H and integrating added common prefix [−H,0]. Thus full P_c variation under additional shared Gamma prefix can be expressed by universal polynomial identities, no cap-order coefficient maxima. Intended as next analytic route; not strict grade by itself.
+
+### Branch proof: A6_1252_case2_4_unit_Clate_Xzero_or_C1_Dzero_analytic_1755
+
+# Case2_4 unit J: all x=0 late-c, and c=1 nonminimum d=0
+
+Same exact original unit J and actual y-initial flag formula. c=0 part strict previously; prove ΔJ late-c. w=0 separately strict. Raw x,c,w≤4,d,z≤5,x≤z.
+
+## x=0 (actual x necessarily initial) arbitrary positive c
+T,E,I vanish, so ΔJ=J0d exact true flag score. Group its terms by actual late markers:
+- all C,W,D,Z late: 28 product minus 24 times actual three adjacent failure areas. Under actual WDZC product tilt, common-origin path m sorted bound ≤19/24 (earlier actual raw gap budget4 proof). Failure sum≥53/48. Thus net ≤(3/2)E CWDZ≤12 E CWD.
+- C,D,Z late: 15 CDZ−45 C F(D,Z). Any two actual free windows under same product tilt have failure≥1/6 for positive lengths (ascending cap pair: ratio mean≥(a+1)/(b+1)≥2/6; descending failure≥1/2). Thus net≤7.5 E CDZ≤52.5 E CD.
+- C,W,Z late:10 CWZ−33 Z F(C,W)≤4.5 E CWZ≤31.5 E CW.
+- C,W,D late:5 CWD−30 D F(C,W)−30 C F(W,D). Two-step common-origin sorted m under raw max5 ≤4/5 (two positive gap costs at most19/24, or directly two-gap budget AM-GM 13/7−2√(2/7)<4/5). Failure sum≥3/5. Thus ≤−13 E CWD, paying all-four debt.
+- Remaining −66CD, −15CW−63F(C,W), −3CZ, −147C. Pair failure bound gives CW block ≤−25.5 E CW; leftover from CWZ debt ≤6 E CW≤30 E C. CD pays CDZ debt. Remaining constant −147 E C ensures strict negative.
+All volume comparisons use actual nonnegative product tilt degree (e.g. E CWDZ/E CWD≤z+3≤8). If any raw late shape zero, its corresponding volume terms vanish, failure bound not needed. Thus x=0 entire late-c true domain, regardless c position. No finite sign checks.
+
+## d=0, c=1, x,w>0
+This covers every remaining c=1 nonminimum raw domain with w>0 and x>0, since c=1 and a smaller raw cap must be0; z≥x, so only d can be0. Actual D=0, F(W,D)=F(D,Z)=I=0. All C≤X,W,Z with c=1. Exact corrected Δ polynomial reduces
+C[10WZ−3Z−15W−147−(3W+16)T]
++ C²/2[(9W−12)Z−63−9T]−C³/2(3W+7).
+Here E=C² Z/2−C³/6 and F(C,W)=C²/2 because C smallest of positive caps. Integrate C by true common Gamma shift among X,W,Z (D stays zero). E C^j=(1)_j, other caps shift +j in shape. Under actual +1 shifted law, average second bracket at additional Exp: V1=V+9W−3, by T shift. Average (3W+7) at additional Gamma2 is 3W+13. Thus Δ expectation equals E[U+V1−3(3W+13)]=E[19WZ−15Z−15W−252−(3W+25)T].
+Effective raw x,w≥2, x,w≤5,z≤6, x≤z. Since T degree2 nonnegative polynomial of actual gaps, E[WT]≥w E T, E T=x(z+1)−x(x+1)/2≥2z−1 (increasing x≤z). E WZ≤wz+min(w,z)≤w(z+1). Therefore upper
+19w(z+1)−15z−15w−252−(3w+25)(2z−1)
+= z(13w−65)+7w−227 ≤−192
+using w≤5. Strict same-law Gamma bound, no chart signs. Thus complete c=1 nonminimum case. c≥2 nonminimum with x=0 also covered by first part; other c≥2 nonminimum remains for independent Δw seat. No source count until whole OR.
+
+### Branch proof: A6_1252_case2_4_wlate_common_shift_Dminimum_full_analytic_guard_1917
+
+# 1917 — Common physical Gamma shift: full d-minimum c-not-minimum guard, same fixed J
+
+For original 1252 case2_4 y-initial joint c,w>0, use exact Δ_w at fixed C (1914), same fixed unit J and original a-reservation, corrected I. This note proves the whole w-late donor in actual guard raw d≤min(x,w,z), d<c (c≥2 possible; d≥0). Other c-not-min cases are not covered. No source retirement until source OR.
+
+For d>0, subtract common raw cap d from ALL five raw caps. Base raw x,c,w≤3,d=0,z≤4, base c≥1 and X≤Z. Base W may be zero. Write base physical lengths X,C,W,D,Z and independent shared prefix H~Gamma(raw d,1). Then actual physical lengths are all base+H, preserving exact actual Gamma law. In what follows use base moment variables U=F(C,W),V=F(W,D),G=F(D,Z),T,E,I from 1914. Exact common shifts:
+ F(A+H,B+H)=F(A,B)+HA+H²/2,
+ T'=T+HZ+H²/2,
+ E'=E+HCZ+H²(C+Z)/2+H³/3,
+ I'=I+HG+H²D/2+H³/6.
+For I, split the true integral x from [0,H] and [H,H+X], z from [x,H] and [H,H+Z]; the first creates HD term and H³/6, the remainder HG and shifted original I. Thus the required correction for D>Z is retained automatically.
+
+Literal expansion of exact Δ_w under these simultaneous true shifts gives Δ_w(base+H)=Δ_w(base)+H R1+H² R2+H³ R3+H⁴ R4; H^5 cancels exactly. Here give full physical coefficients for future other-minimum branches:
+ R1=15CWDZ−9DZU−9CZV−9CWG
+ +4CWD−24DU−24CV+10CWZ−33ZU+38WDZ−39WG−39ZV+4CDZ−24CG
+ −7WD−10WZ−15CW+42DZ−23CZ−25CD−54G−63U−84V
+ −116W−10Z−7D−78C−116
+ +T(−3CW+6WD−8W−3CD+10D−12C−8−9U−9V)
+ +9E(W+D+1)−I(9W+9C+15).
+ R2=6CWZ+10.5WDZ+3CWD+6CDZ−9WG−9CG−9ZU−9ZV−4.5DU−4.5CV
+ −5CW+1.5WD+.5WZ−20CD−11CZ+26DZ−39G−28.5U−31.5V
+ −58W−22D+.5Z−63C−105.5
+ +T(−3W−7.5C+1.5D−5)+9E−9I.
+ R3=1.5(WZ+CW+WD+CZ−CD)+6DZ−9G−4.5U−4.5V−3T
+ −11.5W−21.5C−10.5D+3.5Z−47.5.
+ R4=−10+1.5Z−.75C−.75D.
+These are polynomial identities, not coefficient sign tables. No cap-profile checks are used.
+
+## General upper coefficients
+For ANY such base caps c≥1,c,w,x≤3,d,z≤4, E R4≤−4<0. R3 uses pointwise kAB−l F(A,B)≤k² B²/(2l) for 0≤k≤l (complete square if A≤B; if A≥B linear max at A=B). Thus 6DZ−9G≤2Z²; 1.5CW−4.5U≤W²/4, 1.5WD−4.5V≤D²/4. Drop other nonpositive terms and use true E WZ≤(z+1)w≤5w, E CZ≤5c, E Z²≤5z,E W²≤4w,E D²≤5d. Then
+ E R3≤−47.5+13.5z−3w−14c−9.25d≤−7.5.
+This is valid for all actual minimum branches, independent of cap order.
+
+## Base d=0: R1,R2 strict
+Now D=V=G=I=0 physically. R1 simplifies to EXACT sum of B0+QC of 1916 plus
+ −15CW−63U−116W−8WT−23CZ−10Z−78C−116−12CT−8T+9E.
+If W=0, B0+QC=0; otherwise its prior bound ≤10. E≤CT makes final CT bracket≤−3CT−8T. All other terms nonpositive except no remaining positive, so E R1≤10−116−78c<0. For R2, use E≤CT:
+ R2≤ 6CWZ−9ZU−5CW−28.5U + .5WZ−58W−11CZ+.5Z−63C−105.5
+ +T(1.5C−3W−5).
+If positive C,W, same monomial CWZ failure f_CW≥(c+1)/(2(w+1)) when ascending, else≥1/2; since c,w≤3, bound ≥1/4. Thus E[6CWZ−9ZU]≤3.75 E[CWZ]≤22.5 E[CW] by added Z raw cap≤4 and degree2. Zero W gives same. Remaining pair 17.5CW−28.5U≤(17.5²/57)W²<5.4W² by the same two-variable square. Its mean ≤21.6w. The T-weighted means satisfy E_T C≤c+2≤5 and E_T W≥w: T=X²/2+X(Z−X) is homogeneous positive gap polynomial of degree2; size bias increases no prefix expectation beyond raw+2 and never below raw. Thus T bracket mean≤2.5−3w; if w≥1 it is negative, otherwise positive contribution≤2.5 E T≤22.5 (x≤3,z≤4 gives E T≤x(z+1)−x(x+1)/2≤9). Finally E(.5WZ)≤2.5w and E(.5Z)≤2. Combining
+ E R2≤(21.6+2.5−58)w−63c−105.5+2+22.5<0.
+No shared price used across R1/R2; these are distinct exact coefficients multiplied by positive H moments.
+
+Base Δ_w itself is nonpositive: if base W=0 it is zero. Otherwise c,w>0,d=0 makes QD=QCD=0; 1915 Δ0 grouping and 1916 combined QC/B0 bound (≤10EW, paid by remaining ≥45EW reserve) plus Q0≤0 close base. Consequently every coefficient R1..R4 has strictly negative expectation, independent H positive moments, and the complete true EΔ_w(base+H)<0. If original raw d=0, the same base proof works directly with original c,w≤4,d=0 (1915/1916 valid), no H needed. Combining with already-signed w=0 true route closes entire original same unit score on this exact d-minimum, d<c conditional guard. Other minimum variables X or W are pending; no assertion about c-minimum (assigned separately) or global source count.
+
+
+### Branch proof: A6_1252_case2_4_wlate_exact_donor_difference_and_high_moment_path_partial_1914
+
+# 1914 — Independent w-late difference and degree-four true path inequality (partial, no strict source retirement)
+
+Same original 1252 case2_4 true y-initial fixed unit J=Syx+Sxc+Scw+Swd+Sdz. Uses 1755 corrected exact J0+J1 with original a-restoration flags and corrected I. Let physical late lengths X,C,W,D,Z under the actual Gamma prefix-gap law for raw caps x,c,w≤4,d,z≤5,x≤z. This note analyses the actual contribution of w-late placements by subtracting the same original expression with W=0, not changing any fixed comparison weight.
+
+The exact difference is
+ Δ_w = W P − A F(C,W) − B F(W,D),
+ A=24DZ+33Z+30D+63+9T(D+1),
+ B=24CZ+54Z+30C+84+T(9C+15),
+ P=28CDZ+42DZ+10CZ−10Z+5CD−7D−15C−116
+   −(24C+54)F(D,Z)
+   +T(6CD+10D−3C−8)+9E(D+1)−3I(3C+5).
+Here T=XZ−X²/2, E=∫_0^X(C−t)_+(Z−t)dt, I=(D³−(D−X)_+³)/6−X(D−Z)_+²/2, F(A,B)=A²/2 if A≤B else AB−B²/2. The identity follows by literal subtraction and retains all physical flag weights. Proving EΓΔ_w≤0 on c,w>0 would let the previously strict w=0 route close the joint residue. This is not yet proved.
+
+## Exact effective moment pair law and path inequality
+Let L_i=G_{r_i} be actual nested Gamma prefixes (ordered raw positive integer cap r_i), and weight by the common monomial ∏_{i=1}^n L_i (equal cap labels remain distinct factors). For fixed two labels i<j in increasing cap order, true weighted failure fraction of uniform-window comparison shorter→longer is
+ E[F(L_i,L_j)∏_{k≠i,j}L_k]/E[∏_k L_k]
+ = 1/2 ∏_{k=i}^{j−1} (r_k+k)/(r_{k+1}+k).
+Indeed sorted Gamma moments of ∏L_k^{e_k} equal ∏(r_k+Σ_{l<k}e_l)↑e_k. For the ratio replace the denominator pair L_i L_j with L_i², shift one exponent from j to i, telescope the intervening factors. Equal caps yield1/2. Reversing which label precedes gives complementary failure (area complement F(A,B)+F(B,A)=AB). Define effective h_1=1, h_{k+1}/h_k=(r_{k+1}+k)/(r_k+k). All h's positive nondecreasing; weighted failure is f(h_i,h_j) with f(a,b)=a/(2b) if a≤b and 1−b/(2a) if a≥b. This is a pairwise law for this ONE common monomial weight, not joint independence or arbitrary changed weights. For r_i≤r_j, h_i/h_j ≥(r_i+1)/(r_j+1), since each factor improves upon shift1 and those shift1 factors telescope. If caps in [1,5], spread≤3.
+
+For any positive effective lengths a,b,c with a≤c, f(a,b)+f(b,c)≥√(a/c), attained at b=√(ac) (inside [a,c] by AM–GM, outside the interval monotonic toward its endpoint). If a≥c, sum≥1: inside [c,a] both declines give 2−b/(2a)−c/(2b)≥1, and outside it gives ≥1 by direct complement. Thus any four-label fixed path on h's of spread≤3 has sum of three failure fractions at least
+ min(7/6, (3/2)(h_start/h_end)^(1/3)).
+Proof: if h_1≥h_3 or h_2≥h_4, the corresponding two-edge subpath costs ≥1 and remaining edge≥1/6. Otherwise both skip endpoints increase. Smooth h_2 into [h_1,h_3] by replacing with their geometric mean if necessary; this cannot increase cost. If the new h_2≥h_4, the previous descending-skip bound applies to the new path. Otherwise smooth h_3 into [h_2,h_4] by their geometric mean if necessary, obtaining a monotone increasing path at no greater cost. AM–GM on its three consecutive ratios gives (3/2)(h_start/h_end)^(1/3). These are values for an abstract lower bound, not a modification of original fixed comparisons or physical law.
+
+## Actual consequence for 1252
+The total homogeneous degree-four contribution of the x,y-initial part of Δ_w is exactly
+ E[CDWZ]·[28−24(f_CW+f_WD+f_DZ)],
+ where these three f are under the SAME monomial weight CDWZ and genuine physical nested Gamma lengths. If any factor vanishes, this term is zero. Otherwise all raw caps positive≤5, spread≤3. Whenever c≥2 OR z≤3, h_C/h_Z≥1/2 (if h_C>h_Z even stronger), so failure sum≥7/6 by preceding path bound (3/2·2^(−1/3)>7/6). Hence this highest-degree x,y-initial w-late contribution is nonpositive uniformly over that actual cap guard, with no cap enumeration or coefficient table.
+
+This is only one homogeneous contribution. Degree-three/lower terms and x-late J1, especially c=1,z≥4, still need a genuine overall signed donor. Diagnostics (not bearing) indicate total Δ_w always negative, but J1 alone may positive and must be paid by negative J0. No strict source scope or grade claim. This result can serve as a coefficient-free path inequality within a future unified proof.
+
+
+### Branch proof: A6_1252_case2_4_wlate_xinitial_full_uniform_path_bound_1915
+
+# 1915 — Uniform analytic negativity of actual w-late x,y-initial contribution (partial whole residue)
+
+Fixed 1252 case2_4 original unit J and genuine y-initial restoration, exact 1755 formula. Let Δ0 be w-late part of J0, i.e. subtract W=0 keeping all other lengths. Work under actual same Gamma law. Raw x,y initial here; x cap irrelevant. Assume c,w≥1, c,w≤4, d,z≤5. Zero cap means its physical length0. We prove EΔ0<0 by a single genuine moment-pair path decomposition, no cap sign table. x-late contribution Δ1 is NOT yet paid; no whole-source grade.
+
+Write T_4=the homogeneous degree4 group, T_CWD etc the degree3 groups. Exact terms:
+ T_4=28CDWZ−24[DZ F(C,W)+CZ F(W,D)+CW F(D,Z)].
+ T_CWD=5CDW−30[D F(C,W)+C F(W,D)].
+ T_CWZ=10CWZ−33Z F(C,W).
+ T_WDZ=42WDZ−54[Z F(W,D)+W F(D,Z)].
+ Δ0=T_4+T_CWD+T_CWZ+T_WDZ−10WZ−7WD−84F(W,D)−15CW−63F(C,W)−116W.
+The proof allocates each negative term at most once, as stated below.
+
+Use 1914 exact effective pair law for the SAME monomial weight of each term. Two-edge failure sum for endpoint effective lengths h_start≤h_end is ≥sqrt(h_start/h_end), and for descending endpoints ≥1. Effective ratio of raw positive caps a≤b is at least (a+1)/(b+1). All raw caps ≤5 so spread≤3. Also for a product of k physical prefix variables, adding one factor of raw cap b gives moment ratio ≤b+k. Proof from sorted Gamma moments: if inserted at rank p after p−1 factors, its initial multiplier b+p−1, and each later factor ratio (r+l)/(r+l−1)≤(b+l)/(b+l−1), telescope to b+k. If the added cap is largest, ratio exactly b+k. Zero factors handled separately.
+
+## A. E(T_4+T_CWD)≤0
+The degree3 T_CWD is nonpositive because its failure sum≥1/√3>1/6. If any degree4 factor zero, done. If c≥2 or z≤3, degree4 is nonpositive by 1914; done. Hence only c=1,z=4 or5, d>0. Let s be two-edge failure sum C→W→D under CDW weight. For Z largest, same s applies under CDWZ weight because the last factor's moment ratio cancels when a preceding pair exponent shifts. For Z not largest, see below.
+
+If W≤D and D≤Z, actual sorted order C,W,D,Z (ties harmless) gives
+ s=1/(w+1)+(w+2)/(2(d+2)) ≥ √(2/(d+2))+1/(2(d+2)),
+ h=F(D,Z) weighted failure=(d+3)/(2(z+3)).
+With q=z+3, moment ratio E[CDWZ]/E[CDW]=q. Combined score normalized by E[CDW] is
+ q(28−24(s+h))+5−30s.
+Nonpositivity follows iff (24q+30)s+12(d+3)≥28q+5. Since s≤1 in this ascending path, worst q≤8 is q=8. Put u=d+2∈[3,7]. The lower difference at q8 is
+ g(u)=222√(2/u)+111/u+12u−217.
+This convex function is positive uniformly by tangent at u0=13/2: g(u0)=444/√13+222/13−139>1 (use √13<361/100), g'(u0)=12−444/(13√13)−444/169 strictly between −1/8 and 0 (18/5<√13<361/100). Thus g(u)≥g(u0)+g'(u0)(u−u0)>1−1/16>0.
+
+If W>D, then Z≥W since z≥4,w≤4. Actual C≤D<W≤Z. Here
+ s=1−(d−1)(d+2)/[2(d+1)(w+2)] ≥ 1−(d−1)(d+2)/[2(d+1)(d+3)],
+ h≥(d+2)/(2(z+3)).
+Use worst q8 again (s≤1). It suffices 222s+12(d+2)−229≥0. Multiply positive (d+1)(d+3): lower numerator 12d³−46d²−7d+273>0 for 1≤d≤3, since u=3−d∈[0,2] gives 162−41u+62u²−12u³≥80+38u². This uses actual integer w≥d+1, not case sign verification.
+
+If D>Z, necessarily d=5,z=4,W≤Z. In sorted C,W,Z,D, s under degree4 is at least s under degree3: f(C,W) unchanged and f(W,D) increases by the ratio ((z+3)/(z+2))/((d+3)/(d+2))≥1. Also h≥1/2; added Z moment ratio ≤z+3=7. If actual degree4 coefficient already≤0 no donor needed. Otherwise use ratio7 and s≥√(2/7)+1/14. The combined lower sign reserve is (24·7+30)s+24·7/2−(28·7+5)=198s−117>0, since s>3/5. This finishes A.
+
+## B. E(T_CWZ−10WZ)≤0 (separate reservation)
+If z=0 both zero. Under weight CWZ the failure f(C,W)≥1/2 if c≥w, else ≥(c+1)/(2(w+1)). If c≥3 or c=2,w≤3, then term T_CWZ nonpositive (same if c≥w). If c=2,w=4, its coefficient ≤1/10, added C moment ratio ≤c+2=4, easily covered by −10WZ.
+For c=1<w, coefficient ≤10−33/(w+1)≤17/5. Added C moment ratio E[CWZ]/E[WZ]≤2(w+2)/(w+1)≤8/3: if z≤c or c≤z≤w this follows from the exact sorted moment ratio (size-bias C by at most factor2 and then W by (w+2)/(w+1)); if z≥w the ratio≤(w+2)/w≤2. Therefore positive T_CWZ≤(17/5)(8/3)E[WZ]<10E[WZ]. If c=w=1, f=1/2. This proves B.
+
+## C. Remaining T_WDZ paid by WD, F(W,D), and W reserve
+If d=0 or z=0 then T_WDZ=0. Else write α=f(W,D), β=f(D,Z) under weight WDZ.
+If Z largest and W≤D, α=(w+1)/(2(d+1)), β=(d+2)/(2(z+2)), and same α under WD weight. With q=z+2≤7, normalized score of T_WDZ−7WD−84F(W,D) has coefficient q(42−54α)−7−84α−27(d+2). If its q-slope nonpositive, all terms already negative; otherwise worst q7, coefficient ≤233−27d−231(w+1)/(d+1). Since E[WD]/E[W]=d+1, this gives upper score per E[W]
+ −27d²+206d+233−231(w+1).
+For w≥2 this is strictly negative, because the w=1 expression −27d²+206d−229≤206²/108−229<164 and another −231 suffices. For w=1 the upper debt <164 E[W]. In that case c≥1 implies C≥W and f(C,W)≥1/2 under CW weight, E[CW]/E[W]=c+1≥2. Thus −15CW−63F(C,W) supplies ≥93E[W] and −116W supplies another116, together 209>164. No other group used either term.
+
+If Z largest and W>D, then w≥2 and sorted D,W,Z yields α+β=1−[(d+1)/(2(w+1))](1−(w+2)/(z+2))≥1−(z−w)/(2(z+2))≥11/14>7/9. Thus T_WDZ itself nonpositive. If W≥Z, the two-edge descending endpoint bound gives α+β≥1, same conclusion.
+
+Remaining peak case D>Z>W: z≤4,w≥1 and sorted W,Z,D yields α+β=1−(1−(w+1)/(z+1))(z+2)/(2(d+2))≥1−(z−w)/(2(z+1))≥7/10. Thus T_WDZ coefficient≤21/5, added Z moment ratio≤z+2≤6. Under separate WD weight f(W,D)≥1/6, so T_WDZ−7WD−84F(W,D)≤(126/5−7−14)E[WD]=(21/5)E[WD]≤(126/5)E[W]. This is paid by −116W alone; other CW reserve unused.
+
+A+B+C together prove EΔ0<0 uniformly on all actual raw c,w>0, including d/z zero. All true moment weights preserved. More quantitatively the above pays A and B using only their own groups; C leaves at least 45E[W] reserve in the w=1 ascending branch (209−164), at least 90E[W] in peak case, and otherwise significant unused terms. This quantitative reserve is not yet a proof of Δ0+Δ1≤0; the true x-late Δ1 may positive. No strict retirement, no new source count.
+
+
+### Branch proof: A6_1252_case2_4_wlate_xchain_C_only_uniform_payment_1916
+
+# 1916 — x-late w-late C-only flag paid by actual CWZ donor, uniform small residual
+
+Same actual 1252 case2_4 y-initial fixed unit J, physical Gamma lengths and corrected 1755 formulas. In Δ1=w-late part of x-late J1, split exactly by c/d late flags:
+ Q0=−8TW,
+ QC=−3CTW−9T F(C,W)+9EW,
+ QD=10DTW−15T F(W,D)−15IW,
+ QCD=6CDTW−9DT F(C,W)−9CT F(W,D)+9DEW−9CIW.
+Here X≤Z, T,E,I as corrected 1914. This note treats QC with B0=T_CWZ−10WZ from 1915, replacing that B-only payment. We prove E(B0+QC)≤10 (hence ≤10 E W since raw w≥1), using only fixed comparison path areas and scalar monotonicity. No source retirement; QD,QCD still outstanding.
+
+## Physical inequality for QC
+If X≤C, E=CT−(X²Z/2−X³/3), and CT−E≥XT/3 because X≤Z. If X≥C, E/(CT)≤2/3: the distribution of x on [0,X] weighted Z−x is stochastically no earlier than density proportional X−x, and replacing C by X only increases the probability (1−x/C)_+. At C=X under the latter triangular law the expectation is 2/3. Thus CT−E≥T min(X,C)/3 uniformly.
+
+If C≥W, F(C,W)≥CW/2, so QC≤TW[1.5C−3min(X,C)]. For X≥C this is nonpositive; otherwise T≤XZ and max_{0≤X≤C}X(1−2X/C)_+=C/8. Hence
+ QC≤(3/16)C²WZ.
+Meanwhile B0≤−(13/2)CWZ−10WZ and added C moment ratio E[C²WZ]/E[CWZ]≤c+3≤7 (1915), so combined is nonpositive.
+
+If C≤W put t=C/W∈(0,1], A=6−(9/2)t. We prove
+ QC≤ C²WZ·A²/18 = C²WZ(2−3t+9t²/8).
+For X≤C set u=X/C≤1, v=Z/C≥u. Exact QC/(C²WZ)=A u−(9/2)u²+u²(3u−A/2)/v. If coefficient of 1/v≤0, upper A u−(9/2)u²≤A²/18. Otherwise v≥u gives upper (A/2)u−(3/2)u²≤A²/24.
+For X≥C, u≥1,v≥u and E=C²Z/2−C³/6. Exact ratio is 9/2−3/(2v)−(3+9t/2)u(1−u/(2v)). The coefficient of 1/v is nonnegative; upper at v=u becomes 9/2−3/(2u)−(3+9t/2)u/2, decreasing for u≥1; maximum at u=1 is 3/2−9t/4≤A²/18 (difference 1/2−3t/4+9t²/8>0). Zero X or Z gives QC0. Since t≤1 we may further bound
+ QC≤2C²WZ−(15/8)C³Z.
+This last upper uses C⁴/W≤C³, no moment scan.
+
+## True Gamma coefficient payment
+Only raw c<w remains (integer 1≤c≤3, w≤4). For z=0 all these terms0. Otherwise the combined upper polynomial moment is
+ R=10E[CWZ]−(33/2)E[C²Z]+2E[C²WZ]−(15/8)E[C³Z]−10E[WZ].
+We bound R by 10 through actual sorted Gamma moment formula; no coefficient table.
+
+Case z≥w:
+ R=c(z+2)[10(w+1)−(33/2)(c+1)] + c(c+1)(z+3)[2(w+2)−(15/8)(c+2)] −10w(z+1).
+Its z-slope increases in w, hence upper at w=4. There it is −(15/8)c³−(81/8)c²+(167/4)c−40≤−12c²+(167/4)c−40<0 (c≥1, discriminant negative). Thus z=w is worst. Along z=w expression is convex quadratic in w (positive leading coefficient 2c²+12c−10), so suffice w=c+1 or w=4. At w4,z4 polynomial −(105/8)c³−(435/8)c²+(1035/4)c−200. For c=1 it is −35/4; for integer c≥2 it decreases (derivative already negative at2) and at2 is −5. For w=c+1 and z=w expression is
+ c(c+3)(7/2−13c/2)+c(c+1)(c+4)(c+18)/8−10(c+1)(c+2).
+At c=1 negative directly; for c≥2 the first two terms sum≤0, since 4(c+3)(13c−7)−(c+1)(c+4)(c+18)=−c³+29c²+34c−156>0 (at2=20, increasing to3). Therefore R≤0 in this case.
+
+Case z≤c:
+ R/z=10(c+1)(w+2)−(33/2)(c+1)(c+2)+2(c+1)(c+2)(w+3)−(15/8)(c+1)(c+2)(c+3)−10(w+1).
+Increasing in w; upper at4 is 60(c+1)−(5/2)(c+1)(c+2)−(15/8)(c+1)(c+2)(c+3)−50, decreasing for c≥1 (derivative already negative at1). At c1 value10, and at c2 value−25/2. Thus positive upper only c1,z1, and R≤10.
+
+Case c≤z≤w:
+ R=10c(z+1)(w+2)−(33/2)c(c+1)(z+2)+2c(c+1)(z+2)(w+3)−(15/8)c(c+1)(c+2)(z+3)−10z(w+1).
+Increasing in w, so upper at4. This is affine z, hence suffice at z=c or z=4. These endpoints agree with preceding exact envelope case formulas, and are ≤10 (nonpositive whenever integer c≥2). This proves E(B0+QC)≤10 and no extra cost when c≥2. The 1915 C-group reserve ≥45EW even in its tightest w1 branch can afford 10EW, if no other use is made; keep this expenditure explicit. QD and QCD remain to be paid, so still no full strict scope.
+
+All polynomial sign arguments are common monotonicity/convexity with actual cap endpoints, not per-cap sign verification. Original y-initial same unit J, same true Gamma law and same a-restoration preserved. No grade change.
+
+
+### Branch proof: A6_1252_case2_4_unit_Wminimum_joint_common_shift_analytic_COMPLETE_1755
+
+# Case2_4 final W-min branch, same fixed unit J, strict common shift proof
+
+Actual y initial, c≥2 nonminimum, w>0, **w<c, w≤x,z, w<d** (d-min ties handled separately; x/w ties here). Same original fixed J=Syx+Sxc+Scw+Swd+Sdz. All c=0 fibres strict; c-late w=0 strict. Therefore prove only joint c,w both late score Δcw=J(c,w)−J(0,w)−J(c,0)+J(0,0), a genuine sum of those physical initial flags, not arithmetic selection of separate local prices. All true a restoration weights retained by original exact corrected flag formula.
+
+## One common W-min shift identity
+From actual Δ formula, F(C,W)=CW−W²/2, F(W,D)=W²/2. Correct T=XZ−X²/2, E=∫_0^X(C−t)_+(Z−t)dt, I=1/2∫_0^X[(D−t)_+²−(D−Z)_+²]dt; G=F(D,Z).
+Exact joint physical score
+Δcw = W U + W² V/2,
+U=C(4DZ−25D−23Z−78−24G−3DT−12T−9I)+9(D+1)E,
+V=(D−C)(24Z+30+9T)+33Z+63+9T.
+Since W is true smallest cap, integrating W powers adds that many genuine common Γ shape units to X,C,D,Z. Normalized Δcw/w becomes E[U+(w+1)V1/2] under common +1 shift, V1=E V(L+H) for H exponential. Exact V1=(D−C)(33Z+63+9T)+(42Z+105+9T).
+Now base raw shapes x0=x−w,c0=c−w,d0=d−w,z0=z−w; actual x0≤z0, x0,c0≤3,d0,z0≤4,c0,d0≥1. Let H common independent Gamma shape h=w+1≥2. Exact identities under shift:
+T(L+H)=T+HZ+H²/2;
+G(L+H)=G+HD+H²/2;
+I(L+H)=I+HG+H²D/2+H³/6 (corrected true z cap);
+E(L+H)=E+HCZ+H²(C+Z)/2+H³/3.
+Expand U,V1 with these single common shift identities and use E H^j=(h)_j; exactly
+Δcw/w=E[U+hR1+h²R2+h³R3],
+R1=6CDZ−9CG−21.5CD−9.5CZ−86C+22DZ−19.5D−2.5Z−95.5−33G−7.5CT+1.5DT−10.5T−9I+9E,
+R2=1.5CZ+6DZ−1.5CD−23.75C−10.25D+5.5Z−57.75−3T−9G,
+R3=−8.75−.75C−.75D+1.5Z.
+The h⁴ coefficient vanishes identically. All are common physical polynomials on true base Γ spacings; no cutoff order polynomials or finite coefficient maximum.
+
+## Direct sign of R1,R2,R3
+Write x,c,d,z for base raw shapes in this subsection. Actual T=X²/2+X(Z−X) is nonnegative polynomial of degree2 in true independent Γ increments, so under T tilt E C≤c+2, E D≤d+2. E T=x(z+1)−x(x+1)/2≤9. E≤CT, I≥0.
+R1 T/E/I block ≤[1.5(c+2+d+2)−10.5] E T ≤54. Pointwise 6DZ−9G≤2Z² (D≤Z square, D≥Z formula); 22DZ−33G≤(22/3)Z² similarly. Since E CZ²≤(z+2)E CZ≤6 E CZ and E CZ≤5c, combine 2CZ²−9.5CZ ≤12.5c in expectation. Also E CD≥cd (true nested prefix moments) and E Z²≤5z. Thus
+E R1 ≤−95.5+54−73.5c−19.5d−21.5cd+(110/3−2.5)z
+≤−95.5+54−73.5−19.5−21.5+(110/3−2.5)4<0.
+R2 use 6DZ−9G≤2Z²≤10z in expectation and 1.5 E CZ≤7.5c. Then E R2≤−57.75−16.25c−10.25d+15.5z<0 at c,d≥1,z≤4. R3≤−8.75−.75c−.75d+1.5z≤−4.25<0.
+
+## Direct universal U sign by genuine C bias
+Use E≤CT only, so
+U≤C[4DZ−24G−25D−23Z−78+(6D−3)T−9I].
+Divide expectation by E C>0. True C-size bias expands into a positive mixture of one extra Γ shape unit in an actual gap of C. Thus x′≤4,d′,z′≤5, x′≤z′, d′≥1; each component still has actual cap order. It suffices certify the same raw H expectation for every such shifted shape:
+H=4DZ−24G−25D−23Z−78+(6D−3)T−9I.
+Use true nested Gamma moment ∏(t_i+preceding exponent)_{e_i}; only three actual X,D,Z order guards, explicit common raw scalar polynomials below (letters x,d,z now denote effective shapes).
+
+A x≤d≤z: H exact
+−78−23z−33d+4dz−12d²+1.5x+3xz+6xdz−4.5xd²+1.5x²d−1.5x³.
+Use z≤5 on positive terms and z≥d in −23z. Set d=x+a≥x. Upper becomes
+−78−19.5x+18x²−4.5x³ +a(−36+6x−7.5x²)−a²(12+4.5x).
+a terms negative (quadratic bracket<0), cubic gain 18x²−4.5x³ maximal at x=8/3 gives128/3<78. Strict.
+
+B d≤x≤z: H exact
+−78−23z−30d+10dz−16.5d²−1.5d³−1.5x−3xz+3xd+6xdz+1.5x²−3x²d.
+Use z≤5 for positives, z≥x for negatives: upper C_d+(33d−24.5)x−(1.5+3d)x² with C_d=−78+20d−16.5d²−1.5d³. Square upper negative iff Q=4(1.5+3d) C_d+(33d−24.5)²<0. Exact Q=132.25−2433d+1230d²−207d³−18d⁴. Actual integer d≥1; for d=1 Q=−1295.75; d=2+u, coefficients −1757.75−573u−444u²−351u³−18u⁴, strictly negative. Thus uniform.
+
+C x≤z≤d (corrected I): H exact
+−78−31z+12z²−25d−20dz+1.5x+4.5xz+4.5xz²−1.5xd−3xdz+1.5x²d−1.5x³.
+Coefficient of d≤−25−20z−1.5x−1.5xz<0, set d=z to upper. Result
+−78−56z−8z²+1.5x+3xz+1.5xz²+1.5x²(z−x).
+Since x≤z, cubic sum≤(3/2+2/9)z³ (max x²(z−x)=4z³/27). With z≤5, upper −78−54.5z+[−8+3+5(3/2+2/9)]z²≤−78−54.5z+(65/18)z²<0.
+
+All actual C-bias mixtures strictly negative, U expectation<0. Thus Δcw/w<0 combining R_j signs. Together with c=0 true domain and independently proved c-late w=0 donor, same unit J strictly negative on all actual W-min residual guards. No source count before independent root audit and exact union. Independent literal diagnostic replay of the exact shared shift identity vs corrected J0+J1 double-difference matched every actual W-min cap; this verifies raw formula reconstruction only and is not the bearing sign proof.
+## Transparent shift expansion for independent algebra check
+Using common actual shift q (a physical length), U(L+q)=U+q U1+q² U2+q³ U3, highest q⁴ cancels.
+U1=−20CD+CZ+4DZ−48C−25D−23Z−78−24G+6CDZ−3CT−3DT−12T−9CG−9I+9E.
+U2=−9.5C−20D−3.5Z−48−1.5CD+6CZ+1.5DZ−3T−9G.
+U3=−11+1.5C−3D+1.5Z.
+V1(L+q)=V1+q V2+q² V3, with
+V2=33D+9Z−33C+42+9DZ−9CZ,
+V3=4.5+4.5D−4.5C.
+Hence for common Gamma h, collecting E q=h, E q²=h²+h, E q³=h³+3h²+2h in E[U(L+q)+h V1(L+q)/2] gives
+R1=U1+U2+2U3+V1/2,
+R2=U2+3U3+(V2+V3)/2,
+R3=U3+V3/2.
+This is a common algebra derivation, not per-order coefficients.
+
+## Independent conclusion
+Independent audits 1920 and 1921 checked the final W-min algebra (true common Gamma size bias, U/V/R_j polynomial identity and degree-four cancellation, exact C-bias moments under three genuine X,D,Z orders) and the whole actual source OR (all genuine y-late and y-initial branches, true slot multiplicities and corrected I). No original finite sign maxima bear the proof. Every physical word belongs to one complete same-price proof; actual original summation contradicts the globally fixed strong J>0. Exact source count 57, strict source1252 224/274.
