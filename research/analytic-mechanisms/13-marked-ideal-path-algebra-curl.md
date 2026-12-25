@@ -5163,3 +5163,45 @@ If instead using independent new f2=6 from1874 as base with f3=7 accepted, Msum=
 For context, BEFORE the accepted f3=7, merely using signed f2=5 with the 1874 nonlinear common-intersection capacity already gave a conservative f3≤9: q4,Q8,M14,w9,c=8/3 yields (w−q)c+(w−Q)c²/(Q−c)=44/3≥14. The new actual residual-three proof is now the stronger genuine base. This note is a transfer of proven mathematical mechanisms, not another external task/shape grade.
 
 Scope clarification: the residual bases (T0, T1, T2, T3) contradict no balanced pair in the specified fixed antichain itself, not a no-balance assumption on outside pairs. Their actual full-P law and subgroup transport are justified by the independent scope reconstruction in Chapter 02 (1437ov). This stronger within-B conclusion is essential to the recursive column bounds above. No induced-P probability transfer.
+
+---
+
+### 1205lb — true partial-support terminal chain after forced stem
+
+Independently audited conditional theorem. Extends 1205la to a genuine chain module with common partial upper support. Maintain the actual empty-side unique-cross soft family of kw/ky: D(i)=L,D(j)=L∪{e},U(j)=T,U(i)=T∪{u},e∥u, Q all other labels incomparable to i,j, all above L and below u. A forced initial stem prefix ending at q_k is known to satisfy the fixed comparison p=Pr(i<q_k)<1/3 in the no-balance hypothesis (kw+ky under D9). The result below can instead assume this actual comparison directly, independently of degree/width.
+
+Let M⊆Q be a nonempty actual chain of length m, whose names have identical full outside lower and upper relations: outside lower set in Q exactly the same entire stem prefix ending at q_k; outside upper set in Q empty; all other Q labels incomparable to M. All M members support the same actual subset T_M⊆T and precede u. Their actual T omission count h0=|T\T_M| need not vanish. Assume h0≤(m−1)/3. Then the actual full P has a balanced pair. This is a sufficient guard, not a bound on every partial-support module.
+
+#### 1. Exact conditional first-label formula and chain sweep
+
+Condition the actual full coordinates outside i and M. Let l=max L (sentinel0 possible), t=min T (sentinel1), t_M=first actual successor coordinate in T_M (sentinel1 if none), and u its real coordinate. Define i-window upper V=min(u,t), M-window upper V'=min(u,t_M), h=coordinate(q_k). Actual V'≥V. Conditional on the full exterior, i is independent uniform [l,V], and M coordinates are the order statistics of m independent uniforms on [h,V']; this is exact actual module geometry, not replacement of the original law. Positively weighted fibers have h<V' and l<V.
+
+Put z=min(1,(h−l)/(V−l)), j=(V'−V)/(V−l)≥0. Then p=E z in the original full law. For h<V, the probability f of i preceding the first actual chain label is the expectation of the conditional minimum's coordinate clamped to [l,V], normalized by V−l. Explicitly integrate its survival law on that interval:
+ f = z+(1+j−z)/(m+1) − j^{m+1}/[(m+1)(1+j−z)^m].
+For h≥V, f=1 and z=1. Therefore in both cases
+ f ≤ (m z+1+j)/(m+1).                                  (1)
+
+If no balanced pair, EVERY label of M must be strongly after i. Proof of this fixed chain sweep: when h<V, additionally condition the actual prefix of M below V, of size n, and coordinates of the remaining chain labels. The early chain is uniform ordered in [h,V], since its cap is at least V; this conditioning is independent of i and retains the true weights. For its actual k-th member if k≤n the conditional probability of i before it is z+(1−z)k/(n+1), and otherwise1. Consequently consecutive probabilities have ratio at most two (if k=n then next is1 and the former at least n/(n+1)≥1/2; if both early immediate; if both late trivial). If h≥V both are1. These inequalities average under the original law, so any comparison <1/3 propagates to the next being <2/3, hence in the absence of balance it must remain <1/3. Last chain label has global probability of i before it at least m/(m+1)≥1/2: at fixed exterior, its rank is the max of m uniforms on [h,V'], which stochastically dominates the max on [l,V] by the common quantile coupling, as both endpoints are no earlier. Thus propagation from any earlier label strongly before i is impossible. In particular the first fixed chain label has Pr(i<M_1)>2/3 if there is no balanced pair.
+
+#### 2. Actual Gamma bound for the cap extension
+
+Here uppercase W=t−l, J0=t_M−t. Condition a genuine entire exterior order of L∪T. This is a true L<T ordinal split by actual i,j relations. W is one unit physical gap and J0 is the sum of h_T actual unit gaps, where h_T equals the number of T labels before the first T_M name (or all T labels if T_M empty). All such labels are actual omissions, so h_T≤h0. If h_T=0, J0=0 and j=0. Otherwise the raw uniform simplex (equivalently independent unit Gamma angular) law, fixing W+J0 and normalized internal J0 proportions, has s=W/(W+J0)~Beta(1,h_T). Fix also the other exterior gaps/coordinates, all L coordinates, and the true u coordinate. This does not alter the base angular law before imposing genuine remaining support/volume factors; u can be integrated with ordinary coordinate measure and later conditioned. Its actual upper cap among T is at or after t_M because M precedes u and all successors of u in T are successors of M. In any case any actual cap before t_M is nondecreasing with W and cannot create a decreasing feasibility indicator.
+
+At this fixed geometry, as W increases with W+J0 fixed, all T coordinates before t_M move weakly right (each is l+W+θ J0 with fixed θ∈[0,1]); all later T coordinates remain fixed. Hence the entire genuine Q feasible region (with u fixed) expands: every Q is above L and below u, its actual T upper constraints relax, internal Q relations stay exactly the same. The i volume min(u−l,W) is nondecreasing in W. The actual left e,j component has exact volume W(D0+W/2), D0=l minus the true latest L predecessor coordinate of e (sentinel allowed), by the same integration of kw; D0 fixed nonnegative, and its only changing cap is t. Indeed these two components at fixed L,T are internally disjoint except their own relations, with no cross constraints. Thus the genuine residual volume factor after extracting W is nondecreasing in s. Any fixed feasible u restriction remains unchanged or relaxes as W increases, so is also nondecreasing. All positive-volume conditionings of this actual law have s distributed as Beta(2,h_T) multiplied by a nonnegative nondecreasing likelihood, with all actual supports and actual normalization retained.
+
+The function J0/W=(1−s)/s is decreasing and integrable under Beta(2,h_T), whose expectation is h_T. Chebyshev/opposite covariance gives E[J0/W | true fixed exterior variables]≤h_T; the inequality extends to possibly unbounded integrand by truncation. If u≤t, j=0; if u>t, V=t and V'−V≤t_M−t=J0, so pointwise j≤J0/W. Using the genuine conditional law and then the original mixture over all true exterior words, angles, and other variables yields
+
+ E j ≤ h0.                                             (2)
+
+No normalization of an independently frozen Q or M reference is used. In particular M volume is included within the changing true Q volume, not discarded. The left W factor comes from the true e,j integration; no degree bound on e beyond the original model is required.
+
+#### 3. Conclusion
+
+Averaging (1) with the original true law, using p<1/3 and (2), gives
+ Pr(i<M_1) ≤ (m p+1+h0)/(m+1)
+           < (m/3+1+(m−1)/3)/(m+1) = 2/3.
+This contradicts the fixed first-chain strong orientation required by the no-balance chain sweep. Thus the asserted partial support guard implies a balanced pair.
+
+For example, an actual terminal chain module of length at least four after the true forced initial stem, all its members omitting the same one actual T name and otherwise supporting T, satisfies this condition without any need for a full-T-support leaf. More generally actual h0 allowed up to floor((m−1)/3). For h0=0 this recovers the chain part of la, whose separate rank-interpolation proof is stronger for arbitrary internal module shapes. The D9 application is only conditional on the genuine actual empty unique-cross graph and stem and module guards, no blanket empty-Q claim or source count.
+
+Explicit u-fixed feasibility check for §2: every actual successor of u belongs to T, and is also a successor of every M label because M<u. Thus in each true T word its first successor cannot occur before t_M. All of these T coordinates are fixed by conditioning W+J0 and later gaps. No T label can precede u in the actual poset, since e<j<T and e∥u; any T predecessor of u would force e<u. Thus moving earlier T coordinates never violates a true T<u relation. The actual u floor from L is fixed, and its relations with i and every Q are integrated exactly as their common upper coordinate held fixed. Its incomparability to e,j introduces no constraint. This establishes that fixing the true u coordinate in the angular proof is legitimate for every actual word under the stated support guard, without equalizing u's conditional distribution across words.
