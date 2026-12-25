@@ -3434,3 +3434,74 @@ as each unordered cross edge counted at most once in ||A||_F², and submatrix op
 
 Mathematical PASS after repairs for projection/DV, m3/4 sharp theorem, m5 and m≥6 rigorous counterexamples, rank-two obstruction and cumulant, exact sawtooth martingale/degeneracy/row bounds, cactus and simple triangle ring sharp theorem (strengthened beyond external dependence claim), single-cycle formula and k3/4, and single-mode HW bound repaired with complete proof. Corrections: m4 two literal vectors wrong; m5 self-uncertain examples corrected though histogram exact; m≥6 increment typo corrected; finite rational example certified without decimal assumption; sawtooth linear representative orientation sentence corrected; dependence of four-ring does NOT imply sharp failure, opposite actual theorem proved; single-mode assertion needed and received full proof. No completion claim for arbitrary single cycles k≥5, matching optimal general m-asymptotic, or new poset-origin distribution theorem. Root mathematical review completed, accepted with these exact repairs and limits.
 
+
+
+---
+
+# 1205lx — NEON-4-003 all simple single cycles sharp entropy bound: independent full PASS
+
+External mathematical answer independently reconstructed. All mathematical claims of the requested all-k single directed simple cycle MGF/entropy theorem pass. The following replaces the quoted Mittag-Leffler identity with a direct Parseval derivation and makes the outcome, strictness, and Gibbs duality fully explicit. This proves the exact statement for arbitrary probability distributions on circular orders tested against one fixed directed simple cycle, not an arbitrary circulation decomposition, general poset-origin distribution theorem, or claim of novelty/literature-open status.
+
+## 1. Exact circular and Eulerian model
+
+Fix k≥3 and directed cycle 1→2→...→k→1 with unit oriented edge weights and skew extension F; ||F||²=k in the undirected-edge norm convention. Let U be uniform on circular orders (rotation identified, reversal not). The skew sign pairing X=Σ_{i<j}F_ij S_ij is invariant under rotation since F has zero divergence, and equals the sum of orientation signs along directed edges. Reversal negates X, hence its MGF is even. Fix a representative word starting at label1. Edge 1→2 contributes +1 and k→1 contributes −1, cancelling. Remaining directed adjacent labels 2,...,k have a uniform permutation of relative positions. With n=k−1, let D be their positional sequence descent number; it has the uniform S_n Eulerian law (using inverse permutation makes no distribution difference). Then exactly
+ X=(n−1)−2D,
+ M_k(t)=E exp(tX)=e^((n−1)t) A_n(e^(−2t))/n!,
+ where A_n(z)=Σ_{π∈S_n}z^(des π).
+For n≥2, each descent indicator has mean1/2, variance1/4, distinct non-adjacent indicators independent (relative orders of disjoint pairs), and adjacent joint probability1/6 from a descending triple, covariance−1/12. Thus
+ Var(D)=(n−1)/4−(n−2)/6=(n+1)/12,
+ Var(X)=k/3.
+No external distribution theorem needed for this variance or Eulerian connection.
+
+## 2. Exact Fourier convolution
+
+Use k independent uniform circle angles. Sorting gives the true uniform circular order; K(x,y)=1−2((y−x) mod1) has sum along the directed cycle equal to X, because subtracting actual coordinate gradient around a cycle telescopes. First k−1 circular increments are independent uniforms, last increment is minus their sum mod1. Set f_t(x)=exp(t(1−2x)) on [0,1), periodically extended. Its Fourier coefficient with convention ∫f_t(x)e^(−2πinx) dx is
+ c_n(t)=sinh(t)/(t+π i n).
+The actual MGF is the k-fold circle convolution f_t^{*k}(0). For k≥2, coefficient powers c_n^k are absolutely summable; convolution of two L² functions continuous and Fourier coefficient product identity gives
+ M_k(t)=Σ_{n∈Z}[sinh(t)/(t+π i n)]^k.
+At zero t use continuity. This confirms the external task's starting identity without any independence assumption on the last increment.
+
+## 3. Reduce every k≥4 to a single fourth-power modulus bound
+
+For t>0 let p(t)=sinh(t)/(t exp(t²/6)), a_n(t)=t²/(t²+π²n²) for n≥1. The series coefficient inequality (2j+1)!≥6^j j!, strict j≥2, gives 0<p(t)<1. Each 0<a_n(t)<1. Thus
+ e^(−kt²/6) M_k(t) ≤ p(t)^k[1+2Σ_{n≥1}a_n(t)^(k/2)]
+ ≤ p(t)^4[1+2Σ_{n≥1}a_n(t)^2]
+ = e^(−2t²/3) F(t),
+ where F(t)=(sinh(t)/t)^4[1+2Σ_{n≥1}a_n²].
+The triangle inequality is valid for the absolute convergent complex series; M_k is real positive. Both factors decrease k; for k>4 the comparison is strict, and k=4 is handled by F strict bound. Thus no k-dependent sign of Fourier modes or Eulerian roots needed.
+
+## 4. Self-contained coth identity via Parseval
+
+The Fourier coefficient formula for f_t above and Parseval yield directly
+ Σ_{n∈Z}|c_n(t)|² = ∫_0^1 exp(2t(1−2x)) dx = sinh(2t)/(2t).
+Divide by sinh²(t):
+ Σ_{n∈Z}(t²+π²n²)^(−1)=coth(t)/t   (t>0).
+Subtract n0 term to get external classical partial fraction identity. Differentiation termwise is justified by uniform convergence on each compact subinterval of t>0 (original coefficients O(n^−2), derivatives O(n^−4)). Hence
+ Σ_{n∈Z}(t²+π²n²)^(−2)=[coth(t)+t csch²(t)]/(2t³).
+Equivalently 1+2Σ_{n≥1}a_n²=[t coth(t)+t² csch²(t)]/2. The fourth-power modulus sum is
+ F(t)=sinh⁴(t) Σ_n (t²+π²n²)^(−2)
+     =sinh²(t)(sinh(t)cosh(t)+t)/(2t³)
+     =[cosh(2t)−1][sinh(2t)+2t]/(8t³)
+     =[(1/2)sinh(4t)−sinh(2t)+2t cosh(2t)−2t]/(8t³).
+All exact identities agree with the external response; no reliance on an unproved coth quotation.
+
+## 5. Strict coefficient proof
+
+Linear numerator term cancels exactly. For every m≥0 the t^(2m+3) numerator coefficient is [2^(4m+5)+(2m+2)2^(2m+3)]/(2m+3)!. Dividing by 8t³ gives
+ F(t)=Σ_{m≥0} c_m t^(2m),
+ c_m=4^m(4^(m+1)+2m+2)/(2m+3)!.
+Compare with e^(2t²/3) coefficients d_m=(2/3)^m/m!. Equivalently L_m=6^m(4^(m+1)+2m+2)≤R_m=(2m+3)!/m!. Direct m0,1,2 respectively 6,120,2520 equality on both sides. For m≥2,
+ L_(m+1)/L_m =6(4^(m+2)+2m+4)/(4^(m+1)+2m+2)<24,
+ R_(m+1)/R_m =(2m+4)(2m+5)/(m+1)=4m+14+6/(m+1)≥24,
+ the latter equal24 only m2 and increasing thereafter. Thus strict L<R for every m≥3 (m3 57024<60480), and the common entire series gives F(t)<exp(2t²/3) for t>0. No per-k sign tests. Hence log M_k(t)<k t²/6 for all k≥4,t>0. For k3 the variable symmetric ±1, M_3=cosh t<exp(t²/2) by elementary positive series comparison for t≠0. Reflection symmetry extends to all negative t, equality at t0. This proves ALL integer k≥3.
+
+## 6. Gibbs entropy equivalence and optimal constant
+
+For arbitrary Q on the finite circular orders, KL L and log MGF ψ, Gibbs variational equality ψ(t)=sup_Q[t E_QX−L]. The proven ψ≤k t²/6 gives t E_QX−k t²/6≤L; optimize t=3E_Q X/k to obtain
+ (E_Q X)²≤(2k/3)L = (2/3)||F||² L.
+If E_Q X≠0 the strict MGF implies strict entropy inequality; if E_Q X=0 equality only when L=0, the uniform law. Conversely the directional entropy inequality implies L≥3(E_Q X)²/(2k), so Gibbs supremum over the scalar mean yields ψ(t)≤k t²/6 directly. The constant is nevertheless sharp: Q_t exponential tilt; ψ(t)=σ²t²/2+O(t⁴), ψ'=σ²t+O(t³), L(Q_t)=tψ'−ψ=σ²t²/2+O(t⁴), with σ²=k/3. Therefore (E_{Q_t}X)²/(k L(Q_t))→2/3 as t→0, establishing no uniformly smaller constant. The equivalent centered descent statement has optimal variance proxy (n+1)/12 by rescaling X=−2(D−(n−1)/2).
+
+## 7. Disposition
+
+External answer mathematically FULL PASS. All key algebra, uniform convergence, monotone k reduction, exact coefficient induction, Eulerian/variance connection and entropy sharpness independently verified. The new proof resolves the previous internal unanswered single simple k-cycle bound for every k≥3. Do not infer arbitrary edge-overlap circulations have the same constant; NEON3 genuinely refuted the general cyclic-law bound at m≥5. Do not claim a literature problem was open or global novelty; those are separate from this proof. No D9/W4 source grade or count. Root and independent mathematical acceptance complete.
+
