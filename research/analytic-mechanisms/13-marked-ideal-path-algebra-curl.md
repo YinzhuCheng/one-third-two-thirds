@@ -3723,3 +3723,121 @@ Rising factorial basis f_m(r)=(r)^{↑m} diagonalizes A with eigenvalue m, givin
 
 ## Beta-binomial stochastic sandwich from extremal original caps
 For q future marks in increasing cap order, b_k=a_k+k−1. If all original prefix caps satisfy a_min≤a_k≤a_max, then denominators are between a_min+k−1 and a_max+k−1. Under the true containment hypothesis start R≤a_min (all selected intervals already present in smallest legal prefix). Couple total hit processes using shared independent uniforms. A process with larger denominator and no larger current R+H has no greater hit probability, so total H is stochastically bounded between the Pólya hit process for constant original cap a_max and that for cap a_min. Constant cap b increments by one each step, initial hit/nonhit masses R and a−R yield beta-binomial H with q draws (if a=R, all hits). Thus exact stochastic increasing/decreasing rank threshold bounds transfer with only original cap extremal data, while internal conditional Dirichlet split remains common. No width/degrees and no finite cap table. Equal original caps recover exact beta-binomial; arbitrary extra true constraints would require separate guards.
+
+---
+
+## 1205kr — graph-selected fixed-pair OR closes all soft splits of the D9 saturated nonordinal family
+
+Assume the actual D9 setup of 1205kq §III: fixed incomparable i,j, S the other names incomparable with both, |S|=7, and a genuine cross obstruction. By actual degree saturation (kq) the entire support structure necessarily has
+ D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, e||u,
+after fixed global relabeling if necessary. These are full true transitive sets. L and T arbitrary internal posets, and all exterior lower/upper cross pairs comparable except e||u. Every other label is in S, L, T or {i,j,e,u}.
+
+Assume the ACTUAL S admits a full soft partition S=P⊔Q, with P true S order ideal, Q true S order filter; every p∈P follows e and precedes every T label; every q∈Q precedes u and follows every L label. This is the same support guard as kq except group sizes arbitrary, including empty. Actual P,Q are mutually incomparable: P<Q would imply e<u, and Q<P contradicts P's ideal property and disjointness. Internal P,Q orders arbitrary. Let a=|P|, b=|Q|, so a+b=7.
+
+**Theorem.** Every actual poset under these support guards has a balanced pair. The pair is chosen solely from the full actual graph, before any exterior word, by the following disjoint size OR. It need not be the original focal i,j for unbalanced group sizes, a necessity shown by kq's real 2/5 example.
+
+### Both a,b≥3
+
+Necessarily (a,b)=(3,4) or (4,3). Apply the complete kq same-pair theorem to i,j. This is the exact-angle soft transport proof covering all true E/U target/preimage groups; fixed i,j balanced.
+
+### 1≤a≤2
+
+Choose any actual maximal label p in induced P. This is a choice from the actual partial order, not a conditional comparison. Its full actual upper set is exactly T=U(j): it precedes all T by the soft guard, has no P successor by maximality, no Q successor by mutual incomparability, is incomparable i,j by membership in S, cannot precede any L/e lower label (would precede a focal root), and is incomparable u (p<u gives e<p<u; u<p gives i<u<p). Its full actual lower set contains e, some L labels, and precisely its actual predecessors within P, with no other possible predecessors. Let t=#P predecessors of p; maximality means the other a−1−t P labels are incomparable to p. Thus
+ |D(p)\D(j)|=t≤a−1≤1.
+Actual incomparability degree of p already counts i,j,u (three labels), every Q label (b), and the a−1−t remaining P labels. These disjoint names total 3+b+a−1−t=9−t. Every L label not preceding p is actually incomparable to p, since p<L<i would contradict p||i. Therefore the number of missed common L predecessors is at most t by D9. This is exactly |D(j)\D(p)|≤t (e is a common predecessor). Thus p,j have identical actual upper sets T and maximum exclusive lower difference≤1. Apply the fixed-pair kd theorem with k=0, b≤1, giving Pr(p<j)∈[1/3,2/3]. No use of soft volume or any other pair direction on this branch.
+
+### 1≤b≤2
+
+Mirror the previous branch: choose any actual minimal q in induced Q. Its full actual lower set is L=D(i): above all L by guard, no Q predecessor, no P comparisons, cannot follow i,j,u, e incomparable (e<q<u impossible; q<e<j impossible). Its full upper set consists of u, some T, and t actual Q successors with t≤b−1≤1. Its guaranteed actual incomparable set consists of i,j,e plus all P plus the b−1−t Q noncomparables, totaling9−t. Hence at most t common T labels missed, giving both exclusive upper differences from U(i)≤1. Apply the mirrored kd same-lower fixed-pair theorem with k=0. Thus i,q balanced.
+
+### a=0 (b=7)
+
+The actual e label is incomparable i,u and all seven Q labels: e<q<u impossible, q<e<j impossible. Its degree budget9 already exhausted. Therefore e must be comparable with every L label, and the direction forced L<e (e<L<i impossible). The actual strict lower sets D(e)=L=D(i); U(e)=T∪{j}, U(i)=T∪{u}. Indeed e<j and e<T via j, no other comparable labels beyond L/T/j, and i/u/Q incomparable. Both distinct upper differences have size1, so apply mirrored kd to same-lower pair e,i, k=0. Balanced.
+
+### b=0 (a=7)
+
+Mirror: u incomparable j,e and all P exhausts degree9. Thus u precedes every T (T<u would j<T<u impossible), U(u)=T=U(j), D(u)=L∪{i}, D(j)=L∪{e}; exclusive lower differences size1. kd same-upper pair u,j balanced.
+
+These cases exhaust integer nonnegative a+b=7. The graph guard is directly testable from actual transitive support sets and actual S ideal/filter. When both groups sizeable, the exact original i,j soft transport pays the full bad-target debt; when one group is small, that failure tendency instead forces a genuinely new pair with small true support difference by the SAME Δ9 budget. The empty cases use actual cross endpoint instead. This is a real complementary parameter OR, no conditional sign choice or native cap profile check. In particular the real 2/5 disjoint-component example has unbalanced focal pair i,j, but the small group's maximal label and j necessarily form another balanced pair as shown. No claim all saturated nonordinal D9 graphs admit this full soft partition; that structural guard is essential to this theorem. 
+
+
+---
+
+## True omission signatures, active-closure capacity and lowest maximum-antichain migration
+
+Let actual B antichain in finite P, w≥2; use genuine private support sets L*,K* of1863. For each actual partial support z define missing signature M(z)={x∈B: x∥z}, a nonempty proper subset (because z supports some B and cannot be predecessor of one/successor of another B). Keep lower/upper sides separate and retain multiplicity of distinct real labels with the same signature. If max incomparability degree Δ, r=Δ−w+1≥0, each B name has at most r outside incomparables, hence total signatures' incidence Σ|M(z)|≤wr, row occurrence≤r. True neutral outside names omitted from both sides only reduce available budget.
+
+## Omission inclusion and actual support closure
+For actual lower support comparability p<q, every B above q is also above p, so M(p)⊆M(q). For upper support p>q, every B below q is also below p, so M(p)⊆M(q) in the upper outward direction. Thus noncomparable signatures by set inclusion force actual incomparable labels on that side. In particular distinct signatures of the same cardinality give a genuine external antichain (one representative each); a same-signature group need not be incomparable.
+
+In1866's genuine strong path relative capacity, lower T_L is union of actual D(y)\D(x) for selected edge x→y, i.e. lower columns with x∈M(z), y∉M(z) (true 1→0 transition along edge); upper T_U similarly x∉M(z),y∈M(z) (0→1). Its actual lower token closure ↓_{L*}T_L is contained in the actual labels whose signature is subset of a signature occurring in T_L; likewise actual upper ↑_{K*}T_U. Let C_L(E),C_U(E) count precisely these signature-subset supersets with real label multiplicity, not virtual subsets or fake graph edges. Then any genuine selected strongly oriented edges with distinct sources/targets must satisfy
+C_L(E)+C_U(E)>τ|E|, τ=2(1−sqrt(2/3)),
+by1866 true closure capacity. This gives an incidence-only necessary obstruction to the actual strong directions (using an upper bound on the actual closure). If all actual signatures on a side are mutually non-containing apart from equality (e.g. equal cardinality), the closure stays inside their signature classes; if each signature unique it is T itself, so no reference-disjoint guard needed. If actual label multiplicity per signature≤μ and every selected witness signature size≤h, each such distinct transition signature contributes at most μ(2^h−1) to this upper bound (only NONEMPTY subsets occur). Better use the exact actual signature-subset count, not this loose upper.
+
+Along the original full strong order under no-balance, any lower private column with no 1→0 transition must be a proper nonempty suffix of omissions, hence omits the last B name; any upper without 0→1 transition is a proper nonempty prefix, hence omits first B. Therefore at most r lower and r upper partial columns are nontransitioning. This is an actual sparse-row restriction; it does not say the transitioning columns each have a unique donor, since closure/same signatures may overlap. With a structural interval signature guard each such column has at most one appropriate transition, which can further constrain the edge-to-support incidence. No claim of a full D9 classification from these necessities.
+
+## Lowest maximum-antichain migration
+Now let w be the actual width of P and choose a maximum antichain B minimizing Σ_{x∈B}h(x), h(x)=length of a longest chain ending at x (finite). Then the actual ideal L=∪D(B) has width ≤w−1. Indeed if it contains an actual antichain Q of size w, take any Dilworth partition of the ORIGINAL P into w chains. Both B and Q meet each chain exactly once. For q∈Q paired with b∈B in the same chain, they are comparable. Since q∈L, q<b′ for some actual b′∈B; q cannot be above its paired b (then b<q<b′ contradicts the antichain, including b=b′). Thus q<b, so h(q)<h(b) for every chain pair. Summing contradicts minimality. The reverse statement holds for a highest maximum antichain choosing maximal sum of h (or dual heights), so its upper support filter has width≤w−1. These are separate choices; not asserted simultaneously.
+
+Consequently for a lowest maximum B, the poset of *distinct actual lower missing signatures ordered by set inclusion* has width≤w−1: any antichain of signatures would give an actual equally large lower-support antichain. In particular the #distinct lower signatures of fixed size is ≤w−1, and if every B name had a lower support whose missing signature is exactly that singleton, those w actual pairwise-incomparable support labels would migrate downward, contradiction. Topmost dual. This proof is pure original support geometry; it DOES NOT say any balanced pair in the induced lower ideal is balanced in full P, nor use such an invalid transfer.
+
+An additional degree restriction for ANY actual support-label antichain Q of size t outside B: every z∈Q is incomparable with its t−1 fellow Q names and its |M(z)| actual omitted B names, disjoint sets. Hence |M(z)|≤Δ−t+1. For a family of t mutually non-containing signatures on one side, this applies to every representative; if label choices with same signatures form a larger actual antichain it only strengthens. Thus high-cardinality missing signatures cannot coexist with too wide a genuine support antichain. This is a real lowering of feasible signature-family width: a fixed multiplicity-free group of distinct signatures of sizes ≥h and mutually non-containing has t≤Δ−h+1 (and ≤w−1 for the lower support of lowest max B). It complements 1863's exact S*=Σ missing-edge 1/|M(z)|, without substituting any induced-law balance.
+
+---
+
+## Automatic actual subgroup choice by support signatures, with sparse-row packing complement
+
+Let fixed actual antichain B, w≥2, true partial support columns z∈S*=L*∪K* as1863. Each column is a binary actual omission pattern M(z)⊂B nonempty proper; same-side/actual labels retained. For any T⊂B, a column contributes to its own true private support count exactly iff 0<|M(z)∩T|<|T|. Other B names are neutral to T; globally common or neutral outside labels remain constant. Thus S(T) is exactly the number of actual columns nonconstant on T. The true probability theorem1863 applies to this actual T in the ORIGINAL P.
+
+## Exact partition selection
+For any fixed partition B=T1⊔...⊔Tm into nonempty classes, sum of within-class support counts Σ S(Ti) equals the number of mixed-column/class incidences, each actual column counted once per class on which nonconstant. If m<w and
+Σ_i S(Ti) ≤ τ(w−m), τ=2(1−sqrt(2/3)),
+then some true Ti of size≥2 has S(Ti)≤τ(|Ti|−1), since singleton contributions and denominators both zero. Therefore that fixed subgroup contains an actual balanced pair by1863. More quantitatively some nonsingleton Ti has ratio S(Ti)/(|Ti|−1)≤(ΣS)/(w−m), yielding δ(P)≥F((ΣS)/(w−m)). This is a purely actual graph selection before seeing any exterior coordinates; no conditional score choices.
+
+A natural way to build the partition is by actual omission signatures on selected columns: two B names grouped iff their support bits on those real columns match. Those chosen columns then contribute zero within-class. Remaining columns may duplicate across classes, but only if genuinely mixed there; the exact objective above retains that cost.
+
+For a single actual partial support z, split T into two nonempty groups T0,T1 by its actual bit. Let n_sep be #real columns mixed on T but constant on both T0,T1 (i.e. same split as z or complement on T), n_cross be #columns mixed on BOTH groups (all four joint bit cells nonempty). Each remaining mixed column appears in exactly one child. Thus exact
+S(T0)+S(T1)=S(T)−n_sep+n_cross.
+For |T|≥3 at least one child nonsingleton. If n_sep−n_cross≥ S(T)/(|T|−1), the smaller attainable support-per-path ratio in the children improves or equals parent, by weighted averaging denominators |T|−2. More directly if S(T)−n_sep+n_cross≤τ(|T|−2), a child gives balance. This supplies an actual support crossing/separation criterion for useful antichain subgroup reduction; a split with excessive crossing duplication is not automatically helpful.
+
+For a uniformly random k-subset T (2≤k≤w), each actual column missing size m contributes in expectation
+1−[binom(m,k)+binom(w−m,k)]/binom(w,k)
+(with impossible binomials zero), exact hypergeometric. Some real T achieves at most the sum of these expectations, and 1863 applies. This is a lawful combinatorial averaging selection but need not improve the full B bound; structured partitions above are the more useful complementary route.
+
+## Sparse actual omission rows: rotation packing
+Suppose max incomparability degree Δ, r=Δ−w+1. Each actual B name has total missing row size ≤r across genuine lower/upper partial columns; partition the row into M_L(x),M_U(x). If two rows share M_L then their FULL strict D sets identical. If their upper rows differ by at most one exclusive label in EACH direction, the actual same-predecessor almost-twin rotation (previous independently signed) gives a balanced pair. Briefly, to upper-bound each orientation, fix its unique extra successor if present, swap the two labels if that successor not between, otherwise rotate the pair and successor; all actual common successors after the later label, all predecessors shared; two injective branches to reverse orders. This does not need the unique extra label to be internal to B, since only full extension probability used here. Dual for equal M_U. Thus no-balanced implies within true equal lower row and fixed upper missing cardinality h≥1 no two upper missing subsets share an (h−1)-subset. The actual #such rows≤binom(S_U,h−1)/h, by counting (h−1)-subsets contained in each (no duplicated). For h=0 at most1 by twin symmetry. Dual for lower. This is actual support-set packing, not rank chart enumeration.
+
+In particular r=1: rows are empty, one lower omission, or one upper omission. Two lower rows balance by same U and dual almost-twin; two upper rows likewise; empty row balances with any single omission row. Thus an antichain of ≥3 actual names under r≤1 has an internal balanced pair (unless already trivial duplicate). This is an immediate independent sparse-support corollary, width/degree parametrized.
+
+For r=2 write S_L=|L*|,S_U=|K*|. Under no balance:
+- at most one (0,0) empty row;
+- at most one row each type (1,0),(0,1);
+- rows type (2,0) have pairwise disjoint two-element lower missing sets (same upper, intersection would give exclusive difference≤1 each). If (1,0) exists its single missing label belongs to none of those pure lower pairs (otherwise one extra difference). Thus if e_L indicator of (1,0), #pure lower pairs≤floor((S_L−e_L)/2), dual.
+- type (1,1) rows form a matching in the actual bipartite graph of lower and upper missing labels: no two share a lower label (same full D, upper singleton diff≤1) or upper label (dual). Thus their number≤min(S_L,S_U). All these are actual label signatures, no cap scan.
+Hence necessary
+w≤e_0+e_L+e_U+floor((S_L−e_L)/2)+floor((S_U−e_U)/2)+min(S_L,S_U),
+where e_0,e_L,e_U∈{0,1}, and e_0 incompatible with e_L=e_U=1 or either nonzero (empty row against single omission balances). In particular w≤3+floor(S_L/2)+floor(S_U/2)+min(S_L,S_U)≤3+S_L+S_U. This support packing lower bound on S complements (and can exceed) the square-root capacity lower bound, but is not alone a universal r=2 contradiction because actual S can be large. If all rows type(1,1), their distinct lower support labels have mutually non-containing actual signatures (each misses its own mixed B and supports others); thus for a lowest maximum antichain this all-mixed pattern is impossible by1867 (true lower antichain size w migrates). No assumption that lower induced-poset balances transfer.
+
+These results supply true signature-based subgroup choice, crossing count, and sparse-row parameter necessity. They are not an omitted-shape table, nor a new proof of every D9 case.
+
+---
+
+## 1876 — exact named-probe joint event formula in true variable prefix windows
+
+Same fixed actual disjoint-slot interval and increasing free-prefix guard as1874–75. At future step t, denominator b_t fixed true legal slot count. Select in advance a collection S of genuinely named future restored labels, assigning each to one of the already fixed disjoint actual intervals i (event that this particular label lands there). All unspecified future labels may land anywhere legal. Let m_i be the number of selected labels assigned interval i, M=Σm_i. Then exact joint event probability conditional on initial actual slot sizes r_i is
+Pr(all named probes hit assigned intervals)=
+   [∏_i (r_i)^{↑m_i}] / [∏_{t∈S} b_t]
+   · ∏_{t∉S, t≤last(S)} (1+M_t/b_t),
+where M_t=#selected steps strictly after t. The same formula handles a single marked point's preceding interval and arbitrary chosen subset of later labels; no independence assumption, no order-of-probes averaging.
+
+Proof by backward conditional expectation. Define ordinary update P_b=I+A/b on functions of tracked interval lengths, A f(r)=Σ_i r_i(f(r+e_i)−f(r)); true containment makes remaining outside probability exact. For a forced hit in interval i, restricted mass operator H_{i,b} f(r)=r_i/b·f(r+e_i). On product rising basis F_m(r)=∏_i(r_i)^{↑m_i}, exact identities
+P_b F_m=(1+|m|/b) F_m,
+H_{i,b}F_m=F_{m+e_i}/b.
+Starting from constant1 and applying actual step operators in reverse chronological order, each selected probe raises its assigned exponent by1 and contributes 1/b_t; each unselected probe contributes scalar (1+number of remaining forced probes/b_t). Final expression above. Formal zero length intervals give zero probability if any positive number assigned. Actual interval boundary/containment stable as detailed1874.
+
+This yields all intersections of arbitrary named-probe interval events and, by ordinary inclusion-exclusion over finite selected probe set, any prescribed hit/miss pattern or signed multilinear polynomial in their indicators. For a true fixed point z, taking one interval of all legal slots before z (right endpoint z) and enough prefix containment gives exact probabilities for arbitrary selected future labels falling before z, then complements after z by inclusion-exclusion. If z is itself a tagged earlier inserted free prefix label with initial rank R uniformly 1..b_i, integrate the rising factor by (b_i+1)^{↑M}/(M+1) (single interval) as in1874. For M1 recovers exact effective length pair law; M≥2 keeps higher joint information. This is a genuine algebraic extension of two-point rank transfer to named multi-point path events, independent of width and incomparability bounds, but not arbitrary-poset representation: selected interval boundaries and all containment guards must be fixed before future insertions, and the original outer fiber's true multiplicity must still be retained.
+
+## Constant cap consistency
+For all future labels sharing one original cap b_t=b_0+t−1, the ordinary unselected scalar factors telescope against forced 1/b_t factors, giving the familiar identity
+Pr(assigned named events)=∏_i(r_i)^{↑m_i}/(b_0)^{↑M}.
+Thus selected named probes are exchangeable with Dirichlet parameters r_i plus actual untracked slots, consistent with1875. For unequal actual caps, the probe-order dependence is explicit in b_t and M_t; it cannot be dropped. In terms of the operators, A and H_i satisfy A H_i−H_i A=H_i on the rising basis (A eigenvalue |m|, H_i raises degree by1), different H_i commute, and moving an update past a marked event yields exactly the scalar grade shift. This is a marked discrete rank-path algebra, not a claim of ordinary Hibi equivalence.
