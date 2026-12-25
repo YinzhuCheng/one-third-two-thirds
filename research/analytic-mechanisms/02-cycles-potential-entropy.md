@@ -615,3 +615,257 @@ $$B_*+U_L+U_R-D+K\le(w-1)/3$$
 只删两个真实不比名 x,y，所有其他名字（包括其它 roots）全保留 exterior；固定真 exterior 后两实际 windows 独立 uniform，外部原权**恰两窗体积 AB**。设真 overlap W、窗长 A,B，lost lengths a=A−W,b=B−W。cross skew 绝对值 $a/A+b/B-(a/A)(b/B)$，nested skew 的绝对值≤外侧两尾总/外窗长，disjoint 1。统一 $|m|\le a/A+b/B$。固定真词内窗 i rank length g_i≥1，lost rank count k_i（可为双段 union）。基础 lost ratio R~Beta(k,g−k)，固定真实总 A、lost/overlap各归一比例和外 gaps 后，另一实际窗为 $C+A(1-R)$，A窗因子常数；倾斜递减给真实 $ER\le k/g$，精确条件 mean $(k/g)[1-\alpha/(g+1)]$，$\alpha= A(g-k)/[g C+A(g-k)]$（0/1端确定）。故原真实 word weights 的 $E(k_x/g_x+k_y/g_y)\le1/3$ 足够**固定** pair 平衡，即使帽序变，非局部换 pair。
 
 真实 D_i,U_i,O_i 为两名以外的严格前/后/不比集。$K_i^-=|D_j\setminus D_i|+\max_{z\in D_j\setminus D_i}|I_P(z)\cap O_i\cap O_j|$，$K_i^+$ 同式替 U，空差表示相应端点 strict order 不出现、K=0。见证 z 是 j 的实际最晚 lower 或最早 upper；若位于 i 窗内，失去的每 elementary rank 对应一个真实差集名或两个 O 交内且与 z 不比名（实际前/后序迫该二分）。若正 overlap，$k_i\le K_i=K_i^-+K_i^+$；严格分离时至少一 loss 分支给 g_i−1≤K_i且 K_i≥1（实际不同端点；L_j=U_i 对原不比名不可能）。真实内 reservoir R_i−1 个外名都在全 D_i 后且全 U_i 前 ⇒g_i≥R_i。故 $K_x/R_x+K_y/R_y\le1/3$ 自排 disjoint（分离则某项≥1/2或≥1）并给该原 pair 平衡；也可用两项都(K_i+1)/R_i的粗界。无共同 lower/upper 或 Δ 限制；只删两名不可忽略其它真实因子。无等级。
+
+
+## IV. 1205fp — exact true common-overlap word skew and large two-sided cancellation
+The preceding loss bound can be strengthened by integrating the actual conditional comparison numerator directly. In each exterior word, all relevant interval lengths are sums of independent base unit Gamma gaps. Replacing uniform simplex gaps by Gamma preserves the true ratio because both the comparison-weighted volume numerator and actual normalization |I_x||I_y| are homogeneous of degree two (the common total gap moment cancels). The actual exterior-word mass is proportional to the resulting Z below; the true full comparison is their Z-weighted average, not an unweighted average.
+
+For positively overlapping crossing windows L_x≤L_y≤U_x≤U_y, let i≥1 be common intersection rank, j≥0 the left protrusion rank of x, k≥0 the right protrusion rank of y. Independent base lengths W~Gamma(i), A_l~Gamma(j), B_r~Gamma(k) (rank zero deterministic). Then
+Z=E[(W+A_l)(W+B_r)]=i(i+1)+i(j+k)+jk=(i+j)(i+k)+i.
+The signed conditional skew of x before y after true gap integration is
+m_word=1−E[W²]/Z=[i(j+k)+jk]/Z≥0.
+Opposite crossing reverses sign. A sufficient and exact per-word crossing balance condition is i(i+1)≥2i(j+k)+2jk. Disjoint windows have skew ±1, normalization E|I_x||I_y| from their disjoint true length factors.
+
+For nested windows with outer root x and inner root y, let i≥1 be inner rank, j,k≥0 the outer left and right protrusion ranks respectively. The independent Gamma lengths W,A_l,B_r give
+Z=E[W(W+A_l+B_r)]=i(i+1+j+k).
+At fixed exterior coordinates m=(A_l−B_r)/(W+A_l+B_r); multiply by actual volume W(W+A_l+B_r), integrate the numerator W(A_l−B_r). Hence exactly
+m_word=(j−k)/(i+1+j+k).
+Conditional signs can reverse between words, but this exact word formula and its true Z are retained. Equal cap ranks are deterministic zero-length offsets.
+
+A structural large-protrusion cancellation theorem: suppose the actual support sets have D_x⊆D_y and U_x⊆U_y. Then I_y⊆I_x in every exterior word, by last predecessor/first successor rankings (the empty lower/upper sets use sentinels). The root names are fixed, not chosen by the word. Let J_max=K_x^- and K_max=K_x^+ from III's actual support/witness budgets, giving j≤J_max,k≤K_max in all words. Define actual forced offset counts
+J_min=|{z∈D_y\D_x : d<z for every d∈D_x}|,
+K_min=|{z∈U_y\U_x : z<u for every u∈U_x}|.
+Each such lower name lies strictly after the outer last predecessor and at or before the inner last predecessor, and is an actual outer-incomparable name (a predecessor of inner cannot be an actual successor of outer). Thus j≥J_min. Each such upper name lies at or after the inner first successor and strictly before the outer first successor, likewise actual outer-incomparable; hence k≥K_min. Vacuous quantification handles sentinel sides. These sets may be empty, and no assertion that every set-difference name is a forced offset is made. Finally let inner rank i≥R≥1 in every true word, e.g. using III's actual reservoir for y.
+
+The function (j−k)/(i+1+j+k) is increasing in j, decreasing in k. On the positive-sign region it decreases with i, and on the negative-sign region its absolute value decreases with i. Thus if the fixed real graph parameters satisfy
+2J_max−4K_min ≤ R+1,
+2K_max−4J_min ≤ R+1,
+then each actual true word has |m_word|≤1/3. Indeed for the positive side 3(j−k)≤i+1+j+k is equivalent to 2j−4k≤i+1, and the first inequality suffices; the second treats the other sign. The true full Z-weighted average therefore gives the actual fixed pair balanced. Equality suffices. This permits arbitrarily large lower and upper protrusions simultaneously provided the two directional actual support budgets compensate, even when the small-total-loss criterion of III fails. No width or degree bound.
+
+A simple exact example: take exterior chain L of j labels, then chain C of i−1 labels, then chain R of k labels; x has no exterior predecessors/successors (outer sentinel window), y is above all L and below all R, incomparable with all C and x. The true exterior word is unique. For j=k arbitrarily large, actual skew is zero by the exact formula (inner rank i); actual root windows have vastly different lengths and predecessor/successor sets, but the pair is exactly balanced. Here forced lower/upper counts equal their entire differences, witness intersection contributes zero since exterior is a chain. Max incomparability degree grows with j+k, whereas width≤3 (indeed x plus a chain element incomparable with y when C nonempty yields width3, otherwise width2). This illustrates the large balanced-two-sided-offset regime, not a universal claim for arbitrary unrelated supports.
+
+
+
+## Actual overlap: approximate swap plus common-core matching and nested cancellation (1437lz)
+Companion to 1205fo/fp, which keeps all other labels exterior and deletes only the two chosen names. Here we retain a genuine common-core antichain window model with all of its original volume factors; extra weight is not dropped. No width/degree census.
+
+### 1. True near-support pair, all original factors retained
+Take two fixed actual distinct incomparable labels p,q with real windows I,J in a true exterior-chain antichain model. All actual windows (including all n remaining cofactor supports F_j) contain a common positive physical core C. No requirement that each F_j contains all of the larger intersection K=I∩J. Let U=I\J,V=J\I; these are actual gap sets disjoint from each other and from K and C. They can be disconnected initial/terminal support pieces. Let g,u,v be their original raw Gamma shape sums (g>0, u,v≥0). If h factors are supported exactly on C and absorbed into the core by exact size bias, count their shifts in g and remove them from n; all remaining true factor supports stay unchanged. Let N=n+2. For each nonempty exclusive support, d_U/d_V is number of other cofactor supports meeting it, excluding both probes. Neither opposite probe meets the respective exclusive support.
+
+At fixed true exterior coordinates, the two actual positions are independent uniforms on I,J. Put s=|U|/|I|, t=|V|/|J|. On event both positions lie in K, swapping the two actual labels preserves legality and their joint measure, so their signed comparison expectation cancels exactly. This is the measure-preserving part of the approximate swap, not an asserted global automorphism. On the complementary event signs have magnitude≤1. Consequently
+ |m_{pq}|=|2Pr(p<q)−1|≤E_true[s+t−st].
+Even if exclusive pieces lie at both ends, no sign assumption is needed. The actual conditional event both positions outside overlap is st, on same full original weight.
+
+Cancel only p's own window factor for E s; the remaining tilt contains q's full true factor and every F_j. Independent positive Gamma component shifts give exclusive shape≤u+d_U and overlap shape≥g, since q never contributes U. Thus positive denominator-weighted ratio mixture gives
+ S=(u+d_U)/(g+u+d_U), E s≤S,
+and likewise T=(v+d_V)/(g+v+d_V), E t≤T. If U empty set S=0 exactly and use no quotient involving u. Similarly V.
+
+If both u,v>0, joint donor E st is exactly two actual probe positions in their mutually disjoint exclusive supports. 1437lq/lt applies, because the true cofactor supports contain common C and U,V outside C. Moving all n cofactor marks into C increases common K shape by n, preserves U,V base shapes, and simultaneously maximizes both actual denominator lengths. Thus
+ D0=uv/[(g+n+u)(g+n+v)+g+n].
+With true overlap fractions o_Uj/u,o_Vj/v, f_j=base shape of actual F_j after any core size bias, retain at least
+ D = D0 [1+Σ_j (o_Uj/u+o_Vj/v)/(f_j+N−1)],
+as proven by genuine matching/posterior cancellation lt. Stronger higher matching/omission terms of ls/lt can be substituted on the same true supports. If either exclusive support empty, set D=0, no division by zero.
+Therefore
+   S+T−D ≤1/3
+is an explicit sufficient condition for the fixed actual pair to be balanced. When both exclusives vanish the pair is exactly exchanged, margin zero. This generalizes lu's opposite pure windows without assuming a fixed conditional direction. It uses true full-factor weights, not fo's two-name-only density.
+
+Compare with fo: its actual pair-only exterior model has no remaining antichain-factor shifts (all other names are conditioned exterior coordinates), and uses true support/witness rank budgets K_i and reservoirs R_i to control actual lost ranks. That structural criterion may be used independently. The present common-core criterion uses a different actual conditioning (a whole window antichain), so d_U,d_V and f_j are genuine extra factors in this conditioning, not inferred equal to fo's predecessor/successor differences. If both hypotheses available, either sufficient pair test may be chosen. No unlicensed transfer or dropping other factor weights.
+
+### 2. Signed cancellation when the two actual windows are nested
+Suppose actual inner J=K and outer I=L⊔K⊔R with exclusive physical left and right pieces of shape l,r. All cofactor factors F_j still contain common C⊆K. Conditional actual outer-before-inner signed expectation exactly (|L|−|R|)/|I|. After cancellation of I, the true numerator/denominator ratio equals
+ E_{K·prod F_j}(|L|−|R|)/E_{K·prod F_j}(|K|+|L|+|R|).
+Each positive leaf component has independent raw shapes, with K shape g'≥g+1+h_K, where h_K counts other F_j whose entire support lies in K (the actual inner factor itself supplies one mandatory mark). The left/right shapes satisfy l≤l'≤l+n_L, r≤r'≤r+n_R, where n_L,n_R count remaining F_j touching corresponding exclusive support. These counts exclude inner and outer factors. The signed component ratio exactly (l'−r')/(g'+l'+r'), and true ratio is positive denominator-weighted combination.
+
+If 2(l+n_L)−4r≤g+1+h_K and 2(r+n_R)−4l≤g+1+h_K, every component ratio has magnitude≤1/3, hence actual fixed pair balanced. Direct proof by rearranging threefold numerator threshold in each sign. This is the common-core full-factor analogue of fo/fp's true two-name nested offset cancellation. It permits large protrusions on both sides when their differences (including actual shift support budgets) compensate. There is no need to move all marks to core for this simple nested signed bound. If one direction condition fails, no inference of imbalance; it is merely a sufficient guard. No no-balance or global orientation hypothesis needed.
+
+
+## True mixed-anchor exclusion gives globally fixed wing assignment and automatic reverse guards (1437ma)
+Combines genuine nested two-sided cancellation 1205fo/fp and 1437lz with fixed-path mixed-wing one-sided mechanism 1437lw. Structural decision independent of width/degree, under explicit true chain-window guards; no native counts.
+
+### Actual anchors and no-balance classification
+Take a genuine exterior chain/antichain model, all actual window factors contain the same full common core C. Fix two actual selected pure inner anchors p,q, with windows C+L_min and C+R_min respectively (positive left/right contiguous tails, shapes l,r). They are fixed globally, not selected by word or realization. Their actual signed margin p→q is nonnegative by true opposite geometry. Let c denote base core shape, including any exact C-only spectator size bias as in lu.
+
+Consider an actual mixed selected label x with left/right true tail lengths L_x,R_x, both containing the respective inner pure tail as actual support (shapes a,b, a≥l,b≥r). Thus both p and q windows genuinely nested inside x. Conditional true nested sign identities:
+ m(x,p|coords)=(L_x−L_min−R_x)/W_x,
+ m(q,x|coords)=(R_x−R_min−L_x)/W_x,
+where W_x=C+L_x+R_x. Hence after true original averaging
+ m(x,p)+m(q,x)=−E_true[(L_min+R_min)/W_x].
+This exact identity couples two named comparisons, no local orientation or independent averaging.
+
+Let e_x count other true factor supports meeting L_min∪R_min. Cancel x's own window factor for that fraction expectation. Positive Gamma components of other factors have numerator shape≤l+r+e_x, complement shape≥c. Therefore
+ E_true[(L_min+R_min)/W_x] ≤ (l+r+e_x)/(c+l+r+e_x).
+If l+r+e_x≤2c, this is ≤2/3. Assume no balanced pair in actual poset (or just among comparisons used here and the eventual path). Then p→q is strong (>1/3), and each of x→p and q→x signed margins must have magnitude>1/3. Their sum lies in [−2/3,0]. Thus they cannot both be negative (sum<−2/3), nor both positive. Exactly one is positive strong. Accordingly x is either globally strong before p (assign x to left wing), or globally strong after q (assign x to right wing). Assignment determined by global actual probabilities before using path bound, never by exterior realization. This is a proof-under-contradiction structural no-middle rule, not an unconditional assertion that actual majority is transitive or these signs are always strong in arbitrary posets.
+
+### Automatic reverse guard and improved charge
+If x assigned left by x→p strong, exact nested identity also reads
+ m(x,p)=1−2E_true[R_x/W_x]−E_true[(C+L_min)/W_x]>1/3.
+So E_true[R_x/W_x] < 1/3−(1/2)E_true[(C+L_min)/W_x] < 1/3. This is precisely the actual protrusion mean needed for reverse guard lw, now forced by no-balance and the globally strong actual anchor rather than externally assumed T≤1/3. Right assignment mirror gives left protrusion mean<1/3. These implications use global same-law actual comparison; never assume local signs.
+
+For a precomputable stronger bound, let e_out,L count other true factors meeting W_x\W_p (actual outside of inner reference support), e_out,R analogously W_x\W_q. Cancel x's own factor again. Each component numerator shape for W_p≥c+l, complement shape≤a−l+b+e_out,L. Hence
+ G_L=(c+l)/(c+a+b+e_out,L) ≤ E_true[(C+L_min)/W_x],
+ G_R=(c+r)/(c+a+b+e_out,R) ≤ E_true[(C+R_min)/W_x].
+Let T_L,T_R be the ordinary true protrusion cap of lw for choosing respective wing, i.e. T_L=(b+e_right)/(c+a+b+e_right), T_R=(a+e_left)/(c+a+b+e_left), where e_right/e_left count other actual factors touching those actual protrusions. Under its strong-anchor assignment, left charge is bounded by C_L=min(T_L,max(0,1/3−G_L/2)), right by C_R=min(T_R,max(0,1/3−G_R/2)). If 1/3−G_side/2≤0, such a strong assignment cannot occur at all; max with zero is simply a safe structural convention for unused side. All positive assignments have strict reverse guard and valid upper charge. Thus irrespective of which admissible strong direction occurs, its one-sided path upper charge is ≤max(C_L,C_R). This can improve over T and is strictly below1/3 for actual admissible assignment.
+
+### Orientation-independent structure function
+Allow any selected subgroup of w actual windows including p,q, pure additional labels on both sides with main tails containing their pure inner anchors, and mixed labels satisfying either of:
+- adaptive class: both pure inner supports genuinely contained, and l+r+e_x≤2c as above;
+- static class: preassign a side once with main tail containing its anchor, and ordinary T_i≤1/3 as in lw.
+Spectator windows may be arbitrary true core-containing factors, all remain in the true original weight. Before applying main decision one may also directly test any actual pair via 1437lz or 1205fo if those separate real hypotheses hold; a success immediately balances, but failure does not assign a direction.
+
+Compute B_* from 1437lv using maximum actual left and right tails over all selected labels, even if a tail maximum belongs to a mixed label eventually assigned to opposite wing. Outer-extra sets relative p,q are real supports; count actual factors touching each and their union. In any eventual fixed assignment, chosen main-tail extrema are subsets of these larger maxima, so both pointwise log costs are bounded by these globally precomputable ones. Actual positive leaf expansion retains true count budget H, and harmonic water-fill unchanged. Pure anchor cross p→q uses original U_L+U_R−D of lu unchanged, including every true mixed label as a cofactor.
+
+Set K_adapt equal sum over adaptive mixed labels of max(C_L,C_R), and K_static equal sum over static mixed labels of T_i. Overcharge endpoints if useful, never omit a required mixed charge. If
+ B_* + U_L+U_R−D + K_adapt+K_static ≤ (w−1)/3,
+there is a balanced actual pair. Proof by contradiction: assume no balanced pair; assign adaptive labels by their globally actual anchor signs just proved, static labels by stipulated support assignment. Now choose a SINGLE fixed named path as left references longest→p→q→right longest. Per 1437lw each edge has actual signed mean ≥−1/3 (adaptive automatic strict, static cap), and true cross nonnegative. Thus no-balanced hypothesis forces all these actual path edges strong in their fixed path direction. Their sum must exceed(w−1)/3. The same original weight path upper from lv/lw, with globally precomputed B and charges, gives contradiction. No changing label order by actual exterior fiber. Even though path chosen under contradiction, only actual globally strong comparisons determined its assignment; every continuous integration sees the same fixed path. No local-pair choice.
+
+This is a complementary structure guard: if genuine common core dominates the two inner tails' true incidence budget, large mixed protrusion need not be independently small to guarantee reverse safety; the actual anchor comparison itself forces whichever side is selected to have small opposite protrusion probability. The remaining sum of charges still must satisfy the displayed bound. No assertion every mixed label contains both anchors, or that private degree automatically yields middle exclusion. Arbitrary exterior posets need a further actual fixed-role guard over all true exterior words, as earlier notes. No coverage count.
+
+### Example where both static assignments fail but adaptive fixed path succeeds
+Take actual exterior chain gap core shape7; six actual pure left windows with tail depths1,…,6, six actual pure right windows similarly, and one actual mixed window x with left depth2 and right depth8. These 13 actual A labels are antichain, all contain C. Both innermost pure anchors have tail1. In this genuine chain realization the whole width is14 (the 13 A names plus one actual common interior chain label, and at most one chain label possible); max incomparability degree is28 (mixed window has 16 internal chain names plus 12 other A names; all others have fewer). These are concrete example values, not a D9 application.
+
+For mixed x, ordinary static left protrusion cap T_L=(8+6)/(7+2+8+6)=14/23, right cap T_R=(2+6)/(7+2+8+6)=8/23, both >1/3, so neither static assignment satisfies lw sufficient reverse guard. Also 1437lz nested sufficient conditions for x,p and x,q each fail one inequality: overlap g=8 and h_K=0, for x,p outer offsets (1,8), other-factor counts (5,6), second inequality requires24≤9; for x,q offsets (2,7), counts(6,5), second requires16≤9. We do NOT infer actual imbalance or failure of other pair tests.
+
+The adaptive no-middle budget holds at equality: e_x=12 all other factors touch minimum tail union, l+r+e_x=14=2c. Thus under no-balanced hypothesis there is a global strong assignment of x with automatic protrusion mean<1/3. For precomputed actual maximal tails left6 and right8, extra shapes x_L=5,x_R=7, y_L=y_R=8, h_L=h_R=6, H=11 (the additional mixed factor touches both), water-fill k_L=6,k_R=5. Hence B_*≤(4/8+7/12)+(4/8+8/12)=9/4, by bounding respective harmonic sums of 11 and12 terms. Cross p,q true sign always ≤1, and single mixed actual upper charge <1/3. Therefore under the fixed global contradiction assignment, 12-edge path score <9/4+1+1/3=43/12<4, impossible if every edge strong. This demonstrates the adaptive guard strictly expands the applicability of this particular path certification relative to its static reverse-cap condition; simpler other pairs may already be balanced, and no comparison to all earlier theorems is asserted.
+
+
+## Exact worst supported Gamma component for approximate pair swap loss (1437mb)
+Complements 1437lz near-support matching lower; uses the same original common-core antichain full-factor law, and does not remove other actual root-volume factors. No proof-grade count. The shape-allocation theorem itself does not need common core for the cofactor factors, as long as two actual probe windows have genuine positive common overlap and all true factors are nonnegative supported length sums. Common core remains needed for lz matching bound used as optional alternative.
+
+### Genuine pair and exact bad-swap ratio
+Fixed actual incomparable probes I=K⊔U, J=K⊔V, with true overlap K positive and exclusive sets U,V pairwise disjoint from K and each other. Base independent Gamma shape totals g>0,u,v≥0. Actual n remaining window factors F_j have genuine nonempty supports. Additional outside gaps, if any, are O=whole outside of K∪U∪V. True original law tilted by |I||J|prod F_j. Both probe positions in K is true measure-preserving swap, so signed margin magnitude ≤ probability of bad swap. Conditional on gap lengths this good event probability is |K|²/(|I||J|). Thus exact bad probability is
+ P_bad = E[(KU+KV+UV)prod F_j] / E[(K+U)(K+V)prod F_j],
+where symbols in products are raw region lengths. This equality does not require the exclusive pieces to point in opposite directions; only the signed margin upper may not be exact for nested interval orientation.
+
+Expand only F_j into its true supported leaf marks, one per factor. Each resulting independent-Gamma component has g',u',v' original shape plus its actual assigned counts. Its ratio is
+ B(g',u',v')=[g'(u'+v')+u'v'] / [(g'+u')(g'+v')+g'].
+The true bad mass is positive denominator-weighted mixture of these component ratios. Equivalently B=R/(1+R), where R=(u'+v')/(g'+1)+u'v'/[g'(g'+1)]. This is increasing in each exclusive shape, decreasing in overlap shape (weakly if both exclusives zero). All actual factors have positive supported expansion, and each allowed allocation component truly feasible (positive weight in formal Gamma mixture).
+
+### Exact supported maximum, one-dimensional integer water fill
+Partition true factor indices by their actual support incidence:
+ A_U: intersects U but not V, count a;
+ A_V: intersects V but not U, count b;
+ A_B: intersects both U and V, count t;
+ A_0: intersects neither U nor V.
+Within A_0 let h count factors whose entire support lies in K. For factors A_U/A_V/A_B, if a proposed mark is in K or outside O, move it to a supported exclusive gap. This increases its relevant exclusive shape and may decrease overlap shape, hence cannot reduce B. Do so for every such factor. For A_0 whose support includes O, move mark to a supported O gap; cannot increase g', leaves exclusive shapes unchanged, hence cannot reduce B. The h factors entirely in K are forced there. These moves are all within the same original factor's actual support. Consequently a maximizing component is attained with g*=g+h, U-shape u+a+s, V-shape v+b+t−s, 0≤s≤t integer (number of A_B marks routed U). Every such s is feasible by independent actual support choices. Their total exclusive shape fixed S*=u+v+a+b+t; product is concave quadratic in s, maximized at nearest integer to
+ s*=(v+b+t−u−a)/2
+then clamped to [0,t]. If half-integer either nearest integer, equal product. No continuous rounding surrogate needed.
+
+Set U*=u+a+s, V*=v+b+t−s for this maximizing choice. The exact largest component B is B(g*,U*,V*). It is a genuinely attainable worst component, not necessarily the actual original mixture maximum over any poset family (other positive components are retained). Therefore sufficient fixed pair test is
+ 2[g*(U*+V*)+U*V*] ≤ g*(g*+1).
+There is no requirement of sign-consistent conditional orientation. If U or V empty, no true factor can intersect that support, its count and shape remain zero; the formula automatically covers it. If both zero, B=0 exactly. All shapes/marks truly supported. This is a closed exact two-color allocation decision, no per-shape signs.
+
+For common-core antichain families, the separate lz matching correction may exploit true mixture weights beyond worst-component bound, and either valid bound (or their minimum) may be used. True nested signed cancellation of lz/fo can further improve beyond approximate swap by exploiting left/right signed offsets. No unconditional comparison between these bounds claimed; they use complementary structural information.
+
+
+## Exact component threshold role-price for true nested windows (1437mc)
+Partner of 1437mb symmetric approximate swap water-fill and 1205fo/fp actual signed nested cancellation. No external weight dropped or count.
+
+Let actual outer probe I=L⊔K⊔R and actual inner probe J=K (positive overlap), L,R opposite true exclusive intervals. Other true antichain-window length factors F_j may have arbitrary genuine supports; O denotes all actual elementary gaps outside I. Independent raw Gamma base shape sums l,g,r with g>0. Conditional original outer-before-inner signed mean exactly (L−R)/(L+K+R). The true original exterior tilt contains I·K·prod F_j. Cancel the outer factor I for numerator, leaving G=K·prod F_j, a genuine normalized positive tilt. Expand G into supported elementary-gap marks. The inner K factor contributes exactly one mark in K. Each other factor contributes one mark in its actual support, independently selectable in expansion. Component ratio exactly
+ m_h=(l'−r')/(g'+l'+r'),
+where updated shapes count genuine assigned marks. The original signed margin is a positive denominator-weighted mixture of these ratios, not arithmetic mean of per-component directions.
+
+For threshold 0≤β≤1, define prices on the four actual region categories
+ c_β(L)=1−β, c_β(R)=−1−β, c_β(K)=−β, c_β(O)=0.
+For each factor j let p_j(β)=max{c_β(B): its actual support intersects B}, nonempty by true positive factor. The exact maximal threshold violation among all feasible supported components is
+ max_h [(l'−r')−β(g'+l'+r')]
+ = (1−β)l−(1+β)r−β(g+1)+Σ_j p_j(β).
+Indeed each genuine supported mark adds exactly its region price; factors choose separately, and choosing a maximum price is feasible in each true support. The inner factor supplies the additional fixed −β. No shared allocation inconsistency. Consequently the displayed affine-price condition ≤0 is necessary and sufficient for every feasible component to have signed margin≤β. It is only sufficient for their actual positive weighted mixture, not necessary for actual marginal bound. Mirror L↔R for negative margin.
+
+In particular at β=1/3, multiply by3 to get explicit integer role-price set {L:2, O:0, K:−1, R:−4} and mirror. If both
+ 2l−4r−g−1+Σ_j max_{actual supported region} {2,0,−1,−4}≤0
+and its L/R mirror hold, the actual fixed incomparable pair is balanced. This is exact supported-component threshold feasibility, not a finite rank sign test. It properly incorporates forced opposite-tail or core marks, outside support, and shared factor support categories; independent maximum increments of both tails are unnecessary. When all remaining factors avoid exclusive tails and are contained in K, all prices −1, so large core-only factor count directly compensates both directions. If no remaining factor, this reproduces the exact nested two-name Gamma criterion 1205fp with extra +1 from the inner factor. No common core requirement for F_j in this mechanism, only true nested pair under actual window model; if comparing it with 1437lz matching, retain that theorem's separate common-core hypothesis.
+
+
+## Actual posterior mean of exclusive marks improves swap-loss worst water fill (1437md)
+Complement to 1437mb exact supported-component maximum. Uses actual original full volume law, not independent marginals or uniform average of support assignments. No proof-grade count.
+
+Keep mb's genuine two actual probes I=K+U,J=K+V with positive overlap K; actual disjoint shape totals g,u,v and n remaining true supported length factors F_j. Let N=n+2. Let h count F_j entirely supported inside K, hence every component of their positive leaf expansion has overlap shape g'≥g*=g+h. For actual finite chain gap shapes g*≥1. All formulas also apply to any positive real shape satisfying the concavity guard g*≥1/3; use the integer guard here. No shared core needed for remaining factors.
+
+The exact bad-swap mass (both actual positions not simultaneously in K) is the positive denominator-weighted mixture of component ratios B(g',u',v') from mb. Full actual posterior allocation of each F_j mark, conditional on true original raw gap lengths with density tilted by I·J·prod F_j, chooses a supported elementary gap proportionally to its length. These assignments conditionally independent across factors; their marginal joint law is exactly the denominator-weighted component mixture. Let k count how many of these n actual cofactor marks go to U∪V. Then exclusive shape sum S=u'+v'=u+v+k. Since g'≥g* and product u'v'≤S²/4,
+ B(g',u',v') ≤ F(S):=1−g*(g*+1)/[(g*+S/2)^2+g*].
+This is increasing and concave on S≥0: writing z=g*+S/2, second derivative has sign g*−3z²≤0 for g*≥1. Thus actual posterior Jensen, with unchanged true weights,
+ P_bad ≤ F(u+v+E_post k).
+
+### Actual support bound for expected mark count
+For each F_j let E_j=F_j∩(U∪V), actual base shape α_j, f_j=base support total shape of F_j. If E_j empty then probability mark j falls there is 0. Otherwise κ_j is number of other N−1 actual window factors (including both probes) whose support meets actual E_j. This excludes F_j itself.
+The exact posterior marginal event probability is E_true[|E_j|/|F_j|]. Cancel F_j from numerator and denominator, leaving normalized true positive tilt by the other N−1 factors. Each component under their positive leaf expansion has shape(E_j)≤α_j+κ_j, and shape(F_j\E_j)≥f_j−α_j. Thus normalized first-moment ratio, averaged with true denominator weights, yields
+ Pr_post(mark j in E_j)≤(α_j+κ_j)/(f_j+κ_j).
+This count cap is genuine support incidence, not an independent assignment of all factors to multiple marks; here only bounding a first expectation. Linearity gives
+ E_post k≤ μ:=Σ_{j:E_j≠∅}(α_j+κ_j)/(f_j+κ_j).
+Each term≤1, and may also replace μ by min(μ,n_union) where n_union counts cofactor supports that touch either exclusive (actually μ already ≤n_union). No independence claim for unconditional mark choices.
+
+Consequently fixed genuine pair is balanced if
+ 2g* S_0 + S_0²/2 ≤ g*(g*+1),  S_0=u+v+μ.
+Indeed this threshold equivalent F(S_0)≤1/3 and signed margin magnitude≤P_bad. This is a true posterior mean bound using actual support factors; may be used in parallel with mb worst supported allocation (which retains unequal tail allocation constraints) or lz true matching/nested signed tests under respective guards. No unconditional dominance claim.
+
+### Illustrative real improvement
+Take actual exterior chain gap overlap K of shape10 and two exclusive opposite tails U,V each shape1, two probes I,J. Add three distinct bridge windows all containing true K and both tails: F1=K+U+V, F2 additionally extends by one actual gap beyond U on left, F3 additionally by one actual gap beyond V on right. This is realizable by actual interval endpoint constraints and common core, with five distinct incomparable A labels. No other factor. Thus g*=10,n=3,u=v=1. All three cofactor supports touch both exclusives; mb's exact maximum allocation puts extra counts1 and2 into opposite tails, so u'=2,v'=3 (or mirror), and 2[g*(u'+v')+u'v']=112>110=g*(g*+1). The supported-component threshold really fails.
+
+In the posterior-mean theorem f_j=12,13,13; α_j=2, κ_j=4 (both probes and the other two bridges all meet E_j). Therefore μ=6/16+2·6/17<9/8, S_0<25/8. Now 2·10·(25/8)+(25/8)²/2=8625/128<110, proving the actual fixed pair balanced. Thus this actual posterior mean criterion succeeds despite a truly supported bad component failing the worst allocation condition; it does not assert that component nonexistent. All actual weights retained. Other independent pair tests may also succeed; the example isolates the difference between this mean bound and the worst supported allocation bound.
+
+
+## Actual posterior mean role-price for nested pair signed threshold (1437me)
+Combines exact nested threshold prices 1437mc with genuine active-factor cancellation for expected mark budgets 1437md. No width/degree count. Uses the normalized tilted law after canceling the true outer factor for a signed ratio; correction is not evaluated under a mislabeled full exterior law.
+
+Take genuine fixed actual outer window I=L+K+R and inner J=K with positive common overlap. Base Gamma shapes l,g,r, and other window factors F_j of arbitrary genuine nonempty support. O is actual region outside I. The original conditional signed mean outer-before-inner is (L−R)/I. Thus actual original global margin is exactly
+ m = (E_G L−E_G R)/E_G(L+K+R),
+where G=K·prod F_j is the normalized positive raw tilt after cancellation of I, E_G expectation under this law. Every expectation here remains from that exact ratio; G is not the original full tilt.
+
+For threshold β∈[0,1], define actual category prices ρ(L)=1−β, ρ(R)=−1−β, ρ(K)=−β, ρ(O)=0. Expand G into positive supported elementary gap marks. Its normalized mixture of independent Gamma components (not denominator-weighted by I here) yields
+ E_G[(1−β)L−(1+β)R−β K]
+ = (1−β)l−(1+β)r−β(g+1)+Σ_j E_{G,mark}[ρ(g_j)].
+Indeed inner K factor supplies exactly one mark at price −β, each other factor supplies one mark price, and base means are base shapes. The same normalized G posterior conditionally chooses each factor's mark proportional to actual supported lengths (positive expansion identity); unconditional marks need not be independent.
+
+For a particular F_j, define f_j>0=its actual total base support shape, A_j=Σ_{B∈{L,K,R,O}}ρ(B)shape(F_j∩B), p_j=max actual supported price (as mc), and κ_j=#other G factors whose true supports meet F_j (including the inner K factor, excluding outer I and F_j itself). True conditional assignment expected price for that mark equals E_G[Σρ(B)|F_j∩B|/F_j], and cancel F_j exactly:
+ E_{G,mark}ρ(g_j) = E_{G/F_j}[Σρ(B)|F_j∩B|]/E_{G/F_j}F_j.
+Positive monomial expansion of remaining G/F_j factors gives component raw first-moment numerator A_j plus prices of all other marks falling within F_j. At most κ_j marks fall there, each adds at most p_j. Denominator component f_j+k for some k≤κ_j. Thus component ratio ≤(A_j+k p_j)/(f_j+k)≤(A_j+κ_j p_j)/(f_j+κ_j), because p_j≥A_j/f_j. This works for negative prices too, since we bound the ratio before averaging and denominator positive. Ratio of expectations is positive denominator-weighted mixture of these component ratios. Consequently
+ (1−β)l−(1+β)r−β(g+1)+Σ_j [ (A_j+κ_j p_j)/(f_j+κ_j) ] ≤0
+is a sufficient condition for actual fixed signed margin m≤β. Mirror left/right for m≥−β. At β=1/3 use integer prices L:2,R:−4,K:−1,O:0 and corresponding scaled base expression 2l−4r−g−1. This improves or equals mc's raw max p_j termwise for the same role threshold, because base weighted average≤p_j. It is not necessary for actual mixture. No independence assumption or change of direction.
+
+### Genuine example of average threshold crossing
+Take actual exterior chain inner overlap K shape4, outer exclusive left/right tails shapes1,1. Add n=4 distinct true cofactor windows covering the whole outer window, additionally extending respectively one or two actual gaps farther left, or one or two farther right. All six actual labels remain antichain because share K, no equal windows among these six. Thus f_j=7,8,7,8, and for either mirrored integer role, A_j=2−4−4=−6, supported maximum p_j=2, κ_j=4 (other three cofactors and actual inner K all meet F_j). Base threshold 2−4−4−1=−7. The worst-component mc bound −7+4·2=1>0 really fails (all four marks can move to the favored exclusive tail), yet new actual mean upper for prices is respectively 2/11,2/12,2/11,2/12, sum<1. Both mirrored actual threshold bounds <−6, so the fixed actual nested pair balanced. This exhibits genuine weighted averaging beyond worst assignment, not an assertion the original mixture equals the extremum or that all other pair methods fail.
+
+
+## Joint concavity unifies true supported-component and posterior-mean swap loss (1437mf)
+Improves 1437md scalar mean and combines it with 1437mb exact supported-component extrema. Genuine fixed actual pair, unchanged original factor weights. No proof-grade count. This is a sufficient structural decision function, not a claim of global optimality of actual probabilities.
+
+### Setup and genuine posterior
+As in mb/md let two actual probe windows be I=K⊔U,J=K⊔V, true overlap K with g>0, exclusive supports U,V disjoint with base shapes u,v≥0. Actual other cofactor factors F_j are true nonnegative supported length sums; n of them, N=n+2. A common core among those factors is not needed for this overlap bound. Uniform finite-chain coordinates give integer base gap shapes; assume g*=g+h≥1, where h counts cofactor factors entirely supported in K. (Joint concavity also holds for g*≥1/3.) True original full law tilted by I·J·prod F_j. Fixed actual signed margin magnitude is bounded by actual bad-swap probability: both probes in K is an actual label exchange event with exact cancelling conditional signs.
+
+Expand only cofactor F_j to one mark per factor. The actual bad-swap probability is a positive denominator-weighted mixture of component ratios
+ B(g',u',v')=1−g'(g'+1)/[(g'+u')(g'+v')+g'].
+This is the original full posterior mark allocation law of md: given genuine raw gap lengths with their original full tilt, each cofactor mark independently chooses a supported gap proportionally to length. Shape increments k_U,k_V are counts of these assigned marks; u'=u+k_U,v'=v+k_V,g'≥g*. No independent marginal choice of k_U,k_V. B decreases with g' and increases in each exclusive shape, e.g. via ratio R=(u'+v')/(g'+1)+u'v'/[g'(g'+1)] and B=R/(1+R).
+
+### Joint concavity on exclusive-shape vector
+Fix g>=1. Write X=g+u,Y=g+v,A=g(g+1),D=XY+g. For u,v≥0,
+ B=1−A/D.
+Its Hessian in u,v is
+ (A/D³) [[−2Y², g−XY],[g−XY,−2X²]].
+Diagonal negative, determinant A²(3XY−g)(XY+g)/D⁶ positive since XY≥g² and g≥1 (nonnegative at g≥1/3). Thus B is jointly concave on the nonnegative quadrant. No joint concavity in g is asserted.
+Consequently
+ P_bad≤E_post B(g*,u+k_U,v+k_V)≤B(g*,u+E_post k_U,v+E_post k_V).
+This genuine same-posterior vector Jensen retains directional asymmetry lost in md's scalar symmetric product bound. All component shape/weight hypotheses remain as in mb.
+
+### True mean caps and shared continuous water fill
+For each S∈{U,V,U∪V}, let E_{jS}=F_j∩S, α_{jS}=its actual base shape, f_j=total true support shape, and κ_{jS}=number of the other N−1 original factors (both probes included) meeting E_{jS}. Exclude j itself. If E_{jS} empty, use mark probability0. Otherwise the exact same-law cancellation and positive component first moment from md give
+ Pr_post(mark j in S)≤(α_{jS}+κ_{jS})/(f_j+κ_{jS}).
+Let μ_U,μ_V,μ_T be sums of these caps for U,V,U∪V respectively. They upper-bound the two actual exclusive count means x,y and their shared total x+y, by linearity on the same posterior law. They are real structural rational caps, not independently chosen assignments. Also use the exact component support ceilings: a=#F touching U only, b=#F touching V only, t=#F touching both; hence x≤a+t, y≤b+t, x+y≤a+b+t. Replace μ_U,μ_V,μ_T by minima with these respective ceilings (already implicit but explicit). Could further insert any independently verified same-law mean cap; no arbitrary probability bound substitution.
+
+Let s=min(μ_T,μ_U+μ_V). Since B monotone in each coordinate, its maximum over x,y≥0 with x≤μ_U,y≤μ_V,x+y≤μ_T is attained at total x+y=s. To see this, any lower total feasible point can increase one or both coordinates until reaching s without violating individual caps. At fixed s, maximize product (u+x)(v+s−x), concave quadratic in x. Its exact continuous maximizing value is
+ x*=clamp((v+s−u)/2, [max(0,s−μ_V), min(μ_U,s)]), y*=s−x*.
+Therefore P_bad≤B(g*,u+x*,v+y*). A sufficient fixed-pair balance test is
+ 2[g*(u+v+s)+(u+x*)(v+y*)]≤g*(g*+1).
+All genuine support hypotheses required; no comparison orientation assumption, and no local-pair selection. This is the same two-color water fill as mb, but for the actual shared mean budget rather than a hypothetical component.
+
+### Unified structure function and logical grades
+Compute both the exact integer supported-component maximum B_int of mb (with a+b+t marks routed to exclusives, exact integer balanced allocation constrained by a,b,t) and the new actual mean vector upper B_mean=B(g*,u+x*,v+y*). Then the single structural bound
+ G_swap=min(B_int,B_mean)
+upper-bounds actual fixed-pair signed margin magnitude. If G_swap≤1/3, actual fixed pair balanced. B_int is exact worst component under genuine support assignment; B_mean is a Jensen upper using true posterior means bounded by cancellation, neither asserted equal to original probability. They can be used together without multiplying marginal expectations. If no refined mean information, use structural ceilings for μ's and B_mean recovers continuous relaxation of mb, with B_int retaining exact integer correction. If direction-specific μ_U,μ_V caps are ignored, product bounded by total-square and one recovers md's scalar symmetric relaxation. Thus the new vector mechanism directly connects these two earlier layers; actual matching correction or nested directional cancellation can still be taken as additional valid alternative tests under their distinct guards. No unconditional strict dominance of B_mean over B_int claimed.
+
+### Concrete exact example where both old sufficient tests fail and vector succeeds
+Take actual exterior chain with common K shape8, exclusive left U shape2 and right V shape1; actual probe I=K+U and J=K+V. Three distinct other actual windows F_j=I plus j extra true left gaps for j=1,2,3. They all contain K, all five actual A labels incomparable. No other factors. These are true interval endpoint constraints; no identical probe/cofactor windows or fictitious shapes. Every F touches U, none V, and no F entirely K, so a=3,b=t=h=0. For each F, f_j=11,12,13, α_U=2, κ_U=3 (probe I plus other two cofactors; probe J excludes U). Thus
+ μ_U=5/14+5/15+5/16=337/336>1,
+ μ_V=0, μ_T=337/336.
+The exact worst supported component of mb has u'=5,v'=1, so threshold left side 2[8·6+5]=106>72=8·9. It fails. Scalar md mean bound has S=3+337/336>4, and 16S+S²/2 is increasing and already equals72 at S=4, hence it also fails. The joint vector water fill retains v'=1 at the mean, x*=337/336,y*=0. Its threshold left side
+ 2[8(3+337/336)+(2+337/336)] = 52+18·337/336 =3923/56<72.
+Thus actual fixed pair is balanced by the new same-posterior vector criterion, even though both previous specific sufficient tests fail. No claim all other earlier pair theorems fail, or apparent worst component absent. This is a genuine instance where asymmetry of support incidence and limited posterior mean must be used jointly.
