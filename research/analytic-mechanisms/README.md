@@ -116,3 +116,5 @@ W_ij 是条件外尾在右尾先、左尾后的环切顺序中的真实比较量
 - [11：真实同前驱组、Poisson 切分与 Gamma stick-breaking](11-repeated-predecessor-poisson-stickbreaking.md)：D9任意四个真实同前驱名字内部有平衡对；真实度预算和有序块路径约束替代四根分支，亦给更一般遗漏重数与结构阈值。
 
 - [12：真实截断理想、薄覆盖边与私有覆盖元](12-actual-cutoff-ideal-thin-cover.md)：保持原外部权重的理想混合、真实覆盖边间隙上界与后继包含平衡判定；用于实际三根反例归约，定理本身不固定宽度或不可比度。
+
+- [13：真实标记理想路径代数与菱形旋度](13-marked-ideal-path-algebra-curl.md)：实际线扩张的精确带标记卷积、固定比较票的局部旋度充要条件、近似固定票的加权 Kendall 误差；与 Hodge 势函数及秩统计量直接相接。
