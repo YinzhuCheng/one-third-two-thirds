@@ -4506,3 +4506,59 @@ Let a≤b by symmetry for bounding. With no balanced pair, the global focal skew
 - a≥4,b≥4: 2/7+1/49=15/49<1/3.
 Bounds decrease with larger b within b≥4; no need native caps. Thus original i,j strictly balanced, contradicting no balance. This proof gives a whole actual full nonempty partition support theorem for arbitrary sizes ≥3 combined, whereas kq gives the stronger guarantee of the PARTICULAR original focal i,j for the saturated 3/4 split without assuming absence of other balanced pairs. The two theorems are complementary, no reuse of a conditional strong comparison. S6 every nonempty split is now covered, including 1/5 (also previously ks), 2/4,3/3. No statement about a=b=1 or empty groups, and no claim that all D9 nonordinal graphs admit this actual full partition. No new count.
 
+---
+
+## 1889 — six equal-lower actual probes in D9: exact unit cap-jump exchange bound
+
+Strengthens the logarithmic1878/1888 route for a sharper genuine threshold. Finite poset with max incomparability degree≤9 and six fixed mutually incomparable names sharing the same actual strict lower set has a balanced pair among those six (dual identical upper). This is a full arbitrary-width actual-poset theorem under the stated guard, no historical key count and no novelty priority claim. Reduce by true stop after common lower set, then freeze genuine exterior word exactly as1888; each residual probe minimal, five other probes true incomparables, so original caps integers1≤a_i≤9−5+1=5. Any absence of balanced pair induces one original strong total order, so use fixed score on all 15 original ordered pairs, independent of cap order in fibers.
+
+By1865, in each retained word all-pair signed margin sum is bounded by sorted effective absolute sum M=Σ_{i<j}(1−h_i/h_j). Need M<5. Effective ratios depend on actual integer cap increases. Decompose each unit increase of original cap from r−1 to r, 2≤r≤5, at cut k_r∈{1,...,5} between sorted names. Each r appears at most once, chronological k_r nondecreasing. Its ratio multiplier h_low/h_high=(r+k_r−1)/(r+k_r) for pairs crossing that cut; each pair ratio product of these actual unit factors. This is a pure analytical computation of M, not a change to actual names or score.
+
+## Fewer than four unit increases
+Using 1−∏(1−e)≤Σ e, M≤Σ_r k_r(6−k_r)/(r+k_r). For r2, max over integer k1..5≤2 because (k−2)^2≥0. For r3, ≤8/5 because 5k²−22k+24=(k−2)(5k−12)≥0 for integer k. For r4, ≤4/3 because 3k²−14k+16=(k−2)(3k−8)≥0 for integers. For r5 bound no larger than r4 (denominator grows). Thus with at most three increments M≤2+8/5+4/3=74/15<5. In particular if original min cap>1 or max<5, this closes.
+
+## Four real unit increases: analytic cut-position adjustment, not physical transfer
+All r2,3,4,5 appear. Consider one r whose abstract numeric cut k can move one position right to k+1 while keeping all unit cut positions nondecreasing (take last r at a repeated cut before moving right). Temporarily remove JUST its ratio multiplier. Let α_i (i≤k) be the remaining ratio of effective length i to middle label k+1, and β_j (j≥k+2) the remaining ratio of middle length to j; L=Σα_i, R=Σβ_j. These ratios unaffected by moving this one increment. Original crossing multiplier f=(r+k−1)/(r+k); after right move f'=(r+k)/(r+k+1). Only three pair classes change: left-middle loses (1−f)L margin; left-right loses (f'−f)LR; middle-right gains (1−f')R. Hence exact change in objective
+Δ_right = [(r+k−L)R−(r+k+1)L]/[(r+k)(r+k+1)].
+This is a width-independent local cut exchange identity in sorted effective ratio chains; it changes only a hypothetical cap profile for *upper bounding* the scalar M, never the original fiber's physical positions or fixed comparison choices.
+
+First remove any cut at k1 by moving the last such increment to k2. L≤1. All later increments now at positions≥2, so every β_j≥∏_{s=r+1}^5 (s+1)/(s+2)=(r+2)/7 (taking all later factors is a lower bound; some j cross fewer). There are four right labels; R≥4(r+2)/7. Numerator≥rR−(r+2)≥(r+2)(4r/7−1)>0 for r≥2. Thus this analytic right adjustment increases M. Repeat until all cuts≥2.
+
+Next move any cut≥4 one left toward3, selecting first increment at that cut so monotone order maintained. To prove this does not decrease M, analyze reverse right move from k=3 (for 4→3) or k=4 (for5→4). All preceding cuts≥2, so every α_i≥∏_{s=2}^{r−1}(s+1)/(s+2)=3/(r+1); hence L≥3k/(r+1). For k3, R≤2, thus numerator≤2(r+3)−(r+6)L≤0, since 9/(r+1)≥2(r+3)/(r+6) for 2≤r≤5 (equivalent 9(r+6)≥2(r+3)(r+1), quadratic concave difference positive at endpoints). For k4, R≤1, numerator≤r+4−(r+6)L<0 by L≥12/(r+1)≥2. In both cases the left adjustment weakly increases M; no finite graph/order sign enumeration. Repeat until all cuts belong{2,3}, maintaining q=6 and cap level endpoints.
+
+Nondecreasing cut order now means p∈[0,4] initial unit increases at cut2 and remaining at cut3. True ratio values, up to common positive scale, are two low lengths1, one middle length(p+3)/3, three high lengths 8(p+3)/[3(p+4)]. Exact all-pair margin sum
+M=2[1−3/(p+3)]+6[1−3(p+4)/(8(p+3))]+3[1−(p+4)/8]
+ =(58−3p−66/(p+3))/8 <5,
+because equivalently (18−3p)(p+3)<66, i.e. p²−3p+4>0 (negative discriminant). This is a single analytic inequality valid for all real p∈[0,4], not a finite check of the five patterns. Thus every original true cap profile satisfies M<5.
+
+Finally in every genuine frozen residual word the sum of the same 15 original pair scores is ≤(3M−15)/2<0, contradicting their original strict strong directions after weighting actual complete extensions and actual stopping prefixes. This proof does not select favorable pairs per fiber; only absolute numerical margin sum bounds the fixed global order. Combined with1888 seven equal-lower D10 threshold, gives structural adjacent degree/probe tradeoff. No new historical source grade.
+
+---
+
+## Recursive actual private-row-slack balance theorem
+
+For any fixed actual antichain B in any finite poset P, let L* and K* be its true partial lower/upper support unions (1863). Define the PRIVATE ROW SLACK
+r(B)=max_{x∈B} |I_P(x) ∩ (L*∪K*)|,
+the largest number of actual partial support labels omitted by a B name. Common actual support and neutral outside names do not count. This is at most Δ−|B|+1 when Δ is bounded, but the theorem below needs no degree or width assumption.
+
+**Theorem.** Define f(0)=2, f(1)=3, and f(r)=5·2^{r−2}+1 for integers r≥2. If an actual B has private row slack≤r and |B|≥f(r), there is a true balanced pair INSIDE B in the full original law. In combination with1869/1871 one may also take the smaller linear staircase threshold (e.g. 36r−3 for r≥1 when |B|≥2, replacing degree slack by actual row slack), but the recursive bound is much stronger for small r. These thresholds are sufficient, not claimed sharp.
+
+## Actual support deletion under taking a subgroup
+Let z_1,...,z_j be any distinct actual partial support labels of B and let T⊆B consist of names omitting all those j labels. For the fixed actual subgroup T, considered still in FULL P, those j labels are now neutral to all T and not partial supports. Every original common or neutral label stays constant on T; any other original partial column may become common/neutral, never creates a new partial support from a constant column. B\T names incomparable to every T name, so add no actual comparable supports. Thus each T row has actual private slack ≤r−j. This is a structural incidence fact, not a claim about the uniform law of an induced subposet. If B has no balanced pair in original P, neither does any T, and an already-proved theorem for smaller slack gives |T|≤f(r−j)−1. This applies to ANY j distinct partial support names, not just actual same-side or same-cap labels.
+
+## Base cases
+r=0: every B name has identical complete D/U sets, all actual intervals identical under genuine outside conditioning; every actual pair probability1/2.
+r=1: omission rows either empty or single lower or single upper. Two lower rows have same full U and at most one exclusive lower difference each, so true dual almost-twin rotation gives balance; two upper similarly. Empty row balances with any singleton row via same-side rotation. Thus no-balance size≤2. No induced-law step.
+r=2: use the actual full weighted rank-gap theorem1873/1874. Its proof only uses that every B row omits at most2 ACTUAL PARTIAL SUPPORTS: same-support rotation packing gives max lower/upper omission multiplicity q≤2, two chosen columns simultaneously omitted by at most1 B, and deeper prefix omissions impossible. The bound on n_j vanishing for j>2 therefore holds with private row slack, without any global degree constraint; common labels are never omitted and neutral labels never in support sort. For w≥6>4 common intersection guaranteed and coupled gap capacity gives total expected extension odds ≤6/(w−2)≤1.5<(w−1)/3, yielding actual balance. Hence f2=6 is valid in this stronger form.
+
+## Induction for r≥3 via genuine prefix intersections
+Assume theorem all smaller slacks and suppose no balance in B of size w. Set q=f(r−1)−1=5·2^{r−3}≥5 (for r3, q=5). Taking j=1 in the actual subgroup deletion fact, every real partial lower/upper support column is omitted by at most q B names, otherwise its omitted subgroup would have slack≤r−1 and size≥f(r−1), creating a balanced pair in the full original law. Common supports have m0. Thus if w≥2q+1, every actual outside chart has true common intersection of B intervals: the genuine extreme lower/upper witnesses together omit at most2q<w heads.
+
+Use true rank-gap capacities and coupled identity of1874. On each actual lower support order chart, the number n_j of B names omitting all top j real lower labels (and dual upper bottom j) is zero if j>r. If any of those labels is common then n_j=0; otherwise apply the actual subgroup deletion fact to these j distinct true support labels, giving deterministic n_j≤f(r−j)−1, independent of which chart's real labels occur. This is a bound on actual rank-gap counts, not enumeration of charts. Therefore in the coupled theorem we may take
+q_max≤q, M_sum≤2Σ_{j=1}^r [f(r−j)−1]
+=2[1+2+Σ_{t=2}^{r−1}5·2^{t−2}] =4q−4.
+(The actual real support side may have fewer than r gaps, reducing the sum.) True expected total extension odds C≤M_sum/(w−q) by the same full weighted identity; a fixed majority path gives a balanced pair if that ≤(w−1)/3. For w≥2q+1,
+(w−q)(w−1)≥(q+1)·2q≥3(4q−4),
+the last equivalent to 2(q−2)(q−3)≥0. Thus the fixed B pair exists, contradiction. Since 2q+1=5·2^{r−2}+1=f(r), induction complete.
+
+Everything is in the original full P, including recursive subgroup conclusions. This is an actual parameter-complement theorem: large antichain with small private row slack cannot avoid balance because repeated support omissions force a smaller-slack actual subgroup, which feeds the real weighted rank-gap capacity. For arbitrary large r use the separate exact omission-spectrum/ρ-index bound of1869/1871, whose total missing incidence ≤w·r by private row slack alone. Neither bound claims a universal finite-poset proof or resolves unsatisfied width/degree regimes.
