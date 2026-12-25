@@ -1679,3 +1679,71 @@ This merely exhibits that all 15 necessary directional budget tests can simultan
 
 Consider true bad exterior word L0,L*,u,z1,z2,l,e,U0 and true good L0,L*,l,z1,z2,u,e,U0. Every required cross-wing actual relation from support intersections is respected in both. u and l actually incomparable to one another and z1,z2, legal endpoint exchange. p1,p2 have actual latest lower L* in both words and earliest upper u, while q1,q2 have actual latest lower l, earliest upper e; the differing extra support L0 before L*, U0 after e causes no competing effective cap. Their full expansion is actual 2+2, each contributor side shares f=3=r−1 mandatory omissions and the two distinct residual extra polarities, exactly the no-balance directional-budget upper capacity (not merely common-profile twins). Good overlap base g0=3, L=gap L*..l and R=gap u..e have u=v=1. F,H both have true lower z1 and upper z2 as their effective endpoints in BOTH words; their unchanged full original cofactor is the square of the actual single gap z1..z2 inside G. The elementary Gamma base shape1 of that gap increases by2 to shape3, coefficient (1)_2=2 (not one), so total actual overlap shape g'=5. Other raw gaps outside selected windows integrate to1; exact shape-component normalized mv moments (α=β=1) are Z_good=2804, N_good=2130, Z_bad=4. Explicitly Z=54+2·5·62+30·71=2804, N=30+10·42+30·56=2130. Restoring the actual common cofactor marks gives original raw moments 5608,4260,8, respectively. Matched named p1,q1 group margin 1−4260/(5608+8)=113/468<1/3, raw net credit 3·4260−2(5608+8)=1548>0. The exact same p1,q1 signed direction is used in both words. No further words claimed. This is a genuine D9 no-twins local example where the structural no-balance necessary directional differences do NOT themselves exclude the 2+2 parameter setting, and the actual internal core-mark mechanism supplies the local score credit.
 
+
+
+## Exact one-lower/one-upper support difference: true global four-name transport
+
+This is a genuinely original-law fixed-pair theorem, not a side-fiber order assertion. No W5/no native count. It complements my small-overlap local obstruction.
+
+## Actual hypothesis and anchor inclusions
+Let p,q be fixed incomparable labels in an actual antichain. Write D(x),U(x) for full actual strict lower and upper sets (not local caps). Assume EXACT support differences
+ D(q)=D(p)⊔{l}, U(p)=U(q)⊔{u},
+where l and u are actual distinct exterior labels, necessarily l<q,p<u, l incomparable p, u incomparable q. Assume also actual l∥u, as is necessary for any true exterior word with u before l. In maximum-A polarity notation the hypothesis follows from true weak crossing and near-diagonal M_p=S⊔{l},M_q=S⊔{u}, with l lower, u upper; shared size r−1 when both saturated. Ordinary weak crossing with multiple difference names does NOT imply these equalities, and is outside this exact theorem.
+
+Write D=D(p), U=U(q). Then all elements of D precede p,q,u in every true extension, all U follow p,q,l. In actual relation:
+ D(l)⊆D (since x<l<q gives x∈D(q) and x≠l);
+ U(u)⊆U (dual);
+ D⊆D(u) (p<u);
+ U⊆U(l) (l<q).
+In particular D(l)⊆D(u), U(u)⊆U(l) with full actual sets, including every other actual name. No fixed exterior side word is used in this inference.
+
+Apply global sharp two-sided rotation bound 1205ai to the following actual incomparable pairs:
+- u→l: |D(l)\D(u)|+|U(u)\U(l)|=0, so P(u<l)≤1/2.
+- p→l: |D(l)\D(p)|+|U(p)\U(l)|=1 exactly (upper difference only u, since U⊆U(l)), so P(p<l)≤2/3.
+- u→q: |D(q)\D(u)|+|U(u)\U(q)|=1 exactly (lower difference only l, since D⊆D(u)), so P(u<q)≤2/3.
+- q→p: |D(p)\D(q)|+|U(q)\U(p)|=0, so P(q<p)≤1/2.
+Thus in hypothetical absence of any balanced pair, the globally fixed directions must be l→p→q→u (including l→u). These are rigorous original unconditional comparisons, not a locally sorted window order.
+
+## All original bad disjoint words and actual donor injection
+On any true exterior word relative to the original antichain containing p,q, the p,q actual windows overlap iff l is before u. Indeed every common lower D precedes u and every common upper U; l precedes every common upper. If l<u, all four needed lower/upper combinations ordered, so the windows have positive overlap. If u<l, p's earliest upper is necessarily u, q's latest lower necessarily l, because every other common lower is before u and every other common upper after l; the actual windows are disjoint p-before-q. Thus all bad words are exactly the original event u<l, with the same named p,q and actual extrema. There is no opposite disjoint direction.
+
+For any such actual word, transpose the positions of u,l, keeping EVERY other exterior name in its position. This is a genuine legal exterior extension even when intermediate names are comparable to u or l: moving l earlier satisfies all its predecessors since D(l)⊆D(u), moving u later satisfies all its successors since U(u)⊆U(l). Relative orders among other names unchanged, no conflict u,l because actually incomparable. Common D/U stay outside the swapped interval, so actual inner extrema retained in the image. This is an injection into good words (reverse transpose recovers a unique possible bad original). In the maximum-antichain polarity raw-gap model, actual upper anchor u moved later and lower l earlier, so EVERY original A-window factor weakly increases on identical indexed gaps. Thus the common full-weight donor comparison holds without mk's stronger incomparability-of-every-intervening-name guard. Other actual good words may be unpaired and still must receive their own same-pair score bound. Below is a stronger pure full-LE transport that controls original event masses without any gap model.
+
+## Exact six induced order classes and whole original full-word transport
+The induced order on four fixed actual names has precisely p<u and l<q, no other comparabilities. (p∥q and l∥u, remaining p∥l,q∥u follow exact support hypothesis.) Let a,b,c,d,e,f denote ORIGINAL full uniform-LE masses of the six allowed relative order types:
+ A: p,u,l,q;
+ B: p,l,u,q;
+ C: p,l,q,u;
+ D: l,p,u,q;
+ E: l,p,q,u;
+ F: l,q,p,u.
+All actual other names and all their relations retained. Each class means the respective relative order, not that these four slots are consecutive.
+
+From any actual full LE of type A, preserve all other names and use the SAME four occupied slots, refilling by any of B,C,D,E,F. Each resulting word is a legal full original LE. To prove all the moves at once:
+- l can only move earlier; its actual predecessors D(l)⊆D(p) occurred before the original first slot p, so remain before l. Its successors retain order with l as l only earlier; q remains after l in all six types.
+- u can only move later; its actual successors U(u)⊆U(q) occurred after the original last slot q, so remain after u. Its predecessors stay before u as u only later; p remains before u.
+- p can only move later; its predecessors D occurred before original p, and its actual successors are common U after original q, plus u, which stays after p in every type.
+- q can only move earlier; its actual successors U occurred after original q, and its predecessors are common D before original p plus l, still before q in every type.
+All actual edges involving any selected name respected; remaining edges unchanged. Each map to a specified target type is injective, since simply restoring the same four occupied slots to p,u,l,q uniquely recovers the source. Target classes disjoint. Therefore
+ a ≤ b,c,d,e,f.
+Additional legal swaps within the five other original classes:
+ B→D and C→E by transposing p,l (l earlier, D(l)⊆D(p); p later, its extra successor u still after new p and all common U after q and/or l).
+ B→C and D→E by transposing u,q (q earlier, l already before new q and common D before p/u, u later, U(u)⊆U(q)).
+ E↔F by transposing p,q (both names between l and u; common D before both and common U after both, the sole differing requirement l<q and p<u remains true).
+All swaps preserve other actual names. Each is injective, last bijective. Hence
+ a≤b≤min(c,d)≤max(c,d)≤e=f,
+ a+b+c+d+2e=1.
+Note: in B→D, C→E, p's common U all follow l because l<q<U; u follows original l in B,C, hence p moves to valid slot. In B→C,D→E, q's common D all precede p<u, and l precedes u in B,D, hence q moves to valid slot. Thus no hidden external edge condition in these swaps.
+
+The original event masses are exact: P(u<l)=a, P(p<l)=a+b+c, P(u<q)=a+b+d, P(q<p)=f=e. This gives a≤1/6 unconditionally. If the original globally forced l→p→q→u are all strong (>2/3), then a+b+c<1/3, a+b+d<1/3, e<1/3. Since b,c,d≥a, in particular
+ P(u<l)=a<1/9.
+This is actual global bad-word mass suppression; not a local FKG upper bound or selected donor group estimate. Yet no claim that these linear constraints themselves force a balanced pair: the abstract six masses a=b=c=d=1/10,e=f=3/10 satisfy all the inequalities and strong requirements. This is a countercheck to using ONLY these six linear inequalities, not a uniform actual poset realization or conjecture counterexample.
+
+## Exact same-pair Gamma interpretation and additional actual incidence
+For the complete exterior-coordinate law with good overlap, put s=left exclusive length/p window and t=right exclusive length/q window. These are exactly conditional P(p<l) and P(u<q); if a common lower is later than l, s=0, if a common upper earlier than u,t=0. With actual fixed E coordinates, all A coordinates independent uniform in own true windows under the full original posterior. On a bad word put s=t=1. For good words the conditional type masses B,C,D,E,F are st,s(1−t),(1−s)t,(1−s)(1−t)/2,(1−s)(1−t)/2 respectively. On bad only A occurs. Thus the same named three signed means l→p,p→q,q→u are E[1−2s],E[s+t−st],E[1−2t] under FULL original posterior across all words. Under no balance E s,E t<1/3 and E[s+t−st]>1/3. Actual bad mass a≤b corresponds precisely to the full donor subgroup credited to joint st; the extra full-word injections above force b≤c,d and c,d≤e. Further true analytic score estimates can be combined with these globally valid identities. No selection of a new pair inside a realized word.
+
+If A is maximum antichain and E labels have lower/upper polarity, define actual Lset={i∈A:i<u}, Rset={i∈A:l<i}; disjoint because l∥u. Let S be the common omission set M_p∩M_q. Directly, every actual lower-type exterior name z incomparable to u is missed by every i∈Lset (else z<i<u), including p; hence belongs to S^-∪{l}. Likewise every actual upper-type exterior z incomparable to l is missed by every i∈Rset, belongs to S^+∪{u}. These are full actual global support group reservoirs, not merely contributors expanding in one word. Their sizes f_L,f_R satisfy f_L+f_R≤|S|+2=r+1 for saturated near-diagonal. If f_L≥r−1, the my actual two-level rotation capacity gives |Lset|≤2 (or ≤1 if f_L=r) under no balance; same right. This is conditional structural complement, not a claim it handles all smaller reservoirs. Any lower shared miss z not in this reservoir is actually z<u (upper u cannot be below a lower-type label; A antichain), so it necessarily precedes u in every bad word and lies outside the swapped interval. Upper mirror. Thus the actual interval size of a bad u..l block is controlled by these real anchor reservoir counts rather than by arbitrary shared misses: at most f_L+f_R−2 interior labels. All actual outside labels and weights still retained in the original law.
+
+
+### Fixed comparison bridge to a conditional overlap bound
+Under these exact hypotheses and the absence of a balanced pair, the original bad mass δ=P(u<l) is strictly less than 1/9. If the entire good-word part of the same fixed p,q comparison has average signed skew at most 1/4 under its original full conditional weight, then the original signed skew is at most δ+(1−δ)/4<1/3, contradicting the forced p→q. More generally if the controlled good portion has weighted skew at most B<1/3 and the remaining original mass (including δ and any additional uncontrolled good mass η) is at most (1/3−B)/(1−B), the same fixed comparison closes. This is a conditional payment criterion, not a claim that the needed B holds automatically.
