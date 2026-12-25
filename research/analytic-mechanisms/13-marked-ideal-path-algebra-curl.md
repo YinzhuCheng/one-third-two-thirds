@@ -4115,3 +4115,61 @@ E J ≤3 Σ_t Σ_{r≤t} [w_r/W_t]·(L_{r,t}/d_r) − Σ_all paths λ.
 Equality when every anchor pair forward. Thus the true signed mechanism is a triangular positive bilinear pairing between the actual incidence matrix L and the scaled chain-zeta kernel; candidate path parameters can be proved by prefix weighted averages or uniform overlap guards without reconstructing each actual insertion word. Earlier cutoff activation scarcity and later cap enlargement have exact transparent scalar factors. In particular for two bands w_2=(A_2−A_1)/(A_1+M_2), W_2=(A_2+M_2)/(A_1+M_2), recovering actual old/new compensation1882.
 
 Width/degree-independent under exactly the mutually incomparable genuine-prefix restoration guard. This is a more structural bridge between the user's desired marked path algebra, incidence poset structure and Gamma/rank ratios; no new source family or historical count. For joint probe events use1876/80/81, not mere total nonnegativity of this marginal matrix.
+
+---
+
+## 1884 — scaled zeta cohort score: a true parameter-free reset-block envelope
+
+Using actual activation-cohort marginal kernel1883. Fix a genuine retained word and all fixed named two-edge paths. Let L_{r,t} be actual weighted allowed forward target-cell incidence of band t into cohort r, d_r positive actual cohort size, Λ_t total fixed path weights of band t (including any reverse anchor paths). Define signed matrix A_{r,t}=3L_{r,t}/d_r−Λ_t for 1≤r≤t≤s. Then same fixed score E J≤Σ_tΣ_{r≤t}(w_r/W_t) A_{r,t}, with equality if all anchor pairs forward; reverse ones only help. Here w_r genuine positive activation masses and W_t=Σ_{r≤t}w_r, exactly from1883.
+
+## Prefix-reset decomposition
+Let θ_t=W_{t−1}/W_t=(A_original,t−1+M_t)/(A_original,t+M_t) for t≥2 (A_original are actual numerical caps, not signed matrix A above). In each new band, the marginal cohort probability vector p_t satisfies
+p_t=θ_t p_{t−1}+(1−θ_t)e_t, p_1=e_1.
+Thus p_{r,t}=(1−θ_r)∏_{j=r+1}^t θ_j for r≥2, and p_{1,t}=∏_{j=2}^t θ_j. The resulting signed expectation upper function of fixed incidence matrix is multiaffine in θ_2,...,θ_s. It has a positive exact mixture representation: independently choose binary reset variable Z_t with P(reset at t)=1−θ_t; begin active cohort1, replace active cohort by t when a reset occurs, otherwise retain previous. At each t this artificial scalar mixture has exactly the true marginal p_t. It is a representation ONLY of expected incidence score; not a sampling of actual joint restored words or permission to choose score by reset.
+
+A deterministic binary reset pattern partitions bands into contiguous blocks. For a block [r,t] starting at actual cohort r (a reset or initial1), its score is B(r,t)=Σ_{j=r}^t A_{r,j}. Hence exact expected matrix score is a convex combination of these reset-block sums, with weights ∏ θ/1−θ. Universal parameter-free upper bound
+E J ≤ max over contiguous block partitions of Σ_blocks B(r,t).
+Equivalently H(0)=0, H(t)=max_{1≤r≤t}(H(r−1)+B(r,t)); upper bound H(s). This is a path max on the DAG vertices 0..s with edge r−1→t of actual signed block weight B(r,t). Over arbitrary abstract θ∈[0,1] this is the exact maximum of the multiaffine score (attained at binary vertices), but physical true cap parameters may realize none of those extreme resets—so it is a universal matrix envelope, not an actual cap extremizer or donor construction.
+
+A simple analytic sufficient guard: if every cohort's actual row-prefix sum B(r,t)≤0, every reset-block partition score≤0, hence same original fixed score nonpositive for all genuine prefix jumps, whatever actual positive activation weights. Debt in an individual band can be paid by previous negative entries in that same cohort row; no per-band sign certificate needed. Stronger: even when some row prefixes positive, prove H(s)≤0 via genuine block-weight complementary inequalities (e.g. a barrier function P(t) with B(r,t)≤P(t)−P(r−1), P(s)≤P(0)). This is a width/incomparability-independent structural decision function over actual activation cohorts and fixed path incidence. It does not reduce classification of actual poset/cohort data, nor allow virtual block paths as original donor placements. If actual cap ranges constrain θ to an interval, same multiaffine principle gives tighter vertex envelope on that abstract box, only after genuine scope/containment verified.
+
+Equivalent analytic row formula: Σ_r w_r Σ_{t≥r}A_{r,t}/W_t, and 1/W_t decreases; if all row-prefix sums≤0, summation by parts proves each row≤0 directly. This row-cumulative criterion is not a finite sign scan of cap vectors; it is an ordinary structural signed incidence inequality. All expected-score and actual outer completion weights must remain fixed; no new family count here.
+
+---
+
+## 1205ks — smaller true soft groups, degree slack and dominant-floor chain sweep
+
+This is a conditional extension of 1205kr, not a full S≤6 or D9 assertion.
+
+Assume actual D9 and a fixed genuine nonordinal pair i,j with the same single-cross support structure (now assumed, not forced by saturation):
+ D(i)=L,D(j)=L∪{e}, U(j)=T,U(i)=T∪{u}, e||u.
+Let S be all other labels incomparable with both, s=|S|≤7, and true full soft partition S=P⊔Q, P an actual S ideal all e<P<T, Q an actual S filter all L<Q<u, with all indicated support labels meant. Thus P,Q truly mutually incomparable, as in kr. Let a=|P|,b=|Q|,a+b=s, δ=7−s (true remaining incomparability slack relative to the saturated argument).
+
+## 1. General small-extreme bound under degree slack
+
+For any actual maximal p in P, U(p)=T=U(j) exactly. Let t=#actual P predecessors of p, t≤a−1. The actual lower differences from j are t and m_p, where m_p counts L labels omitted by p (e true common). Degree p already consumes the disjoint incomparable names i,j,u, Q, and the a−1−t remaining P names: total3+b+a−1−t=s+2−t. Every missed L label is genuinely incomparable (cannot above P by P||i and L<i). Therefore
+ m_p ≤9−(s+2−t)=δ+t.
+If δ+t≤1, both lower support differences at most1 and same actual upper sets give fixed pair p,j balanced by 1205kd with zero forced-core count. Mirror for any true minimal q in Q with t actual Q successors, compare q,i via equal lower sets.
+
+In particular s6 (δ1) closes whenever either group contains a maximal/minimal label with zero such internal comparables, e.g. singleton or an isolated group label. This is strictly weaker than the saturated s7 theorem; for chains of length≥2 this simple slack estimate need not suffice.
+
+## 2. Shared actual predecessor omission resource: out-star complete when s6
+
+Suppose s=6, P actual out-star with one real g below all a−1 remaining labels p_1,…,p_{a−1}, mutually incomparable maxima, a≥3. No other internal comparisons. For every p_j, t=1, same upper T, actual predecessor set within P exactly {g}, and m_{p_j}≤δ+t=2. If any m≤1 then p_j,j (the focal j) balanced by previous lemma. Otherwise every actual missing-common-L set M_j has size exactly2. Since g<p_j, M_j⊆M_g (any common L predecessor of g would also precede p_j). For g all P other labels comparable (a−1 true successors), so its mandatory degree consumption is i,j,u+Q=3+b; hence |M_g|≤9−(3+b)=6−b=a. This is the true shared missing resource, not a bound on generated covers.
+
+Any two distinct maxima p_h,p_j have same actual strict upper T and identical genuine internal predecessor {g} plus e. Their actual lower differences are exactly M_h\M_j and M_j\M_h (common L supports reversed). If their two-element missing sets intersect, both exclusive differences at most1 and kd certifies these two fixed actual labels balanced. If NO such pair, all a−1 distinct two-element sets M_j are pairwise disjoint, requiring |M_g|≥2(a−1)>a, contradiction. Thus s6 actual P-out-star always supplies a balanced pair in graph. Mirror if Q is actual in-star. This closes genuine small fork/star group shapes that the individual extreme bound did not handle, without any local choice after exterior words. Other P/Q shapes and s<6 not claimed.
+
+## 3. Width/degree-free dominant-floor chain rank sweep
+
+Under the same actual unique-cross + full soft partition graph, SIZE/degree not required for this sublemma. Suppose P is an actual chain p1<…<p_a, a≥2. Fix actual exterior coordinates of L,e,T,u and optionally all other removed labels except P and j. The conditional law of P coordinates and j factors because j incomparable with P and with both soft groups; P incomparable i,u,Q. The actual j floor is max(L,e) and upper cap min(T) (terminal if empty). Every external lower floor of P is at or before that actual j floor (all P after e and above some L, no actual Q predecessors); every P upper cap is exactly that same min(T). All internal P chain inequalities truly retained. If some conditioned exterior state infeasible, ignore its zero original mass.
+
+Let H be the actual number of P names whose coordinates lie below the j lower floor (strict vs weak immaterial). This number can be conditioned on under the ORIGINAL global law together with exterior coordinates; it does not depend on j coordinate. Once H fixed, the remaining a−H P suffix labels lie in the SAME interval as j, with every external lower cutoff already satisfied. Their conditional distribution is uniform ordered a−H order statistics, independent of the uniform j coordinate. Earlier P prefix contributes its true feasible volume, a factor independent of the suffix positions and j. Thus for each fixed actual p_l the exact conditional probability is
+ Pr(p_l<j | actual exterior,H) = min{1,(a−l+1)/(a−H+1)}.
+This is a true same-law rank formula without choosing a new pair per H; all H averaged with their actual weighted distribution. For 1≤l<a, the formula gives pointwise
+ Pr(p_{l+1}<j | ...) ≥ (a−l)/(a−l+1) · Pr(p_l<j | ...).
+Indeed either both probabilities unsaturated (equality), or first saturated and second at least that ratio, or both saturated. The ratio≥1/2. Therefore the same inequality between actual global probabilities holds after averaging. Also Pr(p1<j)≥a/(a+1)≥2/3.
+
+Consequently either some actual p_l and j is a balanced pair chosen from these fixed labels by its global probability, OR every p_l precedes j strongly (>2/3). Proof: p1 already at least2/3, if equality balanced; if subsequent first transition to ≤2/3 then adjacent inequality ensures >1/3 (cannot jump to strong opposite). If never such transition all strong before j. Mirror for Q chain versus i gives either some actual balanced fixed pair or entire Q chain strongly AFTER i. This isolates the complementary residual for chain shapes, but does not by itself close the case when all P early/Q late. The point is that arbitrary genuine partial floors cannot produce an interior strong-order jump; no artificial module assumption about their identical lower supports is used.
+
+For a=3, H=0,1,2,3 gives the familiar exact global mixtures for p2: 1/2,2/3,1,1; and p3:1/4,1/3,1/2,1. If p2 strong before j while p3 strong after, those would force P(H≥2)>P(H=0)/2 and simultaneously 2P(H=2)+8P(H=3)<P(H=0), contradiction; the general adjacent-ratio proof is simpler and width-free. No selection of the sign or pair within a conditional chart. No new source count.
+
