@@ -616,3 +616,43 @@ $$P³/2-41P²/8+P(3S²/2-19S/4+37/4)-97S²/8+305S/4-1117/8.$$
 用 P≤4，S 二次系数 max57/4，双配方≤3249/200−3831/194=−67947/19400。若 bracket非正直接舍，M donor strict。全部真实 y,z 条件纤维严格，真实外层权保持，三个修正确保非有限 sign table。
 
 原 literal Slot22 50组150图独立全部物理唯一。纯c 9组 p1:g12–19,p2:g0；纯d 9组 p2:g1–9，各25图，固定 Slot23/33 原组无 overlap。其余 p0:g0–19、p1:g0–11 的32组**每组实际既含x又含y首图**（合100图、x40 y60）；x部分虽严格，尚未完整 group；y仍待独审。故 **原1244 严格134/166（80.72%）**，Slot22新增18/50，不计局部x。原完整覆盖不变。
+
+## 1244 Slot22 y首全真修复与最后32组：原1244 166/166
+
+固定原强 y→x→c→d→w→z 同一替代 J=S(y,x)+S(x,c)+S(c,d)+S(d,w)。在 y首，实际 y 强制头，原理想分解
+$$(xyzw+xyz)+yw+(xyw/3+xy)+(2xyw/3+y).$$
+前三由已签真共同 lemma 与 yw donor；最后固定 z **实际槽及同一真实 z 权**，先提出 $m_z$、后该 gap shape增1，m_z=0 则原权零。每个 z fibre 只付一次 2/3 xyw，不按每个 x 源复制。
+
+**1437ly：合法去多余 x 区域。** x 槽晚于 c cap 时 c<x 真确定。固定实际 x,z slots/word，两 baseline marks 只把相关 gap shape m+r；真实 interleavings 数 $\binom{r+k}k$ 正好消 factorial 比，c,d,w 真 prefix shapes总≤6。写连续 cap C,D,W，$I(A,B)=AB-A²/2$ 若 A≤B，否则 B²/2。y 的实际 raw 价
+$$-7W-10CW-10DW+15I(D,W)-15CDW+9WI(C,D)+9CI(D,W).$$
+若 W≤D 或 D≤W,D≤C，利用 I≤AB 或 I≤AB/2 直接非正；余 C≤D≤W, 三段 Gamma shapes u,v,t≤总6，精确矩
+$$P=t(-3u²/2+3uv-13u/2+5v-7)-6u³-15u²v/2-61u²/2-3uv²/2-24uv-63u/2-5v²/2-19v/2.$$
+$3tuv\le18uv$ 从−24uv 扣；余5tv由−7t−5v²/2−19v/2支付，仿射 t 端0或6−v，后端 $-15v²/2+55v/2-42\le-403/24$。故可舍该真正 receiver subregion 而不删、不重复原 donor。真实 x cutoff 取 min(x cap,c cap,actual z coordinate)，若同 z 槽保留真实 θ-uniform 位置，禁止将整槽全放在 z 前。
+
+**真实共 primitive。** 对缩短后的 x 真 cap length P≤C，
+$$F=-118-32D-38C-30I(D,C)+PW[-7-10(C+D)-15CD]+(15+9D)W I(P,C)+(15+9C)P I(D,W)+9PW I(C,D).$$
+这是固定 z fibre 的 donor+receiver 公共精确表达，所有后续普通恒等式从该式得。y_free 中 x cap 严格比 z 槽早，四实际 caps X,C,D,W 分12种真顺序（X≤C），独立四段 Gamma shapes a,b,c,d 总≤5（z shift一次）。y_true 同 z slot 时 P=before+θZ，$Z\sim\Gamma(m+1)$，θ独立 uniform，后帽含全Z，a+b+c+d+m≤4。equal physical caps 用零段，X cutoff 真在 z 前。由 raw F 逐 monomial 用 rising factorial，θ^j 乘1/(j+1)，是真解析恒等式，与逐 shape 判号不同。
+
+**1205fs/结构独审 y_free。** 八普通 coefficient identities 将 xcwd,xwcd,xwdc,wxcd,wxdc,wdxc 支配于 xcdw，xdwc≤xdcw，dwxc≤dxwc。按 q=c+d，构造4剩序的 q 非负系数上界（用 $c²/2+25cd/2\le7q²/2$, $3c²+15cd/2\le15q²/4$, $15c²/2+12cd\le15q²/2$），q取5−a−b。xcdw 的修正真实上界
+$$U=-3a⁴/4-89a³/2+3a²b²/4-85a²b+245a²/4-33ab²+549ab/2-16a-15b²-85b-118.$$
+注意 −16a（非上传−39a/2）。b≤5 合 a²b 项为≤−80a²b。a≤1/3 时 b线性≤−43/18，其余<−111；a≥1/3 完成 b平方，乘4(33a+15) 得上界
+$-99a⁵+481a⁴-38505a³+362053a²/4-63201a+145$。前两项≤585a³，完成−37920a(a−5/4)²，余≤−17147a²/4−3951a+145≤−59339/36。xdcw 由同一F矩的 q 上界等于两括号 $-36a³+15a²+193a/2-118$ 与 $-15b²+(-36a²+249a/2-85)b$ 加非正高次项；首≤−57a²+265a/2−118≤−37391/912，次≤2099601/245760，净负。dxcw,dxwc 共有 envelope≤$-57a²+265a/2-118+(100-42a)_+²/178$，a≥50/21 负，其余乘178 得−8382a²+15185a−11004，判别式−138357887，负。
+
+**独审1755/结构 y_true。** 同 F 代入真实 Z 与 θ，Gamma 计算规则：2F中的 raw monomial $(A^rB^sC_0^tD_0^uZ^v\theta^j)$ 整系数 k，贡献 $12EF$ 为 $(6k/(j+1))(a)_r(b)_s(c)_t(d)_u(m+1)_v$，j≤2。独立重构所有12真序。四小序 wxdc 无正项常数−218；wdxc 正≤$7ad(c+m)/2<9$ 对常数−156；wxcd 正≤$3acd(2a+2b+m+3)/2<40$ 对−218；dwxc 正≤$d(3S³/4+8S²+15S/2)$，S=a+b+c+m≤4−d，AMGM 给≤81/4+2048/27+30<127，对−156。dxcw/dxwc 的共享 q=c+d,B=b+m envelope at q=4−a−B：
+$$-123+35a/4+123B/2-21a²/2-57aB/2-75a³/2-203a²B/4-3a⁴/2-17aB²+3a²B²/2-67B²/2.$$
+q coefficients before substitute nonnegative，a≤4吸收正 mixed，分别配方增益<31<123。其余 xcwd/xwcd/xwdc≤xcdw，xdwc≤xdcw；两大序 d affine、d0 时 c convex（二次正系数由同一 F 直接重构），故只需 c=d=0 与 d=4−a−b−c−m。零端相同，A=a+m,s=A+b，正 quartics≤3Abs²、cubics≤25Abs+24b；常数线性余≤$148A(s-A)-64A-301s/4-465/2$，配A后 s∈[0,4] 凸上界两端−465/2及−4631/74。
+
+最后满端使用真正 slack s=4−a−b−c−m，将每度 j ordinary monomial 乘 $(a+b+c+m+s)^{4-j}/4^{4-j}$ 恒等且全式×256。以下 E 为两齐次四次式的 ordinary common envelope，仅对原真共同 F 取明确符号系数，不是每 native 值符号表；从 xcdw 只增加 a³c,a²c²,a²cm,ac³ 的负系数分别795,1053,453,201：
+- m0s0: −3609.5a⁴−6542a³b−4701a³c−2841a²b²−2752a²bc−1690a²c²−494ab³+1240ab²c+602abc²−931ac³−585.5b⁴−1504b³c−1527b²c²−884bc³−275.5c⁴；
+- m0s1: −3769a³−1595a²b−2277a²c+677ab²+2358abc−1679ac²−1497b³−2805b²c−2175bc²−867c³；
+- m0s2: −2018a²−1004ab−1426ac−1554b²−2106bc−1080c²；m0s3:−879a−815b−661c；m0s4:−172.5；
+- m1s0:−10490a³−12654a²b−9167a²c−3582ab²−1512abc−2442ac²−1418b³−1636b²c−1226bc²−1008c³；
+- m1s1:−6451a²−918ab−1098ac−1907b²−1626bc−1927c²；m1s2:−2520a−2056b−1766c；m1s3:−847；
+- m2s0:−11437a²−8930ab−6000ac−2365b²−2008bc−1323c²；m2s1:−4075a−1803b−1301c；m2s2:−1358；
+- m3s0:−5842a−2818b−1876c；m3s1:−1393；m4s0:−1285.5。
+
+上述分组各乘对应 m,s powers，所有70系数由实际 Gamma monomial rule 与普通 binomial slack 同一 identity 独立核对。仅4个正项，用共同 elementary AMGM:
+$$1240ab²c\le620(a²b²+b²c²),\quad677ab²s\le339(a²b²+b²s²),\quad602abc²\le301(a²c²+b²c²),\quad2358abcs\le1179(a²c²+b²s²).$$
+四负池 a²b²,b²c²,a²c²,b²s² 的预算2841/1527/1690/1554、使用959/921/1480/1518，全余正预算；纯负各四次幂且总变量=4，故 strict。这个统一四项 analytic payment 替代作者未显示的19项，不承重于有限形状 verdict。
+
+因此 y首60实际图与已签 x首40 合闭 **所有32个混合整组**（p0全部20，p1:g0..11；每组既含x又含y，原图100无重复）。先签纯c/d各9，Slot22严格50/50；24前 Slot23=66、Slot33=50 原固定不同强路径整组无重漏。所以 **1244 原源166/166严格撤核（100%）**，无额外父类几何增量。
