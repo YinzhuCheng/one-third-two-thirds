@@ -5142,3 +5142,24 @@ R_0+Σ_{w∈D} max_{j∈actual legal_w} ( [j∈I](C_0+G_j) )≤0.
 This is a shared fixed-score numerator budget, no curvature remainder, each exceptional name charged once and actual support can force negative contribution (if every legal cell inside I with C_0+G_j negative). G_j constant on genuine fixed compared-anchor segments. Any score terms involving exceptional labels themselves still need their own actual bound. This exact formula specializes the small example above, and may be especially useful for genuine repeated common-window modules. If several residual common windows are disjoint, analogous per-module affine numerators exist but their denominators differ; don't simply add signs without actual weights or a proven shared price. No source count.
 
 In the one-common-window formula, each fixed comparison term is allocated exactly once: C_0 contains all residual-residual scores and any deterministic residual-anchor scores chosen to be extracted; G_j contains the remaining residual-anchor terms only. One may instead include every residual-anchor term in G_j (deterministic ones then constant over j) and leave C_0 as just residual-residual/other fixed constants. Do not count an extracted term twice.
+
+---
+
+### Transfer signed actual residual-three threshold into general private-slack recurrence
+
+Use 1875's actual B private row slack definition and true rank-gap induction; actual smaller-slack subgroups remain in FULL original P. Incorporate independently established whole-original theorems: residual0 threshold2, residual1 threshold3, residual2 threshold5 (nq with arbitrary genuine common omitted S), residual3 threshold7 (completed actual K7/Q bridge and all SEP/no-double paths, now root+independent accepted). These are precisely usable as private row slack bases: for any actual antichain B, take S to contain every actual outside name incomparable to all B. Every other omitted outside label necessarily is a true partial support (some B comparable, cannot both lower and upper), so the remaining exterior omission count equals the actual private row slack. Conversely if a chosen common omitted S leaves residual≤r, actual private row slack≤r. All original labels and weights retained, no induced-poset transfer. Residual-three theorem for ≥7 names also follows by fixed seven original subset with other B names added to actual common omitted S.
+
+**Improved sufficient recurrence.** Set f(0)=2, f(1)=3, f(2)=5, and f(r)=6·2^{r−3}+1 for r≥3 (so f(3)=7,f(4)=13,f(5)=25,...). Then every actual antichain B of private row slack≤r and size w≥f(r) contains a true balanced pair within B, in full P.
+
+The bases are the accepted above whole-original theorems. For r≥4, assume smaller slacks, no B pair balanced. As in1875, a subgroup simultaneously omitting j distinct actual private support columns has reduced private row slack≤r−j (the omitted columns become genuinely neutral; no new partial columns), so its size≤f(r−j)−1. This gives true max omission multiplicities q=f(r−1)−1=6·2^{r−4}≥6 on either side, and true rank-gap prefix missing bounds n_j≤f(r−j)−1 (zero j>r). With w≥2q+1 true common intersection guaranteed by common support of extremal lower/upper witnesses. The total deterministic missing-count budget for both rank-gap lists is
+Msum ≤ 2 Σ_{t=0}^{r−1}(f(t)−1)
+= 2[1+2+4+6(2^{r−3}−1)] =4q+2.
+By accepted same-full-law joint gap identity 1874, expected total extension odds ≤Msum/(w−q). A fixed majority path has balanced pair if this ≤(w−1)/3. Indeed for w≥2q+1,
+(w−q)(w−1) ≥ 2q(q+1) ≥3(4q+2) (q≥6; difference 2q²−10q−6≥0 at q6 and increasing).
+Thus contradiction, proving f(r).
+
+If instead using independent new f2=6 from1874 as base with f3=7 accepted, Msum=4q+4 and the same conclusion holds, since 2(q+1)(q−6)≥0. This documents robustness and the distinct proof mechanisms. For large r combine this explicit recursion with the independently proved linear omission staircase or exact actual hybrid spectrum bounds (1871/1869), or asymmetric recurrence (1876) when true sides imbalanced. The threshold is sufficient, not a claim of optimality or external novelty.
+
+For context, BEFORE the accepted f3=7, merely using signed f2=5 with the 1874 nonlinear common-intersection capacity already gave a conservative f3≤9: q4,Q8,M14,w9,c=8/3 yields (w−q)c+(w−Q)c²/(Q−c)=44/3≥14. The new actual residual-three proof is now the stronger genuine base. This note is a transfer of proven mathematical mechanisms, not another external task/shape grade.
+
+Scope clarification: the residual bases (T0, T1, T2, T3) contradict no balanced pair in the specified fixed antichain itself, not a no-balance assumption on outside pairs. Their actual full-P law and subgroup transport are justified by the independent scope reconstruction in Chapter 02 (1437ov). This stronger within-B conclusion is essential to the recursive column bounds above. No induced-P probability transfer.
