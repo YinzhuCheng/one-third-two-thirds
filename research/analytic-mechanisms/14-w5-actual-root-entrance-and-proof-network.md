@@ -1112,3 +1112,72 @@ Each exterior word with left role3/right≤2 follows one triple above; right-rol
 
 ## Whole unilateral probability proof independent audit (after 1755 freeze)
 Read full w5_D9_M10_unilateral_role3_full_fixed_path_structural_short_gap_Gamma_OR_1755.md and general_common_gap_one_short_tail_role3_exact_rank_reference_dominance_1755.md. Independent PASS for all nine actual lower-role3 triples and upper dual, preserving exactly the same fixed original four-edge strong path. Cost2: confirmed two adjacent pairs min-depth1 imply at most one positive same-side residual; wrong endpoint α5 used exactly once in T145 (β4α5+H45≤(β4+α4)α5≤α5), no double spend. T135: left endpoint/negative-price combination valid; exceptional opposite rank3 forces left exact ranks(1,1,a), a≤2; recomputed denominator/numerator (888,1080) and (1072,1444), Jensen mass864,firstmoment7680. T124: β3,β2 overlap gate and α2≥α4 when q2 pure confirmed; grouped both adjacent pairs exact true numerator α1+H12+β5(1−α4)+H45; pure pair N,Z derivative monotonic and actual one-gap sizebias increments shared or exclusive rank once; maximal left ratio22/28=11/14, right8/15, total277/210<4/3. No deleted original mixed factor except valid denominator lower with matched negative-price numerator. T134: checked all four positive/negative H and β3/β5 cases, structural caps and exact left short q4 rank1 where used. Recomputed every stated short-rank Z/N scalar slack polynomial through factorial-moment coefficients; b2 short endpoint e(94−43a)+688−97a, b1 e(94−30a)+628−68a, equal b2 e(34−82a)+628−184a, both-H/right b3 e(46−127a)+904−259a. Critical Jensen mass1080,firstmoment9432 correct. Both-H stronger H polynomial follows (2+t)/(1+t)^2≥3/4 and sqrt(x)≥x+(x−x²)/2, increasing upper poly; independently recomputed masses/firstmoments (600,4872),(540,4176),(2640,24048),(2160,18864); all margins positive. Reference exact mixed-law ratio plus nested independent Beta coordinates: positive association/log-supermodularity, C marginal likelihood order, rank padding retaining short left role, and no left padding under exact short f_S tests verified. Role≤2/both-role3 had previous PASS. Thus all actual M10 separated exterior-word role combinations for real W5 D9 no-balance are mathematically closed by same fixed path ≤4/3, independent audit PASS. No original catalogue/coverage credit; archive and root signature separate.
+
+
+## A3 saturated private E/Y antichain true full support OR (K=0 only)
+
+1969 covers both actual Y waiting at least one E. If exactly one Y waits E, the other Y (necessarily above y and not z) either waits x too (1971, regardless one or both parents of Y1), or not x (1970 one parent, 1973 two parents). If neither Y waits E, 1974 includes either pure y or x,y supports. Genuine E/Y antichain means no other critical inner arrows; all E/Y B-private and all common C wait all A (K=0). True first-z-successor cut removes all further labels by saturation; equal A-shuffle completion multiplicity and legal early positions are retained. Thus all actual E→Y support shapes close under this true structural premise. No full A3 bucket and no count.
+
+# 1970 — private saturated E/Y, one y-only orphan and one single-E release
+
+Same exact genuine A3 chain, K=empty, triple B secondary heads x,y,z, saturated E2/Y2 antichains, all E/Y true B-private as1969. Here Y1 waits E1 (hence x,y) and not E2; Y2 true y-only (waits y, not x, and neither E). The complete E/Y graph has only that one E→Y edge. Other true outside relations arbitrary. The actual fixed original global strong arcs x→y and y→z are contradicted by J=Sxy+Syz ≤0.
+
+Use exact1969 full true z-successor cut and active I: all before first actual z-successor consist of b,z and a true ideal I of six critical names. The true early permutations equally legal and weighted by identical free A shuffle (all early B-private; every C waits entire A). No independent artificial exterior. If y inactive, Syz=−2, Sxy≤1. If x inactive and y active, Sxy=−2, y has at most true y-only Y2 above it, so one-blocker upper for y versus free z suffices (or simple ≤1 upper). If E1 inactive with x,y active then Y1 inactive, optional E2 pure x follower and optional Y2 pure y follower. Two disjoint actual root/optional-single-child arms, independent free coordinates; P(x<y)≤2/3 (worst x min of2, y uniform single) and P(y<z)≤2/3 (same argument with z uniform). Hence J≤0.
+
+Now x,y,E1 active. Let e∈{0,1} mark activity of E2, m∈{0,1} activity of Y1, w∈{0,1} activity of Y2. Actual conditional unit-window coordinates x=a, y=b, E1=c with 0≤a≤c≤1. The joint true volume after integrating optional followers is (1−a)^e (1−max(b,c))^m (1−b)^w. z independent uniform, so raw signed J integrand is 3I(a<b)−1−3b. In same actual three regions b<a<c, a<b<c, a<c<b the first price is −1−3b, other two 2−3b.
+
+For b<c integrate b first. If w=0, total first two integrals for given a,c are 2c−3c²/2−3a. If w=1, multiplying by1−b gives 2c−5c²/2+c³−3a+3a²/2. Now integrate a from0 to c with factor (1−a)^e. Last region b>c has integrated a,c volume b²/2 if e0 or b²/2−b³/6 if e1, multiplied (2−3b)(1−b)^w. Summing both max-coordinate regions gives exact common numerator ∫_0^1 (1−t)^m P_{e,w}(t)dt with
+ P_00=3t²/2−3t³,
+ P_10=3t²/2−10t³/3+5t⁴/4,
+ P_01=3t²/2−9t³/2+5t⁴/2,
+ P_11=3t²/2−29t³/6+101t⁴/24−t⁵.
+The four expressions merely separate actual activity of the two independent optional followers; no cap profiles.
+
+Divide by common positive Beta(3,m+1) moment ∫t²(1−t)^m. For m≤1:
+ - P00 ratio 3/2−9/(m+4)<0.
+ - P10 multiply ratio by 2(m+4)(m+5), yields 3m²+7m−10≤0.
+ - P01 same positive multiplier yields 3m²−15<0.
+ - P11 multiply by2(m+4)(m+5)(m+6), yields 3m³+16m²+4m−24≤−1.
+All are analytic inequalities on 0≤m≤1 (nonconstant positive polynomial parts increasing with m). Thus every true active ideal's raw price nonpositive. Average original literal weights, contradict original both strong edges. No actual profile sign scan. Only this exact y-only orphan, Y1 single-E predecessor, E antichain all B-private, K0. No assertion for both E→Y1, orphan x-supported, E-chain, or common special marks.
+
+
+# 1971 — x-supported orphan in A3 saturated triple-secondary private E/Y
+
+Use the actual prerequisites of 1968 and 1969: A3 chain, x→y→z true strong heads, saturated E and Y each consist of two actual B-private labels, K=0. E and Y antichains. Let Y1 wait E1 (possibly E2 also), while Y2 waits x,y but neither E. E1 has only one critical successor Y1 so 1968 forces z→E1. Fixed original J=4Sxy+3Syz+SzE1, S=3Pr(direction)−2. Freeze exterior at first z-successor. Same genuine A-shuffle weight for every early ideal extension, as 1969; absent labels are after z, and z independent uniform on early ideal coordinates.
+
+If y absent J≤4−6+1<0; if x absent J≤−8+3+1<0. If E1 absent then Y1 absent. Optional E2 follower of x (e), optional Y2 follower x,y (w). e=0 gives x/y symmetry Sxy=−1/2 and Syz≤0 (zero or one common follower); e=1,w=0 gives Sxy=0,Syz=−1/2. Both negative. e=w=1 has weight (1−a)(1−max(a,b)) for x=a,y=b. Numerator integrates
+∫[(b−b²/2)(1−b)(8−9b)+(1−b)^3(−4−9b)/3]db=−1/120.
+
+Otherwise x,y,E1 active with E1=c>a. Let e,m,w indicate active E2,Y1,Y2. First omit possible edge E2→Y1. Weight (1−a)^e (1−max(b,c))^m (1−max(a,b))^w. J integrand −7+12[ a<b ]−9b+3c. Integrate first b<c (split at a), then b>c (split a<c<b). For w=0 the b<c inner integral is 5c−3c²/2−12a. For w=1 it is 5c−4c²+3c³/2−12a+(19/2−3c/2)a²+3a³/2 because factor 1−a for b<a, versus 1−b for a<b. Multiply (1−a)^e and integrate 0<a<c. For b>c multiply by (1−b)^w and integrate a<c<b. Thus at t=max(b,c), after both regions, the remaining numerator integral ∫(1−t)^m P_ew(t)dt has
+P00=3t²/2−5t³;
+P10=3t²/2−13t³/3+15t⁴/8;
+P01=3t²/2−41t³/6+39t⁴/8;
+P11=3t²/2−37t³/6+155t⁴/24−9t⁵/5.
+Divide by B(3,m+1)>0. P00 gives 3/2−15/(m+4)<0. For P10 and P01 multiply by 2(m+4)(m+5), giving 3m²+m−25 and 3m²−14m−28 respectively, negative for 0≤m≤1. For P11 multiply by 2(m+4)(m+5)(m+6), giving 3m³+8m²−30m−36<0 on this interval (positive terms ≤11). 
+
+If extra E2→Y1 true, and Y1 active, e=m=1. Restoring this genuine edge replaces the E2 factor 1−a by 1−a−(1−t)/2 from integrating E2 and Y1 (since Y1>max(b,c)>a). This adds minus 1/2 times P0w at m+1. After dividing by B(3,2), multiplier is −1/5. For w=0 numerator bound −21/60+1/5=−3/20. For w=1 it is −55/420+44/420=−11/420. If Y1 absent the extra edge does not affect the active coordinates. Thus the same fixed J strictly negative on every real early ideal fibre. Whole conditional E/Y scope only; no extension to common labels or K>0.
+
+Explicit orientation premise: D(z)={b}⊂D(E1); saturated critical set contains exactly x,y,E1,E2,Y1,Y2 outside z future (and A). E antichain and Y2 omits E1, so U(E1)\U(z)⊆{Y1}. The true nested-lower one-blocker switch of 1968 gives Pr(E1<z)≤2/3, forcing the fixed z→E1 under no balance. No fibre-specific direction chosen.
+
+# 1973 — y-only orphan, double E parent
+
+Same 1968–1971 hypotheses, all E/Y B-private, K0, E and Y antichains. Y1 waits both E1,E2; Y2 waits y alone, and neither E nor x. Saturation and original nested-lower one-blocker transfer force z→E1 (only critical strict successor Y1). Fix J=2Sxy+2Syz+SzE1. As 1969 freeze actual first z-successor and full suffix; integrated early ideal law has z independent uniform and identical A-restoration multiplier throughout.
+
+If y absent J≤2−4+1<0; if x absent J≤−4+2+1<0. If E1 absent then Y1 absent; optional E2 follows x, optional Y2 follows y. With both roots active, independent x,y on early interval are each uniform or minimum of two uniforms. Thus Sxy respectively −1/2,0,−1,−1/2 when (e,w)=(0,0),(1,0),(0,1),(1,1); Syz=−1/2 when w=0 and 0 when w=1. Since SzE1=1, J≤0 in all cases.
+
+Otherwise a=x,b=y,c=E1 with a<c. Let e,m,w indicate E2,Y1,Y2; omit edge E2→Y1 temporarily. Weight (1−a)^e(1−max(b,c))^m(1−b)^w. J integrand −4+6[a<b]−6b+3c. Integrating b<c at fixed a,c yields 2c−6a for w0 and 2c−c²+c³/2−6a+3a² for w1. Multiply (1−a)^e and integrate a<c. In b>c, integrate a<c<b, constant factor 1−b if w1. Combining yields numerator ∫(1−t)^m P_ew(t)dt, t=max(b,c):
+P00=−2t³,
+P10=−4t³/3+5t⁴/8,
+P01=−3t³+5t⁴/2,
+P11=−7t³/3+77t⁴/24−7t⁵/8.
+First three negative pointwise for t>0. P11 integral for m0 is negative since B(5,1)/B(4,1)=4/5, B(6,1)/B(4,1)=2/3; normalized value −7/3+77/30−7/12=−7/20. When Y1 active, both E active; m=e=1, restoring edge E2→Y1 replaces factor 1−a by 1−a−(1−t)/2 as in1969. Normalize B(4,2); correction equals −1/6 times P0w at m2 normalized B(4,3). For w0 value −4/3+(5/8)(4/6)+1/3=−7/12. For w1 value −7/3+(77/24)(4/6)−(7/8)(20/42)+(1/6)(3−(5/2)(4/7))=−11/18+11/42<0. Thus all true early ideal fibres J≤0, impossible with all fixed arrows strict. Conditional scope only; no common/active K claim.
+
+
+# 1974 — both Y labels omit both E labels (two orphans)
+
+Under 1968/69 actual A3 saturated triple head setting, K0, E and Y actual antichains, entirely B-private. Suppose neither Y waits any E. They may wait x as well as y (or y alone). Fixed J=2Sxy+Syz. True early ideal/constant A restoration as1969. If x or y absent, J≤0 immediately (x absent Sxy−2; y absent Syz−2). With both present, let e≤2 active E followers x, w active Y followers y alone, m active Y followers x,y, w+m≤2. Actual density W=(1-a)^e(1-b)^w(1-max(a,b))^m with a=x,b=y and independent uniform z. J integrand 6[a<b]−3−3b. Split a<b and b<a, integrate the smaller coordinate. With u=1−max(a,b), signed numerator divided by 3 is
+∫[u^(w+m+1)(1−u^(e+1))/(e+1) − u^(e+m){2(1−u^(w+1))/(w+1)−(1−u^(w+2))/(w+2)}]du.
+This equals 1/(BT)−(T+1)/(A(T−1)T), where A=e+m+1, B=w+m+2, T=e+m+w+3. Its sign is that of A(T−1)−B(T+1). If e−w≤1 then A≤B and strict negative. Otherwise e=2,w=0, A=B+1, T=m+5; the difference is T−1−2B=−m≤0. Thus every true early ideal has J≤0, contrary to both original strict majority arrows. This ratio proof replaces all optional E/Y cases without a table. Only true B-private/K0, E/Y antichain, no E→Y.
+
+
+Independent audit: direct three-region monomial integration reconstructed all twelve P_ew coefficient identities for 1970/1971/1973, with exact optional e/w flags and actual max-coordinate factor (not native profile tests); Beta ratios and restored E2→Y1 subtract true positive times lower-degree denominator with stated margins. 1971 actual z→E1 follows D(z)⊂D(E1), at most one strict successor outside U(z), no omitted guard. 1974 first integral exactly1/(BT), second (T+1)/(A(T−1)T), nonpositive for all actual flags via e−w and the only exceptional e2,w0. Root and independent mathematical PASS; no interpretation as complete A3 when E/Y chain, common labels or K active. Whole two-root remains23/45.
