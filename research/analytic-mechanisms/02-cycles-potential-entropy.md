@@ -3331,3 +3331,106 @@ Select s≥2 consecutive stages beginning r=s+1, t≥r+s−1. Last supported low
 
 #### E. Genuine obstruction to deriving sparse far graph from low Δ/w alone
 Actual standard-example poset on lower x1,...,x_n and upper y1,...,y_n, n≥2: each wing antichain and x_i<y_j iff i≠j; x_i∥y_i. No other comparisons. Width exactly n: whole wing gives n; mixed antichain cannot contain ≥2 from either wing along with other wing (a single y_j incomparable only to x_j), hence mixed size≤2. Each label incomparable n−1 same-wing names plus its unique matched opposite name, so actual Δ=n=w (private residual d=1 for K upper wing). K's distinct omission profiles M_{y_i}={x_i} are pairwise incomparable by inclusion, hence actual containment-near graph empty regardless of RMS overlap and far graph complete K_n. Its feedback vertex set size n−2 (remaining forest complete on ≤2). Neither rank-band nor dedup can make this far graph sparse. Actual P has balanced pair inside K: simultaneous swap of indices i,j on both wings is true original automorphism, so original relative probability 1/2; K labels are not true twins (predecessor sets differ). Also T1 already applies for n≥3. Thus even Δ=w cannot force low far feedback or forest of size6; this is a real complementary obstruction to this particular mechanism, NOT a counterexample to balanced-pair theorem or claim other support methods fail. The purpose of common residual threshold and structural symmetry mechanisms is exactly to cover such graph-dense escapes. No grade or general D9 count.
+
+
+---
+
+# 1205lu — independent audit of NEON-3-002 cyclic entropy/Hodge answer
+
+Independent reconstruction of the external mathematical answer. Accepted after the repairs stated here; not wholesale acceptance of every original claim. Its central general-cycle results are valid after specified corrections; no claim of a new arbitrary-poset theorem. The explicit single-mode HW assertion can be supplied with a complete proof, and the purported implication of four-triangle dependence for failure of the sharp constant is incorrect if read literally: in fact the sharp 2/3 bound holds for every simple ring of triangles, proved below. Open status of general single k cycles for k≥5 and global optimal growth is only what this answer establishes, not a literature-backed assertion of open problems. No width/degree/source-grade counts.
+
+## 1. Exact projection and entropy duality — PASS
+
+For linear order position pi(i)∈{0,...,m−1}, S_ij=+1 if i earlier, −1 otherwise. div S_i=m−1−2pi(i). For grad φ_ij=φ_j−φ_i, div grad φ_i=Σφ−mφ_i. Take zero-sum φ_i=(2pi(i)−(m−1))/m; this gives actual projection R=S−gradφ onto divergence-free skew space, since the edge inner product with gradients is −Σ φ_i div F_i. Thus R_ij=1−2d_γ(i,j)/m, directed circular distance d=1,...,m−1. This is unchanged by choice of linear rotation. Norm² = m/2 Σ_{d=1}^{m−1}(1−2d/m)²=(m−1)(m−2)/6 exactly.
+
+For any fixed divergence-free F, X_F=<F,R>=<F,S>, centered under uniform circular law by reversal. The finite Gibbs variational formula ψ(t)=log E_U exp(tX)=sup_Q(t E_Q X−KL(Q||U)). Thus ψ(t)≤c t²||F||²/2 iff |E_Q X|²≤2c||F||² L, by taking the quadratic supremum in each direction or using the fact the supremum over Q reduces to scalar entropy constraint. The submitted differential proof via exponential tilt also works; the direct Gibbs supremum is simpler. Taking F=R_Q yields exact equivalence of the vector entropy bound with all directional MGF bounds. c=1/3 gives 2/3 entropy constant.
+
+## 2. m=3 and m=4 — PASS after vector correction
+
+m3 divergence-free dimension1: two cyclic orientations give opposite vectors of norm1/√3. X_F=±||F||/√3, so logcosh≤square/2 gives exact target ψ≤t²||F||²/6.
+
+m4 has dimension3 and six cyclic orientations. The submitted displayed e2,e3 entries are WRONG. In edge order (01,02,03,12,13,23) the correct vectors for cycles (0123),(0231),(0312) are
+ e1=(1/2,0,−1/2,1/2,0,1/2),
+ e2=(−1/2,1/2,0,0,−1/2,1/2),
+ e3=(0,−1/2,1/2,1/2,−1/2,0).
+Direct distances give these and their reverse cycles give their negatives. Each norm1 and their mutual inner products0, so exactly the six-vertex octahedral uniform law in C4. For unit F, let squared orthogonal coordinates a,b,c sum1. MGF=(Σ cosh(t f_i))/3. For k≥1 a^k+b^k+c^k≤1 and 6^k k!/[3(2k)!]=3^(k−1)/(1·3·...·(2k−1))≤1. Thus coefficientwise MGF≤exp(t²/6). This proves m4 as claimed after correcting vectors. Both sharp constants follow by small t variance ||F||²/3, or corresponding small-entropy tilts.
+
+## 3. m5 exact histogram, cumulant, rational counterexample — PASS
+
+Let F=5R(01234), integer edge F_ij=5−2(j−i) for i<j, norm²50. Cyclic label-rotation group Z5 acts on the 24 circular orders and preserves F. Its four fixed circular orders are step1,step2,step3,step4, giving values +10,0,0,−10. The remaining four size5 orbits can be identified without a per-permutation sign enumeration:
+ * Adjacent cyclic transposition representative 02134 reverses only edge (1,2), weight3, so value4. Its five label rotations have size5; reverse orbit value−4.
+ * Representative 01423 moves 4 across 3 and2 relative to 01234, reversing weights3 and1, so value2. Its orbit and reverse have size5 each.
+All these orbits distinct by values, total 24. This corrects external self-uncertain examples; its final frequency distribution is EXACT ±10 one each, ±4 five each, ±2 five each, zero two.
+
+Then E X²=50/3, E X⁴=2840/3, κ4=340/3>0. ψ(t)=25t²/3+85t⁴/18+O(t⁶) is strictly above target for small nonzero t. Under true exponential tilt Q_t, projection² ≥(ψ')²/50 and KL=tψ'−ψ; their difference after multiplying KL by2/3 is 85t⁴/27+O(t⁶)>0. Thus arbitrarily small KL failures rigorous.
+
+Finite explicit rational Q: per-circle integer weights 30 at +10,3 at +4,1 at +2 and0, zero on negative levels. Total52. E_Q X=185/26, giving projection² ≥ (E_Q X)²/||F||² = 1369/1352. Exact L=(30 ln(180/13)+15 ln(18/13)+7 ln(6/13))/52. Avoid reliance on rounded logarithms. For example root's exact rational bounds follow from
+ Σ_{k=0}^{10}(263/100)^k/k!>180/13,
+ Σ_{k=0}^{4}(163/500)^k/k!>18/13,
+ 2[7/19+(7/19)^3/3]>77/100,
+ yielding L<(30·2.63+15·.326−7·.77)/52=98/65 and (2/3)L<196/195<1369/1352.
+An independent easy upper certificate: ln2<.694 from the atanh series at1/3 with geometric remainder; ln(180/13)=4ln2+ln(45/52)<4·.694−7/52<2.642; log(18/13)≤5/13−(5/13)^2/2+(5/13)^3/3<.330; ln(6/13)≤−Σ_{j=1}^4(7/13)^j/j<−.756. Thus L<78918/52000<4107/2704, enough for strict counterexample.
+
+The actual norm²=685/676 is also correct. Circular label symmetry gives two directed-step mean coordinates. For a representative word, define A=sum S along step1 cycle, B=sum S along step2 cycle (equal to their R sums because these cycles divergence-free). At +4 orbit (A,B)=(1,1), at +2 orbit (1,−1), baseline (3,1) with R-step entries3/5,1/5. The two zero fixed star cycles are negatives and equal weighted. Thus R_Q entries on d1,d2 are (30·3/5+3·1+1·1)/52=11/26 and (30·1/5+3·1−1·1)/52=2/13. Norm²=5[(11/26)^2+(2/13)^2]=685/676.
+
+## 4. m≥6 delta counterexample and rank-two lower bound — PASS with typo fixes
+
+For delta on any actual cycle, R-norm²=(m−1)(m−2)/6, KL=ln((m−1)!). At m6 log120<5, true for instance e>2.7. The increment of the LHS from m to m+1 is (m−1)/3, NOT m/3 as submitted. Still m−1>2 ln m for all m≥6 (already true at6, derivative1−2/m>0), so strict counterexample propagates. Ratio grows Ω(m/log m), no dimension-free constant in general.
+
+Rank-two direction F=x y^T−y x^T, x_k=cos(2πk/m),y_k=sin(2πk/m): row sums0, norm²=m²/4 for m≥3, rank2. For ordered circle gamma0, X_F=Σ_{d=1}^{m−1}(m−d)sin(2πd/m)=(m/2)cot(π/m), using sum d z^d=m/(z−1) for z^m=1≠z. Thus directional ratio cot²(π/m)/ln((m−1)!)~m/(π²log m); no dimension-free directional bound even rank-two F. This is the rank of the tested F, not a statement that every counterexample mean R_Q itself has rank2.
+
+The additional m5 rank-two cumulant ratio 2/75 is correct. Let a=sin(2π/5),b=sin(4π/5). In the same five-label label-rotation orbits above, X_F=a A+b B. Coefficient pairs (3,1),(-1,3) and negatives occur once each; (±1,±1) each five times. The stars give (-1,3)/(1,-3); adjacent transposition and two inversions give the indicated other pairs. a²+b²=5/4, ab=a²−b²=√5/4. Then E X²=25/12, E X⁴=225/16, κ4=25/24, norm⁴=(25/4)², giving ratio2/75>0. Therefore even this explicit rank-two direction fails the 2/3 constant at small entropy.
+
+## 5. Martingale-Jensen sawtooth and graph bounds — PASS
+
+Use i.i.d. U_i uniformly on circle, sort their numeric representatives in [0,1) to choose a linear representative of the uniform circular word. The external wording “start at U_1 and still ascending raw U” is not necessarily literal; use the numeric ascending choice (or rotate all coordinates before choosing start). Then pointwise K(U_i,U_j)=S_ij−2(U_j−U_i), K=1−2((U_j−U_i) mod1). Gradient term cancels against divergence-free F. Thus X_F=Σ_{i<j}F_ij K(U_i,U_j) exactly for almost every real sample.
+
+Fix any deterministic vertex ordering sigma, reveal U in that order. Rewrite skew edge terms invariantly as oriented F_{previous,new}K(previous,new) (edge product unaffected by swapping). The increment D_k sums all edges entering the kth revealed vertex. Given history, its mean zero because each K(x,new U) uniform[-1,1]. Let A_k=Σ_{previous}|F|. For A_k>0 convexity of exp applied to the convex combination with weights |F|/A_k implies conditional MGF≤sinh(tA_k)/(tA_k); no independence between the K terms using the same new U is assumed. The uniform even-moment series is ≤exp(t² A_k²/6) since (2n+1)!≥6^n n!. A_k=0 trivial. Iterate actual conditional expectation through vertices, then minimize over the ONE deterministic vertex order (not an order changed with U or Q). This proves
+ ψ(t)≤(t²/6) min_sigma Σ_k A_k².
+
+A d-degeneracy elimination order reversed gives at most d earlier nonzero neighbors, so Σ A_k²≤d||F||² by Cauchy-Schwarz, and directional entropy bound (2d/3)||F||² L. Cycles and outerplanar/series-parallel simple graphs have d≤2, planar d≤5, max-degree graph d≤Δ (these standard graph facts, no new proof of them claimed). Hence stated special bounds correct in those conventions. F=R_Q yields vector bound only when the corresponding tested F has the support restriction.
+
+For uniformly random vertex order, same edge square occurs with probability1/2; pair of distinct incident edges both attached earlier than their shared vertex with probability1/3. Therefore E Σ A_k²=(1/6)Σ_w||F_w||²_2+(1/3)Σ_w||F_w||²_1 = (||F||²+Σ row l1²)/3. Taking min≤average, Gibbs duality yields exactly
+ <F,R_Q>²≤(2/9)(||F||²+Σ row l1²)L.
+Row Cauchy gives Σ row l1²≤2(m−1)||F||²; apply F=R_Q to get ||R_Q||²≤(4m−2)L/9. The comparison to stated previous coarse bound is correct: at odd m the old bound=(2m−4)/3, new difference (2m−10)/9; at even m old=(2m−2)/3, difference (2m−4)/9. Equality m5 and strictly smaller for m≥6. This establishes an O(m) general upper bound, and the earlier explicit lower Ω(m/log m), not matching asymptotic optimal order or any special bound for arbitrary poset-origin distributions.
+
+## 6. Triangle cactus and rings — PASS independence; stronger full ring theorem and correction
+
+If two circulations have vertex supports intersecting in ≤1, condition on that one common circular angle. Rotate both disjoint nonshared angle sets by its value: they remain independent uniform and each conditional law is independent of the shared angle. Thus their variables are independent. This extends from one comparison to a whole vector of circulations on the other vertex set, because the joint rotated angles do not depend on the pivot. For real edge-disjoint triangle cactus, recursively remove leaf triangle sharing ≤1 vertex with the rest; disconnected pieces also independent. Each directed triangle variable is a symmetric ±1, norm²3. For F=sum w_α T_α, edge-disjoint norm²=3Σw²; product cosh mgf gives sharp 2/3 directional bound exactly.
+
+For a SIMPLE ring of p≥3 edge-disjoint triangles, each triangle shares its two distinct boundary vertices with its predecessor and successor, all p boundary vertices distinct and p internal vertices distinct (all 2p vertices as in the external examples). Conditional on actual boundary circular positions, the private triangle variables are independent and have means −K(boundary_i,boundary_{i+1}) up to orientation signs. Every proper subset of triangles forms a cactus (path pieces), hence its triangle variables are jointly independent symmetric Rademachers. The full product correlation C_p equals, up to orientation sign, (−1)^p times the circle integral of the product of p sawtooth kernels along the boundary cycle. From Fourier coefficients 1/(π i n), n≠0, this is zero for odd p by reflection; for even p its magnitude is 2ζ(p)/π^p, with sign (−1)^(p/2) times orientation sign. The Fourier convolution identity is rigorously applicable because the product coefficient series is absolutely summable for p≥2, e.g. use L² convergence followed by bounded convolution. For p3, all product correlations zero and the three triangle variables jointly independent, as stated. For p4 the full correlation=1/45 for the stated common cyclic orientation, so NOT jointly independent, also as stated.
+
+However the submitted prose suggesting positive four-way correlation breaks the sharp 2/3 bound is not valid; in fact all simple triangle rings still satisfy it. In the p4 case the cumulant is
+ κ4(Σw X)=−2Σ w_i^4+(24/45)∏ w_i ≤0,
+ strictly negative unless all zero, by AM-GM. A positive mixed correlation alone cannot outweigh negative individual fourth cumulants. More strongly, since every proper subset has zero product moment, for every real x_i=t w_i the exact MGF is
+ M=∏ cosh(x_i) [1+C_p∏ tanh(x_i)].
+For p odd C_p=0; for p even≥4 |C_p|≤2ζ(4)/π^4=1/45. For any real x, δ(x)=x²/2−logcosh x ≥ tanh^4(x)/12. Proof x≥0: δ'=x−tanh x, put y=tanh x, arctanh y−y≥y³/3, while (tanh^4 x/12)'=y³(1−y²)/3≤δ'; both vanish at0; reflect for negative x. AM-GM gives Σ tanh^4(x_i)≥p |∏tanh x_i|^(4/p)≥p |∏tanh x_i| for p≥4 (all absolute values≤1). Thus
+ log M ≤ Σ logcosh(x_i)+|C_p| |∏tanh x_i|
+        ≤ (1/2)Σ x_i²−(p/12−|C_p|)|∏tanh x_i| ≤(1/2)Σ x_i².
+Since edge-disjoint norm²=3Σw², this proves sharp 2/3 directional bound for every such simple triangle ring and all real weights, including the dependent four-ring. This is an independently proved strengthening, not an unsupported implication from the external fourth moment.
+
+## 7. Single k-cycle analytic identity — PASS, k≥5 not solved in this audit
+
+For the unit directed simple cycle C_k, X is the sum of k kernels along its boundary. First k−1 circular increments are independent uniform; last is negative sum mod1. Let f_t(x)=exp(t(1−2x)) on [0,1), periodically extended. Its nth Fourier coefficient is sinh(t)/(t+π i n), with t0 interpreted by continuity. The integral of the product over increments is the k-fold convolution at0, hence
+ E exp(tX_Ck)=Σ_{n∈Z}(sinh t/(t+π i n))^k.
+Absolute convergence for k≥2 and continuous convolution justify the identity despite one-coordinate jump. k3 gives symmetric ±1, k4 symmetric ±2 (prob1/6 each) and zero 4/6, directly or from m3/m4 theorem. Their MGF ≤exp(k t²/6) by the same cosh coefficient inequalities. The generic d=2 bound 4/3 for all longer cycles follows from proved martingale graph bound. No new optimal2/3 proof for arbitrary single k≥5 is certified here; the external response's statement that it is “open” should be read as unresolved by this proof, not verified literature status.
+
+## 8. Fourier single-mode Hanson-Wright assertion — repaired proof, stronger bound
+
+The submitted Fourier expansion is correct on non-diagonal circle differences: K(x,y)=(2/π)Σ_{n≥1}sin(2πn(y−x))/n. Thus for fixed n, Q_n=c_n^T F s_n=Σ_{i<j}F_ij sin(θ_j−θ_i) where θ_i=2πn U_i mod2π independently uniform. It suffices to prove its single-mode exponential bound directly. The external reply asserted the bound from decoupling and Gaussian steps without showing them; here is a full exact proof, actually improving factor2 to1 under the given edge norm convention.
+
+Independently split all vertices by fair coins into I,J and define C_{I,J}=Σ_{i in I,j in J}F_ij sin(θ_j−θ_i). Every unordered edge contributes with probability1/2; swapping the edge orientation leaves F*sin invariant, so E_partition C=Q_n/2 for each fixed angle sample. Jensen gives E_angles exp(t Q_n)≤E_partition E_angles exp(2t C).
+
+For a fixed split, let A=F_{I,J} rectangular submatrix. Given all θ_i in I, each independent θ_j contributes a sinusoid of amplitude r_j=√[(A^T c_I)_j²+(A^T s_I)_j²]. The uniform-circle MGF of its projection is I0(2t r_j), where elementary series I0(v)=Σ(v²/4)^l/(l!)²≤exp(v²/4). Thus
+ E exp(2tC)≤E_{θ_I} exp[t²(||A^T c_I||²+||A^T s_I||²)].
+Introduce independent standard Gaussian vectors g,h of dimension |J| by the exact Gaussian MGF identity. The RHS equals E_{g,h,θ_I} exp[√2 t (c_I·Ag+s_I·Ah)]. Given g,h, integrate each independent circle angle in I, apply the same I0 bound, obtaining
+ ≤ E_{g,h} exp[(t²/2)(||Ag||²+||Ah||²)]
+ = det(I−t² A^T A)^(−1),
+valid for |t|<1/||A||op. Then taking log,
+ −Σ log(1−t²σ_j²)≤ t²||A||_F²/(1−t²||A||op²)≤ t²||F||²/(1−t²||F||op²),
+as each unordered cross edge counted at most once in ||A||_F², and submatrix operator norm≤full skew matrix norm by orthogonal projections. This uniform split bound survives averaging. It holds without divergence-free assumption and implies the submitted bound with factor2. It is a single-mode bound only; summing with harmonic coefficients by naive Hölder requires summability absent here. The observation is an obstruction to that particular combination method, not a theorem forbidding sharper Fourier/operator norm bounds by other methods.
+
+## 9. Disposition
+
+Mathematical PASS after repairs for projection/DV, m3/4 sharp theorem, m5 and m≥6 rigorous counterexamples, rank-two obstruction and cumulant, exact sawtooth martingale/degeneracy/row bounds, cactus and simple triangle ring sharp theorem (strengthened beyond external dependence claim), single-cycle formula and k3/4, and single-mode HW bound repaired with complete proof. Corrections: m4 two literal vectors wrong; m5 self-uncertain examples corrected though histogram exact; m≥6 increment typo corrected; finite rational example certified without decimal assumption; sawtooth linear representative orientation sentence corrected; dependence of four-ring does NOT imply sharp failure, opposite actual theorem proved; single-mode assertion needed and received full proof. No completion claim for arbitrary single cycles k≥5, matching optimal general m-asymptotic, or new poset-origin distribution theorem. Root mathematical review completed, accepted with these exact repairs and limits.
+
