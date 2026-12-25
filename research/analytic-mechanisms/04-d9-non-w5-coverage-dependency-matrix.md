@@ -1196,3 +1196,79 @@ All coefficients increase toward t=2, so uniform upper W1_2 on 1≤P≤Q≤5. Ag
 All positive possible s0=t≥2,H1 true fixed-s4 slices covered and analytically negative (any discarded cells nonpositive). Together with complete s0=1 proof 1437mq and easy s0>s1 other branches, all actual repaired +1 caps and restoration H are strictly negative for the same original fixed scores of Thm6/7. No claim the author's stated numeric maxima necessary or reproduced by these conservative bounds; proof replaces the omitted row/reserve arguments entirely. Curator reconciles exact 26 original groups after independent root acceptance.
 
 Original source receipt: tag10 01432 part1:0–17, 18 distinct groups (m0=0 two, m0=1 sixteen), fixed original strong directions a→0, 0→1, 3→2 with a positive shared extra weight on S01. Tag11 01423 part2:0–7, eight groups (m0=0/1 four each), fixed original a→0, 0→1, 2→3. Both s0=1 and s0≥2 true H1 (plus other negative slices) independently and root reviewed, no source overlap with preceding theorems. Strict original1280 +26→**213/315=67.62%**; C5 remaining theorem5 twelve. No parent count.
+
+
+## Independent 1827 audit: Q0107 1266 actual slot3, strict shared rank-envelope repair
+
+Source1266 the corresponding proof source. Candidate the corresponding proof source. Actual source guard and C″ restoration OR already independently derived in slot2 audit the corresponding proof source. This source original slot3 is x→z→c→d→y→w, fixed original J=S_zc+2S_dy+S_cd. Both a-before-b and a-after-b real restoration branches included; no a/B majority or a/b assumption, no special slot4 gate. Original physical caps X,Y,Z,W,C,D≤7,6,5,7,5,6 by true incomparability counts, X≤Y≤W,Z≤W,X≤D. c,d actual C minima, other C″ all after a,b, no other actual predecessor constraint on B/c/d. Every legal extension restored once. Scope actual original slot3 only (44 original source groups independently confirmed).
+
+### Exact rank count and generic bounds
+
+Fix exterior C″ word and actual physical slots e,z0,c0 of d,z,c; all true relative orders at ties. Retain a either before b (i=0) or after b in first physical slot (i=1), subject to a<c,d. No B accessible before b; define retained rank r of d and t of z as physical slot plus preceding retained markers (a counted iff i=1). Restore actual chain x<y<w with x<d,z<w. Gap caps K=X+[e≤X]+[z0≤X]+[c0≤X]+i, M=Y+same indicators +i, N=W+same indicators +i. Let L=min(K,r). For actual y gap j=1..min(M,N), exact number of x,w placements f_j=min(L,j)(N−max(j,t+1)+1). x before d and y, w after y and z; same gap chain order unique. a already retained so no approximate a-weight. Literal B=S_zc+S_cd∈{−4,−1,2}. Score before d j≤r is B−4; after j>r B+2. Hence J=(B−4)P+(B+2)T for true prefix/suffix sums.
+
+Exact arithmetic primitive:
+A_m= u(u+1)/2+L(m−u), D_m=u(u+1)(2u+1)/6+L[m(m+1)−u(u+1)]/2, u=min(m,L), v=min(m,t+1).
+F(m)=(N−t)A_v+(N+1)(A_m−A_v)−(D_m−D_v).
+Then P=F(min(M,N,r)), T=F(min(M,N))−P. Derived directly from min rank and linear tail.
+
+B−4 always nonpositive. For B−1 need T/P≤5. The ratio is monotone in L up to r, M up to N, N (increased N extends late support and factors ratio increasing in j), and t up to N−1 (increased t suppresses early j more, ratio rises towards1). Thus for r≥3, using L=r and declining w_j=N−max(j,t+1)+1, P≥w_r r(r+1)/2, T≤r(N−r)w_r, giving ratio≤2(N−r)/(r+1)≤4 since N≤11. If r≥N no tail. For r2,t≤7, reference N11,L2,M11,t7 gives P=12,T=60 ratio5. All base1 B−1 have r≥2; if r2 then a before d, d before c, B−1 requires z<c and t≤z0+2≤7. All base0 B−1 with r2 have either c before d,z after c (t≤z0+2) or d<c,z<c (t≤z0+1); hence good. Only base0 r1 B−1 needs separate tail donor.
+
+B2 actual z<c<d so t≤r−2. If e≥4, r=e+2+i. At base1 N11 reference L=r,t=r−2 gives P=r(−r²+12r+11)/2,T=r(11−r)(12−r)/2; 2T−P≤0 iff 3r²−58r+253≤0 for r7..11 by convex endpoints −6,−22. At base0 N10 formula P=r(−r²+11r+10)/2,T=r(10−r)(11−r)/2, quadratic 3r²−53r+210≤0 for r6..10 endpoints0,−20. Ratio monotonic proves actual smaller caps. Thus only early e≤3 B2 possible (necessarily z0≤c0≤e).
+
+### Shared early rank polynomial and exact convex K compression
+
+If actual Y<e then all y before d, J≤−2 pointwise (B≤2, before price≤−2); no residual. Otherwise Y≥e,W≥Y, all three retained non-a markers physically≤e so M=Y+3+i,N=W+3+i. K1=K0+1. For Y beyond e the extra y gaps after all d,z have x count L and w count W−h+1, h=e+1..Y. Hence exact aggregate
+J(Y,W)=J(e,e)+s(W−e)+A Σ_{h=e+1}^Y(W−h+1), A=Σ_all retained (B+2)L, s=J(e,e+1)−J(e,e).
+Base i summed; all genuine retained orders included. If A≤0 choose Y=e upper; otherwise Y=min(6,W) upper. For reference W≤6 this is convex quadratic in W (nonnegative A); for W≥6 affine. Only W=e,6,7 need upper bounds, and no actual cap-profile enumeration.
+
+Further eliminate X=1..e altogether. For a fixed base/retained group view J(K)=Σ_{retained} Σ_j min(K,r,j) w_j price_j, w_j=N−max(j,t+1)+1. Its increment D_h=J(h)−J(h−1)=Σ_{r≥h,j≥h}w_j price_j. For h<rmax, D_{h+1}−D_h consists of positive early row contributions (−price_h)w_h from remaining r>h, and negative of truncated score Σ_{j≥h}w_j price_j from each leaving r=h. A leaving B−4 gives nonnegative contribution; B−1 gives 5 w_h−Σ_{j>h}w_j≥(5−(N−h))w_h. B2 always rmax, hence never leaves before final K. The actual marker patterns listed below fall into three shared structural types:
+- All r equal (z,c physically before d). No leaving before rmax, so convex immediately.
+- c,d tied, z physically earlier. For every leaving B−1 at rmin=e+1+i there is genuine B2 same t and r+1. N−rmin≤7; leaving ≥−2w_h, remaining contributes +2w_h. This matching covers every a order, so convex.
+- All three markers share one physical slot (z0=c0=e). For each base the six permutations have rmin=e+i, rmin+1,rmax=e+2+i. (For i=1 here with e=1, a can also interleave with z before c,d, giving EIGHT words, not six; handle that exceptional control separately by exact K fixed as below.) In six-word case at rmin, one leaving B−1 (t=rmin+1) and one B−4. Write w=N−rmin−1≥2 because N≥e+3+i. Leaving B−1 contribution≥−4w (N−rmin≤9), B−4≥0; four remaining early coefficients are 2+3*5=17 and each weight≥w−1, so total≥17(w−1)−4w>0. At rmin+1, two leaving B−1 have t=rmin and rmax, weights w+1,w−1 with w=N−rmin−1; N−h≤8, sum≥−6w. Two remaining B2,B−1 early coeffs 2+5 and weights≥w, total≥7w; convex.
+This proves discrete convexity of each base for every true Y,W in section3 except e1 all tied. In e1 all K0≥3 and K1≥4 actual (all three markers physically1, X≥1), so all ranks already saturated, no X comparison or convexity needed there. For e2,3, K1=K0+1, and K0 clamp to [1,e+2] since all r≤e+2+i; combined J convex, maximum only at artificial endpoints K0=1 or e+2. This is permissible upper relaxation because convexity is proved for full actual score, and actual K values always inside/saturated. The artificial K0=1 e1 bound not needed.
+
+### Short actual rank coefficients and six shared scalar envelopes (no per-X sign table)
+
+For transparent independent replay, the following lists are all true retained triples (r,t,B), with repetitions distinct actual after-b a positions, base0 | base1:
+111: (1,2,−1),(1,3,−4),(2,1,−1),(3,1,2),(2,3,−1),(3,2,−1) | (3,1,−1),(4,1,2),(2,3,−1),(2,4,−4),(3,2,−1),(4,2,2),(3,4,−1),(4,3,−1).
+211: (4,1,2),(4,2,−1) | (5,1,2),(5,2,2),(5,3,−1).
+212: (3,1,−1),(4,1,2) | (4,1,−1),(5,1,2),(4,2,−1),(5,2,2).
+222: (2,3,−1),(2,4,−4),(3,2,−1),(4,2,2),(3,4,−1),(4,3,−1) | (3,4,−1),(3,5,−4),(4,3,−1),(5,3,2),(4,5,−1),(5,4,−1).
+311: (5,1,2),(5,2,−1) | (6,1,2),(6,2,2),(6,3,−1).
+312 optional: (5,1,2) | (6,1,2),(6,2,2).
+313: (4,1,−1),(5,1,2) | (5,1,−1),(6,1,2),(5,2,−1),(6,2,2).
+322: (5,2,2),(5,3,−1) | (6,3,2),(6,4,−1).
+323: (4,2,−1),(5,2,2) | (5,3,−1),(6,3,2).
+333: (3,4,−1),(3,5,−4),(4,3,−1),(5,3,2),(4,5,−1),(5,4,−1) | (4,5,−1),(4,6,−4),(5,4,−1),(6,4,2),(5,6,−1),(6,5,−1).
+Digits are physical (e,z0,c0); all lists independently reconstructed from actual marker perms subject to a<c,d. No missing tie arrangement.
+
+Ordinary local coefficient identities (not per-cap signs) from above exact F formula are (J(e,e), slope s, A). Give K0=1 | K0=e+2 for each structural control:
+111: (-459,-201,28) | (-575,-236,61).
+211: (-309,-86,23) | (-513,-140,65).
+212: (-447,-99,25) | (-639,-132,67).
+222: (-501,-264,18) | (-789,-394,54).
+311: (-468,-111,23) | (-882,-215,79).
+312: (-196,-34,20) | (-328,-46,68).
+313: (-671,-134,25) | (-1106,-218,82).
+322: (-320,-97,15) | (-656,-197,55).
+323: (-334,-79,15) | (-610,-135,53).
+333: (-663,-354,18) | (-1249,-640,66).
+These are ordinary short-word rank arithmetic, one formula: sum (B−4) F(min(e+3+i,r))+(B+2)[F(e+3+i)−preceding F] with N=e+3+i or e+4+i for slope, and A as above. No old coefficients or feasible-cap evaluations. For example 211 saturated K0=4, exact J0=-513,s=-140,A65.
+
+Now uniformly dominate all controls excluding 312 by SIX common convex scalar polynomials, increasing each of these three coefficients as needed, since W−e≥0 and sum≥0:
+(e,K)=(1,1):(-459,-201,28) (unneeded but valid bound);
+(1,3):(-575,-236,61);
+(2,1):(-309,-86,25);
+(2,4):(-513,-132,67);
+(3,1):(-320,-79,25);
+(3,5):(-610,-135,82).
+For each, J≤J0+s(W−e)+A Σ_{h=e+1}^{min(6,W)}(W−h+1), a convex quadratic on e..6 and affine on6..7. Its endpoint maximum respectively −459,−575,−309,−235,−320,−412, all negative. These six are common parameter envelopes across all actual rank controls, not per-actual-cap or per-control acceptance verdicts. All e3 basic controls have uniform negative reserve≥320. Optional 312 similarly both K endpoints, coefficients (-196,-34,20) and (-328,-46,68), polynomial bound maximum100. Pay it from the actual alternative c0=1 at same e=3,z0=1, same exterior and caps: if c0=2 feasible then actual c-cap≥2 hence c0=1 mandatory alternative, a retained true orders included. This donor is 311 and has reserve≥320 already proved for all caps; no double use. If C=1 no c2 debt. This finishes all early B2 groups.
+
+### Rank1 last donor — analytic aggregate, no endpoint list bearing
+
+Base0 rank1 entails e=1,d first before z,c. If B−1, literal d<z<c. Its exact matching base1 with a before d exists and is unique, including same physical ties. r0=1,r1=2, t0=z0+1,t1=t0+1,L0=1,L1=2,M1=M0+1,N1=N0+1. Put p_actual=N0−t0≥1. Prefix masses P0=p_actual,P1=3p_actual. Late rows j1=j0+1 have f1=2f0. Hence combined J=3Σ_{j=2}^{min(M0,N0)}(N0−max(j,t0+1)+1)−20 p_actual. Normalize by p_actual; upper via same monotone ratio in M0,N0 gives reference M0=9,N0=10. At reference p=9−z0∈[4,8], the sum equals (19p−p²−2)/2, so J_ref=(-3p²+17p−6)/2. It decreases p≥4 and is negative p≥6, hence z0≤3 safe. If positive, actual J≤J_ref (p_actual≤p). For z0=4,5, at most 6−z0=p−3 actual c slots c0≥z0≤5. Combined debt≤(p−3)J_ref,+ <8: 16−2(p−3)J_ref=3p³−26p²+57p−2=2−7t+10t²+3t³>0 for p=4+t∈[4,5], quadratic discriminant−31. A distinct true c physical1, literal d<c<z, exists whenever this debt (C≥z0). Its B−4 score always nonpositive, and actual x,y,d,c initial in that order, a before b, z fixed physical z0, w after z same physical slot, all caps legal, contributes −8. Thus the single donor pays <8. It is not a B2 low donor since z0>e, and used only for same frozen exterior and z0, so distinct for z0=4,5. e1,z1,c1 low group already includes all its rank1 orders and excluded from this tail pairing; no double counting. All other rank1 B−4 already safe. Non-B2 exterior groups after these cases are generic B−1/B−4 proof.
+
+Verdict: independent math PASS original slot3 complete true OR, all tied retained orders and a-floor weights verified. Strict strengthened rank convexity, common six scalar polynomial envelopes and rank1 continuous cubic donor inequality replace original per-X endpoint and rank1 lists as sign-bearing evidence. Only actual short-word rank coefficient arithmetic retained explicitly. Exact 44 original groups subject to separate curator reconciliation, no grade/count here.
+
+
+Original exact source membership: three chunks 20+20+4, 26 direct, 11 Hsplit, 7 Hbern, 44 distinct original control signatures. Their 72 chart memberships cover exactly 66 unique actual physical words, six overlaps across distinct merge-boundary controls. Slot3 original fixed d position between c and y differs from slots1/2/5; no repeated source obligation. Total strict **176/220=80%**; only slot4 remaining 44 (26 ordinary +18 literal tie). No parent count.
