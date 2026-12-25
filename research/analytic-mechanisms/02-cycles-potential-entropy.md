@@ -449,3 +449,13 @@ $$\partial_R\partial_S\log W=-\sum_i b_ic_i/f_i^2.$$
 单一非负仿射倾斜 $W=a+bR+cS$ 对任何独立基础律，$Z=E_0W$。设 $A=\operatorname{Cov}_0(\phi,R), B=\operatorname{Cov}_0(\psi,S)$。直接展开分子得到
 $$\operatorname{Cov}_W(\phi(R),\psi(S))=-bcAB/Z^2.$$
 如取坐标本身，恰为 $-bc\operatorname{Var}_0(R)\operatorname{Var}_0(S)/Z^2$。单坐标因子可吸收到独立基础；真实额外耦合因子不能丢弃。嵌套节点可能产生 RS 项，本公式不覆盖。无源组等级变化。
+
+## 1437li：真实重叠链窗的联合 donor 及共享移位容量
+
+真实外部长链五段 $O_L,I_L,C,I_R,O_R$ 分别 b,a,c,a,b 个实际初等 gap，a,b,c≥1。四个真实反链名字 p,l,r,q 的窗依次 $O_L+I_L+C,I_L+C,C+I_R,C+I_R+O_R$；M 个桥名各真实窗包含 C 且在 $I_L+C+I_R$ 内。所有窗真交于 C，故这是真实 poset 构造。条件真 $V_i=O_i+I_i,C$ 和内部比例及外 gap，$R_i=I_i/V_i$ 的基础律独立 Beta(a,b)，p,q 两因子常数；短 l,r 因子 $C+V_iR_i$，桥因子 $C+\lambda_{jL}V_LR_L+\lambda_{jR}V_RR_R$，真实覆盖比例 λ∈[0,1]。正展开给真混合，每分量的 right shifts $n_L+n_R\le M+2$，各≤M+1。AMGM 给
+$$E[(1-R_L)(1-R_R)\mid data]\ge\frac{b^2}{(a+b+1+M/2)^2}.$$
+不是原律独立。固定 donor D={p 落在 $O_L$,q 落在 $O_R$} 强制真实 p<l,r<q；真完整外坐标下两对名独立，其有向 ±1 符号条件均值恰分别 $w_i(1-R_i)$，$w_i=V_i/(C+V_i)$。故 $P(D)=E[S_{p,l}S_{r,q}]$，而非两个比较同时成功的全概率或无条件均值乘积。正展开后验中每因子选项按实际项值，$E(n_L+n_R)\le\eta=w_L+w_R+\sum_j(\lambda_{jL}V_L+\lambda_{jR}V_R)/(C+\lambda_{jL}V_L+\lambda_{jR}V_R)$。凸减 Jensen 改进 donor 至 $E_{true}[w_Lw_R b^2/(a+b+\eta/2)^2]$。全部实际倾斜权不可换基础权。
+
+进一步展开所有窗因子于原 Gamma gaps，三组 V_L,V_R,C 的形状和 $N_0=c+2(a+b)+M+4$，前两组各≥a+b。$w_Lw_R\ge V_LV_R/(V_L+V_R+C)^2$，逐正分量 Dirichlet 矩得无未知比例的显式真实 donor
+$$P(D)\ge\frac{b^2(a+b)^2}{(a+b+1+M/2)^2N_0(N_0+1)}.$$
+a=b=c=1,M=2 即 1/528，直接两侧分别给满桥 budget 仅1/825。两者为有效下界，非锐值。真实 bridge 支撑与共有 C essential；须另有原固定分数需要此 donor 才能用作平衡排除，无新源组等级。
