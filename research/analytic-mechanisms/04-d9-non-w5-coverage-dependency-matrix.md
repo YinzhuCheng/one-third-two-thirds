@@ -1412,3 +1412,96 @@ Hence weighted K0=1 and m0=1 unweighted K0=1 are strictly negative under true ca
 
 
 C5 original source receipt: theorem5 tag10 01243 part0:4–7 and01324 part0:8–11, eight groups fixed S01+S24; 01423 part0:16–19, four groups fixed S01+S23. Every score uses positive original directions, no repeated earlier source group. C5 all102/102 source controls now strictly retired; original1280 combined with older123 becomes **225/315=71.43%**. Remaining original90: tag4 69, tag7 04123 ten, tag21 04123 eleven. No parent count.
+
+
+## Q0032 original 1252 case2_2 — full fixed three-comparison analytic replacement
+
+Original case2_2 true mask2 selected d above y, with c the unique zero-B C-min, d incomparable to x,w,z,c. All genuine C labels and upper relations retained. The new fixed globally strong comparisons are a→y,c→w,d→c, a subset of old positive directions. The all-word proof replaces the original 43 controls (20+20+3; 34 Hsplit, 8 Hbern, 1 direct), 108 distinct actual cap orders with none missing or repeated, disjoint from the earlier case2_1 43 controls. Source total **86/274 strictly retired**, 188 remaining (38+50+57+43). These are original source envelopes, not poset counts; no parent-count change or inferred other support case closure. The raw return's stronger numerical minimum is not used.
+
+# NEON B5 1252 case2_2: independent true full-law audit and grouped analytic repair (1437mw)
+Root/curator audit pending. Original case2_2 source has 43 common groups covering all 108 physical cap orders; exact source membership separate by curator. No source count here. Uses a new fixed score consisting solely of the original globally strong directions a→y,c→w,d→c, not an assertion of the original five-term score sign. User return frozen by librarian in NEON B5 source. Companion 1755 independent 3B proof handles all positive-Y rank cases; my 3A proof below avoids the author's five m-dependent extrema and seven segment checks.
+
+## Actual full C model and fixed score
+Retain every actual C name, including arbitrary extra x-supported minima and all true upper relations. Freeze any actual linear extension of induced C-poset, not a selected-mark-only word. In the original anchored entrance model b precedes private B names x,y,z,w and actual C; a precedes every C, incomparable to the four B names, and a is either before b or after b and before first C. x<z,y<z,y<w are actual B relations. Zero C-min c has strict lower set {a,b}; mask2 C-min d has lower set {a,b,y}; selected d is incomparable x,w,z,c, strict upper sets in their literal original poset. If the entrance has additional common earlier names already fixed, they must have been removed by the original true entrance reduction, not counted as extra selectable marks. No argument deletes an actual C-name.
+
+On fixed C-word use independent Exp(1) elementary raw gaps (including terminal if a cap has no successor); g is first gap after b. Position x,y,w,z ≤ respective earliest actual C successor (or terminal cap) X,Y,W,Z; X,Y≤Z,Y≤W. The full four B-coordinate integrations (including true B order) recover each legal actual insertion via integral volume; within a raw gap n unordered/ordered tracked coordinates yield gap^n/n!, with expectation n!/n!=1. Thus all original linear extensions in fixed C-word have equal count weight in this raw Gamma model. Negative-a (a before b) contributes factor1, positive-a (a after b before first C) contributes length g. Both actual classes have same uniform count normalization and no B/C order altered; total weight g+1 (Exp density already in expectation). Event A=(y<a) contributes only length (g−y)_+, since y follows b and a must precede first C. Event W_c=(w<c) restricts w cap to min(W,K_c), then y≤w also restricts y cap. Thus these are genuine original unnormalized counts, with same common Gamma measure; no separate probability normalization per event. All subsequent inequalities hold conditional on this complete true C-word in raw masses, then are averaged with original word masses.
+
+Write X=g+s,Y=g+y1,W=g+w,Z=g+z,K_c=g+c1, where each post-g variable is a true nested prefix Gamma length of rank equal to #C-names before its endpoint; with no C-successor the terminal rank is the total C count. True degree: x,w each already incomparable with a and two other B names, so their pre-cap C count ≤6. y,z already incomparable with a and one B name, so ≤7. Every actual C before the corresponding first successor is incomparable to that B name (all C above a, cannot be below a private B incomparable a). c is C-min, so every earlier C is incomparable to c (a true successor could not be earlier); c incomparable to all four B and d, hence rank i_c≤5 (we only need the weaker bound from four B). Real y<d gives Y≤d. If d<c, the first C-name cannot be c; since c is unique zero-B C-min, every other C-min has some B predecessor, necessarily x or y among its ancestors (z,w have B heads among x,y). Thus in every such actual word X=g or Y=g, including any number of extra x-only C-min names. Equal can be assigned to Y=g. If there are m actual d-successors outside U(c) strictly between d,c, these are distinct C names; rank i_c≥rank(Y)+m+1. All of these are uniform structural guards, not old cap charts or finite source keys.
+
+The selected fixed score uses Q=(21/50) P(A)+(6/25)P(W_c)+(17/50)P(c<d). On no-balance with original a→y,c→w,d→c, each complement probability <1/3, hence Q<1/3. Prove Q>1/3 under structural guard.
+
+## Global subsidy and true same-word elementary moments
+For y≤g, integrate x,z over true x<z,y<z: F(y)=g²/2+gz+T_x−y²/2, T_x=sz−s²/2. Exact raw A=∫_0^g(g−y)(g+w−y)F(y)dy; actual W_c≥(g+1)∫_0^g(g−y)F(y)dy. Elementary g-moments give A=18+5w+(8+3w)z+(2+w)T_x and W_c≥30+15z+4T_x after g integration. Lower bound for W valid because every cap≥g, and w≤g truncates to actual subset w<c for any c cap≥g. Write n=rank(z), s0=rank(s), r=rank(w); s0≤n. Exact E T_x = s0(2n−s0+1)/2. For any nested prefix rank t,
+E[w_t z]=tn+min(t,n),
+E[w_t T_x]=(t+2) E T_x −s0(n−t)_+−(s0−t)_+(n−s0+1).
+One independent derivation of the last identity: raw T_x=sz−s²/2. Its degree2 positive expansion over independent prefix gaps. E[w_t T_x]=t E T_x+sum_{j≤t}E[x_j ∂_j T_x] (Gamma integration by parts). Sum over every gap through n is 2 E T_x, while omitted gaps j>t within s have derivative z (since ∂_j(sz−s²/2)=z when j≤s), and those j>s through n have derivative s. For j≤s, E[x_j z]=n+1; for j>s, E[x_j s]=s0. Therefore omitted sum (s0−t)_+(n+1)+(n−max(t,s0))_+ s0, equal to displayed s0(n−t)_+ + (s0−t)_+(n−s0+1). Thus genuine same prefix dependence, not independent Gamma products.
+
+As r≤6, 5 E W_c−2 E A ≥54+17n>0 (the T_x coefficient cancels since E[wT_x]≤8 ET_x). This holds wordwise, hence also when restricted to E^c={c<d}, since event E^c is decided by the complete true C-word. Use this only on E^c subsidy, not elsewhere twice.
+
+For E={d<c}, define E^(m) by number m of actual U(d)\U(c) names between d,c, m≤k≤4 (actual d-successor incomparable c, and c already misses four B+d). For each m, true full-word rotation sends d, its intervening m actual strict successors in their original order, c to c,d,same successors in occupied slots. Moving c earlier preserves L(c)⊆L(d); each moved selected successor moving later crosses no unselected actual strict successor, as any such requirement before old c would be another actual successor of d and selected. No selected d-successor can be below c (would imply d<c in poset), nor above c (was before c in extension). Other names, including a and y, stay in their original positions. Inverse for known m uses first m actual U(d)\U(c) names after new d: all other such names after old c, hence after the last shifted selected name. Thus injection E^(m)∩A→E^c∩A, simultaneously preserving full original uniform law. Weighted capacity factors 3θ,2θ,θ for m=0,1,2 sum exactly6θ=129/250=(21/50)+(6/25)(2/5); no duplicated subsidy. Use θ=43/500. Then
+Q ≥ (17/50) P(E^c)+Σ_m [a_m P(E^(m)∩A)+(6/25)P(E^(m)∩W_c)],
+a_m=21/50+(3−m)_+43/500.
+The Ec portion alone exceeds (1/3) P(Ec) if positive; need the true full word reflected raw positive margin a_m A+(6/25)W_c−Tot/3 on E. The same whole E may combine different true cap ranks, but every case uses exactly the fixed named probabilities.
+
+## Case 3A: first C supports y, exact formulas and table-free positive grouping
+Let Y=g. Then the exact raw g-integrated Tot=C+w H, W_c=C+min(w,c1) H, where C=30+15z+4T_x and H=10+8z+3T_x. A above unchanged. If rank(w)≤i_c then W_c=Tot and the lower bound using a_m≥21/50 is
+119/25+(7/6)w+(49/25)z+(77/150)wz+(7/15)T_x+(7/50)wT_x>0.
+Every factor nonnegative.
+
+Otherwise set t=m+1≤i_c<rank(w)≤6; decreasing i_c to t can only decrease positive W_c term. The coefficients of w,wz,wT_x in margin are respectively 5a−10/3,3a−8/3,a−1, where a=a_m. Last two strictly negative. First negative except m=0 where it is 17/300; then if n≥1, incrementing rank(w) increases E[wz] by at least n and the combined increment of first two is negative (17/300−949/1500<0). E[wT_x] nondecreasing; thus worst rank(w)=6. If m=0,n=0, T_x=0, raw expected margin =18a−14/5+(17/300)rank(w)+(12/5)t≥2951/250>0. We may assume rank(w)=6 below.
+
+Write s=s0 (real nonnegative rank relaxation), n=rank(z), T=s(2n−s+1)/2, with 0≤s≤min(n,6), n≤7. Literal prefix moment formulas above give exact
+P_t=C_t+A_t n+B_t min(6,n)+(48/25)min(t,n)+λ_t T+(1−a)s(n−6)_+−(18/25)[s(n−t)_++(s−t)_+(n−s+1)],
+C_t=48a−114/5+(12/5)t, A_t=26a−87/5+(48/25)t, B_t=3a−8/3,
+λ_t=10a+(18/25)t−104/15.
+Actual t=m+1∈[1,5]; a=191/250−(43/500)t for t∈[1,4], constant21/50 for t≥4. For fixed s,n, P_t is concave in t on [1,4]: linear terms plus positive min(t,n), minus positive-part expressions multiplied by nonnegative s or n−s+1. The coefficient (1−a) of (n−6)_+ is affine too. On [4,5], only t increases, and positive W_c moment monotonically increases, all other terms unchanged. Therefore it suffices to prove P_1,P_4>0. This avoids five independent m bounds and all seven proposed univariate subpiece extrema.
+
+At t=1, C=1518/125, A+B=2273/1500, λ=17/30; B<0 so B min(6,n)≥Bn. If n≤1, both negative-part penalties vanish, all terms positive. If n≥1 and s≤1, T≥sn and charge only (18/25)s(n−1), giving λT−charge≥−(23/150)sn; combine with (A+B)n to get positive. If s≥1 (hence n≥1), exact merged T and two penalties become
+(λ−36/25)sn+(18/25)n+(18/25−λ/2)(s²−s)+18/25.
+Dropping only positive (1−a)s(n−6)_+ and using min(1,n)=1 yields
+1500P_1≥22176+(3353−1310s)n+655(s²−s).
+If n coefficient nonnegative, bound is positive since s≥1. Otherwise n≤7 yields 45647−9825s+655s², strictly decreasing through s≤6 (derivative at6 still negative), hence ≥10277>0. Thus all P_1 positive.
+
+At t=4, C=174/25,A+B=−31/150,λ=11/75, B<0. If n≤4, both penalties vanish and min(4,n)=n, so positive. If s≤4≤n, then
+λT−charge = (λ−18/25)sn−(λ/2)(s²−s)+(72/25)s ≥ −(17/15)s−(11/150)(s²−s),
+using n≤7. Since s≤4 (and s²−s≤12), this is ≥−68/15−22/25. Hence P_4≥174/25+192/25−217/150−68/15−22/25=389/50>0.
+If s≥4 then both penalties merge as
+(λ−36/25)sn+(72/25)n+(18/25−λ/2)(s²−s)+72/25.
+Thus 150P_4≥2628+(401−194s)n+97(s²−s). Here n coefficient negative, so n≤7 gives 5435−1455s+97s², decreasing through s≤6, ≥197>0. This proves every actual 3A-ii case strictly, by two common endpoint inequalities but no finite per-shape or per-m sign table. The paper's specific 31/6585 normalized stronger margin is not needed, nor claimed from this more conservative analytic lower.
+
+## Case 3B and whole-scope status
+If Y≠g, then X=g, r=i_Y≥1, t=m+1≤5−r by actual rank i_Y+m+1≤i_c≤5. Thus 1≤r≤4. After setting w2,z2 to true prefixes following Y (shapes ≤6−r and ≤7−r), y1 is independent Gamma(r) from them. The author's raw g-integrated forms independently reproduce by the true y≤Y,w≥y and z≥y, x≤g, x<z constraints. After independent y1 moments, write
+Tot=A0+Az n+Aw w+Awz(wn+min(w,n)),
+A0=r³+11r²+35r+30, Az=(3r²+19r+30)/2, Aw=Az−5, Awz=3r+8.
+A=P0+(3r+8)n+(3r+5)w+3(wn+min(w,n)), P0=3r²+16r+18.
+W_c is Tot with w replaced by actual min(w,i_c−r), including min(w,n) replaced accordingly. These are exact same-prefix Gamma formulas. The following 3B proof supplies the remaining analytic positivity with t concavity and endpoint bounds. No original certificate group signs or Bernstein coefficients are required.
+
+
+# B5 1252 mask2 case2_2 Lemma3B — independent analytic audit PASS
+The positive-Y branch retains the same actual full law and fixed score. Actual m∈{0,1,2,3}, 1≤r≤4−m. Let t=m+1, so 1≤t≤5−r. cA=a=(382−43t)/500. Factor 1500a=1146−129t. True W=Y+w2, Z=Y+z2, Kc=Y+c2 with actual common prefix gamma shapes u=shape(w2)≤6−r, v=shape(z2)≤7−r; true cap c2 shape≥t and cut W_c replaces w2 by actual min(w2,c2). The y1=Y−g independent of its actual suffix increments.
+## Exact moments from actual integral
+F(y)=∫_y^Z min(g,u')du' = g²/2+g(y1+z2)−y²/2 for 0≤y≤g and g(Z−y) for y≥g. A=(g−y)_+(W−y) integrated against F, total=(g+1)(W−y) integrated to Y. First part (y≤g) integration gives E_g[A]=18+5w+8z+3wz with w=y1+w2,z=y1+z2; total first part 30+15z+w(10+8z). Second (y≥g) part total = E[g(g+1)]∫_0^{y1}(y1+w2−s)(y1+z2−s)ds = y1³+(3/2)y1²(w2+z2)+3y1w2z2 since E[g(g+1)]=3. Thus author's equations exactly reproduced. W_c simply replaces w2 by min(w2,c2), because actual Kc≥Y ensures no y truncation. All quantities on same original true C exterior. 
+After E[y1^k]=(r)_k and E[w2z2]=uv+min(u,v), put
+ U=(3/2)r(r+1)+8r+10, V=3r+8,
+ T0=r(r+1)(r+2)+8r(r+1)+25r+30, A0=3r²+16r+18.
+ Define T(u,v)=T0+uU+v(U+5)+V(uv+min(u,v)),
+ B(u,v)=A0+(3r+5)u+Vv+3(uv+min(u,v)).
+ Then E Tot=T(u,v), E A=B(u,v), E Wc=T(min(u,shape(c2)),v), true shared nested Gamma moment min. The goal phi=a B+(6/25)T(cut,v)−(1/3)T(u,v)>0.
+## 3B-i: cut does not truncate
+When actual u≤shape(c2), phi=a B−(7/75)T. Increasing a increases phi, so lower by minimum 1500a=501+129r (t=5−r). Put s=r−1∈[0,3]. Direct multiplication gives the four coefficients of 1500phi, in order const,u,v,uv+min(u,v):
+ 12530+10233s+2768s²+247s³;
+ 2100+1172s+177s²;
+ 3290+1559s+177s²;
+ 350−33s.
+ All strictly positive, since s≤3. Thus branch true continuous domain strict; in particular ≥12530/1500=1253/150. No rectangular vertex sign list needed.
+## 3B-ii: actual cut truncates
+Monotonic in cut shape since T increases, so lower cut to t≤actual. Then coefficient of u is a(3r+5)−U/3 and of uv+min(u,v) is 3a−V/3. Both strictly negative for all r≥1 and a≤339/500: second ≤2034/1000−11/3<0; first ≤(339/500)(3r+5)−[(3/2)r(r+1)+8r+10]/3, whose r≥1 derivative is negative and value at r1 is <0. Thus for fixed v,t lower by maximal u=6−r; this is an inequality on continuous shapes, not pretending actual u changed. 
+Now phi as function of v∈[0,u+1] is piecewise affine, with two kink locations t≤u−1 and u. On [0,u] it is concave: only possible interior kink at v=t comes from +(6/25)V min(t,v), whose slope drops. On [u,u+1] affine. Minimum therefore at v∈{0,u,u+1}. At each such endpoint u depends only on r, and min(t,v) is either0 or t. Since a affine in t and all original B coefficients independent of t, phi affine in t; min at t=1 or5−r. These are continuous algebraic endpoints for all true r. Explicit endpoint polynomials with s=r−1 and 1500phi:
+- t1, v0: 22589+4843s+1080s²+610s³.
+- t1, vu: 10614−11740s+11700s²−680s³.
+- t1, vu+1: 9876−14410s+12990s²−680s³.
+- t=5−r, v0: 15470+9493s+1941s²+70s³.
+- t=5−r, vu: 18660+6638s+3060s²−140s³.
+- t=5−r, vu+1: 19740+6602s+3270s²−140s³.
+These follow by substituting u=6−r,t endpoints in the shared U,V,T0,A0 formula above with coefficients 1146−129t,360,−500. For s∈[0,3], absorb −680s³≥−2040s² and −140s³≥−420s². The middle two negative-linear polynomials are then bounded below by 10614−11740s+9660s² and 9876−14410s+10950s², strictly positive by completing squares (constants minus respective b²/(4a) positive). The final two have all nonnegative coefficients after absorption, and the first/fourth plainly positive. This proves strict positivity over even relaxed continuous r, t, u, v domains. At the actual integer r=1..4 the author's minimum 648/125 is reproduced at r2,t1,v=u+1, but this numerical minimum is not needed for strict proof; the coarser analytic bound suffices. 
+All moment weights and correlations are preserved in this audit. No reliance on program-generated shape signs, historical source count or conditional local pair choice. Together with the preceding full-law and 3A proof, this closes the complete actual case2_2 guard.
