@@ -3841,3 +3841,126 @@ This yields all intersections of arbitrary named-probe interval events and, by o
 For all future labels sharing one original cap b_t=b_0+t−1, the ordinary unselected scalar factors telescope against forced 1/b_t factors, giving the familiar identity
 Pr(assigned named events)=∏_i(r_i)^{↑m_i}/(b_0)^{↑M}.
 Thus selected named probes are exchangeable with Dirichlet parameters r_i plus actual untracked slots, consistent with1875. For unequal actual caps, the probe-order dependence is explicit in b_t and M_t; it cannot be dropped. In terms of the operators, A and H_i satisfy A H_i−H_i A=H_i on the rising basis (A eigenvalue |m|, H_i raises degree by1), different H_i commute, and moving an update past a marked event yields exactly the scalar grade shift. This is a marked discrete rank-path algebra, not a claim of ordinary Hibi equivalence.
+
+---
+
+## Hybrid actual omission-spectrum balance function: heavy capacity and light exceptions
+
+Let B be any fixed actual antichain of w≥2 in any finite poset P. For each real lower support z∈∪D(B), or real upper support z∈∪U(B), define m(z)=# actual B names incomparable with z (common support m=0; never include neutral outside names). Choose any nonnegative integer thresholds q_L,q_U. Call a lower support light if m(z)≤q_L, heavy otherwise; upper similarly. Let H be total # genuine heavy support labels (distinct, both sides). Set Q=q_L+q_U. No finite cap chart, width or degree assumptions are needed.
+
+## True anchored capacity for heavy columns
+The light lower set is a true ideal in the outside poset: for actual lower p<z, M(p)⊆M(z), so m(p)≤m(z); any predecessor of a lower support is lower support. Likewise light upper filter. Let ℓ_light be max coordinate of actual light lower supports, sentinel0 if none; t_light min coordinate of light upper, sentinel1. Condition all actual outside coordinates with **true full density** Π_{x∈B}w_x, genuine independently uniform B windows [ℓ_x,t_x], width w_x.
+
+Compress only true heavy lower labels z→z−(1−θ)(z−ℓ_light)_+, θ∈(0,1); light and other names unchanged. Same actual edge/injectivity proof as1863: an unchanged predecessor of a changed lower label is light and ≤anchor, changed pairs use same increasing map, other edges safe. Jacobian≥θ^{#heavy lower}. The actual ℓ_x decreases exactly by (1−θ)(ℓ_x−ℓ_light)_+ (if below anchor unchanged; any floor above anchor must be heavy). Upper caps unchanged, all weights weakly increase. Original denominator/image product gain gives
+Σ_x E[(ℓ_x−ℓ_light)_+/w_x]≤#heavy lower
+by θ↑1 (no integral differentiation). Dual raise heavy upper toward t_light gives
+Σ_x E[(t_light−t_x)_+/w_x]≤#heavy upper.
+Thus total expected heavy odds ≤H. No common-core assumption on light labels; they may support different subsets.
+
+## Actual light exception bound and fixed majority path
+Define auxiliary *expanded* endpoints ℓ̃_x=min(ℓ_x,ℓ_light), t̃_x=max(t_x,t_light), merely to compare endpoint differences in each actual chart (not a replacement probability law). At most q_L actual B names have ℓ̃_x<ℓ_light: if light nonempty, every B supported by its actual maximum-coordinate witness has ℓ_x≥ℓ_light, hence equality after clipping, and at most q_L omit that real witness. If light empty all ℓ̃=0. Likewise at most q_U have t̃_x>t_light. This is an exact actual exception count, even if ℓ_light>t_light (individual expanded windows still contain their true windows; no common light interval assumption needed).
+
+Choose any Hamilton path x_1,...,x_w of the fixed actual majority tournament on B, orienting each pair by probability≥1/2 (ties arbitrary). Such a directed path exists by elementary insertion: append a new name after all if it beats none, otherwise before the first it beats, and its predecessor then beats it. Thus each forward adjacent fixed probability≥1/2. For each edge x→y, call an actual chart bad for this edge if x is a lower light exception or y an upper light exception. At any chart at most Q such edges: every source distinct, every target distinct. Let q_e=P_actual(bad) and let h_e be expectation on good charts of
+(ℓ_y−ℓ_light)_+/w_y+(t_light−t_x)_+/w_x.
+Then Σ q_e≤Q and Σ h_e≤H by the true capacity above.
+
+On a good chart, ℓ̃_x=ℓ_light≥ℓ̃_y and t̃_y=t_light≤t̃_x. Hence (ℓ_y−ℓ_x)_+≤(ℓ_y−ℓ_light)_+, (t_y−t_x)_+≤(t_light−t_x)_+. The relative-envelope single-side trimming inequality from1864 gives the actual conditional reverse comparison P(y<x|outside)≥F(heavy odds), F(s)=½(1−s/2)_+². This is directly on original windows, not comparing a fictitious independent expanded law. On a bad chart reverse probability≥0. Consequently Jensen on good charts yields
+P(y<x)≥(1−q_e)F(h_e/(1−q_e)),
+taking 0 if q_e=1 (then h_e=0).
+
+Average over fixed actual path edges. Equivalently take a uniformly random edge independent of the outside law and apply Jensen to their combined good event; good mass a′=1−avg q_e, heavy expectation b′=avg h_e. So average reverse probability≥a′F(b′/a′). This expression is increasing in a′≥0 and decreasing in b′≥0, since F is nonnegative decreasing and multiplication factor a′ also increases; at a′=0 set value0. With
+a=(1−Q/(w−1))_+, b=H/(w−1),
+some fixed actual path edge has reverse probability≥
+G(a,b)=aF(b/a)=(a−b/2)_+²/(2a) if a>0, else0.
+Its forward probability≥1/2 by original majority path, so
+δ(P)≥G(a,b)
+with an actual pair in B. In particular if G(a,b)≥1/3, B contains a balanced pair. This is a single explicit actual support-spectrum structural function; choose q_L,q_U to improve it. Could retain the actual expected missing counts of active light witnesses instead of their q bounds for sharper Q.
+
+## Complementary ends and a simple degree corollary
+q_L=q_U=0: light supports exactly true common cores, Q=0,H=S*; recovers1863 private-support function. If no heavy supports H=0: δ≥½(1−Q/(w−1))_+, a genuinely different small-maximum-omission criterion. Intermediate real omission distributions interpolate. In a global no-balance setting, for Q<w−1, necessary H>(w−1)·2(a−sqrt(2a/3)) whenever a≥2/3 (equivalent G<1/3); do not impose it when a<2/3. This is actual fixed-path structural necessity, not a local changed score.
+
+If P has maximum incomparability degree Δ, r=Δ−w+1≥0, then actual private-support missing incidence≤wr. For common equal threshold q, H≤wr/(q+1), Q=2q. Since G(a,b)≥a/2−b/2 for a>0 (trivial also if a≤b/2), it suffices Q+H≤(w−1)/3. For instance if w≥72r+2 (and w≥2), take q=floor((w−1)/12). Then Q≤(w−1)/6, H<12wr/(w−1)≤(w−1)/6 by (w−1)²≥72wr (when r0, H=0 directly). Hence a balanced pair exists. This is a conservative cross-Δ corollary for relatively tiny slack r/w, not a blanket D9 statement. More sharply the exact actual H count, different thresholds on the two support sides, and the nonlinear G should be used whenever the actual omission spectrum is known.
+
+No actual labels or support multiplicities lost, no sign/shape scan, no claim that neutral outside comparisons or induced support balances transfer.
+
+---
+
+## Actual omission staircase index: sharp simple compression of the hybrid threshold objective
+
+Use actual antichain B, w≥2, true partial lower/upper support labels as1863/1869, missing sizes m(z)∈{1,...,w−1} on each side, retaining actual multiplicities. Define the two actual omission-spectrum indices
+ρ_L = min_{q≥0 integer} [q + # true lower partial columns with m(z)>q],
+ρ_U = min_{q≥0 integer} [q + # true upper partial columns with m(z)>q].
+These are real support graph counts; common m0 columns and neutral names never count heavy. A threshold need not exceed w−1. If sorted missing sizes on either side are m_1≥m_2≥...≥m_s>0, put m_{s+1}=0. Then exactly
+ρ = min_{0≤h≤s}(h+m_{h+1}).
+Proof: a threshold q has h=#m_j>q, so m_{h+1}≤q; conversely choosing q=m_{h+1} makes #m_j>q≤h (ties may lower count). Thus actual sorting and one scalar index suffice, not any poset/cap-profile search.
+
+From1869, with independent chosen side thresholds Q=q_L+q_U, H=heavy column count, a=(1−Q/(w−1))_+, b=H/(w−1), there is actual B pair with δ≥G(a,b). For all a,b≥0, G=(a−b/2)_+²/(2a) if a>0, else0, obeys G≥a/2−b/2 (if positive quadratic expand; if a=0 trivial). If Q≥w−1 the following lower bound is vacuous but still true. Minimizing Q+H over the actual two spectra gives
+δ(P)≥ max(0, 1/2−(ρ_L+ρ_U)/(2(w−1))),
+indeed on an original pair inside B. In particular ρ_L+ρ_U≤(w−1)/3 guarantees a balanced pair. The full nonlinear G and actual active-witness Q may give stronger bounds; this simple index is only a convenient uniform sufficient condition.
+
+## Ferrers staircase incidence consequence
+Let E_L=Σ lower m_j and E_U=Σ upper m_j, true missing-edge incidences, E=E_L+E_U. If ρ=k>0 on one side, then for h=0,...,k−1 (k≤s since h=s gives ρ≤s), the exact minimum formula forces h+m_{h+1}≥k. Thus the first k actual columns have m_j≥k−j+1. Their incidence diagram contains the descending triangular staircase, so
+E_side≥k(k+1)/2.
+For k=0 trivial. Consequently with t=ρ_L+ρ_U, E≥[ρ_L²+ρ_U²+t]/2≥t²/4+t/2. Solving gives t≤sqrt(4E+1)−1. This is a rigorous actual support-spectrum compression, stronger than the crude threshold Markov bound, and does not assume distinct signatures or uniform multiplicities. Equality of the scalar staircase estimate is possible as a mere spectrum, not claimed a no-balance poset realization.
+
+If maximum incomparability degree Δ is finite and r=Δ−w+1, then E≤wr by actual outside omission budget (all B mutually incomparable account w−1 already; other neutral outside incomparable names only tighten). Therefore
+δ(P)≥max(0, 1/2−[sqrt(4wr+1)−1]/[2(w−1)]).
+A sufficient explicit condition for a balanced pair is sqrt(4wr+1)−1≤(w−1)/3, equivalently
+36wr≤(w−1)(w+5).
+For r=0 always; for integer r≥1, w≥36r−3 suffices (w≥33, and w(w+4−36r)−5≥w−5≥0). This improves the elementary 72r+2 sufficient estimate in1869. It remains a high-width/small-slack cross-degree theorem, not claimed sufficient for every D9 width. Whenever actual E smaller than wr or actual spectrum less than its worst staircase, the previous ρ-index or exact nonlinear hybrid function is sharper.
+
+Under no-balance, each actual antichain subset T size≥2 must violate its own index criterion ρ_L(T)+ρ_U(T)>(|T|−1)/3; combined with real support closure/packing can be used as structural obstruction. No induced-law balance or profile scan is presumed.
+
+---
+
+## 1877 — disjoint actual rank probes give product upper cylinders and small signed-path debt
+
+Same true prefix, fixed actual interval boundaries and stable containment for all future marked steps as1874–76. For each of q fixed named probes choose its genuine target interval; require all q targets pairwise disjoint (each used by at most one probe). Let I_t be actual hit indicator at named step t, with p_t=Pr(I_t=1)=r_{i_t}/h_t, where h_t=b_t/∏_{k<t}(1+1/b_k) for the declared insertion block (1875/76). All quantities for one fixed outer word true; no assumption of independent probe allocation.
+
+## Exact negative cylinder inequality
+For any subset S of named probes, 1876 joint numerator is ∏_{t∈S}r_{i_t}, because each distinct interval exponent is1. Compare joint probability against product of its single-hit marginals. At unselected step k before some selected probes, their exact joint multiplier is 1+M_k/b_k, where M_k counts selected probes strictly after k. Product of marginals instead has (1+1/b_k)^{M_k}, no smaller. At a selected step k, joint has no factor from subsequent selected probes whereas their marginal product includes (1+1/b_k)^{M_k}≥1. All selected 1/b and initial sizes coincide. Therefore
+Pr(I_t=1 for every t∈S) ≤ ∏_{t∈S}p_t.
+This is only the indicated upper-cylinder property for distinct genuine target intervals, not general negative association or an assertion about lower cylinders. The proof uses labeled-probe moments, not a probabilistic independence assumption. If target intervals repeat, an exact factor ∏_i(r_i)^{↑m_i}/r_i^{m_i} may appear and inequality must be modified; do not discard reinforcement.
+
+Consequently for nonnegative weights λ_t and θ≥0,
+E exp(θ Σ λ_t I_t)=E∏[1+(e^{θλ_t}−1)I_t] ≤∏[1−p_t+p_t e^{θλ_t}],
+by expanding the positive subset terms. Also E binom(X,k)=Σ_{|S|=k}Pr(all hits in S) ≤ e_k(p) ≤ (Σp)^k/k!, X=Σ I_t. No finite sign table.
+
+## Fixed original signed two-edge paths and positive debt
+For each named probe t, let its assigned interval be between two genuine fixed boundary labels a_t<b_t in actual order. They can be consecutive members of a fixed true anchor chain, producing disjoint target intervals by construction. To use as a fixed comparison proof, both actual boundary direction guards and both comparison names/positive weights must be fixed before outer grouping; no per-fiber choice. With S_uv=3·1(u before v)−2, exact raw identity on every true restoration
+S_{a_t,t}+S_{t,b_t}=3·1(a_t<t<b_t)−1=3I_t−1.
+For q unit-weight named two-edge paths, J=3X−q. In one fixed genuine retained word, assigned initial interval total size R, all h_t≥h_min, hence Σp_t=Σr_i/h_t≤R/h_min. In particular if 3R≤q h_min, E J≤0: a shared actual capacity guard (no arbitrary independent interval choice). For fixed unequal weights λ_t≥0, corresponding guard is 3Σ λ_t r_i/h_t≤Σλ_t, or sufficient 3R max_t(λ_t/h_t)≤Σ λ_t. The weights must be original fixed constants or justified by a uniform bound, not chosen from each outer word.
+
+If there is a positive debt and a real separate donor mechanism, let k=floor(q/3)+1. Since (3X−q)_+≤3 binom(X,k) for all integer X (at X≥k, X−k+1≤binom(X,k)), exact bound
+E[(J)_+] ≤3 e_k(p) ≤3 (R/h_min)^k/k!.
+Alternatively e_k≤binom(q,k)(R/(q h_min))^k by the arithmetic-mean bound for elementary symmetric polynomials. For unequal weights, exp MGF bound above gives E[(Σ λ_t(3I_t−1))_+] ≤ inf_{θ>0} (1/(eθ)) e^{−θΣλ_t}∏(1−p_t+p_t e^{3θλ_t}), from z_+≤e^{θz}/(eθ). These are genuine bounds for whole true restoration mass; multiply by the actual number of completions in that frozen outer word. To use against donor reserve, separately show a disjoint genuine reserve in same original comparison law, true mapping/multiplicity as in earlier donor proofs, and bound total debt using actual masses. These inequalities alone do not invent a donor or state a new D9 geometry count.
+
+This provides a width/incomparability-independent structural complementarity path: many named comparisons demand simultaneous hits in different true intervals, whose exact joint cylinders are squeezed by one total rank capacity. Large number of probes increases the factorial denominator of the positive-debt bound. The actual boundary chain/containment and disjoint target guards are essential; if one target repeated, reinforcement can invalidate the product cylinder bound.
+Audit clarification: h_t is relative to the same declared future insertion block starting immediately after all actual fixed interval boundary names are present. In that block, for each genuine future step t the denominator b_t is its true prefix slot count (including all earlier restored names, not just chosen probes); h_t=b_t/∏_{k<t, k in block}(1+1/b_k). Each r_i is the actual slot count at block start between the fixed boundary names, not its cap or an outer-count surrogate. The guard must hold for all unspecified insertions in the block as well as selected probes: every chosen target interval fully in every future legal prefix and boundaries remain the same genuine names. In each outer fiber h_min means minimum of these block-relative h_t over the selected actual labels only; to sum a fixed bound over fibers one needs an actual uniform lower bound h_min≥H0 and corresponding admissible R upper bound, or weight each fiber by its own true completion count. No choice of fixed score coefficients based on h_t. The product inequality compares different named probe time indices through exactly their own b_t factors, with every intermediate real insertion accounted in the exponent M_k. No physical reordering.
+
+
+---
+
+## 1878 — repeated genuine target intervals: Gamma envelope for marked path debt
+
+Uses same actual stable disjoint interval partition and free-prefix restoration as1876/77, but permits many fixed named probes to target the same actual interval. Let interval i initial slot size r_i, assigned probes I_i (a fixed set of names), h_t effective rank scale, individual t hit indicator H_t. For any selected probe subset S, with m_i=#selected targeting interval i and M=|S|, the exact1876 expression and elementary inequality 1+M_k/b_k≤(1+1/b_k)^{M_k} give
+Pr(all selected hits) ≤ ∏_i (r_i)^{↑m_i} · ∏_{t∈S} h_t^{-1}.
+Here each r_i rising factor retains true repeated-interval reinforcement; no unjustified product of marginal hit probabilities. Formal zero interval gives zero if selected m_i>0.
+
+Let X=Σ_t H_t. Then
+E binom(X,k) ≤ Σ_{m_1+...+m_j=k} ∏_i [(r_i)^{↑m_i} e_{m_i}({h_t^{-1}:t∈I_i})].
+This is common exact-positive algebra in actual named probes. If h_t≥H0 uniformly and q_i=|I_i|, the elementary symmetric factor is bounded by binom(q_i,m_i)H0^{-m_i}≤(q_i/H0)^{m_i}/m_i!. Hence
+E binom(X,k) ≤ [z^k]∏_i (1−q_i z/H0)^{-r_i} ≤ (R)^{↑k}(q_max/H0)^k/k!,
+R=Σ_i r_i, q_max=max q_i. The last comparison is coefficient-wise positive since q_i≤q_max. Thus for every fixed q total unit two-edge paths with actual ordered boundary pairs, J=3X−q as1877 and
+E[J_+] ≤3(R)^{↑k}(q_max/H0)^k/k!,  k=floor(q/3)+1.
+If q_max=1, use1877 sharper independent-cylinder bound R^k (not rising R). Repetition explicitly enters as q_max or the finer individual q_i, yielding a parameter-complement knob: tight repeated multiplicity improves debt without a width or Δ assumption.
+
+For unequal fixed nonnegative path weights λ_t and θ>0, set z_t=(e^{3θλ_t}−1)/h_t, Z_i=Σ_{t∈I_i} z_t. Expanding positive subset events and bounding each e_m(z_t)≤Z_i^m/m! gives
+E e^{3θΣ λ_t H_t}
+ ≤ ∏_i Σ_{m=0}^{q_i}(r_i)^{↑m} e_m(z_t)
+ ≤ ∏_i (1−Z_i)^{-r_i}, provided each Z_i<1.
+The right side is precisely the product Gamma MGF with shapes equal the true initial interval slot counts r_i, evaluated at the aggregate marked-probe parameters Z_i. This is an upper envelope, not equality to Gamma or proof of independent true events. When each interval used once, retain finite Bernoulli products from1877 instead.
+
+Therefore E[(Σ λ_t(3H_t−1))_+] ≤ inf_{θ: Z_i<1} e^{−θΣλ_t}/(eθ)·∏(1−Z_i)^{-r_i}. This offers a structural debt bound combining actual interval sizes, repeated probe multiplicities and prefix effective scales; θ chosen globally to prove a numerical sufficient inequality does not change fixed original comparison weights. The actual positive debt in a frozen word equals its true completion count times the expectation. Any later donor payment must still verify actual donor legality, disjoint ownership and correct original weights.
+
+This ties true discrete path-counting to Gamma shape factors without external continuous approximation: the rising factorial reinforcement of repeatedly hit real intervals is exactly the same coefficient kernel as a Gamma moment. No D9 scope/net change, no arbitrary-poset independent-window representation.
