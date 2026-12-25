@@ -186,3 +186,23 @@ $$\mathrm{Beta}(A_J+l_J,A_K+u_K)\preceq_{st}T_J/(T_J+T_K)\preceq_{st}\mathrm{Bet
 若实际因子本为 nested prefixes $\prod S_j^{w_j}$，$W_j=\sum_{l\le j}w_l$，比原矩相消得
 $$E_W\prod S_j^{r_j}=\prod_j\frac{(A_j+W_j)_{R_j}}{(A_j+W_{j-1})_{R_{j-1}}},\quad(A_j+W_j)_r\le E_WS_j^r\le(A_j+W_k)_r.$$
 单前缀上界因后续比值随 A_l 增而减、可用 A_j 端 telescoping。保留实际正恢复条件和固定原比较，不增加源等级。
+
+## 任意可比较真实恢复子偏序：理想链 OR、正体积多齐次、共同 token 极值
+
+固定一个真实 exterior LE 与物理 gaps，恢复实际 R（内部允许任意比较），删零形状 gaps 后真实每名合法非空区间 [L_x,U_x]（实际 exterior predecessor/successor）；x<y⇒L_x≤L_y,U_x≤U_y。真体积
+$$V(G)=\sum_{\pi\in LE(R),\ legal\ weak\ slots}\prod_iG_i^{n_i}/n_i!,$$
+每实际内部词π与真实弱槽非降分配唯一正体积分支，聚合 count 须保留真实 multiplicity。空合法窗或零体积图不作条件律。真实 prefix 截点 q_j 的 forced ideal $F_j=\{x:U_x\le q_j\}$、possible ideal $P_j=\{x:L_x\le q_j\}$ 均实际下理想。实际 prefix J_j 必 $F_j\subseteq J_j\subseteq P_j$ 且嵌套；反之任一该条件真实理想链可实现：对于首次入 J_j 的 x，令 slot=max$(L_x,q_{j-1}+1)$，因 x∈P_j 且 x∉F_{j-1} 合法；层内 L 单调、层间理想链保证原序。单一截点所有 |F|…|P| 整数由 P\F 的真实 LE 前缀可实现。联合截点需整个理想链，不是独立计数。
+
+V 正系数，故对真连续 gap layers 分别齐次当且仅当每内部 F_j=P_j（无真实非空合法窗跨截点）；prefix degree min/max 为 |F|/|P|。实际理想链固定时 V 分支精确因子化为各层 R_j=J_j\setminus J_{j-1} 自身合法 restricted order-polytope 体积之积，层间序自动，层内体积分别齐次 |R_j|。全 V 是不交几乎处处的真实理想链体积和。独立 base Gamma layer totals 借真实齐次 shift |R_j|，各层 normalized fractions 仍可能自身加权，不能凭因子化视为 unweighted Dirichlet。可用已签 joint nested prefix moment charge 的累计度 |J_j|≤|P_j|。有符号任意 score 的取消不继承正体积齐次 iff。
+
+真实 Gamma 表示（固定实际 exterior 总长度 T 时从独立 base 归一，V 总齐次 |R|；真实 T 外权不丢）：每个真实 (π,slots) component 按 $\prod(\alpha_i)_{n_i}/n_i!$ 真实权混合；条件 component 独立 Gamma shape+count。同一 base + 每真实恢复名的一个独立 Exp token，在原实际分配和各名 own earliest L_x/latest U_x 之间耦合。两个极值都真合法（实际序单调，ties取真词），正 base shape 给正元权。完整总 gap 同样本一致，所有累计 prefix/归一比例同时夹住。任意已证 coordinatewise prefix monotone 的积分由此夹逼，而不是将原 LE 物理名字真的移位。若另有额外 factors 必原真实约束在 R 或单独正权落入同表示；不把 signed score 当真实 measure。
+
+**两/三实际截点的 Beta ratio 优化**。两截点 i<j，取 upper ratio 的合法理想链 J_i*=P_i,J_j*=P_i∪F_j（numerator token superset, middle subset），lower J_i*=F_i,J_j*=P_j（相反）；同真实 labelled token/base 给 samplewise ratio 夹逼，极值正合法。
+$$\mathrm{Beta}(A_i+|F_i|,A_j-A_i+|P_j\setminus F_i|)\preceq\frac{S_i}{S_j}\preceq\mathrm{Beta}(A_i+|P_i|,A_j-A_i+|F_j\setminus P_i|).$$
+实际任意共同下截 q0<qi<qj，目标 $(S_i-S_0)/(S_j-S_0)$。最大选 $J_0^*=F_0,J_i^*=P_i,J_j^*=P_i\cup F_j$；最小选 $J_0^*=F_i\cap P_0,J_i^*=F_i,J_j^*=P_j$。皆真实合法理想链。故 Beta 下/上形状对分别
+$$(A_i-A_0+|F_i\setminus P_0|,A_j-A_i+|P_j\setminus F_i|),\quad(A_i-A_0+|P_i\setminus F_0|,A_j-A_i+|F_j\setminus P_i|).$$
+实际分母须正，确定零形状端按正总量。用于比较的两个真实同前驱、互不比且与剩余恢复名 cross-incomparable heads，完整 V 含两头体积，真正给 exterior 条件独立 uniform 才能解释为斜差 $1-E_V(S_i/S_j)$。例如两截点 $2(A_j-A_i+|P_j\setminus F_i|)\le A_i+|F_i|$ 保证固定条件 pair 平衡；原全外权需全覆盖或同原票支付，不逐图换对。一般内部可比恢复名只影响正体积，不自动给比较头独立。
+
+**固定原 path 的 Bernoulli equalization**。k个真实同下集目标 heads 与其余恢复名全 cross-incomparable（目标自身互不比），完整 V 正混合可包含其余任意内部可比名。在每个真实外词及正分量，head windows 从共同 origin 按实际帽排序，累计 Gamma shapes $d_1\le\cdots\le d_k$；independent stick 给相邻无 cut 概率 $d_i/d_{i+1}$，乘积 d1/dk。三截点真 ideal lower 可逐 allocation 保证此乘≥$\eta=(A_i-A_0+|F_i\setminus P_0|)/(A_j-A_0+|F_i\setminus P_0|+|P_j\setminus F_i|)$，i/j为最早/晚目标帽（η0允许但无力）。真实固定原 path（不因帽序换成排序 path）的辅助 b blocks 分数≤$h_k(b)=\max_{D\ge0\ integer}\min((b-2)D+b-1,k-1-2D)$，h(1)=0，函数非减。对于独立两 Bernoulli cut 的 failure 概率 p,q，等化到√pq 保留无 cut pq、增加两 cut 的概率 $1-p-q+pq$，故 cut 数随机单增；加入独立其余 cuts保持，反复平均 logs 得等化极限。固定乘积≥η 即给
+$$E h_k(1+\mathrm{Bin}(k-1,1-\eta^{1/(k-1)}))$$
+上界（固定 product 等化后按单调 h 比较，非任意相关 cuts）。真正分量与外词均按原完整体积平均，若统一≤(k−1)/3 或同原权平均≤该值，排原固定全强 path。无固定 floor/独立目标头时需新比较接口，不把其他可比较恢复名分布当独立真实物理头。无等级变化。
