@@ -2926,3 +2926,33 @@ For endpoint numerators in the uncapped V_L measure, x has actual lower cap ℓ 
 Now integrate K's true internal order-polytope coordinates in [ℓ,1]. Its minimum normalized coordinate ρ has density |K|(1−ρ)^{|K|−1} under its own uniform internal law, because each actual internal LE simplex is the sorted uniform sample simplex. The coupling to R has NOT been discarded: R volume upper/lower bounds just derived are used in numerator/denominator. The A volume factor supplies (1−ℓ)^d ρ^d/d!; the K volume supplies (1−ℓ)^{|K|} times its internal extension count / |K|!, with remaining density. These constants and V_L cancel in the ratio, leaving precisely the two beta bounds above (q=|K|−1). They are independent of fixed L coordinates, so the genuine full mixture over L preserves both endpoint inequalities.
 
 For each actual internal adjacent a_i,a_{i+1}, 2≤i≤d−2, condition all original coordinates: if x between ℓ,t its adjacency probability is a Bin(d,p) point mass with p=(x−ℓ)/(t−ℓ), otherwise zero. By 1852 its universal maximum ≤80/243<1/3. Thus the true f_i=P(x<a_i) cannot jump from below1/3 to above2/3 on this internal spine. The two endpoints imply a fixed real balanced pair. The explicit threshold follows exactly as 1852. Each inequality concerns the full original uniform extension law, with the indicated exact supports; if x is not above every L name, the endpoint lower-floor estimate need not hold and no theorem is claimed.
+
+
+### Arbitrary private module with a genuine bounded-rank-gap spine
+
+Use exactly the actual private interval supports of 1853: P=L∪R∪K, L ideal, K nonempty filter, all L<K; each added A name has external predecessor set L and successor set K, all R incomparable to A. Fix x∈R above every L. Now A is an arbitrary actual internally ordered poset of d names, not necessarily a chain. Set N=|R|, q=|K|−1.
+
+Suppose A contains a fixed true chain s_1<...<s_m (m≥2) with the following rank conditions in EVERY actual internal LE of A:
+- rank(s_1) is between k and r;
+- rank(s_m) is between d−r+1 and d−k+1;
+- rank(s_{i+1})−rank(s_i)≤h for each adjacent chain pair.
+Here integers h≥1, k≥3h², r≥k. These may be verified directly by true internal strict predecessor/successor counts:
+|D_A(s_1)|≥k−1, |U_A(s_1)|≥d−r,
+|D_A(s_m)|≥d−r, |U_A(s_m)|≥k−1,
+and |D_A(s_i)|+|U_A(s_{i+1})|≥d−h−1.
+Indeed any name strictly between the two in an LE lies outside the disjoint forced sets {s_i}∪D(s_i), {s_{i+1}}∪U(s_{i+1}), giving the gap bound. No rank enumeration needed.
+
+**Theorem.** If d≥4N(q+r+1), some actual pair {x,s_i} is balanced. More generally it suffices that d≥2k and the two actual beta bounds
+Nr/(d+1) · B(d+2,q+1)/B(d+N+1,q+1)≤1/3,
+N(q+r+1)/(d+q+2) · B(d+1,q+1)/B(d+N+1,q+1)≤1/3.
+This is a cross-width/degree parameter theorem for genuine non-chain modules.
+
+Proof: condition the original L,K coordinates as 1853. A has its uniform internal order-polytope law in [ℓ,t], independent of R given L,K. Conditional on any true internal A extension, its coordinate values are the d ordered independent uniforms in that common interval. Each internal LE has equal weight, and which A extension occurs is independent of the sampled sorted coordinates; the external volume depends only on d (times e(A)/d!), not the internal word. In normalized [ℓ,1] coordinates, the means of s_1 and s_m conditional on t and internal word are at most rρ/(d+1) and at least (d−r+1)ρ/(d+1), respectively, by the actual rank guard. The exact R volume lower bound and endpoint upper bounds of 1853 are unchanged. Averaging the true A words, then integrating the true K min density retaining R weights, yields the above two beta bounds for P(x<s_1),P(s_m<x). In the second numerator the integral is 1−(d−r+1)ρ/(d+1); Beta ratio reduces it to (q+r+1)/(d+q+2). The common e(A) factor cancels. Bounds independent of fixed L coordinates survive full true mixture.
+
+For each consecutive fixed spine pair, condition every original coordinate and the internal A LE. If x lies outside [ℓ,t] no adjacency jump occurs. Else with p=(x−ℓ)/(t−ℓ) its jump probability is a sum of at most h binomial point masses of Bin(d,p), at counts from rank(s_i) to rank(s_{i+1})−1. All these counts lie in [k,d−k] by the true endpoint guard. As in 1852, the maximum single point mass M_{d,j} over p occurs at j/d; the ratio in j is f(j)/f(d−j−1), f(z)=(1+1/z)^z increasing. Thus the central interval maximum is M_{d,k}. Its ratio when d increases by1 is f(d−k)/f(d)≤1, by direct cancellation of binomial factors. Hence for d≥2k,
+M_{d,k}≤M_{2k,k}=binom(2k,k)/4^k≤1/sqrt(3k+1).
+The last elementary inequality follows by induction from k=0: the successive central-binomial ratio is (2k+1)/(2k+2), whose square is ≤(3k+1)/(3k+4), since cross-multiplication difference is k≥0. Therefore every actual jump probability ≤h/sqrt(3k+1)<1/3 when k≥3h², still after averaging all actual words and original coordinates. The fixed sequence P(x<s_i) is nondecreasing, first≤1/3 and last≥2/3 by the beta conditions, so some fixed index gives balance.
+
+For explicit d≥4N(q+r+1), we have d≥2k and the beta ratio R_d≤exp(N(q+1)/(d+1))<4/3 as in 1852. First bound ≤r/[4(q+r+1)]·4/3<1/3; second similarly <1/3. Thus no numerical check required.
+
+Concrete non-chain actual family: take A to be an ordinal sum of antichain blocks of sizes ≤w with at least one block of size≥2. Set h=2w−1, k=3h², r=k+2w−2. Choose one fixed representative from each consecutive block, starting at the first block whose earliest internal rank is ≥k, and ending at the last block whose latest internal rank is ≤d−k+1. Earliest/latest ranks of each block are deterministic. The first representative lies in [k,r], last in [d−r+1,d−k+1], and adjacent representatives have actual rank gap at most2w−1. For d≥4N(q+r+1) there are distinct starting/ending blocks. Thus this is an explicit family with true non-chain A, potentially arbitrarily many blocks, satisfying the abstract guard. The theorem does not assert such a spine in arbitrary A; actual support/degree topology is essential.
