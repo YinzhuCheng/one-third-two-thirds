@@ -6240,3 +6240,61 @@ Exact moments after multiplying W or W² are 96+16k and 696+120k respectively. P
 After routing these h3 original rank4 words, EVERY primary opposite-sign source now has original g rank≥5. A primary target with h4 source has its first four labels AFTER initial moved g all in M_s (exactly the true h4 omitted set). Reinserting g at any candidate rank≥5 leaves those four labels first, so every valid primary preimage must be h4, not h3. Hence no mixed primary targets remain. The h4-only capacity from §3 now applies: n≤4, first-radial aggregate ≥−136, second ≥1200, actual true d≤4 makes total ≥−544+600=56>0. Primary targets with no h4 source have only h3 preimages, already paid by lh's conservative at-most-five capacity (indeed fewer after alternate routing). Every remaining good word not assigned as target is treated by le,lf or §1, and every adverse-direction word not assigned is automatically nonnegative signed debt. Donor groups are disjoint: alternate and primary target first-label ideals are disjoint; a target is not a bad source as it has physical h=1; each actual source has one designated mapping.
 
 This completes the actual disjoint nonempty leaf omission count≤4 full fixed-pair OR stated as candidate in the introduction. Bound fixed signed r before s as above, and repeat with the named leaves interchanged to bound its opposite. The earlier HOLD in §3 is superseded by this explicit separate-target repair, not by ignoring the mixed possibility. Intersecting larger omission ideals remain unsolved by this note. The complete conditional statement has now passed independent and final mathematical review. No source count.
+
+---
+
+### 1205lj — actual four-omission rank h4 with at least two shared omissions
+
+Independently audited conditional theorem. Same actual D9 empty-side unique-cross out-fork Q={q0,r,s}, common lower L+q0 for leaves, genuine true exterior L<T, root q0 supports all T supported by either leaf. Let both leaf actual T omission ideals have size≤4 and let their common intersection size κ≥2. Then the fixed actual pair r,s is balanced. This extends lg. It is an absolute-skew argument, with true physical cap order preserved in each source/target orbit; no assumption of global nested support. The κ=1 case with a four-omission leaf is not claimed.
+
+#### 1. Genuine bad ranks and disjoint four-letter orbits
+
+All actual exterior words have S+h≤5 because the longer physical leaf omits all S+h−1 earlier actual T names, at most four; S,h refer to physical gap counts of le. Good ranks h≤1, S≥2,h≤2 are handled by le, S=1,h2 by lf, S2,h3 by li §1. For S1,h3, use lg stable common-omission transfer, which applies because the longer leaf omits exactly three in that word, those first three contain at least one common omitted name, and the shorter leaf has a nonempty omission ideal. The lg proof's actual donor analysis requires only that the bad long cap rank is fourth and the short omission downset intersects its three omitted names; no other short omission count is used in donor or moment. It pays every bad word S1,h3 using distinct target rank S2,h2, whose longer cap rank is fourth. Those target ranks are disjoint from the rank-five longest caps used below. Each of these target subsets is guarded by the SAME two actual leaf names; when physical order changes, the group compares absolute signed magnitude as in lg.
+
+The remaining bad-rank words have S=1,h=4, so their first four T names are EXACTLY the omitted set of the longer physical leaf. Call those first four names C or E, where C denotes a common omitted name (missed by both leaves), E denotes a name supported by the shorter leaf (but missed by the longer). There are exactly κ≥2 common names among these four, by hypothesis and exhaustion of the long leaf's omitted set. A bad-rank word starts E, so κ≤3. Fix the actual two relative orders of the C names and of the E names within this first-four block, the entire T suffix, and the L word. This determines a disjoint orbit of possible C/E interleavings preserving both labeled orders, retaining only TRUE exterior words. The longer leaf identity remains fixed in every member: all four initial names miss the longer leaf, and some E supports the other within the first four. Thus the physical short remains the same leaf, and actual longest cap rank stays5. If both omission sets coincide (κ=4 for long size4), no bad rank because both upper caps equal.
+
+A C name can move left across an E name whenever adjacent in one legal word: the C set is contained in the shorter leaf's actual omission downset, while E lies outside it. Thus E cannot be below C; if C below E they could not occur in that order in a true word. Both incomparable in that local order and swap is legal. Repeatedly moving C left gives true target words in the SAME orbit, without reusing another orbit's weight. Because all first four names omit u (the long leaf precedes u), the u cap rank stays fixed, and i/e/j have the same first physical gap cap. The actual q0 cap may change, but at or before the first E because q0 precedes the short leaf; all possible real q0 cap positions there will be included.
+
+For κ=3, exactly one pattern starts E, namely ECCC, and target CCCE is legal, rank S4,h1. For κ=2, bad patterns at most EECC,ECEC,ECCE. If at least one bad legal, both CECE and CCEE are legal by moving C forward. If at least two bad legal, ECEC must be legal (EECC implies ECEC), giving also CEEC legal. The three potential good patterns have S2,h3 (CEEC,CECE) or S3,h2 (CCEE). Any additional good words can be left unspent. Using one full orbit's real debt, not a separate mapping choosing a comparison or a single donor per source, accounts for all bad members together. Physical ordering and long cap rank are constant throughout so cannot collide with the earlier rank-four donor targets. Every orbit's external labeled orders are disjoint by construction.
+
+#### 2. Exact u/root material at any good orbit pattern
+
+Translate l=max L to zero; let W=first actual unit gap. Denote short leaf physical T cap A, long cap P=A+J, actual root cap R≤A and ≥W. In the patterns above A is at physical rank S, and R at any physical rank j∈[1,S]. Put G0=R−W, G1=A−R; these are actual disjoint sums of j−1 and S−j unit gaps, respectively. K=cap(u)−P consists of k≥0 unit gaps, k≤3 since the first four T names all omitted u, which is also incomparable e,j. J consists of 5−S unit gaps. In the fixed exterior word, W,G0,G1,J,K are mutually independent raw Gamma blocks of shapes 1,j−1,S−j,5−S,k before the common normalization, zero-shape absent blocks are zero. The same actual left volume W(D0+W/2) is retained in every orbit member; D0 actual earlier L gap sum, disjoint from these, E D0=d≤4 (e incomparable i,u and all three Q labels plus those d L names). The full raw total normalization common to these true words is identical, by equal number of all actual gaps and identical total homogeneous volume degree.
+
+Integrate real u coordinate over [0,W], [W,R], [R,A], [A,P], [P,P+K] (degenerate intervals permitted). i has true length min(u,W). When u≤A, the two leaf caps coincide and the signed skew numerator zero. When u≥A, root q0 true cap R, given root coordinate q the short/long leaf lengths are A−q,b−q, b=min(u,P). Their raw skew numerator is (A−q)(b−A). Thus exact debt D−3|N| for the fixed pair after u/q0 integration is
+
+ B_R=W⁵/15 + W(R⁴−W⁴)/12
+      + W[R(A³−R³)/3−R²(A²−R²)/2+R³(A−R)/3]
+      + W[(AR−R²/2)(3A L_*−2I_b)+(−AR²/2+R³/3)L_*],
+ L_*=J+K, I_b=AJ+J²/2+PK.
+
+The first term uses actual i and root/leaf volume for u≤W. Second and third terms use, respectively, root cap u and R when both leaf caps equal u. The last uses exact root interval [0,R] for short A and long b. Indeed Den= W[(AR−R²/2)b−AR²/2+R³/3], Num=W(AR−R²/2)(b−A), and integration gives the stated last term. All real volume retained, not assumed q0 cap equal to any idealized bound.
+
+For a bad S1,h4 member, root supports the first E and hence cap W, both actual upper caps W and W+J0 with J0 Gamma(4). The exact u-integrated right debt from li is W⁵/15+W⁴(J0+K)/3−W³(J0²/2+J0K). Its two true left-term moments are −32−56k and96−240k (for powers W and W²).
+
+The good S2,h3 cases were integrated in li and yield lower moments 128−40k and936−120k uniformly over actual root cap W or A. For S3,h2 and S4,h1, the larger true q0 cap options must be retained. Expand the displayed common B_R using R=W+G0,A=R+G1 and ordinary Gamma factorial moments E W^a=a!, E G0^b=(j−1)_b, E G1^c=(S−j)_c, E J^d=(5−S)_d, E K=k (affine K). This gives the following explicit affine moment identities (each row is a genuinely different actual root cap position, no native-profile sign enumeration):
+ S=3:
+ j=1: E[W B_R]=352+28k, E[W² B_R]=1968+192k;
+ j=2: 368+24k, 2016+180k;
+ j=3: 368+20k, 2016+168k.
+ Hence uniformly the lower envelopes are at least 352+(76/3)k and1968+184k on 0≤k≤3 (each affine row lies above this linear chord at both endpoints, so throughout).
+ S=4:
+ j=1: 556+124k, 2880+624k;
+ j=2: 608+136k, 3036+660k;
+ j=3: 628+140k, 3096+672k;
+ j=4: 632+140k, 3108+672k.
+ Uniformly ≥556 and≥2880 for the two terms. These are exact common polynomial integrations, not values at separate integer cap profiles. They arise from the same displayed B_R, distinct physical root cap position only.
+
+#### 3. Orbit payment
+
+For κ=3 the one bad member has lower r1≥−200,r2≥−624 (k≤3). One actual S4,h1 target gives ≥556,≥2880. Thus both aggregate radial terms positive.
+
+For κ=2, count n bad members (1,2,3), each contributes first radial affine term −32−56k, second96−240k. Keep one S3,h2 actual good member from the orbit. If n=1 keep one S2,h3 member; if n≥2 keep both S2,h3 members. All these are distinct actual words in this one orbit. The unused good members already have nonnegative debt. For n=1 the aggregate uniform lower bounds are 448−(212/3)k≥236 and3000−176k≥2472. For n=2 they are 544−(500/3)k≥44 and4032−536k≥2424. For n=3 they are 512−(668/3)k≥−156 and4128−776k≥1800. All derive by adding the above common affine term bounds; this is one capacity inequality rather than individual word sign tests.
+
+The exact true left mixture multiplies first moment by E D0=d≤4 and second by 1/2. Worst case n=3 is therefore ≥−156*4+1800/2=276>0. Other counts already positive separately. This pays the whole orbit, with no target counted twice, no pairing across different exterior words except the explicitly grouped true orbit, and with all actual angular normalizing weights equal because the exterior labels/gaps and homogeneous integration degree unchanged. Thus every bad h4 orbit is paid, completing the fixed leaf-pair proof under κ≥2. No source count.
+
+#### 4. Precise residual
+
+If κ=1, a bad h4 block has one C and three E. Three possible bad patterns have only one CEEE good pattern (S2,h3), whose volume credit is not enough in the worst k=3 configuration. One cannot infer a sign from the simple move or from the above κ≥2 capacity. Any new proof needs a distinct actual donor using an omitted-by-short-only label, a stronger global actual parameter, or another fixed comparison. No claim is made for this case; the existing lh/li handle disjoint ideals only, and lg handles both omissions≤3.
+
+Clarification of the use of lg for h3 within the present larger omission budget: a long cap at actual rank4 means its first three T names are omitted, possibly with one additional omitted T name later. Since its entire actual omission set has size≤4 and at least two of those omissions are common by κ≥2, at least one common omitted name lies among the first three. Thus the earliest short-leaf-omitted g is indeed inside those first three (the short leaf supports first), and is omitted by the long leaf and u. The exact lg stable move and source/target root caps apply unchanged; no requirement that these exhaust the long leaf's omissions enters that local donor formula. Its actual u extra rank k≤4 remains from D9, and cap rank4 remains invariant, disjoint from present rank5 orbit family. This proves the claimed local application rather than appealing to lg's whole-family ≤3 guard outside scope.
