@@ -4380,3 +4380,38 @@ Exact induced conditional probabilities:
 - Pr(j<r) numerator=∫_0^1 R(R+3/5)(R+1/10)dR=3080/6000, so ratio3080/4477.
 All three exceed2/3 (3 numerators >8954). Consequently the conditional order p→q→j→r can have all three cited strong comparison probabilities simultaneously, with true actual lower supports and common upper. The fact that all P floors are dominated by j floor, plus P an in-fork, does NOT by itself give a no-jump rank sweep as in the chain case. One must use true exterior averaging, support difference/degree constraints or another comparison. Indeed the fixed p,q,j,r conditional law differs from the original full extension law; nothing here says those global comparisons are strong or that other balanced pairs do not exist. No new count.
 
+---
+
+## 1888 — genuine D10 seven-probe equal-lower antichain: all-pair effective logarithmic capacity
+
+A full arbitrary-width application, not a historical K7 source count. Let finite poset P have max actual incomparability degree≤10. Suppose it contains seven fixed named mutually incomparable labels with the same actual strict lower set D(x)=D for all seven. Then some two of these seven form a balanced pair under original uniform linear extensions. If more than seven, preselect any seven. Dual statement for identical actual strict upper sets. No claim of novelty relative to known antichain stability theorems; proof here derives from exact effective-prefix rank geometry1865 rather than old finite sign tables.
+
+## Actual common-law reduction and fixed score
+If D nonempty, stop each original linear extension immediately after last actual D element (if empty, start). None of the seven has appeared; conditioning on each complete actual stopping prefix leaves uniform extensions of true residual induced poset, with all seven now minimal. Sum later with exact original completion multiplicities. Freeze any genuine retained residual word deleting the seven. Each of these minimal labels has actual legal prefix cap a_i, equal to first actual exterior successor slot (or all slots if none). Every actual retained label before that successor is incomparable with it in the residual—and in original P, since all its original lower set already stopped—and the six other probes are distinct actual incomparables. Thus each real cap is an integer 1≤a_i≤10−6+1=5. This holds in every true residual word, without assuming the numerical cap order of names fixed across words.
+
+If no balanced pair among these seven, orient each pair by its original strong probability >2/3. This gives one fixed total order on the seven: if x→y and y→z strongly, then P(x<z)≥P(x<y)+P(y<z)−1>1/3, so under no balanced pair it must be >2/3 (transitive). Define one fixed score J by summing S_uv=3·1(u<v)−2 over ALL 21 declared strong ordered pairs. Thus original expected J>0.
+
+In each frozen true word, sort numerical caps a_1≤...≤a_7 (not score names). By1865 all pair margins match independent real uniforms with effective lengths h increasing, h_{k+1}/h_k=(a_{k+1}+k)/(a_k+k). For any fixed orientation, total signed pair margin m_uv=2P(u<v)−1 is bounded above by sum of absolute magnitudes over all pairs, which equals the sorted numerical sum
+M=Σ_{i<j}(1−h_i/h_j).
+No comparison choices per fiber: this is an upper bound on the sum of the same 21 original fixed directions. We prove M<7 uniformly over actual caps.
+
+## Exact analytic logarithmic bound
+Let L=Σ_{i<j}log(h_j/h_i). Telescoping all pair distances gives
+L=Σ_{k=1}^6 k(7−k) log[(a_{k+1}+k)/(a_k+k)].
+Decompose each real integer cap increment into unit steps r=a_k+1,...,a_{k+1}. Since cap order nondecreasing, each potential r∈{2,3,4,5} occurs at most once; no extra finite sign controls. Put c=r−1/2. With z=1/[2(r+k−1/2)]≤1/5, ordinary log series gives
+log[(r+k)/(r+k−1)]=2 atanh(z)≤2z[1+z²/(3(1−z²))]≤(73/72)/(k+c).
+For real k≥0, AMGM
+k(7−k)/(k+c)=7+2c−[(k+c)+c(c+7)/(k+c)]≤7+2c−2√(c(c+7)).
+Therefore
+L ≤(73/72)(52−√51−√95−√147−√207) < 19 log(19/12).
+For exact rational separation, by squaring positive rationals we have √51>7.1414, √95>9.7467, √147>12.1243, √207>14.3874 (finite decimals exact rationals; check each square less than radicand). Hence first expression <(73/72)·8.6002 < 8.720. On other side log(19/12)=2 atanh(7/31)>2[(7/31)+(7/31)^3/3], and 19 times this rational >8.726. All numeric thresholds follow from stated rational inequalities, not finite cap-vector evaluation.
+
+Seven integer caps take at most five values, so at least two unordered pairs have equal cap and equal effective length (sum binom(m,2)≥Σ(m−1)≥2). Thus at most19 positive log distances among21 pairs. Pad the positive distances by zeros to19. Concavity of f(x)=1−e^{−x}, x≥0, gives
+M≤19[1−exp(−L/19)]<19[1−12/19]=7.
+Each pair score expectation equals (3m_uv−1)/2. Therefore E[J | true word]≤(3M−21)/2<0, uniformly on actual real caps, despite conditional numeric name order varying. Summing actual true words and stopping-prefix masses yields global E J<0, contradiction.
+
+This theorem is insensitive to width, chain/antichain geometry of the retained remainder, or support overlap among other points. Only the true common strict lower set, original incomparability degree bound, and seven fixed probe labels are required. Mechanism complementarity: seven labels consume six degree units so each true cap has at most five integer levels; enough equal effective lengths remove two terms from the concavity bound, exactly closing the remaining logarithmic capacity. The all-pairs fixed original score avoids picking a convenient conditional balanced pair.
+
+General variable form: for q fixed actual probes with common lower set and Δ degree, A=Δ−q+2 true cap level bound, at least Z=max(0,q−A) equal-length unordered pairs (stronger balanced occupancy count possible). Let N=q(q−1)/2−Z. Then same proof gives M≤N[1−exp(−Lcap/N)] with
+Lcap≤Σ_{r=2}^A (1+1/[3((2r+1)^2−1)])·[q+2r−1−2√((r−1/2)(r−1/2+q))],
+using continuous AMGM per unit cap change and sharp r-specific atanh bound. Whenever this < q(q−1)/6, a genuine balanced pair exists among the fixed q. This is a width-free degree/probe-count structural sufficient inequality; no arbitrary cap profiles or source counts. If N=0, all pairs equal effective lengths, trivial. It is not asserted sharp.
