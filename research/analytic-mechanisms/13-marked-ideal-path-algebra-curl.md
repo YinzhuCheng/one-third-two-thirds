@@ -3964,3 +3964,154 @@ The right side is precisely the product Gamma MGF with shapes equal the true ini
 Therefore E[(Σ λ_t(3H_t−1))_+] ≤ inf_{θ: Z_i<1} e^{−θΣλ_t}/(eθ)·∏(1−Z_i)^{-r_i}. This offers a structural debt bound combining actual interval sizes, repeated probe multiplicities and prefix effective scales; θ chosen globally to prove a numerical sufficient inequality does not change fixed original comparison weights. The actual positive debt in a frozen word equals its true completion count times the expectation. Any later donor payment must still verify actual donor legality, disjoint ownership and correct original weights.
 
 This ties true discrete path-counting to Gamma shape factors without external continuous approximation: the rising factorial reinforcement of repeatedly hit real intervals is exactly the same coefficient kernel as a Gamma moment. No D9 scope/net change, no arbitrary-poset independent-window representation.
+
+---
+
+## Local actual majority-edge subset hybrid capacity
+
+Extension of1869. Let E be any nonempty collection of FIXED actual oriented comparisons x→y on an antichain in full P, each with P(x<y)≥1/2, with distinct sources and distinct targets (e.g. arbitrary subset of a fixed majority Hamilton path). Let V be union of all endpoints, a genuine antichain. Work with this V (other original names remain outside; no induced-law substitution), conditional genuine windows [ℓ_x,t_x] and full actual outside weight Π_{x∈V}w_x. Define actual omission signatures M_V(z) and sizes m_V(z) for all true lower/upper supports of V. Choose q_L,q_U, light if respective m_V≤threshold, heavy otherwise, including common m0 in light as usual. Actual light lower max ℓ_ℓ and light upper min t_ℓ are anchors (empty sentinels).
+
+Let X=source set of E and Y=target set. Define the actual needed heavy count
+H_E=|heavy lower ∩ (∪_{y∈Y}D_P(y))| + |heavy upper ∩ (∪_{x∈X}U_P(x))|.
+Compress only the indicated heavy lower labels toward fixed light anchor ℓ_ℓ. An unchanged true predecessor of any changed label belongs to the same selected D(y) by transitivity; if heavy would therefore be changed, hence is light and ≤anchor. All true edges preserved, Jacobian≥θ^{that count}; selected y floors reduce exactly by (1−θ)(ℓ_y−ℓ_ℓ)_+, other V widths only weakly increase. The true original weight may of course contain other outside coordinates, but none moved except this support set and independent V law is exact. As in1869, obtain Σ_{y∈Y}E[(ℓ_y−ℓ_ℓ)_+/w_y]≤selected lower heavy count. Dual for selected x upper, total≤H_E. Distinct edge endpoints on their respective role eliminate double counting.
+
+For the actual bad chart edge definition (source x lower light exception, or target y upper light exception) its count across E is bounded by the finer true incidence quantity
+Q_E= max_{z an actual light lower support}|M_V(z)∩X| + max_{z an actual light upper support}|M_V(z)∩Y|,
+with max over empty side0. Indeed actual active light witness omits exactly the relevant exception sources/targets among those sets, and sources/targets are nonrepeating. This bound can be strictly smaller than q_L+q_U. Anchors use all endpoints V, not just selected sources/targets, so each comparison's common light reference is valid.
+
+For each fixed edge, its actual reverse comparison probability is at least (1−q_e)F(h_e/(1−q_e)), where q_e is true bad-chart probability, h_e is true unnormalized good-chart expectation of heavy lower odds of y plus heavy upper odds of x, F(s)=½(1−s/2)_+². The pointwise good-chart comparison is exactly1869 using relative envelope (expanded endpoints merely determine inequalities). We have Σ_E q_e≤Q_E and Σ_E h_e≤H_E. Apply Jensen to combined genuine good event of uniformly random fixed edge E as in1869. Since every selected edge forward≥1/2, some actual selected pair satisfies both directions at least
+G(a,b)=(a−b/2)_+²/(2a) for a>0, else0,
+where a=(1−Q_E/|E|)_+, b=H_E/|E|.
+This is a computable actual support-spectrum lower bound on δ(P). In particular if G≥1/3, E contains an actual balanced pair. If no such pair along E (every forward strong>2/3), this gives necessary strict local capacity H_E>|E|·2(a−sqrt(2a/3)) when a≥2/3 (if a=2/3 and H_E=0, equality already balances; otherwise demand strictly positive). Actual q thresholds and selected edge set can be jointly chosen from true support geometry. q=0 recovers the common-core local support bound with V's actual common core; H_E=0 gives pure light-exception local bound. This is not an assertion that arbitrary vertex subsets or actual directed cycles satisfy a distinct-role condition; that condition is explicit throughout.
+
+## Stronger actual cross-role spectrum on E
+
+The local result in fact allows the thresholds based directly on role-restricted omission sizes: lower m_X(z)=|M_V(z)∩X|, upper m_Y(z)=|M_V(z)∩Y|. Make light lower if m_X≤q_L over all actual lower supports of V, light upper if m_Y≤q_U, anchors on those sets. Their inclusion monotonicity still gives true ideal/filter; even without using it, any unchanged predecessor of a changed heavy lower label in D(y) is in that same D(y), so if heavy would also be changed, otherwise light and below anchor. The same exact compression and actual edge check applies. The selected heavy count is now
+H_cross(q_L,q_U)= #{z∈∪_{y∈Y}D(y): m_X(z)>q_L} + #{z∈∪_{x∈X}U(x): m_Y(z)>q_U}.
+Every good/bad chart argument unchanged, with max omitted source/target count of light witness≤q_L+q_U. All true selected target lower and source upper excess capacities sum≤H_cross. Thus the same G(a,b) bound holds with a=(1−(q_L+q_U)/|E|)_+, b=H_cross/|E|, or finer actual light maxima in place of thresholds. This can be stronger than using full V omission sizes because unrelated roles do not pay.
+
+One can directly apply the 1871 staircase index to these two *actual cross-role spectra* (lower columns in union D(targets), sizes m_X>0; upper columns in union U(sources), sizes m_Y>0), treating zeros as free light. Let their indices ρ_L(E),ρ_U(E) be min q+#heavies as before. Then some fixed edge in E has both probabilities at least
+max(0,1/2−[ρ_L(E)+ρ_U(E)]/(2|E|)).
+The exact relevant total incidence is
+E_cross=Σ_{z∈∪D(Y)} |M_V(z)∩X| + Σ_{z∈∪U(X)} |M_V(z)∩Y|.
+By the same staircase argument ρ_L+ρ_U≤√(4E_cross+1)−1. So a real subset of majority edges with sufficiently low cross-role omission count can certify a fixed balanced pair even when the entire antichain spectrum is larger. These are actual named role supports and fixed edge choices, not a finite sign scan.
+
+---
+
+## Actual profile dominance and directional cross-support expansion
+
+Let B fixed actual antichain, actual lower/upper missing signatures as1863/1867. For two names define structural dominance x≼y when D_P(x)⊆D_P(y) and U_P(x)⊇U_P(y). Equivalently their actual lower missing rows M_L(x)⊇M_L(y), upper missing rows M_U(x)⊆M_U(y), relative to same full B support union. This forces every genuine conditional window's two endpoints ℓ_x≤ℓ_y,t_x≤t_y; coupling uniforms by a single quantile proves stochastic earlier x. For conditionally independent actual x,y, P(x<y |outside)≥1/2 (e.g. compare x to i.i.d. copy of y by stochastic monotonicity of its CDF). Thus P_P(x<y)≥1/2 under the full actual outside weights. The same support dominance can therefore select legitimate majority edge sets in1870 without calculating original probabilities.
+
+For any nonrepeating actual source/target edge set E of such structurally dominant pairs, all local cross-role G/ρ bounds of1870 apply unchanged. More generally under global no-balance the true strong orientation on B is total, as1864. Any two disjoint actual groups X,Y of equal size k≥1, with every X name earlier than every Y in that original strong order, admit any bijective matching E of true strong comparisons. The exact cross-role omission spectra used in1870 depend only on X and Y, not their chosen matching:
+lower columns actual ∪D(Y), missing counts in X;
+upper columns actual ∪U(X), missing counts in Y.
+Zeros free. No-balance requires the corresponding exact hybrid G<1/3 for EVERY threshold pair, hence in particular
+ρ_L(X,Y)+ρ_U(X,Y)>k/3.
+By the 1871 staircase incidence estimate this forces
+E_cross=Σ_{z∈∪D(Y)}|M(z)∩X| + Σ_{z∈∪U(X)}|M(z)∩Y| > (k²+6k)/36.
+The sums count actual omitted edges, with real labels not multiplicity of appearances in target support sets. They are at most ∑_{x∈X}|M_L(x)| + ∑_{y∈Y}|M_U(y)|. This is a true directional support expansion condition across a strong comparison biclique, not a conjectural orientation from chart windows. It supplies a direct obstruction whenever many early heads have few lower omissions deep in the later support union and many later heads have few upper omissions in the earlier union. Actual support dominance can make such strong bicliques automatic in a no-balance poset.
+
+A complementary structural profile-height bound: Suppose Δ finite and r=Δ−|B|+1≥0, so each B row total actual omissions≤r. Along a true strict structural dominance chain, lower missing set decreases by inclusion, upper missing set increases. Total number of individual support-bit changes over its successive edges is at most |M_L(first)|+|M_U(last)|≤2r, by telescoping. In a no-balanced poset no adjacent strict dominance step can change only one bit: that would mean identical full supports on one side, and at most one actual exclusive support on the other, giving the actual true almost-twin rotation balance (or dual). Duplicate full profiles already balance by symmetry. Thus each strict step consumes at least2 changes and such a chain contains at most r+1 names. This is a necessary graph-profile height bound, independent of any incidence-table enumeration. It does not bound widths of the profile poset or imply a full D9 proof.
+
+---
+
+## 1880 — exact cap-jump Gamma ratios and a genuine seven-probe D10 model
+
+Same fixed actual prefix block, stable disjoint interval boundaries and selected named events as1876. Let M_t count selected genuine probes at or after step t, and ε_t∈{0,1} indicate selected step. On the rising basis each single-step probability factor in1876 (either 1/b_t for selected, or 1+M_t/b_t for unselected) has common exact expression
+(b_t+1)^{↑(M_t−ε_t)} / (b_t)^{↑M_t}.
+Indeed if selected, (b_t)^{↑M_t}=b_t(b_t+1)^{↑(M_t−1)}; otherwise ratio=(b_t+M_t)/b_t. Multiply across the genuine chronological insertions. The terminal degree is0, and at each adjacent step t,t+1 the remaining degree M_{t+1}=M_t−ε_t cancels when b_{t+1}=b_t+1. Thus exact marked joint probability can be written
+Pr(all selected assigned hits)=
+ [∏_i (r_i)^{↑m_i}]/[(b_1)^{↑M_1}]
+ × ∏_{t<last selected} [(b_t+1)^{↑M_{t+1}}/(b_{t+1})^{↑M_{t+1}}].
+Only actual original-cap jumps contribute factors, since true b_{t+1}=a_{t+1}+t and b_t+1=a_t+t. Every cap jump is nonnegative and every factor≤1. Thus the exact constant-cap Dirichlet probe law is attenuated by concrete Gamma-shape ratios at actual later cut enlargements, with exponent equal to remaining named probe degree. No hypothetical new independent windows. This yields a direct upper bound by constant original least cap b_1, retaining rising reinforcement for repeated targets; more precise than using a common h_min when the actual large cutoff jumps precede many selected hits. True global comparison weights and actual complete restoration multiplicity remain essential.
+
+## Explicit seven-probe varying-cap D10 instance
+This is a genuine finite poset example (not identified with a particular historical K7 source label). Retained anchor chain a0<a1<a2<a3. Three independent probes p1,p2,p3 each have sole additional true upper relation p_i<a3, and four independent probes q1,..,q4 have no relations with anchors. All seven probes mutually incomparable, no other relations. Max incomparability degree exactly10: each q has six other probes and four anchors (10), each p six other probes and a0,a1,a2 (9), anchors at most7. True retained word unique. Assign fixed paths a0→p_i→a1 (three probes, same genuine interval) and a1→q_j→a2 (four probes, same other interval). Both actual intervals are contained in least legal prefix, each initial slot size1. Original cap order is first p caps4 (before a3), then q caps5 (after a3). Real denominators 4,5,6, then 8,9,10,11; genuine cap jump of one adds an actual legal slot after a3.
+
+For i prescribed p-hits and j prescribed q-hits, exact cap-jump identity above gives
+P(i p successes and j q successes, fixed names)= i!j!/(4)^{↑(i+j)} · (7)^{↑j}/(8)^{↑j}
+ = i!j!/(4)^{↑(i+j)} · 7/(7+j).
+This is the exact correction from one cap increase, not a heuristic smoothing. Actual q marginals 7/32, p marginals1/4, E total successes X=3/4+4·7/32=13/8. Fixed weighted score of seven two-edge paths J=3X−7, E J=−17/8.
+
+For a true positive-debt illustration, factorial moments M_k=E binom(X,k) by named-event sums are
+M_k=Σ_{i+j=k,0≤i≤3,0≤j≤4} binom(3,i)binom(4,j)i!j!·7/[(4)^{↑k}(7+j)].
+This explicit two-block binomial sum (not enumerating poset extensions) gives for k0..7
+1,13/8,31/24,359/600,1121/6600,199/6600,7/2200,1/6600.
+Since (3X−7)_+=2binom(X,3)−3binom(X,4)+3binom(X,5)−2binom(X,6) for all integer 0≤X≤7 (finite difference identity), E J_+=509/660. Zero-hit event is a true disjoint negative reserve: inclusion-exclusion P(X=0)=1393/6600; on it score −7, so reserve 9751/6600 >509/660. Total original true completions W=4·5·6·8·9·10·11=950400. Positive debt=732960, the actual zero-hit reserve alone=1404144, already strictly covers debt in the same original law. Remaining negative events only reinforce. This example uses repeated probes with genuine changing cap, and shows actual signed positive debt matched by a genuine disjoint event subset, rather than hypothetical or per-fiber changed weights. Numeric rational moment/debt values illustrate exact formulas; not proof-bearing for the negative expectation (already simple first moment). No existing D10 or D9 historical family/grade count claimed.
+
+---
+
+## 1881 — genuine prefix caps as an immigrating labelled-slot urn, partial-interval path capacity
+
+Extends1874–80 when some true target intervals are NOT contained in the smallest legal prefix. Fix complete genuine retained named word, partition into its elementary original slots j=1,...,N+1 (start/end sentinels). At restoration start each cell j has length1; one insertion in that actual cell splits a slot into two, preserving its original retained-name boundaries. Restore mutually incomparable free labels in nondecreasing actual original prefix cap a_t. At step t precisely cells j≤a_t are active; all previously restored labels lie in active cells, so total actual legal slots b_t=a_t+t−1. A chosen original cell j receives the next label with probability R_j/b_t if active, and cannot if inactive. When cap jumps, new original cells enter with initial size1, never any fictitious points or true interval crossings. This is an urn with literal new available initial slots, not a continuous approximation.
+
+On the multivariate rising basis F_m=∏_j R_j^{↑m_j}, ordinary transition operator
+P_t F_m=(1+Σ_{j≤a_t}m_j/b_t)F_m
+because only active original cells can be incremented. Restricted genuine probe into a fixed target set I_t of original cells (e.g. between two actual retained named anchors) gives the exact positive operator
+H_{I_t,t}F_m=Σ_{j∈I_t∩[1,a_t]} F_{m+e_j}/b_t.
+Thus backward calculation from constant1 yields exact joint named-target event probabilities as a sum over genuine assigned active cells for selected probes: rising product ∏(1)^{↑m_j}=∏m_j!, divided by selected b_t's, times unselected factors 1+(#future selected assignments into already active cells)/b_t. This retains actual labeled paths when different intervals become available at different real caps. No assertion of joint independence; for fully early target cells recovers1876. A target consisting of many original cells is simply the genuine sum of restricted cell operators, not a fake common interval.
+
+## Exact partial-target marginals and activation capacities
+Let t0(j)=first true step at which original cell j enters the legal prefix (if never, cell omitted). For t≥t0(j) define
+h_{t,j}=b_t / ∏_{t0(j)≤k<t}(1+1/b_k).
+By first-moment operator, P(step t falls in original cell j)=1/h_{t,j}; for t earlier, probability0. Since genuine b increases at least1, h_{t,j} nondecreasing once activated and h_{t,j}≥b_{t0(j)}. For arbitrary actual target interval I_t the hit marginal is exact sum over j∈I_t, j≤a_t of 1/h_{t,j}. This gives a cap-sensitive version of effective lengths for genuine partially contained intervals.
+
+Take fixed named two-edge paths and weights as1879. Reversed actual anchors contribute ≤−weight pointwise. For each original cell j define C_j = sum of weights of forward paths whose target contains j AND whose actual probe step t has j≤a_t (only genuine allowed hits). Then
+E J ≤3 Σ_j C_j/b_{t0(j)} − Σ_t λ_t.
+Every quantity refers to the same actual retained word, actual named boundaries, true caps and fixed score. For a uniform bound over original fibers one must bound the right side or sum it with true completion weights; do not choose new comparisons in different fibers.
+
+If all C_j≤C (maximum weighted slot incidence), a convenient bound is
+Σ_j C_j/b_{t0(j)} ≤ C·[1+Σ_{actual cap jumps t≥2} (a_t−a_{t−1})/(a_t+t−1)]
+ ≤ C·[1+log(a_max/a_min)].
+Proof: initially active a_min cells each denominator b_1=a_min, total1. Each actual jump admits Δ=a_t−a_{t−1} new original cells, each first denominator b_t=a_t+t−1. Finally Δ/a_t≤∫_{a_{t−1}}^{a_t} dx/x because 1/x decreasing. This is the actual activation harmonic capacity, not a general finite-degree cap histogram surrogate. Consequently fixed score nonpositive whenever total weights Σλ≥3C(1+Σ Δ/b_t), and a weaker clean sufficient guard Σλ≥3C[1+log(a_max/a_min)]. For q unit paths with every genuine allowed target cell in at most k paths, q≥3k[1+log(a_max/a_min)] suffices. With no cap jumps or all targets in initial cells this returns1879. Large actual cap spread is paid by logarithmic capacity and actual named-probe overlap, not by choosing a new pair per fiber.
+
+No source count. This handles prefix-aligned intervals that violate the previous all-contained guard, under the same actual mutually incomparable free-prefix insertion assumption. Lower release intervals or internal partial order on restored labels require separate true guard, not arbitrary extension of this urn.
+
+---
+
+## 1882 — actual two-cap anchor-probe family and seven-probe D10 partial-window compensation
+
+Concrete broader-family application of1881. Retained genuine chain a_0<...<a_{d-1}; q mutually incomparable probes. Some m probes have actual first chain successor a_{A-1} (so cap A original slots, no other predecessors or relations except transitive chain tail); remaining n=q−m have actual first successor at a_{B-1}, B>A, or no chain successor when B=d+1. No cross-probe relations. This is an actual poset family; each early probe is incomparable with exactly A−1 anchors and q−1 other probes, each late with B−1 anchors and q−1 other probes. The latter degree is q+B−2, so explicit D10 regime q+B≤12, not an invented cap condition. All actual anchor/probe relations fixed. True retained word unique; first m insertions use actual cap A, last n cap B. Actual denominator jump after m from A+m−1 to B+m.
+
+For each actual probe choose fixed two-edge score path through it, with forward boundary anchors selected among its actual incomparable chain prefix. Target interval consists of genuine initial slots between those fixed anchors. Repeated and longer intervals allowed; a late target may use original cells not in early cap. Let P be total weighted target-slot length of early probes, Q total weighted OLD-cell incidence of late targets on cells1..A, R total weighted NEW-cell incidence on cells A+1..B; all weights fixed by original comparison, total L=Σλ. (Use unit weights below.) Initially each active cell size1. First m probes Polya with initial A cells: every early probe has hit marginal1/A per initial targeted cell, and expected old cell size after m is (A+m)/A. At genuine late cap jump, new cells size1; denominator B+m; subsequent late block constant cap maintains these marginal probabilities. Thus exact late marginal per old cell=(A+m)/[A(B+m)], per new cell=1/(B+m). Therefore fixed original score J has exact expectation
+E J = 3·[(B+m)P+(A+m)Q+A R]/[A(B+m)]−L.
+This is one common signed structural inequality across all actual target assignments and genuine widths/degrees under this family: E J≤0 iff 3[(B+m)P+(A+m)Q+A R]≤L A(B+m). It keeps original fixed comparison names; no recoding chosen after exterior fiber. It explicitly measures real new slots vs old reinforced cells. New target cells can compensate longer repeated old target paths, with parameters m,A,B. All actual target intervals are within their own true legal prefix; they need not be contained in least A.
+
+## Genuine D10 seven-probe instance with partial intervals
+Take d=4 anchors a0<a1<a2<a3, q=7. Two early probes p1,p2 below a2, no other relations except transitive a3, hence A=3; five late probes q1..q5 fully incomparable with all anchors hence B=5. All probes pairwise incomparable. Each early has degree 2+6=8, each late degree4+6=10, anchor degrees≤7. Exact width8 (seven probes plus lower anchor); no existing historical K7 label asserted. First m=2 genuine cap3 insertions, then five cap5. Select fixed original paths:
+- both p_i: a0→p_i→a1 (single old cell2);
+- q1,q2: a0→q_i→a2 (two old cells2,3, both repeated);
+- q3,q4: a2→q_i→a3 (one NEW cell4, not in initial cap3);
+- q5: a1→q5→a3 (one old cell3 and new cell4).
+Every listed pair is a genuine incomparable anchor/probe pair. Here P=2,Q=5,R=3,L=7. Formula gives
+E J = 3[(7)·2+(5)·5+3·3]/21−7=−1/7.
+Equivalently each early probe probability1/3 contributes zero expected two-edge score; late old-cell weight5, new-cell weight3, budget7 per late probe in common denominator21. The two long old-old paths each cost10 (debt3), two short new paths each cost3 (reserve4), and mixed last path costs8 (debt1); real reserve8 beats debt7, exactly one unit. This is a true same-law compensation with repeated/long/partly newly active targets; maximum allowed target incidence4 (cell2) and seven paths would not satisfy the simpler q≥3k guard. The exact new-slot parameter resolves it. No finite extension scan or cap table; no claim these actual fixed pairs are strong (the negative total excludes their simultaneous declared strong directions).
+
+More generally within q=7,A=3,B=5,m arbitrary actual early count, every early probe target must be the one distinct incomparable-anchor gap between a0,a1, so P=m. The signed guard simplifies to
+(m+3)Q+3R≤(m+5)(7−m).
+This uniformly covers every actual assignment of late targets satisfying aggregate old/new incidence, without tracking each individual path. Long old-old target debt per probe is m+1; old+new long target debt1; old short reserve2; new short reserve m+2; longest old-old-new debt m+4. Thus enlarging the early repeated-head count makes new-cell short reserve more valuable while some old-long debt also grows; the same fixed incidence inequality controls both. Exact degree10 family for every m<7, and no width-specific derivation. No historical source count/grade claimed.
+
+---
+
+## 1883 — exact activation-cohort zeta kernel and cumulative capacity weights
+
+A compact matrix form of1881/82 for any number of actual prefix cap jumps. Distinct true original cap levels are A_1<...<A_s, each with its genuine named free labels forming restoration band t of size m_t. M_t=Σ_{j<t}m_j, b first in band B_t=A_t+M_t. Set A_0=0 and d_r=A_r−A_{r−1} actual new original cells activated in band r. Fix all actual retained boundaries as before. Every probe in band t has the same marginal probability of hitting a specified elementary cell of activation cohort r:
+P_{r,t}=0 for r>t; for r≤t,
+P_{r,t}=1/B_r · ∏_{j=r+1}^t (A_{j-1}+M_j)/(A_j+M_j).
+Reason: at first activation r the original cell has length1, so 1/B_r. Within a constant true cap band, its marginal per insertion remains constant because expected size grows by exactly (b+1)/b. At an actual cap jump, expected size persists while genuine denominator increases from A_{j-1}+M_j to A_j+M_j, yielding the exact ratio. No independent joint selection claim.
+
+Set v_1=1, v_t=∏_{j=2}^t (A_{j-1}+M_j)/(A_j+M_j), u_r=1/(B_r v_r). Then
+P=diag(u_r) · Z · diag(v_t),   Z_{r,t}=1_{r≤t}.
+The elementary cell/activation-band marginal matrix is therefore a positive diagonal scaling of the ordinary zeta matrix of a chain. It is totally nonnegative: any square submatrix of ordered rows/columns of Z has all minors0 or1, since subtracting each selected row from previous selected row (in increasing order) converts nested indicator tails into disjoint consecutive blocks plus last tail; nonzero determinant requires one selected column in each ordered block, yielding1. Positive diagonal scales preserve all minor signs. Cohort duplicates from individual cells merely add equal rows. This is a literal algebraic marginal representation, not a Hibi ring equality or independence of joint probe events.
+
+Column normalization has an exact cumulative telescope. Define w_r=d_r u_r. Then w_1=1. For r≥2,
+w_r=(A_r−A_{r−1})/(B_r v_r)=1/v_r−1/v_{r−1}.
+Thus W_t=Σ_{r≤t}w_r=1/v_t, and
+P_{r,t}=(w_r/d_r)/W_t   (r≤t).
+A band-t probe's marginal original-cell law is a single fixed positive cohort-weight list truncated to cohorts1..t and renormalized; within cohort each actual cell equally weighted. This is exact for varying true caps. Earlier inserted labels and a genuine jump affect only these positive scalar activation weights, no table of target intervals.
+
+For fixed weighted two-edge paths under1881, let L_{r,t} be sum of original weights over each band-t selected path's genuine forward target cells in activation cohort r (r≤t only genuine available cells), counting incidence multiplicity. Reverse anchors contribute≤−path weight as1879. Then
+E J ≤3 Σ_t Σ_{r≤t} [w_r/W_t]·(L_{r,t}/d_r) − Σ_all paths λ.
+Equality when every anchor pair forward. Thus the true signed mechanism is a triangular positive bilinear pairing between the actual incidence matrix L and the scaled chain-zeta kernel; candidate path parameters can be proved by prefix weighted averages or uniform overlap guards without reconstructing each actual insertion word. Earlier cutoff activation scarcity and later cap enlargement have exact transparent scalar factors. In particular for two bands w_2=(A_2−A_1)/(A_1+M_2), W_2=(A_2+M_2)/(A_1+M_2), recovering actual old/new compensation1882.
+
+Width/degree-independent under exactly the mutually incomparable genuine-prefix restoration guard. This is a more structural bridge between the user's desired marked path algebra, incidence poset structure and Gamma/rank ratios; no new source family or historical count. For joint probe events use1876/80/81, not mere total nonnegativity of this marginal matrix.
