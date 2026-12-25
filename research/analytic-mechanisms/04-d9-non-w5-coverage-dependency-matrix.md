@@ -10910,3 +10910,523 @@ Nonpositive contradicts original strict positivity under no balance; no demand f
 # Independent tag37 nozero Gamma audit — PASS
 Audited w4_A1B6_tag37_nozero_common_two_upper_fork_fixed_rank_Gamma_20261226.md versus actual1308 and actual old1292 map. Graph 0<3,4;1<2<3,4; width2, no selected zeros, true cap [6,7,7,7,7]. Both original head orders cover all three canonical words at m0, modulo true upper symmetry. Original fixed J=2Sa_h+S_hk valid. At least one actual root forced early by first retained C nonzero support, or all caps zero; hence empty early ideal excluded. One-root ideals as claimed, only singleton h gives +3; other root alone gives zero. Independently replayed all both-root actual early ideal permutations and obtained h0 coefficients −6,−21,−36,−36,−102; h1 −6,−18,−30,−30,−84. Exact.
 For each fixed actual upper order, uniform sorted positions up to T=max(T3,T4) have coordinatewise association because independent uniforms do and order statistics are coordinatewise increasing maps. Conditioning on all actual prefix upper deadlines (decreasing event) reduces mean of each rank. In h0 deleting first chain mark leaves 3 sorted coordinates, expected first≤T/4; in h1 deleting 0 leaves 3 coordinates, its legal range ends at min uppers, rank2≤2T/4. Dropping 2 analogously yields first expected≤T/3 with two sorted uppers. All deletion fibers and weighted sectors valid. T is total of K=max(K3,K4) independent unit-exponential actual gaps, K≤7, independent of normalized proportions; any homogeneous volume V_d(Tu)=T^d V_d(u), so E[T V_d]=(K+d)E[V_d] when K>0, and K0 zero tail directly. Hence W4/W3 ≤5/2 or5, W3/W2≤3. h0 final −33/2 W2−36(W1+W1')−102<0; h1 9W2−30(W1+W1')−84≤1.5 W2−84≤0, using actual W2=K3K4+min(K3,K4) ≤8min≤4(K3+K4) and ≤56. Nonpositive contradicts strict original-majority positivity. Full m0 both heads independently PASS, no marked or historical source count. Minor clarification for paper: explicitly exclude empty early ideal before saying unique positive debt; follows true min root cap0. No correctness gap.
+
+## Actual F541206 complete q0 m0/m1 original fixed-order OR
+
+Actual graph x=0<y=1,z=2<u=4, separate d=3<u; B above b incomparable a. True B width3, hence at most one true zero c. The actual symmetry y↔z gives four canonical B original strong words 01234,01324,03124,30124. Independently their six actual original c slots each exhaust the 24 original solezero orientation classes after canonical symmetry. Earlier m0 full true physical proof 1205me and independent audit pinned0e34e4bb45bd9d83160aaf63d98cac0bf29e4d0e. For m1, actual x before every common mark from 1205mc; d-first30124 all c slots via1205mh; 01234 all c slots from1205ml; 01324 c before first leaf y via1205ml and any leaf before c by1205mk; 03124 c before x excluded by1205mc, x,c,d,y,z,u via1951/1952, x,d,c,y,z,u via fixed unit price0330/1205mp/1205mq, latter three c slots after some leaf by1205mk (c-final also independent1205mg). Exact original strong-order OR, not independently chosen price per physical word. Final m1 branch proofs retain true full exterior restoration and actual common upper. The old mp section4 Bernstein coefficient certificate and earlier nonbearing mo/mn candidate prices are omitted; mq direct scalar replacement removes that dependency. Final independent audits for both last fixed-unit paths included. Root and independent mathematics PASS. Full actual F graph, no historical group numerator, no whole W4 grade.
+
+# 1205mc — W4 A1/B6 actual complement F, true common-top radial root bounds (partial)
+
+Actual nonroot B graph on named labels x=0,y=1,z=2,d=3,u=4: x<y,z<u, x<u, d<u, all above b; x∥d, y∥z,d, z∥d. All five B nonroots incomparable a, all actual C above a,b. q0 original hypothesized strong a→each B, b→a; one fixed comparison x=0 is used throughout. Width3 lower B, at most one actual zero C-min (does not need to be restored separately). This is not full complement F; no count.
+
+Condition the FULL actual C word, including any zero c, and actual outer coordinates. Translate b to0; g=T−b, T first actual C coordinate. Raw b and g are independent unit Gamma gaps; a full actual interval length b+g. Integrating b gives the factor 1+g, a<b branch included. Lower module B0={x,y,z,d}, common upper u. Every lower mark has true cap ≤M=g+S, where S is largest actual lower cap tail, shape n. Actual x cap≤y,z caps. Since y,z each incomparable a, the other leaf, d, and d incomparable a,x,y,z, their caps omit ≤6,6,5 actual C labels respectively in D9. Therefore n≤6 (do not subtract an extra zero if considering FULL C). All genuine exterior gaps after S independent of S/g before restoration. Upper u actual cap M+tail; its exact conditional volume after lower positions is M(1−zmax)+tail.
+
+Use the 1310 reference lower model with all lower caps M, keeping exact B0 internal order: independent uniform order polytope of outfork x<y,z and singleton d. The normalized outfork distribution is the minimum of three iid uniforms for x, with the two other order stats assigned equally to y,z; d independent uniform. Conditional on each of the two genuine outfork internal words, actual lower cap restrictions on sorted coordinates are decreasing events, actual upper u volume is decreasing in every lower coordinate, and x coordinate nondecreasing. Thus elementary product association implies the actual conditional x is stochastically no later than the reference min of3 (same min distribution in both words). Actual total lower/upper volume divided by reference bare M^4/3 is nondecreasing in s=g/M at fixed M, normalized tail proportions and outside tail: restrictions expand as actual normalized caps s+(1−s)θ_i rise, and upper volume unchanged at any normalized point. It is also nondecreasing in M at fixed s and angles because upper volume rises. Thus under bare reference lower-volume weight M^4 and a factor 1+g, the actual ratio favorably tilts both s and M. Exact reference g is mixture of Gamma(1) and Gamma(2), whose component weights after M^4 tilt are (n+k)_4, k=1,2. Conditional k, s~Beta(k,n), M~Gamma(n+k+4), independent; k2 stochastically increases both. Hence any coordinatewise nondecreasing scalar is increased by actual tilt (and any decreasing scalar decreased), by product association inside each component and between the two component weights. The same actual angles and real upper tail variables are conditioned before comparing, so no changed original full weights. n=0 means s=1 deterministic.
+
+## Fixed root x before every actual C mark under no balance
+Any fixed incomparable C mark has coordinate ≥g after b. The actual conditional probability x before it is ≥ Pr_reference(x≤s)=1−(1−s)^3, by preceding conditional domination. Reference averaging gives
+ E[(1−s)^3]=(n)_3[(n+4)+(n+5)]/[(n+1)_4+(n+2)_4]
+ = n(n+1)(2n+9)/[2(n+4)(n+3)^2].
+This increases in n≥0: (n+1)/(n+3) increases and the remaining factor n(2n+9)/(2(n+3)(n+4)) has derivative numerator 5n²+48n+108>0. At n6 equals49/90, so P(x<Cmark)≥41/90>1/3. Thus under no balance x precedes every actual C mark in the global strong order. If x<C is actual, probability1; C<x impossible by a-incomparability. In particular a selected original zero c can only occur after x, regardless physical C-word position. This result uses no assumption that c is truly first C or unique beyond actual problem scope.
+
+
+
+# 1205mh — F m1 original d→x impossible, single fixed root score, all c placements
+
+Actual F and m1 as mf/mg. Fixed original S_dx=3P(d<x)−2. Prove it is strictly negative regardless physical/strong placement of c; this excludes entire original B word30124 without any extra score. No source count.
+
+Freeze genuine C′ word (selected zero c exactly restored), true reduced caps as mf. Every true first retained C′ supports x,d,or c. Early B ideal I of r B marks, actual e(I) genuine early LE. c-early raw coefficient total W_r e(I), W_r=(r+1)(r+4)/2 from mf; c-late coefficient (r+2)e(I) times genuine c tail length H. Conditional B/B comparison when both early independent of actual c insertion since total slot weight constant for every early B order. If both roots early and k leaves y,z early, d uniform insertion among k+2 slots so P(d<x)=1/(k+2), S_dx=−(2k+1)/(k+2); top early means all B early. If x early,d late score−2; d early,x late +1; both late upper bound +1.
+
+True deletion inequality: in any genuine tail with x late, necessarily both y,z and u late. Delete x alone, keep all other actual late labels. Conditional on actual u,d coordinates (d only if late), y,z are independent uniforms on [0,min(their true cap,u)] under that genuine tail measure after deleting x. Any allowed x interval length≤min(y,z), whose conditional mean≤M/3 for M=max genuine leaf cap (dominate both by independent uniform [0,M]). Thus V_with_x≤M/3 V_without_x pointwise raw gaps. Under genuine Gamma integration with any positive homogeneous remaining tail product of degree q, true cap M shape s and actual size-bias give E[V_with_x product]≤(s+q)/3 E[V_without_x product]. All actual suffix constraints retained; c late H is independent coordinate cap multiplier and may be integrated by genuine one-gap positive size-bias, restoring me old cap bounds. No arbitrary independent cap laws.
+
+## c early
+Full raw positive coefficients:
+ I empty both roots late upper +2 V_all5;
+ I={d} +5 V_xyzu.
+Exact negative coefficients include:
+ I={x}: −10 V_dyzu;
+ I={x,d}: −9 V_yzu;
+ I={x,d,y} and {x,d,z}: −42(V_Z+V_Y),
+ with V_Y,V_Z actual tail leaf+u volumes and V_yzu=V_YZ actual leaf pair+u volume. All other coefficients negative (x early,d late, or both roots early). Actual all-B early coefficient−270 times positive earliest region, strict.
+Reduced leaf shape≤5. Deletion x bounds first positive≤2(5+4)/3 V_dyzu=6 V_dyzu, paid by −10. Second positive≤5(5+3)/3 V_YZ=40/3 V_YZ, paid by −9 leaving 13/3 V_YZ. Exact me ratio V_YZ≤(z+1)/2(V_Y+V_Z)≤3 sum for actual max leaf rank z≤5 (if z=0 trivial). Thus remaining ≤13(V_Y+V_Z), paid by −42 each. This comparison of aggregate coefficients is legal even if x,d cap0: impossible early states' late volumes are zero because cap0; inequalities still hold. If x cap0, all actual ideals contain x, so easier. If d cap0, positive empty and negative x-only both impossible; simply omit that paired payment. If both cap0, all actual negative. If c forced early or another anchor, same applicable groups retained. Strict all early.
+
+## c late
+If c late then actual x or d cap g. If x cap g, all actual I contain x, every S_dx<0 (other root early or late). Otherwise d cap g. Sole positive I={d}: +3 E[H V_xyzu]. Exact negative both roots I={x,d}: −4 E[H V_YZ]; both+one leaf −15 E[H(V_Y+V_Z)], all lower early−60 E[H U], all B early−70 E H, etc. All under same original c late weight. Each actual positive H size-bias component restores leaf ranks≤6. Delete x gives Q0≤(6+3)/3 Q1=3Q1, where Q0=E V_xyzu and Q1=E V_YZ under this tilted raw law. Thus positive3Q0≤9Q1; reserve4Q1 leaves5Q1. Pair ratio Q1≤(7/2)(V_Y+V_Z), so −15 singles pay ≥30/7 Q1, leaving ≤5/7 Q1. Exact raw Gamma rank expression me gives V_YZ≤ y(z+1)u≤42u (u actual terminal cap rank), since residual part y[−z²/2+z/2−y²/6−y/2+2/3]≤0 for positive integer y≤z; zero y trivial. Thus remaining≤30u, paid by −60u. All-B early strict for H positive; if H=0 c-late nonexistent. H monomials positive, so original aggregate negative.
+
+The fixed original d→x strong direction contradicts this true full-law strict signed bound. All original c placements excluded in original d-first B word30124, including previously covered c-final. No per-chart edge choice, no finite cap sign scan. Root review pending.
+
+# 1205mk — F m1, any original leaf y→c, x-first: one fixed joint restoration score (all three B words)
+
+Reviewed and accepted in this exact conditional scope; no source count. Extends mj to original03124 and does NOT require y→d. True F graph x=0<y,z<u, d<u, unique actual zero c, q0 original a→all B. Assume fixed original x→d and at least one actual leaf y→c (choose named leaf from original strong order ONCE, not physical cap). Use one fixed J=S_ax+(1/4)S_xd+(1/2)S_yc. Prove strict original J≤0. Together mh d-first and mg terminal, this leaves original c before both leaves (but after x by mc) only. No source count until actual review.
+
+Notation me/mf/mh/mj retained: freeze genuine retained C′ word, actual reduced caps d≤4,y,z≤5,u≤7,c≤4. All raw gaps physical unit Gamma. c early exact mf insertion weights; c late actual tail cap H multiplies genuine B early ideal scores and y/c late comparisons. Write physical H shape h and actual y tail shape s when relevant. True first retained C′ supports at least x,d,c. If c late then x or d forced early. Combine both c statuses for same true retained word and same B early ideal before any relaxation; this uses exact actual common divisor, not normalized separately.
+
+## 1. Actual early/late coefficient lists
+
+For each early B ideal I, c-early exact upper raw J coefficients (actual a/c ranks summed, y/c true if y early/late) are:
+ empty +1/2;
+ {x} −7/4;
+ {x,y} −3/4;
+ {x,z} −27/4;
+ {x,y,z} −8;
+ {d} −5/2;
+ {x,d} −57/4;
+ {x,d,y} −33/2;
+ {x,d,z} −45;
+ all four lower −169/2;
+ all B −111.
+These follow directly mf raw rank formula for every true intrinsic early B LE. If both B roots late (empty), S_xd upper+1 used; e.g x-only raw vector(S_ax,S_xd,S_yc)=(2,5,−10), x+y=(0,9,−6), x+z=(0,9,−18), both roots=(6,−9,−36), all lower=(−56,40,−77). Empty=(2,2,−4). Other fixed comparisons computed by actual early interleavings. This is structural ideal rank count, not cap sign scan.
+
+c-late raw coefficients before actual y/c fee are exactly me J0. For early y, y<c certain, extra fee +(1/2)(r+2)e(I)H; for late y, fee is same raw multiplier times actual signed y/c comparison integrated. If H=0 c-late impossible; c-early alone: positive empty +1/2 V_all5≤(1/2)·3 V_DYZ by mh delete x ratio, paid by −7/4 V_DYZ (x-only); all other terms negative, strict all-B early. If x/d cap0, impossible empty omitted, actual reserve still valid. Thus H=0 done.
+
+## 2. Two genuine moment tools for c late
+
+If physical H≤Ycap and y late, actual y conditional marginal stoch ≥triangular [0,Ycap] (condition all other B lower coords; integrate u interval U−max(y,others), ratio to Ycap−y increasing; actual x lower floor only raises y). Hence actual P(y<c)≤2/3, fee nonpositive, as mj.
+
+If physical Ycap<H, actual y late ⇒s≥1,h>s, h≤4, thus true s∈{1,2,3}. Conditional on actual u,d,z and x if late, y uniform above lower floor to min(Ycap,ucoord). Its probability before independent uniform late c is ≤1−min(Ycap,ucoord)/(2H); exact if x early. Thus signed raw y→c fee upper is H−(3/2)min(Ycap,ucoord), before fixed early coefficient. Both terms multiply SAME actual B late volume. Crucial true duplicate moment:
+ E[min(Ycap,ucoord) · actual late volume] ≥ min(s+1,m)·E[actual late volume],
+where m is number late B incl u. If x also late, improve to min(s+2,m).
+Proof via literal true weak-slot polynomial in actual physical gaps, not independently averaged coordinate. If u occupies a true gap before Ycap, then min=actual u coordinate. Conditional on a specific literal slot assignment and actual order simplex, raw Γ integration gives mean of u coordinate after first retained C′ equal to number preceding physical unit gaps plus m (all m late B names are ≤u). Indeed previous full gaps have posterior shapes 1+occupancy; current gap with occupancy k and u order rank k has expected offset k (mean gap k+1 times k/(k+1)). Thus ≥m. If u occupies a gap after Ycap, min=Ycap; its true prefix contains y, and also x when x late, so posterior Gamma shape≥s+1 or s+2. No boundary equality issue (coordinates continuous). Sum actual nonnegative literal weak-slot contributions. Also for any such positive homogeneous volume of degree m, h E V≤E[H V]≤(h+m) E V by true positive Gamma monomial tilt, no different local probability law.
+
+## 3. x-cap g, H≤Ycap, combined simple ratio payment
+
+Only B ideals containing x occur. Combine exact c-early credits with c-late upper y-fee≤0 when y late and actual fee +1 when y early; apply H upper moment for positive coefficients and lower for negative. Let V3=V_DYZ, all moments under genuine unweighted tail Γ. Aggregate upper
+ (3h/4+5/4)V3+(h+9/4)V_DZ
+ −(h+27/4)V_DY−(h/2+8)V_D−(2h+57/4)V_YZ
+ −(3h/2+33/2)V_Z−(9h+45)V_Y−(15h+169/2)u−(53h/2+111).
+These coefficients follow e.g x-only c-late +(3/4)H and c-early −7/4; x+y +H and −3/4; x+z −H and −27/4; both+z −9H and −45. Reduced ranks d≤4,y,z≤5,u≤7. V3≤(d+3)V_YZ≤7V_YZ. Remaining positive YZ coefficient at most13h/4−11/2. If positive, V_YZ≤3(V_Y+V_Z), by me exact ratio (zero if no positive leaf caps). Thus extra per single ≤39h/4−33/2≤3h/2+33/2 for h≤4; existing singles pay (if coefficient negative simply drop). Positive V_DZ≤d(z+1)u≤24u. Its fee≤24h+54u, vs terminal(15h+169/2)u, deficit max (9h−61/2)u≤11u/2. If d>0 then V_D≥u (exact single formula increasing rank), reserve h/2+8≥8.5 pays. If d=0 positive V_DZ zero. Negative constant strict. No other true constraint altered.
+
+## 4. d-cap g, H≤Ycap
+Only I containing d occurs. Positive d-only upper (3h/2+7/2)W_xyz after c-early −5/2; x late. Delete x via mh ratio≤(5+3)/3=8/3 to V_YZ. Combined reserve x+d at least 2h+57/4, remaining ≤2h−59/12≤37/12 at h≤4. Pair ratio≤3 singles makes fee≤37/4<33/2+3h/2, paid by existing both-root+leaf reserves. All lower and all-B negative. Strict.
+
+## 5. d-cap g, H>Ycap
+Same positive d-only but retain exact negative duplicate y moment from section2 (x also late). Coefficient upper
+ A_d=3(h+4)−(9/4)min(s+2,4)−5/2 on W_xyz.
+Combined x+d coefficient C_YZ=2h−6min(s+1,3)−33/4 (negative), other reserves as x-cap below. Enlarge only W_xyz positive by x cap=min leaf caps. With shorter leaf physical rank a≤s and longer b, W≤(1/2)V3(a,a,b,u) (drop −Y³/6 from W formula). Exact improved ratio V3(a,a,b,u)≤(a+2)V_YZ for a≥1: for physical A≤B≤U, triple duplicate volume is A V_YZ−A⁴/12; pair volume polynomial in A has positive degrees1,2,3 (degree3 term A³/3). Gamma multiplying A gives ratio at most a+2 for degrees≤2, and degree3 term after subtract A⁴/12 has effective ratio (3/4)(a+3)≤a+2 if a≥1. If a=0 W zero. Thus pair positive coefficient≤ A_d(s+2)/2+C_YZ.
+For s=1 this equals 13h/2−129/8, hence ≤79/8 at h4. After pair ratio3 and subtract minimum single reserve (3h/2+33/2), leftover ≤57/8 at h4 and no larger at smaller h. Sum singles≤u(u+1)≤8u, so ≤57u<terminal(15h+169/2)u. For s=2 coefficient=8h−101/4≤27/4 at h4; times3 ≤81/4< 3h/2+33/2 (h≥3). For s=3 necessarily h4, coefficient13; times3 minus minimum singles22.5 leaves16.5 sum≤132u<144.5u terminal. Strict constant. Same fixed J.
+
+## 6. x-cap g, H>Ycap: exact scalar upper and continuous rank envelope
+Using section2 duplicate moment, H upper/lower moments and displayed coefficient lists gives raw score upper
+ F=A V3+B V_DZ+L_DY V_DY+L_YZ V_YZ+L_D V_D+L_Y V_Y+L_Z V_Z+L_U u+C,
+where physical integer s=y rank ∈{1,2,3}, h∈{s+1,...,4}, m0=min(s+1,3),
+ A=5+9(h−s)/4, B=h+9/4,
+ L_DY=h−3m0−15/4, L_YZ=2h−6m0−33/4,
+ L_D=−h/2−8, L_Y=−3h/2−135/2, L_Z=−3h/2−33/2, L_U=−15h−169/2, C=−53h/2−111.
+E.g x-only c-late raw +(9/4)H V3−(9/4)duplicate; m4 and y min(s+1,4)=s+1, plus c-early −7/4 gives A. I x+z c-late +H V_DY−3duplicate, m3 plus−27/4 gives L_DY. I x+d +2H V_YZ−6duplicate m3 plus−57/4 gives L_YZ. I x+d+z −(3/2)H V_Y−(45/4)duplicate m2 plus−45 gives L_Y (min(s+1,2)=2). All signs on other states known exactly. This is an actual same-law bound. All L negative. F affine in h even across true ranks, so only h=s+1 and h=4 endpoint inequalities needed for actual integer range.
+
+We give a continuous scalar envelope over real d∈[0,4], z∈[0,5], u∈[max(s,d,z),7] with actual positive integral v ranks for the pair formula residual. No discrete interior cap profiles are tested. If d or z=0, positive V3,V_DZ both zero, done. Thus d,z≥1. Set r_s=s²/6+s/2−2/3. Me exact formulas V_p=p[u−(p−1)/2] and V_pq=p[V_q+u−r_p] for p≤q. Further exact ordered triple formula from mj:
+ V3(p,q,t,u)=p[(q+1)(V_t+2u)−f(q)−g(p)],
+ f(q)=q³/6+q²−7q/6, g(p)=p³/12+p²/2+11p/12−3/2.
+For positive ranks f,g≥0, and f(q)≥4(q−1)/3 by convex tangent at1. Use appropriate sorted role below; all replacements are upper bounds because A,B positive and L negative.
+
+### Role 1: y=s smallest
+Let p be smaller of d,z, t larger. Let L_sp,L_st denote L_DY/L_YZ in corresponding roles, L_p,L_t corresponding singles. Actual p≤min(4,u), t≤min(tmax,u) with tmax=5 if p=d, else4. Define
+ K_t=A s(p+1)+Bp+L_st s+L_t,
+ K_p=L_sp s+L_p,
+ K_u=2A s(p+1)+Bp+L_st s+L_sp s+L_Y s+L_U,
+ K_0=−(L_st+L_sp)s r_s−L_Y s(s−1)/2+C.
+Then direct substitution triple and pair bounds V_pt≤p(V_t+u), f(p)≥4(p−1)/3, g(s)≥0 yields
+ F≤ max(0,K_t)V_min(tmax,u)+K_p V_p+K_u u+K_0−(4/3)A s(p−1).
+Here dropping negative K_t V_t is safe, otherwise increasing t to its virtual cap bound (V increasing) only raises expression. At fixed u this is convex in p∈[s,min(4,u)] because K_t,K_u affine, max of affine nonnegative convex, K_p<0 times concave V_p convex, remaining affine. Max at p=s or p=min(4,u).
+When p fixed, expression convex in u on pieces divided by tmax (V_min quadratic then affine, other terms affine). When p=u≤4, write K_t=k1 u+k0, K_u=l1 u+l0 with k1=A s+B>0,l1=2A s+B. Since tmax≥4, V_min=t(u)=u(u+1)/2. On K_t≤0 piece second derivative K_p+2l1≥0; on K_t≥0 add derivative of K_t t(u), equal 3k1u+k1+k0≥0 there. At kink derivative jumps nonnegative. The quantity K_p+2l1 is positive in all five s,h endpoints: for p=d role values20.75,43.75,39.5,61,63.25; p=z role1.75,24.75,7,29.5,22.25, ordered (s,h)=(1,2),(1,4),(2,3),(2,4),(3,4). Thus need only u endpoints s,4,5,7 (if duplicate omit); no interior actual ranks. Exact maximum of these scalar endpoint envelopes:
+ (s,h) | p=d | p=z
+ (1,2) −713/2 | −747/2
+ (1,4) −40 | −187
+ (2,3) −3821/6 | −3956/6
+ (2,4) −159 | −342
+ (3,4) −506 | −506.
+These are substitution in one displayed shared continuous envelope; not native profile checks.
+
+### Role 2: y=s middle
+Let p=min(d,z)≤s, t=max(d,z)≥s. Same role weights and tmax as above. Triple formula p[(s+1)(V_t+2u)−f(s)−g(p)], drop g(p)≥0; V_pt≤p(V_t+u); V_st=s(V_t+u−r_s); V_ps=p(V_s+u−r_p)≥p(V_s+u−r_s) (r_p≤r_s) and corresponding coeff negative. Thus upper
+ max(0,K_t)V_min(tmax,u)+L_p V_p
+ +[2A p(s+1)+Bp+L_st s+L_sp p+L_U]u
+ +(L_sp p+L_Y)V_s−(L_st s+L_sp p)r_s+C−A p f(s),
+ K_t=A p(s+1)+Bp+L_st s+L_t.
+At fixed u convex in p∈[1,s] as previous; endpoints fixed thereafter, convex in u on pieces divided tmax; endpoints s,tmax,7. Exact upper endpoint maxima:
+ (1,2) −713/2 | −747/2
+ (1,4) −831/2 | −841/2
+ (2,3) −661 | −1367/2
+ (2,4) −1271/2 | −1271/2
+ (3,4) −3325/4 | −3325/4.
+All from same envelope.
+
+### Role 3: y=s largest
+For positive terms enlarge both other caps to s (actual positive raw monotone cap coupling), use common cap formulas
+ V3≤s(s+1)(s+2)[u−3(s−1)/4],
+ V_DZ≤s(s+1)[u−2(s−1)/3].
+Retain true V_Y and both negative y pair terms. Since d,z≥1, V_DY,V_YZ≥V_1s=(s+1)u−s(s−1)/2 by monotone cap coupling; coefficients negative. Drop other negative reserves, giving affine upper in u with endpoint s or7. Exact maximum values for (s,h) as above: −345,−388,−556,−1053/2,−409. All strict. If d/z=0 initial easy branch.
+
+This completes entire actual H>Y scalar upper. The few small (s,h) endpoints arise from true c cap≤4 and h>s; the continuous sorted-role envelopes avoid any cap profile list. They are explicit exact rational scalar inequalities with convexity proofs and common formulas.
+
+## Conclusion
+All physical c-first/c-late branches and x/d first retained support paid by same fixed original J, with actual c status masses combined before applying moment bounds. All three original x-first B words are excluded whenever at least one original true leaf strongly precedes zero c, independently of leaf/d orientation and all true C caps. If both leaves precede c either may be selected once globally; this choice can be fixed by their actual original strong order. No local fiber compare/price switch. Root/curator audit pending. No source count. Remaining original x-first c before both leaves only; d-first already mh.
+
+# 1205ml — F m1 two original B orders via fixed leaf-before-d rank capacities
+
+Candidate root review pending; no source count. Actual F/m1 as mf-me. This note closes original01234 in every placement of c and original01324 when c strongly before first leaf y (opposite when after covered mk). Named y,z fixed by original order, x→d. In 01234 both leaves y,z strongly before d; in 01324 first leaf y strongly before d. No local cap sign choice.
+
+## Two shared actual late comparison upper bounds
+
+Freeze genuine retained C′ word, early B ideal/c status as mf. Actual reduced physical d cap rank≤4, leaf caps≤5, c≤4. For both y (leaf) and d late, condition actual u,x (if x late) and other real coords. y uniform in [x_floor,min(Ycap,ucoord)], d uniform [0,min(Dcap,ucoord)]. If physical Ycap≥Dcap then P(y<d)≤1/2, signed ≤−1/2. If Ycap<Dcap, ignoring actual x floor only increases P(y<d), and truncating both at ucoord can only increase short/long ratio. Thus conditional score≤1−(3/2)Ycap/Dcap. Let physical ranks y<d≤4; under actual raw late volume weights (and c late factor H if applicable), E[Ycap/Dcap]≥y/d≥1/4: conditional total Dcap, genuine internal angles inside Ycap and Dcap−Ycap, outside gaps, increasing ratio increases every real mark cap up to Dcap and leaves later caps fixed, so actual tail volume nondecreasing. c late factor H also nondecreasing if in that segment, fixed if outside. Monotone covariance gives stated lower mean. Therefore original fixed both-late S_yd or S_zd≤5/8. This holds even if x late, with its genuine constraints retained. Do NOT apply upper score bound anew following H size-bias; use raw inequality before positive decomposition.
+
+For c→y when both late and x early, conditional u y uniform [0,min(Ycap,ucoord)], hence no later than uniform [0,Ycap]; c independent uniform [0,H]. If H≥Ycap then score≤−1/2. If H<Ycap, conditional upper≤1−(3/2)H/Ycap; raw true E H/Ycap≥h/y≥1/5 by same monotone prefix ratio (including H weight). Thus S_cy≤7/10. If x late use only trivial upper1 (not claim uniform dominance).
+
+## Exact sharper terminal deletion: literal slot capacity
+In genuine late B tail, let free lower label v (d in applications here) have physical integer cap shape d and mandatory actual successor terminal u (u last among all remaining B). Delete v from tail; keep actual other lower labels and all actual caps. For any fixed literal valid weak-slot word of remaining tail labels, restoring v can only use slots before its own physical deadline AND before u. Number at most d + number of OTHER remaining NONterminal B labels. Proof: slot count from tail origin to first of physical deadline and u consists of at most d unit holes (physical exterior-gap slots), plus increments for other restored labels occurring before v. u is not one of those because v<u, so ≤d+m−2 when m late B incl v,u. Each actual unit-Gamma gap weak word integrates with exact weight1 (ordered simplex g^r/r!, E g^r=r!), thus actual integrated tail volume ratios V_DYZ/V_YZ≤d+2, V_DY/V_Y≤d+1, V_D/V_U≤d. This is stronger than generic degree moment tilt counting terminal as possible prior. Under original extra H late volume, positive mark decomposition raises one actual Gamma shape by1, equivalently split that grouped gap into two independent unit gaps with an auxiliary unmarked separator; actual deadlines at original boundaries unaffected, hence this rank-slot upper remains valid with effective shape cap d≤5. All effective integer shape proof terms preserve original score weights. In c-early we may simply use weaker generic deletion cap+remaining degree bound as already established. Deletion of x where x,y,z all late still uses mh max leaf cap/3.
+
+## Original01234, any c placement: J=(1/4)S_ax+S_yd+S_zd
+
+Fixed original leaf-before-d directions strong, hence J>0 under no balance. Exact raw early ideal upper coefficients (both-late leaf/d score upper5/8 as above):
+I | c early | c late, before H factor
+empty | 3 | impossible (no B anchor)
+{x} | 27/4 | 15/4
+{d} | −75/4 | −45/4
+{x,y} or {x,z} | 117/8 | 6
+{x,y,z} | 54 | 18
+{x,d} | −141/2 | −129/4
+{x,d,y} or {x,d,z} | −507/4 | −189/4
+all lower | −294 | −189/2
+all B | −813/2 | −225/2.
+These are exact mf prefix/c-slot rank scores with pointwise conditional both-late upper only. Example empty c-early vector (Sa0,S_yd,S_zd)=(2,5/4,5/4), x-only c-early=(2,25/8,25/8), actual both roots early x+d=(6,−36,−36). All other entries direct intrinsic early LE and actual c slot, no cap signs.
+
+c early:
+- Positive empty3 V_all5 ≤24 V_xyzu by generic deleting d (4+4 degree). Actual reserve75/4 leaves21/4 V_xyzu≤14 V_YZ by delete x (5+3)/3. Positive x-only27/4 V_DYZ≤189/4 V_YZ by generic deleting d (4+3); combined positive245/4=61.25 <141/2=70.5 reserve x+d. If actual anchor forces some state absent, its tail volume zero; these disjoint upper payments still apply (or omit the paired absent source).
+- Each x+leaf debt117/8 V_D,other leaf,u≤351/4 V_other,u (ratio cap4+remaining degree2=6) paid by corresponding507/4 both-root+leaf.
+- x+both leaves debt54 V_D≤270 u (ratio4+1=5), paid by294u all-lower. All B strict.
+
+c late: at least x or d cap0. If d cap0, only negative states occur. Otherwise x forced early. Actual H mark size bias restores d≤5. Positive x-only15/4×8=30 V_YZ <129/4 reserve; x+leaf6×7=42 V_other,u<189/4 reserve. x+both18×6=108u paid by189/2=94.5u, leftover27u/2≤108 (u cap≤8), covered by225/2=112.5 all-early. Weak generic deletion suffices. All credits disjoint. Thus fixed J strict full law, any c original position. Original01234 completely excluded at m1.
+
+## Original01324, c before y: J=S_yd+(1/8)S_cy
+
+Here actual original named y first leaf precedes d, and original c→y; fixed J>0 in no balance. Exact raw upper coefficients:
+I | c early | c late, before H factor
+empty | 3/2 | impossible
+{x} | 15/4 | 171/80
+{d} | −75/8 | −45/8
+{x,y} | 69/8 | 3
+{x,z} | 27/4 | 57/20
+{x,y,z} | 105/4 | 15/2
+{x,d} | −135/4 | −153/10
+{x,d,y} | −351/8 | −75/4
+{x,d,z} | −315/4 | −459/16
+all lower | −1203/8 | −54
+all B | −1707/8 | −63.
+Exact actual mf rank-slot counts with both-late y/d upper5/8, both-late c/y upper7/10 if x early, else1, as proven above. All fixed original direction and same raw law.
+
+c early:
+empty positive3/2 V_all5≤12 V_xyzu by generic deleting d cap+degree8; d-only reserve75/8 leaves21/8 V_xyzu≤7 V_YZ using delete x ratio8/3. x-only15/4 V_DYZ≤105/4 V_YZ (ratio7), combined133/4=33.25 <135/4=33.75. x+y debt69/8×6=207/4 V_Z paid by351/8 V_Z, leaves63/8 V_Z. x+z debt27/4×6=81/2 V_Y paid by315/4 reserve (surplus can be ignored). x+both105/4×5=525/4 u, paid by1203/8, leaving153/8 u reserve. Since V_Z≤5u, leftover63/8 V_Z≤315/8 u, after153/8 u reserve leaves162/8 u≤(81/4)·7=567/4 <1707/8 all-early. Distinct prefix terms; no reused reserve.
+c late: if d forced early all negative. Otherwise x forced early. True H factor decomposed into positive actual one-gap size biases, effective d≤5. Use sharper terminal-slot deletion from section2:
+ x-only171/80×7=1197/80=14.9625<153/10=15.3 reserve;
+ x+y3×6=18<75/4 reserve;
+ x+z57/20×6=171/10=17.1<459/16 reserve;
+ x+both15/2×5=75/2<54 reserve.
+All strict, all-early negative unused. Hence full actual c-before-y original01324 impossible. c after y already mk.
+
+All actual original first/second B word scopes now covered conditional root audit. Original d-first30124 already mh; original03124 c-before-both leaves remains. No profile sign scan, no source count.
+
+# 1205mf — F actual m1 zero mark: true rank decomposition and fixed upper-support guard (partial)
+
+In actual F q0, let c be the unique actual zero C-minimum, D(c)={a,b}, c incomparable every B nonroot. Original strong x→c follows from mc (full actual C radial proof), and q0 a→each B, b→a. Root-signed me covers m0 all four original words; do not extrapolate it to m1. No source count.
+
+## Exact selected-c rank law without an original-price switch
+
+Remove selected c from external word only as true restored marker; retain all other actual C′ marks and actual true caps relative to first C′ coordinate T and b, g=T−b. No actual relation dropped. Each B and c cap has true reduced rank; bounds B=[6,5,5,4,7], c≤4. Every first actual retained C′ minimum supports some B mark or c, since no second actual zero minimum and all true predecessor relations retained. Thus at least x or d or c cap g. If retained C′ empty terminal cap and all marks early. c and B independent internal order, but c must be above a,b. a actual cap b+min(g,c_coordinate_after_b). Physical zero c may be before or after first retained C′; its actual slot is part of original full law.
+
+Fix actual B early ideal I of size r and an actual uniform LE of I, with B rank i for early v. If c is early, its insertion slot j=1..r+1 among B names gives actual raw a-restoration weight j+1 after integrating b,g (one before b, j after b). For a→v fixed score numerator of favorable a positions is 1+min(i,j) if v early and j+1 if v late. Every fixed B/B comparison has ordinary word score multiplied by j+1. Fixed v→c favorable weight is j+1 iff v early and j>i, and zero if v late. b→a raw score j−2. Summing over exact c slots, total W_r=(r+1)(r+4)/2; for early v rank i, raw signed scores are
+ A_v=3[i(i+3)/2+(r+1−i)(i+1)]−2W_r;
+ S_vc=W_r−3i(i+3)/2;
+ S_ba=(r+1)(r−2)/2.
+For v late A_v=W_r and S_vc=−2W_r. Every coefficient is per genuine early B LE; remaining actual tail volume multiplies it, preserving same full original word weights and common homogeneous divisor. If c late instead, a has full cap b+g; exact m0 B early rank scores multiply actual c-tail volume, and B/c comparisons if both late must retain actual tail coordinate order. If c cap g, c-late impossible. If c late, first retained C′ must support a B root by original true support, so x or d early. This is the correct disjoint actual OR, not the m0 law with an extra uniform spectator factor.
+
+A real obstruction to a naive pointwise ideal proof using only nonnegative coefficients of fixed a→x, x→d, x→c, b→a: in c-early I={x,y} (r2,i=1), A_x=0, x→d raw+9, x→c raw+3, b→a=0. If those coefficients positive, score positive. Neither solution nor actual counterexample follows; true tail reserves or additional fixed c/leaf edges needed. In this component c/y comparison raw negative in either direction (c→y raw−3, y→c raw−6), but using it on other ideals requires original c position and a real joint payment. We do not select the direction by ideal.
+
+## Global true support inclusion gives a fixed comparison exclusion
+For any fixed B nonroot v incomparable c, suppose its actual original strong direction is v→c and genuine U(v)⊆U(c) (complete strict upper sets in P, not just chart cap order). Since q0 also a→v strong, balance contradiction by elementary swap. In any actual linear extension with a<v<c, exchange the positions of v,c. The new c still follows its only predecessors a,b. The new v is later, so all its predecessors respected; any actual v successor belongs to U(c) and was after old c, so still after new v. The transposition is injective into actual c<v extensions. Among original v<c extensions not of this form, necessarily v<a since all labels distinct. Thus
+ P(v<c)−P(v<a) ≤ P(c<v),
+ hence P(v<c)≤[1+P(v<a)]/2<2/3.
+This contradicts original strong v→c. No dependence on cap charts, degree, or internal B shape. In F, if original c is after u in the fixed strong order and every actual u successor is above c, the guard applies to v=u. In particular if c is the unique actual C-minimum, every C′ is above c; since u has no B successors, U(u)⊆U(c), thus c cannot occur after u in no balance. More generally any actual full upper inclusion suffices. Conversely if U(c)⊆U(v), transposition of any c<v extension gives valid v<c: v moves earlier only if all its predecessors already before c, which is NOT automatic for arbitrary B v. For v a genuine B root (D(v)={b}), this is automatic and gives P(c<v)≤1/2. Thus if original c→d and true U(c)⊆U(d), contradiction. Keep the predecessor condition; do not apply converse to a leaf or top.
+
+These are genuine structural partial m1 guards and exact remaining rank mechanism, not full m1. No source retirement.
+
+# 1205mp — revised unit price F03124 d-before-c: leaf-anchored c-late analytic, c-early continuous coefficient certificate
+
+Actual F m1 original strong order x,d,c,y,z,u; all actual graph/source as mf/mo. Parent revised original fixed J=S_xd+S_dc+S_cy+S_yz (unit δ=1). This supersedes mn's δ3/8 prefix proof for this candidate. This note proves true c-late whenever y or z cap0 analytically; c-early rigorous shared continuous polynomial certificate below (explicit coefficient-grade; not yet coefficient-free). d cap0 c-late handled separately by root. No full family claim or source count before approval.
+
+Important actual anchor: B leaves y,z,d and true zero c form a size4 antichain in width≤4. A genuine first retained C′ minimum not above any of these would be incomparable to all four (C′ all above a,b; a B/c predecessor cannot be C′), contradiction. Thus at least one true cap among y,z,d,c is zero. If c physically late (positive cap), must y,z,or d cap0; if either leaf cap0, x cap0 by actual x<leaf. This is the actual width gate, not arbitrary cap-order selection.
+
+## 1. c-late y-cap0: exact literal hole proof (analytic)
+x,y physically early, use mo fixed c slot p, actual terminal u slot v and literal relative order. y has no late holes (Y=0); d split before/after c (A,B), total D=A+B, z holes Z. For c<u, A=min(d,p), B=max(0,min(d,v)−p+1), Z=min(z,v)+1_{z≥p}; for u<c, A=min(d,v),B=0,Z=min(z,v). Other roles as mo. Exact unit J raw score (substitute Y=0 in mo polynomial):
+ F=(4A−8B)Z+4 min(D,Z)−12 min(B,G)−35B−5A−60,
+where G is z after-c hole count. All early u donor −42−28=−70 for actual fixed c slot, disjoint. 
+If u<c, v≤p≤4 implies D,Z≤4, B=0, F≤4DZ−D−60≤0 (maximum at D=Z=4 gives0). For c<u and d≥p, A=p≤4,B≥1,D≤5,Z≤6: bound F≤(4p−8)_+·6+20−35−5p−60<0. If d<p, B0,d=A≤3, F≤4dZ−d−60. For d≤2 negative; d3 forces p4, positive only up to9 and only Z6, v≥5; at most three v (5,6,7), total≤27 paid by −70. All genuine c/u literal tie orders retained, no donor reuse. Thus per true p aggregate strict under same original J.
+
+## 2. c-late z-cap0: exact literal hole proof (analytic)
+x,z early, Y holes for y, split (C,E), d (A,B), Z=0. Exact mo unit J score simplifies
+ F=4AE−8AC−20BC−8BE−8min(D,Y)−5D−30B−45C−60.
+If u<c then B=E=0 and negative. If c<u and E=0 also negative. If E>0 then C=p, A≤p, E≤6−p. Thus even positive 4AE≤4p(6−p)<45p; all other terms nonpositive. Strict every physical score F, plus unused true all-early donor. If both leaf caps0 either proof. This exhausts actual c-late leaf-anchor branches without any per-cap sign arithmetic.
+
+## 3. c-early original unit J exact structural coefficients
+
+Use genuine mf c-early slot weights, actual B early ideal I, and actual intrinsic B LE. Base path rank coefficients from mn; add unit y/z signed comparison. When both y,z late and x early, q upper true conditional y/z score ≤1−(3/2)y/z for physical y rank≤z, and ≤−1/2 if physical y rank≥z, by actual uniform common floor and monotone prefix Gamma ratio; shared true late d/u volume does not reverse monotone tilt. If x late, use upper4/5 (mn: integrate x truncated by leaves, positive skew maximal x cap shorter leaf, exact signed upper 1−Y/Z; true prefix ratio lower≥1/5). Physical actual positive reduced leaf cap ranks ≤5. All these bounds on same true raw component law, not local compare selection. Exact raw coefficient upper table:
+ I empty 8/5; I{x} 5q; I{d} −2;
+ I{x,y} −3; I{x,z} −18; I{x,y,z} −56;
+ I{x,d} 6+18q; I{x,d,y} +21; I{x,d,z} −48;
+ all lower −143; all B −213.
+Each entry directly mf c-early rank formula and fixed original word, not cap profile signs. Empty positive (if actual possible only c-anchor) delete x via mh ratio≤(5+4)/3=3, debt≤24/5 V_DYZ. Drop d-only negative. Therefore total true c-early score bounded above by common scalar
+ F=(24/5+5q)V3 +(6+18q)V_YZ−3V_DZ−18V_DY−56V_D+21V_Z−48V_Y−143u−213,
+with physical reduced ranks d≤4,y,z≤5,u≤7, u≥d,y,z. V1,V2,V3 actual raw Gamma tail volume moments as me/mk. This common bound remains upper when anchors prohibit some states, because impossible tail volumes zero and any overcharged empty donor positive. If any leaf tail rank0, V3,V_YZ=0 and positive 21V_Z≤105u<143u; no q needed. If d=0, q≥ branch as follows: for y≥z, B=6+18q≤−3, and 21V_Z−48V_Y≤0 (monotone rank). For y≤z positive, B=24−27r, r=y/z; V_YZ≤y(V_Z+u), V_Y≥r V_Z. When B≥0, B y≤(16/3)z≤80/3, and B y+21−48r ≤21+72r−135r² ≤153/5. If B<0 drop pair, same weaker upper holds. Thus F≤(153/5)V_Z+(80/3−143)u−213. For u≤5 V_Z≤u(u+1)/2, convex quadratic upper has negative endpoints0,5. For u≥5 V_Z≤5(u−2), affine upper negative at5,7. So d0 signed analytically.
+
+
+Section 4 omitted: c-early direct scalar replacement1205mq below bears the strict conclusion.
+
+
+# 1205mg — F actual m1, original c-final (u→c), all four B words: genuine terminal-marker compensation
+
+Reviewed and accepted in this exact conditional scope; no source count. Actual F graph and original q0 as mc/me/mf. Unique actual zero C-min c, true D(c)={a,b}, c incomparable all B. This note closes the genuine original strong placement c after terminal B top u=4 (hence c after all B in the original strong order), not other c placements. The physical position of c in actual words remains arbitrary. Define the fixed J0 of root-signed me from the original B strong order: x-first J0=S_ax+(1/4)S_xd, d-first J0=S_ad+(1/2)S_dx, where S denotes probability score 3P(forward)−2 (same +1/−2 convention). Use ONE fixed additional true original u→c price in this domain:
+ J=J0+κ S_uc, κ=5/8 for x-first, κ=3/4 for d-first.
+All prices positive and fixed before any actual exterior word. No balance implies J>0.
+
+Freeze genuine full retained C′ word with c removed only for exact restoration, as mf. First retained C′ supports x or d or c, raw g and actual tail physical Gamma gaps; reduced B caps [6,5,5,4,7], c cap≤4 using degree and actual selected zero. Early B ideal I size r, actual B internal order retained. Divide by actual c status relative to first retained C′. If C′ empty, terminal all early included.
+
+## c early: all actual components nonpositive
+Use exact mf early c slot rank law, per B-LE c insertion weights j+1, total W_r=(r+1)(r+4)/2. If u late, then u<c false, S_uc=−2 in entire component. Every other normalized signed score ≤1, hence J≤1+λ−2κ=0 by our choices, regardless c slot or B early set (including I empty). If u early all B early because u terminal common top in B. Then r=5, W=27. Actual c slot after u only j=6 weight7, S_uc raw 3×7−2×27=−33. In intrinsic B order x rank1 with probability3/4 and rank2 with probability1/4; d uniform ranks1..4, root d before x probability1/4. Exact early-c a→x raw values at x ranks1,2 are −18,−3, hence mean−57/4; x→d raw27/4. Thus x-first J0 raw−57/4+27/16<0 before extra negative u→c. For d-first a→d rank1..4 raw values−18,−3,9,18 mean3/2, d→x raw−135/4, so J0 raw3/2−135/8<0. This proves strict negative in all-early c component of positive volume (every finite genuine cap has positive earliest interval). No cap-order switch.
+
+## c late: exact uniform tail cancellation for u→c
+
+Now c tail free [0,H] from first retained C′, because a,b already before it. H is actual random prefix cap length of positive integral raw shape h≤4; h=0 gives no c-late volume. Its raw tail volume H multiplies every J0 term of me, with unchanged actual a rank weights (a cap first retained C′). Since c late, first retained C′ cannot support c (c cap g would force early), so true x or d cap g. This recovers me's actual anchoring for J0, with an additional genuine factor H in every term.
+
+If u early then all B early and u<c certain, S_uc=1. If u late let m=5−r≥1 be actual number late B names; late u actual cap U of integer shape s≥1, and all late B caps ≤U. At fixed raw caps and true late other B constraints, u coordinate density on [0,U] is nondecreasing: the feasible volume of its late B predecessors expands with u. Hence E[u_coordinate/U]≥1/2 by elementary increasing-density comparison. c independent uniform on [0,H] conditional actual caps, all true common external constraints retained. If U≥H (physical true cap order), uniform comparison gives P(u<c)≤1/2, thus S_uc≤−1/2 (actual integrated also).
+
+Otherwise U<H, actual integer cumulative ranks s<h≤4. The normalized true gaps inside U are independent of U/H and H under raw Gamma gaps. Every actual late B cap lies in U, so late B volume equals U^m times a function of those actual within-U proportions, retaining its internal order. The extra c-tail volume is H. Thus under the exact true component weight H V_lateB, U/H~Beta(s+m,h−s), independent of within-U proportions (positive homogeneous weighting by U^m; H total radial factor). The actual u normalized coordinate may depend on within-U angles but its ≥1/2 mean holds pointwise, so
+ P(u<c)=1−E[u_coordinate/H]≤1−(s+m)/[2(h+m)].
+For s≥2,m≥2, ratio≥2/3, hence score≤0. For s=1, every late B positive cap equals U since only one unit gap before actual u cap; thus true u is the maximum of m uniform ordered marks inside common U, with E[u_coordinate/U]=m/(m+1). Therefore score≤1−3m/(h+m)≤0 whenever m≥2. For m=1 either formula shows S_uc≤2/5 (maximum of bound s1,h4, and s≥2 gives ≤1/10). Thus in true c-late components u→c has nonpositive score if at least two late B labels, and at most2/5 if exactly one (u) late. This is same actual component law, not a separately substituted c probability.
+
+## c-late J0 plus bounded last-marker fees, using exactly me's scalar reserves
+
+The extra H factor in raw J0 amounts to a positive sum of actual elementary gap weights: each term size-biases one actual Gamma gap by +1. The reduced B cap bounds above therefore increase at most to old me bounds d≤5, y,z≤6, u≤8, and all caps remain genuine nested prefixes in each positive component. Apply me's scalar proof termwise to these tilted raw moments, with coefficients unchanged. The u→c extra fee at m=1 proved under the whole original H-weighted component gives an upper bound (2/5) times its genuine H-weighted volume; this is an expectation inequality on the same component and can be combined with the J0 term before decomposition into H monomials. No claim that this score bound holds after additionally selecting an individual H monomial.
+
+If physical U≥H, all u-late fees nonpositive, drop them. Only all-B early fee added is κ×56×E H, while me terminal/all-early coefficients were −109/2 or −63. Thus all-early reserve still −39/2 (x-first) or −21 (d-first). All me scalar slope and linear comparisons unaffected, and final negative constant still suffices.
+
+If physical U<H and m=1, the possible extra fee is bounded by κ(2/5)×48 times actual terminal-tail volume (48 is me all-lower I raw mass), at most12 x-first, 72/5 d-first. Since physical u rank≤3, every actual B cap rank≤3, hence after H size-bias each effective B rank≤4. Pay this one additional terminal reserve by weakening x-first J0 terminal coefficient −39 to −27. (Branch A d-cap scalar terminal coefficient is likewise −39.) Constant weakened as above −109/2→−39/2. The exact earlier moment ratios of me remain. We spell out the only slope modifications:
+
+* x-first with d-cap g: enlarge only positive W_xyz by X=min leaf cap as before. F_d new upper is (3/2)W_xyz−2V_YZ−9(V_Y+V_Z)−27u−39/2. Its u slope ≤(13/4)yz−4y−9z−27 by me's previous algebra, negative for y,z≤4: if y coefficient positive set y≤4 giving 4z−43<0; else drop y. Thus maximize at u=z. Same me bound gives at most (11/3)(V_Y+V_Z)−27z−39/2≤(77/3−27)z−39/2<0.
+* x-first with x-cap g: scale by positive3/4 as me; weakened F_x terminal coefficient −52→−36 and constant −218/3→−26. In actual size-bias shape component d,y,z≤4, so u slope after moment bound ≤[(4+2−8/3)(5/2)−12](y+z)−36<0, using E YZ≤(5/2)(y+z). Set u=max(d,z) as scalar upper. V_DYZ≤8V_YZ still true. If u=z, me bound leaves (20/9)(V_Y+V_Z)≤(140/9)u<36u. If u=d≥z, same ratio≤3 leaves4(V_Y+V_Z)≤24u<36u. Negative constant remains. Thus strict.
+* d-first with d-cap g: new terminal −42+72/5=−138/5<−27, new constant−21<−39/2. Other reserves no smaller than x-first d-cap weakened formula, so dominated by its strictly negative upper. If x-cap g, me d-first all coefficients were already nonpositive pointwise in actual ideal, except d-only impossible (x forced early). Added m=1 fee only changes all-lower reserve −42→−138/5<0 and all-early−63→−21<0, and all other u-late scores≤0. Strict.
+
+The weakened terminal comparison is used only on genuine physical U<H (actual word condition) and not by changing fixed original J. If u cap physical rank0 (u necessarily early) there is no u-late fee, and all-early bound handles it. No finite cap sign table. All original raw exterior word masses and actual c-early/c-late split retained, all fees use same-law conditional comparisons.
+
+Therefore original fixed J is nonpositive on every true retained word after actual restoration and integration, contradicting hypothesized a→first root, root strong direction, u→c all strong. This closes m1 original c-final across all four B orders, not placements with c before u. No source count until independent audit.
+
+# 1205mq — F03124 d-before-c revised unit score, fully scalar analytic c-early replacement
+
+Actual F graph, q0 m1, original fixed order x,d,c,y,z,u and ground support guards are those of mf/mp. Fix J=S_xd+S_dc+S_cy+S_yz once for the original order, each S_ab=3P(a<b)−2. This replaces the Bernstein certificate in Section 4 of mp, retaining its proven early slot/ideal formula and the c-late leaf-anchor Sections 1/2. Root 0330 pays the remaining c-late d-cap0; actual {y,z,d,c} antichain forces at least one cap0. No new source-grade or count claim before independent root/curator approval.
+
+## 1. True common scalar to be bounded
+Under actual c-early restoration, mp exact ideal coefficients and mh delete-x bound give upper
+F=(24/5+5q)V3+(6+18q)V_YZ−3V_DZ−18V_DY−56V_D+21V_Z−48V_Y−143u−213.
+The genuine reduced ranks satisfy d≤4, y,z≤5, u≤7, u≥max(d,y,z). V3,V_PQ,V_P denote true Gamma volumes of respectively three, two, one free preceding marks together with common terminal u. The late both-leaf score when x early has q≤1−3y/(2z) for y≤z positive, q≤−1/2 for y≥z. The x-late positive empty debt 8/5 V_all5 is paid by mh: after deleting x, conditional actual u,d and primitive gaps, independent truncated uniforms y,z give E min(y,z)≤M/3 with M larger leaf cap; the remaining true positive slot-volume polynomial has degree 4 and shape(M)≤5, so integrated delete ratio≤(5+4)/3=3. Thus debt≤24/5 V3; drop d-only negative. This may enlarge the score but retains original weights. No change of J on different physical cap orderings.
+
+True rank formulas (me/mk, from independent primitive Gamma increments) for positive p≤q'≤t≤u:
+V_p=p[u−(p−1)/2],
+R(p)=p²/6+p/2−2/3,
+V_pq'=p(V_q'+u−R(p)),
+V_pq't=p[(q'+1)(V_t+2u)−f(q')−g(p)],
+f(q')=q'^3/6+q'^2−7q'/6, g(p)=p³/12+p²/2+11p/12−3/2.
+Here R,f,g nonnegative for positive ranks; R(1)=f(1)=g(1)=0. V_p increasing on 1≤p≤u and concave in p. R and pR(p) convex on p≥1. V3≤(d+2)V_YZ by genuine terminal-slot deletion (ml). V_P≥0 and if any included cap =0 that volume is zero.
+
+## 2. Boundary ranks and y≥z
+If y or z rank0, V3=V_YZ=0 and positive 21V_Z≤105u<143u when u>0; −213 strict also u=0.
+
+If d=0, y≥z yields 6+18q≤−3 and 21V_Z−48V_Y≤0. If d=0 and 0<y≤z, put r=y/z, B=24−27r. If B≥0, V_YZ≤y(V_Z+u), V_Y≥rV_Z, By≤(16/3)z≤80/3 and By+21−48r≤21+72r−135r²≤153/5. If B<0 drop pair; the same final (weaker) upper holds. Thus F≤(153/5)V_Z+(80/3−143)u−213. For u≤5 use V_Z≤u(u+1)/2; convex quadratic maximum at endpoints0,5, both negative. For u≥5 use V_Z≤5(u−2); affine endpoints5,7 likewise negative.
+
+For positive d,y,z and y≥z, replace q by −1/2 since its multipliers nonnegative. V3≤(d+2)V_YZ, V_DY≥V_Y+u and V_DZ≥V_Z+u by increasing the rank of an actual free mark from 1 to d. Hence F≤C V_YZ−66V_Y+18V_Z−164u−56V_D−213, C=(23/10)(d+2)−3≤54/5. If C≤0 drop it; otherwise V_YZ≤z(V_Y+u), z≤5 and V_Z≤V_Y. Remaining positive terms are at most 6V_Y+54u≤84u<164u. Strict.
+
+## 3. Positive y≤z: three real ordering roles
+Fix the actual smaller-leaf rank s=y∈{1,2,3,4,5}. Upper q≤1−3s/10 follows z≤5. Write A=49/5−3s/2>0, B=24−27s/5; these are the resulting V3 and V_YZ coefficients. The next manipulations only enlarge the same scalar F. Whenever K_z multiplies V_z, replacing with [K_z]_+ V_min(5,u) is an upper; [h]_+=max(h,0). In all roles drop the nonpositive f,g term of V3, not any positive term.
+
+### Role I: s≤d≤z (s≤4)
+Insertion of the displayed exact V formulas gives
+F≤[K_z]_+ V_min(5,u)+K_d V_d+K_u u+K_0,
+K_z=A s(d+1)+B s−3d+21,
+K_d=−18s−56,
+K_u=2A s(d+1)+B s−3d−66s−143,
+K_0=−B sR(s)+3d R(d)+18sR(s)+24s(s−1)−213.
+At fixed u this envelope is convex in d on [s,min(4,u)]: first term positive part of affine times fixed positive constant; K_d negative times concave V_d; +3dR(d) convex and rest affine. Take d=s or d=min(4,u).
+
+For each fixed d endpoint (d=s or 4 with its actual u range), envelope convex in u on pieces u≤5 and u≥5, because V_min(5,u) is u(u+1)/2 or5(u−2), and remaining dependence affine. For the moving endpoint d=u≤4, K_z=k1 u+k0 with k1=As−3>0,k0=(A+B)s+21>0; K_u=l1 u+l0, l1=2As−3. V_d=V_min(5,u)=u(u+1)/2. The envelope second derivative is
+3 k1 u+k1+k0+K_d+2 l1+3u+3,
+positive and increasing. At u=s for s=1,2,3,4 respectively it is 283/10,503/5,1489/10,731/5. Therefore moving endpoint convex too. It suffices to use u endpoints s,4,5,7 with the valid d endpoints above.
+
+### Role II: s≤z≤d (s≤4)
+The triple now has middle z and last d. Dropping only its negative f,g part, exact single and paired reserves give
+F≤K_d V_d+K_z V_z+K_u u+K_0,
+K_d=A s(z+1)−3z−18s−56,
+K_z=B s+21,
+K_u=2A s(z+1)−3z+B s−66s−143,
+K_0=3zR(z)−B sR(s)+18sR(s)+24s(s−1)−213.
+K_d<0 throughout z∈[s,4]: slope As−3>0, and at z=4 for s=1,2,3,4 its values are −89/2,−36,−85/2,−64. Since d≥z, V_d≥V_z, so
+F≤[K_d+K_z]_+ z u+K_u u+K_0.
+At fixed u this envelope convex in z on [s,min(4,u)]: K_d+K_z=k1 z+k0 with positive slope, z[k1 z+k0]_+ convex for z≥0 (nonnegative quadratic second derivative on positive branch, derivative upward at kink); +3zR(z) convex, remaining terms affine. Take z=s or min(4,u). For fixed z upper is affine in u. For moving z=u≤4, the first term u²[k1u+k0]_+ is convex: on positive region its second derivative 6k1u+2k0≥4k1u≥0, upward kink; the K_u u term has positive quadratic coefficient 2As−3 and the cubic 3uR(u) is convex. Thus take u endpoints s,4,7.
+
+### Role III: d≤s≤z (s≤5)
+Dropping only negative A d(f(s)+g(d)) gives
+F≤[K_z]_+ V_min(5,u)+(−18d−48)V_s−56V_d+K_u u+K_0,
+K_z=A d(s+1)+B s−3d+21,
+K_u=2A d(s+1)+B s−21d−143,
+K_0=21dR(d)−B sR(s)−213.
+At fixed u convex in d on [1,min(s,4)], as positive-part affine, negative concave V_d, positive convex dR(d), and other affine terms. Endpoints d=1,min(s,4) do not depend on u. For each, convex in u≤5 or u≥5 by same rank-cap expression. Take u endpoints s,5,7.
+
+### Exact arithmetic of the three envelopes
+The endpoints are only those from the preceding analytic convexity, not any enumeration of native caps or coefficient signs. To make scalar arithmetic readily checkable, the maxima of the explicit endpoint formulas are below; each bracket records maximizing u and d (or z for II). The bounds are deliberately loose: all are strictly <0.
+s | I | II | III
+1 | −394 (1,1) | −1866/5 (1,1) | −394 (1,1)
+2 | −2093/5 (7,4) | −2117/5 (4,4) | −2507/5 (7,2)
+3 | −613 (4,4) | −2874/5 (3,3) | −3204/5 (3,3)
+4 | −991 (4,4) | −657 (4,4) | −991 (4,4)
+5 | empty | empty | −1898 (5,1).
+These involve only the five true smaller-leaf ranks and ordinary endpoint substitution into three continuous convex functions. No per-cap/profile permutation or marking-specific coefficient verification bears the sign.
+
+Consequently F<0 for every truly possible c-early restored outer law, without the mp Bernstein certificate. Together with the same fixed J leaf-anchor c-late proof mp and root's d0 c-late proof 0330, the entire original x,d,c,y,z,u strong order (035124) is contradicted under true q0 m1 F. No scope credit until root and independent curator approve this common-law OR.
+
+# F c-before-d, physical u late, raw c cap K0: fixed unit path proof
+
+Actual graph diamond x<y,z<u and d<u, x∥d, y∥z, a∥B, b below B, sole true zero c above a,b incomparable all B. Original fixed strong x→c→d→y→z→u; use SAME J=S_xc+S_cd+S_dy+S_yz. Freeze actual full retained C′ word and actual physical position of common mandatory B terminal u, in the branch where u is AFTER first C′. All four lower B labels truly before u, so real weak slot caps are truncated by actual u. If inserting u into retained exterior changes slot numbering, any B cap is not enlarged (u is actual successor of every lower B); c cap can enlarge by at most1 (actual u incomparable). True transformed caps x≤Y,Z≤5, H=cap d≤4,K=cap c≤5. First C′ stays first; actual a may insert only before first C′ or c. In K0, c always initial. Full conditional law has exactly same rank restoration as 1205mf, with top u fixed late and not a first-gap mark. Actual full weights preserved, no new count.
+
+Freeze physical branch x,y,z slots as sorted s0≤s≤t with root first. The two literal leaf orders are forward (y first, z second) and reverse (z first, y second). Paired exactly when t≤min(Y,Z), both true feasible; if Y≤Z, unpaired forward when s≤Y<t≤Z, no unpaired reverse; if Y≥Z, unpaired reverse when s≤Z<t≤Y. This exhausts genuine literal order placements including same-slot ties. Let k=#branch initial, r=literal rank y (1 forward,2 reverse); S_yz per actual extension is σ=1 forward,−2 reverse. c always initial, d may initial or late H. Write B=H+#noninitial branch slots≤H, P_r=#d late holes before literal y (0 if y initial). By real rank count, when c,d both initial, signed raw J constants E_{k,r} for k0,1,2,3 respectively:
+forward −4,18,21,17;
+reverse −19,−36,−63,−163.
+Derivation: insert d at each position j0..k in initial branch prefix, then c at each position i0..k+1 among those labels; a has i+2 actual positions. Use literal Sxc,Scd,Sdy,Syz (if x/y late, initial mark necessarily before). These tiny intrinsic rank counts (max 5 marked initial labels) can also be obtained by arithmetic sums; not a cap class sign table. When c initial and d tail, c actual rank weight W_k=(k+1)(k+4)/2, Sxc total W_k−6 (includes k0 where x late). Scd always favorable. Hence exact tail total
+ B(σ W_k−6)+3W_k P_r.
+This sums actual a positions and d same-slot rank holes. No assumption about relative leaf cap sizes across exterior words.
+
+## Paired and reverse-only placements
+For k0, paired E−23 and tail −14B+6(P1+P2)≤−2B, so negative. Reverse-only k0 E−19 and tail−10B+6P2≤−4B. For k1 reverse-only E−36 and tail−16B+15P2≤−B. For k2 reverse-only E−63 and tail−24B+27P2≤3B, so strict since B≤5. k3 reverse-only negative as both leaves initial. Thus wholly ignore unpaired reverse; paired k0 nonpositive safely ignored.
+
+For paired k1 (root x initial, both leaves late s,t≥1), P1=min(H,s), P2=min(H,t)+1_{s≤H}, B=H+1_{s≤H}+1_{t≤H}. Hence exact paired
+ −18−17H+15(min(H,s)+min(H,t))−2·1_{s≤H}−17·1_{t≤H}.
+Paired k2 (root + first leaf initial, later leaf t>0): B=H+1_{t≤H}, P1=0,P2=min(H,t), exact
+ −42−21(H+1_{t≤H})+27 min(H,t).
+Paired all initial k3 gives −146−26H. For t>0 pair the actual s=0 donor with all s=1..t at x slot0. Every s≤t within paired cap L=min(Y,Z) is legal, any root cap≥0, so these complete sums are actual. (Other x slots are k0 paired nonpositive already.) The sum over s=0..t gives
+ if t≤H: Q(t)=−63−21H+(−5/2−17H)t+(45/2)t²;
+ if t>H: Q(t)=−42−(13/2)H+(11/2)H²+(t−H)(13H−18).
+Both from summing affine s terms. First convex quadratic ≤−63 on 1≤t≤H≤4 (endpoints t1, tH). For t>H, H1 yields −43−5(t−1)≤−48; H2 yields −33+8(t−2)≤−9 through t5; H3 gives −12+21(t−3), values9,30 at t4,5; H4 gives20+34(t−4), value54 at5. If Y≥Z, this completes all paired debt (max54 or39) paid by true paired t0 reserve146+26H, plus reverse-only placements. No unpaired forward.
+
+## Forward-only Y<Z, all genuine debts paid by paired prefix
+Here Y≤4, Z≤5. Each t>Y has s0≤s≤Y. For s=0 (k2) root and y initial, z late, forward J=21+3B≤24+3H. For s≥1, x0 k1, forward
+ Q1=18−H−1_{s≤H}−1_{t≤H}+15 min(H,s).
+For x≥1 (k0), d-hole before y count P1=min(H,s)+1_{x≤H}; B=H+1_{x≤H}+1_{s≤H}+1_{t≤H}. Thus forward J=−4−4H−4I_s−4I_t+6min(H,s)+2I_x. If s≤H, upper 6s−4H−6 (drop −4I_t), and x≤s, so positive root-late debt at most s(6s−4H−6)_+, zero except H4,s4 which gives8. If s>H, upper2H−2 and at most s root positions. The x0 row and nonnegative-root clipping give exact common upper per actual t>Y:
+ D≤24+3H + m(17−H)+(15/2)m(m+1)+8·1[H=Y=4]
+      +(Y−H)_+(18+14H)+(2H−2)Σ_(s=H+1)^Y s,
+where m=min(Y,H), omitting empty sum. (If Y≤H, last two terms0.) All signs bound same actual word, use only positive enlargements. At most Z−Y≤5−Y such t; charge to **all paired x0 prefix rows t=0..Y**, disjoint from every forward-only source. Lower reserve from that true paired prefix is 146+26H+63 min(Y,H), with t>H contributions as Q(t) above (subtract only positive row debts, or keep additional negative reserves).
+
+If Y≤H, total reserve minus (5−Y)D ≥
+ 26+11H+(−71/2+8H)Y−(13+H)Y²+(15/2)Y³
+ −8(5−Y)·1[H=Y=4].
+Coefficient of H is 11+8Y−Y²>0 on Y0..4. For Y0 positive. For integer Y≥1 minimize at H=Y. Polynomial becomes 26−49Y/2−5Y²+13Y³/2. At Y1 =3; write Y=1+r, r≥1, gives 3−15r+29r²/2+13r³/2≥3+6r>0, and extra8 at Y4 safe (the displayed polynomial at4 equals264). Thus strict without any cap scan.
+
+If Y>H, only H1/2/3 possible. H1 true paired t>1 gives additional reserve at least48 each; total ≥187+48Y. D total ≤(5−Y)(26+32Y), difference57−86Y+32Y² increasing on Y≥2, value13 at2. H2 Y≥3 reserve≥324, D total=(5−Y)(Y²+47Y+7) decreasing Y≥3, max314 at3, strict. H3 Y4 reserve≥224+189−9=404, D≤241. All these are uniform scalar interval inequalities and actual rank counts; no profile signs.
+
+Therefore all actual K0,H including H0 limit (handled in separate H0 proof) with u physically late and H>0 are strictly negative under SAME original J. All paired donors consumed only once by their actual prefix; no reuse of k2/k3 donor calculations from other H/K guards. Proof uses actual leaf cap order as a **rank envelope only**, not changing original y→z or global J. This is a completed conditional guard, pending other K>0 cases and u physically early. No source grade count.
+
+# F final c-before-d original unit path, complete actual proof
+Graph F canonical541206, x<y,z<u, d<u, a incomparable all B, b below B, unique true zero c above a,b and incomparable five B. Original fixed x→c→d→y→z→u, q0. Use SAME J=S_xc+S_cd+S_dy+S_yz across all actual exterior words. This closes c-before-d only, disjoint 1205 d-before-c branch. No historical denominator or source count.
+
+## Genuine common top partition
+Freeze actual full retained C′ word. If u physically before first retained C′, then every B (x,y,z,d,u) initial by actual relations. Eight genuine B linear words; restore c initial at rank-before j=0..5 with a weight j+2. Raw signed sum for J over all eight words/all c slots is −237; direct literal rule gives this from each word (x/c,c/d score by c rank, d/y,y/z literal); if c physically late there are seven a slots, every B before c so Sxc+Scd=−1, and intrinsic eight-word sums for Sdy and Syz are −1 and −4 respectively, giving 7(−8−1−4)=−91 per actual late c hole. Strict. Empty C′ all marks initial.
+
+If actual u late, freeze its actual position in retained exterior as a true separator. Every lower B must precede u, so their raw cap ranks cannot increase (new separator is actual successor); actual x≤Y,Z≤5, H=cap d≤4. c incomparable u, so its raw cap K≤5 (at most +1 versus original≤4). a incomparable u but u late does not truncate actual first gap; a exact restoration unchanged, as in1205mf. First C′ remains first true common separator. Actual {y,z,d,c} true antichain4, first retained C′ above at least one; hence H,K>0 imply leaf y or z actual cap0, and every actual physical branch x,y,z word then has k≥2 initial names. No fake min-cap or reweighting.
+
+For every genuine fixed branch slot tuple s0≤s≤t, pair actual forward/reverse leaf literal orders exactly if t≤min(Y,Z); otherwise if Y<Z only forward may occur s≤Y<t≤Z, if Y>Z only reverse s≤Z<t≤Y. Let r=literal rank of y (1 forward,2 reverse), σ=Syz=1 or−2, k=#branch initial. K0,H>0 completed separately in1951 w4_A1B6_complement_F_c_before_d_unit_path_true_late_top_Kzero_rank_donor_1951.md, SAME J; rest below.
+
+## Exact actual rank flags, k≥2
+A=number actual c late expanded holes, B=d late expanded holes. Both are prefixes of same true ordered hole list; Z0=AB+min(A,B), L=Σ_(j=1)^B min(A,j) counts c<d, R=Z0−L counts d<c. P=actual d late holes before literal second leaf when k2 (P≤B). True A≤K+1,B≤H+1 for k2; when k3 A=K,B=H. Actual a weight if both late is k+2. For both initial, literal restore d in positions0..k, then c in positions0..k+1; true a rank weight rank-before-c+2. For k0,1,2,3 the exact signed J totals E_{k,r}:
+forward −4,18,21,17; reverse −19,−36,−63,−163.
+These tiny intrinsic rank flags are the exact common formulas (as1951). For one c early/d tail, signed coefficient B(σ W_k−6)+3W_k P_r, W_k=(k+1)(k+4)/2,P_r=#d tail holes before y. For d early/c tail and x initial, if y late coefficient (k+3)σ(k+1)A; if y initial rank r coefficient (k+3)[(σ−3)(k+1)+3(r+1)]A. For x late k0, d sole initial, c tail term3(σ A−3Q), Q=#c tail holes before root. These are direct c-slot sums and true fixed score. For both late k≥1 term (k+2)[(σ−3)Z0+3L+3(A P_r+min(A,P_r))], because x<c always, c<d contributes L, d<y contributes indicated first-prefix joint count. If y early P_r=0. 
+
+For k2, paired raw exact E−42, one-tail terms −21B+27P−30A, both-tail 4[−7Z0+6L+3(AP+min(A,P))]. Upper (P≤B)
+ −42+6B−30A+8Z0−24R.
+If A≤B, Z0=A(B+1),R=A(A+1)/2; bound −42+6B+A(8B−34)−12A²≤−12+6A−12A²<0 (B≤5). If A≥B, bound −42+2B−30A−16AB+12B²<0. Reverse-only k2 exact analogous upper −63+3B−30A+4Z0−12R, strictly negative by A≤B (−63+3B+A(4B−32)−6A²) or A≥B (−63+B−30A−8AB+6B²). k3 both leaf orders necessarily legal (all initial, no unpaired), aggregate exactly
+ −146−26H−78K−5(HK+min(H,K))−30 R(H,K).
+All negative.
+
+Forward-only k2 (x,y initial, z late t>Y) has exact J=21+3B+4Z0−12R. Move z to0 in same actual exterior, true paired k3 donor (both legal initial leaf orders), at most5 preimages. For H,K>0: if K>H then A≥B and each positive debt≤21, paid by146 baseline. If 1≤K≤H≤4, opposite A≥B still≤21; for A≤B upper 21+3B+A(4B−2)−6A² ≤26+7H+4HK+2K−6K² because A∈{K,K+1},B≤H+1. The bound ≥21 on that parameter range. Five such debts vs actual k3 reserve (here K≤H gives R0=K(K+1)/2) leave reserve
+ 16−9H+88K−15HK+45K²≥−20+28K+45K²>0.
+This completes H,K>0 genuine width-forced k≥2. If H0, handle all k simultaneously below; if K0,H>0,1951 already accounts all k. Thus no donor reused across guarded proofs.
+
+## H=0, any K: actual paired/u-late rank donors
+d always initial. Only c initial (E) or c tail (above one-tail formula).
+
+k0: paired E−23 and tail−3A−18Q, reverse-only E−19 and tail−6A−9Q, both negative. Forward-only E−4+3A−9Q may positive.
+k1: paired −18−8A, reverse-only −36−16A; forward-only 18+8A.
+k2: paired −42−30A (forward member21, reverse−63−30A), reverse-only negative, forward-only21. k3 actual paired reserve146+78K.
+If Y≥Z, reverse-only and all paired negative, done. Otherwise Y<Z. Each forward-only k2 source z>Y≤4 (x,y initial) debt21; all at most5 paid by true paired k3 donor, leaves reserve≥41+78K.
+
+For forward-only k1 and k0, fix true early root or late root as applicable, and physical y slot s∈[1,Y]. Sources have z slot t∈[Y+1,Z], count N≤5−Y. Let A'=K+1_{s≤K}, m=#{these t≤K}≤(K−Y)_+. Then k1 (x initial) debt total exactly N(18+8A')+8m. Actual paired k2 donor slots (0,0,s), i.e. leaf at0 and other at s in both orders, is legal Y,Z≥s; reserve42+30A'. Also genuine paired k1 tie donor (0,s,s) reserve18+8(A'+1_{s≤K}); legal both leaf orders. These assigned donors unique for each s, disjoint from paired k3 and all source tuples. Sum reserve60+38A'+8I where I=1_{s≤K}.
+
+k0 (x late) c-hole Q=min(K,x) because root first branch name, A=K+1_{x≤K}+I+1_{t≤K}. If x>K all A=K,Q=K and score−4−6K<0. If x≤K, forward score 3A'−1+3·1_{t≤K}−9x. Only x1 (upper3A'−7) or x2 (upper3A'−16) can positive since A'≤6; x≥3 negative. Actual x cap and ordering only shrink these sources.
+If N≤3, after k1 debt remaining reserve ≥6+14A'−8m. For A'≤2 no k0 debt and reserve positive since m≤A'. For A'≥3, k0 debt ≤3(3A'−7+2)=9A'−15 (second positive part≤2), reserve ≥14A'−18 using m≤3, difference≥5A'−3>0.
+If N4, necessarily Y1,Z5,s1, one exceptional group and x≤1 specifically. K0: A'=0,m=0,I0, k1 debt72 vs assigned60 leaves12, no k0 source; true paired k3 surplus≥41 covers. K≥1: A'=K+1,I1,m≤A'−2. Additional k0 debt ≤4(3A'−10)_+ +3m. Total excess over designated k2/tie donors ≤4−6A'+11m+4(3A'−10)_+ ≤5A'−18+4(3A'−10)_+≤44 on A'≤6. Paired k3 surplus≥41+78K≥119 covers this sole exceptional group. This leaves strict reserve. Actual yields neither duplicate donor nor any conditional score switch. All H0 covered.
+
+Hence actual c-before-d original branch complete strict under fixed unit J, with1951 K0,H>0, this H0 and H,K>0 proof, and u physically early. All rank sums elementary, no cap-profile signs. Independent audit and root grading pending.
+
+# F final original x→c→d→y→z→u unit path 1951+1952 independent FULL PASS
+Sources w4_A1B6_complement_F_c_before_d_unit_path_true_late_top_Kzero_rank_donor_1951.md and w4_A1B6_complement_F_c_before_d_unit_path_FULL_actual_top_and_Hguards_1952.md. Same globally fixed J=Sxc+Scd+Sdy+Syz, all original directions. Actual graph x<y,z<u,d<u, zero c above a,b incomparable B. Actual u physically late: freeze its position as additional separator; every lower B predecessor must precede u, so raw cap cannot enlarge, c cap may enlarge by one (incomparable u), first C′ unchanged and actual a rank truncation unchanged. Actual antichain {y,z,d,c} first C′ support gate means H,K>0 implies y or z cap0, hence branch k≥2. No false exterior-law substitution. u physically early implies all B early; independent exact eight B literal words give c-initial weighted sum−237, c-late pair sums Sdy−1,Syz−4,Sxc+Scd−1 per word, weight7 total−91 per actual c hole.
+
+Independent exact literal reconstruction for u-late all40 valid x,y,z,d,c words and actual branch order/weak ranks, c/d all four physical status combinations, a restoration V=2+min(n0,rank-before c). Every displayed E_k,r and one-tail/both-tail raw formula used by either source exactly matched, including same-slot target/d/c orders (diagnostic literal identity replay, not bearing cap sign). For paired y,z literal roles, actual same branch slots legal if t≤min(Y,Z); unpaired when short deadline excludes other order. No direction changed.
+
+1951 K0,H>0: paired k0 and reverse-only negative by exact flags (k2 reverse upper−63+3B, B≤5). Paired k1 exact −18−17H+15(min(H,s)+min(H,t))−2I_s−17I_t; paired k2 donor −42−21(H+I_t)+27min(H,t). Sum true available s0..t at x0 gives Q(t≤H)=−63−21H+(−5/2−17H)t+(45/2)t², Q(t>H)=−42−(13/2)H+(11/2)H²+(t−H)(13H−18), independently expanded. Convex t≤H endpoints≤−63; t>H H1/2 negative through5,H3 debt9/30,H4 debt54, paid by all-initial actual paired reserve146+26H when no forward-only. Forward-only Y<Z: exact k2≤24+3H, k1 x0 score18−H−I_s−I_t+15min(H,s), k0 x late score−4−4H−4I_s−4I_t+6min+2I_x. If s≤H, only H=s4 may positive, max root-late 8. If s>H positive count≤s(2H−2). Summing yields exact D expression. Charge ≤5−Y such actual t to same paired x0 prefix t≤Y. Y≤H reserve lower minus debt expands exactly printed cubic; coefficient H=11+8Y−Y²>0, minimize H=Y, scalar polynomial atY1=3 and shift r≥1 gives3−15r+29r²/2+13r³/2≥3+6r, exceptional Y4 extra8 paid264. Y>H: H1 paired reserve≥187+48Y, debt≤(5−Y)(26+32Y), difference increasing positive atY2=13. H2 reserve324, debt=(5−Y)(Y²+47Y+7) decreasing Y≥3,max314. H3 Y4 reserve404 vs241. All analytic actual prefixes, no donor reuse.
+
+1952 H,K>0: actual k2 paired E−42 and one-tail−21B+27P−30A, both-tail exact4[-7Z0+6L+3(AP+min(A,P))], P≤B gives−42+6B−30A+8Z0−24R. Substituting true nested hole counts for A≤B or A≥B yields printed strict bounds. Reverse-only k2 similarly strictly negative. k3 all-initial paired reserve146+26H+78K+5(HK+min(H,K))+30R(H,K) exact. Forward-only k2 exact J21+3B+4Z0−12R; when K>H A≥B gives≤21. When K≤H, bound26+7H+4HK+2K−6K² from A=K/K+1,B≤H+1 valid (≥21), at most5 actual preimages by moving later leaf to0, same paired k3 donor. Remaining reserve16−9H+88K−15HK+45K²≥−20+28K+45K²>0. No cross-guard reuse.
+
+1952 H0: all exact paired/reverse k0/k1/k2 scores and k3 reserve146+78K pass. Forward-only k2 at most5 debts21 paid k3 leaving41+78K. Each actual s≤Y paired k2 donor (0,0,s) and true k1 tie (0,s,s) combined60+38A'+8I where A'=K+I,I=1_{s≤K}. Source k1 debt N(18+8A')+8m with N≤5−Y,m=#{t>Y≤K}. k0 root x>K negative; x≤K score3A'−1+3I_t−9x, only x1/2 can positive. If N≤3 reserve after k1≥6+14A'−8m; for A'≤2 k0 negative, else k0 debt≤9A'−15 while reserve≥14A'−18. Exceptional N4 only Y1,Z5,s1 and x≤1; K0 deficit12 paid k3≥41; K≥1 exact combined excess≤4−6A'+11m+4(3A'−10)_+≤5A'−18+4(3A'−10)_+≤44, k3 surplus≥119. One exceptional group only, all real paired donors distinct. All H,K OR strict same J.
+
+Both final source proofs mathematical coefficient-free FULL PASS, with actual u-early/late partition and true rank donor guards exhaustive. No historical source grade/count changed by auditor.
+
+# F03124 1205mq direct c-early role envelope independent FULL PASS
+Source w4_A1B6_complement_F_03124_d_before_c_unit_price_c_early_analytic_role_envelope_1205mq.md. Same actual F and fixed J=Sxd+Sdc+Scy+Syz. Earlier independent audit F03124_unit_price_0330_1205mp_independent_literal_Gamma_Bernstein_audit_1755 already establishes exact common early scalar F, both-late q bound, actual positive Gamma delete-x ratio3, strict c-late all anchors. Here review direct replacement of coefficient-bearing mp.
+
+Sharper deletion V3≤(d+2)V_YZ valid independently by source1205ml: fix each true remaining tail literal weak word y,z,u and slots, inserting actual d before mandatory common terminal u can use at most d raw positive holes plus at most two increments from existing nonterminal y,z labels (u never precedes d). Each literal weak assignment integrated Exp(1) simplex exactly1; summing true counts yields d+2. No arbitrary cap enlargement. All rank volumes true.
+Boundary zero ranks/d0 already checked earlier. Positive y≥z, q≤−1/2, V_DY≥V_Y+u and V_DZ≥V_Z+u by monotone actual cap d≥1 and exact V_1,p=V_p+u. Hence F≤[(23/10)(d+2)−3] V_YZ−66V_Y+18V_Z−164u−56V_D−213. Positive coefficient max54/5, use V_YZ≤z(V_Y+u), z≤5 and V_Z≤V_Y leaves≤6V_Y+54u≤84u, strict.
+
+For positive y≤z, fix s=y integer≤5, q≤1−3s/10, so A=49/5−3s/2>0,B=24−27s/5. Independently substitute exact V1/V2/V3 formulas and discard only negative f,g term. All coefficients K_z,K_d,K_u,K0 in Roles I,II,III exactly match author. Role I fixed-u convex in d as stated: positive-part affine term, negative concave V_d, positive cubic 3dR(d), remaining affine. Fixed endpoint d=s or4, piecewise u convex separated at5. Moving d=u≤4 K_z positive affine; exact second derivative3k1u+k1+k0+K_d+2l1+3u+3 increasing positive, values at u=s exactly283/10,503/5,1489/10,731/5. Role II K_d affine increasing z, endpoint z4 values−89/2,−36,−85/2,−64, so replace V_d≥V_z legitimate. z[K_d+K_z]_+ convex, upward derivative jump at kink; moving z=u term u²[k1u+k0]_+ has second derivative≥4k1u on active branch and upward kink. K_u u positive quadratic and 3uR(u) convex. Role III all d endpoint bounds independent u and fixed-u convex, u pieces similarly. Thus all continuous endpoint reductions valid, no cap-profile scan.
+Independently evaluated the explicit scalar endpoints, all maxima same as manuscript: for s1 roles I −394,II −1866/5,III−394; s2 −2093/5,−2117/5,−2507/5; s3−613,−2874/5,−3204/5; s4−991,−657,−991; s5 only III−1898. These are simple substitutions into three analytic convex functions after proof, not Bernstein or grammar sign verification. Derivative/coefficient algebra independently checked.
+Therefore mq c-early analytic strict, entirely removes mp bearing Bernstein. Combined same original J c-late 0330+mp leaf anchors already independent PASS; full original F03124 x,d,c,y,z,u branch coefficient-free direct-paper mathematical PASS. No historical source grade/count changed by auditor.
+
+# F03124 unit fixed price 0330/1205mp independent mathematical audit
+Actual F x<y,z<u, d<u, solezero c above a,b free B, true retained C′ all above a,b. Original x→d→c→y→z→u. Unit J=Sxd+Sdc+Scy+Syz, same original globally fixed directions. Source root_F03124_d_before_c_unit_price_dcap0_late_rank_reserve_0330.md and w4_A1B6_complement_F_03124_d_before_c_unit_price_leaf_anchor_and_c_early_continuous_certificate_1205mp.md.
+Mathematical FULL PASS both; c-late analytic strict, c-early structured shared coefficient certificate NOT yet strict due bearing Bernstein finite arithmetic. No source grade/count.
+
+## c-late
+Independent exact reconstruction of all48 literal B+c words, actual weak slots with both c/u tie orders, actual a multiplicity n0+2 when c late, raw J. All 0330 formulas for dcap0 x early and x late exact, and 1205mp leaf-y/leaf-z anchor formulas exact, zero mismatches (diagnostic identity replay, no profile sign proof).
+0330 S2(Y,Z)=Y(2Z−3Y−1)/2 if Y≤Z, otherwise Z(3Z−4Y−1)/2 from true same-hole ties. Exact x-early F formula and x-late residual 3[S2(Y_k,Z_k)−3(C_k Z_k+min(C_k,L_k))] verified. E0 and z<p negatives correct. Both leaves positive p≥2 via scalar quadratic maxima128²/48−426−60<0 and endpoint Z6. p1 exact two real v1 literal scores−129,−137 give reserve266; v2..4 no positive by convex endpoints Z2,5; v5..7 each≤69, total207<266, actual cap prefix ensures tie donors present if later debt. x-late if Y<Z sum positive S2 ≤(Z−1)^2 Z/8<3(Z+1) for Z≤6, actual first x slot has C,L≥1 when Q>0, gives stated negative payment. All-early u aggregate−70 exact.
+mp width gate {y,z,d,c} actual four-antichain, first real C′ must support among them; c positive implies leaf x-cap0 or dcap0. Leaf y0 raw F=(4A−8B)Z+4min(D,Z)−12min(B,G)−35B−5A−60; all scalar cases valid. In exceptional d3,p4, positive≤9 only Z6,v≥5, at most27 paid unchanged−70 donor. Leaf z0 F as printed; E>0 gives C=p,A≤p,E≤6−p and 4AE<45p, all other terms negative. Thus genuine c-late complete strict same J.
+
+## c-early exact raw bound
+Independent actual intrinsic early ideal LE plus c slot j with raw V=j+1 (1-based B-relative) counts reproduce table exactly: empty base0 +2q≤8/5, x-only5q, d-only−6+5q≤−2, xy−3,xz−18,xyz−56,xd6+18q, xdy21,xdz−48,all lower−143,all B−213. Empty both x,d late Sxd upper+1. True y/z conditional comparison bound: same actual u floor and x lower, if y shorter and x early then q=1−(3/2)min(Ycap,u)/min(Zcap,u)≤1−(3/2)physical prefix ratio; if y longer q≤−1/2. If x late, condition u,d, x density ∝(Y−x)(Z−x) truncated actual x cap, monotone comparison upper via relaxing x cap to Y gives q≤1−Y/(Z−Y/3)≤1−Y/Z. For true nested prefix shorter/larger rank y≤z, condition longer total and actual internal proportions within each subprefix; ratio variable Beta(y,z−y), all actual cap lengths nondecreasing in ratio (shorter subprefix r times total, intervening r+(1−r)θ times total, later unchanged). All actual raw tail volume nondecreasing in caps, so true conditional expectation ratio≥y/z by scalar monotone tilt; actual truncated ratio≥prefix ratio. Hence q≤4/5 x-late (positive ranks y≥1,z≤5), q≤1−(3/2)y/z x-early. If y=z ratio1 exact. No local pair choice.
+Empty delete-x ratio≤3 independently: under true fixed u,d, leaf truncated caps A≤B, extra x volume≤A²B/2−A³/6, divided by AB≤B/3 (3r−r²≤2). Thus raw W_all≤E[longer physical leaf cap × V_DYZ]/3, true degree4 positive Gamma monomial tilt bounds ratio≤(5+4)/3=3. Empty 8/5 donor charge24/5 V3 valid. All other exact raw terms yield printed shared F. Leaf rank0 and d0 analytic bounds verified: d0 y≤z V_Y≥r V_Z, V_YZ≤y(V_Z+u), quadratic scalar maxima By≤80/3 and By+21−48r≤153/5; terminal split u≤5/u≥5 convex/affine endpoint negative. y≥z d0 direct. 
+
+Old coefficient verification omitted; see separate direct mq audit.
+
+
+# F final original x→d→c→y→z, revised UNIT price: d-cap0 and c physically late
+Actual diamond+isolated lower d under common top u. True fixed J=Sxd+Sdc+Scy+Syz (δ=1, supersedes old δ3/8 candidate for full-source target). Real retained C′ word, actual d raw cap0 (d always initial). True c late physical slot p≤4, u late positive slot v≤7; raw y,z≤5, x≤min(y,z,4). Actual a rank is n+2 for B initial count n, c late. For c<u literal order (v≥p includes tie), define C=min(y,p), E=max(0,min(y,v)−p+1), L=min(z,p), G=max(0,min(z,v)−p+1), total Y=C+E,Z=L+G. For u<c literal order (v≤p, includes OTHER tie), C=Y=min(y,v),L=Z=min(z,v),E=G=0. True hole order before u, partition at c. Let S2(Y,Z) be exact unnormalized signed y→z score on two free actual marks with inclusive holes: if Y≤Z, S2=Y(2Z−3Y−1)/2; if Y≥Z, S2=Z(3Z−4Y−1)/2. This follows via N2=YZ+min(Y,Z), signed skew wins−losses Y(Z−Y) or −Z(Y−Z), genuine same-hole tie multiplicity.
+
+## x physically initial
+From actual mo literal formula with d0, unit δ1, exact combined signed score over all actual early y/z choices at fixed c,u:
+F=12(E−C)Z+12[min(E,G)−min(C,L)]−45C−60+8S2(Y,Z).
+(Direct mo cancellation F0+F1, no invented profiles.)
+If u<c or y<p (E=0,C=Y), F<0: when Y≤Z, −12YZ+8S2=−4YZ−12Y²−4Y≤0; Y≥Z S2≤0. If c<u,y≥p but z<p, Z=L<p<Y, then use Y≥Z formula and E=Y−p, min(E,G)=0; the combined term ≤−4YZ+12Z²−24pZ−4Z<0 unless Z0, minus constant strict.
+Otherwise y,z≥p and Y,Z≥p+1, C=L=p. For Y≤Z,
+F=(20Y−24p)Z−12Y²+8Y−69p−60.
+For Y≥Z,
+F=−4YZ+12Z²+(8−24p)Z−69p−60.
+For p≥2, Y≤Z≤6: if Z coefficient nonpositive then all terms negative because Y≥1; else replace Z≤6, giving −12Y²+128Y−213p−60<0 via continuous maximum128²/48−426−60<0. If Y≥Z, upper8Z²+(8−24p)Z−69p−60 <0 by convex endpoints Z0,6, p≥2.
+For p1 and y,z≥1, at actual v1, c<u tie, Y=Z=2 and F=−129. At opposite u<c tie v1, Y=Z=1,C=L=1, F=−137. Each actual v2..4 c<u has Y,Z≤5: for Y≤Z, quadratic maximum in Y gives (20Z+8)²/48−24Z−129≤−6 on Z∈[2,5] (convex endpoint check), and Y≥Z gives≤8Z²−16Z−129<0. At v5..7, Y,Z≤6, F≤69: Y≤Z coefficient negative means F<0; else Z≤6 gives max128²/48−273<69. Y≥Z gives≤63 by endpoint Z6. Hence all possible later positive debt≤207, covered already by the two real tie orders at v1 (−266). Actual u cap V may truncate v positive rows but if any later exists v1 both words genuine. If no y or z positive, handled separate above. If V0 no late u sector.
+
+## x physically late
+Only d is initial, a weight3. Freeze actual literal x hole ordinal k in ordered available holes before u (includes split at c if c<u), true cap gives k=1..Q where Q≤min(Y,Z) and either Q0 or prefix includes k1. Then y,z must follow x: actual residual hole counts Y_k=Y−k+1,Z_k=Z−k+1; before c counts C_k=(C−k+1)_+,L_k=(L−k+1)_+. For x late, Sxd=−2,Sdc=1, so base =−3 when y<c, otherwise0. All three actual rank multiplicities included by exact late-x score
+3[S2(Y_k,Z_k)−3(C_k Z_k+min(C_k,L_k))].
+This follows y-before-c with independent z assignment, identical-hole tie extra only if z also before c. When Y≥Z, S2≤0, so every term nonpositive. If Y<Z, let d=Z−Y≥1. Sum only positive S2 upper over k≤Q (equivalently residual h=Y−k+1) ≤Σ_{h=1}^Y h(d−1) = (Z−Y−1)Y(Y+1)/2 ≤(Z−1)^2 Z/8 by Y(Z−1−Y)≤(Z−1)^2/4, Y+1≤Z. For Z≤6 this is <3(Z+1): (Z−1)^2 Z/(Z+1)≤25·6/7<24. If Q>0, actual x first hole k1 legal, y,z raw caps positive; both C,L≥1 in either actual c/u order. Its negative base alone ≥3(Z+1), paying all positive S2; all other negative base ignored. Thus x-late entire actual k sum nonpositive, strict if Q>0. No local price changes.
+
+Finally u physically early implies all B early; literal exact donor per c positive slot −42−28=−70, genuine and unused. Thus each actual c late slot p strict after summing physical u ranks and x status, same unit original J. This completes dcap0 physical c-late branch without grouped finite arithmetic. Independent review pending; other cap guards/c-early handled separately by1205; no whole F claim or numeric grade.
