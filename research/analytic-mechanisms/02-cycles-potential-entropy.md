@@ -426,3 +426,14 @@ W^+=\prod_a g_a/\prod_v R_v^{\eta_v^+}\ \text{逐坐标非增},\quad W^-=\prod_a
 \boxed{\prod_v\mathrm{Beta}(\alpha_v+n_v^+,\beta_v+n_v^-+\eta_v^-)\preceq_{st}R_{true}\preceq_{st}\prod_v\mathrm{Beta}(\alpha_v+n_v^++\eta_v^+,\beta_v+n_v^-).}
 \]
 证明：真实同一条件联合律是对应独立 Beta 产品的 W± 倾斜。独立产品 Harris 协方差（逐坐标一维独立副本差公式，再以条件均值对下一坐标归纳）给任意逐坐标递增测试与 W+ 协方差≤0、与 W−≥0。W±可在端点发散但原真实正窗积归一有限；先截权/非负测试保持单调，再取极限。因此结论是**联合偏序随机夹**而非只对单比。例非负每次幂 r_v 的乘积真均值上界为相应独立Beta上端矩 \(\prod_v(\alpha_v+n_v^++\eta_v^+)_{r_v}/(\alpha_v+\beta_v+n_v^++n_v^-+\eta_v^+)_{r_v}\)；下降方向可先反转对应孩子再应用。不能假设真实 tilt 后节点比独立，独立产品只作真耦合上/下界；依条件数据的形状/η必须按完全原真实 tilt 后的数据边缘平均，如果有统一实际形状守卫才可换同一确定产品。多个节点可同一窗贡献 elasticity 多次（保守而合法），端点抽幂不重复使用。这扩展真实单比护罩到实际多组 donor 测试，不自行给任何未证原支守卫或覆盖计数。
+
+## 1437le/lf：真中性树的叶路流、共同容量与角色价格
+
+在真中性树条件信息固定之后，未加实际窗乘积的 retained split ratios $R_v$ 为独立 Beta$(\alpha_v,\beta_v)$。每个实际窗因子有正叶路展开 $f_a=\sum_{\ell\in S_a}c_{a\ell}\prod_{v\in path(\ell)}R_v^{\epsilon_v}(1-R_v)^{1-\epsilon_v}$，外部常数为空路径。展开选择每实际因子恰一条支持路径；每项的正积分权为 $c_\lambda\prod_v B(\alpha_v+n_v^+,\beta_v+n_v^-)/B(\alpha_v,\beta_v)$。归一化后是移位独立 Beta 积的正混合，而原比值并不独立。任一互不相交子树族总移位数不超过触及其并集的展开因子数 $M$。真零端点公共幂可先提取，剩余路径仍正。对于递增试验，仅展开不知为共同递减者，余因子经每个分量的 product Harris 减少期望；下界取反向单调性。分量权须乘真实剩余因子的期望，不沿用展开前权重。
+
+联合矩 $\prod R_v^{r_v}$ 的每分量值为 $\prod(\alpha_v+n_v^+)_{r_v}/(\alpha_v+\beta_v+n_v^++n_v^-)_{r_v}$。上界删除左移位，$g_v(t)=\log[(\alpha_v+t)_{r_v}/(\alpha_v+\beta_v+t)_{r_v}]$ 递增凹；下界删除右移位，$h_v(t)=\log[(\alpha_v)_{r_v}/(\alpha_v+\beta_v+t)_{r_v}]$ 递减凸。$q$ 个相同 disjoint nodes 由 Jensen 得共同上/下界分别为 $[(\alpha+M/q)_r/(\alpha+\beta+M/q)_r]^q$、$[(\alpha)_r/(\alpha+\beta+M/q)_r]^q$。不可将任意嵌套层的移位数直接共计。
+
+令 $N$ 为每个真支持叶集上的单位单纯形经实际路径指标 $D_{a,v}(\ell)$ 的线性像。精确支撑函数 $\max_{n\in N}\lambda\cdot n=\sum_a\max_{\ell\in S_a}\sum_v\lambda_vD_{a,v}(\ell)$。因此
+$$\max_N\sum_v g_v(n_v)=\inf_\lambda\left[\sum_v\max_{0\le t\le M_v}(g_v(t)-\lambda_vt)+\sum_a\max_{\ell\in S_a}\sum_v\lambda_vD^+_{a,v}(\ell)\right].$$
+下界凸优化将 max/inf 对换为 min/sup，使用 $h,D^-$. 在最优 $n^*$ 取梯度价格，凹/凸切线及一阶最优性同时给等号，故无需严格可行性。普通树路径边指标（或提取造成固定偏移）时，整数叶路分配可用因子→支持叶→树汇点的单位流，边费用为递增离散凸边际 $-\Delta g$ 或 $\Delta h$，整数环扰动证明整数最优存在。真正因子特异的路径漏项不能直接当普通单商品流；单纯形对偶仍有效。此为保守矩包络，不是原混合的等值优化；显式数学价格可承重，数值流本身不自动晋级纯解析。外层必须以原全倾斜权平均，固定原比较不因条件信息变换。
+
