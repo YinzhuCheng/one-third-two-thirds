@@ -277,3 +277,29 @@ Boundary example: disjoint singleton x-rooted chain of length b+1 and an L singl
 
 This extends the genuine seam/adjacent support rank proof to a global minimal-element entrance without a separate common exterior module. All count inequalities arise from true slot restoration, with positive association only under the exact legal shuffle poset. No finite profile enumeration or fixed path choice depending on chart.
 
+
+
+## Two-cut actual support-profile refinement
+
+The previous upper can be sharpened for the fixed actual chosen start u∈L. In each fixed actual L/B word let k=rank_L(u), J be the prefix length j from the first B label above ALL L (sentinel J=b+1), and let j1 be the rank of the first B label actually above u (sentinel b+1 if none). Necessarily j1≤J. When j1≤b, the true extra cross constraint u<B_j1 means the number r of right-prefix labels before kth left is ≤j1 (the right label B_j1 is number j1+1). If j1=J at genuine common boundary, or sentinel, this imposes automatically r≤J. Hence the reference prefix shuffle lattice with position constraint p_k≤k+min(j1,J) is a distributive sublattice; the prior common-tail position bound remains in force. All other true cross inequalities are increasing, and u<x is increasing. FKG now compares to this doubly constrained uniform reference (not to the original unrestricted words with weights forgotten).
+
+For a fixed r, the exact number of reference shuffles is
+N_r=binom(k+r−1,r) binom(ℓ−k+J−r,J−r), 0≤r≤min(j1,J).
+The kth left appears after precisely k−1 earlier left and r earlier right; choose their prefix interleaving then arbitrary suffix. In reference, x<u iff r≥1. Divide by N_0>0 to obtain
+f(u | true L,B words) ≤ 1−1/(1+H),
+H = Σ_{r=1}^{min(j1,J)} binom(k+r−1,r) (J)fall_r/(ℓ−k+J)fall_r.
+All denominators positive for r≤J because ℓ≥k. For each term, ratio as function J is nondecreasing: product over h=0..r−1 of (J−h)/(ℓ−k+J−h), each nondecreasing for J≥r. It is also nondecreasing in k because binomial increases and denominator decreases. Additional valid r terms nonnegative. For any actual u of max rank≤K, put h(u)=|B\U(u)|, which counts exactly B labels incomparable to u (none below u). Then j1≤h(u)+1, J≤b_act+1. The uniform upper formula with k=K, J=b_act+1, truncation min(h(u)+1,J) bounds f(u) under true exterior/word weight. If that sum H≤2, it supplies the abstract chain-crossing start upper f(u)≤2/3. This improves the former common-tail product with an additional genuine individual upper-support cut and no new finite profile.
+
+Simple D9 complement: L itself is a chain and ℓ=4, u_1 actual smallest L name (hence actual other minimum of P), u_4 actual top. Then b_act≤8, so J≤9, k=1. If h(u_1)≤3, H≤9/12+72/132+504/1320+3024/11880=85/44<2. Thus the previously marginal ℓ=4 and b_act=8 closes if the other actual minimum u_1 has no more than three incomparable B labels. If no balanced pair, it must instead have h(u_1)≥4; its total actual incomparable set consists exactly of x and those h(u_1) labels (since L is a chain), hence size≥5. If that true incomparable set is itself a chain, the already proved D9 ℓ≥5 criterion at u_1 closes. This is an honest complementary structural OR; the nonchain residual is not claimed solved.
+
+For k=1,h(u)≤1 the sum is at most two, regardless ℓ,J. This recovers the near-twin upper via the actual two-cut rank mechanism, even when b_act grows. No claim about the other side of balance without the separately proved chain propagation or direct probability lower.
+
+## D9 strict root-degree escalation and exact k=1 binomial identity
+
+For k=1 write q=min(h(u)+1,J). In the two-cut envelope,
+1+H = Σ_{r=0}^q (J)fall_r/(ℓ+J−1)fall_r
+= [binom(J+ℓ,ℓ)−binom(J+ℓ−q−1,ℓ)]/binom(J+ℓ−1,ℓ−1).
+This is the ordinary hockey-stick identity after writing each ratio as binom(J+ℓ−1−r,ℓ−1)/binom(J+ℓ−1,ℓ−1). Equivalent expression (J+ℓ)/ℓ [1−(J)fall_{q+1}/(J+ℓ)fall_{q+1}], with numerator zero if q=J. This gives a closed integer support threshold rather than any finite profile table.
+
+In D9 suppose an actual minimal x has L nonempty and a chain of length ℓ. There are exactly two actual minima, namely x and u_1=min L, since every B is above x and every other L above u_1. If no balanced pair then ℓ≤4 by prior theorem. We show h(u_1)≥ℓ. If ℓ≤2 and h≤ℓ−1, the two-cut sum has at most ℓ≤2 terms each ≤1. If ℓ=3 and h≤2, use J≤9 to get H≤9/11+72/110+504/990=109/55<2. If ℓ=4 and h≤3, previous H≤85/44<2 applies. Thus in every nonbalanced residual h≥ℓ, so deg_P(u_1)=1+h>ℓ=deg_P(x). The other minimum's incomparable set cannot itself be a chain: apply the identical proven D9 implication to u_1 to force deg(x)>deg(u_1), contradiction. Hence every D9 poset with two actual minima whose respective actual incomparable sets are both chains has balance, independent of total size. More generally a single such chain-incomparable minimum forces a strictly larger-degree, nonchain-incomparable opposite minimum in any hypothetical D9 counterexample. This is a structural complementary route, not a proof for the other nonchain residual.
+
