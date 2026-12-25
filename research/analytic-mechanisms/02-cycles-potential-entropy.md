@@ -4460,3 +4460,40 @@ Apply accepted equal-lower fixed-path upper B_eq on P^- without changing origina
 The printed pairs fail, but the intended literal T1 coefficient 1.103 can be recovered by choosing better actual rational parameters, and T2 can be improved to1.301. Use same corrected T1 case1 clamp and same scalar formulas above.
 T1 α=79/200=.395, λ=121/100=1.21; κ=.103. L*=log(1+1/λ). Crossed condition ∈[1.999680918,1.999680921]<2; tangent φ∈[−.452648230,−.452648227]. Leading budget β+λκ(1−β)∈[.333052568,.333052572], constant (1−β)(λ+2)−1+2αL*∈[1.921584102,1.921584105]. Hence n≥9000 and Δ≤1.103 n−2 strict (n gap>2.526 vs constant+1/3<2.255). This rigorously recovers intended coefficient, with altered valid choices, no optimality claim.
 T2 α=3727/10000=.3727, λ=331/1000=.331, κ=.301. Crossed condition∈[1.999733174,1.999733178]<2; tangent φ∈[−.492129622,−.492129618]. Leading β+λκ(1−β)∈[.333233540,.333233545], constant (1−β)−β+αL*∈[.999733174,.999733178]. Hence n≥14000 and Δ≤1.301 n−2 strict (n gap>1.397 vs constant+1/3<1.334). All brackets use same rational series as above; these supersede deliberately cautious lower repaired slopes if desired. No novelty or optimality claim.
+
+
+## Four-path circular entropy: exact quartic obstruction and three global sub-Gaussian regimes
+Repaired four-path entropy result. Mathematical substantive PASS: universal variance-sharp log M≤(t²/6)Σ l_i a_i² false for arbitrary real zero-sum four-path circulations; exact fourth cumulant and all three positive subtheorems valid, with two literal corrections and scope caveat below. No actual poset-conjecture claim.
+
+## Model, Fourier analytic legitimacy and exact counterexamples
+For four internally disjoint paths from u to v, path-constant weights a_i, sum0 gives divergence-free skew circulation. Kernel K(u,v)=1−2 clockwise distance; linear coordinate terms cancel by divergence, so X depends only circular order. Realize by i.i.d. continuous positions, fix u at0 and condition endpoint v=s. Independent actual internal path vertices give periodic convolution along each path, conditional density f_b^{*l}(s); integrate s uniform to obtain product integral. This preserves uniform circular order law. A simple graph permits at most one path of length1.
+
+c_j(b)=sinh b/(b+πij), zero mode limiting sinh b/b. For l≥2 Fourier powers are absolutely summable. If one path length1, multiply its bounded integrable f by absolutely convergent Fourier expansions of the other paths; interchange sum with integral rigorously, obtaining zero-sum frequencies. For uniform analytic derivative/Taylor interchange take small complex t with |ta_i|≤ε<π/2. Then nonzero |c_j(ta_i)|≤C|t|/(1+|j|), c0 bounded. Every summand support contributes order Σ l_i and is absolutely dominated by product of at least three ℓ¹ sequences and the bounded length1 coefficient at constrained frequency (or four ℓ¹). Thus terms of support total degree≥5 are uniformly O(t^5), and analytic remainder valid. Reversal of circular order makes X symmetric, so M and local log M even and remainder O(t^6).
+
+K2,4 a=(1,1,−1,−1): X=2Σ_{w_i before v}a_i (clockwise from u), exact law P0=8/15, P±2=1/5 each,P±4=1/30 each. M=8/15+(2/5)cosh2t+(1/15)cosh4t, E2=8/3,E4=352/15, κ4=32/15, log t4 coefficient4/45>0. Independent direct convolution f_b^{*2}(s)=s e^{2b(1−s)}+(1−s)e^{−2bs}; its paired square integral gives same M. Small nonzero t contradiction rigorous (finite example t=.5 optional).
+
+Fourier c_k expansions: pair lengths2,2 gives +a_i²a_j²/45; 1,3 gives −a_i a_j³/45; 1,2 cubic terms odd cancel and quartic gives a_i a_j²(2a_j−a_i)/45. Three or more nonzero frequencies have degree≥5. Zero-mode log coefficient −Σ l_i a_i⁴/180. No other order≤4 cross contribution; exact Q4=180[t4]log M=(15/2)κ4 matches source. Independently recomputed all illustrative integer Q values 16,145,3,19,3 exactly. Infinite b,d quartic polynomials correct and their eps bounds sufficient.
+
+**Literal correction 1:** infinite family (1,2,2,L), weights(−eps/2,1,−1−eps/2,eps), has additional positive pair(1,3) when L=3:
+Q4 = 2eps²+eps³−(L−1/16)eps⁴ + 2eps⁴·1[L=3].
+Source formula exact for L≥4, lower bound for L3. Its claim positivity for 0<eps<sqrt(2/L) unchanged. Other eps formulas exact; family b eps=1/(L+4) gives positive by 32−40eps−(L+2)eps³>0.
+
+## Self-contained Young premise
+Known F_alpha bound verified independently, no external theorem needed except standard discrete Young inequality. Parseval / coth derivative gives
+F4(b)=Σ_j |c_j(b)|⁴=[sinh³b cosh b+b sinh²b]/(2b³).
+For example sum_j (b²+π²j²)^−1=coth b/b follows Parseval or the standard partial fraction of coth; derivative yields sum inverse squares. Alternatively integrate f_b^{*2}(s)^2 directly to same formula. Its even Taylor coefficient at b^{2k} is
+C_k=2^{2k}(2^{2k+2}+2k+2)/(2k+3)!.
+C0=1,C1=2/3,C2=2/9, equal exp(2b²/3) through k2. For k≥2,
+C_(k+1)/C_k ≤16/[(2k+4)(2k+5)] ≤ (2/3)/(k+1)
+because difference denominator−24(k+1)=4k²−6k−4=2(2k+1)(k−2)≥0. Thus F4≤exp(2b²/3); ℓ^p norm monotonicity gives F_alpha≤exp(alpha b²/6) for α≥4. At b0 continuous. Use generalized discrete Young for 4 sequences |c_j(b_i)|^{l_i} with exponents p_i≥1, Σ1/p_i=3 (four sequences convolved to ℓ∞). Choose 1/p_i≤min(1,l_i/4) exactly under stated Young capacity. Then ||seq_i||_{p_i}≤exp(l_i b_i²/6). This proves the known regime and L∞ extraction.
+
+## Three global positive theorems PASS
+1. For l=(1,2,L3,L4), L3,L4≥4, opposite short weights a1a2≤0: extract long convolutions via F_L bound, true f positive. J12(b,−c) integral exact:
+[(b−c)sinh b−sinh c sinh(b−c)]/(b−c)², equal cosh c for b=c. Product zero-mode minus J identity factor sinh b sinh²c/(b−c)² times [L(c)+(b−c)L'(c)−L(b)], L=coth−1/x. Verified algebra. Strict L concavity follows positive Taylor coefficients of sinh³x−x³cosh x for k≥3; k2 zero; growth ratio proof valid. Thus short pair ≤sinh b/b*(sinh c/c)²≤exp((b²+2c²)/6), also zero cases and b=c by continuity. Global all t.
+
+2. Opposite-pair weights and partition lengths p,q≥2,p+q≥5: Cauchy-Schwarz on actual periodic factors, reduce I_pq. p+q≥6 implies artificial repeating length tuple(p,q,p,q) in Young capacity. For(2,3) exact f_b^{*3}(s)=e^{b(1−2s)}[(s²/2)e^{2b}+1/2+s−s²+((1−s)²/2)e^{−2b}] (Irwin-Hall periodic sum). Independent multiplication/integration of Laurent polynomials gives I23=44/105+53/105 cosh2b+1/14 cosh4b+1/210 cosh6b. Independently recomputed rational Taylor differences k1..5:0,−1/30,−67/5670,−1303/340200,−7183/1020600, exactly source. For k≥5 growth ratio≤18/((2k+1)(k+1))<5/(3(k+1)), gives global coefficient dominance. **Literal correction2:** source k1 intermediate numerator 212+240+36 is a typo; correct is 424+240+36 over210*2=5/3. The coefficients and all following inequalities unaffected. Scope: pair partition must be chosen so sums≥5; for sorted (2,2,3,3) pair each2 with3, not two2 together. Nonnegative weights? u,v arbitrary real as claimed.
+
+3. K2,4 3-equal ray (3c,−c,−c,−c): c=1 by scaling, exact P0=2/5,P±2=3/20 each,P±4=1/10,P±6=1/20. M(t) cosh formula source. t² coeff4, t⁴ coeff116/15<8. Ratio bound for k≥2 18/((2k+1)(k+1))<4/(k+1), global dominance of exp4t². Correct.
+
+## Scope
+Uniform circular order does arise from an antichain's uniform linear extensions, so do not state it cannot arise from a poset. The counterexamples are to a variance-sharp MGF inequality for arbitrary abstract circulation vectors under uniform circular law; they do not contradict 1/3–2/3 or an extra poset-specific structural MGF theorem that imposes other hypotheses. Do not claim exhaustive violation classification beyond stated examples (several length/weight families remain undecided by local cumulant). Three positive statements are genuine global all-t subclasses; no actual poset/conjecture result or coverage. All corrections are nonfatal to substantive results.
