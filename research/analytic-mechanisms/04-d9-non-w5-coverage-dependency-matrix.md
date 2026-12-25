@@ -7766,3 +7766,336 @@ Each fixed actual C″ word obeys min(K_x,K_y,K_c)=0. If C″ empty all genuine 
 These branches cover every actual exterior word, not merely every synthetic cap order, and prove strict original J<0 on its restored literal words. Summing same J with true original C″ word counts yields strict global original E[J]<0. Under no balanced pair original directions require each of five fixed S edges positive, contradiction. This proves actual family case2_3 conditional on its genuine source guard. Old source denominator (50 groups = 48 merged+2 exceptions, 108 actual charts) is curator's separate exact membership audit; do not retire groups solely from this mathematical OR without full source/identity check. No historical grade or counts changed by this note.
 
 All exact original source IDs independently reconciled as stated above. This final accepted whole-source result supersedes the earlier local variable-price evidence. The original width4 mathematical coverage was already accepted; this is a strict paperization upgrade, not a new number of posets. No historical-key aggregation or width-five claim.
+
+
+---
+
+# Entire source1192: 9/9 original Q0110 grouped controls replaced by fresh fixed J′ theorem
+
+The actual parent source1196 explicitly identifies true Q0110 as b below outfork x<y,x<z and isolated w, 610 parent support patterns (504 nozero, 106 exactly one actual zero minimum), width4 excluding two true zero minima due to y,z,w antichain. Remaining original strong placement is x→w→c→y→z, with a→all nonroots by prior strong gate1162. Root and independent complete new theorem signed. The actual two incomparable minimals a,b, true b-private B names incomparable a, unique actual zero c with D(c)={a,b}, genuine exterior C′ all other common descendants retained. This theorem proves the same whole actual source guard via a new fixed alternate J′=3Sax+2Syz+3Sxw+2Scy+3Swc; the old J=2Sax+Syz+2Sxw+Scy+2Swc uses the same five original named strong arrows, and all new weights are positive and fixed globally. No local changes of price. Historical 1184 raw named definitions were not recovered: the first proof below independently reconstructs an exact actual raw physical model and same old literal score expression, not a claim of historical documentary recovery. The bearing sign proof is wholly new.
+
+Exact original nine groups: sorted labeled cap orders X≤Y,Z, physical label indices 0=X,1=Y,2=Z,3=W,4=K(c). Generate all forty permutations satisfying X ahead of Y,Z (ties may be consistently ordered). Original group key is first label then zero-based position of K. The actual envelope companion has exactly these nine keys, independently verified; each group's complete literal membership:
+- 31 (2): 34012, 34021.
+- 32 (2): 30412, 30421.
+- 33 (2): 30142, 30241.
+- 34 (2): 30124, 30214.
+- 40 (8): 40123, 40132, 40213, 40231, 40312, 40321, 43012, 43021.
+- 04 (6): 01234, 01324, 02134, 02314, 03124, 03214.
+- 03 (6): 01243, 01342, 02143, 02341, 03142, 03241.
+- 02 (6): 01423, 01432, 02413, 02431, 03412, 03421.
+- 01 (6): 04123, 04132, 04213, 04231, 04312, 04321.
+This is source-control membership, not a count of actual posets. The fresh theorem proves all actual ordered caps and ties, even when some old enumerated chart is only possible along a boundary; no source omitted. Exact net+9, source1192 strict **9/9**.
+
+Actual raw late counts X≤Y,Z≤5,W≤4,K≤5 follow by real incomparable-degree bounds; original earliest C′ successor deadline, not a free virtual cap. First actual C′ name must support a tracked B mark or c, otherwise it is another true zero C-min; therefore min raw cap0 (if C′ empty all0). Further if X0 and Y,Z,W,K all positive, first C′ has only B-support x, not c; it is an actual other C-min incomparable y,z,w,c, creating forbidden width5. This is also the parent census no mask1 fact. Thus X0 forces another raw0. The three actual disjoint guards X0; W0,X>0; K0,X,W>0 exhaust. Each sign proof retains genuine a/b rank and all exterior words.
+
+## Complete raw model, sign proofs and independent whole OR
+
+
+### w4_A1B5_Q0110_1192_true_outfork_Gamma_raw_score_reconstruction_1924
+
+# 1924 — Fresh true raw Gamma score model for 1192 on authoritative Q0110 graph
+
+Authoritative recovered parent graph: w6_W4_A1B5_Q0110_all610_strict_full_OR_1196.md, actual b below outfork x<y,x<z and isolated w; unique actual zero C-min c, original strong x→w→c→y→z, a→all B nonroots from original gate1162. Original last-slot proof w6_W4_A1B5_Q0110_last_c_slot_pure_1192.md has fixed J=2Sax+Syz+2Sxw+Scy+2Swc and raw formula −7G−6W A_x+3FW N_yz+6F N_xw−3WQ_y+6C1Q_w. That literal score is the target here. We derive a fresh model from the actual two-root/restored-name guard, not from a guessed historical variable. The historical 1184 unavailable; exact authoritative cap-size guard still requires curator confirmation. The identities below apply to all genuine prefix windows under the real stated graph.
+
+## Actual entrance and true rank insertion
+The two actual minimal roots a,b are incomparable; B={x,y,z,w} consists of b-exclusive names, each above b and not above a. C is the genuine common upper set above both a,b. Select c∈min(C), its true B-predecessor ideal empty (the unique zero); hence c incomparable all B, and c above both roots. Delete c and freeze a true complete retained word of C′=C\{c}. No C′ element can precede any B name (otherwise a predecessor of B by transitivity); no C′ element precedes c by true C-minimality. Thus each of x,y,z,w,c has only an upper insertion deadline against this retained word, and no missing lower constraint apart from b. Its legal slots are the initial gap and all subsequent gaps before its first actual retained successor (or true terminal sentinel if no successor). Since actual x<y,z, true x deadline is no later than y,z. Preserve tied deadlines and actual internal x<y,z order, not a guessed total B order. Unique-zero property is used for the entrance proof elsewhere; the following local integration only needs selected actual c zero and minimal.
+
+There are two true positions of a relative to b. If a before b, there is exactly one negative-a rank placement: all other names are above b (B and C), so a then precedes every restored name and every retained name. If a after b, it must occur before the first retained C′ name (because a below all C), and before selected c. Within that genuine initial gap it is independent of B unless actual comparability intervenes; B is b-exclusive and a minimal, so no such comparability. If C′ empty, terminal sentinel means the same rule with the sole genuine gap. These are actual exhaustive possibilities, not a probability approximation.
+
+Give every actual original gap between consecutive retained names after b an independent Exp(1) physical length. Denote first actual gap g. For any fixed genuine order of n_j restored names in original gap j, its physical time simplex volume is g_j^{n_j}/n_j!, expectation 1. Multiplying across gaps and summing the genuine allowed word orders restores exactly the actual number of extensions of the frozen retained word, including positive-a extra marker. This proves the common first-factor cancellation directly by the same factorial identity underlying 1234/1252; no equalizing of outer words. In negative-a branch, a is already placed before b and contributes one literal count. In positive-a branch integrate its physical time a_t∈[0,g] with a_t<c_t. Both use SAME original independent gap law; in each case number of simplex labels is actual, so expectation counts its own genuine words. Thus adding negative and positive contributions is valid, not replacing the true weight by a constant at arbitrary spacings.
+
+Write physical full window lengths X,Y,Z,W,K for x,y,z,w,c, including common g. Any genuine raw late cap r_i counts actual additional retained gaps before deadline, so physical L_i=g+∑_{j=1}^{r_i}g_j (nested sums). All L_i≥g; X≤Y,Z. Raw late caps are discrete actual slot counts; the 1192 proof's named capacity limits and total gap budget must be established from authoritative source/guard separately. Do NOT equate those raw caps with continuous physical lengths. All identities below hold for every actual set of deadlines (regardless size). If raw caps are known, their nested Γ law is exactly this construction.
+
+## Exact physical integrals
+Use t for x time. Free outfork mass C1:
+ C1=∫_0^X (Y−t)(Z−t)dt
+   =XYZ−(Y+Z)X²/2+X³/3.
+w has independent uniform physical interval [0,W]. Conditional c time v∈[0,K], combined negative-a and positive-a integrated density is q(v)=1+min(v,g), because negative branch gives 1 and positive a has v-clipped legal interval [0,min(v,g)]. Consequently
+ F=∫_0^K q(v)dv=K+gK−g²/2,
+ G=F W C1.
+G is total physical completion volume; E G is exact true count for this frozen retained word. The density q is not arbitrary: integration over all actual times and subsequent Γ expectation counts precisely original a rank insertions.
+
+The five adverse/favorable count numerators occurring in the original score have the following exact expressions:
+- x<a adverse count = W A_x, where
+ A_x=∫_0^g (Y−t)(Z−t) [∫_t^g (K−s)ds]dt.
+Only positive-a branch can contain x<a; if x time t<a_t=s≤g, then c time lies above s up to K and both fork successors above t. X≥g makes x integration [0,g] valid; w is independent W. Negative-a contributes exactly zero adverse count.
+- y<z favorable = F W N_yz, with
+ N_yz=∫_0^X ∫_t^Y ∫_t^Z 1[y_t<z_t]dz_t dy_t dt.
+- x<w favorable = F N_xw, with
+ N_xw=∫_0^X (Y−t)(Z−t)(W−t)_+dt.
+- y<c adverse (for c→y) = W Q_y, where
+ Q_y=∫_0^X (Z−t)∫_t^Y [∫_s^K q(v)1[s<K]dv]ds dt.
+Equivalently inner integral from s to K is clipped to0 if s≥K, not a signed primitive through a forbidden interval.
+- w<c favorable = C1 Q_w, with
+ Q_w=∫_0^K q(v)min(v,W)dv.
+All symbols are defined here by actual true physical volumes; all integrals include actual ties only as measure-zero boundaries (literal same-gap orders recovered by simplex volumes).
+
+The original fixed score S_uv=3N(u<v)−2G for physical numerator. Transforming favorable or adverse counts:
+ 2Sax = 2G−6W A_x;
+ Syz = −2G+3 F W N_yz;
+ 2Sxw = −4G+6F N_xw;
+ Scy = G−3W Q_y;
+ 2Swc = −4G+6C1 Q_w.
+Their exact total is
+ J_raw=−7G−6W A_x+3FW N_yz+6F N_xw−3WQ_y+6C1Q_w.
+This agrees TERM FOR TERM with the literal original1192 raw formula and fixed coefficient list, including the constants 2−2−4+1−4=−7. It is a fresh independently derived true expression. Historical symbol definitions from 1184 still not directly recovered; do not claim documentary identity of names beyond agreement of literal factors and genuine count roles. No assumption of local pair independence: a/c density integrated exactly and fork x<y,z integrated jointly. Whole proof must average J_raw under original independent actual Γ gap law and sum actual retained words, always same fixed original J.
+
+## Immediate useful decomposition
+For C1>0, F>0 and W>0, let p_xw=N_xw/(W C1), p_yc=Q_y/(F C1), p_wc=Q_w/(W F), p_yz=N_yz/C1. Then original exact physical score
+ J_raw/G=−7−6 A_x/(F C1)+3p_yz+6p_xw−3p_yc+6p_wc.
+This is a true conditional-volume identity, NOT a claim that these normalized conditional probabilities can be averaged uniformly. It exposes the x→w→c→y route on the two independent singleton windows with their actual c/a density. The remaining task is an actual same-law inequality with exact cap restrictions, not another chart-coefficient sign table.
+
+
+### w4_A1B5_Q0110_1192_K0_true_initial_c_fixed_Jprime_tail_capacity_1925
+
+# 1192 actual K=0 (c initial), X,W>0: strict common fixed J′ with true a-rank weights
+
+Actual graph and scope. Two incomparable minima a,b; four b-private marks x,y,z,w with x<y,x<z and no other internal B order, each incomparable a (all above b); actual unique zero c in common C, D(c)={a,b}, incomparable all four B. All C follow a,b; remove c and freeze every retained actual C′ word. No retained C′ can precede any B mark (transitivity through a), nor c (true C-minimum), so only actual upper caps matter. Write X,Y,Z,W,K for discrete tail cap counts after initial slot0, all true. Here K=0, so c initial in every restored word. Actual X≤Y,Z≤5, W≤4 and X,W>0; no independent X≤4 assumed (curator confirms only X≤5). All original cap constraints encoded by real first retained successor or terminal sentinel. Use same globally fixed J′=3S_ax+2S_yz+3S_xw+2S_cy+3S_wc, forward S=1,reverse−2. These five edges are original fixed supposed strong directions. Original raw literal normalization from 1924: if selected restored word has c initial rank-before r_c, a has one placement before b and r_c+1 placements after b before c, i.e. weight 2+r_c. For actual x initial, if x precedes c in initial slot, adverse x<a count equals r_c−r_x; otherwise zero. If x tail all a precede x. Counts true, no equalized exterior or synthetic cap chart weights.
+
+## 1. Exact common short-word coefficients when x initial
+For any first-slot set containing c,x, remove c. On remaining first-slot base word p, x precedes each of y,z present, w independent. Enumerate by x then arbitrary order of present y,z, inserting w in any position if present. Let n=#base marks, and r_v rank-before of present v. Insert c after j marks, j=0,...,n; weight 2+j, and x<a count (j−r_x)_+. Thus summing over c placements W=(n+1)(n+4)/2 for each base word, A=(n−r_x)(n−r_x+1)/2. For reverse counts restricted to pairs whose other marks are first: z<y or w<x are fixed base indicators times W; y<c count Σ_{j=r_y+1}^n(2+j); c<w count Σ_{j=0}^{r_w}(2+j). Both sums ordinary quadratics. Sum these identities over the short base orders as described. For first-set complement T⊆{y,z,w} (the actual tail set), the resulting total W,A and restricted reverse counts (z<y,w<x,y<c,c<w) are:
+T∅: W160,A72, (80,40,81,60).
+Ty: W42,A15,(0,14,0,16).
+Tz: W42,A15,(0,14,19,16).
+Tyz: W18,A4,(0,9,0,7).
+Tw: W28,A12,(14,0,14,0).
+Tyw: W9,A3,(0,0,0,0).
+Tzw: W9,A3,(0,0,4,0).
+Tyzw: W5,A1,(0,0,0,0).
+These are fixed scalar first-order sums, independent of all real tail caps. Supplemental reverse counts for pairs meeting the tail are either W or0 depending on forced first-before-tail and literal tail order. Total score of given tail order is 13W−9A−6R_yz−9R_xw−6R_cy−9R_wc, where R is completed reverse weight. Thus common exact literal tail coefficients:
+∅ −434; w −164; z 27; y −111;
+zw=wz −15; yw=wy −45; yz 54; zy −54;
+all three y,z,w tail: +11 if y<z, −19 if z<y, independent of w ordering.
+No true relation between tail y,z,w remains because their only tracked predecessor x already first. One legal full word reconstructed exactly from first order, c placement, literal tail order and weak slot assignments. Each such assignment contributes the same corresponding first-slot coefficient; no duplication of a positions.
+
+## 2. x-initial negative reserve
+N(A,B)=# weakly increasing slots of two ordered tail labels capped A,B, i.e. AB−A(A−1)/2 if 1≤A≤B, and B(B+1)/2 if A≥B, zero if one cap zero. Write y=Y,z=Z,w=W integer counts in formulas; y,z≥1 because X>0 and X≤Y,Z. At w=0, x-initial score
+F0(y,z,0)=−434+27z−111y+54[N(y,z)−N(z,y)].
+If y≤z, exact difference=y(z−y), so z≤5 yields ≤−299+159y−54y²≤−181 (continuous vertex value below −181, no integer scan). If y≥z, N diff≤0 and z≤5,y≥1 give ≤−410. Thus ≤−181 always.
+Add new actual w slot t≥1. Only words with w at that slot are new. For fixed genuine y,z tail slots, inserting w in slot t into their fixed literal order gives exactly 1+I(y-slot=t)+I(z-slot=t) positions; each same-slot relative order is a distinct actual extension. Put I_y=1[t≤y], I_z=1[t≤z], Y_ge=(y−t+1)_+,Y_le=min(y,t), Z_ge,Z_le similarly. Exact w increment from above common coefficients:
+−164−45(y+I_y)−15(z+I_z)+11[N(y,z)+I_y Z_ge+I_z Y_le]−19[N(z,y)+I_z Y_ge+I_y Z_le].
+Drop negative extras and bound positive extras by 11(y+z). Hence increment≤−164−34y−4z+11N(y,z)−19N(z,y). When y≤z this is ≤−164−38y−4z+11yz−15y²≤−184+17y−15y²≤−182 for real y≥1 (decreasing beyond1). When y≥z exact N order gives ≤−164−34y−4z≤−202. Thus every actual w slot pays ≤−182. With W≥1 x-initial block F0≤−363. This reserve will be used once for all x-tail increments.
+
+## 3. Exact x-tail prices, true w insertion capacity
+If x occupies actual positive slot t, y,z both tail (true x<y,z, ties literal). Shift their slots by t−1, giving positive caps A=Y−t+1,B=Z−t+1. If w first, first c,w two orders weights2 and3. Sax always forward, Sxw always reverse, Scy always forward, Swc weighted −1, hence raw score −8+10 if y<z (2) or −8−20 if z<y (−28). If w tail, first c alone gives a weight2; score before weight J′=−1+2S_yz+3S_xw. Thus if x<w literal, raw +8 for y<z,−4 for reverse; if w<x literal, raw−10 for y<z,−22 for reverse. These are all x-tail statuses; no missing w first flag.
+For each fixed actual x,y,z slots and literal y/z order, w before x has exactly W_le=min(W,t) possible placements (each allowed slot up through x slot, with w before x if tie; y,z later literally). w after x has W_ge=(W−t+1)_+ base positions (one after x in its slot if eligible and then one per later slot), and one extra after each y or z whose numeric slot≤W. Thus at most W_ge+2 positions, at least W_ge; if W_ge=0 there are no after-x positions at all. The extra count uses actual literal y,z ordering, all caps true, and ties counted once. Therefore the full signed increment from x newly permitted slot t satisfies, if W_ge>0,
+Δ_t≤[2−10W_le+8(W_ge+2)]N(A,B)−[28+22W_le+4W_ge]N(B,A).
+If W_ge=0, use exact no after-x positions, giving Δ_t=(2−10W)N(A,B)−(28+22W)N(B,A)<0. This includes applicable t>W and actual W≥1. A,B≥1 for each actual t≤X by X≤Y,Z.
+
+4. Uniform signed bounds for all new x slots, no cap scan
+At t=1, W_le=1,W_ge=W, positive and negative coefficients 8W+8,50+4W. If A>B, N(A,B)≤N(B,A) and coefficient difference4W−42<0. If A≤B, substitute exact N to get
+(8W+8)AB−(6W+29)A²+(2W−21)A≤(42W+19)A−(6W+29)A².
+Because A≤5, its coefficient of W, 42A−6A², is positive; replace W≤4 to upper187A−53A²<165 (continuous vertex 187²/212<165). At t=2 when W≥2, W_le=2,W_ge=W−1: coefficients8W−10,68+4W. If A>B, negative by N order and coefficient difference4W−78<0. If A≤B, expression increases with W since derivative 8N(A,B)−4N(B,A)>0; use W=4 to upper22N(A,B)−84N(B,A)=22AB−53A²−31A≤A(57−53A)≤4 because B≤4 and integer A≥1. If W<2 earlier exact no after-x result applies. For t≥3 with W_ge>0, t≤W≤4, coefficients at most4 and negative magnitude at least94. A,B≤3, and N(A,B)≤3N(B,A): if A≤B, N(A,B)≤AB≤3A≤3N(B,A); reverse trivial. Hence strictly negative. No t≥3 positive debt, regardless of X cap possibly5.
+
+Summing over all actual x-tail slots gives at most165+4=169, paid once by true x-initial reserve F0≤−363. Entire signed total per actual retained C′ word ≤−194<0. Every actual restored word included exactly once, all five fixed original S directions unchanged across exterior fibers, all a weights literal original. This proves strict actual K=0 with X,W>0 in claimed real bounds. Other raw-zero guards separate. No historical parent retirement or grade counted from this conditional proof.
+
+### w4_A1B5_Q0110_1192_Xzero_uniform_fixed_Jprime_Gamma_analytic_1755
+
+# Q0110 1192: true X0 case, one fixed J′ and four zero-tail guards (1755)
+
+Complete author analytic candidate, independent audit pending. Actual Q0110: b below x,y,z,w and c, x below y,z, a below c; a is otherwise incomparable to B-private marks. Actual unique zero c has D(c)={a,b} within marked part. Freeze each genuine exterior C′ linear extension. Actual a,b must occur before its first element, so raw caps a=b=0; x raw cap X=0 here. Remaining raw post-first-slot counts y,z,c≤5,w≤4. True width4/unique-zero guard from source implies at least one of y,z,w,c raw0 when x0: otherwise first real C′ successor to x not supporting y,z,w,c would yield a second true C-min with actual support only x, and {e,c,y,z,w} is forbidden actual antichain. (Exact source/guard separately curator confirmed.) If no exterior C′, all caps zero. We retain the same globally fixed original strong directions and weights
+ J′=3Sax+2Syz+3Sxw+2Scy+3Swc, S=3N−2Ztot.
+Other disjoint guards W0/X>0 and K0/X,W>0 use this SAME J′. No source grade independently.
+
+## 1. Exact 16 actual initial flag counts and physical raw polynomial
+Because x is actually in first slot, all optional late labels L⊆{y,z,w,c} are mutually incomparable after fixing initial prefix. Their predecessors among marks are all in first slot (a,b,x). For each L let E={a,b,x}∪({y,z,w,c}\L), and enumerate literal permutations σ of E satisfying actual b<x,y,z,w,c, x<y,z and a<c whenever endpoints in E. Let A_L be their count and B_L the sum of baseline J′ signs: a fixed edge with both endpoints initial uses its literal sign; initial→late gives +1, late→initial −2, both late baseline +1. Thus A_L=Σσ1, B_L=ΣσΣ_{edges}λ(3·I_baseline−2). This explicit finite sum merely counts physical initial orders, not parameter sign tests. Its 16 values are:
+L: A_L,B_L
+empty:160,−434
+y:42,−111
+z:42,27
+yz:18,54
+w:28,−164
+yw:9,−45
+zw:9,−15
+yzw:5,11
+c:48,−186
+yc:15,−12
+zc:15,−12
+yzc:8,41
+wc:10,−14
+ywc:4,10
+zwc:4,10
+yzwc:3,30.
+Both-late comparison correction subtracts 3λ A_L times actual failure area and remaining late products. Define capital Y,Z,W,C true late Γ prefix lengths with respective raw shapes y,z,w,c, and F(A,B)=Lebesgue area {(u,v):0≤u≤A,0≤v≤B,u≥v}. Thus F(A,B)=A²/2 if A≤B, else AB−B²/2. The signed volume polynomial is exactly
+ J′_raw=−434−111Y+27Z+54YZ−108F(Y,Z)−164W−45YW−15ZW+11YZW−30WF(Y,Z)
+ −186C−12YC−90F(C,Y)−12ZC+41YZC−48CF(Y,Z)−48ZF(C,Y)
+ −14WC−90F(W,C)+10YWC−24WF(C,Y)−36YF(W,C)
+ +10ZWC−36ZF(W,C)+30YZWC−18WCF(Y,Z)−18ZWF(C,Y)−27YZF(W,C).
+This is not a relaxation of the true first-gap weights: actual initial labels a,b,x are counted as literal orders, and only optional late antichain labels use true late volume products. Under independent unit-rate Γ spacings between remaining exterior gaps, expectation of each such area/product counts true weak slot assignments: a gap with q ordered coordinates contributes g^q/q! whose Exp(1) expectation is one. Initial slot has already been summed as physical literal orders and is not integrated twice. Therefore EΓ[J′_raw] is exactly true unnormalized signed total at each exterior word, retaining a,b orders and original J′. No use of historical 1184 coefficient envelopes.
+
+## 2. Exact Γ moment inequalities used below
+All capital lengths are nested prefix sums of the same actual independent unit-rate exponential gaps; zero raw gives identically zero. For sorted prefixes of raw shapes r_i with powers e_i, the exact product moment is ∏ (r_i+Σ_{j<i}e_j)_{e_i}. This follows by sequential independent Beta ratios or Gamma shape shift. In particular E[AB]≤(a+1)b and also ≤a(b+1); E[TAB]≤(t+2)E[AB]; E[AB²]≥(b+1)E[AB]. These three inequalities follow from positive size-bias monomial shifts (equivalently the product formula by ordering); hold at zero lengths as equality/trivial.
+Also E[T F(A,B)]≥t E[F(A,B)]: F is coordinatewise nondecreasing in its two true lengths, and T is nondecreasing in the same independent actual exponential gaps. Product-measure association (prove by iterated one-dimensional covariance of monotone functions) yields this inequality. If a≥b then A≥B pointwise and F(A,B)≥AB/2. If a≤b then F(A,B)=A²/2 exactly.
+
+## 3. Common yz base, used in W0 or C0
+Let B0=−434−111y+27z+54 E[YZ]−108 E F(Y,Z).
+If y≥z, F≥YZ/2 and B0≤−434−111y+27z≤−434. If y≤z, E YZ=y(z+1) and EF=y(y+1)/2, so
+ B0=−434−111y+27z+54y(z−y)
+ ≤−299+159y−54y²≤−299+159²/216<−181.
+Here z≤5; includes y=0. Thus always B0<−181.
+
+## 4. Actual C0 (zero cap c)
+The W increment beyond B0 is
+ −164w−45E YW−15E ZW+11E YZW−30E[W F(Y,Z)].
+If y≥z, use F≥YZ/2; all terms nonpositive. If y≤z, use F=Y²/2 and E[WY²]≥(y+1)E[WY], E[WYZ]≤(z+2)E[WY]. This bounds increment by
+ −164w−15E ZW+(11z−38−15y)E YW.
+For y≥2 this coefficient is ≤55−38−30<0; for y=1 it is ≤2 and E YW≤2w, paid by −164w. For y=0 E YW=0. Hence full strict sign with B0 reserve.
+
+## 5. Actual Y0 or Z0
+In either case all positive terms in J′_raw other than possible +27T come only from 10TWC, where T is Z or Y, respectively, of raw t≤5. After discarding some nonpositive terms, total is bounded by
+ −434+27t−164w−186c−14 E WC+10E TWC−90EF(W,C)−36E[T F(W,C)].
+Indeed Y0 erases F(Y,Z),F(C,Y), and Z0 erases F(Y,Z); the remaining terms not listed are nonpositive. By the common moment bounds, the combined WC and F terms are at most
+ (10t+6)E WC−(90+36t)EF(W,C).
+If w≥c use F≥WC/2, yielding coefficient −39−8t≤0. If w≤c, E WC=w(c+1)≤6w and EF=w(w+1)/2. Combining with −164w gives
+ (42t−173)w−(45+18t)w² ≤37w−45w²≤0
+for actual integer w≥1; w=0 is immediate. Thus entire J′≤−434+27t≤−299.
+
+## 6. Actual W0 (zero cap w)
+The additional C component beyond B0 is exact
+ Δ=−186c−12E YC−90 EF(C,Y)−12E ZC+41E YZC−48E[C F(Y,Z)]−48E[Z F(C,Y)].
+If c=0 it vanishes; if Y0/Z0 already proved, omit. Hence assume c,y,z≥1 below. Four genuine orientation cases:
+
+(i) c≥y≥z: both F terms ≥ half respective products, so the cubic contribution ≤(41−24−24)E CYZ=−7E CYZ, and all remaining terms negative.
+
+(ii) c≥y and y≤z: F(C,Y)≥CY/2 and F(Y,Z)=Y²/2. Therefore
+ Δ≤−186c+(17z−2−24y)E CY
+using E CYZ≤(z+2)E CY, E CY²≥(y+1)E CY and retaining −12E CY. All other terms dropped nonpositive. If the coefficient is nonpositive done. Else E CY≤(y+1)c, z≤5, so Δ/c≤−186+(83−24y)(y+1). For integer y≥1 with positive factor this quadratic is ≤118 (its continuous maximum is <120); hence Δ<0. For clarity continuous vertex of (83−24y)(y+1)=83+59y−24y² gives <120, already ample.
+
+(iii) c≤y and y≥z: F(Y,Z)≥YZ/2, F(C,Y)=C²/2. Then
+ Δ≤−186c−12E CY−45E C²+(17y+22)E CZ−24E C²Z
+using E CYZ≤(y+2)E CZ and retaining −12E CZ.
+If c≤z≤y, then E CZ=c(z+1), E C²Z=c(c+1)(z+1), E CY=c(y+1), E C²=c(c+1), all exact. Thus
+ Δ/c≤−186−12(y+1)−45(c+1)+(17y−2−24c)(z+1).
+For nonpositive last coefficient immediately strict. Otherwise c≥1 and z≤y give Δ/c≤−276+(17y−38)(y+1)≤6, since y≤5 (where 47·6−276=6; the positive-coefficient branch is increasing). Therefore Δ≤6c≤30. If z≤c≤y then E C²Z=(c+2)E CZ, and E CZ/c=z(c+1)/c≤c+1. Consequently
+ Δ/c≤−186+(17y−26−24c)(c+1)
+when last coefficient positive, else immediately negative. Its positive term ≤(59−24c)(c+1)≤70 for c≥1 (decreasing on c≥1); hence negative.
+
+(iv) c≤y≤z: both areas exact quadratic in their first argument. Divide by c and use moments:
+ Δ/c=−186−12(y+1)−45(c+1)−12(z+1)
+       +41(y+1)(z+2)−24(y+1)(y+2)−24(c+1)(z+2).
+This decreases in c; set c=1 as upper. Coefficient of z becomes 41(y+1)−60>0, so set z=5. With t=y+1, resulting upper is
+ −684+251t−24t²≤−684+251²/96<0.
+These four comparisons exhaust actual cap orders, ties harmless. Thus Δ≤30 in every true W0 case. Joint B0+Δ<−151.
+
+## Conclusion
+Actual X=0 implies at least one of Y,Z,W,C zero by certified true width4 guard. All four possibly overlapping zero guards prove a strict bound using the SAME original fixed J′, no cap-profile score selection or donor reuse. Entire X0 signed sum has uniform reserve >151 per genuine exterior word, conditional on exact source guard. No finite sign table or historical ordinary-coefficient extrema are bearing. This can combine with independently proved W0/X>0 and K0/W,X>0 at the same J′ and true exterior law.
+
+
+### w4_A1B5_Q0110_1192_Wzero_Xpositive_fixed_Jprime_analytic_1925
+
+# 1925 — Q0110 1192 full W=0, X>0 raw branch, one fixed global J′
+
+Actual authoritative outfork x<y,x<z and w isolated, unique actual zero c, two roots and retained true C′ guard as1924. Root approved ONE globally fixed J′=3Sax+2Syz+3Sxw+2Scy+3Swc, all five original strong directions. No branchwise price. Raw late caps x,y,z,k≤5, w≤4, x≤y,z, min raw cap0. Here w=0,x>0 (includes k0 tie). Other branches X0 and K0 with W,X>0 separate. Full physical g model from1924; in particular J′ raw is −11G−9W A_x+6FW N_yz+9F N_xw−6WQ_y+9C1Q_w. We prove strictly negative same true signed total for this exact W0 raw guard. No historical coefficient table or chart profile signs.
+
+## Exact first-gap rank sum, subsequent actual Γ moments
+Since raw w=0, w is in common initial gap. In this section X,Y,Z,K denote positive LATE physical lengths after the common first gap g, with raw x,y,z,k respectively. X≤Y,Z, y,z≥1. A marker is initial or late; x late forces y,z late. For each actual initial list, original a has one rank placement before b and all slots after b before c if c initial, otherwise all n+1 positive first-gap slots. Since comparison a→x appears in J′, retain its individual actual order. Counting literal initial orders and summing that true a-rank factor gives the following compact coefficients: for each exact late set, constant raw score with all both-late comparisons initially set to failure−2, and coefficient on its actual favorable volume.
+ Late set ∅: −434.
+ {y}: −111.
+ {z}: +27.
+ {y,z}: −54 with +108·I(y<z).
+ {x,y,z}: −28 with +30·I(y<z).
+ {c}: −186.
+ {y,c}: −102 with +90·I(c<y).
+ {z,c}: −12.
+ {y,z,c}: −55 with +48·I(y<z)+48·I(c<y).
+ {x,y,z,c}: −24 with +18·I(y<z)+18·I(c<y).
+These are ten literal flag coefficient identities, not signed tests: compute each by actual complete initial words on complementary labels with x<y,z retained when both initial, insert a before b or in every actual first-gap slot before c (if c initial) or all n+1 slots otherwise, and count the five fixed comparisons. Independent rank totals for these ten flags respectively 160,42,42,18,5,48,15,15,8,3. This is an exact combinatorial derivation independent of later cap values; the genuine first-gap simplex moment g^n/n! expectation1 restores these literal orders exactly. Late comparisons to an initial marker have exact deterministic orientation. All remaining true late gaps have independent Exp(1) physical sizes, hence nested Gamma prefix lengths with the stated raw shapes.
+
+Let F(A,B) be failure volume for uniform A,B marks A≥B, i.e. A²/2 if A≤B else AB−B²/2. Let H=∫_0^X(Y−t)(Z−t)dt be true fork mass, A=actual fork volume y≥z, and Q=∫_0^X(Z−t)∫_t^Y(K−s)_+ ds dt actual fork+c failure c→y. Then exact total J′ is the Γ expectation of B0+B1+B2+B3, where
+ B0=−434−111Y+27Z+54YZ−108F(Y,Z)+2H−30A;
+ B1=−186K−12YK−90F(K,Y)−12ZK;
+ B2=41YZK−48[K F(Y,Z)+Z F(K,Y)];
+ B3=12HK−18KA−18Q.
+Every term corresponds exactly to the preceding initial/late flag list; no signs of numerical cap charts are used. If k=0, B1–3 vanish identically.
+
+## Useful true moment/shape inequalities
+Adding one prefix factor raw b to a positive degree-j gap polynomial multiplies its expected volume ratio by at most b+j (size-bias mixture into actual Gamma gaps). For two true prefixes E L_a L_b≥ab and ≤(a+1)b or a(b+1) as appropriate. Under any positive monomial weights of actual prefix variables, free pair failure for ascending raw caps a≤b is at least (a+1)/(2(b+1)), by conditional Beta ratio and smaller mark size-bias; descending is ≥1/2. For three sorted K≤Y≤Z actual prefix product weights, exact two failure means are (k+1)/(2(y+1)), (y+2)/(2(z+2)) via adjacent true Gamma sticks.
+
+When Y≤Z, let physical M=∫_0^X(Y−t)²dt, B=∫_0^X(Y−t)dt, so H=M+(Z−Y)B, A=M/2. For raw x≥1, a=y−x≥0, independent X and Y−X give
+ E M=x[a²+(x+2)a+(x+1)(x+2)/3], E B=x[a+(x+1)/2].
+Hence E M≥2E B and stronger E M≥(2/3)(y+2)E B (subtracting latter from former M formula leaves x(a²+a)/3). Since Z−Y independent, A/H ratio in expectation ≥1/6 (z−y≤4). Under extra weight K, true size bias by any actual constituent gap creates positive mixture of raw shapes shifted+1 for each containing prefix. If K≥Y, new z−y≤5, x′≥1, hence E KA≥(1/7)E KH. If K≤Y, every selected bias gap belongs to Y, so y′=y+1 and z−y unchanged. Use stronger M/B bound to get
+ E KA/E KH≥(y+3)/(3z−y+6).
+These hold in the actual weighted mixture, not ratios at selected adverse fibres.
+
+For Q: under fixed actual fork spacings, y marginal density proportional ∫_0^{min(X,s)}(Z−t)dt. This density divided by s is nonincreasing, hence y stochastically no later than triangular density 2s/Y on [0,Y]. Thus if K≥Y, Q≥H(K−2Y/3) pointwise; if K≤Y, Q/(HK)≥K²/(3Y²). In latter raw k>0, under actual HK weight the K/Y ratio starts Beta(k,y−k) conditionally on Y and inner/outer proportions; K contributes one size-bias, H is nondecreasing in this ratio because X either proportional to K or affine nondecreasing between K and Y (Z,Y fixed), and ∂H/∂X≥0. Therefore E Q≥(E HK)(k+1)(k+2)/[3(y+1)(y+2)]. Equal cap K=Y ratio1. No conditional independence of fork labels assumed.
+
+## I. Actual y≥z (physical Y≥Z)
+Then F(Y,Z)≥YZ/2, A≥H/2, hence E B0≤−434−84y−13E H (since z≤y). If k0 done. If k≥y, B2≤−7YZK by two descending comparisons, and Q≥H(K−2Y/3)≥HK/3 gives B3≤−3HK; B1 negative.
+
+If 1≤k≤y, bound B2 under true KYZ weight by coefficient 17−24(k+1)/(y+1). If nonpositive no tri debt. Otherwise after E YZK≤(z+2)E YK and E YK=k(y+1), E ZK≥kz, E F(K,Y)=k(k+1)/2, we get
+ E(B1+B2)/k ≤ (z+2)[17(y+1)−24(k+1)]−186−12(y+1)−12z−45(k+1).
+If the bracket d*=17(y+1)−24(k+1)<12, first term≤84 and negative constant pays. Otherwise z≤y maximizes this expression at z=y, and k≥1 maximizes it at k1. Then upper 17y²−21y−350≤−30 for 1≤y≤5 by convex endpoint bound. Thus B1+B2 nonpositive. B3≤3HK by Y≥Z, and E HK≤(k+3)EH≤8EH; with base donor −13EH, combined leftover≤11EH. Since all X,Y,Z≤Y physically, H≤Y³/3 and E H≤y(y+1)(y+2)/3. Therefore 11EH−434−84y≤(11/3)y(y+1)(y+2)−434−84y<0 on [1,5] by convex endpoints (at5 −84). Entire branch strict.
+
+## II. Actual y≤z: base donor
+Here E[54YZ−108F(Y,Z)]=54 y(z−y), and E A≥EH/6. Thus E B0≤−299+159y−54y²−3EH (z≤5). This is strictly negative even omitting EH, by completing square. If k0 done.
+
+### IIa. k≥y (physical K≥Y)
+B2 coefficient under KYZ weight≤17−24(y+1)/(z+1) ≤17−4(y+1). If positive, E KYZ≤(z+2)E KY≤7E KY; if negative drop. B1 has −102KY+45Y²−12KZ−186K≤−57KY−12KZ−186K. Thus B1+B2≤−174k in expectation: worst y1 gives residual +6E KY≤12k, y≥2 gives coefficient≤−22 (all other negatives favorable). For B3 use same-law E KA≥EH K/7 and pointwise Q≥H(K−2Y/3), giving
+ E B3≤12E[YH]−(60/7)E[KH]≤(24/7)E[YH]≤(24/7)(y+3)EH.
+Combine base −3EH and −174k≤−174y. Use actual X≤Y and
+ EH≤E[Y²Z/2−Y³/6]=y(y+1)(3z−y+4)/6≤y(y+1)(19−y)/6.
+Sufficient negative remainder follows from
+ 299+15y+54y²−[(24y+51)/7]·y(y+1)(19−y)/6>0.
+After multiply14 this is 4186−113y+y²(298−127y+8y²). Last bracket decreasing on [1,5], min−137, so lower≥4186−565−3425=196>0.
+
+### IIb. 1≤k≤y≤z
+Exact common KYZ moment sticks above give
+ E(B1+B2)/k =
+ (z+2)[41(y+1)−24(k+1)]−24(y+1)(y+2)−186−12(y+1)−12(z+1)−45(k+1).
+Its z slope positive for k≤y, so at z≤5 upper 203y−24y²−244−213k, strictly negative for all k≥1 (quadratic max 203²/96<430).
+
+By true weighted A,Q lower bounds,
+ E B3≤E HK [12−18(y+3)/(3z−y+6)−6(k+1)(k+2)/((y+1)(y+2))].
+If coefficient nonpositive there is no debt. Otherwise true K-bias mixture has y′=y+1,z′=z+1,x′≤y′; bound EH in each shifted law by y′(y′+1)(3z′−y′+4)/6 from X′≤Y′. Consequently
+ E B3≤ k max(0, (y+1)(y+2)(6z−5y+3)−(k+1)(k+2)(3z−y+6)).
+The inside is increasing in z because k≤y, hence upper at z5.
+For k≥2, upper per k on B1+B2+B3 maximized by k2 (both debt coefficient and donor penalty decreasing in k). If B3 bracket zero then already negative. Otherwise combined bound
+ −5y³−6y²+304y−856
+ is concave on [1,5]; tangent at y4 gives −56+16(y−4)≤−40. Thus all c-late score nonpositive, base strict.
+For k=1, if debt positive, combine c-late upper with base (dropping −3EH) to get
+ −5y³−60y²+457y−816.
+Concave on [1,5]; tangent at y3 gives −120−38(y−3)≤−44. If debt zero earlier negative. Thus total strictly negative.
+
+This proves entire actual raw W0, X>0 guard with one fixed approved global J′ and all original a placements, via exact actual Γ volume, common shape-bias inequalities and scalar concavity. No raw cap sign enumeration. K0 included. Other pure minimum branches X0 and K0,W,X>0 assigned independently. No claim of 1192 retirement before full OR and curator audit.
+
+
+### w4_A1B5_Q0110_1192_fixed_Jprime_W0_X0_independent_full_OR_audit_1926
+
+# Q0110 1192 independent W0/X0 mathematical audit and full same-J′ OR (1926)
+Reviewed 0359 `w4_A1B5_Q0110_1192_Wzero_Xpositive_fixed_Jprime_analytic_1925.md`, 1755 `w4_A1B5_Q0110_1192_Xzero_uniform_fixed_Jprime_Gamma_analytic_1755.md`, and K0 signed `w4_A1B5_Q0110_1192_K0_true_initial_c_fixed_Jprime_tail_capacity_1925.md`. Mathematical FULL PASS with a scoped clarification of weighted pair inequality below. Old source-group scope (9) independent curator, not inferred from math.
+
+Actual graph: a,b incomparable true minima; B={x,y,z,w} all b-private and incomparable a, x<y,x<z only internal order; c genuine common zero C-minimum D(c)={a,b}, incomparable all B. Freeze actual retained C′=C\{c} word, no exterior predecessor of any B or c, actual caps determined by first true retained successor or terminal sentinel. Discrete raw caps X≤Y,Z≤5,W≤4,K≤5, X≤5 not a separate 4 bound. All uppercase physical windows in source notes are true late prefix Γ sums after the first common gap, distinguished from raw lengths x,y,z,w,k. Fixed J′=3Sax+2Syz+3Sxw+2Scy+3Swc, original strong orientations x→w→c→y→z and a→x; S=1 forward,−2 reverse. No chartwise price change.
+
+## 1. Exact original a rank and all flag identities independently replayed
+For each initial/late flag, first base marks are complementary to late set; preserve x<y,z whenever both first; enumerate actual first base words on x,y,z,w,c satisfying internal order. If c first, r_c its rank-before; if c late r_c=n0 (# first marks). True weight 2+r_c (one a before b, 1+r_c after b before c/first retained name). Adverse x<a count (r_c−r_x)_+ if x first, zero if x late. Thus raw Sax=weight−3A. For other four comparisons, fix actual first literal order, first/late orientation, and baseline sign of both late comparisons. This exactly counts a positions, not a constant-weight approximation. Independent true first-word recurrence gives for W0, X>0, both-late baseline failure−2:
+Late set: (weight,baseline J′,bonus yz,bonus cy)
+∅ (160,−434,0,0); y (42,−111,0,0); z (42,27,0,0); yz (18,−54,108,0); xyz (5,−28,30,0); c (48,−186,0,0); yc (15,−102,0,90); zc (15,−12,0,0); yzc (8,−55,48,48); xyzc (3,−24,18,18).
+Every value independently matched 0359. Their exact general Γ polynomial B0+B1+B2+B3 follows by free tail coordinate volumes and genuine x<y,z fork when x late:
+B0=−434−111Y+27Z+54YZ−108F(Y,Z)+2H−30A;
+B1=−186K−12YK−90F(K,Y)−12ZK;
+B2=41YZK−48[KF(Y,Z)+ZF(K,Y)];
+B3=12HK−18KA−18Q.
+Here F(A,B)=area u≥v in [0,A]×[0,B]; H fork mass; A fork failure y≥z; Q fork+c failure y<c. Each raw late slot has independent Exp(1) gap, literal order volume g^q/q! expectation1, so exactly restores original total after first-word count, no double integration. Actual K0 gives all K terms zero.
+For X0, all optional y,z,w,c late have no mutual real relations. With both-late baseline forward1, same independent counting gives (weight,J′): ∅160,−434; y42,−111; z42,27; yz18,54; w28,−164; yw9,−45; zw9,−15; yzw5,11; c48,−186; yc15,−12; zc15,−12; yzc8,41; wc10,−14; ywc4,10; zwc4,10; yzwc3,30. All 16 match 1755 exactly. Each both-late failure correction is minus3 times fixed edge weight times listed true weight times failure area and other optional products. Thus the complete 16-term product/correction polynomial in 1755 exactly follows, including all triple and quadruple correction factors 30,48,90,24,36,18,27. No per-cap profile checks.
+
+## 2. Weighted Γ and fork claims audit (0359)
+Nested actual prefixes of independent Exp(1) gaps: multiplying any nonnegative homogeneous degree-j gap monomial by prefix length of raw b costs at most b+j in expectation relative to same monomial. Expand any positive prefix polynomial as monomials, ratio is their true positive weighted mixture. Size-bias by K is k times the positive mixture of laws shifting one of its first k actual gap shapes +1, preserving all other independent gaps; consecutive prefix groups then remain Gamma with exact shifted integer shapes. H has positive expansion X(Y−X)(Z−X)+X²[(Y−X)+(Z−X)]/2+X³/3. All used moment degree bounds apply to these true positive terms.
+Scope clarification: ascending free-pair ratio F(A,B)/(AB)=A/(2B) for A≤B. Its mean ≥(a+1)/(2(b+1)) under product of positive actual prefix weights PROVIDED at least one factor A is present (the source prose 'under any positive monomial weights' should be read with this necessary smaller-prefix size-bias; absent A factor unweighted mean is a/(2b)). Every use in 0359 is under KYZ which includes the relevant smaller A factor and is thus valid. Proof: condition on B and internal relative coordinates within A, outside B and between A,B. Initial R=A/B has Beta(a,b−a), independent of ratios. Each other prefix length is nondecreasing in R (proportional to R if below A, affine nondecreasing if between, constant if beyond B); A factor size-bias shifts first shape +1, remaining monotone weights only increase mean by elementary covariance. Ties a=b obvious. Descending F≥AB/2 pointwise. For K≤Y≤Z under product KYZ exact adjacent sticks K/Y and Y/Z independent Beta, weight K Y Z=Z³ (Y/Z)²(K/Y), so weighted mean F(K,Y)/(KY)=(k+1)/(2(y+1)); F(Y,Z)/(YZ)=(y+2)/(2(z+2)). These are the precise actual factors used.
+Fork for Y≤Z: write M=∫_0^X(Y−s)² ds, B=∫_0^X(Y−s)ds; H=M+(Z−Y)B,A=M/2. For a=y−x, independently integrate E M=x[a²+(x+2)a+(x+1)(x+2)/3], E B=x[a+(x+1)/2]. Difference E M−(2/3)(y+2)E B=x(a²+a)/3≥0, implies E M≥2E B. Z−Y independent, z−y≤4 yields EA≥EH/6. Under K bias with K≥Y, any selected gap shifts z−y upward by at most1, x′≥1; hence E KA≥E KH/7. With K≤Y every selected gap shifts y,z both +1, so ratio≥(y+3)/(3z−y+6). These are true weighted mixture inequalities.
+For Q, normalized y marginal density f(s) proportional to ∫_0^{min(X,s)}(Z−t)dt; f(s)/s nonincreasing (on s≤X, equals Z−s/2 times same normalization, thereafter constant/s). Hence y is stochastically no later than triangular 2s/Y by monotone likelihood ratio. Expected (K−y)_+≥K−2Y/3 if K≥Y, and ≥K³/(3Y²) if K≤Y; multiply H gives Q bounds. Under HK and K≤Y, condition Y and ratios within/between prefix K,Y; R=K/Y initially Beta(k,y−k), K contributes first shape +1; H nondecreasing in R because X≤Y increases with R whether X≤K (proportional) or K≤X≤Y (affine), fixed Y,Z and ∂H/∂X≥0. So weighted E R²≥(k+1)(k+2)/((y+1)(y+2)), tie trivial. This preserves original weighted law, not independently averaged normalized local probabilities. All Q/A claims PASS.
+
+## 3. 0359 W0 scalar branches independently checked
+For y≥z, F(Y,Z)≥YZ/2 and A≥H/2, hence EB0≤−434−84y−13EH. k≥y yields B2≤−7YZK and Q≥HK/3 so B3≤−3HK, B1 negative. For 1≤k≤y, weighted B2 coefficient≤17−24(k+1)/(y+1). If positive, use EY ZK≤(z+2)E YK, EYK=k(y+1), EZK≥kz, EF(K,Y)=k(k+1)/2 to get per k upper (z+2)[17(y+1)−24(k+1)]−186−12(y+1)−12z−45(k+1). If bracket<12, negative; otherwise replacing z≤y,k≥1 maximizes at z=y,k1, yielding 17y²−21y−350≤−30 on [1,5]. B3≤3HK, EHK≤8EH, retained base leaves ≤11EH−434−84y≤(11/3)y(y+1)(y+2)−434−84y<0 by convex endpoints, value−84 at y5.
+For y≤z, EB0≤−299+159y−54y²−3EH<0 alone (integer y not needed). If k≥y, B2 coefficient≤17−24(y+1)/(z+1)≤17−4(y+1). B1≤−57KY−12KZ−186K, multiplying positive B2 by EY ZK≤7E KY. At y1 residual ≤6E KY≤12k; y≥2 nonpositive, hence B1+B2≤−174k. Weighted KA/HK and Q bounds give B3≤12E YH−60/7 E KH≤24/7 E YH≤24/7(y+3)EH. H≤Y²Z/2−Y³/6 gives EH≤y(y+1)(3z−y+4)/6. At z5 and k≥y sufficient polynomial (multiply14) 4186−113y+y²(298−127y+8y²)>0; bracket decreasing to−137 at y5, lower≥196. PASS.
+For k≤y≤z, exact weighted sticks give (B1+B2)/k formula in source, expanding after z5 upper 203y−24y²−244−213k<0 by quadratic vertex. Weighted KA,Q give B3≤E HK times specified coefficient. If positive, E HK/k ≤(y+1)(y+2)(3z−y+6)/6 via actual shift. Multiplication yields debt/k ≤ max(0,(y+1)(y+2)(6z−5y+3)−(k+1)(k+2)(3z−y+6)), increasing in z. At z5, if k≥2 and positive debt, replace k by2 and add donor per k to get exact polynomial −5y³−6y²+304y−856: concave, tangent y4 −56+16(y−4)≤−40. If k1, add base polynomial and exact debt to obtain −5y³−60y²+457y−816: concave, tangent y3 −120−38(y−3)≤−44. All signs strictly correct, k0 earlier base. Therefore full W0 X>0 true theorem PASS.
+
+## 4. 1755 X0 moment and scalar audit
+Actual nested prefix product formula sorted shapes r_i with powers e_i =∏(r_i+Σ earlier e_j)_{e_i}; follows independent Gamma ratio/bias. Consequently EAB≤(a+1)b and a(b+1), ETAB≤(t+2)EAB, EAB²≥(b+1)EAB. Association for coordinatewise nondecreasing functions of independent actual gaps gives E[T F(A,B)]≥t E F(A,B) (iterated one-dimensional covariance). F coordinatewise increasing; if a≥b, F≥AB/2; if a≤b, F=A²/2. All exact.
+Common yz base if y≥z ≤−434; else −434−111y+27z+54y(z−y)≤−299+159y−54y²<−181. C0 w increment if y≥z nonpositive; y≤z use E W Y²≥(y+1)E WY and E W Y Z≤(z+2)E WY leading −164w−15E ZW+(11z−38−15y)E YW. Positive only y1, coeff≤2, E YW≤2w, paid. If Y0 or Z0, dropping genuine negative terms gives upper −434+27t−164w−186c+(10t+6)E WC−(90+36t)EF(W,C). If w≥c nonpositive pair term; w≤c use EWC=w(c+1)≤6w, EF=w(w+1)/2, plus −164w yields (42t−173)w−(45+18t)w²≤37w−45w²≤0 for integer w≥1 (w0 trivial). Strict.
+W0 four cap order terms: c≥y≥z negative by both F half product. c≥y≤z gives Δ≤−186c+(17z−2−24y)E CY, using actual moment ratios while dropping extra negative F contribution from pair terms. Positive factor upper (83−24y)(y+1)≤118 for integer y, continuous max<120, hence strict. c≤y≥z yields Δ≤−186c−12E CY−45E C²+(17y+22)E CZ−24E C²Z. Subguard c≤z≤y exact nested moments give Δ/c≤−186−12(y+1)−45(c+1)+(17y−2−24c)(z+1); positive coefficient at c1,z=y gives ≤−276+(17y−38)(y+1)≤6, hence Δ≤30. Subguard z≤c≤y, E C²Z=(c+2)E CZ and E CZ/c≤c+1; upper −186+(17y−26−24c)(c+1)≤−186+70<0 on positive term branch. c≤y≤z exact formula decreases c; set c1,z5, t=y+1 gives −684+251t−24t²≤−684+251²/96<0. Thus W0 Δ≤30, base<−181 → strict reserve>151. All actual zero guards may overlap harmlessly and same J′ throughout.
+
+## 5. True source guard and full OR
+For any nonempty actual C′ word, first retained label e must wait some tracked name among x,y,z,w,c; otherwise e is another actual zero C-minimum (only predecessors a,b), contrary unique c. It has no retained predecessor because first in true exterior LE. Therefore min raw cap=0; if C′ empty terminal all raw caps zero. Since actual x<y,z, any zero cap y or z implies X0. If X0 and all Y,Z,W,K>0, first retained e has true predecessor x but cannot have y,z,w,c predecessor; no exterior predecessor and no B predecessor other than x. Also e cannot precede any B nor c (actual guards above). Therefore e is genuinely incomparable with y,z,w,c, themselves an actual 4-antichain, giving forbidden width5 {e,y,z,w,c}. This is the actual mask1 prohibition; hence at X0 at least one Y,Z,W,K zero, covered by section4. Do not extrapolate to synthetic all-positive supports or to arbitrary width.
+For X>0 and W0, section2/3 proves strict J′ at every actual cap. Remaining X,W>0 implies K0 by min raw0 and X≤Y,Z, handled by signed 1925 K0 theorem (strict ≤−194, actual x-tail debt≤169 and first-slot reserve≤−363). These three true disjoint main guards exhaust original 1192 actual support family. All retain exact original a weights and same globally fixed J′; averaging over true retained exterior words preserves signed strict inequality. Under original no-balance strong assumptions, each fixed J′ edge expectation >0, contradiction. Hence complete actual mathematical OR, no per-profile sign scan. Original literal source denominator 9 remains curator independently reconciled; no accounting action taken.
+
+Independent curator verification independently enumerated only actual finite first-slot rank identities (not cap signs): full X0 16 flags, W0 10 flags, K0 8 x-first flags with all actual a,b orders. All counts, reverse counts, baseline prices, and area coefficients in the branch proofs agree exactly. Root+independent full OR accepted; all strict source-unit evidence replaces nine original bearing group extrema. All currently exact mapped source rows are now individually complete, but unresolved old source-dependency families still require audit; neither coefficient-free full width4 nor W5 progress is claimed.
