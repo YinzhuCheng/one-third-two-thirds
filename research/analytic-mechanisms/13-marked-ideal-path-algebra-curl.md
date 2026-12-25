@@ -5260,3 +5260,75 @@ For 0<a<1 their derivatives have N'(a)=∫_0^a s(1−s)^(h'−1) ds, D'(a)=∫_a
  E j ≤ h0/2.                                             (2*)
 
 The conclusion §3 consequently holds under the strictly larger genuine parameter region h0 ≤ 2(m−1)/3. In particular a terminal chain of three actual names, all omitting the same single T label, already closes in the real empty-soft forced-stem model. If the true left e,j volume specializes to W²/2 (D0=0), the same argument uses Beta(3,h') before the truncated i factor and Beta(4,h') at a=1, improving to h0/3; this specialization is not needed and often already closed by other fixed support comparisons. The h0/2 result is the definitive uniform claim, preserving all original weights and the actual u cap.
+
+---
+
+### 1900 — disjoint genuine common-window modules: exact support-cost ratio optimizer and LP dual
+
+Extends1899's one common window to several pairwise disjoint residual common-window modules under a true crossing cover; distinct from pair-support token LP. Freeze genuine retained word E. All restored marked names mutually incomparable, each has actual contiguous legal window in E. Fixed exceptional named cover D leaves residual marks partitioned into modules g, all labels of g sharing exactly the same actual window I_g and different module windows genuinely disjoint original slot sets. Same legal slot touching is overlap, not disjoint. Any true exceptional placement splits original slots; residual windows remain equal within each g and disjoint across g. Exact pairwise comparison law in each actual exceptional fiber follows1886/1896. Original fixed score compares residual labels and retained anchors only (exceptional-read terms need separate actual bound); pair scores S_xy=3·1(x<y)−2 and fixed weights. Same-module residual pairs compare with prob1/2; cross-module deterministic in this true E; deterministic/extracted anchors also constant. Collect these into C. For each g define fixed actual cell score G_{g,j} (sum of its remaining weighted residual-anchor raw scores for that cell), a_g=|I_g|, B_g=Σ_{j∈I_g}G_{g,j}, µ_g=B_g/a_g. If actual exceptions occupy cell counts κ_j, k_g=Σ_{j∈I_g}κ_j, then exact conditional score
+J(κ)=C+Σ_g [B_g+Σ_{j∈I_g}κ_j G_{g,j}]/(a_g+k_g)
+ =J_0+Σ_g [Σ_{j∈I_g}κ_j(G_{g,j}−µ_g)]/(a_g+k_g),
+where J_0=C+Σ_g µ_g. No score changes or actual exception equal weighting.
+
+#### Actual named support and exact worst conditional ratio objective
+For each exceptional name w, permit module edge w→g iff actual original legal window of w intersects I_g. On such edge define signed best incremental cell benefit
+d_{wg}=max_{j∈legal_w∩I_g}(G_{g,j}−µ_g).
+This max is a true endpoint segment/cell score (all compared anchors fixed). Permit an outside dummy g=0 with contribution0 only if w has an actual legal cell outside all module windows. No fake outside placement for forced exceptions. Every exceptional name must be assigned one allowed group. Since exceptions are genuinely mutually incomparable, any such group assignment and independent best-cell choices are simultaneously legal (if multiple names share a cell, their literal orders exist). For a given group subset S_g of assigned exception names, k_g fixed, numerator linear in their actual cell scores, so maximization chooses these best true cells. Thus exact maximum CONDITIONAL score over all true exceptional placements is
+J_0 + max_{(S_g) actual allowed partition} Σ_{g≥1} f_g(S_g),   f_g(S)= (Σ_{w∈S}d_{wg})/(a_g+|S|), f_g(∅)=0,
+and f_0=0 for outside. This is not maximization of actual weighted global law: it supplies a uniform upper envelope sufficient for original signed proof, and no expectation claimed equal to worst placement. Assignment supports derived from actual window intersections, not cap profile coincidence.
+
+#### Structural configuration LP dual with sorting separation
+Replace integral partition by fractional group configurations: variables z_{g,S}≥0 for allowed subsets S of names supporting g, constraints Σ_S z_{g,S}=1 for every group including outside, and Σ_{g,S∋w}z_{g,S}=1 for every fixed named exception w. Maximize Σ_{g,S}f_g(S) z_{g,S}. Every actual integral assignment is feasible, so LP upper-bounds exact max. Dual prices α_w (actual name) and β_g (group), unrestricted for equalities:
+min Σ_w α_w+Σ_g β_g, subject to β_g+Σ_{w∈S}α_w≥f_g(S) for every allowed subset S. Empty subset gives β_g≥0.
+A certificate with J_0+Σα+Σβ≤0 proves uniform fixed-score inequality, and thus original true score after weighting all genuine residual/exception words. No enumeration of allowed assignments is necessary to verify a proposed certificate. For module g and fixed cardinality k, worst dual violation f_g(S)−Σα equals sum of k largest values
+d_{wg}/(a_g+k)−α_w
+among actual w supporting g. So dual constraints are exactly top-k prefix-sum tests for each k (k=0 trivial); this follows from cardinality-separable objective, not cap enumeration. Outside dummy worst violation sum of all negative prices' magnitudes among actual outside-allowed names. This is an exact algebraic support-cost dual for the relaxation, not a claim that arbitrary signed ratio assignment has integral LP. It retains labels, support incidence, true denominator masses and fixed price contributions.
+
+#### Simple assignment-free sufficient bound (no LP needed)
+Let e_g=#names actually supporting g. For every actual assigned name with positive d, denominator≥a_g+1; negative d denominator≤a_g+e_g. Thus define per-edge upper influence
+u_{wg}= (d_{wg})_+/(a_g+1) − (−d_{wg})_+/(a_g+e_g),
+outside0. Then J(κ)≤J_0+Σ_w max_{g actually supported} u_{wg}. Each exception charged once across disjoint modules; signed forced negative costs retained if no outside edge. This is exact elementary upper guard, stronger than separate independent module worst budgets, and no curvature remainder.
+
+#### Exact integral flow subdomain
+If for every g its actual best d_{wg} equals common d_g≥0 for all w supporting g (e.g. every supported label can legally reach the same maximum-score cell), then f_g depends only on k and is concave increasing: d_g k/(a_g+k). Its discrete marginal reward at occupying the l-th slot is u_{g,l}=a_g d_g/[(a_g+l−1)(a_g+l)], nonincreasing. Construct module capacity slots l=1..e_g (outside zero slots up to #allowed); connect every actual eligible w to all these slots of its allowed group, with reward u_{g,l}. Exact assignment max equals maximum weight integral bipartite matching covering all fixed names: for any k assigned to group, they can use the first k capacity slots, attaining exact telescoping f_g(k), and by nonincreasing rewards no other k-slot choice larger. Standard bipartite assignment LP integral (or alternating-path flow), so here an exact polynomial-size support-cost LP/mincost flow, no subset configurations. Dual name price plus slot price (slot capacity at most1) yields exact worst conditional upper certificate. Negative or unequal d require the general ratio/configuration relaxation or other bound; do not assume submodularity/integrality there. This flow is on genuine exception-to-module supports, not pair comparison labels or virtual score paths.
+
+All statements under the original true retained word and fixed residual comparison list; sum outer/exception word weights only after same uniform conditional bound or actual weighted estimate. General width/degree free. No original D9 source count or W4/W5 changes.
+
+---
+
+### 1901 — exact true weighted crossing-cover score via supported-slot rational operators
+
+Complements1900 worst-assignment dual with exact original-law summation (can close cases whose conditional worst score is positive). Freeze true retained word E. All marked labels mutually incomparable with actual legal slot windows. Fixed exceptional set D leaves disjoint genuine equal-window residual modules g (module I_g, a_g original slots, m_g≥1 residual labels). Score compares residual labels and retained anchors only; same-module pairs have −1/2 expected raw S, disjoint-module comparisons deterministic in this retained word; collect constants C, remaining fixed anchor cell scores G_{g,j}, B_g=Σ_{j∈I_g}G_{g,j} as1900. Every original slot cell belongs to at most one module (or outside). All original support sets and named comparisons are genuine.
+
+#### Exact supported exceptional word generating series
+Partition exceptional names into types t only by identical actual legal original slot sets K_t (and if needed preserve more labels; score here does not read exception names). Let k_t actual named multiplicities. Formal variable z_t. For original cell j put s_j(z)=Σ_{t:j∈K_t}z_t. In that genuine cell, all possible finite words of allowed exception types have ordinary series (1−s_j)^{-1}: order within same physical slot is literal, multinomial coefficients retain type order. Product across all actual cells, extract coefficient z^k and multiply ∏ k_t!: each type-word admits exactly factorial assignments of its distinct true named labels globally. Thus it counts every genuine reduced exceptional word once. No fake independent product of individual caps: overlap encoded by common linear form s_j and true slot-word ordering.
+
+For each module g define local P_g(z)=∏_{j∈I_g}(1−s_j)^{-1}, and outside P_0 product over other cells. Let D=Σ_t z_t∂_{z_t} acting on a LOCAL module factor (variables shared across factors, so apply before multiplication). A monomial in that local factor of total degree h represents occupancies with h exceptions physically inside I_g. Residual same-window genuine legal denominators a_g+h, a_g+h+1,...,a_g+h+m_g−1, so exact restoration factor (a_g+h)^{↑m_g}. Consequently
+F_g=(a_g+D)^{↑m_g} P_g,
+where rising operator means product of commuting factors (a_g+D+j), j0..m_g−1. Then total complete original count
+Z(k)=∏_t k_t! ·[z^k] P_0 ∏_g F_g.
+This preserves true exceptional same-slot orders, actual labels, residual restoration factorials and joint support weights.
+
+#### Score numerator and exact support algebra
+For a genuine exceptional occupancy inside module, fixed nonconstant residual score is (B_g+Σ_{j∈I_g}κ_j G_{g,j})/(a_g+h). Thus the identical denominator cancels one genuine rising restoration factor, yielding (B_g+Σ κ_j G_j)(a_g+h+1)^{↑(m_g−1)}. The occupancy-weighted local generating factor for cell j is exactly
+O_j(z)= [s_j(z)/(1−s_j(z))] P_g(z),
+because replacing that cell's word factor by Σ_{n≥0} n s_j^n =s_j/(1−s_j)^2 counts actual number of exceptional names there. Define
+H_g=(a_g+1+D)^{↑(m_g−1)} [ B_g P_g + Σ_{j∈I_g}G_{g,j} O_j ].
+Then exact unnormalized fixed signed score is
+J_total(k)=∏_t k_t! ·[z^k] P_0 [ C∏_g F_g + Σ_g H_g ∏_{l≠g}F_l ].
+No conditional maxima or per-assignment sign tests; the original score weights through actual restoration counts. If an algebraic proof gives coefficient-wise nonpositive combined bracket after positive multiplication, or the particular actual coefficient by a common symbolic binomial inequality, this closes same fixed score. No claim universal nonpositivity for arbitrary support matrix. Different exception types with identical supports can be merged here because score doesn't read exceptional identities; if exceptional comparisons are read, maintain them as marked probes and genuine operators, not this simplified theorem.
+
+The rational series can be grouped by actual support linear form s_j and actual module score G_j, e.g. truly equal cells count as exponent powers of (1−s). These are actual support incidence data, not historical cap keys. This is a direct slot-word / factorial transformation connecting true crossing overlap, residual common-window multiplicity, and signed rank score; cancellation of one rising factor is exact due shared true denominator.
+
+#### One exceptional type simplification
+If all k exceptional labels share one genuine legal original interval K, local c_g=|K∩I_g| actual available cells, c0 outside. Then P_g=(1−z)^−c_g; unsupported c_g=0 gives constant. Let barG_g=(Σ_{j∈K∩I_g}G_j)/c_g if c_g>0. H_g=(a_g+1+D)^{↑(m_g−1)}(B_g+barG_g D)(1−z)^−c_g, D=z∂z (when c_g0, derivative terms zero). F_g=(a_g+D)^{↑m_g}(1−z)^−c_g. Thus denominator powers and exact coefficient transforms are ordinary rising polynomials of actual occupancy, independent of label permutations. Can derive analytic sums for arbitrary k, not individual placements.
+
+#### Genuine crossing two-module example and weighted compensation
+Retained two actual chains L_A<z_A<U_A and L_B<z_B<U_B (plus transitive z_A<z_B forced below), choose true retained word concatenating A then B. Residual x_A satisfies L_A<x_A<U_A, x_B satisfies L_B<x_B<U_B, no cross relation. k exceptional names w share actual z_A<w<z_B, otherwise no cross relation (all x_A,x_B,w mutually incomparable). In this true retained word slots2,3 form A module and slots5,6 B module, each a=2,m=1; actual w legal slots3,4,5, intersecting each module in one cell and one outside. These windows genuinely cross both modules; actual exceptional omission support one cell in each. Fix score S_{z_A,x_A}+S_{x_B,z_B}; both comparisons genuinely incomparable. Each module base score−1/2, supported cell raw+1, so d_g=3/2. 1900 exact flow gives worst conditional improvements 1/2 per first module occupancy, then1/4 for second. With two exceptions, worst improvement1, base−1, nonpositive; with three, worst improvement5/4, so uniform conditional guard fails.
+
+But exact original weighted sum in this retained fiber still closes at k=3. Let h_A,h_B,h_0 be actual occupant counts, sum k; because one allowed cell each, every such triple has k! genuine named reduced words, same residual weight W=(2+h_A)(2+h_B). Conditional score−1+(3/2)h_A/(2+h_A)+(3/2)h_B/(2+h_B). Thus total count/k!=
+4 binom(k+2,2)+4 binom(k+2,3)+binom(k+2,4)
+and total unnormalized score/k!=−4 binom(k+2,2)+2 binom(k+2,3)+2 binom(k+2,4)
+by ordinary weak-composition sums (Σh_A=binom(k+2,3), Σh_A h_B=binom(k+2,4)). Score numerator per binom(k+2,2) is (k²+3k−24)/6, negative for k≤3, positive for k≥4. At k3 true W_total=6·85=510, J_total=6·(−10)=−60, despite actual conditional positive placements. This is a genuine exact crossing-support weighted compensation with repeated exception type, not equal weighting of quotient states or invented donor. Scope only this actual retained word; other legal retained orders would require same-score guard separately. Degree≤10 for k≤3 because ≤11 true points; not a historical D10 source claim.
+
+General theorem width/incomparability independent under actual disjoint common-window residual and free-name support guards. No W4/W5 work or source counts.
