@@ -604,3 +604,11 @@ $$ f_k\le\frac{(h+1)_l}{(h+k+1)_l}\le[1+kl/(h+l)]^{-1}.$$
 互补：两真实完整坐标三角律的交集亦是真三角，公共 subdistribution 质量 $\rho=D(\min(A,B),\min(Z,U))/\max(D_A,D_B)$, $\delta=1-\rho$ 即 TV。两独立恢复都取同公共分量概率 $\rho^2$，每个对应比较条件交换对称，故两 homologous 比较和 $\le2-\rho^2$。单真臂最大 occupancy $\tau(A,Z)=\max_t(F_x-F_z)$，令 $r=A/Z$，$\tau=(1-r)/(1-r/2)$ 当 $r\le1/2$，否则 $1/[4r(1-r/2)]$（首段凹二次式的最大，次段递减）。真实 cross-port 替换任一完整臂的边际 CDF 误差 $\le\delta$，合计四边和
 $$\le3-\rho^2+\min(\tau_A,\tau_B)+\delta.$$
 所以真实加权 $E[\min\tau+3\delta-\delta^2]\le2/3$ 为另一充分条件。相同完整帽时 $\delta=0$；若同一臂根/终帽也相等，则 $\tau=1/2$、四边和 $\le5/2$。不把单臂任意帽的 $\tau$ 误当1/2。所有条件需原真实权平均，同固定四边，不自动覆盖 tag47。
+
+## 1205es–et：短链 atom 与同下界任意上帽的双链平衡
+
+真实 B chain 长 k≥2 与真实不比 rooted A 大小 q≥2，二者真实外部下集相同。条件真实 exterior，两窗同 floor，长度 U,V。A 根 a 的归一坐标 Y~Beta(1,q)，与 B order statistics 独立；B 第 r 个内部 atom 为 $E[\binom kr t^r(1-t)^{k-r}]$，$t=\mathrm{clamp}(VY/U,0,1)$。k≥4 可用已签极小 marker atom；k2,3 用 Gamma neutrality 写 Y=WR，W~Beta(1,2)，R~Beta(3,q−2) 独立，q2 的 R=1。固定 R 得 $t=\min(\sigma W,1)$。当 σ≤1，三个 atom 分别 $2\sigma/3-\sigma^2/3$, $\sigma-\sigma^2+3\sigma^3/10$, $\sigma^2/2-3\sigma^3/10$，均≤1/3：第二式 σ≤4/5 由 $\sigma-19\sigma^2/25\le25/76$，之后斜率负。σ≥1，λ=1/σ，连续密度 $2\lambda(1-\lambda t)$，k2 同相应二次式，k3 第 r atom 为 $(\lambda/2)(1-\lambda(r+1)/5)$。所有 atom≤1/3，真实权平均不改。只要全局固定 $P(b_1<a)\ge1/3,P(b_k<a)\le2/3$，真实固定秩必平衡；无图内换秩。故 er 同下界 nested 扩展至 k,l≥2；等2真 h≤7 时 $(h+1)_2/(h+3)_2\le72/110<2/3$，D9 足够。
+
+若 **双方都是实际 chain modules** 大小 l,k≥2 同真实下集，任意真实上集（帽窄侧可因图变化），在 A 窄的真实外词用 I,H shape i,h，恢复量 $I^l(I+H)^k$，真实词质量 $(i)_l(i+h+l)_k$，同 er 的 Beta neutrality 得 $P(A_{last}<B_1\mid word)\le(h+1)_k/(h+l+1)_k\le[1+lk/(h+k)]^{-1}$。若 A 宽，则 all A before B root 至多 $1/\binom{l+k}{l}\le1/3$。由真包含窗额外 rank gap $h\le\Delta-l$，另一方向对称，因此
+$$\Delta\le\min((2l-1)k+l,(2k-1)l+k)=2lk-|l-k|$$
+足使两个**固定原 last-vs-root** 概率均≤2/3。两根若不平衡，选实际全局强早根一次，与其链及另一根作 atom sweep，得真正平衡对。等 N≥2 得 Δ≤2N²，等2用上面的精确 h≤7 到 D9，即使上帽序逐词变化也成立。双方 chain 守卫不可扩为任意 rooted modules；同上集反序对偶。无原源等级变化。
