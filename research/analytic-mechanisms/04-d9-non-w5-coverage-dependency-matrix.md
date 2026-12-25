@@ -9674,3 +9674,124 @@ All suffix coefficients, rank polynomials and endpoint coefficient identities in
 
 
 Independent curator audit of E 0230/0233: actual successor precedes v after b, eats a true incomparable incidence for top chain, so t≤8; unrestricted equal-cap hole ratios for r3≤15/26 even with coarse t9, r2≤36/55. For short-root vs zero, t1<c genuine k≥2,t≤7 ratio≤28/45; c<t1 true a<b exterior words begin a,b consecutively (all other exterior names above b), so a/b swap gives one earliest hole while shifting all cap counts by1; combined denominator at equal last cap t+k is (t+k+1)^2, numerator t(t+1), hence ≤.72. Unmatched words b<a have k≥2. Same fixed paired price with S_t1,c/10 negative across original full multiplicities; no per-word direction change. No source grade.
+
+
+## Complementary actual B graph (canonical key156): complete q0 true m0/m1 guard
+
+Actual B graph 0<2,3,4 and 1<2, width3, so m≤1 actual zero minimum. True b below all B, a incomparable all B, all C above a,b; q0 globally fixed a→all B,b→a. Base actual caps [7,5,6,5,5]−m, c≤4, cap monotone. All original B strong word possibilities reduce to actual root order and c position: m0 direct same Sa0; m1 if 1→0 or c→0 use true star-hole gates with same original price; else 0 before both, original 0→1→c or 0→c→1, each fixed original price. Actual width4 antichain {c,2,3,4} forces first real C′ support to c or a leaf/successor (min C,Z,U,V=0), never a synthetic cap. All true external words/weights retained. Root and independent 1946 signed all five, and curator exact rank moments independently checked below. No old historical tag or new denominator assigned.
+
+### Graph B nozero: true star Gamma rank proof, one fixed comparison
+Actual B graph has 0<2,3,4 and 1<2, all B above b, a incomparable with B, true C above a,b. Assume original a→0 strong. Nozero m=0. Freeze any actual C word and its ordered coordinates. Let g be its first gap, raw caps X=K0,Y=K1,Z=K2,U=K3,V=K4. In independent Exp(1) gaps after homogenization, cumulative cap lengths are first gap g plus raw cumulative gap sums. Actual cap bounds [7,5,6,5,5], hence X≤min(U,V)≤5. Also X≤Z, Y≤Z, and min of all caps is zero (actual first support). The proof uses only fixed Sa0 for every actual exterior word.
+
+If X=0, condition on g and all other B coordinates, before integrating b. Root0 coordinate t is supported on [0,g] truncated by its true successor coordinates. Integrating b gives density min(t,root1,g); integrating a gives independent uniform a on [0,g]. This t density is stochastically no larger than density proportional to t on [0,g]: its likelihood ratio to t is nonincreasing, including at actual successor truncation. Thus Pr(a<0)≤2/3 under the true original conditional law.
+
+Otherwise Y=0. Root1 coordinate s in [0,g], root0 t∈[0,g+T], T the sum of X true gaps. Define L₂,L₃,L₄ the actual tails after T until the respective successor caps. They are nested prefixes of the same unused gaps, independent of g,T; their shapes are ≤6−X,5−X,5−X respectively. Integrating both minima a,b and all three successors exactly gives the full unnormalized Sa0 moment with integrand
+g min(t,s)(3 min(t/g,1)−2)(g+T+L₂−max(t,s))(g+T+L₃−t)(g+T+L₄−t).
+Here min(t,s)≤g, and all factors are nonnegative before multiplying the score. No rank-table weighting. Gamma independent rate1 integration is exact by simplex homogeneity (same factorial for mass and score).
+
+Expand by choosing either L_j or the remaining common factor from each successor. Let e=0/1 indicate whether factor2 retained, n=0,1,2 number of retained factors among 3,4; k=e+n. The coefficient of product of omitted L labels after integrating g,T,s,t is
+p_en(X)=3(X)_{k+1}/(k+1)+sum_i a_i(4+k−i)!(X)_i.
+First term follows from t≥g, s∈[0,g], so min(t,s)=s and the common factors all T−(t−g). For t≤g, put t/g=x,s/g=y. Integrate y: ∫min(x,y)dy=x−x²/2; ∫min(x,y)(1−max(x,y))dy=x(1−x)/2. Thus a_i is the coefficient of q^i in
+∫_0^1 (3x−2)(q+1−x)^n [(x−x²/2) if e=0; q(x−x²/2)+x(1−x)/2 if e=1] dx.
+Ordinary Beta moments give a vectors indexed i=0..k:
+(0,0): (−1/24);
+(0,1): (−3/40,−1/24);
+(0,2): (−7/120,−3/20,−1/24);
+(1,0): (−1/24,−1/24);
+(1,1): (−1/30,−7/60,−1/24);
+(1,2): (−1/40,−1/8,−23/120,−1/24).
+These are six exact structural polynomial coefficients, not cap-specific checking. Therefore full score numerator is
+p12 + p02 E L₂ + p11 E(L₃+L₄) + p10 E(L₃L₄) + p01 E[L₂(L₃+L₄)] + p00 E(L₂L₃L₄).
+
+Scalar X lies in [1,5]. The coefficient formula above gives the following elementary sign envelopes and actual nested-gap moment payments. All are evaluations of this one common six-polynomial formula, not sign checks over native cap profiles. For any K_j=0 tail its product vanishes. Increasing nested tails to their maximum cap shapes increases every nonnegative product on the same Exp coordinates.
+X=1: base −250. Only positive p00=2, p01=−7, p10=−3, p11=−34,p02=−56. For actual nested tail product, E L₂L₃L₄≤(shape(L₄)+2)E L₂L₃≤6 E L₂L₃, and symmetric with 3/4. This follows by gamma size-bias of any monomial of degree2. Thus positive 2 triple is ≤6(E L₂L₃+E L₂L₄), paid by −7 each.
+X=2: base −378; only positives p10=2,p00=5. Actual E L₃L₄≤(3)_2=12 and E triple≤(3)_3+(3)_2=72 by enlarging to L₃=L₄~Gamma3 and L₂=L₃+Exp. Total positive≤384. If L₂ is nonzero, actual E L₂≥1 and p02=−60 pays this excess; if L₂ vanishes triple vanishes and positive≤24.
+X=3: base −462; only positives p10=10,p01=6,p00=8. Largest nested endpoints Gamma2 for both 3/4 and that variable plus one Exp for 2 give respective moment maxima6,8 for each pair,30 for triple. Positive≤60+96+240=396.
+X=4: base −436; only positives p11=20,p10=21,p01=17,p00=11. The shape bounds are 2,1,1; respective maximum moments give≤40+42+102+88=272.
+X=5: base −216. L₃=L₄=0 and only p02 E L₂≤48 remains. Thus strict.
+For every actual exterior word the single fixed original Sa0 is nonpositive; summing with the original true weights contradicts the strong direction. No original source count or claim for m=1. The remaining solezero case must retain c and its genuine a,b predecessor constraints.
+
+### Graph B solezero c before 0: fixed true star hole donor
+Actual graph B 0<2,3,4 and 1<2, common b below B, a incomparable B, selected solezero c above a,b and incomparable with B, all retained C above a,b. Original no-balance directions b→a and c→0. Freeze every exterior name except the actual star 0,3,4, including 1,2,a,b,c,C′. Freeze also one of the two literal orders of 3,4 in this restoration, without changing price. Their true legal weak-hole tuples after b are nondecreasing triple indices with actual individual upper deadlines; 0 additionally before retained 2. The set is a lower cap box inside the uniform weak triple lattice, so its componentwise increasing event c<0 has probability no larger than unrestricted uniform weak triples with a shared latest deadline S (FKG). Empty fibre ignored. Let k count all holes before c and t=S−k be holes after c. If t≤0 then c<0 impossible. Otherwise k≥1. The true latest leaf's actual incomparable degree includes a,c and the other star leaf; any exterior name after c and before its earliest actual C′ successor is incomparable to it (there are no external predecessors after c). Thus at most six additional exterior such names, including 1/2 if present; t≤7. The unrestricted c<0 ratio is binom(t+2,3)/binom(k+t+2,3). For k≥1 it is at most7/10; for k≥2 it is at most7·8/(10·11)=56/110. If exterior b<a then a<c implies k≥2; Sba=1. Otherwise Sba=−2. The single fixed original certificate J=Sc0+Sba/4 has conditional upper bound at most 3(56/110)−2+1/4<0 in first case and 3(7/10)−2−1/2<0 in second. Summing over both leaf orders and all actual exterior words with actual multiplicities contradicts original strong directions. No change of score by cap fibre; no claim for original 0→c.
+## Original 1→0 branch (any selected zero count)
+Same true star restoration, now retained marker v=1. Latest leaf incomparable to 1 and other restored leaf consumes two of Δ, so t≤8. Thus k≥1 yields S10≤2/11; k≥2 yields S10≤−4/11. Actual b<a<1 gives k≥2 and Sba+Sa1=2; both other legal exterior orders give −1. Hence fixed J=S10+(2/11)(Sba+Sa1)≤0 throughout genuine exterior law. This uses original a→1,b→a and 1→0. Does not require a chosen per-fibre comparison.
+
+### Graph B solezero, fixed original 0→1→c, actual c cap0
+True graph 0<2,3,4 and 1<2, c solezero above a,b and incomparable B, all actual C′ retained. Original gates a→0 and original strong 0→1→c. Fixed J=2Sa0+S01+S1c, same for every true exterior word. This note covers C=0 only; other true branches will use this same price.
+
+Freeze actual C′ word. First-gap variable g independent Exp(1) after homogeneous Gamma integration. Actual raw cap tail sums for roots0,1 are T,Y; successor2 tail Z, leaf3/4 tails U,V. They are nested prefixes of actual independent Exp gaps, independent g. T≤U,V,Z, Y≤Z; U,V,Y shapes ≤4, Z≤5 by D9 actual degree. Actual c coordinate h∈[0,g]. Root coordinates t,s independently capped by g+T,g+Y; a<c and a<C′ give a uniform [0,h], b below all marks gives min(h,t,s). Successors integrate exact factors g+Z−max(t,s), g+U−t,g+V−t. Raw score after integrating a,b,c has kernel
+F_g(t,s)=6A+(3I(t<s)−8)G+3D,
+G=∫_0^g h min(h,t,s)dh;
+A=∫_0^g min(h,t)min(h,t,s)dh;
+D=∫_{s}^{g} h min(h,t,s)dh (zero for s≥g).
+This is homogeneous degree3 in g,t,s. Thus with x=t/g,y=s/g, its early unit-square kernel F is
+x≤y≤1: −x+6x²−19x³/6−3xy²/2;
+y≤x≤1: y(6x−3x²−5/2)−7y³/6.
+If x≤1<y, F=6x²−19x³/6−5x/2.
+If y≤1<x, F=y/2−7y³/6.
+Both late: F=(1/3) when x<y, −2/3 when x>y. All derive by integrating h over min/max of root caps; no surrogate weights.
+
+Early-early contribution is nonpositive. Expand each true successor factor into its raw tail plus g times (1−max(x,y)) for 2 and (1−x) for 3/4. The six universal coefficients ∫_unit F (1−max)^e (1−x)^n, e=0,1, n=0,1,2, are respectively (0,−1/60,−23/1260) and (−1/144,−41/5040,−5/672). These six structural moments follow directly by splitting y<x and y>x, expanding the indicated powers and integrating monomials ∫_{0<x<y<1}x^i y^j=1/[(i+1)(i+j+2)] and its reverse. No cap-order sign check.
+
+If t late, s early, successor factors independent s, and ∫_0^1 F(y)dy=−1/24. Its entire contribution is nonpositive and may be discarded.
+If s late, t early, successor2 factor after subtraction is Z−(s−g), independent t. Integrating x against (1−x)^n gives respectively −1/24,−3/40,−11/180 using F above. Integration of g^{4+n} multiplies by (4+n)!, hence this whole term is exactly
+−E[(UV+9(U+V)+44)W], W=∫_0^Y(Z−s)ds=Y(Z−Y)+Y²/2.
+W is a nonnegative polynomial degree2 in the actual tail gaps.
+
+Both late negative region may be discarded. Its positive part after g moment 3!=6 is at most
+2 E[ ∫_0^T (U−t)(V−t) ∫_t^Y(Z−s)ds dt ],
+inner integral interpreted zero if t≥Y. In particular at most 2 E[W ∫_0^min(U,V)(U−t)(V−t)dt].
+If W=0, no positive term at all. Otherwise expand W in nonnegative monomials, each degree2. Each induces independent Gamma size-shifts in the same actual gaps; under each component let A≤B be effective shapes of nested min(U,V),max(U,V), with 0≤A≤B≤6. If A=0 there is no positive tail. Otherwise exact moments
+2 E ∫_0^U (U−t)(V−t)dt=E(U²V−U³/3)=A(A+1)(B+2−(A+2)/3),
+E UV=A(B+1), E(U+V)=A+B.
+Their difference from the actual negative mixed donor is
+D(A,B)=A(A+1)(B+2−(A+2)/3)−A(B+1)−9(A+B)−44.
+Coefficient of B equals A²−9. For A≤3 maximize at B=A, giving (2/3)A³+A²−(53/3)A−44≤(9−53/3)A−44<0. For integer 3<A≤5 maximize at B=6, obtaining A(A+1)(22−A)/3−16A−98 increasing on [3,5] (derivative [−3A²+42A−26]/3 positive), hence ≤−8 at5. Only A=B=6 needs correction. This can occur only when both actual U and V are the identical four-gap sum, and all degree2 tilt is within it. Then Y≤U on the real coordinates (actual Y shape≤4). Since Z−s decreases on [0,Y], the positive inner tail integral ≤W(1−t/Y)_+≤W(1−t/U)_+. The outer integral is now bounded by W U³/4 instead of W U³/3. With A=6, its score factor 2 E U³/4=168, whereas E U²+18E U+44=42+108+44=194. Thus strict on every tilted component.
+Summing positive monomial weights proves J≤0 on every actual C=0 word. All discarded terms nonpositive; W0 cases also nonpositive. This is one structural Gamma/donor inequality, not a finite signed cap table. No assertion for C>0 in this note, no source count.
+
+### B onezero fixed 0→1→c, positive c cap
+Same actual graph and J=2Sa0+S01+S1c as the preceding C0 proof. Actual {c,2,3,4} is a four-antichain; first true retained C′ name is above a and cannot precede any of these, since all B incomparable a and c is true minimal common. Width4 forces it to be above some member. Thus, if raw C>0, at least one actual successor2/3/4 has raw cap0, hence root0 is cap0. This is actual width, not arbitrary cap enumeration. If C′ empty all caps0, already C0.
+
+Split actual c initial vs c late without changing J. Initial part is exactly C0 genuine subweight at unchanged other raw caps, proved nonpositive in w4_A1B6_complement_B_m1_01c_Czero_common_Gamma_moment_donor_1755.md. Late c has h=g+h′, h′∈[0,C], so a≤g, b≤min(g,t,s). Raw root0 t=gx≤g.
+
+When root1 s=gy≤g, c after1 always. Kernel after a,b, before c tail integration, apart from g², is min(x,y)(6x+3 I(x<y)−5). Expand successor factors as before. Six common structural moments against (1−max)^e(1−x)^n, with e=0,1 and n=0,1,2, are (1/12,−1/40,−1/30) and (−1/24,−1/30,−1/40), by the two monomial simplex formulas. Only e=n=0 positive. Actual zero successor forces e=1 if successor2 zero, or n≥1 if leaf3/4 zero. Thus all early-root1 terms nonpositive. If successor2 cap0, actual root1 cap0 as well and this finishes.
+
+Otherwise choose a true zero-cap leaf3 (or 4 by actual graph symmetry); write V for other leaf tail, Z for successor2 tail, Y for root1 tail, C for zero tail. All are actual nested prefixes after g. Raw shapes V,Y,C≤4, Z≤5, Y≤Z. One mandatory g−t factor means n=1 or2. The preceding early-root1 moments, integrating g^{4+n+e}, now give full exact negative donor
+−E[C(3ZV+24V+24Z+126)].
+Terms correspond to (e,n)=(0,1),(1,1),(0,2),(1,2). Both tail root1 and c, put s=g+s′ and h=g+h′. Score kernel is x(6x−5+3 I(s′<h′)) g². Integrating x(1−x)^n and g^{3+n} gives prefactors 4V for n1,10 for n2; average 6x=12/(n+3). Integrating h′ then yields exact
+E[4V∫_0^Y(Z−s)(C−3 min(s,C))ds +10∫_0^Y(Z−s)((2/5)C−3 min(s,C))ds].
+As integrands strictly negative for s>C, truncate Y to actual min(Y,C); denote this true prefix by Y again. Since min(s,C)=s, let W=ZY−Y²/2 and W1=ZY²/2−Y³/3. Upper bound is E[(4V+4)CW−(12V+30)W1].
+
+It suffices to prove E[4CW−12W1−C(3Z+24)]≤0 both with raw law and with V as a positive weight. For V term this exactly pays matching donor; the remaining term has stronger slack (−30W1 and −C(24Z+126)). If V=0 its weighted term absent. The V-weight is positive degree1 monomial mixture; in each component all actual gaps independent Gamma size-shifts, with effective shapes y≤c≤5,z≤6,y≤z. W positive degree2 polynomial in genuine gaps, hence E CW≤(c+2)EW by monomial size bias. Also ECZ≥cz by actual nested Gamma increments. Exact
+EW=y(2z−y+1)/2, EW1=y(y+1)(3z−2y+2)/6.
+When y=0, no positive late part, donor negative. Otherwise scalar payoff upper is
+D= [2y(2c+1−3y)−3c] z +2y(y−1)(2y−c)−24c.
+Since affine in z∈[y,6], check the two structural endpoints. Put r=c−y≥0, r≤5−y. At z=y,
+D=−3y²−24y+r(2y²−y−24).
+For y≤3 the slope negative, and y≥4 gives r≤1 with slope≤21, strictly paid by const≤−144. At z=6,
+D=2y(y²−7y−15)+r(−2y²+26y−42).
+On y∈[1,5], const≤−42y (convex quadratic y²−7y−15 max at interval endpoint), slope≤8y (equivalent −2y²+18y−42≤0 by discriminant), and r≤4. Thus D≤−10y. All size-tilted components and raw law satisfy same inequality. Sum their actual positive weights.
+This covers all positive C true width fibres. Combining unchanged J initial and late c parts with the C0 note proves full fixed original 0→1→c orientation, without any cap profile sign table. No source count.
+
+### Graph B solezero: original 0→c→1, complete fixed two-score proof
+Actual same graph and q0 entrance as prior B notes. Original strong 0→c→1, fixed J=S0c+2Sc1 for every actual C′ word. Use true g first gap and raw cap tails T,Y,Z,U,V,C; T≤Z,U,V, Y≤Z, U,V,Y,C shapes≤4, Z≤5. These nested prefixes of true Exp gaps are independent of g.
+
+## c initial, any actual other caps
+Restrict c coordinate h∈[0,g]; exact actual a integration gives length h, b length min(h,t,s) where t=root0,s=root1. Kernel for J after integrating c,a,b is 3D_t−6D_s with D_v=∫_{min(v,g)}^g h min(h,t,s)dh. After scaling x=t/g,y=s/g, both early kernel is (3/2)min(x,y)(2y²−x²−1), multiplied by g³. For root0 late root1 early it is −3y(1−y²)≤0. Both late gives zero. For root0 early/root1 late it is (3/2)x(1−x²).
+
+As in prior B notes expand each successor factor into raw tail Z,U,V plus g(1−max(x,y)) or g(1−x). Six common early-early moments for e=0,1 and n=0,1,2 are (−11/40,−19/240,−31/840), (−7/80,−1/24,−41/1680), directly from the monomial simplex formulas. The full early donor after g^{5+e+n} Γ factors is
+−E[33ZUV+57Z(U+V)+186Z+63UV+210(U+V)+984].
+Root0 early/root1 late positive coefficients ∫(3/2)x(1−x²)(1−x)^n = (3/8,7/40,1/10); g^{4+n} factorials yield positive
+E[(9UV+21(U+V)+72)W], W=ZY−Y²/2.
+No other positive term. Match UV, U or V, and constant separately:
+under each monomial in nonnegative tilt UV (degree2), U/V (degree1), or 1 (degree0), effective Gamma shapes obey 0≤y≤4+d,z≤5+d,y≤z and EW=y(2z−y+1)/2, EZ=z. Need scalar A EW−B z−D≤0 with (A,B,D,d) respectively (9,33,63,2), (21,57,210,1), (72,186,984,0). If y=0 obvious. For integer y≥1, when coefficient Ay−B≤0, remaining A y(1−y)/2−D<0. Otherwise maximize z at zmax=5+d; there EW is increasing in y≤ymax=4+d, giving upper from y=ymax. The three resulting numbers are −51,−132,−906. These are evaluations of one elementary monotone scalar inequality for three structural degree roles, no cap table. Sum actual nonnegative monomial weights. c initial nonpositive everywhere.
+
+## c late (only when C>0)
+True actual antichain {c,2,3,4} means first retained C′ successor supports one member, by width4 and no possible reverse relation. Hence positive C forces at least one actual successor2/3/4 cap0 and root0 cap0. Thus c late gives 0<c surely, and J=6I(c<1)−3. If successor2 cap0, actual root1 cap0 and c late score −3 strictly.
+
+Otherwise call a true zero-cap leaf3, with other leaf4 tail V. For root1 early, J=−3. Kernel −3 min(x,y) (g² before dt ds) times mandatory leaf factor (1−x), and same e=0/1,n=1/2 expansion. Exact coefficients −3/8,−1/5 for e0; −1/8,−3/40 for e1; follow from ∫ min(x,y)dy=x−x²/2 and ∫ min(x,y)(1−max(x,y))dy=x(1−x)/2. After g^{4+n+e} moments and c tail length C, full negative donor is
+−E[C(45ZV+144Z+90V+378)].
+For root1 late and c late, use J≤3 pointwise. Kernel g²x, root0 early x; integrate x(1−x)^n, g^{3+n}, giving 4V and10 for n1,n2. Hence positive ≤E[C(12V+30)W]. Exactly same scalar inequality above, now with actual positive monomial weights CV (degree2) and C (degree1). The two coefficient quadruples (12,45,90,2) and (30,144,378,1) have upper at y=ymax,z=zmax respectively −81 and −642, or immediate negative when Ay−B≤0. All genuine weights preserved.
+Combining c initial and late proves the original fixed J=S0c+2Sc1 nonpositive on all actual words. Together with original order 0→1→c fixed J proof and prior star-hole donors for 1→0 or c→0, this closes B solezero all strong orientations. No original source count claimed.
+
+Independent curator checks: actual m0 common six p_en(X) values recomputed from integral coefficient vectors (all match); all true maximum moments follow nested Gamma size shifts. True star-hole q3 predecessor argument gives t≤7 for c, ≤8 for1, fixed b/a and a→1 payments as stated. The four early two-variable kernel moment arrays (order e=0,1, n=0,1,2) independently integrated over both true triangles are respectively [0,−1/60,−23/1260,−1/144,−41/5040,−5/672]; [1/12,−1/40,−1/30,−1/24,−1/30,−1/40]; [−11/40,−19/240,−31/840,−7/80,−1/24,−41/1680]; and [−1,−3/8,−1/5,−1/4,−1/8,−3/40], all agree. Common donor scalar endpoints independently expanded for positive C and all actual degree-tilt roles, with final bounds −51,−132,−906,−81,−642 as stated. In the A=B=6 correction both actual four-gap U,V coincide and true Y≤U, so actual W-tail decreasing weight pays tighter U³/4. Thus all branches use genuine globally fixed original comparisons and full C′ law. This is full actual q0 complement graph B, m≤1 by true width3; no historical source count or whole W4 claim.
