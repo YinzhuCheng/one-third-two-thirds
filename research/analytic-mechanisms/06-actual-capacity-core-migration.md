@@ -535,3 +535,24 @@ m\le|B_L|+|B_U|\le2M_{d-k},\qquad |B_L\cap B_U|\le M_{d-2k}\ (2k\le d).
 无平衡则每相邻 d_i+u_i≥2，累加给 \(2(m-1)\le2(\Delta-m+1)\)，即必要 \(\Delta\ge2m-2\)，D9的**实际相反支持包含链** m6已排，互补前文实际同方向双包含 m5指数排除。不假定所有反链可如此排序。
 
 真实 blocker 语言：实际 S 的外部每名类型下/上/全中性，由真实关系唯一。每标签外部不可比集 I_i 大小≤Δ−m+1，且决定全部实际外部支持（非中性名方向固定）。若两真实 I_i完全等，实际孪生全半；若 Hamming 对称差1，恰一个外支撑出现/消失，前述单exclusive旋转给固定实际平衡。所以无平衡的真实 blocker 家族 Hamming距离至少2；同向双包含对应 blocker 全递减，相反包含对应 lower blocker递减、upper blocker递增。仅这些实际结构必要约束，非存在性反例或所有宽度结论。无新增计数。
+
+
+### 真通道的奇异值压缩与固定低信息标签子群（1437la）
+
+纯有限算子不等式：任意矩形 A、域上的方阵 B，奇异值 σ_i(A),s_i(B) 降序补零，\(\|ABA^*\|_*\le\sum_i\sigma_i(A)^2s_i(B)\)。证明：B的SVD按差 s_k−s_{k+1} 写成秩k左右正交列乘积 S_kT_k* 的和。任意目标范数≤1的 Q 的 trace 对偶，每项由 Frobenius Cauchy ≤\(\|AS_k\|_F\|AT_k\|_F\le\sum_{i\le k}\sigma_i(A)^2\)（rank-k投影在 A*A 特征基的对角权∈[0,1]且总k）；分部求和即结论，取sup Q。无方阵A或可逆要求。
+
+在前文真实条件段通道，p_s=b_s/m, M=Pdiag(b)^−1/2，M0=M−eu^T；周期中心秩符号矩阵 C_b 的非零奇异值按实反对称成对为 t_k(b)，前文角和给 \(t_k(b)\le m/(k\pi)\)。因此
+\[
+\|M_0 C_b M_0^T\|_*\le\sum_k t_k(b)(\sigma_{2k-1}^2+\sigma_{2k}^2),\quad\frac{\pi}{2m}\|\cdot\|_*\le\chi(x)/2,
+\]
+其中 \(\chi(x)=\operatorname{tr}(MM^T)-1=\|M_0\|_F^2=m^{-1}\sum_i\chi_i\)，\(\chi_i=\sum_s(P_{is}-p_s)^2/p_s\)。去零列，不需全局段数 L。可保留周期根 t_k(p) 与真奇异权给更锐结构函数。梯度归一极分解贡献≤\((\pi/\sqrt3)\sqrt{\min(1,\chi(x))}\sqrt{1-\sum p_s^3}\)（真居中范数及立方梯度）。真实全外部平均 Jensen 后，令
+\[
+G_{info}=\frac\pi{\sqrt3}\sqrt{\min(1,E\chi)}+\frac12 E\chi.
+\]
+原已传递多数序下 \(\beta f_m\le G_{info}\)（同一固定原极核）。即使不传递也有 \(\pi\|E\|_* /(2m)\le G_{info}\)（梯度两奇异值\(\|g\|\)及残差），故 \(\beta\le\sqrt{2m/(m-1)}G_{info}/\pi\)。或结合真实激活 τ，\(\beta\le\max(\tau/3,G_{info}/f_m)\)。若 G_info≤f_m/3 即排无平衡；有真实似然κ guard 可用 Eχ≤2κEI。可与前文各真实核上界取最小，不声称大信息必导致不平衡。
+
+**固定子群剪枝（不需要传递）。**真实 M0 第 i 行范数平方 χ_i/m；周期块范数≤m/π，因此残差 \(|H_{ij}^x|\le\sqrt{\chi_i(x)\chi_j(x)}/\pi\)。真实梯度势 d_i=g_i/√m，\(|d_i(x)|\le\sqrt{\chi_i(x)/3}\)。原真实全外部平均的固定对精确分解 \(E_{ij}=\bar d_j-\bar d_i+\bar H_{ij}\)，\(|\bar d_i|\le\sqrt{E\chi_i/3}\)，\(|\bar H_{ij}|\le\sqrt{E\chi_iE\chi_j}/\pi\)。χ_i始终相对原整个 B 的 p_s，不另假子群真实均值。取阈 a>Eχ，一次固定实际标签子群 B′={i:Eχ_i≤a}，m′≥m(1−Eχ/a)，要求 m′≥2。只排序这些真实已平均 scalar 势，在其相邻找固定对，势差≤2√(a/3)/(m′−1)，真原边际因此≤此差+a/π，故
+\[
+\delta_B\ge\tfrac12\left(1-\frac{2\sqrt{a/3}}{m'-1}-\frac a\pi\right).
+\]
+这完全不需 Majority 传递或共同核；Eχ=0全行均值相同几乎必然，原全部比较半。固定 B′ 的三环梯度恰消去，余≤3a/π，故其原最小绝对边际 β′>a/π 即传递（不同于真实激活率门槛）。排序仅用于真实全局固定一对，不随条件层选对。辅助均匀标签的信息诊断未替换原真再现律，无新增原计数。
