@@ -714,3 +714,118 @@ Use V≤Σ j(ℓ+1−j)=p(p+1)(3ℓ+2−2p)/6, genuine pointwise upper (all V co
  P2=370+284p−30p²−p³.
 For P0, p≤7 ⇒29/2−5p/2≥−3, so ≥50+64p−3p²≥50+43p>0.
 For P1, on 0≤p≤1 trivially lower≥106−75/2>0; set t=p−5 for1≤p≤7. Exact P1=51−47t/2+15t²+7t³/2. For −4≤t≤0, quadratic factor15+7t/2≥1 and −47t/2≥0, so ≥51. For 0≤t≤2, ≥51−47t/2≥4. True strict all interval. For P2, p≤7 yields≥370+284p−37p²≥370+25p>0. If p=8, a=b=8, real m≤7 gives V≤119 by explicit finite sum, T45,U10, so exact lower 44·45+3·10−15·119=225>0. Thus strict positive for every genuine fixed K group using one original Y naming. Summing original full K counts contradicts negative fixed combined score. No per-group coefficient sign table, no true width4 assumption. This closes r2 antichain nozero entire guard regardless actual U support; r2 chain remains different. No W5 historical count or entire A1/B3 claim.
+
+## A4 genuine multiple K_A guards, strict conditional exits (nj/nk/nl)
+
+Root + independent PASS. All actual K_A waits fixed original x (nj), all actual K_A omit x (nk), mixed with at least two actual omitting K_s (nl). Original true first-gap weights and common original root/head payment; no source count or whole A4/B5–7 promotion. Exactly-one mixed K_s residual.
+
+### W5_A4_h3_all_private_tail_omissions_wait_x_multi_K_root_shuffle_1205nj.md
+
+# A4 saturated true chain h3: all K_A wait x, arbitrary K_A≤4 (1205nj)
+
+Same actual A4 private chain and B two-head model as1205ng, h=3, but B size5..9, and all true common labels K_A=C minus up(A_tail), cardinal 9−|B|≤4, wait x. No constraint on their mutual dependencies, individual B support or A depth; each of their actual A ancestor prefix depths lies in 1..3. No k4 assumption. Claim original strict b→a,x→y force a,x balanced. Extends ng (one K), without counting old shapes.
+
+Freeze complete actual V=B∪C word. As in ng/ni, all A4 lie before first C\K_A, true prefix length ℓ≤9, all A weak slots have actual nested upper deadlines. First gap weights w_j relative to w_j^0=C(ℓ−j+3,3) are nonincreasing by exact conditional suffix-subset monotone acceptance for all deadlines. Consequently f=Pr(a<x|V)≥7/13, p=Pr(a<b|V). Winning x<y before R gives rank2 (all K wait x), f≤7p/4; unpaired losing rank3 gives f−7p/4≤24/101<1/4; x after R implies ℓ≤3 and f1≤7p/4. Losing rank4 words start b,y,s,x; adjacent actual s,x swap gives canonical injective rank3 pair with same K positions, actual deadlines and ℓ. Need paired average f≤7p/4+1/4 in sum (as ng). If no active K, use parent free-shuffle proof.
+
+## Multiple true K deadlines, exact common coefficients
+
+For paired word with active K, let k≥5 be first K position, d its actual required A prefix depth1..3, r=ℓ−k+1≤5. Necessarily u1<k. For first A gap j<k, let i be number of remaining A labels before first K, i≥d−1. Their weak slots in [j,k−1] have count T_i(j)=C(k−j+i−1,i). All later K deadlines for those early A labels are automatically met, while late A slots in [k,ℓ] have some exact count C_i independent of j. Thus w_j=Σ_{i=d−1}^3 T_i(j) C_i, w_j=0 for j≥k. True C_i≥0, C_i≤C(r+2−i,3−i) by dropping only late deadlines. C3=1, and crucially C2=r exactly: with three A labels before first K, last A is the tail, and no K actually waits the tail, so all its r late slots are unconstrained. These true coefficient identities hold for arbitrary actual K partial orders, as V fixed.
+
+Paired excess D=−4w0+3(w1+w2)+w3−Σ_{j≥4}w_j. Same signed basis evaluations from ng:
+D0=7−k;
+D1=(−k²+13k−36)/2≤3;
+D2=−2−(k−1)(k−8)(k−9)/6≤−2 for integer k5..9;
+D3≤−47 using t=k−5 expansion.
+Thus for d≥2, possible degree1 credit ≤3C(r+1,2)≤45, already paid by −47 degree3. If d1 and k≥7, D0≤0, same result.
+For d1,k6, actual basis values (D0,D1,D2,D3)=(1,3,−7,−54), so
+D≤C(r+2,3)+3C(r+1,2)−7r−54≤−32 for 1≤r≤4.
+The polynomial is increasing for integer r≥1 because its next increment C(r+2,2)+3(r+1)−7>0; endpoint r4 gives −32.
+For d1,k5 actual basis (2,2,−10,−47), so
+D≤2C(r+2,3)+2C(r+1,2)−10r−47≤3,
+with ≤−27 for r≤4. Its integer next increment 2C(r+2,2)+2(r+1)−10≥0 for r≥1; endpoint r5 gives3. These bounds use exact C2=r, not an independently optimized degree2 term. Thus debt only if d1,k5,ℓ9, at most3 (paired average raw normalization).
+
+## Actual multiple-K donor, bounded multiplicity without equal weights
+
+For any positive-debt pair source, its first four V labels b,y,s,x or b,y,x,s, earliest K rank5, ℓ9. There must be a true B label following its initial consecutive K block before R: otherwise all positions5..9 are K, impossible |K_A|≤4. Move the first such B left to position5 across entire consecutive K block, preserving all K relative order. Every crossed K is actually incomparable to that B: a private B cannot be above a common K, and in original true word K preceding B excludes B being below K. Legal true V permutation, same actual first C\K_A, ℓ9 and prefix sets; K deadlines naturally shift, no equality of true A weights claimed. Same move on both members of rank3/4 pair commutes with swapping s,x, preserves pairing. Target earliest active K rank6, actual D≤−32 regardless its d (d≥2 even stronger: at k6, C2=r, D3−54 and positive≤30). Given target, inverse selects how many consecutive K immediately after pos5 B to move left of that B (the actual original moved block); at most |K_A|≤4 possibilities, each uniquely determined. Thus total paired raw debts per target ≤4·3=12<32. Target disjoint from debt sources (earliest rank6 rather than5); no reuse beyond this counted multiplicity. Both sides raw D already sum real weights, common factor2 for two words harmless.
+
+Summing all true fixed V groups on original law gives
+Pr(a<x)≤(7/4)Pr(a<b)+(1/4)Pr(y<x)<2/3,
+with lower≥7/13>1/3. Actual a,x balanced. This covers arbitrary real K_A all waiting x; nonempty subset of K_A omitting x remains a separate guard. No enumeration of K support types, finite cutoff signs or old source keys.
+
+
+### W5_A4_h3k4_all_K_miss_x_full_true_prefix_right_survival_budget_1205nk.md
+
+# A4/B6–7 h3/k4, all K_A omit x: actual right-survival/root-budget theorem (1205nk)
+
+True P D9 with roots a,b, private A4 chain a<a2<a3<tail saturated, B size6 or7 (proof also applies naturally to any size5..7), actual B second minima x,y, B minus up(x)={b,y,s}, D_B(s)={b,y}. Exactly four actual x-successors omit s. Then s saturated by A4,x and those four leakers. Assume every actual K_A=C minus up(A_tail) omits x. Cardinal m_total=9−|B|≥2 (≤4 in stated general range). Thus every K truly waits s and has complete B predecessor set {b,y,s}; no B private successor of K, and no C outside K_A predecessor of K. Every K has actual A predecessor prefix of depth1..3, and no K comparable to A tail because not above it and cannot below private A. Fixed original strong b→a, x→y cannot both hold. No width assumptions or old source shape enumeration.
+
+## Actual prefix grouping and root budget
+
+Fix actual prefix set before first C outside K_A (sentinel if absent) and complete true suffix. Prefix consists of all A4, a genuine B ideal I, and an actual subset of K_A, with true induced relations. All legal inner extensions have exactly the same suffix multiplicity; this conditional law is uniform LE of the actual prefix. Let L=|I|, m=actual number K in prefix, ℓ=L+m≤9. Also b always present. By further conditioning actual V prefix word (B and K), A first-gap MLR from1205ng/ni gives p_root=Pr(a<b|prefix group)≥4/(ℓ+4)≥4/13 on original weight. In particular if ℓ≤8 then p_root≥1/3. This MLR applies to arbitrarily many real A deadlines, all actual K requirements preserved. Global fixed b→a gives E[p_root−4/13]<1/39.
+
+## Good groups containing s, reference with exact joint cross restoration
+
+If x absent then original x<y false since y precedes s in prefix. Otherwise left group consists of x and all present B-native strict successors of x, cardinal p≤|B|−3≤4. Every such mark is private B. Right group consists of y,s, A4 and active K marks. Given actual b coordinate, normalize upper endpoint of prefix to1. Remove just active cross relations from y or s to left natives (right A private all incomparable B; all K omit x, so cannot have a left ancestor, nor precede a private B). Preserve all true left internal orders, right A and K and lower supports. The reference independent left x is minimum of p independent uniforms on [b,1], since every other left mark succeeds x and all share this upper/lower box; arbitrary internal left order only contributes its constant LE multiplicity.
+
+Restoration of actual cross inequalities simultaneously imposes decreasing event on the true right order-polytope (upper thresholds on y/s depending on actual left coordinates). For fixed left coordinates, FKG on the right (min/max-closed order domain and uniform grid/limit) gives y stoch no later, hence Pr(x<y|left,restored)≤right reference survival g(x). Reference left acceptance probability for all cross inequalities is coordinatewise nondecreasing in left marks; left true order-polytope FKG against decreasing g(x) shows original restored probability no larger than independent reference. This is the exact original left-reweighted reference argument, not normalization of arbitrary fragments. The conditional b distribution after restoration integrated with its own true original weight.
+
+Right A/K subsystem: choose any true inner LE W of A4 and active K. Length N=4+m. If m>0, let d be number of A before first K, 1≤d≤4. All K wait s; y,s independent lower chain b<y<s with upper1, so for fixed W its genuine remaining simplex volume at s equals F_{N,d}(s)/N!, where F_{N,d}(s)=Σ_{z=0}^d C(N,z)s^z(1−s)^{N−z} (choose z labels before s; only initial A can occur). This retains true W multiplicities, no assumption identical K depth. For m=0 weight constant. Every F nonincreasing in s, so right y stoch earlier than minimum of two uniforms on [b,1]: right density of s under y integration is (s−b) times nonincreasing factor, and conditional y uniform [b,s]. Thus all good groups have reference Pr(x<y)≤p/(p+2)≤2/3.
+
+## Sharper good group when ℓ=9, all m≥2 K active
+
+Then all B and all K appear, m=m_total≥2, N≥6. Need upper g0=23/39. It suffices to take left p=4 (larger p moves x earlier). Normalize right y,s by b to unit triangle. For fixed W, compare s-weight F_{N,d}(b+(1−b)u), 0≤u≤1. Conditional on u=s normalized, y normalized uniform [0,u]. Consequently if one weight has decreasing ratio to another in u, y is stoch earlier and x<y no greater. Three genuine monotonicities:
+1. Decreasing d lowers y: F_{N,d}/F_{N,d+1}=Pr(Z≤d | Z≤d+1) nonincreasing in s by binomial truncated MLR.
+2. Increasing N lowers y, since F_{N+1,d}/F_{N,d}=1−s·Pr(Z=d | Z≤d) nonincreasing in s. Both statements compare actual positive weight functions and compose across integer N,d.
+3. Increasing b lowers normalized y law: derivative −(1−s)F'_{N,d}(s)/F_{N,d}(s)=(N−d)Pr(Z=d|Z≤d) is nondecreasing in s. Hence derivative in b of log F_{N,d}(b+(1−b)u) equals minus this expression divided by 1−b, nonincreasing in u. Integrate between b values to obtain decreasing likelihood ratio. Endpoint zeros ignored by continuity. All three monotonicities follow from ordinary binomial likelihood tilt (conditional top atom increasing), and apply to normalized y after s because y|s uniform.
+
+First b≥1/50. Each W is bounded by N6,d4,b=1/50 reference, regardless actual N,d. Its F weight in Bernstein basis of u has coefficients
+c_z=Pr(Bin(6−z,b)≤4−z), 0≤z≤4,
+by classify each Bernoulli success from common b interval or normalized u interval. The conditional E[(1−y)^4] numerator and denominator, up to positive common factor, have per-z contributions
+Q_z=(8/5)[1−(7−z)_5/(8)_5], D_z=z+1,
+using direct integrate u^z(1−u)^(6−z) and uniform y∈[0,u]. Thus required E[(1−y)^4]≥16/39 equivalent Σ c_z M_z≥0, with exact M=(10/39,116/429,82/715,−992/6435,−353/715). Sum M=−41/6435. At b1/50, c4=(49/50)^2, c_z≤1 for negatives z3,4. For positives z≤2, failure needs ≥3 successes among ≤6 Bernoulli trials, union bound 1−c_z≤C(6,3)/50^3=1/6250. Positive M sum<1. Therefore
+Σ c_z M_z≥−41/6435−1/6250+(99/2500)(353/715)>0
+(e.g. first debt <1/150+1/6250, reserve>1/60). This is one exact scalar evaluation, not cap profiles.
+
+For 0≤b≤1/50, use actual W mass complement. N≥6, reference at b0,N6,d3 gives x<y=1339/2475<11/20; d4 gives 4382/7425<3/5. These exact constants follow same Q/D formula with c_z=1, z through d. Actual W with d≤3 individually ≤11/20 by monotonicities, d4≤3/5. For each fixed actual K word there is exactly one W with all four A before first K (d4), and at least m W with three A before first K (d3): A1,A2,A3, then insert A_tail after any of first 1..m K marks within that K order. All legal because no K waits A_tail and no K precedes any A, while K actual depths≤3. Thus no extra W assumptions. On same b,N, integrated volume for d3 versus d4 has ratio≥(1−b)^N·10/15: coefficient expansion above for general N,d has c_z≥(1−b)^N for z≤d and ≤1; integrated D_z=z+1 (sum10 or15), same positive normalization cancels. Since N≤8, (1−b)^N≥1−8/50=21/25. There are m≥2 d3 words per d4, total their true mass at least 2·(21/25)·(2/3)>1 times d4 mass. All additional d≤3 words only help. Hence full actual W mixture x<y≤(11/20+3/5)/2=23/40<23/39. This proves same bound g0=23/39 for every b fiber, preserving true original restoration, all ℓ9 good groups.
+
+## Bad actual prefix s absent and common root payment
+
+If s absent, all K absent because they truly wait s. Thus ℓ=L≤|B|−1≤6. For L≤5 use original P(x<y)≤1. Root p≥4/9. If L6, only B7 possible and every B except s in prefix, including x,y. True inner B prefix uniform arbitrary LE and A chain independent shuffle. D_I(x)=D_I(y)={b}, and at most three x-successors omit y in I (only 3 other native names). Exact position-rotation injection with inverse parameter j=number x-successors between x,y, as proved1205nf, gives Pr_I(x<y)≤4/5. Root p=4/(6+4)=2/5. No comparison inferred from absent marks.
+
+All actual prefix sectors now satisfy the SAME fixed original head inequality
+Pr(x<y|prefix group) ≤ 23/39 + 3(p_root−4/13).
+Good ℓ9: established23/39, root nonnegative difference. Good ℓ≤8: RHS≥23/39+3(1/3−4/13)=2/3. Bad L≤5: RHS≥23/39+3(4/9−4/13)=1 exactly. Bad L6: RHS≥23/39+3(2/5−4/13)>4/5. Integrating true original mixture, strong b→a gives Pr(x<y)<23/39+3/39=2/3, contradict original fixed strong x→y. No finite native sign checks or old census.
+
+Guard all K_A omit x, m_total≥2 (B6–7 main owner; naturally B5). Does not handle mixed K_A support. The previously attempted f(a<x) root-price alone can fail on actual paired K-insertion orbits with ≥2 K omitting x; this distinct same-law head-budget mechanism is the repair, not a conjecture counterexample.
+
+
+### W5_A4_h3k4_at_least_two_K_miss_x_mixed_prefix_extension_1205nl.md
+
+# A4 h3/k4: at least two actual K_A omit x, even mixed support (1205nl)
+
+Extension of 1205nk (same true P, A4 saturated, B5..7, exactly two B second minima, h3/k4). Partition K_A into K_s omitting x (therefore waiting s, full B predecessors b,y,s) and K_x waiting x. Assume m_s=|K_s|≥2, K_x arbitrary. Claim original fixed strict b→a and x→y impossible, no width or native count.
+
+Same actual prefix before first C outside K_A, actual set and complete suffix fixed. All A before it, prefix true uniform LE; ℓ≤9, p_root≥4/(ℓ+4) by true original A deadline MLR, strong b→a gives E(p_root−4/13)<1/39.
+
+Good s present: if x absent then x<y false. Otherwise left consists of x, actual present B-native x successors, and all active K_x. Every left name except x above x, all actual upper prefix endpoint equal1. No left name precedes any right name: right y,s incomparable x, right A private incomparable B and cannot above common K_x, right K_s omits x. Right consists of y,s,A4 and active K_s. Thus all true cross inequalities go right→left, including actual A and K_s predecessors of K_x, and y/s→left natives. Conditional b coordinate, remove these joint cross constraints only; reference independent left x minimum of p uniforms on [b,1], p≤|B|−3+|K_x|=6−m_s≤4. Right reference exactly 1205nk actual A/K_s+y,s model with true inner W and s predecessor of every K_s. Restore all genuine right→left constraints simultaneously: for fixed left coordinates, event decreasing in right coordinates, actual right order-polytope FKG gives y stoch earlier; acceptance probability increasing in left coords, actual left FKG against decreasing survival g(x) gives original comparison no larger than reference. This works for arbitrary right ancestor thresholds, not only y/s thresholds. No assumption of independence after restoration.
+
+If ℓ≤8, right F(s) nonincreasing and hence y earlier than min2, giving upper2/3. If ℓ9 then all B and all K_A appear, so active m_s≥2. Actual right W length N=4+m_s≥6, K_s all A-depth≤3, tail incomparable, exactly d3 stock and true Bernstein/Beta monotonic algebra from1205nk apply unmodified. This gives upper23/39 regardless conditioned b. Prefix and root bounds combine with same actual p_root.
+
+Bad s absent: all K_s absent, so ℓ≤|B|−1+|K_x|=8−m_s≤6. If ℓ≤5, use trivial x<y≤1 and p_root≥4/9. If ℓ6, y must be present (otherwise drop it as well), and if x absent comparison false. If x present, same left group all strict x successors (including active K_x) p≤4, right y and A4 (neither s nor K_s present). Cross constraints only right→left; remove and restore by same genuine two-block FKG. Reference y is a single uniform on [b,1], independent left minimum p, bound p/(p+1)≤4/5. Here p_root≥2/5, no need equality.
+
+Consequently ALL true groups again obey
+Pr(x<y|group) ≤23/39+3(p_root−4/13),
+and averaging original weights using b→a strong gives Pr(x<y)<2/3, contradiction. All K_s right Beta mechanisms unaffected by presence of arbitrary genuine K_x; no width-specific enumeration. Covers all K omit x (subset of original nk), and mixed with at least two K_s. Remaining genuine mixed exactly one K_s not covered, since left p may reach5; do not apply right threshold to p5. This theorem naturally also applies to B5 mixed multiple K_s; external task specifically narrow residual must not duplicate it.
+
+
+# A4 multi-K actual source and mathematical independent audit
+
+Root approves 1205nj,nk,nl conditional proofs; curator independent full read and PASS. No additional whole actual size because residual exactly-one K_s mixed.
+
+1205nj: all actual K_A truly wait original winner x, h3. True K actual deadlines on A depth1..3. Freeze full V and actual same rank3/4 pair (b,y,x,s versus b,y,s,x). If K active then first k≥5; exact expanding first-gap weights by number i of remaining A before K gives pure basis T_i(j) times genuine later count C_i. C2=r exactly since only A-tail remains and no K waits tail; C3=1. Every other C_i bounded by free weak slot count, all nonnegative. D_i formulas verified: k5 (2,2,−10,−47), k6 (1,3,−7,−54), k≥7 D0≤0; D2 negative because integer adjacent roots8/9 and k≥5. Thus only real d1,k5,ℓ9 paired excess≤3. K-block size≤4; next actual B exists in full9 prefix, all crossed K incomparable to it because K-before-B actual, private B cannot wait common K. Move this B to slot5, actual earliest K6, paired target raw D≤−32, each target at most4 reconstructible original K-block lengths, sum debt≤12. True original weights retained, no reuse.
+
+1205nk: all K_A omit x, h3/k4 saturates actual s, K complete B predecessors b,y,s. True prefix before genuine outside C fixes entire suffix, LE prefix uniform, all A present. True p_root≥4/(ℓ+4) by original A deadline MLR. Good s present, right/left actual cross only y/s→live x successors, K cannot have left ancestor or private B successor. Remove only these inequalities in reference, restore jointly by two genuine lattice-domain FKG steps (right upper cut decreases y, left reweighted by increasing acceptance). Left min(p) uniform, p≤4. Actual right W A/K inner words retain true counts; y,s then A/K rectangle has genuine binomial CDF tail F_N,d(s), d count actual A before first K. When ℓ9, m≥2,N≥6,d≤4. All 3 MLRs in s (decrease d/increase N/increase b) from true binomial truncated top atom; checked Beta integral Q_z=(8/5)(1−(7−z)_5/(8)_5),D_z=z+1 and correct 16/39 target for E(1−y)^4, hence 23/39 upper. At small b, per true K word unique d4 and ≥m d3 orderings (A-tail may move after each K, actual depths≤3), ratio per d3≥(21/25)*2/3; at m≥2 d3 mass > d4, bound23/40. Bad s absent actual ℓ≤6; ℓ≤5 trivial paid by p≥4/9; ℓ6 full B except s, actual equal D_I(x),D_I(y) and at most3 real x-only successors in I. Independently verify root's simple rotation: list j actual strict x successors between x,y; move y earlier to x slot and shift x and listed successors one slot of their own list later. Every moved successor crossed is another actual x-successor in list, all other constraints improve; y earlier legal equal full D. Inverse fixed j chooses first j actual post-x successors missing y, unique. j≤3, at most4 preimages; P_I(x<y)≤4/5. Hence full true conditional bound ≤23/39+3(p_root−4/13); average same original mixture under strong b→a gives <2/3.
+
+1205nl: true mixed K_A split K_s omits x and K_x waits x, m_s≥2. Left all actual x and present x-successors including K_x; no left→right constraints because right y,s misses x, A-private cannot lie above common or B, K_s misses x. Remove/restore all right→left active inequalities jointly using same FKG, true p≤|B|−3+|K_x|=6−m_s≤4. For ℓ9 actual all K_s present m_s≥2, same right N,d bound and A-tail lawful donor; for ℓ≤8 min2. Bad s absent all K_s absent so ℓ≤8−m_s≤6; if ℓ6 and x present, actual left p≤4, remove/restore all true constraints (right y,A only), reference y uniform hence p/(p+1)≤4/5. Same root-budget affine payment under original full mixture. No need equality of actual root chance. Exactly-one K_s mixed remains outside scope.
+
+No ambient width4 premise, no finite cap-table bearing, no old or whole W5 size count. All actual strong prices fixed globally.
