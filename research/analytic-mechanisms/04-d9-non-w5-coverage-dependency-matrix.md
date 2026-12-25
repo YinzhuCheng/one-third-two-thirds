@@ -1944,3 +1944,55 @@ Independent literal restoration replay and whole-domain finite arithmetic are ma
 
 ### Exact finite backup replay (not a strict-paper argument)
 The nine genuine private-B linear orders are 01234, 01243, 01423, 04123, 10234, 10243, 10423, 12034, 12043. For each literal H=1..5, each ordered X triple (x,y,z) with 1≤x≤y≤6 and y≤z≤7, and s0≤min(5,z), s4∈[s0,5], set (s0,s1,s2,s3,s4)=(s0,x,y,z,s4). For each genuine pi compatible with these nondecreasing slots, construct the base word with b first in slot 1 and the five B labels in their pi order at their slots, separated by C′ boundaries. Enumerate a positions before the first C′ boundary, then c positions after both a,b and before its cap boundary H. Count each completion once, using S(u,v)=+1 for u before v and −2 otherwise, and sum the two fixed J scores above. Restrict the resulting sums to s0≤K0,s4≤K4,s1≤K1,s2≤K2,s3≤K3 for every nested cap vector in the stated relaxed box. This finite verification, with the exact terminal slot counted as a boundary, gives maxima by H1..5: J2 = (−447,−636,−825,−1014,−1203); J3 = (−261,−420,−687,−1062,−1545). These numbers are reproducible backup results, not a table-free proof. They must be replaced by a genuine common inequality for strict-grade retirement.
+
+
+
+
+## Original 1280 tag4 B6 theorem3 — six exact controls retired by one fixed rank-occupancy comparison
+
+Original actual core relations 0<3,0<4,1<2, q0 true source; a incomparable to private B. Original canonical words 10234,10324,10342 have the same genuine positive 1→0 direction. The alternate score S(1,0) suffices for contradiction; no assertion the previous weighted scores have equal numerical values. Exact original six control signatures at part0:i0..5 (10234 i0,1; 10324 i2,3; 10342 i4,5), each canonical word has 40 true chart/base members, all 40 distinct and none missing/extraneous. These controls are disjoint from earlier 225 in source1280. Thus strict 1280 **231/315 (73.33%)**, remaining84; other B6 theorems1/2/4/5 pending, not counted. No change to mother-family/native geometry.
+
+
+The complete fixed rank-occupancy proof for these three canonical words follows. All local weights are exact genuine restoration weights, and the common continuous vertex method covers every permitted cutoff without a native-profile sign table.
+
+Fix actual slots t=s1,q=s2≥t. For s0<t price −2Z pointwise. For s0=t, let A count V leaves3,4 at t, D=1 if q=t else0. Direct local actual linear order sums for S(1,0), A=0,1,2 are (−1,−3,−10) if D0 and (0,−3,−16) if D1, each times true Z. This follows by the 0-before-own-leaf and 1-before2 constraints; actual local LE counts respectively (2,3,8) and (3,6,20) from inserting chains in same slot. Thus all s0≤t nonpositive and genuine corner s0=s3=s4=K0≤t or <t strictly negative. If K0>t discard s0<t negative, enlarge K0 to min(K3,K4) (only new s0>t positive states). By true leaf symmetry K3≤K4. Put P=K3−t,Q=K4−t; 1≤P≤Q≤U−t. All subsequent counts on actual V suffix s0>t or boundary s0=t.
+
+## True occupancy identities
+Write B=B(P,Q)=P(P+1)(3Q−P+4)/6. For positive suffix V slots choose root x=k∈[1,P], leaves u∈[k,P],v∈[k,Q], multiplicity2 if u=v else1. Summing [(P−k+1)(Q−k+1)+(P−k+1)] gives B. For fixed suffix slot r≤P, N_r=Σ occupancy c_r weighted:
+root at r: (P−r+1)(Q−r+2);
+leaf u at r: r(Q+2)−r(r+1)/2;
+leaf v at r: r(P+2)−r(r+1)/2.
+Sum N=(P+1)(Q+2). If r>P but ≤Q only v, N_out=P(P+1)/2. Second moment Σ c_r²=N_r+2 pair-count sum; for r≤P pair counts Q−r+2, P−r+2, 2r giving N+2(P+Q+4); outside P second=N_out. Distinct r<h≤P cross moment Q−r+2+P−r+2+2r=P+Q+4 (actual allocation of x & leaf or two leaves). For r≤P<h≤Q, cross=P+1 (choose x=r or u=r with v=h; sum P−r+1+r); both distinct strip cross0. Outside Q whole moments0. These identities exact ordinary slot sums, not scans.
+
+## Common analytic vertex criterion
+
+All polynomials below are affine Q, of form cB+dPQ+eP²+fP+gQ+h with c>0,e≥0, and 4c+2d+2e≥0. On triangle 1≤P≤Q≤U' (U'=5,4 or3), maximize Q at P or U'. At Q=U', B_{PP}=Q+1−P>0, so convex P. At Q=P, B=P(P+1)(P+2)/3 has second derivative2P+2≥4, giving convex P by stated coefficient condition. Thus only three COMMON REAL vertices (1,1),(1,U'),(U',U') need ordinary cubic arithmetic. Explicit scalar formulas and vertices below are one continuous inequality proof per genuine occupancy case, not finite cap-profile tables.
+
+### t=q=1
+Unweighted J_m=−16Z(5)−3(P+Q)Z(4)+BZ(2): boundary s0=1, both leaves at1 price−16; one initial leaf price−3, none price0; suffix positive. For m0 F0=4B−18(P+Q)−112, U'=5, vertex max−12. H1 F1=9B−60(P+Q)−432, U'=4, max−534.
+I_h (U'=4) use F0 with extra true occurrence: h−1≤P adds −36 from boundary one-leaf slots and +4N suffix. If P<h−1≤Q add −18 and +4N_out. Outside Q F0. These three vertex maxima respectively−12,−74,−96 or weaker safe bound−12. No tie weight erased.
+
+### t=1,q≥2
+Let q'=q−1. Negative boundary base without q tie is
+−10Z(4)−3(P+Q)Z(3)−(PQ+P)Z(2).
+Extra if q'≤P: −6Z(3)−(P+Q+2)Z(2); outside P but≤Q: −3Z(3)−PZ(2); beyond Q none. Reason insertion of chain label2 in its fixed q slot into existing one/two late leaves multiplies local order count by 1+occupancy; one-leaf boundary extra two cases or one strip, two-leaf boundary occupancy P+Q+2 or P. Suffix positive = Z(1)(B+N_q) (positive V word, additional 2 slot tie factor 1+c_q). Same-slot literal chain ordering retained.
+
+For q'≤P exact m0 Fq=3B−PQ−17P−16Q−92. For strip/outside safely drop extra negative tie and use N_out: upper −60−15(P+Q)−4(PQ+P)+3B+(3/2)P(P+1). At U'=5 their vertex maxima−72,−75. H1 inside 5B−4PQ−50P−46Q−292; strip/outside upper −200−42(P+Q)−9(PQ+P)+5B+(5/2)P(P+1); U'=4 maxima−382,−287. Thus all negative.
+
+For I_h U'=4, write r'=h−1 and define exact base m0 inside Fq above, strip Fout=3B−4PQ−23P−15Q−75+(3/2)P(P+1), outside Fbase=3B−4PQ−19P−15Q−60. The true extra coefficient for suffix is (1+c_q)(1+c_h) if q≠h, and (1+c_q)(2+c_q) if q=h (fixed chain name2 at h). At boundary for one late leaf, q tie doubles order; h occurrence contributes extra factor1, or q=h extra factor4 over double baseline. For two late leaves use same 1+c_q/1+c_h factors and exact occupancy moments, with q/h inside P cross moment2, mixed1, outside distinct0; q=h second moment=N+4 if inside two-leaf slots, N otherwise. These true identities produce below explicit polynomials, separated by q/h occupancy class (inside P, strip (P,Q], outside Q). No state-dependent score.
+- q=h inside: 6B+4PQ−24P−28Q−240 (exact). q=h strip: 6B+6P(P+1)−180−54P−30Q−8PQ. q=h outside: 2Fbase.
+- q≠h, q inside,h inside: 3B+2PQ−12P−14Q−120 (exact using cross P+Q+4). q inside,h strip: Fq+(3/2)P(P+1)−P−16. h outside: Fq.
+- q strip,h inside: 3B−PQ−18P−16Q−108+(3/2)P(P+1). q strip,h strip distinct: Fout+(3/2)P(P+1)−15−4P. h outside: Fout.
+- q outside,h inside: Fbase+3(P+1)(Q+2)−30−4(P+Q+2). h strip: Fbase+(3/2)P(P+1)−15−4P. h outside: Fbase.
+For illustration first q=h inside negative boundary −120−30(P+Q)−120−8(PQ+P)−16(P+Q+2)−16, suffix +6B+12N+6(P+Q+4), yielding formula. Distinct inside extra negative over Fq is −30−4(P+Q+4), suffix extra+3N+3(P+Q+4), yielding second class formula. Other classes follow the exact occupancy moments by substitution (one initial boundary leaf contributes−15 per actual h slot, two late leaves −4 per occurrence/cross). All terms preserve real full h weighting.
+
+All twelve functions satisfy common convex criterion (expand Fq,Fout,Fbase as above; c≥3,d≥−8 etc actual coefficients). On three shared vertices (1,1),(1,4),(4,4), their maximum across formulas respectively −92,−140,−72, each obtained directly from these displayed polynomials; thus uniform strict negative no per-profile decision. Can alternatively bound each formula by same checked vertex maxima.
+
+### t≥2: H1 only
+If K0>t then m0/I min-root=1 impossible as K1≥t≥2, so only H1. U5 ⇒P,Q≤3. All marked names slots≥2 even boundary s0=t, hence e=0, common Z1(0)=2 factor. If q=t exact −16−3(P+Q)+B. If q>t and q'≤P, same after adding actual q-tie negative/positive as above with Z=1. If outside P upper dropping extra negative q tie and using N_out:
+B−10−3(P+Q)−PQ−P+P(P+1)/2.
+Same convex criterion U'=3; vertex maxima−14,−14. Strict. If K0≤t handled at start.
+
+## Verdict
+T3 independently mathematical PASS and strict analytic proof available: all branches fixed source score and true restoration weights, complete exact occupancy identities, common affine/convex scalar vertex criterion over continuous triangle, explicit q/h tie moment polynomials replace omitted endpoint claims. No arbitrary actual cap-profile scan or sign table. The six original source signatures are exactly those stated above.
+
