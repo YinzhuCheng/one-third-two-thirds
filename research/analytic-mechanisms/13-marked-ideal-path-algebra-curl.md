@@ -194,3 +194,38 @@ $$Z(G)=\langle e_R,e^{G_mA_m}\cdots e^{G_1A_1}e_\emptyset\rangle.$$
 更保守实际 event lower：固定 x,y 互不比且与剩余真实 R0 全 cross-incomparable，R0可内部任意序，目标窗长 L_x,L_y 为独立 uniform given exterior。实际 exclusive adjacent gaps e,f，事件 x在e,y在f 的真体积 $G_eG_fV_0$，原概率 $E[V_0G_eG_f]/E[V_0 L_xL_y]$；R0 正真实 token mixture 后每实际 subset J 强制 shift ℓ_J（所有支持都在J）、可选 upper u_J（支持交J），base shape A_J。独立 e,f 的真矩下界，与 overlap covariance 精确首二矩给
 $$P_{orig}(event)\ge\frac{(\alpha_e+\ell_e)(\alpha_f+\ell_f)}{(A_{I_x}+u_{I_x})(A_{I_y}+u_{I_y})+A_{I_x\cap I_y}+u_{I_x\cap I_y}}.$$
 同 V0 权，正分母，same homogeneous normalization。若另经签真实相邻 block swap 守卫，则同真Z 的 unit S donor gain≥3倍此界；不能凭此交换非法 slots 或忘却实际与 R0 比较。此为结构代数编码及充分 capacity，不自动完成原符号证明。无等级。
+
+
+## True adjacent boundary support swap: seam debt paid by a fixed rank pair
+
+Finite poset P, actual subset M=A ⊔ B ⊔ {x,y}, where A,B nonempty and sizes a,b. All labels in M have identical strict exterior predecessors and identical strict exterior successors (so conditional on all exterior coordinates they share one common lower and upper interval); there are no other exterior constraints on members of M. This is a genuine module guard, not an induced-poset replacement without proof. The actual internal relations have x<B, A<y, x∥A, y∥B, x∥y, and arbitrary internal posets A,B. Between A and B, any actual strict relation is forward A→B, never B→A. The conclusions use the original uniform extension law: condition exterior order-polytope coordinates, rescale common interval to [0,1], and every internal extension has identical simplex volume. Thus the conditional internal law is uniform on M in each true exterior chart; original chart weights do not change any conclusion.
+
+### Exact labelled two-boundary transfer
+
+Delete x,y temporarily. For each actual extension ω of A∪B retaining every actual cross edge, let i be its initial A-run length and j its final B-run length. x may be inserted in i+1 slots before the first B; y in j+1 slots after the last A. They cannot coincide unless ω is all A then all B, in which case there is exactly one common seam slot. Hence there are (i+1)(j+1) labelled restorations with x<y, and precisely one additional restoration y<x if ω=A^a B^b. Put H_ω=(i+1)(j+1)+ε_ω, with ε_ω=1 in the seam case, 0 otherwise. Every extension of M occurs exactly once; these are actual discrete slots, adjacent-label support paths, no weighting by a uniformly chosen ω after restoration. True total Z=Σ_ω H_ω.
+
+For an actual u∈A with rank r in the A restriction of ω, the number x<u is exactly min(r,i+1)(j+1). If u occurs before first B then x must choose one of the r slots strictly before u; if after, every x-slot succeeds. The reverse seam path never succeeds. Likewise for v∈B with reverse rank t in the B restriction, # v<y = min(t,j+1)(i+1). Therefore these exact counts imply per-ω probability lower bounds
+P_ω(x<u)≥r/(a+1+1/(b+1)), P_ω(v<y)≥t/(b+1+1/(a+1)).
+Indeed outside the seam, min(r,i+1)/(i+1)≥r/(a+1); at the seam equality in stated bound. These lower bounds retain the true H_ω-weighted mixture. When a target chain A is genuine, rank r is fixed and the comparison bound does not depend on a chart-specific name.
+
+### Degree-free crossing theorem
+
+If A is a true chain u_1<...<u_a and a≥b, some actual fixed pair x,u_r is balanced. Dually, if B is a chain and b≥a, some v,y is balanced. No assumption that the opposing module is a chain, no width or degree bound, and cross edges A→B may be arbitrary.
+
+Proof: fix any actual internal B extension, retaining the true conditional weights. Extensions are exactly shuffles of the two sequences (u_1,...,u_a,y) and (x,B_word), accepted only if the actual A→B edges hold. Uniform unrestricted shuffle lattice uses componentwise positions of the first sequence, ordered so moving A-sequence earlier is increasing. Coordinatewise min and max preserve strictly increasing integer position lists, thus a finite distributive lattice with uniform log-supermodular measure. Actual cross inequalities u<v are increasing in this order: moving A earlier moves B later, preserving every such relation. Their intersection is one increasing event of positive probability. The event u_1<x is also increasing. FKG yields P(x<u_1 | accepted,B_word)≤P_free(x<u_1)=(b+1)/(a+b+2)≤1/2, since unrestricted first letter comes from the second sequence with probability proportional to length. No conditioning on an atypical B order is discarded; the same bound holds for every actual B restriction and hence the true full mixture.
+
+Set f_r=P(x<u_r). For each exact ω the denominator H_ω and factor j+1 are common, while min(r+1,i+1)≤(r+1)/r·min(r,i+1) for r≥1. Thus f_{r+1}≤2 f_r under the true mixture, with f_r nondecreasing. Also f_a≥a/(a+1+1/(b+1))≥2/5>1/3. If f_1≥1/3 already balanced; otherwise let r be first actual fixed rank with f_r≥1/3. Then f_r≤2 f_{r−1}<2/3 and the actual pair x,u_r is balanced. The dual reverses the whole poset. This is a nonenumerative transfer of the seam support debt to a fixed named chain comparison.
+
+### All-cross structural rank specialization
+
+If every A label is actually below every B label, ω always consists of an A extension then a B extension, so i=a,j=b. The exact x,y probability is (a+1)(b+1)/[(a+1)(b+1)+1], >2/3 for a,b≥1. Crucially every A/B restriction has identical number H of restorations; their internal laws are their actual uniform extension laws. Thus
+P(x<u)=E_A rank(u)/T_A, T_A=a+1+1/(b+1);
+P(v<y)=E_B reverse-rank(v)/T_B, T_B=b+1+1/(a+1).
+This supplies an actual countercontrol to a blanket pair claim by monotone volume commutator: with a=b=1, the genuine four-element poset a<b, x<b, a<y has P(x<y)=4/5, but P(a<x)=3/5 balanced. It is NOT a counterexample to the balanced-pairs conjecture.
+
+If 1≤a≤3 then some fixed u has E_A rank in [T_A/3,2T_A/3], without enumerating A shapes. If none, partition into p early and q late ranks. For any p actual elements the sum of ranks in each extension is at least p(p+1)/2, so (p+1)/2<T_A/3 when p>0. For q late use reverse ranks, (q+1)/2<a+1−2T_A/3 when q>0. With b≥1, a+1<T_A≤a+1.5. For a=1 no early/late possible; for a=2 p≤1,q=0, for a=3 p≤1,q≤1; contradiction p+q=a. The dual b≤3 works too.
+
+An additional cross-degree sufficient condition: if the maximum actual internal incomparability degree in A is δ, and a≥6δ+2, some fixed u has rank in [T_A/3,2T_A/3] in EVERY A extension. Put d(u)=|D_A(u)|. Along any actual maximal saturated chain from an A minimum to maximum, d+1 starts at1 and ends at least a−δ, and a cover increment is at most δ+1: every other predecessor of next not already predecessor of previous is incomparable to previous. Set L=T_A/3. If d+1 already ≥L at chain start, use it (then L≤1 and rank bound needs separate δ=0 case, handled below); otherwise use first crossing, which exists because a−δ≥L. Its d+1<L+δ+1, and its rank in any actual extension is between d+1 and d+1+δ. Since L≥2δ+1 when a≥6δ+2, the upper rank is ≤2L. For this numerical guard a≥2 gives L>1, so start exception never arises; δ=0,a=1 handled prior small-size lemma. This proves the fixed comparison balanced. More precise guard is simply existence of an actual u with L≤d(u)+1 and d(u)+1+inc_A(u)≤2L; it may be checked structurally without enumeration.
+
+All assumptions on actual relations, true common exterior support, and fixed endpoints are essential. If the common exterior block fails, internal word weights need not be uniform and the shuffle FKG proof with arbitrary extra weights does not apply. The exact slot path counting remains true for the isolated module only. This theorem is not a general D9 or W5 proof; it supplies a complementary true parameter guard for a specific support geometry.
+
