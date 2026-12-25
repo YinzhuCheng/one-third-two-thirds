@@ -559,3 +559,28 @@ $D_v=U_C(root)\setminus U_C(v)$ 真不比 $v$ 的混合名。第一帽秩差 $\d
 $$E\delta_v\ge\sum_{z\in D_v}\binom{\ell_z+k_z+2}{\ell_z+1}^{-1}.$$
 故若真子集 $F$ 此方向差集总数 $\le s$，至少贡献 $|F|/\binom{s+2}{\lfloor(s+2)/2\rfloor}$。无须无平衡假设；内根共享真实 stem 的最新帽差若支配该延迟亦适用，反向不推出。此补充上界/延迟守卫，不单独给跨宽闭合。
 
+
+## 真交叉共同帽：紧理想体积与实际头密度的 MLR 夹逼
+
+固定实际不比头 $x,y$ 且严格前驱集相等。令 $A=U(x)\setminus U(y), B=U(y)\setminus U(x), C=U(x)\cap U(y)$，$a=|A|,b=|B|$。传递性保证 A/B 互不比，C 不在 A/B 之前；A/B 外部严格后继只能在 C。条件化所有头及两翼之外的真实坐标，**两翼所有名字真实外部下界必须同为 $\ell_A\ge\ell_0$**，后者为共同头下界。$W$ 是 C 最早坐标，若空用 sentinel 1；若 $W\le\ell_A$ 头条件密度均为常数。否则对最早真实 $c$，$t_A=|D(c)\cap A|,t_B=|D(c)\cap B|$，空 C 时用 $a,b$。这些是真正 tight ideal，而非任意帽。
+
+固定头 $x=s$ 后的实际翼体积 $F_A(s)$ 在 $s<\ell_A$ 平坦。$\ell_A\le s_1<s_2<W$ 令 $\lambda=(W-s_2)/(W-s_1)$。全翼向 W 压缩保持各真实帽与序，得 $F_A(s_2)\ge\lambda^aF_A(s_1)$；只将紧理想由 W 逆扩张，不会使任一非紧前驱失序（理想性），得 $F_A(s_2)\le\lambda^{t_A}F_A(s_1)$。真实头密度 MLR 夹在同下界的 plateau Beta-min $f_a,f_{t_A}$ 之间。归一 $H=(\ell_A-\ell_0)/(W-\ell_A)$ 后 $f_n$ 在 $[-H,0]$ 常数，$[0,1]$ 比例于 $(1-z)^n$。两个独立参考 $f_n,f_m$ 的有符号斜差
+$$M_{nm}(H)=\frac{(n-m)[H+1/(n+m+2)]}{H^2(n+1)(m+1)+H(n+m+2)+1}$$
+由平坦区交叉项及两个 Beta-min 积分直接得，绝对值不超过 $|n-m|/(n+m+2)$。实际头及翼的两个条件组件独立，因此同一对头的真条件概率
+$$\min(1/2,(t_A+1)/(t_A+b+2))\le P(x<y\mid ext)\le\max(1/2,(a+1)/(a+t_B+2)).$$
+若所有可能最早真实 c 均 $a\le2t_B(c)+1,b\le2t_A(c)+1$，在原真实外层权下固定头对平衡；若原固定强 $x\to y$，至少一正真图违前一不等式，且此 $c$ 真不比度至少 $a-t_A+b-t_B$。这允许任意真实 A/B→C 交叉关系，不需独立共同帽，但不能省略共同外部下界条件。
+
+## 1799–1802：实际序和径向切、自治臂密度与定向阈值
+
+**1799.** 真实 ordinal-sum lower block L 长度 $m$，后接全 L 之上的实际 upper block；原私翼 Gamma 下帽为 $g$ 与独立真实 gap 前缀，最大帽 $M=g+S$，shape$(S)=n$。真实参考径向 $M^m$ 后 $g$ 的两种形状 $k=1,2$ 权比例 $(n+k)_m$。实际 cut $h=g+P$，$P$ 为 S 的前缀 shape $j\le n$；晚于 M 则平凡。归一 $T=h/M$。固定其两侧归一比例，真实 normalized lower caps 随 T 单增；上层恢复量随 lower normalized max 递减、随 M 递增。条件 sorted uniforms 的真实 legal cap 事件与 upper volume 均递减，Harris 给目标名在已验证秩上界下的参考 CDF $f(T)$ 下界。参考 $T\sim\mathrm{Beta}(k+j,n-j)$ 与 $M\sim\Gamma(n+k+m)$ 独立；真实再权随 T,M 增，$k=2$ 可通过在 g 加独立单位 Gamma 使真实内前缀归一比例单增，故 k2 权也不下降。于是
+$$P(\text{target}<h)\ge\frac{\sum_{k=1}^2(n+k)_m E f(\mathrm{Beta}(k+j,n-j))}{\sum_{k=1}^2(n+k)_m}.$$
+$n=j$ 为确定1；长度 $l$ 真自治链终点用 $f(T)=T^l$，矩为 $(k+j)_l/(n+k)_l$。实际 2+2 lower $m=4,n\le6,j\ge3,l=2$ 得最坏 $85/216>1/3$，但早 cut 图仍需同原比较支付，不覆盖整个 tag47。
+
+**1800.** 两个实际无交叉等长链，下界与所有上层等待整个 lower 的真实帽共同。条件完整外部及 upper，若对应实际帽逐坐标 $\alpha_i\le\beta_i$，较宽帽的 ordered simplex 均匀密度在坐标 min/max 下 MTP2；收紧帽是递减事件，由 FKG 得 A 坐标随机不晚于 B，条件独立即固定 $P(a_i<b_i)\ge1/2$。共同逐坐标 release 也可保留。唯有真实支持包含等保证方向在所有外图一致时，才可直接上升到原律固定方向；不能逐图换对。
+
+**1801/1802.** 真自治两 2-chain，公共 release 归一0，第一链 $0\le x\le A,x\le z\le Z$，$A\le Z$。根密度 $(Z-s)/(AZ-A^2/2)$ 介于 scaled Beta$(1,2)$ 与 uniform；终点密度 $\min(s,A)/(AZ-A^2/2)$ 介于 uniform 与 scaled Beta$(2,1)$，由单调密度比。故对应根帽 $A\ge B$ 即 $P(x<y)\le2/3$，终点帽 $Z\ge U$ 即 $P(z<u)\le2/3$，其余帽无限制；极限锐但真正条件独立不能省。
+
+一般真实自治模块共 release 0，唯一最小 x、总 n 名、x 帽 A（其他帽可裁 x 到其最小而不改合法域）。给 x=s，后继条件体积 $V(s)$ 递减，移 s 并缩放 $A-s$ 后各归一帽递增，故 $V(s)/(A-s)^{n-1}$ 递增。于是根密度夹于 scaled Beta$(1,n)$ 与 uniform。唯一最大 z，帽 Z，前驱体积 $U(s)$ 递增，缩放 s 后归一帽递减，$U(s)/s^{n-1}$ 递减，夹于 uniform 与 scaled Beta$(n,1)$。对于实际条件独立两模块的固定根比 $r=A/B$ 与终点比 $r=Z/U$，真条件上界分别
+$$G_n(r)=E(1-rT)_+=\begin{cases}1-r/(n+1)&r\le1\\1-r[1-(1-1/r)^{n+1}]/(n+1)&r\ge1\end{cases},\quad T\sim\mathrm{Beta}(1,n),$$
+$$H_n(r)=E\min(T'/r,1)=\begin{cases}1-r^n/(n+1)&r\le1\\n/[(n+1)r]&r\ge1\end{cases},\quad T'\sim\mathrm{Beta}(n,1).$$
+G 的 n 为第一根模块大小，H 的 n 为第二终模块大小；均递减连续，在1为 $n/(n+1)$。取 $n\le2,r\ge1$ 可排固定强边，不限制另一模块大小。即使帽序随图变化也可在相同原权下积分这些函数，不能替换成独立比值或改变固定比较。全部为已签条件机制，不增加任何具体源组等级。
