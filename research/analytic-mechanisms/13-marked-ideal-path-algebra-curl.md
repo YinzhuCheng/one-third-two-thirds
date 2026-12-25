@@ -4241,3 +4241,33 @@ C≤ 4/(w−4)+2/(w−3).
 At w=7 the RHS=11/6<2=(w−1)/3; it decreases thereafter while (w−1)/3 increases. Hence fixed majority-path adjacent balance by §3, contradiction.
 
 **Theorem:** Every actual antichain B of size w≥7 in any finite poset with max incomparability degree Δ≤w+1 (equivalently r=Δ−w+1≤2) contains an actual balanced pair. This covers e.g. the high-width Δ9 w8–10 regimes (w9/10 slack≤1), but NO blanket arbitrary-width D9 assertion. No condition on number of neutral outside names, no finite shape enumeration. The numerical thresholds are sufficient, not claimed sharp, and the more general rank-gap bound with actual prefix-missing intersection capacities can strengthen individual true support families.
+
+---
+
+## 1886 — exact laminar free-window geometry: hierarchical effective lengths and all pair margins
+
+Extends1885 from a chain of nested windows to a genuine laminar family of actual legal slot intervals. Fix complete true retained named word, elementary original slots j with their fixed retained point/sentinel boundaries. All restored names mutually incomparable; their actual legal windows in this original word are contiguous slot sets I. Assume laminar: any two actual slot sets are disjoint or one contains the other (equal allowed). Disjoint means no common slot, not merely distinct endpoints. Sort restoration names bottom-up by actual window inclusion (any order among disjoint windows/equal-window names). Then every earlier name's own window either is contained in current I or disjoint; its inserted label accordingly adds exactly one legal slot inside I or none. Hence genuine current b_i=|I_i|+#previous names whose own window subset I_i, deterministic. Uniform independent legal insertion choices give actual uniform restorations; all same-slot true orders preserved. No width or incomparability bound.
+
+## Effective final cell weights and window tree
+At insertion i every original cell j∈I_i has current actual slot count R_j and hit probability R_j/b_i, so E R_j multiplied by1+1/b_i; cells outside unchanged. Starting one slot each, define exact effective final cell length
+ω_j=∏_{i: j∈I_i}(1+1/b_i).
+Concatenate these positive cell lengths in original retained order to form a genuine effective line, and let J_I be the effective interval composed of cells j∈I. This is a deterministic effective geometry from actual window relations and genuine legal-choice multiplicities.
+
+For each unique window node I in the laminar containment forest, let m_I=#actual restored names with this exact window and N_I=#actual restored names in its full subtree including equal-window group. Let a_I=|I|. Before its own m_I names, every strict descendant restored, all disjoint branches irrelevant inside I, so consecutive denominators a_I+N_I−m_I,...,a_I+N_I−1. Hence their common expected cell multiplier is
+F_I=(a_I+N_I)/(a_I+N_I−m_I).
+All cells j have ω_j=∏_{nodes I containing j}F_I. This formula is independent of ordering of disjoint branches or equal names (each product telescopes). Total effective length of window I is
+|J_I|=(a_I+N_I)∏_{strict ancestor node K⊃I}F_K:
+after own group, total actual slots within I exactly a_I+N_I; each later ancestor group uniformly multiplies expected count across its whole contained I. This is a genuine hierarchical scale tree, not a chainification of actual partial relations.
+
+## Exact simultaneous pairwise independent-uniform representation
+For an actual restored label i, its cell probabilities at restore are E current R_j / b_i for j∈I_i. All future labels affecting I_i are equal-window or strict ancestors (other future windows disjoint), and thus multiply all its cell expectations by the same positive scalar. Hence these ratios exactly ω_j/|J_{I_i}|. Comparisons with every retained point equal comparisons of an independent uniform point in its effective interval against that retained point's effective coordinate (inside/outside determined by original fixed cell boundaries).
+
+For two labels i,j restored in that inclusion order:
+* disjoint actual windows: their comparison is deterministic by genuine original left/right order, as also for disjoint effective intervals;
+* nested I_i⊆I_j: at insertion i its rank within its own actual window uniform1..b_i, and total slots just after insertion b_i+1, so expected rank before i is exactly half current total. Any later insertion affecting I_i must have a window containing all of I_i; its probability of landing inside the region of I_i before i is rank/b_k, and inside I_i is total/b_k. Both expected sizes multiply by the same factor1+1/b_k. Thus half-total relation persists until insertion j. Disjoint later insertions cannot change the internal region. In I_j, all actual cells to left of I_i precede i, right cells follow. Hence expected number of slots before i inside I_j immediately before j equals expected count of I_j's cells left of I_i plus half expected total of I_i. Divide by deterministic b_j. All future insertions affecting I_j uniformly multiply its expected cell sizes, so these ratios are precisely final effective lengths. Thus
+P(j before i) = (effective left offset of J_{I_i} inside J_{I_j} + |J_{I_i}|/2)/|J_{I_j}|.
+This is exactly comparison probability of independent uniforms on the two nested effective intervals. If equal windows, offset0, ratio1/2.
+
+Therefore all pairwise comparison margins among restored labels and retained marks simultaneously equal those of independent uniform points on these real effective laminar intervals and deterministic retained coordinates. It is only a pairwise representation: actual joint label orders generally correlated; no independent real uniforms for conjunctions. Any fixed score inequality depending solely on pair margins and genuinely valid for the resulting laminar effective geometry transfers under actual true completion weights. Real extra parameter conditions must be checked in this effective tree; no arbitrary crossing windows, no internal restored poset relation, no width/incomparability claims.
+
+For exact joint named-probe events, the elementary-cell operators in1881 also extend: at step i active set is actual I_i (not necessarily increasing globally), deterministic b_i from laminar restoration; unforced rising multiplier 1+Σ_{cell∈I_i}m_cell/b_i, restricted target sum of raising operators over its actual legal cells. No need pretend globally nested activation when disjoint branches exist. This laminar effective tree provides a sharper explicit bridge from discrete fixed-rank paths to real nested/disjoint Gamma-style window comparison mechanisms, no source-family or historical grade count.
