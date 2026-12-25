@@ -3556,3 +3556,50 @@ S*=Σ_{x∈B} Σ_{z∈(L*∪K*)∩I_P(x)}1/m(z).
 This is the exact fractional omission-spectrum support count, with other actual outside neutral incomparables only tightening the inequality. If every private support is omitted by at least m0 actual B names then S*≤wr/m0, hence δ(P)≥F(wr/[m0(w−1)]). The bound is useful for high-width/large-omission regimes; it is not a blanket D9 classification. More generally any actual incidence-spectrum upper estimate on the displayed fractional sum can be inserted directly.
 
 All actual labels, supports and strong directions are preserved; no shape enumeration, arbitrary cap charts or fake shared core.
+
+---
+
+## Relative exclusive support capacity on a genuine fixed strong path, with disjoint reference guard
+
+Use genuine antichain B in P, all full supports D/U. Conditional all original outside coordinates, independent B uniforms [ℓ_x,t_x], width w_x; outside actual density Πw_x. For any two named B elements, normalize their windows into actual pair envelope [min(ℓ_x,ℓ_y),max(t_x,t_y)] (positive length). Applying 1862's single-side trimming bound gives
+P(x<y)≥F(E[(ℓ_x−ℓ_y)_+/w_x+(t_x−t_y)_+/w_y]),
+F(s)=½(1−s/2)_+².
+Indeed the relative lower odds after envelope extension ≤(ℓ_x−ℓ_y)_+/w_x and relative upper odds ≤(t_x−t_y)_+/w_y; true Jensen as before. No common reference support required for this probability bound.
+
+Suppose a collection E of actual strongly oriented named edges x→y within B, each meaning P(x<y)>2/3, and no repeated source x or target y (e.g. subset of consecutive edges in an actual total strong path). Then P(y<x)<1/3 forces each true edge demand
+E[(ℓ_y−ℓ_x)_+/w_y]+E[(t_y−t_x)_+/w_x]>τ=2(1−sqrt(2/3)).
+We derive a capacity using only actual relative exclusive support names, provided the following sufficient noninteraction guard holds.
+
+Define T_L=∪_{(x,y)∈E}(D(y)\D(x)). Assume every reference D(x) for edges in E is disjoint from T_L. For each changed actual label z∈T_L, let λ_z=min{ℓ_x : (x,y)∈E,z∈D(y)\D(x)} (nonempty set); ℓ_x uses actual reference predecessor coordinates or 0 sentinel. All λ_z depend only on unchanged coordinates by guard. Map z coordinate to z′=z−(1−θ)(z−λ_z)_+, θ∈(0,1), keeping others unchanged. This is injective conditional on unchanged coords, piecewise derivative 1 or θ for each changed coordinate, determinant≥θ^{|T_L|}.
+It preserves every actual outside relation:
+- If p<z both changed, every reference edge containing z exclusively also contains p exclusively: p∈D(y) by transitivity, and p∉D(x) by reference-disjoint guard. Thus λ_p≤λ_z. The scalar map is nondecreasing in both input and anchor, so p′≤z′.
+- If p unchanged and p<z changed, p∈D(y) for every edge referencing z; p not in its exclusive set else p∈T_L, so p∈D(x) and p≤ℓ_x for each; hence p≤λ_z and p≤z′.
+- If only predecessor changed, shrinking cannot violate upward edge; unchanged pairs trivial.
+This checks all genuine outside inequalities, including true C/neutral labels. The max floor ℓ_x of each reference x remains fixed. For every selected y, its common/support names in D(x) are unchanged and ≤ℓ_x, while any exclusive z has λ_z≤ℓ_x, so its modified coordinate≤ℓ_x+θ(z−ℓ_x)_+; hence actual lower floor decreases by at least (1−θ)(ℓ_y−ℓ_x)_+. All other B windows only weakly increase, since lower supports shrink and upper supports disjoint and unchanged. Distinct selected y ensure product gain lower bound includes each demand once. True original denominator/image inequality then gives
+Σ_{(x,y)∈E} E[(ℓ_y−ℓ_x)_+/w_y]≤|T_L|
+via θ↑1 as 1861; no independence or integral differentiation needed.
+
+Similarly let T_U=∪_{(x,y)∈E}(U(x)\U(y)), assume every reference U(y) disjoint from T_U, and apply exact dual transformation (reflect order and coordinate). Then
+Σ_{(x,y)∈E} E[(t_y−t_x)_+/w_x]≤|T_U|.
+Together necessarily |T_L|+|T_U|>τ|E| for the chosen actual strong edges. Contrapositively if the true guards and |T_L|+|T_U|≤τ|E| hold, not all chosen fixed strong directions can hold (in a no-balance setting, a required actual strong path is excluded). This is narrower but potentially sharper than 1863 common-core support count: it uses only relative exclusive sets of the designated edges, not all partially supported names. If reference-disjointness fails, these particular maps and capacity cannot be assumed.
+
+Under global no-balance, the actual strong relation on B is a total order: for x→y→z the probability x<z is >1/3 by union bound, hence >2/3 since all three pairs are incomparable and none balanced. Thus genuine path edges exist without choosing a conditional chart-dependent direction. The relative lemma itself needs only the selected edges strongly oriented and nonrepeating sources/targets, not global totality.
+
+---
+
+## General true active-private-support closure capacity (no disjoint-reference guard)
+
+Use actual antichain B and common core D0/U0 from 1863. Write L*=(∪D)\D0, K*=(∪U)\U0, true anchored floors ℓ0,t0, and actual B windows [ℓ_x,t_x], w_x. Full outside law weighted by Π w_x. All strict supports in the FULL poset.
+
+For every actual internal ideal I of L*, compress only I toward ℓ0 by z′=z−(1−θ)(z−ℓ0)_+, θ∈(0,1). This preserves every actual outside edge exactly as 1863: an unchanged predecessor of a changed z lies in ∪D true ideal; if not in I and not D0 it would be predecessor inside L* contradicting I ideal; hence D0 anchor ≤ℓ0. Changed-to-changed share same monotone transform, changed predecessor decreases, all others unchanged. Actual Jacobian≥θ^{|I|}. Every true B width weakly increases. At almost every outside point, each nonempty D(x) has unique maximal-coordinate label u_x. The first-order decrease of ℓ_x divided by 1−θ as θ↑1 is exactly (ℓ_x−ℓ0)1_{u_x∈I}: if unique witness moved, it remains maximal for sufficiently small change; if not moved, floor unchanged. Empty support contributes zero. Same true product gain argument with finite θ and nonnegative terms, followed by Fatou, yields
+Σ_{z∈I} μ(z)≤|I|,
+μ(z)=E Σ_{x:u_x=z} (ℓ_x−ℓ0)/w_x, z∈L*.
+Explicitly from image denominator≥θ^{|I|}∫W′, and W′/W≥1+Σ(ℓ_x−ℓ_x′)/w_x, obtain EΣ(ℓ_x−ℓ_x′)/[(1−θ)w_x]≤(θ^{−|I|}−1)/(1−θ), whose limit |I| bounds Fatou. No differentiation under an integral. Similarly for every actual internal filter J of K*, dual active upper capacity Σ_{z∈J}ν(z)≤|J|, ν(z)=E Σ_{x: v_x=z}(t0−t_x)/w_x, where v_x is unique true min-coordinate witness in U(x).
+
+Now select genuine strongly oriented edges E=(x→y) in B, with distinct sources and distinct targets (e.g. adjacent edges of the actual total strong order in a no-balance antichain). Each reverse direction probability <1/3, so 1864's relative-envelope comparison bound forces demand
+D_xy=E[(ℓ_y−ℓ_x)_+/w_y]+E[(t_y−t_x)_+/w_x]>τ=2(1−sqrt(2/3)).
+If ℓ_y>ℓ_x its actual active witness u_y necessarily belongs to D(y)\D(x), hence L*. Its relative contribution ≤(ℓ_y−ℓ0)/w_y. Since every selected target y appears at most once, aggregate lower demand is bounded by Σ_{z∈T_L}μ(z), T_L=∪_{(x,y)∈E}(D(y)\D(x)). Therefore it is ≤|↓_{L*}T_L| by nonnegativity and the actual internal-ideal capacity just proved. Upper similarly uses active witness v_x∈U(x)\U(y), T_U union, and nonrepeated sources, giving aggregate≤|↑_{K*}T_U|. Consequently a true required strong path has the necessary strict local expansion
+|↓_{L*}T_L|+|↑_{K*}T_U|>τ|E|.
+Closures are in the actual private support induced orders (common D0/U0 are excluded); this is valid without the reference-disjointness guard in 1864, but may count extra active-token suppliers. When T_L itself ideal in L* and T_U filter in K*, it gives the same |T_L|+|T_U| bound automatically. The 1864 guarded map can give that sharper count even when the sets are not closed.
+
+A matching/transport formulation is exact: for every actual ideal I of L*, total nonnegative demand μ(I)≤|I|. Thus actual lower demand at z can be distributed fractionally to unit capacity tokens at z or its actual predecessors lying in L*, by Hall/finite flow (for any demand subset take its true downward closure). Dual upper demand to successor tokens. Each selected strong edge consumes a submass of these true active demands, so no token is paid twice. This is a real support-budget obstruction; it does not assert sufficiency of any graph expansion, and it does not conflate actual exclusive labels with their closures. No cap charts or shape enumeration.
