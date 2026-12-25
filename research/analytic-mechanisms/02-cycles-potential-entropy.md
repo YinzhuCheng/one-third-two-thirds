@@ -4141,3 +4141,168 @@ All coefficient computations use R_k=q^k/(6^k k!) and L_k=Σ weights·linearform
 ## Entropy and scope
 
 Gibbs variational inequality D(Q||U)≥t E_Q X_F−log M(t), optimize t, giving desired 2/3. <F,R_Q>=E_Q X_F because F divergencefree and Hodge cycle projection cancels gradient. Sharp coefficient for general circular laws follows small t exponential tilts and exact variance ||F||²/3 (nonzero F); no claim of exact equality at nonzero t or sharpness for actual poset laws. The original detailed pair-frequency κ4 decomposition/uniqueness not needed and not signed; nonpositive fourth cumulant follows from main MGF and variance near zero, but no need for broader assertions. All bounds are non-strict inequalities including t=0 or zero circulation. No source count.
+
+## NEON-4-004 COMPLETE after scope repair: genuine cross-chart donor for repeated omissions
+
+Actual fixed B six-antichain, true L<U support separation, neutral N retained, each B label misses at most3 actual supports and each support misses at most2 B labels. In the contradiction assumption of no balanced pair, exclude genuine triple-omission twins and use prior signed NEON1 conditional capacity AM-GM non-A charts. For every actual positive-measure source chart A with disjoint (2,2,1|2,2,1) depth profile, assume at least one true swap guard H-L (second/third nearest lower supports incomparable and U_N(s3)⊆U_N(s2)) or its actual upper dual H-U (L_N(u3)⊆L_N(u2)). Then true fixed B contains a balanced pair. The conclusion is NOT unconditional E[C]<5/3: the latter is used only under the actual contradiction premise; genuine twin-depth counter-control below has E[C]=56/33. This is a complete conditional theorem, not the full unsolved residual class; no actual balance counterexample or historical source count. The proof below is interpreted in this corrected premise from the outset; all neutral fibre weights and previous non-A guards inherited explicitly.
+
+二、完整自含解析证明
+
+第一步：跨纤维保体积单射与真实概率下界（Pr(tau_B) / Pr(tau_A) > 2/3）
+
+固定一个满足 (H-L) 的残余纤维 tau_A in A，其 L 侧前三支撑为 (s_1, s_2, s_3)，U 侧前三支撑为 (u_1, u_2, u_3)。
+令 tau_B 为将 tau_A 的 L U U 线性序中 s_2 与 s_3 互换位置、其余所有元素顺序不变所得到的支撑序纤维，即 L 侧前三支撑变为 (s_1, s_3, s_2)。
+
+1. 定义坐标对换映射 Phi: tau_A -> tau_B：
+   对任意外坐标点 xi in tau_A subset O(P \ B)（包含全体中性元坐标 xi_N），定义 xi' = Phi(xi) 满足：
+     xi'(s_2) = xi(s_3),   xi'(s_3) = xi(s_2),   xi'(v) = xi(v) (对所有 v in (P \ B) \ {s_2, s_3}).
+   显然 Phi 是坐标对换，雅可比行列式 |det D Phi| = 1，为保体积单射。
+
+2. 验证 Phi(xi) in O(P \ B)（即在原偏序集 P \ B 中不破坏任何偏序关系，包括全体中性元 N）：
+   逐类检查 P \ B 中的序对 u < v：
+   - u, v 均不在 {s_2, s_3}：坐标不变，仍成立。
+   - {u, v} = {s_2, s_3}：因 tau_A 正测度且 xi(s_3) < xi(s_2)，故 s_2 not< s_3；由 (H-L) 知 s_3 not< s_2，故 s_2 与 s_3 不可比，无约束。
+   - u = s_2, v notin {s_2, s_3}：s_2 向下移动，xi'(s_2) = xi(s_3) < xi(s_2) < xi(v) = xi'(v)，仍成立。
+   - v = s_2, u notin {s_2, s_3}：因 s_2 in L，必存在 x in B 使 s_2 < x，故 u < s_2 蕴含 u < x，从而 u 必属于 L（不可能属于 N 或 U）。又因 xi(s_1) > xi(s_2) 故 u != s_1，且 s_1, s_2, s_3 是 tau_A 中 L 的最大三元，必有 xi(u) < xi(s_3) = xi'(s_2)，仍成立。
+   - v = s_3, u notin {s_2, s_3}：s_3 向上移动，xi'(u) = xi(u) < xi(s_3) < xi(s_2) = xi'(s_3)，仍成立。
+   - u = s_3, v notin {s_2, s_3}：
+     * 若 v = s_1，则 xi'(s_3) = xi(s_2) < xi(s_1) = xi'(s_1)，成立；
+     * 若 v in L \ {s_1, s_2, s_3}，与 tau_A 中 xi(v) < xi(s_3) 矛盾，不可能；
+     * 若 v in U，由 L < U 知 xi'(s_3) = xi(s_2) < xi(s_1) < xi(v) = xi'(v)，成立；
+     * 若 v in N，由 (H-L) 中的 U_N(s_3) subseteq U_N(s_2) 知 s_2 < v，从而在 tau_A 中已有 xi(s_2) < xi(v)，故 xi'(s_3) = xi(s_2) < xi(v) = xi'(v)，成立。
+   综上，Phi(tau_A) subseteq tau_B 严格成立（无需对 N 做任何均匀化或截断，全体中性元保留在真实原测度中）。
+
+3. 比较真实公共核窗口权重与纤维轮廓：
+   在 tau_A 与 xi' = Phi(xi) in tau_B 中，L 的最大元同为 s_1，U 的最小元同为 u_1，故公共核长 W_0(xi') = W_0(xi) 完全不变，且各归一化间隙 g_1, g_2, g_3, h_1, h_2, h_3 完全相同。
+   逐一核对 6 个标记的深度与窗口宽 w_x：
+   - 标记 a：a in M(s_1) cap M(s_2) cap M(s_3)，且因每个标记总遗漏数 <= 3，a 在 tau_A 与 tau_B 中均恰好遗漏 s_1, s_2, s_3 而命中同一第四下支撑（或下界 0），且不遗漏任何 u in U，故 d_L(a) = 3, d_U(a) = 0，w_a(xi') = w_a(xi)。
+   - 标记 b：b in M(s_1) cap M(s_2) 但 b notin M(s_3)，且 b notin M(u_1)（因 {a, b} cap {c, d} = emptyset）。
+     * 在 tau_A 中，b 遗漏 s_1, s_2 而命中 s_3，故 d_L^{(A)}(b) = 2, d_U^{(A)}(b) = 0，w_b^{(A)} = 1 + g_1 + g_2；
+     * 在 tau_B 中，b 遗漏 s_1 而直接命中位于第二位的 s_3，故 d_L^{(B)}(b) = 1, d_U^{(B)}(b) = 0，w_b^{(B)} = 1 + g_1。
+   - 其余 4 个标记 x in B \ {a, b}：均不属于 M(s_1)，因此在 tau_A 与 tau_B 中均直接在第一位命中 s_1（即便 x in M(s_3) 亦不影响），故 d_L(x) = 0，且 U 侧坐标完全不变，从而 w_x(xi') = w_x(xi) 对所有 x != b 严格相等。
+   由此可见，tau_B 的精确深度轮廓恒为 (2,1,1 | 2,2,1)，即 d_L^{(B)} = (3, 1, 0, 0, 0, 0) 与 d_U^{(B)} = (0, 0, 0, 0, 2, 3)。
+   且真实权重比严格等于
+     (prod_{x in B} W_x(Phi(xi))) / (prod_{x in B} W_x(xi)) = w_b^{(B)} / w_b^{(A)} = (1 + g_1) / (1 + g_1 + g_2).
+
+4. 真实概率下界：
+   因 Phi: tau_A -> tau_B 为保体积单射，积分换元即得
+     Pr(tau_B) >= Pr(Phi(tau_A))
+               = (1 / Vol(O(P))) int_{tau_A} (w_b^{(B)} / w_b^{(A)}) (prod_{x in B} W_x(xi)) d(xi)
+               = Pr(tau_A) * E[ (1 + g_1) / (1 + g_1 + g_2) | tau_A ].
+   因 g_1 >= 0, g_2 >= 0，函数 t |-> t / (t + g_2) 在 t >= 1 上单调递增，故
+     (1 + g_1) / (1 + g_1 + g_2) >= 1 / (1 + g_2).
+   又函数 g |-> 1 / (1 + g) 在 [0, infty) 上严格凸，由 Jensen 不等式得
+     Pr(tau_B) / Pr(tau_A) >= E[ 1 / (1 + g_2) | tau_A ] >= 1 / (1 + E[g_2 | tau_A]).
+   在 tau_A 上，两个非活跃标记 e, f in B \ {a, b, c, d} 满足 d_L = d_U = 0，即 w_e = w_f = 1，故
+     S_2^L = g_2 * (1/w_e + 1/w_f + 1/w_c + 1/w_d) = g_2 * (2 + 1/w_c + 1/w_d) > 2 g_2.
+   由下列独审的真实中性元保权秩容量不等式 E[S_2^L | tau_A] <= 1，立刻得到
+     E[g_2 | tau_A] < (1/2) E[S_2^L | tau_A] <= 1/2.
+   代入上式即证得精确体积比较下界：
+     r(tau_A) := Pr(tau_B) / Pr(tau_A) > 1 / (1 + 1/2) = 2/3.
+
+   对偶地，若 tau_A 满足 (H-U)，则对换 u_2 与 u_3 的映射 Psi: tau_A -> tau_B'（其中 tau_B' 的精确深度轮廓为 (2,2,1 | 2,1,1)）同理给出 Pr(tau_B') / Pr(tau_A) > 2/3。
+
+第二步：纤维 tau_A（轮廓 (2,2,1 | 2,2,1)）的显式有理数 AM-GM 上界 E[C | tau_A] < 26/15
+
+在 tau_A 上记 X_1 = w_a = 1 + g_1 + g_2 + g_3，X_2 = w_b = 1 + g_1 + g_2，Y_2 = w_c = 1 + h_1 + h_2，Y_1 = w_d = 1 + h_1 + h_2 + h_3，并有 w_e = w_f = 1。
+取固定正有理数拉格朗日乘子 a_1 = a_2 = b_1 = b_2 = 1/4，a_3 = b_3 = 1/12，其和 sum(a_j + b_j) = 4*(1/4) + 2*(1/12) = 7/6。
+将 g_1 + g_2 = X_2 - 1, g_3 = X_1 - X_2, h_1 + h_2 = Y_2 - 1, h_3 = Y_1 - Y_2 代入拉格朗日函数，直接展开整理得恒等式：
+  C - sum_{j=1}^3 a_j S_j^L - sum_{j=1}^3 b_j S_j^U = 6 - F_A(X_1, X_2, Y_1, Y_2),
+其中
+  F_A(X_1, X_2, Y_1, Y_2)
+    = 5/6
+      + (1/12)(Y_1/X_1 + X_1/Y_1) + (1/6)(Y_2/X_2 + X_2/Y_2)
+      + (3/4)(1/X_1 + 1/Y_1) + (3/4)(1/X_2 + 1/Y_2)
+      + (1/6)(Y_2/X_1 + X_2/Y_1) + (1/12)(X_1/X_2 + Y_1/Y_2)
+      + (1/12)(Y_1/X_2 + X_1/Y_2)
+      + (1/3)(X_2 + Y_2) + (1/6)(X_1 + Y_1).
+
+对每一组 (X <-> Y) 对称对应用二项 AM-GM（记 u = sqrt(X_1 Y_1) > 0, v = sqrt(X_2 Y_2) > 0）：
+  (1/12)(Y_1/X_1 + X_1/Y_1) >= 1/6,   (1/6)(Y_2/X_2 + X_2/Y_2) >= 1/3,
+  1/X_1 + 1/Y_1 >= 2/u,   1/X_2 + 1/Y_2 >= 2/v,
+  Y_2/X_1 + X_2/Y_1 >= 2 v/u,   X_1/X_2 + Y_1/Y_2 >= 2 u/v,   Y_1/X_2 + X_1/Y_2 >= 2 u/v,
+  X_2 + Y_2 >= 2 v,   X_1 + Y_1 >= 2 u.
+合并得：
+  F_A(X_1, X_2, Y_1, Y_2) >= 4/3 + G_A(u, v),
+其中
+  G_A(u, v) = (3/2)/u + (3/2)/v + (1/3)(v/u) + (1/3)(u/v) + (2/3) v + (1/3) u.
+
+对 G_A(u, v) 的 6 个正项施以总权 W_A = 31 的整数加权 AM-GM，权重依次取 w_A = (6, 7, 2, 3, 8, 5)：
+验证变量指数加权和为零：
+  u 的指数和 = (-1)*6 + 0*7 + (-1)*2 + 1*3 + 0*8 + 1*5 = 0,
+  v 的指数和 = 0*6 + (-1)*7 + 1*2 + (-1)*3 + 1*8 + 0*5 = 0.
+故对所有 u, v > 0 有
+  G_A(u, v) >= 31 * [ (3/12)^6 * (3/14)^7 * (1/6)^2 * (1/9)^3 * (2/24)^8 * (1/15)^5 ]^(1/31).
+精确有理数乘积检验（两边取 31 次幂）：
+  (1/4)^6 * (3/14)^7 * (1/6)^2 * (1/9)^3 * (1/12)^8 * (1/15)^5 > (41 / 310)^31
+（数值上右端 31 次方根乘 31 等于 4.10，左端等于 4.10230575... > 41/10）。
+因此 F_A > 4/3 + 41/10 = 163/30，从而由 E[S_j^L | tau_A] <= 1, E[S_j^U | tau_A] <= 1 得：
+  E[C | tau_A] <= 6 + 7/6 - 163/30 = 26/15 = 1.733333...
+
+第三步：纤维 tau_B（轮廓 (2,1,1 | 2,2,1)）的显式有理数 AM-GM 上界 E[C | tau_B] < 31/20
+
+在 tau_B 上记 X_1 = w_a = 1 + g_1 + g_2 + g_3，X_2 = w_b = 1 + g_1，Y_2 = w_c = 1 + h_1 + h_2，Y_1 = w_d = 1 + h_1 + h_2 + h_3，并有 w_e = w_f = 1。
+取固定正有理数乘子 a_1 = 1/3, a_2 = a_3 = 1/12, b_1 = b_2 = 1/4, b_3 = 1/12，其和 sum(a_j + b_j) = 13/12。
+将 g_1 = X_2 - 1, g_2 + g_3 = X_1 - X_2, h_1 + h_2 = Y_2 - 1, h_3 = Y_1 - Y_2 代入，直接展开得恒等式：
+  C - sum_{j=1}^3 a_j S_j^L - sum_{j=1}^3 b_j S_j^U = 6 - F_B(X_1, X_2, Y_1, Y_2),
+其中
+  F_B(X_1, X_2, Y_1, Y_2) = 2/3 + (1/12)(Y_1/X_1 + X_1/Y_1) + G_B(X_1, X_2, Y_1, Y_2),
+这里由二项 AM-GM 有 (1/12)(Y_1/X_1 + X_1/Y_1) >= 1/6，剩余 16 个正单项式之和为
+  G_B = (3/4)/X_1 + (1/6) Y_2/X_1 + (3/4)/X_2 + (1/12) X_1/X_2
+        + (1/6) Y_2/X_2 + (1/12) Y_1/X_2 + (1/2) X_2 + (1/6) X_1
+        + (1/3) Y_2 + (1/6) Y_1 + (2/3)/Y_2 + (1/4) X_2/Y_2
+        + (1/12) X_1/Y_2 + (1/12) Y_1/Y_2 + (2/3)/Y_1 + (1/4) X_2/Y_1.
+
+对这 16 个正单项式施以总权 W_B = 99 的整数加权 AM-GM，权重依次取
+  w_B = (8, 3, 12, 3, 4, 3, 14, 6, 10, 7, 9, 4, 2, 2, 8, 4).
+验证四个变量的指数加权和均为零：
+  X_1: -8 - 3 + 3 + 6 + 2 = 0,
+  X_2: -12 - 3 - 4 - 3 + 14 + 4 + 4 = 0,
+  Y_1: +3 + 7 + 2 - 8 - 4 = 0,
+  Y_2: +3 + 4 + 10 - 9 - 4 - 2 - 2 = 0.
+故对所有 X_1, X_2, Y_1, Y_2 > 0 有
+  G_B >= 99 * [ prod_{k=1}^{16} (c_k / w_{B,k})^{w_{B,k}} ]^(1/99).
+精确有理数 99 次幂检验：
+  prod_{k=1}^{16} (c_k / w_{B,k})^{w_{B,k}} > (47 / 990)^99
+（数值上 99 * [prod]^(1/99) = 4.70435334... > 47/10）。
+因此 F_B > 2/3 + 1/6 + 47/10 = 166/30 = 83/15，从而由 E[S_j^L | tau_B] <= 1, E[S_j^U | tau_B] <= 1 得：
+  E[C | tau_B] < 6 + 13/12 - 83/15 = 31/20 = 1.55.
+
+由上下对称性，对任意轮廓为 (2,2,1 | 2,1,1) 的纤维 tau_B'，同理有 E[C | tau_B'] < 31/20。
+
+第四步：无碰撞配对与全局期望汇总
+
+在假设 (H) 下，将 A 划分为两个不相交子集 A = A_L disjoint_union A_U（若同时满足 (H-L) 与 (H-U) 则归入 A_L）。
+记 B_L 为所有深度轮廓为 (2,1,1 | 2,2,1) 的纤维集合，B_U 为所有深度轮廓为 (2,2,1 | 2,1,1) 的纤维集合。
+1. 互不相交性：A、B_L、B_U 的深度轮廓分别为 (2,2,1|2,2,1)、(2,1,1|2,2,1)、(2,2,1|2,1,1)，三者两两完全不相交。
+2. 映射单射性：对任意 tau_B in Phi(A_L)，其 L 侧第二、第三支撑对换即可唯一还原 tau_A = Phi^{-1}(tau_B)，故 Phi: A_L -> B_L 单射；同理 Psi: A_U -> B_U 单射。
+3. 因此，所有配对 {tau_A, Phi(tau_A)} (tau_A in A_L) 与 {tau_A, Psi(tau_A)} (tau_A in A_U) 在全体纤维集合 T 中两两互不相交！
+4. 对每一对 {tau_A, tau_B}（其中 tau_B = Phi(tau_A) 或 Psi(tau_A)），由 r = Pr(tau_B)/Pr(tau_A) > 2/3 及 M_B = 31/20 < 26/15 = M_A，函数 r |-> (M_A + r M_B)/(1 + r) 严格递减，故
+     E[C | tau_A U tau_B]
+       = (Pr(tau_A) E[C | tau_A] + Pr(tau_B) E[C | tau_B]) / (Pr(tau_A) + Pr(tau_B))
+       < (26/15 + (2/3)*(31/20)) / (1 + 2/3)
+       = (3*(26/15) + 2*(31/20)) / 5
+       = (26/5 + 31/10) / 5
+       = 83/50 = 1.66 < 5/3.
+5. 对所有未参与配对的其余纤维 tau in T \ (A U Phi(A_L) U Psi(A_U))，均不属于 A，由第 1 节已确立的固定纤维秩 AM-GM 结论均有 E[C | tau] < 5/3。
+6. 在无平衡反设下，按两两不相交的纤维划分对全体 T 加权求和，立得
+     E[C] < 5/3.
+证毕。
+
+
+### NEON-4-004 independent mathematical audit and repaired scope (1437pu)
+Core donor theorem PASS, with original no-balanced premise (or explicit no triple twin-depth) and prior all-non-A chart AM-GM bounds retained. Root confirms prior independently verified NEON1 clauses 3a/3b/3c give these chartwise bounds; they are not rederived in raw answer. No claim of a full residual-class theorem without H.
+ 
+Actual setup: B fixed actual antichain6 in finite P, L union of true lower supports, U union true upper supports, L<U; N all remaining neutral names, retained in original order-polytope measure. Each label misses at most three actual L∪U names, each support misses at most two B labels. Under no balanced B pair, actual depth multiplicity on each side n=(n1,n2,n3) obeys n1,n2≤2,n3≤1: if two labels both miss the first three actual support anchors on a side, their entire private miss sets are the same three, so their comparisons to every exterior name coincide; swapping real labels is an automorphism fixing all others, giving actual balance. Therefore a no-balanced proof may discard twin branch globally, not by conditional pair choice. Retain original fixed majority path (no 3-cycle by union bound). Prior NEON1 chartwise 3a (n3=0 side),3b (n2≤1 side),3c (full profiles with overlap where applicable) close all non-A charts; here total private≤3 in fact makes overlap of full active sets impossible. This is a named prior verified dependency, not a new proof of those identities.
+ 
+## Genuine capacity with neutral weighting
+Condition on actual support word, integrate all N under original measure. Actual consecutive tail gap G and common core W share total T fixed, all other raw gaps held fixed. Moving mass from G to W shifts only nearer lower supports down (or nearer upper supports up on the mirror side), preserving actual support order. N cannot be below an actual L label nor above actual U, by transitivity into B; its feasible fiber expands under this inward-tail-to-core transfer. Thus neutral volume V_N(G) nonincreasing in G. At fixed conditioning each B width containing G is constant, each not containing G decreases linearly with slope−1. Set f(G)=product of actual windows. Then G(−f')=f·G sum_{windows not containing G}1/W_i=f S_j. Base actual gap density flat dG on [0,T]. Integration by parts against nonincreasing V_N (Stieltjes version if needed) gives ∫G(−f')V_N = ∫fV_N+∫Gf dV_N−[GfV_N]_0^T≤∫fV_N. All factors nonnegative, endpoints legitimate. Hence E[S_j|actual support word]≤1 with original neutral weight, not arbitrary conditional independent shapes. All counted gaps are genuine consecutive L/U coordinates (including sentinel if needed), not skipped partial-support names.
+ 
+## Swap and transfer audit
+A consists precisely of actual both full (2,2,1|2,2,1) chart profiles with disjoint two active sets. In A, s1,s2,s3 are actual top three L anchors (not merely top partial supports; depth3 of one label excludes any intervening full anchor); similarly U. s1/s2 miss {a,b}, s3 misses a but not b; u1/u2 miss {c,d}, u3 misses d but not c. No neutral coordinate moved. Under H-L, s3 not<s2 and U_N(s3)⊆U_N(s2), the coordinate swap of s2,s3 preserves all actual P\B inequalities: moving s2 downward cannot cross its lower predecessors because predecessor must be in L and no other L position intervenes; moving s3 upward cannot cross L successors except s1 above both, U above all L; actual N successors of s3 are already above s2 by H. Reverse order s2<s3 prohibited by genuine source word. Thus injective volume-preserving map of full original outside region into target chart. All widths except b unchanged; b width changes from W(1+g1+g2) to W(1+g1). Genuine whole B-product mass ratio pointwise (1+g1)/(1+g1+g2)≥1/(1+g2). In A two core-only labels imply S2^L=g2(2+1/Y1+1/Y2)>2g2 almost surely. True capacity E[S2]≤1 hence E[g2]<1/2, Jensen gives target/source mass ratio >2/3. Mirror exact.
+ 
+AM-GM A/B audit: expand 6−C+sum price_j S_j. A uses a1,a2,b1,b2=1/4, a3,b3=1/12, total7/6. Substitution into actual gaps produces exactly raw F_A, all reciprocal/cross/constant coefficients match. Pair AMGM gives 4/3+G_A, exponent cancellation of weights (6,7,2,3,8,5) correct. Independently checked exact integer rational product inequality > (41/310)^31. Thus A upper <26/15. B uses a1=1/3,a2=a3=1/12,b1=b2=1/4,b3=1/12, total13/12; literal expansion yields exactly F_B listed, correct 16 monomials and canceled exponent weights total99. Exact integer rational product > (47/990)^99 verified independently. Thus B and mirror upper <31/20. 
+Chart maps left/right chosen deterministically per A word; target profiles respectively(2,1,1|2,2,1),(2,2,1|2,1,1), distinct from each other and A. Inverse swaps same second/third actual positions uniquely, so disjoint donor groups globally. Retain whole target chart mass ≥mapped subregion; upper B bound valid on entire target. Weighted two-chart upper <(26/15+(2/3)(31/20))/(1+2/3)=83/50<5/3. All non-A unused charts strict by prior chartwise bounds. Therefore under contradiction premise no balanced B pair and H on every actual A chart, original E[C]<5/3; fixed path sum ≤E[C−βfirst−αlast]≤E[C], since pair favorable signed expectation ≤α_i+β_j by conditioning on both independent actual window draws/core-only symmetry. Contradicts five fixed strong edges >5/3, proves some actual B pair balanced. If B already balanced, conclusion trivial; do NOT assert unconditional E[C]<5/3 in this case. Scope when H fails is only this paper mechanism's residual, not a counterexample or exact necessity for balance.
+ 
+## Explicit counterexample to raw unconditional E[C] claim (not balanced-pairs counterexample)
+Without no-balanced/no twin-depth guard, take L and U each antichain3 with all L<U. B labels a,b miss all three L, c,d miss all three U, disjoint; all other L/B and B/U relations imposed, e,f common. N empty. Each actual support misses exactly2, each B label misses≤3, both sides repeated pairs, and A=(2,2,1|2,2,1) empty, so H vacuous. There are real twins a,b,c,d (within respective pair), hence balance trivial. All actual charts have profile(2,2,2|2,2,2). Conditional on any support word, aggregate raw gaps are independent reference Gamma shapes W=1,Ltail=3,Rtail=3; original B tilt W²(W+Ltail)²(W+Rtail)², homogeneous degree6. Expansion/rising factorial gives normalization Z=4752 and numerator for W/(W+Ltail) N=2736 (same total degree6; the ratio removes one window factor and adds W), similarly right. Thus actual E[C]=4−4·2736/4752=56/33>5/3. Neutral-free real poset, not arbitrary probability law. This refutes only the raw standalone E[C] claim with H and no no-balance guard. Repaired theorem above is rigorous, and retains the author's true donor insight. No W4 source count.
