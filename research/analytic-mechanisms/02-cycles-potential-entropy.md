@@ -3900,3 +3900,244 @@ beta decreases strictly on (0,1); alpha_inf defined beta=1/3 unique. phi_alpha i
 Sawtooth unrestricted scalar sequence has average rho4(L) exactly as supplied, strictly increasing for L>0 (derivative (exp(−L/4)−exp(−L))/5). Certified unique threshold in (4.356150,4.356151): rho4−1/3 intervals at endpoints [−3.775e−9,−3.774e−9] and [6.0967e−8,6.0968e−8]; rho4(4.37) in [.334228646294,.334228646295]. This refutes a pure-spread bound for arbitrary scalar paths above that threshold. It is NOT an actual-poset counterexample: effective cap chain imposes additional genuine integer restrictions. Gap between method L_inf and sawtooth barrier L4 not eliminated. No sharp true-poset claim.
 
 Conclusion: all finite/exact theoretical conclusions in supplied answer pass, with corrected rigorously valid literal asymptotic coefficient 3.5579 and careful scalar-only sharpness. Scoped repaired COMPLETE; no source grade.
+
+
+## NEON3-003 COMPLETE after independent repairs: all simple theta circulations
+
+For every simple theta graph of three internally disjoint paths with at most one length1, path-constant circulation with sum of path weights zero, exact all-real-t MGF log E exp(tX_F)≤t²||F||²/6. Consequently 2/3 directional KL entropy constant is sharp locally for general circular distributions by Gibbs/variance, not necessarily for actual poset laws. Two erroneous intermediate arguments in the original return were replaced as shown, and unscreened optional fourth-cumulant uniqueness omitted. No source count or literature novelty claim.
+
+二、统一傅里叶积分公式与主引理（F_alpha 界）
+
+设 U_1, ..., U_m 独立同分布于 [0, 1]，K(x, y) = 1 - 2((y - x) mod 1)。条件于端点圆周角差 s = (U_v - U_u) mod 1 ~ Unif[0, 1]，三条路径内部顶点独立，每条单边条件 MGF 为 f_b(x) = exp(b(1 - 2x))，其傅里叶系数为
+  c_n(b) = int_0^1 exp(b(1 - 2x)) exp(-2 pi i n x) dx = sinh(b) / (b + pi i n)  (n in Z)。
+故整个 theta 图的精确 MGF 为
+  M(t) = E_U[exp(t X_F)] = int_0^1 prod_{i=1}^3 f_{t a_i}^{*l_i}(s) ds
+       = sum_{n_1 + n_2 + n_3 = 0} prod_{i=1}^3 c_{n_i}(t a_i)^{l_i}。
+
+主引理（所有实数 alpha >= 4 的精确傅里叶模长和界）：
+对任意实数 alpha >= 4 与任意 b in R，定义 F_alpha(b) = sum_{n in Z} |c_n(b)|^alpha，则严格成立
+  F_alpha(b) <= exp(alpha b^2 / 6)。
+
+证明：
+(1) 对所有 n in Z 与 b in R，|c_n(b)| = |sinh(b)| / sqrt(b^2 + pi^2 n^2) <= |sinh(b) / b| = c_0(b)。而 c_0(b) = sum_{k>=0} b^{2k} / (2k+1)! <= sum_{k>=0} b^{2k} / (6^k k!) = exp(b^2 / 6)，因为 (2k+1)! / (6^k k!) = prod_{j=1}^k ((2j)(2j+1)/6) >= 1。
+(2) 先证 alpha = 4。由 Parseval 恒等式，F_4(b) = sum_{n in Z} |c_n(b)|^4 = int_0^1 (f_b^{*2}(s))^2 ds。
+    直接计算二重卷积 f_b^{*2}(s) = int_0^1 exp(b(1 - 2u)) exp(b(1 - 2((s - u) mod 1))) du：
+    对 0 < u < s，被积函数为 exp(2b(1 - s))；对 s < u < 1，被积函数为 exp(-2b s)。故
+    f_b^{*2}(s) = s exp(2b(1 - s)) + (1 - s) exp(-2b s)。
+    平方并从 0 到 1 精确积分得：
+    F_4(b) = (4b (cosh(2b) - 1) + sinh(4b) - 2 sinh(2b)) / (16 b^3)。
+    提取 b^{2k} 系数（k >= 0）：
+    [b^{2k}] F_4(b) = (1/16) * (4 * 2^{2k+2} / (2k+2)! + (4^{2k+3} - 2 * 2^{2k+3}) / (2k+3)!)
+                    = 4^k (4^{k+1} + 2k + 2) / (2k+3)!。
+    与 [b^{2k}] exp(2 b^2 / 3) = 2^k / (3^k k!) 比较，所需不等式等价于
+    6^k k! (4^{k+1} + 2k + 2) <= (2k+3)!。
+    直接检验：k = 0 时 6 = 6；k = 1 时 120 = 120；k = 2 时 5040 = 5040（前三项精确取等）。
+    对 k >= 2 归纳：k -> k+1 时左端乘以 6(k+1) * (4^{k+2} + 2k + 4) / (4^{k+1} + 2k + 2) < 24(k+1)，右端乘以 (2k+4)(2k+5) = 2(k+2)(2k+5)。差值 2(k+2)(2k+5) - 24(k+1) = 4k^2 - 6k - 4 = 2(2k+1)(k-2) >= 0。故逐项成立 F_4(b) <= exp(2 b^2 / 3)。
+(3) 对任意实数 alpha >= 4，由 (1) 与 (2) 得
+    F_alpha(b) <= c_0(b)^{alpha - 4} F_4(b) <= exp((alpha - 4) b^2 / 6) * exp(4 b^2 / 6) = exp(alpha b^2 / 6)。证毕。
+
+
+三、一般情形的统一证明（Young 卷积不等式，覆盖除一族与六例外的全部 theta 图）
+
+定理 A（满足 sum_{i=1}^3 min(1, l_i / 4) >= 2 的全部 theta 图）：
+若 l_1, l_2, l_3 >= 1 满足 sum_{i=1}^3 min(1, l_i / 4) >= 2，则对所有实数 a_1, a_2, a_3（这里一般权重仅指K核模型；应于真实符号比较应用时保留环流守卫 Σa_i=0）与所有 t in R 成立 M(t) <= exp((t^2 / 6) sum_{i=1}^3 l_i a_i^2)。
+
+证明：
+在傅里叶和上先取绝对值，再对序列应用 Z 上的 Young 卷积不等式：对任意 r_1, r_2, r_3 in [1, infinity] 满足 1/r_1 + 1/r_2 + 1/r_3 = 2，有
+  M(t) <= sum_{n_1 + n_2 + n_3 = 0} prod_{i=1}^3 |c_{n_i}(t a_i)|^{l_i}
+       <= prod_{i=1}^3 || c(t a_i)^{l_i} ||_{l^{r_i}(Z)}
+        = prod_{i=1}^3 F_{l_i r_i}(t a_i)^{1 / r_i}。
+（注：令 1/r_3' = 1 - 1/r_3 = 1/r_1 + 1/r_2 - 1，则 sum_{n_1+n_2+n_3=0} g_1(n_1) g_2(n_2) g_3(n_3) <= ||g_1 * g_2||_{r_3'} ||g_3||_{r_3} <= ||g_1||_{r_1} ||g_2||_{r_2} ||g_3||_{r_3}。）
+只要能选定 r_i in [1, infinity] 使 1/r_1 + 1/r_2 + 1/r_3 = 2 且 l_i r_i >= 4（等价于 1/r_i <= min(1, l_i / 4)），则由主引理得
+  F_{l_i r_i}(t a_i)^{1 / r_i} <= exp((l_i r_i (t a_i)^2) / (6 r_i)) = exp(l_i t^2 a_i^2 / 6)，
+三相乘即得结论。
+不妨设 l_1 <= l_2 <= l_3（至多一个等于 1），具体取法如下：
+- l_1 >= 2, l_2 >= 2, l_3 >= 4：取 (r_1, r_2, r_3) = (2, 2, 1)，则 l_i r_i = (2 l_1, 2 l_2, l_3) >= (4, 4, 4)；
+- (l_1, l_2, l_3) = (3, 3, 3)：取 (r_1, r_2, r_3) = (3/2, 3/2, 3/2)，则 l_i r_i = (9/2, 9/2, 9/2) >= 4；
+- (l_1, l_2, l_3) = (2, 3, 3)：取 (r_1, r_2, r_3) = (2, 4/3, 4/3)，则 l_i r_i = (4, 4, 4)；
+- l_1 = 1, l_2 >= 3, l_3 >= 4：取 (r_1, r_2, r_3) = (4, 4/3, 1)，则 l_i r_i = (4, 4 l_2 / 3, l_3) >= (4, 4, 4)。
+以上覆盖了全部简单 theta 图，仅余：
+  (i)  无限一参数族 Theta(1, 2, l)（l >= 5）；
+  (ii) 六个有限情形：(1,2,2), (1,2,3), (1,2,4), (1,3,3), (2,2,2), (2,2,3)。
+
+
+四、剩余无限族 Theta(1, 2, l)（l >= 5）的完整解析证明
+
+记 b = t a_2, c = t a_3，则由 a_1 + a_2 + a_3 = 0 得 t a_1 = -(b + c)，且
+  t^2 ||F||^2 = (b + c)^2 + 2 b^2 + l c^2 = 3 b^2 + 2 b c + (l + 1) c^2。
+
+步骤 1（精确单圈导数表示与傅里叶表示）：
+注意 f_{t a_1}(s) = f_{-(b+c)}(s) = f_{-b}(s) f_{-c}(s)。由第二节中 f_b^{*2}(s) 的显式公式，
+  f_{-b}(s) f_b^{*2}(s) = exp(-b(1 - 2s)) (s exp(2b(1 - s)) + (1 - s) exp(-2b s))
+                        = s exp(b) + (1 - s) exp(-b) = cosh(b) + (2s - 1) sinh(b)。
+因此
+  M_{Theta(1, 2, l)}(t) = int_0^1 (cosh(b) + (2s - 1) sinh(b)) f_{-c}(s) f_c^{*l}(s) ds。
+注意到 int_0^1 f_{-c}(s) f_c^{*l}(s) ds = M_{C_{l+1}}(c) 是单 (l+1)-圈 C_{l+1} 的 MGF。而在单圈 C_{l+1} 上，所有 l+1 条边对称，对反向边 (v, u) 有 K(U_v, U_u) = 2s - 1，故
+  M'_{C_{l+1}}(c) = E_U[X_{C_{l+1}} exp(c X_{C_{l+1}})] = (l + 1) E_U[K(U_v, U_u) exp(c X_{C_{l+1}})]
+                  = (l + 1) int_0^1 (2s - 1) f_{-c}(s) f_c^{*l}(s) ds。
+由此得到对所有 l >= 2 成立的精确恒等式：
+  M_{Theta(1, 2, l)}(t) = cosh(b) M_{C_{l+1}}(c) + (sinh(b) / (l + 1)) M'_{C_{l+1}}(c)。
+将 M_{C_{l+1}}(c) = sum_{j in Z} (sinh(c) / (c + pi i j))^{l+1} 逐项求导并代入，因子 (l+1) 精确消去，得
+  M_{Theta(1, 2, l)}(t) = sum_{j in Z} c_j(c)^l * Q_j(b, c)，
+其中
+  Q_j(b, c) = sinh(b + c) / (c + pi i j) - (sinh(b) sinh(c)) / (c + pi i j)^2。
+
+步骤 2（引理 A：非负核极大模界 |Q_j(b, c)| <= Q_0(b, c)）：
+对 int_0^1 exp(c(1 - 2x)) exp(-2 pi i j x) dx = sinh(c) / (c + pi i j) 关于 c 求导，得
+  int_0^1 (1 - 2x) exp(c(1 - 2x)) exp(-2 pi i j x) dx = cosh(c) / (c + pi i j) - sinh(c) / (c + pi i j)^2。
+线性组合即得精确积分表示：
+  Q_j(b, c) = int_0^1 (cosh(b) + (1 - 2x) sinh(b)) exp(c(1 - 2x)) exp(-2 pi i j x) dx
+            = int_0^1 ((1 - x) exp(b) + x exp(-b)) exp(c(1 - 2x)) exp(-2 pi i j x) dx。
+因被积权重 w(x) = ((1 - x) exp(b) + x exp(-b)) exp(c(1 - 2x)) 在 x in [0, 1] 上恒正，由积分三角不等式立即得：
+  |Q_j(b, c)| <= int_0^1 w(x) dx = Q_0(b, c)  （对所有 j in Z, b, c in R）。
+
+步骤 3（约化到引理 B）：
+对所有 l >= 5，由引理 A 与主引理得：
+  M_{Theta(1, 2, l)}(t) <= Q_0(b, c) * F_l(c)
+                        <= (Q_0(b, c) * (sinh(c) / c)) * (sinh(c) / c)^{l - 5} * F_4(c)。
+因为 (sinh(c) / c)^{l - 5} <= exp((l - 5) c^2 / 6) 且 F_4(c) <= exp(4 c^2 / 6)，只需证明如下引理 B：
+
+引理 B：对所有实数 b, c in R，
+  Q_0(b, c) * (sinh(c) / c) <= exp((3 b^2 + 2 b c + 2 c^2) / 6)。
+
+引理 B 的完整证明：
+令 z = 1 - 2x in [-1, 1]，利用 z -> -z 对称性可得
+  Q_0(b, c) = (1/2) int_{-1}^1 (1 + z) cosh(b + c z) dz。
+再结合 sinh(c) / c = (1/2) int_{-1}^1 cosh(c u) du 及 u -> -u 对称性，有
+  Q_0(b, c) * (sinh(c) / c) = (1/4) int_{-1}^1 int_{-1}^1 (1 + z) cosh(b + c(z + u)) du dz。
+下面逐阶比较 2k 次齐次项（k >= 0），即证明对所有 k >= 0：
+  L_k(b, c) := (1 / (4 (2k)!)) int_{-1}^1 int_{-1}^1 (1 + z) (b + c(z + u))^{2k} du dz <= (3 b^2 + 2 b c + 2 c^2)^k / (6^k k!) =: R_k(b, c)。
+- k = 0：1 = 1。
+- k = 1：直接积分得 L_1(b, c) = (3 b^2 + 2 b c + 2 c^2) / 6 = R_1(b, c)（精确相等）。
+- k = 2：直接积分并作差得
+  180 (R_2 - L_2) = 15 b^4 + 20 b^3 c + 10 b^2 c^2 + 4 b c^3 + 2 c^4
+                  = 15 (b^2 + (2/3) b c)^2 + 2 (c^2 + b c)^2 + (4/3) b^2 c^2 >= 0。
+- k = 3：直接积分并作差得
+  22680 (R_3 - L_3) = 441 b^6 + 882 b^5 c + 1260 b^4 c^2 + 1064 b^3 c^3 + 546 b^2 c^4 + 204 b c^5 + 68 c^6
+                    = b^4 (441 b^2 + 882 b c + 441 c^2)
+                    + b^2 c^2 (819 b^2 + 1064 b c + 346 c^2)
+                    + c^4 (200 b^2 + 204 b c + 53 c^2) + 15 c^6 >= 0，
+  其中三组二次型判别式分别为 0、-1400 < 0、-784 < 0，故恒非负。
+- 所有 k >= 4：考虑正定二次型 q(b, c) = 3 b^2 + 2 b c + 2 c^2，对应矩阵 A = [[3, 1], [1, 2]]，A^{-1} = (1/5) [[2, -1], [-1, 3]]。由 Cauchy-Schwarz 不等式，对任意实数 w = z + u in [-2, 2] 逐点成立
+  (b + c w)^2 <= (v^T A^{-1} v) * q(b, c) = ((2 - 2w + 3 w^2) / 5) * q(b, c)（其中 v = (1, w)^T）。
+  因此对每个 k >= 4，记 I_k = (1/4) int_{-1}^1 int_{-1}^1 (1 + z) ((2 - 2(z+u) + 3(z+u)^2) / 5)^k du dz，则 L_k(b, c) <= (I_k / (2k)!) q(b, c)^k，只需证明
+  I_k <= (2k)! / (6^k k!) = (2k - 1)!! / 3^k =: T_k。
+  直接有理积分得：
+  k = 4：I_4 = 144 / 125 = 1.152 < 35 / 27 ≈ 1.2963 = T_4（差值 487 / 3375 > 0）；
+  k = 5：I_5 = 71968 / 34375 ≈ 2.0936 < 35 / 9 ≈ 3.8889 = T_5。
+  对所有 k >= 5 归纳：因 w = z + u in [-2, 2] 上 (2 - 2w + 3w^2) / 5 的最大值为 w = -2 处的 18/5 = 3.6，故 I_{k+1} <= (18/5) I_k；而 T_{k+1} = ((2k + 1) / 3) T_k >= (11/3) T_k > (18/5) T_k。由此归纳得 I_k <= T_k 对一切 k >= 4 成立。
+综上，引理 B 证毕，从而 Theta(1, 2, l)（所有 l >= 5）全部证毕。
+
+
+五、六个有限例外情形的完整显式证明
+
+下述六例均先由第二节/第四节精确公式写出双曲余弦展开，再逐阶验证 [t^{2k}] M(t) <= (||F||^2 / 6)^k / k!（所有 k >= 1）。
+
+1. Theta(1, 2, 2)（m = 4，即共享一条边的两个三角形）：
+   记 b = t a_2, c = t a_3，||F||^2 t^2 = 3 b^2 + 2 b c + 3 c^2 = 2(b + c)^2 + (b - c)^2。
+   由第四节步骤 1 及 M_{C_3}(c) = cosh(c) 得：
+   M_{Theta(1,2,2)}(t) = cosh(b) cosh(c) + (1/3) sinh(b) sinh(c) = (2/3) cosh(b + c) + (1/3) cosh(b - c)。
+   修正：u=(b+c)^2,v=(b−c)^2. k=1 精确取等; k=2 差=(2u²+4uv)/3≥0; k≥3 用 u≤q/2,v≤q 得归一化矩≤(2/3)/2^k+1/3≤5/12<5/9≤T_k。原不必要中间界不采用。
+
+2. Theta(1, 2, 3)（m = 5）：
+   记 b = t a_2, c = t a_3，q = 3 b^2 + 2 b c + 4 c^2。
+   由 M_{C_4}(c) = (2 + cosh(2c)) / 3 及第四节步骤 1 得：
+   M_{Theta(1,2,3)}(t) = (2/3) cosh(b) + (1/4) cosh(b + 2c) + (1/12) cosh(b - 2c)。
+   - k = 1：精确相等。
+   - k = 2：R_2 - L_2 = b^2 (2 (b + c)^2 + b^2) / 36 >= 0。
+   - k = 3：3240 (R_3 - L_3) = 63 b^6 + 126 b^5 c + 270 b^4 c^2 + 260 b^3 c^3 + 120 b^2 c^4 + 96 b c^5 + 64 c^6
+     = b^4 (63 b^2 + 126 b c + 63 c^2) + b^2 c^2 (207 b^2 + 260 b c + 82 c^2) + c^4 (38 b^2 + 96 b c + 61 c^2) + 3 c^6 >= 0（判别式 0, -296, -56 <= 0）。
+   - k >= 4：对二次型 q = 3 b^2 + 2 b c + 4 c^2（矩阵逆为 (1/11)[[4,-1],[-1,3]]），有 b^2 <= (4/11) q，(b+2c)^2 <= (12/11) q，(b-2c)^2 <= (20/11) q。令 U_k = (2/3)(4/11)^k + (1/4)(12/11)^k + (1/12)(20/11)^k。k = 4 时 U_4 ≈ 1.2764 < 35/27 ≈ 1.2963 = T_4；对 k >= 4，U_{k+1} <= (20/11) U_k 而 T_{k+1} >= (9/3) T_k = 3 T_k > (20/11) T_k，归纳成立。
+
+3. Theta(1, 2, 4)（m = 6）：
+   记 b = t a_2, c = t a_3，q = 3 b^2 + 2 b c + 5 c^2。
+   由 M_{C_5}(c) = (11 cosh(c) + cosh(3c)) / 12 及第四节步骤 1 得：
+   M_{Theta(1,2,4)}(t) = (11/20) cosh(b + c) + (11/30) cosh(b - c) + (1/15) cosh(b + 3c) + (1/60) cosh(b - 3c)。
+   - k = 1：精确相等。
+   - k = 2：180 (R_2 - L_2) = (15 b^2 + 20 b c + 7 c^2) b^2 + (3 b^2 + 4 b c + 2 c^2) c^2 + 3 c^4 >= 0（判别式 -20, -8 < 0）。
+   - k = 3：3240 (R_3 - L_3) = b^4(63 b^2 + 126 bc + 63 c^2) + b^2 c^2(252 b^2 + 332 bc + 110 c^2) + c^4(85 b^2 + 42 bc + 6 c^2) + 29 c^6 >= 0（判别式 0, -656, -276 <= 0）。
+   - k = 4：680400 (R_4 - L_4) = b^6(1755 b^2 + 4680 bc + 3120 c^2) + b^4 c^2(12630 b^2 + 24276 bc + 11666 c^2) + b^2 c^4(24909 b^2 + 31220 bc + 9783 c^2) + c^6(7017 b^2 + 7088 bc + 1790 c^2) + 2640 c^8 >= 0（判别式 0, -42144, -50588, -1976 <= 0）。
+   - k = 5：4082400 (R_5 - L_5) = b^8(1062 b^2 + 3540 bc + 2950 c^2) + b^6 c^2(10550 b^2 + 26568 bc + 16727 c^2) + b^4 c^4(35668 b^2 + 66206 bc + 30723 c^2) + b^2 c^6(45052 b^2 + 59588 bc + 19704 c^2) + c^8(15461 b^2 + 16270 bc + 4281 c^2) + 3854 c^{10} >= 0（判别式 0, -20776, -77420, -88688, -41264 <= 0）。
+   - k >= 6：二次型 q = 3 b^2 + 2 b c + 5 c^2（矩阵逆 (1/14)[[5,-1],[-1,3]]）给出 (b+c)^2 <= (3/7) q，(b-c)^2 <= (5/7) q，(b+3c)^2 <= (13/7) q，(b-3c)^2 <= (19/7) q。令 U_k = (11/20)(3/7)^k + (11/30)(5/7)^k + (1/15)(13/7)^k + (1/60)(19/7)^k。k = 6 时 U_6 ≈ 9.4520 < 385/27 ≈ 14.2593 = T_6；对 k >= 6，U_{k+1} <= (19/7) U_k 而 T_{k+1} >= (13/3) T_k > (19/7) T_k，归纳成立。
+
+4. Theta(1, 3, 3)（m = 6）：
+   记 b = t a_2, c = t a_3，令 x = b + c, y = b - c，X = x^2 >= 0, Y = y^2 >= 0，则 q = 4 b^2 + 2 b c + 4 c^2 = (5/2) X + (3/2) Y。
+   直接计算 h_3(b, z) = f_{-b}(s) f_b^{*3}(s) = (cosh(2b) - 1)/4 * z^2 + (sinh(2b)/2) z + (cosh(2b) + 3)/4（z = 2s - 1），积分 (1/2) int_{-1}^1 h_3(b, z) h_3(c, z) dz 得：
+   M_{Theta(1,3,3)}(t) = 9/20 + (13/60) cosh(x + y) + (13/60) cosh(x - y) + (1/10) cosh(2x) + (1/60) cosh(2y)。
+   - k = 1：精确相等。
+   - k = 2：480 (R_2 - L_2) = (X - Y)^2 >= 0。
+   - k = 3：51840 (R_3 - L_3) = 133 X^3 + 657 X^2 Y + 207 X Y^2 + 27 Y^3 >= 0（全正系数）。
+   - k = 4：87091200 (R_4 - L_4) = 53143 X^4 + 236292 X^3 Y + 170730 X^2 Y^2 + 68292 X Y^3 + 4023 Y^4 >= 0（全正系数）。
+   - k=5 修正：R5−L5 = (79759/1045094400)X^5+(107503/348364800)X^4Y+(2917/8294400)X^3Y²+(1667/8294400)X²Y³+(2417/38707200)XY^4+(11/3317760)Y^5, 精确正系数。k≥6 用原对偶比16/15,8/5,8/3; U6=157745152/18984375<385/27=T6，归纳比8/3<(2k+1)/3。原k5高矩估计错误已替换。
+
+5. Theta(2, 2, 2)（m = 5）：
+   由 f_{t a_i}^{*2}(s) = exp(-2 t a_i s) (s exp(2 t a_i) + 1 - s) 及 a_1 + a_2 + a_3 = 0，直接积分 int_0^1 prod_{i=1}^3 (s exp(2 t a_i) + 1 - s) ds 得：
+   M_{Theta(2,2,2)}(t) = 1/2 + (1/6) (cosh(2 t a_1) + cosh(2 t a_2) + cosh(2 t a_3))。
+   归一化 u_i = a_i^2 使 u_1 + u_2 + u_3 = 1（即 ||F||^2 = 2，目标为 exp(t^2 / 3)）。
+   因 a_1 + a_2 + a_3 = 0，有恒等式 u_1^2 + u_2^2 + u_3^2 = (1/2) (u_1 + u_2 + u_3)^2 = 1/2，且 max_i u_i <= 2/3（因 a_1^2 = (a_2 + a_3)^2 <= 2(a_2^2 + a_3^2) => 3 u_1 <= 2）。
+   比较 [t^{2k}] 系数：
+   - k = 1：4 (u_1 + u_2 + u_3) / (6 * 2!) = 1/3 = 1 / (3^1 * 1!)（精确相等）。
+   - k = 2：16 (u_1^2 + u_2^2 + u_3^2) / (6 * 4!) = 8 / 144 = 1/18 = 1 / (3^2 * 2!)（精确相等，故四阶累积量恒为 0）。
+   - k >= 3：所需不等式为 u_1^k + u_2^k + u_3^k <= (2k - 1)!! / 6^{k-1}。
+     由 u_i <= 2/3 得 u_1^k + u_2^k + u_3^k <= (2/3)^{k-2} (u_1^2 + u_2^2 + u_3^2) = (1/2) (2/3)^{k-2}。
+     k = 3 时左端 <= 1/3 < 5/12 = 15/36 = 右端；k -> k+1 时左端乘 2/3 而右端乘 (2k+1)/6 >= 7/6 > 2/3，归纳成立。
+
+6. Theta(2, 2, 3)（m = 6）：
+   令 x = a_1 + a_2 = -a_3, y = a_1 - a_2，X = 4 x^2 >= 0, Y = y^2 >= 0，则 ||F||^2 = 4 x^2 + y^2 = X + Y。
+   由 g_2(b, s) = s exp(2b) + 1 - s 与 g_3(b, s) = (exp(3b)/2 - exp(b) + exp(-b)/2) s^2 + (exp(b) - exp(-b)) s + (exp(b) + exp(-b))/2，精确积分 int_0^1 g_2(t a_1, s) g_2(t a_2, s) g_3(t a_3, s) ds 得：
+   M_{Theta(2,2,3)}(t) = (1/60) (2 cosh(3 t x) + 38 cosh(t x) + 3 cosh(t(2x + y)) + 3 cosh(t(2x - y)) + 14 cosh(t y))。
+   - k = 1：精确相等。
+   - k = 2：2880 (R_2 - L_2) = 3 X^2 + 8 X Y >= 0。
+   - k = 3：207360 (R_3 - L_3) = 19 X^3 + 48 X^2 Y + 48 X Y^2 + 64 Y^3 >= 0（全正系数）。
+   - k = 4：696729600 (R_4 - L_4) = 5867 X^4 + 41216 X^3 Y + 13440 X^2 Y^2 + 41216 X Y^3 + 16640 Y^4 >= 0（全正系数）。
+   - k >= 5：归一化 X + Y = 1，有 (3x)^{2k} = (9/4)^k X^k，x^{2k} = (1/4)^k X^k，y^{2k} = Y^k，且 (2x + y)^2 + (2x - y)^2 = 2(X + Y) = 2 => (2x + y)^{2k} + (2x - y)^{2k} <= 2^k。
+     因 k >= 5 时 2(9/4)^k > 14，故 2(9/4)^k X^k + 38(1/4)^k X^k + 14 Y^k <= (2(9/4)^k + 38/4^k) X + 14 Y <= 2(9/4)^k + 38/4^k。
+     因此 60 (2k)! L_k <= 2(9/4)^k + 38/4^k + 3 * 2^k =: V_k，只需 V_k <= 60 T_k = 60 (2k - 1)!! / 3^k。
+     k = 5 时 V_5 ≈ 211.37 < 700/3 ≈ 233.33 = 60 T_5；对 k >= 5，V_{k+1} <= (9/4) V_k 而 60 T_{k+1} >= (11/3) (60 T_k) > (9/4) (60 T_k)，归纳成立。
+
+
+
+
+### NEON3-003 independent full repair: all simple theta graph circulations
+
+Root and independent accepted corrected proof. Exact mathematical theorem, no source count, no novelty/literature priority claim. External answer COMPLETE becomes mathematically complete after correcting one false high-moment base and omitting an unnecessary false inequality. For simple theta graph three internally disjoint paths u→v of lengths l_i≥1, at most one length1, circulation constant a_i along each path with Σa_i=0, every real t:
+ log E_uniform circular exp(t X_F)≤t²Σ l_i a_i²/6.
+Consequently for every circular law Q, |<F,R_Q>|²≤(2/3)||F||² D_KL(Q||U), general-law sharp local coefficient. No actual poset equality or conjecture assertion.
+
+## Fourier structure and main exponent bound
+
+Independent continuous U_i uniform [0,1], K(x,y)=1−2((y−x) mod1). Exact S_ij=K(U_i,U_j)+(h_i−h_j), h_i=1−2U_i, so circulation cancels gradient. Relative circular order uniform. Conditional on endpoint difference s, all three internal path sets independent; each edge kernel f_b(x)=e^{b(1−2x)} has coefficient c_n=sinh(b)/(b+πin), interpreted continuously at b=0 (c0=1, other=0). Path convolution and integral give literal triple frequency sum with n1+n2+n3=0. Absolute convergence because at most one path length1 and other lengths≥2 (their frequency series absolutely summable, remaining bounded; one may integrate bounded one-edge kernel against product). General Young bound without a_i sum condition pertains to this K-kernel model, not arbitrary noncirculation sign array.
+
+For c0≤exp(b²/6), compare (2k+1)!≥6^k k!, direct product. By split u<s and u>s, f_b*f_b(s)=s e^{2b(1−s)}+(1−s)e^{−2bs}. Parseval and square integration give
+ F4=Σ|c_n|⁴=[4b(cosh2b−1)+sinh4b−2sinh2b]/(16b³).
+Coefficient 4^k(4^{k+1}+2k+2)/(2k+3)!; compare 6^k k!(4^{k+1}+2k+2)≤(2k+3)!, k=0,1,2 equality, ratio next <24(k+1)≤(2k+4)(2k+5) for k≥2. Thus F4≤exp(2b²/3), and Fα≤c0^{α−4}F4≤exp(αb²/6) for α≥4. This is the same exact fourth norm mechanism previously signed lx (single cycle).
+
+Young convolution with reciprocal exponents summing2 and l_i r_i≥4 proves target if Σ min(1,l_i/4)≥2; all r finite possible by proportional scaling reciprocal caps. Exact listed choices cover lengths except (1,2,L) and six small cases below. The Fourier sum bound uses ordinary absolute convolution/Hölder, no unjustified independence of cycles.
+
+## Infinite residual family (1,2,L), L≥5
+
+Write b=t a2,c=t a3, a1 t=−b−c; energy q=3b²+2bc+(L+1)c². Exact two-edge convolution identity f_{−b}(s)f_b^{*2}(s)=cosh b+(2s−1)sinh b. The other chain plus reversed edge is (L+1)-cycle; cyclic rotation symmetry of its edges gives
+ M=cosh b M_C(c)+sinh b M'_C(c)/(L+1).
+Frequency derivative is justified locally by uniformly summable rational coefficients. Thus M=Σ c_j(c)^L Q_j, Q_j=sinh(b+c)/(c+πij)−sinh b sinh c/(c+πij)². Exact positive weight Fourier representation
+ Q_j=∫_0^1[(1−x)e^b+xe^{−b}] e^{c(1−2x)} e^{−2πijx}dx
+ gives |Q_j|≤Q0. Handle zeros by continuity. Then M≤(Q0 c0(c)) c0(c)^{L−5} F4(c). It suffices Q0 c0(c)≤exp((3b²+2bc+2c²)/6).
+
+Independent moment recomputation: Q0 c0(c)=E cosh(b+c(Z+V)), where Z density (1+z)/2 on [-1,1], V uniform [-1,1], independent. If μ_j=1/(j+1) for even j else0, then E(Z+V)^j=Σ_i binom(j,i)(μ_i+μ_{i+1})μ_{j−i}. This formula establishes every displayed exact coefficient used externally. For q0=3b²+2bc+2c² and k2, 180(R−L) coeff [15,20,10,4,2], split as stated squares. k3, 22680(R−L) coeff [441,882,1260,1064,546,204,68], split as stated positive quadratics; their discriminants 0,−1400,−784. k≥4 use inverse matrix [[2,−1],[-1,3]]/5 and w=Z+V giving squared ratio (2−2w+3w²)/5. From explicit moment formula I4=144/125<35/27, I5=71968/34375<35/9. Pointwise maximum18/5, target ratios (2k+1)/3≥11/3 thereafter. Thus all k exact, no numerical approximation bearing. The desired energy combining Q0c0 bound leaves (L−1)c²/6, total (L+1)c²/6.
+
+## Six finite residual graphs: exact literal circular distributions
+
+Independent check: fix u first in actual circular permutation, enumerate all remaining (m−1)! linear orderings; for each path sum edge signs, then total a_i·path sum. For non-(2,2,3) use a1t=−b−c and coefficient pair (path2 sum−path1 sum,path3 sum−path1 sum). For (2,2,3) use x=a1+a2=−a3,y=a1−a2 and pair ((path1+path2 sums)/2−path3 sum,(path1−path2 sums)/2). This independently verifies the author's symbolic convolution integrations. Opposite pairs grouped with cosh; zero pair count explicit.
+* (1,2,2) 6 circular words: ±(1,1) each2, ±(1,−1) each1. M=2cosh(b+c)/3+cosh(b−c)/3. q=2(b+c)²+(b−c)². Author intermediate inequality using /2^{k−1} is false, omit entirely. For u=(b+c)²,v=(b−c)²: k1 moment equals (2u+v)/3; k2 difference from (2u+v)²/3 is (2u²+4uv)/3≥0. k≥3 moment/q^k≤(2/3)/2^k+1/3≤5/12<5/9=T3≤T_k, where T_k=(2k−1)!!/3^k. This proves corrected all k.
+* (1,2,3) 24 words: ±(1,0) each8; ±(1,2) each3; ±(1,−2) each1. Exact M and q external. k2 scaled36 coefficient vector [3,4,2,0,0]; k3 scaled3240 [63,126,270,260,120,96,64]. Stated square decompositions correct. Quadratic discriminants 0,−296,−56. High base U4=18688/14641<35/27 difference7859/395307, using exact dual ratios 4/11,12/11,20/11. Max20/11<target ratio3 onward.
+* (1,2,4) 120 words: ±(1,1) each33; ±(1,−1) each22; ±(1,3) each4; ±(1,−3) each1. Coefficient vectors for k2 scale180 [15,20,10,4,5], k3 scale3240 [63,126,315,332,195,42,35], k4 scale680400 [1755,4680,15750,24276,36575,31220,16800,7088,4430], k5 scale4082400 [1062,3540,13500,26568,52395,66206,75775,59588,35165,16270,8135]. All exactly equal external displayed sums of squares/quadratics, with every cited discriminant checked nonpositive. Exact U6=5560077/588245<385/27, gap76352246/15882615; dual ratios3/7,5/7,13/7,19/7. Induction from k6 valid.
+* (1,3,3) 120 words: zero54; ±(0,2) each13; ±(2,0) each13; ±(2,2) each6; ±(2,−2) each1. Transform x=b+c,y=b−c,X=x²,Y=y² gives M as external 9/20+(13/60)(cosh(x+y)+cosh(x−y))+(1/10)cosh2x+(1/60)cosh2y, q=5X/2+3Y/2. k2 scale480 (X−Y)²; k3 scale51840 [133,657,207,27]; k4 scale87091200 [53143,236292,170730,68292,4023] exactly. **External k5 high bound is false:** exact U5=2957312/759375 exceeds35/9 by4187/759375. Repair with exact coefficient of R5−L5 in descending X degree:
+  (79759/1045094400)X^5+(107503/348364800)X^4Y+(2917/8294400)X^3Y²+(1667/8294400)X²Y³+(2417/38707200)XY^4+(11/3317760)Y^5.
+Every coefficient strictly positive. Obtained from exact binomial coefficients of displayed cosh polynomial and q^5/(6^5·5!), not numerical sign. Then high base k6 exact U6=157745152/18984375<385/27, gap112957973/18984375. All dual ratios16/15,8/5,8/3 correct; induction from k6 valid.
+* (2,2,2) 24 words: zero12, ±(2,2),±(0,2),±(2,0) each2. M=1/2+(cosh2ta1+cosh2ta2+cosh2ta3)/6, after energy normalization Σa_i²=1, sum a_i^4=1/2 and max a_i²≤2/3 by Σa_i=0. Exact k1,k2 equality; k≥3 moment bound (1/2)(2/3)^{k−2}≤(2k−1)!!/6^{k−1}, start1/3<5/12 and growth comparison as external. Zero energy trivial.
+* (2,2,3) 120 words in x,y convention: ±(1,0) each38; ±(0,1) each14; ±(2,1) each3; ±(2,−1) each3; ±(3,0) each2. Exact external M and q=X+Y=4x²+y². k2 scale2880 [3,8,0], k3 scale207360 [19,48,48,64], k4 scale696729600 [5867,41216,13440,41216,16640] match. High bound V5=27055/128<700/3, gap8435/384; proof using normalized X+Y=1 and (2x+y)²+(2x−y)²=2, exact convex power bound, ratio growth≤9/4 versus T increment≥11/3. All valid.
+
+All coefficient computations use R_k=q^k/(6^k k!) and L_k=Σ weights·linearform^{2k}/(2k)! with binomial expansion. The high-k bounds are exact rational, not approximations. Except 133 k5 and unnecessary 122 false intermediate line, proof works as supplied. Low degree finite arithmetic pertains only to six explicit bounded-size graphs within a genuine all-length analytic theorem; no claim of enumerating posets or source-grade retirement.
+
+## Entropy and scope
+
+Gibbs variational inequality D(Q||U)≥t E_Q X_F−log M(t), optimize t, giving desired 2/3. <F,R_Q>=E_Q X_F because F divergencefree and Hodge cycle projection cancels gradient. Sharp coefficient for general circular laws follows small t exponential tilts and exact variance ||F||²/3 (nonzero F); no claim of exact equality at nonzero t or sharpness for actual poset laws. The original detailed pair-frequency κ4 decomposition/uniqueness not needed and not signed; nonpositive fourth cumulant follows from main MGF and variance near zero, but no need for broader assertions. All bounds are non-strict inequalities including t=0 or zero circulation. No source count.
