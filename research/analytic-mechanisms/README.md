@@ -114,3 +114,5 @@ W_ij 是条件外尾在右尾先、左尾后的环切顺序中的真实比较量
 - [10：双侧真实旋转与直接跨不可比度证明](10-bidirectional-rotation-and-global-boundaries.md)：锐二项式概率函数，实际边界预算及余度2时全局缺集不交直接迫使真实共同核心。无需原侧序 CAP 作为额外前提。
 
 - [11：真实同前驱组、Poisson 切分与 Gamma stick-breaking](11-repeated-predecessor-poisson-stickbreaking.md)：D9任意四个真实同前驱名字内部有平衡对；真实度预算和有序块路径约束替代四根分支，亦给更一般遗漏重数与结构阈值。
+
+- [12：真实截断理想、薄覆盖边与私有覆盖元](12-actual-cutoff-ideal-thin-cover.md)：保持原外部权重的理想混合、真实覆盖边间隙上界与后继包含平衡判定；用于实际三根反例归约，定理本身不固定宽度或不可比度。
