@@ -5874,3 +5874,171 @@ A directly verifiable graph-only version: if both leaves omit EVERY actual T min
 In D9 with Q this actual three-name out-fork, let H=T\U(u) be its real omitted T ideal. By kw/ky, under a hypothetical no-balance every leaf has nonempty T omission set: if a leaf supported all T, the genuine twig identity using q0→i would yield balance. Each leaf omission is an actual T downset contained in H. Thus if T has an actual unique minimum and |H|≤3, every such nonempty omission includes that minimum (the unique minimum of a finite poset precedes every label). Both leaf omission counts ≤3. The graph criterion then forces the fixed leaf pair r,s balanced. This extends the prior arbitrary-H-shape |H|≤2 out-fork packing guard; the new one permits |H|=3 under the real unique-min condition. More generally the stated actual wordwise 3h≤S+4 criterion applies irrespective degree and width, and the graph criterion is sufficient whether or not the rest of this D9 argument is needed.
 
 No claim for additional Q labels: extra arbitrary leaf cap factors could change the angular q0 law or s likelihood and are not part of this proof. No global claim for all nonchain empty Q; this is a new real support/rank complement only. No source count.
+
+---
+
+### 1907 exact additional parameter tradeoffs
+
+#### Two further exact parameter tradeoffs (degree-local multiplicities and weighted window sizes)
+At fixed actual support degree k_h^supp, the factorial-growth condition alone
+(m_h−1)(a_g+1)≥(m_g−1)(a_h+k_h^supp+1)
+suffices EVEN WITHOUT m_h≥m_g. In the colored coefficient pairing, the required difference of growth-factor numerators is
+(m_h−1)(a_g+B+1+n)−(m_g−1)(a_h+r+1+n).
+By guard it is ≥(m_g−1)k_h^supp +(m_h−m_g)n−(m_g−1)r +(m_h−1)B ≥(m_g−1)(k_h^supp−n−r)≥0, because every paired degree n+r occurs inside actual h-supported type variables and ≤k_h^supp, and m_h≥1. Thus smaller credit residual multiplicity can be compensated by its genuinely smaller base window; old monotone-n proof no longer needs global ratio monotonic outside actual degrees. This uses actual coefficient scope, not an unrestricted series order.
+Also a_h≤a_g can be relaxed in the final pooled F comparison by allocating stronger actual negative score magnitudes. For a unit positive coefficient d>0 of g, choose actual credit amounts c_h satisfying c_h≥d and c_h a_g≥d a_h (equivalently c_h≥d·max(1,a_h/a_g)). Then
+Σ_h c_h L_h F_g∏_{l≠h}F_l − d L_g∏F_h ≥0
+through actual type coefficient, once pooled Wronskian dominates. Indeed expansion singleton/negative-empty terms are ∏a_h[a_g K_g Σ_h(c_h/a_h)L_h∏_{l≠h}K_l−d L_g∏K_h]≥d∏a_h[K_g D∏K_h−L_g∏K_h]; higher subsets carry nonnegative coefficient Σ_{h in S}c_h−d on L_g terms and positive K_g terms. Thus larger actual donor module size costs a proportional true fixed score credit, rather than forbidding the donor. Use actual supported cell influence bounds to allocate these c_h amounts (all pools total ≤ available negative price d_h). This gives a direct weighted support-cost LP over eligible module pools with per-credit consumption max(1,a_h/a_g) times allocated positive debt, not an artificial reweighting of original comparisons. Structural support injection, local factorial guard, and true outer coefficient weights still mandatory.
+
+---
+
+### 1911 — True crossing-cover proof pipeline (1900–1910): one fixed score, three compensation routes
+
+#### 0. Exact entrance and final exit
+Fix a complete true retained word E. Restore a set of actual named, mutually incomparable marks, with their genuine contiguous legal slot windows in E. Select exceptional names D so that the remaining marks partition into modules g with identical true window I_g inside each module, and PAIRWISE DISJOINT true slot windows between modules. Write a_g=|I_g|≥1 and m_g≥1 for residual multiplicity. Every exception w retains its actual legal K_w. This is a special crossing-cover guard, stronger than saying the residual overlap graph is laminar: proper nested residual windows are not presently included. In particular different disjoint windows need at least one true outside slot between (otherwise a retained point forces their marks comparable).
+
+Choose the original fixed named score before the whole outer-word split: sum of weighted comparisons S_xy=3P(x<y)−2. In this mechanism, compare residual marks with retained anchors or one another; contributions reading an exceptional name require a separate genuine bound, not an invented constant. All retained-anchor and cross-module deterministic terms and within-identical-module fixed 1/2 terms collect into C(E). For each g and original cell j∈I_g let G_gj be the raw fixed weighted residual-anchor score of the module if its uniform window member falls in that cell, summed over its named comparisons; B_g=Σ_jG_gj, μ_g=B_g/a_g. Define J0=C+Σ_gμ_g and centered G_gj−μ_g. Exact score conditional on restored exceptional placement κ:
+  J(κ)=J0+Σ_g [Σ_{j∈I_g} κ_j(G_gj−μ_g)]/(a_g+k_g),  k_g=Σ_{j∈I_g}κ_j.
+No joint independence of final mark ranks is needed. This follows because true exceptional placements split original slots and each residual module has symmetric marginal over its a_g+k_g actual slots. Uniformity applies to actual marked linear extensions, not an arbitrary distribution.
+
+All bounds below retain one fixed original comparison list and original multiplicities. Prove conditional nonpositivity uniformly over true E, or sum E-specific signed numerators with true positive completion weights under the SAME fixed score. A locally found comparison/pair or a favorable E by itself cannot establish a global balanced pair.
+
+#### 1. Route A: robust upper envelope before weighted operator (1900)
+Allow w→g exactly when K_w∩I_g≠∅; allow outside iff a true legal cell lies outside all modules. Put d_wg=max_{j∈K_w∩I_g}(G_gj−μ_g). Because the restored exceptions are mutually incomparable, fixing their group S_g and choosing each best legal cell is simultaneous feasible. The exact worst CONDITIONAL score is
+ J0+max_allowed_partition Σ_g (Σ_{w∈S_g}d_wg)/(a_g+|S_g|).
+One need not compute it by joint assignments:
+- Elementary: e_g=#eligible names; use edge bound (d_wg)_+/(a_g+1)−(−d_wg)_+/(a_g+e_g), each w charged its max once.
+- Configuration LP relaxation: dual named α_w, group β_g≥0; require β_g+Σ_{w∈S}α_w≥(Σ_S d_wg)/(a_g+|S|). For each cardinality k, test top-k values d_wg/(a_g+k)−α_w among actual eligible names (outside objective0). Certificate J0+Σα+Σβ≤0.
+- If each group's eligible w share d_g≥0, exact integral capacity matching uses decreasing marginal rewards a_g d_g/[(a_g+l−1)(a_g+l)].
+This route controls every true exceptional placement. If it closes, STOP: do not additionally claim reserves for the same charged increments. If it fails, proceed to expectation, not substitute conditional-positive evidence as a counterexample.
+
+#### 2. Exact original weighted operator (1901)
+Group actual exceptional names into types t of identical K_t, actual multiplicities k_t, formal variables z_t. At original cell j set s_j=Σ_{t:j∈K_t}z_t. Factor P_j=(1−s_j)⁻¹ counts all ordered exception-type words in that true cell, and [z^k] multiplied by ∏k_t! restores literal distinct names. For each residual module P_g=∏_{j∈I_g}P_j; P_out product over genuine outside cells. D=Σ_t z_t∂_t is total Euler degree; define
+ K_g=(a_g+1+D)↑(m_g−1)P_g, L_g=DK_g, F_g=a_gK_g+L_g,
+ H_g=(a_g+1+D)↑(m_g−1)[B_g P_g+Σ_j G_gj s_j/(1−s_j) P_g].
+The operator (a+D)↑m means its rising-factorial polynomial in D, diagonal on each homogeneous term. Total true extension count in E:
+ Z=(∏k_t!) [z^k] P_out ∏F_g.
+The total fixed signed numerator:
+ (∏k_t!) [z^k] P_out [C∏F_g+Σ_g H_g∏_{l≠g}F_l].
+Reason: a module with k_g exceptional inserts has named residual multiplicity (a_g+k_g)↑m_g, and its conditional score denominator cancels one rising factor. In particular E_g:=H_g−μ_gF_g is the signed increment numerator, with actual cell factors G_gj−μ_g. Rewriting the full score as J0 plus these increments is exact. L_g∏others F, after true outside factor and actual coefficient extraction, is Z·E[k_g/(a_g+k_g)]. This is the bridge to both donor and occupation mechanisms. Coefficients are count algebra, not a sign lookup table.
+
+#### 3. Route B: pay positive increments with actual support donors (1902–07)
+For a positive increment use d_g≥0 upper bound on G_gj−μ_g across actually supported cells. For a credit module h use q_h≥0 with every actually supported G_hj−μ_h≤−q_h. (Unsupported cells do not need this sign.) Then coefficientwise E_g≤d_g L_g, E_h≤−q_h L_h. Mixed-sign modules without such credit can still be upper-enveloped honestly. The following certificates permit payment while retaining one fixed score:
+- 1902, one exception type: actual overlap c_g=|K∩I_g|, and K_g[n]=(a+1+n)↑(m−1) binom(n+c_g−1,n). If donor a_h≤a_g,m_h≥m_g,c_h≥c_g then adjacent coefficient ratios give MLR, hence Wronskian L_hK_g−K_hL_g≥0. Thus L_hF_g−L_gF_h≥0.
+- 1903/04, heterogeneous types: if actual nonempty support cells in g inject into distinct actual h cells whose support type sets contain those in g, then P_h=P_gQ with Q coefficientwise nonnegative. At true type coefficient use factorial-growth inequality below. For two disjoint contiguous physical modules, componentwise singleton overlap counts c_h,t≥c_g,t suffice for that injection: every type touching both is suffix in one and prefix in the other, matched by distance from the facing ends. Independently, positive kernel straightening P_{A∪B}P_{A∩B}/(P_AP_B)=1+(s_A−s_{A∩B})(s_B−s_{A∩B})P_{A∪B}P_{A∩B} explains positive quotient structure; it does NOT physically replace windows or preserve signed scores by itself.
+- 1905/06, many credit modules: pooling support cells may succeed even when no single donor suffices. For actual disjoint contiguous residual modules, pooled singleton and pair overlap dominance gives true support injection (pair intersection determines the extremes of any common interval overlap). For m_g=1, no growth gap needed. The exact logarithmic kernel identity D P/P=Σ_j s_j/(1−s_j) is linear in genuine cell contributions.
+- 1907, arbitrary m_g: actual pooled injection partitions P_g=∏_h A_h with P_h=A_hQ_h,Q_h≥0. Colored Euler convolution pairs coefficients within each matched support piece and proves K_g D∏K_h−L_g∏K_h≥0 at the actual type-count coefficient if, for each h,
+ (m_h−1)(a_g+1)≥(m_g−1)(a_h+k_h^supp+1),
+ k_h^supp=Σ_{t:K_t∩I_h≠∅}k_t.
+This local degree counts ALL truly supported types; m_h≥m_g no longer separately needed. Actual color degrees ≤k_h^supp and positive shifted-factorial adjacent ratios justify the pairing. Never repartition physical marks; colors are algebraic copies identified back into the same actual type variables. Expanding F produces supported weighted occupancy transfer provided each h contributes credit c_h≥d·max(1,a_h/a_g), for d units of positive price paid in g. This permits larger donor window only at greater TRUE fixed-score cost.
+
+Allocate each positive module price d_g across eligible donor pools using a support-cost LP. For each allocation d, charge each member of the chosen donor pool its required c_h, and total for each actual h ≤q_h. Transfer proves the original true coefficient inequality, not simultaneous positive/negative order per placement. Different pools may overlap only by explicitly splitting genuine price. If all positive increments paid, retain leftover q_h^rem=q_h−spent_h≥0. Unpaid positive increments or exceptional-read terms must remain in the final score. Nothing here permits choosing a different original comparison or changing its weight between E fibers.
+
+After complete payment and before base-score retirement the exact upper bound is
+ true numerator ≤ Z[J0−E Σ_h q_h^rem k_h/(a_h+k_h)].
+If J0≤0, stop. Otherwise go to Route C. This is the precise no-double-count interface.
+
+#### 4. Route C: spend leftover prices on BASE score, not positive increments already paid (1908–10)
+Choose one or combine these lower certificates for the SAME leftover expected occupation sum.
+- 1908 true forced reserve: if f_h actual exceptional names have ENTIRE K_w⊆I_h, then k_h≥f_h pointwise, giving q_h^rem f_h/(a_h+f_h). General forced-pool bound min_{h∈P} b_h f(P)/(a_h+f(P)) for prices allocated to pool P. However in the actual disjoint/free/contiguous guard an exception crossing multiple modules necessarily has an outside cell; thus forced pooling gives no new multi-module Hall advantage unless another guard changes. Never count touching as forced.
+- 1909 probabilistic reserve: even if no names forced, for each actual w delete it, freeze true placement τ of other exceptions, and restore residuals uniformly in their actual reduced windows. Reinsert w LAST; reduced words have exact original completion factor b_w (#true legal slots of w). Set t_h=a_h+k_h^−, s_h=|K_w∩I_h|+number of other exceptions placed in that overlap. Exact contribution
+ E_full[1{w enters h}/(a_h+k_h) |τ]=s_h(t_h+m_h)/[t_h(t_h+1)B_w(τ)],
+ B_w=|K_w|+#other exceptions actually in K_w+Σ_l m_l s_l/t_l.
+Use real support cap T_h≥t_h and genuine upper B_w^max to lower-bound by d_h(T_h+m_h)/[T_h(T_h+1)B_w^max], d_h=|K_w∩I_h|. Sum with leftover prices over all h,w. Exact original insertion weighting matters. A true chain t1<…<t5 with I_x=[2,5], K_w=[1,2] gives fixed t2→x base+1/4, overlap price−9/4, reserve exactly1/4; w is not forced. The 4 outside and 5 inside completions cancel signed totals +1 and −1.
+- 1910 stronger joint support tangent: for one actual deleted w, N=Σ_h q_h^rem(d_h+u_h)f_h(a_h+k_h^−), f_h(t)=(t+m_h)/(t(t+1)), exact joint reserve N/B_w. f decreasing convex. Choose θ_h∈[a_h,T_h], A=Σq_h^rem d_h[f_h(θ_h)+(a_h−θ_h)f'_h(θ_h)], η_h=−q_h^rem d_h f'_h(θ_h), ξ_h=q_h^rem f_h(T_h). Then N≥A−Ση_h k_h^−+Σξ_h u_h. Also B_w≤B0+Σ_{v≠w}1_{j_v∈K_w}+Σp_hu_h−Σn_h(k_h^−−u_h), B0=|K_w|+Σ m_hd_h/a_h, p_h=m_h(a_h−d_h)/[a_h(a_h+1)], n_h=m_hd_h/(a_hT_h). To certify N/B_w≥ρ, enough A−ρB0≥Σ_{v≠w} max_{j∈K_v} C_w(j;ρ), with cost η_h+ρ(1+p_h)−ξ_h in module h overlap, η_h−ρn_h in module h outside overlap, ρ in K_w outside modules, 0 elsewhere. Each v charged ONCE for both numerator and denominator effect; only true endpoint intersections. For each w choose best proven ρ and add over w. This is exact for only one w, sufficient otherwise.
+
+### Do not double count reserve
+Option 1: apply forced and probabilistic and tangent bounds to the same leftover price array; take MAX of resulting total lower bounds, NOT their sum. One may also use the maximum 1909/1910 separately per w, since both bound the SAME named additive contribution. Option 2: split each actual leftover price q_h^rem into nonnegative pieces allocated to separate forced, scalar, and joint tangent certificates, with sum≤q_h^rem. Then sum their certified reserves because expected occupation is linear in its fixed prices. Overlapping forced pools or the same actual w in distinct certificates do not duplicate score when prices are split; no repeated use of the same coefficient credit. Alternatively a disjoint partition of actual exceptional names lets you add valid bounds for their distinct terms (a forced-name contribution must use the correct common denominator/cap, not the whole-module lower fraction). If total certified reserve≥J0 plus any separately tracked upper debt, the fixed original score is nonpositive. Otherwise this pipeline gives no closure claim.
+
+#### 5. Main open extension (one precise target)
+**Nested residual modules inside a true laminar component.** 1896 already provides exact conditional rank/geometry for a laminar residual after a genuine crossing vertex cover, but 1900–1910 weighted operator and compensation rely on disjoint identical-window modules. For proper nesting I_child⊂I_parent, ancestor restorations can occupy child's physical cells, so residual slot growth and descendant insertion weights are coupled. The current factorization P_out∏F_g is not valid if applied independently to both nested windows, and naive pooled support injection can count the same actual expanded slot twice. The structural problem is to derive a recursive positive laminar-tree operator retaining the exact signed numerator (especially its ancestor/descendant denominator) and a corresponding support-matching Wronskian inequality or an actual tree-local reserve budget. It should reduce exactly to 1901/1907 on sibling disjoint common modules and preserve all original named comparisons. A minimal first target is depth two with one parent free module, two disjoint child common-window modules, and a crossing exception touching one child and part of parent-only slots. The exact identity at that entrance is supplied by 1912; signed control is not claimed. A separate unresolved barrier is comparison terms reading exceptional names, currently requiring independent fixed-score bounds.
+
+No W4/W5 source count; all statements apply only under their exact genuine retained-word guards. This map is a dependency and accounting proof, not an assertion that an arbitrary crossing cover is solved. All referenced 1900–1910 mechanisms and the two parameter refinements of 1907 have now been independently audited. The depth-two exact operator target below is established by 1912, but its signed donor or reserve extension remains open.
+
+---
+
+### 1912 — Exact genuine nested-window tree operator, a parent and two children
+
+This is the first extension of 1901 from disjoint modules to proper nested modules. It is an identity for the actual weighted fixed score, not a sign theorem or a claim that arbitrary crossing covers are handled.
+
+#### Actual entrance
+Freeze one true complete retained word E. All restored named marks (including exceptional names D) are mutually incomparable. Every mark has its actual contiguous legal slot window in E. Residual marks consist of a parent module 0 of m_0≥1 names with identical actual window I_0, and two child modules i=1,2 of m_i≥1 names, each sharing actual I_i⊂I_0. True child windows are disjoint, I_1 entirely before I_2. They may share endpoints with the parent if actual legal windows permit. Keep each exceptional name's actual legal window K_w (it need not be laminar with these three). No additional relations among restored marks; all relations to retained anchors are already exactly encoded in their windows. Choose one original fixed weighted comparison list on retained anchors and residual marks, no comparison reading exceptional names. Those latter terms require separate treatment.
+
+Restore all exceptional names first. For one actual placement κ (count κ_j in each original cell j), let λ_j=1+κ_j be exact expanded slots of that original cell, t_i=Σ_{j∈I_i}λ_j, and
+ T=Σ_{j∈I_0}λ_j+m_1+m_2.
+For this placement restore child1 and child2 first and parent last. Removing parent names from any actual completed word gives a unique actual child restoration; since parent window contains both child windows, it then has exactly T actual slots regardless of the specific child placements, and all parent restorations are legal. Child windows disjoint and remain so when the other child restored. Thus exact number of completions after the exceptional placement is
+ W(κ)=(T)↑m_0 (t_1)↑m_1 (t_2)↑m_2.
+No independence of child and parent positions is assumed. The proof is a genuine insertion/deletion bijection. The key point is that parent count depends on the TOTAL number of actual child labels already present, so conditional distribution of the named child restorations remains their true uniform distribution despite subsequent parent restoration. The T shift is necessary; independent factors using the parent's original t_0 would undercount.
+
+#### Exact conditional fixed comparisons
+For an original cell j, let G_ij collect the raw fixed signed residual-anchor comparison values of module i on that original cell, summed over the actual named comparisons/weights; S_xy=3P(x<y)−2. Define A_i=Σ_{j∈I_i}λ_jG_ij for i=0,1,2, and A_0i=Σ_{j∈I_i}λ_jG_0j for i=1,2.
+
+Child-anchor comparisons total A_i/t_i. Child restored slot mass in original cell j has exact expectation λ_j(t_i+m_i)/t_i, since each child label has uniform marginal over the pre-child slots and each insertion adds one slot. Parent-anchor total therefore
+ [A_0 + Σ_i (m_i/t_i) A_0i]/T.
+This is NOT obtained by independent original parent-slot uniformity. It uses true child occupancy first moment in the subsequently uniform parent-window slots.
+
+For each fixed parent label p and true child i label c, the conditional probability p<c is M_i/T with
+ M_i=Σ_{j∈I_0, j strictly before every cell of I_i}λ_j + Σ_{l<i}m_l +(t_i+m_i)/2.
+Indeed, after children restored and before parent restored, outside child-i prefix contains exactly the displayed original expanded slots and all earlier child labels, with one extra slot per such earlier restored label. Inside child-i final block, reversal symmetry of actual uniform child slot words (equivalently uniform interleavings of its t_i−1 retained separators with m_i named child labels) gives expected number of expanded slots before fixed named child c equal to (t_i+m_i)/2. The two slot counts before/after c sum exactly t_i+m_i, and reflection exchanges them. Each parent member has uniform marginal in the actual T slots conditional on all child placements; averaging retains the same fixed p,c names. In particular final child ranks and parent ranks need not be jointly independent. Child1/child2 order deterministic, same-module comparisons 1/2.
+
+For child i let v_i^+,v_i^- be total fixed weights on parent→child and child→parent comparisons respectively. These contribute fixed constant v_i^-−2v_i^+ plus b_i M_i/T with b_i=3(v_i^+−v_i^-). Put these constants and all other deterministic or same-module constants into C. The exact complete conditional score is
+ J(κ)=C+Σ_{i=1}^2 A_i/t_i + [A_0+Σ_i b_i M_i+Σ_i (m_i/t_i)A_0i]/T.
+This accounts for all residual-residual and residual-anchor comparisons, not just nearest neighbor comparisons.
+
+#### Actual slot-word kernel and commuting operator
+Group actual exceptional names into types t of identical K_t, multiplicities k_t. Use type variables z_t and cell variables x_j (only formal bookkeeping). Let s_j=Σ_{t:j∈K_t}z_t and P(x,z)=∏_{all actual cells j}(1−x_j s_j)⁻¹. This counts true ordered words of exceptional types in each physical original cell; coefficient [z^k] times ∏k_t! restores literal distinct names. In particular parent and child factors never independently duplicate a shared cell factor; there is ONE kernel product over original cells only.
+
+On each monomial in these cell variables, Λ_j=1+x_j∂_{x_j} has eigenvalue λ_j. Operators τ_i=Σ_{j∈I_i}Λ_j, Θ=Σ_{j∈I_0}Λ_j+m_1+m_2 have eigenvalues t_i,T, respectively. All of these commute, as do A_i,A_0i,M_i interpreted as the same affine linear expressions in the Λ_j. Define
+ F_0=(Θ)↑m_0, F_i=(τ_i)↑m_i,
+ R_0=(Θ+1)↑(m_0−1), R_i=(τ_i+1)↑(m_i−1).
+Here rising factors are polynomials of these commuting diagonal operators, not functions of randomly independent variables. The identities F_0=ΘR_0, F_i=τ_iR_i hold as operators. Empty rising product is1.
+
+Define extraction E_k(Q)=(∏k_t!) [z^k] Q evaluated at all x_j=1 AFTER the operators act. Formal finite extraction commutes with sums and differentiation in x. Exact true total completions
+ Z=E_k(F_0F_1F_2 P).
+Exact total signed fixed-score numerator
+ E_k( [ C F_0F_1F_2
+       + Σ_i A_i F_0 R_i F_{3−i}
+       + (A_0+Σ_i b_i M_i) R_0 F_1F_2
+       + Σ_i m_i A_0i R_0 R_i F_{3−i} ] P ).
+Here indices i=1,2, so 3−i is the other actual child. All denominators cancel exactly, and there is no division of formal series in the signed numerator. Proof: each monomial's eigenvalues multiply W(κ) by the exact J(κ) above; then actual coefficient extraction restores all exceptional count multiplicities. Outside-cell exceptional factors remain present. This is exact for arbitrary true type counts/windows, including crossing both children, under the entrance guard. The score weights and actual cell G values are unchanged.
+
+#### Sanity checks and boundaries
+- With m_0=0 (drop parent and all comparisons involving it), the two children reduce to the disjoint 1901 operator, because their factors involve disjoint cell sets. This can be checked directly before defining R_0; do not evaluate the m_0−1 polynomial at negative length.
+- With no exceptional names, the formula is true uniform restoration of the nested modules, including parent marginal mass proportional to the appropriate child-expanded interval mass, not to original parent slot counts.
+- General fixed retained E scope only. Original globally fixed score must hold in every actual fiber or use true signed weighted sum across fibers. No per-fiber pair change. No claim that the resulting signed coefficients are nonpositive, nor any W4/W5 coverage.
+- This is a recursive diagonal marked operator in the depth-two entrance. The outstanding next mathematical task is a structural signed donor/occupation inequality using its coupled ancestor-child terms, not treating the child-expanded density as fixed under changes in exceptional placement.
+
+---
+
+### 1205lf — exact u integration at the two-leaf first-cap critical rank
+
+Independently audited conditional theorem. Same genuine three-label out-fork and empty unique-cross graph as 1205le. Let Q={q0,r,s}, q0<r,q0<s,r∥s; all Q above L, below u, incomparable i,j,e. Actual leaf upper support in T arbitrary, actual root T support contains both leaf supports. The fixed comparisons concern the named pair r,s, with wordwise physical earlier/later caps only used to bound absolute signed skew. Under D9, the genuine u T omission count is ≤7 because e,j are incomparable to u.
+
+1205le gives the uniform actual same-law magnitude bound 3h/[3h+2(S+4)] for S unit gaps through the shorter physical T cap t1 and h gaps from it to the longer t2. The borderline S=1,h=2 was not closed there. This theorem restores actual u exactly, giving a strict bound for this borderline without using any assumed strong direction.
+
+#### 1. Actual critical geometry
+
+Fix a genuine full L,T exterior word with S=1,h=2. Translate l=max L to zero, W=t1−l=t−l (one physical unit gap), J=t2−t1 (two unit gaps), and write P=W+J. The actual root cap in T is exactly W since q0 precedes the short leaf, which supports the first actual T name. Let actual u cap be P+K, where K is a sum of k physical unit gaps, possibly zero. It is at or beyond t2 because both leaves precede u. Also no T precedes u (e<j<T and e∥u). Before the first actual u successor there are S+h+k−1 =2+k genuinely omitted T names; hence k≤5 by D9. Actual u ranges from 0 to P+K once i,Q are integrated within its true upper cap. There are no hidden cross constraints with e,j. The actual left component volume is W(D0+W/2) as in le, where D0 is the real gap length from last actual L predecessor of e to l, independent of W,J,K in the genuine raw unit-Gamma representation conditional on the fixed word (these are disjoint physical gaps). This is a positive decomposition and all other common normalizing factors remain identical.
+
+For u coordinate U≤W, i interval is [0,U]; both leaf caps are U, root q0 cap U. The exact volume of Q is ∫_0^U (U−q)^2 dq=U³/3. Thus including i gives U^4/3; signed leaf skew numerator zero.
+
+For U≥W, i interval length W, short leaf upper W, long leaf upper b=min(U,P), q0 interval [0,W]. Given q0 coordinate q the leaf lengths are W−q,b−q, and the signed skew (short earlier favored) is (b−W)/(b−q). Therefore exact Q volume and signed raw numerator are W²(b/2−W/6), W²(b−W)/2, obtained by integrating q. Multiply each by the actual i volume W.
+
+#### 2. Exact u-integrated polynomials
+
+Integrating the preceding formulas over U∈[0,W], [W,P], [P,P+K], the actual total right volume is
+ Den = W⁵/15 + W⁴(J+K)/3 + W³(J²/4+JK/2).
+The signed absolute numerator (for the physical short before long) is
+ Num = W³(J²/4+JK/2).
+For example the first U interval contributes W⁵/15 to denominator and zero numerator. On [W,P] use b=U, giving W⁴J/3+W³J²/4 in denominator and W³J²/4 in numerator; on [P,P+K] use b=P, giving W⁴K/3+W³JK/2 in denominator and W³JK/2 in numerator. These are exact actual integrals, including the early clipped region. No conditional u factor is omitted.
+
+Retain each of the two positive left terms D0 W and W²/2. For exponent r=1 or2 in W, condition D0 and all unaffected gaps; raw W~Gamma(1,1), J~Gamma(2,1), K~Gamma(k,1) are independent because they are disjoint actual gap blocks, K=0 when k=0. The common total-scale normalization cancels within this fixed true exterior word for all restorations; integrands have identical total degree (two left labels, five right labels). Then the genuine expectation ratio for the term is
+ E[W^r Num] / E[W^r Den]
+ = (k+3/2) /
+   [ k+3/2+(r+5)(r+4)/15+(r+4)(k+2)/3 ].
+Indeed divide both raw expectations by E W^(r+3)=(r+3)! and use E J²=6,EJ=2,EK=k. This ratio decreases r and increases k: with fixed r the complementary denominator is affine in k, with constant/intercept greater than 3/2 times its slope. Thus the worst r=1,k=5 is 39/121<1/3. Keeping the original positive mixture of the two true terms and all actual angles/words preserves this uniform strict bound for the fixed leaf pair's absolute skew. The sign may reverse with physical cap order in the true word, but magnitude is bounded for the same names.
+
+#### 3. Actual support-complement consequence
+
+If in the true full D9 three-label out-fork model EACH leaf has at most two actual T omissions (not merely pairwise directional omission differences), then S+h−1≤2 on every genuine T word. If h≤1, 1205le closes for any S≥1. If h=2, necessarily S=1, the exact critical calculation above closes. If h=0 the leaf conditional windows coincide. Consequently the fixed actual pair r,s is balanced, without any assumption that H=T\U(u) has size≤2, or that T has a unique minimum. This extends the earlier ky packing guard and le rank guard by a genuine integrated terminal-volume effect, not a different local price.
+
+For |H|≤3 and nonempty leaf omissions, the remaining uncovered rank case can only be S=1,h=3 (long leaf omitted all three earliest T names); cases with S+h≤4 and h≤2 now close by le and lf. If some actual words are of this critical h3 type, no separate local sign bound on good words is a global exclusion by itself. This note does NOT claim the full H≤3 out-fork family or arbitrary larger Q. No new source count.
