@@ -459,3 +459,11 @@ $$E[(1-R_L)(1-R_R)\mid data]\ge\frac{b^2}{(a+b+1+M/2)^2}.$$
 进一步展开所有窗因子于原 Gamma gaps，三组 V_L,V_R,C 的形状和 $N_0=c+2(a+b)+M+4$，前两组各≥a+b。$w_Lw_R\ge V_LV_R/(V_L+V_R+C)^2$，逐正分量 Dirichlet 矩得无未知比例的显式真实 donor
 $$P(D)\ge\frac{b^2(a+b)^2}{(a+b+1+M/2)^2N_0(N_0+1)}.$$
 a=b=c=1,M=2 即 1/528，直接两侧分别给满桥 budget 仅1/825。两者为有效下界，非锐值。真实 bridge 支撑与共有 C essential；须另有原固定分数需要此 donor 才能用作平衡排除，无新源组等级。
+
+## 1437lj：q 个真实嵌套翼 ratio 的联合 donor
+
+真实外链共有中心 C，左右共 q≥2 个互不相交真实连续组，每组 outer b gap、inner a gap（inner 朝 C）；每组两个不同反链名字 p_i,s_i，long 窗含本组和同侧更近中心所有组、short 只漏本组 outer，均含整个 C；M 个桥窗也含 C 且在并集内。这些窗真相交，原反链不由链产生比较。桥至多每侧一个部分组；外段 partial 真长度 $V_i[R_i+\lambda(1-R_i)]$ 或 inner partial $\lambda V_i R_i$，所有斜率非负。条件实际组总量 $V_i$、中心 C、内部比例及外 gap，基础 $R_i\sim\mathrm{Beta}(a,b)$ 独立；long 常数 $H_i+V_i$、short $H_i+V_iR_i$，$H_i=C+\sum$同侧更近总量。桥为 $A_j+\sum c_{ji}R_i$，$A_j\ge C$。正展开的每真实分量只许每因子一个路线，总 shift $N\le q+M$，真实混合非独立。AMGM
+$$E[\prod(1-R_i)\mid data]\ge[b/(a+b+1+M/q)]^q.$$
+实际固定左 p<s，右 s<p 的符号 $S_i$，donor D 为所有 probes 落各自 outer。真 exterior 下两两 disjoint 原标记恢复独立，$E[S_i|ext]=w_i(1-R_i)$，$w_i=V_i/(H_i+V_i)$。所以 $E_{orig}\prod S_i=P_{orig}(D)$（不是所有成功事件概率），有效 shift $\eta=\sum w_i+\sum_j\sum_i c_{ji}/(A_j+\sum_i c_{ji})$，真实后验 $EN\le\eta$，凸减 Jensen 得 $P(D)\ge E_{true}[\prod w_i(b/(a+b+\eta/q))^q]$。再用全实际窗正齐次展开，总 shape $N_0=c+q(a+b)+2q+M$，各组≥a+b，Dirichlet $q$ 阶交叉矩给 explicit
+$$P(D)=E\prod S_i\ge [b(a+b)/(a+b+1+M/q)]^q/(N_0)_q.$$
+这是有实际共核、每部分组支持、固定原 pair 的真 donor；非锐，不能自动构成平衡排除或等级增量。
