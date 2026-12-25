@@ -487,3 +487,27 @@ $$\mathrm{Cov}(1_{A<B},1_{B<C}\mid word)=E[R^2]E[S]/6-E[R]E[S]/4\le-E[R]E[S]/12,
 singleton 全 t 个真实名字时，最宽窗口内部外名均真不比它，故 $g_t-1\le\Delta-(t-1)$，$g_1\ge1$，$\prod r_i\ge2/(\Delta-t+3)$。AMGM 给每词平均 r_i 至少该积的 1/(t−1) 次方；无任一原平衡固定相邻对则各真实全词 $E_Wr_i<2/3$，必要
 $$\Delta-t+3>2(3/2)^{t-1}.$$
 等号也保证存在实际平衡对。该结论为真实同 floor 双支持嵌套单点（非任意模块平均）机制，无新等级。
+
+## 1437lk/ll2/lo：共同核真实 donor 的 cofactor 极值与实际族渐近锐性
+
+沿 li/lj 的真实固定 donor D、预定 probe 窗 W_i 与其实际 donor 区 O_i。设 F 为所有非 probe 实际窗因子积。原真实恢复量下
+$$P(D)=\frac{E_{base}[F\prod O_i]}{E_{base}[F\prod W_i]}.$$
+因素约消来自同一实际外坐标条件概率 $O_i/W_i$，分母与分子齐次次数相同，Gamma 总量抵消。正展开 F，每因子选择一个实际支持 gap，得到真实正分量比的混合，权含实际分量分母，不能等权或任选原比较。
+
+对任意独立单位尺度 Gamma gaps、形状 $\alpha_g\ge0$（零形状为定值0）和实际窗/区域支持 S_i，令 $K(B)=\sum_{g\in\cap_{i\in B}S_i}\alpha_g$，已签第13章 cycle-index 机制的未归一 Gamma 矩版本
+$$M(S)=E\prod W_i=\sum_{\sigma\in\mathfrak S_q}\prod_{B\ cycle}K(B)=\sum_{\Pi}\prod_{B\in\Pi}(|B|-1)!K(B).$$
+证明按各窗选 gap，再用 $(\alpha)_n=\sum_\pi\alpha^{\#cycles}$（加新元或独立圈、或插原圈）逐 gap 展开；每 cycle 需共同实际 gap，分块即式。另 $\partial_{\alpha_g}M=\sum_{\varnothing\ne B\subseteq\{i:g\in S_i\}}(|B|-1)!M((S_i)_{i\notin B})$，由区分含 g 的被微分实际 block，零 shape 同样多项式成立。此非比值导数符号结论。
+
+设 G 为所有 probe 真共有且与所有 donor 真区域不交的 gap 集。将一 cofactor mark 从 g 转到 h 若 probe 覆盖指标集 $P(g)\subseteq P(h)$ 且 donor 覆盖集 $D(h)\subseteq D(g)$，每 probe 交集 shape 单增、每 donor 交集 shape 单减，由正 cycle 矩得分量比不增；若 h 属同一 cofactor 因子真支持且基础 shape 正则为真可行转移。特别全 G 放置 M 个 marks 一次（每 mark 只移动一次，不给每窗独立额外预算）：
+$$P(D)\ge\frac{M_{base}(T_1,\dots,T_q)}{\sum_{\sigma}\prod_{B\ cycle}(K_{base,S}(B)+M)}.$$
+**每一 cofactor 因子的真支持和 G 交须存在正基础 shape gap 才能把此极值视作实际正分量可取到。** 若不满足，仍是保守 shift 数值包络，零 shape 项的展开权为零，不是真正混合分量，也不宣称实际分量极值取等。实际混合通常不等于极值；不交 donor 才可将其分子写作形状乘积，重叠 donor 保留正 cycle 矩。每词固定真 donor 是否强制原符号须另核。
+
+**lk 嵌套翼特例的精确分母。** li/lj 的 q_L/q_R 组、each inner/outer 合计 A0=a+b、真核 c、M bridges。cofactor 有 q+M 因子全含真核，所以真 all-core 分量可达，$c'=c+q+M$，每 donor outer 互不交分子 $b^q$。按由近到远，$S_i$ 为前 i 组 Gamma 累计；选下标 $i_1<\cdots<i_k$ 则 $E\prod_{j=1}^kS_{i_j}=\prod_{j=1}^k(A_0i_j+j-1)$，由中性 Gamma 比值独立总量和齐次矩升阶证明。定义
+$$P_n(x)=\sum_{k=0}^n T_{n,k}x^{n-k},\quad T_{n,k}=T_{n-1,k}+(A_0n+k-1)T_{n-1,k-1},\quad T_{0,0}=1.$$
+故 all-core 分母 $D_*=\sum_{k,l} T_{q_L,k}T_{q_R,l}(c')_{q-k-l}$，下界 $b^q/D_*$；单侧精确 $D_*=\prod_{i=1}^q(c'+A_0i+i-1)$，两侧按任意保持各侧近远的合并排序，以累计 union 长度逐 probe 上界，仍有 $D_*\le$ 此乘积。a=b=c=1,M=2,q_L=q_R=1 时 $D_*=(5+2)^2+5=54$，绝对 donor ≥1/54；先前粗 cofactor全 union 1/90，li 基础 conditional split 转粗绝对1/528。不同条件/绝对界，保留 li/lj 条件式；不声称实际概率=1/54。
+
+**ll2 的适用边界。** 真实连续五段窗覆盖 profiles {2},{2,3},{1,2,3},{1,3},{3}，共同第三段。取真实 Gamma 形状 $(1-t,1-5t,1+4t,1-5t,1+7t)$、小 |t| 正形状，总量固定5。由正 cycle 式得到 $M(t)=40-8t+8t^2+2t^3$，$(\log M)''(0)=9/25>0$。故即使真实区间、正共有核和总 shape 固定，不能把中性 Beta 单节点凹 dual 推广到任意交集矩的 log-concavity；这是连续 shape-transfer 反控制，不是原 poset 1/3–2/3 反例。
+
+**lo 同一实际族的领先锐。** 固定实际外部支持、q probes 和 n cofactors，把真实链标签插入所有窗共有核内使 c→∞（实际 Δ 可增长）。$C\sim\Gamma(c)$ 独立固定外 gap；probe $C+V_i$，cofactor $C+T_j$，donor product $O$ 全外核且 $EO>0$。由 $(c)_k=c^k+k(k-1)c^{k-1}/2+O(c^{k-2})$ 展开相同原比例：
+$$P_c=EO\,c^{-q}[1+(-qn-q(q-1)/2-\sum_iEV_i+L)/c+O(c^{-2})],$$
+$L=\sum_j(E[OT_j]/EO-ET_j)\ge0$（真实外独立 Gamma 上，O,T_j 递增，Harris）。若 donor 支持互不交、各基础 shape b_i，则每项精确 $\sum_i shape(O_i\cap T_j)/b_i$，重叠 donor 仅保留一般 L。all-core bound 是相同外 gap、核 shift n 的 $EO/E\prod(C^*+V_i)$，同展开少 L，故 $P_c/Lbound_c=1+L/c+O(c^{-2})\to1$。若全部 cofactor 外尾与 donor union 不交，L=0，首次修正也取等（li 两对族适用，lj 多级未必）。这是明确实际中心扩张族的渐近领先锐、非固定 Δ 或全域锐，亦不改变原平衡证明等级。
