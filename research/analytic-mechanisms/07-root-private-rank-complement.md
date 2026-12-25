@@ -612,3 +612,9 @@ $$\le3-\rho^2+\min(\tau_A,\tau_B)+\delta.$$
 若 **双方都是实际 chain modules** 大小 l,k≥2 同真实下集，任意真实上集（帽窄侧可因图变化），在 A 窄的真实外词用 I,H shape i,h，恢复量 $I^l(I+H)^k$，真实词质量 $(i)_l(i+h+l)_k$，同 er 的 Beta neutrality 得 $P(A_{last}<B_1\mid word)\le(h+1)_k/(h+l+1)_k\le[1+lk/(h+k)]^{-1}$。若 A 宽，则 all A before B root 至多 $1/\binom{l+k}{l}\le1/3$。由真包含窗额外 rank gap $h\le\Delta-l$，另一方向对称，因此
 $$\Delta\le\min((2l-1)k+l,(2k-1)l+k)=2lk-|l-k|$$
 足使两个**固定原 last-vs-root** 概率均≤2/3。两根若不平衡，选实际全局强早根一次，与其链及另一根作 atom sweep，得真正平衡对。等 N≥2 得 Δ≤2N²，等2用上面的精确 h≤7 到 D9，即使上帽序逐词变化也成立。双方 chain 守卫不可扩为任意 rooted modules；同上集反序对偶。无原源等级变化。
+
+### 1205eu：真实强制 stem 的根模块乘积增强（替换前一较弱充分阈值）
+
+两真实互不比 rooted modules A,B 大小 l,k≥2，有同实际外部下集任意上帽。A/B 各有实际强制初始链 stem 长 s,t≥1（stem 全在各自剩余名之前；因此本身真模块）。A 窄时同真实词实际 $R\sim\mathrm{Beta}(i+l,h)$，stem 最后名恰 l 中第 s orderstat $Z_s$，由 Gamma neutrality $RZ_s\succeq\mathrm{Beta}(s,l+1-s+h)$。固定 stem terminal < opposite root 的条件上界为 $(h+l+1-s)_k/(h+l+1)_k$，A 宽时用 h=0 的相同上界；统一真 $h+l\le\Delta$。关键同一 rising ratio 可精确消阶换成
+$$\frac{(h+l+1-s)_s}{(h+l+k+1-s)_s}\le\frac{(\Delta+1-s)_s}{(\Delta+k+1-s)_s}\le[1+sk/\Delta]^{-1}.$$
+故 Δ≤2sk 即一方向 endpoint≤2/3，双向 Δ≤2min(sk,tl) 或两真实 exact rising endpoint≤2/3。固定原较早根一次，stem 长≥2 用 es 的 atom（对侧仍真实 rooted 共 floor），stem 长1 则首尾同一直接矛盾。对链 s=l,t=k，新的充分 Δ≤2lk 改进原 2lk−|l−k|；等2精确 (Δ−1)Δ/[(Δ+1)(Δ+2)]≤2/3 至 Δ9。优势来自真实强制 stem 长 × 对模块大小，不继承任意内链或 partial support 的情形。无原等级变化。
