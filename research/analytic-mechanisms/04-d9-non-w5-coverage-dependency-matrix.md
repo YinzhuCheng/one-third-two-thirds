@@ -9918,3 +9918,134 @@ k0 width: if either zero cap0 then all-forward path x2<c<d impossible (root comp
 Therefore fixed original J=S_ax1+S_x2c+S_cd strictly negative full law for actual final orientation x2→c→d; complete independent math PASS. This receipt audits the last m2 leaf specifically; whole D OR additionally requires earlier m0/m1 and transfer signed paths already root-certified. No historical tag or new profile count.
 
 Actual D exact logical source scope: canonical8590 relation set x1<x2<x3<x4, w isolated, width2, max m=2. All actual q0 m=0,1,2 domains (including true terminal empty exterior) now root and independent signed. This is a mathematical closure of the actual graph guard, not a claim of actual historical grouped envelope count, nor full W4. No W5 work initiated.
+
+
+## Actual E8592 solezero q0 original strong-order OR complete
+
+Root and separate independent mathematical PASS. Actual E short chain 0<1 and long 2<3<4, width2 so m≤2; this theorem handles m1 with previously signed m0 and all-m true root/sandwich gates. Both actual roots before either other's nonroot and ahead of actual zero c, in original fixed no-balance orientation. Short-root-first is signed0241. Long-root-first residual B words 20134,20314,20341: existing true sandwich0250 excludes first. Remaining c-before3 globally fixed J=S20+S05+S53 (actual c-late rank donors0303/0308 and c-early Γ chain deletion), c-after3 globally fixed J=4Sa2+S20+S3c (both actual c-early/tail Γ proofs). Every true C′ word and all actual a,b,c placements retained, no profile-selected price. Thus E m0/m1 genuine q0 complete, m2 other orientations pending. No historical source denominator or W4 whole claim.
+
+### E m1 original t1→s1→c→t2, c physically late and short root physically initial: strict rank donor
+Keep full genuine C′ exterior. B disjoint chains 01 and 234, actual c=5 sole zero free B, a before c and retained exterior, b below B. Original globally fixed J=S20+S05+S53 with scores +1 or −2. Reduced raw caps short≤4, long≤5, c≤4. c-late means c in actual positive slot p≥1 after first retained C′, raw a weight n+2 for actual B initial prefix count n. i=short prefix length, j=long prefix length. This note only controls physical c-late i≥1, with same J, not whole E. If actual short root cap0 and c late, this covers all that exterior.
+
+j0 nonpositive because s1 early<t1 late, c after s1, and S53≤1. For i=1, j1 exact signed coefficient +12 if c<t2, −12 if t2<c, from 8 actual weighted initial interleavings (mean S20=−1/2, S05=1). For i=2,j1 coefficient +15 if c<t2, −30 otherwise (15 weighted initial total, mean S20=−1). j2 coefficients −15 and −54 respectively; j3 −18 and −84. These counts use actual early label interleavings and all a choices; c late so same factor across each tail word.
+
+Fix actual c slot p, actual final long-tail t3 slot v, and actual literal relative order c,t3 in equal slot. j2 real donor: same c,t3 tail and s2 late if i1; j1 independently restores t2 before its true successor t3. j3 donors keep c (and s2 for i1), all long chain initial. If t3<c, all legal t2 before c, both j1/j2 nonpositive. If c<t3 hence v≥p but actual t2 cap U<p then j1 nonpositive. Otherwise U≥p: upper-bound legal t2 holes after c by allowing physical cap v (all new holes after c), before c remains exact. Without s2, before c exactly p holes, after c≤v−p+1. With s2 late raw cap R≤4, its actual number of slots after fixing c,t3 is N=R+1_{p≤R}+1_{v≤R}; among those s2 placements, L=max(0,min(R,v)−p+1) lie strictly between c and t3, and min(p,R) strictly before c. Thus summing t2 after-minus-before over actual s2 placements is ≤(v+1−2p)N+L−min(p,R), exactly if U≥v. Combining j1+j2 at i1 and i2 yields upper
+F(p,v)=(12v−24p−3)N+12[L−min(p,R)]+15v−45p−39.
+If R=0 the i1 tail vanishes and i2 part is strictly negative. j3 donor has actual signed reserve 84+18[R+1_{p≤R}] in this same p, disjoint from j1/j2 (all long chain initial).
+
+For p≥2, R≥p gives N≤6,L≤3,min(p,R)≥2, v≤5: F≤9·6+36−24−54=12; at most 4 actual v's, paid by 84 alone. If R<p, N=R,L=0 and F≤9R−12R−54<0. For p1, R≥1, if U=0 j1 absent; otherwise U≥p applies to all v. The displayed F(1,v) is nondecreasing in v=1..5 because N=R+1+1_{v≤R}, L=min(R,v): away from step R+1 difference positive, at step difference at least 12(R+1)−(12R−27)+15=54. Thus any prefix v≤V≤5 has sum≤max(0,sum_{v=1}^5 F(1,v)). Compute directly from arithmetic sums in R (not cap enumeration):
+sum (12v−27)N = 45(R+1)+6R(R+1)−27R =6R²+24R+45;
+sum 12(L−1)=66R−6R²−60;
+sum (15v−84)=−195.
+Total 90R−210. j3 reserve=102+18R, strictly exceeds max(0,90R−210) for 1≤R≤4, since 72R≤288<312. Each p is actual same literal c slot; j3 donor uses exactly all actual c slots and never reused. If c and t3 equal slots both relative orders allowed; c<t3 exactly one and reverse is already negative. If no actual j1/j2, reserve still exists. This proves c-late i≥1 combined strict, independent of any raw profile enumeration. Physical i0 (short root late, requires long root cap0 if c late) remains a separate actual debt and cannot spend j3 reserves twice. No whole scope/source count.
+
+### E m1 c-before-t2, full c-late proof by two real prefix donors
+Completes physical i0 missing from 0303 with the same globally fixed J=S20+S05+S53 (original strong t1→s1→c→t2). Actual graph, caps, true c-late and prefix labels as in 0303. If short root cap Y=0, 0303 already closes. Otherwise real first retained C′ supports a B root (c physically late excludes it), so long root cap0, j≥1. Actual short end cap R≥Y≥1, R≤4. Long interior/final caps U≤V≤5, c cap H≤4. Fix each real c positive slot p=1..H. All weights actual, no price change. If U<p, j1 t2 always before c: for i0 J≤0 (J positive only s1<c<t2); i≥1 j1 negative, and genuine j2/j3 nonpositive with strict j3. If V<p, same. Hence U≥p and V≥p for remaining debt.
+
+For actual t3 positive slot v with c<t3 (v≥p, including one literal order at tie), upper bound t2's cap by v solely for positive added t2-after-c holes, since all its before-c holes already legal. For i0 also replace actual Y by p when Y≥p, removing only s1-after-c positions which never give positive J; otherwise increase Y to p−1, enlarging only s1-before-c possible positives. These are signed-count bounds, do not change actual reference weights. i≥1 contributions unchanged, exactly bounded by F(p,v) in 0303.
+
+Define N=R+1_{p≤R}+1_{v≤R}, K=min(p,R), L=max(0,min(R,v)−p+1), W=N−K−L. In the actual late s2 placements around fixed c,t3, K before c, L between c,t3, W after t3. For i0,j1 (only t1 initial, initial weight3), J=+3 if s1<c<t2, −3 if t2<c<s1, else0. Opposite-side holes multiply exactly (no tie interaction across c). Put Y'=p or p−1 as above, I=1 if Y≥p, A=sum_{r=1}^K min(Y',r), and t=v−p+1. For s2 before c, respective s1 before counts min(Y',r); for remaining s2 before-c count Y'. t2-after-c count t or t+1 when c<s2<t3. For s1 after c, if I=1, count one hole (slot p) when c<s2<t3, and 1+1_{v=p} when t3<s2, t2-before-c count p. i0,j2 score −3 only when c<s1, actual prefix weight4. Thus exact upper combined
+G(p,v)=9[(A+Y'(L+W))t+Y'L]−(9p+12)I[L+(1+1_{v=p})W].
+For t3<c (v≤p, includes OTHER literal tie order), actual t2 cap U≥p≥v so all t2-before-t3 holes retained: i≥1 j1+j2 reserve (12v+15)N+12min(v,R)+30v+54, where N=R+1_{p≤R}+1_{v≤R}; i0 extra reserve at least (9v+12)I(R−p+1)_+, from s2 after c and s1 one hole at p. j3 reservoir for same p (all long chain early) 84+18(R+1_{p≤R})+15I(R−p+1)_+. All these donor classes disjoint, actual literal t3<c and c<t3 not merged. Sum F+G over v=p..V and pay with *all* t3<c and j3 reserves.
+
+## p1 (I=1, because Y>0)
+N=R+1+1_{v≤R}, K=1,L=min(R,v), W=N−1−L. A=1,Y'=1. Hence F+G=(21v−27)N−21(1+1_{v=1})(N−1−L)+15v−96. This increases with v=1..5: after v1 rewrite (21v−48)N+21(1+L)+15v−96, and its only N-step at v=R+1 has increment 21(R+1)−(21R−48)+15=84 (when transition after v1); other increments positive. v1 value −48N+3 is below v2 directly. Thus any prefix sum ≤max(0, full v1..5 sum). From 0303 sum F=90R−210; sum G=42R+135 using sum v=15, sum_{v≤R}v=R(R+1)/2, sum L=(11R−R²)/2, sum(N−1−L)=R(R+1)/2, extra v1 W=R. Combined total 132R−75. Actual t3<c v1 tie reserve exactly at least 48R+150, j3 reserve 33R+102, together81R+252. Margin 327−51R≥123 for R≤4; also pays nonnegative max0. No cap-profile verdict.
+
+## p≥2
+F≤12 for p2, R≥p (0303), with at most four v; F≤0 for p≥3 (12v−24p−3≤−15, L≤2, min(p,R)≥1, i2 reserve negative), or R<p as in 0303. 
+If R<p, s2 always before c, L=W=0, A≤R(R+1)/2. Positive G≤9A sum t, for p≥2. If p2, R≤1 and sum t≤10 gives90; p3,R≤2,sum t≤6 gives162; p4,R≤3,sum t≤3 gives162. Negative i2 t3<c and j3 alone 15p(p+1)+54p+84≥282, strict.
+If R≥p≥3 (p=3 or4), ignore negative G and use G≤9p(R+3)t since N≤R+2,L≤t. For p3 sum t≤6 gives162R+486; t3<c reserve at least 117(R+2)+72+342, j3≥102+18R, total135R+750, exceeding debt for R≤4. For p4 sum t≤3 gives108R+324, while actual t3<c reserve ≥[6p(p+1)+15p](R+2)+12p(p+1)/2+15p(p+1)+54p =180(R+2)+120+516, j3 extra; obviously strict. (p≤4 actual.)
+If p2,R≥2,Y<p (Y'=1): A=2, L+W=N−2, so G≤9(Nt+L) and sum≤90(R+3). Add ≤48 F, total90R+318. Actual t3<c v1,v2 and j3 reserve ≥66(R+2)+36+198+102+18R=84R+468, strict R≤4.
+If p2,R≥2,Y≥p: Y'=2,A=3, G=9(2N−1)t−12L−30(1+1_{v=p})W ≤9(2R+3)t−12(R−1) (since N−2≥R−1). If V≤4, sum t≤6, drop negatives, add ≤48 F ->108R+210. If V=5, sum t=10, four v, yields ≤180R+270−48(R−1)+48=132R+366. Actual t3<c/j3 extra i0 reserve (51+15)(R−1); total150R+402. Both strictly less. No finite profile checks, just degree-bound scalar inequalities.
+
+This proves all c-late raw positional sums strictly negative under the same fixed J, including actual true min short root0 via0303. Combine with c-early chain-deletion proof (separate note to be frozen) to exclude original t1→s1→c→t2 for both actual long-first residual B words; no count or whole E grade until independent. Proof uses actual rank-hole orientation, no Gamma for late case, and same globally fixed price.
+
+### E m1 original t1→s1→c→t2, c physically early all prefixes
+Same globally fixed J=S20+S05+S53 and complete original true graph/exterior as 0303/0308. Actual c before first retained C′; true B initial prefixes i=0..2,j=0..3. For each literal chain interleaving w of i+j initial B labels, insert c at p=0..i+j, weight exact p+2 a locations. Compare each pair by +1/−2 (late labels after all initial; only both roots late i=j=0 gives unresolved t1/s1 sign, but S05=−2,S53=1, so J≤0 pointwise). Summing exact literal early ranks gives
+i0: [≤0,0,−12,−27]
+i1: [−6,6,−21,−66]
+i2: [−6,15,−60,−210].
+These are 12 literal role counts, independent of cap profiles, derived directly by true interleavings and c insertion. Every tail remaining true short/long chain volume product is integrated under actual raw Gamma gaps, with c early and exact a weight already restored. Write H_ij (same as 0241). Only positive coefficients i1j1 and i2j1. Actual long raw cap≤5, and genuine Gamma chain-first deletion (0241,0210) gives H11≤(5+2)/2 H12=3.5 H12, H21≤(5+1)/2 H22=3 H22. So 6H11≤21H12, 15H21≤45H22<60H22 when H22>0, with disjoint reserve. Every other term nonpositive and all-initial −210 strict. Thus c-early complete, no cap scan. Combine with 0303+0308 c-late exact rank donor, same original J throughout, full E m1 t1→s1→c→t2, any placement later short/long chain elements among genuine original remaining strong order. Together 0241 (short-root-first), 0250 (sandwich any m) and 1755 after-t2 (separate review), E m1 full signed. No historical count.
+
+### E m1 original 2→0,3→c: initial zero under fixed J=4Sa2+S20+S3c
+Actual graph short chain0<1 and long2<3<4, same q0 a→all B, b→a, c solezero above a,b incomparable B. All true C′ above a,b retained. Original 2→0 and 3→c in assigned strong orders20314/20341. Fix J=4Sa2+S20+S3c globally. This note proves the c-initial physical contribution for every actual exterior cap, regardless of C cap. Remaining c-late contribution must use identical price.
+
+First gap g~Exp(1). Root2 t, root0 s; raw tail cap sums of long root/middle/end T,U,V with T≤U≤V and shapes≤5, short root/end Y,R with Y≤R and shapes≤4. All are nested true Exp prefixes after independent g. In c-initial subfibre h=c coordinate∈[0,g], a uniform up to h and b up to min(h,t,s). Long middle u and final v integrate mass M(t)=∫_t^{g+U}(g+V−u)du. For t≤g write A=U(V−U/2), then M(t)=A+V(g−t)+(g−t)^2/2. Short end contributes g+R−s. Exact J kernel after integrating a,b,c, before integrating u,v, is 12(A_t−G)+3G I(t<s)+3D_u, where G=∫_0^g h min(h,t,s)dh, A_t=∫_0^g min(h,t)min(h,t,s)dh, D_u=∫_u^g h min(h,t,s)dh if u≤g, zero otherwise. Thus for t≤g, 12(A_t−G)=−6 min(t,s)(g−t)^2. Integrating u,v in last bonus term gives
+3 min(t,s)∫_t^g h[(h−t)(g+V−t)−(h−t)^2/2]dh.
+No surrogate weights.
+
+Both roots early, x=t/g,y=s/g, split short-end factor R+g(1−y). Let e=0/1 record choice of latter. Define M_e(x)=∫ min(x,y)(1−y)^e dy, L_e(x)=∫_x^1(1−y)^e dy. Then M0=x−x²/2,M1=x/2−x²/2+x³/6, L0=1−x,L1=(1−x)^2/2. Let
+f_e=−6(1−x)^2 M_e+(3x/2−x³/2)L_e,
+h1=(1−x)^3/3+x(1−x)^2/2,
+h2=(1−x)^4/4+x(1−x)^3/3.
+Coefficients of A,V,constant respectively are integrals over x∈[0,1] of
+f_e; f_e(1−x)+3M_e h1; f_e(1−x)^2/2+3M_e[(1−x)h1−h2/2].
+These are common elementary polynomials. Integrating g powers (5+e+j)! for j=0,1,2 yields exactly (−21,−39,−96) for e0 and (−78,−195,−495) for e1. Full early donor
+−E[(21R+78)A+(39R+195)V+96R+495].
+
+Root2 early and short root0 late gives M_e replaced by x, L_e by1, and short-end integrated tail W0=∫_0^Y(R−s)ds. Same three integrals now ×(4+j)! yield (3,3,−3). Exact contribution E[(3A+3V−3)W0].
+Root2 late and short root early gives zero throughout.
+Both roots late: c initial and a before2, so kernel positive only t<s, precisely g³ I(t<s). After g moment6, positive contribution at most
+6 E[∫_0^Y(R−s)∫_0^min(T,s) (A−Vt+t²/2)dt ds].
+Let K=max(U,Y), an actual nested prefix shape≤5. On [0,U], convex Mtail(t)=A−Vt+t²/2≤A(1−t/U) by endpoint chord. Therefore ∫ to min(T,s)≤A(s−s²/(2K)): if s≤U apply U≤K; if s>U, integral≤AU/2≤A(s−s²/(2K)) since s≤K. Handles U=0 directly. Define W_j=∫_0^Y(R−s)s^j ds. Both-late positive≤6E[A W1]−3E[A W2/K].
+A and W2 are nonnegative homogeneous polynomials of degrees2 and4 in true gaps. In each monomial size tilt, K's effective Gamma shape≤11, so E[1/K]≥1/10 (if zero K, term absent; nonzero A W2 ensures effective shape>1). Thus both-late≤E[A(6W1−.3W2)].
+
+Combining and dropping −3W0 gives upper
+E[A(3W0+6W1−.3W2−21R−78)]+E[V(3W0−39R−195)]−96ER−495.
+Under A positive degree2 tilt, effective short-root/end shapes y≤r≤6, r≤actual Rshape+2. Exact EW_j=(y)_{j+1}[(j+2)r−(j+1)y+j+1]/[(j+1)(j+2)]. The increment with integer y is (y+1)_j(r−y). Hence first scalar bracket D_A increases y, since 3+6(y+1)−.3(y+1)(y+2)>0 for y≤6. At y=r,
+D_A=3r(r+1)/2+r(r+1)(r+2)−r(r+1)(r+2)(r+3)/40−21r−78.
+Integer r increment is (r+1)[3+3(r+2)−(r+2)(r+3)/10]−21, increasing/nonnegative for r≥1 through5. Thus maximum on [0,5] is30, and [0,6] is119.4, versus −78 at0.
+Also pointwise A≤V²/2, and EV²/2≤3EV since actual Vshape≤5. Under V positive degree1 tilt, D_V=3 EW0−39r−195≤3r(r+1)/2−39r−195, decreasing for r≤5. Thus always ≤−195, and if actual Rshape4, effective r≥4 gives ≤−321.
+When actual Rshape≤3, A debt≤90EV and V donor at least195EV. When actual Rshape4, A/V net≤(358.2−321)EV≤186 since EV≤5. Both strictly paid by constant495 (and −96ER). This proves c initial uniformly. It is one common Γ moment inequality, not cap-order sign table. No claim for c-late or source count.
+
+### E m1 original 2→0,3→c: late zero under fixed J=4Sa2+S20+S3c
+Same actual graph, original fixed comparisons and true notation as initial-zero proof w4_A1B6_complement_E_m1_longroot_first_c_after3_initial_zero_fixed_Gamma_donor_1755.md. Here c lies in late physical tail length C>0, actual first support forces min(T,Y)=0 (T raw long-root cap, Y raw short-root cap). At least one of the two actual roots is in first gap. No cap-dependent score.
+
+Let u actual long middle coord, t long root2, s short root0. In late c, a≤g and b≤min(g,t,s), so raw J kernel before c and u integrals is g min(g,t,s)[12min(t/g,1)−12+3I(t<s)+3I(u<c)]. Let A=U(V−U/2), B=∫_0^U (V−v)(C−v)_+dv, D=CA−B=∫_0^U(V−v)min(v,C)dv. c and root coordinates all retained physically; B counts the true long middle tail with c after it, D complementary.
+
+Both roots early: x=t/g,y=s/g, same M_e,L_e as prior note. For t early,u early, long middle mass Vg(1−x)+g²(1−x)^2/2 and u<c certainly. For u late long mass A, c-after-u true B. Base f_e=(12x−12)M_e+3x L_e; bonus +3M_e. For e=0/1 expansion:
+A coefficient integrate f_e times (4+e)!; B coefficient integrate 3M_e times same; V coefficient integrate (f_e+3M_e)(1−x) times (5+e)!; constant coefficient integrate (f_e+3M_e)(1−x)^2/2 times (6+e)!.
+Exact coefficients for e0 are (−24,24,−21,−54) and e1 (−57,45,−78,−204), by elementary polynomial integration. The full early donor is
+−E[(24R+45)D+12CA+(21R+78)CV+(54R+204)C].
+This retains same true multiplicities and same fixed J.
+
+## T=0 long-root first-gap
+Only short-root late strip remains. Base f=x(12x−9), bonus +3x; same long middle expansion and g^{3+j} moments give exact W0(−3CA+9B−6C)=W0(6CA−9D−6C), W0=∫_0^Y(R−s)ds. Indeed A coefficient −3C, B +9, V coefficient zero, constant −6C. Negative −6CW0 can be discarded.
+Elementary D≥A min(U,C)/3: min(v,C)≥v min(U,C)/U on [0,U], and ∫ v(V−v)dv ≥ UA/3 since V≥U; U0 trivial.
+If U≥C, combine A,D parts to bound by E[CA(3W0−8R−27)], under the positive degree3 polynomial CA. Effective R shape r≤7, Y≤R gives EW0≤r(r+1)/2. Hence scalar bracket≤3r(r+1)/2−8r−27≤1 on integer [0,7], by convexity. E CA≤E(CV²)/2≤(4+2)EV²/2≤90 via actual V² degree2 tilt and raw V shape≤5. Since actual C>0, EC≥1, immediately paid by −204EC.
+If U≤C, put L=C−U (actual independent extra gap increment after U). A,D parts upper:
+E[AU(3W0−8R−27)+AL(6W0−12)].
+The AU bracket is nonpositive if actual Rshape≤3 (effective r≤6); otherwise ≤EAU≤EV³/2≤105.
+Since A≤UV, E AL≤E(UVL). Under positive degree1 V mixture, U,L disjoint actual gap increments independent Gamma, with effective shapes u+l≤5, integers. Thus E_V UL=u l≤(6/5)(u+l)=(6/5)E_V C, hence E AL≤(6/5)E CV (if u or l zero trivial; integer product/(sum) at sum5 max6/5).
+The AL term under degree3 tilt, actual Rshape r0, bracket≤3(r0+3)(r0+4)−12. If r0=0 then W0=0, no debt. For r0≤2 positive bound ≤78, times6/5=93.6; CV donor has at least99 for r0≥1. For r0=3 bound114 times6/5=136.8<141. For r0=4 bound156 times6/5=187.2 leaves debt at most25.2 E CV after true CV donor −(21R+78)CV (under CV tilt ER≥r0). Since E CV≤6 EC under degree1 C tilt, this is≤151.2 EC. Add AU debt105≤105 EC. Paid by −E[(54R+204)C]≤−420EC, due actual Rshape4 and nested nonnegative covariance. Thus whole T0 c-late J≤0.
+
+## Y=0 short-root first-gap
+If also T0 already handled. Only long-root late strip remains. For long root and middle late, t<s false, a<2 always; only bonus 3I(u<c). After short first-root and g integration positive is E[(9R+12)Q],
+Q=∫_0^min(U,C)(V−v)(C−v)min(T,v)dv.
+No both-root-late strip is possible. Let M=min(U,C), L=C−M, W=V−M. Then D≥M³/6+M²W/2 and Q≤M⁴/12+M³(W+L)/6+M²WL/2 by replacing min(T,v)≤v and integrating. M independent of actual nested L,W, under any positive monomial tilt. We prove for raw law and R positive degree1 tilt
+E[9Q−24D−21CV−54C]≤0.
+Effective shapes u of M, l of L, w of W obey integer u+l≤5,u+w≤6. E LW=lw+min(l,w)≤lw+l; E CV≥(u+l)(u+w). Using exact rising moments of M, the scalar upper is
+F=u(u+1)[(u+2)(3u/4−7/4+3(w+l)/2)+9lw/2+9l/2−12w]−21(u+l)(u+w)−54(u+l).
+For u=0, Q=0. Otherwise F affine in w, slope u(u+1)[3(u+2)/2+9l/2−12]−21(u+l). When u=1 this is decreasing l and negative at l0. For u≥2 maximize slope at l=5−u, giving ≤u(u+1)(13.5−3u)−105<0 by u(4.5−u)≤81/16, u+1≤6. Thus set w0. F then affine l. At l0, u1 clearly negative; u≥2 gives upper 2u(u+1)(u+2)−21u²−54u≤u(30−21u)<0 because u≤5. At l=5−u, F=u(u+1)(34−u/4−3u²/4)−105u−270. For u≤4 ≤34u²−71u−270<0 by convexity and endpoint evaluation on [1,4]; u5 coincides l0. This proves scalar inequality on all real actual integer shapes, no profile enumeration.
+Multiply by actual R weight for matching 9R Q−24RD−21RCV−54RC. Unweighted remaining 12Q−45D−78CV−204C is bounded by 4/3 times same negative inequality. Remaining early −12CA is nonpositive. Hence Y0 entire c-late nonpositive.
+Both actual cap-zero branches preserve J. Together with prior c-initial proof, original 2→0,3→c full fixed-price strict contradiction (c initial strict). No original source count.
+
+### E8592 actual solezero long-root-first: independent math and original orientation scope audit PASS
+
+Actual short chain 0<1 and long chain 2<3<4, both above b; a incomparable B; selected sole actual zero c=5 above a,b incomparable B; all retained C′ above a,b. Real q0 a→every B and b→a fixed. Root and earlier independent 0230/0233 gates force both actual roots before the other chain's nonroots and before each real zero. With original short-root-first use signed0241 same fixed J. With long-root-first order, actual B words after root gates are 20134,20314,20341. The actual 20134 original sandwich t1→s1→s2→t2 already root+independent0250 full same global score (retains C including all zeros). Remaining 20314/20341 and c after both roots split original c before actual long middle3 or after3; this is global original orientation classification, not cap-word switching. All true m1 original paths exhausted by following proofs, root final scope PASS. Width2 m2 not claimed closed.
+
+## Original c-before3, root0303/0308
+
+Same original J=S20+S05+S53. Independently regenerated actual B early interleavings with c physically late: i=1,j1 weighted coefficient +12 when c<3 and −12 otherwise, i2,j1 +15/−30; j2 −15/−54; j3 −18/−84; genuine j0 nonpositive. In physical c-early the exact 12 small literal rank sums independently reconstruct as i0[≤0,0,−12,−27], i1[−6,6,−21,−66], i2[−6,15,−60,−210]. H11≤3.5H12 and H21≤3H22 by actual Gamma chain-first volume deletion, disjoint reserves21/60. No bearing profile table.
+
+Physical c-late: fix actual c positive slot p and true long-end t3 rank v and actual same-slot relative order. When U<p on true long middle cap, all t2 before c, nonpositive; otherwise allowing its new t2-after-c holes through v is a genuine upper bound. For i≥1 derived F from retained true s2 placements N,L,K and signed j1/j2 coefficients; exact F=(12v−24p−3)N+12(L−K)+15v−45p−39. For i0 originally short root late, actual c-late and nozero-first support implies other root cap0. Signed j1 =+3 only s1<c<t2, −3 only t2<c<s1, zero otherwise, and opposite-side holes independent about actual c. Increasing Y to p−1 when Y<p adds only legal-before-c positive possibilities, reducing to p when Y≥p removes no positive and keeps actual necessary p-after-c slots. Exact G follows from K before c s1 counts min(Y′,r), L,W after c uniform Y′, t2-after-c holes t or t+1, and c-after short-root negative holes at p, plus genuine j2 debt. I independently replayed actual literal s1,s2,t2 restoration relative to fixed c,t3 with p,v,U,R,Y in actual bounded domains, and compared exact signed G upper (zero mismatches). Diagnostic only; analytic proof is opposite-side hole product bound. Real opposite orientation t3<c provides distinct signed reserve with all actual t2-before-t3 holes when U≥p. i≥1 reserve exact (12v+15)N+12 min(v,R)+30v+54; i0 extra ≥(9v+12)I(R−p+1)_+, plus separate j3 reserve84+18(R+1_{p≤R})+15I(R−p+1)_+. All real true disjoint term classes.
+
+p1 same-order total F from arithmetic sums90R−210, G42R+135 exact; v monotone by one N-step and positive increments, so any actual prefix ≤max(0,132R−75), true opposite tie +j3 reserve81R+252, margin327−51R≥123. p≥2 R<p true G bound9A sum t≤162 all paid by i2/j3≥282. p3/4 R≥p positive ≤162R+486 /108R+324 and true opposite reserves135R+750 / at least180(R+2)+120+516. For p2,Y<p summed F+G ≤90R+318 versus true84R+468; Y≥p,V≤4 or=5 gives≤108R+210 /132R+366 versus150R+402. Every scalar inequality strict, no cap-profile sign proof. Thus all c physical positions on this original before3 fixed score pass.
+
+## Original c-after3, 1755 two genuine Gamma notes
+
+Same globally fixed J=4Sa2+S20+S3c. Independently reconstructed initial kernel after true a,b,c integration, positive long-tail factor and actual short-end; exact early e0/e1 moments [−21,−39,−96], [−78,−195,−495], mixed long-root-early/short-root-late [3,3,−3], all match. True both late factor g³ I(t<s), chord A(1−t/U), K=max(U,Y) actual nested prefix, valid integral ≤A(s−s²/(2K)). Positive degree6 AW2 monomial tilt raises actual K shape to at most11, inverse Gamma mean ≥1/10; zero K term vanishes. Exact EW_j formula and integer y-increment (y+1)_j(r−y) checked, D_A maxima30 and119.4, A≤V²/2 and EV²/2≤3EV, D_V≤−195 or−321 actual Rshape4, residual≤186 paid495.
+
+Late c: true first support min(T,Y)=0. Reintegrated six actual early moments e0 [−24,24,−21,−54],e1 [−57,45,−78,−204], mixed T0 [−3,9,0,−6] exactly. D=CA−B true complement, D≥A min(U,C)/3 by genuine monotone chord. U≥C gives bracket 3W0−8R−27≤1, E CA≤90 paid true C≥1 donor204. For U≤C, real disjoint U,L=C−U Gamma increments, V tilt u+l≤5, integer ul≤(6/5)(u+l). AL debt by CV donor with actual Rshape r0≤3, at r0=4 remaining25.2ECV≤151.2EC and extra AU debt105EC paid420EC. For Y0, Q bound after replacing min(T,v)≤v exact, D lower bound actual positive monomials. M independent of actual nested L,W under every positive one-degree tilt; E LW=lw+min(l,w)≤lw+l. Scalar F expansion and affine w,l correct: w slope for u1 negative/decreasing l, u≥2 max at l5−u and ≤91.125−105<0. At l0 nonpositive bound u(30−21u) for u≥2; at l5−u expression u(u+1)(34−u/4−3u²/4)−105u−270 ≤34u²−71u−270<0 for u≤4, u5 same l0. Matching actual weighted R and unweighted donor pays all Q. No dependency on fake common distribution, no per-cap comparison switches.
+
+Conclusion: E actual q0 solezero original orientation OR complete, mathematical independent PASS. Preserve previously signed whole m0/E true gates, no claim for doublezero m2 or historical source units.
