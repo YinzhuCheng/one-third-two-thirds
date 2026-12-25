@@ -4757,3 +4757,207 @@ All cubic identities follow substituting unrestricted C(ℓ−k+3,3) into the fo
 For m≤2, M2≤0, M23<0 and first column S234≤−98. For m3, ℓ≤7, first column −153, at most 10 positive S2 terms each ≤12, hence ≤−33. For m4,5 same ℓ=m+4 and c_s≤5. Let n=c_s−1∈[0,4]; all other columns have one negative S23 and at most j positive S2 terms for column j+1. Thus total ≤M234+nM23+M2 n(n+1)/2. This is discrete convex in n as M2>0. Endpoints n=0 and4 give at m4 −158 and −310, at m5 −153 and −79. All <0. Reducing c_y restricts only the positive-overestimated S2 terms and cannot increase upper bound. The external concluding sentence “Case2 ≤−79” is unnecessarily strong and does NOT follow in m3; replace by uniform strict ≤−33, which is sufficient. No sign or proof impact. Likewise remove the raw table and tentative aside in m4; use the convex prefix expression above.
 
 This proves every actual τ aggregate and Set I strictly negative under same globally fixed three-price Φ, contradicting no balance. Complete exact original B5 narrow domain, width independent within stated true support/degrees; no graph/profile max enumeration. External original had no substantive mathematical flaw, but finite lists are replaced with transparent polynomial/convexity inequalities, and one inaccurate final uniform numerical estimate clarified. No new W5 family count or generalization beyond the exact B5 support. Root + independent final PASS; formal corrected alternate proof.
+
+
+## Adjacent actual lower/upper inversion transport (NEON1-005, PARTIAL; four theorem mechanisms signed)
+
+
+
+Let P be a finite poset, Q = {q_1, ..., q_w} (w >= 3) a genuine maximum antichain, and P \ Q = L union U (disjoint, no exterior neutral). Let sigma in L(P \ Q) be a real exterior linear extension with an adjacent inverted pair (u, l) at positions (k, k+1), where u in U, l in L (hence u || l and S(l) cap S(u) = empty). Let sigma' be the genuine legal exterior extension obtained by swapping u and l. Freeze all ordered exterior coordinates 0 <= t_1 <= ... <= t_m <= 1 common to sigma and sigma', and set:
+  a := t_k,   b := t_{k+1},   g := b - a >= 0.
+In the bad chart sigma, u is at a and l is at b; in the good chart sigma', l is at a and u is at b.
+
+Let X subset S(l) be the genuine active marks whose last actual predecessor is l, Y subset S(u) the genuine active marks whose first actual successor is u, and Z := Q \ (X union Y) the unchanged marks. Then X, Y, Z partition Q. Whenever W_bad > 0, every i in X satisfies B_i > b and every j in Y satisfies A_j < a, with true windows:
+  i in X:  I_i^bad = [b, B_i] (length L_i),  I_i^good = [a, B_i] (length L_i + g),  r_i = L_i / (L_i + g),  s_i = 1 - r_i = g / (L_i + g);
+  j in Y:  I_j^bad = [A_j, a] (length L_j),  I_j^good = [A_j, b] (length L_j + g),  r_j = L_j / (L_j + g),  s_j = 1 - r_j = g / (L_j + g);
+  z in Z:  I_z^bad = I_z^good = [A_z, B_z] (length L_z),  r_z = 1,  s_z = 0.
+Let r := prod_{v in X union Y} r_v, so W_bad = r W_good identically. Fix a single global label order (the original strong order if in the no-balance argument) and a fixed directed acyclic weighted score S = sum_{e=(i->j) in E_H} c_e m(i, j) with c_e >= 0 and T = sum_e c_e, where m(i, j) = 2 Pr(U_i < U_j) - 1. Write Delta m(i, j) := m_bad(i, j) - m_good(i, j).
+
+Partial conditional theorem. We prove (i) the exact comparison differences Delta m(i, j) for all 9 ordered pair types in {X, Y, Z}^2 (Theorem 1), (ii) a sharp structure-dependent paired-chart inequality with an 8x reduction on active-active edges (1/16 vs 1/2) and a width-independent uniform AM-GM debt envelope C_d Lambda_max < (1/e) Lambda_max (Theorem 2), (iii) exact Beta/Gamma gap-integrated volume ratios over the conditional triangle a <= b (Theorem 3), (iv) a global canonical leftmost-swap transport theorem with exact inverse multiplicity <= 2 everywhere and strictly injective (<= 1) on all inversion-free charts (Theorem 4), and (v) a sharpness/counterexample showing why naive monotonicity S_bad <= S_good fails and attaining the exact k = 1 constant 2 C_1 = 1/2 (Proposition 5). Multi-step global transport across arbitrary inversion depth inv_{U,L} >= 2 to close E_original[S] <= T/3 unconditionally remains open (Section 7).
+
+
+2. Theorem 1 (Exact Comparison Corrections for All 9 Pair Types)
+
+Assume W_bad > 0. Because t_k = a and t_{k+1} = b are adjacent exterior coordinates and z in Z has neither l as last predecessor nor u as first successor, no endpoint A_z or B_z of any z in Z lies strictly inside (a, b). Thus every z in Z lies in one of three disjoint regimes: Left (B_z <= a), Right (A_z >= b), or Straddling (A_z <= a <= b <= B_z). Write the three strip-partition fractions of I_z as:
+  p_z^- := (min(B_z, a) - A_z)_+ / L_z,
+  p_z^0 := (min(B_z, b) - max(A_z, a))_+ / L_z,
+  p_z^+ := (B_z - max(A_z, b))_+ / L_z,
+so p_z^- + p_z^0 + p_z^+ = 1.
+
+Then the exact values of m_good(i, j) and Delta m(i, j) = m_bad(i, j) - m_good(i, j) are:
+
+(1) Unchanged pair (z_1, z_2) in Z x Z:
+  m_good(z_1, z_2) = m_bad(z_1, z_2),   Delta m(z_1, z_2) = 0.
+
+(2) Opposite-side active pairs (y, x) in Y x X and (x, y) in X x Y:
+  m_bad(y, x) = +1,   m_good(y, x) = 1 - s_x s_y = r_x + r_y - r_x r_y,
+  Delta m(y, x) = +s_x s_y = +(1 - r_x)(1 - r_y) >= 0,
+  Delta m(x, y) = -s_x s_y = -(1 - r_x)(1 - r_y) <= 0  (strict credit; also m_bad(x, y) = -1).
+
+Proof of (2): In the bad chart, I_y^bad = [A_y, a] lies entirely to the left of I_x^bad = [b, B_x], so U_y^bad < U_x^bad a.s. and m_bad(y, x) = +1. In the good chart, U_x^good < U_y^good can occur ONLY when both U_x^good and U_y^good fall in the shared strip [a, b] (probability s_x s_y), where by symmetry Pr(U_x^good < U_y^good | both in [a, b]) = 1/2. Hence Pr_good(U_x < U_y) = (1/2) s_x s_y, so m_good(y, x) = 1 - 2 Pr_good(U_x < U_y) = 1 - s_x s_y. QED.
+
+(3) Same-side left-active pair (i, j) in X x X:
+  m_good(i, j) = max(r_i, r_j) m_bad(i, j),
+  Delta m(i, j) = (1 - max(r_i, r_j)) m_bad(i, j) = min(s_i, s_j) m_bad(i, j).
+  In particular:
+  - If L_i < L_j (so r_i < r_j and m_bad(i, j) = 1 - L_i/L_j > 0):
+      Delta m(i, j) = s_j (1 - L_i/L_j) = (1 - r_j)(r_j - r_i) / (r_j(1 - r_i)) > 0.
+  - If L_i >= L_j (so m_bad(i, j) <= 0): Delta m(i, j) <= 0 (credit).
+
+Proof of (3): If L_i <= L_j, then [b, B_i] subset [b, B_j] share left endpoint b, so m_bad(i, j) = (L_j - L_i)/L_j. In the good chart, [a, B_i] subset [a, B_j] share left endpoint a, so
+  m_good(i, j) = ((L_j + g) - (L_i + g)) / (L_j + g) = (L_j - L_i) / (L_j + g) = r_j m_bad(i, j).
+Since L_i <= L_j iff r_i <= r_j, r_j = max(r_i, r_j). For L_i > L_j, antisymmetry m(i, j) = -m(j, i) gives m_good(i, j) = r_i m_bad(i, j) = max(r_i, r_j) m_bad(i, j). Expressing L_i/g = r_i/(1 - r_i) yields 1 - L_i/L_j = (r_j - r_i)/(r_j(1 - r_i)). QED.
+
+(4) Same-side right-active pair (i, j) in Y x Y:
+  By exact left-right duality (t -> 1 - t swaps X <-> Y and reverses order):
+  m_good(i, j) = max(r_i, r_j) m_bad(i, j),
+  Delta m(i, j) = (1 - max(r_i, r_j)) m_bad(i, j).
+  Positive debt occurs iff L_i > L_j (i.e. A_i < A_j), in which case Delta m(i, j) = s_i (1 - L_j/L_i) > 0; if L_i <= L_j, Delta m(i, j) <= 0 (credit).
+
+(5) Active-unchanged pairs (z, x) in Z x X and (x, z) in X x Z:
+  Let theta_{z,x} := Pr(U_x^bad < U_z | U_z in [max(A_z, b), B_z]) when p_z^+ > 0 (and 0 if p_z^+ = 0). Then:
+    Delta m(z, x) = (1 - r_x) (p_z^0 + 2 p_z^+ (1 - theta_{z,x})) >= 0,
+    Delta m(x, z) = -Delta m(z, x) <= 0  (always a credit!).
+  Specifically:
+  - If B_z <= a (z left of strip): p_z^0 = p_z^+ = 0, so Delta m(z, x) = 0 identically.
+  - Always: 0 <= Delta m(z, x) <= (1 - r_x)(p_z^0 + 2 p_z^+) <= 2(1 - r_x)(1 - p_z^-).
+
+Proof of (5): Write U_x^good as the mixture (1 - r_x) Unif[a, b] + r_x U_x^bad. Then
+  m_good(z, x) = r_x m_bad(z, x) + (1 - r_x) m(I_z, [a, b]),
+so Delta m(z, x) = (1 - r_x)(m_bad(z, x) - m(I_z, [a, b])).
+Now m(I_z, [a, b]) = p_z^- - p_z^+, while m_bad(z, x) = (p_z^- + p_z^0) + p_z^+(1 - 2 theta_{z,x}) = 1 - 2 p_z^+ theta_{z,x}.
+Subtracting gives:
+  m_bad(z, x) - m(I_z, [a, b]) = (1 - p_z^-) + p_z^+(1 - 2 theta_{z,x}) = (p_z^0 + p_z^+) + p_z^+(1 - 2 theta_{z,x}) = p_z^0 + 2 p_z^+(1 - theta_{z,x}).
+(When A_z <= a < b <= B_z, 1 - theta_{z,x} has the closed form 1 - (B_z - b)/(2 L_x) if B_z <= B_x, and L_x/(2(B_z - b)) if B_z >= B_x.) QED.
+
+(6) Active-unchanged pairs (y, z) in Y x Z and (z, y) in Z x Y:
+  By exact left-right duality, letting eta_{y,z} := Pr(U_z < U_y^bad | U_z in [A_z, min(B_z, a)]) when p_z^- > 0:
+    Delta m(y, z) = (1 - r_y) (p_z^0 + 2 p_z^- (1 - eta_{y,z})) >= 0,
+    Delta m(z, y) = -Delta m(y, z) <= 0  (always a credit!).
+  In particular, Delta m(y, z) = 0 identically whenever A_z >= b (z right of strip), and always 0 <= Delta m(y, z) <= 2(1 - r_y)(1 - p_z^+).
+
+
+3. Theorem 2 (Sharp Structure-Dependent Paired-Chart Inequality and Width-Independent Debt Envelope)
+
+For any fixed threshold tau in R (in particular tau = 1/3), the true mass-weighted excess transfer identity is:
+  W_bad (S_bad - tau T) = r W_good (S_good - tau T) + W_good * D_net,
+  W_bad (S_bad - tau T) + W_good (S_good - tau T) = (1 + r) W_good (S_good - tau T) + W_good * D_net,
+where D_net := r sum_{e in E_H} c_e Delta m(e).
+
+(a) Sharp individual active-active edge bound (8x sharper than generic TV):
+  - For every (y, x) in Y x X:
+      r Delta m(y, x) <= r_x (1 - r_x) r_y (1 - r_y) <= 1/16.
+  - For every (i, j) in X x X (or Y x Y):
+      r Delta m(i, j) <= 1/16.
+    (Proof for X x X with r_i < r_j: r Delta m(i, j) <= r_i r_j * (1 - r_j)(r_j - r_i)/(r_j(1 - r_i)) = r_i (1 - r_j)(r_j - r_i)/(1 - r_i). Maximizing (1 - r_j)(r_j - r_i) over r_j in [r_i, 1] at r_j = (1 + r_i)/2 gives r_i (1 - r_i)/4 <= 1/16, attained at r_i = 1/2, r_j = 3/4, i.e., L_i = g, L_j = 3g. Generic TV gives 2 r_i r_j (1 - r_i r_j) <= 1/2.)
+
+(b) Universal AM-GM active-vertex load envelope (width-independent):
+For each active vertex v in X union Y, define its effective positive boundary load:
+  For x in X:  Lambda(x) := 2 sum_{z in Z: (z,x) in E_H, B_z > a} c_{zx} (1 - p_z^-)
+                            + sum_{x' in X: (x',x) in E_H, L_{x'} < L_x} c_{x'x}
+                            + sum_{y in Y: (y,x) in E_H} c_{yx}.
+  For y in Y:  Lambda(y) := 2 sum_{z in Z: (y,z) in E_H, A_z < b} c_{yz} (1 - p_z^+)
+                            + sum_{y' in Y: (y,y') in E_H, L_y > L_{y'}} c_{yy'}.
+Let d := |{v in X union Y : Lambda(v) > 0}| be the number of loaded active vertices (0 <= d <= |X| + |Y|), Lambda_max := max_{v in X union Y} Lambda(v) (zero if no active marks), and define the exact finite-d constant:
+  C_0 := 0,   C_d := (d / (d + 1))^{d + 1}   for d >= 1
+(so C_1 = 1/4, C_2 = 8/27, C_3 = 81/256, ..., and C_d < 1/e approx 0.36788 for all d >= 1).
+Then, retaining all credit edges E_credit := {e in E_H : Delta m(e) < 0}:
+  D_net <= C_d * Lambda_max - r sum_{e in E_credit} c_e |Delta m(e)|
+        <= (1/e) * Lambda_max - r sum_{e in E_credit} c_e |Delta m(e)| (strict if Lambda_max>0).
+
+Proof of (b): By Theorem 1, every positive-debt edge e = (i -> j) satisfies:
+- (z, x) in Z x X: Delta m(z, x) <= 2(1 - p_z^-)(1 - r_x) (charged to x);
+- (x', x) in X x X with L_{x'} < L_x: Delta m(x', x) <= 1 - r_x (charged to x);
+- (y, x) in Y x X: Delta m(y, x) = (1 - r_y)(1 - r_x) <= 1 - r_x (charged to x);
+- (y, z) in Y x Z: Delta m(y, z) <= 2(1 - p_z^+)(1 - r_y) (charged to y);
+- (y, y') in Y x Y with L_y > L_{y'}: Delta m(y, y') <= 1 - r_y (charged to y).
+Since X cap Y = empty, summing over all positive-debt edges gives
+  sum_{e: Delta m(e) > 0} c_e Delta m(e) <= sum_{v in V_+} Lambda(v) (1 - r_v) <= Lambda_max sum_{v in V_+} (1 - r_v),
+where V_+ := {v in X union Y : Lambda(v) > 0} has size d. Dropping factors r_v <= 1 for v not in V_+, let r_bar := (1/d) sum_{v in V_+} r_v in [0, 1]. By AM-GM, prod_{v in V_+} r_v <= r_bar^d, while sum_{v in V_+} (1 - r_v) = d (1 - r_bar). Maximizing f(t) = d t^d (1 - t) on [0, 1] at t = d/(d+1) gives f(d/(d+1)) = (d/(d+1))^{d+1} = C_d < 1/e. QED.
+
+(c) Immediate Corollaries for Fixed Unit-Weighted Paths q_1 -> q_2 -> ... -> q_w (c_e = 1, T = w - 1):
+Because every x in X has in-degree <= 1 and every y in Y has out-degree <= 1 on the path:
+- Universal path bound (arbitrary width w, arbitrary X, Y, Z): Lambda_max <= 2, so
+    W_bad (S_bad - T/3) <= r W_good (S_good - T/3) + 2 C_d W_good <= r W_good (S_good - T/3) + (2/e) W_good.
+  (Generic TV grows linearly as Theta(|X| + |Y|); this bound is <= 2/e approx 0.7358 independent of w, |X|, |Y|.)
+- Boundary-isolated path guard (no active Z -> X edge with B_z > a and no Y -> Z edge with A_z < b; e.g., Z = empty): Lambda_max <= 1, so
+    D_net <= C_d < 1/e approx 0.3679.
+- Pure opposite-side debt guard (only Y -> X edges have positive debt): writing r_v = exp(-x_v), 1 - r_v <= x_v,
+    D_net <= (prod r_v) sum_{(y,x) in E_{YX}} (1 - r_x)(1 - r_y) <= e^{-s} (sum_{x in X} x_x)(sum_{y in Y} x_y) <= (1/4) s^2 e^{-s} <= 1/e^2 approx 0.1353
+  (where s = sum_{v in X union Y} x_v).
+- Sufficient paired-chart negativity guard: Whenever the good chart has margin S_good <= tau T - delta with delta >= C_d Lambda_max / (1 + r), the combined paired excess is non-positive:
+    W_bad (S_bad - tau T) + W_good (S_good - tau T) <= 0.
+  In particular, on any unit-weighted path, delta >= 2 C_d (or delta >= 2/e unconditionally; delta >= 1/e under boundary isolation) forces W_bad(S_bad - T/3) + W_good(S_good - T/3) <= 0 for all r in [0, 1].
+
+
+4. Theorem 3 (Exact Conditional Gap-Integrated Volume Ratios)
+
+Freeze all exterior coordinates t_j for j not in {k, k+1}, and set alpha := t_{k-1} (or 0 if k = 1), beta := t_{k+2} (or 1 if k+1 = m), h := beta - alpha > 0. Under the bare exterior-coordinate Lebesgue measure before weighting by W, conditioned on {t_j : j not in {k, k+1}}, the pair (a, b) = (t_k, t_{k+1}) is uniformly distributed on the triangle T_{alpha, beta} = {(a, b) : alpha <= a <= b <= beta} (area h^2/2), so the normalized gap g/h follows Beta(1, 2).
+
+Let p = |X|, q = |Y|, and W_Z := prod_{z in Z} L_z. Write B_x = beta + h c_x (c_x >= 0) for x in X and A_y = alpha - h d_y (d_y >= 0) for y in Y.
+(a) Tight-boundary exact Beta/Gamma formula (c_x = d_y = 0 for all x, y):
+  iint_{T_{alpha, beta}} W_bad da db  = h^{p+q+2} W_Z * p! q! / (p + q + 2)!,
+  iint_{T_{alpha, beta}} W_good da db = h^{p+q+2} W_Z * [1 / ((p+1)(q+1)) - p! q! / (p + q + 2)!],
+giving the exact integrated mass ratio:
+  (iint W_bad) / (iint W_good) = 1 / (C(p + q + 2, p + 1) - 1).
+(For example: (p,q) = (1,1) -> 1/5; (1,2) -> 1/9; (2,2) -> 1/19; (3,3) -> 1/69.)
+Proof: Rescaling u = (a - alpha)/h, v = (b - alpha)/h:
+  iint_{0 <= u <= v <= 1} u^q (1 - v)^p du dv = (1/(q+1)) int_0^1 v^{q+1} (1 - v)^p dv = (1/(q+1)) B(q+2, p+1) = p! q! / (p+q+2)!.
+And iint_{0 <= u <= v <= 1} v^q (1 - u)^p du dv = iint_{[0,1]^2} v^q (1 - u)^p du dv - iint_{0 <= v <= u <= 1} v^q (1 - u)^p dv du = 1/((p+1)(q+1)) - p! q! / (p+q+2)!. Dividing gives 1 / (C(p+q+2, p+1) - 1). QED.
+
+(b) General boundary exact polynomial for p = q = 1 (arbitrary c, d >= 0):
+  iint_{T_{alpha, beta}} W_bad da db  = h^4 W_Z (12 cd + 4c + 4d + 1) / 24,
+  iint_{T_{alpha, beta}} W_good da db = h^4 W_Z (12 cd + 8c + 8d + 5) / 24,
+and for the opposite-side debt edge (y -> x), W_good * (1 - r_x)(1 - r_y) = W_Z (b - a)^2 identically, so
+  iint_{T_{alpha, beta}} W_bad Delta m(y, x) da db <= iint_{T_{alpha, beta}} W_Z (b - a)^2 da db = h^4 W_Z / 12,
+independently of c and d!
+
+
+5. Theorem 4 (Global True Chart Transport: Canonical Leftmost Swap and Exact Inverse Multiplicity)
+
+Let B_ext subset L(P \ Q) be the set of all exterior linear extensions sigma having at least one (U, L) inversion (some u in U before some l in L). Every sigma in B_ext contains at least one adjacent (u, l) inversion (consider the substring from u to l: it starts in U, ends in L, and P \ Q = L union U).
+
+Define the canonical leftmost adjacent-swap map Phi: B_ext -> L(P \ Q) as follows: given sigma in B_ext, let k(sigma) be the smallest index k in {1, ..., m - 1} such that sigma_k in U and sigma_{k+1} in L, and let Phi(sigma) be obtained by swapping sigma_k and sigma_{k+1}.
+
+Theorem 4 (Exact inverse multiplicity <= 2 everywhere; strict injection on inversion-free charts).
+(a) For every sigma in B_ext, Phi(sigma) is a genuine legal exterior linear extension in L(P \ Q) with inv_{U,L}(Phi(sigma)) = inv_{U,L}(sigma) - 1, and every coordinate-level paired-chart inequality of Theorems 1-3 applies to (sigma, Phi(sigma)) on the identical frozen simplex 0 <= t_1 <= ... <= t_m <= 1.
+(b) For EVERY tau in L(P \ Q),
+  |Phi^{-1}(tau)| <= 2.
+(c) For EVERY inversion-free ("good") exterior linear extension tau in L^{|L|} U^{|U|} (inv_{U,L}(tau) = 0),
+  |Phi^{-1}(tau)| <= 1   (strictly injective onto the inversion-free layer!).
+
+Proof of Theorem 4.
+Given tau in L(P \ Q) and a candidate swap index k in {1, ..., m - 1}, a preimage sigma with k(sigma) = k exists only if:
+  (i) tau_k in L and tau_{k+1} in U (and tau_k || tau_{k+1}), AND
+  (ii) the prefix tau_1 ... tau_{k-1} (= sigma_1 ... sigma_{k-1}) contains NO adjacent (U, L) pair, i.e., tau_1 ... tau_{k-1} belongs to L^* U^*.
+Notice that once tau and k are known, sigma is uniquely recovered by swapping tau_k and tau_{k+1}. Thus |Phi^{-1}(tau)| is at most the number of indices k satisfying (i) and (ii).
+Decompose the L/U type word of tau into maximal runs:
+- If tau starts with L: tau = L^{a_1} U^{b_1} L^{a_2} U^{b_2} ... (a_1 >= 1).
+  * At k = a_1 (end of first L-run): tau_1 ... tau_{k-1} = L^{a_1 - 1} in L^* U^* -> at most 1 preimage.
+  * At k = a_1 + b_1 + a_2 (end of second L-run): tau_1 ... tau_{k-1} = L^{a_1} U^{b_1} L^{a_2 - 1}, which lies in L^* U^* iff a_2 = 1 -> at most 1 additional preimage.
+  * At any third or later L-to-U transition, tau_1 ... tau_{k-1} contains U^{b_1} L^{a_2}, which contains an adjacent (U, L) pair -> 0 preimages.
+  Hence |Phi^{-1}(tau)| <= 2 (and if inv_{U,L}(tau) = 0, there is only one L-run, so |Phi^{-1}(tau)| <= 1).
+- If tau starts with U: tau = U^{b_1} L^{a_2} U^{b_2} ... (b_1 >= 1).
+  * At k = b_1 + a_2: tau_1 ... tau_{k-1} = U^{b_1} L^{a_2 - 1} in L^* U^* iff a_2 = 1 -> at most 1 preimage.
+  * No later transition can satisfy (ii).
+  Hence |Phi^{-1}(tau)| <= 1.
+In all cases |Phi^{-1}(tau)| <= 2, and |Phi^{-1}(tau)| <= 1 whenever inv_{U,L}(tau) = 0. QED.
+
+
+
+
+### Corrected actual sharpness construction and independent proof audit
+# Independent audit 1990 — NEON-1-005 PARTIAL
+
+Independent full mathematical review. Main local transport Theorems1–4 PASS with minor precision and counterexample repair as below. No unconditional original NB proof.
+
+* Actual swap: u,l disjoint supports and incomparable, genuine adjacent exterior swap. Active last lower/first upper marks invariant, changed windows precisely [b,B]→[a,B] and [A,a]→[A,b], others endpoints fixed. W_bad=rW_good. Pair formulas all correct: opposite sides bad separated, good reversal only when both in strip, factor half; same-side nested shares endpoint gives r_max scaling; unchanged-active mixture plus strip fractions p^-,p^0,p^+ exact and dual. The stated closed form 1−theta for a straddling z follows integrating uniform x below z on [b,B_z].
+* Fixed original weighted D_net=r Σ c_e Δm and paired excess formula exact; sharp individual active-active 1/16 follows r_x s_x≤1/4 or concave quadratic (1−r_j)(r_j−r_i)≤(1−r_i)^2/4. Loads charge each positive edge once to its actual endpoint, residual credit retained. AM-GM objective d t^d(1−t) max C_d=(d/(d+1))^(d+1)<1/e. Strict inequality involving Λ_max should be nonstrict when d=0 or Λ_max=0. For pure opposite-path debt include only positive debt sum, D_net≤that sum (not equality if credits exist). Unit connected path Λmax≤2 since each active has ≤1 relevant incidence. Pure opposite unit-price log bound e^−s s²/4≤e^−2; threshold guard correctly divides by 1+r. No inference to global transport through arbitrary depth.
+* Triangle integration correct: unchanged endpoints truly outside adjacent positions so W_Z constant; B_x≥β,A_y≤α. Beta tight ratio 1/(binom(p+q+2,p+1)−1), all examples match. General p=q=1 polynomial coefficient arrays 12cd+4c+4d+1 versus 12cd+8c+8d+5 over24 correct. Integrated opposite-edge envelope ≤h^4 W_Z/12 from squared strip area. Triangle uniform here is *bare exterior coordinate Lebesgue law* before original W tilt; original probabilities require W integration as indeed used.
+* Leftmost legal swap decreases inversion count by one, inverse candidate k determined by target LU transition and no UL in its preceding prefix; two possible first/second L-run ends, second only singleton run, no third. Thus bound2 and bound1 onto separated layer valid. Iteration multiplicity caveat correct (not automatically mass uniform at each step).
+* Original motivating counter-control required repair: w3 with exactly X={q2},Y empty and all three windows to right of bad u at a is not a genuine maximum-antichain chart. Since u above some mark, at least one actual mark has upper endpoint≤a. Also unchanged mark cannot have literal lower endpoint b=l at strict distinct exterior coordinates. Margin for two nested same-left uniforms is 1−eps/g, not 1−eps/(2g). However the limit and sharpness are genuinely realizable as follows. Add fourth mark q0 with chain q0<u0<u, so u inactive due earlier true successor u0. Independent chains through q1,q2,q3: p<q1<v1, l<q2<v2, p3<q3. Choose true exterior order u0,u,l,p,v1,v2,p3 with coords u0<a<b<b+eps<b+2eps<b+g<p3<1. This is a union of four actual chains, Q maximum width4, u,l incomparable and adjacent. Unchanged q1 window [b+eps,b+2eps], q2 bad [b,b+g], good [a,b+g], q3 later; r=1/2 if b−a=g. Fixed path q0→q1→q2→q3: q0 edge unchanged, Δm(q1,q2)= (1/2)(m_bad+1)→1, other edge unchanged; D_net→1/2, sharp genuine fixed-path debt. No claim original arrows globally strong in this example. To refute transfer without margin even assuming good score≤threshold, use nonnegative fixed weights c01=0,c12=1,c23=1/2. Then T=3/2, good score→1/2 from below, bad score→3/2, paired excess tends positive. This is a genuine weighted-path example. For general acyclic matching sharpness d, use marks q0, x1,..,xd,z1,..,zd with q0<u0<u; one common l below all x_i and common v above all x_i; individual true lower/upper p_i<z_i<t_i with coords in a tiny region just after b and before v=b+dg. Q maximum via explicit chain cover (l<x1<v, other x_i singleton, q0 chain, individual z_i chains). True u,l adjacent, active X all x_i, inactive Y empty. Fixed matching z_i→x_i, r_i=d/(d+1), total debt approaches2(d/(d+1))^(d+1). Thus sharpness repair works for actual graphs.
+* Main proof-grade: genuine local exact transport and width-independent loaded-bound theorem, conditional gap-integrated volume and one-step counted inverse. Counterexample only for monotone score/debt claims, not balanced pairs conjecture. No general unconditional closure. The genuine width4 and weighted-path threshold examples above are the corrected sharpness statements.
+
+
+### Exact unresolved boundary
+Multi-step canonical transport across arbitrary inversion depth can accumulate up to factor 2 per intermediate inverse layer even though last layer inverse≤1. Need actual mass/margin refinements or a direct full transport; no unconditional original fixed-path≤T/3. For general connected unit paths, sharp exact d≥2 remains unresolved; the 2C_d limit construction applies to general fixed matching scores, not automatically connected paths. No new W5 source count.
