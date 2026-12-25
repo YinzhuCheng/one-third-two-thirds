@@ -551,3 +551,27 @@ $$\Pr(E)\ge\frac{\mathcal M_{base}(E)}{\prod_{k=1}^r(f_{j_k}+N-r+k-1)},$$
 $f_{j_k}$ 非降，使邻位交换差 $(x+t)(y+t+1)-(y+t)(x+t+1)=x-y\le0$ 最小化乘积。优于 $(A+N)_r$（f≤A），同真实 G 权平均而不是换 posterior。空 J 为1。
 
 若全部主动与其余真实 factors 都含同一正核，更强将剩余 N−r marks 逐个移真核，以相同独立 Exp increments 耦合每个主动 F_j 增不减。分母≤$\mathcal M_{shift}(F_j:j\in J)$，shift 只加 N−r 至实际核（确切正 cycle 矩，也≤上排序积），分子≥原矩。ls 的 E_j 天然避真共有核，所以此全核 shift 是可行正分量并同时取到分子最小、分母最大，即各受限事件的 G 分量比真极值；**并非原真实混合事件概率恰取等**，除非全分量取同极值。一般 E_j 与核交则不自动有 simultaneous attainment。可将每个联合匹配—遗漏项的 $(B)_{|J|}$ 分母按上述一个真实较小分母替换，仍正求和、保留原系数；非宣称最终 donor lower 全局最优。零 shape gap 不可作正分量可行路，实际共核需各 factor 有正支持。无新源等级。
+
+## 1205fg–fl：真实块 occupancy、两最大块容量及实际支持双簇
+
+延续 fe 的实际同下集、任意上帽逐真词排序、辅助独立 Bernoulli cuts 与原固定 Q。t=6,L=5 时 quotient 分数≤K−1，唯一例外 K3、A4,D1、无 ties、两 ascent runs 都完整 traversing123，即块长度(2,2,2)、cuts 恰{2,4}。因此词内原固定分数≤$\sum d_i+d_2d_4$。singleton Δ≤15 给 h6≤16，$x_i=g_{i+1}-g_i$,总增≤10。x=x2,y=x4,S=x+y≤10，$d_2d_4\le xy/[(x+3)(S+5)]\le x(10-x)/[15(x+3)]\le(16-2\sqrt{39})/15<47/200$（末比较 $\sqrt{39}>499/80$）。另一方面 h3≤13,h4≤14,h5≤15,h6≤16，
+$$\sum r_i\ge 5(2/h_6)^{1/5}+1/h_3+1/h_4+1/h_5+1/h_6>5\cdot659/1000+1/13+1/14+1/15+1/16>10/3+47/200,$$
+由 AMGM 拆第一分子2及其余 +1，$8\cdot659^5<1000^5$。真实 q 分数<5/3，不可能每原固定强边>2/3。**六实际同下集不比名在 Δ≤15 必有原平衡对**，反序对偶，无上集嵌套前提，非锐阈。
+
+一般 t，实际辅助 block sizes b_j，每个固定 Hamilton Q 访问每个真实名字一次。若 D 个 strict descents，分 D+1 nondecreasing runs，每块在每 run 至多出现一个压缩段，且最多出现 min(b_j,D+1) 段。因此 $A\le\sum\min(b_j,D+1)-(D+1)$，
+$$A-D\le K-1+\max_{D\ge0}\left[\sum_j\min(b_j-1,D)-2D\right].$$
+亦可逐 D 与 L−2D 取小。两个最大 $c_j=b_j-1$ 吸收2D，剩余项≤其余 c 和；K≥3在 D=第三大 c 取到此辅助标量最大，K2 取 D0。故原固定路径逐实现分数≤$t+1-B_{(1)}-B_{(2)}-1_{K=1}$，两最大块（K1 时第二0）。不宣称每种块分割存在实现此上界的 path。若真 W 和 auxiliary cuts 联合平均 $E[B_{(1)}+B_{(2)}]+P(K=1)\ge(2t+4)/3$，固定全强 path 排除。对于 singleton 即实际存在平衡；非 singleton 仍仅平均路径条件。
+
+辅助 anchors p,q（只估同原 Q，可真词确定）占据块并集的条件期望
+$$C(p,q)=\sum_{j=1}^t[r_{\min(j,p),\max(j,p)}+r_{\min(j,q),\max(j,q)}-r_{\min(j,p,q),\max(j,p,q)}],$$
+r_ii=1；由两个真实 no-cut hull events 的包含排除。$P(K=1)=r_{1t}$。故平均 C+r1t≥(2t+4)/3 足够。若两个不交 ordered bands I=[u,v],J=[a,b]，条件下界也为 $|I|r_{uv}+|J|r_{ab}+r_{1t}$，因若各自无 cut 则块 union 包含这些不同名字；不要求两 band 位于不同块。真 rank ratio $r_{uv}\ge(g_u+N_u)/(g_v+N_u)$，每 stick 用 N_u≤N_i 后 telescope。
+
+**真实支持见证直径。** 对同严格下集 singleton i,j，真实上集 U_i、外部不比 O_i。若某真词 i cap 早于 j，其实际首上界见证 z∈U_i\U_j；两 cap 之间每名真不比 j，要么在 U_i\U_j，要么在 O_i∩O_j 且与 z 真不比（z<w 将 i<w，w<z 与真实外词冲突）。所以
+$$g_j-g_i\le D_{ij}=|U_i\setminus U_j|+\max_{z\in U_i\setminus U_j}|I_P(z)\cap O_i\cap O_j|.$$
+空差集不可能该方向 strict cap，取0；还可用 $|O_j|-(g_i-1)$。若 S(z) 为实际低于 z 的 selected roots，见证项≤min$(|O_i\cap O_j|,\Delta-t+|S(z)|)$，实际不可比计数。令 $D_*=\max D_{ij}$，每词 sorted a<b 有 $r_{ab}\ge(a+1)/(a+1+D_*)$。取最后 cap 仅作数值 anchor；最大两块+K1指示至少其块+1，且自身 r_tt=1。得到足够实际结构条件
+$$t-1\ge3D_*\sum_{a=1}^{t-1}1/(a+1+D_*).$$
+真上集相同 D*=0 当然 half。辅助 anchor 不更改原 pair/方向。此前较弱 t−4 条件不再需要。
+
+**双固定簇。** Partition selected actual roots 为两个固定非空组 s_j，总 t，组内用上述 D_j，组间 cap separation 任意、真词中可交织。每词各组最后 cap anchor，局部秩 a 的 global rank≥a，故组员共享本组块的概率≥(a+1)/(a+1+D_j)（最后成员1）。两组名字不同，union reservoir 至少这些命中数，anchor 即使同一块也不双计。足够
+$$\sum_{j=1}^2D_j\sum_{a=1}^{s_j-1}\frac1{a+1+D_j}\le(t-4)/3.$$
+若组中固定代表 c、各实际 U 与 U_c 双向差≤h、真实区分 witness 与两者剩余外不比交≤b，则 D_j≤2h+b，损失函数递增可替换。例十真极小根 X_1..5,Y_1..5，外部真实 A 五反链 ⊕ C 长 m链 ⊕ B 五反链；$U(X_i)=(A\setminus\{a_i\})\cup C\cup B$，$U(Y_i)=B\setminus\{b_i\}$，其余无新关系。十根同空下集且上集各异；X 组差1，O交空；Y 组差1、O交 A∪C 皆在 B 见证前，witness term0。两组 D=1，损失 $2\sum_{a=1}^4 1/(a+2)=19/10\le2$。实际宽恰10（两A名至多合5 Y；单 A 可合自身X及5Y；C任一仅合5Y；两B无根、单B仅自身Y），最大 Δ=15+m（Y名达，X/A各10、C/B各5）。故可在 Δ 任意大、实际宽固定及所有根上集不同的族使用，非声称其它对不平衡。全部新机制无具体源等级。
