@@ -5023,3 +5023,50 @@ Let Q be an actual out-star, b≥3, root q1 and b−1 leaves. In a no-balance po
 These are fixed full-poset comparison guards, with only the genuine actual graph deciding which theorem to invoke; no local exterior-word pair choice. The b4 out-star with width-two H and many omitted labels, and b3 out-fork with |H|≥3, are not claimed by the OR. The same statements reverse to the opposite empty side.
 
 The B=3 four-vector countercontrol from kx necessarily includes the zero vector, which is now genuinely retired by the independent radial/terminal-twig mechanism. Thus these two sufficient proofs are complementary on the actual graph, not just two alternative upper estimates.
+
+---
+
+### 1205la — arbitrary full-support terminal module after a forced stem
+
+Independently audited conditional theorem. This is a true parameter-independent rank sweep over a fixed actual module, not a conditional choice of pair. Retain the empty unique-cross soft model of 1205kw/kx/ky: actual D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, e∥u; Q is all remaining names incomparable to i,j, all above L and below u. Q≥2 has a unique actual minimum and a forced initial stem q1<...<qr (these are the first r actual internal ranks in every Q word, all below Q outside the stem). Under D9, kw gives Pr(i<q1)≤19/29<2/3. The exact early ideal rank propagation in ky then forces Pr(i<q_k)<1/3 for every stem rank if no balanced pair. Alternatively, the theorem below needs only the actual fixed comparison p=Pr(i<q_k)<1/3 with the stated full module supports, independent of degree or width.
+
+Take a nonempty set M⊆Q, of size m, such that EVERY x∈M has identical actual outside relations in Q: its actual lower set outside M is exactly the same initial stem prefix {q1,...,q_k}, and its actual upper set outside M is empty. In particular all other Q labels not in the prefix or M are incomparable with every M label. Assume every x∈M has full actual T support (M_x=T\U(x)=∅). Internal M order is arbitrary. All actual remaining support relations of the full poset are retained. Thus in the full poset each M label has common strict lower set outside M equal to L plus that prefix, and common strict upper set outside M equal to T+u, and i is incomparable to all M labels. No assumption that M is a chain, connected, or that its internal conjecture is already proved.
+
+#### 1. Exact true-law rank interpolation
+
+Use the coordinate representation of uniform full linear extensions by normalized uniform volume on the true order polytope. Condition on actual coordinates of all labels outside {i}∪M. Let l=max L (sentinel0 allowed), V=min(u coordinate, first T coordinate with sentinel1 when T empty), and h=coordinate of q_k. Then h∈[l,V) almost surely on positive-volume conditionings because q_k actually precedes M. The conditional i coordinate is uniform in [l,V]. The M region is exactly its actual internal order polytope scaled into [h,V], with volume (V−h)^m e(M)/m!, since all outside lower and upper relations are the actual common ones and i∥M. In particular its internal linear extension is uniform on all L(M), independent of these exterior coordinates, and conditional on its internal word its coordinate ranks are uniform order statistics. This is exact conditioning; the original exterior law includes both the i interval length and M volume and all other real supports.
+
+Write μ_x = E_M rank(x) for the true mean rank in the uniform internal linear-extension law (1-based). At fixed exterior coordinates, conditional E coordinate(x) = h+(V−h)μ_x/(m+1). Independence from i's uniform gives
+
+ Pr(i<x | exterior) = z+(1−z)μ_x/(m+1),  z=(h−l)/(V−l).
+
+Also Pr(i<q_k | exterior)=z. Averaging under the SAME original exterior law gives the exact joint rank interpolation
+
+ Pr(i<x)=p+(1−p) μ_x/(m+1),   p=Pr(i<q_k)<1/3.             (1)
+
+The internal relative probabilities for any two M names are likewise exactly those of uniform L(M) in the original P. Endpoint null intervals are excluded by the true positive conditioned volume.
+
+#### 2. Width-free true strong rank sweep
+
+If M itself has a balanced pair, its actual global probabilities are identical and we are done. Otherwise every pair of its labels has a strong directed orientation (including comparable pairs). These orientations form a total transitive order x1,...,xm. Indeed any directed triangle would have three individual event probabilities >2/3, but its three cyclic events have sum at most2 in each literal total word, impossible. A tournament without directed triangles is transitive. This is the actual global strong order on fixed names, not a choice dependent on exterior coordinates.
+
+For the first and last labels, linearity of ranks gives
+ μ_{x1}=1+Σ_{z≠x1} Pr_M(z<x1) ≤ (m+2)/3,
+ μ_{xm}=1+Σ_{z≠xm} Pr_M(z<xm) ≥ (2m+1)/3.
+(Strict when m>1; weak stated for m=1 too.)
+
+For m≥2 and adjacent x,y in that fixed strong order, every other z lies either before both or after both in the strong order. Consequently Pr_M(z<x), Pr_M(z<y) are both in [0,1/3) or both in (2/3,1], so their absolute difference is ≤1/3. The mutual two terms in their rank difference contribute 2Pr_M(x<y)−1, of absolute value at most1. Therefore
+
+ |μ_y−μ_x| ≤ 1+(m−2)/3 = (m+1)/3.                        (2)
+
+No monotonicity of the expected ranks themselves is needed. This inequality is for consecutive ACTUAL strong ranks in one fixed full distribution.
+
+By (1), first comparison f_1=Pr(i<x1)≤p+(1−p)(m+2)/(3(m+1))<2/3: the RHS increases in p, at p=1/3 it is ≤2/3 for every m≥1, and p<1/3 makes it strict. The last comparison f_m≥p+(1−p)(2m+1)/(3(m+1))≥1/2>1/3. For m≥2, (1)-(2) give every consecutive jump |f_{j+1}−f_j|≤(1−p)/3≤1/3. If none lies in the closed interval [1/3,2/3], first f<1/3 and last f>2/3, requiring a consecutive jump strictly exceeding 1/3, contradiction. For m=1 the first and final conditions already force its f in the balanced interval. Thus a fixed actual balanced pair (either within M or between i and a fixed M label) exists. This proof invokes no assumption about an internal balanced-pair theorem.
+
+#### 3. Meaning and scope
+
+This extends the earlier single terminal twig identity in ky (m=1), and any terminal chain branch, to arbitrary genuine terminal modules with nonchain internal order. For instance a forced initial Q stem can have several mutually incomparable residual components, and if one component has full support of all T and all its labels follow the entire stem, it is exactly such an M. No restriction is placed on the other components or their partial T supports. This supplies a structural alternative to omission packing: in a hypothetical no-balance empty soft poset, each such residual component must contain at least one genuine omitted T name. This statement is conditional on a true common outside support module, not just a common physical cap in a single exterior word. No new source count, no blanket empty Q closure.
+
+#### 4. Small partial-support genuine module reduction
+
+Even if an actual terminal module M has a common partial T support rather than full T support, all its labels still have identical full outside strict lower and upper sets. Conditional on exterior coordinates, their common interval can have a different upper cap from i, but uniform internal linear extensions of M are still the exact global internal law. In the present D9 soft model |M|≤6. If M is not a chain, it necessarily has a balanced pair, with the following short reduction to already established width-two theorem (Linial): if its width is two use that theorem. If its width is at least three, choose an actual maximum antichain A inside M. There are at most three exterior names z∈M\A, each comparable to at least one A label by maximality and of one true polarity (below some A labels or above some, never both by transitivity). Give each a bit b_z(x), for x∈A: 1 if z is lower and supports x, or if z is upper and does not support x; otherwise 0. If no balanced pair, the sharp global rotation theorem 1205ai implies that every fixed strong i→j in A requires at least two such bits to change 0→1, because their count is precisely |D_M(j)\D_M(i)|+|U_M(i)\U_M(j)|. The no-balance directions on A form a transitive total order; any interior member of three consecutive labels must have at least two bits 1 from the incoming strong edge and at least two bits 0 for the outgoing edge. This needs at least four exterior names, contradicting the true bound three. Thus any nonchain small genuine common-support M has a balanced pair and transfers to full P. This applies to arbitrary common partial T support; the remaining issue for partial-support genuine M reduces to actual chains, not arbitrary nonchain shapes. It uses no width-five classification.
