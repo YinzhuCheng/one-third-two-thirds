@@ -4562,3 +4562,58 @@ q_max≤q, M_sum≤2Σ_{j=1}^r [f(r−j)−1]
 the last equivalent to 2(q−2)(q−3)≥0. Thus the fixed B pair exists, contradiction. Since 2q+1=5·2^{r−2}+1=f(r), induction complete.
 
 Everything is in the original full P, including recursive subgroup conclusions. This is an actual parameter-complement theorem: large antichain with small private row slack cannot avoid balance because repeated support omissions force a smaller-slack actual subgroup, which feeds the real weighted rank-gap capacity. For arbitrary large r use the separate exact omission-spectrum/ρ-index bound of1869/1871, whose total missing incidence ≤w·r by private row slack alone. Neither bound claims a universal finite-poset proof or resolves unsatisfied width/degree regimes.
+
+---
+
+## 1890 — universal pruning of cap-increment cuts and two-cut all-pair bound
+
+General form of1889 local numerical cut adjustment, for q fixed true mutually incomparable free prefix labels and actual integer cap bound 1≤a_i≤A. Independently of actual name order, absolute pair-margin sum from1865 is M=Σ_{i<j}(1−h_i/h_j) for the sorted numeric caps. Write each unit cap increase r−1→r at cut k_r∈{1,...,q−1}; chronological k_r nondecreasing, crossing ratio multiplier f=(r+k_r−1)/(r+k_r). If some initial/final cap levels absent, append missing low increments at cut1 and high increments at cut q−1 as a *numerical upper envelope*: existing ratio factors unchanged, new factors≤1 decrease crossing ratios and increase M. Thus for universal upper bounds can take all r=2..A (unless A1 trivial). No actual illegal marks or virtual donors are created; only a scalar maximization relaxation.
+
+Exact cut move r from k to k+1 (preserving nondecreasing positions) is
+Δ_right=[(r+k−L)R−(r+k+1)L]/[(r+k)(r+k+1)],
+where L=sum of ratios left→middle and R=sum middle→right with just moved increment omitted, as proven1889. All other unit factors unchanged. This permits structural rather than profile-by-profile max pruning.
+
+**Low-cut exclusion.** If 2(q−k−1)≥ k(A+k+1), all increments currently at k can be moved to k+1 (take the last such increment in rank order) without reducing M, provided no increments below k remaining if pruning recursively from left. In fact L≤k, and all future cuts≥k+1 after selected move, so R≥(q−k−1)(r+k+1)/(A+k+1), by taking product of all remaining possible unit factors at smallest allowed later cut. Numerator≥rR−k(r+k+1), nonnegative since r≥2 and stated sufficient inequality. Thus prune consecutive low cuts starting k1 to some minimal retained cut ℓ.
+
+**High-cut exclusion after low pruning.** To move all increments at k+1 left to k (take first such increment, preserve order), analyze reverse right move. With all remaining earlier cuts≥ℓ, L≥k∏_{s=2}^{r−1}(s+ℓ−1)/(s+ℓ)=k(ℓ+1)/(r+ℓ−1); R≤q−k−1. Thus Δ_right≤0 if
+k(ℓ+1)/(A+ℓ−1) ≥ (q−k−1)(A+k)/(A+q),
+because left side decreases in r and right side increases in r, sufficient at r=A. Prune consecutive high cuts until some maximal retained position u. Both pruning rules are analytic parameter inequalities on q,A,ℓ,k, not evaluating actual cap profiles.
+
+If u=ℓ, then all unit increments concentrate at one cut k, exact upper M=k(q−k)(1−(1+k)/(A+k)).
+If u=ℓ+1 with k=ℓ, let p initial unit increments use k, remaining A−1−p use k+1. Numerical h levels up to common scale: k low=1, one middle=(p+k+1)/(k+1), q−k−1 high=middle·(A+k+1)/(p+k+2). Set R=q−k−1 and t=p+k+1 ∈[k+1,A+k]. Exact all-pair sum
+M(t)=k+ kR+R − kR(k+1)/(A+k+1) − R/(A+k+1)
+      − [k(k+1)+kR(k+1)/(A+k+1)]/t − [R/(A+k+1)] t.
+For R>0, convex AMGM on positive t-term + reciprocal term gives continuous maximum upper C−2√(αβ), with C the displayed constant, α the reciprocal coefficient, β linear coefficient. If stationary t exceeds actual interval, endpoint bound sharper. This is a single analytic formula, no per-breakpoint sign table. For q6,A5 pruning yields k2/3 and exactly1889 inequality.
+
+Use in genuine poset proof as1888/89: choose all pairs of fixed equal-lower actual probes, under no balanced pair orient by their global strong total order; every true residual word has that fixed score ≤(3M−q(q−1)/2)/2. If structural upper M≤q(q−1)/6, whole same-law contradiction. Degree Δ gives A≤Δ−q+2. This yields further complementary degree/probe-count gates when cuts prune to at most two positions. For wider cut sets combine with1888 logarithmic Jensen or other true rank inequalities. The cut moves here are numerical envelope identities, not actual cap replacements in source fibers. No new source or novelty claim.
+
+---
+
+## Two-sided true private-row-slack recurrence (sharper asymmetric parameter theorem)
+
+Let B fixed actual antichain in any finite P. Use true partial lower/upper support sets of1863. Suppose each B name omits at most a actual lower partial supports and at most b actual upper partial supports (nonnegative integers). These are separate real row parameters, no degree bound required. We give a recursively defined sufficient integer threshold f(a,b) for a **balanced pair inside B in the full original law**, not claimed optimal.
+
+Set f(0,0)=f(1,0)=f(0,1)=2. For other nonnegative a,b define, from already-defined smaller total slack parameters,
+q_L = f(a−1,b)−1 if a>0, else0;
+q_U = f(a,b−1)−1 if b>0, else0;
+Q=q_L+q_U, q=max(q_L,q_U),
+M = Σ_{j=1}^a (f(a−j,b)−1)+Σ_{j=1}^b(f(a,b−j)−1).
+Choose f(a,b) to be the smallest integer w≥2 with w>Q and, writing c=(w−1)/3, either c≥Q, or c<Q and
+(w−q)c+(w−Q)c²/(Q−c) ≥ M.
+Such an integer exists since eventually c≥Q. This is an explicit scalar recurrence, not scanning any poset geometry. Conditions remain satisfied for higher w: in c<Q region c and positive coefficients w−q,w−Q increase, and c²/(Q−c) increases; beyond it c≥Q suffices. Symmetric in exchanging a,b.
+
+Proof induction. a=b0 means true equal complete D/U supports, actual pair1/2. If a=1,b=0 all full upper supports identical and each lower missing row size≤1; any two rows differ by at most one exclusive actual predecessor EACH direction, actual dual almost-twin rotation gives balance. Similarly a=0,b=1. Those are genuine full-extension injections, not induced-law rank estimates.
+
+For other a,b, suppose no balanced pair among actual B. If a genuine subgroup T omits a fixed set of j distinct lower partial support labels of B, these names become neutral to T, hence the private lower row slack in T is≤a−j; private upper slack≤b (other columns can become constant, none new). All other original B names neutral to T, so no additional support labels. The theorem for T is in ORIGINAL P, thus inductive no-balance forces |T|≤f(a−j,b)−1. Same for j real upper columns with upper slack decreased. Hence every true lower missing multiplicity≤q_L, upper≤q_U, and every true top-j lower rank-gap missing count n_j≤f(a−j,b)−1 (zero when j>a, or if a common support appears), dual. These are structural actual incidence bounds on any real support order chart.
+
+If w>Q, actual endpoint extremes have a common supported B name (at most q_L miss active lower, q_U active upper), so every genuine insertion window contains positive intersection. Apply original true rank-gap capacities1873 and joint identity1874: total extension odds expectation Cbar=EΣ_x[(ℓmax−ℓ_x)+(t_x−tmin)]/w_x satisfies
+M ≥ (w−q) Cbar+(w−Q) Cbar²/(Q−Cbar),
+with Cbar<Q unless Q=0 (then Cbar=0). Indeed maximum actual #positive extensions≤Q, largest actual n_j≤q, and sum of rank-gap missing multiplicity bounds ≤M; 1874 uses only these upper bounds, so the same convex Jensen certificate holds. (Increasing Q or q weakens RHS, so using inductive upper bounds is legitimate.) Thus if c≥Q then automatically Cbar≤c; otherwise the displayed recurrence condition and increasing RHS force Cbar≤c. The fixed actual majority-path margin sum≤Cbar/2 by1873 therefore gives an original B pair with both probabilities≥1/3, contradiction. This completes induction.
+
+Illustrative exact small integer evaluations of the sufficient recurrence:
+f(2,0)=3 (q=Q=1,M=2,w3,c2/3; RHS=4≥2);
+f(3,0)=4 (q=Q=2,M=4,w4,c1; RHS=4);
+f(1,1)=4 (q_L=q_U=1,M=2,w4,c1; RHS=5; w3 RHS5/3 only);
+f(2,1)=7 (q_L=3,q_U=2,M=6; w6 c5/3 gives RHS35/6<6, w7 c2 RHS32/3≥6);
+f(2,2)=13 (q_L=q_U=6,M=16,w13,c4 RHS30≥16).
+These are evaluations of the theorem's scalar formula, not claims of optimal actual thresholds. In symmetric total-slack regimes use 1875 or 1871 if stronger. In asymmetric true supports (one side common or sparse) the two-sided recurrence can be substantially stronger. No whole D9 or new scope count is asserted.
