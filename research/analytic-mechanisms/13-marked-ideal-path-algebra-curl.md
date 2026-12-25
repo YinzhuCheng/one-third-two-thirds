@@ -458,3 +458,38 @@ There is a unique actual exterior word, u=20,p=0, k_i=1,...,8,30,30. Our root-sp
 
 Also section III's whole-ten vertex pricing gives Σα_i²<8·9/100+2·37/100=146/100, endpoint term≤122/100, total <268/100<3=(10−1)/3. Both mechanisms absorb the two large tails. The uniform maximum-root square bound, by contrast, already has nine edge charges 9·31/85>3 before endpoints, and the older full-union s=60 bound is also worse. This is a concrete true graph/heterogeneous moment example, not an assertion that no more elementary individual pair argument might also work on this poset. Scaling rank lengths increases Δ while width fixed; no new D9 coverage count.
 
+
+
+## Common interval residual: exact near-mirror, near-equal-width formula and true all-root Gamma second-order rank estimates
+This strengthens 1205gb III–IV under genuine pair rank-width conditions; not a D9 net claim. Original selected t roots an actual antichain, real exterior word and actual common interval [L,U] of positive rank u≥3 (can be full common intersection or any actually shared inner interval with endpoints fixed by the word; no local pair choice of core). Conditional true root coordinates independent uniforms on actual intervals, original exterior Gamma law weighted by full ∏V_i, as 1205gb. Write W=U−L, left/right protrusion raw lengths A_i,B_i≥0, raw total tail T_i=A_i+B_i, signed imbalance D_i=A_i−B_i, window length V_i=W+T_i; normalized g_i=D_i/V_i. Let ΔT=T_i−T_j, ΔD=D_i−D_j, and h(x)=x|x|. For fixed pair i→j, actual comparison skew m=g_i−g_j+R_ij.
+
+### Exact formula
+From gb,
+V_iV_j R_ij=B_i A_j−A_i B_j+F(A_i,A_j)−F(B_i,B_j), F(a,b)=min(a,b)(a−b).
+Identity F(a,b)=(a²−b²−h(a−b))/2. Also B_iA_j−A_iB_j=(T_iD_j−D_iT_j)/2. Substitute and collect:
+V_i V_j R_ij=(ΔT)(D_i+D_j)/2−[h((ΔT+ΔD)/2)−h((ΔT−ΔD)/2)]/2.
+The bracket Ψ has exact two branches:
+- |ΔT|≥|ΔD|: Ψ=|ΔT| ΔD (both h arguments have same sign).
+- |ΔT|≤|ΔD|: Ψ=sgn(ΔD)(ΔT²+ΔD²)/2 (opposite signs; equality agrees).
+Hence |Ψ|≤max(|ΔT|,|ΔD|)|ΔD|≤|ΔT||ΔD|+(ΔD)². In particular
+2V_iV_j |R_ij|≤|ΔT|(|D_i|+|D_j|+|ΔD|)+(ΔD)².           (1)
+If actual raw widths equal T_i=T_j (a pointwise identity, not inferred from equal ranks), V same and exact R_ij=−ΔD|ΔD|/(4V²)=−(g_i−g_j)|g_i−g_j|/4. This is truly quadratic in near-mirror endpoint skew difference. More generally if actual widths differ little and individual mirror imbalances little, (1) is quadratic in those parameters. Ordinary equal rank cap lengths do NOT guarantee equal actual raw Gamma widths; the following true estimates address that distinction.
+
+### Entire true all-root tilt as finite positive shape mixture
+Fix genuine exterior word. Its raw elementary gaps G_h independent Gamma with unit shapes (or grouped known positive integer shapes); each V_l=Σ_{h in actual long interval l} G_h. The full actual restoration factor ∏_{l=1}^t V_l is a polynomial with nonnegative coefficients, homogeneous degree t. Expand as sum of monomials ∏ G_h^{ν_h}, |ν|=t. Conditional density therefore exactly a positive mixture of independent Gamma vectors with shapes original+ν_h, same unit scale. This uses all selected labels simultaneously and no independence after mixing. Zero shape degenerate gaps can be removed. In each independent component, sums on disjoint actual gap sets are independent, in particular W independent of all tails. Its shape≥u, so E W^{-2}≤1/((u−1)(u−2)).
+
+For given pair, let n_i/n_j be total elementary tail ranks, a_i/a_j the signed left-minus-right tail rank differences. Each D_i is signed ±1 sum of actual tail gaps. ΔT and ΔD are signed sums with coefficients in {−1,0,1}: because both windows use same common inner interval, any overlapping tail gap has the same left/right sign, so no coefficient ±2. Therefore in any mixture component, means/variances satisfy
+E D_i² ≤ M_i=(|a_i|+t)²+n_i+t,
+E D_j² ≤ M_j=(|a_j|+t)²+n_j+t,
+E (ΔT)² ≤ M_T=(|n_i−n_j|+t)²+n_i+n_j+t,
+E (ΔD)² ≤ M_D=(|a_i−a_j|+t)²+n_i+n_j+t.
+The original means are those rank sums; total shape shift t changes a signed mean by at most t, and total variance (sum squared coefficients times new shapes) increases by at most t. These bounds are uniform over mixture components. By (1), V_iV_j≥W², independence of W and tails componentwise, then Cauchy-Schwarz componentwise and averaging the true positive mixture:
+E_true |R_ij| ≤ [sqrt(M_T)(sqrt(M_i)+sqrt(M_j)+sqrt(M_D))+M_D]/[2(u−1)(u−2)].
+This holds for each fixed pair uniformly, not an adaptive pair selection. For the potential, total V_i is sum of independent Gamma core+tails in each component; expectation of each tail fraction equals its shape fraction, hence
+|E_true g_i| ≤ (|a_i|+t)/(u+n_i).
+The product tilt need not preserve exact mirror zero, but this controls signed mean more tightly than sqrt(second moment). Original fixed weighted graph sums telescope g with true incidence coefficients as in gb; use these bounds per actual word and same true word weights.
+
+### Asymptotic significance and actual scope
+If t fixed and u,n_i,n_j are of order N (common core rank at least cN, total tails at most C N), while rank differences |n_i−n_j|, |a_i|,|a_j| remain bounded, the fixed pair residual E|R_ij|=O(N^{-1}) and |E g_i|=O(N^{-1}). This gives genuinely second-order expected near-mirror/near-equal-width cancellation under actual Gamma fluctuations (each normalized raw fluctuation of order N^{-1/2}); it is stronger than blindly applying E|g|=O(N^{-1/2}) in gb for that pair. The full common intersection necessarily has at least one root with zero left protrusion and one with zero right protrusion, so one must not assert all roots have balanced large protrusions relative to the FULL intersection. Choose any genuinely shared inner interval if seeking this bound for all, or apply only to fixed pairs satisfying the stated ranks. Equal raw lengths across distinct windows are generally not guaranteed by equal ranks. No universal large-Δ or new D9 count claim; this is a precise cross-parameter moment/geometry identity.
+Concrete shared INNER-core family (nonidentical profiles): take E a true chain of 6N−1 labels (sentinels0,6N), fix inner interval ranks [2N,4N]. For t fixed roots and distinct bounded integers s_i, assign actual caps [N−s_i,5N−s_i] (N>max|s_i|). Every interval contains inner core rank2N, has equal total tail rank2N and signed imbalance2s_i, all actual profiles distinct and mutually incomparable; selected misses 4N−1 actual chain labels plus t−1 roots, max degree4N+t−2, width t+1. Thus this true family has O(N^-1) expected residual and signed potential bounds on every fixed pair, without claiming equal raw widths. This explicit family is a demonstration of the near-mirror second-order scale, not a claim no simpler support-overlap theorem applies.
+
