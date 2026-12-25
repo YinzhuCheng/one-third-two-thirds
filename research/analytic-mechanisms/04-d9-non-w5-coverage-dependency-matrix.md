@@ -7666,3 +7666,103 @@ The earlier Z1 sign argument suffices to close C2, but to justify its stated qua
 
 
 Independent extra-d high-C verification: the exact L,R formula follows from the four genuine first/tail x,c statuses; independently reconstructing all short fixed base d,w,z insertion-count identities and the analogous w-initial d,z identities found zero discrepancies. Signs bear the analytic quadratic and disjoint row inequalities, not a profile replay. The common reserve (1008,2650,3975,5300) strictly exceeds the extra-d aggregate upper debt (20,0,3368,3401). No donor paid twice, and no source count from a partial guard alone.
+
+
+---
+
+# Entire 1252 case2_3: 50/50 original controls retired; source1252 274/274 complete
+
+Root and independent whole original mathematical OR and exact literal source certification complete. The new proof uses exactly the same original fixed weighted five-edge price in every genuine exterior word: J=10Syx+11Sxc+8Scd+8Sdw+6Swz. No comparison or weight is selected according to the physical cap order. The true labeled graph x,y<z,y<w,d, actual unique zero c with D(c)={a,b}, actual y-only C minimum d with D(d)={a,b,y}, true original a restoration 2+min(r_c,r_d), genuine remaining C'' word and all upper deadlines are preserved. The old conditional local 18-control proof and the two NEON4 local submissions are not independently counted. New source controls are the full original case2_3, distinct from the previously accepted 224 controls in case2_1,2_2,2_4,2_5,10_5.
+
+Exact source membership: six named labels0=x,1=y,2=z,3=w,4=c,5=d. Independently generated every six-name order satisfying x<z,y<z,y<w,y<d; total108; exact equality with the 106 distinct ordinary member keys and the separate two literal unmerged 104532,105432. 48 ordinary controls across original parts0,1,2=20+20+8, each group's complete literal keys:
+
+- 0:0: 102345, 103245, 130245, 012345, 013245
+- 0:1: 102354, 103254, 130254, 012354, 013254
+- 0:2: 102435, 012435
+- 0:3: 102453, 012453
+- 0:4: 102534, 103524, 130524, 012534, 013524
+- 0:5: 102543, 012543
+- 0:6: 103425, 130425, 013425
+- 0:7: 103452, 130452, 013452
+- 0:8: 103542, 130542, 013542
+- 0:9: 104235, 014235
+- 0:10: 104253, 014253
+- 0:11: 104325, 134025, 014325
+- 0:12: 104352, 134052, 014352
+- 0:13: 104523, 014523
+- 0:14: 105234, 105324, 135024, 015234, 015324
+- 0:15: 105243, 015243
+- 0:16: 105342, 135042, 015342
+- 0:17: 105423, 015423
+- 0:18: 134502
+- 0:19: 135402
+- 1:0: 140235, 041235
+- 1:1: 140253, 041253
+- 1:2: 140325, 143025, 041325
+- 1:3: 140352, 143052, 041352
+- 1:4: 140523, 041523
+- 1:5: 140532
+- 1:6: 143502
+- 1:7: 145023
+- 1:8: 145032, 145302
+- 1:9: 150234, 150324, 153024
+- 1:10: 150243
+- 1:11: 150342, 153042
+- 1:12: 150423
+- 1:13: 150432
+- 1:14: 153402
+- 1:15: 154023
+- 1:16: 154032, 154302
+- 1:17: 401235, 410235
+- 1:18: 401253, 410253
+- 1:19: 401325, 410325, 413025
+- 2:0: 401352, 410352, 413052
+- 2:1: 401523, 410523
+- 2:2: 401532, 410532, 413502
+- 2:3: 415023
+- 2:4: 415032, 415302
+- 2:5: 014532
+- 2:6: 015432
+- 2:7: 041532
+
+Thus exact net+50, whole source1252 strict **274/274 (100%)**. No inference about other unmapped historical dependency controls or width-four/W5 completion.
+
+## Independent complete same-price mathematical OR
+
+# Independent audit 1922/1923 and full case2_3 mathematical OR (1897)
+
+Independent reviewer of 0359 small-C extra-d proofs. Original 1252 case2_3 actual family and fixed J=10S_yx+11S_xc+8S_cd+8S_dw+6S_wz; true a,b entrance, six tracked actual x,y<z,y<w,d, c genuine zero C-minimum D(c)={a,b}, d genuine y-only C-minimum D(d)={a,b,y}; C″ genuine exterior word with all exterior support constraints retained as actual upper caps. a restoration 2+min(r_c,r_d), each actual literal slot assignment/within-slot order counted once. All quantities below are signed unnormalized integer totals of the same fixed J, not changes of local price or induced law. Actual X=Kx,C=Kc,D=Kd,W=Kw,Z=Kz, Ky=0 for the added-d proof; X,C>0,W≥1,X≤Z, bounds X,C,W≤4,D,Z≤5. Fix actual extra d slot t>C. C<d literally, and J=u−30+30I(y<x)+33I(x<c), u=−4+8S_dw+6S_wz. Thus when x tail J=u+33I(x<c).
+
+## 1. Independent 1922 true X-cap monotonicity audit: PASS
+For any newly available x slot s>C, c<x forced so J=u. Fix actual literal d,x,z order and numeric slots, x<z, zslot≥s. w-initial c-first prefix y,w,c with y<w gives total a weight9; c tail has 4C positions with no tie because d,x,z all beyond C. Mandatory negative −14(9+4C). For w in slot k≤C, it is before all d,x,z, u−14, c-first weight5 and c-tail weight3(C+1) including actual w/c tie: −14(8+3C) per k. At least k1 exists since W≥1. For w slot k>C, c weight5+3C, positive only d<w<z; at most W−t+1 base eligible slots when W≥t plus at most one extra placement after x between d,z (x<z actual; ties preserve literal order). With t>C, positive debt ≤10(5+3C)(W−C+1): C1 ≤320 paid by −14·13−14·11=−336; C2 ≤330 paid by −14·17−14·14=−434. No debt if W<t. This counts genuine w placements, not a changed weight.
+For C2 the only other new x slot is s2, t≥3. Independently count c positions before/after x for each base d,x,z and w status. w first: if j=zslot>2, c slots 3 total/1 after x, price −162; j2 four/two, −86. w slot1: j>2 four/one, −139; j2 five/two, −82. w slot2 and j>2 two literal w/x tie orders give −139 and −40; if j2, three actual w placements before/between/after original x<z give −82,17,−343 (the last has u−32). All follow exact c-first weights9 or5, c-tail weights4 or3, with u as stated; tie rank counts verified.
+For k=wslot≥3,j>2, c three slots, one after x, price14u+99. Positive only d<w<z, +239, at most two such w positions since t≥3,W≤4 and x before d. If positive occurs, immediately before d at its own slot is genuine w<d,w<z donor −97, so upper381, paid by existing w-first+k1+k2 sum−480 when W≥3. For j2, z before d, score17u+198; only after-d w +62 at most two, genuine w immediately before d −346 pays. If W≤2 no k≥3 debt. Thus every extra x-slot contribution nonpositive, including s2 for C2. Reducing X to1 increases total fixed-t score; all weights/outer caps preserved, all d,x,z base orders counted exactly once. No numerical per-cap inference.
+
+## 2. Independent 1923 base formulas and row monotonicity: PASS
+At X1, use exact d,w,z-tail base insertion formula independently derived in 1895. For w,z tail slots k,j, B=C+I_k+I_j, I_a=1[k=1,w<z], h=a=1, L=1+I_a, R=B+I_a(C+I_j). No extra x-after-d tie since t≥2. Exact sum u(26+11B)+93+243B+I_a[u(8+3B)+99(C+I_j)]. Thus P_B=353(1+B),N_B=−271+89B,Q_B=−115+155B,R_B=−739−109B for u10,−14,−8,−32 respectively. When k1,w<z, d later, special add −112−42B+99(C+I_j). Other true status totals: both w,z first −779−6C (1890/1896), w-first and z at j gives −332+211(C+I_j) per d/z literal order (substitute h=a=1 in exact 1896 w-first formula); z-first,w at k gives −623−140(C+I_k) if k<t, 49+100(C+I_k) if k>t, both if tie. All true first-slot weights match earlier independent formulas: x/c first contribution for d,w,z tail =18u+93, x first/c tail=8(u+18)B, x tail/c first=5u per x insertion, x/c tail=3u per pair plus99 when x<c. No slots omitted.
+
+W reduction: for k<t, C1 k1/j1 tie −1110 and k1/j>1 −190; all other N/R values negative. C2 k1/j1 tie −1073, j2 +102, j≥3 −44, so row already negative from j1; k2 j1 −1175, j2 tie 85−1175,j≥3 −4; other k<t N/R negative. z-first terms negative. For k>t only positive P/Q and z-first positive, so maximum cumulative W on 1..4 attained W1 or W4; row k=t unrestricted. For W1, base both-initial+z-first −1542−146C; j1 row −1268+248C; j2≤C possible C2 row403; j>C row −668+357C with one extra at j=t. Gives W1 upper −2708 (C1),−2019(C2), exactly as author.
+
+W4, Z reduction: j<t rows negative by actual slots. j1 first+k1 sums−1020 (C1),−772(C2); possible positive later-w at most(5−t)Q_{C+1} ≤585/700. C2 j2<t first+k1+k2 tie sum−687, at most700 future positive from k≥t, additionally genuine negative k=t,w<d coefficient R_3=−1066 if t≤4 (else no positive). C1 1<j<t sum first+k1 −311, later-w ≤80. C2 C<j<t first+k1+k2=42, later-w ≤195, actual k=j tie N_2+R_2=−1050. Thus pre-t decrease.
+Post-t j>t, fixed prefix contribution through k=t is B_t=A+B+(C−1)N_e+(t−C−1)N+P+N with A=−332+211C,B=−336+146C, N_e=N_{C+1}. For C1 B_t=213−182(t−2), positive t≤3; C2 B_t=1008−93(t−3), positive t≤4. Remaining k>t positive. C1/t4 exceptional post-t j5 B_t−151 and no further positive; j=t row also negative because earlier row terms duplicate and six tie orders sum P+2N+2Q+R=−426. t5 has no post-t. Thus max cumulative Z at 1 or5, all actual multiplicities accounted including t4/5 boundaries.
+
+At W4,Z5, later slot counts K=4−C,r=t−C,s=K−r+1: independent weak-slot summation gives six counts s(s+3)/2, r(s+1),r(r+1)/2,s(s+1)/2,rs,r(r+1)/2 for dwz,wdz,wzd,dzw,zdw,zwd. Under r→r+1, difference (s+1)(N−P)+(r+1)(R−Q)<0. Boundary r=K→K+1: first,fourth,fifth vanish (2,1,K); second loses K gained by third, sixth unchanged; score difference−2P−(K+1)Q<0. Earlier-slot blocks unchanged except z-first and early-z/late-w transitions replace positive after-d by negative before-d or lose positive final tie, decreasing; c/w early special unaffected by d moving through late slots. Thus max t=C+1. At W4,Z1 exact same monotonic (early j1, late-w replace Q_e by R_e and lose final positive tie); certified endpoint blocks:
+ C1: −785+90−1219−1110−372=−3396.
+ C2: −791+301−2491−(1073+1175)−366=−5595.
+Both quantitative, not just sign.
+
+At the sole W4,Z5,t=C+1 capacity endpoint, independently substituted all seven common blocks from 1923 symbolic formula:
+ C1: −785,−515,−1219,−1110,−950,−372,4956, total +5.
+ C2: −791,962,−2491,−3236,−192,−732,4941, total −1539.
+These blocks are both initial, w-first/z-tail, z-first/w-tail, early both, early-w/late-z, late-w/early-z, late both, based on true ordered-slot counts; disjoint and exhaustive. The row monotonic proof supplies full bound, not testing native cap profiles. C1 at most D−C≤4 extra d slots contributes ≤20; C2 every slot negative. Same original common d-tail reserve≥1008 at m1 from signed 1437pk safely pays the 20 addition, no shared donor. Therefore 1922/1923 independent mathematical FULL PASS under their exact guard.
+
+## 3. Whole true case2_3 mathematical OR (source count separate)
+Each fixed actual C″ word obeys min(K_x,K_y,K_c)=0. If C″ empty all genuine caps zero. Otherwise first true C″ name cannot have an actual C″ predecessor (first of its true LE). It cannot be an additional zero C-minimum by unique c guard. Hence it has some tracked B/c/d predecessor. If B support is z or w, transitivity gives x or y predecessor; if d, actual y<d also gives y predecessor; c itself yields Kc0. Thus some x,y,c is below the first C″ name, and its latest permitted slot is0. This is actual support logic, not cap-chart selection. Also actual Kx≤4,Kw≤4,Kz≤5,Kc≤4,Kd≤5 and Kx,Ky≤Kz,Ky≤Kw,Kd come from original true incomparabilities and tracked relations, already source-audited. C″ no true predecessor of marked B/c/d by their actual root/support properties. Fixed actual J remains the five original assumed strong edges, chart-independent.
+- If X=Kx=0: 1890–1893 strict original signed total all caps, both y first and y tail. No reserve shared with other guards.
+- If X>0 and C=Kc=0: 1437pc full c-initial proof all x/y statuses; same prefix/path price and original weight.
+- Else X,C>0 implies Ky=0. Split d-initial vs d-tail. In d-initial block, c-initial status is exactly the signed 1437pc proof with C=D=0 (y=0, x arbitrary); c-tail/d-initial entire status signed 1437pd. Both disjoint; no d-initial reserve borrowed.
+- d-tail block: if D=0, empty. If D>0, common effective m=min(C,D)∈{1,2,3,4}. The common-cap model (both c,d latest slot m, all else unchanged) has true unnormalized d-tail joint reserve at least 1008,2650,3975,5300 respectively by independently audited full actual OR 1437pk. These reserves concern c-initial plus c-tail, x/w status complete, and not d-initial words. If C=D this proves block. If C>D, every additional genuine c slot >D has strictly negative contribution to d-tail by 1894 (all x,w,z statuses, no c-initial donor reused) so common reserve retained. If C<D, additional d slots >C include all own true c/x/w/z statuses: C1/2 handled 1922/1923 (above) with debts≤20 or negative; C3/4 handled 1895/1896, debts≤3368 or3401. All below respective true common reserves, i.e. 20<1008, negative<2650,3368<3975,3401<5300. Thus same signed block strictly negative with no repeated payment. Whole W=0 already covered 1437pf if desired; C≤2 extra-d proof restricted W≥1 (and C≥3 proof works even W=0), so when X,C>0 and W=0 cite signed pf and avoid donor overlap.
+
+These branches cover every actual exterior word, not merely every synthetic cap order, and prove strict original J<0 on its restored literal words. Summing same J with true original C″ word counts yields strict global original E[J]<0. Under no balanced pair original directions require each of five fixed S edges positive, contradiction. This proves actual family case2_3 conditional on its genuine source guard. Old source denominator (50 groups = 48 merged+2 exceptions, 108 actual charts) is curator's separate exact membership audit; do not retire groups solely from this mathematical OR without full source/identity check. No historical grade or counts changed by this note.
+
+All exact original source IDs independently reconciled as stated above. This final accepted whole-source result supersedes the earlier local variable-price evidence. The original width4 mathematical coverage was already accepted; this is a strict paperization upgrade, not a new number of posets. No historical-key aggregation or width-five claim.
