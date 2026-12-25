@@ -3336,3 +3336,53 @@ Empty lower support contributes zero. Similarly for actual filters J⊆K the upp
 For two designated modules, E_* as above, pointwise E_* max(ℓ_i,ℓ_j)≤Σ_h d_h ℓ_h/w_h: choose an actual witnessing label achieving the maximum and use all modules containing that support (their ℓ_h no smaller, w_h≤1). Likewise upper deficits. Thus E_actual[(1−w_i)+(1−w_j)]≤2S/E_*. Given actual outside coordinates and designated chain sizes d,e, couple a fixed rank pair to independent same-[0,1] order statistics X,Y. Their coordinate shifts are at most their two deficits, so the comparison changes only if |X−Y|≤sum of deficits. Densities ≤d,e imply conditional error≤2min(d,e) times that sum. Therefore for a fixed common-window comparison probability p0,
 |P_actual(a_r<b_s)−p0|≤4S min(d,e)/E_*.
 If p0 strictly balanced with margin m0=min(p0−1/3,2/3−p0), the true fixed pair remains balanced whenever E_*≥4S min(d,e)/m0. The shared exposure is an actual incidence sum: it suffices that each support label of the two targets lies in the matching support of additional modules of total size at least this threshold (even non-chain modules); no requirement that target chains themselves grow. For two singleton targets p0=1/2, E_*≥24S suffices, including the distinct-support example of 1860. If both targets have empty supports they already have identical full windows, no exposure needed. This sharper expected-deficit argument likewise has no loss depending on irrelevant huge modules. It is still a conditional support criterion, not a claim for arbitrary modules with low exposure.
+
+---
+
+## Any true antichain: actual support capacity gives a square-root fixed-path balance bound
+
+Let P be ANY finite poset, B a fixed actual antichain of w≥2 distinct names. Define L=∪_{x∈B}D_P(x), K=∪_{x∈B}U_P(x), S=|L|+|K|. These are true actual support labels, not multiplicities: any name incomparable to every B name is neutral and not counted. L is an ideal, K a filter, they are disjoint because B is an antichain, even if L<K is not complete. There is no width or incomparability-degree bound.
+
+For x∈B, condition every actual outside order-polytope coordinate. Because B is an antichain, its coordinates are independent uniforms on their genuine intervals [ℓ_x,t_x], ℓ_x=max D(x) (0 sentinel), t_x=min U(x) (1 sentinel). Denote v_x=1−t_x, w_x=t_x−ℓ_x. The full outside density is exactly Π_{x∈B}w_x. All expectations below use this genuine weighted law. Define
+A_x=E[ℓ_x/w_x], C_x=E[v_x/w_x].
+By 1861's true outward affine capacity (singleton private modules, no hypothesis on outside structure),
+Σ A_x≤|L|, Σ C_x≤|K|, hence T0=Σ(A_x+C_x)≤S.
+For completeness shrink all L coordinates by θ<1, keep others; actual outside order inequalities preserved, determinant θ^{|L|}, each window grows by (1−θ)ℓ_x; original denominator≥image integral gives
+1≥θ^{|L|} E Π_x(1+(1−θ)ℓ_x/w_x)≥θ^{|L|}[1+(1−θ)Σ A_x].
+Let θ↑1 to obtain capacity (finite expectations first bounded for each θ). Reverse affine raising on K gives other inequality. This is a true full-polytope counting proof, not uniform outside conditioning without weight.
+
+## Exact one-sided window comparison bound
+
+For actual x,y∈B, conditional X uniform [ℓ_x,t_x], Y uniform [ℓ_y,t_y], independent. To LOWER P(X<Y), extend X upper endpoint to1 (stoch raises X), extend Y lower endpoint to0 (stoch lowers Y). The resulting independent uniforms are [ℓ_x,1] and [0,1−v_y]. With a=ℓ_x/(1−ℓ_x), b=v_y/(1−v_y), their comparison probability is exactly
+(1−ab)_+²/[2(1+a)(1+b)]
+by integrating the overlapping triangle (if ab≥1 they are separated; otherwise overlap length=1−ℓ_x−v_y).
+At fixed sum s=a+b≤2 this expression minimized when ab=s²/4 (numerator decreases and denominator increases with product); hence it is at least
+F(s)=½(1−s/2)_+²,
+also trivial if s≥2. F is convex nonincreasing on s≥0 (quadratic until2, then zero derivative/constant). Since a≤ℓ_x/w_x,b≤v_y/w_y, the original conditional probability is at least F(ℓ_x/w_x+v_y/w_y). Jensen under the true outside law gives
+P_P(x<y)≥F(A_x+C_y).
+Likewise P_P(y<x)≥F(A_y+C_x). Each comparison is on its original fixed actual names.
+
+## Fixed-path selection, quantitative theorem
+
+Order the fixed B names x_1,...,x_w by nonincreasing A_x−C_x (ties arbitrary, any fixed ordering). For i<j we have A_{x_i}+C_{x_j}≥A_{x_j}+C_{x_i}; thus BOTH comparison directions for any consecutive pair are at least F(A_{x_i}+C_{x_{i+1}}). The w−1 nonnegative adjacent cross sums have total
+Σ_{i=1}^{w−1}(A_{x_i}+C_{x_{i+1}})≤T0≤S.
+Hence some fixed actual adjacent pair satisfies each direction at least
+F(T0/(w−1)) ≥ F(S/(w−1))
+= ½(1− S/[2(w−1)])_+².
+This is an explicit global structural lower bound for the best balanced-pair constant δ(P), indeed a pair within the chosen true antichain; it tends to1/2 when S/(w−1)→0. If S=0 all B actual windows [0,1], every pair exactly1/2. Set τ=2(1−sqrt(2/3)). Since F(τ)=1/3, a sufficient condition for a balanced pair in B is
+(w−1)τ≥S, equivalently w≥1+((3+sqrt(6))/2)S.
+This is a sufficient analytic threshold, not claimed sharp. No requirement on width/Δ or on outside neutral counts.
+
+## Actual local support expansion (necessary in a no-balance antichain)
+
+Suppose every pair in B is unbalanced. Then for any distinct x,y at least one directed probability <1/3, so the corresponding cross A_x+C_y>τ by the preceding bound. In the same fixed sorted path this forces A_{x_i}+C_{x_{i+1}}>τ for EVERY adjacent edge (the larger cross is always that orientation).
+
+For any nonempty subset E⊂{1,...,w−1} of actual adjacent edges, let L_E=∪_{i∈E}D(x_i), K_E=∪_{i∈E}U(x_{i+1}). These are genuine ideal/filter. Shrink only L_E by θ in the true outside domain; legitimate because it is an actual ideal (no outside predecessor omitted). Every selected source's entire lower support is included, so its lower floor scales exactly; all other windows weakly increase. Same denominator/product argument gives Σ_{i∈E} A_{x_i}≤|L_E|. Likewise raising only K_E gives Σ_{i∈E} C_{x_{i+1}}≤|K_E|. No source or target repeated in this path subcollection. Thus the actual support union must obey
+|L_E∪K_E|>τ |E|.
+This is a local graph capacity, independent of labels' possible chart reorderings. More generally at least one actual edge in E has both directional probabilities ≥F((|L_E|+|K_E|)/|E|), by the same cross sum averaging, even if there is balance already.
+
+For any actual antichain subset B′ of size≥2 the theorem also applies afresh (other B names are neutral to it); if no balance, its actual support neighbor union S(B′)>τ(|B′|−1). Thus no-balance imposes actual support-graph expansion. A concrete Hall consequence: every supported B name can be assigned to one actual comparable outside support label with at most3 names assigned per support, because for every subset of supported B names its nonempty support union S′ satisfies |B′|≤3S′ (singleton trivial, others from |B′|−1<S′/τ<3S′ and integer arithmetic). At most one unsupported B name is possible (two globally isolated names already balanced by symmetry). Equivalently a fractional allocation with common outside support capacity 1/τ and one universal dummy capacity1 satisfies Hall cut inequalities, allowing the isolated exception. These are necessary support capacities, not converses or complete no-balance classifications.
+
+## Simpler symmetric margin companion (weaker but useful)
+
+For two independent uniforms I,J with lengths w_I≥w_J, deficits D_I=1−w_I,D_J=1−w_J, comparison with full uniform first gives error ≤D_I/2 from 1/2. Replacing the full uniform by J changes the expectation by at most (1/w_I)∫_0^1|F_J(s)−s|ds. Coupling J to U∼Uniform[0,1] via ℓ_J+w_J U bounds the last integral by E|ℓ_J−D_J U|≤D_J/2 (convex in ℓ_J∈[0,D_J], maximum at endpoints). Thus absolute margin ≤½(D_I/w_I+D_J/w_J). Averaging true law and selecting two least expected odds yields a balanced pair when w≥6S. The sharper one-sided fixed-path theorem above replaces this weaker symmetric criterion; both are valid on actual fixed names.
