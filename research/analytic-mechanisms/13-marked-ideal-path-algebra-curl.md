@@ -4271,3 +4271,29 @@ This is exactly comparison probability of independent uniforms on the two nested
 Therefore all pairwise comparison margins among restored labels and retained marks simultaneously equal those of independent uniform points on these real effective laminar intervals and deterministic retained coordinates. It is only a pairwise representation: actual joint label orders generally correlated; no independent real uniforms for conjunctions. Any fixed score inequality depending solely on pair margins and genuinely valid for the resulting laminar effective geometry transfers under actual true completion weights. Real extra parameter conditions must be checked in this effective tree; no arbitrary crossing windows, no internal restored poset relation, no width/incomparability claims.
 
 For exact joint named-probe events, the elementary-cell operators in1881 also extend: at step i active set is actual I_i (not necessarily increasing globally), deterministic b_i from laminar restoration; unforced rising multiplier 1+Σ_{cell∈I_i}m_cell/b_i, restricted target sum of raising operators over its actual legal cells. No need pretend globally nested activation when disjoint branches exist. This laminar effective tree provides a sharper explicit bridge from discrete fixed-rank paths to real nested/disjoint Gamma-style window comparison mechanisms, no source-family or historical grade count.
+
+---
+
+## 1887 — genuine nested-anchor-chain probes: explicit Δ/number threshold and balanced pair recurrence
+
+Concrete full-poset application of1885. Let retained named points form one actual chain of d elements. Outside it take q≥2 genuinely mutually incomparable named probes. Each probe has actual chain lower and upper sets defining one legal insertion interval of the chain's d+1 slots, and assume these actual intervals form a nested chain by inclusion. No other relations/points. This is an actual poset family whenever the declared probe antichain and nested windows are genuine; in particular no probe comparison forced via anchor chain. True retained chain has a unique complete word and every probe has only lower/upper chain constraints. Let original window sizes in inclusion order a_1≤...≤a_q. A probe is incomparable with exactly a_i−1 chain anchors (between its last strict lower and first strict upper, including missing endpoints as sentinels), plus q−1 other probes. Thus its actual incomparability degree is a_i+q−2. If maximum Δ then a_q≤Δ−q+2.
+
+By1885 their effective nested uniform intervals have lengths h_i, with
+h_{i+1}/h_i=(a_{i+1}+i)/(a_i+i).
+For two nested effective uniforms the reverse probability lies between h_i/(2h_{i+1}) and 1−h_i/(2h_{i+1}) regardless of actual left/right offset. Therefore any adjacent pair with 3(a_i+i)≥2(a_{i+1}+i) is a genuine balanced pair in the original full uniform extension law. This is a fixed pair selected from actual whole-poset nested window data, not per-fiber selection (retained chain unique). Equal actual size among adjacent windows gives actual equal windows, hence probability exactly1/2.
+
+## Universal degree/probe-count threshold
+Suppose no balanced pair. Every adjacent comparison fails the sufficient length-ratio gate, thus strict
+2a_{i+1}>3a_i+i,
+equivalently integer a_{i+1}≥floor((3a_i+i)/2)+1.
+Starting a_1≥1, define explicit monotone recurrence M_1=1, M_{i+1}=floor((3M_i+i)/2)+1. Then a_q≥M_q necessarily, while actual Δ gives a_q≤Δ−q+2. Thus any such genuine poset is balanced whenever
+Δ < M_q+q−2.
+Initial M_q=1,3,6,11,19,32,... (check: M2=floor4/2+1=3, M3=floor11/2+1=6, M4=floor21/2+1=11, M5=floor37/2+1=19, M6=floor62/2+1=32).
+In particular **any actual chain + at least four nested genuine mutually incomparable probes, Δ≤10, has a balanced pair**: q4 threshold M4+2=13 (indeed covers Δ≤12), and higher q threshold only increases. For Δ≤9 this also covers q≥4; for q3 gives Δ<7 (≤6). This is a specific full actual poset family, not a new source-key claim or arbitrary broad width statement. It applies to changing both true lower and upper releases under nested intervals, independent of chain length (which can be arbitrarily extended by common comparable tails).
+
+An alternative simpler gate if all windows distinct: a_i≥i, so final adjacent pair h_{q−1}/h_q≥(2q−2)/(Δ+1), giving Δ≤3q−4. The recurrence is stronger by accumulating genuine necessary strict gaps. It embodies the user's parameter-complement principle: if one adjacent interval ratio fails, it forces the next true cap to grow by enough that eventual Δ budget is violated. Offset positions can strengthen the actual balanced result further, but never weaken this uniform ratio condition.
+
+## Laminar extension local sufficient gate
+For an actual laminar-window restoration as1886, any two named probes with nested distinct actual windows I⊂J have effective interval length ratio
+|J_eff(I)|/|J_eff(J)|=(a_I+N_I)·∏_{I⊂K⊆J}F_K/(a_J+N_J) ≥ (a_I+N_I)/(a_J+N_J−m_J),
+since F_J cancels the top denominator and intermediate positive factors ≥1. Thus 3(a_I+N_I)≥2(a_J+N_J−m_J) guarantees balanced pair in that true restoration fiber. To infer a whole original poset balanced pair when retained word varies, must choose the same actual pair names before fibers and prove this or another compatible directional interval bound in every genuine fiber (then weight by true completion counts). Cannot use laminarity in only some fibers to choose their own balanced pairs. If retained word unique (actual chain), the full-poset conclusion immediate; but disjoint genuine free probe windows along a true anchor chain would force comparability through an anchor, so mutually incomparable probes there are necessarily overlapping (laminar means nested). No false disjoint-coordinate poset family claimed. No existing historical scope/count changed.
