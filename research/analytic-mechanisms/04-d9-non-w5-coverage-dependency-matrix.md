@@ -2768,3 +2768,78 @@ Revised actual reserve accounting:
 • j2 U≤3: q1 true D=−588, source≤255, so 2Fs+D+72≤−6. For q2 corrected coefficient≤−141, B≥4, constant66K−213≤381, strict.
 • j2 U≥4 three true z1 donors≥558. C2 only q1 K6 revised≤60. C3 q1 K7 upper255, q2 K7 upper237, total492<558. C4 K8 q1 upper450, q2 upper348, q3 upper246, total1044<558+1008; no same-gap debt at K8. C5 upper1644<558+1152=1710. Actual v1,z1 shared reserve from1850 remains available exactly once for C4/5,Y≥2; own v1 z-late rows are negative, no other v row draws from it.
 All Y<j and literal z-before-v bounds unchanged. The corrected full OR therefore retains every actual source guard and same fixed score, without any old coefficient verdict. This appendix supersedes the affected donor formulas, polynomials, and numerical reserve bounds in the corresponding earlier proof sections. The corrected full source OR and mandatory appendix were independently reviewed and accepted. The original 52 controls (51 ordinary and one literal nested; 108 unique true chart/base members) have exact source membership disjoint from the previous 173, hence source 1318 is now 225/225 strict. This does not add an independent mother-family geometry count.
+
+# Independent B6 T1 (1280 tag7/04123), full strict analytic proof and corrected H increment
+
+Original source1280 tag7/04123, part p2 controls i0..9, exact ten original groups (20 unique literal chart/base members) independently validated. All mathematical branches independently reconstructed; author omitted a positive H-increment tie multiplier, corrected below. No source outside this true guard is claimed.
+
+## Exact original model and fixed price
+
+Actual B nonroot order 0<1<2,3, and isolated-from-these root4; all above b, a incomparable B. q0 means a actual strong before every B nonroot; original word 04123, hence fixed J=S(a,0)+S(0,4)+S(4,1)+S(2,3) must be positive under no-balance. Each S=+1 if named direction in extension, −2 otherwise. Freeze real C″ exterior word. m=0/no zero C-min or m=1 unique actual zero C-min c (B nonroots incomparable c). Actual B cap bounds [8,8,7,7,5]−m from true incomparability (a and actual zero marks, plus internal B partners). Thus K0≤K1≤min(K2,K3)≤U=7−m, K4≤5−m. If m0 or m1 zero actual cap H≥2, first C″ either actual nonzero C-min or descendant thereof, else descendant of c would H=1. By actual B support and root transitivity min(K0,K4)=1. Terminal all1. For m1,H1 no min-root gate. H denotes actual upper slot cap of zero c (not a fixed physical placement); H≤5 by c's five B incomparables. Inserting c through all slots≤H is required.
+
+For fixed actual B word σ and physical slot vector s, e=#initial B (slot1). Restore a and optional c. m0 true total weight Z0=e+2 (a before/after b and through initial B prefix before C″). For m1,H1, insert c among initial B in j=0..e positions, a before c has j+2 slots, total Z1=(e+1)(e+4)/2. Additional c placements in slots2..H, count M=Σ_{h=2}^H(1+n_h), each Z0; so Z1(H)=Z1(0)+MZ0. If head0 initial at actual rank i, a-after-0 count e−i+1 in m0; for c initial sum (e−i+1)(e−i+2)/2, and late c contributes same m0 times M. Thus exact a price as raw; if 0 late a-before-0 always true. Exact H increments for whole J are I_h=Σ (1+n_h)j0, where j0 true m0 state price (using m1 cap limits), h=2..5. It suffices J_m0<0, J_H1<0, every I_h≤0 under stated guard. We show strict. All original labels/weights retained, no uniform cap equalization.
+
+Fix physical E=s4. We prove separately each actual E fiber for all modes.
+
+## Remove s2>K3 by actual donor (not approximation)
+
+If s2>K3≥s3 then 3 before2, price S23=−2Z. For E1, if 0 late, 4<0<1 gives other three terms sum0; if 0 initial, e≥2, either 4<0 giving S04+S41=−Z or 0<4 giving 0 first initial (0 true below 1,2,3). Its actual Sa0 nonpositive for both m0 and H1. Thus all these words nonpositive. For E≥2 in m0/I, min(K0,K4)=1 forces s0=1; 0 unique own-root first if 4 late, Sa0≤0, and S04+S41≤2Z, so nonpositive pointwise.
+
+For H1 E≥2, genuine local insertion calculation for fixed s0,s2,s3,E with s2>s3 shows positive price only strict s0<E<s1, +2 per physical s1 (no relevant tie with 4 there; e determined by s0). Because K3≤5 (s2>K3 but s2≤6), at most 5−E≤3 such s1, debt≤6. Same actual frozen s0,s2,s3,E, restore s1=s0 (legal actual chain x0<1 at tie); if s0=1, e≥2, weighted total≤−18 (e.g. no leaf tie, e2 gives−27). If s0≥2, s1=s0 gives−4, s1=E gives−2 (actual 4/1 tie both orders, leaves after E since positive source had s1>E). All these true donor words still s2>K3 and share same fixed s0,s2,s3,E; donor slots distinct, no cross-fiber debt. Thus entire removed part≤0. H1 initial/late cases just stated can also be checked by direct J: when strict s0<E<s1, S04=S41=+Z and S23=−2Z cancel, leaving Sa0=2 if s0 initial (e1) or late (e0), which is +2. At s1=s0 or E the listed negative literal 4/1 order sums follow.
+
+We may thus truncate K2 to min(K2,K3), preserving K1≤K2 because 1 cap≤3 cap. Write K=K2≤Q=K3≤U,L=Q−K≥0,t=K−1 where useful. All survivors split s2/s3 symmetric square ≤K (both actual leaves after1) and strip s2≤K<s3≤Q. Swapping true 2,3 inside square preserves all other J terms and weights (including H factor), pair non-diagonal words; diagonal counts both literal leaf orders. Every paired coefficient below refers to one unordered square pair incl diagonal, not averaged per individual word.
+
+## E=1: all modes, common analytic formulas
+
+Mandatory slice s0=s1=1:
+m0 exact corner (s2=s3=1)−137; axis pair (1,j)+(j,1):−3−75=−78; strip axis s2=1:−3; square interior (s2,s3≥2) per unordered pair/diagonal−33; strip inner+6.
+H1 corresponding corner−393, axis pair32−208=−176, strip axis+32, square interior−48, strip inner+39.
+For s0=1<s1=j, square coeff−2 m0/+12 H1; strip+11/+33. For s0≥2, square−3/−5 and strip+3/+5. These are exact local short-word sums: initial 4 and optional 0/1/leaves permuted respecting actual chain, e and rank of0 as above; late leaf swap preserves other prices. For replay local examples (s0,s1,s2,s3,s4): (1,1,2,2,1) gives−33/−48; (1,1,2,3,1) +6/+39; reversing leaves gives−39/−87; (1,2,2,2,1)−2/+12; (1,2,2,3,1)+11/+33, reverse−13/−21; (2,2,2,2,1)−3/−5, strip +3/+5. All cases by whether 0/1 initial and both leaves initial vs one vs none; no actual cap input scan.
+
+Mandatory m0 N=−137−78t−3L−33Kt/2+6tL. For j=s1≥2 let d_j=K−j+1. Other s0=1 slice exact upper positive part of −d_j(d_j+1)+11Ld_j; s0≥2 slice upper positive part of −3d_j(d_j+1)/2+3Ld_j, multiplicity ≤j−1. Thus aggregate extra≤(11L−2)_+ Kt/2 + (L−1)_+ tK(K+1)/2, using weak triangular sums. This is convex in L, N affine; endpoints L0 or U−K. L0 negative. At U=7,L=6−t,t∈[0,5] (K≤6), combined upper exactly
+−155−18.5t+10.5t²−4.5t³−.5t⁴<0, since t(−18.5+10.5t−4.5t²)≤0 by negative discriminant. K7 L0. This proves J0.
+
+H1 mandatory N=−393−176t+32L−24Kt+39tL. s0=1,j≥2 exact upper 6d_j(d_j+1)+33Ld_j; s0≥2 upper≤5d_j(L−1)_+, multiplicity≤j−1. Summed extra≤2tK(K+1)+(33/2)LKt+(5/6)(L−1)_+tK(K+1). Convex L endpoints; at L0 ≤−393−176t+2tK(K−11)<0. At U6,L=5−t,t∈[0,4] (K≤5), combined upper
+−233+(337/6)t+(52/3)t²−(41/3)t³−(5/6)t⁴<0.
+For t≤2 positive terms ≤181.667<233, for t≥2 quadratic+cubic nonpositive and linear ≤(337/6)*4<233. K6 L0. Thus H1 without min-root guard.
+
+I_h m1 limits U6, h≥2. If h>K, only strip s3=h can hit (including negative mandatory axis), exact layer adds one L unit if h≤Q; L+1≤7−K so m0 result applies. If h≤K, square weights invariant under leaf pairing; negative increments may be dropped. Positive extra strip counts: mandatory s0=s1=1, s2=h gives+6L; other s0=1,s1≤s2 weak pair (2..K) occupancy at fixed h exactly K, adds11KL; s0≥2,s0≤s1≤s2 weak triple on 2..K, fixed-slot occupancy K(K+1)/2 by symmetry of multisets (all choices expanded, positive strips), adds3K(K+1)L/2. Thus add L[6+11K+3K(K+1)/2] to previous m0 upper. Lmax5−t,t∈[1,4] gives
+−52+26.5t−4.5t²−6.5t³−.5t⁴≤−52+26.5t−11t²<0
+by completing square. L0 or K6 trivial, K1 cannot h≤K. No finite endpoint table.
+
+## E≥2, m0 and I_h: corrected actual tie multiplier
+
+True min-root gate K0=1. Mandatory s1=1 row all negative; drop extra negative E ties, giving N=−30−23(K−1)−4L−16 K(K−1)/2−2(K−1)L. Local actual coefficients: corner−30; axis square pair−23 (if leaf slot equals E,−46); strip axis at most−4; square interior−16 (if both tie E,−48; one tie doubles); strip inner at most−2. For 2≤s1<E square/strip nonpositive (ordinary strip0, actual E tie also nonpositive). At s1=E, square nonpositive, strip +9; at s1>E square pair/diagonal +9 and strip+9. Exact true local examples for E=3: (1,1,1,2,3)−4, reverse−19; (1,1,2,2,3)−16; (1,1,2,4,3)−2, reverse−14; (1,3,3,4,3) strip+9, square pair−9; (1,4,4,5,3) strip+9, reverse0. These confirm all pattern coefficients incl same-slot ties by simple 4/leaf permutations (no profile search).
+
+Worst E2 and K1=K for positive count. Let F(K,L)=N+upper positive. Band count Σ_{j=2}^K (K−j+1)L =Kt L/2; square count j≥3 sum unordered =K(K−1)(K−2)/6. Thus
+F=(3/2)K³−(25/2)K²−12K−7+[(9/2)K²−(13/2)K−2]L.
+K1<2 or K=1 trivially mandatory negative. For K≥2 m0 affine L endpoints0 or7−K. L0 negative. At 7−K F=−3K³+25.5K²−55.5K−21. K=4+t,t∈[−2,3] gives −27+4.5t−10.5t²−3t³≤−27+4.5t−4.5t²<0. Thus baseline m0.
+
+I_h h>K exact extra strip layer including negative mandatory row, L+1≤7−K, baseline. If h=E≤K the AUTHOR'S blanket 2× baseline is NOT valid in s1=E band: e.g. (1,2,2,3,2) has J0=+9 but H increment factor4, not2. Preserve true multiplier. Mandatory s1=1 weight≥2; s1>E positive factor exactly2; s1=E strip extra over2 count one for each s2 plus second at s2=E, so ≤9(K−E+2)L≤9KL. Combined ≤2F+9KL. At L0 negative; Lmax6−K gives −6K³+33K²−44K−38. K=3+t,t∈[−1,3] yields −35−8t−21t²−6t³≤−35−8t−15t²<0. This fixes actual omitted multiplier without profile table.
+
+If h≠E,h≤K: when h<E no positive increment. When h>E, true positive square extra count among j=s1>E, weak unordered leaves: sum_{j=E+1}^h (K−j+2)+ (K−h+1)(K−h+2)/2 = (K−E+1)(K−E+2)/2; strip extra (K−E+2)L. Mandatory s1=1 negative extra ≤−23−16K−2L (axis, square incl diagonal double, strip). Thus upper F−23−16K−2L+4.5K(K−1)+9KL. L0 ≤1.5K³−8K²−32.5K−30<0 for K≤6. Lmax6−K =−3K³+16.5K²−13.5K−54. K=3+t,t≥0 since h>E≥2, gives −27+4.5t−10.5t²−3t³<0. If h<E discard extra negative only, F<0. All real I_h paid.
+
+## E≥2,H1: full continuous common bound without min-root gate
+
+Actual mandatory s0=s1=1 row: corner−80; square axis pair−50; strip axis at most−4; square interior−27; strip interior0; E tie extra negative axis−50 if E≤K and square interior extra−27K (diag at E adds−54, E with other K−2 names adds−27 each); E>K possible extra strip negative can be discarded. Hence mandatory upper
+N=−80−50(K−1)−4L−27K(K−1)/2 −1_{E≤K}(50+27K).
+Local true examples E3: (1,1,1,2,3)−4, reverse−46; (1,1,1,3,3)−8, reverse−92; (1,1,2,2,3)−27; (1,1,2,3,3)0,reverse−54; (1,1,3,3,3)−81; strip inner actual first orientation0. This covers all mandatory true initial tie cases.
+
+For other slices b=s1≥2, a=s0≤b, d=K−b+1, use actual 4 tie rank sums (computed directly from positions and H1 formula):
+- b<E: square ≤0, strip ≤4 each a (a1, other a same safe);
+- b=E: a1 square only positive when both leaves>E, coefficient8; other E-tied pair/diag≤0, so upper 8 C(d,2), strip total (19d+2)L (u=E coefficient21 else19). For 2≤a<E, square upper 8 C(d,2)+6(d−1)+4 (E-tied diag4, offdiag6), strip(10d+2)L. For a=E, square6 C(d,2)+4(d−1)+2, strip(12d+2)L.
+- b>E: a1 square19 and strip17 per pair; 2≤a<E square10 strip8; a=E square8 strip10; a>E square−2 (discard), strip2. Summed over all a≤b, square coefficient≤10E+7, strip≤2b+6E+11. True K0/K1 truncations may remove negative slices but never exceed these nonnegative upper charges. For b<E cap ties with E in leaves can double/treble negative square or increase strip to4, safely included. Every listed coefficient follows by literal initial 0 rank and 4/leaf ties; these are fixed local order identities, not sign decisions on cap profiles.
+
+If E>K then K≤3 (E≤4). All other square nonpositive; strip debt≤4*3*L*K(K−1)/2≤24K(K−1) using L≤4 if K≥2. Mandatory N pays (difference ≤10.5K(K−1)−50(K−1)−80<0); K1 none.
+
+If E≤K, prove common positive bound maximal E2, without table. Put t=K−E. Sum square upper from b=E boundary and b>E:
+Psq(E,K)=(10E+7)t(t+1)(t+2)/6+(4E−1)t(t+1)+(6E−8)t+4E−6.
+With K fixed derivative in t (E=K−t≥2,t≤4) at least −5t³/3+4.5t²+83t/3+16>0 using K≥t+2 and t≤4. Thus max at E2.
+Strip coefficient sum for b<E uses4bd, at b=E (10E+11)d+2E, b>E (2b+6E+11)d. Difference Pstrip(E+1)−Pstrip(E)=3d²−(4E+12)d−2E<0, d=K−E+1≤5, from explicit substitution and triangular tail. Thus max E2 too. N independent E≤K.
+
+At E2 put t=K−2∈[0,4]. Exact common upper N+Psq=4.5t³+7t²−97.5t−259≤−249 by t³≤16t,t²≤4t. Remaining net strip coefficient (Pstrip−4)=t³/3+14.5t²+271t/6+31. L∈[0,4−t] affine. At Lmax combined upper
+−t⁴/3−26t³/3+119t²/6+313t/6−135.
+Shift t=2+x, |x|≤2 gives exact −26+(101/6)x−(241/6)x²−(34/3)x³−x⁴/3 ≤−26+(101/6)x−(35/2)x²<0 by completing square. Thus all H1 E≥2 paid continuously.
+
+## Verdict
+All original T1 real E fibers and m0/H1/H increment branches strict negative on their true guards. Author omitted positive multiplier h=E,s1=E strip, now explicitly repaired; all other author finite K/H/endpoint lists replaced by common analytic polynomials/convex scalar inequalities. Local rank coefficients reproducible by actual short labelled tie orders and exact restoration formulas; no finite cap-profile scan or coefficient sign table bearing. Exact scope tag7 04123 p2:i0..9 ten original groups; independent complete source mapping and mathematical review passed. These 10 are disjoint from the previous 294 original controls, hence source1280 now 304/315 strict, remaining only tag21 04123 11 original controls. No mother-family geometry count added.
