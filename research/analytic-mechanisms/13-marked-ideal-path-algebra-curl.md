@@ -5205,3 +5205,41 @@ This contradicts the fixed first-chain strong orientation required by the no-bal
 For example, an actual terminal chain module of length at least four after the true forced initial stem, all its members omitting the same one actual T name and otherwise supporting T, satisfies this condition without any need for a full-T-support leaf. More generally actual h0 allowed up to floor((m−1)/3). For h0=0 this recovers the chain part of la, whose separate rank-interpolation proof is stronger for arbitrary internal module shapes. The D9 application is only conditional on the genuine actual empty unique-cross graph and stem and module guards, no blanket empty-Q claim or source count.
 
 Explicit u-fixed feasibility check for §2: every actual successor of u belongs to T, and is also a successor of every M label because M<u. Thus in each true T word its first successor cannot occur before t_M. All of these T coordinates are fixed by conditioning W+J0 and later gaps. No T label can precede u in the actual poset, since e<j<T and e∥u; any T predecessor of u would force e<u. Thus moving earlier T coordinates never violates a true T<u relation. The actual u floor from L is fixed, and its relations with i and every Q are integrated exactly as their common upper coordinate held fixed. Its incomparability to e,j introduces no constraint. This establishes that fixing the true u coordinate in the angular proof is legitimate for every actual word under the stated support guard, without equalizing u's conditional distribution across words.
+
+---
+
+### Fractional fixed-majority comparison support-token certificate
+
+Let B be any fixed actual antichain in P, genuine common core D0,U0 and partial supports L*,K* as1863. Full outside law is true Π w_x after conditioning. Fix ANY set E of actual directed pairs x→y on B with their original full-law P(x<y)≥1/2 (ties allowed); this may be an actual majority path, or a real support-dominance subgraph as1872. Fix nonnegative real weights λ_xy on E, not depending on outside coordinates or local signs, W=Σλ>0. We derive purely actual support graph cost bounds for the existence of a fixed pair. No degree/width assumptions, no cap-profile sign test.
+
+#### A. Absolute common-core support cost, arbitrary weighted degrees
+Recall A_y=E[(ℓ_y−ℓ0)/w_y], C_x=E[(t0−t_x)/w_x]. For any subset Y⊂B, actual anchored compression only on ∪_{y∈Y}D(y)\D0 is legal (outside predecessors are in that union or D0, where reference floor ℓ0 unchanged). Thus Σ_{y∈Y}A_y≤|∪D(Y)\D0|. Dual for C over any actual source subset. These are true full-law capacities. Define t_y=Σ_x λ_xy (incoming), s_x=Σ_y λ_xy (outgoing). By layer cake of finitely many nonnegative coefficients,
+Σ_y t_y A_y =∫_0^∞ Σ_{y:t_y≥v}A_y dv
+≤ Σ_{z∈L*} max_{y:z∈D(y)} t_y.
+Likewise Σ s_x C_x≤Σ_{z∈K*} max_{x:z∈U(x)}s_x. All sets and maxima actual labels (empty max0).
+
+For every edge, true reverse P(y<x)≥F(A_y+C_x), F(u)=½(1−u/2)_+², by1863. Weighted Jensen shows weighted average of reverse probabilities at least F(C_abs/W), where
+C_abs=Σ_{z∈L*}max_{y:z∈D(y)}t_y + Σ_{z∈K*}max_{x:z∈U(x)}s_x.
+Thus some fixed actual E pair has both directions at least F(C_abs/W), since all fixed forward probabilities≥1/2. If C_abs≤τW, τ=2(1−sqrt(2/3)), balanced. This generalizes fixed paths: λ=1 and vertex nonrepeated roles give ordinary support-union cost, but arbitrary fractional repeated roles are legitimate. The bound does not require choosing a conditional comparison.
+
+#### B. Relative actual active witness token cost
+Let μ_{y,z}=E[(ℓ_y−ℓ0)/w_y ·1_{z actual argmax D(y)}] for z∈L*, similarly ν_{x,z}=E[(t0−t_x)/w_x ·1_{z actual argmin U(x)}] for z∈K*. Empty support gives zero, unique witness a.e. These are nonnegative actual demands. 1866 proves every actual ideal I in L* has Σ_{z∈I,y}μ_{y,z}≤|I|; every actual filter J in K* has Σ_{z∈J,x}ν_{x,z}≤|J|. Thus lower masses may be transported to actual lower tokens p∈L* with p≤z, each token total capacity1 (Hall for arbitrary demand subset by taking downward closure); upper to p≥z in K*. Split transport by actual named y or x submass if needed. This retains every original active witness, not an unverified capacitated graph.
+
+For a fixed edge x→y, actual reverse relative demand is
+d_xy=E[(ℓ_y−ℓ_x)_+/w_y+(t_y−t_x)_+/w_x].
+By 1864 true pair-envelope trimming, P(y<x)≥F(d_xy). If lower difference positive, y's actual max predecessor witness z lies in D(y)\D(x), and difference≤ℓ_y−ℓ0. Thus
+d_xy≤Σ_{z∈D(y)\D(x)} μ_{y,z} + Σ_{z∈U(x)\U(y)} ν_{x,z}.
+For weighted edges, define
+c_{y,z}=Σ_{x:(x,y)∈E, z∈D(y)\D(x)} λ_xy,
+d_{x,z}=Σ_{y:(x,y)∈E, z∈U(x)\U(y)} λ_xy.
+Then weighted demand ≤Σ c_{y,z}μ_{y,z}+Σ d_{x,z}ν_{x,z}.
+Using actual unit-capacity transported masses, each lower token p can pay only witnesses z≥p and their respective target y, so contribution at most
+u_p=max{c_{y,z}: z∈L*,p≤z,y∈B}.
+Upper token p similarly v_p=max{d_{x,z}: z∈K*,p≥z,x∈B}. Empty max0. Therefore
+C_rel=Σ_{p∈L*}u_p+Σ_{p∈K*}v_p
+bounds truedemandΣ λ_xy d_xy. Weighted Jensen gives an actual fixed E pair with both directions≥F(C_rel/W). Take min of valid absolute and relative costs. For λ=1 on distinct-role path subset, each coefficient zero or1, C_rel exactly size of private lower downward closure of exclusive witnesses plus upper upward closure as1866. This is a strictly more general fractional token version.
+
+#### C. Linear optimization and no-balance feasibility obstruction
+Normalize W=1. Relative C_rel minimization is an actual finite linear program: nonnegative edge weights sum1; introduce u_p,v_p≥0, impose u_p≥each displayed c_{y,z} for p≤z, v_p≥each d_{x,z} for p≥z, minimize sum tokens. Similarly absolute cost LP. Any EXPLICIT choice of fixed weights with cost≤τ proves balance on E using the theorem. More generally optimum C implies δ(P)≥F(C). This optimization has only actual support graph and fixed majority-edge incidences; it is not a finite sign table on cap profiles or an assertion of local comparison orientations. In a strict analytic use one may exhibit analytic weights/cost bounds; the LP theorem itself is exact.
+
+Equivalent resource obstruction under no balance: each fixed strong edge x→y has d_xy>τ. Thus the actual active-token transport described above gives a feasible fractional assignment of each lower token p (unit capacity) to pairs (actual witness z≥p, actual target y supported by z), and each upper token to (actual witness z≤p, actual source x supported by z). A lower assignment mass contributes simultaneously to precisely those actual edges entering y whose source omits z; an upper assignment contributes to actual edges leaving x whose target omits z. Each strong edge receives total mass >τ. If the actual graph admits no such allocation, original no-balance is impossible. This is a genuine edge resource certificate, not a sufficient condition for a poset to lack balance. It is exactly the linear dual feasibility companion to weighted costs (one token chooses its maximum-cost allowed witness/source or target). Both formulations preserve all actual labels and support comparabilities. They sharpen the support-union and closure capacity functions without asserting a universal D9 classification.
