@@ -1644,3 +1644,38 @@ where u'≥1 and at least one genuine bad word requires M≥1. This implies k≥
 At g0=3 with no actual additional mandatory H-window wholly in G, choose the same positive all-marks-outside component g'=3. If v'≥2, g'−2v'+1≤0; if v'=1, u'≥1 the necessary inequality is 6(k+4)≥40[1+M(1)_k/(4)_k], requiring k≥3. But under no-balanced-pair and private r3 or r4, our actual common-omission restriction f≥g0=3 gives k≤1 or k≤2 respectively. So in that setting a successful uniform mx component guard must have g0≥4 OR g0=3 with a genuine actual additional H-window wholly contained in G. In the latter case it needs the two actual internal W anchors (never an invented shape). This is a concrete complementary obstruction on small-overlap, low-private-degree parameters. It only limits that particular simplified *sufficient* condition; a same-component exact shape weight or mixed Ψ can pass even when this sufficient test fails.
 
 
+
+
+## Actual D9 r4 example with 2+2 expansions, no twins and all sharp rotation direction budgets compatible
+This example illustrates that the real small-m full-expansion mechanism can operate in a region NOT immediately eliminated by the common missing-set directional obstruction; it is not a claim of an actual no-balance poset or an unconditional fixed-pair bound.
+A={p1,p2,q1,q2,F,H}. E consists of four actual lower labels L0,L*,l,z1 and four actual upper labels u,z2,e,U0. Define precisely the following lower-to-A and A-to-upper relations and their transitive closure, no other relations:
+ L0 below p2,q2,H; L* below all A; l below q1,q2; z1 below F,H.
+ u above p1,p2; z2 above F,H; e above all A; U0 above p1,q1,F.
+Six actual chains L*<p1<u, L0<p2<e, l<q1<U0, singleton q2, z1<F<z2, singleton H cover all 14 names, so A maximum width6. All E labels have true polarity. Within the four lower names there are no comparisons, similarly the four upper names; a lower-to-upper pair is comparable iff their stated A-support sets intersect (exact transitive closure). The actual A lower/upper missed exterior sets respectively are
+ p1: {l,z1,L0}; {z2}.
+ p2: {l,z1}; {z2,U0}.
+ F: {l,L0}; {u}.
+ H: {l}; {u,U0}.
+ q1: {z1,L0}; {u,z2}.
+ q2: {z1}; {u,z2,U0}.
+All A external missing counts at most4, max4 attained, so each degree≤9. Exterior degrees follow directly by exact support incidence:
+ L0 misses 3 A, 3 same-wing names, and U0 only opposite-wing name: degree7.
+ L* misses 0 A, 3 same wing, 0 opposite: degree3.
+ l misses 4 A, 3 same wing, u,z2 opposite: degree9.
+ z1 misses 4 A, 3 same wing, u opposite: degree8.
+ u misses 4 A, 3 same wing, l,z1 opposite: degree9.
+ z2 misses 4 A, 3 same wing, l opposite: degree8.
+ e misses 0 A, 3 same wing, 0 opposite: degree3.
+ U0 misses 3 A, 3 same wing, L0 opposite: degree7.
+Hence Δ=9 and r4. No actual incomparable twin: among lower labels the strict upper A-neighborhoods are distinct; among upper labels strict lower A-neighborhoods distinct; their own strict lower/upper sets also distinguish them from all A (actual A strict lower sets are nonempty purely lower-type sets, upper exterior lower sets contain actual A). The six A strict lower sets are respectively {L*},{L0,L*},{L*,z1},{L0,L*,z1},{L*,l},{L0,L*,l}, all distinct.
+
+The SAME abstract global A order (p1,p2,F,H,q1,q2) meets every actual sharp-rotation necessary strong direction budget, unlike the large k examples where no-balance impossible already by those budgets. In that order the triangular directional difference values |D_j\D_i|+|U_i\U_j| derived from the stated actual omission sets are:
+ p1 to p2,F,H,q1,q2: 2,2,4,2,4.
+ p2 to F,H,q1,q2: 2,2,2,2.
+ F to H,q1,q2: 2,2,4.
+ H to q1,q2: 2,2.
+ q1 to q2: 2.
+This merely exhibits that all 15 necessary directional budget tests can simultaneously be consistent with one total order. It does not assert these are the actual original strong comparison probabilities.
+
+Consider true bad exterior word L0,L*,u,z1,z2,l,e,U0 and true good L0,L*,l,z1,z2,u,e,U0. Every required cross-wing actual relation from support intersections is respected in both. u and l actually incomparable to one another and z1,z2, legal endpoint exchange. p1,p2 have actual latest lower L* in both words and earliest upper u, while q1,q2 have actual latest lower l, earliest upper e; the differing extra support L0 before L*, U0 after e causes no competing effective cap. Their full expansion is actual 2+2, each contributor side shares f=3=r−1 mandatory omissions and the two distinct residual extra polarities, exactly the no-balance directional-budget upper capacity (not merely common-profile twins). Good overlap base g0=3, L=gap L*..l and R=gap u..e have u=v=1. F,H both have true lower z1 and upper z2 as their effective endpoints in BOTH words; their unchanged full original cofactor is the square of the actual single gap z1..z2 inside G. The elementary Gamma base shape1 of that gap increases by2 to shape3, coefficient (1)_2=2 (not one), so total actual overlap shape g'=5. Other raw gaps outside selected windows integrate to1; exact shape-component normalized mv moments (α=β=1) are Z_good=2804, N_good=2130, Z_bad=4. Explicitly Z=54+2·5·62+30·71=2804, N=30+10·42+30·56=2130. Restoring the actual common cofactor marks gives original raw moments 5608,4260,8, respectively. Matched named p1,q1 group margin 1−4260/(5608+8)=113/468<1/3, raw net credit 3·4260−2(5608+8)=1548>0. The exact same p1,q1 signed direction is used in both words. No further words claimed. This is a genuine D9 no-twins local example where the structural no-balance necessary directional differences do NOT themselves exclude the 2+2 parameter setting, and the actual internal core-mark mechanism supplies the local score credit.
+
