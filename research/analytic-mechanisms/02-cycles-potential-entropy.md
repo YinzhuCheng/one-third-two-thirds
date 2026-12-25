@@ -3705,3 +3705,198 @@ Substitution into stated G gives respectively 1/4,1/4,1/8,1/4,1/8; 1/4,1/24,1/24
 
 
 Disposition: PARTIAL. Only five sufficient structural guards and these exact two relaxation limitations. No actual nonbalanced poset, no unsupported optimum or claimed exact remaining boundary; cross-chart actual joint law/realizability remains open. No source count.
+
+
+## NEON-2-003 COMPLETE after independent asymptotic repair: actual equal-lower cap clamping
+
+For any genuine actual antichain size n≥4 with identical strict lower set (or by duality identical strict upper set), and incomparability degree at most Δ for each antichain member, the original full law has a balanced pair within B if Δ≤3n−5; n=6 separately Δ≤16. The explicitly repaired asymptotic sufficient coefficient is Δ≤3.5579n−2 for n≥1,000,000 (approximately 3.558n, not a literal rounded-up guarantee). This nearly doubles the previous all-pairs 1.5n−2 sufficient threshold; no optimality or priority claim. Fixed path uses true original marginal representation only, never joint surrogate independence. The finite proof and abstract scalar barrier are below, followed by the corrected rigorous asymptotic certificate. No whole arbitrary antichain or D9 width4 grade.
+
+1. Setup and Reduction to the Fixed Path Margin Sum.
+Assume for contradiction that no pair in B = {q_1, ..., q_n} is balanced in the uniform distribution on L(P). Then every pair satisfies P(u < v) > 2/3 in one direction, yielding a unique transitive strong total order q_1 -> q_2 -> ... -> q_n (if u -> v and v -> w, then P(u < w) >= P(u < v) + P(v < w) - 1 > 1/3, so non-balance forces u -> w). For the fixed original Hamilton path score
+  J = Sum_{k=1}^{n-1} (3 I(q_k < q_{k+1}) - 2),
+we have E[J] = (3/2) Sum_{k=1}^{n-1} (2 P(q_k < q_{k+1}) - 1) - (n - 1)/2 > 0.
+
+Condition on the stopping prefix of each linear extension immediately after the last element of D, and then on the retained residual word w_res obtained by deleting B from the suffix. Let 1 <= a_1 <= a_2 <= ... <= a_n <= A = Delta - n + 2 be the sorted actual insertion window lengths of the elements of B in w_res, and let h_1 = a_1, h_{j+1}/h_j = (a_{j+1} + j)/(a_j + j) (1 <= j <= n - 1) be the accepted pairwise effective lengths. Set x_j = log h_j, so x_1 <= x_2 <= ... <= x_n.
+
+In this fiber, the original path q_1 -> ... -> q_n corresponds to some fixed permutation pi in S_n of {1, ..., n}. By linearity of expectation and the pairwise effective-interval identity,
+  Sum_{k=1}^{n-1} m(q_k, q_{k+1} | prefix, w_res) = Sum_{k=1}^{n-1} f(x_{pi(k+1)} - x_{pi(k)}),
+where f is the odd sigmoid function
+  f(d) := sign(d) (1 - e^{-|d|}) = 1 - e^{-d}   (d >= 0),
+                                 = e^d - 1      (d <= 0).
+If we prove uniformly over all genuine cap profiles 1 <= a_1 <= ... <= a_n <= A and all permutations pi in S_n that
+  F(pi; x) := Sum_{k=1}^{n-1} f(x_{pi(k+1)} - x_{pi(k)}) <= (n - 1)/3,
+then E[J | prefix, w_res] <= 0 in every fiber, so averaging with the exact original fiber weights gives E[J] <= 0, contradicting E[J] > 0.
+
+----------------------------------------------------------------------
+
+2. Lemma 1 (Supporting-Line Inequality for f on [-L, L]).
+For any alpha in (0, 1], define
+  beta(alpha) := 1 - alpha + alpha log alpha >= 0,
+  phi_alpha(L) := alpha (1 + L - log alpha) - (2 - e^{-L})   for L >= 0.
+Then:
+(a) For every L >= 0 and alpha in (0, 1] satisfying phi_alpha(L) <= 0,
+      f(d) <= alpha d + beta(alpha)   for all d in [-L, L].
+(b) For fixed alpha in (0, 1], phi_alpha is strictly convex on [0, inf) with phi_alpha(0) = -beta(alpha) <= 0. Hence if phi_alpha(L_max) <= 0, then phi_alpha(L) <= 0 for all L in [0, L_max].
+
+Proof of Lemma 1.
+First, for d >= 0, set h(d) := alpha d + beta(alpha) - (1 - e^{-d}) = alpha d - alpha + alpha log alpha + e^{-d}. Then h'(d) = alpha - e^{-d}, which vanishes uniquely at d_0 = log(1/alpha) >= 0, is negative for d < d_0, and is positive for d > d_0. Thus h attains its global minimum on [0, inf) at d_0, where
+  h(d_0) = alpha log(1/alpha) - alpha + alpha log alpha + alpha = 0.
+Hence f(d) <= alpha d + beta(alpha) for all d >= 0 and all alpha in (0, 1]. In particular, taking d = 0 gives beta(alpha) >= 0.
+
+Second, on [-L, 0], f(d) = e^d - 1 is strictly convex (f''(d) = e^d > 0). Therefore the affine function g(d) = alpha d + beta(alpha) satisfies g(d) >= f(d) for all d in [-L, 0] if and only if it holds at both endpoints:
+  - at d = 0: g(0) = beta(alpha) >= 0 = f(0);
+  - at d = -L: g(-L) >= f(-L)  <==>  -alpha L + 1 - alpha + alpha log alpha >= e^{-L} - 1
+                               <==>  alpha (1 + L - log alpha) <= 2 - e^{-L}
+                               <==>  phi_alpha(L) <= 0.
+This proves (a). For (b), phi_alpha(0) = alpha (1 - log alpha) - 1 = -beta(alpha) <= 0 and phi_alpha''(L) = e^{-L} > 0, so by convexity phi_alpha(L) <= max(phi_alpha(0), phi_alpha(L_max)) <= 0 for all L in [0, L_max]. Q.E.D.
+
+----------------------------------------------------------------------
+
+3. Theorem 1 (Uniform Fixed-Path Spread Bound and Milestone D10 n = 6).
+Let y_1, ..., y_n be any real numbers in [0, L] (in particular, y_k = x_{pi(k)} - x_1 for any permutation pi in S_n and effective log-spread L = x_n - x_1 = log(h_n / h_1)). For every alpha in (0, 1] with phi_alpha(L) <= 0,
+  Sum_{k=1}^{n-1} f(y_{k+1} - y_k) <= alpha L + (n - 1) beta(alpha).
+
+Proof of Theorem 1.
+Each step d_k = y_{k+1} - y_k lies in [-L, L]. Applying Lemma 1(a) to every term and telescoping Sum_{k=1}^{n-1} d_k = y_n - y_1 <= L gives
+  Sum_{k=1}^{n-1} f(y_{k+1} - y_k) <= Sum_{k=1}^{n-1} (alpha (y_{k+1} - y_k) + beta(alpha))
+                                    = alpha (y_n - y_1) + (n - 1) beta(alpha)
+                                    <= alpha L + (n - 1) beta(alpha).  Q.E.D.
+
+Application to D10 n = 6 (and up to D16 n = 6):
+For any integer cap profile 1 <= a_1 <= ... <= a_n <= A = Delta - n + 2, each unit cap jump at cut i >= 1 multiplies h by (r + i)/(r + i - 1) <= (r + 1)/r, so telescoping yields L = log(h_n / h_1) <= log((A + 1)/2).
+- Milestone D10, n = 6 (A = 6, L <= log(7/2) = 1.252763...): choose alpha = 1/2.
+  Constraint: phi_{1/2}(log(7/2)) = (1/2)(1 + log 7) - 12/7 = 1.472955... - 1.714286... < 0.
+  Path bound: (1/2) log(7/2) + 5(1/2 - (1/2) log 2) = 0.626381... + 0.767132... = 1.393514... < 5/3 = 1.666667...
+  Hence every D10 poset with a 6-element equal-lower (or equal-upper) antichain B has a balanced pair inside B.
+- Sufficient bound at n = 6 (D16, n = 6, A = 12, L <= log(13/2) = 1.871802...): choose alpha = 21/40 = 0.525.
+  Constraint: (21/40)(1 + log(13/2) - log(21/40)) = 1.845984... < 24/13 = 1.846154...
+  Path bound: (21/40) log(13/2) + 5 beta(21/40) = 1.666259... < 5/3.
+  Thus Theorem 1 covers n = 6 all the way to Delta <= 16.
+
+----------------------------------------------------------------------
+
+4. Proposition 2 (Scalar supporting-line method limit and unrestricted scalar sawtooth control).
+Let alpha_inf = 0.304576... be the unique root in (0, 1) of beta(alpha) = 1/3 (i.e., alpha(1 - log alpha) = 2/3), and let L_inf = 4.334636... be the unique positive root of phi_{alpha_inf}(L) = 0.
+(a) Theorem 1 yields an upper bound <= (n - 1)/3 for sufficiently large n if and only if L < L_inf.
+(b) Scalar counterexample for L > 4.3562: for any L > 0 and any integer r >= 1, consider the periodic (r + 1)-step sawtooth sequence in [0, L] repeating the cycle
+      0, L/r, 2L/r, ..., L, 0, L/r, ...
+    Each cycle of r + 1 edges earns r(1 - e^{-L/r}) - (1 - e^{-L}), an average margin per edge of
+      rho_r(L) := [r(1 - e^{-L/r}) - (1 - e^{-L})] / (r + 1).
+    At r = 4, rho_4(L) = 1/3 at L_4 = 4.356150...; for every L > L_4 (for example L = 4.37 gives rho_4(4.37) = 0.334229... > 1/3), taking n = 5k + 1 vertices gives a path of length n - 1 = 5k with margin sum 5k * rho_4(L) > (n - 1)/3.
+Thus no uniform path bound using only spread can close all unrestricted scalar paths above this threshold; actual effective cap chains impose extra constraints, so this is not a poset counterexample.
+
+----------------------------------------------------------------------
+
+5. Theorem 3 (Clamped Cap-Profile Supporting-Line Bound).
+To overcome the pure-spread saturation for large n, exploit the exact cap factor chain h_{j+1}/h_j = (a_{j+1} + j)/(a_j + j).
+
+Theorem 3. For any genuine integer cap profile 1 <= a_1 <= ... <= a_n <= A, any permutation pi in S_n, any integer cut m in {1, ..., n - 1}, and any alpha in (0, 1] satisfying phi_alpha(L_m) <= 0 where L_m := log((A + m)/(m + 1)),
+  Sum_{k=1}^{n-1} f(x_{pi(k+1)} - x_{pi(k)}) <= (m - 1) + alpha L_m + (n - m) beta(alpha).
+
+Proof of Theorem 3.
+First, bound the log-spread of the upper tail {m, m + 1, ..., n}: for every j >= m, since a_{j+1} >= a_j >= 1,
+  (a_{j+1} + j)/(a_j + j) = 1 + (a_{j+1} - a_j)/(a_j + j) <= 1 + (a_{j+1} - a_j)/(a_j + m) = (a_{j+1} + m)/(a_j + m).
+Multiplying from j = m to n - 1 telescopes to
+  x_n - x_m = log(h_n / h_m) <= log((a_n + m)/(a_m + m)) <= log((A + m)/(m + 1)) = L_m.
+
+Now partition {1, ..., n} into S_low = {1, ..., m - 1} (size m - 1) and S_high = {m, ..., n}, and define the clamped log-lengths
+  x~_i := max(x_i, x_m) in [x_m, x_n]   for all i in {1, ..., n}.
+Because x~_v - x~_u in [-(x_n - x_m), x_n - x_m] subset [-L_m, L_m] and phi_alpha(L_m) <= 0, Lemma 1(a)-(b) gives f(x~_v - x~_u) <= alpha (x~_v - x~_u) + beta(alpha) for all u, v. Now examine every directed edge (u, v) = (pi(k), pi(k + 1)) of the path:
+- Case 1 (u in S_high, v in S_high): x_v - x_u = x~_v - x~_u, so
+    f(x_v - x_u) = f(x~_v - x~_u) <= alpha (x~_v - x~_u) + beta(alpha).
+- Case 2 (u in S_high, v in S_low): x_v <= x_m = x~_v <= x~_u = x_u, so x_v - x_u <= x~_v - x~_u. Because f is strictly increasing on R,
+    f(x_v - x_u) <= f(x~_v - x~_u) <= alpha (x~_v - x~_u) + beta(alpha).
+- Case 3 (u in S_low, v arbitrary): here x~_u = x_m <= x~_v, so alpha (x~_v - x~_u) >= 0. Since f(d) <= 1 for all d in R,
+    f(x_v - x_u) <= 1 <= alpha (x~_v - x~_u) + beta(alpha) + (1 - beta(alpha)).
+
+In the directed Hamilton path pi(1) -> pi(2) -> ... -> pi(n), every vertex has out-degree at most 1, so AT MOST |S_low| = m - 1 edges fall into Case 3 (leaving S_low). Summing over all n - 1 edges and telescoping Sum_{k=1}^{n-1} (x~_{pi(k+1)} - x~_{pi(k)}) = x~_{pi(n)} - x~_{pi(1)} <= x_n - x_m <= L_m yields
+  Sum_{k=1}^{n-1} f(x_{pi(k+1)} - x_{pi(k)})
+    <= alpha L_m + (n - 1) beta(alpha) + (m - 1)(1 - beta(alpha))
+     = (m - 1) + alpha L_m + (n - m) beta(alpha).  Q.E.D.
+
+----------------------------------------------------------------------
+
+6. Corollary 4 (Explicit Width-Free Global Linear Degree Thresholds).
+(a) Global threshold for all n >= 4:
+    If n >= 4 and Delta <= 3n - 5 (equivalently A = Delta - n + 2 <= 2n - 3), then B contains a balanced pair.
+
+Proof of (a).
+By monotonicity in A, we may assume A = 2n - 3. Notice that for any fixed alpha in (0, 1] with beta(alpha) < 1/3, the function
+  H_alpha(x) := alpha log x - (1/3 - beta(alpha)) x   (x > 0)
+has derivative H_alpha'(x) = alpha/x - (1/3 - beta(alpha)), which is strictly negative for all x > x_peak(alpha) := alpha / (1/3 - beta(alpha)).
+
+For 4 <= n <= 29, take m = 1, so L_1 = log((A + 1)/2) = log(n - 1). We verify four explicit constant slopes covering [4, 29] via Lemma 1(b) (checking phi_alpha at the right endpoint) and strict decrease of H_alpha(x) for x = n - 1 >= x_peak(alpha) (checking H_alpha at the left endpoint):
+1. n in {4, 5} (x in [3, 4], L_1 <= log 4): take alpha = 3/5.
+   - beta(3/5) = 0.093505..., x_peak = 2.5018... < 3.
+   - Constraint at L = log 4: phi_{3/5}(log 4) = (3/5)(1 + log(20/3)) - 7/4 = 1.73827... - 1.75 < 0.
+   - Path bound at x = 3: H_{3/5}(3) = (3/5) log 3 - (1/3 - beta(3/5))*3 = -0.0603... < 0.
+2. n in [6, 8] (x in [5, 7], L_1 <= log 7): take alpha = 1/2.
+   - beta(1/2) = 0.153426..., x_peak = 2.7792... < 5.
+   - Constraint at L = log 7: phi_{1/2}(log 7) = (1/2)(1 + log 14) - 13/7 = 1.81953... - 1.85714... < 0.
+   - Path bound at x = 5: H_{1/2}(5) = (1/2) log 5 - (1/3 - beta(1/2))*5 = -0.0948... < 0.
+3. n in [8, 15] (x in [7, 14], L_1 <= log 14): take alpha = 3/7.
+   - beta(3/7) = 0.208301..., x_peak = 3.4277... < 7.
+   - Constraint at L = log 14: phi_{3/7}(log 14) = (3/7)(1 + log(98/3)) - 27/14 = 1.92272... - 1.92857... < 0.
+   - Path bound at x = 7: H_{3/7}(7) = (3/7) log 7 - (1/3 - beta(3/7))*7 = -0.0412... < 0.
+4. n in [16, 29] (x in [15, 28], L_1 <= log 28): take alpha = 1/e.
+   - beta(1/e) = 1 - 2/e = 0.264241..., x_peak = 1/(e/3 - (e - 2)) = 5.3245... < 15.
+   - Constraint at L = log 28: phi_{1/e}(log 28) = (2 + log 28)/e - 55/28 = 1.96161... - 1.96429... < 0.
+   - Path bound at x = 15: H_{1/e}(15) = (1/e) log 15 - (2/e - 2/3)*15 = -0.0401... < 0.
+
+For n >= 30 (where A = 2n - 3 >= 57), take alpha = 1/e and m = ceil((A - 28)/27) >= 2. Note m <= ceil((2n - 31)/27) < n - 1, and 27m + 28 >= A implies (A + m)/(m + 1) <= 28, so L_m <= log 28 and phi_{1/e}(L_m) <= phi_{1/e}(log 28) < 0 by Lemma 1(b). By Theorem 3, the path sum is <= (n - 1)/3 whenever
+  (m - 1) + (1/e) log 28 + (n - m)(1 - 2/e) <= (n - 1)/3
+  <==> (2/e)(m - 1) <= (2/e - 2/3)(n - 1) - (1/e) log 28
+  <==> m - 1 <= (1 - e/3)(n - 1) - (1/2) log 28.
+At n = 30, m = ceil(29/27) = 2, so m - 1 = 1 < (1 - e/3)(29) - (1/2) log 28 = 1.05717...
+For all n >= 31, m - 1 < (A - 28)/27 = (2n - 31)/27. Since the linear gap
+  G(n) := [(1 - e/3)(n - 1) - (1/2) log 28] - (2n - 31)/27
+has positive slope (1 - e/3) - 2/27 = 0.093906... - 0.074074... = 0.019832... > 0 and G(31) = 1.15108... - 1.14815... = 0.00293... > 0, we have G(n) > 0 for all n >= 31. This completes the proof of (a).
+
+
+By duality, reversing the poset transfers the equal-lower assertion to an actual equal-upper antichain, preserving original probabilities up to reversal.
+
+### NEON-2-003 independent mathematical audit: exact effective spread, clamped path bound, corrected asymptotic
+
+Root and independent mathematical PASS: Theorem1, Lemma1, Theorem3, Corollary4(a) and dual(c), including finite D16,n=6 and all n≥4, Δ≤3n−5. Corollary4(b) as printed has a small but genuine numerical failure; repair below. Proposition2 concerns arbitrary **scalar** log-spread paths and sharpness of the supporting-line method, not sharpness in actual posets. No W4 grade/count or claim of novel literature priority.
+
+## True representation and cap budget
+After stopping original uniform LE immediately after last element of identical strict lower set D (before any B member), fix the actual prefix and residual exterior word deleting B. All B are free antichain labels whose actual legal holes are initial prefixes before their first remaining successor. A residual word element before such first successor must be incomparable to that B member (no lower constraints left, no successor before first); hence each actual number of allowed holes a_i≤Δ−(n−1)+1=Δ−n+2. Prefix may include other incomparable points already, only improving bound. Conditioned original law is uniform over all actual legal restorations.
+
+Represent actual exterior holes by independent Exp(1) gaps, and each marker by continuous uniform coordinate in its allowed prefix length G_i, under the true product volume tilt ∏ G_i. Ordered same-hole marker coordinates contribute gap^q/q!, whose Exp moment equals one, counting each labeled insertion order exactly. Thus averaged conditional comparison equals original uniform restoration law, without asserting post-tilt independence. For sorted a_i, independent successive nested Gamma prefix ratios have beta means under product tilt (a_j+j)/(a_{j+1}+j) (cumulative j marks). Hence for i<k, E_tilt G_i/G_k=∏_{j=i}^{k−1}(a_j+j)/(a_{j+1}+j)=h_i/h_k. Actual pairwise skew m(i,k)=1−h_i/h_k, reverse negative; same actual measure for every comparison. This independently supports the accepted effective interval representation, and no joint independence of effective surrogate uniforms used.
+
+Strong original order on B follows by union bound >1/3 and non-balance; fixed Hamilton path chosen once in full original law. Conditional pairwise formula gives f(d)=sgn(d)(1−exp(−|d|)) on signed log-length differences. Alpha tangent for d≥0 is exact by minimization at −log alpha; negative half interval convex, so endpoint test phi_alpha(L)≤0 sufficient; phi convex in L with phi(0)=−beta≤0. Telescoping gives Theorem1 as printed. Spread from j≥m bounded directly by (a_{j+1}+m)/(a_j+m) then telescope, giving L_m≤log((A+m)/(m+1)). The clamping bound is correct: raising bottom m−1 vertices to x_m only increases f on edges entering them from high, leaves high-high unchanged, and costs at most 1−beta per outgoing low edge. At most m−1 such edges; path telescopes, yielding (m−1)+alpha L_m+(n−m)beta. All on actual fixed path and full original mixture.
+
+## Reproducible rigorous numerical intervals
+All logarithms below can be bounded using exact rational positive-term series log t=2Σ_{j=0}^{511} u^{2j+1}/(2j+1)+R, u=(t−1)/(t+1) for t≥1, log reciprocal for t<1. 0≤R≤2u^1025/[1025(1−u²)]<10^−23 for these inputs (u≤.95). For e and exp(s) with 0≤s≤5 use Σ_{j=0}^{60}s^j/j! and remainder ≤(s^61/61!)/(1−s/62)<10^−26; exp(−s) reciprocal. Exact positive recurrence terms and outward rational interval operations suffice. The table below was independently computed using fixed decimal denominator 10^30, every multiply/divide rounded outward, adding the two indicated rigorous remainder bounds; final interval bounds rounded outward to 12 decimal places. They can be verified from the finite rational series, not relying on unqualified floating-point signs.
+
+Finite all-n proof choices (alpha, phi at right L endpoint, H_alpha(x) at left x endpoint, derivative peak):
+3/5, log4: phi in [−.011728009069,−.011728009068], H(3) in [−.060318749578,−.060318749577], peak in [2.501785570301,2.501785570302].
+1/2, log7: phi in [−.037614192336,−.037614192335], H(5) in [−.094815661850,−.094815661849], peak in [2.779214884885,2.779214884886].
+3/7, log14: phi in [−.005847775714,−.005847775713], H(7) in [−.041265422043,−.041265422042], peak in [3.427682524744,3.427682524745].
+1/e, log28: phi in [−.002677298871,−.002677298870], H(15) in [−.040147240498,−.040147240497], peak in [5.324470167455,5.324470167456].
+Thus all finite intervals n=4..29 as supplied, and decreasing H on each actual range. Large n proof m=ceil((2n−31)/27) valid for n≥30, 2≤m<n−1; resulting slope (1−e/3)−2/27 in [.019831983106,.019831983107], right budget at n30 in [1.057173403141,1.057173403142]>1, gap at n31 in [.002931312173,.002931312174]>0, so all n≥30 pass. Explicit Δ≤3n−5 rigorously proven. This almost doubles prior 1.5n−2 threshold (one less than twice that expression), not 'more than doubling'. 
+
+D10,n6 alpha=1/2,L=log(7/2): phi in [−.241330639759,−.241330639758], path upper in [1.393513532847,1.393513532848] <5/3.
+D16,n6 alpha=21/40,L=log(13/2): phi in [−.000170269676,−.000170269675], path upper in [1.666258974848,1.666258974849] <5/3.
+Monotonic smaller Δ follows from same L/phi convexity. No proof that D16 is optimal.
+
+## Correct asymptotic statement
+Printed alpha=.36553,theta=.091,L0=3.37106 fails the claimed strict budget: theta+(1−theta)beta(A)=.3333376521176>1/3. Also theta(exp(L0)−1)=2.55795236<2.558; a literal 3.558n−O(1) threshold does not follow by rounding upwards a coefficient of n. Valid repaired explicit parameters:
+ alpha=36563/100000=.36563,
+ theta=91118/1000000=.091118,
+ L0=33698/10000=3.3698.
+Rational intervals via above series:
+ phi_alpha(L0) ∈[−.000000960164,−.000000960163] <0;
+ ell=theta+(1−theta)beta ∈[.333332735461,.333332735462] <1/3;
+ theta(exp(L0)−1) ∈[2.557929365994,2.557929365995] >2.5579;
+ alpha L0=1.232099974 exactly.
+For m=floor(theta n) and n≥1,000,000, m valid and m≥theta n−1. If Δ≤3.5579 n−2, then A≤2.5579 n < theta n(exp(L0)−1), and
+ exp(L0)(m+1)−m=(exp(L0)−1)m+exp(L0)≥theta n(exp(L0)−1)+1>A.
+Thus L_m≤L0. Path upper ≤ n ell−1+alpha L0, since m≤theta n and 1−beta≥0. Compare (n−1)/3: sufficient n(1/3−ell)≥alpha L0−2/3. RHS<.566; n≥1,000,000 left> .5978, strict. Therefore literal asymptotic Δ≤3.5579 n−O(1) is valid, indeed the stated explicit −2 and n threshold. Can describe as approximately 3.558n, clearly rounded, not literal Δ≤3.558n−O(1). No claim of optimal slope.
+
+## Scalar barrier and precise scope of “sharpness”
+beta decreases strictly on (0,1); alpha_inf defined beta=1/3 unique. phi_alpha increases with alpha for L>0 (derivative L−log alpha>0); phi convex in L with negative at0 and positive slope at large L => unique positive root L_inf. Theorem1 can eventually meet path threshold iff L<L_inf: for L<L_inf choose alpha slightly above alpha_inf (strict negative phi and beta<1/3), for L≥L_inf any alpha≥alpha_inf violates phi except equality root with positive alpha L, and alpha<alpha_inf beta>1/3. Certified brackets alpha_inf in (.304576142,.304576143), L_inf in (4.334635,4.334637): beta lower/upper gap vs1/3 intervals [5.24e−10,5.25e−10], [−6.65e−10,−6.64e−10]; phi at lower L with upper alpha negative in [−.000000265927,−.000000265926], at upper L with lower alpha positive in [.000000311489,.000000311490]. 
+
+Sawtooth unrestricted scalar sequence has average rho4(L) exactly as supplied, strictly increasing for L>0 (derivative (exp(−L/4)−exp(−L))/5). Certified unique threshold in (4.356150,4.356151): rho4−1/3 intervals at endpoints [−3.775e−9,−3.774e−9] and [6.0967e−8,6.0968e−8]; rho4(4.37) in [.334228646294,.334228646295]. This refutes a pure-spread bound for arbitrary scalar paths above that threshold. It is NOT an actual-poset counterexample: effective cap chain imposes additional genuine integer restrictions. Gap between method L_inf and sawtooth barrier L4 not eliminated. No sharp true-poset claim.
+
+Conclusion: all finite/exact theoretical conclusions in supplied answer pass, with corrected rigorously valid literal asymptotic coefficient 3.5579 and careful scalar-only sharpness. Scoped repaired COMPLETE; no source grade.
