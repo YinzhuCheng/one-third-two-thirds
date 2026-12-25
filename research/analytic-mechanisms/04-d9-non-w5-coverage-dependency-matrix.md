@@ -890,3 +890,69 @@ Weight subtlety: for t≥2, original s0,s1 and all spectators of these sources A
 All original Branch I/II true caps and H covered. Repairs author's abbreviated same-slot 2:1 claim, gives explicit maximum-domain disjoint reserve allocation with true cap restriction and permanent strict spare, and justifies H1 larger-root shift without changing original weights. Exact source mapping24 obligations curator separately confirmed; theorem2 mathematical PASS after root review. No reliance on per-cap sign tables.
 
 Original source membership: tag11 10234 (part 0:0–7), 10243 (part 0:8–15), 10423 (part 0:16–19 and part1:0–3), each eight original controls, each m0/m1 four. All fixed original S(1,0). Disjoint from theorem1 and prior signed groups. Strict original1280 +24→**163/315=51.75%**, other claimed C5 62 pending. No parent count.
+
+
+## Independent 1825 audit — actual Q0107 1266 slot2 fixed comparison, strict analytic ramp repair
+
+Source: the corresponding proof source; exact guard trace the corresponding proof source; candidate the corresponding proof source. This audits ONLY original slot2 (44 source groups, independently verified literal count), original strong order x→z→d→c→y→w. The alternative fixed score J=S_dc+S_cy must be positive under no-balance, since both actual arrows fixed; proving J≤0 closes this actual scope. No assumptions on a vs b or a vs B comparisons. No source grade from this note alone.
+
+### Exact true outer reduction and slot OR
+
+Actual A={a}, B root b and x,y,z,w with x<y<w,z<w, each B nonroot above b and incomparable a. Actual C comprises common descendants of a,b. c sole actual zero C-min (incomparable all four B nonroots), d unique actual x-only C-min (x<d, incomparable y,z,w,c), both above a,b. Remove marked x,y,z,w,c,d and a, retain b and every other actual C″ label in its true extension word. All C″ above a,b. No C″ can be below a B nonroot (transitivity would make a comparable) or below true C-min c,d. Thus all remaining genuine constraints from the fixed exterior to marked x,y,z,w,c,d are actual upper caps; internal actual comparisons precisely those stated. Real restoration conditional on fixed C″ word is discrete uniform extension count, each legal full labelled word once. Number physical slots before first C″ and after each name starts at1; cap for a restored label is first physical slot before an actual successor, or terminal. Actual known incomparable counts of x,y,z,w,c,d respectively 3,4,5,3,5,4 from the names {a,x,y,z,w,c,d}: for x a,z,c; y a,z,c,d; z a,x,y,c,d; w a,c,d; c x,y,z,w,d; d y,z,w,c. Any C″ preceding first successor also incomparable to that label, because no C″ is predecessor. Under Δ9 physical caps X,Y,Z,W,C,D≤7,6,5,7,5,6 (remaining budget plus1). Actual first C″ if any either an original nonzero C-min, hence supported by some B, or descends an actual C-min; if latter is c or d their deadline is1, if another nonzero min then transitive B support. A y/w support implies x (or z for w) support, d support implies x support. Thus min(X,Z,C)=1. Terminal empty C″ all caps1. True x<y<w,z<w,x<d imply X≤Y≤W,Z≤W,X≤D; tie orders retained, no forced rank within incomparable ties. This exhausts actual source guard for all 11 true support parents and original slot2, no use of the extra slot4 exclusive mask gate.
+
+Restore a last. Since a incomparable b and all B nonroots, but above neither c,d,C″ (rather a strictly BEFORE them), it has exactly 2+k allowed positions, where k is number initial B nonroots before first of c,d,C″. The two baseline slots are before b and directly after b; additional k positions after those initial B names. This is genuine a weight per full marked word, not replacing it by common weight. b is before every B nonroot and all C, no assumption on actual a,b probability. Every full allowed extension belongs exactly one frozen exterior word, d physical slot e≥1, and later specified true internal placements, so e≥2 and e=1 exhaust actual original configurations, including d,c/y ties.
+
+### e≥2 — exact fixed d rank and donor proof
+
+If C<e, d<c impossible so J≤−1 per full word. Else C≥e≥2, C≤5. Fix actual x,z,w positions and their relative order and d slot e (including actual order relative fixed names); vary feasible y,c. If y before d, every c gives J≤−1, with J=−4 iff y<c<d. If y after d, h actual y slot≥e, k0=#initial B (x,z only), δ=k0(k0+1)/2. T=C+2+I_h+I_z+I_w true c insertion slots, I_v=1 iff its slot≤C (x,d always within cap). a weighted total N=(2+k0)T−δ, since initial c before each of k0 initial names loses the triangular number of positions. Number of c slots strictly between d,y = L=min(C,h)−e+1+I, with I=1 exactly if z strictly between d,y and its slot≤C. All these get weight2+k0 (d not initial). Thus J=3(2+k0)L−N=(2+k0)(3L−T)+δ. Put ℓ(h)=C−3min(C,h)+3e−3+I_h. EXACT
+T−3L=ℓ(h)+2+I_z+I_w−3I.
+Therefore if z≤C, lower ℓ(h), strengthened ℓ+3 when I=0; if z>C lower ℓ+2. This preserves same actual d/y slot tie, no interpolation.
+
+If z not initial, because C≥2 and first cap min(X,Z,C)=1, x initial mandatory: k0=1,δ=1. Ordinary y order at each h=e..6, at most one extra y/z same-gap order (one h=k), which has y before z and I=0. Hence positive debt bounded by geometric arithmetic ramps from J≤1−3ℓ, plus extra 1−3(ℓ+3) for z≤C (actual tie necessarily h≤C), or common shift+2 when z>C. All donor y positions h=1 after x, 2..e with h=e before d exist whenever any positive source exists, since actual y cap≥e, y<w and w after d in source; move y earlier preserves. Same frozen x/z/w/d/exterior. y1 has two initial B (x,y), and N≥4(C+3+I_z)−3; others initial x only and N≥3(C+3+I_z)−1. Every donor has at least one true c insertion between y,d (even same e before d) adding −3 times a weight≥2 to already negative −N. Total reserve ≥(3e+1)(C+3+I_z)+5e−2. In particular e≥3 ≥73 and e2 equals 7C+36 for z≤C, 7C+29 for z>C.
+
+If z initial, I_z=1,I=0, no late y/z tie. ℓ+3 lower. If x not initial, k0=1,δ1; mandatory donor y before d in the same e physical gap after x exists (x<d), N≥3(C+4)−1, c between y,d adds ≥9, reserve≥3C+20. If x initial too, k0=2,δ3; y1 after x donor has k0=3, N≥5(C+4)−6, c reverse reserve≥6, hence reserve≥5C+20.
+
+### Uniform analytic payment replacing all ramp rows
+
+This is a strict stronger proof of the original author ramp bounds, eliminating any finite ramp-table bearing. For e≥3, ℓ≥3e−2C−3≥−4 and at most four h plus one late tie. If z not initial debt≤5*13=65<73. If z initial ℓ+3≥−1; with x not initial debt≤4*4=16<3C+20; with x initial debt≤4*7=28<5C+20.
+
+For e=2, write A=6C−11 on real C∈[2,5]. Enumerate algebraic ramp levels by reverse j=C−h, not cap profiles: at h≤C ordinary charge A−9j (j≥0); at h>C A+3. For each case below higher levels not shown are nonpositive throughout interval, and extra late tie at most one.
+1. z≤C noninitial: actual tie h≤C strengthened +3 so debt ≤ A+2(A−9)_++(A−18)_++(6−C)(A+3). Positive parts convex, chord bound between C=2 and5 gives 2(A−9)_++(A−18)_+ ≤ 7(C−2). Thus debt≤−6C²+57C−73. Reserve7C+36 minus this ≥6C²−50C+109>0, discriminant −116.
+2. z>C noninitial: shift+2 gives debt≤(6C−17)_++(6C−26)_++(7−C)(6C−14)_+. For C≤7/3 zero. Else first two by chord ≤17(C−2)/3. Reserve7C+29 difference ≥(18C²−164C+415)/3>0, discriminant−2984.
+3. z initial,x not initial: shift+3 gives debt≤(6C−20)_++(6C−29)_++(6−C)(6C−17)_+. Zero for C≤17/6; else first two chord ≤11(C−2)/3. Reserve3C+20 difference ≥(18C²−161C+388)/3>0, discriminant−2015.
+4. z,x initial: charge δ3−4(ℓ+3), head8C−25 and step12; debt≤(8C−25)_++(8C−37)_++(6−C)(8C−21)_+. Zero C≤21/8; else first two chord≤6(C−2). Reserve5C+20 difference≥8C²−70C+158>0, discriminant−156.
+All bounds are common analytic scalar inequalities, no finite profile or coefficient sign table. For independent check the candidate's listed 10 ramp maxima also reproduce exactly, but unnecessary to this payment.
+
+### e=1 — actual initial local orders and exact donor polynomials
+
+Now d initial implies x initial by true x<d. Fix actual w slot t, z slot k, y slot h, all cap/real order restrictions. w after y,z at any ties; x<y. For any genuine initial word excluding c, c insertion at position j (before j+1th name, j starts0) gets weight2+min(j,index d), index d starts0. If c later, weight2+index d. Actual J per insertion is 2 if d<c<y, −4 if y<c<d, −1 otherwise. Direct sum over positions yields the exact local initial word list below. This is small actual rank identity, not an input sign table.
+
+w1: 11 actual B/d internal orders (all initial), with (initial c sum, later slot weight):
+xydzw(−33,4), xyzdw(−51,5), xyzwd(−71,6), xdyzw(−8,3), xdzyw(1,3), xzydw(−39,5), xzywd(−59,6), xzdyw(−9,4), zxydw(−39,5), zxywd(−59,6), zxdyw(−9,4). Total−376, later −51 each. Exact mandatory w1 reserve ≥376, since all actual caps≥1 and all true core comparisons allow a total initial word.
+
+w≥2,z1,y1: 8 initial orders with (initial c sum, later weight):
+xyzd(−46,5), xydz(−29,4), xzyd(−34,5), xzdy(−5,4), xdyz(−5,3), xdzy(4,3), zxyd(−34,5), zxdy(−5,4). Total−154, later −33 each. Full row −154−33(C−1+I_w).
+
+w≥2,z1,y h≥2: xzd(−1,4), xdz(7,3), zxd(−1,4). Initial sum5; later c before y +22, after y −11. Full row 33min(C,h)−11C−17−11(I_h+I_w).
+
+w≥2,z k≥2,y1: xyd(−25,4), xdy(−2,3), initial−27, later−7. Full row −27−7(C−1+I_z+I_w).
+
+w≥2,z k≥2,y h≥2: sole initial xd, initial+1, later before y +6, after y −3. b(h)=9min(C,h)−3C−5−3(I_h+I_z+I_w). If h<k one true order row b(h); h>k one true order row b(h)+9I_z; h=k both genuine y/z orders row 2b(h)+9I_z (no tie is dropped). This follows directly counting c slots before y: min(C,h)−1 plus z factor iff z before y and cap≤C.
+
+Actual y slots form prefix h=1..min(Y,w), with all true y/z tie orders; y1 mandatory because x initial. Late rows nondecreasing in h except tie multiplicity, whose average b+4.5I_z lies between adjacent monotone rows, so their signs switch at most negative→nonnegative. Therefore maximal partial total occurs at y1 only or largest h bound B=min(6,w). Likewise z=1 mandatory; each actual z group k=2..min(Z,w) may be upper bounded by max(0,full endpoint total), retaining obligatory z1. This is valid on original exact true prefix, not an arbitrary cap reweight.
+
+When w≤C all I=1, take B=E=w≤5 and weaken C down to w: all late rows and donors increase. Sum z1 at B=w gives 5.5w²−44.5w−148, convex and negative at w2,w5. Every z≥2 full endpoint total is independent of k, equal 1.5w²−7.5w−34 (negative on [2,5] by convexity endpoints): tie extra b(k)+9(w−k+1)=9w−3C−5 cancels k. y1 endpoints also negative. Thus w≤C all paid.
+
+When w>C put B=min(6,w), E=min(5,w), K=BC−C(C−1)/2−1 (sum min(C,h) over h2..B). Full z1 endpoint total Z and z≥2 U if k≤C, V otherwise:
+Z=−154−33(C−1)+33K−(B−1)(11C+17)−11(C−1).
+U=−27−7C+9K−(B−1)(3C+8)−3(C−1)+9B−3C−2.
+V=−27−7(C−1)+9K−(B−1)(3C+5)−3(C−1)+6C−5.
+U tie term is b(k)+9(B−k+1)=9B−3C−2; V tie term b(k)=6C−5. These identities follow by literal arithmetic rank sums, all actual I retained. The combined upper max(z1 y1,Z)+(min(C,E)−1)U_+ +(E−min(C,E))V_+ is nondecreasing w as w>C: each added h>C gives positive row (z1 22C−17≥5; k≤C 6C+1≥7; k>C 6C−5≥1), existing k≤old B so no lost tie; newly admitted k is a new nonnegative truncated group. z1 y1 constant in this range.
+
+For w≤5 use B=E=5, C≤4, u=C−1. Exact quadratics Z=−134+60.5u−16.5u²<−78; U=−2+15.5u−4.5u²<12; V=−22+24.5u−4.5u²<12 by completing squares on all real u. z1 y1≤−154, at most four other z groups: total <−78+48=−30. For w6,7 use B=6,E=5, C≤5: Z=−129+82.5u−16.5u²<−25; U=5+21.5u−4.5u²<31; V=−21+30.5u−4.5u²<31, same simple squares. So each such true w group debt <−25+124=99. Mandatory w1 reserve≥376 pays both; all other w groups negative. True smaller W cap truncates groups without removing mandatory w1. Same fixed e1 and exterior law across w, all other exact weights unchanged.
+
+### Verdict
+PASS for mathematical original slot2 scope. Actual fixed S_dc+S_cy score valid, complete actual physical e OR, no missing same-slot paths, no extra a/b comparison, no assumption excluding nonzero C-min besides original sole zero/one mask1 guard. Strict analytic ramp enhancement avoids candidate's short finite ramp value list entirely; all remaining local sums explicit actual words and ordinary scalar identities/endpoint inequalities, not finite shape/profile sign decisions. Original 44 source groups subject to independent curator reconciliation; no new count by auditor.
+
+
+Original exact source membership: three chunks 20+20+4, 30 direct and 14 Hsplit, 44 distinct original control signatures. Their 71 chart memberships cover exactly 66 unique actual physical words, five across distinct merge-boundary controls. Slot2 original actual fixed d position between z and c differs from slot1 and slot5; no repeated source obligation. Total strict **132/220=60%**; slots3/4 remaining88. No parent count.
