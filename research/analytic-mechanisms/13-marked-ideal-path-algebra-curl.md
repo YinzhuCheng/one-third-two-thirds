@@ -951,3 +951,140 @@ Let λ_p be actual FULL exterior-weight mass of true words with p the unique cen
 Proof relies only on exact coordinate pair kernel and true gq individual adjacent ratio bound; all actual six root factors retained, no posterior stick independence or mass estimate from raw word count. No global W6 count asserted.
 ## Further exact rank guard (not the same mass threshold)
 For remaining p-sole-center words one can refine the possible >2/3 cases without any probability estimate. Orient the fixed path so favorable endpoint p first/common lower (common upper dual). If the two subsequent true lengths appear in descending order, their exact coordinate score is r2(1−r1)≤1−r1, whose true expected value≤4/6=2/3 by gq. If they tie, the same holds. If increasing order, score d1+d2; with u≥2 it is ≤G by the same a/(a+3)+(4−a)/8 bound. If u=1 and maximal actual tail rank a3≤3, bound by a/(a+2)+(3−a)/6≤2/3 for integer a=a2∈[0,3]: equivalent (a−1)(a−2)≥0, true for every integer. If a3=4 and a2=4, tie as above; in the p-sole-center class a2 cannot be0. Hence only possible true words with score upper >2/3 have p sole center, u=1, original path other two in strictly increasing true lengths, a2∈{1,2,3}, a3=4 (common upper reversed). If this true rank pattern never occurs, fixed path closes; this is an exact structural guard. Alternatively use two separate bad budgets: good words from prior guard mass 1−λ_p with score≤G, p-sole-center fully aligned rank exception mass η≤λ_p score≤B_upper, all other p-sole words score≤2/3. Then sufficient (B_upper−2/3)η≤(2/3−G)(1−λ_p). It would be incorrect to simply apply old λ threshold to η alone because neutral p-sole words now have bound 2/3, not G. All masses remain actual full posterior.
+
+
+## Actual partial-neutral middle-q support layer and complementary fixed-path mass example
+
+### Partial neutral gateway middle-q: actual support-layer tilt, golden-ratio sufficient scalar boundary, and rank continuation
+
+Companion to signed general_true_multiple_neutral_prefix_telescoping_partial_gateway_rank_tilt.md. All true partial single-neutral fork assumptions remain: x,y,u,z fixed, U arbitrary arm of size m≥1, V arbitrary arm of size n≥1 with z below every V; w neutral to u,z,U, x,y<w, w may precede subset of V, no V→w, no U/W/V cross except own arms and w→V. Whole P or genuine common exterior module only. Q=V∪{w}, actual w minimal therein, C_w=V\U_Q(w) actual incomparable set, S=U_Q(w). No S→C_w by transitivity.
+
+Notation M=m/(n+2), R=(n+1)/(m+1), H0=8+3(M+R), K=5+3M+2R, κ=K/H0. Then 5/8≤κ<1, since 8K−5H0=9M+R≥0 and H0−K=3+R>0. Exact full Q-word weights H1=H0+K if w first, H0 otherwise. Let q=P_Q(w first). True complete P probabilities δ=P_P(w<z)=qK/(H0+qK) and P_P(w<v)=δ+(1−δ)P_Q(w<v) for v∈V. This is genuine original restriction tilt, never assume uniform induced Q. Prior signed donor handles δ≥1/3 (upper δ<2/3 always). Low-q rank path handles q≤1/2 if true C_w nonempty chain (or more generally initial tilted comparison≤2/3).
+
+## Exact true V-layer weight
+
+Delete w from Q. In each actual uniform V word let i=initial C_w run before its first S label (sentinel all if S empty). Exactly i+1 true w placements, one first with H1 and i later with H0. Therefore q=1/(1+e), e=E_V i. Full original P restriction to V is weighted by H0(i+1)+K, i.e. 1+κ+i after a common factor. This holds even if i distribution depends arbitrarily on actual V internal constraints. In particular δ=κ/(1+κ+e).
+
+If C_w is a true nonempty chain, v0=min C_w is actual other minimum of Q; P_Q(w<v0)=q. Thus original P(w<v0)=(1+κ)/(1+κ+e). In residual where δ<1/3 and this initial tilted rank comparison is already >2/3, we have exact quantitative constraints e>2κ−1 and e<(1+κ)/2. If g_start≤2/3, prior rank-doubling path closes, so this is the only chain-start residual.
+
+## All-degree singleton incomparable with unique actual successor-min
+
+Assume C_w={v0}, S nonempty and has unique actual minimum s. Then if v0<s, all S above v0, i=1 in every true V word, e=1,q=1/2, prior low-q chain tilt closes. Else v0∥s (S→v0 impossible), v0 true minimal V. In V restore v0 into any fixed true S word: s first, v0 incomparable s, so both before and immediately after s legal (no v0 predecessor and no successor among first s). Thus each S word at least2 legal slots, precisely one yielding v0 first. Hence e=P_V(v0 first)=P_V(v0<s)≤1/2. Since i is indicator v0 first, full true P weighted layer comparison
+P_P(v0<s)=e(2+κ)/(1+κ+e).
+If δ≥1/3, w,z already balanced. Else e>2κ−1. Lower threshold for v0<s is e≥(1+κ)/(5+3κ). It follows because
+(2κ−1)(5+3κ)−(1+κ)=6(κ²+κ−1)≥0
+whenever κ≥(sqrt(5)−1)/2; and actual κ≥5/8 exceeds that number (indeed (5/8)^2+5/8−1=1/64>0). This is the golden ratio reciprocal as the explicit scalar sufficient boundary, not a claim the sharp actual poset constant is golden. Upper threshold e≤2(1+κ)/(4+3κ) holds since e≤1/2 and κ≥0. Hence actual fixed v0,s balanced in original P. This proves complete partial neutral class C_w singleton and S unique actual minimum, ALL incomparability degrees, regardless middle q.
+
+If S has several actual minima, same argument offers a precise sufficient guard: if some fixed actual S minimum s incomparable v0 has P_V(v0<s)≤1/2 (true uniform V law, not full P), use exact affine V indicator tilt
+P_P(v0<s)=[(1+κ)P_V(v0<s)+e]/(1+κ+e).
+Lower bound P_V(v0<s)≥e gives same golden inequality. In residual g_start>2/3 we have e<(1+κ)/2, giving upper ≤2/3 for this s. The existence of such s is NOT automatic from multiple minima; separate actual same-predecessor or rank support guard needed. In the common actual module their strict predecessor sets coincide {x,y,z,w} plus common exterior lower, if they are incomparable v0, so previously signed D9 repeated predecessor criterion applies if at least four such actual minima. No blanket multiple-min closure.
+
+## Actual middle-q D8 boundary to the earlier selected candidates
+
+Take V={v0,v1} antichain, w<v1, U true chain length5, all other fork partial-neutral relations as above. Q words w v1 v0, w v0 v1, v0 w v1 give q=2/3. M=5/4,R=1/2,H0=53/4,K=39/4,Z=79/4. δ=26/79<1/3, original P(w<v0)=184/237>2/3. C'=1<2 and A=11/4, B'=1/2; both x/u and x/z prices positive; u/z price S=5/4>0. Therefore all prior four fork candidates and w-z and w-v0 unbalanced, despite C_w singleton. Actual Δ=8 (z incomparable x,u,w,U5; w incomparable u,z,U5,v0; v0 incomparable u,w,U5,v1). Yet original Q words have restoration weights proportional92,92,53, and P(v0<v1)=145/237 balanced. This is exactly the singleton support layer donor above. Not a counterexample to the conjecture.
+
+## Conditional larger-chain support layer and true weighted propagation appendix
+
+Suppose C_w true chain length d≥1 and S has unique actual minimum s. If v0<s then i≥1 always (all S above v0), q≤1/2 prior chain tilt. Else s∥v0, event v0<s iff i≥1, with p=P_V(i≥1) between e/d and min(e,1) from 0≤i≤d. Exact original
+g=P_P(v0<s)=[e+(1+κ)p]/(1+κ+e).
+For e<1 (middle q), sufficient fixed pair lower and upper are
+e≥(1+κ)/(2+3(1+κ)/d),
+e≤2(1+κ)/(4+3κ).
+These follow by substituting p≥e/d and p≤e respectively, and are actual support parameters, not claimed automatic.
+
+Further if S itself is an actual chain s1=s<...<s_n, then v0 has a true incomparable initial prefix s1..s_p (no S→C and any actual successor in S forces suffix above). p≥1 when s∥v0. Under actual V weight 1+κ+i, delete v0. In each true remaining word:
+- If first C_rest, v0 must insert first (true chain v0<C_rest), all comparisons v0<s_j succeed for j≤p.
+- If first s1, v0 legal slots form an actual initial prefix k before first successor (C_rest or first S successor). Its first slot before s1 gives i=1, weight2+κ. All other slots leave i=0, weight1+κ. Since actual prefix length p, k≤p+1. For target s_j, number weighted successful slots is (1+κ)min(j,k)+1 (first heavier), total (1+κ)k+1. Thus adjacent comparison weighted numerators increase by no more than factor2; terminal fraction ≥[(1+κ)p+1]/[(1+κ)(p+1)+1]≥1/2. Original removed word weights are actual denominators, so averaging preserves these inequalities. If initial g=P_P(v0<s)≤2/3, fixed rank crossing yields some actual v0,s_j balanced in FULL P. This drops separate lower e guard in true S-chain case; upper e≤2(1+κ)/(4+3κ) remains one sufficient start bound. If initial g>2/3 or S arbitrary without sufficient specific comparison, residual not claimed solved.
+
+No blanket all-partial-neutral theorem. Each conclusion retains true support and original full extension weights; all scalar manipulations analytic and no profile enumeration.
+
+
+### 1205gs — actual D9 W6 sole-center mass countercontrol and narrower rank compensation
+Concrete exact arithmetic illustration of 1205gr (pure three-root sole-center mass guard) and 1755's further narrowed rank mass guard, not a global proof by finite tables. Sources general_W6_separated_pure_wings_one_center_stick_paths_1205go.md §VII, general_W6_three_pure_side_fixed_endpoint_sole_center_mass_1755.md. All weights here are actual original full exterior weights. No source grade count.
+
+## 1. Genuine poset; exact width and degree
+Exterior E is ordinal sum of two antichains L={z,c,a,b,d,e} and U={u,v,a1,a2,b1,b2}, every L below every U. Six selected roots have actual omission rows
+A1={z,c,a,b}, A2={z,c,d,e}, A3={a,b,d,e} (permanent pure-left; support all U),
+B1={u,v,a1,a2}, B2={u,v,b1,b2} (permanent pure-right; support all L),
+M={z,c,u,v} (actual mixed-capable root).
+All exterior names not omitted by a root are comparable according to their true layer polarity (L below root, U above root). These D/U sets are actual exterior ideals/filters; every lower support below every upper support; no exterior name lies above one selected root and below another. Thus six roots are an actual antichain with exactly those omission rows and all true exterior relations as stated; no additional forced cross relations.
+
+Each root has incomparable degree 5+4=9. Every exterior L label has five incomparable same-layer peers and at most three omitted roots (z,c omitted by A1,A2,M; others by two A roots). Every U label has five same-layer peers and at most three omitted roots (u,v by B1,B2,M; others by one B root). So maximum degree exactly9. Width exactly6: roots form antichain size6. Exterior labels of an antichain belong to one layer only. In either layer, a set of ≥3 exterior labels is jointly omitted by at most one root (distinct size4 rows on that layer intersect in size2; M misses only2 there); if set size4, total≤5; size3 total≤4; size5 or6 no roots can join. A set of size2 has at most three jointly omitting roots, total≤5; singleton at most3, total≤4. Thus no antichain larger than6. All selected rows distinct, no twins, all pair Hamming distances≥4 (same-side pairs intersection2, row size4; L/R disjoint; M intersections at most2). This is not a counterexample to balanced pairs.
+
+A1,A2,A3 form a fixed pure-left triple, regardless of true word. If the first upper is u or v, all B1,B2,M miss it; all A roots support it. If last lower is z or c, exactly A3 supports that lower among A roots, hence A3 unique center. If last lower is d or e, A1 unique center; if a or b, A2 unique center. All these are true legal exterior permutations, as ordinal layers independent. Thus every potential fixed hazard terminal of the pure-left triple can be sole actual center, and no other selected row is subset of its row (all distinct size4). The earlier gr structural absence condition is genuinely not automatic, even in true D9 W6. We now calculate whether the simple bad mass inequality is automatic; it also is not.
+
+## 2. Exact original six-root full weight, positive Gamma cumulant formula
+Exterior words are exactly the 6! lower permutations concatenated with 6! upper permutations. In each actual word, for each root i let l_i be number of trailing lower names omitted by that root, r_i number of leading upper names omitted by it. Its actual window length V_i consists of the common core gap (rank1) plus left/right prefixes of lengths l_i,r_i. Under base independent unit Gamma gaps all V_i are real overlapping sums; true exterior weight proportional to E[∏_{i=1}^6 V_i] (common positive scale cancels across all words by homogeneity degree6). For a subset B of roots the shared actual gap count is exactly c(B)=1+min_{i∈B}l_i+min_{i∈B}r_i.
+
+For completeness, from independence of unit Gamma gaps,
+E exp(Σ_i t_i V_i)=∏_{gap g} (1−Σ_{i:g∈I_i}t_i)^{-1}.
+In its logarithm, coefficient of squarefree monomial ∏_{i∈B}t_i is (|B|−1)!·c(B): expand −log(1−x)=Σ x^k/k and count permutations of distinct indices. Exponentiating the log, coefficient of t1…t6 is therefore
+Z(l,r)=Σ_{set partitions π of {1,…,6}} ∏_{B∈π} (|B|−1)!·c(B).
+Squarefree terms of total degree six only; factor from exp cancels the order of the blocks. This is a positive exact joint moment formula, not multiplying separately averaged window lengths. It sums precisely all selected root volume factors under one original Gamma law.
+
+## 3. Compact reproducible exact aggregation
+All arithmetic integers. A direct small recurrence (standard Python pseudocode, no external packages) below reproduces masses. The lower and upper permutation rank vectors separately have 30 and18 distinct vectors, with multiplicities. This is finite arithmetic **only for a concrete countercontrol example**, not a sign-table proof of any family.
+
+from itertools import permutations
+from collections import Counter
+from math import factorial
+L = ('z','c','a','b','d','e')
+U = ('u','v','a1','a2','b1','b2')
+M = list(map(set,[
+ ('z','c','a','b'), ('z','c','d','e'), ('a','b','d','e'),
+ ('u','v','a1','a2'), ('u','v','b1','b2'), ('z','c','u','v')]))
+def prefix(p,S):
+    k=0
+    for z in p:
+        if z not in S: break
+        k+=1
+    return k
+lc=Counter(tuple(prefix(reversed(p),S) for S in M) for p in permutations(L))
+rc=Counter(tuple(prefix(p,S) for S in M) for p in permutations(U))
+def moment(l,r):
+    kappa=[0]*64
+    for B in range(1,64):
+        v=[i for i in range(6) if B>>i&1]
+        kappa[B]=factorial(len(v)-1)*(1+min(l[i] for i in v)+min(r[i] for i in v))
+    F=[0]*64
+    F[0]=1
+    for S in range(1,64):
+        head=S&(-S)
+        rest=S^head
+        T=rest
+        while True:
+            B=T|head
+            F[S]+=kappa[B]*F[S^B]
+            if T==0: break
+            T=(T-1)&rest
+    return F[63]
+total=0; sole=[0]*6; eta=Counter(); center_count=Counter()
+for l,nl in lc.items():
+  for r,nr in rc.items():
+    Z=nl*nr*moment(l,r)
+    total+=Z
+    C=[i for i in range(6) if l[i]+r[i]==0]
+    center_count[len(C)]+=Z
+    if len(C)==1:
+        p=C[0]; sole[p]+=Z
+        if p<3:
+            for a in range(3):
+                if a!=p:
+                    b=3-p-a
+                    if l[a]==4 and 1<=l[b]<=3:
+                        eta[(a,b,p)]+=Z
+
+Recurrence takes unique partition block containing lowest selected index head, so every set partition counted once. Output:
+total 1359575040.
+sole masses A1,A2,A3 = 203632640,203632640,260065280; others zero.
+center_count={1:667330560,2:277524480,3:414720000}; these sum to total.
+eta[(a,b,p)] (index0,1,2 for A1,A2,A3), where p sole center, a,b other roots in original pure-left path order and a has true tail rank4, b rank1..3, the 1755 narrow exception:
+p=0 or1, either order of other two:24090624.
+p=2, either order:31417344.
+The common core rank is1 in every actual word. All quantities exact counts of actual Gamma moment weight, not fractions of raw words.
+
+## 4. What these exact numbers prove (and what they do not)
+For every possible original terminal hazardous root p in the fixed pure-left triple, its actual sole-center mass λ_p≥203632640/1359575040>2/15 (cross multiply), and ≤260065280/1359575040<1/5. The old gr single bad-mass sufficient threshold (2/3−G)/(B−G)≈0.11906 is strictly smaller than 2/15: G=15/8−√(3/2), B=(13−2√14)/7; 2/3−G<1/60 since √(3/2)<49/40, and B−G>1/8 since B>11/14,G<21/32. Thus simple sole-center mass sufficiency fails for every possible hazard choice in this actual graph, not merely its absence guard. This is a countercontrol to any claim those sufficient mass conditions follow automatically from D9, not a claim of a genuinely unbalanced pair.
+
+But 1755's narrower rank exception succeeds. For every possible original strong order of the pure-left triple, let η be fully aligned rank-exception mass as computed above. η≤31417344/1359575040<1/40. The two-tier bound (B−2/3)η≤(2/3−G)(1−λ_p) is satisfied: B−2/3<1/8 (equivalently √14>179/48); 2/3−G>1/64 (√(3/2)>235/192); 1−λ_p>4/5. Hence lhs<1/320 while rhs>1/80. This rigorously closes the original fixed three-root strong path for any of its possible six orders using this actual example's exact full-law computation. The example therefore illustrates complementary mechanisms: the structural no-bad guard and the coarser .119 sole-center threshold fail, but actual rank refinement plus neutral middle mass pays. No broad D9 coverage or grade count inferred. If only seeking an example countercontrol, Section1 and sole masses already suffice; this additional computation identifies precisely which stronger mechanism can handle it.
+
