@@ -511,3 +511,19 @@ $$P_n(x)=\sum_{k=0}^n T_{n,k}x^{n-k},\quad T_{n,k}=T_{n-1,k}+(A_0n+k-1)T_{n-1,k-
 **lo 同一实际族的领先锐。** 固定实际外部支持、q probes 和 n cofactors，把真实链标签插入所有窗共有核内使 c→∞（实际 Δ 可增长）。$C\sim\Gamma(c)$ 独立固定外 gap；probe $C+V_i$，cofactor $C+T_j$，donor product $O$ 全外核且 $EO>0$。由 $(c)_k=c^k+k(k-1)c^{k-1}/2+O(c^{k-2})$ 展开相同原比例：
 $$P_c=EO\,c^{-q}[1+(-qn-q(q-1)/2-\sum_iEV_i+L)/c+O(c^{-2})],$$
 $L=\sum_j(E[OT_j]/EO-ET_j)\ge0$（真实外独立 Gamma 上，O,T_j 递增，Harris）。若 donor 支持互不交、各基础 shape b_i，则每项精确 $\sum_i shape(O_i\cap T_j)/b_i$，重叠 donor 仅保留一般 L。all-core bound 是相同外 gap、核 shift n 的 $EO/E\prod(C^*+V_i)$，同展开少 L，故 $P_c/Lbound_c=1+L/c+O(c^{-2})\to1$。若全部 cofactor 外尾与 donor union 不交，L=0，首次修正也取等（li 两对族适用，lj 多级未必）。这是明确实际中心扩张族的渐近领先锐、非固定 Δ 或全域锐，亦不改变原平衡证明等级。
+
+### 1205fd/fe：固定嵌套几何均值增强；任意上集的真实块评价与 D9 四同下集
+
+固定同 floor 的 nested 上帽顺序，真实词 $h_i=g_i+N_{i-1}, H_i=\exp(E_W\log h_i)$，$r_i=(h_i+n_i)/h_{i+1}$。Jensen 两次（$x\mapsto\log(e^x+n_i)$ 凸）给 $E_W r_i\ge(H_i+n_i)/H_{i+1}$。若固定模块平均比较原全律 P>θ≥1/2，$H_{i+1}>c(H_i+n_i)$，$c=[2(1-\theta)]^{-1}$。singleton、θ=2/3、$H_1\ge1$ 给 $H_t>4(3/2)^{t-1}-3$，真最大 h_t≤Δ+1，所以无平衡必要
+$$\Delta+4>4(3/2)^{t-1}.$$
+比前一均值积界强。一般 θ>1/2 给 Δ+1> $c^{t-1}+c(c^{t-1}-1)/(c-1)$；modules 大小不等需 $H_t>c^{t-1}+\sum_{i<t}c^{t-i}n_i$，仍只排该固定平均强向链；不推出一般非 singleton 实际平衡对。
+
+**无需上集嵌套的评价。** 同实际严格下集且互不比 modules；每真外词按实际上帽 rank 排序，仅用以评价原固定 Q，绝不按帽替换原 Q。相等 cap 的相应 d=0。取辅助独立 Bernoulli cuts 概率 $d_i=1-r_i$，沿排序分成 $K=1+\sum B_i$ 连续块。每固定 pair 的真条件斜差恰 $E_B\operatorname{sgn}(block(j)-block(i))$；同时评估整个原固定加权路径，非将实际比较指示变量等同辅助块。对 unweighted Hamilton path 长 L=t−1，某辅助实现的上升 A、下降 D 有 A+D≤L，且 A≤(D+1)(K−1)（每段 ascent run 中最多K−1，含 ties），故
+$$A-D\le F_L(K)=\max_{d\in\{0,\dots,L\}}[\min(L-d,(d+1)(K-1))-d].$$
+闭环改 d+1 为 d（无下降全 tie）。加权路径需其自己的固定权界。当 t=4,5 时 F≤K−1：K=1 零、K=2 上下抵消为端点差≤1；K≥3 若 D=0 真 run≤K−1，若 D≥1 A−D≤L−2≤2。故任一原 Q 的词内分数≤$E(K−1)=t−1-\sum r_i$，按真实 W 平均。t6,K3 真辅助块词123123 可有分数3>K−1，故不可将此短路径界外推任意 t。
+
+对实际 singleton 同下集，无平衡使原全律强比较 tournament 全传递：三环三强概率均>2/3 不可能，因逐 LE 至多两条成立。固定全局强 Q 的 t−1 路分数>(t−1)/3。四真实名 Δ≤9 时任一真实词 $h_1\ge1,h_4\le10,a=h_2,b=h_3$，
+$$\sum r_i\ge2/a+(a+1)/b+(b+1)/10\ge3(39/245)^{1/3}+2/7+1/10>2,$$
+用 AM-GM 三项 $2/a,a/b,(1/10-1/49)b$、两项 $1/b,b/49$，末比较等价 $39/245>(113/210)^3$。故同 Q 分数<1 与原全律强向矛盾，**D9 任意四实际不比名字同严格下集均迫平衡对，与实际 U 集是否嵌套无关**。五真实名 Δ≤13 时 $H=\Delta+1\le14$，以 a=h2,b=h3,c=h4，
+$$\sum r_i\ge2/a+a/b+b/c+c/H+1/b+1/c+1/H\ge4(2/H)^{1/4}+3/H\ge4(1/7)^{1/4}+3/14>8/3,$$
+末比较 $1/7>(103/168)^4$。同 Q 分数<4/3 矛盾。实际同上集反序对偶。是解析足够域、非锋利度阈值或整个宽度覆盖；无等级变化。
