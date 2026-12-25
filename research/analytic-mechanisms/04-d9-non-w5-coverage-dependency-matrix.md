@@ -4635,3 +4635,339 @@ For s=1, actual α=β=1 and every noncrossing cap=T. A compact independent reder
 Verdict: PASS adjacent cap lemma as a strict analytic condition in actual 1252 case2_3. Not all K_d<K_w, not all 50 original controls; source group grade requires exact OR review. 
 
 Source disposition: partial valid conditional lemma, no whole-control retirement. The same S_dw on K_w≤K_d+1 is compatible with the earlier S_dw guard; remaining true cap-gap words require same fixed global score/payment. The four actual countercontrols only exclude a universal single S_dw estimate. Strict current 1252 129/274, case2_3 held all50.
+
+---
+
+## Tag47 selected slot2: full true C-word proof under one original score (32 original controls)
+
+Original source 1312 selected-slot2. Original source1312 tag47 slot2, fixed score J=S02+S13+Sc1+S2c. No changed prices across guards or exterior words. The candidate's main proof is mathematical after a real endpoint-domain repair and one small word-sign repair below. The analytic replacements remove the identified gap. Accepted after independent reconstruction; all 32 groups reconcile exactly, 72 distinct physical chart/base members (36 each).
+
+## 1. Genuine weights and guards (PASS)
+
+Actual B chains 0<1<4 and 2<3<4, a incomparable to all B, b<B, C above both a,b, c actual C-min with no B predecessor. Keep full actual C-word, including other actual zero d if any. Selected c position p≤5 because five true B incomparables plus p−1 earlier C letters actually incomparable with c. True B deadlines K_v earliest actual C successor or terminal: 1≤K0≤K1≤K4,1≤K2≤K3≤K4, K0..3≤7,K4≤9 by actual inc budget, each K_v≠p since c has no B predecessor and p not terminal. All true ties and literal six actual B words retained. Restoring a has exactly n1+2 places (before b, or after b before first C in the n1 initial B gaps), score does not involve a so multiply true price by actual count. Sum top slot s4 gives (n1'+2)(K4−t4+1) plus extra1 at all four initial; sum of six actual scores there is−12. Thus exact candidate reduced J formula and six word score patterns correct. K4 affine on its true admissible interval. Any subsequent virtual cap reduced to equal p is used only as an algebraic enlargement after deleting provably nonpositive slices; no statement such cap is an actual source.
+
+## 2. Lemmas 2 and 3 (PASS)
+
+Lemma2: fixed s0=m≥2 contribution nonpositive.
+- Case K2<m: w1/2/3 empty. Pair w4 positive at most +1 with w5/6 negative ≤−2. At fixed actual s2,s1≤K3, counts and same weight lower for w6 yield bracket 4−3s1+2s2≤2−s1≤0. If s1>K3 or K3<m only negative words remain. Extra initial s3 count in w6 only helps.
+- Case K2≥m>p: w4/5/6 s2=m actual prices −2,−5,−5; earlier s2 upper +1,−2,−2. Exact weighted sums are 2m−5,−(4m+8),−(2m²+4m+8). Last includes s2=s3=1 weight4 and remaining earlier s2=1 weight3. With w1/2 nonnegative enlarged to K3, coefficient 2s3−1 after cancellation. Author negative bracket and K3²−(s1−1)² upper correct; exceptional m=s1=2,K3=7 exact weighted correction155, giving 8(K4−1)−155<0.
+- Case K2≥m≤p: actual s2≤m for w4/5/6, weighted sums 2m+1 and (m+1)² verified. For s1≤p the author combined bracket 2s3−6m+2 and negative reserve −5(m²+4m+2)A(s1) correct; m≥3 all positive part vanishes, m2 at most6 A(s1) leaving−64 A. For s1>p, w1/2/4 combined coefficient2s3+6p−6m+11; true positive w3 count upper and negative w5/6 correct. s1>K3 is negative by p−m+1≤4≤2m+1, no positive w1/2/4. Remaining s1≤K3, p3..5 common polynomial c(p,m,s1)=3m²−57m−p²+49p−4ps1−s1²−10s1+142 correctly expands. It decreases m, s1, and its positive-part sums in the actual s1 interval are 127 (p3,m2), 33(p3,m3), ≤93(p4), ≤45(p5), all paid by the stated actual earlier-s1 same-m donor reserve≥128,115,170,235 respectively. These are ordinary sums of one explicit quadratic over true ranks, not native cap tuples; the bounds follow the explicit decreasing coefficients. p=m=2 uses convex positive-part functions h_s(K4) from manuscript, K4 endpoint UB(2)=−70 and UB(9)=−117 exact, h6/7 negative by sum of their raw positive coefficients. All true s1 earlier donors compulsory when K1>p. Thus safe reduce K0 to 2 if p1, and to1 if p≥2.
+
+Lemma3: when p≥2,K0=1,s2=m>p, only w1/2/3. At K1≤p all w1 negative. At K1>p actual w1 coefficient −(6p+2)+3(min(m,K1)−p); if m>K1 negative because p2 forces K1≤6. When m≤K1, add w2 yields coefficient 3min(s3,K1)−9p+1. For p≥3 strictly negative. For p2 positive possible only at min=6/7; the actual w3 diagonal s1=s3 gives −6, for K1=6 its single s3=6 donor pays at most two +1 rows, and K1=7 each diagonal pays itself. Same actual slice, no reused source. Thus reduce K2≤p for p≥3 (virtual p allowed as upper) and to {1,3} for p2. No native profile signs used.
+
+## 3. Lemma4 p=1 (PASS; small optional common scalar simplification)
+
+Here K0 reduced to2,K2≥2. Combine s0=s2=1 and s0=2 exactly as author. All initial head −72K4−12, and at s1=1,s3≥2 w1/2/4 cancel. For s1≥2, w2/4 score sum+5 and common weight4, w3/5 score sum−1 with true first-gap weight5 and subsequent4, w6 score−2 with weight5. Thus combined with actual slice2 donor from Lemma2b yields B(s1), and g_s1(K4) upper exactly author, including s1>K3 negative. g_s≥5 strictly negative by summing positive coefficients≤93 against≥119, g4 convex endpoints−72,−64. Base=−72K4−12+g2_++g3_+ convex, endpoints−156,−91, correct.
+
+Remaining s0=1,s2=m≥2 has author c(m,K1,s3)=3s3−14 if m≤s3≤K1, 3K1−8 if m≤K1<s3, 3K1−11 if K1<m≤s3: derived by exact w1+2 coefficient and keep actual w3 diagonal. Small K3≤4 or K1≤3 negative as manuscript. For K3≥5 and K1≥4, D(K1,K4)=sum of positive parts of each truncated m-slice upper, convex K4 on[5,9], extending s3≥5 positive terms only. K1=4 exact ordinary endpoint sums D(4,5)=1,D(4,9)=59; hence Base+D both endpoints negative. For K1≥5 no need four K1-specific coefficient lists: uniformly c=3s3−14 for s3≤5, c≤7 at s3=6, c≤10 at s3=7. The resulting common bound
+ D_* (U)=Σ_{m=2}^7 [Σ_{s=m}^7 γ_s (U−s+1)_+]_+,
+ with γ_(2..7)=(-8,-5,-2,1,7,10),
+ is convex on[5,9] (negative coefficients multiply affine positive factors there). At U5 its ordinary prefix sum gives1; at U9 the suffix positive parts are0,16,51,63,58,30 summing218. These are one shared linear-rank formula, not cap-profile checks. True s1=5 donor g5 is present whenever K1,K3≥5; it gives−90 at U5 and−227 at U9. Thus Base+g5+D_* ≤−358−90+1=−447 at5, −91−227+218=−100 at9, strict by convexity. This removes the author's four K1 endpoint lists on the main branch. No donor counted twice (Base uses positive g2,3 and all-initial; g5 distinct; m≥2 distinct restored s2). Exact p1 sign complete.
+
+## 4. Lemma5 p≥2: exact common power sums and mandatory diagonal repair
+
+Subcase K1≤p: author proof correct. Since Sc1−2 always, enlarge S2c≤+1; only w1/2 positive. At s1=1,s3>1, w1 s2≥2 gives4(s3−1) with s0,s1 initial, while s2=1 three words cancel; sum ≤60U if K3≤6, and exact84U−364 when K3=7. Both pay actual −72U−12. At s1≥2,s1≤K3, w1/2 s2≥2 give3s3, w2/4 at s2=1 contribute−4, positive coefficient sum≤57, while w3/5/6 at s2=1 contribute at most−[35+25+28(s1−1)]≤−88. If s1>K3 only negative words. Good even for virtual K1=p in later reductions.
+
+For all other branches write K=K1, B=K3, U=K4. When K≤B, here are complete exact common power-sum formulas independently derived from original six words. Put
+ A_s=U−s+1, T_s=Σ_{h=s}^B A_h = (B−s+1)(U+1−(B+s)/2).
+The entire s2=1 contribution at K0=1 and K>p is
+ R_p = −72U−12 + Σ_{s=2}^p [−4T_s−(28s+32)A_s] + Σ_{s=p+1}^K [20T_s−(4s+11)A_s].
+Indeed w2/4 give −4 or20 at fixed s1=s, while w3/5 aggregate −7 or−1 per retained s3 and w6 gives−25 or−10; all initial corrections exact. Hence p2,K2=1 polynomial P1=R_2, as author.
+For p2,K2=3 add actual s2=2 and s2=3 contributions:
+ P3=P1+Σ_{h=2}^B(12 min(h,K)−14)A_h−6 A_2+Σ_{s=3}^K3(s−1)A_s
+          +Σ_{h=3}^B(3 min(h,K)−17)A_h−Σ_{s=3}^K6(s−2)A_s.
+This follows literal w1+2 across s1 and exact positive/negative w3 counts. For p≥3, K2≤p and B≥p, drop negative w3 with s2≥2,s1≤p, enlarge s2 to p only in remaining nonnegative terms; Q_p upper is
+ Q_p=R_p+Σ_{h=2}^B (m−1)[3m+4+12(min(h,K)−p)_+] A_h + Σ_{s=p+1}^K3(p−1)(s−p/2) A_s,
+ m=min(p,h).
+All terms from original w1/2 and positive w3. These power-sum formulas independently expand to every displayed P1/P3/Qp polynomial at B7,U7/9 in candidate (used ordinary Σ1,s,s² formulas, not sign interpolation). In particular the exact first difference for B≥K is C(K)(U−B+1), with C respectively 20K−44, 35K−75, (12p+8)K−9p²−11p. The latter comes from sum λ_s in R_p plus the final h=B term of Q_p. Each C>0 over the stated domain.
+
+**Original endpoint gap:** the manuscript increases B to7 at fixed U and then checks U∈{7,9}. If actual U<7 this extends through negative fictitious slot weights and its delta monotonicity no longer justifies that step. Need take original affine U endpoints first. The repair is as follows.
+
+For K≤B, U∈[B,9]; evaluate U=9 and U=B.
+- At U9 the true delta in B positive and B may be extended to7 legally (virtual later B cap≤U), so manuscript U9 endpoint univariate cubics apply. Their stated derivative/concavity arguments correct. For P3, to preserve the manuscript's stronger numerical J≤−21 statement, on actual integer K≤6 tangent at6 gives f≤−126; at K7 direct f(7)=−414. Only negativity needed.
+- For U=B, telescope the exact first difference identity as a polynomial (not a nonnegative slot expansion):
+   P(K,B,B)=P(K,7,7)+(B−7) A(K)+C(K)(7−B)(6−B)/2,
+   A(K)=(P(K,7,9)−P(K,7,7))/2.
+  This identity holds for P1/P3/Qp by their polynomial ordinary sums; it does not pretend B7,U<7 is an actual case. The diagonal is convex in real B∈[K,7] since C(K)>0. It suffices to check B=7 (author U7 endpoint, all strictly negative by his univariate cubics) or B=K. Substituting the exact endpoint powers gives:
+   6 P1(K,K,K)=16K³−117K²−745K+342;
+   6 P3(K,K,K)=28K³−147K²−715K+330;
+   3 Q3(K,K,K)=23K³−132K²−533K+696;
+   3 Q4(K,K,K)=(61/2)K³−234K²−(1141/2)K+1524;
+   6 Q5(K,K,K)=76K³−735K²−853K+5208.
+  All strictly negative by true K≤7 and K≥3 for P1/P3, ≥p+1 for Qp. Indeed P1 cubic+quad≤0; P3 cubic+quad≤49K²≤343K, leaving−372K+330<0; Q3 cubic+quad≤29K²≤203K, leaving−330K+696<0; Q4 cubic+quad≤0 and −570.5K+1524<0 for K≥5; Q5 cubic+quad≤−203K² and K≥6. This is a real analytic convexity repair, no finite cap checks.
+
+For K>B, reductions in author correct with a wording fix: in p2,K2=1, s1>B and s1>p, w3 itself has positive score+1, not negative. But same actual s3, s0=s2=1, s1 fixed, w3+w5 share exact weight and sum−1 (w6 negative), so all those extra s1 rows nonpositive and removable. If s1≤p, all outright negative. p2,K2=3 coefficient −7B−2 from combined r1,r2,r3 true rows correct. For p≥3,B<p, extra s1>p coefficient upper −(4B+11)+(3/2)B(B−1)≤−9 for actual B≤4, reduce K1 to p (subcase5a). For p≤B<K, extra s coefficient c_>=−(4B+11)+3Σ_{r=2}^p(B−r+1). This simplifies α(p)B−β(p), increasing B for p≥3; p3 ≤−8 (B≤6), p4 ≤−4 for B≤5, p5 ≤−1 for B5. Thus only (p,B,K)=(4,6,7),(5,6,7) extra positive 1 or7. There U≥7 because K=7, so extend smaller K6,B6 to B7 legally at same U, then author bounds Q4(6,7,U)≤−1170 and Q5≤−1868 (verified endpoints), adding at most3 or21 still strictly negative. This handles all actual K>B branches without assuming invalid endpoint equality.
+
+All candidate univariate endpoint signs checked independently: P1/3 U9 strictly concave on domain; U7 concavity on initial interval, derivative convex negative on remaining [6,7], or monotone endpoint as stated; Q3/4/5 concavity and positive final derivative make increasing on their actual ranges, final endpoint strictly negative. In particular P3 f(6)=−126,f(7)=−414 verifies the tight actual integer boundary. Their coefficients independently follow above true ordinary power sums.
+
+## 5. Grade and scope conclusion
+
+With mandatory §4 diagonal endpoint repair, all genuine p,K guards complete under the SAME original fixed J, full actual C word and a-factor weights. No changes to source strong directions, no per-chart choice, no cap-profile sign table. Small actual p,m rank interval quadratic sums, scalar convex endpoints, and short disjoint donor counts are ordinary analytic arithmetic; the repaired proof explicitly avoids the infeasible U<B extension. The original NEON text alone had that logical gap, so sign only the corrected version. All 32 original source1312 slot2 controls are covered by the whole actual guard; the original fixed comparison price is unchanged. The task only requires J<0; no need to rely on an optimal −21 constant across every virtual enlargement. Net 32 distinct from globally selected slot5 12; source strict 44/83. Slot3 all27 and slot4 all12 pending.
+
+
+**Supporting derivation of the shared slot polynomials.** Use the mandatory feasible-diagonal repair in §4 above in place of the inadmissible endpoint extrapolation below. The accepted claim is J<0 for every real full C word. No assertion of the stronger constant is needed. The following provides the original common rank sums and endpoint formula details; the independent corrections above take precedence.
+
+----------------------------------------------------------------------
+1. Exact Guards and Reduction to a 4-Tuple Sum
+----------------------------------------------------------------------
+
+Freeze an arbitrary legal full linear extension w_C = (c_1, ..., c_L) of the induced C poset (retaining c, any second zero-minimum d, and all supported C elements). Let p in {1, ..., L} be the position of c = c_p in w_C. For each v in B = {0, 1, 2, 3, 4}, let K_v in {1, ..., L+1} be the index of the earliest actual successor of v in w_C (or L+1 if v has no C-successor).
+
+Guards from transitivity, D(c) = {a, b}, and D9:
+(G1) Order monotonicity: 1 <= K_0 <= K_1 <= K_4 and 1 <= K_2 <= K_3 <= K_4.
+(G2) Zero-avoidance: Since c = c_p has no B-predecessor and p <= L < L+1, c_p cannot be the earliest successor of any v in B. Hence K_v != p for all v in {0, 1, 2, 3, 4}.
+(G3) Position of c: Since c is a C-minimum, every c_j with j < p is incomparable to c (not below c by minimality, not above c by the linear extension w_C), and c is incomparable to all 5 elements of B. By D9, (p - 1) + 5 <= 9, so 1 <= p <= 5.
+(G4) Degree caps for B: For each v in {0, 1, 2, 3}, v is incomparable to a, to the 2 elements of the other arm of B, and to all K_v - 1 elements c_1, ..., c_{K_v - 1} (none above v by minimality of K_v, none below v since a < C and a || B). By D9, 1 + 2 + (K_v - 1) <= 9, so K_v <= 7. For v = 4, 4 is incomparable to a and c_1, ..., c_{K_4 - 1}, so 1 + (K_4 - 1) <= 9, giving K_4 <= 9.
+
+Note: In the m = 2 branch, the second zero-minimum d stays in w_C and can only further restrict the same domain; every bound below holds on the full domain defined by (G1)-(G4).
+
+Exact a-restoration and elimination of slot s_4:
+The 6 legal B-words are
+  w_1 = (0,1,2,3,4),  w_2 = (0,2,1,3,4),  w_3 = (0,2,3,1,4),
+  w_4 = (2,0,1,3,4),  w_5 = (2,0,3,1,4),  w_6 = (2,3,0,1,4).
+For a word w and legal nondecreasing slot vector t_1 <= t_2 <= t_3 <= t_4 <= t_5 (with s_{w_i} = t_i <= K_{w_i}), let n_1 be the count of slots equal to 1, and let n_1' be the count of slots among {t_1, t_2, t_3, t_4} equal to 1. The literal score j(w, t) = S_02 + S_13 + S_2c + S_c1 depends only on w and (t_1, t_2, t_3, t_4) (not on a or t_5 = s_4). Summing the exact a-multiplicity (n_1 + 2) over t_5 in {t_4, ..., K_4}:
+- If t_4 >= 2, then t_5 >= 2 always, so n_1 = n_1' and sum_{t_5=t_4}^{K_4} (n_1 + 2) = (n_1' + 2)(K_4 - t_4 + 1).
+- If t_4 = 1, then t_1 = t_2 = t_3 = t_4 = 1, n_1' = 4, and sum_{t_5=1}^{K_4} (n_1 + 2) = 7 + 6(K_4 - 1) = (n_1' + 2)(K_4 - t_4 + 1) + 1.
+
+At (t_1, t_2, t_3, t_4) = (1, 1, 1, 1), all 6 words are legal (since K_v >= 1), s_1 = s_2 = 1 <= p gives S_2c = +1 and S_c1 = -2, so the 6 word scores are (+1, +1, -2, -2, -5, -5), summing to -12. Therefore the exact score sum is:
+  J(p, K_0, K_1, K_2, K_3, K_4)
+    = -12 + sum_{w in W} sum_{1 <= t_1 <= t_2 <= t_3 <= t_4, t_i <= K_{w_i}} (n_1' + 2)(K_4 - t_4 + 1) j(w, t).
+
+For convenience, record the exact score j(w, s) on each word (using S_2c = +1 if s_2 <= p else -2, S_c1 = +1 if s_1 > p else -2):
+- w_1 = (0,1,2,3): S_02 + S_13 = +2. Since s_1 <= s_2, s_2 <= p < s_1 is impossible; thus j(w_1) = -2 if s_1 <= p < s_2, and +1 otherwise.
+- w_2 = (0,2,1,3): S_02 + S_13 = +2; j(w_2) = +4 if s_2 <= p < s_1, else +1.
+- w_3 = (0,2,3,1): S_02 + S_13 = -1; j(w_3) = +1 if s_2 <= p < s_1, else -2.
+- w_4 = (2,0,1,3): S_02 + S_13 = -1; j(w_4) = +1 if s_2 <= p < s_1, else -2.
+- w_5 = (2,0,3,1): S_02 + S_13 = -4; j(w_5) = -2 if s_2 <= p < s_1, else -5.
+- w_6 = (2,3,0,1): S_02 + S_13 = -4; j(w_6) = -2 if s_2 <= p < s_1, else -5.
+
+----------------------------------------------------------------------
+2. Lemma 1 (Affinity in K_4)
+----------------------------------------------------------------------
+
+For fixed (p, K_0, K_1, K_2, K_3), the summation range of (t_1, t_2, t_3, t_4) is independent of K_4 >= max(K_1, K_3), and every summand is affine in K_4. Hence K_4 -> J(p, K_0, K_1, K_2, K_3, K_4) is affine on [max(K_1, K_3), 9], and attains its maximum at one of the two endpoints K_4 in {max(K_1, K_3), 9}.
+
+----------------------------------------------------------------------
+3. Lemma 2 (Monotonicity in K_0: Every Slice s_0 = m >= 2 is <= 0)
+----------------------------------------------------------------------
+
+Claim: For all 1 <= p <= 5, 2 <= m <= K_1 <= 7, 1 <= K_2 <= K_3 <= 7, and max(K_1, K_3) <= K_4 <= 9, the slice contribution Slice(s_0 = m) of all legal (w, t_1..t_4) with s_0 = m satisfies Slice(s_0 = m) <= 0.
+
+Proof. We treat three structural cases. Note that t_4 >= s_0 = m >= 2 throughout, so the extra -12 term does not appear.
+
+Case 2a: K_2 < m.
+Words w_1, w_2, w_3 require s_2 >= s_0 = m > K_2 and are empty. If K_3 < m, then w_4 and w_5 are also empty, leaving only w_6 with j(w_6) <= -2 < 0. Assume K_3 >= m and fix any (s_2, s_1) with 1 <= s_2 <= K_2 <= m - 1 and m <= s_1 <= K_1. If s_1 > K_3, then w_4 is empty and w_5, w_6 <= 0. If s_1 <= K_3:
+- In w_4: s_3 runs over {s_1, ..., K_3} (count K_3 - s_1 + 1 <= 8 - s_1), each with j(w_4) <= +1 and weight (n_1(s_2) + 2)(K_4 - s_3 + 1) <= (n_1(s_2) + 2)(K_4 - s_1 + 1).
+- In w_5: s_3 runs over {m, ..., s_1} (count s_1 - m + 1), each with j(w_5) <= -2 and weight (n_1(s_2) + 2)(K_4 - s_1 + 1).
+- In w_6: s_3 runs over {s_2, ..., m} (count m - s_2 + 1), each with j(w_6) <= -2 and weight >= (n_1(s_2) + 2)(K_4 - s_1 + 1).
+Thus the (s_2, s_1)-contribution of w_4 + w_5 + w_6 is at most
+  (n_1(s_2) + 2)(K_4 - s_1 + 1) [ (8 - s_1) - 2((s_1 - m + 1) + (m - s_2 + 1)) ]
+  = (n_1(s_2) + 2)(K_4 - s_1 + 1) (4 - 3 s_1 + 2 s_2)
+  <= (n_1(s_2) + 2)(K_4 - s_1 + 1) (2 - s_1) <= 0,
+since s_2 <= m - 1 <= s_1 - 1 and s_1 >= m >= 2.
+
+Case 2b: K_2 >= m and m > p.
+Fix any s_1 in {m, ..., K_1}. Since s_1 >= m > p, S_c1 = +1 always. If s_1 > K_3, then w_1, w_2, w_4 are empty and w_3, w_5, w_6 <= 0. Assume m <= s_1 <= K_3 <= 7.
+- On w_1, w_2, w_3: s_2 >= s_0 = m > p implies S_2c = -2 and n_1' = 0 (weight 2(K_4 - t_4 + 1)), with j(w_1) = +1, j(w_2) = +1, j(w_3) = -2. Drop w_3 <= 0 and enlarge K_2 to K_3 in w_1, w_2 (adding only nonnegative terms):
+    w_1 <= 2 sum_{s_3=s_1}^{K_3} (s_3 - s_1 + 1)(K_4 - s_3 + 1),
+    w_2 <= 2 (s_1 - m + 1) sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1).
+- On w_4, w_5, w_6: s_2 runs over {1, ..., m}. At s_2 = m > p we have exact scores j(w_4) = -2, j(w_5) = -5, j(w_6) = -5; for 1 <= s_2 <= m - 1 we upper-bound j(w_4) <= +1, j(w_5) <= -2, j(w_6) <= -2. Summing (n_1' + 2) j over s_2:
+    w_4: [3(1) + 2(m - 2)(1) + 2(-2)] = (2m - 5) times sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1);
+    w_5: [3(-2) + 2(m - 2)(-2) + 2(-5)] = -(4m + 8) times (s_1 - m + 1)(K_4 - s_1 + 1);
+    w_6: [4(-2) + 3(-2)(m - 1) + 2(-2) sum_{s_2=2}^{m-1} (m - s_2 + 1) + 2(-5)] = -(2m^2 + 4m + 8) times (K_4 - s_1 + 1).
+Combining w_1 + w_2 + w_4, both s_1 and m cancel inside the bracket:
+  2(s_3 - s_1 + 1) + 2(s_1 - m + 1) + (2m - 5) = 2 s_3 - 1.
+Hence the s_1-contribution is at most
+  U(m, s_1) = sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1)(2 s_3 - 1) - (K_4 - s_1 + 1)[(4m + 8)(s_1 - m + 1) + 2m^2 + 4m + 8].
+Using K_4 - s_3 + 1 <= K_4 - s_1 + 1 gives sum_{s_3=s_1}^{K_3} (2 s_3 - 1) = K_3^2 - (s_1 - 1)^2 <= 49 - (s_1 - 1)^2:
+- If m >= 3: the negative bracket is at least 2m^2 + 8m + 16 (attained at s_1 = m), and (2m^2 + 8m + 16) - (49 - (m - 1)^2) = 3m^2 + 6m - 32 >= 13 > 0.
+- If m = 2 and s_1 >= 3: the negative bracket is 16 s_1 + 8 >= 56 > 45 >= 49 - (s_1 - 1)^2.
+- If m = 2 and s_1 = 2: the negative bracket is 40. If K_3 <= 6, then K_3^2 - 1 <= 35 < 40. If K_3 = 7, keeping the exact (K_4 - s_3 + 1) gives
+    sum_{s_3=2}^{7} (K_4 - s_3 + 1)(2 s_3 - 1) = 48(K_4 - 1) - sum_{s_3=2}^{7} (s_3 - 2)(2 s_3 - 1) = 48(K_4 - 1) - 155,
+  so U(2, 2) = 8(K_4 - 1) - 155 <= 8(8) - 155 = -91 < 0.
+
+Case 2c: K_2 >= m and 2 <= m <= p <= 5.
+Here s_2 <= m implies s_2 <= p, so on w_4, w_5, w_6 we have S_2c = +1 always. Note the exact weight sums:
+  sum_{s_2=1}^{m} (n_1(s_2) + 2) = 3 + 2(m - 1) = 2m + 1,
+  sum_{1 <= s_2 <= s_3 <= m} (2 + 1[s_2=1] + 1[s_3=1]) = m(m + 1) + m + 1 = (m + 1)^2.
+Split s_1 in {m, ..., K_1} into s_1 <= p and s_1 > p (writing A(s_1) = K_4 - s_1 + 1 and c_3 = min(s_1, K_3) - m + 1 >= 1):
+
+(i) For each s_1 in {m, ..., min(p, K_1)}: S_c1 = -2, so j(w_1) <= +1, j(w_2) = +1, j(w_3) = -2, j(w_4) = -2, j(w_5) = -5, j(w_6) = -5. Dropping w_3 <= 0 and enlarging K_2 to K_3 in w_1, w_2 gives
+  val(s_1) <= sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1)(2 s_3 - 6m + 2) - 5(2m + 1) c_3 A(s_1) - 5(m + 1)^2 A(s_1).
+Note c_3 >= 1, so the negative part is <= -5(m^2 + 4m + 2) A(s_1).
+- If m >= 3: 2 s_3 - 6m + 2 <= 16 - 18 = -2 < 0 for all s_3 <= 7, so val(s_1) <= -5(m^2 + 4m + 2) A(s_1).
+- If m = 2: 2 s_3 - 10 is positive only at s_3 = 6 (+2) and s_3 = 7 (+4), so
+    val(s_1) <= 2(K_4 - 5)_+ + 4(K_4 - 6)_+ - 70 A(s_1) <= -64 A(s_1).
+In particular, if K_1 <= p, every s_1-term is strictly negative and we are done.
+
+(ii) Assume K_1 > p (so all s_1 in {m, ..., p} are present in the sum!). For each s_1 in {p + 1, ..., K_1}: S_c1 = +1.
+- On w_1: s_2 >= s_1 > p gives j(w_1) = +1. Enlarging K_2 to K_3 gives <= 2 sum_{s_3=s_1}^{K_3} (s_3 - s_1 + 1)(K_4 - s_3 + 1).
+- On w_2: s_2 in [m, p] gives j = +4, s_2 in [p + 1, s_1] gives j = +1. Enlarging K_2 to K_3 gives <= [8(p - m + 1) + 2(s_1 - p)] sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1).
+- On w_3: drop s_2 > p (where j = -2 < 0); for s_2 in [m, p] (j = +1), the sum over s_3 in [s_2, min(s_1, K_3)] is at most 2 sum_{s_2=m}^{p} (s_1 - s_2 + 1) A(s_1) = 2(p - m + 1)(s_1 - (m + p)/2 + 1) A(s_1).
+- On w_4, w_5, w_6: j = (+1, -2, -2), giving (2m + 1) sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1) - [2(2m + 1) c_3 + 2(m + 1)^2] A(s_1).
+Note that if s_1 > K_3, then w_1 = w_2 = w_4 = 0, and even for s_1 <= K_3 we have c_3 = s_1 - m + 1. (If s_1 > K_3, c_3 = K_3 - m + 1 and the w_3 sum uses min(s_1, K_3) = K_3, so each s_2 in [m, p] contributes <= 2(K_3 - m + 1) <= 2(p - m + 1)(K_3 - m + 1) vs -2(2m + 1)(K_3 - m + 1) - 2(m + 1)^2; since p - m + 1 <= 4 <= 2m + 1 for m >= 2, s_1 > K_3 always has val(s_1) < 0!)
+
+For s_1 in {p + 1, ..., min(K_1, K_3)}, combining w_1 + w_2 + w_4 gives
+  sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1) [2 s_3 + 6p - 6m + 11].
+Now separate p >= 3 from p = 2:
+- Subcase p in {3, 4, 5}: Replace K_4 - s_3 + 1 <= A(s_1) and extend K_3 to 7 (setting d = 8 - s_1). Then val(s_1) <= c(p, m, s_1) A(s_1), where
+    c(p, m, s_1) = d(d + 1) + (6p - 6m + 2 s_1 + 9) d + 2(p - m + 1)(s_1 - (m + p)/2 + 1) - 2(2m + 1)(s_1 - m + 1) - 2(m + 1)^2
+                 = 3m^2 - 57m - p^2 + 49p - 4p s_1 - s_1^2 - 10 s_1 + 142.
+  Notice dc/dm = 6m - 57 < 0 for m <= 5. Also A(s_1) < A(p) <= A(s_1') for every s_1 > p and s_1' in {m, ..., p}.
+  * For p = 3, m = 2: c(3, 2, s_1) for s_1 = 4, 5, 6, 7 is (74, 43, 10, -25), positive sum 127 < 128 = 2 * 64 <= -sum_{s_1'=2}^{3} val(s_1') / A(3).
+  * For p = 3, m = 3: c(3, 3, s_1) for s_1 = 4, 5, 6, 7 is (32, 1, -32, -67), positive sum 33 < 115 = 5(9 + 12 + 2) <= -val(3) / A(3).
+  * For p = 4, any m in {2, 3, 4}: by dc/dm < 0, c(4, m, s_1) <= c(4, 2, s_1) = (65, 28, -11) for s_1 = 5, 6, 7, positive sum 93 < 170 <= min_{m in {2,3,4}} (5 - m) * [64 if m=2 else 5(m^2 + 4m + 2)].
+  * For p = 5, any m in {2, 3, 4, 5}: c(5, m, s_1) <= c(5, 2, s_1) = (44, 1) for s_1 = 6, 7, positive sum 45 < 235 <= min_{m in {2,3,4,5}} (6 - m) * [64 if m=2 else 5(m^2 + 4m + 2)].
+  Hence Slice(s_0 = m) < 0 for all p in {3, 4, 5}.
+
+- Subcase p = 2, m = 2: For s_1 in {3, ..., min(K_1, K_3)}, extending s_3 up to 7 with (K_4 - s_3 + 1)_+ = max(0, K_4 - s_3 + 1) yields the valid upper bound
+    val(s_1) <= h_{s_1}(K_4) := sum_{s_3=s_1}^{7} (2 s_3 + 11)(K_4 - s_3 + 1)_+ - (8 s_1 + 10)(K_4 - s_1 + 1).
+  For s_1 = 6 and s_1 = 7, the positive sum has coefficients (23, 25) summing to 48 < 58 = 8(6) + 10 and (25) < 66 = 8(7) + 10, so val(6), val(7) < 0.
+  For s_1 in {3, 4, 5}, h_{s_1}(K_4) is convex on [s_1, 9] and satisfies h_3(3) = 17 - 34 = -17 < 0, h_4(4) = 19 - 42 = -23 < 0, h_5(5) = 21 - 50 = -29 < 0. Thus h~_{s_1}(K_4) := max(0, h_{s_1}(K_4)) for K_4 >= s_1 (and 0 for K_4 < s_1) is convex on [2, 9].
+  Together with val(2) <= 2(K_4 - 5)_+ + 4(K_4 - 6)_+ - 70(K_4 - 1), the total upper bound
+    UB(K_4) = 2(K_4 - 5)_+ + 4(K_4 - 6)_+ - 70(K_4 - 1) + h~_3(K_4) + h~_4(K_4) + h~_5(K_4)
+  is convex on [2, 9]. At the endpoints:
+    UB(2) = -70 < 0,
+    UB(9) = (8 + 12 - 560) + (71*9 - 372) + (46*9 - 280) + (19*9 - 149) = -540 + 267 + 134 + 22 = -117 < 0.
+  By convexity, Slice(s_0 = 2) <= UB(K_4) <= -70 < 0 for all K_4 in [2, 9].
+
+This completes the proof of Lemma 2. Consequently:
+- If p = 1, then K_0 != 1 implies K_0 >= 2, and Lemma 2 reduces K_0 to K_0 = 2.
+- If p >= 2, then Lemma 2 reduces K_0 to K_0 = 1.
+
+----------------------------------------------------------------------
+4. Lemma 3 (Reduction of K_2 when p >= 2 and K_0 = 1)
+----------------------------------------------------------------------
+
+Claim: For 2 <= p <= 5, K_0 = 1, and any m with p + 1 <= m <= K_3 <= 7, the slice Slice(s_0 = 1, s_2 = m) is strictly negative.
+
+Proof. Since s_2 = m >= p + 1 >= 3 > s_0 = 1, words w_4, w_5, w_6 are empty. Only w_1, w_2, w_3 occur, and s_2 = m > p gives S_2c = -2.
+- If K_1 <= p: w_2 = w_3 = 0 (since s_1 >= m > p >= K_1 is impossible), and on w_1 every s_1 <= K_1 <= p has S_c1 = -2, so j(w_1) = -2 < 0.
+- If K_1 > p:
+  * On w_1: s_1 in {1, ..., min(m, K_1)}, s_3 in {m, ..., K_3}. Summing (n_1' + 2) j(w_1) over s_1 gives
+      4(-2) + 3(p - 1)(-2) + 3(min(m, K_1) - p)(+1) = -(6p + 2) + 3(min(m, K_1) - p).
+  * If m > K_1, then w_2 = w_3 = 0 and the w_1 coefficient is 3 K_1 - 9p - 2 <= 21 - 18 - 2? Wait: for p >= 3, 21 - 27 - 2 = -8 < 0; for p = 2, m > K_1 >= 3 means K_1 <= 6 (as m <= 7), so 3 K_1 - 20 <= 18 - 20 = -2 < 0! Thus Slice(s_0 = 1, s_2 = m) < 0.
+  * If m <= K_1: on w_2, for each s_3 in {m, ..., K_3}, s_1 runs over {m, ..., min(s_3, K_1)} with weight 3(K_4 - s_3 + 1) and j(w_2) = +1. Combining w_1 + w_2 under the single sum over s_3, m cancels:
+      w_1 + w_2 = sum_{s_3=m}^{K_3} (K_4 - s_3 + 1) [-(6p + 2) + 3(m - p) + 3(min(s_3, K_1) - m + 1)]
+                = sum_{s_3=m}^{K_3} (K_4 - s_3 + 1) (3 min(s_3, K_1) - 9p + 1).
+    - If p >= 3: 3 min(s_3, K_1) - 9p + 1 <= 21 - 27 + 1 = -5 < 0 for every s_3, and w_3 <= 0, so w_1 + w_2 + w_3 < 0.
+    - If p = 2: 3 min(s_3, K_1) - 17 is <= -2 for min(s_3, K_1) <= 5, +1 for min(s_3, K_1) = 6, and +4 for min(s_3, K_1) = 7. Meanwhile w_3 contributes -6(K_4 - s_1 + 1) for every m <= s_3 <= s_1 <= K_1.
+      Keep only the diagonal terms s_1 = s_3 of w_3:
+      * If K_1 <= 5: every term in w_1 + w_2 is <= -2(K_4 - s_3 + 1) < 0.
+      * If K_1 = 6: the only positive terms in w_1 + w_2 are s_3 = 6 (+1(K_4 - 5)) and possibly s_3 = 7 (+1(K_4 - 6)), whose sum is at most 2(K_4 - 5), crushed by the single diagonal term (s_3, s_1) = (6, 6) of w_3 giving -6(K_4 - 5).
+      * If K_1 = 7: for each s_3 in {6, 7}, adding the diagonal term (s_3, s_3) of w_3 changes the coefficient from 3 s_3 - 17 to 3 s_3 - 23 <= -2 < 0.
+Hence Slice(s_0 = 1, s_2 = m) < 0 in all cases.
+
+Consequence: For p >= 2 and K_0 = 1, if K_2 >= p + 1 we may reduce K_2 to p + 1 (or even to p when p >= 3, as Slice(s_0 = 1, s_2 = p + 1) < 0 too).
+
+----------------------------------------------------------------------
+5. Lemma 4 (Case p = 1, K_0 = 2, K_2 >= 2)
+----------------------------------------------------------------------
+
+By (G2), K_v != 1 for all v in B, so 2 <= K_1 <= 7, 2 <= K_2 <= K_3 <= 7, and max(K_1, K_3) <= K_4 <= 9. We decompose J(1, 2, K_1, K_2, K_3, K_4) = Slice(s_0 = 1) + Slice(s_0 = 2).
+
+Part A: Combine Slice(s_0 = 1, s_2 = 1) with Slice(s_0 = 2).
+In Slice(s_0 = 1, s_2 = 1):
+- At s_1 = 1, s_3 = 1: the 6 words sum to -12 (6 K_4 + 1) = -72 K_4 - 12.
+- At s_1 = 1, s_3 >= 2: n_1' = 3 (weight 5), and w_1 (+1), w_2 (+1), w_4 (-2) cancel identically to 5 + 5 - 10 = 0!
+- For each s_1 in {2, ..., K_1}: S_c1 = +1 and S_2c = +1.
+  w_2 + w_4 (score +5, weight 4) gives 20 sum_{s_3=s_1}^{K_3} (K_4 - s_3 + 1) (if s_1 <= K_3);
+  w_3 + w_5 (score -1) gives [-5 - 4(min(s_1, K_3) - 1)](K_4 - s_1 + 1);
+  w_6 (score -2, weight 5) gives -10(K_4 - s_1 + 1).
+In Slice(s_0 = 2): since m = 2 > p = 1 and K_2 >= 2, Lemma 2 (Case 2b) bounds each s_1 in {2, ..., K_1} by
+  sum_{s_3=s_1}^{K_3} (2 s_3 - 1)(K_4 - s_3 + 1) - (24 + 16(min(s_1, K_3) - 1))(K_4 - s_1 + 1).
+Adding these two for each s_1 in {2, ..., K_1} gives at most
+  B(s_1) = sum_{s_3=s_1}^{K_3} (2 s_3 + 19)(K_4 - s_3 + 1) - (39 + 20(min(s_1, K_3) - 1))(K_4 - s_1 + 1).
+If s_1 > K_3, the positive sum is empty so B(s_1) < 0. For s_1 <= K_3, extend s_3 to 7 with (K_4 - s_3 + 1)_+ to define the convex function on [s_1, 9]:
+  g_{s_1}(K_4) = sum_{s_3=s_1}^{7} (2 s_3 + 19)(K_4 - s_3 + 1)_+ - (39 + 20(s_1 - 1))(K_4 - s_1 + 1).
+- For s_1 >= 5: sum_{s_3=s_1}^{7} (2 s_3 + 19) <= 29 + 31 + 33 = 93 < 119 <= 39 + 20(s_1 - 1), so g_{s_1}(K_4) < 0 for all K_4 >= s_1.
+  In particular, at s_1 = 5: g_5(5) = 29 - 119 = -90 < 0 and g_5(9) = 368 - 595 = -227 < 0.
+- For s_1 = 4: g_4(4) = 27 - 99 = -72 < 0 and g_4(9) = 530 - 594 = -64 < 0, so by convexity g_4(K_4) <= -64 < 0 on [4, 9].
+- For s_1 in {2, 3}: g_2(2) = -36 < 0, g_2(9) = 889 - 472 = 417; g_3(3) = -54 < 0, g_3(9) = 705 - 553 = 152.
+Thus Base(K_4) := -72 K_4 - 12 + g_2(K_4)_+ + g_3(K_4)_+ is convex on [2, 9] with Base(2) = -156 < 0 and Base(9) = -660 + 417 + 152 = -91 < 0.
+
+Part B: Bound Slice(s_0 = 1, s_2 = m) for 2 <= m <= K_2 <= K_3.
+By the same calculation as Lemma 3 at p = 1 (keeping only the diagonal s_1 = s_3 of w_3), Slice(s_0 = 1, s_2 = m) <= sum_{s_3=m}^{K_3} c(m, K_1, s_3)(K_4 - s_3 + 1), where
+  c(m, K_1, s_3) = 3 s_3 - 14   if m <= s_3 <= K_1,
+                   3 K_1 - 8    if m <= K_1 < s_3,
+                   3 K_1 - 11   if K_1 < m <= s_3.
+- If K_3 <= 4: whenever s_3 <= K_1 we have 3 s_3 - 14 <= -2 < 0. If K_1 = 2, all c <= -2 < 0. If K_1 = 3, for m = 4 we have c = -2 < 0, while for m in {2, 3} we have s_3 = 3 giving -5(K_4 - 2) vs s_3 = 4 giving +1(K_4 - 3), net < 0. Thus Slice(s_0 = 1, s_2 >= 2) <= 0, and J <= Base(K_4) <= -91 < 0.
+- If K_3 >= 5 (so K_4 in [5, 9]):
+  * If K_1 in {2, 3}: the same check shows Slice(s_0 = 1, s_2 >= 2) <= 0 (for K_1 = 3, m in {2, 3}, s_3 = 3 gives -5(K_4 - 2) while s_3 in {4, 5, 6, 7} give at most +4(K_4 - 3) < 5(K_4 - 2)), so J <= Base(K_4) <= -91 < 0.
+  * If K_1 in {4, 5, 6, 7}: for every s_3 in {5, 6, 7} we have c(m, K_1, s_3) > 0, while for s_3 in {2, 3, 4} we have K_4 - s_3 + 1 >= 2 > 0 (affine on [5, 9]). Thus extending s_3 up to 7 with (K_4 - s_3 + 1)_+ gives a valid upper bound D(K_1, K_4) = sum_{m=2}^{7} max(0, sum_{s_3=m}^{7} c(m, K_1, s_3)(K_4 - s_3 + 1)_+) which is convex in K_4 on [5, 9].
+    - For K_1 = 4: Base(K_4) + D(4, K_4) is convex on [5, 9]; at K_4 = 5 it is -358 + 1 = -357 < 0, and at K_4 = 9 it is -91 + (1 + 36 + 12 + 7 + 3) = -91 + 59 = -32 < 0.
+    - For K_1 in {5, 6, 7}: since K_1 >= 5 and K_3 >= 5, the term B(5) <= g_5(K_4) is present in Part A! So J <= Base(K_4) + g_5(K_4) + D(K_1, K_4), which is convex on [5, 9]. Checking endpoints K_4 in {5, 9}:
+      * K_4 = 5: Base(5) + g_5(5) + D(K_1, 5) = -358 - 90 + 1 = -447 < 0.
+      * K_4 = 9: Base(9) + g_5(9) = -91 - 227 = -318, while D(5, 9) = 143, D(6, 9) = 161, D(7, 9) = 130, giving totals -175, -157, -188 (all < 0).
+By convexity on [5, 9], J(1, 2, K_1, K_2, K_3, K_4) < 0 in all cases.
+
+----------------------------------------------------------------------
+6. Lemma 5 (Case p in {2, 3, 4, 5}, K_0 = 1)
+----------------------------------------------------------------------
+
+Subcase 5a: K_1 <= p.
+Then s_1 <= p always, so S_c1 = -2 everywhere. Upper-bounding S_2c <= +1 everywhere gives scores (+1, +1, -2, -2, -5, -5) on (w_1, ..., w_6). Drop w_3 (-2) on s_2 >= 2 and enlarge K_2 to K_3 on w_1, w_2 (nonnegative terms):
+- At s_1 = 1, s_3 = 1: -72 K_4 - 12.
+- At s_1 = 1, s_3 >= 2: w_1 has s_2 = 1 (weight 5) and s_2 in {2, ..., s_3} (weight 4), while w_2 + w_4 at s_2 = 1 gives -5; net is (4 s_3 - 4)(K_4 - s_3 + 1).
+  * If K_3 <= 6: sum_{s_3=2}^{K_3} (4 s_3 - 4) <= 60 < 72, so the s_1 = 1 total is < -72 K_4 + 60 K_4 < 0.
+  * If K_3 = 7: K_4 >= 7 and the s_1 = 1 total is -72 K_4 - 12 + sum_{s_3=2}^{7} (4 s_3 - 4)(K_4 - s_3 + 1) = -72 K_4 - 12 + 84 K_4 - 364 = 12 K_4 - 376 <= 12(9) - 376 = -268 < 0.
+- For each s_1 in {2, ..., K_1}: if s_1 > K_3, w_1 = w_2 = w_4 = 0 and w_3, w_5, w_6 < 0. If s_1 <= K_3, for each s_3 in {s_1, ..., K_3}, s_2 >= 2 on w_1 + w_2 gives 3[(s_3 - s_1 + 1) + (s_1 - 1)] = 3 s_3 while s_2 = 1 on w_2 + w_4 gives -4, so positive part <= (K_4 - s_1 + 1) sum_{s_3=s_1}^{7} (3 s_3 - 4) <= 57(K_4 - s_1 + 1). Meanwhile w_3 + w_5 + w_6 at s_2 = 1 gives -(35 + 25 + 28(s_1 - 1))(K_4 - s_1 + 1) <= -88(K_4 - s_1 + 1). Since 57 < 88, every s_1 >= 2 contributes < 0.
+Hence J < 0 whenever K_1 <= p.
+
+Subcase 5b: p + 1 <= K_1 <= 7.
+By (G2) and Lemma 3, we have two branches: p = 2 (with K_2 in {1, 3}) and p in {3, 4, 5} (where Lemma 3 reduces K_2 > p to K_2 = p, so we may assume K_2 <= min(p, K_3)).
+
+Branch 5b-1: p = 2, K_0 = 1, K_2 = 1 (3 <= K_1 <= 7, 1 <= K_3 <= 7).
+If K_1 > K_3: for every s_1 > K_3, words w_1, w_2, w_4 are empty and w_3, w_5, w_6 have strictly negative scores (-1, -1, -2), so reducing K_1 to max(2, K_3) strictly increases J. If K_3 <= 2 this lands in Subcase 5a (done); if K_3 >= 3 it reduces to 3 <= K_1 <= K_3 <= 7.
+For 3 <= K_1 <= K_3 <= 7, direct evaluation of the power sums over s_1, s_3 (with s_0 = s_2 = 1) gives the exact polynomial:
+  P_1(K_1, K_3, K_4) = (14/3) K_1^3 - 12 K_1^2 K_4 - (9/2) K_1^2 - 10 K_1 K_3^2 + 20 K_1 K_3 K_4 + 10 K_1 K_3 - 3 K_1 K_4 - (1/6) K_1 + 22 K_3^2 - 44 K_3 K_4 - 22 K_3 - 102 K_4 + 57.
+Its first difference in K_3 factors exactly:
+  P_1(K_1, K_3, K_4) - P_1(K_1, K_3 - 1, K_4) = 4(5 K_1 - 11)(K_4 - K_3 + 1) > 0  (for all K_1 >= 3, K_4 >= K_3).
+Thus P_1 is strictly increasing in K_3, so P_1(K_1, K_3, K_4) <= P_1(K_1, 7, K_4). By Lemma 1 (affinity in K_4), it suffices to check K_4 in {7, 9}:
+- K_4 = 9: f(K_1) := 6 P_1(K_1, 7, 9) = 28 K_1^3 - 675 K_1^2 + 4877 K_1 - 16254.
+  On [3, 7], f''(K_1) = 168 K_1 - 1350 <= -174 < 0 (strictly concave). At K_1 = 5, f(5) = -5244 and f'(5) = 227, so f(K_1) <= -5244 + 227(K_1 - 5) <= -4790 < 0 on [3, 7].
+- K_4 = 7: g(K_1) := 6 P_1(K_1, 7, 7) = 28 K_1^3 - 531 K_1^2 + 3233 K_1 - 11334.
+  On [3, 6], g''(K_1) = 168 K_1 - 1062 <= -54 < 0 (strictly concave); at K_1 = 5, g(5) = -4944 and g'(5) = 23, so g(K_1) <= -4944 + 23(K_1 - 5) <= -4921 < 0 on [3, 6]. On [6, 7], g'(6) = -115 < 0, g'(7) = -85 < 0, and g''' = 168 > 0 (g' convex), so g' < 0 on [6, 7] and g(K_1) <= g(6) = -5004 < 0.
+
+Branch 5b-2: p = 2, K_0 = 1, K_2 = 3 (3 <= K_1 <= 7, 3 <= K_3 <= 7).
+If K_1 > K_3: for every s_1 > K_3, words w_1, w_2, w_4 are empty, while s_2 = 1 (w_3 + w_5 + w_6), s_2 = 2 (w_3, +1), and s_2 = 3 (w_3, -2) give total coefficient
+  [-(4 K_3 + 11) + 3(K_3 - 1) - 6(K_3 - 2)] (K_4 - s_1 + 1) = (-7 K_3 - 2)(K_4 - s_1 + 1) < 0.
+Thus we reduce K_1 to K_3, leaving 3 <= K_1 <= K_3 <= 7.
+Adding the exact s_2 = 2 and s_2 = 3 power sums to P_1 gives the exact polynomial:
+  P_3(K_1, K_3, K_4) = (49/6) K_1^3 - 21 K_1^2 K_4 - (33/2) K_1^2 - (35/2) K_1 K_3^2 + 35 K_1 K_3 K_4 + (35/2) K_1 K_3 + 12 K_1 K_4 + (25/3) K_1 + (75/2) K_3^2 - 75 K_3 K_4 - (75/2) K_3 - 90 K_4 + 55.
+Its first difference in K_3 factors exactly:
+  P_3(K_1, K_3, K_4) - P_3(K_1, K_3 - 1, K_4) = 5(7 K_1 - 15)(K_4 - K_3 + 1) > 0  (for all K_1 >= 3, K_4 >= K_3).
+Thus P_3 is strictly increasing in K_3, so P_3(K_1, K_3, K_4) <= P_3(K_1, 7, K_4). By Lemma 1, check K_4 in {7, 9}:
+- K_4 = 9: f(K_1) := 6 P_3(K_1, 7, 9) = 49 K_1^3 - 1233 K_1^2 + 9518 K_1 - 23430.
+  On [3, 7], f''(K_1) = 294 K_1 - 2466 <= -408 < 0 (strictly concave). At K_1 = 6, f(6) = -126 (corresponding to J = -21) and f'(6) = 14, so by concavity
+    f(K_1) <= -126 + 14(K_1 - 6) <= -112 < 0  for all K_1 in [3, 7].
+- K_4 = 7: g(K_1) := 6 P_3(K_1, 7, 7) = 49 K_1^3 - 981 K_1^2 + 6434 K_1 - 16050.
+  On [3, 6], g''(K_1) = 294 K_1 - 1962 <= -198 < 0 (strictly concave); at K_1 = 6, g(6) = -2178 and g'(6) = -46, so g(K_1) <= -2178 - 46(K_1 - 6) <= -2040 < 0 on [3, 6]. On [6, 7], g'(6) = -46 < 0, g'(7) = -97 < 0, and g''' = 294 > 0, so g' < 0 on [6, 7] and g(K_1) <= g(6) = -2178 < 0.
+
+Branch 5b-3: p in {3, 4, 5}, K_0 = 1, p + 1 <= K_1 <= 7, 1 <= K_2 <= min(p, K_3).
+On s_2 in {2, ..., K_2}, drop the negative w_3 terms with s_1 <= p (a valid upper bound). Every remaining term with s_2 in {2, ..., min(p, K_3)} is nonnegative, so enlarging K_2 to min(p, K_3) gives a valid upper bound Q_p(K_1, K_3, K_4).
+- If K_3 < p (so K_3 <= 4): for every s_1 > p > K_3, words w_1, w_2, w_4 are empty, and the coefficient of (K_4 - s_1 + 1) from s_2 = 1 (w_3 + w_5 + w_6) and s_2 in {2, ..., K_3} (w_3) is
+    -(4 K_3 + 11) + (3/2) K_3(K_3 - 1) <= -27 + 18 = -9 < 0.
+  Reducing K_1 to p lands in Subcase 5a (already proved < 0).
+- If p <= K_3 <= 7 and p + 1 <= K_1 <= K_3: exact power-sum evaluation of Q_p yields:
+  * p = 3: Delta_{K_3} Q_3 = 2(22 K_1 - 57)(K_4 - K_3 + 1) > 0 for K_1 >= 4, so Q_3 <= Q_3(K_1, 7, K_4).
+    - K_4 = 9: 3 Q_3(K_1, 7, 9) = 20 K_1^3 - 603 K_1^2 + 5641 K_1 - 17070. On [4, 7], f''(K_1) = 120 K_1 - 1206 <= -366 < 0 and f'(7) = 2940 - 8442 + 5641 = 139 > 0, so f is strictly increasing on [4, 7] with max f(7) = -270 < 0 (Q_3 = -90).
+    - K_4 = 7: 3 Q_3(K_1, 7, 7) = 20 K_1^3 - 477 K_1^2 + 3775 K_1 - 11526. On [4, 7], f''(7) = -114 < 0 and f'(7) = 37 > 0, so f <= f(7) = -1614 < 0.
+  * p = 4: Delta_{K_3} Q_4 = 4(14 K_1 - 47)(K_4 - K_3 + 1) > 0 for K_1 >= 5, so Q_4 <= Q_4(K_1, 7, K_4).
+    - K_4 = 9: 3 Q_4(K_1, 7, 9) = 23 K_1^3 - 729 K_1^2 + 7114 K_1 - 24918. On [5, 7], f''(7) = -492 < 0 and f'(7) = 289 > 0, so f <= f(7) = -2952 < 0 (Q_4 = -984).
+    - K_4 = 7: 3 Q_4(K_1, 7, 7) = 23 K_1^3 - 576 K_1^2 + 4753 K_1 - 16410. On [5, 7], f''(7) = -186 < 0 and f'(7) = 70 > 0, so f <= f(7) = -3474 < 0.
+  * p = 5: Delta_{K_3} Q_5 = 4(17 K_1 - 70)(K_4 - K_3 + 1) > 0 for K_1 >= 6, so Q_5 <= Q_5(K_1, 7, K_4).
+    - K_4 = 9: 6 Q_5(K_1, 7, 9) = 52 K_1^3 - 1701 K_1^2 + 17003 K_1 - 65730. On [6, 7], f''(7) = -1218 < 0 and f'(7) = 833 > 0, so f <= f(7) = -12222 < 0 (Q_5 = -2037).
+    - K_4 = 7: 6 Q_5(K_1, 7, 7) = 52 K_1^3 - 1341 K_1^2 + 11327 K_1 - 42126. On [6, 7], f''(7) = -498 < 0 and f'(7) = 197 > 0, so f <= f(7) = -10710 < 0.
+- If p <= K_3 < K_1 <= 7: for each s_1 in {K_3 + 1, ..., K_1}, the coefficient of (K_4 - s_1 + 1) in Q_p is
+    c_{>}(p, K_3) = -(4 K_3 + 11) + 3 sum_{s_2=2}^{p} (K_3 - s_2 + 1).
+  * For all (p, K_3) with p <= K_3 <= 6 except (4, 6) and (5, 6), we have c_{>}(p, K_3) <= -1 < 0 (namely -14, -12, -10, -8 for p = 3; -9, -4 for p = 4; -1 for p = 5), so reducing K_1 to K_3 increases Q_p and reduces to the proved K_1 = K_3 (or Subcase 5a if K_3 = p) case.
+  * For (p, K_3, K_1) = (4, 6, 7): c_{>}(4, 6) = +1, so Q_4(7, 6, K_4) = Q_4(6, 6, K_4) + 1(K_4 - 6) <= Q_4(6, 7, K_4) + 3 <= -1170 + 3 = -1167 < 0.
+  * For (p, K_3, K_1) = (5, 6, 7): c_{>}(5, 6) = +7, so Q_5(7, 6, K_4) = Q_5(6, 6, K_4) + 7(K_4 - 6) <= Q_5(6, 7, K_4) + 21 <= -1868 + 21 = -1847 < 0.
+
+----------------------------------------------------------------------
+7. Conclusion
+----------------------------------------------------------------------
+
+Lemmas 1 through 5 cover every valid tuple (p, K_0, K_1, K_2, K_3, K_4) satisfying (G1)-(G4), proving J(w_C) < 0 pointwise for every legal full C-word w_C. Summing over all legal C-words gives E[J] < 0, contradicting the assumed strong directions 0 -> 2, 1 -> 3, c -> 1, 2 -> c. Q.E.D.
+
