@@ -527,3 +527,11 @@ $$\sum r_i\ge2/a+(a+1)/b+(b+1)/10\ge3(39/245)^{1/3}+2/7+1/10>2,$$
 用 AM-GM 三项 $2/a,a/b,(1/10-1/49)b$、两项 $1/b,b/49$，末比较等价 $39/245>(113/210)^3$。故同 Q 分数<1 与原全律强向矛盾，**D9 任意四实际不比名字同严格下集均迫平衡对，与实际 U 集是否嵌套无关**。五真实名 Δ≤13 时 $H=\Delta+1\le14$，以 a=h2,b=h3,c=h4，
 $$\sum r_i\ge2/a+a/b+b/c+c/H+1/b+1/c+1/H\ge4(2/H)^{1/4}+3/H\ge4(1/7)^{1/4}+3/14>8/3,$$
 末比较 $1/7>(103/168)^4$。同 Q 分数<4/3 矛盾。实际同上集反序对偶。是解析足够域、非锋利度阈值或整个宽度覆盖；无等级变化。
+
+## 1437lq/lr：真实共核 donor 有限匹配补偿与遗漏信用
+
+同 lk/lo 固定实际 probe W_i、两两不交外核 donor D_i 基础 shape b_i>0、n 个真实 cofactor F_j，均含同一正核。总基础 shape A，B=A+n+q，all-core lower $L_0=\prod b_i/E_*\prod W_i$。令 $o_{ij}=shape(D_i\cap F_j)$ 真交集，$M_k$ 为 donor 与 cofactor 的 k 边部分匹配权和（每边权 $o_{ij}/b_i$，无重复端点，M0=1），$r_{ij}=shape(F_j\setminus W_i)$ 真遗漏。则
+$$P(D)\ge L_0\left[\sum_{k=0}^{\min(q,n)}\frac{M_k}{(B)_k}+\frac{\sum_{ij}r_{ij}}{B(B-1)}\right]\quad(B>1).$$
+第一项源于真实 posterior 分量：cofactor 正展开每因子取一个真实 gap，分量比除 L0 至少 $\prod_i(1+k_i/b_i)$，k_i 为落 donor i 的 marks。给真实全窗倾斜长度，条件各 cofactor mark 以本窗 gap 长/F_j 选取，边际正是分母加权分量 posterior，不改变原律。展开该积，互斥 donor 使 surviving terms 精确为部分匹配。指定 k 匹配的真条件概率是 $\prod|D_i\cap F_j|/F_j\ge\prod|D_i\cap F_j|/T$，T 全 gap 总量。全部 q+n 原因子再次正展开后，每真实分量总 shape B，选中交集互斥，归一 Dirichlet k 阶矩≥$\prod o_{ij}/(B)_k$，从而匹配项。lo 的实际扩核 c→∞，匹配修正 $1+L/c+O(c^{-2})$，故在真实互斥 donor 下连第一 subleading coefficient 都匹配真事件，非二阶全锐。
+
+第二项保留分母真实遗漏：移一个实际 mark 从 g 到共有核，耦合同一独立 Exp Y，漏 g 的 s_g 个 probe 长度各增 Y，其余不变。正乘积展开给 $Z_{new}-Z_{old}\ge\sum_{i:g\notin W_i}E[Y\prod_{k\ne i}W_k]\ge\sum E\prod_{k\ne i}W_k$（Y 与后者不宣称独立，实际 Harris）。每 W_i≤T 且归一比例独立总 Gamma，$Z_{old}\le E[T\prod_{k\ne i}W_k]=(B-1)E\prod_{k\ne i}W_k$。逐真实 mark 移核则 $Z_*/Z_h\ge1+\sum_j s_{g_j}/(B-1)$。在**同一个**原 posterior，$P(g_j\notin W_i)=E[|F_j\setminus W_i|/F_j]\ge E[|F_j\setminus W_i|/T]\ge r_{ij}/B$。分量真实比为匹配端因子×分母因子，两者均≥1，保留匹配全展开与遗漏一次项，舍非负交叉项，不重复使用且不声称其无条件独立。无 imaginary gaps、无共核不交守卫删除；n=0 时 L0真精确，遗漏项为0。真实共核扩张时该信用相对二阶；可在零 donor-tail overlap 时仍严格改进，不声称全二阶锐。无原等级变化。
