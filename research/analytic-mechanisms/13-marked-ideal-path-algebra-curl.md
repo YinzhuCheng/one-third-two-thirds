@@ -6960,3 +6960,43 @@ A true common Γ increment acts as a grading variable on marked order-ideal reco
 
 
 Independent audit: lv/lw/ly genuine stable-move maps preserve all actual T relations, inverse capacity decreases by actual incomparable leaves and, in high rank, the genuine prior omitted u prefix; mixed h4/h5 common and private target capacities are summed once each. The final μ≥23/50 threshold uses a single fixed 12/5 price, not a combination of the previous prices. True common mixed target deficit737.472<778.256 and private mixed443.04<859.552. The reference lz likelihood ratio derivative is nonnegative under the true θ_q cutoff map and averages over actual internal order words; its radial Gamma factor is h+b+4 and the exact ratio decreases in h. Do not replace the actual Q law by all-u reference. The common shift order-ideal expansion is exact with real common origin and preserves the actual internal order; antichain two top circulation coefficients vanish by true gradient, no extrapolation to internal comparable markers. No source count.
+
+
+---
+
+# 1205ma — true early ideals determine radial ratio and fixed i/Q comparison distribution
+
+General structural consequence of the common-prefix ideal polynomial (1755, independently checked) and lz actual empty-side unique-cross geometry. No width or degree assumption; no source count.
+
+Let actual D(i)=L, D(j)=L∪{e}, U(j)=T, U(i)=T∪{u}, with e∥u, ordinal L<T, and all remaining Q labels above L, below u, incomparable to i,j,e. Let b=|Q|. At fixed true exterior L,T word and actual exterior coordinates, set l=max L and W=first T coordinate−l (use terminal sentinel if T empty). The right component R0={i,u}∪Q has common origin l, true deadline for i is W, and every other right deadline is ≥W, retaining all internal actual comparisons, including i<u and Q<u. The independent left actual volume is D0 W+W²/2, where D0 is distance from last actual e predecessor to l. The raw exterior Gamma model uses independent physical unit gaps before true restoration weights. A=E[W V_R], B=E[W² V_R], R=B/A; L base mean μ=E[D0] after actual base L-word averaging, as in ln/lz.
+
+For each true T word let H be all right marks whose true deadline equals W. In particular i∈H, H is an order ideal by transitivity, and u∈H implies all right marks in H. The reference and actual weights here are the same original physical geometry; we do not delete any constraints.
+
+## Exact early-ideal formula
+Partition by actual right early ideal I={marks preceding first T}, necessarily I⊇H. The actual early coordinate volume is W^r e(I)/r! with r=|I|; the late induced order Q'=R0\I has actual remaining deadline offsets after first T and volume V_Q'(J). Comparabilities from early to late are automatic, all other actual constraints remain. Consequently
+ V_R=Σ_{I∈J(R0),I⊇H} W^r e(I)V_Q'(J)/r!.
+All coefficients are nonnegative and independent of W. For each actual component with positive volume under the A=E W V_R weights, raw W therefore has Gamma(r+2,1) distribution. This applies after the true T-word/late-gap averaging, retaining its exact component masses; the common homogeneous scale divisor is as in lz.
+ R=2+E_A r≥2+E_A|H|.
+Here expectation E_A refers to the normalized actual A measure over true exterior words and early ideals. In particular if every actual T-minimum has at least m true Q predecessors, then |H|≥m+1 on every word, and R≥m+3. For b3,D9, m≥2 gives R≥5, stronger than the lz all-u reference lower bound 1491/356. If ρ is A-mass of u early, R≥m+3+(b+1−m)ρ. The latter uses the genuine u-early ideal r=b+2. If T empty the entire right domain is early; the same identity holds with terminal cap and h=0.
+
+## Exact fixed i/Q rank law
+Under the original full poset law, which weights the above components by their actual left-coordinate factor, W moments multiply A component mass by μ+(r+2)/2. This follows by left factor D0 W+W²/2 and independent L base average. The early uniform order within I is unaffected by W or the left factors. Let I_Q=I∩Q and k=|I_Q|. In the early ideal, i is incomparable to every early Q mark; if u is early, u is a terminal common successor of i and all Q. Hence conditional on I the actual i insertion slot is uniform along an independent uniform genuine LE(I_Q), regardless whether u is early. For any fixed named q in Q, if q is late then i<q automatically. If q is early then the probability i precedes q is the actual LE(I_Q) mean rank of q divided by k+1. Thus
+ P_P(i<q)=P_full(q∉I_Q)+E_full[1_{q∈I_Q} rank(q)/(k+1)].
+All probabilities and expectations in this equation are under ONE original full law; no selection among q by word. Summing the ranks 1..k yields
+ Σ_{q∈Q}P_P(i<q)=b−E_full k/2.
+If no pair is balanced in P and p of the fixed actual Q names have strong orientation q→i, then each of those p has P(i<q)<1/3, while other names have P(i<q)≤1. Thus E_full k>4p/3 for p>0; since k≤b, necessarily p<3b/4. This bound is exact and applies irrespective of the actual Q order, with no presumed strong direction. Also E_full r≥E_A r because the full component weight relative to A is the increasing linear function μ+(r+2)/2 of r. Do not infer E_full k≥E_A k from this alone unless u-early indicator has appropriate association; in this actual geometry u-early is possible only at maximal k=b, so conditional expectation of r given k is k+1 for k<b and ≥b+1 at k=b, hence contributes nonnegative covariance. Therefore E_full k≥E_A k also here. These are complementary true structural moment/rank arrows, not a universal balance conclusion. No source count.
+
+## Three-name outfork specialization (fixed full-law directions)
+
+For Q={q0,r,s} with q0<r,q0<s and incomparable leaves, write true full early-I_Q masses p0 (empty), p1 ({q0}), a ({q0,r}), b' ({q0,s}), c (all). The exact insertion law yields
+ P(i<q0)=p0+p1/2+(a+b')/3+c/4,
+ P(i<r)=p0+p1+2a/3+b'+5c/8,
+ P(i<s)=p0+p1+a+2b'/3+5c/8.
+Every leaf comparison is ≥5/8. Thus no balance forces i→r and i→s, whereas the previously signed actual unique-min radial bound forces q0→i. For a single fixed hypothesized leaf direction r→s, no balance gives the necessary inequalities
+ c>8p0+2p1,
+ 8(p0+p1+b')>c,
+ 8(p0+p1+a)>c,
+ b'+c/2<1/3.
+The last uses r<s true fixed comparison: on {q0,r}, r<s certainly; on {q0,s}, never; on all, exactly half by intrinsic outfork symmetry; on empty/{q0} its probability ≤1. These constraints preserve all original weights and eliminate any asserted strong leaf→i orientation. They are necessary only, not a full outfork exclusion; positive mass vectors can satisfy all simultaneously, so actual tail support/volume or donors are still needed. Mirror the roles r,s only once globally if that is the actual chosen strong direction.
+
+Independent audit: the mandatory cap-W set H is an actual ideal and the partition I is exact, with positive monomial W^r factor. A law has Gamma(r+2) mixture, full law multiplies by μ+(r+2)/2. Uniform i insertion among k+1 slots is valid because i is incomparable to all Q and any early u is the common terminal successor, giving the fixed rank identity. E_full k≥E_A k uses the actual monotone conditional r=k+1 unless maximal k allows u. The outfork specialization independently checked: leaf ranks at full early ideal average 5/2 and the root rank1; necessary inequalities follow directly from the fixed strict orientations. No assertion that these constraints alone contradict all possible masses, and no width count.
