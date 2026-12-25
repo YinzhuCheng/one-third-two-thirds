@@ -6407,3 +6407,77 @@ At fixed l and all other real external variables, on the e<l branch the left e c
 Thus the actual poset is balanced, but requires a different comparison from the failed leaf pair. This is a concrete explanation of why the conjecture-complementary mechanism network needs actual lower-support rank comparisons in the remaining common-only guard rather than trying to force all leaf pairs to balance.
 
 Independent exact recount using the generating relation list and downset extension recurrence gives e(P)=18053, e(P+r<s)=12538, e(P+e<l3)=8052, and the transitive closure reproduces every displayed incomparable degree. These diagnostic counts confirm the analytic integrals and the stated actual width-four graph; they do not enter the general proofs.
+
+
+---
+
+# 1205lm — actual lower omitted ordinal module and fixed rank comparison complement
+
+Motivated by the exact full D9 leaf-pair countercontrol 1205ll, whose actual balanced pair was instead e and a member of L. This theorem is a graph/degree-free parameter inequality, with a simple D9 out-fork consequence. It does not require any leaf omission bound.
+
+Retain the actual empty-P unique-cross soft model: D(i)=L,D(j)=L∪{e},U(j)=T,U(i)=T∪{u},e∥u. Q is ALL other labels incomparable to i,j, every Q above all L and below u (so also incomparable e). Let b=|Q|, actual D(e)⊆L, and F=L\D(e) the true omitted lower labels (each incomparable e, as any e<F would imply e<i). Put d=|F|. Assume the actual true lower ordinal separation
+ every element of D(e) is below every element of F
+(with empty D(e) allowed). Thus F is an actual module: the outside predecessors are exactly D(e), the outside successors are all actual remaining labels other than e, and e is incomparable with every F. This is a true poset guard, not merely an exterior word where missing labels happen to come last.
+
+## 1. Original radial mass bound
+
+For any genuine L,T exterior words, the ordinal separation forces the D(e) word before the F word. Let h0=latest coordinate of D(e) (sentinel0 if empty), l=max L and t=first T (sentinel1 if empty). Write D0=l−h0, W=t−l. Then D0 is the sum of exactly d actual unit physical gaps, W one disjoint unit gap. The true left e,j component volume is W(D0+W/2): when e precedes l, rectangle [h0,l]×[l,t] of volume D0 W; when e>l, triangular volume W²/2. The right component consists of i,u and all b Q labels. After translating l to zero it depends only on W and subsequent T gaps, not D0 or earlier L angles: all these right labels follow all L and their only remaining external constraints are their actual T successor upper caps, while actual internal relations (including i<u and Q<u) are retained. No true cross relation to e,j exists after conditioning L,T. Denote its exact nonnegative volume V_R.
+
+For fixed actual full T word, V_R is a homogeneous polynomial of degree b+2 in W and later ordinary gap lengths with nonnegative coefficients. Indeed partition right coordinates into literal actual internal LE words and their actual legal nondecreasing assignments to the physical gaps; each contributes a product of gap powers divided by within-gap factorials, a positive real coordinate volume. This is a general volume identity, not a proof by evaluating sign tables. All physical gaps are raw independent unit exponentials before the common total scale normalization. D0 is a disjoint Gamma(d) sum; E D0=d. Thus the actual probability q of e occurring before the coordinate l is the same-law ratio
+ q = [d E(W V_R)]/[d E(W V_R)+(1/2)E(W² V_R)]
+   = 2d/(2d+R),  R=E(W² V_R)/E(W V_R).
+The expectations include the TRUE actual full T words with their actual masses; using raw moments is valid because both numerator/denominator integrands have the same full homogeneous degree, and all words have the same number of physical gaps. No independently normalized left or right reference is inserted.
+
+For each nonnegative monomial term W^j times other gaps of V_R, 0≤j≤b+2, the ratio of its W²-weighted moment to its W-weighted moment is exactly (j+2)!/(j+1)!=j+2. Therefore the common ratio R, a weighted average of those actual scalar ratios across terms and true T words, satisfies
+ 2 ≤ R ≤ b+4,
+ q ≥ 2d/(2d+b+4). 
+This uses no bound on actual T omission counts, T width, or the shape/internal comparisons of Q.
+
+## 2. Fixed rank complement
+
+If F is an actual chain f1<...<fd, then for the genuine e-before-l component, e is independent uniform on [h0,l] conditional on those interval endpoints, and the first d−1 F coordinates form the true ordered uniforms in that same interval (last fd=l). Their normalized angles are unchanged by the right/left volume weights, which depend only on h0,l,t and farther variables, not these interior coordinates. The mean normalized position of f_k is exactly k/d. In the e-after-l component it is impossible for e to precede any F. Hence under the full original law for every fixed F rank
+ Pr(e<f_k) = (k/d) q.
+In particular if d≥2 and 4d≥b+4 then q≥1/3 and some fixed f_k forms a balanced pair with e. If d=2 and q≤2/3 use last, else first with q/2∈[1/3,1/2]. If d≥3, consecutive values differ by q/d≤1/3, start0 and end q≥1/3, so a first crossing of 1/3 is at most2/3. The rank chosen is from global probabilities, not an exterior-conditioned choice of pair.
+
+If F is not a chain and its internal poset has a balanced pair by any independently established theorem, that pair transfers to full P unchanged: all outside relations to F are identical, so substitution of any actual internal linear extension of F into its original positions gives a bijection and uniform internal law. In particular d≤6 suffices by the small-module result in 1205la (width-two theorem, or width≥3 then ≤3 exterior support bits cannot furnish 2 incoming and2 outgoing positive bit changes). This alternative does not even need the numerical q bound.
+
+## 3. Consequences and exact limits
+
+In the D9 empty out-fork model Q has b=3. The omission d≤7−b=4 by e's actual incomparable labels i,u and all Q plus F. If d≥2, then 4d≥7=b+4, so whenever the true ordinal lower split D(e)<F holds, there is a fixed balanced pair in full P, independent of how many T omissions the leaves have. If F chain use the rank interpolation; if nonchain, its size≤4 and genuine module yields an internal pair. This strictly complements the upper leaf-pair mechanisms: the actual κ1 nested leaf-pair countercontrol 1205ll has d=4, F=L chain4, falls in the present theorem, and indeed its balanced pair e,l3 has exact probability8052/18053. No assertion that its leaf pair is balanced.
+
+More generally any b,d with true module and chain F satisfying d≥2,4d≥b+4 is sufficient. If d=1 or the true lower ordinal decomposition fails, this theorem does not assert balance. In particular in an arbitrary L word missing labels may occur before the latest e predecessor; a favorable order in a single exterior word cannot be substituted for the actual global ordinal support guard. No source count.
+
+
+# 1205ln — genuine nonordinal lower tail spectrum and actual support bound
+
+Generalizes 1205lm, without requiring D(e)<F as a true ordinal split. Maintain actual empty-side unique-cross soft graph D(i)=L,D(j)=L∪{e},U(j)=T,U(i)=T∪{u},e∥u; Q all b remaining labels incomparable to i,j, all above L and below u and incomparable e. Let L_e=D(e)⊆L (a true downset within L), F=L\L_e, d=|F|. Each F label incomparable to e (cannot be above e since all L below i). Assume d≥1 and F is an actual chain f1<...<fd; arbitrary true partial cross relations between L_e and F allowed. There are no actual F<L_e since L_e is a genuine ideal. This theorem is conditional on the real chain F, not on a chain chosen within a word.
+
+## 1. Original lower-tail spectrum
+
+Fix any genuine linear-extension word of L. Let t be the number of F labels occurring after the latest L_e label (t=d if L_e empty, t=0 if last L label belongs L_e). These are the final t labels of the actual F chain. Let h0 be the position of that latest L_e label in the actual coordinate realization (sentinel0 if empty), l=max L coordinate and W the first physical gap from l to the first T coordinate (terminal if T empty). D0=l−h0 is the sum of exactly t true unit gaps, zero if t0. In the raw unit-Gamma gap realization of this fixed word, D0 is a disjoint Gamma(t) block independent of W and all later actual gaps. Actual left component e,j has volume D0 W+W²/2 as before; e is before l only in its first rectangular component, after l in its second triangular one. Right component i,u,Q is entirely above l, so after translating l to zero its true exact volume V_R does not depend on earlier L angles or the particular L order. It depends only on the shared real W and later gaps, the true T word and actual right support/relations. Summing over T words yields common A=E[W V_R]>0 and B=E[W² V_R], same for EVERY true L word. Their original common total-scale normalization is identical since the true number of exterior names and homogeneous degree unchanged. Put R=B/A.
+
+As in lm, V_R is a nonnegative-coefficient homogeneous polynomial of degree b+2 (partition the actual right coordinates into true internal LE words and legal gap assignments; each gives positive gap monomial divided by factorials). Moreover i has actual cap at the first T coordinate, is above l, and must occur inside the initial W gap; if T empty this gap is the terminal gap and still contains i. Thus every nonzero term of V_R includes W at least once. Each term W^j has actual W²/W moment ratio j+2 with 1≤j≤b+2. Consequently
+ 3≤R≤b+4.
+
+The actual total volume for a given true L word is t A+B/2. This exposes the precise weighting, rather than treating full exterior words uniformly. For the numerator e before a fixed f_k: if f_k lies before or at latest L_e, impossible, because e after all L_e; otherwise it's rank a=k−d+t in the final true suffix of F. Conditional on D0 and the unaffected actual coordinates in the early e rectangle, e is uniform in [h0,l]; the earlier t−1 normalized suffix coordinates are ordered uniforms (last at l), with rank-a mean a/t. All true weight factors depend only on D0,W and later gaps, not its normalized internal angles. Hence the numerator from this word is t A(a/t)=a A when t>0 and a>0, zero otherwise. The active e>l triangle never precedes a F label. Therefore after summing every genuine L word, define μ=E_L t where E_L is the uniform BASE law on L's genuine linear extensions, BEFORE the actual weight t A+B/2. The exact full comparison is
+ Pr_P(e<f_k)=E_L[(k−d+t)_+]/(μ+R/2).                 (1)
+
+This formula explicitly derives the uniform BASE expectation as a ratio of true weighted sums, not an assertion that the actual full L-word marginal is uniform. Its endpoint at k=d is μ/(μ+R/2), and successive jumps, including from k=0, are ≤1/(μ+R/2), since the numerator difference is the true base probability that t reaches the next suffix threshold (integer t). Consequently a sufficient uniform parameter surface is
+ μ≥R/4,     μ+R/2≥3.                                  (2)
+Then last comparison ≥1/3, jumps≤1/3, and a fixed actual F rank e,f_k must be balanced by first crossing. This extends lm from deterministic t=d to the genuine nonordinal suffix spectrum. If (2) fails, no conclusion asserted.
+
+## 2. A graph-only lower bound on the actual suffix mean
+
+Let a be the number of actual L_e labels incomparable to f1 (the first fixed F chain label). The actual D_e/F support may be arbitrary, but this gives a useful lower bound μ≥d/(a+1). Fix a genuine internal linear extension word l_1,...,l_n of L_e. The full L words extending this word are exactly interleavings with the fixed F chain, represented by a nondecreasing integer tuple of slots ℓ_k∈[0,n], where ℓ_k counts L_e names before f_k. Since L_e is a true ideal, there are no cross constraints f_k<l_i. Actual lower constraints only require ℓ_k≥p_k (latest position of an actual L_e predecessor of f_k, or zero). In particular all F appear after the mandatory L_e prefix ending at p_1. Remove this prefix and subtract p_1 from slots. The remaining number m=n−p_1 of L_e labels is at most a: every after the latest genuine predecessor of f1 is incomparable to f1 (not predecessor, and never successor by ideal property).
+
+The unconstrained base after this removal is all nondecreasing tuples 0≤ℓ'_1≤...≤ℓ'_d≤m, each once. This is the distributive lattice of weakly increasing slots under componentwise min and max, with uniform positive log-supermodular weights. The classical finite FKG association theorem gives nonnegative covariance of any increasing functions. The actual remaining lower constraints ℓ'_k≥max(0,p_k−p_1) are an increasing event of positive probability (at least the all-last tuple feasible). The suffix length t=#k with ℓ'_k=m is increasing. Thus the true conditional uniform mean suffix length, with all real lower constraints, is at least its unconstrained mean. The unconstrained tuples correspond bijectively to weak compositions of d into the m+1 gaps of the fixed L_e word, each composition once, so by symmetry E t=d/(m+1)≥d/(a+1). This holds for every actual L_e internal word, irrespective of how many allowed interleavings it has. Averaging with the genuine uniform base L law (which weights each L_e word according to its actual interleaving count) gives
+ μ≥d/(a+1).                                           (3)
+
+Combine (2),(3) and 3≤R≤b+4. For b≥2 a sufficient true graph condition is
+ 4d≥(a+1)(b+4).
+Then μ≥(b+4)/4≥R/4, and μ+R/2≥(b+4)/4+3/2≥3, yielding a fixed balanced pair without ordinal lower separation. This is width/degree-free conditional on the actual model and F chain; it uses classical FKG on a real slot lattice, not arbitrary independent cap estimates.
+
+For example D9 Q out-fork b=3 has d≤4; if d=4 and a≤1, this genuinely nonordinal guard holds (a=0 is the earlier ordinal case; a=1 allows one actual L_e omission at f1). The full lower-tail formula (1) may give a stronger sufficient condition if the actual suffix mean is known. We do not claim that D9 forces a≤1, nor that μ≥R/4 for arbitrary mixed L support. For d=1 this general sufficient inequality is not available; if additionally t≡1 (ordinal case), (1) gives the separate direct q=2/(2+R), balanced whenever R≤4, but not automatically. No original source count.
+
+
+Independent audit: the raw Gamma normalization cancels only at equal homogeneous total degree. The nonordinal formula averages over the uniform base L extension law before the genuine t-weight, and the remaining lower-slot constraints form an increasing event under the associated uniform lattice law. The fixed-rank conclusions follow from the original aggregate probability, not a wordwise choice. No source count.
