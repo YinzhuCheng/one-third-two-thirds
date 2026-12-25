@@ -2796,3 +2796,36 @@ Stronger genuine global countercontrol: use actual equal lower chains F,X of len
  [2(140−9)+756−18]/[2(462+99)+1680+108] =100/291 >1/3.
 This is a genuine finite fixed-pair imbalance, not a conjecture counterexample. As n→∞ the omitted k=N−1,N terms have bounded weight, while the true d2 total source weight grows like N²/6 and d1 like N/2; the fixed skew tends1/2. Hence the actual ideal condition, or another valid retained weight mechanism, cannot be dropped just because there are many forced core descendants. No source grade changes.
 
+
+
+### Global true private-predecessor module monotonicity, with no width or degree bound
+
+Let P be any finite poset, c a fixed actual element, x∥c. Form P_d by adjoining an arbitrary d-name internal poset A (d≥0, empty allowed), with every A name below c and hence below every strict successor U_P(c), and no other cross relations to P. In particular there is no actual original predecessor of A and every original name outside {c}∪U_P(c) is incomparable to every A. These are exact full supports. We compare only different internal A modules under this same attachment.
+
+**Theorem.** The actual uniform-linear-extension probability P_d(c<x) is nonincreasing in d, regardless of A's internal order. Thus any fixed upper comparison bound P_{d0}(c<x)≤q persists for all d≥d0. No claim of two-sided balance persistence.
+
+Proof: use uniform Lebesgue measure on the order polytope of an actual poset, which gives uniform extension order because every linear-extension simplex has equal volume. Given all original coordinates with c coordinate t, A coordinates range exactly over t times the internal A order polytope, because all other external upper constraints follow from A<c and no lower/cross constraints exist. Hence its volume is e(A)t^d/d!; integrating A gives the original P order-polytope law tilted by t^d, with the constant cancelling. The marginal t at d≥d0 is therefore the true d0 marginal reweighted by t^{d−d0}, increasing in t.
+
+It remains to prove that f(t)=P_original(c<x | c coordinate=t) is nonincreasing for 0<t<1. Condition c=t and translate every other coordinate by −t. The resulting domain is the ordinary order-polytope inequalities among P\{c}, with coordinate boxes:
+strict predecessors of c: [−t,0];
+strict successors of c: [0,1−t];
+incomparable to c: [−t,1−t].
+These are precisely the true constraints; the translation has determinant1. If t2>t1, each lower and upper endpoint weakly decreases. Uniform measures on these two domains are stochastically ordered downward: take the broad intermediate domain with lower endpoints from t2 and upper endpoints from t1. It is an order-constraint region intersected with a box, closed under componentwise min/max; the constant density is log-supermodular, so ordinary continuous FKG applies. The t2 law is this broad law conditioned on the decreasing event that every coordinate is within its smaller upper bound; the t1 law is the broad law conditioned on the increasing event that every coordinate exceeds its larger lower bound. Both events have positive volume for interior t (choose predecessor coordinates strictly below0, successor coordinates strictly above0, and compatible order elsewhere). For any increasing bounded test function, FKG puts its t2 expectation at most that under the broad law, and the latter at most its t1 expectation. In particular the increasing indicator of the translated x coordinate being positive has nonincreasing expectation. That indicator is exactly c<x. This gives f(t) monotone without assuming independent original x or exterior coordinates.
+
+Finally the expectation of a decreasing f under the increasing t^{d−d0} tilt cannot increase (one-dimensional covariance). This proves the theorem on the *full original law* of each actual P_d, not just a fixed exterior fiber. It subsumes the H=1/c-before-all-exterior case of 1849 even when x has variable true rank in B. If added A has an extra external upper support not in {c}∪U(c), its volume instead depends on a minimum of several coordinates, so this theorem does not apply; nor does it allow arbitrary external lower bounds on A.
+
+The 1848 countercontrol B={x}, b<x,b<c, x∥c with A privately below c gives P_d(x<c)=(d+2)/(d+4), so a pair initially balanced can later lose balance in the increasing orientation. This is not a counterexample to the finite-poset balanced-pair conjecture.
+
+#### Quantitative actual rank consequence under a true upper-support guard
+
+Assume additionally x<y for every y∈U_P(c) (vacuous if c maximal), and let N=|P\({c}∪U_P(c))|. Then
+P_d(c<x)≤N/(d+N+1).
+Indeed freeze any actual LE of P\{c}. Let g=#original names before the insertion c. Its legal integer range is [l,u], where l=rank last strict predecessor (0 sentinel), u=rank first strict successor−1 (end sentinel). x has rank r≤u by the support guard. Each true g insertion carries weight e(A) binom(d+g,d), the exact A interleaving into the g earlier original names. Then c<x iff g<r. The largest such weighted probability for fixed u occurs at l=0 and r=u, yielding
+Σ_{g=0}^{u−1}binom(d+g,d)/Σ_{g=0}^u binom(d+g,d)=u/(d+u+1)≤N/(d+N+1).
+The bound holds on every actual outside word regardless of its true weight; averaging gives full law. It is sharp with P\{c} a chain of N names, x its top, and c isolated (then A<c is the only added cross relation). This guard does not follow merely from x∥c.
+
+#### Unconditional decay in d (optional)
+
+Even without the preceding x<all U(c) guard, P_d(c<x)→0 as d→∞. Write N as above, q=|U(c)|. Given c=t, fix all U(c) coordinates in [t,1]. The remaining N labels form an actual ideal after removing c and U(c); every conditional upper cap on them (from c or U(c)) is ≥t. Their legal order-polytope volume is at least t^N times the full remaining internal order-polytope volume V, by scaling [0,1]→[0,t]. The volume with x>t is at most V(1−t^N), since that event implies some remaining coordinate exceeds t, and the entire [0,t] scaled polytope has volume t^N V. Thus uniformly in the fixed U(c) coordinates, the conditional probability ≤(1−t^N)/t^N (truncate at1). This tends to0 as t→1. The true t^d tilt concentrates at1, since the original density has positive mass on every interior interval adjacent to1. Consequently the asserted unconditional decay follows. More explicitly, integrating the U(c) internal polytope volume (1−t)^q e(U(c))/q! and cancelling common constants yields
+P_d(c<x)≤B(d+1,q+1)/B(d+N+1,q+1)−1,
+again truncated at1. The beta ratio is Π_{j=1}^N (d+q+1+j)/(d+j), tending to1. All probabilities and inequalities involve actual original coordinates and actual caps; no poset enumeration.
