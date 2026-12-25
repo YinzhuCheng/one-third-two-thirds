@@ -5659,3 +5659,68 @@ More generally for fixed c<1/2 and sufficiently large w, consecutive q_i decreas
 Thus this is a TRUE incidence feasibility countercontrol only, not a poset lacking balance, not a counterexample to the balanced-pair conjecture, and not a claim actual comparisons follow the hypothetical order. Additional genuine probability/rank/degree topology mechanisms are necessary beyond this resource feasibility alone.
 #### Refinement: B can be the unique actual maximum antichain
 Replace each L_i and U_i by an actual chain of the indicated cardinality, retaining all other generating relations. Different same-side groups stay incomparable since no generating path connects them; every lower label remains below every upper label, and each omitted b_i remains incomparable with its own two groups (internal chain paths cannot reach b_i). The identical token allocations remain feasible. Pure lower antichains have at most w−1 points because q_w=0 and each remaining group is a chain; pure upper antichains have at most w−1 because p_1=0. An antichain cannot contain both lower and upper labels. If it contains at least two B labels, no outside label can join them, since every outside label misses exactly one B label. If it contains exactly one b_i and outside labels, they must lie in a single group L_i or U_i and hence there is at most one such outside label. Thus for w≥3 B is the unique maximum antichain. The identical-length automorphism argument still applies (map corresponding chain positions). This stronger boundary applies even with the true lowest/highest maximum-antichain selection. It still does not constrain outside degree Δ, and the hypothetical token orientation is not the actual majority order.
+
+---
+
+### External-degree complement to relative support-token capacity
+
+Let P be a finite poset with maximum incomparability degree Δ, and B a true antichain of w≥2 labels. A partial lower support is an actual outside label z lying strictly below at least one but not all B names; write M(z)={b∈B:z||b}, necessarily nonempty and proper. A partial upper support is defined dually. Lower and upper support unions are disjoint: z below one and above another would compare two B labels. Common and neutral labels are irrelevant to the following omission incidence bounds.
+
+Assume separately for each side s∈{L,U} that its distinct actual partial-support omission signatures form an inclusion-antichain. Let k_s be their count; let n_i>0 be the number of actual labels with signature i, m_i its size, d_s=max_i m_i, Q_s=Σ n_i, E_s=Σ n_i m_i. Let r be the maximum number of actual partial-support omissions in any B row, so r≤Δ−(w−1).
+
+If z,z' are lower supports and z<z', then actual support(z) contains support(z'), hence M(z)⊆M(z'); upper side is dual. Thus labels in distinct incomparable signatures are genuinely incomparable (not just diagnostic profile names). Every z in class i has at least Q_s−n_i+m_i actual incomparable labels: all labels in other classes on its side, and its m_i omitted B names, disjoint. Therefore
+Q_s−n_i+m_i≤Δ.
+Summing over i proves (k_s−1)Q_s≤k_sΔ−Σ m_i for k_s≥2. If k_s=1, any omitted B label misses all Q_s names, so Q_s≤r. If k_s=0, Q_s=E_s=0. Consequently E_s≤d_s Q_s with the respective bounds, and always E_L+E_U≤wr. This argument uses actual outside degree, unlike row-only support-token feasibility.
+
+Define C_s=0 for k_s=0, d_s r for k_s=1, and d_s(k_sΔ−Σ m_i)/(k_s−1) for k_s≥2. By the true weighted capacity theorem 1883/1884, there is a fixed actual pair inside B with balance at least G(2E_L/[w(w−1)],2E_U/[w(w−1)])≥G(2C_L/[w(w−1)],2C_U/[w(w−1)]), where G(a,b)=(1−ab)_+²/[2(1+a)(1+b)]. Thus G with C≥1/3 is sufficient. Alternatively the scalar F(C)=½(1−C/2)_+² gives balance whenever (C_L+C_U)/binom(w,2)≤τ, τ=2(1−sqrt(2/3)). One may improve these by the actual row bound and using E_s instead of C_s. No induced-subposet law is used; capacity is applied to the original P.
+
+Uniform singleton omission corollary: distinct singleton signatures are Sperner. For k_s≥2, E_s=Q_s≤k_s(Δ−1)/(k_s−1)≤2(Δ−1); for k_s=1 E_s≤r≤Δ−1, and k_s=0 zero. Hence C_L+C_U≤4(Δ−1), and w(w−1)≥8(Δ−1)/τ forces balance inside B. This is especially relevant when width is large compared with sqrt(Δ). The earlier incidence-only boundary construction in 1886 had Q_L,Q_U quadratic in w, and must have Δ quadratic by the same real-degree estimate; therefore it is no obstruction to this complementary theorem in near-diagonal regimes.
+
+Under a no-balanced-B hypothesis, the singleton case has k_L+k_U≥w−1: if two B names occur in neither side as singleton omissions, their actual strict predecessor sets coincide and their actual strict successor sets coincide (all partial names support both, all common and neutral names affect them identically), yielding a true transposition automorphism and balance. Thus one can strengthen the separate Q_s bounds using k_L+k_U≥w−1, as well as actual row constraints q_i+p_i≤r. We do not assert that these necessary inequalities are sufficient for no balance. General incomparable signatures of variable sizes obey the displayed bound without a singleton assumption; if signatures on a side can be nested, the cross-class degree count is not valid, so this is genuinely a Sperner-side guard.
+
+#### Optional weighted refinements and non-Sperner extension
+For a Sperner side, n_i≥max(1,Q_s−Δ+m_i). Thus for d=d_s,
+E_s=dQ_s−Σ_i(d−m_i)n_i≤dQ_s−Σ_i(d−m_i)max(1,Q_s−Δ+m_i).
+This is a concave piecewise-linear upper bound in Q_s, with Q_s between k_s and the degree upper bound already proved. Its maximum on this interval supplies a refined scalar C_s (one-dimensional convex geometry, not enumeration of posets). In the singleton case all correction terms vanish.
+For arbitrary actual signatures without the Sperner guard, let i~j mean their omission sets are incomparable by inclusion. Then Σ_{j~i} n_j+m_i≤Δ for every actual class i, by the same true comparability implication. Also Σ_{i∈chain} n_i≤r on every inclusion chain of nonempty signatures: choose one B label in the smallest signature, omitted by every label on that chain. Finally every B row has Σ_{i:b∈M_i}n_i≤r across both sides. These are simultaneous necessary actual graph constraints and can tighten possible C_s via a finite linear relaxation on true signatures. They do not imply pair probabilities on their own. In particular one non-Sperner side cannot silently be treated as an antichain of signatures.
+
+---
+
+### 1907 — pooled true support matching for ANY residual multiplicities via colored Euler coefficients
+
+Extends1903 (single credit module) and1906 (positive module m=1) to positive module with arbitrary residual count, using actual heterogeneous exception supports and a bounded-degree parameter inequality. Same genuine disjoint common-window modules/true retained word and fixed residual score, as1901. Let g be positive module, H a pool of credit modules. Suppose actual nonempty support cells of g inject into distinct cells of pooled H with superset true allowed exception type sets. For actual contiguous windows,1906 shows pooled singleton/pair intersection overlap guards suffice; no assignment enumeration. Partition the genuine g support factors by which credit module receives their matched cell:
+P_g=∏_{h∈H}A_h,   P_h=A_h Q_h,
+where all A_h are products of actual g cell factors, Q_h≥0 coefficientwise by support inclusion quotient and unmatched genuine credit cells. Unsupported g cells factor1. These are identities of actual support kernels, not moved actual labels.
+
+Write f_i(n)=(a_i+1+n)^{↑(m_i−1)}, K_i=f_i(D)P_i, L_i=D K_i, F_i=a_i K_i+L_i, D total degree Euler. Let actual total exceptional multiplicity k. For every credit h assume
+a_h≤a_g, m_h≥m_g, and
+(m_h−1)(a_g+1) ≥ (m_g−1)(a_h+k+1).
+As in1903 this tradeoff holds if a_g≥a_h+k and m_h≥m_g; if m_g=1, automatic in k. We prove
+K_g D(∏_h K_h) − L_g∏_h K_h ≥0 coefficientwise through total degree k.
+
+#### Colored support factor proof (preserving genuine type labels)
+Use independent copies z^{(h)} of actual exception TYPE variables just for matched factor colors; D_h Euler on color h. Define
+K̃_g=f_g(Σ_h D_h)∏_h A_h(z^{(h)}),
+K̃_H=∏_h f_h(D_h)[A_h(z^{(h)}) Q_h(z^{(h)})].
+Identifying each color variable with original same-type variable gives respective original K_g and ∏K_h; total Euler before identification becomes original Euler after. This is an algebraic coefficient bookkeeping map, not a division of actual exceptional labels into physical groups or a change to the original law. Identification sums coefficients of same original multidegree and preserves coefficient nonnegativity.
+
+Consider one color h of difference
+(D_h K̃_H) K̃_g − K̃_H(D_h K̃_g).
+Expand coefficient using convolution A_h[u]Q_h[v] from credit h, and A_h[i] from positive g, with all other color coefficient choices fixed. Let s=|u|, t=|i|, r=|v|, B=total degree from all OTHER colors of the positive g term (B fixed during this swap). Scalar multiplier with signed degree difference is
+(s+r−t) f_h(s+r) f_g(t+B).
+Pair u,i interchanged, leaving all other factors same; second multiplier
+(t+r−s) f_h(t+r) f_g(s+B).
+Assume s≥t. If s−t≤r, both nonnegative. Otherwise first coefficient≥magnitude of second. Under structural parameter condition, n↦f_h(n+r)/f_g(n+B) nondecreasing for 0≤r≤k and B≥0:
+adjacent ratio comparison
+1+(m_h−1)/(a_h+r+1+n) ≥ 1+(m_g−1)/(a_g+B+1+n)
+follows from stated inequality at n0 with r≤k,B≥0, and m_h≥m_g adds nonnegative coefficient in n. Thus first product≥second product; paired signed scalar≥0. Equal indices/degrees also harmless (coefficient r≥0). Multiply actual nonnegative A_h[u]A_h[i]Q_h[v] and all other color factors. On any actual total degree≤k, r≤k, so every paired contribution nonnegative. This compares degrees of one matched-support piece at a time, not incorrectly assuming monotonicity in total across arbitrary vector redistribution.
+
+Sum colors h, identify variables, proves claimed pooled Wronskian coefficient dominance through actual total degree. No assignment enumeration, no numerical sign matrix; all comes from one monotone factorial-growth inequality and positive coefficient pairing.
+
+#### Transfer to exact true score
+Expand pooled F difference as1906:
+Σ_h L_h F_g∏_{l≠h}F_l − L_g∏_h F_h.
+Singleton and negative empty terms = (∏_h a_h)[a_g K_g Σ_h(L_h/a_h)∏_{l≠h}K_l −L_g∏K_h], ≥(∏ a_h)[K_g D∏K_h−L_g∏K_h] because a_h≤a_g; remaining terms all nonnegative products with |S| or |S|−1. Thus pooled true occupancy factor dominates through k. For fixed original signed score, if supported cell influence upper d_g≥0 and every pooled credit h has supported influence≤−d_h with d_h≥d_g, combine E_g≤d_g L_g and E_h≤−d_h L_h as1903, and multiply all other actual positive factors. Fractional allocation of original fixed credit magnitudes across pools allowed when total ≤available d_h. With base score≤0 and all debt paid, exact original weighted score coefficient for true exception type multiplicities nonpositive. This can certify actual crossing-cover compensations without conditioning on every named placement, even when no single credit matches the positive support.
+
+When m_g=1, condition automatic and proof agrees with1906; one credit module agrees1903. Crucially pool injection is from actual support cells (or another true factor partition with positive quotients), not arbitrary histogram balancing. Real contiguous interval singleton/pair overlap certifies it as1906. No new D9/source grade and no arbitrary crossing theorem.
+Support-local sharpening of degree guard: in the coefficient proof for color h, the only extra shift r=|v| is from Q_h, whose variables all belong to actual exception types with nonempty support in h (matched support types are a subset of these). At the particular actual type-count multi-index k_t, any such r is therefore ≤k_h^{supp}:=Σ_{t:K_t∩I_h≠∅}k_t, even if total exceptional k is larger. Accordingly one may replace k by k_h^{supp} separately in the parameter inequality (m_h−1)(a_g+1)≥(m_g−1)(a_h+k_h^{supp}+1), with the assertion at that true coefficient (and lower componentwise subindices). This is valid because identification of colors only contributes nonnegative multidegrees whose total per type is bounded by actual k_t. It is NOT justified to count only novel extra types: Q_h's positive factors may also contain matched types via repeated slot-word reinforcement. Thus true omission support localizes the needed mass gap without inventing missing variables.
