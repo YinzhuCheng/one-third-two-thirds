@@ -2469,3 +2469,301 @@ Thus every original global strong order is impossible, summing exact actual rest
 
 
 Independent audit: j0 exact q gap0 two orders each a weight5, q gap1 weight5, later β weight4; Q(q<s)=10,Cq=15,Cp=Z. j≥1 true p cap min(α,j), q cap β+[j≤β], both-zero plus one-side strip actual counts and q<s truncates real q cap at j. 12 possible original fixed orders extending p<s split 4 s<c,3 q<c and five remaining, each one fixed nonnegative strong price. All five polynomial formulas verified by direct count substitution and affine bounds. cpqs β6 j1≤−18,j2≤−1,j3..6≤15 each,j7≤2 paid by−54; cpsq true Q truncation upper; cqps β3 max four×10 paid; pcsq only j1/j2 credits36/9, root−60 pays; hard pcqs α≥2 first two total3β−30 and all later negative, α1 convex endpoint K7 final (−5β²+49β−122)/2 strict discriminant−39. Thus original actual all true words and no table. Root + independent PASS. This is whole C0/C1 conditional, not A1/B4 size; 26/45 unchanged.
+
+
+## Actual A2/B8 K0 and K1 h1/h4 full, K1 late-head and partial final α-last grades
+
+Whole K0 (all heads) and K1 h1/h4 true strict proofs below. K1 h2 with K waits at least one head now strict: nz later q or both, ob/oc earlier p-only. K1 h2 K omits both heads remains separate. K1 h3 entire mathematical coverage from late-head nw/nx and final original same-price oa inactive-K analytic + ny active-K structured finite abstract coefficient extraction. This h3 guard cannot be promoted to strict because formal coefficient extrema still bearing. No whole B8, no historical counts. Actual whole two-root stays26/45.
+
+# A2/B8 true K0 and one/four actual secondary head entrances (1205od)
+
+True full finite P, D9, width5, exactly two minimal a,b. A=P\up(b)=actual chain a<α of size2, B=P\up(a) actual b-rooted ideal size8, common C. K_A={common names incomparable α} has size≤1 because α incomparable all eight B. Every actual B secondary minimum q has complete lower set {b}, and all such heads mutually incomparable and also incomparable a, so there are h≤4 heads. Every B follower has genuine head predecessor (finite ideal). Four-head case for ANY K closed by prior exact width-free D9 theorem on four mutually incomparable names sharing actual complete lower set, applied to these four heads. Sources w5_D9_four_true_minima_random_cut_sorted_path_and_full_4_5_entry_1961.md and w5_D9_two_roots_Age3_width_free_outer_gates_common_lower_and_unique_second_1962.md; independent w5_D9_four_five_minima_random_cut_Gamma_independent_audit_1755.md, public Ch14 signed pins 952dd4d1bd025a7f8ac1d7cd1fee2c8908b6a9aa and 85250ff25a0e396c3aac295d9efa5c0cc5273e8f.
+
+## Exactly one real secondary head q, either K0 or K1
+All true B followers wait q. Cut before true first C above α (or complete end sentinel), actual B prefix plus optional literal K form a word W of length M≤9. W begins b, since every non-A label is above b. Restore A2 freely in weak slots 0≤i≤j≤M, a cap A (K index before insertion if K present, else M), A≥1. Exact Z=(A+1)(M+1)−A(A+1)/2. r=P(a<b|W)=(M+1)/Z≤(M+1)/(2M+1)≤2/3. If q before K, or K absent and q present, q is second W label, since all B followers wait it; f=P(a<q|W)=(2M+1)/Z. If K occurs before q, K is immediately after b, giving A=1,Z=2M+1,f=1. If q absent, there are no B followers, W=b or b,K (then M1 or M2 and A1), f=1 by true suffix order, same formula. Thus always f≤2r and f≥(2M+1)/binom(M+2,2)≥19/55>1/3 (function decreasing M≥1, evaluate M9). If no balanced pair, a<b cannot be strong by upper2/3, so b<a strong, E r<1/3 on exact original weights. Then E f<2/3, and f lower>1/3 contradicts no balance. Entire one-head actual B8, both K modes, strict width-independent.
+
+## K0, h2/3
+All C wait α. Use same true late-head proof 1205nt (W5_A2_B9_late_head_all_actual_k_analytic_true_tape_donor_1205nt.md) with B8. Exact q degree=2+(6−d)+k≤9, where d actual strict B successors and k actual common incomparables; hence d≥k−1, d≤5 (other head), so k≤6. Number t of true B labels before q cap after removing q is ≤7−d≤8−k. All signed scalar formulas depend only T≤t+m≤8 (m≤k), ρ etc, unchanged. In T8 case saturation t=8−k, m=k, all actual B non-successors retained and before cap, d=k−1; for k3/4 this gives ≥2/3 actual successors, so unique first actual s exists. Both donor orbit types remain valid: actual all O incomparable s, true early/late suffix restores and residual late multiplicity ≤7−k (A2+k O actual incomparable to s), no B9-specific count needed. k1/2 all-O weak-slot donors use only t=7/6, same actual lower bounds; k≥5 scalar proof uses t≤3; k0 normal. All entire true prefix proof survives without assumption B9's d=k, replaced by actual d=k−1 in saturated sectors. A2-free root/rank lower at most nine B names (indeed eight) same as nt: b<a strong under NB and a<q strong for all heads, then no head strongly after α by transferred nt.
+
+Final h2 uses exactly 1205nu W5_A2_B9_two_heads_final_prefix_scalar_discriminant_1205nu.md. With B8 both active n≤5≤6, absent one permits n≤5 (exact original bound used in nu), N≤9. No active n0. All actual rank formulas, discriminants, fixed vector and true entire prefix/suffix weights unchanged.
+Final h3 uses exactly 1205nv W5_A2_B9_three_heads_final_uniform_rank_moments_scalar_1205nv.md. With B8 all active n≤4≤5, any absent head permits n≤4, N bounds unchanged, no active n0. Thus original same B9 vector in K0 parent guard (which is allowed to differ from K1 actual parent guard), no cap/head label changes and all scalar inequalities unchanged.
+
+Hence all K0 actual B8 closed, plus actual K1 h1/h4, by previously signed mechanisms and explicit true substitution. Still K1 h2 neither support and h3 active-K strict analytical replacement remain; not a whole size pin.
+
+# A2/B8 final two-head α-last: K waits later q or both, exact terminal-slot polynomial (1205nz)
+
+Full actual A2/B8 K1 model as nw/nx, two true secondary heads p,q in fixed original strong order p→q. From prior late-head theorems under NB all b<a,a<p,a<q,p<α,q<α,p<q strict. True K waits q (support S=2) or both (S=3), weights respectively (6,21,0,2,14,15) and (2,10,0,1,7,7) on listed edges. KEEP exact same chosen weight for K active and inactive across whole actual P. Prove strict analytic final score. No width/native table.
+
+## Active K, remove it and restore in all actual terminal slots
+
+Condition actual entire prefix set before first α-common, true suffix. Delete K, hold actual B word (root b+heads+followers), M labels; A weak gaps0≤i≤j≤M. Let t be actual last required B ancestor rank for K, at least q rank. K actual predecessors all among a and these B names (no common ancestor because K uniquely omits α); all its actual common successors in suffix, B and α cannot wait K. Thus actual insertion multiplicity after both a and B_t before cutoff is
+W(i,j;t)=M+2−max(t,i)−[j<t].
+All permissible positions counted including same A gap. Comparisons do not name K, hence true signed count weighted by W.
+
+Write D=C(M+2,2) and Z total K/A restorations:
+Z=(M+2−t)D−C(M−t+2,3)−C(t+1,2).
+Root inverse count Ainv=(M+1)(M+2−t)−t. For active head rank r, define F(r)=r(M+1)−C(r,2).
+Exact a<head count
+G(r)=(M+2−t)F(r)−E−J,
+where if r≤t then E=0,J=rt−C(r,2); if r>t then E=(M−t+1)C(r−t,2)−(r−t−1)(r−t)(2r−2t−1)/6,J=C(t+1,2).
+Exact head<α count
+H(r)=Z−(M+2−t)C(r+1,2)+C(min(r,t)+1,2)+C(r−t+1,3)_+
+(last term zero if r≤t).
+Derivation: sum W over i<r or j<r; subtract arithmetic sums of (i−t)_+ and indicator j<t. Root forward Z−Ainv. Raw score per fixed B word
+S=3[w0(Z−Ainv)+w1G(rp)+w2G(rq)+w3H(rp)+w4H(rq)+w5 Z·I(p<q)]−2(Σw)Z.
+All formulas polynomial in rank regimes.
+
+### Both heads active: actual role polynomials
+
+Freeze actual follower tape n≤5. At least one head cap0 (first follower has a true head ancestor). Sort caps0,v≤n. Head placements: cap0 head first then variable gap j=0..v gives ranks (2,j+3), plus one tie reversed ranks(3,2). Let d index last actual required B follower of K (0 if none). The true K prerequisite rank t is:
+- p cap0 first: t=3+max(d,j) for both support types.
+- q cap0 first and K waits both: same.
+- q cap0 first and q-only: d0 gives t2; d≥1 gives d+3 for j<d, d+2 for j≥d.
+- reversed tie if d≥1 gives d+3; d0 gives t2 only if q-only and q goes first, otherwise3.
+
+These follow by literal B rank of follower d after b and 1 or2 heads. Sum exact S over j0..v splitting at d, and add true tie. Use variables:
+box0 d0, x=v,y=n−v, z=0, x+y≤5;
+box1 1≤d≤v, x=d−1,y=v−d,z=n−v, x+y+z≤4;
+box2 d>v, x=v,y=d−v−1,z=n−d, x+y+z≤4.
+All nonnegative integers. Polynomial expansions below follow by substitution and powers sums Σj,Σj²,Σj³. They are 12 shared abstract support/cap-role/cutoff-relative formulas, not actual profile signs; sign checked analytically afterward. S=2 means q-only, S=3 both; cap=p or q denotes cap0 head. Coefficients multiply raw summed score by positive12:
+- (S=2, cap=p, box=0) 12 score = −2076 −188y +48y^2 −220y^3 −11x +1294xy +336xy^2 −20xy^3 +363.5x^2 −204x^2y −60x^2y^2 −115x^3 −134x^3y −33.5x^4.
+- (S=2, cap=p, box=1) 12 score = −756 −192z +324z^2 −240z^3 −723y +484yz +216yz^2 −20yz^3 −182.5y^2 −606y^2z −60y^2z^2 −249y^3 −134y^3z −33.5y^4 −648x −412xz +216xz^2 −20xz^3 −1261xy −1212xyz −120xyz^2 −747xy^2 −402xy^2z −134xy^3 −714x^2 −774x^2z −60x^2z^2 −915x^2y −402x^2yz −201x^2y^2 −114x^3 −114x^3z −114x^3y.
+- (S=2, cap=p, box=2) 12 score = −1320 −1712z −612z^2 −220z^3 −942y −1602yz −660yz^2 −330y^2 −330y^2z +714x +1010xz +276xz^2 −20xz^3 +246xy +186xyz −60xyz^2 −30xy^2 −30xy^2z −432x^2 −492x^2z −60x^2z^2 −60x^2y −60x^2yz −114x^3 −114x^3z.
+- (S=2, cap=q, box=0) 12 score = −2076 −188y +48y^2 −220y^3 −3152x −1498xy −1230xy^2 −200xy^3 −1252x^2 −810x^2y −222x^2y^2 −196x^3 −108x^3y −20x^4.
+- (S=2, cap=q, box=1) 12 score = −4248 −3816z −1404z^2 −420z^3 −6096y −3694yz −1674yz^2 −200yz^3 −2104y^2 −1134y^2z −222y^2z^2 −276y^3 −108y^3z −20y^4 −2838x −4558xz −1674xz^2 −200xz^3 −3790xy −2598xyz −444xyz^2 −1032xy^2 −324xy^2z −80xy^3 −726x^2 −990x^2z −222x^2z^2 −906x^2y −402x^2yz −180x^2y^2 −60x^3 −60x^3z −60x^3y.
+- (S=2, cap=q, box=2) 12 score = −1320 −1712z −612z^2 −220z^3 −942y −1602yz −660yz^2 −330y^2 −330y^2z −3714x −5344xz −1830xz^2 −200xz^3 −2130xy −2730xyz −600xyz^2 −300xy^2 −300xy^2z −810x^2 −1032x^2z −222x^2z^2 −222x^2y −222x^2yz −60x^3 −60x^3z.
+- (S=3, cap=p, box=0) 12 score = −288 −144y +36y^2 −108y^3 −90x +588xy +144xy^2 −12xy^3 +144x^2 −144x^2y −36x^2y^2 −72x^3 −72x^3y −18x^4.
+- (S=3, cap=p, box=1) 12 score = −396 −132z +144z^2 −120z^3 −450y +84yz +72yz^2 −12yz^3 −180y^2 −360y^2z −36y^2z^2 −144y^3 −72y^3z −18y^4 −444x −360xz +72xz^2 −12xz^3 −804xy −720xyz −72xyz^2 −432xy^2 −216xy^2z −72xy^3 −396x^2 −432x^2z −36x^2z^2 −504x^2y −216x^2yz −108x^2y^2 −60x^3 −60x^3z −60x^3y.
+- (S=3, cap=p, box=2) 12 score = −576 −756z −288z^2 −108z^3 −450y −774yz −324yz^2 −162y^2 −162y^2z +276x +396xz +108xz^2 −12xz^3 +90xy +54xyz −36xyz^2 −18xy^2 −18xy^2z −252x^2 −288x^2z −36x^2z^2 −36x^2y −36x^2yz −60x^3 −60x^3z.
+- (S=3, cap=q, box=0) 12 score = −288 −144y +36y^2 −108y^3 −513x −810xy −576xy^2 −96xy^3 −361.5x^2 −468x^2y −108x^2y^2 −153x^3 −66x^3y −16.5x^4.
+- (S=3, cap=q, box=1) 12 score = −1404 −1848z −648z^2 −204z^3 −2121y −1944yz −792yz^2 −96yz^3 −919.5y^2 −666y^2z −108y^2z^2 −219y^3 −66y^3z −16.5y^4 −1446x −2142xz −792xz^2 −96xz^3 −2037xy −1332xyz −216xyz^2 −657xy^2 −198xy^2z −66xy^3 −360x^2 −468x^2z −108x^2z^2 −459x^2y −198x^2yz −99x^2y^2 −30x^3 −30x^3z −30x^3y.
+- (S=3, cap=q, box=2) 12 score = −576 −756z −288z^2 −108z^3 −450y −774yz −324yz^2 −162y^2 −162y^2z −1680x −2448xz −864xz^2 −96xz^3 −1008xy −1296xyz −288xyz^2 −144xy^2 −144xy^2z −378x^2 −486x^2z −108x^2z^2 −108x^2y −108x^2yz −30x^3 −30x^3z.
+
+### Analytical signs of displayed polynomials
+
+Cap q: boxes1/2 all terms nonpositive and constant strictly negative. Box0 sole positive y² term48 or36 paid by negative cubic220 or108 (integer y≥1), all others negative.
+
+Cap p box0, q-only: group by x. At x0 strictly negative (positive48y² paid cubic). At x1 constant−1872, remaining polynomial 768y+324y²−240y³; discrete forward difference decreases after y1 and negative from y2 onward, max at y2 value912. At x2 constant−2100, remaining512y+480y²−260y³ same max at y2 value864. For x≥3, constant negative since363.5x²≤115x³+33.5x⁴; y≤2, linear plus positive quadratic bounded by y(−92+1966x−324x²−134x³)<0 (x3 already negative, derivative thereafter negative). Negative cubic discarded safely. Both-support cap p box0: x0 trivial; x1 constant−324, remaining228y+144y²−120y³ max at integer y1 value252 (forward differences negative thereafter). x2 constant negative, y part y(−120+180y−132y²)<0 by negative discriminant. x≥3 constant negative and y terms≤y(−72+876x−216x²−72x³)<0 (x3 and derivative negative).
+
+Cap p box1 q-only: all x-dependent positive terms216xz² paid by −412xz−774x²z since z≤4−x and x≥1. Base z polynomial −756−192z+324z²−240z³≤−756 for nonnegative integer z (z1 immediate, z≥2 cubic pays). If y≥2, z≤2 and yz(484+216z−606y)≤0; other y terms nonpositive. If y1, combine positive yz,z² with −606y²z,−60y²z²,−20yz³,−134y³z giving156z²−256z−20z³≤636 (z≤3), paid by y-only negatives−723−182.5−249−33.5=−1188. If y0 no debt. Both-support box1: positive72xz² paid by−360xz (z≤4); y cross84yz+72yz² paid by−360y²z (z≤3 if y≥1); base−396−132z+144z²−120z³≤−396 (z≤4 and integer). Others negative.
+
+Cap p box2 q-only: xz part1010x−492x²≤519<1712, absorbed by negative base z; xz² part276x−60x²≤318<612, absorbed by base z². Positive xy246 and xyz186 paid by base y942 and yz1602 because x≤3 if y≥1. Constant x contribution714x−432x²≤300<1320. Other terms negative. Both-support box2: analogous xz396x−288x²≤137<756, xz²108x−36x²≤81<288, xy90x≤270<450, xyz54x≤162<774, constant276x−252x²≤76<576. Hence all 12 real formulas strictly negative.
+
+### Only q active, K q-only
+
+p absent, q must cap0 rank2, M=n+2≤6. K last B prerequisite t≥2, set u=M−t≥0. Score is 7Z−18Ainv−42N(α<q), where Ainv=(M+2)(u+1), N(α<q)=3(u+1). Exact Z=(u+2)C(M+2,2)−C(u+2,3)−C(M−u+1,2)≤(u+1)(M+1)(M+4)/2 (expand difference −(u+u²)/2−C(u+2,3)). Thus score≤(u+1)(7M²−M−296)/2<0 for M≤6. Both support requires both active; no other absent active-K case.
+
+## Inactive K: SAME actual parent price
+
+If K inactive, free A2 shuffle. Both active head caps0,v, n≤5, N=n+5, x=v,y=n−v. Direct same rank counts as1205nu using present parent weights yield four exact scaled (12) score polynomials:
+- q-only, p cap0: −1416+378y−330y²+42x−312x²−114x³+366xy−60x²y−30xy². Pay366xy≤183(x²+y²), remaining quadratics dominated maxima378²/(4·147)+42²/(4·129)<1416.
+- q-only, q cap0: same plain y polynomial plus−1254x−366x²−60x³−930xy−222x²y−300xy²; negative.
+- both, p cap0: −648+198y−162y²−12x−180x²−60x³+162xy−36x²y−18xy². Pay162xy≤81(x²+y²), maximum y198²/(4·81)<648.
+- both, q cap0: same plain y polynomial plus−528x−162x²−30x³−432xy−108x²y−144xy²; negative.
+
+One head active cap0 rank2, N=n+4≤9. Exact raw score if p active: q-only price −23.5N²+131.5N−189, both price −12N²+66N−93; each decreasing N≥4, at4 negative. If q active: q-only price3.5N²−21.5N−108, both price1.5N²−7.5N−57; convex, both endpoint N4,9 negative. Both absent n0 b only,N3 gives raw−6 or−3 respectively (absent head pair upper1). These are same exact global prices, not switching to B9 weights when K inactive.
+
+All true active/inactive original prefix groups now pay same score for actual parent support S2 or S3, proven by shared low-degree polynomial algebra and analytic scalar inequalities, no native cap signs. Thus α-last impossible for these h2 B8 true K support cases. K waits p ONLY or omits BOTH remain distinct, not included.
+
+## Explicit one-active-head actual scope (clarification for audit)
+In active-K S=2 (q-only), p absent and q active. If all five actual followers were active, none could wait p. Then p is incomparable with the two actual A names, q, all five followers, and literal K (K waits q only), consuming 9 actual incomparable names. The first true α-common cutoff R also cannot wait p, because p is absent before R and R is genuine after the frozen prefix. Conversely R cannot precede p since it is above a, whereas p belongs to B=P\up(a). This tenth actual incomparable name contradicts D9. If cutoff is the end sentinel, no actual head is absent, so also impossible. Thus n≤4 and M=n+2≤6. In active S=3 both heads required by K, so both present. Inactive K permits n≤5 even with one active head, hence N=n+4≤9, as used in the same-price formulas; both heads absent means n0 (any follower has a true head ancestor). If one head absent its comparison with active is determined by the actual frozen suffix: active before absent, absent after active. Comparison a<absent always true, absent<α always false. With both absent their forward head-head comparison upper1 is a valid fixed-score upper, no local price change. Root audit requested this explicit guard; formulas unchanged.
+Curator/rank algebra audit clarification: in cap-p box0 x≥3, the combined y² coefficient before substituting bound y≤2 is nonnegative in the actual y>0 branches x=3,4; x=5 forces y=0, so any sign at x=5 is immaterial. This justifies the stated monotone y replacement; no score or scope changes.
+
+# A2/B8 α-last, K waits p only: projected p absent sector (1205ob)
+
+Same true P and fixed score as old source rowLate2. Cut at first α-common awaiting q/end, q mandatory; p optional. K truly waits p only. For k≤4 fixed score (a<p,q<α,p<q)=(38,30,31), total99. For k5 fixed (q<α,p<q)=(6,10), total16. This note closes only p-absent true prefix sector, NOT all projected active p cases.
+
+If p absent, K absent, all active B followers wait q and have no p predecessor, all O in active prefix omit p and q and have no B follower predecessor. Indeed O omits q and any such B follower waits q; O cannot precede B names because all C above a whereas B misses a. Freeze true B follower tape and O tape separately and true outer suffix. Thus B-prefix word is b,q,followers of length M≤7; O tape of length m≤k has all names above a,α,b, none otherwise comparable to B active names. Actual O-prefix word internal order fixed. Put A2 in weak gaps 0≤i≤j≤M. The number of O insertions into B/A word is exactly binom(M−max(j,1)+m,m), because all O must follow b and α, and after the later of b/α the retained word has exactly M−max(j,1) B names; no A left. This is decreasing in j. Base A weak-slot uniform; event q<α exactly j≥2. Monotone likelihood ratio in j gives true P(q<α)≤1−3/binom(M+2,2)≤11/12, as 3 choices (i,j) with j<2. Meanwhile a<p certain and p<q impossible in original full extension, because p is in frozen suffix. Thus for k≤4 expected weighted signed score ≤3(38+30·11/12)−2·99=−3/2<0. For k5 ≤3·6−2·16=−14<0. No changing fixed prices by word and no finite sign scan.
+
+The p-absent true projected prefix is fully covered. All p-active sectors of this parent guard still open.
+## Additional analytic p-active sector with no O and no K active
+All actual prefix followers in one frozen tape, both heads active. Both A slots unrestricted, N=n+5≤10. Sorted cap0 and v=x with y=n−v, x+y≤5. D=binom(N,2), Z_h=x+2. The rank formulas of 1205oa for A_p (a<p failure count) and G_q (q<α failure count) apply. F=number of head placements p<q, x+1 if p cap0,1 otherwise. Weighted score k≤4 equals 6D Z_h+93DF−114A_p−90G_q. For k5 equals −14D Z_h+30DF−18G_q. Expand in Newton basis binom(x,r)binom(y,s), in order (00,01,02,10,11,12,20,21,30) directly from these cubic formulas.
+k≤4, p cap0: −216,−45,−123,−144,+15,−15,−297,−30,−135.
+k≤4, q cap0: −216,−45,−123,−339,−315,−108,−279,−102,−96.
+First row +15xy≤75x absorbed by−144x; second all negative.
+k5: q degree fully spent on A2+p+K+5 O, so every follower actually waits q and q cap0. If p cap0 also, x0, tied roles equivalent. Then coefficients −142,+10,+2,−254,−82,−14,−166,−28,−42. Positive y-only ≤50+20=70 absorbed by−142, others negative.
+No per-cap sign scan. This is a separate exact same fixed price sector; p-active with O and/or K active remains open.
+## p-active, literal K active, no O active
+Keep same fixed weights. True actual B prefix word length M=n+3; K after a,p and last actual B follower predecessor d, if any. Restore literal K after A2 and B using terminal slot W=M+2−max(t,i)−[j<t] (1205nz), t=max(r_p,r_d). Exact Z,G_p,H_q from nz. Raw score k≤4=114G_p+90H_q+93Z·I(p<q)−198Z; k5=18H_q+30Z·I(p<q)−32Z.
+Sorted cap0 and variable cap v. For each variable head insertion j=0..v, cap0 head has rank2, other rank j+3. If d≥1 its rank is d+2+[j<d]; if d0 use r_d=0. Reversed shared-gap tie has reversed ranks2,3 and r_d=d+3 if d≥1. Thus t=max(r_p,r_d), exact all cases. Split at d as necessary into three algebraic boxes: d0 (x=v,y=n−v,z0); 1≤d≤v (x=d−1,y=v−d,z=n−v); d>v (x=v,y=d−v−1,z=n−d). n≤5. Sum raw score over j and tie, substituting nz rank sums with ordinary Faulhaber identities. This yields polynomial degree≤4 (raw cubic per j, sums over moving rank endpoints). Exact Newton basis coefficients c_{rst} for binom(x,r)binom(y,s)binom(z,t) are:
+k5=false, cap0=p, box=0: (0,0,0):-102; (0,1,0):-45; (0,2,0):-336; (0,3,0):-246; (1,0,0):-318; (1,1,0):345; (1,3,0):-30; (2,0,0):-954; (2,1,0):-204; (2,2,0):-60; (3,0,0):-1128; (3,1,0):-180; (4,0,0):-390
+k5=false, cap0=p, box=1: (0,0,0):-528; (0,0,1):-144; (0,0,2):-336; (0,0,3):-276; (0,1,0):-1578; (0,1,1):-42; (0,1,2):-60; (0,1,3):-30; (0,2,0):-2178; (0,2,1):-384; (0,2,2):-60; (0,3,0):-1518; (0,3,1):-180; (0,4,0):-390; (1,0,0):-858; (1,0,1):-486; (1,0,2):-60; (1,0,3):-30; (1,1,0):-1962; (1,1,1):-552; (1,1,2):-60; (1,2,0):-1494; (1,2,1):-180; (1,3,0):-390; (2,0,0):-567; (2,0,1):-522; (2,0,2):-60; (2,1,0):-837; (2,1,1):-165; (2,2,0):-270; (3,0,0):-135; (3,0,1):-135; (3,1,0):-135
+k5=false, cap0=p, box=2: (0,0,0):-306; (0,0,1):-642; (0,0,2):-582; (0,0,3):-246; (0,1,0):-291; (0,1,1):-537; (0,1,2):-246; (0,2,0):-123; (0,2,1):-123; (1,0,0):-114; (1,0,1):-114; (1,0,2):-30; (1,0,3):-30; (1,1,0):-15; (1,1,1):-45; (1,1,2):-30; (1,2,0):-15; (1,2,1):-15; (2,0,0):-357; (2,0,1):-417; (2,0,2):-60; (2,1,0):-30; (2,1,1):-30; (3,0,0):-135; (3,0,1):-135
+k5=false, cap0=q, box=0: (0,0,0):-102; (0,1,0):-45; (0,2,0):-336; (0,3,0):-246; (1,0,0):-423; (1,1,0):-1098; (1,2,0):-846; (1,3,0):-216; (2,0,0):-1056; (2,1,0):-792; (2,2,0):-204; (3,0,0):-786; (3,1,0):-198; (4,0,0):-198
+k5=false, cap0=q, box=1: (0,0,0):-684; (0,0,1):-1404; (0,0,2):-1182; (0,0,3):-462; (0,1,0):-1740; (0,1,1):-1890; (0,1,2):-1050; (0,1,3):-216; (0,2,0):-1842; (0,2,1):-990; (0,2,2):-204; (0,3,0):-984; (0,3,1):-198; (0,4,0):-198; (1,0,0):-927; (1,0,1):-1761; (1,0,2):-1050; (1,0,3):-216; (1,1,0):-1713; (1,1,1):-990; (1,1,2):-204; (1,2,0):-984; (1,2,1):-198; (1,3,0):-198; (2,0,0):-477; (2,0,1):-681; (2,0,2):-204; (2,1,0):-675; (2,1,1):-198; (2,2,0):-198; (3,0,0):-96; (3,0,1):-96; (3,1,0):-96
+k5=false, cap0=q, box=2: (0,0,0):-306; (0,0,1):-642; (0,0,2):-582; (0,0,3):-246; (0,1,0):-291; (0,1,1):-537; (0,1,2):-246; (0,2,0):-123; (0,2,1):-123; (1,0,0):-969; (1,0,1):-1815; (1,0,2):-1062; (1,0,3):-216; (1,1,0):-531; (1,1,1):-747; (1,1,2):-216; (1,2,0):-108; (1,2,1):-108; (2,0,0):-483; (2,0,1):-687; (2,0,2):-204; (2,1,0):-102; (2,1,1):-102; (3,0,0):-96; (3,0,1):-96
+k5=true, cap0=q, box=0: (0,0,0):-104; (0,1,0):-66; (0,2,0):24; (0,3,0):4; (1,0,0):-400; (1,1,0):-478; (1,2,0):-192; (1,3,0):-28; (2,0,0):-576; (2,1,0):-318; (2,2,0):-56; (3,0,0):-332; (3,1,0):-70; (4,0,0):-70
+These are seven common role polynomial identities, not native cap signs. They follow directly from the displayed closed rank sums, or by taking formal binomial basis coefficients of those degree≤4 formulas. In k5, q actually supports every B follower, all O absent, and K has no B follower predecessor since all followers wait q but K omits q; hence d0,q cap0 and only final formula used.
+Negativity: All coefficients in boxes except first and last are negative. For first, sole positive term345xy. At x0 all negative; x1 retain −420+300y−336 binom(y,2) =−420+468y−168y² <0 by discriminant. For x≥2 use C(x,2)≥x/2, y≤3. The combined +345xy−204 C(x,2)y≤243xy≤729x. It is paid by −318x−954 C(x,2)≤−795x; all remaining terms nonpositive. In k5 last formula, y-only positive terms 24 C(y,2)+4 C(y,3)≤56y since y≤5; −66y absorbs and constant negative. No finite sign scan. All actual prefix sectors with O absent now strict, independently of K active/inactive; p-absent previously strict even with arbitrary O. Only p-active and O active remains in this original K-p-only guard.
+## Genuine global early-α donor, independent of projected cap
+For k≤4 fixed weight38(a<p)+30(q<α)+31(p<q), normalized debt threshold66. In actual extensions with α<q the only positive configuration is a<p<q, giving debt3. Divide by actual order of p vs α. All donor moves preserve original α<q, and hence don't spend later-α mass.
+
+1. α<p<q: move q to immediately before p, leaving every other label unchanged. q's complete actual lower set is {b}, and b before p; any crossed element after p and before old q cannot be q successor in the source nor predecessor of q (none other than b). Thus move legal. Target α<q<p, a<p, weighted debt −28. Inverse possible only by inserting q after p and across labels incomparable q. Actual a,α,p already three incomparable labels to q; all a,α before target q, and p crossed obligatorily. At most Δ−3≤6 other labels can be crossed. Thus at most7 source insertions per target. Positive debt≤21, strict reserve7.
+
+2. a<p<α<q: if b<a, exchange a and p positions. If a<b<p, cyclically move b,p,a to the three positions occupied by source a,b,p. No C can lie between a and p in either source: actual O waits α later, K waits p later, all other C wait α; no B can precede b. Moving a across intermediate B labels is legal since all B incomparable a. Moving p earlier crosses only nonpredecessors (b remains before p), and b earlier is legal. Target p<a<α<q, b before p. Its exact debt is −35. Inverse has at most two possibilities (swap a,p with b fixed, or reverse indicated 3-cycle), because actual labels and target positions identify the source. Positive debt≤6. Targets disjoint from case1 by fixed p<a vs a<p. No reuse. Other α<q extensions already have nonpositive debt.
+
+This proves the full actual early-α portion of the same fixed weighted score ≤0 globally (even where O active). The donor rearrangements preserve actual full poset and original comparison labels; conditional on a frozen prefix set/tapes, moves preserve B follower and common tapes, because only a,b,p,q moved. Thus usable inside genuine projected ownership as well. It does NOT close α>q portion of the score, which may have positive mass. Combined treatment must preserve negative reserves rather than use the same donors twice. k5 early α trivially debt≤10−32/3<0 without donor.
+## Full fixed-price OR: first actual α-common cut (definitive 1205oc refinement)
+The preceding terminal formulas and projected donor combine more strongly by choosing a DIFFERENT genuine cut than rowLate2. Let R be the first actual C name other than K in each true full extension (or sentinel end). All such C names wait α; hence α<R (and b<R), also a<R. Retain one fixed original score according to the actual global k, NOT according to cut or word. The cut partitions full extensions into q<R and R<q.
+
+**q<R:** freeze real set and B follower tape before R, full true suffix beginning R (or end). There is no O before this first α-common. Both A present, b and q present; p optional. With p absent, K absent since K waits p, and preceding p-absent bound applies with m=0. With p present, use the no-O terminal formulas already proved above, literal K optional. The frozen suffix and all actual ancestor conditions exactly retained. Thus every q<R fiber has strictly negative fixed raw score. This includes cases where many actual O lie in suffix; their absence before R is the only relevant guard. At k5 degree q saturated by A2+p+K+5 O; all B followers wait q, K cannot have B follower predecessor, exactly the used q cap0/d0 condition. All expressions need only n≤5 true followers.
+
+**R<q:** α<q automatically; for k5 fixed weight score pointwise ≤10−32/3<0. For k≤4 the only positive debt +3 is a<p<q. Split these sources by actual position of p vs R.
+- R<p (so α<p<q): move q to immediately before p, legal because its only actual lower b already precedes p. Target still R<q<p, α<q, a<p, deficit28. Inverse inserts q after p with at most 6 other crossed labels (all actual incomparable q, in addition to a,α,p), at most7 choices. So total debt≤21. Target this class stays strictly in R<q; no q<R fiber or other donor class reused.
+- p<R and p<α: if b<a, exchange positions of a and p. If a<b<p, reorder marks a,b,p into b,p,a at same positions. Target b<p<a<α<R<q. Between a and p there are only B labels: K waits p, other C await α and begin at R, so moving a later preserves every actual upper relation; moving p earlier preserves predecessor b and all upper relations, b earlier legal. Two possible inverse patterns.
+- p<R and α<p: if b<a, reorder a,α,p into p,a,α at the same positions. If a<b<α<p or a<α<b<p, reorder the relevant four marked positions from a,b,α,p or a,α,b,p respectively into b,p,a,α. As above there can be no C before source p, since K waits p and all others begin at R. Both a and α move later but still before every actual C successor (and remain a<α); all crossed B labels incomparable to A, p earlier after b and b earlier legal. In all three cases target b<p<a<α<R<q. Each actual target and each of these three source order patterns uniquely determines inverse positions.
+
+Last two target families can overlap, but total inverse multiplicity at most five, paying at most15 out of deficit35. They are disjoint from first target family (p<a vs a<p), and all targets retain R<q, with precisely same actual first α-common R since every moved name is A or B and stays before R in these latter moves. This is one global weighted debt transport, no donor reuse with q<R. Every remaining R<q extension is nonpositive. At least one extension exists; strict reserve whenever any positives, otherwise all configurations in R<q have strict nonzero negative debt (−28 or −35); q<R fibers strictly negative. Thus fixed original strong directions contradict whole summed score.
+
+**Conclusion:** entire actual h2, α-last, K waits earlier p only (all true k=0..5) now has a strict analytical proof under SAME old fixed vector per actual k, no finite native signs, no dependence on q-late projected strip tables. The intermediate 'only p-active O-active remains' statements are superseded by this full global OR. No whole A2/B8 size claim (K omits both and h3 active-K strict replacement remain).
+
+# A2/B8 K inactive, three actual secondary heads: same fixed B8 price (1205oa)
+
+This closes only inactive K in the fixed α-last three-head actual P guard of 1205ny. It does NOT close active K (structured finite 1205ny). Let A2=a<α, B8 true b-rooted, unique common K misses α, all other C wait α. Fixed actual strong q1→q2→q3, a→qi→α. Use SAME B8 weight vector (2,7,0,0,0,3,8,7,0,7) on (b<a,a<q1,a<q2,a<q3,q1<α,q2<α,q3<α,q1<q2,q1<q3,q2<q3), total34, score S=3 success weight−68Z. Freeze all genuine B follower prefix tape before first C other than K and true suffix, with K inactive. Thus A2 all before first common, free A shuffle. n≤4 true followers. All inserted active heads have caps by first actual dependent follower, at least one zero cap (or n=0 all zero). Both absent comparison upper1 allowed, no artificial local choice.
+
+## Three active
+The exact conditional insertion moments and order probabilities of 1205nv hold with n≤4, sorted caps 0,v,w. B=v+2,C=w+3,N=n+6,D=binom(N,2). For assignment i,j,k of sorted indices to q1,q2,q3, r_l=E R_l, A_l=E[R_l(R_l+1)], p_ij=P(i before j) as in nv:
+r=((B+1)(C+1)/(BC),(B+1)(C+1)/(2C),(C+1)/2);
+A=(2(B+2)(C+2)/(BC),(B+1)(B+2)(C+2)/(3C),(C+1)(C+2)/3);
+p01=1−1/B,p02=1−(B+1)/(BC),p12=1−(B+1)/(2C), reverse complementary.
+Exact score averaged over head placements, before multiplication by BC, is
+S=(-8+21p_ij+21p_jk)D−6(N−1)−21 binom(N−1,2)−33+21(N−1)r_i−(21/2)A_i−(9/2)A_j−9r_j−12A_k−24r_k.
+This follows from rank t=1+R, failure of a<head binom(N−t,2), failure of head<α binom(t+1,2), b<a failure N−1. Set x=B−2,y=C−B−1,z=N−C−3; x+y+z=n≤4. By collecting the displayed rational formula after multiplying by 2BC, a single monomial upper polynomial valid for each of six abstract role assignments is
+P=−1368+156z−48z²−278y+145yz+5yz²−47y²+10y²z−9y³
+−1116x+(509/2)xz−(17/2)xz²+77xy+208xyz+13xyz²+80xy²+26xy²z+6xy³
+−320x²+(165/2)x²z+(5/2)x²z²+91x²y+31x²yz+18x²y²
+−38x³+5x³z+10x³y−2x⁴.
+These coefficients are the maxima of the corresponding coefficients of six symbolic role formulas, not cap signs; the six expressions can be reproduced by direct substitution above. For transparency the 28 nonzero monomial coefficients of all six compared polynomials follow, as (monomial: 012,021,102,120,201,210):
+0,0,0: -1368, -1368, -1368, -1368, -1368, -1368
+0,0,1: 156, 156, 156, 156, 156, 156
+0,0,2: -48, -48, -48, -48, -48, -48
+0,1,0: -278, -438, -278, -438, -436, -436
+0,1,1: 145, -86, 145, -86, -149, -149
+0,1,2: 5, -16, 5, -16, -37, -37
+0,2,0: -47, -128, -47, -128, -59, -59
+0,2,1: 10, -32, 10, -32, -32, -32
+0,3,0: -11, -22, -11, -22, -9, -9
+1,0,0: -1139, -1139, -1116, -1381, -1116, -1381
+1,0,1: 254.5, 254.5, 160, -186.5, 160, -186.5
+1,0,2: -8.5, -8.5, -40, -71.5, -40, -71.5
+1,1,0: -9.5, -435.5, -472, -469.5, 77, -754.5
+1,1,1: 208, -65, -23, -128, 19, -275
+1,1,2: 13, -8, -8, -8, -8, -29
+1,2,0: 48.5, -119.5, -151, -119.5, 80, -182.5
+1,2,1: 26, -16, -16, -16, 5, -37
+1,3,0: 5, -11, -16, -11, 6, -15
+2,0,0: -448.5, -448.5, -320, -551.5, -320, -551.5
+2,0,1: 82.5, 82.5, 51, -127.5, 51, -127.5
+2,0,2: 2.5, 2.5, -8, -18.5, -8, -18.5
+2,1,0: -21.5, -153.5, -143, -162.5, 91, -258.5
+2,1,1: 31, -11, -11, -32, 10, -53
+2,2,0: 4.5, -22.5, -27, -22.5, 18, -34.5
+3,0,0: -96, -96, -38, -100, -38, -100
+3,0,1: 5, 5, 5, -16, 5, -16
+3,1,0: -9, -20, -13, -19, 10, -27
+4,0,0: -8.5, -8.5, -2, -7.5, -2, -7.5
+They are in monomial exponent order (x,y,z). This is a shared algebraic identity of the fixed role permutations, not a finite degree or cap-sign test.
+
+Analytic negativity: x0 has positive cross terms ≤145·4+15·(256/27) and max 156z−48z²=126.75; sum <849<1368. x1 gives
+P=−2844+498z−54z²−100y+51y²−3y³+384yz+18yz²+36y²z.
+With y+z≤3, 498z+384yz≤1650z−384z²≤1773; 51y²≤459; mixed cubics≤36yz(y+z)≤243. Sum <2844.
+For x≥2 put q=y+z≤2. The plain y,z positive part is at most126.75+145q²/4+10q³/4≤291.75. For x terms the positive group /x≤254.5q+132q²+12.5q³≤1137, since 208yz≤52q², 39·4/27+6<12.5. For squared x terms the positive group /x²≤91q+18q²≤254: the quadratic 2.5z²+31yz+18y²=2.5q²+26qy−10.5y² increases in y∈[0,q] and max18q². For cubed x terms positive /x³≤10q≤20. Thus dividing x-dependent totals by x yields ≤21−66x−18x²−2x³<0. The standalone constant part also strictly negative. This closes all actual cap ranks without scan.
+
+## Two active
+Set x=v,y=n−v,N=x+y+5, D=binom(N,2), Z_h=x+2. Missing index m (q1=0,q2=1,q3=2), active indices i cap0,j capvar. There are x+1 placements with i preceding j plus one reversed tie. Put w=(0,3,8), A (failure of a<q1) equal 0 if m=0, A0=(x+1)binom(N−2,2)+binom(N−3,2) if i=0, and A1=binom(N−2,3)−binom(N−x−3,3)+binom(N−2,2) if j=0. Let G=w_i(3x+9)+w_j(binom(x+5,3)−1), obtained by summing failure binom(t+1,2). N_ab=Z_h if target b absent, 0 if only source a absent, x+1 if a=i,b=j, else1. The exact upper score is
+[3(9+w_i+w_j)−68]D Z_h−6(N−1)Z_h−21 A−3G+21D(N01+N12).
+In Newton basis binom(x,r)binom(y,s), six symbolic formulas from this common cubic are as follows. Terms listed in order (00,01,02,10,11,12,20,21,30):
+missing 0, cap0 1: -295, 13, 5, -89, 77, 13, 29, 26, 15
+missing 0, cap0 2: -295, 13, 5, -299, -49, -8, -148, -16, -33
+missing 1, cap0 0: -268, -77, -34, -413, -100, -17, -286, -34, -75
+missing 1, cap0 2: -268, -77, -34, -140, -58, -17, -40, -13, -9
+missing 2, cap0 0: -223, -122, -43, -218, -73, -11, -148, -22, -42
+missing 2, cap0 1: -223, -122, -43, -365, -157, -32, -229, -43, -54
+Only first formula can have an adverse positive higher-order coefficient; second has common y-only positive 13y+5 binom(y,2)≤82 absorbed by295 constant, all other coefficients negative. Last four all negative. First formula increases in y, replace y by4−x. Its exact cubic Newton polynomial becomes −213+153x−120 binom(x,2)−24 binom(x,3). The positive binomial C(x,3) may be discarded from negative part; remaining −213+213x−60x²<0 because discriminant 213²−4·213·60<0. This is a genuine scalar upper, not finite cap signs.
+
+## One or zero active
+N=n+4≤8, t=2. For q1 active S=D−6(N−1)−21 binom(N−2,2)<0: D−6(N−1)=(N−1)(N/2−6)<0. For q2 active S=−11D−6(N−1)−27<0. For q3 active S=4D−6(N−1)−72=(N−1)(2N−6)−72≤−2. With none active n0,N3, raw weighted success upper2+21+42=65, S=195−204=−9.
+Therefore inactive K has strict negative upper signed count with SAME original B8 fixed vector as active K. No assertion that structured finite active 1205ny has yet been replaced analytically. No new bucket count.
+
+# A2/B8 three-head α-last, active literal K: structured symbolic coefficient certificate (1205ny)
+
+STATUS: exact analytical grouping and common symbolic coefficient envelopes, but finite abstract coefficient extrema below remain bearing. This is structured finite/shared algebra, not promoted to strict paper-only until an independent structural derivation of these envelopes. No old native/profile cap sign scan as proof, and no source count. Root asked freeze intermediate.
+
+True A=a<α private, B8 rooted b, up to one common K missing α with D_A(K)={a}. Exactly three actual secondary heads q1,q2,q3 named by one fixed original strong order, all a<qi<α strict under previous B8 late-head proofs1205nw/nx and lower rank. Active K before first true α-common R/end. Actual prefix B follower tape length n≤4, complete actual suffix fixed; active heads subset F, their upper follower gaps v_i, active K head support S⊆F and actual last B follower prerequisite rank d≤n (if d>0 then S nonempty). All active head caps prefix before first actual requiring follower, so if n>0 some cap0 (first follower waits head), n0 all caps0. If n=4 all followers active and some head absent with K active, every B other than b incomparable to it (no active successor), true A2+B nonroot6+K+first α-common beyond prefix gives ≥10 incomparables, impossible (end sentinel absent head impossible). Thus if F not all, n≤3. Actual K constraints only a,K head support and lower d (b always before K), no other relations to active labels, all K upper successors beyond real prefix. All true marked permutations and original follower gap multiplicity counted; fixed original score weights
+(b<a,a<q1,a<q2,a<q3,q1<α,q2<α,q3<α,q1<q2,q1<q3,q2<q3)
+=(2,7,0,0,0,3,8,7,0,7)
+(total34). Need signed count 3weighted successes−68Z≤0. Inactive K uses exactly the SAME B8 vector, independently proved in W5_A2_B8_three_heads_inactive_K_same_price_analytic_rank_moments_1205oa.md (root + independent PASS); B9 proof uses different weights and is not substituted.
+
+## Exact symbolic gap blocks
+
+Sort distinct follower thresholds among 0, n, all active v_i, and d. Let b0 be number of positive distinct threshold levels (not actual numerical rank); abstract levels0..b0, b0≤4. Write actual successive threshold difference as 1+h_j, h_j≥0 for j=1..b0, so n=b0+H, H=Σh_j≤4−b0 (or ≤3−b0 if missing head). Gaps of follower word divided into singleton threshold gaps, and open blocks of h_j interior gaps. The marked permutation includes a,α,b,K,active heads, respecting a<α,a<K,b<heads/K and each supported head<K. Any marks before b can only be a,α in their actual order. After b, each fixed marked permutation is assigned to consecutive gap blocks preserving its order; within each singleton block there is one slot, each ordinary open block of h_j slots containing z marks has exact weak-slot count C(h_j+z−1,z). Allowed block membership (upper head cap, lower K cap, unrestricted two A) is constant throughout each abstract open block. Equal-slot mark order already fixed by permutation; no duplicate. Multiply by its constant signed score depending only marked order (absent head comparisons upper as in prior full proof).
+
+Use exact expansion C(h+z−1,z)=Σ_{j=1}^z C(z−1,j−1)C(h,j) for z≥1; z0 gives1. Thus signed kernel polynomial P(h)=Σ c_J∏ C(h_i,J_i). Terms total degree>H budget vanish and need not generate. Constant c_0 negative. For degree k, bound each c_J above by common coefficient C_k≥0; then Vandermonde gives Σ_{|J|=k}∏ C(h_i,J_i)=C(H,k). The following rational normalized bounds relative to −c_0 are verified by exact formal expansion algorithm below (not evaluating any numerical h or native caps). Ratios given for positive degree in order; omitted degrees ≤0.
+
+| b0 | all active | C_k/(-c0) upper |
+|---|---|---|
+|0|yes or no| all nonconstant nonpositive |
+|1|yes| (0,0,1/4) |
+|2|yes| (43/200,57/100), both strict |
+|3|yes| (3/5) |
+|4|yes| H0 |
+|1|no, F={q2,q3}| (1/10,9/20) |
+|1|no, other than sole q3| all nonconstant nonpositive |
+|2|no| (3/4) |
+|3|no| H0 |
+
+These yield strict sign from H budget, including b0=2 all active where 2·43/200+57/100=1 and actual bounds strict. b0=1 all active H≤3, only cubic ≤1/4. Partial F={q2,q3}, H≤2 gives2/10+9/20<1. Other cases immediate. Sole q3 active has independent analytic proof below, not in coefficient bounds.
+
+## Exact extraction certificate (shared abstract roles, not native cap signs)
+
+In pseudocode with exact integer arithmetic (all arrays finite, max 7 marked names), iterate abstract number b0=0..4, active head subset F, abstract levels cap_i,d∈0..b0 with at least one head cap0 and every abstract level present among 0,b0,cap_i,d (if no active head then b0=0). If d>0 require nonempty head support S; iterate S⊆F. Hmax=(4 if all active else3)−b0, skip negative. For each marked permutation legal as above, let V its order after b. Compute raw signed integer from fixed score; if absent target count forward upper1, else absent source forward0. Recursively assign initial contiguous chunk of unassigned V to current block; require all its letters permitted in block. For singleton at level j, head permitted iff cap>=j, K iff d<=j; for interior after level j, head permitted iff cap>j, K iff d<=j; A always. For singleton multiplier1. For interior z letters multiplier polynomial as above; maintain multiindex J, discard total>Hmax. Sum raw·coefficient for each J. After all blocks, require all V assigned. Verify c0<0 and normalized coefficient inequalities individually by integer cross multiplication for all nonzero stored coefficients; missing coefficients0. Strict ratios at b0=2 all-active. This is a direct formal polynomial construction in gap variables, not interpolation from cap values. Number abstract cases 1111: by (b0,all-active), (0,no)=19,(0,yes)=8,(1,no)=69,(1,yes)=105,(2,no)=90,(2,yes)=313,(3,no)=36,(3,yes)=342,(4,yes)=126. All checked exact in author diagnostic; no LP solver or native cap values. Below compact standalone replay:
+
+```js
+const C=(n,k)=>{if(k<0||n<k)return 0;let z=1;for(let i=1;i<=k;i++)z=z*(n-i+1)/i;return z;};
+function* perms(a,p=[]){if(!a.length){yield p;return;}for(let i=0;i<a.length;i++)yield*perms(a.filter((_,j)=>i!==j),[...p,a[i]]);}
+function* vec(n,b,p=[]){if(!n){yield p;return;}for(let i=0;i<=b;i++)yield*vec(n-1,b,[...p,i]);}
+const heads=[3,4,5],w=[2,7,0,0,0,3,8,7,0,7],pairs=[[2,0],...heads.map(i=>[0,i]),...heads.map(i=>[i,1]),[3,4],[3,5],[4,5]];
+let checks=0;
+for(let b=0;b<=4;b++)for(let F=0;F<=7;F++){
+ let act=heads.filter((_,i)=>F>>i&1),H=(F===7?4:3)-b;if(H<0)continue;
+ for(let vv of vec(act.length+1,b)){
+  let caps=vv.slice(0,-1),d=vv.at(-1);
+  if(act.length&&!caps.includes(0)||!act.length&&b>0||new Set([0,b,...vv]).size!==b+1)continue;
+  let cap=new Map(act.map((a,i)=>[a,caps[i]]));
+  for(let S=0;S<=7;S++){if((S&F)!==S||d>0&&!S)continue;
+   let coeff=new Map;
+   for(let perm of perms([0,1,2,10,...act])){
+    let idx=new Map(perm.map((a,i)=>[a,i]));
+    if(idx.get(0)>idx.get(1)||idx.get(0)>idx.get(10)||idx.get(2)>idx.get(10)||act.some(a=>idx.get(a)<idx.get(2)||(S>>(a-3)&1)&&idx.get(a)>idx.get(10)))continue;
+    if(perm.slice(0,idx.get(2)).some(a=>a!==0&&a!==1))continue;
+    let m=perm.slice(idx.get(2)+1),raw=pairs.reduce((s,[a,b],i)=>s+w[i]*(3*(!idx.has(b)||idx.has(a)&&idx.get(a)<idx.get(b))-2),0);
+    if(!raw)continue;
+    function dfs(seg,j,k,mul){
+     if(seg===2*b+1){if(j===m.length){let key=k.join(",");coeff.set(key,(coeff.get(key)||0)+raw*mul);}return;}
+     let i=seg%2,lev=seg/2|0;
+     function ok(a){if(a===0||a===1)return true;if(a===10)return d<=lev;return i?cap.get(a)>lev:cap.get(a)>=lev;}
+     let max=0;while(j+max<m.length&&ok(m[j+max]))max++;
+     for(let z=0;z<=max;z++){if(!i)dfs(seg+1,j+z,k,mul);
+      else if(!z)dfs(seg+1,j,[...k,0],mul);
+      else for(let e=1;e<=Math.min(z,H-k.reduce((s,x)=>s+x,0));e++)dfs(seg+1,j+z,[...k,e],mul*C(z-1,e-1));}
+    }dfs(0,0,[],1);
+   }
+   if(!coeff.size)continue;checks++;
+   let c0=coeff.get(Array(b).fill(0).join(","))||0;if(c0>=0)throw Error("constant");
+   if(b===1&&F===4)continue; // analytic sole q3 argument below
+   let bounds=F===7?({0:[],1:[[0,1],[0,1],[1,4]],2:[[43,200],[57,100]],3:[[3,5]],4:[]}[b]):
+    ({0:[],1:F===6?[[1,10],[9,20]]:[[0,1],[0,1]],2:[[3,4]],3:[]}[b]);
+   for(let [key,val]of coeff){let j=key?key.split(",").reduce((s,x)=>s+ +x,0):0;if(!j)continue;let [u,v]=bounds[j-1]||[0,1];
+    if(val*v>u*(-c0)||(F===7&&b===2&&val*v===u*(-c0)))throw Error("coefficient");}
+  }
+ }}
+if(checks!==1111)throw Error("scope");
+```
+
+## Sole active q3 direct analytic (thus no bearing exceptional coefficient)
+
+Only q3 active and cap0; fixed B word b,q3,followers M≤5. Restore A2 first uniformly into slots0≤i≤j≤M. K must come after actual a and last B predecessor rank t∈1..M; literal number of K insertions W=M+2−max(t,i)−I(j<t). Raw fixed score per A placement s=−26+6I(i≥1)+24I(j≥2). Free total S0=4C(M+2,2)−6(M+1)−72≤−24, and for M≤4 ≤−42. Write W=2+g(i)−I(j<t), g=M−max(t,i)≥0 decreasing. Score s increasing in both slots; true uniform weak slots FKG implies Σg s≤E[g]S0. Subtracted early j<t rows can add at most72 (j0/1 negative totals−26,−46; all later row sums positive). M≤4, 2S0≤−84 suffices. M5, t≤3: E g≥38/21 (i0..3 count18 with g≥2, i4 count2 g≥1), hence 2S0+Eg S0+72<0. M5,t4: Eg≥20/21, subtracting j0..3 adds at most56 (j2 adds6 positive, j3 adds10); strict. t5 Eg0, subtraction adds42 (further j4 adds14), strict. Thus true sole-q3 sector analytic independent.
+
+The above exact common coefficient certificate yields original h3 α-last active-K nonpositive score after Vandermonde, with real prefix/suffix weights. However finite abstract coefficient extrema are currently checked by formal program rather than independent closed inequalities for each group; mark structured finite until further compression, not strict whole-size retirement.
+
+Independent audit: od one-head exact true K/A free slots give f≤2r, lower19/55, r≤2/3, all absent/present physical q cases; K0 nt transfer d≥k−1 and T8 real saturation, same s donor and remaining head rank formulas, no old shape count. nz exact actual K insertion multiplicity W(i,j;t) and Z/A/G/H power sums, fixed same score active/inactive monomial bounds. Cap-p box0 when using y≤2, combined y² coefficient nonnegative in actual x=3,4 and y>0; x5 forces y0 (source clarified). Only-q active n≤4 genuine degree exhaustion from R. ob/oc definitive first true α-common R partitions no-O q<R actual exact terminal polynomials from R<q true +3 source cases. R<p q move stays same sector, inverse≤7 by true q omissions; p<R five explicit source patterns to target b,p,a,α before R, inverse≤5, disjoint targets and no donor reuse; k5 degree saturated. oa independent symbolically rederived all 28 monomials for each of six fixed role polynomials and exact maxima, correct x0 mixed cubic bound15·256/27 giving <849<1368; rest common scalar budgets. ny standalone formal coefficient algorithm independently reran exactly1111 abstract role cases (root and independent PASS); actual true threshold blocks and weak slots generate combinatorial coefficients, no per-native sign tests, but finite extrema of abstract coefficients still essential. Thus K1 h3 mathematical result is structured finite; oa inactive strict conditional alone. No grade promotion beyond explicitly stated whole guards.
