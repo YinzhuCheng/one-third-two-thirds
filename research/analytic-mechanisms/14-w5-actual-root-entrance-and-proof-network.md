@@ -1414,3 +1414,62 @@ Pay per target. e∥y2: i5 n3 debts ≤9·2=18<119/3; i6 n2 debts≤4·17/3=68/3
 
 
 Independent proof: restore literal side word y1,y2,e with X free (actual e∥X and Y∥X), r2 case i7 cannot occur because actual e,d before y2 consume two true U misses in addition to x and seven X. r3 convex endpoint at7 gives127/60. Real e U-min, no X ancestors; moves e and y2 only across genuine incomparable names once true y1/y2 predecessors present, keeping first other U fixed. Inverse rank bound n=8−i from actual degree of y2 and e; e∥y2 two orders give n(n−1)/2+n(n+1)/2=n², j2 single e gives n; e waiting y2 gives n(n+3)/2 via true additional degree slot. Exact target reserves stated dominate all source debt, including both types at i7 under incomparable guard. Uniform fixed α=1 on actual scope. No whole nozero, no M7 e waits y2 claim, no new whole size; 25/45 unchanged.
+
+
+## A3 K0 E/Y antichains, both Y wait some E: arbitrary actual private/common colours
+
+Actual E2,Y2 antichains, saturation from 1968, both Y await at least one real E, hence either diagonal (one parent each, no common parent) or both share a common E1 parent; latter E2 cross to at least one Y, or no cross; no-cross E1 private/common. These true support choices exhaust exactly both-parent-attached Y guard. If active K absent, every actual common waits entire A3, genuine shared floor conditioned on true A, except the last radial method which integrates true A3 and b jointly to retain original weight. No claim arbitrary common colours with exactly one orphan or nonempty K. Earlier all-private OR remains signed.
+
+# 1981 — diagonal E/Y support, arbitrary true common colours K0
+
+Same1969 saturated A3 true E/Y antichain diagonal graph: Y_i waits E_i and y, E_i waits x; no cross E→other Y. Here E/Y colours arbitrary B-private/common, respecting actual support. Condition actual b,R,A coords and suffix as1976; all common early marks receive same floor u∈[0,1), each private floor0. z independent, same fixed y→z. If y absent, y after z. If active with at most one active Y, at fixed other active coords its only follower factor is 1−max(y,c,u_Y) if present. After dividing by 1−y this factor is increasing in y. All E factors independent of y. Thus y density dominates Beta(1,2), mean≥1/3. This handles single active Y and zero Y under all real colourings.
+
+If both Y active, all six critical active. Let a=x,t=y. Each genuine arm volume is H(max(a,u_i),max(t,v_i)) where
+H(a,t)=∫_a^1 L_t(c)dc, L_t(c)=1−max(t,c).
+Here u_i,v_i∈{0,u} are actual E_i,Y_i floors. The baseline arms H(a,t)^2 are exactly1969. For t'≥t, L_t'(c)/L_t(c) is nondecreasing c (constant below t, increases to1 by t', then1). Hence H(a,t')/H(a,t), expectation of that ratio under c≥a, is nondecreasing a. This proves TP2 / positive likelihood-ratio monotonicity of H. It also proves for each fixed threshold u that H(max(a,u),t)/H(a,t) is nondecreasing in t (a tail probability under c≥a shifted later). This truncation ratio is nondecreasing in a as well: numerator fixed for a<u and denominator decreasing; equals1 for a≥u. For v floor, H(a,max(t,v))/H(a,t) is nondecreasing in a by TP2 and in t because numerator fixed t<v and denominator decreasing, then equals1.
+Therefore each full arm ratio
+R_i(a,t)=H(max(a,u_i),max(t,v_i))/H(a,t)
+= [H(max(a,u_i),max(t,v_i))/H(a,max(t,v_i))]·[H(a,max(t,v_i))/H(a,t)]
+is coordinatewise nondecreasing in a,t. In baseline conditional a density ∝ H(a,t)^2, increasing t moves a stoch later (TP2 gives monotone density ratio). Consequently the actual y-density divided by baseline y-density equals E_baseline[ R1(a,t)R2(a,t) | t], a nondecreasing function of t. True y stoch later than baseline. By1969 exact baseline density and signed moment ∫(1−3t) f(t)dt=−1/2520, reference y mean>1/3. Thus true fixed Pr(y<z)≤2/3 in every conditional actual floor fibre, and globally by true positive weights. No shape arithmetic, no changing orientation. Covers entire diagonal graph with arbitrary common colours, K0. 
+
+
+# 1984 — common E1 parent, E2 true nonempty cross into Y: all colours K0 via fixed y,z
+
+Same1969 actual saturated E/Y antichains, both Y await E1,y, at least one also waits E2. Arbitrary true private/common colouring. Condition actual exterior and A coords as1976, early z independent. **General floor monotonicity:** In a uniform early order polytope, if active y is minimal, conditional on y=t the remaining domain differs as t increases only by raising the common lower cutoff for all actual strict y-successors. Domain is min/max-closed, hence uniform FKG; the tighter domain is conditioning on an increasing event. Thus conditional expectation of any increasing function of remaining coordinates is nondecreasing in t. In particular probability all actual common coordinates satisfy their fixed floors is nondecreasing in t (y itself private). Actual y marginal is baseline y marginal times this nondecreasing acceptance, so y stochastically later. This preserves fixed y,z because floor event does not involve z. This uses real active ideal and genuine conditioned A common floor; no original completion weights equated.
+
+It suffices therefore to show baseline y mean≥1/3. If y absent y after z. At most one Y active, one actual follower factor gives Beta(1,2) domination, as1981; this does not require all E active. If both Y active, all E active because true nonempty cross. Define L_t(c)=1−max(t,c), H(a,t)=∫_a^1 L_t(c)dc, t=y,a=x. If exactly one Y waits E2, true two arm factor L_t(c)min(L_t(c),L_t(d)) for E1=c,E2=d. Split c≥d and c≤d. In c≥d factor L_t(c)^2; in c≤d factor L_t(c)L_t(d), giving after integrating a≤c,d true y density
+f_1(t)=(f_diag(t)+M(t))/2,
+where f_diag=∫H(a,t)^2 da (1969), M(t)=∫_0^1 c² L_t(c)^2 dc. If both Y wait both E, factor min(L_t(c),L_t(d))²; two symmetric halves give f_2=M exactly. Now
+M=t³(1−t)^2/3+∫_t^1 c²(1−c)^2 dc.
+Signed y,z integral = ∫(1−3t)M dt 
+= [B(4,3)−3B(5,3)]/3 + B(4,3)−(3/2)B(5,3)
+=−1/252+1/420=−1/630.
+Also f_diag signed −1/2520 by1969. Both cross patterns therefore strict baseline y-before-z<2/3. Apply the true floor FKG monotonicity to arbitrary common colours, all actual exterior weights. Global fixed y,z contradiction. This replaces1983 explicit polynomials with much shorter width-independent monotone-floor theorem on all same supports, including E1/E2 common. Only no-cross common parent E1 (E2 waits no Y) remains. 
+
+
+# 1985 — common E1 parent, no E2→Y, E1 private, E2 arbitrary colour, K0
+
+Same actual support and true floor conditioning as1982, now E2 may also be common. Simpler fixed original J=2Syz+SyE1. True y→E1 follows1968. If y absent J≤−4+1<0. If y active but E1 absent, both Y absent, optional E2 waits x alone; y,z symmetric even if E2 common floor, so J≤0. If E1 active x active. Fix actual E2 coordinate s if E2 active, with real floor0 or u; if absent let s=1 (effectively no constraint). Then x-coordinate a∈[0,min(c,s)], c=E1∈[0,1] private. y=b' independent pretilt. z uniform. J integrand 3[b'<c]−6b'. Both Y follow E1,y alone, with true factor L_i(t)=1−max(t,u_i), t=max(b',c).
+Integrate b'<c at c=t: (3t−3t²)min(t,s).
+Integrate b'>c at b'=t: −6t∫_0^t min(c,s)dc.
+Sum P_s(t) equals 3t²(1−2t) for t≤s and 3st(1+s−3t) for t≥s. For s>0 its sign has a single positive→negative crossing: t0=1/2 if s≥1/2, else (1+s)/3. Direct common polynomial antiderivative gives
+ ∫_0^1 (1−t)^2 P_s(t)dt = −s(1−s)^5/20 ≤0.
+This is the exact identity from integrating first [0,s], then [s,1] by ordinary power integrals; expansion 20N=−s+5s²−10s³+10s⁴−5s⁵+s⁶. Actual m≤2 active Y with any floors gives multiplier relative to (1−t)^2 equal (1−t)^(m−2)∏ L_i(t)/(1−t), increasing t. Single sign crossing ensures numerator≤0 under this multiplier. Multipliers can diverge at endpoint but the signed integral exists, and comparison at interior crossing finite. True floor restriction on s merely changes its actual positive mixture, so global J≤0. This covers all E2/Y colours when E1 private/no-cross, with a shorter common threshold identity than1982. If E1 common, its genuine floor on c removes part of second sector, separate next guard.
+
+
+# 1986 — no-cross common parent E1 common: true A3 radial moment, fixed y/z
+
+Same actual saturated common-parent E/Y antichain graph, E2 no Y successor. E1 common means both Y common, E2 arbitrary colour; K0. At most one active Y: use floor FKG or single follower Beta argument1984, conditioning actual A,b,R,suffix. y absent trivial. Thus both Y active, E1 active. E2 may active or not. Here do NOT freeze A coords for the full-active branch: instead condition actual outside after R (including R coordinate), the actual early ideal set, and integrate b along with true A3 restoration. All actual C await all A. Earliest true common is E1 or E2 if that is also common and active; both Y after E1. No other actual C before R. Since A chain has no outside restriction before earliest C, its true volume equals (earliest-C absolute coordinate)^3/3!. This integrates the actual prefix before b as well as after b; b not artificially ordered before A. Normalize R to1. All n active coordinates except b lie above b, n=6 if E2 absent,7 if active. Conditional b=s, rescale to [0,1]: common earliest relative coordinate r=c=E1 if E2 absent/private, or min(c,d) for E2=d common. Actual A volume up to constants is (s+(1−s)r)^3, while Jacobian from n relative marks is (1−s)^n. Integrating s∈[0,1] yields positive polynomial in r with coefficients, up to a common constant,
+w_j=binom(n+j,j), j=0,1,2,3
+by beta binom(3,j)B(4−j,n+j+1). Actual exterior weight unchanged. z remains independent in relative coordinates because r independent z.
+
+For fixed c=E1, both Y contribute (1−max(y,c))². Signed y,z integral over y is
+G(c)=(1−c)^2(1+2c−9c²)/12
+by splitting y<c and y>c. x allowed coordinate 0<a<c if no E2, or 0<a<min(c,d) otherwise. Let
+M_k=∫_0^1 c^k G(c)dc = −(k−1)/[(k+1)(k+3)(k+4)(k+5)]
+using beta factors (numerator −6(k+2)(k−1) before common scale). Thus M1=0, M_k<0 for k≥2. Moreover |M_(k+1)|≤|M_k| for k≥2 because (k−1)(k+2)(k+6)−k(k+1)(k+3)=3k²+k−12>0.
+
+For each actual A radial power j, put k=j+1. If E2 absent, signed integral M_k. If E2 active private, integrate d length=min(c,d), giving c−c²/2; radial factor c^j, hence M_k−M_(k+1)/2. If active common, actual r=min(c,d), integrate min(c,d)^k to get c^k(1−kc/(k+1)), hence M_k−kM_(k+1)/(k+1). In both latter cases j0 contributes +|M2|/2. For all j≥1 contributions nonpositive by the ratio inequality. Specifically j1 (k2) is ≤−|M2|/3, and its actual w1=n+1=8 outweighs the sole j0 debt. Thus true full active numerator strictly negative. With E2 absent j0 zero and j>0 strict. Every actual early ideal therefore fixed Pr(y<z)≤2/3; sum with true actual outside weights. Contradiction to original y→z. This handles no-cross E1 common, all E2 colours, without requiring pointwise A floor fibre sign. Combined1985 and1984, full common-parent graph arbitrary colours K0.
+
+
+Independent audit: diagonal H(a,t)=∫_a^1(1−max(c,t))dc is TP2 from increasing ratio in c at higher t; common E floor ratio increasing in a,t, common Y floor likewise, thus actual y stoch later than already signed baseline. 1984 both active Y ensures E2 active under actual cross; genuine y-minimal conditional domain FKG raising all y-successor constraints increases common floor acceptance. M(t) signed integral −1/630 verified beta factors. No cross E1 private, fix E2 actual s: literal two sectors P_s(t)=3t²(1−2t) or3st(1+s−3t), one positive→negative crossing; ∫(1−t)^2P_s=−s(1−s)^5/20 by splitting at s, monotone actual floor weighting preserves sign. E1 common integrates full A3 volume before earliest genuine C, its absolute coordinate s+(1−s)r and actual b=s density (1−s)^n; binom(3,j) Beta gives factor C(n+j,j), not artificial b-first law. M_k=−(k−1)/[(k+1)(k+3)(k+4)(k+5)], ratio≤1 for k≥2 since3k²+k−12>0; actual j0 debt at most|M2|/2, j1 at most−|M2|/3 multiplied by w1=8 if E2 present. Same fixed original y→z or fixed y/E1 price globally. All true actual colours hence closed only for this K0 two-parent-attached guard. Root + independent PASS, no full A3/size/old profile count. 25/45.
