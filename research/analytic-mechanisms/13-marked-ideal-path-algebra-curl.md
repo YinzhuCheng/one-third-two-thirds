@@ -5540,3 +5540,35 @@ Therefore the 1903 bounded-degree coefficient donor transfer has a transparent a
 Then original exact weighted score coefficient closes through actual degree k, without checking placements or support masks one by one. This uses genuine contiguity on retained original cells and exact support labels; if windows arbitrary unions, still use true injection or positive quotient certificate, cannot infer it from counts alone.
 
 The first straightening identity offers a general algebraic bridge to the Hibi/Gamma framework: support factor generators obey a positive union/intersection defect whose terms encode genuinely shared-vs-private supports. The donor application is a true real-interval overlap mechanism, no historical source count/grade and no arbitrary crossing proof.
+
+---
+
+### True no-closure support-token realization and convex balance certificate
+
+Let B actual antichain in full finite P; L*,K* its actual partial supports, all common/neutral labels excluded, and use true relative support capacity1883. Fix any directed named edge set E on B (need not be majority for allocation itself). For each edge x→y define actual nonnegative relative expectations
+a_xy=E_actual[(ℓ_y−ℓ_x)_+/w_y],
+b_xy=E_actual[(t_y−t_x)_+/w_x].
+These are full original outside-law averages. Theorem1883 says for every fixed nonnegative weight vector λ on E,
+Σ λ_xy a_xy ≤ Σ_{z∈L*} max_{y:z∈D(y)} Σ_{x:z∈D(y)\D(x)} λ_xy,
+and dual upper expression for b.
+
+#### Exact simultaneous resource realization
+For each real lower token z∈L* introduce nonnegative real allocations α_{z,y} only to actual supported targets y (z∈D_P(y)), with Σ_y α_{z,y}≤1. Define its resulting edge capacity
+A_xy=Σ_{z∈D(y)\D(x)} α_{z,y}.
+Then there exists such one simultaneous allocation with A_xy≥a_xy for EVERY fixed edge in E. This does not require closure transport, independence of relative demands, or choosing a separate token budget per edge.
+
+Proof: let C be the set of all nonnegative edge vectors c with c_xy≤A_xy for some legal α. It is compact convex (finite unit simplices and linear inequalities), downward closed in nonnegative orthant. For any λ≥0, its support function max λ·c equals max λ·A and equals exactly the displayed sum of per-token max coefficients, since each distinct real token can put its unit entirely on the best actual target (or unused if no gain). Thus 1883 proves λ·a≤support_C(λ) for every λ≥0. If a not in C, finite-dimensional separation gives a real linear separating vector λ. Replace it with its nonnegative part λ_+: downward closure implies support_C(λ)=support_C(λ_+) (set negative coordinates to zero), and a≥0 implies λ_+·a≥λ·a. This contradicts the true nonnegative support inequalities. Hence a∈C. Exact dual upper construction: β_{z,x}≥0 for real supported sources x (z∈U_P(x)), Σ_x β≤1, B_xy=Σ_{z∈U(x)\U(y)} β_{z,x}≥b_xy simultaneously. This is a true support graph token realization from original weighted expectations, not actual witness-wise allocation or proof of a converse.
+
+For any fixed E of true majority comparisons, 1884 joint convex trimming gives P(y<x)≥G(a_xy,b_xy) where G(a,b)=(1−ab)_+²/[2(1+a)(1+b)] convex nonincreasing. Under no balanced pair in B, take its actual strong total order and all forward edges E. Then a legal simultaneous α,β necessarily exists with
+G(A_xy,B_xy) ≤ G(a_xy,b_xy) ≤ P(y<x) < 1/3
+on EVERY true strong edge. In particular a purely actual support graph feasibility test with nonnegative unit token variables and convex sublevel conditions G(A,B)≤1/3 is NECESSARY under no-balance; if infeasible, balance follows. Strict <1/3 stronger necessary statement. No claim feasibility implies an actual probability law or no balance. Every tangent support inequality of1884 is also necessary for these received budgets under no-balance: at boundary G(a0,b0)=1/3, u=−G_a,v=−G_b, must uA+vB>u a0+v b0. Thus one can use linear necessary support constraints (e.g. A+B>τ, A+3B>1/2,3A+B>1/2) or whole convex condition. This is an algebraic structural certificate on genuine support incidence, not finite cap/profile signs. To use it with unknown original majority directions, restrict to structurally dominant fixed edges (1872) or prove contradiction for the true total order by a uniform argument, not choose directions by charts.
+
+#### Row budget companion
+Let q_x,p_x actual lower/upper private omissions counts. For any legal α,β,
+Σ_{y:(x,y)∈E} A_xy≤q_x,
+Σ_{x:(x,y)∈E} B_xy≤p_y,
+because a particular omitted token contributes at most its total allocated mass1 across targets/sources. Hence for every true strong biclique X→Y, all at least τ linear demands give
+τ|X||Y| < Σ_{x∈X}q_x+Σ_{y∈Y}p_y.
+More generally each true edge-subset demand τ|E′| must be paid by actual row lower budgets of its sources and upper budgets of its targets (support incidence realization sharper than this coarse row condition). On full strong order uniform edges this rederives w−1<2r/τ under max private row slack r. If actual X all have q_x=0, each edge receives A=0 and true G(0,B)<1/3 forces B>1/2; any target y dominated by all X therefore p_y>|X|/2. Dual for p=0. This exact side-complete row obstruction strengthens symmetric τ when one direction has clearest actual support.
+
+No grade, no claim of arbitrary graph feasibility sufficiency, and no induced-poset balance inference.
