@@ -423,3 +423,50 @@ t_{bcd}=E_x[1-\sum_{\{i,j\}\subset\{b,c,d\}}\sum_s p_{i,s}p_{j,s}+2\sum_s p_{b,s
 \delta_B\ge\delta_{B'}\ge\tfrac12\left[1-\max\left(a/2,\frac{\pi\sqrt{a(1-a)}+af_{L-1}}{f_{m'}}\right)\right].
 \]
 L1 时 E=0 直接全半。f_n 非减（补零、平均及凹对称），可用 m′下界的上取整代入。这是固定子群存在性，不逐外词换标记、不声称某一预定对，也非最锐界。原真外部边缘质量全保留；无覆盖计数增加。
+
+
+### 真实尾概率通道的二次谱残差及共核 Gamma 护罩（1437kq/kr）
+
+实际外部 x 中选一个真实参考段 R（不要求所有窗覆盖），真实标签 i 的尾概率 \(q_i=1-p_{i,R}\)，\(r=\max_i q_i,\bar q=m^{-1}\sum q_i,\epsilon=\max_i E q_i,G_r=E[r\bar q]\)。令 \(g_i=P(i\text{ 落 R 后})-P(i\text{ 落 R 前})\)，\(|g_i|\le q_i\)。赋真实段前/中/后值−1,0,+1；原比较中心化符号减目标减源势差后，若任一落 R 则残差0，两尾同侧原方向保持、异侧反向。因此精确
+\[
+E_x(i,j)=g_j-g_i+H_{ij},\quad H=P J_{tail}P^T,
+\]
+P 为真实条件尾概率矩阵，\(J_{tail}\) 为先右尾递增、再左尾递增的秩符号矩阵；这是代数残差方向，不重选真实比较。行和≤r、列和 b_s 的 P 令 \(M=P\operatorname{diag}(b_s)^{-1/2}\)，去零列。加权 Cauchy \(\|Mv\|^2\le\sum_i q_i\sum_sP_{is}v_s^2/b_s\le r\|v\|^2\)，所以 \(\|H\|_*\le r\|\sqrt b J_{tail}\sqrt b\|_*\le(2m/\pi)r\bar q f_{L-1}\)，L为实际正段上界（参考在其中）。这个 r 因子来自真概率算子而非独立 realized occupancy，L1 全半。
+
+原多数序在已证传递下用前文唯一非负极核 W，梯度配对 \(\sum_i d_i Eg_i\)，\(d_i=\sum_{h<i}w_h-\sum_{h\le m-i}w_h\)。精确 \(D_m=(\pi/m)\sum|d_i|\le2\pi(1-1/m)\)，因为 \(w_h\le1/\min(h,m-h)\) 且 \(\sum|d_i|=2\sum_h\min(h,m-h)w_h\)。尾部核对偶半配对 ≤\((m/\pi) f_{L-1}G_r\)。因此传递时 \(\beta\le(D_m\epsilon+f_{L-1}G_r)/f_m\)。三异段需至少两尾，实际独立和 r上界得 \(\tau/3\le E(r^2-2r^3/3)\)。普遍
+\[
+\delta_B\ge\tfrac12\left[1-\max\left(E(r^2-2r^3/3),\frac{D_m\epsilon+f_{L-1}G_r}{f_m}\right)\right].
+\]
+m2不用三角项。其它互补上界 \(\beta\le2\epsilon,\ \beta\le2\epsilon/(m-1)+E r^2\)（只按已平均 g 排相邻实际标签，非换原多数票）；无传递的核范数上界为 \(2\sqrt m\|\bar g-\mathrm{mean}(\bar g)\|_2+(2m/\pi)f_{L-1}G_r\)。保留原真实外部平均，不在 r≈1 时冒称有小尾收益。
+
+当某真外词每个 B 窗都有完整参考共核 R，R 由 K≥1 个真实原子隙构成，B 窗的实际尾并集 T 个原子隙；核长 C、尾并长 U，\(\rho=U/(C+U)\)。每 q_i≤ρ；若 h 个 B 窗有非空真实尾，\(\bar q\le(h/m)\rho\)。令 k 是整个实际 antichain A 中**不含完整 R 的**实际窗积因子数（B中没有），只展开这 k 个正线性因子的单项式。用独立 Gamma 代替 Dirichlet（同次齐次体积因子整体尺度取消）；每个正单项后 C,U 的独立形状 a≥K,b≤T+k。真 Gamma 中性令 \(\rho\sim\mathrm{Beta}(b,a)\)，并独立于合长 V、内部分比及其它隙。每个尚未展开的完整 R 窗在条件后长 \(V[1-(1-\lambda)\rho]+O\)，\(0\le\lambda\le1,O\ge0\)，随ρ非增，其任意数量的乘积 tilt 亦非增。增测试与减权的协方差非正；每正单项在真正全核 tilt 下及其真正混合都得 \(\rho\preceq_{st}\mathrm{Beta}(T+k,K)\)（Gamma 增量比较）。T0实际ρ0。**任意多含全核因子不提高尾形状参数**，只有 k 个不含完整核者可增；不替不同原比较选择独立移参。
+
+若每真实词均验证 K≥K0>0,T+k≤b0,h≤h0，\(\mu_j=(b_0)_j/(K_0+b_0)_j\)，则 ε≤μ1,\(G_r\le(h_0/m)\mu_2,\ E r^2\le\mu_2,\ \tau/3\le\mu_2-2\mu_3/3\)（测试递增）。代得
+\[
+\beta\le\min\left(1,2\mu_1,\frac{2\mu_1}{m-1}+\mu_2,\max\left(\mu_2-\frac23\mu_3,\frac{D_m\mu_1+(h_0/m)f_{L-1}\mu_2}{f_m}\right)\right).
+\]
+b0=0全半，缺共核的真实词不可套 uniform 参数（可另凭真实好坏质量估计）。K,T 是实际原子隙数，非仅抽象共同缺失名或锚类型数；真核必须位于所有 B 窗。非无条件总 Δ 结论，无原计数。
+
+### 真窗重叠图的居中概率收缩与周期谱（1437ks）
+
+固定真实外部概率通道 P（行和1、列和 b，Σb=m），\(M=P\mathrm{diag}(b)^{-1/2}\)，\(u=\sqrt b/\sqrt m,e=\mathbf1/\sqrt m\)，\(Mu=e,M^Te=u,\|M\|\le1\)。居中 \(M_0=(I-ee^T)M(I-uu^T)\)，\(\rho=\|M_0\|\)。此ρ不是上一节尾比。实际图边相交 affinity \(h_{ij}=|W_i\cap W_j|/\sqrt{|W_i||W_j|}=\sum_s\sqrt{P_{is}P_{js}}\)（真窗与整段条件）。Cauchy 给 \((MM^T)_{ij}\ge h_{ij}^2/m\)。MMᵀ 随机对称半正定，故真边权 \(h_{ij}^2\) 的 Laplacian \(L_h\) 有
+\[
+\rho^2\le1-\lambda_2(L_h)/m.
+\]
+实际重叠图断连时 λ2=0，真 affinity 不随合法细段切改变。无共核假设。
+
+令 \(B_b=\mathrm{diag}(\sqrt b)J_L\mathrm{diag}(\sqrt b),v=B_b^Tu,C_b=(I-uu^T)B_b(I-uu^T)\)，则精确分解 \(B_b=uv^T-vu^T+C_b\)，实际条件 \(E_x=eg^T-ge^T+M_0C_bM_0^T,g=M_0v\)。梯度 \(\|g\|\le\rho\|v\|\)，周期核范数≤ρ²\(\|C_b\|_*\)。真实 prefix 质量 \(s_p=\sum_{q<p}b_q\) 给
+\[
+\|v\|^2=m^{-1}\sum_p b_p(m-2s_p-b_p)^2=\frac{m^2}3(1-\sum_p (b_p/m)^3),
+\]
+因为积分 (m−2t)² 每段等于中点平方×段长 +b³/3。这是立方集中量。
+
+C_b 在 u⊥ 的正虚谱根精确满足**周期**角和 \(\sum_p\arctan(b_p/t_k)=k\pi\)，\(k=1,\ldots,\lfloor(L-1)/2\rfloor\)。证明：特征向量 f⊥u，置 \(x_p=\sqrt{b_p}f_p,y_p=-2\sum_{q<p}x_q,c=u^TB_bf/\sqrt m,z_p=y_p-c\)。方程 \(itx_p=b_p(y_p-x_p-c)\) 给 \(z_{p+1}=z_p(it-b_p)/(it+b_p)\)；z1=z末≠0，故乘积+1（非前文反周期−1）。反向取 z1=1,c=−1，按同式递推，乘积1给Σx=0及投影特征方程。角和严格递减，根数恰维数所需。于是 \(F_{cyc}(b)=\pi\sum t_k\) 凹、齐次、对称（同前角和超可加）；均匀 p 为 \((\pi/L)\sum_{k=1}^{\lfloor(L-1)/2\rfloor}\cot(k\pi/L)\)，L≤2为0。
+
+奇基本对称式行列式 \(\det_{u^\perp}(I+C_b/t)=\sum_{j\ge0}e_{2j+1}(b)/(mt^{2j})\)，由 \(\operatorname{Im}\prod_p(1+ib_p/s)\) 的正零恰上述根，乘 s/m、因子化再替换负 \(s^{-2}\) 得证。正奇多项式也等于 \(t[\prod(1+b_i/t)-\prod(1-b_i/t)]/(2m)\)，故 \(F_{cyc}(b)=\int_0^\infty\log[\sum e_{2j+1}(b)/(mt^{2j})]dt\)，常数1其余非负，非实际随机律替代。
+
+原多数传递时固定同一正极核 P_m，梯度半配对≤\(\rho\|v\|\)，周期部分≤ρ²F_cyc/π。真实原外部平均得
+\[
+\boxed{\beta f_m\le E\left[\frac{\pi\rho}{\sqrt3}\sqrt{1-\sum p_s^3}+\rho^2 F_{cyc}(p)\right]},\quad p=b/m.
+\]
+用真实 ρ 或图 λ2 上界；与前文未居中谱上界取较强者，再按实际三角激活判据处理非传递。实际所有窗相同时ρ0自动半，亦可应用无全体共核但图重叠强的真实情形。代数 Hodge 不改变原比较；无新增原计数。
