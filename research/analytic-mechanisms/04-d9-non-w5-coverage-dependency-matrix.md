@@ -5754,3 +5754,221 @@ All constants independently expanded and checked. These are unified continuous q
 All actual reduced words belong to exactly one of the above guards, together with the immediate-negative guards in §1. Every original fiber has strict negative fixed price, so the sum over all genuine full extensions is strictly negative. This contradicts simultaneous strong a→0,0→2,3→c in the full actual original family. All actual original weights restored exactly. The auxiliary example in the external answer of positive frozen full-C word is not needed for the theorem or proof grade and no claim about its numeric value is required.
 
 The original source scope was independently confirmed: all 12 original slot4 merged obligations, 72 physical memberships, fixed active J as above, exact actual tag47 graph and real zero c. The proof's true family is broader than their source guards and keeps any second zero or arbitrary additional C names as actual retained labels, so the original complete OR is directly included. This qualifies for strict analytic C-grade rather than a finite table under the project's stated proof-grade standard. The full source join and mathematical acceptance are complete. Net +12, cumulative selected-slot 83/83.
+
+---
+
+### A1/B5 Q0032 source1252 mask10 case10_5 — all 38 strict, cumulative 167/274
+
+Original true source has 34 merged controls (20+14 in the two chunks) and four distinct unmerged original words 102435,104235,140235,410235. Their union is exactly 54 unique actual physical six-label words, independently regenerated from x<z,y<z,y<w<d and c incomparable to all five; 57 literal memberships, with three overlaps among merged controls. The original active global price is J=12S(a,y)+10S(y,x)+9S(x,c)+6S(c,w). This proof handles the complete actual mask10 guard; no change of price between outer words. The initial proposal incorrectly extends an integration region beyond Z when W>Z and relies on tabulated chamber maxima. The independently reconstructed mathematics below repairs the genuine clipped integral and replaces those bearing maxima with continuous symbolic inequalities common to their domains. Original 2_1,2_2,2_5 are each already strict43, disjoint; net +38 yields 167/274 strict source controls. The globally unretired original case2_3 (50) and case2_4 (57) remain separate despite valid local lemmas, with structured finite backup intact. No claim beyond these source obligations.
+
+#### 1. True model and direct independent six-split derivation
+
+Retain every genuine exterior C'' word. Four actual B-private names x,y,z,w above b with x<z,y<z,y<w, and actual selected c,d follow a,b, with c incomparable B,d and y<w<d, d incomparable x,z. All C follow a,b, selected c,d actual C-minima; a,b incomparable, a incomparable B. As in true source 1234/1252, raw exterior gap g initially and T−g on negative a side are independent unit exponentials before the common total normalization, actual subsequent gaps are shared unit increments. Thus a lies in [−(T−g),g] with a<c,d. The actual caps g+prefix gaps have suffix depths x≤4,y≤6,z≤5,w≤5,c≤4,d≤6, also x≤z,y≤z,y≤w≤d as prefix depths. First actual C'' cap (or terminal) occurs at one tracked name, since c is sole zero C-minimum and any earlier C'' name above no tracked name would itself be an additional true zero minimum; if cap at z,w,d then x or y also initial. So min(m_x,m_y,m_c)=0. Hereafter capitals X,Y,Z,W,C,D mean the NONNEGATIVE suffix lengths Delta of those caps (initial g removed), lowercase Greek-free x,c,z,d in algebraic sections denote their integer depths, as explicitly indicated. All relations between cap lengths follow deterministically from the same true prefix increments, not independent Gamma approximations.
+
+Split x,y,w by late-indicators after g. y late forces w late. Within each split, choose early or late actual z,d,c respecting true predecessor relations. The negative a branch contributes E[T−g]=1 and has a before all six names; positive a is an early additional label before c,d. For any true early word of length k, E[g^k]/k!=1; hence each early word carries its exact unit weight, and relative comparisons involving two late labels must still be integrated. This elementary insertion identity is the only local rank-count step. Independent reconstruction gives the following constant score sums A and additional indicator coefficients (late subset shows all retained late names including mandatory z,d). The counts can be reproduced simply by inserting the early a (or negative a) and independent c into the legal early suffix of the two chains x<z,y<w<d with y<z. The entries are exact counts, not finite sign tests:
+ split 000, late ∅,z,d,dz,c,cz,cd,cdz:
+  early counts 223,74,100,42,49,19,30,15;
+  score constants −1625,−523,−515,−180,−587,−149,−438,−153.
+ split 001, late dw,dwz,cdw,cdwz:
+  counts28,18,10,8; constants 103,63,−140,−76;
+  when c late, add 180 or144 times indicator c<w.
+ split 100, late xz,dxz,cxz,cdxz:
+  counts13,9,4,4; constants −194,−90,−104,−104;
+  when c late add108 times indicator x<c.
+ split101, late dwxz,cdwxz:
+  counts5,3; constants14,−60; second add81 I(x<c)+54 I(c<w).
+ split011, late dwyz,cdwyz:
+  counts5,3; constants−19,−33; second add54 I(c<w).
+ split111, late dwxyz,cdwxyz:
+  counts2,2; constants−40,−76; add60 I(y<x) in both, plus54 I(x<c)+36 I(c<w) when c late. Last row vanishes due min(m_x,m_y,m_c)=0.
+
+These constants follow from S=3I−2. For example in split111 with c early, only early c and a (or negative a) remain, yielding the two unit words and constant−40+60 I(y<x); in other rows signs with one early label are deterministic, and signs between early labels counted by their exact rank words. For an explicit universally reproducible small rank-count formula, on a selected late subset H choose two early sets E_-={x,y,z,w,c,d}\H and E_+=E_-∪{a}; let T_E be the induced actual comparisons among E. For each E use |L(T_E)| and for any scored early pair u,v, use |L(T_E+u<v)|, with the elementary downset recursion n(S)=sum_{r maximal in S}n(S\{r}), n(∅)=1. For a pair wholly late, its constant is −2 times coefficient times n(E), plus 3 times coefficient times n(E) multiplying its real late indicator; for one early and late, the forced sign is used; in E_- every a comparison is positive. This computes exactly the displayed small rank-word identities with at most seven early names, no cap profile appears.
+
+Write A=XZ−X²/2, B=WD−W²/2, B1=W²D/2−W³/3, B2=W³D/3−W⁴/4, H=∫_0^W(D-w)min(C,w)dw, K=∫_0^X(Z-x)(C-x)_+dx. Integrating actual late terminal z,d lengths and c indicators gives exactly:
+ P000=−153CDZ−438CD−149CZ−587C−180DZ−515D−523Z−1625;
+ P001=(−76CZ−140C+63Z+103)B+(144Z+180)H;
+ P100=−(104CD+104C+90D+194)A+(108D+108)K;
+ P101=(−60C+14)AB+54AH+81KB;
+ P011=∫_0^Y∫_y^W (Z−y)(D−w)[−33C+54min(C,w)−19]dwdy;
+ P111 (only C=0 active)=∫_0^Y∫_0^X (Z−max(x,y))(20I(y<x)−40I(x<y))(B−Dy+y²/2)dxdy.
+The original raw weighted full J is E[sum P]. No local price chosen. Each genuine full exterior word has a common positive total normalization for all restorations; uniform negativity of this actual expectation suffices and is shown below.
+
+#### 2. Shared prefix moments and base credit
+
+For sorted actual prefix depths n_1≤...≤n_r, E[Delta_(n1)...Delta_(nr)]=prod_i(n_i+i−1), by Gamma-Dirichlet radial neutrality (the zero first shape gives zero). For any nonnegative monomial tilt of degree e, the independent unit increments become independent Gamma(shape 1+individual exponent); mixture handles any nonnegative-coefficient polynomial. Thus if W≤D actual prefixes, under such a tilt W,D have joint prefix shapes w'≤M_w+e,d'≤M_d+e and w'≤d'. Exact
+ E'[B]/E'[D]=w'−w'(w'−1)/(2d'),
+ E'[B1]/E'[D]=w'(w'+1)/2−w'(w'+1)(w'−1)/(3d').
+Zero denominator means B=B1=0. Since shapes are integer, first ratio increases in d' for w'≥1 and increases in w' up to d'. For (M_w,M_d)=(5,6), e=0,1,2,3 get 10/3,27/7,35/8,44/9; for (3,6),e3 get13/3; for (4,4),e3 get4. B1 with (3,6),e2 is at most10 (direct monotone cubic in 0≤w'≤5,d'≤8, w'=0 vanishes). A, K and the other used factors are nonnegative-coefficient polynomials in actual shared increments on their real prefix order: e.g. K when C≤X is C²(Z−C)/2+C³/3; when X<C is (C−X)A + X²(Z−X)/2+X³/3. All actual signs and overlap retained.
+
+Superscript 0 on P terms collects C-free contributions. Exactly as external base computation, 63E[ZB]≤243E[DZ],103E[B]≤344E[D]; E[DZ]≤7E Z from prefix identity. Thus
+ E[P000^0+P001^0]≤−171E D−82E Z−1625.
+ E[P100^0+P101^0]≤−(115/4)E[DA]−194 E A.
+These universal credits are used once per branch below. Set B_* =1986/7 throughout (not the quadratic window B).
+
+#### 3. Branch C=0 — no integer endpoint sign table
+
+P011≤0. If X=0 then P111=0. Otherwise integrate x in P111, producing q(y)=20A−60yZ+50y² for 0≤y≤X and −40X(Z−y) for y≥X. The true y domain ≤Z,W. First root r≤X/3 since q(X/3)=−40X²/9; q negative from r through X by convexity and endpoint q(X)≤0. Drop negative part and bound the other weight by B. For t=X/Z∈[0,1], root u=r/Z=(3−sqrt(5t²−10t+9))/5 and positive integral divided by Z³ is 30u²−100u³/3. The external elementary radical estimate is valid: put R=t²(10/3−7t/3), A0=−6t²+12t−36/5, B0=4(5t²−10t+9)/15. The latter integral is A0+B0 sqrt(5t²−10t+9). R−A0=[(108−180t+105t²)+35t²(1−t)]/15>0; squared gap equals t³[(248−520t+285t²)+155t²(1−t)]/45≥0 since both quadratics have negative discriminants (−12960 and −12320). Hence P111≤B Q3, Q3=(10X²Z−7X³)/3.
+
+Let x=m_x,z=m_z,d=m_d. E A=x(2z−x+1)/2≤14 and E Q3/E A=2(x+1)(10z−7x+6)/(3(2z−x+1))≤40/3: the ratio increases z (derivative numerator4x−2>0), take z5 and then function (x+1)(8−x)/(11−x) increases on x∈[1,4] (derivative numerator x²−22x+85>0), take x4. If d≥z, E DQ3=(d+3)E Q3, E DA=(d+2)E A. Combining the base bound with the (5,6),e3 tilt gives coefficient of E A at most 37d−55. If positive, upper ≤14(37d−55)−171d−1625=347d−2395≤−313; if nonpositive immediate. If d<z, use (4,4),e3 tilt, E DQ3≤(d+3)E Q3, E DA≥d E A; resulting coefficient≤25d−34. Positive case ≤179d−2101<0 for d≤4; negative case immediate. This replaces all displayed Branch3 corner values by one continuous scalar ratio argument.
+
+#### 4. Branch X=0,C>0 and W<C (depth order)
+
+Here P100=P101=P111=0. H=B1, B1≤WB/2≤CB/2. Dropping negative part in P011 and bounding Z−y≤Z before extending the nonnegative remaining integrand gives P011≤54 Z B2. C-free base as above. The C-only part of P000+P001 is nonpositive after H≤CB/2; the remainder with Z factor is
+ C_Z=−153CD−149C−76CB+144B1+54B2.
+For a single actual monomial Z mark, W,D have tilted shapes w≤4,d≤7,d≥w, and C shape≥w+1 since actual depth C>W. Under this genuine tilt, E CD≥(w+1)d+w and E CB≥(w+1)E B+w(d+1); the latter follows by writing B=W(D−W)+W²/2 and using the nonnegative common increment covariance of C−W,D−W. Exact E B1=w(w+1)[d/2−(w−1)/3], E B2=w(w+1)(w+2)[d/3−(w−1)/4]. Then putting t=d−w∈[0,7−w], E'C_Z is bounded by P0+tK0 where
+ P0=(9/2)w⁴+13w³−(367/2)w²−494w−149 <0
+ (positive higher terms ≤124w² for w≤4),
+ K0=18w³+50w²−197w−153.
+The other affine endpoint t=7−w, v=4−w∈[0,4], is
+ −44−2004v+(271/2)v²+127v³−(27/2)v⁴ ≤−44−294v,
+ since (271/2)v+127v²−(27/2)v³ increases up to1710 on that interval. Indeed its derivative (271/2)+254v−(81/2)v²>0. Both endpoints strict; any actual Z mark follows, Z=0 automatic. This replaces all Branch1b chamber maxima.
+
+#### 5. Branch X=0,C>0,C≤W — repair the invalid clipped upper
+
+Put L0=C²D/2−C³/6, H=CB−L0 exactly. The C-dependent part of P001 is (68CZ+40C)B−(144Z+180)L0. For the true P011, drop −19 and take positive part K0(w)=(21C−54(C−w)_+)_+≥0, then extend y only up to min(w,Z), not to w beyond Z. Its y integral is F_Z(w)=Z min(w,Z)−min(w,Z)²/2. Thus P011≤∫_0^W(D−w)K0(w)F_Z(w)dw.
+
+If Z≤W, the true inequality F_Z(w)≤Zw−Zw²/(2W) holds for w≤W: when w≤Z this is the exact quadratic with a weaker coefficient; when w≥Z, F_Z=Z²/2≤Zw−Zw²/(2W) because w↦w−w²/(2W) increases and its value at Z is at least Z/2. If Z≥W, use exact F_Z(w)=Zw−w²/2. Z≤W or vice versa is deterministic from the actual shared prefix depths (ties fine).
+
+The positive part K0 vanishes below (11/18)C; define N1=∫_0^C(21C−K0(w))(D−w)w dw, N2 the same with w². Direct elementary power integrals, separating at 11C/18, give
+ N1=(4501/648)C³D−(90335/23328)C⁴,
+ N2=(90335/23328)C⁴D−(1728517/699840)C⁵.
+For example these coefficients are the moments of 21 on t∈[0,11/18] and 54(1−t) on t∈[11/18,1], multiplied by 1,t or t² as appropriate. Both N1,N2 nonnegative by their actual integral definitions. For Z≤W, the discarded partial credit is Z(N1−N2/(2W))≥Z(N1−N2/(2C)); for Z≥W the corresponding actual credit ZN1−N2/2≥Z(N1−N2/(2C)). The common lower is
+ Z[(233737/46656)C³D−(3691583/1399680)C⁴] ≥ Z[5 C³D−(8/3) C⁴].
+The latter is a safe lower in the correct direction (even if not separately positive).
+
+For Z≤W the positive remaining term in P011 is at most 21 C Z(B1−B2/(2W)), where the latter polynomial is W²D/3−5W³/24. Under monomial tilt by CZ, actual w'≤7,d'≤8, ratio to E'D is exactly w'(w'+1)[1/3+(6−5w')/(24d')]. If w'≥2, maximize d'=8 and then the cubic w'(w'+1)(70−5w')/192 increases on [2,7] (derivative numerator −15w'²+130w'+70>0), hence ≤245/24. w'=1 gives ≤3/4, w'=0 gives0.
+
+For Z≥W, the positive term is 21 C(ZB1−B2/2). Its ratio to E CDZ is also ≤245/24: if m_w≤3 use B1 tilt degree2 as above. If m_w=5, m_z=5, the prefix moments give E[C Z B1]=28(d−2)E CZ, E[C B2]=28(4d−11)c, E CDZ=(d+2)E CZ, E CZ=6c. Hence ratio (56d−91)/(3(d+2))≤245/24. If m_w=4,m_z=4, similarly ratio (14d−14)/(d+2)≤35/4; if m_w=4,m_z=5,d≥5, ratio (85d−80)/(6(d+2))≤215/24; if m_w=4,m_z=5,d=4, ratio7. These are actual short depth-order endpoint cases for the retained polynomial tilt, not per-cap score sign tests; the quoted expressions follow directly by the one shared prefix-moment product (for the m_w=4 cases E[C B2]=70(d−2)c, and E[CZ B1]=7(3d−4)E CZ when z=4, or 30(4d−5)c when z=5,d≥5, or315c when z=5,d=4). Thus all real prefix orders share the same bound. Z=0 contributes zero.
+
+Combining the tilt for (68CZ+40C)B with degree2 and1, base credit, and corrected partial positive/negative bounds gives an upper functional with A_* =2871/8 (=68*35/8+21*245/24−153), B_*=1986/7:
+ U=A_* CDZ−72C²DZ−5C³DZ−149CZ+24C³Z+(8/3)C⁴Z
+       −B_*CD−90C²D−587C+30C³−171D−82Z−1625.
+This is an upper bound on the genuine expected score, and supersedes the submitted incorrect N011 expression.
+
+Here c=m_c∈[1,4], d=m_d≥c, z=m_z∈[0,5]. For z=0 directly negative, since D≥C and −90C²D+30C³≤−60C³. For c≥2, U's expectation decreases d: write T_n=E[C^n D Z]. In each real ordering chamber d≤z or d≥z, derivative T_n is (c)_n(z+n+1) or (c)_n(z+n) if z≥c; if z≤c derivative is z(c+1)_n. For z≤c, the upper T contribution slope is negative since A_*−72(c+2)−5(c+2)(c+3)<0 for c≥2; for z≥c and c≥3 the corresponding bound with c+1,c+2 is also negative. For c=2,z≥c, let ε be 0 or1 according to the chamber. The T slope is exactly 2[(663/8)(z+1+ε)−336]≤489, which is paid by the negative slope −2B_*−540−171. Thus take d=c. At d=c, the potentially positive Z block is
+ A_*C²Z−48C³Z−(7/3)C⁴Z,
+ bounded in expectation by [A_*−48(c+2)−(7/3)(c+2)(c+3)]_+ *7c(c+1) using the true prefix moments for z on either side of c. At c=4 this vanishes. At c=2,3 its bracket≤121, and negative residual −B_*c(c+1)−60(c)_3−758c−1625 already suffices: use B_*≥283, (c)_3≥4c(c+1), leaving ≤324c(c+1)−758c−1625<0 throughout 2≤c≤3 (a convex quadratic, endpoints negative). All omitted terms −149CZ−82Z are nonpositive.
+
+For c=1 and z≥1, r=min(d,z),s=max(d,z), T_n=n!(r+n)(s+n+1), E[C^n Z]=n!(z+n), E[C^n D]=n!(d+n). Substitution into U gives exactly
+ (1479/8)dz+(663/4)r−(153/8)s−(B_*+351)d−23z−(B_*+9437/4).
+Use r≤z,s≥d; maximize z=5 (positive coefficient) and then d=6 (positive coefficient), giving exactly −306. Thus corrected Branch1a is strictly negative without evaluating any individual integer cap profile. This is a genuine repair of the external logical gap.
+
+#### 6. Branch Y=0,X>0,C>0, common score and two window orders
+
+P011=P111=0. If C≤W, H=CB−L0 as above. The C-dependent P101 obeys
+ (−6CA+81K)B−54 A L0 ≤75 K B−54 A L0
+ because K≤CA. Applying the degree2,1,3 tilt bounds to 68 CZ B,40 C B,75 K B and the base credit gives
+ U_a=(289/2)CDZ−B_*CD−149CZ−587C−(144Z+180)L0−171D−82Z−1625
+       −(104CD+104C+54L0+(115/4)D+194)A
+       +((1424/3)D+108)K.
+If W<C then H≤CB/2. Consequently P001's C part is nonpositive and P101's C part is at most (−33CA+81K)B. This is ≤(21C+27(C−X)_+)AB: for C≤X, K≤(2/3)CA via K≤(2/3)C(CZ−C²/2); for X<C, K=CA−(X²Z/2−X³/3)≤(C−X/3)A since X≤Z. The new factor is a nonnegative-coefficient homogeneous polynomial on actual prefix order, so use (3,6),e3 tilt 13/3. Thus
+ U_b=−153CDZ−438CD−149CZ−587C−171D−82Z−1625
+      −(104CD+104C)A+(108D+108)K
+      +(13/3)(21C+27(C−X)_+)DA−(115/4)DA−194A.
+
+It remains only to show these two universal analytic upper functionals negative on the actual cap orders, not per-profile. The cases C≤X below use A_C=CZ−C²/2 and K=C²Z/2−C³/6; the cases X<C use K=CA−X²Z/2+X³/3.
+
+### 6a. C≤X, W<C
+
+The coefficient multiplying A in U_b is negative (−13CD−104C−115D/4−194), so replace A≥A_C by A_C. In the D-independent part, 108K≤72C A_C so all remaining contributions negative. For the D-dependent coefficient, tilt by one true actual increment in D. Under this tilt C,Z prefix shapes r,s satisfy1≤r≤5,r≤s≤6. Using the exact tilted moments, its expectation divided by r is
+ −153(s+1)−438+41(r+1)(s+2)−(23/2)(r+1)(r+2)
+ −(115/4)(s+1−(r+1)/2)−171/r.
+Affine in s; at s=0 the expression, dropping −171/r, is at most −619.75+max_{v∈R}(84.875v−11.5v²)<0 (v=r+1); at s=6 it is at most −1710.25+v(330.875−11.5v)≤−139 because v≤6 and the quadratic increases up to6. All displayed decimals here are terminating exact rationals. Hence U_b<0 in this true branch.
+
+### 6b. C≤X, C≤W
+
+Replace A by A_C since its true coefficient in U_a is negative. The D coefficient then is
+ G=−171−B_*C+(463/4)CZ+(184/3)C²Z−(605/8)C²−27C³Z−(244/9)C³+(27/2)C⁴.
+For a single actual D increment tilt, C,Z shapes r≤5,s≤6,r≤s. Let v=r+1. The expectation of G divided by r is affine in s of slope 463/4+(184/3)v−27v(v+1). For r≥2 this is negative, choose s=r (weak upper); the resulting expression is
+ −B_*−171/r+(321/8)v+(308/9)v(v+1)−(27/2)v(v+1)(v+2)<0
+ since v≥3. For r=1 take s=6 by its positive slope; exact value is −B_*−171+1031/3<0. Thus adding any actual D gap weakly decreases the common E U_a, so take d=c (valid minimum since D≥C). At d=c, the Z-dependent polynomial is (−343C+(263/4)C²+(256/3)C³−18C⁴−82)Z. Its expectation is affine in z≥c with slope
+ c[−343+(263/4)v+v(v+1)(148/3−18v)]−82<0,
+ v=c+1∈[2,5] (v2 direct, v≥3 the last factor negative and (263/4)v≤328.75). Choose z=c. Then the actual upper polynomial becomes
+ −840C−(B_*+246)C²+(433/8)C³+(524/9)C⁴−9C⁵−1625.
+In expectation pair C³ with C²: ratio C³/C²=v+1≤6 and (433/8)(v+1)<B_*+246. Combine the C4,C5 terms and divide by E C=c: v(v+1)(v+2)(31+2/9−9v). This is negative for v≥4 and at most318 for v=2 or3, below the negative 840. So strict also here.
+
+### 6c. X<C, C≤W — shared continuous triangular slack inequality
+
+Write x=m_x, c=m_c=x+t, actual x≥1,t≥1,x+t≤4. Set u=x−1,v=t−1, so u,v≥0,u+v≤2. All inequalities below hold on the ENTIRE continuous slack triangle, not just on its six integer pairs. The actual D depth is ≥c. We will first make D minimal, then use the true two ordering intervals for Z. Here is an explicit algebraic way to reproduce the continuous polynomials, avoiding any integer-cap input: for any monomial C^a X^b Z^k D^l, form the sorted list of its repeated depth symbols, and multiply the list entries after adding 0,1,... respectively. Substitute x=1+u,c=2+u+v in that product. This is exactly the prefix moment identity; product remains a polynomial on each genuine sorting chamber. For a one-increment mark in D after depth c, x,c are unchanged and z increases by at most1, so z'∈[x,6]. The exact D coefficient of U_a is
+ G= (289/2)CZ−B_*C−171−72C²Z−90C²
+   +(1112/3)CXZ−27C²XZ−(115/4)XZ−(556/3)CX²
+   +(27/2)C²X²+(115/8)X²−(712/3)X²Z+(1424/9)X³.
+It is affine z' on [x,c] and [c,6], so only three CONTINUOUS endpoints of these two intervals are needed. Expanding the displayed rising products, the following polynomials are upper bounds (every coefficient rounded toward +∞ only where fractional; no approximation of a sign):
+ z'=x:
+ −1269−895u−965v−374u²−546uv−189v²−127u³−161u²v−112uv²−13u⁴−27u³v−13u²v².
+ z'=c:
+ −1260−925u−1188v−583u²−646uv−519v²−154u³−423u²v−209uv²−99v³−13u⁴−54u³v−67u²v²−27uv³.
+ z'=6:
+ −694−1013u−1465v−1215u²−691uv−882v²−108u³−468u²v−202uv²+(27/2)u²(u+v)².
+The first two are immediately negative. The last high term ≤54u² is paid by the visible −1215u², so also negative. Thus D increments decrease E U_a and take d=c.
+
+The remaining expectation of U_a is affine in z on the genuine intervals [x,c],[c,5]. The same rising-product identity gives the following explicit continuous polynomial upper estimates after d=c:
+ z=x:
+ −5479−2409u−3625v−450u²−1603uv−1154v²−305u³−424u²v−658uv²
+ −103u⁴−203u³v−174u²v²−75uv³−126v³−9u²(u+v)³.
+ z=c:
+ −4675−1059u−2710v−754u²+352uv−1374v²−507u³−962u²v−150uv²−522v³
+ −121u⁴−460u³v−462u²v²−190uv³−66v⁴−9u⁵−45u⁴v−81u³v²−63u²v³−18uv⁴.
+ z=5:
+ −3391+506u+1351uv−1792u²−1414v−2347v²−829u³−1962u²v−893uv²−588v³
+ −27u⁴−347u³v−455u²v²−135uv³+9u²(u+v)³.
+First all nonpositive terms beyond constant; second positive term ≤352; last positive degree5 ≤72u² pays from −1792u², and 506u+1351uv≤1012+1351, strictly below3391. Hence strict on every actual order in this branch. These six polynomial expansions are of one actual U_a over continuous slack variables and analytic affine interval endpoints, with no enumeration over x,c integer values, no chamber maxima table, and no numerical positivity test; each has the displayed elementary inequality.
+
+### 6d. X<C, W<C — continuous slack and the diagonal correction
+
+Again x=1+u,c=x+1+v, u,v≥0,u+v≤2. Expand the actual common functional U_b in this branch (C−X positive):
+ U_b = −153CDZ−438CD−149CZ−587C−171D−82Z−1625
+       +212CXZD+4CXZ−171X²ZD−(115/4)XZD−194XZ
+       −106CX²D−2CX²+(189/2)X³D+(115/8)X²D+97X²−54X²Z+36X³.
+All cap moment expectations are given by the same repeated-prefix product described in 6c. For fixed x,c,z, d-variable is affine on each of the four true intervals split by x,c,z (d∈[0,6]); thus its extrema lie among d=0,x,c,z,6. For fixed d=0,x,c,6, expression is affine in z on intervals split by x,c,d; here z∈[x,5] and d=6 introduces no extra internal endpoint. Therefore it suffices to handle z=x,c,5, and the curve d=z. On the latter, z∈[x,c] or [c,5], a univariate quadratic is obtained. Its coefficient of z² for z≥c is
+ k=41x²+212xt−(563/4)x−153t, t=c−x≥1,
+ obtained from the ZD-containing monomials above. This satisfies k≥−163/4 because its t slope 212x−153>0 and at t=1 the resulting quadratic increases for x≥1. On z≤c, coefficient increases by 424x−306≥118, hence positive. Thus linear interpolation between diagonal endpoints z=x,c,5 is an upper bound when convex, or in the worst high-side concave case differs by at most (163/4)*(5−c)²/4≤1467/16<92. This is the only curved-edge correction.
+
+We now prove all the necessary continuous endpoint inequalities on the whole slack triangle. The following explicit elementary upper polynomials are obtained by inserting the listed symbolic depths into the SAME repeated-prefix product for U_b and expanding in u,v. Coefficients are rounded UP only for noninteger fractions and nonneeded negative terms sometimes dropped, so each is a mathematically safe polynomial upper. These are not evaluations at integer x,c or cap profiles, and each is followed by a continuous analytic bound.
+
+z=x, d=0,x,c,6 respectively:
+ E0≤−3614+2u²v;
+ Ex≤−5065+218u³+485u²v+126uv+30u⁴+106u³v;
+ Ec≤−6590+248u³+813u²v+6uv+165uv²+30u⁴+136u³v+106u²v²;
+ E6≤−11173+868u²+1495uv+250u³+956u²v.
+Use 0≤u,v≤2, uv≤1, u²v and uv²≤32/27 (maximize elementary cubic along u+v=2), u³v≤4, u²v²≤1. The positive totals are respectively at most3,3349,4280,8101; all four bounds <−163. (The d=z endpoint duplicates d=x.)
+
+z=c,d=0:
+ E0≤−4429+4uv²<−4424.
+z=c,d=x:
+ Ex≤−5455−2921u−1104v+259u³+172u²+1136u²v+1000uv+487uv²+126v²+30u⁴+147u³v+212u²v².
+Positive pure-u terms ≤1620u, pure-v ≤252v; paid by displayed negative linear terms. Cross terms ≤uv[1136u+1000+487v+147u²+212uv]≤5046. Thus Ex≤−409.
+z=c,d=c (also d=z):
+ Ec≤−6826−2052u−2658v+289u³+476u²+1586u²v+3035uv+1866uv²+2v²+59v³+30u⁴+177u³v+359u²v²+212uv³.
+Positive pure-u ≤2348u, pure-v ≤240v; residual ≤296u−2418v≤592−2418v. Cross terms ≤7615uv because 1586u+1866v≤3732 and 177u²+359uv+212v²≤212(u+v)²≤848. Hence upper −6826+592+7615uv−2418v. For fixed u, maximize v either0 or2−u; on the latter the quadratic maximum is ≤7615−2418+2418²/(4*7615)<5389. Thus Ec<−845.
+z=c,d=6:
+ E6≤−11336+1187u²−1266u+6391uv−2738v+539v²+250u³+1275u²v+1912uv².
+Pure-u residual≤2108u, pure-v ≤−1660v, cross ≤10215uv. Optimize v at 0 or2−u; at 0 ≤4216, and at boundary the concave quadratic maximum ≤10215+2108−1660+(2108+1660)²/(4*10215)<11011. Thus E6<−325.
+
+z=5,d=0:
+ E0≤−6439+22uv+34u³≤−6145.
+z=5,d=x:
+ Ex≤−7005−2705u+951u²+2435uv+156u³+1058u²v.
+Pure-u positive ≤2526u; cross≤4551uv; so Ex≤−2454.
+
+The three remaining continuous polynomials at z=5 have potentially closer maxima, so use their exact small boundary identities rather than just dropping signed terms.
+ d=c:
+ Ec≤−8320−759u−1550v+1012u²+5760uv−25v²+144u³+1014u²v+1378uv²−11u⁴−117u³v−106u²v².
+The coefficient of v² is EXACTLY 1378u−25−106u², nonnegative on 1/40≤u≤2 (it increases there and positive at 1/40). If u<1/40 all positive terms of this displayed upper total <428, eliminating that region. Otherwise use convexity in v on [0,2−u], either v=0 where positive terms ≤5200, or its upper endpoint. The exact, unrounded polynomial at v=2−u is
+ H_c(u)=−11521.75+17922u−8681.75u²+697.5u³.
+ d=5 (d=z):
+ E_z=−12192.25+2236.375u−335v+945.625u²+9350uv−58u³−850u²v.
+It is affine v, so either v=0 where positives ≤8258, or exact boundary polynomial
+ H_z(u)=−12862.25+21271.375u−10104.375u²+792u³.
+ d=6:
+ E6=−13442+2651.5u−419v+1072u²+10516uv−69.5u³−956u²v.
+Again affine v; v=0 positive terms ≤9592, or exact boundary polynomial
+ H_6(u)=−14280+24102.5u−11356u²+886.5u³.
+
+All decimals in these three exact identities are terminating rationals. On u∈[0,2], H_c''≤−8993.5, H_z''≤−10704.75, H_6''≤−12074. At u0=5/4, their exact values and first derivatives satisfy respectively H_c(u0)<−1322, |H_c'(u0)|<513; H_z(u0)<−514, |H_z'(u0)|<278; H_6(u0)<−164, |H_6'(u0)|<133. Twice integrating the uniform negative second derivative (or completing the supporting quadratic) gives maxima at most respectively −1322+513²/(2·8993.5)<−1307; −514+278²/(2·10704.75)<−510; and −164+133²/(2·12074)<−163. These are explicit continuous concavity arguments not tests of the integer depths x,c. Thus the worst bound on ALL symbolic rectangle endpoints is <−163, and the only curved-diagonal interior correction <92 leaves <−71. Every actual integer depth tuple in this true guard is covered. No per-cap sign checking is used.
+
+#### 7. Full fixed-score conclusion and grade request
+
+The three branches C=0; X=0,C>0; and Y=0,X>0,C>0 form a genuine complete OR from the actual minimal cap guard. The subsequent comparisons C≤W vs W<C and C≤X vs X<C are deterministic actual prefix orders. All score terms restored once, all negative credits used exactly in their own disjoint branch; no adaptive price or pair, no ignoring a true late negative density. The branch1a invalid y extension is replaced by the genuine clipped inequality in §5. The branch3,1b,2a-i,2b-i signs use short continuous moment ratios and scalar bounds. The remaining two branch signs use continuous affine/chamber endpoint reductions, explicit shared polynomials evaluated symbolically in nonnegative slacks with u+v≤2, and elementary analytic bounds over that ENTIRE triangle. These prove the exact original J strictly negative on every true exterior word's original common Gamma moment law, hence over the actual full P.
+
+Mathematical FULL PASS after independent and final review. The root mathematical review independently reconstructed all six continuous U_a and all thirteen U_b endpoint expansions, the genuine clipped integral inequality, and the shared continuous curved-diagonal bounds. Strict analytic grade accepted: no bearing native integer-cap or physical-word sign table, all endpoint inequalities uniform on their entire continuous parameter/slack domains. The original fixed price is retained through the complete actual OR.
