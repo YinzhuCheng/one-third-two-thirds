@@ -535,3 +535,19 @@ $$P(D)\ge L_0\left[\sum_{k=0}^{\min(q,n)}\frac{M_k}{(B)_k}+\frac{\sum_{ij}r_{ij}
 第一项源于真实 posterior 分量：cofactor 正展开每因子取一个真实 gap，分量比除 L0 至少 $\prod_i(1+k_i/b_i)$，k_i 为落 donor i 的 marks。给真实全窗倾斜长度，条件各 cofactor mark 以本窗 gap 长/F_j 选取，边际正是分母加权分量 posterior，不改变原律。展开该积，互斥 donor 使 surviving terms 精确为部分匹配。指定 k 匹配的真条件概率是 $\prod|D_i\cap F_j|/F_j\ge\prod|D_i\cap F_j|/T$，T 全 gap 总量。全部 q+n 原因子再次正展开后，每真实分量总 shape B，选中交集互斥，归一 Dirichlet k 阶矩≥$\prod o_{ij}/(B)_k$，从而匹配项。lo 的实际扩核 c→∞，匹配修正 $1+L/c+O(c^{-2})$，故在真实互斥 donor 下连第一 subleading coefficient 都匹配真事件，非二阶全锐。
 
 第二项保留分母真实遗漏：移一个实际 mark 从 g 到共有核，耦合同一独立 Exp Y，漏 g 的 s_g 个 probe 长度各增 Y，其余不变。正乘积展开给 $Z_{new}-Z_{old}\ge\sum_{i:g\notin W_i}E[Y\prod_{k\ne i}W_k]\ge\sum E\prod_{k\ne i}W_k$（Y 与后者不宣称独立，实际 Harris）。每 W_i≤T 且归一比例独立总 Gamma，$Z_{old}\le E[T\prod_{k\ne i}W_k]=(B-1)E\prod_{k\ne i}W_k$。逐真实 mark 移核则 $Z_*/Z_h\ge1+\sum_j s_{g_j}/(B-1)$。在**同一个**原 posterior，$P(g_j\notin W_i)=E[|F_j\setminus W_i|/F_j]\ge E[|F_j\setminus W_i|/T]\ge r_{ij}/B$。分量真实比为匹配端因子×分母因子，两者均≥1，保留匹配全展开与遗漏一次项，舍非负交叉项，不重复使用且不声称其无条件独立。无 imaginary gaps、无共核不交守卫删除；n=0 时 L0真精确，遗漏项为0。真实共核扩张时该信用相对二阶；可在零 donor-tail overlap 时仍严格改进，不声称全二阶锐。无原等级变化。
+
+### 1437ls/lt：同一原 posterior 的联合匹配—遗漏环矩及活跃因子抵消
+
+延续 lq/lr：q个互斥真实外核 donor D_i 基础 shape b_i，n个真实 cofactor F_j，各 probe W_i 与 F_j 全含真实正核；总基础 shape A, $B=A+n+q>1$，all-core lower L0。令 M 为由 cofactor 下标至 donor 的任意部分一对一匹配，H 为由 cofactor 下标至 probe 的任意部分函数（可以非 injective），J=dom M ∪dom H。每 j∈J 的 **一个** 实际受限支持 E_j 是 F_j；若 j∈dom M 再 intersect $D_{M(j)}$；若 j∈dom H 再 remove $W_{H(j)}$，同一 j 的两种限制必须同时作用在实际同一支持。$\mathcal M(E)=E_{base}\prod_{j\in J}|E_j|$ 为 ll2 未归一正 intersection-cycle 矩，重叠 E_j 不作独立。
+
+由 lr 每正分量 $Z_*/Z_h\ge\prod_j(1+s_{g_j}/(B-1))$，与真实 donor count 端的 $\prod_i(1+k_i/b_i)$ 一起展开：前者每因子选一个真实漏 probe 给 H，后者互斥 donor 使重复 j 项0，余给 M；每词同一权。于是
+$$P/L_0\ge\sum_{M,H}\left[\prod_{j\in dom M}\frac1{b_{M(j)}}\;(B-1)^{-|dom H|}\;\frac{\mathcal M(E)}{(B)_{|J|}}\right].$$
+真实 original posterior 的事件给完整 gap lengths 时是 $\prod |E_j|/F_j\ge\prod |E_j|/T$；全 N=q+n 原窗正展开后各分量 Dirichlet 总 B，真实重叠 support 混合矩由正 cycle 式且形状单增，故≥基础 $\mathcal M/(B)_{|J|}$。空 M/H 项1；H空正是 lq；M空且 |dom H|=1 正是 lr；其它均非负，任取保留项合法。证明不声称各真实 posterior 事件独立，尤其一个 mark 的联合限制不是两次独立选择。
+
+**lt 活跃真因子抵消。** 一般 N 个真实正窗 factors，不要求共核。固定 r=|J| 个受限 mark 事件，$G$ 为其余 N−r 实际因素积，主动窗 $F_j$ 原基础总形状 $f_j>0$。原 posterior 事件精确
+$$\Pr(E)=\frac{E_G\prod|E_j|}{E_G\prod|F_j|},\qquad E_G[\cdot]=E_{base}[G\cdot]/E_{base}G.$$
+正展开 G 后，分量有 N−r 个正 shape increments；分子≥$\mathcal M_{base}(E)$；分母逐乘 F 的同真归一上一分量矩，每一步至多原 f 加已经加上的全部 N−r+k−1 形状，因此
+$$\Pr(E)\ge\frac{\mathcal M_{base}(E)}{\prod_{k=1}^r(f_{j_k}+N-r+k-1)},$$
+$f_{j_k}$ 非降，使邻位交换差 $(x+t)(y+t+1)-(y+t)(x+t+1)=x-y\le0$ 最小化乘积。优于 $(A+N)_r$（f≤A），同真实 G 权平均而不是换 posterior。空 J 为1。
+
+若全部主动与其余真实 factors 都含同一正核，更强将剩余 N−r marks 逐个移真核，以相同独立 Exp increments 耦合每个主动 F_j 增不减。分母≤$\mathcal M_{shift}(F_j:j\in J)$，shift 只加 N−r 至实际核（确切正 cycle 矩，也≤上排序积），分子≥原矩。ls 的 E_j 天然避真共有核，所以此全核 shift 是可行正分量并同时取到分子最小、分母最大，即各受限事件的 G 分量比真极值；**并非原真实混合事件概率恰取等**，除非全分量取同极值。一般 E_j 与核交则不自动有 simultaneous attainment。可将每个联合匹配—遗漏项的 $(B)_{|J|}$ 分母按上述一个真实较小分母替换，仍正求和、保留原系数；非宣称最终 donor lower 全局最优。零 shape gap 不可作正分量可行路，实际共核需各 factor 有正支持。无新源等级。
