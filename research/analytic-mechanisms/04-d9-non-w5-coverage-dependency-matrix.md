@@ -5684,3 +5684,73 @@ For h<k, analogous exact parts
 Both are direct expansions of the displayed common rank formulas and s ordinary sums (no max over cap profiles). To bound either, compare each displayed positive monomial term with the multinomial expansion: all degree3 positive terms paid by 3060 S³, all degree4 by 765 S⁴, all degree5 by 270 S⁵ (compare binomial/multinomial coefficients on each distinct monomial; all are included in the displayed powers). Thus positive part ≤(3060·9+765·27+270·81) S =70065 S. Negative part dominates 142020+36450 S (constant and three linear terms alone; all other negative monomials discarded). Therefore entire bound ≤−142020+33615 S≤−41175<0. This single total-budget inequality replaces any cap-profile checking. At smaller actual top deadline either early negative endpoint or convex late bound, so strict always.
 
 **Unified completion tag47 slot3:** all actual full C exterior words now covered by the SAME J*: Btail cap<c literal; A-tail cap<c early-arm proof; all lower caps>c all-after proof; A-head beforec, other lower caps afterc mixed-A proof; B-head beforec, other lower caps afterc mixed-B proof; both heads beforec both tails afterc this proof. Equality of any cap with selected c position impossible because true c has no B predecessor. Hence no different-price local mixture. Full true extension sum of J*≤0 contradicts fixed original four strong directions and q0 a→0. Exact original source27 groups/72 chart membership independently mapped previously; the complete OR and exact source join have now been independently accepted.
+
+---
+
+### A1/B6 tag47 original1312 selected slot4 complete fixed-price analytic proof — 83/83 selected-source controls
+
+All 12 original slot4 controls (part 0 groups 0–11, six per effective base), each with six literal members, form 72 distinct chart/base memberships. The active fixed price is J=Sₐ₀+S₀₂+S₃c; the true original family is two common-top arms 0<1<4, 2<3<4. Earlier complete gates slot2=32, slot3=27, slot5=12 are disjoint; +12 yields 83/83 for this selected-source denominator only. The new proof rejects the simultaneous original strong orientations by the exact sum over every full genuine word after deleting only a,2,c, not by a conditional cap-specific choice of price. It is valid with arbitrary actual C and requires only actual inc(c)≤9. The complete independently reconstructed analytic proof follows.
+
+#### 1. Exact actual model and original partition
+
+Actual minima a,b incomparable; B={0,1,2,3,4} above b, incomparable to a, with precisely two arms 0<1<4 and 2<3<4 and no extra cross-arm comparabilities below top. All other names C follow a,b; none lies below B. Selected c is actual C-minimum with D(c)={a,b} and c incomparable all five B names. Arbitrary actual C order and all compatible B-to-C edges remain. Only numerical guard used is inc(c)≤9. This includes every original task guard, including two possible actual zero names: the second zero remains an ordinary retained C label. No assumption involving the actual 1/3 strong direction, other q0 directions, width, or other B incomparability degrees is needed.
+
+Delete only a,2,c and restrict each true linear extension to z of the induced residual poset. Its remaining names are b,0,1,3,4 and C\{c}; b necessarily first. For a fixed true z, let u be its subword on C\{c}, |u|=L−1. Slots s=1,...,L are gaps of u after b; s=L terminal (L=1 allowed). Let q be first actual successor index of c in u, or L if none. Since c is a genuine minimum of C, all q−1 earlier u letters are truly incomparable to c; with all five B names this gives q≤5. Let M be similarly the first successor index of 2 in u (or L); let B2=min(M,s3). Restoring 2 in exactly one actual gap of z after b and before 3 and u_M is equivalent to slots up through B2 with genuine within-slot orders. Restoring c in an actual gap after b before u_q of the resulting word is equivalent to slots up through q, with arbitrary interleave among B names. These restorations preserve every real relation of deleted 2,c except a<c not yet restored. Restoring a before the first actual C label gives exactly n+2 positions, where n is the number of B labels preceding that first C label. There are n+1 legal holes after b and also the hole before b; no additional position is possible because all C follow a. No multiplicity is lost or doubled: each full extension identifies its unique z and its unique successive gaps for 2,c,a. This remains true when q=M=L terminal and u is empty. In particular a second zero or any other actual C support has not been erased. Each fiber is nonempty by the immediate-after-b placements of 2 then c, then a before b.
+
+Use S_xy=1 for x before y, −2 otherwise. If W=n+2, exact sum of S_a0 over W positions is A=3(r0+1)−2W if 0 precedes first C (r0 its true B rank), and A=W otherwise. Hence for a fixed restored 2,c, exact total over a is T=A+W(ε02+ε3c).
+
+If 0<2 in that B word, 0 is first B by the actual two-arm structure. Then A=6−2W even if 0 is after first C (in that case n=0,W=2). Thus T=6 for 3<c and T=−3n for c<3. If 2<0, then A≤W, so T≤0 for 3<c and T≤−3W for c<3. When 0<3 in z and 2<0, 2 is first B, 0 second; when 0 precedes first C, exact A=9−2W. These formulas use actual a restoration, not a uniform independent sign or reweighted reference.
+
+Every fiber includes legal 2 immediately after b, then c immediately after b (before 2), with n=0, T=−6. If 3<0 in z or B2<s0, all restored 2 precede 0. If s3>q, every restored c precedes 3. In either situation no term can be positive and the displayed term is strictly negative. Thus only need 0<3 in z and 1≤s0≤B2≤s3≤q≤5.
+
+#### 2. Unified exact gap capacities
+
+There are two possible retained B words now: 0134 and 0314. Let D be #retained B before 3 (respectively 2 and1), E #retained B after 3 and in slots ≤q, hence D+E≤3. Put X=s3+D, R=q−s3+1+E≤9−X. For every actual placement of 2, precisely X+1 c gaps precede 3: the s3−1 earlier u letters, D+1 restored B names already before3, and one additional gap. Precisely R c gaps follow 3: the q−s3 u letters through u_(q−1), E eligible B names, and one gap. No endpoint is double counted because these sets split gaps at the ACTUAL retained label 3. Terminal u_q sentinel when q=L gives the same counts. The restored 2 always precedes 3, so these capacities are independent of its placement.
+
+Exactly s0 placements of 2 precede 0, one in each slot 1,...,s0, because 0 is first retained B. The # placements following 0 is at most X−s0. For D=1 this is B2−s0+1≤s3−s0+1. For D=2, if B2<s1, the first insertion interval has B2−s0+1 gaps and the second is empty; if B2≥s1, the two true positions of slot s1 (before/after retained 1) are distinct and the two intervals together have B2−s0+2 gaps. Thus common upper is B2−s0+2≤s3−s0+2. An empty second interval must not be bounded by a negative formal length; this explicit split establishes the common upper.
+
+Split the actual sum as N+P from 2<0 and 0<2. The same original J remains throughout.
+
+#### 3. Case s0≥2
+
+No retained B is in slot1. Among the s0 negative 2 placements, s0−1 in slots ≥2 have n=0 for all c gaps, T=−6 on X+1 early gaps and zero on R late gaps. For the one placement of 2 in slot1, the two slot1 c gaps (n=0,1) give −6,−9. The remaining X−1 early c gaps give −9, all late gaps zero. Therefore exactly
+
+ N=−6(s0−1)(X+1)−9X−6.
+
+All positive 2 placements occur in slots ≥2, so n=0, their only nonzero terms are +6 per late gap. Consequently P≤6(X−s0)R≤6(X−s0)(9−X), since X−s0≥D≥1. The combined bound decreases with s0 at rate −60, so s0=2 maximizes it and
+
+ Phi ≤ −6X²+51X−120 = −6(X−17/4)²−93/8 <0.
+
+This validates all real X, not a finite cap check.
+
+#### 4. Case s0=s3=1
+
+There is exactly one negative 2 placement (before0), and D positive placements (in actual gaps between 0, possibly 1, and3). On every positive placement, 3 has B rank D+2 in slot1, so early c gaps n=0,...,D+1 sum −3 binom(D+2,2). Late c gaps each +6. Thus P=D[6R−3 binom(D+2,2)].
+
+For negative 2 placement, early n=0,1 give −6,−9; n=2,...,D+1 give −3−6n because 0 has rank2 before first C. Total is −30 for D=1 and −51 for D=2. For every late gap n≥D+2 since 3 is in slot1; using the exact A=9−2W gives T=9−3W≤−3(D+1). Therefore
+ D=1: Phi≤6R−9−30−6R=−39;
+ D=2: Phi≤12R−36−51−9R=3R−87≤−69 because R=q+E≤6.
+These two D choices are the literal two retained B words, not native cap profiles. This also includes L=1 (all B and c are in terminal slot1).
+
+#### 5. Case s0=1, s3≥2
+
+Let m be #retained B in slot1. Since 0 initial and 3 later, 1≤m≤D≤2 and X≥m+2. Unique negative 2 placement sits before0 in slot1. The m+2 initial c gaps have n=0,...,m+1, scores −6,−9, then −3−6n. Their sum is −(3m²+12m+15). All other early gaps, count X−m−1≥1, have n=m+1, score −9−6m. All R late gaps score −3m. Hence exactly
+ N=−(3m²+12m+15)−(9+6m)(X−m−1)−3mR<0.
+
+For any positive 2 placement, the #restored B in slot1 is k=m or m+1. Its total over c is exactly
+ C(k)=6R−3k(k+1)/2−3k(X−k).
+Indeed k+1 initial gaps n=0,...,k, X−k other early gaps n=k, and R late gaps at +6. Direct subtraction C(m+1)−C(m)=−3(X−m)<0. Thus each contribution ≤U=C(m). If U≤0, strict N alone suffices. Otherwise at most X−1 positive 2 placements gives Phi≤N+(X−1)U. The coefficient of R in this expression is 6(X−1)−3m>0 because X≥m+2. Substituting R≤9−X therefore increases it regardless of individual signs.
+
+For m=1, the resulting bound is
+ (−12X−27)+(X−1)(54−9X)
+ =−9X²+51X−81=−9(X−17/6)²−35/4<0.
+For m=2, it is
+ (−15X−42)+(X−1)(57−12X)
+ =−12X²+54X−99=−12(X−9/4)²−153/4<0.
+All constants independently expanded and checked. These are unified continuous quadratic estimates, only two possible actual initial retained counts (1 or2). No sign table is bearing.
+
+#### 6. Verdict and scope
+
+All actual reduced words belong to exactly one of the above guards, together with the immediate-negative guards in §1. Every original fiber has strict negative fixed price, so the sum over all genuine full extensions is strictly negative. This contradicts simultaneous strong a→0,0→2,3→c in the full actual original family. All actual original weights restored exactly. The auxiliary example in the external answer of positive frozen full-C word is not needed for the theorem or proof grade and no claim about its numeric value is required.
+
+The original source scope was independently confirmed: all 12 original slot4 merged obligations, 72 physical memberships, fixed active J as above, exact actual tag47 graph and real zero c. The proof's true family is broader than their source guards and keeps any second zero or arbitrary additional C names as actual retained labels, so the original complete OR is directly included. This qualifies for strict analytic C-grade rather than a finite table under the project's stated proof-grade standard. The full source join and mathematical acceptance are complete. Net +12, cumulative selected-slot 83/83.
