@@ -1138,3 +1138,42 @@ All other true words for fixed i→j→p already H<=2/3 by gq/gr/1755. Every rem
 
 Hence in actual ordinal-separated D9 W6, at least five permanently pure roots force a balanced pair: if all six pure gp; if a fixed same-side group >=4 gq; otherwise exactly 3+2+1 after assigning permanent centers once, this gu. No center-existence assumption; bad words of all kinds retained. Not all p1-mixed or all W6. In particular does not automatically handle 3+1+2 mixed (would have two mixed factors in signed polynomial) or 2+2+2. ℓ4,r0 is excluded for M by its genuine opposite omission; if it is in fact permanent pure-left, four-root subgroup gq applies instead. No old grade/count change by this note.
 
+
+
+## Partial neutral gateway, ≥2 genuine support minima: cross-degree complement through Δ13
+
+Companion to signed golden support-layer note and exact partial neutral tilt. Actual partial fork module with unique neutral w, U size m≥1, V size n≥1, x,y,u,z as before; C_w=V\U_Q(w) is actual singleton {v0}; S=U_Q(w)=V\{v0}. r≥2 actual S minima incomparable to v0. All names actual and full exterior module common if not whole poset. This result is conditional on that real support geometry, not a general D13 claim. r=1 with additional S minima above v0 remains open except previously signed guards.
+
+## True same-predecessor large parameter and small opposite support
+
+Any of the r designated S minima s has exact strict lower set inside module {x,y,z,w}; no U cross and v0 incomparable. They have the same genuine exterior lower set. Their known incomparable names include u, all U (m), v0, and the other r−1 such minima, for total m+r+1. Thus each has at most Δ−m−r−1 remaining incomparable names. For any two, their exclusive upper successor sets are incomparable to the other, so sizes each ≤Δ−m−r−1. If m+r≥Δ−2 then each exclusive upper set ≤1 and signed general full-poset rotation same-predecessor lemma 1205ai (apply both directions) gives a fixed balanced pair. No extra upper support guard required. Independently all actual exclusive upper successors of these minima are among remaining S\{the r names}, at most n−1−r (all other module comparabilities fixed; exterior identical). Thus n≤r+2 also implies balanced pair by same signed lemma, regardless Δ. This includes n≤4 automatically when r≥2. r counts actual S minima incomparable v0 only; S minima above v0 are not bundled into equal-lower group.
+
+## Continuous small-m/large-n complement, no Δ premise
+
+Suppose instead n≥5 and m≤8. The exact signed partial formulas:
+M=m/(n+2), R=(n+1)/(m+1), H0=8+3(M+R), K=5+3M+2R, κ=K/H0≥5/8.
+q=P_Q(w first), e=(1−q)/q, A=M+q(1+M), C'=q(1+R), T=q(1−R).
+Last simplification T=q(1−R) follows p[m/(n+1)−n/(m+1)]=(m(m+1)−n(n+1))/((m+1)(m+n+1))=(m−n)/(m+1)=1−R. Original P denominator Z=8+3(A+R)+2C'=H0+qK.
+P(x<y)≤1/2 and absence of balance implies C'<2, hence R<1+2e. Original δ=P(w<z)=qK/Z<2/3 universally; absent balance forces δ<1/3 ⇒ q< H0/(2K), e>2κ−1. Current actual C_w singleton, prior affine w-v0 path: if initial P(w<v0)≤2/3 then fixed rank path already closes; so residual requires (1+κ)/(1+κ+e)>2/3 ⇒ e<(1+κ)/2<1. No assumption that induced V law uniform in original P; every formula from same true original fork/partial tilt.
+
+Define strong-threshold prices S+=3 numerator(u<z)−2Z and S_-=3 numerator(z<u)−2Z. From signed genuine fork formula with D=E number u-before-z positive-slot placements, 2D−C'=T,
+S+=−4+3A−6R+3T−C'=−4+3M−6R+q(5+3M−4R).
+S_-=−4−6A+3R−3T−C'=−4−6M+3R−q(10+6M−2R).
+When both ≤0, actual u,z balanced.
+
+For n≥5,m≤8, M≤8/7,R≥2/3. If bracket 5+3M−4R≤0 then S+≤−4+3M−6R<0 directly. Otherwise use q<H0/(2K). Since H0=K+3+R and bracket K−6R, obtain
+S+ < (9/2)M−(15/2)R−3R(3+R)/K.
+This bound increases in M (linear increases and negative quotient magnitude decreases); decreases in R (linear decreases and R(3+R)/(5+3M+2R) increases, positive derivative numerator 3(5+3M)+2(5+3M)R+2R²). At M=8/7,R=2/3, K=205/21 and upper =1/7−154/205<0. Thus u<z not strong.
+
+For reverse, multiply by 1+e>0 to get exactly
+(1+e) S_-=−14−12M−4e−6Me+(5+3e)R
+<−9+9e+6e²−6M(2+e)
+using true R<1+2e. Need control e. κ increases M (derivative numerator3(H0−K)>0). At M=8/7, κ decreases R (derivative sign1−3M<0), so actual κ≤κ(8/7,2/3)=205/282. Thus e<487/564. If m=1,n≥5 then R=(n+1)/2≥3 contradicts R<1+2e<3. Otherwise m≥2, R<3⇒n+2<3m+4, so M>m/(3m+4)≥1/5. Replace M by1/5; polynomial in e increasing for e≥0, so
+(1+e) S_- < −9+9·487/564+6(487/564)²−(6/5)(2+487/564)
+= −304350/1590480 <0.
+Hence z<u not strong either. Both actual thresholds satisfied and u,z balanced. This is a continuous parameter inequality, no finite shape scan.
+
+Combining: for Δ≤13 and r≥2, if m+r≥Δ−2 use same predecessor pair; otherwise integer m+r≤Δ−3≤10 ⇒ m≤8. If n≤r+2 use small opposite support near-twin; else n≥r+3≥5, use continuous proof. All actual partial-neutral singleton incomparable with r≥2 are therefore closed for Δ≤13. This subsumes D9–11. If r=1 and S unique actual minimum, previous signed golden support layer all-Δ theorem closes; r=1 with other S minima above v0 is not handled here. Non-singleton C_w and larger Δ residuals also separate.
+
+An earlier narrower small-m calculation (M≤4/5,R≥4/5 ⇒ κ≤45/64,e<109/128) yields reverse bound −33330/81920<0 at M=1/5, confirming D9 alternate proof. The stronger n≥5 version above is the preferred unified analytic condition; no isolated small integer profile checking.
+
