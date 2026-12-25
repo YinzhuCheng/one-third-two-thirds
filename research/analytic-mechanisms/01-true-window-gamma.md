@@ -170,3 +170,19 @@ Z^σ=∑_j T_j e_{σ(j)}, e_0=0。
 **弱化凸性。** 只需 f 沿每一实际层允许的交换方向 e_i−e_k（含 e_0=0）凸。固定所有其余层和质量 t，一层内两份正权 d_i,d_k 合并为一份，按 d_i/(d_i+d_k) 的概率放到 i、其余放 k。此保持期望，且沿该传输线凸，故期望不减；逐次合并终至完整层，所得目的概率仍为原 d_i。逐层条件期望再积分得同一固定 π。沿方向凹时所有不等式反向，给抽象精确最小值。因而 Hessian 不需半正定，只需允许的轴/差方向二阶导非负；例如 x²+y²−4xy 的 Hessian 不定仍满足。若 f=φ(w·Z)，φ 凸且非减，最大分配直接选每层最大正 w（不需要遍历），也适合指数矩。
 
 这些是抽象容量形状上的精确极值，真实偏序可能还有不可放松的额外结构约束。用它控制原分数时仍须证明被优化函数满足上述实际传输凸性，并且每个负项只能支付一次。
+
+## 真多齐次 prefix 矩与 support-token 单调耦合
+
+实际独立 Gamma gaps $G_i\sim\Gamma(\alpha_i,1)$，真嵌套 prefix sets $J_1\subseteq\cdots\subseteq J_k$，层 $I_j=J_j\setminus J_{j-1}$，各层总 T_j，累计 S_j，真实形状累计 A_j≤B_j。若非负真实权 $P(G)$ 在各层分别齐次 d_j（可含符号系数且耦合各层**归一**比例），固定外部后保持真实独立层总/比例中性，令 $D_j=\sum_{l\le j}d_l,R_j=\sum_{l\le j}r_l$，
+$$E[P\prod_jS_j^{r_j}]=E[P]\prod_j(A_j+D_j+R_{j-1})_{r_j},\quad R_0=0.$$
+按真归一比例改写 $P=H\prod T_j^{d_j}$，比例 H 独立所有层总，真倾斜只移位各层形状 d_j；独立中性 Beta sticks 与总 moment telescoping 即式（零层确定0按连续或删去）。每 A_j≤B_j 给统一正 moment 预算；非负各多齐次块之和同理，不能用普通次数替代。反控制 $G\sim\Gamma(1),P=(G-1/2)^2\ge0$ 总次数2，却 $EPG/EP=17/5>3$。所以任意非负非齐次不获相同界。原真 raw 因子付款需 own reserve、同一 P、不重复，非逐点连续长度截断。
+
+真实窗口权 $W=\prod_h L_h^{w_h}$，$L_h=\sum_{i\in I_h}G_i$、整数 w_h 为真实独立恢复数；正展开为各因子 w_h 个 labelled tokens，各取一个实际支持 gap，权正比 $\prod(\alpha_i)_{\nu_i}$（含展开系数）；条件 allocation 的 Gamma 形状 $\alpha_i+\nu_i$。先删所有确定零 base gap，带正指数窗剩支持空则真 chart weight0。取真实 allocation posterior，独立基础 Gammas 及每 token 一个 Exp(1)，同一 base 与 token 分别放原分配、每因子 earliest supported gap、latest supported gap；总长度逐样本一致，所有真实 cumulative prefixes/normalized fractions 同时被最早/最晚夹住。故已证 coordinatewise 单调的实际函数可夹逼，不能默认任意 score 单调。零 shape 若保留作外包络，非真实正分量。
+
+任意实际 subset J，$l_J=\sum_{I_h\subseteq J}w_h,u_J=\sum_{I_h\cap J\ne\varnothing}w_h$（有效正 shape support），则真实总量在 Gamma$(A_J+l_J)$ 与 Gamma$(A_J+u_J)$ 随机夹逼。两不交 J,K，A_J+A_K>0，真条件 allocation 独立两组，故比值
+$$\mathrm{Beta}(A_J+l_J,A_K+u_K)\preceq_{st}T_J/(T_J+T_K)\preceq_{st}\mathrm{Beta}(A_J+u_J,A_K+l_K).$$
+零一端按真实确定值；不把正支持外的人工移位当正混合。极端兼容因每 token 可优先选 J，否则只在被迫全 K 时入 K（反向对偶）。固定真实同前驱 heads 窗 $T_J,T_J+T_K$，所有真实窗完整恢复权下短→长斜差≤$(A_K+u_K)/(A_J+l_J+A_K+u_K)$；若 $2(A_K+u_K)\le A_J+l_J$ 且每真外图守卫覆盖（或同原权另支付），此固定原 pair 平衡。短身份可换但绝对界须统一，不据词挑 pair。
+
+若实际因子本为 nested prefixes $\prod S_j^{w_j}$，$W_j=\sum_{l\le j}w_l$，比原矩相消得
+$$E_W\prod S_j^{r_j}=\prod_j\frac{(A_j+W_j)_{R_j}}{(A_j+W_{j-1})_{R_{j-1}}},\quad(A_j+W_j)_r\le E_WS_j^r\le(A_j+W_k)_r.$$
+单前缀上界因后续比值随 A_l 增而减、可用 A_j 端 telescoping。保留实际正恢复条件和固定原比较，不增加源等级。
