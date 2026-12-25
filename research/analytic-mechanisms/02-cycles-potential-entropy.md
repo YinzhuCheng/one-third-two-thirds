@@ -3533,3 +3533,175 @@ E true chain x1<...<x5<z1<z2<z3<y1, with endpoint sentinels x0=0,y2=1. Add six a
 Condition on full actual E chain coordinates, true exterior marginal includes ALL six factors. All actual factors contain C=[x5,y1]; for any nested pair mismatch region disjoint C, rank h=|l_i−l_j|+|r_i−r_j| because chain orders true. ou capture gives d²≤h(h+1)/[(h+4)(h+5)] with c=0 (no additional exact C factor). Every comparable pair except chain's two extreme profiles has h≤3 ⇒ d²≤12/56=3/14<(7/15)^2. Extreme pair h4 gives d²≤20/72=5/18<(8/15)^2. Ordinary a=7/15, exceptional b=8/15, a+b=1. Conservative ordinary far graph is star centered B plus one edge between its two leaves (triangle), while augmented far graph deleting that single rank-exception edge is star, forest. The theorem certifies balanced pair among actual six K labels using actual rank support. No assertion actual extreme RMS exceeds .5; the conservative cap may overestimate it. Some simpler actual pairs may also be certifiable. This is genuine structural example beyond forest of ordinary certificates, not D9 or universal degree result.
 
 Independent audit: the ordered forest quartet cases and P6 matching quartets hold for any fixed total order. The weighted bound is maximal when endpoint has b1, since the two alternatives differ by nonnegative expressions. Example true rank h=3 gives 3/14<(7/15)^2, h=4 gives5/18<(8/15)^2, and actual containment far star plus exceptional edge is a conservative graph. Not a general D9 theorem.
+
+
+## NEON-1-002 PARTIAL: five actual private-slack capacity guards by exact weighted AM-GM
+
+Root and independent review accept these five conditional bounds. Assume actual fixed antichain B of size6, private row slack≤3, true common intersection of all its support windows, AND the already established genuine rank-gap capacity1 and true no-balance omission intersection thresholds (n1≤4,n2≤2,n3≤1, no n≥4) on every original chart. In particular, grouped non-unit physical gaps or arbitrary spectators must not be assumed to inherit capacity1 without its antecedent proof. Original strong total orientation fixed globally; the algebraic dual constants may vary with a chart only to bound the same scalar C controlling that one fixed path. No blanket w6 or D9 claim. The following five algebraic certificates are exact. No source-grade increment.
+
+2. General Reduction: Exact Weighted AM-GM Primal-Dual Method and Dominance Lemmas
+
+Assume for contradiction that B has no balanced pair. Then the strong orientation x_1 -> x_2 -> ... -> x_6 (P(x < y) > 2/3) is transitive and total, and the strong path requires sum_{i=1}^5 m(x_i, x_{i+1}) > 5/3. On any conditioning chart (fixing the relative order of L union U), let W_0 > 0 be the common window length, g_1, g_2, g_3 >= 0 the first three lower rank gaps above the common window, and h_1, h_2, h_3 >= 0 the first three upper rank gaps below the common window. By the accepted omission-intersection thresholds, on every chart the nested omission sets M_1^L >= M_2^L >= M_3^L and M_1^U >= M_2^U >= M_3^U satisfy n_1 <= 4, n_2 <= 2, n_3 <= 1, and n_j = 0 for j >= 4 on each side (where n_j = |M_j|).
+
+For each x in B, let d_L(x) = |{j in {1,2,3} : x in M_j^L}| and d_U(x) = |{k in {1,2,3} : x in M_k^U}|. By scale invariance, normalize W_0 = 1. Then the window width of x is
+  w_x = 1 + sum_{j=1}^{d_L(x)} g_j + sum_{k=1}^{d_U(x)} h_k,
+the total excess ratio is
+  C = sum_{x in B} (1 - 1/w_x),
+and the Mechanism A rank-gap capacity functionals are
+  S_j^L = g_j * sum_{x in B : d_L(x) < j} (1/w_x),   j = 1, 2, 3,
+  S_k^U = h_k * sum_{x in B : d_U(x) < k} (1/w_x),   k = 1, 2, 3.
+Mechanism A guarantees E[S_j^L | chart] <= 1 and E[S_k^U | chart] <= 1. Consequently, if for a given chart there exist constants M < 5/3 and a_j >= 0, b_k >= 0 such that the pointwise inequality
+  C <= M + sum_j a_j (S_j^L - 1) + sum_k b_k (S_k^U - 1)
+holds for all g_j, h_k >= 0, then taking conditional expectation yields E[C | chart] <= M < 5/3. If this holds uniformly across all charts, then sum_{i=1}^5 m(x_i, x_{i+1}) <= E[C] <= M < 5/3, a contradiction.
+
+Lemma 1 (Pointwise Monotonicity in Omission Depths).
+For any fixed nonnegative weights a_j >= 0, b_k >= 0 and any g_j, h_k >= 0, the Lagrangian L_0 = C - sum_j a_j S_j^L - sum_k b_k S_k^U is nondecreasing in each d_L(x) and each d_U(x).
+Proof: Increasing d_L(x) by 1 increases w_x (by a nonnegative gap), which increases 1 - 1/w_x in C, decreases 1/w_x in every S_{j'}^L and S_k^U where x remains summed, and removes x from the sum for S_{d_L(x)+1}^L. Hence C increases and every S_j^L, S_k^U decreases. By symmetry the same holds for d_U(x). QED.
+
+Lemma 2 (Convex Un-Overlapping Dominance).
+Suppose x in M_1^L intersect M_1^U (so d_L(x) >= 1, d_U(x) >= 1) and y in B \ (M_1^L union M_1^U) (so d_L(y) = d_U(y) = 0). Moving the upper omission depth d_U(x) from x to y (setting d_U'(x) = 0, d_U'(y) = d_U(x)) weakly increases C and decreases every S_j^L and S_k^U (for all g_j, h_k >= 0).
+Proof: Let G = sum_{j=1}^{d_L(x)} g_j >= 0 and H = sum_{k=1}^{d_U(x)} h_k >= 0. Before the move, (w_x, w_y) = (1 + G + H, 1); after the move, (w_x', w_y') = (1 + G, 1 + H). Since
+  1/(1 + G + H) + 1 - 1/(1 + G) - 1/(1 + H) = G*H*(2 + G + H) / ((1 + G)*(1 + H)*(1 + G + H)) >= 0,
+the sum 1/w_x + 1/w_y decreases, so C = 6 - sum 1/w_z increases. For S_j^L: if j <= d_L(x), only y enters the sum {z : d_L(z) < j}, and 1/w_y drops from 1 to 1/(1 + H); if j > d_L(x), both x and y enter the sum, and 1/w_x + 1/w_y decreases by the identity above. By symmetry, every S_k^U also decreases. QED.
+
+In particular, whenever |M_1^L| + |M_1^U| <= 6, repeated application of Lemma 2 eliminates all overlaps onto uncovered elements (0, 0), so any chart is pointwise dominated in C - sum a_j S_j^L - sum b_k S_k^U by a disjoint chart with the same (n_j^L, n_k^U).
+
+3. Complete Proof of Conditional theorem 1 (one-sided actual capacity)
+
+Under the accepted capacity and intersection antecedents, let B be a 6-element antichain in a finite poset P with private row slack r <= 3 and U = empty (or symmetrically L = empty). Then B contains a balanced pair.
+
+Proof: Since U = empty, L < U holds vacuously and d_U(x) = 0 for all x in B. On every chart, (n_1^L, n_2^L, n_3^L) <= (4, 2, 1), so the sorted depth vector (d_L(x))_{x in B} is componentwise bounded by (3, 2, 1, 1, 0, 0). By Lemma 1, it suffices to prove the pointwise dual inequality for the maximal profile (3, 2, 1, 1, 0, 0).
+Define normalized inverse widths u_j = 1 / (1 + g_1 + ... + g_j) for j = 1, 2, 3, so 1 >= u_1 >= u_2 >= u_3 > 0 and g_1 = 1/u_1 - 1, g_2 = 1/u_2 - 1/u_1, g_3 = 1/u_3 - 1/u_2. Then:
+  C = 4 - 2*u_1 - u_2 - u_3,
+  S_1 = 2*(1/u_1 - 1),
+  S_2 = (1/u_2 - 1/u_1)*(2 + 2*u_1),
+  S_3 = (1/u_3 - 1/u_2)*(2 + 2*u_1 + u_2).
+Choose the positive chart-fixed weights (a_1, a_2, a_3) = (431/576, 95/576, 35/576) and M = 13/8. Set the positive rescaled variables
+  x_1 = (3/2)*u_1,   x_2 = (9/5)*u_2,   x_3 = (72/35)*u_3.
+Direct algebraic expansion gives the exact identity
+  72 * (13/8 + (431/576)*(S_1 - 1) + (95/576)*(S_2 - 1) + (35/576)*(S_3 - 1) - C)
+  = 96*x_1 + 12*(x_1/x_3) + 18*(x_1/x_2) + 40*x_2 + 5*(x_2/x_3) + 35*x_3 + 18/x_3 + 27/x_2 + 126/x_1 - 377.
+All 9 monomial coefficients are strictly positive integers summing to 96 + 12 + 18 + 40 + 5 + 35 + 18 + 27 + 126 = 377. The weighted net exponents are:
+  for x_1: 96 + 12 + 18 - 126 = 0;
+  for x_2: -18 + 40 + 5 - 27 = 0;
+  for x_3: -12 - 5 + 35 - 18 = 0.
+By the weighted AM-GM inequality, the sum of the 9 positive terms is at least 377 * (x_1^0 * x_2^0 * x_3^0)^(1/377) = 377. Hence
+  C <= 13/8 + (431/576)*(S_1 - 1) + (95/576)*(S_2 - 1) + (35/576)*(S_3 - 1)
+pointwise for all g_1, g_2, g_3 >= 0. Taking conditional expectation gives E[C | chart] <= 13/8 = 1.625 < 5/3 on every chart, contradicting sum_{i=1}^5 m(x_i, x_{i+1}) > 5/3. QED.
+
+4. Complete Proof of Conditional theorem 2 (asymmetric two-sided)
+
+Under those same antecedents, let B be a 6-element antichain in a finite poset P satisfying L < U, r <= 3, max_{z in L} |M(z)| <= 3, and max_{u in U} |M(u)| <= 1 (or symmetrically (1, 3)). Then B contains a balanced pair.
+
+Proof: On every chart, (n_1^L, n_2^L, n_3^L) <= (3, 2, 1) and (n_1^U, n_2^U, n_3^U) <= (1, 1, 1). Since |M_1^L| + |M_1^U| <= 3 + 1 = 4 <= 6, Lemmas 1 and 2 imply that every chart is pointwise dominated by the disjoint configuration with lower depths (3, 2, 1, 0, 0, 0) and upper depths (0, 0, 0, 0, 0, 3).
+Set u_j = 1 / (1 + g_1 + ... + g_j) for j = 1, 2, 3 and v_3 = 1 / (1 + h_1 + h_2 + h_3). Notice that S_1^U + S_2^U + S_3^U = (h_1 + h_2 + h_3)*(2 + u_1 + u_2 + u_3) = (1/v_3 - 1)*(2 + u_1 + u_2 + u_3), while
+  C = (1 - u_1) + (1 - u_2) + (1 - u_3) + (1 - v_3),
+  S_1^L = (1/u_1 - 1)*(2 + v_3),
+  S_2^L = (1/u_2 - 1/u_1)*(2 + u_1 + v_3),
+  S_3^L = (1/u_3 - 1/u_2)*(2 + u_1 + u_2 + v_3).
+Choose positive weights (a_1, a_2, a_3) = (8921/16392, 14201/65568, 143/2049), b_1 = b_2 = b_3 = 335/4098, and M = 53591/32784 < 5/3 (since 3*53591 = 160773 < 163920 = 5*32784). Set the positive rescaled variables
+  x_1 = (4/3)*u_1,   x_2 = (8/5)*u_2,   x_3 = 2*u_3,   y_3 = 2*v_3.
+Exact algebraic expansion yields
+  32784 * (M + a_1*(S_1^L - 1) + a_2*(S_2^L - 1) + a_3*(S_3^L - 1) + b_1*(S_1^U + S_2^U + S_3^U - 3) - C)
+  = 22578*x_1 + 4020*(x_1/y_3) + 3432*(x_1/x_3) + 5775*(x_1/x_2)
+    + 18815*x_2 + 3350*(x_2/y_3) + 2860*(x_2/x_3)
+    + 15052*x_3 + 2680*(x_3/y_3) + 7471*y_3
+    + 10720/y_3 + 2288*(y_3/x_3) + 9152/x_3 + 3850*(y_3/x_2) + 15400/x_2 + 7161*(y_3/x_1) + 28644/x_1 - 163248.
+All 17 monomial coefficients are positive integers summing to 163248, and every variable has weighted net exponent 0:
+  x_1: 22578 + 4020 + 3432 + 5775 - 7161 - 28644 = 0;
+  x_2: -5775 + 18815 + 3350 + 2860 - 3850 - 15400 = 0;
+  x_3: -3432 - 2860 + 15052 + 2680 - 2288 - 9152 = 0;
+  y_3: -4020 - 3350 - 2680 + 7471 - 10720 + 2288 + 3850 + 7161 = 0.
+By weighted AM-GM, the expression is nonnegative pointwise. Taking conditional expectation gives E[C | chart] <= 53591/32784 < 5/3 on every chart, a contradiction. QED.
+
+5. Complete Proof of Conditional theorem 3 (small-omission two-sided)
+
+Under those same antecedents, let B be a 6-element antichain in a finite poset P satisfying L < U, r <= 3, and max_{z in L union U} |M(z)| <= 2. Then B contains a balanced pair if any of the following holds:
+(3a) Every x in B omits at most 2 supports in U (or symmetrically in L).
+(3b) No two distinct supports in U omit the same 2-element subset of B (or symmetrically in L).
+(3c) On every positive-measure chart, M_1^L intersect M_1^U != empty.
+
+Proof of (3a): On every chart, (n_1^L, n_2^L, n_3^L) <= (2, 2, 1) and (n_1^U, n_2^U, n_3^U) <= (2, 2, 0). Since |M_1^L| + |M_1^U| <= 4 <= 6, Lemmas 1 and 2 reduce to the disjoint profile d_L = (3, 2, 0, 0, 0, 0), d_U = (0, 0, 0, 0, 2, 2). Set u_2 = 1/(1 + g_1 + g_2), u_3 = 1/(1 + g_1 + g_2 + g_3), v_2 = 1/(1 + h_1 + h_2). Then
+  C = (1 - u_2) + (1 - u_3) + 2*(1 - v_2),
+  S_1^L + S_2^L = (1/u_2 - 1)*(2 + 2*v_2),
+  S_3^L = (1/u_3 - 1/u_2)*(2 + u_2 + 2*v_2),
+  S_1^U + S_2^U = (1/v_2 - 1)*(2 + u_2 + u_3).
+Choose a_1 = a_2 = 85/344, a_3 = 25/344, b_1 = b_2 = 14/43, M = 283/172 < 5/3 (3*283 = 849 < 860 = 5*172), and rescaled variables x_2 = (3/2)*u_2, x_3 = 2*u_3, y_2 = (3/2)*v_2. Direct expansion gives
+  258 * (M + a_1*(S_1^L + S_2^L - 2) + a_3*(S_3^L - 1) + b_1*(S_1^U + S_2^U - 2) - C)
+  = 116*x_2 + 84*(x_2/y_2) + 25*(x_2/x_3) + 87*x_3 + 63*(x_3/y_2) + 259*y_2
+    + 252/y_2 + 50*(y_2/x_3) + 75/x_3 + 90*(y_2/x_2) + 135/x_2 - 1236.
+The 11 positive integer coefficients sum to 1236, with zero net exponents:
+  x_2: 116 + 84 + 25 - 90 - 135 = 0;
+  x_3: -25 + 87 + 63 - 50 - 75 = 0;
+  y_2: -84 - 63 + 259 - 252 + 50 + 90 = 0.
+By weighted AM-GM, E[C | chart] <= 283/172 < 5/3 on every chart, contradiction.
+
+Proof of (3b): Since no two supports in U share the same 2-element omission set, n_2^U <= 1 on every chart, so (n_1^L, n_2^L, n_3^L) <= (2, 2, 1) and (n_1^U, n_2^U, n_3^U) <= (2, 1, 1). By Lemmas 1 and 2, every chart is dominated by the disjoint profile d_L = (3, 2, 0, 0, 0, 0), d_U = (0, 0, 0, 0, 1, 3). Set u_2 = 1/(1 + g_1 + g_2), u_3 = 1/(1 + g_1 + g_2 + g_3), v_1 = 1/(1 + h_1), v_3 = 1/(1 + h_1 + h_2 + h_3). Then
+  C = (1 - u_2) + (1 - u_3) + (1 - v_1) + (1 - v_3),
+  S_1^L + S_2^L = (1/u_2 - 1)*(2 + v_1 + v_3),
+  S_3^L = (1/u_3 - 1/u_2)*(2 + u_2 + v_1 + v_3),
+  S_1^U = (1/v_1 - 1)*(2 + u_2 + u_3),
+  S_2^U + S_3^U = (1/v_3 - 1/v_1)*(2 + u_2 + u_3 + v_1).
+Choose a_1 = a_2 = 22/67, a_3 = 9/134, b_1 = 22/67, b_2 = b_3 = 9/134, M = 219/134 < 5/3 (3*219 = 657 < 670 = 5*134), and rescaled variables x_2 = (6/5)*u_2, x_3 = 2*u_3, y_1 = (6/5)*v_1, y_3 = 2*v_3. Direct expansion gives
+  134 * (M + a_1*(S_1^L + S_2^L - 2) + a_3*(S_3^L - 1) + b_1*(S_1^U - 1) + b_2*(S_2^U + S_3^U - 2) - C)
+  = 75*x_2 + 15*(x_2/y_3) + 35*(x_2/y_1) + 15*(x_2/x_3) + 45*x_3 + 9*(x_3/y_3) + 21*(x_3/y_1)
+    + 75*y_1 + 15*(y_1/y_3) + 45*y_3 + 36/y_3 + 84/y_1 + 15*(y_1/x_3) + 9*(y_3/x_3) + 36/x_3
+    + 35*(y_1/x_2) + 21*(y_3/x_2) + 84/x_2 - 670.
+The 18 positive integer coefficients sum to 670, with zero net exponents:
+  x_2: 75 + 15 + 35 + 15 - 35 - 21 - 84 = 0;
+  x_3: -15 + 45 + 9 + 21 - 15 - 9 - 36 = 0;
+  y_1: -35 - 21 + 75 + 15 - 84 + 15 + 35 = 0;
+  y_3: -15 - 9 - 15 + 45 - 36 + 9 + 21 = 0.
+By weighted AM-GM, E[C | chart] <= 219/134 < 5/3 on every chart, contradiction.
+
+Proof of (3c): On any chart with |M_1^L| <= 2, |M_1^U| <= 2, and |M_1^L intersect M_1^U| >= 1, if |M_1^L intersect M_1^U| = 2, apply Lemma 2 once to move d_U of one shared element onto one of the 4 uncovered elements, reducing to |M_1^L intersect M_1^U| = 1. Next, by Lemma 1, increase the omission depths of the three active elements to the super-dominant overlap-1 pattern (d_L, d_U) = (3, 3), (3, 0), (0, 3), with the remaining three elements at (0, 0). Let G = g_1 + g_2 + g_3, H = h_1 + h_2 + h_3, u_3 = 1/(1 + G), v_3 = 1/(1 + H). Since 1 + G + H <= (1 + G)*(1 + H) = 1/(u_3*v_3), the shared element satisfies 1/w_{x_0} = 1/(1 + G + H) >= u_3*v_3. Replacing 1/w_{x_0} by the smaller quantity u_3*v_3 upper-bounds C by C_bar = 3 - u_3 - v_3 - u_3*v_3 while leaving S_1^L + S_2^L + S_3^L = (1/u_3 - 1)*(3 + v_3) and S_1^U + S_2^U + S_3^U = (1/v_3 - 1)*(3 + u_3) unchanged (as x_0 does not appear in any S_j^L or S_k^U when d_L(x_0) = d_U(x_0) = 3).
+Choose a_1 = a_2 = a_3 = b_1 = b_2 = b_3 = 3/26, M = 85/52 < 5/3 (3*85 = 255 < 260 = 5*52), and rescaled variables x = 2*u_3, y = 2*v_3. Direct expansion gives
+  52 * (M + (3/26)*(S_1^L + S_2^L + S_3^L - 3) + (3/26)*(S_1^U + S_2^U + S_3^U - 3) - C_bar)
+  = 13*x*y + 23*x + 23*y + 6*(x/y) + 6*(y/x) + 36/x + 36/y - 143.
+The 7 positive integer coefficients sum to 13 + 23 + 23 + 6 + 6 + 36 + 36 = 143, with zero net exponents:
+  x: 13 + 23 + 6 - 6 - 36 = 0;
+  y: 13 + 23 - 6 + 6 - 36 = 0.
+By weighted AM-GM, C <= C_bar <= 85/52 + (3/26)*(sum S_j^L + sum S_k^U - 6), so E[C | chart] <= 85/52 < 5/3 on every chart, contradiction. QED.
+
+
+The genuine three-layer graph for the two relaxation controls: lower omitted sets {1,2},{1,2},{1},{2,3},{3,4},{3}; upper omitted sets {5,6},{5,6},{6},{4,5},{4}. All lower elements are below all upper elements; each lower/upper side is an actual antichain; every B name has private slack3. For the abstract lower rows allocate mass to 3; 4,6 equally; 2; 4,5 equally; 5,6 equally; 4. For upper rows allocate to 1,2 equally; 3,4 equally; 5; 1,2 equally; 3. This is an admissible row allocation, not an actual induced posterior.
+
+### Independent proof and precise counter-control interpretation
+
+## 1. Fixed original comparison path and genuine conditional weights
+
+If no pair in the fixed actual antichain is balanced then every incomparable pair has a strong orientation (probability>2/3), and a three-cycle would contradict union bound for the three impossible simultaneous events. Hence one fixed original total strong order exists; do not change it by chart. For any pair in a genuine common core of conditional independent uniform windows, let alpha_i=conditional left-tail probability, beta_i=right-tail probability. The favorable event i left or j right has probability at most alpha_i+beta_j and each outcome on it contributes signed comparison at most1; on its complement i is core/right and j core/left, so all non-core/core outcomes give nonpositive sign, while core/core gives zero conditional expectation by symmetry. Thus true skew m_ij≤alpha_i+beta_j. Summing along the fixed original path gives ≤C=sum_i(alpha_i+beta_i) (with possible endpoint saving). This directly verifies the path implication used submittedly, after the original true chart averaging.
+
+Mechanism A inputs explicitly assumed in the task/answer: E[S_j^L|true chart], E[S_j^U|true chart]≤1 for the stated genuine rank-gap functional, and actual no-balance nested omission intersection cardinalities n1≤4,n2≤2,n3≤1,n_j=0 for j≥4. These are not newly proved by the answer. Scope must be inherited from their already accepted proof; in particular arbitrary spectators or grouped non-unit physical gaps cannot be assumed to retain the capacity1 unless that antecedent establishes it. Given these two inputs, all following algebra is exact. Positive dual constants may differ by chart only because they bound the single scalar C (an upper bound on the same fixed original path everywhere), not because they select different original comparisons.
+
+## 2. Monotone dominance
+
+Increasing one omission depth increases its width and hence C contribution; decreases every S summand where that name remains present and removes it from the one newly omitted index. Thus C−Σ a_j S_j−Σ b_k S_k is coordinatewise nondecreasing for nonnegative weights. Moving one upper depth from a both-tail name x to a previously uncovered name y leaves the two side depth multiplicities unchanged and changes their total inverse widths from 1/(1+G+H)+1 to 1/(1+G)+1/(1+H). Difference exactly GH(2+G+H)/[(1+G)(1+H)(1+G+H)]≥0. On lower gap j with x omitted only y contributes, decreased; if x not omitted, both contribute and total decreases. On upper gap k with original x omitted, new x instead of y contributes reciprocal 1/(1+G)≤1; otherwise both contribute and total decreases. All inequalities weak at zero lengths (external word “strict” needs GH>0; no proof relies on strict here). Thus with first-column union capacity ≤6 one can remove overlap then componentwise increase to disjoint canonical depth patterns. Such a dominating algebraic profile need not itself obey row slack3, or be physically realized; this is harmless because the target is an inequality in positive gap variables over a superset.
+
+## 3. All five AM-GM certificates checked independently
+
+For each asserted canonical depth profile, expand its C and each S (gap difference of reciprocal widths times sum of nonomitted inverse widths); substitute the stated rescaling, collect literal monomials. All listed coefficients/constant match independently. A reproducible manual check is to expand each grouped-gap term (1/u_to−1/u_from)*Σ c_j u_j, then use each u_i=x_i/scale_i; constant comes from M−number active−Σ weights plus negative reciprocal-group endpoint terms. The following compact accounting gives the exact ordered positive coefficient lists as displayed externally and verifies exponent balance; no finite cap sign or actual poset enumeration is used.
+
+* One-sided max depths (3,2,1,1,0,0): scale72, positive coeff 96,12,18,40,5,35,18,27,126, sum377 equals negative constant. Weighted coordinate exponent sums (0,0,0). M=13/8.
+* Two-sided max column (3,1): disjoint depths (3,2,1) lower and (3) upper, two untouched. scale32784, coeff 22578,4020,3432,5775,18815,3350,2860,15052,2680,7471,10720,2288,9152,3850,15400,7161,28644, sum163248 equals negative constant; each weighted net exponent zero. M=53591/32784.
+* Small-column (3a), one side private slack≤2: dominant disjoint (3,2) and (2,2), scale258, coeff 116,84,25,87,63,259,252,50,75,90,135, sum1236; weighted net exponents zero. M=283/172.
+* (3b), one fixed side no repeated actual pair omission set: n2≤1 because every actual omission set≤2 and two supports sharing two absent names would have identical set. Dominant disjoint (3,2),(3,1), scale134, coeff 75,15,35,15,45,9,21,75,15,45,36,84,15,9,36,35,21,84, sum670; net exponents zero. M=219/134.
+* (3c), actual overlap on every positive-measure chart: at most2 actual active per side; move one overlap to uncovered if overlap2, then increase to three active names with depths (3,3),(3,0),(0,3). Replace shared inverse by smaller u*v using (1+G+H)≤(1+G)(1+H). This changes no S because shared name absent from every gap sum. Dominant Cbar=3−u−v−uv. Scale52 with x=2u,y=2v gives exact 13xy+23x+23y+6x/y+6y/x+36/x+36/y−143; coeff sum143, weighted exponents zero. M=85/52.
+
+Weighted AM-GM applies on all positive inverse-width variables (zero limits by continuity where appropriate). Each M strictly <5/3 by displayed rational cross products. Conditional capacity then pays the same fixed original path via original chart averaging. All five subguards PASS within the explicit antecedent scope. The overlap guard is all-chart; discovering a single chart overlap does not close an actual poset.
+
+## 4. Genuine 17-name counter-control, exact relaxation scope
+
+The described P consists of actual L six-name antichain, actual B six-name antichain, actual U five-name antichain; all L<U, selected omitted B comparabilities by the given lists. Transitivity holds because every possible length-two chain crosses L to U already. Each B name has exactly three omitted support names; all omission columns size1 or2; any two distinct B rows share at most two omissions (distinct size3 row sets), hence any three distinct support names omit at most one common B. No actual maximum degree or width beyond B size asserted (L/U carry many incomparable names); r is private B row slack, not maximum poset degree. Every L and U order is an actual exterior chart, and one can choose positive core interval and arbitrary positive actual adjacent gaps in relative scale; the restored B windows then have positive volume. Thus the chart with first nested relevant lower omissions {1,2},{1,2},{1}, upper {5,6},{5,6},{6} is realizable with positive actual measure (open set of coordinates). Normalize core length1, ratios g1=g2=h1=h2=3/10,g3=h3=1/4; these normalized ratios fit in [0,1] by a common small physical scale and choosing all other gaps positive. Inverse widths are 20/37,5/8,1,1,5/8,20/37. Independently compute S1=S2=0.3(2+5/8+20/37)=2811/2960<1, S3=0.25(2+10/8+20/37)=561/592<1 on each side, C=34/37+3/4=247/148>5/3. All comparisons strict, hence neighboring physical ratio points preserve both properties. This proves NO pointwise nonnegative affine dual of E[S_i]≤1 alone can upper-bound C by M<5/3 on that chart. Equivalently the abstract moment constraints do not suffice even allowing a nearby positive-density test measure supported inside that open region. It does NOT establish that the original chart conditional E C exceeds5/3, nor invalidate capacity A. Approximate optimizers 1.7289 and1.3395 were not needed/proved and should not be signed.
+
+For B's relative-support relaxation, each displayed alpha/beta row sums exactly1 and its supported columns genuinely outside that support's omitted set. Recomputed all 15 pairs in hypothetical fixed order1..6. The (A,B) list in lexicographic pair order is
+ (1,0),(1,0),(1/2,1/2),(0,1),(1/2,1/2);
+ (1,0),(1,1/2),(1/2,1),(1/2,1/2);
+ (3/2,1),(1,1/2),(1/2,1/2);
+ (1/2,1/2),(1/2,1/2);
+ (0,1).
+Substitution into stated G gives respectively 1/4,1/4,1/8,1/4,1/8; 1/4,1/24,1/24,1/8;0,1/24,1/8;1/8,1/8;1/4. Any nonnegative normalized weighting of these edges is therefore ≤1/4. This is a valid simultaneous point in the abstract row allocation relaxation for the same genuine omission graph and hypothetical original order. It is NOT proved to be actual posterior relative-support allocation induced by the original P's extension law. No actual global strong order is proved; the poset is not a conjecture counterexample. A capacity theorem using additional true-posterior realizability constraints, other edge directions derived from actual probabilities, or cross-chart information could still close it. The two counter-controls show insufficiency of these specified stand-alone relaxations, not impossibility of all possible mechanisms carrying labels A/B or their stronger joint refinements.
+
+
+
+Disposition: PARTIAL. Only five sufficient structural guards and these exact two relaxation limitations. No actual nonbalanced poset, no unsupported optimum or claimed exact remaining boundary; cross-chart actual joint law/realizability remains open. No source count.
