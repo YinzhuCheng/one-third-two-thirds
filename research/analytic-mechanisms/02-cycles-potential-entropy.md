@@ -1747,3 +1747,39 @@ If A is maximum antichain and E labels have lower/upper polarity, define actual 
 
 ### Fixed comparison bridge to a conditional overlap bound
 Under these exact hypotheses and the absence of a balanced pair, the original bad mass δ=P(u<l) is strictly less than 1/9. If the entire good-word part of the same fixed p,q comparison has average signed skew at most 1/4 under its original full conditional weight, then the original signed skew is at most δ+(1−δ)/4<1/3, contradicting the forced p→q. More generally if the controlled good portion has weighted skew at most B<1/3 and the remaining original mass (including δ and any additional uncontrolled good mass η) is at most (1/3−B)/(1−B), the same fixed comparison closes. This is a conditional payment criterion, not a claim that the needed B holds automatically.
+
+
+## Global near-diagonal anchor cap and joint donor using one fixed interpolated price
+
+### Global near-diagonal anchor bad mass and true joint donor: one common interpolated price (1437na)
+Builds on root-accepted 1437mz exact actual D/U differences 1+1. Same fixed p,q throughout; no W5/native count. The key is to spend both the ORIGINAL global fixed-anchor mass bound and the original shared-weight donor moment, never choose a conditional pair or independently optimize a weight after a fiber.
+
+## The actual global setup
+In the exact mz hypothesis, let a=P(u<l) be original bad mass, hence all disjoint windows are the single fixed p-before-q orientation. Conditional on actual positive-overlap words and their complete original coordinate law, set s,t to p's left exclusive and q's right exclusive fractions. Denote by M the conditional mean m=E_good[s+t−st], J=E_good[st]. Write b=(1−a)J, the unnormalized original good joint moment. The actual GLOBAL signed p-before-q mean is a+(1−a)M (good orientation nonnegative). If no balance, mz true four-name original strong directions and six-class donor give a<1/9. This uses globally fixed p,q,l,u and the full original uniform law, no per-word threshold. An independent same-true-weight bad donor may give a≤θ b, 0≤θ≤1. The complete mz full-word injection already proves θ=1. A smaller θ requires genuine original mass ratio relative to this SAME b (not merely an upper bound on a in a different normalization). For example a true mx/mu relative ratio proved uniformly on every uniquely assigned bad image gives a≤θ b by summing original weights over disjoint images, since unused good words' st moment nonnegative. Do not assume a smaller θ without that original relative payment.
+
+## Exact global sufficient tradeoff
+Since a≤θ(1−a)J, a≤θ J/(1+θ J). With a<1/9 and M∈[0,1], the worst possible global signed mean under ONLY these two scalar caps is bounded by
+ min( M+(1−M)/9, (M+θ J)/(1+θ J) ).
+Therefore either M≤1/4 or M+(2/3)θ J≤1/3 suffices to contradict no balance; equivalently
+ M ≤ max{1/4, 1/3−(2/3)θ J}.
+The branch switches at θ J=1/8. This is the exact sufficient boundary implied by those two bad-mass caps alone (first cap strict in actual no-balance case); it is not asserted to be sharp over actual posets. If θ=0 then a=0, and obviously M≤1/3 suffices. If some positive-overlap original mass η remains uncontrolled, a separate conservative bound with its true weight may still be used: if other good words' signed mean ≤B<1/3, then global mean≤a+η+(1−a−η)B, sufficient η+(1/9)≤(1/3−B)/(1−B), with actual strict a<1/9. This directly makes the original anchor probability pay the otherwise uncontrolled true words.
+
+## One common role price for genuine component bounds
+For any SINGLE fixed λ∈[0,2/3], set C=(2+λ)/8. If the actual good coordinate law satisfies
+ E_good[s+t−st + θ λ st] ≤ C,
+then global fixed margin
+ ≤ C+(1−C)a−θ λ b
+ ≤ C+(1−C−λ)a
+ ≤ 1/3,
+with the strict no-balance contradiction (if λ<2/3 use a<1/9, at λ=2/3 use the ≤ bound). The first line can be guaranteed on every actual good word, or every true positive Gamma component with its original normalization, by the SAME λ. This permits direct average under arbitrary actual side-word and other genuine fiber weights. Do not choose λ separately per chart and then invoke average of the convex piecewise maximum from previous section. If M,J already exactly known globally, optimizing the linear interpolation in λ chooses an endpoint and yields no stronger region than the sharp two-cap union above. The relevance of a common intermediate λ is to give one uniform linear functional controlling mixed word/fiber families and allow direct weighted summation; no claim every actual family benefits from an interior λ.
+
+In any actual good Gamma word expand only the true other A-window cofactor H into positive marks, preserving the original law. Let g>0,u,v≥0 be the same component shape totals of genuine overlap G and the true disjoint left/right exclusive regions. Under normalized (G+L)(G+R) tilt in this component, good signed mean and joint fraction are
+ m=[g(u+v)+uv]/D, j=uv/D, D=(g+u)(g+v)+g.
+(Exact raw moments E[LG]=ug,E[RG]=vg,E[LR]=uv,E[G²]=g(g+1), conditional independent actual windows.) Thus sufficient uniform component inequality is
+ (6−λ)g(u+v)+(6+8θλ−λ)uv ≤ (2+λ) g(g+1).
+All zero exclusive-region cases use actual zero shape (no ghost Gamma variable); actual cofactor marks cannot enter empty support. Common positive denominator D for both scores. Each such inequality is affine in λ; one fixed λ satisfying their actual structural envelope intersection suffices globally. In scalar terms, if T=u+v, uv≤T²/4 gives the more conservative one-parameter true sufficient test
+ (6−λ)g T+(6+8θλ−λ) T²/4 ≤ (2+λ)g(g+1).
+If genuine shape lower/upper budgets g≥g*,T≤T* are known, this follows from evaluating normalized by g², using that T/g decreases when g grows, while right denominator g(g+1)/g²=1+1/g decreases (so do NOT simply substitute g* on both sides without checking monotonicity). A safe alternative is divide by g: left (6−λ)T+(6+8θλ−λ)T²/(4g) decreases with g at fixed T, while right (2+λ)(g+1) increases. Thus substituting g*,T* is valid by this monotonicity. For saturated near-diagonal pair inside maximum A with private r, true union contains at most |M_p∪M_q|+1≤r+2 base gaps, by mt's actual outer block argument. Every real other A factor contributes at most one mark inside this union, so component total g+T≤r+|A|=Δ+1. A true lower overlap shape g* therefore also gives T*≤Δ+1−g*. This is only a sufficient shape condition; no claim that the actual overlap core exists or has any arbitrary mandatory shape.
+
+Examples at θ=1, genuine shapes g4,u=v1 pass λ=2/3 exactly: condition equivalent g(g+1)≥2g(u+v)+4uv, equality20=16+4. The ordinary good mean here 9/29>1/4, so the pure global-anchor cap alone cannot certify it. The relative donor credit spends the joint fraction without losing the original bad probability. The other endpoint λ=0 requires only m≤1/4, useful when the anchor bad cap is stronger than the relative donor in a whole group. Any actual choice λ must use the same θ and the same fixed original p,q. No result for arbitrary weak-crossing multiple differences lacking mz's exact original strong anchor directions.
+
