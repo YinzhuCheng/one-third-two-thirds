@@ -176,3 +176,21 @@ E_{true}k\ge\sum_{p=0}^n\ell_p\sum_{h\ge\max(d,p-u+1)}\frac{\binom{n_L}h\binom{n
 实际 R 有 n 名，真实固定 LE π，共坐标区间 [0,T]。恢复互不比 x_j（j=1…k），实际前驱 $I_1\subseteq\cdots\subseteq I_k$ 为 R 的下理想，所有真上界共同 T，无额外未计约束。设 $r_j$ 为 $I_j$ 最后秩（空0），$d_j=n+1-r_j,d_0=n+1$。真 nested tail lengths $L_j=T-Z_{r_j}$ 的 ratios $B_j=L_j/L_{j-1}$ 独立基础 Beta$(d_j,d_{j-1}-d_j)$，ties=1。真实恢复量 $\prod L_j=T^k\prod B_j^{k-j+1}$，于是
 $$V_\pi(T)=\frac{T^{n+k}}{n!}\prod_{j=1}^k\frac{(d_j)_{k-j+1}}{(d_{j-1})_{k-j+1}}=\frac{T^{n+k}}{(n+k)!}\prod_{j=1}^k(n+k+1-r_j-j).$$
 第二式也是直接真逆序恢复：从 j=k 降至1，更严理想已恢复的点全在 $I_j$ 后，每次真实 legal gaps 恰 $n+k+1-r_j-j$，与具体位置无关，完整 LE 唯一可恢复。故阶乘消去非经验。偏置后的真实独立 ratios 形状 $d_j+k-j+1,d_{j-1}-d_j$，相邻固定 wider mark x_i 与 narrower x_(i+1) 的条件平均斜差恰 $(r_{i+1}-r_i)/(n+1-r_i+k-i)$（同上端的条件差 $1-L_{i+1}/L_i$）。若每真 π 满足 $3(r_{i+1}-r_i)\le n+1-r_i+k-i$，同对全局平衡；相邻实际秩即充分。外词按真实 V_π 加权，不按均匀 π，额外外层权需要另守卫。不根据词重选 pair，不改原等级。
+
+## 真 labelled ideal-path 的非交换 Gamma 算子、固定票与可证明的交换债
+
+实际恢复 R 的 N 个实名，固定真 exterior physical gaps，删零 gap/零体积图。基 $e_I$ 按真实 ideal lattice J(R)。对每实际 slot i 真 raise $A_i e_I=\sum_{x\in Min(R\setminus I),L_x\le i\le U_x}e_{I\cup\{x\}}$；$A_i^{N+1}=0$。实际体积恰
+$$Z(G)=\langle e_R,e^{G_mA_m}\cdots e^{G_1A_1}e_\emptyset\rangle.$$
+实际同槽 n 次 raise 恰 n 名真实合法 local word，体积 $G_i^n/n!$。真实 independent Gamma shapes α_i ⇒期待 transfer $(I-A_i)^{-\alpha_i}:=\sum_{n=0}^N(\alpha_i)_nA_i^n/n!$；独立取期望保留 ordered product。真 Dirichlet 总 T 固定时物理体积期望比 raw 乘 $T^N/(\sum\alpha_i)_N$；真实 T/外词权仍保留。理想层 projection 若实际 induced F_i⊆I⊆P_i 只删不能完成的路径，可以插；交换时不能随意插。
+
+真实固定 weighted S票 J=Σw_xy S_xy，两端都是真恢复名。加入 b 时 $c(I,b)=\sum_{y=b}w_{xy}(1_{x\in I}-2\cdot1_{x\notin I})$，每指定边在其第二**命名**端点 y 加入时记录一次（不随谁先出现当场改方向）。定义 dual number ε²=0，raise weight $1+\epsilon c(I,b)$。ordered product 的零幂恰Z，ε coefficient 恰真实全 word price ×volume；Gamma 同样变换。这是精确固定票配对，需比较 exterior label 时另加真实 boundary event，不从 ordinary Hibi 交换关系推内序。真正原 signed ratio 必以同一个原 Z 除并原外词加权，代数本身不证符号。
+
+设实际 allowed support E,F 两 slot raises $A_E,A_F$ 且无 distinct x∈E,y∈F 使 y<x。legal reverse y then x 的两名必真不比，交换 inject 到 forward x then y，故 $A_F A_E\ge A_E A_F$ entrywise。非负矩阵相邻交换推广 powers、正 exp/Gamma series。若 E/F 全交叉真不比，则 whole blocks swap bijective，Z相等；固定 score 的 aligned weights w_xy−w_yx≥0 时每 cross 比较翻价 $3(w_xy-w_yx)$，故 ε 系数非减；乘真实外围 transfer 保持（零幂差0）。若只有 no-inverse guard，新增路径的 price≥−2W ($W=\sum w$)，真实 extra volume $\Delta Z=Z_f-Z_r\ge0$，$J_f\ge J_r-2W\Delta Z$，即 augmented J+2W Z monotone；归一差≥$-(2W+J_r/Z_r)\Delta Z/Z_f$。不能从 Z 大直接称原分数大。比较两真实 cap scenarios 必实际合法，且真实中间 projection/外部事件保留注入。
+
+连续同 support 无 active boundary event 时同 A(ε)，$e^{G_2A}e^{G_1A}=e^{(G_1+G_2)A}$，Gamma powers 同理相加 α；N名各 interval support 只进/出一次，最多2N+1个 consecutive same support blocks（不是计算复杂度承诺，理想态仍指数）。正整数 α 真聚合 elementary slots，$(\alpha)_n/n!=\binom{\alpha+n-1}{n}$ 为固定实名局部词分成 α 个连续可空子词的真实 weak-composition 数，非整数只是解析 extension；实际外部比较 boundary 不能随意 merge。
+
+在上述真实相邻 cross-incomparable block 情形，固定 pair x∈E\F,y∈F\E 的唯一票，交换只在 x实际 E槽、y实际 F槽事件翻向，$J_f-J_r=3Z_{event}$（用 normalized 2p−1单位为2）；同真Z，无换外权。标记单 raise 可从有限 Duhamel 导数 $\partial_\delta e^{u(A+\delta B_x)}|_0=\int_0^u e^{(u-t)A}B_xe^{tA}dt$ 取 exact event。若 x 与自己 slot 其它 allowed names真全不比，则 $B_x^2=0$且与 rest commute，简单线性 u factor（y同理），unit Gamma +1 shape 与 prefactor α_Eα_F；缺此 guard 用 Duhamel 而不伪造 uv。所有真外事件/投影 compatibility仍需核。
+
+更保守实际 event lower：固定 x,y 互不比且与剩余真实 R0 全 cross-incomparable，R0可内部任意序，目标窗长 L_x,L_y 为独立 uniform given exterior。实际 exclusive adjacent gaps e,f，事件 x在e,y在f 的真体积 $G_eG_fV_0$，原概率 $E[V_0G_eG_f]/E[V_0 L_xL_y]$；R0 正真实 token mixture 后每实际 subset J 强制 shift ℓ_J（所有支持都在J）、可选 upper u_J（支持交J），base shape A_J。独立 e,f 的真矩下界，与 overlap covariance 精确首二矩给
+$$P_{orig}(event)\ge\frac{(\alpha_e+\ell_e)(\alpha_f+\ell_f)}{(A_{I_x}+u_{I_x})(A_{I_y}+u_{I_y})+A_{I_x\cap I_y}+u_{I_x\cap I_y}}.$$
+同 V0 权，正分母，same homogeneous normalization。若另经签真实相邻 block swap 守卫，则同真Z 的 unit S donor gain≥3倍此界；不能凭此交换非法 slots 或忘却实际与 R0 比较。此为结构代数编码及充分 capacity，不自动完成原符号证明。无等级。
