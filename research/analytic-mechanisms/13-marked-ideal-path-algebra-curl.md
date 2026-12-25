@@ -1857,3 +1857,66 @@ Using displayed α products: b_RL=.044044, b_RA=b_RB=.118664, b_LA=b_LB=.157784,
 - .044044≤β<.157784: all present edges incident to R (first RL, then RA/RB); χ2. Any edge subset span max upper−min lower at least RL .242−(−.182)=.424 (RA/B .464), >1/3−.044044<.29. Bound strict even if threshold just at next endpoint.
 - .157784≤β<1/3: graph K4 minus AB. χ3 subset must contain R,L and at least one A/B, so span≥.424 (actually .464), >2(1/3−.157784)<.352. χ2 edge subset has span≥.282 (LA/LB), >1/3−.157784<.176. No χ4 since AB not present. For edgeless subsets χ1 screen excluded. β≥1/3 not a positive allowance and cannot yield this test's useful constraint.
 Thus genuinely all threshold/subset cases fail with THESE SAME certified boxes and caps. Does not assert all old mechanisms fail or sharper Gamma boxes/caps would still fail. Example correctly demonstrates unequal-bin test as structurally distinct on actual full-law inputs.
+
+
+## Genuine common-neutral clipped private successor wings: exact mixing factor and asymmetric Beta envelope
+
+Degree-free pair-comparison theorem, applicable to nonnested C_w antichain partial-neutral support when stated actual wing guards hold. Independent of earlier fork prefix calculations. No general D13 assertion.
+
+## True support decomposition and conditional law
+
+Let a,b be actual incomparable elements of a finite poset with identical FULL strict lower sets D. Let C=U(a)∩U(b) common strict upper set, E_a=U(a)\U(b), E_b=U(b)\U(a) actual exclusive upper sets, sizes m,n. Elements in E_a∪E_b actual successors of their own head, and E_a/E_b cross-incomparable: either cross relation would imply other-head precedence by transitivity. No common upper C can precede an exclusive label. Every actual successor of an exclusive element outside its own wing is in C (any successor still belongs own head's upper set, if not exclusive then common). Let w be an actual neutral name, incomparable a,b, strictly below every exclusive wing label in both wings (vacuous for empty wing). This holds for antichain C_w arms in partial neutral fork since all exclusive head successors lie S=U(w). The theorem itself need not have fork geometry.
+
+Condition all actual coordinates outside a,b,E_a,E_b, including w, every common predecessor D and common successor C, and all other exterior names. Common lower ℓ=max coordinates of D or0; common upper U=min coordinates of C or1. Each positive-volume true chart has ℓ<U. Heads in [ℓ,U]. Their two exclusive wings have no cross inequalities, and after conditioning all other coordinates their volume factors multiply, so normalized conditional a,b laws independent with densities proportional F_a(t),F_b(t) on [ℓ,U]. F_a(t) is volume of actual E_a order polytope with all E_a coordinates above t and all other true exterior constraints fixed; analogously b. No arbitrary exterior weight equalization; original conditioned exterior law already carries product volume. All conditional inequalities averaged under SAME original law.
+
+For every exclusive wing, all actual external upper caps ≥U because exterior successors belong C. Neutral floor w is common. Extra exterior lower floors on wing members may exceed ℓ or w; retain them. Let W effective normalized neutral coordinate W=max(0,(T_w−ℓ)/(U−ℓ)), if T_w<U. If T_w≥U and some exact wing of positive size below U is present, chart has zero true volume, discard. If both wings empty, heads conditionally independent uniform [ℓ,U], pair exactly balanced regardless w. If a wing is merely arbitrary and T_w≥U, its density is constant throughout head interval (all wing coords above w), so both arbitrary wings with actual w≥U also yield uniform heads when chart feasible. Thus formula with W∈[0,1) used only on legitimate positive charts, W≤0 clipped to zero. Values on null boundary do not affect original probabilities.
+
+## Exact pure clipped wing guard
+
+For an exact wing E_a, assume every member's actual exterior predecessors other than a are in D, w, or actual dominated by w or a/D (so effective lower bound max(t,T_w,ℓ)); and every actual common upper C is above every E_a member (external upper cap exactly U for all; if C empty no external upper, sentinel1). No further actual exterior inequalities. Then its true internal order polytope volume
+F_a(t)=e(E_a)/m! · (U−max(t,T_w,ℓ))^m.
+Indeed each actual internal LE has exactly ordinary ordered simplex volume common length^m/m!. Empty wing m=0 has volume1. Arbitrary internal poset E_a allowed; same for b. Equivalent actual coordinate guard is exact same per-member effective floor and cap in every positive true exterior chart; actual graph assumptions above sufficient.
+
+Rescale heads to [0,1]. For m,n exact wings, conditional head densities proportional (1−max(t,W))^m and ^n. Put A=m+1,B=n+1,s=W/(1−W). Each is two-part mixture:
+- lower uniform [0,W], probability p_m=A s/(1+A s);
+- upper scaled Beta(1,A) on [W,1], probability q_m=1/(1+A s).
+This follows by integrating flat density W(1−W)^m and upper tail (1−W)^{m+1}/(m+1), and same for n. If W=0 only upper component, valid by continuity. If m=0 this mixture is simply uniform, still valid. Upper Beta comparison P(Beta(1,A)<Beta(1,B))=A/(A+B), elementary integrate survival powers.
+
+Both lower draws compare 1/2; lower vs upper certain. Thus signed conditional margin exactly
+M_W=2P(a<b|exterior)−1
+=p_m−p_n+q_m q_n(A−B)/(A+B)
+=(A−B)/(A+B) · [1+(A+B)s]/[1+(A+B)s+ABs²].
+The multiplicative factor in (0,1] decreases common clipped bias; original chart mixture retains same sign and absolute bound |A−B|/(A+B)=|m−n|/(m+n+2). Therefore balanced whenever max(m,n)≤2min(m,n)+1. This is actual nonnested-wing parameter theorem, no degree constraint. Includes empty wing: if m=0 and n≤1 criterion; equal empty wings trivial. For W≥U both zero already handled, any positive-size exact wing chart infeasible. No claim all shared-neutral support structures are exact wings.
+
+## Arbitrary other wing: true scaling envelope with extra outside lower floors
+
+Let E_a arbitrary actual internal poset size m, with all above a,w, all actual outside upper caps≥U (as guaranteed by exclusive decomposition), arbitrary actual fixed exterior lower floors. Its density factor F(t) nonincreasing in t, and constant for t≤max(T_w,ℓ) because all E_a above w. Normalize common ℓ,U to [0,1]. For W≤t1<t2<1, set λ=(1−t2)/(1−t1)∈(0,1). Apply to every E_a coordinate x the same increasing piecewise map:
+x↦1+λ(x−1) if x≤1; x↦x if x≥1.
+It is continuous, strictly increasing, preserves all true internal inequalities. Below1, x increases but stays≤1, respecting all true lower floors (whether floor higher than1 is impossible for such a coordinate) and all caps≥1. Above1, unchanged, preserves every true floor/cap, including extra floors above shared head cap. Head lower t1 maps to t2, so all image coords ≥t2. Injective map sends earlier true wing region into later. On each actual piece with k coords≤1, Jacobian λ^k≥λ^m. Piece boundaries measure zero; hence true F(t2)≥λ^m F(t1). Thus F(t)/(1−t)^m nondecreasing on [W,1), and F(t)/(1−max(t,W))^m nondecreasing across entire [0,1) by constancy below W. This proves by one-dimensional monotone likelihood ratio that a's conditional law is stochastically LATER than its own exact clipped-power m law. Also F nonincreasing ⇒ a stoch EARLIER than uniform. Neither result removes any actual external constraints. In empty wing F constant and sandwich equality.
+
+Suppose E_b one actual exclusive e, exact guard: actual effective external lower outside e is max(b,w,ℓ), upper cap U, e.g. D(e)=D(b)∪{b,w}, U(e)=C. Then b exact clipped-power1. Using independent conditional head laws, lower P(a<b)≥P(Uniform<b)≥1/3 because b stoch later than ordinary Beta(1,2). Upper P(a<b)≤P(clipped-power m < clipped-power1)≤(m+1)/(m+3) for m≥1 by shared clipping factor (m=0 gives≤1/2). Therefore **m≤3 suffices balanced**, all degrees, even arbitrary extra lower/upper cap constraints on a wing. No need w→b strong. This is genuine asymmetric wing theorem and strictly improves a looser m≤2 argument below.
+
+More generally if b exact exponent n, same comparison gives upper≤(m+1)/(m+n+2) for m≥n (or≤1/2 for m<n); lower via Uniform gives 1/(n+2), which is insufficient for n≥2 without additional true a-side control. If both exact then above symmetric parameter theorem handles all n.
+
+For reference original weaker neutral-dose bound using un-clipped earliest Beta(1,m+1) for a: b's clipped law has r=P(b<w | exterior)=2W/(1+W); explicit integral
+E_b[(1−b)^{m+1}] = 2/[(m+2)(1+W)] · [1−(1−W)^{m+2}/(m+3)] ≥ (2−r)/(m+3).
+Thus P(a<b)≤1−(2−P(b<w))/(m+3) after true averaging. If w→b strong (e.g. actual earlier floor/cap in antichain partial neutral), m≤2 balances. This remains correct but the common actual clipping envelope proves m≤3 without that extra strong condition.
+
+These are genuine private-wing support mechanisms. They do not assert arbitrary exclusive wing upper/lower supports satisfy exact power densities, and arbitrary external lower floors on both wings may defeat exact symmetric bound (only separate stochastic sandwiches available).
+
+## Genuine ordinal-prefix lower exponent (arbitrary descendant caps)
+
+The scaling envelope can be complemented on BOTH wings by an actual initial block. Let T⊆E_a be nonempty of size k, with every T label strictly below every E_a\T label (actual ordinal prefix, T internal arbitrary). Require exact effective external floor L=max(t,T_w,ℓ) and cap U for every T label, i.e. all its true external lower supports beyond head/neutral/common are dominated by these floor names, and all actual common upper C above T (external upper exactly U). No assumption on exterior lower/upper caps of descendants E_a\T beyond original arbitrary-wing guards. All original head and wing comparisons retained.
+
+Given t, let G(v) be actual descendant-region volume when max T coordinate is v. Every descendant above every T, so its only constraint from T is lower ≥v. Thus G is nonincreasing in v. Conditional integral over actual T order polytope:
+F_a(t) = [e(T)/k!](U−L)^k E[G(L+(U−L)M_k)],
+where M_k=max of k IID uniform [0,1]. Indeed T's allowable internal LE simplices all have same volume and maximum distribution (unlabelled stats of k independent uniforms). Additional descendant constraints depend only max, so this averaging exact; no separate T-word weighting omitted. For L increasing, each L+(U−L)M_k increases, so expectation nonincreases. Therefore ratio F_a(t)/(U−L)^k nonincreasing, including neutral plateau t≤w. By monotone likelihood ratio head a stoch EARLIER than clipped power k. The previous arbitrary-wing scaling proves it stoch LATER than clipped power m=|E_a|. This gives genuine effective exponent sandwich k..m. Empty initial block k=0 simply earlier-than-uniform prior bound; formula with G and max not used for k0.
+
+If real E_a,E_b sizes m,n have exact ordinal prefixes k_a,k_b respectively, true conditional independence gives
+P(clipped k_a < clipped n) ≤ P(a<b | true exterior) ≤ P(clipped m < clipped k_b).
+By exact common clipping margin shrink, both bounds inside [1/3,2/3] whenever
+m≤2k_b+1 AND n≤2k_a+1.
+For lower compare k_a vs n: if n≥k_a lower baseline (k_a+1)/(k_a+n+2)≥1/3 by second inequality, otherwise ≥1/2; upper analogous. Average actual original conditioned weights. This is degree-free complementary size-vs-actual-prefix theorem, not inferred from merely a long chain somewhere in wing or equal head caps without genuine prefix floors. In particular if both wing sizes≤3 and each nonempty wing has actual unique least successor sharing exact external head/w floor and U cap, k_a=k_b=1, then balance regardless descendant caps/floors or internal shapes. If a wing empty, use k=0 and stated inequalities (other size≤1 etc). At W≥U a nonempty exact prefix chart infeasible, or all arbitrary with no prefix uniform as earlier.
+
+This gives stronger generality than the fully exact clipped powers: only a genuine exact initial block required, remaining wing arbitrary, and larger actual wing size must be compensated by a longer genuine initial block on opposite wing. No artificial coefficient equalization.
+
