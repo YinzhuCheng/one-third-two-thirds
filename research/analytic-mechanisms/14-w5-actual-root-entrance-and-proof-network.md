@@ -2784,3 +2784,63 @@ Both nonpositive throughout true 0≤u<1, second bracket≥3940. No signs tested
 
 
 Independent audit: actual no-cross P_ew from 1971 have single positive→negative crossing (P11/t² strictly convex throughout and endpoint signs opposite), actual L(t)/(1−t) nondecreasing preserves signed integral. With true active E2→Y1 integrate exact joint factor, split at real u: independent ordinary polynomial reconstruction yields coefficients of 100800N0 = −1260−13440u^5+14700u^6 and 100800N1 = −220−13440u^5+23380u^6−9720u^7, exactly factored forms stated. Both nonpositive for all actual u∈[0,1), no local orientation. Root + independent full PASS. Thus actual saturated E/Y anti with exactly one Y waiting any E and other Y orphan (either y-only or x-supported), arbitrary colours K0, is wholly closed: all-private 1970/71/73; Y2 common all colours1988/89; Y2 private other E common1991; sole Y1 common x-supported1987/y-only1992. Together earlier both-attached and no-attached routes on their signed scopes and E-chain residual, all these actual K0 critical-support guards transfer to arbitrary outside-critical K by 1993. Only actual K within critical set still requires depth treatment (and no claim all A3/root-size closure). 26/45 unchanged.
+
+
+## A3 saturated E-chain and common-parent actual arbitrary A-depth critical K transfer
+
+# 1994 — E-chain orphan actual arbitrary A-prefix depths, active K allowed
+
+Full actual saturated h3 E-chain orphan Y antichain setting1975. Allow every actual common critical label to wait any nonempty actual prefix of A chain (depth1,2,3); this is exactly the true A-private-chain predecessor restriction. Condition actual A coords,b,R,suffix. Each active common label receives its real individual floor u_i; private floor0. True relation E_i<Y_j forces floor u_Y≥u_E because A predecessor sets nested by transitivity. No requirement same floor or A_tail before R. All conditional laws on genuine early ideal. z independent uniform and y,x private.
+
+Beta(2,4) orientation forcing z→E1 (1975–80) remains: c=E1 may have increasing cutoff c≥u1; other lower bounds may include constants u_i, and E2=max(c,u2)+(1−max(c,u2))v for integrated upper-parent, each interval factor/(1−c) nondecreasing. Thus actual c mean≥1/3 when active, absent case trivial. Same fixed J=2Sxy+2Syz+SzE1. All head absence cases unchanged; E1 absent gives x/y symmetric orphan factor even with arbitrary floor. Optional Y2 floor removed by square release1978, independently of other floors (its signed excess always≤0). It suffices no active Y2.
+
+Use t=max(y,c), c≥u1, and E2 factor L_E(c)=1−max(c,u2) if active (or1 if absent). Independent Y1 follower factor 1−max(t,u_Y) nonnegative. If Y1 also waits E2 and active, genuine joint factor L_Y(t)[L_E(c)−L_Y(t)/2], L_Y≤L_E(t) by actual predecessor-depth order. Write H(c)=L_E(c) or L_E(c)−L_Y(t)/2 as appropriate, after extracting nonnegative outer factor. If E2 absent H=1. Thus H(t)≥L_E(t)/2, H(c)−H(t)=L_E(c)−L_E(t)∈[0,t−c], and if u2≥t this difference zero.
+
+Without c cutoff the 1977 no-orphan proof remains for arbitrary individual floors: F=L_E(t)P00+R and upper-parent F=(L_E(t)−L_Y(t)/2)P00+R ≤ L_E(t)P00/2+R; P00=−2t³, R≤t³/3 for t≤2/3 and ≤0 later. When R nonzero u2<t hence L_E(t)=1−t. This is exact same signed payment. For t≤1/3 the c cutoff removes only nonnegative b'>c integrand, so cannot increase. For t≥2/3 b'>c integrand nonpositive, first sector nonpositive. In middle 1/3≤t≤2/3, b'<c sector contributes −t²H(t) as1980. Last sector (c≥u1, b'=t) bounded by
+ (2−3t)[H(t)t²/2 + t³/6]
+using c(2−6t+3c), and L_E(c)−L_E(t)≤t−c. If difference vanishes omit t³/6. Otherwise u2<t and H(t)≥(1−t)/2≥1/6. First reserve minus first term equals (3/2)t³H(t)≥t³/4, while remaining term≤t³/6 for t≥1/3. Strict. Thus c floor arbitrary, all actual E2/Y1 floor depths arbitrary compatible with true ancestry. With E2 absent same constant factor case, or if Y1 inactive same independent case. Apply orphan release and integrate actual outside/A fibres.
+
+This proves entire actual saturated E-chain orphan case for arbitrary active K, including critical labels missing A_tail, without radial A cube or equal floors. Genuine original fixed named directions preserved, no new source count. Also general floor-only results1981 (diagonal),1984 (nonempty cross common parent),1985 (no-cross common parent E1 private),1987 (sole Y1 common x-supported orphan) each directly allow arbitrary actual A depths: their proofs condition actual A coords and need only each independent floor; cross in1987 E2 private and Y1 arbitrary floor. The radial proofs require separate variable-depth analysis.
+
+
+# 1995 — no-cross common parent E1 common, arbitrary actual A depths by literal rank donor
+
+Same saturated A3 triple-secondary actual E/Y antichains, both Y wait E1,y, E2 no Y successor. E1 common of any actual A-depth≥1; both Y common, E2 private/common arbitrary. Active K anywhere allowed. Fixed comparison y,z. At most one Y active, true individual floor proof1984 applies, y absent trivial. Both active: freeze literal actual early ideal before first z-successor R (including exactly k≤3 actual A-prefix labels) and full suffix. Actual early ideal conditional uniform extensions, since true prefix set and full suffix fixed. E1 common forces k≥1. Every actual A depth of an active common is ≤k. No assumption all A before R. Remove y,z, and temporarily remove E2 if active. Remaining fixed private B critical skeleton is b,x,c=E1,Y_first,Y_second, where Y order fixed (either literal order). A-prefix k chain interleaves freely except actual A predecessor deadlines before c and each Y: if their actual depths r_c,r_first,r_second, true r_c≥1 and r_first,r_second≥r_c; no other constraints on A in this skeleton. (If E2 active, its actual A depth is handled in reinsertion below.)
+
+Group A placements by h before c, v between c and Y_first, w between Ys, t after Y_second; h+v+w+t=k. Actual admissibility exactly h≥r_c, h+v≥r_first, h+v+w≥r_second. Thus h≥1. Before c distribute h A chain labels in weak slots 0(before b),1(b→x),2(x→c), with counts n0,n1,n2 (nonnegative sum h); all such compositions legal, no earlier true A deadline since b,x private. The counts K=3+h−n0+v, T=2+w+t are respectively true open insertion gaps for y after b before first Y, and after first Y. z all K+T gaps; y,z both after b and mutually incomparable, y before both Y, no other early constraints. For a given y,z insertion gap choice there is one order if distinct, two if shared. Total K(K+T+1), favourable y<z count K(K+T+1)−K(K+1)/2. Therefore twice raw signed count (3 favourable−2 total) equals
+ Q0=K(2T−K−1).
+This is an actual literal extension count with no estimated conditional weights.
+
+If E2 active, reinsert E2 in fixed residual base word after x and actual A predecessor prefix j (j=0 private, else 1≤j≤k); E2 does not wait y,z or any Y, no other true early constraints. We count E2 insertion before attaching y,z, so each resulting prefix extension unique. The true earlier gaps for E2 before first Y have number
+ L=2+v+min(n2,h−j) if j≤h; 1+h+v−j if h<j≤h+v; 0 if j>h+v.
+For j0 first formula gives 2+v+n2. True after-first-Y gaps for E2 are
+ T_j=T−(j−h−v)_+−[j>h+v+w].
+Indeed if j in gap4 (between Ys), remove its rank among A there from late gaps; if in gap5, also remove the second Y crossed. Early formula counts after x up to Y_first, shortening by the actual rank of A_j if after x. Both use literal actual gaps; no changed A predecessor cap. Then twice signed count summed over actual E2 insertion places is
+ Q_j=L(K+1)(2T−K−2)+T_j K(2T−K+1).
+This accounts exactly once for every actual named E2 insertion and y,z reinsert. If E2 absent use Q0 (distinguish private E2 with j=0 in Q_j).
+
+## Signed group donor, independent of actual A-depth vector
+
+Let W=w+t. Sum over all n0,n2 compositions of h; the only admissibility conditions are the three actual thresholds above, independent of composition. Every W=0 group is strictly negative; every W>0 group nonnegative. Proof:
+- E2 absent: W0 has T2,K≥3, Q0=K(3−K)≤0, some K>3 since h≥1; W>0, T≥3,K≤3+k−W≤5, so Q0≥0.
+- E2 active W0: j≤h+v, T_j=2,L≥1. For K≥4, Q_j≤(K+1)(2−K)+2K(5−K)<0. K3 possible only v0,n0=h,n2=0, L2, contributes at most4; composition n0=h−1,n2=0 exists and then K4,L≥2 gives at most−12, pays it uniquely within group. For W>0, T≥3,K≤5. If j≤h+v then T_j=T≥3,L≤2+h+v≤4, early factor ≥−6 and late contribution ≥30, hence positive. If j>h+v, L0 and T_j≥1 actual remaining terminal gap, so positive.
+
+If any positive group with h=1 is admitted, every W0 group with h≥1 and h≤k is necessarily admitted: all k A before Y_first and h no smaller than the true r_c (true h1 admitted implies r_c≤1). Thus total signed upper is sum over ALL groups h≥1 (include all positive even inadmissible, every negative group mandatory). If no positive h1 but any positive h2, then k=3 and all W0 groups with h≥2 mandatory, so upper is full h≥2 sum. If no positive group at all, every admitted group nonpositive. These are real disjoint donor groups with exact native extension multiplicities, no reuse or mixing of different actual suffixes/depths.
+
+## Uniform small structural moment (A-prefix k≤3)
+
+For audit/reproduction the full aggregate over h≥a (a=1 or2) is the common rank polynomial
+ Σ_{h=a}^k Σ_{v=0}^{k-h} Σ_{w=0}^{k-h-v} Σ_{n0=0}^h Σ_{n2=0}^{h-n0} Q,
+where t=k−h−v−w and K,T,L,T_j above. This expression has NO actual r_c,r_first,r_second (they were removed by the genuine preceding donor). Ordinary sums of integer powers and weak compositions give:
+E2 absent, a1: −8−26(k−1)−30 binom(k−1,2)<0; a2,k3: −160.
+E2 active, a1:
+ k1: −30+10j≤−20;
+ k2: −108+47j−11j²≤−58 (increasing on 0≤j≤2);
+ k3: −170+78j−134 binom(j,2)+208 binom(j,3). For the true integer j≤1 this is≤−92; j=2+u, u∈{0,1}, it equals −148+18u≤−130.
+E2 active a2,k3: −848+68j+104 binom(j,2)−28 binom(j,3)≤−848+204+312=−332.
+These are identities of a single genuine rank-moment sum on k and E2 actual depth j, not an enumeration of actual A-depth profile signs, and the strict grouped donor argument is independent of all actual common-Y depths. They can be reproduced by substituting the displayed linear K,T,L,T_j, summing over n2 (split at h−j), then n0 with standard Σr,Σr²,Σr³, and the h/v/w composition count; coefficients in j written in Newton basis for the degree-three A prefix. In particular no source geometry sign table enters.
+
+Hence each fixed original early ideal and literal Y order has nonpositive true signed y,z numerator under all real A prefix/suffix constraints, including actual K labels within E/Y. Combined1985 (no-cross E1 private, individual floors) and1984 (common parent nonempty cross, individual floors), full actual saturated common-parent graph all A depths and arbitrary K. Same global fixed y,z; no claim about source counts or remaining anti-orphan radial cases.
+
+
+Independent audit 1994: actual common predecessor depth in A chain nested by genuine E→Y, hence each individual Y floor≥true E floor, L_Y≤L_E(t). E1 Beta(2,4) true z orientation via monotone ratio and increasing own cutoff, optional Y2 square-release excess≤0 unchanged. At middle t, true first sector −t²H(t), late upper (2−3t)[H(t)t²/2+t³/6]; if difference nonzero then u2<t and H(t)≥(1−t)/2≥1/6, reserve (3/2)t³H(t)≥t³/4 dominates final≤t³/6. Real earlier and later t sign and genuine arbitrary individual floor constraints preserved. 1994 whole actual E-chain residual including active critical K; diagonal/nonempty-cross common-parent/E1 private/sole-Y1-common earlier floor-only arguments also extend without equal floor. 1995 no-cross common-parent E1 common, freeze actual prefix k≤3 A and suffix; actual r_c,r_first,r_second constraints depend only group h/v/w counts, all W=0 negative groups compulsory if positive W>0 group with minimal h admitted. Exact K,T and E2 L,T_j count every literal insertion once; active W0 K3 donor uniquely paid among same fixed compositions, W>0 nonnegative. Independent common weak-composition moment replay gives absent E2 k1/2/3 −8,−34,−90, active k1 −30/−20, k2 −108/−72/−58, k3 −170/−92/−148/−130, restricted h≥2 −160 or −848/−780/−608/−360, exact common Newton identities. Thus saturated actual E-chain and true common-parent all A depths strict conditional. Other anti-orphan variable-depth supports requiring true radial/rank proof remain; no whole A3 or size increment. 26/45.
