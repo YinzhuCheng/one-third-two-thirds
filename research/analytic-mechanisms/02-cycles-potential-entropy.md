@@ -440,3 +440,12 @@ $$\max_N\sum_v g_v(n_v)=\inf_\lambda\left[\sum_v\max_{0\le t\le M_v}(g_v(t)-\lam
 
 ### 1437lg：保留真实必须流量的割线角色价格
 每个真实分量的 log 矩为 $A_v(x)-B_v(N)$，$x=n_v^+,N=n_v^++n_v^-$，$A_v(t)=\sum_{j<r}\log(a+j+t)$，$B_v(t)=\sum_{j<r}\log(a+b+j+t)$。真实支持叶集逐因子的 min/max 路指标给 $R_{min}\le x\le R_{max}$，$D_{min}\le N\le D_{max}$；全支持在一子树内即强制一次进入。提取后真实路线（含固定偏移）计数。取 $-B_v$ 在 $D$ 区间的凸割线 $c_v+d_v N$ 给凹上界，取 $A_v$ 在 $R$ 区间的凹割线 $e_v+f_v x$ 给凸下界。区间单点则精确。1437lf 的支撑函数方法：上界为 $\inf_\lambda[\sum_v(c_v+\max_{R}(A_v-\lambda_v t))+\sum_a\max_{\ell\in S_a}\sum_v(\lambda_v right+d_v total)]$，下界为 $\sup_\mu[\sum_v(e_v+\min_D(-B_v-\mu_v t))+\sum_a\min_{\ell\in S_a}\sum_v(f_v right+\mu_v total)]$，在最优点的梯度取等；是松弛优化的精确对偶，非真实混合等式。逐节点 log 松弛误差由二阶导数割线公式 $(M/2)(t-l)(h-t)\le M(h-l)^2/8$ 分别不超过 $r(D_{max}-D_{min})^2/[8(a+b+D_{min})^2]$ 与 $r(R_{max}-R_{min})^2/[8(a+R_{min})^2]$，总误差可加；不声称界住最坏分量与真实混合之间的全部差。更简单若验证必须左移位 $L_{min}$ 与总移位 $D_{min}$，则单变量上界 $A(x)-B(\max(D_{min},x+L_{min}))$ 递增凹（折点导数下降），直接可用原角色价格。普通树真实路线仍可转整数流，因子特异偏移的 caveat 不变；显式公共价格才能用于严格承重替换。
+
+## 1437lh：不交中性节点的真实仿射倾斜协方差
+取真实 neutral gap tree 两个不相交（互非祖先）的 split nodes。固定其他比值、根总量、末端比例和外部 gap 后，基础 $R,S$ 为独立 Beta。任一实际窗长 $f_i=a_i+b_iR+c_iS$（不交叶路不可能经过两节点，故无 RS 项）；系数真实固定，窗在整个方形非负，正权图内非零。原头窗恢复倾斜 $W=\prod_i f_i$ 满足
+$$\partial_R\partial_S\log W=-\sum_i b_ic_i/f_i^2.$$
+若右侧非正，$r_2>r_1$ 时 S 条件密度比 $W(r_2,S)/W(r_1,S)$ 递减，条件任意递增测试均值递减，因此对递增 $\phi,\psi$ 有 $\operatorname{Cov}_W(\phi(R),\psi(S))\le0$。反符号反向；同号坡积是充分条件，也允许逐方形真实补偿。条件边际 Beta 夹逼若独立核验可插入同条件乘积界。真混合外层仍需原倾斜权；全局协方差可受条件均值间协方差影响，不声称无条件符号。
+
+单一非负仿射倾斜 $W=a+bR+cS$ 对任何独立基础律，$Z=E_0W$。设 $A=\operatorname{Cov}_0(\phi,R), B=\operatorname{Cov}_0(\psi,S)$。直接展开分子得到
+$$\operatorname{Cov}_W(\phi(R),\psi(S))=-bcAB/Z^2.$$
+如取坐标本身，恰为 $-bc\operatorname{Var}_0(R)\operatorname{Var}_0(S)/Z^2$。单坐标因子可吸收到独立基础；真实额外耦合因子不能丢弃。嵌套节点可能产生 RS 项，本公式不覆盖。无源组等级变化。
