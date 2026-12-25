@@ -3108,3 +3108,44 @@ Both extras also force r=Rin, l left good depth≤2; left q true selected inner/
 
 #### Verdict
 All core os path algebra, actual residual subgroup q/p order and equal-level guard (proved directly from nq directional counts; no requirement subgroup size5 for these counts), same-weight radial/cut cancellation, actual bridge support and unique donor image checks PASS. Prior ns matching/adjacent inversion, on no-double arbitrary matching transfer, and op/oq/or actual SEP scopes cover every other real word of K7 residual3. Therefore, conditional on those prior accepted theorems and T0/T1/T2/oo, full mathematical OR of this K7 bridge argument is valid; the full conditional threshold T3≤7 follows. No source/grade count, no claim of arbitrary W5. Retain exact prior hypotheses and whole-original fixed Q in any public proof.
+
+---
+
+### Local-overlap graph, Hodge circulation and sparse-defect fixed-path criterion (1437ou)
+
+Independently audited conditional theorem. No new grade or T3 conclusion. Let K be n≥3 fixed actual incomparable labels in original P. Condition on all genuine outside coordinates in the order-polytope law, leaving the K coordinates independent uniforms in actual windows I_i. All expected values below use the same original full exterior marginal, including the product of all actual K window lengths. No local selection of original pairs. Define D_ij=1−|I_i∩I_j|/max(|I_i|,|I_j|), d_ij=(E D_ij²)^(1/2). This is an actual RMS metric (pseudometric): pointwise TV triangle inequality and Minkowski. Let m_ij be original signed probability P(i<j)−P(j<i).
+
+#### A. Graph Hodge bounds
+For distinct i,j,k put
+ A_ijk = 2 E[min(D_ij D_ik,D_ij D_jk,D_ik D_jk)]
+ ≤ 2 min(d_ij d_ik,d_ij d_jk,d_ik d_jk)
+by ot and Cauchy. Write C_ijk=m_ij+m_jk+m_ki, |C_ijk|≤A_ijk. All these are bounds for named original triples. Let s_i=(1/n)Σ_j m_ij (m_ii=0), R_ij=m_ij−s_i+s_j. Then
+ R_ij=(1/n)Σ_{k≠i,j} C_ijk,
+ |R_ij|≤r_ij=(1/n)Σ_{k≠i,j} A_ijk.
+Exact Hodge Parseval Σ_{i<j}R_ij²=(1/n)Σ_{i<j<k}C_ijk² follows expanding sum of squared triangle expressions, using zero row sums of R. Thus either entrywise graph bound or global norm bound can be used.
+
+For any fixed actual named path Q = (i1,...,in),
+ Σ_{edges i→j} m_ij ≤ s_i1−s_in + Σ_{edges} r_ij.
+A second bound replaces the residual sum by sqrt((n−1)/n·Σ_triples A_ijk²), or its sharpened projected path norm (n−1−2/n)^(1/2) times (Σ A²/n)^(1/2), since the path edge flow has squared norm n−1 and divergence vector norm²2, and R orthogonal to gradients. Norm convention one coordinate per unordered edge.
+
+Endpoint bound for any a,b:
+ |s_a−s_b| ≤ 2 E D_ab −(2/n)E D_ab² ≤ 2d_ab−2d_ab²/n.
+Indeed conditional common density min(f_a,f_b) has total 1−D; both coordinates sampled from same normalized common component cancel signed mean, so |conditional m_ab|≤2D−D². Difference against a third probability measure is bounded by 2D via TV. Sum n−2 such terms and 2m_ab, divide by n. Last inequality uses Jensen/Cauchy and monotonicity of 2x−2x²/n on [0,1].
+
+Alternative exact anchor potential: choose any fixed probability reference μ_r per chart (e.g., an actual fixed r window). Take s'_i=E B(μ_i,μ_r). Then residual is E triangle with μ_r and shares bound 2E min(D_ir D_jr,D_ij min(D_ir,D_jr)); endpoint ≤2E D_ab. No assumptions of reference independence or globally fixed conditional orientation.
+
+If every true original triangle has A≤1, then under no balanced pair the strict majority tournament has no directed triangle (would give circulation >1), hence is a transitive total order. Its fixed Hamiltonian path has signed sum >(n−1)/3. A graph bound for every fixed path ≤(n−1)/3 therefore contradicts no balance. This never chooses pair from true exterior chart.
+
+#### B. Sparse far edges: explicit scalar criterion without path search
+Graph on fixed true labels has near edges with d_ij≤a, 0≤a≤1, and far edges otherwise. Suppose far graph maximum degree q (integer). Let b≥max_{i,j}d_ij with a≤b≤1. If q=0 take b=a. If q≥1 and n>2q, may take b=min(1,2a): every far pair has a common near neighbor, as their union of far neighbors outside the pair has size ≤2(q−1)<n−2; Minkowski gives b≤2a. This is actual metric necessity, not hypothetical graph.
+
+Define R_N=2/n·[(n−2−q')a²+q'ab], q'=min(q,n−2). For a near pair, triangles with at least one additional near edge have two near edges and cost ≤2a², while triangles with neither additional near edge, at most q', cost ≤2ab. For q≥1 define R_F=2/n·[(n−q−1)a²+(q−1)b²] when q≤n−1. At a far pair let t be number of common far neighbors; let u and v count far-only at each endpoint. Then t+u,t+v≤q−1. Cost half of Σ A is ≤(n−2)a²+(u+v)(ab−a²)+t(b²−a²). Replacing u+v by 2(q−1−t) gives affine nondecreasing in t, slope (b−a)². Bound at t=q−1 yields R_F; no claim that maxima simultaneously attained. When q=0 use R_N alone. Set R*=max(R_N,R_F) if q≥1. Therefore EVERY fixed path has
+ H≤ 2b−2b²/n +(n−1)R*.
+If 2b²≤1 (or other true graph triangle criterion) and this scalar ≤(n−1)/3, actual P has a balanced pair. For example n=12, far graph max degree1, all remaining named pair RMS TV≤1/3. Then b=2/3, all triangles ≤8/9; R_N=11/54, R_F=5/27, H≤34/27+121/54=7/2<11/3. Individual generic same-law pair margin upper 2a−a²=5/9 >1/3, so the stated RMS bound alone does not already give a direct pair via TV. This is a conditional structural parameter example, not asserted realized by every poset or as a new actual family count.
+
+#### C. Actual rank certificate for a near edge
+In any true outside word, elementary gaps have independent unit Gamma representation before multiplying genuine K window lengths. One may condition on an outside total or use homogeneous variables. Let C be a genuine union of g≥1 elementary gaps contained in I_i∩I_j, and D the disjoint union of h gaps containing their symmetric difference. C and D are actual regions, not virtual factors. Assume every actual window factor F touching D contains all C; factors not touching D unrestricted. Let c actual factors equal precisely C (no additional constant or other gap); optional for c=0. Conditional on C+D total, normalized internal proportions within C and D, and all outside gaps, u=D/(C+D) is Beta(h,g) before factors. Genuine c powers tilt by (1−u)^c. Any remaining genuine factor F is constant exterior part plus (1−u)c_F+u d_F, times fixed total for the last two terms; supports ensure c_F=1 whenever d_F>0, otherwise d_F=0. Coefficients in [0,1], so nonincreasing in u. Thus u stochastically dominated by Beta(h,g+c). D=0 gives exact zero. If there are genuine integrated common spectators S, their true joint volume must additionally be nonincreasing under this very transfer; alternatively condition ALL exterior names (including S) and use true gap law directly, so no such omitted volume exists. Do not assume an arbitrary partial-overlap transfer is monotone. Actual physical common gap W=nq and c exact W factors always give the transfer under the ordinal S guard, even if larger C fails.
+
+Pointwise D_ij ≤ D/(C+D), since actual larger window contains C and its own exclusive part, whose length at most D. Consequently
+ E[D_ij² | true word]≤ h(h+1)/[(h+g+c)(h+g+c+1)].
+Uniform structural rank guards (or same actual weighted averaging of this bound, not artificial chart weights) yield near graph d_ij≤a. This can use pair-local shared captures C_i,j, provided the actual support incidence for every factor is checked; it need not require a large common window across ALL K. Entire graph edges are fixed actual labels, even if their local C,D depend on true word geometry. No uniform guarantee from abstract omission graph alone; a failed rank cap does not disprove balance. Combining with B is a genuine support→Gamma→TV→Hodge→fixed original path arrow independent of width and degree.
