@@ -5796,3 +5796,46 @@ Consequently E≤Σ_j t_j(Δ+1−t_j)≤(Δ+1)Q−Q²/h (for Q>0). Also Σ_i n_i
 If B is selected as a lowest maximum antichain minimizing sum of actual heights, the signed strict lower-Hall lemma gives for each true lower layer A, t<|∪_{z∈A}(B\M(z))|=w−|∩_{z∈A}M(z)|. Hence t≤w−1−|∩M|. On the lower side one may sharpen reciprocal denominator to min(w−1,Δ+1−m_i), and also Q≤h(w−1). The upper-side dual holds for a highest maximum antichain, not automatically for the same B. Without such extremality, if B merely maximum, ordinary t≤w suffices in both denominators. With arbitrary B omit this width refinement altogether.
 
 True probability application: compute any upper envelope C_s for E_s from these degree/rank bounds separately on the two real sides, intersect with actual row budget E_L+E_U≤wr, and apply original-law G capacity theorem 1884: G(2C_L/[w(w−1)],2C_U/[w(w−1)])≥1/3 implies a balanced pair inside actual B. The scalar F criterion also works with sum bounds. The graph inequalities alone are only necessary and cannot assert a probability converse. They are especially adapted to deeply nested supports with few inclusion ranks or where high omission sizes are forced into small rank layers; they are not claimed systematically sharper than previous uniform incidence or practical near-diagonal thresholds.
+
+---
+
+### 1910 — Joint occupation tangent certificate with actual named interval support
+
+This strengthens 1909 by charging all credit-module occupation and all denominator increases to the SAME true cell of each remaining exceptional name. No assignment scan or favorable-fiber reweighting.
+
+Use precisely 1909's true disjoint residual common-window setup and exact weighted one-deletion identity. Fix an actual exceptional name w. Write a_h,m_h for residual window slots and residual name count, d_h=|K_w∩I_h|, and q_h≥0 for any leftover negative influence price from 1908–09. For an actual reduced exceptional placement, k_h counts other exceptions inside I_h; u_h counts those inside K_w∩I_h, so t_h=a_h+k_h≤T_h:=a_h+#other exceptions whose actual window touches I_h. Put f_h(t)=(t+m_h)/(t(t+1)). Then the exact joint price-weighted occupation contribution of this one name w, conditional on the true reduced placement and after averaging residual restorations and actual last insertions, is N/B, where
+N=Σ_h q_h (d_h+u_h) f_h(t_h),
+B=|K_w|+#other exceptions whose actual cell lies in K_w+Σ_h m_h(d_h+u_h)/t_h.
+B is strictly positive. Conditional completion weights are unchanged. Unpriced modules are included with q_h=0.
+
+For m≥1, f(t)=m/t−(m−1)/(t+1) is decreasing and convex: f'<0, f''=2m/t³−2(m−1)/(t+1)³>0. Choose any real θ_h∈[a_h,T_h]. Define
+A=Σ_h q_h d_h [f_h(θ_h)+(a_h−θ_h)f'_h(θ_h)], 
+η_h=−q_h d_h f'_h(θ_h)≥0, and ξ_h=q_h f_h(T_h)≥0.
+Convex tangent and f decreasing give
+N≥ A−Σ_h η_h k_h + Σ_h ξ_h u_h.
+This lower bound retains positive reinforcement if an actual exceptional name enters w's overlap, rather than merely using d_h.
+
+Define
+B_0=|K_w|+Σ_h m_h d_h/a_h,
+p_h=m_h(a_h−d_h)/[a_h(a_h+1)], 
+n_h=m_h d_h/(a_h T_h).
+For the exact fraction subtract and add (d+u)/(a+u):
+(d+u)/(a+k)=d/a +(a−d)u/[a(a+u)] − [(d+u)/(a+u)](k−u)/(a+k)
+≤ d/a + [(a−d)/(a(a+1))]u − [d/(aT)](k−u).
+Here the positive bound uses integer u≥1 whenever nonzero, and the negative bound uses (d+u)/(a+u)≥d/a and a+k≤T. Therefore
+B≤B_0+Σ_{v≠w} 1{j_v∈K_w}+Σ_h p_h u_h−Σ_h n_h(k_h−u_h).
+This preserves the reduction of overlap density caused by a real insertion into a module but outside w's overlap.
+
+For a requested reserve ρ≥0, charge each actual possible cell j the scalar
+C_w(j;ρ)=
+  η_h+ρ(1+p_h)−ξ_h, if j∈I_h∩K_w;
+  η_h−ρ n_h, if j∈I_h\K_w;
+  ρ, if j∈K_w outside all I_h;
+  0, otherwise.
+Disjoint genuine modules make these possibilities exclusive. Subtracting the two affine bounds shows
+N−ρB ≥ A−ρB_0 − Σ_{v≠w} C_w(j_v;ρ).
+Thus the following certificate is sufficient:
+A−ρB_0 ≥ Σ_{actual v≠w} max_{j∈K_v} C_w(j;ρ).
+Every maximum is over one actual named legal interval, which only requires testing nonempty overlap with the listed interval pieces, not assignments of multiple names. The same v is charged ONCE, including its simultaneous effect on numerator and denominator, and negative prices are allowed if every actual legal cell incurs a negative cost. All variables are determined by actual interval endpoints, actual multiplicities, and the stated tangent choices. The residual choices and original law remain unchanged. Since B>0, N/B≥ρ in every reduced placement; averaging with its actual full completion weight gives the same inequality for the original law. Sum separately over actual deleted w; exact 1909 additive name decomposition means no double-counted reserve.
+
+This is a finite affine convex support certificate in ρ for fixed θ (each max of affine forms); it may be solved symbolically or by a tiny support LP. It requires only per-name actual support intersections. It is not exact optimization in general. One can take its bound together with 1909's independent scalar bound, whichever is stronger. If there is only w and no other exception, θ=a and the certificate becomes A−ρB0≥0, giving exactly the weighted occupation expectation, not merely a bound. It stays valid when every crossing exception has a genuine outside slot, and when actual supports overlap arbitrarily as long as the residual common modules are truly disjoint. No claim for arbitrary overlapping residual modules or conditionally chosen fixed comparisons; no source count.
