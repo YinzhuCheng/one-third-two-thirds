@@ -547,3 +547,51 @@ Concrete D9 obstruction to naively extending pure-arm selected pairs: m=6,n=1, t
 
 All these results preserve genuine original labels, true B words and full x restoration denominators. No isolated chart decides which fixed comparison is chosen; final selection uses the original full probabilities and universal inequalities. No wider-class claim.
 
+
+
+## 1205ge — signed comparison-path Hodge residual under true shifted supports and Gamma mark budget
+General mechanism from gb, distinct from pointwise equal-real-window-width special identity. No D9 count.
+
+### True guards and exact signed residual
+Fix actual antichain A of t≥2 names, exterior E=P\A, common positive real window intersection in every true exterior word considered, and use full original volume tilt ∏ V_r as in the preceding common-intersection Hodge section. Suppose two fixed actual roots i,j have
+D_i⊆D_j, U_i⊇U_j
+(real opposite support inclusion, no adaptive pair). Then their actual lower caps satisfy L_i≤L_j and upper caps U_i*≤U_j* in every genuine word. At fixed exterior coordinates their uniform intervals are stochastically ordered, i's coordinate stochastically earlier than j's (same uniform quantile comparison). With independent actual marks, P(i before j|coords)≥1/2. Averaging original true law, if no balanced pair their actual strong direction must be i→j; equality itself is balanced.
+
+With common core W and true left/right protrusion lengths A_r,B_r, V_r=W+A_r+B_r, this pair has A_i=A_j+a, B_j=B_i+b for a,b≥0. From gb's exact original Hodge residual m_ij−(g_i−g_j), where m=2P−1 and g_r=(A_r−B_r)/V_r, substitute the mins of same-tail kernels. The exact residual numerator is
+V_i V_j R_ij = B_i A_j−A_i B_j + A_j(A_i−A_j)+B_i(B_j−B_i)
+= (a−b)(A_j−B_i)−ab.
+This is a signed identity at actual coordinates; no equal-real-width condition. A bound on its true expectation is not automatically of one sign, so retain the real law.
+
+### Exact true Gamma cancellation and mark budget
+In a fixed actual exterior word, the nonnegative lengths a,b,A_j,B_i are sums of four disjoint actual elementary-gap segments; common core and all other gaps are separate. Write their actual ranks as d_L,d_R,r_L,r_R. For simplicity the sufficient rank inequalities below use d_L,d_R>0; rank-zero segments are deterministic zero and may be omitted, never treated as an invalid Gamma shape0 density. r_L or r_R may be zero exactly. The base independent unit Gamma gap representation gives independent positive-shape Gamma segment sums after conditioning on normalized gaps *within each actual segment* (independent of its total), and on all gaps outside these segments when desired. Other root interval endpoints may cut through segments, but their actual window lengths are then nonnegative linear combinations of segment sums and outside constants, with fixed conditional coefficients equal to actual covered fractions. This is simply the true interval length decomposition, not an artificial shape relaxation.
+
+True full exterior tilt is ∏_{r∈A}V_r. When integrating the fixed edge residual numerator, its V_iV_j denominator cancels those two actual volume factors *exactly*. The remaining t−2 actual interval factors form a positive ordinary polynomial in the independent segment sums, degree≤h:=t−2 (constants allowed). Each nonzero monomial gives a positive independent Gamma moment normalizer and shifted actual shapes
+d_L+x, d_R+y, r_L+z, r_R+w, with nonnegative integer increments x+y+z+w≤h
+(other segments may consume remaining marks). No monomial uses a deterministic zero segment with positive exponent and nonzero weight. The true original unnormalized residual integral in this word is the sum of these monomial integrals, each with a positive scale. The homogeneous degree of residual numerator times remaining factors is t, the same as ∏ V_r, so replacing the ordered simplex gaps by independent Gamma gaps preserves their ratio by a common positive total-scale moment. The normalizer is the actual positive full window-volume integral. No per-word change of edge direction or probability law.
+
+By independent Gamma first moments, the expected signed numerator under each such monomial tilt is precisely
+P=(d_L−d_R+x−y)(r_L−r_R+z−w)−(d_L+x)(d_R+y).
+Hence a sufficient rank criterion ensuring the whole actual word residual ≤0 is
+d_L d_R ≥ max_{0≤q≤h} [(|d_L−d_R|+q)(|r_L−r_R|+h−q)].
+Proof: put q=x+y, z+w≤h−q. Bound the product in absolute value by displayed product, and subtract ≥d_Ld_R. It is a single ordinary concave quadratic maximum on a closed real interval. This rank condition is allowed to depend on the true word only as a valid numerical sign bound for the same originally fixed pair; it never selects a pair.
+
+Sharper scalar upper: set D0=d_L−d_R, E0=r_L−r_R. For fixed q=x+y and v=z−w, put t0=x−y. Then x=(q+t0)/2,y=(q−t0)/2, and P as function of t0 is convex quadratic (coefficient +1/4). Thus upper max occurs at t0=±q. For either sign, the remaining v can be chosen in [−(h−q),h−q] to maximize the product. This proves the safe exact continuous-relaxation bound
+P≤ max_{0≤q≤h} max{
+ (D0+q)E0+|D0+q|(h−q)−(d_L+q)d_R,
+ (D0−q)E0+|D0−q|(h−q)−d_L(d_R+q)
+}.
+Each is ordinary piecewise quadratic, sign split only at q=|D0| if within range. Noninteger q enlarges the actual finite mark allocations and is only an upper bound, no claim that every maximizing increment is physically attainable. Allowing fictitious increments to a zero segment in this abstract upper only enlarges it; actual zero segments have no such monomials. If this scalar max≤0 then original true word residual≤0.
+
+In the balanced-shift-rank special case d_L=d_R=m>0 (no equality of realized continuous lengths), the scalar simplifies to
+P≤−m²+q(|E0|+h−m)−q², 0≤q≤h.
+For h=0 this is always negative. For h>0 the whole relaxed upper is nonpositive provided
+|E0|≤3m−h if 0<m≤h,
+|E0|≤m+m²/h if m≥h.
+Indeed for q>0 requiring P≤0 is equivalent |E0|≤m−h+q+m²/q, whose minimum on (0,h] occurs q=min(m,h). At q=0 score is −m². In particular large actual shift ranks tolerate quadratic growth of the older-tail rank imbalance without needing equal raw widths or equal support sides. This is a strict structural Gamma complement to symmetric-window mechanisms.
+
+### Fixed true path consequence
+Suppose selected A admits an actual support chain i_1,...,i_t with D_{i_r}⊆D_{i_{r+1}}, U_{i_r}⊇U_{i_{r+1}} and the common positive core guard. If for every actual exterior word each original consecutive edge satisfies one of the above signed rank criteria, then after the true full word weighting Rbar_{i_r,i_{r+1}}≤0. The original actual strong direction would be i_r→i_{r+1} in a no-balanced poset, by the pointwise uniform stochastic ordering. The original fixed path therefore has true score
+Σ_{r<t}m_{i_r,i_{r+1}}≤G_{i_1}−G_{i_t}≤2,
+or any sharper actual endpoint potential gap. If t≥7, its no-balance required score >(t−1)/3≥2 contradicts the bound. For smaller t use the actual endpoint range or combine with the fixed-path criteria 1205gc. Do not infer existence of positive common core from the support chain alone; the actual common intersection must be verified. No new coverage count.
+
+Concrete non-twin parameter example: E a chain, t=7 selected actual roots with successive lower cap ranks 0,m,2m,...,6m and successive upper ranks 6m+2,7m+2,...,12m+2 (sentinels at 0 and12m+2). Each actual D/U is its corresponding chain prefix/suffix, roots are mutually incomparable because their true full common intersection has rank2. Support chain is genuine. All window lengths have equal *rank* 6m+2, but actual continuous Gamma widths are not all equal. For adjacent edge r→r+1, true shift rank d_L=d_R=m, and |r_L−r_R|≤5m. Here h=5, so if m≥20, m+m²/h≥5m and every consecutive signed residual is nonpositive by the exact scalar criterion. The fixed strong-path contradiction applies. Actual width exactly8 (selected roots and an interior common-core exterior chain name), max incomparability degree (6m+2−1)+6=6m+7, unbounded; all selected profiles distinct. A real signed-path illustration, not a claim that no other elementary individual pair proof works on this example.
