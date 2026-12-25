@@ -1608,3 +1608,62 @@ Let n0=|B_r|−Σ_{v∈N[Z]} ε_v^(star) (clamp to zero, actual support deficits
 Actual W6,Δ≤9: A={B1,B2,R1,R2,R3,R4}. Lower wing antichain {u,v,l1,l2} with common top z, and additional actual s<u (hence s<z) incomparable with v,l1,l2. All lower < all upper. Upper wing antichain {q1,q2,q3,q4}. Actual pure-left B1 omits {z,u,v,l1}, B2 omits {z,u,v,l2}, supports all other lower and all upper; each pure-right R_j supports all lower and omits only q_j. Given actual supports are consistent down/up ideals, no root comparisons introduced. 
 Actual width6: lower wing width≤4 (s replaces u); any lower antichain at most4, and any subset jointly omitted by B1/B2 either common {u,v} (size≤2)+2 roots or by one B row (size≤3)+one root; z singleton+2. Upper width4; subsets≥2 jointly omit no R root, singleton+one. Lower/upper cannot mix; A itself six. Degree B1/B2=9,R_j=6; u,v same-wing incomparable≤4 plus2 roots, l_j≤4+1, s≤3, z misses2 roots, q_j misses3 other uppers+one R. All≤9. Incomparable twins absent: root support rows distinct; u,v separated by actual predecessor s; l1,l2 differ actual support; s supported by all and below u, z comparable entire lower; q_j differ R support; cross-root incomparable names have differing actual strict sets. 
 Choose B={B1,B2}, Z={z}, t=1,r=3. z true max and no same-wing incomparable neighbors; C_r=B,n0=2. u,v each have ε=0, Q={u,v}, q=2>r−2=1. Hence P=2, private packing forces actual B1,B2 balanced (indeed their directed actual differences one each), while R from H=37/60 is3, so record alone for this two-root subgroup is insufficient. Single-pair gx forced-common criterion also fails: only z forced (u,v have l1/l2 incomparable neighbors outside actual shared omissions), not two. This explicitly exhibits a nonempty small actual parameter branch where the unified minimum uses packing instead of record. No claim the poset is otherwise hard or free of alternate balancing mechanisms.
+
+
+## Complete conditional singleton partial-neutral fork geometry through degree 13
+
+This combines genuine small-support rank counts (|S|≤4, all Δ), actual saturation donors, equal-lower rotations, and continuous complementary bounds. The whole scope is the original singleton-C_w partial-neutral fork module, not an unrestricted D13 theorem. The exact full V marginal weights are retained.
+
+
+Companion to signed partial-neutral exact full V tilt, D13 multi-minimum and saturated staircase notes. Original true partial gateway geometry unchanged, C_w={v0} singleton, S=U_Q(w)=V\{v0}. S actual unique designated minimum s incomparable v0 (r=1), h other actual S minima above v0. S internal shape arbitrary. This note closes the SMALL actual support layer |S|≤4 independently of Δ, then combines with signed analytic parameter bounds. No general D13 conjecture claim; only the original true singleton partial-neutral fork family.
+
+## Exact true V-word weights and known residual
+
+In actual V words i=initial C_w run is 1 if v0 first, else0. Original full V restriction weights proportional h1=2+κ if v0 first, h0=1+κ otherwise, κ=K/H0, 5/8≤κ<1. Thus 3/2<h1/h0<2. (Write ρ=h1/h0.) This is the exact original full P law for all V comparisons, not induced uniform. All local V rank counts below include these weights. Common actual exterior if module version already accounted. In no-balance residual, prior signed layer proof gives v0→s strong, P_P(v0<s)>2/3; δ≥1/3 or lower comparison balanced already closes. If h=0, signed unique S-min theorem closes (all Δ). If h≥2 and |S|≤4, any two h minima above v0 share exact full lower sets {x,y,z,w,v0} plus external common. Actual exclusive upper supports among other nonminimal S names count≤|S|−h−1≤1. Signed rotation both ways gives balance. Thus only h=1 needed: exactly two actual S minima s,t, v0<t, v0∥s, s∥t.
+
+## |S|=2 or3
+
+Size2: s,t both maximal in S, full strict upper sets common, affine identity P(s<t)=1−P(v0<s)/2 balances.
+
+Size3: one actual nonminimum q, supported by one or both S minima (no other possible S predecessor). If common support s,t, their full uppers equal and affine closes. If t-only, V consists of chain v0<t<q and isolated s. Exact true s insertion in four slots gives one h0 first, three h1; P(s<t)=(h0+h1)/(h0+3h1) in [1/3,2/3]. If s-only, V two chains v0<t and s<q, optional actual extra relation v0<q (v0 cannot be above q). Free shuffles: first v0 has3 words, t<q in2; first s has3 words, t<q in1. Optional cross removes exactly s,q,v0,t (one failure, h0). Thus P(t<q)=(2h1+h0)/(3h1+kh0), k=2 or3, in [1/3,2/3]. These counts are actual local word identities, not finite poset profile enumeration.
+
+## |S|=4: exactly two actual nonminimal names q,r
+
+They are either a comparable pair (rename q<r), or antichain. Every minimal-in-remaining q is above s or t or both. v0 may preced it or be incomparable, but never above (v0 actual minimal V); any t successor automatically above v0. All other V strict relations are exactly what stated support implies, since only five true names v0,s,t,q,r. This is exhaustive actual support diagram classification.
+
+### Comparable q<r
+If q supported by both, all S successors of s,t common ⇒ equal-upper affine. Otherwise:
+
+1. q s-only, r not above t. V is two true chains v0<t and s<q<r, with optional extra v0<r or v0<q (latter implies former); no other cross. Free shuffle counts: first v0, four words (t inserted among left length3), t<q in two; first s, six words (remaining chains length2 and2), t<q in one (v0,t,q,r in remainder). Extra v0 relations only remove failures of t<q: before-r restriction removes one, before-q restriction removes three s-first words. Thus
+P(t<q)=(2h1+h0)/(4h1+k h0), 3≤k≤6.
+Lower ≥1/3 iff 2h1≥(k−3)h0, uniformly since k≤6 and ρ>3/2. Upper <1/2 since k≥3. Balanced.
+
+2. q s-only, r above t as well. r is actual common terminal above q,t, hence last V. Before r two chains v0<t and s<q, optional v0<q. Exactly the |S|3 s-only count just given, P(t<q)=(2h1+h0)/(3h1+k h0), k2 or3. Balanced.
+
+3. q t-only, r not above s. V chain v0<t<q<r plus isolated s. s insertion five slots, first h0, four later h1. P(s<t)=(h0+h1)/(h0+4h1), ≥1/3 since h1≤2h0, upper<1/2. If r above s, r last and s can insert in four preceding slots, ratio (h0+h1)/(h0+3h1) balanced. No other cross because q t-only and all t descendants above v0.
+
+### Incomparable q,r (both actual S-maxima; full strict upper sets identical)
+Each is supported by {s}, {t}, or {s,t}.
+
+1. Same support for both. If their v0 relation also same, full D sets identical, U identical: true swap symmetry gives 1/2. If one above v0 and other incomparable, support must be s-only (t would force v0 below both). The one incomparable v0 is above s, so P(v0<that name)≥P(v0<s)>2/3; the other has only extra predecessor v0, identical upper. Exact affine donor gives balance.
+
+2. Separate supports q s-only, r t-only. V two chains s<q and v0<t<r, optional v0<q. Free shuffles first v0 six, q<r in three (last from the right chain); first s four, q<r in three. Optional v0<q excludes precisely s,q before v0 word (success q<r), leaving three s-first with two successes. Thus P(q<r)=(3h1+k h0)/(6h1+(k+1)h0), k2 or3; always balanced (≥1/2, ≤2/3 since h0≤h1).
+
+3. q s-only,r both. V v0<t<r, s<q,r, optional v0<q. First v0, remaining s,t independent until q/r: if s first, 3 shuffles of q,t,r with t<r, t<q in2; if t first, s then q/r two orders, all t<q. Thus 5 words, 4 successes t<q. First s, q inserted into remaining chain v0<t<r, 4 words, 2 successes; optional v0<q removes one failure before v0. Hence P(t<q)=(4h1+2h0)/(5h1+k h0), k3 or4, ≥1/2. If ≤2/3 balanced; otherwise t→q strong. q,r share full strict upper; D(r)\D(q) has unique maximal t (possible extra v0 below t), D(q)⊆D(r), t∥q. Exact affine P(q<r)=1−P(t<q)/2 balances.
+
+4. q t-only,r both. V v0<t<q,r and s<r. First v0: if t next, 3 words interleaving q and s<r, s<q in2; if s next, t then q/r two orders, all s<q. Thus 5 words,4 successes s<q. First s, v0,t then q/r,2 words all success. Hence P(s<q)=(4h1+2h0)/(5h1+2h0)≥1/2. If not balanced then s→q strong. D(r)=D(q)∪{s}, common upper, s∥q; affine yields balanced q,r.
+
+All cases genuine short word algebra, no finite cap or unlabeled shape sign table. None assumes extra arbitrary exterior support beyond actual module. The above proves |S|≤4 all Δ.
+
+## Combination with analytic large support: entire singleton partial-neutral fork family Δ≤13
+
+r=0: every actual S minimum above v0, hence v0 below all S, i=1 always, q=1/2; signed low-q tilted rank closes (if S empty, i=1 sentinel since V={v0}, same q).
+r≥2: the signed multiple support minima theorem above closes for Δ≤13.
+r=1,h=0: signed golden unique-S-min all-degree donor.
+r=1,h≥1 saturated m+h=Δ−2: signed affine staircase h1 or same-pred t minima h≥2. True s degree gives m+h≤Δ−2 always. Otherwise m+h≤Δ−3≤10 ⇒ m≤9. If n≤5 then |S|≤4 just proved. Else n≥6; exact continuous bound from signed D13 analytic proof applies with improved parameters:
+M=m/(n+2)≤9/8, R=(n+1)/(m+1)≥7/10. In no-balance residual C'=q(1+R)<2, e=(1−q)/q<1 and R<1+2e<3. m=1 impossible (R≥7/2), m≥2 gives M>m/(3m+4)≥1/5. κ≤κ(9/8,7/10)=391/539<205/282 (same monotonicity argument). Hence e<(1+κ)/2<487/564. For u/z price S+ if coefficient of q negative drop and get <0; otherwise q<H0/(2K) as signed proof gives
+S+<9M/2−15R/2−3R(3+R)/K,
+increasing M decreasing R, upper at M9/8,R7/10 is already −3/16 minus positive term. Reverse price same signed bound
+(1+e) S_-<−9+9e+6e²−6M(2+e)<−304350/1590480.
+Thus actual u,z balanced. No finite small-m scan. This completes the stated actual SINGLETON-C_w partial neutral fork geometry under Δ≤13, for every r/h. Still no assertion for non-singleton C_w or arbitrary non-module exterior, nor a full D13 conjecture proof.
+
