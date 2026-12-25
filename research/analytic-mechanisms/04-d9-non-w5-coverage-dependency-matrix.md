@@ -6047,3 +6047,47 @@ The last t2=2,3 cases require shared t3 donor. The following common high-prefix 
 #### 5. Same t3 payments
 T1 now done (except g12,g13 intentionally). T2 if K<2 or t2>k g12 separately negative above. Otherwise m0=1 g12 separately negative. For m0≥2, g12 decreases after 2 by each C layer from 4a, g11 decreases in contiguous tail from 3 by 4b, so sum upper at m0=2. Only k5,t3≤5 case remains; exact g11(m0=1)=−(135x²−417x+390)/2, C(t0=2) in g11 =−18x²+30x−50 (direct consecutive sum in 4b), g12(m0=2)=−63x²+499x−690. Twice sum=−297x²+1475x−1870, discriminant−45935, strictly negative.
 T3 if K<3 or t2>k g13 separately negative, T2 suffices; if m0≤2 g13 separate negative. Else m0≥3, g13 truncates to3 by 4a, g12 truncates to2, g11 ENTIRE contiguous tail from2 nonpositive by 4b, so upper g11(m0=1)+g12(m0=2)+g13(m0=3). If k≤4 or t3>k, g13 separately negative and T2 valid at m0=2 (g11(m0=1) larger than g11(m0=2), but do not use T2 by itself after dropping C2 in this subcase: instead retain g11(m0=2) via tail from3, use T2). For remaining k5,t3≤5, exact twice sum=−414x²+2854x−4924 discriminant−8828, strict. Thus T3. No donor duplicated across t3; sharp raw cap scope preserved. Sum every actual w′ ⇒ E J≤0 contradiction. All 73 original slot3 controls are independently matched and strictly accepted after these analytic repairs; no bearing finite sign check.
+
+---
+
+### NEON-4-002 independent mathematical audit: PARTIAL PASS, no whole-source retirement
+
+Actual family and fixed price. In 1252 case2_3, a,b are true minima; x,y,z,w are B-private above b and incomparable to a, with tracked relations x<z, y<z, y<w; c actual C-minimum D(c)={a,b}; d actual C-minimum D(d)={a,b,y}. All C follow a,b; C″ is every other actual C. No C″ predecessor of c,d or any B mark. Fix a true C″ word, keeping its actual upper constraints as genuine caps T_v=Σ_{j=0}^{K_v}g_j with independent Exp(1) gaps g_j. The cap order includes K_x,K_y≤K_z and K_y≤K_w,K_d. First C″ waits some tracked element or there is terminal, so min tracked K=0 (the stronger original source guard used in this branch is min(K_x,K_y,K_c)=0). Naked degree bounds [4,6,5,4,4,5] apply. Fix J=10S_yx+11S_xc+8S_cd+8S_dw+6S_wz, unit path U=sum of these five, with S_uv=1 if u before v else −2. Their edges are all fixed original assumed strong directions, never chosen by chart. Original q0 is a→y, not needed for the local equal-cap or swaps.
+
+Exact a restoration. For a tracked literal word with nonzero volume, let n0 be the first-gap tracked count and r_c,r_d their number of preceding marks in the initial tracked subword (r_v=n0 if v outside). In actual LE, a before b contributes one position; after b and before first C has 1+min(r_c,r_d) placements. Thus true multiplicity 2+min(r_c,r_d). Raw tracked gap volume ∏g_j^{n_j}/n_j!, whose independent Gamma expectation is 1. A constant 1 counts a before b; the continuous interval (0,min(C,D,g0)) counts each after-b legal position by the corresponding extra first-gap label with moment (n0+1)!, cancelling its factorial. Hence raw density 1+min(C,D,g0) integrates exactly to the original multiplicity, not uniform unweighted restored words. This agrees with 1865 independent proof; fixed outside chart still requires same J through all actual outside words.
+
+#### 1. Exact equal-cap analytical proof: PASS
+For all K_v=k≥0 in the generalized continuous cap model, T=Σg_j has Gamma(k+1,1) law, θ=g0/T independent of T (Dirichlet neutrality; at k=0 θ=1). Scale all six marks by T, restoring Jacobian T^6. Unit order domain Ω has x,y,c∈[0,1], z∈[max(x,y),1], w∈[y,1], d∈[y,1]. The unnormalized original signed price is E[T^6]ψ_F(0)+E[T^7]E_θ∫_0^θ ψ_F(t)dt, where ψ_F(t)=∫_{Ω,c>d_0,d>d_0}F, d_0=t. This is exact layer cake of min(c,d,θ), and bounded signs justify Fubini. Denominator positive.
+
+Independent integration identities: put A=(1−y²)/2, B=(1−y)²(1+2y)/6, T0=1−t, Y0=1−y. Integrate y over [0,t] then [t,1]. After all other marks integrated, the respective two integrands for total V and each reverse-order volume are:
+V: A Y0 T0² ; A Y0² T0.
+I_xy (x<y): y Y0² T0² ; y Y0³ T0.
+I_cx (c<x): T0⁴Y0/6 ; Y0²[(y−t)²Y0/2+1/6−t/2−y²/2+y³/3+ty−ty²/2].
+I_dc (d<c): first V integrand/2 ; A Y0³/2.
+I_wd (w<d): A T0²(1+t−2y)/2 ; second V integrand/2.
+I_zw (z<w): B T0² ; B Y0 T0.
+These arise by integrating x on either side of y (A), and z,w triangle for reverse z<w (B); the two c,d/w,d triangle areas are directly exact. Independent polynomial integration (monomial ∫_0^t y^j=t^{j+1}/(j+1), complementary ∫_t^1) gives coefficients of 720 times each polynomial in ascending powers t^0,...,t^6:
+V: (108,−108,−180,240,−30,−48,18).
+I_xy: (36,−36,0,−120,240,−156,36).
+I_cx: (38,−108,30,200,−270,132,−22).
+I_dc: (42,0,−180,180,−15,−42,15).
+I_wd: (54,−54,0,−60,60,6,−6).
+I_zw: (42,−42,−60,60,30,−42,12).
+These coefficient identities are direct low-degree integrals of the same common domain, not native cap sign enumeration. Combining with the exact fixed weights yields 720ψ_J=(−750,2052,−3330,3360,−1200,−120,−12) and 720ψ_U=(−96,180,−270,420,−285,66,−15), so
+ψ_J(t)=−(1−t)^2(2t^4+24t^3+246t²−92t+125)/120;
+ψ_U(t)=−(1−t)^2(5t^4−12t^3+66t²+4t+32)/240.
+Quadratic discriminant for J is −114536; U has 66−12t≥54. Both are strictly negative t<1 and zero t=1. Unweighted base ψ_F(0)<0 assures strict signed mean. For k=0, E[T^7]/E[T^6]=7, θ=1; denominator V(0)+7∫V=203/360, numerators −127/36 and −37/72, giving exactly −1270/203 and −185/203.
+
+Scope correction: the generalized equal-cap proof mathematically works all integer k≥0, but actual source min tracked cap 0 implies ONLY k=0 intersects original case2_3. Even k=0 does not force C″ empty: a nonempty actual C″ tail whose first label waits all tracked names gives identical effective caps. Conversely not every source group is equal cap. No whole original obligation is retired from the theorem without exact OR source review.
+
+#### 2. Five exact genuine local swaps: PASS, not a global bound
+For fixed actual gap realization, write real coordinate W for w, and actual full a-weight ρ=1+min(C,D,g0). Define region R_e separately for each fixed price edge. Boundaries measure zero. All regions below are invariant under their associated transposition:
+- d,w: W≤T_d,D≤T_w. Existing shared predecessor Y is preserved, no tracked successors of d,w, actual caps obeyed. Map d<w to w<d; D increases and ρ cannot decrease. Thus weighted signed pair sum ρ−2ρ'≤−(ρ+ρ')/2. This proves at most −1/2 on R_dw.
+- c,d: C,D both in [Y,min(T_c,T_d)]. Only d has tracked y-predecessor, now both values eligible. ρ symmetric in C,D. Exact mean −1/2 on R_cd.
+- w,z: W,Z both in [max(X,Y),min(T_w,T_z)]. The actual z and w lower constraints remain, no tracked successor; ρ independent. Exact −1/2 on R_wz.
+- y,x: X,Y both ≤min(T_x,T_y,W,D). Both already below Z, and y is predecessor of W,D, preserved after swapping. ρ independent. Exact −1/2 on R_yx.
+- x,c: X,C both in [g0,min(T_x,T_c,Z)] (strict at g0 immaterial). X remains below Z; original a-width min(C,D,g0)=min(D,g0) unchanged throughout. Exact −1/2 on R_xc.
+These preserve all true external support via the actual caps. Their weighted integration uses the identical original a-law; no changed signs. Region measures can be zero (interpret unnormalized inequality rather than a conditional expectation on a null event). Because the score is a sum of distinct fixed prices, region overlap is not a double-use problem for summing edgewise inequalities; it is NOT a joint disjoint donor transport. On each complement S_e≤1. Thus rigorous joint upper bound is E[J]≤43−(3/2)Σ_e weight_e P_true(R_e) (and analogous U). A uniform negative bound on that expression is not supplied. The external numerical extrema are diagnostics, not proof of full-domain U or J (nor of another proposed fixed J4). No selection of J per fiber is allowed. If T_w≤T_d the d/w swap has only negative forced complement, a genuine one-price local lemma, but it does not by itself establish the same fixed global multiprice J on all other true fibers.
+
+#### 3. Source and numerical diagnostics
+Original task only case2_3: 50 source controls (48 merged, 2 exceptions 104532 and 105432), 108 real cap-order charts, not arbitrary independently chosen K. The equal-cap theorem cannot justify a positive denominator of whole-group retirements absent exact literal OR. The raw email's full-C positive fiber, re-fiber positive examples, LP feasibility extrema, uncoupled maxima, alternative J4, and relaxed-large-cap numerical values were explicitly diagnostics, without exact complete original profile guards/proofs. They are not accepted as new strict fixed-price results. In particular a positive single fiber does not preclude cross-fiber cancellation nor prove impossibility of a different analytic proof. Only the equal-cap factorization and the five actual-weighted local swap inequalities are signed here. General unequal actual caps and full source aggregation remain open in this return. The source remains globally unretired; the complete original fixed-price proof is not supplied.
