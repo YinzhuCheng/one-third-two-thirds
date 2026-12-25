@@ -5425,3 +5425,49 @@ If actual private row slack≤r then E≤wr, giving
 In particular w−1≥r/(1−sqrt(2/3))=(3+sqrt6)r suffices for a balanced pair within B, independent of all common/neutral labels. For bounded incomparability degree use r≤Δ−w+1. This is a stronger universal linear private-row-slack bound than the previous staircase 36r-scale; for small r the independently proved exact-base recurrence may still be sharper. Not claimed optimal or novel.
 
 For actual no-balanced original B, strong tournament total; choose any true early group X and late group Y, all edges X→Y, λ=1 on complete XY. Now costs exact sums over actual lower labels z supporting some Y of |M(z)∩X| plus actual upper labels z supporting some X of |M(z)∩Y| (no closure inflation). Thus necessary true cross incidence >τ|X||Y|. If each row has lower omissions≤r_L and upper≤r_U, cost/edges≤r_L/|Y|+r_U/|X|, giving asymmetric threshold from any positive integer split |X|+|Y|=w. In particular one side common allows single-source/single-target complementary choice, threshold w−1≥r/τ=(3+sqrt6)r/2 for that side's row slack. These are purely actual incidence criteria. No proof of arbitrary remaining D9 width/grade.
+
+---
+
+### Jointly convex exact trim probability and asymmetric true support costs
+
+Use full true antichain windows and weighted simultaneous relative capacity of1883, any finite P, no degree/width restriction. For a,b≥0 define
+G(a,b)=(1−ab)_+²/[2(1+a)(1+b)].
+This is the exact probability that independent uniforms on [a/(1+a),1] and [0,1/(1+b)] appear in that order. If ab≥1 they are disjoint/reversed and probability0; otherwise integrate the overlap triangle. Unlike the prior fixed-sum lower F(a+b), this retains both actual directional support budgets separately.
+
+#### Global convexity and monotonicity (rigorous)
+In active open region ab<1, G is positive and nonincreasing in both variables: logarithmic derivative in a equals −2b/(1−ab)−1/(1+a)≤0, similarly b. Inactive region identically zero; crossing the active boundary also preserves nonincrease.
+
+Set X=1+a,Y=1+b, u=1/X,v=1/Y. On active region, u+v>1 and the exact expression
+2G=X/Y+Y/X+XY+2−2X−2Y.
+Its Hessian diagonal entries are 2Y/X³,2X/Y³, cross entry 1−1/X²−1/Y². Determinant equals
+4u²v²−(1−u²−v²)² = ((u+v)²−1)(1−(u−v)²)≥0,
+since u,v∈(0,1], so Hessian positive semidefinite there. The truncated expression G is continuously differentiable across ab=1 with zero gradient there (positive-part squared numerator, positive denominator). Along every line segment in nonnegative quadrant, active and zero parts meet only finitely many times unless the line is wholly boundary; on active pieces second derivative≥0, on zero pieces derivative0, and first derivative continuous. Thus G globally jointly convex, even though active region itself need not be convex. Also G(a,b)≥F(a+b)=½(1−(a+b)/2)_+² as1862 (fixed sum, worst equal).
+
+#### True fixed comparisons and separate weighted graph budgets
+For actual incomparable B names x,y, normalize conditional windows to their genuine pair envelope [min ℓ,max t]. To lower original reverse P(y<x), extend y's upper endpoint to max t (stoch later) and x's lower to min ℓ (stoch earlier), so exact conditional lower bound G(a0,b0) where a0 is y's normalized lower trim odds and b0 x's upper trim odds. They obey a0≤(ℓ_y−ℓ_x)_+/w_y and b0≤(t_y−t_x)_+/w_x because the envelope-extended denominators at least the actual corresponding widths. Monotonicity and true outside Jensen now yield
+P(y<x)≥G(A_xy,B_xy),
+A_xy=E_actual[(ℓ_y−ℓ_x)_+/w_y],
+B_xy=E_actual[(t_y−t_x)_+/w_x].
+This is exact asymmetric improvement of F(sum); no common intersection needed.
+
+Choose fixed true majority graph E, actual weights λ_xy≥0 independent of exterior charts, W=Σλ>0. The two separate true common-closure-free capacities of1883 give weighted sums Σλ A≤C_L, Σλ B≤C_U, where
+C_L=Σ_{z∈L*} max_{y:z∈D(y)} Σ_{x:z∈D(y)\D(x)} λ_xy,
+C_U=Σ_{z∈K*} max_{x:z∈U(x)} Σ_{y:z∈U(x)\U(y)} λ_xy.
+All actual labels, maximal target/source choices and incidence weights. Weighted joint Jensen, then monotonicity, proves some fixed E pair has both directions≥G(C_L/W,C_U/W) (forward known≥1/2). This includes absolute F etc as weaker statements.
+
+In particular choose all original majority tournament edges weights1, W=w(w−1)/2. Then C_L≤E_L, C_U≤E_U where E_side are actual total omitted-edge incidences on that side. Thus
+δ(P)≥G(2E_L/[w(w−1)],2E_U/[w(w−1)])
+with a pair in actual antichain B. If true row side slack bounds a,b, substitute 2a/(w−1),2b/(w−1). Mixed budget worst symmetric, but actual asymmetry improves.
+
+Under no-balanced B, original strong order total. For any actual early group X size x and late Y size y with x+y=w, take complete true strong biclique. If row lower omissions≤a and upper≤b, its true separate costs satisfy C_L/W≤a/y, C_U/W≤b/x; hence balance whenever
+xy>ab and 3(xy−ab)^2≥2xy(x+b)(y+a).
+This is just exact G(a/y,b/x)≥1/3 (with x,y positive integers). In particular if all actual upper supports common (b=0), choose actual first B name as source x=1, all others targets y=w−1; condition w−1≥2a suffices. Dual for lower common choosing last B as sole target. This specific star selection requires no-balance total strong order for existence by contradiction, not every arbitrary majority tournament having source/sink. For small a use stronger prior actual recursive results if applicable; this is a simple linear asymmetric threshold.
+
+#### Tangent support-price family (optional LP)
+Any chosen point (a_*,b_*) on the true active boundary G=1/3 yields direct linear sufficient cost criterion by convexity. The negatives of gradient entries are
+u=(1/3)[2b_*/(1−a_*b_*)+1/(1+a_*)],
+v=(1/3)[2a_*/(1−a_*b_*)+1/(1+b_*)].
+If u C_L/W + v C_U/W ≤ u a_*+v b_*, then the tangent lower bound guarantees G(C_L/W,C_U/W)≥1/3. Since C_L,C_U are maxima of actual linear incidence weights, can use fixed analytic λ or optimize a weighted linear support graph LP (real labels/edges, W normalized1). No per-cap shape sign table or chart-dependent scoring.
+At symmetric boundary a_*=b_*=1−sqrt(2/3) this reduces to a+b≤2(1−sqrt(2/3))=τ. At (.5,0), gradient ratio v/u=3 (u=2/9,v=2/3), giving a+3b≤1/2, and dual 3a+b≤1/2. Intermediate boundary points provide a family of true asymmetric fixed-price support inequalities.
+
+All theorems retain the original actual full order-polytope weights and fixed names. Thresholds sufficient, not claimed sharp or globally resolving remaining width cases.
