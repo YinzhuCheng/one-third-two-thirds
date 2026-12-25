@@ -10794,3 +10794,119 @@ Base empty and c exact negative; 3c after width gate only positives23c4,234c,243
 Base3 c initial: reduced3 reserve147; reduced13 upper225−108r positive only r1/r2 total126, paid. Reduced013 with at least one actual0<4 before1 hole−27, at most5 after1 +3, strictly negative. Remaining groups for fixed1/2 slots: exact 0-initial −36−18m+12a, 0-late bound6N[a−(m+1)+(N+1)/2], positive positions may enlarge coefficients to +6/−6 when actual2 before0 (original −6/−18). Actual N≤m, m+a≤7 gives combined positive only m1≤48,m2≤30; m≥3 nonpositive by shared quadratic/linear scalar bounds. For each fixed2 slot at most one m1 and one m2 debt (if2 before1,r1 implies slot2=1 and excludes competing r2 before2), total78<same actual reduced23 donor120. No donor reuse, same fixed original J and actual exterior slots.
 
 Thus all five base types strict and all cap guards genuine; full Q02c143 mathematical direct-paper PASS. Combined earlier65/66 this completes C8474 solezero all66 original strong words in direct literal/analytic donor style. No historic source count or grade changed by this audit.
+
+
+## Actual known two-head tags 37 and 42: exact old1292 guard replacement and true q0 scope join
+
+The authoritative primary 1308 (tag37, 211/211 modern selected/joint strict) and1306 (tag42,185/185 modern selected/joint strict) delegate all other original words with all marks and residual10234 nozero to old1292. Their shared lower core is 0 incomparable chain1<2, with all three below actual upper two, fork3∥4 or chain3<4. Each graph has exactly three canonical original B orders01234,10234,12034 (tag37 upper symmetry quotiented canonically, tag42 no automorphism). Fresh fixed prices in 0335 / 0341 eliminate original01234 and12034 for arbitrary true m retaining all actual C including zero marks, and10234 m0. Join actual modern marked residual10234 complete, giving all q0 strong orders and all true m=0,1,2. Original q1 and q≥2 separate common entrance audits. Root and separate independent scalar audit PASS. No new historical group's numerator; existing185/211 counts unchanged. Tag19 independent m0 and tag37 independent alternate m0 rank/Gamma proofs appended (no duplicate grade).
+
+# Tag42 actual old1292 all guards — fixed topchain scalar donor
+Independent and root PASS; no new historical source count. Source w6_W4_A1B6_two_root_true_shape42_all_q0_candidate_1306.md and curator librarian_A1B6_known20_actual_old1292_guard_audit_20261226.md. Actual graph 0<3,4; 1<2,3,4; 2<3,4; 3<4. Three actual original B words 01234, 10234, 12034. Scope all-m 01234 and12034; m0 only 10234 (modern marked residual handled separately). Keep every actual C including selected zeros in exterior; raw caps K=[6,7,7,8,8] bound and monotone by graph. Actual q0 a→B, b→a. For old all-m no zero-cap gate needed; m0 min(K0,K1)=0.
+
+For each fixed actual exterior word, a-restoration gives multiplicity A=n+2 if n B labels initial, and signed score Sa_i=A−3(n−r_i)_+, where r_i is B zero-based rank-before if initial, n if late. B pair signed contribution A times (+1 forward,−2 reverse). Sum over actual B words for each literal late suffix. Write N(X,Y,...) for weak positive slot ranks within successive cap bounds; N(empty)=1. Exact coefficients of three fixed scores (columns):
+Suffix | J0=Sa0+2S01 | J2=Sa1+2S20 | J1=3Sa1+S10
+01234 | 6 | −6 | 2
+10234 | −6 | −6 | 8
+12034 | −6 | 6 | 8
+1234 | 6 | −9 | 3
+0234 | −9 | −12 | 3
+2034 | −9 | 6 | 3
+234 | −9 | −33 | −7
+034 | −12 | 6 | −2
+34 | −33 | −39 | −27
+4 | −45 | −51 | −45
+empty | −57 | −63 | −63
+
+Common true topchain donor: if 4 initial then all B initial, empty suffix; if 4 at positive slot v≤K4 and 3 initial, suffix4; else 3 at positive slot q≤min(K3,v). Actual core caps A=min(K0,q)≤6,B=min(K1,q)≤7,C=min(K2,q)≤7,B≤C. Thus whole signed sum = empty coefficient+ Σ_{v=1}^{K4}(suffix4 coefficient+Σ_{q=1}^{min(K3,v)}G). All actual ties preserved, no cap scan.
+
+## J0, original01234 all m
+G=−33−12A−9C−9(AC+min(A,C))+6N(B,C)+6D, D=N(A,B,C)−N(B,A,C)−N(B,C,A). Exact pair insertion
+D=A N(B,C)−Σ_{i≤min(A,B)}(2A−2i+1)(C−i+1)−Σ_{j≤min(A,C)}min(B,j).
+Increment B from i−1 to i gives 6[(C−i+1) f(i)−(min(A,C)−i+1)_+] where f=2i−A if i≤A, else A+1. When f≤0 increment nonpositive; when f≥1 first product ≥ subtracted quantity, so nonnegative. Hence maximum B=0 or C. At B0 G≤−33.
+At B=C,A≤C, summing arithmetic powers yields
+G=2A³−6A²C−6A²+3AC²−6AC−23A+3C²−6C−33.
+At B=C,A≥C:
+G=−3AC²−12AC−12A+2C³+3C²−17C−33, decreasing A.
+First difference A→A+1 for A≤C is 6A²−12AC−6A+3C²−12C−27, decreasing since derivative12A−12C−6<0. At A=1 it is negative for all C≤7; at A0 ≤0 for C≤5, positive for C6/7. Maximum A0 for C≤5, A1 for C6/7. G(0)=3C²−6C−33; G(1)=6C²−18C−60. Convex first polynomial and increasing second on C≥6 give q-envelope from upper C=min(q,7) and C0:
+q=1,...,8: −33,−33,−24,−9,12,48,108,108.
+Prefix sums −33,−66,−90,−99,−87,−39,69,177. Increasing envelope implies any prefix q≤v maximized at empty or full length v. Thus suffix4 price−45 yields for v≤6 ≤−45 each, v7≤24,v8≤132. Even taking all six initial donors and positive later terms is negative (when v7/8 present all six necessarily present). Empty−57 reinforces. Strict all actual caps.
+
+## J2, original12034 all m
+G=−39+6A−33C−12N(A,C)+6N(C,A)−9N(B,C)+6[N(B,C,A)−N(A,B,C)−N(B,A,C)].
+Pair combo including −33C ≤−33C if A≤C; else exact C(6A−9C−36)≤−9C² since A≤6.
+For each true 1≤2 pair slots i≤j, if j>A triple difference nonpositive; if j≤A exact A−2j (0 insertions after 2 minus both before). With −9 weight per pair, positive only j1 max15,j2 max3, each at most j pairs, total≤21. If C≥2 pair combo reserve≤−36, pays 21; if C1 positive≤15 and pair combo ≤−9, total G≤3 (−39+36−9+15=3); if C0 G≤−3. Thus G≤3 uniformly, suffix4−51 pays ≤8*3; empty−63. Strict.
+
+## J1, original10234 m0 only
+Actual minimal first retained C supports at least one root, min(K0,K1)=0, hence min(A,B)=0. G=−27−2A−7C+3(AC+min(A,C))+3N(B,C).
+A0 maximize B=C: convex polynomial 1.5C²−5.5C−27 at C0 or max C.
+B0 and A≤2: piecewise-linear C expression max at C0 or A (slope for C≥A is ≤−1), both ≤−27. A≥3 increasing C on both sides, C=min(q,7)≥A then maximize A=min(q,6), expression−27−7C+A(1+3C).
+Combining both branches gives common q-envelope −27,−27,−18,−3,18,45,56,56. Prefix sums −27,−54,−72,−75,−57,−12,44,100. Increasing envelope again ensures any prefix maximized at empty or full. Suffix4−45 yields for v≤6 ≤−45 each; v7≤−1,v8≤55, so negative even if last positive appears. Empty−63.
+All fixed positively weighted ORIGINAL strong pairs per entire scope. No conditional per-profile direction change, cap-profile scan, or old tag assignment. Scalar core formulas are literal weak-slot sums; q envelopes derived by common convexity/monotonicity and topchain donor.
+
+
+# Tag37 old1292 all actual guards — common lower core topfork donor
+Complete old1292 actual guard, independent and root PASS. Actual graph 0<3,4;1<2<3,4, upper3,4 incomparable, width2. Source1308, actual old1292 map. Actual original B canonical words 01234 and12034 all m, 10234 m0 only. Keep all actual C including selected zeros as exterior; raw cap limits [6,7,7,7,7], monotone actual graph. q0 a→B,b→a. All-m no root zero cap requirement; m0 min(K0,K1)=0. Modern marked10234 separate.
+
+Use exact same three fixed scores and analytic core functions as tag42 proof w4_A1B6_tag42_old1292_all_actual_guards_fixed_topchain_scalar_donor_0335.md: J0=Sa0+2S01 on01234, J2=Sa1+2S20 on12034, J1=3Sa1+S10 on10234 m0. Core graph exactly same 1<2 with 0 incomparable both. For each fixed physical upper order, the three literal whole words, prefix counts, signed first gap coefficients, and G(A,B,C) are exactly same as tag42; independent upper names enter no score. Let upper caps U=K3,V=K4, L=min(U,V). If both upper labels early, all B early, coefficient is 2 Cempty. If exactly one is late, all lower labels and other upper early; coefficient per possible chosen upper positive slot C4. If both late at slots u≤U,v≤V, lower core slots≤q=min(u,v), core cap truncations A=min(K0,q),B=min(K1,q),C=min(K2,q). Upper literal order unique for u≠v and two for u=v. Number of pairs with min q counting ties twice is (U−q+1)+(V−q+1)=U+V−2q+2. Thus exact signed sum
+2 Cempty +(U+V) C4 + Σ_{q=1}^L (U+V−2q+2)G(A,B,C).
+This is a real slot fiber identity, no averaging of cap profiles.
+
+J0: tag42 analytic common q envelope g(q) for q1..7 is −33,−33,−24,−9,12,48,108. First six prefix sums −33,−66,−90,−99,−87,−39 are nonpositive. Decreasing nonnegative weights w(q)=U+V−2q+2 therefore give nonpositive weighted sum for L≤6 by Abel summation (Σ w g=w(L)P(L)+2Σ_{i<L} P(i)). If L=7 then U=V=7 forced by actual cap, weighted sum at this sole endpoint is −690, equivalently 2(P1+...+P7) where P7=69. Hence strict even before one-upper terms; 2Cempty=−114, C4=−45.
+
+J2: same core analytic uniform G≤3. Total positive upper pair multiplicity UV+L≤8L≤4(U+V), so weighted G≤12(U+V), paid by C4=−51, empty−126 strict.
+
+J1 m0: actual min(K0,K1)=0 gives same tag42 scalar core analytic envelope g(q)=−27,−27,−18,−3,18,45,56. First six prefix sums −27,−54,−72,−75,−57,−12 are nonpositive, so weighted sum nonpositive by same Abel identity if L≤6. If L7 then U=V=7, exact envelope weighted sum −506=2Σ_{i≤7}P(i) with P7=44. Thus C4=−45 and 2Cempty=−126 strict. This is also a separate direct alternative to signed m0 Gamma audit, not needed for new net.
+Consequently both remaining marked canonical B words all true zero configurations and all m0 canonical words proven by globally fixed original strong scores. No old tag inference, no profile/cap sign scan; true common-core donor only. The single forced top endpoint is exact scalar bound from cap7 and weighted rank prefixes, not a per-cap-order table.
+
+# Independent analytic scope audit tag42 0335 and tag37 0341
+
+Actual common core lower0,1<2, with 0 incomparable both. Both true uppers3 and4 above every lower; tag42 upper chain3<4, tag37 upper fork3∥4. All physical C words retained incl all actual zeros. True raw caps [6,7,7,8,8] or [6,7,7,7,7], true q0. Canonical original words01234/12034 all m,10234 m0 (modern residual marked body1306/1308 separate).
+
+Literal rank reconstruction from actual B words: for each true prefix length n, V=n+2 and S_ai=V−3(n−rank_before_i)_+; same literal fixed pair signs. The three true whole orders01234,10234,12034 give exact suffix rows for J0,J2,J1 respectively:
+01234=(6,−6,2),10234=(−6,−6,8),12034=(−6,6,8),1234=(6,−9,3),0234=(−9,−12,3),2034=(−9,6,3),234=(−9,−33,−7),034=(−12,6,−2),34=(−33,−39,−27),4=(−45,−51,−45),empty=(−57,−63,−63). Independent reconstruction exact; these are true small rank identities, not finite cap signs.
+
+J0 D=N(A,B,C)−N(B,A,C)−N(B,C,A): for each 1-slot i≤B and 2-slot j≥i≤C, actual 0 positions give A minus 2 times pre/between corrections; summing yields printed D identity and B difference f(i)=2i−A for i≤A, else A+1; the residual subtract (min(A,C)−i+1)_+ never exceeds C−i+1. Thus B profile decreasing before f≥1 then increasing, including f0 negative/zero, so endpoints only. At B=C,A≤C polynomial as source obtained by sums of i and i²; at A≥C decreasing. A-difference 6A²−12AC−6A+3C²−12C−27 decreases on [0,C]. At A1 equals 3(C−9)(C+1)<0 for C≤7; at A0 positive only C6,7. Hence A0/1 exact envelope by simple scalar conditions. Convex A0 and increasing A1 on relevant C range give common q upper sequence, no per-shape maxima. Actual topchain cumulative sum with suffix4 reserve−45 and empty−57 strict.
+
+J2 pair combo exact: if A≤C, N(A,C)≥N(C,A) so −33C−12N(A,C)+6N(C,A)≤−33C. If A>C evaluate as C(6A−9C−36)≤−9C² for A≤6. For each actual (i,j) 1≤i≤j chain slots, if j>A triple difference nonpositive; if j≤A, A−j+1 holes after2 versus j+1 holes before/between, difference A−2j. With −9 per pair, positive only j1 ≤15 and j2 ≤3 (at most j choices each), total≤21. For C≥2 reserve≤−36, C1 reserve≤−9 and max15 positive, C0 base≤−3. Genuine common G≤3. Topchain −51 per at most8 q pays. Strict.
+
+J1 m0 true min(K0,K1)=0 implies min(A,B)=0. A0 exact convex 1.5C²−5.5C−27 with B=C. B0 A≤2 piecewise-linear max at C0 or A, A≥3 increasing C then A, exact formula −27−7C+A(1+3C) with C=min(q,7),A=min(q,6). This gives common q envelope via explicit scalar endpoint and actual support bounds. Topchain −45 per upper slot, cumulative positive at most55 at v8, earlier negative reserves and empty−63 pay.
+
+Tag37 true upper fork differs only upper placements, not core or prices. If both upper initial two literal orders; exactly one late one per positive slot; both late min q has U+V−2q+2 actual placements (equal slot counts twice by literal order), exact true weight, no other factor since upper pair absent from scores. Abel identity with actual decreasing weight w(q)=U+V−2q+2 gives nonpositive when L≤6 for J0/J1 because common envelope prefix sums nonpositive through6. L7 forces U=V=7, weighted sums respectively 2Σprefix=−690,−506, exact. J2 total multiplicity UV+L≤8L≤4(U+V) pays≤12(U+V) against genuine suffix upper reserve−51(U+V), empty strict. All three original fixed-price guards complete.
+
+Thus both 0335 and0341 independently mathematically PASS, same global actual J per original B strong-word scope, no finite cap profile, no historical count. Prior 1306/1308 all marked modern replacements must be joined separately; these fresh proofs fill precisely their explicit old1292 guards.
+
+
+# Known tag19 actual A1/B6 m0, both root orientations, strict common-rank donor
+Actual true B on 0..4 edges 0<2,3,4;1<2,3;2<3; raw caps (7,6,7,7,5), nested under true relations. This is source1314 graph, m=0 only; true q0 a before all B strongly, b below B, a incomparable B, all retained C′ above a,b, no true exterior below B. First actual C′ must support some B (otherwise actual C-min would be a zero), so genuine min root caps=0. Empty C′ all0. Choose original global stronger root orientation h→k (h=0 or1, other k), fixed J=2Sa,h+S_h,k. Actual initial B order ideal I; m0 true a multiplicity |I|+2, number a-before-h choices 2+rank-before-h (or all if h late). Exact common early-prefix numerator for each literal I from this count:
+I orders in table by ideal 0,1,01,012,0123,04,014,0124,01234.
+h0 coefficients [3,0,−6,−15,−24,0,−18,−54,−108].
+h1 coefficients [0,3,−6,−15,−24,0,−21,−60,−117].
+These exact short literal merge sums follow from rank count, independent actual raw caps, not a cap-profile verdict. Both-root late impossible actual min0. Every tail volume is actual nested Γ gap integral preserving all roles and true deadlines, weight of an I literal early word included above.
+
+If h cap not0 but other root cap0, positive singleton h impossible, all nonpositive and all-initial strict. Otherwise only actual debt3 times tail of singleton h. Let H01 tail 2<3 plus free4; H012 tail3,4 free; H0123 tail4. For h0 singleton tail chain1<2<3 and free4: delete true first chain member1, max actual chain cap≤7, remaining tail degree3. Actual chain FKG minimum-coordinate bound and positive Γ tilt as in E0210 yield H0≤(7+3)/3 H01=10/3 H01. Thus 3H0≤10H01, reserve6H01 leaves4H01. Delete true2 from chain2<3 plus free4, ratio≤(7+2)/2=9/2 gives18H012, reserve15 leaves3H012. Delete actual3 from two free tail marks3,4, ordinary rank cap+remaining degree gives H012≤(7+1)H0123, remaining ≤24H0123, paid by exact reserve24. Other negative groups unused, all-initial strict.
+For h1 singleton tail actual0 below EVERY remaining mark2,3,4. Conditional on actual raw gaps and latter three labels, volume to restore0 at most their minimum. Uniform sorted three labels with actual upper deadline/order restrictions on fixed literal order have expected minimum≤T/4 via decreasing deadline FKG; T true max cap physical length of latter labels. Mixture over true literal orders retains this bound, each fixed cap-deadline restriction genuine. Positive Γ degree3 tilt gives E[T V3]≤(7+3)EV3; hence H1≤10/4 H01. Debt3H1≤7.5H01, reserve6 leaves1.5H01≤6.75H012<15H012 from same two-chain deletion. All true original weights and fixed price, no per-fibre direction selection.
+Thus m0 all actual tag19 original B strong words excluded by one of two fixed choices (once original root orientation chosen). m1/m2 remaining original words not claimed, no historical source count.
+
+# Actual tag37 nozero, both original root orders, fixed score and true common upper fork Gamma
+
+Actual graph 0<3,4 and 1<2<3,4, with upper3,4 incomparable. Actual B5 all above b and incomparable a; true zero C-minima absent. All actual C retained. q0 a strongly before all B; original root direction h→k fixed, choose J=2S_a,h+S_h,k. True raw caps [6,7,7,7,7], nested along actual graph; actual min of root caps0 by first C nonzero support (empty C sentinel all0). For every early B ideal I size n, a multiplicity n+2. If h early, raw S_a,h=n+2−3(n−rank_before h); if h late it equals n+2. S_h,k=(n+2)(3I[h before k]−2). Each actual first-gap literal word contributes this once, first-gap Gamma factorial cancels. If only k early, J=0 (h late, k earlier). If only h early and no k, n≤3, h necessarily first and J=12−3(n+2)=6−3n: singleton +3, n2 zero, n≥3 negative. Thus unique positive debt is I={h}, possible only h cap0, k positive.
+
+Both-root-early actual ideals and exact raw coefficients (order I increasing; computed by literal actual early linear extensions):
+I={0,1}: −6 both head orientations;
+I={0,1,2}: h0 −21, h1 −18;
+I={0,1,2,3} or {0,1,2,4}: h0 −36 each, h1 −30 each;
+I={0,1,2,3,4}: h0 −102, h1 −84.
+For I={0,1,2} early orders 012,102,120, and for one upper appended to those, three orders. For all early both upper permutations appended, six orders. Direct rank formula above yields all coefficients without any native cap table.
+
+Write W3 for actual late volume of 2<3,4 averaged over actual positive Exp gaps; W2 for both upper marks 3,4 (no actual mutual comparison), W1, W1' actual single upper volumes. All use same raw exterior law, positive coefficient Gamma weights and exact early factorial cancellation. For h=0, debt W4* actual late1<2<3,4. Conditional on literal upper order, actual nested deadline region under uniform order statistics up to T=max upper widths (at most7 raw gaps). Deleting initial 1 bounds volume by T/4 times remaining 2<3,4 (conditioned first rank of three remaining labels). Deleting 2 analogously bounds W3 by E[T V2]/3. True FKG is association of order statistics of independent uniforms and decreasing actual deadline event, valid separately on each upper order; averaging the true two sectors preserves inequality. Actual positive Gamma homogeneous moments give W4*≤(7+3)/4 W3=(5/2)W3, W3≤(7+2)/3 W2=3W2. Then J≤3W4*−6W3−21W2−36(W1+W1')−102≤−(33/2)W2−36(W1+W1')−102<0.
+
+For h=1, only extra one-root ideal {1,2} has coefficient0. Debt W4* actual late0,2 both before3,4, with 0 and2 mutually incomparable. Delete0 and integrate its legal length up to min(upper coords, own cap); conditional on literal upper order, this min is second remaining rank of actual 2<3,4. Under actual sorted-uniform law with true descending deadline conditioning, its mean≤2T/4. Thus W4*≤(7+3)/2 W3=5W3. Same W3≤3W2. The actual W2=E[T3 T4], where both real widths are cumulative prefixes of at most7 raw Exp gaps, so W2=K3 K4+min(K3,K4) ≤8 min(K3,K4)≤56, and W1=K3,W1'=K4 (unmarked m0 genuine unit gap shapes). Hence
+J≤3W4*−6W3−18W2−30(W1+W1')−84
+≤9W2−30(W1+W1')−84
+≤(3/2)W2−84≤0.
+Nonpositive contradicts original strict positivity under no balance; no demand for strict per-word negativity. If k cap0 or both roots cap0, unique singleton h debt absent and all residual terms nonpositive (all-initial strict). This completes both actual original root orientations, independent of original B successor order and real C support, using only globally fixed J for that orientation. Combined with modern original1308 marked residual word still requires checking all OTHER marked original orders (old1292). This is no full tag37, no new count. Independent audit PASS.
+
+
+# Independent tag37 nozero Gamma audit — PASS
+Audited w4_A1B6_tag37_nozero_common_two_upper_fork_fixed_rank_Gamma_20261226.md versus actual1308 and actual old1292 map. Graph 0<3,4;1<2<3,4; width2, no selected zeros, true cap [6,7,7,7,7]. Both original head orders cover all three canonical words at m0, modulo true upper symmetry. Original fixed J=2Sa_h+S_hk valid. At least one actual root forced early by first retained C nonzero support, or all caps zero; hence empty early ideal excluded. One-root ideals as claimed, only singleton h gives +3; other root alone gives zero. Independently replayed all both-root actual early ideal permutations and obtained h0 coefficients −6,−21,−36,−36,−102; h1 −6,−18,−30,−30,−84. Exact.
+For each fixed actual upper order, uniform sorted positions up to T=max(T3,T4) have coordinatewise association because independent uniforms do and order statistics are coordinatewise increasing maps. Conditioning on all actual prefix upper deadlines (decreasing event) reduces mean of each rank. In h0 deleting first chain mark leaves 3 sorted coordinates, expected first≤T/4; in h1 deleting 0 leaves 3 coordinates, its legal range ends at min uppers, rank2≤2T/4. Dropping 2 analogously yields first expected≤T/3 with two sorted uppers. All deletion fibers and weighted sectors valid. T is total of K=max(K3,K4) independent unit-exponential actual gaps, K≤7, independent of normalized proportions; any homogeneous volume V_d(Tu)=T^d V_d(u), so E[T V_d]=(K+d)E[V_d] when K>0, and K0 zero tail directly. Hence W4/W3 ≤5/2 or5, W3/W2≤3. h0 final −33/2 W2−36(W1+W1')−102<0; h1 9W2−30(W1+W1')−84≤1.5 W2−84≤0, using actual W2=K3K4+min(K3,K4) ≤8min≤4(K3+K4) and ≤56. Nonpositive contradicts strict original-majority positivity. Full m0 both heads independently PASS, no marked or historical source count. Minor clarification for paper: explicitly exclude empty early ideal before saying unique positive debt; follows true min root cap0. No correctness gap.
