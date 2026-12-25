@@ -3198,3 +3198,45 @@ The **actual** c-extra slots beyond x, with their true w-shift weights, are paid
 
 
 **Exact original source scope.** The above fixed original price excludes the actual x-first 30 chart orders, y-first earlier-d 40 and y-first later-d 20 chart orders, including all true physical ties. The original case2_5 part0 entries0–19 and part1 entries0–14 (35 whole groups) consist wholly of these 90 actual chart members; no partial group is counted. The eight remaining original groups (part1 entries15–19 and part2 entries0–2) contain exactly the 18 c-first actual chart words, and are not claimed by this theorem. The earlier 86 strict source controls were in case2_1 and case2_2, disjoint from this join. Thus the strict grade of source1252 is 121/274 (44.16%). Remaining strict obligations: 38 case10_5,50 case2_3,57 case2_4,8 case2_5. The independently replayed finite backup remains available, but is not counted again or confused with strict local proofs. No mother-family geometry count changes.
+
+
+### 1322 tag49 actual selected slot 1: true common-top leaf rank donor (strict 20 source controls)
+
+Original source 1322, tag49. Actual B x=0,y=2,v=1,z=3,u=4, graph x<v<u and x,y<z<u. True common top u. Original selected slot1 x→c→y→v→z→u, actual q0 a→x. Use fixed Scy (one actual original strong edge), rather than original 5Sxc+16Scy. Actual full C word including selected c, optional spectator and all actual supported C retained. Scope original selected1 ordinary20, full m1/2, 60 chart/base, no nested. Transfer original1790 head-prefix mechanism with true cap changes and common-top tail-order constraint accounted explicitly.
+
+Delete a,x,y from full C exterior and freeze true v,z,u physical positions; only actual tail orders v,z,u or z,v,u. Real head x must precede every tail; y precedes z,u but not v. In full C word actual physical cap bounds X≤8,Y≤7,V≤7,Z≤8,U≤9: a is incomparable each B; x misses y, y misses x,v, v misses y,z, z misses v, u misses no other B. With Δ9 each cap is at most 1 plus the remaining allowable missed C names. Thus y prefix after retaining tails B≤8 (only v can add one preceding physical gap before z); both heads common-start. If c is first in C word then every B physical cap≥2, since actual selected c incomparable to every B label. If c is second, no blanket cap≥3 is assumed (the earlier C name may be supported).
+
+With no true tail initial, literal head pair count N(A,B)=AB+min(A,B), a-weighted W=2N(A,B)+A+B+2. For y prefix K before actual c, count Wy(K)=2N(A,min(B,K))+A+min(B,K)+2. With actual k0 initial tails, x forced first gap and a weight 2+k0+1_{x initial}+1_{y initial}; use literal head orders throughout. Scy=W−3Wy.
+
+###### c not first in true C word
+If any tail physically before c or c physical rank≥3 then actual K≥3, and weighted head prefix fraction Wy/W≥min(B,K)/B≥3/8 or1. This follows from true N prefix ratio N(A,B0)/N(A,B)≥B0/B, with x-initial subcount ratio (B0+1)/(B+1)≥B0/B, y-initial contribution always inside c prefix. If actual tails initially present, x forced first and its a weight constant; same ratio. Thus Scy≤0.
+
+Only c physical rank2, no tails before c, K=2,k0=0 remains. If B≤2 all y before c. For B≥3,A1 score3B−28≤−4; for A≥2 exact Wy(2)=5A+8, and if A≤B score(2B−12)A+B−22, if A>B score(2B−14)A+3B−22. These are nonpositive for B≤7 (A≤8 then second branch at B7 decreases/in fact−1). Positive only B8 with A≥4, score≤4A−14; actual B8 forces Y cap7, leaf v before z, z physical a≥7. Fix actual z slot a and u slot b≥a. True v slot j≤7 and j≤a. Source debts at j=4,5,6,7 ≤2,6,10,14 respectively (A≤j). Move actual v to physical first slot1, preserve exact z,u; since v<u and y waits z not v this is legal, and actual full c prefix now K3,k0=1. x forced first; W=4(B+1)+3, Wy=19 for B≥3, so source B8 gives donor ≤−18. If actual v cap≤6 this pays all debt. If actual v cap7, both j2,j3 true v-before-z orders present, A=2 or3: any positive B8 source has A≥4, hence same actual exterior x cap X≥4 since A=min(X,j), so mandatory j2,j3 donors have exact A2,A3; if X≤3 there is no positive source, hence donors≤−6,−2. Total reserve26 versus debt32, deficit≤6 per (a,b). If such deficit exists, actual z cap≥7,u≥7,v cap≥7. Use one extra genuine donor v1,z physical6, same actual u=b. This original z slot is legal (z<u, both heads before z), full C word unchanged. Now B≤7,K3 and donor Scy≤−22 if B≥3, else all y before c. It pays both possible a7/8 deficits≤12 for the same fixed u. This donor lies in a distinct z6 row, not among the v1 donors at a7/8. Other rows nonpositive by above. Hence c-not-first complete with enlarged true v cap7.
+
+## c first: exact common-top u-column
+Every physical cap≥2. As in original1790, when z first among tails true order z,v,u, both heads before z. If first tail slot a=1 both heads initial and Scy≤−20. If a≥2 no initial tail, Scy=2N−8A+B−13, enlarge B to a (monotone). Then coefficient in A is2a−6, at a2 actual A2 (caps≥2), at a3 coefficient0, at a≥4 maximize A=a. Thus upper f(a)=2a²−5a−13 for a≥2, and f(1)=−20.
+
+When v first, true order v,z,u, fix z physical a and v slot j≤a. Put B'=min(8,a+1). For j≥2 no initial tail, A≤j; enlarge B to B', then coefficient2B'−6≥0, enlarge A=j. Upper g(j,a)=j(2B'−6)+B'−13. If j1,a≥2, A1,k0=1, actual y initial prefix contains two real gaps before/after initial v; Wy=15, W≤4(B'+1)+3, giving g(1,a)=4B'−38. If a1 both heads before c, actual B2, k0≥2, upper g(1,1)=−36.
+
+Fix actual u physical slot b, z slot a≤b. Leaf cap V≤7; because common top v<u, actual v slots limited by V_b=min(V,b). Enumerate literal true orders: j≤a gives one v-before-z order, j≥a gives one z-before-v order, both at j=a; u follows both and no third tail order. Hence entire original true v column
+G0(a,V_b)=Σ_{j=1}^{min(a,V_b)} g(j,a)+(V_b−a+1)_+ f(a).
+This corrects the prior tag19 additional order z,u,v, which is not actual here. All actual contributions under fixed original Scy. Let S0(L,V)=Σ_{a=1}^L G0(a,V), then fixed b actual z prefix L=min(Z,b)≤min(8,b).
+
+With m=min(a,V),B'=min(8,a+1), the g sum for a≥2 is
+Q=(B'−3)m²+(2B'−16)m+B'−19,
+and G0(1,V)=−36−20V.
+For 2≤a≤V, exact upper G0=−a³+(2V+7)a²−5(V+1)a−13V−31. Increasing in a by concave derivative positive at2 and V. For V<a≤7, G0 linear slope(V+1)², and transition at V+1 increases by−V²+7V+14>0. At a2 rise from a1 is5V+15>0. For V≤6 a8 duplicates a7 by true B' cutoff. V7 has G0(8,7)=234>0, prior a7 positive; thus all these rows have negative-to-positive sign progression, sufficient for prefix maximum at empty or full endpoint. V1 is directly entirely negative (a1 −56, later Q=4a−30, for a2..7 negative, a8 duplicates7).
+
+For 2≤V≤6, ordinary sums give common polynomials
+12 S0(6,V)=−V⁴+10V³+85V²−730V−1116,
+12 S0(8,V)=−V⁴+10V³+205V²−730V−1380.
+Both convex in V on[2,6] (second derivative−12V²+60V+170 or +410 positive). Thus through any b≤6 true prefix nonpositive, since S0(6,V)≤max(−181,−131)<0 and sign progression. V≤4 entire real prefix through8 nonpositive, by S0(8,V)≤max(−163,−53)<0 on[2,4]. V5 gives S0(6,5)=−168 and S0(7,5)=−54, S0(8,5)=60. V6 gives S0(8,6)=207, and V7 gives S0(7,7)=148,S0(8,7)=382 by the same ordinary sum plus Q(8,7)=234. Thus possible positive fixed-u rows only at b≥7 (V6/7) or b≥8 (V5).
+
+For independent reproducibility the full early diagonal sum is the single polynomial
+S0(b,b)=−[b(b+1)/2]²+(2b+7)b(b+1)(2b+1)/6−5(b+1)b(b+1)/2−(13b+31)b−4b−6.
+It follows by summing the common cubic a≤b with exact a1 correction. In particular Σ_{b=1}^6 S0(b,b)=−1016 by ordinary power sums, and Σ_{b=1}^2 S0(b,b)=−183.
+
+If actual V5, total possible b8/9 debt≤120. Any such positive row forces actual Z≥8,U≥8; then genuine b1/2 full z prefixes present, V_b=b, reserve183 pays. If actual V6/7, any positive row forces actual Z≥7,U≥7 (since all true z prefixes≤6 negative, including V7 S0(6,7)=−136 by common cubic). Thus all original u slots b1..6 with full z prefix a≤b present, V_b=b, total true reserve1016. V6 has at most b7/8/9 debts207 each, total621. V7 has b7 debt≤148, b8/9≤382 each, total912. Both paid by the same actual early-u prefix reserve in that real exterior. V≤4 all nonpositive. No omitted u9 row; no obsolete z,u,v order used.
+
+Hence fixed actual Scy nonpositive over every actual full C word, contradiction of original c→y strong. Entire original selected slot1 20 source groups, all m1/2 covered by genuine common-top rank donor, no old finite sign or coefficient maxima. Independent and final mathematics/source audits pass. The 20 whole original controls (part 0, indices 0–19, 60 distinct chart/base members) are separate from slots 0, 4 and 5, so the source is now 80/174 (45.98%). The 32 selected-slot-3 and 62 joint controls remain; the distinct replaced slot-2 route is not included.
+**Independent guard correction integrated:** c second does not force all B caps≥3. The only potentially positive B8 row has actual A≥4, which forces X≥4 in the same exterior. Thus donor j2/j3 exact A2/A3 still holds, all other rank/cap bounds unchanged.
