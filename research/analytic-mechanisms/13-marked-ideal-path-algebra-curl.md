@@ -4771,3 +4771,33 @@ In particular balance if p_bad+Msum/[(w−q_max)(w−1)]≤1/3. This is a CONDIT
 The true event ℓ≥t is union over actual incomparable extremal pairs of the events u-coordinate before l-coordinate (any comparable pair cannot contribute). Therefore p_bad≤Σ_{l∥u, l∈L_max,u∈K_min} P_P(u<l), where each comparison is in full original law (their outside marginal order equals actual order). If exactly one possible incomparable extremal pair and its original l→u strong, then p_bad<1/3, but this alone need not leave enough gap budget for B balance; if instead u→l, use the preceding actual group-directed spectral mechanism. No claim that this complementary split exhausts all remaining cases with enough numerical slack.
 
 All results are actual support/degree and full-law conditional criteria. No width classification or invalid induced-poset transfer.
+
+---
+
+### 1893 — clean rational 3/2 degree threshold via five-point tangent
+
+Concrete sharpened corollary of1891/92, avoiding solving any calibration root. For every q≥5 actual mutually incomparable named probes sharing one identical actual strict lower set in a finite poset of max actual incomparability degree Δ, if
+**2(Δ+2)≤3q**,
+then there is a genuine balanced pair among the fixed q (dual equal upper). Width arbitrary. No novelty/historical source count asserted.
+
+#### A single rational symmetric five-point tangent
+For five ordered effective log lengths with adjacent gaps x1..x4≥0, let F=sum ten absolute prefix-uniform margins 1−exp(−distance), L=4x1+6x2+6x3+4x4. F concave. Evaluate its exact tangent at symmetric gaps (a,b,b,a) where a=ln(5/4), b=ln(16/13), so exp(−a)=u=4/5, exp(−b)=v=13/16. Let t=v(1+u)=117/80. Exact pair sum
+F0=10−[2u+2t+t²]=21351/6400.
+Gradient of outer two gaps g1=u+uv+uv²+u²v²=3841/1600, inner two g2=t+t²=23049/6400. Thus max gradient-to-L-weight ratio is λ=max(g1/4,g2/6)=7683/12800 (other ratio7682/12800). Since all gaps nonnegative, global supporting tangent gives
+F≤F0−2g1 a−2g2 b+λ L.
+Exact lower bounds a>2231/10000, b>2076/10000 follow from ln(1/x)=2atanh((1−x)/(1+x))≥2(z+z³/3+z⁵/5) with respectively x=4/5,13/16. Substitute these rationals to get
+F0−2g1 a−2g2 b+λ·(10·427/1000)<10/3.
+(The rational inequality is direct cross multiplication; equivalently (10/3−F0+2g1·2231/10000+2g2·2076/10000)/(10λ)>427/1000.)
+Therefore sum this tangent over all five-subsets of q ordered effective numerical lengths. Each pair occurs C(q−2,3) times, number of subsets divided by that =P_q/10. If global mean log distance L_q/P_q≤427/1000, then global absolute margin sum M_q<P_q/3. This is one exact symmetric tangent, not optimizing/checking each sampled cap profile. Same fixed original all-pair score as1888/91; numerical length sorting only absolute bound.
+
+#### Actual degree cap drives the log distance budget
+Under true common-lower stop and residual exterior freeze, a_i≤A=Δ−q+2 as1888. The degree condition gives A/q≤1/2. General exact integral envelope1891 shows
+L_q≤q² I(A/q)−7q/24, I(α)=∫_0^α(√(t+1)−√t)^2dt.
+I increasing. At α=1/2,
+I(1/2)=3/4−√3/2+(1/4)ln(2+√3)<2133/10000.
+For exact rational comparison: √3>173205/100000; ln(2+√3)=2atanh(1/√3); put z²=1/3 and z<577351/1000000. Upper bound logarithm by 2·(577351/1000000)[Σ_{n=0}^6 (1/3)^n/(2n+1)+(1/3)^7/(15(1−1/3))]. These rational bounds give I(1/2)<2133/10000. Hence
+L_q < (2133/10000)q²−(7/24)q < (427/1000)P_q,
+because (427/1000)P_q=(2135/10000)(q²−q) and 7/24>2135/10000.
+Consequently each true retained word has absolute pair margin sum <P_q/3, ruling out positivity of the same globally fixed all-strong ordered pair score. Weight by actual complete residual words and actual prefixes as1888. No per-fiber pair choice.
+
+This gives a simple linear parameter-complement condition Δ+2≤1.5q for q≥5, stronger than1891's rational 1.46q threshold, with one transparent rational tangent point and general subset identity. Sharper specific small-q thresholds remain1888 seven D10,1889 six D9. No assumption of actual joint independent uniform words; pair representation only.
