@@ -112,3 +112,5 @@ W_ij 是条件外尾在右尾先、左尾后的环切顺序中的真实比较量
 - [09：真槽关联矩阵的外代数](09-slot-incidence-exterior-algebra.md)：准确的同槽恢复阶乘、槽关联外积与三角环流行列式；把真实插位计数连到离散外微分和 Hodge 环流。07 新增同前驱强序阈值与条件式更紧平衡阈值。
 
 - [10：双侧真实旋转与直接跨不可比度证明](10-bidirectional-rotation-and-global-boundaries.md)：锐二项式概率函数，实际边界预算及余度2时全局缺集不交直接迫使真实共同核心。无需原侧序 CAP 作为额外前提。
+
+- [11：真实同前驱组、Poisson 切分与 Gamma stick-breaking](11-repeated-predecessor-poisson-stickbreaking.md)：D9任意四个真实同前驱名字内部有平衡对；真实度预算和有序块路径约束替代四根分支，亦给更一般遗漏重数与结构阈值。
