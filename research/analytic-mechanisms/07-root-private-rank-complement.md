@@ -451,3 +451,44 @@ B\ge2\left(\prod_{i=1}^{k-1}p_i^{-1}-1\right)+\sum_{j=1}^{k-2}\left(\prod_{i=j+1
 \sum_{z\in W_i}(m_i(z)-m_{root})+\lfloor(B+1)^2/4\rfloor\le pH'.
 \]
 若实际每相同 omission-count 层高度最大 t、实际宽 w_i，则每层大小≤c=w_i t（比较名的相同 omission-count 意味同真实嵌套 U 集；按rank层分解），写 p=cA+R0,0≤R0<c，最小整数 level extra总额 \(cA(A-1)/2+R_0A\)，故进一步必要 pH′≥此额+三角额。更细 #实际低遗漏名 m_i≤Δ−Q−h ≤c max(0,H′−h+1) 同时必须≥B−2h+2 为正时。快速真实支持变化（小 equal-level 高度）与宽中央带的内部大阻塞同时消耗同一度预算；长同支持链仍需 off-chain 全真实关系 profile 才是模块，不自动声称闭合。所有结论真原外词、真 q头守卫和固定比较，未新增任何原义务计数。
+
+
+### 真共同帽标记块的两头 deadline 秩界及任意正额外因子
+
+固定实际不可比 x,y、完整严格前驱相同。实际 R 是 r≥1 个不为两头前驱的真实标签集合。固定其它**全部**外部坐标后，R 的实际可行域为共同真自由区间 [A,A+Z] 的实际内部 order polytope（无隐藏各自帽）；两头共同真固定下端 ℓ≤A，首先实际后继都在 R 内，其余外后继在 A+Z 及以后。固定真实 R 内部词，z1…zr 为 A+Z U_s，U为 r iid uniform 的序统。真实两头首后继真秩 s≤t（实际头身份可换而**固定对不换**），令 a=A−ℓ,v=r+1。两头恢复真体积为 \(L_sL_t=(a+ZU_s)(a+ZU_t)\)。真实短窗早边际为 \(E[L_s(L_t-L_s)]/E[L_sL_t]\)，真 Dirichlet spacers 得
+\[
+M=\frac{(t-s)[aZ/v+Z^2s/(v(v+1))]}{a^2+aZ(s+t)/v+Z^2s(t+1)/(v(v+1))}\le\frac{t-s}{t+1}.
+\]
+交乘消 Z²，余非负 a²+aZ(s−1)/v；a0取等。故每真正条件层若 \(2t\le3s+1\)（特别相邻秩），固定原 x,y 的绝对边际≤1/3。真实 R 词和所有外部按其恢复质量平均，仍是原实际平衡对，不隐含两头每词同方向。
+
+上述秩界还可容许额外**真独立恢复**窗口因子 \(a_h+ZU_{r_h},a_h\ge0\) 或常数；不能附加未条件的头内部关系或变动的实际共同下端。将额外因子正展开为 order-stat 单项，保留目标两头实际长积不动。真实 ratio primitive \(R_j=U_j/U_{j+1}\)（U_{r+1}=1）原独立 Beta(j,1)；单项权变为 \(\mathrm{Beta}(\alpha_j,1)\)，\(\alpha_j=j+n_j\)，n_j 为截至 j 的非降非负整数指数，故α严格递增。令 V=U_s/U_t（独立 U_t），\(m=EV=\prod_{j=s}^{t-1}\alpha_j/(\alpha_j+1),q=EV^2/EV=\prod(\alpha_j+1)/(\alpha_j+2)\)。则 q≥(s+1)/(t+1)，且 q≤2m/(1+m)：设 A′=1/m,B′=1/q，2B′−A′−1 初0，每加入α增量 \(2B′/(\alpha+1)-A′/\alpha\ge0\)，因为此前 A′/B′ 为在严格不同整数<α 的 \((j+1)^2/[j(j+2)]\) 乘积，≤全整数望远镜2α/(α+1)。条件 U_t、b=ZU_t，真两头恢复边际
+\[
+\frac{b[a(1-m)+bm(1-q)]}{(a+b)(a+bm)}\le1-q\le(t-s)/(t+1),
+\]
+第一不等式交乘余 \(a^2(1-q)+ab[(1+m)(1-q)-(1-m)]\ge0\)。所有单项用其真实正恢复质量重组，不换外部概率；故完整上述真守卫下同一固定对仍平衡。即使真实两上集差很多，如果真正首后继相对秩受控则足够；非所有 R 模块或所有额外因子都符合假设。无原覆盖新计数。
+
+### 真全关系 profile 转折资源与真实 separator 双侧度约束（1205ec–ee）
+
+沿用实际 Wi 私翼、真实外 mixed C_ext、Hcap=Δ−Q，内部不可比 d_i(x) 与实际遗漏 m_i(x) 满足 d_i+m_i≤Hcap。**任意**实际链 A=(x1<…<x_l)，可非饱和。每个链外私名 z 的真剖面是前缀x<z、中段不可比、后缀z<x，最多两真实边界（若非饱和可直接比较反向一次）；每 mixed 名只有支持前缀切。若 b 个不同实际全关系转折位置 r，任选其一真实 witness，私名失去前缀或获得后缀分别付 r 或 l−r 个真实可比 incidence（同 witness 两侧不交），mixed cut 付 l−r 个真实遗漏 incidence。故
+\[
+\sum_{r\text{ 真边界}}\min(r,l-r)\le T:=\sum_{x\in A}[(p-l-d_i(x))+m_i(x)],\quad\lfloor(b+1)^2/4\rfloor\le T.
+\]
+若链各名 d_i≥h，则 T≤l(p−l+Hcap−2h)；距两端≥k的真边界数≤T/k。高内部不可比且真遗漏小会迫全profile长 run，**同真full profile run**才是真链模块（其它实际外名关系均一，内部相邻实际 cover，否则间插标签造成剖面变动）。不能把任意非饱和链边界当 cover。中央带 Z_h 的真实高d名数≥B−2h+2（为正时）、宽 w_i 使其中存在真链长≥⌈|Z_h|/w_i⌉，同时高d链长≤p−h，故 |Z_h|≤w_i(p−h)；用上述真链资源。模块长run禁止原强切内部需先证同一实际 outside v 的长链守卫，不自动判原切位置。
+
+no-balance 的固定真实 I 理想、J补集中，中央秩带 [a,b] 迫每 I 真标签 l_x<a、每 J 真标签 u_x>b。于是 height(I)≤a−1,height(J)≤p−b（主上下集秩），m≤w_I(a−1),p−m≤w_J(p−b)，真实宽 w_i 链分解必要 \(p\le w_i(p-B)\)，B=b−a+1。取实际先 I 后 J 的原内部线扩张，中央度子带 [a+h−1,b−h+1] 的前 m 秩数≤|Z_h∩I|，后段≤|Z_h∩J|；切在中央时两实际侧同时耗高d/低遗漏资源。若 Z_I,Z_J 是真正 cross-incomparable，宽相加≤w_i，且各 Z_I 名漏全部 v=|Z_J| 真实名故 d_i≥v、额外 mixed omissions≤H'−v（H'=Δ−Q−m_root）。取 Z_I 中真链 l，mixed 支持巢化使转折≤H'−v，真 Z_J 对其全部关系恒不可比；余 off-chain witness 至多 p−l−v，各最多2变，故全profile边界≤2(p−l−v)+H'−v，亦可用上式 T 锐化；对偶同理。宽2且两侧非空 cross-incomp 时两实际子集各为链。若有真实 comparable crossing 则用真饱和 cover机制；不能仅凭宽推 crossing 高d链，或仅由支撑同级宣称全模块。无原源计数。
+
+### 真近模块的双边公共窗、阶乘 odds 及实际 rank intrusion（1205ef–eh）
+
+任取实际非空子集 M 大小n，保留 M 和 outside O 的真诱导内部关系。Lset为所有 M 共同真实下者，Uset共同上者；其它对部分 M 有关系者为 distinguishing。参考偏序 P0 仅保留全部 uniform cross edges Lset<M<Uset，删除 distinguishing edges。真传递保证 P0 仍偏序（outside→共同下仍共同下，反向同理；经 M 的共同上下比较原已有），真实 P 更强。固定参考真 outside 坐标，M 共享实际 [L,U]（共同下max、上min，边界哨兵）；内部真词均匀且独立于外部与次序统计。固定实际 M 对事件 X 的参考概率 p=Pr_M(X)，A=所有删除真实交关系成立。令 L′为共同下及所有 distinguishing lower 的实际最大，U′最小所有 actual upper；B 为 M 全部落 [L′,U′]，若倒序则空。B⊆A 且真条件质量 \(b(out)=((U'-L')_+/(U-L))^n\) 与内部 X 独立。真实参考平均 \(\bar b\) 得
+\[
+\frac{p\bar b}{p\bar b+1-p}\le P_{actual}(X)\le\frac p{p+(1-p)\bar b}.
+\]
+p1/2时 \(\bar b\ge1/2\) 足平衡；一般门槛 \(\bar b\ge\max(p/(1-p),(1-p)/p)/2\)。若倒序 tightened 公共窗空，不意味着原 A 不可能（仅供体为空）。Bernoulli 用真实相对侵入 ε 截1，\(\bar b\ge1-nE_{ref}\epsilon\)。实际 distinguishing 少本身不保证侵入小。
+
+冻结参考**完整真实 outside 词**，采用独立 unit Exp 的真实终端表示；g=rank(U)−rank(L)≥1，g′=max(0,rank(U′)−rank(L′))。P0 插入 M 的真体积 \(e(M)(U-L)^n/n!\)，只 tilt 共同窗总量，不偏置其子隙比例 Dir(1^g)。tightened 真比例 Beta(g′,g−g′)，真实条件 b 的平均恰 \((g')_n/(g)_n\)（0/1退化按实际）。整体
+\[
+\boxed{\bar b=\frac{\sum_{\text{真实outside词}}(g')_n}{\sum_{\text{真实outside词}}(g)_n}}.
+\]
+实际参考词权为(g)_n，真实内部计数因子消去；不是原 P 的均匀外词平均。若每真词 g−g′≤g/(2n)，则 b≥(g′/g)^n≥1−n(1−g′/g)≥1/2，适用 p1/2，例如两真实互不可比等长链模块内交换对应名。也可用真分子/分母权更锐。
+
+真实侵入秩：若极端 distinguishing lower z 在 L 后，则 (L,z] 的每真实外名若≤z 就是 distinguishing lower（否则与 z不可比，因为原词更早），故 rank(L′)−rank(L)≤|D_dist|+d_O(z)（可用真正 ≤z 的 distinguishing 数和排除共同lower的不可比数）。上端对偶；两真实侵入相加上界 g−g′，倒序 g′0亦成立。若 M=两真实互不可比链模块 p,q，则每区分名不能同时低于一模块、高于另一，否则比较模块；必须与另一整模块不可比，真实 d_O≤Δ−min(p,q)，故两侵入≤|D_dist|+|U_dist|+2(Δ−min(p,q))。真实共同内部名 Z0 若在每共同下者之上且每共同上者之下，则每词 g≥|Z0|+1，空端哨兵约定。侵入上界≤(|Z0|+1)/(2n) 足真实对称模块平衡。这是条件性的实际 rank 补偿，不是普遍近模块闭合。无原计数。
