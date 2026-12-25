@@ -6722,3 +6722,241 @@ Together with §1, the d1 genuine secondary-chain D9 out-fork is closed on μ≤
 
 
 Independent audit: the first-cap h=4,k=3 and h=5,k=2 positive endpoint values are 171+49/150 and 143/300. The actual fixed early-u debt under no balance gives ρ>2μ/(4+μ), hence the stated strict R lower bound; the singleton rank probability yields the opposite strict R bound and clearing positive denominators gives 24−22μ−35μ²≥0 through μ=4/7. Both are full original law bounds. The gap remains, no grade.
+
+
+---
+
+# 1205lv — two actual extreme-rank donors close μ≥27/50, and full d1 secondary chain
+
+Same actual D9 empty unique-cross out-fork model Q={q0,r,s}, q0<r,q0<s, r∥s, all above L below u and incomparable i,j,e. Actual lower BASE suffix mean μ from lo arbitrary, no required ordinal or chain. Every leaf omits at most5 true T names by D9 (each already incomparable e,i,j,other leaf). Thus all genuine physical ranks S,h,k satisfy S+h≤6, S+h+k−1≤7 (u actual omitted initial T names, u incomparable e,j). This theorem closes the entire actual out-fork graph if μ≥27/50=.54, improving ls's .61. It uses one fixed global comparison score and explicit disjoint target word families for its only two remaining bad-rank endpoints.
+
+## 1. Same fixed actual price and local lower estimates
+
+If no balanced pair, the true i→j is strong (actual independent uniforms given all other coordinates, i both endpoints no later than j, hence global probability≥1/2); and fix whichever of the named leaf pair directions is strong. Work with the original signed debt D−3N for that single named leaf direction, plus (49/20) times the fixed i→j signed debt. A lower bound may replace the former by the debt with absolute leaf skew magnitude, regardless of physical short identity in a genuine T word. The original right moments A=E W V_R and B=E W²V_R, actual μ from uniform base L with true weighting integrated, yield exact i→j full-word debt μ(A−24)−96 (lo). None of this chooses a comparison after observing a word.
+
+For S=1 the true root cap is W and exact u integration gives lo's same moments. Put N*=h(h+1)/4+hk/2. The combined debt lower is
+ μ[ (534/5)+138(h+k)+(54/5)N* ] −(336/5)+120(h+k)−120N*.
+The μ coefficient positive. At μ=27/50 it equals
+ −1191/125 + (9726/50)(h+k) − (14271/125)N*
+ = −9.528+194.52(h+k)−114.168N*.
+These are exact rationals. On h=0 the expression is negative only k0; if k≥1 positive. On h=1,2,3 the k coefficient is positive and at k0 the value positive (each h≥1 has 194.52h−(114.168/4)h(h+1)>9.528). On h=4 the coefficient of k negative but k≤3 gives strictly positive minimum. On h=5, k≤2, the expression positive at k0 and k1; k2 has lower −74.988. Thus the ONLY potentially negative actual S1 ranks under this same price are
+ low bad: h=0,k=0, deficit ≤9.528;
+ high bad: h=5,k=2, deficit ≤74.988.
+These are analytic affine k inequalities within the actual integer h rank (and all real k within their true endpoint ranges), not a per-native-profile check. For higher μ deficits can only decrease.
+
+For S≥2, all previously good leaf magnitude rank guards (le,li,lp) remain valid because i→j debt positive when h≥1: A≥218 by exact true subset integration lo §3, giving μ(A−24)−96≥(27/50)*194−96>0. For h0, leaf skew0 and D≥A(μ+1.5), A≥124. Combined ≥ A[(69/20)μ+1.5]−(294/5)μ−(1176/5), strictly positive already at μ=.54 (≥150.06). For new rank S2,h4, use lp's actual root cap moments: A≥608, E W B_R≥−112, E W² B_R≥36; combined lower
+ μ[−112+(49/20)(608−24)]+18−(49/20)96
+ ≥494.952 at μ=.54.
+S3,h3 both leaf moments positive and i→j positive, as lp. These exhaust all S+h≤6, S≥2. In particular every possible target of the maps below has the explicitly stated large true combined credit.
+
+## 2. Low bad-rank donor: u physical cap at first T name
+
+In S1,h0,k0 both physical leaf caps and u cap coincide with the first T position (if terminal sentinel and T empty, H empty). If the actual u omission ideal H=T\U(u) is empty, then by true Q<u all Q support every T label; both leaves have identical actual upper/lower sets and are a fixed balanced pair by literal symmetry. In the no-balance hypothesis H nonempty, so choose the first actual T-word label g in H. The real first T label f supports u and hence both leaves; therefore g occurs at position≥2. H is a true T downset; g earliest in H implies every prior T label is incomparable to it. In addition g∥u, hence D9 implies its position p_g≤9. Move g stably to the first T position, preserving all other relative labeled order, legal because all crossed names incomparable. Leave true L word unchanged.
+
+Target u cap becomes second: its first actual supported name f shifts to rank2, g is actual omitted u. Depending which leaves support g, the target has one of only three actual ranks:
+ S1,h0,k1 (both support g);
+ S1,h1,k0 (one missed g);
+ S2,h0,k0 (both miss g).
+All actual q0 caps are already covered by the corresponding common-price estimates. None is a bad-rank word. The original total volume degree, external gap count, L-word base mean μ and actual left component formula remain unchanged across source/target words; the positive raw normalizing factor is therefore common. Importantly this donor proof does NOT require equal source and target probability masses or pointwise comparison changes: each source and target has its own exact combined raw debt estimate from §1.
+
+Inverse for a fixed target first label g: move it back to any of positions2,...,9, uniquely recovering a candidate source per position (some potentially illegal); hence at most8 bad preimages. At μ=.54 target S1,h0,k1 gives184.992, S1,h1,k0 gives127.908, S2,h0,k0 gives at least150.06. So every such target has combined raw debt ≥127.908, while all its at most8 source debts together ≥−8·9.528=−76.224, strict surplus. Larger μ only increases every used uniform bound.
+
+## 3. High bad-rank donor: long physical cap6, u cap8
+
+In any S1,h5,k2 word, the first five actual T names are omitted by the physical longer leaf, which has omission count ≤5, so those exhaust its true omissions. u omits the first SEVEN actual T names and no other T label (real D9 u incomparable e,j). The physically short leaf supports first name f. If its omission set empty, ky's true full-support terminal twig gives a balanced pair under no balance (unique minimum q0, kw forces q0→i), so assume it has a nonempty actual omission ideal. Choose the earliest actual T-word name g omitted by the physical shorter leaf. It must lie in H because this leaf precedes u; here H is exactly the first seven T labels. Since the short supports first f, g has rank2..7. Being earliest in a genuine omitted downset, it is incomparable to all prior true T names. Move it stably to T first as above, preserve all other label orders and L word. Every moved name is before the unchanged u cap (rank8), and g omitted u.
+
+There are exactly two possible true target rank types:
+ * g also omitted by the longer leaf: g lies within first5, target short cap becomes second (old f), longer leaf cap stays rank6 (the same first5 omitted names as a set), physical direction same. Actual target S2,h4,k2, covered in §1 including either genuine root cap.
+ * g supported by the longer leaf: it lies at rank6 or7 originally, target longer (old short) cap second (old f), target shorter (old long) cap first (g), so physical order reverses. Actual target S1,h1,k6. The true signed magnitude lower of §1 applies to the SAME original named leaf direction; a reversed sign can only help.
+
+Neither target is a bad-rank word. For a fixed target g first, its rank type determines which leaf was physically short in its possible bad source: preserved orientation in the first type, reversed in the second. Thus moving g back to any of positions2..7 recovers at most SIX actual bad preimages even across the two physical sign possibilities. Every target is grouped once with all its actual sources. All actual left weights and full normalization remain genuine (only T word order changes, same number of gap labels and homogeneous total degree). We compare their raw combined debts already integrated over their own exact support-specific right volumes, not pointwise equalized masses.
+
+At μ=.54 each high bad source debt ≥−74.988. Target S2,h4,k2 has combined credit≥494.952 from §1; target S1,h1,k6 credit≥952.524 from the same exact S1 formula. Both exceed 6·74.988=449.928. So every actual target group has strictly positive sum. Larger μ only strengthens the bounds.
+
+## 4. Global disjoint partition and consequence
+
+The low target u cap rank2 and high target u cap rank8 are different actual physical ranks, hence no shared donor between these two maps. Each source is mapped once, target is not any low/high bad source, inverse capacity accounts for ALL its actual preimages, and every unassigned genuine T word is positive by §1. Thus the full original globally fixed combined debt sum is strictly positive, contradiction to the assumed fixed strong i→j and leaf orientations. No adaptive pair or different outside weight is used; no assumption of nested/disjoint omissions, lower chain, or ordinal lower split needed.
+
+This proves a balanced pair for the entire actual D9 empty-side out-fork whenever actual μ≥27/50. It improves ls μ≥61/100 and genuinely needs the two discrete extreme-rank donors. In the special actual d=1 lower omission and genuine secondary omitted chain A of lr, the lr guarantee μ≤6/11 and the present μ≥27/50 OVERLAP (0.54<0.54545), hence this whole actual d1/A-chain out-fork guard is closed for all μ, with no extra leaf omission bound (D9 automatically gives ≤5). Other lower shapes or arbitrary empty sides remain open; no new source count.
+
+
+# 1205lw — sharp actual inverse capacities, μ≥12/25 whole out-fork
+
+Strengthens lv from μ≥27/50 to actual μ≥12/25=.48 for the entire genuine D9 empty-side three-label out-fork graph. Same fixed global combined debt: fixed named leaf skew debt +49/20 of true i→j skew debt. No-balance forces i→j by the real endpoint argument of lo, and one named leaf direction strong. In every true T word we bound below using absolute leaf skew magnitude without choosing the pair. Every leaf truly omits ≤5 because of four other actual incomparable labels; u truly omits ≤7 because e,j incomparable. All actual lower BASE μ and genuine original full weights as ln/lo/lv, no new normalization. This improvement uses sharper inverse capacity based on the REAL support of the moved label and possible u cap rank movement; not a smaller assumed degree.
+
+## 1. Revised true rank signs under this fixed price
+
+The S=1 shared lower expression of lv evaluated at μ=12/25 is, with N*=h(h+1)/4+hk/2,
+ −15.936+186.24(h+k)−114.816N*.
+All decimals are exact terminating rationals. Its coefficient in original μ was positive. For h≤3, k slope positive; first k0 positive for h≥1, h0 only k0 negative. For h4 k≤3, worst k3 value24.768>0. For h5, k0 gives54.144>0, k1 gives−46.656, k2 gives−147.456. Thus only possible bad ranks:
+ low h0,k0 deficit≤15.936;
+ high h5,k1 deficit≤46.656; h5,k2 deficit≤147.456.
+These are real u omission rank conditions, not profiles of independent random caps.
+
+For S≥2,h=0, same absolute leaf numerator zero and A≥124 (lo), D≥A(μ+3/2). The combination ≥A[(69/20)μ+1.5]−(294/5)μ−(1176/5)≥127.92 at μ=.48 (and increasing).
+
+For S≥2,h=1, le gives actual leaf magnitude≤1/5, hence leaf debt≥(2/5)D≥.4 A(μ+1.5). The actual right subset in lo has A≥218, so i→j debt μ(A−24)−96≥−2.88 at μ=.48. This one fixed combination is strictly positive.
+
+For S≥2,h≥2, the genuine right A lower improves to330 by restricting to true subset of leaf/u windows: q0 cap W, short cap W+G, long/u cap W+G+J where G one actual gap and J two actual unit gaps, available since real short rank≥2 and real h≥2. All true right constraints retained; actual region contains this subset. Earlier V_min of lo has A124, additional u interval gives W³GJ+W²G²J+W⁴J/3+W³J²/4+W²GJ²/2, whose W-weighted expectation for J Gamma2 is 48+24+80+36+18=206, hence330. Therefore i→j debt≥.48(330−24)−96=50.88>0. All good-rank leaf bounds le/li/lp suffice, except S2,h4 which already has direct lp moments A≥608, W debt≥−112, W² debt≥36; combined actual lower ≥.48[−112+(49/20)(608−24)]+18−235.2=415.824>0. This exhausts S+h≤6 for S≥2.
+
+## 2. Low source h0,k0: target capacity matched to genuine g's degree
+
+If H=T\U(u) empty the leaf pair is literally symmetric (both support every T, same full D,U). Otherwise stable-move the first actual H label g to T first in each low bad word as in lv. Original first T label f supported u and both leaves; target u cap rank2, and its first g may be supported by both leaves, exactly one, or neither. The source bad-rank family and map genuinely preserve order since H a true downset, g first member has no predecessors among crossed labels. Before g all original T names incomparable to it; plus g∥u, plus each leaf that actually omits g is another incomparable label. Thus inverse position p obeys p−1+1+c≤9, i.e. p≤9−c if c∈{0,1,2} leaves omit g. The target determines c (actual named support remains unchanged). Hence inverse multiplicity is at most 8−c, since original position lies in 2,...,9−c.
+
+* Both support g: target S1,h0,k1, credit≥170.304, source deficits ≤8·15.936=127.488.
+* Exactly one misses g: target S1,h1,k0, credit≥112.896, source deficits ≤7·15.936=111.552.
+* Both miss g: target S2,h0,k0, credit≥127.92 by §1, source deficits ≤6·15.936=95.616.
+All strict. This is why the actual number of additional incomparable labels matters; using a uniform-eight inverse bound on the second case would be too weak. Target first actual label and support settle which case, so do not mix unrelated masses. As in lv, true external normalization and global μ unchanged by stable move.
+
+## 3. High sources h5,k1 or2: smaller actual preimages and moved u cap
+
+In no-balance neither leaf omission can be empty, by the true full-support twig kw/ky. In any high bad word, the first five T names exhaust the physical longer leaf's omitted set, and the short leaf supports its first T name f. Choose g earliest actual T name missed by this physical short leaf (actual downset), move it stably to first. It crosses only incomparable prior T names. Also g∥short,u, so its original position ≤8. g always omitted u. If g was before actual u cap, that cap rank is unchanged; if after, initial insertion raises its rank by one. In source k1 u cap rank7 and k2 u cap rank8; the latter has already seven initial real u omissions, exhausting its D9 budget, so g cannot have been after rank8. Thus target actual u cap always rank7 or8.
+
+Distinguish the following actual target types. All keep the SAME named leaf comparison, using absolute magnitude lower only; no fixed comparison changes.
+
+### 3a. Target from g also omitted by physical long leaf
+
+Then g is among the initial five exhaustive longer-leaf omissions, so its source position is one of2,3,4,5, not 6/7/8. Thus at most FOUR possible actual preimages for each target (move target first g back to fixed rank). The original f supports short, now shifts to second; the physical ordering preserved, target S2,h4, u cap rank unchanged since g among initial5. Consequently target k is the SAME k1 or2 as every source in its group; no mixing of source k. True q0 cap rank1 or2, as in lp S2h4. Use the EXACT affine target moment values of lp, not a coarse independent lower across k:
+ k=1: target A and leaf moments (756,0,432) for root cap1; (808,−32,336) for root cap2.
+ k=2: (904,−68,168) for root cap1; (968,−112,36) for root cap2.
+Here A means E W Den, the other entries E W debt and E W² debt; all include actual u integration. In the fixed combination μ[d1+(49/20)(A−24)]+d2/2−235.2, coefficients of μ positive. At μ=.48 the two actual root-cap target credits for k1 are ≥839.424 (root1 841.632), for k2 ≥839.184 (root1 851.04). These far exceed respective four-source deficit bounds 4·46.656=186.624 and4·147.456=589.824. This is a real capacity improvement over the earlier blanket-six inverse approximation.
+
+### 3b. Target from g supported by original physical longer leaf
+
+Since all five initial source names omitted long, g original rank≥6; with degree rank≤8, possible source positions only6,7,8. Target g supports original long, old f (now second) supports original short, so physical earlier/later identities reverse; target S1,h1. Its u cap rank is7 or8 as above, target k'=5 or6. For target rank7, only source k1 with original g before real u cap7 is possible: rank6, at most one source. For target rank8, possible source k2 with original g at6 or7 (since cap8, no omission after initial budget of7), or source k1 with g after old cap7 at rank8. Thus at most two k2 and one k1 sources for this ONE target. Root actual cap first as one leaf supports first. There is no common-target overlap with §3a (different true S/h).
+At μ=.48 target S1,h1,k5 has combined magnitude-credit lower757.056; target k6 credit885.888, by §1 exact S1 polynomial. Compare respective worst source total deficits46.656 and2·147.456+46.656=341.568. Both positive surplus. If physical reversed sign is favorable to the fixed signed direction, the real credit is larger, but we never rely on changing named direction.
+
+## 4. Original grouping and consequences
+
+Every low target has real u cap rank2, every high target rank7 or8, so families mutually disjoint. Within high, common-omitted vs privately omitted target ranks S2h4 vs S1h1 mutually exclusive and fix which source leaf was short. For any selected first label in target inverse source is uniquely specified by original reinsertion position; support/legality can only reduce the stated true capacity. No targets are themselves any bad-ranked source. All actual bad words mapped exactly once, group each target with ALL its genuine sources, all unassigned good words have positive combined debt by §1. The real L-word factor μ common to all T words and actual common raw normalization retained; no local averaging replaces true weighted restoration. Thus total actual fixed global debt positive whenever actual μ≥.48, contradicting simultaneous strong i→j and named leaf direction.
+
+This improves lv μ≥.54. In particular the special true lower d=1 with secondary omitted actual chain still fully closed (large threshold overlaps lr). It also improves the range of ln-supported lower shape sufficient conditions: e.g. real F chain d≥4 with a≤7 gives μ≥.5; d≥3,a≤5 gives μ≥.5, enough for whole out-fork even leaf omissions5. A true F-chain d=4,a=8 can have bound4/9<.48; no automatic closure asserted from this estimate. Arbitrary μ<.48, arbitrary other Q, and all D9 are not claimed. No source count.
+
+
+# 1205ly — genuine additional high-rank donor, uniform μ≥23/50
+
+Extends lw to μ≥23/50=.46 under the same actual D9 empty-side three-label out-fork graph, all upper leaf omissions automatically≤5. The new possibly negative true rank h4,k3 is included in the high donor family, with exact mixed preimage capacity. Same lower BASE μ, actual normalization and fixed comparison mechanism. No claim all μ, no W5/source count.
+
+Use one fixed original leaf direction and fixed i→j direction in the no-balance hypothesis (lo independent actual interval dominance), combined debt leaf + (12/5)(i→j). In any word we can replace leaf signed numerator by magnitude to lower-bound the fixed debt; no local choice of pair.
+
+## 1. Genuine all-rank inequalities before donor grouping
+
+S1 exact lo formula at price12/5 and μ=.46 gives
+ −13.824+182.56(h+k)−115.584 N_*,
+ N_*=h(h+1)/4+hk/2.
+Its coefficient of μ before substitution was 105.6+136(h+k)+9.6N_*>0, so valid lower for μ≥.46. On true D9 h≤5,h+k≤7, analytic k-affinity shows the only potentially negative ranks:
+ low h0,k0: −13.824;
+ high h4,k3: −7.328; h5,k1: −74.304; h5,k2: −180.704.
+All others positive (h≤3 slope k positive; h4 only last k3 negative, h5 k0 positive). Decimals exact rationals throughout.
+
+For S≥2,h0 use true A≥124, B≥3A and zero leaf skew, combined ≥A[(17/5)μ+3/2]−(288/5)μ−1152/5≥123.04. For h1 use le leaf skew magnitude≤1/5, hence leaf debt≥.4D≥.4 A(μ+1.5). Actual right A≥218 as lo, i/j debt≥−6.76, positive combo. For h≥2 use true A≥330 (actual two-gap additional cap subset as lw), so i→j debt positive and good leaf ranks already close except S2,h4. That one lp gives A≥608,d1≥−112,d2≥36, combined at least .46[−112+(12/5)(608−24)]+18−(12/5)96=380.816>0.
+
+## 2. Low actual donor unchanged from lw
+
+Low S1,h0,k0: H empty gives literal leaf symmetry, otherwise first actual H name g stable move first (true downset), u actual cap rank1→2. Target support c=#leaves omitting g∈{0,1,2}; g incomparable u and these c leaves plus every preceding T label, so original rank≤9−c and inverse count≤8−c. Target ranks are S1h0k1, S1h1k0, S2h0k0 respectively. Exact combined target lower bounds at μ=.46 are respectively168.736,110.944,123.04. Source deficit≤13.824, capacities yield at most110.592,96.768,82.944 respectively, all strictly paid. These targets have physical u cap rank2, disjoint from every high target below.
+
+## 3. High actual source family and one stable map
+
+High source has physical short cap first, longer cap at rank5 (h4) or6 (h5); true u cap at rank8 if h4,k3 or h5,k2, or rank7 if h5,k1. In no balance both leaf omissions nonempty by ky true full-support twig. Choose earliest true T name g omitted by physical short leaf and move stably to first, all other labeled orders and L word fixed. Because actual short omission is a downset, all crossed T labels incomparable g; also g∥short,u, so original rank≤8. If g is missed by physical longer leaf, it lies within the longer leaf's initial h omitted names exactly when its original position≤h; the initial block need not exhaust long omissions when h4. If g is outside that initial block AND still missed by long, moving it first would shift long support cap one rank later and needs separate care. In the h5 case all 5 omissions exhausted, so outside g necessarily supported by long. In h4 case a fifth long omission may occur later, and g could be that extra common omission outside initial4. This is an actual possible mixed source not covered by the simple common h4 map. For such a source, moving g first changes long cap from rank5 to6, giving target S2,h4,k2 (u cap rank8 unchanged, because all 7 initial u omissions exhausted). Target common family can thus receive h4 extras as well as h5, handled explicitly in §4. Physical short cap becomes second in all common-g cases, because original first supports short. If g supported by long, target physical orientation reverses, short=old long at rank1, long=old short at rank2. Actual u cap rank stays unchanged if g before its first support, else advances one; with source u rank8 its 7 omissions exhausted, so g before it. With rank7, g could originally occur at pos8. Hence all high targets have u cap rank7 or8, disjoint from low family.
+
+## 4. Exact common-target capacity including h4 extra omitted g
+
+Common-target physical rank S2,h3 (long cap rank5) arises only when h4 source g originally within its initial4 omissions. Inverse positions2..4, at most3. Target k3, original root cap rank1 or2, li exact first debt≥8, second≥576, plus i→j true positive (A≥330 at μ=.46). Thus target combined debt≥.46·8+288=291.68>3·7.328.
+
+Common-target S2,h4 arises either from h5 source with moved g in initial5 (positions2..5), or from h4 source with common g originally after the long cap rank5. For a fixed target, delete first g: target physical earlier/longer identities determine original shorter/longer, remaining order has a first actual long-support name at rank5 (in deleted word), since target long cap rank6. For inverse insertion at pos2..5, the source long cap becomes rank6 (h5). For inverse insertion after pos5, source long cap remains rank5 (h4). This makes the mixed capacity explicit and disjoint by inverse rank. Such after-pos5 h4 source with g common missed by u and long has source u cap rank8 (h4,k3), and g must be before it (7 true u omissions exhausted), thus possible positions6,7 only. At most FOUR h5 sources plus TWO h4 sources per one common target at u cap rank8. If target u cap rank7, no h4,k3 source can reach it (rank cannot decrease); hence only h5,k1 sources positions2..5. Actual root cap W or A as before.
+
+At μ=.46 target S2h4,k2 exact credit minimum778.256 from lp root-cap affine states; all 4 h5,k2 source deficits plus 2 h4,k3 deficit total ≤4·180.704+2·7.328=737.472, strictly paid. Here common moved name always before long cap for h5, so u rank unchanged; no h5,k1 source can reach this common target (g among first5 of that source, before its u cap rank7). At k1 target credit ≥788.416, source total ≤4·74.304. Thus this genuine mixed possibility is handled by the refined inverse count, not ignored. First-label common and physical target rank identify the source short identity and its unique candidate inverse word for each position.
+
+## 5. Exact private/reversed target mixed capacity
+
+If moved g supported by physical long, target physical order reverses S1,h1; target cap u rank7 or8 and tail k'=5 or6. Original h4,k3 source has long cap rank5, so g private supporting long must originally be at positions5,6,7 (before u rank8). h5,k2 source long cap rank6, so original g private positions6,7. h5,k1 source long cap rank6 and u rank7, g omitted u cannot be at7, hence either rank6 (target u rank7) or rank8 after u cap (target u rank8). All these rank bounds use true g∥short,u plus prior earlier T incomparables to ensure original pos≤8, and u's real omission saturation for rank8 sources. Target physical reversed orientation uniquely determines original short. For target u rank8, possible inverse positions are5 (only h4,k3),6/7 (h4,k3 or h5,k2, use larger deficit),8 (only h5,k1). Hence total at most7.328+2·180.704+74.304=443.04. Target fixed combined magnitude-credit already ≥859.552 (S1 h1 k6 at μ.46), so pays regardless of signed orientation (actual reverse sign can only improve). For target u rank7, only h5,k1 at position6, one source, while target S1 h1 k5 is ≥734.784. This explicitly includes mixed h4/h5 opposite-sign preimages rather than allocating separate target credit.
+
+## 6. Global conclusion
+
+Low targets have u rank2; high targets rank7/8. Within high, common-target S2,h3 or S2,h4 or private target S1,h1 are mutually distinct genuine ranks; §4/§5 group all potentially mixed real inverse sources together. Each source chooses its own unique earliest actual omitted g, each target is counted ONCE with all its true preimages, and no target is itself any bad rank. All T words preserve their actual support relations under the stable map and same full homogeneous normalization; original L-word μ factor is common. Sum the true debts across disjoint target-source groups and positive spare words. Contradiction to fixed strong orientations proves existence of balanced pair for all actual out-fork μ≥.46. Smaller μ remains open unless prior actual lower/other mechanisms apply; no assertion D9 forces this threshold. No count.
+
+# 1205lz — arbitrary actual Q, retained common-u ceiling reference and exact radial ratio
+
+Generalizes the explicit out-fork right-volume spectrum of lt to arbitrary actual internal Q in the genuine empty-side unique-cross soft family. It supplies a true inequality for the actual ratio R=B/A used by ln/lo/ls/lr, not a reference replacement of the original probabilities. No fixed shape, no source data.
+
+Actual D(i)=L,D(j)=L∪{e},U(j)=T,U(i)=T∪{u},e∥u. Q all b other mutually exterior-to-i,j labels, all Q follows every L and precedes u (internal Q arbitrary). Hence i,u,Q right-hand actual region at fixed L,T consists only of their genuine internal partial order, lower l=max L, i upper first T and u, and Q's actual upper caps given its own T successors and u. Right V_R is the exact actual volume. Write A=E[W V_R], B=E[W² V_R], W first T gap from l, and R=B/A after original common raw scale. The L-word/base averaging and left e,j factors are as in ln/lo; R depends only on the real right component.
+
+## 1. True right radial conditioning and genuine reference fraction
+
+Fix a genuine full exterior T word, translate l to0, and write P=W+J for the true cap of u in T (terminal sentinel if none), where J sums h physical unit gaps after W. Equivalently h is the number of actual T letters before u's first actual T successor; each is truly incomparable to u (no T<u, since e<j<T and e∥u), so h≤Δ−2 when maximum degree bounded Δ (u incomparable e,j). If h=0 all these right caps are the same W, and full reference below is exact. For h≥1, condition normalized angles within J and all unaffected exterior variables. Raw s=W/P~Beta(1,h), independent of P~Gamma(h+1,1). Every Q name q precedes u, so its own actual T successor cap is at or before u cap; thus it has normalized cap c_q(s)=s+θ_q(1−s) with true fixed θ_q∈[0,1] from the chosen J angles. This includes terminal caps and ties. Actual u coordinate rP ranges over r∈[0,1], i true interval length P min(r,s), actual Q names all below u and their true individual c_q(s)P.
+
+Use a comparison reference for the Q coordinate volume ONLY: at given r, allow all Q names to have cap u=rP, keeping exactly their real internal Q order. Its volume is e(Q)(rP)^b/b!. For each actual internal Q linear-extension word σ, the normalized coordinates z_1<...<z_b of that reference in [0,1] are unconditioned uniform order statistics, independent of r. The actual Q domain retains this reference word only if r≤C_s(σ,z), where
+ C_s = min(1, min_{i} c_{σ_i}(s)/z_i).
+Null zero order-stat coordinates irrelevant; for b=0 define C_s=1. Each candidate cap cutoff is ≥s. Hence the REAL ratio V_R(s)/V_0(s) is the reference probability of r≤C_s, averaging over these actual internal words and order-statistics, with r density proportional to min(r,s) r^b on [0,1]. Here V_0 integrates actual i volume and u and all true internal Q words in the reference; V_R is not replaced by it. This ratio is the exact likelihood factor relating the two angular laws.
+
+## 2. Monotone ratio lemma (no independence of actual Q marks)
+
+Put n=b+1. The reference CDF at any C∈[s,1] is
+ F_s(C)=[(n+1) C^n−s^n]/[(n+1)−s^n],
+by integrating min(r,s)r^b over its two intervals. We claim for each normalized coordinate z∈(0,1] and each fixed θ∈[0,1], the function s↦F_s(min(1,(s+θ(1−s))/z)) is nondecreasing. On active region C=(s+θ(1−s))/z≤1, C≥s and C'=(1−θ)/z≥0. Also
+ 1−C=(z−θ−(1−θ)s)/z ≤ C'(1−s) ≤ C'.
+Let D=n+1−s^n≥n. Differentiating F_s(C(s)), its sign is that of
+ C^{n−1} C' D − s^{n−1}(1−C^n),
+which is nonnegative: 1−C^n≤n(1−C)≤n C' and C≥s. Beyond the cutoff C=1 the function is exactly1, so global monotonicity follows including endpoint ties. Since F_s increasing in C, evaluating at the minimum of all individual cutoffs equals the minimum of these nondecreasing functions, also nondecreasing. Averaging under the common reference normalized Q words/order-statistics thus gives V_R(s)/V_0(s) nonnegative and nondecreasing in s on the entire true radial interval, for each fixed actual J-angle/exterior word. This is a true normalized volume likelihood ratio theorem, not treating the Q caps as independent.
+
+The original angular measure for A=E W V_R is raw Beta(1,h) tilted by s V_R; the reference for A is the same raw angular law tilted by s V_0. The actual/reference likelihood is the nondecreasing ratio just proved. Hence actual A-weighted E s is at least the reference one by monotone covariance. Both room volumes homogeneous degree b+2 in P. Thus P integration factor in B/A is exactly h+b+4 (one higher Gamma moment after weighting by W V_R); so for each true T word/angles,
+ R_actual ≥ R_ref(h).
+Reference V_0 does not depend on J angles, so the same lower bound averages under original weights over all angles and true exterior words. No independent normalization of actual Q components is used; the common full degree and true physical extreme cap determine the original radial weighting.
+
+## 3. Exact reference ratio and monotonicity with omitted height
+
+Reference total right volume is
+ V_0 = (e(Q)/b!)[(b+2)W P^(b+1)−W^(b+2)]/[(b+1)(b+2)],
+ from the same r integral. Common factors cancel in B/A. Since W~Gamma1,J~Gamma h independent raw and P=W+J, tilting by W² or W³ adds respectively2 or3 to total Gamma shape. Writing n=b+1, exact ratio is
+ R_ref(h)=[6(n+1)(h+4)_n−(n+3)!]/[2(n+1)(h+3)_n−(n+2)!].
+This holds at h=0 too (J=0 actual), with R_ref(0)=n+3=b+4.
+
+For a simple monotonicity proof for all real h≥0, set P0(h)=(n+1)(h+3)_n/(3)_n−1>0. Algebra yields
+ R_ref(h)=3+n(3−h/P0(h))/(h+3).
+Since P0'=(P0+1)Σ_{j=3}^{n+2}1/(h+j)≤(P0+1)n/(h+3), and P0≥ n+(n+1)h/3>nh/3 by just the first positive factor in the product, we get h(h+3)P0'<3 P0(P0+1). Derivative of (3−h/P0)/(h+3) has numerator −3−3/P0+h(h+3)P0'/P0²<0. Thus R_ref strictly decreases with omitted initial height h. Consequently under DΔ,
+ R_actual ≥ R_ref(Δ−2)
+(with the trivial h≥0 case understood), independent of actual Q shape or true partial T supports.
+
+For b=3,n=4,Δ=9, h≤7 gives R_ref(7)=715680/170880=1491/356≈4.188202. This recovers slightly sharper than lt's explicit out-fork positive-spectrum bound, while applying to ANY three-label Q internal shape. More generally this is a width-free parameter bound for the true right radial moment used in lower-tail rank and symmetry mechanisms. It is not an assertion that actual right law equals all-u reference, nor that this reference realizes equality under every Δ/width. No new source count.
+
+
+# Common real Γ-shift via order ideals: exact polynomial, coefficient cancellation and sign envelopes
+
+General mathematical lemma extracted from the A6 1252 common-prefix proofs; no source count or width-specific result. Keep one original fixed signed comparison functional throughout, not a score selected by the true outer word.
+
+## 1. True common-prefix decomposition
+Let Q be the actual induced partial order on n marked labels, retaining their internal relations. Condition on a genuine exterior linear-extension word and actual exterior coordinates, so each restored marker i is constrained to the common-origin interval (0,H+A_i), with H≥0 the length of a genuine common initial interval and A_i≥0 its remaining deadline tail. This is a genuine structural guard; in general different releases invalidate this common-origin formula. Include every actual exterior constraint. Conditional volume uses Lebesgue measure in the n marker coordinates, which is the true extension volume on the original order polytope.
+
+For I∈J(Q) an order ideal, define U=Q\I and let V_U(A) be the volume for the actual induced order U with coordinates in (0,A_i), and V_empty=1. Partition the marker coordinates at H. The actual set of early markers is an order ideal I, because any predecessor of a coordinate <H must be <H. Conversely, every ideal gives independent early and late coordinates: comparable cross edges are all directed from I to U and hence automatic. The core order polytope of I, scaled by H, has volume H^{|I|} e(I)/|I|!. Therefore
+ V_Q(H+A)=Σ_{I∈J(Q)} H^{|I|} e(I)/|I|! V_{Q\I}(A).
+This is an exact polynomial in actual common length H, not a fictitious cap expansion or a deletion of original P.
+
+The same identity holds for any bounded comparison functional f of the actual marker order. For example, fix real oriented comparison weights λ_{ij}≥0 (independent of the exterior word) and f=Σ λ_{ij}(3·1_{i<j}−2). Let w=Σ λ_{ij}. In each ideal component, the normalized expectation of f is
+ (i) actual uniform linear-extension comparison within I;
+ (ii) fixed +1 or −2 for cross comparisons, determined by membership;
+ (iii) actual tail volume comparison within U, with all true tail constraints.
+Equivalently define unnormalized coefficient C_I as e(I)/|I|! times the integral over U of this conditional score, averaging the early comparisons under uniform LE(I). Then original score-volume polynomial is
+ J(H)=Σ_{r=0}^n H^r Σ_{|I|=r} C_I.
+No conditional choice of a different f. For a weighted signed difference of genuine recovery flags, apply the identity separately to each signed summand with its actual rank/count factor, not to an artificial positive law.
+
+The highest coefficient is (e(Q)/n!) times the intrinsic score of Q itself, independent of any deadlines A_i. Thus the highest degree cancels whenever signed recovery terms have the same leading intrinsic coefficient with opposite weights. More generally, for two recovery models with the same induced Q, same actual f and same leading common-prefix factor, difference of their score polynomials has degree ≤n−1, irrespective of their distinct tail caps. This explains why a genuine common Γ shift can cancel top degree, but gives no blanket sign for remaining coefficients. If extra weights are polynomials in H, the leading coefficient is multiplied by their true leading scalar; equality of that scalar across the signed terms is required.
+
+## 2. Actual nonnegative gap monomials and Γ integration
+Sort the genuine distinct tail caps A_i into levels 0≤t1≤...≤tb; g_j=t_j−t_{j−1}≥0. The actual tail volume V_U is a polynomial with nonnegative coefficients in these gap lengths. Proof: first choose a true literal linear extension of U, then place successive labels in nondecreasing actual gap indices allowed by their deadlines. If q_j coordinates occupy gap j, their order-simplex volume is g_j^{q_j}/q_j!. Summing gives the identity. A numerator imposing a fixed comparison likewise restricts the literal LE words and has nonnegative polynomial coefficients. Signed comparisons need not have coefficientwise positivity, because they subtract volumes.
+
+In the usual true exterior-word simplex, let independent unnormalized actual gaps be Γ(s_j,1), with positive integer shape s_j from grouped actual unit gaps; normalized gap law is Dirichlet(s). Suppose H is the grouped prefix disjoint from all remaining g_j, of shape h≥1. Then H is independent of the remaining Γ variables before original marker weight tilt. A degree-r H term integrates to (h)_r; each tail monomial ∏ g_j^{d_j} integrates to ∏(s_j)_{d_j}. This follows by the elementary Gamma integral; no independence is asserted after conditioning on marker restoration. Because the comparison-volume expression is homogeneous before signed sums, the original normalized Dirichlet factor is its one common positive divisor when comparing terms of equal total coordinate degree. For flags with differing physical degrees, retain their actual simplex divisors or exact count multiplicities before combining; do not equate unequal homogeneous terms.
+
+Consequently if for a true signed coefficient polynomial the sum of positive degree-d monomials is explicitly bounded by M_d (g_1+...+g_b)^d via multinomial coefficient domination, this inequality persists after every true Γ integration. Negative reserves may be retained with their exact moments. Under homogeneous positive monomial tilt of degree q, each component is a Gamma law with shapes s_j+d_j, so total prefix moment of length A is bounded by the actual raw prefix shape plus q (and further powers by corresponding rising factorials). When such tilts are mixed with positive weights, the inequality holds termwise and then for the whole actual weighted law. This is the reason shape-based envelopes and common shift can be combined without enumerating cap profiles. It does not certify a signed expression whose negative coefficients have silently been dropped unless an actual payment inequality remains.
+
+## 3. Extra cancellation for antichain comparison circulations
+Suppose Q is an actual antichain. Write M_{ij}=P(i<j)−P(j<i) under the true conditional restoration, and use unnormalized skew numerator A_{ij}(H)=V_Q(H+A) M_{ij}. Since conditional marker coordinates are independent uniforms on their genuine windows, let f_{ij}=1_{i<j}−1_{j<i}. In the ideal expansion (all subsets), the degree n term has expectation zero by exchange of two core marks. A single tail u (degree n−1) contributes exactly the gradient of vector with entry A_u at u, zero elsewhere: if j=u,i≠u then f_{ij}=+1; if i=u,j≠u then −1; otherwise core-core expectation zero. Therefore the degree n−1 skew matrix is the gradient (A_j−A_i). In particular for any fixed circulation coefficients c_{ij}=−c_{ji} with divergence Σ_j c_{ij}=0, the two highest coefficients of Σ_{i<j} c_{ij} A_{ij}(H) vanish. This whole true circulation numerator is polynomial of degree ≤n−2 in common H. For arbitrary multiple-tail subsets T, volume coefficient is ∏_{i∈T} A_i and the absolute comparison functional is bounded by Σ|c_{ij}|; only |T|≥2 can contribute. A directly usable bound is
+ |Σ_{i<j} c_{ij} A_{ij}(H)| ≤ (Σ_{i<j}|c_{ij}|) Σ_{|T|≥2} H^{n−|T|}∏_{i∈T} A_i.
+The RHS uses elementary symmetric polynomials of true tail lengths, with all nonnegative coefficients, and admits the Γ moment identity above. This gives an exact algebraic reason for two-tail Hodge cancellation, independent of width or Δ. It concerns fixed circulations on the same actual antichain, not selecting a favorable comparison in each exterior word.
+
+With two-sided genuine common cores and independent antichain windows of left tail L_i, right tail R_i, replace single-tail volume A_i by L_i+R_i and degree n−1 gradient by (R_j−L_j)−(R_i−L_i). The same two-degree cancellation holds because exactly one left or right tail gives a deterministic signed ordering relative to every core marker. Arbitrary multiple tails may be bounded by their total lengths as above. If different markers have internal order constraints, the general ideal polynomial still holds for common-origin one-sided windows, but the antichain gradient cancellation need not; do not extrapolate it.
+
+## Interpretation
+A true common Γ increment acts as a grading variable on marked order-ideal recovery. The leading term sees only the internal partial order, the next term in the antichain skew matrix is a potential gradient, and the genuinely non-gradient comparison content begins two degrees lower. Exact recovery flags with matching leading intrinsic terms cancel automatically; actual finite-Gamma rank shapes determine lower-degree moment payments. This explains the algebraic phenomenon behind 1252 common-shift quartic cancellation in a structural, independent-of-width language, while not assuming every particular flag cancellation follows solely from antichain symmetry. Those flag identities must still be checked from their true literal model. No source-specific cap profile verification or grade.
+
+
+Independent audit: lv/lw/ly genuine stable-move maps preserve all actual T relations, inverse capacity decreases by actual incomparable leaves and, in high rank, the genuine prior omitted u prefix; mixed h4/h5 common and private target capacities are summed once each. The final μ≥23/50 threshold uses a single fixed 12/5 price, not a combination of the previous prices. True common mixed target deficit737.472<778.256 and private mixed443.04<859.552. The reference lz likelihood ratio derivative is nonnegative under the true θ_q cutoff map and averages over actual internal order words; its radial Gamma factor is h+b+4 and the exact ratio decreases in h. Do not replace the actual Q law by all-u reference. The common shift order-ideal expansion is exact with real common origin and preserves the actual internal order; antichain two top circulation coefficients vanish by true gradient, no extrapolation to internal comparable markers. No source count.
