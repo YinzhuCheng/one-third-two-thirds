@@ -153,3 +153,20 @@ M(X,Y)-M(Y,X)=2w_{XY}\det(\epsilon_X,\epsilon_Y)/C.
 \boxed{|M_{global}|\le\varepsilon+(1-\varepsilon)P_{bad}.}
 \]
 完全匹配时即真实坏质量；无平衡要求右端>1/3。坏事件必有某标记块含未匹配邻居 t，真实活动界 \(\sum_{B\supset\{i,t\}}a_B\le [w_{it}/(l_i l_t)]/(1-q_i)^2\)（q_i<1），因剩余 h 个邻居 \((h+1)!e_h\le(h+1)q_i^h\)。合计两固定标记的未匹配邻居，截1后按真实外词边缘权平均；q_i≥1 回到原正有限和，无未匹配邻居则坏质量0。活动计算只是对真联合律的上界，不自称全部平衡对定理，亦无原覆盖计数。
+
+
+### 真上下支持类型、实际二元 shuffle 的加权支配（1749）
+
+固定真实反链 S。任一外部名只能为 lower（非空真实 S 前驱支持集）、upper（非空真实 S 后继支持集）或 neutral（与 S 全不可比），否则会比较两个 S 名。实际 lower 之间若先后可比，前者支持集含后者；upper 对偶。upper<lower、neutral<lower、upper<neutral 都因真实传递不可能，lower/upper 支持相交必 lower<upper。推动 lower 提早或 upper 推后越过不同类的相邻名时，真正不可比保证交换合法；中间真实支持行只增不减，真实窗在同一物理槽坐标扩张。因此实际恢复 Z 非减，共同交窗槽数也非减。
+
+固定 lower、upper、neutral 各自的实际内部词及 neutral 在完整外词的全部物理位置。余位置为 L/U 二元 shuffle，按 lower-prefix 个数形成有限分配格（min/max 合法）。压缩非中性位置里的 U,L 上升交换，实际完整词为 \(U N^* L\to L N^* U\)；先左移 L 再右移 U，均为实际合法类型促进交换，neutral位置复原。故合法二元词集合向上封闭。在松弛格给非法词权0、合法词权原 Z，权非负递增。均匀二元格 FKG 给递增 f 的真实条件平均≥松弛均匀平均：\(E(wf)\ge Ew Ef\)。这绝不是原外词均匀化，更不称全部三类 shuffle 自身为分配格。
+
+对固定原两窗/固定子集，d为固定 lower 词中其实际所有前驱最后秩（无为0），u为 upper 词中其实际所有后继首秩（无为 n_U+1），n=n_L+n_U。压缩交窗槽数为 \((U_u-L_d)_+\)，递增；真实 neutral 复制相同支持行使实际交窗槽数 k 至少该值。松弛均匀次序统计 \(E L_d=d(n+1)/(n_L+1),E U_u=u(n+1)/(n_U+1)\)，Jensen 得
+\[
+E_{true}[k\mid\text{固定类内词及neutral位置}]\ge(n+1)[u/(n_U+1)-d/(n_L+1)]_+.
+\]
+更精确令第p个压缩前缀的真实槽复制数 ℓ_p≥1（neutral冻结，Σℓ=N真总槽），共核资格恰 lower-prefix计数h≥max(d,p−u+1)。uniform 超几何给
+\[
+E_{true}k\ge\sum_{p=0}^n\ell_p\sum_{h\ge\max(d,p-u+1)}\frac{\binom{n_L}h\binom{n_U}{p-h}}{\binom np}.
+\]
+只取合法指标；共同核非空事件亦递增。两类均空时全窗半平衡。应用前文固定比较的真实交叠比 t=k/(k+q+g) 可用分母统一上界 N+m−2 下界 E t≥E k/(N+m−2)（或真度预算改良）；**不可**声称比 t 自身单调，促进某 lower 可能只增并窗不增交窗。真实各条件层须按原真实恢复权平均或采用统一下界。此为真实支持图估算，不自动闭合原结构，无新计数。
