@@ -3818,3 +3818,294 @@ The same proof works on full y-earliest guard c cutoff≤d and z cutoff≤d, wit
 since C≤D and Z≤D. Also
 2(DT−M_z)−E=(2D−Z−C)T≥0.
 Thus the same exact c-early/d-late donor pays the c-late/d-early positive price, with identical early weights. For C≤X previous proof unchanged. x-initial section did not use c≤x at all; it only used raw actual c≤4 and actual z≤d. Therefore the guard is enlarged to c≤d (and indeed pointwise C≤2D−Z also yields both inequalities, but raw cutoff c≤d is the guaranteed structural condition; do not equate shape and physical length inequalities). On static source index new charts beyond previous four guards: 102345,103245,130245,102435,103425,130425,104235,104325. Four additional ordinary complete groups are p0:i0,2,6,9. Also the distinct original unmerged obligation 104325 satisfies this exact enlarged guard (y first, c and z before d in the actual cap order). Thus the final combined true union is 81/108 physical charts and 40/57 source controls =39 ordinary plus one independent unmerged; ordinary-group count alone omitted this separately denominated obligation. The nine net original units relative to the previous source178 are disjoint from the prior 31 case2_4 controls. These 40 whole controls contain 69 distinct chart members; the other twelve chart members occupy five mixed groups and do not count as whole groups. Two other unmerged obligations remain. Source strict187/274 (68.25%), case2_4 strict40/57, residual source87. No mother-family count changes.
+
+
+### Source1322 tag49 selected slot3: exact interval score and real shared rank reserve, full strict 32
+
+The actual common-top graph x<v<u, x,y<z<u and original fixed path x→y→v→c→z→u with q0 a→x are used throughout. All actual full C′ word labels, including optional zero spectator, remain. The following sequential branch proofs and independent ordinary rank-sum reconstruction establish the full original slot3 OR, not a profile sign check.
+
+#### 1856 — tag49 slot3 fixed interval score and high-x conditional gate
+
+Original source 1322 true x=0,y=2,v=1,z=3,u=4, graph x<v<u,x,y<z<u. Original selected path x→y→v→c→z→u and q0 a→x. Full actual C′ exterior retained incl optional spectator. Choose one fixed J=Sa_x+2Sxy+2S_yv+2S_vc+2S_cz, all genuine original strong edges. Since x<v actual, Sxy+S_yv=3[x<y<v]−1; S_vc+S_cz=3([v<c]−[z<c])−1. Hence literal J/3=2[x<y<v]+2([v<c]−[z<c])−1−[a>x]. This is an exact interval-score identity, not per-source price selection. Diagnostic only all actual fixed-x cap strata nonpositive; proof here only high x.
+
+Freeze true x,v,z,u physical slots with actual retained order x,v,z,u or x,z,v,u. For physical x late r≥2, a always before x; restore actual y,c independent prefix gaps B,K, with B≤t, B≤8, K≤9, x rank r,v rank s,z rank t. Here B≤y physical cap6 plus retained predecessors; actual c physical cap≤5. Let N=BK+min(B,K), Q=K(min(B,s)−r)_++(min(B,K,s)−r)_+, M=min(K,t), P=min(K,s), D=B(M−P)+min(B,M)−min(B,P). True y/c same-gap order contributes both. a multiplicity exactly 2 plus one iff y gap1 and literal before c, where interval x<y<v false and D extra equals M−P. Exact raw J/3 summed:
+F=4Q+4D−2N+2(M−P)−K.
+
+##### All physical x≥4, same true score
+If t<s then D≤0, and Q/N≤max(0,1−r/B)≤1/2 since B≤8,r≥4; strict due −K. If s<t and K≤s then D=0, Q/N≤max(0,1−r/s)≤1/2 (actual s≤8); strict.
+
+Suppose s<t and K>s, actual s≥5 and s≤7 (v physical≤6 and before z). Then Q=(K+1)(min(B,s)−r)_+. For B≤r, D≤B(K−s), and F≤B(2K−4s−2)+K−2s<0 since K≤9. For r<B≤s, exact F=4(K+1)(B−r)+(4B+2)(M−s)−2B(K+1)−K, increasing B, maximize B=s. For B>s, Q fixed; as B increases while B≤K, D increment≤(M−s)+1 and N increment K+1, so F increment≤4(M−s+1)−2(K+1)≤2K−4s+2≤0. For B≥K, D increment M−s,N increment K, so ≤2K−4s<0. Thus also maximize B=s. Reduce r to4 only increases score. Bound
+F≤(2s−16)(K+1)+(4s+2)(M−s)−K.
+If K≤7, replace M≤K and increase K to7 (coefficient6s−15>0), yielding −4s²+42s−121<0 by discriminant. If K≥8, actual M≤7: real K8 and t≥8 would require either t=8 (impossible true c cutoff cannot split retained names in its same physical gap), or t9 (z physical7, u after it, both beyond c physical cap≤5, so K≤7). K9 means all four retained names physically≤5, so t≤7. Thus M≤7. The expression decreases K since 2s−17<0; set K8,M7 to obtain −4s²+44s−138<0 by discriminant. This proves every true retained word r≥4 strictly negative, without cap-profile sign enumeration.
+
+Lower x ranks remain. Old source slot3 29 ordinary +3 nested not yet claimed. This fixed interval score will also be used on actual initial-x ranks.
+
+#### 1857 — tag49 slot3 x physical3 true swap / diagonal donor (structural branch)
+
+Same source1322 and fixed interval score J as1856, full real C′. Freeze true x physical r=3 and actual u physical slot. Since both v,z<u, their physical slots range independently r..V'=min(V,u) and r..Z'=min(Z,u), and both literal orders at a tied slot (v,z unrelated). Use exact F of1856 for restoring y,c, with y before target z. We prove all x3 under one genuine swap/donor capacity.
+
+##### Matched actual swap pairs
+For earlier slot j≤k later, if both j,k lie within both actual v,z caps, pair literal source v_j,z_k with donor z_j,v_k (for j=k both literal orders). Their retained ranks s=j+1,t=k+2 exchange, K invariant because exact retained physical multiset fixed.
+If actual Y<j, y prefix B same in both (v not included in cap), B≤j<s, so Q equal and D cancels, N equal. B≤6 since Y≤5 here. Pair F=8Q−4N−2K≤−2K, as Q/N≤1−r/B≤1/2 (or zero).
+If Y≥j, source y cap B_s=s+δ (δ≥1), donor B_d=s, because true y before z and source v before z, donor z first. Q equal (both y-before-v or y between x and v cutoff s), equal to K(s−r)+(min(s,K)−r)_+. For K≥s, N_d=s(K+1), Q=(s−r)(K+1); write L=(min(K,t)−s)_+. Exact pair
+F_pair=4(s−2r)(K+1)−2K + δ(4L−2K)+4min(δ,L)−2min(δ,K−s).
+Last terms ≤δ(4L−2K)+2min(δ,L). Here s≤6 if K≥s: s7 requires v physical6 and z,u≥6, hence c cap5 gives K≤6. Thus base≤−2K. For s≥5 or K≤7, L≤K−s and 4L−2K+2≤2K−4s+2≤0. If s4,K≥8 actual min(K,t)≤7 (same true retained c cap guard in1856), so L≤3 and coefficient≤12−16+2<0. Pair strict.
+For K<s, D=0, N_s=N_d+δK, Q as above. Pair F=K(4s−8r−6) +8(K−r)_+−2δK. For r3,s≤6, this≤−6K+8(K−3)_+<0 (K≤s−1). For s7, actual K≤6 and δ≥1 gives ≤−4K+8(K−3)_+≤0. This proves every actual matched pair independent of absolute cap asymmetry.
+
+If unmatched z-before-v (Z'<V', z≤Z'≤5), then z rank≤6, B≤6, Q/N≤1−3/B≤1/2, D≤0; hence negative. Only unmatched v-before-z sources when Z'>V' need reserve.
+
+##### Universal r3 source debt ≤17 and actual positive guard
+For v-before-z, s<t. If K≤s, D=0; if s≤6 then Q/N≤1−3/s≤1/2 (or zero). If s7 true v physical6 and K≤6. For Y<v, B≤6 similarly. If Y≥v then Y6, B8, N=9K, Q=4K+(K−3)_+, giving F=−3K+4(K−3)_+<0. Thus K>s needed.
+For K>s and B≤3, formula as in1856 gives nonpositive: K≤7 implies 2K−4s−2<0; K≥8 actual M≤7 so (4B+2)(M−s)−2B(K+1)−K≤−6B−2<0. Hence positive requires B≥4 and Y≥3.
+For B>3, F increases up to B=s and nonincreases beyond s: same exact B increments as1856, with s4 and K≥8 resolved by M≤7. Thus maximum B=s (virtual scalar only); actual B≠s (either Y before v gives B≤s−1, or Y includes v gives B≥s+1). At B=s,
+F=(2s−12)(K+1)+(4s+2)(M−s)−K.
+If K≤5, s≥4,K>s forces s4 and M≤5, giving negative. At K6, maximize M=K to get −4s²+36s−78≤3 by square completion. At K7, M≤7 gives −4s²+42s−89: for s4/5/6 respectively15/21/19. Actual B≠s; moving to B≥s+1 reduces score by at least (2K+2−4(M−s+1)) =0,4,8 respectively when B≤K (and slope even more negative when B>K); B<s lowers by at least2(K+1). Thus actual ≤17. At K≥8 actual M≤7 and s≤6; upper at K8 gives −4s²+44s−102≤19 (integer max18), and B≠s reduces at least2 in B>s direction or ≥18 in B<s. So ≤17. Consequently any positive requires K≥6,Y≥3 and F≤17. These are inequalities on common ranks; no true profile scan.
+
+##### Actual diagonal reserve for unmatched sources
+If Z'>V', positive unmatched z beyond v cap implies V'=V (u>V). Source slots v∈[3,V], z∈[V+1,Z']≤7. Count≤(V−2)(7−V)≤6 (integer V3..6), and at V3 count≤4. Positive requires K≥6; since actual unmatched z,u>V≥3 and only x,v may lie before C≤3, this forces C≥4. Also Y≥3 as above. Thus actual both v,z physical3 are legal; their paired literal orders have s4,t5,B_d=4,B_s=5 (Y≥3), K_d≥any positive source K≥6. In matched-pair formula base=−10K_d−8, other term nonpositive (L≤1,t5), giving reserve≥68. For V3 this pays at most4·17=68. If V≥4, also actual both v,z physical4 are legal; C≥4 so their K≥any positive source K (x,v,z all included, same fixed u). If Y<4, this pair uses equal B=Y+1=4 and Q/N≤1/4, giving reserve at least N+2K≥(4K+4)+2K≥40. If Y≥4, matched-pair formula s5,t6 gives reserve≥6K+4≥40. (When Y3, v before z physical4 but Y cutoff before v, exact B4 in both.) Thus combined reserve≥108 pays at most6·17=102. These two actual diagonal pairs disjoint from each other and unmatched sources. All other matched pairs nonpositive. If no positive unmatched source, reserves unneeded.
+
+Hence for every fixed actual u and x3, sum over true v,z and exact y,c restorations nonpositive. No full slot3 source group count; x2 and x1 remain.
+
+#### 1858 — tag49 slot3 actual x2 matched-square reserve (structural branch)
+
+Same original source1322 and fixed interval score J as1856/1857. Physical x=2, actual u slot fixed. Real independent v,z caps V'=min(V,u),Z'=min(Z,u). On common actual square [2,M]², M=min(V',Z'), pair all literal v_j,z_k and z_j,v_k with 2≤j≤k≤M, preserving exact physical multiset and full exterior. Unmatched strips not claimed yet.
+
+Put s=j+1,t=k+2, K common true c cap. If Y<j then both actual y caps B same and B≤s−1; Q same,D cancels. Pair P=8Q−4N−2K. If Y≥j then B_d=s,B_s=s+δ, δ=min(Y,k)+2−s≥1. Exact pair formulas as1857, now r2:
+K≥s: P=4(s−4)(K+1)−2K+δ(4L−2K)+4min(δ,L)−2min(δ,K−s), L=(min(K,t)−s)_+.
+K<s: P=K(4s−22)+8(K−2)_+−2δK.
+If s≥4, K≥s, final δ expression nonpositive: when s≥5 use 4L−2K+2≤2K−4s+2≤0; s4 K≤7 same, K≥8 actual min(K,t)≤7 so L≤3. If Y<j and B≥2,K≥2, P=(4B−18)K+4min(B,K)−16; for K1 or B1 use exact same N,Q, with positive-part zero.
+
+##### Uniform pair bounds and genuine reserves
+All j2/3 (s3/4) negative: if Y<j then B≤3, Q/N≤1/3; if Y≥j s4, base≤−2K (K<s also negative by formula); s3, K<s gives≤−10K, K≥s base−6K−4 and δ correction at most δ max(0,2K−10) for K≤7, at most2δ for K8 and nonpositive K9 because min(K,t)≤7. With δ≤5 the total strict. If Y≤3, all j≥4 also Y<j,B≤4, Q/N≤1/2, so entire square negative. Thus possible positive square debt only Y≥4,M≥4.
+
+For j4 (s5), P≤2K+4 (when K<s nonpositive); j5(s6), P≤6K+8; j6(s7), actual K≤6 since both v,z,u≥6, and P≤56. These common upper bounds follow from above pair formulas, including Y<j with B≤s−1; when K<s, s5 nonpositive, s6 at most8(K−2)_+≤6K+8, s7 at most12K−16 for K≥2 and ≤4 for K1. For Y<j, insert B≤s−1 in explicit equal-B expression, which only improves these bounds.
+
+### Low c cap C≤3
+For higher pairs j≥4, u≥M≥4 and both slots> C, so K=C+1 for C2/3, K1 for C1. Hence s5 debt0; s6 at most8(K−2)_+≤16 (at most two pairs); s7 at most max(12K−16,4)≤32 (one pair) for K2..4. Thus total≤64. If C1, only s7 can have ≤4. For C1 each true j2 pair (Y≥4) has K1, formula gives ≤−12, and at least three j2 pairs for M≥4, pays4. For C2/3 each j2 pair K≥4. If K≤5, δ term nonpositive; if K6 (only C3,k≤3 since u>C) then δ≤2, correction≤4, reserve≥36. Therefore every such j2 pair reserve≥28, at least3 giving84>64. No need to draw j3 reserves.
+
+### Higher c cap C≥4
+For true j2 pairs and Y≥4:
+if k≤C, at C4 have K≥7,t≤6,L≤3, δ correction≤0, reserve≥46; at C5 have K≥8,t≤7,L≤4, δ correction≤2δ≤8, reserve≥44. If k>C, K=C+2,t≥..., coefficient bound2K−10, δ≤5, reserve≥6K+4−5(2K−10)=54−4K≥26.
+Every true j3 pair reserve≥2K≥12, or≥14 when C5, by same s4 nonpositive δ term.
+
+For common M4, j2 three pairs k2..4 yield≥132, j3 two yield≥24, while positive higher debt at most one j4 pair≤22. For M5, j2 four pairs give≥3·44+26, j3 three≥36, total194; higher debt≤2·22+62=106. For M6,C5, j2 five pairs four k≤5 plus one beyond give≥202, j3 four≥56, total258; higher debt≤3·22+2·62+56=246. For M6,C4, j2 reserve≥184 and j3≥48,total232; since u≥6, higher j4 K≤7 gives≤18 each, j5 K5 gives≤38 each, j6 K5 gives≤44, total≤174. Thus entire true matched square nonpositive uniformly, using only cap regimes C≤3/4/5, actual V/Z intersection, disjoint early real pair reserves, not per-geometry signs. The quantitative leftovers can be used once toward unmatched outer strips when needed, but no such use yet.
+
+This proves matched-square contribution only. Unmatched v-before-z or z-before-v and actual x1 remain; no source count.
+
+#### 1859 — tag49 slot3 actual x2 unmatched outer strips, common cap reserve (complete x-late argument)
+
+Same fixed interval J and true F from1856, actual full C′. Physical x2. Common square swaps and negative pairs proved1858. Here handle all unmatched strips and actual u slots through8, without old signs.
+
+##### Shorter z wing (Z'<V')
+Only z≤5 and v later. D≤0, Q≤N if y before v; B≤z+1. Positive requires B≥5, hence z≥4,Y≥4 (if B≤4, Q/N≤1/2). For B≥5 use F≤(2B−9)K+2min(B,K)−8 (if K1, exact extra even smaller or direct bound ≤2B−11). If Z'=4, at most two unmatched v slots5/6 with z4, B≤5 gives debt≤11 each (K≤9). If Z'=5,V'=6, only v6,z4/5, actual u≥6, K≤7 since v,u beyond C5; debts≤9 and25, total34. Common square M=4 or5. In low C1 square j2 reserve≥36/48 respectively and no higher positive matched debt (s5/6 K1). C2/3 reserve≥84/112 respectively; M4 no positive higher pair, M5 at most16, by1858. Higher C4/5 reserve after matched positive debts≥156−22 or194−106. Thus the necessary spare square reserve always pays these outer strips. This is fixed actual u proof when Z'<V'.
+
+##### Uniform unmatched later-z source envelope
+Now Z'>V', so V'=actual V≤6, u>V; later z physical k>V. Earlier v physical j∈[2,V], s=j+1,t=k+2, B=min(Y,k)+[2≤Y]+[j≤Y]. If Y1 then B1, Q0. F=6(M_c−P)−3K−2 where M_c=min(K,t),P=min(K,s); possible positive only s3,K7,M_c7 (K≥8 implies M_c≤7, giving negative). Thus ≤1 per unmatched source and at most5 positive sources per u, while genuine j=k=2 matched pair B1 gives −6K−4≤−10. This pays all Y1, no further proof.
+
+Assume Y≥2. For source v<z, the true y rank cutoff B≠s (Y physical before v gives B≤s−1, otherwise B≥s+1), and K≠s. If K<s, D=0; F maximized among B>2 at nearest allowed B=s−1 or s+1 (Q increases to s then fixed, N increases). Both give upper
+F≤(2s−13)K+4(K−2)_+.
+For B≤2 no positive when K<s. If K>s and s≥4, B≤2 gives no positive by same r3 proof1857 with D bound (K≥8 actual M_c≤7). For B>2 increase B to s and then its increment ≤4(M_c−s+1)−2(K+1)≤0 (s4 when K≥8 uses M_c≤7); beyond K even smaller. Actual B≠s loses at least 2(K+1)−4(M_c−s+1) relative to B=s. Thus common source bound
+F≤(2s−10)(K+1)+(4s+6)(M_c−s)−K+4.
+If M_c≤K replace by K to get (6s−5)K−4s²−4s−6. For s3 (v2), when K>s and B≥4, exact formulas:
+B≤K: F=B(4M_c−2K−14)+4min(B,M_c)+3K+2M_c−14;
+B>K: F=B(4M_c−2K−12)+K+6M_c−14.
+For B1 or2 the trivial Q0 formula also satisfies the following maxima. If M_c=K≤7, the affine slopes change only at B=K: K4 upper0, K5 ≤11, K6 ≤28, K7 ≤51 (at B≤8). K≤s no positive. These are evaluations of one rank-linear function at its true cutoff, not finite profile verdicts.
+
+When later z physical k>C, K=C+[2≤C]+[j≤C]. Substitution into the above uniform inequalities yields the following **common per-source upper formulas**, all nonnegative parts, by actual cap regime. For C1, only j6 may owe≤1. For C2, only j5,6 may owe≤1,7. For C3, j2,3,4,5,6 bounds11,9,0,4,12 from the same expressions. For C4 bounds28,28,24,7,17. For C5 bounds51,47,49,43,22. These are scalar function values (each bound remains valid continuously over all true Y and u exceeding k), not signs of native profiles.
+When k≤C, necessarily k3/4/5 (since unmatched k>V≥2), K=C+3+[u≤C]≥t+1, M_c=t=k+2. For j2, B≥4 formula has B slope4t−2K−10, maximize B4 if nonpositive else B=t. It gives upper z3:36−5K (nonnegative part), z4:54−5K, z5:38 at K8 or27 at K9. For j3 and k4/5 the common s≥4 bound simplifies 22t−86−3K (z4 or5). For j4,k5 it is56−K. True j2 B1 when Y1 already handled. This uses actual C and u deadline, independent of cap-profile enumeration.
+
+##### Real square reserve when all shared slots lie before c cap
+If M=min(V',Z')≤C and Y≥2, K=C+3+[u≤C] constant across matched square; K≥M+3, thus min(K,t)=t. Exact matched pair formula from1857/1858 becomes, for j≤k and L=k−j+1,
+Y≥j: P=4(j−3)(K+1)−2K+δ(4L−2K+2), δ=min(Y,k)−j+1;
+Y<j: P=4(Y−3)(K+1)−2K.
+The square sum increases as Y rises from2 up to M: for n=M−Y≥1, exact one-unit difference is
+2n[(Y−1)(M+2−K)+(K+2)n+3].
+Derive by summing δ slopes for j≤Y,k≥Y+1, transition j=Y+1, and all higher j pairs. Here M≤5,K≤9; bracket minimum at n1 (Y=M−1) is M²+1−(M−3)K>0 (M2 trivial, M3–5 uniform by K≤9 and completing square). Thus saturated Y≥M upper. Then δ=L and ordinary triangular sum, m=M−1:
+S(M,K)=m(m+1)/3 · [(m−13)K+m²+6m−4].
+Exact, negative for M2..5. For paired common square containing M<=C, this is a true reserve, no independent Y extrema across comparisons.
+
+##### C≤3 entire later-z wing
+For C1/2, unmatched positive debt per u at most respectively1 or8, since only j6 or j5/6 can contribute and then beyond V at most1/2 z slots (C2,V5: j5≤1 times two; V6: j5+j6≤8 times one). Genuine diagonal j=k=2 reserve≥10 C1 or≥30 C2 pays each u.
+For C3,V2: unmatched z3<=C debt≤6, outer z4..7 each≤11, hence actual positive debt per u2..8 bounded by 0,6,17,28,39,50,50 from the single count 6+[min(u,7)−3]_+·11 (if u≥3). Matched diagonal reserve≥40 each u, so cumulative upper prefix convex (nondecreasing debt increments) with endpoints negative: full sum190−7·40<0. This also covers smaller actual U/Z by nonnegative debt extension. V3, square when u≥3 has M3,K≥6, reserve≥108 by common polynomial, outer z4..7 at most4·(11+9)=80. V≥4, true M3 sub-square reserve≥108. For V4 all additional matched higher pairs s5 with K4 nonpositive; unmatched at most3·20=60. V5 additional matched debt≤16 (one s6 pair), unmatched at most2·24=48. V6 additional matched debt≤64 (1858), unmatched at most36. Thus actual full square and wing negative each u. For u≤V, no unmatched wing, matched square1858 already negative. (The C1/2 bound does not require Y≥4; Y1 handled separately.)
+
+##### C4
+For V2, maximum unmatched z3/4 debt1/19 and z≥5 each28. For u2..8, positive total sequence upper via actual count 0,1,20,48,76,104,104. Full sum353. Genuine M2 saturated square reserve≥54 each u (actual K≥7), total378; cumulative upper convex, endpoints negative.
+For V3, once u>V, z4 debt≤19+25=44, each later z≤28+28=56. Full unmatched debt≤44+100+156+212+212=724. Actual square M3 reserve≥130 for u≥3 (K≥7), total≥780 through u8, and earlier u2 negative. Same convex-prefix argument.
+For V4, unmatched z≥5 each≤28+28+24=80; full debt≤80+160+240+240=720. Real square M4 reserve≥188 for u≥4, total940. Again upper prefix convex after u≥V (no debt before).
+These three full margins can equivalently be written 25+31h+133 C(h,2)>0 for h=V−2, h0..2, by simple sums of the preceding common count formulas. They are cap capacities not profile verdicts.
+For V5, use M4 sub-square reserve≥188 for u≥4, extra matched k5 higher debt≤16+38=54 by1858; retain≥134 each u≥5. Outer z6/7 each≤28+28+24+7=87, so total≤435 over u6..8. Already reserve at u4,5,6,7,8≥188+4·134=724, and for an actual earlier U prefix the increasing outer debt count and constant reserve after5 give negative endpoint similarly. For V6, extra k6 matched debt≤16+38+44=98 so full M6 residual reserve≥36 per u; early u4 and5 reserve≥188+134=322 pays entire possible z7 debt over u7/8 at most2·104=208. These early rows are actual whenever any later source exists. If U≤V or Z≤V matched square alone suffices.
+
+##### C5
+For V≤5 the true matched square lies before c cap, exact common reserve S(M,K) above with K9 if u≤5, K8 if u>5. For u≤V no unmatched wing. For V<u≤5, true z≤5 source envelope from earlier formulas: j2 z3/4/5 bounds0,9,27; j3 z4/5 bounds19,41; j4 z5 bound47. Hence even at u5 the positive debt maxima for V2/3/4/5 are36,96,115,0, strictly below corresponding matched reserves70,174,268,300 at K9. For u>5, inner z≤5 analogous bounds j2 0,14,38; j3 22,44; j4 48; outer z6/7 each per-j upper51,47,49,43. Sum using actual number of outer z slots, maximized by u8,Z7; beyond u5 increments nondecreasing (inner fixed, outer grows until u7) and reserve constant. Therefore again prefix max at u5 or8. Full debt bounds obtained by these common source-count sums for V2..5:
+V2: early 45, late 3·52+5·51=411, total456; saturated matched reserve4·70+3·62=466.
+V3: early124, late3·118+5·98=844, total968; reserve70+3·174+3·152=1048.
+V4: early115, late3·130+5·147=1125, total1240; reserve70+174+2·268+3·228=1464.
+V5: no inner, late5·190=950; reserve70+174+268+300+3·240=1532.
+The full margins in these four actual maximum v-cap regimes have the single positive Newton expression 10+70h+74 C(h,2)+140 C(h,3), h=V−2∈[0,3]. All values arise from the single square polynomial and outer count/moment envelope, not complete-profile tests. If V6, only unmatched z7, per-u source bound≤51+47+49+43+22=212, at most two u7/8, total424. Genuine early u2..5 square reserve70+174+268+300=812 whenever later debt exists; later matched square nonpositive1858 (do not reuse early reserves). This pays.
+
+##### Full physical x-late OR
+All x2 matched and unmatched actual v,z,u rows covered above, always same actual full C′ and original score. x3 by1857, x≥4 by1856. Thus all physical x≥2 restorations strict author proof; actual x1 remains. Original slot3 29+3 not yet counted.
+
+#### 1860 — tag49 slot3 physical x1 exact common-square rank reserve
+
+Same source1322 and single fixed interval score J=Sa_x+2(Sxy+S_yv+S_vc+S_cz) as1856–1859. Physical x1. Freeze common-top u actual physical slot; v,z physical prefix [1,V'],[1,Z']; matched square M=min(V',Z') and literal swapped pairs j≤k. Full C′ actual exterior and every support unchanged.
+
+##### Exact rank formula and initial pair
+For all v,z,u physically late, only x initial retained, n1. Same N,Q,D,M_c=min(K,t),P_c=min(K,s) from1856 but x rank1. Actual a multiplicity W=3−[c gap1]+[y gap≤2,y<c], actual after-x count A=1−[c gap1]+[y gap2,y<c]. Score J/3=W(2[x<y<v]+2([v<c]−[z<c])−1)−A. Sum literal y,c: base 6Q+6D−4N; subtract c1 W and A contribution −[2min(B,s)−B−3]+(B+1); add y1-before-c 2(M_c−P_c)−K and y2-before-c 2(M_c−P_c) (y<=s and a-after-x cancels constant). Thus exact
+F1=6Q+6D−4N+2(B−min(B,s))+4(M_c−P_c)−K+4.
+Here B,K≥2, s,t≥3.
+
+If v physical1,z late,u late, n2,s2,B≥3. With W=2+min(2,c−1)+[y≤3,y<c], A=min(2,c−1)+[y≥2,y≤3,y<c], base 8Q+8D−6N, subtract twice c1 and once c2 relative to base W4/A2, add actual y1/2/3-before-c rows. Exact
+F_v1=8Q+8D−6N+6(B−min(B,s))+10+6(M_c−P_c)−K−2(K−2), s2.
+Substitute Q=K+1,P_c=2; if B≤K the formula equals B(8M_c−6K−16)+8min(B,M_c)+5K+6M_c−18; if B>K (then M_c=K), equals B(2K−10)+13K−18.
+If z physical1,v late,u late, true t2,B2. Sum directly c gap1 score−3, gap2 score−1, each later c gap≤s score−25, each gap>s score−5. (For c1 y1 both tie orders score−5,y2+2; c2 y1−5,y2 tie both +2; later y1/y2 weights5 and after-x counts2/3, D=−1 if c≤s.) Thus exact
+F_z1=46−20min(K,s)−5K,
+strictly negative for K≥3,s≥4.
+
+If v=z physical1,u also physical1, all five B initial, five actual B orders. Sum c initial positions gives raw J/3=−74 (literal five initial sums 22,2,−24,−27,−47); each c later physical gap gives −30 (literal sums2,2,−12,−11,−11), so whole reserve −44−30C. If u late, four B initial (same five initial orders before u), c initial summed −44 (literal20,0,−12,−16,−36), each c late gap−24 (2,2,−10,−9,−9), with extra [u≤C] true gap. Thus pair v=z=1 at u late gives −20−24C−24[u≤C]=52−24K, K=C+3+[u≤C]. All these are initial ideal rank moments, not sign tests on complete cap profiles.
+
+##### Common square entirely before c physical cap (M≤C)
+At u late K=C+3+[u≤C] constant across square, K≥M+3, so all retained ranks≤K. For j1,k≥2, pair source v initial,z late and donor z initial,v late: B_s=min(Y,k)+2,t=k+2 and B_d2,s=k+2. Exact pair
+P_1k=B_s(8k+8−6K)−14k.
+P_11=52−24K as above.
+For j≥2,k≥j, n1, s=j+1,t=k+2.
+If Y<j, equal B=Y+1, Q=N−(K+1), D cancels: P_jk=(4Y−10)K+4Y.
+If Y≥j, let δ=min(Y,k)−j+1,L=k−j+1. Source B_s=s+δ, donor B_d=s; Q equal, N_s−N_d=δ(K+1); D difference=δ(L+1), and F1 extra yields2δ. Exact
+P_jk=(4j−10)K+4j+δ(6L−4K+4).
+All genuine same-slot orders paired exactly.
+
+Let S(M,Y,K) sum these over j≤k. For Y≥M saturated, sum triangular powers yields
+S_sat(M,K)=D(M)−6(M+1)² K,
+D(M)=4M(M+1)(2M+1)/3+5M(M+1)+16M+18 + m(m+1)(3m²+17m+34)/6, m=M−1.
+Indeed j1 column sum has K coefficient−3M²−15M−6 and constant first four terms; j≥2 triangular sum coefficient−3m(m+1), constant last term.
+
+For 1≤Y<M put n=M−Y. Exact one-unit change (increase actual Y) is
+S(M,Y+1,K)−S(M,Y,K)=n[A+nB], A=3M²+12M+14−4K(M+1), B=6K−3M−6>0.
+Derivation: for j1,k≥Y+1, pair increment8k+8−6K; for 2≤j≤Y,k≥Y+1 increment6L−4K+4; for j=Y+1,k≥j transition adds6L+8; and j>Y+1 increments4(K+1). Summing gives formula. Since n decreases with Y, increment sign changes at most once positive→negative. For relevant M≤5, M+3≤K≤9, n≥3 has A+nB>0 (substitute n3, K bounds; or complete quadratic), so maximum occurs Y=M, M−1, or M−2. Explicit max is S_sat−min(0,A+B)−min(0,2(A+2B)) when those n available. For M1 use S_sat; for M2 omit n2. Thus the same true square has a single analytical maximum using rank derivative, not a complete profile scan. Substitution gives reserve lower bounds R(M,K) as needed:
+K4 M1 44; K5 M1/2 68,132; K6 M1/2/3 92,186,258; K7 M1/2/3/4 116,236,346,398; K8 M1/2/3/4/5 140,284,432,534,524; K9 M1/2/3/4/5 164,332,518,670,720. These are evaluations of one scalar maximum formula in actual square size and invariant rank, not finite sign verdicts. All positive, e.g. at K=M+3 the formula reduces to a negative common polynomial; reserve only increases K. At K8 max at Y=M−1 for M≥2; K9 same except M5 max Y=M−2. These follow from A+B and A+2B above.
+
+##### Mixed square M>C
+u>M? actual u≥M>C. Common initial sub-square size C has reserve above R(C,C+3). Additional columns k>C:
+j1 actual source v1,zlate has K=C+2 (only x,v in c cap), M_c=K; source upper by F_v1 is respectively9,26,47,76,105 at C1..5 (maximize affine B≤K or B>K with B≤8). Opposite z1 donor exact46−25K. Thus common pair≤A_C=−20,−28,−32,−28,−24 (C1..5).
+If 2≤j≤C<k, K=C+2>s=j+1, D cutoff L=K−s. For Y≥j exact pair as n1 above with δ≥1 (and δ may exceed L):
+P=(4s−14)K+4s−4+δ(6L−4K+2)+6min(δ,L)−4min(δ,K−s). Since L=K−s and slope ≤2K−6s+4≤0, upper (4s−12)K−2s. For Y<j, equal B≤s−1 gives P≤(4s−18)K+4s−8, smaller. If C<j≤k, K=C+1<s; D=0 and whether Y≥j or not, formula gives P≤(4s−14)K−2. 
+Set n=k−C. Sum whole additional matched column upper
+g_C(n)=A_C+(C−1)(2C²−C−12)+n[(4C−8)(C+1)−2]+2(C+1)n².
+This is a common quadratic from ordinary sums over j. Its integer successive difference is positive for n≥1 (even C1:8n−6>0). Thus cumulative extra sum has maximum at n1 or n=6−C. Combining with initial reserve R(C,C+3) evaluates to uniform remaining square reserve≥70,108,140,194,334 for C1..5 respectively (both endpoints from this closed sum). In particular all mixed squares negative, no comparison changed. This is a genuine common cap partition, not a finite shape table.
+
+We have established all matched square reserves for x1. Outer strips still to be accounted on the same real u-law with these reserves; no source count.
+
+#### 1861 — tag49 slot3 x1 outer-strip capacity and full original OR (complete strict proof)
+
+Same original source1322 actual common top graph x<v<u, x,y<z<u, fixed original path x→y→v→c→z→u, q0 a→x; same J=Sa_x+2(Sxy+S_yv+S_vc+S_cz) as1856–1860. Full actual C′ incl spectator retained. Physical x≥2 proved1859; physical x1 all matched square reserves exact1860. Here all unmatched outer strips over actual u cap≤8. Old source slot3 exact29 ordinary+3 nested; no count before audit.
+
+##### Uniform actual unmatched source upper
+For v-before-z literal order, j=v physical,k=z physical with k>j (in unmatched outer strip). If v initial (j1), exact F_v1 in1860. For z physical k≤C, true K≥t+1,t=k+2: B≤t, M_c=t, formula reduces B(8t−6K−8)+5K+6t−18, coefficient B≤0 for C≤5. With B≥3 get F≤30t−13K−42. If k>C, K=C+2,M_c=K, exact B≤K source B(2K−8)+11K−18, B>K source B(2K−10)+13K−18. Maximizing B from3..8 gives common upper at C1..5 respectively9,26,47,76,105 (affine slopes at true B=K). These are one scalar rank function's extrema.
+
+For v late j≥2, use F1 from1860 with s=j+1,t=k+2, B≠s, K≠s (both actual prefix cutoffs cannot split same physical retained slot), B≤8,K≤9. If K<s then D=0 and Q increases with B to s, then constant. For B≤s, F1=2N−7K−2, increasing; actual B≤s−1 gives N≤sK and upper (2s−7)K−2. For B≥s+1 exact K(6s−4B−5)+2(B−s)−2 decreases B (K≥2), at B=s+1 ≤same bound. Hence uniform.
+
+If K>s, let L=min(K,t)−s≥1. For B≤s−1, F1 increasing B at rate2(K+1)+6L. For B≥s+1, B≤K, F1 slope before min(K,t) at most6L−4K+4≤0 (s≥4; s3 K≤7 also; K≥8 real M_c≤7 by1856), after cutoff more negative; for B>K slope6L−4K+2 also negative. Thus actual max of B=s−1 and B=s+1, exact expressions
+F_A=(2s−9)K+(6s−2)L+2s−4,
+F_B=(2s−11)K+(6s+10)L+2s+2.
+Positive debt bounded by nonnegative part of max. For k>C, K=C+1+[j≤C], M_c=K. Substitution yields per-j source envelopes (j2..6) from the same two affine functions and K<s expression:
+C1: 0,0,4,8,12;
+C2:16,1,7,13,19;
+C3:39,29,10,18,26;
+C4:62,60,46,23,33;
+C5:85,91,85,67,40.
+These are upper rank values, not per-profile signs. Adding v1 envelope gives common prefix O(C,V), a genuine cap sum of j=1..V. For k≤C, use same F_A,F_B with M_c=t=k+2, true K=C+3+[u≤C]; for j1 use 30t−13K−42. Denote these combined per-j nonnegative upper g(j,k;K). All are formulas in actual cap and rank, no finite geometry scan.
+
+##### Shorter z wing (V'>Z')
+Unmatched literal z<v. If z1 its exact donor negative1860. Otherwise t=z+1≤6 (since z physical≤Z'≤5); B≤t<s, Q=N−(K+1), D nonpositive. If K≤t, then K≠t and F1≤2N−7K−2≤(2t−5)(t−1)−2. If t<K≤s, D=B(t−K), N=B(K+1), so F1=B(6t−4K+2)−11K+4t−2; decreases K, upper K=t+1 and B≤t gives2t²−9t−13, smaller. If K≥s, D≤−B, M_c−P_c≤−1, giving F1≤B(2K−4)−7K−6; for B≤3 negative; otherwise K9 upper14t−69, which is smaller than2t²−7t+3 by negative discriminant of difference 2t²−21t+72 (positive everywhere). Thus per unmatched z physical2/3/4/5 debt≤0/7/18/33 from universal quadratic 2t²−7t+3. If actual Z2 none; Z3 true v4..6 across u≤8 gives at most(5+4+3)·7=84; Z4 debt≤(4+3)·(7+18)=175; Z5 debt≤3·(7+18+33)=174. If any positive, actual Z≥3,V>Z,U≥4, so actual early u1,2,3 full matched squares are mandatory. Reserve at u1≥74, at u2≥70, at u3≥94 by1860 (C1 worst from mixed common polynomial, C≥2 stronger). Total238>175. All other square rows negative, these early reserves used once solely in this shorter-z regime.
+
+##### Longer z wing (Z'>V')
+If any unmatched source exists then actual V<Z, and at each u>V there are v1..V, z=V+1..min(Z,u) true later slots. For full bound extend only positive source upper values to Z7,U8, not any donor. All genuine matched squares nonpositive1860; for a given U prefix use only actual squares with u≤U. Need show common summed reserve pays actual outer debts.
+
+### V≤C (all shared square slots below c cap)
+For u late, M=min(V,u), common K=C+3+[u≤C], and true square reserve R(M,K) from single rank maximum in1860. At u1 exact reserve44+30C. For u≤V no unmatched. For V<u≤C possible inner z≤C only, K=C+4; source debt upper is sum of g(j,k;K) for j1..V,k=V+1..u. It increases with u. At u=C this stays below square reserve: for V1 use K≥z+4 on inner source gives17z−34 and sum z2..5≤102 (C2 inner only z2 upper0; C≥3 R≥116). For V2 bound z3 rows17+29 and z4 rows34+52 and z5 rows51+75 from common g using K≥z+4 (linear slopes; max K=z+4 or9). C3/4 truncated sums≤46/132<236/284; C5 full258<332. For V3 full analogous affine bound≤351<432 when C≥4, for V4 only C5 gives≤294<670, V5 none. Thus actual early u≤C are nonpositive. For u>C the inner z≤C upper is constant, and outer z>C per slot O(C,V) grows by number of available slots (then saturates at7). Square M=V,K=C+3 constant reserve. Consequently cumulative upper after u=C is convex in actual U prefix; it suffices to show endpoint U8 negative using common arithmetic sums and any necessary true Y correction.
+
+For clarity the full capacity expressions are
+R_total=44+30C+Σ_{u=2}^8 R(min(V,u), C+3+[u≤C]),
+E=Σ_{u=2}^C Σ_{j=1}^V Σ_{k=V+1}^{u} g(j,k;C+4) (empty if u≤V),
+L=(8−C) Σ_{j=1}^V Σ_{k=V+1}^{C} g(j,k;C+3),
+O_total=(7−C)(10−C) O(C,V)/2.
+All sums involve common affine rank envelopes only; R from exact symbolic square maximum. Full margin R_total−E−L−O_total simplifies as follows for true V≤C, with h=V−1. C1 margin139. C2 margin6+236h. C3 unrefined margins a common quadratic in h∈[0,2] (at V2 below correction); C4 common cubic (V2 below correction). C5 exact margin346−15h+90 C(h,2)+343 C(h,3)−357 C(h,4)>0 (h≤4 and only h4 negative last term, dominated by343 C(h,3)). This expression uses R9,R8 exact square maximum and the g inner arithmetic sums; e.g outer prefix totals proportional to O(5,V), inner sums linear in counts. No actual complete cap-profile sign test.
+
+**C3,V2 sharpen by actual Y**: unrefined margin−34 (R_total1536,E46,L320,O1204). True Y1: outer v1 B3 gives43 vs47, v2 B2 gives F_A19 vs39, saving≥24 per outer z/u. True Y2: v1 outer B4 gives45 vs47; 14 outer instances save28; inner z3 v1 B4 rather than B3 reduces 10 at K7 (u3) and4 at K6 (u4..8), saving30, total58. True Y≥3: v2 outer B≥5,K5,s3, decreasing B slope≤−4 beyond B4, so saves≥56 across14 instances. Hence corrected margin≥22. Together C3 margins for V1,2,3 bounded below by1+21h+353 C(h,2)>0 (V1=1,V3=396).
+**C4,V2 sharpen**: unrefined margin−24 (R1960,E142,L600,O1242). Y≤2 outer v1 B≤4,K6 source≤64 instead of76, saves at least12 each of9 outer instances. Y≥3 outer v2 B≥5,K6,s3, slope≤−2 beyond B4, saves≥18 for nine outer instances; v1 outer z5 B≤7 saves2 each of4 actual full-prefix instances (u5..8), total≥26. Thus corrected margin≥2. The C4 corrected margins at h0..3 have lower polynomial66−64h+192 C(h,2)+360 C(h,3)>0. Corrections were calculated for full U8,Z7 **upper debt extension**, not requiring omitted actual slots; for any actual shorter prefix the same corrected per-u source bound is monotone after C (outer Y/z savings simply use actual source formula with fixed Y), so cumulative upper convex holds. If Z<7 one may extend upper positive debt to7; use the corrected true per-Y envelope even for hypothetical later z, retaining only actual u≤U and actual reserve. Thus no demand for unpresent donors. V≤C all complete.
+
+### V>C (mixed square after true cap)
+There is no inner k≤C unmatched source. Outer per-z upper O(C,V) as above; all matched squares have mixed reserve from1860 at least70,108,140,194,334 for C1..5 when u>C and M>C. Total full outer debt through U8,Z7 ≤ (7−V)(10−V)O(C,V)/2. Before u>V no outer debt; after, increments nondecreasing with u and use constant lower mixed reserve, so earlier prefix safe if full upper paid by mandatory earlier actual rows.
+C1: per-u outer debt≤45 (V2 uses9·5; V≥3, write d=V−3, O=9+2d(d+1), so (4−d)O≤42 for integer d0..3 by expanding cubic/decreasing difference). Mixed reserve≥70 each u, done directly.
+C2: V3..6,O=43+3d²+4d,d=V−3, full outer bound602−152d+17 C(d,2)−33 C(d,3)≤602. Whenever later debt possible, mixed squares u3..8 in full-prefix accounting reserve≥6·108=648, and earlier u1/2 negative. Convex upper prefix gives strict even if actual U shorter.
+C3: V4..6,O=125+4d²+14d,d=V−4, full outer bound max1125 (factor (3−d)(6−d)/2 decreasing product, direct quadratic at integer d0..2). Actual early u1..3 reserve134+236+346=716, subsequent five mixed squares≥700 (full prefix), total1416. 
+C4: V5/6,O=267+33(V−5), full outer max1335. Actual early u1..4 reserve164+284+432+534=1414 alone, all available as soon as any later source. C5: V6, full outer≤2·473=946, early u1..5 reserve194+332+518+670+720=2434. Later mixed squares negative. This completes all actual longer-z wings, no source condition altered.
+
+##### Whole source OR
+Physical x≥2 fully analytic1859 (1856–1859); physical x1 actual matched square exact1860, and shorter/longer unmatched strips through full actual top u cutoff proven here. Every actual fixed exterior, all real head/c restorations and same-slot orders, same fixed original J. Since a→x and x→y→v→c→z are original strong edges, global E[J]>0 under counterexample; all actual complete exterior sums ≤0 contradiction. This covers source1322 selected3 all ordinary29 + nested3 (32 exact original structural obligations), no old finite coefficient dependency. Independent/root/curator pending before source count.
+
+#### Independent reconstruction: 1205ke — independent tag49 selected slot3 full analytic OR audit
+
+Reviewed 1856–1861, especially 1860/1861 actual initial-x rank formulas, shared square and unmatched strips. Actual source original source: graph x0< v1,z3; y2<z; v,z<u4; selected c real original strong slot3 v→c→z; original strong order x→y→v→c→z→u and q0 A→x. Original named score can be replaced globally by the fixed J=Sa_x+2(Sxy+S_yv+S_vc+S_cz), all constituent true original strong directions. Indeed literal J/3=2I(x<y<v)+2[I(v<c)−I(z<c)]−1−I(A>x), using true x<v. No direction chosen per chart or per exterior word. Raw physical cap bounds [7,6,6,7,8,5] for x,v,y,z,u,c are the safe unshifted upper bounds of source1322; under actual m this may relax, not expand donors.
+
+The selected-factor source original source confirms negative-A precedes all tracked labels, positive-A lies in real first gap before selected c and any actual zero spectators. Here 1856 retains the full actual C′ exterior word, including any optional spectator, so its first actual exterior label is the deadline g of positive A; we do not equalize or discard spectator volume. Original first-gap factorial cancellation1234 and actual unit elementary later gaps give the common literal restoration counting in this finer real word law. Swapping v,z within the same physical multiset preserves that original weight; no swapping against a hypothetical absent row.
+
+##### I. Exact restored rank arithmetic
+
+Retain x,v,z,u, two possible literal orders x,v,z,u or x,z,v,u with their actual physical slots (if ties both legitimate). Their retained ranks r,s,t for x,v,z are physical slot plus number of earlier retained marks. Actual restored y,c prefix cutoffs B,K incorporate each retained mark earlier than actual cap; B≤z rank by true y<z. In their gap pairs, each distinct rank one literal order, common rank two orders. Thus N=BK+min(B,K), Q=K(min(B,s)−r)_++(min(B,K,s)−r)_+, D=B(M−P)+min(B,M)−min(B,P), M=min(K,t),P=min(K,s). Here Q counts x<y<v and D sums I(v<c)−I(z<c). Common same-gap literal orders are not omitted.
+
+For x late, positive A before x, multiplicity W=2+I(y1 before c), because neg A one, pos before c in actual initial gap one or two depending y. The added y1-before-c contribution to interval score is 2(M−P)−K, giving exact F=4Q+4D−2N+2(M−P)−K. For x initial only (v,z,u late), W=3−I(c rank1)+I(y rank≤2 and y<c), and actual after-x count A=1−I(c rank1)+I(y rank2 and y<c). For x,v initial (z,u late), W=2+min(2,c rank−1)+I(y rank≤3,y<c), A=min(2,c rank−1)+I(2≤y rank≤3,y<c). Summing these over N,Q,D gives 1860 exact F1 and F_v1 respectively. If x,z initial, true y<z means B=2, direct c rank sums −3,−1,−25 (per later rank ≤s),−5 (per later rank>s) yield F_z1=46−20min(K,s)−5K. Independently reconstructed these four rank identities by literal insertion/positive A before c counting across their true loose physical constraints; all identities agree (audit of literal coefficients, not a sign proof).
+
+For v=z=1, five actual x,y,v,z words xyvz, xyzv, xvyz, yxvz, yxzv. With u initial, c-initial aggregate prices respectively 22,2,−24,−27,−47, and each c-late slot 2,2,−12,−11,−11; with u late these become 20,0,−12,−16,−36 and 2,2,−10,−9,−9. These match independent literal rank reconstruction from actual A deadline + c placement. Thus u1 square reserve 44+30C and u late P11=52−24K exactly. No head state averaged incorrectly.
+
+##### II. Physical x≥2 (1856–1859)
+
+Read author complete. For high x≥4, if z earlier D≤0 or K≤s then Q/N≤1/2; remaining B monotonic maximizes at s, yields author's negative quadratics at K≤7 and K≥8. Real M≤7 when K≥8: indeed if v before z and t≥8, physical z=t−2≥6, both z,u beyond actual C≤5, forcing K≤C+2≤7. Thus true extra bound not virtual cap. For x3, matched literal pairs share retained multiset and K exactly; δ expression and real gap B≠s lower first/second increments bound positive unmatched source≤17, requiring true K≥6,Y≥3. If any such source actual C≥4 (z,u beyond V≥3), both v=z=3 diagonals actually available give reserve≥68; when V≥4 actual v=z=4 additional≥40, enough for true source count ≤(V−2)(7−V)≤6. Other matched pairs nonpositive. No use of next-u donors.
+
+For x2, 1858 pair exact with r=2 follows directly F. When Y<j, B same, D cancels, P=8Q−4N−2K; for B,K≥2 this is (4B−18)K+4min(B,K)−16. When Y≥j, B_s=s+δ,B_d=s, K≥s gives base4(s−4)(K+1)−2K plus δ correction δ(4L−2K)+4min(δ,L)−2min(δ,K−s); for K<s formula K(4s−22)+8(K−2)_+−2δK. All author inequalities follow by genuine K/s order and M≤7 when K≥8. Particularly s3 correction at K≤7 ≤δ(2K−10)_+ (δ≤5), at K8≤2δ, at K9≤0. Thus early j2/j3 strictly negative, and if Y≤3 entire higher square also Y<j so nonpositive. Real low-C high-pair debt only s6,7 and bounded≤64; actual three early j2 pairs reserve≥84 for C2/3 and C1 reserve≥36 pays≤4. Higher C4/5 early j2/j3 donor reserves and unmatched positive later pair debt bounds follow from these formulas: C5 M6 258 versus246, C4 M6 232 versus174; the other M4/5 reserves as manuscript. No row reused here: this establishes complete true matched-square negativity and the identified residual reserve.
+
+1859 outer source bounds independently verified. For shorter z wing z<v, B≤z+1 and positivity requires B≥5; with B,K≥2 bound F≤(2B−9)K+2min(B,K)−8; if K1 direct smaller. Thus only z≥4,Y≥4. If Z'=4, at most v5/6 unmatched with z4 and ≤11 each; if Z'=5 only v6,z4/5, K≤7, debts9+25=34. Actual available M4/5 matched reserve exceeds these, including earlier pair debt exactly once. For longer z wing K<s maximum at allowed B=s−1 or s+1 gives (2s−13)K+4(K−2)_+. If K>s,s≥4 use nearest-B loss 2(K+1)−4(M−s+1)≥0 and exact F at B=s to obtain author's common bound. At s3 use two affine B≤K/B>K formulas; B≤2 direct Q=0 covered, at most1 genuine positive in Y1 case. Physical rank K=M etc follow true cap; g per-j numerical bounds are these scalar affine endpoint extrema, not native-profile signs.
+
+The shared square saturation polynomial from 1859 is exact (same K within any true common square M≤C); summing the pair over triangular j,k gives m(m+1)[(m−13)K+m²+6m−4]/3, with m=M−1. Its step in Y from actual Y≥2 is positive: the given bracket lower M²+1−(M−3)K>0 for relevant M≤5,K≤9. Thus no incompatible separate Y choice among donors. Author full C1..3, C4, C5 outer capacity sums all checked from actual series (integer slots capped at u8), especially C5 V2 early45, late3·52+5·51, total456 vs reserve466; V3 totals968 vs1048, V4 1240 vs1464, V5 950 vs1532, margins common stated Newton expression. For V6 actual u2..5 reserve812 available before any later source debt≤424; C4 higher V analogous early u4/5 reserve322 pays≤208. Shorter actual U prefixes never require absent reserves: before source starts actual squares nonpositive, after start the outer-count increments are nondecreasing and reserve lower constant in the relevant subinterval; compare cumulative convex bound at its existing early endpoint and the extended full terminal u8, not assert actual full u8 square exists. For each actual U only u≤U donors retained. All actual x≥2 OR accepted.
+
+##### III. Physical x1 common square (1860)
+
+On actual shared square M=min(V',Z'), pair v_j,z_k with z_j,v_k for j≤k, same physical multiset and K. The exact summed P1k,Pjk in 1860 follow F1/F_v1/F_z1 above. For M≤C, K common and t≤K. If Y<j, B_s=B_d=Y+1, gives (4Y−10)K+4Y. If Y≥j, B_s=s+δ,B_d=s, D difference δ(L+1), N difference δ(K+1), and extra 2δ yields (4j−10)K+4j+δ(6L−4K+4). For j1 the source+donor expression B_s(8k+8−6K)−14k exact.
+
+Derive D(M) closed formula without any sign table: j1 sum at saturation includes 8k²+10k+16−6K(k+2), k=1..M, with P11 correction18−6K. For j≥2 write a=j−1,L=k−j+1, actual triangular a,L≥1,a+L≤m+1 (m=M−1). Symmetry a and L cancels their K difference, leaving −3m(m+1)K; constant is Σ_{L=1}^m(6L²+8L+4)(m+1−L). Ordinary sums yield D(M)=M⁴/2+4M³+21M²/2+19M+18, exactly source's unsimplified formula. Thus saturated S=D−6(M+1)²K.
+
+A true Y unit increase gives the author n(A+nB) from the four partitioned rank regions; Y≥M saturated; n=M−Y, A=3M²+12M+14−4K(M+1), B=6K−3M−6>0. If n≥3 then A+nB≥A+3B=3M²+3M−4+(14−4M)K>0 (for M4/5 use K≤9, smaller M direct). Hence maximum over same actual Y occurs at M,M−1,M−2 when available, reserve R=6(M+1)²K−D+min(0,A+B)+min(0,2(A+2B)), omit unavailable terms. This is analytic rank maximum, not native profile signs. R increases K since slope at least 6(M+1)²−(4M−2)−8(M−2)=6M²+24 for M≥2. At K=M+3, A+B=14−M(M+1); A+2B=−M²+2M+26>0, so R≥−M⁴/2+2M³+39M²/2+23M−M(M+1)≥16M²+22M>0 for M≤5. M1 direct R≥44. Actual K regimes and all listed reserve values follow this same formula.
+
+For mixed square M>C, common C-sub-square has R(C,C+3). Additional columns: j1 source affine B extreme gives A_C after actual F_z1 donor; for 2≤j≤C, L=K−s and correction slope≤2K−6s+4≤0; replacing δ by1 gives (4s−12)K−2s, with Y<j bound smaller. C<j≤k gives ≤(4s−14)K−2 from true K<s. Summing actual j yields author g_C(n) quadratic. Its successive difference positive at integer n≥1; cumulative maximum at n1 or n6−C (M≤6). The common lower reserves 70,108,140,194,334 follow. In particular C1 u3 uses R44 plus two additional column credits26 and24=94. No independent cap-profile sign checks.
+
+##### IV. Physical x1 outer strips (1861), including short algebraic supplement
+
+For longer z wing j<k, v1 inner (k≤C) true K≥t+1, B≤t. F_v1 B coefficient 8t−6K−8≤0 since t≤7, so max B3 gives g1=(30k+18−13K)_+. Outer k>C, K=C+2 for v1; exact two affine B formulas give g1outer=9,26,47,76,105 for C1..5. For v late j≥2, K<s exact F1 reduces 2N−7K−2 at B≤s or K(6s−4B−5)+2(B−s)−2 at B≥s+1, max at nearest allowed rank giving (2s−7)K−2. If K>s let L=min(K,t)−s. F1 increases up to s−1, and decreases from s+1 (pre-cutoff slope≤6L−4K+4≤0 using s≥4 or s3 actual M≤7 when K≥8; later slopes no larger). Thus actual B≠s maximal at allowed nearest ranks, giving precisely author FA/FB; derived independently by substituting B=s−1,s+1 in original F1.
+
+For shorter z wing z<v, B≤t<s. Three regimes yield exactly author common upper 2t²−7t+3: K≤t gives (2t−5)(t−1)−2; t<K≤s gives 2t²−9t−13; K≥s yields B(2K−4)−7K−6≤14t−69 if positive (B≥4), latter ≤2t²−7t+3 by discriminant. True z physical2/3/4/5 debt0/7/18/33, counts give at most84/175/174 for Z'=3/4/5; when any debt exists actual u1,u2,u3 squares have credits at least74,70,94, total238. These disjoint reserves used only in this regime.
+
+For longer z wing V≤C, the inner k>V≥j≥2 has L=k−j+1≥2, K≥k+3. Hence FB−FA=12L+6−2K≥12>0; FB also positive since its minimum k=j+1 and K≤9 gives (2j−9)K+14j+36>0 for j=2..4. The exact common envelope simplifies to
+ g_j=(2j−9)K+(6j+16)k−6j²−8j+20.
+Let S1=V(V+1)/2−1, S2=V(V+1)(2V+1)/6−1 (both zero at V1). Then the whole inner column sum is
+ H(V,k,K)=(30k+18−13K)_+
+ +(2S1−9(V−1))K+(6S1+16(V−1))k−6S2−8S1+20(V−1).
+Thus early debt E=Σ_{k=V+1}^C (C−k+1)H(V,k,C+4), late inner debt L_total=(8−C)Σ_{k=V+1}^C H(V,k,C+3). In early u≤C use K≥k+4: first three j bounds respectively17k−34,23k−40,31k−70; j4 only k5,K9 gives83. This proves per-u early debt maxima ≤102,258,351,294 for V1..4, with the stated smaller C truncations (C2 V1 zero; C3 V2≤46, C4 V2≤132). The corresponding true square reserve exceeds each at actual K=C+4.
+
+Outer k>C, for j≤V≤C and j≥2, s=j+1,K=C+2,L=C+1−j. Again FB−FA=12L+6−2K≥14−2C>0 and FB positive, yielding g_j=−6j²+(8C−4)j+7C+2. Hence O(C,V)=g1outer−6S2+(8C−4)S1+(7C+2)(V−1), with full number of outer columns weighted by u prefix giving O_total=(7−C)(10−C)O/2. The exact shared reserve sum (actual u1 plus later rows in the full arithmetic envelope) is
+ R_total=44+30C+Σ_{u=2}^C R(min(V,u),C+4)+(8−C)R(V,C+3).
+These closed ordinary sums recover the author's C1 margin139, C2 6+236h, C5 346−15h+90 binom(h,2)+343 binom(h,3)−357 binom(h,4), h=V−1. The last is positive since h≤4 integer, −15h≥−60 and for h4 the cubic term dominates negative fourth. This calculation depends on no native cap-profile sign table; the few scalar cap regimes have explicit triangular sum formulas. Independently recomputed all common capacity totals using these formulas, matching manuscript.
+
+The two delicate actual-Y corrections:
+- C3,V2 unrefined margin−34. Y1: outer v1 B3 gives43 vs47; v2 actual B2 gives FA19 vs39; both save24 per actual outer k/u (full count14). Y2: v1 outer B4 gives45 vs47 (save28 full); inner z3 v1 B4 rather than B3 reduces 10 at actual u3,K7 and4 at u4..8,K6, save30; total58. Y≥3: v2 B≥5, K5,s3, slope≤−4 past B4 saves56 full. Thus corrected margin≥22.
+- C4,V2 unrefined−24. Y≤2: outer v1 B≤4,K6 gives≤64 vs76, save≥108 full. Y≥3: outer v2 B≥5,K6 slope≤−2 after B4 saves≥18; outer z5,v1 actual B≤7 saves2 in each of four actual u5..8, total≥26. Thus ≥2. All corrections use the SAME global fixed true Y, not separate donor-max Y. The corrected common margins satisfy authors' polynomials in h (C3 ≥1+21h+353 binom(h,2), C4 ≥66−64h+192 binom(h,2)+360 binom(h,3)); positive for their integer structural degree h.
+
+Important actual prefix point: the above R_total and full source counts are only evaluation of a continuous/discrete convex upper envelope at terminal U=8; for a given actual U retain only rows u≤U and their actual shared-square lower reserve. For u>C, M=V and K common for square, hence its lower bound is constant. Inner source bounds are constant in u and outer nonnegative per-k counts grow with min(Z,u), so increments nondecreasing. Each precise same-Y correction above is a nonnegative per-source reduction independent of u after C (inner K fixed); the remaining per-k upper is still nonnegative. Thus even corrected per-u upper is nondecreasing on that outer strip. Extending positive source upper to Z7 merely enlarges debt, never extends actual reserve. Since early increments u≤C already nonpositive and full-envelope endpoint negative, cumulative convexity proves every actual shorter U. No absent donor.
+
+For V>C there is no unmatched inner k≤C. For j>C, K=C+1<s so g_j=((2j−5)(C+1)−2)_+. Earlier j≤C outer terms from preceding closed formula. This yields all author O(C,V) polynomials. Verify cases: C1 per-u≤45 by (4−d)(9+2d(d+1))≤42 for integer d=0..3 (V≥3), mixed reserve≥70. C2 common full total602−152d+17 binom(d,2)−33 binom(d,3)≤602, while six u3..8 mixed credits≥648; prefix convex as usual. C3 d=V−4, full bound product numerator2250−873d+71d²−22d³+4d⁴≤2250 for 0≤d≤2, divide2→1125; actual early u1..3 credits716 when later debt exists, plus 5 mixed credits≥700 in full envelope. C4 d=V−5∈[0,1], full bound numerator2670−1539d+36d²+33d³≤2670, divide2→1335, actual early u1..4 credits1414 already suffice whenever debt. C5 V6 full outer debt≤946, actual early credits2434 suffice. No reusing short-z reserve, no across-different-exterior weights.
+
+##### Conclusion
+
+All actual physical x ranks, all actual v,z,u square pairs and both unmatched strip directions, with true y,c and a restoration, under the original fixed strong order and full C′ law, are covered by these analytic rank capacities. 1856–1861 whole author OR independently PASS; the above scalar closed sums strengthen the grade by making explicit that no complete native cap profile sign table is bearing. Exact source1322 slot3 29 ordinary +3 nested independently mapped and finally accepted as 32 strict source controls.
+
+
+Exact literal source join: selected slot3, part0 indices0–28 plus three separately enumerated nested source obligations 1_012534, 2_012534, 2_015234. The 60 chart/base memberships are all distinct, 30 for each base, with no omissions, overlaps, or extra member. The prior strict80 source controls concern slots0/1/4/5, hence disjoint. This source now strict112/174 (64.37%), remaining joint62; the separate 1330 route and mother-family geometry count are unchanged.
