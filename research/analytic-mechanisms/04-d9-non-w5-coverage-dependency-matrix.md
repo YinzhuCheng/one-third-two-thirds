@@ -2402,3 +2402,369 @@ function validate(){
 console.log(JSON.stringify(validate()));
 
 ```
+
+
+# Width 4, A1/B6, true two-root shape 27 — selected zero in slot 3: fixed-rank donor proof
+
+**MANDATORY EXACT DONOR CORRECTION:** The appendix at the end supersedes the affected ε−2 donor coefficient, ensuing shared polynomials, and reserve bounds. Do not use the earlier +4/+10 simplifications.
+
+**Source scope.** In original source 1318, put x=0, y=2, v=1, z=3, u=4. The actual B graph is x<v<u, x<z, y<z, and no additional B relations other than transitive closure. The selected genuine zero C-minimum c occupies the original fixed majority path x→y→v→c→z→u, and true q0 gives a→x. This proof addresses the original slot 3 partition of 51 ordinary groups and one nested group (52 original structural obligations), not an enumeration of posets. The physical cap limits in the retained actual C′ exterior are (7,6,5,6,6,5) for x,v,y,z,u,c. Retain every actual other C′ name, including any optional spectator and its successors. Only these real cap limits, original graph relations and genuine insertion law are used.
+
+For any literal restored word, put S(p,q)=1 if p precedes q in the word and −2 otherwise. The fixed score throughout is
+
+`J = 2S(a,x) + 2S(y,v) + 2S(z,u) + 4S(v,c) + 2S(c,z) + 3S(x,y).`
+
+Every direction is a fixed original strong comparison. Under a counterexample the global weighted score must be strictly positive. It suffices to prove nonpositivity in each retained true exterior on the unchanged law. We do this by exact rank restoration, scalar bounds, and actual disjoint donor transfers. All same-physical-gap orders mentioned below are literal legal orders. Here and throughout C(r,d) denotes a binomial coefficient when used in polynomial expressions; C without arguments denotes the c physical cap. No comparison is chosen anew within a fiber.
+
+**Review status.** Consolidated author proof. Final independent acceptance and source ledger integration are separate from this mathematical text.
+
+## I. Exact fixed score and high-rank / reversed-upper gate
+
+Source 1318 true x<v<u,x,y<z. Original selected slot3 x→y→v→c→z→u and true q0 a→x. Keep actual full C′. Choose fixed J=2Sa_x+2S_yv+2S_zu+4S_vc+2S_cz+3S_xy, all original actual strong edges (including a→x). Here prove actual x physical r≥4 exactly.
+
+Freeze true retained x,v,z,u physical slots and literal order, x rank r, v rank s, z rank t, ε=S_zu∈{1,−2}. Restore y,c in actual independent prefix gaps B,K; B≤t, B≤8, K≤9. Let m=min(B,K),N=BK+m. Exact forward counts
+YV=K min(B,s)+min(K,B,s);
+VC=B(K−s)_++(m−s)_+;
+CZ=B min(K,t)+min(B,K,t);
+L=K(B−r)_++(m−r)_+.
+a always before x; actual a multiplicity is two plus one iff y first physical and literal before c. The extra K such orders have y before v, not x before y; hence exact raw score
+F=2[(2ε−20)N+3(2YV+4VC+2CZ+3L)]+(2ε−14)K+12(K−s)_++6min(K,t).
+
+### Common scalar envelope
+If s≥K then VC=0, YV,CZ≤N, L/N≤1/2 (r≥4,B≤8), so F≤−3N−6K by ε≤1. If K≤5 all s≥r+1 meet this.
+
+For s<K (K≥6), reducing s to5 with r≥4 and keeping other parameters fixed only raises F: when s<B, YV increment is K+1 and VC decrement B+1, with B≥s+1≥6 and K≤9, so 2(K+1)−4(B+1)<0; when s≥B the YV increment zero and VC decreases. At boundary s=K the same applies to the last step. Extra 12(K−s) also decreases. Reducing r to4 increases L. Thus for remaining bounds take r4,s5 (even if this is not actual, only a scalar upper envelope). If B≤4 then L=0,YV=N,VC/N≤(K−5)/K≤4/9 (actually when B≤4 exact VC=B(K−5),N=B(K+1)), CZ≤N. Also extra at ε1 equals−60+6min(K,t)≤−6. Hence F≤−12N+24·(4/9)N−6<0.
+
+If 5≤B≤K, substitute N=B(K+1), YV=5(K+1),VC=B(K−4)−5,CZ=B(min(K,t)+1), L=(B−4)(K+1). With ε1 upper, exact resulting
+F≤2B(3K+6min(K,t)−51)−12K−192+6min(K,t).
+If ε1 and t≤7 then B≤7. The displayed polynomial increases in K (including kink at K=t) for B≥5. At K9,t7 its maximum is36B−258≤−6. If ε1 and t=8, actual z physical6, before u and after x,v (true rank t=8); actual u physical6 too. As c physical cap≤5, neither z nor u can be in c cap, so K≤7. Actual y physical cap≤5 gives B≤7. Now use K7,t8 to obtain 24B−234≤−66. If ε=−2 allow t8,B8,K9 unrestricted; the same ε1 expression ≤132, but actual ε−2 reduces it by12N+6K≥396, strict.
+
+If B>K>5, use N=K(B+1),YV=5(K+1), VC=(B+1)(K−5), CZ=N (B≤t), L=(B+1)K−4(K+1). Upper at ε1 gives F≤2(B+1)(9K−60)−6K−72. Here K≤7,B≤8. At K6 negative; at K7 ≤54−42−72<0. Thus every true retained word r≥4 strict negative, no source-profile table. The lower x ranks remain; no slot3 group count claimed.
+
+**All actual x≥2 with u before z (ε=−2) also strict.** Same rank expression F. The s-monotonic reduction until K remains valid for r≥2: if s<B then B≥4,K≤9, so K+1≤2(B+1). If s≥K, VC=0, YV,CZ,L≤N yields F≤−6N−12K strictly. Otherwise reduce s to r+1, and if B≤r, L=0, VC≤(K−s)N/K≤(2/3)N; hence F≤−8N−12s. If B>r,K>s and B≤K, with s=r+1 the unweighted bracket in F is exactly B[−3K−9−12r+6min(K,t)]+(6−3r)(K+1)−12(r+1)≤−6B−12(r+1), since K≤9,r≥2. If B>K>s, that bracket equals (B+1)(3K−12s)+(6−3r)(K+1)<0. Extra weighted term ≤−12s in both cases. Thus true u-before-z literal order is always available negative reserve when legal, no per-profile assumptions.
+
+## II. Physical x rank 3: true u-row ratio donor
+
+Same actual source 1318 and same fixed J=2Sa_x+2S_yv+2S_zu+4S_vc+2S_cz+3S_xy as Part I. This closes physical x=3. All x≥4 and u<z gates in Part I. Full actual C′ remains fixed.
+
+Use exact F and N from Part I with r=3. We prove two rank bounds valid under actual cut parameters:
+1. For true v<z<u, s=j+1, t=k+2 with k≥j≥3, B≤min(7,t), B≠s, K≤9, F≤2(t−s)N.
+2. For true v<u<z, F≤−7N.
+3. For true z<v<u, F≤0.
+
+### Source upper via rank ratio
+
+If s≥K, VC=0 and F≤−12N+18L−6K<0 since L/N≤1−3/B≤5/8 when B≥3 (and zero otherwise). Suppose K>s. The extra weighted term at ε1 equals −12s+6min(K,t)≤0 (s≥4,t≤8). If B≤r, L=0,YV=N,VC=B(K−s),CZ≤N, so F≤12B(K−2s−1)≤0.
+
+For r<B<s (hence B<K), direct substitution in F yields
+F/N ≤ 2(9K+3−12s+6min(K,t))/(K+1)−54/B.
+The fraction increases in K: below t derivative numerator is positive; above t derivative numerator is6+12s−6t≥6 since s≥4,t≤8. At K9, subtract2(t−s) and use B≤s−1,t≥s+1 to get
+16−1.2s−54/(s−1)<0,
+because with u=s−1≥1 the negative terms total 1.2+1.2u+54/u≥1.2+2√64.8>17. Thus bound1. For true z<v<u we have t≤s−1,B≤t, same fraction bound valid and t≤s−1 yields F/N≤15.6−1.2s−54/(s−1)<0. This also covers B=s−1 in that order; B≤r or s≥K already handled.
+
+For B≥s+1,B≤K (v before z), exact formula
+F/N =2(3K+9−12s+6min(K,t))/(K+1)+(12s−54)/B+(-36s+6min(K,t))/(B(K+1)).
+The first term is 6+12(1−2s+min(K,t))/(K+1). Except s4,t8 the numerator inside fraction nonpositive, so ≤6+1.2(1−2s+t). At s4,t8 the first term≤6+12/9<8 and all other terms negative, so desired bound8 directly. In remaining cases subtract2(t−s), obtaining upper 6.4−1.2s+(12s−54)/B plus the negative last fraction. For s4 this first part≤1.6−6/7, and last ≤−96/70, total<0. For s≥5, B≥s+1 and B≤7, hence first part≤19.6−[1.2(s+1)+66/(s+1)]<1.81 by AMGM, while last≤−132/70<−1.88. Strict. If B>K>s, then B≤7 implies K≤6,s≤5. Exact ratio
+F/N=2(9K−12s)/K + [(12s−54)(K+1)−12s+6K]/[K(B+1)].
+At s4, first≤2, remainder negative; at s5 necessarily K6, first−2 and remainder≤(6·7−60+36)/(6·8)=3/8. Thus ≤2≤2(t−s). This completes bounds1/3. No cap-profile sign scan.
+
+### Negative u-before-z donor ratio
+ε−2. If s≥K, F≤−6N−12K≤−7N, since N≤9K. If s<K, reduce s to r+1=4 by Part I monotonic argument. If B≤3 the prior bound −8N−12s suffices. Otherwise B≥4. If B≤K, the exact bracket in F at s4 is B[−3K−45+6min(K,t)]−3(K+1)−48. The extra is ≤−48. Thus
+F+7N≤B(13K−83)−6(K+1)−144.
+For K≤8 this is ≤21B−6(K+1)−144; if K≤7 the B coefficient ≤8 so immediate; at K8 ≤168−54−144<0. For K9, actual retained x,v,z,u all physically ≤5 because C≤5 and K9 means all four included. Hence t≤8, improving displayed bound by12B; net ≤22B−60−144≤176−204<0. This uses actual source cutoff, not virtual rank. If B>K>s, the bracket equals(B+1)(3K−48)−3(K+1); hence F+7N≤(B+1)(13K−96)−6(K+1)−48<0 since K≤7. This proves bound2.
+
+### True u-column accounting
+Fix actual h3,v physical j,z physical k. If k<j no positive by bound3. If k≥j, positive v<z<u sources have u≥k, ≤7−k actual placements, and y cap B fixed. If any positive source, true U≥k, so all mandatory u slots j..k in literal v<u<z order available (including actual same-gap order), count k−j+1=t−s. Their true B_d=B+[u≤Y]≥B_s and K_d≥K_s for every source, because donor u no later than source. Thus each donor N_d≥max_source N_s; disjoint within fixed real x,v,z exterior and includes no source order. For k≥4, source debt ≤(7−k)·2(t−s) max N_s≤6(t−s)max N_s, reserve≥7(t−s)max N_s. For k=3 necessarily j=3,s4,t5,B≤5. If B≤3 or K≤s source nonpositive, B4 excluded by actual cutoff; otherwise B5,K≥5, use exact ratio for B≤K: first term≤3.6, second−1.2, last≤−114/50, so ratio≤0.12<1. Four source placements pay by one donor ≥7N. Literal z-before-v all nonpositive, including same-gap order when k=j, by bound3. Therefore every actual fixed x3,v,z row nonpositive under original score. Summing all actual rows yields conditional strict x3.
+
+## III. Physical x rank 2, early y cap
+
+Same fixed score J and actual rank F as Part I. Actual x physical2, freeze v slot j,z slot k≥j, actual y and c physical caps Y,C, with Y<j (true y cap before v). For v<z<u sources, s=j+1,t=k+2,q=t−s=k−j+1, B=Y+[2≤Y]≤s−1. Actual B=1 (Y1) or B≥3. For u-before-z donors with u≤k, B_d=B (u≥j>Y), K_d≥source K_s, t_d=t+1. Prove this entire genuine column nonpositive summing actual u, except literal z-before-v order when j=k is separate and not claimed.
+
+If K≤s, VC=0, L/N≤1−2/B≤2/3 since B≤6 (or L=0), so F≤−12N+18L−6K<0. Therefore any positive source forces K>s; all its mandatory earlier u donors then K_d>s as well.
+
+If B1 then L=0,YV=N=K+1 and VC=K−s. Exact source F=18(min(K,t)−2s)−12. Positive only s=3,t≥7 (k≥5) because t≤8, s≥3. Hence source max24 and at most two source u placements. Corresponding ε−2 true donor F(B1,K_d,2,s,t+1,−2)≤−132, by replacing min(K_d,t+1)≤K_d in exact expression and subtracting12N+6K_d. One mandatory u donor suffices.
+
+Otherwise B≥3, s≥4. Now B<K and exact upper
+F_s/N≤2(9K+3−12s+6min(K,t))/(K+1)−36/B.
+Here extra weighted term≤0 because s≥4,t≤8. Fraction nondecreasing in K, even at t+1≤9 (above cutoff derivative numerator6+12s−6(t+1)≥0). Thus define λ=16.8−1.2s+1.2q−36/(s−1) = A(s)+1.2q, upper source ratio; true ε−2 donor ratio≤λ+1.2−12=λ−10.8 (same B, min(K_d,t+1), actual K≤9, and donor extra even more negative). If λ≤0 all sources nonpositive, otherwise λ≤8.4<10.8. Since mandatory donor N_d≥every source N_s, it suffices
+(7−k)λ+(k−j+1)(λ−10.8)=(9−s)λ−10.8q≤0.
+
+Prove the scalar inequality without a rank table: s∈[4,7]. At s4, A=0. For integer u=s−1, (u−5)(u−6)≥0 gives 1.2u+36/u≥13.2, so A(s)=15.6−1.2u−36/u≤2.4. For s≥5, q≥2, 9−s≤4 and (9−s)λ≤9.6+4.8q≤10.8q. For q1,s≥6, (9−s)λ≤3·3.6=10.8. Only s5,q1: direct A=1.8 and λ3, but source extra −12s+6min(K,t)≤−24 since t6, B≤4,N≤40, gives improved source ratio≤2.4. Three later source placements debt≤7.2 max N, one mandatory earlier donor reserve≥7.8 max N. Done. This is a true row ratio proof with same cutoff and actual donor multiplicities;  Remaining Y≥j columns, and z-before-v literal orders (including when k=j) and x1.
+
+## IV. Physical x rank 2, late y and late c
+
+Same fixed original score J and exact rank F as Part I–Part III, full actual C′. Physical x=2. This part handles all actual z<v<u literal orders except two tiny same-gap debts, and actual v<z/u columns with Y≥j and C≥k where j=v physical,k=z physical. Remaining v<z/u columns Y≥j,C<k and physical x1.
+
+### True z-before-v order
+
+Here s=j+2, t=k+1≤s−1, B≤t, K≤9. If K≤s, or B≤2, F≤0: first VC=0 and L/N≤2/3 when B≤6; if t=7 then actual k6,j6 and K≤6, B≤6 from Y≤5; second case exact B≤2 formula upper can use t≤s−1 to give F≤0 (YV=N, L=0, VC=B(K−s), CZ=B(min(K,t)+1), bracket=B(−12s+6min(K,t)−6), extra≤0). Otherwise 2<B≤t<s,K>s, exact
+F=2[B(9K+3−12s+6t)−18(K+1)]−12s+6t.
+This increases K (slope18B−36>0), so K9 upper. If coefficient of B negative, score negative; else use B≤t and s≥t+1 to obtain
+F≤−12t²+138t−372.
+For integer t∈[3,6] this is ≤24 by completing square (vertex23/4, integer max t6), and negative t≤4. If s>t+1, extra loss≥24B+12≥84, strict. If B<t, coefficient at s=t+1 is at least72 for t≤6, so negative (or if actual s larger already handled). If K≤8 and B=t=5/6 then reducing K from9 loses at least18t−36≥54, strict. Actual t7 means k6 and j≥6 and therefore K≤6, already handled. Thus positive only actual k=j=4 or5, Y≥j, C5 with K9, bound18 or24 respectively (t5/6). These coincide with respective same-gap q1 columns below; no other z-before-v row debt. In particular all earlier true z donor rows k<j nonpositive.
+
+### Actual Y≥j and C≥k≥j: true u-column
+Set s=j+1,t=k+2,q=t−s,p=9−t,n=p+q=9−s, B=min(Y,k)+2=s+d,1≤d≤q. Since C≥k, true c restoration K0=C+3 before u; set K=C+4, t+2≤K≤9. All mandatory u≤k donors carry exactly this K; their B_d=B+1 when u≤Y (exactly d distinct donors), otherwise B. All later u≥k sources carry K or K−1, with K−1 only for u>C. At most p source u positions through6, and exactly10−K of this full possible p have K−1. Let
+F_s=2B(3K+9−12s+6t)+(12s−36)(K+1)−36s+6t,
+D=2B(−3K+9−12s+6t)+(12s−36)(K+1)−36s+6t+6−6K.
+These are exact source and true reversed-u donor values at B,K. Donor B increment has slope D_B=2(−3K+9−12s+6t)<0. Source K decrement loses Δ=6B+12s−36>0. Both formulas actual B≤t<K−1 and donor B+1≤t+1<K; no false min branch.
+
+If 0<F_s≤Δ, all possible source debt≤pΔ. The donor at K≤9 reduces by s→3 (Part I monotonic), with r2 gives D≤−12B−108 (substitute M≤K in ε−2 formula at s3); additional d donors only strengthen. For q≥2, p≤4, Δ≤78 gives pΔ≤312≤q(12B+108) (B≥4). For q1, B=s+1,p=8−s, the inequality pΔ≤12B+108 becomes (8−s)(18s−30)≤12s+120, equivalent 18(s−4)(s−5)≥0 for integer s∈[3,6]. Thus all such tiny source debt paid. If F_s≤0 no source debt at all.
+
+If F_s>Δ, all p source slots through6 have positive upper. Actual U≤6 cannot increase debt, while all q mandatory u≤k donors exist as soon as positive source exists. Hence exact upper
+G=pF_s+qD+dD_B−(10−K)Δ.
+This is affine in d and K separately. Thus reduce d endpoints1,q and K endpoints t+2,9, while preserving s,q.
+
+#### K=t+2 signed common polynomial
+Let a=s−3,b=q−1≥0,a+b≤3. Expand G (given formula, ordinary integer binomial identities) at d1:
+−240+108a+72b−72ab−72 C(a,2)−108 C(b,2)−84 C(a,2)b−24a C(b,2)−36 C(a,3).
+At d=q:
+−240+108a+138b−186ab−72 C(a,2)−108 C(b,2)−72 C(a,2)b−84a C(b,2)−36 C(a,3)−72 C(b,3).
+These are symbolic cubic rank sums, not maxima of finite source rows. 108a−72 C(a,2)≤144, 72b−108 C(b,2)≤72 for 0≤a,b≤3 integer (successive differences decrease); first expression≤−24. In second, b-only part≤168 (same decreasing differences). If a=0 or b=0 strict directly. If a,b≥1, cross term≤−186, so ≤−240+144+168−186<0.
+
+#### K=9 signed common polynomial and real residual
+Exact
+G9=(s+d)[12(9−s)(6−s)−12sq−6]+12d(q−s−3)+(9−s)(90s−360+6q)−48q−12s+36.
+If s3, slope in d=138−24q>0, so d=q gives G≤90+18q−24q²; negative for q≥3, at q1/q2 upper84/30. If s≥4 the d slope 12(9−s)(6−s)−12(s−1)q−12s−42<0, hence d1. Then
+G≤(9−s)(−12s²+150s−288)−30s−6+q(−12s²−18s+18).
+Decreases q. For q≥2 substitute a=s−4∈[0,2], giving upper12a³−138a²−108a−18<0. For q1 upper12a³−126a²+6a+228; at a0/1/2 respectively 228/120/−168, equivalently the polynomial decreases on integer a≥0 up to2 (difference at a0 negative and decreasing). These are true rank thresholds only.
+
+#### Actual early z and same-gap z-before-v donors
+We must include the literal z-before-v order when k=j. Its only positive debts (previous proof) are s5/6, ≤18/24 per actual u, at most3/2 such u respectively. If U=j (only one source and donor), q1 with B=s+1 gives combined v-before-z source + u-before-z donor
+(24s−84)K−24s²−12s+36≤−288 (s3 K≥6; s≥4 K≤9, complete square, integer), hence even additional z-before-v≤24 safe. So any need for positive q1 debt has U≥j+1.
+
+For s3 (j2), possible positive rows q1 and q2 total≤84+30=114. If q2 positive, U≥3, Zcap≥3, Y≥3,C≥3 but not necessarily C5: the true same-gap z-before-v at k=j=2 has actual B0=3, K≤9. Exact F=(18s−36)K−12s²−24s−48 at s3 gives ≤−66 each. This formula uses K>s+1; if K≤s+1 the row is even negative, but for actual C≥k and C≥2, K≥5>s+1. If q1 positive need U≥3 as above. In either case the two actual u slots2,3 in z-before-v literal order at k2 supply ≥132, pay both positive rows. If neither positive no debt.
+
+For s4/5 (j3/4), only q1 possible debt from v-before-z row, ≤228/120 plus z-before-v debt 0/54. If positive, U≥j+1 and true Zcap≥j,Y,C≥j. Move z to physical k=j−1, literal z<v<u, retain v slot and u actual j,j+1. These are genuine disjoint early-z rows, B=s−1,t=s−1,s'=s+1, K≤9 and K≥s+2>s+1 (since C≥j and all x,v,z included). Exact score
+F=18(s−3)K−12s²−24s−24≤−12s²+138s−510,
+giving each ≤−150 at s4 or−120 at s5. Two donors pay ≤228 or≤174. This uses no other positive source rows. At s6 q1 G≤−168 already absorbs ≤48 same-gap z-before-v debt. If F_s≤Δ tiny case, v-before-z debt already paid but same-gap z-before-v may need above early rows; its positive requires K9, C5, and U≥j+1 unless U=j (already negative). Thus same reserve assignment covers it.
+
+This completes x2 true Y≥j,C≥k≥j columns and associated early z donors, plus all z-before-v orders outside the explicitly paid tiny same-gap debt. Remaining x2 v<z/u where Y≥j,C<k;
+
+## V. Physical x rank 2, late y and early c; full x-late OR
+
+Same fixed J and exact F as Part I–Part IV. True x physical2, v slot j, z slot k≥j, actual Y≥j,C<k. Let s=j+1,t=k+2,q=t−s,p=9−t, B=min(Y,k)+2≥s+1. Source v<z<u has K=C+[2≤C]+[j≤C], independent of u≥k. Mandatory u slots j..k literal v<u<z donors carry B_d=B+[u≤Y], K_d=K+[u≤C] and z rank t+1. Genuine same law, N_d≥N_s. All z-before-v orders handled Part IV; their only possible positive cases require C5≥k, so none in this branch.
+
+If K≤s, VC=0. For K≤2, L/N≤(B−2)/(B+1)≤5/8, so F<0 using YV,CZ≤N. For 2<K≤s<B, N=K(B+1), YV=K(s+1), CZ=N, L=N−2(K+1). Thus unweighted bracket in F at ε1 is −3N+6YV−18(K+1)=3K(2s−B−5)−18≤−18 since B≥s+1,s≤6 (Y≤5). Extra ≤−6K. So any positive source forces K>s, which in turn forces C≥j (if C<j then K≤C+1≤j=s−1). Hence K=C+2∈[s+1,t−1], q≥2, K_d≤t. All mandatory earlier u donors exist for any source; if no positive source there is no debt. Two true support-cut branches:
+
+### C≥Y (B≤K)
+Since Y≤C<k, B=Y+2≤K. In each donor B_d≤K_d. All K_s,K_d≤t and min(K_s,t)=K_s,min(K_d,t+1)=K_d. Exact ratios reduce to raw affine forms
+F_s=18B(K+1)−24sB+(12s−30)K−24s−36;
+D=6B_d(K_d+1−4s)+(12s−36)K_d−24s−36.
+D increases K_d and decreases B_d, so use K_d=t,B_d=B upper. F_s increases K, use K=t−1. Thus
+F_s≤6B(3t−4s)+(12s−30)t−36s−6 = f,
+D≤6B(t+1−4s)+(12s−36)t−24s−36 = g<0.
+Actual B∈[s+1,t−1]. If f≤0 no positive; otherwise total ≤p f+q g. This affine B expression reduces B endpoints s+1,t−1. Set a=s−3,b=q−2≥0,a+b≤3. Exact common cubic expansion at B=s+1:
+−552+66b−108 C(b,2)−54a−72ab−24a C(b,2)−60 C(a,2)−84 C(a,2)b−36 C(a,3).
+At B=t−1:
+−552+84b−120 C(b,2)−72 C(b,3)−54a−174ab−84a C(b,2)−60 C(a,2)−72 C(a,2)b−36 C(a,3).
+All nonconstant terms except linear b nonpositive; b≤3 hence both <0. These are expansions of a single shared donor polynomial, not per-shape signs.
+
+### C<Y (B>K)
+Now B≥K+1 and all actual donors B_d>K_d: if u≤C then both increase by1, else K unchanged. Thus exact
+F_s=2(B+1)(9K−12s)+(12s−30)K−36;
+D=2(B_d+1)(3K_d−12s)+(12s−36)K_d−36.
+Source increasing K, donor increasing K_d and decreasing B_d (as K_d≤8,s≥3). Use K=B−1,K_d=B,B_d=B upper, with true B∈[s+2,t]. If source upper nonpositive done; otherwise aggregate p f+q g is convex quadratic in B, leading coefficient18p+6q>0. At B=s+2 the same a,b binomial expansion is
+−624−276b−108a−120ab−48 C(a,2)−24 C(a,2)b−36 C(a,3);
+at B=t:
+−624+120b−144 C(b,2)−72 C(b,3)−108a−204ab−84a C(b,2)−48 C(a,2)−72 C(a,2)b−36 C(a,3).
+Both strict because b≤3; all other coefficients nonpositive. This proves every source column.
+
+### Physical x-late OR
+For x≥4 use Part I; x3 use Part II; x2 literal u<z is negative Part I and is consumed only by its own fixed x,v,z column; v<z/u with Y<j handled Part III; with Y≥j,C≥k handled Part IV (actual early z donor across two explicitly bounded slots, and same-gap z-before-v debt accounted); Y≥j,C<k this part. If remaining z-before-v literal order not used as reserve it is nonpositive by Part IV. Thus every actual x physical≥2 exterior restoration is nonpositive under the **same fixed original J**. The remaining physical x=1 is treated next.
+
+## VI. Physical x rank 1, late v,z and early c exact rank columns
+
+Keep same fixed J=2Sa_x+2S_yv+2S_zu+4S_vc+2S_cz+3S_xy and full actual C′. Physical x1, actual v,z,u all late (≥2). Freeze literal x,v,z,u word and actual y/c caps B,K, with x rank1, v rank s, z rank t, ε=S_zu. Define N,YV,VC,CZ,L as Part I but L=K(B−1)+(min(B,K)−1); here B,K≥2.
+
+### Exact a-weight identity
+There is precisely one initial retained B name, x. Restore y,c in actual prefix gaps. For each literal y/c order, a weight W=3−[c gap1]+[y gap≤2 and y<c]; a-after-x count A=1−[c gap1]+[y gap2 and y<c]. The latter is true because y gap1 is before x, y gap2 before c can be another initial name. Sum J= W(2+2S_yv+2ε+4S_vc+2S_cz+3S_xy)−6A.
+Taking base W3 and subtracting c1 row, then adding y1/y2 before c rows, gives exactly
+F1=3[(2ε−22)N+6YV+12VC+6CZ+9L]+(11−2ε)B−6min(B,s)+(28−4ε)+(4ε−25)K+24(K−s)_++12min(K,t).
+This exact formula is valid for every same-gap literal order and actual full exterior, not a common-law assumption between fibers.
+
+### K≤s gate in true v<z/u columns (and z<v)
+If s≥K, VC=0. For B≤s, YV=N,CZ≤N,L=N−(K+1). Thus F1 at ε1 ≤3[N−9(K+1)]+3B+24−9K =3(N+B−12K−1). If B≤K, N=B(K+1), expression≤3[B(K+2)−12K−1]<0 since B≤7 and K≥3 (if K2 then B≤2); if B>K, N=K(B+1), expression≤3[(B−11)K+B−1]≤3(−4K+6)<0. For B>s (true v-before-z source; s≤6), N=K(B+1),YV=K(s+1),CZ≤N,L=N−(K+1), main bracket≤K(6s−5B−8)−9≤−7K−9 since B≥s+1. Remaining additive correction≤9B−6s+24−9K≤51, so strict. ε−2 always reduces F1 by18N−6B−12+12K>0. Thus any positive source forces K>s.
+
+### Actual C<k, k=z≥j=v≥2
+Set s=j+1,t=k+2,q=t−s,p=9−t. If positive, K=C+1+[j≤C]>s forces C≥j, so K=C+2∈[s+1,t−1], q≥2. Literal v<z<u source u≥k has this fixed K and B=min(Y,k)+1+[j≤Y]; mandatory literal v<u<z donor u∈[j,k] has K_d=K+[u≤C]≤t, B_d=B+[u≤Y]. At most p sources, q true donors; if any positive source all donors available. F1 is exact for both.
+
+#### Y<j, hence B≤s−1
+B=Y+1≥2 and donor B_d=B. Since B<K and min(K,t)=K,min(K_d,t+1)=K_d, exact simplifications:
+F_s=3B(13K+2−12s)−12K−24s−3;
+D=3B(7K_d−2−12s)−24K_d−24s+9.
+Both increase K for B≥2. Hence source upper f from K=t−1, donor upper g from K_d=t (negative). If f≤0 no debt; otherwise p f+q g upper affine B on[2,s−1]. Set a=s−3,b=q−2≥0,a+b≤3. At B2 exact upper polynomial
+−462+66b−96 C(b,2)−231a−114ab+60 C(a,2).
+At B=s−1 it is
+−462+66b−96 C(b,2)−108a−54ab−36a C(b,2)−102 C(a,2)−114 C(a,2)b−18 C(a,3).
+Both strict: positive terms in first at most198+180<462; in second at most198. No profile table.
+
+#### Y≥j, Y≤C, hence s+1≤B≤K
+Actual B_d≤K_d. Exact
+F_s=3B(7K+10−12s)+(18s−12)K−48s−3;
+D=3B_d(K_d+4−12s)+(18s−24)K_d−48s+9.
+Source and donor increase K; donor decreases B_d (K_d≤8,s≥3). Use K=t−1,K_d=t,B_d=B upper. If source upper>0 take p f+q g (otherwise debt zero). This is affine B∈[s+1,t−1]. At B=s+1, same a,b:
+−438+150b−168 C(b,2)−312a−156ab−36a C(b,2)−78 C(a,2)−114 C(a,2)b−18 C(a,3).
+At B=t−1:
+−438−3b−270 C(b,2)−108 C(b,3)−312a−312ab−114a C(b,2)−78 C(a,2)−84 C(a,2)b−18 C(a,3).
+First strict since 150b−168 C(b,2)≤150 by decreasing differences; second all negative.
+
+#### Y>C≥j, hence B>K
+Every donor B_d>K_d (if u≤C both B,K increment). Exact
+F_s=3(B+1)(7K−12s)+(18s−12)K+9B−12s−3;
+D=3(B_d+1)(K_d−12s)+(18s−24)K_d+15B_d−12s+9.
+Source/donor increase K; donor decreases B_d (coefficient 3(K_d−12s)+15<0). Use K=B−1,K_d=B,B_d=B upper. Then p f+q g is convex quadratic in B∈[s+2,t] (leading coefficient21p+3q>0). At B=s+2:
+−600−390b−396a−183ab−48 C(a,2)−36 C(a,2)b−18 C(a,3).
+At B=t:
+−600+51b−294 C(b,2)−108 C(b,3)−396a−345ab−114a C(b,2)−48 C(a,2)−84 C(a,2)b−18 C(a,3).
+Strict since b≤3.
+
+In all three cases g<0 whenever needed; the displayed combined upper is strictly negative if f>0, implying g<0, and if f≤0 then no positive source. Unconsumed u-before-z donors are actual negative (can also prove from same formulas under their true branch; a separate global ε−2 proof forthcoming). This proves actual n1,C<k v-before-z/u source columns. Still need C≥k columns, z-before-v orders, and initial v or z. 
+### Independent true ε−2 gate for n1 all late
+If K≤s the first gate suffices. If s<K, reduce s to3: main rank increment in s when s<B is proportional to 6(K+1)−12(B+1)≤0 because B≥4,K≤9; otherwise only negative VC increment, and correction −6min(B,s)+24(K−s) decreases. Thus scalar upper at s3. If B≤3<K then exact donor formula (same B≤s case) is D=3B(K−2−12s+6M)−36K−24s+9+12M, M=min(K,t). Replace M≤K: at s3 upper3B(7K−38)−24K−63. Increasing K, K≤9, max B3 gives225−216−63<0. If B≥4,B≤K, exact D=3B(−5K+4−12s+6M)+(18s−36)K−48s+9+12M, ≤3B(K−32)+30K−135 at s3, ≤−276+270−135<0. If B>K>s, exact D=3(B+1)(K−12s)+(18s−24)K+15B−12s+9 (M=K), hence at s3 equals3(B+1)(K−31)+30K−42<0 since K≤7 and B≥5. This covers every literal u-before-z n1 word; unconsumed donors always safe. 
+**Clarification for ε−2 and K≤s:** actual donor B can be8, so use a direct bound rather than the source B≤7 gate. VC=0, YV,CZ≤N, L=N−(K+1), so main ε−2 bracket≤−5N−9(K+1). Remaining correction ≤15B+36−21K (min(K,t)≤K). Hence F1≤−15N+15B+9−48K<0 since K≥2,N≥BK. This makes all true u-before-z negative independently of source cap truncation.
+
+## VII. Physical x rank 1,v rank 1: actual initial reserve
+
+Same original fixed J and true C′ exterior as Part I–Part VI. Here v physical1 with x physical1. We prove all these true restorations, and quantify spare v1/z1 reserve for actual v2 rows.
+
+### z late: two true initial retained strata
+If u late (physical≥2), retained x,v initial (n2), v rank s2,z rank t, B,K≥3. If u physical1, retained x,v,u initial (n3), v rank2,z rank t≥5, B,K≥4 and ε=S_zu=−2. Let N,YV,VC,CZ,L be exact rank counts from Part I with r1,s2. Then YV=2(K+1), VC=B(K−2)+min(B,K)−2,L=N−K−1. For general n initial retained names and x first retained, actual a weight W=n+2−(n−c+1)_++[y≤n+1,y<c], actual after-x count A=n−(n−c+1)_++[2≤y≤n+1,y<c]. The raw score is W T−6A, where T=2+2S_yv+2ε+4S_vc+2S_cz+3S_xy. Sum literal y,c. For n2, subtract c1 twice,c2 once from base W4 and A2; add the real y1/2/3-before-c contributions. For n3, subtract c1 three times,c2 twice,c3 once, add real y1/2/3/4-before-c. These elementary rank sums yield exactly
+F2=4[(2ε−23)N+6YV+12VC+6CZ+9L]+(33−6ε)B+(6ε−6)K+18M−12ε−21,
+F3=5[(2ε−20)N+6YV+12VC+6CZ+9L]−18N+(54−12ε)B+(8ε−11)K+24M−24ε−15,
+where M=min(K,t). Denote F_s=F2 at ε1, D2=F2 at ε−2, D3=F3 at ε−2. Direct substitution produces two true cutoff forms (B≤t always):
+B≤K:
+F_s=B(24M−45)+12K+18M−117;
+D2=B(24(M−K)−51)+18M−6K−81;
+D3=B(30M−33K−45)+24M−12K−72.
+B>K (M=K):
+F_s=(B+1)(24K−96)+30K+27B−21;
+D2=−51B+12K−81;
+D3=−3K(B−3)−42B−72.
+Thus D2≤−51B+12K−81≤−126, and D3≤−45B−72 if B≤K (B≥4) or ≤−42B−72 otherwise. All true u-before-z orders are negative.
+
+### Fix true z slot k≥2, write t=k+2∈[4,8], B=min(Y,k)+2, p=9−t, q=t−3. Source v<z<u has u≥k, ≤p true placements and n2. When any positive source exists, actual U≥k, so mandatory u2..k reversed-u donor orders exist (q true n2) plus u1 true n3 donor. No other literal orders since v initial,z late. Let K0=C+2+[k≤C]. Sources K=K0+[u≤C], donors n2 same K and B_d=B+[u≤Y], u1 donor B+1,K0+1,t+1.
+
+#### C<k
+Source K=C+2≤t−1, donor K_d≤K+1≤t. If Y≤C then B≤K and B_d≤K_d; otherwise B>K and n2 B_d>K_d. Source F_s increases K by formula; donor upper D2≤−51B+12K−69 and D3≤−45B−117 (first branch) or −42B−114 (second), both genuine B+1 n3. In first branch use K=t−1; p source upper f=B(24t−69)+30t−147, so if f>0 total H=p f+q(−51B+12t−81)−45B−117. Affine B∈[3,t−1]; at B3 and B=t−1 expand with b=t−4∈[0,4]:
+−168+192b−180 C(b,2),
+−168+249b−240 C(b,2)−144 C(b,3).
+In second branch use K=B−1; upper source f=24B²−39B−171, total H=p f+q(−39B−81)−42B−114 convex B∈[4,t]. At B4 decreases with t and max−234. At B=t polynomial −234+294b−288 C(b,2)−144 C(b,3). All three displayed polynomials have decreasing successive differences. At b0 negative; b1/2 maxima respectively36,90,66, and b≥3 negative (direct b3 substitution then decreasing). Thus only actual k3/4 can owe positive row debt, combined max81+90=171 (for k3 max81 from first branch, second60). If C≥4 and C<k, then k≥5 hence no debt. If actual f≤0 no positive source at all.
+
+#### C≥k
+Set K=C+4≥t+2,B≤t, all donors carry K and B_d≤K. Sources with u>C use K−1. Full possible p slots through6 have exactly10−K such slots; source loss there exactly12. D2 B increment slope D_B=24t−24K−27<0, exactly B−3 donors have increment +1. Exact at B,K,t:
+F_s=B(24t−45)+12K+18t−117,
+D=B(24t−24K−27)+18t−6K−63,
+D3=(B+1)(30t−33K−15)+24t−12K−48.
+If 0<F_s≤12, debt≤60 and one actual D2≤−126 pays. If F_s>12, extend positive sources to all p slots, retaining all mandatory donors. Upper
+G=p F_s+qD+(B−3)D_B+D3−(10−K)12.
+Affine in B and K. Its K slope −(24q+57)B+12p−6q+39<0, hence K=t+2 upper. At B3 and B=t, exact polynomials in b=t−4∈[0,3]:
+204+12b−180 C(b,2), and 216−42b−390 C(b,2)−144 C(b,3).
+Their endpoint values imply at t4 upper216, t5 upper216, t6 upper48, t7 negative by direct common polynomial substitution (only four true cutoff lengths, not source signs). K slope at t4 ≤−150 (B3) or −231 (B4); hence K7≤54, K≥8 strict. At t5 slope≤−240, K≥8 strict. At t6 slope≤−330, K9 strict; at K8 the B slope is−102, so B≥4 strict. Thus actual C2 debt≤216 (k2), actual C3 debt≤54+216 (k2/3), actual C4 debt≤48 (only Y1,k4), C5 no debt.
+
+Combining C<k branch: v1,z late positive row debt ≤387 for C2, ≤360 for C3, ≤48 for C4 (Y1 only), zero for C5. For C1 only C<k branch debt≤171. All bounds preserve same actual caps; simply overestimate sum of disjoint positive row parts.
+
+### Actual v1,z1 reserve, u arbitrary
+If u1, all B must be initial (y precedes true z). Sum J over actual nine B orders, c physical1 all initial positions weighted2+number preceding c: raw −504; for each c later rank all B before c, fixed raw −168. Hence exact whole u1 group −504−168(C−1)=−336−168C, actual C≥1. These constants are elementary initial ideal sums: compute T=2+2S_yv+2S_zu+4S_vc+2S_cz+3S_xy and W,A per literal B/c order as above; c late sums over nine orders. If u late, B initial ideal x,y,v,z has five actual orders; c physical1 summed raw −84, c late each gap raw18 (u not part of any c comparison, z<u true). Exact group −84+18(C−1+[u≤C])=18C−102+18[u≤C], as same-gap c/u orders add one legal gap. For C≤4 each such group nonpositive. For C5 at most four positive u slots (2..5) of +6, u6 negative. Thus total real v1,z1 reserve≥504,672,840,1008,1152 respectively for C1..5. All z-late debts above paid by actual v1,z1 donor (exists even when z/u caps1). In particular when actual C≥4,Y≥2, v1,z late rows all nonpositive, and v1,z1 entire reserve at least1008 or1152 respectively is available for other genuine v rows with same full exterior. This is a single shared reservoir, not double-used.
+
+## VIII. Physical x rank 1: late-c rows and final source OR
+
+Original source 1318 actual x<v<u, x,y<z; original selected fixed path x→y→v→c→z→u; genuine q0 a→x. Keep full actual C′, optional spectator, arbitrary true caps. Same single fixed J=2Sa_x+2S_yv+2S_zu+4S_vc+2S_cz+3S_xy across Parts I–VIII. All physical x≥2 done Part V, physical x1/v1 done Part VII with shared reserve, physical x1/v≥2/z≥2/C<k done Part VI. Here physical x1/v≥2 remaining: genuine z1 donor, z-before-v literal rows, and v<z/u late-c (C≥k) columns. 
+
+### Actual z1 donor and z-before-v n1 rows
+
+For physical z1,v=j≥2, true retained initial x,z (n2), y before z hence B=2, t=2, s=j+2≥4, ε1. K=C+2+[v≤C]+[u≤C]. Restore y,c exactly. For c gap1 the sum raw J is −24 (y1 has both tie orders, y2 one). For c gap2 raw −27. For each c gap≥3, two y possibilities, raw −105 if c≤s or +15 if c>s. These four constants follow from W=2+min(2,c−1)+[y<c], A=min(2,c−1)+[y=2,y<c], and score WT−6A as Part VI: at c gap1 y1 contributes−30,y2 +6; gap2 y1−30,tied y2 before c0 and after c+3. For c≥3 W5 and A2/3, Svc−2 gives −72−33 or Svc1 gives −12+27. Thus exact
+F_z1=−51−105(min(K,s)−2)+15(K−s)_+.
+All negative (K≥3, K≤9,s≥4). If C≥j then K≥j+3>s; upper294−120s gives per actual u≥j reserve186 for j2,306 for j3,426 for j4, etc. This is a genuine retained z slot1 with same actual u cap and all actual y/c restorations. Because z actual cap≥1, always legal; no outside label moved.
+
+For n1 (all v,z,u late) literal z<v<u, use exact F1 from Part VI with B≤t=k+1≤s−1, s=j+2, x rank1. K≤s nonpositive by Part VI. If K>s then B<K,YV=N, exact
+F1=3B(7K+2−12s+6t)−24K−24s−3+12t.
+Increase K to9 (slope21B−24>0 since B≥2). If B coefficient negative, score negative. Otherwise B≤t,s≥t+1 gives upper −18t²+147t−243. Actual t≤6 unless k=j=6, when K≤6≤s and already covered. This concave quadratic has integer maximum57 (t4; successive differences), and at t6 negative. If s>t+1, actual loss≥36B+24≥96. If B<t in remaining s=t+1 case, reducing B loses≥3(53−6t), which at t3/4/5 exceeds respective positive36/57/42. If K≤8 with B=t, lowering K loses≥21t−24 which again exceeds those values. Hence only actual k=j=2,3,4, Y≥j,C5,K9 potentially positive, bound36,57,42 per actual u respectively. These are charged to corresponding same-gap q1 column below. Genuine earlier z<j always negative.
+
+### n1 actual C≥k≥j≥2: exact u-column envelope
+
+s=j+1,t=k+2,q=t−s,p=9−t; k≤5 implies t≤7. K=C+4≥t+2, all real mandatory donor u slots j..k in literal v<u<z have this K. Later v<z<u sources u≥k have K or K−1 (u>C), at most p true slots through6, exactly10−K of full p have K−1. Same-gap literal z<v<u when k=j is accounted separately above. This is exactly actual source scope and full rank law, not a per-chart witness.
+
+If Y<j, B=Y+1∈[2,s−1], all donors same B. Exact source, donor upper at K:
+F_s=3B(7K+2−12s+6t)−24K−24s−3+12t,
+D=3B(K+4−12s+6t)−36K−24s+21+12t,
+and Δ=F_s(K)−F_s(K−1)=21B−24.
+If Y≥j, B=min(Y,k)+2=s+d,1≤d≤q. Exactly d donors have B+1, others B. Exact
+F_s=3B(K+10−12s+6t)+(18s−24)K−48s−3+12t,
+D=3B(−5K+10−12s+6t)+(18s−36)K−48s+21+12t,
+D_B=3(−5K+10−12s+6t)<0, Δ=3B+18s−24.
+All formulas from Part VI and true K≥t+2 (no invalid prefix branch).
+
+If F_s≤0 nothing to pay. If 0<F_s≤Δ, only u≤C sources possibly positive, count K−t−1≤4. In both branches D≤−4Δ: in first, D+4Δ decreases K and has upper at K=t+2:
+3B(7t+34−12s)−24t−24s−147.
+Increase t to7 since B≥2, if B coefficient negative already strict; else B≤s−1, giving −36s²+261s−564<0 by discriminant. In second, D+4Δ decreases K and at K=t+2 upper
+3B(t+4−12s)+(18s−24)t+60s−147; coefficient B negative, B≥s+1 gives (21s−21)t−36s²+36s−135≤−36s²+183s−282<0 by discriminant. Thus tiny source paid one mandatory donor; all extra B increments negative.
+
+If F_s>Δ extend all p positive source possibilities through6, include all q actual donors. Then upper
+G=pF_s+qD−(10−K)Δ
+in Y<j, and add dD_B in Y≥j. This is affine separately B,K, reduce true endpoints B2,s−1 or B=s+1,t, and K=t+2,9. We now give common cubic symbolic envelopes. Let a=s−3,b=q−1≥0,a+b≤3. All written polynomials derive by ordinary expansion of the single displayed G, not a per-source sign check.
+
+#### Y<j
+At K=t+2,B2:
+−198+66b−96 C(b,2)−201a−114ab+60 C(a,2).
+At B=s−1:
+−198+66b−96 C(b,2)+111a−54ab−36a C(b,2)−108 C(a,2)−114 C(a,2)b−18 C(a,3).
+Both strict: b-only part≤66, first a terms nonpositive by C(a,2)≤a, second a-only part≤114 by decreasing differences (a≤3). At K9,B2:
+36−108b−315a−48ab+96 C(a,2).
+At B=s−1:
+36−108b+213a−114ab−330 C(a,2)−36 C(a,2)b+108 C(a,3).
+For a0 only b0 can positive (≤36); for a1 second gives 249−222b, positive only b0/1 with combined≤276; a2 second gives132−372b, only b0; a3 negative (≤−207). First negative all a≥1. Thus total positive column debts≤36 for j2,276 for j3,132 for j4, zero j5. These are disjoint true z slots. All paid by one actual z1 donor from first section: any positive here has C≥j, so reserve≥186/306/426 respectively. No same-gap debt because Y<j. Different v columns have different actual v positions; no double use.
+
+#### Y≥j
+At K=t+2,B=s+1:
+30+153b−168 C(b,2)−108a−156ab−36a C(b,2)−84 C(a,2)−114 C(a,2)b−18 C(a,3).
+At B=t:
+30−3b−264 C(b,2)−108 C(b,3)−108a−330ab−114a C(b,2)−84 C(a,2)−84 C(a,2)b−18 C(a,3).
+Both negative if a≥1: first 153b−156ab≤−3b, second obvious. At a0 their upper by b0/1/2/3 is30/183/168/negative, from single decreasing-difference polynomials. At K9,B=s+1:
+615−210b−171a−156ab−258 C(a,2)−36 C(a,2)b+108 C(a,3).
+At B=t:
+615−426b−72 C(b,2)−171a−303ab−36a C(b,2)−258 C(a,2)+108 C(a,3).
+Second ≤first. For a0 first 615−210b, positive b0..2 only (sum1215). For a1 first 444−366b, positive b0/1 (sum522). For a2 first15−558b, only b0. For a3 negative. Thus v slot j2 source debt≤1215, j3≤522,j4≤15,j5 none. Add all actual z<v same-gap positive debt: for j2 ≤5·36=180; j3 ≤4·57=228; j4 ≤3·42=126. Total bounds1395,750,141 respectively. (If F_s tiny case separately paid above, same-gap debt only occurs K9, where q1 source F_s>Δ by substitution, or can retain the same reserve.)
+
+**j4**: one real z1 donor≥426 pays141. **j3**: if U≥5, actual u3,4,5 in z1 donor give≥918, pay750. If U≤4, only q1 and possibly q2 source columns. For q1 at most two later u sources, B=s+1 with s4 and donor B+1; bound same-gap debt by114. Use 2F_s+D(B+1)+114 increasing K (slope72), at K9 is bounded above by33 (using F_s≤312 and the conservative donor upper D≤−705; the tighter donor accounting only improves this). If F_s≤0, only same-gap debt can arise at K9 where actual F_s312, so this upper handling sufficient. For q2, only U=k possible, one source and two donors; F_s+2D(B) at s4,t6 has B coefficient3(−9K+30−36s+18t)≤−234, B≥5, constant120K−321≤759; strict. Hence early z1 donor≥306 pays the remaining ≤33.
+
+**j2**: if U≤3, only q1 and possibly q2. For q1 B4,s3,t4, score ≤2F_s+D(B+1)+72 (same-gap debt upper) increasing K (slope27), at K9 is bounded above by−6 (using F_s≤255 and the conservative donor upper D≤−588; the tighter donor accounting only improves this). If F_s≤0 the tiny same-gap only K9 where F_s255, so no overlooked debt. For q2 (U=k3), one source and two donors, F_s+2D(B) B coefficient3(12−9K)≤−153, B≥4, constant66K−213≤381, strict. Thus no debt for U≤3. If U≥4, three genuine z1 donors each≥186 give≥558. If C2, only q1 K6 upper30, no positive same-gap (K<9). If C3, q1 K7 interpolate K6 upper30 and K9 615 to get225; q2 K7 upper183; sum≤408, no same-gap. z1 donors suffice. If C≥4, possible total debt≤1395, less available z1 reserve558 leaves at most837. Use actual v1,z1 same-exterior reserve from Part VII: when Y≥2,C≥4 all v1/z-late rows nonpositive, true reserve≥1008 or1152. The v1 donor is truly mandatory since positive v2 source forces actual v cap≥2 and z/u caps≥1. This reserve is used once, and no other v row draws from v1 in this proof. Thus strict even in sole inter-v aggregate exception.
+
+### Full original source receipt (pending)
+x physical≥2 fully analytic Part V (Parts I–V); x1/v1 analytically negative with available reserve Part VII; x1/v≥2/z1 true negative above; n1 C<k columns Part VI and all true u-before-z negative; n1 z-before-v above with only same-gap debt assigned to true q1; n1 C≥k columns and actual z1/v1 compensation above. All possible physical x,v,z,u restoration orders covered, y,c actual caps and ties exact, same fixed J throughout and actual full C′ unchanged. Genuine source 1318 selected slot3 ordinary51+nested1 share these same actual guards (no separate old merge sign). Therefore all 52 original structural obligations proved by the same analytic argument.
+
+
+## MANDATORY EXACT DONOR CORRECTION — corrected coefficient and complete shared reserve proof
+
+All exact literal rank formulae F1 and original fixed J remain unchanged. In the n1 ε=−2 donor with B≥s+1,B≤K, the correct simplification is
+D=3B(−5K+6−12s+6M)+(18s−36)K−48s+9+12M, M=min(K,t).
+The previous +4 was missing +6B. This is an algebraic correction, not a change in true comparison or law.
+
+## 1849 early-c branch and global reversed-upper gate
+In Y≥j,Y≤C, corrected donor D=3B_d(K_d+6−12s)+(18s−24)K_d−48s+9. Thus the shared G endpoint polynomial adds 6qB. With B≤7,q≤5 this adds at most210. The old first polynomial ≤−288 (decreasing differences), second≤−438, hence both strict. More explicitly corrected endpoints:
+B=s+1: −390+174b−168 C(b,2)−300a−150ab−36a C(b,2)−78 C(a,2)−114 C(a,2)b−18 C(a,3)≤−210.
+B=t−1: −390+39b−258 C(b,2)−108 C(b,3)−300a−306ab−114a C(b,2)−78 C(a,2)−84 C(a,2)b−18 C(a,3)<0.
+All other early-c branch formulas unchanged. In global ε−2 gate B≥4≤K at s3, corrected upper 3B(K−30)+30K−135≤−117, still negative. The K≤s donor B8 clarification unchanged.
+
+## 1851 late-y, late-c branch Y≥j
+D now equals3B(−5K+12−12s+6t)+(18s−36)K−48s+21+12t; D_B=3(−5K+12−12s+6t)<0. Thus exact shared G increases by6(qB+d), d=B−s. For tiny F_s≤Δ, D+4Δ decreases K as before; corrected K=t+2 upper 3B(t+6−12s)+(18s−24)t+60s−147. With B≥s+1,t≤7 this is ≤−36s²+189s−276<0 by discriminant. Thus tiny source paid as previously.
+
+For all other source rows replace the four Y≥j symbolic endpoint polynomials by:
+K=t+2, d1:
+60+177b−168 C(b,2)−102a−150ab−36a C(b,2)−84 C(a,2)−114 C(a,2)b−18 C(a,3).
+K=t+2, d=q:
+60+39b−252 C(b,2)−108 C(b,3)−102a−324ab−114a C(b,2)−84 C(a,2)−84 C(a,2)b−18 C(a,3).
+If a≥1 first ≤−15 since b≤2 and 177b−150ab−168 C(b,2)≤27, second≤−42. For a0 both are dominated by first 60+177b−168 C(b,2), at b0..3 upper60,237,246,87.
+
+K9,d1:
+645−186b−165a−150ab−258 C(a,2)−36 C(a,2)b+108 C(a,3).
+K9,d=q:
+645−384b−60 C(b,2)−165a−297ab−36a C(b,2)−258 C(a,2)+108 C(a,3).
+Second≤first on a+b≤3 (difference −198b−60 C(b,2)−147ab−36a C(b,2)+36 C(a,2)b≤0). At a0 first645−186b gives total positive source debt1464 (645+459+273+87). At a1 480−336b, total624. At a2 57−522b, total57. At a3 negative. Adding true z-before-v same-gap debt gives j2≤1644, j3≤852, j4≤183.
+
+Revised actual reserve accounting:
+• j4 one genuine z1 donor≥426 pays183.
+• j3 U≥5: three z1 donors≥918 pay852. U≤4: q1 same literal exact D=−705, source ≤312 so 2Fs+D+114≤33. In q2 one source and two donors, corrected B coefficient ≤−222, B≥5, constant120K−321≤759, strict. One early z1 donor≥306 pays ≤33.
+• j2 U≤3: q1 true D=−588, source≤255, so 2Fs+D+72≤−6. For q2 corrected coefficient≤−141, B≥4, constant66K−213≤381, strict.
+• j2 U≥4 three true z1 donors≥558. C2 only q1 K6 revised≤60. C3 q1 K7 upper255, q2 K7 upper237, total492<558. C4 K8 q1 upper450, q2 upper348, q3 upper246, total1044<558+1008; no same-gap debt at K8. C5 upper1644<558+1152=1710. Actual v1,z1 shared reserve from1850 remains available exactly once for C4/5,Y≥2; own v1 z-late rows are negative, no other v row draws from it.
+All Y<j and literal z-before-v bounds unchanged. The corrected full OR therefore retains every actual source guard and same fixed score, without any old coefficient verdict. This appendix supersedes the affected donor formulas, polynomials, and numerical reserve bounds in the corresponding earlier proof sections. The corrected full source OR and mandatory appendix were independently reviewed and accepted. The original 52 controls (51 ordinary and one literal nested; 108 unique true chart/base members) have exact source membership disjoint from the previous 173, hence source 1318 is now 225/225 strict. This does not add an independent mother-family geometry count.
