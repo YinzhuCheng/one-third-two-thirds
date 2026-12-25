@@ -7129,3 +7129,340 @@ This is a common algebra derivation, not per-order coefficients.
 
 ## Independent conclusion
 Independent audits 1920 and 1921 checked the final W-min algebra (true common Gamma size bias, U/V/R_j polynomial identity and degree-four cancellation, exact C-bias moments under three genuine X,D,Z orders) and the whole actual source OR (all genuine y-late and y-initial branches, true slot multiplicities and corrected I). No original finite sign maxima bear the proof. Every physical word belongs to one complete same-price proof; actual original summation contradicts the globally fixed strong J>0. Exact source count 57, strict source1252 224/274.
+
+
+---
+
+# Case2_3 y-zero: actual common c/d caps and extra-c reduction, conditional analytic proof collection
+
+All proofs below use the SAME original J=10Syx+11Sxc+8Scd+8Sdw+6Swz, true actual a restoration and full retained exterior. Stated subguards are independently accepted; none is an original source-control retirement. The common-cap method counts the c-initial donor once as part of the joint d-tail sum, not again via a prior w-initial lemma. The unequal C<D extra-d sum is not included here. 1252 remains 224/274, only case2_3 50 controls remain.
+
+
+### w4_A2B5_1252_case2_3_y_zero_extra_c_slot_rank_upper_1894
+
+# Case2_3 Ky=0 extra c tail slot beyond every d slot: strict same-price rank envelope
+Conditional complementary lemma for original 1252 case2_3, all actual guards and J of 1889, Ky=0, Kx≤4,Kw≤4,Kz≤5,Kc≤4 and real Kx≤Kz. Use uppercase X,W,Z caps, and actual fixed slots r for d, t for c, 1≤r<t≤4 (extra c slot t>Kd). We prove raw signed mass of ALL x,w,z statuses with these c,d slots strictly negative under exact original 2+min(r_c,r_d). Thus adding such c slot contributes negatively to the original d-tail class; it is not an assertion about d-initial words or common C=D block. No use of c-initial donor or 1053 w-initial donor required.
+
+## 1. Genuine rank bound for x insertion
+With c,d both tail and y first, if x tail,w initial, true z tail and J=11S_xc−16≤−5 because Syx=1,Scd=−2,Sdw=−2,Swz=1. All weights positive; omit this already negative class. Pool x first (all w,z statuses) with x tail,w,z tail. When x first and w,z also tail, the first y,x literal orders have weight4 each, so mean Syx=−1/2, Sxc=1, Scd=−2. The effective price J0=−10+8S_dw+6S_wz, first total weight8. For fixed full literal c,d,w,z tail base order and slots, any extra x tail insertion respecting x<z leaves first y only (weight3), changes Syx from mean−1/2 to1, and Sxc from1 to either1 (x<c) or−2 (c<x). Thus raw additional x tail prices are 3(J0+15) for x<c, 3(J0−18) otherwise. For base orders classified by d<w,w<z:
+ both forward J0=4: raw x-first32; x-before-c57;
+ d<w,z<w J0=−14: raw x-first−112; x-before-c3;
+ w<d,w<z J0=−20: raw x-first−160; x-before-c−15;
+ both reverse J0=−38: raw x-first−304; x-before-c−69.
+All x-after-c contributions negative. In each positive x-before class, fix z at slot j and w at i. x must before c and z and slot≤X. Its possible slots at most m=min(t,j) (relax X). In each slot at most one base insertion position before all base marks, plus an extra position after each eligible earlier mark; only d,w can be before both c,z. Hence at most n=m+2 placements, an exact upper even when X smaller or tie conditions shorten. Set P=32+57n=146+57m, Q=−112+3n=−106+3m, R=−160,S=−304. These are upper raw combined coefficients for each base literal order with x first or x tail; all ignored x placements have nonpositive score.
+For fixed literal d,w,z order satisfying weak slots (r,i,j), c insertion at t has exactly 1+1_{i=t}+1_{j=t} positions, because r<t and c disjoint from the other marks. These keep d<c true; each actual extension corresponds to a unique base literal order and insertion. In positive dwz base orders where i=t and j≥t, at least one c insertion is before w (within slot t); in that insertion, w cannot precede x<c, so n≤m+1, saving raw 57 from bound. Exactly one such usable improvement per positive base assignment (i=t,j≥t); all satisfy r<t. Total correction at least 57·1_{W≥t}(Z−t+1)_+. This is only a tighter upper, not a donor paid twice.
+
+For x first and neither w,z tail, true first x,y,w,z weights6 and mean Syx=Swz=−1/5, giving raw −726 for fixed d<c (one d,c literal order because r<t). For z tail,w first, true first x,y,w weights5 and mean Syx=0, raw−225 per base order; z at j ties with d or c only when j=r or t, giving multiplicity 1+1_{j=r}+1_{j=t}. For w tail,z first, true first x,y,z weights5 and Syx mean−1/2, raw −140 if d<w, else−380. At w slot i these orders occur when r≤i and i≤r respectively (both at tie); c insertion multiplicity 1+1_{i=t}. These are the same fixed prefix counts proved 1891; all genuine first/ tail statuses are disjoint.
+
+## 2. A single upper function in d,w,z slots
+If W=0 or Z=0, do not need four-tail contribution, all remaining terms negative. If W<r or Z<r, no positive dwz order exists; all P terms absent, Q≤−88 and others negative; hence strict negative as above. Otherwise W,Z≥r≥1. For each pair i=1..W,j=1..Z define
+φ_r(i,j)=P·1(r≤i≤j)+Q[1(r≤j≤i)+1(j≤r≤i)]+R[1(i≤r≤j)+1(i≤j≤r)]+S·1(j≤i≤r),
+where m=min(t,j) in P,Q. Every indicator corresponds to one literal d,w,z order, including ties (multiple terms intentionally represent distinct orders). Then a common upper bound U_r for entire signed mass is
+−726−225Σ_{j≤Z}(1+1_{j=r}+1_{j=t})
++Σ_{i≤W}(1+1_{i=t})[−140·1_{r≤i}−380·1_{i≤r}]
++Σ_{i≤W,j≤Z}(1+1_{i=t}+1_{j=t}) φ_r(i,j)
+−57·1_{W≥t}(Z−t+1)_+.
+No cap-specific price or weight is used. We show U_r<0 by a common row/column bound.
+
+## 3. Moving fixed d slot to the first slot is an upper envelope
+For r≥2,t>r,W,Z≥r, compare U_r to U_1 with t,W,Z unchanged. Z-only sum unchanged (both r and1 within cap). w-only sum decreases by at least240: at i1 the tie removes −140 (gain140), at i=r new tie adds −380 (loss380), all intermediate formerly forward positions become reverse and only decrease, and the c tie t>r unaffected. Last correction independent of r.
+For φ, when i<j: as r moves from below i to i, between i,j, j, or after j, values P,P+R,R,2R,R; as r≥1, all ≤initial r1 value because P>0 and R<0. When i>j: sequence for r below j, at j, between j,i, at i, above i is Q,2Q,Q,Q+S,S. If j>1, r1 value Q and all ≤Q; if j=1, r1 value2Q while a possible increase of exactly −Q=103 is confined to i>r (j min gives m=1). When i=j>1: values P+Q, P+2Q+2R+S, R+S, so moving from r1 never increases. When i=j=1, r1 all six order sum −627, r>1 R+S=−464, increase163. This proves positive φ differences only at j1: 163 for i1, and 103 for i>r. Multiplication by actual c insertion factor gives total positive differences at most163+103[(W−r)_++1_{W≥t}]≤472. Also mandatory slot i1,j2 exists (W,Z≥r≥2) and loses at least260: r1 value P+R=100 (m=2), r2 gives 2R=−320, r>2 R=−160. Actual factor≥1 cannot lessen that loss. Hence U_r−U_1≤472−240−260=−28. Thus it suffices U_1<0 for all t=2,3,4, W≤4,Z≤5 positive.
+
+## 4. Common column formula for U_1
+Let I=1_{W≥t}. For j≥2 set m=min(t,j), P=146+57m, Q=−106+3m. From φ formula, at i=j=1 value −627; i>1,j1 →−206; i1,j>1 →−14+57m; i,j>1 → P if i≤j, Q if j≤i (both included at tie). Define
+ H_j=−14+57m+P(min(W,j)−1)+Q(W−j+1)_+,
+ G_j=P·1_{t≤j}+Q·1_{j≤t}.
+Then sum U_1 has exact common expression
+−1977−346W−346I + Σ_{j=2}^Z(H_j−225) +1_{Z≥t}(H_t−225) + I[Σ_{j=2}^Z G_j−57(Z−t+1)_+].
+Base −1977−346W−346I combines no-w/z, w/z only and column1. Derivation uses true c insertion extra when i=t or j=t; both present at their coincident cell and no duplicate correction. This is the same analytic formula on all integer caps, not a table of sign values.
+
+Bounds used below: for any fixed j, H_j increases in m, and across W it is maximized at W=min(j,4) since adding the w slot i<j contributes P>0, i=j contributes P+Q>0, and i>j contributes Q<0. Hence for j2/3/4 its universal maxima are respectively260,694,1242, by setting m=j when j≤4 and W=j. For W≤2, sharper H3≤474,H4,H5≤588. For W≥3,t≤3, simply m≤min(3,j) and explicit min formula gives upper H2..H5: if W3, (160,694,791,791); if W4, (60,597,1011,1108). These are ordinary scalar coefficients of one column formula, not native cap profile signs.
+The final w-extra bracket B=Σ G_j−57(Z−t+1)_+ is nonpositive when Z<t (only negative Q terms). When Z≥t it equals
+Σ_{j=2}^{t−1}(-106+3j) + (-106+3t) + (89+57t)(Z−t+1).
+This follows G_j=Q for j<t, P+Q at t, P for j>t, m fixed t on latter. For t=2,3,4 and Z≤3/4/5 respectively, direct linear bounds give B≤306 for Z≤3, B≤509 for Z≤4, B≤712 for Z≤5; e.g. t2 largest upper in each, t3,t4 have fewer positive terms. At t4,Z5 exact B=343. These are one-variable endpoint bounds on the same explicit expression.
+
+- If Z≤3, sum(H_j−225)≤35+469=504 (when a column absent, omit; upper constants positive), extra z tie H_t−225≤469, extra w≤306. Thus U1≤−2323+504+469+306<0.
+- If Z=4,W≤2, column sum≤35+249+363=647, z extra≤363,w extra≤509; again negative. If Z=4,W≥3, universal column sum≤35+469+1017=1521,z extra≤1017. If I=0 no w extra and base≤−3015, negative. If I=1 add at most509 but base≤−3361, still negative.
+- If Z=5,W≤2, column sum≤647+363=1010,z extra≤363,w extra≤712; base≤−2323, negative. If Z=5,t≤3,W≥3 then I=1. At W3 column sum≤1536,z extra≤469,w extra≤712, base−3361; at W4 column sum≤1876,z extra≤372,w extra≤712, base−3707. Both negative. These are simple uniform envelope branches, not checking individual actual caps.
+- If Z=5,t=4,W≥3, I=1 iff W=4. Exact H2=460−100W,H3=985−97W,H4=214+374(W−1)−94I,H5=214+374(W−1). Substitute into common U formula with B=343 and z extra H4−225, get U1=−2137+579W−191I. For W3, I=0 gives−400. For W4, I=1 gives−12. This last exact scalar endpoint remains strictly negative, including the tight real tie improvement; no diagonal cap arithmetic omitted.
+
+Hence U1<0 and U_r<0 for the whole actual extra-c-slot domain. Incorporating omitted negative w-initial/x-tail words strengthens the result. No repeated use of any c-initial donor; all c,d here genuinely tail, fixed t>r. Thus for Ky=0 and Kc>Kd, the d-tail block at cap Kc is signed no larger than its d-tail block with c cap reduced to Kd: each newly available true c slot t>Kd is a disjoint strictly negative total after summing d slots 1..Kd, all x,w,z statuses. If Kd=0, no d-tail block exists. The c-tail/d-initial block is handled by 1437pd independent of this proof; common c=d d-tail aggregate remains to be proved separately. This is a conditional exact-price reduction only, not whole-group retirement.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_cap_exact_base_rank_reduction_1437pf
+
+# Case2_3 Ky=0 symmetric c/d cap: exact base-rank coupled reduction (1437pf)
+
+Exact mathematical identity, NOT full negative-bound proof. Author research reduction only, no grade. Intended for remaining w-tail branch after 1437pc (Kc0), pd (c tail,d initial), pe (w initial,x tail,d tail paired c0), and 1890–93 (x initial). Keep true fixed J=10Syx+11Sxc+8Scd+8Sdw+6Swz and full original a restoration weight. Actual source as 1889. C=Kc,D=Kd, first symmetric C=D=m≥1, later D>m untreated here.
+
+## Exact common-cap aggregate at fixed base word
+Delete c,d only as counting auxiliary, retain actual base literal y,x,w,z and its slots, respecting y initial, x,y<z and y<w, actual caps. Let n0=#base marks first slot, α=10Syx+6Swz, B=m+#base TAIL marks with slot≤m. There are exactly B insertion positions into slots1..m relative fixed base word: one per slot plus one per occupied base mark. Let P_x,P_w=#these positions before actual x,w, zero if that label initial. Count genuine positions by ordinary ranks; if label at slot i≤m, P_v=i+#tail base marks preceding v with slot≤m; if after m then P_v=B. Tie position count exact because base literal order fixed.
+
+Both c,d tail with equal cap: B(B+1) actual named insertions (insert c, then d; all c/d comparisons legal y first). Each label's marginal relative base uniform over B positions (for every first-position choice of either, exactly B+1 choices of second), while c/d exchange symmetry gives mean Scd=−1/2. Actual a weight2+n0. Thus mean Sxc=1−3P_x/B, Sdw=−2+3P_w/B. Raw signed c,d-tail sum exactly
+ (2+n0)(B+1)[(α−9)B−33P_x+24P_w].
+
+c initial,d tail: insert c in first slot after j base marks, j=0,..,n0, weight2+j since d absent first. Let W0=Σ_j(2+j)=(n0+1)(n0+4)/2, and U_x=Σ_j(2+j)Sxc. If x tail U_x=−2W0. If x first after p base marks, c before x at j≤p, so U_x=W0−3(p+1)(p+4)/2. Sdw tail average as above, Scd=1. This true same-law c0 donor sum
+ B[W0(α−8)+11U_x]+24 W0 P_w.
+Combined d-tail, all c initial/tail, exact at same base:
+ F=B[(2+n0)(B+1)(α−9)+W0(α−8)+11U_x]−33(2+n0)(B+1)P_x+24[(2+n0)(B+1)+W0]P_w.
+No reused donors: this includes c0,d-tail contribution exactly ONCE. If using pe separately, remove w-initial,x-tail base words from this expression before summing any residual. No conditional positivity inference from signs of individual base words.
+
+## Explicit first/tail shell specializations
+Here all x/z/w in tail mean literal base slots positive; x tail forces z tail. Counts B and P actual.
+* x tail,w first (y,w first unique): n0=2,α=16,W0=9,U_x=−18,P_w=0. F=B(28B−98)−132(B+1)P_x<0 since B≤m+2≤6 and P_x≥1. Also pe already proves all C,D, so do not reuse.
+* x tail,w tail,z tail: n0=1,W0=5,U_x=−10, α=10+6p, p=Swz. If w<z, F=B(21B−49)−99(B+1)P_x+(72B+192)P_w. If z<w, F=B(−33B−193)−99(B+1)P_x+(72B+192)P_w. Sum all genuine slot assignments and literal orders.
+* x initial,y initial,w,z tail: sum both first x/y orders, n0=2,W0=9,U_x=3 or−6, α avg−5+6p, P_x=0. If w<z, F=−64B²−223B+(192B+624)P_w. If z<w, F=−208B²−691B+(192B+624)P_w.
+* x initial,y,w first,z tail: sum three first orders, n0=3,α avg6,W0=14,U_x avg−2,P_x=P_w=0. F=−45B²−195B.
+* x,y,z first,w tail: sum two first orders, n0=3,α avg−17,W0=14,U_x avg3.5,P_x=0. F=−260B²−883B+(240B+912)P_w.
+* all four base marks first: five true N orders; α avg−16/5,W0=20,U_x avg31/5, B=m,P_x=P_w=0. F=−366B²−1145B.
+
+These are exact small prefix identities, no cap-profile extrema. Can split base tail marks into those with actual slot≤m versus >m; B is then fixed per status, P_v linear in actual slot rank and preceding early marks. x<z means early split is actual ideal of base ordering. Thus all remaining signs reducible to few weak-slot sum polynomials, but no uniform analytic inequality established here. Some fixed base/x-z-w slot fibers and per-unordered-c/d blocks genuinely positive, so cannot conclude from pointwise sign or assume c0 donor independently covers every block. Actual d-tail total appears negative in diagnostic full cap domain; diagnostic not proof.
+
+## Partial source guard already closed
+If actual Kw=0, no w-tail base words. x-initial entire class covered by signed 1890–92; x-tail,c0,d-initial and w-initial covered pc; x-tail,c-tail,d-initial,w-initial individually negative pd (do not borrow x0 reserve); x-tail,d-tail,w-initial all c jointly negative pe (uses c0 donor once). Hence Ky=0,Kw=0 all actual x,c,d caps is rigorously negative, including C≤D and C>D. This is a conditional actual exterior-word branch, not whole source OR.
+
+Remaining genuine Ky0,Kx>0,Kc>0,Kw>0 with d-tail/w-tail and C≤D assigned here; C>D assigned 1411. Source selection has no known rule forbidding extra actual y-only C-min when Ky sole zero; curator checked, cannot assume that graph absent.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_one_slot_strict_1437pg
+
+# Actual case2_3 Ky=0, Kc=Kd=1: complete common one-slot strict branch (1437pg)
+
+Author candidate, independent audit pending. Uses exact base-rank formula 1437pf, actual fixed J and original a restoration. Ky=0, Kx>0,Kw>0 (Kw0 separately signed-candidate pf), Kx≤4,Kw≤4,Kz≤5,Kx≤Kz, C=D=1. Prove entire d-tail class (c initial + c tail) strictly negative, all x/w/z initial/tail; d initial class via pc/pd. No full C≤D or whole50 source claim.
+
+Let X′=Kx−1,W′=Kw−1,Z′=Kz−1, nonnegative with X′≤3,W′≤3,Z′≤4,X′≤Z′. In exact pf formula m=1, classify actual base marks x,w,z as early slot0, slot1, or late slots≥2. y initial. All early possibilities legal w.r.t caps because X,W,Z≥1; only actual order x,y<z,y<w retained. For each literal base order, sum F from pf over weak early position assignments consistent with a specified late suffix, no late cap constraints except its true shifted weak-slot count. This is fixed short-word arithmetic independent of native profile. Explicit verification matrix below uses labels 0=x,1=y,2=z,3=w; each row gives pairs (late suffix: common signed coefficient) obtained by direct pf expression with B=1+#base slot1, P_v=0 if v initial, B if late, otherwise 1+#base rank predecessors in slot1. n0, α,W0,U_x as pf. Enumerating first-word insertion possibilities (≤2 slots, 4 marks) is exact local identity, not cap sign table.
+0123: empty −4365; 3 −936; 23 −247.
+0132: empty −2691; 2 −828; 32 +59.
+1023: empty −364; 3 +699; 23 +21; 023 −160.
+1032: empty +2270; 2 +1317; 32 +831; 032 +38.
+1302: empty −625; 2 −783; 02 −606; 302 +38.
+Thus complete d-tail signed total (c0 plus c1, genuine restored a factors intact):
+ F=−5775−294 Z′−237 W′−226 N(Z′,W′)+890 N(W′,Z′)−606 N(X′,Z′)
+    +38[N(W′,X′,Z′)+N(X′,W′,Z′)]−160 N(X′,Z′,W′),
+where N of 2 or3 capacities is actual weak slot count in that ordered suffix after shifting by1, zero any cap0. First-shell contributors with positive coefficient retain all same actual law, all subsequent inequalities analytic.
+
+Positive triple sum counts x inserted into literal w<z shifted suffix before z. For X′>0, per fixed actual w,z assigned slots, x before z at most X′+1 placements (one per available x slot plus extra w tie, z endpoint itself only before). Thus
+ 38[N(W′,X′,Z′)+N(X′,W′,Z′)]≤38(X′+1)N(W′,Z′).
+Use N(W′,Z′)≤W′Z′ and N(X′,Z′)≥X′Z′/2 (since X′≤Z′), gives RHS ≤76W′(X′+1)/X′ N(X′,Z′)≤456 N(X′,Z′)<606 N. If X′=0 triples absent. Pay once by −606 term; discard remaining negative triple. Thus F≤−5775−294Z′−237W′−226N(Z′,W′)+890N(W′,Z′).
+If W′≤Z′, exact two-count formula gives −5775−294Z′+95W′+890W′Z′−558W′². W′0 obvious. If W′≥1 Z′ coefficient positive, replace Z′=4, obtain −6951+3655W′−558W′² increasing on [1,3], value−1008 at3. If W′≥Z′, N(W′,Z′)≤N(Z′,W′), so pair term≤664 N(W′,Z′)=332 Z′(Z′+1)≤3984 (Z′≤3), hence F<0. No per-cap signs.
+
+d-initial class with c initial uses pc; with c tail uses pd. Together entire actual outside word Ky=0,C=D=1 strict negative under original fixed J. If Kw0 already pf partial OR. Remaining C=1,D>1 extra d slots not proved here (diagnostic at one configuration +5 for extra t2, so cannot assert individually negative), and C>1 common caps remain open. No source count.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_high_early_caps_strict_1437ph
+
+# Actual case2_3 Ky=0 common c/d cap m≤min(X,W,Z): exact early-shell polynomial theorem (1437ph)
+
+Author candidate, independent audit pending. Same original J and a-weight, true C″ caps, exact base-rank formula 1437pf. Let C=Kd=Kc=m (C and D equal), Ky=0, X=Kx,W=Kw,Z=Kz with X≤4,W≤4,Z≤5,X≤Z, m≥1 and m≤min(X,W,Z). Prove entire d-tail class (c initial or c tail) negative, not independent sign verdict per unordered c/d slot pair. d-initial class separately pc/pd. No grade or full50 claim. Unequal C<D extra d slots assigned 1411.
+
+## Actual early-shell identity
+For each of five base literal words v=0123,0132,1023,1032,1302 (0=x,1=y,2=z,3=w) with true x,y<z,y<w, select first prefix length n0 containing y, then k early-tail marks in slots1..m, remainder late>m. Early caps all ≥m, so every weak sequence of k positions within1..m permitted, true count binom(m+k−1,k). Late suffix shifted caps X′=X−m,W′=W−m,Z′=Z−m, independent weak assignment. No actual labels/slots added. y first. B=m+k is number of c/d insertion positions in their common tail cap. α,W0,U_x as exact pf base literal rank formula.
+
+For r-th early tail mark (rank 1..k), position P before it among c/d insertion slots is t_r+r−1. Given uniform weak sequence 1≤t1≤...≤tk≤m, transform u_r=t_r+r−1 into uniformly chosen strict k-subset of 1..m+k−1. Its k+1 intervening unchosen gap counts are exchangeable (bijection with nonnegative compositions of m−1), so E u_r = r + r(m−1)/(k+1)=r(m+k)/(k+1). Thus exact mean P=r B/(k+1). For first mark P=0, late mark P=B. This averaging uses original unnormalized fixed base weight: pf exact expression linear in P_x,P_w, all other terms fixed n0,k,word; no unweighted substitution for a (already counted inside pf). Multiply by actual early count. Exact coefficient of each fixed late suffix is
+ Σ_{v,n0,k : suffix specified} binom(m+k−1,k) ×
+ { B[(2+n0)(B+1)(α−9)+W0(α−8)+11U_x]−33(2+n0)(B+1)P_x+24[(2+n0)(B+1)+W0]P_w },
+with P mean just proved, W0=(n0+1)(n0+4)/2, U_x=−2W0 if x tail else W0−3(p+1)(p+4)/2 if x first rank p. This is fixed 5-base-word prefix arithmetic (n0≥position y+1,k≤4−n0); no cap sign scan. Expanding binom polynomial (k≤3) and combining equal suffix gives coefficient m × p_suffix(m):
+ empty p0=−2624−2460m−656m²−38m³+3m⁴;
+ z pz=−251−159m/2+29m²+15m³/2;
+ w pw=−76−146m−18m²+3m³;
+ zw −128−175m/2−21m²/2;
+ wz 538+617m/2+87m²/2;
+ wxz and xwz each 44−6m;
+ xzw −100−60m;
+ xz −324−240m−42m².
+No other nonempty suffix possible. Formula at m1 exactly pg constants. These polynomial coefficients can be derived by direct finite short-word sum above for symbolic m, not interpolation or per-native signs.
+
+## Uniform tail payment
+Let N(ordered caps) exact weak slot count in shifted late slots, zero if any cap0. Positive triples wxz/xwz jointly counted by insertion of x before z into a w<z word, at most X′+1 placements per shifted w,z assignment. For X′>0 use N(W′,Z′)≤W′Z′, N(X′,Z′)≥X′Z′/2 (X′≤Z′), so triple contribution after dividing m ≤(44−6m)·2W′(X′+1)/X′ N(X′,Z′)≤456 N(X′,Z′) (W′≤3), paid by negative coefficient xz magnitude≥606. If X′0 absent. Drop remaining negative triple. Negative pw (3m³−18m²≤0 on m≤4) and zw may drop for upper bound.
+
+m1 already pg stronger no-high-needed (here high simply X,W,Z≥1). For m≥2, pz positive part≤375 (derivative positive on [2,4], value at4), Z′≤3; wz positive coefficient p_wz and count≤W′Z′≤(4−m)(5−m). Thus total signed divided m upper≤p0(m)+(4−m)(5−m)p_wz(m)+1125. With t=m−2∈[0,2], first two polynomial terms combine exactly
+ −2450−9194t−1634.5t²+251t³+46.5t⁴.
+Since 251t³+46.5t⁴≤(502+186)t², polynomial≤−2450. Hence F≤−1325m<0 for all high caps. This is a single continuous polynomial inequality once actual cap guard established. c/d-tail and c0 paired in exact pf formula; no reused donor.
+
+Together actual d-initial negative pc/pd, entire Ky0,C=D=m≤min(X,W,Z) true outside word strict. Remaining common m≥2 with X<m or W<m (if Z<m then X<m) not covered; unequal C<D extra d slots separately assigned. No whole source/grade.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_low_W_two_block_rank_strict_1755
+
+# Case2_3: common c/d cap, low positive W, exact two-block rank polynomial
+
+Author complete analytic candidate for the actual guard Ky=0, C=Kd=Kc=m≥2, 1≤W=Kw<m≤X=Kx≤Z=Kz, X≤4,Z≤5. Fixed original price J=10Syx+11Sxc+8Scd+8Sdw+6Swz, S=3N−2Ztot. We retain actual a weight, true all C″ words, and same J. This proves d-tail class (c first or tail) separately from d-initial pc/pd, by the exact rank sum in 1437pf. W0 already proved elsewhere. No source count/grade before independent audit.
+
+## Physical two-block rank identity
+Delete only c,d for counting and retain each genuine base word of x,y,z,w with actual weak slot assignment. Since Ky=0, initial prefix contains y. All possible literal orders are 0123,0132,1023,1032,1302, with 0=x,1=y,2=z,3=w. Denote prefix length n, number k of tail marks in slots 1..m, and number l of these k marks in slots 1..W. Then 0≤l≤k≤4−n, n≥position(y)+1 (positions zero-based). The actual prefix of length n+l must contain w, since w's real cap is W; this is also sufficient for its cap, and all other early caps are ≥m. The remaining literal suffix of length 4−n−k lies in >m and is necessarily either empty, z, or xz: y,w cannot be late and x<z.
+
+For fixed suffix and its genuine late-slot assignments, the early two blocks have independent legal weak sequence counts:
+  B_l = binom(W+l−1,l) binom(m−W+k−l−1,k−l).
+This is an exact product, with empty block factor one. Within the first block transform weak positions to strict l-subsets of 1..W+l−1. Their l+1 unchosen gaps are uniformly distributed over compositions of W−1 and so have mean (W−1)/(l+1). Thus rank r (one-based among the early k marks), when r≤l, has expected insertion-position count P=r(W+l)/(l+1) before that mark. For l<r≤k the first block supplies W+l positions, and the same argument supplies P=W+l+(r−l)(m−W+k−l)/(k−l+1) in the second block. Initial marks have P=0, late marks P=B=m+k. All these are true insertion positions relative to the same base word, including distinct positions within occupied slots. There is no virtual cap expansion.
+
+The exact fixed base weight in 1437pf is linear in these P's. In detail, let α=10(1 if y<x else −2)+6(1 if w<z else −2), W0=(n+1)(n+4)/2; U=−2W0 if x tail, otherwise U=W0−3(p+1)(p+4)/2 where p is x's zero-based initial position. Its signed total jointly over c/d tail and c0,d tail (same actual a restoration) is
+  f=B[(2+n)(B+1)(α−9)+W0(α−8)+11U]−33(2+n)(B+1)P_x+24[(2+n)(B+1)+W0]P_w.
+The linear means may be used exactly after multiplication by B_l. This counts each actual d-tail extension once: no separate c0 donor or earlier w-initial donor may be added.
+
+## Three explicit suffix polynomials
+Set a=W−1, b=m−W−1. Actual 1≤W<m≤4 gives a,b≥0 and a+b≤2. For each suffix s the exact aggregate coefficient is Σ B_l f, with sum over the five literal words and all n,k,l as above, retaining only the specified suffix. The following symbolic expansion can be checked directly from this short-word rank identity by writing binom(W+l−1,l)=∏_{i=0}^{l−1}(W+i)/l!, likewise for the second block. There are 28 terms for empty suffix, 10 for z, and 2 for xz. These are structural rank sums independent of cap profiles (not evaluated parameter signs or interpolation).
+
+Empty:
+ F0=−16729−14360b−3783b²−391b³−14b⁴
+   −a(20336+13105b+2621b²+209b³+6b⁴)
+   −a²(7120+2761b+273b²+6b³)
+   −a³(876+89b−9b²)−a⁴(11−12b)+3a⁵.
+Collect only the potentially positive terms 9a³b²+12a⁴b+3a⁵ ≤ (36+48+12)a³=96a³ by a,b≤2. They are strictly overpaid by −876a³ (and constant strictly negative). Therefore F0<0.
+
+z:
+ 2Fz=−5826−6939b−1834b²−133b³
+   −a(5169+5661b+1135b²+57b³)
+   −a²(707+911b+99b²)
+   +a³(91−27b)+15a⁴.
+Positive 91a³+15a⁴≤(182+60)a²=242a², overpaid by −707a². Hence Fz<0.
+
+xz:
+ Fxz=−1614−1190b−182b²−a(1724+872b+78b²)−a²(486+120b)−42a³<0.
+
+Let N_z be actual number of placements of z in m+1..Z, and N_xz actual weak placements of x,z in m+1..X and m+1..Z. Both are nonnegative, and empty suffix always weight one. The complete signed sum of d-tail is exactly F0+N_z Fz+N_xz Fxz<0. Thus every true base guard above is strict under the SAME global J; in particular there is no chart-selected comparison even though literal orders inside the rank enumeration differ. This closes the low W common cap slice, pending independent audit, without any finite cap-profile sign obligation. It does not assert a whole source family until the complementary X-low and unequal caps and all full original OR are audited.
+
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_low_X_high_WZ_strict_1437pi
+
+# Actual case2_3 Ky=0 common C=D=m, low X<m≤W,Z (1437pi)
+
+Author analytic candidate, root/curator independent pending. Same fixed J, actual a-weight and true caps, exact base rank formula 1437pf. d-initial already pc/pd. Here entire d-tail class (c0 plus c-tail) negative for actual low X<m≤W,Z, X≥1,W≤4,Z≤5. No source grade or other low-cap branch claim.
+
+Let a=X≥1,b=m−X≥1, a+b=m≤4. Split actual early slots into 1..a and a+1..m. x cannot be in second block or late; w,z caps≥m, hence freely assigned to either early block or late. Base words as ph. For each first-length n0 containing y, then k1,k2 early tail marks assigned to first and second blocks, remaining late suffix, exact weak assignment count binom(a+k1−1,k1)binom(b+k2−1,k2). Reject any placing actual x beyond first block (unless x original slot0). B=m+k1+k2. For r-th mark in block1, E P_v=r(a+k1)/(k1+1) by same weak→strict gaps identity as ph; block2 E P_v=a+k1+r(b+k2)/(k2+1); late P=B, initial P=0. Substitute exact pf expression (linear in P), multiply by actual early counts, sum five genuine base words and first/early lengths. Late suffix is only empty,z,w,zw,wz. All signed coefficients are actual symbolic polynomials in a,b, not per-cap maxima. Use W′=W−m,Z′=Z−m real shifted caps; N counts actual weak slot assignments. Exact d-tail signed sum F=P0+Pz Z′+Pw W′+Pzw N(Z′,W′)+Pwz N(W′,Z′).
+Pz=−74b+108b²+32b³−251a+457.5ab+406.5ab²+57ab³−79.5a²+403.5a²b+121.5a²b²+29a³+72a³b+7.5a⁴.
+Pw=−54b−119b²−16b³−76a−188ab+77ab²+39ab³−146a²−24a²b+48a²b²−18a³+12a³b+3a⁴.
+Pzw=−67b−16b²−128a−4.5ab+39ab²−87.5a²+28.5a²b−10.5a³.
+Pwz=401b+128b²+538a+535.5ab+93ab²+308.5a²+136.5a²b+43.5a³.
+P0=−2402b−2113b²−530b³−40b⁴−2624a−4420ab−1269ab²+62ab³+30ab⁴−2460a²−1770a²b+9a²b²+69a²b³−656a³−131a³b+51a³b²−38a⁴+15a⁴b+3a⁵.
+These arise directly from symbolic rank averages in pf: for each base word and n0,k1,k2,
+ multiplicity ×[B((2+n0)(B+1)(α−9)+W0(α−8)+11U_x)−33(2+n0)(B+1)P_x+24((2+n0)(B+1)+W0)P_w],
+ with W0=(n0+1)(n0+4)/2, U_x=−2W0 if tail, W0−3(p+1)(p+4)/2 if x initial rank p, α=10Syx+6Swz. This explicit small symbolic sum derives every displayed coefficient, no interpolation necessary.
+
+## Single uniform polynomial domination
+For nonempty suffix coefficients, discard negative monomials, use Z′≤5−m,W′≤4−m,N(two ordered caps)≤W′Z′≤(4−m)(5−m). Keep P0 exact. Shift A=a−1,B=b−1 (these two letters denote nonnegative integers; not the B insertion count above), A+B≤2. Expanding gives upper polynomial
+736.5−10811A−11817B−11748.5A²−13577AB−8533B²−1808A³−4605A²B−2500.5AB²−917.5B³
+ +122B⁴+320AB³+66AB⁴+362.5A²B²+232.5A²B³+416.5A³B+303A³B²+252A⁴+172.5A⁴B+36A⁵.
+All positive terms beyond constant absorbed uniformly: B⁴≤4B², A⁴≤4A², A⁵≤8A². Since A,B≤2, AB≤1 from sum bound, the mixed positives total≤9500.5 AB (individual multipliers 1280,528,362.5,1860,1666,2424,1380). Hence positives ≤488B²+9500.5AB+1296A², strictly paid by negative coefficients. If A+B≥1 (true integer ranks), remaining constant and linear upper736.5−10811A−11817B<0. No per-cap sign scan.
+
+If A=B=0 (single structural early-block lengths both1, not a finite cap scan), exact suffix coefficients at a=b=1 are P0=−18214,Pz=1290,Pw=−462,Pzw=−246,Pwz=2184. Actual late W′≤2,Z′≤3, weak N(W′,Z′)≤5 by N exact formula. Thus F≤−18214+1290·3+2184·5=−3424<0, discarding negative terms. All allowed W/Z caps covered simultaneously.
+
+Thus low X high W/Z common cap branch strict, same a-restored original weight, no c0 donor duplicated (included in pf formula). Remaining my low X,W≥m,Z<m guard separate; 1755 low W,X<m separate; unequal C<D extra d slots separate. No historical count.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_low_XZ_high_W_strict_1437pj
+
+# Actual case2_3 Ky=0 common C=D=m, X≤Z<m≤W (1437pj)
+
+Author analytic candidate, independent audit pending. Same actual J, original a-weight, true C″ caps, exact rank insert formula 1437pf. X≥1, W≤4,Z≤5, m≥2, X≤Z<m≤W. d-initial pc/pd. Proves entire d-tail (c initial plus c tail) negative in this true branch. No reused c0 donor (included pf), no source count.
+
+Set a=X≥1,b=Z−X≥0,c=m−Z≥1, a+b+c=m≤4. Early positive slots split at actual X,Z,m into three blocks lengths a,b,c. x can enter only block1, z blocks1/2, w any. Both x,z cannot be late; only possible late suffix w. y initial. For each of five true base words, first prefix length n0 containing y and early-block mark counts k1,k2,k3, actual count product binom(a+k1−1,k1)binom(b+k2−1,k2)binom(c+k3−1,k3). If b=0 and k2>0 count zero (actual empty block), no corresponding mean needed; polynomial formula remains zero. B=m+k1+k2+k3; E P_v for r-th mark in block j is (sum earlier block lengths and earlier mark counts)+r(length_j+k_j)/(k_j+1), exactly ph weak-order rank identity. First mark P=0, late P=B. α,W0,U_x as pf. Substitute means into pf linear rank formula, multiply actual count, sum fixed short words and prefix counts, retaining empty and w late coefficients P0,Pw. This gives actual full signed sum F=P0(a,b,c)+Pw(a,b,c)(W−m). All other caps actual; no tail suffix count except W−m.
+
+For independent replay, symbolic short-word identity is sum over v∈{0123,0132,1023,1032,1302} (0=x,1=y,2=z,3=w), n0≥position(y)+1, k1+k2+k3≤4−n0, rejecting any x position ≥n0+k1 and z position ≥n0+k1+k2. Each factor above times
+ B[(2+n0)(B+1)(α−9)+W0(α−8)+11U_x]−33(2+n0)(B+1)P_x+24[(2+n0)(B+1)+W0]P_w.
+This directly produces exact polynomials, not empirical fits. To keep proof compact, following displayed polynomials give exact P0 and the positive-monomial part Pw+ (negative Pw monomials can only improve final bound since W−m≥0).
+
+P0 by power of a:
+a^0: −1712c−1073c²−140c³−2402b−3942bc−1332bc²−112bc³−2113b²−1722b²c−264b²c²−530b³−192b³c−40b⁴;
+a^1: −2624−4109c−1351.5c²−110.5c³−4420b−3601.5bc−537bc²+3bc³−1269b²−364.5b²c+36b²c²+62b³+63b³c+30b⁴;
+a^2: −2460−1909.5c−277.5c²+1.5c³−1770b−574.5bc+18bc²+9b²+85.5b²c+69b³;
+a^3: −656−205c+6c²−131b+30bc+51b²;
+a^4: −38+7.5c+15b;
+a^5: 3.
+
+Pw+ by power of a:
+a^0: 29c;
+a^1: 3.5c²+80.5bc+39bc²+77b²+78b²c+39b³;
+a^2: 35c+19.5c²+67.5bc+48b²;
+a^3: 22.5c+12b;
+a^4: 3.
+For checking the omitted terms of Pw, its negative part by a powers is:
+a^0: −20c²−54b−139bc−16bc²−119b²−32b²c−16b³;
+a^1: −76−94.5c−188b;
+a^2: −146−24b;
+a^3: −18.
+No hidden sign enumeration; these are symbolic expansions of the displayed fixed rank-binomial identity.
+
+Since W−m≤4−m, F≤P0+(4−a−b−c)Pw+. Shift A=a−1≥0,B′=b≥0,C′=c−1≥0, A+B′+C′≤2. For brevity write B,C for shifted B′,C′ in following polynomial only (not insertion count/cap). Exact expanded upper by powers of A:
+A^0:
+ −16423−13914.5C−3529.5C²−272C³−18470.5B−11996.5BC−2349BC²−148BC³−5344B²−2730B²C−345B²C²−653B³−246B³C−49B⁴.
+A^1:
+ −19886.5−12492C−2371.5C²−150C³−13261.5B−5805.5BC−789BC²−36BC³−1247B²−588B²C−81B²C²+51B³−54B³C−9B⁴.
+A^2:
+ −7275.5−3073.5C−400C²−18C³−2763B−852BC−108BC²−11B²−108B²C−18B³.
+A^3:
+ −1018−294C−36C²−155B−72BC−9B².
+A^4:
+ −44−18C.
+Every term nonpositive except +51AB³, paid directly by −1247AB² since B≤2 =>51AB³≤102AB². Thus common upper≤−16423 strictly for entire feasible continuous increment domain, no per-cap sign checks. Actual early budget a,c≥1 essential; b=0 legal and included. No c0 donor reused.
+
+Combining d-initial pc/pd yields whole actual Ky0,C=D=m,X≤Z<m≤W strict; with pi high WZ branch and ph high caps, completes author's assigned X<m≤W common-cap scope. 1755 handles X<m,W<m, plus earlier W<m,X≥m. 1411 extra d D>C. No historical grade.
+
+### w4_A1B5_1252_case2_3_y_zero_common_cd_double_low_multiblock_rank_strict_1755
+
+# Case2_3 common c/d cap: both X,W low; exact multiblock rank sign and reserve
+
+Author complete strict mathematical candidate. Actual Ky=0, C=Kd=Kc=m≥2, 1≤X=Kx<m, 1≤W=Kw<m, Z=Kz≥X, m≤4,Z≤5. X=0 separately closed by x-initial proof; W=0 separately closed. Fixed SAME original J=10Syx+11Sxc+8Scd+8Sdw+6Swz (S=3N−2Ztot), actual a restoration. Uses exact c0+d-tail/c-tail+d-tail common base rank formula 1437pf. This is only the d-tail joint class, d initial separate. No whole source official count until all OR and independent audit.
+
+## Actual block rank sum
+For each true base literal order xyzw, xywz, yxzw, yxwz, ywxz, take initial prefix length n containing y. The late suffix after m is empty or z only since x,w actual caps <m. Let k=4−n−length(suffix). For empty suffix use Z*=min(Z,m); sorted actual three caps X,W,Z*, followed by m, yield successive block lengths (1+a,u,v,h) with a,u,v,h≥0, s=a+u+v+h=m−1≤3. True ordered cases X≤W≤Z*, X≤Z*≤W, W≤X≤Z* (ties may use any compatible order). For suffix z only, Z>m, sort X,W and then m, giving lengths (1+a,u,1+h) with a,u,h≥0, k0=a+u+h=m−2≤2 (both X,W<m). Do not use a hypothetical z cap inside a late suffix.
+
+Distribute the k early tail marks, in their given literal order, among the successive blocks, say q_i≥0 with sum q_i=k, allowing a mark in block i only if its actual cap reaches the end of that block. This is exact because caps are actual cut endpoints. Let L_i be block lengths; count of weak words is M=∏_i binom(L_i+q_i−1,q_i). Zero length permits only q_i=0; algebraically the product for q_i>0 vanishes if L_i=0, so ties are handled without a separate argument. For a rank r within block i, actual number P of available c/d insertion positions preceding it has exact mean
+ P=Σ_{j<i}(L_j+q_j)+r(L_i+q_i)/(q_i+1).
+Indeed strict-subset transformation as in 1437ph makes unoccupied gaps exchangeable inside each actual block. Initial marks P=0, late marks P=B=m+k. No unequal weighting: original a weight already in fixed-base f below, which is linear in P_x,P_w, so multiplying mean by actual M is exact.
+
+For zero-based initial position p of x, let W0=(n+1)(n+4)/2, U=W0−3(p+1)(p+4)/2; if x tail, U=−2W0. Set α=10(1 if y<x else −2)+6(1 if w<z else −2). Then exact joint d-tail signed total per physical base is
+ f=B[(2+n)(B+1)(α−9)+W0(α−8)+11U]−33(2+n)(B+1)P_x+24[(2+n)(B+1)+W0]P_w.
+This comes from the two actual c flags with d tail, and no other donor can be reused. Joint per-suffix coefficient is Σ M f over the five words, all initial prefix lengths and allowed early-block compositions. This sum is a fixed short-word symbolic rank identity, not an evaluation over native cap profiles. Expand by binom(L+q−1,q)=L(L+1)...(L+q−1)/q! (q=0 unit). All formulas below can be reproduced directly by this sum. The actual late-z suffix count is N_z=(Z−m)_+.
+
+## Empty suffix F0: three symbolic order polynomials
+In each section F0=Σ_{d=0}^5 homogeneous degree d in a,u,v,h. These are identities, not a sign table; the sign follows in one universal inequality after these expansions.
+
+### XWZ sorted order (48 structural prefix/block terms)
+H0=−5775
+H1=−6150h−7100v−8708u−9649a
+H2=−906h^2−2507vh−1601v^2−6774uh−6069uv−3322u^2−6976.5ah−7613av−8293au−4626a^2
+H3=−39vh^2−78v^2h−39v^3−682uh^2−1561uvh−879uv^2−1921u^2h−1239u^2v−399u^3−654.5ah^2−1625.5avh−971av^2−4193auh−2351auv−1098au^2−2149.5a^2h−1996a^2v−2073a^2u−778a^3
+H4=−43uvh^2−86uv^2h−43uv^3−142u^2h^2−238u^2vh−96u^2v^2−152u^3h−63u^3v−10u^4+27avh^2+54av^2h+27av^3−236.5auh^2−90.5auvh+146auv^2−408.5au^2h+319au^2v+200au^3−113a^2h^2−104a^2vh+9a^2v^2−510a^2uh+216a^2uv+162a^2u^2−173.5a^3h−86a^3v−71a^3u−23a^4
+H5=+21auvh^2+42auv^2h+21auv^3−6au^2h^2+66au^2vh+72au^2v^2+24au^3h+81au^3v+30au^4+21a^2vh^2+42a^2v^2h+21a^2v^3+4.5a^2uh^2+115.5a^2uvh+111a^2uv^2+37.5a^2u^2h+159a^2u^2v+69a^2u^3+1.5a^3h^2+31.5a^3vh+30a^3v^2+18a^3uh+90a^3uv+51a^3u^2+4.5a^4h+12a^4v+15a^4u+3a^5
+
+### XZW sorted order (45 structural prefix/block terms)
+H0=−5775
+H1=−6150h−7928v−8708u−9649a
+H2=−906h^2−5138vh−2696v^2−6774uh−8088uv−3322u^2−6976.5ah−8513av−8293au−4626a^2
+H3=−501vh^2−750v^2h−249v^3−682uh^2−3625uvh−1851uv^2−1921u^2h−2001u^2v−399u^3−654.5ah^2−3755avh−1888.5av^2−4193auh−4660.5auv−1098au^2−2149.5a^2h−2479.5a^2v−2073a^2u−778a^3
+H4=−241uvh^2−350uv^2h−109uv^3−142u^2h^2−502u^2vh−228u^2v^2−152u^3h−129u^3v−10u^4−257.5avh^2−365av^2h−107.5av^3−236.5auh^2−1259.5auvh−501auv^2−408.5au^2h−193.5au^2v+200au^3−113a^2h^2−642.5a^2vh−259.5a^2v^2−510a^2uh−484.5a^2uv+162a^2u^2−173.5a^3h−175a^3v−71a^3u−23a^4
+H5=−33auvh^2−30auv^2h+3auv^3−6au^2h^2−6au^2vh+36au^2v^2+24au^3h+63au^3v+30au^4−16.5a^2vh^2−15a^2v^2h+1.5a^2v^3+4.5a^2uh^2−31.5a^2uvh+18a^2uv^2+37.5a^2u^2h+85.5a^2u^2v+69a^2u^3+1.5a^3h^2−10.5a^3vh+6a^3v^2+18a^3uh+30a^3uv+51a^3u^2+4.5a^4h+7.5a^4v+15a^4u+3a^5
+
+### WXZ sorted order (38 structural prefix/block terms)
+H0=−5775
+H1=−6150h−7100v−7911u−9649a
+H2=−906h^2−2507vh−1601v^2−2618.5uh−4765uv−2694u^2−6976.5ah−7613av−8466au−4626a^2
+H3=−39vh^2−78v^2h−39v^3−14.5uh^2−291.5uvh−277uv^2−179u^2h−914u^2v−335u^3−654.5ah^2−1625.5avh−971av^2−1710.5auh−3612auv−2030au^2−2149.5a^2h−1996a^2v−2233a^2u−778a^3
+H4=+49uvh^2+98uv^2h+49uv^3+24.5u^2h^2+31.5u^2vh+7u^2v^2+10.5u^3h−56u^3v−14u^4+27avh^2+54av^2h+27av^3+37.5auh^2−24.5auvh−62auv^2−26.5au^2h−516au^2v−185au^3−113a^2h^2−104a^2vh+9a^2v^2−114.5a^2uh−450a^2uv−255a^2u^2−173.5a^3h−86a^3v−107a^3u−23a^4
+H5=+21auvh^2+42auv^2h+21auv^3+10.5au^2h^2+13.5au^2vh+3au^2v^2+4.5au^3h−24au^3v−6au^4+21a^2vh^2+42a^2v^2h+21a^2v^3+21a^2uh^2+63a^2uvh+42a^2uv^2+31.5a^2u^2h−18a^2u^2v−6a^2u^3+1.5a^3h^2+31.5a^3vh+30a^3v^2+31.5a^3uh+18a^3uv+9a^3u^2+4.5a^4h+12a^4v+12a^4u+3a^5
+
+For all three orders the degree0 coefficient is −5775, H1≤−6150s, and H2,H3 are sums of nonpositive monomials. More explicitly, in each H4 every positive monomial is dominated by its corresponding term in 50(a+u+v+h)^4; the largest required coefficient ratio is 50 (200au^3). This follows directly by comparing the displayed positive terms with the multinomial expansion (pure, 3+1, 2+2, 2+1+1, 1+1+1+1 multiplicities 1,4,6,12,24). In H5 the respective termwise bound is 7(a+u+v+h)^5; largest normalized coefficient 69/10=6.9 (a²u³). Multiplicities for degree5 are 1,5,10,20,30,60 for possible partitions with at most four variables (including 2+1+1+1). Thus a single continuous inequality gives
+ F0≤−5775−6150s+50s^4+7s^5≤−5775−4233s,
+since s≤3 implies 50s^4+7s^5≤(1350+567)s=1917s. No actual cap state has been checked for its sign. This is a uniform homogeneous polynomial domination in the simplex s≤3.
+
+## Late-z suffix Fz: two symbolic order polynomials
+Only when Z>m, using block lengths (1+a,u,1+h), k0=m−2. Fz=Σ_{d=0}^4 H_d below. x,w both actual early/tail or initial, z beyond m; use the same rank identity. 
+
+### XW sorted order (11 structural prefix/block terms)
+H0=−950
+H1=−695h+705u−636.5a
+H2=−39h^2−197uh+682u^2−316.5ah+1842au+153.5a^2
+H3=−43uh^2+46u^2h+89u^3+27ah^2+382.5auh+727.5au^2+122a^2h+726a^2u+87.5a^3
+H4=+21auh^2+78au^2h+57au^3+21a^2h^2+106.5a^2uh+121.5a^2u^2+28.5a^3h+72a^3u+7.5a^4
+
+### WX sorted order (10 structural prefix/block terms)
+H0=−950
+H1=−695h−2146.5u−636.5a
+H2=−39h^2−262.5uh−735u^2−316.5ah−1901.5au+153.5a^2
+H3=+49uh^2−17.5u^2h−66.5u^3+27ah^2−99.5auh−489.5au^2+122a^2h−335.5a^2u+87.5a^3
+H4=+21auh^2−7.5au^2h−28.5au^3+21a^2h^2+21a^2uh−49.5a^2u^2+28.5a^3h−13.5a^3u+7.5a^4
+
+Direct multinomial comparison of positive monomials gives H1≤705 k0; H2≤921 k0²; H3≤243 k0³; H4≤21 k0⁴. In fact largest normalized coefficients over the two displayed polynomials are respectively 705,921,242.5,20.25 (u, au, au², a²u²). These constants are explicit coefficient dominations of the displayed analytic polynomials, not actual-state extrema. Since k0≤2,
+ Fz≤−950+705k0+921k0²+243k0³+21k0⁴≤3687k0.
+Actual N_z=Z−m≤5−m=3−k0. Thus N_z Fz≤3687 k0(3−k0)≤7374 for integer 0≤k0≤2; the last quadratic inequality is equivalent to (k0−1)(k0−2)≥0 at an integer. If k0=0 the bound is zero. No per-cap sign. If a continuous bound preferred, ≤33183/4=8295.75 also sufficient.
+
+## Full joint strict reserve
+The true signed d-tail aggregate, including c0 once and all c-tail once, is exactly F0+N_z Fz. If no late z, ≤−5775−4233s≤−10008. If late z and k0=0, also ≤−10008. If late z and k0≥1 then s=k0+1≥2, hence F0+N_zFz≤−14241+7374=−6867. Therefore uniform true negative reserve at least 6867 in this actual common double-low guard. This reserve may be combined with a separately proved extra-d upper bound on the **same base normalization** only; no assertion for unequal caps yet. All early/late word contributions use one original fixed price, no chart-dependent comparison selection, actual a retained. Strict analytic proof candidate pending independent audit.
+
+
+Independent audit: 1894 complete genuine tie φ and common column expression match, tight t4,Z5,W4 endpoint −12. The pf exact five base-word rank sum and early-binomial expansion reproduce every pg/ph coefficient and all five pg short-word rows. The two-block rank polynomials for low W and low X/highWZ were independently reconstructed coefficient for coefficient (low W 28/10/2 terms, low X 37/11/8/3/3). For low XZ high W, exact three-block P0 and Pw reconstruct (45 and 8 terms); after the stated shift the only positive monomial is +51AB³, constant −16423, paid by −1247AB². For double-low, independent multiblock reconstruction gives the same three empty-suffix term counts (48/45/38) and two z-suffix counts (11/10); separate mathematical audit verifies all coefficient polynomials and the stated homogeneous multinomial bound, reserve ≥6867. No native-profile sign scans used or whole-source credit inferred.
