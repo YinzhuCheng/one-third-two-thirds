@@ -5603,3 +5603,38 @@ where c_g(T)=|I_g∩∩_{t∈T}K_t| actual common overlap count. This follows wo
 But true legal windows K_t are contiguous original-slot intervals! Their intersection for any nonempty T equals intersection of at most TWO member intervals: one with maximal left endpoint and one with minimal right endpoint (may same; empty interval handled). Thus it suffices and is necessary to check the stated actual pooled length dominance for each single type and each pair of true exception types. This is a structural overlap test by genuine interval extremes, not enumerating subsets/assignments or cap profiles. It permits credit pooled across both sides of g, or other disjoint modules, even when no single h satisfies componentwise overlap dominance. Mere pooled singleton totals do not suffice for heterogeneous supports in general: a common g cell allowing types1 AND2 creates mixed coefficient absent if credit cells allow only one each. Pair intersection guard exactly records this true overlap debt.
 
 All comparisons and module scores refer to same fixed actual exterior E and same original fixed pair directions; any use across original retained words requires the guard in each true fiber or compatible actual weighted proof. Coefficients extract actual named type counts and ∏k_t! original orders as1901. No fake independent slots, no source count or arbitrary crossing theorem.
+
+---
+
+### 1906 — pooled true interval-support Hall from pair overlaps; credit modules may have many residual labels
+
+Strengthens1905: the genuine pooled singleton/pair intersection guards actually yield an injection of original support cells, because all true exception windows are contiguous. This permits many residual names in CREDIT modules (not just m=1 as1905) by exact positive-kernel factorization. Freeze the same actual retained word, disjoint residual common-window modules, actual exceptional legal intervals K_t and fixed score. Let positive module g occupy contiguous slot interval I_g of size a. Credit modules H are genuinely disjoint from g and each other; their union S lies on either side of g (possibly gaps). Assume for every single actual exception type and every pair (including equal)
+|S∩K_t∩K_u| ≥ |I_g∩K_t∩K_u|.
+These are actual cardinalities of true interval intersections, no historical support profiles. Ignore types with zero g overlap for matching (they may enrich credits).
+
+#### Exact actual pooled cell injection (interval Hall theorem)
+For any g-supported type t, singleton guard implies it reaches at least one actual credit cell. Split S into left/right pools relative g; write l_t,r_t numbers of allowed cells there. Because K_t contiguous and meets g, its allowed cells in a given side pool, ordered by distance toward g, are a prefix of nearest l_t or r_t cells respectively (gaps in pool irrelevant). If reaches only left pool, restriction to g is a prefix of length c_t; if only right, suffix; if reaches both, entire g interval (since interval spans it). Split types into L-only, R-only, B-both.
+
+If t L-only and u R-only, actual pooled intersection zero, so pair guard implies their support windows do not overlap within g. Let p=max g-prefix length among L-only types (0 absent), q=max g-suffix length among R-only (0 absent). Then p+q≤a. Every g cell in first p can contain L-only and B-both types, no R-only; similarly last q. Remaining cells contain all B-both types or are unsupported if B empty.
+
+Match first p g cells (in increasing offset j from left) to j-th nearest genuine left pool cell. Existence: L-only type attaining p has l_t≥p by singleton guard. Every L-only type t covering this g offset has c_t≥j, hence l_t≥j, so target supports it. Every B-both type u has l_u≥p: pair with L-only type attaining p gives common left pool count min(l_u,l_t)≥p (g intersection length p, no right count for that L-only). Thus target supports all B-both as well. Mirror last q g cells to q nearest right pool cells.
+
+If B-both nonempty, remaining a−p−q g cells all support exactly those types. Number of left pool cells supporting all of B is min_{t∈B}l_t; similarly right min r. Choose t_L attaining minimum l, t_R attaining minimum r. Pair (or singleton if same) guard says min l+min r≥a, because their intersection covers entire g and both side pool support sets nested by nearest-cell prefixes. After removing the p and q already matched cells, at least a−p−q unused pooled cells still support all B. Match remaining g cells to any distinct such cells. If B empty they have empty support and need no match. Hence every genuinely supported g cell is injected into a distinct actual credit pool cell with superset type support. Each step follows true interval geometry/extreme endpoints, no assignment matching enumeration. Converse immediate: such support-preserving injection implies pooled intersection cardinality dominance for every type subset, hence singles/pairs.
+
+#### Pooled coefficient donor with arbitrary credit residual multiplicity
+Use exact1901 factors. Positive module g now has m_g=1 residual label, so K_g=P_g, L_g=D P_g. Credit modules h∈H may have arbitrary m_h≥1, with a_h≤a_g. Partition matched g cells by which credit module contains their matched cell; let P_{g,h} product of their actual support factors, so ∏_h P_{g,h}=P_g (unsupported cells contribute1). True injection gives
+P_h=P_{g,h}Q_h, Q_h≥0 coefficient-wise,
+via each matched support quotient1903 and unmatched positive factors. For any such P=P_{g,h}, D log P=Σ actual s/(1−s)≥0 (formal series). Applying any factor (c+D) with c>0 to P R yields exactly
+(c+D)(P R)=P[(c+D log P)R+D R].
+If R coefficientwise≥0, new quotient remains≥0. Iterating actual residual factor K_h=(a_h+1+D)^{↑(m_h−1)}P_h therefore gives K_h=P_{g,h}V_h, V_h≥0. Hence ∏_h K_h=P_g V, V=∏V_h≥0, and
+K_g·D(∏ K_h)−L_g∏K_h=P_g² D V≥0.
+This is coefficient-wise, without degree cutoff condition on total exceptional k or m_h.
+
+To translate to local normalized weighted score increments: F_i=a_i K_i+L_i as1902. Expand
+Σ_{h∈H} L_h F_g∏_{l∈H,l≠h}F_l − L_g∏_{h∈H}F_h.
+Its singleton-h terms and negative empty term equal
+(∏_h a_h)[a_g K_g Σ_h (L_h/a_h)∏_{l≠h}K_l − L_g∏_h K_h]
+≥(∏a_h)[K_g D(∏K_h)−L_g∏K_h]≥0
+because a_h≤a_g. All higher subset terms from expansion are nonnegative: as1905, a_g K_g multiples with |S| and L_g multiples |S|−1 for nonempty sets. Thus actual pooled credit dominates g coefficient-wise even if credit residual counts m_h differ/arbitrarily larger, provided g has one residual label.
+
+With actual supported influence upper d_g≥0 and credit supported influences≤−d_h with d_h≥d_g each, this pays g's fixed score debt for all actual named exceptional multiplicities as1903/05. Fractional credit budgets allowed while preserving every original weight. Base score and other modules handled exactly as before. Pair-overlap test sufficient for the true support injection above, so no exceptional assignment or support subset enumeration. This is a genuine structural support/interval theorem: larger credit multiplicities automatically help transform their actual occupancy kernels. Does not claim result for m_g>1 positive modules without extra conditions, arbitrary crossing supports, or any historical D9 count.
