@@ -6481,3 +6481,53 @@ For example D9 Q out-fork b=3 has d≤4; if d=4 and a≤1, this genuinely nonord
 
 
 Independent audit: the raw Gamma normalization cancels only at equal homogeneous total degree. The nonordinal formula averages over the uniform base L extension law before the genuine t-weight, and the remaining lower-slot constraints form an increasing event under the associated uniform lattice law. The fixed-rank conclusions follow from the original aggregate probability, not a wordwise choice. No source count.
+
+
+---
+
+# 1205lo — exact early-u comparison debts and lower-tail / upper-leaf compensation
+
+This gives a true complementary fixed-price theorem in the empty unique-cross soft out-fork model without any private-minimum, omission intersection, lower-chain or ordinal assumption. The key new parameter is the genuine base mean lower omitted suffix μ, not the count of all lower omissions. It proves a balanced pair when μ≥1 and both actual leaf omission counts≤4, including the previously resistant common-only κ1 family under this lower-tail guard.
+
+## 1. Exact general early-u debt identities
+
+Keep the actual empty-side model D(i)=L,D(j)=L∪{e},U(j)=T,U(i)=T∪{u},e∥u; Q all b remaining names incomparable i,j, above all L, below u, incomparable e. Q arbitrary internally. D_e=D(e)⊆L is a true ideal. On a genuine L word, let t_L be #L labels after its latest D_e predecessor (if empty all L, if latest is last zero); these are truly omitted by e. Define the uniform BASE mean μ=E_L t_L over true L linear extensions. For each fixed true T word and genuine gap law, translate l=max L to zero, W first T coordinate (terminal1 if T empty). D0 true latest e predecessor to l consists of t_L actual unit gaps disjoint from all right-side gaps. Its raw mean is t_L. True left e,j component volume W D0+W²/2. The right component i,u,Q volume V_R is determined solely by W,later T gaps, internal Q/support, after translating l, and is independent of L word/earlier L angles. Thus after genuine sum over all L words, the two positive left terms use expected D0=μ and coefficient1/2 for W². All full volume factors retained; same overall homogeneous degree and same total exterior gap count give a common positive normalization. We can work per true T word with this genuine global scalar μ, since the base L-word weights were explicitly integrated, not equated to the full weighted law.
+
+Write A=E[W V_R], B=E[W² V_R] for this T word. Split actual right volume at real u≤W vs u>W into V_E,V_L, A_E=E[W V_E], B_E similarly. When u≤W, every genuine Q T cap is at least W, hence u before them all. True Q region is exactly its internal order polytope in [0,u], volume c_Q u^b, c_Q=e(Q)/b!, and i independently has length u. Restoring u from0 toW yields
+ V_E=c_Q W^(b+2)/(b+2).
+Put n=b+2. Conditional on early-u true volume, v=u/W has density n v^(n−1) independently of exterior gaps and normalized true Q positions. Hence A_E=c_Q (n+1)!/n constant across all genuine T words and B_E=(n+2)A_E. On late-u, actual i length is W and v=1; all true Q supports still retained in V_L.
+
+Let D be the original total raw full volume, and for any directed comparison x<y let N_xy be signed raw numerator for skew 2Pr(x<y)−1. Its debt is D−3N_xy, positive iff skew≤1/3 (equivalently probability≤2/3). Conditional on the real u and exterior coordinates, in the left e-before-l rectangular branch e<i always, j uniform [0,W], i uniform [0,vW]. Thus P(i<j)=1−v/2. In the true active e>l triangular branch e<j in [0,W], marginal j density2j/W², marginal e density2(W−e)/W². Hence P(i<j)=1−v²/3, P(e<i)=v−v²/3. These are exact original conditional comparisons, independent of Q given u/exterior and the indicated e,j branch.
+
+For a probability p, debt per volume is 4−6p. In the e-before-l branch, i→j debt factor is −2+3v, whose early-u mean (n−2)/(n+1) and late-u value1. In active branch i→j debt factor −2+2v², early mean −4/(n+2), late0. For e→i, early-e debt factor −2 everywhere; active debt factor 4−6v+2v², early mean 2(n+4)/[(n+1)(n+2)], late0. Multiplying exactly by μ W and W²/2 and averaging gives the two exact original T-word debts
+ D−3N_ij = μ(A−3A_E/(b+3))−2A_E,
+ D−3N_ei = −2μ A +[(b+6)/(b+3)]A_E.
+For Q out-fork b=3, e(Q)=2, c_Q=1/3, so A_E=48 and these become
+ D−3N_ij=μ(A−24)−96,      D−3N_ei=−2μ A+72.          (1)
+These identities alone do not eliminate the true graph; for example no balance requires globally μ·mean_T A>36 and μ(mean_T A−24)<96 (e→i forced by one-exclusive-support rotation and i→j forced by actual interval dominance). They are exact potential complementary fixed-price tools, not a claim that the mean lower tail is automatically large.
+
+## 2. Whole out-fork with leaf omission counts≤4 and μ≥1
+
+Now Q exactly q0<r,q0<s,r∥s, and each leaf omits at most four genuine T labels. Suppose no balanced pair. The actual i,j conditional windows given all other coordinates are [l,min(u,t)] and [max(l,e),t], respectively, with t the first T coordinate. The first endpoints and the last endpoints of i's window are no later than j's; i,j incomparable and conditionally independent uniforms. Therefore Pr(i<j)≥1/2 globally, so no balance forces the FIXED strong i→j. It also forces a fixed strong leaf direction, say r→s (otherwise reverse relabel once, globally). Seek the same weighted debt for every true exterior word: leaf debt +2(i→j debt). If these fixed strong directions held both debts' full sums would be strictly negative, so a uniform nonnegative upper-weight contradiction suffices.
+
+For each genuine T word put S physical gaps through shorter leaf T cap, h further gaps through longer cap. The physical later cap can vary by word; use the ABSOLUTE leaf signed numerator magnitude to give a lower bound on the fixed named signed debt. The longer leaf omits at least S+h−1 T names, so S+h≤5. For S=1, root q0 true cap equals W because shorter leaf supports the first T name or both terminal, and q0 is its predecessor. Write J actual h gaps to longer cap and K k further actual gaps to u cap (u's support subset both leaves, so cap no earlier). The exact integration of u over its early/equal and later cap segments, as in lf, yields
+ Den=W⁵/15+W⁴(J+K)/3+W³(J²/4+JK/2),
+ Num_abs=W³(J²/4+JK/2).
+These are true right volume and magnitude numerator before multiplying left terms. They hold also h=0 (no leaf skew), K=0 terminal cap. Under raw W~Gamma1,J~Gamma h,K~Gamma k (disjoint genuine gap blocks, zero-shape absent), write A=E W Den, A_N=E W Num_abs, B=E W² Den,B_N=E W² Num_abs. Then exact
+ A−A_N=48+40(h+k),
+ B−3B_N=120[14/5+2(h+k)−h(h+1)/2−hk].
+The lower bound on actual fixed leaf debt is μ(A−3A_N)+(B−3B_N)/2. Adding 2 of the first exact debt (1) gives
+ μ[3(A−A_N)−48]+(B−3B_N)/2−192.
+The coefficient of μ equals96+120(h+k)>0. Using μ≥1 produces
+ ≥72+240(h+k)−30h(h+1)−60hk
+ =72+30h(7−h)+(240−60h)k >0 for 0≤h≤4.
+Thus the exact joint fixed price closes EVERY true S1 word, including those whose leaf pair alone was unbalanced (h4), without choosing different pairs or ignoring any conditional direction.
+
+For S≥2, the actual leaf magnitude debt itself is nonnegative: h≤1 or h≤2 use le, and S2,h3 is the exact true rank guard li §1. These exhaust S+h≤5, S≥2. Also the exact i→j debt (1) is strictly positive under μ≥1, because A≥124 uniformly on such true words. Here is the actual domain lower bound for A: let G be the second physical unit gap after l, so first T coordinate W and second A0=W+G (if second is a terminal sentinel, same angular block). Both true leaf caps and actual u cap are at least A0, and q0 cap at least W, with i cap W. Restrict the real coordinate region to both leaf caps and u cap A0, root cap W. This genuine subset retains all right internal comparisons and satisfies all real upper constraints, so its volume is a pointwise lower bound. Integrating real u,q0,leaves and i in this subset gives
+ V_min = W⁵/15 + W⁴G/3 + W³G²/2 + W²G³/3.
+For u≤W gives first term; for W<u≤A0 both leaf caps are u and q0 cap W, integrate W∫_0^W(u−q)² dq to get the three remaining terms. W,G are independent actual unit gaps, so E[W V_min]=48+40+24+12=124. Hence actual i→j debt ≥100μ−96>0. Both actual debts suffice for the same fixed price here; no pair is selected by word.
+
+Every true T word thus has positive lower bound on the SAME fixed leaf signed debt plus twice i→j signed debt. Summing the original volumes contradicts the full fixed strong orientations. Therefore a balanced pair exists. This theorem does not assert it is always the leaf pair; 1205ll shows why that would be false. The μ≥1 condition holds whenever true L_e<F ordinal and at least one F omission, but also may hold for genuinely nonordinal lower support; no F-chain assumption. It is not claimed automatic from D9. No source count or whole empty-side assertion.
+
+
+Independent audit: the early-u power law has moments E v=n/(n+1), E v²=n/(n+2); substituting both gives the recorded debt identities. The S=1 ordinary Gamma factorial moments agree with the exact debt combination; the coefficient of μ is strictly positive. For S≥2 the restricted genuine right domain has A≥48+40+24+12=124, and the prior le/li actual rank inequalities retain both true left powers. Thus the SAME two fixed-direction debts are combined over all real words. This is a conditional balanced-pair existence theorem, not an assertion that the leaf pair alone balances. No source count.
