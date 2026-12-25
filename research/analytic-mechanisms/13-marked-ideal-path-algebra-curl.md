@@ -6673,3 +6673,52 @@ Without actual chain A or this genuine module property, the rank formula may not
 
 
 Independent audit: each actual preterminal legal gap for e contributes the same raw factor A because it is independent of the genuine right law, and terminal contributes B/2. In the singleton omission case the m+1 true f insertion slots yield exactly one f-terminal order, so μ=1/(η+1), while the actual original lower word law still carries the terminal bonus. The exact rank comparison denominator η+1+2/R and its threshold η≥5/6 check. The ordinal module alternative holds only for actual common outside supports. Neither theorem asserts the lower-gap case for all outforks. No source count.
+
+
+---
+
+# 1205ls — sharper fixed upper price and low-tail necessary moment complement
+
+Same actual D9 empty unique-cross out-fork Q={q0,r,s}, true lower BASE suffix mean μ as ln, and exact same original early-u debt formulas from lo. This note improves the full out-fork (all actual leaf omissions≤5 by D9) high-tail sufficient threshold from μ≥2/3 to μ≥61/100. It also improves the special singleton-lower-omission, actual secondary omitted-chain low-tail closure from μ≤6/11 to μ≤4/7. These two thresholds still do not meet.
+
+## 1. Fixed price coefficient 29/12
+
+If no balanced pair, actual i→j is strong by true independent interval endpoint dominance as proved in lo. Fix whichever NAMED leaf direction is strong globally; the proof treats its debt using the wordwise absolute magnitude as a lower bound, never choosing a local favorable comparison. The common fixed nonnegative weighted comparison debt is
+ leaf debt + (29/12)(i→j debt).
+On every true T word the latter debt is μ(A−24)−96 from lo, A=E W V_R retaining all actual right support/volume, original global μ from genuine base L averaging.
+
+For S=1, all true h,k with h≤5 (D9 leaf omission≤5) and h+k≤7 (u omitted prefix plus incomparable e,j) have exact right volume from lf and lo. Put N_*=h(h+1)/4+hk/2. The combined lower debt is
+ μ[106+(410/3)(h+k)+10N_*]−64+120(h+k)−120N_*.
+Its μ coefficient positive; set μ=61/100. This becomes
+ 33/50+(6101/30)(h+k)−(1139/10)N_*.
+For 0≤h≤3 the coefficient of k is (6101/30)−(1139/20)h>0, and at k=0 the expression is 33/50+h[(6101/30)−(1139/40)(h+1)]>0. For h=4 the k coefficient is negative, worst k=3 (still strictly positive by direct substitution: 171+49/150); for h=5 worst k=2 gives exactly 143/300>0. These are true affine-tail interval endpoints and explicit scalar formulas, not native profile checks. Thus all first-cap words are closed.
+
+For S≥2,h≥1 in the previously good leaf-rank cases, actual leaf debt≥0, and genuine right volume lower A≥218 proved in lo §3 gives positive i→j debt already at μ≥1/2. For h=0 leaf signed numerator is zero, D≥A(μ+3/2) from true R=B/A≥3. Lower A≥124 from true cap subset (lo) gives
+ D+(29/12)D_ij ≥ A[(41/12)μ+3/2]−58μ−232
+                ≥124[(41/12)μ+3/2]−58μ−232>0 at μ≥61/100.
+For new S2,h4 and S3,h3 ranks, use lp's exact genuine u/root moments. S3,h3 leaf debt positive and A≥218. S2,h4 has A≥608, first leaf moment≥−112, second≥36; the combined lower bound is at least
+ μ[−112+(29/12)(608−24)]+18−232>0 at μ≥61/100.
+Since S+h≤6 every real word falls in a covered rank. Hence the entire actual D9 out-fork has a balanced pair whenever μ≥61/100, with unrestricted actual leaf supports (their individual ≤5 automatically from Δ9). This improves lp's threshold, no assertion for arbitrary smaller μ.
+
+## 2. Global early-u necessary ratio in a hypothetical no-balance out-fork
+
+Let Ā,B̄ be the true right moments averaged over the complete genuine T words, and R=B̄/Ā. Their uniform BASE averaging is valid because earlier L word factors were integrated exactly (lo) and true total moments retain all actual masses; equivalently use ratio of sums. The actual early-u term for each true T word is A_E=48, B_E=7*48, as in lo. Put ρ=48/Ā, actual fraction for the A moment, not for a separately normalized probability of arbitrary words. On the remaining genuine late-u term V_L, polynomial coefficients are nonnegative by actual right gap assignments with u late, and every monomial still contains W at least once since i is forced at or before the true first T cap. Therefore B_L≥3 A_L termwise. So
+ R≥3+4ρ.
+No balance forces the fixed i→j strong as above. The original i→j debt μ(Ā−24)−96<0 then gives
+ ρ > μ/(2+μ/2).
+Consequently
+ R > (12+11μ)/(4+μ).                                 (1)
+This is a true global necessary condition in no balance, not a wordwise inference from a cap ranking.
+
+## 3. Singleton omission and actual secondary chain: sharpened low μ
+
+Now assume F=L\D(e)={f}, and A'=L_e\D(f) is a genuine chain (notation/law in lr), with η=E_{base L_e} m=1/μ−1. The previous theorem lr covers μ≤6/11. For the extra interval 6/11<μ≤4/7, η lies in [3/4,5/6), in particular the chain A' nonempty and its actual final label a_* exists. The exact full probability
+ Pr(f<a_*)=η/(η+1+2/R)
+is strictly below2/3 (η<1), and in no-balance therefore strictly below1/3. Rearranging implies η<1/2+1/R, equivalently
+ R < 2μ/(2−3μ),                                      (2)
+because μ≤4/7<2/3. But at μ≤4/7, the lower bound in (1) is at least the upper in (2): clearing positive denominators gives 24−22μ−35μ²≥0 (positive root exactly4/7). Strict inequalities contradict each other. Thus this actual d1 secondary-chain guard has a balanced pair whenever μ≤4/7, improving lr without assuming ordinal support at either lower layer. The earlier low interval is still supplied by lr; (2) was only needed on the extra interval where the endpoint necessarily lies below2/3.
+
+Together with §1, the d1 genuine secondary-chain D9 out-fork is closed on μ≤4/7 or μ≥61/100, leaving the explicit intermediate interval (4/7,61/100) open unless other actual guards apply. For leaf omission count≤4, lo at μ≥1/2 already overlaps the earlier lr guarantee and gives whole μ coverage under that same true d1 chain guard. No unsupported full Q/empty-side theorem or source count.
+
+
+Independent audit: the first-cap h=4,k=3 and h=5,k=2 positive endpoint values are 171+49/150 and 143/300. The actual fixed early-u debt under no balance gives ρ>2μ/(4+μ), hence the stated strict R lower bound; the singleton rank probability yields the opposite strict R bound and clearing positive denominators gives 24−22μ−35μ²≥0 through μ=4/7. Both are full original law bounds. The gap remains, no grade.
