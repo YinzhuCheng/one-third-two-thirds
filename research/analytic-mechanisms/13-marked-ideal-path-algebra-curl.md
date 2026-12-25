@@ -170,3 +170,9 @@ E_{true}[k\mid\text{固定类内词及neutral位置}]\ge(n+1)[u/(n_U+1)-d/(n_L+1
 E_{true}k\ge\sum_{p=0}^n\ell_p\sum_{h\ge\max(d,p-u+1)}\frac{\binom{n_L}h\binom{n_U}{p-h}}{\binom np}.
 \]
 只取合法指标；共同核非空事件亦递增。两类均空时全窗半平衡。应用前文固定比较的真实交叠比 t=k/(k+q+g) 可用分母统一上界 N+m−2 下界 E t≥E k/(N+m−2)（或真度预算改良）；**不可**声称比 t 自身单调，促进某 lower 可能只增并窗不增交窗。真实各条件层须按原真实恢复权平均或采用统一下界。此为真实支持图估算，不自动闭合原结构，无新计数。
+
+## 嵌套真实前驱理想：逆序恢复积与相邻真比较
+
+实际 R 有 n 名，真实固定 LE π，共坐标区间 [0,T]。恢复互不比 x_j（j=1…k），实际前驱 $I_1\subseteq\cdots\subseteq I_k$ 为 R 的下理想，所有真上界共同 T，无额外未计约束。设 $r_j$ 为 $I_j$ 最后秩（空0），$d_j=n+1-r_j,d_0=n+1$。真 nested tail lengths $L_j=T-Z_{r_j}$ 的 ratios $B_j=L_j/L_{j-1}$ 独立基础 Beta$(d_j,d_{j-1}-d_j)$，ties=1。真实恢复量 $\prod L_j=T^k\prod B_j^{k-j+1}$，于是
+$$V_\pi(T)=\frac{T^{n+k}}{n!}\prod_{j=1}^k\frac{(d_j)_{k-j+1}}{(d_{j-1})_{k-j+1}}=\frac{T^{n+k}}{(n+k)!}\prod_{j=1}^k(n+k+1-r_j-j).$$
+第二式也是直接真逆序恢复：从 j=k 降至1，更严理想已恢复的点全在 $I_j$ 后，每次真实 legal gaps 恰 $n+k+1-r_j-j$，与具体位置无关，完整 LE 唯一可恢复。故阶乘消去非经验。偏置后的真实独立 ratios 形状 $d_j+k-j+1,d_{j-1}-d_j$，相邻固定 wider mark x_i 与 narrower x_(i+1) 的条件平均斜差恰 $(r_{i+1}-r_i)/(n+1-r_i+k-i)$（同上端的条件差 $1-L_{i+1}/L_i$）。若每真 π 满足 $3(r_{i+1}-r_i)\le n+1-r_i+k-i$，同对全局平衡；相邻实际秩即充分。外词按真实 V_π 加权，不按均匀 π，额外外层权需要另守卫。不根据词重选 pair，不改原等级。
