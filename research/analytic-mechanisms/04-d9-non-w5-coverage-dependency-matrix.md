@@ -1580,3 +1580,220 @@ D on [1,W]: all coefficients affine or convex ramps, negative min(D,h) term conv
 Fix actual z physical r≥2 <=5 and retain real marker in exterior. Actual split adds one gap at r, so y cap M=Y+[r≤Y]≤7,d cap E=D+[r≤D]≤7,w cap N=W+1≤8 (Z≤W); w after z requires gap≥r+1. Original d/y/w order at same retained hole retained; true gaps are shifted, not a reduced cap rescan. For y gap j, w count ℓ_j=N−max(j,r+1)+1, ℓ=N−r, v=(min(E,N)−r)_+≤ℓ. For y initial,d initial coefficient −177, d late,y initial −39 with extra true d/w ties v. y late, d initial −8; d-before-y count (min(E,j)−1)ℓ_j, y-before-d (E−j+1)_+ℓ_j+(min(E,N)−max(j,r+1)+1)_+; actual coefficients +25/−5. Exact G_r matches.
 For j<=E, raw coefficient 25E+22−30j; beyond E it is negative. Drop only negative terms, use ℓ_j≤ℓ and extend j to7. Coefficient A(E) on ℓ convex by positive ramps, endpoints E1=−177,E7=−26, so A≤−26. The other −39v persists; ℓ≥v yields −65v. Tie extras bounded by r v+v(v−1)/2, since j2..r+1 gives r copies of v and later a descending sequence. Thus G_r≤−65v+25[rv+v(v−1)/2]. v∈[0,7−r], convex => endpoint max; at upper endpoint 97.5v−12.5v²<=190.125<191. At most four actual late z slots2..5 each debt<191; actual z1 always mandatory and pays at least892, no reuse across different c or exterior fibers. This exactly closes all c1. 
 No omitted actual order, no conditional replacement of original comparisons, nonuniform a weights preserved. This is the complementary c=1 strict proof.
+
+
+## Tag19 original 1314 selected slot2 — complete fixed-price analytic replacement
+
+Actual B names x=0,y=1,v=4,z=2,u=3 satisfy x<v, x,y<z<u. Original fixed strong path x→y→c→v→z→u; c is the actual zero C-min. The original five-term score was 3Sa0+6S01+4S42+6S1c+5Sc4. The replacement uses the same fixed positive directions J=3Sxy+2Svz+3Syc+3Scv, retaining every original C′ name (optional real spectator and descendants), all actual selected c slots, and the true a restoration multiplicity. This is not an assertion that the two numeric scores are identical. Exact original group scope: 34 ordinary (part0=33, part1=1; Hsplit21/direct2/Hbern11) plus two separate m2 nested literals 2_054123 (merge j0) and 2_504123 (j1); 84 literal chart/base memberships equal the 42 genuinely legal physical order types times two bases, no missing, extra or duplicate. Distinct from previously accepted slots0,1,4,5 (36 each). Net +36 original controls, total **180/220 (81.82%)**. Slot3 remains 39 ordinary plus one literal nested 2_045123 =40. No source-parent or physical-poset count inferred.
+
+### Part I. Actual x late: exact common counting formula and true fixed-column donors
+
+Actual B x=0,y=1,v=4,z=2,u=3, true x<v, x,y<z<u. Original x→y→c→v→z→u, c genuine zero Cmin. Keep actual full C′ exterior incl optional spectator and descendants. Actual physical caps in this exterior X≤7,Y≤6,V≤5,Z,U≤7,C≤5, with X≤V≤5, Y≤Z≤U, X≤Z, V actual leaf. No first-cap guard needed. Fixed alternative J=3S_xy+2S_vz+3S_yc+3S_cv uses actual original strong comparisons only.
+
+Fix true x physical h≥2, and actual v,z,u physical slots j,k,l, all ≥h, z≤u, literal orders vzu / zvu / zuv. Delete c,y,a. In retained post-b word x rank r=h (first retained B); v rank s, z rank t. True y gap cap B=min(actual shifted y deadline,t), c gap cap K actual shifted deadline. These are exact integer positions after retained marks. Restore y,c independently in prefix gaps; when tied both genuine orders. N=BK+min(B,K) total. Let m=min(B,K), M=min(K,s). Count L=#x<y=K(B−r)_++(m−r)_+; H=#y<c=m(K+1)−m(m+1)/2; Q=#c<v=B M+min(B,M). a restoration count 2+1 iff y initial and before c (x/v/z/u all late); precisely K such orders (y gap1,c any, tie y<c one), of which M have c<v. On that extra unit weight, S_xy=−2,S_yc=1, Svz fixed, Scv as stated. Consequently exact raw score
+F(B,K,r,s,ε)=18(L+H+Q)+(4ε−36)N+9M+(2ε−9)K, ε=+1 if v<z,−2 otherwise.
+No cap equal to any retained marker rank (upward cutoff includes either every true mark in a physical gap or none). In v-first source s=j+1, r=h, hence K∉{r,s} (also all other retained ranks). This gap exclusion is substantial.
+
+
+If z before v, B≤6 by true leaf cap≤5. Branch formulas for (L+H)/N bound≤4/3: B≤r or K≤r gives≤1; r<B≤K gives 2−r/B−(B+1)/(2(K+1))≤79/60; r<K<B gives 1+(K+1)/(B+1)(1/2−r/K)≤1.1. Hence strict F≤−2N−4K. No local pair selection.
+When Y<h, B≤r−1 constant across z moves, L0; v-first actual cut excludes K=s (physical cutoff cannot split retained mark). For K≤s−1, F_s=(4B+2)K−9B²−5B if B≤K, else K(9K−14B−3)<0. K≤5 so B≥3 nonpositive. For K>s decreasing slope and actual skip K=s yields no larger max. Genuine donor z=h before v retains fixed v,u and shifts K_d≥K_s. For B1 debt≤(8−m)(6m−14)_+ with m=min(K_d,vphys), strictly below reserve12m+8 by discriminant −6m²+50m−120<0; B2 positive only m5, ≤12 debt; other B nonpositive. Distinct columns and opposite literal order, all same real cap/exterior.
+For h≥3,Y≥h, true B≥h+1. v-first C<h negative by derived F_s=K(4B−18h+9K−3). C≥h implies K≥h+1 and K≠p=vphys+1. K≤p−1, F increasing B under both B≤K and B≥K branches; endpoint B8. If K≥p+1, K≥B slopes 4B−18h−7<0 reduce to K=p+1 or B. For B≥K use quadratic convex in K, K endpoints p+1/B; at B=K expression decreasing B≥p+1. At K=p+1 in B≤K branch, consecutive B differences positive (for B=p→p+1, 4p−10>0; earlier larger), and B≥K slope4p−14>0. Thus true scalar caps as author's h3/v4 62,h3/v5 167,h4/v5 28, other v columns nonpositive. This is only fixed h/v rank boundaries of explicit shared quadratic (h≤5,v≤5 due leaf cap), not profile coefficients. Mandatory true z=h before v donor B=h+1,K_d≥h+2 gives F≤(18−8B)(K_d+1)−9B(B+1)−4K_d. h3 reserve≥284, v4 ≤248 own, v5≤501 paid own+distinct spare v3 (v3 v-first nonpositive and real v3/u fixed legal); h4 debt≤84 paid own. No reuse.
+h2,Y≥2: C1 source≤2 per z≤6, actual donor B3,K1 F−72. C≥2, v2 all nonpositive by direct p3 branch, spare only used in one case below. For j=vphys≥3, C≥j, give unified analytic replacement of the author low-rank debt table: p=j+1, F_s maximum at B8,K=p+1 by same quadratic/decreasing K and consecutive-B monotonicity as above (last difference4p−10>0). Exact source upper 9j²+47j−149. Genuine early donors z=2..j have s=j+2,K_d≥j+3,B_d∈[3,j+1]; F_d decreases in K_d and at K=j+3 gives −9B²+(10j+13)B−40j−165≤−(10j+207), since difference from B3=(B−3)(10j−14−9B)≤0 at integer B≥4,j≤5. Thus total reserve minus debt≥(j−1)(10j+207)−(8−j)(9j²+47j−149)=9x³+93x²−16x+9≥84x²−16x+9>0 for x=j−4∈[−1,1]. No table needed.
+For C<j, put K=C+1∈{3,4,5}, source M=K. Derive two common rank expressions:
+ F_s=(22B−36)(K+1)−9B(B+1)+2K for B≤K; F_s=4BK+9K²−21K−36 for B≥K. Both increasing in actual B≥3.
+ Donor F_d=−9B²+(10K_d+1)B−40K_d−36 for B≤K_d; F_d=−8BK_d+9K_d²−39K_d−36 for B≥K_d. For K_d≤6, these decrease at integer B≥3 (first consecutive difference≤61−63<0, second slope negative). Actual donor z from2..j with B_d=min(Y,z)+1,K_d=K+[z≤C].
+K3: if Y2, source18×≤5≤90, donor z2 B3,K4 gives−154. If Y≥3, actual source B≤min(z+2,8), hence debt≤42+54+66+78+78=318 even j3; first two genuine donors z2/z3 B3/4,K4/3 yield−154−168. K4: if Y≤3, source≤88×4=352, first three donors z2..4 B≥3,K5,5,4 give reserve≥164+164+154=482. If Y≥4, first three exact B3,4,5,K5,5,4 give548. Source j5 debt≤136+152+152=440; j4 debt≤120+136+152+152=560, paid548 plus spare v2 donor≥154 (source v2 all nonpositive; real v2/u permitted, no other usage). K5: j5 only; if Y≤3, source≤142×3=426, first4 true donors K6,6,6,5,B≥3 reserve≥174·3+164=686. If Y≥4, source≤224+244+244=712; B donors3,4,5,≥5 at K6,6,6,5 give reserve≥174+176+196+206=752. This is a three structural rank case proof using explicit quadratics and true row lengths, not a table of sign decisions. Hence all x late strict/nonpositive.
+
+### Additional explicit common h2 column-polynomial compression
+
+
+Same actual true x late h2, y physical cap U≥2, selected c cap C≥2, private leaf physical j=v≥3 (v2 all source negative, spare donor). Same F(B,K,r,s,ε) and unit no-a J as1833. This refines previous small scalar comparisons; no scope change. The C≥j compression follows below.
+
+## C≥j
+p=j+1 and actual K≥p+1 (source F_vfirst). Common analytic F formula maximization over B≤8,K≥p+1 gives F_s≤F(8,p+1,2,p,+1)=9j²+47j−149 (as proven 1833, convex K between p+1/B, decreasing K above B, increasing B to8 at K=p+1). At most8−j physical z choices in this v-first column. True early z-first donors zphys=2..j, literal zvu, K_d≥j+3>s_d=j+2, B_d=min(U,zphys)+1∈[3,j+1]. F_d decreases in K above s; substitute K=j+3,M=s, exact
+F_d≤−9B²+(10j+13)B−40j−165≤F_d(3)=−(10j+207),
+since difference (B−3)(10j−14−9B)≤0 for integers B≥4,j≤5. Thus reserve minus debt≥(j−1)(10j+207)−(8−j)(9j²+47j−149). Let x=j−4∈[−1,1], gives 9x³+93x²−16x+9≥84x²−16x+9>0 (discriminant). No cap-case matrix.
+
+## C<j
+Put K=C+1∈[3,5], j≥K. True source M=K, F_s(B)=4BK+9K²−21K−36 for B≥K, and −9B²+(22K+13)B−34K−36 if B≤K. A single affine upper 4BK+9K²−21K−36 works in both (difference (K−B)(9(K−B)+13)≥0 for B≤K) and is positive B≥3,K≥3. For source actual z=j..u≤7, B_s=U+1 if U<j; otherwise min(U,z)+2. Widen z to7 for debt sum. Donors zphys=2..j, K_z=K+[z<K] exactly (actual u≥j>C), B=min(U,z)+1, M=K_z<s. Exact donor polynomial
+F_d(B,K_z)=−9B²+(10K_z+1)B−40K_z−36 if B≤K_z, otherwise 9K_z²−(8B+39)K_z−36.
+Let column upper H(U)=Σ_{z=j}^7(4K B_s+9K²−21K−36)+Σ_{z=2}^j F_d(B_d,K_z).
+If U≥j donors fixed, source increases with U, max U6. For 2≤U<j, increments:
+if U≥K−1, H(U+1)−H(U)=4K(8−3j+2U), increasing U;
+if U≤K−2, increment =4K(8−j)+(K−U−1)(10K−18U−16)+(j−K+1)(10K−18U−26).
+For K3 only first case, convex. For K4, U2 increment182−38j; j4 only endpoint step, j5 gives−8 followed by−16 at U3, so no interior max. For K5,j5 increments44,10 positive. Thus U<j max endpoints2,j−1. These are fixed scalar arithmetic progressions, not per-cap scan.
+
+K3: z2 donor−154, z≥3 donor−24B−72. Summing ordinary consecutive B gives H(2)=278−162j, H(j−1)=−24j²+6j−10, H(6)=482−108j−18j². All negative for j≥3 by monotonicity (last max−4 at j3).
+K4: z2 donor−164, z3 donor−164 if U2/−176 otherwise; z≥4 donor−154 at B3, −32B−48 at B≥4. Summing gives H(2)=710−226j, H(j−1)=316+8j−32j², H(6)=972−144j−24j². First two negative j≥4; last decreases and only debt upper12 at actual corner j4, U6. The distinct spare actual v2 early z2 donor≥154 reserve because all v2 v-first scores nonpositive for C≥2 as proven1833; whenever v4 source exists, actual leaf cap≥4 and u≥4, so spare v2,z2 same actual exterior is legitimate.
+K5 forces j5; H(U) increases for U2..4, so U4 maximum below j with source3·184=552, donors B3,4,5 at K6 then B5 at K5 give −174−176−196−206=−752, total−200. U6 gives source224+244+244=712, same first three donors and B6,K5 −246, total−792, net−80. No other K/j values. This is an exact rank scalar progression at an intrinsic single boundary, not finite profile classification.
+
+All h2 C≥v and C<v source debts now covered by common symbolic column proof, replacing scalar subcase comparisons in1833 as bearing. Other x-late h≥3 and y-cap-before-x already explicit analytic inequalities in1833. Combined whole tag19 slot2 fixed J with1834/1835a endpoints. 
+
+### Part II. Actual x and c both initial: exact common rank polynomial and donor reserve
+
+
+Source1314 and fixed no-a J=3S_xy+2S_vz+3S_yc+3S_cv as1833. This portion treats true x physical1,c physical1. c cap may exceed1; here take actual c physical slot1 and sum its literal positions. Freeze actual full C′ (spectator retained), true B x<v,x,y<z<u.
+
+## Actual initial ideal and a weight
+
+B names placed in initial physical slot form actual order ideal containing x. For each fixed true B total order and initial prefix I, c may lie at any of its |I|+1 initial positions; a multiplicity is 2+j when c after j initial B. Exact sum of J over c insertions and literal initial B orders gives:
+- I={x}: +10 if v<z, −20 if z<v (other three late B y,v,z,u).
+- I={x,y}: two initial orders; +54 if v<z, −54 if z<v.
+- I={x,v}: −18 (remaining chain y,z,u).
+- I={x,y,v}: three true initial orders, sum21 (remaining z,u).
+- I={x,y,z}: two true initial orders, sum−49 for each remaining v/u order.
+- I={x,y,v,z}: five true initial orders sum−148 (remaining u).
+- I={x,y,z,u}: two initial orders sum−43 (remaining v).
+- all: seven true full orders, −450.
+Reproduce by inserting c after j prefix names and summing (2+j)(3Sxy+2Svz+3Syc+3Scv). These are fixed initial-name rank atoms; no cap-profile sign check.
+
+Let U=actual y cap−1≤5, L=actual leaf v cap−1≤4, Z=actual z cap−1≤6,T=actual u cap−1≤6. All nonnegative and U≤Z≤T. Late physical positions renumbered1..cap. For each late z position j∈1..Z, let m=min(U,j), a=min(L,j), b=(L−j+1)_+, i=(min(L,T)−j+1)_+, w=T−j+1. In I={x}, y≤z,u≥z, v free. For each y/u pair v-before-z holes a+[y≤L], v-after-z b+[u≤L], counting exact same-gap orders. In I={xy}, before/after a,b+[u≤L]. Other I counts direct chains or independent v/u N=LT+min(L,T). Hence exact total
+G=−450−148T−43L−49(LT+min(L,T))
++Σ_{j=1}^Z {w[10ma−20mb+54(a−b)+10min(m,L)−18m+21]−(20m+54)i}.
+No profile table.
+
+## Prefix endpoint reduction
+For L≥2, divide j-row by positive w. If j≤L, it is
+g_j=m(30j−20L−28)+54(2j−L−1)+21−(20m+54)ρ_j, where ρ=i/w decreases with j. This increases in j: base increases108, m increment at most1 with worst added coefficient at next j≥2,L≤4 at least−68, other increments 30m and decreasing ρ nonnegative. For j>L it is m(10L−18)+54L+10min(m,L)+21 positive, and transition from j=L increases (at fixed m increase 20m+54 plus removed penalty; possible m increase adds positive). Thus j-rows have sign progression negative→positive, prefix Z maximum at0 or T. Z0 base negative. Extend Z=T, keeping U≤min(5,T).
+
+Changing U by one, contribution slopes for j≤L, j≥U+1, are w(30j−20L−28−20ρ_j), with sign progression negative→positive. For j>L slope positive (10L−18 plus possible10). As U increases remove earliest terms; while their slopes negative increments increase, once removed slopes nonnegative all remaining slopes positive/nonnegative; crossing min(m,L) simply drops10 from positive late slopes. Hence U prefix maximum at0 or min(5,T). This is an analytic sign-order reduction, not enumeration.
+
+## U0
+Then G=base plus Σ w[54(a−b)+21]−54Σ i.
+When T≤L (Z=T), a=j,b=L−j+1,i=w, direct sums yield
+G=−450−197T−43L−49LT+T(T+1)(18T−27L−7.5)<0.
+For T≥L, use row expression (54L+21)w−54(2(L−j)+1)w for j≤L and (54L+21)w thereafter; subtract54Σ i. Leading T² positive, all correction affine T, hence convex. Endpoints T=L and T6 suffice. At T6 exact polynomial 18L³−378L²+730L−897≤−306L²+730L−897<0 (L≤4 and discriminant). Thus U0 all negative (also L0/1).
+
+## U=min(5,T), L≥2
+For T≤5 take U=T. If T≤L, m=j,min(m,L)=j,i=w; row w[30j²+(60−20L)j−54L−87]. Standard weighted sums Σw=T(T+1)/2, Σwj=T(T+1)(T+2)/6, Σwj²=T(T+1)²(T+2)/12 give
+G=−450−197T−43L−49LT+T(T+1)[(5/2)(T+1)(T+2)+(10−10L/3)(T+2)−27L−43.5].
+Replace L≥T in bracket, yields −(5/6)T²−(97/6)T−18.5<0. If T≥L, row for j>L is w[(10L−18)j+64L+21]. For j≤L difference relative to that same expression is w[30j²+(98−30L)j−118L−54]−(20j+54)(L−j+1), hence affine T correction because range fixed L. Base affine T, cubic and quadratic main weighted sums convex for L≥2. It suffices T=L and T5 or T6 if extending U=T. At T6 actual U5 only decreases last row by10L−18>0, so U6 upper allowed. Expand explicit weighted sums at T5,T6 respectively in binomial basis:
+G5=−1505+529L−840 binom(L,2)+48 binom(L,3)+60 binom(L,4),
+G6=−1905+1000L−1008 binom(L,2)+18 binom(L,3)+60 binom(L,4).
+For 2≤L≤4, first three terms decreasing from L2, at most−1287/−913; remaining terms at most252/132. Thus both strict. Convexity covers [L,5] (and T6 direct).
+
+## L0,1
+L0 U0 maximal since row y coefficient−18 and min(m,L)=0, Z=T maximizes constant positive rows; previous U0 applies. L1 U max at0 or1: later increments beyond1 strictly negative (for z>1, coefficient−8 and min(m,L) saturated; z1 already fixed). U1 row z1 3T−74<0, z≥2 row77w positive. Z endpoint0/T. At T≥1, Z=T, exact G=(77/2)T²−(465/2)T−616<0 by convex endpoints T1,6; T0 trivial. U0 already done.
+
+Therefore all true x physical1,c physical1 restorations have nonpositive fixed J, same actual exterior, optional spectator unchanged. Together with Part I all x-late and c1 have been treated; the next part handles later c.
+
+### Part III. Actual x initial and c late: true shifted cut counts and corrected continuous parameter reduction
+
+## 1. Exact shifted late rank polynomial
+
+x and some B names may be initial; c later fixed, so a weight constant 2+number of initial B for each actual initial ideal. Freeze actual c physical k, define r=k−1∈[1,4]. Late physical gaps (after initial slot) renumbered including retained c. Shift each actual physical cap H to H−1+[H≥k]; denote shifted y/leaf/z/top caps U,L,Z,T. Then U≤Z≤T, L≤5,T≤7,U≤6; every shifted cap avoids integer r, since either physical cap before c or after retained c. Late gap j≤r precisely before c. Write q=(L−r)_+.
+
+Enumerate true initial B ideals containing x; a weight2+|I|; sum literal initial orders. Exact contributions:
+I={x}: weight3, x<y, y/v late; fixed y,z,u, v placements count A=v<z, Bv=z<v, N=A+Bv, Q=v after c. J over v =6(A−2Bv)+27Q−27[y after c]N.
+I={xy}: weight4 each, two x/y orders, y<c. J over v=4(−5A−17Bv+18Q).
+I={xv}: weight4, v<c,v<z,x<y. At fixed z,u, y prefix choices m=min(U,z), m_r=min(m,r), sum36 m_r−28m.
+I={xyv}: three orders, weight5, sum−15 per z/u order.
+I={xyz}: two orders, weight5, z<v,y<c; remaining v/u independent. Their count N0=LT+min(L,T), Q0=(L−r)_+T+(min(L,T)−r)_+. Sum−85N0+90Q0.
+I={xyvz}: five orders, weight6, sum−120 per u placement.
+I={xyzu}: two orders, weight6, −102+108[v after c] per v placement. All B initial: seven orders, weight7, total−259. These constants are literal initial order sums and same a weight; no hidden spectator factor.
+
+Fix late z gap z∈[1,Z], common u gap t∈[z,T]. Let m=min(U,z), a=min(L,z), b=(L−z+1)_+, I_z=[z≤L],I_t=[t≤L],J_z=[r<z≤L],J_t=[r<t≤L]. In I={x}, for each y gap≤m, A=a+[y≤L],Bv=b+I_t,N=L+[y≤L]+I_z+I_t,Q=q+[r<y≤L]+J_z+J_t. Summation over y cancels identical min(m,L)-r positive terms in Q and the penalty. In I={xy}, A=a,Bv=b+I_t,Q=q+J_z+J_t. Combining first four ideals gives exact row
+R(z,t)=m[6a−12b−12I_t+27(q+J_z+J_t)+8]+6min(m,L)
+−(m−r)_+[27(L+I_z+I_t)+36]−20a−68b−68I_t+72(q+J_z+J_t)−15.
+Thus exact
+G(U,L,Z,T,r)=D(L,T,r)+Σ_{z=1}^Z Σ_{t=z}^T R(z,t),
+D=−85(LT+min(L,T))+90[qT+(min(L,T)−r)_+]−120T−102L+108q−259.
+All actual weak same-gap internal orders are in A/Bv counts and N0. No per-cap or per-geometry verification needed below.
+
+## 2. Analytical parameter reduction
+
+If L≤r, q=J_z=J_t=0. Drop negative b, tie and (m−r)_+ terms. Then R≤m(6a+8)+6min(m,L)−20a−15. For z≤L≤r, m≤z, upper6z²−6z−15; for z>L, after reducing U to r+1 as below, upper (r+1)(6L+8)−14L−15≤16L+25, which also dominates early z (L≤4). D≤−85LT−120T−102L−259. Sum over at most T(T+1)/2 rows, convex T∈[0,7], endpoints0 and7: at7 upper−249L−399<0. Thus L≤r safe.
+
+For any L, increasing m beyond r adds slope at most 6L−22−27min(L,r)<0, by bounding a≤L,b≥0, min increment≤1, q−L=−min(L,r), J≤I. Thus actual U≥r+1 may be reduced to u=r+1 for upper bound. If U<r (actual U=r impossible), use u∈{0,r−1}: for fixed Z,T the sum as a function U≤r−1 has max at endpoints. Indeed its increment adds only z≥U+1, with normalized slope after summing t equal
+A(z)+6[U<L], A(z)=6a−12b+8+27(q+J_z)−12ρ+27σ,
+ρ=(min(L,T)−z+1)_+/(T−z+1), σ=(min(L,T)−max(z,r+1)+1)_+/(T−z+1).
+For z≤L, A increases: base slope18; for z≤r, ρ decreases and σ increases, for z>r combined tie coefficient15ρ drops by at most15; crossing r jumps positive. After L all A positive. Thus slopes sign progression negative→positive; removing early negative z terms increases increment, and once removed terms nonnegative the remaining increments are nonnegative (at U=L the 6 extra drops only in already-positive tail). Prefix maximum 0/r−1. We may therefore take u∈{0,r−1,r+1}, allowing u>Z since m saturates.
+
+Now L>r. Sum row over t and divide by w=T−z+1:
+g_z=mA(z)+6min(m,L)−(m−r)_+[27(L+I_z+ρ)+36]+B(z),
+B(z)=−20a−68b−15+72(q+J_z)−68ρ+72σ.
+For z≤r, m≤z, A and B increasing within z≤L as above (B base slope48, tie terms nondecreasing before r). If m increases, worst next A≥−40 from z+1≥2,L≤5, while B rises≥48, so g_z increases. For r<z≤L, u≤r+1 ⇒ m constant; A increases (18 minus at most15), B increases (48 minus at most4), penalty becomes less negative as ρ decreases. Thus g_z increases after r up to L. Crossing r may have a jump if u=r+1, so retain endpoint Z=r. After L, g_z is constant since I/J/ρ/σ=0,m=u≤L. If u>0,u≤r, it is u(6L+27q+14)−20L+72q−15 ≥−14L−1+99q>0. If u=r+1, it equals 6r²−27r−37+(33r+58)q>0 for r1..4,q≥1. If u0 tail sign arbitrary, retain Z=L. Thus prefix maximum among Z∈{0,min(r,T),min(L,T),T}. Endpoints may be virtual cutoffs only as scalar relaxation, with same fixed original J.
+
+Z0 baseline negative: D≤−259−120T since L>r (coefficient 5L−90r−120<−120, other terms nonpositive). For Z≤r, if t≤r all rows negative: set m≤z≤r,L≤5, upper at z=r gives −9r²+41r−131<0. If r<t≤L row can add27m+72, upper −9r²+68r−59≤69 for r1..4; at most r(L−r)≤6 entries positive. If t>L, instead add12m+68 to t≤r expression, upper −9r²+53r−63≤15; at most r(T−L)≤9 entries. When T≤r no positive; when r<T≤L at most414 debt, baseline≤−499; when T>L at most549 debt, baseline≤−619 (T≥3). Thus Z=r endpoint negative.
+
+For Z=T≤L and T≥r, convexity is used ONLY for u>0, justified by the genuine positive diagonal calculation in Part IV below. For u=0 use the explicit intermediate T polynomial below instead, since universal convexity is false (e.g. u0,r3,L4,z4 has negative late diagonal −15). T≤r was already handled. For T≥L, Z=L is affine T; Z=T adds the constant normalized tail coefficient times a triangular count. If that coefficient is negative Z=L dominates; otherwise this is convex. Thus the actual endpoint reduction for T≥L uses T=L or7, with closer true integer endpoints for the positive debt regimes. These are scalar relaxations of one original fixed signed sum, not per-cap verdicts.
+
+## 3. Exact common endpoint expressions
+
+For transparent algebraic replay of endpoint bounds, let M=min(L,T), w=T−z+1, A0=15L−27r+2, B0=4L−72r−83, J0=(M−r)_+, δ=(u−r)_+. For z≤min(r,M), row after summing t exactly
+P0(z,m)=m[w(18z+A0)−12(M−z+1)+27J0]+w(48z+B0)−68(M−z+1)+72J0,
+m=min(u,z).
+For r<z≤M, row
+P1(z)=w[u(18z+A0+27)−δ(27L+63)+48z+B0+72]+(M−z+1)(15u−27δ+4).
+For z>L (only T≥L), row
+P2(z)=w[u(6L+27q+14)−δ(27L+36)−20L+72q−15].
+These follow directly by summing I_t over i=M−z+1 and J_t over j=M−max(z,r+1)+1, not fitted coefficients.
+
+Use ordinary Faulhaber primitive S0(n)=n, S1(n)=n(n+1)/2, S2(n)=n(n+1)(2n+1)/6, S3(n)=[n(n+1)/2]^2. For polynomial p(z)=Σp_j z^j define E(p;a,b)=Σp_j(S_j(b)−S_j(a−1)), zero if b<a. Then for endpoints Z≤T exact sum G =
+D + E(P0(z,z);1,min(u,r,M,Z))
++ E(P0(z,u);u+1,min(r,M,Z))
++ E(P1;r+1,min(M,Z))
++ E(P2;L+1,Z).
+This is a single cubic rank-moment expression, all intervals determined by actual structure (r,L,u), no cap key. 
+### Part IV. Exact common endpoint polynomials, u0 repair and mandatory c1 reserve
+
+
+The following sign proof uses the shared symbolic polynomials, not the earlier ten-row endpoint maximum checksum. Same original fixed J and true scope. Fix L>r, q=L−r, 1≤r≤4,1≤q≤5−r. The rank sums P0/P1/P2 and Faulhaber E in1835 yield all these expressions by direct symbolic expansion (no cap-profile enumeration). Use notation P=G(T=L,Z=L), Q=G(T=7,Z=L), R=G(T=7,Z=7). All actual U reduced to u=0,r−1,r+1 as1835. Z=r/0 separately negative there.
+
+## Repair u0 at T≤L
+The convex T argument for Z=T between r,L is only used for u>0 (whose late diagonal increments are positive). For u0,T=r+p≤L=r+q, 0≤p≤q≤4, exact common rank sum instead is
+G=−259+q(6+7r+2r²)−366.5r−170.5r²−26r³
++p[8p²+(20.5+2q−10r)p−102.5+7q−150r+4rq−44r²].
+Constant <0 because q≤4; bracket≤128+74−252.5<0 (r≥1,q≤4,p≤4, r(−150+4q)−44r²≤−178; sharpen actual coefficient −102.5+28−150+16−44=−252.5). This fixes u0 intermediate T regardless of negative late diagonal. For u>0, T=r+p≤L, new u-slot adds fixed early z rows and increasing late z rows, late diagonal R≥0: in z>r, m=u, I_z=I_t=J_z=J_t=1; at z=r+1 evaluate R=m(18(r+1)+15L−27r+44)+48(r+1)+4L−72r−7−(m−r)_+(27L+90). If u=r−1≥1, lower using L≥r+1 gives positive for r≥2; if u=r+1, substitute gives positive for r≥1,q≥1. Thus convexity as intended. u=r−1 with r1 is u0 and handled separately.
+
+## u=0, T≥L
+Exact endpoint polynomials:
+P=−259−96.5q+27.5q²+10q³−366.5r−143rq−6rq²−170.5r²−42r²q−26r³.
+Q=−1099+149.5q+205.5q²−18q³−1254.5r−129rq−18rq²−334.5r²+18r²q+18r³.
+R=−1519+1718q−192q²+8q³−1702r−384rq+24rq²−192r²+24r²q+8r³.
+All strictly decreasing in r for independent q≤4,r≤4: P obvious; derivative Q has −669r+36rq+54r²≤−309r, other terms negative; derivative R has −384q+24q²≤−288q and −384r+48rq+24r²≤−96r. Reduce r=1. P=−822+q(−281.5+21.5q+10q²)<0. Q=−2670+38.5q+187.5q²−18q³ increasing q≤4, max−668. R=8q³−168q²+1358q−3405 increasing q≤4 (derivative≥398), max−149. Thus u0 all T endpoints strictly negative, independent of ten-row table.
+
+## u=r−1, r≥2 (q≤3)
+Express endpoints as P=B0+rA+r²B+r³C+d r⁴:
+P: B0=−249−156.5q−26q²−.5q³;
+A=−2237/6−107.5q+37q²+10.5q³;
+B=−172−20q+10.5q²; C=−83/3+2.5q; d=−.5.
+All negative (A convex in q, endpoints q1,3 negative; B same).
+Q: B0=−1103−279.5q+37q²−4.5q³≤−1103;
+A=−7637/6+238q+177.5q²−13.5q³;
+B=−306+91q−27q²<0; C=37/3−11q; d=−.5.
+Then A+2B=−11309/6+420q+123.5q²−13.5q³ is increasing q≤3, negative through q2, at q3 <123. Since r≥2 and B<0, rA+r²B≤r(A+2B)≤246 (positive only q>2, actual q3 implies r2). C r³≤(4/3)·64<86, other negative; Q<0.
+R: B0=−1915+470q−120q²+5q³≤−490 (q≥1,q≤3);
+A=−4174/3+1080.5q−57q²+3q³;
+B=−62.5−204q+9q²<0; C=−116/3+11.5q; d=2.5.
+A+2B=−4549/3+672.5q−39q²+3q³ increasing q≤3, negative through q2, at q3 =231+1/6<232. Hence r(A+2B)≤464. Combine Cr³+d r⁴ ≤r³(−116/3+11.5q+2.5(5−q)) =r³(−157/6+9q); negative q≤2, at q3 r2 gives <7. Thus R≤−490+464+7<0. All r−1 endpoints negative. For r1 this is u0 already.
+
+## u=r+1, r≥2
+P: B0=−259−113.5q+7.5q²+7q³<0 (q≤3, bracket −113.5+7.5q+7q²<0); A=−2201/6−109q+29.5q²+10.5q³ convex endpoints negative; B=−172−20q+10.5q²<0,C=−83/3+2.5q<0,d=−.5. Thus P<0.
+Q: B0=−1099−42.5q+189.5q²−18q³ convex q1..3, max−7;
+A=−7361/6+97.5q+164q²−13.5q³;
+B=−312+106q−27q²<0; C=37/3−11q,d=−.5.
+A+2B=−11105/6+309.5q+110q²−13.5q³ increasing q≤3, max<−296. Thus r(A+2B)≤−592; C r³<86, Q<0.
+R: B0=−2135+1859q−264q²+11q³; A=−5116/3+752q−39q²+3q³; B=40−184.5q+9q²<0; C=−277/6+11.5q,d=2.5.
+For q≤2, B0 increasing, max615, A increasing max at2 <−333, rA≤−666, Cr³+d r⁴≤r³(−277/6+23+10)<0; hence R<0. Only q3 possible with r2,L5. In this **single true debt triangle corner**, direct polynomial substitution gives R=141. At T6 (t=T−L=1) both G(Z=L) and G(Z=T) from full P0/P1/P2 are −1063,−758 at u3; u0 and u1 preceding bounds negative. Convexity thus no debt until T7. (At r2,q3 actual u0/u1 are negative for all T by prior arguments.)
+
+## u=r+1, r1
+Exact cubics q1..4:
+P=−826−240q+47.5q²+17.5q³ (convex q, negative through q3, q4=94).
+Q=−2626+150q+326.5q²−31.5q³ (increasing q≤4, q≤3 max−88, q4=1182).
+R=−3844+2438q−294q²+14q³ (increasing q≤4, q≤2 max−32, q3=1202,q4=2100).
+More generally t=T−L≥0:
+G(Z=L)=P+t(−300+15q+49q²)
+G(Z=T)=P+t(−329+60.5q+49q²)+t²(−29+45.5q).
+Thus q3,L4,T5 t1 yields −460,−245; no debt before T6. q4,L5,T6 t1 gives638,944; at T4<L direct common E boundary maximum−502 (u2; u0 negative already), convexity from T=r to T4 excludes earlier. For q1/2 all endpoints negative. These are scalar extremal corner values of common cubics, not sign matrix. The three possible positive debt regimes are exactly as1835, and all paid by mandatory 1834 c1 reserve. 
+
+This replaces the ten structural endpoint arithmetic as bearing proof by common polynomial signs, coefficient groups and true convexity. 1835 endpoint table may be retained only as nonbearing checksum. Together the actual all-word OR proves the same fixed J across the complete original scope.
+
+## 1834 donor reserve without endpoint table
+For actual c1 donor, Z prefix maxima are0/T and U maxima0/min(5,T) by1834. If original late leaf cap l=3 or4 and T≥l, U0 exact aggregate, obtained by summing a triangular prefix and affine early correction, is (27l+10.5)T²−(137.5+22l+54l²)T−450−110l−54l²+18l³. For U=T exact formula uses Δ(z)=30z²+(98−30l)z−118l−54 on z≤l and main cubic (10l−18)T(T+1)(T+2)/6+(64l+21)T(T+1)/2. Sum Δ once and zΔ once as in1834. At l3 this gives U0=91.5T²−689.5T−780, U=T=2T³+112.5T²−940.5T−750. Convex T5..6 endpoints imply upper−1623 (Z0 baseline even smaller). At l4, U0=118.5T²−1089.5T−602; U=T=(11/3)T³+149.5T²−(9733/6)T−262. On T4..5 convex endpoint upper from these ≤−3064, while Z0 baseline ≤−2194; at T6 upper from U0/U6≤−2873 and Z0≤−2882. Actual U5 at T6 only reduces scores vs U6. Hence donor reserve bounds −1623/−2194/−2873 follow from explicit common polynomials and true cutoff intervals, not endpoint table. They pay respectively possible1202/944/2241 debt as1835.
+
+### Part V. Whole-source conclusion and disjoint raw debt payment
+
+For later c k, r=k−1 in1..4, actual shifted L=l0+[l0≥r],T=t0+[t0≥r], with genuine unshifted l0=V−1≤4,t0=Utop−1≤6. Positive only r1,L4/5 or r2,L5: if l0=3 then only r1 and t0≥5 debt≤1202, mandatory c1 reserve≥1623. If l0=4,t0=4/5 then only r1, debt≤944, reserve≥2194. If l0=4,t0=6 total r1+r2 debt≤2100+141=2241, reserve≥2873. Other c slots nonpositive. Each actual c≥2 source implies mandatory c1 physical slot permitted by same true cap; entire c1 group used ONCE for sum of later raw debts, no separate reuse per later slot and no false extensionwise injection. All same C′ word, fixed x1, fixed original J, original a restoration weights; clipping actual c cap can only omit positive debts or negative irrelevant terms because bound paid positive parts. Sum proves x1 all c. Together all xlate above, every genuine selected zero c and every original B/c/a ordering in full retained exterior covered, including source's m2 nested spectator cases. No historical chart or old coefficient table needed.
+
+The explicit initial c1 polynomial reserves in Part IV pay all actual later c positive parts once for the same original C′, x position and a-weight. Together Parts I–V are an analytic complete original OR, independently checked with ordinary shared formulas and the true rank guards. No old key, per-shape certificate, or new finite endpoint-max table bears the sign proof.
