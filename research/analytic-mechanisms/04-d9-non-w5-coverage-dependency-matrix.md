@@ -9294,3 +9294,107 @@ Disjoint actual OR:
 - Kc>0,K0=0,K2>0,K1<K3: 0211 exact rank polynomial and late endpoint only (superseded Bernstein not bearing). If K3<Kc, strict0214 four actual orders 123c4,213c4,1234c,2134c (ties); if K3≥Kc, all six early order 1,2,c before3,4: 12c,21c,1c2 strict0218; c12 1437pq incl c21 third increment0 tie; 2c1,c21 0224 independently1437ps FULL PASS. All exact common rank coefficient analytic reserves, no full integer cap sign scan.
 
 Old 1330 root1852 19:40 recorded 348 grouped vectors/78,400 packets,15+4 tie charts and six selected d 161 charts; old primary literal member maps absent, no new count or percentage assigned. Distinct from 1322 base174/174, unchanged. This is fresh full actual solezero-slot2 guard closure, not whole W4 or all 55 bare shapes.
+
+
+## Exact complementary two-head graph mechanisms (actual unmarked regimes E and F)
+
+The actual 26 two-head five-label B isomorphism classes with width≤3 were independently classified by transitive edge relations and canonical relabeling. Twenty match previously traced original graph types; six complementary actual graph types are indexed by canonical graph keys, not inferred historical tag numbers. These local theorems handle q0,m0 only on E key8592 and F key541206; every original actual retained exterior remains. E chain2+chain3 cap bounds [5,6,6,6,5] with m0; F true fork 0<1,2<4 and independent3<4 cap bounds [7,6,6,5,8]. All root and separate mathematical review signed, no historical denominator or whole graph (m≥1 still in work) claim.
+
+### Graph E (two disjoint chains of lengths 2 and 3), q0 nozero strict fixed-price proof
+
+True source graph E of the actual six complement B graphs: disjoint chains of lengths 2 and 3. This note proves q0,m=0 (no selected actual zero C-min) regardless of all other actual strong comparisons. Actual a,b two incomparable minima, b below B, a incomparable B, every C above a,b, no exterior predecessor of B beyond b. True q0 no-balance gate a→every B (in particular both chain minima). Actual original strong comparison between chain roots chooses once globally the forward direction A_1→B_1; call length of chain A ℓ, chain B k, {ℓ,k}={2,3}. Fix J=2S_{a,A1}+S_{A1,B1}. Forward comparison score +1, reverse −2. No price selection per exterior. Root and separate mathematical reviewers PASS; no source count, m1/2 open.
+
+Freeze a genuine actual C word. Actual chain caps are nested inside each chain, with raw caps of A ≤8−k and B≤8−ℓ (a and every other chain element already count as incomparable, Δ≤9). Since m0, first genuine C minimum supports at least one B name, thus at least one true chain root has raw cap0 (by transitivity); if C empty both caps0. Keep original complete exterior and all weights.
+
+Split restored B names by true initial-slot chain prefix lengths i,j, 0≤i≤ℓ,0≤j≤k. The actual initial interleavings number binom(i+j,i), and unchanged actual a restoration factor n+2 with n=i+j (one before b, n+1 after b before first retained C). Thus initial coefficient W_ij=(i+j+2)binom(i+j,i). For i≥1, the first A head has mean number j/(i+1) of B initial names before it (uniform interleavings, stars-and-bars gaps between A marks); exactly 2+that many a choices precede it. The roots' order probability if both initial is i/(i+j). If a root late, a precedes it and any initial root precedes the late one. Therefore normalized score for i,j≥1 is
+ J_ij=2[3(2+j/(i+1))/(i+j+2)−2]+3i/(i+j)−2.
+For both initial this is ≤0, strictly <0 since a-root early probability≤(2+j/2)/(j+3)≤5/8, hence 2S_aA≤−1/4; S_AB≤1/4 from i≤3,j≥1, and equality cannot simultaneously occur (i=3 gives strict first bound). For i0,j≥1 score0 exactly. For i≥1,j0 score=12/(i+2)−3, positive only i=1, where exact weighted coefficient W_10 J_10=3; i2 zero, i3 negative. The three particular negative weighted coefficients from the displayed exact formula are (i,j)=(1,1):−6; (1,2):−21; (2,1):−18. No finite cap profiles used. i=j=0 impossible by true min-cap0.
+
+The actual late-chain volume for a prefix of length i is V_A(ℓ−i) and similarly B, with real inherited individual deadlines. V_A(0)=V_B(0)=1. At fixed exterior raw Γ gaps these two tail volume factors multiply exactly (chains disjoint, their relative interleavings integrated, not fixed), and actual weighted initial coefficients above include literal interleavings and all a positions. After raw Γ integration there is one common positive divisor for actual full word volume (degree includes actual initial labels; initial slot factor already integrated), equivalently the exact discrete weak-slot count: for any literal late words, coordinates in actual grouped unit gaps yield volume g^r/r!, expectation one per actual weak assignment. Thus same initial coefficient W_ij times E[V_A(ℓ−i)V_B(k−j)] is the actual signed count contribution. No substitute final law.
+
+Two general volume inequalities, independent of cap-order enumeration:
+1. For a genuine length-r suffix of one nested chain with latest raw physical cap T (actual common-origin prefix length), deleting its first member gives V(r−1). Then V(r)≤(T/r)V(r−1). Indeed condition on its later r−1 coordinates; first-member interval length ≤their least coordinate. Uniform sorted r−1 points in (0,T) conditioned on actual deadline box (a decreasing subset in ordered coordinates) are stochastically smaller than the unrestricted ordered points by FKG. Uniform density on ordered simplex is log-supermodular (or use finite grid sublattice and limit); least-coordinate expectation ≤T/r. r1 direct. This is true for all actual raw physical cap values.
+2. Every such genuine volume is homogeneous with nonnegative coefficients in actual independent raw Gamma gaps, from literal weak-slot expansions. For a positive homogeneous product V of degree d, E[T V]≤(s+d)E[V], where s is the true raw shape of prefix T; prove termwise size-bias of independent Gamma factors. Both identities preserve actual weights, including zeros. Thus deleting the first element of a tail chain gives integrated volume ratio ≤(s+d)/r with d the degree of the remaining tail product.
+
+If B root raw0, j≥1; all scores nonpositive, and all initial actual extension is strict. Otherwise A root raw0 forces i≥1, and only positive subdomain i1,j0 contributes 3 E[V_A(ℓ−1)V_B(k)]. All other signed contributions can be dropped except reserves below.
+
+Case ℓ2,k3. Write Q_j=E[V_A(1)V_B(3−j)] for j0..3. B last raw cap s≤6. From inequalities Q0≤(6+1+2)/3 Q1=3 Q1, Q1≤(6+1+1)/2 Q2=4 Q2. Positive debt3Q0 is at most9Q1. Negative reserve6Q1 from (1,1) leaves ≤3Q1≤12Q2, paid by reserve21Q2 of (1,2). Strict all initial component even if tails absent. This is one true same-price weighted payment.
+Case ℓ3,k2. Write Q_j=E[V_A(2)V_B(2−j)], R1=E[V_A(1)V_B(1)]. B cap≤5 gives Q0≤(5+2+1)/2 Q1=4 Q1; Q1≤(5+2)/1 Q2=7 Q2. A cap≤6 gives Q1≤(6+1+1)/2 R1=4R1. Positive3Q0≤12Q1; reserve6Q1 from (1,1) and 18R1 from (2,1) pay all but ≤(12−6−18/4)Q1=1.5Q1≤10.5Q2. Reserve21Q2 from (1,2) pays remaining debt. Again all true groups disjoint, plus all-initial strict. No pointwise or per-gap score choice.
+
+Thus J<0 in each genuine exterior word and in original complete law. In no balance both a→A1 and A1→B1 fixed strong make J>0, impossible. This concludes actual graph E q0,m0 via shared two-chain Gamma-prefix/FKG compensation, no native cap scan. No m1/m2 or actual historical source count claimed.
+
+
+### Actual complementary graph F (541206), q0 nozero, all four canonical original strong words
+
+Root and 1755 independent mathematical PASS; no source count. In actual F (see mc), x=0<y=1,z=2<u=4, d=3<u. q0 hypothetical a→all B, b→a. This note treats true m0 (NO zero C minima) and original x→d, which covers exactly the three canonical original B strong words beginning x (01234,01324,03124, modulo y,z). Fixed original functional
+ J=(3P(a<x)−2)+(1/4)(3P(x<d)−2).
+Under those strong directions J>0. We prove original J≤0, in fact strict except degenerate no-tail scenarios also negative. No per-word direction changes. m1 and original d→x/30124 not covered here.
+
+## Actual full word decomposition and exact rank payments
+
+Freeze full genuine C word, actual first C at T, g=T−b, genuine independent raw unit Gamma gap model with b independent from g/tails. a allowed length b+g. Integrating b gives exact1+g. Actual every C-min supports some B nonroot by m0; thus necessarily first C-min above x or d (all B nonroots descend one of these). Hence x or d cap is g. If C empty use terminal sentinel, all B early. For each genuine early ideal I of B above b and before first C, r=|I| and exact volume g^r e(I)/r! times actual late volume. Because all early caps ≥g, early LE is uniform; integrating g plus 1+g yields full raw factor (r+2)e(I) times late actual volume. Fixed P(a<x | I)=1 if x late, else (1+mean early rank x)/(r+2), by exact expected g moment and uniform a insertion. Fixed P(x<d | I) determined if exactly one early, or intrinsic early LE if both early; x,d cannot both be late on any word here.
+
+Payments (already multiplied by (r+2)e(I), in raw J units):
+* I={x}: +3/4.
+* I={x,y} or {x,z}: −1 each.
+* I={x,y,z}: −11/2.
+* I={d}: +3/2.
+* I={x,d}: −2.
+* I={x,d,y} or {x,d,z}: −9 each.
+* I={x,d,y,z}: −39.
+* I=all B: −109/2.
+Derivation: x early alone against d late has P(a<x)=2/(r+2), P(x<d)=1. d early alone: P(a<x)=1,P(x<d)=0. Both early with k∈{0,1,2} leaves, d uniform insertion along x+leaves actual order; P(x<d)=(k+1)/(k+2), mean x rank=1+1/(k+2), r=k+2 unless top early. Intrinsic e(I)= (k+2)k! when both roots early and no top, and e=8 with top. Substitution gives the displayed table. This is an exact small order-ideal decomposition of one fixed J, not a sign table of cap profiles.
+
+Notation: physical tail cap offsets after first C for d,y,z,u are actual random Dcap,Ycap,Zcap,Ucap, with genuine integer cumulative Gamma ranks d0,y0,z0,u0. Let y≤z be the two leaf ranks sorted once for auxiliary integration; d denote d0 in formulas below, u denote u0. Actual D9 bounds d≤5, y,z≤6, u≤8 and u≥d,z. Define V_A,... as raw Gamma expectations of tail volumes with actual labels A,... free in their actual [0,cap] and all below terminal common top u. E.g.
+ V_Y = E ∫_0^{Ucap} min(Ycap,t)dt,
+ V_YZ = E ∫ min(Ycap,t)min(Zcap,t)dt,
+ V_DYZ=E ∫ min(Dcap,t)min(Ycap,t)min(Zcap,t)dt.
+V_empty=E Ucap=u. All these are homogeneous positive gap polynomials of degrees2,3,4 respectively (including actual terminal coordinate), under genuine original raw gaps with common overall homogeneous divisor already handled by the early integrations. A raw cap of shape p multiplying a nonnegative homogeneous gap polynomial of degree q increases its moment by at most p+q, by literal positive monomial Gamma tilt. This uses only actual elementary gap sharing; does not require different caps independent. For two prefix caps ranks y≤z, E[Ycap Zcap]=y(z+1). Exact
+ V_Y = y[u−(y−1)/2],
+ V_YZ = y[(z+1)u−z²/2+z/2−y²/6−y/2+2/3].
+These follow by splitting the physical t integral at actual cap Y and Z, using independent true incremental gaps. The functions are affine in u≥z because the additional terminal stretch integrates a constant product of cap lengths. Analogous for other ranks; their u slopes are actual product moments.
+
+Useful scalar ratio: at u=z,
+  (z+2)(V_Y+V_Z)−3V_YZ
+  =(z−y)[(z+1)(z+2)−y(y+1)]/2≥0.
+Thus V_YZ/(V_Y+V_Z)≤(z+2)/3 if denominator positive. For any u≥z≥1, the ratio ≤(z+1)/2: at u=z this follows from (z+2)/3≤(z+1)/2; slopes ratio y(z+1)/(y+z)≤(z+1)/2. If z=0 the pair volume is zero. Also V_Y+V_Z≤u(u+1) for y,z≤u, since the individual quadratic y[u−(y−1)/2] increases up to u. These are actual true Gamma formulas, no relaxation of original score weights.
+
+## Branch A: d cap g (x may have any true cap)
+Every genuine early ideal must contain d. Payments above give raw J
+ F_d= (3/2)W_xyz−2V_YZ−9(V_Y+V_Z)−39u−109/2,
+ where W_xyz is true late x,y,z,u volume with x<y,z. Only this term depends on the actual x cap tail, and it has positive sign. Enlarge that cap to shorter leaf cap (true x<both leaves implies original cap≤min), preserving all other actual volumes unchanged. With auxiliary physical Y=min(Ycap,t), Z=min(Zcap,t), Y≤Z, enlarged W_xyz(t)=(Y² Z)/2−Y³/6; integrate t and raw Gamma. This is exact upper relaxation of sole positive term, not replacing whole actual law.
+
+Let enlarged F_d denote that upper. Its u derivative uses E[Ycap²Zcap]=y(y+1)(z+2), E[Ycap³]=y(y+1)(y+2), and exact lower moment slopes:
+ ∂_u F_d = y(y+1)(3z/4−y/4+1)−2y(z+1)−9(y+z)−39.
+Using y+1≤7 and dropping −y/4 gives ≤(13/4)yz−4y−9z−39. This is ≤0 for 0≤y≤z≤6: if coefficient 13z/4−4 nonnegative, set y≤6 giving ≤(21/2)z−63≤0; otherwise drop y term. Thus maximum over actual u≥z occurs at u=z, for this scalar upper only.
+
+At u=z, W_xyz≤(1/2)E[Ycap·(tail pair volume for Y,Z)]≤(y+3)V_YZ/2 (positive degree3 Gamma tilt). Hence
+ F_d ≤(19/4)V_YZ−9(V_Y+V_Z)−39z−109/2
+ ≤(11/3)(V_Y+V_Z)−39z−109/2
+ ≤(77/3)z−39z−109/2<0,
+ using y,z≤6, pair ratio ≤8/3, and sum≤z(z+1)≤7z. Zero ranks are allowed by continuity or their zero tail volume. This proves same original fixed price for every genuine d-cap g word.
+
+## Branch B: x cap g (d may have any true cap)
+Every actual early ideal contains x. Exact payments above give raw J divided by positive 3/4:
+ F_x = V_DYZ−(4/3)(V_DY+V_DZ)−(8/3)V_YZ−(22/3)V_D−12(V_Y+V_Z)−52u−218/3.
+No x-tail insertion remains. All displayed terms are under the same original raw law.
+
+This is affine for u≥max(d,z). Its derivative is bounded above by retaining the positive slope E[Dcap Ycap Zcap] and the particular negative pair YZ slope and leaf singles. By actual nonnegative degree2 moment tilt, E[Dcap Ycap Zcap]≤(d+2)E[Ycap Zcap]≤7E[Ycap Zcap]. And E[Ycap Zcap]=y(z+1)≤(7/2)(y+z). Hence
+ ∂_u F_x≤(13/3)(7/2)(y+z)−12(y+z)−52=(19/6)(y+z)−52<0
+ using y+z≤12. Thus maximize at virtual u=max(d,z), a numerical scalar bound only.
+
+Again by positive degree3 Gamma tilt, V_DYZ≤E[Dcap × true pair volume]≤(d+3)V_YZ≤8V_YZ. Drop other negative terms to get
+ F_x≤(16/3)V_YZ−12(V_Y+V_Z)−52u−218/3.
+If u=z≥d, V_YZ≤(8/3)(V_Y+V_Z), leaving (20/9)(V_Y+V_Z)≤(140/9)u<52u for u>0 (u=0 constant suffices). If u=d≥z, then d≤5; use V_YZ≤3(V_Y+V_Z) by the all-u ratio and z≤5. The leftover 4(V_Y+V_Z)≤24u<52u (again u=0 trivial). In both branches strict negative. This proves same original fixed price for every genuine x-cap g word.
+
+## Conclusion
+Every true full C word at m0 has x or d cap g, and if both, either estimate is for exactly the same fixed original J. All actual original unnormalized radial scores therefore negative before word averaging; all true weights retained. Empty C means terminal g and all B early, covered by both/zero-tail argument. Hence no actual q0 counterexample in F when m0 and x before d in original strong order (all three original x-first canonical words), independently of all remaining C shapes. No per-cap profile sign scan. The fourth original d-first word is proved immediately below using its own original fixed price; true m1 remains outside this proof. No count.
+## Fourth original word 30124, fixed half-price, completion of m0
+
+Now original strong d→x. Use one different globally fixed functional for this distinct original strong word:
+ J'=(3P(a<d)−2)+(1/2)(3P(d<x)−2).
+Under no balance in this original word J'>0. Same exact full-C early ideal law; no local switch. If x early and d late, P(a<d)=1 and P(d<x)=0, giving J'=0 for any k early leaves, so x-only ideals harmless. If d early alone, P(a<d)=2/3 and P(d<x)=1, giving raw contribution 3×1/2=+3/2 times late actual W_xyz. If both roots early with k=0,1,2 leaves, d uniform insertion in k+2 slots, mean rank d=(k+3)/2, P(a<d)=(k+5)/[2(k+4)], P(d<x)=1/(k+2); multiply by actual (k+4)(k+2)k! raw factor. The payments are respectively −3,−21/2,−42. If all B including top early, a before d probability1/2, d before x1/4, full factor56, payment−63.
+
+On true x-cap g words, I={d} impossible; every contribution nonpositive and all-B early component strictly negative. On true d-cap g words, exact raw aggregate is
+ F'_d=(3/2)W_xyz−3V_YZ−(21/2)(V_Y+V_Z)−42u−63.
+It is bounded above by the already proved Branch A same true moment expression F_d=(3/2)W_xyz−2V_YZ−9(V_Y+V_Z)−39u−109/2<0, termwise since all raw volumes nonnegative. No additional shape calculation. Every actual m0 word has x or d cap g; thus original d-first also impossible. Combined with previous three words this closes true entire m0 complement F in q0, independently of all remaining actual C support shapes. The two original-word-dependent functionals are chosen globally from actual hypothesized strong order, never from physical exterior chart. No source count until parent/curator exact approval; true m1 still open.
