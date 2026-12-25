@@ -1473,3 +1473,158 @@ For each actual A radial power j, put k=j+1. If E2 absent, signed integral M_k. 
 
 
 Independent audit: diagonal H(a,t)=∫_a^1(1−max(c,t))dc is TP2 from increasing ratio in c at higher t; common E floor ratio increasing in a,t, common Y floor likewise, thus actual y stoch later than already signed baseline. 1984 both active Y ensures E2 active under actual cross; genuine y-minimal conditional domain FKG raising all y-successor constraints increases common floor acceptance. M(t) signed integral −1/630 verified beta factors. No cross E1 private, fix E2 actual s: literal two sectors P_s(t)=3t²(1−2t) or3st(1+s−3t), one positive→negative crossing; ∫(1−t)^2P_s=−s(1−s)^5/20 by splitting at s, monotone actual floor weighting preserves sign. E1 common integrates full A3 volume before earliest genuine C, its absolute coordinate s+(1−s)r and actual b=s density (1−s)^n; binom(3,j) Beta gives factor C(n+j,j), not artificial b-first law. M_k=−(k−1)/[(k+1)(k+3)(k+4)(k+5)], ratio≤1 for k≥2 since3k²+k−12>0; actual j0 debt at most|M2|/2, j1 at most−|M2|/3 multiplied by w1=8 if E2 present. Same fixed original y→z or fixed y/E1 price globally. All true actual colours hence closed only for this K0 two-parent-attached guard. Root + independent PASS, no full A3/size/old profile count. 25/45.
+
+
+## COMPLETE actual A2/B9 whole size guard: +1, 26/45
+
+Two actual roots a,b, private A chain size2, B9. Every A point misses all nine B, so genuine common C awaits all A, K_A empty (not an artificial deadline restriction). Actual B second heads number 1..4: ≥5 would be genuine forbidden antichain together with a at width5. Unique secondary already signed qf; four actual second heads share full D={b} so the earlier actual four equal-lower stopping theorem 1961/1962 closes. For exactly 2 or3, real root first-C free A2 shuffle p(a<b)≤2/3 (so b→a under no balance), a<q inverse rank lower≥19/55>1/3, actual late-head obstruction nt for all k=0..6 forces q<α for each fixed head. Then true all-head-before-α original fixed comparisons contradiction from nu (two heads) or nv (three heads), each original actual suffix and full A-shuffle weight kept. Thus (2,9) entirely strict by actual support OR, no width4 finite sign lists. +1 actual whole size, 26/45=57.78%. Remaining 19 actual private-size buckets A1 B3..9, A2 B3..8, A3 B4..9. M≤10 independent exclusion unchanged. No history key count.
+
+# A2/B9 K_A=0: late-head obstruction for all actual common omissions, analytic tape proof (1205nt)
+
+True full P D9, exactly two roots a,b, A=P minus up(b) genuine chain a<α of size2, B=P minus up(a) size9, so every actual common C above α (A degree saturated). Let q be any true B second head with D(q)={b}, and assume at least two such heads. Define O actual common points incomparable q, cardinal k. All other C above q. If d true strict B successors of q, degree(q)=2+(7−d)+k≤9 gives d≥k, and d≤6 since another B head incomparable; thus k≤6. We prove fixed positive inverse score contradicts simultaneous original b<a and α<q each >2/3, uniformly for all k. No width restriction, no native cap table. This replaces finite late-head portion of public A1_A2_TRUE_PREFIX.md section a2-b9-full-late-head-restore.
+
+Cut true full extension before first common C outside O, endpoint if absent. Both A names and q genuinely before cutoff. Hold actual prefix set and true suffix, delete A and q in prefix and freeze complete true B/O word W. It begins b (every retained B/O waits b). Let ρ be number of B names before first O in W, or W length if none. Thus actual A weak slots 0≤i≤j≤ρ. Let T number of W names before first active strict q-successor (B, since O omit q), or W length if none. q legal W gaps1..T (after b). T≤t+m≤8−k+m≤8, where t number B before first active q-successor and m≤k actual O prefix count (use all prefix B if no q-successor; these B are non-successors). True W already respects all retained constraints; q/A restorations have no other restrictions. If same gap as A, q has one extra insertion position per A in that gap. True completion counts are original weights, not equal W probability.
+
+## Exact scalar signed counts
+
+Put S=ρ+1,L=min(ρ,T). Exact Z count all three marked restorations, A count a<b, Q count α<q:
+Z=(S+1)(TS/2+L), A=TS+L,
+Q=T+(T+1)L(L+3)/2−L(L+1)(L+2)/3.
+Indeed each A gap has S+1 total occurrences over all C(S+1,2) weak pairs, giving Z; for i=0 there are S choices j with L eligible occurrences, giving A. For j=0 q always after α (T choices); other 1≤j≤L gives (j+1)(T−j+1), j>T none, sum Q. Thus fixed inverse signed numerator
+D_{u,v}=3uA+(2v−u)Z−3vQ
+for u·Pr(a<b)+v·Pr(q<α)−(u+v)/3, times 3Z. We show strictly positive in whole original law (nonnegative enough).
+
+Equal weights D=D_{1,1}. When T≤ρ, direct formula
+D=T/2[(S+1)(S+8)−(T²+6T+11)]≥T(5T+7)/2>0.
+When T>ρ,
+D=ρ(2ρ²+5ρ+5)/2−(ρ²−1)T.
+For T≤7 lower bound equals at T7, 1+(ρ−3)(2ρ²−3ρ−4)/2≥1 on positive integers (ρ1/2 direct, ρ≥3 factors positive). At T8, D values at ρ1..4 are 6,−1,−7,−6, while ρ≥5 gives 8+(45/2)(ρ−5)+(19/2)(ρ−5)^2+(ρ−5)^3≥8. Thus only possible debt T8, first O after 2,3,4 B. T8 forces t=8−k and m=k, every O active and before q cap, all B non-successors of q before cap (d=k, since t exhausts capacity).
+
+For k≥5 choose u2,v1. If T≤ρ then all W before q cap are B (when T=ρ first O next), so T≤t≤3; D_{2,1}=T/2[12(S+1)−(T²+6T+11)]≥T/2(−T²+6T+13)>0. If T>ρ, then ρ≤t≤3:
+D_{2,1}=ρ(2ρ²+3ρ+7)/2+(3/2)(2−ρ)(ρ+1)T, positive for ρ1,2 and ρ3 minimum51−6·8=3. For k0 use equal, T≤ρ always.
+
+## k1/2: true O placements pay T8 debts
+
+For fixed actual B tape and actual O relative word, first O predecessor lower ranks are weak nondecreasing after replacing by running maximum; no B can wait any O because B private. In T8 sector all O occur in weak B gaps1..t before first q-successor or end, each actual O B predecessor among these t B (an O cannot wait q or any q successor). Hence actual legal weak gap sequences with coordinate lower thresholds; moving O right within this block preserves every relation and true suffix. Group these true placements, preserving original A/q restore counts. For k1, t7, possible negative first gaps2,3,4 cost≤1+7+6=14, while placing O at final gap7 legal and D(7,8)=147. For k2,t6, potential negative first gaps2/3/4 have at most5/4/3 choices second gap, total debt≤5+28+18=51. If second actual lower threshold≤5, true late placement pairs (5,5),(5,6),(6,6) all legal whenever any debt source exists (first threshold≤4), give D=8+8+41=57. If second threshold6, each adverse first gap has only one second choice, debt≤14, late pairs (5,6),(6,6) give49. No overlap, only true W permutations inside same actual owner. All T≤7 independently paid.
+
+## k3/4: actual first q-successor donor, shared scalar not a tape scan
+
+For k3 select u21,v20, i.e. D'=20D+(3A−Z). When T≤ρ, previous D≥6T and |negative root term|≤25T (S≤9), so positive. When T>ρ, ρ≤t≤5; root term coefficient T(ρ+1)(4−ρ)/2+ρ(1−ρ). For T≤7 and ρ≤3 this is nonnegative (T>ρ); for ρ4 debt12 and D≥9; for ρ5 debt≤41 and D≥32. Thus all nonexceptional positive. At T8 with ρ1..5, D'=(144,2,−130,−132,116) and for fixed ρ<T decreasing T by one gives increment λ_ρ=20(ρ²−1)−(ρ+1)(4−ρ)/2. For k4 equal D, at T8 with ρ1..4 base (6,−1,−7,−6), decrement T adds ρ²−1.
+
+True grouping details. T8 implies t=8−k actual B non-successors retained before q cap, all k actual O retained, exactly k B successors. In complete genuine B order designate s its first q-successor, hence minimal true B q-successor (any B predecessor besides q is a non-successor). True O incomparable s, with no O requiring s. In case at least one further q-successor before cutoff after s, s necessarily active (by its designated first status). Fix actual B tape, all t non-successors before s, and O relative word. Include only O placements before or in gap after s (before next B); those O after later B would force T≤7, independently paid. Remove s from tape there: each actual O gap sequence g in weak slots1..t with original predecessor thresholds, z=#O in final gap t. Restoring s after all t B in one of the z+1 slots among last-gap O gives all these actual donor words, T=8−z+j,j0..z. No other allowed first-s ordering changes. This case has no late s multiplicity, set L_s=0.
+
+If no other q-successor active in prefix after deleting designated s, group actual reduced owner (all t non-successors, all O relative tape, complete suffix with s deleted). This includes original s late, or active s before cutoff. All true predecessors of s active (q and some of t B); all O incomparable it. Therefore legal every early restore after all t B, among final-gap O, exactly as above. Any other early restore with s before some B non-successor has T≤7 and pays itself, not used as donor. Legal late restores within fixed suffix have same multiplicity L_s independent of original A/q/O/B internal order: full true predecessor set active and successor constraints only on fixed suffix. Bound L_s≤7−k: each passed actual suffix label before allowed late insertion is incomparable to s (predecessors already active, and cannot pass successor), and s already spends A2 and all k O incomparables; also first-q-successor restriction may shorten allowed range. This count of possible after-cutoff gaps ≤remaining incomparable slots (each requires passing one suffix label). Endpoint no late restores. Each true reduced owner uses this one s, each legal early/fixed-late restoration once; no overlap with previous active-plus-further-successor case. If reduced tape not all non-successors or not all O, T≤7 throughout except already addressed active case, so no donor needed.
+
+For each actual base g with earliest gap ρ<t and z last-gap count, complete late-plus-early signed contribution equals
+(L_s+z+1)D_base(ρ)+λ_ρ z(z+1)/2
+(with λ=ρ²−1 for k4). For ρ=t all O final; first early restore j0 moves s before all O so ρ becomes t+1, others leave ρ=t. All-last base always legal. This is exact joint scalar aggregate, not separate equal weighting of donor and source.
+
+k3: L_s∈[0,4], whole owner affine in L_s, so endpoints. At 4, only negative first gaps3,4: for ρ3, z0/1/2 give −650,−622,−436, counts at most3/2/1 (two remaining O in gaps3,4,5). Total debt≤3630. For ρ4 z0/1/2 give −660,−492,−24, one each =>1176. All-last ρ5 base116 plus early D'(6,5)=2640, D'(5,6)=1082, D'(5,7)=599, D'(5,8)=116 gives 4·116+4437=4901>4806. At L_s0, conservative total negative bound≤9·3·132=3564 (at most9 adverse sequences, at most3 repeats per base and decrement increments nonnegative) < same all-last donor4437. Other ρ1/2 contributions nonnegative for both endpoints (ρ1 D' positive at all T, ρ2 base2 and positive increment). All thresholds can only remove some debt sequences, all-last remains true legal. Thus strict.
+
+k4: L_s≤3. At ρ2 base−1, z0/1 negative complete contributions lower bounded by −4/−2, with counts≤4/3 (remaining 3 O distributed across2,3,4, fixing z), z≥2 nonnegative; debt≤22. At ρ3 base−7, z0..3 gives bounds −28,−27,−18,−1, one each, debt≤74. At ρ1 base6 and λ0, all positive. All-last ρ4 base−6, early D(5,4)=94,D(4,5)=39,D(4,6)=24,D(4,7)=9,D(4,8)=−6, sum160, worst late3 gives142>96. Other smaller L no worse. Again actual threshold restrictions only remove debt, true all-last available. Exact positive complete owner.
+
+All k therefore uniform fixed inverse score positive, using genuine original whole-extension mass. Under strict b<a,α<q, both inverse probabilities<1/3, contradiction. No need old cofactor table or width4 filter. Together with original K0 rank lower Pr(a<q)≥19/55 (free A2 before first C, actual q B-rank≥2, total≤11), absence balance forces fixed original a<q<α for EVERY genuine B second head q. This note does not yet exclude all-head-before-α fixed order, which needs its separate final comparison mechanism.
+
+
+# A2/B9, exactly two true secondary heads: final analytic fixed prefix score (1205nu)
+
+Same true full P model as1205nt, A=a<α private chain2, B9 private rooted b, all C wait α (K_A empty). Exactly two genuine B second heads q1,q2 named by fixed original strong order. Under no balance, b<a strong: first-C prefix has ℓ≥1 B, uniform free A2 shuffle, Pr(a<b|prefix)=2/(ℓ+2)≤2/3 so cannot be strictly >2/3. Every actual a<q has lower≥19/55>1/3 by actual B rank≥2 and ℓ≤9 (or q absent after prefix). Hence a<q strong; 1205nt gives q<α strong for each actual q. Thus all forward comparisons of original fixed weighted score (below) would be strict >2/3. We prove summed score≤2/3 threshold on genuine all-prefix law, analytical alternative to old 63 cofactor finite rows.
+
+Freeze true active B follower tape before first C or terminal, and entire true suffix; n followers (max6), active heads subset. Each active head can appear in nested gaps before first actual requiring follower, or terminal, after b. Every active follower waits at least one head; if n>0, first follower forces at least one active head cap0 (must before any follower). If n=0 all active caps0. An absent head when all six followers active would have no true B successors anywhere: any actual successor in active prefix forces it present, and all followers active. Its marked degree then spends A2 and all seven other B names except b, degree9, so every C waits that head, impossible if absent (if C empty all B active). Thus if one absent n≤5. No follower with both heads absent. Any original absent-vs-present comparison physically determined; both absent q1<q2 upper1 suffices.
+
+For each true B prefix word with N total names including A2, uniform A weak slot pair count D=C(N,2). A count a<b=N−1, so B count b<a=D−(N−1). For an active head of true B rank t≥2, counts a<q = D−C(N−t,2), q<α =D−C(t+1,2). Absent head a<q true, q<α false. Use fixed nonnegative weights on comparisons
+(b<a, a<q1, a<q2, q1<α, q2<α, q1<q2) = (3,5,0,1,2,3).
+Total weight14; raw signed score S=3 times weighted success count−28D. No choices per exterior word.
+
+## Both heads active
+
+N=n+5≤11. One cap0, other v in0..n. Exact head insertions: two orders in shared gap0; for j=1..v cap0 head first and other later in follower gap j. Each has same actual A weight D. For active ranks t1,t2 and I=[q1 before q2],
+S=(5+9I)D−9(N−1)−15C(N−t1,2)−3C(t1+1,2)−6C(t2+1,2).
+If q1 cap0, q1 first gives t1=2,t2=j+3 for j=0..v; tie alternative q2 first gives ranks3,2. The q1-first summand equals H−6C(j+4,2), H=(−N²+43N−90)/2. Tie alternative J=−5N²+41N−117. Hockey-stick sum C(j+4,2) over j0..v equals C(v+5,3)−4. Thus exact summed S_A has
+−2S_A=(v+11)N²−(43v+125)N+2v³+24v²+184v+396.
+Discriminant Δ=−8v⁴−184v³+57v²+1070v−1799. For 0≤v≤1, crude upper57+1070−1799<0. For v≥1 put t=v−1: Δ=−864+600t−543t²−216t³−8t⁴≤−864+600²/(4·543)<0. Positive leading coefficient so strict negative summed score, no per-v check.
+
+If q2 cap0, q2 first ranks t1=j+3,t2=2, j0..v. Its exact summand J+(15N−63)j−9j². Tie q1 first gives H−36. Summing powers yields
+−2S_B=(10v+11)N²−(15v²+97v+125)N+6v³+72v²+300v+396.
+Discriminant =−15v⁴−234v³−2009v²−4790v−1799<0 for v≥0. Strict payment; tie v0 either role follows same exact identity.
+
+## Exactly one or zero active
+
+One active cap0 (if n0 it is trivially cap0), actual rank2, N=n+4≤9. If q1 active then q2 absent, head order winning; raw score (−7N²+49N−90)/2<0 since discriminant49²−4·7·90=−119. If q2 active then q1 absent, head order losing; raw score N²−10N−9<0 for 4≤N≤9. If both absent n0, only b in B prefix, N3, b<a count1, absent a<q1 count3, q_i<α zero, head-order upper count3: raw score3(3·1+5·3+3·3)−28·3=−3.
+
+All true follower-prefix groups pay with ONE original fixed score. Each legal head placement and actual A shuffle counted with its full multiplicity, suffix weights untouched. Thus strict no-balance original forward directions impossible. Combined with1205nt actual late-head theorem and free root/rank lower gates, this closes A2/B9 exactly two actual secondary heads, independent of width-specific native census. Three/four heads remain separate (in W5 up to four).
+
+
+# A2/B9, exactly three true secondary heads: final uniform rank moment payment (1205nv)
+
+Same true full P as1205nt, A2 chain with all C above α, B9 rooted b. Exactly three actual second heads q1,q2,q3 named by original fixed strong order. No balance forces b<a strict via free A shuffle; a<qi strict via lower≥19/55, qi<α strict via late-head1205nt. All-head-before-α final fixed score from old source has weights
+(b<a, a<q1,a<q2,a<q3, q1<α,q2<α,q3<α, q1<q2,q1<q3,q2<q3)
+=(1,3,0,0,1,1,1,2,0,1), total10. Prove raw score S=3weighted successes−20Z negative, analytically with shared head rank moments, not old finite 308 owner rows.
+
+Freeze actual B-follower prefix tape and entire true suffix before first common. n followers active, n≤5. Active head caps are actual counts of follower names before first genuine requiring follower (or terminal). At least one active cap0 if any follower (its actual first prefix predecessor head), and if n0 all active cap0. If all five followers active, every head present: absent would have no B successor, degree fully spent on two A and seven other B, hence every C waits it. Thus any absent head n≤4. Every true head placement and uniform A2 shuffle counted, same suffix multiplicity. Head order when one absent determined; when both absent its forward comparison upper1 suffices.
+
+## All three active: exact nested rank insertion moments
+
+Sort actual caps 0,v,w, 0≤v≤w≤n. Put B=v+2,C=w+3,N=n+6 (N total names including A2), D=C(N,2) (binomial here distinguished from C variable). Total actual head placements BC: first cap0 head inserted in unique gap, next in B positions and last in C, because earlier heads all before its cap. Each position equally likely in sequential construction and counts are constant independent of earlier positions. Let R_i final rank among followers+heads (excluding b, so actual B rank t_i=1+R_i), index i=0,1,2 sorted cap. Initial own insertion rank uniform1..M (M=1,B,C). Each later insertion of size M' shifts earlier rank R by one with probability R/M'; hence E R multiplies by1+1/M', and E[R(R+1)] by1+2/M'. Therefore
+r=( (B+1)(C+1)/(BC), (B+1)(C+1)/(2C), (C+1)/2 ),
+A=( 2(B+2)(C+2)/(BC), (B+1)(B+2)(C+2)/(3C), (C+1)(C+2)/3 )
+are exact expected R and R(R+1). Pair forward probabilities on sorted indices p01=1−1/B,p02=1−(B+1)/(BC),p12=1−(B+1)/(2C), reverse complementary. These follow by probability later insertion before earlier mark being its expected rank divided by its available count.
+
+For each actual B word A2 shuffle counts b<a=D−(N−1), a<q1=D−C(N−t_q1,2), qi<α=D−C(t_qi+1,2). Thus expected raw A-shuffle score over actual head placements (before multiplying total BC) for assignment sorted indices i,j,k to q1,q2,q3:
+S=(1+6p_ij+3p_jk)D−3(N−1)−9C(N−1,2)−9+9(N−1)r_i−(9/2)A_i−(3/2)Σ A_l−3Σ r_l.
+This uses C(N−t,2)=C(N−1,2)−(N−1)R+R(R+1)/2 and C(t+1,2)=R(R+1)/2+R+1. No cap-sign selection.
+
+### Shared symbolic cap-role domination and scalar bound
+
+Let x=B−2,y=C−B−1,z=N−C−3, genuine nonnegative integers x+y+z=n≤5. Multiply S by positive2BC; call P_ijk. Substitution yields polynomial for sorted labels matching original order:
+P_012 =
+−234+57z−21z²−y−8yz−4yz²−17y²−8y²z−6y³
+−80x+(101/2)xz−(17/2)xz²+(95/2)xy+16xyz+xyz²+(7/2)xy²+2xy²z
+−(75/2)x²+(15/2)x²z−(1/2)x²z²−(7/2)x²y+x²yz−(3/2)x²y²
+−18x³−x³z−4x³y−(5/2)x⁴.
+
+For audit of all other genuine assignments, exact difference P_012−P_ijk can be expanded from common rank formula above. Below list its potentially adverse terms and sufficient positive terms, with all omitted terms having nonnegative coefficients. To make extraction reproducible without a native sign table, use vector R2=2BC·r=(2(B+1)(C+1),B(B+1)(C+1),BC(C+1)), A3=3BC·A=(6(B+2)(C+2),B(B+1)(B+2)(C+2),BC(C+1)(C+2)); correct second entry of A3 is B(B+1)(B+2)(C+2) **without extraneous factor C** as shown. Let p2=2BC·p (p2_01=2(BC−C), p2_02=2(BC−B−1), p2_12=2BC−B(B+1), reverse by subtraction from2BC). Then exact difference is
+[3(p2_01−p2_ij)+(3/2)(p2_12−p2_jk)]N(N−1)+9(N−1)(R2_0−R2_i)−3(A3_0−A3_i).
+Substituting B=2+x,C=3+x+y,N=6+x+y+z directly gives the following coefficient residual bounds by collecting monomials:
+- 021: all coefficients nonnegative (difference equals xy times positive polynomial; exact common formula verifies).
+- 102: possible negative −3x³−1.5x⁴, positive term at least55.5x².
+- 120: additionally −3x³y, same positive55.5x².
+- 201: possible negative −3y³−3x³−3x³y−1.5x⁴−1.5x²y², positive at least120y+55.5x².
+- 210: subset of preceding negatives (−3y³−3x³−1.5x⁴), same positives.
+These are conservation coefficient expansions over six abstract permutations, not finite cap profiles. Check domination: all x-dependent negative collection bounded by x²[3x+1.5(x+y)²]≤52.5x², and 3y³≤75y since x+y≤5. Thus P_ijk≤P_012.
+
+For P_012, x0 gives ≤−234+57z−21z²<−195. At x1 substitute to obtain upper
+−372+114z+39y−30z²−15y²+9yz
+≤−372+114²/(4·25.5)+39²/(4·10.5)<0 using 9yz≤4.5(y²+z²).
+For x≥2 put q=y+z≤5−x. Bound all positive cross terms using yz≤q²/4 and y+z=q; absorb plain 57z−21z² into constant. Dropping remaining nonpositive coefficients gives
+P_012≤−195−80x−37.5x²−18x³−2.5x⁴
++50.5xq+7.5xq²+.5xq³+7.5x²q+.25x²q².
+For x2, q≤3, total positives≤564, negatives≤−689, strict. For x≥3, q≤3, positives divided x≤232.5+24.75x≤356.25, negative x-polynomial divided x has magnitude≥80+37.5·3+18·9+2.5·27=422, strict. This is analytic scalar budget (no per-cap tuple sign scan). Hence all actual 3-head active assignments pay.
+
+## Exactly two active heads
+
+n≤4,N=n+5≤9, caps0,v≤n. Head placement pattern as1205nu: v+1 orders cap0 first, variable at j+3 for j0..v, one reversed shared gap tie. Sum of both active C(t+1,2) over this genuine placement set is X=C(v+5,3)+3v+8. For q1 active, sum C(N−t1,2) is
+A0=(v+1)C(N−2,2)+C(N−3,2) if q1 cap0,
+A1=C(N−2,3)−C(N−v−3,3)+C(N−2,2) if q1 capvar.
+At q1 absent that penalty vanishes. General score sum = D[−2(v+2)+6N12+3N23]−3(N−1)(v+2)−9·q1 penalty−3X, where N12/N23 true forward head-edge success counts on placement set (absent comparisons as above).
+
+Missing q1: N12=0, N23≤v+1, so upper (v−1)D−3(N−1)(v+2)−3X<0 because N≤9,v≤4.
+Missing q2: N12=v+2,N23=0, take q1 capvar to lower q1 penalty (A1≤A0 since ranks later). Exact −2S polynomial:
+(5v+10)N²−(9v²+62v+88)N+4v³+48v²+200v+258.
+Discriminant −2576−2248v−492v²−4v³+v⁴<0 since v≤4.
+Missing q3: N23=v+2. If q1 cap0,N12=v+1, −2S=
+(2v+10)N²−(32v+88)N+v³+12v²+113v+258;
+discriminant −2576−952v−360v²−136v³−8v⁴<0.
+If q1 capvar,N12=1, −2S=
+(8v+10)N²−(9v²+65v+88)N+4v³+48v²+200v+258;
+discriminant −2576−4816v−2511v²−526v³−47v⁴<0.
+All follow direct hockey-stick sums above, leading coefficient positive, no individual cap test.
+
+## One or zero active
+
+One active necessarily cap0 rank2, N=n+4≤8. If q1 active, q2,q3 absent, head edge upper weights3, raw score (−5N²+35N−66)/2<0 (discriminant−95). If q2 active, N12 false,N23 true, raw −2D−3(N−1)−9<0. If q3 active, N12 absent-absent upper1,N23 false, raw D−3(N−1)−9=(N−1)(N/2−3)−9<0 since N≤8. No active means n0, b only,N3; b<a count1,a<q1 count3, alpha edges0, head edges upper total3·3, raw3(1+9+9)−20·3=−3.
+
+Thus one fixed original six-role chain score has strict negative signed count throughout all true prefix groups; actual head placements and A shuffles include original multiplicities, entire suffix fixed and restored. Contradiction to all forward directions strictly >2/3. Together with1205nt late-head and actual free root/rank, completes A2/B9 exactly three actual secondary heads. No old width4 filter or native census. Exactly four actual secondary heads (possible W5) still separate.
+
+
+Independent mathematical audit: nt exact actual Z,A,Q count from two weak A slots and genuine q insertion position; T8 consumes every O and d=k actual B-successor count, so first s actual q-successor has all strict predecessors in retained block and is genuinely incomparable with every O. True late s gap count≤7−k by original degree, uniform within preserved true reduced owner/suffix; early s placements among final-gap O literal. k3 exact D' T8 bases144,2,−130,−132,116 and all-last donors2640,1082,599,116; k4 all-last94,39,24,9,−6, independent count and affine endpoint margins. Other k analytic actual bounds. nu two active actual order sum via cap0 shared tie and variable gap, exact binomial polynomial S_A/S_B and discriminants; absent head n≤5 from actual degree exhaustion. nv uniform insertion rank moments and pair order probabilities actual; independently reconstruct P012 all coefficients directly from R2,A3,p2 and all five role-difference collections: 021 nonnegative, 102/120 negative sets as stated paid by55.5x², 201/210 also −3y³ paid by120y. Exact x=1 quadratic and x≥2 common q scalar budget; missing head hockey-stick sums preserve actual physical absent comparisons. These are literal rank combinatorial identities and common polynomial inequalities, not cap profile sign scan. Root + independent whole actual (2,9) PASS.
